@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_09_24_000000) do
+ActiveRecord::Schema[8.1].define(version: 2026_09_28_000000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -1072,6 +1072,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_09_24_000000) do
     t.string "billing_service_product_id"
     t.string "billing_service_subscription_id"
     t.datetime "billing_service_updated_at"
+    t.bigint "billing_service_version"
     t.datetime "canceled_at", precision: nil
     t.integer "chargify_subscription_id"
     t.datetime "created_at", precision: nil
