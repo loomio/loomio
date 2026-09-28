@@ -50,6 +50,82 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
   end
 
+  test "starts native checkout for a group without a billing owner" do
+    stub_portal_session
+
+    get :show, params: { group_id: @group.id }
+
+    assert_redirected_to "https://subscriptions.example/session/grant"
+    assert_requested(:post, "https://subscriptions.example/api/v1/sessions") do |request|
+      JSON.parse(request.body).dig("session", "billing_owner") == "none"
+    end
+  end
+
+  test "hands a natively billed group to the service with its owner" do
+    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "loomio_subscriptions",
+      chargify_subscription_id: 123))
+    stub_portal_session
+
+    get :show, params: { group_id: @group.id }
+
+    assert_redirected_to "https://subscriptions.example/session/grant"
+    assert_requested(:post, "https://subscriptions.example/api/v1/sessions") do |request|
+      JSON.parse(request.body).dig("session", "billing_owner") == "native"
+    end
+  end
+
+  test "keeps a Chargify-billed group on its existing upgrade flow" do
+    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "manual",
+      chargify_subscription_id: 123))
+
+    get :show, params: { group_id: @group.id }
+
+    assert_redirected_to "/upgrade/#{@group.id}"
+    assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
+  end
+
+  test "manages a cut-over subscription natively" do
+    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "loomio_subscriptions",
+      chargify_subscription_id: 123))
+    stub_portal_session
+
+    get :manage, params: { group_id: @group.id }
+
+    assert_redirected_to "https://subscriptions.example/session/grant"
+  end
+
+  test "registers again and retries once when the service rejects the session" do
+    ENV.delete("LOOMIO_SUBSCRIPTIONS_API_TOKEN")
+    stub_request(:post, "https://subscriptions.example/api/v1/sessions").to_return(
+      { status: 401, body: "{}" },
+      { status: 201, body: JSON.generate(url: "https://subscriptions.example/session/grant") }
+    )
+    registration = stub_request(:post, "https://subscriptions.example/api/v1/loomio_host_registrations")
+      .to_return(status: 200, body: JSON.generate(status: "active"))
+
+    with_memory_cache do
+      get :show, params: { group_id: @group.id }
+    end
+
+    assert_redirected_to "https://subscriptions.example/session/grant"
+    assert_requested registration, times: 2
+    assert_requested :post, "https://subscriptions.example/api/v1/sessions", times: 2
+  end
+
+  test "reports the service as unavailable when the retried session is still rejected" do
+    ENV.delete("LOOMIO_SUBSCRIPTIONS_API_TOKEN")
+    stub_request(:post, "https://subscriptions.example/api/v1/sessions").to_return(status: 401, body: "{}")
+    stub_request(:post, "https://subscriptions.example/api/v1/loomio_host_registrations")
+      .to_return(status: 200, body: JSON.generate(status: "active"))
+
+    with_memory_cache do
+      get :show, params: { group_id: @group.id }
+    end
+
+    assert_response :bad_gateway
+    assert_requested :post, "https://subscriptions.example/api/v1/sessions", times: 2
+  end
+
   test "lists subscription links when the coordinator administers several organizations" do
     other_group = Group.new(name: "Other Cooperative", group_privacy: "secret")
     other_group.creator = @user
@@ -107,6 +183,14 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
       body: JSON.generate(url: "https://subscriptions.example/session/grant"),
       headers: { "Content-Type" => "application/json" }
     )
+  end
+
+  def with_memory_cache
+    cache_previous = Rails.cache
+    Rails.cache = ActiveSupport::Cache::MemoryStore.new
+    yield
+  ensure
+    Rails.cache = cache_previous
   end
 
   def restore_env(name, value)

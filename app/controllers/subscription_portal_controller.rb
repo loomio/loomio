@@ -8,15 +8,19 @@ class SubscriptionPortalController < ApplicationController
     render Views::Subscriptions::ChooseGroup.new(groups: groups)
   end
 
+  # Native checkout is only offered to groups that Chargify does not bill.
   def show
-    redirect_to_service(adminable_group)
+    group = adminable_group
+    return redirect_to "/upgrade/#{group.id}" if group.billing_owner == "chargify"
+
+    redirect_to_service(group)
   rescue Subscriptions::Client::Error, Subscriptions::Registration::Error
     render Views::Subscriptions::Unavailable.new, status: :bad_gateway
   end
 
   def manage
     group = adminable_group
-    return redirect_to "/upgrade/#{group.id}" unless group.subscription&.payment_method == "loomio_subscriptions"
+    return redirect_to "/upgrade/#{group.id}" unless group.billing_owner == "native"
 
     redirect_to_service(group)
   rescue Subscriptions::Client::Error, Subscriptions::Registration::Error
@@ -29,13 +33,26 @@ class SubscriptionPortalController < ApplicationController
     current_user.adminable_groups.enabled.parents_only.find(params[:group_id])
   end
 
+  # Registration is cached; a rejected session means the service no longer
+  # recognises this installation, so register again and retry once.
   def redirect_to_service(group)
-    Subscriptions::Registration.new.register!
-    redirect_to Subscriptions::Client.new.create_session(
+    registration = Subscriptions::Registration.new
+    registration.register!
+    url = begin
+      create_session(group)
+    rescue Subscriptions::Client::Unauthorized
+      registration.register!(force: true)
+      create_session(group)
+    end
+    redirect_to url, allow_other_host: true
+  end
+
+  def create_session(group)
+    Subscriptions::Client.new.create_session(
       group: group,
       user: current_user,
       callback_url: api_s1_webhook_url,
       return_url: group_url(group)
-    ), allow_other_host: true
+    )
   end
 end

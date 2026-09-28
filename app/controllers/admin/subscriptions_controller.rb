@@ -18,7 +18,7 @@ class Admin::SubscriptionsController < Admin::BaseController
 
   def update
     if @subscription.update(subscription_params)
-      if params[:refresh_from_chargify].present?
+      if params[:refresh_from_chargify].present? && !@subscription.billing_owner_native?
         refresh_from_chargify
         redirect_to admin_subscription_path(@subscription), notice: "Subscription updated and refreshed from Chargify"
       else
@@ -30,6 +30,10 @@ class Admin::SubscriptionsController < Admin::BaseController
   end
 
   def refresh
+    if @subscription.billing_owner_native?
+      return redirect_to admin_subscription_path(@subscription), alert: "Loomio Subscriptions manages this subscription"
+    end
+
     refresh_from_chargify
     redirect_to admin_subscription_path(@subscription), notice: "Subscription refreshed"
   end
@@ -59,10 +63,12 @@ class Admin::SubscriptionsController < Admin::BaseController
   end
 
   def subscription_params
-    params.require(:subscription).permit(
+    permitted = params.require(:subscription).permit(
       :plan, :payment_method, :state, :expires_at, :max_threads, :max_members,
       :max_orgs, :allow_guests, :allow_subgroups, :chargify_subscription_id, :owner_id
     )
+    # Native plans are product codes owned by the subscription service.
+    @subscription.billing_owner_native? ? permitted.except(:plan) : permitted
   end
 
   def subscription_service

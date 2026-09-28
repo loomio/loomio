@@ -22,7 +22,7 @@ class Views::Admin::Subscriptions::Show < Views::Admin::Layout
         @subscription.groups.each { |group| li { link_to group.name, admin_group_path(group) } }
       end
     end
-    if @subscription.chargify_subscription_id.present?
+    if @subscription.billing_owner_chargify? && @subscription.chargify_subscription_id.present?
       panel("Operations") do
         button_to "Refresh from Chargify", refresh_admin_subscription_path(@subscription), method: :post, class: "admin-button", form: { data: { confirm: "Refresh this subscription from Chargify?" } }
       end

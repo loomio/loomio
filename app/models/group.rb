@@ -270,6 +270,11 @@ class Group < ApplicationRecord
     subscription_record.nil? || subscription_record.is_active?
   end
 
+  # Subgroups inherit the organisation's billing owner.
+  def billing_owner
+    parent_or_self.subscription&.billing_owner || "none"
+  end
+
   def enabled?
     return kept? && subscription_active? unless persisted?
 
