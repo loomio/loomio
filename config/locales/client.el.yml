@@ -187,8 +187,6 @@ el:
     score: δημοσκόπηση βαθμολογίας
     question: γύρος ερωτήσεων
     stv: Εκλογές STV
-  timezones:
-    local: Τοπική ώρα (%{value})
   common:
     value: "%{value}"
     admin_menu: Μενού διαχειριστή
@@ -1671,7 +1669,6 @@ el:
     insert_embedded_url: Ενσωμάτωση βίντεο
   change_picture_form:
     title: Ορισμός φωτογραφίας προφίλ
-    helptext: Μπορείτε να ανεβάσετε τη δική σας εικόνα προφίλ ή εάν έχετε λογαριασμό <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a> , μπορείτε να τη χρησιμοποιήσετε.
     use_initials: Χρησιμοποιήστε αρχικά
     use_gravatar: Χρησιμοποιήστε Gravatar
     use_uploaded: Ανεβάστε νέα φωτογραφία
@@ -1897,6 +1894,8 @@ el:
     comment_length_max_help: Αφήστε κενό εάν δεν υπάρχει όριο θεμάτων
     comment_length_max_description: Ενθαρρύνετε τα συνοπτικά σχόλια ορίζοντας ένα μέγιστο μήκος
     comment_length_max_hint: Μέγιστος αριθμός χαρακτήρων ανά σχόλιο. Αφήστε το κενό για λόγους ασφαλείας.
+    only_admins_can_add_attachments: Μόνο οι διαχειριστές μπορούν να προσθέτουν συνημμένα
+    only_one_poll_at_a_time: Μόνο μία δημοσκόπηση κάθε φορά
   delete_thread_form:
     title: Διαγραφή νήματος
     body: Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτό το νήμα;

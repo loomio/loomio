@@ -187,8 +187,6 @@ es:
     score: Encuesta de puntuación
     question: ronda de preguntas
     stv: Elecciones STV
-  timezones:
-    local: Hora local (%{value})
   common:
     value: "%{value}"
     admin_menu: Menú de administración
@@ -1694,7 +1692,6 @@ es:
     insert_embedded_url: Video integrado
   change_picture_form:
     title: Establecer foto de perfil
-    helptext: Puedes subir tu propia foto de perfil o, si tienes una cuenta de <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a>, puedes usarla.
     use_initials: Usar iniciales
     use_gravatar: Usar Gravatar
     use_uploaded: Cargar nueva foto
@@ -1926,6 +1923,8 @@ es:
     comment_length_max_help: Déjalo en blanco si no deseas un límite para el tema
     comment_length_max_description: Fomenta comentarios concisos definiendo una longitud máxima
     comment_length_max_hint: Máximo de caracteres por comentario. Déjalo en blanco para no tener límite.
+    only_admins_can_add_attachments: Solo los admins pueden añadir archivos adjuntos
+    only_one_poll_at_a_time: Solo una encuesta a la vez
   delete_thread_form:
     title: 'Borrar hilo '
     body: "¿Estás seguro que quieres eliminar este hilo?"

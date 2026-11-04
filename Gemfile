@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-ruby '4.0.9'
+ruby file: '.ruby-version'
 gem 'rails', '~> 8.1.0'
 # Active Support 8.1 passes JSON.parse options as a positional hash, which json 3 rejects.
 gem 'json', '< 3'
@@ -40,7 +40,7 @@ gem 'uuidtools'
 gem 'maxminddb'
 gem "cld"
 gem 'premailer-rails'
-gem 'activerecord-import', '3.0.0'
+gem 'activerecord-import', '3.0.1'
 gem 'discriminator', '~> 0.1.1'
 gem 'icalendar'
 gem 'rack-attack'

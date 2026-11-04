@@ -187,8 +187,6 @@ ro:
     score: sondaj cu scor
     question: runda de intrebari
     stv: Alegerile STV
-  timezones:
-    local: Ora locala (%{value})
   common:
     value: "%{value}"
     admin_menu: meniul admin
@@ -1671,7 +1669,6 @@ ro:
     insert_embedded_url: Încorporați videoclipul
   change_picture_form:
     title: Setați fotografia de profil
-    helptext: Poți să-ți încarci propria poză de profil sau, dacă ai un cont <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a> , o poți folosi.
     use_initials: Folosiți inițialele
     use_gravatar: Foloseste Gravatar
     use_uploaded: Încarcă o fotografie nouă
@@ -1897,6 +1894,8 @@ ro:
     comment_length_max_help: Lăsați necompletat dacă nu există limită de subiecte
     comment_length_max_description: Încurajați comentariile concise prin stabilirea unei lungimi maxime
     comment_length_max_hint: Număr maxim de caractere per comentariu. Lăsați necompletat dacă nu există limită.
+    only_admins_can_add_attachments: Doar adminii pot adăuga atașamente
+    only_one_poll_at_a_time: Un singur sondaj odată
   delete_thread_form:
     title: Sterge discutia
     body: Esti sigur ca doresti sa stergi aceasta discutie?

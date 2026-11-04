@@ -187,8 +187,6 @@ tr:
     score: puanlama anketi
     question: soru turu
     stv: STV seçimi
-  timezones:
-    local: Yerel saat (%{value})
   common:
     value: "%{value}"
     admin_menu: Yönetici menüsü
@@ -1671,7 +1669,6 @@ tr:
     insert_embedded_url: Videoyu yerleştir
   change_picture_form:
     title: Profil fotoğrafını ayarla
-    helptext: Kendi profil resminizi yükleyebilir veya <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a> hesabınız varsa onu kullanabilirsiniz.
     use_initials: Baş harfleri kullan
     use_gravatar: Gravatar kullan
     use_uploaded: Yeni fotoğraf yükle
@@ -1897,6 +1894,8 @@ tr:
     comment_length_max_help: Konu sınırlaması yoksa boş bırakın
     comment_length_max_description: Yorumların kısa ve öz olmasını teşvik etmek için maksimum uzunluk sınırı belirleyin
     comment_length_max_hint: Yorum başına maksimum karakter sayısı. Sınırlama yoksa boş bırakın.
+    only_admins_can_add_attachments: Yalnızca yöneticiler ek ekleyebilir
+    only_one_poll_at_a_time: Aynı anda yalnızca bir anket
   delete_thread_form:
     title: Müzakereyi sil
     body: Bu müzakereyi silmek istediğinden emin misin?

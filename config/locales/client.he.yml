@@ -187,8 +187,6 @@ he:
     score: סקר ציון
     question: סבב שאלות
     stv: בחירות STV
-  timezones:
-    local: זמן מקומי (%{value})
   common:
     value: "%{value}"
     admin_menu: תפריט ניהול
@@ -1683,7 +1681,6 @@ he:
     insert_embedded_url: הטמע וידאו
   change_picture_form:
     title: הגדר תמונת פרופיל
-    helptext: אתה יכול לעלות תמונת פרופיל משלך או, אם יש לך חשבון <a href="https://en.gravatar.com/support/whatisgravatar/">אווטר</a>, אתה יכול להשתמש בו.
     use_initials: השתמש בראשי תיבות
     use_gravatar: שימוש בGravatar
     use_uploaded: העלה תמונה חדשה
@@ -1911,6 +1908,8 @@ he:
     comment_length_max_help: השאר ריק אם אין הגבלת נושאים
     comment_length_max_description: עודדו הערות תמציתיות על ידי קביעת אורך מקסימלי
     comment_length_max_hint: מספר תווים מקסימלי לכל תגובה. השאר ריק ללא הגבלה.
+    only_admins_can_add_attachments: רק מנהלים יכולים להוסיף קבצים מצורפים
+    only_one_poll_at_a_time: סקר אחד בלבד בכל פעם
   delete_thread_form:
     title: מחיקת שיחה
     body: האם אתה בטוח שהנך מעוניין למחוק את השיחה הזו?

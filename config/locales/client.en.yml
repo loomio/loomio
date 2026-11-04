@@ -237,8 +237,6 @@ en:
     stv: STV election
     score: score poll
     question: question round
-  timezones:
-    local: Local time (%{value})
   mention_notifications_count:
     nobody_will_be_notified: Nobody will be notified
     one_person_will_be_notified: 1 person will be notified
@@ -1872,7 +1870,6 @@ en:
   change_picture_form:
     aria_label: Profile photo form
     title: Set profile photo
-    helptext: You can upload your own profile picture, or if you have a <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a> account, you can use that.
     use_initials: Use initials
     use_gravatar: Use Gravatar
     use_uploaded: Upload new photo
@@ -2096,6 +2093,7 @@ en:
   pin_discussion_modal:
     helptext: Pinned discussions always appear at the the group's list of discussions.
   thread_arrangement_form:
+    only_admins_can_add_attachments: Only admins can add attachments
     edit: Edit layout
     title: Thread layout
     layout: Layout
@@ -2121,6 +2119,7 @@ en:
     changing_nesting_is_slow: Changes to nesting can take a couple of minutes to process.
     allow_concurrent_polls: Allow concurrent polls
     allow_multiple_polls: Allow multiple polls at the same time
+    only_one_poll_at_a_time: Only one poll at a time
     allow_concurrent_polls_description: Allow more than one poll to be open at the same time
     allow_comments: Allow comments
     allow_comments_description: Allow participants to post comments in this thread

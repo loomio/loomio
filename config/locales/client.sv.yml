@@ -187,8 +187,6 @@ sv:
     score: poängomröstning
     question: frågerundan
     stv: STV-valet
-  timezones:
-    local: Lokal tid (%{value})
   common:
     value: "%{value}"
     admin_menu: Admin meny
@@ -1679,7 +1677,6 @@ sv:
     insert_embedded_url: Inbäddad video
   change_picture_form:
     title: Ställ in profilbild
-    helptext: Du kan ladda upp din egen profilbild, eller om du har ett <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar-</a> konto kan du använda det.
     use_initials: Använd initialer
     use_gravatar: Använd Gravatar
     use_uploaded: Ladda upp nytt foto
@@ -1905,6 +1902,8 @@ sv:
     comment_length_max_help: Lämna tomt om du vill ha obegränsad ämnesgräns
     comment_length_max_description: Uppmuntra koncisa kommentarer genom att ange en maximal längd
     comment_length_max_hint: Maximalt antal tecken per kommentar. Lämna tomt om du vill ha obegränsat antal tecken.
+    only_admins_can_add_attachments: Bara admin kan lägga till bilagor
+    only_one_poll_at_a_time: Bara en omröstning i taget
   delete_thread_form:
     title: Ta bort tråd
     body: Är du säker på att du vill ta bort den här tråden?

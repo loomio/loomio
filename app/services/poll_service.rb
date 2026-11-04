@@ -43,6 +43,7 @@ class PollService
   def self.create(params:, actor:, &on_topic_item)
     poll = build(params: params, actor: actor)
     actor.ability.authorize!(:create, poll)
+    AttachmentPermissionService.authorize!(record: poll, actor: actor)
     poll.tags_pending = TagService.permitted_tag_names(poll.group, poll.tags_pending, actor)
     return poll unless TopicService.validate_topicable(poll)
 
@@ -89,22 +90,27 @@ class PollService
     )
     params = params.to_h.with_indifferent_access
     topic_params = params.extract!(*DiscussionService::TOPIC_ATTRS).slice(*DiscussionService::TOPIC_ATTRS_UPDATE)
-    poll.assign_attributes_and_files(params.except(:poll_type, :poll_template_id, :poll_template_key, :source_outcome_id))
-
-    # check again, because the group id could be updated to a untrusted group
-    actor.ability.authorize! :update, poll
-
-    poll.prioritise_poll_options!
-
-    unless poll.valid?
-      Sentry.metrics.count("poll.update_failed", attributes: { columns: poll.errors.attribute_names.join(',') })
-      return poll
-    end
+    poll.topic_id = params[:topic_id] if params.key?(:topic_id)
 
     was_opened = false
     topic_item = poll.with_topic_lock do |current_poll|
       actor.ability.authorize! :update, current_poll
+      # Apply edits to current state under the opening/voting lock, so a form
+      # loaded before opening cannot change frozen settings after it opens.
+      poll.reload
+      AttachmentPermissionService.authorize_topic_settings!(topic: poll.topic, params: topic_params, actor: actor)
+      AttachmentPermissionService.authorize!(record: poll, actor: actor, params: params)
+      poll.assign_attributes_and_files(params.except(:poll_template_id, :poll_template_key, :source_outcome_id))
+      if poll.will_save_change_to_anonymous? && poll.anonymous?
+        poll.assign_attributes(hide_results: :until_closed, stance_reason_required: :disabled,
+          notify_on_closing_soon: :voters_uncast, weighted_voting: false)
+      end
       actor.ability.authorize! :update, poll
+      poll.prioritise_poll_options!
+      unless poll.valid?
+        Sentry.metrics.count("poll.update_failed", attributes: { columns: poll.errors.attribute_names.join(',') })
+        next
+      end
       poll.topic.update!(topic_params) if topic_params.any? && poll.topic.persisted?
       EventPollService.prepare_update!(poll: poll, current_poll: current_poll)
       poll.save!
@@ -157,6 +163,8 @@ class PollService
       )
       topic_item
     end
+    return poll if poll.errors.any?
+
     MessageChannelService.publish_topic_model(poll) unless topic_item
     publish_topic_if_active(poll) if was_opened
     on_topic_item&.call(topic_item) if topic_item
@@ -243,7 +251,7 @@ class PollService
         audience: params[:recipient_audience]
       )
     else
-      poll.members.humans
+      poll.members.humans.where.not(id: poll.stances.revoked.select(:participant_id))
     end
 
     existing_voter_ids = poll.anonymous_poll_voters.where(voter_id: users.select(:id)).pluck(:voter_id)
@@ -299,6 +307,7 @@ class PollService
         include_actor: include_actor,
         emails: emails
       ).where.not(id: existing_voter_ids)
+      next Stance.none unless users.exists?
 
       reinvited_user_ids = Stance.revoked.where(poll_id: poll.id).pluck(:participant_id) & users.pluck(:id)
 
@@ -323,7 +332,9 @@ class PollService
 
       Stance.import(new_stances, on_duplicate_key_ignore: true)
 
-      poll.reset_latest_stances!
+      # New stances are already latest, and reinvitations retain their revision
+      # flags. Resetting every response here locks unrelated votes and can
+      # deadlock with concurrent membership/account changes.
       poll.update_counts!
 
       Stance.where(participant_id: users.pluck(:id), poll_id: poll.id, latest: true)

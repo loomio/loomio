@@ -187,8 +187,6 @@ sl:
     score: ocenjevalna anketa
     question: krog vprašanj
     stv: Volitve STV
-  timezones:
-    local: Lokalni čas (%{value})
   common:
     value: "%{value}"
     admin_menu: Administratorski meni
@@ -1671,7 +1669,6 @@ sl:
     insert_embedded_url: Vdelaj video
   change_picture_form:
     title: Nastavite fotografijo profila
-    helptext: Lahko naložite svojo profilno sliko ali pa jo uporabite, če imate račun <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a> .
     use_initials: Uporabite začetnice
     use_gravatar: Uporabi Gravatarja
     use_uploaded: Naloži novo fotografijo
@@ -1897,6 +1894,8 @@ sl:
     comment_length_max_help: Pustite prazno, če ni omejitve tem
     comment_length_max_description: Spodbujajte jedrnate komentarje z določitvijo največje dolžine
     comment_length_max_hint: Največje dovoljeno število znakov na komentar. Pustite prazno, če ni omejitve.
+    only_admins_can_add_attachments: Priloge lahko dodajajo le skrbniki
+    only_one_poll_at_a_time: Le ena anketa hkrati
   delete_thread_form:
     title: Izbriši temo
     body: Ali ste prepričani, da želite izbrisati to nit?

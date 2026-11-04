@@ -187,8 +187,6 @@ nl_NL:
     score: scorepeiling
     question: vragen ronde
     stv: STV-verkiezing
-  timezones:
-    local: Plaatselijke tijd (%{value})
   common:
     value: "%{value}"
     admin_menu: Beheerdersmenu
@@ -1685,7 +1683,6 @@ nl_NL:
     insert_embedded_url: Video integreren
   change_picture_form:
     title: 'Stel profielfoto in '
-    helptext: Je kunt je eigen profiel foto uploaden, of als je een <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a> account hebt, kun je dat gebruiken.
     use_initials: Gebruik initialen
     use_gravatar: Gebruik Gravatar
     use_uploaded: Upload nieuwe foto
@@ -1915,6 +1912,8 @@ nl_NL:
     comment_length_max_help: Laat dit veld leeg als er geen onderwerplimiet is
     comment_length_max_description: Stimuleer beknopte reacties door een maximale lengte in te stellen
     comment_length_max_hint: Maximaal aantal tekens per reactie. Laat het veld leeg voor geen limiet.
+    only_admins_can_add_attachments: Alleen admins kunnen bijlagen toevoegen
+    only_one_poll_at_a_time: Slechts één peiling tegelijk
   delete_thread_form:
     title: Bord verwijderen
     body: Weet je zeker dat je dit bord wil verwijderen?

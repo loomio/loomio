@@ -195,8 +195,6 @@ pt_BR:
     score: enquete de pontuação
     question: rodada de perguntas
     stv: Eleição STV
-  timezones:
-    local: Hora local (%{value})
   common:
     value: "%{value}"
     admin_menu: Menu de administração
@@ -1706,7 +1704,6 @@ pt_BR:
     insert_embedded_url: Anexar video
   change_picture_form:
     title: Escolher a foto do perfil
-    helptext: Você pode enviar sua própria foto de perfil, ou se você tem uma conta de  <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a>, você pode usar isso.
     use_initials: Usar iniciais
     use_gravatar: Use Gravatar
     use_uploaded: Enviar nova foto
@@ -1936,6 +1933,8 @@ pt_BR:
     comment_length_max_help: Deixe em branco se não houver limite de tópicos
     comment_length_max_description: Incentive comentários concisos definindo um limite máximo de caracteres
     comment_length_max_hint: Número máximo de caracteres por comentário. Deixe em branco para não haver limite.
+    only_admins_can_add_attachments: Só admins podem adicionar anexos
+    only_one_poll_at_a_time: Só uma enquete por vez
   delete_thread_form:
     title: Apagar conversa
     body: Você tem certeza de que deseja apagar este conversa?

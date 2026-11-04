@@ -187,8 +187,6 @@ ru:
     score: оценка
     question: раунд вопросов
     stv: выборы STV
-  timezones:
-    local: местное время (%{value})
   common:
     value: "%{value}"
     admin_menu: Меню администратора
@@ -1671,7 +1669,6 @@ ru:
     insert_embedded_url: Встроенное видео
   change_picture_form:
     title: Установить фото профиля
-    helptext: Вы можете загрузить собственное изображение профиля или использовать его, если у вас есть учетная запись <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a> .
     use_initials: Используйте инициалы
     use_gravatar: Используйте Граватар
     use_uploaded: Загрузить новую фотографию
@@ -1897,6 +1894,8 @@ ru:
     comment_length_max_help: Оставьте поле пустым, если ограничение по количеству тем отсутствует
     comment_length_max_description: Установите максимальную длину комментариев, чтобы они были лаконичными
     comment_length_max_hint: Максимальное количество символов в комментарии. Оставьте поле пустым, чтобы ограничение отсутствовало.
+    only_admins_can_add_attachments: Только администраторы могут добавлять вложения
+    only_one_poll_at_a_time: Только один опрос одновременно
   delete_thread_form:
     title: Удалить тему
     body: Вы уверены, что хотите удалить эту тему?

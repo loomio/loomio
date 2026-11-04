@@ -187,8 +187,6 @@ da:
     score: scoreafstemning
     question: spørgsmålsrunde
     stv: STV-valg
-  timezones:
-    local: Lokal tid (%{value})
   common:
     value: "%{value}"
     admin_menu: Admin menu
@@ -1681,7 +1679,6 @@ da:
     insert_embedded_url: Indlejr video
   change_picture_form:
     title: Indstil profilbillede
-    helptext: Du kan oploade dit eget profil billede, eller hvis du har en <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a> konto, så kan den bruges.
     use_initials: Benyt initialer
     use_gravatar: Brug Gravatar
     use_uploaded: Upload nyt billede
@@ -1909,6 +1906,8 @@ da:
     comment_length_max_help: Lad feltet stå tomt, hvis der ikke er nogen emnegrænse
     comment_length_max_description: Opfordr til kortfattede kommentarer ved at sætte en maksimal længde
     comment_length_max_hint: Maksimalt antal tegn pr. kommentar. Lad det stå tomt for ingen begrænsning.
+    only_admins_can_add_attachments: Kun admins kan vedhæfte filer
+    only_one_poll_at_a_time: Kun én afstemning ad gangen
   delete_thread_form:
     title: Slet debat
     body: Er du sikker på at du vil slette denne debat?

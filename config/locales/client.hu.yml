@@ -189,8 +189,6 @@ hu:
     score: pontozás
     question: kérdezési kör
     stv: STV-választás
-  timezones:
-    local: Helyi idő (%{value})
   common:
     value: "%{value}"
     admin_menu: Admin menü
@@ -1677,7 +1675,6 @@ hu:
     insert_embedded_url: Videó beágyazása
   change_picture_form:
     title: Profilkép beállítása
-    helptext: Feltöltheted a saját profilképed, vagy ha van egy <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a>fiókod, akkor használhatod azt.
     use_initials: Használj kezdőbetűket
     use_gravatar: Használj Gravatart
     use_uploaded: Tölts fel új fényképet
@@ -1905,6 +1902,8 @@ hu:
     comment_length_max_help: Hagyja üresen, ha nincs témakorlát
     comment_length_max_description: Ösztönözd a tömör hozzászólásokat a maximális hossz meghatározásával
     comment_length_max_hint: Maximális karakterszám hozzászólásonként. Hagyja üresen, ha nem szeretne korlátot létrehozni.
+    only_admins_can_add_attachments: Csak adminok adhatnak hozzá mellékletet
+    only_one_poll_at_a_time: Egyszerre csak egy szavazás
   delete_thread_form:
     title: Törölje a témát
     body: Biztosan törli ezt a témát?

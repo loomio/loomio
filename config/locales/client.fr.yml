@@ -195,8 +195,6 @@ fr:
     score: notation
     question: tour de questions
     stv: Élection STV
-  timezones:
-    local: Heure locale (%{value})
   common:
     value: "%{value}"
     admin_menu: Menu administrateur
@@ -1706,7 +1704,6 @@ fr:
     insert_embedded_url: Intégrer la vidéo
   change_picture_form:
     title: Régler la photo de profil
-    helptext: Vous pouvez charger votre propre photo de profil, ou si vous avez un compte <a href="https://en.gravatar.com/support/whatisgravatar/">Gravatar</a>, vous pouvez l’utiliser.
     use_initials: Utiliser mes initiales
     use_gravatar: Utiliser Gravatar
     use_uploaded: Télécharger une nouvelle photo
@@ -1934,6 +1931,8 @@ fr:
     comment_length_max_help: Laissez vide pour aucune limite de sujets
     comment_length_max_description: Encouragez les commentaires concis en fixant une longueur maximale
     comment_length_max_hint: Nombre de caractères maximum par commentaire. Laisser vide pour aucune limite.
+    only_admins_can_add_attachments: Seuls les administrateurs peuvent ajouter des pièces jointes
+    only_one_poll_at_a_time: Un seul sondage à la fois
   delete_thread_form:
     title: Supprimer la discussion
     body: Êtes-vous sûr de vouloir supprimer cette discussion ?

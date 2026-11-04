@@ -1,6 +1,6 @@
 module EventPollHelper
   def create_event_poll(actor: users(:admin), topic: topics(:discussion_topic), **overrides)
-    topic&.update!(allow_concurrent_polls: true)
+    topic&.update!(polls_one_at_a_time: false)
     start = 3.days.from_now.change(usec: 0)
     PollService.create(actor: actor, params: {
       title: 'Community gathering', details: '<p>Private meeting details</p>', details_format: 'html',
