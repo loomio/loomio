@@ -1,7 +1,7 @@
 ---
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -10,7 +10,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: a33ce8a2a108274c
-  sign-in-with-a-passkey: 7698d53447cc84b5
+  sign-in-with-a-passkey: 6c256b5df53617b2
   sign-in-with-email-and-password: 679ff4491620a833
   get-a-sign-in-code: 8f43a403efe83b9a
   create-an-account: e15418537ab91057
@@ -20,11 +20,11 @@ generated:
 title: 로그인
 title_source: 824a1d703ce676bb
 title_generated: 6d253673db906e71
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,7 +41,7 @@ Loomio.com에서는 패스키, 이메일 주소와 비밀번호, 이메일로 �
 
 **패스키 사용**을 선택하세요. 이메일 주소를 먼저 입력할 필요가 없습니다. 브라우저나 기기에 사용 가능한 Loomio 패스키가 표시되며, 화면 잠금, 지문, 얼굴 인식, PIN 또는 보안 키로 패스키의 잠금을 해제하라는 메시지가 나타납니다.
 
-프로필에서 패스키를 추가하고, 이름을 지정하고, 삭제할 수 있습니다. 보안을 위해 패스키를 변경하기 전에 Loomio에서 다시 로그인을 요청할 수 있습니다. 각 패스키에 “업무용 노트북”이나 “휴대폰”처럼 알아보기 쉬운 이름을 지정하세요. 패스키는 생성된 Loomio 사이트에 연결되며, 기기나 비밀번호 관리자를 통해 여러 기기 간에 동기화될 수 있습니다.
+**사용자 설정 → 패스키**에서 패스키를 추가하고, 이름을 지정하고, 삭제할 수 있습니다. 보안을 위해 패스키를 변경하기 전에 Loomio에서 다시 로그인을 요청할 수 있습니다. 각 패스키에 “업무용 노트북”이나 “휴대폰”처럼 알아보기 쉬운 이름을 지정하세요. 패스키는 생성된 Loomio 사이트에 연결되며, 기기나 비밀번호 관리자를 통해 여러 기기 간에 동기화될 수 있습니다.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

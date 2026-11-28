@@ -1,12 +1,12 @@
 ---
 title: Käyttäjän API
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
-  introduction: 2d91e17b37de30b4
+  introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
   endpoint-summary: faaeafa590fb56e0
   groups: 0473f1f7fb78f074
@@ -82,7 +82,7 @@ sections:
   poll-detailed-options: 1df1348a129c3991
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
-  introduction: a2d0360a039f1f26
+  introduction: b946bef967de910b
   response-size-and-related-records: a23b78421c61a0a1
   endpoint-summary: 62c3f92d513143aa
   groups: 90cb5d1f24e992a5
@@ -173,7 +173,7 @@ Ryhmiin kohdistuvat toiminnot käyttävät API-avaimen käyttäjän jäsenyyksi�
 
 Käytä sen Loomio-käyttäjätilin API-avainta, joka suorittaa toiminnot. Erillinen bottitili on hyödyllinen, kun integraatiota ei pidä kutsua kyselyihin tai sen ei pidä saada ilmoituksia.
 
-Kirjautuneet käyttäjät löytävät API-avaimensa ja ryhmien tunnukset [API-käyttöoikeuksien sivulta](/profile/api_access).
+Kun olet kirjautunut sisään, löydät API-avaimesi ja ryhmien tunnukset [API-käyttöoikeuksien sivulta](/settings/api) (kohdasta **Käyttäjäasetukset → API-käyttöoikeudet**).
 
 Lähetä API-avain `Authorization: Bearer` -otsakkeessa. Kyselymerkkijonoissa olevat API-avaimet hylätään, koska URL-osoitteet voivat tallentua välityspalvelimiin ja käyttölokeihin.
 

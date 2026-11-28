@@ -1,16 +1,16 @@
 ---
 title: Visão geral rápida
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: 3f9560f4f2f09912
   tabs: 39fc0abef1cd2d72
   sidebar: 4ca0454e676872ca
-  user-settings: a692e73ef520c4c2
+  user-settings: a3a5ae0708fc0708
   notifications: 526b0762dcb93750
   what-to-do-next: 11dce04a938e9ff0
   mobile-navigation: dadfacfd81c49317
@@ -81,11 +81,11 @@ Use a barra lateral para alternar entre **Todos os grupos**, seus grupos e subgr
 
 ### Configurações do usuário
 
-Selecione seu nome na barra lateral para abrir seu menu de usuário.
+Selecione seu nome na barra lateral para abrir **Configurações do usuário**.
 
 ![](user_settings_sidebar.png)
 
-Nesse menu, você pode editar seu perfil, alterar as configurações de notificação, escolher um tema, gerenciar sua conta e sair.
+Nas configurações do usuário, você pode editar seu perfil, alterar as configurações de notificação, escolher um tema (Claro, Escuro ou Sistema operacional), gerenciar sua senha, chaves de acesso e acesso à API, mesclar contas, sair ou desativar e excluir sua conta.
 
 <!-- translation-section: notifications -->
 

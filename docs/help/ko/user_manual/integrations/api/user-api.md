@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 2d91e17b37de30b4
+  introduction: f9641d78437bfb3c
   request-bodies: 0ec99fc25454f511
   endpoint-summary: faaeafa590fb56e0
   pagination: 4171ca78df07d4fe
@@ -76,7 +76,7 @@ sections:
   http-delivery: 3af2574b0496e7b8
   payload-formats: ca728b0ef542305c
 generated:
-  introduction: bd442a85cc1ec804
+  introduction: f5445de2e7ea13d1
   request-bodies: 0d8319918d89fc23
   endpoint-summary: 357e4bdea3dc211b
   pagination: d6c2609f77234082
@@ -156,8 +156,8 @@ title_source: c23fb6526b722360
 title_generated: 325fc2482e1f276b
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+  'on': '2026-11-29'
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 needs_review:
   response-size-and-related-records: use "결론" instead of "결과" for "outcome"
@@ -175,7 +175,7 @@ needs_review:
 
 작업을 수행할 Loomio 사용자 계정의 API 키를 사용하세요. 연동 계정이 투표에 초대되거나 알림을 받지 않아야 하는 경우에는 전용 봇 계정이 유용합니다.
 
-로그인한 사용자는 [API 접근 페이지](/profile/api_access)에서 API 키와 그룹 ID를 확인할 수 있습니다.
+로그인한 사용자는 [API 접근 페이지](/settings/api)(**사용자 설정 → API 접근**)에서 API 키와 그룹 ID를 확인할 수 있습니다.
 
 API 키는 `Authorization: Bearer` 헤더로 보내세요. URL이 프록시나 접근 로그에 기록될 수 있으므로 쿼리 문자열에 포함된 API 키는 거부됩니다.
 

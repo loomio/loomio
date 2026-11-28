@@ -1,13 +1,13 @@
 ---
 title: Inloggen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -16,7 +16,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: 00ea624ae1c523d5
-  sign-in-with-a-passkey: 2db48fb09d60f317
+  sign-in-with-a-passkey: 578fb44da759a11e
   sign-in-with-email-and-password: 2fdb071a4b843d1b
   get-a-sign-in-code: 35ee70c6deb16c2c
   create-an-account: 47229193de9f7c01
@@ -41,7 +41,7 @@ Op Loomio.com kun je inloggen met een passkey, je e-mailadres en wachtwoord, een
 
 Selecteer **Gebruik een passkey**—je hoeft niet eerst een e-mailadres in te voeren. Je browser of apparaat toont je beschikbare Loomio-passkeys en vraagt je er een te ontgrendelen met je schermvergrendeling, vingerafdruk, gezichtsherkenning, pincode of beveiligingssleutel.
 
-Je kunt vanuit je profiel passkeys toevoegen, een naam geven en verwijderen. Voor de veiligheid kan Loomio je vragen opnieuw in te loggen voordat je ze wijzigt. Geef elke passkey een duidelijke naam, zoals “Werklaptop” of “Telefoon”. Passkeys zijn gekoppeld aan de Loomio-site waarop je ze hebt aangemaakt en kunnen via je apparaat of wachtwoordmanager tussen apparaten worden gesynchroniseerd.
+Je kunt onder **Gebruikersinstellingen → Passkeys** passkeys toevoegen, een naam geven en verwijderen. Voor de veiligheid kan Loomio je vragen opnieuw in te loggen voordat je ze wijzigt. Geef elke passkey een duidelijke naam, zoals “Werklaptop” of “Telefoon”. Passkeys zijn gekoppeld aan de Loomio-site waarop je ze hebt aangemaakt en kunnen via je apparaat of wachtwoordmanager tussen apparaten worden gesynchroniseerd.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

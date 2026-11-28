@@ -1,18 +1,18 @@
 ---
 title: Unisci account
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: af1143e319e5c159
-  start-the-merge: cce19c074ed39bd2
+  start-the-merge: f8a8bd623c305c8e
   verify-the-account-you-want-to-keep: 91b3f48018f29232
   what-happens-after-the-merge: 8f11915429c2dd3e
 title_source: 3f284252b3814ab3
@@ -40,7 +40,7 @@ Devi poter accedere a entrambi gli account e all'indirizzo email dell'account da
 ## Avvia l'unione
 
 1. Accedi all'**account da dismettere**.
-2. Apri la barra laterale, seleziona il tuo nome e seleziona **Modifica profilo**.
+2. Apri la barra laterale e seleziona il tuo nome per aprire **Impostazioni utente**.
 3. Seleziona **Unisci account**.
 
 ![Le azioni del profilo con Unisci account evidenziato](merge_accounts_profile.png)

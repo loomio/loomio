@@ -1,36 +1,36 @@
 ---
 title: Ilmoitukset
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
   notifications-in-loomio: 1915d057118187bc
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 387d45e173b95706
+  choose-your-catch-up-schedule: 7a11cfd6a1a62977
   mark-a-catch-up-as-read: a1b0ec5366219ac4
-  group-and-thread-notification-settings: 67cc4708e63cf8a8
+  group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: a50304c78d15d13e
   thread-notification-settings: cc8d337159dd4334
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: 885d1219d27f0f7a
+  turn-off-external-notifications: bb3678139fd1f4ab
 generated:
   introduction: 669ebd013e5728a6
   two-ways-to-begin: 38d290c344780b47
   notifications-in-loomio: 5c81cfc13e9604e8
   catch-up: 0e93c71043919502
-  choose-your-catch-up-schedule: 522a7786c28b4b5d
+  choose-your-catch-up-schedule: 96d5cf442fd85288
   mark-a-catch-up-as-read: a0829319e7ac13fc
-  group-and-thread-notification-settings: 0f4d9ca71bb2ef4f
+  group-and-thread-notification-settings: 168836c6d5eb1fba
   group-notification-settings: b1ea95146ae61220
   thread-notification-settings: d6cef26d2d343392
   email-delivery: fa9a74126c813251
   enable-mobile-notifications-with-web-push: a0fd2ca8d4dea73e
-  turn-off-external-notifications: f4d8def751fd1021
+  turn-off-external-notifications: f8a04828ac3f7eb4
 title_source: 788011833a5a0f22
 title_generated: 0fedd323441839c8
 needs_review:
@@ -98,7 +98,7 @@ Loomio ei lähetä sähköpostikoostetta, jos kyseiseltä ajanjaksolta ei ole n�
 
 ### Valitse sähköpostikoosteen aikataulu
 
-Avaa käyttäjävalikosta **Ilmoitusasetukset** ja valitse, kuinka usein saat sähköpostikoosteen.
+Avaa **Käyttäjäasetukset** valitsemalla nimesi sivupalkista ja valitse sitten **Ilmoitusasetukset**, jotta voit valita, kuinka usein saat sähköpostikoosteen.
 
 Sähköpostikoosteen **Lopeta tilaus** -linkistä voit muuttaa sähköpostikoosteiden aikataulua tai lopettaa ne kirjautumatta sisään. Kirjaudu Loomioon avataksesi koko **Ilmoitusasetukset**-sivun.
 
@@ -129,7 +129,7 @@ Sähköpostikooste sisältää useita keskusteluja, joten älä vastaa siihen. A
 
 Voit valita, kuinka tarkasti seuraat kutakin ryhmää ja ketjua. Nämä asetukset ovat henkilökohtaisia, eivätkä ryhmän ylläpitäjät voi muuttaa niitä.
 
-Muuta uusien ryhmien oletusasetuksia avaamalla käyttäjävalikosta **Ilmoitusasetukset**. Voit myös muuttaa minkä tahansa ryhmän tai ketjun asetuksia oletuksesta poikkeaviksi. Ketjun oma asetus vaikuttaa vain kyseiseen ketjuun, ei ryhmän muihin ketjuihin.
+Muuta uusien ryhmien oletusasetuksia kohdassa **Käyttäjäasetukset → Ilmoitusasetukset**. Voit myös muuttaa minkä tahansa ryhmän tai ketjun asetuksia oletuksesta poikkeaviksi. Ketjun oma asetus vaikuttaa vain kyseiseen ketjuun, ei ryhmän muihin ketjuihin.
 
 <!-- translation-section: group-notification-settings -->
 
@@ -205,7 +205,7 @@ Kun push-ilmoitukset on otettu käyttöön vähintään yhdessä selaimessa, ryh
 
 ## Poista ulkoiset ilmoitukset käytöstä
 
-Jos haluat lopettaa ryhmien ja ketjujen toiminnasta lähetettävät sähköposti- ja push-ilmoitukset, avaa käyttäjävalikosta **Ilmoitusasetukset**. Valitse sähköpostikoosteen asetukseksi **Ei koskaan** ja valitse sitten **Ei sähköposti-päivityksiä** ja **Ei push-päivityksiä**. Ilmoitukset ja toiminta ovat edelleen nähtävissä aina, kun avaat Loomion.
+Jos haluat lopettaa ryhmien ja ketjujen toiminnasta lähetettävät sähköposti- ja push-ilmoitukset, avaa **Käyttäjäasetukset → Ilmoitusasetukset**. Valitse sähköpostikoosteen asetukseksi **Ei koskaan** ja valitse sitten **Ei sähköposti-päivityksiä** ja **Ei push-päivityksiä**. Ilmoitukset ja toiminta ovat edelleen nähtävissä aina, kun avaat Loomion.
 
 ![Valitse sähköpostikoosteen asetukseksi Ei koskaan](turn_off_all_emails_1.png)
 

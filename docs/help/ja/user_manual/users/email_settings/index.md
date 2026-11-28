@@ -1,36 +1,36 @@
 ---
 title: 通知
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
   notifications-in-loomio: 1915d057118187bc
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 387d45e173b95706
+  choose-your-catch-up-schedule: 7a11cfd6a1a62977
   mark-a-catch-up-as-read: a1b0ec5366219ac4
-  group-and-thread-notification-settings: 67cc4708e63cf8a8
+  group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: a50304c78d15d13e
   thread-notification-settings: cc8d337159dd4334
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: 885d1219d27f0f7a
+  turn-off-external-notifications: bb3678139fd1f4ab
 generated:
   introduction: 0fdbc6d7e6100ad2
   two-ways-to-begin: f4dd9f1ad0719125
   notifications-in-loomio: 37e41cd8456f3d27
   catch-up: 96ed2fa605108d3b
-  choose-your-catch-up-schedule: '09593aeb6b388f8f'
+  choose-your-catch-up-schedule: 0ccb674d65e33bda
   mark-a-catch-up-as-read: ef14b56bd3152114
-  group-and-thread-notification-settings: 4b94156f9fce1cd1
+  group-and-thread-notification-settings: 3f46b0a0e7c044f3
   group-notification-settings: 9f6026460139b658
   thread-notification-settings: 8210fcb4c08aaa7f
   email-delivery: cb3f117c10aad947
   enable-mobile-notifications-with-web-push: bc2d16643421f88d
-  turn-off-external-notifications: 69536fd9ceda617c
+  turn-off-external-notifications: c46b0c24da7a267d
 title_source: 788011833a5a0f22
 title_generated: 4b6ded8a7f181397
 ---
@@ -96,7 +96,7 @@ Loomioの更新をすべてまとめて受け取りたい場合は、1日1回の
 
 ### まとめメールの配信スケジュールを選ぶ
 
-ユーザーメニューから**通知設定**を開き、まとめメールを受け取る頻度を選びます。
+サイドバーで自分の名前を選択して**ユーザー設定**を開き、**通知設定**を選択して、まとめメールを受け取る頻度を選びます。
 
 まとめメールの**購読を解除する**リンクから、サインインせずにまとめメールの配信を変更したり停止したりできます。すべての設定を含む**通知設定**ページを開くには、Loomioにサインインしてください。
 
@@ -127,7 +127,7 @@ Loomioは、プロフィールに設定されたタイムゾーンに合わせ�
 
 グループやスレッドごとに、どの程度詳しく更新を受け取るかを選べます。これらは個人の設定であり、グループの管理者は変更できません。
 
-新しく参加するグループに適用する初期設定は、ユーザーメニューの**通知設定**から変更できます。グループやスレッドごとに、初期設定とは異なる設定を指定することもできます。スレッドに個別の設定を指定しても、そのスレッドにだけ適用され、グループの他のスレッドには影響しません。
+新しく参加するグループに適用する初期設定は、**ユーザー設定 → 通知設定**から変更できます。グループやスレッドごとに、初期設定とは異なる設定を指定することもできます。スレッドに個別の設定を指定しても、そのスレッドにだけ適用され、グループの他のスレッドには影響しません。
 
 <!-- translation-section: group-notification-settings -->
 
@@ -203,7 +203,7 @@ iPhoneやiPadでは、次の手順で操作します。
 
 ## 外部への通知を停止する
 
-グループやスレッドのアクティビティについてメールとプッシュ通知を停止するには、ユーザーメニューから**通知設定**を開きます。まとめメールを**一度もない**に設定し、**メールによる更新はありません**と**プッシュアップデートなし**を選びます。通知とアクティビティは、引き続きLoomioを開いて確認できます。
+グループやスレッドのアクティビティについてメールとプッシュ通知を停止するには、**ユーザー設定 → 通知設定**を開きます。まとめメールを**一度もない**に設定し、**メールによる更新はありません**と**プッシュアップデートなし**を選びます。通知とアクティビティは、引き続きLoomioを開いて確認できます。
 
 ![まとめメールを「一度もない」に設定する](turn_off_all_emails_1.png)
 

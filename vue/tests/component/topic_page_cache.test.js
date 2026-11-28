@@ -34,6 +34,7 @@ function mountPage() {
       VMain: {template: '<main><slot /></main>'},
       VContainer: {template: '<div><slot /></div>'},
       VSheet: {template: '<div><slot /></div>'},
+      VBtnGroup: {template: '<div><slot /></div>'},
       VBtn: {template: '<button @click="$emit(\'click\')"><slot /></button>'}
     }
   }});
@@ -152,15 +153,22 @@ describe('cached thread navigation', () => {
     expect(mocks.emit).not.toHaveBeenCalled();
   });
 
-  it('jumps to cached latest activity without waiting for a refresh', async () => {
+  it('jumps to cached latest activity and hides once context scrolls out of view', async () => {
     mocks.records.topicItems.collection.insert(item(40));
     mountPage();
     await nextTick();
-    await wrapper.find('.topic-page__latest button').trigger('click');
+    expect(wrapper.find('.topic-page__jump-unread').exists()).toBe(true);
+    await wrapper.find('.topic-page__jump-latest').trigger('click');
     await nextTick();
     expect(mocks.scroll).toHaveBeenCalledWith('.sequenceId-40');
     const visibleKeys = mocks.on.mock.calls.find(([name]) => name === 'visibleKeys')[1];
-    visibleKeys(['00040']);
+    visibleKeys(['00010']);
+    await nextTick();
+    expect(wrapper.find('.topic-page__latest').exists()).toBe(false);
+    visibleKeys(['00000']);
+    await nextTick();
+    expect(wrapper.find('.topic-page__latest').exists()).toBe(true);
+    visibleKeys(['00000', '00040']);
     await nextTick();
     expect(wrapper.find('.topic-page__latest').exists()).toBe(false);
   });
@@ -171,7 +179,7 @@ describe('cached thread navigation', () => {
     topic.ranges = [[0, 45]];
     topic.lastSequenceId = () => 45;
     mocks.records.topicItems.collection.insert(item(45));
-    await wrapper.find('.topic-page__latest button').trigger('click');
+    await wrapper.find('.topic-page__jump-latest').trigger('click');
     await nextTick();
     expect(mocks.scroll).toHaveBeenCalledWith('.sequenceId-45');
     expect(mocks.fetch).toHaveBeenCalledWith({params: expect.objectContaining({sequence_id_lte: 45})});

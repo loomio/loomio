@@ -1,16 +1,16 @@
 ---
 title: Visite rapide
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: 20c5a2628e5a6112
   tabs: b039559c59474b71
   sidebar: 20a8db3f7c13cfc8
-  user-settings: 9f46d9e2dd7c8b7d
+  user-settings: 17ed26cd3e9ca089
   notifications: 45089b5387cbf82a
   what-to-do-next: 213b0f6a819f21c8
   mobile-navigation: f26bb03484273713
@@ -81,11 +81,11 @@ Utilisez la barre latérale pour passer de **Tous les groupes** à vos groupes e
 
 ### Paramètres utilisateur
 
-Sélectionnez votre nom dans la barre latérale pour ouvrir votre menu utilisateur.
+Sélectionnez votre nom dans la barre latérale pour ouvrir les **Paramètres utilisateur**.
 
 ![](user_settings_sidebar.png)
 
-Depuis ce menu, vous pouvez modifier votre profil, changer les paramètres de notification, choisir un thème, gérer votre compte et vous déconnecter.
+Depuis les paramètres utilisateur, vous pouvez modifier votre profil, changer les paramètres de notification, choisir un thème (clair, sombre ou système), gérer votre mot de passe, vos clés d’accès et votre accès à l’API, fusionner des comptes, vous déconnecter, ou désactiver et supprimer votre compte.
 
 <!-- translation-section: notifications -->
 

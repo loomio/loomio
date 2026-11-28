@@ -757,6 +757,7 @@ da:
     dark_blue: Mørkeblå
     whats_new: Hvad er nyt?
     mobile_app_settings: Mobilindstillinger
+    os: OS
   membership_card:
     group_members: Gruppemedlemmer
     poll_members: "%{pollType} medlemmer"
@@ -3383,6 +3384,7 @@ da:
     export_data_description: Download en kopi af denne gruppes tråde, afstemninger, kommentarer og medlemmer.
     leave_group_description: Meld dig ud af denne gruppe, og stop med at modtage notifikationer.
     destroy_group_description: Planlæg permanent sletning af denne gruppe og dens indhold.
+    email_group_title: Send en e-mail for at starte en tråd
   pagination:
     page_of: Side {page} af {total}
     previous_page: Forrige side
@@ -3418,3 +3420,17 @@ da:
       few_voices_dominate: Få stemmer dominerer
       unclear_who_decides: Uklart hvem der beslutter
       voting_without_discussion: Afstemning uden nok diskussion
+  user_settings_page:
+    profile_and_preferences: Profil og indstillinger
+    security_and_accounts: Sikkerhed og konti
+    deactivate_or_delete: Deaktiver eller slet
+    edit_profile_description: Opdater dit navn, din e-mail, dit profilbillede, din tidszone og dit sprog.
+    notification_preferences_description: Vælg, hvordan og hvornår du får e-mails og push-notifikationer.
+    mobile_settings_description: Administrer notifikationer og enhedsindstillinger for mobilappen.
+    theme_description: Vælg lys, mørk eller følg din enheds indstilling.
+    change_password_description: Opdater den adgangskode, du bruger til at logge ind.
+    passkeys_description: Log ind hurtigt og sikkert med en adgangsnøgle på din enhed.
+    api_access: API-adgang
+    api_access_description: Se din bruger-API-nøgle og dine gruppe-id'er for at tilslutte agenter og andre værktøjer.
+    merge_accounts_description: Flet en anden Loomio-konto ind i denne.
+    sign_out_description: Log ud af Loomio på denne enhed.

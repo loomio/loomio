@@ -1,16 +1,16 @@
 ---
 title: Короткий огляд
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: e43bd929fc93332d
   tabs: 0c25ed62b99c9036
   sidebar: 5c8c9c95db85a647
-  user-settings: 6d8f8e227c27fdce
+  user-settings: 56f6b5ba0aa2cff3
   notifications: 85ba917fa2a05d0a
   what-to-do-next: 5705902131c9d268
   mobile-navigation: 58e39d93b54e0427
@@ -81,11 +81,11 @@ title_generated: 2b2911f0e555f6fd
 
 ### Налаштування користувача
 
-Натисніть своє ім’я на бічній панелі, щоб відкрити меню користувача.
+Виберіть своє ім’я на бічній панелі, щоб відкрити **Налаштування користувача**.
 
 ![](user_settings_sidebar.png)
 
-У цьому меню ви можете редагувати свій профіль, змінювати налаштування сповіщень, вибирати тему, керувати своїм обліковим записом та виходити з нього.
+У налаштуваннях користувача ви можете редагувати свій профіль, змінювати налаштування сповіщень, вибирати тему (світлу, темну або системну), керувати паролем, ключами доступу та доступом до API, об’єднувати облікові записи, виходити зі свого облікового запису, а також деактивувати та видаляти його.
 
 <!-- translation-section: notifications -->
 

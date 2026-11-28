@@ -10,7 +10,7 @@ Group operations use the memberships and group permissions of the API-key user. 
 
 Use the API key from the Loomio user account that will perform the actions. A dedicated bot account is useful when an integration should not be invited to polls or receive notifications.
 
-Signed-in users can find their API key and group IDs on the [API access page](/profile/api_access).
+Signed-in users can find their API key and group IDs on the [API access page](/settings/api) (under **User settings → API access**).
 
 Send the API key in an `Authorization: Bearer` header. API keys in query strings are rejected because URLs can be recorded by proxies and access logs.
 

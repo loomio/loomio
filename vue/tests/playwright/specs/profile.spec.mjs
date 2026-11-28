@@ -6,10 +6,9 @@ const userPage = page => page.locator('.user-page__content');
 const groups = page => page.locator('.user-page__groups');
 const signInModal = page => page.locator('.auth-modal');
 
-async function openOwnProfile(page) {
+async function openOwnSettings(page) {
   await ensureSidebar(page);
   await page.locator('.sidebar__user-dropdown').click();
-  await page.locator('.user-dropdown__list-item-button--profile').click();
 }
 
 test('updates a profile', async ({ page, flash }) => {
@@ -54,7 +53,7 @@ test.describe('a user page', () => {
 test.describe('changing a password', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/dev/setup_discussion');
-    await openOwnProfile(page);
+    await openOwnSettings(page);
     await page.locator('.user-page__change_password').click();
   });
 
@@ -82,7 +81,7 @@ test.describe('changing a password', () => {
 
 test('deleting the account signs you out', async ({ page }) => {
   await page.goto('/dev/setup_group_with_multiple_coordinators');
-  await openOwnProfile(page);
+  await openOwnSettings(page);
   await page.locator('.user-page__redact_user').click();
   await page.locator('.confirm-modal__submit').click();
   await expect(signInModal(page)).toContainText('Sign in to Loomio');
@@ -99,7 +98,7 @@ test.describe('merging accounts', () => {
 
   test('sending the verification email signs you out', async ({ page }) => {
     await page.goto('/dev/setup_discussion');
-    await page.goto('/profile');
+    await page.goto('/settings');
     await page.locator('.user-page__merge_accounts').click();
     const modal = page.locator('.merge-accounts-modal');
     await modal.locator('.merge-accounts-modal__destination-email input').fill('jennifer@example.com');

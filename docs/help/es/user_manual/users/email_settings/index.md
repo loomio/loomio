@@ -1,36 +1,36 @@
 ---
 title: Notificaciones
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
   notifications-in-loomio: 1915d057118187bc
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 387d45e173b95706
+  choose-your-catch-up-schedule: 7a11cfd6a1a62977
   mark-a-catch-up-as-read: a1b0ec5366219ac4
-  group-and-thread-notification-settings: 67cc4708e63cf8a8
+  group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: a50304c78d15d13e
   thread-notification-settings: cc8d337159dd4334
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: 885d1219d27f0f7a
+  turn-off-external-notifications: bb3678139fd1f4ab
 generated:
   introduction: 43e9fc5deb7cd095
   two-ways-to-begin: 0e5911589685a2e2
   notifications-in-loomio: 41a784a541cc780c
   catch-up: 98db80e2c4b41185
-  choose-your-catch-up-schedule: 61bed47155f8cf00
+  choose-your-catch-up-schedule: b003bc4c609a85a2
   mark-a-catch-up-as-read: b826156ab22f2750
-  group-and-thread-notification-settings: de6db0d6624db9c0
+  group-and-thread-notification-settings: 056062a663ac57c3
   group-notification-settings: d6a7822e764c44fd
   thread-notification-settings: 7f43031484aa06dc
   email-delivery: c1eeea41bbd0d524
   enable-mobile-notifications-with-web-push: fa3c36e380bf5e83
-  turn-off-external-notifications: 29dfad668a9d1dab
+  turn-off-external-notifications: af07b0c7869eb198
 title_source: 788011833a5a0f22
 title_generated: 80dade6fab6f9387
 ---
@@ -96,7 +96,7 @@ Loomio no envía un correo de resumen cuando no hay notificaciones sin ver ni hi
 
 ### Elige la frecuencia de tu correo de resumen
 
-Abre **Ajustes de notificación** desde tu menú de usuario para elegir con qué frecuencia recibes un correo de resumen.
+Abre **Configuración de usuario** seleccionando tu nombre en la barra lateral y después selecciona **Ajustes de notificación** para elegir con qué frecuencia recibes un correo de resumen.
 
 El enlace **Cancelar suscripción** de un correo de resumen te permite cambiar o detener los correos de resumen sin iniciar sesión. Inicia sesión en Loomio para abrir la página completa de **Ajustes de notificación**.
 
@@ -127,7 +127,7 @@ Un correo de resumen abarca varias discusiones, así que no respondas a él. Abr
 
 Tú eliges con qué detalle seguir cada grupo e hilo. Estos ajustes son tuyos; los administradores del grupo no pueden cambiarlos.
 
-Cambia tus ajustes predeterminados para los grupos nuevos desde **Ajustes de notificación** en tu menú de usuario. También puedes establecer un ajuste distinto para cualquier grupo o hilo. Un ajuste específico de un hilo solo se aplica a ese hilo y no afecta al resto de su grupo.
+Cambia tus ajustes predeterminados para los grupos nuevos en **Configuración de usuario → Ajustes de notificación**. También puedes establecer un ajuste distinto para cualquier grupo o hilo. Un ajuste específico de un hilo solo se aplica a ese hilo y no afecta al resto del grupo al que pertenece.
 
 <!-- translation-section: group-notification-settings -->
 
@@ -203,7 +203,7 @@ Una vez que push esté activado en al menos un navegador, los formularios de not
 
 ## Desactiva las notificaciones externas
 
-Para dejar de recibir notificaciones por correo electrónico y push sobre la actividad de grupos e hilos, abre **Ajustes de notificación** desde tu menú de usuario. Configura el correo de resumen en **Nunca** y después elige **No hay actualizaciones por correo electrónico** y **Sin actualizaciones push**. Las notificaciones y la actividad siguen disponibles siempre que abres Loomio.
+Para dejar de recibir notificaciones por correo electrónico y push sobre la actividad de grupos e hilos, abre **Configuración de usuario → Ajustes de notificación**. Configura el correo de resumen en **Nunca** y después elige **No hay actualizaciones por correo electrónico** y **Sin actualizaciones push**. Las notificaciones y la actividad siguen disponibles siempre que abres Loomio.
 
 ![Configura el correo de resumen en Nunca](turn_off_all_emails_1.png)
 

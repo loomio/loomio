@@ -1,18 +1,18 @@
 ---
 title: Mesclar contas
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 28a86d23225725b9
-  start-the-merge: e299a79ff257fd69
+  start-the-merge: 57da835703dc85e6
   verify-the-account-you-want-to-keep: 9edcb57156b8bcc4
   what-happens-after-the-merge: dc8422d5d0e36f16
 title_source: 3f284252b3814ab3
@@ -40,7 +40,7 @@ Você precisa ter acesso às duas contas e ao endereço de e-mail da conta a man
 ## Inicie a mescla
 
 1. Entre na **conta a desativar**.
-2. Abra a barra lateral, selecione seu nome e selecione **Editar perfil**.
+2. Abra a barra lateral e selecione seu nome para abrir **Configurações do usuário**.
 3. Selecione **Mesclar contas**.
 
 ![As ações do perfil com Mesclar contas em destaque](merge_accounts_profile.png)

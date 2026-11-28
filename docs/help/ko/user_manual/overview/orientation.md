@@ -4,7 +4,7 @@ sections:
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   mobile-navigation: 2be6c40d260c3dd1
   what-to-do-next: 2946260092e30e4e
@@ -14,7 +14,7 @@ generated:
   group-page: f3daea3944d16fc0
   tabs: 5dbfd85c94f36ce0
   sidebar: 0cc35edadf9fbef6
-  user-settings: f33eea2adc693a0f
+  user-settings: 59b118dcbe610285
   notifications: cf9654de39abcde2
   mobile-navigation: b265d4c04c7bc6cd
   what-to-do-next: 6c44855e55414e6a
@@ -22,11 +22,11 @@ generated:
 title: 둘러보기
 title_source: c41a33370cd580dd
 title_generated: 1d71c370510428ee
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 ---
 
 <!-- translation-section: introduction -->
@@ -81,11 +81,11 @@ translated:
 
 ### 사용자 설정
 
-사이드바에서 이름을 선택하면 사용자 메뉴가 열립니다.
+사이드바에서 이름을 선택하면 **사용자 설정**이 열립니다.
 
 ![](user_settings_sidebar.png)
 
-이 메뉴에서 프로필 편집, 알림 설정 변경, 테마 선택, 계정 관리, 로그아웃을 할 수 있습니다.
+사용자 설정에서 프로필 편집, 알림 설정 변경, 테마 선택(라이트, 다크 또는 OS), 비밀번호·패스키·API 접근 관리, 계정 병합, 로그아웃, 계정 비활성화 및 삭제를 할 수 있습니다.
 
 <!-- translation-section: notifications -->
 

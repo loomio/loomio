@@ -760,6 +760,7 @@ zh_CN:
     outcomes: 结论
     whats_new: 什么是新的
     mobile_app_settings: 移动设置
+    os: 跟随系统
   membership_card:
     group_members: 团队成员
     discussion_members: 讨论成员
@@ -3295,6 +3296,7 @@ zh_CN:
     export_data_description: 下载此群组的帖子、投票、评论和成员数据副本。
     leave_group_description: 退出此群组并停止接收通知。
     destroy_group_description: 安排永久删除此群组及其内容。
+    email_group_title: 发送邮件发起帖子
   pagination:
     page_of: 第 {page} 页，共 {total} 页
     previous_page: 上一页
@@ -3330,3 +3332,17 @@ zh_CN:
       few_voices_dominate: 少数人主导讨论
       unclear_who_decides: 不清楚由谁做决定
       voting_without_discussion: 讨论不充分就投票
+  user_settings_page:
+    profile_and_preferences: 个人资料与偏好设置
+    security_and_accounts: 安全与账号
+    deactivate_or_delete: 停用或删除
+    edit_profile_description: 更新姓名、邮箱、头像、时区和语言。
+    notification_preferences_description: 选择接收邮件和推送通知的方式与时间。
+    mobile_settings_description: 管理移动应用的通知和设备设置。
+    theme_description: 选择浅色、深色或跟随设备设置。
+    change_password_description: 更新登录密码。
+    passkeys_description: 使用设备上的通行密钥快速、安全地登录。
+    api_access: API 访问
+    api_access_description: 查看用户 API 密钥和群组 ID，以连接智能体和其他工具。
+    merge_accounts_description: 将另一个 Loomio 账号合并到当前账号。
+    sign_out_description: 在此设备上登出 Loomio。

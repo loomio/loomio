@@ -757,6 +757,7 @@ sl:
     dark_blue: Temno modra
     whats_new: Kaj je novega
     mobile_app_settings: Nastavitve za mobilne naprave
+    os: OS
   membership_card:
     group_members: Člani skupine
     poll_members: "%{pollType} članov"
@@ -3371,6 +3372,7 @@ sl:
     leave_group_description: Zapustite to skupino in prenehajte prejemati obvestila.
     destroy_group_description: Načrtujte trajni izbris te skupine in njene vsebine.
     change_volume_description: Izbira pogostosti prejemanja e-poštnih in potisnih obvestil iz te skupine.
+    email_group_title: Pošljite e-pošto za začetek niti
   pagination:
     page_of: Stran {page} od {total}
     previous_page: Prejšnja stran
@@ -3406,3 +3408,17 @@ sl:
       unclear_who_decides: Ni jasno, kdo odloča
       voting_without_discussion: Glasovanje brez dovolj razprave
     pain_points_hint: Izbira največ 2
+  user_settings_page:
+    profile_and_preferences: Profil in nastavitve
+    security_and_accounts: Varnost in računi
+    deactivate_or_delete: Deaktivacija ali izbris
+    edit_profile_description: Posodobite ime, e-poštni naslov, profilno sliko, časovni pas in jezik.
+    mobile_settings_description: Uredite nastavitve obvestil in naprave za mobilno aplikacijo.
+    change_password_description: Posodobite geslo za prijavo.
+    passkeys_description: Prijavite se hitro in varno s ključem za dostop v svoji napravi.
+    api_access: Dostop do API-ja
+    api_access_description: Oglejte si svoj uporabniški ključ API in ID-je skupin za povezavo agentov in drugih orodij.
+    merge_accounts_description: Združite drug račun Loomio s tem računom.
+    sign_out_description: Odjavite se iz Loomia v tej napravi.
+    notification_preferences_description: Izbira načina in časa prejemanja e-poštnih in potisnih obvestil.
+    theme_description: Izbira svetle ali temne teme ali prilagoditve nastavitvi naprave.

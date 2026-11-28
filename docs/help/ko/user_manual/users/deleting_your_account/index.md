@@ -2,19 +2,19 @@
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: '008695a62b8f9431'
+  to-delete-your-account-entirely: 8aba942cfc42fc34
 generated:
   introduction: 021c175470e9fbe3
   what-does-delete-account-mean: f3d78a00381d7430
-  to-delete-your-account-entirely: 1e71522d24c68687
+  to-delete-your-account-entirely: 4b3772d86650ad0c
 title: 계정 삭제
 title_source: 26a117d6f45e95e8
 title_generated: '07051913f67d3a7e'
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  'on': '2026-11-29'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,11 +43,11 @@ Loomio의 데이터 처리 방식에 관한 자세한 내용은 [개인정보 �
 ## 계정을 완전히 삭제하는 방법
 
 1. Loomio에 로그인하세요.
-2. 사이드바에서 이름을 선택하여 사용자 메뉴를 연 다음 **프로필 수정**을 선택하세요. 사이드바가 닫혀 있으면 메뉴 버튼(**☰**)으로 여세요.
+2. 사이드바에서 이름을 선택하여 **사용자 설정**을 여세요. 사이드바가 닫혀 있으면 메뉴 버튼(**☰**)으로 여세요.
 
 ![](profile_edit.png#width-50)
 
-3. 페이지 맨 아래로 스크롤한 다음 **계정 삭제**를 선택하세요.
+3. **비활성화 또는 삭제**에서 **계정 삭제**를 선택하세요.
 
 ![](delete_user.png)
 

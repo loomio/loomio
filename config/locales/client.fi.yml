@@ -757,6 +757,7 @@ fi:
     dark_blue: Tummansininen
     whats_new: Mitä uutta
     mobile_app_settings: Mobiiliasetukset
+    os: Käyttöjärjestelmä
   membership_card:
     group_members: Ryhmän jäsenet
     poll_members: "%{pollType} jäsentä"
@@ -3371,6 +3372,7 @@ fi:
     leave_group_description: Poistu ryhmästä ja lopeta sen ilmoitusten vastaanottaminen.
     destroy_group_description: Ajasta ryhmän ja sen sisällön pysyvä poisto.
     subtitle: Ryhmän vaihtoehdot
+    email_group_title: Aloita ketju lähettämällä sähköposti
   pagination:
     page_of: Sivu {page}/{total}
     previous_page: Edellinen sivu
@@ -3406,3 +3408,17 @@ fi:
       few_voices_dominate: Muutaman ääni hallitsee
       unclear_who_decides: Epäselvää, kuka päättää
       voting_without_discussion: Äänestetään ilman riittävää keskustelua
+  user_settings_page:
+    profile_and_preferences: Profiili ja asetukset
+    security_and_accounts: Tietoturva ja tilit
+    deactivate_or_delete: Poista käytöstä tai poista kokonaan
+    edit_profile_description: Päivitä nimesi, sähköpostisi, profiilikuvasi, aikavyöhykkeesi ja kielesi.
+    notification_preferences_description: Valitse, miten ja milloin saat sähköposti- ja push-ilmoituksia.
+    mobile_settings_description: Hallitse mobiilisovelluksen ilmoitus- ja laiteasetuksia.
+    theme_description: Valitse vaalea tai tumma teema tai käytä laitteesi asetusta.
+    change_password_description: Päivitä kirjautumiseen käyttämäsi salasana.
+    passkeys_description: Kirjaudu nopeasti ja turvallisesti laitteesi pääsyavaimella.
+    api_access: API-käyttö
+    api_access_description: Katso käyttäjäsi API-avain ja ryhmien tunnisteet, joilla yhdistät agentteja ja muita työkaluja.
+    merge_accounts_description: Yhdistä toinen Loomio-tili tähän tiliin.
+    sign_out_description: Kirjaudu ulos Loomiosta tällä laitteella.

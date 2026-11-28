@@ -1,16 +1,16 @@
 ---
 title: Kurzer Rundgang
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: a28445e2be052c68
   tabs: 6765a52f8f27db98
   sidebar: 66e08fc21fd1ef68
-  user-settings: addc968c99d05dfe
+  user-settings: 2469346f3aad148b
   notifications: d9b2b36d8caf5b89
   what-to-do-next: 75df598e43c0f218
   mobile-navigation: a2c78f2a8e913e3e
@@ -81,11 +81,11 @@ Wähle **Alle Gruppen** in der Seitenleiste, um deine Arbeit in allen Gruppen zu
 
 ### Benutzereinstellungen
 
-Wähle deinen Namen in der Seitenleiste aus, um dein Benutzermenü zu öffnen.
+Wähle deinen Namen in der Seitenleiste aus, um die **Benutzereinstellungen** zu öffnen.
 
 ![](user_settings_sidebar.png)
 
-Über dieses Menü kannst du dein Profil bearbeiten, Benachrichtigungseinstellungen ändern, ein Design auswählen, dein Konto verwalten und dich abmelden.
+Über die Benutzereinstellungen kannst du dein Profil bearbeiten, Benachrichtigungseinstellungen ändern, ein Design auswählen (Hell, Dunkel oder Betriebssystem), dein Passwort, deine Passkeys und deinen API-Zugriff verwalten, Konten zusammenführen, dich abmelden oder dein Konto deaktivieren und löschen.
 
 <!-- translation-section: notifications -->
 

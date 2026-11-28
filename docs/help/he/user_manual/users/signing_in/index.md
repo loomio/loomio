@@ -1,13 +1,13 @@
 ---
 title: כניסה למערכת
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -16,7 +16,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: 9385d94894f9ff74
-  sign-in-with-a-passkey: fa50f539493de6c0
+  sign-in-with-a-passkey: 16553f2524275bc1
   sign-in-with-email-and-password: a0bfe47d274714b6
   get-a-sign-in-code: e67230e632fc3b26
   create-an-account: aab66754232565db
@@ -41,7 +41,7 @@ title_generated: de483f49d72b6e0d
 
 יש לבחור **השתמש בסיסמה** — אין צורך להזין כתובת דוא״ל תחילה. הדפדפן או המכשיר מציגים את מפתחות הגישה הזמינים ל-Loomio ומבקשים לפתוח אחד מהם באמצעות נעילת המסך, טביעת אצבע, זיהוי פנים, קוד PIN או מפתח אבטחה.
 
-ניתן להוסיף מפתחות גישה, לתת להם שמות ולהסיר אותם דרך הפרופיל. מטעמי אבטחה, Loomio עשוי לבקש כניסה חוזרת למערכת לפני שינוי מפתחות הגישה. יש לתת לכל מפתח גישה שם ברור, כגון ״מחשב נייד לעבודה״ או ״טלפון״. מפתחות הגישה משויכים לאתר Loomio שבו נוצרו, וייתכן שיסונכרנו בין מכשירים באמצעות המכשיר או מנהל הסיסמאות.
+ניתן להוסיף מפתחות גישה, לתת להם שמות ולהסיר אותם תחת **הגדרות משתמש → מפתחות גישה**. מטעמי אבטחה, Loomio עשוי לבקש כניסה חוזרת למערכת לפני שינוי מפתחות הגישה. יש לתת לכל מפתח גישה שם ברור, כגון ״מחשב נייד לעבודה״ או ״טלפון״. מפתחות הגישה משויכים לאתר Loomio שבו נוצרו, וייתכן שיסונכרנו בין מכשירים באמצעות המכשיר או מנהל הסיסמאות.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

@@ -1,36 +1,36 @@
 ---
 title: התראות
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
   notifications-in-loomio: 1915d057118187bc
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 387d45e173b95706
+  choose-your-catch-up-schedule: 7a11cfd6a1a62977
   mark-a-catch-up-as-read: a1b0ec5366219ac4
-  group-and-thread-notification-settings: 67cc4708e63cf8a8
+  group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: a50304c78d15d13e
   thread-notification-settings: cc8d337159dd4334
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: 885d1219d27f0f7a
+  turn-off-external-notifications: bb3678139fd1f4ab
 generated:
   introduction: 56d591b4f4b90e10
   two-ways-to-begin: 72e12b45a9e0b512
   notifications-in-loomio: f4d134e3906d6fec
   catch-up: d65fd6e892945b8b
-  choose-your-catch-up-schedule: 67d1e560ba9a6345
+  choose-your-catch-up-schedule: a59fa2ced11ba291
   mark-a-catch-up-as-read: 8f90a0ec1d2fed4d
-  group-and-thread-notification-settings: 90cf8a31b45302a6
+  group-and-thread-notification-settings: a06fd9566a5b746e
   group-notification-settings: 32f9133f993e3f58
   thread-notification-settings: 3f681adbf2ff9a81
   email-delivery: 392260454a105bf6
   enable-mobile-notifications-with-web-push: 15a8e37befc18dec
-  turn-off-external-notifications: 5bb07ea4a9dc5bc6
+  turn-off-external-notifications: 31acd3dd6c5f3493
 title_source: 788011833a5a0f22
 title_generated: 95ce388697c4473a
 ---
@@ -96,7 +96,7 @@ Loomio אינה שולחת מייל עדכונים כאשר אין התראות 
 
 ### בחירת תדירות מייל העדכונים
 
-יש לפתוח את **הגדרות התראות** מתפריט המשתמש כדי לקבוע את תדירות קבלת מייל העדכונים.
+יש לפתוח את **הגדרות משתמש** באמצעות בחירת השם בסרגל הצד, ולאחר מכן את **הגדרות התראות** כדי לקבוע את תדירות קבלת מייל העדכונים.
 
 הקישור **ביטול מינוי** במייל עדכונים מאפשר לשנות או להפסיק את מיילי העדכונים ללא כניסה לחשבון. כדי לפתוח את העמוד המלא של **הגדרות התראות**, יש להיכנס לחשבון ב-Loomio.
 
@@ -127,7 +127,7 @@ Loomio שולחת את מייל העדכונים בבוקר לפי אזור הז
 
 ניתן לקבוע את מידת המעקב אחר כל קבוצה ושרשור. אלה הגדרות אישיות; מנהלי הקבוצה אינם יכולים לשנות אותן.
 
-ניתן לשנות את ברירות המחדל לקבוצות חדשות דרך **הגדרות התראות** בתפריט המשתמש. ניתן גם להגדיר חריגה מברירת המחדל לכל קבוצה או שרשור. הגדרה נפרדת לשרשור חלה רק על אותו שרשור ואינה משפיעה על שאר הקבוצה שלו.
+ניתן לשנות את ברירות המחדל לקבוצות חדשות דרך **הגדרות משתמש → הגדרות התראות**. ניתן גם להגדיר חריגה מברירת המחדל לכל קבוצה או שרשור. הגדרה נפרדת לשרשור חלה רק על אותו שרשור ואינה משפיעה על שאר הקבוצה שלו.
 
 <!-- translation-section: group-notification-settings -->
 
@@ -203,7 +203,7 @@ Loomio משתמשת בהתראות דחיפה מהדפדפן לשליחת התר
 
 ## כיבוי התראות חיצוניות
 
-כדי להפסיק התראות דואר אלקטרוני ודחיפה על פעילות בקבוצות ובשרשורים, יש לפתוח את **הגדרות התראות** מתפריט המשתמש. יש להגדיר את תדירות מייל העדכונים ל-**לְעוֹלָם לֹא**, ולאחר מכן לבחור **אין עדכוני דוא"ל** ו-**אין עדכוני דחיפה**. ההתראות והפעילות נשארות זמינות בכל פתיחה של Loomio.
+כדי להפסיק התראות דואר אלקטרוני ודחיפה על פעילות בקבוצות ובשרשורים, יש לפתוח את **הגדרות משתמש → הגדרות התראות**. יש להגדיר את תדירות מייל העדכונים ל-**לְעוֹלָם לֹא**, ולאחר מכן לבחור **אין עדכוני דוא"ל** ו-**אין עדכוני דחיפה**. ההתראות והפעילות נשארות זמינות בכל פתיחה של Loomio.
 
 ![הגדרת תדירות מייל העדכונים ללעולם לא](turn_off_all_emails_1.png)
 

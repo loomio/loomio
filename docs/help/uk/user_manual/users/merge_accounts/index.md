@@ -1,18 +1,18 @@
 ---
 title: Об’єднати облікові записи
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 539af616709b2670
-  start-the-merge: 22b688a023dc83f5
+  start-the-merge: 8add49df43f99f9b
   verify-the-account-you-want-to-keep: b19225f4143dfd4a
   what-happens-after-the-merge: b286f5c3928c1081
 title_source: 3f284252b3814ab3
@@ -40,7 +40,7 @@ title_generated: 26d72b7c203b6797
 ## Почніть об’єднання
 
 1. Увійдіть в **обліковий запис, який потрібно видалити**.
-2. Відкрийте бічну панель, виберіть своє ім’я та виберіть **Редагувати профіль**.
+2. Відкрийте бічну панель і виберіть своє ім’я, щоб відкрити **Налаштування користувача**.
 3. Виберіть **Об’єднати облікові записи**.
 
 ![Дії з профілем із виділеним пунктом «Об’єднати облікові записи»](merge_accounts_profile.png)

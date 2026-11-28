@@ -1,36 +1,36 @@
 ---
 title: Meldingen
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
   notifications-in-loomio: 1915d057118187bc
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 387d45e173b95706
+  choose-your-catch-up-schedule: 7a11cfd6a1a62977
   mark-a-catch-up-as-read: a1b0ec5366219ac4
-  group-and-thread-notification-settings: 67cc4708e63cf8a8
+  group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: a50304c78d15d13e
   thread-notification-settings: cc8d337159dd4334
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: 885d1219d27f0f7a
+  turn-off-external-notifications: bb3678139fd1f4ab
 generated:
   introduction: 5de01035ee400e9b
   two-ways-to-begin: e38ae226fddb8132
   notifications-in-loomio: 7b3115a73391c1bd
   catch-up: faa38ec0864b9716
-  choose-your-catch-up-schedule: afd9f1d98d173dc7
+  choose-your-catch-up-schedule: a2141cc94933ff09
   mark-a-catch-up-as-read: 722aec8213ff8343
-  group-and-thread-notification-settings: f28709181253a3f1
+  group-and-thread-notification-settings: 7b23a3ee90b26398
   group-notification-settings: 842763032486eeb8
   thread-notification-settings: d6f5ae132d60f1fa
   email-delivery: 824ecddcb703d344
   enable-mobile-notifications-with-web-push: 0cf73e757e13b3ff
-  turn-off-external-notifications: f14da2f78d3c0a4e
+  turn-off-external-notifications: 8c2c0e5f9f1abf12
 title_source: 788011833a5a0f22
 title_generated: a761d4ca3766cfd7
 ---
@@ -96,7 +96,7 @@ Loomio verstuurt geen samenvattingsmail als er geen nog niet bekeken meldingen o
 
 ### Kies hoe vaak je een samenvattingsmail ontvangt
 
-Open **Melding instellingen** vanuit je gebruikersmenu om te kiezen hoe vaak je een samenvattingsmail ontvangt.
+Open **Gebruikersinstellingen** door je naam in de zijbalk te selecteren en selecteer vervolgens **Melding instellingen** om te kiezen hoe vaak je een samenvattingsmail ontvangt.
 
 Via de link **Uitschrijven** in een samenvattingsmail kun je samenvattingsmails aanpassen of stopzetten zonder in te loggen. Log in op Loomio om de volledige pagina **Melding instellingen** te openen.
 
@@ -127,7 +127,7 @@ Een samenvattingsmail bevat meerdere discussies, dus antwoord er niet op. Open e
 
 Je kiest hoe nauw je elke groep en thread wilt volgen. Deze instellingen zijn van jou; groepsadmins kunnen ze niet wijzigen.
 
-Wijzig je standaardinstellingen voor nieuwe groepen via **Melding instellingen** in je gebruikersmenu. Je kunt ook voor elke groep of thread afwijken van de standaardinstelling. Een afwijkende instelling voor een thread geldt alleen voor die thread en heeft geen invloed op de rest van de groep.
+Wijzig je standaardinstellingen voor nieuwe groepen via **Gebruikersinstellingen → Melding instellingen**. Je kunt ook voor elke groep of thread afwijken van de standaardinstelling. Een afwijkende instelling voor een thread geldt alleen voor die thread en heeft geen invloed op de rest van de groep.
 
 <!-- translation-section: group-notification-settings -->
 
@@ -203,7 +203,7 @@ Zodra push in ten minste één browser is ingeschakeld, kun je in de meldingsfor
 
 ## Schakel externe meldingen uit
 
-Open **Melding instellingen** vanuit je gebruikersmenu om e-mail- en pushmeldingen over activiteit in groepen en threads te stoppen. Stel de samenvattingsmail in op **Nooit** en kies vervolgens **Geen e-mailupdates** en **Geen push-updates**. Meldingen en activiteit blijven beschikbaar wanneer je Loomio opent.
+Open **Gebruikersinstellingen → Melding instellingen** om e-mail- en pushmeldingen over activiteit in groepen en threads te stoppen. Stel de samenvattingsmail in op **Nooit** en kies vervolgens **Geen e-mailupdates** en **Geen push-updates**. Meldingen en activiteit blijven beschikbaar wanneer je Loomio opent.
 
 ![Stel de samenvattingsmail in op Nooit](turn_off_all_emails_1.png)
 

@@ -1,16 +1,16 @@
 ---
 title: סיור קצר
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: ffa4f214978f72c9
   tabs: a62b8b32b3d9eecc
   sidebar: '058a35547e7d39b0'
-  user-settings: 0063fde04d187452
+  user-settings: fca0f24d1add33b4
   notifications: 63fb02fe3f851240
   what-to-do-next: f0b31faa552ccb51
   mobile-navigation: 04ea8e5c875ad7f1
@@ -81,11 +81,11 @@ title_generated: 5352bebcbe636bfe
 
 ### הגדרות משתמש
 
-יש לבחור בשם המופיע בסרגל הצד כדי לפתוח את תפריט המשתמש.
+יש לבחור בשם המופיע בסרגל הצד כדי לפתוח את **הגדרות משתמש**.
 
 ![](user_settings_sidebar.png)
 
-מתפריט זה ניתן לערוך את הפרופיל, לשנות את הגדרות ההתראות, לבחור ערכת נושא, לנהל את החשבון ולהתנתק.
+בהגדרות המשתמש ניתן לערוך את הפרופיל, לשנות את הגדרות ההתראות, לבחור ערכת נושא (בהירה, כהה או לפי מערכת ההפעלה), לנהל את הסיסמה, את מפתחות הגישה ואת הגישה ל-API, למזג חשבונות, להתנתק, או להשבית ולמחוק את החשבון.
 
 <!-- translation-section: notifications -->
 

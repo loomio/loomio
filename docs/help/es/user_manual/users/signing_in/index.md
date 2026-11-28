@@ -1,13 +1,13 @@
 ---
 title: Iniciar sesión
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -16,7 +16,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: ba08249d8466eeb4
-  sign-in-with-a-passkey: 583868b825480b9d
+  sign-in-with-a-passkey: c444ac1717c9d6f5
   sign-in-with-email-and-password: afda490bafbc011c
   get-a-sign-in-code: 7088a55c9d9a61b7
   create-an-account: 045dda76d205a30c
@@ -41,7 +41,7 @@ En Loomio.com, puedes iniciar sesión con una clave de acceso, tu correo electr�
 
 Selecciona **Usa una clave de acceso**: no necesitas introducir primero una dirección de correo electrónico. Tu navegador o dispositivo muestra las claves de acceso de Loomio disponibles y te pide que desbloquees una con el bloqueo de pantalla, la huella dactilar, el reconocimiento facial, el PIN o una llave de seguridad.
 
-Puedes añadir, nombrar y eliminar claves de acceso desde tu perfil. Por seguridad, Loomio puede pedirte que vuelvas a iniciar sesión antes de modificarlas. Dale a cada clave de acceso un nombre claro, como «Portátil del trabajo» o «Teléfono». Las claves de acceso pertenecen al sitio de Loomio donde las creaste y pueden sincronizarse entre dispositivos a través de tu dispositivo o gestor de contraseñas.
+Puedes añadir, nombrar y eliminar claves de acceso en **Configuración de usuario → Claves de acceso**. Por seguridad, Loomio puede pedirte que vuelvas a iniciar sesión antes de modificarlas. Dale a cada clave de acceso un nombre claro, como «Portátil del trabajo» o «Teléfono». Las claves de acceso pertenecen al sitio de Loomio donde las creaste y pueden sincronizarse entre dispositivos a través de tu dispositivo o gestor de contraseñas.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

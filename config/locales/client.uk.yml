@@ -760,6 +760,7 @@ uk:
     dark_blue: Темно-синій
     whats_new: Що нового
     mobile_app_settings: Мобільні налаштування
+    os: ОС
   membership_card:
     group_members: Учасники групи
     poll_members: учасники %{pollType}
@@ -3401,6 +3402,7 @@ uk:
     leave_group_description: Вийдіть із цієї групи та припиніть отримувати сповіщення.
     destroy_group_description: Заплануйте остаточне видалення цієї групи та її вмісту.
     change_volume_description: Вибір частоти отримання сповіщень електронною поштою та push-сповіщень від цієї групи.
+    email_group_title: Надішліть листа, щоб почати тему
   pagination:
     page_of: Сторінка {page} з {total}
     previous_page: Попередня сторінка
@@ -3436,3 +3438,17 @@ uk:
       unclear_who_decides: Незрозуміло, хто вирішує
       voting_without_discussion: Голосування без достатнього обговорення
     pain_points_hint: Вибір до 2
+  user_settings_page:
+    profile_and_preferences: Профіль і налаштування
+    security_and_accounts: Безпека й облікові записи
+    deactivate_or_delete: Деактивувати або видалити
+    edit_profile_description: Оновіть ваше ім’я, електронну адресу, фото профілю, часовий пояс і мову.
+    mobile_settings_description: Керуйте налаштуваннями сповіщень і пристрою для мобільного застосунку.
+    change_password_description: Оновіть пароль для входу.
+    passkeys_description: Входьте швидко й безпечно за допомогою ключа доступу на вашому пристрої.
+    api_access: Доступ до API
+    api_access_description: Перегляньте ваш ключ API користувача та ідентифікатори груп, щоб підключити агентів та інші інструменти.
+    merge_accounts_description: Об’єднайте інший обліковий запис Loomio із цим.
+    sign_out_description: Вийдіть із Loomio на цьому пристрої.
+    notification_preferences_description: Вибір способу й часу отримання сповіщень поштою та push-сповіщень.
+    theme_description: Вибір світлої, темної теми або теми пристрою.

@@ -760,6 +760,7 @@ zh_TW:
     dark_blue: 深藍色
     whats_new: 什麼是新的
     mobile_app_settings: 移動設定
+    os: 作業系統
   membership_card:
     group_members: 群組成員
     poll_members: "%{pollType} 成員"
@@ -3399,6 +3400,7 @@ zh_TW:
     export_data_description: 下載此群組的對話串、投票、評論及成員資料副本。
     leave_group_description: 退出此群組並停止接收通知。
     destroy_group_description: 排程永久刪除此群組及其內容。
+    email_group_title: 寄電子郵件以建立對話串
   pagination:
     page_of: 第 {page} 頁，共 {total} 頁
     previous_page: 上一頁
@@ -3434,3 +3436,17 @@ zh_TW:
       few_voices_dominate: 少數人主導討論
       unclear_who_decides: 不清楚由誰決定
       voting_without_discussion: 討論不夠充分就投票
+  user_settings_page:
+    profile_and_preferences: 個人資料與偏好設定
+    security_and_accounts: 安全性與帳號
+    deactivate_or_delete: 停用或刪除
+    edit_profile_description: 更新姓名、電子郵件、個人照片、時區和語言。
+    notification_preferences_description: 選擇接收電子郵件和推播通知的方式與時間。
+    mobile_settings_description: 管理行動版應用程式的通知與裝置設定。
+    theme_description: 選擇淺色、深色或跟隨裝置設定。
+    change_password_description: 更新登入密碼。
+    passkeys_description: 使用裝置上的通行金鑰快速安全地登入。
+    api_access: API 存取
+    api_access_description: 查看使用者 API 金鑰和群組 ID，以連接代理程式和其他工具。
+    merge_accounts_description: 將另一個 Loomio 帳號合併至此帳號。
+    sign_out_description: 在此裝置上登出 Loomio。

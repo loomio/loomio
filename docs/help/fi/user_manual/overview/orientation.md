@@ -1,16 +1,16 @@
 ---
 title: Pikakierros
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: af71cff080730232
   tabs: f149baa2b301d43a
   sidebar: 6243c78d9bf94c5f
-  user-settings: 132b8383493f285c
+  user-settings: 90ba06328c40bd3f
   notifications: 7f6ffc5cad3341cf
   what-to-do-next: '0652697dff629d8d'
   mobile-navigation: 57256992eca6b576
@@ -83,11 +83,11 @@ Sivupalkista voit siirtyä **Kaikki ryhmät** -näkymän, ryhmiesi ja alaryhmies
 
 ### Käyttäjäasetukset
 
-Avaa käyttäjävalikko valitsemalla nimesi sivupalkista.
+Avaa **Käyttäjäasetukset** valitsemalla nimesi sivupalkista.
 
 ![](user_settings_sidebar.png)
 
-Tässä valikossa voit muokata profiiliasi, muuttaa ilmoitusasetuksia, valita teeman, hallita tiliäsi ja kirjautua ulos.
+Käyttäjäasetuksissa voit muokata profiiliasi, muuttaa ilmoitusasetuksia, valita teeman (vaalea, tumma tai käyttöjärjestelmän mukainen), hallita salasanaasi, pääsyavaimia ja API-käyttöoikeuksia, yhdistää tilejä, kirjautua ulos tai poistaa tilisi käytöstä ja poistaa sen kokonaan.
 
 <!-- translation-section: notifications -->
 

@@ -1,13 +1,13 @@
 ---
 title: サインイン
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -16,7 +16,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: 01047122c4562c0c
-  sign-in-with-a-passkey: 878556e973c26711
+  sign-in-with-a-passkey: 1606cfaeb8452c9a
   sign-in-with-email-and-password: 9ef39d0bd2c1bacc
   get-a-sign-in-code: 14de243efdd07d92
   create-an-account: a5c1491409c9ee87
@@ -41,7 +41,7 @@ Loomio.comでは、パスキー、メールアドレスとパスワード、メ�
 
 **パスキーを使用してください**を選択します。最初にメールアドレスを入力する必要はありません。ブラウザーまたは端末に利用可能なLoomioのパスキーが表示され、画面ロック、指紋認証、顔認証、PIN、またはセキュリティキーを使ってパスキーのロックを解除するよう求められます。
 
-プロフィールからパスキーを追加し、名前を付け、削除できます。安全のため、パスキーを変更する前に、Loomioが再度サインインを求める場合があります。それぞれのパスキーには、「仕事用ノートパソコン」や「スマートフォン」など、見分けやすい名前を付けてください。パスキーは作成したLoomioサイトに紐付けられ、端末やパスワードマネージャーを通じて端末間で同期される場合があります。
+**ユーザー設定 → パスキー**でパスキーを追加し、名前を付け、削除できます。安全のため、パスキーを変更する前に、Loomioが再度サインインを求める場合があります。それぞれのパスキーには、「仕事用ノートパソコン」や「スマートフォン」など、見分けやすい名前を付けてください。パスキーは作成したLoomioサイトに紐付けられ、端末やパスワードマネージャーを通じて端末間で同期される場合があります。
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

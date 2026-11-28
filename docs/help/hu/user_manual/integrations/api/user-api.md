@@ -1,12 +1,12 @@
 ---
 title: Felhasználói API
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
-  introduction: 2d91e17b37de30b4
+  introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
   endpoint-summary: faaeafa590fb56e0
   groups: 0473f1f7fb78f074
@@ -82,7 +82,7 @@ sections:
   poll-detailed-options: 1df1348a129c3991
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
-  introduction: 958493a7e8d44717
+  introduction: dc16154003ac725d
   response-size-and-related-records: b6a3f38113044234
   endpoint-summary: 89f8f9b087e62627
   groups: 416e445b12c9f929
@@ -173,7 +173,7 @@ A csoportműveletek az API-kulcshoz tartozó felhasználó tagságait és csopor
 
 Annak a Loomio-felhasználói fióknak az API-kulcsát használd, amely a műveleteket végrehajtja. Egy külön botfiók hasznos, ha az integrációnak nem kell meghívókat kapnia szavazásokhoz vagy értesítéseket fogadnia.
 
-A bejelentkezett felhasználók az [API-hozzáférési oldalon](/profile/api_access) találják meg az API-kulcsukat és a csoportazonosítóikat.
+A bejelentkezett felhasználók az [API-hozzáférési oldalon](/settings/api) találják meg az API-kulcsukat és a csoportazonosítóikat (a **Felhasználói beállítások → API-hozzáférés** alatt).
 
 Az API-kulcsot az `Authorization: Bearer` fejlécben küldd el. A rendszer elutasítja a lekérdezési karakterláncban megadott API-kulcsokat, mert a proxyk és a hozzáférési naplók rögzíthetik az URL-eket.
 

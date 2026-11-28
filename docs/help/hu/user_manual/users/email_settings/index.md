@@ -1,36 +1,36 @@
 ---
 title: Értesítések
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
   notifications-in-loomio: 1915d057118187bc
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 387d45e173b95706
+  choose-your-catch-up-schedule: 7a11cfd6a1a62977
   mark-a-catch-up-as-read: a1b0ec5366219ac4
-  group-and-thread-notification-settings: 67cc4708e63cf8a8
+  group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: a50304c78d15d13e
   thread-notification-settings: cc8d337159dd4334
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: 885d1219d27f0f7a
+  turn-off-external-notifications: bb3678139fd1f4ab
 generated:
   introduction: a01ab8ee54eaa94c
   two-ways-to-begin: f10dd3dc6984f179
   notifications-in-loomio: 14aa19b951c8ef62
   catch-up: 158f1e5922a27e08
-  choose-your-catch-up-schedule: 2753549b3555ce98
+  choose-your-catch-up-schedule: c0462330e4464f5f
   mark-a-catch-up-as-read: caa28c9d0dc621b1
-  group-and-thread-notification-settings: 1b88f26fcb3cd2cb
+  group-and-thread-notification-settings: 45417220cbd33ca3
   group-notification-settings: 3b0a6b925e0bd707
   thread-notification-settings: '03590c1636ceb631'
   email-delivery: 84c0e3e2ca975a68
   enable-mobile-notifications-with-web-push: 01dcdae733c0bfb6
-  turn-off-external-notifications: 929033005f6de28d
+  turn-off-external-notifications: 61ba306c5a34e734
 title_source: 788011833a5a0f22
 title_generated: 2340c02960336938
 ---
@@ -96,7 +96,7 @@ A Loomio nem küld összefoglaló e-mailt, ha az adott időszakból nincs még n
 
 ### Válaszd ki az összefoglaló e-mail gyakoriságát
 
-Nyisd meg az **Értesítési beállítások** oldalt a felhasználói menüdből, és válaszd ki, milyen gyakran szeretnél összefoglaló e-mailt kapni.
+Az oldalsávban válaszd ki a nevedet a **Felhasználói beállítások** megnyitásához, majd válaszd az **Értesítési beállítások** lehetőséget, és állítsd be, milyen gyakran szeretnél összefoglaló e-mailt kapni.
 
 Az összefoglaló e-mailben található **Leiratkozás** hivatkozással bejelentkezés nélkül módosíthatod vagy leállíthatod az összefoglaló e-maileket. A teljes **Értesítési beállítások** oldal megnyitásához jelentkezz be a Loomióba.
 
@@ -127,7 +127,7 @@ Az összefoglaló e-mail több beszélgetést foglal magában, ezért ne válasz
 
 Te választod ki, milyen szorosan követed az egyes csoportokat és szálakat. Ezek a saját beállításaid; a csoport adminisztrátorai nem módosíthatják őket.
 
-A felhasználói menü **Értesítési beállítások** oldalán módosíthatod az új csoportokra vonatkozó alapbeállításaidat. Bármely csoport vagy szál esetében felülírhatod az alapbeállítást. A szál beállításának felülírása csak az adott szálat érinti, a csoport többi szálát nem.
+A **Felhasználói beállítások → Értesítési beállítások** alatt módosíthatod az új csoportokra vonatkozó alapbeállításaidat. Bármely csoport vagy szál esetében felülírhatod az alapbeállítást. A szál beállításának felülírása csak az adott szálat érinti, a csoport többi szálát nem.
 
 <!-- translation-section: group-notification-settings -->
 
@@ -203,7 +203,7 @@ Miután legalább egy böngészőben engedélyezted a push értesítéseket, a c
 
 ## Kapcsold ki a külső értesítéseket
 
-A csoportok és szálak tevékenységeiről szóló e-mailek és push értesítések leállításához nyisd meg az **Értesítési beállítások** oldalt a felhasználói menüdből. Állítsd az összefoglaló e-mail gyakoriságát **Soha** értékre, majd válaszd a **Nincsenek e-mail értesítések** és a **Nincsenek push frissítések** lehetőségeket. Az értesítések és tevékenységek továbbra is elérhetők, amikor megnyitod a Loomiót.
+A csoportok és szálak tevékenységeiről szóló e-mailek és push értesítések leállításához nyisd meg a **Felhasználói beállítások → Értesítési beállítások** oldalt. Állítsd az összefoglaló e-mail gyakoriságát **Soha** értékre, majd válaszd a **Nincsenek e-mail értesítések** és a **Nincsenek push frissítések** lehetőségeket. Az értesítések és tevékenységek továbbra is elérhetők, amikor megnyitod a Loomiót.
 
 ![Az összefoglaló e-mail gyakoriságának beállítása Soha értékre](turn_off_all_emails_1.png)
 

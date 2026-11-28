@@ -177,16 +177,6 @@ v-main
           )
             span(v-t="'profile_page.update_profile'")
 
-      v-card.profile-page-card.mt-4
-        v-list(lines="two")
-          v-list-item(v-for="(action, key) in actions" :key="key"  @click="action.perform()" :class="'user-page__' + key")
-            template(v-slot:prepend)
-              common-icon(:name="action.icon")
-            v-list-item-title(v-t="action.name")
-            v-list-item-subtitle(v-if="action.subtitle" v-t="action.subtitle")
-
-      passkey-settings(v-if="localLogin")
-
 </template>
 
 <style>

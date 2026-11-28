@@ -19,7 +19,7 @@ You need access to both accounts and to the email address of the account to keep
 ## Start the merge
 
 1. Sign in to the **account to retire**.
-2. Open the sidebar, select your name, and select **Edit profile**.
+2. Open the sidebar and select your name to open **User settings**.
 3. Select **Merge accounts**.
 
 ![The profile actions with Merge accounts highlighted](merge_accounts_profile.png)

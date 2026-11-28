@@ -767,6 +767,7 @@ fr:
     dark_blue: Bleu foncé
     whats_new: Quoi de neuf
     mobile_app_settings: Paramètres mobiles
+    os: Système
   membership_card:
     group_members: Membres du groupe
     poll_members: Membres du %{pollType}
@@ -3416,6 +3417,7 @@ fr:
     export_data_description: Téléchargez une copie des fils, sondages, commentaires et membres de ce groupe.
     leave_group_description: Quittez ce groupe et cessez de recevoir ses notifications.
     destroy_group_description: Programmez la suppression définitive de ce groupe et de son contenu.
+    email_group_title: Envoyer un e-mail pour créer un fil
   pagination:
     page_of: Page {page} sur {total}
     previous_page: Page précédente
@@ -3451,3 +3453,17 @@ fr:
       few_voices_dominate: Quelques voix dominent
       unclear_who_decides: On ne sait pas qui décide
       voting_without_discussion: Votes sans assez de discussion
+  user_settings_page:
+    profile_and_preferences: Profil et préférences
+    security_and_accounts: Sécurité et comptes
+    deactivate_or_delete: Désactiver ou supprimer
+    edit_profile_description: Modifiez vos nom, e-mail, photo de profil, fuseau horaire et langue.
+    notification_preferences_description: Choisissez comment et quand recevoir les notifications par e-mail et push.
+    mobile_settings_description: Gérez les paramètres de notification et de votre appareil pour l’application mobile.
+    theme_description: Choisissez le mode clair, sombre ou celui de votre appareil.
+    change_password_description: Modifiez le mot de passe utilisé pour vous connecter.
+    passkeys_description: Connectez-vous rapidement et en toute sécurité avec une clé d’accès sur votre appareil.
+    api_access: Accès API
+    api_access_description: Consultez votre clé API utilisateur et les identifiants de vos groupes pour connecter des agents et d’autres outils.
+    merge_accounts_description: Fusionnez un autre compte Loomio avec celui-ci.
+    sign_out_description: Déconnectez-vous de Loomio sur cet appareil.

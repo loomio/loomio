@@ -1,18 +1,18 @@
 ---
 title: Аб'яднаць рахункі
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: e7f55ae152b54d5d
-  start-the-merge: cb0c1b0e1c78234f
+  start-the-merge: 3e3ed9b42f437ccb
   verify-the-account-you-want-to-keep: 5f88125db97271f5
   what-happens-after-the-merge: 420afba4d0767960
 title_source: 3f284252b3814ab3
@@ -40,7 +40,7 @@ title_generated: c12614f92525e548
 ## Пачніце аб'яднанне
 
 1. Увайдзіце ў **рахунак, які трэба выдаліць**.
-2. Адкрыйце бакавую панэль, выберыце сваё імя, затым выберыце **Рэдагаваць профіль**.
+2. Адкрыйце бакавую панэль і выберыце сваё імя, каб адкрыць **Налады карыстальніка**.
 3. Выберыце **Аб'яднаць рахункі**.
 
 ![Дзеянні з профілем з вылучаным пунктам «Аб'яднаць рахункі»](merge_accounts_profile.png)

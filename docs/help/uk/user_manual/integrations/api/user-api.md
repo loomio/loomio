@@ -1,12 +1,12 @@
 ---
 title: Користувацький API
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
-  introduction: 2d91e17b37de30b4
+  introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
   endpoint-summary: faaeafa590fb56e0
   groups: 0473f1f7fb78f074
@@ -82,7 +82,7 @@ sections:
   poll-detailed-options: 1df1348a129c3991
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
-  introduction: 7c9691a2d2100c52
+  introduction: 2aa9819771b27c77
   response-size-and-related-records: 125044ba4c386105
   endpoint-summary: 0e95ddd515909842
   groups: 29fb3c5431af0d9d
@@ -173,7 +173,7 @@ title_generated: a8877cdee7d58933
 
 Використовуйте API-ключ облікового запису Loomio, від імені якого виконуватимуться дії. Окремий обліковий запис бота корисний, коли інтеграція не повинна отримувати запрошення до опитувань або сповіщення.
 
-Користувачі, які ввійшли в систему, можуть знайти свій API-ключ та ідентифікатори груп на [сторінці доступу до API](/profile/api_access).
+Користувачі, які ввійшли в систему, можуть знайти свій API-ключ та ідентифікатори груп на [сторінці доступу до API](/settings/api) (у розділі **Налаштування користувача → Доступ до API**).
 
 Надсилайте API-ключ у заголовку `Authorization: Bearer`. API-ключі в рядках запиту відхиляються, оскільки URL-адреси можуть записуватися проксі-серверами та в журналах доступу.
 

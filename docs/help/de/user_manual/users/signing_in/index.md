@@ -1,13 +1,13 @@
 ---
 title: Einloggen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -16,7 +16,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: 07bdd35193d74f02
-  sign-in-with-a-passkey: f2ac89703cb232e9
+  sign-in-with-a-passkey: d43c87239df725cf
   sign-in-with-email-and-password: c61fcaf037faebc6
   get-a-sign-in-code: 9b5fef8f71d1e709
   create-an-account: 6de7e6aab0df92c8
@@ -41,7 +41,7 @@ Auf Loomio.com kannst du dich mit einem Passkey, deiner E-Mail-Adresse und deine
 
 Wähle **Passkey verwenden** — du musst vorher keine E-Mail-Adresse eingeben. Dein Browser oder Gerät zeigt dir deine verfügbaren Loomio-Passkeys und fordert dich auf, einen davon mit deiner Bildschirmsperre, deinem Fingerabdruck, Gesichtserkennung, einer PIN oder einem Sicherheitsschlüssel zu entsperren.
 
-In deinem Profil kannst du Passkeys hinzufügen, benennen und entfernen. Aus Sicherheitsgründen kann Loomio dich auffordern, dich erneut einzuloggen, bevor du sie änderst. Gib jedem Passkey einen eindeutigen Namen wie „Arbeitslaptop“ oder „Smartphone“. Passkeys sind an die Loomio-Website gebunden, auf der du sie erstellt hast, und können über dein Gerät oder deinen Passwortmanager zwischen Geräten synchronisiert werden.
+Unter **Benutzereinstellungen → Passkeys** kannst du Passkeys hinzufügen, benennen und entfernen. Aus Sicherheitsgründen kann Loomio dich auffordern, dich erneut einzuloggen, bevor du sie änderst. Gib jedem Passkey einen eindeutigen Namen wie „Arbeitslaptop“ oder „Smartphone“. Passkeys sind an die Loomio-Website gebunden, auf der du sie erstellt hast, und können über dein Gerät oder deinen Passwortmanager zwischen Geräten synchronisiert werden.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

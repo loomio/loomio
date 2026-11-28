@@ -1,34 +1,34 @@
 ---
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: f782a6a3a9b074b2
+  edit-profile: '028c3e169e3a6df9'
   update-your-personal-info: ec7518700b147003
   uploading-a-profile-photo: 3863b5f9ce903f3a
   language-settings: 1e2f9a34e8f367fe
   time-zone: 688f390d3d9e7504
-  resetting-your-password: c19ba14c3edb2319
+  resetting-your-password: 52146cb35e9707c0
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
-  passkeys: 4c9330d97df94142
+  passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 6ae6860ce8021dda
-  edit-profile: fe03438155c3cc99
+  edit-profile: 1a32e8c01bd83004
   update-your-personal-info: 242882bb733139dd
   uploading-a-profile-photo: 1c45550b0d4e630a
   language-settings: 4cf85bf16714553b
   time-zone: e6b4d61447afb9ba
-  resetting-your-password: 1a09e966f5191864
+  resetting-your-password: ce1dec8901eb51c1
   merge-accounts: a6f4847771092abd
   deleting-your-account: c57396bbceaac7f5
-  passkeys: 9abfef80baae2865
+  passkeys: 9eb83b8aa2c5a08b
 title: 프로필
 title_source: 528d89ad72cba22e
 title_generated: 4a7849864c3b8d40
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,7 +41,7 @@ translated:
 
 ## 프로필 수정
 
-사이드바에서 이름을 선택해 사용자 메뉴를 연 다음 **프로필 수정**을 선택하세요. 사이드바가 닫혀 있으면 메뉴 버튼(**☰**)으로 여세요.
+사이드바에서 이름을 선택해 **사용자 설정**을 연 다음 **프로필 수정**을 선택하세요. 사이드바가 닫혀 있으면 메뉴 버튼(**☰**)으로 여세요.
 
 ![](edit_profile.png)
 
@@ -83,7 +83,7 @@ Loomio는 기본적으로 브라우저의 언어를 감지합니다. 프로필 �
 
 ## 비밀번호 재설정
 
-비밀번호를 변경하려면 프로필 페이지를 열고 **비밀번호 재설정**을 선택하세요.
+비밀번호를 변경하려면 사이드바에서 이름을 선택해 **사용자 설정**을 연 다음 **비밀번호 재설정**을 선택하세요.
 
 ![](reset_password.png#width-90)
 
@@ -91,7 +91,7 @@ Loomio는 기본적으로 브라우저의 언어를 감지합니다. 프로필 �
 
 ## 패스키
 
-프로필 페이지에서 패스키를 추가하고, 이름을 지정하고, 삭제할 수 있습니다. 패스키를 사용하면 기기의 지문, 얼굴 인식, PIN 또는 보안 키로 로그인할 수 있습니다. [패스키로 로그인](../signing_in#sign-in-with-a-passkey)을 참고하세요.
+**사용자 설정 → 패스키**에서 패스키를 추가하고, 이름을 지정하고, 삭제할 수 있습니다. 패스키를 사용하면 기기의 지문, 얼굴 인식, PIN 또는 보안 키로 로그인할 수 있습니다. [패스키로 로그인](../signing_in#sign-in-with-a-passkey)을 참고하세요.
 
 <!-- translation-section: merge-accounts -->
 

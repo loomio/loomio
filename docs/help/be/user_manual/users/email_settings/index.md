@@ -1,40 +1,41 @@
 ---
 title: Апавяшчэнні
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
   notifications-in-loomio: 1915d057118187bc
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 387d45e173b95706
+  choose-your-catch-up-schedule: 7a11cfd6a1a62977
   mark-a-catch-up-as-read: a1b0ec5366219ac4
-  group-and-thread-notification-settings: 67cc4708e63cf8a8
+  group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: a50304c78d15d13e
   thread-notification-settings: cc8d337159dd4334
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: 885d1219d27f0f7a
+  turn-off-external-notifications: bb3678139fd1f4ab
 generated:
   introduction: 9f278088c52881ce
   two-ways-to-begin: 7481bfb4b93f0a28
   notifications-in-loomio: 6b5a548f1c8efced
   catch-up: bca5686a2536a7e0
-  choose-your-catch-up-schedule: 8a32cf6db6ae96ac
+  choose-your-catch-up-schedule: 51968d9bc7d0e03c
   mark-a-catch-up-as-read: 637a1319b6b36ddb
-  group-and-thread-notification-settings: 331c5177490059dc
+  group-and-thread-notification-settings: 9f4307a9ea8d693a
   group-notification-settings: e369ce1c417fcc57
   thread-notification-settings: e13b0f0e44490ab2
   email-delivery: c16047e749b8be07
   enable-mobile-notifications-with-web-push: ce3aaa3bd58dc93c
-  turn-off-external-notifications: 2e5484bfd45cd2db
+  turn-off-external-notifications: b25f1d6108f6611b
 title_source: 788011833a5a0f22
 title_generated: d0c984de0944ef7c
 needs_review:
   email-delivery: use "зводка" instead of "даганянне" for "catch-up email"
+  choose-your-catch-up-schedule: use "Выбар" instead of "Выберыце" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -98,7 +99,7 @@ Loomio не адпраўляе зводку, калі за гэты перыяд
 
 ### Абярыце расклад зводкі
 
-Адкрыйце **Налады апавяшчэнняў** у меню карыстальніка, каб задаць, як часта вы атрымліваеце зводку.
+Адкрыйце **Налады карыстальніка**, выбраўшы сваё імя на бакавой панэлі, затым выберыце **Налады апавяшчэнняў**, каб задаць, як часта вы атрымліваеце зводку.
 
 Спасылка **Адпісацца** ў лісце са зводкай дазваляе змяніць расклад або спыніць атрыманне зводак без уваходу ў сістэму. Увайдзіце ў Loomio, каб адкрыць поўную старонку **Налады апавяшчэнняў**.
 
@@ -129,7 +130,7 @@ Loomio дасылае зводку раніцай паводле часавог�
 
 Вы выбіраеце, наколькі пільна сачыць за кожнай групай і тэмай. Гэтыя налады належаць вам; адміністратары групы не могуць іх змяняць.
 
-Змяніце налады па змаўчанні для новых груп праз **Налады апавяшчэнняў** у меню карыстальніка. Вы таксама можаце задаць іншыя налады для любой групы або тэмы. Асобная налада тэмы прымяняецца толькі да гэтай тэмы і не ўплывае на астатнюю частку яе групы.
+Змяніце налады па змаўчанні для новых груп у раздзеле **Налады карыстальніка → Налады апавяшчэнняў**. Вы таксама можаце задаць іншыя налады для любой групы або тэмы. Асобная налада тэмы прымяняецца толькі да гэтай тэмы і не ўплывае на астатнюю частку яе групы.
 
 <!-- translation-section: group-notification-settings -->
 
@@ -205,7 +206,7 @@ Web push таксама працуе ў браўзерах на камп'юта�
 
 ## Выключыце знешнія апавяшчэнні
 
-Каб спыніць лісты і push-апавяшчэнні пра актыўнасць у групах і тэмах, адкрыйце **Налады апавяшчэнняў** у меню карыстальніка. Усталюйце для зводкі **Ніколі**, затым выберыце **Няма абнаўленняў па электроннай пошце** і **Няма push-абнаўленняў**. Апавяшчэнні і актыўнасць застаюцца даступнымі кожны раз, калі вы адкрываеце Loomio.
+Каб спыніць лісты і push-апавяшчэнні пра актыўнасць у групах і тэмах, адкрыйце **Налады карыстальніка → Налады апавяшчэнняў**. Усталюйце для зводкі **Ніколі**, затым выберыце **Няма абнаўленняў па электроннай пошце** і **Няма push-абнаўленняў**. Апавяшчэнні і актыўнасць застаюцца даступнымі кожны раз, калі вы адкрываеце Loomio.
 
 ![Усталюйце для зводкі «Ніколі»](turn_off_all_emails_1.png)
 

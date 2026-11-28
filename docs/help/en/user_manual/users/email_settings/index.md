@@ -59,7 +59,7 @@ Loomio does not send a catch-up when there are no unseen notifications or unread
 
 ### Choose your catch-up schedule
 
-Open **Notification settings** from your user menu to choose how often you receive a catch-up.
+Open **User settings** by selecting your name in the sidebar, then select **Notification settings** to choose how often you receive a catch-up.
 
 The **Unsubscribe** link in a catch-up email lets you change or stop catch-up emails without signing in. Sign in to Loomio to open the full **Notification settings** page.
 
@@ -90,7 +90,7 @@ A catch-up covers multiple discussions, so do not reply to it. Open a discussion
 
 You choose how closely to follow each group and thread. These settings belong to you; group admins cannot change them.
 
-Change your defaults for new groups from **Notification settings** in your user menu. You can also override the default for any group or thread. A thread override applies only to that thread and does not affect the rest of its group.
+Change your defaults for new groups under **User settings → Notification settings**. You can also override the default for any group or thread. A thread override applies only to that thread and does not affect the rest of its group.
 
 <!-- translation-section: group-notification-settings -->
 
@@ -166,7 +166,7 @@ Once push is enabled in at least one browser, group and thread notification form
 
 ## Turn off external notifications
 
-To stop email and push notifications for group and thread activity, open **Notification settings** from your user menu. Set the catch-up to **Never**, then choose **No email updates** and **No push updates**. Notifications and activity remain available whenever you open Loomio.
+To stop email and push notifications for group and thread activity, open **User settings → Notification settings**. Set the catch-up to **Never**, then choose **No email updates** and **No push updates**. Notifications and activity remain available whenever you open Loomio.
 
 ![Set the catch-up to Never](turn_off_all_emails_1.png)
 

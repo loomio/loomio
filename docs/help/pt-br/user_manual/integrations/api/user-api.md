@@ -1,12 +1,12 @@
 ---
 title: API do usuário
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
-  introduction: 2d91e17b37de30b4
+  introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
   endpoint-summary: faaeafa590fb56e0
   groups: 0473f1f7fb78f074
@@ -82,7 +82,7 @@ sections:
   poll-detailed-options: 1df1348a129c3991
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
-  introduction: e7e451ae8a332731
+  introduction: 79ebcec023b0e1ce
   response-size-and-related-records: 9cc1f2cdc5e12ae5
   endpoint-summary: 878a50a5799e325d
   groups: '0778b0182dde2603'
@@ -173,7 +173,7 @@ As operações em grupos usam os vínculos de membro e as permissões de grupo d
 
 Use a chave de API da conta de usuário do Loomio que realizará as ações. Uma conta exclusiva para o bot é útil quando uma integração não deve receber convites para enquetes nem notificações.
 
-Usuários conectados podem encontrar sua chave de API e os IDs dos grupos na [página de acesso à API](/profile/api_access).
+Usuários conectados podem encontrar sua chave de API e os IDs dos grupos na [página de acesso à API](/settings/api) (em **Configurações do usuário → Acesso à API**).
 
 Envie a chave de API em um cabeçalho `Authorization: Bearer`. Chaves de API em parâmetros de consulta são rejeitadas porque as URLs podem ser registradas por proxies e logs de acesso.
 

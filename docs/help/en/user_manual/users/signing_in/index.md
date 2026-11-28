@@ -12,7 +12,7 @@ On Loomio.com, you can sign in with a passkey, your email and password, an email
 
 Select **Use a passkey**—you do not need to enter an email address first. Your browser or device shows your available Loomio passkeys and asks you to unlock one using your screen lock, fingerprint, face recognition, PIN, or security key.
 
-You can add, name, and remove passkeys from your profile. For security, Loomio may ask you to sign in again before changing them. Give each passkey a clear name such as “Work laptop” or “Phone”. Passkeys belong to the Loomio site where you created them and may sync across devices through your device or password manager.
+You can add, name, and remove passkeys under **User settings → Passkeys**. For security, Loomio may ask you to sign in again before changing them. Give each passkey a clear name such as “Work laptop” or “Phone”. Passkeys belong to the Loomio site where you created them and may sync across devices through your device or password manager.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

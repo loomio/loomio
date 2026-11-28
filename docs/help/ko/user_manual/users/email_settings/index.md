@@ -4,35 +4,35 @@ sections:
   two-ways-to-begin: 3b42b0d12bbd2ba0
   notifications-in-loomio: 1915d057118187bc
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 387d45e173b95706
+  choose-your-catch-up-schedule: 7a11cfd6a1a62977
   mark-a-catch-up-as-read: a1b0ec5366219ac4
-  group-and-thread-notification-settings: 67cc4708e63cf8a8
+  group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: a50304c78d15d13e
   thread-notification-settings: cc8d337159dd4334
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: 885d1219d27f0f7a
+  turn-off-external-notifications: bb3678139fd1f4ab
 generated:
   introduction: b0f7a3620a8a6cd4
   two-ways-to-begin: eae2eada1dac9eb8
   notifications-in-loomio: 4176f45d74a68038
   catch-up: c186a670320f100f
-  choose-your-catch-up-schedule: dc8f5c203c70b18c
+  choose-your-catch-up-schedule: a1c4c9907597a41b
   mark-a-catch-up-as-read: 3dce5db0813bc1ac
-  group-and-thread-notification-settings: 9e3866d804e92cb8
+  group-and-thread-notification-settings: abffb8d8427eb18a
   group-notification-settings: fc38bd625488d706
   thread-notification-settings: eb8c543044cda1bc
   email-delivery: 26303e32648b4a77
   enable-mobile-notifications-with-web-push: 5d334e8c75f843aa
-  turn-off-external-notifications: 2d5a119567a357c5
+  turn-off-external-notifications: 57a515fa9377ed9a
 title: 알림
 title_source: 788011833a5a0f22
 title_generated: 12ddd6ca69068faa
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 ---
 
 <!-- translation-section: introduction -->
@@ -96,7 +96,7 @@ Loomio의 모든 소식을 한꺼번에 받고 싶다면 하루에 한 번 받�
 
 ### 활동 요약 주기 선택
 
-사용자 메뉴에서 **알림 설정**을 열어 활동 요약을 받을 주기를 선택하세요.
+사이드바에서 이름을 선택해 **사용자 설정**을 연 다음 **알림 설정**을 선택하여 활동 요약을 받을 주기를 선택하세요.
 
 활동 요약 이메일의 **구독 취소** 링크를 이용하면 로그인하지 않고도 활동 요약 이메일의 주기를 바꾸거나 수신을 중단할 수 있습니다. 전체 **알림 설정** 페이지를 열려면 Loomio에 로그인하세요.
 
@@ -127,7 +127,7 @@ Loomio는 프로필에 설정된 시간대를 기준으로 아침에 활동 요�
 
 각 그룹과 스레드의 소식을 얼마나 자세히 받을지 선택할 수 있습니다. 이 설정은 개인 설정이며 그룹 관리자는 변경할 수 없습니다.
 
-사용자 메뉴의 **알림 설정**에서 새로 가입하는 그룹에 적용할 기본 설정을 변경하세요. 특정 그룹이나 스레드에 다른 설정을 적용할 수도 있습니다. 스레드별 설정은 해당 스레드에만 적용되며 그룹의 나머지 스레드에는 영향을 주지 않습니다.
+**사용자 설정 → 알림 설정**에서 새로 가입하는 그룹에 적용할 기본 설정을 변경하세요. 특정 그룹이나 스레드에 다른 설정을 적용할 수도 있습니다. 스레드별 설정은 해당 스레드에만 적용되며 그룹의 나머지 스레드에는 영향을 주지 않습니다.
 
 <!-- translation-section: group-notification-settings -->
 
@@ -203,7 +203,7 @@ iPhone이나 iPad에서는 다음 단계를 따르세요.
 
 ## 외부 알림 끄기
 
-그룹 및 스레드 활동에 대한 이메일과 푸시 알림을 중단하려면 사용자 메뉴에서 **알림 설정**을 여세요. 활동 요약을 **받지 않음**으로 설정한 다음 **이메일 알림 없음**과 **푸시 알림 없음**을 선택하세요. Loomio를 열면 언제든지 알림과 활동을 계속 확인할 수 있습니다.
+그룹 및 스레드 활동에 대한 이메일과 푸시 알림을 중단하려면 **사용자 설정 → 알림 설정**을 여세요. 활동 요약을 **받지 않음**으로 설정한 다음 **이메일 알림 없음**과 **푸시 알림 없음**을 선택하세요. Loomio를 열면 언제든지 알림과 활동을 계속 확인할 수 있습니다.
 
 ![활동 요약을 받지 않음으로 설정](turn_off_all_emails_1.png)
 

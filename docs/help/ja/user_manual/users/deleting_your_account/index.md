@@ -1,18 +1,18 @@
 ---
 title: アカウントの削除
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  'on': '2026-11-29'
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: '008695a62b8f9431'
+  to-delete-your-account-entirely: 8aba942cfc42fc34
 generated:
   introduction: e2e57ac3e4e81c5c
   what-does-delete-account-mean: fc67aa26b9460668
-  to-delete-your-account-entirely: 639dc427b77435c6
+  to-delete-your-account-entirely: 58b1c87808a6087b
 title_source: 26a117d6f45e95e8
 title_generated: 2200a9480b562480
 ---
@@ -43,11 +43,11 @@ Loomioでのデータの取り扱いについて詳しくは、[プライバシ�
 ## アカウントを完全に削除するには
 
 1. Loomioにサインインします。
-2. サイドバーで名前を選択してユーザーメニューを開き、**プロファイル編集**を選択します。サイドバーが閉じている場合は、メニューボタン（**☰**）で開きます。
+2. サイドバーで名前を選択して**ユーザー設定**を開きます。サイドバーが閉じている場合は、メニューボタン（**☰**）で開きます。
 
 ![](profile_edit.png#width-50)
 
-3. ページの一番下までスクロールし、**アカウントを削除する**を選択します。
+3. **利用停止または削除**で、**アカウントを削除する**を選択します。
 
 ![](delete_user.png)
 

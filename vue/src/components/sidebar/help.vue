@@ -13,7 +13,7 @@ import LmoUrlService from '@/shared/services/lmo_url_service';
 
 const router = useRouter();
 const route = useRoute();
-const { locale } = useI18n();
+const { t, locale } = useI18n();
 
 const urlFor = (model, action, params) => LmoUrlService.route({model, action, params});
 
@@ -59,7 +59,7 @@ v-list(nav lines="two")
   v-list-item(v-if="showHelp", :href="helpURL" target="_blank" lines="two" :title="AppConfig.userManual?.title || $t('common.user_manual')" :subtitle="AppConfig.userManual?.subtitle || $t('sidebar.a_detailed_guide_to_loomio')")
     template(v-slot:append)
       common-icon(name="mdi-book-open-page-variant")
-  v-list-item(v-if="showContact" @click="$router.push('/contact')" lines="two" :title="$t('user_dropdown.contact_support')" :subtitle="$t('sidebar.talk_to_the_loomio_team')")
+  v-list-item(v-if="showContact" @click="$router.push('/contact')" lines="two" :title="t('user_dropdown.contact_support')" :subtitle="t('sidebar.talk_to_the_loomio_team')")
     template(v-slot:append)
       common-icon(name="mdi-face-agent")
 

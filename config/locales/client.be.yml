@@ -760,6 +760,7 @@ be:
     beta_collab: "\U0001F9EA Бэта-функцыі ўключаны!"
     outcomes: Высновы
     mobile_app_settings: Мабільныя налады
+    os: АС
   strand_members_list:
     notify_members_or_invite_guests_info: Паведамляць удзельнікам групы па імені або запрашаць тых, хто не з'яўляецца ўдзельнікамі, па адрасе электроннай пошты. Запрошаныя госці могуць удзельнічаць у гэтай тэме, але не будуць мець доступу да іншых тэм групы.
     notify_members_info: Увядзіце імёны ўдзельнікаў групы, каб паведаміць ім пра гэтую тэму.
@@ -3273,6 +3274,7 @@ be:
     leave_group_description: Выйдзіце з гэтай групы і спыніце атрыманне апавяшчэнняў.
     destroy_group_description: Заплануйце незваротнае выдаленне гэтай групы і яе змесціва.
     change_volume_description: Выбар частаты атрымання апавяшчэнняў па электроннай пошце і пуш-апавяшчэнняў ад гэтай групы.
+    email_group_title: Дашліце ліст, каб пачаць тэму
   pagination:
     page_of: Старонка {page} з {total}
     previous_page: Папярэдняя старонка
@@ -3308,3 +3310,17 @@ be:
       unclear_who_decides: Незразумела, хто прымае рашэнні
       voting_without_discussion: Галасаванне без дастатковага абмеркавання
     pain_points_hint: Выбар да 2
+  user_settings_page:
+    profile_and_preferences: Профіль і налады
+    security_and_accounts: Бяспека і ўліковыя запісы
+    deactivate_or_delete: Адключыць або выдаліць
+    edit_profile_description: Абнавіце сваё імя, электронную пошту, фота профілю, часавы пояс і мову.
+    mobile_settings_description: Кіруйце наладамі апавяшчэнняў і прылады для мабільнай праграмы.
+    change_password_description: Абнавіце пароль для ўваходу.
+    passkeys_description: Уваходзьце хутка і бяспечна з ключом доступу на вашай прыладзе.
+    api_access: Доступ да API
+    api_access_description: Праглядзіце свой ключ API карыстальніка і ідэнтыфікатары груп, каб падключыць агентаў і іншыя інструменты.
+    merge_accounts_description: Аб’яднайце іншы ўліковы запіс Loomio з гэтым.
+    sign_out_description: Выйдзіце з Loomio на гэтай прыладзе.
+    notification_preferences_description: Выбар спосабу і часу атрымання апавяшчэнняў па электроннай пошце і push-апавяшчэнняў.
+    theme_description: Выбар светлай ці цёмнай тэмы або тэмы паводле налад прылады.

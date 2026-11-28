@@ -11,7 +11,7 @@ import ScrollService     from '@/shared/services/scroll_service';
 import { ref, computed, onMounted, onUnmounted, watch, nextTick } from 'vue';
 import { useRoute } from 'vue-router';
 import { useI18n } from 'vue-i18n';
-import { mdiArrowDown } from '@mdi/js';
+import { mdiArrowDown, mdiMessageBadgeOutline } from '@mdi/js';
 
 const route = useRoute();
 const { t } = useI18n();
@@ -24,9 +24,13 @@ const anchorSelector   = ref(null);
 const anchorOffset     = ref(null);
 const lastAnchorSelector = ref(null);
 const focusedItemVisible = ref(false);
-const latestVisible = ref(false);
-const jumping = ref(false);
-const showLatest = computed(() => topic.value && topic.value.itemsCount > 1 && !latestVisible.value);
+const contextVisible   = ref(true);
+const latestVisible    = ref(false);
+const jumping          = ref(false);
+const hasUnread        = computed(() => Boolean(loader.value?.firstUnreadSequenceId()));
+const showLatest       = computed(() =>
+  Boolean(topic.value && topic.value.itemsCount > 1 && contextVisible.value && !latestVisible.value)
+);
 let pageGeneration = 0;
 let cancelSettledAnchorScroll = null;
 let stopCollectionWatch = null;
@@ -89,6 +93,8 @@ function onSetAnchor(selector, offset) {
 
 function onVisibleKeys(keys) {
   if (topic.value) {
+    const context = Records.topicItems.find({topicId: topic.value.id, sequenceId: 0})[0];
+    contextVisible.value = context ? keys.includes(context.positionKey) : keys.length === 0;
     const latest = Records.topicItems.find({topicId: topic.value.id, sequenceId: topic.value.lastSequenceId()})[0];
     latestVisible.value = !!latest && keys.includes(latest.positionKey);
   }
@@ -113,6 +119,7 @@ function init() {
   focusSelector.value = null;
   anchorSelector.value = null;
   lastAnchorSelector.value = null;
+  contextVisible.value = !hasSequenceId(routeSequenceId()) && !routeCommentId();
   latestVisible.value = false;
   jumping.value = false;
 
@@ -296,6 +303,37 @@ async function jumpToLatest() {
   }
 }
 
+async function jumpToUnread() {
+  if (jumping.value) return;
+  const currentLoader = loader.value;
+  const unreadSequenceId = currentLoader?.firstUnreadSequenceId();
+  if (!unreadSequenceId) return;
+  jumping.value = true;
+  cancelSettledScroll();
+  focusSelector.value = null;
+  anchorSelector.value = null;
+  currentLoader.addLoadUnreadRule();
+  currentLoader.updateCollection();
+  const target = `.sequenceId-${unreadSequenceId}`;
+  const cached = Records.topicItems.find({topicId: currentLoader.topic.id, sequenceId: unreadSequenceId}).length > 0;
+  try {
+    if (cached) {
+      await nextTick();
+      if (loader.value !== currentLoader) return;
+      ScrollService.scrollTo(target);
+    }
+    await currentLoader.fetch();
+    if (loader.value !== currentLoader) return;
+    currentLoader.updateCollection();
+    await nextTick();
+    if (!cached) ScrollService.scrollTo(`.sequenceId-${currentLoader.firstUnreadSequenceId()}`);
+  } catch (error) {
+    if (loader.value === currentLoader && error.status) EventBus.$emit('pageError', error);
+  } finally {
+    if (loader.value === currentLoader) jumping.value = false;
+  }
+}
+
 function loadContent(remoteTopicParams = null) {
   if (!topic.value) { return fetchInitialContent(); }
   if (loadedKey.value !== route.params.key) { return; }
@@ -412,7 +450,22 @@ function shouldSettleAnchorScroll() {
           topic-list.pr-1.pr-sm-3.px-sm-2(:loader="loader" :collection="loader.collection" :focus-selector="focusSelector")
         topic-actions-panel(:topic="topic")
     .topic-page__latest.lmo-no-print(v-if="showLatest")
-      v-btn(rounded color="info" :prepend-icon="mdiArrowDown" :loading="jumping" @click="jumpToLatest") {{ t('strand_nav.latest') }}
+      v-btn-group(rounded="pill" divided elevation="2" color="info")
+        v-btn.topic-page__jump-unread(
+          v-if="hasUnread"
+          color="info"
+          variant="flat"
+          :prepend-icon="mdiMessageBadgeOutline"
+          :loading="jumping"
+          @click="jumpToUnread"
+        ) {{ t('strand_nav.new_to_you') }}
+        v-btn.topic-page__jump-latest(
+          color="info"
+          variant="flat"
+          :prepend-icon="mdiArrowDown"
+          :loading="jumping"
+          @click="jumpToLatest"
+        ) {{ t('strand_nav.latest') }}
   topic-toc-nav(v-if="loader" :topic="topic" :loader="loader" :key="topic.id")
 </template>
 

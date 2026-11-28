@@ -1,16 +1,16 @@
 ---
 title: Gyors áttekintés
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: 88b5e1568f1c1744
   tabs: fccc6d9caf1e3f52
   sidebar: f465b684620f1d2d
-  user-settings: 323649da598cb49e
+  user-settings: 29815a604f96c025
   notifications: 4999d9a28ffdc31a
   what-to-do-next: c106e04cbffabed6
   mobile-navigation: 12591d28f3abcee9
@@ -81,11 +81,11 @@ Az oldalsávban válthatsz az **Összes csoport** nézet, a csoportjaid és az a
 
 ### Felhasználói beállítások
 
-Válaszd ki a nevedet az oldalsávban a felhasználói menüd megnyitásához.
+Válaszd ki a nevedet az oldalsávban a **Felhasználói beállítások** megnyitásához.
 
 ![](user_settings_sidebar.png)
 
-Ebben a menüben szerkesztheted a profilodat, módosíthatod az értesítési beállításaidat, kiválaszthatod a megjelenési témát, kezelheted a fiókodat és kijelentkezhetsz.
+A Felhasználói beállításokban szerkesztheted a profilodat, módosíthatod az értesítési beállításaidat, kiválaszthatod a megjelenési témát (világos, sötét vagy az operációs rendszerhez igazodó), kezelheted a jelszavadat, a hozzáférési kulcsaidat és az API-hozzáférésedet, összevonhatod a fiókjaidat, kijelentkezhetsz, illetve inaktiválhatod és törölheted a fiókodat.
 
 <!-- translation-section: notifications -->
 

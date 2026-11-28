@@ -1,18 +1,18 @@
 ---
 title: Объединить аккаунты
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: c7acbbbb6c9ae892
-  start-the-merge: 99411038b1f34ad2
+  start-the-merge: f3802e579c204f45
   verify-the-account-you-want-to-keep: a83cdfc5f215ec46
   what-happens-after-the-merge: aabcf368edbe013e
 title_source: 3f284252b3814ab3
@@ -40,7 +40,7 @@ title_generated: 05e6875c436f460f
 ## Начните объединение
 
 1. Войдите в **аккаунт, который вы хотите удалить**.
-2. Откройте боковую панель, выберите своё имя и выберите **Редактировать профиль**.
+2. Откройте боковую панель и выберите своё имя, чтобы открыть **Настройки пользователя**.
 3. Выберите **Объединить аккаунты**.
 
 ![Действия в профиле с выделенным пунктом «Объединить аккаунты»](merge_accounts_profile.png)

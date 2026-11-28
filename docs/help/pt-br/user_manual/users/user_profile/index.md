@@ -1,32 +1,32 @@
 ---
 title: Seu perfil
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: f782a6a3a9b074b2
+  edit-profile: '028c3e169e3a6df9'
   update-your-personal-info: ec7518700b147003
   uploading-a-profile-photo: 3863b5f9ce903f3a
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: c19ba14c3edb2319
+  resetting-your-password: 52146cb35e9707c0
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
-  passkeys: 4c9330d97df94142
+  passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 44ed81f8c238adbd
-  edit-profile: d8298b41bd7bbff6
+  edit-profile: 7483a0fa38214c63
   update-your-personal-info: cbf16bdce6bbd3a2
   uploading-a-profile-photo: 4652173ac47496e6
   language-settings: e7ddaf8f950c365a
-  resetting-your-password: c851f61d6d9d7833
+  resetting-your-password: 477e214fcfd65008
   merge-accounts: f6bab6c36180cca9
   deleting-your-account: d05d8d05aecb9f26
   time-zone: 8f004764afbdc65e
-  passkeys: ede4fc8708ea12cb
+  passkeys: a3d58398fe1d6334
 title_source: 528d89ad72cba22e
 title_generated: 9f249d9aa487d528
 ---
@@ -41,7 +41,7 @@ Seu perfil ajuda as pessoas a reconhecer você no Loomio. Adicione uma foto, uma
 
 ## Editar perfil
 
-Abra seu menu de usuário selecionando seu nome na barra lateral e selecione **Editar perfil**. Se a barra lateral estiver fechada, abra-a usando o botão de menu (**☰**).
+Selecione seu nome na barra lateral para abrir **Configurações do usuário** e selecione **Editar perfil**. Se a barra lateral estiver fechada, abra-a usando o botão de menu (**☰**).
 
 ![](edit_profile.png)
 
@@ -83,7 +83,7 @@ As opções de enquetes de horário usam o fuso horário salvo no seu perfil. At
 
 ## Redefinir sua senha
 
-Para alterar sua senha, abra sua página de perfil e selecione **Redefinir senha**.
+Para alterar sua senha, abra **Configurações do usuário** selecionando seu nome na barra lateral e selecione **Redefinir senha**.
 
 ![](reset_password.png#width-90)
 
@@ -91,7 +91,7 @@ Para alterar sua senha, abra sua página de perfil e selecione **Redefinir senha
 
 ## Chaves de acesso
 
-Você pode adicionar, nomear e remover chaves de acesso na sua página de perfil para entrar usando a impressão digital, o reconhecimento facial, o PIN ou a chave de segurança do seu dispositivo. Consulte [Entrar com uma chave de acesso](../signing_in#sign-in-with-a-passkey).
+Você pode adicionar, nomear e remover chaves de acesso em **Configurações do usuário → Chaves de acesso** para entrar usando a impressão digital, o reconhecimento facial, o PIN ou a chave de segurança do seu dispositivo. Consulte [Entrar com uma chave de acesso](../signing_in#sign-in-with-a-passkey).
 
 <!-- translation-section: merge-accounts -->
 

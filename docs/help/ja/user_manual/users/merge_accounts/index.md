@@ -1,18 +1,18 @@
 ---
 title: アカウントを統合する
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 35aa4f6032f59918
-  start-the-merge: 8de5b3c0420a1b95
+  start-the-merge: 237f43ebe9dd2be6
   verify-the-account-you-want-to-keep: 1910476bdc6e4246
   what-happens-after-the-merge: 339f83c9f26b8fe6
 title_source: 3f284252b3814ab3
@@ -40,7 +40,7 @@ title_generated: b9d766908b3e0af7
 ## 統合を開始する
 
 1. **使用を終了するアカウント**にサインインします。
-2. サイドバーを開き、自分の名前を選択して、**プロファイル編集**を選択します。
+2. サイドバーを開き、自分の名前を選択して、**ユーザー設定**を開きます。
 3. **アカウントを統合する**を選択します。
 
 ![「アカウントを統合する」が強調表示されたプロファイルの操作メニュー](merge_accounts_profile.png)

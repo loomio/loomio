@@ -1,32 +1,32 @@
 ---
 title: A profilod
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: f782a6a3a9b074b2
+  edit-profile: '028c3e169e3a6df9'
   update-your-personal-info: ec7518700b147003
   uploading-a-profile-photo: 3863b5f9ce903f3a
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: c19ba14c3edb2319
+  resetting-your-password: 52146cb35e9707c0
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
-  passkeys: 4c9330d97df94142
+  passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 47f4e3a3a1dad64b
-  edit-profile: a02d1a8842a23142
+  edit-profile: 7bd6f5430f82f756
   update-your-personal-info: 5c962cb7cca2d304
   uploading-a-profile-photo: 4c4dc60ae87d2623
   language-settings: dfb00e79cc940a37
-  resetting-your-password: 70c574c903d84cb4
+  resetting-your-password: 9129a014f2a15621
   merge-accounts: 88472d3fde96b727
   deleting-your-account: d6de50d2f0efad46
   time-zone: bd578df908dc128e
-  passkeys: f4031ad600990b48
+  passkeys: f55b05a013b53958
 title_source: 528d89ad72cba22e
 title_generated: b0abe97f76d97f5e
 ---
@@ -41,7 +41,7 @@ A profilod segít másoknak felismerni téged a Loomióban. Adj hozzá egy fény
 
 ## Profil szerkesztése
 
-Az oldalsávban a nevedet kiválasztva nyisd meg a felhasználói menüt, majd válaszd ki a **Profil szerkesztése** lehetőséget. Ha az oldalsáv nincs nyitva, nyisd meg a menügombbal (**☰**).
+Az oldalsávban a nevedet kiválasztva nyisd meg a **Felhasználói beállítások** menüt, majd válaszd ki a **Profil szerkesztése** lehetőséget. Ha az oldalsáv nincs nyitva, nyisd meg a menügombbal (**☰**).
 
 ![](edit_profile.png)
 
@@ -83,7 +83,7 @@ Az időpontszavazás lehetőségei a profilodban mentett időzónát használjá
 
 ## Jelszavad visszaállítása
 
-A jelszavad módosításához nyisd meg a profiloldaladat, és válaszd a **Jelszó visszaállítása** lehetőséget.
+A jelszavad módosításához az oldalsávban a nevedet kiválasztva nyisd meg a **Felhasználói beállítások** menüt, majd válaszd ki a **Jelszó visszaállítása** lehetőséget.
 
 ![](reset_password.png#width-90)
 
@@ -91,7 +91,7 @@ A jelszavad módosításához nyisd meg a profiloldaladat, és válaszd a **Jels
 
 ## Hozzáférési kulcsok
 
-A profiloldaladon hozzáférési kulcsokat adhatsz hozzá, nevezhetsz el és távolíthatsz el, hogy az eszközöd ujjlenyomat-olvasójával, arcfelismerésével, PIN-kódjával vagy biztonsági kulccsal jelentkezhess be. Lásd a [Bejelentkezés hozzáférési kulccsal](../signing_in#sign-in-with-a-passkey) oldalt.
+A **Felhasználói beállítások → Hozzáférési kulcsok** menüpontban hozzáférési kulcsokat adhatsz hozzá, nevezhetsz el és távolíthatsz el, hogy az eszközöd ujjlenyomat-olvasójával, arcfelismerésével, PIN-kódjával vagy biztonsági kulccsal jelentkezhess be. Lásd a [Bejelentkezés hozzáférési kulccsal](../signing_in#sign-in-with-a-passkey) oldalt.
 
 <!-- translation-section: merge-accounts -->
 

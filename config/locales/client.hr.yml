@@ -757,6 +757,7 @@ hr:
     dark_blue: Tamnoplava
     whats_new: Što je novo
     mobile_app_settings: Postavke za mobilne uređaje
+    os: OS
   membership_card:
     group_members: Članovi grupe
     poll_members: "%{pollType} članova"
@@ -3372,6 +3373,7 @@ hr:
     leave_group_description: Napustite ovu grupu i prestanite primati obavijesti.
     destroy_group_description: Zakažite trajno brisanje ove grupe i njezina sadržaja.
     change_volume_description: Odabir učestalosti primanja obavijesti e-poštom i push obavijesti iz ove grupe.
+    email_group_title: Pošaljite e-poštu za pokretanje niti
   pagination:
     page_of: Stranica {page} od {total}
     previous_page: Prethodna stranica
@@ -3407,3 +3409,17 @@ hr:
       unclear_who_decides: Nije jasno tko odlučuje
       voting_without_discussion: Glasanje bez dovoljno rasprave
     pain_points_hint: Odabir do 2
+  user_settings_page:
+    profile_and_preferences: Profil i postavke
+    security_and_accounts: Sigurnost i računi
+    deactivate_or_delete: Deaktivirajte ili izbrišite
+    edit_profile_description: Ažurirajte ime, e-adresu, profilnu sliku, vremensku zonu i jezik.
+    mobile_settings_description: Upravljajte postavkama obavijesti i uređaja za mobilnu aplikaciju.
+    change_password_description: Ažurirajte lozinku za prijavu.
+    passkeys_description: Prijavite se brzo i sigurno pristupnim ključem na svom uređaju.
+    api_access: API pristup
+    api_access_description: Pregledajte svoj korisnički API ključ i ID-jeve grupa za povezivanje agenata i drugih alata.
+    merge_accounts_description: Spojite drugi Loomio račun s ovim.
+    sign_out_description: Odjavite se iz Loomija na ovom uređaju.
+    notification_preferences_description: Odabir načina i vremena primanja obavijesti e-poštom i push obavijesti.
+    theme_description: Odabir svijetle ili tamne teme ili teme prema postavci vašeg uređaja.

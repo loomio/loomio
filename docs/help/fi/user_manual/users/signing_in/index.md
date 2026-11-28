@@ -1,13 +1,13 @@
 ---
 title: Kirjautuminen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -16,7 +16,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: 92ba641c336f6816
-  sign-in-with-a-passkey: f35264370aff4947
+  sign-in-with-a-passkey: ec5475cd71056467
   sign-in-with-email-and-password: 4067ca61b5bba88b
   get-a-sign-in-code: 679e68d4f4cd7676
   create-an-account: 38bbe6ce8fd43930
@@ -41,7 +41,7 @@ Loomio.comissa voit kirjautua sisään pääsyavaimella, sähköpostiosoitteella
 
 Valitse **Käytä salasanaa** — sinun ei tarvitse ensin syöttää sähköpostiosoitetta. Selaimesi tai laitteesi näyttää käytettävissäsi olevat Loomion pääsyavaimet ja pyytää sinua avaamaan yhden niistä näytön lukituksella, sormenjäljellä, kasvojentunnistuksella, tunnusluvulla tai turva-avaimella.
 
-Voit lisätä, nimetä ja poistaa pääsyavaimia profiilissasi. Turvallisuussyistä Loomio saattaa pyytää sinua kirjautumaan uudelleen sisään ennen niiden muuttamista. Anna jokaiselle pääsyavaimelle selkeä nimi, kuten ”Työkannettava” tai ”Puhelin”. Pääsyavaimet on sidottu siihen Loomio-sivustoon, jolla loit ne, ja ne voivat synkronoitua laitteiden välillä laitteesi tai salasananhallintasi kautta.
+Voit lisätä, nimetä ja poistaa pääsyavaimia kohdassa **Käyttäjäasetukset → Pääsyavaimet**. Turvallisuussyistä Loomio saattaa pyytää sinua kirjautumaan uudelleen sisään ennen niiden muuttamista. Anna jokaiselle pääsyavaimelle selkeä nimi, kuten ”Työkannettava” tai ”Puhelin”. Pääsyavaimet on sidottu siihen Loomio-sivustoon, jolla loit ne, ja ne voivat synkronoitua laitteiden välillä laitteesi tai salasananhallintasi kautta.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

@@ -759,6 +759,7 @@ nl_NL:
     dark_blue: Donkerblauw
     whats_new: Wat is er nieuw?
     mobile_app_settings: Mobiele instellingen
+    os: OS
   membership_card:
     group_members: Groepsleden
     poll_members: "%{pollType} gebruikers"
@@ -3398,6 +3399,7 @@ nl_NL:
     export_data_description: Download een kopie van de threads, peilingen, reacties en leden van deze groep.
     leave_group_description: Verlaat deze groep en ontvang geen meldingen meer.
     destroy_group_description: Plan het definitief verwijderen van deze groep en de inhoud ervan.
+    email_group_title: Stuur een e-mail om een thread te starten
   pagination:
     page_of: Pagina {page} van {total}
     previous_page: Vorige pagina
@@ -3433,3 +3435,17 @@ nl_NL:
       few_voices_dominate: Een paar stemmen overheersen
       unclear_who_decides: Onduidelijk wie beslist
       voting_without_discussion: Stemmen zonder genoeg discussie
+  user_settings_page:
+    profile_and_preferences: Profiel & voorkeuren
+    security_and_accounts: Beveiliging & accounts
+    deactivate_or_delete: Deactiveren of verwijderen
+    edit_profile_description: Werk je naam, e-mailadres, profielfoto, tijdzone en taal bij.
+    notification_preferences_description: Kies hoe en wanneer je e-mails en pushmeldingen ontvangt.
+    mobile_settings_description: Beheer meldingen en apparaatinstellingen voor de mobiele app.
+    theme_description: Kies licht, donker of de instelling van je apparaat.
+    change_password_description: Wijzig het wachtwoord waarmee je inlogt.
+    passkeys_description: Log snel en veilig in met een passkey op je apparaat.
+    api_access: API-toegang
+    api_access_description: Bekijk je gebruikers-API-sleutel en groeps-ID's om agents en andere tools te koppelen.
+    merge_accounts_description: Voeg een ander Loomio-account samen met dit account.
+    sign_out_description: Log uit bij Loomio op dit apparaat.

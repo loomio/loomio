@@ -1,32 +1,32 @@
 ---
 title: Je profiel
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: f782a6a3a9b074b2
+  edit-profile: '028c3e169e3a6df9'
   update-your-personal-info: ec7518700b147003
   uploading-a-profile-photo: 3863b5f9ce903f3a
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: c19ba14c3edb2319
+  resetting-your-password: 52146cb35e9707c0
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
-  passkeys: 4c9330d97df94142
+  passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: a35b4a423bbdfe39
-  edit-profile: 2229cb1b25e0fb50
+  edit-profile: efbab4ba86629964
   update-your-personal-info: 119a47537fde6240
   uploading-a-profile-photo: 6a33c21891bc0dfa
   language-settings: b0b6571d190ae10b
-  resetting-your-password: 14be8b82180afd3c
+  resetting-your-password: 8212bacecfab9477
   merge-accounts: c9e6d5b192f8df14
   deleting-your-account: 013d3acdf265a78f
   time-zone: 3f38e7bf81da8afb
-  passkeys: f51746673ba4d9ab
+  passkeys: da15467ea156cc8c
 title_source: 528d89ad72cba22e
 title_generated: 02676a8214e00e60
 ---
@@ -41,7 +41,7 @@ Je profiel helpt mensen je te herkennen in Loomio. Voeg een foto, een introducti
 
 ## Profiel bewerken
 
-Open je gebruikersmenu door je naam in de zijbalk te selecteren en selecteer vervolgens **Profiel bewerken**. Als de zijbalk gesloten is, open je deze met de menuknop (**☰**).
+Selecteer je naam in de zijbalk om **Gebruikersinstellingen** te openen en selecteer vervolgens **Profiel bewerken**. Als de zijbalk gesloten is, open je deze met de menuknop (**☰**).
 
 ![](edit_profile.png)
 
@@ -83,7 +83,7 @@ Opties in tijdpeilingen gebruiken de tijdzone die in jouw profiel is opgeslagen.
 
 ## Je wachtwoord opnieuw instellen
 
-Open je profielpagina en selecteer **Wachtwoord opnieuw instellen** om je wachtwoord te wijzigen.
+Open **Gebruikersinstellingen** door je naam in de zijbalk te selecteren en selecteer vervolgens **Wachtwoord opnieuw instellen** om je wachtwoord te wijzigen.
 
 ![](reset_password.png#width-90)
 
@@ -91,7 +91,7 @@ Open je profielpagina en selecteer **Wachtwoord opnieuw instellen** om je wachtw
 
 ## Passkeys
 
-Je kunt op je profielpagina passkeys toevoegen, een naam geven en verwijderen om in te loggen met de vingerafdrukherkenning, gezichtsherkenning of pincode van je apparaat, of met een beveiligingssleutel. Zie [Inloggen met een passkey](../signing_in#sign-in-with-a-passkey).
+Je kunt onder **Gebruikersinstellingen → Passkeys** passkeys toevoegen, een naam geven en verwijderen om in te loggen met de vingerafdrukherkenning, gezichtsherkenning of pincode van je apparaat, of met een beveiligingssleutel. Zie [Inloggen met een passkey](../signing_in#sign-in-with-a-passkey).
 
 <!-- translation-section: merge-accounts -->
 

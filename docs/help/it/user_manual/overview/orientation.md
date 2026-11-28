@@ -1,16 +1,16 @@
 ---
 title: Panoramica rapida
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: 847d547e94769517
   tabs: 3c66b0b1e1963023
   sidebar: 4c0fe33a1cdbb70e
-  user-settings: ded0b71affd6fdb4
+  user-settings: ea02e38e2f5af070
   notifications: 3bfc8116f9828818
   what-to-do-next: 1f6b6022f77503a7
   mobile-navigation: 622bb294dc8e215c
@@ -81,11 +81,11 @@ Usa la barra laterale per passare da **Tutti i gruppi** ai tuoi gruppi e sottogr
 
 ### Impostazioni utente
 
-Seleziona il tuo nome nella barra laterale per aprire il tuo menu utente.
+Seleziona il tuo nome nella barra laterale per aprire **Impostazioni utente**.
 
 ![](user_settings_sidebar.png)
 
-Da questo menu puoi modificare il tuo profilo, cambiare le impostazioni delle notifiche, scegliere un tema, gestire il tuo account e uscire.
+Da Impostazioni utente puoi modificare il tuo profilo, cambiare le impostazioni delle notifiche, scegliere un tema (Chiaro, Scuro o Sistema operativo), gestire la tua password, le passkey e l'accesso API, unire account, uscire oppure disattivare ed eliminare il tuo account.
 
 <!-- translation-section: notifications -->
 

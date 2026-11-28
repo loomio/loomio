@@ -759,6 +759,7 @@ hu:
     dark_blue: Sötétkék
     whats_new: Újdonságok
     mobile_app_settings: Mobil beállítások
+    os: Rendszer
   membership_card:
     group_members: Csoporttagok
     poll_members: "%{pollType} tagjai"
@@ -3382,6 +3383,7 @@ hu:
     export_data_description: Töltsd le a csoport szálainak, szavazásainak, hozzászólásainak és tagjainak másolatát.
     leave_group_description: Lépj ki a csoportból, és ne kapj több értesítést.
     destroy_group_description: Ütemezd a csoport és tartalma végleges törlését.
+    email_group_title: Küldj e-mailt új szál indításához
   pagination:
     page_of: "{page}. oldal / {total}"
     previous_page: Előző oldal
@@ -3417,3 +3419,17 @@ hu:
       few_voices_dominate: Néhányan uralják a beszélgetést
       unclear_who_decides: Nem világos, ki dönt
       voting_without_discussion: Szavazás elegendő beszélgetés nélkül
+  user_settings_page:
+    profile_and_preferences: Profil és beállítások
+    security_and_accounts: Biztonság és fiókok
+    deactivate_or_delete: Felfüggesztés vagy törlés
+    edit_profile_description: Módosítsd a neved, e-mail-címed, profilképed, időzónád és nyelved.
+    notification_preferences_description: Válaszd ki, hogyan és mikor kapsz e-mailes és push értesítéseket.
+    mobile_settings_description: Kezeld a mobilalkalmazás értesítési és eszközbeállításait.
+    theme_description: Válassz világos vagy sötét témát, vagy kövesd az eszközöd beállítását.
+    change_password_description: Módosítsd a bejelentkezéshez használt jelszavad.
+    passkeys_description: Jelentkezz be gyorsan és biztonságosan az eszközödön tárolt hozzáférési kulccsal.
+    api_access: API-hozzáférés
+    api_access_description: Nézd meg a felhasználói API-kulcsod és a csoportazonosítókat az ágensek és más eszközök csatlakoztatásához.
+    merge_accounts_description: Vond össze egy másik Loomio-fiókodat ezzel a fiókkal.
+    sign_out_description: Jelentkezz ki a Loomióból ezen az eszközön.

@@ -8,7 +8,7 @@ Your profile helps people recognize you in Loomio. Add a photo, introduction, an
 
 ## Edit profile
 
-Open your user menu by selecting your name in the sidebar, then select **Edit profile**. If the sidebar is closed, open it with the menu button (**☰**).
+Select your name in the sidebar to open **User settings**, then select **Edit profile**. If the sidebar is closed, open it with the menu button (**☰**).
 
 ![](edit_profile.png)
 
@@ -50,7 +50,7 @@ Time poll options use the time zone saved in your profile. Enable **Autodetect t
 
 ## Resetting your password
 
-To change your password, open your profile page and select **Reset Password**.
+To change your password, open **User settings** by selecting your name in the sidebar, then select **Reset Password**.
 
 ![](reset_password.png#width-90)
 
@@ -58,7 +58,7 @@ To change your password, open your profile page and select **Reset Password**.
 
 ## Passkeys
 
-You can add, name, and remove passkeys on your profile page to sign in with your device's fingerprint, face recognition, PIN, or security key. See [Sign in with a passkey](../signing_in#sign-in-with-a-passkey).
+You can add, name, and remove passkeys under **User settings → Passkeys** to sign in with your device's fingerprint, face recognition, PIN, or security key. See [Sign in with a passkey](../signing_in#sign-in-with-a-passkey).
 
 <!-- translation-section: merge-accounts -->
 

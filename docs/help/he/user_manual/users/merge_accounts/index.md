@@ -1,18 +1,18 @@
 ---
 title: מיזוג חשבונות
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 0ff1e04614d3afac
-  start-the-merge: e9bf6ff73a0904a5
+  start-the-merge: 16854421d4b09b84
   verify-the-account-you-want-to-keep: 0e9be036d0e2fd2f
   what-happens-after-the-merge: 16a27ca8ff54dc22
 title_source: 3f284252b3814ab3
@@ -40,7 +40,7 @@ title_generated: 29c17608916bc965
 ## התחלת המיזוג
 
 1. יש להתחבר ל**חשבון לסגירה**.
-2. יש לפתוח את סרגל הצד, לבחור בשם הפרופיל ולבחור ב**עריכת פרופיל**.
+2. יש לפתוח את סרגל הצד ולבחור בשם הפרופיל כדי לפתוח את **הגדרות משתמש**.
 3. יש לבחור ב**מיזוג חשבונות**.
 
 ![פעולות הפרופיל עם האפשרות מיזוג חשבונות מודגשת](merge_accounts_profile.png)

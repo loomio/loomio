@@ -1,13 +1,13 @@
 ---
 title: Entrar
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -16,7 +16,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: 1bdc9325cf6f569f
-  sign-in-with-a-passkey: 406c210bd5846dce
+  sign-in-with-a-passkey: 4283f9d5b5ad5bf9
   sign-in-with-email-and-password: 81e579fde4965658
   get-a-sign-in-code: 9e4d4da89e99e10c
   create-an-account: 68698119d0bd0e92
@@ -41,7 +41,7 @@ No Loomio.com, você pode entrar com uma chave de acesso, seu e-mail e senha, um
 
 Selecione **Use uma chave de acesso**—você não precisa informar um endereço de e-mail antes. Seu navegador ou dispositivo mostra suas chaves de acesso do Loomio disponíveis e solicita que você desbloqueie uma delas usando o bloqueio de tela, impressão digital, reconhecimento facial, PIN ou chave de segurança.
 
-Você pode adicionar, nomear e remover chaves de acesso no seu perfil. Por segurança, o Loomio pode solicitar que você entre novamente antes de alterá-las. Dê a cada chave de acesso um nome claro, como “Notebook do trabalho” ou “Celular”. As chaves de acesso são vinculadas ao site do Loomio onde você as criou e podem ser sincronizadas entre dispositivos pelo seu dispositivo ou gerenciador de senhas.
+Você pode adicionar, nomear e remover chaves de acesso em **Configurações do usuário → Chaves de acesso**. Por segurança, o Loomio pode solicitar que você entre novamente antes de alterá-las. Dê a cada chave de acesso um nome claro, como “Notebook do trabalho” ou “Celular”. As chaves de acesso são vinculadas ao site do Loomio onde você as criou e podem ser sincronizadas entre dispositivos pelo seu dispositivo ou gerenciador de senhas.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

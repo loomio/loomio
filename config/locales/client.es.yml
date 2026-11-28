@@ -759,6 +759,7 @@ es:
     dark_blue: Azul oscuro
     whats_new: Qué hay de nuevo
     mobile_app_settings: Configuración móvil
+    os: SO
   membership_card:
     group_members: Integrantes del grupo
     poll_members: "%{pollType} integrantes"
@@ -3407,6 +3408,7 @@ es:
     export_data_description: Descarga una copia de los hilos, encuestas, comentarios y miembros de este grupo.
     leave_group_description: Sal de este grupo y deja de recibir notificaciones.
     destroy_group_description: Programa la eliminación permanente de este grupo y su contenido.
+    email_group_title: Envía un correo para iniciar un hilo
   pagination:
     page_of: Página {page} de {total}
     previous_page: Página anterior
@@ -3442,3 +3444,17 @@ es:
       few_voices_dominate: Unas pocas voces dominan
       unclear_who_decides: No está claro quién decide
       voting_without_discussion: Se vota sin suficiente discusión
+  user_settings_page:
+    profile_and_preferences: Perfil y preferencias
+    security_and_accounts: Seguridad y cuentas
+    deactivate_or_delete: Desactivar o eliminar
+    edit_profile_description: Actualiza tu nombre, correo, foto de perfil, zona horaria e idioma.
+    notification_preferences_description: Elige cómo y cuándo recibes notificaciones por correo y push.
+    mobile_settings_description: Gestiona los ajustes de notificaciones y del dispositivo para la app móvil.
+    theme_description: Elige el modo claro, oscuro o el ajuste de tu dispositivo.
+    change_password_description: Actualiza tu contraseña de acceso.
+    passkeys_description: Inicia sesión de forma rápida y segura con una clave de acceso en tu dispositivo.
+    api_access: Acceso a la API
+    api_access_description: Consulta tu clave de API de usuario y los ID de grupo para conectar agentes y otras herramientas.
+    merge_accounts_description: Fusiona otra cuenta de Loomio con esta.
+    sign_out_description: Cierra sesión en Loomio en este dispositivo.

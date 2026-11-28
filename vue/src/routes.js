@@ -7,6 +7,8 @@ const DashboardPeoplePage = () => import('./components/dashboard/people_page.vue
 const NotificationsPage = () => import('./components/notifications/page');
 const ExplorePage = () => import('./components/explore/page');
 const ProfilePage = () => import('./components/profile/page');
+const SettingsPage = () => import('./components/settings/page.vue');
+const PasskeysPage = () => import('./components/settings/passkeys_page.vue');
 const PollVotesPage = () => import('./components/poll/votes_page');
 const PollFormPage = () => import('./components/poll/form_page');
 const PollTemplateFormPage = () => import('./components/poll_template/form_page');
@@ -90,9 +92,13 @@ const router = createRouter({
     {path: '/notifications', component: NotificationsPage},
     {path: '/inbox', component: InboxPage },
     {path: '/explore', component: ExplorePage},
-    {path: '/profile', component: ProfilePage},
+    {path: '/profile', redirect: '/settings/profile'},
+    {path: '/settings', component: SettingsPage},
+    {path: '/settings/profile', component: ProfilePage},
+    {path: '/settings/notifications', component: EmailSettingsPage},
+    {path: '/settings/passkeys', component: PasskeysPage},
     {path: '/contact', component: ContactPage},
-    {path: '/email_preferences', component: EmailSettingsPage },
+    {path: '/email_preferences', redirect: to => ({ path: '/settings/notifications', query: to.query })},
     {path: '/p/:key/edit', component: PollFormPage },
     {path: '/p/:key/votes', component: PollVotesPage },
     {path: '/p/new', component: PollFormPage },

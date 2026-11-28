@@ -1,13 +1,13 @@
 ---
 title: Se connecter
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -16,7 +16,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: 9b11be29fc220ee1
-  sign-in-with-a-passkey: a8544081cd140da0
+  sign-in-with-a-passkey: 9640a5a7ae14267f
   sign-in-with-email-and-password: 80cc61bdaa6d7113
   get-a-sign-in-code: 18737012d60eae7d
   create-an-account: 623b824964a0e7bf
@@ -41,7 +41,7 @@ Sur Loomio.com, vous pouvez vous connecter avec une clé d’accès, votre adres
 
 Sélectionnez **Utiliser une clé d’accès** : vous n’avez pas besoin de saisir votre adresse e-mail au préalable. Votre navigateur ou votre appareil affiche les clés d’accès Loomio disponibles et vous demande d’en déverrouiller une à l’aide du verrouillage de l’écran, de votre empreinte digitale, de la reconnaissance faciale, d’un code PIN ou d’une clé de sécurité.
 
-Vous pouvez ajouter, nommer et supprimer des clés d’accès depuis votre profil. Pour des raisons de sécurité, Loomio peut vous demander de vous reconnecter avant de les modifier. Donnez à chaque clé d’accès un nom clair, comme « Ordinateur portable du travail » ou « Téléphone ». Les clés d’accès sont liées au site Loomio sur lequel vous les avez créées et peuvent être synchronisées entre vos appareils par votre appareil ou votre gestionnaire de mots de passe.
+Vous pouvez ajouter, nommer et supprimer des clés d’accès dans **Paramètres utilisateur → Clés d’accès**. Pour des raisons de sécurité, Loomio peut vous demander de vous reconnecter avant de les modifier. Donnez à chaque clé d’accès un nom clair, comme « Ordinateur portable du travail » ou « Téléphone ». Les clés d’accès sont liées au site Loomio sur lequel vous les avez créées et peuvent être synchronisées entre vos appareils par votre appareil ou votre gestionnaire de mots de passe.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

@@ -1,12 +1,12 @@
 ---
 title: ユーザーAPI
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
-  introduction: 2d91e17b37de30b4
+  introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
   endpoint-summary: faaeafa590fb56e0
   groups: 0473f1f7fb78f074
@@ -82,7 +82,7 @@ sections:
   poll-detailed-options: 1df1348a129c3991
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
-  introduction: 8691e487dc224f4a
+  introduction: 3da66c62b9f8bad8
   response-size-and-related-records: 5302d6f810ec3c28
   endpoint-summary: e431ca7f4887b94a
   groups: 95e133438e155e03
@@ -173,7 +173,7 @@ title_generated: 9d80e3857ccdabb2
 
 操作を実行するLoomioユーザーアカウントのAPIキーを使用してください。連携用のアカウントをアンケートに招待したり、通知を送信したりする必要がない場合は、専用のボットアカウントが役立ちます。
 
-ログインしているユーザーは、[APIアクセスページ](/profile/api_access)でAPIキーとグループIDを確認できます。
+ログインしているユーザーは、[APIアクセスページ](/settings/api)（**ユーザー設定 → APIアクセス**内）でAPIキーとグループIDを確認できます。
 
 APIキーは`Authorization: Bearer`ヘッダーで送信してください。URLはプロキシやアクセスログに記録される可能性があるため、クエリ文字列に含まれるAPIキーは拒否されます。
 

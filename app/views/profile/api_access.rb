@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 class Views::Profile::ApiAccess < Views::BasicLayout
-  def initialize(api_key:, groups:)
+  def initialize(api_key:, groups:, base_url: "https://www.loomio.com")
     super(
       title: "API access",
       description: "Your Loomio User API key and group IDs",
@@ -9,6 +9,7 @@ class Views::Profile::ApiAccess < Views::BasicLayout
     )
     @api_key = api_key
     @groups = groups
+    @base_url = base_url
   end
 
   def view_template
@@ -50,6 +51,21 @@ class Views::Profile::ApiAccess < Views::BasicLayout
           text-align: left;
         }
 
+        .api-access__back {
+          display: inline-block;
+          margin-bottom: 0.75rem;
+          text-decoration: none;
+        }
+
+        .api-access__back:hover {
+          text-decoration: underline;
+        }
+
+        .api-access__note {
+          color: #555;
+          font-size: 0.9rem;
+        }
+
         .api-access__links li {
           margin-bottom: 0.5rem;
         }
@@ -57,33 +73,40 @@ class Views::Profile::ApiAccess < Views::BasicLayout
     end
 
     main(class: "api-access") do
+      a(class: "api-access__back", href: "/settings") { "← Back to settings" }
       h1 { "API access" }
-      p { "Use this page to find the credentials and group IDs needed for the Loomio User API." }
+      p { "Connect scripts, automations, or AI agents to your Loomio account with the User API." }
 
       section(class: "api-access__card", aria_labelledby: "api-key-heading") do
         h2(id: "api-key-heading") { "Your API key" }
         code(class: "api-access__key") { @api_key }
-        p { "Treat this key like a password. Requests made with it have the same access and permissions as your account." }
-        p { "Your API key rotates when you change your password. Update your integrations with the new key after changing your password." }
+        p { "Keep this key private — anything using it can act as your account with all of your permissions. Changing your password generates a new key, so update your integrations if you reset it." }
 
-        h3 { "Bearer authentication" }
-        p { "Send the key in the Authorization header:" }
-        code(class: "api-access__example") { "Authorization: Bearer YOUR_API_KEY" }
-
-        h3 { "Change from API key query parameters" }
-        p { "API keys are no longer accepted in URL query parameters because URLs can be recorded in browser history, proxy logs, and server access logs." }
+        h3 { "Quick example" }
+        p { "Send your key in the Authorization header. For example, to list your groups:" }
+        code(class: "api-access__example") do
+          "curl #{@base_url}/api/user0/groups \\\n  -H 'Authorization: Bearer YOUR_API_KEY'"
+        end
+        p(class: "api-access__note") do
+          plain "Passing "
+          code { "?api_key=..." }
+          plain " in the URL is not supported. Always send it in the header."
+        end
         p do
-          plain "Requests using "
-          code { "?api_key=YOUR_API_KEY" }
-          plain " no longer work. Use "
-          code { "Authorization: Bearer YOUR_API_KEY" }
-          plain " instead."
+          plain "See the "
+          a(href: "/docs/en/user_manual/integrations/api/user-api") { "User API documentation" }
+          plain " for all endpoints and examples — you can also point an AI agent directly at it."
         end
       end
 
       section(class: "api-access__card", aria_labelledby: "group-ids-heading") do
         h2(id: "group-ids-heading") { "Your group IDs" }
         if @groups.any?
+          p do
+            plain "Use these IDs when an endpoint asks for a "
+            code { "group_id" }
+            plain "."
+          end
           table(class: "api-access__groups") do
             thead do
               tr do
@@ -101,16 +124,7 @@ class Views::Profile::ApiAccess < Views::BasicLayout
             end
           end
         else
-          p { "You do not belong to any active groups." }
-        end
-      end
-
-      section(class: "api-access__card", aria_labelledby: "documentation-heading") do
-        h2(id: "documentation-heading") { "Documentation" }
-        ul(class: "api-access__links") do
-          li { a(href: "/docs/en/user_manual/integrations/api/user-api") { "User API documentation" } }
-          li { a(href: "/docs/en/user_manual/integrations/api") { "API overview" } }
-          li { a(href: "/docs/en/user_manual/integrations/api/server-api") { "Server API documentation" } }
+          p { "You don't belong to any active groups yet." }
         end
       end
     end

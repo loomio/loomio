@@ -25,7 +25,8 @@ test.describe('passkeys', () => {
 
   test('registers a passkey, signs in with it, and removes it', async ({ page, flash }) => {
     await page.goto('/dev/setup_discussion');
-    await page.goto('/profile');
+    await page.goto('/settings');
+    await page.locator('.user-page__passkeys').click();
     const name = passkeySettings(page).locator('.passkey-settings__name input');
     await expect(name).toHaveValue(/passkey/i);
     await name.fill('Test passkey');
@@ -38,7 +39,8 @@ test.describe('passkeys', () => {
     await expect(flash).toContainText('Signed in successfully');
     await expect(page.locator('.dashboard-page')).toBeVisible();
 
-    await page.goto('/profile');
+    await page.goto('/settings');
+    await page.locator('.user-page__passkeys').click();
     await expect(passkeySettings(page)).toContainText('Test passkey');
     await page.locator('.passkey-settings__remove').click();
     await expect(flash).toContainText('Passkey removed');

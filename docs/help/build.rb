@@ -14,6 +14,7 @@ require "yaml"
 
 require_relative "template"
 require_relative "screenshots"
+require_relative "../../lib/version"
 
 module Docs
   SOURCE_ROOT = Pathname(__dir__).expand_path.freeze
@@ -481,7 +482,7 @@ module Docs
     end
 
     def changelog_markdown
-      index = ENGLISH_ROOT.join(CHANGELOG_INDEX).read.rstrip
+      index = ENGLISH_ROOT.join(CHANGELOG_INDEX).read.rstrip.gsub("{{LOOMIO_VERSION}}", Version.current)
       directory = ENGLISH_ROOT.join(File.dirname(CHANGELOG_INDEX))
       entries = directory.children
         .select { |path| path.file? && path.basename.to_s.match?(CHANGELOG_PATTERN) }

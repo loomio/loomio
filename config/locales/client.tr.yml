@@ -757,6 +757,7 @@ tr:
     dark_blue: Koyu mavi
     whats_new: Ne var ne yok
     mobile_app_settings: Mobil ayarlar
+    os: İşletim sistemi
   membership_card:
     group_members: Grup üyeleri
     poll_members: "%{pollType} üye"
@@ -3368,6 +3369,7 @@ tr:
     export_data_description: Bu grubun ileti dizilerinin, anketlerinin, yorumlarının ve üyelerinin bir kopyasını indirin.
     leave_group_description: Bu gruptan ayrılın ve bildirim almayı durdurun.
     destroy_group_description: Bu grubun ve içeriğinin kalıcı olarak silinmesini planlayın.
+    email_group_title: İleti dizisi başlatmak için e-posta gönderin
   pagination:
     page_of: Sayfa {page} / {total}
     previous_page: Önceki sayfa
@@ -3403,3 +3405,17 @@ tr:
       few_voices_dominate: Birkaç kişinin sözü baskın çıkıyor
       unclear_who_decides: Kimin karar verdiği belirsiz
       voting_without_discussion: Yeterince tartışmadan oy veriliyor
+  user_settings_page:
+    profile_and_preferences: Profil ve tercihler
+    security_and_accounts: Güvenlik ve hesaplar
+    deactivate_or_delete: Devre dışı bırak veya sil
+    edit_profile_description: Adınızı, e-postanızı, profil fotoğrafınızı, saat diliminizi ve dilinizi güncelleyin.
+    notification_preferences_description: E-posta ve anlık bildirimleri nasıl ve ne zaman alacağınızı seçin.
+    mobile_settings_description: Mobil uygulamanın bildirim ve cihaz ayarlarını yönetin.
+    theme_description: Açık veya koyu temayı seçin ya da cihaz ayarınızı kullanın.
+    change_password_description: Giriş yapmak için kullandığınız parolayı güncelleyin.
+    passkeys_description: Cihazınızdaki geçiş anahtarıyla hızlı ve güvenli giriş yapın.
+    api_access: API erişimi
+    api_access_description: Ajanları ve diğer araçları bağlamak için kullanıcı API anahtarınızı ve grup kimliklerini görüntüleyin.
+    merge_accounts_description: Başka bir Loomio hesabını bu hesapla birleştirin.
+    sign_out_description: Bu cihazda Loomio oturumunuzu kapatın.

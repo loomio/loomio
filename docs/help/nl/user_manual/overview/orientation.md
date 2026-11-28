@@ -1,16 +1,16 @@
 ---
 title: Snel overzicht
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: f34d828735c41825
   tabs: 6f63a42d3cea9735
   sidebar: 1dab8cd2a3440b1a
-  user-settings: 89708aa6f7e85a88
+  user-settings: 9a7dfdcc5ce7cb93
   notifications: 2a4d6b34c90778a7
   what-to-do-next: 9ad93f652345617a
   mobile-navigation: 273ebdde5ee76ed6
@@ -81,11 +81,11 @@ Gebruik de zijbalk om te wisselen tussen **Alle groepen**, je groepen en subgroe
 
 ### Gebruikersinstellingen
 
-Selecteer je naam in de zijbalk om je gebruikersmenu te openen.
+Selecteer je naam in de zijbalk om **Gebruikersinstellingen** te openen.
 
 ![](user_settings_sidebar.png)
 
-Via dit menu kun je je profiel bewerken, meldingsinstellingen wijzigen, een thema kiezen, je account beheren en uitloggen.
+Via Gebruikersinstellingen kun je je profiel bewerken, meldingsinstellingen wijzigen, een thema kiezen (Licht, Donker of OS), je wachtwoord, passkeys en API-toegang beheren, accounts samenvoegen, uitloggen of je account deactiveren en verwijderen.
 
 <!-- translation-section: notifications -->
 

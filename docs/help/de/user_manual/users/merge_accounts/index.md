@@ -1,18 +1,18 @@
 ---
 title: Benutzerkonten zusammenführen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 2296d7ee3a395be8
-  start-the-merge: 67dc2b63cc017066
+  start-the-merge: d739ec2d3be5da91
   verify-the-account-you-want-to-keep: 1f7cdd73849bfef0
   what-happens-after-the-merge: 8708d8c61388bc11
 title_source: 3f284252b3814ab3
@@ -40,7 +40,7 @@ Du brauchst Zugriff auf beide Benutzerkonten und auf die E-Mail-Adresse des Benu
 ## Zusammenführung starten
 
 1. Melde dich bei dem **Benutzerkonto, das du aufgeben möchtest**, an.
-2. Öffne die Seitenleiste, wähle deinen Namen und dann **Profil bearbeiten**.
+2. Öffne die Seitenleiste und wähle deinen Namen, um die **Benutzereinstellungen** zu öffnen.
 3. Wähle **Benutzerkonten zusammenführen**.
 
 ![Die Profilaktionen mit hervorgehobenem Eintrag „Benutzerkonten zusammenführen“](merge_accounts_profile.png)

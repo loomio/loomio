@@ -757,6 +757,7 @@ he:
     dark_blue: כחול כהה
     whats_new: מה חדש
     mobile_app_settings: הגדרות ניידות
+    os: מערכת ההפעלה
   membership_card:
     group_members: חברי הקבוצה
     poll_members: חברי %{pollType}
@@ -3390,6 +3391,7 @@ he:
     leave_group_description: ניתן לעזוב את הקבוצה הזו ולהפסיק לקבל התראות.
     destroy_group_description: ניתן לתזמן מחיקה לצמיתות של הקבוצה הזו והתוכן שלה.
     change_volume_description: בחירה בתדירות קבלת התראות בדוא״ל והתראות דחיפה מהקבוצה הזו.
+    email_group_title: שליחת מייל לפתיחת שרשור
   pagination:
     page_of: עמוד {page} מתוך {total}
     previous_page: העמוד הקודם
@@ -3425,3 +3427,17 @@ he:
       unclear_who_decides: לא ברור מי מחליט
       voting_without_discussion: הצבעה בלי מספיק דיון
     pain_points_hint: בחירה של עד 2
+  user_settings_page:
+    profile_and_preferences: פרופיל והעדפות
+    security_and_accounts: אבטחה וחשבונות
+    deactivate_or_delete: השבתה או מחיקה
+    edit_profile_description: לעדכן שם, דוא״ל, תמונת פרופיל, אזור זמן ושפה.
+    mobile_settings_description: לנהל את הגדרות ההתראות והמכשיר של האפליקציה לנייד.
+    change_password_description: לעדכן את הסיסמה המשמשת לכניסה.
+    passkeys_description: להיכנס במהירות ובאופן מאובטח עם מפתח גישה במכשיר.
+    api_access: גישה ל־API
+    api_access_description: לצפות במפתח ה־API האישי ובמזהי הקבוצות כדי לחבר סוכנים וכלים אחרים.
+    merge_accounts_description: למזג חשבון Loomio אחר לתוך החשבון הזה.
+    sign_out_description: לצאת מ־Loomio במכשיר הזה.
+    notification_preferences_description: בחירה באופן ובמועד קבלת התראות בדוא״ל ובדחיפה.
+    theme_description: בחירה בערכת נושא בהירה, כהה או לפי הגדרות המכשיר.

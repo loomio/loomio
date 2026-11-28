@@ -1,13 +1,13 @@
 ---
 title: Bejelentkezés
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -16,7 +16,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: 00dfc1e5311345aa
-  sign-in-with-a-passkey: 9fa2d7adc07c5065
+  sign-in-with-a-passkey: 58639a1195d316ab
   sign-in-with-email-and-password: dbba5a6c64a9174b
   get-a-sign-in-code: 55a465d4c50aa378
   create-an-account: 1f5e3f04df0a0a7a
@@ -41,7 +41,7 @@ A Loomio.com oldalon hozzáférési kulccsal, e-mail-címmel és jelszóval, e-m
 
 Válaszd ki a **Használjon jelszót** lehetőséget – előtte nem kell megadnod az e-mail-címedet. A böngésződ vagy az eszközöd megjeleníti az elérhető Loomio-hozzáférési kulcsaidat, és arra kér, hogy oldd fel az egyiket képernyőzárral, ujjlenyomattal, arcfelismeréssel, PIN-kóddal vagy biztonsági kulccsal.
 
-A profilodban hozzáadhatsz, elnevezhetsz és eltávolíthatsz hozzáférési kulcsokat. Biztonsági okokból a Loomio újabb bejelentkezést kérhet, mielőtt módosítod őket. Adj minden hozzáférési kulcsnak könnyen felismerhető nevet, például „Munkahelyi laptop” vagy „Telefon”. A hozzáférési kulcsok ahhoz a Loomio-oldalhoz kötődnek, ahol létrehoztad őket, és az eszközöd vagy a jelszókezelőd szinkronizálhatja őket az eszközeid között.
+A **Felhasználói beállítások → Hozzáférési kulcsok** menüpontban hozzáadhatsz, elnevezhetsz és eltávolíthatsz hozzáférési kulcsokat. Biztonsági okokból a Loomio újabb bejelentkezést kérhet, mielőtt módosítod őket. Adj minden hozzáférési kulcsnak könnyen felismerhető nevet, például „Munkahelyi laptop” vagy „Telefon”. A hozzáférési kulcsok ahhoz a Loomio-oldalhoz kötődnek, ahol létrehoztad őket, és az eszközöd vagy a jelszókezelőd szinkronizálhatja őket az eszközeid között.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

@@ -1,13 +1,13 @@
 ---
 title: Accedere
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 15eb32ac962bc715
-  sign-in-with-a-passkey: 12038dab660af30d
+  sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
   get-a-sign-in-code: 2857b8b8be3a9bee
   create-an-account: 9ac55c48d388b8a9
@@ -16,7 +16,7 @@ sections:
   sign-out: b4ab119ac81aad77
 generated:
   introduction: a68d42b9c99ab0ba
-  sign-in-with-a-passkey: 6194f80fc3ade564
+  sign-in-with-a-passkey: 03a862d2e5851443
   sign-in-with-email-and-password: 11b29372dfda525c
   get-a-sign-in-code: 9d0ff6b68e90445b
   create-an-account: 5ca4f2036246ad1c
@@ -41,7 +41,7 @@ Su Loomio.com puoi accedere con una passkey, con email e password, con un codice
 
 Seleziona **Usa una passkey**—non devi prima inserire un indirizzo email. Il tuo browser o dispositivo mostra le passkey di Loomio disponibili e ti chiede di sbloccarne una usando il blocco dello schermo, l’impronta digitale, il riconoscimento facciale, il PIN o una chiave di sicurezza.
 
-Puoi aggiungere, assegnare un nome e rimuovere le passkey dal tuo profilo. Per sicurezza, Loomio potrebbe chiederti di accedere di nuovo prima di modificarle. Assegna a ogni passkey un nome chiaro, come “Portatile di lavoro” o “Telefono”. Le passkey sono associate al sito Loomio su cui le hai create e possono essere sincronizzate tra dispositivi tramite il tuo dispositivo o gestore di password.
+Puoi aggiungere, assegnare un nome e rimuovere le passkey in **Impostazioni utente → Passkey**. Per sicurezza, Loomio potrebbe chiederti di accedere di nuovo prima di modificarle. Assegna a ogni passkey un nome chiaro, come “Portatile di lavoro” o “Telefono”. Le passkey sono associate al sito Loomio su cui le hai create e possono essere sincronizzate tra dispositivi tramite il tuo dispositivo o gestore di password.
 
 <!-- translation-section: sign-in-with-email-and-password -->
 

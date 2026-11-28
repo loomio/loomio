@@ -1,32 +1,32 @@
 ---
 title: Oma profiili
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: f782a6a3a9b074b2
+  edit-profile: '028c3e169e3a6df9'
   update-your-personal-info: ec7518700b147003
   uploading-a-profile-photo: 3863b5f9ce903f3a
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: c19ba14c3edb2319
+  resetting-your-password: 52146cb35e9707c0
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
-  passkeys: 4c9330d97df94142
+  passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 571eb96f30d65f8b
-  edit-profile: c69eded36e8813c4
+  edit-profile: e89fd13179ad2b1f
   update-your-personal-info: 21bc7eaaa9e20d24
   uploading-a-profile-photo: 76893ab85a17250e
   language-settings: '09e1c5602d904939'
-  resetting-your-password: 47a85573878957ac
+  resetting-your-password: aab22972d51d8eb8
   merge-accounts: a247bd523920f164
   deleting-your-account: f91e850ac53372a9
   time-zone: 28b812a2c8a1776a
-  passkeys: 2790118922290a12
+  passkeys: 0b7d96eabbb041ff
 title_source: 528d89ad72cba22e
 title_generated: f036aa770febacfc
 needs_review:
@@ -43,7 +43,7 @@ Profiilisi auttaa muita tunnistamaan sinut Loomiossa. Lisää kuva, esittely ja 
 
 ## Muokkaa profiilia
 
-Avaa käyttäjävalikko valitsemalla nimesi sivupalkista ja valitse sitten **Muokkaa profiilia**. Jos sivupalkki on suljettu, avaa se valikkopainikkeella (**☰**).
+Avaa **Käyttäjäasetukset** valitsemalla nimesi sivupalkista ja valitse sitten **Muokkaa profiilia**. Jos sivupalkki on suljettu, avaa se valikkopainikkeella (**☰**).
 
 ![](edit_profile.png)
 
@@ -85,7 +85,7 @@ Aikakyselyn vaihtoehdot käyttävät profiiliisi tallennettua aikavyöhykettä. 
 
 ## Salasanan vaihtaminen
 
-Vaihda salasanasi avaamalla profiilisivusi ja valitsemalla **Vaihda salasana**.
+Vaihda salasanasi avaamalla **Käyttäjäasetukset** valitsemalla nimesi sivupalkista ja valitse sitten **Vaihda salasana**.
 
 ![](reset_password.png#width-90)
 
@@ -93,7 +93,7 @@ Vaihda salasanasi avaamalla profiilisivusi ja valitsemalla **Vaihda salasana**.
 
 ## Pääsyavaimet
 
-Voit lisätä, nimetä ja poistaa pääsyavaimia profiilisivullasi ja kirjautua sisään laitteesi sormenjälkitunnistuksella, kasvojentunnistuksella, PIN-koodilla tai suojausavaimella. Katso [Kirjaudu sisään pääsyavaimella](../signing_in#sign-in-with-a-passkey).
+Voit lisätä, nimetä ja poistaa pääsyavaimia kohdassa **Käyttäjäasetukset → Pääsyavaimet** ja kirjautua sisään laitteesi sormenjälkitunnistuksella, kasvojentunnistuksella, PIN-koodilla tai suojausavaimella. Katso [Kirjaudu sisään pääsyavaimella](../signing_in#sign-in-with-a-passkey).
 
 <!-- translation-section: merge-accounts -->
 

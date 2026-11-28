@@ -1,18 +1,18 @@
 ---
 title: Fiókod törlése
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  'on': '2026-11-29'
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: '008695a62b8f9431'
+  to-delete-your-account-entirely: 8aba942cfc42fc34
 generated:
   introduction: 671808733c57b184
   what-does-delete-account-mean: b2d488b520b7da55
-  to-delete-your-account-entirely: bdc551d6bd71bca9
+  to-delete-your-account-entirely: e44dead837b4e6f9
 title_source: 26a117d6f45e95e8
 title_generated: 640d77789fe19f71
 ---
@@ -43,11 +43,11 @@ Ha többet szeretnél tudni arról, hogyan kezeli a Loomio az adataidat, olvasd 
 ## Fiókod teljes törlése
 
 1. Jelentkezz be a Loomióba.
-2. Válaszd ki a nevedet az oldalsávban a felhasználói menü megnyitásához, majd válaszd ki a **Profil szerkesztése** lehetőséget. Ha az oldalsáv zárva van, nyisd meg a menügombbal (**☰**).
+2. Válaszd ki a nevedet az oldalsávban a **Felhasználói beállítások** megnyitásához. Ha az oldalsáv zárva van, nyisd meg a menügombbal (**☰**).
 
 ![](profile_edit.png#width-50)
 
-3. Görgess az oldal aljára, és válaszd ki a **Fiók törlése** lehetőséget.
+3. A **Felfüggesztés vagy törlés** alatt válaszd ki a **Fiók törlése** lehetőséget.
 
 ![](delete_user.png)
 

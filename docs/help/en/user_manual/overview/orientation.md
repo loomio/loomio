@@ -50,11 +50,11 @@ Use the sidebar to switch between **All groups**, your groups and subgroups, and
 
 ### User settings
 
-Select your name in the sidebar to open your user menu.
+Select your name in the sidebar to open **User settings**.
 
 ![](user_settings_sidebar.png)
 
-From this menu, you can edit your profile, change notification settings, choose a theme, manage your account, and sign out.
+From User settings, you can edit your profile, change notification settings, choose a theme (Light, Dark, or OS), manage your password, passkeys, and API access, merge accounts, sign out, or deactivate and delete your account.
 
 <!-- translation-section: notifications -->
 

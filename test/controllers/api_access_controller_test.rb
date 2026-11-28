@@ -96,20 +96,19 @@ class ApiAccessControllerTest < ActionController::TestCase
     refute_includes response.body, "client3"
   end
 
-  test "API access page links to the API help pages" do
+  test "API access page includes a cURL example and links to the User API docs" do
     sign_in @user
 
     get :show
 
     assert_response :success
+    assert_select "code.api-access__example", /curl .*\/api\/user0\/groups/
     assert_select "a[href='/docs/en/user_manual/integrations/api/user-api']"
-    assert_select "a[href='/docs/en/user_manual/integrations/api']"
-    assert_select "a[href='/docs/en/user_manual/integrations/api/server-api']"
   end
 
   test "API access route uses the server-rendered controller" do
     assert_routing(
-      { method: "get", path: "/profile/api_access" },
+      { method: "get", path: "/settings/api" },
       { controller: "api_access", action: "show" }
     )
   end

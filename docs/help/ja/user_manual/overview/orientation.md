@@ -1,16 +1,16 @@
 ---
 title: クイックツアー
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: 1022644a712536f0
   tabs: fa0cf9d97f1a13d9
   sidebar: f571cda805601cda
-  user-settings: b15947baa4d823dd
+  user-settings: 918f0696e8237297
   notifications: d6b349d3a430ce44
   what-to-do-next: bd778b745000029e
   mobile-navigation: 286664927b533c70
@@ -81,11 +81,11 @@ title_generated: 3c52848186e9f407
 
 ### ユーザー設定
 
-サイドバーで自分の名前を選択すると、ユーザーメニューが開きます。
+サイドバーで自分の名前を選択すると、**ユーザー設定**が開きます。
 
 ![](user_settings_sidebar.png)
 
-このメニューでは、プロフィールの編集、通知設定の変更、テーマの選択、アカウントの管理、サインアウトができます。
+ユーザー設定では、プロフィールの編集、通知設定の変更、テーマ（ライト、ダーク、OS）の選択、パスワード・パスキー・APIアクセスの管理、アカウントの統合、サインアウト、アカウントの無効化と削除ができます。
 
 <!-- translation-section: notifications -->
 

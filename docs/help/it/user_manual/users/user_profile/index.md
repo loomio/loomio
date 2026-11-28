@@ -1,32 +1,32 @@
 ---
 title: Il tuo profilo
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: f782a6a3a9b074b2
+  edit-profile: '028c3e169e3a6df9'
   update-your-personal-info: ec7518700b147003
   uploading-a-profile-photo: 3863b5f9ce903f3a
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: c19ba14c3edb2319
+  resetting-your-password: 52146cb35e9707c0
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
-  passkeys: 4c9330d97df94142
+  passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 72f678517fe07a5a
-  edit-profile: b4d90aedfce00654
+  edit-profile: ff67ec2398ea8f2d
   update-your-personal-info: ea6d23cd6c640313
   uploading-a-profile-photo: 5e29eed023a600ad
   language-settings: bc4dbf23bd4bbf0e
-  resetting-your-password: fc7dd54a19962ce6
+  resetting-your-password: 2ddc89419481a5bb
   merge-accounts: b09e894d4a515a5d
   deleting-your-account: f1b1548cc4fa6d11
   time-zone: 071d9a6d35e9e6ab
-  passkeys: cb4d2124e44c825d
+  passkeys: ab093308d220d9e2
 title_source: 528d89ad72cba22e
 title_generated: 0e22fdc1f2d8dc68
 ---
@@ -41,7 +41,7 @@ Il tuo profilo aiuta le persone a riconoscerti su Loomio. Aggiungi una foto, una
 
 ## Modifica profilo
 
-Apri il menu utente selezionando il tuo nome nella barra laterale, poi seleziona **Modifica profilo**. Se la barra laterale è chiusa, aprila con il pulsante del menu (**☰**).
+Seleziona il tuo nome nella barra laterale per aprire **Impostazioni utente**, poi seleziona **Modifica profilo**. Se la barra laterale è chiusa, aprila con il pulsante del menu (**☰**).
 
 ![](edit_profile.png)
 
@@ -83,7 +83,7 @@ Le opzioni dei sondaggi appuntamento usano il fuso orario salvato nel tuo profil
 
 ## Reimposta la tua password
 
-Per cambiare la tua password, apri la pagina del tuo profilo e seleziona **Reimposta password**.
+Per cambiare la tua password, apri **Impostazioni utente** selezionando il tuo nome nella barra laterale, poi seleziona **Reimposta password**.
 
 ![](reset_password.png#width-90)
 
@@ -91,7 +91,7 @@ Per cambiare la tua password, apri la pagina del tuo profilo e seleziona **Reimp
 
 ## Passkey
 
-Nella pagina del tuo profilo puoi aggiungere passkey, assegnare loro un nome e rimuoverle per accedere tramite l'impronta digitale, il riconoscimento facciale, il PIN o la chiave di sicurezza del tuo dispositivo. Consulta [Accedi con una passkey](../signing_in#sign-in-with-a-passkey).
+In **Impostazioni utente → Passkey** puoi aggiungere passkey, assegnare loro un nome e rimuoverle per accedere tramite l'impronta digitale, il riconoscimento facciale, il PIN o la chiave di sicurezza del tuo dispositivo. Consulta [Accedi con una passkey](../signing_in#sign-in-with-a-passkey).
 
 <!-- translation-section: merge-accounts -->
 

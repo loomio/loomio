@@ -958,6 +958,7 @@ ko:
     sign_out: 로그아웃
     beta_collab: "\U0001F9EA 베타 기능이 켜져 있습니다!"
     outcomes: 결론
+    os: 운영체제
   strand_members_list:
     manage_thread_members: 스레드 멤버 관리
     find_or_invite_people: 사람 찾기 또는 초대
@@ -3325,6 +3326,7 @@ ko:
     export_data_description: 이 그룹의 스레드, 투표, 댓글, 멤버 데이터 사본을 다운로드하세요.
     leave_group_description: 이 그룹에서 탈퇴하고 알림 수신을 중단하세요.
     destroy_group_description: 이 그룹과 콘텐츠의 영구 삭제를 예약하세요.
+    email_group_title: 이메일로 스레드 시작
   pagination:
     page_of: 전체 {total}페이지 중 {page}페이지
     previous_page: 이전 페이지
@@ -3360,3 +3362,17 @@ ko:
       few_voices_dominate: 소수의 의견이 지배함
       unclear_who_decides: 누가 결정하는지 불분명함
       voting_without_discussion: 충분한 토론 없이 투표함
+  user_settings_page:
+    profile_and_preferences: 프로필 및 환경설정
+    security_and_accounts: 보안 및 계정
+    deactivate_or_delete: 비활성화 또는 삭제
+    edit_profile_description: 이름, 이메일, 프로필 사진, 시간대, 언어를 수정하세요.
+    notification_preferences_description: 이메일과 푸시 알림을 받는 방법과 시점을 선택하세요.
+    mobile_settings_description: 모바일 앱의 알림과 기기 설정을 관리하세요.
+    theme_description: 밝게, 어둡게 또는 기기 설정에 맞추기를 선택하세요.
+    change_password_description: 로그인 비밀번호를 변경하세요.
+    passkeys_description: 기기의 패스키로 빠르고 안전하게 로그인하세요.
+    api_access: API 접근
+    api_access_description: 에이전트와 다른 도구를 연결할 사용자 API 키와 그룹 ID를 확인하세요.
+    merge_accounts_description: 다른 Loomio 계정을 이 계정으로 통합하세요.
+    sign_out_description: 이 기기에서 Loomio를 로그아웃하세요.

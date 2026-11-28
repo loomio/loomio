@@ -1,18 +1,18 @@
 ---
 title: Accounts samenvoegen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: '08f7905606d0547d'
-  start-the-merge: e38602493fcd548c
+  start-the-merge: 24a412fa0c3d9822
   verify-the-account-you-want-to-keep: 5cb961fbda8802a5
   what-happens-after-the-merge: c2cf228f2e7bcbd9
 title_source: 3f284252b3814ab3
@@ -40,7 +40,7 @@ Je hebt toegang nodig tot beide accounts en tot het e-mailadres van het account 
 ## Begin met samenvoegen
 
 1. Log in op het **account dat je wilt opheffen**.
-2. Open de zijbalk, selecteer je naam en selecteer **Profiel bewerken**.
+2. Open de zijbalk en selecteer je naam om **Gebruikersinstellingen** te openen.
 3. Selecteer **Accounts samenvoegen**.
 
 ![De profielacties met Accounts samenvoegen gemarkeerd](merge_accounts_profile.png)

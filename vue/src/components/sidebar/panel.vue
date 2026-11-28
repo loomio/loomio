@@ -18,7 +18,6 @@ import { colorIsTransparent } from '@/shared/helpers/color.mjs';
 
 import SidebarSubgroups from '@/components/sidebar/subgroups';
 import SidebarActivityLinks from '@/components/sidebar/activity_links.vue';
-import SidebarSettings from '@/components/sidebar/settings';
 import SidebarHelp from '@/components/sidebar/help';
 import { useCurrentUserGroups } from '@/composables/useCurrentUserGroups';
 import { useBookmarks } from '@/composables/useBookmarks';
@@ -36,7 +35,6 @@ const page = ref('dashboardPage');
 const organization = ref(null);
 const open = sidebarOpen;
 const group = ref(null);
-const showSettings = ref(false);
 
 const { loadGroups } = useCurrentUserGroups();
 const { loadBookmarks } = useBookmarks();
@@ -225,73 +223,68 @@ watch(open, (val) => {
 
 <template lang="pug">
 v-navigation-drawer.sidenav-left.lmo-no-print(app v-model="open" :color="drawerColor")
-  sidebar-settings(
-    v-if="showSettings"
-    @closeSettings="showSettings = false"
-  )
+  v-list(nav)
+    v-list-item.sidebar__user-dropdown(nav slim to="/settings" :append-icon="mdiCog")
+      template(v-slot:prepend)
+        user-avatar.mr-2(:user="user" :size="32")
+      v-list-item-title {{ user.name }}
+      v-list-item-subtitle {{ user.email }}
 
-  template(v-else)
-    v-list(nav)
-      v-list-item.sidebar__user-dropdown(nav slim @click.prevent="showSettings = true" :append-icon="mdiCog")
-        template(v-slot:prepend)
-          user-avatar.mr-2(:user="user" :size="32")
-        v-list-item-title {{ user.name }}
-        v-list-item-subtitle {{ user.email }}
+  v-divider
+  v-list.sidebar__groups(nav density="compact" :lines="false")
+    v-list-item.sidebar__list-item-button--recent(
+      v-if="showAllGroups"
+      slim
+      :to="dashboardLink"
+      :active="isDashboardRoute"
+      :lines="hasActivity(unreadTopicCounts['total'], votesNeededCounts.total) ? 'two' : false"
+    )
+      template(v-slot:prepend)
+        v-avatar(:size="24" color="transparent")
+          common-icon(name="mdi-account-group" :size="20")
+      v-list-item-title {{ t('dashboard_cards.all_groups') }}
+      sidebar-activity-links(
+        :unread="unreadTopicCounts['total'] || 0"
+        :votes="votesNeededCounts.total || 0"
+        base-path="/dashboard"
+      )
 
-    v-divider
-    v-list.sidebar__groups(nav density="compact" :lines="false")
-      v-list-item.sidebar__list-item-button--recent(
-        v-if="showAllGroups"
+    template(v-for="org in organizations" :key="org.id")
+      v-list-item.sidebar__group(
         slim
-        :to="dashboardLink"
-        :active="isDashboardRoute"
-        :lines="hasActivity(unreadTopicCounts['total'], votesNeededCounts.total) ? 'two' : false"
+        :to="groupLink(org)"
+        :active="activeGroupId === org.id"
+        :lines="hasActivity(orgUnreadCount(org), orgVotesCount(org)) ? 'two' : false"
       )
         template(v-slot:prepend)
-          v-avatar(:size="24" color="transparent")
-            common-icon(name="mdi-account-group" :size="20")
-        v-list-item-title {{ t('dashboard_cards.all_groups') }}
+          group-avatar(:group="org" :size="24")
+        v-list-item-title {{ org.name }}
         sidebar-activity-links(
-          :unread="unreadTopicCounts['total'] || 0"
-          :votes="votesNeededCounts.total || 0"
-          base-path="/dashboard"
+          :unread="orgUnreadCount(org)"
+          :votes="orgVotesCount(org)"
+          :base-path="urlFor(org)"
+          :include-subgroups-unread="orgHasSubgroupUnread(org)"
+          :include-subgroups-votes="orgHasSubgroupVotes(org)"
         )
-
-      template(v-for="org in organizations" :key="org.id")
-        v-list-item.sidebar__group(
-          slim
-          :to="groupLink(org)"
-          :active="activeGroupId === org.id"
-          :lines="hasActivity(orgUnreadCount(org), orgVotesCount(org)) ? 'two' : false"
-        )
-          template(v-slot:prepend)
-            group-avatar(:group="org" :size="24")
-          v-list-item-title {{ org.name }}
-          sidebar-activity-links(
-            :unread="orgUnreadCount(org)"
-            :votes="orgVotesCount(org)"
-            :base-path="urlFor(org)"
-            :include-subgroups-unread="orgHasSubgroupUnread(org)"
-            :include-subgroups-votes="orgHasSubgroupVotes(org)"
-          )
-        sidebar-subgroups(
-          v-if="isOrgExpanded(org)"
-          :organization="org"
-          :open-counts="openCounts"
-          :votes-needed-counts="votesNeededCounts"
-          :active-group-id="activeGroupId"
-        )
-
-      v-btn.sidebar-start-group.mt-2(
-        block
-        variant="tonal"
-        color="primary"
-        v-if="canStartGroups"
-        to="/g/new"
+      sidebar-subgroups(
+        v-if="isOrgExpanded(org)"
+        :organization="org"
+        :open-counts="openCounts"
+        :votes-needed-counts="votesNeededCounts"
+        :active-group-id="activeGroupId"
       )
-        span {{ t('sidebar.new_group') }}
 
-    sidebar-help
+    v-btn.sidebar-start-group.mt-2(
+      block
+      variant="tonal"
+      color="primary"
+      v-if="canStartGroups"
+      to="/g/new"
+    )
+      span {{ t('sidebar.new_group') }}
+
+  v-divider
+  sidebar-help
 
   template(v-slot:append)
     v-divider

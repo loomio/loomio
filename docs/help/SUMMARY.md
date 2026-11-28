@@ -74,4 +74,4 @@
   - [API](user_manual/integrations/api/index.md)
     - [User API](user_manual/integrations/api/user-api.md)
     - [Server API](user_manual/integrations/api/server-api.md)
-- [Product changelog](user_manual/changelog/index.md)
+- [Recent changes](user_manual/changelog/index.md)

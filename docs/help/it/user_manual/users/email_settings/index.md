@@ -1,36 +1,36 @@
 ---
 title: Notifiche
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
   notifications-in-loomio: 1915d057118187bc
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 387d45e173b95706
+  choose-your-catch-up-schedule: 7a11cfd6a1a62977
   mark-a-catch-up-as-read: a1b0ec5366219ac4
-  group-and-thread-notification-settings: 67cc4708e63cf8a8
+  group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: a50304c78d15d13e
   thread-notification-settings: cc8d337159dd4334
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: 885d1219d27f0f7a
+  turn-off-external-notifications: bb3678139fd1f4ab
 generated:
   introduction: 9c5e01f80be37027
   two-ways-to-begin: c55808205c31692c
   notifications-in-loomio: b5de4feeed2abe12
   catch-up: e1ec1274eccc9fcc
-  choose-your-catch-up-schedule: 2a3ba259af0588fa
+  choose-your-catch-up-schedule: 2dbb830b20c9f6d2
   mark-a-catch-up-as-read: 3fb62dcd2dfcf410
-  group-and-thread-notification-settings: aa00a43a8ebcbee7
+  group-and-thread-notification-settings: 003e9281f1506f0a
   group-notification-settings: baa7fdca44272ab9
   thread-notification-settings: 8fe8afe1ba2e6116
   email-delivery: 6e3957e9974014f8
   enable-mobile-notifications-with-web-push: 9103a41eebe8cbb5
-  turn-off-external-notifications: 4a6b0750d2537973
+  turn-off-external-notifications: 65f5c532ce9c8caf
 title_source: 788011833a5a0f22
 title_generated: b49faefbb7aa6700
 needs_review:
@@ -98,7 +98,7 @@ Loomio non invia un'email di riepilogo se nel periodo considerato non ci sono no
 
 ### Scegli la frequenza dell'email di riepilogo
 
-Apri **Impostazioni notifiche** dal tuo menu utente per scegliere quanto spesso ricevere un'email di riepilogo.
+Apri **Impostazioni utente** selezionando il tuo nome nella barra laterale, poi seleziona **Impostazioni notifiche** per scegliere quanto spesso ricevere un'email di riepilogo.
 
 Il link **Discriviti** in un'email di riepilogo ti permette di modificare o interrompere le email di riepilogo senza accedere al tuo account. Accedi a Loomio per aprire la pagina completa **Impostazioni notifiche**.
 
@@ -129,7 +129,7 @@ Un'email di riepilogo riguarda più discussioni, quindi non rispondere all'email
 
 Scegli quanto da vicino seguire ogni gruppo e conversazione. Queste impostazioni sono personali; gli amministratori del gruppo non possono modificarle.
 
-Modifica le impostazioni predefinite per i nuovi gruppi da **Impostazioni notifiche** nel tuo menu utente. Puoi anche scegliere un'impostazione diversa per qualsiasi gruppo o conversazione. Un'impostazione specifica per una conversazione si applica solo a quella conversazione e non influisce sul resto del gruppo.
+Modifica le impostazioni predefinite per i nuovi gruppi in **Impostazioni utente → Impostazioni notifiche**. Puoi anche scegliere un'impostazione diversa per qualsiasi gruppo o conversazione. Un'impostazione specifica per una conversazione si applica solo a quella conversazione e non influisce sul resto del gruppo.
 
 <!-- translation-section: group-notification-settings -->
 
@@ -205,7 +205,7 @@ Una volta attivate le notifiche push in almeno un browser, i moduli delle notifi
 
 ## Disattiva le notifiche esterne
 
-Per interrompere le notifiche email e push relative alle attività di gruppi e conversazioni, apri **Impostazioni notifiche** dal tuo menu utente. Imposta la frequenza dell'email di riepilogo su **Mai**, poi scegli **Nessun aggiornamento via email** e **Nessun aggiornamento push**. Le notifiche e le attività restano disponibili ogni volta che apri Loomio.
+Per interrompere le notifiche email e push relative alle attività di gruppi e conversazioni, apri **Impostazioni utente → Impostazioni notifiche**. Imposta la frequenza dell'email di riepilogo su **Mai**, poi scegli **Nessun aggiornamento via email** e **Nessun aggiornamento push**. Le notifiche e le attività restano disponibili ogni volta che apri Loomio.
 
 ![Imposta la frequenza dell'email di riepilogo su Mai](turn_off_all_emails_1.png)
 

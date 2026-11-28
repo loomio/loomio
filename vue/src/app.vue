@@ -13,8 +13,8 @@ import { useTheme } from 'vuetify';
 import SidebarPanel from '@/components/sidebar/panel';
 import MobileNavigation from '@/components/common/mobile_navigation';
 import { prefetchNavigation } from '@/shared/services/navigation_data';
+import { normalizeThemePreference, resolveThemeName } from '@/shared/helpers/theme.mjs';
 
-const themeNameNormalized = (name) => ['dark', 'darkBlue'].includes(name) ? 'dark' : 'light';
 const themeColorsApply = (theme, name, overrides) => {
   const colors = theme.themes.value[name].colors;
 
@@ -61,11 +61,21 @@ export default {
     themeColorsApply(theme, 'light', AppConfig.theme.light);
     themeColorsApply(theme, 'dark', AppConfig.theme.dark);
 
-    if (Session.user().experiences.theme != null) {
-      theme.change(themeNameNormalized(Session.user().experiences['theme']));
-    } else {
-      const defaultTheme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? AppConfig.theme.default_dark_theme : AppConfig.theme.default_light_theme;
-      theme.change(themeNameNormalized(defaultTheme));
+    const mediaQuery = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+    const applyResolvedTheme = () => {
+      const pref = Session.user().experiences?.theme;
+      theme.change(resolveThemeName(pref, AppConfig.theme, Boolean(mediaQuery?.matches)));
+    };
+    applyResolvedTheme();
+
+    if (mediaQuery?.addEventListener) {
+      this._onOsThemeChange = () => {
+        if (normalizeThemePreference(Session.user().experiences?.theme) === 'system') {
+          applyResolvedTheme();
+        }
+      };
+      mediaQuery.addEventListener('change', this._onOsThemeChange);
+      this._osThemeMediaQuery = mediaQuery;
     }
   },
 
@@ -81,6 +91,9 @@ export default {
   },
 
   destroyed() {
+    if (this._osThemeMediaQuery && this._onOsThemeChange) {
+      this._osThemeMediaQuery.removeEventListener('change', this._onOsThemeChange);
+    }
     closeLiveUpdate();
   },
 
@@ -106,6 +119,8 @@ export default {
       if (this.$route.query.sign_in) { return true; }
       if ((AppConfig.pendingIdentity || {}).identity_type != null) { return true; }
       if (Session.isSignedIn()) { return false; }
+
+      if (this.$route.path === '/settings' || this.$route.path.startsWith('/settings/')) { return true; }
 
       switch (this.$route.path) {
         case '/email_preferences': return true;

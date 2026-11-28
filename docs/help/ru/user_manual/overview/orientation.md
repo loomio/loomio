@@ -1,16 +1,16 @@
 ---
 title: Краткий обзор
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: 88250e94e3a53cc1
   tabs: b9d04e53914fefd2
   sidebar: ed816dc854ed4f56
-  user-settings: 8b102f0a3f04b2d8
+  user-settings: a3144b5b9d52b1fb
   notifications: 42797f9f42833311
   what-to-do-next: e52be2bc818e7f95
   mobile-navigation: 2b5a562c48c48968
@@ -81,11 +81,11 @@ title_generated: 044d566999770b47
 
 ### Настройки пользователя
 
-Выберите своё имя на боковой панели, чтобы открыть меню пользователя.
+Выберите своё имя на боковой панели, чтобы открыть **Настройки пользователя**.
 
 ![](user_settings_sidebar.png)
 
-В этом меню вы можете редактировать свой профиль, менять настройки уведомлений, выбирать тему оформления, управлять своей учётной записью и выходить из системы.
+В настройках пользователя вы можете редактировать свой профиль, менять настройки уведомлений, выбирать тему оформления (светлую, тёмную или системную), управлять паролем, ключами доступа и доступом к API, объединять учётные записи, выходить из системы, а также деактивировать и удалять свою учётную запись.
 
 <!-- translation-section: notifications -->
 

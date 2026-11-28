@@ -22,8 +22,7 @@ export default new class GroupService {
 
     return {
       email_group: {
-        name: 'common.value',
-        nameArgs: () => { return {value: group.handle+"@"+AppConfig.theme.reply_hostname} },
+        name: 'group_settings_panel.email_group_title',
         icon: 'mdi-email',
         menu: true,
         canPerform() {
@@ -161,7 +160,7 @@ export default new class GroupService {
         icon: 'mdi-webhook',
         menu: true,
         canPerform() { return group.adminsInclude(Session.user()); },
-        href() { return '/profile/api_access'; }
+        href() { return '/settings/api'; }
       },
 
       export_data: {

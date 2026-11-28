@@ -1,12 +1,12 @@
 ---
 title: Benutzer-API
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
-  introduction: 2d91e17b37de30b4
+  introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
   endpoint-summary: faaeafa590fb56e0
   groups: 0473f1f7fb78f074
@@ -82,7 +82,7 @@ sections:
   poll-detailed-options: 1df1348a129c3991
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
-  introduction: a39bb8c15496b60b
+  introduction: 243f2d9312048210
   response-size-and-related-records: 64fa50ea2f641050
   endpoint-summary: 6b1c002ba88c4313
   groups: db87cc751307f655
@@ -176,7 +176,7 @@ Gruppenaktionen verwenden die Mitgliedschaften und Gruppenberechtigungen des Kon
 
 Verwende den API-Schlüssel des Loomio-Benutzerkontos, das die Aktionen ausführen soll. Ein eigenes Bot-Konto ist sinnvoll, wenn eine Integration keine Einladungen zu Abstimmungen oder Benachrichtigungen erhalten soll.
 
-Angemeldete Personen finden ihren API-Schlüssel und ihre Gruppen-IDs auf der [Seite für den API-Zugriff](/profile/api_access).
+Angemeldete Personen finden ihren API-Schlüssel und ihre Gruppen-IDs auf der [Seite für den API-Zugriff](/settings/api) (unter **Benutzereinstellungen → API-Zugriff**).
 
 Sende den API-Schlüssel in einem `Authorization: Bearer`-Header. API-Schlüssel in Abfrageparametern werden abgelehnt, da URLs von Proxys und in Zugriffsprotokollen aufgezeichnet werden können.
 

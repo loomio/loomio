@@ -503,8 +503,13 @@ Rails.application.routes.draw do
   get 'polls'                              => 'application#index', as: :polls
   get 'report'                             => 'application#index', as: :report
   get 'explore'                            => 'groups#index',      as: :explore, constraints: lambda { |_| ENV['FEATURES_EXPLORE_PUBLIC_GROUPS'] }
-  get 'profile/api_access'                 => 'api_access#show',   as: :profile_api_access
+  get 'profile/api_access'                 => redirect('/settings/api'), as: :profile_api_access
   get 'profile'                            => 'application#index', as: :profile
+  get 'settings/api'                       => 'api_access#show',   as: :settings_api
+  get 'settings/passkeys'                  => 'application#index', as: :settings_passkeys
+  get 'settings/profile'                   => 'application#index', as: :settings_profile
+  get 'settings/notifications'             => 'application#index', as: :settings_notifications
+  get 'settings'                           => 'application#index', as: :settings
   get 'contact'                            => 'application#index', as: :contact
   get 'email_preferences'                  => 'application#index', as: :email_preferences
   get 'apps/registered'                    => 'application#index'

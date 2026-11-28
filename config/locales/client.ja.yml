@@ -756,6 +756,7 @@ ja:
     dark_blue: ダークブルー
     whats_new: 新着情報
     mobile_app_settings: モバイル設定
+    os: OS
   membership_card:
     group_members: グループの人（仲間）たち
     poll_members: "%{pollType} メンバー"
@@ -3370,6 +3371,7 @@ ja:
     export_data_description: このグループのスレッド、アンケート、コメント、メンバーのデータをダウンロードします。
     leave_group_description: このグループを退会し、通知の受信を停止します。
     destroy_group_description: このグループとその内容の完全削除を予約します。
+    email_group_title: メールを送ってスレッドを作成します
   pagination:
     page_of: "{total}ページ中{page}ページ"
     previous_page: 前のページ
@@ -3405,3 +3407,17 @@ ja:
       few_voices_dominate: 一部の人の意見に偏ります
       unclear_who_decides: 誰が決めるのか不明確です
       voting_without_discussion: 十分に話し合わずに投票しています
+  user_settings_page:
+    profile_and_preferences: プロファイルと設定
+    security_and_accounts: セキュリティとアカウント
+    deactivate_or_delete: 利用停止または削除
+    edit_profile_description: 名前、メールアドレス、プロファイル写真、タイムゾーン、言語を更新します。
+    notification_preferences_description: メール通知とプッシュ通知の受け取り方やタイミングを選びます。
+    mobile_settings_description: モバイルアプリの通知と端末の設定を管理します。
+    theme_description: ライト、ダーク、端末の設定に合わせる、から選びます。
+    change_password_description: サインイン用のパスワードを更新します。
+    passkeys_description: 端末のパスキーで素早く安全にサインインします。
+    api_access: APIアクセス
+    api_access_description: エージェントや他のツールを接続するためのユーザーAPIキーとグループIDを確認します。
+    merge_accounts_description: 別のLoomioアカウントをこのアカウントに統合します。
+    sign_out_description: この端末でLoomioからサインアウトします。

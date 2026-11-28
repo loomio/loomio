@@ -1,18 +1,18 @@
 ---
 title: Apagar sua conta
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  'on': '2026-11-29'
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: '008695a62b8f9431'
+  to-delete-your-account-entirely: 8aba942cfc42fc34
 generated:
   introduction: fed91de68ba81936
   what-does-delete-account-mean: 22d5a4540607c235
-  to-delete-your-account-entirely: '069b4aea4c82baf5'
+  to-delete-your-account-entirely: 60955ac934390740
 title_source: 26a117d6f45e95e8
 title_generated: abdda4c63c920b90
 ---
@@ -43,11 +43,11 @@ Para saber como o Loomio trata seus dados, consulte nossa [política de privacid
 ## Para apagar sua conta completamente
 
 1. Entre no Loomio.
-2. Abra seu menu de usuário selecionando seu nome na barra lateral e selecione **Editar perfil**. Se a barra lateral estiver fechada, abra-a com o botão de menu (**☰**).
+2. Selecione seu nome na barra lateral para abrir **Configurações do usuário**. Se a barra lateral estiver fechada, abra-a com o botão de menu (**☰**).
 
 ![](profile_edit.png#width-50)
 
-3. Role até o final da página e selecione **Apagar conta**.
+3. Em **Desativar ou excluir**, selecione **Apagar conta**.
 
 ![](delete_user.png)
 

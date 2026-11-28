@@ -1,12 +1,12 @@
 ---
 title: Gebruikers-API
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
-  introduction: 2d91e17b37de30b4
+  introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
   endpoint-summary: faaeafa590fb56e0
   groups: 0473f1f7fb78f074
@@ -82,7 +82,7 @@ sections:
   poll-detailed-options: 1df1348a129c3991
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
-  introduction: df5f093a7d644562
+  introduction: e65c1be45dea4021
   response-size-and-related-records: 25c0dee53b8abc15
   endpoint-summary: '097123bbd3b2f095'
   groups: 0c6e911511f85881
@@ -173,7 +173,7 @@ Groepsbewerkingen gebruiken de lidmaatschappen en groepsrechten van de gebruiker
 
 Gebruik de API-sleutel van het Loomio-gebruikersaccount dat de acties zal uitvoeren. Een apart botaccount is handig als een integratie geen uitnodigingen voor peilingen of meldingen moet ontvangen.
 
-Ingelogde gebruikers kunnen hun API-sleutel en groeps-ID's vinden op de [pagina voor API-toegang](/profile/api_access).
+Ingelogde gebruikers kunnen hun API-sleutel en groeps-ID's vinden op de [pagina voor API-toegang](/settings/api) (onder **Gebruikersinstellingen → API-toegang**).
 
 Stuur de API-sleutel mee in een `Authorization: Bearer`-header. API-sleutels in querystrings worden geweigerd omdat URL's kunnen worden vastgelegd door proxy's en toegangslogboeken.
 

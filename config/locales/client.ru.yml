@@ -757,6 +757,7 @@ ru:
     dark_blue: Темно-синий
     whats_new: Что нового
     mobile_app_settings: Настройки мобильного устройства
+    os: ОС
   membership_card:
     group_members: Участники группы
     poll_members: "%{pollType} участников"
@@ -3371,6 +3372,7 @@ ru:
     export_data_description: Скачайте копию веток, опросов, комментариев и списка участников этой группы.
     leave_group_description: Выйдите из этой группы и перестаньте получать уведомления.
     destroy_group_description: Запланируйте безвозвратное удаление этой группы и её содержимого.
+    email_group_title: Отправьте письмо, чтобы начать ветку
   pagination:
     page_of: Страница {page} из {total}
     previous_page: Предыдущая страница
@@ -3406,3 +3408,17 @@ ru:
       few_voices_dominate: Несколько человек подавляют остальных
       unclear_who_decides: Непонятно, кто решает
       voting_without_discussion: Голосование без достаточного обсуждения
+  user_settings_page:
+    profile_and_preferences: Профиль и настройки
+    security_and_accounts: Безопасность и аккаунты
+    deactivate_or_delete: Отключить или удалить
+    edit_profile_description: Измените имя, почту, фото профиля, часовой пояс и язык.
+    notification_preferences_description: Выберите, как и когда получать уведомления по почте и push-уведомления.
+    mobile_settings_description: Настройте уведомления и устройство для мобильного приложения.
+    theme_description: Выберите светлую, темную тему или тему устройства.
+    change_password_description: Измените пароль для входа.
+    passkeys_description: Входите быстро и безопасно с ключом доступа на вашем устройстве.
+    api_access: Доступ к API
+    api_access_description: Посмотрите ваш ключ API пользователя и ID групп для подключения агентов и других инструментов.
+    merge_accounts_description: Объедините другой аккаунт Loomio с этим.
+    sign_out_description: Выйдите из Loomio на этом устройстве.

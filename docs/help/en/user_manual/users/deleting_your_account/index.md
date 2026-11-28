@@ -24,11 +24,11 @@ For details on how Loomio handles your data, see our [privacy policy](/policy/pr
 ## To delete your account entirely
 
 1. Sign in to Loomio.
-2. Open your user menu by selecting your name in the sidebar, then select **Edit profile**. If the sidebar is closed, open it with the menu button (**☰**).
+2. Select your name in the sidebar to open **User settings**. If the sidebar is closed, open it with the menu button (**☰**).
 
 ![](profile_edit.png#width-50)
 
-3. Scroll to the bottom of the page and select **Delete account**.
+3. Under **Deactivate or delete**, select **Delete account**.
 
 ![](delete_user.png)
 

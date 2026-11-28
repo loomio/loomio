@@ -759,6 +759,7 @@ ca:
     dark_blue: Blau fosc
     whats_new: Què hi ha de nou?
     mobile_app_settings: Configuració mòbil
+    os: SO
   membership_card:
     group_members: Membres del grup
     poll_members: "%{pollType} membres"
@@ -3398,6 +3399,7 @@ ca:
     export_data_description: Descarrega una còpia dels fils, les enquestes, els comentaris i els membres d'aquest grup.
     leave_group_description: Surt d'aquest grup i deixa de rebre'n notificacions.
     destroy_group_description: Programa l'eliminació definitiva d'aquest grup i del seu contingut.
+    email_group_title: Envia un correu per iniciar un fil
   pagination:
     page_of: Pàgina {page} de {total}
     previous_page: Pàgina anterior
@@ -3433,3 +3435,17 @@ ca:
       few_voices_dominate: Unes poques veus dominen
       unclear_who_decides: No queda clar qui decideix
       voting_without_discussion: Votacions sense prou discussió
+  user_settings_page:
+    profile_and_preferences: Perfil i preferències
+    security_and_accounts: Seguretat i comptes
+    deactivate_or_delete: Desactiva o suprimeix
+    edit_profile_description: Actualitza el teu nom, correu, foto de perfil, fus horari i idioma.
+    notification_preferences_description: Tria com i quan reps notificacions per correu i notificacions push.
+    mobile_settings_description: Gestiona la configuració de notificacions i del dispositiu per a l'app mòbil.
+    theme_description: Tria el mode clar, fosc o el del teu dispositiu.
+    change_password_description: Actualitza la contrasenya que fas servir per iniciar sessió.
+    passkeys_description: Inicia sessió de manera ràpida i segura amb una clau d'accés al teu dispositiu.
+    api_access: Accés a l'API
+    api_access_description: Consulta la teva clau d'API d'usuari i els identificadors dels grups per connectar agents i altres eines.
+    merge_accounts_description: Fusiona un altre compte de Loomio amb aquest.
+    sign_out_description: Tanca la sessió de Loomio en aquest dispositiu.

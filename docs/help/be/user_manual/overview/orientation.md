@@ -1,16 +1,16 @@
 ---
 title: Кароткі агляд
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
   tabs: 86954790e9ef59f7
   sidebar: c6de16f7a7779148
-  user-settings: fc19e4048d467aed
+  user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
@@ -20,7 +20,7 @@ generated:
   group-page: ddb77df45649b3dc
   tabs: bf629f4443dfa9e4
   sidebar: ca5261fbba34fb9c
-  user-settings: 9b9f012801e35bd6
+  user-settings: c81d05247257aa8a
   notifications: 10953edfde49870a
   what-to-do-next: 5d8ae9863339c557
   mobile-navigation: bc6bda03ef743ddc
@@ -79,13 +79,13 @@ title_generated: 0add22d893e0739a
 
 <!-- translation-section: user-settings -->
 
-### Асабістыя налады
+### Налады карыстальніка
 
-Націсніце на сваё імя на бакавой панэлі, каб адкрыць ваша меню.
+Націсніце на сваё імя на бакавой панэлі, каб адкрыць **Налады карыстальніка**.
 
 ![](user_settings_sidebar.png)
 
-У гэтым меню вы можаце рэдагаваць ваш профіль, змяняць налады апавяшчэнняў, выбіраць тэму афармлення, кіраваць вашым уліковым запісам і выходзіць з яго.
+У наладах карыстальніка вы можаце рэдагаваць ваш профіль, змяняць налады апавяшчэнняў, выбіраць тэму афармлення (светлую, цёмную або сістэмную), кіраваць вашым паролем, ключамі доступу і доступам да API, аб’ядноўваць уліковыя запісы, выходзіць з уліковага запісу або дэактываваць і выдаляць яго.
 
 <!-- translation-section: notifications -->
 

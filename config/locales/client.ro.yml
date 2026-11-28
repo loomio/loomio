@@ -757,6 +757,7 @@ ro:
     dark_blue: Albastru închis
     whats_new: Ce este nou
     mobile_app_settings: Setări mobile
+    os: Sistem de operare
   membership_card:
     group_members: Membrii grupului
     poll_members: "%{pollType} membri"
@@ -3371,6 +3372,7 @@ ro:
     export_data_description: Descarcă o copie a firelor, sondajelor, comentariilor și membrilor acestui grup.
     leave_group_description: Părăsește acest grup și nu mai primi notificări.
     destroy_group_description: Programează ștergerea definitivă a acestui grup și a conținutului său.
+    email_group_title: Trimite un e-mail pentru a începe un fir
   pagination:
     page_of: Pagina {page} din {total}
     previous_page: Pagina anterioară
@@ -3406,3 +3408,17 @@ ro:
       few_voices_dominate: Câteva voci domină
       unclear_who_decides: Nu e clar cine decide
       voting_without_discussion: Vot fără suficientă discuție
+  user_settings_page:
+    profile_and_preferences: Profil și preferințe
+    security_and_accounts: Securitate și conturi
+    deactivate_or_delete: Dezactivează sau șterge
+    edit_profile_description: Actualizează numele, adresa de e-mail, poza de profil, fusul orar și limba.
+    notification_preferences_description: Alege cum și când primești notificări prin e-mail și push.
+    mobile_settings_description: Gestionează setările de notificare și de dispozitiv pentru aplicația mobilă.
+    theme_description: Alege tema luminoasă, întunecată sau setarea dispozitivului.
+    change_password_description: Actualizează parola cu care te conectezi.
+    passkeys_description: Conectează-te rapid și sigur cu o cheie de acces de pe dispozitivul tău.
+    api_access: Acces API
+    api_access_description: Vezi cheia ta API de utilizator și ID-urile grupurilor pentru a conecta agenți și alte instrumente.
+    merge_accounts_description: Unește un alt cont Loomio cu acesta.
+    sign_out_description: Deconectează-te de la Loomio pe acest dispozitiv.

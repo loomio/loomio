@@ -1,18 +1,18 @@
 ---
 title: Fiókok egyesítése
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: f1e646495849e519
-  start-the-merge: af4bacb17ecec2da
+  start-the-merge: fa94be8d055eb66f
   verify-the-account-you-want-to-keep: c360272613b1c677
   what-happens-after-the-merge: 453d8571d1e0ef6e
 title_source: 3f284252b3814ab3
@@ -40,7 +40,7 @@ Mindkét fiókhoz és a megtartandó fiók e-mail-címéhez is hozzá kell férn
 ## Az egyesítés elindítása
 
 1. Jelentkezz be a **megszüntetendő fiókba**.
-2. Nyisd meg az oldalsávot, válaszd ki a nevedet, majd a **Profil szerkesztése** lehetőséget.
+2. Nyisd meg az oldalsávot, és válaszd ki a nevedet a **Felhasználói beállítások** megnyitásához.
 3. Válaszd ki a **Fiókok egyesítése** lehetőséget.
 
 ![A profil műveletei a Fiókok egyesítése lehetőség kiemelésével](merge_accounts_profile.png)

@@ -1,12 +1,12 @@
 ---
 title: API utilisateur
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-29'
 sections:
-  introduction: 2d91e17b37de30b4
+  introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
   endpoint-summary: faaeafa590fb56e0
   groups: 0473f1f7fb78f074
@@ -82,7 +82,7 @@ sections:
   poll-detailed-options: 1df1348a129c3991
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
-  introduction: 6cf983eb92a13d33
+  introduction: 5418b127b0ba99ba
   response-size-and-related-records: '0791399fd910ee12'
   endpoint-summary: 957fed49d1364b4f
   groups: 4165b194b092ad2b
@@ -173,7 +173,7 @@ Les opérations sur les groupes utilisent les adhésions et les permissions dans
 
 Utilisez la clé API du compte utilisateur Loomio qui effectuera les actions. Un compte de bot dédié est utile lorsqu’une intégration ne doit pas être invitée aux sondages ni recevoir de notifications.
 
-Les utilisateurs connectés peuvent trouver leur clé API et les identifiants de leurs groupes sur la [page d’accès à l’API](/profile/api_access).
+Les utilisateurs connectés peuvent trouver leur clé API et les identifiants de leurs groupes sur la [page d’accès à l’API](/settings/api) (sous **Paramètres utilisateur → Accès à l’API**).
 
 Envoyez la clé API dans un en-tête `Authorization: Bearer`. Les clés API dans les chaînes de requête sont rejetées, car les URL peuvent être enregistrées par les serveurs mandataires et dans les journaux d’accès.
 

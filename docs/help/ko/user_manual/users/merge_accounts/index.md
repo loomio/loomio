@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 5def03322733be3c
+  start-the-merge: 4469c361cff44a6b
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: a635093fe507085c
-  start-the-merge: c6e712586bf0d985
+  start-the-merge: db08077177a2e32a
   verify-the-account-you-want-to-keep: e77feb4c213545d2
   what-happens-after-the-merge: 1a3b8fd88fabfd3d
 title: 계정 통합
 title_source: 3f284252b3814ab3
 title_generated: d148988e86c0a259
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  'on': '2026-11-29'
 ---
 
 <!-- translation-section: introduction -->
@@ -40,7 +40,7 @@ translated:
 ## 통합 시작
 
 1. **사용을 중단할 계정**으로 로그인하세요.
-2. 사이드바를 열고 이름을 선택한 다음 **프로필 수정**을 선택하세요.
+2. 사이드바를 열고 이름을 선택하여 **사용자 설정**을 여세요.
 3. **계정 통합**을 선택하세요.
 
 ![계정 통합이 강조 표시된 프로필 작업 메뉴](merge_accounts_profile.png)

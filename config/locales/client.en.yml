@@ -794,6 +794,7 @@ en:
     light_blue: Light blue
     dark: Dark
     dark_blue: Dark blue
+    os: OS
     button_label: User menu
     edit_profile: Edit profile
     email_settings: Notification settings
@@ -1553,6 +1554,7 @@ en:
     edit_tags_description: Create, rename, merge, and color-code tags used to organize threads and polls.
     manage_subscription_description: View your plan, billing details, and member limits.
     change_volume_description: Choose how often you receive email and push notifications from this group.
+    email_group_title: Send email to start a thread
     email_group_description: Start a new thread in this group by sending an email to this address.
     group_stats_description: See member activity, thread engagement, and voting participation over time.
     become_coordinator_description: Claim group admin permissions for this group.
@@ -1561,6 +1563,20 @@ en:
     export_data_description: Download a copy of this group's threads, polls, comments, and members.
     leave_group_description: Remove yourself from this group and stop receiving notifications.
     destroy_group_description: Schedule this group and its content for permanent deletion.
+  user_settings_page:
+    profile_and_preferences: Profile & preferences
+    security_and_accounts: Security & accounts
+    deactivate_or_delete: Deactivate or delete
+    edit_profile_description: Update your name, email, profile photo, timezone, and language.
+    notification_preferences_description: Choose how and when you receive email and push notifications.
+    mobile_settings_description: Manage notification and device settings for the mobile app.
+    theme_description: Choose light, dark, or match your device setting.
+    change_password_description: Update the password you use to sign in.
+    passkeys_description: Sign in quickly and securely with a passkey on your device.
+    api_access: API access
+    api_access_description: View your User API key and group IDs to connect agents and other tools.
+    merge_accounts_description: Combine another Loomio account into this one.
+    sign_out_description: Sign out of Loomio on this device.
   pagination:
     page_of: "Page {page} of {total}"
     previous_page: Previous page
