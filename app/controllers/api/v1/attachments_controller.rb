@@ -13,8 +13,9 @@ class Api::V1::AttachmentsController < Api::V1::RestfulController
     end
     limit = params[:limit] || params[:per] || 20
     offset = params[:offset] || params[:from] || 0
-    self.collection = AttachmentQuery.find(group_ids, params[:q], limit, offset, user: current_user, sort: params[:sort])
-    self.collection_count = AttachmentQuery.count(group_ids, params[:q], user: current_user)
+    self.collection, self.collection_count = AttachmentQuery.find_and_count(
+      group_ids, params[:q], limit, offset, user: current_user, sort: params[:sort]
+    )
     respond_with_collection
   end
 

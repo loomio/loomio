@@ -1,57 +1,74 @@
 class AttachmentQuery
   def self.find(group_ids, query, limit, offset, user:, sort: nil)
-    return ActiveStorage::Attachment.none if group_ids.blank?
+    find_and_count(group_ids, query, limit, offset, user: user, sort: sort).first
+  end
+
+  def self.find_and_count(group_ids, query, limit, offset, user:, sort: nil)
+    return [ ActiveStorage::Attachment.none, 0 ] if group_ids.blank?
 
     sql = union_sql(group_ids, query, user: user)
     clamped_limit = limit.to_i.clamp(1, 100)
     clamped_offset = [ offset.to_i, 0 ].max
 
-    case sort
+    rows, order_clause = case sort
     when 'oldest'
-      ids = ApplicationRecord.connection.select_values(
-        ActiveRecord::Base.sanitize_sql_array([
-          "SELECT id FROM (#{sql}) matching_attachments ORDER BY id ASC LIMIT :limit OFFSET :offset",
-          { limit: clamped_limit, offset: clamped_offset }
-        ])
-      )
-      return ActiveStorage::Attachment.none if ids.empty?
-
-      ActiveStorage::Attachment.joins(:blob).where(id: ids).order(id: :asc)
+      [
+        ApplicationRecord.connection.select_rows(
+          ActiveRecord::Base.sanitize_sql_array([
+            "SELECT id, COUNT(*) OVER() AS total_count FROM (#{sql}) matching_attachments ORDER BY id ASC LIMIT :limit OFFSET :offset",
+            { limit: clamped_limit, offset: clamped_offset }
+          ])
+        ),
+        { id: :asc }
+      ]
     when 'name'
-      ids = ApplicationRecord.connection.select_values(
-        ActiveRecord::Base.sanitize_sql_array([
-          "SELECT a.id FROM active_storage_attachments a
-           INNER JOIN active_storage_blobs b ON b.id = a.blob_id
-           WHERE a.id IN (#{sql})
-           ORDER BY LOWER(b.filename) ASC, a.id ASC
-           LIMIT :limit OFFSET :offset",
-          { limit: clamped_limit, offset: clamped_offset }
-        ])
-      )
-      return ActiveStorage::Attachment.none if ids.empty?
-
-      ActiveStorage::Attachment.joins(:blob).where(id: ids).order(Arel.sql("LOWER(active_storage_blobs.filename) ASC, active_storage_attachments.id ASC"))
+      [
+        ApplicationRecord.connection.select_rows(
+          ActiveRecord::Base.sanitize_sql_array([
+            "SELECT a.id, COUNT(*) OVER() AS total_count FROM active_storage_attachments a
+             INNER JOIN active_storage_blobs b ON b.id = a.blob_id
+             WHERE a.id IN (#{sql})
+             ORDER BY LOWER(b.filename) ASC, a.id ASC
+             LIMIT :limit OFFSET :offset",
+            { limit: clamped_limit, offset: clamped_offset }
+          ])
+        ),
+        Arel.sql("LOWER(active_storage_blobs.filename) ASC, active_storage_attachments.id ASC")
+      ]
     else
-      ids = ApplicationRecord.connection.select_values(
-        ActiveRecord::Base.sanitize_sql_array([
-          "SELECT id FROM (#{sql}) matching_attachments ORDER BY id DESC LIMIT :limit OFFSET :offset",
-          { limit: clamped_limit, offset: clamped_offset }
-        ])
-      )
-      return ActiveStorage::Attachment.none if ids.empty?
-
-      ActiveStorage::Attachment.joins(:blob).where(id: ids).order(id: :desc)
+      [
+        ApplicationRecord.connection.select_rows(
+          ActiveRecord::Base.sanitize_sql_array([
+            "SELECT id, COUNT(*) OVER() AS total_count FROM (#{sql}) matching_attachments ORDER BY id DESC LIMIT :limit OFFSET :offset",
+            { limit: clamped_limit, offset: clamped_offset }
+          ])
+        ),
+        { id: :desc }
+      ]
     end
+
+    if rows.empty?
+      total = clamped_offset > 0 ? count_for_sql(sql) : 0
+      return [ ActiveStorage::Attachment.none, total ]
+    end
+
+    ids = rows.map { |row| row[0].to_i }
+    total = rows[0][1].to_i
+    [ ActiveStorage::Attachment.joins(:blob).where(id: ids).order(order_clause), total ]
   end
 
   def self.count(group_ids, query, user:)
     return 0 if group_ids.blank?
 
-    sql = union_sql(group_ids, query, user: user)
+    count_for_sql(union_sql(group_ids, query, user: user))
+  end
+
+  def self.count_for_sql(sql)
     ApplicationRecord.connection.select_value(
       Arel.sql("SELECT COUNT(*) FROM (#{sql}) matching_attachments")
     ).to_i
   end
+  private_class_method :count_for_sql
 
   def self.union_sql(group_ids, query, user:)
     scopes = [
