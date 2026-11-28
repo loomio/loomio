@@ -94,6 +94,22 @@ class Api::V1::TrialsControllerTest < ActionController::TestCase
     assert_equal "/#{group.handle}", JSON.parse(response.body)['group_path']
   end
 
+  test "creates a trial when newsletter and legal params are omitted" do
+    assert_difference ['User.count', 'Group.count'], 1 do
+      post :create, params: {
+        user_name: 'Sam',
+        user_email: 'sam-minimal@example.com',
+        group_name: 'Sam Group',
+        group_category: 'board'
+      }
+      assert_response :success
+    end
+
+    user = User.find_by!(email: 'sam-minimal@example.com')
+    assert_equal false, user.email_newsletter
+    assert_nil user.legal_accepted_at
+  end
+
   test "rejects unexpected trial attributes even when a locale is supplied" do
     assert_no_difference ['User.count', 'Group.count'] do
       post :create, params: {
