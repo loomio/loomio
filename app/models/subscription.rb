@@ -56,6 +56,28 @@ class Subscription < ApplicationRecord
     group.present? && Subscription.for(group).allow_email_invitations
   end
 
+  # One billing system owns each subscription row. A native row keeps any
+  # Chargify reference for history after an individual cutover.
+  BILLING_OWNERS = %w[none chargify native].freeze
+
+  def billing_owner
+    if payment_method == "loomio_subscriptions"
+      "native"
+    elsif chargify_subscription_id.present? || payment_method == "chargify"
+      "chargify"
+    else
+      "none"
+    end
+  end
+
+  def billing_owner_native?
+    billing_owner == "native"
+  end
+
+  def billing_owner_chargify?
+    billing_owner == "chargify"
+  end
+
   def allow_email_invitations=(value)
     @allow_email_invitations_explicit = true
     super
@@ -67,6 +89,17 @@ class Subscription < ApplicationRecord
 
   def email_invitations_allowed?
     !AppConfig.app_features[:subscriptions] || allow_email_invitations
+  end
+
+  # Native product codes are not Chargify plans, so they have no plan config.
+  def level
+    config&.fetch(:level, nil)
+  end
+
+  def config
+    return if plan.blank? || !Object.const_defined?(:SubscriptionService)
+
+    SubscriptionService::PLANS[plan]
   end
 
   def is_active?

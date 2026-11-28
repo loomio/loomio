@@ -27,10 +27,13 @@ module Subscriptions
       @payload_digest = Digest::SHA256.hexdigest(raw_body)
       @event_id = payload.fetch("event_id")
       raise InvalidUpdate unless payload["type"] == "subscription.updated" && @event_id.present?
+
+      @version = parse_version(payload["version"])
     end
 
     # The receipt and local entitlement projection change atomically. Repeated
-    # delivery of the same event is successful without applying it twice.
+    # delivery of the same event is successful without applying it twice, and a
+    # snapshot older than the last applied version is recorded but not applied.
     def call
       existing = SubscriptionUpdateReceipt.find_by(event_id: @event_id)
       return existing.subscription if existing && existing.payload_digest == @payload_digest
@@ -44,13 +47,19 @@ module Subscriptions
         group = Group.parents_only.find_by!(key: target.fetch("group_id"))
         group.lock!
         subscription = Subscription.for!(group)
-        raise InvalidUpdate if subscription.chargify_subscription_id.present? || subscription.payment_method == "chargify"
+        cutover = subscription.billing_owner == "chargify"
+        raise InvalidUpdate if cutover && !cutover?(subscription)
 
         receipt = SubscriptionUpdateReceipt.create!(event_id: @event_id, payload_digest: @payload_digest)
         attributes = subscription_attributes(subscription)
         previous_update = subscription.billing_service_updated_at
-        unless previous_update && previous_update > attributes[:billing_service_updated_at]
+        stale_timestamp = @version.nil? && previous_update && previous_update > attributes[:billing_service_updated_at]
+        if stale?(subscription) || stale_timestamp
+          Rails.logger.info("subscriptions: ignored stale snapshot #{@event_id} version #{@version} " \
+            "for subscription #{subscription.id} at version #{subscription.billing_service_version}")
+        else
           subscription.update!(attributes)
+          log_cutover(subscription) if cutover
           if @payload.fetch("subscription").fetch("state") == "canceled"
             confirmed_at = subscription.billing_service_updated_at.iso8601(6)
             transaction.after_commit do
@@ -68,6 +77,41 @@ module Subscriptions
     end
 
     private
+
+    # Versions increase per service Subscription. Payloads without a version
+    # come from a service deployed before versioning and are applied as before.
+    def parse_version(value)
+      return if value.nil?
+      raise InvalidUpdate unless value.is_a?(Integer) && value.positive?
+
+      value
+    end
+
+    def stale?(subscription)
+      return false if @version.nil? || subscription.billing_service_version.nil?
+      return false unless subscription.billing_service_subscription_id == @payload.dig("subscription", "id")
+
+      @version <= subscription.billing_service_version
+    end
+
+    # A signed cutover snapshot moves a Chargify-owned row to native billing.
+    # It must name the Chargify subscription this row records, which is kept
+    # for history.
+    def cutover?(subscription)
+      cutover = @payload["cutover"]
+      return false if cutover.nil?
+      raise InvalidUpdate unless cutover.is_a?(Hash)
+
+      chargify_subscription_id = cutover["chargify_subscription_id"].to_s
+      chargify_subscription_id.present? &&
+        chargify_subscription_id == subscription.chargify_subscription_id.to_s
+    end
+
+    def log_cutover(subscription)
+      Rails.logger.info("subscriptions: cutover applied for subscription #{subscription.id} " \
+        "chargify #{subscription.chargify_subscription_id} to #{subscription.billing_service_subscription_id} " \
+        "event #{@event_id}")
+    end
 
     def validate_installation!
       expected = Identity.installation_id
@@ -87,6 +131,7 @@ module Subscriptions
         billing_service_product_id: product.fetch("id"),
         billing_service_price_point_id: price_point.fetch("id"),
         billing_service_updated_at: occurred_at,
+        billing_service_version: @version || subscription.billing_service_version,
         plan: product.fetch("code"),
         state: state,
         payment_method: "loomio_subscriptions",

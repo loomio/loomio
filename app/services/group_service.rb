@@ -235,9 +235,11 @@ module GroupService
       next if eligible && !eligible.call
 
       group.discard!(actor: actor, group_ids: group_ids)
+      cancel_native_billing = reason != "subscription_canceled" && group.is_parent? && group.billing_owner == "native"
       transaction.after_commit do
         yield if block_given?
         Sentry.metrics.count("group.discard", attributes: { reason: reason })
+        CancelSubscriptionTargetWorker.perform_later(group.key) if cancel_native_billing
         event_args = [group, actor]
         event_args << reason if reason == "subscription_canceled"
         EventBus.broadcast("group_destroy", *event_args)

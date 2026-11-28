@@ -1133,6 +1133,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_25_000001) do
     t.string "billing_service_product_id"
     t.string "billing_service_subscription_id"
     t.datetime "billing_service_updated_at"
+    t.bigint "billing_service_version"
     t.datetime "canceled_at", precision: nil
     t.integer "chargify_subscription_id"
     t.datetime "created_at", precision: nil
