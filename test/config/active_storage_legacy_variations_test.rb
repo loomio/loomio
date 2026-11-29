@@ -61,4 +61,58 @@ class ActiveStorageLegacyVariationsTest < ActiveSupport::TestCase
     assert_equal({ resize_to_limit: [ 200, 200 ] }, translated_args)
     assert_equal :translated_representation, controller.representation
   end
+
+  test "returns an unprocessable response when Hot Cell rejects a corrupt upload on a modern variation" do
+    variation_key = ActiveStorage::Variation.encode(resize_to_limit: [ 200, 200 ])
+    base_controller = Class.new do
+      attr_reader :response_status
+
+      def initialize(key)
+        @key = key
+      end
+
+      def set_representation
+        raise LoomioHotCell::UnprocessableUpload, "pdftoppm exited 1: Syntax Error: Document stream is empty"
+      end
+
+      def params
+        { signed_blob_id: "test-blob", variation_key: @key }
+      end
+
+      def head(status)
+        @response_status = status
+      end
+    end
+    controller_class = Class.new(base_controller)
+    controller_class.prepend(ActiveStorageRepresentationLegacyRescue)
+    controller = controller_class.new(variation_key)
+
+    controller.send(:set_representation)
+
+    assert_equal :unprocessable_entity, controller.response_status
+  end
+
+  test "re-raises ConversionTemporarilyUnavailable on a modern variation" do
+    variation_key = ActiveStorage::Variation.encode(resize_to_limit: [ 200, 200 ])
+    base_controller = Class.new do
+      def initialize(key)
+        @key = key
+      end
+
+      def set_representation
+        raise LoomioHotCell::ConversionTemporarilyUnavailable, "hot cell timed out"
+      end
+
+      def params
+        { signed_blob_id: "test-blob", variation_key: @key }
+      end
+    end
+    controller_class = Class.new(base_controller)
+    controller_class.prepend(ActiveStorageRepresentationLegacyRescue)
+    controller = controller_class.new(variation_key)
+
+    assert_raises(LoomioHotCell::ConversionTemporarilyUnavailable) do
+      controller.send(:set_representation)
+    end
+  end
 end

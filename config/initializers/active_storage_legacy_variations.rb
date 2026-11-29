@@ -66,20 +66,31 @@ module ActiveStorageRepresentationLegacyRescue
     Rails.logger.warn("Active Storage preview unavailable for blob #{params[:signed_blob_id]}: #{error.message}")
     head :unprocessable_entity
   rescue *legacy_errors => error
-    raise error if params[:variation_key].blank?
+    if params[:variation_key].present?
+      original = ActiveStorage::Variation.decode(params[:variation_key]).transformations
+      translated = LegacyVariationTranslator.call(original)
 
-    original = ActiveStorage::Variation.decode(params[:variation_key]).transformations
-    translated = LegacyVariationTranslator.call(original)
-    raise error if translated == original
+      if translated != original
+        Rails.logger.warn("Translating legacy ActiveStorage variation #{original.inspect} -> #{translated.inspect}")
 
-    Rails.logger.warn("Translating legacy ActiveStorage variation #{original.inspect} -> #{translated.inspect}")
-
-    begin
-      @representation = @blob.representation(translated).processed
-    rescue *legacy_errors => retry_error
-      Rails.logger.warn("Legacy variation retry failed: #{retry_error.class}: #{retry_error.message}")
-      head :not_acceptable
+        begin
+          @representation = @blob.representation(translated).processed
+          return
+        rescue *legacy_errors => retry_error
+          Rails.logger.warn("Legacy variation retry failed: #{retry_error.class}: #{retry_error.message}")
+          head :not_acceptable
+          return
+        end
+      end
     end
+
+    if defined?(LoomioHotCell::UnprocessableUpload) && error.is_a?(LoomioHotCell::UnprocessableUpload)
+      Rails.logger.warn("Active Storage representation unavailable for blob #{params[:signed_blob_id]}: #{error.message}")
+      head :unprocessable_entity
+      return
+    end
+
+    raise error
   end
 end
 
