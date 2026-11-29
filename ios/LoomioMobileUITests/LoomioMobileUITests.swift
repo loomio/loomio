@@ -61,20 +61,25 @@ final class LoomioMobileUITests: XCTestCase {
         app.buttons["Cancel"].tap()
         app.buttons["mobileSettingsButton"].tap()
         XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 3))
+        XCTAssertTrue(app.buttons["settingsServer-\(firstID)"].exists)
+        XCTAssertTrue(app.buttons["settingsServer-\(secondID)"].exists)
+        XCTAssertTrue(app.buttons["settingsAddServerButton"].exists)
         app.buttons["disconnectButton"].tap()
         app.buttons["Disconnect and remove data"].tap()
-        XCTAssertTrue(switcher.waitForExistence(timeout: 5), app.debugDescription)
-        switcher.tap()
-        XCTAssertFalse(app.buttons["selectServer-\(firstID)"].exists)
-        XCTAssertTrue(app.buttons["selectServer-\(secondID)"].exists)
-        app.buttons["selectServer-\(secondID)"].tap()
+        // With only one server left, the top server-switcher bar is hidden.
+        let barHidden = NSPredicate(format: "exists == false")
+        expectation(for: barHidden, evaluatedWith: switcher)
+        waitForExpectations(timeout: 5)
+        XCTAssertFalse(app.buttons["combinedActivityButton"].exists)
+        XCTAssertFalse(app.buttons["mobileSettingsButton"].exists)
+        XCTAssertFalse(app.textFields["hostAddress"].exists)
         app.terminate()
         app.launchArguments = []
         app.launch()
-        XCTAssertTrue(switcher.waitForExistence(timeout: 5), app.debugDescription)
-        switcher.tap()
-        XCTAssertFalse(app.buttons["selectServer-\(firstID)"].exists)
-        XCTAssertTrue(app.buttons["selectServer-\(secondID)"].exists)
+        // Relaunching with one remaining server stays in the shell without the top bar.
+        XCTAssertFalse(app.textFields["hostAddress"].waitForExistence(timeout: 2))
+        XCTAssertFalse(switcher.exists)
+        XCTAssertFalse(app.buttons["combinedActivityButton"].exists)
     }
 
     func testRejectsInsecureHost() {

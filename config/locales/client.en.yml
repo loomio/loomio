@@ -1569,7 +1569,7 @@ en:
     deactivate_or_delete: Deactivate or delete
     edit_profile_description: Update your name, email, profile photo, timezone, and language.
     notification_preferences_description: Choose how and when you receive email and push notifications.
-    mobile_settings_description: Manage notification and device settings for the mobile app.
+    mobile_settings_description: Manage connected servers, notifications, and device settings for the mobile app.
     theme_description: Choose light, dark, or match your device setting.
     change_password_description: Update the password you use to sign in.
     passkeys_description: Sign in quickly and securely with a passkey on your device.

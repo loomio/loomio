@@ -1,3 +1,4 @@
 #include "App.xcconfig"
 SWIFT_COMPILATION_MODE = wholemodule
 APS_ENVIRONMENT = production
+SENTRY_DSN = https:/$()/798b1c8cd95fa44ced1a0502d1febb90@bugs.loomio.com/18

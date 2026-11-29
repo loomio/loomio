@@ -40,6 +40,7 @@ module PushRelay
         { title: "New Loomio activity", body: "Open Loomio to view it." }
       end
       aps = { alert: alert, sound: "default" }
+      aps[:"mutable-content"] = 1 if kind == "notification"
       aps[:badge] = badge if badge.is_a?(Integer) && badge >= 0
       JSON.generate(aps: aps, registration_id: registration_id, event_id: event_id)
     end

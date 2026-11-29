@@ -44,10 +44,13 @@ class APNSClientTest < Minitest::Test
     value = JSON.parse(body)
     assert_equal %w[aps event_id registration_id], value.keys.sort
     assert_equal "New Loomio activity", value.fetch("aps").fetch("alert").fetch("title")
+    assert_equal 1, value.fetch("aps").fetch("mutable-content")
     @registration[:environment] = "production"
     @client.send_notification!(@registration, @event.merge("kind" => "test", "badge" => 3))
     assert @requests.last.first.start_with?("https://api.push.apple.com/")
-    assert_equal 3, JSON.parse(@requests.last.last).fetch("aps").fetch("badge")
+    test_aps = JSON.parse(@requests.last.last).fetch("aps")
+    assert_equal 3, test_aps.fetch("badge")
+    refute test_aps.key?("mutable-content")
   end
 
   def test_only_device_specific_failures_are_permanent

@@ -28,6 +28,7 @@ struct ConnectedHost: Codable, Equatable, Identifiable, Sendable {
     }
 
     var displayName: String { origin.host() ?? origin.absoluteString }
+    var dashboardURL: URL { origin.appending(path: "dashboard") }
 }
 
 enum HostOriginError: LocalizedError, Equatable {

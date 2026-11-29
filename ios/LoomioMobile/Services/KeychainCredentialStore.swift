@@ -28,14 +28,63 @@ enum KeychainCredentialStore {
 
     static func save(_ credential: StoredDeviceCredential, for hostID: UUID) throws {
         let data = try JSONEncoder().encode(credential)
-        let query: [String: Any] = [
+        let sharedGroup = SharedAppGroup.keychainAccessGroup()
+
+        if let sharedGroup {
+            do {
+                try saveData(data, for: hostID, accessGroup: sharedGroup)
+                return
+            } catch KeychainError.unhandled(errSecMissingEntitlement) {
+                // Fall back to default access group when running without shared keychain entitlements.
+            }
+        }
+        try saveData(data, for: hostID, accessGroup: nil)
+    }
+
+    static func load(for hostID: UUID) throws -> StoredDeviceCredential? {
+        let sharedGroup = SharedAppGroup.keychainAccessGroup()
+        if let sharedGroup {
+            do {
+                if let credential = try loadItem(for: hostID, accessGroup: sharedGroup) {
+                    return credential
+                }
+            } catch KeychainError.unhandled(errSecMissingEntitlement) {
+                return try loadItem(for: hostID, accessGroup: nil)
+            }
+            // One-time migration for credentials saved before keychain sharing was enabled.
+            if let legacy = try loadItem(for: hostID, accessGroup: nil) {
+                if let data = try? JSONEncoder().encode(legacy) {
+                    try? saveData(data, for: hostID, accessGroup: sharedGroup)
+                }
+                return legacy
+            }
+            return nil
+        }
+        return try loadItem(for: hostID, accessGroup: nil)
+    }
+
+    static func delete(for hostID: UUID) {
+        // Omitting kSecAttrAccessGroup deletes matching items across all groups accessible to this process.
+        deleteItem(for: hostID, accessGroup: nil)
+    }
+
+    private static func baseQuery(for hostID: UUID, accessGroup: String?) -> [String: Any] {
+        var query: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: service,
             kSecAttrAccount as String: hostID.uuidString
         ]
+        if let accessGroup {
+            query[kSecAttrAccessGroup as String] = accessGroup
+        }
+        return query
+    }
+
+    private static func saveData(_ data: Data, for hostID: UUID, accessGroup: String?) throws {
+        let query = baseQuery(for: hostID, accessGroup: accessGroup)
         let updates: [String: Any] = [
             kSecValueData as String: data,
-            kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly
+            kSecAttrAccessible as String: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
         ]
         let updateStatus = SecItemUpdate(query as CFDictionary, updates as CFDictionary)
         if updateStatus == errSecSuccess { return }
@@ -47,14 +96,10 @@ enum KeychainCredentialStore {
         guard addStatus == errSecSuccess else { throw KeychainError.unhandled(addStatus) }
     }
 
-    static func load(for hostID: UUID) throws -> StoredDeviceCredential? {
-        let query: [String: Any] = [
-            kSecClass as String: kSecClassGenericPassword,
-            kSecAttrService as String: service,
-            kSecAttrAccount as String: hostID.uuidString,
-            kSecReturnData as String: true,
-            kSecMatchLimit as String: kSecMatchLimitOne
-        ]
+    private static func loadItem(for hostID: UUID, accessGroup: String?) throws -> StoredDeviceCredential? {
+        var query = baseQuery(for: hostID, accessGroup: accessGroup)
+        query[kSecReturnData as String] = true
+        query[kSecMatchLimit as String] = kSecMatchLimitOne
         var result: CFTypeRef?
         let status = SecItemCopyMatching(query as CFDictionary, &result)
         if status == errSecItemNotFound { return nil }
@@ -64,12 +109,8 @@ enum KeychainCredentialStore {
         return try JSONDecoder().decode(StoredDeviceCredential.self, from: data)
     }
 
-    static func delete(for hostID: UUID) {
-        let query: [String: Any] = [
-            kSecClass as String: kSecClassGenericPassword,
-            kSecAttrService as String: service,
-            kSecAttrAccount as String: hostID.uuidString
-        ]
+    private static func deleteItem(for hostID: UUID, accessGroup: String?) {
+        let query = baseQuery(for: hostID, accessGroup: accessGroup)
         SecItemDelete(query as CFDictionary)
     }
 }

@@ -135,20 +135,51 @@ struct ActivityItem: Decodable, Identifiable, Equatable, Sendable {
     let id: Int
     let kind: String
     let title: String?
+    let body: String?
     let name: String?
     let actorName: String?
     let url: String
     let createdAt: Date
     var viewed: Bool
 
+    init(
+        id: Int,
+        kind: String,
+        title: String?,
+        body: String? = nil,
+        name: String?,
+        actorName: String?,
+        url: String,
+        createdAt: Date,
+        viewed: Bool
+    ) {
+        self.id = id
+        self.kind = kind
+        self.title = title
+        self.body = body
+        self.name = name
+        self.actorName = actorName
+        self.url = url
+        self.createdAt = createdAt
+        self.viewed = viewed
+    }
+
     enum CodingKeys: String, CodingKey {
-        case id, kind, title, name, url, viewed
+        case id, kind, title, body, name, url, viewed
         case actorName = "actor_name"
         case createdAt = "created_at"
     }
 
     var displayTitle: String {
         title?.nonEmpty ?? name?.nonEmpty ?? kind.replacingOccurrences(of: "_", with: " ").capitalized
+    }
+
+    var notificationBody: String {
+        if let body = body?.nonEmpty { return body }
+        if let actor = actorName?.nonEmpty, let title = title?.nonEmpty ?? name?.nonEmpty {
+            return "\(actor) — \(title)"
+        }
+        return displayTitle
     }
 
     func destination(on host: ConnectedHost) -> URL? {

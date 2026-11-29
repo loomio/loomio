@@ -38,6 +38,7 @@ The relay constructs the APNs body. Hosts cannot provide alert text or arbitrary
       "body": "Open Loomio to view it."
     },
     "sound": "default",
+    "mutable-content": 1,
     "badge": 3
   },
   "registration_id": "pseudonymous-uuid",

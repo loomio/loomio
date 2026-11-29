@@ -172,8 +172,16 @@ final class HostConnection: ObservableObject, Identifiable {
         webDestination = nil
     }
 
-    func openNotifications() {
+    func openNotifications(destinationPath: String? = nil) {
         guard !isRemoved else { return }
+        if let destinationPath,
+           destinationPath.hasPrefix("/"),
+           !destinationPath.hasPrefix("//"),
+           let destination = URL(string: destinationPath, relativeTo: host.origin)?.absoluteURL,
+           destination.matchesOrigin(host.origin) {
+            webDestination = destination
+            return
+        }
         webDestination = host.origin.appendingPathComponent("notifications")
     }
 
@@ -198,25 +206,28 @@ final class HostConnection: ObservableObject, Identifiable {
         guard !isRemoved, !isDisconnecting else { throw CancellationError() }
         if let accessRefreshTask { return try await accessRefreshTask.value }
         let task = Task { @MainActor in
-            guard let credential = try credentials.load(host.id) else {
-                throw MobileAuthenticationError.invalidResponse
+            try await CredentialRefreshLock.withLock(for: host.id) {
+                guard !isRemoved, !isDisconnecting else { throw CancellationError() }
+                guard let credential = try credentials.load(host.id) else {
+                    throw MobileAuthenticationError.invalidResponse
+                }
+                let configuration = try await authentication.configuration(for: host)
+                let token = try await authentication.refresh(host: host, credential: credential)
+                guard !isRemoved else { throw CancellationError() }
+                // Registration may have completed while the refresh request was in flight.
+                guard let currentCredential = try credentials.load(host.id) else { throw CancellationError() }
+                try credentials.save(
+                    StoredDeviceCredential(
+                        deviceID: token.device.id,
+                        refreshToken: token.refreshToken,
+                        apnsToken: currentCredential.apnsToken,
+                        apnsEnvironment: currentCredential.apnsEnvironment,
+                        registrationID: currentCredential.registrationID
+                    ),
+                    host.id
+                )
+                return (configuration, token)
             }
-            let configuration = try await authentication.configuration(for: host)
-            let token = try await authentication.refresh(host: host, credential: credential)
-            guard !isRemoved else { throw CancellationError() }
-            // Registration may have completed while the refresh request was in flight.
-            guard let currentCredential = try credentials.load(host.id) else { throw CancellationError() }
-            try credentials.save(
-                StoredDeviceCredential(
-                    deviceID: token.device.id,
-                    refreshToken: token.refreshToken,
-                    apnsToken: currentCredential.apnsToken,
-                    apnsEnvironment: currentCredential.apnsEnvironment,
-                    registrationID: currentCredential.registrationID
-                ),
-                host.id
-            )
-            return (configuration, token)
         }
         accessRefreshTask = task
         defer { accessRefreshTask = nil }
@@ -283,7 +294,7 @@ final class ConnectionStore: ObservableObject {
         let selectedHostID: UUID?
     }
 
-    init(defaults: UserDefaults = .standard,
+    init(defaults: UserDefaults = SharedAppGroup.sharedDefaults(),
          authentication: any MobileAuthenticationProviding = MobileAuthenticationService.shared,
          credentials: DeviceCredentialAccess = .keychain,
          clearHostData: @escaping (ConnectedHost, UUID?) async -> Void = { await HostDataCleaner.clearData(for: $0, registrationID: $1) }) {
@@ -314,11 +325,13 @@ final class ConnectionStore: ObservableObject {
             defaults.removeObject(forKey: "connectedHost")
             defaults.removeObject(forKey: "pushRegistered")
         }
+        CrashReporting.setActiveHost(selectedConnection?.host)
     }
 
     func select(_ connection: HostConnection) {
         guard connections.contains(where: { $0 === connection }) else { return }
         selectedHostID = connection.id
+        CrashReporting.setActiveHost(connection.host)
         persist()
     }
 
@@ -361,6 +374,7 @@ final class ConnectionStore: ObservableObject {
             try credentials.save(StoredDeviceCredential(deviceID: result.token.device.id, refreshToken: result.token.refreshToken), result.host.id)
             appendConnection(host: result.host, bootstrap: result.bootstrap)
             selectedHostID = result.host.id
+            CrashReporting.setActiveHost(result.host)
             persist()
             connectionProposal = nil
             addHostPresented = false
@@ -391,7 +405,7 @@ final class ConnectionStore: ObservableObject {
         activityPresented = false
     }
 
-    func openNotification(registrationID: UUID?) {
+    func openNotification(registrationID: UUID?, destinationPath: String? = nil) {
         // Unknown/old/disconnected registrations can only open the combined activity view.
         guard let registrationID,
               let connection = connections.first(where: { $0.registrationID == registrationID }) else {
@@ -399,7 +413,7 @@ final class ConnectionStore: ObservableObject {
             return
         }
         select(connection)
-        connection.openNotifications()
+        connection.openNotifications(destinationPath: destinationPath)
         activityPresented = false
     }
 
@@ -409,6 +423,7 @@ final class ConnectionStore: ObservableObject {
         connections.removeAll { $0 === connection }
         subscriptions.removeValue(forKey: connection.id)
         if selectedHostID == connection.id { selectedHostID = connections.first?.id }
+        CrashReporting.setActiveHost(selectedConnection?.host)
         persist()
         await connection.disconnect()
     }

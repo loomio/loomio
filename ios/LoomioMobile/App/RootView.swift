@@ -34,7 +34,10 @@ struct RootView: View {
         }
         .onChange(of: pushNotifications.activationCount, initial: true) { _, count in
             guard count > 0 else { return }
-            connectionStore.openNotification(registrationID: pushNotifications.activatedRegistrationID)
+            connectionStore.openNotification(
+                registrationID: pushNotifications.activatedRegistrationID,
+                destinationPath: pushNotifications.activatedDestinationPath
+            )
         }
         .sheet(isPresented: Binding(
             get: { connectionStore.addHostPresented || connectionStore.connectionProposal != nil },

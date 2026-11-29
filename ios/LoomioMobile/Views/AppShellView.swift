@@ -3,7 +3,12 @@ import SwiftUI
 struct AppShellView: View {
     @EnvironmentObject private var connectionStore: ConnectionStore
     @EnvironmentObject private var pushNotifications: PushNotificationManager
-    @State private var settingsConnection: HostConnection?
+    @State private var settingsPresented = false
+    @State private var openAddHostAfterSettings = false
+
+    private var showsTopBar: Bool {
+        connectionStore.connections.count > 1
+    }
 
     var body: some View {
         ZStack {
@@ -20,41 +25,54 @@ struct AppShellView: View {
             }
         }
         .safeAreaInset(edge: .top, spacing: 0) {
-            HStack {
-                Menu {
-                    ForEach(connectionStore.connections) { connection in
-                        Button {
-                            connectionStore.select(connection)
-                        } label: {
-                            Label(connection.host.displayName, systemImage: connectionStore.selectedHostID == connection.id ? "checkmark" : "globe")
+            if showsTopBar {
+                HStack {
+                    Menu {
+                        ForEach(connectionStore.connections) { connection in
+                            Button {
+                                connectionStore.select(connection)
+                            } label: {
+                                Label(connection.host.displayName, systemImage: connectionStore.selectedHostID == connection.id ? "checkmark" : "globe")
+                            }
+                            .accessibilityIdentifier("selectServer-\(connection.id.uuidString)")
                         }
-                        .accessibilityIdentifier("selectServer-\(connection.id.uuidString)")
+                        Divider()
+                        Button("Add a Loomio server", systemImage: "plus") { connectionStore.addHostPresented = true }
+                    } label: {
+                        Label(connectionStore.connectedHost?.displayName ?? "Loomio servers", systemImage: "server.rack")
+                            .font(.subheadline.weight(.medium))
+                            .lineLimit(1)
                     }
-                    Divider()
-                    Button("Add a Loomio server", systemImage: "plus") { connectionStore.addHostPresented = true }
-                } label: {
-                    Label(connectionStore.connectedHost?.displayName ?? "Loomio servers", systemImage: "server.rack")
-                        .font(.subheadline.weight(.medium))
-                        .lineLimit(1)
+                    .accessibilityIdentifier("serverSwitcher")
+                    Spacer()
+                    Button("Activity", systemImage: "bell") { connectionStore.activityPresented = true }
+                        .labelStyle(.iconOnly)
+                        .accessibilityIdentifier("combinedActivityButton")
+                    Button("Settings", systemImage: "gearshape") { settingsPresented = true }
+                        .labelStyle(.iconOnly)
+                        .accessibilityIdentifier("mobileSettingsButton")
                 }
-                .accessibilityIdentifier("serverSwitcher")
-                Spacer()
-                Button("Activity", systemImage: "bell") { connectionStore.activityPresented = true }
-                    .labelStyle(.iconOnly)
-                    .accessibilityIdentifier("combinedActivityButton")
-                Button("Settings", systemImage: "gearshape") { settingsConnection = connectionStore.selectedConnection }
-                    .labelStyle(.iconOnly)
-                    .accessibilityIdentifier("mobileSettingsButton")
+                .padding(.horizontal)
+                .padding(.vertical, 10)
+                .background(.bar)
             }
-            .padding(.horizontal)
-            .padding(.vertical, 10)
-            .background(.bar)
         }
         .onChange(of: pushNotifications.activationCount) { _, _ in
-            settingsConnection = nil
+            settingsPresented = false
         }
-        .sheet(item: $settingsConnection) { connection in
-            SettingsView().environmentObject(connection)
+        .sheet(
+            isPresented: $settingsPresented,
+            onDismiss: {
+                if openAddHostAfterSettings {
+                    openAddHostAfterSettings = false
+                    connectionStore.addHostPresented = true
+                }
+            }
+        ) {
+            SettingsView(onAddServer: {
+                openAddHostAfterSettings = true
+                settingsPresented = false
+            })
         }
         .sheet(isPresented: $connectionStore.activityPresented) {
             CombinedActivityView()
@@ -70,7 +88,7 @@ struct AppShellView: View {
             case .openActivity:
                 connectionStore.activityPresented = true
             case .openSettings:
-                settingsConnection = connection
+                settingsPresented = true
             case .requestPushAuthorization:
                 await pushNotifications.activate()
                 if let token = pushNotifications.deviceToken {

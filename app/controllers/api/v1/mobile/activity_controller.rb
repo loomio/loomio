@@ -76,10 +76,14 @@ class Api::V1::Mobile::ActivityController < Api::V1::Mobile::BaseController
 
   def serialize(notification)
     values = notification.translation_values_for(current_user.id)
+    body = I18n.with_locale(current_user.locale) do
+      PushPayloadService.for_notification(notification: notification, recipient: current_user)[:body]
+    end
     {
       id: notification.id,
       kind: notification.kind,
       title: values["title"].to_s.presence,
+      body: body.to_s.presence,
       name: values["name"].to_s.presence,
       actor_name: notification.actor&.name,
       url: notification.notification_url,

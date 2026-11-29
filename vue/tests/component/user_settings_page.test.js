@@ -10,6 +10,7 @@ const mocks = vi.hoisted(() => ({
   emit: vi.fn(),
   passkeysSupported: vi.fn(() => true),
   nativeAvailable: vi.fn(() => false),
+  nativeInvoke: vi.fn().mockResolvedValue({ version: 1, platform: 'ios' }),
   user: {
     id: 1,
     name: 'Test User',
@@ -60,7 +61,7 @@ vi.mock('@/shared/services/auth_service', () => ({
 vi.mock('@/shared/services/native_bridge.mjs', () => ({
   default: {
     available: mocks.nativeAvailable,
-    invoke: vi.fn()
+    invoke: mocks.nativeInvoke
   }
 }));
 
@@ -79,6 +80,7 @@ function mountPage() {
         user_dropdown: {
           edit_profile: 'Edit profile',
           email_settings: 'Notification settings',
+          mobile_app_settings: 'Mobile settings',
           theme: 'Theme',
           light: 'Light',
           dark: 'Dark',
@@ -101,6 +103,7 @@ function mountPage() {
           about: 'About',
           edit_profile_description: 'Update your profile.',
           notification_preferences_description: 'Choose notifications.',
+          mobile_settings_description: 'Manage connected servers, notifications, and device settings for the mobile app.',
           theme_description: 'Choose light, dark, or match your device setting.',
           change_password_description: 'Update your password.',
           passkeys_description: 'Sign in with a passkey.',
@@ -157,5 +160,20 @@ describe('SettingsPage', () => {
 
     await buttons[2].trigger('click');
     expect(mocks.saveExperience).toHaveBeenCalledWith('theme', 'system');
+  });
+
+  it('shows mobile settings and invokes native openSettings when running in the iOS app', async () => {
+    mocks.nativeAvailable.mockReturnValue(false);
+    const webWrapper = mountPage();
+    expect(webWrapper.find('.user-dropdown__list-item-button--mobile-settings').exists()).toBe(false);
+
+    mocks.nativeAvailable.mockReturnValue(true);
+    const iosWrapper = mountPage();
+    const item = iosWrapper.find('.user-dropdown__list-item-button--mobile-settings');
+    expect(item.exists()).toBe(true);
+    expect(item.text()).toContain('Mobile settings');
+
+    await item.trigger('click');
+    expect(mocks.nativeInvoke).toHaveBeenCalledWith('openSettings');
   });
 });

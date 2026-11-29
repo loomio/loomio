@@ -8,6 +8,7 @@ final class PushNotificationManager: ObservableObject {
     @Published private(set) var deviceToken: String?
     @Published private(set) var authorizationStatus = UNAuthorizationStatus.notDetermined
     @Published private(set) var activatedRegistrationID: UUID?
+    @Published private(set) var activatedDestinationPath: String?
     @Published private(set) var activationCount = 0
     @Published private(set) var deliveryCount = 0
     @Published private var registrationSignals: [UUID: Int] = [:]
@@ -45,13 +46,22 @@ final class PushNotificationManager: ObservableObject {
         deviceToken = data.map { String(format: "%02x", $0) }.joined()
     }
 
-    func receivedNotificationResponse(registrationID: String?) {
+    func receivedNotificationResponse(registrationID: String?, destinationPath: String? = nil) {
+        CrashReporting.recordBreadcrumb(
+            category: "push",
+            message: "Notification tapped (has_registration_id=\(registrationID != nil), has_destination=\(destinationPath != nil))"
+        )
         activatedRegistrationID = registrationID.flatMap(UUID.init(uuidString:))
+        activatedDestinationPath = destinationPath
         recordSignal(registrationID: registrationID)
         activationCount += 1
     }
 
     func receivedNotification(registrationID: String?) {
+        CrashReporting.recordBreadcrumb(
+            category: "push",
+            message: "Foreground notification received (has_registration_id=\(registrationID != nil))"
+        )
         recordSignal(registrationID: registrationID)
         deliveryCount += 1
     }
@@ -62,6 +72,7 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         _ application: UIApplication,
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil
     ) -> Bool {
+        CrashReporting.start()
         UNUserNotificationCenter.current().delegate = self
         return true
     }
@@ -83,8 +94,15 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         _ center: UNUserNotificationCenter,
         didReceive response: UNNotificationResponse
     ) async {
-        let registrationID = response.notification.request.content.userInfo["registration_id"] as? String
-        await MainActor.run { PushNotificationManager.shared.receivedNotificationResponse(registrationID: registrationID) }
+        let userInfo = response.notification.request.content.userInfo
+        let registrationID = userInfo["registration_id"] as? String
+        let destinationPath = userInfo["destination_url"] as? String
+        await MainActor.run {
+            PushNotificationManager.shared.receivedNotificationResponse(
+                registrationID: registrationID,
+                destinationPath: destinationPath
+            )
+        }
     }
 }
 
