@@ -70,8 +70,9 @@ class InboundEmailService
 
     # Handle personal email-to-thread and email-to-group routes first
     case email.route_path
-    when /d=.+&u=.+&k=.+/
-      # personal email-to-thread, eg. d=100&k=asdfghjkl&u=999@mail.loomio.com
+    when /(d|pi)=.+&u=.+&k=.+/
+      # personal email-to-thread, eg. d=100&u=999&k=asdfghjkl@mail.loomio.com
+      # a standalone poll's thread has no discussion, eg. pt=p&pi=100&u=999&k=asdfghjkl@mail.loomio.com
       Rails.logger.info("creating comment from email for #{email.sender_email}");
       create_comment_from_email(email)
       return :delivered
