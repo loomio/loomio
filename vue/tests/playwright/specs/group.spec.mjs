@@ -154,8 +154,8 @@ test.describe('visiting a group', () => {
 
     expect((await page.request.get('/dev/revoke_secret_group_access')).ok()).toBe(true);
 
-    await page.goto('/dashboard');
-    await expect(page.locator('.dashboard-page')).toBeVisible();
+    await page.locator('.sidebar__user-dropdown').click();
+    await expect(page).toHaveURL(/\/settings$/);
     await ensureSidebar(page);
     await sidebarGroup(page, 'Secret Dirty Dancing Shoes').click();
     await expect(forbidden(page)).toContainText('You do not have permission to view this');

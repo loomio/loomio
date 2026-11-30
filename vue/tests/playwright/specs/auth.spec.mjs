@@ -57,7 +57,7 @@ test.describe('passkeys', () => {
     await offersPasskey(page).click();
     await expect(flash).toContainText('Passkey added');
     await expect(credentialPrompt(page)).toHaveCount(0);
-    await page.goto('/profile');
+    await page.goto('/settings/passkeys');
     await expect(passkeySettings(page)).toContainText('Passkey');
   });
 
@@ -69,7 +69,7 @@ test.describe('passkeys', () => {
     await offersPasskey(page).click();
     await expect(flash).toContainText('Passkey added');
     await expect(credentialPrompt(page)).toHaveCount(0);
-    await page.goto('/profile');
+    await page.goto('/settings/passkeys');
     await expect(passkeySettings(page)).toContainText('Passkey');
   });
 
@@ -80,7 +80,7 @@ test.describe('passkeys', () => {
     await credentialPrompt(page).locator('.dismiss-modal-button').click();
     await expect(credentialPrompt(page)).toHaveCount(0);
 
-    await page.goto('/profile');
+    await page.goto('/settings/passkeys');
     await expect(passkeySettings(page)).toBeVisible();
     await signOut(page);
     await signInViaPassword(page, passwordUser, easyPassword);
