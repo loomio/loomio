@@ -475,4 +475,19 @@ class Api::V1::SearchControllerTest < ActionController::TestCase
 
     assert_empty JSON.parse(response.body)['search_results']
   end
+
+  test "direct search finds direct threads even when pg_search_documents has a stale group_id" do
+    direct = DiscussionService.create(
+      params: { title: 'Email forwarding direct thread', description: 'Direct thread body' },
+      actor: @user
+    )
+    direct.update_pg_search_document
+    PgSearch::Document.where(topic_id: direct.topic_id).update_all(group_id: @group.id)
+
+    sign_in @user
+    get :index, params: { query: 'forwarding', org_id: 0 }
+
+    results = JSON.parse(response.body).fetch('search_results')
+    assert results.any? { |record| record['searchable_type'] == 'Discussion' && record['searchable_id'] == direct.id }
+  end
 end

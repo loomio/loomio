@@ -109,6 +109,7 @@ class TopicService
 
       topic.update!(group_id: destination.present? ? destination.id : nil,
                     private: moved_discussion_privacy_for(topic, destination))
+      PgSearch::Document.where(topic_id: topic.id).update_all(group_id: topic.group_id)
 
       if retain_members
         actor.ability.authorize!(:add_guests, topic)
