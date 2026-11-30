@@ -379,6 +379,24 @@ class InboundEmailServiceTest < ActiveSupport::TestCase
     ENV['REPLY_HOSTNAME'] = original_reply
   end
 
+  test "does not log the email api key of an address it cannot route" do
+    user = users(:admin)
+    route = "u=#{user.id}&k=#{user.email_api_key}"
+    email = build_inbound_email(
+      headers: {from: user.email, to: "#{route}@#{ENV.fetch('REPLY_HOSTNAME')}"},
+      body_text: 'Reply'
+    )
+    original_logger = Rails.logger
+    log = StringIO.new
+    Rails.logger = ActiveSupport::Logger.new(log)
+
+    assert_equal :bounced, InboundEmailService.process(email)
+    assert_includes log.string, "no suitable route for address: u=#{user.id}&k=[FILTERED]"
+    refute_includes log.string, user.email_api_key
+  ensure
+    Rails.logger = original_logger
+  end
+
   private
 
   def build_comment_reply(body_text:)
