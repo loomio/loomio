@@ -999,6 +999,86 @@ class PollServiceTest < ActiveSupport::TestCase
     assert_equal false, poll.topic.private, "topic should be public for an open group"
   end
 
+  test "guest creating a poll in a group thread keeps guest status and cannot administer the thread" do
+    topic = topics(:discussion_topic)
+    guest = users(:guest_normal)
+    other_comment = CommentService.create(
+      comment: Comment.new(parent: topic.topicable, body: "Member comment"),
+      actor: users(:member_normal)
+    )
+    reader = TopicReader.find_by!(user: guest, topic: topic)
+    original_inviter_id = reader.inviter_id
+    assert reader.guest
+    assert_not reader.admin
+
+    poll = PollService.create(params: poll_params(topic_id: topic.id, group_id: nil), actor: guest)
+
+    reader.reload
+    assert reader.guest, "creating a poll must not clear a guest's guest status on a group thread"
+    assert_not reader.admin, "a guest poll author must not become a thread administrator"
+    assert_equal original_inviter_id, reader.inviter_id, "creating a poll must preserve the guest's inviter"
+
+    assert guest.can?(:show, topic.topicable), "the poll author keeps the access their invitation gave them"
+    assert guest.can?(:update, poll), "a poll author can edit their own poll"
+    assert guest.can?(:close, poll), "a poll author can close their own poll"
+    assert guest.can?(:destroy, poll), "a poll author can delete their own poll"
+    assert guest.can?(:add_voters, poll), "a poll author can add voters to their own poll"
+
+    assert_not guest.can?(:update, topic), "a guest poll author cannot edit the thread"
+    assert_not guest.can?(:move, topic), "a guest poll author cannot move the thread"
+    assert_not guest.can?(:discard, topic), "a guest poll author cannot discard the thread"
+    assert_not guest.can?(:discard, other_comment), "a guest poll author cannot delete another member's comment"
+
+    assert_raises(CanCan::AccessDenied) do
+      PollService.update(poll: poll, params: { allow_comments: false }, actor: guest)
+    end
+    assert_raises(CanCan::AccessDenied) do
+      PollService.update(poll: poll, params: { topic_id: topics(:direct_topic).id }, actor: guest)
+    end
+    assert_equal topic.id, poll.reload.topic_id
+  end
+
+  test "group member or direct guest creating a poll in an existing thread does not become thread admin" do
+    group_topic = topics(:discussion_topic)
+    member = users(:member_normal)
+    assert_not group_topic.admins_include?(member)
+
+    member_poll = PollService.create(params: poll_params(topic_id: group_topic.id, group_id: nil), actor: member)
+    assert_not group_topic.admins_include?(member), "a group member adding a poll must not become thread admin"
+    assert member.can?(:update, member_poll)
+    assert_not member.can?(:move, group_topic)
+    assert_not member.can?(:discard, group_topic)
+
+    direct_topic = topics(:direct_topic)
+    direct_guest = users(:guest_normal)
+    direct_reader = TopicReader.find_by!(user: direct_guest, topic: direct_topic)
+    assert direct_reader.guest
+    assert_not direct_reader.admin
+
+    direct_poll = PollService.create(params: poll_params(topic_id: direct_topic.id, group_id: nil), actor: direct_guest)
+    direct_reader.reload
+    assert direct_reader.guest
+    assert_not direct_reader.admin, "a non-admin direct guest adding a poll must not become thread admin"
+    assert direct_guest.can?(:update, direct_poll)
+    assert_not direct_guest.can?(:move, direct_topic)
+    assert_not direct_guest.can?(:discard, direct_topic)
+  end
+
+  test "standalone poll author becomes thread admin with expected guest flag" do
+    direct_poll = PollService.create(params: poll_params(group_id: nil, private: true), actor: @user)
+    direct_reader = TopicReader.find_by!(user: @user, topic: direct_poll.topic)
+    assert direct_reader.guest, "a standalone direct poll's author is a guest of the thread they created"
+    assert direct_reader.admin, "a standalone direct poll's author administers the thread they created"
+    assert_equal @user.id, direct_reader.inviter_id
+    assert direct_poll.voters_unmasked.exists?(@user.id)
+
+    group_poll = PollService.create(params: poll_params(group_id: @group.id), actor: @user)
+    group_reader = TopicReader.find_by!(user: @user, topic: group_poll.topic)
+    assert_not group_reader.guest, "a standalone group poll's member author is not a guest"
+    assert group_reader.admin, "a standalone group poll's author administers the thread they created"
+    assert_equal @user.id, group_reader.inviter_id
+  end
+
   private
 
   def poll_params(overrides = {})

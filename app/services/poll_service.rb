@@ -41,12 +41,20 @@ class PollService
     poll.tags_pending = TagService.permitted_tag_names(poll.group, poll.tags_pending, actor)
     return poll unless TopicService.validate_topicable(poll)
 
+    new_topic = poll.topic.new_record?
+
     topic_item = Poll.transaction do
       poll.save!
-      # The author joins the topic first, so a direct poll's author is among
-      # the members who receive a stance and can vote.
-      TopicReader.for(user: actor, topic: poll.topic)
-                  .update(admin: true, guest: !poll.topic.group_id.present?, inviter_id: actor.id)
+      if new_topic
+        # The author joins a new standalone poll topic first, so a direct poll's
+        # author is among the members who receive a stance and can vote. Adding
+        # a poll to an existing thread leaves the author's TopicReader untouched.
+        TopicReader.for(user: actor, topic: poll.topic).update(
+          admin: true,
+          guest: poll.topic.group.blank? || !poll.topic.group.members.exists?(actor.id),
+          inviter_id: actor.id
+        )
+      end
 
       if poll.anonymous?
         create_anonymous_poll_voters(poll: poll, actor: actor, params: params)
@@ -92,6 +100,7 @@ class PollService
       # Apply edits to current state under the opening/voting lock, so a form
       # loaded before opening cannot change frozen settings after it opens.
       poll.reload
+      actor.ability.authorize!(:update, poll.topic) if topic_params.any?
       AttachmentPermissionService.authorize_topic_settings!(topic: poll.topic, params: topic_params, actor: actor)
       AttachmentPermissionService.authorize!(record: poll, actor: actor, params: params)
       poll.assign_attributes_and_files(params.except(:poll_template_id, :poll_template_key))
@@ -99,6 +108,7 @@ class PollService
         poll.assign_attributes(hide_results: :until_closed, stance_reason_required: :disabled,
           notify_on_closing_soon: :voters_uncast, weighted_voting: false)
       end
+      actor.ability.authorize!(:update, poll.topic) if poll.will_save_change_to_topic_id?
       actor.ability.authorize! :update, poll
       poll.prioritise_poll_options!
       unless poll.valid?

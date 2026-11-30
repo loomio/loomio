@@ -6,10 +6,12 @@ export default {
   // Outcomes conclude a vote, so they need a closed poll that still exists,
   // in a thread that is not locked.
   canCreate(poll) {
+    const user = Session.user();
     return poll.group().isEnabled() && !poll.discardedAt && !!poll.closedAt &&
       !(poll.topicId && poll.topic().lockedAt) &&
-      (poll.adminsInclude(Session.user()) ||
-        (poll.group().membersCanEditDiscussions && poll.membersInclude(Session.user())));
+      (poll.adminsInclude(user) ||
+        (poll.membersInclude(user) &&
+          ((Boolean(user?.id) && poll.authorId === user.id) || poll.group().membersCanEditDiscussions)));
   },
 
   // The server uses one rule for creating and updating an outcome.

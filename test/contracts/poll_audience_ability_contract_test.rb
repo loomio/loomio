@@ -7,7 +7,7 @@ require_relative "ability_contract_helper"
 class PollAudienceAbilityContractTest < ActiveSupport::TestCase
   include AbilityContractHelper
 
-  POLL_FIELDS = %w[group_id topic_id closed_at closing_at opened_at opening_at discarded_at hide_results anonymous specified_voters_only].freeze
+  POLL_FIELDS = %w[group_id topic_id author_id closed_at closing_at opened_at opening_at discarded_at hide_results anonymous specified_voters_only].freeze
   SETTINGS = {
     "permissive" => {members_can_announce: true, members_can_add_guests: true, members_can_raise_motions: true, members_can_edit_discussions: true},
     "restrictive" => {members_can_announce: false, members_can_add_guests: false, members_can_raise_motions: false, members_can_edit_discussions: false}
@@ -20,7 +20,7 @@ class PollAudienceAbilityContractTest < ActiveSupport::TestCase
         settings = topics(topic_name).group_id ? SETTINGS : {"defaults" => {}}
         settings.keys.product(STATES, [false, true], [false, true]).flat_map do |setting, state, specified, locked|
           cases_for(topic_name, setting, settings.fetch(setting), state, specified, locked)
-        end
+        end + cases_for(topic_name, "guest_author", SETTINGS["permissive"], "open", false, false, author_role: :guest_normal)
       end
     end
     write_ability_contract("poll_audience_abilities", cases)
@@ -33,21 +33,21 @@ class PollAudienceAbilityContractTest < ActiveSupport::TestCase
     ability.can?(:show, poll) ? {view_anonymous_voters: ability.can?(:view_anonymous_voters, poll)} : {}
   end
 
-  def cases_for(topic_name, setting, group_settings, state, specified, locked)
+  def cases_for(topic_name, setting, group_settings, state, specified, locked, author_role: nil)
     topic = Topic.find(topics(topic_name).id)
     topic.update_columns(polls_one_at_a_time: false, locked_at: nil)
     if topic.group_id
       topic.group.update_columns(group_settings)
       Subscription.for!(topic.group).update_columns(allow_guests: true)
     end
-    coordinator = topic.admins.order(:id).first!
+    author = author_role ? users(author_role) : topic.admins.order(:id).first!
     anonymous = state == "closed_anonymous"
     poll = PollService.create(params: {
       title: "Audience contract", poll_type: "proposal", poll_option_names: %w[Agree Disagree],
       closing_at: 3.days.from_now, topic_id: topic.id, notify_on_open: false, specified_voters_only: specified,
       anonymous: anonymous, hide_results: (anonymous ? "until_closed" : "off")
-    }, actor: coordinator)
-    PollService.close(poll: poll, actor: coordinator) if state.start_with?("closed")
+    }, actor: author)
+    PollService.close(poll: poll, actor: author) if state.start_with?("closed")
     topic.update_columns(locked_at: 1.day.ago) if locked
     topic.reload
 
