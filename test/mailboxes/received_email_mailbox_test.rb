@@ -109,6 +109,42 @@ class ReceivedEmailMailboxTest < ActionMailbox::TestCase
     assert_equal "comment on a poll via email", c.body
   end
 
+  test "creates a comment on a standalone poll via email" do
+    poll = create_standalone_poll
+
+    assert_difference 'Comment.count', 1 do
+      receive_inbound_email_from_mail(
+        from: "hello@example.com",
+        to: "pt=p&pi=#{poll.id}&u=#{@user.id}&k=#{@user.email_api_key}@#{ENV['REPLY_HOSTNAME']}",
+        body: "comment on a standalone poll via email"
+      )
+    end
+    c = Comment.last
+    assert_equal @user, c.author
+    assert_equal poll, c.parent
+    assert_equal poll.topic, c.topic
+    assert_equal "comment on a standalone poll via email", c.body
+  end
+
+  test "replies by email to the notification of a comment on a standalone poll" do
+    poll = create_standalone_poll
+    comment = CommentService.create(comment: Comment.new(parent: poll, body: "comment on the poll"), actor: @alien)
+    mail = NotificationMailer.topic_item(@user.id, comment.created_topic_item.id).deliver_now
+
+    assert_difference 'Comment.count', 1 do
+      receive_inbound_email_from_mail(
+        from: @user.name_and_email,
+        to: mail.reply_to,
+        subject: "Re: #{mail.subject}",
+        body: "reply to a comment on a standalone poll"
+      )
+    end
+    c = Comment.last
+    assert_equal @user, c.author
+    assert_equal comment, c.parent
+    assert_equal poll.topic, c.topic
+  end
+
   test "creates a comment via email without a parent" do
     assert_difference 'Comment.count', 1 do
       receive_inbound_email_from_mail(
@@ -276,4 +312,15 @@ class ReceivedEmailMailboxTest < ActionMailbox::TestCase
     end
   end
 
+  private
+
+  def create_standalone_poll
+    PollService.create(params: {
+      title: "Mbox Standalone Poll",
+      poll_type: 'proposal',
+      group_id: @group.id,
+      closing_at: 3.days.from_now,
+      poll_option_names: %w[agree disagree abstain]
+    }, actor: @user)
+  end
 end
