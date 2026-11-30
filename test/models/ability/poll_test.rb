@@ -291,6 +291,33 @@ class Ability::PollTest < ActiveSupport::TestCase
     assert_not guest.can?(:announce, guest_poll)
   end
 
+  test "revoked guest poll author loses poll management rights" do
+    topic = topics(:discussion_topic)
+    guest = users(:guest_normal)
+    poll = PollService.create(params: poll_params(topic: topic), actor: guest)
+
+    assert guest.can?(:update, poll)
+    assert guest.can?(:close, poll)
+    assert guest.can?(:destroy, poll)
+    assert guest.can?(:add_voters, poll)
+    assert guest.can?(:announce, poll)
+    assert guest.can?(:remind, poll)
+
+    TopicReader.find_by!(user: guest, topic: topic).update!(revoked_at: Time.current)
+
+    assert_not guest.can?(:update, poll)
+    assert_not guest.can?(:close, poll)
+    assert_not guest.can?(:destroy, poll)
+    assert_not guest.can?(:add_voters, poll)
+    assert_not guest.can?(:announce, poll)
+    assert_not guest.can?(:remind, poll)
+
+    PollService.close(poll: poll, actor: users(:admin))
+    poll.reload
+    assert_not guest.can?(:reopen, poll)
+    assert_not guest.can?(:create, Outcome.new(poll: poll, author: guest))
+  end
+
   # Unrelated to group
   test "unrelated user cannot do anything with group poll" do
     unrelated = users(:alien)

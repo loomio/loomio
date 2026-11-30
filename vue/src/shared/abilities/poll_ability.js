@@ -1,6 +1,10 @@
 import Session from '@/shared/services/session';
 import TopicAbility from '@/shared/abilities/topic_ability';
 
+const canManagePoll = (poll, user) =>
+  poll.adminsInclude(user) ||
+  (Boolean(user?.id) && poll.authorId === user.id && poll.membersInclude(user));
+
 // Mirrors the server's Ability::Poll using the raw poll state the client
 // receives. Each method is a server action with a can prefix, and
 // test/contracts/poll_ability_contract_test.rb checks these rules against it.
@@ -14,22 +18,22 @@ export default {
 
   canUpdate(poll) {
     return poll.group().isEnabled() && !poll.topic().lockedAt &&
-      !poll.discardedAt && poll.adminsInclude(Session.user()) && !poll.closedAt;
+      !poll.discardedAt && canManagePoll(poll, Session.user()) && !poll.closedAt;
   },
 
   canDestroy(poll) {
     return poll.group().isEnabled() && !poll.topic().lockedAt &&
-      !poll.discardedAt && poll.adminsInclude(Session.user());
+      !poll.discardedAt && canManagePoll(poll, Session.user());
   },
 
   // Closing ends voting early, which a locked thread does not prevent.
   canClose(poll) {
-    return poll.group().isEnabled() && poll.isVotable() && poll.adminsInclude(Session.user());
+    return poll.group().isEnabled() && poll.isVotable() && canManagePoll(poll, Session.user());
   },
 
   canReopen(poll) {
     return poll.group().isEnabled() && !poll.topic().lockedAt && !poll.discardedAt && !!poll.closedAt &&
-      poll.hideResults !== 'until_closed' && !poll.anonymous && poll.adminsInclude(Session.user());
+      poll.hideResults !== 'until_closed' && !poll.anonymous && canManagePoll(poll, Session.user());
   },
 
   // Anyone who can see the poll, which is every poll the client holds.
@@ -50,9 +54,9 @@ export default {
     if (poll.discardedAt || (poll.topicId && poll.topic().lockedAt)) { return false; }
     if (poll.groupId) {
       return poll.group().isEnabled() && (poll.group().adminsInclude(user) ||
-        (poll.group().membersCanAnnounce && poll.adminsInclude(user)));
+        (poll.group().membersCanAnnounce && canManagePoll(poll, user)));
     } else {
-      return poll.adminsInclude(user) || (!poll.specifiedVotersOnly && poll.membersInclude(user));
+      return canManagePoll(poll, user) || (!poll.specifiedVotersOnly && poll.membersInclude(user));
     }
   },
 
@@ -61,7 +65,7 @@ export default {
   },
 
   canAddVoters(poll) {
-    return poll.group().isEnabled() && poll.adminsInclude(Session.user());
+    return poll.group().isEnabled() && canManagePoll(poll, Session.user());
   },
 
   // Poll guests join the poll's thread, so the thread's rule applies.

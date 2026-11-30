@@ -12,7 +12,8 @@ const CONTRACT_PATH = resolve(__dirname, '../../../tmp/contracts/poll_abilities.
 const contractGenerated = existsSync(CONTRACT_PATH);
 const contract = contractGenerated ? JSON.parse(readFileSync(CONTRACT_PATH, 'utf8')) : {cases: []};
 
-vi.mock('@/shared/services/session', () => ({default: {user: () => ({id: 1})}}));
+const session = vi.hoisted(() => ({ currentUser: {id: 1} }));
+vi.mock('@/shared/services/session', () => ({default: {user: () => session.currentUser}}));
 vi.mock('@/shared/services/records', () => ({default: {}}));
 vi.mock('@/i18n', () => ({I18n: {}}));
 
@@ -34,6 +35,7 @@ const clientAttributes = attributes => Object.fromEntries(Object.entries(attribu
 ));
 
 function buildPoll(testCase) {
+  session.currentUser = {id: testCase.user_id};
   const poll = new PollModel(clientAttributes(testCase.poll));
   const topic = clientAttributes(testCase.topic);
   const group = {isEnabled: () => true, ...clientAttributes(testCase.group)};
