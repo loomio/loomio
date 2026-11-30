@@ -33,7 +33,7 @@ class EmailActionsControllerTest < ActionController::TestCase
     assert_includes response.body, "(() => {"
     assert_includes response.body, "save.disabled = schedule.value === savedValue"
     assert_select "input[name=unsubscribe_token][value='#{@user.unsubscribe_token}']"
-    assert_equal 'no-referrer', response.headers['Referrer-Policy']
+    assert_equal 'same-origin', response.headers['Referrer-Policy']
     assert_equal 'no-store', response.headers['Cache-Control']
   end
 
@@ -87,6 +87,38 @@ class EmailActionsControllerTest < ActionController::TestCase
     assert_equal 7, @user.reload.email_catch_up_day
   end
 
+  test "a deactivated user's unsubscribe token is rejected on unsubscribe and catch-up" do
+    @user.update!(deactivated_at: Time.current)
+
+    get :unsubscribe, params: { topic_id: @topic.id, unsubscribe_token: @user.unsubscribe_token }
+    assert_response :forbidden
+    assert_select "main.sistema h1", text: I18n.t('errors.403.title')
+
+    get :catch_up, params: { unsubscribe_token: @user.unsubscribe_token }
+    assert_response :forbidden
+    assert_select "main.sistema h1", text: I18n.t('errors.403.title')
+  end
+
+  test "a signed-in user can view unsubscribe and catch-up pages without a token" do
+    sign_in @user
+
+    get :unsubscribe, params: { topic_id: @topic.id }
+    assert_response :success
+    assert_select "input[name=topic_id][value='#{@topic.id}']"
+
+    get :catch_up
+    assert_response :success
+    assert_select "select[name=email_catch_up_day]"
+  end
+
+  test "unsubscribe rejects a topic that has been discarded" do
+    TopicService.discard(topic: @topic, actor: @author)
+
+    get :unsubscribe, params: { topic_id: @topic.id, unsubscribe_token: @user.unsubscribe_token }
+
+    assert_redirected_to dashboard_path
+  end
+
   test "the thread unsubscribe page includes a separate catch-up schedule form" do
     @user.update!(email_catch_up_day: 7)
     get :unsubscribe, params: {topic_id: @topic.id, unsubscribe_token: @user.unsubscribe_token}
@@ -128,7 +160,7 @@ class EmailActionsControllerTest < ActionController::TestCase
     assert_equal 1, @user.reload.email_catch_up_day
     assert_equal ['loud', 'normal'], [@topic_reader.reload.volume_email, @topic_reader.volume_push]
     assert_equal volumes, [@membership.reload.volume_email, @membership.volume_push]
-    assert_equal 'no-referrer', response.headers['Referrer-Policy']
+    assert_equal 'same-origin', response.headers['Referrer-Policy']
     assert_equal 'no-store', response.headers['Cache-Control']
 
     get :unsubscribe, params: {topic_id: @topic.id, unsubscribe_token: @user.unsubscribe_token}
@@ -289,6 +321,32 @@ class EmailActionsControllerTest < ActionController::TestCase
     assert_select "input[name=topic_id][value='#{@topic.id}']"
   end
 
+  test "unsubscribe resolves legacy discussion, stance, and outcome links through their topic" do
+    poll = PollService.create(params: {
+      title: "Legacy Link Poll #{SecureRandom.hex(4)}",
+      poll_type: 'proposal',
+      topic_id: @topic.id,
+      closing_at: 3.days.from_now,
+      poll_option_names: %w[agree disagree abstain]
+    }, actor: @author)
+    stance = poll.stances.uncast.find_by!(participant: @author)
+    stance.choice = 'agree'
+    StanceService.create(stance: stance, actor: @author)
+    PollService.close(poll: poll, actor: @author)
+    outcome = Outcome.new(poll: poll, statement: "Decided")
+    OutcomeService.create(outcome: outcome, actor: @author)
+
+    [
+      { discussion_id: @discussion.id },
+      { stance_id: stance.id },
+      { outcome_id: outcome.id }
+    ].each do |legacy_param|
+      get :unsubscribe, params: legacy_param.merge(unsubscribe_token: @user.unsubscribe_token)
+      assert_response :success
+      assert_select "input[name=topic_id][value='#{@topic.id}']"
+    end
+  end
+
   test "unsubscribe rejects a legacy poll link when the token user cannot access its topic" do
     group = Group.create!(name: "Private group #{SecureRandom.hex(4)}", group_privacy: "secret", creator: @author)
     group.add_admin!(@author)
@@ -322,7 +380,7 @@ class EmailActionsControllerTest < ActionController::TestCase
       volume_push: :normal
     }
     assert_response 302
-    assert_equal 'no-referrer', response.headers['Referrer-Policy']
+    assert_equal 'same-origin', response.headers['Referrer-Policy']
     assert_equal 'no-store', response.headers['Cache-Control']
 
     @membership.reload
@@ -360,6 +418,100 @@ class EmailActionsControllerTest < ActionController::TestCase
 
     assert_equal 'loud', @membership.volume_email
     assert_equal 'normal', @topic_reader.volume_email
+  end
+
+  test "unsubscribes from a discussion the user has not opened yet" do
+    @membership.set_volume!(email: :loud, push: :quiet)
+    assert_nil TopicReader.find_by(topic_id: @topic.id, user_id: @user.id)
+
+    put :set_discussion_volume, params: {
+      topic_id: @topic.id,
+      unsubscribe_token: @user.unsubscribe_token,
+      volume_email: :quiet
+    }
+
+    assert_redirected_to email_actions_unsubscribe_path(topic_id: @topic.id, unsubscribe_token: @user.unsubscribe_token)
+    reader = TopicReader.find_by!(topic_id: @topic.id, user_id: @user.id)
+    assert_equal 'quiet', reader.volume_email
+    assert_equal 'quiet', reader.volume_push
+    assert_equal 'loud', @membership.reload.volume_email
+  end
+
+  test "applies discussion settings to group even when the user has not opened the discussion yet" do
+    @membership.set_volume!(email: :loud, push: :quiet)
+    assert_nil TopicReader.find_by(topic_id: @topic.id, user_id: @user.id)
+
+    put :set_discussion_volume, params: {
+      topic_id: @topic.id,
+      unsubscribe_token: @user.unsubscribe_token,
+      volume_email: :quiet,
+      apply_to_group: "1"
+    }
+
+    assert_redirected_to email_actions_unsubscribe_path(topic_id: @topic.id, unsubscribe_token: @user.unsubscribe_token)
+    assert_equal 'quiet', @membership.reload.volume_email
+    assert_nil TopicReader.find_by(topic_id: @topic.id, user_id: @user.id)
+  end
+
+  test "rejects setting discussion volume for an inaccessible topic" do
+    user = users(:alien_loud)
+    topic = topics(:discussion_topic)
+    assert_nil TopicReader.find_by(topic_id: topic.id, user_id: user.id)
+
+    put :set_discussion_volume, params: {
+      topic_id: topic.id,
+      unsubscribe_token: user.unsubscribe_token,
+      volume_email: :quiet
+    }
+
+    assert_redirected_to dashboard_path
+    assert_nil TopicReader.find_by(topic_id: topic.id, user_id: user.id)
+  end
+
+  test "set_discussion_volume returns 404 when topic_id is missing" do
+    put :set_discussion_volume, params: {
+      group_id: @group.id,
+      unsubscribe_token: @user.unsubscribe_token,
+      volume_email: :quiet
+    }
+
+    assert_response :not_found
+  end
+
+  test "non-member of a public group gets 404 when setting group volume or apply_to_group" do
+    public_group = Group.create!(name: "Public group #{SecureRandom.hex(4)}", group_privacy: "open", creator: @author)
+    public_group.add_admin!(@author)
+    public_discussion = DiscussionService.create(
+      params: { title: "Public thread #{SecureRandom.hex(4)}", group_id: public_group.id },
+      actor: @author
+    )
+
+    put :set_group_volume, params: {
+      group_id: public_group.id,
+      unsubscribe_token: @user.unsubscribe_token,
+      volume_email: :quiet
+    }
+    assert_response :not_found
+
+    put :set_discussion_volume, params: {
+      topic_id: public_discussion.topic.id,
+      unsubscribe_token: @user.unsubscribe_token,
+      volume_email: :quiet,
+      apply_to_group: "1"
+    }
+    assert_response :not_found
+  end
+
+  test "set_group_volume rejects an inaccessible group" do
+    user = users(:alien_loud)
+
+    put :set_group_volume, params: {
+      group_id: @group.id,
+      unsubscribe_token: user.unsubscribe_token,
+      volume_email: :quiet
+    }
+
+    assert_redirected_to dashboard_path
   end
 
   test "a direct topic guest can change only that topic's email settings" do
@@ -459,6 +611,12 @@ class EmailActionsControllerTest < ActionController::TestCase
     delivery = NotificationDelivery.create!(notification: notification, recipient: @user, channel: "in_app", delivered_at: notification.created_at)
     get :mark_notification_as_read, params: { id: notification.id, unsubscribe_token: @user.unsubscribe_token }
     assert_predicate delivery.reload, :viewed?
+  end
+
+  test "mark_notification_as_read returns pixel when notification is missing" do
+    get :mark_notification_as_read, params: { id: 0, unsubscribe_token: @user.unsubscribe_token }
+    assert_response :success
+    assert_equal 'image/gif', response.media_type
   end
 
   test "marks only the authenticated recipient's global in-app delivery as viewed" do

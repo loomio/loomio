@@ -50,12 +50,15 @@ class EmailActionsController < AuthenticateByUnsubscribeTokenController
 
   def set_discussion_volume
     load_models_or_404
-    topic_reader = TopicReader.find_by!(topic_id: @topic.id, user_id: current_user.id)
-    attributes = volume_attributes(topic_reader)
-    if params[:apply_to_group].present? && @group
+    raise ActiveRecord::RecordNotFound unless @topic
+
+    if params[:apply_to_group].present? && @group.present?
+      attributes = volume_attributes(TopicReader.for(user: current_user, topic: @topic))
       membership = Membership.find_by!(user_id: current_user.id, group_id: @group.id)
       MembershipService.set_volume(membership: membership, actor: current_user, params: attributes)
     else
+      topic_reader = TopicReader.find_or_create_for!(user: current_user, topic: @topic)
+      attributes = volume_attributes(topic_reader)
       topic_reader.set_volume!(email: attributes[:volume_email], push: attributes[:volume_push])
     end
     redirect_to_unsubscribe
@@ -97,7 +100,10 @@ class EmailActionsController < AuthenticateByUnsubscribeTokenController
 
   def protect_token_url
     response.headers['Cache-Control'] = 'no-store'
-    response.headers['Referrer-Policy'] = 'no-referrer'
+    # Keep same-origin so browsers send a matching Origin header on form POSTs
+    # instead of `Origin: null` (which Rails CSRF origin checking rejects), while
+    # still withholding Referer on all cross-origin requests.
+    response.headers['Referrer-Policy'] = 'same-origin'
   end
 
   def volume_attributes(record)

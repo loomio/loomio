@@ -18,4 +18,20 @@ module Dev::Scenarios::EmailSettings
 
     redirect_to email_actions_unsubscribe_path(topic_id: discussion.topic.id, unsubscribe_token: patrick.unsubscribe_token)
   end
+
+  def setup_unopened_thread_unsubscribe
+    group = create_group
+    membership = group.add_member!(jennifer)
+    membership.set_volume!(email: :loud, push: :quiet)
+    jennifer.update!(email_catch_up_day: 7)
+    discussion = DiscussionService.create(params: {group_id: group.id, title: 'What star sign are you?'}, actor: patrick)
+    raise ActiveRecord::RecordInvalid, discussion unless discussion.persisted?
+
+    redirect_to email_actions_unsubscribe_path(topic_id: discussion.topic.id, unsubscribe_token: jennifer.unsubscribe_token)
+  end
+
+  def setup_email_catch_up_unsubscribe
+    patrick.update!(email_catch_up_day: 7)
+    redirect_to email_actions_catch_up_path(unsubscribe_token: patrick.unsubscribe_token)
+  end
 end
