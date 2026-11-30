@@ -7,6 +7,8 @@ class SearchQuery
   FUZZY_CANDIDATES_MAX = 200
   FUZZY_SIMILARITY_MIN = 0.25
   TOKEN_PATTERN = /[\p{L}\p{N}]+(?:['’_-][\p{L}\p{N}]+)*/
+  HIGHLIGHT_START = "\uE000"
+  HIGHLIGHT_STOP = "\uE001"
 
   def initialize(relation:, candidate_relation:, query:, order: nil)
     @relation = relation
@@ -65,7 +67,7 @@ class SearchQuery
         Arel::Nodes.build_quoted('simple'),
         documents[:content],
         combined_query,
-        Arel::Nodes.build_quoted('StartSel = "<b>", StopSel = "</b>"')
+        Arel::Nodes.build_quoted(%(StartSel = "#{HIGHLIGHT_START}", StopSel = "#{HIGHLIGHT_STOP}"))
       ]
     )
 

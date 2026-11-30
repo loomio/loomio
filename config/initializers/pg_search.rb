@@ -5,8 +5,8 @@ PgSearch.multisearch_options = {
       negation: true,
       tsvector_column: 'ts_content',
       highlight: {
-        StartSel: '<b>',
-        StopSel: '</b>',
+        StartSel: "\uE000",
+        StopSel: "\uE001",
       }
     },
   }

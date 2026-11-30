@@ -2,6 +2,7 @@
 import { useI18n } from 'vue-i18n';
 import Records from '@/shared/services/records';
 import { urlForSearchResult } from '@/shared/helpers/search_result_url.mjs';
+import { searchHighlightParts } from '@/shared/helpers/search_highlight.mjs';
 
 const { results, emptyText, showAuthor } = defineProps({
   results: {
@@ -47,7 +48,10 @@ v-list.search-results-list(lines="two")
         tags-display.ml-1(:tags="result.tags" size="x-small" :group="groupById(result.group_id)")
         mid-dot
         time-ago.text-medium-emphasis.search-results-list__time(:date="result.authored_at")
-      v-list-item-subtitle.text--primary(v-if="result.highlight" v-html="result.highlight")
+      v-list-item-subtitle.text--primary(v-if="result.highlight")
+        template(v-for="(part, idx) in searchHighlightParts(result.highlight)" :key="idx")
+          b(v-if="part.bold") {{ part.text }}
+          template(v-else) {{ part.text }}
       v-list-item-subtitle {{ result.group_name || t('discussion.direct') }}
     template(v-else)
       v-list-item-title.d-flex
@@ -55,7 +59,10 @@ v-list.search-results-list(lines="two")
         tags-display.ml-1(:tags="result.tags" size="x-small" :group="groupById(result.group_id)")
         v-spacer
         time-ago.text-medium-emphasis.search-results-list__time(:date="result.authored_at")
-      v-list-item-subtitle.text--primary(v-if="result.highlight" v-html="result.highlight")
+      v-list-item-subtitle.text--primary(v-if="result.highlight")
+        template(v-for="(part, idx) in searchHighlightParts(result.highlight)" :key="idx")
+          b(v-if="part.bold") {{ part.text }}
+          template(v-else) {{ part.text }}
       v-list-item-subtitle
         span {{ result.searchable_type }}
         mid-dot
