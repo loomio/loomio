@@ -92,7 +92,7 @@ class InboundEmailService
     end
 
     # Default: no suitable route
-    Rails.logger.info("no suitable route for address: #{email.route_path}")
+    Rails.logger.info("no suitable route for address: #{email.route_path.gsub(/\bk=[^&]*/, 'k=[FILTERED]')}")
     return :bounced
   rescue CanCan::AccessDenied, ActiveRecord::RecordNotFound
     :bounced
