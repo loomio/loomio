@@ -324,12 +324,15 @@ watch(() => route.params.key, initGroup);
             @click="openSearch"
           )
             common-icon(name="mdi-magnify")
-      v-text-field(
+      v-text-field.members-panel__search-input(
         v-if="searchState.searchOpen"
         ref="memberSearch"
         v-model="searchState.searchQuery"
         hide-details
-        variant="solo"
+        single-line
+        variant="solo-filled"
+        flat
+        rounded="pill"
         density="compact"
         @update:model-value="onQueryInput"
         :placeholder="t('navbar.search_members_short')"
@@ -338,21 +341,22 @@ watch(() => route.params.key, initGroup);
         @click:append-inner="closeSearch"
         @keyup.esc="closeSearch"
       )
-      v-spacer
-      v-btn.membership-card__invite(
-        color="primary"
-        variant="elevated"
-        v-if="canAddMembers"
-        @click="invite()"
-      )
-        span {{ t('common.action.invite') }}
-      v-btn.members-panel__edit-weights(v-if="canManageWeights" variant="tonal" :to="urlFor(group, 'members/weights')") {{ t('members_panel.edit_vote_weights') }}
-      v-btn.group-page__requests-tab.text-medium-emphasis(
-        v-if="group.isVisibleToPublic && canAddMembers"
-        :to="urlFor(group, 'membership_requests')"
-        variant="text"
-      )
-        span {{ t('members_panel.requests') }}
+      template(v-if="!searchState.searchOpen")
+        v-spacer
+        v-btn.membership-card__invite(
+          color="primary"
+          variant="elevated"
+          v-if="canAddMembers"
+          @click="invite()"
+        )
+          span {{ t('common.action.invite') }}
+        v-btn.members-panel__edit-weights(v-if="canManageWeights" variant="tonal" :to="urlFor(group, 'members/weights')") {{ t('members_panel.edit_vote_weights') }}
+        v-btn.group-page__requests-tab.text-medium-emphasis(
+          v-if="group.isVisibleToPublic && canAddMembers"
+          :to="urlFor(group, 'membership_requests')"
+          variant="text"
+        )
+          span {{ t('members_panel.requests') }}
 
     v-card(variant="flat")
       div(v-if="loader && loader.status == 403")
@@ -423,3 +427,21 @@ watch(() => route.params.key, initGroup);
       @update:sort="selectSort"
     )
 </template>
+
+<style scoped>
+.members-panel__search-input {
+  flex: 1 1 200px;
+  min-width: 180px;
+}
+
+.members-panel__search-input :deep(.v-field) {
+  min-height: 36px;
+  font-size: 0.875rem;
+}
+
+.members-panel__search-input :deep(.v-field__input) {
+  min-height: 36px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+</style>

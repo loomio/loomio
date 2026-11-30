@@ -109,8 +109,6 @@ Select a tag to filter the thread to matching items and the items they reply to.
 
 ## Search by tag
 
-Open **Search** from the top navigation and select your parent group to show the tag menu. Choose a tag to find discussions, polls, outcomes, and comments with that tag.
+On **All groups**, a group page, or a person's profile page, choose a tag from the **Tags** menu to browse items with that tag.
 
-Leave the search box empty to browse by tag, or enter keywords to search within tagged items. Select **Any tag** to clear the filter.
-
-![Selecting a tag in global search after choosing the parent group](tags_global_search.png)
+To narrow further, select the **Search** icon in the same filter bar and enter keywords to search within tagged discussions, comments, polls, votes, and outcomes. Clear the tag filter or select **×** on the search field to return to the full list.

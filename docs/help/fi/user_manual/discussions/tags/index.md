@@ -1,10 +1,10 @@
 ---
 title: Luokkatunnisteet
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 6dda6568598f888e
   apply-tags: 0c95f728852b2b85
@@ -24,7 +24,7 @@ generated:
   template-tags: edab862b678acd7f
   tag-contributions: 9e762448a15e8e55
   find-tagged-contributions: 8043b3705b358925
-  global-search: 1ed1b36020bbe8c6
+  global-search: afde33c716dbcfda
 title_source: c86f6830bf302394
 title_generated: 4b6ce0ad244e059e
 ---
@@ -140,8 +140,6 @@ Valitse tunniste näyttääksesi ketjusta sitä vastaavat sisällöt ja sisäll�
 
 ## Hae tunnisteella
 
-Avaa **Hae** yläreunan navigaatiosta ja valitse pääryhmäsi, niin tunnistevalikko tulee näkyviin. Valitse tunniste löytääksesi keskustelut, kyselyt, johtopäätökset ja kommentit, joissa on kyseinen tunniste.
+Valitse **Kaikki ryhmät** -sivulla, ryhmän sivulla tai henkilön profiilisivulla tunniste **Tunnisteet**-valikosta selataksesi sillä merkittyä sisältöä.
 
-Jätä hakukenttä tyhjäksi selataksesi sisältöä tunnisteen mukaan tai kirjoita hakusanoja hakeaksesi tunnisteella merkitystä sisällöstä. Poista suodatin valitsemalla **Mikä tahansa tagi**.
-
-![Tunnisteen valitseminen yleisessä haussa pääryhmän valitsemisen jälkeen](tags_global_search.png)
+Rajaa hakua tarkemmin valitsemalla **Hae**-kuvake samalta suodatinriviltä ja kirjoittamalla hakusanoja hakeaksesi tunnisteella merkityistä keskusteluista, kommenteista, kyselyistä, äänistä ja johtopäätöksistä. Palaa koko luetteloon poistamalla tunnistesuodatin tai valitsemalla hakukentän **×**.

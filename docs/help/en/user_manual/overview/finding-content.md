@@ -8,15 +8,19 @@ Loomio provides several ways to find discussions and decisions across your group
 
 ## Search
 
-Select **Search** in the top navigation bar to search from any page in Loomio.
-
 ![](search_button.png)
 
-Search covers all groups and direct discussions you can access. It finds discussion titles, context, comments, polls, votes, and outcomes.
-
-Type a word or phrase and press Enter. For example, searching for **bottle** finds Oatmilk Cooperative content with that word.
+Select the **Search** icon in the filter bar on **All groups**, any group page, or a person's profile page to search inline without leaving the page. Type a word or phrase — such as **bottle** — to see highlighted results right in the list, and select **×** (or press Escape) to close search and return to the full list.
 
 ![](search_strategy.png)
+
+Search follows the page and filters you already have open:
+
+- On **All groups**, search covers all groups and direct discussions you can access (or only **Direct** threads when that filter is active).
+- On a group page, search covers that group and respects your **Subgroups** selection.
+- On a person's profile page, search covers that person's visible activity, threads, or polls and respects the selected group.
+
+Searching from **Threads** or **Activity** finds discussion titles, context, comments, polls, votes, and outcomes. Searching from **Polls** finds polls.
 
 <!-- translation-section: search-tips -->
 
@@ -25,8 +29,8 @@ Type a word or phrase and press Enter. For example, searching for **bottle** fin
 - Start with one or two specific words from the title or content.
 - Search matches the beginning of a word, so a partial word such as **bott** can match **bottle**.
 - Search handles minor misspellings when a query returns few results.
-- Filter results by organization, subgroup, tag, or content type (such as comments or polls). Tag filters work without a search term and return items with that tag.
-- Sort by **Best match** for relevance, or by newest or oldest if you know roughly when something was posted.
+- Combine search with the **Subgroups**, **Direct**, or **Tags** filters already in the filter bar, or use the content-type menu (**All content**, **Threads**, **Comments**, **Polls**, **Votes**, **Outcomes**) that appears while searching.
+- Results are sorted **Newest** first by default. Use the sort menu at the bottom of the results to switch to **Best match** or **Oldest**.
 
 <!-- translation-section: filter-discussions -->
 

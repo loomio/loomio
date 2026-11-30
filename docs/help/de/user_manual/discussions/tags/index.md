@@ -1,10 +1,10 @@
 ---
 title: Kategorie-Schlagwörter
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 7e74f26c3f19aec9
   apply-tags: 433ab0d633df7822
@@ -24,7 +24,7 @@ generated:
   template-tags: a8e7353e0af19161
   tag-contributions: d64969a9c6ff26fe
   find-tagged-contributions: 055fe2fc5626f80d
-  global-search: 8eff83a52e987cd5
+  global-search: 9d2e1aa60211e6af
 title_source: c86f6830bf302394
 title_generated: 9241f7889e480c49
 needs_review:
@@ -142,8 +142,6 @@ Wähle ein Schlagwort aus, um den Thread auf passende Beiträge und die Beiträg
 
 ## Nach Schlagwort suchen
 
-Öffne **Suchen** in der oberen Navigation und wähle deine Hauptgruppe aus, um das Schlagwortmenü anzuzeigen. Wähle ein Schlagwort aus, um Diskussionen, Abstimmungen, Fazits und Kommentare mit diesem Schlagwort zu finden.
+Wähle unter **Alle Gruppen**, auf einer Gruppenseite oder auf der Profilseite einer Person ein Schlagwort aus dem Menü **Schlagwörter**, um Beiträge mit diesem Schlagwort zu durchsuchen.
 
-Lass das Suchfeld leer, um nach Schlagwort zu stöbern, oder gib Suchbegriffe ein, um innerhalb der mit Schlagwörtern versehenen Beiträge zu suchen. Wähle **Irgendein Tag**, um den Filter zu entfernen.
-
-![Auswahl eines Schlagworts in der globalen Suche nach Auswahl der Hauptgruppe](tags_global_search.png)
+Um die Auswahl weiter einzugrenzen, wähle das Symbol **Suchen** in derselben Filterleiste und gib Suchbegriffe ein, um in Diskussionen, Kommentaren, Abstimmungen, Stimmen und Fazits mit diesem Schlagwort zu suchen. Entferne den Schlagwortfilter oder wähle **×** im Suchfeld, um zur vollständigen Liste zurückzukehren.

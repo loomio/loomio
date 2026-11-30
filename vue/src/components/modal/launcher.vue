@@ -50,7 +50,6 @@ export default
     GroupShareableLinkForm: defineAsyncComponent(() => import('@/components/group/shareable_link_form')),
     AnnouncementHistory: defineAsyncComponent(() => import('@/components/common/announcement_history')),
     MembershipNotificationHistory: defineAsyncComponent(() => import('@/components/group/notification_history')),
-    SearchModal: defineAsyncComponent(() => import('@/components/search/modal')),
     UserNameModal: defineAsyncComponent(() => import('@/components/group/user_name_modal')),
     RecordVideoModal: defineAsyncComponent(() => import('@/components/lmo_textarea/record_video_modal')),
     RecordAudioModal: defineAsyncComponent(() => import('@/components/lmo_textarea/record_audio_modal')),

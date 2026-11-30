@@ -1,10 +1,10 @@
 ---
 title: Мітки категорій
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: d4370ff9a0946fd0
   apply-tags: d17b4678c0086808
@@ -24,11 +24,9 @@ generated:
   template-tags: ccd36fd7a1516ca6
   tag-contributions: 4435d72f153201eb
   find-tagged-contributions: b59fb58ebe1ae883
-  global-search: 7b6f622da7f3db90
+  global-search: 5107351acdc0a95b
 title_source: c86f6830bf302394
 title_generated: d617b40cf0b808cb
-needs_review:
-  global-search: use "Вибір" instead of "Виберіть" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -142,8 +140,6 @@ needs_review:
 
 ## Пошук за тегом
 
-Відкрийте **Пошук** у верхній панелі навігації та виберіть вашу батьківську групу, щоб відобразити меню тегів. Оберіть тег, щоб знайти обговорення, опитування, висновки та коментарі з цим тегом.
+На сторінці **Усі групи**, сторінці групи або сторінці профілю користувача виберіть тег у меню **Теги**, щоб переглянути дописи з цим тегом.
 
-Залиште поле пошуку порожнім, щоб переглядати дописи за тегом, або введіть ключові слова для пошуку серед дописів із цим тегом. Виберіть **Будь-який тег**, щоб очистити фільтр.
-
-![Вибір тегу в глобальному пошуку після вибору батьківської групи](tags_global_search.png)
+Щоб звузити пошук, виберіть значок **Пошук** на тій самій панелі фільтрів і введіть ключові слова для пошуку серед обговорень, коментарів, опитувань, голосів і висновків із цим тегом. Очистьте фільтр тегів або виберіть **×** у полі пошуку, щоб повернутися до повного списку.

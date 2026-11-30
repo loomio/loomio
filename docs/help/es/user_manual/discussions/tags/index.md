@@ -1,10 +1,10 @@
 ---
 title: Etiquetas de categoría
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 82caca64561e029d
   apply-tags: 65a9e0a6bbc4d0c5
@@ -24,7 +24,7 @@ generated:
   template-tags: 7d9be3238e7b7aba
   tag-contributions: 97e2d7bf59e9faa0
   find-tagged-contributions: ab2eb8f8dda2cf69
-  global-search: 0d2806404628446b
+  global-search: c471d7b0ea8812f2
 title_source: c86f6830bf302394
 title_generated: d4f492cef22ddd95
 ---
@@ -140,8 +140,6 @@ Selecciona una etiqueta para filtrar el hilo y mostrar los elementos coincidente
 
 ## Buscar por etiqueta
 
-Abre **Buscar** desde la navegación superior y selecciona tu grupo principal para mostrar el menú de etiquetas. Elige una etiqueta para encontrar discusiones, encuestas, conclusiones y comentarios con esa etiqueta.
+En **Todos los grupos**, en la página de un grupo o en el perfil de una persona, elige una etiqueta del menú **Etiquetas** para explorar los elementos con esa etiqueta.
 
-Deja el campo de búsqueda vacío para explorar por etiqueta, o introduce palabras clave para buscar en los elementos etiquetados. Selecciona **cualquier etiqueta** para quitar el filtro.
-
-![Selección de una etiqueta en la búsqueda global después de elegir el grupo principal](tags_global_search.png)
+Para acotar más la búsqueda, selecciona el icono **Buscar** en la misma barra de filtros e introduce palabras clave para buscar en discusiones, comentarios, encuestas, votos y conclusiones con esa etiqueta. Quita el filtro de etiquetas o selecciona **×** en el campo de búsqueda para volver a la lista completa.

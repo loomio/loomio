@@ -1,14 +1,14 @@
 ---
 title: Trovare contenuti
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 5de14e45cc9ac6bc
-  search-tips: 4d753a07ce09d99f
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
   filter-discussions: d68e5cb2864afa2c
   category-tags: b5cd24f91b729c3d
   unread-discussions: 473dd3edf3cc3674
@@ -16,8 +16,8 @@ sections:
   bookmarks: d733891b082a2941
 generated:
   introduction: 4d0cc5b8cef98e89
-  search: 37ea26a3e96d5bee
-  search-tips: 13396302fd963a79
+  search: d1dabc565c21c761
+  search-tips: 016e9e215edb9f15
   filter-discussions: 79a33a1bbc04a4bd
   category-tags: e1c3c10b6b5852ee
   unread-discussions: 340a1bd31aecebe5
@@ -37,15 +37,19 @@ Loomio offre diversi modi per trovare discussioni e decisioni nei tuoi gruppi.
 
 ## Ricerca
 
-Seleziona **Ricerca** nella barra di navigazione superiore per effettuare una ricerca da qualsiasi pagina di Loomio.
-
 ![](search_button.png)
 
-La ricerca include tutti i gruppi e le discussioni dirette a cui puoi accedere. Trova titoli delle discussioni, contesto, commenti, sondaggi, voti e conclusioni.
-
-Inserisci una parola o una frase e premi Invio. Ad esempio, cercando **bottle** trovi i contenuti di Oatmilk Cooperative che contengono quella parola.
+Seleziona l'icona **Ricerca** nella barra dei filtri su **Tutti i gruppi**, sulla pagina di un gruppo o sulla pagina del profilo di una persona per cercare senza lasciare la pagina. Inserisci una parola o una frase — come **bottle** — per vedere i risultati evidenziati direttamente nell'elenco, e seleziona **×** (o premi Escape) per chiudere la ricerca e tornare all'elenco completo.
 
 ![](search_strategy.png)
+
+La ricerca segue la pagina e i filtri che hai già aperto:
+
+- Su **Tutti i gruppi**, la ricerca include tutti i gruppi e le discussioni dirette a cui puoi accedere (oppure solo le conversazioni **Dirette** quando quel filtro è attivo).
+- Sulla pagina di un gruppo, la ricerca include quel gruppo e rispetta la tua selezione in **Sottogruppi**.
+- Sulla pagina del profilo di una persona, la ricerca include le attività, le conversazioni o i sondaggi visibili di quella persona e rispetta il gruppo selezionato.
+
+La ricerca da **Conversazioni** o **Attività** trova titoli delle discussioni, contesto, commenti, sondaggi, voti e conclusioni. La ricerca da **Sondaggi** trova i sondaggi.
 
 <!-- translation-section: search-tips -->
 
@@ -54,8 +58,8 @@ Inserisci una parola o una frase e premi Invio. Ad esempio, cercando **bottle** 
 - Inizia con una o due parole specifiche del titolo o del contenuto.
 - La ricerca trova corrispondenze con l'inizio di una parola, quindi una parola parziale come **bott** può trovare **bottle**.
 - La ricerca tiene conto di piccoli errori di ortografia quando una ricerca restituisce pochi risultati.
-- Filtra i risultati per organizzazione, sottogruppo, tag o tipo di contenuto (come commenti o sondaggi). I filtri per tag funzionano anche senza un termine di ricerca e restituiscono gli elementi con quel tag.
-- Ordina per **Migliore abbinamento** in base alla pertinenza, oppure dal più recente o dal meno recente se sai approssimativamente quando è stato pubblicato il contenuto.
+- Combina la ricerca con i filtri **Sottogruppi**, **Dirette** o **Etichette** già presenti nella barra dei filtri, oppure usa il menu del tipo di contenuto (**Tutti i contenuti**, **Conversazioni**, **Commenti**, **Sondaggi**, **Voti**, **Conclusioni**) che appare durante la ricerca.
+- Per impostazione predefinita, i risultati sono ordinati dai **Più recenti**. Usa il menu di ordinamento in fondo ai risultati per passare a **Migliore abbinamento** o **Più vecchi**.
 
 <!-- translation-section: filter-discussions -->
 

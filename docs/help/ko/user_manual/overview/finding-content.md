@@ -1,8 +1,8 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: 5de14e45cc9ac6bc
-  search-tips: 4d753a07ce09d99f
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
   filter-discussions: d68e5cb2864afa2c
   category-tags: b5cd24f91b729c3d
   unread-discussions: 473dd3edf3cc3674
@@ -10,8 +10,8 @@ sections:
   bookmarks: d733891b082a2941
 generated:
   introduction: 89f9a36f69462ada
-  search: 258db96833d93462
-  search-tips: 7c07da570f2d5d05
+  search: 37f635973c45146d
+  search-tips: d7e64a4982aa68be
   filter-discussions: 4fa0baf0cca7966d
   category-tags: e3dd718190410972
   unread-discussions: f0b7a2c307fb99f0
@@ -20,11 +20,11 @@ generated:
 title: 콘텐츠 찾기
 title_source: 11acd4c6010fc176
 title_generated: 2fa17fe4c43ff96a
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,15 +37,19 @@ Loomio는 여러 그룹의 토론과 결정을 찾을 수 있는 다양한 방�
 
 ## 검색
 
-Loomio의 어느 페이지에서든 상단 탐색 모음의 **검색**을 선택해 검색하세요.
-
 ![](search_button.png)
 
-검색 대상에는 접근할 수 있는 모든 그룹과 직접 토론이 포함됩니다. 토론 제목, 배경, 댓글, 투표, 개별 표, 결론을 찾을 수 있습니다.
-
-단어나 구문을 입력하고 Enter 키를 누르세요. 예를 들어 **bottle**을 검색하면 Oatmilk Cooperative에서 해당 단어가 포함된 콘텐츠를 찾습니다.
+**모든 그룹**, 각 그룹 페이지 또는 개인 프로필 페이지의 필터 모음에서 **검색** 아이콘을 선택하면 페이지를 벗어나지 않고 검색할 수 있습니다. **bottle**과 같은 단어나 구문을 입력하면 목록에서 일치하는 부분이 강조 표시됩니다. **×**를 선택하거나 Escape 키를 누르면 검색을 닫고 전체 목록으로 돌아갑니다.
 
 ![](search_strategy.png)
+
+검색에는 현재 열려 있는 페이지와 필터가 적용됩니다.
+
+- **모든 그룹**에서는 접근할 수 있는 모든 그룹과 직접 토론을 검색합니다. **다이렉트** 필터가 활성화되어 있으면 **다이렉트** 스레드만 검색합니다.
+- 그룹 페이지에서는 해당 그룹을 검색하며, **하위 그룹**에서 선택한 범위가 적용됩니다.
+- 개인 프로필 페이지에서는 해당 사용자의 공개 범위 내 활동, 스레드 또는 투표를 검색하며, 선택한 그룹이 적용됩니다.
+
+**스레드** 또는 **활동**에서 검색하면 토론 제목, 배경, 댓글, 투표, 개별 표, 결론을 찾을 수 있습니다. **투표**에서 검색하면 투표를 찾을 수 있습니다.
 
 <!-- translation-section: search-tips -->
 
@@ -54,8 +58,8 @@ Loomio의 어느 페이지에서든 상단 탐색 모음의 **검색**을 선택
 - 제목이나 내용에서 구체적인 단어 한두 개로 시작하세요.
 - 검색은 단어의 시작 부분과 일치하는 항목을 찾으므로 **bott**처럼 단어의 일부만 입력해도 **bottle**을 찾을 수 있습니다.
 - 검색 결과가 적으면 사소한 철자 오류를 보정합니다.
-- 조직, 하위 그룹, 태그 또는 댓글이나 투표 같은 콘텐츠 유형으로 결과를 필터링하세요. 태그 필터는 검색어 없이도 사용할 수 있으며, 해당 태그가 지정된 항목을 찾습니다.
-- 관련성에 따라 정렬하려면 **관련도순**을 선택하고, 게시된 시점을 대략 알고 있다면 최신순이나 오래된순으로 정렬하세요.
+- 필터 모음에 있는 **하위 그룹**, **다이렉트** 또는 **태그** 필터를 검색과 함께 사용하거나, 검색 중에 나타나는 콘텐츠 유형 메뉴(**모든 콘텐츠**, **스레드**, **댓글**, **투표**, **표**, **결론**)를 사용하세요.
+- 결과는 기본적으로 **최신순**으로 정렬됩니다. 결과 하단의 정렬 메뉴에서 **관련도순** 또는 **오래된순**으로 변경하세요.
 
 <!-- translation-section: filter-discussions -->
 

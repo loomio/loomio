@@ -11,6 +11,8 @@ import { unreadCutoffDate } from '@/shared/helpers/unread_cutoff.mjs';
 import TagsFilterMenu from '@/components/tags/filter_menu';
 import UserGroupsFilterMenu from '@/components/user/groups_filter_menu.vue';
 import ListPagination from '@/components/common/list_pagination.vue';
+import InlineSearch from '@/components/common/inline_search.vue';
+import SearchTypeFilterMenu from '@/components/search/type_filter_menu.vue';
 
 const { user, groups = [], canContactUser = false } = defineProps({
   user: { type: Object, required: true },
@@ -25,6 +27,14 @@ const router = useRouter();
 const { t } = useI18n();
 
 const loader = ref(null);
+const searchResults = ref([]);
+const searching = ref(false);
+const searchOpen = ref(Boolean(route.query.q));
+let searchRequestId = 0;
+
+const searchQuery = computed(() => (route.query.q || '').toString().trim());
+const isSearching = computed(() => searchQuery.value.length > 0);
+const searchType = computed(() => (['Discussion', 'Comment', 'Poll', 'Stance', 'Outcome'].includes(route.query.type) ? route.query.type : null));
 const page = computed({
   get: () => Math.max(1, parseInt(route.query.page, 10) || 1),
   set: (val) => routeQuery({ page: val > 1 ? String(val) : null })
@@ -46,9 +56,15 @@ const pageSize = computed(() => {
   return [25, 50, 100].includes(n) ? n : 25;
 });
 const sortOptions = computed(() => [
-  { value: 'recent_activity', title: t('pagination.sort.recent_activity') },
-  { value: 'newest', title: t('pagination.sort.newest') },
-  { value: 'oldest', title: t('pagination.sort.oldest') }
+  { value: 'recent_activity', label: t('pagination.sort.recent_activity') },
+  { value: 'newest', label: t('pagination.sort.newest') },
+  { value: 'oldest', label: t('pagination.sort.oldest') }
+]);
+const searchOrder = computed(() => (['best_match', 'oldest'].includes(route.query.sort) ? route.query.sort : 'newest'));
+const searchSortOptions = computed(() => [
+  { value: 'newest', label: t('pagination.sort.newest') },
+  { value: 'best_match', label: t('search_modal.best_match') },
+  { value: 'oldest', label: t('pagination.sort.oldest') }
 ]);
 
 const topics = computed(() => {
@@ -114,19 +130,59 @@ function selectPageSize(val) {
   routeQuery({ limit: val === 25 ? null : val, page: null });
 }
 
-function openSearchModal() {
-  EventBus.$emit('openModal', {
-    component: 'SearchModal',
-    persistent: false,
-    maxWidth: 900,
-    props: {
-      initialOrgId: isDirectFilter.value ? 0 : null
+function selectSearchOrder(val) {
+  routeQuery({ sort: val === 'newest' ? null : val, page: null });
+}
+
+function selectSearchType(type) {
+  routeQuery({ type: type || null, page: null });
+}
+
+function setSearchQuery(q) {
+  routeQuery({ q: q || null, type: q ? route.query.type : null, page: null });
+}
+
+function runSearch() {
+  if (!user?.id || !searchQuery.value) return;
+  const reqId = ++searchRequestId;
+  searching.value = true;
+  const orderMap = { newest: 'authored_at_desc', oldest: 'authored_at_asc', best_match: null };
+  const params = {
+    query: searchQuery.value,
+    author_id: user.id
+  };
+  if (searchType.value) {
+    params.type = searchType.value;
+  } else {
+    params.types = 'Discussion,Comment,Poll,Stance,Outcome';
+  }
+  if (orderMap[searchOrder.value]) {
+    params.order = orderMap[searchOrder.value];
+  }
+  if (selectedGroupId.value) {
+    params.group_id = selectedGroupId.value;
+  } else if (isDirectFilter.value) {
+    params.org_id = 0;
+  }
+  if (route.query.tag) {
+    params.tag = route.query.tag;
+  }
+  Records.remote.get('search', params).then(data => {
+    if (reqId !== searchRequestId) return;
+    searchResults.value = data.search_results;
+  }).finally(() => {
+    if (reqId === searchRequestId) {
+      searching.value = false;
     }
   });
 }
 
 function refresh() {
   if (!user?.id) return;
+  if (isSearching.value) {
+    runSearch();
+    return;
+  }
   const sortParam = sortOrder.value === 'recent_activity' ? undefined : sortOrder.value;
   const orderField = sortOrder.value === 'recent_activity' ? 'lastActivityAt' : 'createdAt';
 
@@ -157,7 +213,7 @@ refresh();
 EventBus.$on('signedIn', refresh);
 onBeforeUnmount(() => EventBus.$off('signedIn', refresh));
 
-watch(() => [user.id, route.query.group_id, route.query.t, route.query.unread, route.query.direct, route.query.tag, route.query.sort, route.query.limit, route.query.page], refresh);
+watch(() => [user.id, route.query.q, route.query.type, route.query.group_id, route.query.t, route.query.unread, route.query.direct, route.query.tag, route.query.sort, route.query.limit, route.query.page], refresh);
 </script>
 
 <template lang="pug">
@@ -169,7 +225,7 @@ watch(() => [user.id, route.query.group_id, route.query.t, route.query.unread, r
       :show-direct="isLoggedIn"
       @select="selectGroup"
     )
-    v-menu
+    v-menu(v-if="!isSearching")
       template(v-slot:activator="{ props }")
         v-btn.discussions-panel__filters.text-medium-emphasis(v-bind="props" variant="tonal")
           span {{ t(filterName(lockFilter)) }}
@@ -183,7 +239,7 @@ watch(() => [user.id, route.query.group_id, route.query.t, route.query.unread, r
           v-list-item-title {{ t('discussions_panel.unlocked') }}
 
     v-btn.discussions-panel__unread-toggle(
-      v-if="isLoggedIn"
+      v-if="isLoggedIn && !isSearching"
       variant="tonal"
       :color="isUnreadFilter ? 'primary' : undefined"
       :class="{ 'text-medium-emphasis': !isUnreadFilter }"
@@ -195,22 +251,14 @@ watch(() => [user.id, route.query.group_id, route.query.t, route.query.unread, r
 
     tags-filter-menu(:group="selectedGroup" :groups="groups" :selected-tag="route.query.tag" @select="selectTag")
 
-    v-tooltip(location="bottom" :text="t('common.action.search')")
-      template(#activator="{ props }")
-        v-btn.text-medium-emphasis(
-          v-bind="props"
-          icon
-          density="comfortable"
-          variant="tonal"
-          :aria-label="t('common.action.search')"
-          @click="openSearchModal"
-        )
-          common-icon(name="mdi-magnify")
+    search-type-filter-menu(v-if="isSearching" :model-value="searchType" @update:model-value="selectSearchType")
 
-    v-spacer
+    inline-search(v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
+
+    v-spacer(v-if="!searchOpen")
 
     v-btn.discussions-panel__new-topic-button(
-      v-if="canStartThread"
+      v-if="canStartThread && !searchOpen"
       :to="newThreadRoute"
       variant="elevated"
       color="primary"
@@ -219,22 +267,41 @@ watch(() => [user.id, route.query.group_id, route.query.t, route.query.unread, r
 
   v-card.discussions-panel(variant="flat")
     .discussions-panel__content
-      .discussions-panel__list--empty.pa-6.text-center(v-if="noThreads")
-        p.text-medium-emphasis.mb-0(v-if="isDirectFilter && !isSelf") {{ t('user_page.no_direct_threads_with_user', { name: user.firstName() }) }}
-        p.text-medium-emphasis.mb-0(v-else-if="hasActiveFilters") {{ t('user_page.no_matching_threads') }}
-        p.text-medium-emphasis.mb-0(v-else) {{ t('user_page.no_threads') }}
-      .discussions-panel__list.topic-preview-collection__container(v-if="topics.length")
-        v-list.topic-previews(lines="two")
-          topic-preview(
-            v-for="topic in topics"
-            :key="topic.id"
-            :topic="topic"
-            :show-group-name="true"
-          )
-      loading(v-if="isLoading && topics.length === 0")
+      template(v-if="isSearching")
+        loading(v-if="searching")
+        search-results-list(
+          v-else
+          :results="searchResults"
+          :empty-text="t('discussions_panel.no_results_found', { search: searchQuery })"
+          :show-author="false"
+        )
+      template(v-else)
+        .discussions-panel__list--empty.pa-6.text-center(v-if="noThreads")
+          p.text-medium-emphasis.mb-0(v-if="isDirectFilter && !isSelf") {{ t('user_page.no_direct_threads_with_user', { name: user.firstName() }) }}
+          p.text-medium-emphasis.mb-0(v-else-if="hasActiveFilters") {{ t('user_page.no_matching_threads') }}
+          p.text-medium-emphasis.mb-0(v-else) {{ t('user_page.no_threads') }}
+        .discussions-panel__list.topic-preview-collection__container(v-if="topics.length")
+          v-list.topic-previews(lines="two")
+            topic-preview(
+              v-for="topic in topics"
+              :key="topic.id"
+              :topic="topic"
+              :show-group-name="true"
+            )
+        loading(v-if="isLoading && topics.length === 0")
 
   list-pagination(
-    v-if="!noThreads && loader"
+    v-if="isSearching && searchResults.length"
+    :page="1"
+    :total-pages="1"
+    :page-size-options="[]"
+    :sort="searchOrder"
+    :sort-options="searchSortOptions"
+    :disabled="searching"
+    @update:sort="selectSearchOrder"
+  )
+  list-pagination(
+    v-else-if="!isSearching && !noThreads && loader"
     :page="page"
     :total-pages="totalPages"
     :page-size="pageSize"

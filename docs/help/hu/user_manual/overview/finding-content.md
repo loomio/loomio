@@ -1,14 +1,14 @@
 ---
 title: Tartalom keresése
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 5de14e45cc9ac6bc
-  search-tips: 4d753a07ce09d99f
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
   filter-discussions: d68e5cb2864afa2c
   category-tags: b5cd24f91b729c3d
   unread-discussions: 473dd3edf3cc3674
@@ -16,8 +16,8 @@ sections:
   bookmarks: d733891b082a2941
 generated:
   introduction: 61f73c522a97cf27
-  search: 5388bccbbb7e449b
-  search-tips: 5c8c4d6a72fc7ff3
+  search: 97a20f1887fb9dc4
+  search-tips: e974b2d0dd8efc69
   filter-discussions: ccc3671d4b2e44cf
   category-tags: bb3d437b8c93a380
   unread-discussions: e7b0d5ba64438c16
@@ -37,15 +37,19 @@ A Loomio többféle lehetőséget kínál arra, hogy megtaláld a csoportjaid be
 
 ## Keresés
 
-Válaszd ki a **Keresés** lehetőséget a felső navigációs sávban, hogy a Loomio bármely oldaláról kereshess.
-
 ![](search_button.png)
 
-A keresés minden olyan csoportra és közvetlen beszélgetésre kiterjed, amelyhez hozzáférsz. Megtalálhatod vele a beszélgetések címét, leírását, a hozzászólásokat, a szavazásokat, a szavazatokat és a következtetéseket.
-
-Írj be egy szót vagy kifejezést, majd nyomd meg az Enter billentyűt. Például a **bottle** szóra keresve megtalálod az Oatmilk Cooperative azon tartalmait, amelyekben ez a szó szerepel.
+Válaszd ki a **Keresés** ikont az **Összes csoport** oldalon, bármely csoport oldalán vagy egy személy profiloldalán található szűrősávban, hogy az oldal elhagyása nélkül kereshess. Írj be egy szót vagy kifejezést — például **bottle** —, és a találatok közvetlenül a listában, kiemelve jelennek meg. Válaszd ki a **×** jelet (vagy nyomd meg az Escape billentyűt) a keresés bezárásához és a teljes listához való visszatéréshez.
 
 ![](search_strategy.png)
+
+A keresés az aktuális oldalhoz és a már kiválasztott szűrőkhöz igazodik:
+
+- Az **Összes csoport** oldalon a keresés minden olyan csoportra és közvetlen beszélgetésre kiterjed, amelyhez hozzáférsz (vagy csak a **Közvetlen** szálakra, ha ez a szűrő aktív).
+- Egy csoport oldalán a keresés az adott csoportra terjed ki, és figyelembe veszi az **Alcsoportok** szűrőben kiválasztott beállítást.
+- Egy személy profiloldalán a keresés az illető látható tevékenységére, szálaira vagy szavazásaira terjed ki, és figyelembe veszi a kiválasztott csoportot.
+
+A **Szálak** vagy a **Tevékenység** nézetben indított kereséssel megtalálhatod a beszélgetések címét, leírását, a hozzászólásokat, a szavazásokat, a szavazatokat és a következtetéseket. A **Szavazások** nézetben indított kereséssel szavazásokat találhatsz.
 
 <!-- translation-section: search-tips -->
 
@@ -54,8 +58,8 @@ A keresés minden olyan csoportra és közvetlen beszélgetésre kiterjed, amely
 - Kezdj egy-két konkrét szóval a címből vagy a tartalomból.
 - A keresés a szavak elejét is felismeri, így például a **bott** szórészletre keresve a **bottle** szót is megtalálhatod.
 - Ha egy keresés kevés találatot ad, a keresés a kisebb elírásokat is kezeli.
-- Szűrd a találatokat szervezet, alcsoport, címke vagy tartalomtípus, például hozzászólások vagy szavazások szerint. A címkeszűrők keresőkifejezés nélkül is működnek, és az adott címkével ellátott elemeket jelenítik meg.
-- Válaszd a **Legjobb találat** szerinti rendezést a relevancia alapján történő rendezéshez, vagy rendezz a legújabb vagy legrégebbi tartalmak szerint, ha nagyjából tudod, mikor tették közzé a keresett tartalmat.
+- Kombináld a keresést a szűrősávban már elérhető **Alcsoportok**, **Közvetlen** vagy **Címkék** szűrőkkel, vagy használd a keresés közben megjelenő tartalomtípus-menüt (**Minden tartalom**, **Szálak**, **Hozzászólások**, **Szavazások**, **Szavazatok**, **Következtetések**).
+- Alapértelmezés szerint a találatok a **Legújabb** szerinti sorrendben jelennek meg. A találatok alján található rendezési menüben válts a **Legjobb találat** vagy a **Legrégebbi** szerinti rendezésre.
 
 <!-- translation-section: filter-discussions -->
 

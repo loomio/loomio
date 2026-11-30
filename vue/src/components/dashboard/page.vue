@@ -10,15 +10,6 @@ function titleVisible(visible) {
   EventBus.$emit('content-title-visible', visible);
 }
 
-function openSearchModal() {
-  EventBus.$emit('openModal', {
-    component: 'SearchModal',
-    persistent: false,
-    maxWidth: 900,
-    props: { group: null, discussion: null }
-  });
-}
-
 onMounted(() => {
   EventBus.$emit('content-title-visible', false);
   EventBus.$emit('currentComponent', {
@@ -36,17 +27,6 @@ v-main
       groups-filter-menu
         h1.text-headline-large(tabindex="-1" v-intersect="{handler: titleVisible}") {{ t('dashboard_cards.all_groups') }}
     dashboard-cards
-
-    v-text-field.dashboard-page__mobile-search.mb-3(
-      v-if="$vuetify.display.smAndDown"
-      readonly
-      hide-details
-      variant="solo-filled"
-      prepend-inner-icon="mdi-magnify"
-      :label="$t('common.action.search')"
-      @click="openSearchModal"
-      @keydown.enter="openSearchModal"
-    )
 
     .dashboard-page__panel
       router-view

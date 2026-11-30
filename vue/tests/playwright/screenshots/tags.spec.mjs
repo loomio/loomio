@@ -130,29 +130,6 @@ test('tags_delete', async ({ page, manual: screenshot }) => {
   });
 });
 
-test('tags_global_search', async ({ page, manual: screenshot }) => {
-  await page.setViewportSize({ width: 1280, height: 1000 });
-  await openGroup(page);
-  await page.locator('.v-app-bar .navbar__search').click();
-  await choose(page, '.search-modal__organization', 'Oatmilk Cooperative');
-  await expectLabel(page.locator('.search-modal__tag'), 'Any tag');
-  await choose(page, '.search-modal__tag', 'Packaging');
-  // Any result shows the search has run.
-  await expect(page.locator('.search-results-list .v-list-item').first()).toBeVisible();
-  await page.locator('.search-modal__tag .v-field').click();
-  await expect(page.locator('.v-menu.v-overlay--active .v-list')).toBeVisible();
-  await screenshot.captureRegion('discussions/tags/tags_global_search', [
-    '.search-modal',
-    '.v-menu.v-overlay--active .v-list'
-  ], {
-    width: 1280,
-    height: 1000,
-    padding: 24,
-    clearSelection: true,
-    spotlight: {selectors: ['.search-modal__tag', '.v-menu.v-overlay--active .v-list'], padding: 10, radius: 14, opacity: 0.4, outlineWidth: 0}
-  });
-});
-
 test('tags_thread_sidebar', async ({ page, manual: screenshot }) => {
   await page.setViewportSize({ width: 1440, height: 1100 });
   await openGroup(page);

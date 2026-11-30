@@ -22,7 +22,11 @@ const { t } = useI18n();
 const userById = id => Records.users.find(id);
 const pollById = id => Records.polls.find(id);
 const groupById = id => Records.groups.find(id);
-const iconForType = type => (type === 'Comment' ? 'mdi-comment-text-outline' : 'mdi-forum-outline');
+const iconForType = type => {
+  if (type === 'Comment') return 'mdi-comment-text-outline';
+  if (type === 'Stance') return 'mdi-vote-outline';
+  return 'mdi-forum-outline';
+};
 </script>
 
 <template lang="pug">

@@ -13,6 +13,7 @@ import Session from '@/shared/services/session';
 import TagsFilterMenu from '@/components/tags/filter_menu';
 import SubgroupsFilterMenu from '@/components/group/subgroups_filter_menu.vue';
 import ListPagination from '@/components/common/list_pagination.vue';
+import InlineSearch from '@/components/common/inline_search.vue';
 import { usePendingPolls } from '@/composables/usePendingPolls';
 
 const { dashboard, defaultStatus } = defineProps({
@@ -25,10 +26,23 @@ const route = useRoute();
 const router = useRouter();
 
 const group = computed(() => (dashboard ? null : Records.groups.fuzzyFind(route.params.key)));
+const isLoggedIn = computed(() => Session.isSignedIn());
 const loader = ref(null);
 const pollTypes = AppConfig.pollTypes;
-const dummyQuery = ref(null);
+const searchResults = ref([]);
+const searching = ref(false);
+const searchOpen = ref(Boolean(route.query.q));
+let searchRequestId = 0;
 const { loadPendingPolls, findPendingPolls, loading: pendingPollsLoading } = usePendingPolls();
+
+const searchQuery = computed(() => (route.query.q || '').toString().trim());
+const isSearching = computed(() => searchQuery.value.length > 0);
+const searchOrder = computed(() => (['best_match', 'oldest'].includes(route.query.sort) ? route.query.sort : 'newest'));
+const searchSortOptions = computed(() => [
+  { value: 'newest', label: t('pagination.sort.newest') },
+  { value: 'best_match', label: t('search_modal.best_match') },
+  { value: 'oldest', label: t('pagination.sort.oldest') }
+]);
 
 const pageSize = computed(() => {
   const n = parseInt(route.query.limit, 10);
@@ -88,28 +102,42 @@ const selectPageSize = (val) => {
   router.replace(mergeQuery({ limit: val === 25 ? null : val, page: null }));
 };
 
-const openSearchModal = () => {
-  let initialOrgId = null;
-  let initialGroupId = null;
+const setSearchQuery = (q) => {
+  router.replace(mergeQuery({ q: q || null, page: null }));
+};
 
+const selectSearchOrder = (val) => {
+  router.replace(mergeQuery({ sort: val === 'newest' ? null : val, page: null }));
+};
+
+const runSearch = () => {
+  if (!searchQuery.value) return Promise.resolve();
+  const reqId = ++searchRequestId;
+  searching.value = true;
+  const orderMap = { newest: 'authored_at_desc', oldest: 'authored_at_asc', best_match: null };
+  const params = {
+    query: searchQuery.value,
+    type: 'Poll'
+  };
+  if (orderMap[searchOrder.value]) {
+    params.order = orderMap[searchOrder.value];
+  }
   if (group.value) {
-    if (group.value.isParent()) {
-      initialOrgId = group.value.id;
+    if (group.value.isParent() && includeSubgroups.value) {
+      params.org_id = group.value.id;
     } else {
-      initialOrgId = group.value.parentId;
-      initialGroupId = group.value.id;
+      params.group_id = group.value.id;
     }
   }
-
-  EventBus.$emit('openModal', {
-    component: 'SearchModal',
-    persistent: false,
-    maxWidth: 900,
-    props: {
-      initialType: 'Poll',
-      initialOrgId,
-      initialGroupId,
-      initialQuery: dummyQuery.value
+  if (route.query.tag) {
+    params.tag = route.query.tag;
+  }
+  return Records.remote.get('search', params).then(data => {
+    if (reqId !== searchRequestId) return;
+    searchResults.value = data.search_results;
+  }).finally(() => {
+    if (reqId === searchRequestId) {
+      searching.value = false;
     }
   });
 };
@@ -203,9 +231,10 @@ const polls = computed(() => {
   return chain.simplesort(sortField, sortDesc).limit(pageSize.value).data();
 });
 
-const fetch = () => (
-  isLivePendingPolls.value ? loadPendingPolls() : loader.value.fetch(page.value)
-);
+const fetch = () => {
+  if (isSearching.value) return runSearch();
+  return isLivePendingPolls.value ? loadPendingPolls() : loader.value.fetch(page.value);
+};
 
 function emitCurrentComponent() {
   if (group.value) {
@@ -221,10 +250,10 @@ initLoader();
 fetch().then(emitCurrentComponent);
 
 watch(
-  () => [group.value?.id, route.query.status, route.query.poll_type, route.query.tag, route.query.subgroups, route.query.sort, route.query.limit],
+  () => [group.value?.id, route.query.q, route.query.status, route.query.poll_type, route.query.tag, route.query.subgroups, route.query.sort, route.query.limit],
   ([nextGroupId], [prevGroupId]) => {
     if (nextGroupId !== prevGroupId) { emitCurrentComponent(); }
-    initLoader();
+    if (!isSearching.value) { initLoader(); }
     fetch();
   }
 );
@@ -238,7 +267,7 @@ watch(() => route.query.page, fetch);
   div(v-if="dashboard || group")
     .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
       subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
-      v-menu
+      v-menu(v-if="!isSearching")
         template(v-slot:activator="{ props }")
           v-btn.polls-panel__status-filter.text-medium-emphasis(v-bind="props" variant="tonal")
             span(v-if="effectiveStatus == 'active'") {{ t('polls_panel.open') }}
@@ -251,7 +280,7 @@ watch(() => route.query.page, fetch);
           v-list-item.polls-panel__status-active(:to="mergeQuery({status: 'active'})") {{ t('polls_panel.open') }}
           v-list-item.polls-panel__status-closed(:to="mergeQuery({status: 'closed'})") {{ t('polls_panel.closed') }}
           v-list-item.polls-panel__status-vote(:to="mergeQuery({status: 'vote'})") {{ t('polls_panel.need_vote') }}
-      v-menu
+      v-menu(v-if="!isSearching")
         template(v-slot:activator="{ props }")
           v-btn.polls-panel__type-filter.text-medium-emphasis(v-bind="props" variant="tonal")
             span(v-if="route.query.poll_type") {{ t('poll_types.' + route.query.poll_type) }}
@@ -268,40 +297,48 @@ watch(() => route.query.page, fetch);
           )
             v-list-item-title {{ t('poll_types.' + pollType) }}
       tags-filter-menu(:group="group" :selected-tag="route.query.tag" @select="selectTag")
-      v-tooltip(location="bottom" :text="t('common.action.search')")
-        template(#activator="{ props }")
-          v-btn.text-medium-emphasis(
-            v-bind="props"
-            icon
-            density="comfortable"
-            variant="tonal"
-            :aria-label="t('common.action.search')"
-            @click="openSearchModal"
-          )
-            common-icon(name="mdi-magnify")
-      v-spacer
+      inline-search(v-if="isLoggedIn" v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
+      v-spacer(v-if="!searchOpen")
       v-btn.polls-panel__new-poll-button(
-        v-if="canStartPoll"
+        v-if="canStartPoll && !searchOpen"
         color="primary"
         variant="elevated"
         @click="startNewPoll"
       )
         span {{ t('polls_panel.new_poll') }}
     v-card(variant="flat")
-      div(v-if="loader.status == 403")
-        p.pa-4.text-center {{ t('error_page.forbidden') }}
-      div(v-else)
-        v-list(lines="two" v-if="polls.length")
-          poll-common-preview(
-            :poll="poll"
-            v-for="poll in polls"
-            :key="poll.id"
-            :display-group-name="dashboard || includeSubgroups"
-            :full-name="dashboard")
-        p.pa-4.text-center(v-if="polls.length == 0 && !isLoading") {{ effectiveStatus === 'vote' ? t('dashboard_page.no_polls_to_vote_on') : t('polls_panel.no_polls') }}
-        loading(v-if="isLoading && polls.length == 0")
+      template(v-if="isSearching")
+        loading(v-if="searching")
+        search-results-list(
+          v-else
+          :results="searchResults"
+          :empty-text="t('discussions_panel.no_results_found', { search: searchQuery })"
+        )
+      template(v-else)
+        div(v-if="loader.status == 403")
+          p.pa-4.text-center {{ t('error_page.forbidden') }}
+        div(v-else)
+          v-list(lines="two" v-if="polls.length")
+            poll-common-preview(
+              :poll="poll"
+              v-for="poll in polls"
+              :key="poll.id"
+              :display-group-name="dashboard || includeSubgroups"
+              :full-name="dashboard")
+          p.pa-4.text-center(v-if="polls.length == 0 && !isLoading") {{ effectiveStatus === 'vote' ? t('dashboard_page.no_polls_to_vote_on') : t('polls_panel.no_polls') }}
+          loading(v-if="isLoading && polls.length == 0")
     list-pagination(
-      v-if="polls.length && !isLivePendingPolls && loader.status != 403"
+      v-if="isSearching && searchResults.length"
+      :page="1"
+      :total-pages="1"
+      :page-size-options="[]"
+      :sort="searchOrder"
+      :sort-options="searchSortOptions"
+      :disabled="searching"
+      @update:sort="selectSearchOrder"
+    )
+    list-pagination(
+      v-else-if="!isSearching && polls.length && !isLivePendingPolls && loader.status != 403"
       :page="page"
       :total-pages="totalPages"
       :page-size="pageSize"

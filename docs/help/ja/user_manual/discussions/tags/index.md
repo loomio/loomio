@@ -1,10 +1,10 @@
 ---
 title: カテゴリタグ
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 4f278d6810001b5a
   apply-tags: c389e1c9bb77c09a
@@ -24,7 +24,7 @@ generated:
   template-tags: 4362f3714dade123
   tag-contributions: 5cb0d47e8234694c
   find-tagged-contributions: 34acdd6fa074987e
-  global-search: 1bb7212bd1292f6b
+  global-search: ddd333f8c48d9d0d
 title_source: c86f6830bf302394
 title_generated: b00daefb15504e88
 ---
@@ -140,8 +140,6 @@ title_generated: b00daefb15504e88
 
 ## タグで検索
 
-上部のナビゲーションから**検索**を開き、親グループを選択すると、タグメニューが表示されます。タグを選択すると、そのタグが付いたディスカッション、アンケート、結論、コメントを検索できます。
+**すべてのグループ**、グループページ、または個人のプロフィールページで、**タグ**メニューからタグを選択すると、そのタグが付いた項目を閲覧できます。
 
-検索欄を空にするとタグで閲覧でき、キーワードを入力するとタグが付いた項目の中を検索できます。**任意のタグ**を選択すると、絞り込みが解除されます。
-
-![親グループを選択した後、全体検索でタグを選択する](tags_global_search.png)
+さらに絞り込むには、同じフィルターバーにある**検索**アイコンを選択し、キーワードを入力すると、タグが付いたディスカッション、コメント、アンケート、投票、結論の中を検索できます。タグの絞り込みを解除するか、検索欄の**×**を選択すると、一覧全体に戻ります。

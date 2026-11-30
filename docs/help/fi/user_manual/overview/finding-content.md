@@ -1,14 +1,14 @@
 ---
 title: Sisällön löytäminen
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 5de14e45cc9ac6bc
-  search-tips: 4d753a07ce09d99f
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
   filter-discussions: d68e5cb2864afa2c
   category-tags: b5cd24f91b729c3d
   unread-discussions: 473dd3edf3cc3674
@@ -16,8 +16,8 @@ sections:
   bookmarks: d733891b082a2941
 generated:
   introduction: a5c50bacd68ae46a
-  search: 3340cb7a4085cebc
-  search-tips: b5a12ae167fd55eb
+  search: e36a2a8a50b7cf55
+  search-tips: d2e144976514406c
   filter-discussions: c947cc18f0218ab3
   category-tags: 0feebaf937a5bb2e
   unread-discussions: 3d81890ef00c3327
@@ -37,15 +37,19 @@ Loomio tarjoaa useita tapoja löytää keskusteluja ja päätöksiä kaikista ry
 
 ## Haku
 
-Valitse yläreunan navigointipalkista **Hae** hakeaksesi miltä tahansa Loomion sivulta.
-
 ![](search_button.png)
 
-Haku kattaa kaikki ryhmät ja suorat keskustelut, joihin sinulla on pääsy. Se löytää keskustelujen otsikoita, kontekstia, kommentteja, kyselyjä, ääniä ja johtopäätöksiä.
-
-Kirjoita sana tai ilmaus ja paina Enter. Esimerkiksi haku sanalla **bottle** löytää Oatmilk Cooperativen sisältöä, jossa kyseinen sana esiintyy.
+Valitse **Hae**-kuvake suodatinpalkista **Kaikki ryhmät** -sivulla, minkä tahansa ryhmän sivulla tai henkilön profiilisivulla hakeaksesi sisältöä poistumatta sivulta. Kirjoita sana tai ilmaus, kuten **bottle**, niin näet korostetut hakutulokset suoraan luettelossa. Sulje haku ja palaa koko luetteloon valitsemalla **×** tai painamalla Escape-näppäintä.
 
 ![](search_strategy.png)
+
+Haku noudattaa avoinna olevaa sivua ja valitsemiasi suodattimia:
+
+- **Kaikki ryhmät** -sivulla haku kattaa kaikki ryhmät ja suorat keskustelut, joihin sinulla on pääsy (tai vain suorat ketjut, kun **Suorat**-suodatin on käytössä).
+- Ryhmän sivulla haku kattaa kyseisen ryhmän ja noudattaa **Alaryhmät**-valintaasi.
+- Henkilön profiilisivulla haku kattaa kyseisen henkilön näkyvän toiminnan, ketjut tai kyselyt ja noudattaa valittua ryhmää.
+
+**Ketjut**- tai **Toiminta**-näkymässä haku löytää keskustelujen otsikoita, kontekstia, kommentteja, kyselyjä, ääniä ja johtopäätöksiä. **Kyselyt**-näkymässä haku löytää kyselyjä.
 
 <!-- translation-section: search-tips -->
 
@@ -54,8 +58,8 @@ Kirjoita sana tai ilmaus ja paina Enter. Esimerkiksi haku sanalla **bottle** lö
 - Aloita yhdellä tai kahdella täsmällisellä sanalla otsikosta tai sisällöstä.
 - Haku tunnistaa sanan alun, joten sanan osa, kuten **bott**, voi löytää sanan **bottle**.
 - Haku huomioi pienet kirjoitusvirheet, jos haulla löytyy vähän tuloksia.
-- Suodata tuloksia organisaation, alaryhmän, tunnisteen tai sisältötyypin, kuten kommenttien tai kyselyjen, perusteella. Tunnistesuodattimet toimivat ilman hakusanaa ja löytävät sisällöt, joihin kyseinen tunniste on lisätty.
-- Valitse lajitteluksi **Paras ottelu**, kun haluat osuvimmat tulokset ensin, tai lajittele uusimmasta tai vanhimmasta alkaen, jos tiedät suunnilleen, milloin sisältö julkaistiin.
+- Yhdistä haku suodatinpalkin **Alaryhmät**-, **Suorat**- tai **Tunnisteet**-suodattimiin tai käytä haun aikana näkyvää sisältötyyppivalikkoa (**Kaikki sisältö**, **Ketjut**, **Kommentit**, **Kyselyt**, **Äänet**, **Johtopäätökset**).
+- Tulokset lajitellaan oletuksena **Uusimmat** ensin. Vaihda lajitteluksi **Paras ottelu** tai **Vanhimmat** tulosten alapuolella olevasta lajitteluvalikosta.
 
 <!-- translation-section: filter-discussions -->
 

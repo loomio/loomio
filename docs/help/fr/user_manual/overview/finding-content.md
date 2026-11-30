@@ -1,14 +1,14 @@
 ---
 title: Trouver du contenu
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 5de14e45cc9ac6bc
-  search-tips: 4d753a07ce09d99f
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
   filter-discussions: d68e5cb2864afa2c
   category-tags: b5cd24f91b729c3d
   unread-discussions: 473dd3edf3cc3674
@@ -16,8 +16,8 @@ sections:
   bookmarks: d733891b082a2941
 generated:
   introduction: 24018a02e26e9ec5
-  search: d3db64eedf410f70
-  search-tips: fbe4d011427fd4ed
+  search: 74ddbc47f0e29309
+  search-tips: 44219064ba83d954
   filter-discussions: '057408ad9c4ef328'
   category-tags: 9d80886e8699a9fa
   unread-discussions: 4d269ce9b82bf879
@@ -37,15 +37,19 @@ Loomio propose plusieurs façons de trouver des discussions et des décisions da
 
 ## Recherche
 
-Sélectionnez **Rechercher** dans la barre de navigation supérieure pour effectuer une recherche depuis n’importe quelle page de Loomio.
-
 ![](search_button.png)
 
-La recherche couvre tous les groupes et toutes les discussions directes auxquels vous avez accès. Elle permet de trouver les titres et le contexte des discussions, les commentaires, les sondages, les votes et les conclusions.
-
-Saisissez un mot ou une expression, puis appuyez sur Entrée. Par exemple, une recherche sur **bottle** trouve le contenu d’Oatmilk Cooperative contenant ce mot.
+Sélectionnez l’icône **Rechercher** dans la barre de filtres sur **Tous les groupes**, sur la page d’un groupe ou sur la page de profil d’une personne pour effectuer une recherche sans quitter la page. Saisissez un mot ou une expression, comme **bottle**, pour voir les résultats surlignés directement dans la liste, puis sélectionnez **×** (ou appuyez sur Échap) pour quitter la recherche et revenir à la liste complète.
 
 ![](search_strategy.png)
+
+La recherche tient compte de la page et des filtres déjà sélectionnés :
+
+- Sur **Tous les groupes**, la recherche couvre tous les groupes et toutes les discussions directes auxquels vous avez accès (ou uniquement les fils **Directs** lorsque ce filtre est actif).
+- Sur la page d’un groupe, la recherche couvre ce groupe et respecte votre sélection de **Sous-groupes**.
+- Sur la page de profil d’une personne, la recherche couvre son activité, ses fils ou ses sondages visibles et respecte le groupe sélectionné.
+
+La recherche depuis **Fils** ou **Activité** permet de trouver les titres des discussions, le contexte, les commentaires, les sondages, les votes et les conclusions. La recherche depuis **Sondages** permet de trouver les sondages.
 
 <!-- translation-section: search-tips -->
 
@@ -54,8 +58,8 @@ Saisissez un mot ou une expression, puis appuyez sur Entrée. Par exemple, une r
 - Commencez par un ou deux mots précis du titre ou du contenu.
 - La recherche reconnaît le début d’un mot : un mot partiel comme **bott** peut donc trouver **bottle**.
 - La recherche tient compte des petites fautes d’orthographe lorsqu’une requête donne peu de résultats.
-- Filtrez les résultats par organisation, sous-groupe, tag ou type de contenu, comme les commentaires ou les sondages. Les filtres par tag fonctionnent sans terme de recherche et trouvent les éléments portant ce tag.
-- Triez par **Meilleure correspondance** pour privilégier la pertinence, ou du plus récent au plus ancien ou inversement si vous savez à peu près quand le contenu a été publié.
+- Combinez la recherche avec les filtres **Sous-groupes**, **Directs** ou **Étiquettes** déjà présents dans la barre de filtres, ou utilisez le menu de type de contenu (**Tout le contenu**, **Fils**, **Commentaires**, **Sondages**, **Votes**, **Conclusions**) qui apparaît pendant la recherche.
+- Les résultats sont triés par défaut en affichant **Les plus récents** en premier. Utilisez le menu de tri en bas des résultats pour choisir **Meilleure correspondance** ou **Les plus anciens**.
 
 <!-- translation-section: filter-discussions -->
 

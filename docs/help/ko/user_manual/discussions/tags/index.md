@@ -8,7 +8,7 @@ sections:
   edit-tag-in-thread-or-poll: b71467aa1248d110
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 0f010196c44a3b9d
   apply-tags: e2106e1b1ce0133a
@@ -18,15 +18,15 @@ generated:
   edit-tag-in-thread-or-poll: 69a8264f0230dc94
   tag-contributions: 833069724c4bdb18
   find-tagged-contributions: aae68efec1787588
-  global-search: 35dfb23b63bd0b8d
+  global-search: 6aadcf4870c0b6a7
 title: 분류 태그
 title_source: c86f6830bf302394
 title_generated: 3796507790b8738d
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -140,8 +140,6 @@ translated:
 
 ## 태그로 검색
 
-상단 탐색 메뉴에서 **검색**을 열고 상위 그룹을 선택하면 태그 메뉴가 표시됩니다. 태그를 선택하여 해당 태그가 적용된 토론, 투표, 결론, 댓글을 찾으세요.
+**모든 그룹**, 그룹 페이지 또는 개인 프로필 페이지에서 **태그** 메뉴의 태그를 선택하여 해당 태그가 적용된 항목을 살펴보세요.
 
-태그별로 살펴보려면 검색 입력란을 비워 두세요. 태그가 적용된 항목 안에서 검색하려면 검색어를 입력하세요. 필터를 해제하려면 **모든 태그**를 선택하세요.
-
-![전체 검색에서 상위 그룹을 선택한 후 태그 선택](tags_global_search.png)
+범위를 더 좁히려면 같은 필터 표시줄에서 **검색** 아이콘을 선택하고 검색어를 입력하여 태그가 적용된 토론, 댓글, 투표, 개별 표, 결론 안에서 검색하세요. 전체 목록으로 돌아가려면 태그 필터를 해제하거나 검색 입력란의 **×**를 선택하세요.

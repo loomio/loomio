@@ -10,6 +10,7 @@ import PageLoader from '@/shared/services/page_loader';
 import TagsFilterMenu from '@/components/tags/filter_menu';
 import UserGroupsFilterMenu from '@/components/user/groups_filter_menu.vue';
 import ListPagination from '@/components/common/list_pagination.vue';
+import InlineSearch from '@/components/common/inline_search.vue';
 
 const { user, groups = [] } = defineProps({
   user: { type: Object, required: true },
@@ -23,8 +24,13 @@ const router = useRouter();
 const { t } = useI18n();
 
 const loader = ref(null);
+const searchResults = ref([]);
+const searching = ref(false);
+let searchRequestId = 0;
 const pollTypes = AppConfig.pollTypes;
 
+const searchQuery = computed(() => (route.query.q || '').toString().trim());
+const isSearching = computed(() => searchQuery.value.length > 0);
 const page = computed({
   get: () => Math.max(1, parseInt(route.query.page, 10) || 1),
   set: (val) => routeQuery({ page: val > 1 ? String(val) : null })
@@ -43,6 +49,12 @@ const pageSize = computed(() => {
 const sortOptions = computed(() => [
   { value: 'newest', label: t('pagination.sort.newest') },
   { value: 'closing_soon', label: t('pagination.sort.closing_soon') },
+  { value: 'oldest', label: t('pagination.sort.oldest') }
+]);
+const searchOrder = computed(() => (['best_match', 'oldest'].includes(route.query.sort) ? route.query.sort : 'newest'));
+const searchSortOptions = computed(() => [
+  { value: 'newest', label: t('pagination.sort.newest') },
+  { value: 'best_match', label: t('search_modal.best_match') },
   { value: 'oldest', label: t('pagination.sort.oldest') }
 ]);
 
@@ -81,16 +93,49 @@ function selectPageSize(val) {
   routeQuery({ limit: val === 25 ? null : val, page: null });
 }
 
-function openSearchModal() {
-  EventBus.$emit('openModal', {
-    component: 'SearchModal',
-    persistent: false,
-    maxWidth: 900
+function selectSearchOrder(val) {
+  routeQuery({ sort: val === 'newest' ? null : val, page: null });
+}
+
+function setSearchQuery(q) {
+  routeQuery({ q: q || null, page: null });
+}
+
+function runSearch() {
+  if (!user?.id || !searchQuery.value) return;
+  const reqId = ++searchRequestId;
+  searching.value = true;
+  const orderMap = { newest: 'authored_at_desc', oldest: 'authored_at_asc', best_match: null };
+  const params = {
+    query: searchQuery.value,
+    author_id: user.id,
+    type: 'Poll'
+  };
+  if (orderMap[searchOrder.value]) {
+    params.order = orderMap[searchOrder.value];
+  }
+  if (selectedGroupId.value) {
+    params.group_id = selectedGroupId.value;
+  }
+  if (route.query.tag) {
+    params.tag = route.query.tag;
+  }
+  Records.remote.get('search', params).then(data => {
+    if (reqId !== searchRequestId) return;
+    searchResults.value = data.search_results;
+  }).finally(() => {
+    if (reqId === searchRequestId) {
+      searching.value = false;
+    }
   });
 }
 
 function refresh() {
   if (!user?.id) return;
+  if (isSearching.value) {
+    runSearch();
+    return;
+  }
   const sortParam = sortOrder.value === 'newest' ? undefined : sortOrder.value;
   loader.value = new PageLoader({
     path: 'polls',
@@ -117,14 +162,14 @@ refresh();
 EventBus.$on('signedIn', refresh);
 onBeforeUnmount(() => EventBus.$off('signedIn', refresh));
 
-watch(() => [user.id, route.query.group_id, route.query.status, route.query.poll_type, route.query.tag, route.query.sort, route.query.limit, route.query.page], refresh);
+watch(() => [user.id, route.query.q, route.query.group_id, route.query.status, route.query.poll_type, route.query.tag, route.query.sort, route.query.limit, route.query.page], refresh);
 </script>
 
 <template lang="pug">
 .user-polls-panel
   .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
     user-groups-filter-menu(:groups="groups" :selected="selectedGroupId" @select="selectGroup")
-    v-menu
+    v-menu(v-if="!isSearching")
       template(v-slot:activator="{ props }")
         v-btn.polls-panel__status-filter.text-medium-emphasis(v-bind="props" variant="tonal")
           span(v-if="effectiveStatus === 'active'") {{ t('polls_panel.open') }}
@@ -138,7 +183,7 @@ watch(() => [user.id, route.query.group_id, route.query.status, route.query.poll
         v-list-item.polls-panel__status-closed(:active="effectiveStatus === 'closed'" @click="routeQuery({ status: 'closed', page: null })") {{ t('polls_panel.closed') }}
         v-list-item.polls-panel__status-vote(:active="effectiveStatus === 'vote'" @click="routeQuery({ status: 'vote', page: null })") {{ t('polls_panel.need_vote') }}
 
-    v-menu
+    v-menu(v-if="!isSearching")
       template(v-slot:activator="{ props }")
         v-btn.polls-panel__type-filter.text-medium-emphasis(v-bind="props" variant="tonal")
           span(v-if="route.query.poll_type") {{ t('poll_types.' + route.query.poll_type) }}
@@ -157,32 +202,41 @@ watch(() => [user.id, route.query.group_id, route.query.status, route.query.poll
 
     tags-filter-menu(:group="selectedGroup" :groups="groups" :selected-tag="route.query.tag" @select="selectTag")
 
-    v-tooltip(location="bottom" :text="t('common.action.search')")
-      template(#activator="{ props }")
-        v-btn.text-medium-emphasis(
-          v-bind="props"
-          icon
-          density="comfortable"
-          variant="tonal"
-          :aria-label="t('common.action.search')"
-          @click="openSearchModal"
-        )
-          common-icon(name="mdi-magnify")
+    inline-search(:model-value="searchQuery" @update:model-value="setSearchQuery")
 
   v-card(variant="flat")
-    v-list(lines="two" v-if="polls.length")
-      poll-common-preview(
-        v-for="poll in polls"
-        :key="poll.id"
-        :poll="poll"
-        :display-group-name="true"
-        :full-name="true"
+    template(v-if="isSearching")
+      loading(v-if="searching")
+      search-results-list(
+        v-else
+        :results="searchResults"
+        :empty-text="t('discussions_panel.no_results_found', { search: searchQuery })"
+        :show-author="false"
       )
-    p.pa-6.text-center.text-medium-emphasis.mb-0(v-if="polls.length === 0 && !isLoading") {{ t('polls_panel.no_polls') }}
-    loading(v-if="isLoading && polls.length === 0")
+    template(v-else)
+      v-list(lines="two" v-if="polls.length")
+        poll-common-preview(
+          v-for="poll in polls"
+          :key="poll.id"
+          :poll="poll"
+          :display-group-name="true"
+          :full-name="true"
+        )
+      p.pa-6.text-center.text-medium-emphasis.mb-0(v-if="polls.length === 0 && !isLoading") {{ t('polls_panel.no_polls') }}
+      loading(v-if="isLoading && polls.length === 0")
 
   list-pagination(
-    v-if="polls.length && loader"
+    v-if="isSearching && searchResults.length"
+    :page="1"
+    :total-pages="1"
+    :page-size-options="[]"
+    :sort="searchOrder"
+    :sort-options="searchSortOptions"
+    :disabled="searching"
+    @update:sort="selectSearchOrder"
+  )
+  list-pagination(
+    v-else-if="!isSearching && polls.length && loader"
     :page="page"
     :total-pages="totalPages"
     :page-size="pageSize"

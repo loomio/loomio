@@ -117,15 +117,22 @@ test('global_search', async ({ page, manual: screenshot }) => {
     width: 1280,
     height: 757,
     spotlight: {
-      selector: '.v-app-bar .navbar__search',
+      selector: '.inline-search__trigger',
       padding: 10,
-      radius: 24
+      radius: 24,
+      opacity: 0.4,
+      outlineWidth: 0
     }
   });
-  await page.locator('.v-app-bar .navbar__search').click();
-  await page.locator('.search-modal__query input').fill('bottle');
-  await page.locator('.search-modal__query input').press('Enter');
-  await screenshot.captureElement('overview/search_strategy', '.search-modal', {width: 1100, height: 1600});
+  await page.locator('.inline-search__trigger').click();
+  await page.locator('.inline-search__input input').fill('bottle');
+  await page.locator('.inline-search__input input').press('Enter');
+  await page.locator('.search-results-list .v-list-item').first().waitFor({ state: 'visible' });
+  await screenshot.captureElement('overview/search_strategy', '.discussions-panel', {
+    width: 1100,
+    height: 1200,
+    padding: 20
+  });
 });
 
 test('tags', async ({ page, manual: screenshot }) => {

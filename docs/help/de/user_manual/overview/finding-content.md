@@ -1,14 +1,14 @@
 ---
 title: Inhalte finden
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 5de14e45cc9ac6bc
-  search-tips: 4d753a07ce09d99f
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
   filter-discussions: d68e5cb2864afa2c
   category-tags: b5cd24f91b729c3d
   unread-discussions: 473dd3edf3cc3674
@@ -16,8 +16,8 @@ sections:
   bookmarks: d733891b082a2941
 generated:
   introduction: 4e633afc9317ad6a
-  search: 6f4ce82773855805
-  search-tips: d0a40386e89a707f
+  search: 663c403a2489c3b3
+  search-tips: 3d2b4bc4a815281d
   filter-discussions: 240229452f3319ca
   category-tags: 16c35b05fd9e217e
   unread-discussions: 063d952d11984c92
@@ -37,15 +37,19 @@ Loomio bietet mehrere Möglichkeiten, Diskussionen und Entscheidungen in all dei
 
 ## Suche
 
-Wähle **Suchen** in der oberen Navigationsleiste, um von jeder Seite in Loomio aus zu suchen.
-
 ![](search_button.png)
 
-Die Suche umfasst alle Gruppen und direkten Diskussionen, auf die du zugreifen kannst. Sie findet Diskussionstitel, Kontext, Kommentare, Abstimmungen, Stimmen und Fazits.
-
-Gib ein Wort oder eine Wortgruppe ein und drücke die Eingabetaste. Eine Suche nach **bottle** findet beispielsweise Inhalte der Oatmilk Cooperative, die dieses Wort enthalten.
+Wähle das Symbol **Suchen** in der Filterleiste unter **Alle Gruppen**, auf einer Gruppenseite oder auf der Profilseite einer Person, um direkt zu suchen, ohne die Seite zu verlassen. Gib ein Wort oder eine Wortgruppe ein – etwa **bottle** –, um hervorgehobene Ergebnisse direkt in der Liste zu sehen. Wähle **×** (oder drücke Escape), um die Suche zu schließen und zur vollständigen Liste zurückzukehren.
 
 ![](search_strategy.png)
+
+Die Suche richtet sich nach der geöffneten Seite und den aktiven Filtern:
+
+- Unter **Alle Gruppen** umfasst die Suche alle Gruppen und direkten Diskussionen, auf die du zugreifen kannst (oder nur **Direkt**-Threads, wenn dieser Filter aktiv ist).
+- Auf einer Gruppenseite umfasst die Suche diese Gruppe und berücksichtigt deine Auswahl unter **Untergruppen**.
+- Auf der Profilseite einer Person umfasst die Suche deren sichtbare Aktivitäten, Threads oder Abstimmungen und berücksichtigt die ausgewählte Gruppe.
+
+Die Suche unter **Threads** oder **Aktivität** findet Diskussionstitel, Kontext, Kommentare, Abstimmungen, Stimmen und Fazits. Die Suche unter **Abstimmungen** findet Abstimmungen.
 
 <!-- translation-section: search-tips -->
 
@@ -54,8 +58,8 @@ Gib ein Wort oder eine Wortgruppe ein und drücke die Eingabetaste. Eine Suche n
 - Beginne mit einem oder zwei konkreten Wörtern aus dem Titel oder Inhalt.
 - Die Suche berücksichtigt Wortanfänge, sodass ein Wortteil wie **bott** auch **bottle** finden kann.
 - Wenn eine Suchanfrage nur wenige Ergebnisse liefert, gleicht die Suche kleinere Rechtschreibfehler aus.
-- Filtere die Ergebnisse nach Organisation, Untergruppe, Schlagwort oder Inhaltstyp (etwa Kommentare oder Abstimmungen). Schlagwortfilter funktionieren auch ohne Suchbegriff und zeigen Beiträge mit diesem Schlagwort an.
-- Sortiere nach **Bester Treffer**, um die Ergebnisse nach Relevanz zu ordnen, oder nach den neuesten oder ältesten Inhalten, wenn du ungefähr weißt, wann etwas veröffentlicht wurde.
+- Kombiniere die Suche mit den Filtern **Untergruppen**, **Direkt** oder **Schlagwörter** in der Filterleiste oder nutze das Menü für den Inhaltstyp (**Alle Inhalte**, **Threads**, **Kommentare**, **Abstimmungen**, **Abstimmungsbeiträge**, **Fazits**), das während der Suche erscheint.
+- Standardmäßig werden die Ergebnisse mit **Neueste** zuerst sortiert. Nutze das Sortiermenü unter den Ergebnissen, um zu **Bester Treffer** oder **Älteste** zu wechseln.
 
 <!-- translation-section: filter-discussions -->
 

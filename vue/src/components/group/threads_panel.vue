@@ -13,6 +13,8 @@ import { unreadCutoffDate } from '@/shared/helpers/unread_cutoff.mjs';
 import TagsFilterMenu from '@/components/tags/filter_menu';
 import SubgroupsFilterMenu from '@/components/group/subgroups_filter_menu.vue';
 import ListPagination from '@/components/common/list_pagination.vue';
+import InlineSearch from '@/components/common/inline_search.vue';
+import SearchTypeFilterMenu from '@/components/search/type_filter_menu.vue';
 
 const { dashboard } = defineProps({
   dashboard: { type: Boolean, default: false }
@@ -25,7 +27,20 @@ const router = useRouter();
 const group = ref(null);
 const loader = ref(null);
 const isMember = ref(false);
-const dummyQuery = ref(null);
+const searchResults = ref([]);
+const searching = ref(false);
+const searchOpen = ref(Boolean(route.query.q));
+let searchRequestId = 0;
+
+const searchQuery = computed(() => (route.query.q || '').toString().trim());
+const isSearching = computed(() => searchQuery.value.length > 0);
+const searchType = computed(() => (['Discussion', 'Comment', 'Poll', 'Stance', 'Outcome'].includes(route.query.type) ? route.query.type : null));
+const searchOrder = computed(() => (['best_match', 'oldest'].includes(route.query.sort) ? route.query.sort : 'newest'));
+const searchSortOptions = computed(() => [
+  { value: 'newest', label: t('pagination.sort.newest') },
+  { value: 'best_match', label: t('search_modal.best_match') },
+  { value: 'oldest', label: t('pagination.sort.oldest') }
+]);
 
 const pageSize = computed(() => {
   const n = parseInt(route.query.limit, 10);
@@ -253,6 +268,56 @@ function fetch() {
   loader.value.fetch(page.value);
 }
 
+function setSearchQuery(q) {
+  routeQuery({ q: q || null, type: q ? route.query.type : null, page: null });
+}
+
+function selectSearchType(type) {
+  routeQuery({ type: type || null, page: null });
+}
+
+function selectSearchOrder(val) {
+  routeQuery({ sort: val === 'newest' ? null : val, page: null });
+}
+
+function runSearch() {
+  if (!searchQuery.value) return;
+  const reqId = ++searchRequestId;
+  searching.value = true;
+  const orderMap = { newest: 'authored_at_desc', oldest: 'authored_at_asc', best_match: null };
+  const params = {
+    query: searchQuery.value
+  };
+  if (searchType.value) {
+    params.type = searchType.value;
+  } else {
+    params.types = 'Discussion,Comment,Poll,Stance,Outcome';
+  }
+  if (orderMap[searchOrder.value]) {
+    params.order = orderMap[searchOrder.value];
+  }
+  if (group.value) {
+    if (group.value.isParent() && includeSubgroups.value) {
+      params.org_id = group.value.id;
+    } else {
+      params.group_id = group.value.id;
+    }
+  } else if (isDirectFilter.value) {
+    params.org_id = 0;
+  }
+  if (route.query.tag) {
+    params.tag = route.query.tag;
+  }
+  Records.remote.get('search', params).then(data => {
+    if (reqId !== searchRequestId) return;
+    searchResults.value = data.search_results;
+  }).finally(() => {
+    if (reqId === searchRequestId) {
+      searching.value = false;
+    }
+  });
+}
+
 function refresh() {
   const sortParam = sortOrder.value === 'recent_activity' ? undefined : sortOrder.value;
   const orderField = sortOrder.value === 'recent_activity' ? 'lastActivityAt' : 'createdAt';
@@ -260,6 +325,10 @@ function refresh() {
   if (dashboard) {
     group.value = null;
     isMember.value = false;
+    if (isSearching.value) {
+      runSearch();
+      return;
+    }
     loader.value = new PageLoader({
       path: 'topics',
       order: orderField,
@@ -282,6 +351,20 @@ function refresh() {
   group.value = currentGroup;
   isMember.value = Boolean(Session.user().membershipFor(currentGroup));
 
+  EventBus.$emit('currentComponent', {
+    page: 'groupPage',
+    title: currentGroup.name,
+    group: currentGroup,
+    search: {
+      placeholder: t('navbar.search_discussions_in_group', { name: currentGroup.parentOrSelf().name })
+    }
+  });
+
+  if (isSearching.value) {
+    runSearch();
+    return;
+  }
+
   loader.value = new PageLoader({
     path: 'topics',
     order: orderField,
@@ -298,15 +381,6 @@ function refresh() {
   });
 
   fetch();
-
-  EventBus.$emit('currentComponent', {
-    page: 'groupPage',
-    title: currentGroup.name,
-    group: currentGroup,
-    search: {
-      placeholder: t('navbar.search_discussions_in_group', { name: currentGroup.parentOrSelf().name })
-    }
-  });
 }
 
 function hardRefresh() {
@@ -315,31 +389,6 @@ function hardRefresh() {
   } else {
     Records.groups.remote.fetchById(route.params.key).then(refresh);
   }
-}
-
-function openSearchModal() {
-  let initialOrgId = null;
-  let initialGroupId = null;
-
-  if (group.value) {
-    if (group.value.isParent()) {
-      initialOrgId = group.value.id;
-    } else {
-      initialOrgId = group.value.parentId;
-      initialGroupId = group.value.id;
-    }
-  }
-
-  EventBus.$emit('openModal', {
-    component: 'SearchModal',
-    persistent: false,
-    maxWidth: 900,
-    props: {
-      initialOrgId,
-      initialGroupId,
-      initialQuery: dummyQuery.value
-    }
-  });
 }
 
 refresh();
@@ -359,7 +408,7 @@ watch(() => route.params.key, refresh);
 div.discussions-panel(v-if="dashboard || group")
   .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
     subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
-    v-menu
+    v-menu(v-if="!isSearching")
       template(v-slot:activator="{ props }")
         v-btn.discussions-panel__filters.text-medium-emphasis(v-bind="props" variant="tonal")
           span {{ t(filterName(lockFilter)) }}
@@ -373,7 +422,7 @@ div.discussions-panel(v-if="dashboard || group")
           v-list-item-title {{ t('discussions_panel.unlocked') }}
 
     v-btn.discussions-panel__unread-toggle(
-      v-if="isLoggedIn"
+      v-if="isLoggedIn && !isSearching"
       variant="tonal"
       :color="isUnreadFilter ? 'primary' : undefined"
       :class="{ 'text-medium-emphasis': !isUnreadFilter }"
@@ -395,27 +444,27 @@ div.discussions-panel(v-if="dashboard || group")
       span {{ t('dashboard_cards.direct') }}
 
     tags-filter-menu(:group="group" :selected-tag="route.query.tag" @select="selectTag")
-    v-tooltip(location="bottom" :text="t('common.action.search')")
-      template(#activator="{ props }")
-        v-btn.text-medium-emphasis(
-          v-bind="props"
-          icon
-          density="comfortable"
-          variant="tonal"
-          :aria-label="t('common.action.search')"
-          @click="openSearchModal"
-        )
-          common-icon(name="mdi-magnify")
-    v-spacer
+    search-type-filter-menu(v-if="isSearching" :model-value="searchType" @update:model-value="selectSearchType")
+    inline-search(v-if="isLoggedIn" v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
+    v-spacer(v-if="!searchOpen")
     v-btn.discussions-panel__new-topic-button(
-      v-if="canStartThread"
+      v-if="canStartThread && !searchOpen"
       :to="newThreadRoute"
       variant="elevated"
       color="primary"
     )
       span {{ t('discussions_panel.new_thread') }}
 
-  v-alert(color="info" variant="tonal" v-if="noThreadsMatchingFilters")
+  v-card.discussions-panel(v-if="isSearching" variant="flat")
+    .discussions-panel__content
+      loading(v-if="searching")
+      search-results-list(
+        v-else
+        :results="searchResults"
+        :empty-text="t('discussions_panel.no_results_found', { search: searchQuery })"
+      )
+
+  v-alert(color="info" variant="tonal" v-else-if="noThreadsMatchingFilters")
     v-card-text
       p {{ emptyFilterMessage }}
 
@@ -450,7 +499,17 @@ div.discussions-panel(v-if="dashboard || group")
         loading(v-if="isLoading && topics.length == 0")
 
   list-pagination(
-    v-if="!noThreads && loader && loader.status != 403"
+    v-if="isSearching && searchResults.length"
+    :page="1"
+    :total-pages="1"
+    :page-size-options="[]"
+    :sort="searchOrder"
+    :sort-options="searchSortOptions"
+    :disabled="searching"
+    @update:sort="selectSearchOrder"
+  )
+  list-pagination(
+    v-else-if="!isSearching && !noThreads && loader && loader.status != 403"
     :page="page"
     :total-pages="totalPages"
     :page-size="pageSize"

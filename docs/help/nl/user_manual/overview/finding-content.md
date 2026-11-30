@@ -1,14 +1,14 @@
 ---
 title: Inhoud vinden
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 5de14e45cc9ac6bc
-  search-tips: 4d753a07ce09d99f
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
   filter-discussions: d68e5cb2864afa2c
   category-tags: b5cd24f91b729c3d
   unread-discussions: 473dd3edf3cc3674
@@ -16,8 +16,8 @@ sections:
   bookmarks: d733891b082a2941
 generated:
   introduction: 0ae81f84f491641f
-  search: bf6478ac69a0f0d9
-  search-tips: 164031682fbe38c6
+  search: 5d6563ffa360f9bc
+  search-tips: 163aeb647a4c59a2
   filter-discussions: 6769ff500c1a32c5
   category-tags: 03ef0e0372e7ef89
   unread-discussions: fd0f51170d7647ed
@@ -37,15 +37,19 @@ Loomio biedt verschillende manieren om discussies en besluiten in jouw groepen t
 
 ## Zoeken
 
-Selecteer **Zoek** in de bovenste navigatiebalk om vanaf elke pagina in Loomio te zoeken.
-
 ![](search_button.png)
 
-De zoekfunctie doorzoekt alle groepen en directe discussies waar je toegang toe hebt. Je vindt er titels en context van discussies, reacties, peilingen, stemmen en conclusies mee.
-
-Voer een woord of woordgroep in en druk op Enter. Als je bijvoorbeeld zoekt op **bottle**, vind je inhoud van Oatmilk Cooperative waarin dat woord voorkomt.
+Selecteer het pictogram **Zoek** in de filterbalk op **Alle groepen**, op een groepspagina of op iemands profielpagina om te zoeken zonder de pagina te verlaten. Voer een woord of woordgroep in — zoals **bottle** — om gemarkeerde resultaten direct in de lijst te zien, en selecteer **×** (of druk op Escape) om de zoekfunctie te sluiten en terug te keren naar de volledige lijst.
 
 ![](search_strategy.png)
+
+De zoekfunctie volgt de pagina en de filters die je al open hebt:
+
+- Op **Alle groepen** doorzoek je alle groepen en directe discussies waar je toegang toe hebt (of alleen **Direct**-threads wanneer dat filter actief is).
+- Op een groepspagina doorzoek je die groep en wordt rekening gehouden met jouw selectie bij **Subgroepen**.
+- Op iemands profielpagina doorzoek je de zichtbare activiteit, threads of peilingen van die persoon en wordt rekening gehouden met de geselecteerde groep.
+
+Zoeken vanuit **Threads** of **Activiteit** vindt titels en context van discussies, reacties, peilingen, stemmen en conclusies. Zoeken vanuit **Peilingen** vindt peilingen.
 
 <!-- translation-section: search-tips -->
 
@@ -54,8 +58,8 @@ Voer een woord of woordgroep in en druk op Enter. Als je bijvoorbeeld zoekt op *
 - Begin met een of twee specifieke woorden uit de titel of inhoud.
 - De zoekfunctie zoekt op het begin van een woord, dus een gedeeltelijk woord zoals **bott** kan overeenkomen met **bottle**.
 - De zoekfunctie houdt rekening met kleine spelfouten wanneer een zoekopdracht weinig resultaten oplevert.
-- Filter resultaten op organisatie, subgroep, label of inhoudstype (zoals reacties of peilingen). Labelfilters werken zonder zoekterm en tonen items met dat label.
-- Sorteer op **Beste overeenkomst** voor relevantie, of op nieuwste of oudste als je ongeveer weet wanneer iets is geplaatst.
+- Combineer zoeken met de filters **Subgroepen**, **Direct** of **Labels** die al in de filterbalk staan, of gebruik het menu voor inhoudstype (**Alle inhoud**, **Threads**, **Reacties**, **Peilingen**, **Stemmen**, **Conclusies**) dat tijdens het zoeken verschijnt.
+- Resultaten worden standaard gesorteerd met **Nieuwste** eerst. Gebruik het sorteermenu onderaan de resultaten om over te schakelen naar **Beste overeenkomst** of **Oudste**.
 
 <!-- translation-section: filter-discussions -->
 

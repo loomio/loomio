@@ -1,10 +1,10 @@
 ---
 title: Categorielabels
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 10786ea3061ed28a
   apply-tags: 3745238da4446528
@@ -24,7 +24,7 @@ generated:
   template-tags: 0afd14cbf08de5cb
   tag-contributions: b38d0589256b7658
   find-tagged-contributions: 6c3f8313eca45183
-  global-search: 42e2963647051335
+  global-search: 3f54049f9078ebd0
 title_source: c86f6830bf302394
 title_generated: a390fa68f1924439
 ---
@@ -140,8 +140,6 @@ Selecteer een label om de thread te filteren op overeenkomende items en de items
 
 ## Zoeken op label
 
-Open **Zoek** in de bovenste navigatie en selecteer jouw hoofdgroep om het labelmenu weer te geven. Kies een label om discussies, peilingen, conclusies en reacties met dat label te vinden.
+Kies op **Alle groepen**, een groepspagina of iemands profielpagina een label uit het menu **Labels** om items met dat label te bekijken.
 
-Laat het zoekveld leeg om op label te bladeren, of voer zoekwoorden in om binnen items met labels te zoeken. Selecteer **Elk label** om het filter te wissen.
-
-![Een label selecteren in de algemene zoekfunctie na het kiezen van de hoofdgroep](tags_global_search.png)
+Selecteer het pictogram **Zoek** in dezelfde filterbalk en voer zoekwoorden in om gerichter te zoeken binnen discussies, reacties, peilingen, stemmen en conclusies met dat label. Wis het labelfilter of selecteer **×** in het zoekveld om terug te keren naar de volledige lijst.

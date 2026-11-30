@@ -27,18 +27,6 @@ function toggleTopicNav() { EventBus.$emit('toggleTopicNav'); }
 function signIn() { EventBus.$emit('openModal', { component: 'AuthModal', props: { preventClose: false } }); }
 function scrollToContext() { ScrollService.scrollTo('#context'); }
 
-function openSearchModal() {
-  EventBus.$emit('openModal', {
-    component: 'SearchModal',
-    persistent: false,
-    maxWidth: 900,
-    props: {
-      group: group.value,
-      discussion: discussion.value
-    }
-  });
-}
-
 function handleSidebarOpen(val) {
   sidebarOpen.value = val;
 }
@@ -108,8 +96,6 @@ v-app-bar.lmo-no-print(
   v-app-bar-title(@click="scrollToContext")
     span(v-if="showTitle") {{ title }}
   template(v-if="isLoggedIn")
-    v-btn.navbar__search(v-if="isDesktop" @click="openSearchModal" icon :title="t('common.action.search')")
-      common-icon(name="mdi-magnify")
     notifications(v-if="isDesktop")
   template(v-else)
     v-btn.navbar__sign-in(variant="text" @click="signIn")

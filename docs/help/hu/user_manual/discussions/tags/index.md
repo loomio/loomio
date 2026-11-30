@@ -1,10 +1,10 @@
 ---
 title: Kategóriacímkék
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 83c85f332b82e9b8
   apply-tags: 2bc1624d08755db4
@@ -24,7 +24,7 @@ generated:
   template-tags: 03b8ded4e583745a
   tag-contributions: f3c0a669102cf670
   find-tagged-contributions: 47483d1cf76364bc
-  global-search: 8b310d26792df41a
+  global-search: 0bd764b186f5d260
 title_source: c86f6830bf302394
 title_generated: e4c5770779828ac9
 ---
@@ -140,8 +140,6 @@ Válassz ki egy címkét, hogy a szálban csak a megfelelő tartalmak és azok a
 
 ## Keresés címke alapján
 
-Nyisd meg a **Keresés** lehetőséget a felső navigációs sávban, és válaszd ki a szülőcsoportodat a címkemenü megjelenítéséhez. Válassz ki egy címkét az azzal ellátott beszélgetések, szavazások, következtetések és hozzászólások kereséséhez.
+Az **Összes csoport** oldalon, egy csoport oldalán vagy valakinek a profiloldalán válassz ki egy címkét a **Címkék** menüből az azzal ellátott tartalmak böngészéséhez.
 
-Hagyd üresen a keresőmezőt a címke szerinti böngészéshez, vagy írj be kulcsszavakat a címkével ellátott tartalmakon belüli kereséshez. Válaszd ki a **Bármilyen címke** lehetőséget a szűrő törléséhez.
-
-![Címke kiválasztása a globális keresésben a szülőcsoport kiválasztása után](tags_global_search.png)
+A találatok további szűkítéséhez válaszd ki a **Keresés** ikont ugyanabban a szűrősávban, és írj be kulcsszavakat a címkével ellátott beszélgetések, hozzászólások, szavazások, szavazatok és következtetések közötti kereséshez. A teljes listához való visszatéréshez töröld a címkeszűrőt, vagy válaszd ki a **×** jelet a keresőmezőben.

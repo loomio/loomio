@@ -1,10 +1,10 @@
 ---
 title: Тэгі катэгорый
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 93feb112dcb9daaa
   apply-tags: 70625b9a84bbb0f9
@@ -24,7 +24,7 @@ generated:
   template-tags: 7b4c6883addcdd04
   tag-contributions: 15bf3286093bd7e6
   find-tagged-contributions: ef33551a24f46902
-  global-search: 597ac6edfef978f2
+  global-search: 808d1ac78ee8ecea
 title_source: c86f6830bf302394
 title_generated: 20912f9ae8e14d23
 ---
@@ -140,8 +140,6 @@ title_generated: 20912f9ae8e14d23
 
 ## Пошук па тэгу
 
-Адкрыйце **Пошук** у верхняй панэлі навігацыі і абярыце вашу бацькоўскую групу, каб паказаць меню тэгаў. Абярыце тэг, каб знайсці абмеркаванні, апытанні, высновы і каментарыі з гэтым тэгам.
+На старонцы **Усе групы**, старонцы групы або старонцы профілю чалавека выберыце тэг у меню **Тэгі**, каб праглядзець элементы з гэтым тэгам.
 
-Пакіньце поле пошуку пустым, каб праглядаць змесціва па тэгу, або ўвядзіце ключавыя словы для пошуку сярод допісаў з гэтым тэгам. Абярыце **Любы тэг**, каб ачысціць фільтр.
-
-![Выбар тэга ў глабальным пошуку пасля выбару бацькоўскай групы](tags_global_search.png)
+Каб яшчэ больш звузіць пошук, націсніце значок **Пошук** на той жа панэлі фільтраў і ўвядзіце ключавыя словы для пошуку сярод абмеркаванняў, каментарыяў, апытанняў, галасоў і высноў з выбраным тэгам. Ачысціце фільтр тэга або націсніце **×** у полі пошуку, каб вярнуцца да поўнага спіса.

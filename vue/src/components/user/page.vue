@@ -11,6 +11,9 @@ import { approximate } from '@/shared/helpers/format_time';
 import UserThreadsPanel from '@/components/user/threads_panel.vue';
 import UserPollsPanel from '@/components/user/polls_panel.vue';
 import UserGroupsFilterMenu from '@/components/user/groups_filter_menu.vue';
+import InlineSearch from '@/components/common/inline_search.vue';
+import ListPagination from '@/components/common/list_pagination.vue';
+import SearchTypeFilterMenu from '@/components/search/type_filter_menu.vue';
 
 const route = useRoute();
 const router = useRouter();
@@ -22,6 +25,7 @@ const canContactUser = ref(false);
 const loadingGroups = ref(false);
 const activity = ref([]);
 const loadingActivity = ref(true);
+const activityCount = ref(null);
 const threadsCount = ref(null);
 const pollsCount = ref(null);
 
@@ -41,6 +45,7 @@ function tabRoute(tab) {
   const path = tab === 'activity' ? basePath.value : `${basePath.value}/${tab}`;
   const query = {};
   if (route.query.group_id && tab !== 'groups') { query.group_id = route.query.group_id; }
+  if (route.query.q && tab !== 'groups') { query.q = route.query.q; }
   return { path, query };
 }
 
@@ -63,6 +68,15 @@ const selectedGroupId = computed(() => {
   return filterableGroups.value.some(g => g.id === id) ? id : null;
 });
 
+const activitySearch = computed(() => (route.query.q || '').toString());
+const activitySearchType = computed(() => (['Discussion', 'Comment', 'Poll', 'Stance', 'Outcome'].includes(route.query.type) ? route.query.type : null));
+const activitySearchOrder = computed(() => (['best_match', 'oldest'].includes(route.query.sort) ? route.query.sort : 'newest'));
+const activitySearchSortOptions = computed(() => [
+  { value: 'newest', label: t('pagination.sort.newest') },
+  { value: 'best_match', label: t('search_modal.best_match') },
+  { value: 'oldest', label: t('pagination.sort.oldest') }
+]);
+
 function selectGroupFilter(groupId) {
   const query = Object.assign({}, route.query);
   if (groupId) {
@@ -74,9 +88,43 @@ function selectGroupFilter(groupId) {
   router.replace({ query });
 }
 
+function setActivitySearch(q) {
+  const query = Object.assign({}, route.query);
+  if (q) {
+    query.q = q;
+  } else {
+    delete query.q;
+    delete query.type;
+  }
+  delete query.page;
+  router.replace({ query });
+}
+
+function selectActivitySearchType(type) {
+  const query = Object.assign({}, route.query);
+  if (type) {
+    query.type = type;
+  } else {
+    delete query.type;
+  }
+  router.replace({ query });
+}
+
+function selectActivitySearchOrder(val) {
+  const query = Object.assign({}, route.query);
+  if (val === 'newest') {
+    delete query.sort;
+  } else {
+    query.sort = val;
+  }
+  router.replace({ query });
+}
+
 const activitySubtitle = computed(() => {
-  if (loadingActivity.value && activity.value.length === 0) return t('user_page.recent_activity');
-  return t('user_page.activity_count', { count: activity.value.length }, activity.value.length);
+  if (typeof activityCount.value === 'number') {
+    return t('user_page.activity_count', { count: activityCount.value }, activityCount.value);
+  }
+  return t('user_page.recent_activity');
 });
 
 const threadsSubtitle = computed(() => {
@@ -97,17 +145,37 @@ const groupsSubtitle = computed(() => (
   t('user_page.groups_count', { count: groups.value.length }, groups.value.length)
 ));
 
+let activityRequestId = 0;
+
 function loadActivityFor(u) {
+  const reqId = ++activityRequestId;
   loadingActivity.value = true;
   const params = {
-    author_id: u.id,
-    types: 'Discussion,Comment,Poll'
+    author_id: u.id
   };
+  if (activitySearch.value && activitySearchType.value) {
+    params.type = activitySearchType.value;
+  } else {
+    params.types = activitySearch.value ? 'Discussion,Comment,Poll,Stance,Outcome' : 'Discussion,Comment,Poll';
+  }
   if (route.query.group_id) { params.group_id = route.query.group_id; }
+  if (activitySearch.value) {
+    params.query = activitySearch.value;
+    const orderMap = { newest: 'authored_at_desc', oldest: 'authored_at_asc', best_match: null };
+    if (orderMap[activitySearchOrder.value]) {
+      params.order = orderMap[activitySearchOrder.value];
+    }
+  }
   return Records.remote.get('search', params).then(data => {
+    if (reqId !== activityRequestId) return;
     activity.value = data.search_results;
+    if (!route.query.group_id && !activitySearch.value) {
+      activityCount.value = data.search_results.length;
+    }
   }).finally(() => {
-    loadingActivity.value = false;
+    if (reqId === activityRequestId) {
+      loadingActivity.value = false;
+    }
   });
 }
 
@@ -149,6 +217,7 @@ function populateFromCache() {
 
 function loadUser() {
   activity.value = [];
+  activityCount.value = null;
   threadsCount.value = null;
   pollsCount.value = null;
   canContactUser.value = false;
@@ -163,8 +232,11 @@ function loadUser() {
 
 onMounted(loadUser);
 watch(() => route.params.key, loadUser);
-watch(() => route.query.group_id, () => {
-  if (!isEmptyUser.value) { loadActivityFor(user.value); }
+watch(() => [route.query.group_id, route.query.q, route.query.type, route.query.sort], () => {
+  if (!isEmptyUser.value && activeTab.value === 'activity') { loadActivityFor(user.value); }
+});
+watch(() => activeTab.value, (tab) => {
+  if (tab === 'activity' && !isEmptyUser.value) { loadActivityFor(user.value); }
 });
 </script>
 
@@ -253,21 +325,38 @@ v-main.user-page__profile
 
       .user-page__panel
         template(v-if="activeTab === 'activity'")
-          .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2(v-if="filterableGroups.length > 0")
+          .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
             user-groups-filter-menu(
+              v-if="filterableGroups.length > 0"
               :groups="filterableGroups"
               :selected="selectedGroupId"
               @select="selectGroupFilter"
             )
-          v-card.user-page__activity(:class="{ 'mt-4': filterableGroups.length === 0 }" variant="flat")
+            search-type-filter-menu(
+              v-if="activitySearch"
+              :model-value="activitySearchType"
+              @update:model-value="selectActivitySearchType"
+            )
+            inline-search(:model-value="activitySearch" @update:model-value="setActivitySearch")
+          v-card.user-page__activity(variant="flat")
             v-card-text.pa-0
-              loading(v-if="loadingActivity && activity.length === 0")
+              loading(v-if="loadingActivity")
               search-results-list(
                 v-else
                 :results="activity"
-                :empty-text="t('user_page.no_recent_activity')"
+                :empty-text="activitySearch ? t('discussions_panel.no_results_found', { search: activitySearch }) : t('user_page.no_recent_activity')"
                 :show-author="false"
               )
+          list-pagination(
+            v-if="activitySearch && activity.length"
+            :page="1"
+            :total-pages="1"
+            :page-size-options="[]"
+            :sort="activitySearchOrder"
+            :sort-options="activitySearchSortOptions"
+            :disabled="loadingActivity"
+            @update:sort="selectActivitySearchOrder"
+          )
 
         user-threads-panel(
           v-else-if="activeTab === 'threads'"

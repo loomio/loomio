@@ -1,10 +1,10 @@
 ---
 title: Mots-clés de catégorie
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: a83b00ac01956690
   apply-tags: 2eccd45b026f9f16
@@ -24,7 +24,7 @@ generated:
   template-tags: 0b29a008a67c8285
   tag-contributions: 42d4126042de8392
   find-tagged-contributions: 2de84ba44859e728
-  global-search: b86c1fe1437a5826
+  global-search: c95d6d1abcbc6ade
 title_source: c86f6830bf302394
 title_generated: 1c61afd81272cea4
 ---
@@ -140,8 +140,6 @@ Sélectionnez un tag pour filtrer le fil et afficher les éléments correspondan
 
 ## Rechercher par tag
 
-Ouvrez **Rechercher** dans la navigation supérieure et sélectionnez votre groupe parent pour afficher le menu des tags. Choisissez un tag pour trouver les discussions, les sondages, les conclusions et les commentaires portant ce tag.
+Sur **Tous les groupes**, sur la page d’un groupe ou sur le profil d’une personne, choisissez un tag dans le menu **Mots-clés** pour parcourir les éléments portant ce tag.
 
-Laissez le champ de recherche vide pour parcourir les éléments par tag, ou saisissez des mots-clés pour rechercher parmi les éléments portant ce tag. Sélectionnez **N'importe quel tag** pour effacer le filtre.
-
-![Sélection d’un tag dans la recherche globale après avoir choisi le groupe parent](tags_global_search.png)
+Pour affiner la recherche, sélectionnez l’icône **Rechercher** dans la même barre de filtres et saisissez des mots-clés pour rechercher parmi les discussions, les commentaires, les sondages, les votes et les conclusions portant ce tag. Effacez le filtre par tag ou sélectionnez **×** dans le champ de recherche pour revenir à la liste complète.

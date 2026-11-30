@@ -1,10 +1,10 @@
 ---
 title: Tags de categoria
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 0b467964702ed2e8
   apply-tags: 1e78c439f57bfcb0
@@ -24,7 +24,7 @@ generated:
   template-tags: ee496375e1c3a263
   tag-contributions: bdfd4a5853fb37cb
   find-tagged-contributions: f1b54c149c4c6489
-  global-search: 925891755789061d
+  global-search: 818f09ad177ca065
 title_source: c86f6830bf302394
 title_generated: '04853111899cd0c4'
 needs_review:
@@ -142,8 +142,6 @@ Selecione uma tag para filtrar a conversa e mostrar os itens correspondentes e o
 
 ## Pesquisar por tag
 
-Abra **Pesquisar** na navegação superior e selecione seu grupo principal para exibir o menu de tags. Escolha uma tag para encontrar discussões, enquetes, conclusões e comentários com essa tag.
+Em **Todos os grupos**, na página de um grupo ou na página de perfil de uma pessoa, escolha uma tag no menu **Tags** para navegar pelos itens com essa tag.
 
-Deixe o campo de pesquisa vazio para navegar por tag ou digite palavras-chave para pesquisar nos itens com essa tag. Selecione **Qualquer etiqueta** para limpar o filtro.
-
-![Seleção de uma tag na pesquisa global após escolher o grupo principal](tags_global_search.png)
+Para refinar a busca, selecione o ícone **Pesquisar** na mesma barra de filtros e digite palavras-chave para pesquisar em discussões, comentários, enquetes, votos e conclusões com essa tag. Limpe o filtro de tags ou selecione **×** no campo de pesquisa para voltar à lista completa.

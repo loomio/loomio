@@ -1,10 +1,10 @@
 ---
 title: תגיות קטגוריה
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 5d25152170153634
   apply-tags: 49e879c19598814f
@@ -24,7 +24,7 @@ generated:
   template-tags: 19c49e3711b03226
   tag-contributions: eb71043534cb4c20
   find-tagged-contributions: 265d983be2e52734
-  global-search: 41c97a8f11ced5ff
+  global-search: bc95790792e23698
 title_source: c86f6830bf302394
 title_generated: ba4a4c7ac3257538
 ---
@@ -140,8 +140,6 @@ title_generated: ba4a4c7ac3257538
 
 ## חיפוש לפי תגית
 
-יש לפתוח את **חיפוש** בסרגל הניווט העליון ולבחור את קבוצת האם כדי להציג את תפריט התגיות. בחירה בתגית מאפשרת למצוא דיונים, סקרים, מסקנות ותגובות עם אותה תגית.
+ב**כל הקבוצות**, בדף קבוצה או בדף פרופיל אישי, יש לבחור תגית מתפריט **תגיות** כדי לעיין בפריטים עם אותה תגית.
 
-ניתן להשאיר את שדה החיפוש ריק כדי לעיין לפי תגית, או להזין מילות מפתח כדי לחפש בתוך הפריטים המתויגים. בחירה באפשרות **כל תג** מנקה את המסנן.
-
-![בחירת תגית בחיפוש הכללי לאחר בחירת קבוצת האם](tags_global_search.png)
+כדי לצמצם את החיפוש עוד, יש לבחור בסמל **חיפוש** באותו סרגל סינון ולהזין מילות מפתח לחיפוש בתוך דיונים, תגובות, סקרים, הצבעות ומסקנות עם התגית שנבחרה. כדי לחזור לרשימה המלאה, יש לנקות את מסנן התגיות או לבחור **×** בשדה החיפוש.

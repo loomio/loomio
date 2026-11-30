@@ -1,10 +1,10 @@
 ---
 title: Etichette di categoria
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: cd47f84ba20c07b4
   apply-tags: c71f4f84706ffddf
@@ -24,7 +24,7 @@ generated:
   template-tags: 0a0643d35ddbb413
   tag-contributions: 997036bd2a640f13
   find-tagged-contributions: 78a2b4c88235b70f
-  global-search: 2ac60219b2647eaa
+  global-search: 51bd5a4c0f865a2c
 title_source: c86f6830bf302394
 title_generated: 8b48a1d5453587c7
 ---
@@ -140,8 +140,6 @@ Seleziona un tag per filtrare la conversazione e mostrare gli elementi corrispon
 
 ## Cerca per tag
 
-Apri **Ricerca** dalla barra di navigazione in alto e seleziona il tuo gruppo principale per visualizzare il menu dei tag. Scegli un tag per trovare discussioni, sondaggi, conclusioni e commenti con quel tag.
+In **Tutti i gruppi**, nella pagina di un gruppo o nella pagina del profilo di una persona, scegli un tag dal menu **Etichette** per esplorare gli elementi con quel tag.
 
-Lascia vuoto il campo di ricerca per esplorare i contenuti per tag, oppure inserisci parole chiave per cercare negli elementi con tag. Seleziona **Qualsiasi etichetta** per rimuovere il filtro.
-
-![Selezione di un tag nella ricerca globale dopo aver scelto il gruppo principale](tags_global_search.png)
+Per restringere ulteriormente la ricerca, seleziona l'icona **Ricerca** nella stessa barra dei filtri e inserisci parole chiave per cercare nelle discussioni, nei commenti, nei sondaggi, nei voti e nelle conclusioni con quel tag. Rimuovi il filtro per tag o seleziona **×** nel campo di ricerca per tornare all'elenco completo.

@@ -1,10 +1,10 @@
 ---
 title: Теги категорий
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-11-30'
 sections:
   introduction: 6cccb1690d444dd2
   apply-tags: dfa06440d6c97396
@@ -14,7 +14,7 @@ sections:
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
-  global-search: 5a7777699988e006
+  global-search: f0642d120d74931f
 generated:
   introduction: 93eb9187dbc750eb
   apply-tags: de60b2811ab7f106
@@ -24,7 +24,7 @@ generated:
   template-tags: 20209abdbe00c576
   tag-contributions: 9a19db43532cf2d7
   find-tagged-contributions: 53a318f152246a9d
-  global-search: ae1e606fcfe6660d
+  global-search: 9d8ca07773112abb
 title_source: c86f6830bf302394
 title_generated: 59be6d8cb05ffb28
 ---
@@ -140,8 +140,6 @@ title_generated: 59be6d8cb05ffb28
 
 ## Поиск по тегу
 
-Откройте **Поиск** в верхней панели навигации и выберите вашу родительскую группу, чтобы отобразить меню тегов. Выберите тег, чтобы найти обсуждения, опросы, выводы и комментарии с этим тегом.
+На странице **Все группы**, странице группы или странице профиля пользователя выберите тег в меню **Теги**, чтобы просмотреть материалы с этим тегом.
 
-Оставьте поле поиска пустым для просмотра по тегу или введите ключевые слова для поиска среди материалов с выбранным тегом. Выберите **Любой тег**, чтобы сбросить фильтр.
-
-![Выбор тега в глобальном поиске после выбора родительской группы](tags_global_search.png)
+Чтобы сузить поиск, нажмите значок **Поиск** на той же панели фильтров и введите ключевые слова для поиска среди обсуждений, комментариев, опросов, голосов и выводов с выбранным тегом. Сбросьте фильтр по тегу или нажмите **×** в поле поиска, чтобы вернуться к полному списку.
