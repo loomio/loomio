@@ -24,3 +24,18 @@ updates:
   schedule:
     interval: daily
   open-pull-requests-limit: 50
+- package-ecosystem: bundler
+  directory: "/hotcell"
+  schedule:
+    interval: daily
+  open-pull-requests-limit: 50
+- package-ecosystem: bundler
+  directory: "/push-relay"
+  schedule:
+    interval: daily
+  open-pull-requests-limit: 50
+- package-ecosystem: docker
+  directory: "/push-relay"
+  schedule:
+    interval: daily
+  open-pull-requests-limit: 50
