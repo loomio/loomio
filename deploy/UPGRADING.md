@@ -17,7 +17,7 @@ You can also run [`update.sh`](update.sh) from the deployment directory to clean
 ./update.sh
 ```
 
-## Unreleased
+## v3.18.0
 
 ### Sandboxed media processing with Hot Cell (recommended, optional)
 
