@@ -1653,6 +1653,19 @@ hu:
     message_user: 'Üzenet: %{name}'
     recent_activity: Legutóbbi tevékenységek
     no_recent_activity: Nincs friss tevékenység
+    activity: Tevékenység
+    activity_count: Nincs friss tevékenység | 1 friss elem | %{count} friss elem
+    direct_threads: Közvetlen szálak
+    direct_threads_subtitle: Privát szálak
+    threads_subtitle: Beszélgetések & közvetlen szálak
+    threads_count: Nincsenek szálak | 1 szál | %{count} szál
+    no_threads: Nincs megjeleníthető szál.
+    no_matching_threads: Egy szál sem felel meg ezeknek a szűrőknek.
+    no_direct_threads_with_user: 'Még nincs közvetlen szálad vele: %{name}.'
+    polls_subtitle: Szavazások & javaslatok
+    polls_count: Nincsenek szavazások | 1 szavazás | %{count} szavazás
+    groups_count: Nincsenek csoportok | 1 csoport | %{count} csoport
+    no_groups: Nincs megjeleníthető csoport.
   contact_request_form:
     modal_title: 'E-mail: %{name}'
     message_placeholder: Mutassa be magát és ossza meg miért szeretne kapcsolatba lépni.

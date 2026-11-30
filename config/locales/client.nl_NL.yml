@@ -1661,6 +1661,19 @@ nl_NL:
     message_user: Bericht %{name}
     recent_activity: Recente activiteit
     no_recent_activity: Geen recente activiteit
+    activity: Activiteit
+    activity_count: Geen recente activiteit | 1 recent item | %{count} recente items
+    direct_threads: Directe threads
+    direct_threads_subtitle: Privéthreads
+    threads_subtitle: Discussies & directe threads
+    threads_count: Geen threads | 1 thread | %{count} threads
+    no_threads: Geen threads om te tonen.
+    no_matching_threads: Geen threads passen bij deze filters.
+    no_direct_threads_with_user: Nog geen directe threads met %{name}.
+    polls_subtitle: Peilingen & voorstellen
+    polls_count: Geen peilingen | 1 peiling | %{count} peilingen
+    groups_count: Geen groepen | 1 groep | %{count} groepen
+    no_groups: Geen groepen om te tonen.
   contact_request_form:
     modal_title: E-mail %{name}
     message_placeholder: Stel jezelf voor en vertel waarom je graag contact zou maken.

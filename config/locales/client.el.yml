@@ -1647,6 +1647,19 @@ el:
     message_user: Μήνυμα %{name}
     recent_activity: Πρόσφατη δραστηριότητα
     no_recent_activity: Δεν υπάρχει πρόσφατη δραστηριότητα
+    activity: Δραστηριότητα
+    activity_count: Καμία πρόσφατη δραστηριότητα | 1 πρόσφατο στοιχείο | %{count} πρόσφατα στοιχεία
+    direct_threads: Άμεσα νήματα
+    direct_threads_subtitle: Ιδιωτικά νήματα
+    threads_subtitle: Συζητήσεις & άμεσα νήματα
+    threads_count: Κανένα νήμα | 1 νήμα | %{count} νήματα
+    no_threads: Δεν υπάρχουν νήματα για προβολή.
+    no_matching_threads: Κανένα νήμα δεν ταιριάζει με αυτά τα φίλτρα.
+    no_direct_threads_with_user: Δεν υπάρχουν ακόμη άμεσα νήματα με %{name}.
+    polls_subtitle: Δημοσκοπήσεις & προτάσεις
+    polls_count: Καμία δημοσκόπηση | 1 δημοσκόπηση | %{count} δημοσκοπήσεις
+    groups_count: Καμία ομάδα | 1 ομάδα | %{count} ομάδες
+    no_groups: Δεν υπάρχουν ομάδες για προβολή.
   contact_request_form:
     modal_title: email %{name}
     message_placeholder: Συστηθείτε και μοιραστείτε γιατί θέλετε να επικοινωνήσετε.

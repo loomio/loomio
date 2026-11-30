@@ -41,6 +41,29 @@ class TopicListQuery
                        .where("discussions.title ILIKE ?", "%#{params[:q]}%")
     end
 
+    if params[:participant_id].present?
+      pid = params[:participant_id].to_i
+      if params.has_key?(:direct)
+        records = if user.is_logged_in?
+          records.where(
+            "EXISTS (SELECT 1 FROM topic_readers participant_tr WHERE participant_tr.topic_id = topics.id AND participant_tr.user_id = ? AND participant_tr.revoked_at IS NULL AND participant_tr.guest = TRUE)",
+            pid
+          )
+        else
+          records.none
+        end
+      else
+        clauses = [
+          "(topics.topicable_type = 'Discussion' AND EXISTS (SELECT 1 FROM discussions participant_d WHERE participant_d.id = topics.topicable_id AND participant_d.author_id = :pid))",
+          "(topics.topicable_type = 'Poll' AND EXISTS (SELECT 1 FROM polls participant_p WHERE participant_p.id = topics.topicable_id AND participant_p.author_id = :pid))"
+        ]
+        if user.is_logged_in?
+          clauses << "(topics.group_id IS NULL AND EXISTS (SELECT 1 FROM topic_readers participant_tr WHERE participant_tr.topic_id = topics.id AND participant_tr.user_id = :pid AND participant_tr.revoked_at IS NULL AND participant_tr.guest = TRUE))"
+        end
+        records = records.where(clauses.join(" OR "), pid: pid)
+      end
+    end
+
     records
   end
 

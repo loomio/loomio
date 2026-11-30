@@ -1670,6 +1670,19 @@ es:
     message_user: Mensaje %{name}
     recent_activity: Actividad reciente
     no_recent_activity: No hay actividad reciente
+    activity: Actividad
+    activity_count: Sin actividad reciente | 1 elemento reciente | %{count} elementos recientes
+    direct_threads: Hilos directos
+    direct_threads_subtitle: Hilos privados
+    threads_subtitle: Discusiones & hilos directos
+    threads_count: Sin hilos | 1 hilo | %{count} hilos
+    no_threads: No hay hilos para mostrar.
+    no_matching_threads: Ningún hilo coincide con estos filtros.
+    no_direct_threads_with_user: Aún no hay hilos directos con %{name}.
+    polls_subtitle: Encuestas & propuestas
+    polls_count: Sin encuestas | 1 encuesta | %{count} encuestas
+    groups_count: Sin grupos | 1 grupo | %{count} grupos
+    no_groups: No hay grupos para mostrar.
   contact_request_form:
     modal_title: 'Correo electrónico: %{name}'
     message_placeholder: Comparte una breve introducción personal y di porqué te quieres contactar.

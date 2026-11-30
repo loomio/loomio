@@ -1682,6 +1682,19 @@ pt_BR:
     message_user: Mensagem %{name}
     recent_activity: Atividade recente
     no_recent_activity: Nenhuma atividade recente
+    activity: Atividade
+    activity_count: Nenhuma atividade recente | 1 item recente | %{count} itens recentes
+    direct_threads: Conversas diretas
+    direct_threads_subtitle: Conversas privadas
+    threads_subtitle: Discussões & conversas diretas
+    threads_count: Nenhuma conversa | 1 conversa | %{count} conversas
+    no_threads: Nenhuma conversa para exibir.
+    no_matching_threads: Nenhuma conversa corresponde a esses filtros.
+    no_direct_threads_with_user: Ainda não há conversas diretas com %{name}.
+    polls_subtitle: Enquetes & propostas
+    polls_count: Nenhuma enquete | 1 enquete | %{count} enquetes
+    groups_count: Nenhum grupo | 1 grupo | %{count} grupos
+    no_groups: Nenhum grupo para exibir.
   contact_request_form:
     modal_title: Email %{name}
     message_placeholder: Se apresente e compartilhe porquê você gostaria de entrar em contato.

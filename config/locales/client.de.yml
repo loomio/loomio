@@ -1669,6 +1669,19 @@ de:
     message_user: Sende %{name} eine Nachricht
     recent_activity: Aktuelle Aktivitäten
     no_recent_activity: Keine aktuelle Aktivität
+    activity: Aktivität
+    activity_count: Keine aktuelle Aktivität | 1 aktueller Eintrag | %{count} aktuelle Einträge
+    direct_threads: Direkte Threads
+    direct_threads_subtitle: Private Threads
+    threads_subtitle: Diskussionen & direkte Threads
+    threads_count: Keine Threads | 1 Thread | %{count} Threads
+    no_threads: Keine Threads zum Anzeigen.
+    no_matching_threads: Keine Threads passen zu diesen Filtern.
+    no_direct_threads_with_user: Noch keine direkten Threads mit %{name}.
+    polls_subtitle: Abstimmungen & Vorschläge
+    polls_count: Keine Abstimmungen | 1 Abstimmung | %{count} Abstimmungen
+    groups_count: Keine Gruppen | 1 Gruppe | %{count} Gruppen
+    no_groups: Keine Gruppen zum Anzeigen.
   contact_request_form:
     modal_title: E-Mail an %{name}
     message_placeholder: 'Stelle dich vor und beschreiben, wieso du Kontakt aufnimmst. '

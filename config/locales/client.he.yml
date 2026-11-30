@@ -1659,6 +1659,19 @@ he:
     message_user: הודעה %{name}
     recent_activity: פעילות אחרונה
     no_recent_activity: אין פעילות אחרונה
+    activity: פעילות
+    activity_count: אין פעילות אחרונה | פריט אחרון אחד | %{count} פריטים אחרונים
+    direct_threads: שרשורים ישירים
+    direct_threads_subtitle: שרשורים פרטיים
+    threads_subtitle: דיונים ושרשורים ישירים
+    threads_count: אין שרשורים | שרשור אחד | %{count} שרשורים
+    no_threads: אין שרשורים להצגה.
+    no_matching_threads: אין שרשורים שתואמים למסננים האלה.
+    no_direct_threads_with_user: עדיין אין שרשורים ישירים עם %{name}.
+    polls_subtitle: סקרים והצעות
+    polls_count: אין סקרים | סקר אחד | %{count} סקרים
+    groups_count: אין קבוצות | קבוצה אחת | %{count} קבוצות
+    no_groups: אין קבוצות להצגה.
   contact_request_form:
     modal_title: דואר אלקטרוני %{name}
     message_placeholder: הצג את עצמך ושתף למה היית רוצה ליצור קשר

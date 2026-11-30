@@ -1647,6 +1647,19 @@ ro:
     message_user: Mesaj %{name}
     recent_activity: Activitate recentă
     no_recent_activity: Nicio activitate recentă
+    activity: Activitate
+    activity_count: Nicio activitate recentă | 1 element recent | %{count} elemente recente
+    direct_threads: Fire directe
+    direct_threads_subtitle: Fire private
+    threads_subtitle: Discuții & fire directe
+    threads_count: Niciun fir | 1 fir | %{count} fire
+    no_threads: Niciun fir de afișat.
+    no_matching_threads: Niciun fir nu corespunde acestor filtre.
+    no_direct_threads_with_user: Încă nu ai fire directe cu %{name}.
+    polls_subtitle: Sondaje & propuneri
+    polls_count: Niciun sondaj | 1 sondaj | %{count} sondaje
+    groups_count: Niciun grup | 1 grup | %{count} grupuri
+    no_groups: Niciun grup de afișat.
   contact_request_form:
     modal_title: E-mail %{name}
     message_placeholder: Prezentați-vă și spuneți de ce doriți să luați legătura.

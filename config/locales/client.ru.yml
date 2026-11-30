@@ -1647,6 +1647,19 @@ ru:
     message_user: Сообщение %{name}
     recent_activity: Последние события
     no_recent_activity: Нет недавней активности
+    activity: Активность
+    activity_count: Нет недавней активности | 1 недавнее событие | %{count} недавних событий
+    direct_threads: Личные ветки
+    direct_threads_subtitle: Закрытые ветки
+    threads_subtitle: Обсуждения и личные ветки
+    threads_count: Нет веток | 1 ветка | %{count} веток
+    no_threads: Нет веток для показа.
+    no_matching_threads: Нет веток по этим фильтрам.
+    no_direct_threads_with_user: Личных веток с %{name} пока нет.
+    polls_subtitle: Опросы и предложения
+    polls_count: Нет опросов | 1 опрос | %{count} опросов
+    groups_count: Нет групп | 1 группа | %{count} групп
+    no_groups: Нет групп для показа.
   contact_request_form:
     modal_title: Электронная почта %{name}
     message_placeholder: Представьтесь и расскажите, почему вы хотели бы связаться.

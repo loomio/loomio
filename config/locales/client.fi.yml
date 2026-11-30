@@ -1647,6 +1647,19 @@ fi:
     message_user: Viesti %{name}
     recent_activity: Viimeaikainen toiminta
     no_recent_activity: Ei viimeaikaista toimintaa
+    activity: Toiminta
+    activity_count: Ei viimeaikaista toimintaa | 1 viimeaikainen tapahtuma | %{count} viimeaikaista tapahtumaa
+    direct_threads: Suorat ketjut
+    direct_threads_subtitle: Yksityiset ketjut
+    threads_subtitle: Keskustelut & suorat ketjut
+    threads_count: Ei ketjuja | 1 ketju | %{count} ketjua
+    no_threads: Ei näytettäviä ketjuja.
+    no_matching_threads: Näitä suodattimia vastaavia ketjuja ei ole.
+    no_direct_threads_with_user: Ei vielä suoria ketjuja käyttäjän %{name} kanssa.
+    polls_subtitle: Kyselyt & ehdotukset
+    polls_count: Ei kyselyjä | 1 kysely | %{count} kyselyä
+    groups_count: Ei ryhmiä | 1 ryhmä | %{count} ryhmää
+    no_groups: Ei näytettäviä ryhmiä.
   contact_request_form:
     modal_title: Sähköposti %{name}
     message_placeholder: Esittele itsesi ja kerro, miksi haluat ottaa yhteyttä.

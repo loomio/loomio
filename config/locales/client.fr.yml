@@ -1682,6 +1682,19 @@ fr:
     message_user: Message %{name}
     recent_activity: Activité récente
     no_recent_activity: Aucune activité récente
+    activity: Activité
+    activity_count: Aucune activité récente | 1 élément récent | %{count} éléments récents
+    direct_threads: Fils directs
+    direct_threads_subtitle: Fils privés
+    threads_subtitle: Discussions & fils directs
+    threads_count: Aucun fil | 1 fil | %{count} fils
+    no_threads: Aucun fil à afficher.
+    no_matching_threads: Aucun fil ne correspond à ces filtres.
+    no_direct_threads_with_user: Aucun fil direct avec %{name} pour le moment.
+    polls_subtitle: Sondages & propositions
+    polls_count: Aucun sondage | 1 sondage | %{count} sondages
+    groups_count: Aucun groupe | 1 groupe | %{count} groupes
+    no_groups: Aucun groupe à afficher.
   contact_request_form:
     modal_title: Envoyer un courriel à %{name}
     message_placeholder: Présentez-vous et dites-nous pourquoi vous voulez entrer en relation.

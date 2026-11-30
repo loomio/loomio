@@ -661,4 +661,43 @@ class Api::V1::TopicsControllerTest < ActionController::TestCase
 
     assert_response :unauthorized
   end
+
+  test "index filters direct and authored threads by participant_id without leaking private threads" do
+    shared_direct = DiscussionService.create(
+      params: { title: "Shared direct", recipient_user_ids: [@user.id] },
+      actor: @admin
+    ).topic
+    other_direct = DiscussionService.create(
+      params: { title: "Other direct", recipient_user_ids: [@alien.id] },
+      actor: @admin
+    ).topic
+    unshared_direct = DiscussionService.create(
+      params: { title: "Unshared direct", recipient_user_ids: [@alien.id] },
+      actor: @user
+    ).topic
+    authored_group_topic = DiscussionService.create(
+      params: { title: "Admin group thread", group_id: @group.id },
+      actor: @admin
+    ).topic
+
+    sign_in @user
+
+    # Direct-only with @admin: only shared_direct
+    get :index, params: { direct: 1, participant_id: @admin.id }
+    assert_response :success
+    direct_ids = JSON.parse(response.body)['topics'].map { |t| t['id'] }
+    assert_includes direct_ids, shared_direct.id
+    refute_includes direct_ids, other_direct.id
+    refute_includes direct_ids, unshared_direct.id
+    refute_includes direct_ids, authored_group_topic.id
+
+    # All threads with @admin: includes shared_direct and authored_group_topic, never other_direct
+    get :index, params: { participant_id: @admin.id }
+    assert_response :success
+    all_ids = JSON.parse(response.body)['topics'].map { |t| t['id'] }
+    assert_includes all_ids, shared_direct.id
+    assert_includes all_ids, authored_group_topic.id
+    refute_includes all_ids, other_direct.id
+    refute_includes all_ids, unshared_direct.id
+  end
 end

@@ -201,6 +201,10 @@ class Api::V1::PollsController < Api::V1::RestfulController
   end
 
   def poll_group_ids
+    if params[:group_id].present?
+      group = Group.find_by(id: params[:group_id])
+      return group ? [group.id] : [-1]
+    end
     return [] if params[:group_key].blank?
     return [] unless group = Group.find_by(key: params[:group_key])
 

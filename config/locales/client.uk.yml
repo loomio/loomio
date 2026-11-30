@@ -1664,6 +1664,19 @@ uk:
     message_user: Повідомлення %{name}
     recent_activity: Нещодавня активність
     no_recent_activity: Немає нещодавньої активності
+    activity: Активність
+    activity_count: Немає нещодавньої активності | 1 нещодавня дія | %{count} нещодавніх дій
+    direct_threads: Прямі теми
+    direct_threads_subtitle: Приватні теми
+    threads_subtitle: Обговорення & прямі теми
+    threads_count: Немає тем | 1 тема | %{count} тем
+    no_threads: Немає тем для показу.
+    no_matching_threads: Жодна тема не відповідає цим фільтрам.
+    no_direct_threads_with_user: Ще немає прямих тем з %{name}.
+    polls_subtitle: Опитування & пропозиції
+    polls_count: Немає опитувань | 1 опитування | %{count} опитувань
+    groups_count: Немає груп | 1 група | %{count} груп
+    no_groups: Немає груп для показу.
   contact_request_form:
     modal_title: Написати листа %{name}
     message_placeholder: Представте себе та поясніть, чому ви хотіли б зв'язатися.

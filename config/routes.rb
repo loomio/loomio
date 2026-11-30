@@ -553,6 +553,7 @@ Rails.application.routes.draw do
   get 'u/undefined'                        => redirect('404.html')
   get 'u/anonymous'                        => redirect('404.html')
   get 'u/:username/'                       => 'users#show',                  as: :user
+  get 'u/:username/:section'               => 'users#show',                  constraints: { section: /threads|polls|groups/ }
 
   get '/login_tokens/:token'               => 'login_tokens#show',           as: :login_token
   get '/invitations/:token'                => 'memberships#show',            as: :membership

@@ -1647,6 +1647,19 @@ tr:
     message_user: Mesaj %{name}
     recent_activity: Son etkinlikler
     no_recent_activity: Son zamanlarda herhangi bir aktivite yok
+    activity: Etkinlik
+    activity_count: Son etkinlik yok | 1 son etkinlik | %{count} son etkinlik
+    direct_threads: Doğrudan ileti dizileri
+    direct_threads_subtitle: Özel ileti dizileri
+    threads_subtitle: Tartışmalar & doğrudan ileti dizileri
+    threads_count: İleti dizisi yok | 1 ileti dizisi | %{count} ileti dizisi
+    no_threads: Gösterilecek ileti dizisi yok.
+    no_matching_threads: Bu filtrelere uyan ileti dizisi yok.
+    no_direct_threads_with_user: "%{name} ile henüz doğrudan ileti dizisi yok."
+    polls_subtitle: Anketler & teklifler
+    polls_count: Anket yok | 1 anket | %{count} anket
+    groups_count: Grup yok | 1 grup | %{count} grup
+    no_groups: Gösterilecek grup yok.
   contact_request_form:
     modal_title: "%{name}'a e-posta gönderin"
     message_placeholder: Kendinizi tanıtın ve neden iletişim kurmak istediğinizi paylaşın.

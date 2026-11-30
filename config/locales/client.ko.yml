@@ -1830,6 +1830,19 @@ ko:
     online_field: '접속: %{value}'
     invited: "%{value}에 초대됨"
     message_user: "%{name}에게 메시지 보내기"
+    activity: 활동
+    activity_count: 최근 활동 없음 | 최근 활동 1건 | 최근 활동 %{count}건
+    direct_threads: 다이렉트 스레드
+    direct_threads_subtitle: 비공개 스레드
+    threads_subtitle: 토론 & 다이렉트 스레드
+    threads_count: 스레드 없음 | 스레드 1개 | 스레드 %{count}개
+    no_threads: 표시할 스레드가 없습니다.
+    no_matching_threads: 이 필터에 맞는 스레드가 없습니다.
+    no_direct_threads_with_user: 아직 %{name}와의 다이렉트 스레드가 없습니다.
+    polls_subtitle: 투표 & 제안
+    polls_count: 투표 없음 | 투표 1개 | 투표 %{count}개
+    groups_count: 그룹 없음 | 그룹 1개 | 그룹 %{count}개
+    no_groups: 표시할 그룹이 없습니다.
   contact_request_form:
     modal_title: "%{name}에게 이메일 보내기"
     message_placeholder: 자기소개와 연락하려는 이유를 적어 주세요.

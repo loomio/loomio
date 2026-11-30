@@ -1646,6 +1646,19 @@ ja:
     contact_user: "%{name} に連絡する"
     recent_activity: 最近の活動
     no_recent_activity: 最近アクティビティはありません
+    activity: 最近の活動
+    activity_count: 最近の活動はありません | 最近の活動1件 | 最近の活動%{count}件
+    direct_threads: ダイレクトスレッド
+    direct_threads_subtitle: 非公開のスレッド
+    threads_subtitle: ディスカッションとダイレクトスレッド
+    threads_count: スレッドはありません | スレッド1件 | スレッド%{count}件
+    no_threads: 表示するスレッドはありません。
+    no_matching_threads: この条件に合うスレッドはありません。
+    no_direct_threads_with_user: "%{name}とのダイレクトスレッドはまだありません。"
+    polls_subtitle: アンケートと提案
+    polls_count: アンケートはありません | アンケート1件 | アンケート%{count}件
+    groups_count: グループはありません | グループ1件 | グループ%{count}件
+    no_groups: 表示するグループはありません。
   contact_request_form:
     modal_title: メールアドレス %{name}
     message_placeholder: 自己紹介をして、連絡を取りたい理由を共有してください。

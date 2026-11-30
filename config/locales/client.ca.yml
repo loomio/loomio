@@ -1661,6 +1661,19 @@ ca:
     message_user: Envia un missatge a %{name}
     recent_activity: Activitat recent
     no_recent_activity: Sense activitat recent
+    activity: Activitat
+    activity_count: Sense activitat recent | 1 element recent | %{count} elements recents
+    direct_threads: Fils directes
+    direct_threads_subtitle: Fils privats
+    threads_subtitle: Discussions & fils directes
+    threads_count: Cap fil | 1 fil | %{count} fils
+    no_threads: No hi ha fils per mostrar.
+    no_matching_threads: Cap fil coincideix amb aquests filtres.
+    no_direct_threads_with_user: Encara no hi ha fils directes amb %{name}.
+    polls_subtitle: Enquestes & propostes
+    polls_count: Cap enquesta | 1 enquesta | %{count} enquestes
+    groups_count: Cap grup | 1 grup | %{count} grups
+    no_groups: No hi ha grups per mostrar.
   contact_request_form:
     modal_title: Envia un correu electrònic a %{name}
     message_placeholder: Presenteu-vos i compartiu per què voleu entrar en contacte.

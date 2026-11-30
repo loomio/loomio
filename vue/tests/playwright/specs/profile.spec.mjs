@@ -35,17 +35,20 @@ test.describe('a user page', () => {
     await expect(userPage(page)).toContainText('@jennifergrey');
     await expect(page.locator('.user-page__activity')).toContainText('What star sign are you?');
     await expect(page.locator('.user-page__activity')).not.toContainText('Jennifer Grey');
+    await page.locator('.user-cards__groups').click();
     await expect(groups(page)).toContainText('Dirty Dancing Shoes');
   });
 
   test('shows secret groups to other members', async ({ page }) => {
     await page.goto('/dev/setup_profile_with_group_visible_to_members');
+    await page.locator('.user-cards__groups').click();
     await expect(groups(page)).toContainText('Secret Dirty Dancing Shoes');
   });
 
   test('hides secret groups from visitors', async ({ page }) => {
     await page.goto('/dev/setup_restricted_profile');
     await expect(userPage(page)).toBeVisible();
+    await page.locator('.user-cards__groups').click();
     await expect(groups(page)).not.toContainText('Secret Dirty Dancing Shoes');
   });
 });

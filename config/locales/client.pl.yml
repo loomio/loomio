@@ -1661,6 +1661,19 @@ pl:
     message_user: Wyślij wiadomość do %{name}
     recent_activity: Ostatnia aktywność
     no_recent_activity: Brak ostatniej aktywności
+    activity: Aktywność
+    activity_count: Brak ostatniej aktywności | 1 ostatni wpis | %{count} ostatnich wpisów
+    direct_threads: Bezpośrednie wątki
+    direct_threads_subtitle: Prywatne wątki
+    threads_subtitle: Dyskusje i bezpośrednie wątki
+    threads_count: Brak wątków | 1 wątek | %{count} wątków
+    no_threads: Brak wątków do wyświetlenia.
+    no_matching_threads: Żaden wątek nie pasuje do tych filtrów.
+    no_direct_threads_with_user: Nie ma jeszcze bezpośrednich wątków z %{name}.
+    polls_subtitle: Ankiety i propozycje
+    polls_count: Brak ankiet | 1 ankieta | %{count} ankiet
+    groups_count: Brak grup | 1 grupa | %{count} grup
+    no_groups: Brak grup do wyświetlenia.
   contact_request_form:
     modal_title: Wyślij wiadomość e-mail do %{name}
     message_placeholder: Przedstaw się i powiedz, dlaczego chcesz nawiązać kontakt.

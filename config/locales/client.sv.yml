@@ -1655,6 +1655,19 @@ sv:
     message_user: Meddelande %{name}
     recent_activity: Senaste aktivitet
     no_recent_activity: Ingen aktivitet nyligen
+    activity: Aktivitet
+    activity_count: Ingen aktivitet nyligen | 1 ny aktivitet | %{count} nya aktiviteter
+    direct_threads: Direkta trådar
+    direct_threads_subtitle: Privata trådar
+    threads_subtitle: Diskussioner & direkta trådar
+    threads_count: Inga trådar | 1 tråd | %{count} trådar
+    no_threads: Inga trådar att visa.
+    no_matching_threads: Inga trådar matchar dessa filter.
+    no_direct_threads_with_user: Inga direkta trådar med %{name} än.
+    polls_subtitle: Omröstningar & förslag
+    polls_count: Inga omröstningar | 1 omröstning | %{count} omröstningar
+    groups_count: Inga grupper | 1 grupp | %{count} grupper
+    no_groups: Inga grupper att visa.
   contact_request_form:
     modal_title: E-posta %{name}
     message_placeholder: Presentera dig själv och berätta varför du vill ta kontakt.

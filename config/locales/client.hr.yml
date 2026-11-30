@@ -1649,6 +1649,19 @@ hr:
     message_user: Pošalji poruku %{name}
     recent_activity: Nedavna aktivnost
     no_recent_activity: Nema nedavnih aktivnosti
+    activity: Aktivnost
+    activity_count: Nema nedavnih aktivnosti | 1 nedavna stavka | %{count} nedavnih stavki
+    direct_threads: Izravne niti
+    direct_threads_subtitle: Privatne niti
+    threads_subtitle: Rasprave & izravne niti
+    threads_count: Nema niti | 1 nit | %{count} niti
+    no_threads: Nema niti za prikaz.
+    no_matching_threads: Nijedna nit ne odgovara ovim filtrima.
+    no_direct_threads_with_user: Još nema izravnih niti s %{name}.
+    polls_subtitle: Ankete & prijedlozi
+    polls_count: Nema anketa | 1 anketa | %{count} anketa
+    groups_count: Nema grupa | 1 grupa | %{count} grupa
+    no_groups: Nema grupa za prikaz.
   contact_request_form:
     modal_title: Email %{name}
     message_placeholder: Predstavite se i recite zašto želite uspostaviti kontakt.

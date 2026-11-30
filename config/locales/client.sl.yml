@@ -1647,6 +1647,19 @@ sl:
     message_user: Sporočilo %{name}
     recent_activity: Nedavna dejavnost
     no_recent_activity: Ni nedavne dejavnosti
+    activity: Dejavnost
+    activity_count: Ni nedavne dejavnosti | 1 nedavni vnos | %{count} nedavnih vnosov
+    direct_threads: Neposredne niti
+    direct_threads_subtitle: Zasebne niti
+    threads_subtitle: Razprave & neposredne niti
+    threads_count: Ni niti | 1 nit | %{count} niti
+    no_threads: Ni niti za prikaz.
+    no_matching_threads: Nobena nit ne ustreza tem filtrom.
+    no_direct_threads_with_user: Z osebo %{name} še ni neposrednih niti.
+    polls_subtitle: Ankete & predlogi
+    polls_count: Ni anket | 1 anketa | %{count} anket
+    groups_count: Ni skupin | 1 skupina | %{count} skupin
+    no_groups: Ni skupin za prikaz.
   contact_request_form:
     modal_title: E-pošta %{name}
     message_placeholder: Predstavite se in povejte, zakaj želite vzpostaviti stik.

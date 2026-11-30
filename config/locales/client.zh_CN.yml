@@ -1727,6 +1727,19 @@ zh_CN:
     message_user: 消息 %{name}
     recent_activity: 近期活动
     no_recent_activity: 近期无活动
+    activity: 活动
+    activity_count: 近期无活动 | 1 项近期活动 | %{count} 项近期活动
+    direct_threads: 私人帖子
+    direct_threads_subtitle: 私人帖子
+    threads_subtitle: 讨论与私人帖子
+    threads_count: 无帖子 | 1 个帖子 | %{count} 个帖子
+    no_threads: 暂无帖子可显示。
+    no_matching_threads: 没有符合筛选条件的帖子。
+    no_direct_threads_with_user: 尚未与 %{name} 建立私人帖子。
+    polls_subtitle: 投票与提案
+    polls_count: 无投票 | 1 个投票 | %{count} 个投票
+    groups_count: 无群组 | 1 个群组 | %{count} 个群组
+    no_groups: 暂无群组可显示。
   contact_request_form:
     modal_title: 电子邮件 %{name}
     message_placeholder: 请先自我介绍，并说明您希望联系的原因。

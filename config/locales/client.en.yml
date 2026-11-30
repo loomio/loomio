@@ -1965,8 +1965,21 @@ en:
     set_user_name: Set user name
   user_page:
     contact_user: Contact %{name}
+    activity: Activity
+    activity_count: "No recent activity | 1 recent item | %{count} recent items"
     recent_activity: Recent activity
     no_recent_activity: No recent activity
+    direct_threads: Direct threads
+    direct_threads_subtitle: Private threads
+    threads_subtitle: Discussions & direct threads
+    threads_count: "No threads | 1 thread | %{count} threads"
+    no_threads: No threads to display.
+    no_matching_threads: No threads match these filters.
+    no_direct_threads_with_user: "No direct threads with %{name} yet."
+    polls_subtitle: Polls & proposals
+    polls_count: "No polls | 1 poll | %{count} polls"
+    groups_count: "No groups | 1 group | %{count} groups"
+    no_groups: No groups to display.
     location_field: 'Location: %{value}'
     locale_field: 'Language: %{value}'
     online_field: 'Online: %{value}'

@@ -1664,6 +1664,19 @@ zh_TW:
     message_user: 訊息 %{name}
     recent_activity: 近期活動
     no_recent_activity: 近期無活動
+    activity: 活動
+    activity_count: 近期無活動 | 1 項近期活動 | %{count} 項近期活動
+    direct_threads: 私人對話串
+    direct_threads_subtitle: 私人對話串
+    threads_subtitle: 討論與私人對話串
+    threads_count: 無對話串 | 1 個對話串 | %{count} 個對話串
+    no_threads: 沒有可顯示的對話串。
+    no_matching_threads: 沒有符合篩選條件的對話串。
+    no_direct_threads_with_user: 尚無與 %{name} 的私人對話串。
+    polls_subtitle: 投票與提案
+    polls_count: 無投票 | 1 項投票 | %{count} 項投票
+    groups_count: 無群組 | 1 個群組 | %{count} 個群組
+    no_groups: 沒有可顯示的群組。
   contact_request_form:
     modal_title: 電子郵件 %{name}
     message_placeholder: 自我介紹並分享為什麼您想要加入聯絡人。

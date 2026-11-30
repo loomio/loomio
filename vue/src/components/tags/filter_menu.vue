@@ -6,9 +6,13 @@ import { useI18n } from 'vue-i18n';
 import { uniqBy } from 'lodash-es';
 import { mdiMagnify } from '@mdi/js';
 
-const { group, selectedTag } = defineProps({
+const { group, groups, selectedTag } = defineProps({
   group: {
     type: Object,
+    default: null
+  },
+  groups: {
+    type: Array,
     default: null
   },
   selectedTag: String
@@ -27,7 +31,7 @@ watch(open, isOpen => {
 const groupTags = computed(() => {
   const tags = group
     ? group.tags().slice()
-    : uniqBy(Session.user().groups().flatMap(g => g.tags()), 'name');
+    : uniqBy((groups || Session.user().groups()).flatMap(g => g.tags()), 'name');
   return tags.sort((a, b) => a.name.localeCompare(b.name));
 });
 

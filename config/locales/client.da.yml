@@ -1657,6 +1657,19 @@ da:
     message_user: Besked %{name}
     recent_activity: Seneste aktivitet
     no_recent_activity: Ingen nylig aktivitet
+    activity: Aktivitet
+    activity_count: Ingen nylig aktivitet | 1 nylig aktivitet | %{count} nylige aktiviteter
+    direct_threads: Direkte tråde
+    direct_threads_subtitle: Private tråde
+    threads_subtitle: Diskussioner & direkte tråde
+    threads_count: Ingen tråde | 1 tråd | %{count} tråde
+    no_threads: Ingen tråde at vise.
+    no_matching_threads: Ingen tråde matcher disse filtre.
+    no_direct_threads_with_user: Ingen direkte tråde med %{name} endnu.
+    polls_subtitle: Afstemninger & forslag
+    polls_count: Ingen afstemninger | 1 afstemning | %{count} afstemninger
+    groups_count: Ingen grupper | 1 gruppe | %{count} grupper
+    no_groups: Ingen grupper at vise.
   contact_request_form:
     modal_title: E-mail %{name}
     message_placeholder: Præsentér dig selv og del, hvorfor du gerne vil i kontakt.

@@ -1748,6 +1748,19 @@ be:
     message_user: Паведамленне %{name}
     recent_activity: Нядаўняя актыўнасць
     no_recent_activity: Няма нядаўняй актыўнасці
+    activity: Актыўнасць
+    activity_count: Няма нядаўняй актыўнасці | 1 нядаўні запіс | %{count} нядаўніх запісаў
+    direct_threads: Прамыя тэмы
+    direct_threads_subtitle: Прыватныя тэмы
+    threads_subtitle: Абмеркаванні & прамыя тэмы
+    threads_count: Няма тэм | 1 тэма | %{count} тэм
+    no_threads: Няма тэм для паказу.
+    no_matching_threads: Няма тэм, якія адпавядаюць гэтым фільтрам.
+    no_direct_threads_with_user: Пакуль няма прамых тэм з %{name}.
+    polls_subtitle: Апытанні & прапановы
+    polls_count: Няма апытанняў | 1 апытанне | %{count} апытанняў
+    groups_count: Няма груп | 1 група | %{count} груп
+    no_groups: Няма груп для паказу.
   contact_request_form:
     modal_title: Электронная пошта %{name}
     message_placeholder: Прадстаўцеся і раскажыце, чаму вы хочаце звязацца.
