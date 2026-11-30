@@ -490,4 +490,29 @@ class Api::V1::SearchControllerTest < ActionController::TestCase
     results = JSON.parse(response.body).fetch('search_results')
     assert results.any? { |record| record['searchable_type'] == 'Discussion' && record['searchable_id'] == direct.id }
   end
+
+  test "escapes HTML in exact and fuzzy search highlights while bolding matched terms" do
+    @discussion.update!(title: '<img src=x onerror="alert(1)" democracia', description: '')
+    @discussion.update_pg_search_document
+
+    sign_in @user
+
+    # Exact search
+    get :index, params: { query: 'democracia' }
+    assert_response :success
+    exact = JSON.parse(response.body).fetch('search_results').find { |r| r['searchable_type'] == 'Discussion' && r['searchable_id'] == @discussion.id }
+    assert exact, "expected discussion in exact search results"
+    refute_includes exact['highlight'], '<img'
+    assert_includes exact['highlight'], '&lt;img src=x onerror=&quot;alert(1)&quot;'
+    assert_includes exact['highlight'], '<b>democracia</b>'
+
+    # Fuzzy search
+    get :index, params: { query: 'democracai' }
+    assert_response :success
+    fuzzy = JSON.parse(response.body).fetch('search_results').find { |r| r['searchable_type'] == 'Discussion' && r['searchable_id'] == @discussion.id }
+    assert fuzzy, "expected discussion in fuzzy search results"
+    refute_includes fuzzy['highlight'], '<img'
+    assert_includes fuzzy['highlight'], '&lt;img src=x onerror=&quot;alert(1)&quot;'
+    assert_includes fuzzy['highlight'], '<b>democracia</b>'
+  end
 end
