@@ -5,8 +5,8 @@ class HourlyTaskJobTest < ActiveSupport::TestCase
     cleanup_before = ENV.delete("LOOMIO_DELETE_ORPHAN_USERS_AFTER_X_DAYS")
     retention_before = ENV.delete("LOOMIO_SESSION_RETENTION_DAYS")
     freeze_time do
-      expired = users(:user).sessions.create!(created_at: 90.days.ago, revoked_at: 60.days.ago)
-      retained = users(:user).sessions.create!(created_at: 90.days.ago, revoked_at: 1.day.ago)
+      expired = users(:user).sessions.create!(created_at: 100.days.ago, revoked_at: 90.days.ago)
+      retained = users(:user).sessions.create!(created_at: 100.days.ago, revoked_at: 1.day.ago)
 
       HourlyTaskJob.perform_now
 

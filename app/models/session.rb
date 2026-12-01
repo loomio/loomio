@@ -20,7 +20,7 @@ class Session < ApplicationRecord
   end
 
   def self.retention_days
-    days = Integer(ENV.fetch("LOOMIO_SESSION_RETENTION_DAYS", 60))
+    days = Integer(ENV.fetch("LOOMIO_SESSION_RETENTION_DAYS", 90))
     raise ArgumentError, "LOOMIO_SESSION_RETENTION_DAYS must be nonnegative" if days.negative?
 
     days

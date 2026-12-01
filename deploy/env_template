@@ -174,7 +174,7 @@ LOOMIO_DELETE_ORPHAN_USERS_AFTER_X_DAYS=90
 
 # Keep revoked session rows for 60 days after logout; they cannot authenticate.
 # Set to 0 to purge revoked sessions on the next hourly cleanup.
-# LOOMIO_SESSION_RETENTION_DAYS=60
+# LOOMIO_SESSION_RETENTION_DAYS=90
 
 # Plausible metrics
 # PLAUSIBLE_SRC=https://plausible.io
