@@ -1536,7 +1536,7 @@ zh_TW:
     body: |
       <p>
       您可以在任何時候下載一份您群組資料的副本。
-      <a href="https://help.loomio.org/en/user_manual/groups/data_export/">更多資訊。</a>
+      <a href="/docs/en/user_manual/groups/data_export/">更多資訊。</a>
       </p>
       <p>
       這可能需要一些時間才能完成，取決於您群組的大小。

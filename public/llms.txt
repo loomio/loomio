@@ -36,7 +36,7 @@ Server API operations can be destructive. Consult the server API documentation b
 
 ## Product guidance
 
-- [Loomio Help](https://help.loomio.com/)
+- [Loomio Help](/docs/en/)
 
 Use Loomio Help to understand product concepts, terminology and recommended workflows. Use the API documentation as the authority for authentication, permissions, parameters, request
 behaviour and response formats.

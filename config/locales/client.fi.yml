@@ -1524,7 +1524,7 @@ fi:
     non_members_can_start_discussions_help: Salli muiden kuin jäsenten aloittaa keskustelun jostakin tämän ryhmän mallista
   group_export_modal:
     title: Vie ryhmätiedot
-    body: <p>Voit ladata kopion ryhmäsi tiedoista milloin tahansa. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Lue lisää.</a></p><p> Suorittaminen kestää muutaman minuutin ryhmäsi koosta riippuen. Kun se on valmis, saat sähköpostin, jossa on linkki tiedoston lataamiseen.</p>
+    body: <p>Voit ladata kopion ryhmäsi tiedoista milloin tahansa. <a href="/docs/en/user_manual/groups/data_export/">Lue lisää.</a></p><p> Suorittaminen kestää muutaman minuutin ryhmäsi koosta riippuen. Kun se on valmis, saat sähköpostin, jossa on linkki tiedoston lataamiseen.</p>
     submit: Aloita vienti
     flash: Ryhmätietojen vienti aloitettu
   membership_requests_card:

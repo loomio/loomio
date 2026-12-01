@@ -1534,7 +1534,7 @@ da:
     non_members_can_start_discussions_help: Tillad ikke-medlemmer at starte en diskussion fra en af denne gruppes skabeloner
   group_export_modal:
     title: Eksporter gruppedata
-    body: <p>Du kan til enhver tid downloade en kopi af din gruppes data. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Find ud af mere.</a></p><p> Det tager et par minutter at gennemføre, afhængigt af størrelsen på din gruppe. Når den er klar, modtager du en e-mail med et link til at downloade filen.</p>
+    body: <p>Du kan til enhver tid downloade en kopi af din gruppes data. <a href="/docs/en/user_manual/groups/data_export/">Find ud af mere.</a></p><p> Det tager et par minutter at gennemføre, afhængigt af størrelsen på din gruppe. Når den er klar, modtager du en e-mail med et link til at downloade filen.</p>
     submit: Start eksport
     flash: Eksport af gruppedata startede
   membership_requests_card:

@@ -1542,7 +1542,7 @@ es:
     body: |
       <p>
       Puedes descargar una copia de los datos de tu grupo en cualquier momento
-      <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Descubre más.</a>
+      <a href="/docs/en/user_manual/groups/data_export/">Descubre más.</a>
       </p>
       <p>
       Se demora unos minutos para completar, dependiendo del tamaño de tu grupo.

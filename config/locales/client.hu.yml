@@ -1530,7 +1530,7 @@ hu:
     non_members_can_start_discussions_help: Engedélyezze a nem tagok számára, hogy beszélgetést indítsanak a csoport egyik sablonjából
   group_export_modal:
     title: Csoport adatok letöltése
-    body: <p>A csoport adatainak másolatát bármikor letöltheti. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Tudj meg többet.</a></p><p> A kitöltése a csoport méretétől függően néhány percet vesz igénybe. Ha készen áll, e-mailben kap egy linket a fájl letöltéséhez.</p>
+    body: <p>A csoport adatainak másolatát bármikor letöltheti. <a href="/docs/en/user_manual/groups/data_export/">Tudj meg többet.</a></p><p> A kitöltése a csoport méretétől függően néhány percet vesz igénybe. Ha készen áll, e-mailben kap egy linket a fájl letöltéséhez.</p>
     submit: Letöltés indítása
     flash: A csoport adatok exportálása megkezdődött
   membership_requests_card:

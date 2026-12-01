@@ -1533,7 +1533,7 @@ nl_NL:
     body: |
       <p>
       Je kan op ieder moment een kopie van je groepsdata downloaden.
-      <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Meer te weten komen.</a>
+      <a href="/docs/en/user_manual/groups/data_export/">Meer te weten komen.</a>
       </p>
       <p>
       Het duurt enkele minuten om te vervolledigen, afhankelijk van de grootte van je groep.

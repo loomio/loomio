@@ -1533,7 +1533,7 @@ pl:
     body: |
       <p>
       Możesz pobrać kopię danych swojej grupy w dowolnym momencie.
-      <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Dowiedz się więcej.</a>
+      <a href="/docs/en/user_manual/groups/data_export/">Dowiedz się więcej.</a>
       </p>
       <p>
       Wykonanie zajmuje kilka minut, w zależności od liczebności grupy.

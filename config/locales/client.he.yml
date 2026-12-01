@@ -1531,7 +1531,7 @@ he:
     body: |
       <p>
       אתה מוזמן להוריד עותק של תוכן הקבוצה בכל זמן.
-      <a href="https://help.loomio.org/en/user_manual/groups/data_export/">פרטים נוספים.</a>
+      <a href="/docs/en/user_manual/groups/data_export/">פרטים נוספים.</a>
       </p>
       <p>
       לוקח כמה דקות להוריד, תלוי בגודל הקבוצה.

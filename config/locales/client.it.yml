@@ -1550,7 +1550,7 @@ it:
     non_members_can_start_discussions_help: Consenti ai non membri di avviare una discussione utilizzando uno dei modelli di questo gruppo.
   group_export_modal:
     title: Esporta i dati del gruppo
-    body: <p>Puoi scaricare una copia dei dati del tuo gruppo in qualsiasi momento. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Scopri di più.</a></p><p> Il completamento richiede alcuni minuti, a seconda delle dimensioni del gruppo. Quando sarà pronto riceverai un'e-mail con un link per scaricare il file.</p>
+    body: <p>Puoi scaricare una copia dei dati del tuo gruppo in qualsiasi momento. <a href="/docs/en/user_manual/groups/data_export/">Scopri di più.</a></p><p> Il completamento richiede alcuni minuti, a seconda delle dimensioni del gruppo. Quando sarà pronto riceverai un'e-mail con un link per scaricare il file.</p>
     submit: Inizia l'esportazione
     flash: Esportazione dati di gruppo avviata
   membership_requests_card:

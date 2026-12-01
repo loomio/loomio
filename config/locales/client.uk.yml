@@ -1536,7 +1536,7 @@ uk:
     body: |
       <p>
       У будь-який час ви можете завантажити копію даних групи.
-      <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Дізнатись більше.</a>
+      <a href="/docs/en/user_manual/groups/data_export/">Дізнатись більше.</a>
       </p>
       <p>
       На це потрібно декілька хвилин, в залежності від розміру вашої групи.

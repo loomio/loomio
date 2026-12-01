@@ -1533,7 +1533,7 @@ ca:
     body: |
       <p>
       Podeu descarregar una còpia de les dades del grup en qualsevol moment.
-      <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Més informació.</a>
+      <a href="/docs/en/user_manual/groups/data_export/">Més informació.</a>
       </p>
       <p>
       Tardarà uns minuts a completar-se, depenent de la mida del grup.

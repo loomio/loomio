@@ -1554,7 +1554,7 @@ pt_BR:
     body: |
       <p>
       Você pode baixar uma cópia dos dados do grupo a qualquer momento.
-      <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Descubra mais.</a>
+      <a href="/docs/en/user_manual/groups/data_export/">Descubra mais.</a>
       </p>
       <p>
       Isso demora alguns minutos para completar, dependendo do tamanho do grupo.
