@@ -70,7 +70,28 @@
 html {
   color: var(--foreground);
   font-family: "Roboto", sans-serif;
-  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @supports (interpolate-size: allow-keywords) {
+    .sidebar details {
+      interpolate-size: allow-keywords;
+    }
+
+    .sidebar details::details-content {
+      block-size: 0;
+      overflow: clip;
+      transition: block-size 180ms ease, content-visibility 180ms allow-discrete;
+    }
+
+    .sidebar details[open]::details-content {
+      block-size: auto;
+    }
+  }
 }
 
 body {
@@ -95,8 +116,10 @@ a:hover {
   bottom: 0;
   inset-inline-start: 0;
   overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 18px 22px 40px;
   position: fixed;
+  scrollbar-gutter: stable;
   top: 0;
   width: var(--sidebar-width);
   z-index: 20;
@@ -306,6 +329,7 @@ main h1 {
   font-size: 2.15rem;
   line-height: 1.2;
   margin-top: 0;
+  text-wrap: balance;
 }
 
 main h2,
@@ -313,6 +337,11 @@ main h3,
 main h4 {
   line-height: 1.3;
   margin-top: 2em;
+  text-wrap: balance;
+}
+
+main p {
+  text-wrap: pretty;
 }
 
 .heading-anchor,
@@ -493,8 +522,10 @@ thead {
   inset-block: 0;
   inset-inline-end: 0;
   overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 18px 20px;
   position: fixed;
+  scrollbar-gutter: stable;
   width: var(--toc-width);
 }
 
@@ -589,8 +620,13 @@ thead {
   .sidebar {
     box-shadow: 4px 0 16px rgba(0, 0, 0, 0.16);
     transform: translateX(-105%);
-    transition: transform 160ms ease;
     width: min(var(--sidebar-width), 86vw);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .sidebar {
+      transition: transform 160ms ease;
+    }
   }
 
   .navigation-open .sidebar {

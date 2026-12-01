@@ -75,8 +75,7 @@ export default {
 <template lang="pug">
 v-card.auth-signin-form(
   :title="$t('auth_form.welcome_back', { name: user.name })"
-  v-submit-on-mod-enter="submit"
-  @keydown.enter.exact="submit()")
+  v-submit-on-mod-enter.enter="submit")
   template(v-slot:append)
     auth-back-button(@click='user.authForm = null')
 

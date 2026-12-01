@@ -15,6 +15,11 @@ const supported = AuthService.passkeysSupported();
 const load = async () => {
   const data = await AuthService.passkeyCredentials();
   credentials.value = data.passkey_credentials || [];
+  await AuthService.syncAcceptedPasskeys({
+    rpId: data.rp_id,
+    userId: data.user_id,
+    credentials: credentials.value
+  });
 };
 
 // The browser can retain its profile after the server session expires. Clear

@@ -9,6 +9,7 @@ import { I18n } from '@/i18n';
 import {pickBy, camelCase, mapKeys, pick, keys} from 'lodash-es';
 import RestfulClient from '@/shared/record_store/restful_client';
 import { passkeyPlatformName } from '@/shared/helpers/passkey_name.mjs';
+import { syncAcceptedPasskeys } from '@/shared/helpers/passkey_signal.mjs';
 import * as Sentry from '@sentry/vue';
 
 const passkeys = new RestfulClient('passkey_credentials');
@@ -85,6 +86,10 @@ export default new class AuthService {
 
   passkeyCredentials() {
     return passkeys.get('');
+  }
+
+  syncAcceptedPasskeys(options) {
+    return syncAcceptedPasskeys(options);
   }
 
   removePasskey(id) {

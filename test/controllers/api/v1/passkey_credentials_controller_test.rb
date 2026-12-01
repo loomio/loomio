@@ -398,7 +398,7 @@ class Api::V1::PasskeyCredentialsControllerTest < ActionController::TestCase
     assert PasskeyCredential.exists?(passkey.id)
   end
 
-  test "index returns only safe metadata for the current user's credentials" do
+  test "index returns only safe metadata and signal sync fields for the current user's credentials" do
     passkey = register_passkey
     other_user = User.create!(email: "passkey-list-other@example.com", email_verified: true, name: "Other")
     other_user.update!(webauthn_id: WebAuthn.generate_user_id)
@@ -408,10 +408,16 @@ class Api::V1::PasskeyCredentialsControllerTest < ActionController::TestCase
 
     assert_response :success
     body = response.body
+    json = response.parsed_body
+    assert_equal "test.host", json["rp_id"]
+    assert_equal @user.webauthn_id, json["user_id"]
+    assert_equal [passkey.external_id], json["passkey_credentials"].map { |cred| cred["external_id"] }
     assert_includes body, passkey.name
     assert_not_includes body, other.name
+    assert_not_includes body, other.external_id
+    assert_not_includes body, other_user.webauthn_id
     assert_not_includes body, passkey.public_key
-    assert_not_includes body, passkey.user_handle
+    assert_not_includes body, "sign_count"
   end
 
   test "an expired challenge cannot authenticate" do

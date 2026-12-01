@@ -5,9 +5,12 @@ class Api::V1::PasskeyCredentialsController < Api::V1::RestfulController
 
   def index
     render json: {
+      rp_id: relying_party.id,
+      user_id: current_user.webauthn_id,
       passkey_credentials: current_user.passkey_credentials.order(created_at: :asc).map do |credential|
         {
           id: credential.id,
+          external_id: credential.external_id,
           name: credential.name,
           created_at: credential.created_at,
           last_used_at: credential.last_used_at

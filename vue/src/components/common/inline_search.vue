@@ -108,8 +108,8 @@ onBeforeUnmount(clearTimer);
     rounded="pill"
     hide-details
     single-line
+    v-submit-on-mod-enter.enter="submitNow"
     @update:model-value="onInput"
-    @keydown.enter.prevent="submitNow"
     @keydown.esc.prevent="clearAndClose"
     @blur="onBlur"
   )

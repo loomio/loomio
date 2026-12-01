@@ -318,7 +318,7 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
           inputmode="decimal"
           :label="t('poll_common_form.vote_weight_for', {name: weightUser.nameOrEmail()})"
           :error="!voteWeightValid(weightValue)"
-          @keydown.enter.prevent="saveWeight")
+          v-submit-on-mod-enter.enter="saveWeight")
       v-card-actions
         v-spacer
         v-btn(variant="text" :disabled="weightsSaving" @click="weightDialog = false") {{ t('common.action.cancel') }}

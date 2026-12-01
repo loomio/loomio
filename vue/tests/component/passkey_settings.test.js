@@ -7,6 +7,7 @@ const mocks = vi.hoisted(() => ({
   list: vi.fn(),
   create: vi.fn(),
   remove: vi.fn(),
+  sync: vi.fn(),
   success: vi.fn(),
   error: vi.fn(),
   emit: vi.fn(),
@@ -20,7 +21,8 @@ vi.mock('@/shared/services/auth_service', () => ({default: {
   suggestedPasskeyName: () => 'Browser passkey',
   passkeyCredentials: mocks.list,
   createPasskey: mocks.create,
-  removePasskey: mocks.remove
+  removePasskey: mocks.remove,
+  syncAcceptedPasskeys: mocks.sync
 }}));
 vi.mock('@/shared/services/flash', () => ({default: {success: mocks.success, error: mocks.error}}));
 vi.mock('@/shared/services/event_bus', () => ({default: {$emit: mocks.emit, $on: mocks.on, $off: mocks.off}}));
@@ -28,7 +30,12 @@ vi.mock('@/shared/helpers/format_time', () => ({approximate: () => 'today'}));
 
 import PasskeySettings from '@/components/profile/passkey_settings.vue';
 
-const credential = {id: 12, name: 'My passkey', created_at: '2026-10-01T00:00:00Z'};
+const credential = {id: 12, external_id: 'dGVzdC1jcmVkLTE', name: 'My passkey', created_at: '2026-10-01T00:00:00Z'};
+const listResponse = (credentials = [credential]) => ({
+  rp_id: 'loomio.example',
+  user_id: 'dGVzdC11c2VyLTE',
+  passkey_credentials: credentials
+});
 const unauthorized = () => Object.assign(new Error('Sign in required'), {status: 401});
 
 describe('passkey settings', () => {
@@ -38,7 +45,7 @@ describe('passkey settings', () => {
   beforeEach(() => {
     vi.resetAllMocks();
     mocks.supported = true;
-    mocks.list.mockResolvedValue({passkey_credentials: [credential]});
+    mocks.list.mockResolvedValue(listResponse());
     vi.stubGlobal('ResizeObserver', class { observe() {} unobserve() {} disconnect() {} });
     vi.stubGlobal('visualViewport', undefined);
     vi.stubGlobal('matchMedia', () => ({matches: false, addEventListener() {}, removeEventListener() {}}));
@@ -163,7 +170,7 @@ describe('passkey settings', () => {
 
     expect(mocks.create).toHaveBeenCalledWith('Laptop');
     expect(mocks.success).toHaveBeenCalledWith('passkey_settings.added');
-    mocks.list.mockResolvedValue({passkey_credentials: []});
+    mocks.list.mockResolvedValue(listResponse([]));
     await wrapper.find('.passkey-settings__remove').trigger('click');
     await flushPromises();
 
@@ -171,6 +178,16 @@ describe('passkey settings', () => {
     expect(mocks.success).toHaveBeenCalledWith('passkey_settings.removed');
     expect(wrapper.text()).toContain('passkey_settings.none');
     expect(mocks.list).toHaveBeenCalledTimes(3);
+    expect(mocks.sync).toHaveBeenNthCalledWith(1, {
+      rpId: 'loomio.example',
+      userId: 'dGVzdC11c2VyLTE',
+      credentials: [credential]
+    });
+    expect(mocks.sync).toHaveBeenLastCalledWith({
+      rpId: 'loomio.example',
+      userId: 'dGVzdC11c2VyLTE',
+      credentials: []
+    });
   });
 
   it('shows recent-authentication errors without changing or hiding credentials', async () => {
