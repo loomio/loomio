@@ -8,7 +8,7 @@ class MembershipAbilityContractTest < ActiveSupport::TestCase
   include AbilityContractHelper
 
   ACTIONS = %i[update resend destroy].freeze
-  MEMBERSHIP_ROLES = (ROLES + %i[member]).freeze
+  MEMBERSHIP_ROLES = (ROLES + %i[member server_admin]).freeze
 
   test "writes the membership ability contract for the client" do
     cases = travel_to(CONTRACT_TIME) do

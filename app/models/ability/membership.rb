@@ -33,11 +33,9 @@ module Ability::Membership
     end
 
     can [:remove_admin, :revoke, :destroy], ::Membership do |membership|
-      user.is_admin || (
-        (membership.user == user ||
+      membership.user == user ||
         user_is_admin_of?(membership.group_id) ||
-        (membership.inviter == user && !membership.accepted_at?))
-      )
+        (membership.inviter == user && !membership.accepted_at?)
     end
   end
 end

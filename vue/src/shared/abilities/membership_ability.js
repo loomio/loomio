@@ -15,7 +15,7 @@ export default {
   // Members can leave, admins can remove anyone, and inviters can cancel a
   // pending invitation they sent.
   canDestroy(membership) {
-    return !!Session.user().isAdmin || (membership.userId === Session.userId) ||
+    return (membership.userId === Session.userId) ||
       membership.group().adminsInclude(Session.user()) ||
       (membership.inviterId === Session.userId && !membership.acceptedAt);
   }

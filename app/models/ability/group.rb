@@ -36,7 +36,7 @@ module Ability::Group
     end
 
     can :destroy, ::Group do |group|
-      user.is_admin? || group.admins.exists?(user.id)
+      group.admins.exists?(user.id)
     end
 
     can [:members_autocomplete,
@@ -60,11 +60,8 @@ module Ability::Group
          :invite_people,
          :announce,
          :manage_membership_requests], ::Group do |group|
-      user.is_admin ||
-      (
-        ((group.members_can_add_members? && group.members.exists?(user.id)) ||
-         group.admins.exists?(user.id))
-      )
+      (group.members_can_add_members? && group.members.exists?(user.id)) ||
+        group.admins.exists?(user.id)
     end
 
     can [:notify], ::Group do |group|

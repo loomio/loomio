@@ -9,7 +9,7 @@ class GroupAbilityContractTest < ActiveSupport::TestCase
   ACTIONS = %i[show see_private_content update destroy set_volume add_members add_guests
                manage_membership_requests notify add_subgroup join].freeze
   GROUPS = %i[group subgroup parent_join_subgroup].freeze
-  GROUP_ROLES = (ROLES + %i[subgroup_user]).freeze
+  GROUP_ROLES = (ROLES + %i[subgroup_user server_admin]).freeze
   GROUP_FIELDS = %i[parent_id discarded_at is_visible_to_public is_visible_to_parent_members membership_granted_upon
                     members_can_add_members members_can_add_guests members_can_announce members_can_create_subgroups].freeze
   SETTINGS = {

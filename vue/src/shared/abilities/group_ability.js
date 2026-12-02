@@ -3,8 +3,7 @@ import Session from '@/shared/services/session';
 
 // Mirrors the server's Ability::Group, and MembershipRequest :create, using the
 // raw state the client receives. test/contracts/group_ability_contract_test.rb
-// checks these rules. Server admins manage any group's membership.
-const isServerAdmin = () => !!Session.user().isAdmin;
+// checks these rules.
 
 export default {
   // Starting a new top-level group.
@@ -29,7 +28,7 @@ export default {
   },
 
   canDestroy(group) {
-    return isServerAdmin() || group.adminsInclude(Session.user());
+    return group.adminsInclude(Session.user());
   },
 
   canSetVolume(group) {
@@ -37,7 +36,7 @@ export default {
   },
 
   canAddMembers(group) {
-    return group.isEnabled() && (isServerAdmin() || group.adminsInclude(Session.user()) ||
+    return group.isEnabled() && (group.adminsInclude(Session.user()) ||
       (group.membersInclude(Session.user()) && group.membersCanAddMembers));
   },
 
@@ -48,7 +47,7 @@ export default {
   },
 
   canManageMembershipRequests(group) {
-    return group.isEnabled() && (isServerAdmin() || (group.membersCanAddMembers && group.membersInclude(Session.user())) ||
+    return group.isEnabled() && ((group.membersCanAddMembers && group.membersInclude(Session.user())) ||
       group.adminsInclude(Session.user()));
   },
 

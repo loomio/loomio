@@ -209,7 +209,7 @@ class Admin::GroupsControllerTest < ActionController::TestCase
     assert moved
 
     AppConfig.stub(:discarded_group_deletion_after_days, 90) do
-      GroupService.stub(:warn_and_discard, ->(group:, actor:) { warned = group == @group && actor == @admin }) do
+      GroupService.stub(:warn_and_discard, ->(group:, actor:, instance_admin_access:) { warned = group == @group && actor == @admin && instance_admin_access == true }) do
         post :warn_and_discard, params: { id: @group.id }
       end
     end

@@ -70,12 +70,12 @@ class Admin::GroupsController < Admin::BaseController
   end
 
   def discard
-    GroupService.discard(group: @group, actor: current_user)
+    GroupService.discard(group: @group, actor: current_user, instance_admin_access: true)
     redirect_to admin_group_path(@group), notice: group_discard_notice(@group)
   end
 
   def warn_and_discard
-    GroupService.warn_and_discard(group: @group, actor: current_user)
+    GroupService.warn_and_discard(group: @group, actor: current_user, instance_admin_access: true)
     redirect_to admin_groups_path, notice: group_discard_notice(@group, warned: true)
   end
 

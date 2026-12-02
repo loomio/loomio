@@ -189,15 +189,27 @@ class DestroyGroupWorkerTest < ActiveSupport::TestCase
     assert_equal actor.id, group.reload.discarded_by
   end
 
-  test "instance administrators can use the warning deletion path" do
+  test "instance administrators need explicit admin access to discard groups they do not administer" do
     actor = users(:alien)
     actor.update!(is_admin: true)
     group = topics(:discussion_topic).group
 
+    assert_raises(CanCan::AccessDenied) { GroupService.warn_and_discard(group: group, actor: actor) }
+    assert_raises(CanCan::AccessDenied) { GroupService.discard(group: group, actor: actor) }
+    assert group.reload.kept?
+
     assert_no_enqueued_jobs(only: DestroyGroupWorker) do
-      GroupService.warn_and_discard(group: group, actor: actor)
+      GroupService.warn_and_discard(group: group, actor: actor, instance_admin_access: true)
     end
     assert_equal actor.id, group.reload.discarded_by
+  end
+
+  test "non-admin users cannot bypass group discard authorization with instance_admin_access" do
+    group = topics(:discussion_topic).group
+    assert_raises(CanCan::AccessDenied) do
+      GroupService.warn_and_discard(group: group, actor: users(:user), instance_admin_access: true)
+    end
+    assert group.reload.kept?
   end
 
   test "instance administrators can discard without warning or permanent deletion" do

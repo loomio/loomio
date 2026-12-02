@@ -224,7 +224,13 @@ class Ability::GroupStateTest < ActiveSupport::TestCase
 
     assert server_admin.can?(:move, group)
     assert server_admin.can?(:merge, group)
-    assert server_admin.can?(:add_members, group)
+    %i[add_members invite_people announce manage_membership_requests destroy].each do |action|
+      assert_not server_admin.can?(action, group), action
+    end
+    membership = group.memberships.active.first!
+    %i[remove_admin revoke destroy].each do |action|
+      assert_not server_admin.can?(action, membership), action
+    end
 
     group.update!(subscription: Subscription.create!(plan: "free", state: "on_hold"))
 

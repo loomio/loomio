@@ -183,13 +183,17 @@ module GroupService
     group
   end
 
-  def self.discard(group:, actor:)
-    actor.ability.authorize! :destroy, group
+  def self.discard(group:, actor:, instance_admin_access: false)
+    unless instance_admin_access && actor.is_admin?
+      actor.ability.authorize! :destroy, group
+    end
     discard_and_notify(group: group, actor: actor)
   end
 
-  def self.warn_and_discard(group:, actor:)
-    actor.ability.authorize! :destroy, group
+  def self.warn_and_discard(group:, actor:, instance_admin_access: false)
+    unless instance_admin_access && actor.is_admin?
+      actor.ability.authorize! :destroy, group
+    end
     discard_and_notify(group: group, actor: actor) do
       group.admins.each do |admin|
         GroupMailer.admin_deletion_warning(group.id, admin.id, actor.id).deliver_later
