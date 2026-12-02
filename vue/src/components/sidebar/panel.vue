@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { ref, computed, watch, onMounted } from 'vue';
+import { ref, computed, watch, onMounted, onUnmounted } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useRouter, useRoute } from 'vue-router';
 import { useDisplay } from 'vuetify';
@@ -35,6 +35,8 @@ const page = ref('dashboardPage');
 const organization = ref(null);
 const open = sidebarOpen;
 const group = ref(null);
+const drawerOpening = ref(false);
+let drawerOpeningTimer = null;
 
 const { loadGroups } = useCurrentUserGroups();
 const { loadBookmarks } = useBookmarks();
@@ -216,13 +218,40 @@ onMounted(() => {
 });
 
 watch(open, (val) => {
+  if (drawerOpeningTimer) {
+    clearTimeout(drawerOpeningTimer);
+    drawerOpeningTimer = null;
+  }
+  if (val && !display.mdAndUp.value) {
+    // Prevent a mobile tap on the bottom-bar menu button from clicking through
+    // onto sidebar actions (such as "New group") while the drawer opens.
+    drawerOpening.value = true;
+    drawerOpeningTimer = setTimeout(() => {
+      drawerOpening.value = false;
+      drawerOpeningTimer = null;
+    }, 300);
+  } else {
+    drawerOpening.value = false;
+  }
   if (val) fetchOnce();
   EventBus.$emit("sidebarOpen", val);
+});
+
+onUnmounted(() => {
+  if (drawerOpeningTimer) {
+    clearTimeout(drawerOpeningTimer);
+    drawerOpeningTimer = null;
+  }
 });
 </script>
 
 <template lang="pug">
-v-navigation-drawer.sidenav-left.lmo-no-print(app v-model="open" :color="drawerColor")
+v-navigation-drawer.sidenav-left.lmo-no-print(
+  app
+  v-model="open"
+  :color="drawerColor"
+  :class="{ 'sidenav-left--opening': drawerOpening }"
+)
   v-list(nav)
     v-list-item.sidebar__user-dropdown(nav slim to="/settings" :append-icon="mdiCog")
       template(v-slot:prepend)
@@ -294,6 +323,10 @@ v-navigation-drawer.sidenav-left.lmo-no-print(app v-model="open" :color="drawerC
 
 </template>
 <style>
+.sidenav-left--opening {
+  pointer-events: none;
+}
+
 .sidenav-left .v-list {
   background: inherit;
 }

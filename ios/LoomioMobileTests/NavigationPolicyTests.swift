@@ -149,4 +149,18 @@ final class WebNavigationStateTests: XCTestCase {
         let update = state.updatePlan(bootstrap: nil, destination: destination, currentURL: nil)
         XCTAssertEqual(update.request?.url, destination)
     }
+
+    func testWebContentTerminationReloadsSilentlyInBackgroundAndReportsCrashLoopInForeground() {
+        var state = WebNavigationState()
+        let start = Date(timeIntervalSince1970: 1_700_000_000)
+
+        XCTAssertEqual(state.didTerminateWebContentProcess(isInForeground: false, now: start), .reloadSilently)
+        XCTAssertEqual(state.didTerminateWebContentProcess(isInForeground: false, now: start.addingTimeInterval(5)), .reloadSilently)
+
+        XCTAssertEqual(state.didTerminateWebContentProcess(isInForeground: true, now: start.addingTimeInterval(10)), .reloadSilently)
+        XCTAssertEqual(state.didTerminateWebContentProcess(isInForeground: true, now: start.addingTimeInterval(20)), .showErrorAndReport)
+
+        // Outside the 30-second window, a single foreground termination reloads silently again.
+        XCTAssertEqual(state.didTerminateWebContentProcess(isInForeground: true, now: start.addingTimeInterval(60)), .reloadSilently)
+    }
 }

@@ -103,10 +103,17 @@ struct WebNavigationPlan: Equatable {
     let consumeDestination: Bool
 }
 
+enum WebContentTerminationAction: Equatable {
+    case reloadSilently
+    case showErrorAndReport
+}
+
 struct WebNavigationState {
     private(set) var isBootstrapping = false
     private(set) var pendingDestination: URL?
     private(set) var activeInitialDestination: URL?
+    private var lastForegroundTerminationAt: Date?
+    private var recentForegroundTerminationCount = 0
 
     mutating func initialPlan(
         host: ConnectedHost,
@@ -181,6 +188,26 @@ struct WebNavigationState {
         guard !cancelled else { return }
         isBootstrapping = false
         activeInitialDestination = nil
+    }
+
+    mutating func didTerminateWebContentProcess(
+        isInForeground: Bool,
+        now: Date = Date()
+    ) -> WebContentTerminationAction {
+        isBootstrapping = false
+        activeInitialDestination = nil
+        guard isInForeground else {
+            recentForegroundTerminationCount = 0
+            lastForegroundTerminationAt = nil
+            return .reloadSilently
+        }
+        if let last = lastForegroundTerminationAt, now.timeIntervalSince(last) <= 30 {
+            recentForegroundTerminationCount += 1
+        } else {
+            recentForegroundTerminationCount = 1
+        }
+        lastForegroundTerminationAt = now
+        return recentForegroundTerminationCount >= 2 ? .showErrorAndReport : .reloadSilently
     }
 
     static func bootstrapRequest(for bootstrap: WebSessionBootstrap) -> URLRequest {
@@ -347,9 +374,22 @@ private struct WebContainer: UIViewRepresentable {
         }
 
         func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
-            CrashReporting.captureNonFatal("WebView content process terminated", category: "webview")
-            state.errorMessage = "The web content process stopped unexpectedly. Reload to continue."
-            state.update(from: webView)
+            let isInForeground = UIApplication.shared.applicationState == .active
+            switch navigationState.didTerminateWebContentProcess(isInForeground: isInForeground) {
+            case .reloadSilently:
+                CrashReporting.recordBreadcrumb(
+                    category: "webview",
+                    message: "WebView content process terminated (\(isInForeground ? "foreground" : "background")); reloading",
+                    level: isInForeground ? .warning : .info
+                )
+                state.errorMessage = nil
+                webView.reload()
+                state.update(from: webView)
+            case .showErrorAndReport:
+                CrashReporting.captureNonFatal("WebView content process terminated repeatedly", category: "webview")
+                state.errorMessage = "The web content process stopped unexpectedly. Reload to continue."
+                state.update(from: webView)
+            }
         }
 
         func webView(
