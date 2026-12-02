@@ -132,6 +132,7 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_requested :post, "https://subscriptions.example/api/v1/sessions", times: 2
   end
   test "lists subscription links when the coordinator administers several organizations" do
+    @group.create_subscription!(plan: "team", expires_at: 1.month.from_now) if @group.subscription.nil?
     other_group = Group.new(name: "Other Cooperative", group_privacy: "secret")
     other_group.creator = @user
     other_group.save!

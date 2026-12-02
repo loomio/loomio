@@ -3,7 +3,7 @@ class Api::V1::PollTemplatesController < Api::V1::RestfulController
     group = current_user.groups.find_by(id: params[:group_id]) || NullGroup.new
 
     if params[:key_or_id].present? && (params[:key_or_id].to_i.to_s == params[:key_or_id].to_s)
-      @poll_template = PollTemplate.kept.find_by(group_id: current_user.group_ids, id: params[:key_or_id])
+      @poll_template = PollTemplate.kept.find_by!(group_id: current_user.group_ids, id: params[:key_or_id])
       respond_with_resource
     else
       self.collection = PollTemplateService.group_templates(group: group)
@@ -52,7 +52,7 @@ class Api::V1::PollTemplatesController < Api::V1::RestfulController
   end
 
   def show
-    @poll_template = PollTemplate.kept.find_by(group_id: current_user.group_ids, id: params[:id])
+    @poll_template = PollTemplate.kept.find_by!(group_id: current_user.group_ids, id: params[:id])
     respond_with_resource
   end
 

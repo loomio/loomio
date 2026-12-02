@@ -70,15 +70,14 @@ class Api::V1::PollTemplatesControllerTest < ActionController::TestCase
     assert_equal template.id, json['poll_templates'][0]['id']
   end
 
-  test "show returns errors for template not in user groups" do
+  test "show returns not found for template not in user groups" do
     other_group = Group.create!(name: "Other #{SecureRandom.hex(4)}", creator: @admin)
     template = create_poll_template(group: other_group, author: @admin)
 
     sign_in @admin
-    # PollTemplate.find_by returns nil; respond_with_resource raises on nil
-    assert_raises(NoMethodError) do
-      get :show, params: { id: template.id }
-    end
+    get :show, params: { id: template.id }
+
+    assert_response :not_found
   end
 
   # === CREATE ===
