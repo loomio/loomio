@@ -1186,6 +1186,7 @@ hu:
     download_markdown: Markdown letöltése
     markdown: Markdown
     vote_before_export: Szavazz exportálás előtt. Ebben a témában van egy szavazás, amely elrejti az eredményeket, amíg nem szavazol.
+    lock_thread_disabled_open_polls: Zárd le a nyitott szavazásokat a szál zárolása előtt
   formatting:
     formatting_tools: Szövegformázó eszközök
     colors: Színek

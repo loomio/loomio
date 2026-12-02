@@ -1192,6 +1192,7 @@ de:
     download_markdown: Markdown herunterladen
     markdown: Markdown
     vote_before_export: Stimme vor dem Export ab. In diesem Thread gibt es eine Umfrage, deren Ergebnisse erst nach deiner Stimmabgabe sichtbar sind.
+    lock_thread_disabled_open_polls: Beende offene Abstimmungen, bevor du diesen Thread sperrst
   formatting:
     formatting_tools: Werkzeuge für Textbearbeitung
     colors: Farben

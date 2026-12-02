@@ -1187,6 +1187,7 @@ uk:
     download_markdown: Завантажити Markdown
     markdown: Markdown
     vote_before_export: Проголосуйте перед експортом. У цій темі є опитування, результати якого приховуються, доки ви не проголосуєте.
+    lock_thread_disabled_open_polls: Закрийте відкриті опитування, перш ніж заблокувати цю тему
   formatting:
     formatting_tools: Інструменти форматування тексту
     colors: Кольори

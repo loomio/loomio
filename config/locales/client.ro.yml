@@ -1180,6 +1180,7 @@ ro:
     download_markdown: Descărcați Markdown
     markdown: Markdown
     vote_before_export: Votează înainte de a exporta. Acest fir de discuție are un sondaj care ascunde rezultatele până când votezi.
+    lock_thread_disabled_open_polls: Închide sondajele deschise înainte de a bloca acest fir
   formatting:
     formatting_tools: Instrumente de formatare a textului
     colors: Culori

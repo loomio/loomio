@@ -1180,6 +1180,7 @@ sv:
     download_markdown: Ladda ner Markdown
     markdown: Markdown
     vote_before_export: Rösta innan export. Den här tråden har en omröstning som döljer resultaten tills du röstar.
+    lock_thread_disabled_open_polls: Stäng öppna omröstningar innan du låser tråden
   formatting:
     formatting_tools: Textformateringsverktyg
     colors: Färger

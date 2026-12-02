@@ -1187,6 +1187,7 @@ zh_TW:
     download_markdown: 下載 Markdown
     markdown: Markdown
     vote_before_export: 導出前請先投票。本帖包含一個投票，投票前結果不會顯示。
+    lock_thread_disabled_open_polls: 鎖定此對話串前，請先結束進行中的投票
   formatting:
     formatting_tools: 文字格式化工具
     colors: 顏色

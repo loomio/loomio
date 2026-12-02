@@ -1223,6 +1223,7 @@ zh_CN:
     download_markdown: 下载 Markdown
     markdown: Markdown
     vote_before_export: 导出前请先投票。本帖包含一个投票，投票前结果不会显示。
+    lock_thread_disabled_open_polls: 锁定此帖子前，请先结束进行中的投票
   formatting:
     confirm_discard: 您确定要放弃更改吗？
     discard_draft: 弃用草稿

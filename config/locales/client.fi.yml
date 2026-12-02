@@ -1180,6 +1180,7 @@ fi:
     download_markdown: Lataa Markdown
     markdown: Markdown
     vote_before_export: Äänestä ennen vientiä. Tässä ketjussa on äänestys, joka piilottaa tulokset, kunnes äänestät.
+    lock_thread_disabled_open_polls: Sulje avoimet kyselyt ennen tämän ketjun lukitsemista
   formatting:
     formatting_tools: Tekstin muotoilutyökalut
     colors: värit

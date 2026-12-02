@@ -1180,6 +1180,7 @@ tr:
     download_markdown: Markdown'ı İndir
     markdown: Markdown
     vote_before_export: Dışa aktarmadan önce oy verin. Bu başlıkta, siz oy verene kadar sonuçları gizleyen bir anket bulunmaktadır.
+    lock_thread_disabled_open_polls: Bu ileti dizisini kilitlemeden önce açık anketleri kapatın
   formatting:
     formatting_tools: Metin biçimlendirme araçları
     colors: Renkler

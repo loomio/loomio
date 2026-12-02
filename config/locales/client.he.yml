@@ -1184,6 +1184,7 @@ he:
     download_markdown: הורד את Markdown
     markdown: Markdown
     vote_before_export: הצביעו לפני ייצוא. בשרשור הזה יש סקר שמסתיר את התוצאות עד שתצביעו.
+    lock_thread_disabled_open_polls: יש לסגור סקרים פתוחים לפני נעילת השרשור הזה
   formatting:
     formatting_tools: כלי עיצוב טקסט
     colors: צבעים

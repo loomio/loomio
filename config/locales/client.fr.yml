@@ -1194,6 +1194,7 @@ fr:
     download_markdown: Télécharger Markdown
     markdown: Markdown
     vote_before_export: Votez avant d'exporter. Ce fil de discussion contient un sondage dont les résultats restent masqués jusqu'à ce que vous ayez voté.
+    lock_thread_disabled_open_polls: Clôturez les sondages en cours avant de verrouiller ce fil
   formatting:
     formatting_tools: Outils de formatage du texte
     colors: Couleurs

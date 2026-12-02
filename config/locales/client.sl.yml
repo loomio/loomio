@@ -1180,6 +1180,7 @@ sl:
     download_markdown: Prenesi Markdown
     markdown: Markdown
     vote_before_export: Glasujte pred izvozom. Ta nit ima anketo, ki skriva rezultate, dokler ne glasujete.
+    lock_thread_disabled_open_polls: Pred zaklepanjem te niti zaprite odprte ankete
   formatting:
     formatting_tools: Orodja za oblikovanje besedila
     colors: Barve

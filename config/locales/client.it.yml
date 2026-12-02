@@ -1194,6 +1194,7 @@ it:
     download_markdown: Scarica Markdown
     markdown: Markdown
     vote_before_export: Vota prima di esportare. Questa discussione contiene un sondaggio i cui risultati rimangono nascosti finché non voti.
+    lock_thread_disabled_open_polls: Chiudi i sondaggi aperti prima di bloccare questa conversazione
   formatting:
     formatting_tools: Strumenti di formattazione del testo
     colors: Colori

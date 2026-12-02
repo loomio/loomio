@@ -1341,6 +1341,7 @@ ko:
     add_to_timeline: 타임라인에 추가
     remove_from_timeline: 타임라인에서 제거
     copy_markdown: 마크다운 복사
+    lock_thread_disabled_open_polls: 이 스레드를 잠그기 전에 진행 중인 투표를 마감하세요
   bookmarks:
     bookmarks: 북마크
     saved: 북마크가 저장되었습니다

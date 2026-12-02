@@ -1233,6 +1233,7 @@ be:
     download_markdown: Спампаваць Markdown
     markdown: Markdown
     vote_before_export: Прагаласуйце перад экспартам. У гэтай тэме ёсць апытанне, вынікі якога хаваюцца, пакуль вы не прагаласуеце.
+    lock_thread_disabled_open_polls: Закрыйце адкрытыя апытанні перад блакіроўкай гэтай тэмы
   formatting:
     confirm_discard: Вы ўпэўненыя, што хочаце адхіліць змены?
     discard_draft: Адхіліць чарнавік

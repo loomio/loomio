@@ -1179,6 +1179,7 @@ ja:
     download_markdown: Markdownをダウンロード
     markdown: Markdown
     vote_before_export: エクスポートする前に投票してください。このスレッドには投票があり、投票するまで結果は表示されません。
+    lock_thread_disabled_open_polls: このスレッドをロックする前に、受付中のアンケートを締め切ってください
   formatting:
     formatting_tools: テキスト書式設定ツール
     colors: 色

@@ -1186,6 +1186,7 @@ ca:
     download_markdown: Descarregar Markdown
     markdown: Markdown
     vote_before_export: Vota abans d'exportar. Aquest fil té una enquesta que amaga els resultats fins que votes.
+    lock_thread_disabled_open_polls: Tanca les enquestes obertes abans de bloquejar aquest fil
   formatting:
     formatting_tools: Eines de formatació de text
     colors: Colors

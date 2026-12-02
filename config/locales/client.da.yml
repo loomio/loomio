@@ -1182,6 +1182,7 @@ da:
     download_markdown: Download Markdown
     markdown: Markdown
     vote_before_export: Stem før eksport. Denne tråd har en afstemning, der skjuler resultaterne, indtil du stemmer.
+    lock_thread_disabled_open_polls: Luk åbne afstemninger, før du låser denne tråd
   formatting:
     formatting_tools: Tekstformateringsværktøjer
     colors: Farver
