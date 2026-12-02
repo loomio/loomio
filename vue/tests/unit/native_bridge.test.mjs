@@ -38,3 +38,32 @@ test('native bridge rejects unexpected native responses', async () => {
 
   await assert.rejects(bridge.invoke('getCapabilities'), /native_bridge_invalid_response/);
 });
+
+test('native bridge supports Android WebViewCompat message listener', async () => {
+  const sent = [];
+  const androidHandler = {
+    onmessage: null,
+    postMessage(raw) {
+      const payload = JSON.parse(raw);
+      sent.push(payload);
+      queueMicrotask(() => {
+        androidHandler.onmessage({
+          data: JSON.stringify({
+            request_id: payload.request_id,
+            version: 1,
+            platform: 'android',
+            push_registered: true
+          })
+        });
+      });
+    }
+  };
+
+  const bridge = createNativeBridge({ loomioNative: androidHandler });
+  assert.equal(bridge.available(), true);
+  const response = await bridge.invoke('openSettings');
+  assert.equal(response.platform, 'android');
+  assert.equal(response.push_registered, true);
+  assert.equal(sent[0].version, 1);
+  assert.equal(sent[0].action, 'openSettings');
+});

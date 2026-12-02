@@ -8,11 +8,11 @@ require_relative "rate_limiter"
 
 module PushRelay
   class App
-    def initialize(repository:, verifier:, apns:, rate_limiter: RateLimiter.new, clock: -> { Time.now.to_i }, logger: $stderr)
+    def initialize(repository:, verifier:, apns:, fcm: nil, rate_limiter: RateLimiter.new, clock: -> { Time.now.to_i }, logger: $stderr)
       @repository, @rate_limiter, @logger = repository, rate_limiter, logger
       @registrations = Registrations.new(repository: repository, verifier: verifier)
       @authentication = Authentication.new(repository, clock: clock)
-      @deliveries = Deliveries.new(repository: repository, apns: apns)
+      @deliveries = Deliveries.new(repository: repository, apns: apns, fcm: fcm)
     end
 
     def call(env)

@@ -11,6 +11,7 @@ module PushRelay
     app = App.new(repository: repository,
       verifier: HostVerifier.new(allow_private_hosts: config.allow_private_hosts),
       apns: APNSClient.new(config.apns),
+      fcm: config.fcm ? FCMClient.new(config.fcm) : nil,
       rate_limiter: RateLimiter.new(trusted_proxy_cidr: config.trusted_proxy_cidr, trusted_edge_cidrs: config.trusted_edge_cidrs))
     maintenance = Thread.new do
       loop do

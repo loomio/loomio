@@ -8,7 +8,8 @@
 # Each client's tokens carry only the scopes that client uses; desktop apps have no
 # push relay, so they cannot register for push notifications.
 class Mobile::Client
-  IOS_REDIRECT_URI = "org.loomio.mobile:/oauth/callback"
+  MOBILE_REDIRECT_URI = "org.loomio.mobile:/oauth/callback"
+  IOS_REDIRECT_URI = MOBILE_REDIRECT_URI
   LOOPBACK_REDIRECT_URI = %r{\Ahttp://127\.0\.0\.1:(?<port>[1-9][0-9]{3,4})/oauth/callback\z}
   LOOPBACK_PORT_RANGE = 1024..65535
 
@@ -23,7 +24,15 @@ class Mobile::Client
     platform: "ios",
     device_name_default: "iPhone",
     scopes: "activity:read activity:write notifications:manage relay:register web_session:create device:revoke",
-    redirect_rule: ->(uri) { uri == IOS_REDIRECT_URI }
+    redirect_rule: ->(uri) { uri == MOBILE_REDIRECT_URI }
+  )
+
+  ANDROID = Definition.new(
+    id: "org.loomio.mobile.android",
+    platform: "android",
+    device_name_default: "Android",
+    scopes: "activity:read activity:write notifications:manage relay:register web_session:create device:revoke",
+    redirect_rule: ->(uri) { uri == MOBILE_REDIRECT_URI }
   )
 
   DESKTOP = Definition.new(
@@ -37,7 +46,7 @@ class Mobile::Client
     end
   )
 
-  ALL = [ IOS, DESKTOP ].freeze
+  ALL = [ IOS, ANDROID, DESKTOP ].freeze
   PLATFORMS = ALL.map(&:platform).freeze
 
   def self.find(id)

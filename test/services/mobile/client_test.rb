@@ -3,14 +3,17 @@ require "test_helper"
 class Mobile::ClientTest < ActiveSupport::TestCase
   test "finds only registered clients" do
     assert_equal Mobile::Client::IOS, Mobile::Client.find("org.loomio.mobile.ios")
+    assert_equal Mobile::Client::ANDROID, Mobile::Client.find("org.loomio.mobile.android")
     assert_equal Mobile::Client::DESKTOP, Mobile::Client.find("org.loomio.desktop")
     assert_nil Mobile::Client.find("org.loomio.desktop ")
     assert_nil Mobile::Client.find(nil)
   end
 
-  test "the iOS client accepts only its private-use callback" do
+  test "the iOS and Android clients accept only their private-use callback" do
     assert Mobile::Client::IOS.redirect_uri_valid?("org.loomio.mobile:/oauth/callback")
     assert_not Mobile::Client::IOS.redirect_uri_valid?("http://127.0.0.1:53682/oauth/callback")
+    assert Mobile::Client::ANDROID.redirect_uri_valid?("org.loomio.mobile:/oauth/callback")
+    assert_not Mobile::Client::ANDROID.redirect_uri_valid?("http://127.0.0.1:53682/oauth/callback")
   end
 
   test "the desktop client accepts only an IPv4 loopback callback on an unprivileged port" do

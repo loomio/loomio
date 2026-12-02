@@ -21,9 +21,14 @@ module PushRelay
     end
 
     def create!(value)
-      unless Validation.exact_keys?(value, %w[host_origin authorization apns_token environment]) &&
+      ios_request = Validation.exact_keys?(value, %w[host_origin authorization apns_token environment]) &&
+        Validation.matches?(value["apns_token"], /\A[0-9a-f]{64,200}\z/i)
+      android_request = Validation.exact_keys?(value, %w[host_origin authorization platform fcm_token environment]) &&
+        value["platform"] == "android" &&
+        Validation.matches?(value["fcm_token"], /\A[!-~]{32,512}\z/)
+
+      unless (ios_request || android_request) &&
           Validation.matches?(value["authorization"], /\Alm_ra_[A-Za-z0-9_-]{43}\z/) &&
-          Validation.matches?(value["apns_token"], /\A[0-9a-f]{64,200}\z/i) &&
           %w[sandbox production].include?(value["environment"])
         raise Error.new(400, "invalid_request")
       end
@@ -34,8 +39,11 @@ module PushRelay
           Validation.matches?(verified["delivery_key"], /\A[A-Za-z0-9_-]{43}\z/)
         raise Error.new(502, "upstream_unavailable")
       end
+      platform = android_request ? "android" : "ios"
+      token = android_request ? value.fetch("fcm_token") : value.fetch("apns_token").downcase
       @repository.upsert_registration(id: verified.fetch("registration_id"), host_origin: origin,
-        apns_token: value.fetch("apns_token").downcase, delivery_key: verified.fetch("delivery_key"), environment: value.fetch("environment"))
+        apns_token: token, delivery_key: verified.fetch("delivery_key"),
+        environment: value.fetch("environment"), platform: platform)
     end
   end
 end

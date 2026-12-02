@@ -11,27 +11,44 @@ module PushRelay
       @database.execute("SELECT id FROM relay_registrations LIMIT 1")
     end
 
-    def upsert_registration(id:, host_origin:, apns_token:, delivery_key:, environment:)
+    def upsert_registration(id:, host_origin:, apns_token:, delivery_key:, environment:, platform: "ios")
       id = id.downcase
       token_digest = Crypto.token_digest(apns_token, @encryption_key)
-      values = [id, host_origin, Crypto.encrypt(apns_token, @encryption_key), token_digest,
-        Crypto.encrypt(delivery_key, @encryption_key), environment, @clock.call, @clock.call]
       @mutex.synchronize do
+        has_platform = @database.execute("PRAGMA table_info(relay_registrations)").any? { |col| col["name"] == "platform" }
         # A phone may register with several hosts. Replacement and insert stay atomic
         # within one host, and another host cannot take over a known registration UUID.
         @database.transaction(:immediate) do
           owner = @database.get_first_value("SELECT host_origin FROM relay_registrations WHERE id = ?", [id])
           raise Error.new(409, "registration_conflict") if owner && owner != host_origin
-          @database.execute("DELETE FROM relay_registrations WHERE host_origin = ? AND environment = ? AND apns_token_digest = ? AND id <> ?", [host_origin, environment, token_digest, id])
-          @database.execute(<<~SQL, values)
-            INSERT INTO relay_registrations
-              (id, host_origin, apns_token_ciphertext, apns_token_digest, delivery_key_ciphertext, environment, created_at, updated_at)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-            ON CONFLICT (id) DO UPDATE SET
-              host_origin = excluded.host_origin, apns_token_ciphertext = excluded.apns_token_ciphertext,
-              apns_token_digest = excluded.apns_token_digest, delivery_key_ciphertext = excluded.delivery_key_ciphertext,
-              environment = excluded.environment, updated_at = excluded.updated_at
-          SQL
+          if has_platform
+            values = [id, host_origin, platform, Crypto.encrypt(apns_token, @encryption_key), token_digest,
+              Crypto.encrypt(delivery_key, @encryption_key), environment, @clock.call, @clock.call]
+            @database.execute("DELETE FROM relay_registrations WHERE host_origin = ? AND platform = ? AND environment = ? AND apns_token_digest = ? AND id <> ?", [host_origin, platform, environment, token_digest, id])
+            @database.execute(<<~SQL, values)
+              INSERT INTO relay_registrations
+                (id, host_origin, platform, apns_token_ciphertext, apns_token_digest, delivery_key_ciphertext, environment, created_at, updated_at)
+              VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+              ON CONFLICT (id) DO UPDATE SET
+                host_origin = excluded.host_origin, platform = excluded.platform,
+                apns_token_ciphertext = excluded.apns_token_ciphertext,
+                apns_token_digest = excluded.apns_token_digest, delivery_key_ciphertext = excluded.delivery_key_ciphertext,
+                environment = excluded.environment, updated_at = excluded.updated_at
+            SQL
+          else
+            values = [id, host_origin, Crypto.encrypt(apns_token, @encryption_key), token_digest,
+              Crypto.encrypt(delivery_key, @encryption_key), environment, @clock.call, @clock.call]
+            @database.execute("DELETE FROM relay_registrations WHERE host_origin = ? AND environment = ? AND apns_token_digest = ? AND id <> ?", [host_origin, environment, token_digest, id])
+            @database.execute(<<~SQL, values)
+              INSERT INTO relay_registrations
+                (id, host_origin, apns_token_ciphertext, apns_token_digest, delivery_key_ciphertext, environment, created_at, updated_at)
+              VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+              ON CONFLICT (id) DO UPDATE SET
+                host_origin = excluded.host_origin, apns_token_ciphertext = excluded.apns_token_ciphertext,
+                apns_token_digest = excluded.apns_token_digest, delivery_key_ciphertext = excluded.delivery_key_ciphertext,
+                environment = excluded.environment, updated_at = excluded.updated_at
+            SQL
+          end
         end
       end
       { id: id }
@@ -40,9 +57,11 @@ module PushRelay
     def find_registration(id)
       row = @mutex.synchronize { @database.get_first_row("SELECT * FROM relay_registrations WHERE id = ?", [id.downcase]) }
       return unless row
-      { id: row.fetch("id"), host_origin: row.fetch("host_origin"), environment: row.fetch("environment"),
+      result = { id: row.fetch("id"), host_origin: row.fetch("host_origin"), environment: row.fetch("environment"),
         apns_token: Crypto.decrypt(row.fetch("apns_token_ciphertext"), @encryption_key),
         delivery_key: Crypto.decrypt(row.fetch("delivery_key_ciphertext"), @encryption_key) }
+      result[:platform] = "android" if row["platform"] == "android"
+      result
     end
 
     def claim_nonce(id, nonce, expires_at)
