@@ -160,12 +160,20 @@ export default
       }
     },
 
+    subgroupsLimitReached() {
+      if (!this.group.parentId) return false;
+      const parent = this.group.parent();
+      const sub = parent?.subscription;
+      if (!sub || sub.max_subgroups == null) return false;
+      return sub.max_subgroups <= 0 || parent.subgroupsCount >= sub.max_subgroups;
+    },
+
     submitIsDisabled() {
-      return !this.group.name || (this.group.parentId && !this.group.parent().subscription.allow_subgroups) || (!this.group.parentId && !this.group.category)
+      return !this.group.name || this.subgroupsLimitReached || (!this.group.parentId && !this.group.category)
     },
 
     showUpgradeAlert() {
-      return (this.group.parentId && !this.group.parent().subscription.allow_subgroups)
+      return this.subgroupsLimitReached
     }
   }
 };

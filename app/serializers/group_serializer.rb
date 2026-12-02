@@ -105,7 +105,7 @@ class GroupSerializer < ApplicationSerializer
       expires_at:              sub.expires_at,
       max_members:             sub.max_members,
       max_threads:             sub.max_threads,
-      allow_subgroups:         sub.allow_subgroups,
+      max_subgroups:           sub.max_subgroups,
       allow_guests:            sub.allow_guests,
       allow_email_invitations: sub.allow_email_invitations,
       trial_extended_at:       sub.trial_extended_at,

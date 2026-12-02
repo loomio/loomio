@@ -15,7 +15,7 @@ module Subscriptions
       "on_hold" => "on_hold",
       "expired" => "canceled"
     }.freeze
-    ENTITLEMENT_KEYS = %w[allow_guests allow_subgroups max_members max_orgs max_threads].freeze
+    ENTITLEMENT_KEYS = %w[allow_guests max_members max_orgs max_subgroups max_threads].freeze
     OPTIONAL_ENTITLEMENT_KEYS = %w[allow_email_invitations].freeze
 
     def self.call(payload:, raw_body:)
@@ -161,7 +161,9 @@ module Subscriptions
           raise InvalidUpdate unless value.in?([ true, false ])
           value
         else
-          value.nil? ? nil : Integer(value)
+          parsed = value.nil? ? nil : Integer(value)
+          raise InvalidUpdate if parsed && parsed.negative?
+          parsed
         end
         [ key, normalized ]
       end.symbolize_keys

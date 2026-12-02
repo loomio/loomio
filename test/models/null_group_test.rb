@@ -7,7 +7,7 @@ class NullGroupTest < ActiveSupport::TestCase
 
     assert_equal true, group.subscription_active?
     assert_equal true, subscription.is_active?
-    assert_equal true, subscription.allow_subgroups
+    assert_nil subscription.max_subgroups
     assert_equal 0, subscription.members_count
     assert_nil subscription.max_members
     assert_nil subscription.max_threads

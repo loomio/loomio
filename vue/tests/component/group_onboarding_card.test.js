@@ -104,7 +104,7 @@ describe('GroupCards and PlanBanner', () => {
         plan: 'trial',
         state: 'active',
         allow_email_invitations: false,
-        allow_subgroups: false,
+        max_subgroups: 0,
         allow_guests: false,
         trial_extended_at: null
       },
@@ -186,7 +186,7 @@ describe('GroupCards and PlanBanner', () => {
         plan: 'trial',
         state: 'active',
         allow_email_invitations: true,
-        allow_subgroups: true,
+        max_subgroups: null,
         allow_guests: true,
         trial_extended_at: '2026-11-24T01:00:00Z'
       }

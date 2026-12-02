@@ -106,6 +106,13 @@ class Subscription < ApplicationRecord
     ACTIVE_STATES.include?(state) && (expires_at.nil? || expires_at > Time.current)
   end
 
+  def subgroups_limit_reached?(group)
+    return false if max_subgroups.nil?
+    return true if max_subgroups <= 0
+
+    group.parent_or_self.all_subgroups.kept.count >= max_subgroups
+  end
+
   def management_link
     (self.info || {})['chargify_management_link']
   end

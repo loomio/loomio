@@ -1,7 +1,7 @@
 require "test_helper"
 
 class GroupSerializerTest < ActiveSupport::TestCase
-  SUBSCRIPTION_KEYS = %i[state expires_at max_members max_threads allow_subgroups allow_guests allow_email_invitations trial_extended_at plan members_count].sort.freeze
+  SUBSCRIPTION_KEYS = %i[state expires_at max_members max_threads max_subgroups allow_guests allow_email_invitations trial_extended_at plan members_count].sort.freeze
 
   test "subscription fields are consistent for members guests former members visitors and shared payloads" do
     collection = groups(:group, :subgroup, :public_group, :alien_group)
@@ -40,23 +40,23 @@ class GroupSerializerTest < ActiveSupport::TestCase
     renews_at = 30.days.from_now.change(usec: 0)
     group.update!(subscription: Subscription.create!(
       owner: users(:admin), plan: "pro", state: "past_due", expires_at: expires_at, renews_at: renews_at,
-      max_members: 50, max_threads: 100, members_count: 12, allow_guests: false, allow_subgroups: false,
+      max_members: 50, max_threads: 100, members_count: 12, allow_guests: false, max_subgroups: 0,
       billing_service_subscription_id: "private-subscription", info: {chargify_management_link: "private-link"}
     ))
 
     payload = GroupSerializer.new(group, scope: { exclude_types: [] }).as_json.fetch(:group)
 
     assert_equal({
-      state: "past_due", expires_at: expires_at, max_members: 50, max_threads: 100,
-      allow_guests: false, allow_subgroups: false, allow_email_invitations: true, trial_extended_at: nil, plan: "pro", members_count: 12
+      state: "past_due", expires_at: expires_at, max_members: 50, max_threads: 100, max_subgroups: 0,
+      allow_guests: false, allow_email_invitations: true, trial_extended_at: nil, plan: "pro", members_count: 12
     }, payload[:subscription])
     assert_not payload.key?(:enabled)
 
     group.update!(subscription: nil)
     payload = GroupSerializer.new(group.reload, scope: { exclude_types: [] }).as_json.fetch(:group)
     assert_equal({
-      state: "active", expires_at: nil, max_members: nil, max_threads: nil,
-      allow_guests: true, allow_subgroups: true, allow_email_invitations: true, trial_extended_at: nil, plan: "free", members_count: nil
+      state: "active", expires_at: nil, max_members: nil, max_threads: nil, max_subgroups: nil,
+      allow_guests: true, allow_email_invitations: true, trial_extended_at: nil, plan: "free", members_count: nil
     }, payload[:subscription])
   end
 

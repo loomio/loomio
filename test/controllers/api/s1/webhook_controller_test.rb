@@ -33,9 +33,30 @@ class Api::S1::WebhookControllerTest < ActionDispatch::IntegrationTest
     assert_equal "active", subscription.state
     assert_equal "loomio_subscriptions", subscription.payment_method
     assert_equal 100, subscription.max_members
-    assert subscription.allow_subgroups
+    assert_nil subscription.max_subgroups
     refute subscription.allow_guests
     assert_equal "USD", subscription.info.fetch("billing_service_currency")
+  end
+
+  test "applies max_subgroups entitlement for cap, disabled, and unlimited" do
+    capped = versioned_payload("evt_cap", 1, state: "active")
+    capped["subscription"]["price_point"]["entitlements"]["max_subgroups"] = 3
+    post_update(capped)
+    assert_response :ok
+    sub = @group.reload.subscription
+    assert_equal 3, sub.max_subgroups
+
+    disabled = versioned_payload("evt_zero", 2, state: "active")
+    disabled["subscription"]["price_point"]["entitlements"]["max_subgroups"] = 0
+    post_update(disabled)
+    assert_response :ok
+    assert_equal 0, sub.reload.max_subgroups
+
+    unlimited = versioned_payload("evt_unlimited", 3, state: "active")
+    unlimited["subscription"]["price_point"]["entitlements"]["max_subgroups"] = nil
+    post_update(unlimited)
+    assert_response :ok
+    assert_nil sub.reload.max_subgroups
   end
 
   test "accepts a repeated delivery without applying it twice" do
@@ -294,8 +315,8 @@ class Api::S1::WebhookControllerTest < ActionDispatch::IntegrationTest
           "entitlements" => {
             "max_members" => 100,
             "max_orgs" => 1,
+            "max_subgroups" => nil,
             "max_threads" => nil,
-            "allow_subgroups" => true,
             "allow_guests" => false
           }
         },

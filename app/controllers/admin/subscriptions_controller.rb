@@ -65,7 +65,7 @@ class Admin::SubscriptionsController < Admin::BaseController
   def subscription_params
     permitted = params.require(:subscription).permit(
       :plan, :payment_method, :state, :expires_at, :max_threads, :max_members,
-      :max_orgs, :allow_guests, :allow_subgroups, :allow_email_invitations,
+      :max_orgs, :max_subgroups, :allow_guests, :allow_email_invitations,
       :chargify_subscription_id, :owner_id
     )
     # Native plans are product codes owned by the subscription service.

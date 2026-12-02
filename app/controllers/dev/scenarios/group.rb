@@ -65,7 +65,7 @@ module Dev::Scenarios::Group
     group = create_group
     group.memberships.where.not(user: patrick).destroy_all
     group.update!(group_privacy: 'secret', memberships_count: 1)
-    group.subscription.update!(plan: 'trial', expires_at: 7.days.from_now, max_members: 10, allow_subgroups: false, allow_guests: false)
+    group.subscription.update!(plan: 'trial', expires_at: 7.days.from_now, max_members: 10, max_subgroups: 0, allow_guests: false)
     redirect_to group_path(group)
   end
 

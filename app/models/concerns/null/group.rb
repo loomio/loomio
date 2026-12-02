@@ -2,7 +2,7 @@ module Null::Group
   include Null::Object
 
   Subscription = Struct.new(
-    :max_members, :max_threads, :allow_subgroups, :allow_guests, :allow_email_invitations,
+    :max_members, :max_threads, :max_subgroups, :allow_guests, :allow_email_invitations,
     :trial_extended_at, :plan, :state, :is_active?, :renews_at, :expires_at, :members_count,
     keyword_init: true
   )
@@ -224,7 +224,7 @@ module Null::Group
     Subscription.new(
       max_members:             nil,
       max_threads:             nil,
-      allow_subgroups:         true,
+      max_subgroups:           nil,
       allow_guests:            true,
       allow_email_invitations: true,
       trial_extended_at:       nil,

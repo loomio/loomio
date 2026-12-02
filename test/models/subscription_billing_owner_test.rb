@@ -50,4 +50,33 @@ class SubscriptionBillingOwnerTest < ActiveSupport::TestCase
 
     assert_equal "free", subscription.config[:plan]
   end
+
+  test "max_subgroups enforces 0, numeric cap, and nil unlimited" do
+    user = User.create!(name: "Owner", email: "subcap-#{SecureRandom.hex(4)}@example.com", email_verified: true)
+    group = Group.new(name: "Parent", group_privacy: "secret")
+    group.creator = user
+    group.save!
+    group.add_admin!(user)
+
+    sub = Subscription.create!(payment_method: "loomio_subscriptions", max_subgroups: 0)
+    group.update!(subscription: sub)
+    assert sub.subgroups_limit_reached?(group)
+    refute user.ability.can?(:create, Group.new(parent: group))
+
+    sub.update!(max_subgroups: 2)
+    refute sub.subgroups_limit_reached?(group)
+    assert user.ability.can?(:create, Group.new(parent: group))
+
+    2.times do |i|
+      child = Group.new(name: "Child #{i}", group_privacy: "secret", parent: group)
+      child.creator = user
+      child.save!
+    end
+    assert sub.subgroups_limit_reached?(group)
+    refute user.ability.can?(:create, Group.new(parent: group))
+
+    sub.update!(max_subgroups: nil)
+    refute sub.subgroups_limit_reached?(group)
+    assert user.ability.can?(:create, Group.new(parent: group))
+  end
 end
