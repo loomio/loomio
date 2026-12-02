@@ -1297,6 +1297,7 @@ en:
     url_copied: Link copied to clipboard
     tag_thread: Manage tags
     lock_thread: Lock thread
+    lock_thread_disabled_open_polls: Close open polls before locking this thread
     unlock_thread: Unlock thread
     delete_thread: Delete thread
     delete_discussion: Delete discussion

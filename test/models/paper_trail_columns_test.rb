@@ -63,7 +63,7 @@ class PaperTrailColumnsTest < ActiveSupport::TestCase
       bulk_updated: %w[weight]
     },
     Topic => {
-      counters: %w[active_polls_count items_count last_activity_at seen_by_count ranges_string has_tagged_replies],
+      counters: %w[items_count last_activity_at seen_by_count ranges_string has_tagged_replies],
       structure: %w[topicable_id topicable_type tags],
       display: %w[comment_length_max max_depth newest_first pinned_at polls_one_at_a_time]
     },

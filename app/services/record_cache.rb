@@ -548,7 +548,9 @@ class RecordCache
   def add_topics(collection)
     return if exclude_types.include?('topic')
     merge_index(:topics_by_id, collection)
-    add_anonymous_poll_flags(collection.map(&:id))
+    topic_ids = collection.map(&:id)
+    add_anonymous_poll_flags(topic_ids)
+    add_active_polls_counts(topic_ids)
   end
 
   def add_anonymous_poll_flags(topic_ids)
@@ -558,6 +560,15 @@ class RecordCache
 
     anonymous_ids = Topic.where(id: ids).with_anonymous_polls.pluck(:id).to_set
     scope[:anonymous_polls_by_topic_id].merge!(ids.index_with { |id| anonymous_ids.include?(id) })
+  end
+
+  def add_active_polls_counts(topic_ids)
+    scope[:active_polls_counts_by_topic_id] ||= {}
+    ids = topic_ids.compact.uniq - scope[:active_polls_counts_by_topic_id].keys
+    return if ids.empty?
+
+    counts = Poll.active.where(topic_id: ids).group(:topic_id).count
+    scope[:active_polls_counts_by_topic_id].merge!(ids.index_with { |id| counts.fetch(id, 0) })
   end
 
   def add_discussions(collection)

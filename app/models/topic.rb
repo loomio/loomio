@@ -110,8 +110,8 @@ class Topic < ApplicationRecord
     self.class.with_anonymous_polls.exists?(id: id)
   end
 
-  def recount_active_polls!
-    RecordCounts.recount!(self) { { active_polls_count: polls.active.count } }
+  def active_polls_count
+    polls.active.count
   end
 
   validate :privacy_is_permitted_by_group

@@ -283,12 +283,19 @@ export default new class TopicService {
         collection: 'actions',
         icon: 'mdi-lock-outline',
         canPerform() {
-          return !topic.lockedAt && topic.activePollsCount === 0 && (
+          return !topic.lockedAt && (
             topic.adminsInclude(Session.user()) ||
             (topic.group().membersCanEditDiscussions && topic.membersInclude(Session.user()))
           );
         },
-        perform: () => this.lock(topic)
+        disabled() {
+          return topic.activePollsCount > 0;
+        },
+        disabledReason: 'action_dock.lock_thread_disabled_open_polls',
+        perform: () => {
+          if (topic.activePollsCount > 0) return;
+          return this.lock(topic);
+        }
       },
 
       unlock_thread: {

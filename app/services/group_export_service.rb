@@ -473,7 +473,6 @@ class GroupExportService
         User.update_membership_counts_for_ids((migrate_ids['users']&.values || []) + membership_user_ids)
         topic_ids = migrate_ids['topics']&.values || []
         Topic.where(id: topic_ids).order(:id).each do |topic|
-          topic.recount_active_polls!
           RecordCounts.recount!(topic) { { seen_by_count: topic.topic_readers.where.not(last_read_at: nil).count } }
         end
         legacy_root_ids = datas.filter_map do |data|

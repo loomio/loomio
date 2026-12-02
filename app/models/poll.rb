@@ -283,7 +283,7 @@ class Poll < ApplicationRecord
     :attachments]
 
   after_save :record_poll_option_names_change
-  after_save :update_poll_counts, if: -> { saved_changes.keys.intersect?(%w[id topic_id opened_at closed_at discarded_at]) }
+  after_save :update_poll_counts, if: -> { saved_changes.keys.intersect?(%w[id topic_id]) }
   after_destroy :update_poll_counts
   around_create :with_topics_write_lock_for_counts, prepend: true
   around_update :with_topics_write_lock_for_counts, if: -> { changes.keys.intersect?(TOPIC_WRITE_LOCK_ATTRIBUTES) }, prepend: true
@@ -373,8 +373,6 @@ class Poll < ApplicationRecord
     before, after = count_states
     RecordCounts.update!(Group, :polls_count,
       before: counted_group_id(before), after: counted_group_id(after), records: [group])
-    RecordCounts.update!(Topic, :active_polls_count,
-      before: counted_active_topic_id(before), after: counted_active_topic_id(after), records: [topic])
   end
 
   def counted_group_id(state)
@@ -384,13 +382,7 @@ class Poll < ApplicationRecord
     # mutual topic/poll autosave, use the loaded group until the topic has an ID.
     state['topic_id'] ? @count_group_ids.fetch(state['topic_id']) : group_id
   end
-
-  def counted_active_topic_id(state)
-    return unless state && state['discarded_at'].nil? && state['closed_at'].nil? && state['opened_at'].present?
-
-    state['topic_id']
-  end
-  private :update_poll_counts, :counted_group_id, :counted_active_topic_id
+  private :update_poll_counts, :counted_group_id
 
   # Operations that change a poll and its timeline must lock the topic first.
   # A branch move can change the owner while we wait; retry from a savepoint

@@ -306,7 +306,6 @@ class TopicService
       topic.update!(discarded_at: discarded_at, discarded_by: actor.id)
       topicable.update!(discarded_at: discarded_at, discarded_by: actor.id)
       topic.polls.update_all(discarded_at: discarded_at, discarded_by: actor.id)
-      topic.update_column(:active_polls_count, 0)
     end
     ActiveRecord.after_all_transactions_commit do
       ReindexDiscussionWorker.perform_later(topicable.id) if topicable.is_a?(Discussion)

@@ -70,6 +70,10 @@ class TopicSerializer < ApplicationSerializer
     cache_fetch(:anonymous_polls_by_topic_id, object.id) { object.has_anonymous_polls? }
   end
 
+  def active_polls_count
+    cache_fetch(:active_polls_counts_by_topic_id, object.id) { object.active_polls_count }
+  end
+
   def ranges
     object.ranges || []
   end

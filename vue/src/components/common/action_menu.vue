@@ -1,6 +1,9 @@
 <script setup lang="js">
 import { computed } from 'vue';
+import { useI18n } from 'vue-i18n';
 import { some } from 'lodash-es';
+
+const { t } = useI18n();
 
 const props = defineProps({
   actions: Object,
@@ -43,24 +46,34 @@ const canPerformAny = computed(() => some(props.actions, action => action.canPer
         span(v-if="!icon") {{name}}
 
     v-list(density="compact")
-      template(v-for="(action, name) in actions")
+      template(v-for="(action, name) in actions" :key="name")
         template(v-if="action.canPerform()")
+          v-tooltip(
+            v-if="action.disabled && action.disabled()"
+            location="start"
+            :text="t(action.disabledReason)")
+            template(v-slot:activator="{ props }")
+              div(v-bind="props")
+                v-list-item(
+                  disabled
+                  :class="'action-dock__button--' + name")
+                  template(v-slot:prepend)
+                    common-icon(:name="action.icon")
+                  v-list-item-title {{ t(action.name || 'action_dock.' + name, (action.nameArgs && action.nameArgs()) || {}) }}
           v-list-item(
-            v-if='!action.to && !action.href'
-            :key="name"
+            v-else-if='!action.to && !action.href'
             @click.stop="action.perform()"
             :class="'action-dock__button--' + name")
             template(v-slot:prepend)
               common-icon(:name="action.icon")
-            v-list-item-title(v-t="{path: (action.name || 'action_dock.'+name), args: (action.nameArgs && action.nameArgs()) }")
+            v-list-item-title {{ t(action.name || 'action_dock.' + name, (action.nameArgs && action.nameArgs()) || {}) }}
           v-list-item(
-            v-if='action.to || action.href'
-            :key="name"
+            v-else-if='action.to || action.href'
             :to="action.to && action.to()"
             :href="action.href && action.href()"
             @click.stop
             :class="'action-dock__button--' + name")
             template(v-slot:prepend)
               common-icon(:name="action.icon")
-            v-list-item-title(v-t="{path: (action.name || 'action_dock.'+name), args: (action.nameArgs && action.nameArgs()) }")
+            v-list-item-title {{ t(action.name || 'action_dock.' + name, (action.nameArgs && action.nameArgs()) || {}) }}
 </template>

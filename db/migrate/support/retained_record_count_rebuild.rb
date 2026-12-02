@@ -54,16 +54,13 @@ module RetainedRecordCountRebuild
       #{update_changed('users', %w[memberships_count])}
     SQL
     connection.execute(<<~SQL)
-      WITH poll_counts AS (
-        SELECT topic_id, COUNT(*) AS count FROM polls
-        WHERE discarded_at IS NULL AND closed_at IS NULL AND opened_at IS NOT NULL GROUP BY topic_id
-      ), reader_counts AS (
+      WITH reader_counts AS (
         SELECT topic_id, COUNT(*) AS count FROM topic_readers WHERE last_read_at IS NOT NULL GROUP BY topic_id
       ), counts AS MATERIALIZED (
-        SELECT t.id, COALESCE(p.count, 0) AS active_polls_count, COALESCE(r.count, 0) AS seen_by_count
-        FROM topics t LEFT JOIN poll_counts p ON p.topic_id = t.id LEFT JOIN reader_counts r ON r.topic_id = t.id
+        SELECT t.id, COALESCE(r.count, 0) AS seen_by_count
+        FROM topics t LEFT JOIN reader_counts r ON r.topic_id = t.id
       )
-      #{update_changed('topics', %w[active_polls_count seen_by_count])}
+      #{update_changed('topics', %w[seen_by_count])}
     SQL
     connection.execute(<<~SQL)
       WITH counts AS MATERIALIZED (

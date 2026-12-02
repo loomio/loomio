@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.2].define(version: 2026_12_02_000000) do
+ActiveRecord::Schema[8.2].define(version: 2026_12_02_000001) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -1282,7 +1282,6 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_02_000000) do
   end
 
   create_table "topics", force: :cascade do |t|
-    t.integer "active_polls_count", default: 0, null: false
     t.boolean "allow_comments", default: true, null: false
     t.boolean "allow_concurrent_polls", default: true, null: false
     t.boolean "allow_reactions", default: true, null: false

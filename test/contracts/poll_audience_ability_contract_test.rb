@@ -59,7 +59,7 @@ class PollAudienceAbilityContractTest < ActiveSupport::TestCase
         name: "#{role} #{topic_name} #{setting} #{state}#{' specified-voters' if specified}#{' locked' if locked} poll",
         roles: role_facts(user, topic).merge(poll_admin: poll.admins.exists?(user.id), poll_member: poll.members.exists?(user.id)),
         poll: serialized.slice(*POLL_FIELDS).merge("group_id" => topic.group_id, "anonymous_ballot_submitted" => false),
-        topic: raw(topic, %i[group_id locked_at topicable_type active_polls_count polls_one_at_a_time]),
+        topic: raw(topic, %i[group_id locked_at topicable_type polls_one_at_a_time]).merge("active_polls_count" => topic.active_polls_count),
         group: topic.group_id ? raw(topic.group, group_settings.keys).merge(allow_guests: true) : {},
         expected: {
           create: ability.can?(:create, Poll.new(topic: topic, author: user)),

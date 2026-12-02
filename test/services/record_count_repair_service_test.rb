@@ -39,8 +39,7 @@ class RecordCountRepairServiceTest < ActiveSupport::TestCase
     assert_equal group.poll_templates.kept.count, group.poll_templates_count
     assert_equal Membership.active.where(group_id: group.id_and_subgroup_ids).distinct.count(:user_id), group.org_members_count
     assert_equal user.memberships.count, user.reload.memberships_count
-    assert_equal topic.polls.active.count, topic.reload.active_polls_count
-    assert_equal topic.topic_readers.where.not(last_read_at: nil).count, topic.seen_by_count
+    assert_equal topic.topic_readers.where.not(last_read_at: nil).count, topic.reload.seen_by_count
     assert_equal item.children.count, item.reload.child_count
     [discussion, comment, outcome].each { |record| assert_equal record.versions.count, record.reload.versions_count }
     assert_equal [0, 0, 0], empty.reload.attributes.values_at('memberships_count', 'polls_count', 'org_members_count')
@@ -199,7 +198,7 @@ class RecordCountRepairServiceTest < ActiveSupport::TestCase
       assert access.any? { |show, _| show }, fixture
       assert access.any? { |show, _| !show }, fixture
       assert_nil TopicReaderSerializer.new(reader).last_read_at
-      topic.update_columns(active_polls_count: 999, seen_by_count: 999)
+      topic.update_columns(seen_by_count: 999)
 
       RecordCountRepairService.run(pause_seconds: 0)
 

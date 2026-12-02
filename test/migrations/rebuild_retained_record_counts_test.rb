@@ -18,7 +18,7 @@ class RebuildRetainedRecordCountsTest < ActiveSupport::TestCase
     group.update_columns(memberships_count: 999, pending_memberships_count: 999, admin_memberships_count: 999,
                          polls_count: 999, discussions_count: 999, poll_templates_count: 999,
                          org_members_count: 999)
-    topic.update_columns(active_polls_count: 999, seen_by_count: 999)
+    topic.update_columns(seen_by_count: 999)
     user.update_column(:memberships_count, 999)
     empty = Group.create!(name: 'Empty rebuilt group', group_privacy: 'secret')
     empty.update_columns(memberships_count: 999, polls_count: 999)

@@ -13,7 +13,7 @@ class RecordCloner
     Discussion => %w[id key topic_id attachments versions_count],
     Topic => %w[
       id group_id topicable_id topicable_type ranges_string
-      active_polls_count items_count seen_by_count
+      items_count seen_by_count
     ],
     Poll => %w[
       id key topic_id attachments versions_count
