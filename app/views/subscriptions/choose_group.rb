@@ -39,7 +39,9 @@ class Views::Subscriptions::ChooseGroup < Views::BasicLayout
         ) { group.full_name }
         if subscription&.plan.present?
           div(style: "margin-top: 4px; font-size: 13px; color: #6b7280;") do
-            plain subscription.plan.to_s.titleize
+            plan_label = subscription.metadata&.dig("billing_service_product_name").presence ||
+              subscription.plan.to_s.titleize
+            plain plan_label
             plain(subscription.is_active? ? " · Active" : " · Expired")
           end
         end
