@@ -1,18 +1,18 @@
 ---
 title: グループを始める
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 0b150ed0d45cdf188e78310227fe9a71a7a069b8
 source_file: docs/help/en/user_manual/groups/starting_a_group/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-12-03'
 sections:
-  introduction: 87ff87d962c1b084
+  introduction: e4a7f31457eb0382
   group-details: 0fcf6c809c12050b
   group-name: 2ba5592281dfcbcb
   group-handle: 64928a4bbab65b9b
   group-description: 48af06ef795dd9a9
 generated:
-  introduction: 21b1c0188c32b90b
+  introduction: 45da14edcc16f826
   group-details: daa11c1a5804aa90
   group-name: f442c33d848340d6
   group-handle: a639e6258c498ec4
@@ -25,7 +25,7 @@ title_generated: d7a3734d457e9b98
 
 # 新しいグループを始める
 
-Loomioを初めて利用する場合は、[Loomioのウェブサイト](https://www.loomio.com/)から無料トライアルでグループを始められます。無料トライアル中に3人が提案またはアンケートに投票すると、トライアル期間が30日間延長され、サブグループとゲストの機能も利用できるようになります。すでにLoomioを利用していて、別のグループを始めたい場合は、サイドバーの**新しいグループ**を選択します。サイドバーが閉じている場合は、ページ上部のグループ切り替えメニューから選択します。
+Loomioを初めて利用する場合は、[Loomioのウェブサイト](https://www.loomio.com/)から無料トライアルでグループを始められます。無料トライアル中に他の2人がグループに参加すると、トライアル期間が30日間延長され、Loomioチームのメンバーによる無料のトレーニング通話も利用できるようになります。すでにLoomioを利用していて、別のグループを始めたい場合は、サイドバーの**新しいグループ**を選択します。サイドバーが閉じている場合は、ページ上部のグループ切り替えメニューから選択します。
 
 ほとんどの組織では、親グループは1つで十分です。その中に必要な数だけ[サブグループ](/en/user_manual/groups/subgroups)を作成できます。
 

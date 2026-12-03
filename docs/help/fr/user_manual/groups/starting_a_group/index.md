@@ -1,18 +1,18 @@
 ---
 title: Créer un groupe
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 0b150ed0d45cdf188e78310227fe9a71a7a069b8
 source_file: docs/help/en/user_manual/groups/starting_a_group/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  'on': '2026-12-03'
 sections:
-  introduction: 87ff87d962c1b084
+  introduction: e4a7f31457eb0382
   group-details: 0fcf6c809c12050b
   group-name: 2ba5592281dfcbcb
   group-handle: 64928a4bbab65b9b
   group-description: 48af06ef795dd9a9
 generated:
-  introduction: ece5a1af3b4b7bd6
+  introduction: 48ef451bdbcad621
   group-details: 1662ffc8c220160d
   group-name: 841247d187364bda
   group-handle: 83ac4da1245edd6f
@@ -25,7 +25,7 @@ title_generated: 889aacd702b287dd
 
 # Créer un nouveau groupe
 
-Si vous découvrez Loomio, vous pouvez créer un groupe avec un essai gratuit depuis le [site web de Loomio](https://www.loomio.com/). Pendant l’essai gratuit, votre groupe bénéficie de 30 jours supplémentaires, avec les sous-groupes et les invités activés, dès que trois personnes votent dans une proposition ou un sondage. Si vous utilisez déjà Loomio et souhaitez créer un autre groupe, sélectionnez **Nouveau groupe** dans la barre latérale, ou dans le menu de sélection du groupe en haut de la page lorsque la barre latérale est masquée.
+Si vous découvrez Loomio, vous pouvez créer un groupe avec un essai gratuit depuis le [site web de Loomio](https://www.loomio.com/). Pendant l’essai gratuit, votre groupe bénéficie de 30 jours supplémentaires et d’un appel de formation gratuit avec un membre de l’équipe Loomio dès que deux autres personnes rejoignent le groupe. Si vous utilisez déjà Loomio et souhaitez créer un autre groupe, sélectionnez **Nouveau groupe** dans la barre latérale, ou dans le menu de sélection du groupe en haut de la page lorsque la barre latérale est masquée.
 
 La plupart des organisations n’ont besoin que d’un seul groupe parent, avec autant de [sous-groupes](/en/user_manual/groups/subgroups) que nécessaire à l’intérieur.
 
