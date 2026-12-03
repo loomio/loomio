@@ -2,6 +2,7 @@
 build/
 app/build/
 local.properties
+keystore.properties
 app/google-services.json
 *.keystore
 *.jks
