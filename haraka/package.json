@@ -30,6 +30,7 @@
     },
     "joi": "18.3.1",
     "nodemailer": "10.2.1",
-    "fast-xml-parser": "5.12.1"
+    "fast-xml-parser": "5.12.1",
+    "tar": "8.1.0"
   }
 }
