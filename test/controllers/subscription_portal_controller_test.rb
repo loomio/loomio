@@ -132,7 +132,12 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_requested :post, "https://subscriptions.example/api/v1/sessions", times: 2
   end
   test "lists subscription links when the coordinator administers several organizations" do
-    @group.create_subscription!(plan: "team", expires_at: 1.month.from_now) if @group.subscription.nil?
+    @group.update!(subscription: Subscription.create!(
+      owner: @user,
+      plan: "maxio-product-5972894",
+      info: { "billing_service_product_name" => "Loomio Community (monthly)" },
+      expires_at: 1.month.from_now
+    ))
     other_group = Group.new(name: "Other Cooperative", group_privacy: "secret")
     other_group.creator = @user
     other_group.save!
@@ -143,6 +148,7 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_response :success
     assert_select "a[href='#{subscription_portal_group_path(@group.id)}']", @group.full_name
     assert_select "a[href='#{subscription_portal_group_path(other_group.id)}']", other_group.full_name
+    assert_includes response.body, "Loomio Community (monthly)"
   end
 
   test "does not send a non-coordinator to the subscription service" do
