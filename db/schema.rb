@@ -151,7 +151,6 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_02_000001) do
 
   create_table "discussion_templates", force: :cascade do |t|
     t.boolean "allow_comments", default: true, null: false
-    t.boolean "allow_concurrent_polls", default: true, null: false
     t.boolean "allow_reactions", default: true, null: false
     t.jsonb "attachments", default: [], null: false
     t.integer "author_id"
@@ -184,7 +183,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_02_000001) do
     t.string "title_placeholder"
     t.datetime "updated_at", null: false
     t.boolean "attachments_admin_only", default: false, null: false
-    t.boolean "polls_one_at_a_time", default: false
+    t.boolean "polls_one_at_a_time", default: false, null: false
     t.index ["author_id"], name: "index_discussion_templates_on_author_id"
     t.index ["discarded_at"], name: "index_discussion_templates_on_discarded_at"
     t.index ["discarded_by"], name: "index_discussion_templates_on_discarded_by"
@@ -1283,7 +1282,6 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_02_000001) do
 
   create_table "topics", force: :cascade do |t|
     t.boolean "allow_comments", default: true, null: false
-    t.boolean "allow_concurrent_polls", default: true, null: false
     t.boolean "allow_reactions", default: true, null: false
     t.integer "comment_length_max"
     t.datetime "created_at", null: false
@@ -1306,7 +1304,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_02_000001) do
     t.datetime "updated_at", null: false
     t.boolean "has_tagged_replies", default: false, null: false
     t.boolean "attachments_admin_only", default: false, null: false
-    t.boolean "polls_one_at_a_time", default: false
+    t.boolean "polls_one_at_a_time", default: false, null: false
     t.index ["discarded_at"], name: "index_topics_on_discarded_at_null", where: "(discarded_at IS NULL)"
     t.index ["discarded_by"], name: "index_topics_on_discarded_by"
     t.index ["group_id", "last_activity_at"], name: "index_topics_on_group_last_activity_inbox", order: { last_activity_at: :desc }, where: "(discarded_at IS NULL)"

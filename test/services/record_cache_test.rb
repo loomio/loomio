@@ -346,6 +346,7 @@ class RecordCacheTest < ActiveSupport::TestCase
     items = TopicItem.where(topic_id: topic.id).order(:id).to_a
     cache = RecordCache.new
     cache.scope[:anonymous_polls_by_topic_id] = {topic.id => false}
+    cache.scope[:active_polls_counts_by_topic_id] = {topic.id => 0}
 
     queries = capture_sql do
       cache.add_topics([topic])
