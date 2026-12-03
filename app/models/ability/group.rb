@@ -85,11 +85,10 @@ module Ability::Group
     can :create, ::Group do |group|
       user.email_verified? && (
         (group.is_parent? && (user.is_admin || AppConfig.app_features[:create_group])) ||
-        (group.parent.present? &&
-          !Subscription.for(group.parent).subgroups_limit_reached?(group.parent) && (
-            user_is_admin_of?(group.parent_id) ||
-            (user_is_member_of?(group.parent_id) && group.parent.members_can_create_subgroups?)
-          ))
+        (group.parent.present? && (
+          user_is_admin_of?(group.parent_id) ||
+          (user_is_member_of?(group.parent_id) && group.parent.members_can_create_subgroups?)
+        ))
       )
     end
 

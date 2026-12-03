@@ -160,20 +160,8 @@ export default
       }
     },
 
-    subgroupsLimitReached() {
-      if (!this.group.parentId) return false;
-      const parent = this.group.parent();
-      const sub = parent?.subscription;
-      if (!sub || sub.max_subgroups == null) return false;
-      return sub.max_subgroups <= 0 || parent.subgroupsCount >= sub.max_subgroups;
-    },
-
     submitIsDisabled() {
-      return !this.group.name || this.subgroupsLimitReached || (!this.group.parentId && !this.group.category)
-    },
-
-    showUpgradeAlert() {
-      return this.subgroupsLimitReached
+      return !this.group.name || (!this.group.parentId && !this.group.category)
     }
   }
 };
@@ -193,8 +181,6 @@ v-card.group-form(:title="group.parentId ? $t('group_form.start_subgroup_heading
         help-link(path="user_manual/groups/subgroups")
 
     v-select.group-form__parent-group(v-if="parentGroups.length > 1" v-model='group.parentId' :items="parentGroups" :label="$t('group_form.parent_group')")
-    v-alert.mb-4(v-if="showUpgradeAlert" color="error" variant="tonal")
-      span(v-html="$t('group_form.upgrade_for_subgroups', {parent: group.parent().name})")
     v-text-field.group-form__name#group-name(
       v-model='group.name'
       :placeholder="$t(groupNamePlaceholder)"
