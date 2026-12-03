@@ -90,7 +90,7 @@ docker compose up -d --no-deps --force-recreate haraka
 
 The forwarding plugin accepts only explicitly configured local recipients. Staff and application recipients are separated at RCPT time. A temporary queue-write failure returns SMTP 450 so the sending server retries. After acceptance, Haraka's outbound queue retries temporary delivery failures. Include a postmaster rule so delivery failures reach a monitored address, or set `LOOMIO_MAIL_FORWARD_SENDER` to another configured alias.
 
-Direct delivery to the destination mail server requires outbound TCP port 25. The SPF record for the local envelope sender must authorize the relay. Haraka preserves `From`, `Reply-To`, `Date`, `Message-ID`, DKIM signatures, and MIME parts, including attachments.
+Direct delivery to the destination mail server requires outbound TCP port 25. By default, Haraka rewrites the SMTP envelope sender to `LOOMIO_MAIL_FORWARD_SENDER` (default `postmaster@REPLY_HOSTNAME`), so the SPF record for the local envelope sender must authorize the relay. When forwarding to a trusted Inbound Gateway that evaluates SPF against the upstream sender IP (such as Google Workspace Inbound Gateway), set `LOOMIO_MAIL_FORWARD_PRESERVE_ENVELOPE=true` to keep the original envelope sender intact. Haraka preserves `From`, `Reply-To`, `Date`, `Message-ID`, DKIM signatures, and MIME parts, including attachments.
 
 If you used Rails staff forwarding, export your existing rules, configure and verify them in Haraka, and let queued `ForwardMailer.forward_message` jobs finish before upgrading the app and worker. Staff mail now goes through Haraka directly and bypasses Rails Action Mailbox.
 

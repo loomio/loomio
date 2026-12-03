@@ -38,6 +38,7 @@ exports.load_forwarding_config = function () {
   }
   this.forward_rules = forwardRules;
   this.forward_sender = forwardSender;
+  this.preserve_envelope = process.env.LOOMIO_MAIL_FORWARD_PRESERVE_ENVELOPE === 'true';
 };
 
 exports.route_recipient = function (next, connection, [recipient]) {
@@ -62,10 +63,15 @@ exports.queue_forward = function (next, connection) {
     return next(DENYSOFT, 'Forwarding destination unavailable');
   }
   transaction.rcpt_to = [...new Set(destinations)].map((destination) => new Address(destination));
-  // Keep From, Reply-To, Date, Message-ID and MIME content intact. Only the
-  // SMTP envelope sender changes for SPF; failures reach a monitored alias.
+  // Keep From, Reply-To, Date, Message-ID and MIME content intact. By default,
+  // rewrite the SMTP envelope sender for SPF so failures reach a monitored alias;
+  // when delivering to a trusted Inbound Gateway (e.g. Google Workspace), set
+  // LOOMIO_MAIL_FORWARD_PRESERVE_ENVELOPE=true so the gateway validates SPF
+  // against the original sender and upstream IP.
   // Preserve null senders so failed delivery reports cannot cause bounce loops.
-  if (transaction.mail_from.address) transaction.mail_from = this.forward_sender;
+  if (!this.preserve_envelope && transaction.mail_from.address) {
+    transaction.mail_from = this.forward_sender;
+  }
   this.outbound.send_trans_email(transaction, (status) => {
     if (status === OK) return next(OK, 'Forwarded message queued');
     next(DENYSOFT, 'Unable to queue forwarded message; retry later');

@@ -11,6 +11,7 @@ global.DENYSOFT = 903;
 
 afterEach(() => {
   for (const key of ['REPLY_HOSTNAME', 'SUPPORT_EMAIL', 'LOOMIO_MAIL_FORWARD_SENDER',
+    'LOOMIO_MAIL_FORWARD_PRESERVE_ENVELOPE',
     'LOOMIO_MAIL_FORWARD_ARC_KEY_PATH', 'LOOMIO_MAIL_FORWARD_ARC_SELECTOR']) delete process.env[key];
 });
 
@@ -105,6 +106,16 @@ test('preserves a null envelope sender on delivery reports to avoid bounce loops
     next(OK);
   };
   assert.equal((await queue(plugin, transaction)).status, OK);
+});
+
+test('preserves the original envelope sender when LOOMIO_MAIL_FORWARD_PRESERVE_ENVELOPE is true', async () => {
+  process.env.LOOMIO_MAIL_FORWARD_PRESERVE_ENVELOPE = 'true';
+  const plugin = pluginFor();
+  const transaction = await transactionFor('From: Sender <sender@example.com>\n\nHello\n', 'sender@example.com');
+  let queued;
+  plugin.outbound.send_trans_email = (value, next) => { queued = value; next(OK); };
+  assert.equal((await queue(plugin, transaction)).status, OK);
+  assert.equal(queued.mail_from.address, 'sender@example.com');
 });
 
 test('never acknowledges staff mail until its durable queue write succeeds', async () => {
