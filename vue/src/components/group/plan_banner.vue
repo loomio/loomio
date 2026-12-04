@@ -6,9 +6,11 @@ import AppConfig from '@/shared/services/app_config';
 import EventBus from '@/shared/services/event_bus';
 import Session from '@/shared/services/session';
 import SubscriptionService from '@/shared/services/subscription_service';
+import NativeBridge from '@/shared/services/native_bridge.mjs';
 
 const { group } = defineProps({ group: Object });
 const { t } = useI18n();
+const isIOS = NativeBridge.isIOS();
 
 const REQUIRED_MEMBERS = 3;
 
@@ -62,7 +64,7 @@ const alertColor = computed(() => {
   return 'info';
 });
 const visible = computed(() => (
-  Boolean(subscription.value) && isLoggedIn.value && isMember.value && (isDisabled.value || (isTrial.value && isAdmin.value))
+  Boolean(subscription.value) && isLoggedIn.value && isMember.value && (isDisabled.value || (!isIOS && isTrial.value && isAdmin.value))
 ));
 
 function inviteByEmail() {
@@ -98,6 +100,7 @@ v-alert.plan-banner.my-4(
         common-icon.mr-1(name="mdi-calendar-clock" color="currentColor")
         span {{ t('onboarding_card.book_training_call') }}
       v-btn.plan-banner__upgrade(
+        v-if="!isIOS"
         :color="alertColor"
         :variant="isNearingExpiry ? 'elevated' : 'outlined'"
         :href="upgradeUrl"

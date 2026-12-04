@@ -11,6 +11,7 @@ import Flash from '@/shared/services/flash';
 import { I18n } from '@/i18n';
 import LmoUrlService from '@/shared/services/lmo_url_service';
 import SubscriptionService from '@/shared/services/subscription_service';
+import NativeBridge from '@/shared/services/native_bridge.mjs';
 import RecipientsAutocomplete from '@/components/common/recipients_autocomplete';
 import DiscussionTemplateHelpPanel from '@/components/discussion_template/help_panel';
 import { useCurrentUserGroups } from '@/composables/useCurrentUserGroups';
@@ -35,6 +36,7 @@ const form = ref(null);
 // Data
 const tab = ref(0);
 const upgradeUrl = SubscriptionService.upgradeUrl();
+const isIOS = NativeBridge.isIOS();
 const submitIsDisabled = ref(false);
 const searchResults = ref([]);
 const initialRecipients = ref([]);
@@ -225,7 +227,8 @@ v-form(ref="form" @submit.prevent="submit")
       v-alert.mb-4(v-if="!discussion.groupId && !discussionTemplate && !discussion.id" type="info" variant="tonal" density="compact") {{ $t('discussion_form.direct_discussion_hint') }}
 
       div(v-if="showUpgradeMessage")
-        p(v-if="!subscriptionActive" v-html="$t('discussion.subscription_canceled', {upgradeUrl: upgradeUrl})")
+        p(v-if="!subscriptionActive && isIOS") {{ $t('current_plan_button.subscription_ended') }}
+        p(v-else-if="!subscriptionActive" v-html="$t('discussion.subscription_canceled', {upgradeUrl: upgradeUrl})")
 
       v-alert.discussion-form__forbidden(v-if="loaded && !discussion.id && subscriptionActive && !canStartThread" type="error" variant="tonal") {{ $t('error_page.forbidden') }}
 

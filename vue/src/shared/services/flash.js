@@ -1,5 +1,6 @@
 import EventBus from '@/shared/services/event_bus';
 import SubscriptionService from '@/shared/services/subscription_service';
+import NativeBridge from '@/shared/services/native_bridge.mjs';
 
 const createFlashLevel = (level, duration) => (function(translateKey, translateValues, actionKey, actionFn) {
   if (translateKey) { return EventBus.$emit("flashMessage", {
@@ -42,7 +43,7 @@ export default class Flash {
   static serverError(error, inlineFields = []) {
     if (error.flash) { return Flash.fromServer(error.flash); }
     if (error.error) {
-      const actionUrl = error.action === 'upgrade' ? SubscriptionService.upgradeUrl() : null;
+      const actionUrl = (error.action === 'upgrade' && !NativeBridge.isIOS()) ? SubscriptionService.upgradeUrl() : null;
       const action = actionUrl ? 'current_plan_button.upgrade' : null;
       Flash.custom(error.error, 'error', null, action, actionUrl);
     } else if (error.errors) {

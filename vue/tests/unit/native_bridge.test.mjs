@@ -4,7 +4,10 @@ import test from 'node:test';
 import { createNativeBridge } from '../../src/shared/services/native_bridge.mjs';
 
 test('native bridge is unavailable in an ordinary browser', () => {
-  assert.equal(createNativeBridge({}).available(), false);
+  const bridge = createNativeBridge({});
+  assert.equal(bridge.available(), false);
+  assert.equal(bridge.platform(), null);
+  assert.equal(bridge.isIOS(), false);
 });
 
 test('native bridge sends only the versioned action envelope', async () => {
@@ -23,6 +26,8 @@ test('native bridge sends only the versioned action envelope', async () => {
   });
 
   assert.equal(bridge.available(), true);
+  assert.equal(bridge.platform(), 'ios');
+  assert.equal(bridge.isIOS(), true);
   assert.equal((await bridge.invoke('getCapabilities')).push_registered, true);
   assert.deepEqual(messages, [{ version: 1, action: 'getCapabilities' }]);
 });
@@ -61,6 +66,8 @@ test('native bridge supports Android WebViewCompat message listener', async () =
 
   const bridge = createNativeBridge({ loomioNative: androidHandler });
   assert.equal(bridge.available(), true);
+  assert.equal(bridge.platform(), 'android');
+  assert.equal(bridge.isIOS(), false);
   const response = await bridge.invoke('openSettings');
   assert.equal(response.platform, 'android');
   assert.equal(response.push_registered, true);

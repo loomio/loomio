@@ -3,6 +3,7 @@ import Records        from '@/shared/services/records';
 import EventBus from '@/shared/services/event_bus';
 import AppConfig      from '@/shared/services/app_config';
 import SubscriptionService from '@/shared/services/subscription_service';
+import NativeBridge from '@/shared/services/native_bridge.mjs';
 import RecipientsAutocomplete from '@/components/common/recipients_autocomplete';
 import GroupAbility from '@/shared/abilities/group_ability';
 import Flash   from '@/shared/services/flash';
@@ -30,6 +31,7 @@ export default
       groupIds: [this.group.id],
       message: null,
       upgradeUrl: SubscriptionService.upgradeUrl(this.group.parentOrSelf()),
+      isIOS: NativeBridge.isIOS(),
       invitationsRemaining: ((this.subscription && this.subscription.max_members) || 0) - this.group.parentOrSelf().orgMembersCount
     };
   },
@@ -133,7 +135,8 @@ v-card.group-invitation-form(:title="$t('announcement.send_group',  {name: group
   div.py-8(v-if="!group.subscriptionActive()")
     .announcement-form__invite
       //- p(v-if="invitationsRemaining < 1" v-html="$t('announcement.form.no_invitations_remaining', {upgradeUrl: upgradeUrl, maxMembers: subscription.max_members})")
-      p(v-html="$t('discussion.subscription_canceled', {upgradeUrl: upgradeUrl})")
+      p(v-if="isIOS") {{ $t('current_plan_button.subscription_ended') }}
+      p(v-else v-html="$t('discussion.subscription_canceled', {upgradeUrl: upgradeUrl})")
   v-card-text(v-else)
     v-alert.mb-4(variant="tonal" color="info")
       p.mb-2(v-t="'invitation_form.enter_emails_of_people_to_invite'")
@@ -152,7 +155,7 @@ v-card.group-invitation-form(:title="$t('announcement.send_group',  {name: group
       exclude-members
       @new-query="newQuery"
       @new-recipients="newRecipients")
-    div.text-medium-emphasis(v-if="subscription.max_members")
+    div.text-medium-emphasis(v-if="subscription.max_members && !isIOS")
       p.text-body-small(v-if="!tooManyInvitations" v-html="$t('announcement.form.invitations_remaining', {count: invitationsRemaining, upgradeUrl: upgradeUrl })")
       p.text-body-small(v-if="tooManyInvitations" v-html="$t('announcement.form.too_many_invitations', {upgradeUrl: upgradeUrl})")
     div.mb-4(v-if="invitableGroups.length > 1")

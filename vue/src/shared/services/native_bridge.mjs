@@ -34,6 +34,16 @@ export function createNativeBridge(browserWindow = globalThis.window) {
         typeof androidHandler?.postMessage === 'function';
     },
 
+    platform() {
+      if (typeof iosHandler?.postMessage === 'function') return 'ios';
+      if (typeof androidHandler?.postMessage === 'function') return 'android';
+      return null;
+    },
+
+    isIOS() {
+      return this.platform() === 'ios';
+    },
+
     async invoke(action) {
       if (!this.available()) throw new Error('native_bridge_unavailable');
 

@@ -5,6 +5,7 @@ import LmoUrlService from '@/shared/services/lmo_url_service';
 import AppConfig from '@/shared/services/app_config';
 import Session from '@/shared/services/session';
 import SubscriptionService from '@/shared/services/subscription_service';
+import NativeBridge from '@/shared/services/native_bridge.mjs';
 import Flash from '@/shared/services/flash';
 
 const { group } = defineProps({
@@ -39,7 +40,7 @@ const invitationMessage = computed(() => {
 });
 
 const showTrialNote = computed(() => (
-  !Session.user().emailInvitationsAllowed() && !group.emailInvitationsAllowed()
+  !NativeBridge.isIOS() && !Session.user().emailInvitationsAllowed() && !group.emailInvitationsAllowed()
 ));
 
 const upgradeUrl = computed(() => SubscriptionService.upgradeUrl(group.parentOrSelf()));
