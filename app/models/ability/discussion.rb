@@ -3,7 +3,10 @@ module Ability::Discussion
     super(user)
 
     can [ :show, :print ], ::Discussion do |discussion|
-      TopicQuery.visible_to(user: user).where(topicable_type: 'Discussion', topicable_id: discussion.id).exists?
+      discussion.topic_id.present? &&
+        TopicQuery.visible_to(user: user, topic_id: discussion.topic_id)
+                  .where(topicable_type: 'Discussion', topicable_id: discussion.id)
+                  .exists?
     end
 
     can :update_version, ::Discussion do |discussion|

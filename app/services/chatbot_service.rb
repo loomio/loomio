@@ -120,7 +120,7 @@ class ChatbotService
         ).as_json
         response = deliver_webhook(chatbot.server, payload)
         unless response.is_a?(Net::HTTPSuccess)
-          Sentry.capture_message(
+          Rails.logger.warn(
             "chatbot id #{chatbot.id} post #{topic_item.class.name} id #{topic_item.id} failed: " \
             "code: #{response&.code} body: #{response&.body}"
           )

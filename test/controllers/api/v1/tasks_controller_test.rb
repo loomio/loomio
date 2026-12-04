@@ -291,6 +291,59 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
     refute_includes uids, 94002
   end
 
+  test "index batches visibility checks across discussions, polls, outcomes, and comments without N+1 queries" do
+    topic = @discussion.topic
+    topic.update!(polls_one_at_a_time: false)
+    poll = PollService.create(params: {
+      topic_id: topic.id, title: 'Batch visibility poll', poll_type: 'proposal',
+      details: 'Poll details', details_format: 'html', poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now
+    }, actor: @author)
+    PollService.close(poll: poll, actor: @author)
+    outcome = OutcomeService.create(outcome: Outcome.new(poll: poll, statement: 'Outcome statement', statement_format: 'html'), actor: @author)
+    kept_comment = CommentService.create(comment: Comment.new(parent: @discussion, body: 'Kept comment', body_format: 'html'), actor: @author)
+    discarded_comment = CommentService.create(comment: Comment.new(parent: @discussion, body: 'Discarded comment', body_format: 'html'), actor: @author)
+    discarded_comment.discard!
+
+    secret_group = Group.create!(name: "Unrelated Secret Group", group_privacy: "secret", is_visible_to_public: false)
+    secret_group.add_admin!(@author)
+    secret_disc = DiscussionService.create(params: { title: "Secret disc", group_id: secret_group.id }, actor: @author)
+
+    t_poll = Task.create!(record: poll, author: @doer, doer: @doer, name: "Poll task", uid: "batch-poll")
+    t_outcome = Task.create!(record: outcome, author: @doer, doer: @doer, name: "Outcome task", uid: "batch-outcome")
+    t_comment = Task.create!(record: kept_comment, author: @doer, doer: @doer, name: "Comment task", uid: "batch-comment")
+    t_discarded = Task.create!(record: discarded_comment, author: @doer, doer: @doer, name: "Discarded comment task", uid: "batch-discarded")
+    t_secret = Task.create!(record: secret_disc, author: @doer, doer: @doer, name: "Secret task", uid: "batch-secret")
+
+    get :index
+    assert_response :success
+    returned_ids = response.parsed_body.fetch('tasks').map { |t| t['id'] }
+    assert_includes returned_ids, t_poll.id
+    assert_includes returned_ids, t_outcome.id
+    assert_includes returned_ids, t_comment.id
+    refute_includes returned_ids, t_discarded.id
+    refute_includes returned_ids, t_secret.id
+
+    # Adding 10 more discussion tasks must not add per-task TopicQuery UNION checks
+    count_union_queries = -> do
+      queries = []
+      callback = ->(_name, _start, _finish, _id, payload) do
+        sql = payload[:sql].to_s
+        queries << sql if sql.include?("UNION") && sql.include?("topics")
+      end
+      ActiveSupport::Notifications.subscribed(callback, "sql.active_record") { get :index }
+      queries.size
+    end
+
+    before_unions = count_union_queries.call
+    10.times do |i|
+      d = DiscussionService.create(params: { title: "Extra disc #{i}", group_id: @group.id }, actor: @author)
+      Task.create!(record: d, author: @doer, doer: @doer, name: "Extra task #{i}", uid: "extra-#{i}")
+    end
+    after_unions = count_union_queries.call
+
+    assert_equal before_unions, after_unions, "Expected constant TopicQuery UNION count regardless of task count"
+  end
+
   private
 
   def task_list_html(uid, author, assignee: nil)

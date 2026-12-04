@@ -99,4 +99,32 @@ class ChatbotServiceTest < ActiveSupport::TestCase
     assert_requested :post, webhook_url, times: 1
     assert_empty captured_messages
   end
+
+  test "publish_topic_item logs non-2xx webhook responses without reporting to Sentry" do
+    webhook_url = 'https://hooks.example.test/method-not-allowed'
+    captured_messages = []
+
+    SafeHttpService.stub(:safe_to_fetch?, true) do
+      Chatbot.create!(
+        name: 'Broken webhook',
+        group: @group,
+        author: @admin,
+        kind: 'webhook',
+        webhook_kind: 'slack',
+        server: webhook_url,
+        event_kinds: [@topic_item.kind]
+      )
+    end
+
+    WebMock.stub_request(:post, webhook_url).to_return(status: 405, body: '')
+
+    Sentry.stub(:capture_message, ->(message) { captured_messages << message }) do
+      Resolv.stub(:getaddresses, ['93.184.216.34']) do
+        ChatbotService.publish_topic_item!(@topic_item.id)
+      end
+    end
+
+    assert_requested :post, webhook_url, times: 1
+    assert_empty captured_messages
+  end
 end
