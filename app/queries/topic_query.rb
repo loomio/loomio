@@ -112,7 +112,7 @@ class TopicQuery
     end
 
     Topic
-      .from("(#{arms[0].to_sql} UNION ALL #{arms[1].to_sql}) AS topics")
+      .from("(#{arms[0].to_sql} UNION #{arms[1].to_sql}) AS topics")
       .includes(:topicable)
   end
 

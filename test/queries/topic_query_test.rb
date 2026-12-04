@@ -288,6 +288,23 @@ class TopicQueryTest < ActiveSupport::TestCase
     refute_includes TopicQuery.visible_to(user: @user), disc.topic
   end
 
+  test "does not duplicate topics when a user matches both membership and guest reader arms" do
+    topic = @discussion.topic
+    topic.add_guest!(@user, @author)
+
+    assert_equal [topic.id], TopicQuery.visible_to(user: @user).where(id: topic.id).map(&:id)
+    assert_equal [topic.id], TopicQuery.relevant_to(user: @user).where(id: topic.id).map(&:id)
+  end
+
+  test "does not duplicate public topics when a user is also a guest reader" do
+    public_topic = discussions(:public_discussion).topic
+    non_member = users(:alien)
+    public_topic.add_guest!(non_member, @author)
+
+    assert_equal [public_topic.id], TopicQuery.visible_to(user: non_member).where(id: public_topic.id).map(&:id)
+    assert_equal [public_topic.id], TopicQuery.relevant_to(user: non_member, group_ids: [public_topic.group_id]).where(id: public_topic.id).map(&:id)
+  end
+
   # -- Tags --
 
   test "returns tagged topics" do

@@ -111,6 +111,16 @@ class TopicService
                     private: moved_discussion_privacy_for(topic, destination))
       PgSearch::Document.where(topic_id: topic.id).update_all(group_id: topic.group_id)
 
+      if destination.present?
+        # Active members of the destination group inherit access via membership,
+        # so clear stale guest flags (e.g. from a direct thread or prior guest
+        # invite) and any prior reader revocation.
+        topic.topic_readers
+          .where(user_id: Membership.active.where(group_id: destination.id).select(:user_id))
+          .where("guest = TRUE OR revoked_at IS NOT NULL")
+          .update_all(guest: false, revoked_at: nil, revoker_id: nil, updated_at: Time.current)
+      end
+
       if retain_members
         actor.ability.authorize!(:add_guests, topic)
         unless direct
