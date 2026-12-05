@@ -166,4 +166,75 @@ module RecordCache::Loaders
       cache.add_topic_items_complete(records)
     end
   end
+
+  class Task < RecordCache::Loader
+    def load
+      cache.user_ids.concat(records.filter_map(&:author_id))
+      ActiveRecord::Associations::Preloader.new(
+        records: records, associations: [:record, :tasks_users]
+      ).call
+
+      task_records = records.filter_map(&:record)
+      discussions = task_records.grep(::Discussion)
+      polls = task_records.grep(::Poll)
+      outcomes = task_records.grep(::Outcome)
+      comments = task_records.grep(::Comment)
+      groups = task_records.grep(::Group)
+
+      topic_ids = []
+
+      if comments.any?
+        cache.add_comments(comments)
+        cache.add_reactions_for_itemables(comments)
+        comment_items = ::TopicItem.where(kind: 'new_comment', itemable_type: 'Comment', itemable_id: comments.map(&:id)).to_a
+        cache.add_topic_items(comment_items)
+        topic_ids.concat(comment_items.map(&:topic_id))
+      end
+
+      all_polls_by_id = polls.index_by(&:id)
+      if outcomes.any?
+        cache.add_outcomes(outcomes)
+        missing_outcome_poll_ids = outcomes.filter_map(&:poll_id).uniq - all_polls_by_id.keys
+        if missing_outcome_poll_ids.any?
+          ::Poll.where(id: missing_outcome_poll_ids).each { |poll| all_polls_by_id[poll.id] = poll }
+        end
+      end
+
+      if discussions.any?
+        cache.add_discussions(discussions)
+        topic_ids.concat(discussions.map(&:topic_id))
+      end
+
+      topic_ids.concat(all_polls_by_id.values.map(&:topic_id))
+      topic_ids = topic_ids.compact.uniq
+
+      topics = topic_ids.any? ? ::Topic.where(id: topic_ids).to_a : []
+      if topics.any?
+        cache.add_topics(topics)
+        add_topic_readers(topic_ids)
+
+        cached_discussion_ids = discussions.map(&:id).to_set
+        missing_discussion_ids = topics.filter_map do |topic|
+          topic.topicable_id if topic.topicable_type == 'Discussion' && !cached_discussion_ids.include?(topic.topicable_id)
+        end.uniq
+        cache.add_discussions(::Discussion.where(id: missing_discussion_ids)) if missing_discussion_ids.any?
+
+        missing_poll_ids = topics.filter_map do |topic|
+          topic.topicable_id if topic.topicable_type == 'Poll' && !all_polls_by_id.key?(topic.topicable_id)
+        end.uniq
+        if missing_poll_ids.any?
+          ::Poll.where(id: missing_poll_ids).each { |poll| all_polls_by_id[poll.id] = poll }
+        end
+      end
+
+      if all_polls_by_id.any?
+        all_polls = all_polls_by_id.values
+        cache.add_polls_options_stances_outcomes(all_polls)
+        cache.add_reactions_for_itemables(all_polls)
+      end
+
+      group_ids = (topics.map(&:group_id) + groups.map(&:id)).compact.uniq
+      add_groups(group_ids) if group_ids.any?
+    end
+  end
 end

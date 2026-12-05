@@ -28,7 +28,8 @@ class RecordCache
     'Comment' => Loaders::Comment,
     'MembershipRequest' => Loaders::MembershipRequest,
     'SearchResult' => Loaders::SearchResult,
-    'TopicItem' => Loaders::TopicItem
+    'TopicItem' => Loaders::TopicItem,
+    'Task' => Loaders::Task
   }.freeze
 
   attr_accessor :scope

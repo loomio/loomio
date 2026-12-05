@@ -982,6 +982,23 @@ class PollServiceTest < ActiveSupport::TestCase
     assert_equal count, poll.voters.count
   end
 
+  test "group_members_added bypasses invitation limit for existing group members" do
+    poll = create_poll(specified_voters_only: false)
+    new_member = create_unique_user("overlimitmember")
+    Membership.create!(user: new_member, group: @group, accepted_at: Time.current)
+
+    original = UserInviter.method(:check_invitation_limit!)
+    UserInviter.define_singleton_method(:check_invitation_limit!) { |**| raise ThrottleService::LimitReached }
+    begin
+      assert_nothing_raised do
+        PollService.group_members_added(@group.id)
+      end
+      assert poll.voters.exists?(id: new_member.id)
+    ensure
+      UserInviter.define_singleton_method(:check_invitation_limit!, original)
+    end
+  end
+
   test "creates public topic when group requires public discussions" do
     open_group = Group.new(
       name: "Open Group #{SecureRandom.hex(4)}",

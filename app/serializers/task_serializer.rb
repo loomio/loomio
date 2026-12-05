@@ -18,7 +18,12 @@ class TaskSerializer < ApplicationSerializer
   end
 
   def topic
-    object.record.topic
+    item = scope[:cache]&.scope&.dig(:topic_items_by_kind_and_itemable_id, 'new_comment', object.record_id)
+    if item
+      cache_fetch(:topics_by_id, item.topic_id) { item.topic }
+    else
+      object.record.topic
+    end
   end
 
   def include_topic?

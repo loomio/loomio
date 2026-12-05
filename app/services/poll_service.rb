@@ -298,18 +298,22 @@ class PollService
     end
   end
 
-  def self.create_stances(poll:, actor:, user_ids: [], emails: [], audience: nil, include_actor: false)
+  def self.create_stances(poll:, actor:, user_ids: [], emails: [], audience: nil, include_actor: false, bypass_inviter: false)
     poll.with_topic_lock do
       existing_voter_ids = Stance.latest.where(poll_id: poll.id).pluck(:participant_id)
 
-      users = UserInviter.where_or_create!(
-        actor: actor,
-        model: poll,
-        user_ids: user_ids,
-        audience: audience,
-        include_actor: include_actor,
-        emails: emails
-      ).where.not(id: existing_voter_ids)
+      users = if bypass_inviter
+        User.active.where(id: user_ids).where.not(id: existing_voter_ids)
+      else
+        UserInviter.where_or_create!(
+          actor: actor,
+          model: poll,
+          user_ids: user_ids,
+          audience: audience,
+          include_actor: include_actor,
+          emails: emails
+        ).where.not(id: existing_voter_ids)
+      end
       next Stance.none unless users.exists?
 
       reinvited_user_ids = Stance.revoked.where(poll_id: poll.id).pluck(:participant_id) & users.pluck(:id)
@@ -482,7 +486,8 @@ class PollService
     create_stances(
       poll: poll,
       actor: poll.author,
-      user_ids: (member_ids - poll.voter_ids) - revoked_user_ids
+      user_ids: (member_ids - poll.voter_ids) - revoked_user_ids,
+      bypass_inviter: true
     )
   end
 

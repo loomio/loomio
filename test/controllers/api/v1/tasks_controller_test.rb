@@ -60,6 +60,28 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
     assert_includes body.fetch("topics").map { |record| record.fetch("id") }, comment.topic_id
   end
 
+  test "index warms RecordCache for tasks without fallback queries" do
+    comment = comments(:public_discussion_comment)
+    Task.create!(
+      record: comment,
+      author: @doer,
+      doer: @doer,
+      name: "Follow up on the comment",
+      uid: "comment-task-cache"
+    )
+
+    fallbacks = []
+    subscriber = ActiveSupport::Notifications.subscribe('record_cache.fallback') do |_name, _start, _finish, _id, payload|
+      fallbacks << payload
+    end
+
+    get :index
+    assert_response :success
+    assert_empty fallbacks
+  ensure
+    ActiveSupport::Notifications.unsubscribe(subscriber) if subscriber
+  end
+
   test "does not fetch tasks when record access is revoked" do
     Membership.where(group_id: @group.id, user_id: @doer.id).update_all(revoked_at: Time.current)
     @doer.reload

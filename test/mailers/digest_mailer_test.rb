@@ -118,6 +118,36 @@ class DigestMailerTest < ActionMailer::TestCase
     assert_includes notification_text, "Please review email from unrecognised sender"
   end
 
+  test "digest renders poll_edited topic item without missing translation" do
+    @user.update!(email_catch_up_day: 7)
+    @group.add_member!(@user)
+    poll = PollService.create(
+      params: {
+        title: "Policy documents #{SecureRandom.hex(4)}",
+        poll_type: "proposal",
+        group_id: @group.id,
+        closing_at: 3.days.from_now
+      },
+      actor: @inviter
+    )
+    PollService.update(
+      poll: poll,
+      params: {
+        title: poll.title,
+        recipient_message: "Added a description of changes"
+      },
+      actor: @inviter
+    )
+    ActionMailer::Base.deliveries.clear
+
+    mail = DigestMailer.digest(@user.id).deliver_now
+    body = mail.html_part&.body&.decoded || mail.body.decoded
+
+    assert_not_includes body, "translation_missing"
+    assert_includes body, "#{@inviter.name} updated the proposal: #{poll.title}"
+    assert_includes body, "Added a description of changes"
+  end
+
   test "digest notification shows its headline while poll details appear once in the unread thread" do
     @user.update!(email_catch_up_day: 7)
     @group.add_member!(@user)

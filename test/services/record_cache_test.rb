@@ -18,7 +18,8 @@ class RecordCacheTest < ActiveSupport::TestCase
     'Comment' => RecordCache::Loaders::Comment,
     'MembershipRequest' => RecordCache::Loaders::MembershipRequest,
     'SearchResult' => RecordCache::Loaders::SearchResult,
-    'TopicItem' => RecordCache::Loaders::TopicItem
+    'TopicItem' => RecordCache::Loaders::TopicItem,
+    'Task' => RecordCache::Loaders::Task
   }.freeze
 
   def capture_sql

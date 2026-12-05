@@ -17,7 +17,7 @@ class Views::NotificationMailer::TopicItems::PollEdited < Views::ApplicationMail
         end
         td(class: "email-activity-content") do
           i do
-            plain t(:"poll_mailer.subject.poll_edited",
+            plain t(:"notifications.with_title.poll_edited",
               actor: @item.actor.name,
               poll_type: t("poll_types.#{@poll.poll_type}"),
               title: @poll.title)
