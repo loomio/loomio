@@ -513,7 +513,7 @@ en:
     mobile_channel: "Mobile"
     email_and_mobile_channel: "Email & mobile"
     volume_email_label: Email
-    volume_push_label: Push
+    volume_push_label: Mobile
     delivery_method: Delivery method
     how_do_you_want_to_stay_updated: How do you want to stay updated?
     catch_up_daily_hint: Your catch-up is a daily email with unseen notifications and unread activity
@@ -529,26 +529,26 @@ en:
       default: groups you join
     catch_up_only_option: Catch-up only
     no_email_updates_option: No email updates
-    no_push_updates_option: No push updates
+    no_push_updates_option: No mobile updates
     in_app_only_option: In-app only
     catch_up_only_description: Include activity from %{context} in my catch-up
     catch_up_only_with_notifications_description: Include notifications and other activity from %{context} in my catch-up
     no_email_updates_description: Don't email me about activity in %{context}
-    no_push_updates_description: Don't send push notifications about activity in %{context}
+    no_push_updates_description: Don't send mobile notifications about activity in %{context}
     email_when_notified_description: Email me when I'm notified
     email_when_notified_with_catch_up_description: Email me when I'm notified, and include the rest in my catch-up
-    push_when_notified_description: Send a push notification when I'm notified
-    push_when_notified_with_catch_up_description: Send a push notification when I'm notified, and include the rest in my catch-up
+    push_when_notified_description: Send a mobile notification when I'm notified
+    push_when_notified_with_catch_up_description: Send a mobile notification when I'm notified, and include the rest in my catch-up
     email_all_activity_description: Email me whenever there is activity in %{context}
-    push_all_activity_description: Send a push notification whenever there is activity in %{context}
+    push_all_activity_description: Send a mobile notification whenever there is activity in %{context}
     all_activity_option: All activity
     when_notified_option: When notified
     muted_option: Muted
     off_option: 'Off'
     volume_channel_label: How should we update you?
     email_channel: Email
-    push_channel: Push
-    email_and_push_channel: Email and push
+    push_channel: Mobile
+    email_and_push_channel: Email & mobile
     when_do_you_want_to_be_emailed: When do you want to be emailed?
     when_do_you_want_to_be_emailed_thread: When do you want to be emailed about this thread?
     change_your_email_settings: Change your email settings
@@ -745,15 +745,15 @@ en:
     email_all_activity: Email all activity
     email_notifications: Email when notified
     email_none: No emails
-    email_and_push_when_notified: Email & Push when notified
+    email_and_push_when_notified: Email & Mobile when notified
     email_when_notified: Email when notified
-    push_when_notified: Push when notified
+    push_when_notified: Mobile when notified
     daily_catch_up_email: Daily catch-up email
     catch_up_email_every_second_day: Catch-up email every second day
     weekly_catch_up_email: Weekly catch-up email
     in_app_only: In-app only
-    email_and_device_when_notified: Email & device - when notified
-    device_notification_when_notified: Device notification when notified
+    email_and_device_when_notified: Email & mobile - when notified
+    device_notification_when_notified: Mobile notification when notified
     no_notifications: No notifications
     newest_first: Newest first
     oldest_first: Oldest first
@@ -1561,7 +1561,7 @@ en:
     edit_group_description: Update the group name, description, logo, cover photo, privacy, and member permissions.
     edit_tags_description: Create, rename, merge, and color-code tags used to organize threads and polls.
     manage_subscription_description: View your plan, billing details, and member limits.
-    change_volume_description: Choose how often you receive email and push notifications from this group.
+    change_volume_description: Choose how often you receive email and mobile notifications from this group.
     email_group_title: Send email to start a thread
     email_group_description: Start a new thread in this group by sending an email to this address.
     group_stats_description: See member activity, thread engagement, and voting participation over time.
@@ -1576,7 +1576,7 @@ en:
     security_and_accounts: Security & accounts
     deactivate_or_delete: Deactivate or delete
     edit_profile_description: Update your name, email, profile photo, timezone, and language.
-    notification_preferences_description: Choose how and when you receive email and push notifications.
+    notification_preferences_description: Choose how and when you receive email and mobile notifications.
     mobile_settings_description: Manage connected servers, notifications, and device settings for the mobile app.
     theme_description: Choose light, dark, or match your device setting.
     change_password_description: Update the password you use to sign in.
@@ -2108,7 +2108,7 @@ en:
     header: Notification settings
     group_notifications: Group notifications
     group_notifications_description: Change the activity level and channel for your groups
-    choose_email_and_push_updates: Choose separate settings for email and push
+    choose_email_and_push_updates: Choose separate settings for email and mobile
     send_email: Send email
     account_deactivated: Your account has been deactivated. You will not receive any emails, ever.
     deactivate_header: Stop all emails forever

@@ -110,7 +110,7 @@ async function sendTest() {
 v-card.push-notifications-settings-card.mb-4(
   v-if="nativeAvailable"
   :class="{ 'push-notifications-settings-card--loaded': !loading }"
-  :title="$t('push_notifications.title')"
+  :title="$t('user_dropdown.mobile_app_settings')"
   :subtitle="$t('user_settings_page.mobile_settings_description')")
   v-card-text
     v-btn(
