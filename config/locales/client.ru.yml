@@ -461,6 +461,8 @@ ru:
     title_label: Название
     hint: 'Совет на следующий раз: попробуйте выделить текст, прежде чем нажать «Закрепить».'
   change_volume_form:
+    mobile_channel: "Мобильный"
+    email_and_mobile_channel: "Эл. почта и мобильный"
     context_title:
       thread: Настройки уведомлений в ветке обсуждения
       group: Настройки групповых уведомлений
@@ -626,6 +628,11 @@ ru:
   thread_nav:
     participants: Участники
   sidebar:
+    getting_started: "Начало работы"
+    get_mobile_app: "Скачать мобильное приложение"
+    get_mobile_app_subtitle: "Пользуйтесь Loomio на телефоне или планшете"
+    add_profile_picture: "Добавить фото профиля"
+    add_profile_picture_subtitle: "Помогите участникам узнавать вас"
     my_groups: Мои группы
     other_groups: Другие группы
     all_groups: Все группы

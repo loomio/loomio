@@ -481,6 +481,8 @@ be:
     title_label: Назва
     hint: 'Падказка на наступны раз: паспрабуйце вылучыць нейкі тэкст, перш чым націснуць кнопку «Замацаваць».'
   change_volume_form:
+    mobile_channel: "Мабільны"
+    email_and_mobile_channel: "Эл. пошта і мабільны"
     context_title:
       thread: Налады апавяшчэнняў аб ланцужках паведамленняў
       group: Налады групавых апавяшчэнняў
@@ -646,6 +648,11 @@ be:
     public_privacy_notice: Ваш каментар будзе бачны ўсім у сеціве.
     sign_in: Увайдзіце, каб прыняць удзел
   sidebar:
+    getting_started: "Пачатак працы"
+    get_mobile_app: "Усталяваць мабільную праграму"
+    get_mobile_app_subtitle: "Карыстайцеся Loomio на тэлефоне або планшэце"
+    add_profile_picture: "Дадаць фота профілю"
+    add_profile_picture_subtitle: "Дапамажыце іншым пазнаваць вас"
     user_settings: Налады карыстальніка
     my_groups: Мае групы
     other_groups: Іншыя групы

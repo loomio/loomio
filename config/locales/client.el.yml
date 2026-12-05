@@ -461,6 +461,8 @@ el:
     title_label: Τίτλος
     hint: 'Συμβουλή για την επόμενη φορά: Δοκιμάστε να επισημάνετε κάποιο κείμενο προτού κάνετε κλικ στο "Καρφίτσωμα".'
   change_volume_form:
+    mobile_channel: "Κινητό"
+    email_and_mobile_channel: "Email και κινητό"
     context_title:
       thread: Ρυθμίσεις ειδοποιήσεων νήματος
       group: Ρυθμίσεις ειδοποιήσεων ομάδας
@@ -626,6 +628,11 @@ el:
   thread_nav:
     participants: Συμμετέχοντες
   sidebar:
+    getting_started: "Ξεκινώντας"
+    get_mobile_app: "Αποκτήστε την εφαρμογή"
+    get_mobile_app_subtitle: "Χρησιμοποιήστε το Loomio στο τηλέφωνο ή το tablet σας"
+    add_profile_picture: "Προσθήκη φωτογραφίας προφίλ"
+    add_profile_picture_subtitle: "Βοηθήστε τους άλλους να σας αναγνωρίζουν"
     my_groups: Οι ομάδες μου
     other_groups: Άλλες ομάδες
     all_groups: Όλες οι ομάδες

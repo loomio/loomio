@@ -463,6 +463,8 @@ hu:
     title_label: Cím
     hint: 'Tipp a következő alkalomra: Próbáljon meg néhány szöveget kiemelni, mielőtt a „Rögzítés” gombra kattint.'
   change_volume_form:
+    mobile_channel: "Mobil"
+    email_and_mobile_channel: "E-mail és mobil"
     context_title:
       thread: Téma értesítési beállításai
       group: Csoportértesítési beállítások
@@ -628,6 +630,11 @@ hu:
   thread_nav:
     participants: Résztvevők
   sidebar:
+    getting_started: "Első lépések"
+    get_mobile_app: "Mobilalkalmazás letöltése"
+    get_mobile_app_subtitle: "Használd a Loomiót telefonon vagy tableten"
+    add_profile_picture: "Profilkép hozzáadása"
+    add_profile_picture_subtitle: "Segíts másoknak felismerni téged"
     my_groups: Saját csoportjaim
     other_groups: Más csoportok
     all_groups: Összes csoport

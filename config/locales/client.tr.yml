@@ -461,6 +461,8 @@ tr:
     title_label: Başlık
     hint: 'Bir sonraki sefer için ipucu: "Sabitle"ye tıklamadan önce bir metni vurgulamayı deneyin.'
   change_volume_form:
+    mobile_channel: "Mobil"
+    email_and_mobile_channel: "E-posta ve mobil"
     context_title:
       thread: Konu bildirim ayarları
       group: Grup bildirim ayarları
@@ -626,6 +628,11 @@ tr:
   thread_nav:
     participants: Katılımcılar
   sidebar:
+    getting_started: "Başlarken"
+    get_mobile_app: "Mobil uygulamayı edinin"
+    get_mobile_app_subtitle: "Loomio'yu telefonunuzda veya tabletinizde kullanın"
+    add_profile_picture: "Profil fotoğrafı ekleyin"
+    add_profile_picture_subtitle: "İnsanların sizi tanımasına yardımcı olun"
     my_groups: Gruplarım
     other_groups: Diğer gruplar
     all_groups: Tüm gruplar

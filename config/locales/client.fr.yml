@@ -471,6 +471,8 @@ fr:
     title_label: Titre
     hint: 'Astuce pour la prochaine fois : surligner du texte avant de cliquer sur "Epingler".'
   change_volume_form:
+    mobile_channel: "Mobile"
+    email_and_mobile_channel: "E-mail et mobile"
     context_title:
       thread: Paramètres de notification des fils de discussion
       group: Paramètres de notification de groupe
@@ -636,6 +638,11 @@ fr:
   thread_nav:
     participants: Participants
   sidebar:
+    getting_started: "Bien démarrer"
+    get_mobile_app: "Télécharger l'application mobile"
+    get_mobile_app_subtitle: "Utilisez Loomio sur votre téléphone ou tablette"
+    add_profile_picture: "Ajouter une photo de profil"
+    add_profile_picture_subtitle: "Aidez les autres à vous reconnaître"
     my_groups: Mes groupes
     other_groups: autres groupes
     all_groups: Tous les groupes

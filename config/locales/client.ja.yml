@@ -460,6 +460,8 @@ ja:
     title_label: タイトル
     hint: '次回のヒント: [ピン留め] をクリックする前に、テキストを強調表示してみてください。'
   change_volume_form:
+    mobile_channel: "モバイル"
+    email_and_mobile_channel: "メールとモバイル"
     context_title:
       thread: スレッド通知設定
       group: グループ通知設定
@@ -625,6 +627,11 @@ ja:
   thread_nav:
     participants: 参加者
   sidebar:
+    getting_started: "はじめに"
+    get_mobile_app: "モバイルアプリを入手"
+    get_mobile_app_subtitle: "スマートフォンやタブレットでLoomioを使う"
+    add_profile_picture: "プロフィール写真を追加"
+    add_profile_picture_subtitle: "他のメンバーがあなたを認識しやすくなります"
     my_groups: 私のグループ
     other_groups: その他のグループ
     all_groups: すべてのグループ

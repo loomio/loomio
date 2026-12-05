@@ -6,7 +6,7 @@ import PushSubscriptionService from '@/shared/services/push_subscription_service
 import AppConfig from '@/shared/services/app_config';
 import NativeBridge from '@/shared/services/native_bridge.mjs';
 
-const emit = defineEmits(['subscriptionsChanged']);
+const emit = defineEmits(['subscriptionsChanged', 'channelTypeChanged']);
 
 const client = new RestfulClient('push_subscriptions');
 const browserEnabled = ref(false);
@@ -26,14 +26,12 @@ async function refresh() {
   loading.value = true;
   if (nativeAvailable) {
     try {
-      const enabled = await PushSubscriptionService.hasAnyPush();
-      emit('subscriptionsChanged', enabled);
-    } catch (error) {
-      if (error?.status !== 401) {
-        emit('subscriptionsChanged', false);
-      } else {
-        emit('subscriptionsChanged', false);
-      }
+      const channelType = await PushSubscriptionService.pushChannelType();
+      emit('channelTypeChanged', channelType);
+      emit('subscriptionsChanged', channelType !== null);
+    } catch (_error) {
+      emit('channelTypeChanged', null);
+      emit('subscriptionsChanged', false);
     } finally {
       loading.value = false;
     }
@@ -45,13 +43,16 @@ async function refresh() {
     }
     const data = await client.get('');
     subscriptions.value = configured.value ? (data.push_subscriptions || []) : [];
-    emit('subscriptionsChanged', Boolean(data.mobile_push_enabled || subscriptions.value.length > 0));
+    const channelType = data.mobile_push_enabled ? 'mobile' : (subscriptions.value.length > 0 ? 'push' : null);
+    emit('channelTypeChanged', channelType);
+    emit('subscriptionsChanged', channelType !== null);
   } catch (error) {
     // The page can remain open after the server session expires. Treat that
     // expected 401 as signed-out state instead of an unhandled Vue error.
     if (error.status !== 401) throw error;
     browserEnabled.value = false;
     subscriptions.value = [];
+    emit('channelTypeChanged', null);
     emit('subscriptionsChanged', false);
   } finally {
     loading.value = false;

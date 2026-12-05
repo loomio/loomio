@@ -464,6 +464,8 @@ uk:
     title_label: Назва
     hint: 'Підказка для наступного разу: Спробуйте виділити текст, перш ніж натиснути кнопку "Закріпити".'
   change_volume_form:
+    mobile_channel: "Мобільний"
+    email_and_mobile_channel: "Ел. пошта та мобільний"
     context_title:
       thread: Налаштування сповіщень про теми
       group: Налаштування групових сповіщень
@@ -629,6 +631,11 @@ uk:
   thread_nav:
     participants: Учасники
   sidebar:
+    getting_started: "Початок роботи"
+    get_mobile_app: "Встановити мобільний застосунок"
+    get_mobile_app_subtitle: "Користуйтеся Loomio на телефоні або планшеті"
+    add_profile_picture: "Додати фото профілю"
+    add_profile_picture_subtitle: "Допоможіть іншим упізнавати вас"
     my_groups: Мої групи
     other_groups: Інші групи
     all_groups: Всі групи

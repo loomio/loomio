@@ -471,6 +471,8 @@ it:
     title_label: Titolo
     hint: 'Suggerimento per la prossima volta: prova a evidenziare del testo prima di fare clic su "Aggiungi".'
   change_volume_form:
+    mobile_channel: "Mobile"
+    email_and_mobile_channel: "Email e mobile"
     context_title:
       thread: Impostazioni di notifica del thread
       group: Impostazioni di notifica di gruppo
@@ -636,6 +638,11 @@ it:
   thread_nav:
     participants: Partecipanti
   sidebar:
+    getting_started: "Per iniziare"
+    get_mobile_app: "Scarica l'app mobile"
+    get_mobile_app_subtitle: "Usa Loomio sul tuo telefono o tablet"
+    add_profile_picture: "Aggiungi una foto profilo"
+    add_profile_picture_subtitle: "Aiuta le persone a riconoscerti"
     my_groups: I miei gruppi
     other_groups: Altri gruppi
     all_groups: Tutti i gruppi

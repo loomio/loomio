@@ -60,6 +60,7 @@
   - [Signing in](user_manual/users/signing_in/index.md)
   - [Bookmarks](user_manual/users/bookmarks/index.md)
   - [Notifications](user_manual/users/email_settings/index.md)
+  - [Mobile app](user_manual/users/mobile_app/index.md)
   - [Merge accounts](user_manual/users/merge_accounts/index.md)
   - [Language and translation](user_manual/users/translation/index.md)
   - [Deleting your account](user_manual/users/deleting_your_account/index.md)

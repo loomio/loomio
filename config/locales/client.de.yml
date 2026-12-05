@@ -469,6 +469,8 @@ de:
     title_label: Titel
     hint: 'Hinweis für nächstes Mal: Versuche etwas Text auszuwählen, bevor du auf "Anheften" klickst.'
   change_volume_form:
+    mobile_channel: "Mobil"
+    email_and_mobile_channel: "E-Mail & Mobil"
     context_title:
       thread: Thread-Benachrichtigungseinstellungen
       group: Gruppenbenachrichtigungseinstellungen
@@ -634,6 +636,11 @@ de:
   thread_nav:
     participants: Teilnehmer
   sidebar:
+    getting_started: "Erste Schritte"
+    get_mobile_app: "Mobile App installieren"
+    get_mobile_app_subtitle: "Nutze Loomio auf deinem Smartphone oder Tablet"
+    add_profile_picture: "Profilbild hinzufügen"
+    add_profile_picture_subtitle: "Hilf anderen, dich zu erkennen"
     my_groups: Meine Gruppen
     other_groups: Andere Gruppen
     all_groups: Alle Gruppen

@@ -484,6 +484,8 @@ ko:
     email_address_copied_to_clipboard: 이메일 주소를 클립보드에 복사했습니다
     forward_email_to_move_conversation: '도움말: 결정을 내리거나 기록을 남겨야 할 때 이메일 대화를 Loomio로 전달하세요.'
   change_volume_form:
+    mobile_channel: "모바일"
+    email_and_mobile_channel: "이메일 및 모바일"
     context:
       group: 이 그룹
       default: 가입한 그룹
@@ -648,6 +650,11 @@ ko:
     public_privacy_notice: 댓글은 웹에서 누구나 볼 수 있습니다.
     sign_in: 로그인하고 참여하세요
   sidebar:
+    getting_started: "시작하기"
+    get_mobile_app: "모바일 앱 받기"
+    get_mobile_app_subtitle: "휴대폰이나 태블릿에서 Loomio 사용하기"
+    add_profile_picture: "프로필 사진 추가"
+    add_profile_picture_subtitle: "다른 사람들이 나를 알아볼 수 있게 하세요"
     user_settings: 사용자 설정
     my_groups: 내 그룹
     other_groups: 다른 그룹

@@ -144,17 +144,23 @@ export default new class PushSubscriptionService {
     return data.push_subscriptions || [];
   }
 
-  async hasAnyPush() {
+  async pushChannelType() {
     if (NativeBridge.available()) {
       try {
         const capabilities = await NativeBridge.invoke('getCapabilities');
-        if (capabilities?.push_registered) return true;
+        if (capabilities?.push_registered) return 'mobile';
       } catch (_error) {
         // Fall through to server check if the native bridge call fails.
       }
     }
     const data = await client.get('');
-    return Boolean(data.mobile_push_enabled || (data.push_subscriptions || []).length > 0);
+    if (data.mobile_push_enabled) return 'mobile';
+    if ((data.push_subscriptions || []).length > 0) return 'push';
+    return null;
+  }
+
+  async hasAnyPush() {
+    return (await this.pushChannelType()) !== null;
   }
 
   sendTest() {

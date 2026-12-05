@@ -461,6 +461,8 @@ he:
     title_label: כותרת
     hint: 'רמז לפעם הבאה: נסה להדגיש טקסט לפני שתלחץ על "הצמד".'
   change_volume_form:
+    mobile_channel: "נייד"
+    email_and_mobile_channel: "דוא\"ל ונייד"
     context_title:
       thread: הגדרות התראות שרשור
       group: הגדרות התראות קבוצתיות
@@ -626,6 +628,11 @@ he:
   thread_nav:
     participants: משתתפים
   sidebar:
+    getting_started: "צעדים ראשונים"
+    get_mobile_app: "הורדת האפליקציה לנייד"
+    get_mobile_app_subtitle: "השתמשו ב-Loomio בטלפון או בטאבלט"
+    add_profile_picture: "הוספת תמונת פרופיל"
+    add_profile_picture_subtitle: "עזרו לאחרים לזהות אתכם"
     my_groups: הקבוצות שלי
     other_groups: קבוצות אחרות
     all_groups: כל הקבוצות

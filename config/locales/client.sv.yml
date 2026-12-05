@@ -461,6 +461,8 @@ sv:
     title_label: Titel
     hint: 'Tips till nästa gång: Försök att markera lite text innan du klickar på "Fäst".'
   change_volume_form:
+    mobile_channel: "Mobil"
+    email_and_mobile_channel: "E-post och mobil"
     context_title:
       thread: Inställningar för trådaviseringar
       group: Inställningar för gruppmeddelanden
@@ -626,6 +628,11 @@ sv:
   thread_nav:
     participants: Deltagare
   sidebar:
+    getting_started: "Kom igång"
+    get_mobile_app: "Skaffa mobilappen"
+    get_mobile_app_subtitle: "Använd Loomio på din telefon eller surfplatta"
+    add_profile_picture: "Lägg till en profilbild"
+    add_profile_picture_subtitle: "Hjälp andra att känna igen dig"
     my_groups: Mina grupper
     other_groups: Andra grupper
     all_groups: Alla grupper

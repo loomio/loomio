@@ -463,6 +463,8 @@ ca:
     title_label: Títol
     hint: 'Pista per la propera vegada: Subratlleu part del text abans de clicar "fixa".'
   change_volume_form:
+    mobile_channel: "Mòbil"
+    email_and_mobile_channel: "Correu electrònic i mòbil"
     context_title:
       thread: Configuració de notificacions de fils
       group: Configuració de notificacions de grup
@@ -628,6 +630,11 @@ ca:
   thread_nav:
     participants: Participants
   sidebar:
+    getting_started: "Primers passos"
+    get_mobile_app: "Baixa l'aplicació mòbil"
+    get_mobile_app_subtitle: "Utilitza Loomio al telèfon o a la tauleta"
+    add_profile_picture: "Afegeix una foto de perfil"
+    add_profile_picture_subtitle: "Ajuda la gent a reconèixer-te"
     my_groups: Els meus grups
     other_groups: Altres grups
     all_groups: Tots els grups

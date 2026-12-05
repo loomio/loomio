@@ -464,6 +464,8 @@ zh_TW:
     title_label: 標題
     hint: 下次的提示：試著在您點擊「釘選」前先反白某些文字。
   change_volume_form:
+    mobile_channel: "行動裝置"
+    email_and_mobile_channel: "電子郵件與行動裝置"
     context_title:
       thread: 執行緒通知設定
       group: 群組通知設定
@@ -629,6 +631,11 @@ zh_TW:
   thread_nav:
     participants: 參與者
   sidebar:
+    getting_started: "開始使用"
+    get_mobile_app: "取得行動應用程式"
+    get_mobile_app_subtitle: "在手機或平板上使用 Loomio"
+    add_profile_picture: "新增個人頭像"
+    add_profile_picture_subtitle: "讓其他人更容易認出您"
     my_groups: 我的群組
     other_groups: 其他群組
     all_groups: 所有群組

@@ -461,6 +461,8 @@ ro:
     title_label: Titlu
     hint: 'Sfat pentru data viitoare: încercați să evidențiați un text înainte de a da clic pe „Fixați”.'
   change_volume_form:
+    mobile_channel: "Mobil"
+    email_and_mobile_channel: "E-mail și mobil"
     context_title:
       thread: Setări de notificare pentru firele de discuție
       group: Setări de notificare de grup
@@ -626,6 +628,11 @@ ro:
   thread_nav:
     participants: Participanții
   sidebar:
+    getting_started: "Primii pași"
+    get_mobile_app: "Descarcă aplicația mobilă"
+    get_mobile_app_subtitle: "Folosește Loomio pe telefon sau tabletă"
+    add_profile_picture: "Adaugă o fotografie de profil"
+    add_profile_picture_subtitle: "Ajută-i pe ceilalți să te recunoască"
     my_groups: Grupurile mele
     other_groups: Alte grupuri
     all_groups: Toate grupurile

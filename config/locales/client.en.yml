@@ -510,6 +510,8 @@ en:
     title_label: Title
     hint: 'Hint for next time: Try highlighting some text before you click "Pin".'
   change_volume_form:
+    mobile_channel: "Mobile"
+    email_and_mobile_channel: "Email & mobile"
     volume_email_label: Email
     volume_push_label: Push
     delivery_method: Delivery method
@@ -691,6 +693,11 @@ en:
     public_privacy_notice: Your comment will be visible to anyone on the web.
     sign_in: Sign in to participate
   sidebar:
+    getting_started: "Getting started"
+    get_mobile_app: "Get the mobile app"
+    get_mobile_app_subtitle: "Use Loomio on your phone or tablet"
+    add_profile_picture: "Add a profile photo"
+    add_profile_picture_subtitle: "Help people recognize you"
     user_settings: User settings
     my_groups: My groups
     other_groups: Other groups

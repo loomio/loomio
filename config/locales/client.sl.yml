@@ -461,6 +461,8 @@ sl:
     title_label: Naslov
     hint: 'Namig za naslednjič: Poskusite označiti nekaj besedila, preden kliknete »Pripni«.'
   change_volume_form:
+    mobile_channel: "Mobilna"
+    email_and_mobile_channel: "E-pošta in mobilna"
     context_title:
       thread: Nastavitve obveščanja o nitih
       group: Nastavitve obvestil skupine
@@ -626,6 +628,11 @@ sl:
   thread_nav:
     participants: Udeleženci
   sidebar:
+    getting_started: "Začetek"
+    get_mobile_app: "Prenesi mobilno aplikacijo"
+    get_mobile_app_subtitle: "Uporabljaj Loomio na telefonu ali tablici"
+    add_profile_picture: "Dodaj sliko profila"
+    add_profile_picture_subtitle: "Pomagaj drugim, da te prepoznajo"
     my_groups: Moje skupine
     other_groups: Druge skupine
     all_groups: Vse skupine

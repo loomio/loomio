@@ -463,6 +463,8 @@ nl_NL:
     title_label: Titel
     hint: 'Tip voor de volgende keer: Probeer wat tekst te selecteren voor je op "Pin" klikt.'
   change_volume_form:
+    mobile_channel: "Mobiel"
+    email_and_mobile_channel: "E-mail en mobiel"
     context_title:
       thread: Instellingen voor threadmeldingen
       group: Groepsmeldingsinstellingen
@@ -628,6 +630,11 @@ nl_NL:
   thread_nav:
     participants: Deelnemers
   sidebar:
+    getting_started: "Aan de slag"
+    get_mobile_app: "Download de mobiele app"
+    get_mobile_app_subtitle: "Gebruik Loomio op je telefoon of tablet"
+    add_profile_picture: "Profielfoto toevoegen"
+    add_profile_picture_subtitle: "Help anderen je te herkennen"
     my_groups: Mijn groepen
     other_groups: Andere groepen
     all_groups: Alle groepen

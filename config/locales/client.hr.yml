@@ -461,6 +461,8 @@ hr:
     title_label: Titula
     hint: 'Savjet za sljedeći put: pokušajte označiti tekst prije nego što kliknete "Prikvači".'
   change_volume_form:
+    mobile_channel: "Mobitel"
+    email_and_mobile_channel: "E-pošta i mobitel"
     context_title:
       thread: Postavke obavijesti o temama
       group: Postavke grupnih obavijesti
@@ -626,6 +628,11 @@ hr:
   thread_nav:
     participants: Sudionici
   sidebar:
+    getting_started: "Početak rada"
+    get_mobile_app: "Preuzmi mobilnu aplikaciju"
+    get_mobile_app_subtitle: "Koristi Loomio na telefonu ili tabletu"
+    add_profile_picture: "Dodaj profilnu sliku"
+    add_profile_picture_subtitle: "Pomozi drugima da te prepoznaju"
     my_groups: Moje grupe
     other_groups: Ostale grupe
     all_groups: Sve grupe
