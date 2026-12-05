@@ -93,8 +93,16 @@ describe('SidebarGettingStarted', () => {
     expect(wrapper.find('.sidebar-getting-started__profile-picture').exists()).toBe(true);
   });
 
-  it('hides the mobile app tip when running inside the iOS or Android app', () => {
+  it('hides the mobile app tip and records mobileApp experience when running inside the app', () => {
     mocks.nativeAvailable.mockReturnValue(true);
+    const wrapper = mountComponent();
+    expect(wrapper.find('.sidebar-getting-started__mobile-app').exists()).toBe(false);
+    expect(mocks.saveExperience).toHaveBeenCalledWith('mobileApp');
+    expect(wrapper.find('.sidebar-getting-started__profile-picture').exists()).toBe(true);
+  });
+
+  it('hides the mobile app tip on web once the user has experienced mobileApp', () => {
+    mocks.user.experiences = { mobileApp: true };
     const wrapper = mountComponent();
     expect(wrapper.find('.sidebar-getting-started__mobile-app').exists()).toBe(false);
     expect(wrapper.find('.sidebar-getting-started__profile-picture').exists()).toBe(true);
@@ -107,15 +115,15 @@ describe('SidebarGettingStarted', () => {
     expect(wrapper.find('.sidebar-getting-started__profile-picture').exists()).toBe(false);
   });
 
-  it('self-dismisses tips via saveExperience when clicked', async () => {
+  it('keeps tips visible on click until completed and opens ChangePictureForm for profile photo', async () => {
     const wrapper = mountComponent();
     await wrapper.find('.sidebar-getting-started__mobile-app').trigger('click');
-    expect(mocks.saveExperience).toHaveBeenCalledWith('dismissMobileAppTip');
-    expect(wrapper.find('.sidebar-getting-started__mobile-app').exists()).toBe(false);
+    expect(mocks.saveExperience).not.toHaveBeenCalled();
+    expect(wrapper.find('.sidebar-getting-started__mobile-app').exists()).toBe(true);
 
     await wrapper.find('.sidebar-getting-started__profile-picture').trigger('click');
     expect(mocks.openModal).toHaveBeenCalledWith({ component: 'ChangePictureForm' });
-    expect(mocks.saveExperience).toHaveBeenCalledWith('dismissProfilePictureTip');
-    expect(wrapper.find('.sidebar-getting-started__profile-picture').exists()).toBe(false);
+    expect(mocks.saveExperience).not.toHaveBeenCalled();
+    expect(wrapper.find('.sidebar-getting-started__profile-picture').exists()).toBe(true);
   });
 });

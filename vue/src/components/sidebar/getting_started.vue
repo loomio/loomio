@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, ref } from 'vue';
+import { computed, watchEffect } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { manualUrl } from '@/shared/helpers/manual_url';
 import openModal from '@/shared/helpers/open_modal';
@@ -10,13 +10,7 @@ import NativeBridge from '@/shared/services/native_bridge.mjs';
 
 const { t, locale } = useI18n();
 
-const MOBILE_APP_TIP = 'dismissMobileAppTip';
-const PROFILE_PICTURE_TIP = 'dismissProfilePictureTip';
-
-const dismissedLocally = ref({
-  [MOBILE_APP_TIP]: false,
-  [PROFILE_PICTURE_TIP]: false
-});
+const MOBILE_APP_EXPERIENCE = 'mobileApp';
 
 const user = computed(() => Session.user());
 const isSignedIn = computed(() => Session.isSignedIn());
@@ -24,34 +18,27 @@ const nativeAvailable = computed(() => NativeBridge.available());
 
 const mobileAppUrl = computed(() => manualUrl('user_manual/users/mobile_app', locale.value));
 
+let recordedMobileApp = false;
+watchEffect(() => {
+  if (!recordedMobileApp && isSignedIn.value && nativeAvailable.value && !user.value.hasExperienced(MOBILE_APP_EXPERIENCE)) {
+    recordedMobileApp = true;
+    Records.users.saveExperience(MOBILE_APP_EXPERIENCE);
+  }
+});
+
 const showMobileAppTip = computed(() => (
   isSignedIn.value &&
   !nativeAvailable.value &&
-  !dismissedLocally.value[MOBILE_APP_TIP] &&
-  !user.value.hasExperienced(MOBILE_APP_TIP)
+  !user.value.hasExperienced(MOBILE_APP_EXPERIENCE)
 ));
 
 const showProfilePictureTip = computed(() => (
   isSignedIn.value &&
   user.value.avatarKind === 'initials' &&
-  !dismissedLocally.value[PROFILE_PICTURE_TIP] &&
-  !user.value.hasExperienced(PROFILE_PICTURE_TIP) &&
   !user.value.hasExperienced('changePicture')
 ));
 
-const hasTips = computed(() => showMobileAppTip.value || showProfilePictureTip.value);
-
-function dismiss(key) {
-  dismissedLocally.value = { ...dismissedLocally.value, [key]: true };
-  Records.users.saveExperience(key);
-}
-
-function openMobileApp() {
-  dismiss(MOBILE_APP_TIP);
-}
-
 function openChangePicture() {
-  dismiss(PROFILE_PICTURE_TIP);
   openModal({ component: 'ChangePictureForm' });
 }
 </script>
@@ -65,7 +52,6 @@ v-list-item.sidebar-getting-started__mobile-app(
   lines="two"
   :title="t('sidebar.get_mobile_app')"
   :subtitle="t('sidebar.get_mobile_app_subtitle')"
-  @click="openMobileApp"
 )
   template(v-slot:append)
     common-icon(name="mdi-cellphone")
