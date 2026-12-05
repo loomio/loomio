@@ -64,8 +64,6 @@ template(v-if="hasTips")
       :title="t('sidebar.get_mobile_app')"
       :subtitle="t('sidebar.get_mobile_app_subtitle')"
     )
-      template(v-slot:prepend)
-        common-icon.mr-2(name="mdi-cellphone")
       template(v-slot:append)
         v-btn.sidebar-getting-started__dismiss-mobile-app(
           icon
@@ -82,8 +80,6 @@ template(v-if="hasTips")
       :subtitle="t('sidebar.add_profile_picture_subtitle')"
       @click="openChangePicture"
     )
-      template(v-slot:prepend)
-        common-icon.mr-2(name="mdi-account-circle-outline")
       template(v-slot:append)
         v-btn.sidebar-getting-started__dismiss-profile-picture(
           icon
