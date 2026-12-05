@@ -16,7 +16,6 @@ const { loadGroups } = useCurrentUserGroups();
 const user = ref(null);
 const loading = ref(false);
 const pushEnabled = ref(false);
-const pushChannelType = ref('push');
 const pushStatusLoaded = ref(false);
 const allGroupsVolumeEmail = ref(null);
 const allGroupsVolumePush = ref(null);
@@ -50,14 +49,6 @@ function setPushEnabled(enabled) {
   pushEnabled.value = enabled;
   pushStatusLoaded.value = true;
 }
-
-function setPushChannelType(channelType) {
-  if (channelType) pushChannelType.value = channelType;
-}
-
-const pushChannelLabelKey = computed(() => (
-  pushChannelType.value === 'mobile' ? 'change_volume_form.mobile_channel' : 'change_volume_form.push_channel'
-));
 
 function submit() {
   Records.users.updateProfile(user.value).then(() => {
@@ -113,10 +104,7 @@ onUnmounted(() => {
 v-main
   v-container.email-settings-page.max-width-1024.px-0.px-sm-3(v-if='user')
 
-    push-notifications-settings-card(
-      @subscriptions-changed="setPushEnabled"
-      @channel-type-changed="setPushChannelType"
-    )
+    push-notifications-settings-card(@subscriptions-changed="setPushEnabled")
 
     v-card.mb-4(v-if="user.deactivatedAt")
       v-card-text
@@ -157,7 +145,7 @@ v-main
           tr
             th.text-left {{ $t('common.group') }}
             th.text-left {{ $t('change_volume_form.email_channel') }}
-            th.email-settings-page__push-column.text-left(v-if="pushEnabled") {{ $t(pushChannelLabelKey) }}
+            th.email-settings-page__push-column.text-left(v-if="pushEnabled") {{ $t('change_volume_form.mobile_channel') }}
         tbody
           tr
             td

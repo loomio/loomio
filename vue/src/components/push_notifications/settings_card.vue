@@ -6,7 +6,7 @@ import PushSubscriptionService from '@/shared/services/push_subscription_service
 import AppConfig from '@/shared/services/app_config';
 import NativeBridge from '@/shared/services/native_bridge.mjs';
 
-const emit = defineEmits(['subscriptionsChanged', 'channelTypeChanged']);
+const emit = defineEmits(['subscriptionsChanged']);
 
 const client = new RestfulClient('push_subscriptions');
 const browserEnabled = ref(false);
@@ -26,11 +26,8 @@ async function refresh() {
   loading.value = true;
   if (nativeAvailable) {
     try {
-      const channelType = await PushSubscriptionService.pushChannelType();
-      emit('channelTypeChanged', channelType);
-      emit('subscriptionsChanged', channelType !== null);
+      emit('subscriptionsChanged', await PushSubscriptionService.hasAnyPush());
     } catch (_error) {
-      emit('channelTypeChanged', null);
       emit('subscriptionsChanged', false);
     } finally {
       loading.value = false;
@@ -43,16 +40,13 @@ async function refresh() {
     }
     const data = await client.get('');
     subscriptions.value = configured.value ? (data.push_subscriptions || []) : [];
-    const channelType = data.mobile_push_enabled ? 'mobile' : (subscriptions.value.length > 0 ? 'push' : null);
-    emit('channelTypeChanged', channelType);
-    emit('subscriptionsChanged', channelType !== null);
+    emit('subscriptionsChanged', Boolean(data.mobile_push_enabled || subscriptions.value.length > 0));
   } catch (error) {
     // The page can remain open after the server session expires. Treat that
     // expected 401 as signed-out state instead of an unhandled Vue error.
     if (error.status !== 401) throw error;
     browserEnabled.value = false;
     subscriptions.value = [];
-    emit('channelTypeChanged', null);
     emit('subscriptionsChanged', false);
   } finally {
     loading.value = false;
