@@ -46,7 +46,12 @@ function dismiss(key) {
   Records.users.saveExperience(key);
 }
 
+function openMobileApp() {
+  dismiss(MOBILE_APP_TIP);
+}
+
 function openChangePicture() {
+  dismiss(PROFILE_PICTURE_TIP);
   openModal({ component: 'ChangePictureForm' });
 }
 </script>
@@ -57,32 +62,21 @@ v-list-item.sidebar-getting-started__mobile-app(
   :href="mobileAppUrl"
   target="_blank"
   rel="noopener"
+  lines="two"
   :title="t('sidebar.get_mobile_app')"
   :subtitle="t('sidebar.get_mobile_app_subtitle')"
+  @click="openMobileApp"
 )
   template(v-slot:append)
-    v-btn.sidebar-getting-started__dismiss-mobile-app(
-      icon
-      variant="text"
-      size="x-small"
-      :aria-label="t('common.action.close')"
-      @click.stop.prevent="dismiss(MOBILE_APP_TIP)"
-    )
-      common-icon(name="mdi-close" size="small")
+    common-icon(name="mdi-cellphone")
 
 v-list-item.sidebar-getting-started__profile-picture(
   v-if="showProfilePictureTip"
+  lines="two"
   :title="t('sidebar.add_profile_picture')"
   :subtitle="t('sidebar.add_profile_picture_subtitle')"
   @click="openChangePicture"
 )
   template(v-slot:append)
-    v-btn.sidebar-getting-started__dismiss-profile-picture(
-      icon
-      variant="text"
-      size="x-small"
-      :aria-label="t('common.action.close')"
-      @click.stop.prevent="dismiss(PROFILE_PICTURE_TIP)"
-    )
-      common-icon(name="mdi-close" size="small")
+    common-icon(name="mdi-camera")
 </template>

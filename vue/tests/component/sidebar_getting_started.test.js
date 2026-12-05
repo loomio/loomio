@@ -107,20 +107,15 @@ describe('SidebarGettingStarted', () => {
     expect(wrapper.find('.sidebar-getting-started__profile-picture').exists()).toBe(false);
   });
 
-  it('dismisses tips via saveExperience and hides the section when none remain', async () => {
+  it('self-dismisses tips via saveExperience when clicked', async () => {
     const wrapper = mountComponent();
-    await wrapper.find('.sidebar-getting-started__dismiss-mobile-app').trigger('click');
+    await wrapper.find('.sidebar-getting-started__mobile-app').trigger('click');
     expect(mocks.saveExperience).toHaveBeenCalledWith('dismissMobileAppTip');
     expect(wrapper.find('.sidebar-getting-started__mobile-app').exists()).toBe(false);
 
-    await wrapper.find('.sidebar-getting-started__dismiss-profile-picture').trigger('click');
-    expect(mocks.saveExperience).toHaveBeenCalledWith('dismissProfilePictureTip');
-    expect(wrapper.find('.sidebar-getting-started__profile-picture').exists()).toBe(false);
-  });
-
-  it('opens the ChangePictureForm modal when clicking the profile photo tip', async () => {
-    const wrapper = mountComponent();
     await wrapper.find('.sidebar-getting-started__profile-picture').trigger('click');
     expect(mocks.openModal).toHaveBeenCalledWith({ component: 'ChangePictureForm' });
+    expect(mocks.saveExperience).toHaveBeenCalledWith('dismissProfilePictureTip');
+    expect(wrapper.find('.sidebar-getting-started__profile-picture').exists()).toBe(false);
   });
 });
