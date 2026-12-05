@@ -10,6 +10,7 @@ import Flash from '@/shared/services/flash';
 import Records from '@/shared/services/records';
 import PlausibleService from '@/shared/services/plausible_service';
 import LmoUrlService from '@/shared/services/lmo_url_service';
+import SidebarGettingStarted from '@/components/sidebar/getting_started.vue';
 
 const router = useRouter();
 const route = useRoute();
@@ -50,6 +51,7 @@ const startOrFindDemo = () => {
 <template lang="pug">
 
 v-list(nav lines="two")
+  sidebar-getting-started
   v-list-item(to="/explore" v-if="showExploreGroups" :title="$t('sidebar.find_a_group')")
     template(v-slot:append)
       common-icon(name="mdi-map-search")

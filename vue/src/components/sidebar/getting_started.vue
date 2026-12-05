@@ -52,41 +52,37 @@ function openChangePicture() {
 </script>
 
 <template lang="pug">
-template(v-if="hasTips")
-  v-divider
-  v-list.sidebar-getting-started(nav density="compact" lines="two")
-    v-list-subheader {{ t('sidebar.getting_started') }}
-    v-list-item.sidebar-getting-started__mobile-app(
-      v-if="showMobileAppTip"
-      :href="mobileAppUrl"
-      target="_blank"
-      rel="noopener"
-      :title="t('sidebar.get_mobile_app')"
-      :subtitle="t('sidebar.get_mobile_app_subtitle')"
+v-list-item.sidebar-getting-started__mobile-app(
+  v-if="showMobileAppTip"
+  :href="mobileAppUrl"
+  target="_blank"
+  rel="noopener"
+  :title="t('sidebar.get_mobile_app')"
+  :subtitle="t('sidebar.get_mobile_app_subtitle')"
+)
+  template(v-slot:append)
+    v-btn.sidebar-getting-started__dismiss-mobile-app(
+      icon
+      variant="text"
+      size="x-small"
+      :aria-label="t('common.action.close')"
+      @click.stop.prevent="dismiss(MOBILE_APP_TIP)"
     )
-      template(v-slot:append)
-        v-btn.sidebar-getting-started__dismiss-mobile-app(
-          icon
-          variant="text"
-          size="x-small"
-          :aria-label="t('common.action.close')"
-          @click.stop.prevent="dismiss(MOBILE_APP_TIP)"
-        )
-          common-icon(name="mdi-close" size="small")
+      common-icon(name="mdi-close" size="small")
 
-    v-list-item.sidebar-getting-started__profile-picture(
-      v-if="showProfilePictureTip"
-      :title="t('sidebar.add_profile_picture')"
-      :subtitle="t('sidebar.add_profile_picture_subtitle')"
-      @click="openChangePicture"
+v-list-item.sidebar-getting-started__profile-picture(
+  v-if="showProfilePictureTip"
+  :title="t('sidebar.add_profile_picture')"
+  :subtitle="t('sidebar.add_profile_picture_subtitle')"
+  @click="openChangePicture"
+)
+  template(v-slot:append)
+    v-btn.sidebar-getting-started__dismiss-profile-picture(
+      icon
+      variant="text"
+      size="x-small"
+      :aria-label="t('common.action.close')"
+      @click.stop.prevent="dismiss(PROFILE_PICTURE_TIP)"
     )
-      template(v-slot:append)
-        v-btn.sidebar-getting-started__dismiss-profile-picture(
-          icon
-          variant="text"
-          size="x-small"
-          :aria-label="t('common.action.close')"
-          @click.stop.prevent="dismiss(PROFILE_PICTURE_TIP)"
-        )
-          common-icon(name="mdi-close" size="small")
+      common-icon(name="mdi-close" size="small")
 </template>

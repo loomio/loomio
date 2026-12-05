@@ -18,7 +18,6 @@ import { colorIsTransparent } from '@/shared/helpers/color.mjs';
 
 import SidebarSubgroups from '@/components/sidebar/subgroups';
 import SidebarActivityLinks from '@/components/sidebar/activity_links.vue';
-import SidebarGettingStarted from '@/components/sidebar/getting_started.vue';
 import SidebarHelp from '@/components/sidebar/help';
 import { useCurrentUserGroups } from '@/composables/useCurrentUserGroups';
 import { useBookmarks } from '@/composables/useBookmarks';
@@ -313,7 +312,6 @@ v-navigation-drawer.sidenav-left.lmo-no-print(
     )
       span {{ t('sidebar.new_group') }}
 
-  sidebar-getting-started
   v-divider
   sidebar-help
 

@@ -115,7 +115,7 @@ describe('SidebarGettingStarted', () => {
 
     await wrapper.find('.sidebar-getting-started__dismiss-profile-picture').trigger('click');
     expect(mocks.saveExperience).toHaveBeenCalledWith('dismissProfilePictureTip');
-    expect(wrapper.find('.sidebar-getting-started').exists()).toBe(false);
+    expect(wrapper.find('.sidebar-getting-started__profile-picture').exists()).toBe(false);
   });
 
   it('opens the ChangePictureForm modal when clicking the profile photo tip', async () => {
