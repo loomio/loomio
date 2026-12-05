@@ -23,31 +23,43 @@ const denied = computed(() => PushSubscriptionService.permission() === 'denied')
 onMounted(refresh);
 
 async function refresh() {
-  if (nativeAvailable) {
-    emit('subscriptionsChanged', false);
-    loading.value = false;
-    return;
-  }
-  if (!configured.value) {
-    emit('subscriptionsChanged', false);
-    loading.value = false;
-    return;
-  }
   loading.value = true;
+  if (nativeAvailable) {
+    try {
+      const enabled = await PushSubscriptionService.hasAnyPush();
+      emit('subscriptionsChanged', enabled);
+    } catch (error) {
+      if (error?.status !== 401) {
+        emit('subscriptionsChanged', false);
+      } else {
+        emit('subscriptionsChanged', false);
+      }
+    } finally {
+      loading.value = false;
+    }
+    return;
+  }
   try {
-    browserEnabled.value = await PushSubscriptionService.enabled();
+    if (configured.value) {
+      browserEnabled.value = await PushSubscriptionService.enabled();
+    }
     const data = await client.get('');
-    subscriptions.value = data.push_subscriptions || [];
+    subscriptions.value = configured.value ? (data.push_subscriptions || []) : [];
+    emit('subscriptionsChanged', Boolean(data.mobile_push_enabled || subscriptions.value.length > 0));
   } catch (error) {
     // The page can remain open after the server session expires. Treat that
     // expected 401 as signed-out state instead of an unhandled Vue error.
     if (error.status !== 401) throw error;
     browserEnabled.value = false;
     subscriptions.value = [];
+    emit('subscriptionsChanged', false);
   } finally {
-    emit('subscriptionsChanged', subscriptions.value.length > 0);
     loading.value = false;
   }
+}
+
+function openMobileSettings() {
+  NativeBridge.invoke('openSettings').catch(() => {});
 }
 
 async function enable() {
@@ -101,7 +113,21 @@ async function sendTest() {
 
 <template lang="pug">
 v-card.push-notifications-settings-card.mb-4(
-  v-if="configured && !nativeAvailable"
+  v-if="nativeAvailable"
+  :class="{ 'push-notifications-settings-card--loaded': !loading }"
+  :title="$t('push_notifications.title')"
+  :subtitle="$t('user_settings_page.mobile_settings_description')")
+  v-card-text
+    v-btn(
+      color="primary"
+      variant="tonal"
+      @click="openMobileSettings")
+      template(v-slot:prepend)
+        common-icon(name="mdi-cellphone-cog")
+      span {{ $t('user_dropdown.mobile_app_settings') }}
+
+v-card.push-notifications-settings-card.mb-4(
+  v-else-if="configured"
   :class="{ 'push-notifications-settings-card--loaded': !loading }"
   :title="$t('push_notifications.title')"
   :subtitle="$t('push_notifications.subtitle')")

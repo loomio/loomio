@@ -1,5 +1,6 @@
 import AppConfig from '@/shared/services/app_config';
 import RestfulClient from '@/shared/record_store/restful_client';
+import NativeBridge from '@/shared/services/native_bridge.mjs';
 import { requiresHomeScreen } from '@/shared/services/push_subscription_support.mjs';
 
 const client = new RestfulClient('push_subscriptions');
@@ -141,6 +142,19 @@ export default new class PushSubscriptionService {
     if (!AppConfig.webPushEnabled) return [];
     const data = await client.get('');
     return data.push_subscriptions || [];
+  }
+
+  async hasAnyPush() {
+    if (NativeBridge.available()) {
+      try {
+        const capabilities = await NativeBridge.invoke('getCapabilities');
+        if (capabilities?.push_registered) return true;
+      } catch (_error) {
+        // Fall through to server check if the native bridge call fails.
+      }
+    }
+    const data = await client.get('');
+    return Boolean(data.mobile_push_enabled || (data.push_subscriptions || []).length > 0);
   }
 
   sendTest() {

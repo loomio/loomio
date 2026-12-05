@@ -56,7 +56,7 @@ const deliveryChannelItems = computed(() => [
 
 onMounted(async () => {
   try {
-    pushEnabled.value = (await PushSubscriptionService.subscriptions()).length > 0;
+    pushEnabled.value = await PushSubscriptionService.hasAnyPush();
     if (pushEnabled.value) deliveryChannel.value = defaultDeliveryChannel();
   } catch (_error) {
     pushEnabled.value = false;

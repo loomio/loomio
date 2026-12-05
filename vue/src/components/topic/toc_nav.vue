@@ -132,8 +132,8 @@ function toggleTopicNav() { open.value = !open.value; }
 onUnmounted(() => EventBus.$off('toggleTopicNav', toggleTopicNav));
 
 onMounted(() => {
-  PushSubscriptionService.subscriptions()
-    .then(subscriptions => { deviceNotificationsAvailable.value = subscriptions.length > 0; })
+  PushSubscriptionService.hasAnyPush()
+    .then(available => { deviceNotificationsAvailable.value = available; })
     .catch(() => {});
 
   props.topic.fetchUsersNotifiedCount();

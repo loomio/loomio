@@ -227,6 +227,27 @@ class Api::V1::PushSubscriptionsControllerTest < ActionController::TestCase
     assert_response :unauthorized
   end
 
+  test "index reports mobile_push_enabled when an active mobile push registration exists" do
+    get :index
+    assert_response :success
+    assert_equal false, response.parsed_body["mobile_push_enabled"]
+
+    device = @user.mobile_devices.create!(
+      name: "Rob's iPhone",
+      platform: "ios",
+      protocol_version: 1,
+      last_seen_at: Time.current
+    )
+    device.create_mobile_push_registration!(
+      registration_id: SecureRandom.uuid,
+      delivery_key_ciphertext: "ciphertext"
+    )
+
+    get :index
+    assert_response :success
+    assert_equal true, response.parsed_body["mobile_push_enabled"]
+  end
+
   private
 
   def subscription_params
