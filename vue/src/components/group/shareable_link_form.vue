@@ -34,7 +34,7 @@ const invitationMessage = computed(() => {
     : 'invitation_form.shareable_invitation_message';
   return t(key, {
     groupName: group.name,
-    site_name: AppConfig.theme?.site_name || 'Loomio',
+    site_name: AppConfig.theme?.site_name || AppConfig.theme?.canonical_host,
     link: invitationLink.value
   });
 });

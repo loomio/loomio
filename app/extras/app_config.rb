@@ -172,10 +172,12 @@ class AppConfig
       warning: ENV['THEME_DARK_WARNING']
     }
 
+    site_name = ENV['SITE_NAME'].presence || ENV['CANONICAL_HOST'].presence
+
     {
       brand_colors: brand_colors,
-      site_name: ENV.fetch('SITE_NAME', 'Loomio'),
-      site_short_name: ENV.fetch('SITE_SHORT_NAME', ENV.fetch('SITE_NAME', 'Loomio')),
+      site_name: site_name,
+      site_short_name: ENV['SITE_SHORT_NAME'].presence || site_name,
       site_description: ENV.fetch('SITE_DESCRIPTION', I18n.t('email.loomio_app_description')),
       terms_url: ENV['TERMS_URL'],
       privacy_url: ENV['PRIVACY_URL'],

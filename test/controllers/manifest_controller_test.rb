@@ -4,6 +4,7 @@ class ManifestControllerTest < ActionController::TestCase
   CONFIG_ENV_KEYS = %w[
     SITE_NAME
     SITE_SHORT_NAME
+    CANONICAL_HOST
     THEME_ICON_SRC
     THEME_ICON_192_SRC
     THEME_ICON_512_SRC
@@ -14,6 +15,7 @@ class ManifestControllerTest < ActionController::TestCase
   setup do
     @config_env = ENV.to_h.slice(*CONFIG_ENV_KEYS)
     CONFIG_ENV_KEYS.each { |key| ENV.delete(key) }
+    ENV['CANONICAL_HOST'] = @config_env['CANONICAL_HOST'] || 'localhost'
   end
 
   teardown do
@@ -67,6 +69,17 @@ class ManifestControllerTest < ActionController::TestCase
     assert_equal '/custom/app-512.webp', URI.parse(icons_any.second['src']).path
     assert_equal 'image/webp', icons_any.second['type']
     assert_empty icons_maskable
+  end
+
+  test "falls back to CANONICAL_HOST when SITE_NAME is blank" do
+    ENV['SITE_NAME'] = ''
+    ENV['CANONICAL_HOST'] = 'community.example.org'
+
+    get :show, format: :json
+    json = JSON.parse(response.body)
+
+    assert_equal 'community.example.org', json['name']
+    assert_equal 'community.example.org', json['short_name']
   end
 
   private
