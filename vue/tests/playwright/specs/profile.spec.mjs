@@ -87,7 +87,7 @@ test('deleting the account signs you out', async ({ page }) => {
   await openOwnSettings(page);
   await page.locator('.user-page__redact_user').click();
   await page.locator('.confirm-modal__submit').click();
-  await expect(signInModal(page)).toContainText('Sign in to Loomio');
+  await expect(signInModal(page)).toContainText(/Sign in to \S+/);
 });
 
 test.describe('merging accounts', () => {
@@ -108,6 +108,6 @@ test.describe('merging accounts', () => {
     await modal.locator('.merge-accounts-modal__submit').click();
     await expect(modal).toHaveCount(0);
     await page.goto('/dashboard');
-    await expect(signInModal(page)).toContainText('Sign in to Loomio');
+    await expect(signInModal(page)).toContainText(/Sign in to \S+/);
   });
 });

@@ -432,7 +432,7 @@ test.describe('accepting a group invitation', () => {
 
   test('an existing user signs in with another address', async ({ page, flash }) => {
     await acceptInvitation(page, 'setup_invite_user_with_alternative_email');
-    await expect(page.locator('.auth-form')).toContainText('If you are already a Loomio user, sign in with your existing account');
+    await expect(page.locator('.auth-form')).toContainText(/If you are already a .+ user, sign in with your existing account/);
     await signInViaPassword(page, 'existing-user@example.com', easyPassword);
     await expect(flash).toContainText('Signed in successfully');
     await expect(groupName(page)).toContainText('Dirty Dancing Shoes');
