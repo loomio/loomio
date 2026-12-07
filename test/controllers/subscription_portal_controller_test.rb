@@ -151,6 +151,25 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_includes response.body, "Loomio Community (monthly)"
   end
 
+  test "allows coordinators of expired or past-due groups to reach subscription portal and management" do
+    @group.update!(subscription: Subscription.create!(
+      owner: @user,
+      payment_method: "loomio_subscriptions",
+      expires_at: 2.days.ago
+    ))
+    refute Group.enabled.exists?(@group.id)
+    stub_portal_session
+
+    get :index
+    assert_redirected_to subscription_portal_group_path(@group.id)
+
+    get :show, params: { group_id: @group.id }
+    assert_redirected_to "https://subscriptions.example/session/grant"
+
+    get :manage, params: { group_id: @group.id }
+    assert_redirected_to "https://subscriptions.example/session/grant"
+  end
+
   test "does not send a non-coordinator to the subscription service" do
     suffix = SecureRandom.hex(4)
     other = User.create!(name: "Member", email: "member-#{suffix}@example.com",
