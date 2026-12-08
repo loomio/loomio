@@ -95,7 +95,7 @@ export default class UserModel extends BaseModel {
       const group = membership.group();
       if (!group) { return false; }
       const root = group.parentOrSelf() || group;
-      return root.isEnabled() && root.emailInvitationsAllowed();
+      return root.isEnabled() && root.subscription?.allow_email_invitations !== false;
     });
   }
 

@@ -110,6 +110,19 @@ class Api::V1::InvitationLimitTest < ActionController::TestCase
     assert_response :success
   end
 
+  test 'unapproved trial caps invitations at 5 and approval expands to max_members' do
+    @group.subscription.update!(max_members: 20, allow_email_invitations: false)
+    @history.update!(recipient_user_ids: User.where.not(id: @actor.id).limit(5).pluck(:id))
+
+    assert_rejected_without_changes(group_id: @group.id)
+
+    @group.subscription.update!(allow_email_invitations: true)
+    assert_difference 'User.count', 2 do
+      post :create, params: { group_id: @group.id, recipient_emails: recipients }
+    end
+    assert_response :success
+  end
+
   private
 
   def recipients

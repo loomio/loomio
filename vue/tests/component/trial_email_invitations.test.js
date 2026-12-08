@@ -133,24 +133,30 @@ describe('Trial email invitation flag and shareable link UX', () => {
   }
 
   it('evaluates GroupModel#emailInvitationsAllowed and UserModel#emailInvitationsAllowed from subscription flags', () => {
+    const demo = insertGroup({ id: 99, subscription: { plan: 'demo', state: 'active', allow_email_invitations: false } });
+    insertMembership({ id: 99, groupId: 99 });
+
+    expect(demo.emailInvitationsAllowed()).toBe(false);
+    expect(mocks.user.emailInvitationsAllowed()).toBe(false);
+
     const trial = insertGroup({ id: 100, subscription: { plan: 'trial', state: 'active', allow_email_invitations: false } });
     insertMembership({ id: 1, groupId: 100 });
 
-    expect(trial.emailInvitationsAllowed()).toBe(false);
+    expect(trial.emailInvitationsAllowed()).toBe(true);
     expect(mocks.user.emailInvitationsAllowed()).toBe(false);
 
     trial.subscription.allow_email_invitations = true;
     expect(trial.emailInvitationsAllowed()).toBe(true);
     expect(mocks.user.emailInvitationsAllowed()).toBe(true);
 
-    trial.subscription.allow_email_invitations = false;
+    demo.subscription.allow_email_invitations = false;
     mocks.subscriptions = false;
-    expect(trial.emailInvitationsAllowed()).toBe(true);
+    expect(demo.emailInvitationsAllowed()).toBe(true);
     expect(mocks.user.emailInvitationsAllowed()).toBe(true);
   });
 
-  it('shows the trial upgrade note in GroupShareableLinkForm only when email invitations are disabled', async () => {
-    const group = insertGroup();
+  it('shows the upgrade note in GroupShareableLinkForm only when email invitations are disabled', async () => {
+    const group = insertGroup({ subscription: { plan: 'demo', state: 'active', max_members: 10, allow_guests: true, allow_email_invitations: false } });
     group.fetchToken = vi.fn(() => Promise.resolve('abc123'));
 
     wrapper = mount(GroupShareableLinkForm, {
@@ -201,7 +207,7 @@ describe('Trial email invitation flag and shareable link UX', () => {
   });
 
   it('blocks email address chips in RecipientsAutocomplete when email invitations are disabled', async () => {
-    const group = insertGroup();
+    const group = insertGroup({ subscription: { plan: 'demo', state: 'active', max_members: 10, allow_guests: true, allow_email_invitations: false } });
     insertMembership({ id: 1, groupId: group.id });
     const discussion = new DiscussionModel({ id: null, groupId: group.id });
 

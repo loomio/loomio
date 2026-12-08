@@ -43,8 +43,8 @@ const trainingCallUrl = computed(() => AppConfig.features?.app?.training_call_ur
 const upgradeLabel = computed(() => (
   isNearingExpiry.value ? t('onboarding_card.upgrade_now') : t('onboarding_card.view_plans')
 ));
-const emailInvitationsAllowed = computed(() => (
-  Session.user().emailInvitationsAllowed() || parentGroup.value.emailInvitationsAllowed()
+const trialApproved = computed(() => (
+  Session.user().emailInvitationsAllowed() || parentGroup.value.subscription?.allow_email_invitations !== false
 ));
 const acceptedMembersCount = computed(() => {
   if (trialExtended.value) { return REQUIRED_MEMBERS; }
@@ -113,8 +113,8 @@ v-alert.plan-banner.my-4(
   template(v-if="isTrial && !isDisabled")
     p.text-body-medium.mt-2.mb-0(v-if="showExtendedBanner") {{ t('onboarding_card.trial_extended_description') }}
     template(v-else-if="!trialExtended")
-      p.text-body-medium.mt-2(:class="emailInvitationsAllowed ? 'mb-1' : 'mb-0'") {{ extendTrialText }}
-      p.plan-banner__verification.text-body-small.mb-0(v-if="emailInvitationsAllowed")
+      p.text-body-medium.mt-2(:class="trialApproved ? 'mb-1' : 'mb-0'") {{ extendTrialText }}
+      p.plan-banner__verification.text-body-small.mb-0(v-if="trialApproved")
         i18n-t(keypath="onboarding_card.trial_approved" tag="span")
           template(#link)
             a.plan-banner__invite-link.text-decoration-underline(href="#" @click.prevent="inviteByEmail") {{ t('onboarding_card.invite_people_via_email') }}

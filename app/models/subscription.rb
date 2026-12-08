@@ -11,6 +11,7 @@ class Subscription < ApplicationRecord
   STATES = %w[active pending past_due on_hold canceled].freeze
   ACTIVE_STATES = %w[active pending].freeze
   NON_PAID_PLANS = %w[trial demo].freeze
+  UNAPPROVED_TRIAL_INVITATION_LIMIT = 5
 
   validates :state, inclusion: { in: STATES }
 
@@ -45,15 +46,19 @@ class Subscription < ApplicationRecord
     ])
   end
 
-  # Hosted trials and demos default allow_email_invitations to false so they
-  # invite people with a shareable group link unless explicitly permitted or
-  # the actor belongs to an enabled organisation that allows email invitations.
+  # Hosted demos default allow_email_invitations to false so they invite people
+  # with a shareable group link unless explicitly permitted. Hosted trials allow
+  # up to UNAPPROVED_TRIAL_INVITATION_LIMIT email invitations before approval
+  # (enforced by UserInviter) and expand to max_members once approved.
   def self.email_invitations_allowed?(model:, actor:)
     return true unless AppConfig.app_features[:subscriptions]
     return true if actor.email_invitations_allowed?
 
     group = model.is_a?(Group) ? model : (model.group if model.respond_to?(:group))
-    group.present? && Subscription.for(group).allow_email_invitations
+    return false unless group.present?
+
+    sub = Subscription.for(group)
+    sub.allow_email_invitations || sub.trial?
   end
 
   # One billing system owns each subscription row. A native row keeps any
@@ -88,7 +93,7 @@ class Subscription < ApplicationRecord
   end
 
   def email_invitations_allowed?
-    !AppConfig.app_features[:subscriptions] || allow_email_invitations
+    !AppConfig.app_features[:subscriptions] || allow_email_invitations || trial?
   end
 
   # Native product codes are not Chargify plans, so they have no plan config.

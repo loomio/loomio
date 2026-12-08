@@ -34,7 +34,8 @@ class EmailInvitationPermissionsTest < ActiveSupport::TestCase
     assert explicit.allow_email_invitations
   end
 
-  test 'hosted trials reject email invitations across groups, threads, polls, outcomes, and direct threads' do
+  test 'hosted demos reject email invitations across groups, threads, polls, outcomes, and direct threads' do
+    @group.subscription.update!(plan: 'demo')
     poll = PollService.create(actor: @admin, params: {
       group_id: @group.id, title: 'Group poll', poll_type: 'proposal',
       poll_option_names: [ 'Agree' ], closing_at: 2.days.from_now
@@ -89,7 +90,33 @@ class EmailInvitationPermissionsTest < ActiveSupport::TestCase
     end
   end
 
-  test 'server admins do not bypass allow_email_invitations on hosted trials' do
+  test 'unapproved hosted trials allow up to 5 group email invitations, reject direct threads, and expand to max_members on approval' do
+    @group.subscription.update!(max_members: 20)
+    hosted do
+      assert_raises(CanCan::AccessDenied) do
+        DiscussionService.create(actor: @admin, params: { title: 'Direct', recipient_emails: [ 'direct-blocked@example.test' ] })
+      end
+
+      initial_emails = Array.new(5) { |i| "trial-invite-#{i}@example.test" }
+      assert_difference 'User.count', 5 do
+        GroupService.invite(group: @group, actor: @admin, params: { recipient_emails: initial_emails })
+      end
+
+      assert_no_difference [ 'User.count', 'Membership.count', 'Notification.count' ] do
+        assert_raises(ThrottleService::LimitReached) do
+          GroupService.invite(group: @group, actor: @admin, params: { recipient_emails: [ 'sixth-invite@example.test' ] })
+        end
+      end
+
+      @group.subscription.update!(allow_email_invitations: true)
+      assert_difference 'User.count', 1 do
+        GroupService.invite(group: @group, actor: @admin, params: { recipient_emails: [ 'sixth-invite@example.test' ] })
+      end
+    end
+  end
+
+  test 'server admins do not bypass allow_email_invitations on hosted demos' do
+    @group.subscription.update!(plan: 'demo')
     hosted do
       @admin.update!(is_admin: true)
       assert_raises(CanCan::AccessDenied) do

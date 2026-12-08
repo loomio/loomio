@@ -278,6 +278,6 @@ export default class GroupModel extends BaseModel {
   emailInvitationsAllowed() {
     if (!AppConfig.features?.app?.subscriptions) { return true; }
     const sub = (this.parentOrSelf() || this).subscription;
-    return sub?.allow_email_invitations !== false;
+    return sub?.allow_email_invitations !== false || sub?.plan === 'trial';
   }
 };

@@ -13,6 +13,9 @@ class UserInviter
     recipients = user_ids.map(&:to_i).uniq - [ actor.id ]
     return if recipients.empty? || !AppConfig.app_features[:subscriptions] || actor.is_paying?
 
+    recipients -= accepted_co_member_ids(actor: actor, user_ids: recipients)
+    return if recipients.empty?
+
     connection = User.connection
     lock_sql = User.sanitize_sql_array([ "SELECT pg_advisory_xact_lock(hashtext('loomio_invitation_limit'), ?)", actor.id ])
     connection.execute(lock_sql)
@@ -26,6 +29,19 @@ class UserInviter
     end
   end
 
+  def self.accepted_co_member_ids(actor:, user_ids:)
+    group_ids = Membership.where(user_id: actor.id, revoked_at: nil)
+      .where.not(accepted_at: nil)
+      .joins(:group).merge(Group.enabled)
+      .pluck(:group_id)
+    return [] if group_ids.empty?
+
+    Membership.where(group_id: group_ids, user_id: user_ids, revoked_at: nil)
+      .where.not(accepted_at: nil)
+      .distinct.pluck(:user_id)
+  end
+  private_class_method :accepted_co_member_ids
+
   # Trial extensions also extend invitations. Subgroup members inherit their
   # parent's allowance; multiple trials use the highest limit, not their sum.
   # A nil member limit already means unlimited membership for that trial.
@@ -38,11 +54,16 @@ class UserInviter
     group_ids = Group.enabled.joins(:memberships)
       .where(memberships: { user_id: user_ids, revoked_at: nil })
       .pluck('groups.id', 'groups.parent_id').flatten.compact.uniq
-    limits = Group.enabled.where(id: group_ids, parent_id: nil).joins(:subscription)
-      .where(subscriptions: { plan: 'trial' }).pluck('subscriptions.max_members')
-    return if limits.include?(nil)
+    trial_rows = Group.enabled.where(id: group_ids, parent_id: nil).joins(:subscription)
+      .where(subscriptions: { plan: 'trial' })
+      .pluck('subscriptions.max_members', 'subscriptions.allow_email_invitations')
+    return DEFAULT_INVITATION_LIMIT if trial_rows.empty?
 
-    [ DEFAULT_INVITATION_LIMIT, *limits ].max
+    approved_limits = trial_rows.select { |_, allowed| allowed }.map(&:first)
+    return Subscription::UNAPPROVED_TRIAL_INVITATION_LIMIT if approved_limits.empty?
+    return if approved_limits.include?(nil)
+
+    [ DEFAULT_INVITATION_LIMIT, *approved_limits ].max
   end
 
   # UNION counts each person once across access grants, electorate records and
