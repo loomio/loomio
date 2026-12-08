@@ -16,13 +16,39 @@ protocol MobileAuthenticationProviding {
 @MainActor
 struct DeviceCredentialAccess {
     var load: (UUID) throws -> StoredDeviceCredential?
-    var save: (StoredDeviceCredential, UUID) throws -> Void
-    var delete: (UUID) -> Void
+    var loadAsync: (UUID) async throws -> StoredDeviceCredential?
+    var save: (StoredDeviceCredential, UUID) async throws -> Void
+    var delete: (UUID) async -> Void
+
+    init(
+        load: @escaping (UUID) throws -> StoredDeviceCredential?,
+        loadAsync: ((UUID) async throws -> StoredDeviceCredential?)? = nil,
+        save: @escaping (StoredDeviceCredential, UUID) async throws -> Void,
+        delete: @escaping (UUID) async -> Void
+    ) {
+        self.load = load
+        self.loadAsync = loadAsync ?? { try load($0) }
+        self.save = save
+        self.delete = delete
+    }
 
     static let keychain = DeviceCredentialAccess(
         load: { try KeychainCredentialStore.load(for: $0) },
-        save: { try KeychainCredentialStore.save($0, for: $1) },
-        delete: { KeychainCredentialStore.delete(for: $0) }
+        loadAsync: { hostID in
+            try await Task.detached(priority: .userInitiated) {
+                try KeychainCredentialStore.load(for: hostID)
+            }.value
+        },
+        save: { credential, hostID in
+            try await Task.detached(priority: .userInitiated) {
+                try KeychainCredentialStore.save(credential, for: hostID)
+            }.value
+        },
+        delete: { hostID in
+            await Task.detached(priority: .userInitiated) {
+                KeychainCredentialStore.delete(for: hostID)
+            }.value
+        }
     )
 }
 
@@ -85,9 +111,10 @@ final class HostConnection: ObservableObject, Identifiable {
             guard !isRemoved, !isDisconnecting else { return }
             pushRegistered = true
             self.registrationID = registrationID
-            let currentCredential = try credentials.load(host.id)
+            let currentCredential = try await credentials.loadAsync(host.id)
+            guard !isRemoved, !isDisconnecting else { return }
             if let currentCredential {
-                try credentials.save(
+                try await credentials.save(
                     StoredDeviceCredential(
                         deviceID: currentCredential.deviceID,
                         refreshToken: currentCredential.refreshToken,
@@ -208,15 +235,16 @@ final class HostConnection: ObservableObject, Identifiable {
         let task = Task { @MainActor in
             try await CredentialRefreshLock.withLock(for: host.id) {
                 guard !isRemoved, !isDisconnecting else { throw CancellationError() }
-                guard let credential = try credentials.load(host.id) else {
+                guard let credential = try await credentials.loadAsync(host.id) else {
                     throw MobileAuthenticationError.invalidResponse
                 }
                 let configuration = try await authentication.configuration(for: host)
                 let token = try await authentication.refresh(host: host, credential: credential)
                 guard !isRemoved else { throw CancellationError() }
                 // Registration may have completed while the refresh request was in flight.
-                guard let currentCredential = try credentials.load(host.id) else { throw CancellationError() }
-                try credentials.save(
+                guard let currentCredential = try await credentials.loadAsync(host.id) else { throw CancellationError() }
+                guard !isRemoved else { throw CancellationError() }
+                try await credentials.save(
                     StoredDeviceCredential(
                         deviceID: token.device.id,
                         refreshToken: token.refreshToken,
@@ -240,10 +268,10 @@ final class HostConnection: ObservableObject, Identifiable {
         // Finish an in-flight rotation before revoking with the newest credential.
         _ = try? await accessRefreshTask?.value
         isRemoved = true
-        if let credential = try? credentials.load(host.id) {
+        if let credential = try? await credentials.loadAsync(host.id) {
             try? await authentication.disconnect(host: host, credential: credential)
         }
-        credentials.delete(host.id)
+        await credentials.delete(host.id)
         await clearHostData(host, registrationID)
         webSessionBootstrap = nil
         webDestination = nil
@@ -371,7 +399,7 @@ final class ConnectionStore: ObservableObject {
         defer { isConnecting = false }
         do {
             let result = try await authentication.connect(using: proposal)
-            try credentials.save(StoredDeviceCredential(deviceID: result.token.device.id, refreshToken: result.token.refreshToken), result.host.id)
+            try await credentials.save(StoredDeviceCredential(deviceID: result.token.device.id, refreshToken: result.token.refreshToken), result.host.id)
             appendConnection(host: result.host, bootstrap: result.bootstrap)
             selectedHostID = result.host.id
             CrashReporting.setActiveHost(result.host)
