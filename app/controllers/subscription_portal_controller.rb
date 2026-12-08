@@ -9,8 +9,9 @@ class SubscriptionPortalController < ApplicationController
   end
 
   # Native checkout is only offered to groups that Chargify does not bill.
+  # Any member of a group without a paid subscription can start checkout.
   def show
-    group = find_manageable_group
+    group = find_manageable_group(allow_member_for_new_purchase: true)
     return unless group
     return redirect_to "/upgrade/#{group.id}" if group.billing_owner == "chargify"
 
@@ -38,13 +39,15 @@ class SubscriptionPortalController < ApplicationController
     Group.where(id: admin_ids).or(Group.where(id: owner_ids))
   end
 
-  def find_manageable_group
+  def find_manageable_group(allow_member_for_new_purchase: false)
     group = manageable_groups.find_by(id: params[:group_id])
     return group if group
 
     member_group = current_user.groups.kept.find_by(id: params[:group_id])
     member_group = member_group.parent if member_group&.parent_id.present?
     if member_group
+      return member_group if allow_member_for_new_purchase && member_group.billing_owner == "none"
+
       respond_to do |format|
         format.html { render Views::Subscriptions::AdminRequired.new(group: member_group, current_user: current_user), status: :forbidden }
         format.any { head :forbidden }

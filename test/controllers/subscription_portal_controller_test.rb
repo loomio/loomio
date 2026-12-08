@@ -192,7 +192,20 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_redirected_to "https://subscriptions.example/session/grant"
   end
 
-  test "shows a friendly admin-or-billing-owner error page to a non-admin member" do
+  test "allows any group member to start a new subscription when the group has no billing owner" do
+    suffix = SecureRandom.hex(4)
+    member = User.create!(name: "Member", email: "buyer-#{suffix}@example.com",
+      username: "buyer-#{suffix}", email_verified: true)
+    @group.add_member!(member)
+    sign_in member
+    stub_portal_session
+
+    get :show, params: { group_id: @group.id }
+    assert_redirected_to "https://subscriptions.example/session/grant"
+  end
+
+  test "shows a friendly admin-or-billing-owner error page to a non-admin member on a paid group" do
+    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "loomio_subscriptions"))
     suffix = SecureRandom.hex(4)
     other = User.create!(name: "Member", email: "member-#{suffix}@example.com",
       username: "member-#{suffix}", email_verified: true)
@@ -206,7 +219,8 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
   end
 
-  test "does not send a non-coordinator to the subscription service" do
+  test "does not send a non-coordinator to the subscription service for a paid group" do
+    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "loomio_subscriptions"))
     suffix = SecureRandom.hex(4)
     other = User.create!(name: "Member", email: "member-#{suffix}@example.com",
       username: "member-#{suffix}", email_verified: true)
