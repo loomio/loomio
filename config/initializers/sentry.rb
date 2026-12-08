@@ -1,3 +1,5 @@
+return if (defined?(Rails::Console) || defined?(Rails::Command::RunnerCommand)) && ENV["SENTRY_REPORT_RUNNER"].blank?
+
 Sentry.init do |config|
   config.dsn = ENV['SENTRY_DSN'] || ENV['SENTRY_PUBLIC_DSN']
   config.breadcrumbs_logger = [:sentry_logger]
