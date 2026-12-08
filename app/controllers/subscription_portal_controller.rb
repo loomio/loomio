@@ -2,7 +2,7 @@ class SubscriptionPortalController < ApplicationController
   before_action :authenticate_user!
 
   def index
-    groups = current_user.adminable_groups.kept.parents_only.order(:full_name)
+    groups = manageable_groups.order(:full_name)
     return redirect_to subscription_portal_group_path(groups.first.id) if groups.one?
 
     render Views::Subscriptions::ChooseGroup.new(groups: groups)
@@ -10,7 +10,8 @@ class SubscriptionPortalController < ApplicationController
 
   # Native checkout is only offered to groups that Chargify does not bill.
   def show
-    group = adminable_group
+    group = find_manageable_group
+    return unless group
     return redirect_to "/upgrade/#{group.id}" if group.billing_owner == "chargify"
 
     redirect_to_service(group)
@@ -19,7 +20,8 @@ class SubscriptionPortalController < ApplicationController
   end
 
   def manage
-    group = adminable_group
+    group = find_manageable_group
+    return unless group
     return redirect_to "/upgrade/#{group.id}" unless group.billing_owner == "native"
 
     redirect_to_service(group)
@@ -29,8 +31,28 @@ class SubscriptionPortalController < ApplicationController
 
   private
 
-  def adminable_group
-    current_user.adminable_groups.kept.parents_only.find(params[:group_id])
+  def manageable_groups
+    admin_ids = current_user.adminable_groups.kept.parents_only.select(:id)
+    owner_ids = Group.kept.parents_only.joins(:subscription)
+      .where(subscriptions: { owner_id: current_user.id }).select(:id)
+    Group.where(id: admin_ids).or(Group.where(id: owner_ids))
+  end
+
+  def find_manageable_group
+    group = manageable_groups.find_by(id: params[:group_id])
+    return group if group
+
+    member_group = current_user.groups.kept.find_by(id: params[:group_id])
+    member_group = member_group.parent if member_group&.parent_id.present?
+    if member_group
+      respond_to do |format|
+        format.html { render Views::Subscriptions::AdminRequired.new(group: member_group, current_user: current_user), status: :forbidden }
+        format.any { head :forbidden }
+      end
+    else
+      head :not_found
+    end
+    nil
   end
 
   # Registration is cached; a rejected session means the service no longer

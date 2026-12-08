@@ -16,7 +16,7 @@ class Views::Subscriptions::ChooseGroup < Views::BasicLayout
       end
       if @groups.empty?
         p(style: "margin: 0; color: #4b5563; font-size: 15px;") do
-          "You do not administer any active organizations."
+          "You do not administer or own billing for any organizations."
         end
       else
         div(style: "display: flex; flex-direction: column; gap: 12px;") do

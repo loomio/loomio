@@ -170,6 +170,42 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_redirected_to "https://subscriptions.example/session/grant"
   end
 
+  test "allows the subscription billing owner to access and manage billing even without group admin" do
+    suffix = SecureRandom.hex(4)
+    billing_owner = User.create!(name: "Treasurer", email: "treasurer-#{suffix}@example.com",
+      username: "treasurer-#{suffix}", email_verified: true)
+    @group.add_member!(billing_owner)
+    @group.update!(subscription: Subscription.create!(
+      owner: billing_owner,
+      payment_method: "loomio_subscriptions"
+    ))
+    sign_in billing_owner
+    stub_portal_session
+
+    get :index
+    assert_redirected_to subscription_portal_group_path(@group.id)
+
+    get :show, params: { group_id: @group.id }
+    assert_redirected_to "https://subscriptions.example/session/grant"
+
+    get :manage, params: { group_id: @group.id }
+    assert_redirected_to "https://subscriptions.example/session/grant"
+  end
+
+  test "shows a friendly admin-or-billing-owner error page to a non-admin member" do
+    suffix = SecureRandom.hex(4)
+    other = User.create!(name: "Member", email: "member-#{suffix}@example.com",
+      username: "member-#{suffix}", email_verified: true)
+    @group.add_member!(other)
+    sign_in other
+
+    get :show, params: { group_id: @group.id }
+    assert_response :forbidden
+    assert_includes response.body, "Admin or billing owner access required"
+    assert_includes response.body, other.email
+    assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
+  end
+
   test "does not send a non-coordinator to the subscription service" do
     suffix = SecureRandom.hex(4)
     other = User.create!(name: "Member", email: "member-#{suffix}@example.com",
@@ -179,7 +215,7 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
 
     get :show, params: { group_id: @group.id, format: :json }
 
-    assert_response :not_found
+    assert_response :forbidden
   end
 
   test "does not expose either management flow to a non-coordinator" do
@@ -191,6 +227,18 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     sign_in other
 
     get :manage, params: { group_id: @group.id, format: :json }
+
+    assert_response :forbidden
+    assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
+  end
+
+  test "returns not found to a user who is not a member of the group" do
+    suffix = SecureRandom.hex(4)
+    outsider = User.create!(name: "Outsider", email: "outsider-#{suffix}@example.com",
+      username: "outsider-#{suffix}", email_verified: true)
+    sign_in outsider
+
+    get :show, params: { group_id: @group.id }
 
     assert_response :not_found
     assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
