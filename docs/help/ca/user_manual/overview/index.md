@@ -1,0 +1,92 @@
+---
+sections:
+  introduction: e43aeb91ae4679bf
+  how-loomio-works: 73cb4ad13aa3e86b
+  groups: ce8a9f06135ddefe
+  discussions: 8d14b581f16f5da2
+  polls-and-proposals: 49ef84f1578aca12
+  try-it-out: 362efa0fab0f53c9
+  how-people-use-loomio: 20717884ca33e601
+generated:
+  introduction: 9436d52fb1abfdb7
+  how-loomio-works: d558bf08d1b16cb1
+  groups: 25952e51784503fe
+  discussions: baccc52cae85643c
+  polls-and-proposals: b06da954681690dd
+  try-it-out: e1f36adc40baa830
+  how-people-use-loomio: a2fcdf2b1e71bb93
+title: Primers passos
+title_source: 831d0f72d242b7d1
+title_generated: abff06cb9b010543
+source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_file: docs/help/en/user_manual/overview/index.md
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-09'
+---
+
+<!-- translation-section: introduction -->
+
+# Primers passos
+
+Loomio és una eina de discussió i presa de decisions per a organitzacions col·laboratives.
+
+Ajuda les persones a parlar de temes, explorar propostes i prendre decisions conjuntament.
+
+<div class="iframe-container">
+<iframe width="660" height="415" src="https://www.youtube-nocookie.com/embed/K8ZRNtlRvAI" title="Loomio in 2 minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+<!-- translation-section: how-loomio-works -->
+
+## Com funciona Loomio
+
+Loomio té tres parts principals: grups, discussions i enquestes.
+
+<!-- translation-section: groups -->
+
+### Grups
+
+Un grup és un espai on una organització, un equip o una comunitat poden treballar conjuntament. La seva pàgina d'inici explica la finalitat del grup i inclou enllaços als seus fils, enquestes, membres, fitxers, tasques, marcadors i configuració.
+
+![](orientation_group.png)
+
+<!-- translation-section: discussions -->
+
+### Discussions
+
+Les discussions mantenen juntes la informació i la conversa sobre un tema. Les persones poden compartir context, fer comentaris, respondre, reaccionar i utilitzar enquestes per fer avançar una discussió cap a una conclusió.
+
+![](orientation_discussion.png)
+
+Amb el temps, les discussions creen un registre consultable de la informació que el teu grup ha tingut en compte i de les decisions que ha pres.
+
+<!-- translation-section: polls-and-proposals -->
+
+### Enquestes i propostes
+
+Les enquestes ajuden un grup a conèixer les preferències, recollir consells i prendre decisions. Les diferents plantilles d'enquesta permeten seguir processos diferents. Una proposta demana a les persones que responguin a una línia d'actuació suggerida i expliquin el motiu de la seva resposta.
+
+![](orientation_proposal.png)
+
+Les enquestes poden formar part d'una discussió o funcionar de manera independent des d'**Enquestes** a la pàgina d'un grup.
+
+Per saber on apareixen aquestes parts a la interfície, consulta la [Visita ràpida](/en/user_manual/overview/orientation). Per començar a contribuir, consulta [Com participar-hi](/en/user_manual/overview/how-to-participate).
+
+<!-- translation-section: try-it-out -->
+
+## Prova-ho
+
+Per provar Loomio amb el teu grup, [inicia una prova gratuïta](/try).
+
+<!-- translation-section: how-people-use-loomio -->
+
+## Com s'utilitza Loomio
+
+Les **Organitzacions de membres** utilitzen Loomio per implicar un gran nombre de membres en les decisions. Els partits polítics, les cooperatives de consum i de treball i les associacions ofereixen als membres un espai compartit per plantejar temes, discutir qüestions i votar en assemblees generals.
+
+Les **organitzacions autogestionades** utilitzen Loomio per implicar el personal en les decisions. Els equips autogestionats, les cooperatives de treball i les organitzacions sociocràtiques duen a terme processos de consentiment, consens i assessorament entre equips distribuïts en diferents llocs i fusos horaris.
+
+Les **juntes, els consells i les xarxes distribuïdes** utilitzen Loomio per coordinar les parts interessades en diferents llocs i fusos horaris. Mantenen les discussions estructurades, fan seguiment de les decisions i preserven la memòria de l'organització.
+
+Les **comunitats residencials i les cooperatives d'habitatge** utilitzen Loomio per prendre decisions conjuntament com a veïns. Les comunitats de cohabitatge, les ecoviles, les cooperatives de convivència, les cooperatives d'habitatge i les entitats de custòdia del territori l'utilitzen per gestionar terrenys compartits, espais comuns i acords comunitaris. Les discussions asíncrones permeten als residents participar tant si són a la comunitat com si estan de viatge.

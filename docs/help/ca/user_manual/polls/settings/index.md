@@ -1,0 +1,263 @@
+---
+sections:
+  introduction: 4dfc411e9ec40783
+  setting-up-a-proposal-or-poll: 9e0347d976f79179
+  proposal-and-poll-templates: 822e5f4ed69852ee
+  add-content: 6811509f271e7050
+  voting-options: 28968995d558db8f
+  edit-voting-options: 692bc37a97a0eea6
+  opening-time: e9a9ca1825565db3
+  who-can-vote: c9cb72fec8cea6aa
+  more-settings: 6a7cd5bb6e0a9271
+  reminder: 673e6181f026afe0
+  anonymous-voting: 70e89af6ff170bc8
+  vote-reason: 8f5d05ee4f950079
+  hide-results: a59502626d4b75c6
+  editing-settings-before-voting-opens: a3e52c6542c3eb4c
+  managing-polls: b26fc41e19371d54
+  edit-poll: d544d21f39ce060f
+  save-as-template: 2ddaebfb13ea40e4
+  notification-history: f132def867659f30
+  export-poll: d94d6cba846d9b25
+  print: 8caef79f1356f7c4
+  delete: 10850ca0cae15f77
+  save-bookmark: 5415dd146c0190c1
+generated:
+  introduction: a891117c5550b862
+  setting-up-a-proposal-or-poll: bbd5fdef9cff44f1
+  proposal-and-poll-templates: 7b3af8acf0af1560
+  add-content: 7817f8e05b088f55
+  voting-options: d8375ca0a1071389
+  edit-voting-options: e47ac56c0d3ba0e8
+  opening-time: 9b32dc4d813a6a59
+  who-can-vote: f50e5805aa99db5a
+  more-settings: fc8d44afb19adf70
+  reminder: a64bee04336946f9
+  anonymous-voting: 2cd66a71ab578c21
+  vote-reason: a72817478fa10745
+  hide-results: b269a3733d38acec
+  editing-settings-before-voting-opens: d92f49da362b93eb
+  managing-polls: b315a8b369acc25c
+  edit-poll: '08bc955ccfb63d9d'
+  save-as-template: 1e778c0caa04745e
+  notification-history: 03e57d02b28252a1
+  export-poll: 7322981be94c4b41
+  print: 7ea1a09f17c310cd
+  delete: 2aadec0bead25977
+  save-bookmark: 9bfa12719fd899a2
+title: Configuració
+title_source: 74a883a037bc227f
+title_generated: 32797c3505790a86
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-09'
+source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_file: docs/help/en/user_manual/polls/settings/index.md
+---
+
+<!-- translation-section: introduction -->
+
+# Configuració de propostes i enquestes
+
+Configura com funciona una proposta o una enquesta, qui pot votar i com es mostren els resultats. La majoria de configuracions estan disponibles quan crees o edites una enquesta.
+
+<!-- translation-section: setting-up-a-proposal-or-poll -->
+
+## Configurar una proposta o una enquesta
+
+<!-- translation-section: proposal-and-poll-templates -->
+
+### Plantilles de propostes i enquestes
+
+Tria la plantilla de proposta o d'enquesta que vols fer servir.
+
+![](proposal_templates.png)
+
+![El formulari de proposta, des del títol i els detalls fins a les opcions de vot, la durada, qui pot votar i el panell Més configuracions plegat](proposal_new.png)
+
+<!-- translation-section: add-content -->
+
+<a id="add-content"></a>
+
+### Títol i detalls
+
+- **Grup:** Comprova que has seleccionat el grup correcte per a la teva proposta o enquesta.
+- **Títol:** Dona a la teva proposta o enquesta un títol breu i clar.
+- **Detalls:** Explica què demanes que decideixin les persones i què passarà si s'aprova la proposta.
+
+Les plantilles inclouen indicacions inicials que pots fer servir o substituir. Pots adjuntar fitxers, inserir imatges i taules, i afegir encapçalaments i llistes amb les [eines de format](/en/user_manual/discussions/formatting) per compartir informació de suport i facilitar la lectura de les propostes més llargues.
+
+<!-- translation-section: voting-options -->
+
+### Opcions de vot
+
+Cada plantilla ofereix opcions de vot predeterminades. Segons la plantilla, pots editar, eliminar, reordenar o afegir opcions per adaptar-les al teu procés de decisió:
+
+- Selecciona la icona del llapis per editar una opció de vot.
+- Selecciona la icona de la paperera per eliminar una opció de vot.
+- Arrossega l'agafador per canviar l'ordre de les opcions de vot.
+- Selecciona **Afegeix una opció** per afegir una opció de vot quan la plantilla permeti opcions personalitzades.
+
+![](vote_options.png)
+
+<!-- translation-section: edit-voting-options -->
+
+### Editar les opcions de vot
+
+Selecciona la icona del llapis al costat d'una opció de vot per editar-la:
+
+- **Nom de l'opció:** Un nom breu per a l'opció.
+- **Icona:** Una icona per a l'opció, com ara un polze amunt, un polze avall, abstenció o bloqueig.
+- **Significat:** Una frase que explica què significa triar aquesta opció.
+- **Pregunta sobre el motiu:** Una pregunta que demana als votants que expliquin la seva tria.
+
+![](proposal_edit_option.png)
+
+<!-- translation-section: opening-time -->
+
+### Durada
+
+Per defecte, la votació s'obre immediatament quan inicies l'enquesta. Per programar-la per a més endavant, desmarca **La votació s'obre immediatament** i tria una data i una hora d'obertura.
+
+Programar la votació et permet donar temps a les persones per discutir abans que s'obri, o preparar enquestes i afegir-hi votants amb antelació. Les persones poden veure una enquesta programada abans que s'obri, però no poden votar fins a l'hora d'obertura. Els votants reben una notificació quan s'obre la votació, en lloc de rebre-la quan els afegeixes.
+
+Per obrir una enquesta programada abans d'hora, selecciona **Edita l'enquesta**, marca **La votació s'obre immediatament** i desa els canvis.
+
+- **Notifica els votants quan s'obri l'enquesta:** Aquesta opció està marcada per defecte perquè tots els votants rebin una notificació quan s'obri la votació. Desmarca-la per obrir la votació sense enviar notificacions.
+- **Data i hora de tancament:** Tria quan es tanca la votació. Deixa prou temps perquè les persones puguin votar; per exemple, fixa el tancament abans d'una reunió o evita els caps de setmana perquè els recordatoris arribin en un moment útil. Pots tancar una enquesta abans d'hora o prorrogar-ne l'hora de tancament mentre estigui oberta.
+
+<!-- translation-section: who-can-vote -->
+
+### Qui pot votar?
+
+Tria qui pot votar a l'enquesta:
+
+- **Qualsevol persona del grup** (o **Qualsevol persona del fil**): Totes les persones amb accés a l'enquesta poden votar, incloses les que s'hi incorporin més endavant.
+- **Només persones seleccionades:** Només poden votar les persones que afegeixis. Fes servir aquesta opció quan només hagin de votar alguns membres, com ara una junta o un comitè.
+
+Després d'iniciar una enquesta amb **Només persones seleccionades**, s'obre **Gestiona els votants** perquè puguis afegir-hi votants. Més endavant pots afegir o eliminar votants. Consulta [Gestiona els votants](/en/user_manual/polls/manage_voters).
+
+<!-- translation-section: more-settings -->
+
+## Més configuracions
+
+Obre **Més configuracions** per configurar els recordatoris, la votació anònima, els motius dels vots, la visibilitat dels resultats, el [quòrum](/en/user_manual/polls/quorum/), el [vot ponderat](/en/user_manual/polls/weighted_voting/) i **Mostra les opcions en ordre aleatori** (disponible a les enquestes Tria, Puntua, Reparteix i Ordena per reduir el biaix causat per l'ordre).
+
+![](settings_advanced.png)
+
+<!-- translation-section: reminder -->
+
+### Recordatori
+
+Envia una notificació «Es tanca aviat» 24 hores abans que es tanqui l'enquesta per fomentar la participació o donar a les persones l'oportunitat de revisar el seu vot.
+
+Opcions:
+
+- Ningú
+- Autor
+- Persones sense votar (per defecte)
+- Tots els votants
+
+En una enquesta anònima que duri almenys 24 hores, Loomio envia automàticament un recordatori durant les últimes 24 hores a les persones amb dret a vot que encara no hagin votat. Aquest recordatori no es pot canviar a la configuració de l'enquesta.
+
+<!-- translation-section: anonymous-voting -->
+
+### Votació anònima
+
+Quan està activada, Loomio desa els vots separats de les identitats dels votants. Els resultats es mantenen ocults fins que es tanca la votació, i els votants no poden afegir motius als vots, revisar el vot que han emès ni canviar-lo.
+
+Consulta [Votació anònima](/en/user_manual/polls/anonymous_voting) per saber com se separen les identitats dels vots, què es conserva i quins són els límits d'aquesta protecció.
+
+> [!WARNING]
+> Un cop s'obre la votació, no pots activar ni desactivar la votació anònima. No pots reobrir una enquesta anònima després que es tanqui.
+
+<!-- translation-section: vote-reason -->
+
+### Motiu del vot
+
+Demana als votants que expliquin per què han votat com ho han fet. Les configuracions disponibles depenen de la plantilla:
+
+- **Opcional:** Els votants poden triar si volen donar un motiu del vot.
+- **Obligatori per a desacord o bloqueig:** Els votants han de donar un motiu quan trien una opció amb la icona En desacord o Bloqueig.
+- **Obligatori per bloqueig:** Els votants han de donar un motiu quan trien una opció amb la icona Bloqueig.
+- **Obligatori:** Cada votant ha de donar un motiu.
+- **Desactivat:** Elimina el camp del motiu del vot.
+
+![](vote_reason_options.png)
+
+Les configuracions condicionals es basen en la icona de vot i no en el nom de l'opció, de manera que continuen aplicant-se si canvies el nom En desacord per Objecció. La plantilla Consentiment té **Obligatori per a desacord o bloqueig** com a valor predeterminat, la plantilla Consens té **Obligatori per bloqueig**, i les altres plantilles tenen **Opcional**. L'autor de l'enquesta pot canviar aquesta configuració per a una enquesta concreta.
+
+**Limita el motiu a un màxim de 500 caràcters:** Aquesta opció està marcada per defecte per mantenir concisos els motius dels vots. Desmarca-la per permetre motius més llargs.
+
+<!-- translation-section: hide-results -->
+
+### Amaga els resultats
+
+Amaga els resultats de l'enquesta perquè les persones puguin votar sense veure com han votat les altres:
+
+- **Fins que s'emeti un vot:** Les persones poden veure les opcions votades i els motius dels vots després d'emetre el seu propi vot.
+- **Fins que es tanqui la votació:** Els resultats, les respostes als vots i les mencions als motius dels vots es mantenen ocults fins que es tanca l'enquesta. Pots ampliar el termini de tancament mentre l'enquesta és oberta, però no la pots reobrir un cop tancada.
+
+<!-- translation-section: editing-settings-before-voting-opens -->
+
+### Editar la configuració abans que s'obri la votació
+
+Abans que s'obri la votació, qualsevol persona amb permís per editar l'enquesta pot canviar-ne els detalls i la configuració, incloses la votació anònima i la visibilitat dels resultats. Un cop s'obre la votació, la configuració d'anonimat queda fixada i els resultats ocults fins al tancament no es poden mostrar abans d'hora.
+
+<!-- translation-section: managing-polls -->
+
+## Gestionar les enquestes
+
+Obre el menú de tres punts a la part inferior dreta de l'enquesta.
+
+![](proposal_edit.png)
+
+<!-- translation-section: edit-poll -->
+
+### Edita l'enquesta
+
+Tria **Edita l'enquesta** per canviar el contingut o la configuració de l'enquesta.
+
+<!-- translation-section: save-as-template -->
+
+### Desa com a plantilla
+
+Tria **Desa com a plantilla** per reutilitzar el contingut, les opcions de vot, les explicacions i la configuració de l'enquesta. Revisa el formulari preemplenat, posa un nom i un subtítol a la plantilla i tria **Desa la plantilla**. Les persones del grup la podran triar quan iniciïn una enquesta nova.
+
+Els admins del grup poden desar plantilles. Els membres també en poden desar quan l'opció **Els membres poden crear plantilles** està activada als permisos del grup. Consulta [Plantilles d'enquesta](/en/user_manual/polls/poll_templates) per a més detalls.
+
+<!-- translation-section: notification-history -->
+
+### Historial de notificacions
+
+L'**Historial de notificacions** mostra qui ha rebut una notificació i si s'ha llegit cadascuna.
+
+![](proposal_notification_history.png)
+
+<!-- translation-section: export-poll -->
+
+### Exporta l'enquesta
+
+Tria **Exporta** per descarregar l'estat i els resultats de l'enquesta en un fitxer de full de càlcul (.csv) per analitzar-los o arxivar-los.
+
+<!-- translation-section: print -->
+
+### Imprimeix
+
+Obre el menú de tres punts del fil i tria **Imprimeix** per obrir una vista HTML imprimible de la discussió i les seves enquestes. La pots imprimir o desar com a PDF per publicar-la o arxivar-la.
+
+![](proposal_print.png#width-80)
+
+<!-- translation-section: delete -->
+
+### Elimina
+
+Tria **Elimina** i confirma per eliminar l'enquesta permanentment. Les enquestes eliminades no es poden recuperar. Al fil hi queda un marcador d'**Element eliminat**.
+
+![](proposal_delete.png)
+
+<!-- translation-section: save-bookmark -->
+
+### Desa el marcador
+
+Tria **Desa el marcador** per afegir l'enquesta als teus marcadors i accedir-hi ràpidament més endavant.

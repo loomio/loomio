@@ -54,3 +54,15 @@ be:
 ko:
   name: 한국어
   published: true
+pl:
+  name: Polski
+  published: true
+sv:
+  name: Svenska
+  published: true
+da:
+  name: Dansk
+  published: true
+ca:
+  name: Català
+  published: true

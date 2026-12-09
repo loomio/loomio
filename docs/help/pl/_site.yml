@@ -1,0 +1,28 @@
+site_title: Pomoc Loomio
+menu: Menu
+open_navigation: Otwórz nawigację
+close_navigation: Zamknij nawigację
+search: Szukaj
+search_label: Szukaj w pomocy Loomio
+help_contents: Spis treści pomocy
+on_this_page: Na tej stronie
+page_navigation: Nawigacja strony
+previous: Poprzednia
+next: Następna
+image_alt: Pomoc i dokumentacja Loomio
+languages: Języki
+copy: Kopiuj
+copy_label: Kopiuj kod do schowka
+copied: Skopiowano
+copy_failed: Nie udało się skopiować
+machine_translation_notice: "Ta strona została przetłumaczona automatycznie. Jeśli jakieś słowo jest błędne lub niejasne, napisz na adres %{email}, a poprawimy je."
+alerts:
+  note: Uwaga
+  tip: Wskazówka
+  important: Ważne
+  warning: Ostrzeżenie
+  caution: Ostrożnie
+sections:
+  User manual: Podręcznik użytkownika
+  Guides: Przewodniki
+  Customer information: Informacje dla klientów

@@ -1,0 +1,206 @@
+---
+sections:
+  introduction: ffcecd2f4297c47d
+  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
+  while-voting-is-open: aafc698ee8108194
+  votes-cannot-be-changed: 3a99e6c3f48e10ee
+  why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
+  results-and-exports: 5c10ab43a5f890b4
+  participation-verification: e77ece0fc0d6cd73
+  reminders: f711a180ae7c948f
+  what-coordinators-and-administrators-can-see: d873cd48677fc324
+  limits-of-anonymous-voting: 9ab54b74a4716e19
+  questions: 60cc6f1a0163ec5d
+  can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
+  can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
+  can-i-change-or-withdraw-my-vote: 676d5401bf4d73cc
+  will-i-receive-an-email-confirming-my-vote: 9660f10e8ffb9f9c
+  does-a-public-poll-reveal-more-information: '087defb00bb8b99f'
+  is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
+generated:
+  introduction: dedcb648762a225d
+  how-anonymous-voting-protects-voters: e1db1f09017ba596
+  while-voting-is-open: '090ed295675f0aec'
+  votes-cannot-be-changed: d4258ac9f8509976
+  why-anonymous-votes-do-not-have-reasons: 3ceeac34fd84a951
+  results-and-exports: e6d895c527ed033b
+  participation-verification: 570ba1326903a164
+  reminders: 2d8b4b1402c147f3
+  what-coordinators-and-administrators-can-see: 90cd8fe5b2c3dbb1
+  limits-of-anonymous-voting: e9be7a0f2387ea6b
+  questions: 8b346a9ee98ff42b
+  can-a-coordinator-see-how-i-voted: 8c1d8e967ea30b9a
+  can-i-see-my-vote-after-submitting-it: fc7a704a5c3ea674
+  can-i-change-or-withdraw-my-vote: 92dfec71e48edf3c
+  will-i-receive-an-email-confirming-my-vote: c222a2fed2033533
+  does-a-public-poll-reveal-more-information: ec86db3a9bf58030
+  is-anonymous-voting-suitable-for-every-election: f1352cc0bc87e223
+title: Votació anònima
+title_source: 1bc4567506ad4d51
+title_generated: ac3dc0f2ad0a3a56
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-09'
+source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
+---
+
+<!-- translation-section: introduction -->
+
+# Votació anònima
+
+La votació anònima, també coneguda com a votació a cegues, separa el registre de qui ha votat dels vots mateixos. Un cop es tanca l'enquesta, qualsevol persona que pugui veure els resultats pot veure qui hi ha participat, però ningú que faci servir Loomio pot vincular un vot amb la persona que l'ha emès.
+
+Aquesta pàgina explica com funciona la votació anònima, quina informació es conserva i quins límits té aquesta protecció.
+
+<!-- translation-section: how-anonymous-voting-protects-voters -->
+
+## Com protegeix els votants la votació anònima
+
+Una enquesta anònima conserva dos conjunts de registres separats:
+
+| Registres de participació | Vots emesos |
+| --- | --- |
+| Qui té dret a votar | Les opcions o puntuacions seleccionades |
+| Qui ha rebut una invitació i de qui | L'enquesta a la qual pertany el vot |
+| Si cada persona amb dret a vot ha votat | Cap nom ni compte d'usuari |
+| Cap opció ni puntuació seleccionada | Cap vincle amb un registre de participació |
+
+Cap identificador compartit connecta aquests registres. Els vots emesos tampoc no inclouen l'hora d'emissió, els detalls de la invitació, els motius del vot, els fitxers adjunts ni altres metadades que puguin identificar un votant.
+
+Aquesta separació es fa quan es desa el vot; no es basa simplement a amagar els noms a la interfície.
+
+<!-- translation-section: while-voting-is-open -->
+
+## Mentre la votació és oberta
+
+Els resultats queden ocults per a tothom fins que es tanca l'enquesta, inclosos els admins del fil, del grup i de la instància.
+
+Quan algú vota:
+
+- el seu vot es desa sense el seu nom ni el seu registre de participació;
+- el seu registre de participació es marca per indicar que ha votat;
+- no es crea cap esdeveniment de vot, notificació, correu electrònic, comentari ni entrada d'activitat;
+- no es retorna cap còpia de les opcions que ha triat després d'emetre el vot; i
+- la pantalla només confirma que el seu vot s'ha registrat.
+
+El registre de participació no desa l'hora exacta en què ha votat una persona, i els vots emesos no s'ordenen per l'hora d'emissió.
+
+<!-- translation-section: votes-cannot-be-changed -->
+
+## Els vots no es poden canviar
+
+Cada persona amb dret a vot pot votar una vegada. Un vot anònim emès no es pot consultar, canviar, retirar ni substituir, ni tan sols per part d'un admin.
+
+Permetre que algú recuperi o substitueixi el seu vot requeriria un vincle entre aquesta persona i el seu vot, cosa que la votació anònima evita expressament.
+
+Revisa amb cura les teves opcions abans d'emetre el vot.
+
+<!-- translation-section: why-anonymous-votes-do-not-have-reasons -->
+
+## Per què els vots anònims no tenen motius
+
+Els vots anònims no poden incloure un motiu del vot ni un fitxer adjunt. Els motius poden contenir noms, dades personals, maneres d'escriure o mencions que identifiquin el votant, i podrien facilitar que es distingissin vots individuals entre els resultats.
+
+Els participants poden continuar parlant de l'enquesta al seu fil. Aquests comentaris són aportacions habituals amb el nom de qui les fa i no estan vinculats a cap vot anònim.
+
+<!-- translation-section: results-and-exports -->
+
+## Resultats i exportacions
+
+Un cop es tanca l'enquesta, Loomio calcula els resultats a partir dels vots desvinculats i mostra els totals corresponents a aquell tipus d'enquesta.
+
+Loomio no publica els identificadors dels vots, l'ordre d'emissió ni les hores d'emissió. Les exportacions de les enquestes només contenen resultats agregats, en lloc d'una fila per cada vot. L'única excepció són unes eleccions STV tancades, que es poden exportar en format BLT per fer un recompte. Una exportació BLT mostra les classificacions dels candidats (agrupades quan coincideixen diverses paperetes) sense la identitat dels votants ni metadades de les paperetes.
+
+Una enquesta anònima no es pot reobrir un cop tancada.
+
+<!-- translation-section: participation-verification -->
+
+## Qui hi ha participat
+
+Un cop es tanca una enquesta anònima, qualsevol persona que pugui veure'n els resultats pot veure qui hi ha participat. Ningú no pot veure aquesta informació mentre la votació és oberta.
+
+Tria **Veure vots** per veure la llista. Sempre mostra qui tenia dret a votar i mai no mostra com ni quan ha votat ningú. Només es mostra si cada persona ha votat quan hi ha participat prou gent: com a mínim el quòrum de l'enquesta (si s'ha establert) o, si no, almenys la meitat dels votants amb dret a vot, i mai menys de tres vots.
+
+Els membres del grup i els votants de l'enquesta també veuen quan es va unir cada persona al grup i qui la va convidar. Els admins del grup també veuen les adreces electròniques per distingir les persones que tenen el mateix nom.
+
+Com que tothom que pot veure els resultats pot veure qui ha votat, un resultat en què tots els vots són per a la mateixa opció pot revelar com han votat les persones. Per exemple, si tots els vots són D'acord, totes les persones que han votat hi estaven d'acord.
+
+Els admins poden afegir votants amb dret a vot mentre la votació és oberta, fins i tot després que altres persones hagin votat. No es poden eliminar els votants existents d'una enquesta anònima.
+
+<!-- translation-section: reminders -->
+
+## Recordatoris
+
+En una enquesta anònima que dura almenys 24 hores, les persones amb dret a vot que encara estan sense votar reben un únic recordatori automàtic durant les últimes 24 hores.
+
+Loomio selecciona els destinataris només a partir dels registres de participació, sense consultar els vots emesos.
+
+Les enquestes amb un període de votació inferior a 24 hores no envien aquest recordatori automàtic.
+
+<!-- translation-section: what-coordinators-and-administrators-can-see -->
+
+## Què poden veure els admins
+
+A través de l'aplicació, un admin del fil, del grup o de la instància pot tenir accés a:
+
+- l'enquesta i els votants amb dret a vot;
+- si cada persona amb dret a vot ha votat (quan el seu rol en permet l'accés i ha votat prou gent); i
+- els resultats agregats un cop es tanca l'enquesta.
+
+No poden fer servir l'aplicació per veure:
+
+- quines opcions ha triat una persona;
+- vots individuals o patrons de votació;
+- quan s'ha emès un vot; ni
+- cap motiu del vot, fitxer adjunt, esdeveniment o notificació vinculat a un vot.
+
+<!-- translation-section: limits-of-anonymous-voting -->
+
+## Límits de la votació anònima
+
+La votació anònima impedeix que els usuaris de Loomio vinculin un vot amb un votant. No ofereix protecció criptogràfica davant d'un operador del servidor que pugui inspeccionar la base de dades, les còpies de seguretat, els registres del servidor, la memòria dels processos, el trànsit de xarxa o el codi modificat.
+
+Els resultats mateixos també poden donar pistes. Un grup petit, una votació unànime, una combinació única d'opcions o comentaris compartits fora de l'enquesta poden facilitar que es dedueixi el vot d'una persona.
+
+Tingues en compte la mida del grup i com de delicada és la decisió abans de confiar en la votació anònima a nivell d'aplicació.
+
+<!-- translation-section: questions -->
+
+## Preguntes
+
+<!-- translation-section: can-a-coordinator-see-how-i-voted -->
+
+### Algú pot veure com he votat?
+
+No. Ningú que faci servir Loomio pot vincular-te amb el teu vot. Un cop ha votat prou gent, qualsevol persona que pugui veure els resultats pot veure si hi has participat. Abans d'arribar a aquest llindar, fins i tot el fet de si has votat queda ocult.
+
+<!-- translation-section: can-i-see-my-vote-after-submitting-it -->
+
+### Puc veure el meu vot després d'enviar-lo?
+
+No. Loomio confirma que el teu vot s'ha registrat i esborra les opcions que has seleccionat de la pantalla. No pot recuperar el teu vot sense crear el vincle que la votació anònima evita.
+
+<!-- translation-section: can-i-change-or-withdraw-my-vote -->
+
+### Puc canviar o retirar el meu vot?
+
+No. Com que no hi ha cap vincle entre tu i el teu vot, Loomio no pot identificar quin vot ha de canviar o eliminar.
+
+<!-- translation-section: will-i-receive-an-email-confirming-my-vote -->
+
+### Rebré un correu electrònic de confirmació del meu vot?
+
+No. Quan votes, només es mostra una confirmació a la pantalla i s'actualitza el teu registre de participació. No s'envia cap correu electrònic ni es crea cap notificació ni entrada d'activitat.
+
+<!-- translation-section: does-a-public-poll-reveal-more-information -->
+
+### Una enquesta pública revela més informació?
+
+Quan es tanca una enquesta pública, tothom pot veure'n els resultats i qui hi ha participat. No es poden veure els vots individuals ni els detalls sobre la pertinença al grup i les invitacions.
+
+<!-- translation-section: is-anonymous-voting-suitable-for-every-election -->
+
+### La votació anònima és adequada per a qualsevol elecció?
+
+No. Proporciona una separació entre votants i vots dins de l'aplicació. Les eleccions que requereixen protecció davant dels operadors del servidor o verificació criptogràfica independent necessiten un sistema dissenyat per complir aquests requisits.

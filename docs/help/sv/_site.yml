@@ -1,0 +1,28 @@
+site_title: Loomio Hjälp
+menu: Meny
+open_navigation: Öppna navigering
+close_navigation: Stäng navigering
+search: Sök
+search_label: Sök i Loomio Hjälp
+help_contents: Innehåll i hjälpen
+on_this_page: På den här sidan
+page_navigation: Sidnavigering
+previous: Föregående
+next: Nästa
+image_alt: Hjälp och dokumentation för Loomio
+languages: Språk
+copy: Kopiera
+copy_label: Kopiera kod till urklipp
+copied: Kopierad
+copy_failed: Kunde inte kopiera
+machine_translation_notice: "Den här sidan har översatts maskinellt. Om något ord är fel eller oklart, mejla %{email} så rättar vi det."
+alerts:
+  note: Obs
+  tip: Tips
+  important: Viktigt
+  warning: Varning
+  caution: Försiktighet
+sections:
+  User manual: Användarhandbok
+  Guides: Guider
+  Customer information: Kundinformation

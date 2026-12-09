@@ -1,0 +1,172 @@
+---
+sections:
+  introduction: 9b2b30212a057b4b
+  how-templates-are-used: 7d5681170fe9911e
+  choose-who-is-notified-by-default: e9fe4c939442f514
+  template-settings: ca90bf418e92f5b5
+  example-bottle-trial-review: 20009020c0b68fdf
+  create-a-template: 223eee427ebb52bb
+  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
+  manage-the-template-list: 9a4957687be2b34d
+  share-templates-between-groups: 2bff30bad2a0eb4a
+  let-members-create-templates: 0cfd990ff48a1a09
+  templates-for-non-members: ebaf610bf85e81a9
+  related: 6f4cc2ccf8e709d3
+generated:
+  introduction: e0f0ad02101e9395
+  how-templates-are-used: 737fae7fe4072059
+  choose-who-is-notified-by-default: 0d3fc850265395a8
+  template-settings: 95cf64989304889a
+  example-bottle-trial-review: 54e9b4dfec8ed042
+  create-a-template: 53e4579d96dbd632
+  save-an-existing-discussion-as-a-template: 0c70b07570aeee07
+  manage-the-template-list: cd6df9324172a044
+  share-templates-between-groups: 8ec830a808be60ad
+  let-members-create-templates: 357f3ca609f03ffc
+  templates-for-non-members: e60131d82592878d
+  related: 5cb237320bff6115
+title: Diskussionsmallar
+title_source: 5ac608aa42806d13
+title_generated: 1f1393b249121b67
+source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_file: docs/help/en/user_manual/discussions/templates/index.md
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-09'
+needs_review:
+  create-a-template: use "Val" instead of "Välja" for "Choose"
+---
+
+<!-- translation-section: introduction -->
+
+# Diskussionsmallar
+
+Diskussionsmallar hjälper din grupp att starta diskussioner på samma sätt varje gång. En mall kan innehålla en titel, kontext, taggar och instruktioner för den som startar diskussionen. Den anger också standardinställningar, till exempel om hela gruppen ska få en notis och vilka omröstningar som ska föreslås.
+
+Varje ny diskussion i en grupp utgår från en mall. När någon väljer **Starta diskussion** visar Loomio gruppens mallar. Även **Tom mall** är en mall, så din grupp kan ändra dess standardinställningar också.
+
+Mallar passar bra för processer som din grupp upprepar, till exempel projektutvärderingar, rådgivningsprocesser, mötesförberedelser, finansieringsbeslut eller godkännande av dokument. Den som startar diskussionen kan fortfarande redigera allt innan den startas.
+
+<!-- translation-section: how-templates-are-used -->
+
+## Så används mallar
+
+1. En medlem väljer **Starta diskussion** på gruppsidan.
+2. Loomio visar gruppens synliga mallar. Varje mall visas med titel och underrubrik.
+3. Medlemmen väljer en mall. Loomio öppnar formuläret för en ny diskussion, ifyllt utifrån mallen.
+4. Mallens hjälptext visas överst i formuläret som vägledning.
+5. Medlemmen redigerar titel, kontext, taggar och inbjudningslista och väljer sedan **Starta diskussion**.
+
+![](list.png)
+
+Ändringar i en mall påverkar bara diskussioner som startas efter ändringen. Diskussioner som redan har startats från mallen behåller sitt innehåll och sina inställningar.
+
+<!-- translation-section: choose-who-is-notified-by-default -->
+
+## Välj vilka som får en notis som standard
+
+Inställningen **Bjud in** styr vilka som bjuds in som standard i formuläret för en ny diskussion. Den har två alternativ:
+
+- **Alla i gruppen**: gruppen visas i diskussionsformulärets fält **Bjud in**, och varje medlem får en notis när diskussionen startar.
+- **Ingen**: fältet **Bjud in** är tomt från början. Ingen får en notis om inte författaren lägger till personer.
+
+Loomios inbyggda mallar, inklusive **Tom mall**, använder **Alla i gruppen**. Om din grupp inte vill att varje ny diskussion ska skicka en notis till alla medlemmar, redigera mallarna som gruppen använder och ställ in **Bjud in** på **Ingen**.
+
+![](use.png)
+
+Författaren kan alltid ändra inbjudningslistan innan diskussionen startas. Författaren kan ta bort gruppen så att ingen får en notis, eller lägga till enskilda personer i stället. Den här inställningen påverkar bara notiser. Gruppens medlemmar kan fortfarande hitta och läsa diskussionen i gruppen, oavsett vilket alternativ du väljer.
+
+Gruppen läggs bara till i inbjudningslistan när författaren har behörighet att meddela hela gruppen. Gruppadmin kan alltid göra det. Medlemmar kan göra det när **Medlemmar kan meddela alla i gruppen** är aktiverat i gruppens behörigheter.
+
+<!-- translation-section: template-settings -->
+
+## Mallinställningar
+
+Gruppadmin kan redigera en mall via åtgärdsmenyn bredvid den i mallistan. Formuläret har följande inställningar:
+
+![](form.png)
+
+- **Malltitel**: det korta namn som visas i mallistan.
+- **Mallens underrubrik**: en rad som förklarar när mallen ska användas.
+- **Mallhjälp**: instruktioner som visas överst i formuläret för en ny diskussion. Använd hjälptexten för att förklara processen och länka till resurser. Den ingår inte i diskussionen.
+- **Grupp**: om mallen startar en diskussion i gruppen eller en direkt diskussion. En direkt diskussion är bara synlig för dem som bjudits in till den.
+- **Standardtitel**: en titel som fylls i för varje ny diskussion. Författaren kan redigera den.
+- **Exempeltitel**: ett exempel som visas i ett tomt titelfält. Använd det när en standardtitel inte skulle passa alla diskussioner.
+- **Taggar**: taggar som läggs till i varje ny diskussion. Författaren kan ta bort dem.
+- **Kontext**: diskussionens inledande text. Använd rubriker, frågor eller länkar för att vägleda vad deltagarna skriver.
+- **Bjud in**: om alla i gruppen ska bjudas in som standard. Se [Välj vilka som får en notis som standard](#choose-who-is-notified-by-default).
+- **Mallar för omröstningar**: omröstningar som föreslås för den här processen. De visas i formuläret för en ny diskussion. De visas också först när någon startar en omröstning i diskussionen. De startar inte automatiskt.
+- **Bara en omröstning i taget**: förhindra att en ny omröstning startas innan den pågående omröstningen har stängts. Avmarkerat som standard för nya mallar.
+- **Kommentarlängdsgräns**: en valfri maxlängd för kommentarer.
+- **Bara admin kan lägga till bilagor**: begränsa möjligheten att lägga till nya filer och bilder i texten till trådadmin och gruppadmin i diskussioner som startas från den här mallen.
+
+Använd en standardtitel bara när den kommer att fortsätta stämma. Skriv annars en exempeltitel som uppmanar författaren att ange vilken utvärdering, period, vilket dokument eller beslut diskussionen gäller.
+
+<!-- translation-section: example-bottle-trial-review -->
+
+## Exempel: utvärdering av flaskförsök
+
+Oatmilk Cooperative utvärderar sitt försök med returflaskor efter varje omgång. Mallen heter "Utvärdering av flaskförsök" och har en standardtitel. Den lägger till taggen "Flaskförsök". Mallens kontext uppmanar medlemmarna att läsa veckorapporten och ta hänsyn till returandelar, tvättjournaler, återkoppling från kaféer och transportkostnader. Den rekommenderar en stämningskoll följd av Samtycke.
+
+Det här fungerar som mall eftersom syftet och underlaget är desamma i varje omgång. Bara observationerna och besluten ändras.
+
+<!-- translation-section: create-a-template -->
+
+## Skapa en mall
+
+Gruppadmin kan välja **Ny mall** i mallistan. Välj ett exempel från Loomios galleri eller börja med en tom mall, anpassa den och spara den.
+
+Du kan söka eller filtrera i galleriet. Ett exempel läggs till i din grupp först när du sparar det.
+
+<!-- translation-section: save-an-existing-discussion-as-a-template -->
+
+### Spara en befintlig diskussion som mall
+
+Välj **Spara som mall** i åtgärdsmenyn under diskussionens kontext. Den nya mallen behåller diskussionens titel, kontext, taggar och trådinställningar. Lägg till en underrubrik för mallen, granska innehållet och välj **Spara mall**. Den sparade mallen visas i gruppens mallista.
+
+Gruppadmin kan använda den här åtgärden. Medlemmar kan också använda den när **Medlemmar kan skapa mallar** är aktiverat. Åtgärden är tillgänglig för diskussioner i en grupp.
+
+<!-- translation-section: manage-the-template-list -->
+
+## Hantera mallistan
+
+När en grupp skapas lägger Loomio till en uppsättning mallar som passar typen av grupp. Bara **Tom mall** och **Övningsdiskussion** är synliga från början. De andra är dolda, och gruppadmin kan göra dem synliga.
+
+Gruppadmin kan använda åtgärdsmenyn bredvid en mall för att:
+
+- redigera dess innehåll och inställningar;
+- dölja den i mallistan;
+- göra den synlig via **Dolda mallar**;
+- ändra ordningen på synliga mallar;
+- exportera den som en JSON-fil; eller
+- ta bort den.
+
+Om du döljer en mall finns den kvar för senare användning. Om du tar bort en mall tas inte diskussioner som startats från den bort.
+
+<!-- translation-section: share-templates-between-groups -->
+
+## Dela mallar mellan grupper
+
+Välj **Exportera json** i mallens åtgärdsmeny för att ladda ner den som en fil. För att använda den i en annan grupp väljer du **Ny mall** och sedan **Importera json**. Formuläret öppnas med det importerade innehållet så att du kan granska det innan du sparar.
+
+Länkar till anpassade omröstningsmallar ingår inte i filen. Exportera och importera dessa omröstningsmallar separat.
+
+<!-- translation-section: let-members-create-templates -->
+
+## Låt medlemmar skapa mallar
+
+Som standard kan bara gruppadmin skapa och redigera mallar. En gruppadmin kan aktivera **Medlemmar kan skapa mallar** under **Gruppinställningar** → **Behörigheter**.
+
+När detta är aktiverat kan medlemmar skapa diskussionsmallar och omröstningsmallar och redigera de mallar de själva har skapat. Gruppadmin kan redigera alla mallar i gruppen. En medlems mall visas i gruppens mallista så snart den har sparats, så kom överens om rutiner för namngivning och granskning innan du aktiverar den här behörigheten.
+
+<!-- translation-section: templates-for-non-members -->
+
+## Mallar för icke-medlemmar
+
+Om **Icke-medlemmar kan starta diskussioner** är aktiverat väljer personer utanför gruppen från samma mallista. Deras diskussionsformulär bjuder aldrig in gruppen som standard. Se [Samla in privata bidrag](/en/user_manual/discussions/private_submissions).
+
+<!-- translation-section: related -->
+
+## Relaterat
+
+- [Mallar för omröstningar](/en/user_manual/polls/poll_templates)
