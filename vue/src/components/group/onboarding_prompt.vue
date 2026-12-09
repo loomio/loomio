@@ -81,52 +81,58 @@ function skip() {
 </script>
 
 <template lang="pug">
-v-card.onboarding-prompt.my-4(v-if="visible" variant="outlined")
-  v-card-item
-    v-card-title.text-title-medium {{ t('onboarding_prompt.title') }}
-    v-card-subtitle {{ t('onboarding_prompt.subtitle') }}
-  v-card-text.pt-2
-    .mb-4
-      .text-body-medium.font-weight-medium.mb-1 {{ t('onboarding_prompt.pain_points_label') }}
-      .text-body-small.text-medium-emphasis.mb-2 {{ t('onboarding_prompt.pain_points_hint') }}
-      v-chip-group.onboarding-prompt__pains(
-        v-model="painPoints"
-        multiple
-        :max="2"
-        column
-        selected-class="text-primary"
+v-dialog.onboarding-prompt-dialog(
+  :model-value="visible"
+  persistent
+  max-width="640"
+  scrollable
+)
+  v-card.onboarding-prompt(v-if="visible")
+    v-card-item
+      v-card-title.text-title-medium {{ t('onboarding_prompt.title') }}
+      v-card-subtitle {{ t('onboarding_prompt.subtitle') }}
+    v-card-text.pt-2
+      .mb-4
+        .text-body-medium.font-weight-medium.mb-1 {{ t('onboarding_prompt.pain_points_label') }}
+        .text-body-small.text-medium-emphasis.mb-2 {{ t('onboarding_prompt.pain_points_hint') }}
+        v-chip-group.onboarding-prompt__pains(
+          v-model="painPoints"
+          multiple
+          :max="2"
+          column
+          selected-class="text-primary"
+        )
+          v-chip(
+            v-for="option in painOptions"
+            :key="option.value"
+            :value="option.value"
+            :class="'onboarding-prompt__pain--' + option.value"
+            filter
+            variant="tonal"
+            size="small"
+          ) {{ option.label }}
+
+      v-textarea.onboarding-prompt__description.mb-3(
+        v-model="description"
+        :label="t('onboarding_prompt.description_label')"
+        :hint="t('onboarding_prompt.description_hint')"
+        persistent-hint
+        rows="2"
+        auto-grow
+        variant="outlined"
+        density="comfortable"
       )
-        v-chip(
-          v-for="option in painOptions"
-          :key="option.value"
-          :value="option.value"
-          :class="'onboarding-prompt__pain--' + option.value"
-          filter
-          variant="tonal"
-          size="small"
-        ) {{ option.label }}
 
-    v-textarea.onboarding-prompt__description.mb-3(
-      v-model="description"
-      :label="t('onboarding_prompt.description_label')"
-      :hint="t('onboarding_prompt.description_hint')"
-      persistent-hint
-      rows="2"
-      auto-grow
-      variant="outlined"
-      density="comfortable"
-    )
-
-    v-text-field.onboarding-prompt__intent(
-      v-model="trialIntent"
-      :label="t('onboarding_prompt.trial_intent_label')"
-      :placeholder="t('onboarding_prompt.trial_intent_placeholder')"
-      variant="outlined"
-      density="comfortable"
-      hide-details
-    )
-  v-card-actions.px-4.pb-4
-    v-spacer
-    v-btn.onboarding-prompt__skip(variant="text" :disabled="saving" @click="skip") {{ t('onboarding_prompt.skip') }}
-    v-btn.onboarding-prompt__save(color="primary" variant="elevated" :loading="saving" @click="save") {{ t('onboarding_prompt.save') }}
+      v-text-field.onboarding-prompt__intent(
+        v-model="trialIntent"
+        :label="t('onboarding_prompt.trial_intent_label')"
+        :placeholder="t('onboarding_prompt.trial_intent_placeholder')"
+        variant="outlined"
+        density="comfortable"
+        hide-details
+      )
+    v-card-actions.px-4.pb-4
+      v-spacer
+      v-btn.onboarding-prompt__skip(variant="text" :disabled="saving" @click="skip") {{ t('onboarding_prompt.skip') }}
+      v-btn.onboarding-prompt__save(color="primary" variant="elevated" :loading="saving" @click="save") {{ t('onboarding_prompt.save') }}
 </template>

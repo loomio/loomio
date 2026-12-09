@@ -141,7 +141,7 @@ describe('GroupCards and PlanBanner', () => {
     wrapper = mountCards(group);
     await flushPromises();
 
-    expect(wrapper.find('.plan-banner').text()).toContain('Unlock 30 extra days and a free training call with a Loomio team member when 1 more person joins the group.');
+    expect(wrapper.find('.plan-banner').text()).toContain('Unlock 30 extra days when 1 more person joins the group.');
     expect(wrapper.find('.plan-banner__upgrade').attributes('href')).toContain('/upgrade/100');
     expect(wrapper.find('.plan-banner__upgrade').text()).toContain('View plans');
     expect(wrapper.find('.plan-banner__verified-badge').exists()).toBe(false);
@@ -155,10 +155,10 @@ describe('GroupCards and PlanBanner', () => {
     expect(wrapper.find('.group-page-files-tab').exists()).toBe(true);
 
     await wrapper.find('.group-cards__invite').trigger('click');
-    expect(mocks.emit).toHaveBeenCalledWith('openModal', { component: 'GroupShareableLinkForm', props: { group } });
+    expect(mocks.emit).toHaveBeenCalledWith('openModal', { component: 'GroupInvitationForm', props: { group } });
   });
 
-  it('shows approved link and opens email invitation form once approved', async () => {
+  it('does not show the trial approved line even when allow_email_invitations is true', async () => {
     const group = setupGroup({
       subscription: {
         plan: 'trial',
@@ -171,16 +171,13 @@ describe('GroupCards and PlanBanner', () => {
     await flushPromises();
 
     expect(wrapper.find('.plan-banner__verified-badge').exists()).toBe(false);
-    expect(wrapper.find('.plan-banner__verification').text()).toBe('Trial approved: you can now invite people via email');
-    await wrapper.find('.plan-banner__invite-link').trigger('click');
-    expect(mocks.emit).toHaveBeenCalledWith('openModal', { component: 'GroupInvitationForm', props: { group } });
+    expect(wrapper.find('.plan-banner__verification').exists()).toBe(false);
 
-    mocks.emit.mockClear();
     await wrapper.find('.group-cards__invite').trigger('click');
     expect(mocks.emit).toHaveBeenCalledWith('openModal', { component: 'GroupInvitationForm', props: { group } });
   });
 
-  it('shows unlocked state when trial_extended_at is set without a dismiss button', async () => {
+  it('shows unlocked state when trial_extended_at is set without a training call or dismiss button', async () => {
     const group = setupGroup({
       subscription: {
         plan: 'trial',
@@ -194,9 +191,31 @@ describe('GroupCards and PlanBanner', () => {
     wrapper = mountCards(group);
     await flushPromises();
 
-    expect(wrapper.find('.plan-banner').text()).toContain('30 extra days & free training call unlocked');
-    expect(wrapper.find('.plan-banner__training-call').attributes('href')).toBe('https://cal.example/training');
+    expect(wrapper.find('.plan-banner').text()).toContain('30 extra days unlocked');
+    expect(wrapper.find('.plan-banner__training-call').exists()).toBe(false);
     expect(wrapper.find('.plan-banner__dismiss').exists()).toBe(false);
+  });
+
+  it('hides the active trial banner when showTrial is false but still shows expired warnings', async () => {
+    const activeTrial = setupGroup();
+    wrapper = mount(PlanBanner, {
+      props: { group: activeTrial, showTrial: false },
+      global: { plugins: [createVuetify(), I18n, router], stubs: { CommonIcon: true } }
+    });
+    await flushPromises();
+    expect(wrapper.find('.plan-banner').exists()).toBe(false);
+    wrapper.unmount();
+
+    const expiredTrial = setupGroup({
+      id: 101,
+      subscription: { plan: 'trial', state: 'canceled', expires_at: '2026-01-01T00:00:00Z' }
+    });
+    wrapper = mount(PlanBanner, {
+      props: { group: expiredTrial, showTrial: false },
+      global: { plugins: [createVuetify(), I18n, router], stubs: { CommonIcon: true } }
+    });
+    await flushPromises();
+    expect(wrapper.find('.plan-banner').exists()).toBe(true);
   });
 
   it('hides the active trial banner from non-admin members', async () => {

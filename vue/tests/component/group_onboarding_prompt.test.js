@@ -95,15 +95,25 @@ describe('GroupOnboardingPrompt', () => {
   function mountPrompt(group) {
     return mount(GroupOnboardingPrompt, {
       props: { group },
-      global: { plugins: [createVuetify(), I18n] }
+      global: {
+        plugins: [createVuetify(), I18n],
+        stubs: {
+          VDialog: {
+            props: { modelValue: Boolean, persistent: Boolean },
+            template: '<div class="v-dialog-stub" :data-model-value="String(modelValue)" :data-persistent="String(persistent)"><slot v-if="modelValue" /></div>'
+          }
+        }
+      }
     });
   }
 
-  it('shows for a new trial group admin and submits selected answers', async () => {
+  it('shows in a persistent modal for a new trial group admin and submits selected answers', async () => {
     mocks.post.mockResolvedValueOnce({ groups: [{ id: 100, onboarding_completed: true }] });
     const group = setupGroup();
     wrapper = mountPrompt(group);
 
+    expect(wrapper.find('.v-dialog-stub').attributes('data-persistent')).toBe('true');
+    expect(wrapper.find('.v-dialog-stub').attributes('data-model-value')).toBe('true');
     expect(wrapper.find('.onboarding-prompt').exists()).toBe(true);
     await wrapper.find('.onboarding-prompt__pain--too_many_meetings').trigger('click');
     await wrapper.find('.onboarding-prompt__description textarea').setValue('Coordinating our co-op board');

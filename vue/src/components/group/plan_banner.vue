@@ -2,25 +2,26 @@
 import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { differenceInDays, parseISO } from 'date-fns';
-import AppConfig from '@/shared/services/app_config';
-import EventBus from '@/shared/services/event_bus';
 import Session from '@/shared/services/session';
 import SubscriptionService from '@/shared/services/subscription_service';
 import NativeBridge from '@/shared/services/native_bridge.mjs';
 
-const { group } = defineProps({ group: Object });
+const props = defineProps({
+  group: Object,
+  showTrial: { type: Boolean, default: true }
+});
 const { t } = useI18n();
 const isIOS = NativeBridge.isIOS();
 
 const REQUIRED_MEMBERS = 3;
 
 const parentGroup = computed(() => (
-  typeof group.parentOrSelf === 'function' ? (group.parentOrSelf() || group) : group
+  typeof props.group.parentOrSelf === 'function' ? (props.group.parentOrSelf() || props.group) : props.group
 ));
 const subscription = computed(() => parentGroup.value.subscription);
 const isLoggedIn = computed(() => Session.isSignedIn());
 const isMember = computed(() => (
-  typeof group.membersInclude === 'function' ? group.membersInclude(Session.user()) : false
+  typeof props.group.membersInclude === 'function' ? props.group.membersInclude(Session.user()) : false
 ));
 const isAdmin = computed(() => (
   typeof parentGroup.value.adminsInclude === 'function' ? parentGroup.value.adminsInclude(Session.user()) : false
@@ -29,7 +30,7 @@ const isFree = computed(() => subscription.value?.plan === 'free');
 const isTrial = computed(() => subscription.value?.plan === 'trial');
 const needsAttention = computed(() => ['past_due', 'on_hold'].includes(subscription.value?.state));
 const isDisabled = computed(() => (
-  typeof group.isEnabled === 'function' ? !group.isEnabled() : false
+  typeof props.group.isEnabled === 'function' ? !props.group.isEnabled() : false
 ));
 const trialExtended = computed(() => Boolean(subscription.value?.trial_extended_at));
 const showExtendedBanner = computed(() => (
@@ -41,7 +42,6 @@ const daysRemaining = computed(() => (
 const isNearingExpiry = computed(() => isDisabled.value || (daysRemaining.value !== null && daysRemaining.value <= 3));
 const upgradeUrl = computed(() => SubscriptionService.upgradeUrl(parentGroup.value));
 const managementUrl = computed(() => SubscriptionService.managementUrl(parentGroup.value));
-const trainingCallUrl = computed(() => AppConfig.features?.app?.training_call_url);
 const actionUrl = computed(() => (
   needsAttention.value && isAdmin.value ? managementUrl.value : upgradeUrl.value
 ));
@@ -52,9 +52,6 @@ const upgradeLabel = computed(() => (
 ));
 const actionIcon = computed(() => (
   needsAttention.value && isAdmin.value ? 'mdi-credit-card-outline' : 'mdi-rocket'
-));
-const trialApproved = computed(() => (
-  Session.user().emailInvitationsAllowed() || parentGroup.value.subscription?.allow_email_invitations !== false
 ));
 const acceptedMembersCount = computed(() => {
   if (trialExtended.value) { return REQUIRED_MEMBERS; }
@@ -74,12 +71,8 @@ const alertColor = computed(() => {
   return 'info';
 });
 const visible = computed(() => (
-  Boolean(subscription.value) && isLoggedIn.value && isMember.value && (isDisabled.value || (!isIOS && isTrial.value && isAdmin.value))
+  Boolean(subscription.value) && isLoggedIn.value && isMember.value && (isDisabled.value || (props.showTrial && !isIOS && isTrial.value && isAdmin.value))
 ));
-
-function inviteByEmail() {
-  EventBus.$emit('openModal', { component: 'GroupInvitationForm', props: { group } });
-}
 </script>
 
 <template lang="pug">
@@ -99,16 +92,6 @@ v-alert.plan-banner.my-4(
       span(v-else-if="isFree" v-html="t('current_plan_button.was_gift_expired_or_mistake')")
       span(v-else v-html="t('current_plan_button.subscription_ended')")
     .d-flex.align-center.ga-2
-      v-btn.plan-banner__training-call(
-        v-if="showExtendedBanner && trainingCallUrl"
-        color="success"
-        variant="elevated"
-        :href="trainingCallUrl"
-        target="_blank"
-        rel="noopener"
-      )
-        common-icon.mr-1(name="mdi-calendar-clock" color="currentColor")
-        span {{ t('onboarding_card.book_training_call') }}
       v-btn.plan-banner__upgrade(
         v-if="!isIOS"
         :color="alertColor"
@@ -122,10 +105,5 @@ v-alert.plan-banner.my-4(
 
   template(v-if="isTrial && !isDisabled")
     p.text-body-medium.mt-2.mb-0(v-if="showExtendedBanner") {{ t('onboarding_card.trial_extended_description') }}
-    template(v-else-if="!trialExtended")
-      p.text-body-medium.mt-2(:class="trialApproved ? 'mb-1' : 'mb-0'") {{ extendTrialText }}
-      p.plan-banner__verification.text-body-small.mb-0(v-if="trialApproved")
-        i18n-t(keypath="onboarding_card.trial_approved" tag="span")
-          template(#link)
-            a.plan-banner__invite-link.text-decoration-underline(href="#" @click.prevent="inviteByEmail") {{ t('onboarding_card.invite_people_via_email') }}
+    p.text-body-medium.mt-2.mb-0(v-else-if="!trialExtended") {{ extendTrialText }}
 </template>

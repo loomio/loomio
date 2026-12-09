@@ -168,7 +168,7 @@ class NotificationInvitationLimitTest < ActiveSupport::TestCase
   end
 
   test 'extending an active trial immediately raises the distinct recipient allowance' do
-    subscription = Subscription.create!(plan: 'trial', state: 'active', max_members: 10)
+    subscription = Subscription.create!(plan: 'trial', state: 'active', max_members: 10, allow_email_invitations: true)
     @group.update!(subscription: subscription)
     notify(@recipient_ids.first(10))
     assert_raises(ThrottleService::LimitReached) { notify([ @recipient_ids[10] ]) }
@@ -185,10 +185,17 @@ class NotificationInvitationLimitTest < ActiveSupport::TestCase
     end
   end
 
+  test 'unapproved trials are capped at the initial trial invitation limit' do
+    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 20, allow_email_invitations: false))
+
+    notify(@recipient_ids.first(Subscription::UNAPPROVED_TRIAL_INVITATION_LIMIT))
+    assert_raises(ThrottleService::LimitReached) { notify([ @recipient_ids[Subscription::UNAPPROVED_TRIAL_INVITATION_LIMIT] ]) }
+  end
+
   test 'multiple active trials use the highest allowance instead of adding them' do
-    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 11))
+    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 11, allow_email_invitations: true))
     other_group = groups(:alien_group)
-    other_group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 12))
+    other_group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 12, allow_email_invitations: true))
     other_group.add_member!(@actor)
 
     notify(@recipient_ids)
@@ -198,7 +205,7 @@ class NotificationInvitationLimitTest < ActiveSupport::TestCase
   end
 
   test 'subgroup members inherit their active parent trial allowance' do
-    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 12))
+    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 12, allow_email_invitations: true))
     memberships(:user_membership).update!(revoked_at: Time.current)
 
     notify(@recipient_ids)
@@ -208,20 +215,20 @@ class NotificationInvitationLimitTest < ActiveSupport::TestCase
   end
 
   test 'an unlimited active trial retains its unlimited invitation allowance' do
-    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: nil))
+    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: nil, allow_email_invitations: true))
 
     notify(@recipient_ids)
   end
 
   test 'smaller trial member limits do not lower the default invitation allowance' do
-    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 3))
+    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 3, allow_email_invitations: true))
 
     notify(@recipient_ids.first(10))
     assert_raises(ThrottleService::LimitReached) { notify([ @recipient_ids.last ]) }
   end
 
   test 'disabled trials cannot raise the invitation allowance' do
-    subscription = Subscription.create!(plan: 'trial', state: 'active', max_members: 50)
+    subscription = Subscription.create!(plan: 'trial', state: 'active', max_members: 50, allow_email_invitations: true)
     @group.update!(subscription: subscription)
 
     %w[on_hold past_due canceled].each do |state|
@@ -239,7 +246,7 @@ class NotificationInvitationLimitTest < ActiveSupport::TestCase
   end
 
   test 'revoked memberships and discarded subgroups cannot raise the invitation allowance' do
-    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 50))
+    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 50, allow_email_invitations: true))
     memberships(:user_membership).update!(revoked_at: Time.current)
     memberships(:user_subgroup_membership).update!(revoked_at: Time.current)
 
@@ -254,7 +261,7 @@ class NotificationInvitationLimitTest < ActiveSupport::TestCase
   end
 
   test 'trials in unrelated groups cannot raise the invitation allowance' do
-    groups(:alien_group).update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 50))
+    groups(:alien_group).update!(subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 50, allow_email_invitations: true))
 
     assert_raises(ThrottleService::LimitReached) { notify(@recipient_ids) }
   end

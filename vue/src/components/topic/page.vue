@@ -437,7 +437,7 @@ function shouldSettleAnchorScroll() {
 .topic-page
   v-main
     v-container.max-width-800.px-0.px-sm-3.pb-0.pb-md-4#topic-page(v-if="topic")
-      plan-banner(v-if="topic.groupId" :group="topic.group()")
+      plan-banner(v-if="topic.groupId" :group="topic.group()" :show-trial="false")
       discussion-fork-actions(v-if="topic" :topic='topic' :key="'fork-actions'+ topic.id")
       tag-filter-toolbar(v-if="route.query.tag" :tag="route.query.tag" :group="topic.group()")
       v-sheet.topic-card.mb-0.mb-md-8.pb-4.rounded-lg
