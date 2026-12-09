@@ -22,6 +22,12 @@ onMounted(() => {
 });
 
 const allActions = computed(() => (group.value ? GroupService.actions(group.value) : {}));
+const parentGroup = computed(() => (
+  typeof group.value?.parentOrSelf === 'function' ? (group.value.parentOrSelf() || group.value) : group.value
+));
+const subscriptionNeedsAttention = computed(() => (
+  ['past_due', 'on_hold', 'canceled'].includes(parentGroup.value?.subscription?.state)
+));
 
 const DESCRIPTIONS = {
   edit_group: 'group_settings_panel.edit_group_description',
@@ -53,7 +59,8 @@ function buildItems(keys, { danger = false } = {}) {
         to: action.to ? action.to() : undefined,
         href: action.href ? action.href() : undefined,
         perform: action.perform,
-        danger
+        danger,
+        warning: key === 'manage_subscription' && subscriptionNeedsAttention.value
       };
     })
     .filter(Boolean);
@@ -101,15 +108,21 @@ function trigger(item) {
       v-list-item(
         v-for="item in section.items"
         :key="item.key"
-        :class="['action-dock__button--' + item.key, item.danger ? 'text-error' : '']"
+        :class="['action-dock__button--' + item.key, item.danger ? 'text-error' : '', item.warning ? 'text-warning' : '']"
         :to="item.to"
         :href="item.href"
         @click="trigger(item)"
       )
         template(#prepend)
-          common-icon.mr-3(:name="item.icon" :color="item.danger ? 'error' : undefined")
-        v-list-item-title(:class="item.danger ? 'text-error' : ''") {{ item.title }}
+          common-icon.mr-3(:name="item.icon" :color="item.danger ? 'error' : (item.warning ? 'warning' : undefined)")
+        v-list-item-title(:class="item.danger ? 'text-error' : (item.warning ? 'text-warning' : '')") {{ item.title }}
         v-list-item-subtitle.text-wrap {{ item.description }}
         template(#append)
+          v-chip.mr-2(
+            v-if="item.warning"
+            color="warning"
+            size="small"
+            variant="tonal"
+          ) {{ parentGroup.subscription.state.replace('_', ' ') }}
           common-icon(name="mdi-chevron-right" size="small")
 </template>

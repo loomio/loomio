@@ -27,6 +27,7 @@ const isAdmin = computed(() => (
 ));
 const isFree = computed(() => subscription.value?.plan === 'free');
 const isTrial = computed(() => subscription.value?.plan === 'trial');
+const needsAttention = computed(() => ['past_due', 'on_hold'].includes(subscription.value?.state));
 const isDisabled = computed(() => (
   typeof group.isEnabled === 'function' ? !group.isEnabled() : false
 ));
@@ -39,9 +40,18 @@ const daysRemaining = computed(() => (
 ));
 const isNearingExpiry = computed(() => isDisabled.value || (daysRemaining.value !== null && daysRemaining.value <= 3));
 const upgradeUrl = computed(() => SubscriptionService.upgradeUrl(parentGroup.value));
+const managementUrl = computed(() => SubscriptionService.managementUrl(parentGroup.value));
 const trainingCallUrl = computed(() => AppConfig.features?.app?.training_call_url);
+const actionUrl = computed(() => (
+  needsAttention.value && isAdmin.value ? managementUrl.value : upgradeUrl.value
+));
 const upgradeLabel = computed(() => (
-  isNearingExpiry.value ? t('onboarding_card.upgrade_now') : t('onboarding_card.view_plans')
+  needsAttention.value && isAdmin.value
+    ? t('subscription_status.manage_subscription')
+    : (isNearingExpiry.value ? t('onboarding_card.upgrade_now') : t('onboarding_card.view_plans'))
+));
+const actionIcon = computed(() => (
+  needsAttention.value && isAdmin.value ? 'mdi-credit-card-outline' : 'mdi-rocket'
 ));
 const trialApproved = computed(() => (
   Session.user().emailInvitationsAllowed() || parentGroup.value.subscription?.allow_email_invitations !== false
@@ -103,11 +113,11 @@ v-alert.plan-banner.my-4(
         v-if="!isIOS"
         :color="alertColor"
         :variant="isNearingExpiry ? 'elevated' : 'outlined'"
-        :href="upgradeUrl"
+        :href="actionUrl"
         target="_blank"
         :title="t('current_plan_button.tooltip')"
       )
-        common-icon.mr-1(name="mdi-rocket" color="currentColor")
+        common-icon.mr-1(:name="actionIcon" color="currentColor")
         span {{ upgradeLabel }}
 
   template(v-if="isTrial && !isDisabled")
