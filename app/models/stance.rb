@@ -69,9 +69,11 @@ class Stance < ApplicationRecord
   has_many :poll_options, through: :stance_choices
 
   # Weight changes are recorded by WeightHistory under their own event and kept
-  # out of the vote's revision history.
+  # out of the vote's revision history. Votes on polls with hidden results are
+  # not versioned while results are unavailable.
   WEIGHT_EVENT = "weight".freeze
   has_paper_trail only: [:reason, :option_scores, :none_of_the_above, :revoked_at, :revoker_id, :redacted_at, :redactor_id, :inviter_id, :attachments],
+                  if: proc { |stance| stance.poll&.results_available? },
                   versions: {scope: -> { where.not(event: WEIGHT_EVENT).order(:created_at) }}
 
   accepts_nested_attributes_for :stance_choices

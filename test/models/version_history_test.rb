@@ -97,4 +97,31 @@ class VersionHistoryTest < ActiveSupport::TestCase
     assert_equal [nil, 40], changes["quorum_pct"]
     assert_equal [nil, 60], changes["agree_target"]
   end
+
+  test "stances are not versioned while poll results are unavailable" do
+    hidden_poll = PollService.create(params: {
+      title: "Hidden", poll_type: "proposal", closing_at: 3.days.from_now,
+      group_id: @group.id, hide_results: "until_closed", weighted_voting: true,
+      poll_option_names: %w[Agree Disagree]
+    }, actor: @admin)
+    stance = hidden_poll.stances.latest.find_by!(participant: @user)
+
+    assert_empty stance.versions
+    assert_equal 0, stance.versions_count
+
+    stance.choice = "Agree"
+    stance.reason = "Hidden reason"
+    StanceService.create(stance: stance, actor: @user)
+    stance.reload
+
+    assert_empty stance.versions
+    assert_equal 0, stance.versions_count
+
+    # Weight audit history is still recorded separately.
+    StanceService.set_weight(stance: stance, weight: 3, actor: @admin)
+    weight_versions = PaperTrail::Version.where(item_type: "Stance", item_id: stance.id, event: Stance::WEIGHT_EVENT)
+    assert_equal 1, weight_versions.count
+    assert_empty stance.reload.versions
+    assert_equal 0, stance.versions_count
+  end
 end

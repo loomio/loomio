@@ -17,7 +17,7 @@ class VersionSerializer < ApplicationSerializer
   end
 
   def include_object_changes?
-    !hide_redacted_stance_data?
+    !hide_stance_object_changes?
   end
 
   def discussion
@@ -62,8 +62,14 @@ class VersionSerializer < ApplicationSerializer
     object.item if object.item_type == 'Stance'
   end
 
-  def hide_redacted_stance_data?
+  # Match StanceSerializer: redacted, revoked, and unreleased stance data
+  # must not be exposed through version history.
+  def hide_stance_object_changes?
     stance = stance_item
-    stance.present? && stance.redacted_at.present?
+    return false unless stance.present?
+
+    stance.redacted_at.present? ||
+      stance.revoked_at.present? ||
+      (stance.participant_id != scope&.dig(:current_user_id) && !stance.poll.results_available?)
   end
 end
