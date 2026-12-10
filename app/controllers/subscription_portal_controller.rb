@@ -25,8 +25,12 @@ class SubscriptionPortalController < ApplicationController
     return unless group
     return redirect_to "/upgrade/#{group.id}" if group.billing_owner == "chargify"
 
-    if group.subscription&.custom_managed_active? && params[:self_service] != "1"
-      return render Views::Subscriptions::CustomPlan.new(group: group, subscription: group.subscription)
+    subscription = group.subscription
+    if subscription&.custom_managed_active?
+      return render Views::Subscriptions::CustomPlan.new(group: group, subscription: subscription, allow_self_service: false)
+    end
+    if subscription&.free_or_lifetime_active? && params[:self_service] != "1"
+      return render Views::Subscriptions::CustomPlan.new(group: group, subscription: subscription, allow_self_service: true)
     end
 
     redirect_to_service(group)

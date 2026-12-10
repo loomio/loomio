@@ -50,7 +50,7 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
   end
 
-  test "shows custom-managed subscription status page for active manual/barter/paypal plans" do
+  test "shows custom-managed subscription status page without self-service switch for manual/barter/paypal plans" do
     @group.update!(subscription: Subscription.create!(
       owner: @user,
       plan: "medium-monthly",
@@ -63,25 +63,35 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_includes response.body, "Subscription managed by Loomio"
     assert_includes response.body, "Medium Monthly"
     assert_includes response.body, "contact@loomio.org"
+    refute_includes response.body, "Move to a current paid plan"
     assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
 
-    stub_portal_session
+    # Even with self_service=1, manual/barter/paypal plans must get in touch
     get :show, params: { group_id: @group.id, self_service: "1" }
-    assert_redirected_to "https://subscriptions.example/session/grant"
+    assert_response :success
+    assert_includes response.body, "Subscription managed by Loomio"
+    assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
   end
 
-  test "treats chargify payment_method without chargify_subscription_id as custom managed if active" do
+  test "shows free or lifetime plan status with option to move to a current paid plan" do
     @group.update!(subscription: Subscription.create!(
       owner: @user,
-      plan: "plus-plan",
-      payment_method: "chargify",
-      chargify_subscription_id: nil
+      plan: "maxio-product-5972894",
+      payment_method: "loomio_subscriptions",
+      info: { "billing_service_product_name" => "Community Lifetime" }
     ))
 
     get :manage, params: { group_id: @group.id }
 
     assert_response :success
-    assert_includes response.body, "Subscription managed by Loomio"
+    assert_includes response.body, "Your lifetime plan"
+    assert_includes response.body, "Community Lifetime"
+    assert_includes response.body, "Move to a current paid plan"
+    assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
+
+    stub_portal_session
+    get :show, params: { group_id: @group.id, self_service: "1" }
+    assert_redirected_to "https://subscriptions.example/session/grant"
   end
 
   test "ignores stale chargify_subscription_id on free plan with payment_method none" do
@@ -91,10 +101,15 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
       payment_method: "none",
       chargify_subscription_id: 999
     ))
-    stub_portal_session
 
     get :show, params: { group_id: @group.id }
 
+    assert_response :success
+    assert_includes response.body, "Your free plan"
+    assert_includes response.body, "Move to a current paid plan"
+
+    stub_portal_session
+    get :show, params: { group_id: @group.id, self_service: "1" }
     assert_redirected_to "https://subscriptions.example/session/grant"
   end
 

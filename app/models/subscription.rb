@@ -80,8 +80,21 @@ class Subscription < ApplicationRecord
     NON_PAID_PLANS.include?(plan) || FREE_PLANS.include?(plan)
   end
 
+  def free_plan?
+    billing_owner == "none" && FREE_PLANS.include?(plan)
+  end
+
+  def lifetime_plan?
+    label = [ plan, info&.dig("billing_service_product_name") ].compact.join(" ")
+    label.match?(/lifetime/i)
+  end
+
+  def free_or_lifetime_active?
+    is_active? && (free_plan? || lifetime_plan?)
+  end
+
   def custom_managed_active?
-    billing_owner == "none" && !non_billable_plan? && is_active?
+    billing_owner == "none" && !non_billable_plan? && !lifetime_plan? && is_active?
   end
 
   def billing_owner_native?
