@@ -14,19 +14,11 @@ class Api::V1::TasksController < Api::V1::RestfulController
       end
 
       scope = group_tasks_scope(group_ids)
-      if params[:user_id].present?
-        uid = params[:user_id].to_i
-        scope = scope
-          .joins('LEFT OUTER JOIN tasks_users ON tasks_users.task_id = tasks.id')
-          .where("tasks.author_id = :uid OR tasks.doer_id = :uid OR tasks_users.user_id = :uid", uid: uid)
-          .distinct
-      end
+      scope = tasks_for_user(scope, params[:user_id].to_i) if params[:user_id].present?
 
       self.collection = filter_visible_tasks(scope.includes(:record, :tasks_users, :author).to_a)
     else
-      tasks = Task.kept.joins('left outer join tasks_users on tasks_users.task_id = tasks.id')
-          .where("author_id = :user_id OR doer_id = :user_id OR tasks_users.user_id = :user_id", user_id: current_user.id)
-          .distinct
+      tasks = tasks_for_user(Task.kept, current_user.id)
           .includes(:record, :tasks_users, :author)
           .to_a
       self.collection = filter_visible_tasks(tasks)
@@ -65,6 +57,14 @@ class Api::V1::TasksController < Api::V1::RestfulController
   end
 
   private
+
+  def tasks_for_user(scope, user_id)
+    scope.where(
+      "tasks.author_id = :uid OR tasks.doer_id = :uid OR tasks.id IN (SELECT task_id FROM tasks_users WHERE user_id = :uid)",
+      uid: user_id
+    )
+  end
+
   def filter_visible_tasks(tasks)
     tasks = tasks.select { |task| task.record.present? }
     return [] if tasks.empty?

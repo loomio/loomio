@@ -90,6 +90,19 @@ class Api::User0::MembershipsControllerTest < ActionController::TestCase
     assert_equal [@admin.email], json['removed_emails']
   end
 
+  test "removes members from group when remove_absent is a JSON boolean" do
+    post :create, as: :json, params: {
+      group_id: @group.id,
+      remove_absent: true,
+      emails: ['hey@there.com'],
+      api_key: @admin.api_key
+    }
+    assert_response 200
+    json = JSON.parse(response.body)
+    assert_equal ['hey@there.com'], json['added_emails']
+    assert_equal [@admin.email], json['removed_emails']
+  end
+
   test "user is not admin" do
     hex = SecureRandom.hex(4)
     member = User.create!(name: "member#{hex}", email: "member#{hex}@example.com", username: "member#{hex}", email_verified: true)
