@@ -1,0 +1,112 @@
+---
+sections:
+  introduction: ecd0fe0598db0af5
+  group-page: b351d5f2c21b5300
+  tabs: 86954790e9ef59f7
+  all-groups: d71bbbd8a059f5db
+  sidebar: c6de16f7a7779148
+  user-settings: d6f843d0d3edbbd6
+  notifications: 76ef1d42418da2ee
+  mobile-navigation: 2be6c40d260c3dd1
+  what-to-do-next: 2946260092e30e4e
+generated:
+  introduction: 59a4acb1118cbaba
+  group-page: eb64ccabd2f99416
+  tabs: b96d8e565774b490
+  all-groups: c7b2168cbb7513fa
+  sidebar: ecd7c760f94d5890
+  user-settings: '097d9dea273aaac4'
+  notifications: f34b90047b9bcde5
+  mobile-navigation: 6c6f15ab5e698660
+  what-to-do-next: 3b9f537d0339dcf8
+title: Kiirtutvustus
+title_source: c41a33370cd580dd
+title_generated: 49a1a81bfdb932b7
+source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_file: docs/help/en/user_manual/overview/orientation.md
+translated:
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-11'
+---
+
+<!-- translation-section: introduction -->
+
+# Kiirtutvustus
+
+See leht tutvustab Loomio põhiosi ja seda, kust oma töö üles leida.
+
+<!-- translation-section: group-page -->
+
+## Grupi leht
+
+Sinu grupi avaleht kirjeldab gruppi ja viitab selle tööle.
+
+![](group_example.png)
+
+<!-- translation-section: tabs -->
+
+### Jaotised
+
+Grupi kirjelduse all olevad navigeerimiskaardid näitavad:
+
+- **Lõimed**: grupi arutelulõimed ning hiljutine või lugemata tegevus.
+- **Hääletused**: grupi avatud ja suletud hääletused, sealhulgas need, mis ootavad sinu häält.
+- **Liikmed**: inimesed, kes gruppi kuuluvad, koos otseteega uute liikmete kutsumiseks.
+- **Failid**: failid, mis on lisatud aruteludele, kommentaaridele, ettepanekutele ja hääletustele kogu grupis, nii et leiad dokumendi üles ka siis, kui ei mäleta, kus seda jagati.
+- **Ülesanded**: grupi avatud ja täidetud ülesanded koos filtritega oleku, tähtaja, vastutaja ja siltide järgi.
+- **Järjehoidjad**: arutelud, kommentaarid, hääletused, hääled ja järeldused, mille oled grupis järjehoidjatesse lisanud.
+- **Seaded**: grupi haldamine, liikmelisuse valikud, teavituste seaded, integratsioonid ja andmete eksport.
+
+Otsingu, filtrite, siltide, järjehoidjate ja lugemata arutelude kohta leiad abi lehelt [Sisu leidmine](/en/user_manual/overview/finding-content).
+
+<!-- translation-section: all-groups -->
+
+## Kõik grupid
+
+Vali külgribal **Kõik grupid**, et näha oma tööd kõigis gruppides, kuhu kuulud. Seal on samad navigeerimiskaardid nagu grupi lehel: **Lõimed** (sealhulgas lugemata ja otselõimed), **Hääletused**, **Inimesed** (otsitav kataloog inimestest, kellega sul on ühiseid gruppe, koos teabega, kes oli hiljuti võrgus), **Failid**, **Ülesanded** ja **Järjehoidjad**.
+
+![](all_groups.png)
+
+<!-- translation-section: sidebar -->
+
+## Külgriba
+
+Ava külgriba arvutis vasakul üleval asuva menüünupuga (**☰**) või mobiilis alumisel navigeerimisribal.
+
+![](sidebar.png)
+
+Kasuta külgriba, et liikuda vaate **Kõik grupid**, oma gruppide ja alamgruppide vahel ning alustada uut gruppi või alamgruppi. Kui külgriba on suletud, vali lehe ülaosas grupi nimi (või **Kõik grupid**), et gruppi vahetada või uus grupp luua. Külgribal on ka lingid kasutusjuhendile ja kasutajatoele.
+
+<!-- translation-section: user-settings -->
+
+### Kasutaja seaded
+
+Vali külgribal oma nimi, et avada **Kasutaja seaded**.
+
+![](user_settings_sidebar.png)
+
+Kasutaja seadetes saad muuta oma profiili, teavituste seadeid, valida teema (hele, tume või süsteemi oma), hallata parooli, pääsuvõtmeid ja API-juurdepääsu, ühendada kontosid, logida välja või oma konto inaktiveerida ja kustutada.
+
+<!-- translation-section: notifications -->
+
+## Teavitused
+
+Vali arvutis paremal üleval või mobiilis alumisel navigeerimisribal kellaikoon, et avada rakendusesisesed teavitused. Märgis näitab, kui sul on lugemata teavitusi.
+
+![](../users/email_settings/in_app_notifications.png)
+
+Rakendusesiseste teavituste, e-posti eelistuste ning gruppide ja arutelude teavituste seadete kohta leiad lisateavet lehelt [Teavitused](/en/user_manual/users/email_settings).
+
+<!-- translation-section: mobile-navigation -->
+
+## Navigeerimine mobiilis
+
+Mobiilis avab alumine navigeerimisriba külgriba, vaate **Kõik grupid** ja teavitused. Arutelu sees avab lõime menüü selle sisu ja toimingud.
+
+<!-- translation-section: what-to-do-next -->
+
+## Mida järgmiseks teha
+
+- Loe lehte [Kuidas osaleda](/en/user_manual/overview/how-to-participate), et õppida kommenteerima, vastama, reageerima ja hääletama.
+- Loe lehte [Sisu leidmine](/en/user_manual/overview/finding-content), et õppida arutelusid ja otsuseid üles leidma.
+- Üksikasjalikumad juhised leiad lehtedelt [Arutelud](/en/user_manual/discussions) või [Ettepanekud ja hääletused](/en/user_manual/polls/intro_to_decisions).

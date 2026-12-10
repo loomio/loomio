@@ -75,6 +75,15 @@ class LocalesHelperTest < ActiveSupport::TestCase
     assert_equal :cs, preferred_locale.to_sym
   end
 
+  test "uses Baltic locales for Lithuanian, Estonian, and Latvian browsers" do
+    @request_env = { 'HTTP_ACCEPT_LANGUAGE' => 'lt-LT,lt;q=0.9,en;q=0.8' }
+    assert_equal :lt, preferred_locale.to_sym
+    @request_env = { 'HTTP_ACCEPT_LANGUAGE' => 'et-EE,et;q=0.9,en;q=0.8' }
+    assert_equal :et, preferred_locale.to_sym
+    @request_env = { 'HTTP_ACCEPT_LANGUAGE' => 'lv-LV,lv;q=0.9,en;q=0.8' }
+    assert_equal :lv, preferred_locale.to_sym
+  end
+
   test "does not set a bad locale via http header" do
     @request_env = { 'HTTP_ACCEPT_LANGUAGE' => 'notagoodone' }
     assert_equal I18n.default_locale, preferred_locale.to_sym

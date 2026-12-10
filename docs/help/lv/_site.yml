@@ -1,0 +1,28 @@
+site_title: Loomio palīdzība
+menu: Izvēlne
+open_navigation: Atvērt navigāciju
+close_navigation: Aizvērt navigāciju
+search: Meklēt
+search_label: Meklēt Loomio palīdzībā
+help_contents: Palīdzības saturs
+on_this_page: Šajā lapā
+page_navigation: Lapu navigācija
+previous: Iepriekšējā
+next: Nākamā
+image_alt: Loomio palīdzība un dokumentācija
+languages: Valodas
+copy: Kopēt
+copy_label: Kopēt kodu starpliktuvē
+copied: Nokopēts
+copy_failed: Neizdevās nokopēt
+machine_translation_notice: "Šī lapa ir tulkota automātiski. Ja kāds vārds ir nepareizs vai neskaidrs, raksti uz %{email}, un mēs to izlabosim."
+alerts:
+  note: Piezīme
+  tip: Padoms
+  important: Svarīgi
+  warning: Brīdinājums
+  caution: Uzmanību
+sections:
+  User manual: Lietotāja rokasgrāmata
+  Guides: Ceļveži
+  Customer information: Informācija klientiem

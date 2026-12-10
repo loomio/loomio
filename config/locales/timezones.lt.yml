@@ -1,0 +1,174 @@
+---
+lt:
+  timezones:
+    local: Vietinis laikas (%{value})
+    regions:
+      Africa/Algiers: Afrika / Alžyras
+      Africa/Cairo: Afrika / Kairas
+      Africa/Casablanca: Afrika / Kasablanka
+      Africa/Harare: Afrika / Hararė (Zimbabvė)
+      Africa/Johannesburg: Afrika / Johanesburgas (Pietų Afrika)
+      Africa/Monrovia: Afrika / Monrovija
+      Africa/Nairobi: Afrika / Nairobis
+      America/Adak: Amerika / Adakas (Aleutų salos)
+      America/Argentina/Buenos_Aires: Amerika / Argentina / Buenos Airės
+      America/Asuncion: Amerika / Asunsjonas
+      America/Bogota: Amerika / Bogota
+      America/Cambridge_Bay: Amerika / Kembridž Bėjus (Nunavutas)
+      America/Caracas: Amerika / Karakasas
+      America/Chicago: Amerika / Čikaga (JAV centrinis)
+      America/Chihuahua: Amerika / Čihuahua
+      America/Dawson: Amerika / Dosonas (Jukonas)
+      America/Dawson_Creek: Amerika / Doson Krikas (Britų Kolumbija)
+      America/Denver: Amerika / Denveris (JAV kalnų)
+      America/Edmonton: Amerika / Edmontonas (Alberta)
+      America/Fort_Nelson: Amerika / Fort Nelsonas (Britų Kolumbija)
+      America/Glace_Bay: Amerika / Gleis Bėjus (Naujoji Škotija)
+      America/Goose_Bay: Amerika / Gus Bėjus (Labradoras)
+      America/Guatemala: Amerika / Gvatemala
+      America/Guyana: Amerika / Gajana
+      America/Halifax: Amerika / Halifaksas (Naujoji Škotija)
+      America/Havana: Amerika / Havana
+      America/Indiana/Indianapolis: Amerika / Indiana / Indianapolis (Indiana)
+      America/Inuvik: Amerika / Inuvikas (Šiaurės Vakarų teritorijos)
+      America/Iqaluit: Amerika / Ikaluitas (Nunavutas)
+      America/Juneau: Amerika / Džunas (Aliaska)
+      America/La_Paz: Amerika / La Pasas
+      America/Lima: Amerika / Lima
+      America/Los_Angeles: Amerika / Los Andželas (JAV Ramiojo vandenyno)
+      America/Mazatlan: Amerika / Masatlanas
+      America/Mexico_City: Amerika / Meksikas
+      America/Miquelon: Amerika / Sen Pjeras ir Mikelonas
+      America/Moncton: Amerika / Monktonas (Naujasis Bransvikas)
+      America/Monterrey: Amerika / Monterėjus
+      America/Montevideo: Amerika / Montevidėjas
+      America/New_York: Amerika / Niujorkas (JAV Rytų)
+      America/Nuuk: Amerika / Nukas
+      America/Panama: Amerika / Panama
+      America/Phoenix: Amerika / Finiksas (Arizona)
+      America/Puerto_Rico: Amerika / Puerto Rikas
+      America/Rankin_Inlet: Amerika / Rankin Inletas (Nunavutas)
+      America/Regina: Amerika / Redžaina (Saskačevanas)
+      America/Resolute: Amerika / Rezolutas (Nunavutas)
+      America/Santiago: Amerika / Santjagas
+      America/Sao_Paulo: Amerika / San Paulas
+      America/St_Johns: Amerika / Sent Džonsas (Niufaundlandas)
+      America/Swift_Current: Amerika / Svift Karentas (Saskačevanas)
+      America/Tijuana: Amerika / Tichuana
+      America/Toronto: Amerika / Torontas (Ontarijas)
+      America/Vancouver: Amerika / Vankuveris (Britų Kolumbija)
+      America/Whitehorse: Amerika / Vaithorsas (Jukonas)
+      America/Winnipeg: Amerika / Vinipegas (Manitoba)
+      Antarctica/Troll: Antarktida / Trolio stotis (Antarktida)
+      Asia/Almaty: Azija / Almata
+      Asia/Baghdad: Azija / Bagdadas
+      Asia/Baku: Azija / Baku
+      Asia/Bangkok: Azija / Bankokas
+      Asia/Beirut: Azija / Beirutas
+      Asia/Chongqing: Azija / Čongčingas
+      Asia/Colombo: Azija / Kolombas
+      Asia/Dhaka: Azija / Daka
+      Asia/Gaza: Azija / Gaza
+      Asia/Hong_Kong: Azija / Honkongas
+      Asia/Irkutsk: Azija / Irkutskas
+      Asia/Jakarta: Azija / Džakarta
+      Asia/Jerusalem: Azija / Jeruzalė
+      Asia/Kabul: Azija / Kabulas
+      Asia/Kamchatka: Azija / Kamčiatka
+      Asia/Karachi: Azija / Karačis
+      Asia/Kathmandu: Azija / Katmandu
+      Asia/Kolkata: Azija / Kolkata (Indija)
+      Asia/Krasnoyarsk: Azija / Krasnojarskas
+      Asia/Kuala_Lumpur: Azija / Kvala Lumpūras
+      Asia/Kuwait: Azija / Kuveitas
+      Asia/Magadan: Azija / Magadanas
+      Asia/Muscat: Azija / Maskatas
+      Asia/Novosibirsk: Azija / Novosibirskas
+      Asia/Rangoon: Azija / Jangonas (Mianmaras)
+      Asia/Riyadh: Azija / Rijadas
+      Asia/Seoul: Azija / Seulas
+      Asia/Shanghai: Azija / Šanchajus
+      Asia/Singapore: Azija / Singapūras
+      Asia/Srednekolymsk: Azija / Srednekolymskas
+      Asia/Taipei: Azija / Taipėjus
+      Asia/Tashkent: Azija / Taškentas
+      Asia/Tbilisi: Azija / Tbilisis
+      Asia/Tehran: Azija / Teheranas
+      Asia/Tokyo: Azija / Tokijas
+      Asia/Ulaanbaatar: Azija / Ulan Batoras
+      Asia/Urumqi: Azija / Urumčis
+      Asia/Vladivostok: Azija / Vladivostokas
+      Asia/Yakutsk: Azija / Jakutskas
+      Asia/Yekaterinburg: Azija / Jekaterinburgas
+      Asia/Yerevan: Azija / Jerevanas
+      Atlantic/Azores: Atlantas / Azorai
+      Atlantic/Cape_Verde: Atlantas / Žaliasis Kyšulys
+      Atlantic/South_Georgia: Atlantas / Pietų Džordžijos sala
+      Australia/Adelaide: Australija / Adelaidė (Pietų Australija)
+      Australia/Brisbane: Australija / Brisbanas (Kvinslandas)
+      Australia/Canberra: Australija / Kanbera (Australijos sostinės teritorija)
+      Australia/Darwin: Australija / Darvinas (Šiaurės teritorija)
+      Australia/Eucla: Australija / Jukla (Vakarų Australija)
+      Australia/Hobart: Australija / Hobartas (Tasmanija)
+      Australia/Lord_Howe: Australija / Lordo Hau sala
+      Australia/Melbourne: Australija / Melburnas (Viktorija)
+      Australia/Perth: Australija / Pertas (Vakarų Australija)
+      Australia/Sydney: Australija / Sidnėjus (Naujasis Pietų Velsas)
+      Etc/GMT+12: Kita / Tarptautinė datos keitimosi linija, vakarai (UTC−12)
+      Etc/UTC: Kita / Pasaulinis koordinuotasis laikas (UTC)
+      Europe/Amsterdam: Europa / Amsterdamas
+      Europe/Athens: Europa / Atėnai
+      Europe/Belgrade: Europa / Belgradas
+      Europe/Berlin: Europa / Berlynas
+      Europe/Bratislava: Europa / Bratislava
+      Europe/Brussels: Europa / Briuselis
+      Europe/Bucharest: Europa / Bukareštas
+      Europe/Budapest: Europa / Budapeštas
+      Europe/Copenhagen: Europa / Kopenhaga
+      Europe/Dublin: Europa / Dublinas
+      Europe/Helsinki: Europa / Helsinkis
+      Europe/Istanbul: Europa / Stambulas
+      Europe/Kaliningrad: Europa / Kaliningradas
+      Europe/Kiev: Europa / Kyjivas (Ukraina)
+      Europe/Lisbon: Europa / Lisabona
+      Europe/Ljubljana: Europa / Liubliana
+      Europe/London: Europa / Londonas
+      Europe/Madrid: Europa / Madridas
+      Europe/Minsk: Europa / Minskas
+      Europe/Moscow: Europa / Maskva
+      Europe/Paris: Europa / Paryžius
+      Europe/Prague: Europa / Praha
+      Europe/Riga: Europa / Ryga
+      Europe/Rome: Europa / Roma
+      Europe/Samara: Europa / Samara
+      Europe/Sarajevo: Europa / Sarajevas
+      Europe/Skopje: Europa / Skopjė
+      Europe/Sofia: Europa / Sofija
+      Europe/Stockholm: Europa / Stokholmas
+      Europe/Tallinn: Europa / Talinas
+      Europe/Vienna: Europa / Viena
+      Europe/Vilnius: Europa / Vilnius
+      Europe/Volgograd: Europa / Volgogradas
+      Europe/Warsaw: Europa / Varšuva
+      Europe/Zagreb: Europa / Zagrebas
+      Europe/Zurich: Europa / Ciurichas
+      Pacific/Apia: Ramusis vandenynas / Apija
+      Pacific/Auckland: Ramusis vandenynas / Oklandas (Naujoji Zelandija)
+      Pacific/Chatham: Ramusis vandenynas / Čatamo salos (Naujoji Zelandija)
+      Pacific/Easter: Ramusis vandenynas / Velykų sala (Čilė)
+      Pacific/Fakaofo: Ramusis vandenynas / Fakaofas (Tokelau)
+      Pacific/Fiji: Ramusis vandenynas / Fidžis
+      Pacific/Gambier: Ramusis vandenynas / Gambjė salos
+      Pacific/Guadalcanal: Ramusis vandenynas / Gvadalkanalis (Saliamono Salos)
+      Pacific/Guam: Ramusis vandenynas / Guamas
+      Pacific/Honolulu: Ramusis vandenynas / Honolulu (Havajai)
+      Pacific/Kiritimati: Ramusis vandenynas / Kiritimatis (Kiribatis)
+      Pacific/Majuro: Ramusis vandenynas / Madžūras (Maršalo Salos)
+      Pacific/Marquesas: Ramusis vandenynas / Markizų salos
+      Pacific/Midway: Ramusis vandenynas / Midvėjaus salos
+      Pacific/Norfolk: Ramusis vandenynas / Norfolko sala
+      Pacific/Noumea: Ramusis vandenynas / Numėja (Naujoji Kaledonija)
+      Pacific/Pago_Pago: Ramusis vandenynas / Pago Pagas (Amerikos Samoa)
+      Pacific/Pitcairn: Ramusis vandenynas / Pitkerno salos
+      Pacific/Port_Moresby: Ramusis vandenynas / Port Morsbis (Papua Naujoji Gvinėja)
+      Pacific/Tongatapu: Ramusis vandenynas / Tongatapu (Tonga)

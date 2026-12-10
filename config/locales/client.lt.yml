@@ -1,0 +1,3394 @@
+---
+lt:
+  install_app:
+    install_title: Įdiegti %{site_name}
+    install_description: Pridėk %{site_name} prie pagrindinio ekrano, kad pasiektum greičiau
+    install_button: Įdiegti
+    ios_install_description: Naršyklėje „Safari“ atidaryk „Bendrinti“ ir pasirink „Pridėti prie pagrindinio ekrano“
+  start_trial:
+    title: Pradėk nemokamą „Loomio“ bandomąjį laikotarpį
+    intro: Tai paprasta — užpildyk šią formą, kad pradėtum nemokamą bandomąjį laikotarpį
+    lets_get_started: Pradėkime!
+    your_name: Tavo vardas
+    your_email: Tavo el. paštas
+    how_do_you_intend_to_use_loomio: Kaip ketini naudoti „Loomio“?
+    what_decisions_do_you_need_to_make: Kokius sprendimus tau reikia priimti?
+    how_did_you_hear_about_loomio: Iš kur sužinojai apie „Loomio“?
+    newsletter_intro: Ar norėtum gauti naujienų apie naujas funkcijas, naudotojų interviu, atvejų analizes ir „Loomio“ komandos pranešimus?
+    subscribe_to_newsletter: Prenumeruoti „Loomio“ naujienlaiškį
+    form_incomplete: Užpildyk visus formos laukus, kad galėtum tęsti
+    success: Pavyko!
+    taken_first_step: Žengei pirmą žingsnį link bendro sprendimų priėmimo su „Loomio“.
+    account_created_for_you: Sukūrėme naudotojo paskyrą adresu %{email} ir grupę „Loomio“.
+    please_sign_in_to_continue: Prisijunk, kad galėtum tęsti.
+    please_complete_this_field: Užpildyk šį lauką
+    please_enter_a_valid_email_address: Įvesk galiojantį el. pašto adresą
+    please_accept_the_terms: Sutik su sąlygomis
+  tasks:
+    tasks: Užduotys
+    your_tasks: Tavo užduotys
+    permission_denied: Neturi teisės atnaujinti šios užduoties
+    due_date: Terminas
+    send_reminder: Siųsti priminimą (jei neatlikta)
+    no_reminder: Be priminimo
+    on_due_date: Termino dieną
+    1_day_before: Prieš 1 dieną
+    2_day_before: Prieš 2 dienas
+    3_day_before: Prieš 3 dienas
+    7_day_before: Prieš 7 dienas
+    task_placeholder: Įvesk užduotį ir paminėk ką nors su {'@'}, kad ją priskirtum
+    add_due_date: Pridėti terminą
+    task_updated_done: Užduotis pažymėta kaip atlikta!
+    task_updated_not_done: Užduotis pažymėta kaip neatlikta
+    status_todo: Atlikti
+    status_done: Atlikta
+    due_any: Bet koks terminas
+    due_overdue: Vėluoja
+    due_next_7_days: Kitos 7 dienos
+    due_later: Vėliau
+    due_none: Be termino
+    assigned_anyone: Bet kas
+    assigned_me: Priskirta man
+    search_members: Ieškoti narių
+    search_tasks: Ieškoti užduočių
+    no_open_tasks: Neturi jokių atvirų užduočių.
+    no_matching_tasks: Nėra užduočių, atitinkančių tavo filtrus.
+    no_tasks_assigned: Tau nepriskirta jokių užduočių
+  tips:
+    get_started_here: Išbandyk Loomio per 4 paprastus žingsnius
+    youve_completed_all_the_steps: "\U0001F389 Atlikai visus žingsnius!"
+    getting_started_checklist: Pradžios sąrašas
+    try_loomio_with_your_group: Išbandyk Loomio su savo grupe
+    complete_these_steps_to_set_up_your_group: Atlik šiuos žingsnius ir išbandyk Loomio su savo grupe
+    hide:
+      title: Slėpti šiuos patarimus
+      hide_onboarding: Slėpti pradžios patarimus
+      unhide_onboarding: Rodyti pradžios patarimus
+      helptext: |
+        <p>Tai pašalins „Pradžios sąrašą“ iš antraštės juostos.</p>
+        <p>Jei vėliau norėsi jį grąžinti, šoninio meniu nustatymuose galėsi pasirinkti <b>rodyti pradžios patarimus</b></p>
+    group:
+      invite_people:
+        title: Pakviesti žmones į grupę
+      start_a_discussion:
+        title: Pradėti diskusiją
+        helptext: |
+          <p>Sukurk diskusiją, kurią žmonės pamatys priėmę savo kvietimą.</p>
+          <p>Tikslas – paskatinti žmones parašyti pirmąjį komentarą Loomio.</p>
+          <p>Kad būtų paprasčiau, paruošėme šabloną <b>Bandomoji diskusija</b>, kurį gali naudoti.</p>
+        submit: Žiūrėti diskusijų šablonus
+      start_a_proposal:
+        title: Pradėti pasiūlymą
+        helptext: |
+          <p>Naudok pasiūlymą, kad aprašytum veiksmų planą ir paprašytum atsiliepimų per balsavimą.</p>
+          <p>Plaukiant balsams, matysi palaikymą, abejones ir galimybes jį patobulinti.</p>
+          <p>Pabandyk sukurti pasiūlymą dabar su šablonu „Bandomasis pasiūlymas“.</p>
+        submit: Žiūrėti pasiūlymų šablonus
+      share_an_outcome:
+        title: Pasidalyti pasiūlymo išvada
+        helptext: |
+          <p>Atėjus pasiūlymo terminui, balsavimas uždaromas ir tau bus pasiūlyta pasidalyti išvada.</p>
+          <p>Išvadoje paaiškini, ką nusprendėte (arba kas vyks toliau), peržiūrėjus balsus ir komentarus.</p>
+          <p>Jei terminas dar nepraėjo, bet jau gali judėti toliau, gali <b>Uždaryti anksčiau</b>.</p>
+        submit: Peržiūrėti pasiūlymą
+        cancel: Atlikti vėliau
+  templates:
+    template_gallery: Šablonų galerija
+    title_template: "%{title} šablonas"
+    title_templates: "%{title} šablonai"
+    title_copy: "%{title} kopija"
+    copy_of_title: "%{title} kopija"
+    loomio_default_templates: Numatytieji Loomio šablonai
+    which_templates_would_you_like_to_use: Kuriuos šablonus nori naudoti?
+    login_to_start_demo: Tai veikianti Loomio demonstracinė versija. Kviečiame apsidairyti.
+    sign_in_to_try_features: Jei nori išbandyti balsavimą demonstraciniame sprendime arba pradėti nemokamą bandomąjį laikotarpį savo organizacijai, spustelėk „Prisijungti“.
+    click_button_to_start_demo: Labas! Jei nori išbandyti balsavimą ir kitas funkcijas, spustelėk „Pradėti demo“.
+    welcome_to_your_demo: Tai tavo asmeninė demo grupė!
+    try_voting_to_see_it_work: Išbandyk balsavimą pasiūlyme ir pamatyk, kaip veikia Loomio.
+    delete_will_be_deleted_in_x_days: Ši demo versija bus ištrinta po %{x} d.
+    to_use_loomio_with_your_org_start_trial: Kai norėsi išbandyti Loomio su savo organizacija, pradėk nemokamą bandomąjį laikotarpį.
+    templates: Šablonai
+    make_a_copy: Sukurti kopiją
+    invalid_template_file: Tai netinkamas Loomio šablono failas
+    try_loomio: Išbandyti Loomio
+    start_a_demo_group: Sukurti demo grupę
+    start_a_demo: Pradėti demo
+    demo_group: Demo grupė
+    play_with_an_example_group: Išbandyk pavyzdinę grupę
+    look_and_feel: Pamatyk, kaip Loomio atrodo mažai organizacijai. Išmok naudotis programa ją išbandant.
+    watch_then_start: Peržiūrėk vaizdo įrašą, tada spustelėk „Pradėti demo“, kad išbandytum Loomio
+    generating_demo: Luktelėk! Demo kūrimas užtrunka apie 20 sekundžių.
+    start_a_x_day_free_trial: Pradėti %{day} d. nemokamą bandomąjį laikotarpį
+    ready_to_trial: Nori išbandyti Loomio su savo organizacija?
+    start_a_no_obligation_x_day_trial: Sukurk Loomio grupę savo organizacijai su nemokamu %{day} d. bandomuoju laikotarpiu.
+    you_can_test_it_out: Gali pakviesti kitus žmones prisijungti, susieti su kitais įrankiais ir išbandyti sprendimų priėmimą.
+    demo_created: Demo grupė sukurta specialiai tau!
+    start_demo: Pradėti demo
+    view_demo: Peržiūrėti demo
+    start_trial: Pradėti bandymą
+    start_free_trial: Pradėti nemokamą bandymą
+    demo_needs_user: Kad pradėtum demo, reikia užsiregistruoti (arba prisijungti) prie Loomio. Tai nemokama ir užtrunka vos minutę.
+    trial_needs_user: Labas! Prisijunk, kad pradėtum nemokamą bandomąjį laikotarpį
+  doctypes:
+    youtube_video: YouTube vaizdo įrašas
+    image: Paveikslėlis
+    pdf: PDF
+    excel: Excel skaičiuoklė
+    document: Dokumentas
+    csv: CSV failas
+    video: Vaizdo įrašas
+    text: Tekstinis failas
+    google_doc: Google dokumentas
+    google_sheet: Google skaičiuoklė
+    google_drive: Google Drive
+    pull_request: Pull Request
+    trello_board: Trello lenta
+    trello_card: Trello kortelė
+  plan_names:
+    free: Nemokamas
+    starter: Pradinis
+    trial: Bandomasis
+    pro: Pro
+    pro_nonprofit: Pro ne pelno
+    community: Bendruomenės
+    small: Mažas
+    medium: Vidutinis
+    large: Didelis
+    monthly: Mėnesinis
+    yearly: Metinis
+  current_plan_button:
+    upgrade: Atnaujinti planą
+    buy_now: Pirkti dabar
+    is_old_plan: Loomio turi naujus paprastus planus
+    change_plan: Keisti planą
+    view_plans: Peržiūrėti planus
+    free_trial: Nemokamas bandomasis laikotarpis. Liko %{days} d.
+    trial_expired: Tavo bandomasis laikotarpis baigėsi. Atnaujink planą, kad toliau naudotum Loomio.
+    tooltip: Mūsų kainos puikios. Atnaujink planą šiandien ir išnaudok tai, ką Loomio siūlo tavo grupei.
+    was_gift_remaining: Liko %{days} d.
+    was_gift_expired: Tavo nemokamas planas baigėsi.
+    subscription_ended: Tavo Loomio prenumerata baigėsi. Norint toliau naudoti Loomio, atnaujink planą
+    was_gift_expired_or_mistake: 'Tavo nemokamas planas baigėsi. Jei manai, kad įvyko klaida, <a style=''text-decoration: underline'' href=''/contact''>susisiek su mumis</a>.'
+  subscription_status:
+    plan: Planas
+    state: Būsena
+    members: Nariai
+    active_members: Aktyvūs nariai
+    max_threads: Maks. gijų
+    max_members: Maks. narių
+    expires_at: Baigiasi
+    renews_at: Atsinaujina
+    referral_code: Rekomendacijos kodas
+    chargify_link: Mokėjimų portalas
+    referral_code_help: Padovanok draugui nuolaidą ir gauk kreditų sau.
+    manage_payment_details: Tvarkyti mokėjimo duomenis
+    manage_subscription: Tvarkyti prenumeratą
+    amount: Suma
+  loomio_tags:
+    show_tags_from_other_groups: Rodyti žymas iš kitų grupių
+    parent_group_and_subgroups_in_this_organization: Pagrindinė grupė ir pogrupiai šioje organizacijoje
+    all_tags: Visos žymos
+    show_all_tags_in_organization: Rodyti visas organizacijos žymas
+    show_tags_used_in_this_group: Rodyti šioje grupėje naudojamas žymas
+    only_show_tags_in_this_group: Rodyti tik šios grupės žymas
+    tags: Žymos
+    apply_tags: Taikyti žymas
+    select_tags: Pasirinkti žymas
+    filter_placeholder: Filtruoti žymas
+    new_named_tag: Nauja žyma „%{name}“
+    new_tag: Nauja žyma
+    name_label: Pavadinimas
+    color_label: Spalva
+    pick_a_color: Pasirinkti spalvą
+    card_title: Kategorijų žymos
+    edit_tags: Redaguoti žymas
+    modal_title: Sukurti naują žymą
+    modal_edit_title: Redaguoti žymą
+    modal_destroy_title: Pašalinti žymą
+    destroy_tag: Ištrinti žymą
+    destroy_helptext: Ši žyma bus ištrinta ir pašalinta iš visų grupės gijų. Ar tikrai nori tęsti?
+    merge_tag: Sujungti žymą
+    merge: Sujungti
+    merge_into: Sujungti su
+    merge_helptext: Sujunk „%{name}“ su kita žyma. Gijos su žyma „%{name}“ naudos pasirinktą žymą
+    tag_merged: Žyma sujungta
+    helptext: Žymos leidžia suskirstyti pokalbius į kategorijas ir vėliau juos lengvai rasti
+    discussions_count_singular: "(%{count} gija)"
+    discussions_count_plural: "(%{count} gijos)"
+    tag_created: Žyma išsaugota
+    tag_destroyed: Žyma ištrinta
+    tags_marked: Gijos su žyma „%{name}“ grupėje %{groupName}
+    no_tags_present: Gijų su šia žyma nerasta. Pabandyk pasirinkti kitą
+    no_tags_in_group: Šioje grupėje dar nėra kategorijų žymų
+    only_admins_can_edit_tags: Atsiprašome, tik grupės %{group} administratoriai gali kurti, pervadinti ar ištrinti žymas
+  poll_types:
+    proposal: pasiūlymas
+    count: registracija
+    check: nuomonių patikra
+    poll: apklausa
+    dot_vote: taškų skirstymas
+    meeting: laiko apklausa
+    ranked_choice: reitingavimas
+    stv: STV rinkimai
+    score: vertinimo apklausa
+    question: klausimų ratas
+  mention_notifications_count:
+    nobody_will_be_notified: Niekam nebus pranešta
+    one_person_will_be_notified: 1 žmogui bus pranešta
+    x_people_will_be_notified: "%{count} žmonėms bus pranešta"
+  common:
+    commercial: Komercinė
+    nonprofit: Ne pelno
+    value: "%{value}"
+    admin_menu: Administratoriaus meniu
+    templates_admin_hint: Kadangi esi grupės administratorius, gali paslėpti ar ištrinti nereikalingus šablonus, o likusius redaguoti pagal savo poreikius.
+    api_docs: API dokumentacija
+    prefix_eg: pvz., %{val}
+    are_you_sure: Ar tikrai?
+    loomio_help: Loomio pagalba
+    user_manual: Naudotojo vadovas
+    visit_loomio_help: Aplankyti Loomio pagalbą
+    help_and_guides: Pagalba ir vadovai
+    please_wait: Palauk
+    optional: "(Nebūtina)"
+    version: Versija
+    none: Nėra
+    empty: Tuščia
+    no_results_found: Rezultatų nerasta
+    view: Peržiūrėti
+    or: arba
+    history: Istorija
+    option: Parinktis
+    add: Pridėti
+    you: Tu
+    expand: Išskleisti
+    all_day: Visą dieną
+    ok_got_it: Gerai, supratau
+    learn_more: Sužinoti daugiau
+    read_more: Skaityti daugiau
+    read: Perskaityta
+    unread: Neperskaityta
+    not_found: Nerasta
+    time_zone: Laiko juosta
+    local_time: Vietinis laikas
+    attachments: Priedai
+    template: Šablonas
+    links: Nuorodos
+    active_time_ago: Paskutinis aktyvumas %{time_ago}
+    confirm_discard_changes: Atmesti pakeitimus?
+    something_went_wrong: Oi! Kažkas nepavyko
+    check_for_errors_and_try_again: Patikrink formą dėl klaidų ir bandyk dar kartą
+    please_try_again: Bandyk dar kartą
+    time:
+      am: pr. p.
+      pm: pop.
+    closing_in: Uždaroma %{time}
+    closed_ago: Uždaryta %{time}
+    opening_in: Atidaroma %{time}
+    volume: Garsumas
+    notification_volume: Pranešimų garsumas
+    group: Grupė
+    thread: Gija
+    discussion: Diskusija
+    groups: Grupės
+    organization: Organizacija
+    organizations: Organizacijos
+    threads: Gijos
+    decisions: Sprendimai
+    settings: Nustatymai
+    help: Pagalba
+    user_guide: Naudotojo vadovas
+    anonymous: Anoniminis
+    required: Privaloma
+    email_address: El. pašto adresas
+    minutes: Minutės
+    privacy:
+      privacy: Privatumas
+      public: Vieša
+      open: Atvira
+      closed: Uždara
+      private: Privati
+      parent_members: Matoma pagrindinei grupei
+      secret: Slapta
+    selected: Pasirinkta
+    today: šiandien
+    in_x_days: po %{x} d.
+    date_range:
+      today: Šiandien
+      yesterday: Vakar
+      thisweek: Šią savaitę
+      thismonth: Šį mėnesį
+      older: Senesni
+    more_help: Daugiau pagalbos
+    copy: Kopijuoti
+    reset: Atstatyti
+    copy_text: Kopijuoti tekstą
+    copied: Nukopijuota į iškarpinę
+    points_abbrev: Kiekvienas balsas vertas %{score} tšk.
+    total: Iš viso
+    action:
+      print: Spausdinti
+      preview: Peržiūrėti
+      pin: Prisegti
+      unpin: Atsegti
+      search: Ieškoti
+      filter: Filtruoti
+      back: Atgal
+      next: Toliau
+      close: Uždaryti
+      reopen: Vėl atidaryti
+      add: Pridėti
+      save: Išsaugoti
+      save_template: Išsaugoti šabloną
+      save_as_template: Išsaugoti kaip šabloną
+      fork_template: Kopijuoti šabloną
+      export_json: Eksportuoti JSON
+      import_json: Importuoti JSON
+      move: Perkelti
+      save_changes: Išsaugoti pakeitimus
+      update_settings: Atnaujinti nustatymus
+      reply: Atsakyti
+      edit: Redaguoti
+      rearrange: Pertvarkyti
+      remove: Pašalinti
+      undo_remove: Atšaukti šalinimą
+      like: Patinka
+      unlike: Nebepatinka
+      update: Atnaujinti
+      cancel: Atšaukti
+      confirm: Patvirtinti
+      hide: Slėpti
+      unhide: Rodyti
+      show_more: Rodyti daugiau
+      show_fewer: Rodyti mažiau
+      view_count_more: Rodyti dar %{count}
+      view_count_responses: Rodyti atsakymus (%{count})
+      count_more: Dar %{count}
+      count_responses: 'Atsakymai: %{count}'
+      view_all: Rodyti viską
+      add_subgroup: Naujas pogrupis
+      loading: Kraunama
+      translate: Išversti
+      original: Originalas
+      upload: Įkelti
+      uploading: Įkeliama
+      load_more: Įkelti daugiau
+      share: Dalintis
+      ok: Gerai
+      retry: Bandyti dar kartą
+      clear: Išvalyti
+      done: Atlikta
+      start: Pradėti
+      delete: Ištrinti
+      discard: Atmesti
+      restore: Atkurti
+      unsubscribe: Atsisakyti prenumeratos
+      subscribe: Prenumeruoti
+      unignore: Nebeignoruoti
+      remind: Priminti
+      resend: Siųsti dar kartą
+      send: Siųsti
+      joined: Prisijungė
+      last_seen: Paskutinį kartą lankėsi
+      invite: Pakviesti
+      resent: Kvietimas išsiųstas dar kartą
+      redact: Užtušuoti
+      unredact: Atkurti
+      export: Eksportuoti
+      fork: Atšakoti
+      apply: Taikyti
+      add_people: Pridėti žmonių
+      zoom: Priartinti
+      align: Lygiuoti
+      customize: Tinkinti
+    formatting_help:
+      label: Formatavimas
+      title: Sužinok, kaip formatuoti tekstą naudojant „Markdown“
+  merge_accounts:
+    email_may_belong_to_another_account: Jei šis adresas priklauso kitai paskyrai, gali sujungti paskyras
+    modal:
+      title: Sujungti paskyras
+      helptext: Gali sujungti paskyrą <strong>%{sourceEmail}</strong> su paskyra <strong>%{targetEmail}</strong>. Spustelėk „Patvirtinti“, ir į %{targetEmail} bus išsiųstas patvirtinimo laiškas, kad galėtum pradėti.
+      helptext_and_signout: Gali sujungti paskyrą <strong>%{sourceEmail}</strong> su paskyra <strong>%{targetEmail}</strong>. Spustelėk „Patvirtinti“, ir į %{targetEmail} bus išsiųstas patvirtinimo laiškas, kad galėtum pradėti. Tave atjungsime, kad galėtum prisijungti prie paskirties paskyros ir užbaigti sujungimą.
+      submit: Patvirtinti
+      flash: Patvirtinimo laiškas išsiųstas!
+      flash_and_signout: Patvirtinimo laiškas išsiųstas į %{targetEmail}. Dabar tave atjungėme, kad galėtum prisijungti prie paskirties paskyros ir užbaigti sujungimą.
+      generic_helptext: Įvesk kitos paskyros el. pašto adresą. Jei tokia paskyra egzistuoja, „Loomio“ išsiųs jai laišką su instrukcijomis, kaip patvirtinti sujungimą.
+      email_label: Kitos paskyros el. paštas
+      send_verification: Siųsti patvirtinimo laišką
+      generic_flash_and_signout: Jei kuri nors paskyra naudoja šį el. pašto adresą, patvirtinimo laiškas išsiųstas. Dabar tave atjungėme, kad galėtum tęsti su kita paskyra
+      destination_helptext: Ši paskyra (%{sourceEmail}) bus prijungta prie paskirties paskyros. Įvesk paskirties paskyros el. pašto adresą. Jei ji egzistuoja, „Loomio“ išsiųs tuo adresu laišką sujungimui patvirtinti.
+      destination_email_label: Paskirties paskyros el. paštas
+    email_taken: Deja, šis el. paštas jau susietas su kitu naudotoju. Ar šis adresas priklauso tau?
+    find_out_more: Sužinok daugiau.
+    placeholder_modal_text: |
+      <p>Jei nori sujungti dvi paskyras, tiesiog įvesk kitos paskyros el. pašto adresą savo profilio puslapio el. pašto laukelyje ir sek pasirodžiusias instrukcijas.</p>
+      <p>Reikia pagalbos? <a href="/contact" target="_blank">Susisiek su mumis</a>.
+  emoji_picker:
+    search: Ieškoti
+    common: Dažnai naudojami
+  ordinal:
+    _1: '1.'
+    _2: '2.'
+    _3: '3.'
+    _4: '4.'
+    _5: '5.'
+    _6: '6.'
+    _7: '7.'
+    _8: '8.'
+    _9: '9.'
+    _10: '10.'
+  auth:
+    oauth_cancelled: Prisijungimas atšauktas
+    switching_accounts: Perjungiamos paskyros. Prisijunk su naujos paskyros duomenimis.
+  devise:
+    sessions:
+      signed_up: Registracija sėkminga!
+    failure:
+      inactive: Su šiuo el. pašto adresu susieta išjungta paskyra. Jei nori ją vėl suaktyvinti, susisiek su mumis.
+  error_page:
+    forbidden: Neturi leidimo to daryti.
+    forbidden_view: Neturi leidimo tai peržiūrėti.
+    signed_in_account_tip: Gali būti, kad prisijungei prie netinkamos paskyros. Atsijunk ir prisijunk su kitu el. pašto adresu.
+    page_not_found: Puslapis nerastas. Jis galėjo būti ištrintas arba perkeltas.
+    internal_server_error: Serverio klaida! Bandyk dar kartą.
+  verify_email_notice:
+    please_verify: Ačiū už dalyvavimą! Patikrink savo el. paštą – ten rasi nuorodą balsui patvirtinti.
+  previous_polls_page:
+    heading: 'Veiklos: %{name}'
+    polls_count: Rodoma %{loaded} iš %{total} sprendimų
+    search_activities: Ieškoti sprendimų
+  email_to_group:
+    email_released: Laiškas patvirtintas ir sukurtas slapyvardis
+    not_available_to_trial_or_demo: Ši funkcija neprieinama bandomosioms ar demonstracinėms grupėms
+    review_email: Peržiūrėti laišką
+    add_alias: Pridėti slapyvardį
+    who_is_the_owner_of_email: Kam priklauso %{email}?
+    is_name_the_owner_of_email: Ar %{email} priklauso %{name}?
+    all_email_will_belong_to_name: Visi laiškai iš %{email} bus priskirti %{name}
+    email_aliases: Slapyvardžiai ir ignoruojami adresai
+    belongs_to_name: Priklauso %{name}
+    block_email: Blokuoti adresą
+    no_emails_to_release: Nėra laiškų, laukiančių patvirtinimo
+    release_rules: Patvirtinimo taisyklės
+    confirm_block: Blokuoti šį el. pašto adresą?
+    confirm_block_body: Šis ir visi būsimi laiškai iš %{sender} bus ignoruojami.
+    confirm_delete: Ištrinti šį laišką?
+    confirm_delete_body: Šis laiškas bus ištrintas. Būsimiems laiškams iš %{sender} tai neturės įtakos.
+    unreleased_emails: Nepatvirtinti laiškai
+    start_a_discussion_by_email: Pradėti diskusiją el. paštu
+    send_email_to_start_discussion: Išsiųsk laišką šiuo adresu, kad pradėtum diskusiją savo grupėje.
+    subject_body_attachments: Laiško tema taps diskusijos pavadinimu, o turinys – aprašymu. Priedai taip pat bus nukopijuoti.
+    copy_address: Kopijuoti adresą
+    email_me_this_address: Atsiųsti šį adresą man el. paštu
+    email_address_copied_to_clipboard: El. pašto adresas nukopijuotas
+    forward_email_to_move_conversation: 'Patarimas: persiųsk susirašinėjimą el. paštu į „Loomio“, kai reikia priimti sprendimą ar išsaugoti įrašą.'
+  volume_levels:
+    loud: Garsiai
+    normal: Įprastai
+    quiet: Tyliai
+    mute: Nutildyti
+    unmute: Atšaukti nutildymą
+  pin_event_form:
+    title: Prisegti prie laiko juostos
+    title_label: Pavadinimas
+    hint: 'Patarimas kitam kartui: pabandyk pažymėti tekstą prieš spaudžiant „Prisegti“.'
+  change_volume_form:
+    mobile_channel: Mobilusis
+    email_and_mobile_channel: El. paštas ir mobilusis
+    volume_email_label: El. paštas
+    volume_push_label: Mobilusis
+    delivery_method: Pristatymo būdas
+    how_do_you_want_to_stay_updated: Kaip nori gauti naujienas?
+    catch_up_daily_hint: Tavo apžvalga – kasdienis el. laiškas su nematytais pranešimais ir neskaityta veikla
+    catch_up_every_second_day_hint: Tavo apžvalga – kas antrą dieną siunčiamas el. laiškas su nematytais pranešimais ir neskaityta veikla
+    catch_up_weekly_hint: Tavo apžvalga – kassavaitinis el. laiškas su nematytais pranešimais ir neskaityta veikla
+    context_title:
+      thread: Gijos pranešimų nustatymai
+      group: Grupės pranešimų nustatymai
+      default: Numatytieji pranešimų nustatymai
+    context:
+      thread: šioje gijoje
+      group: šioje grupėje
+      default: grupėse, prie kurių prisijungi
+    catch_up_only_option: Tik apžvalga
+    no_email_updates_option: Be el. pašto pranešimų
+    no_push_updates_option: Be mobiliųjų pranešimų
+    in_app_only_option: Tik programėlėje
+    catch_up_only_description: Įtrauk veiklą %{context} į mano apžvalgą
+    catch_up_only_with_notifications_description: Įtrauk pranešimus ir kitą veiklą %{context} į mano apžvalgą
+    no_email_updates_description: Nesiųsk el. laiškų apie veiklą %{context}
+    no_push_updates_description: Nesiųsk mobiliųjų pranešimų apie veiklą %{context}
+    email_when_notified_description: Siųsk el. laišką, kai gaunu pranešimą
+    email_when_notified_with_catch_up_description: Siųsk el. laišką, kai gaunu pranešimą, o visa kita įtrauk į mano apžvalgą
+    push_when_notified_description: Siųsk mobilųjį pranešimą, kai gaunu pranešimą
+    push_when_notified_with_catch_up_description: Siųsk mobilųjį pranešimą, kai gaunu pranešimą, o visa kita įtrauk į mano apžvalgą
+    email_all_activity_description: Siųsk el. laišką, kai tik yra veiklos %{context}
+    push_all_activity_description: Siųsk mobilųjį pranešimą, kai tik yra veiklos %{context}
+    all_activity_option: Visa veikla
+    when_notified_option: Kai gaunu pranešimą
+    muted_option: Nutildyta
+    off_option: Išjungta
+    volume_channel_label: Kaip tave informuoti?
+    email_channel: El. paštas
+    push_channel: Mobilusis
+    email_and_push_channel: El. paštas ir mobilusis
+    when_do_you_want_to_be_emailed: Kada nori gauti el. laiškus?
+    when_do_you_want_to_be_emailed_thread: Kada nori gauti el. laiškus apie šią giją?
+    change_your_email_settings: Keisti el. pašto nustatymus
+    when_would_you_like_to_be_emailed_discussion: Kada norėtum gauti el. laiškus apie šią diskusiją?
+    when_would_you_like_to_be_emailed_poll_type: Kada norėtum gauti el. laiškus apie %{poll_type}?
+    when_would_you_like_to_be_emailed_group: Kada norėtum gauti el. laiškus apie šią grupę?
+    changes_all_discussions_and_polls_in_group: Tai pakeičia nustatymą visoms grupės diskusijoms ir apklausoms.
+    apply_to_all_threads_in_group: Taikyti šiuos nustatymus visoms gijoms grupėje „%{group}“
+    what_do_the_options_mean: Ką reiškia šios parinktys?
+    what_the_options_mean: Ką reiškia parinktys
+    loud_desc: Kaskart kam nors dalyvaujant
+    normal_desc: Kai kas nors man praneša
+    quiet_desc: Niekada
+    loud_option: Kaskart kam nors dalyvaujant (Visa veikla)
+    normal_option: Kai kas nors nori mano dėmesio (Kai pranešama)
+    quiet_option: Jokių el. laiškų apie šią giją (Išjungta)
+    quiet_explained: Negausi el. laiškų, net jei kas nors bandys tau pranešti.
+    normal_explained: Kai kas nors įveda tavo vardą diskusijos ar apklausos lauke „Pranešti“ arba {'@'}pamini grupę.
+    normal_excludes_mentioning_html: Yra atskiras nustatymas tam atvejui, kai kas nors tave {'@'}pamini (pvz., atsakant į tavo komentarą). <a href="%{url}">Spustelėk čia, kad pakeistum @paminėjimų nustatymus</a>
+    loud_explained: Gausi el. laišką kaskart, kai atsiras naujas komentaras, kas nors balsuos arba pradės apklausą ar giją.
+    explain_scope:
+      thread: Tai pakeičia, kada gausi pranešimus apie šią giją
+      group: Tai pakeičia, kada gausi pranešimus apie visas grupės gijas
+    simple:
+      label: Pranešimai
+      loud: Prenumeruojama
+      normal: Įprasti
+      quiet: Ignoruoti
+      question: Kada nori gauti pranešimus?
+      loud_explain: kaskart esant veiklai
+      normal_explain: kai kas nors prašo tavo dėmesio
+      quiet_explain: jokių pranešimų
+    aria_label: El. pašto nustatymų keitimo forma
+    loud_label: Visa veikla
+    normal_label: Skelbimai
+    quiet_label: Jokių el. laiškų
+    mute_label: Nutildyti
+    saved: Pranešimų nustatymai atnaujinti
+    discussion:
+      title: Gijos el. laiškai
+      loud_description: Gausi el. laiškus apie visą veiklą šioje gijoje.
+      normal_description: Gausi el. laiškus tik apie svarbią veiklą šioje gijoje.
+      quiet_description: Negausi jokių el. laiškų apie veiklą šioje gijoje.
+      apply_to_all: Taikyti šiuos nustatymus visoms šios grupės diskusijoms.
+      group: Keisti grupės pranešimus
+      user: Keisti naudotojo pranešimų nustatymus
+      messages:
+        loud: Gausi el. laiškus apie veiklą šioje gijoje.
+        normal: Gausi el. laiškus apie pasiūlymus šioje gijoje.
+        quiet: Negausi el. laiškų apie šią giją.
+    membership:
+      title: 'Pranešimai: %{title}'
+      loud_description: Gausi el. laiškus apie bet kokią veiklą šioje grupėje.
+      normal_description: Gausi el. laiškus apie bet kokią veiklą šioje grupėje.
+      quiet_description: Negausi el. laiškų apie veiklą šioje grupėje.
+      apply_to_all: Taikyti šiuos nustatymus visoms mano grupėms.
+      apply_to_organization: Taikyti visoms %{organization} grupėms
+      messages:
+        loud: Gausi el. laiškus apie visą veiklą šioje grupėje.
+        normal: Gausi el. laiškus tik apie skelbimus šioje grupėje.
+        quiet: Negausi el. laiškų apie šią grupę.
+    all_groups:
+      title: Pranešimų nustatymai visoms grupėms
+      loud_description: Gausi el. laiškus apie visą veiklą visose tavo grupėse.
+      normal_description: Gausi el. laiškus tik apie svarbią veiklą visose tavo grupėse.
+      quiet_description: Negausi el. laiškų apie jokią veiklą nė vienoje tavo grupėje.
+      messages:
+        loud: Gausi el. laiškus apie visą veiklą visose tavo grupėse.
+        normal: Gausi el. laiškus tik apie skelbimus visose tavo grupėse.
+        quiet: Negausi el. laiškų nė apie vieną tavo grupę.
+    user:
+      title: El. pašto nustatymai naujoms grupėms
+      loud_description: Gausi el. laiškus apie bet kokią veiklą naujose grupėse, prie kurių prisijungsi.
+      normal_description: Gausi el. laiškus apie skelbimus naujose grupėse, prie kurių prisijungsi.
+      quiet_description: Negausi el. laiškų apie veiklą naujose grupėse, prie kurių prisijungsi.
+      apply_to_all: Taikyti šiuos nustatymus visoms mano grupėms.
+      messages:
+        loud: Gausi el. laiškus apie visą veiklą naujose grupėse.
+        normal: Gausi el. laiškus apie skelbimus naujose grupėse.
+        quiet: Negausi el. laiškų apie naujas grupes.
+  push_notifications:
+    title: Tiesioginiai pranešimai
+    subtitle: Gauk pranešimus šioje naršyklėje
+    not_supported: Tiesioginiai pranešimai šioje naršyklėje nepasiekiami
+    ios_add_to_home_screen_before_enabling: "„iPhone“ arba „iPad“ įrenginyje per „Bendrinti“ pridėk „Loomio“ prie pradžios ekrano. Atidaryk „Loomio“ per naują piktogramą, tada čia įjunk tiesioginius pranešimus."
+    permission_denied: Tiesioginiai pranešimai užblokuoti tavo naršyklės nustatymuose
+    manage_devices: Tvarkyti tiesioginių pranešimų įrenginius
+    enabled: Tiesioginiai pranešimai šioje naršyklėje įjungti
+    disabled: Tiesioginiai pranešimai šioje naršyklėje išjungti
+    device_removed: Tiesioginių pranešimų įrenginys pašalintas
+    enable_device: Įjungti šioje naršyklėje
+    disable_device: Išjungti šioje naršyklėje
+    devices: Įjungtos naršyklės
+    browser_device: Naršyklė
+    remove_device: Pašalinti naršyklę
+    enable_from_loomio: Įjunk tiesioginius pranešimus Pranešimų nustatymuose, prisijungus prie Loomio
+  lock_thread_modal:
+    body: Užrakink gijas, kad pašalintum jas iš atvirų gijų sąrašo ir žmonės nebegalėtų komentuoti.
+    explanation: Užrakink gijas, kad žmonės nebegalėtų komentuoti ar daryti pakeitimų
+  inbox:
+    clear: Išvalyti
+    latest: Naujausi
+    unread: Neskaityti
+    closing_in: 'Uždaroma '
+  sign_up_form:
+    password_label: 'Slaptažodis:'
+    password_confirmation_label: 'Slaptažodis dar kartą:'
+  signed_out_modal:
+    aria_label: Sesija baigėsi
+    title: Tavo sesija baigėsi
+    message: Atsijungta kitame lange. Prisijunk iš naujo, kad tęstum.
+    ok: Gerai
+  comment_reply_form:
+    aria_label: Pridėti atsakymą
+  comment_form:
+    add_a_comment: Pridėti komentarą
+    attachments:
+      add_attachment: Prisegti failą
+      remove_attachment: Pašalinti priedą
+    messages:
+      created: Komentaras pridėtas
+      replied: "%{name} gavo pranešimą apie atsakymą"
+      updated: Komentaras atnaujintas
+      destroyed: Komentaras ištrintas
+      removed: Komentaras pašalintas
+      too_long: Komentaras turi būti ne ilgesnis nei %{count} simbolių
+    say_something: Pasakyk ką nors...
+    share_your_thoughts: Pasidalink savo mintimis…
+    type_at_to_notify_people: Įvesk {'@'}, kad praneštum žmonėms
+    edit_comment: Redaguoti komentarą
+    delete_comment: Ištrinti komentarą
+    cancel_reply: Atšaukti atsakymą
+    confirm_delete_message: Ar tikrai nori ištrinti šį komentarą?
+    confirm_delete: Ištrinti komentarą
+    in_reply_to: Atsakymas %{name}
+    share_on_poll: Užduok klausimą arba pasidalink nauja informacija
+    write_a_comment: Rašyk komentarą...
+    post_comment: Paskelbti komentarą
+    submit_button:
+      label: Paskelbti
+    private_privacy_notice: Tavo komentaras bus matomas tik %{groupName} nariams.
+    public_privacy_notice: Tavo komentaras bus matomas visiems internete.
+    sign_in: Prisijunk, kad dalyvautum
+  sidebar:
+    getting_started: Darbo pradžia
+    get_mobile_app: Gauk mobiliąją programėlę
+    get_mobile_app_subtitle: Sek naujienas, diskutuok ir balsuok telefone
+    add_profile_picture: Pridėti profilio nuotrauką
+    add_profile_picture_subtitle: Padėk žmonėms tave atpažinti
+    user_settings: Naudotojo nustatymai
+    my_groups: Mano grupės
+    other_groups: Kitos grupės
+    all_groups: Visos grupės
+    invite_only_discussions: Diskusijos tik su pakvietimu
+    direct_discussions: Tiesioginės diskusijos
+    direct_threads: Tiesioginės gijos
+    unread_discussions: Neskaitytos diskusijos
+    unread_discussions_count: Neskaitytos diskusijos (%{count})
+    unread_threads: Neskaitytos gijos
+    unread_threads_count: Neskaitytos gijos (%{count})
+    votes_count: 1 balsas | {count} balsai
+    new_group: Nauja grupė
+    new_subgroup: Naujas pogrupis
+    start_subgroup: Naujas pogrupis
+    explore: Viešos grupės
+    explore_groups: Naršyti grupes
+    find_a_group: Rasti grupę
+    start_decision: Naujas sprendimas
+    more_groups: Daugiau grupių
+    template_gallery: Šablonų galerija
+    examples_and_templates: Pavyzdžiai ir šablonai
+    help_docs: Pagalbos žinynas
+    a_detailed_guide_to_loomio: Išsamus Loomio vadovas
+    talk_to_the_loomio_team: Pasikalbėk su Loomio komanda
+    aria_labels:
+      heading: Šoninė juosta
+      threads_list: Gijų veiksmai
+      groups_list: Grupės
+      user_list: Naudotojo veiksmai
+  strand_nav:
+    jump_to: Pereiti į
+    timeline: Laiko juosta
+    top: Viršus
+    start: Pradžia
+    bottom: Apačia
+    latest: Naujausi
+    newest: Naujausi
+    new_to_you: Tau nauji
+    unread: Neskaityti
+    oldest: Seniausi
+    return: Grįžti
+    end: Pabaiga
+    notifications: Pranešimai
+    email_all_activity: El. laiškai apie visą veiklą
+    email_notifications: El. laiškas gavus pranešimą
+    email_none: Be el. laiškų
+    email_and_push_when_notified: El. paštu ir telefone gavus pranešimą
+    email_when_notified: El. laiškas gavus pranešimą
+    push_when_notified: Telefone gavus pranešimą
+    daily_catch_up_email: Kasdienis apžvalgos el. laiškas
+    catch_up_email_every_second_day: Apžvalgos el. laiškas kas antrą dieną
+    weekly_catch_up_email: Savaitinis apžvalgos el. laiškas
+    in_app_only: Tik programėlėje
+    email_and_device_when_notified: El. paštu ir telefone – gavus pranešimą
+    device_notification_when_notified: Pranešimas telefone gavus pranešimą
+    no_notifications: Be pranešimų
+    newest_first: Pirmiausia naujausi
+    oldest_first: Pirmiausia seniausi
+    showing_latest: Rodomi naujausi
+    showing_unread: Rodomi neskaityti
+    add_comment: Pridėti komentarą
+    start_decision: Pradėti sprendimą
+  search_modal:
+    all_content: Visas turinys
+    best_match: Geriausias atitikmuo
+    any_tag: Bet kuri žyma
+    all_subgroups: Visi pogrupiai
+    parent_only: Tik pagrindinė grupė
+  navbar:
+    thread_nav: Gijos meniu
+    search_discussions_in_group: Ieškoti diskusijų grupėje %{name}
+    search_polls: Ieškoti apklausų grupėje %{name}
+    search_members: Ieškoti narių grupėje %{name}
+    search_subgroups: Ieškoti narių grupėje %{name}
+    search_members_short: Ieškoti narių
+    search_files_short: Ieškoti failų
+    search_subgroups_short: Ieškoti pogrupiuose
+    search_files: 'Ieškoti failų: %{name}'
+    recent_title: Eiti į suvestinę
+    unread_title: Peržiūrėti neskaitytą veiklą
+    notifications: Pranešimų skydelis
+    search:
+      close: Uždaryti paieškos skydelį
+      placeholder: Ieškoti
+      loading: Įkeliami rezultatai...
+      comments: Komentarai
+    sign_in: Prisijungti
+    toggle_sidebar: Perjungti šoninį skydelį
+    open_sidebar: Atidaryti šoninį skydelį
+    close_sidebar: Uždaryti šoninį skydelį
+    logo_title: Pradinis puslapis
+    group_and_subgroups: "%{group} ir pogrupiai"
+  user_dropdown:
+    pin_sidebar: Prisegti šoninį skydelį
+    unpin_sidebar: Atsegti šoninį skydelį
+    enable_beta_features: Įjungti beta funkcijas
+    disable_beta_features: Išjungti beta funkcijas
+    theme: Tema
+    light: Šviesi
+    light_blue: Šviesiai mėlyna
+    dark: Tamsi
+    dark_blue: Tamsiai mėlyna
+    os: OS
+    button_label: Naudotojo meniu
+    edit_profile: Redaguoti profilį
+    email_settings: Pranešimų nustatymai
+    mobile_app_settings: Mobilieji nustatymai
+    help: Pagalba
+    whats_new: Kas naujo
+    contact_site_name: Susisiekti su %{site_name}
+    contact_support: Susisiekti su pagalba
+    sign_out: Atsijungti
+    beta_collab: "\U0001F9EA Beta funkcijos įjungtos!"
+    outcomes: Išvados
+  strand_members_list:
+    manage_thread_members: Tvarkyti gijos narius
+    find_or_invite_people: Rasti arba pakviesti žmones
+    invite_or_notify_explanation: Nauji žmonės bus pakviesti į giją. Žmonės, jau esantys gijoje, vėl gaus pranešimą.
+    invite_or_notify: Pakviesti arba pranešti
+    member_page_count: "%{first}–%{last} iš %{total}"
+    guest_access_info: El. paštu pakviesti svečiai gali dalyvauti šioje gijoje be prieigos prie kitų grupės gijų
+    notify_members_or_invite_guests_info: Pranešk grupės nariams pagal vardą arba pakviesk ne narius el. paštu. Pakviesti svečiai gali dalyvauti šioje gijoje, bet neturės prieigos prie kitų grupės gijų.
+    notify_members_info: Įvesk grupės narių vardus, kad praneštum jiems apie šią giją.
+    specified_voters_only_warning: Šioje gijoje yra apklausų, kuriose balsuoti gali tik pasirinkti žmonės. Pridėjus žmogų čia, jis negaus teisės balsuoti — vietoj to apklausoje naudok „pridėti balsuotojus“.
+  membership_card:
+    thread_members: Gijos nariai
+    group_members: Grupės nariai
+    discussion_members: Diskusijos nariai
+    poll_members: "%{pollType} nariai"
+    voters: Balsuotojai
+    invite_to_group: Pakviesti į grupę
+    invite_to_discussion: Pakviesti į diskusiją
+    invite_to_poll: Pakviesti balsuoti
+    invite_to_wip_poll: Pakviesti pateikti atsiliepimą
+    invitations: Kvietimai
+  membership_notification_history:
+    invitation_delivery_history: Kvietimų pristatymo istorija
+    email_delivery_blocked: Loomio užblokavo el. laiškų pristatymą šiuo adresu
+    delivery_result:
+      delivered: Pristatyta
+      failed: Nepavyko
+    could_not_load_history: Nepavyko įkelti pranešimų istorijos
+    no_invitations_recorded: Kvietimų neužfiksuota
+    membership_created: Kvietimas
+    membership_resent: Kvietimas išsiųstas dar kartą
+    no_custom_message: Be papildomos žinutės
+    pending: El. laiškas eilėje
+    not_sent: El. laiško pristatymas neužfiksuotas
+    sent: Perduota el. pašto tarnybai
+    delivered: Priimta gavėjo pašto serverio
+    delayed: Pranešta apie pristatymo vėlavimą
+    rejected: El. laiškas atmestas
+    bounced: Pranešta apie grąžintą laišką
+    complained: Pranešta apie skundą dėl šlamšto
+    skipped: El. laiškas neišsiųstas
+  membership_dropdown:
+    view_profile: Peržiūrėti profilį
+    set_name_and_username: Nustatyti vardą ir naudotojo vardą
+    set_title: Nustatyti pareigas
+    resend: Siųsti kvietimą dar kartą
+    invitation_resent: Kvietimas išsiųstas dar kartą
+    make_coordinator: Padaryti administratoriumi
+    demote_coordinator: Pašalinti administratoriaus teises
+    revoke_admin: Atšaukti administratoriaus teises
+    make_delegate: Paskirti delegatu
+    revoke_delegate: Atšaukti delegato teises
+    remove_from:
+      discussion: Pašalinti iš diskusijos
+      group: Pašalinti iš grupės
+      poll: Pašalinti iš %{pollType}
+    cancel_invitation: Atšaukti kvietimą
+  notification_nouns:
+    comment: komentaras
+    discussion: diskusija
+    outcome: išvada
+    stance: balsas
+  notifications:
+    header: Pranešimai
+    no_notifications: Neturi jokių pranešimų
+    email_subject:
+      unknown_sender: Peržiūrėk laišką iš neatpažinto siuntėjo
+      comment_replied_to: "%{actor} tau atsakė: %{title}"
+      discussion_announced: "%{title}"
+      discussion_edited: "%{actor} redagavo diskusijos kontekstą: %{title}"
+      discussion_closed: "%{actor} uždarė diskusiją: %{title}"
+      thread_locked: "%{actor} užrakino giją: %{title}"
+      invitation_accepted: "%{actor} priėmė tavo kvietimą prisijungti prie %{title}"
+      membership_created: "%{actor} pakvietė tave prisijungti prie %{title} svetainėje %{site_name}"
+      membership_resent: "%{actor} pakvietė tave prisijungti prie %{title} svetainėje %{site_name}"
+      membership_requested: "%{actor} paprašė prisijungti prie %{title}"
+      membership_request_approved: "%{actor} patvirtino tavo prašymą prisijungti prie %{title}"
+      membership_request_declined: Tavo prašymas prisijungti prie %{title} buvo atmestas
+      new_comment: "%{actor} pakomentavo: %{title}"
+      new_coordinator: "%{actor} paskyrė tave %{title} administratoriumi"
+      new_delegate: "%{actor} paskyrė tave delegatu su balsavimo teise: %{title}"
+      new_discussion: "%{title}"
+      outcome_announced: "%{poll_type} – išvada: %{title}"
+      outcome_created: "%{poll_type} – išvada: %{title}"
+      outcome_updated: "%{poll_type} – išvada atnaujinta: %{title}"
+      outcome_review_due: 'Laikas peržiūrėti išvadą: %{title}'
+      poll_announced: 'Balsuok: %{title}'
+      poll_closed_by_user: "%{actor} uždarė %{poll_type}: %{title}"
+      poll_closing_soon: "%{poll_type} uždaroma po 24 valandų: %{title}"
+      poll_closing_soon_author: 'Tavo %{poll_type} uždaroma po 24 valandų: %{title}'
+      poll_created: "%{poll_type}: %{title}"
+      poll_edited: "%{actor} atnaujino %{poll_type}: %{title}"
+      poll_expired: "%{poll_type} uždaryta: %{title}"
+      poll_expired_author: 'Paskelbk išvadą: %{title}'
+      poll_option_added: "%{actor} pridėjo parinkčių prie %{title}"
+      poll_reopened: 'Balsavimas pratęstas: %{title}'
+      poll_reminder: "%{actor} primena balsuoti dėl %{title}"
+      poll_reminder_wip: "%{actor} primena pateikti atsiliepimą: %{title}"
+      reaction_created: "%{actor} sureagavo %{reaction} į tavo %{model}: %{title}"
+      stance_created: "%{actor} balsavo: %{title}"
+      stance_updated: "%{actor} balsavo: %{title}"
+      stance_created_option: "%{actor} balsavo %{option}: %{title}"
+      user_added_to_group: "%{actor} pridėjo tave prie grupės: %{title}"
+      user_mentioned: "%{actor} paminėjo tave: %{title}"
+      group_mentioned: "%{actor} paminėjo grupę: %{title}"
+      user_reminded: "%{actor} primena balsuoti: %{title}"
+    with_title:
+      unknown_sender: Peržiūrėk el. laišką iš neatpažinto siuntėjo
+      comment_replied_to: "%{actor} atsakė tau: %{title}"
+      discussion_announced: "%{actor} pakvietė tave į diskusiją: %{title}"
+      discussion_edited: "%{actor} redagavo diskusijos kontekstą: %{title}"
+      discussion_closed: "%{actor} uždarė diskusiją: %{title}"
+      thread_locked: "%{actor} užrakino giją: %{title}"
+      invitation_accepted: "%{actor} priėmė tavo kvietimą prisijungti prie %{title}"
+      membership_created: "%{actor} pakvietė tave prisijungti prie %{title} svetainėje %{site_name}"
+      membership_resent: "%{actor} pakvietė tave prisijungti prie %{title} svetainėje %{site_name}"
+      membership_requested: "%{actor} paprašė prisijungti prie %{title}"
+      membership_request_approved: "%{actor} patvirtino tavo prašymą prisijungti prie %{title}"
+      membership_request_declined: Tavo prašymas prisijungti prie %{title} buvo atmestas
+      new_comment: "%{actor} pakomentavo: %{title}"
+      new_coordinator: "%{actor} suteikė tau %{title} administratoriaus teises"
+      new_delegate: "%{actor} paskyrė tave delegatu su balsavimo teise: %{title}"
+      new_discussion: "%{actor} pradėjo diskusiją: %{title}"
+      outcome_announced: "%{actor} paskelbė %{poll_type} išvadą: %{title}"
+      outcome_created: "%{actor} paskelbė %{poll_type} išvadą: %{title}"
+      outcome_updated: "%{actor} atnaujino %{poll_type} išvadą: %{title}"
+      outcome_review_due: 'Laikas peržiūrėti išvadą: %{title}'
+      poll_announced: "%{actor} pakvietė tave balsuoti: %{title}"
+      poll_closed_by_user: "%{actor} uždarė %{poll_type}: %{title}"
+      poll_closing_soon: "%{poll_type} užsidarys po 24 val.: %{title}"
+      poll_closing_soon_author: 'Tavo %{poll_type} užsidarys po 24 val.: %{title}'
+      poll_created: "%{actor} sukūrė %{poll_type}: %{title}"
+      poll_edited: "%{actor} atnaujino %{poll_type}: %{title}"
+      poll_expired: "%{poll_type} užsidarė: %{title}"
+      poll_expired_author: 'Pasidalyk savo %{poll_type} išvada: %{title}'
+      poll_option_added: "%{actor} pridėjo parinkčių prie %{title}"
+      poll_reopened: "%{actor} vėl atidarė %{poll_type}: %{title}"
+      poll_reminder: "%{actor} primena tau balsuoti: %{title}"
+      poll_reminder_wip: "%{actor} primena tau pateikti atsiliepimą: %{title}"
+      reaction_created: "%{actor} sureagavo %{reaction} į tavo %{model} čia: %{title}"
+      stance_created: "%{actor} balsavo: %{title}"
+      stance_updated: "%{actor} balsavo: %{title}"
+      stance_created_option: "%{actor} balsavo „%{option}“ čia: %{title}"
+      user_added_to_group: "%{actor} pridėjo tave į grupę: %{title}"
+      user_mentioned: "%{actor} paminėjo tave: %{title}"
+      group_mentioned: "%{actor} paminėjo grupę: %{title}"
+      user_reminded: "%{actor} primena tau balsuoti: %{title}"
+    without_title:
+      unknown_sender: Peržiūrėk neatpažinto siuntėjo laišką
+      discussion_announced: "%{actor} pakvietė tave į diskusiją"
+      discussion_edited: "%{actor} redagavo diskusijos kontekstą"
+      discussion_closed: "%{actor} uždarė diskusiją"
+      thread_locked: "%{actor} užrakino giją"
+      group_announced: "%{actor} pakvietė tave į grupę"
+      comment_replied_to: "%{actor} tau atsakė"
+      new_discussion: "%{actor} pradėjo diskusiją"
+      new_comment: "%{actor} pakomentavo diskusijoje"
+      membership_created: "%{actor} pakvietė tave prisijungti prie grupės"
+      membership_resent: "%{actor} pakvietė tave prisijungti prie grupės"
+      membership_requested: "%{actor} paprašė prisijungti prie tavo grupės"
+      membership_request_approved: "%{actor} patvirtino tavo prašymą prisijungti prie %{title}"
+      membership_request_declined: Tavo prašymas prisijungti prie %{title} buvo atmestas
+      outcome_announced: "%{actor} pasidalijo %{poll_type} išvada"
+      outcome_created: "%{actor} pasidalijo %{poll_type} išvada"
+      outcome_updated: "%{actor} atnaujino išvadą"
+      outcome_review_due: Laikas peržiūrėti %{poll_type} išvadą
+      poll_announced: "%{actor} pakvietė tave balsuoti: %{poll_type}"
+      poll_announced_wip: "%{actor} prašo tavo atsiliepimo: %{poll_type}"
+      poll_closed_by_user: "%{actor} uždarė %{poll_type}"
+      poll_closing_soon: "%{poll_type} užsidarys po 24 val."
+      poll_closing_soon_author: Tavo %{poll_type} užsidarys po 24 val.
+      poll_created: "%{actor} sukūrė %{poll_type}"
+      poll_edited: "%{actor} atnaujino %{poll_type}"
+      poll_expired: "%{poll_type} užsidarė"
+      poll_expired_author: Pasidalyk savo %{poll_type} išvada
+      poll_option_added: "%{actor} pridėjo parinkčių į %{poll_type}"
+      poll_reopened: "%{actor} vėl atidarė %{poll_type}"
+      poll_reminder: "%{actor} primena tau balsuoti"
+      poll_reminder_wip: "%{actor} primena tau pateikti atsiliepimą"
+      reaction_created: "%{actor} sureagavo %{reaction} į tavo %{model}"
+      stance_created: "%{actor} balsavo"
+      stance_updated: "%{actor} balsavo"
+      stance_created_option: "%{actor} balsavo %{option}"
+      user_mentioned: "%{actor} paminėjo tave"
+      group_mentioned: "%{actor} paminėjo grupę"
+      user_reminded: "%{actor} primena tau balsuoti"
+    hints:
+      poll_closing_soon: Dabar tinkamas metas balsuoti, pakeisti nuomonę arba paskatinti kitus dalyvauti.
+      poll_closing_soon_author: Gali priminti žmonėms balsuoti arba pratęsti terminą.
+      outcome_review_due: Apsvarstyk galimybę pradėti atsiliepimų apklausą arba naują diskusiją, kviečiančią pasidalyti įžvalgomis apie sprendimo įgyvendinimą.
+  discussion_fork_actions:
+    helptext: Pasirink elementus, kuriuos nori perkelti į kitą diskusiją
+    move: Perkelti
+    search_placeholder: Rasti diskusiją pagal pavadinimą
+    moved: Perkeliami komentarai, tai gali užtrukti akimirką
+    move_to_existing_thread: Perkelti į esamą diskusiją
+    start_new_thread: Arba pradėti naują diskusiją
+  discussion_template:
+    browse_public_templates: Naršyti šablonų galeriją
+    browse_example_templates: Naršyti pavyzdinius šablonus
+    example_templates: Pavyzdiniai šablonai
+    example_discussion_templates: Pavyzdiniai diskusijų šablonai
+    start_a_new_discussion: Pradėti naują diskusiją
+    start_discussion: Pradėti diskusiją
+    start_a_direct_discussion: Pradėti tiesioginę diskusiją
+    discussion_template_saved: Diskusijos šablonas išsaugotas
+    these_are_public_templates: Šiuos šablonus gali kopijuoti arba pritaikyti savo grupei
+    browse_public_templates_hint: Sukurk naują diskusijos šabloną nuo nulio arba naudok pavyzdį kaip pagrindą.
+    browse_example_use_hint: Spustelėk šablono pavadinimą, kad <b>pradėtum diskusiją</b>.
+    browse_example_fork_hint: "<b>Spustelėk šakojimo piktogramą</b>, kad sukurtum naują diskusijos šabloną pagal šį pavyzdį."
+    browse_example_make_a_copy_hint: "<b>Spustelėk kopijavimo piktogramą</b>, kad sukurtum naują diskusijos šabloną pagal šį pavyzdį"
+    new_discussion_template_title: Naujas diskusijos šablonas
+    new_template_from_blank: Naujas tuščias šablonas
+    new_template_from_blank_subtitle: Sukurk naują šabloną, pritaikytą tavo organizacijos procesui
+    these_are_templates: Tai tavo grupės diskusijų šablonai.
+    these_are_templates_v3: Tai tavo grupės diskusijų šablonai. Spustelėk šabloną, kad pradėtum naują diskusiją.
+    these_are_templates_admin_hint: Gali paslėpti nenaudojamus šablonus ir redaguoti likusius pagal savo poreikius.
+    process_name_placeholder: pvz., Savaitinis aptarimas
+    process_subtitle_placeholder: pvz., Trumpas savaitinis komandos aptarimas
+    default_title_placeholder: pvz., Susirinkimas – sausio 15 d.
+    default_title_label: Numatytasis pavadinimas
+    default_title_hint: Užpildyk pavadinimo lauką redaguojamu tekstu. Tai nebūtina – jei abejoji, palik tuščią.
+    title_placeholder_label: Pavyzdinis pavadinimas
+    title_placeholder_hint: Pavyzdys, rodomas pavadinimo lauko fone
+    title_placeholder_placeholder: pvz., Taip atrodo fono tekstas
+    example_description_label: Pavyzdinis aprašymas
+    example_description_placeholder: Pateik šabloną, kurį žmonės galės naudoti gijai pradėti
+    hidden_templates: Paslėpti šablonai
+    more_templates: Daugiau šablonų
+    fewer_templates: Mažiau šablonų
+    show_hidden_templates: Rodyti paslėptus šablonus
+    show_fewer: Rodyti mažiau
+    choose_a_group: Pasirink grupę
+    default_templates: Numatytieji šablonai
+    or_start_a_direct_discussion: Arba pradėk tiesioginę diskusiją
+    choose_group_for_templates: Pasirink grupę, kad matytum jos diskusijų šablonus
+    start_direct_discussion: Pradėti tiesioginę diskusiją
+    confirm_delete: Ar tikrai nori ištrinti šį diskusijos šabloną?
+    add_poll_template: Pridėti apklausos šabloną
+    add_poll_template_help: Pasirink apklausų šablonus, kurie padės užbaigti šį procesą
+    recommended_poll_templates: Rekomenduojami apklausų šablonai
+    share_in_template_gallery: Bendrinti šį šabloną viešoje šablonų galerijoje
+    poll_templates: Apklausų šablonai
+    poll_templates_help: Čia pasirinkti šablonai bus rodomi pirmi, kai kas nors spustelės „Pradėti balsavimą“
+    start_direct_discussion_from_blank: Pradėti tiesioginę diskusiją iš tuščio šablono
+    default_to_direct_discussion: Numatytasis diskusijos grupės laukas – „Nėra (tiesioginė diskusija)“
+    default_to_direct_discussion_helptext: Naudok tai, jei nori, kad žmonės pagal šį šabloną pradėtų tiesiogines diskusijas.
+  discussion_form:
+    none_invite_only_discussion: Nėra (diskusija tik pakviestiesiems)
+    none_direct_discussion: Nėra (tiesioginė diskusija)
+    direct_discussion_hint: Tiesioginė diskusija matoma tik tavo pakviestiems žmonėms. Ji nebus rodoma jokios grupės diskusijų sąraše – ją rasi puslapyje „Tiesioginės diskusijos“.
+    new_discussion_template: Naujas diskusijos šablonas
+    edit_discussion_template: Redaguoti diskusijos šabloną
+    blank: Naujas
+    blank_subtitle: Sukurk naują diskusijos šabloną konkrečiam procesui
+    new_template: Naujas šablonas
+    new_template_subtitle: Sukurk pavyzdį, kurį kiti galės nukopijuoti
+    to: Kam
+    invite_only_thread: Diskusija tik pakviestiesiems
+    direct_discussion: Tiesioginė diskusija
+    change_log_placeholder: Jei nori, aprašyk pakeitimus. Ši žinutė bus pridėta prie diskusijos.
+    change_log_label: Kas pasikeitė?
+    invite: Pakviesti
+    start_discussion: Pradėti diskusiją
+    discussion_updated: Diskusija atnaujinta
+    discussion_created: Diskusija sukurta
+    discussion_started: Diskusija pradėta
+    messages:
+      created: Diskusija pradėta
+      updated: Diskusija atnaujinta
+      forked: Diskusija atskirta
+    new_discussion_title: Pradėti diskusiją
+    moving_items_title: Perkelti elementus į kitą diskusiją
+    edit_discussion_title: Redaguoti diskusiją
+    edit_discussion_context: Redaguoti diskusijos kontekstą
+    group_label: Grupė
+    group_placeholder: Pasirink grupę
+    title_label: Pavadinimas
+    title_placeholder: Kokią temą nori aptarti?
+    tags_field_moved: Žymos perkeltos. Spustelėk žymos piktogramą viršutiniame dešiniajame gijos puslapio kampe, dešinėje nuo diskusijos pavadinimo.
+    context_label: Kontekstas
+    context_placeholder: Pateik šios diskusijos kontekstą, kad žmonės žinotų, kaip dalyvauti
+    recommended_poll_templates: Rekomenduojami apklausų šablonai
+    privacy_label: Privatumas
+    privacy_public: Šią giją gali matyti bet kas, turintis nuorodą
+    privacy_private: Šią giją gali matyti tik grupės nariai
+    privacy_organisation: Giją matys %{parent} ir %{group} nariai.
+    fork_notice: 'Bus sukurta nauja gija iš %{title} (elementų: %{count})'
+    notify_group: Pranešti grupei
+  announcement:
+    send_discussion: Siųsti giją
+    send_group: Pakviesti žmones į %{name}
+    send_poll: Siųsti %{type}
+    send_outcome: Siųsti išvadą
+    cannot_reveal_when_anonymous: Atsiprašome, negalime atskleisti, kas balsavo ar nebalsavo anoniminėje apklausoje.
+    topic_notification_history: Gijos pranešimų istorija
+    notification_history: Pranešimų istorija
+    discussion_notification_history: Diskusijos pranešimų istorija
+    group_notification_history: Grupės kvietimų istorija
+    poll_notification_history: Apklausos pranešimų istorija
+    outcome_notification_history: Išvados pranešimų istorija
+    comment_notification_history: Komentaro pranešimų istorija
+    notification_history_explanation: "✓ rodo, kad pranešimas perskaitytas arba el. laiškas atidarytas"
+    quick_add: 'Greitai pridėti:'
+    any_other_groups: Dar kokių nors grupių?
+    notified_people: "%{name} pranešė %{length} žmonėms:"
+    preview: Peržiūrėti el. laišką
+    no_notifications_sent: Pranešimų neišsiųsta
+    history_error: Įvyko klaida. Nepavyko įkelti istorijos.
+    inviting_guests_to_discussion: Svečiai nepriklauso tavo grupei ir mato tik šią diskusiją
+    select_groups: Pasirink grupes
+    search_by_name_or_email: Ieškok pagal vardą arba įvesk el. pašto adresus pakvietimui
+    search_by_name: Ieškok žmonių pagal vardą
+    only_admins_can_announce: Tik administratoriai gali pranešti visai grupei
+    only_admins_can_invite: Tik administratoriai gali kviesti svečius
+    only_admins_can_announce_or_invite: Tik administratoriai gali pranešti visai grupei arba kviesti svečius
+    user_mentioned: "%{name} paminėjo %{length} žmonių:"
+    group_mentioned: "%{name} paminėjo grupę su %{length} žmonių:"
+    comment_replied_to: "%{name} atsakė %{length} žmonėms:"
+    new_discussion: "%{name} pakvietė %{length} žmonių į giją:"
+    discussion_announced: "%{name} pakvietė %{length} žmonių į giją:"
+    poll_created: "%{name} pakvietė %{length} žmonių balsuoti:"
+    poll_announced: "%{name} pakvietė %{length} žmonių balsuoti:"
+    outcome_created: "%{name} pasidalijo išvada su %{length} žmonių:"
+    outcome_announced: "%{name} pasidalijo išvada su %{length} žmonių:"
+    announcement_created: "%{name} pakvietė %{length} žmonių į giją:"
+    discussion_edited: "%{name} redagavo giją ir pranešė %{length} žmonėms:"
+    poll_edited: "%{name} redagavo apklausą ir pranešė %{length} žmonėms:"
+    outcome_edited: "%{name} redagavo išvadą ir pranešė %{length} žmonėms:"
+    outcome_updated: "%{name} redagavo išvadą ir pranešė %{length} žmonėms:"
+    poll_closing_soon: 'Priminimas apie besibaigiančią %{name} apklausą išsiųstas %{length} žmonėms:'
+    poll_reminder: "%{name} priminė %{length} žmonėms balsuoti:"
+    audiences:
+      group: "%{name}"
+      delegates_of_group: Grupės %{name} delegatai
+      everyone_in_the_group: Visi grupėje
+      topic: Visi gijoje
+      voters: Visi pakviesti balsuoti
+      everyone_who_voted: Visi balsavusieji
+      people_who_have_not_voted: Nebalsavę žmonės
+      non_voters: Dar nepakviesti %{name} nariai
+    form:
+      group_has_no_members_yet: Šiuo metu grupėje esi tik tu. Prieš pradedant giją ar sprendimą, verta pakviesti žmonių į grupę.
+      invite_people_to_evaluate_loomio: Pakviesk keletą žmonių į savo Loomio grupę priimti sprendimą kartu
+      too_many_invitations: Viršytas kvietimų limitas. <a href="%{upgradeUrl}" target="_blank">Atnaujinti planą</a>
+      no_invitations_remaining: |
+        <p>Išnaudojai visus %{maxMembers} šiai grupei skirtus kvietimus.</p>
+        <p>Kitas žingsnis – <a href="%{upgradeUrl}" target="_blank">pasirink planą</a>, kad galėtum tęsti bendradarbiavimą Loomio.</p>
+      invitations_remaining: 'Liko kvietimų: %{count}. <a href="%{upgradeUrl}" target="_blank">Atnaujinti planą</a>'
+      who_to_invite: Ką nori pakviesti?
+      invitation_message_placeholder: Žinutė, kurią nori įtraukti į kvietimo el. laišką. (nebūtina)
+      invitation_message_label: Žinutė
+      invitation_message_default: Sukūriau šią Loomio grupę, kad galėtume kartu priimti sprendimus. Priimk mano kvietimą. Prisijungti užtruks vos minutę. Ačiū.
+      group_announced:
+        title: Pakviesti į grupę
+        helptext: Ką nori pakviesti į grupę?
+      discussion_announced:
+        title: Pakviesti į giją
+        helptext: Ką nori pakviesti į giją?
+        notify_helptext: Kam nori pranešti apie giją?
+      discussion_edited:
+        title: Pranešti apie pakeitimus
+        helptext: Kam nori pranešti apie šį atnaujinimą? (nebūtina)
+      poll_announced:
+        title: Pakviesti balsuoti
+        helptext: Ką nori pakviesti balsuoti?
+      wip_poll_announced:
+        title: Pakviesti pateikti atsiliepimą
+        helptext: Ką nori pakviesti pateikti atsiliepimą?
+      poll_reminder:
+        title: Priminti balsuoti
+        helptext: Kam nori priminti balsuoti?
+        message_label: Žinutė
+        message_placeholder: Nebūtina žinutė, paaiškinanti, kodėl verta balsuoti
+      wip_poll_reminder:
+        title: Priminti pateikti atsiliepimą
+        helptext: Kam nori priminti pateikti atsiliepimą?
+        message_label: Žinutė
+        message_placeholder: Nebūtina žinutė, kurią nori įtraukti į pranešimo el. laišką
+      poll_edited:
+        title: Pranešti apie pakeitimus
+        helptext: Kam nori pranešti apie šį atnaujinimą?
+      outcome_announced:
+        title: Pasidalinti išvada
+        helptext: Apibendrink proceso rezultatus, įskaitant pasiektus susitarimus ar išryškėjusias problemas.
+      anyone_can_participate: Dalyvauti gali bet kas, turintis nuorodą
+      placeholder: Gali įvesti vardus arba el. pašto adresus
+      type_or_paste_email_addresses_to_invite: Įvesk arba įklijuok el. pašto adresus, kuriuos nori pakviesti
+      notified_empty: Dar niekas nepasirinktas
+      single_notification: Bus išsiųstas 1 pranešimas.
+      multiple_notifications: 'Bus išsiųsta pranešimų: %{notified}.'
+      notified: 'Bus informuota žmonių: %{notified}.'
+      notified_singular: Bus informuotas 1 žmogus.
+      notified_none: Niekas nebus informuotas.
+      added: 'Bus pridėta žmonių: %{count}.'
+      added_singular: Bus pridėtas 1 žmogus.
+      added_none: Niekas nebus pridėtas.
+      group_title: "%{name} (žmonių: %{count})"
+      click_group_to_see_individuals: Spustelėk grupę, kad matytum atskirus žmones
+    members_list:
+      title: Pasidalinta su
+      last_notified: Pranešta
+      not_notified: Dar nepranešta
+      no_members: Dar su niekuo nepasidalinta
+      group_admin: Grupės administratorius
+      discussion_admin: Gijos administratorius
+      thread_admin: Gijos administratorius
+      last_read_at: Paskutinį kartą peržiūrėta %{time}
+      has_not_read_discussion: Neperžiūrėjo diskusijos
+      has_not_joined_yet: Dar neprisijungė
+      has_not_joined_yet_hint: Šis naudotojas dar nepriėmė kvietimo prisijungti prie „Loomio“ ir negaus tolesnių pranešimų, kol to nepadarys
+    group_form:
+      search_placeholder: Ieškoti žmonių...
+      modal_title: Pasirink grupės narius
+    flash:
+      success: 'Išsiųsta pranešimų: %{count}'
+  action_dock:
+    add_to_timeline: Pridėti prie laiko juostos
+    remove_from_timeline: Pašalinti iš laiko juostos
+    copy_markdown: Kopijuoti Markdown
+    copy_markdown_description: Kopijuok giją kaip struktūrizuotą Markdown – puikiai tinka naudoti su DI agentu arba kurti paprastą dokumentą iš gijos turinio.
+    download_markdown: Atsisiųsti Markdown
+    markdown: Markdown
+    vote_before_export: Pirma balsuok, tada eksportuok. Šioje gijoje yra apklausa, kurios rezultatai slepiami, kol nebalsuoji.
+    thread_markdown_copied: Gijos Markdown nukopijuotas
+    copy_thread_for_ai: Kopijuoti DI
+    thread_copied_for_ai: Gija nukopijuota DI
+    copy_thread_for_ai_help: Nukopijuok fasilitavimo užklausą ir visą gijos tekstą į savo DI asistentą
+    copy_facilitation_prompt: Kopijuoti fasilitavimo užklausą
+    facilitation_prompt_copied: Fasilitavimo užklausa nukopijuota
+    copy_prompt_and_thread: Kopijuoti užklausą ir giją
+    copy_prompt: Kopijuoti užklausą
+    copy_thread: Kopijuoti giją
+    copy_for_ai_description: Kopijuok giją kaip struktūrizuotą Markdown DI asistentui. Įtrauk fasilitavimo užklausą, kad gautum patarimų pagal „Loomio“ fasilitavimo praktiką.
+    copy_skill_and_thread: Kopijuoti įgūdį ir giją
+    copy_skill: Kopijuoti įgūdį
+    copy_for_ai_skill_description: Kopijuok giją kaip struktūrizuotą Markdown DI asistentui. Įtrauk visą „Loomio“ fasilitatoriaus įgūdį, kad gautum patarimų pagal „Loomio“ fasilitavimo praktiką.
+    share_ai_skill: Jei parašysi naują DI įgūdį arba patobulinsi pateiktąjį, mielai pasidalink juo su „Loomio“ komanda
+    share_ai_skill_contact: Susisiekti su Loomio komanda
+    actions_menu: Veiksmų meniu
+    more: Daugiau
+    more_actions: Daugiau veiksmų
+    save_bookmark: Išsaugoti žymę
+    remove_bookmark: Pašalinti žymę
+    react: Reaguoti
+    notify: Pranešti
+    add_resource: Pridėti priedą
+    edit_group: Redaguoti grupės kontekstą
+    add_comment: Komentuoti
+    copy_url: Kopijuoti nuorodą
+    edit_thread: Redaguoti kontekstą
+    announce_thread: Siųsti giją
+    invite_guests: Pakviesti svečius
+    edit_poll: Redaguoti apklausą
+    edit_poll_type: 'Redaguoti: %{pollType}'
+    new_poll_type: 'Nauja: %{pollType}'
+    add_to_discussion: Pridėti prie diskusijos
+    move_items: Perkelti elementus
+    announce_poll: Pakviesti balsuoti
+    announce_poll_active: "(Dar niekas nepakviestas)"
+    translate_poll: Išversti apklausą
+    edit_stance: Keisti poziciją
+    translate_stance: Išversti balsą
+    edit_comment: Redaguoti komentarą
+    delete_comment: Ištrinti komentarą
+    reply_to_comment: Atsakyti
+    fork_comment: Atskirti giją
+    translate_comment: Išversti komentarą
+    edit_outcome: Redaguoti išvadą
+    announce_outcome: Pranešti apie šią išvadą
+    announce_outcome_active: "(Apie šią išvadą dar niekam nepranešta)"
+    translate_outcome: Išversti išvadą
+    show_history: Rodyti redagavimo istoriją
+    edited: Redaguota
+    show_edits: Rodyti pakeitimus
+    show_notifications: Rodyti pranešimus
+    history: Istorija
+    pin_thread: Prisegti giją
+    pin_discussion: Prisegti diskusiją
+    unpin_thread: Atsegti giją
+    unpin_discussion: Atsegti diskusiją
+    pin_event: Prisegti prie laiko juostos
+    unpin_event: Atsegti nuo laiko juostos
+    comment_copied: Komentaro URL nukopijuotas į iškarpinę
+    move_thread: Perkelti į grupę
+    move_thread_v2: Perkelti giją
+    poll_copied: Sprendimo URL nukopijuotas į iškarpinę
+    discussion_copied: Gijos URL nukopijuotas į iškarpinę
+    url_copied: Nuoroda nukopijuota į iškarpinę
+    tag_thread: Tvarkyti žymas
+    lock_thread: Užrakinti giją
+    lock_thread_disabled_open_polls: Prieš užrakinant šią giją uždaryk atviras apklausas
+    unlock_thread: Atrakinti giją
+    delete_thread: Ištrinti giją
+    delete_discussion: Ištrinti diskusiją
+    notification_history: Pranešimų istorija
+    move_item: Perkelti elementą
+    add_poll_to_thread: Pridėti prie gijos
+    count_members: 'Narių: %{count}'
+    count_voters: 'Balsuotojų: %{count}'
+  formatting:
+    confirm_discard: Ar tikrai nori atmesti pakeitimus?
+    discard_draft: Atmesti juodraštį
+    formatting_tools: Teksto formatavimo įrankiai
+    colors: Spalvos
+    highlight: Paryškinti foną
+    alignment: Lygiavimas
+    lists: Sąrašai
+    expand: Rodyti daugiau formatavimo įrankių
+    collapse: Rodyti mažiau formatavimo įrankių
+    bold: Paryškintas
+    italicize: Pasvirasis
+    blockquote: Citata
+    strikethrough: Perbrauktas
+    underline: Pabrauktas
+    link: Įterpti nuorodą
+    code_block: Kodo blokas
+    insert_image: Įterpti paveikslėlį
+    insert_emoji: Įterpti jaustuką
+    attach: Prisegti failą
+    heading_size: Antraštės dydis
+    heading1: Antraštė 1
+    heading2: Antraštė 2
+    heading3: Antraštė 3
+    left_align: Lygiuoti kairėje
+    center_align: Lygiuoti centre
+    right_align: Lygiuoti dešinėje
+    justify_align: Lygiuoti abipusiai
+    paragraph: Pastraipa
+    bullet_list: Sąrašas
+    number_list: Numeruotas sąrašas
+    check_list: Patikros sąrašas
+    task_list: Užduočių sąrašas
+    reset: Atstatyti
+    text_color: Teksto spalva
+    background_color: Fono spalva
+    quote: Citata
+    embed: Įterpti vaizdo įrašą
+    divider: Skirtukas
+    add_table: Pridėti lentelę
+    remove_table: Pašalinti lentelę
+    add_column_before: Pridėti stulpelį prieš
+    add_column_after: Pridėti stulpelį po
+    remove_column: Pašalinti stulpelį
+    add_row_before: Pridėti eilutę prieš
+    add_row_after: Pridėti eilutę po
+    remove_row: Pašalinti eilutę
+    merge_selected: Sujungti pasirinktus langelius
+    wysiwyg: wysiwyg
+    edit_markdown: Redaguoti Markdown
+    markdown_confirm: Konvertuojant wysiwyg turinį į markdown, dalis formatavimo gali būti prarasta.
+    upload_failed: Įkelti nepavyko
+  bookmarks:
+    bookmarks: Žymės
+    saved: Žymė išsaugota
+    removed: Žymė pašalinta
+    empty: Žymių dar nėra
+    empty_help: Žymės padeda pasižymėti dalykus, prie kurių nori grįžti.
+    subtitle: "%{type}, sukūrė %{name}"
+    types:
+      Discussion: Diskusija
+      Poll: Apklausa
+      Comment: Komentaras
+      Stance: Balsas
+      Outcome: Išvada
+  cover_photo_form:
+    heading: Nauja viršelio nuotrauka
+    upload_link: Įkelti naują viršelio nuotrauką
+    image_size_helptext: Idealus paveikslėlio dydis – 1400×320px
+    upload_success: Viršelio nuotrauka sėkmingai atnaujinta
+  logo_photo_form:
+    heading: Naujas grupės logotipas
+    upload_link: Įkelti naują grupės logotipą
+    image_size_helptext: Idealus paveikslėlio dydis – 100×100px
+    upload_success: Logotipas sėkmingai atnaujintas
+  join_group_button:
+    not_a_member: Šiuo metu nesi šios grupės narys.
+    membership_request_declined: 'Tavo prašymas prisijungti buvo atmestas: %{reason}'
+    request_membership_again: Prašyti prisijungti dar kartą
+    join_group: Prisijungti prie grupės
+    membership_requested: Prašymas prisijungti išsiųstas
+    messages:
+      joined_group: Dabar esi grupės %{group} narys
+  group_follow:
+    follow: Sekti naujienas
+    unfollow: Nebesekti naujienų
+    followed: Dabar seki šios grupės naujienas
+    unfollowed: Nebeseki šios grupės naujienų
+  membership_request_form:
+    aria_label: Prašymo prisijungti forma
+    heading: Prašyti prisijungti prie grupės
+    name_label: Vardas
+    email_label: El. paštas
+    introduction_label: Kodėl nori prisijungti?
+    submit_button: Prašyti prisijungti
+    introduction_over_limit: Atsakymas per ilgas
+    messages:
+      membership_requested: Išsiuntei prašymą prisijungti prie %{group}
+  revision_history_modal:
+    aria_label: Keitimų istorija
+    discussion_header: Diskusijos keitimai
+    comment_header: Komentaro keitimai
+    poll_header: Apklausos keitimai
+    outcome_header: Išvados keitimai
+    stance_header: Balso keitimai
+    started_by: Pradėjo <strong>%{name}</strong>
+    edited_by: Redagavo <strong>%{name}</strong>
+    edit_by: Redagavo %{name} · %{date}
+    posted: Paskelbta
+    field: Laukas
+    before: Prieš
+    after: Po
+    original_text: Originalas
+    current_revision: Naujausia
+    closing_at_changed: uždarymo laikas nustatytas į %{time}
+    private_changed: privatumas nustatytas į %{private}
+    group_id_changed: perkelta į %{name}
+  reactions_input:
+    add_your_reaction: Pridėk savo reakciją
+  reactions_display:
+    more_reactions: dar %{count}
+    you: Tu
+    you_and_name: Tu ir %{name}
+    you_and_name_and_count_more: Tu, %{name} ir dar %{count}
+    name_and_count_more: "%{name} ir dar %{count}"
+  context_panel:
+    thread_status:
+      pinned: Ši diskusija prisegta. Ji liks grupės diskusijų sąrašo viršuje visiems naudotojams.
+      locked: Ši diskusija užrakinta. Ji nebebus rodoma suvestinėje ir grupės puslapyje bus matoma skiltyje „užrakintos“
+  delete_group_modal:
+    title: Ištrinti grupę
+    subgroup_title: Ištrinti pogrupį
+    parent_body: |
+      <h2>Tai tavo pagrindinė grupė – ne pogrupis!</h2>
+      <br>
+      Jei ją ištrinsi, visi pogrupiai taip pat bus ištrinti negrįžtamai.
+
+      Taip pat bus atšaukta tavo „Loomio“ prenumerata.
+
+      Labai rekomenduojama prieš tai eksportuoti grupės duomenis ir rankiniu būdu atsisiųsti svarbius failus.
+      Ar tikrai nori tęsti?
+    body: |
+      Ar tikrai nori ištrinti šį pogrupį?
+      Visos gijos, apklausos, failai ir kitas grupės turinys bus ištrinti negrįžtamai.
+      Prieš tęsiant rekomenduojama eksportuoti grupės duomenis ir rankiniu būdu atsisiųsti svarbius failus.
+    confirm: Įvesk „%{name}“, kad patvirtintum grupės ištrynimą.
+    success: Ši grupė suarchyvuota ir bus negrįžtamai ištrinta po 2 savaičių.
+    scheduled_for_deletion: Ši grupė bus negrįžtamai ištrinta po 2 savaičių
+    deletion_after_grace_period: Ši grupė nepasiekiama ir bus negrįžtamai ištrinta po %{days} dienų
+    discard_title: Ištrinti grupę
+    discard_subgroup_title: Ištrinti pogrupį
+    discard_parent_body: Ši grupė ir jos pogrupiai bus iškart pašalinti iš rodinio, o „Loomio“ prenumerata bus atšaukta. Grupės duomenys nėra automatiškai ištrinami negrįžtamai – juos gali atkurti svetainės administratorius.
+    discard_body: Šis pogrupis bus iškart pašalintas iš rodinio. Pogrupio duomenys nėra automatiškai ištrinami negrįžtamai – juos gali atkurti svetainės administratorius.
+    discard_confirm: Įvesk „%{name}“, kad patvirtintum
+    discard_success: Grupė pašalinta. Jos duomenys nėra automatiškai ištrinami negrįžtamai – juos gali atkurti svetainės administratorius
+  report:
+    all_votes_cast: Visi atiduoti balsai
+    votes_cast: Atiduoti balsai
+    votes_issued: Suteikti balsai
+    votes_missed: Praleisti balsai
+    voting_record_per_user: Balsavimo istorija pagal naudotoją
+    yes_label: Taip
+    no_label: Ne
+    delegates_only: Tik delegatai
+    start_on: Pradžia
+    end_on: Pabaiga
+    interval: Intervalas
+    total_users: Iš viso naudotojų
+    total_discussions: Iš viso diskusijų
+    total_threads: Iš viso gijų
+    total_polls: Iš viso apklausų
+    discussions_with_polls: Diskusijos su apklausomis
+    threads_with_polls: Gijos su apklausomis
+    polls_with_outcomes: Apklausos su išvadomis
+    download_csv: Atsisiųsti CSV
+    actions_per_interval: Veiksmai per %{interval}
+    actions_per_user: Veiksmai pagal naudotoją
+    tag_threads_by_user: Pažymėtos gijos pagal naudotoją
+    authored_only: Tik autoriaus
+    filter_by_name: Filtruoti pagal vardą
+    filter_by_country: Filtruoti pagal šalį
+    show_tags: Žymos
+    tags_per_interval: Žymos per %{interval}
+    all_groups_and_direct_threads: Visos grupės ir tiesioginės gijos
+    custom_selection: Pasirinktinė atranka
+    users_per_country: Naudotojai pagal šalį
+    actions_per_country: Veiksmai pagal šalį
+    country: Šalis
+    users: Naudotojai
+    day: Diena
+    week: Savaitė
+    month: Mėnuo
+    year: Metai
+    country_disclaimer: Šalis nustatoma pagal naudotojo IP adresą ir nėra labai tiksli. Vertink tai tik kaip apytikslį orientyrą.
+  dashboard_cards:
+    all_groups: Visos grupės
+    unread_count: "{count} neskaityta"
+    direct: Tiesioginės
+    direct_count: "{count} tiesioginių"
+    people: Žmonės
+    recently_online: Neseniai prisijungę
+    recently_online_count: "{count} neseniai prisijungę"
+    your_tasks: Tavo užduotys
+    tasks_todo_count: "{count} atlikti"
+    bookmarks_saved_count: "{count} išsaugota"
+    search_people: Ieškoti žmonių
+    direct_thread: Tiesioginė gija
+    view_profile: Peržiūrėti profilį
+    no_people_found: Žmonių nerasta
+  group_cards:
+    this_group_only: Tik ši grupė
+    my_subgroups: Mano pogrupiai
+    all_subgroups: Visi pogrupiai
+    filter_tags: Filtruoti žymas
+    filter_groups: Filtruoti grupes
+    filter_subgroups: Filtruoti pogrupius
+    filter_qualifier_unread: neskaitytų
+    filter_qualifier_direct: tiesioginių
+    filter_qualifier_locked: užrakintų
+    filter_qualifier_unlocked: atrakintų
+    no_filtered_threads: Nėra {filters} gijų
+    no_filtered_threads_with_tag: 'Nėra {filters} gijų su žyma: {tag}'
+    no_threads_with_tag: 'Nėra gijų su žyma: {tag}'
+    threads: Gijos
+    recent_count: "{count} naujausių"
+    threads_count: 1 gija | {count} gijos
+    no_threads: Gijų nėra
+    admins_count: 1 administratorius | {count} administratoriai
+    members_count: 1 narys | {count} nariai
+    delegates_count: 1 delegatas | {count} delegatai
+    polls_count: 1 apklausa | {count} apklausos
+    proposals_count: 1 pasiūlymas | {count} pasiūlymai
+    needs_your_vote: 1 laukia tavo balso | {count} laukia tavo balso
+    need_vote_count: 1 laukia balso | {count} laukia balso
+    open_count: "{count} atvirų"
+    no_open_polls: Nėra atvirų apklausų
+    browse_files: Peržiūrėti failus
+    files_count: 1 failas | {count} failai
+    invite_get_started: Spustelėk čia, kad pradėtum
+  group_settings_panel:
+    subtitle: Grupės parinktys
+    group_administration: Grupės administravimas
+    your_membership: Tavo narystė
+    integrations_and_data: Integracijos ir duomenys
+    leave_or_delete: Išeiti arba ištrinti
+    edit_group_description: Atnaujink grupės pavadinimą, aprašymą, logotipą, viršelio nuotrauką, privatumą ir narių leidimus.
+    edit_tags_description: Kurk, pervadink, sujunk ir spalvomis pažymėk žymas, naudojamas gijoms ir apklausoms tvarkyti.
+    manage_subscription_description: Peržiūrėk savo planą, atsiskaitymo informaciją ir narių limitus.
+    change_volume_description: Pasirink, kaip dažnai gausi šios grupės pranešimus el. paštu ir telefone.
+    email_group_title: Siųsk el. laišką gijai pradėti
+    email_group_description: Siųsk el. laišką šiuo adresu ir pradėk naują giją šioje grupėje.
+    group_stats_description: Stebėk narių aktyvumą, įsitraukimą į gijas ir dalyvavimą balsavimuose bėgant laikui.
+    become_coordinator_description: Perimk šios grupės administratoriaus teises.
+    chatbots_description: Prijunk „Slack“, „Mattermost“, „Discord“ ar kitas pokalbių priemones grupės naujienoms skelbti.
+    api_docs_description: Sukonfigūruok API prieigą ir „webhooks“, kad susietum „Loomio“ su savo įrankiais.
+    export_data_description: Atsisiųsk šios grupės gijų, apklausų, komentarų ir narių kopiją.
+    leave_group_description: Išeik iš šios grupės ir nebegauk pranešimų.
+    destroy_group_description: Suplanuok negrįžtamą šios grupės ir jos turinio ištrynimą.
+  user_settings_page:
+    profile_and_preferences: Profilis ir nuostatos
+    security_and_accounts: Saugumas ir paskyros
+    deactivate_or_delete: Išjungti arba ištrinti
+    edit_profile_description: Atnaujink savo vardą, el. paštą, profilio nuotrauką, laiko juostą ir kalbą.
+    notification_preferences_description: Pasirink, kaip ir kada nori gauti el. pašto ir mobiliuosius pranešimus.
+    mobile_settings_description: Tvarkyk mobiliosios programėlės prijungtus serverius, pranešimus ir įrenginio nustatymus.
+    theme_description: Pasirink šviesią, tamsią arba įrenginio temą.
+    change_password_description: Atnaujink prisijungimo slaptažodį.
+    passkeys_description: Prisijunk greitai ir saugiai su prieigos raktu savo įrenginyje.
+    api_access: API prieiga
+    api_access_description: Peržiūrėk savo naudotojo API raktą ir grupių ID, kad prijungtum agentus bei kitus įrankius.
+    merge_accounts_description: Sujunk kitą „Loomio“ paskyrą su šia.
+    sign_out_description: Atsijunk nuo „Loomio“ šiame įrenginyje.
+  pagination:
+    page_of: "{page} psl. iš {total}"
+    previous_page: Ankstesnis puslapis
+    next_page: Kitas puslapis
+    sort_by: Rikiuoti pagal
+    per_page: Puslapyje
+    jump_to_page: Eiti į puslapį
+    sort:
+      recent_activity: Naujausia veikla
+      newest: Naujausi
+      oldest: Seniausi
+      closing_soon: Netrukus baigiasi
+      name: Pavadinimas
+      last_seen: Paskutinis prisijungimas
+  onboarding_card:
+    view_plans: Peržiūrėti planus
+    upgrade_now: Atnaujinti dabar
+    extend_trial_title: Gauk 30 papildomų dienų
+    extend_trial_initial: Gauk 30 papildomų dienų, kai prie grupės prisijungs dar {count} žmonės.
+    extend_trial_remaining: Gauk 30 papildomų dienų, kai prie grupės prisijungs dar 1 žmogus. | Gauk 30 papildomų dienų, kai prie grupės prisijungs dar {count} žmonės.
+    trial_extended_title: Pridėta 30 papildomų dienų
+    trial_extended_description: Tavo bandomasis laikotarpis pratęstas 30 dienų.
+  onboarding_prompt:
+    title: Papasakok šiek tiek apie savo grupę
+    subtitle: Tai padės pritaikyti patarimus ir pagalbą bandomuoju laikotarpiu
+    pain_points_label: Kas šiuo metu trukdo?
+    pain_points_hint: Pasirink iki 2
+    description_label: Kam skirta ši grupė?
+    description_hint: Rodoma pakviestiems žmonėms
+    trial_intent_label: Kokia diskusija ar sprendimas dabar svarbiausi?
+    trial_intent_placeholder: Nebūtina
+    skip: Praleisti
+    save: Išsaugoti
+    saved: Išsaugota
+    pains:
+      too_many_meetings: Per ilgi arba per dažni susitikimai
+      confusing_email_or_chat: Painios el. laiškų gijos ar susirašinėjimai
+      decisions_get_stuck: Sprendimai įstringa
+      not_everyone_can_participate: Sunku dalyvauti visiems
+      poor_decision_records: Sprendimai ir jų priežastys nėra aiškiai užfiksuoti
+      few_voices_dominate: Dominuoja keli balsai
+      unclear_who_decides: Neaišku, kas priima sprendimus
+      voting_without_discussion: Balsuojama be pakankamos diskusijos
+  group_page:
+    stats: Grupės statistika
+    participation_report: Dalyvavimo ataskaita
+    discussions: Diskusijos
+    discussion_templates: Diskusijų šablonai
+    polls: Apklausos
+    decisions: Sprendimai
+    members: Nariai
+    files: Failai
+    settings: Nustatymai
+    subgroups: Pogrupiai
+    my_subgroups: Mano pogrupiai
+    more_subgroups: Daugiau pogrupių
+    show_opened: "%{count} atvirų"
+    show_locked: "%{count} užrakintų"
+    no_discussions_here: Čia nėra diskusijų
+    search_threads: Ieškoti gijų...
+    private_discussions: Privačias šios grupės gijas gali matyti tik grupės nariai
+    view_locked_discussions: Peržiūrėti užrakintas diskusijas
+    messages:
+      privacy:
+        members: Ši grupė dabar matoma tik nariams
+        parent_members: Ši grupė dabar matoma tik tavo organizacijos nariams
+        public: Ši grupė dabar matoma viešai
+      leave_group_success: Išėjai iš šios grupės
+      archive_group_success: Ši grupė deaktyvuota
+    group_logo: Grupės logotipas
+    new_photo: nauja nuotrauka
+    new_cover_photo: Įkelti naują viršelio nuotrauką
+    new_group_logo: Įkelti naują grupės logotipą
+    open_discussions: Atviros diskusijos
+    locked_discussions: Užrakintos diskusijos
+    discussions_placeholder: Gija yra vieta, kur visi gali aptarti temą ir kartu priimti sprendimus.
+    members_placeholder: 'Čia esi tik tu: pakviesk prisijungti kitus žmones.'
+    member_options: Nario parinktys
+    see_all_members: Rodyti visus %{count} narius
+    pending_invitations: "+ %{count} laukia"
+    subgroups_placeholder: Pogrupiai suteikia komandoms atskirą erdvę ir užtikrina, kad pranešimai pasiektų tinkamus žmones.
+    invite_people: Pakviesti
+    visibility_label: Matomumas
+    options_label: Parinktys
+    options:
+      label: Parinktys
+      edit_group: Redaguoti grupės nustatymus
+      become_coordinator: Tapti administratoriumi
+      export_data: Eksportuoti grupės duomenis
+      export_data_as_json: Eksportuoti grupės duomenis JSON formatu
+      export_data_as_csv: Eksportuoti grupės duomenis CSV formatu
+      export_data_as_html: Eksportuoti grupės duomenis HTML formatu
+      manage_members: Tvarkyti narius
+      add_subgroup: Pridėti pogrupį
+      manage_subscription: Tvarkyti grupės prenumeratą
+      email_settings: El. pašto nustatymai
+      leave_group: Išeiti iš grupės
+      deactivate_group: Deaktyvuoti grupę
+      subscription_status: Prenumeratos būsena
+    volume:
+      loud: Siųsti el. laišką apie bet kokią veiklą.
+      loud_aria_description: Šios grupės pranešimų garsumas nustatytas kaip „Garsus“. El. laiškus gausi apie bet kokią veiklą.
+      loud_message: Gausi el. laiškus apie visą veiklą grupėje „%{name}“.
+      normal: 'Siųsti el. laiškus tik apie svarbią veiklą: naujas gijas ir pasiūlymus, išvadas ir pan.'
+      normal_aria_description: Šios grupės pranešimų garsumas nustatytas kaip „Įprastas“. El. laiškus gausi tik apie svarbią veiklą, pavyzdžiui, kai kas nors pradeda naują giją, pateikia pasiūlymą arba paskelbia išvadą.
+      normal_message: Gausi el. laiškus tik apie svarbius įvykius grupėje „%{name}“.
+      quiet: Nesiųsti el. laiškų apie šią grupę. Veikla bus rodoma suvestinėje.
+      quiet_aria_description: Šios grupės pranešimų garsumas nustatytas kaip „Tylus“. El. laiškų apie veiklą šioje grupėje negausi. Grupės veikla bus rodoma tavo suvestinėje.
+      quiet_message: Negausi el. laiškų apie veiklą grupėje „%{name}“.
+      mute: Slėpti šią grupę suvestinėje ir nepranešti, nebent tave {'@'}paminės.
+      mute_aria_description: Šios grupės pranešimų garsumas nustatytas į „Nutildyti“. Negausi el. laiškų, nebent kas nors tave paminės, o grupės veikla nebus rodoma tavo suvestinėje.
+      mute_message: "„%{name}“ pašalinta iš tavo suvestinės."
+    privacy:
+      private: 'Privatumas: ši grupė matoma tik nariams'
+      parent_members: 'Privatumas: ši grupė matoma %{parentGroupName} ir %{groupName} nariams'
+      public: 'Privatumas: ši grupė matoma internete'
+      aria_label: 'Grupės privatumas: %{privacy}'
+  export_data_modal:
+    title: Kaip nori naudoti savo duomenis?
+    as_csv: Atidaryti skaičiuoklėje
+    as_html: Atidaryti naršyklėje
+    as_json: Talpinti šią grupę savo serveryje
+  description_card:
+    title: Grupės aprašymas
+    placeholder: Grupės administratoriai čia gali aprašyti grupės tikslą, kad visi žinotų, kodėl jie čia.
+    messages:
+      description_updated: Aprašymas atnaujintas
+  leave_group_form:
+    aria_label: Palikti grupę
+    title: Palikti grupę
+    question: Ar tikrai nori palikti šią grupę?
+    submit: Taip, palikti šią grupę
+  archive_group_form:
+    aria_label: Išjungti grupę
+    title: Išjungti grupę
+    question: Ar tikrai nori išjungti šią grupę?
+    submit: Taip, išjungti šią grupę
+  group_form:
+    share_this_url_with_people_who_want_to_join: Pasidalyk šia nuoroda su norinčiais prisijungti
+    request_to_join_prompt: Prašymo prisijungti tekstas
+    default_request_to_join_prompt: Ačiū, kad domiesi mūsų grupe. Prisistatyk ir paaiškink, kodėl nori prisijungti.
+    thread_defaults_help: Numatytieji naujų gijų nustatymai
+    click_to_change_image: Spustelėk, kad pakeistum viršelį (4x1) arba logotipą (1x1)
+    upload_background: įkelti foną
+    remove_background: pašalinti foną
+    upload_logo: įkelti logotipą
+    remove_logo: pašalinti logotipą
+    permissions_explaination: |
+      Grupėje yra du narystės lygiai: administratorius ir narys.
+      Administratoriai gali redaguoti grupės nustatymus, paskirti kitus administratoriais ir atlikti visus toliau išvardytus veiksmus.
+    aria_label: Grupės forma
+    parent_group: Pagrindinė grupė
+    new_organisation: Nauja organizacija
+    new_group: Nauja grupė
+    new_subgroup: Naujas pogrupis
+    new_group_explainer: Sukurk naują „Loomio“ grupę savo organizacijai.
+    new_subgroup_explainer: Pogrupis yra privati erdvė komandai ar komitetui organizacijos viduje.
+    start_group_heading: Sukurk grupę
+    upgrade_for_subgroups: '<a class="text-decoration-underline" style="color: inherit" href="/upgrade" target="_blank">Atnaujink prenumeratą</a>, kad galėtum sukurti pogrupį'
+    start_subgroup_heading: Sukurk pogrupį
+    edit_group_heading: Redaguok grupės nustatymus
+    edit_subgroup_heading: Redaguok pogrupio nustatymus
+    group_settings: Grupės nustatymai
+    subgroup_settings: Pogrupio nustatymai
+    group_name: Grupės pavadinimas
+    subgroup_name: Pogrupio pavadinimas
+    organization_name: Organizacijos pavadinimas
+    handle: Nuorodos vardas
+    group_handle_placeholder: 'Grupės URL ir el. paštui: %{host}/%{handle}, %{handle}{''@''}%{host}'
+    group_handle_hint_new: Tavo grupės URL ir el. paštas bus %{host}/%{handle} ir %{handle}{'@'}%{host}
+    handle_changed_hint: Ankstesnis URL ir el. pašto adresas nukreips į naują adresą.
+    start_organization_heading: Nauja organizacija
+    edit_organization_heading: Redaguok organizacijos nustatymus
+    group_name_placeholder: Koks tavo grupės pavadinimas?
+    subgroup_name_placeholder: Pvz., Valdyba
+    organization_name_placeholder: Koks tavo organizacijos pavadinimas?
+    description: Aprašymas
+    description_placeholder: Aprašyk grupės tikslą, kad nariai žinotų, kodėl jie čia.
+    new_description_placeholder: Ką veikia tavo organizacija? Kokius sprendimus turite priimti kartu?
+    secret_by_default: Tavo grupė bus pasiekiama tik pakviestiems žmonėms. Tai galėsi pakeisti vėliau.
+    privacy_statement:
+      public_on_web: Pavadinimas, aprašymas ir grupės konteksto priedai bus matomi viešai
+      private_to_group: Pavadinimas ir aprašymas bus matomi tik nariams.
+      private_to_parent_members: Pavadinimas ir aprašymas bus matomi %{parent} nariams
+    privacy: Privatumas
+    list_in_the_groups_directory: Rodyti grupių kataloge?
+    list_in_directory_yes: Taip · rodyti šią grupę puslapyje „Rasti grupę“
+    list_in_directory_no: Ne · žmonės turi būti pakviesti arba gauti nuorodą, kad rastų grupę
+    group_privacy_is_open_description: Grupės pavadinimas, aprašymas, diskusijos, apklausos ir failai yra vieši. Nariai yra privatūs.
+    group_privacy_is_closed_description: Grupės pavadinimas ir aprašymas yra vieši. Diskusijos, apklausos, nariai ir failai yra privatūs.
+    group_privacy_is_closed_public_threads_description: Nerodoma kataloge. Kiekvienas, turintis nuorodą, gali prašyti prisijungti. Gijos gali būti viešos arba privačios.
+    group_privacy_is_secret_description: Viskas yra privatu.
+    confirm_change_to_secret: Jei tęsi, visos šios grupės ir jos pogrupių gijos taps privačios.
+    confirm_change_to_secret_subgroup: Jei tęsi, visos gijos taps privačios.
+    confirm_change_to_public: Jei tęsi, visos šios grupės gijos taps viešos internete.
+    confirm_change_to_private_discussions_only: Jei tęsi, visos viešos šios grupės gijos taps privačios.
+    profile: Profilis
+    subgroup_name_and_content_are_public: Bet kas gali rasti šį pogrupį ir skaityti jo gijas
+    subgroup_name_is_public_and_threads_are_private: Šį pogrupį gali rasti bet kas; jo gijos privačios
+    subgroup_is_visible_to_parent_members: "%{parent} nariai gali rasti šį pogrupį; jo gijos privačios"
+    subgroup_privacy_is_open_description: Šį pogrupį gali rasti ir paprašyti prisijungti bet kas. Visos gijos viešos.
+    subgroup_privacy_is_closed_description: Šį pogrupį gali rasti ir paprašyti prisijungti bet kas. Visos gijos privačios.
+    subgroup_privacy_is_closed_public_threads_description: Šį pogrupį gali rasti ir paprašyti prisijungti bet kas. Gijos gali būti viešos arba privačios.
+    subgroup_privacy_is_closed_secret_parent_description: "%{parent} nariai gali rasti šį pogrupį ir paprašyti prisijungti. Visos gijos privačios."
+    subgroup_privacy_is_secret_description: Šį pogrupį mato tik pakviesti nariai.
+    advanced_settings: Išplėstiniai nustatymai
+    how_do_people_join: Kaip žmonės prisijungia?
+    join_without_approval: Prisijungti be patvirtinimo
+    request_to_join: Prašyti prisijungti
+    invitation_only: Tik su kvietimu
+    permissions: Leidimai
+    thread_privacy: Gijų privatumas
+    public_threads: Tik viešos gijos
+    public_discussions_subgroup: Visi %{parentGroupName} nariai gali matyti diskusijas
+    public_or_private_threads: Leisti viešas ir privačias gijas
+    private_threads: Diskusijas mato tik nariai
+    allow_public_threads: Leisti viešas gijas šioje grupėje.
+    parent_group_members_can_see_private_threads: Pagrindinės grupės nariai gali matyti privačias gijas
+    parent_group_members_can_see_private_threads_help: Leisti %{parent} nariams matyti šios grupės gijas ir apklausas, bet jose nedalyvauti
+    members_can_announce: Nariai gali pranešti visiems grupėje
+    members_can_announce_help: Leisti nariams pranešti visiems grupėje apie giją arba apklausą
+    members_can_add_members: Nariai gali kviesti narius
+    members_can_add_members_help: Leisti nariams kviesti žmones prisijungti prie šios grupės
+    members_can_add_guests: Nariai gali kviesti svečius
+    members_can_add_guests_help: Leisti nariams kviesti svečius į šios grupės gijas arba apklausas
+    members_can_create_subgroups: Nariai gali kurti pogrupius
+    members_can_create_subgroups_help: Leisti nariams kurti naujus pogrupius ir tapti jų administratoriais
+    members_can_edit_discussions: Nariai gali tvarkyti gijas ir komentarus
+    members_can_edit_discussions_help: Leisti nariams redaguoti, perkelti, prisegti, žymėti arba uždaryti gijas
+    members_can_edit_comments: Nariai gali redaguoti savo komentarus
+    members_can_edit_comments_help: Leisti nariams bet kada redaguoti savo komentarus
+    members_can_delete_comments: Nariai gali ištrinti savo komentarus
+    members_can_delete_comments_help: Leisti nariams ištrinti savo komentarus iš gijų
+    members_can_start_discussions: Nariai gali pradėti naujas gijas
+    members_can_start_discussions_help: Leisti nariams pradėti naujas gijas grupėje
+    members_can_raise_motions: Nariai gali pradėti apklausas
+    members_can_raise_motions_help: Leisti nariams pradėti apklausas ir pasiūlymus diskusijose arba grupėje
+    members_can_create_templates: Nariai gali kurti šablonus
+    members_can_create_discussion_and_poll_templates_help: Leisti nariams kurti diskusijų ir apklausų šablonus
+    members_can_start_discussions_v2: Nariai gali pradėti naujas diskusijas
+    members_can_start_discussions_help_v2: Leisti nariams pradėti naujas diskusijas grupėje
+    non_members_can_start_discussions: Ne nariai gali pradėti diskusijas
+    non_members_can_start_discussions_help: Leisti ne nariams pradėti diskusiją pagal vieną iš šios grupės šablonų
+    members_can_edit_discussions_v2: Nariai gali tvarkyti diskusijas ir komentarus
+    members_can_edit_discussions_help_v2: Leisti nariams redaguoti, perkelti, prisegti, pažymėti žymomis ar uždaryti bet kurią diskusiją ar komentarą grupėje
+    members_can_create_tags: Nariai gali kurti žymas
+    members_can_create_tags_help: Leisti nariams kurti naujas žymas žymint gijas ir apklausas
+    admins_can_edit_user_content: Administratoriai gali redaguoti narių komentarus
+    admins_can_edit_user_content_help: Leisti administratoriams redaguoti narių parašytą turinį
+    submit_start_group: Sukurti grupę
+    submit_start_subgroup: Sukurti pogrupį
+    submit_update: Atnaujinti nustatymus
+    messages:
+      group_created: Grupė sukurta
+      group_updated: Grupė atnaujinta
+      logo_removed: Logotipas pašalintas
+      cover_photo_removed: Viršelio nuotrauka pašalinta
+  group_export_modal:
+    title: Eksportuoti grupės duomenis
+    body: |
+      <p>
+        Savo grupės duomenų kopiją gali atsisiųsti bet kada.
+        <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Sužinok daugiau.</a>
+      </p>
+      <p>
+        Tai užtrunka kelias minutes, priklausomai nuo grupės dydžio.
+        Kai failas bus paruoštas, gausi el. laišką su nuoroda jam atsisiųsti.
+      </p>
+    submit: Pradėti eksportavimą
+    flash: Grupės duomenų eksportavimas pradėtas
+  membership_requests_card:
+    heading: Prašymai prisijungti
+    manage_requests: Tvarkyti prašymus
+    manage_requests_with_count: Tvarkyti prašymus (%{count})
+  membership_requests_page:
+    heading: Prašymai prisijungti
+    approve: Patvirtinti
+    decline: Atmesti
+    decline_request: Atmesti prašymą prisijungti
+    decline_reason: Atmetimo priežastis
+    decline_help: Atmetus tavo priežastis išsiunčiama el. paštu ir galima pateikti naują prašymą. Ignoravus prašymas uždaromas nepranešant.
+    ignore: Ignoruoti
+    no_pending_requests: Šiuo metu nėra laukiančių prašymų prisijungti prie šios grupės.
+    no_previous_requests: Šiuo metu nėra ankstesnių prašymų prisijungti prie šios grupės.
+    previous_requests: Ankstesni prašymai
+    previous_request_response: "%{response} – %{responder} "
+    messages:
+      request_approved_success: Prašymas prisijungti patvirtintas
+      request_declined_success: Prašymas prisijungti atmestas
+      request_ignored_success: Prašymas prisijungti ignoruotas
+  invitation_form:
+    group_url: Grupės URL
+    reusable_invitation_link: Daugkartinė kvietimo nuoroda
+    error: Nepavyko nukopijuoti į iškarpinę
+    aria_label: Kvietimo forma
+    invite_people: Pakviesti žmones
+    invite_guests: Pakviesti svečius
+    notify_people: Pranešti žmonėms
+    invite_people_to_group: Pakviesti į %{name}
+    group: Grupė
+    group_placeholder: Pasirink grupę
+    shareable_link: Bendrinama nuoroda
+    share_group: Pasidalink grupe
+    copy_link: Kopijuoti
+    copy_to_clipboard: Kopijuoti į iškarpinę
+    email_addresses: El. pašto adresai
+    already_chatting_somewhere: Jau susirašinėjate kitur?
+    to_stop_people_reset_the_link: Kad žmonės nebegalėtų prisijungti per šią nuorodą, spustelėk „Atnaujinti nuorodą“. Dabartinė nuoroda nebeveiks ir bus sukurta nauja.
+    try_the_shareable_link_instead: Vietoj to pabandyk naudoti bendrinamą nuorodą.
+    enter_emails_of_people_to_invite: Įvesk žmonių, kuriuos nori pakviesti į grupę, el. pašto adresus. Jei turi sąrašą, tiesiog nukopijuok ir įklijuok visus iš karto.
+    email_addresses_placeholder: pvz., helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
+    secret_group_url_explanation: Tai tavo grupės adresas. Grupę matys tik pakviesti nariai.
+    shareable_invitation_explanation: Bet kas, turintis šią nuorodą, gali iškart prisijungti prie tavo grupės.
+    invite_link: Kvietimo nuoroda
+    include_intro_message: Pridėti įžanginę žinutę
+    shareable_invitation_message_label: Žinutė, kurią gali nukopijuoti į el. laišką ar pokalbį
+    members_used: "%{used} iš %{max} narių"
+    shareable_invitation_message: |-
+      Sukūriau %{groupName} platformoje %{site_name}, kad galėtume kartu diskutuoti ir priimti sprendimus. Prisijunk per šią nuorodą:
+      %{link}
+    trial_shareable_invitation_message: |-
+      Pradėjau %{site_name} bandomąjį laikotarpį grupei %{groupName}. Tai įrankis, padedantis grupėms kartu priimti sprendimus ir kaupti jų istoriją. Prisijunk čia:
+      %{link}
+    trial_shareable_link_note: Nukopijuok kvietimo nuorodą ir išsiųsk ją el. paštu ar pokalbyje, kad pakviestum žmonių į savo grupę. <a href="%{upgradeUrl}">Atnaujink planą</a>, kad galėtum siųsti kvietimus el. paštu.
+    shareable_link_to_join_group: Bendrinama nuoroda prisijungti prie grupės
+    shareable_link_reset: Bendrinama nuoroda atnaujinta. Ankstesnė nuoroda nebeveiks.
+    reset_the_link: Atnaujinti nuorodą
+    email_explanation: Arba žemiau įvesk el. pašto adresus ir išsiųsk kvietimus el. paštu.
+    add_custom_message: 'Paversk kvietimą asmeniškesniu – '
+    add_custom_message_link: pridėk savo žinutę.
+    custom_message: Asmeninė žinutė
+    custom_message_placeholder: Įvesk asmeninę žinutę, kuri bus pridėta prie kvietimo.
+    add_members: Pridėti narius
+    from_parent_group: iš %{name}.
+    send: Siųsti
+    done: Atlikta
+    messages:
+      invitation_sent: Kvietimas išsiųstas.
+      invitations_sent: 'Išsiųsta kvietimų: %{count}.'
+      no_invitations: Oi! Patikrink, ar el. pašto adresas teisingas, ir bandyk dar kartą.
+      max_invitations: Jei nori išsiųsti daugiau nei 100 kvietimų, naudok komandos nuorodą.
+  memberships_page:
+    members: Nariai
+    name_label: Vardas
+    coordinator_label: Administratorius
+    remove_member_label: Pašalinti
+    fragment_placeholder: Filtruok naudotojus pagal vardą arba naudotojo vardą...
+    only_one_admin: Šioje grupėje yra tik vienas administratorius. Rekomenduojama paskirti dar bent vieną narį administratoriumi.
+    messages:
+      remove_member_success: 'Pašalinta: %{name}'
+      make_admin_success: "%{name} dabar yra administratorius"
+      remove_admin_success: "%{name} nebėra administratorius"
+    remove_admin_from_self:
+      question: Ar tikrai nebenori būti administratoriumi?
+  membership_remove_modal:
+    invitation:
+      title: Atšaukti kvietimą
+      message: Ar tikrai nori atšaukti kvietimą %{name}?
+      flash: Kvietimas atšauktas
+      submit: Atšaukti kvietimą
+    membership:
+      title: Pašalinti narį
+      message: Ar tikrai nori pašalinti %{name}?
+      impact_for_subgroup: Tai panaikins prieigą prie pogrupio (įskaitant gijas ir apklausas), bet asmuo liks pagrindinės grupės nariu.
+      impact_for_group: Tai panaikins prieigą prie grupės (įskaitant gijas ir apklausas) ir visų pogrupių.
+      flash: Narys pašalintas
+      submit: Pašalinti narį
+  memberships_panel:
+    add_coordinator: Paskirti administratoriumi
+    remove_coordinator: Pašalinti administratoriaus teises
+  membership_form:
+    modal_title:
+      group: Nustatyti pareigas
+    title_helptext:
+      group: Šios pareigos bus rodomos šalia %{name} vardo šioje grupėje. Taip kiti žinos asmens vaidmenį.
+    title_label: pareigos
+    title_placeholder: Pvz., „Administratorius“ arba „Moderatorius“
+    updated: Nario pareigos atnaujintos
+    weight_label: Balso svoris
+  user_name_modal:
+    user_name_updated: Naudotojo vardas atnaujintas
+    set_user_name: Nustatyti naudotojo vardą
+  user_page:
+    contact_user: Susisiekti su %{name}
+    activity: Veikla
+    activity_count: 'Nėra naujos veiklos | 1 naujas įrašas | Nauji įrašai: %{count}'
+    recent_activity: Naujausia veikla
+    no_recent_activity: Nėra naujos veiklos
+    direct_threads: Tiesioginės gijos
+    direct_threads_subtitle: Privačios gijos
+    threads_subtitle: Diskusijos ir tiesioginės gijos
+    threads_count: Nėra gijų | 1 gija | %{count} gijų
+    no_threads: Nėra rodomų gijų.
+    no_matching_threads: Nėra gijų, atitinkančių šiuos filtrus.
+    no_direct_threads_with_user: Dar nėra tiesioginių gijų su %{name}.
+    polls_subtitle: Apklausos ir pasiūlymai
+    polls_count: Nėra apklausų | 1 apklausa | %{count} apklausų
+    groups_count: Nėra grupių | 1 grupė | %{count} grupių
+    no_groups: Nėra rodomų grupių.
+    location_field: 'Vieta: %{value}'
+    locale_field: 'Kalba: %{value}'
+    online_field: 'Prisijungta: %{value}'
+    invited: Pakviesta %{value}
+    message_user: Rašyti %{name}
+  contact_request_form:
+    modal_title: Siųsti el. laišką %{name}
+    message_placeholder: Prisistatyk ir parašyk, kodėl nori susisiekti.
+    helptext: "%{name} gaus el. laišką su tavo vardu, el. pašto adresu ir žinute"
+    email_sent: El. laiškas išsiųstas %{name}
+  profile_page:
+    translate_content_automatically: Automatiškai versti turinį į mano kalbą
+    autodetect_time_zone: Automatiškai nustatyti laiko juostą
+    account_is_bot: Tai roboto paskyra
+    bot_account_warning: Roboto paskyros nebus kviečiamos balsuoti apklausose ar dalyvauti diskusijose
+    incomplete_profile: Neužpildytas profilis!
+    set_your_profile_picture: Nustatyk profilio nuotrauką
+    messages:
+      updated: Profilis atnaujintas
+      picture_changed: Profilio nuotrauka atnaujinta
+      password_changed: Slaptažodis atnaujintas
+      deactivated: Paskyra deaktyvuota
+    deactivated_user: Deaktyvuotas naudotojas
+    deleted_account: Ištrinta paskyra
+    date_time_pref_label: Datos ir laiko formatas
+    merge_accounts: Sujungti paskyras
+    change_picture_link: Keisti nuotrauką
+    change_password_link: Atkurti slaptažodį
+    delete_account: Visam laikui ištrinti paskyrą
+    delete_user_link: Ištrinti paskyrą
+    profile: Profilis
+    edit_profile: Redaguoti profilį
+    picture_label: Nuotrauka
+    name_label: Vardas
+    username_label: Naudotojo vardas
+    username_helptext: Tik mažosios raidės ir skaičiai, daugiausia 30 simbolių
+    email_label: El. paštas
+    short_bio_label: Prisistatymas
+    locale_label: Kalba
+    short_bio_placeholder: Prisistatyk – paminėk savo patirties sritis, dominančias temas ir susijusias organizacijas
+    locale_placeholder: Pasirink norimą kalbą
+    translations_are_made_by_machine: Vertimai atlikti automatiškai. Jei žodis netikslus ar neaiškus, parašyk į %{email} ir mes jį pataisysime.
+    location_label: Vieta
+    location_placeholder: Kur esi?
+    update_profile: Atnaujinti profilį
+    deactivate_account: Išjungti paskyrą
+    deactivate_account_subtitle: Sustabdyk laiškus ir atšauk narystes. Profilis liks, todėl ankstesnės diskusijos ir sprendimai nenukentės.
+    delete_account_subtitle: Visiškai ištrink savo paskyrą ir pašalink savo vardą iš ankstesnių diskusijų ir sprendimų.
+    updated_on_sign_in: Pateikia naršyklė ir atnaujinama prisijungiant
+  text_editor:
+    x_of_y_characters: "%{x} / %{y} simbolių"
+    select_text_to_link: Pažymėk tekstą nuorodai ir bandyk dar kartą
+    insert_link: Įterpti nuorodą
+    insert_embedded_url: Įterpti vaizdo įrašą
+  change_picture_form:
+    aria_label: Profilio nuotraukos forma
+    title: Nustatyti profilio nuotrauką
+    use_initials: Naudoti inicialus
+    use_gravatar: Naudoti Gravatar
+    use_uploaded: Įkelti naują nuotrauką
+    existing_upload: Esama nuotrauka
+    use_provider: Naudoti %{provider} nuotrauką
+  change_password_form:
+    set_password_title: Nustatyk slaptažodį
+    set_password_helptext: Įvesk slaptažodį – mažiausiai 8 simboliai
+    set_password: Nustatyti slaptažodį
+    password_changed: Tavo slaptažodis atnaujintas
+  passkey_settings:
+    title: Prieigos raktai
+    helptext: Prieigos raktai leidžia prisijungti su įrenginiu neįvedant el. pašto adreso ar slaptažodžio
+    none: Dar nepridėjai prieigos rakto
+    name: Prieigos rakto pavadinimas
+    name_placeholder: Pavyzdžiui, Darbo kompiuteris
+    add: Pridėti prieigos raktą
+    added: Prieigos raktas pridėtas
+    created_at: Pridėta %{date}
+    remove_named: Pašalinti %{name}
+    remove_confirm: Pašalinti prieigos raktą „%{name}“?
+    removed: Prieigos raktas pašalintas
+    remove_failed: Nepavyko pašalinti prieigos rakto
+  set_password_prompt:
+    title: Nustatyti slaptažodį?
+    helptext: Kitą kartą galėsi prisijungti slaptažodžiu ir nereikės laukti el. laiško su nuoroda.
+    no_thanks: Ne, ačiū
+  credential_prompt:
+    title: Pridėk kitą prisijungimo būdą
+    helptext: Pridėk prieigos raktą arba nustatyk slaptažodį, kad nereikėtų laukti kodo el. paštu
+    passkey_description: Prieigos raktas leidžia greitai prisijungti įrenginio piršto atspaudu, veidu arba ekrano užraktu
+    add_passkey: Pridėti prieigos raktą
+    set_password: Nustatyti slaptažodį
+    set_new_password: Nustatyti naują slaptažodį
+    not_now: Ne dabar
+  account_completion:
+    complete_your_account: Užbaik paskyros kūrimą
+    continue: Tęsti
+  deactivation_modal:
+    introduction: 'Kai ištrinsi savo paskyrą:'
+    deactivate_introduction: 'Kai deaktyvuosi savo paskyrą:'
+    you_will_be_deactivated: Tavo paskyra bus pažymėta kaip deaktyvuota. Tavo el. pašto adresas ir asmens duomenys išliks. Jei norėsi, vėliau galėsi paskyrą vėl aktyvuoti.
+    name_not_removed: Tavo paskelbti komentarai, balsai, pasiūlymai ir diskusijos išliks, kad nebūtų keičiama istorija.
+    you_will_be_deleted: Tavo paskyra, įskaitant vardą, el. pašto adresą, profilio nuotrauką ir kitus asmens duomenis, bus ištrinta iš mūsų sistemų.
+    name_removed: Tavo paskelbti komentarai, balsai, pasiūlymai ir diskusijos išliks, bet tavo vardas ir profilis iš jų bus pašalinti.
+    no_longer_group_member: Nebebūsi nė vienos grupės narių sąraše.
+    no_emails: Nebegausi pranešimų el. paštu.
+    submit_delete: Ištrinti mano paskyrą dabar
+    submit_deactivate: Deaktyvuoti mano paskyrą dabar
+  email_settings_page:
+    monday: Pirmadienis
+    tuesday: Antradienis
+    wednesday: Trečiadienis
+    thursday: Ketvirtadienis
+    friday: Penktadienis
+    saturday: Šeštadienis
+    sunday: Sekmadienis
+    every_day: Kasdien
+    every_second_day: Kas antrą dieną
+    never: Niekada
+    header: Pranešimų nustatymai
+    group_notifications: Grupių pranešimai
+    group_notifications_description: Keisk savo grupių veiklos lygį ir pranešimų kanalą
+    choose_email_and_push_updates: Pasirink atskirus el. pašto ir mobiliuosius nustatymus
+    send_email: Siųsti el. laišką
+    account_deactivated: Tavo paskyra deaktyvuota. Nebegausi jokių el. laiškų.
+    deactivate_header: Sustabdyti visus el. laiškus visam laikui
+    deactivate_description: Jei daugiau niekada nenori gauti el. laiškų iš mūsų, gali deaktyvuoti savo paskyrą.
+    email_newsletter: "„Loomio“ naujienlaiškis"
+    email_catch_up_day: Apžvalgos el. laiškas
+    daily_summary_description: Pasirink, kada nori gauti apžvalgos el. laišką. Jame pateikiama visa nauja veikla, kurios dar nematei. Tai geras būdas neatsilikti, jei nesilankai čia reguliariai.
+    digest_email: Santraukos el. laiškas
+    digest_email_description: Pasirink, kada gauti nematytų pranešimų ir neskaitytos veiklos santrauką
+    catch_up_email: Apžvalgos el. laiškas
+    catch_up_email_description: Pasirink, kada gauti nematytų pranešimų ir neskaitytos veiklos apžvalgą
+    announcement_label: Skelbimai
+    announcement_description: Gausi el. laišką apie visą turinį, kurį paskelbė žmonės tavo grupėse
+    mentioned_label: Paminėjimai ir atsakymai
+    mentioned_description: Kai kas nors tave {'@'}pamini komentare, gausi pranešimą el. paštu
+    update_settings: Išsaugoti pakeitimus
+    specific_groups: Konkrečių grupių nustatymai
+    default_settings:
+      loud_description: Kai prisijungsi prie naujos grupės, gausi el. laišką <strong>kaskart esant naujai veiklai</strong>.
+      normal_description: Kai prisijungsi prie naujos grupės, gausi el. laiškus apie <strong>naujas gijas ir pasiūlymus</strong>.
+      quiet_description: Kai prisijungsi prie naujos grupės, <strong>negausi el. laiškų apie veiklą</strong>.
+    edit: Redaguoti
+    messages:
+      updated: El. pašto nustatymai atnaujinti
+    learn_more: Sužinok daugiau apie el. pašto nustatymus...
+  thread_preview:
+    replies_count: 'Atsakymai: %{count}'
+    items_count: 'Įrašai: %{count}'
+    unread_count: 'Neskaityta: %{count}'
+  dashboard_page:
+    dashboard: Suvestinė
+    polls_to_vote_on: Apklausos, kuriose reikia balsuoti
+    polls_to_vote_on_count: Apklausos, kuriose reikia balsuoti (%{count})
+    no_polls_to_vote_on: Nėra apklausų, kuriose tau reikėtų balsuoti
+    recent_polls: Naujausios apklausos
+    current_polls: Dabartinės apklausos
+    recent_discussions: Naujausios diskusijos
+    recent_threads: Naujausios gijos
+    no_groups:
+      show_all: Labas! Dar nepriklausai jokiai grupei.
+      show_muted: Neturi nutildytų gijų, nes nepriklausai jokiai grupei.
+    no_threads:
+      show_all: Neturi naujausių diskusijų.
+      show_proposals: Šiuo metu nėra aktyvių pasiūlymų.
+      show_muted: Neturi nutildytų gijų.
+    view_recent: Peržiūrėti visas naujausias diskusijas?
+    mark_as_read: Pažymėti kaip skaitytą
+    dismiss: Uždaryti
+    discussion_marked_as_read: Diskusija pažymėta kaip perskaityta
+    discussion_marked_as_unread: Diskusija pažymėta kaip neperskaityta
+    explain_mute:
+      title: Dar nenutildei nė vienos gijos.
+      explanation_html: |
+        Nutildymas leidžia paslėpti ar pritildyti gijas, kurios tavęs nedomina.
+        Nutildžius giją, jos nematysi skiltyse <strong>Naujausi</strong> ar <strong>Neperskaityti</strong> ir negausi pranešimų apie veiklą toje gijoje, pavyzdžiui, pasiūlymus.
+        Pranešimą gausi tik tada, jei kas nors <strong>{'@'}paminės</strong> tavo vardą.
+      instructions: Norint nutildyti giją, užvesk ant jos pelę ir spustelėk nutildymo piktogramą.
+      see_muted_html: Kad pamatytum nutildytas gijas, spustelėk <strong>„Nutildytos“</strong>. Nutildymą atšauksi užvedus pelę ir spustelėjus tą pačią piktogramą.
+    filtering:
+      filter_threads: Filtruoti gijas
+      filter_threads_aria_label: Filtruoti gijas
+      dropdown_heading: Filtruoti suvestinę
+      all: Naujausios diskusijos
+      all_aria_label: Šiuo metu rodomos naujausios gijos
+      all_description: Rodyti naujausias gijas
+      proposals: Pasiūlymai
+      proposals_aria_label: Šiuo metu rodomos gijos su aktyviais pasiūlymais
+      proposals_description: Rodyti tik gijas su aktyviais pasiūlymais
+      muted: Nutildytos gijos
+      muted_aria_label: Šiuo metu rodomos nutildytos gijos
+      muted_description: Rodyti tik nutildytas gijas
+    thread_preview:
+      you_voted: 'Balsavai: %{position}'
+    threads_from:
+      group: Gijos iš
+      pinned: Prisegtos gijos
+      proposals: Gijos su aktyviais sprendimais
+      starred: Pažymėtos gijos
+      today: Šiandien
+      yesterday: Vakar
+      thisweek: Šią savaitę
+      thismonth: Šį mėnesį
+      older: Senesnės nei mėnuo
+  threads_page:
+    no_direct_discussions: Neturi tiesioginių diskusijų
+    no_direct_discussions_title: Neturi tiesioginių diskusijų
+    no_direct_discussions_helptext: Tiesioginės diskusijos skirtos susisiekti su kitu naudotoju tiesiogiai, nepriskiriant diskusijos grupei.
+  inbox_page:
+    no_discussions: Puiku, perskaitei visas diskusijas gautuosiuose.
+    unread_threads: Neperskaitytos gijos
+    unread_discussions: Neperskaitytos diskusijos
+    view_more: Rodyti daugiau
+    recent_activity_notice: Rodomos tik gijos, kuriose buvo veiklos per pastarąsias 6 savaites.
+    no_groups:
+      explanation: Neturi neperskaitytų diskusijų, nes nepriklausai nė vienai grupei.
+      start: Pradėti
+      or: arba
+      join_group: <a href="/explore">prisijunk</a> prie grupės, kad matytum gijas.
+  discussion:
+    invite_only: Tik su pakvietimu
+    direct: Tiesioginė
+    max_threads_reached: |
+      <p>Išnaudojai visas %{maxThreads} šiai grupei skirtas gijas.</p>
+      <p>Kitas žingsnis – <a href="%{upgradeUrl}" target="_blank">pasirink planą</a>, kad galėtum toliau bendradarbiauti Loomio.</p>
+    subscription_canceled: |
+      <p>Tavo prenumerata neaktyvi.</p>
+      <p><a href="%{upgradeUrl}" target="_blank">Atnaujink planą</a>, kad galėtum toliau naudotis Loomio.</p>
+    activity: Veikla
+    activity_placeholder: Veiklos dar nėra
+    load_previous: Įkelti ankstesnę veiklą
+    started_by: Pradėjo <strong>%{name}</strong>
+    pin:
+      pinned: Diskusija prisegta
+      unpinned: Diskusija atsegta
+    volume:
+      mute_message: Diskusija nutildyta
+      unmute_message: Diskusija nebetildoma
+    locked:
+      unlocked: Gija atrakinta
+      locked: Gija užrakinta
+  discussion_last_seen_by:
+    title: Matė
+    thread_engagement: Įsitraukimas į giją
+    no_one: To dar niekas nematė
+    disabled_anonymous_polls: Peržiūrų istorija išjungta, nes gijoje yra anoniminių apklausų
+  activity_card:
+    count_responses: 'Atsakymų: %{count}'
+    event_pinned: Pridėta prie diskusijos laiko juostos
+    event_unpinned: Pašalinta iš diskusijos laiko juostos
+    beginning: Pradžia
+    end: Pabaiga
+    unread: Neskaityta (%{count})
+    latest: Naujausi
+    context: Kontekstas
+    chronological: Chronologinė
+    nested: Įdėtinė
+    attachment_display:
+      aria_label: 'Prisegtas failas:'
+      image_alt: Prisegtas paveikslėlis
+    n_previous: Įkelti ankstesnius atsakymus (%{count})
+    n_more: Įkelti atsakymus (%{count})
+    add_comment: Pridėti komentarą
+    add_poll: Pridėti apklausą
+    add_outcome: Pridėti išvadą
+    comment: Komentuoti
+    facilitate: Fasilituoti
+    start_decision: Pradėti sprendimą
+    start_a_vote: Pradėti balsavimą
+  thread_group:
+    aria_label: Grupės pavadinimas
+  discussion_context:
+    current_poll_type_banner: Dabartinė %{pollType}
+    seen_by_count: Matė %{count}
+    count_notified: 'Pranešta: %{count}'
+    start_a_vote: Pradėti balsavimą
+  pin_discussion_modal:
+    helptext: Prisegtos diskusijos visada rodomos grupės diskusijų sąrašo viršuje.
+  thread_arrangement_form:
+    only_admins_can_add_attachments: Priedus gali pridėti tik administratoriai
+    edit: Redaguoti išdėstymą
+    title: Gijos išdėstymas
+    layout: Išdėstymas
+    for_everyone: Tai pakeis išdėstymą visiems, ne tik tau.
+    sorting: Pirmiausia seniausi ar naujausi?
+    latest: Naujausi
+    latest_description: Pirmiausia skaityk naujausius įrašus
+    earliest: Seniausi
+    earliest_description: Pirmiausia perskaityk senesnius komentarus, tada naujesnius
+    replies: Kaip rodyti atsakymus?
+    items: Kaip rodyti įrašus
+    linear: Paprastas sąrašas
+    nested: Įdėtinis
+    timeline: Laiko juosta
+    timeline_description: Įrašai paskelbimo tvarka
+    threaded: Sugrupuoti atsakymai
+    threaded_description: Atsakymai sugrupuoti po įrašais, į kuriuos atsakoma
+    linear_description: Įrašai išdėstyti eilės tvarka, vienas po kito.
+    nested_once: Įdėtiniai atsakymai – tik pirmas lygis
+    nested_once_description: Atitraukti atsakymus po pradiniu komentaru
+    nested_twice: Du įdėtinių atsakymų lygiai
+    nested_twice_description: Atitraukti atsakymus ne daugiau kaip du kartus.
+    changing_nesting_is_slow: Įdėjimo pakeitimams pritaikyti gali prireikti poros minučių.
+    allow_concurrent_polls: Leisti kelias apklausas vienu metu
+    allow_multiple_polls: Leisti kelias apklausas tuo pačiu metu
+    only_one_poll_at_a_time: Tik po vieną apklausą vienu metu
+    allow_concurrent_polls_description: Leisti, kad vienu metu vyktų daugiau nei viena apklausa
+    allow_comments: Leisti komentarus
+    allow_comments_description: Leisti dalyviams rašyti komentarus šioje gijoje
+    comment_length_max: Komentaro ilgio riba
+    comment_length_max_help: Palik tuščią, jei ribos nenori
+    comment_length_max_description: Skatink glaustus komentarus – nustatyk didžiausią ilgį
+    comment_length_max_hint: Didžiausias simbolių skaičius komentare. Palik tuščią, jei ribos nėra.
+    allow_reactions: Leisti reakcijas
+    allow_reactions_description: Leisti dalyviams pridėti jaustukų reakcijas
+    topic_settings: Temos nustatymai
+    thread_settings: Gijos nustatymai
+  delete_discussion_form:
+    body: Ar tikrai nori ištrinti šią giją?
+    body_with_deletion: Ši gija bus iškart paslėpta ir visam laikui ištrinta po %{days} d.
+    body_reversible: Ši gija bus iškart paslėpta. Jos duomenys nėra automatiškai ištrinami visam laikui ir juos gali atkurti svetainės administratorius.
+    discussion_deleted: Diskusija ištrinta
+    deleted_after_grace_period: Gija pašalinta. Ji bus visam laikui ištrinta po %{days} d.
+    removed: Gija pašalinta. Jos duomenys nėra automatiškai ištrinami visam laikui ir juos gali atkurti svetainės administratorius
+  move_discussion_form:
+    title: Perkelti diskusiją į kitą grupę
+    body: Paskirties grupė
+    confirm: Perkelti diskusiją
+    confirm_change_to_private: "%{groupName} yra atvira grupė. Jei tęsi, ši diskusija taps vieša."
+    move_thread_title: Perkelti giją
+    members_losing_access: 'Žmonės, kurie prarastų leidimą dalyvauti: %{count}'
+    keep_members_as_guests: Palikti šiuos žmones kaip šios gijos svečius
+    guest_access_unavailable: Šiam perkėlimui svečio prieigos suteikti negalima
+    access_preview_error: Nepavyko patikrinti, kas prarastų leidimą dalyvauti
+    destination: Paskirtis
+    direct_thread: Tiesioginė gija
+    direct_thread_hint: Visi dalyvavusieji išsaugos prieigą. Tu ir gijos kūrėjas būsite gijos administratoriai.
+    direct_thread_anonymous_poll: Gijų su anoniminėmis apklausomis negalima paversti tiesioginėmis gijomis, nes tai galėtų atskleisti, kas balsavo
+    messages:
+      success: Diskusija perkelta į %{name}
+  delete_comment_dialog:
+    title: Ištrinti komentarą
+    question: Šis komentaras bus ištrintas visam laikui. Jei tęsi, jo atkurti nepavyks.
+  contact_message_form:
+    alt_title: Susisiekti su Loomio pagalba
+    need_message: Įrašyk žinutę, kad galėtume tau padėti :-)
+    respond_asap: Parašyk žinutę Loomio komandai ir mes atsakysime kuo greičiau.
+    happy_to_help_with: Mielai padėsime dėl pardavimo klausimų, pagalbos užklausų, funkcijų pasiūlymų, klaidų pranešimų ar kitų sunkumų.
+    title: Labas! Kuo galime padėti?
+    contact_us_email: 'Taip pat gali parašyti mums el. paštu: <a href="mailto:%{email}">%{email}</a>'
+    contact_us: Susisiek su mumis
+    name_label: Tavo vardas
+    name_placeholder: Įvesk savo vardą...
+    subject_label: Tema
+    subject_placeholder: 'Pvz.: Nepavyksta prisijungti arba Funkcijos pasiūlymas'
+    email_label: Tavo el. pašto adresas
+    email_placeholder: Įvesk savo el. pašto adresą...
+    message_label: Tavo žinutė
+    message_placeholder: Jei prašai pagalbos, pateik kuo daugiau informacijos.
+    send_message: Siųsti žinutę
+    new_contact_message: Ačiū, kad susisiekei – netrukus atsakysime.
+    consent_message: |
+      Susisiekus su mumis, sutinki, kad prireikus mūsų darbuotojai galėtų peržiūrėti tavo paskyrą. <br />
+      Mūsų pagalbos komanda kalba angliškai ir prireikus išvers tavo žinutę naudodama „Google Translate“. <br />
+      Stengiamės atsakyti į visas žinutes per 24 valandas.
+    success: Ačiū už žinutę, %{name}. Netrukus susisieksime.
+    success_via_email: Ačiū už žinutę, %{name}. Atsakysime el. paštu per 24 valandas.
+  explore_page:
+    header: Naršyti grupes
+    search_placeholder: Ieškoti viešų grupių
+    single_search_result: 1 vieša grupė pagal <strong>%{searchTerm}:</strong>
+    multiple_search_results: Viešos grupės (%{resultCount}) pagal <strong>%{searchTerm}:</strong>
+    no_results_found: "<strong>Nerandi ieškomos grupės?</strong> Jei grupės privatumas nustatytas kaip „slapta“, ji čia nebus rodoma."
+    order_by: Rikiuoti pagal
+    most_members: Daugiausia narių
+    least_members: Mažiausiai narių
+    newest: Naujausios
+    oldest: Seniausios
+  global:
+    messages:
+      app_update: Išleista nauja „Loomio“ versija. Atnaujink puslapį.
+      reload: Atnaujinti
+  poll_receipts_page:
+    no_receipts: Ši anoniminė apklausa buvo uždaryta dar prieš atsirandant tikrinimo funkcijai, todėl jos patikrinti negalima.
+    participation_records_explanation: Čia rodoma, kas turėjo teisę balsuoti ir ar balsavo. Kaip kas balsavo, nerodoma.
+    participation_status_requires_min_votes: Čia rodoma, kas turėjo teisę balsuoti. Ar konkretus žmogus balsavo, rodoma tik tada, kai balsuoja bent %{count} žmonės.
+    see_votes_if_quorum_reached: Jei apklausa uždaryta ir pasiektas kvorumas, matysi, kas balsavo
+    voter_name: Vardas
+    voter_email: El. paštas
+    email_addresses_only_for_group_admins: El. pašto adresai rodomi tik grupės administratoriams
+    vote_cast: Balsas pateiktas
+    voted: Balsavo
+    not_voted: Nebalsavo
+    member_since: Narys nuo
+    invited_by: Pakvietė
+    invited_on: Pakvietimo data
+  decision_tools_card:
+    choose_type: Pasirink apklausos tipą
+    title: Moderavimas
+    recommended: Rekomenduojama
+    question_title: Klausimų ratas
+    advice_title: Patarimas
+    consent_title: Sutikimas
+    consensus_title: Konsensusas
+    proposal_title: Pasiūlymas
+    count_title: Registracija
+    check_title: Nuomonių patikra
+    poll_title: Apklausa
+    meeting: Susitikimas
+    score_title: Vertinimo apklausa
+    dot_vote_title: Taškų skirstymas
+    meeting_title: Laiko apklausa
+    ranked_choice_title: Reitingavimas
+    stv_title: STV rinkimai
+    majority_title: Dauguma
+    gradients_of_agreement_title: Pritarimo skalė
+  poll_option_form:
+    thumb_up: Nykštys aukštyn
+    thumb_down: Nykštys žemyn
+    thumb_sideways: Nykštys į šoną
+    hand_up: Pakelta ranka
+    edit_option: Redaguoti parinktį
+    option_name: Parinkties pavadinimas
+    option_name_hint: Trumpas šios parinkties pavadinimas
+    option_name_validation: Geriausia pavadinimą palikti trumpą, o detales įrašyti į lauką „Reikšmė“
+    icon: Piktograma
+    meaning: Reikšmė
+    please_select_an_icon: Pasirink piktogramą
+    meaning_hint: Sakinys ar du, paaiškinantys šios parinkties pasirinkimo reikšmę. Nebūtina
+    prompt: Priežasties raginimas
+    prompt_hint: Klausimas, skatinantis balsuotojus pagrįsti arba permąstyti savo pasirinkimą. Nebūtina
+    of: iš
+    at_least: Bent
+    no_more_than: Ne daugiau kaip
+    vote_share_requirement: Balsų dalies reikalavimas
+    for_the_proposal_to_pass: Kad pasiūlymas būtų priimtas, ši parinktis turi gauti…
+    for_the_poll_to_be_valid: Kad %{poll_type} galiotų, ši parinktis turi gauti…
+    votes_cast: Atiduoti balsai
+    points_cast: Skirti taškai
+    eligible_voters: Turintys teisę balsuoti
+    eligible_vote_weight: Galimas balso svoris
+    vote_weight_cast: Atiduotas balso svoris
+    name_gte_eligible_vote_weight: "%{name} reikia bent %{percent}% galimo balso svorio"
+    name_lte_eligible_vote_weight: "%{name} negali viršyti %{percent}% galimo balso svorio"
+    name_gte_vote_weight_cast: "%{name} reikia bent %{percent}% atiduoto balso svorio"
+    name_lte_vote_weight_cast: "%{name} negali viršyti %{percent}% atiduoto balso svorio"
+    total_assigned_vote_weight: Bendras priskirtas balso svoris
+    weighted_votes_cast: Atiduoti svertiniai balsai
+    name_gte_assigned_vote_weight: "%{name} reikia bent %{percent}% viso priskirto balso svorio"
+    name_lte_assigned_vote_weight: "%{name} negali viršyti %{percent}% viso priskirto balso svorio"
+    name_gte_weighted_votes_cast: "%{name} reikia bent %{percent}% atiduotų svertinių balsų"
+    name_lte_weighted_votes_cast: "%{name} negali viršyti %{percent}% atiduotų svertinių balsų"
+    gte_score_percent: Reikia bent %{percent}% atiduotų balsų
+    gte_voter_percent: Reikia bent %{percent}% balsavimo teisę turinčių balsuotojų
+    lte_score_percent: Negali viršyti %{percent}% atiduotų balsų
+    lte_voter_percent: Negali viršyti %{percent}% balsavimo teisę turinčių balsuotojų
+    name_gte_score_percent: "%{name} reikia bent %{percent}% atiduotų balsų"
+    name_gte_voter_percent: "%{name} reikia bent %{percent}% balsavimo teisę turinčių balsuotojų"
+    name_lte_score_percent: "%{name} negali viršyti %{percent}% atiduotų balsų"
+    name_lte_voter_percent: "%{name} negali viršyti %{percent}% balsavimo teisę turinčių balsuotojų"
+  poll_common:
+    weighted_votes: Svertiniai balsai
+    weighted_points: Svertiniai taškai
+    pct_of_weighted_votes: "% svertinių balsų"
+    pct_of_eligible_vote_weight: "% galimo balso svorio"
+    pct_of_vote_weight_cast: "% atiduoto balso svorio"
+    pct_of_assigned_vote_weight: "% priskirto balso svorio"
+    pct_of_weighted_points: "% svertinių taškų"
+    weighted_mean: Svertinis vidurkis
+    your_vote_is_requested: Prašoma tavo balso
+    superseded: Pakeista
+    outdated: Pasenusi
+    need_help_with_templates: Reikia pagalbos kuriant savo sprendimų šablonus?
+    categorize_poll_templates: Grupuoti apklausų šablonus
+    show_all_templates_in_one_list: Rodyti visus šablonus viename sąraše
+    advice_process: Patarimų procesas
+    consent_process: Sutikimo procesas
+    consensus_process: Konsensuso procesas
+    question_round: Klausimų ratas
+    edit_template: Redaguoti šabloną
+    proposal: Pasiūlymas
+    run_process: Pradėti procesą
+    proposal_templates: Pasiūlymų šablonai
+    custom: Pasirinktinis
+    custom_process: Pasirinktinis procesas
+    custom_poll: Pasirinktinė apklausa
+    delete_poll: Ištrinti apklausą
+    export_blt: Eksportuoti biuletenius (BLT)
+    select_count_options: Pasirink %{count} parinktis
+    select_minimum_to_maximum_options: Pasirink nuo %{minimum} iki %{maximum} parinkčių
+    write_your_response: Parašyk savo atsakymą
+    rank_at_least_one_candidate: Reitinguok bent vieną kandidatą
+    check_scores: Patikrink balus
+    check_allocation: Patikrink taškų paskirstymą
+    reduce_allocation_by_points: Sumažink paskirstymą %{count} tašku | Sumažink paskirstymą %{count} taškais
+    custom_poll_types: Tinkinti apklausų tipai
+    hidden_poll_templates: Paslėpti apklausų šablonai
+    these_are_templates: Tai tavo grupės pasiūlymų ir apklausų šablonai.
+    example_templates: Šablonų pavyzdžiai
+    example_poll_templates: Apklausų šablonų pavyzdžiai
+    browse_example_templates: Naršyti šablonų pavyzdžius
+    browse_example_templates_hint: Sukurk naują tuščią apklausos šabloną arba pradėk nuo pavyzdžio.
+    browse_example_use_hint: Spustelėk šablono pavadinimą, kad <b>pradėtum apklausą</b>.
+    browse_example_fork_hint: "<b>Spustelėk šakojimo piktogramą</b>, kad sukurtum naują apklausos šabloną pagal šį pavyzdį."
+    browse_example_make_a_copy_hint: "<b>Spustelėk kopijavimo piktogramą</b>, kad sukurtum naują apklausos šabloną pagal šį pavyzdį"
+    browse_unsure_help: Nežinai, kaip naudoti apklausų šablonus?
+    all_templates_hidden: Visi šablonai paslėpti
+    new_poll_template_title: Naujas apklausos šablonas
+    new_template_from_blank: Naujas tuščias šablonas
+    new_template_from_blank_subtitle: Sukurk naują šabloną pagal savo organizacijos procesą
+    blank: Naujas
+    blank_subtitle: Sukurk naują apklausos šabloną konkrečiam procesui
+    poll_template: Apklausos šablonas
+    poll_template_saved: Apklausos šablonas išsaugotas
+    reuse_voting_options_and_settings: Šablonai leidžia visiems tavo grupėje pakartotinai naudoti balsavimo parinktis, paaiškinimus ir nustatymus. Prieš išsaugant peržiūrėk pavyzdžio turinį, o tada pasirink šabloną, kai pradėsi naują apklausą
+    poll_templates: Apklausų šablonai
+    start_a_poll: Pradėti apklausą
+    poll_types: Apklausų tipai
+    new_proposal_template: Naujas pasiūlymo šablonas
+    edit_proposal_template: Redaguoti pasiūlymo šabloną
+    new_poll_template: Naujas apklausos šablonas
+    edit_poll_template: Redaguoti apklausos šabloną
+    new_poll_type: Naujas apklausos tipas
+    edit_poll_type: Redaguoti apklausos tipą
+    new_custom_poll: Nauja tinkinta apklausa
+    edit_custom_poll: Redaguoti tinkintą apklausą
+    create_a_custom_poll_type: Sukurk naują apklausos tipą su tinkinta terminija ir nustatymais
+    create_a_custom_process: Sukurk naują procesą su savo terminija ir parinktimis
+    create_a_custom_poll: Sukurti apklausą su pasirinktine terminologija ir nustatymais
+    decision: Sprendimas
+    decision_templates: Sprendimų šablonai
+    remove_your_vote: Pašalinti savo balsą
+    remove_your_response: Pašalinti savo atsakymą
+    status: Būsena
+    vote_now: Balsuoti dabar
+    review_due: Laikas peržiūrėti
+    have_your_say: Išsakyk savo nuomonę
+    you_voted: Balsavai
+    your_response: Tavo atsakymas
+    change_your_response: Redaguoti atsakymą
+    please_vote: Prašau balsuoti
+    reason: Priežastis
+    response: Atsakymas
+    reason_placeholder: Trumpai paaiškink, kodėl taip balsavai, tada spustelėk „Pateikti balsą“
+    message: Žinutė
+    results: Rezultatai
+    view_all_votes: Peržiūrėti visus balsus
+    view_votes: Peržiūrėti balsus
+    current_results: Dabartiniai rezultatai
+    responses: Atsakymai
+    close_poll_type: 'Uždaryti: %{pollType}'
+    close_early: Uždaryti anksčiau
+    totals: Iš viso
+    participate: Dalyvauti
+    vote: Balsuoti
+    votes: Balsai
+    update_outcome: Atnaujinti išvadą
+    outcome: Išvada
+    outcomes: Išvados
+    statement: Pareiškimas
+    change_your_stance: Redaguoti atsakymą
+    load_more: Įkelti daugiau
+    details: Detalės
+    participant_name: Tavo vardas
+    participant_email: El. pašto adresas
+    submit_vote: Pateikti balsą
+    submit_response: Pateikti atsakymą
+    update_vote: Atnaujinti balsą
+    update_response: Atnaujinti atsakymą
+    share_poll: Dalintis apklausa
+    share_proposal: Dalintis pasiūlymu
+    share_count: Dalintis patikrinimu
+    start_poll: Pradėti sprendimą
+    publish_poll: Dalintis apklausa
+    share_outcome: Dalintis išvada
+    post_outcome: Paskelbti išvadą
+    view_all: Rodyti visus
+    save_changes: Išsaugoti
+    change_vote: Pakeisti savo balsą
+    change_response: Pakeisti savo atsakymą
+    max_score: Didžiausias balas
+    min_score: Mažiausias balas
+    too_long: Per ilga
+    edit_warning: Redaguoti rekomenduojama tik dėl nedidelių pakeitimų ar rašybos klaidų taisymo. Dėl esminių pakeitimų uždaryk šį %{pollType} ir pradėk naują.
+    no_voting: Tik diskusijai, balsavimas išjungtas
+  poll_common_attachment_form:
+    label: Priedai
+  poll_common_add_option:
+    button:
+      add_option: Pridėti kitą parinktį
+    modal:
+      title: Pridėti parinktį
+    form:
+      add_options: Pridėti parinktis
+      options_added: Pridėtos naujos parinktys
+  poll_common_card:
+    show_results: Rodyti rezultatus
+    hide_results: Slėpti rezultatus
+    do_not_hide_results: Neslėpti rezultatų
+    until_vote: Kol bus balsuota
+    until_you_vote: Kol balsuosi
+    until_poll_type_closed: Kol užsidarys %{pollType}
+    until_voting_is_closed: Kol balsavimas bus uždarytas
+    deleted: Ši apklausa ištrinta
+  discussions_panel:
+    all: Visos
+    unread: Neskaitytos (%{count})
+    locked: Užrakintos
+    unlocked: Atrakintos
+    include_subgroups_mine: "%{name} ir mano pogrupiai"
+    include_subgroups_all: "%{name} ir visi pogrupiai"
+    no_results_found: Rezultatų užklausai „%{search}“ nerasta
+    no_threads_found_that_match_your_query_or_filters: Nerasta gijų, atitinkančių tavo užklausą ar filtrus
+    no_threads_found_that_match_your_filters: Nerasta gijų, atitinkančių tavo filtrus
+    welcome_to_your_new_group: Sveiki atvykę į naują „Loomio“ grupę!
+    lets_start_a_discussion: Pradėkime diskusiją. Spustelėk „Nauja diskusija“, kad tęstum.
+    new_discussion: Nauja diskusija
+    new_thread: Nauja gija
+  members_panel:
+    edit_vote_weights: Redaguoti balsų svorius
+    vote_weights_are_defaults: Šie numatytieji balsų svoriai taikomi naujiems balsams. Pakeitimai čia neturi įtakos jau suteiktiems balsų svoriams.
+    email_rejected: El. laiškas atmestas
+    email_rejected_meaning: Šiuo adresu siųstas el. laiškas grįžo arba buvo pažymėtas kaip šlamštas. Daugiau el. laiškų šiuo adresu nebus siunčiama.
+    bot: Botas
+    no_results: Narių nerasta
+    everyone: Visi
+    all: Visi
+    sort: Rūšiuoti
+    order_label: Tvarka
+    order_by_name: Vardas
+    order_by_created: Seniausi
+    show_users_in_subgroups: Rodyti ir pogrupių naudotojus
+    order_by_created_desc: Naujausi
+    order_by_admin_desc: Administratoriai
+    delegates: Delegatai
+    loaded_of_total: "%{loaded} iš %{total}"
+    topics_loaded_of_total: "%{loaded} iš %{total}"
+    view_requests: Peržiūrėti prašymus
+    header_name: Vardas
+    header_username: Naudotojo vardas
+    header_role: Vaidmuo
+    header_invited_by: Pakvietė
+    header_invited: Pakviesta
+    header_actions: Veiksmai
+    directory: Sąrašas
+    invitations: Kvietimai
+    requests: Prašymai
+    admin: Administratorius
+    delegate: Delegatas
+    delegate_popover: Delegatas yra grupės narys, turintis balsavimo teisę
+    guest: Svečias
+    sharable_link: Bendrinama nuoroda
+    last_seen: Paskutinį kartą prisijungė %{date}
+    invited_by_name: Pakvietė %{name}
+    accepted: Nariai
+  polls_panel:
+    new_poll: Nauja apklausa
+    any_type: Visi tipai
+    any_status: Bet kokia būsena
+    all: Visos
+    open: Atviros
+    closed: Uždarytos
+    need_vote: Reikia balso
+    no_polls: Apklausų nerasta
+  group_files_panel:
+    no_files: Failų nerasta
+    filename: Failo pavadinimas
+    uploaded_by: Įkėlė
+    uploaded_at: Įkelta
+    delete_confirmation: 'Ar tikrai nori ištrinti šį priedą? Jis bus pašalintas iš visų susijusių komentarų ar gijų. Šio veiksmo negalima atšaukti.
+
+      '
+  subgroups_panel:
+    search_subgroups_of_name: Ieškoti %{name} pogrupių
+    group_without_subgroups: "%{name} be pogrupių"
+    need_a_space_for_your_team: Reikia atskiros erdvės tavo komandai?
+    explainer: |
+      Pogrupiai – tai privačios erdvės, kuriose tavo organizacijos komandos gali rengti diskusijas ir priimti sprendimus.
+      Pogrupių turinys yra privatus ir nematomas likusiai organizacijos daliai. Pogrupių pavyzdžiai: Valdyba, Įdarbinimo sprendimai arba Projekto komanda
+    upgrade: 'Norint sukurti pogrupį, reikės <a class="text-decoration-underline" href="%{url}" target="_blank">atnaujinti savo „Loomio“ prenumeratą.</a> '
+  poll_common_action_panel:
+    votes_have_different_weights: Balsai šioje apklausoje turi skirtingą svorį, todėl vieni lemia daugiau nei kiti.
+    from_the_group: Iš grupės
+    default_templates: Numatytieji šablonai
+    default_template: Numatytasis šablonas
+    custom_template: Pasirinktinis šablonas
+    default_poll_types: Numatytieji apklausų tipai
+    suggested_templates: Siūlomi šablonai
+    group_templates: Grupės šablonai
+    basic_templates: Pagrindiniai šablonai
+    anonymous: Balsai yra anoniminiai
+    anonymous_votes_are_stored_separately_from_voter_identities: Anoniminiai balsai saugomi atskirai nuo balsuotojų tapatybių. Rezultatai pasirodo uždarius balsavimą
+    anonymous_voting_participant_notice: Balsavimas yra anoniminis. Pateikus balsą jo nebegalima peržiūrėti ar pakeisti. Rezultatai nebus pasiekiami, kol balsavimas nebus uždarytas.
+    legacy_vote_reasons: Senojo formato balsavimo priežastys
+    legacy_vote_reasons_description: Balsų, pateiktų naudojant senąjį anoniminio balsavimo formatą, priežastys rodomos kaip paprastas tekstas
+    anonymous_vote_cannot_be_changed: Pateikus balsą jo nebegalima peržiūrėti ar pakeisti
+    anonymous_vote_recorded: Tavo balsas įrašytas
+    results_hidden_until_closed: Rezultatai bus rodomi uždarius balsavimą
+    results_hidden_until_vote: Rezultatai bus rodomi tau prabalsavus
+    unable_to_vote: 'Tavęs nepakvietė balsuoti: %{poll_type}'
+    draft_mode: Balsavimas išjungtas. Balsuoti dar negalima.
+    voting_opens_at: Balsavimas (%{poll_type}) prasidės %{time}
+    for_this_proposal_to_pass: 'Kad šis pasiūlymas būtų priimtas:'
+    for_this_poll_type_to_be_valid: 'Kad %{poll_type} galiotų:'
+  poll_common_collapsed:
+    by_who: sukūrė %{name}
+  poll_common_calendar_invite:
+    calendar_invite: Pridėti kalendoriaus kvietimą prie šios išvados
+    poll_option_id: Susitikimo laikas
+    helptext_on: Naudotojai galės pridėti šį susitikimą prie savo kalendoriaus
+    helptext_off: Susitikimo kvietimas nebus siunčiamas
+    event_duration: Trukmė
+    event_summary: Susitikimo pavadinimas
+    event_summary_placeholder: Kaip norėtum pavadinti šį susitikimą?
+    event_description: Susitikimo aprašymas
+    event_description_placeholder: Kokia šio susitikimo darbotvarkė?
+    location: Vieta
+    location_placeholder: Kur vyks šis susitikimas?
+  poll_common_settings:
+    who_can_vote: Kas gali balsuoti?
+    short_reason_can_be_helpful: Trumpas balsavimo priežastis lengviau suprasti. Glaustų priežasčių rinkinys yra puiki pagalba priimant sprendimą.
+    specified_voters_only_true: Tik pakviesti žmonės
+    selected_people_only: Tik pasirinkti žmonės
+    specified_voters_only_false_group: Bet kas grupėje
+    specified_voters_only_false_discussion: Bet kas gijoje
+    invite_people_next: Galėsi pasirinkti, kas pakviesti balsuoti, kai pradėsi %{poll_type}
+    show_none_of_the_above: Įtraukti parinktį „Nė viena iš aukščiau pateiktų“
+    shuffle_options: Sumaišyti parinktis
+    show_options_in_random_order: Rodyti parinktis atsitiktine tvarka
+    reduce_bias_by_showing_options_in_random_order: Rodyk parinktis atsitiktine tvarka, kad sumažintum šališkumą.
+    multiple_choice:
+      title: Keli pasirinkimai
+      helptext_on: Kai pažymėta, dalyviai galės pasirinkti kelias parinktis.
+    anyone_can_participate:
+      title: Gali dalyvauti bet kas, turintis nuorodą
+      helptext_on: Kai pažymėta, apklausoje gali dalyvauti bet kas, turintis jos nuorodą.
+    notify_on_closing_soon:
+      voting_closes_too_soon: Kadangi balsavimas užsidarys per 24 valandas, priminimai apie artėjančią pabaigą nebus siunčiami.
+      closes_too_soon: Kadangi %{pollType} užsidarys per 24 valandas, priminimai apie artėjančią pabaigą nebus siunčiami.
+      title: Likus 24 valandoms iki %{pollType} uždarymo, išsiųsti priminimą
+      voting_title: Likus 24 valandoms iki balsavimo uždarymo, išsiųsti priminimą
+      nobody: Niekam
+      author: Autoriui (man)
+      people_who_have_not_voted: Nebalsavusiems žmonėms
+      voters: Visiems balsuotojams
+    notify_on_participate:
+      title: Pranešti man, kai žmonės dalyvauja
+      helptext_on: Kai pažymėta, gausi pranešimą kiekvieną kartą, kai kas nors sudalyvaus.
+    anonymous:
+      title: Anoniminiai balsuotojai
+      helptext_on: Kai pažymėta, dalyvio informacija nebus rodoma prie kiekvieno atsakymo.
+    can_respond_maybe:
+      title: Balsuotojai gali atsakyti „jei būtina“
+    allow_long_reason:
+      title: Leisti ilgesnę nei 500 simbolių balso „priežastį“
+    hide_results_until_closed:
+      title: Slėpti rezultatus iki uždarymo
+      helptext_on: Nerodyti, kaip žmonės balsavo, kol apklausa neuždaryta
+  poll_common_close_form:
+    title: Uždaryti %{poll_type} dabar?
+    helptext: Ar tikrai nori uždaryti %{poll_type} anksčiau ir pasidalinti išvada?
+    close_poll_type: Uždaryti %{poll_type}
+    poll_type_closed: "%{poll_type} uždaryta"
+  poll_common_reopen_form:
+    title: Vėl atidaryti %{poll_type}
+    helptext: Vėl atidaryk %{poll_type}, jei žmonėms reikia daugiau laiko dalyvauti
+    success: "%{poll_type} vėl atidaryta"
+  poll_common_move_form:
+    title: Perkelti %{poll_type}
+    success: "%{poll_type} perkelta į %{group}"
+  poll_common_wip_field:
+    voting_enabled: Balsavimas įjungtas
+    enable_voting: Įjungti balsavimą
+    title: Išjungti balsavimą
+    past_tense: Balsavimas išjungtas
+    draft_mode: Juodraščio režimas
+    disable_voting_during_development: "%{poll_type} dar neparuošta balsavimui"
+    helptext: "%{poll_type} dar rengiama. Balsavimą galėsi įjungti vėliau."
+    voting_open: Balsavimas atviras
+    this_is_ready_for_voting: "%{poll_type} paruošta balsavimui"
+  poll_common_closing_at_field:
+    closing: Pabaiga
+    no_closing_date: Nėra pabaigos datos
+    closing_date: Pabaigos data
+    closing_hour: Pabaigos laikas
+    invalid_date: Neteisinga data
+  poll_common_opening_at_field:
+    voting_opens_immediately: Balsavimas prasideda iškart
+    opening_date: Pradžios data
+    opening_hour: Pradžios laikas
+    scheduled_hint: Apklausa bus matoma, bet balsuoti bus galima tik nuo pradžios laiko.
+    draft_hint: Ši apklausa bus išsaugota kaip juodraštis. Kai norėsi pradėti balsavimą, nustatyk pradžios datą arba pažymėk „Balsavimas prasideda iškart“.
+  poll_card:
+    poll_type_by_name: "%{poll_type} – %{name}"
+    started_by: Pradėjo %{name}
+  poll_common_votes_panel:
+    all_voters: Visi balsuotojai
+    vote_weight_column: Balso svoris
+    stance: Balsas
+    participation_records_restricted: Kas dalyvavo, matysi uždarius balsavimą
+    vote_removed: Balsas pašalintas
+    reason_redacted: Priežastis paslėpta
+    redact_reason_title: Paslėpti balso priežastį?
+    redact_reason_helptext: Priežasties tekstas ir priedai bus paslėpti, bet balsas liks rezultatuose
+    redact_reason_confirm: Paslėpti priežastį
+    redact_reason_success: Balso priežastis paslėpta
+    unredact_reason_title: Atkurti balso priežastį?
+    unredact_reason_helptext: Priežasties tekstas ir priedai vėl bus matomi
+    unredact_reason_confirm: Atkurti priežastį
+    unredact_reason_success: Balso priežastis atkurta
+    newest_first: Pirmiausia naujausi
+    oldest_first: Pirmiausia seniausi
+    priority_first: Pirmiausia „Pritariu“
+    priority_last: Pirmiausia „Blokuoju“
+    no_votes_yet: Balsų dar nėra.
+    change_results_order: Keisti rezultatų tvarką
+    name_or_username: Vardas arba naudotojo vardas
+    vote_weight: Balso svoris %{weight}
+  poll_common_details_meta:
+    opened: Atidaryta
+    opens: Atidaroma
+    closed: Uždaryta
+    closes: Uždaroma
+    opened_at: Atidaryta
+    opening_at: Atidaroma
+    closed_at: Uždaryta
+    closing_at: Uždaroma
+  poll_common_set_outcome_panel:
+    enter_an_outcome: Įvesk išvadą
+    poll_type: "%{poll_type} uždaryta. Skirk laiko rezultatams apsvarstyti, o tada pasidalink išvada, kad žmonės žinotų, kas vyks toliau."
+  poll_common_outcome_form:
+    review_due_in_days: Po kiek dienų peržiūrėti sprendimą?
+    review_due_in_days_hint: Dienų skaičius iki sprendimo peržiūros (nebūtina).
+    review_date: Peržiūros data
+    review_date_hint: Nustatyk sprendimo peržiūros datą (nebūtina)
+    who_to_notify: Kam nori pranešti apie šią išvadą? (nebūtina)
+    outcome_statement_template: Išvados teiginio šablonas
+    new_title: Pasidalink išvada
+    update_title: Atnaujink išvadą
+    outcome_created: Išvada sukurta
+    outcome_updated: Išvada atnaujinta
+    statement_placeholder: Apibendrink atsakymus ir paaiškink, kas vyks toliau.
+    statement_template_hint: Pateik sprendimo išvados rašymo šabloną. (nebūtina)
+    statement_template_placeholder: Ačiū už dalyvavimą! Kvorumas pasiektas ir turime palaikymą tęsti.
+    you_will_be_notified: Peržiūros dieną gausi pranešimą.
+    submit: Dalintis išvada
+  poll_common_outcome_panel:
+    authored_by: Parašė %{name}
+  poll_common_delete_modal:
+    question: Ar tikrai nori tai ištrinti?
+    title: 'Ištrinti: %{pollType}'
+    success: Ištrinta
+  poll_common_form:
+    voters: Balsuotojai
+    find_or_invite_voters: Rasti arba pakviesti balsuotojus
+    manage_voters: Tvarkyti balsuotojus
+    remove_voter: Pašalinti balsuotoją
+    remove_voter_named: Pašalinti %{name} iš apklausos
+    remove_voter_and_any_vote_confirmation: Pašalinti %{name} iš šios apklausos? Taip pat bus pašalintas ir atiduotas balsas.
+    voter_page_count: "%{first}–%{last} iš %{total}"
+    weighted_voting: Svertinis balsavimas
+    weighted_voting_is_not_available_with_anonymous_voting: Svertinis balsavimas negalimas su anoniminiu balsavimu
+    give_voters_different_vote_weights: Suteik balsuotojams skirtingus balsų svorius. Rezultatuose rodomi ir paprasti, ir svertiniai skaičiai.
+    use_weighted_voting: Naudoti svertinį balsavimą
+    weighted_voting_off_warning: Išjungus svertinį balsavimą, visi balsų svoriai taps 1. Visi šiai apklausai pakeisti balsų svoriai bus prarasti.
+    issued_vote_weights_will_change: Jau suteikti balsų svoriai pasikeis.
+    weighted_voting_on_group: Įjungus svertinį balsavimą, nukopijuojamas kiekvieno nario numatytasis balso svoris. Kiti balsuotojai gauna 1 balso svorį.
+    weighted_voting_on_direct: Įjungus svertinį balsavimą, visi balsų svoriai nustatomi į 1
+    vote_weight_for: 'Balso svoris: %{name}'
+    edit_vote_weight: Redaguoti balso svorį
+    edit_vote_weight_for: 'Redaguoti balso svorį: %{name} (dabar %{weight})'
+    save_vote_weights: Išsaugoti balsų svorius
+    vote_weights_updated: Balsų svoriai atnaujinti
+    weight_for_all: Balso svoris visiems
+    set_all_vote_weights: Nustatyti visus balsų svorius
+    set_all_vote_weights_title: Nustatyti visus balsų svorius
+    set_all_vote_weights_search_note: Tai pakeis visų apklausos balsuotojų balsų svorius, įskaitant tuos, kurių nėra paieškos rezultatuose
+    set_all: Nustatyti visus
+    set_each_member_default_vote_weight: Nustatyti kiekvieno nario numatytąjį balso svorį
+    set_all_vote_weights_the_same: Nustatyti vienodą balso svorį visiems
+    member_vote_weights_hint: Balsuotojai, neturintys dabartinės narystės grupėje, gauna 1 balso svorį
+    anonymous_votes_are_stored_separately_from_voter_identities_description: Anoniminiai balsai saugomi atskirai nuo balsuotojų tapatybės. Rezultatai pasirodo uždarius balsavimą. Balsuotojai negali pridėti priežasčių, peržiūrėti savo balso po pateikimo ar jo pakeisti
+    quorum: Kvorumas
+    quorum_vote_weight_hint: Kokia dalis (procentais) tinkamo balso svorio turi dalyvauti, kad rezultatas galiotų? Neprivaloma, palik tuščią be kvorumo.
+    quorum_vote_weight_placeholder: Tinkamo balso svorio procentas (0–100)
+    quorum_voters_placeholder: Tinkamų balsuotojų procentas (0–100)
+    quorum_weighted_hint: Kokia dalis (procentais) viso paskirto balso svorio turi dalyvauti, kad rezultatas galiotų? Neprivaloma, palik tuščią be kvorumo.
+    participation_quorum: Dalyvavimo kvorumas
+    quorum_hint: Kokia dalis (procentais) balsuotojų turi dalyvauti, kad rezultatas galiotų? Neprivaloma, palik tuščią be kvorumo.
+    quorum_placeholder: Palik tuščią arba įvesk skaičių nuo 0 iki 100
+    quorum_tip_vote_share_requirement: 'Patarimas: taip pat gali nurodyti pritarimo ribą, kurios reikia pasiūlymui priimti. Redaguok parinktį, kad nustatytum reikalingą balsų dalį'
+    deadline: Terminas
+    how_much_time_to_vote: Kiek laiko skirsi žmonėms balsuoti?
+    voting_duration: Trukmė
+    voting_duration_hint: Kada balsavimas prasideda ir kada uždaromas?
+    notify_everyone_when_poll_starts: Pranešti visiems, kai prasidės %{poll_type}
+    option_has_votes_confirm_delete: Kai kurie žmonės jau balsavo už šią parinktį. Ar tikrai nori ją ištrinti?
+    example_title: Pavyzdinis pavadinimas
+    example_title_hint: Pateik gero pasiūlymo pavadinimo pavyzdį
+    example_details_placeholder: Pateik pradinį tekstą pasiūlymui ar apklausai. Klausimai padeda žmonėms pradėti rašyti. Įtrauk taisykles ar priminimus, kuriuos dalyviai turi žinoti.
+    confirm_delete: Ar tikrai nori ištrinti šį apklausos šabloną? Šio veiksmo negalima atšaukti.
+    advanced_settings: Išplėstiniai nustatymai
+    show_advanced_settings: Rodyti išplėstinius nustatymus
+    hide_advanced_settings: Slėpti išplėstinius nustatymus
+    more_settings: Daugiau nustatymų
+    choose_at_least: Pasirinkti bent
+    choose_at_most: Pasirinkti ne daugiau kaip
+    please_review_the_form: Peržiūrėk formą
+    option_added_please_add_details: Parinktis pridėta! Pridėk šiek tiek informacijos, kad žmonės žinotų, ką ji reiškia.
+    default_duration_in_days: Numatytoji trukmė dienomis
+    default_duration_in_days_hint: Kiek dienų žmonės turės balsuoti?
+    how_many_options_can_a_voter_choose: Kiek parinkčių gali pasirinkti balsuotojas?
+    define_minimum_and_maxmimum_score: Nustatyk mažiausią ir didžiausią balą, kurį balsuotojas gali skirti parinkčiai
+    how_many_points_does_each_voter_have_to_allocate: Kiek taškų turi paskirstyti kiekvienas balsuotojas?
+    minimum_choices: Mažiausiai pasirinkimų
+    maximum_choices: Daugiausiai pasirinkimų
+    content: Turinys
+    reminder: Priminimas
+    reminder_notification: Priminimo pranešimas
+    your_in_zone: 'Dabartinė laiko juosta: %{zone}'
+    show_other_zones: Rodyti kitas laiko juostas
+    hide_other_zones: Slėpti kitas laiko juostas
+    this_is_a_template_for_new_polls: Tai naujų apklausų šablonas
+    voting_method: Balsavimo būdas
+    none_of_the_above: Nė viena iš nurodytų
+    voting_methods:
+      question: Klausimų ratas
+      question_hint: Pakviesk užduoti klausimų ir palikti komentarų apie tavo pasiūlymą
+      show_thumbs: Nykščių balsavimas
+      show_thumbs_hint: Balsuotojai pasirenka nykštį aukštyn, žemyn, į šoną arba pakeltą ranką
+      choose: Pasirinkimas
+      simple_poll: Paprasta apklausa
+      choose_hint: Balsuotojai pasirenka geriausią parinktį (ar parinktis)
+      score: Įvertinimas
+      score_hint: Balsuotojai skiria balą kiekvienai parinkčiai
+      allocate: Paskirstymas
+      allocate_hint: Balsuotojai paskirsto taškų biudžetą tarp parinkčių
+      rank: Reitingavimas
+      ranked_choice: Reitingavimas
+      ranked_choice_hint: Balsuotojai surikiuoja parinktis nuo labiausiai iki mažiausiai pageidaujamos
+      stv: STV rinkimai
+      stv_hint: Išrink kelis laimėtojus proporcingai naudojant vieno perkeliamo balso sistemą
+      time: Laikas
+      time_poll: Laiko apklausa
+      time_poll_hint: Balsuotojai nurodo, kada gali susitikti
+    process: Procesas
+    process_name: Šablono pavadinimas
+    process_name_hint: Kaip pavadinsi šį šabloną? Pvz., Patarimas dėl vaidmens, Nuotaikų patikrinimas, Protokolo tvirtinimas
+    process_subtitle: Šablono paantraštė
+    process_subtitle_hint: Vienos eilutės aprašymas, kada arba kodėl naudoti šį šabloną
+    process_introduction: Šablono pagalba
+    process_introduction_hint: Kelios pastraipos, paaiškinančios, kaip naudoti šabloną. Pridėk nuorodų į naudingus išteklius.
+    you_can_set_a_prompt_per_option: Redaguok kiekvienos parinkties raginimą išsamios informacijos skirtuke
+    chart_type: Diagramos tipas
+    title: Pavadinimas
+    title_hint: Kokį sprendimą reikia priimti?
+    no_options_add_some: Ši apklausa neturi parinkčių, pridėk jų žemiau.
+    details: Išsami informacija
+    example_details: Išsamios informacijos pavyzdys
+    details_placeholder: Čia gali paaiškinti, už ką žmonės balsuoja
+    options: Parinktys
+    options_placeholder: Išvardyk galimas parinktis
+    no_options: Dar nepridėjai jokių parinkčių.
+    closing: Uždaroma
+    closed: Uždaryta
+    start: Pradėti
+    start_poll: Pradėti apklausą
+    stance_reason_required_label: Nurodyti priežastį balsuojant yra ...
+    stance_reason_required: Privaloma
+    stance_reason_required_when_disagreeing: Privaloma, kai nepritariama
+    stance_reason_required_for_disagree_or_block: Privaloma pasirinkus „Nepritariu“ arba „Blokuoju“
+    stance_reason_required_for_block: Privaloma pasirinkus „Blokuoju“
+    stance_reason_optional: Neprivaloma
+    stance_reason_disabled: Išjungta
+    stance_reason_is_required: Nurodyk savo balso priežastį
+    limit_reason_length: Priežastis turi būti ne ilgesnė nei 500 simbolių
+    save_poll: Išsaugoti apklausą
+    start_poll_type: 'Pradėti: %{poll_type}'
+    create_poll_type: 'Sukurti: %{poll_type}'
+    share_poll_type: 'Bendrinti: %{poll_type}'
+    who_may_vote: Kas gali balsuoti (%{poll_type})?
+    update: Atnaujinti
+    add_voters: Pridėti balsuotojų
+    notify_invitees: Siųsti pranešimus
+    no_notifications_warning: Balsuotojai negaus pranešimų. Tai naudinga, jei rengi daug apklausų ir planuoji visiems pranešti vėliau.
+    voters_will_not_be_notified: Balsuotojai negaus pranešimų. Pranešk jiems apie apklausą kitu būdu.
+    count_voters_added: 'Pridėta balsuotojų: %{count}'
+    notify_voters_when_voting_opens: Pranešti balsuotojams, kai prasidės balsavimas
+    voters_notified_when_opens: Balsuotojams bus pranešta, kai prasidės balsavimas
+    poll_type_created: 'Sukurta: %{poll_type}'
+    poll_type_started: 'Pradėta: %{poll_type}'
+    poll_type_updated: 'Atnaujinta: %{poll_type}'
+    reason_prompt: Priežasties raginimas
+    each_option_has_own_reason_prompt: Kiekviena parinktis turi savo priežasties raginimą. Redaguok parinktį, kad peržiūrėtum ar pakeistum jos raginimą.
+    anonymous_voting: Anoniminis balsavimas
+    anonymous_voting_description: Rodyti balsus ir priežastis, bet ne kas balsavo. Kai %{poll_type} prasidės, to pakeisti nebus galima.
+    anonymous_voting_explanation: Neleisti sužinoti, kaip kas balsavo. Anoniminiai balsai įrašomi atskirai nuo balsuotojų tapatybių. Rezultatai pasirodo tik uždarius balsavimą. Balsuotojai negali pridėti priežasčių, peržiūrėti savo balso po pateikimo ar jo pakeisti.
+    anonymous_voting_risk_explanation: Anoniminiai balsai saugomi atskirai nuo balsuotojų tapatybių. Rezultatai pasirodo tik uždarius balsavimą, o balsuotojai negali pridėti priežasčių, peržiūrėti savo balso po pateikimo ar jo pakeisti. Šios priemonės sumažina riziką susieti asmenį su balsu, tačiau rezultatai vis tiek gali atskleisti informaciją, kai teisę balsuoti turi arba balsuoja mažai žmonių, rezultatas yra vienbalsis, balsavimo modeliai yra išskirtiniai arba balsuotojai patys atskleidžia savo pasirinkimus.
+    anonymous_votes_stored_separately: Anoniminiai balsai saugomi atskirai nuo balsuotojų tapatybių. Rezultatai pasirodo tik uždarius balsavimą, o balsuotojai negali pridėti priežasčių, peržiūrėti savo balso po pateikimo ar jo pakeisti.
+    votes_are_anonymous: Balsai yra anoniminiai
+    vote_reason: Balso priežastis
+    vote_reason_description: Paprašyk žmonių balsuojant pasidalyti savo motyvais arba pateikti daugiau informacijos.
+    hide_results_description: Jei nori, kad žmonės balsuotų nematydami, kaip balsavo kiti, gali paslėpti rezultatus.
+    process_helptext: Įvardyk ir aprašyk procesą, pagal kurį vykdoma ši apklausa.
+    reminder_helptext: |
+      Išsiųsti pranešimą „Greitai uždaroma“ likus 24 valandoms iki termino.
+      Tai gali padidinti dalyvavimą ir suteikti žmonėms galimybę persvarstyti savo poziciją.
+  poll_proposal_form:
+    start_header: Pradėti pasiūlymą
+    edit_header: Redaguoti pasiūlymą
+    title_placeholder: Pvz., Skriskime į Mėnulį!
+    details_placeholder: Kokios yra tavo pasiūlymo detalės?
+    proposal_created: Pasiūlymas pradėtas
+    proposal_updated: Pasiūlymas atnaujintas
+  record_modal:
+    record_video: Įrašyti vaizdą
+    record_audio: Įrašyti garsą
+    record: Įrašyti
+    stop: Stabdyti
+    no_mic: Nepavyko rasti mikrofono
+    no_camera: Nepavyko rasti kameros
+    listen_to_audio: Klausytis garso
+    watch_video: Žiūrėti vaizdą
+    audio_transcript: 'Garso transkripcija: %{text}'
+    why_type_when_you_can_talk: Kam rašyti, jei gali pasakyti? Išsiųsk balso įrašą
+    transcript_included: Įrašo transkripcija bus pridėta prie tavo žinutės
+  poll_poll_form:
+    multiple_choice_subtitle: Paprastas būdas įvertinti parinkčių populiarumą
+    start_header: Pradėti apklausą
+    edit_header: Redaguoti apklausą
+    tip: Pasiūlyk rinktis iš parinkčių
+    title_placeholder: Pvz., Kur norite vykti atostogų?
+    details_placeholder: Pateik papildomos informacijos, kurios gali prireikti atsakant į klausimą.
+    add_option_placeholder: Pridėti parinktį
+    new_option: Nauja parinktis
+    add_option_hint: Įvesk trumpą parinkties pavadinimą
+    remove_option: Pašalinti parinktį
+    poll_created: Apklausa sukurta
+    poll_updated: Apklausa atnaujinta
+    option_added: Parinktis pridėta
+    option_already_added: Parinktis jau pridėta prie apklausos
+  poll_dot_vote_form:
+    dots_per_person: Taškai asmeniui
+    dots_per_person_helptext: Bendras taškų skaičius, kurį kiekvienas asmuo gali paskirstyti.
+  poll_meeting_form:
+    timeslots: Laiko tarpsniai
+    no_options: Įvesk laikus pagal savo dabartinę laiko juostą (%{zone}). Dalyviai matys laikus savo vietos laiko juosta.
+    meeting_duration: Susitikimo trukmė minutėmis
+    add_option_placeholder: Pridėti naują laiką
+    time_slot_added: Laiko tarpsnis pridėtas
+    time_slot_already_added: Laiko tarpsnis jau pridėtas
+    participants_see_local_times: Dalyviai matys laikus savo laiko juosta
+    use_24_hour_format: Klaida! Naudok 24 val. formatą, pvz., %{time}
+  poll_ranked_choice_form:
+    no_options: Dar nepridėjai jokių parinkčių.
+    add_option_placeholder: Įvesk naują pasirinkimą
+    number_of_choices: Pasirinkimų skaičius
+    how_many_ranking_positions_explained: 'Pavyzdys: jei nustatyta 3, kiekvienas balsuotojas gali surikiuoti tris parinktis. Pirmasis pasirinkimas gauna 3 taškus, antrasis – 2, trečiasis – 1. Nesurikiuotos parinktys gauna 0 taškų.'
+    minimum_stance_choices: Reitinguojamos parinktys
+    minimum_stance_choices_helptext: Kiek pasirinkimų gauna kiekvienas balsuotojas?
+    minimum_stance_choices_hint: Pvz., surikiuok 3 mėgstamiausius ledų skonius
+    ranked_choice_created: Reitingavimas sukurtas
+    ranked_choice_updated: Reitingavimas atnaujintas
+    rank: Reitingavimas
+    points: Taškai
+    average: Vidurkis
+    mean: Vidutinė reikšmė
+    pct_of_points: "% taškų"
+    pct_of_votes_cast: "% atiduotų balsų"
+    pct_of_voters: "% galinčių balsuoti"
+    percent: Procentai
+  poll_meeting_time_field:
+    add_time_slot: Pridėti laiko tarpsnį
+    new_time_slot: Naujas laiko tarpsnis
+    closing_hour: Uždarymo valanda
+  poll_proposal_vote_form:
+    default_reason_placeholder: Paaiškink savo pasirinkimą
+    abstain_reason_placeholder: Pranešk kitiems, kodėl susilaikai nuo šio sprendimo
+    agree_reason_placeholder: Kas tau patinka šiame pasiūlyme ir kuo jis bus naudingas grupei?
+    disagree_reason_placeholder: Kaip būtų galima patobulinti šį pasiūlymą, kad galėtum jam pritarti?
+    block_reason_placeholder: Paaiškink savo prieštaravimą šiam pasiūlymui ir kodėl jo nereikėtų įgyvendinti
+    stance_created: Balsas sukurtas
+    stance_updated: Balsas atnaujintas
+    vote: Balsuoti
+  poll_proposal_options:
+    select_an_option: Pasirink parinktį
+    agree: Pritariu
+    consent: Sutikimas
+    abstain: Susilaikau
+    unsure: Neapsisprendžiu
+    disagree: Nepritariu
+    objection: Prieštaravimas
+    object: Prieštarauju
+    block: Blokuoju
+    'yes': Taip
+    'no': Ne
+    no_voting: Nebalsuoti
+  poll_count_form:
+    pct_of_target: "% tikslo"
+    agree_target_helptext: Kiek savanorių norėtum surinkti?
+    agree_target_label: Tikslinis skaičius
+  poll_count_options:
+    accept: Priimti
+    decline: Atsisakyti
+    'yes': Taip
+    'no': Ne
+  poll_common_percent_voted:
+    pct_vote_weight_participation: Pateikta %{num} iš %{total} balsų (%{pct}% balso svorio)
+    pct_of_eligible_vote_weight_must_participate: Turi dalyvauti %{pct}% galimo balso svorio
+    pct_weighted_participation: Pateikta %{num} iš %{total} balsų (dalyvavo %{pct}% priskirto balso svorio)
+    pct_of_assigned_vote_weight_must_participate: Turi dalyvauti %{pct}% viso priskirto balso svorio
+    pct_of_eligible_voters_must_participate: Turi dalyvauti %{pct}% balso teisę turinčių balsuotojų
+    pct_participation: Pateikta %{num} iš %{total} balsų (%{pct}% dalyvavimas)
+    vote_short_of_quorum: Iki %{pct}% kvorumo trūksta dar 1 balso
+    votes_short_of_quorum: Iki %{pct}% kvorumo trūksta dar %{num} balsų
+    quorum_reached: "%{pct}% kvorumas pasiektas"
+  poll_meeting_chart_panel:
+    total: Iš viso
+  poll_remove_vote:
+    title: Pašalinti tavo balsą?
+    helptext_not_voted: Ar tikrai nori pašalinti savo balsą? Tavo būsena bus „Nebalsavo“ ir vėliau galėsi balsuoti vėl, jei norėsi.
+    confirm: Pašalinti balsą
+    success: Balsas pašalintas
+  poll_poll_vote_form:
+    stance_created: Balsas pateiktas
+    stance_updated: Balsas atnaujintas
+  poll_score_vote_form:
+    stance_created: Balsas pateiktas
+    stance_updated: Balsas atnaujintas
+  poll_meeting_vote_form:
+    local_time_zone: Vietos laikas – %{zone}
+    can_attend: Galiu dalyvauti
+    unable: Negaliu
+    if_need_be: Jei būtina
+    your_response: Kada gali dalyvauti?
+    stance_created: Galimybė dalyvauti išsaugota
+    stance_updated: Galimybė dalyvauti atnaujinta
+    reason_placeholder: Paaiškink, kada gali (arba negali), jei autorius norėtų pridėti parinkčių.
+  poll_dot_vote_vote_form:
+    dots_remaining: 'Liko taškų: %{count}'
+    too_many_dots: Panaudojai per daug taškų
+    stance_created: Balsas pateiktas
+    stance_updated: Balsas atnaujintas
+  poll_ranked_choice_vote_form:
+    helptext: Nutempk parinktis pageidavimo tvarka (1 – labiausiai pageidaujama parinktis). Bus įrašytos %{count} pirmosios tavo parinktys.
+    stance_created: Pasirinkimas įrašytas
+    stance_updated: Pasirinkimas atnaujintas
+  poll_stv_vote_form:
+    helptext: Nutempk kandidatus virš linijos, kad juos reitinguotum. Elementai žemiau linijos nereitinguojami. 1 vieta – labiausiai pageidaujama.
+    divider_text: nutempk kandidatus virš šios linijos, kad juos reitinguotum
+    stance_created: Balsas įrašytas
+    stance_updated: Balsas atnaujintas
+  poll_stv_form:
+    settings_title: STV rinkimų nustatymai
+    settings_helptext: Nustatyk užpildomų vietų skaičių, skaičiavimo metodą ir kvotos tipą šiuose rinkimuose.
+    seats_label: Užpildomų vietų skaičius
+    method_label: Skaičiavimo metodas
+    method_scottish: Škotiškas STV (rekomenduojama)
+    method_meek: Meek STV
+    quota_label: Kvotos tipas
+    quota_droop: Droop kvota (rekomenduojama)
+    quota_hare: Hare kvota
+  poll_stv_results:
+    title: Rinkimų rezultatai
+    elected: Išrinktas
+    not_elected: Neišrinktas
+    tied: Lygiosios
+    no_candidates_elected: Kandidatų neišrinkta
+    round: "%{number} turas"
+    quota_info: "%{method}, %{quota_type} kvota (reikia balsų: %{quota})"
+    method_scottish: Škotiškas STV
+    method_meek: Meek STV
+    quota_droop: Droop
+    quota_hare: Hare
+    elected_in_round: Išrinktas %{round} ture
+    eliminated_in_round: Pašalintas %{round} ture
+    tied_in_round: Lygiosios %{round} ture
+    votes: balsai
+    candidate: Kandidatas
+    round_elected: Išrinkimo turas
+    first_preferences: Pirmieji pasirinkimai
+    final_tally: Galutinis skaičius
+    quota_surplus: Perteklius
+    round_details: Išsamūs turų duomenys
+    view_full_results: Peržiūrėti visus rezultatus
+    results_available_when_closed: Rezultatai bus pasiekiami uždarius balsavimą
+  thread_item:
+    new: naujas
+    removed: Elementas pašalintas
+    deleted_group: Ištrinta grupė
+    comment_replied_to: "<a class='actor-link' href='/u/%{username}'>%{author}</a> atsakė į <strong>%{title}</strong>"
+    discussion_title_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> redagavo gijos pavadinimą"
+    discussion_context_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> redagavo gijos kontekstą"
+    discussion_privacy_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> pakeitė gijos privatumą"
+    discussion_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> redagavo gijos kontekstą"
+    discussion_moved: "<a class='actor-link' href='/u/%{username}'>%{author}</a> perkėlė giją iš <strong>%{title}</strong>"
+    discussion_moved_without_source: "<a class='actor-link' href='/u/%{username}'>%{author}</a> perkėlė giją"
+    discussion_closed: "<a class='actor-link' href='/u/%{username}'>%{author}</a> uždarė giją"
+    thread_locked: "<a class='actor-link' href='/u/%{username}'>%{author}</a> užrakino giją"
+    discussion_reopened: "<a class='actor-link' href='/u/%{username}'>%{author}</a> vėl atidarė giją"
+    thread_unlocked: "<a class='actor-link' href='/u/%{username}'>%{author}</a> atrakino giją"
+    new_comment: "<a class='actor-link' href='/u/%{username}'>%{author}</a>"
+    outcome_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> pasidalijo išvada"
+    poll_reopened: "<a class='actor-link' href='/u/%{username}'>%{author}</a> vėl atidarė: %{polltype}"
+    poll_closed_by_user: "<a class='actor-link' href='/u/%{username}'>%{author}</a> uždarė: %{polltype}"
+    poll_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> sukūrė: %{polltype}"
+    poll_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> redagavo: %{polltype}"
+    poll_option_added: "<a class='actor-link' href='/u/%{username}'>%{author}</a> pridėjo parinkčių: %{polltype}"
+    poll_expired: "%{polltype}: uždaryta"
+    stance_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> balsavo dėl: <strong>%{title}</strong>"
+    stance_updated: "<a class='actor-link' href='/u/%{username}'>%{author}</a> atnaujino savo balsą dėl: <strong>%{title}</strong>"
+    event_removed: Pašalinta iš gijos
+  add_poll_to_discussion_modal:
+    title: Pridėti prie diskusijos
+    explanation: "%{pollType}, visi balsai, komentarai ir išvada bus pridėti prie pasirinktos diskusijos gijos."
+    success: 'Pavyko, pridėta prie diskusijos: %{pollType}'
+  auth_form:
+    code: '000000'
+    youre_invited: Gavai kvietimą prisijungti prie %{group_name}.
+    youre_invited_discussion: Gavai kvietimą prisijungti prie diskusijos.
+    youre_invited_poll: Gavai kvietimą balsuoti.
+    existing_account_can_sign_in: Jei jau naudojiesi %{site_name}, prisijunk su savo paskyra
+    sign_up_or_log_in: Sukurk paskyrą arba prisijunk prie %{site_name}
+    sign_in_to_loomio: Prisijunk prie %{site_name}
+    sign_in_help: Nepavyksta prisijungti?
+    sign_in: Prisijungti
+    continue: Tęsti
+    create_account: Sukurti paskyrą
+    sign_up_as: Sukurti paskyrą kaip %{email}
+    sign_in_as: Prisijungti kaip %{name}
+    continue_with_provider: Tęsti su %{provider}
+    sign_in_with_provider: Prisijungti su %{provider}
+    continue_with_email: Tęsti su el. paštu
+    or_enter_your_email: Arba įvesk savo el. pašto adresą
+    or_sign_in_with_password: Arba prisijunk su slaptažodžiu
+    enter_your_name: Įvesk savo vardą
+    invitation_required_title: Reikalingas kvietimas
+    invitation_required: Paskyrai sukurti reikia kvietimo. Kad tęstum, spustelėk nuorodą kvietimo el. laiške.
+    more_providers: Daugiau
+    email_not_present: Reikalingas el. pašto adresas
+    email_code_help: Įvesk savo el. pašto adresą ir atsiųsime šešių skaitmenų prisijungimo kodą
+    email_code_help_short: Atsiųsime šešių skaitmenų kodą į tavo el. paštą
+    invalid_email: Deja, tai neatrodo kaip galiojantis el. pašto adresas
+    invalid_password: Deja, šis slaptažodis nesutampa su mūsų turimu
+    invalid_token: Deja, nepavyko prisijungti su šiuo prieigos raktu. Spustelėk žemiau, kad išsiųstum naują.
+    account_locked: Tavo paskyra užrakinta po per daug nesėkmingų bandymų prisijungti. Patikrink el. paštą dėl atrakinimo nuorodos
+    invalid_login: Nepavyko prisijungti su šiais duomenimis
+    turnstile_required: Atlik patvirtinimą prieš tęsiant.
+    email_not_found: Deja, neradome paskyros su šiuo el. pašto adresu
+    email_taken: Šis el. pašto adresas jau užregistruotas
+    email_placeholder: tu{'@'}pavyzdys.lt
+    login_with_token: Viskas paruošta. Spustelėk nuorodą žemiau, kad tęstum.
+    login_link_helptext: Spustelėk mygtuką žemiau ir atsiųsime prisijungimo nuorodą.
+    enter_your_password: Įvesk slaptažodį, kad tęstum
+    want_to_set_password: Nori kitą kartą prisijungti su slaptažodžiu?
+    change_your_password: Ar nori nustatyti naują slaptažodį?
+    check_spam_folder: Jei laiškas netrukus neateis, patikrink šlamšto aplanką.
+    sign_up_helptext: Užpildyk šią formą, kad sukurtum paskyrą
+    i_accept_all: Sutinku su %{termsLink} ir %{privacyLink}
+    newsletter_label: Noriu gauti %{link}
+    name_placeholder: Tavo vardas
+    name_required: Įvesk vardą
+    terms_required: Turi sutikti su paslaugų teikimo sąlygomis
+    account_inactive: Atrodo, kad %{email} paskyra buvo išjungta
+    privacy_notice: Niekada neparduosime tavo duomenų. <br><a href='%{privacyUrl}' target='_blank'>Privatumo politika</a>
+    welcome: Pirmą kartą %{siteName}?
+    welcome_back: Malonu vėl matyti, %{name}
+    forgot_password: Pamiršau slaptažodį
+    login_link: Siųsti prisijungimo laišką
+    sign_in_via_email: Prisijungti el. paštu
+    set_password: Nustatyti slaptažodį
+    set_password_helptext: Nori kitą kartą naudoti slaptažodį?
+    hello: Labas, %{name}
+    new_to_loomio: Pirmą kartą %{site_name}?
+    already_a_user: Jau turi paskyrą?
+    email_address_of_existing_account: Įvesk esamos paskyros el. pašto adresą
+    link_accounts: Susieti paskyras
+    check_your_email: Patikrink el. paštą!
+    login_link_sent: Išsiuntėme laišką adresu %{email}
+    login_link_sent_if_account_exists: Jei paskyra su %{email} egzistuoja, išsiųsime prisijungimo kodą
+    login_link_sent_if_account_exists_sentence: Jei paskyra su %{email} egzistuoja, išsiųsime prisijungimo kodą.
+    instructions: 'Spustelėk nuorodą, kad prisijungtum, arba įvesk kodą žemiau:'
+    instructions_code: 'Įvesk kodą iš to laiško:'
+    too_many_attempts: Per daug bandymų; pabandyk prisijungti per nuorodą laiške.
+    login_link_rate_limited: Iš šio tinklo paprašyta per daug prisijungimo laiškų. Palauk valandą ir bandyk dar kartą.
+    send_login_link_error: Nepavyko išsiųsti prisijungimo laiško. Bandyk dar kartą.
+    invalid_code: Deja, kodas netiko. Patikrink laišką ir bandyk dar kartą.
+    password_link_sent: Išsiuntėme laišką adresu %{email} su instrukcijomis, kaip nustatyti slaptažodį.
+    reactivate_link_sent: Išsiuntėme tau laišką su instrukcijomis, kaip vėl suaktyvinti paskyrą
+    signed_in: Sėkmingai prisijungta
+    signed_out: Sėkmingai atsijungta
+    email_verified: El. paštas sėkmingai patvirtintas
+    name: Vardas
+    email: El. paštas
+    password: Slaptažodis
+    use_a_passkey: Naudoti prieigos raktą
+    send_me_a_code: Atsiųsti kodą
+    sign_in_with_passkey: Prisijungti prieigos raktu
+    passkey_authentication_failed: Nepavyko prisijungti su šiuo prieigos raktu
+    passkey_registration_failed: Nepavyko išsaugoti šio prieigos rakto
+    passkey_recent_authentication_required: Prieš keičiant prieigos raktus, prisijunk iš naujo
+    passkey_default_name: Prieigos raktas
+    local_login_disabled: Šioje svetainėje būtinas bendrasis prisijungimas
+    email_me_a_sign_in_code: Atsiųsti prisijungimo kodą el. paštu
+    sign_in_with_code: Prisijungti kodu
+    new_to_site: Čia pirmą kartą?
+    reactivate: Vėl suaktyvinti paskyrą
+  chatbot:
+    chat_integrations: Pokalbių integracijos
+    no_chat_integrations_yet: Siųsk pranešimus apie Loomio veiklą į savo grupės pokalbių programą
+    new_chat_integration: Nauja pokalbių integracija
+    delete_chat_integration: Ištrinti pokalbių integraciją?
+    delete_chat_integration_helptext: Loomio nustos siųsti pranešimus į %{name}
+    chat_integration_deleted: Pokalbių integracija ištrinta
+    configure_chatbot: Konfigūruoti pokalbių robotą
+    test_connection: Patikrinti ryšį
+    test_connection_ok: Atrodo gerai! Kanale turėtum matyti žinutę
+    test_connection_bad: Kažkas negerai su nustatymais
+    name: Pokalbių boto pavadinimas
+    connection_test_successful: Loomio boto ryšio testas pavyko!
+    chatbot: Pokalbių botas
+    chatbots: Pokalbių botai
+    saved: Pokalbių botas išsaugotas!
+    webhook_url: Webhook URL
+    homeserver_url: Namų serverio URL
+    channel: Kanalas
+    username: Naudotojo vardas
+    password: Slaptažodis
+    access_token: Prieigos raktas
+    add_chatbot: Pridėti pokalbių botą
+    webex: Webex
+    matrix: Matrix
+    slack: Slack
+    discord: Discord
+    mattermost: Mattermost
+    microsoft_teams: Microsoft Teams
+    event_kind_helptext: Pasirink įvykius, apie kuriuos botui visada bus pranešama. Jei abejoji, tiesiog palik visus išjungtus.
+    notification_only_label: Siųsti tik pranešimo antraštę
+    check_for_test_message: Patikrink pokalbių kambarį – ten turėtų būti boto žinutė!
+  webhook:
+    integrations: Integracijos
+    api_keys: API raktai
+    webhooks: Webhookai
+    webhook: Webhook
+    add_api_key: Pridėti API raktą
+    edit_api_key: Redaguoti API raktą
+    api: API
+    format: Formatas
+    formats:
+      markdown: Markdown (skirta Mattermost, Zapier ir kitiems)
+      microsoft: Microsoft Teams
+      slack: Slack
+      discord: Discord
+    subtitle: Sujunk Loomio su kitais savo įrankiais per mūsų API
+    deprecated: Ši API versija pasenusi. Pereik prie APIv2 (žr. API dokumentaciją savo grupės nustatymų meniu)
+    we_have_guides: 'Peržiūrėk mūsų <a href="%{url}" target="_blank">webhook nustatymo vadovus</a>, kad lengviau prijungtum savo paslaugą.
+
+      '
+    add_webhook: Pridėti webhook
+    show_docs: Žiūrėti API naudojimą
+    save_to_show_docs: Išsaugojus grįžk čia ir rasi savo API raktą
+    edit_integration: Redaguoti integraciją
+    add_integration: Pridėti integraciją
+    success: Integracija pridėta
+    remove: Pašalinti integraciją
+    confirm_remove: 'Ar tikrai nori pašalinti integraciją: %{name}?'
+    removed: Integracija pašalinta
+    url_label: Webhook URL
+    url_placeholder: https://hooks.example.com/...
+    name_label: Pavadinimas
+    name_placeholder: Suteik šiai integracijai pavadinimą, kad galėtum ją atpažinti
+    event_kind_helptext: Apie kokius įvykius nori gauti webhook pranešimus?
+    event_kinds:
+      new_discussion: Pradėta diskusija
+      discussion_edited: Redaguota diskusija
+      poll_edited: Redaguota apklausa
+      new_comment: Parašytas komentaras
+      poll_created: Pradėta apklausa
+      stance_created: Atiduotas balsas
+      stance_updated: Pakeistas balsas
+      poll_closing_soon: Apklausa netrukus bus uždaryta
+      poll_expired: Pasibaigė apklausos laikas
+      poll_closed_by_user: Apklausa uždaryta rankiniu būdu
+      poll_reopened: Apklausa vėl atidaryta balsavimui
+      outcome_created: Pasidalinta išvada
+      outcome_updated: Atnaujinta išvada
+      outcome_review_due: Atėjo laikas peržiūrėti išvadą
+    permissions_explaination: Pasirink, kokius veiksmus gali atlikti ši integracija
+    permissions:
+      show_discussion: rodyti diskusiją
+      create_discussion: kurti diskusiją
+      create_poll: kurti apklausą
+      show_poll: rodyti apklausą
+      read_memberships: peržiūrėti narystes
+      manage_memberships: tvarkyti narystes (pridėti arba pašalinti grupės narius)
+    include_body_label: Įtraukti žinutės tekstą į pranešimą
+  powered_by:
+    this_is_loomio_md: Loomio yra programėlė sprendimams priimti kartu. [Išbandyk nemokamai](https://www.loomio.com)
+    slogan: Geresni sprendimai kartu
+    powered_by_loomio: Veikia su Loomio
+    about_loomio: Apie Loomio
+    privacy_policy: Privatumo politika
+    terms_of_service: Naudojimosi sąlygos
+    front_page: Pradinis puslapis
+  group_survey:
+    describe_other: Kuri kategorija geriausiai apibūdina tavo organizaciją
+    categories:
+      party: Politinė partija
+      coop: Kooperatyvas
+      union: Profesinė sąjunga
+      board: Valdybos ir komitetai
+      nonprofit: Ne pelno organizacija
+      membership: Narystės organizacijos
+      professional: Profesinių paslaugų įmonė
+      self_managing: Savivaldžios komandos ir kooperatyvai
+      community: Bendruomenės grupė
+      government: Valdžia / savivalda
+      cohousing: Būsto bendruomenės
+      other: Kita
+    category_descriptions:
+      board: Ne pelno organizacijų, įmonių ar bendruomenių valdybos, tarybos ir darbo grupės
+      membership: Asociacijos, klubai, profesinės sąjungos, politinės partijos ir judėjimai
+      self_managing: Darbuotojų kooperatyvai, kolektyvai ir komandos, priimančios sprendimus patarimu, sutikimu ar balsavimu
+      cohousing: Bendrabūtis, ekogyvenvietės, būsto kooperatyvai ir namų savininkų bendrijos

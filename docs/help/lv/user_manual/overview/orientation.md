@@ -1,0 +1,112 @@
+---
+sections:
+  introduction: ecd0fe0598db0af5
+  group-page: b351d5f2c21b5300
+  tabs: 86954790e9ef59f7
+  all-groups: d71bbbd8a059f5db
+  sidebar: c6de16f7a7779148
+  user-settings: d6f843d0d3edbbd6
+  notifications: 76ef1d42418da2ee
+  mobile-navigation: 2be6c40d260c3dd1
+  what-to-do-next: 2946260092e30e4e
+generated:
+  introduction: f860d4d7fd476085
+  group-page: 30cae79eee357b9e
+  tabs: 0f919efe54d791df
+  all-groups: 99f5890a84799924
+  sidebar: eed47a23379d4fb6
+  user-settings: '04253582e48522c8'
+  notifications: 57b68edc14ead37a
+  mobile-navigation: 0470620b6078ffaf
+  what-to-do-next: 1a34bce871b69c52
+title: Ātrais pārskats
+title_source: c41a33370cd580dd
+title_generated: c9d98d6a7fa412eb
+source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_file: docs/help/en/user_manual/overview/orientation.md
+translated:
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-11'
+---
+
+<!-- translation-section: introduction -->
+
+# Ātrais pārskats
+
+Šī lapa iepazīstina ar galvenajām Loomio sadaļām un to, kur atrast savu darbu.
+
+<!-- translation-section: group-page -->
+
+## Grupas lapa
+
+Tavas grupas sākumlapa apraksta grupu un nodrošina saites uz tās darbu.
+
+![](group_example.png)
+
+<!-- translation-section: tabs -->
+
+### Sadaļas
+
+Navigācijas kartītes zem grupas apraksta rāda:
+
+- **Pavedieni**: grupas diskusiju pavedieni un nesenās vai nelasītās aktivitātes.
+- **Aptaujas**: atvērtās un slēgtās aptaujas grupā, tostarp tās, kurās tiek gaidīta tava balss.
+- **Dalībnieki**: cilvēki, kuri pieder grupai, ar īsceļu jaunu dalībnieku uzaicināšanai.
+- **Faili**: faili, kas pievienoti diskusijām, komentāriem, priekšlikumiem un aptaujām visā grupā, lai tu varētu atrast dokumentu, neatceroties, kur tas tika kopīgots.
+- **Uzdevumi**: atvērtie un pabeigtie uzdevumi grupā ar filtriem pēc statusa, termiņa, atbildīgā un birkām.
+- **Grāmatzīmes**: diskusijas, komentāri, aptaujas, balsis un secinājumi, ko esi pievienojis grāmatzīmēm grupā.
+- **Iestatījumi**: grupas administrēšana, dalības opcijas, paziņojumu iestatījumi, integrācijas un datu eksports.
+
+Skati [Satura atrašana](/en/user_manual/overview/finding-content), lai uzzinātu vairāk par meklēšanu, filtriem, birkām, grāmatzīmēm un nelasītām diskusijām.
+
+<!-- translation-section: all-groups -->
+
+## Visas grupas
+
+Sānjoslā izvēlies **Visas grupas**, lai redzētu savu darbu visās grupās, kurām tu piederi. Tajā tiek izmantotas tādas pašas navigācijas kartītes kā grupas lapā: **Pavedieni** (tostarp nelasītie un tiešie pavedieni), **Aptaujas**, **Cilvēki** (meklējams saraksts ar cilvēkiem, ar kuriem tu dalies grupās, rādot, kurš nesen bijis tiešsaistē), **Faili**, **Uzdevumi** un **Grāmatzīmes**.
+
+![](all_groups.png)
+
+<!-- translation-section: sidebar -->
+
+## Sānjosla
+
+Atver sānjoslu ar izvēlnes pogu (**☰**) augšējā kreisajā stūrī datorā vai apakšējā navigācijas joslā mobilajā ierīcē.
+
+![](sidebar.png)
+
+Izmanto sānjoslu, lai pārslēgtos starp **Visām grupām**, savām grupām un apakšgrupām, kā arī lai izveidotu jaunu grupu vai apakšgrupu. Kad sānjosla ir aizvērta, izvēlies grupas nosaukumu (vai **Visas grupas**) lapas augšpusē, lai pārslēgtu grupas vai izveidotu jaunu grupu. Sānjoslā ir arī saites uz lietotāja rokasgrāmatu un atbalstu.
+
+<!-- translation-section: user-settings -->
+
+### Lietotāja iestatījumi
+
+Izvēlies savu vārdu sānjoslā, lai atvērtu sadaļu **Lietotāja iestatījumi**.
+
+![](user_settings_sidebar.png)
+
+Sadaļā Lietotāja iestatījumi vari rediģēt savu profilu, mainīt paziņojumu iestatījumus, izvēlēties motīvu (Gaišs, Tumšs vai OS), pārvaldīt paroli, piekļuves atslēgas un API piekļuvi, apvienot kontus, izrakstīties vai deaktivizēt un dzēst savu kontu.
+
+<!-- translation-section: notifications -->
+
+## Paziņojumi
+
+Izvēlies zvana ikonu augšējā labajā stūrī datorā vai apakšējā navigācijas joslā mobilajā ierīcē, lai atvērtu lietotnes paziņojumus. Nozīmīte parāda, kad tev ir nelasīti paziņojumi.
+
+![](../users/email_settings/in_app_notifications.png)
+
+Skati [Paziņojumi](/en/user_manual/users/email_settings), lai uzzinātu par lietotnes paziņojumiem, e-pasta iestatījumiem un paziņojumu iestatījumiem grupām un diskusijām.
+
+<!-- translation-section: mobile-navigation -->
+
+## Navigācija mobilajā ierīcē
+
+Mobilajā ierīcē apakšējā navigācijas josla atver sānjoslu, **Visas grupas** un paziņojumus. Diskusijas iekšienē pavediena izvēlne atver tās saturu un darbības.
+
+<!-- translation-section: what-to-do-next -->
+
+## Ko darīt tālāk
+
+- Izlasi [Kā piedalīties](/en/user_manual/overview/how-to-participate), lai uzzinātu, kā komentēt, atbildēt, reaģēt un balsot.
+- Izlasi [Satura atrašana](/en/user_manual/overview/finding-content), lai uzzinātu, kā atrast diskusijas un lēmumus.
+- Apmeklē [Diskusijas](/en/user_manual/discussions) vai [Priekšlikumi un aptaujas](/en/user_manual/polls/intro_to_decisions), lai iegūtu detalizētus norādījumus.

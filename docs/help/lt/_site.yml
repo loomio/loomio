@@ -1,0 +1,28 @@
+site_title: Loomio pagalba
+menu: Meniu
+open_navigation: Atidaryti navigaciją
+close_navigation: Uždaryti navigaciją
+search: Ieškoti
+search_label: Ieškoti Loomio pagalboje
+help_contents: Pagalbos turinys
+on_this_page: Šiame puslapyje
+page_navigation: Puslapių navigacija
+previous: Ankstesnis
+next: Kitas
+image_alt: Loomio pagalba ir dokumentacija
+languages: Kalbos
+copy: Kopijuoti
+copy_label: Kopijuoti kodą į iškarpinę
+copied: Nukopijuota
+copy_failed: Nepavyko nukopijuoti
+machine_translation_notice: "Šis puslapis išverstas automatiškai. Jei koks nors žodis neteisingas ar neaiškus, parašyk į %{email} ir mes jį pataisysime."
+alerts:
+  note: Pastaba
+  tip: Patarimas
+  important: Svarbu
+  warning: Įspėjimas
+  caution: Atsargiai
+sections:
+  User manual: Naudotojo vadovas
+  Guides: Gidai
+  Customer information: Informacija klientams

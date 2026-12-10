@@ -1,0 +1,170 @@
+---
+sections:
+  introduction: 9b2b30212a057b4b
+  how-templates-are-used: 7d5681170fe9911e
+  choose-who-is-notified-by-default: e9fe4c939442f514
+  template-settings: ca90bf418e92f5b5
+  example-bottle-trial-review: 20009020c0b68fdf
+  create-a-template: 223eee427ebb52bb
+  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
+  manage-the-template-list: 9a4957687be2b34d
+  share-templates-between-groups: 2bff30bad2a0eb4a
+  let-members-create-templates: 0cfd990ff48a1a09
+  templates-for-non-members: ebaf610bf85e81a9
+  related: 6f4cc2ccf8e709d3
+generated:
+  introduction: 23ddbf188ae5d550
+  how-templates-are-used: dc5e9f359d401806
+  choose-who-is-notified-by-default: 108c7169fd994e9f
+  template-settings: 73a43e5f892cd1ee
+  example-bottle-trial-review: 03621ebe18d9c9fb
+  create-a-template: f6b1aa70a84da878
+  save-an-existing-discussion-as-a-template: bb472e2dee74edce
+  manage-the-template-list: f0b743de57092e17
+  share-templates-between-groups: de47fb4a898ae1c2
+  let-members-create-templates: 0f9991bc4f0762d6
+  templates-for-non-members: 444db1fb8dca3ab9
+  related: 1b58a6d2d96669b2
+title: Diskusijų šablonai
+title_source: 5ac608aa42806d13
+title_generated: 12973acb4e6dc6ad
+source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_file: docs/help/en/user_manual/discussions/templates/index.md
+translated:
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-11'
+---
+
+<!-- translation-section: introduction -->
+
+# Diskusijų šablonai
+
+Diskusijų šablonai padeda tavo grupei kiekvieną kartą vienodai pradėti diskusijas. Šablonas gali pateikti pavadinimą, kontekstą, žymas ir instrukcijas diskusiją pradedančiam asmeniui. Jis taip pat nustato numatytuosius parametrus, pavyzdžiui, ar pranešti visai grupei ir kokias apklausas pasiūlyti.
+
+Kiekviena nauja diskusija grupėje pradedama nuo šablono. Kai kas nors pasirenka **Pradėti diskusiją**, Loomio parodo grupės šablonus. Net **Tuščias šablonas** yra šablonas, todėl tavo grupė gali pakeisti ir jo numatytuosius nustatymus.
+
+Šablonai puikiai tinka procesams, kuriuos tavo grupė kartoja, pavyzdžiui, projektų peržiūroms, patarimų procesams, pasiruošimui susitikimams, finansavimo sprendimams ar dokumentų tvirtinimui. Diskusiją pradedantis asmuo prieš ją pradėdamas vis tiek gali viską redaguoti.
+
+<!-- translation-section: how-templates-are-used -->
+
+## Kaip naudojami šablonai
+
+1. Narys grupės puslapyje pasirenka **Pradėti diskusiją**.
+2. Loomio pateikia matomų grupės šablonų sąrašą. Kiekviename jų rodomas pavadinimas ir paantraštė.
+3. Narys pasirenka šabloną. Loomio atidaro naujos diskusijos formą, užpildytą pagal šabloną.
+4. Šablono pagalba rodoma formos viršuje kaip gairės.
+5. Narys redaguoja pavadinimą, kontekstą, žymas ir kviečiamųjų sąrašą, tada pasirenka **Pradėti diskusiją**.
+
+![](list.png)
+
+Šablono pakeitimas turi įtakos tik po pakeitimo pradėtoms diskusijoms. Iš jo jau pradėtos diskusijos išlaiko savo turinį ir nustatymus.
+
+<!-- translation-section: choose-who-is-notified-by-default -->
+
+## Pasirink, kam pranešama pagal numatytuosius nustatymus
+
+Nustatymas **Pakviesti** valdo, ką naujos diskusijos forma pakviečia pagal numatytuosius nustatymus. Jis turi dvi parinktis:
+
+- **Visi grupės nariai**: grupė atsiranda diskusijos formos lauke **Pakviesti**, ir pradėjus diskusiją pranešama kiekvienam nariui.
+- **Nėra**: laukas **Pakviesti** lieka tuščias. Niekam nepranešama, nebent autorius prideda žmonių.
+
+Integruotuose Loomio šablonuose, įskaitant **Tuščią šabloną**, naudojama parinktis **Visi grupės nariai**. Jei tavo grupė nenori, kad kiekviena nauja diskusija siųstų pranešimą visiems nariams, redaguok grupės naudojamus šablonus ir nustatyk **Pakviesti** į **Nėra**.
+
+![](use.png)
+
+Autorius prieš pradėdamas diskusiją visada gali pakeisti kviečiamųjų sąrašą. Jis gali pašalinti grupę, kad niekam nebūtų pranešta, arba vietoj to pridėti konkrečius žmones. Šis nustatymas turi įtakos tik pranešimams. Grupės nariai vis tiek galės rasti ir skaityti diskusiją grupėje, kad ir kurią parinktį pasirinktum.
+
+Grupė pridedama prie kviečiamųjų sąrašo tik tada, kai autoriui leidžiama pranešti visai grupei. Administratoriai tai gali daryti visada. Nariai tai gali daryti, kai grupės leidimuose įjungtas nustatymas **Nariai gali pranešti visiems grupės nariams**.
+
+<!-- translation-section: template-settings -->
+
+## Šablono nustatymai
+
+Grupės administratoriai gali redaguoti šabloną iš veiksmų meniu šalia jo šablonų sąraše. Formoje yra šie nustatymai:
+
+![](form.png)
+
+- **Šablono pavadinimas**: trumpas pavadinimas, rodomas šablonų sąraše.
+- **Šablono paantraštė**: viena eilutė, paaiškinanti, kada naudoti šabloną.
+- **Šablono pagalba**: instrukcijos, rodomos naujos diskusijos formos viršuje. Naudok ją procesui paaiškinti ir nuorodoms į išteklius pateikti. Ji nėra diskusijos dalis.
+- **Grupė**: ar šablonas pradeda diskusiją grupėje, ar tiesioginę diskusiją. Tiesioginė diskusija matoma tik į ją pakviestiems žmonėms.
+- **Numatytasis pavadinimas**: pavadinimas, įrašomas kiekvienai naujai diskusijai. Autorius gali jį redaguoti.
+- **Pavyzdinis pavadinimas**: pavyzdys, rodomas tuščiame pavadinimo lauke. Naudok jį, kai numatytasis pavadinimas netiktų kiekvienai diskusijai.
+- **Žymos**: žymos, pritaikomos kiekvienai naujai diskusijai. Autorius gali jas pašalinti.
+- **Kontekstas**: pradinis diskusijos tekstas. Naudok antraštes, klausimus ar nuorodas, kad padėtum žmonėms parašyti tai, ko reikia.
+- **Pakviesti**: ar pagal numatytuosius nustatymus pakviesti visus grupės narius. Žr. [Pasirink, kam pranešama pagal numatytuosius nustatymus](#choose-who-is-notified-by-default).
+- **Apklausų šablonai**: šiam procesui siūlomos apklausos. Jos pateikiamos naujos diskusijos formoje. Jos taip pat rodomos pirmosios, kai kas nors diskusijoje pradeda apklausą. Jos neprasideda automatiškai.
+- **Tik viena apklausa vienu metu**: neleidžia pradėti kitos apklausos, kol dabartinė apklausa nėra uždaryta. Naujiems šablonams pagal numatytuosius nustatymus nepažymėta.
+- **Komentarų ilgio riba**: pasirenkamas didžiausias komentarų ilgis.
+- **Priedus gali pridėti tik administratoriai**: apriboja naujų failų ir įterptųjų paveikslėlių pridėjimą tik gijos administratoriams ir grupės administratoriams diskusijose, pradėtose iš šio šablono.
+
+Numatytąjį pavadinimą naudok tik tada, kai jis išliks tikslus. Priešingu atveju parašyk pavyzdinį pavadinimą, kuris paragintų autorių įvardyti konkrečią peržiūrą, laikotarpį, dokumentą ar sprendimą.
+
+<!-- translation-section: example-bottle-trial-review -->
+
+## Pavyzdys: butelių bandymo peržiūra
+
+Avižų pieno kooperatyvas po kiekvieno ciklo peržiūri savo grąžinamų butelių bandymą. Jo šablonas pavadintas „Butelių bandymo peržiūra“ ir turi numatytąjį pavadinimą. Jis prideda žymą „Butelių bandymas“. Jo kontekste narių prašoma perskaityti savaitinę ataskaitą ir įvertinti grąžinimo rodiklius, plovimo įrašus, kavinių atsiliepimus ir transporto išlaidas. Jame rekomenduojama nuomonių patikra, o po jos – Sutikimas.
+
+Tai gerai veikia kaip šablonas, nes tikslas ir duomenys kiekvieną ciklą išlieka tie patys. Keičiasi tik pastebėjimai ir sprendimai.
+
+<!-- translation-section: create-a-template -->
+
+## Sukurk šabloną
+
+Grupės administratoriai šablonų sąraše gali pasirinkti **Naujas šablonas**. Pasirink pavyzdį iš Loomio galerijos arba pradėk nuo tuščio šablono, tada jį pritaikyk ir išsaugok.
+
+Galerijoje gali ieškoti arba filtruoti. Pavyzdys nepridedamas prie tavo grupės, kol jo neišsaugai.
+
+<!-- translation-section: save-an-existing-discussion-as-a-template -->
+
+### Išsaugok esamą diskusiją kaip šabloną
+
+Veiksmų meniu po diskusijos kontekstu pasirink **Išsaugoti kaip šabloną**. Naujas šablonas išlaiko diskusijos pavadinimą, kontekstą, žymas ir gijos nustatymus. Pridėk šablono paantraštę, peržiūrėk turinį ir pasirink **Išsaugoti šabloną**. Išsaugotas šablonas atsiranda grupės šablonų sąraše.
+
+Šį veiksmą gali naudoti grupės administratoriai. Nariai taip pat gali jį naudoti, kai įjungtas nustatymas **Nariai gali kurti šablonus**. Veiksmas pasiekiamas grupėje vykstančioms diskusijoms.
+
+<!-- translation-section: manage-the-template-list -->
+
+## Tvarkyk šablonų sąrašą
+
+Sukūrus grupę, Loomio prideda šablonų rinkinį, pritaikytą grupės tipui. Iš pradžių matomi tik **Tuščias šablonas** ir **Bandomoji diskusija**. Kiti yra paslėpti, ir administratoriai gali juos atskleisti.
+
+Grupės administratoriai gali naudoti veiksmų meniu šalia šablono, kad galėtų:
+
+- redaguoti jo turinį ir nustatymus;
+- paslėpti jį iš šablonų sąrašo;
+- atskleisti jį iš skilties **Paslėpti šablonai**;
+- pakeisti matomų šablonų tvarką;
+- eksportuoti jį kaip JSON failą; arba
+- jį ištrinti.
+
+Paslėpus šabloną, jis išsaugomas vėlesniam naudojimui. Ištrynus šabloną, iš jo pradėtos diskusijos neištrinamos.
+
+<!-- translation-section: share-templates-between-groups -->
+
+## Dalinkis šablonais tarp grupių
+
+Šablono veiksmų meniu pasirink **Eksportuoti JSON**, kad atsisiųstum jį kaip failą. Kad panaudotum jį kitoje grupėje, pasirink **Naujas šablonas**, tada **Importuoti JSON**. Atsidaro forma su importuotu turiniu, kad prieš išsaugant galėtum jį peržiūrėti.
+
+Nuorodos į pasirinktinius apklausų šablonus į failą neįtraukiamos. Tuos apklausų šablonus eksportuok ir importuok atskirai.
+
+<!-- translation-section: let-members-create-templates -->
+
+## Leisk nariams kurti šablonus
+
+Pagal numatytuosius nustatymus kurti ir redaguoti šablonus gali tik grupės administratoriai. Administratorius gali įjungti **Nariai gali kurti šablonus** skiltyje **Grupės nustatymai** → **Leidimai**.
+
+Kai tai įjungta, nariai gali kurti diskusijų ir apklausų šablonus bei redaguoti savo sukurtus šablonus. Administratoriai gali redaguoti kiekvieną grupės šabloną. Išsaugotas nario šablonas atsiranda grupės šablonų sąraše, todėl prieš įjungiant šį leidimą verta susitarti dėl pavadinimų ir peržiūros tvarkos.
+
+<!-- translation-section: templates-for-non-members -->
+
+## Šablonai ne nariams
+
+Jei įjungtas nustatymas **Ne nariai gali pradėti diskusijas**, žmonės už grupės ribų renkasi iš to paties šablonų sąrašo. Jų diskusijos forma pagal numatytuosius nustatymus niekada nepakviečia grupės. Žr. [Rink privačius pateikimus](/en/user_manual/discussions/private_submissions).
+
+<!-- translation-section: related -->
+
+## Susiję
+
+- [Apklausų šablonai](/en/user_manual/polls/poll_templates)

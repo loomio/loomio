@@ -1,0 +1,174 @@
+---
+et:
+  timezones:
+    local: Kohalik aeg (%{value})
+    regions:
+      Africa/Algiers: Aafrika / Alžiir
+      Africa/Cairo: Aafrika / Kairo
+      Africa/Casablanca: Aafrika / Casablanca
+      Africa/Harare: Aafrika / Harare (Zimbabwe)
+      Africa/Johannesburg: Aafrika / Johannesburg (Lõuna-Aafrika)
+      Africa/Monrovia: Aafrika / Monrovia
+      Africa/Nairobi: Aafrika / Nairobi
+      America/Adak: Ameerika / Adak (Aleuudid)
+      America/Argentina/Buenos_Aires: Ameerika / Argentina / Buenos Aires
+      America/Asuncion: Ameerika / Asunción
+      America/Bogota: Ameerika / Bogotá
+      America/Cambridge_Bay: Ameerika / Cambridge Bay (Nunavut)
+      America/Caracas: Ameerika / Caracas
+      America/Chicago: Ameerika / Chicago (USA keskaeg)
+      America/Chihuahua: Ameerika / Chihuahua
+      America/Dawson: Ameerika / Dawson (Yukon)
+      America/Dawson_Creek: Ameerika / Dawson Creek (Briti Columbia)
+      America/Denver: Ameerika / Denver (USA mäestikuaeg)
+      America/Edmonton: Ameerika / Edmonton (Alberta)
+      America/Fort_Nelson: Ameerika / Fort Nelson (Briti Columbia)
+      America/Glace_Bay: Ameerika / Glace Bay (Nova Scotia)
+      America/Goose_Bay: Ameerika / Goose Bay (Labrador)
+      America/Guatemala: Ameerika / Guatemala
+      America/Guyana: Ameerika / Guyana
+      America/Halifax: Ameerika / Halifax (Nova Scotia)
+      America/Havana: Ameerika / Havanna
+      America/Indiana/Indianapolis: Ameerika / Indiana / Indianapolis (Indiana)
+      America/Inuvik: Ameerika / Inuvik (Loodealad)
+      America/Iqaluit: Ameerika / Iqaluit (Nunavut)
+      America/Juneau: Ameerika / Juneau (Alaska)
+      America/La_Paz: Ameerika / La Paz
+      America/Lima: Ameerika / Lima
+      America/Los_Angeles: Ameerika / Los Angeles (USA Vaikse ookeani aeg)
+      America/Mazatlan: Ameerika / Mazatlán
+      America/Mexico_City: Ameerika / México
+      America/Miquelon: Ameerika / Saint-Pierre ja Miquelon
+      America/Moncton: Ameerika / Moncton (New Brunswick)
+      America/Monterrey: Ameerika / Monterrey
+      America/Montevideo: Ameerika / Montevideo
+      America/New_York: Ameerika / New York (USA idaaeg)
+      America/Nuuk: Ameerika / Nuuk
+      America/Panama: Ameerika / Panama
+      America/Phoenix: Ameerika / Phoenix (Arizona)
+      America/Puerto_Rico: Ameerika / Puerto Rico
+      America/Rankin_Inlet: Ameerika / Rankin Inlet (Nunavut)
+      America/Regina: Ameerika / Regina (Saskatchewan)
+      America/Resolute: Ameerika / Resolute (Nunavut)
+      America/Santiago: Ameerika / Santiago
+      America/Sao_Paulo: Ameerika / São Paulo
+      America/St_Johns: Ameerika / St. John's (Newfoundland)
+      America/Swift_Current: Ameerika / Swift Current (Saskatchewan)
+      America/Tijuana: Ameerika / Tijuana
+      America/Toronto: Ameerika / Toronto (Ontario)
+      America/Vancouver: Ameerika / Vancouver (Briti Columbia)
+      America/Whitehorse: Ameerika / Whitehorse (Yukon)
+      America/Winnipeg: Ameerika / Winnipeg (Manitoba)
+      Antarctica/Troll: Antarktika / Trolli jaam (Antarktika)
+      Asia/Almaty: Aasia / Almatõ
+      Asia/Baghdad: Aasia / Bagdad
+      Asia/Baku: Aasia / Bakuu
+      Asia/Bangkok: Aasia / Bangkok
+      Asia/Beirut: Aasia / Beirut
+      Asia/Chongqing: Aasia / Chongqing
+      Asia/Colombo: Aasia / Colombo
+      Asia/Dhaka: Aasia / Dhaka
+      Asia/Gaza: Aasia / Gaza
+      Asia/Hong_Kong: Aasia / Hongkong
+      Asia/Irkutsk: Aasia / Irkutsk
+      Asia/Jakarta: Aasia / Jakarta
+      Asia/Jerusalem: Aasia / Jeruusalemm
+      Asia/Kabul: Aasia / Kabul
+      Asia/Kamchatka: Aasia / Kamtšatka
+      Asia/Karachi: Aasia / Karachi
+      Asia/Kathmandu: Aasia / Katmandu
+      Asia/Kolkata: Aasia / Kolkata (India)
+      Asia/Krasnoyarsk: Aasia / Krasnojarsk
+      Asia/Kuala_Lumpur: Aasia / Kuala Lumpur
+      Asia/Kuwait: Aasia / Kuveit
+      Asia/Magadan: Aasia / Magadan
+      Asia/Muscat: Aasia / Masqat
+      Asia/Novosibirsk: Aasia / Novosibirsk
+      Asia/Rangoon: Aasia / Yangon (Myanmar)
+      Asia/Riyadh: Aasia / Riyadh
+      Asia/Seoul: Aasia / Soul
+      Asia/Shanghai: Aasia / Shanghai
+      Asia/Singapore: Aasia / Singapur
+      Asia/Srednekolymsk: Aasia / Srednekolõmsk
+      Asia/Taipei: Aasia / Taipei
+      Asia/Tashkent: Aasia / Taškent
+      Asia/Tbilisi: Aasia / Thbilisi
+      Asia/Tehran: Aasia / Teheran
+      Asia/Tokyo: Aasia / Tokyo
+      Asia/Ulaanbaatar: Aasia / Ulaanbaatar
+      Asia/Urumqi: Aasia / Ürümqi
+      Asia/Vladivostok: Aasia / Vladivostok
+      Asia/Yakutsk: Aasia / Jakutsk
+      Asia/Yekaterinburg: Aasia / Jekaterinburg
+      Asia/Yerevan: Aasia / Jerevan
+      Atlantic/Azores: Atlandi ookean / Assoorid
+      Atlantic/Cape_Verde: Atlandi ookean / Roheneemesaared
+      Atlantic/South_Georgia: Atlandi ookean / Lõuna-Georgia saar
+      Australia/Adelaide: Austraalia / Adelaide (Lõuna-Austraalia)
+      Australia/Brisbane: Austraalia / Brisbane (Queensland)
+      Australia/Canberra: Austraalia / Canberra (Austraalia pealinna ala)
+      Australia/Darwin: Austraalia / Darwin (Põhjaterritoorium)
+      Australia/Eucla: Austraalia / Eucla (Lääne-Austraalia)
+      Australia/Hobart: Austraalia / Hobart (Tasmaania)
+      Australia/Lord_Howe: Austraalia / Lord Howe saar
+      Australia/Melbourne: Austraalia / Melbourne (Victoria)
+      Australia/Perth: Austraalia / Perth (Lääne-Austraalia)
+      Australia/Sydney: Austraalia / Sydney (Uus-Lõuna-Wales)
+      Etc/GMT+12: Muu / Rahvusvaheline kuupäevaraja lääs (UTC−12)
+      Etc/UTC: Muu / Koordineeritud maailmaaeg (UTC)
+      Europe/Amsterdam: Euroopa / Amsterdam
+      Europe/Athens: Euroopa / Ateena
+      Europe/Belgrade: Euroopa / Belgrad
+      Europe/Berlin: Euroopa / Berliin
+      Europe/Bratislava: Euroopa / Bratislava
+      Europe/Brussels: Euroopa / Brüssel
+      Europe/Bucharest: Euroopa / Bukarest
+      Europe/Budapest: Euroopa / Budapest
+      Europe/Copenhagen: Euroopa / Kopenhaagen
+      Europe/Dublin: Euroopa / Dublin
+      Europe/Helsinki: Euroopa / Helsingi
+      Europe/Istanbul: Euroopa / Istanbul
+      Europe/Kaliningrad: Euroopa / Kaliningrad
+      Europe/Kiev: Euroopa / Kiiev (Ukraina)
+      Europe/Lisbon: Euroopa / Lissabon
+      Europe/Ljubljana: Euroopa / Ljubljana
+      Europe/London: Euroopa / London
+      Europe/Madrid: Euroopa / Madrid
+      Europe/Minsk: Euroopa / Minsk
+      Europe/Moscow: Euroopa / Moskva
+      Europe/Paris: Euroopa / Pariis
+      Europe/Prague: Euroopa / Praha
+      Europe/Riga: Euroopa / Riia
+      Europe/Rome: Euroopa / Rooma
+      Europe/Samara: Euroopa / Samara
+      Europe/Sarajevo: Euroopa / Sarajevo
+      Europe/Skopje: Euroopa / Skopje
+      Europe/Sofia: Euroopa / Sofia
+      Europe/Stockholm: Euroopa / Stockholm
+      Europe/Tallinn: Euroopa / Tallinn
+      Europe/Vienna: Euroopa / Viin
+      Europe/Vilnius: Euroopa / Vilnius
+      Europe/Volgograd: Euroopa / Volgograd
+      Europe/Warsaw: Euroopa / Varssavi
+      Europe/Zagreb: Euroopa / Zagreb
+      Europe/Zurich: Euroopa / Zürich
+      Pacific/Apia: Vaikne ookean / Apia
+      Pacific/Auckland: Vaikne ookean / Auckland (Uus-Meremaa)
+      Pacific/Chatham: Vaikne ookean / Chathami saared (Uus-Meremaa)
+      Pacific/Easter: Vaikne ookean / Lihavõttesaar (Tšiili)
+      Pacific/Fakaofo: Vaikne ookean / Fakaofo (Tokelau)
+      Pacific/Fiji: Vaikne ookean / Fidži
+      Pacific/Gambier: Vaikne ookean / Gambieri saared
+      Pacific/Guadalcanal: Vaikne ookean / Guadalcanal (Saalomoni Saared)
+      Pacific/Guam: Vaikne ookean / Guam
+      Pacific/Honolulu: Vaikne ookean / Honolulu (Hawaii)
+      Pacific/Kiritimati: Vaikne ookean / Kiritimati (Kiribati)
+      Pacific/Majuro: Vaikne ookean / Majuro (Marshalli Saared)
+      Pacific/Marquesas: Vaikne ookean / Markiisaared
+      Pacific/Midway: Vaikne ookean / Midway saared
+      Pacific/Norfolk: Vaikne ookean / Norfolki saar
+      Pacific/Noumea: Vaikne ookean / Nouméa (Uus-Kaledoonia)
+      Pacific/Pago_Pago: Vaikne ookean / Pago Pago (Ameerika Samoa)
+      Pacific/Pitcairn: Vaikne ookean / Pitcairni saared
+      Pacific/Port_Moresby: Vaikne ookean / Port Moresby (Paapua Uus-Guinea)
+      Pacific/Tongatapu: Vaikne ookean / Tongatapu (Tonga)

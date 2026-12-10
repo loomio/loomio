@@ -72,3 +72,12 @@ nb:
 cs:
   name: Čeština
   published: true
+lt:
+  name: Lietuvių
+  published: true
+et:
+  name: Eesti
+  published: true
+lv:
+  name: Latviešu
+  published: true

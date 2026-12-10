@@ -1,0 +1,167 @@
+---
+sections:
+  introduction: 640ab07f1e7726c6
+  find-the-right-help: bd9296ff081edb45
+  proposals: c1bb3deef645e2ba
+  polls: e07a1ab918bfc5c6
+  start-a-proposal-or-poll: 5890626db6dcbb68
+  choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
+  in-a-discussion: d57d23917bab162a
+  without-a-discussion: 5a89d96c028938d1
+  what-happens-next: 7fe113c92c0a58bd
+  1-create-it: 865fde10233c86d2
+  2-voting-opens: b8c98af780ab966d
+  3-people-vote: 8f224464c2e287c7
+  4-it-closes: c4df2e641d735e60
+  5-share-an-outcome: db206b84a8dcaf2c
+generated:
+  introduction: f4fae68f21aef868
+  find-the-right-help: f193dd9d459e1dc5
+  proposals: 79fb569a3589526c
+  polls: 9c6e2ad33f5174bf
+  start-a-proposal-or-poll: cfc5405ae5c42d46
+  choose-whether-to-use-a-discussion: 46ecc0baa7f053e5
+  in-a-discussion: 291b4405beddb2be
+  without-a-discussion: 276685eb44dd63d3
+  what-happens-next: 44b508900ed51517
+  1-create-it: 6dd6fae84c3a404b
+  2-voting-opens: 710ca1a64fb9755c
+  3-people-vote: 257a53024966c686
+  4-it-closes: '0685060d0979b1b3'
+  5-share-an-outcome: b05613c282731389
+title: Priekšlikumi un aptaujas
+title_source: d45b4ba3cb7a27cb
+title_generated: 1086d64deae9c839
+translated:
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-11'
+source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
+---
+
+<!-- translation-section: introduction -->
+
+# Priekšlikumi un aptaujas
+
+Priekšlikumi un aptaujas apkopo strukturētas grupas atbildes. Izmanto tos, lai pārbaudītu ideju, pieņemtu lēmumu, noteiktu prioritātes, ieplānotu tikšanos vai ievēlētu pārstāvjus.
+
+<!-- translation-section: find-the-right-help -->
+
+## Atrodi īsto palīdzību
+
+Šīs rokasgrāmatas sadaļas atbild uz dažādiem jautājumiem:
+
+| Ja vēlies… | Lasi… |
+|---|---|
+| Izvēlēties, ko dalībniekiem vajadzētu paust | [Priekšlikumi](../proposals/) vai [Aptaujas](../proposal_types/) |
+| Izmantot konkrētu priekšlikuma veidni | [Noskaņojuma pārbaude](../proposals/sense_check/), [Padoms](../proposals/advice/), [Piekrišana](../proposals/consent/) vai [Konsenss](../proposals/consensus/) |
+| Konfigurēt grupai pieejamās veidnes | [Aptauju veidnes](../poll_templates/) |
+| Vadīt lēmuma pieņemšanu no diskusijas līdz secinājumam | [Lēmumu pieņemšana](/guides/making-decisions/) |
+
+**Balsošanas metode** nosaka, kā cilvēki atbild un kā tiek aprēķināti rezultāti. **Aptaujas veidne** ir atkārtoti izmantojama konfigurācija, kas veidota uz balsošanas metodes pamata ar iepriekš iestatītām instrukcijām, variantiem un iestatījumiem. **Lēmumu pieņemšanas process** var ietvert diskusiju un vairākas veidnes, pirms grupa nonāk pie secinājuma.
+
+<!-- translation-section: proposals -->
+
+## Priekšlikumi
+
+Priekšlikums aicina cilvēkus atbildēt uz paziņojumu vai rīcības plānu. Loomio ietver veidnes biežākajiem mērķiem:
+
+- [Noskaņojuma pārbaude](../proposals/sense_check/) apkopo agrīnās reakcijas;
+- [Padoms](../proposals/advice/) apkopo ieteikumus lēmuma pieņēmējam;
+- [Piekrišana](../proposals/consent/) pārbauda, vai ir būtiski iebildumi; un
+- [Konsenss](../proposals/consensus/) tiecas pēc kopīgas vienošanās.
+
+Skati [Priekšlikumi](../proposals/), lai tos salīdzinātu.
+
+<!-- translation-section: polls -->
+
+## Aptaujas
+
+Izmanto aptauju, kad dalībniekiem jāizvēlas, jāvērtē, jāsadala punkti, jāsarindo, jānorāda sava pieejamība vai jānodod balss vēlēšanās:
+
+- [Izvēle](../choose/) noskaidro populārākos variantus;
+- [Vērtējums](../score/) novērtē katru variantu skalā;
+- [Sadale](../allocate/) sadala ierobežotu punktu budžetu;
+- [Sarindošana](../rank/) noskaidro kopējo prioritāšu secību;
+- [Laika aptauja](../meeting_polls/) noskaidro, kad cilvēki ir pieejami; un
+- [STV vēlēšanas](../stv/) proporcionāli ievēl vairākus uzvarētājus.
+
+Skati [Aptaujas](../proposal_types/), lai tās salīdzinātu.
+
+<!-- translation-section: start-a-proposal-or-poll -->
+
+## Sāc priekšlikumu vai aptauju
+
+<!-- translation-section: choose-whether-to-use-a-discussion -->
+
+### Izvēlies, vai izmantot diskusiju
+
+Sāc priekšlikumu vai aptauju diskusijā, kad cilvēkiem pirms atbildēšanas vajadzīgs konteksts, jautājumi vai saruna. Diskusijā laika gaitā var būt vairāki priekšlikumi, saglabājot grozījumus un galīgo secinājumu vienā ierakstā.
+
+Izveido atsevišķu aptauju, kad diskusija jau notikusi citur, piemēram, sapulcē, vai kad jautājums ir vienkāršs un tev tikai jāapkopo atbildes. Iekļauj pietiekami daudz informācijas vai saiti uz kontekstu, lai balsotāji zinātu, uz ko viņi atbild.
+
+<!-- translation-section: in-a-discussion -->
+
+### Diskusijā
+
+Atver diskusiju, ritini līdz atbildes laukam, izvēlies **Sākt balsošanu** un izvēlies veidni.
+
+![](process_run.png)
+
+<!-- translation-section: without-a-discussion -->
+
+### Bez diskusijas
+
+Atver cilni **Aptaujas** grupas lapā, izvēlies **Jauna aptauja** un izvēlies veidni.
+
+![](standalone_poll.png)
+
+Ja izveido diskusiju un aptauju vienlaikus tikai tādēļ, lai veiktu balsošanu, izvairies no divkāršas paziņošanas cilvēkiem. Sāc diskusiju, nenosūtot viņiem paziņojumu, un izmanto aptaujas ielūgumu, vai arī izveido aptauju bez diskusijas.
+
+<!-- translation-section: what-happens-next -->
+
+## No sākuma līdz secinājumam
+
+Priekšlikums vai aptauja iziet šādus posmus.
+
+<!-- translation-section: 1-create-it -->
+
+### 1. Izveido to
+
+Piešķir tai nosaukumu un aprakstu, pārbaudi tās variantus un iestatījumus, kā arī iestati slēgšanas laiku. Pēc tam izvēlies, kad sākas balsošana:
+
+- **Balsošana sākas uzreiz** atver to, tiklīdz tu to sāc.
+- **Atvēršanas datums** to ieplāno. Cilvēki to var redzēt jau iepriekš, bet nevar balsot, kamēr tā nav atvērta.
+- Ja neizvēlies nevienu no tiem, tā tiek saglabāta kā melnraksts.
+
+<!-- translation-section: 2-voting-opens -->
+
+### 2. Sākas balsošana
+
+Kad sākas balsošana, Loomio paziņo cilvēkiem, kurus tu ielūdzi. Skati [Balsotāju pārvaldība](../manage_voters/).
+
+<!-- translation-section: 3-people-vote -->
+
+### 3. Cilvēki balso
+
+Kamēr tā ir atvērta, cilvēki var balsot, pievienot balss pamatojumu un mainīt savu balsi. Rezultāti tiek atjaunināti, cilvēkiem balsojot, ja vien rezultāti nav paslēpti līdz slēgšanai. Pēc noklusējuma cilvēki, kuri nav balsojuši, saņem atgādinājumu 24 stundas pirms slēgšanas.
+
+<!-- translation-section: 4-it-closes -->
+
+### 4. Tā tiek slēgta
+
+Aptauja tiek automātiski slēgta slēgšanas laikā, vai arī pavediena administrators to var slēgt priekšlaicīgi. Pēc slēgšanas pavediena administrators to var atvērt no jauna ar jaunu slēgšanas laiku. Aptaujas, kurās rezultāti ir paslēpti līdz balsošanas slēgšanai, tostarp anonīmās aptaujas, nevar atvērt no jauna; tu vari pagarināt to slēgšanas laiku, kamēr tās vēl ir atvērtas.
+
+<!-- translation-section: 5-share-an-outcome -->
+
+### 5. Kopīgo secinājumu
+
+Kad aptauja tiek slēgta, Loomio lūdz pavediena administratoriem kopīgot secinājumu.
+
+![Uzaicinājums ievadīt secinājumu pēc priekšlikuma slēgšanas](outcome_prompt.png)
+
+Secinājums norāda, kas tika nolemts un kas notiks tālāk. Tas parādās virs rezultātiem, lai tas būtu pirmais, ko cilvēki izlasa. Kad to publicē, vari paziņot cilvēkiem — viņi saņems e-pastu ar rezultātiem un secinājumu.
+
+Vari arī iestatīt **Pārskatīšanas datumu**, lai Loomio šajā datumā atgādinātu tev pārskatīt lēmumu.
+
+![Publicēts secinājums ar pārskatīšanas datumu](outcome_published.png)

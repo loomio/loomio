@@ -1,0 +1,822 @@
+---
+et:
+  group_export_started: Grupi andmete eksport algas
+  error:
+    access_denied: Sul pole selleks õigust
+  thread_markdown:
+    poll: Hääletus
+    no_activity: Kommentaare, hääletusi, hääli ega järeldusi veel pole
+    voted: "%{author} hääletas: %{response}"
+    voted_hidden: "%{author} hääletas"
+    vote_removed: "%{author}: hääl eemaldatud"
+    not_voted: "%{author}: ei ole hääletanud"
+    superseded: asendatud
+    shared_outcome: "%{author} jagas järeldust"
+    removed: Eemaldatud
+    status: "**Olek:** %{value}"
+    anonymous_voting: "**Anonüümne hääletamine:** %{value}"
+    options: "**Valikud:** %{value}"
+    'yes': Jah
+    closed: Suletud %{value}
+    scheduled_to_open: Avaneb %{value}
+    open_until: Avatud; sulgub %{value}
+    open: Avatud
+    current_results: Praegused tulemused
+    hidden_until_closed: Peidetud kuni hääletuse sulgemiseni
+    hidden_until_voted: Peidetud kuni vaataja hääletab
+    voters: Hääletajad
+    target: Eesmärk
+    available: Saadaval
+    available_if_needed: Vajadusel saadaval
+    unavailable: Pole saadaval
+    anonymous: Anonüümne
+    no_voters: Hääletajaid pole
+    score: 'skoor: %{value}'
+    none_of_the_above: Ükski neist
+    no_option_selected: Valikut pole valitud
+    review_date: "**Ülevaatamise kuupäev:** %{value}"
+  locale_names:
+    en: Inglise
+    be-BY: Valgevene
+    bg-BG: Bulgaaria
+    ca: Katalaani
+    cs: Tšehhi
+    zh-TW: Hiina (traditsiooniline, Taiwan)
+    da: Taani
+    de: Saksa
+    es: Hispaania
+    eo: Esperanto
+    el: Kreeka
+    fr: Prantsuse
+    he: Heebrea
+    id: Indoneesia
+    it: Itaalia
+    hu: Ungari
+    ja: Jaapani
+    ko: Korea
+    ml: Malajalami
+    nl-NL: Hollandi
+    pl: Poola
+    pt-BR: Portugali (Brasiilia)
+    ro: Rumeenia
+    sr: Serbia (ladina)
+    sr-RS: Serbia (kirillitsa)
+    sk: Slovaki
+    sv: Rootsi
+    vi: Vietnami
+    tr: Türgi
+    uk: Ukraina
+    an: Aragoni
+    ar: Araabia
+    cmn: Hiina (mandariini)
+    hr: Horvaadi
+    it-CH: Itaalia (Šveits)
+    fi: Soome
+    gl: Galeegi
+    ga-IE: Iiri (Iirimaa)
+    hi: Hindi
+    km: Khmeeri
+    lv: Läti
+    mk: Makedoonia
+    mi: Maoori
+    fa-IR: Pärsia (Iraan)
+    pt-PT: Portugali
+    ru: Vene
+    sl: Sloveeni
+    te: Telugu
+    ur: Urdu
+    ur-PK: Urdu (Pakistan)
+    be: Valgevene
+    pt: Portugali
+    zh: Hiina (traditsiooniline, Taiwan)
+    zh-HK: Hiina (traditsiooniline, Taiwan)
+  poll_templates:
+    practice_proposal:
+      title: Hakkan asjale pihta saama
+      process_name: Harjutusettepanek
+      process_subtitle: Õpi ettepanekute toimimist ühte proovides
+      process_introduction: "<p>Aita oma grupil Loomios ettepanekute kasutamisega harjuda. See on turvaline ja lihtne viis hääletamist proovida ning näha, kuidas kõik kokku sobitub.</p>"
+      details: "<p>See on harjutus, et kõik saaksid Loomio ettepanekute toimimisega harjuda.</p><p>Palun hääleta ja lisa soovi korral ka põhjendus.</p><p>Ei mingit pinget ega päris tagajärgi. See on lihtsalt võimalus ettepanekutega tutvuda!</p>"
+      outcome_statement: "<p>Aitäh harjutusettepanekus osalemast! \U0001F389</p><p>See oli lihtsalt võimalus näha, kuidas hääletamine ja kommenteerimine Loomios toimivad. Päris otsust siin ei tehta – loodetavasti aitas see kõigil protsessiga tutvuda.</p>"
+      title_v2: Ananass kuulub pitsa peale
+      process_subtitle_v2: Proovi ettepanekut, et teaksid, kuidas hääletamine toimib
+      process_introduction_v2: "<p>Lõbus viis oma grupiga Loomios hääletamist proovida. Vali kerge küsimus, lase inimestel hääletada ja põhjendus lisada – ei mingit päris otsust, ainult harjutus.</p>"
+      details_v2: "<p>See on harjutusettepanek – päris otsust siin ei tehta.</p><p>Proovi hääletada ja põhjendus lisada, et näha, kuidas ettepanekud Loomios toimivad.</p>"
+      outcome_statement_v2: "<p>Aitäh ettepanekut proovimast! Nüüd tead, kuidas hääletamine Loomios toimib.</p>"
+      agree_meaning: Olen sellega nõus
+      agree_prompt: Miks oled nõus?
+      abstain_meaning: Mul pole selle kohta arvamust
+      abstain_prompt: On sul mõtteid?
+      disagree_meaning: Olen selle vastu
+      disagree_prompt: Miks oled vastu?
+    try_loomio:
+      process_name: Proovime Loomiot
+      process_subtitle: Kutsu grupp koos Loomiot proovima
+      process_introduction: "<p>Loomiost maksimumi võtmiseks on vaja grupi ühist pühendumust. See ettepanek aitab grupil otsustada, kas panustada aega ja vaeva Loomio põhjalikumasse proovimisse — olgu selleks prooviperioodi kokkuleppimine või koos paketi tellimine.</p>"
+      title: Lepime kokku, et proovime koos Loomiot
+      details: "<p>Loomio tõhus kasutamine nõuab grupi ühist pingutust — see toimib ainult siis, kui inimesed kohale tulevad ja osalevad.</p><p>See ettepanek kutsub kõiki üles prooviperioodil Loomiot aktiivselt kasutama. See tähendab keskkonnas käimist, ettepanekute üle hääletamist ja aruteludes osalemist.</p><p>Kui sul on selle suhtes muresid, esita vastuväide ja ütle, mis peaks muutuma — selleks vastuväite valik ongi.</p>"
+      outcome_statement: "<p>Jaga selle ettepaneku järeldust grupiga — mida otsustati ja mis saab edasi.</p>"
+      consent_meaning: Olen valmis proovima
+      consent_prompt: Mida sa Loomio kasutamiselt enim ootad?
+      objection_meaning: Mul on mure, millega peame esmalt tegelema
+      objection_prompt: Mis peab muutuma, enne kui saad pühenduda?
+    proposal:
+      process_subtitle: Esita ettepanek otsuse tegemiseks
+      process_introduction: '<p>Klassikaline Loomio ettepanek aitab teha otsuse, muutes arutelu selgeks järelduseks.</p><p>Paku välja tegevuskava ja kutsu inimesi hääletama: nõus, erapooletu või vastu.</p><p>Hääletades saab igaüks lisada põhjenduse, miks ta nii hääletas. Näed, milline on teiste seisukoht ja miks.</p><p>Nii saad ettepanekuga kutsuda inimesi vastama, avastada uut infot ja luua ühist arusaama, et grupp saaks teha parema ja teadlikuma otsuse.</p><p>Ettepanek ja sellega seotud arutelu loovad selge ülevaate sellest, kuidas otsuseni jõuti.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/simple_decision_process"><u>Loe lähemalt klassikalise Loomio ettepaneku kasutamisest lihtsas otsustusprotsessis</u></a>.</p>'
+      title: Kinnita uus brändikontseptsioon
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Millise otsuse pead tegema?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mida sa inimestelt palud?</strong></h3><p></p> <p>Ettepaneku vastuvõtmiseks peab enamik liikmeid hääletama „Nõus“.</p><p>Kui oled „Vastu“, selgita miks ja mis peaks muutuma, et saaksid olla „Nõus“.</p>
+      agree: Nõus
+      agree_meaning: Toetan ettepanekut
+      agree_prompt: Mis sulle selle ettepaneku juures meeldib ja kuidas see grupile kasu toob?
+      abstain: Erapooletu
+      abstain_meaning: Valin mitte hääletada või ei saa selle otsuse üle hääletada.
+      abstain_prompt: Miks jääd erapooletuks või ei tunne, et saaksid selle otsuse üle hääletada?
+      disagree: Vastu
+      disagree_meaning: Midagi selles ettepanekus peab muutuma, enne kui saan seda toetada.
+      disagree_prompt: Kuidas saaks seda ettepanekut parandada, et saaksid seda toetada?
+    advice:
+      process_subtitle: Küsi nõu otsuse kohta, mille pead tegema
+      process_introduction: <p>Küsi otsuse tegemisel nõu inimestelt, keda see mõjutab või kellel on asjatundlikkust, et saaksid teha oma organisatsioonile parema otsuse.</p><ul><li><p>Nõu aitab sul teha oma organisatsioonile parema otsuse.</p></li><li><p>Tugevda suhteid, õppimisvõimalusi ja mitmekesist sisendit.&nbsp;&nbsp;</p></li><li><p>Innusta algatusvõimet, loovust ja meeldivamat tööd.</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Loe lähemalt nõustamisprotsessist</u></a>.</p>
+      title: Aita Takashil uus arvuti osta
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Millise otsuse pead tegema?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-advice-are-you-asking-from-people-to-help-you-make-a-go"><strong>Millist nõu sa inimestelt hea otsuse tegemiseks küsid?</strong></h3><p></p><p>Ootan sinu sisendit, et teha meie organisatsioonile hea otsus.</p>
+      agree: Nõus
+      agree_meaning: Andsin selle otsuse kohta oma nõu
+      agree_prompt: Võta oma nõuanne kokku või lisa abistav kommentaar
+      abstain: Erapooletu
+      abstain_meaning: Mul ei ole nõu anda
+      abstain_prompt: Kas sul on kommentaare, mis võiksid abiks olla?
+      outcome_statement: "<p>Aitäh minu nõustamisvoorus osalemast!</p>"
+    consent:
+      process_subtitle: Tee otsus, mida on turvaline proovida, ilma vastuväideteta
+      process_subtitle_v2: Liigu edasi, kui keegi ei esita vastuväidet
+      process_introduction_v2: "<p><strong>Nõusolek</strong> küsib, kas ettepanekut on turvaline proovida, mitte kas see on täiuslik. Ettepanek läheb läbi seni, kuni keegi ei esita sisulist vastuväidet. Kui keegi esitab vastuväite, töötab grupp selle lahendamise nimel — ja kuna osalejad saavad ettepaneku arenedes oma häält muuta, saavad vastuväidetest takistuse asemel parendamise tööriist.</p>"
+      process_introduction: <p>Küsi nõusolekut otsusele, mille pead tegema, nii et ettepanekule pole sisulisi vastuväiteid — nii saad teha organisatsioonile kiire otsuse, mida on turvaline proovida.</p><ul><li><p>Püüdle „piisavalt hea“ otsuse poole</p></li><li><p>Kaasa erinevaid hääli toimiva ettepaneku loomiseks</p></li><li><p>Küsi, kas kellelgi on põhjendatud vastuväide</p></li><li><p>Täienda ettepanekut vastuväidete lahendamiseks</p></li></ul> <p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Loe lähemalt nõusolekuprotsessist</a>.</p>
+      title: Palka Chloe disaineri rolli
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Millise otsuse pead tegema?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-are-you-asking-of-people-in-this-proposal"><strong>Mida sa selle ettepanekuga inimestelt palud?</strong></h3><p></p><p>Kui sul on vastuväide, ütle palun miks ja paku ettepanekusse muudatus, mis muudab selle turvaliseks.</p><p>Pea meeles, et otsime nõusolekut „piisavalt heale“ otsusele, mida on turvaline proovida, et saaksime teha oma organisatsioonile hea otsuse.</p>
+      consent: Nõusolek
+      consent_meaning: Ettepanekut on turvaline proovida
+      consent_prompt: Mis sulle ettepaneku juures meeldib ja kuidas see organisatsioonile kasuks tuleb?
+      objection: Vastuväide
+      objection_meaning: Mul on põhjendatud vastuväide ja arvan, et ettepanek tekitab kahju
+      objection_prompt: Millist muudatust on vaja, et ettepanekut oleks 'turvaline proovida' ja saaksid seda toetada?
+      details_v2: "<h3><strong>Millise otsuse pead tegema?</strong></h3><p></p><h3><strong>Miks see on oluline?</strong></h3><p></p><h3><strong>Mida sa selle ettepanekuga inimestelt küsid?</strong></h3><p></p><p>Me ei taotle täiuslikkust — anna nõusolek, kui ettepanek on piisavalt hea ja turvaline proovida. Kui sul on vastuväide, ütle, mida tuleks muuta, et see toimiks.</p>"
+      outcome_statement: "<p>Aitäh nõusolekuprotsessis osalemast.</p>"
+    consensus:
+      process_subtitle: Jõua kõigi osalejatega ühisele kokkuleppele
+      process_introduction_v2: "<p><strong>Konsensus</strong> sobib otsusteks, mille puhul on oluline, et kõik aktiivselt nõustuksid. Osalejad töötavad koos, et mõista üksteise vajadusi ja kujundada ettepanekut, kuni kogu grupp saab seda toetada. Kuna inimesed saavad arutelu arenedes oma häält muuta, soodustab see protsess ühekordse otsuse asemel sisulist dialoogi. See nõuab rohkem kannatlikkust kui teised meetodid, kuid loob tugevaima pühendumuse.</p><p>See mall sisaldab vaikimisi valikut <strong>Blokeerin</strong>. Blokeerimine ei sobi igale grupile — see võib tekitada vaidlusi või seda võidakse kuritarvitada. Kui sa oma otsustusprotsessis blokeerimist ei kasuta, soovitame malli muuta ja selle eemaldada.</p>"
+      process_introduction: <p>Loo vajaliku otsuse jaoks konsensus, et jõuda kokkuleppeni, mis arvestab kõigi osalejate vajaduste ja muredega.</p><ul><li><p>Aruta ja arenda ettepanekut koos</p></li><li><p>Kaasa ja austa kõiki osalejaid</p></li><li><p>Püüa saavutada enamiku nõusolek&nbsp;</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/consensus_process">Loe konsensusprotsessi kohta lähemalt</a>.</p>
+      title: Kinnita uus brändikontseptsioon
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Millise otsuse pead tegema?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Ettepaneku vastuvõtmiseks peab enamik liikmeid hääletama Nõus. </p><p>Kui valid Vastu, ütle miks ja mida tuleks muuta, et saaksid olla Nõus.</p>
+      details_v2: "<h3><strong>Millise otsuse pead tegema?</strong></h3><p></p><h3><strong>Miks see on oluline?</strong></h3><p></p><h3><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Jaga oma seisukohta ja põhjenda seda. Kui oled vastu, selgita, mida tuleks muuta, et saaksid seda toetada.</p>"
+      outcome_statement: "<p>Aitäh konsensusprotsessis osalemast.</p>"
+      agree: Nõus
+      agree_meaning: Toetan ettepanekut
+      agree_prompt: Mis sulle ettepaneku juures meeldib ja kuidas see organisatsioonile kasuks tuleb?
+      abstain: Erapooletu
+      abstain_meaning: See otsus ei mõjuta mind ja mulle sobib kõik, mida grupp otsustab
+      abstain_prompt: Miks jääd erapooletuks või ei saa selle otsuse üle hääletada?
+      disagree: Vastu
+      disagree_meaning: Selles ettepanekus tuleb midagi muuta, enne kui saan seda toetada
+      disagree_prompt: Kuidas saaks seda ettepanekut parandada, et saaksid seda toetada?
+      block: Blokeerin
+      block_meaning: Blokeerin selle ettepaneku ja arvan, et sellega ei tohiks edasi minna
+      block_prompt: Selgita oma vastuväidet sellele ettepanekule ja miks see ei tohiks edasi minna
+    majority:
+      process_subtitle: Tee otsus häälteenamusega
+      process_introduction: "<p><strong>Enamus</strong> on lihtsaim viis grupi otsuse tegemiseks — osalejad hääletavad Jah või Ei ning ettepanek läheb läbi, kui üle poole hääletab Jah. Puudub erapooletu või blokeerimise võimalus, nii et igal häälel on võrdne kaal.</p><p>Enamus sobib hästi lihtsateks otsusteks, kus on vaja selget järeldust. Otsuste puhul, kus on oluline, et inimesed teeksid koostööd üksteise mõistmiseks ja ühisosa leidmiseks, kaalu Nõusolekut või Konsensust.</p>"
+      title: Kinnita 3. kvartali eelarve
+      details: "<h3><strong>Millise otsuse pead tegema?</strong></h3><p></p><h3><strong>Miks see on oluline?</strong></h3><p></p><h3><strong>Mida sa inimestelt palud?</strong></h3><p></p>"
+      yes_meaning: Toetan seda ettepanekut
+      yes_prompt: Miks sa seda ettepanekut toetad?
+      no_meaning: Ma ei toeta seda ettepanekut
+      no_prompt: Miks sa seda ettepanekut ei toeta?
+      outcome_statement: "<p>Aitäh sellel enamushääletusel osalemast.</p>"
+    question_round:
+      process_subtitle: Kutsu esitama täpsustavaid küsimusi, et aidata inimestel ettepanekut mõista
+      process_introduction: <p>Küsimuste voor annab inimestele võimaluse esitada ettepaneku kohta täpsustavaid küsimusi, et kõik mõistaksid ettepanekut enne oma arvamuse avaldamist.</p><p>Loomio küsimuste voor on eriline ettepanek ilma hääletusvalikuteta. See võimaldab osalejatel esitada küsimusi voorule määratud aja jooksul.</p><p>Küsimuste vooru kasutatakse sageli nõusolekuprotsessi ühe etapina.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Loe nõusolekuprotsessi kohta lähemalt</a>.</p>
+      title: Milliseid küsimusi sul on töötervishoiu ja tööohutuse põhimõtete kohta?
+      details: <h3 id="what-are-you-proposing"><strong>Mida sa ette paned?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>See on küsimuste voor, kuhu oled oodatud esitama täpsustavaid küsimusi.</p> <p>Mida pead teadma, et ettepanekust aru saada?</p> <p>Palun vasta enne küsimuste vooru sulgemist.</p>
+      reason_prompt: Mida pead teadma, et ettepanekust aru saada?
+      outcome_statement: "<p>Aitäh, et esitasid selles voorus oma küsimused</p>"
+    sense_check:
+      process_subtitle: Küsi tagasisidet, küsimusi ja murekohti
+      process_subtitle_v2: Vaata, kas oled õigel teel
+      process_introduction_v2: "<p><strong>Meelsuskontroll</strong> aitab saada varajast tagasisidet enne otsuse tegemist. Osalejad ütlevad, kas asi tundub hea või toovad välja murekohad, et saaksid enne ametlikku ettepanekut suunda korrigeerida. See pole otsus — see on meelsuse uurimine.</p>"
+      process_introduction: <p>Meelsuskontrolli ettepanek on hea viis tagasiside saamiseks, küsimuste esitamiseks ja murekohtade avastamiseks. See aitab ettepanekut enne otsuse tegemist täpsustada ja parandada.</p><p>Meelsuskontroll annab inimestele märku, et ettepanek on kujunemas, ja julgustab neid kaasa lööma. See on võimalus inimesi kuulata, tajuda nende meelsust ja sobivalt vastata - nii saab nende panust arvestada ja teha parema otsuse.</p> <p>Kasuta meelsuskontrolli ettepanekut nõusolekuprotsessis, et koguda ettepaneku parandamiseks reaktsioone ja kommentaare, ning konsensusprotsessis konsensuse testimiseks.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/simple_decision_process"><u>Loe lähemalt meelsuskontrolli kasutamisest lihtsas otsustusprotsessis</u></a><span>.</span></p>
+      title: Kuidas suhtud uutesse brändikontseptsioonidesse?
+      details: <h3 id="what-are-you-proposing"><strong>Mida sa välja pakud?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Kuidas sa ettepanekusse suhtud?  Jäta kommentaar või tee parandusettepanek.</p><p>See meelsuskontroll on võimalus sinu panuseks, et saaksime teha parema otsuse.</p>
+      outcome_statement: "<p>Aitäh meelsuskontrollis osalemast.</p>"
+      not_sure: Pole kindel
+      not_sure_meaning: Mul on küsimus või vajan rohkem aega
+      not_sure_prompt: Mis osad jäävad sulle ebaselgeks? Kuidas saaks seda lahendada?
+      looks_good: Tundub hea
+      looks_good_meaning: Olen rahul sellega, kuhu see liigub
+      looks_good_prompt: Kas sul on kommentaare või soovitusi ettepaneku parandamiseks?
+      abstain: Erapooletu
+      abstain_meaning: Mul ei ole midagi lisada ega ühtegi vastuväidet sellele tööle.
+      abstain_prompt: Erapooletuks jäämine tähendab nõusolekut selle ettepaneku suunaga. Kas sul on põhjendus, miks jääd erapooletuks?
+      concerned: Murelik
+      concerned_meaning: Midagi võib vajada muutmist, et saaksin anda nõusoleku või olla nõus
+      concerned_prompt: Mis on sinu mure ja kuidas saaks seda lahendada?
+      details_v2: "<h3><strong>Mida sa välja pakud?</strong></h3><p></p><h3><strong>Miks see on oluline?</strong></h3><p></p><h3><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Ütle, kas see tundub hea, võiks olla parem või vajab ümbermõtlemist — ja jaga oma põhjendust.</p>"
+      looks_good_meaning_v2: Olen suunaga rahul
+      looks_good_prompt_v2: Mis sulle selle juures meeldib?
+      could_be_better: Võiks olla parem
+      could_be_better_meaning: Näen potentsiaali, aga mul on soovitusi
+      could_be_better_prompt: Mida sa muudaksid?
+      needs_a_rethink: Vajab ümbermõtlemist
+      needs_a_rethink_meaning: Arvan, et see on vale lähenemine
+      needs_a_rethink_prompt: Mis on sinu mure?
+    gradients_of_agreement:
+      process_subtitle: Väljenda toetust ettepanekule 8-punktisel skaalal
+      process_introduction: "<p>Nõustumise astmete ettepanek võimaldab grupi liikmetel väljendada oma toetust ettepanekule skaalal, pakkudes rohkem võimalusi kui lihtsalt „Nõus“ ja „Vastu“.</p> <p>Kasuta nõustumise astmeid eelvooruna, et testida toetust ettepanekule enne ametliku kokkuleppe sõlmimist.</p><p>Nõustumise astmed annavad inimestele märku, et ettepanek on kujunemas, ja julgustavad neid kaasa lööma. See on võimalus inimesi kuulata, tajuda nende meelsust ja sobivalt vastata - nii saab nende panust arvestada ja teha parema otsuse.</p>"
+      title: Kuidas sulle meeldib uus väärtuste avaldus?
+      details: <h3 id="what-are-you-proposing"><strong>Mida sa välja pakud?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Kuidas sulle ettepanek meeldib?  Väljenda oma toetust alloleval skaalal ning jäta kommentaar või parandusettepanek.</p><p>See nõustumise astmete ettepanek testib toetust ettepanekule ja annab võimaluse sinu panuseks enne ametlikku kokkulepet.</p>
+      whole_hearted_endorsement: Täielik toetus
+      whole_hearted_endorsement_meaning: Mulle meeldib see väga!
+      whole_hearted_endorsement_prompt: Mis sulle selle juures meeldib?
+      agreement_with_minor_contention: Nõus väikese kahtlusega
+      agreement_with_minor_contention_meaning: Pole täiuslik, aga piisavalt hea
+      agreement_with_minor_contention_prompt: Mis on sinu mure?
+      support_with_reservations: Toetan mööndustega
+      support_with_reservations_meaning: Saan sellega leppida
+      support_with_reservations_prompt: Millised on su kahtlused?
+      abstain_meaning: See teema ei puuduta mind
+      abstain_prompt: Kas soovid midagi lisada?
+      more_discussion_needed: Vaja on rohkem arutelu
+      more_discussion_needed_meaning: Ma ei saa teemast veel piisavalt hästi aru
+      more_discussion_needed_prompt: Millest sa aru ei saa?
+      don_t_like_but_will_support: Ei meeldi, aga toetan
+      don_t_like_but_will_support_meaning: See pole parim, aga ma ei taha gruppi kinni hoida
+      don_t_like_but_will_support_prompt: Mida sooviksid parandada?
+      serious_disagreement: Tõsine erimeelsus
+      serious_disagreement_meaning: Ma ei ole sellega nõus - minuga ära arvesta
+      serious_disagreement_prompt: Millega sa nõus ei ole?
+      veto: Veto
+      veto_meaning: Blokeerin selle ettepaneku
+      veto_prompt: Miks sa ettepaneku blokeerid? Mis peaks muutuma, et sa seda toetaksid?
+    simple_poll:
+      process_subtitle: Leia populaarseim valik
+      process_subtitle_v2: Mõõda populaarsust ühe või mitme valikuga hääletusega
+      process_introduction: <p>Leia populaarseim valik või valikud ühe või mitme valikuga hääletusega.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#simple-poll">Loe lihtsa hääletuse kohta lähemalt</a>.</p>
+      process_introduction_v2: <p><strong>Valik</strong> aitab sul leida populaarseima valiku. Osalejad valivad loendist — saad määrata, kas nad saavad valida ühe või mitu valikut.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Loe meetodi Valik kohta lähemalt</a>.</p>
+      title: Millele peaks meie strateegiline suund keskenduma?
+      details: <h3 id="what-is-this-poll-about"><strong>Millest see hääletus räägib?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Vali sobiv(ad) valik(ud).</p>
+    score_poll:
+      process_subtitle: Mõõda toetuse määra igale valikule
+      process_subtitle_v2: Mõõda toetuse taset igale valikule
+      process_subtitle_v3: Palu hääletajatel hinnata, kui palju nad iga valikut toetavad
+      process_introduction: <p>Kasuta hindamishääletust, kui soovid teada inimeste soovi, eelistust või huvi iga valiku vastu.</p><p><span>Osalejatel palutakse iga valikut hinnata ja anda sellele hinne, liigutades liugurit skaalal.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Loe hindamishääletuse kohta lähemalt</a>.</p>
+      process_introduction_v2: <p><strong>Hindamine</strong> võimaldab mõõta grupi toetuse taset igale valikule. Osalejad hindavad iga valikut skaalal liuguriga, nii et näed mitte ainult seda, mida eelistatakse, vaid ka kui tugevalt.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#score-poll">Loe hindamishääletuse kohta lähemalt</a>.</p>
+      title: Kuidas meie organisatsioonis otsuseid tehakse
+      details: <h3 id="what-is-this-poll-about"><strong>Millest see hääletus räägib?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Vali sobiv(ad) valik(ud).</p>
+    dot_vote:
+      process_subtitle: Jaga punktide eelarve, et selgitada prioriteedid
+      process_subtitle_v2: Selgita prioriteedid, kui tuleb teha kompromisse
+      process_subtitle_v3: Selgita prioriteedid, kui tuleb teha kompromisse. Tuntud ka kui punktide jagamine.
+      process_introduction: <p>Punktide jagamist saab kasutada piiratud ressursi jaotamiseks mitme valiku vahel. See läheb lihtsast hääletusest kaugemale, aidates osalejatel arvestada valikute tegemisel piirangutega.</p><p>Iga osaleja saab jagamiseks punktide eelarve.</p><p>Osalejad võivad panna kõik punktid ühele valikule või jagada need mitme valiku vahel.</p><p>Osalejad ei saa oma eelarvet ületada, seega tuleb punktide jagamine hoolikalt läbi mõelda.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#dot-vote">Loe punktide jagamise kohta lähemalt</a>.</p>
+      process_introduction_v2: <p><strong>Jagamine</strong> aitab mõista grupi prioriteete, kui tuleb teha kompromisse. Iga osaleja saab punktide eelarve, mida valikute vahel jagada — kõik punktid võib panna ühele valikule või jaotada mitme vahel. Kuna eelarve on piiratud, näitab iga antud punkt tegelikku prioriteeti.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#dot-vote">Loe meetodi Jagamine kohta lähemalt</a>.</p>
+      title: Konverentsi teemade valimine
+      details: <h3 id="what-is-this-poll-about"><strong>Millest see hääletus räägib?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Selles hääletuses on sul punktide eelarve, mida eelistatud valikutele jagada. Võid panna kõik punktid ühele valikule või jagada need laiali.</p>
+    ranked_choice:
+      process_subtitle: Selgita välja valikute eelistusjärjekord
+      process_subtitle_v2: Leia grupi eelistusjärjekord
+      process_subtitle_v3: Järjesta valikud enim eelistatust vähim eelistatuni
+      process_introduction: <p>Järjestamine on kasulik, kui valikuid on palju või kui korraldad valimisi.</p><p>Hääletajad lohistavad valikud eelistusjärjekorda.</p><p>Tulemused kuvatakse paremusjärjestuses.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Loe järjestamise kohta lähemalt</a>.</p>
+      process_introduction_v2: <p><strong>Järjestamine</strong> näitab grupi eelistusjärjekorda. Osalejad lohistavad valikud kõige eelistatumast kõige vähem eelistatuni ning tulemused kuvavad üldise paremusjärjestuse.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Loe järjestamise kohta lähemalt</a>.</p>
+      title: Juhatuse liikmete valimine
+      details: <h3 id="what-is-this-poll-about"><strong>Mille kohta see hääletus on?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see oluline on?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Hääleta, seades valikud oma eelistusjärjekorda. Võidab valik, mis jääb tulemustes esimeseks.</p>
+    stv:
+      process_subtitle: Vali proportsionaalselt mitu võitjat
+      process_introduction: <p>STV (üksiku ülekantava hääle meetod) on proportsionaalne esindusmeetod mitme võitjaga valimisteks. Hääletajad järjestavad kandidaadid eelistusjärjekorras. Kvoodi ületanud kandidaadid osutuvad valituks ning ülejäävad või välja langenud kandidaatide hääled kantakse üle järgmistele eelistustele.</p><p>Määra kohtade arv, lugemismeetod (Šoti või Meeki) ja kvoodi tüüp (Droop või Hare). Tulemused näitavad voorude kaupa, kuidas hääled üle kanti.</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">Loe STV-valimiste kohta lähemalt</a>.</p>
+      title: Komisjoni liikmete valimine
+      details: <h3 id="what-is-this-election-about"><strong>Mille kohta need valimised on?</strong></h3><p></p><h3 id="how-many-seats"><strong>Mitu kohta täidetakse?</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>Kes on kandidaadid?</strong></h3><p></p><p>Hääleta, lohistades kandidaadid oma eelistusjärjekorda. 1. koht on sinu enim eelistatud kandidaat. Võid järjestada nii palju või nii vähe kandidaate, kui soovid.</p>
+    time_poll:
+      process_subtitle: Leia kohtumiseks parim aeg
+      process_subtitle_v2: Uuri välja, millal inimesed saavad osaleda
+      process_introduction: <p>Leia kiiresti parim aeg oma kohtumiseks või sündmuseks. Lisa pealkiri, üksikasjad ning kuupäeva- ja kellaajavalikud oma ajavööndis. Osalejad näevad aegu oma ajavööndis.</p><p>Kui ajahääletus sulgub, lisa järeldus parima aja ja kohtumise juhistega. Loomio saadab järelduse e-kirjaga koos kalendrikutsega, et osalejad saaksid selle oma kalendrisse lisada.</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">Loe ajahääletuse kohta lähemalt</a>.</p>
+      process_introduction_v2: <p><strong>Ajahääletus</strong> aitab leida, millal inimesed saavad osaleda. Lisa pakutud ajad ja osalejad näevad neid oma ajavööndis. Kui hääletus sulgub, lisa järeldus ja Loomio saadab kõigile kalendrikutse.</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">Loe ajahääletuse kohta lähemalt</a>.</p>
+      title: Leiame järgmise kohtumise kuupäeva
+      details: "<p><strong>Mis kohtumine või sündmus see on?</strong></p><p></p><p><strong>Miks see oluline on?</strong></p><p></p><p><strong>Mida sa inimestelt palud?</strong></p><p></p><p><span>Märgi sulle sobivad ajad rohelise pöial üles ikooniga või jäta sobimatutele aegadele punane pöial alla. </span></p><p><span>Kasuta külili pöidla ikooni, kui saad osaleda „vajadusel“.</span></p>"
+      reason_prompt: Kas saad lisada midagi, mis aitab korraldajal sobiva aja leida?
+    opt_in:
+      process_subtitle: Leia vabatahtlikke või kutsu osalejaid
+      process_introduction: '<p>Kasuta registreerumist, et kutsuda inimesi liituma tiimi, komisjoni või töörühmaga või osalema sündmusel.&nbsp;&nbsp;</p><p>Registreerumisel on kaks hääletusvalikut: Nõustu või Keeldu.&nbsp;</p><p>Saad määrata vajaliku inimeste arvu, näiteks 3 inimest oma töörühma.</p> <p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#opt-in">Loe registreerumise kohta lähemalt</a>.</p> '
+      title: Töörühm uue kestlikkuspoliitika koostamiseks
+      details: "<p><strong>Mis tiimi, töörühma või sündmusele sa inimesi kutsud?</strong></p><p></p><p><strong>Miks see oluline on?</strong></p><p></p><p><strong>Mida sa inimestelt palud?</strong></p><p></p><p>Osalemiseks vali „Nõustu“!</p>"
+      accept_meaning: Olen valmis osalema
+      accept_prompt: Miks sa end vabatahtlikuks pakud?
+      decline_meaning: Ma ei saa osaleda
+      decline_prompt: Kas soovid midagi lisada?
+  discussion_templates:
+    practice_thread:
+      process_name: Harjutusarutelu
+      process_subtitle: Tervita inimesi grupis ja harjuta Loomio kasutamist
+      process_introduction: "<p>Tervita uusi liikmeid ja julgusta varakult osalema. Palu inimestel end tutvustada ja koos Loomio võimalusi avastada.</p>"
+      title: "\U0001F44B Tere tulemast! Ütle tere ja proovi funktsioone"
+      description: "<p>Tere tulemast meie Loomio gruppi — tore, et oled siin!</p><p>See lõim on koht, kus:</p><ul>\n<li><p>tutvustada end grupile</p></li>\n<li><p>proovida Loomio võimalusi — näiteks reaktsioone \U0001F44D</p></li>\n<li><p>küsida kõiki tekkinud küsimusi</p></li>\n</ul><p>Kui sa ei tea, mida öelda, piisab lihtsast tervitusest \U0001F642</p>"
+      process_subtitle_v2: Tervita inimesi ja harju koos Loomiot kasutama
+      process_introduction_v2: "<p>Tervituslõim uutele gruppidele. Inimesed tutvustavad end, proovivad kommenteerimist ja reaktsioone ning teevad oma esimese ettepaneku.</p>"
+      title_v2: Tere tulemast! Tutvusta end ja proovi järele
+      description_v2: "<p>Tere tulemast gruppi! See lõim on koht, kus öelda tere, küsida küsimusi, asju proovida ja Loomioga harjuda.</p><p>Jäta kommentaar, lisa reaktsioon või alusta mõnda allolevat ettepanekut.</p><p>Kui sa ei tea, mida öelda, piisab lihtsast tervitusest! Või proovi mõnda allolevat hääletustööriista.</p>"
+    blank:
+      process_name: Tühi mall
+      process_subtitle: Alusta uut arutelu mis tahes teemal
+      process_introduction: "<p>Alusta oma grupis arutelu mis tahes teemal.</p> <p>Vaikimisi teavitatakse arutelu alustamisel kõiki grupi liikmeid. Saad seda muuta alloleval väljal „Kutsu“.</p>"
+    discuss_a_topic:
+      title_placeholder: Mis teemal soovid arutleda?
+      process_name: Arutle teemal
+      process_subtitle: Alusta arutelu oma grupiga
+      process_introduction: "<p>Kas on mõni küsimus, probleem või võimalus, mille soovid oma grupis tõstatada?</p><p>Tutvusta teemat, lisa lingid taustateabele ning küsi kommentaare, ideid ja abi.</p><p>Kutsu inimesi osalema oma mõtete ja asjakohase infoga. Kasuta @mainimist, et kindlate inimeste tähelepanu püüda.</p><p>Uuenda arutelu edenedes lõime konteksti, et aidata jõuda järelduseni.</p><p>Ära oota lõime alustamisega, kuni sul on kogu info olemas. Kasuta lõime, et kutsuda inimesi koos teemat uurima ja lahendust leidma.</p>"
+      description: <h3 id="introduce-and-describe-the-topic">Tutvusta ja kirjelda teemat</h3><p></p><h3 id="why-is-this-important">Miks see oluline on?</h3><p></p><h3 id="how-would-you-like-people-to-respond">Kuidas soovid, et inimesed vastaksid?</h3><p></p>
+    onboarding_to_loomio:
+      title: Loomio kasutamine meie grupis
+      process_name: Proovime Loomiot koos
+      process_subtitle: Lõim, mis aitab Loomio uutel kasutajatel harjutada kommentaaride kirjutamist ja hääletamist.
+      process_introduction: "<p>Tutvusta inimestele Loomiot.</p><p>Hea viis Loomio proovimiseks on lihtne tutvustuslõim ja harjutusettepanek</p>"
+      description: <h3 id="why-are-you-interested-in-using-loomio">Miks soovid Loomiot kasutada?</h3><p>Soovime kasutada Loomiot, et kaasata inimesi meie organisatsiooni otsustesse.</p><h3 id="what-are-you-asking-people-to-do">Mida palud inimestel teha?</h3><p>Kuulaksin hea meelega sinu mõtteid. Jäta alla kommentaar ja hääleta ettepaneku üle.</p><p>Kellegi kommentaarile vastamiseks klõpsa kommentaari all paremal asuval vastamise ikoonil.</p><p>Inimeste teavitamiseks kasuta @mainimist.</p>
+      onboarding: Sisseelamine
+    consent_process:
+      title_placeholder: Töötervishoiu ja tööohutuse põhimõtete koostamine
+      process_name: Nõusolekuprotsess
+      process_subtitle: Tee otsus, mida on turvaline proovida ja millele pole vastuväiteid.
+      process_introduction: '<p>Küsi nõusolekut otsusele, mille pead tegema ja mille ettepanekule pole kaalukaid vastuväiteid, et saaksid teha kiire otsuse, mida on kohe „turvaline proovida“.</p><p>Tüüpilised rollid:</p><ul><li><p>Ettepaneku tegija: inimene, kes tõstatab otsust vajava teema.</p></li><li><p>Arutelujuht: keegi, kes aitab ettepaneku tegijal tööd tõhusalt teha.</p></li></ul><p>Tavalised sammud:</p><p>1. samm. Esita ettepanek Loomio lõimes.</p><p>2. samm. Vii läbi küsimuste, reaktsioonide ja kommentaaride voor ettepaneku parandamiseks meelsuskontrolli abil.</p><p>3. samm. Täienda ettepanekut soovituste ja kommentaaride põhjal.</p><p>4. samm. Küsi nõusoleku ettepaneku abil, kas kellelgi on muudetud ettepanekule kaalukaid vastuväiteid.</p><p>5. samm. Arvesta põhjendatud vastuväidetega, et luua ettepaneku muudetud versioon, mille puhul kõik annavad nõusoleku, et seda on „turvaline proovida“, ning lõpuks sõnasta otsuse järeldus.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/consent_process">Loe lähemalt: Nõusolekuprotsess.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Milline otsus tuleb teha?</h3><h3 id=""></h3><h3 id="why-is-this-important-and-what-impact-does-it-have">Miks on see oluline ja milline on selle mõju?</h3><p></p><h3 id="what-information-do-people-need-for-context">Millist teavet inimesed kontekstiks vajavad?</h3><p></p><h3 id="who-is-the-facilitator-for-this-process">Kes on selle protsessi arutelujuht?</h3><p></p>
+      consent: Nõusolek
+    advice_process:
+      title_placeholder: Nõu küsimine uue arvuti ostmiseks
+      process_name: Nõuandmisprotsess
+      process_subtitle: Küsi nõu otsuse kohta, mille pead tegema.
+      process_introduction: '<p>Tee otsus mõjutatud inimeste või asjatundjate nõuannete abil, et saaksid teha oma organisatsiooni jaoks parema otsuse.</p><p>Tüüpilised rollid:</p><ul><li><p>Arutelujuht: otsuse tegija või keegi, kelle palud protsessi juhtima.</p></li><li><p>Nõuandjad: mõjutatud inimesed või asjatundjad, kelle kutsud osalema.</p></li></ul><p>Tavalised sammud:</p><p>1. samm. Küsi sisendit, et enne tegutsemisettepaneku tegemist vaatenurki uurida.</p><p>2. samm. Tee ettepanek ja küsi nõu – käivita nõuandmisettepanek.</p><p>3. samm. Saadud nõuandeid arvesse võttes tee otsus ja teavita nõu andnud inimesi – sõnasta järeldus.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/advice_process">Loe lähemalt: Nõuandmisprotsess.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Milline otsus tuleb teha?</h3><p></p><h3 id="why-is-this-important-and-what-impact-does-it-have">Miks on see oluline ja milline on selle mõju?</h3><p></p><h3 id="what-advice-are-you-asking-to-help-you-make-a-good-decision">Millist nõu küsid, et teha hea otsus?</h3><p></p><h3 id="who-is-the-facilitator-for-this-process">Kes on selle protsessi arutelujuht?</h3><p></p>
+      advice: Nõuanne
+    pass_a_resolution:
+      title_placeholder: Otsus strateegia kinnitamiseks
+      process_name: Võta vastu resolutsioon
+      process_subtitle: Tutvusta resolutsiooni koos konteksti ja taustinfoga, vasta küsimustele ja esita ettepanek resolutsiooni vastuvõtmiseks.
+      process_introduction: <p>Roberti reeglid (Robert’s Rules) on reeglistik ja eetikapõhimõtted, mis aitavad gruppidel pidada korrastatud koosolekuid, kus enamus otsustab, kuid ka vähemuse hääl on kuulda. <a target="_blank" rel="noopener noreferrer nofollow" href="https://www.boardeffect.com/blog/roberts-rules-of-order-cheat-sheet/">https://www.boardeffect.com/blog/roberts-rules-of-order-cheat-sheet/</a> Liige teeb ettepaneku tegevuseks või otsuseks sõnadega „Teen ettepaneku…“. Teine liige peab ettepanekut toetama sõnadega „Toetan ettepanekut.“ Kui keegi on ettepanekut toetanud, hääletab grupp selle üle. See võetakse vastu häälteenamuse või kvoorumiga vastavalt põhikirja reeglitele.</p>
+      description: "<p><strong>Sõnasta vastuvõetav resolutsioon</strong></p><p></p><p><strong>Kirjelda konteksti ja taustinfot</strong></p><p></p><p><strong>Kutsu liikmeid esitama küsimusi, kirjutama kommentaare ja lisama teavet ühise arusaama kujundamiseks</strong></p><p></p>"
+      resolution: Resolutsioon
+    decision_by_consensus:
+      title_placeholder: Organisatsiooni põhikirja uuendamine
+      process_name: Konsensusotsus
+      process_subtitle: Jõua kõigi asjaosalistega ühisele kokkuleppele.
+      process_introduction: '<p>Kujunda konsensus otsuseks, mille peate koos tegema, et jõuda kokkuleppele, mis arvestab kõigi osalejate vajaduste ja muredega.</p><p>Tüüpilised rollid:</p><ul><li><p>Määra arutelujuht.&nbsp; (Juhatuse koosolekutel on see tavaliselt esimees.)</p></li><li><p>Liikmete kvoorum või kvalifitseeritud enamus osalemiseks vastavalt organisatsiooni põhikirjale.</p></li></ul><p>Tavalised sammud:</p><p>1. samm. Loo avatud ruum aruteluks teema või kavandatava otsuse üle.</p><p>2. samm. Kontrolli konsensust ja selgita välja vastuväited meelsuskontrolli ettepanekuga.&nbsp;</p><p>3. samm. Täpsusta detaile, kutsu esitama sisulisi parandusi ja muuda ettepanekut.</p><p>4. samm. Kontrolli kokkulepet ja allesjäänud vastuväiteid konsensusettepanekuga.</p><p>5. samm. Pane otsus kirja järeldusena ja organisatsiooni ametlikku protokolli.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/consensus_process">Loe lähemalt: Konsensusprotsess.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Milline otsus tuleb teha?</h3><p></p><h3 id="why-is-this-important-and-what-impact-does-it-have">Miks on see oluline ja milline on selle mõju?</h3><p></p><h3 id="what-information-do-people-need-for-context">Millist teavet inimesed kontekstiks vajavad?</h3><p></p><h3 id="who-is-the-facilitator">Kes on arutelujuht?</h3><p></p><h3 id="what-conditions-need-to-be-met-for-a-decision">Millised tingimused peavad otsuse tegemiseks olema täidetud?</h3><h3 id=""></h3>
+      consensus: Konsensus
+    share_links_and_info:
+      title_placeholder: Jaga linke ja infot
+      process_name: Jaga linke ja infot
+      process_subtitle: Postita infot, linke ja aruandeid kommenteerimiseks ja aruteluks.
+      process_introduction: "<p>Kasuta lõime oma grupi „seina“ või „teadetetahvlina“, kuhu postitada infot, uudiseid ja ideid, mida soovite omavahel jagada.</p><p>Kutsu inimesi kasutama vormindustööriistu <strong>Lisa link</strong> ja <strong>Manusta video</strong>, et grupp saaks infole ligi otse Loomios. Kasuta kommentaarides <strong>Pealkirja</strong>, et lisada kommentaar lõime ajajoonele ja muuta see kergesti leitavaks.</p><p><strong>Kinnita</strong> lõim, et see püsiks nähtaval, ja julgusta <strong>reaktsioone</strong>, et hoida lõim elavana ning anda märku, et oled postitust näinud.</p><p>Selle lõime vaikimisi järjestus on <strong>Uusimad</strong>, nii et värskemad kommentaarid on lõime ülaosas.</p>"
+      description: <p>Kasuta seda lõime info, teadete ja muu jagamiseks – see on koht, kus näha, mis toimub, ja kaasa lüüa.</p><p data-text-align="start">Jaga sündmusi, aruandeid, taskuhäälinguid ja muud huvitavat veebiinfot.</p><p data-text-align="start">Kasuta vormindustööriistu <strong>Lisa link</strong> ja <strong>Manusta video</strong>, et aidata inimestel infole Loomios ligi pääseda.</p>
+      information: Teave
+    prepare_for_a_meeting:
+      title_placeholder: Ettevalmistus järgmiseks koosolekuks
+      process_name: Valmistu koosolekuks
+      process_subtitle: Koosta päevakord, postita koosoleku materjalid ja korralda haldusküsimused, et kõik oleksid kursis, kontekstis ja valmis.
+      description: <p><strong>Koosoleku fookus</strong></p><p></p><p data-text-align="start"><strong>Päevakorra kavand</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Eelmise koosoleku tegevused</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Kuidas peaksid osalejad koosolekuks valmistuma?</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Koosoleku dokumentide loend</strong></p><p data-text-align="start"></p>
+      process_introduction: <p>Kavanda tõhus koosolek, kaasates inimesed algusest peale, keskendudes kõige olulisematele teemadele ja kasutades ühist aega paremini.</p> <p>Kasuta lõime oma koosoleku keskpunktina, et seada fookus, koostada päevakord, leida sobiv kuupäev, lisada olulised dokumendid ja aruanded, alustada päevakorrapunktide arutelu ning teha järeltegevusi ja protokolle.</p><p>See aitab kõigil koosolekuks valmistuda, lugedes materjale ning mõeldes aruteluteemadele ja eesootavatele otsustele. Nii tulevad liikmed koosolekule paremini ettevalmistatult ja kontekstiga kursis.</p> <p>Loe lähemalt juhendist <a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/board_processes/meeting"><u>Preparing for a meeting</u></a> (Loomio hea valitsemistava juhend).</p>
+      meeting: Koosolek
+    build_a_policy:
+      title_placeholder: Värbamispoliitika uuendamine
+      process_name: Koosta poliitika
+      process_subtitle: Koosta ja kooskõlasta meeskonnaga poliitika- või protseduuridokument.
+      process_introduction: "<p><span>Lõim koondab poliitika arutelu, kus saate kokku leppida nõuded ja põhimõtted ning lisada dokumendi mustandeid kommenteerimiseks.</span></p><p><span>Kasuta malli poliitika väljatöötamiseks väikese rühmaga või tee see kogu organisatsioonile läbipaistvaks, kutsudes kommenteerima dokumendi järgmisi versioone.</span></p><p><span>Kasuta meelsuskontrolli ettepanekut, et teavitada grupi liikmeid ülevaatamiseks valmis mustandist ning kutsuda inimesi dokumenti lugema ja kommentaaride või küsimustega vastama.</span></p><p><span>Kui lõplik mustand on valmis, tee dokumendi kinnitamiseks nõusoleku või konsensuse ettepanek.</span></p>"
+      description: "<p><strong><span>Millist poliitikat või dokumenti pead koostama?</span></strong></p><p></p><p><strong><span>Miks see on oluline?</span></strong></p><p></p><p><strong><span>Mida palud inimestel teha?</span></strong></p><p></p>"
+      policy: Poliitika
+    elect_a_governance_position:
+      title_placeholder: Nõukogu kandidaatide esitamine ja valimine
+      process_name: Vali juhtorgani liige
+      process_subtitle: Esita kandidaadid ja vali keegi nõukogu, komitee või juhatuse rolli.
+      process_introduction: "<p>Tutvusta juhtorgani rolli ja ametikoha kriteeriume, et liikmed saaksid kandidaate hinnata.</p><p>Kutsu kandidaate esitama registreerumise hääletusega. Palu esitajatel lisada kandidaadi foto, lühitutvustus ja soovitused. Lisa kandidaadi videosõnum, et liikmed saaksid kandidaati otse näha ja kuulda.</p><p>Kui oled valmis kandidaadi valima, kasuta nõusoleku ettepanekut.</p><p>Kui kohale on mitu kandidaati, kasuta järjestamise ettepanekut, kus hääletajad saavad kandidaadid eelistusjärjekorda panna.</p>"
+      description: '<h3 id="what-position-do-you-need-to-fill">Millist ametikohta pead täitma?</h3><p></p><h3 id="why-is-this-important">Miks see on oluline?</h3><p></p><h3 id="what-qualifications-skills-and-experiences-make-a-good-cand">Milline kvalifikatsioon, oskused ja kogemused teevad kandidaadist hea valiku?</h3><p></p><h3 id="what-is-the-election-process">Milline on valimisprotsess?</h3><p>1. etapp: kandidaatide esitamine – ootame sobivate kandidaatide ettepanekuid.</p><p>2. etapp: kandidaatide tutvustamine – lisa iga kandidaadi foto, lühitutvustus ja soovitus.</p><p>3. etapp: valimine – hääleta kandidaadi ametisse määramiseks.</p>'
+      election: Valimine
+    funding_decision:
+      title_placeholder: Robootika ringreisi rahastustaotlus
+      process_name: Rahastusotsus
+      process_subtitle: Menetle toetuse, laenu või investeeringu taotlust ja tee rahastusotsus.
+      process_introduction: "<p>Tutvusta rahastustaotlust, lisa dokumendid ja muud toetavad materjalid.</p><p>Tee taotlusest kokkuvõte lõime kontekstis.</p><p>Kutsu volitatud inimesi taotlust üle vaatama ja küsimusi esitama. Jäta aruteluks piisavalt aega.</p><p>Tee rahastuse kinnitamiseks konsensuse ettepanek.</p><p>Kui keegi on vastu, küsi põhjendust – näiteks võib vaja minna lisateavet. Palu vastu hääletanud inimesel oma häält muuta, kui ta on rahul.</p><p>Kui rahastustaotluse kohta on selge otsus olemas, kirjuta otsuse jäädvustamiseks järeldus.</p>"
+      description: <h3 id="introduce-and-summarize-the-funding-application">Tutvusta rahastustaotlust ja tee sellest kokkuvõte</h3><p></p><h3 id="how-does-this-application-fit-with-funding-criteria">Kuidas see taotlus rahastuskriteeriumidega sobib?</h3><p></p><h3 id="who-is-authorized-to-approve-this-funding-decision">Kellel on õigus see rahastusotsus kinnitada?</h3><p></p><h3 id="invite-questions-from-decision-makers-to-process-the-applica">Kutsu otsustajaid taotluse menetlemiseks küsimusi esitama</h3><p></p>
+      funding: Rahastus
+    approve_a_document:
+      title_placeholder: Brändistrateegia väljatöötamine
+      process_name: Kinnita dokument
+      process_subtitle: Tutvusta, aruta ja tööta välja oluline dokument, poliitika või kokkulepe.
+      process_introduction: "<p>Tutvusta dokumenti koos taustateabega. Sõnasta dokumendi eesmärk, et hoida fookust.</p><p>Kutsu inimesi jagama teavet ja oma asjatundlikkust ning kasuta seda dokumendi raamistamiseks. Tunnusta ja arvesta inimeste tagasisidet ning panust.</p><p>Koonda panused dokumendi esimesse mustandisse ja järgmistesse versioonidesse, kuni see on kinnitamiseks valmis.</p><p>Kasuta meelsuskontrolli hääletust, et uurida arvamusi ja selgitada välja mustandi kitsaskohad.</p><p>Kui tagasiside on läbi vaadatud ja dokumenti lisatud, liigu kinnitamise või kokkuleppe juurde nõusoleku või konsensuse ettepanekuga.</p><p>Lõimest saab selge ülevaade dokumendi loomise käigust ja tehtud otsustest.</p>"
+      description: <h3 id="what-is-the-purpose-of-the-document">Mis on selle dokumendi eesmärk?</h3><p></p><h3 id="why-is-this-important">Miks see on oluline?</h3><p></p><h3 id="what-are-you-asking-people-to-do">Mida palud inimestel teha?</h3><p></p>
+      document: Dokument
+  explore:
+    header: Avasta avalikke gruppe
+  activerecord:
+    errors:
+      messages:
+        blank: ei tohi olla tühi
+        invalid: ei ole kehtiv väärtus
+  unauthorized:
+    manage:
+      all: Sul puudub õigus toiminguks %{action} (%{subject}).
+    add_guests:
+      all: Külaliste lisamiseks pead oma Loomio tellimust uuendama. Teise võimalusena saad nad kutsuda oma grupi liikmeteks.
+  errors:
+    attachments_admin_only: Sellesse lõime saavad manuseid lisada ainult lõime ja grupi administraatorid
+    item_you_are_replying_to_deleted: Üksus, millele vastad, on kustutatud
+    invitation_rate_limit_reached_contact_support: Kutsete limiit on täis. Võta ühendust toega.
+    subscription_thread_limit_reached: See organisatsioon on jõudnud oma lõimede limiidini. Loomio kasutamise jätkamiseks uuenda tellimust.
+    new_account_trial_group_limit: Uued kontod on piiratud ühe grupiga. Kui vajad rohkem, võta ühendust toega.
+    clear_cache: Tuvastati laadimisprobleem. Hoia all Shift-klahvi ja laadi leht uuesti või tühjenda brauseri vahemälu.
+    direct_thread_anonymous_poll: Anonüümset hääletust sisaldavat lõime ei saa muuta otselõimeks
+    '400':
+      title: Vigane päring
+      body: Kahjuks ei saanud me sellest päringust aru
+    '401':
+      title: Volitamata
+      body: Sul pole sellele lehele juurdepääsu. Võib-olla pead sisse logima.
+    '403':
+      title: Keelatud
+      body: Sul pole sellele lehele juurdepääsu. Võib-olla pead sisse logima.
+    '404':
+      title: Ei leitud
+      body: Otsitud üksust ei leitud. See võib juhtuda, kui arutelu või hääletus on kustutatud.
+    '410':
+      title: Eemaldatud
+      body: Seda lehte ei ole enam olemas
+    '417':
+      title: Brauser ei ühildu
+      body: Loomio kasutamiseks <a href="https://browser-update.org/update.html?force_outdated=true">uuenda oma brauserit</a>
+    '422':
+      title: Töötlematu päring
+      body: Sinu soovitud muudatus lükati tagasi. Võib-olla püüdsid muuta midagi, millele sul puudub juurdepääs.
+    '429':
+      title: Liiga palju päringuid
+      body: Vabandust, ületasid selle tegevuse lubatud päringute arvu minutis. Oota veidi ja proovi uuesti.
+    '500':
+      title: Sisemine serveriviga
+      body: Vabandust, midagi läks valesti. Meid on sellest probleemist teavitatud ja vaatame selle peagi üle.
+    noscript: Loomio vajab töötamiseks JavaScripti. Jätkamiseks luba oma brauseris JavaScript
+    return_home: Tagasi avalehele
+    not_found: 404 faili ei leitud.
+    messages:
+      email: pole kehtiv e-posti aadress
+      spoofed_media_type: Selle faili sisu ei vasta failinimele
+      pwned_password: See parool on varem andmelekkes esinenud ja seda ei tohiks kunagi kasutada
+  group:
+    error:
+      handle_must_begin_with_parent_handle: Peab algama eesliitega %{parent_handle}-
+      handle_must_be_url_friendly: Kasuta ainult väiketähti (a-z), numbreid (0-9) ja sidekriipse (-)
+      no_public_trials: Grupi privaatsusseade muutmiseks uuenda proovipaketti
+    stats:
+      group_stats: Grupi statistika
+      org_stats: Organisatsiooni statistika (koos alamgruppidega)
+      visits: Külastused
+      members: Liikmed
+      subgroups: Alamgrupid
+      threads: Lõimed
+      polls: Hääletused
+      votes: Hääled
+      comments: Kommentaarid
+      general: Üldine
+      poll_types:
+        proposal: Ettepanek
+        count: Loendus
+        choose: Valik
+        allocate: Jagamine
+        score: Hindamine
+        rank: Järjestamine
+        time: Ajahääletus
+  user:
+    deleted_user: Kustutatud kasutaja
+    placeholder_name: Kutsutud kasutaja (%{hostname})
+    error:
+      sign_in_required_html: |
+        Jätkamiseks pead olema sisse logitud.
+        Palun <a href="/dashboard" target="_blank">logi sisse</a> ja laadi see leht jätkamiseks uuesti.
+      bad_login: Kahjuks ei ühti see parool meie andmetega
+      username_must_be_alphanumeric: Kasutajanimi võib sisaldada ainult väiketähti ja numbreid
+      username_must_use_valid_characters: Kasutajanimi võib sisaldada ainult väiketähti, numbreid, allkriipse ja sisemisi sidekriipse
+  poll:
+    error:
+      cannot_add_options: Sellele hääletusele ei saa valikuid lisada
+      cannot_remove_options: Sellelt hääletuselt ei saa valikuid eemaldada
+      must_have_options: Hääletusel peab olema vähemalt üks valik
+      must_be_in_the_future: Peab olema tulevikus
+      templates_cannot_close: Malle ei saa sulgeda
+      opening_at_before_closing_at: Alguskuupäev peab olema enne lõppkuupäeva
+      poll_options_dont_match: Loomio vea tõttu jäi sinu hääl salvestamata. Töötame selle parandamise kallal. Palun laadi leht uuesti ja proovi veel.
+    export:
+      title: Pealkiri
+      author: Autor
+      email: E-post
+      user_id: Kasutaja ID
+      created_at: Loodud
+      closing_at: Sulgemisaeg
+      closed_at: Suletud
+      is_latest: On uusim
+      engagement: Kaasatus
+      stances: Seisukohad
+      participants: Osalejad
+      details: Üksikasjad
+      group_name: Grupi nimi
+      discussion_title: Lõime pealkiri
+      outcome_author: Järelduse autor
+      outcome_created_at: Järelduse loomisaeg
+      outcome_statement: Järelduse tekst
+      poll_url: Hääletuse URL
+      reason: Põhjendus
+      participant: Osaleja
+      also_available: Saadaval ka
+      total: Kokku
+    waiting_for_votes_from: Oodatakse hääli
+  stance:
+    error:
+      too_short: Palun tee valik
+  invitation:
+    invitation_cancelled: Kahjuks on grupi administraator selle kutse tühistanud. Palun küsi oma grupilt uus kutse.
+    invitation_already_used: Seda kutset on juba kasutatud. Gruppi jätkamiseks logi otse Loomiosse sisse.
+  subscriptions:
+    active: Aktiivne
+    inactive: Mitteaktiivne
+  base_mailer:
+    via_loomio: "%{name} (%{site_name} kaudu)"
+  event_mailer:
+    notification_reason:
+      group_subscribed: Said selle, sest jälgid kogu grupi tegevust.
+      discussion_subscribed: Said selle, sest jälgid seda arutelu.
+      thread_subscribed: Said selle, sest jälgid seda lõime.
+      poll_subscribed: Said selle, sest jälgid seda hääletust.
+      group_mentioned: Said selle, sest gruppi @mainiti.
+      user_mentioned: Said selle, sest sind @mainiti.
+      notified: Said selle, sest autor teavitas sind.
+    received_email:
+      explaination_html: |
+        <p>Saad selle e-kirja, sest oled Loomio grupi %{group} administraator.</p>
+        <p>Grupp sai e-kirja tundmatult e-posti aadressilt.</p>
+        <p>Kui kiri on grupi liikmelt, vaata see üle ja vali vastav liige.</p>
+        <p>Kui kiri on soovimatu, saad edasised kirjad sellelt aadressilt blokeerida.</p>
+  user_mailer:
+    group_export_ready:
+      subject: Grupi %{group_name} andmete eksport
+      body_html: Laadi grupi andmed alla <a href="%{url}">siit</a>. Pane tähele, et see link aegub nädala pärast.
+    redacted:
+      subject: Sinu %{site_name} kasutajakonto on kustutatud
+      body_html: |
+        <p>Sinu %{site_name} kasutajakonto on kustutatud.</p>
+        <p>Kõik isikuandmed on eemaldatud.</p>
+        <p>Kui sa seda ei taotlenud, võta ühendust aadressil %{support_email}</p>
+    accounts_merged:
+      subject: Sinu %{site_name} kasutajakontod on ühendatud.
+      body_html: |
+        Tere, %{name},
+        Sinu kaks Loomio kontot on ühendatud üheks kontoks.
+        Edaspidi kasuta Loomiosse sisselogimiseks aadressi <strong>%{email}</strong>.
+    merge_verification:
+      subject: Kinnita oma %{site_name} e-posti aadress kontode ühendamiseks
+      body_html: |
+        <p>Tere, %{name},</p>
+        <p>Esitati taotlus ühendada sinu kasutajakonto aadressiga <strong>%{source_email}</strong> selle aadressi kontoga <strong>%{target_email}</strong>.</p>
+        <p>Pärast ühendamist ei saa sa enam sisse logida aadressiga <strong>%{source_email}</strong>, vaid ainult aadressiga <strong>%{target_email}</strong>.</p>
+        <p>Palun kinnita, et soovid seda teha.</p>
+      verify: Kinnita e-posti aadress ja jätka
+      confirm_page:
+        confirm: Kinnita ühendamine
+        body_html: |
+          <p>Kinnita, et soovid ühendada konto aadressiga <strong>%{source_email}</strong> kontoga aadressil <strong>%{target_email}</strong>.</p>
+          <p>Sinu konto aadressiga <strong>%{source_email}</strong> kustutatakse ja edaspidi saad sisse logida ainult aadressiga <strong>%{target_email}</strong>.</p>
+          <p>Seda muudatust ei saa tagasi võtta.</p>
+        merge: Ühenda kontod
+      complete_page:
+        title: Ühendamine õnnestus!
+        body_html: |
+          <p>Sinu kasutajakontode ühendamine õnnestus. Saad peagi kinnituskirja aadressile <strong>%{target_email}</strong>.</p>
+          <p>Kui sul on veel küsimusi, <a href="/contact" target="_blank">võta meiega ühendust</a>.</p>
+  merge_users:
+    not_target_user: Ühendamise kinnitamiseks pead olema sisse logitud sihtkontoga.
+  email:
+    content_was_translated_html: See sisu on tõlgitud keelest %{source_locale}. <a href="%{profile_url}">Vaata seadeid<a>
+    common:
+      or_enter_code: Või sisesta allolev kood
+      resend: See aegub 24 tunni pärast ja seda saab kasutada vaid korra
+    login:
+      subject: Logi sisse keskkonda %{site_name}
+      intro: Siin on sinu link keskkonda %{site_name} sisselogimiseks
+      intro_code: Siin on sinu kood keskkonda %{site_name} sisselogimiseks
+      login: Logi sisse kasutajana %{name}
+    reactivate:
+      subject: Taasaktiveeri oma %{site_name} konto
+      intro: Tere, %{name}, siin on link sinu %{site_name} konto taasaktiveerimiseks
+      login: Taasaktiveeri %{name}
+    contact_request:
+      subject: "%{name} soovib sinuga keskkonnas %{site_name} ühendust võtta!"
+      intro: "%{name} (%{email}) saatis sulle ühenduse loomise kutse."
+      footer: Saad vastata kasutajale %{name} otse sellele e-kirjale vastates.
+    reset_password:
+      greeting: |
+        Tere, %{name}
+        Siin on link, millega saad oma Loomio konto parooli lähtestada:
+      link_text: Lähtesta parool
+      signoff: |
+        Said selle kirja, sest sinu e-posti aadress sisestati lehel %{hostname} vormi "Unustasid parooli".
+        Sinu parooli ei muudeta enne, kui avad ülaltoodud lingi ja täidad vormi.
+        Kui sisselogimisega on endiselt probleeme, vasta sellele kirjale, et võtta ühendust kasutajatoega.
+    by_who: 'autor: %{person}'
+    reply_to_this_discussion: Vasta sellele arutelule
+    loomio_app_description: Koht, kus koostööd tegevad organisatsioonid langetavad koos otsuseid.
+    view_group: Vaata gruppi
+    to_join_group:
+      subject: "%{member} kutsus sind liituma grupiga %{group_name} keskkonnas %{site_name}"
+      invitation_text: "%{member} kutsus sind liituma oma grupiga %{group_name}."
+      invitation_text_html: kutsus sind liituma oma grupiga
+      link_help: 'Kutse vastuvõtmiseks klõpsa alloleval lingil:'
+      accept_invitation: Võta kutse vastu
+      stop_emails: Loobu %{site_name} e-kirjadest
+      accepting_is_important: Kutse vastuvõtmine on oluline, et sa ei jääks ilma sind puudutavate otsuste teavitustest.
+    resend_to_join_group:
+      subject: "%{member} ootab sind liituma grupiga %{group_name} keskkonnas %{site_name}"
+    user_added_to_group:
+      subject: "%{who} lisas sind gruppi %{which_group} keskkonnas %{site_name}"
+      content: "%{who} lisas sind gruppi %{which_group}."
+      content_html: "<strong>%{who}</strong> lisas sind gruppi <strong>%{which_group}</strong>."
+      link_help: 'Gruppi minemiseks klõpsa alloleval lingil:'
+    unsubscribe: 'Loobu tellimusest või muuda e-kirjade eelistusi:'
+    unsubscribe_html: "<a href='%{link_path}'>%{link_text}</a>, et tellimusest loobuda või e-kirjade eelistusi muuta."
+    catch_up:
+      daily_subject: Eile keskkonnas %{site_name}
+      weekly_subject: Eelmisel nädalal keskkonnas %{site_name}
+      other_subject: Hiljuti keskkonnas %{site_name}
+      catch_up_heading: Sinu %{site_name} kokkuvõte
+      do_not_reply: Palun ära vasta sellele e-kirjale.
+      mark_as_read: Märgi loetuks
+      thanks_for_reading: Aitäh lugemast, ilusat päeva!
+      marked_as_read_success: Kõik sellest e-kirjast on märgitud loetuks
+      click_here: Klõpsa siin
+      subject:
+        votes_to_cast:
+          one: Sul on anda 1 hääl
+          other: Sul on anda %{count} häält
+        people_mentioned:
+          one: 1 inimene mainis sind
+          other: "%{count} inimest mainis sind"
+        polls_closing_soon:
+          one: 1 hääletus sulgub peagi
+          other: "%{count} hääletust sulgub peagi"
+        separator: " · "
+      unread_topics: Lugemata teemad
+      unread_threads: Lugemata lõimed
+      mark_catch_up_as_read: Märgi kokkuvõte loetuks
+    digest:
+      daily_subject: Eile saidil %{site_name}
+      weekly_subject: Eelmisel nädalal saidil %{site_name}
+      other_subject: Hiljuti saidil %{site_name}
+      do_not_reply: Palun ära vasta sellele e-kirjale.
+      thanks_for_reading: Aitäh lugemast, head päeva!
+      marked_as_read_success: Kõik sellest e-kirjast on märgitud loetuks
+      click_here: Klõpsa siia
+      subject:
+        votes_to_cast:
+          one: Sul on 1 hääl anda
+          other: Sul on %{count} häält anda
+        people_mentioned:
+          one: 1 inimene mainis sind
+          other: "%{count} inimest mainis sind"
+        polls_closing_soon:
+          one: 1 hääletus sulgub peagi
+          other: "%{count} hääletust sulgub peagi"
+        separator: " · "
+      unread_topics: Lugemata teemad
+      mark_as_read: Märgi kokkuvõte loetuks
+    group_membership_approved:
+      intro: Sinu taotlus grupiga %{group_name} liitumiseks on kinnitatud.
+      intro_html: Sinu taotlus grupiga <strong>%{group_name}</strong> liitumiseks on kinnitatud.
+      link_help: 'Klõpsa allolevat linki, et liituda grupiga %{group_name} ja alustada:'
+      subject: Sinu taotlus grupiga %{group_name} liitumiseks on kinnitatud
+      join_group: Liitu grupiga
+    membership_request:
+      intro_html: taotles ligipääsu ühele sinu grupile.
+      subject: "%{who} taotles liitumist grupiga %{which_group}"
+      view_group: Saad taotluse siin kinnitada või tagasi lükata
+      button_text: Vaata taotlust
+    membership_request_declined:
+      button_text: Taotle uuesti
+  announcement_count_emails: "%{count} e-kirja"
+  email_actions:
+    unfollowed_discussion: Lülitasid selle lõime e-kirjad välja.
+    catch_up_all_groups: Kokkuvõtte e-kirjad (kõik grupid)
+    catch_up_link: Kokkuvõtte e-kirja seaded
+    catch_up_title: Kokkuvõtte e-kirja seaded
+    catch_up_description: Vali, kui tihti soovid saada kokkuvõtet oma gruppide tegevusest
+    catch_up_schedule: Saada kokkuvõtte e-kiri
+    catch_up_saved: Kokkuvõtte e-kirja seaded on uuendatud
+    catch_up_days:
+      never: Mitte kunagi
+      every_day: Iga päev
+      every_second_day: Üle päeva
+      monday: Esmaspäev
+      tuesday: Teisipäev
+      wednesday: Kolmapäev
+      thursday: Neljapäev
+      friday: Reede
+      saturday: Laupäev
+      sunday: Pühapäev
+  discussion_mailer:
+    reply_or_view_online_html: Vasta sellele e-kirjale või <a href='%{url}'>vaata seda saidil %{hostname}</a>.
+    turn_off_notifications_html: "<a href='%{url}'>Lülita välja e-kirjad</a> selle arutelu kohta."
+    change_email_preferences_html: Muuda oma <a href='%{email_preferences_url}'>e-posti eelistusi</a>.
+    unsubscribe_from_discussion_announced_html: "<a href='%{url}'>Loobu</a> edasistest teadetest selles lõimes."
+    unsubscribe_from_new_comment_html: "<a href='%{url}'>Loobu</a> selle lõime kommentaaridest."
+    unsubscribe_from_user_mentioned_html: Said selle e-kirja, sest sind @mainiti.
+    discussion_edited:
+      inline: "%{actor} muutis lõime konteksti"
+    discussion_closed:
+      inline: "%{actor} sulges lõime"
+  footer:
+    about: Meist
+    blog: Blogi
+    contact: Kontakt
+    help: Abi
+    privacy: Privaatsus
+    pricing: Hinnad
+    public_groups: Avalikud grupid
+    terms: Tingimused
+    independent_install_html: '%{hostname} kasutab iseseisvat Loomio eksemplari: <a href="http://github.com/loomio/loomio">loe lähemalt</a>.'
+  password_reset:
+    change_your_password: Muuda oma parooli
+    change_my_password: Muuda parooli
+    confirm_new_password: Kinnita parool
+    new_password: Uus parool
+    email_guidelines_html: |
+      <p>Sisesta oma e-posti aadress ja sulle saadetakse parooli lähtestamise link.</p>
+      <p>Kui logid tavaliselt sisse Facebooki või Google'i kaudu, sisesta selle kontoga seotud e-posti aadress.</p>
+    reset_email_timeframe: E-kirja saabumine võib võtta kuni 5 minutit. Kui seda ei tule, kontrolli kindlasti oma rämpsposti kausta.
+    length_restriction: Parool peab olema vähemalt 8 tähemärki pikk.
+    forbidden_passwords: Levinud paroolid, nagu „password“, on sinu konto turvalisuse huvides keelatud.
+  task_mailer:
+    task_due_reminder:
+      subject: 'Ülesande meeldetuletus: %{name}'
+      greeting: 'Tere, %{name}, järgmise ülesande tähtaeg on %{due}:'
+      view_task: Vaata saidil %{site_name}
+      update_or_comment: Kui oled selle ülesande juba täitnud, märgi see tehtuks. Kui see pole veel valmis, jaga palun seisu kohta infot.
+      due_today: täna
+      due_in_count_days: "%{count} päeva pärast"
+  group_mailer:
+    resend: 'MEELDETULETUS: %{member} ootab sind grupiga %{group_name} liituma'
+    destroy_warning:
+      subject: Sinu Loomio grupp on kustutamiseks ajastatud.
+      body: |
+        %{deletor} ajastas sinu Loomio grupi „%{group}“ kustutamise.
+        Kui sa ei soovi oma grupi kustutamist, vasta palun sellele e-kirjale.
+        Kui oled kindel, et soovid grupi kustutada, ei pea sa midagi tegema.
+        Aitäh.
+    destroy_warning_with_usage:
+      subject: Sinu Loomio grupp on kustutamiseks ajastatud
+      requested: "%{requestor} ajastas sinu Loomio grupi „%{group}“ kustutamise."
+      trial_expired_warning: Sinu Loomio grupi „%{group}“ prooviperiood lõppes %{expired_days} päeva tagasi.
+      trial_catch_up_warning: Grupile „%{group}“ loodi mõni aeg tagasi Loomio prooviperiood. Korrastame vanu prooviandmeid ja oleme grupi kustutamiseks märkinud.
+      subscription_canceled: Grupi „%{group}“ tellimus tühistati. Oleme grupi kustutamiseks märkinud ja see pole praegu saadaval.
+      restore_or_export_before_deletion: Vasta sellele e-kirjale kohe, kui soovid ligipääsu taastada või grupi andmetest koopia eksportida. Sinu grupp kustutatakse jäädavalt %{days} päeva pärast.
+      unavailable_subject: Sinu Loomio grupp pole saadaval
+      requested_unavailable: "%{requestor} muutis sinu Loomio grupi „%{group}“ kättesaamatuks."
+      trial_expired_unavailable: Grupi „%{group}“ Loomio prooviperiood lõppes %{expired_days} päeva tagasi. Grupp pole saadaval.
+      trial_catch_up_unavailable: Grupile „%{group}“ loodi mõni aeg tagasi Loomio prooviperiood. Korrastame vanu prooviperioode ja grupp pole enam saadaval.
+      subscription_canceled_unavailable: Grupi „%{group}“ tellimus tühistati. Grupp pole saadaval.
+      restore_or_export: Sinu grupi andmeid ei kustutata automaatselt jäädavalt. Vasta sellele e-kirjale, kui soovid ligipääsu taastada või grupi andmetest koopia eksportida.
+      trial_expired_process: Sinu grupp pole saadaval, kuni see on kustutamiseks märgitud. Kui soovid endiselt kohta, kus grupp saab arutada ja otsuseid teha, pole veel hilja uuesti alustada. Vasta sellele e-kirjale kohe, kui soovid prooviperioodi pikendada, tasulisele tellimusele üle minna või vajad andmete eksportimiseks rohkem aega. Sinu grupp kustutatakse jäädavalt %{grace_days} päeva pärast.
+      usage_heading: 'Grupi andmete kokkuvõte:'
+      subgroups: Alamgrupid
+      members: Praegused liikmed
+      discussions: Arutelud
+      polls: Hääletused
+      comments: Kommentaarid
+      export_link: Loe grupi andmete eksportimisest
+      group_key: 'Grupi võti: %{key}'
+    trial_expired:
+      subject: Sinu Loomio grupp kustutatakse tegevusetuse tõttu.
+      body: |
+        Sinu Loomio grupp „%{group}“ on olnud passiivne ja kustutatakse 2 nädala pärast.
+        Kui sa ei soovi, et grupp kustutataks, vasta sellele e-kirjale.
+  forward_mailer:
+    bounce:
+      subject: Sinu sõnumit Loomiole ei saadetud kohale
+      reason: See juhtus, sest sinu meiliklient saatis kirja aadressile „Saatja“, mitte antud „Vasta aadressile“ aadressile.
+      recommendation: Ava Loomio oma brauseris ja postita sõnum otse seal.
+    comment_rejected:
+      subject: Sinu vastust ei postitatud
+      recommendation: Edasiste probleemide vältimiseks ava lõim ja sisesta oma sõnum otse seal
+      open_thread: Ava lõim
+  poll_mailer:
+    common:
+      why_send_this: Saad selle e-kirja, sest %{reason}
+      view_on_loomio: Vaata saidil %{site_name}
+      create_outcome: Jaga järeldust
+      your_response: 'Sinu hääl:'
+      you_voted: Hääletasid!
+      not_invited: Pole kutsutud
+      please_respond: Palun vasta
+      time_zone: "(Kellaajad ajavööndis %{zone})"
+      vote_now: Hääleta kohe
+      you_have_until: Saad osaleda kuni %{when}.
+      voting_opens_and_closes: Hääletamine algab %{opens} ja lõpeb %{closes}. (%{days} päeva)
+      voting_closes: Hääletamine lõpeb %{when}.
+      voting_opened_and_closed: Hääletamine algas %{opens} ja lõppes %{closes}. (%{days} päeva)
+  upload:
+    file_too_large: Fail on liiga suur. Maksimaalne üleslaadimise suurus on %{limit}.
+    filename_required: Failinimi on kohustuslik

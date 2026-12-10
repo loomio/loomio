@@ -7,6 +7,7 @@ supported:
   - el
   - en
   - es
+  - et
   - fi
   - fr
   - he
@@ -15,6 +16,8 @@ supported:
   - it
   - ja
   - ko
+  - lt
+  - lv
   - nb
   - nl_NL
   - pl

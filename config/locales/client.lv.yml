@@ -1,0 +1,3394 @@
+---
+lv:
+  install_app:
+    install_title: Instalēt %{site_name}
+    install_description: Pievieno %{site_name} sākuma ekrānam ātrākai piekļuvei
+    install_button: Instalēt
+    ios_install_description: Safari atver Kopīgot un izvēlies Pievienot sākuma ekrānam
+  start_trial:
+    title: Sāc Loomio bezmaksas izmēģinājumu
+    intro: Tas ir vienkārši — aizpildi šo veidlapu, lai sāktu bezmaksas izmēģinājumu
+    lets_get_started: Sāksim!
+    your_name: Tavs vārds
+    your_email: Tavs e-pasts
+    how_do_you_intend_to_use_loomio: Kā plāno izmantot Loomio?
+    what_decisions_do_you_need_to_make: Kādus lēmumus tev jāpieņem?
+    how_did_you_hear_about_loomio: Kā uzzināji par Loomio?
+    newsletter_intro: Vai vēlies saņemt ziņas no Loomio komandas par jaunām iespējām, lietotāju intervijām, pieredzes stāstiem un jaunumiem?
+    subscribe_to_newsletter: Pierakstīties Loomio jaunumiem
+    form_incomplete: Lai turpinātu, lūdzu, aizpildi visus veidlapas laukus
+    success: Izdevās!
+    taken_first_step: Pirmais solis pretī kopīgai lēmumu pieņemšanai ar Loomio ir sperts.
+    account_created_for_you: Esam izveidojuši lietotāja kontu adresei %{email} un grupu Loomio.
+    please_sign_in_to_continue: Lūdzu, piesakies, lai turpinātu.
+    please_complete_this_field: Lūdzu, aizpildi šo lauku
+    please_enter_a_valid_email_address: Lūdzu, ievadi derīgu e-pasta adresi
+    please_accept_the_terms: Lūdzu, piekrīti noteikumiem
+  tasks:
+    tasks: Uzdevumi
+    your_tasks: Tavi uzdevumi
+    permission_denied: Tev nav tiesību atjaunināt šo uzdevumu
+    due_date: Termiņš
+    send_reminder: Sūtīt atgādinājumu (ja nav izpildīts)
+    no_reminder: Bez atgādinājuma
+    on_due_date: Termiņa dienā
+    1_day_before: 1 dienu iepriekš
+    2_day_before: 2 dienas iepriekš
+    3_day_before: 3 dienas iepriekš
+    7_day_before: 7 dienas iepriekš
+    task_placeholder: Ievadi uzdevumu un {'@'}piemini kādu, lai to piešķirtu
+    add_due_date: Pievienot termiņu
+    task_updated_done: Uzdevums atzīmēts kā izpildīts!
+    task_updated_not_done: Uzdevums atzīmēts kā nepabeigts
+    status_todo: Darāms
+    status_done: Izpildīts
+    due_any: Jebkurš termiņš
+    due_overdue: Nokavēts
+    due_next_7_days: Nākamās 7 dienas
+    due_later: Vēlāk
+    due_none: Bez termiņa
+    assigned_anyone: Jebkurš
+    assigned_me: Piešķirti man
+    search_members: Meklēt dalībniekus
+    search_tasks: Meklēt uzdevumus
+    no_open_tasks: Tev nav neviena atvērta uzdevuma.
+    no_matching_tasks: Neviens uzdevums neatbilst taviem filtriem.
+    no_tasks_assigned: Tev nav piešķirts neviens uzdevums
+  tips:
+    get_started_here: Iepazīsti Loomio 4 vienkāršos soļos
+    youve_completed_all_the_steps: "\U0001F389 Visi soļi ir izpildīti!"
+    getting_started_checklist: Sākuma kontrolsaraksts
+    try_loomio_with_your_group: Izmēģini Loomio ar savu grupu
+    complete_these_steps_to_set_up_your_group: Izpildi šos soļus, lai iepazītu Loomio ar savu grupu
+    hide:
+      title: Paslēpt šos padomus
+      hide_onboarding: Paslēpt ievada padomus
+      unhide_onboarding: Rādīt ievada padomus
+      helptext: |
+        <p>Tas noņems "Sākuma kontrolsarakstu" no virsraksta joslas.</p>
+        <p>Ja vēlēsies to vēlāk atgriezt, vari <b>rādīt ievada padomus</b> sānjoslas iestatījumos</p>
+    group:
+      invite_people:
+        title: Uzaicināt cilvēkus uz grupu
+      start_a_discussion:
+        title: Sākt diskusiju
+        helptext: |
+          <p>Izveido diskusiju, ko cilvēki redzēs pēc ielūguma pieņemšanas.</p>
+          <p>Mērķis ir iedrošināt cilvēkus uzrakstīt savu pirmo komentāru Loomio.</p>
+          <p>Lai tas būtu vienkārši, esam sagatavojuši <b>Izmēģinājuma diskusijas</b> veidni, ko vari izmantot.</p>
+        submit: Skatīt diskusiju veidnes
+      start_a_proposal:
+        title: Sākt priekšlikumu
+        helptext: |
+          <p>Izmanto priekšlikumu, lai aprakstītu rīcības plānu un lūgtu atsauksmes ar balsošanu.</p>
+          <p>Saņemot balsis, redzēsi atbalstu, bažas un iespējas to pilnveidot.</p>
+          <p>Izmēģini izveidot priekšlikumu tagad, izmantojot Izmēģinājuma priekšlikuma veidni.</p>
+        submit: Skatīt priekšlikumu veidnes
+      share_an_outcome:
+        title: Dalīties ar priekšlikuma secinājumu
+        helptext: |
+          <p>Kad pienāk priekšlikuma termiņš, balsošana tiek slēgta un tev tiks piedāvāts dalīties ar secinājumu.</p>
+          <p>Secinājumā tu paskaidro, kas ir nolemts (vai kas notiks tālāk) pēc balsu un komentāru pārskatīšanas.</p>
+          <p>Ja termiņš vēl nav pagājis, bet esi gatavs virzīties tālāk, vari <b>Slēgt priekšlaicīgi</b>.</p>
+        submit: Skatīt priekšlikumu
+        cancel: Darīt vēlāk
+  templates:
+    template_gallery: Veidņu galerija
+    title_template: "%{title} veidne"
+    title_templates: "%{title} veidnes"
+    title_copy: "%{title} kopija"
+    copy_of_title: "%{title} kopija"
+    loomio_default_templates: Loomio noklusējuma veidnes
+    which_templates_would_you_like_to_use: Kuras veidnes vēlies izmantot?
+    login_to_start_demo: Šī ir Loomio darbības demonstrācija. Droši apskaties apkārt.
+    sign_in_to_try_features: Ja vēlies izmēģināt balsošanu demonstrācijas lēmumā vai sākt bezmaksas izmēģinājumu savai organizācijai, noklikšķini uz "pierakstīties".
+    click_button_to_start_demo: Laipni lūdzam! Lai izmēģinātu balsošanu un citas iespējas, spied sākt demo.
+    welcome_to_your_demo: Šī ir tava paša demo grupa!
+    try_voting_to_see_it_work: Izmēģini balsot priekšlikumā, lai sajustu, kā Loomio darbojas.
+    delete_will_be_deleted_in_x_days: Šis demo tiks dzēsts pēc %{x} dienām.
+    to_use_loomio_with_your_org_start_trial: Kad vēlies izmēģināt Loomio savā organizācijā, sāc bezmaksas izmēģinājumu.
+    templates: Veidnes
+    make_a_copy: Izveidot kopiju
+    invalid_template_file: Šis nav derīgs Loomio veidnes fails
+    try_loomio: Izmēģināt Loomio
+    start_a_demo_group: Sākt demo grupu
+    start_a_demo: Sākt demo
+    demo_group: Demo grupa
+    play_with_an_example_group: Izmēģini piemēra grupu
+    look_and_feel: Apskati, kā Loomio izskatās nelielai organizācijai. Apgūsti lietotni, to izmēģinot.
+    watch_then_start: Noskaties video un tad spied "Sākt demo", lai izmēģinātu Loomio
+    generating_demo: Labi, mirklīti! Demo izveide aizņem aptuveni 20 sekundes.
+    start_a_x_day_free_trial: Sākt %{day} dienu bezmaksas izmēģinājumu
+    ready_to_trial: Vēlies izmēģināt Loomio savā organizācijā?
+    start_a_no_obligation_x_day_trial: Izveido Loomio grupu savai organizācijai ar bezmaksas %{day} dienu izmēģinājumu.
+    you_can_test_it_out: Vari uzaicināt citus pievienoties, savienot to ar citiem rīkiem un izmēģināt pieņemt lēmumus.
+    demo_created: Demo grupa izveidota tieši tev!
+    start_demo: Sākt demo
+    view_demo: Skatīt demo
+    start_trial: Sākt izmēģinājumu
+    start_free_trial: Sākt bezmaksas izmēģinājumu
+    demo_needs_user: Lai sāktu demo, tev jāreģistrējas (vai jāpieslēdzas) kā Loomio lietotājam. Tas ir bez maksas un aizņem tikai minūti.
+    trial_needs_user: Laipni lūdzam! Pieslēdzies, lai sāktu bezmaksas izmēģinājumu
+  doctypes:
+    youtube_video: YouTube video
+    image: Attēls
+    pdf: PDF
+    excel: Excel izklājlapa
+    document: Dokuments
+    csv: CSV fails
+    video: Video
+    text: Teksta fails
+    google_doc: Google dokuments
+    google_sheet: Google izklājlapa
+    google_drive: Google disks
+    pull_request: Izmaiņu pieprasījums
+    trello_board: Trello tāfele
+    trello_card: Trello kartīte
+  plan_names:
+    free: Bezmaksas
+    starter: Sākuma
+    trial: Izmēģinājuma
+    pro: Pro
+    pro_nonprofit: Pro bezpeļņas
+    community: Kopienas
+    small: Mazais
+    medium: Vidējais
+    large: Lielais
+    monthly: Ikmēneša
+    yearly: Ikgadējais
+  current_plan_button:
+    upgrade: Jaunināt
+    buy_now: Pirkt tagad
+    is_old_plan: Loomio ir jauni, vienkārši cenu plāni
+    change_plan: Mainīt plānu
+    view_plans: Skatīt plānus
+    free_trial: Bezmaksas izmēģinājums. Atlikušas %{days} dienas.
+    trial_expired: Tavs izmēģinājums ir beidzies. Uzlabo plānu, lai turpinātu lietot Loomio.
+    tooltip: Mūsu cenas ir lieliskas! Uzlabo plānu jau šodien un izmanto visu, ko Loomio piedāvā tavai grupai.
+    was_gift_remaining: Atlikušas %{days} dienas.
+    was_gift_expired: Tavs bezmaksas plāns ir beidzies.
+    subscription_ended: Tavs Loomio abonements ir beidzies. Lai turpinātu lietot Loomio, lūdzu, uzlabo plānu
+    was_gift_expired_or_mistake: 'Tavs bezmaksas plāns ir beidzies. Ja uzskati, ka notikusi kļūda, <a style=''text-decoration: underline'' href=''/contact''>sazinies ar mums</a>.'
+  subscription_status:
+    plan: Plāns
+    state: Statuss
+    members: Dalībnieki
+    active_members: Aktīvie dalībnieki
+    max_threads: Maks. pavedieni
+    max_members: Maks. dalībnieki
+    expires_at: Beidzas
+    renews_at: Atjaunojas
+    referral_code: Ieteikuma kods
+    chargify_link: Norēķinu portāls
+    referral_code_help: Uzdāvini draugam atlaidi un saņem kredītu sev!
+    manage_payment_details: Pārvaldīt maksājuma datus
+    manage_subscription: Pārvaldīt abonementu
+    amount: Summa
+  loomio_tags:
+    show_tags_from_other_groups: Rādīt birkas no citām grupām
+    parent_group_and_subgroups_in_this_organization: Pamatgrupa un apakšgrupas šajā organizācijā
+    all_tags: Visas birkas
+    show_all_tags_in_organization: Rādīt visas organizācijas birkas
+    show_tags_used_in_this_group: Rādīt šajā grupā izmantotās birkas
+    only_show_tags_in_this_group: Rādīt tikai šīs grupas birkas
+    tags: Birkas
+    apply_tags: Piemērot birkas
+    select_tags: Izvēlēties birkas
+    filter_placeholder: Filtrēt birkas
+    new_named_tag: Jauna birka "%{name}"
+    new_tag: Jauna birka
+    name_label: Nosaukums
+    color_label: Krāsa
+    pick_a_color: Izvēlies krāsu
+    card_title: Kategoriju birkas
+    edit_tags: Rediģēt birkas
+    modal_title: Izveidot jaunu birku
+    modal_edit_title: Rediģēt birku
+    modal_destroy_title: Noņemt birku
+    destroy_tag: Dzēst birku
+    destroy_helptext: Tas dzēsīs šo birku un noņems to no visiem grupas pavedieniem. Vai tiešām vēlies to darīt?
+    merge_tag: Apvienot birku
+    merge: Apvienot
+    merge_into: Apvienot ar
+    merge_helptext: Apvieno "%{name}" ar citu birku. Pavedienos, kuros izmantota "%{name}", turpmāk būs izvēlētā birka
+    tag_merged: Birka apvienota
+    helptext: Birkas ļauj kategorizēt sarunas un vēlāk tās viegli atrast
+    discussions_count_singular: "(%{count} pavediens)"
+    discussions_count_plural: "(%{count} pavedieni)"
+    tag_created: Birka saglabāta
+    tag_destroyed: Birka dzēsta
+    tags_marked: Pavedieni ar birku '%{name}' grupā %{groupName}
+    no_tags_present: Netika atrasts neviens pavediens ar šo birku. Pamēģini izvēlēties citu
+    no_tags_in_group: Šajā grupā vēl nav kategoriju birku
+    only_admins_can_edit_tags: Atvaino, tikai grupas %{group} administratori var izveidot, pārdēvēt vai dzēst birkas
+  poll_types:
+    proposal: priekšlikums
+    count: pieteikšanās
+    check: noskaņojuma pārbaude
+    poll: aptauja
+    dot_vote: punktu sadale
+    meeting: laika aptauja
+    ranked_choice: sarindošana
+    stv: STV vēlēšanas
+    score: vērtēšanas aptauja
+    question: jautājumu kārta
+  mention_notifications_count:
+    nobody_will_be_notified: Neviens netiks informēts
+    one_person_will_be_notified: Tiks informēts 1 cilvēks
+    x_people_will_be_notified: Tiks informēti %{count} cilvēki
+  common:
+    commercial: Komerciāls
+    nonprofit: Bezpeļņas
+    value: "%{value}"
+    admin_menu: Administratora izvēlne
+    templates_admin_hint: Tā kā esi grupas administrators, vari paslēpt vai dzēst nevajadzīgās veidnes un pielāgot pārējās savām vajadzībām.
+    api_docs: API dokumentācija
+    prefix_eg: piem., %{val}
+    are_you_sure: Vai tiešām?
+    loomio_help: Loomio palīdzība
+    user_manual: Lietošanas rokasgrāmata
+    visit_loomio_help: Atvērt Loomio palīdzību
+    help_and_guides: Palīdzība un ceļveži
+    please_wait: Lūdzu, uzgaidi
+    optional: "(Neobligāti)"
+    version: Versija
+    none: Nav
+    empty: Tukšs
+    no_results_found: Rezultāti nav atrasti
+    view: Skatīt
+    or: vai
+    history: Vēsture
+    option: Variants
+    add: Pievienot
+    you: Tu
+    expand: Izvērst
+    all_day: Visu dienu
+    ok_got_it: Labi, sapratu
+    learn_more: Uzzināt vairāk
+    read_more: Lasīt vairāk
+    read: Izlasīts
+    unread: Neizlasīts
+    not_found: Nav atrasts
+    time_zone: Laika josla
+    local_time: Vietējais laiks
+    attachments: Pielikumi
+    template: Veidne
+    links: Saites
+    active_time_ago: Pēdējoreiz aktīvs %{time_ago}
+    confirm_discard_changes: Atmest izmaiņas?
+    something_went_wrong: Ak vai! Kaut kas nogāja greizi
+    check_for_errors_and_try_again: Pārbaudi veidlapā kļūdas un mēģini vēlreiz
+    please_try_again: Mēģini vēlreiz
+    time:
+      am: priekšpusd.
+      pm: pēcpusd.
+    closing_in: Slēgsies %{time}
+    closed_ago: Slēgts %{time}
+    opening_in: Atvērsies %{time}
+    volume: Apjoms
+    notification_volume: Paziņojumu apjoms
+    group: Grupa
+    thread: Pavediens
+    discussion: Diskusija
+    groups: Grupas
+    organization: Organizācija
+    organizations: Organizācijas
+    threads: Pavedieni
+    decisions: Lēmumi
+    settings: Iestatījumi
+    help: Palīdzība
+    user_guide: Lietotāja rokasgrāmata
+    anonymous: Anonīms
+    required: Obligāts
+    email_address: E-pasta adrese
+    minutes: Minūtes
+    privacy:
+      privacy: Privātums
+      public: Publisks
+      open: Atvērts
+      closed: Slēgts
+      private: Privāts
+      parent_members: Redzams pamatgrupai
+      secret: Slepens
+    selected: Atlasīts
+    today: šodien
+    in_x_days: pēc %{x} dienām
+    date_range:
+      today: Šodien
+      yesterday: Vakar
+      thisweek: Šonedēļ
+      thismonth: Šomēnes
+      older: Vecāki
+    more_help: Vairāk palīdzības
+    copy: Kopēt
+    reset: Atiestatīt
+    copy_text: Kopēt tekstu
+    copied: Nokopēts starpliktuvē
+    points_abbrev: Katra balss ir %{score} punktu vērta
+    total: Kopā
+    action:
+      print: Drukāt
+      preview: Priekšskatīt
+      pin: Piespraust
+      unpin: Atspraust
+      search: Meklēt
+      filter: Filtrēt
+      back: Atpakaļ
+      next: Tālāk
+      close: Slēgt
+      reopen: Atvērt no jauna
+      add: Pievienot
+      save: Saglabāt
+      save_template: Saglabāt veidni
+      save_as_template: Saglabāt kā veidni
+      fork_template: Kopēt veidni
+      export_json: Eksportēt JSON
+      import_json: Importēt JSON
+      move: Pārvietot
+      save_changes: Saglabāt izmaiņas
+      update_settings: Atjaunināt iestatījumus
+      reply: Atbildēt
+      edit: Rediģēt
+      rearrange: Pārkārtot
+      remove: Noņemt
+      undo_remove: Atsaukt noņemšanu
+      like: Patīk
+      unlike: Noņemt patīk
+      update: Atjaunināt
+      cancel: Atcelt
+      confirm: Apstiprināt
+      hide: Paslēpt
+      unhide: Parādīt
+      show_more: Rādīt vairāk
+      show_fewer: Rādīt mazāk
+      view_count_more: Skatīt vēl %{count}
+      view_count_responses: Skatīt %{count} atbildes
+      count_more: Vēl %{count}
+      count_responses: "%{count} atbildes"
+      view_all: Skatīt visus
+      add_subgroup: Jauna apakšgrupa
+      loading: Ielādē
+      translate: Tulkot
+      original: Oriģināls
+      upload: Augšupielādēt
+      uploading: Augšupielādē
+      load_more: Ielādēt vairāk
+      share: Kopīgot
+      ok: Labi
+      retry: Mēģināt vēlreiz
+      clear: Notīrīt
+      done: Gatavs
+      start: Sākt
+      delete: Dzēst
+      discard: Atmest
+      restore: Atjaunot
+      unsubscribe: Atteikties
+      subscribe: Abonēt
+      unignore: Neignorēt
+      remind: Atgādināt
+      resend: Nosūtīt vēlreiz
+      send: Sūtīt
+      joined: Pievienojās
+      last_seen: Pēdējoreiz redzēts
+      invite: Ielūgt
+      resent: Ielūgums nosūtīts vēlreiz
+      redact: Aizklāt
+      unredact: Atjaunot
+      export: Eksportēt
+      fork: Atzarot
+      apply: Lietot
+      add_people: Pievienot cilvēkus
+      zoom: Tālummaiņa
+      align: Līdzināt
+      customize: Pielāgot
+    formatting_help:
+      label: Formatēšana
+      title: Uzzini, kā formatēt tekstu ar Markdown
+  merge_accounts:
+    email_may_belong_to_another_account: Ja šī adrese pieder citam kontam, vari kontus apvienot
+    modal:
+      title: Apvienot kontus
+      helptext: Vari apvienot kontu ar adresi <strong>%{sourceEmail}</strong> kontā <strong>%{targetEmail}</strong>. Spied Apstiprināt, un uz %{targetEmail} tiks nosūtīts apstiprinājuma e-pasts, lai sāktu procesu.
+      helptext_and_signout: Vari apvienot kontu ar adresi <strong>%{sourceEmail}</strong> kontā <strong>%{targetEmail}</strong>. Spied Apstiprināt, un uz %{targetEmail} tiks nosūtīts apstiprinājuma e-pasts, lai sāktu procesu. Tevi izrakstīs, lai varētu pierakstīties mērķa kontā un pabeigt apvienošanu.
+      submit: Apstiprināt
+      flash: Apstiprinājuma e-pasts nosūtīts!
+      flash_and_signout: Apstiprinājuma e-pasts nosūtīts uz %{targetEmail}. Notika izrakstīšanās, lai vari pierakstīties mērķa kontā un pabeigt apvienošanu.
+      generic_helptext: Ievadi otra konta e-pasta adresi. Ja tāds konts pastāv, Loomio nosūtīs e-pastu ar norādījumiem apvienošanas apstiprināšanai.
+      email_label: Otra konta e-pasts
+      send_verification: Nosūtīt apstiprinājuma e-pastu
+      generic_flash_and_signout: Ja kāds konts izmanto šo e-pasta adresi, apstiprinājuma e-pasts ir nosūtīts. Notika izrakstīšanās, lai vari turpināt ar otru kontu
+      destination_helptext: Šis konts (%{sourceEmail}) tiks apvienots mērķa kontā. Ievadi mērķa konta e-pasta adresi. Ja tāds konts pastāv, Loomio nosūtīs uz to e-pastu apvienošanas apstiprināšanai.
+      destination_email_label: Mērķa konta e-pasts
+    email_taken: Atvaino, šis e-pasts jau ir piesaistīts citam lietotājam. Vai šis e-pasts pieder tev?
+    find_out_more: Uzzini vairāk.
+    placeholder_modal_text: |
+      <p>Ja vēlies apvienot divus kontus, vienkārši ievadi otra konta e-pasta adresi savas profila lapas e-pasta laukā un seko norādījumiem.</p>
+      <p>Vajadzīga palīdzība? <a href="/contact" target="_blank">Sazinies ar mums</a>.
+  emoji_picker:
+    search: Meklēt
+    common: Bieži lietotie
+  ordinal:
+    _1: '1.'
+    _2: '2.'
+    _3: '3.'
+    _4: '4.'
+    _5: '5.'
+    _6: '6.'
+    _7: '7.'
+    _8: '8.'
+    _9: '9.'
+    _10: '10.'
+  auth:
+    oauth_cancelled: Pierakstīšanās tika atcelta
+    switching_accounts: Kontu pārslēgšana. Lūdzu, pieraksties ar jaunā konta datiem.
+  devise:
+    sessions:
+      signed_up: Reģistrācija veiksmīga!
+    failure:
+      inactive: Ar šo e-pasta adresi ir saistīts deaktivizēts konts. Ja vēlies to atkārtoti aktivizēt, sazinies ar mums.
+  error_page:
+    forbidden: Tev nav atļaujas to darīt.
+    forbidden_view: Tev nav atļaujas to skatīt.
+    signed_in_account_tip: Iespējams, esi pierakstījies nepareizajā kontā. Izraksties un pieraksties ar citu e-pasta adresi.
+    page_not_found: Lapa nav atrasta. Iespējams, tā ir dzēsta vai pārvietota.
+    internal_server_error: Servera kļūda! Lūdzu, mēģini vēlreiz.
+  verify_email_notice:
+    please_verify: Paldies par dalību! Lūdzu, pārbaudi savu e-pastu — tur ir saite balss apstiprināšanai.
+  previous_polls_page:
+    heading: 'Aktivitātes: %{name}'
+    polls_count: Rāda %{loaded} no %{total} lēmumiem
+    search_activities: Meklēt lēmumus
+  email_to_group:
+    email_released: E-pasts publicēts un aizstājvārds izveidots
+    not_available_to_trial_or_demo: Šī funkcija nav pieejama izmēģinājuma vai demo grupām
+    review_email: Pārskatīt e-pastu
+    add_alias: Pievienot aizstājvārdu
+    who_is_the_owner_of_email: Kam pieder %{email}?
+    is_name_the_owner_of_email: Vai %{name} ir %{email} īpašnieks?
+    all_email_will_belong_to_name: Visas ziņas no %{email} tiks piesaistītas lietotājam %{name}
+    email_aliases: Aizstājvārdi un ignorētās adreses
+    belongs_to_name: Pieder %{name}
+    block_email: Bloķēt adresi
+    no_emails_to_release: Nav e-pastu, kas gaida publicēšanu
+    release_rules: Publicēšanas noteikumi
+    confirm_block: Bloķēt šo e-pasta adresi?
+    confirm_block_body: Šis e-pasts un visi turpmākie e-pasti no %{sender} tiks ignorēti.
+    confirm_delete: Dzēst šo e-pastu?
+    confirm_delete_body: Šis e-pasts tiks dzēsts. Turpmākie e-pasti no %{sender} netiks ietekmēti.
+    unreleased_emails: Nepublicētie e-pasti
+    start_a_discussion_by_email: Sākt diskusiju pa e-pastu
+    send_email_to_start_discussion: Nosūti e-pastu uz šo adresi, lai sāktu diskusiju savā grupā.
+    subject_body_attachments: E-pasta tēma kļūst par diskusijas nosaukumu, bet saturs — par aprakstu. Tiek pārkopēti arī pielikumi.
+    copy_address: Kopēt adresi
+    email_me_this_address: Nosūtīt šo adresi man uz e-pastu
+    email_address_copied_to_clipboard: E-pasta adrese nokopēta starpliktuvē
+    forward_email_to_move_conversation: 'Padoms: pārsūti e-pasta saraksti uz Loomio, kad nepieciešams pieņemt lēmumu vai saglabāt ierakstu.'
+  volume_levels:
+    loud: Skaļi
+    normal: Normāli
+    quiet: Klusi
+    mute: Izslēgt skaņu
+    unmute: Ieslēgt skaņu
+  pin_event_form:
+    title: Piespraust laika joslai
+    title_label: Nosaukums
+    hint: 'Padoms nākamajai reizei: pamēģini iezīmēt tekstu, pirms noklikšķini uz "Piespraust".'
+  change_volume_form:
+    mobile_channel: Mobilais
+    email_and_mobile_channel: E-pasts un mobilais
+    volume_email_label: E-pasts
+    volume_push_label: Mobilais
+    delivery_method: Saņemšanas veids
+    how_do_you_want_to_stay_updated: Kā vēlies saņemt jaunumus?
+    catch_up_daily_hint: Kopsavilkums ir ikdienas e-pasts ar neskatītajiem paziņojumiem un nelasītajām aktivitātēm
+    catch_up_every_second_day_hint: Kopsavilkums ir e-pasts, ko sūta katru otro dienu, ar neskatītajiem paziņojumiem un nelasītajām aktivitātēm
+    catch_up_weekly_hint: Kopsavilkums ir iknedēļas e-pasts ar neskatītajiem paziņojumiem un nelasītajām aktivitātēm
+    context_title:
+      thread: Pavediena paziņojumu iestatījumi
+      group: Grupas paziņojumu iestatījumi
+      default: Noklusējuma paziņojumu iestatījumi
+    context:
+      thread: šajā pavedienā
+      group: šajā grupā
+      default: grupās, kurām pievienojies
+    catch_up_only_option: Tikai kopsavilkums
+    no_email_updates_option: Bez e-pasta jaunumiem
+    no_push_updates_option: Bez mobilajiem jaunumiem
+    in_app_only_option: Tikai lietotnē
+    catch_up_only_description: Iekļaut kopsavilkumā aktivitātes %{context}
+    catch_up_only_with_notifications_description: Iekļaut kopsavilkumā paziņojumus un citas aktivitātes %{context}
+    no_email_updates_description: Nesūtīt man e-pastus par aktivitātēm %{context}
+    no_push_updates_description: Nesūtīt mobilos paziņojumus par aktivitātēm %{context}
+    email_when_notified_description: Sūtīt man e-pastu, kad saņemu paziņojumu
+    email_when_notified_with_catch_up_description: Sūtīt man e-pastu, kad saņemu paziņojumu, un pārējo iekļaut kopsavilkumā
+    push_when_notified_description: Sūtīt mobilo paziņojumu, kad saņemu paziņojumu
+    push_when_notified_with_catch_up_description: Sūtīt mobilo paziņojumu, kad saņemu paziņojumu, un pārējo iekļaut kopsavilkumā
+    email_all_activity_description: Sūtīt man e-pastu, kad ir aktivitātes %{context}
+    push_all_activity_description: Sūtīt mobilo paziņojumu, kad ir aktivitātes %{context}
+    all_activity_option: Visas aktivitātes
+    when_notified_option: Kad saņemu paziņojumu
+    muted_option: Skaņa izslēgta
+    off_option: Izslēgts
+    volume_channel_label: Kā lai tevi informējam?
+    email_channel: E-pasts
+    push_channel: Mobilais
+    email_and_push_channel: E-pasts un mobilais
+    when_do_you_want_to_be_emailed: Kad vēlies saņemt e-pastus?
+    when_do_you_want_to_be_emailed_thread: Kad vēlies saņemt e-pastus par šo pavedienu?
+    change_your_email_settings: Mainīt e-pasta iestatījumus
+    when_would_you_like_to_be_emailed_discussion: Kad vēlies saņemt e-pastus par šo diskusiju?
+    when_would_you_like_to_be_emailed_poll_type: Kad vēlies saņemt e-pastus par šo %{poll_type}?
+    when_would_you_like_to_be_emailed_group: Kad vēlies saņemt e-pastus par šo grupu?
+    changes_all_discussions_and_polls_in_group: Tas maina iestatījumu visām diskusijām un aptaujām grupā.
+    apply_to_all_threads_in_group: Piemērot šos iestatījumus visiem pavedieniem grupā %{group}
+    what_do_the_options_mean: Ko nozīmē varianti?
+    what_the_options_mean: Ko nozīmē varianti
+    loud_desc: Katru reizi, kad kāds piedalās
+    normal_desc: Kad kāds man paziņo
+    quiet_desc: Nekad
+    loud_option: Jebkurā reizē, kad kāds piedalās (Visas aktivitātes)
+    normal_option: Kad kāds vēlas manu uzmanību (Kad paziņots)
+    quiet_option: Nekādu e-pastu par šo pavedienu (Izslēgts)
+    quiet_explained: Tu nesaņemsi e-pastus, pat ja kāds mēģinās tev paziņot.
+    normal_explained: Kad kāds ievada tavu vārdu diskusijas vai aptaujas laukā "Paziņot" vai {'@'}piemin grupu.
+    normal_excludes_mentioning_html: Ir atsevišķs iestatījums gadījumiem, kad kāds tevi {'@'}piemin (piem., atbildot uz tavu komentāru). <a href="%{url}">Noklikšķini šeit, lai rediģētu @pieminēšanu iestatījumus</a>
+    loud_explained: Tu saņemsi e-pastu katru reizi, kad būs jauns komentārs, kāds nobalsos vai sāks aptauju vai pavedienu.
+    explain_scope:
+      thread: Tas maina, kad saņemsi paziņojumus par šo pavedienu
+      group: Tas maina, kad saņemsi paziņojumus par visiem pavedieniem grupā
+    simple:
+      label: Paziņojumi
+      loud: Abonēts
+      normal: Parasts
+      quiet: Ignorēt
+      question: Kad vēlies saņemt paziņojumus?
+      loud_explain: katru reizi, kad notiek aktivitāte
+      normal_explain: kad kāds lūdz tavu uzmanību
+      quiet_explain: bez paziņojumiem
+    aria_label: E-pasta iestatījumu maiņas forma
+    loud_label: Visas aktivitātes
+    normal_label: Paziņojumi
+    quiet_label: Bez e-pastiem
+    mute_label: Izslēgt skaņu
+    saved: Paziņojumu iestatījumi atjaunināti
+    discussion:
+      title: Pavediena e-pasti
+      loud_description: Tu saņemsi e-pastus par visām aktivitātēm šajā pavedienā.
+      normal_description: Tu saņemsi e-pastus tikai par svarīgām aktivitātēm šajā pavedienā.
+      quiet_description: Tu nesaņemsi e-pastus par aktivitātēm šajā pavedienā.
+      apply_to_all: Piemērot šos iestatījumus visām diskusijām šajā grupā.
+      group: Mainīt grupas paziņojumus
+      user: Mainīt lietotāja paziņojumu iestatījumus
+      messages:
+        loud: Saņemsi e-pastus par aktivitātēm šajā pavedienā.
+        normal: Saņemsi e-pastus par priekšlikumiem šajā pavedienā.
+        quiet: Nesaņemsi e-pastus par šo pavedienu.
+    membership:
+      title: 'Paziņojumi: %{title}'
+      loud_description: Saņemsi e-pastu ikreiz, kad šajā grupā būs aktivitāte.
+      normal_description: Saņemsi e-pastu ikreiz, kad šajā grupā būs aktivitāte.
+      quiet_description: Nesaņemsi e-pastus par aktivitātēm šajā grupā.
+      apply_to_all: Piemērot šos iestatījumus visām manām grupām.
+      apply_to_organization: Piemērot visām grupām organizācijā %{organization}
+      messages:
+        loud: Saņemsi e-pastus par visām aktivitātēm šajā grupā.
+        normal: Saņemsi e-pastus tikai par paziņojumiem šajā grupā.
+        quiet: Nesaņemsi e-pastus par šo grupu.
+    all_groups:
+      title: Paziņojumu iestatījumi visām grupām
+      loud_description: Saņemsi e-pastus par visām aktivitātēm visās savās grupās.
+      normal_description: Saņemsi e-pastus tikai par svarīgām aktivitātēm visās savās grupās.
+      quiet_description: Nesaņemsi e-pastus par aktivitātēm nevienā no savām grupām.
+      messages:
+        loud: Saņemsi e-pastus par visām aktivitātēm visās savās grupās.
+        normal: Saņemsi e-pastus tikai par paziņojumiem visās savās grupās.
+        quiet: Nesaņemsi e-pastus par nevienu no savām grupām.
+    user:
+      title: E-pasta iestatījumi jaunām grupām
+      loud_description: Saņemsi e-pastu ikreiz, kad būs aktivitāte jaunās grupās, kurām pievienosies.
+      normal_description: Saņemsi e-pastus par paziņojumiem jaunās grupās, kurām pievienosies.
+      quiet_description: Nesaņemsi e-pastus par aktivitātēm jaunās grupās, kurām pievienosies.
+      apply_to_all: Piemērot šos iestatījumus visām manām grupām.
+      messages:
+        loud: Saņemsi e-pastus par visām aktivitātēm jaunās grupās.
+        normal: Saņemsi e-pastus par paziņojumiem jaunās grupās.
+        quiet: Nesaņemsi e-pastus par jaunām grupām.
+  push_notifications:
+    title: Pašpiegādes paziņojumi
+    subtitle: Saņemt paziņojumus šajā pārlūkprogrammā
+    not_supported: Pašpiegādes paziņojumi šajā pārlūkprogrammā nav pieejami
+    ios_add_to_home_screen_before_enabling: iPhone vai iPad ierīcē izmanto Kopīgot, lai pievienotu Loomio sākuma ekrānam. Atver Loomio no jaunās ikonas un pēc tam šeit iespējo pašpiegādes paziņojumus.
+    permission_denied: Pašpiegādes paziņojumi ir bloķēti pārlūkprogrammas iestatījumos
+    manage_devices: Pārvaldīt pašpiegādes paziņojumu ierīces
+    enabled: Pašpiegādes paziņojumi šajā pārlūkprogrammā ir iespējoti
+    disabled: Pašpiegādes paziņojumi šajā pārlūkprogrammā ir atspējoti
+    device_removed: Pašpiegādes paziņojumu ierīce noņemta
+    enable_device: Iespējot šajā pārlūkprogrammā
+    disable_device: Atspējot šajā pārlūkprogrammā
+    devices: Iespējotās pārlūkprogrammas
+    browser_device: Pārlūkprogramma
+    remove_device: Noņemt pārlūkprogrammu
+    enable_from_loomio: Iespējo pašpiegādes paziņojumus paziņojumu iestatījumos, kad esi pierakstījies Loomio
+  lock_thread_modal:
+    body: Slēdz pavedienus, lai tos izņemtu no atvērto pavedienu saraksta un liegtu komentēšanu.
+    explanation: Slēdz pavedienus, lai liegtu komentēšanu un turpmākas izmaiņas
+  inbox:
+    clear: Notīrīt
+    latest: Jaunākie
+    unread: Nelasītie
+    closing_in: 'Slēdzas '
+  sign_up_form:
+    password_label: 'Parole:'
+    password_confirmation_label: 'Parole vēlreiz:'
+  signed_out_modal:
+    aria_label: Sesija beigusies
+    title: Tava sesija ir beigusies
+    message: Tu tiki izrakstīts no cita loga. Lūdzu, pieraksties vēlreiz, lai turpinātu.
+    ok: Labi
+  comment_reply_form:
+    aria_label: Pievienot atbildi
+  comment_form:
+    add_a_comment: Pievienot komentāru
+    attachments:
+      add_attachment: Pievienot failu
+      remove_attachment: Noņemt pielikumu
+    messages:
+      created: Komentārs pievienots
+      replied: "%{name} saņēma paziņojumu par atbildi"
+      updated: Komentārs atjaunināts
+      destroyed: Komentārs dzēsts
+      removed: Komentārs noņemts
+      too_long: Komentārs nedrīkst pārsniegt %{count} rakstzīmes
+    say_something: Uzraksti ko...
+    share_your_thoughts: Dalies ar savām domām…
+    type_at_to_notify_people: Ieraksti {'@'}, lai paziņotu citiem
+    edit_comment: Rediģēt komentāru
+    delete_comment: Dzēst komentāru
+    cancel_reply: Atcelt atbildi
+    confirm_delete_message: Vai tiešām vēlies dzēst šo komentāru?
+    confirm_delete: Dzēst komentāru
+    in_reply_to: Atbilde %{name}
+    share_on_poll: Uzdod jautājumu vai dalies ar jaunu informāciju
+    write_a_comment: Uzraksti komentāru...
+    post_comment: Publicēt komentāru
+    submit_button:
+      label: Publicēt
+    private_privacy_notice: Tavs komentārs būs redzams tikai %{groupName} dalībniekiem.
+    public_privacy_notice: Tavs komentārs būs redzams ikvienam tīmeklī.
+    sign_in: Piesakies, lai piedalītos
+  sidebar:
+    getting_started: Darba sākšana
+    get_mobile_app: Iegūsti mobilo lietotni
+    get_mobile_app_subtitle: Seko līdzi, apspriedies un balso no telefona
+    add_profile_picture: Pievieno profila foto
+    add_profile_picture_subtitle: Palīdzi citiem tevi atpazīt
+    user_settings: Lietotāja iestatījumi
+    my_groups: Manas grupas
+    other_groups: Citas grupas
+    all_groups: Visas grupas
+    invite_only_discussions: Diskusijas tikai ar ielūgumu
+    direct_discussions: Tiešās diskusijas
+    direct_threads: Tiešie pavedieni
+    unread_discussions: Nelasītās diskusijas
+    unread_discussions_count: Nelasītās diskusijas (%{count})
+    unread_threads: Nelasītie pavedieni
+    unread_threads_count: Nelasītie pavedieni (%{count})
+    votes_count: 1 balss | {count} balsis
+    new_group: Jauna grupa
+    new_subgroup: Jauna apakšgrupa
+    start_subgroup: Jauna apakšgrupa
+    explore: Publiskās grupas
+    explore_groups: Izpētīt grupas
+    find_a_group: Atrast grupu
+    start_decision: Jauns lēmums
+    more_groups: Vairāk grupu
+    template_gallery: Veidņu galerija
+    examples_and_templates: Piemēri un veidnes
+    help_docs: Palīdzības dokumenti
+    a_detailed_guide_to_loomio: Detalizēts Loomio ceļvedis
+    talk_to_the_loomio_team: Sazinies ar Loomio komandu
+    aria_labels:
+      heading: Sānjosla
+      threads_list: Pavedienu darbības
+      groups_list: Grupas
+      user_list: Lietotāja darbības
+  strand_nav:
+    jump_to: Pāriet uz
+    timeline: Laika josla
+    top: Augšpuse
+    start: Sākums
+    bottom: Apakša
+    latest: Jaunākie
+    newest: Jaunākie
+    new_to_you: Jauns tev
+    unread: Nelasītie
+    oldest: Vecākie
+    return: Atpakaļ
+    end: Beigas
+    notifications: Paziņojumi
+    email_all_activity: E-pasts par visām aktivitātēm
+    email_notifications: E-pasts, kad ir paziņojums
+    email_none: Bez e-pastiem
+    email_and_push_when_notified: E-pasts un mobilais, kad ir paziņojums
+    email_when_notified: E-pasts, kad ir paziņojums
+    push_when_notified: Mobilais, kad ir paziņojums
+    daily_catch_up_email: Ikdienas kopsavilkuma e-pasts
+    catch_up_email_every_second_day: Kopsavilkuma e-pasts katru otro dienu
+    weekly_catch_up_email: Iknedēļas kopsavilkuma e-pasts
+    in_app_only: Tikai lietotnē
+    email_and_device_when_notified: E-pasts un mobilais – kad ir paziņojums
+    device_notification_when_notified: Mobilais paziņojums, kad ir paziņojums
+    no_notifications: Bez paziņojumiem
+    newest_first: Jaunākie vispirms
+    oldest_first: Vecākie vispirms
+    showing_latest: Rāda jaunākos
+    showing_unread: Rāda nelasītos
+    add_comment: Pievienot komentāru
+    start_decision: Sākt lēmumu
+  search_modal:
+    all_content: Viss saturs
+    best_match: Labākā atbilstība
+    any_tag: Jebkura birka
+    all_subgroups: Visas apakšgrupas
+    parent_only: Tikai pamatgrupa
+  navbar:
+    thread_nav: Pavediena izvēlne
+    search_discussions_in_group: Meklēt diskusijas grupā %{name}
+    search_polls: Meklēt aptaujas grupā %{name}
+    search_members: Meklēt dalībniekus grupā %{name}
+    search_subgroups: Meklēt dalībniekus grupā %{name}
+    search_members_short: Meklēt dalībniekus
+    search_files_short: Meklēt failus
+    search_subgroups_short: Meklēt apakšgrupas
+    search_files: 'Meklēt failus: %{name}'
+    recent_title: Uz pārskatu
+    unread_title: Skatīt nelasītās aktivitātes
+    notifications: Paziņojumu panelis
+    search:
+      close: Aizvērt meklēšanas paneli
+      placeholder: Meklēt
+      loading: Ielādē rezultātus...
+      comments: Komentāri
+    sign_in: Pieslēgties
+    toggle_sidebar: Pārslēgt sānjoslu
+    open_sidebar: Atvērt sānjoslu
+    close_sidebar: Aizvērt sānjoslu
+    logo_title: Sākumlapa
+    group_and_subgroups: "%{group} un apakšgrupas"
+  user_dropdown:
+    pin_sidebar: Piespraust sānjoslu
+    unpin_sidebar: Atspraust sānjoslu
+    enable_beta_features: Ieslēgt beta funkcijas
+    disable_beta_features: Izslēgt beta funkcijas
+    theme: Motīvs
+    light: Gaišs
+    light_blue: Gaiši zils
+    dark: Tumšs
+    dark_blue: Tumši zils
+    os: OS
+    button_label: Lietotāja izvēlne
+    edit_profile: Rediģēt profilu
+    email_settings: Paziņojumu iestatījumi
+    mobile_app_settings: Mobilie iestatījumi
+    help: Palīdzība
+    whats_new: Jaunumi
+    contact_site_name: Sazināties ar %{site_name}
+    contact_support: Sazināties ar atbalstu
+    sign_out: Izrakstīties
+    beta_collab: "\U0001F9EA Beta funkcijas ieslēgtas!"
+    outcomes: Secinājumi
+  strand_members_list:
+    manage_thread_members: Pārvaldīt pavediena dalībniekus
+    find_or_invite_people: Atrast vai uzaicināt cilvēkus
+    invite_or_notify_explanation: Jaunie cilvēki tiks uzaicināti uz pavedienu. Tie, kas jau ir pavedienā, saņems paziņojumu vēlreiz.
+    invite_or_notify: Uzaicināt vai paziņot
+    member_page_count: "%{first}–%{last} no %{total}"
+    guest_access_info: Pa e-pastu uzaicinātie viesi var piedalīties šajā pavedienā bez piekļuves citiem grupas pavedieniem
+    notify_members_or_invite_guests_info: Paziņo grupas dalībniekiem pēc vārda vai uzaicini ārējus cilvēkus pa e-pastu. Uzaicinātie viesi var piedalīties šajā pavedienā, bet viņiem nebūs piekļuves citiem grupas pavedieniem.
+    notify_members_info: Ievadi grupas dalībnieku vārdus, lai paziņotu viņiem par šo pavedienu.
+    specified_voters_only_warning: Šajā pavedienā ir aptaujas, kurās var balsot tikai izvēlēti cilvēki. Pievienojot kādu šeit, viņš neiegūs tiesības balsot — tā vietā izmanto "pievienot balsotājus" pašā aptaujā.
+  membership_card:
+    thread_members: Pavediena dalībnieki
+    group_members: Grupas dalībnieki
+    discussion_members: Diskusijas dalībnieki
+    poll_members: "%{pollType} dalībnieki"
+    voters: Balsotāji
+    invite_to_group: Uzaicināt grupā
+    invite_to_discussion: Uzaicināt uz diskusiju
+    invite_to_poll: Uzaicināt balsot
+    invite_to_wip_poll: Uzaicināt sniegt atsauksmes
+    invitations: Ielūgumi
+  membership_notification_history:
+    invitation_delivery_history: Ielūgumu piegādes vēsture
+    email_delivery_blocked: Loomio ir bloķējis e-pastu piegādi uz šo adresi
+    delivery_result:
+      delivered: Piegādāts
+      failed: Neizdevās
+    could_not_load_history: Neizdevās ielādēt paziņojumu vēsturi
+    no_invitations_recorded: Nav reģistrētu ielūgumu
+    membership_created: Ielūgums
+    membership_resent: Ielūgums nosūtīts atkārtoti
+    no_custom_message: Nav pielāgota ziņojuma
+    pending: E-pasts rindā
+    not_sent: E-pasta piegāde nav reģistrēta
+    sent: Nosūtīts e-pasta servisam
+    delivered: Saņēmēja pasta serveris pieņēma
+    delayed: Ziņots par piegādes kavēšanos
+    rejected: E-pasts noraidīts
+    bounced: E-pasts atgriezts
+    complained: Saņemta sūdzība par mēstuli
+    skipped: E-pasts netika nosūtīts
+  membership_dropdown:
+    view_profile: Skatīt profilu
+    set_name_and_username: Iestatīt vārdu un lietotājvārdu
+    set_title: Iestatīt amatu
+    resend: Nosūtīt ielūgumu atkārtoti
+    invitation_resent: Ielūgums nosūtīts atkārtoti
+    make_coordinator: Padarīt par administratoru
+    demote_coordinator: Noņemt administratora tiesības
+    revoke_admin: Atņemt administratora tiesības
+    make_delegate: Iecelt par delegātu
+    revoke_delegate: Atņemt delegāta tiesības
+    remove_from:
+      discussion: Izņemt no diskusijas
+      group: Izņemt no grupas
+      poll: Izņemt no %{pollType}
+    cancel_invitation: Atcelt ielūgumu
+  notification_nouns:
+    comment: komentārs
+    discussion: diskusija
+    outcome: secinājums
+    stance: balss
+  notifications:
+    header: Paziņojumi
+    no_notifications: Tev nav neviena paziņojuma
+    email_subject:
+      unknown_sender: Pārskati e-pastu no neatpazīta sūtītāja
+      comment_replied_to: "%{actor} tev atbildēja: %{title}"
+      discussion_announced: "%{title}"
+      discussion_edited: "%{actor} rediģēja diskusijas kontekstu: %{title}"
+      discussion_closed: "%{actor} slēdza diskusiju: %{title}"
+      thread_locked: "%{actor} bloķēja pavedienu: %{title}"
+      invitation_accepted: "%{actor} pieņēma tavu ielūgumu pievienoties %{title}"
+      membership_created: "%{actor} ielūdza tevi pievienoties %{title} vietnē %{site_name}"
+      membership_resent: "%{actor} ielūdza tevi pievienoties %{title} vietnē %{site_name}"
+      membership_requested: "%{actor} pieprasīja pievienoties %{title}"
+      membership_request_approved: "%{actor} apstiprināja tavu pieprasījumu pievienoties %{title}"
+      membership_request_declined: Tavs pieprasījums pievienoties %{title} tika noraidīts
+      new_comment: "%{actor} komentēja: %{title}"
+      new_coordinator: "%{actor} iecēla tevi par %{title} administratoru"
+      new_delegate: "%{actor} iecēla tevi par delegātu ar balsstiesībām: %{title}"
+      new_discussion: "%{title}"
+      outcome_announced: "%{poll_type} secinājums: %{title}"
+      outcome_created: "%{poll_type} secinājums: %{title}"
+      outcome_updated: 'Atjaunināts %{poll_type} secinājums: %{title}'
+      outcome_review_due: 'Laiks pārskatīt secinājumu: %{title}'
+      poll_announced: 'Balso: %{title}'
+      poll_closed_by_user: "%{actor} slēdza %{poll_type}: %{title}"
+      poll_closing_soon: "%{poll_type} tiks slēgts pēc 24 stundām: %{title}"
+      poll_closing_soon_author: 'Tavs %{poll_type} tiks slēgts pēc 24 stundām: %{title}'
+      poll_created: "%{poll_type}: %{title}"
+      poll_edited: "%{actor} atjaunināja %{poll_type}: %{title}"
+      poll_expired: "%{poll_type} ir slēgts: %{title}"
+      poll_expired_author: 'Publicē secinājumu: %{title}'
+      poll_option_added: "%{actor} pievienoja variantus: %{title}"
+      poll_reopened: 'Balsošana pagarināta: %{title}'
+      poll_reminder: "%{actor} atgādina tev balsot: %{title}"
+      poll_reminder_wip: "%{actor} atgādina tev sniegt atsauksmes: %{title}"
+      reaction_created: "%{actor} reaģēja ar %{reaction} uz tavu %{model}: %{title}"
+      stance_created: "%{actor} nobalsoja: %{title}"
+      stance_updated: "%{actor} nobalsoja: %{title}"
+      stance_created_option: "%{actor} nobalsoja %{option}: %{title}"
+      user_added_to_group: "%{actor} pievienoja tevi grupai: %{title}"
+      user_mentioned: "%{actor} pieminēja tevi: %{title}"
+      group_mentioned: "%{actor} pieminēja grupu: %{title}"
+      user_reminded: "%{actor} atgādina tev balsot: %{title}"
+    with_title:
+      unknown_sender: Lūdzu, pārbaudi e-pastu no neatpazīta sūtītāja
+      comment_replied_to: "%{actor} atbildēja tev: %{title}"
+      discussion_announced: "%{actor} uzaicināja tevi uz diskusiju: %{title}"
+      discussion_edited: "%{actor} rediģēja diskusijas kontekstu: %{title}"
+      discussion_closed: "%{actor} slēdza diskusiju: %{title}"
+      thread_locked: "%{actor} bloķēja pavedienu: %{title}"
+      invitation_accepted: "%{actor} pieņēma tavu ielūgumu pievienoties %{title}"
+      membership_created: "%{actor} uzaicināja tevi pievienoties %{title} vietnē %{site_name}"
+      membership_resent: "%{actor} uzaicināja tevi pievienoties %{title} vietnē %{site_name}"
+      membership_requested: "%{actor} pieprasīja pievienoties %{title}"
+      membership_request_approved: "%{actor} apstiprināja tavu pieprasījumu pievienoties %{title}"
+      membership_request_declined: Tavs pieprasījums pievienoties %{title} tika noraidīts
+      new_comment: "%{actor} komentēja: %{title}"
+      new_coordinator: "%{actor} padarīja tevi par %{title} administratoru"
+      new_delegate: "%{actor} iecēla tevi par delegātu ar balsstiesībām: %{title}"
+      new_discussion: "%{actor} sāka diskusiju: %{title}"
+      outcome_announced: "%{actor} publicēja %{poll_type} secinājumu: %{title}"
+      outcome_created: "%{actor} publicēja %{poll_type} secinājumu: %{title}"
+      outcome_updated: "%{actor} atjaunināja %{poll_type} secinājumu: %{title}"
+      outcome_review_due: 'Laiks pārskatīt secinājumu: %{title}'
+      poll_announced: "%{actor} uzaicināja tevi balsot: %{title}"
+      poll_closed_by_user: "%{actor} slēdza %{poll_type}: %{title}"
+      poll_closing_soon: "%{poll_type} beidzas pēc 24 stundām: %{title}"
+      poll_closing_soon_author: 'Tava %{poll_type} beidzas pēc 24 stundām: %{title}'
+      poll_created: "%{actor} izveidoja %{poll_type}: %{title}"
+      poll_edited: "%{actor} atjaunināja %{poll_type}: %{title}"
+      poll_expired: "%{poll_type} ir slēgta: %{title}"
+      poll_expired_author: 'Dalies ar %{poll_type} secinājumu: %{title}'
+      poll_option_added: "%{actor} pievienoja variantus: %{title}"
+      poll_reopened: "%{actor} no jauna atvēra %{poll_type}: %{title}"
+      poll_reminder: "%{actor} atgādina nobalsot: %{title}"
+      poll_reminder_wip: "%{actor} atgādina sniegt atsauksmes: %{title}"
+      reaction_created: "%{actor} reaģēja ar %{reaction} uz tavu %{model}: %{title}"
+      stance_created: "%{actor} nobalsoja: %{title}"
+      stance_updated: "%{actor} nobalsoja: %{title}"
+      stance_created_option: "%{actor} nobalsoja par %{option}: %{title}"
+      user_added_to_group: "%{actor} pievienoja tevi grupai: %{title}"
+      user_mentioned: "%{actor} pieminēja tevi: %{title}"
+      group_mentioned: "%{actor} pieminēja grupu: %{title}"
+      user_reminded: "%{actor} atgādina nobalsot: %{title}"
+    without_title:
+      unknown_sender: Pārskati e-pastu no neatpazīta sūtītāja
+      discussion_announced: "%{actor} uzaicināja tevi uz diskusiju"
+      discussion_edited: "%{actor} rediģēja diskusijas kontekstu"
+      discussion_closed: "%{actor} slēdza diskusiju"
+      thread_locked: "%{actor} bloķēja pavedienu"
+      group_announced: "%{actor} uzaicināja tevi uz grupu"
+      comment_replied_to: "%{actor} tev atbildēja"
+      new_discussion: "%{actor} sāka diskusiju"
+      new_comment: "%{actor} komentēja diskusijā"
+      membership_created: "%{actor} uzaicināja tevi pievienoties grupai"
+      membership_resent: "%{actor} uzaicināja tevi pievienoties grupai"
+      membership_requested: "%{actor} lūdza pievienoties tavai grupai"
+      membership_request_approved: "%{actor} apstiprināja tavu pieprasījumu pievienoties %{title}"
+      membership_request_declined: Tavs pieprasījums pievienoties %{title} tika noraidīts
+      outcome_announced: "%{actor} kopīgoja %{poll_type} secinājumu"
+      outcome_created: "%{actor} kopīgoja %{poll_type} secinājumu"
+      outcome_updated: "%{actor} atjaunināja secinājumu"
+      outcome_review_due: Laiks pārskatīt %{poll_type} secinājumu
+      poll_announced: "%{actor} uzaicināja tevi balsot: %{poll_type}"
+      poll_announced_wip: "%{actor} lūdz tavas atsauksmes: %{poll_type}"
+      poll_closed_by_user: "%{actor} slēdza %{poll_type}"
+      poll_closing_soon: "%{poll_type} tiks slēgts pēc 24 stundām"
+      poll_closing_soon_author: Tavs %{poll_type} tiks slēgts pēc 24 stundām
+      poll_created: "%{actor} izveidoja %{poll_type}"
+      poll_edited: "%{actor} atjaunināja %{poll_type}"
+      poll_expired: "%{poll_type} ir slēgts"
+      poll_expired_author: Dalies ar %{poll_type} secinājumu
+      poll_option_added: "%{actor} pievienoja variantus: %{poll_type}"
+      poll_reopened: "%{actor} atvēra no jauna: %{poll_type}"
+      poll_reminder: "%{actor} atgādina nobalsot"
+      poll_reminder_wip: "%{actor} atgādina sniegt atsauksmes"
+      reaction_created: "%{actor} reaģēja %{reaction} uz tavu %{model}"
+      stance_created: "%{actor} nobalsoja"
+      stance_updated: "%{actor} nobalsoja"
+      stance_created_option: "%{actor} nobalsoja: %{option}"
+      user_mentioned: "%{actor} tevi pieminēja"
+      group_mentioned: "%{actor} pieminēja grupu"
+      user_reminded: "%{actor} atgādina nobalsot"
+    hints:
+      poll_closing_soon: Tagad ir īstais brīdis nobalsot, mainīt savu izvēli vai mudināt citus piedalīties.
+      poll_closing_soon_author: Vari atgādināt citiem nobalsot vai pagarināt termiņu.
+      outcome_review_due: Apsver iespēju sākt atsauksmju aptauju vai jaunu diskusiju, aicinot dalīties pārdomās par lēmuma īstenošanu.
+  discussion_fork_actions:
+    helptext: Izvēlies vienumus, kurus vēlies pārvietot uz citu diskusiju
+    move: Pārvietot
+    search_placeholder: Meklēt diskusiju pēc nosaukuma
+    moved: Pārvieto komentārus, tas var aizņemt brīdi
+    move_to_existing_thread: Pārvietot uz esošu diskusiju
+    start_new_thread: Vai sākt jaunu diskusiju
+  discussion_template:
+    browse_public_templates: Pārlūkot veidņu galeriju
+    browse_example_templates: Pārlūkot piemēru veidnes
+    example_templates: Piemēru veidnes
+    example_discussion_templates: Diskusiju veidņu piemēri
+    start_a_new_discussion: Sākt jaunu diskusiju
+    start_discussion: Sākt diskusiju
+    start_a_direct_discussion: Sākt tiešu diskusiju
+    discussion_template_saved: Diskusijas veidne saglabāta
+    these_are_public_templates: Šīs veidnes vari kopēt vai pielāgot savai grupai
+    browse_public_templates_hint: Izveido jaunu diskusijas veidni no nulles vai izmanto piemēru kā sākumpunktu.
+    browse_example_use_hint: Noklikšķini uz veidnes nosaukuma, lai <b>sāktu diskusiju</b>.
+    browse_example_fork_hint: "<b>Noklikšķini uz sazarojuma ikonas</b>, lai izveidotu jaunu diskusijas veidni, izmantojot piemēru kā sākumpunktu."
+    browse_example_make_a_copy_hint: "<b>Noklikšķini uz kopēšanas ikonas</b>, lai izveidotu jaunu diskusijas veidni, izmantojot piemēru kā sākumpunktu"
+    new_discussion_template_title: Jauna diskusijas veidne
+    new_template_from_blank: Jauna tukša veidne
+    new_template_from_blank_subtitle: Izveido jaunu veidni savas organizācijas procesam
+    these_are_templates: Šīs ir tavas grupas diskusiju veidnes.
+    these_are_templates_v3: Šīs ir tavas grupas diskusiju veidnes. Noklikšķini uz veidnes, lai sāktu jaunu diskusiju.
+    these_are_templates_admin_hint: Vari paslēpt veidnes, kuras neizmanto, un rediģēt pārējās pēc savām vajadzībām.
+    process_name_placeholder: piem., Iknedēļas sapulce
+    process_subtitle_placeholder: piem., Īsa iknedēļas saskaņošana ar komandu
+    default_title_placeholder: piem., Ikdienas sapulce – 15. janvāris
+    default_title_label: Noklusējuma nosaukums
+    default_title_hint: Iepriekš aizpilda nosaukuma lauku ar rediģējamu tekstu. Tas nav obligāti – atstāj tukšu, ja neesi pārliecināts.
+    title_placeholder_label: Nosaukuma piemērs
+    title_placeholder_hint: Piemērs, kas tiek rādīts nosaukuma lauka fonā
+    title_placeholder_placeholder: piem., Šādi izskatās fona teksts
+    example_description_label: Apraksta piemērs
+    example_description_placeholder: Norādi veidni, ko citi var izmantot pavediena sākšanai
+    hidden_templates: Slēptās veidnes
+    more_templates: Vairāk veidņu
+    fewer_templates: Mazāk veidņu
+    show_hidden_templates: Rādīt slēptās veidnes
+    show_fewer: Rādīt mazāk
+    choose_a_group: Izvēlies grupu
+    default_templates: Noklusējuma veidnes
+    or_start_a_direct_discussion: Vai sāc tiešo diskusiju
+    choose_group_for_templates: Izvēlies grupu, lai skatītu tās diskusiju veidnes
+    start_direct_discussion: Sākt tiešo diskusiju
+    confirm_delete: Vai tiešām vēlies dzēst šo diskusijas veidni?
+    add_poll_template: Pievienot aptaujas veidni
+    add_poll_template_help: Izvēlies aptauju veidnes, kas palīdz pabeigt šo procesu
+    recommended_poll_templates: Ieteicamās aptauju veidnes
+    share_in_template_gallery: Kopīgot šo veidni publiskajā veidņu galerijā
+    poll_templates: Aptauju veidnes
+    poll_templates_help: Šeit izvēlētās veidnes parādīsies pirmās, kad kāds noklikšķinās uz Sākt balsošanu
+    start_direct_discussion_from_blank: Sākt tiešo diskusiju no tukšas veidnes
+    default_to_direct_discussion: Pēc noklusējuma iestatīt diskusijas grupas lauku uz "Nav (tiešā diskusija)"
+    default_to_direct_discussion_helptext: Izmanto šo, ja vēlies, lai ar šo veidni tiktu sāktas tiešās diskusijas.
+  discussion_form:
+    none_invite_only_discussion: Nav (diskusija tikai uzaicinātajiem)
+    none_direct_discussion: Nav (tiešā diskusija)
+    direct_discussion_hint: Tiešā diskusija ir redzama tikai taviem uzaicinātajiem cilvēkiem. Tā neparādīsies nevienas grupas diskusiju sarakstā — to vari atrast savā Tiešo diskusiju lapā.
+    new_discussion_template: Jauna diskusijas veidne
+    edit_discussion_template: Rediģēt diskusijas veidni
+    blank: Jauna
+    blank_subtitle: Izveido jaunu diskusijas veidni konkrētam procesam
+    new_template: Jauna veidne
+    new_template_subtitle: Izveido piemēru, ko citi var kopēt
+    to: Kam
+    invite_only_thread: Diskusija tikai uzaicinātajiem
+    direct_discussion: Tieša diskusija
+    change_log_placeholder: Pēc izvēles apraksti savas izmaiņas. Šī ziņa tiks pievienota diskusijai.
+    change_log_label: Kas ir mainījies?
+    invite: Ielūgt
+    start_discussion: Sākt diskusiju
+    discussion_updated: Diskusija atjaunināta
+    discussion_created: Diskusija izveidota
+    discussion_started: Diskusija sākta
+    messages:
+      created: Diskusija sākta
+      updated: Diskusija atjaunināta
+      forked: Diskusija atzarota
+    new_discussion_title: Sākt diskusiju
+    moving_items_title: Pārvietot vienumus uz citu diskusiju
+    edit_discussion_title: Rediģēt diskusiju
+    edit_discussion_context: Rediģēt diskusijas kontekstu
+    group_label: Grupa
+    group_placeholder: Izvēlies grupu
+    title_label: Virsraksts
+    title_placeholder: Par kādu tēmu vēlies diskutēt?
+    tags_field_moved: Birkas ir pārvietotas. Noklikšķini uz birkas ikonas pavediena lapas augšējā labajā stūrī, pa labi no diskusijas virsraksta.
+    context_label: Konteksts
+    context_placeholder: Sniedz šai diskusijai kontekstu, lai cilvēki zinātu, kā piedalīties
+    recommended_poll_templates: Ieteicamās aptauju veidnes
+    privacy_label: Privātums
+    privacy_public: Ikviens ar saiti var skatīt šo pavedienu
+    privacy_private: Tikai grupas dalībnieki var skatīt šo pavedienu
+    privacy_organisation: Pavediens būs redzams %{parent} un %{group} dalībniekiem.
+    fork_notice: Tiks izveidots jauns pavediens ar %{count} vienumiem no %{title}
+    notify_group: Paziņot grupai
+  announcement:
+    send_discussion: Nosūtīt pavedienu
+    send_group: Ielūgt cilvēkus uz %{name}
+    send_poll: Nosūtīt %{type}
+    send_outcome: Nosūtīt secinājumu
+    cannot_reveal_when_anonymous: Atvaino, mēs nevaram atklāt, kuri ir vai nav balsojuši anonīmā aptaujā.
+    topic_notification_history: Pavediena paziņojumu vēsture
+    notification_history: Paziņojumu vēsture
+    discussion_notification_history: Diskusijas paziņojumu vēsture
+    group_notification_history: Grupas ielūgumu vēsture
+    poll_notification_history: Aptaujas paziņojumu vēsture
+    outcome_notification_history: Secinājuma paziņojumu vēsture
+    comment_notification_history: Komentāra paziņojumu vēsture
+    notification_history_explanation: "✓ norāda, ka paziņojums ir izlasīts vai e-pasts ir atvērts"
+    quick_add: 'Ātrā pievienošana:'
+    any_other_groups: Vēl citas grupas?
+    notified_people: "%{name} paziņoja %{length} cilvēkiem:"
+    preview: Priekšskatīt e-pastu
+    no_notifications_sent: Paziņojumi nav nosūtīti
+    history_error: Radās kļūda! Neizdevās ielādēt vēsturi.
+    inviting_guests_to_discussion: Viesi nepieder tavai grupai un var piekļūt tikai šai diskusijai
+    select_groups: Izvēlies grupas
+    search_by_name_or_email: Meklē pēc vārda vai ievadi e-pastus, ko uzaicināt
+    search_by_name: Meklē cilvēkus pēc vārda
+    only_admins_can_announce: Tikai administratori var paziņot visai grupai
+    only_admins_can_invite: Tikai administratori var uzaicināt viesus
+    only_admins_can_announce_or_invite: Tikai administratori var paziņot visai grupai vai uzaicināt viesus
+    user_mentioned: "%{name} pieminēja %{length} cilvēkus:"
+    group_mentioned: "%{name} pieminēja grupu ar %{length} cilvēkiem:"
+    comment_replied_to: "%{name} atbildēja %{length} cilvēkiem:"
+    new_discussion: "%{name} uzaicināja %{length} cilvēkus uz pavedienu:"
+    discussion_announced: "%{name} uzaicināja %{length} cilvēkus uz pavedienu:"
+    poll_created: "%{name} uzaicināja %{length} cilvēkus balsot:"
+    poll_announced: "%{name} uzaicināja %{length} cilvēkus balsot:"
+    outcome_created: "%{name} kopīgoja secinājumu ar %{length} cilvēkiem:"
+    outcome_announced: "%{name} kopīgoja secinājumu ar %{length} cilvēkiem:"
+    announcement_created: "%{name} uzaicināja %{length} cilvēkus uz pavedienu:"
+    discussion_edited: "%{name} rediģēja pavedienu, paziņojot %{length} cilvēkiem:"
+    poll_edited: "%{name} rediģēja aptauju, paziņojot %{length} cilvēkiem:"
+    outcome_edited: "%{name} rediģēja secinājumu, paziņojot %{length} cilvēkiem:"
+    outcome_updated: "%{name} rediģēja secinājumu, paziņojot %{length} cilvēkiem:"
+    poll_closing_soon: 'Atgādinājums par %{name} aptaujas beigām paziņoja %{length} cilvēkiem:'
+    poll_reminder: "%{name} atgādināja %{length} cilvēkiem balsot:"
+    audiences:
+      group: "%{name}"
+      delegates_of_group: "%{name} delegāti"
+      everyone_in_the_group: Visi grupā
+      topic: Visi pavedienā
+      voters: Visi uzaicinātie balsot
+      everyone_who_voted: Visi, kas nobalsoja
+      people_who_have_not_voted: Cilvēki, kas nav nobalsojuši
+      non_voters: Vēl neuzaicinātie %{name} dalībnieki
+    form:
+      group_has_no_members_yet: Tu esi vienīgais savas grupas dalībnieks. Pirms sākt pavedienu vai lēmumu, iespējams, vēlies uzaicināt grupā citus cilvēkus.
+      invite_people_to_evaluate_loomio: Ielūdz cilvēkus savā Loomio grupā, lai kopā pieņemtu lēmumu
+      too_many_invitations: Ielūgumu limits ir pārsniegts. <a href="%{upgradeUrl}" target="_blank">Jaunināt</a>
+      no_invitations_remaining: |
+        <p>Ir izmantoti visi %{maxMembers} šai grupai pieejamie ielūgumi.</p>
+        <p>Nākamais solis — <a href="%{upgradeUrl}" target="_blank">izvēlies plānu</a>, lai turpinātu sadarboties Loomio.</p>
+      invitations_remaining: Atlikuši %{count} ielūgumi. <a href="%{upgradeUrl}" target="_blank">Jaunināt</a>
+      who_to_invite: Ko tu vēlies ielūgt?
+      invitation_message_placeholder: Ziņa, ko iekļaut ielūguma e-pastā. (neobligāti)
+      invitation_message_label: Ziņa
+      invitation_message_default: Izveidoju šo Loomio grupu, lai palīdzētu mums kopā pieņemt lēmumus. Lūdzu, pieņem manu ielūgumu. Pievienošanās aizņems tikai minūti. Paldies.
+      group_announced:
+        title: Ielūgt grupā
+        helptext: Ko tu vēlies ielūgt grupā?
+      discussion_announced:
+        title: Ielūgt pavedienā
+        helptext: Ko tu vēlies ielūgt pavedienā?
+        notify_helptext: Kam tu vēlies paziņot par šo pavedienu?
+      discussion_edited:
+        title: Paziņot par izmaiņām
+        helptext: Kam tu vēlies paziņot par šo atjauninājumu? (neobligāti)
+      poll_announced:
+        title: Ielūgt balsot
+        helptext: Ko tu vēlies ielūgt balsot?
+      wip_poll_announced:
+        title: Ielūgt sniegt atsauksmes
+        helptext: Ko tu vēlies ielūgt sniegt atsauksmes?
+      poll_reminder:
+        title: Atgādināt balsot
+        helptext: Kam tu vēlies atgādināt balsot?
+        message_label: Ziņa
+        message_placeholder: Neobligāta ziņa, lai pastāstītu, kāpēc ir svarīgi balsot
+      wip_poll_reminder:
+        title: Atgādināt sniegt atsauksmes
+        helptext: Kam tu vēlies atgādināt sniegt atsauksmes?
+        message_label: Ziņa
+        message_placeholder: Neobligāta ziņa, ko iekļaut paziņojuma e-pastā
+      poll_edited:
+        title: Paziņot par izmaiņām
+        helptext: Kam tu vēlies paziņot par šo atjauninājumu?
+      outcome_announced:
+        title: Kopīgot secinājumu
+        helptext: Apkopo procesa rezultātus, tostarp panāktās vienošanās vai atklātos jautājumus.
+      anyone_can_participate: Ikviens ar saiti var piedalīties
+      placeholder: Vari ievadīt vārdus vai e-pasta adreses
+      type_or_paste_email_addresses_to_invite: Ieraksti vai ielīmē e-pasta adreses, ko ielūgt
+      notified_empty: Vēl neviens nav izvēlēts
+      single_notification: Tiks nosūtīts 1 paziņojums.
+      multiple_notifications: Tiks nosūtīti %{notified} paziņojumi.
+      notified: Paziņojumu saņems %{notified} cilvēki.
+      notified_singular: Paziņojumu saņems 1 cilvēks.
+      notified_none: Neviens nesaņems paziņojumu.
+      added: Tiks pievienoti %{count} cilvēki.
+      added_singular: Tiks pievienots 1 cilvēks.
+      added_none: Neviens netiks pievienots.
+      group_title: "%{name} (%{count} cilvēki)"
+      click_group_to_see_individuals: Noklikšķini uz grupas, lai redzētu cilvēkus
+    members_list:
+      title: Koplietots ar
+      last_notified: Paziņots
+      not_notified: Vēl nav paziņots
+      no_members: Šis vēl nav koplietots ne ar vienu!
+      group_admin: Grupas administrators
+      discussion_admin: Pavediena administrators
+      thread_admin: Pavediena administrators
+      last_read_at: Pēdējoreiz skatīts %{time}
+      has_not_read_discussion: Nav skatījis diskusiju
+      has_not_joined_yet: Vēl nav pievienojies
+      has_not_joined_yet_hint: Šis lietotājs nav pieņēmis ielūgumu pievienoties Loomio un nesaņems turpmākus paziņojumus, kamēr to neizdarīs
+    group_form:
+      search_placeholder: Meklēt cilvēkus...
+      modal_title: Atlasīt grupas dalībniekus
+    flash:
+      success: Nosūtīti %{count} paziņojumi
+  action_dock:
+    add_to_timeline: Pievienot laika joslai
+    remove_from_timeline: Noņemt no laika joslas
+    copy_markdown: Kopēt Markdown
+    copy_markdown_description: Kopē pavedienu kā strukturētu Markdown — ideāli lietošanai ar MI aģentu vai vienkārša dokumenta izveidei no pavediena satura.
+    download_markdown: Lejupielādēt Markdown
+    markdown: Markdown
+    vote_before_export: Nobalso pirms eksportēšanas. Šajā pavedienā ir aptauja, kas slēpj rezultātus, līdz tu nobalso.
+    thread_markdown_copied: Pavediena Markdown nokopēts
+    copy_thread_for_ai: Kopēt MI
+    thread_copied_for_ai: Pavediens nokopēts MI
+    copy_thread_for_ai_help: Kopē vadīšanas uzvedni un pilnu pavediena tekstu savā MI asistentā
+    copy_facilitation_prompt: Kopēt vadīšanas uzvedni
+    facilitation_prompt_copied: Vadīšanas uzvedne nokopēta
+    copy_prompt_and_thread: Kopēt uzvedni un pavedienu
+    copy_prompt: Kopēt uzvedni
+    copy_thread: Kopēt pavedienu
+    copy_for_ai_description: Kopē pavedienu kā strukturētu Markdown MI asistentam. Iekļauj vadīšanas uzvedni, lai saņemtu norādes pēc Loomio vadīšanas prakses.
+    copy_skill_and_thread: Kopēt prasmi un pavedienu
+    copy_skill: Kopēt prasmi
+    copy_for_ai_skill_description: Kopē pavedienu kā strukturētu Markdown MI asistentam. Iekļauj pilnu Loomio vadītāja prasmi, lai saņemtu norādes pēc Loomio vadīšanas prakses.
+    share_ai_skill: Ja uzraksti jaunu MI prasmi vai uzlabo esošo, droši dalies ar to ar Loomio komandu
+    share_ai_skill_contact: Sazināties ar Loomio komandu
+    actions_menu: Darbību izvēlne
+    more: Vairāk
+    more_actions: Vairāk darbību
+    save_bookmark: Saglabāt grāmatzīmi
+    remove_bookmark: Noņemt grāmatzīmi
+    react: Reaģēt
+    notify: Paziņot
+    add_resource: Pievienot pielikumu
+    edit_group: Rediģēt grupas kontekstu
+    add_comment: Komentēt
+    copy_url: Kopēt saiti
+    edit_thread: Rediģēt kontekstu
+    announce_thread: Nosūtīt pavedienu
+    invite_guests: Uzaicināt viesus
+    edit_poll: Rediģēt aptauju
+    edit_poll_type: 'Rediģēt: %{pollType}'
+    new_poll_type: 'Jauns: %{pollType}'
+    add_to_discussion: Pievienot diskusijai
+    move_items: Pārvietot vienumus
+    announce_poll: Uzaicināt balsot
+    announce_poll_active: "(Vēl neviens nav uzaicināts)"
+    translate_poll: Tulkot aptauju
+    edit_stance: Mainīt nostāju
+    translate_stance: Tulkot balsi
+    edit_comment: Rediģēt komentāru
+    delete_comment: Dzēst komentāru
+    reply_to_comment: Atbildēt
+    fork_comment: Atdalīt pavedienu
+    translate_comment: Tulkot komentāru
+    edit_outcome: Rediģēt secinājumu
+    announce_outcome: Paziņot par šo secinājumu
+    announce_outcome_active: "(Vēl nevienam nav paziņots par šo secinājumu)"
+    translate_outcome: Tulkot secinājumu
+    show_history: Rādīt rediģēšanas vēsturi
+    edited: Rediģēts
+    show_edits: Rādīt labojumus
+    show_notifications: Rādīt paziņojumus
+    history: Vēsture
+    pin_thread: Piespraust pavedienu
+    pin_discussion: Piespraust diskusiju
+    unpin_thread: Atspraust pavedienu
+    unpin_discussion: Atspraust diskusiju
+    pin_event: Piespraust laika joslai
+    unpin_event: Atspraust no laika joslas
+    comment_copied: Komentāra URL nokopēts starpliktuvē
+    move_thread: Pārvietot uz grupu
+    move_thread_v2: Pārvietot pavedienu
+    poll_copied: Lēmuma URL nokopēts starpliktuvē
+    discussion_copied: Pavediena URL nokopēts starpliktuvē
+    url_copied: Saite nokopēta starpliktuvē
+    tag_thread: Pārvaldīt birkas
+    lock_thread: Aizslēgt pavedienu
+    lock_thread_disabled_open_polls: Pirms šī pavediena aizslēgšanas slēdz atvērtās aptaujas
+    unlock_thread: Atslēgt pavedienu
+    delete_thread: Dzēst pavedienu
+    delete_discussion: Dzēst diskusiju
+    notification_history: Paziņojumu vēsture
+    move_item: Pārvietot vienumu
+    add_poll_to_thread: Pievienot pavedienam
+    count_members: "%{count} dalībnieki"
+    count_voters: "%{count} balsotāji"
+  formatting:
+    confirm_discard: Vai tiešām vēlies atmest izmaiņas?
+    discard_draft: Atmest melnrakstu
+    formatting_tools: Teksta formatēšanas rīki
+    colors: Krāsas
+    highlight: Izcelt
+    alignment: Līdzināšana
+    lists: Saraksti
+    expand: Rādīt vairāk formatēšanas rīku
+    collapse: Rādīt mazāk formatēšanas rīku
+    bold: Treknraksts
+    italicize: Slīpraksts
+    blockquote: Citāts
+    strikethrough: Pārsvītrojums
+    underline: Pasvītrojums
+    link: Ievietot saiti
+    code_block: Koda bloks
+    insert_image: Ievietot attēlu
+    insert_emoji: Ievietot emocijzīmi
+    attach: Pievienot failu
+    heading_size: Virsraksta izmērs
+    heading1: Virsraksts 1
+    heading2: Virsraksts 2
+    heading3: Virsraksts 3
+    left_align: Līdzināt pa kreisi
+    center_align: Līdzināt centrā
+    right_align: Līdzināt pa labi
+    justify_align: Līdzināt abās malās
+    paragraph: Rindkopa
+    bullet_list: Saraksts
+    number_list: Numurēts saraksts
+    check_list: Kontrolsaraksts
+    task_list: Uzdevumu saraksts
+    reset: Atiestatīt
+    text_color: Teksta krāsa
+    background_color: Fona krāsa
+    quote: Citāts
+    embed: Iegult video
+    divider: Atdalītājs
+    add_table: Pievienot tabulu
+    remove_table: Noņemt tabulu
+    add_column_before: Pievienot kolonnu pirms
+    add_column_after: Pievienot kolonnu pēc
+    remove_column: Noņemt kolonnu
+    add_row_before: Pievienot rindu pirms
+    add_row_after: Pievienot rindu pēc
+    remove_row: Noņemt rindu
+    merge_selected: Apvienot atlasītās šūnas
+    wysiwyg: wysiwyg
+    edit_markdown: Rediģēt Markdown
+    markdown_confirm: Pārveidojot wysiwyg saturu uz markdown, daļa formatējuma var pazust.
+    upload_failed: Augšupielāde neizdevās
+  bookmarks:
+    bookmarks: Grāmatzīmes
+    saved: Grāmatzīme saglabāta
+    removed: Grāmatzīme noņemta
+    empty: Vēl nav grāmatzīmju
+    empty_help: Grāmatzīmes palīdz sekot līdzi saturam, pie kura vēlies atgriezties.
+    subtitle: "%{type}, autors %{name}"
+    types:
+      Discussion: Diskusija
+      Poll: Aptauja
+      Comment: Komentārs
+      Stance: Balss
+      Outcome: Secinājums
+  cover_photo_form:
+    heading: Jauns vāka attēls
+    upload_link: Augšupielādēt jaunu vāka attēlu
+    image_size_helptext: Ideālais attēla izmērs ir 1400×320px
+    upload_success: Vāka attēls veiksmīgi atjaunināts
+  logo_photo_form:
+    heading: Jauns grupas logotips
+    upload_link: Augšupielādēt jaunu grupas logotipu
+    image_size_helptext: Ideālais attēla izmērs ir 100×100px
+    upload_success: Logotips veiksmīgi atjaunināts
+  join_group_button:
+    not_a_member: Pašlaik tu neesi šīs grupas dalībnieks.
+    membership_request_declined: 'Tavs dalības pieprasījums tika noraidīts: %{reason}'
+    request_membership_again: Pieprasīt dalību vēlreiz
+    join_group: Pievienoties grupai
+    membership_requested: Dalība pieprasīta
+    messages:
+      joined_group: Tagad tu esi %{group} dalībnieks
+  group_follow:
+    follow: Sekot jaunumiem
+    unfollow: Nesekot jaunumiem
+    followed: Tagad tu seko šīs grupas jaunumiem
+    unfollowed: Tu vairs neseko šīs grupas jaunumiem
+  membership_request_form:
+    aria_label: Dalības pieprasījuma veidlapa
+    heading: Pieprasīt dalību grupā
+    name_label: Vārds
+    email_label: E-pasts
+    introduction_label: Kāpēc vēlies pievienoties?
+    submit_button: Pieprasīt dalību
+    introduction_over_limit: Atbilde ir pārāk gara
+    messages:
+      membership_requested: Tu esi pieprasījis dalību grupā %{group}
+  revision_history_modal:
+    aria_label: Labojumu vēsture
+    discussion_header: Diskusijas labojumi
+    comment_header: Komentāra labojumi
+    poll_header: Aptaujas labojumi
+    outcome_header: Secinājuma labojumi
+    stance_header: Balss labojumi
+    started_by: Uzsāka <strong>%{name}</strong>
+    edited_by: Rediģēja <strong>%{name}</strong>
+    edit_by: Laboja %{name} · %{date}
+    posted: Publicēts
+    field: Lauks
+    before: Pirms
+    after: Pēc
+    original_text: Oriģināls
+    current_revision: Jaunākais
+    closing_at_changed: slēgšanas laiks iestatīts uz %{time}
+    private_changed: privātums iestatīts uz %{private}
+    group_id_changed: pārvietots uz %{name}
+  reactions_input:
+    add_your_reaction: Pievieno savu reakciju
+  reactions_display:
+    more_reactions: vēl %{count}
+    you: Tu
+    you_and_name: Tu un %{name}
+    you_and_name_and_count_more: Tu, %{name} un vēl %{count}
+    name_and_count_more: "%{name} un vēl %{count}"
+  context_panel:
+    thread_status:
+      pinned: Šī diskusija ir piesprausta. Tā paliks grupas diskusiju saraksta augšgalā visiem lietotājiem.
+      locked: Šī diskusija ir slēgta. Tā vairs nebūs redzama pārskatā un grupas lapā būs redzama sadaļā 'slēgts'
+  delete_group_modal:
+    title: Dzēst grupu
+    subgroup_title: Dzēst apakšgrupu
+    parent_body: |
+      <h2>Šī ir tava pamatgrupa, nevis apakšgrupa!</h2>
+      <br>
+      Ja to dzēsīsi, visas apakšgrupas arī tiks neatgriezeniski dzēstas.
+
+      Tiks atcelts arī tavs Loomio abonements.
+
+      Pirms tam ļoti ieteicams eksportēt grupas datus un manuāli lejupielādēt svarīgos failus.
+      Vai tiešām vēlies turpināt?
+    body: |
+      Vai tiešām vēlies dzēst šo apakšgrupu?
+      Visi pavedieni, aptaujas, faili un cits grupas saturs tiks neatgriezeniski dzēsts.
+      Pirms turpini, ieteicams eksportēt grupas datus un manuāli lejupielādēt svarīgos failus.
+    confirm: Ieraksti '%{name}', lai apstiprinātu šīs grupas dzēšanu.
+    success: Šī grupa ir arhivēta, un tās neatgriezeniska dzēšana ir ieplānota pēc 2 nedēļām.
+    scheduled_for_deletion: Šīs grupas neatgriezeniska dzēšana ir ieplānota pēc 2 nedēļām
+    deletion_after_grace_period: Šī grupa nav pieejama un tiks neatgriezeniski dzēsta pēc %{days} dienām
+    discard_title: Dzēst grupu
+    discard_subgroup_title: Dzēst apakšgrupu
+    discard_parent_body: Šī grupa un tās apakšgrupas tiks nekavējoties paslēptas, un tās Loomio abonements tiks atcelts. Grupas dati netiek automātiski neatgriezeniski dzēsti, un vietnes administrators tos var atjaunot.
+    discard_body: Šī apakšgrupa tiks nekavējoties paslēpta. Apakšgrupas dati netiek automātiski neatgriezeniski dzēsti, un vietnes administrators tos var atjaunot.
+    discard_confirm: Ieraksti '%{name}', lai apstiprinātu
+    discard_success: Grupa noņemta. Tās dati netiek automātiski neatgriezeniski dzēsti, un vietnes administrators tos var atjaunot
+  report:
+    all_votes_cast: Visas nodotās balsis
+    votes_cast: Nodotās balsis
+    votes_issued: Piešķirtās balsis
+    votes_missed: Nenodotās balsis
+    voting_record_per_user: Balsošanas vēsture katram lietotājam
+    yes_label: Jā
+    no_label: Nē
+    delegates_only: Tikai delegāti
+    start_on: Sākuma datums
+    end_on: Beigu datums
+    interval: Intervāls
+    total_users: Lietotāji kopā
+    total_discussions: Diskusijas kopā
+    total_threads: Pavedieni kopā
+    total_polls: Aptaujas kopā
+    discussions_with_polls: Diskusijas ar aptaujām
+    threads_with_polls: Pavedieni ar aptaujām
+    polls_with_outcomes: Aptaujas ar secinājumiem
+    download_csv: Lejupielādēt CSV
+    actions_per_interval: Darbības (%{interval})
+    actions_per_user: Darbības uz lietotāju
+    tag_threads_by_user: Pavedieni ar birkām pēc lietotāja
+    authored_only: Tikai autora
+    filter_by_name: Filtrēt pēc vārda
+    filter_by_country: Filtrēt pēc valsts
+    show_tags: Birkas
+    tags_per_interval: Birkas (%{interval})
+    all_groups_and_direct_threads: Visas grupas un tiešie pavedieni
+    custom_selection: Pielāgota izvēle
+    users_per_country: Lietotāji pēc valsts
+    actions_per_country: Darbības pēc valsts
+    country: Valsts
+    users: Lietotāji
+    day: Diena
+    week: Nedēļa
+    month: Mēnesis
+    year: Gads
+    country_disclaimer: Valsts tiek noteikta pēc lietotāja IP adreses un nav īpaši precīza. Uztver to tikai kā aptuvenu norādi.
+  dashboard_cards:
+    all_groups: Visas grupas
+    unread_count: "{count} nelasīti"
+    direct: Tiešie
+    direct_count: "{count} tiešie"
+    people: Cilvēki
+    recently_online: Nesen tiešsaistē
+    recently_online_count: "{count} nesen tiešsaistē"
+    your_tasks: Tavi uzdevumi
+    tasks_todo_count: "{count} veicami"
+    bookmarks_saved_count: "{count} saglabāti"
+    search_people: Meklēt cilvēkus
+    direct_thread: Tiešais pavediens
+    view_profile: Skatīt profilu
+    no_people_found: Cilvēki nav atrasti
+  group_cards:
+    this_group_only: Tikai šī grupa
+    my_subgroups: Manas apakšgrupas
+    all_subgroups: Visas apakšgrupas
+    filter_tags: Filtrēt birkas
+    filter_groups: Filtrēt grupas
+    filter_subgroups: Filtrēt apakšgrupas
+    filter_qualifier_unread: nelasītu
+    filter_qualifier_direct: tiešu
+    filter_qualifier_locked: slēgtu
+    filter_qualifier_unlocked: atslēgtu
+    no_filtered_threads: Nav {filters} pavedienu
+    no_filtered_threads_with_tag: 'Nav {filters} pavedienu ar birku: {tag}'
+    no_threads_with_tag: 'Nav pavedienu ar birku: {tag}'
+    threads: Pavedieni
+    recent_count: "{count} neseni"
+    threads_count: 1 pavediens | {count} pavedieni
+    no_threads: Nav pavedienu
+    admins_count: 1 administrators | {count} administratori
+    members_count: 1 dalībnieks | {count} dalībnieki
+    delegates_count: 1 delegāts | {count} delegāti
+    polls_count: 1 aptauja | {count} aptaujas
+    proposals_count: 1 priekšlikums | {count} priekšlikumi
+    needs_your_vote: 1 gaida tavu balsi | {count} gaida tavu balsi
+    need_vote_count: 1 gaida balsi | {count} gaida balsi
+    open_count: "{count} atvērtas"
+    no_open_polls: Nav atvērtu aptauju
+    browse_files: Skatīt failus
+    files_count: 1 fails | {count} faili
+    invite_get_started: Noklikšķini šeit, lai sāktu
+  group_settings_panel:
+    subtitle: Grupas opcijas
+    group_administration: Grupas administrēšana
+    your_membership: Tava dalība
+    integrations_and_data: Integrācijas un dati
+    leave_or_delete: Pamest vai dzēst
+    edit_group_description: Atjaunini grupas nosaukumu, aprakstu, logotipu, vāka fotoattēlu, privātumu un dalībnieku atļaujas.
+    edit_tags_description: Izveido, pārdēvē, apvieno un iekrāso birkas, ko izmanto pavedienu un aptauju kārtošanai.
+    manage_subscription_description: Skati savu plānu, norēķinu datus un dalībnieku limitus.
+    change_volume_description: Izvēlies, cik bieži saņemt e-pasta un mobilos paziņojumus no šīs grupas.
+    email_group_title: Sūtīt e-pastu, lai sāktu pavedienu
+    email_group_description: Sāc jaunu pavedienu šajā grupā, nosūtot e-pastu uz šo adresi.
+    group_stats_description: Skati dalībnieku aktivitāti, iesaisti pavedienos un dalību balsojumos laika gaitā.
+    become_coordinator_description: Pārņem grupas administratora tiesības šajā grupā.
+    chatbots_description: Pievieno Slack, Mattermost, Discord vai citus tērzēšanas rīkus, lai publicētu grupas jaunumus.
+    api_docs_description: Konfigurē API piekļuvi un tīmekļa āķus, lai integrētu Loomio ar saviem rīkiem.
+    export_data_description: Lejupielādē šīs grupas pavedienu, aptauju, komentāru un dalībnieku kopiju.
+    leave_group_description: Izstājies no šīs grupas un pārtrauc saņemt paziņojumus.
+    destroy_group_description: Ieplāno šīs grupas un tās satura neatgriezenisku dzēšanu.
+  user_settings_page:
+    profile_and_preferences: Profils un iestatījumi
+    security_and_accounts: Drošība un konti
+    deactivate_or_delete: Deaktivizēt vai dzēst
+    edit_profile_description: Atjaunini savu vārdu, e-pastu, profila attēlu, laika joslu un valodu.
+    notification_preferences_description: Izvēlies, kā un kad saņemt e-pasta un mobilos paziņojumus.
+    mobile_settings_description: Pārvaldi pieslēgtos serverus, paziņojumus un ierīces iestatījumus mobilajai lietotnei.
+    theme_description: Izvēlies gaišo, tumšo vai ierīces iestatījumam atbilstošu motīvu.
+    change_password_description: Atjaunini paroli, ko izmanto pierakstīšanai.
+    passkeys_description: Pieraksties ātri un droši ar piekļuves atslēgu savā ierīcē.
+    api_access: API piekļuve
+    api_access_description: Skati savu lietotāja API atslēgu un grupu ID, lai pieslēgtu aģentus un citus rīkus.
+    merge_accounts_description: Apvieno citu Loomio kontu ar šo.
+    sign_out_description: Izraksties no Loomio šajā ierīcē.
+  pagination:
+    page_of: "{page}. lapa no {total}"
+    previous_page: Iepriekšējā lapa
+    next_page: Nākamā lapa
+    sort_by: Kārtot pēc
+    per_page: Lapā
+    jump_to_page: Doties uz lapu
+    sort:
+      recent_activity: Jaunākās aktivitātes
+      newest: Jaunākie
+      oldest: Vecākie
+      closing_soon: Drīz beigsies
+      name: Nosaukums
+      last_seen: Pēdējoreiz redzēts
+  onboarding_card:
+    view_plans: Skatīt plānus
+    upgrade_now: Jaunināt tagad
+    extend_trial_title: Atbloķē 30 papildu dienas
+    extend_trial_initial: Atbloķē 30 papildu dienas, kad grupai pievienosies vēl {count} cilvēki.
+    extend_trial_remaining: Atbloķē 30 papildu dienas, kad grupai pievienosies vēl 1 cilvēks. | Atbloķē 30 papildu dienas, kad grupai pievienosies vēl {count} cilvēki.
+    trial_extended_title: 30 papildu dienas atbloķētas
+    trial_extended_description: Tavs izmēģinājuma periods ir pagarināts par 30 dienām.
+  onboarding_prompt:
+    title: Pastāsti nedaudz par savu grupu
+    subtitle: Tas palīdzēs pielāgot padomus un atbalstu izmēģinājuma laikā
+    pain_points_label: Kas pašlaik traucē?
+    pain_points_hint: Izvēlies līdz 2
+    description_label: Kam paredzēta šī grupa?
+    description_hint: Redzams uzaicinātajiem cilvēkiem
+    trial_intent_label: Kāda diskusija vai lēmums pašlaik ir vissvarīgākais?
+    trial_intent_placeholder: Neobligāti
+    skip: Izlaist
+    save: Saglabāt
+    saved: Saglabāts
+    pains:
+      too_many_meetings: Pārāk ilgas vai pārāk biežas sapulces
+      confusing_email_or_chat: Haotiskas e-pasta sarakstes vai čats
+      decisions_get_stuck: Lēmumi iestrēgst
+      not_everyone_can_participate: Ne visi var piedalīties
+      poor_decision_records: Lēmumi un to pamatojums nav skaidri piefiksēti
+      few_voices_dominate: Dominē tikai dažas balsis
+      unclear_who_decides: Nav skaidrs, kurš pieņem lēmumus
+      voting_without_discussion: Balsošana bez pietiekamas diskusijas
+  group_page:
+    stats: Grupas statistika
+    participation_report: Dalības pārskats
+    discussions: Diskusijas
+    discussion_templates: Diskusiju veidnes
+    polls: Aptaujas
+    decisions: Lēmumi
+    members: Dalībnieki
+    files: Faili
+    settings: Iestatījumi
+    subgroups: Apakšgrupas
+    my_subgroups: Manas apakšgrupas
+    more_subgroups: Vairāk apakšgrupu
+    show_opened: "%{count} atvērti"
+    show_locked: "%{count} slēgti"
+    no_discussions_here: Šeit nav nevienas diskusijas
+    search_threads: Meklēt pavedienus...
+    private_discussions: Tev jābūt dalībniekam, lai skatītu privātos pavedienus šajā grupā
+    view_locked_discussions: Skatīt slēgtās diskusijas
+    messages:
+      privacy:
+        members: Šī grupa tagad ir redzama tikai dalībniekiem
+        parent_members: Šī grupa tagad ir redzama tikai tavas organizācijas dalībniekiem
+        public: Šī grupa tagad ir publiski redzama
+      leave_group_success: Tu pameti šo grupu
+      archive_group_success: Šī grupa ir deaktivizēta
+    group_logo: Grupas logotips
+    new_photo: jauns attēls
+    new_cover_photo: Augšupielādēt jaunu vāka attēlu
+    new_group_logo: Augšupielādēt jaunu grupas logotipu
+    open_discussions: Atvērtās diskusijas
+    locked_discussions: Slēgtās diskusijas
+    discussions_placeholder: Pavedienā visi var apspriest tēmu un kopīgi pieņemt lēmumus.
+    members_placeholder: 'Šeit pagaidām esi tikai tu: uzaicini pievienoties arī citus!'
+    member_options: Dalībnieka opcijas
+    see_all_members: Skatīt visus %{count} dalībniekus
+    pending_invitations: "+ %{count} gaida"
+    subgroups_placeholder: Apakšgrupas dod komandām savu telpu un nodrošina, ka paziņojumus saņem īstie cilvēki.
+    invite_people: Uzaicināt
+    visibility_label: Redzamība
+    options_label: Opcijas
+    options:
+      label: Opcijas
+      edit_group: Rediģēt grupas iestatījumus
+      become_coordinator: Kļūt par administratoru
+      export_data: Eksportēt grupas datus
+      export_data_as_json: Eksportēt grupas datus JSON formātā
+      export_data_as_csv: Eksportēt grupas datus CSV formātā
+      export_data_as_html: Eksportēt grupas datus HTML formātā
+      manage_members: Pārvaldīt dalībniekus
+      add_subgroup: Pievienot apakšgrupu
+      manage_subscription: Pārvaldīt grupas abonementu
+      email_settings: E-pasta iestatījumi
+      leave_group: Pamest grupu
+      deactivate_group: Deaktivizēt grupu
+      subscription_status: Abonementa statuss
+    volume:
+      loud: Sūtīt e-pastu par jebkuru aktivitāti.
+      loud_aria_description: Tavu paziņojumu skaļums šai grupai ir iestatīts uz Skaļš. Tu saņemsi e-pastu par jebkuru aktivitāti.
+      loud_message: Tu saņemsi e-pastu par visām aktivitātēm grupā "%{name}".
+      normal: 'Sūtīt e-pastu tikai par svarīgām aktivitātēm: jauniem pavedieniem, priekšlikumiem, secinājumiem u.c.'
+      normal_aria_description: Tavu paziņojumu skaļums šai grupai ir iestatīts uz Normāls. Tu saņemsi e-pastu tikai par svarīgām aktivitātēm, piemēram, kad kāds sāk jaunu pavedienu, iesniedz priekšlikumu vai pievieno secinājumu.
+      normal_message: Tu saņemsi e-pastu tikai par svarīgiem notikumiem grupā "%{name}".
+      quiet: Nesūtīt e-pastus par šo grupu. Aktivitātes tiks rādītas pārskatā.
+      quiet_aria_description: Tavu paziņojumu skaļums šai grupai ir iestatīts uz Kluss. Tu nesaņemsi e-pastus par aktivitātēm šajā grupā. Grupas aktivitātes tiks rādītas tavā pārskatā.
+      quiet_message: Tu nesaņemsi e-pastus par aktivitātēm grupā "%{name}".
+      mute: Paslēpt šo grupu pārskatā un nepaziņot, ja vien netiec {'@'}pieminēts.
+      mute_aria_description: Šīs grupas paziņojumu skaļums ir iestatīts uz Izslēgt skaņu. Tu nesaņemsi e-pastus, ja vien kāds tevi nepieminēs, un grupas aktivitātes netiks rādītas tavā pārskatā.
+      mute_message: '"%{name}" ir noņemta no tava pārskata.'
+    privacy:
+      private: 'Privātums: šī grupa ir redzama tikai dalībniekiem'
+      parent_members: 'Privātums: šī grupa ir redzama %{parentGroupName} dalībniekiem un %{groupName} dalībniekiem'
+      public: 'Privātums: šī grupa ir redzama tīmeklī'
+      aria_label: 'Grupas privātums: %{privacy}'
+  export_data_modal:
+    title: Kā tu vēlies izmantot savus datus?
+    as_csv: Atvērt izklājlapā
+    as_html: Atvērt pārlūkprogrammā
+    as_json: Viesot šo grupu savā serverī
+  description_card:
+    title: Grupas apraksts
+    placeholder: Grupas administratori šeit var aprakstīt grupas mērķi, lai visi zinātu, kāpēc viņi te ir.
+    messages:
+      description_updated: Apraksts atjaunināts
+  leave_group_form:
+    aria_label: Pamest grupu
+    title: Pamest grupu
+    question: Vai tiešām vēlies pamest šo grupu?
+    submit: Jā, pamest šo grupu
+  archive_group_form:
+    aria_label: Deaktivizēt grupu
+    title: Deaktivizēt grupu
+    question: Vai tiešām vēlies deaktivizēt šo grupu?
+    submit: Jā, deaktivizēt šo grupu
+  group_form:
+    share_this_url_with_people_who_want_to_join: Kopīgo šo URL ar cilvēkiem, kuri vēlas pievienoties
+    request_to_join_prompt: Pievienošanās pieprasījuma aicinājums
+    default_request_to_join_prompt: Paldies par interesi par mūsu grupu. Lūdzu, iepazīstini ar sevi un pastāsti, kāpēc vēlies pievienoties.
+    thread_defaults_help: Noklusējuma iestatījumi jauniem pavedieniem
+    click_to_change_image: Noklikšķini, lai mainītu vāka attēlu (4x1) vai logotipu (1x1)
+    upload_background: augšupielādēt fonu
+    remove_background: noņemt fonu
+    upload_logo: augšupielādēt logotipu
+    remove_logo: noņemt logotipu
+    permissions_explaination: |
+      Grupā ir divi dalības līmeņi: administrators un dalībnieks.
+      Administratori var rediģēt grupas iestatījumus, iecelt citus par administratoriem un veikt visas tālāk norādītās darbības.
+    aria_label: Grupas forma
+    parent_group: Pamatgrupa
+    new_organisation: Jauna organizācija
+    new_group: Jauna grupa
+    new_subgroup: Jauna apakšgrupa
+    new_group_explainer: Izveido jaunu Loomio grupu savai organizācijai.
+    new_subgroup_explainer: Apakšgrupa ir privāta vieta komandai vai komitejai organizācijas ietvaros.
+    start_group_heading: Izveidot grupu
+    upgrade_for_subgroups: 'Lūdzu, <a class="text-decoration-underline" style="color: inherit" href="/upgrade" target="_blank">uzlabo abonementu</a>, lai izveidotu apakšgrupu'
+    start_subgroup_heading: Izveidot apakšgrupu
+    edit_group_heading: Rediģēt grupas iestatījumus
+    edit_subgroup_heading: Rediģēt apakšgrupas iestatījumus
+    group_settings: Grupas iestatījumi
+    subgroup_settings: Apakšgrupas iestatījumi
+    group_name: Grupas nosaukums
+    subgroup_name: Apakšgrupas nosaukums
+    organization_name: Organizācijas nosaukums
+    handle: Īsvārds
+    group_handle_placeholder: 'Grupas URL un e-pastam: %{host}/%{handle}, %{handle}{''@''}%{host}'
+    group_handle_hint_new: Tavas grupas URL un e-pasts būs %{host}/%{handle} un %{handle}{'@'}%{host}
+    handle_changed_hint: Iepriekšējais URL un e-pasta adrese novirzīs uz jauno adresi.
+    start_organization_heading: Jauna organizācija
+    edit_organization_heading: Rediģēt organizācijas iestatījumus
+    group_name_placeholder: Kā sauc tavu grupu?
+    subgroup_name_placeholder: Piem., Valde
+    organization_name_placeholder: Kā sauc tavu organizāciju?
+    description: Apraksts
+    description_placeholder: Apraksti grupas mērķi, lai dalībnieki zinātu, kāpēc viņi šeit ir.
+    new_description_placeholder: Ar ko nodarbojas tava organizācija? Kādi lēmumi jums jāpieņem kopā?
+    secret_by_default: Tava grupa būs pieejama tikai uzaicinātajiem. To varēsi mainīt vēlāk.
+    privacy_statement:
+      public_on_web: Nosaukums, apraksts un grupas konteksta pielikumi būs publiski redzami
+      private_to_group: Nosaukums un apraksts būs redzami tikai dalībniekiem.
+      private_to_parent_members: Nosaukums un apraksts būs redzami grupas %{parent} dalībniekiem
+    privacy: Privātums
+    list_in_the_groups_directory: Rādīt grupu katalogā?
+    list_in_directory_yes: Jā · rādīt šo grupu lapā "Atrast grupu"
+    list_in_directory_no: Nē · lai atrastu grupu, cilvēki jāuzaicina vai jāiedod saite
+    group_privacy_is_open_description: Grupas nosaukums, apraksts, diskusijas, aptaujas un faili ir publiski. Dalībnieki ir privāti.
+    group_privacy_is_closed_description: Grupas nosaukums un apraksts ir publiski. Diskusijas, aptaujas, dalībnieki un faili ir privāti.
+    group_privacy_is_closed_public_threads_description: Nav katalogā. Ikviens ar saiti var lūgt pievienoties. Pavedieni var būt publiski vai privāti.
+    group_privacy_is_secret_description: Viss ir privāts.
+    confirm_change_to_secret: Ja turpināsi, visi pavedieni šajā grupā un tās apakšgrupās kļūs privāti.
+    confirm_change_to_secret_subgroup: Ja turpināsi, visi pavedieni kļūs privāti.
+    confirm_change_to_public: Ja turpināsi, visi pavedieni šajā grupā kļūs publiski tīmeklī.
+    confirm_change_to_private_discussions_only: Ja turpināsi, visi publiskie pavedieni šajā grupā kļūs privāti.
+    profile: Profils
+    subgroup_name_and_content_are_public: Ikviens var atrast šo apakšgrupu un lasīt tās pavedienus
+    subgroup_name_is_public_and_threads_are_private: Ikviens var atrast šo apakšgrupu; tās pavedieni ir privāti
+    subgroup_is_visible_to_parent_members: "%{parent} dalībnieki var atrast šo apakšgrupu; tās pavedieni ir privāti"
+    subgroup_privacy_is_open_description: Ikviens var atrast šo apakšgrupu un pieprasīt pievienošanos. Visi pavedieni ir publiski.
+    subgroup_privacy_is_closed_description: Ikviens var atrast šo apakšgrupu un pieprasīt pievienošanos. Visi pavedieni ir privāti.
+    subgroup_privacy_is_closed_public_threads_description: Ikviens var atrast šo apakšgrupu un pieprasīt pievienošanos. Pavedieni var būt publiski vai privāti.
+    subgroup_privacy_is_closed_secret_parent_description: "%{parent} dalībnieki var atrast šo apakšgrupu un pieprasīt pievienošanos. Visi pavedieni ir privāti."
+    subgroup_privacy_is_secret_description: Šo apakšgrupu var redzēt tikai uzaicinātie dalībnieki.
+    advanced_settings: Papildu iestatījumi
+    how_do_people_join: Kā cilvēki pievienojas?
+    join_without_approval: Pievienoties bez apstiprinājuma
+    request_to_join: Pieprasīt pievienošanos
+    invitation_only: Tikai ar ielūgumu
+    permissions: Atļaujas
+    thread_privacy: Pavedienu privātums
+    public_threads: Tikai publiski pavedieni
+    public_discussions_subgroup: Ikviens grupā %{parentGroupName} var redzēt diskusijas
+    public_or_private_threads: Atļaut publiskus un privātus pavedienus
+    private_threads: Tikai dalībnieki var redzēt diskusijas
+    allow_public_threads: Atļaut publiskus pavedienus šajā grupā.
+    parent_group_members_can_see_private_threads: Pamatgrupas dalībnieki var redzēt privātus pavedienus
+    parent_group_members_can_see_private_threads_help: Atļaut %{parent} dalībniekiem redzēt šīs grupas pavedienus un aptaujas, bet tajos nepiedalīties
+    members_can_announce: Dalībnieki var paziņot visiem grupā
+    members_can_announce_help: Atļaut dalībniekiem paziņot visiem grupā par pavedienu vai aptauju
+    members_can_add_members: Dalībnieki var uzaicināt dalībniekus
+    members_can_add_members_help: Atļaut dalībniekiem uzaicināt cilvēkus pievienoties šai grupai
+    members_can_add_guests: Dalībnieki var uzaicināt viesus
+    members_can_add_guests_help: Atļaut dalībniekiem uzaicināt viesus šīs grupas pavedienos vai aptaujās
+    members_can_create_subgroups: Dalībnieki var izveidot apakšgrupas
+    members_can_create_subgroups_help: Atļaut dalībniekiem izveidot jaunas apakšgrupas un kļūt par to administratoriem
+    members_can_edit_discussions: Dalībnieki var pārvaldīt pavedienus un komentārus
+    members_can_edit_discussions_help: Atļaut dalībniekiem rediģēt, pārvietot, piespraust, pievienot birkas vai slēgt pavedienus
+    members_can_edit_comments: Dalībnieki var rediģēt savus komentārus
+    members_can_edit_comments_help: Atļaut dalībniekiem jebkurā laikā rediģēt savus komentārus
+    members_can_delete_comments: Dalībnieki var dzēst savus komentārus
+    members_can_delete_comments_help: Atļaut dalībniekiem dzēst savus komentārus no pavedieniem
+    members_can_start_discussions: Dalībnieki var sākt jaunus pavedienus
+    members_can_start_discussions_help: Atļaut dalībniekiem sākt jaunus pavedienus šajā grupā
+    members_can_raise_motions: Dalībnieki var sākt aptaujas
+    members_can_raise_motions_help: Atļaut dalībniekiem sākt aptaujas un priekšlikumus diskusijās vai grupā
+    members_can_create_templates: Dalībnieki var izveidot veidnes
+    members_can_create_discussion_and_poll_templates_help: Atļaut dalībniekiem izveidot diskusiju un aptauju veidnes
+    members_can_start_discussions_v2: Dalībnieki var sākt jaunas diskusijas
+    members_can_start_discussions_help_v2: Atļaut dalībniekiem sākt jaunas diskusijas grupā
+    non_members_can_start_discussions: Nedalībnieki var sākt diskusijas
+    non_members_can_start_discussions_help: Atļaut nedalībniekiem sākt diskusiju no kādas šīs grupas veidnes
+    members_can_edit_discussions_v2: Dalībnieki var pārvaldīt diskusijas un komentārus
+    members_can_edit_discussions_help_v2: Atļaut dalībniekiem rediģēt, pārvietot, piespraust, pievienot birkas vai slēgt jebkuru diskusiju vai komentāru grupā
+    members_can_create_tags: Dalībnieki var izveidot birkas
+    members_can_create_tags_help: Atļaut dalībniekiem izveidot jaunas birkas, pievienojot tās pavedieniem un aptaujām
+    admins_can_edit_user_content: Administratori var rediģēt dalībnieku komentārus
+    admins_can_edit_user_content_help: Atļaut administratoriem rediģēt dalībnieku rakstīto saturu
+    submit_start_group: Izveidot grupu
+    submit_start_subgroup: Izveidot apakšgrupu
+    submit_update: Atjaunināt iestatījumus
+    messages:
+      group_created: Grupa izveidota
+      group_updated: Grupa atjaunināta
+      logo_removed: Logotips noņemts
+      cover_photo_removed: Vāka attēls noņemts
+  group_export_modal:
+    title: Eksportēt grupas datus
+    body: |
+      <p>
+        Jebkurā laikā vari lejupielādēt savas grupas datu kopiju.
+        <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Uzzini vairāk.</a>
+      </p>
+      <p>
+        Tas aizņem dažas minūtes atkarībā no grupas lieluma.
+        Kad fails būs gatavs, saņemsi e-pastu ar lejupielādes saiti.
+      </p>
+    submit: Sākt eksportēšanu
+    flash: Grupas datu eksportēšana sākta
+  membership_requests_card:
+    heading: Dalības pieprasījumi
+    manage_requests: Pārvaldīt pieprasījumus
+    manage_requests_with_count: Pārvaldīt pieprasījumus (%{count})
+  membership_requests_page:
+    heading: Dalības pieprasījumi
+    approve: Apstiprināt
+    decline: Noraidīt
+    decline_request: Noraidīt dalības pieprasījumu
+    decline_reason: Noraidīšanas iemesls
+    decline_help: Noraidot pieteicējam e-pastā tiks nosūtīts tavs iemesls. Viņš varēs iesniegt jaunu pieprasījumu. Ignorējot pieprasījums tiks slēgts bez paziņojuma.
+    ignore: Ignorēt
+    no_pending_requests: Šai grupai pašlaik nav neizskatītu dalības pieprasījumu.
+    no_previous_requests: Šai grupai pašlaik nav iepriekšēju dalības pieprasījumu.
+    previous_requests: Iepriekšējie pieprasījumi
+    previous_request_response: "%{response} — %{responder} "
+    messages:
+      request_approved_success: Dalības pieprasījums apstiprināts
+      request_declined_success: Dalības pieprasījums noraidīts
+      request_ignored_success: Dalības pieprasījums ignorēts
+  invitation_form:
+    group_url: Grupas URL
+    reusable_invitation_link: Atkārtoti lietojama ielūguma saite
+    error: Kļūda, kopējot starpliktuvē
+    aria_label: Ielūguma veidlapa
+    invite_people: Ielūgt cilvēkus
+    invite_guests: Ielūgt viesus
+    notify_people: Paziņot cilvēkiem
+    invite_people_to_group: Ielūgt grupā %{name}
+    group: Grupa
+    group_placeholder: Izvēlies grupu
+    shareable_link: Koplietojama saite
+    share_group: Koplieto savu grupu
+    copy_link: Kopēt
+    copy_to_clipboard: Kopēt starpliktuvē
+    email_addresses: E-pasta adreses
+    already_chatting_somewhere: Jau sarakstāties kaut kur citur?
+    to_stop_people_reset_the_link: Lai liegtu pievienoties ar šo saiti, spied "Atiestatīt šo saiti". Esošā saite vairs nedarbosies, un tiks izveidota jauna saite.
+    try_the_shareable_link_instead: Tā vietā mēģini izmantot koplietojamo saiti.
+    enter_emails_of_people_to_invite: Ievadi to cilvēku e-pasta adreses, kurus vēlies ielūgt grupā. Ja tev ir saraksts, vienkārši nokopē un ielīmē visas uzreiz.
+    email_addresses_placeholder: piem., helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
+    secret_group_url_explanation: Šī ir tavas grupas adrese. Grupu redzēs tikai ielūgtie dalībnieki.
+    shareable_invitation_explanation: Ikviens ar šo saiti var uzreiz pievienoties tavai grupai.
+    invite_link: Ielūguma saite
+    include_intro_message: Iekļaut ievada ziņu
+    shareable_invitation_message_label: Ziņa kopēšanai e-pastā vai čatā
+    members_used: "%{used} no %{max} dalībniekiem"
+    shareable_invitation_message: |-
+      Izveidoju grupu %{groupName} vietnē %{site_name}, lai varam kopā apspriesties un pieņemt lēmumus. Pievienojies ar šo saiti:
+      %{link}
+    trial_shareable_invitation_message: |-
+      Sāku %{site_name} izmēģinājumu grupai %{groupName}. Tas palīdz grupām kopā pieņemt lēmumus un saglabāt pierakstus. Pievienojies šeit:
+      %{link}
+    trial_shareable_link_note: Nokopē ielūguma saiti un nosūti to e-pastā vai čatā, lai ielūgtu cilvēkus savā grupā. <a href="%{upgradeUrl}">Maini plānu uz augstāku</a>, lai sūtītu ielūgumus e-pastā.
+    shareable_link_to_join_group: Koplietojama saite pievienošanai grupai
+    shareable_link_reset: Koplietojamā saite atiestatīta. Iepriekšējā saite vairs nedarbosies.
+    reset_the_link: Atiestatīt saiti
+    email_explanation: Vari arī zemāk ievadīt e-pasta adreses, lai nosūtītu ielūgumus e-pastā.
+    add_custom_message: 'Padari ielūgumu personisku, '
+    add_custom_message_link: pievieno savu ziņu.
+    custom_message: Pielāgota ziņa
+    custom_message_placeholder: Ievadi personisku ziņu, ko iekļaut ielūgumā.
+    add_members: Pievienot dalībniekus
+    from_parent_group: no %{name}.
+    send: Sūtīt
+    done: Gatavs
+    messages:
+      invitation_sent: Ielūgums nosūtīts.
+      invitations_sent: Nosūtīti %{count} ielūgumi.
+      no_invitations: Ups! Pārbaudi, vai e-pasta adrese ir pareiza, un mēģini vēlreiz.
+      max_invitations: Ja vēlies nosūtīt vairāk nekā 100 ielūgumus, izmanto komandas saiti.
+  memberships_page:
+    members: Dalībnieki
+    name_label: Vārds
+    coordinator_label: Administrators
+    remove_member_label: Noņemt
+    fragment_placeholder: Filtrēt lietotājus pēc vārda vai lietotājvārda...
+    only_one_admin: Šajā grupā ir tikai viens administrators. Ieteicams iecelt par administratoru vēl vismaz vienu dalībnieku.
+    messages:
+      remove_member_success: "%{name} noņemts"
+      make_admin_success: "%{name} tagad ir administrators"
+      remove_admin_success: "%{name} vairs nav administrators"
+    remove_admin_from_self:
+      question: Vai tiešām vairs nevēlies būt administrators?
+  membership_remove_modal:
+    invitation:
+      title: Atcelt ielūgumu
+      message: Vai tiešām vēlies atcelt ielūgumu %{name}?
+      flash: Ielūgums atcelts
+      submit: Atcelt ielūgumu
+    membership:
+      title: Noņemt dalībnieku
+      message: Vai tiešām vēlies noņemt %{name}?
+      impact_for_subgroup: Tas atņems piekļuvi apakšgrupai (ieskaitot pavedienus un aptaujas), bet persona paliks pamatgrupas dalībnieks.
+      impact_for_group: Tas atņems piekļuvi grupai (ieskaitot pavedienus un aptaujas) un visām apakšgrupām.
+      flash: Dalībnieks noņemts
+      submit: Noņemt dalībnieku
+  memberships_panel:
+    add_coordinator: Iecelt par administratoru
+    remove_coordinator: Noņemt administratora statusu
+  membership_form:
+    modal_title:
+      group: Iestatīt amatu
+    title_helptext:
+      group: Šis amats tiks rādīts blakus %{name} vārdam šajā grupā. Izmanto to, lai parādītu lomu grupā.
+    title_label: amats
+    title_placeholder: Piem., 'Administrators' vai 'Moderators'
+    updated: Dalībnieka amats atjaunināts
+    weight_label: Balss svars
+  user_name_modal:
+    user_name_updated: Lietotāja vārds atjaunināts
+    set_user_name: Iestatīt lietotāja vārdu
+  user_page:
+    contact_user: Sazināties ar %{name}
+    activity: Aktivitāte
+    activity_count: Nav nesenu aktivitāšu | 1 nesena aktivitāte | %{count} nesenas aktivitātes
+    recent_activity: Nesena aktivitāte
+    no_recent_activity: Nav nesenu aktivitāšu
+    direct_threads: Tiešie pavedieni
+    direct_threads_subtitle: Privātie pavedieni
+    threads_subtitle: Diskusijas un tiešie pavedieni
+    threads_count: Nav pavedienu | 1 pavediens | %{count} pavedieni
+    no_threads: Nav pavedienu, ko parādīt.
+    no_matching_threads: Šiem filtriem neatbilst neviens pavediens.
+    no_direct_threads_with_user: Vēl nav tiešo pavedienu ar %{name}.
+    polls_subtitle: Aptaujas un priekšlikumi
+    polls_count: Nav aptauju | 1 aptauja | %{count} aptaujas
+    groups_count: Nav grupu | 1 grupa | %{count} grupas
+    no_groups: Nav grupu, ko parādīt.
+    location_field: 'Atrašanās vieta: %{value}'
+    locale_field: 'Valoda: %{value}'
+    online_field: 'Tiešsaistē: %{value}'
+    invited: Uzaicināts %{value}
+    message_user: Rakstīt %{name}
+  contact_request_form:
+    modal_title: Sūtīt e-pastu %{name}
+    message_placeholder: Iepazīstini ar sevi un pastāsti, kāpēc vēlies sazināties.
+    helptext: "%{name} e-pastā saņems tavu vārdu, e-pasta adresi un ziņojumu"
+    email_sent: E-pasts nosūtīts %{name}
+  profile_page:
+    translate_content_automatically: Automātiski tulkot saturu manā valodā
+    autodetect_time_zone: Automātiski noteikt laika joslu
+    account_is_bot: Šis ir bota konts
+    bot_account_warning: Botu konti netiks aicināti balsot aptaujās vai piedalīties diskusijās
+    incomplete_profile: Nepilnīgs profils!
+    set_your_profile_picture: Iestati savu profila attēlu
+    messages:
+      updated: Profils atjaunināts
+      picture_changed: Profila attēls atjaunināts
+      password_changed: Parole atjaunināta
+      deactivated: Konts deaktivizēts
+    deactivated_user: Deaktivizēts lietotājs
+    deleted_account: Dzēsts konts
+    date_time_pref_label: Datuma un laika formāts
+    merge_accounts: Apvienot kontus
+    change_picture_link: Mainīt attēlu
+    change_password_link: Atiestatīt paroli
+    delete_account: Neatgriezeniski dzēst kontu
+    delete_user_link: Dzēst kontu
+    profile: Profils
+    edit_profile: Rediģēt profilu
+    picture_label: Attēls
+    name_label: Vārds
+    username_label: Lietotājvārds
+    username_helptext: Tikai mazie burti un cipari, ne vairāk par 30 rakstzīmēm
+    email_label: E-pasts
+    short_bio_label: Par sevi
+    locale_label: Valoda
+    short_bio_placeholder: Iepazīstini ar sevi, piemēram, norādi savu pieredzi, interešu jomas un saistītās organizācijas
+    locale_placeholder: Izvēlies vēlamo valodu
+    translations_are_made_by_machine: Tulkojumi ir veidoti automātiski. Ja kāds vārds ir nepareizs vai neskaidrs, raksti uz %{email}, un mēs to izlabosim.
+    location_label: Atrašanās vieta
+    location_placeholder: Kur tu atrodies?
+    update_profile: Atjaunināt profilu
+    deactivate_account: Deaktivizēt kontu
+    deactivate_account_subtitle: Apturi e-pastus un atcel dalību grupās. Tavs profils saglabāsies, lai iepriekšējās diskusijas un lēmumi netiktu ietekmēti.
+    delete_account_subtitle: Pilnībā dzēs savu kontu un noņem savu vārdu no iepriekšējām diskusijām un lēmumiem.
+    updated_on_sign_in: Nodrošina tavs pārlūks un atjaunina, kad pieraksties
+  text_editor:
+    x_of_y_characters: "%{x} / %{y} rakstzīmes"
+    select_text_to_link: Atlasi tekstu saitei un mēģini vēlreiz
+    insert_link: Ievietot saiti
+    insert_embedded_url: Iegult video
+  change_picture_form:
+    aria_label: Profila fotoattēla veidlapa
+    title: Iestatīt profila fotoattēlu
+    use_initials: Izmantot iniciāļus
+    use_gravatar: Izmantot Gravatar
+    use_uploaded: Augšupielādēt jaunu fotoattēlu
+    existing_upload: Esošā augšupielāde
+    use_provider: Izmantot %{provider} fotoattēlu
+  change_password_form:
+    set_password_title: Iestati savu paroli
+    set_password_helptext: Ievadi paroli – vismaz 8 rakstzīmes
+    set_password: Iestatīt paroli
+    password_changed: Tava parole ir atjaunināta
+  passkey_settings:
+    title: Pieejas atslēgas
+    helptext: Pieejas atslēgas ļauj pierakstīties ar tavu ierīci, neievadot e-pasta adresi vai paroli
+    none: Tu neesi pievienojis pieejas atslēgu
+    name: Pieejas atslēgas nosaukums
+    name_placeholder: Piemēram, Darba klēpjdators
+    add: Pievienot pieejas atslēgu
+    added: Pieejas atslēga pievienota
+    created_at: Pievienota %{date}
+    remove_named: Noņemt %{name}
+    remove_confirm: Noņemt piekļuves atslēgu %{name}?
+    removed: Piekļuves atslēga noņemta
+    remove_failed: Neizdevās noņemt piekļuves atslēgu
+  set_password_prompt:
+    title: Iestatīt paroli?
+    helptext: Nākamreiz varēsi pierakstīties ar paroli, negaidot e-pasta saiti.
+    no_thanks: Nē, paldies
+  credential_prompt:
+    title: Pievieno citu pierakstīšanās veidu
+    helptext: Pievieno piekļuves atslēgu vai iestati paroli, lai pierakstītos, negaidot kodu e-pastā
+    passkey_description: Piekļuves atslēga ļauj ātri pierakstīties ar ierīces pirkstu nospiedumu, seju vai ekrāna bloķēšanu
+    add_passkey: Pievienot piekļuves atslēgu
+    set_password: Iestatīt paroli
+    set_new_password: Iestatīt jaunu paroli
+    not_now: Ne tagad
+  account_completion:
+    complete_your_account: Pabeidz konta izveidi
+    continue: Turpināt
+  deactivation_modal:
+    introduction: 'Dzēšot savu kontu:'
+    deactivate_introduction: 'Deaktivizējot savu kontu:'
+    you_will_be_deactivated: Tavs lietotāja konts tiks atzīmēts kā deaktivizēts. Tava e-pasta adrese un personas dati tiks saglabāti. Vēlāk varēsi kontu atkal aktivizēt, ja vēlēsies.
+    name_not_removed: Tavi publicētie komentāri, balsis, priekšlikumi un diskusijas paliks, lai netiktu mainīta vēsture.
+    you_will_be_deleted: Tavs lietotāja konts, tostarp vārds, e-pasta adrese, profila fotoattēls un citi personas dati, tiks dzēsts no mūsu sistēmām.
+    name_removed: Tavi publicētie komentāri, balsis, priekšlikumi un diskusijas paliks, taču no tiem tiks noņemts tavs vārds un profils.
+    no_longer_group_member: Tu vairs netiksi norādīts kā nevienas grupas dalībnieks.
+    no_emails: Tu vairs nesaņemsi paziņojumu e-pastus.
+    submit_delete: Dzēst manu kontu tagad
+    submit_deactivate: Deaktivizēt manu kontu tagad
+  email_settings_page:
+    monday: Pirmdiena
+    tuesday: Otrdiena
+    wednesday: Trešdiena
+    thursday: Ceturtdiena
+    friday: Piektdiena
+    saturday: Sestdiena
+    sunday: Svētdiena
+    every_day: Katru dienu
+    every_second_day: Katru otro dienu
+    never: Nekad
+    header: Paziņojumu iestatījumi
+    group_notifications: Grupu paziņojumi
+    group_notifications_description: Maini aktivitātes līmeni un kanālu savām grupām
+    choose_email_and_push_updates: Izvēlies atsevišķus iestatījumus e-pastam un mobilajai ierīcei
+    send_email: Sūtīt e-pastu
+    account_deactivated: Tavs konts ir deaktivizēts. Tu vairs nekad nesaņemsi nevienu e-pastu.
+    deactivate_header: Apturēt visus e-pastus uz visiem laikiem
+    deactivate_description: Ja vairs nekad nevēlies saņemt e-pastus no mums, vari deaktivizēt savu lietotāja kontu.
+    email_newsletter: Loomio jaunumu vēstule
+    email_catch_up_day: Kopsavilkuma e-pasts
+    daily_summary_description: Izvēlies, kad saņemt kopsavilkuma e-pastu. Šajā e-pastā ir visas jaunās aktivitātes, kuras vēl neesi redzējis. Labs veids, kā sekot līdzi, ja neesi regulārs lietotājs.
+    digest_email: Apkopojuma e-pasts
+    digest_email_description: Izvēlies, kad saņemt neredzēto paziņojumu un nelasīto aktivitāšu apkopojumu
+    catch_up_email: Kopsavilkuma e-pasts
+    catch_up_email_description: Izvēlies, kad saņemt kopsavilkumu ar neredzētiem paziņojumiem un nelasītām aktivitātēm
+    announcement_label: Paziņojumi
+    announcement_description: Tu saņemsi e-pastu par visu saturu, par kuru ir paziņojuši cilvēki tavās grupās
+    mentioned_label: Pieminēšanas un atbildes
+    mentioned_description: Kad kāds tevi {'@'}piemin komentārā, tu saņemsi paziņojuma e-pastu
+    update_settings: Saglabāt izmaiņas
+    specific_groups: Iestatījumi konkrētām grupām
+    default_settings:
+      loud_description: Pievienojoties jaunai grupai, tu saņemsi e-pastu <strong>par jebkuru aktivitāti</strong>.
+      normal_description: Pievienojoties jaunai grupai, tu saņemsi e-pastu par <strong>jauniem pavedieniem un priekšlikumiem</strong>.
+      quiet_description: Pievienojoties jaunai grupai, tu <strong>nesaņemsi e-pastus par aktivitātēm</strong>.
+    edit: Rediģēt
+    messages:
+      updated: E-pasta iestatījumi atjaunināti
+    learn_more: Uzzini vairāk par e-pasta iestatījumiem...
+  thread_preview:
+    replies_count: "%{count} atbildes"
+    items_count: "%{count} vienumi"
+    unread_count: "%{count} nelasīti"
+  dashboard_page:
+    dashboard: Pārskats
+    polls_to_vote_on: Aptaujas, kurās balsot
+    polls_to_vote_on_count: Aptaujas, kurās balsot (%{count})
+    no_polls_to_vote_on: Nav aptauju, kurās tev būtu jābalso
+    recent_polls: Nesenās aptaujas
+    current_polls: Aktuālās aptaujas
+    recent_discussions: Nesenās diskusijas
+    recent_threads: Nesenie pavedieni
+    no_groups:
+      show_all: Laipni lūdzam! Tu vēl neesi nevienas grupas dalībnieks.
+      show_muted: Tev nav pavedienu ar izslēgtu skaņu, jo neesi nevienas grupas dalībnieks.
+    no_threads:
+      show_all: Tev nav nesenu diskusiju.
+      show_proposals: Pašlaik nav aktīvu priekšlikumu.
+      show_muted: Tev nav pavedienu ar izslēgtu skaņu.
+    view_recent: Skatīt visas nesenās diskusijas?
+    mark_as_read: Atzīmēt kā lasītu
+    dismiss: Aizvērt
+    discussion_marked_as_read: Diskusija atzīmēta kā izlasīta
+    discussion_marked_as_unread: Diskusija atzīmēta kā nelasīta
+    explain_mute:
+      title: Nevienam pavedienam vēl nav izslēgta skaņa.
+      explanation_html: |
+        Skaņas izslēgšana ļauj paslēpt vai apklusināt pavedienus, kas tevi neinteresē.
+        Tas nozīmē, ka neredzēsi tos sadaļā <strong>Nesenie</strong> vai <strong>Nelasītie</strong> un nesaņemsi paziņojumus par aktivitātēm šajā pavedienā, piemēram, priekšlikumiem.
+        Paziņojumu saņemsi tikai tad, ja kāds tevi <strong>{'@'}pieminēs</strong>.
+      instructions: Lai izslēgtu skaņu pavedienam, novieto uz tā kursoru un noklikšķini uz skaņas izslēgšanas ikonas.
+      see_muted_html: Lai redzētu pavedienus ar izslēgtu skaņu, noklikšķini uz <strong>"Ar izslēgtu skaņu"</strong>. Skaņu vari ieslēgt atpakaļ, novietojot kursoru un noklikšķinot uz tās pašas ikonas.
+    filtering:
+      filter_threads: Filtrēt pavedienus
+      filter_threads_aria_label: Filtrēt pavedienus
+      dropdown_heading: Filtrēt pārskatu
+      all: Nesenās diskusijas
+      all_aria_label: Pašlaik tiek rādīti nesenie pavedieni
+      all_description: Skatīt nesenos pavedienus
+      proposals: Priekšlikumi
+      proposals_aria_label: Pašlaik tiek rādīti pavedieni ar aktīviem priekšlikumiem
+      proposals_description: Skatīt tikai pavedienus ar aktīviem priekšlikumiem
+      muted: Pavedieni ar izslēgtu skaņu
+      muted_aria_label: Pašlaik tiek rādīti pavedieni ar izslēgtu skaņu
+      muted_description: Skatīt tikai pavedienus ar izslēgtu skaņu
+    thread_preview:
+      you_voted: 'Tu nobalsoji: %{position}'
+    threads_from:
+      group: Pavedieni no
+      pinned: Piespraustie pavedieni
+      proposals: Pavedieni ar aktīviem lēmumiem
+      starred: Atzīmētie pavedieni
+      today: Šodien
+      yesterday: Vakar
+      thisweek: Šonedēļ
+      thismonth: Šomēnes
+      older: Vecāki par mēnesi
+  threads_page:
+    no_direct_discussions: Tev nav tiešo diskusiju
+    no_direct_discussions_title: Tev nav tiešo diskusiju
+    no_direct_discussions_helptext: Tiešās diskusijas ļauj sazināties ar citu lietotāju tieši, diskusijai nepiederot nevienai grupai.
+  inbox_page:
+    no_discussions: Lieliski! Visas diskusijas tavā iesūtnē ir izlasītas.
+    unread_threads: Nelasītie pavedieni
+    unread_discussions: Nelasītās diskusijas
+    view_more: Skatīt vairāk
+    recent_activity_notice: Tiek rādīti tikai pavedieni ar aktivitāti pēdējo 6 nedēļu laikā.
+    no_groups:
+      explanation: Tev nav nelasītu diskusiju, jo tu neesi nevienas grupas dalībnieks.
+      start: Sākt
+      or: vai
+      join_group: <a href="/explore">pievienojies</a> grupai, lai redzētu pavedienus.
+  discussion:
+    invite_only: Tikai ar ielūgumu
+    direct: Tiešs
+    max_threads_reached: |
+      <p>Tu esi izmantojis visus %{maxThreads} šai grupai pieejamos pavedienus.</p>
+      <p>Nākamais solis – <a href="%{upgradeUrl}" target="_blank">izvēlies plānu</a>, lai turpinātu sadarboties Loomio.</p>
+    subscription_canceled: |
+      <p>Tavs abonements nav aktīvs.</p>
+      <p>Lūdzu, <a href="%{upgradeUrl}" target="_blank">uzlabo plānu</a>, lai turpinātu lietot Loomio.</p>
+    activity: Aktivitāte
+    activity_placeholder: Vēl nav aktivitāšu!
+    load_previous: Ielādēt agrākas aktivitātes
+    started_by: Sāka <strong>%{name}</strong>
+    pin:
+      pinned: Diskusija piesprausta
+      unpinned: Diskusija atsprausta
+    volume:
+      mute_message: Diskusijas skaņa izslēgta
+      unmute_message: Diskusijas skaņa ieslēgta
+    locked:
+      unlocked: Pavediens atslēgts
+      locked: Pavediens slēgts
+  discussion_last_seen_by:
+    title: Redzēja
+    thread_engagement: Pavediena iesaiste
+    no_one: Neviens to vēl nav redzējis
+    disabled_anonymous_polls: Skatītāju vēsture ir atspējota, jo pavedienā ir anonīmas aptaujas
+  activity_card:
+    count_responses: "%{count} atbildes"
+    event_pinned: Pievienots diskusijas laika skalai
+    event_unpinned: Noņemts no diskusijas laika skalas
+    beginning: Sākums
+    end: Beigas
+    unread: Nelasīti (%{count})
+    latest: Jaunākie
+    context: Konteksts
+    chronological: Hronoloģiski
+    nested: Hierarhiski
+    attachment_display:
+      aria_label: 'Pievienotais fails:'
+      image_alt: Pievienotais attēls
+    n_previous: Ielādēt %{count} iepriekšējās atbildes
+    n_more: Ielādēt %{count} atbildes
+    add_comment: Pievienot komentāru
+    add_poll: Pievienot aptauju
+    add_outcome: Pievienot secinājumu
+    comment: Komentēt
+    facilitate: Vadīt
+    start_decision: Sākt lēmumu
+    start_a_vote: Sākt balsošanu
+  thread_group:
+    aria_label: Grupas nosaukums
+  discussion_context:
+    current_poll_type_banner: Pašreizējā %{pollType}
+    seen_by_count: Skatījuši %{count}
+    count_notified: Paziņots %{count}
+    start_a_vote: Sākt balsojumu
+  pin_discussion_modal:
+    helptext: Piespraustās diskusijas vienmēr parādās grupas diskusiju sarakstā.
+  thread_arrangement_form:
+    only_admins_can_add_attachments: Tikai administratori var pievienot pielikumus
+    edit: Rediģēt izkārtojumu
+    title: Pavediena izkārtojums
+    layout: Izkārtojums
+    for_everyone: Tas maina izkārtojumu visiem, ne tikai tev.
+    sorting: Vispirms vecākie vai jaunākie?
+    latest: Jaunākie
+    latest_description: Vispirms lasi jaunākos ierakstus
+    earliest: Vecākie
+    earliest_description: Vispirms izlasi vecākos komentārus, pirms skati jaunākos
+    replies: Kā rādīt atbildes?
+    items: Kā rādīt ierakstus
+    linear: Vienkāršs saraksts
+    nested: Ligzdots
+    timeline: Laika skala
+    timeline_description: Ieraksti to publicēšanas secībā
+    threaded: Pavedienos
+    threaded_description: Atbildes sagrupētas zem tā, uz ko tās atbild
+    linear_description: Ieraksti sakārtoti secīgi, viens aiz otra.
+    nested_once: Ligzdot atbildes — tikai pirmo līmeni
+    nested_once_description: Atkāpt atbildes zem sākotnējā komentāra
+    nested_twice: Divi ligzdotu atbilžu līmeņi
+    nested_twice_description: Atkāpt atbildes ne vairāk kā divas reizes.
+    changing_nesting_is_slow: Ligzdošanas izmaiņu apstrāde var aizņemt pāris minūtes.
+    allow_concurrent_polls: Atļaut vienlaicīgas aptaujas
+    allow_multiple_polls: Atļaut vairākas aptaujas vienlaikus
+    only_one_poll_at_a_time: Tikai viena aptauja vienlaikus
+    allow_concurrent_polls_description: Atļaut vienlaikus būt atvērtām vairāk nekā vienai aptaujai
+    allow_comments: Atļaut komentārus
+    allow_comments_description: Atļaut dalībniekiem pievienot komentārus šajā pavedienā
+    comment_length_max: Komentāra garuma ierobežojums
+    comment_length_max_help: Atstāj tukšu, lai nebūtu ierobežojuma
+    comment_length_max_description: Veicini kodolīgus komentārus, nosakot maksimālo garumu
+    comment_length_max_hint: Maksimālais rakstzīmju skaits komentārā. Atstāj tukšu, lai nebūtu ierobežojuma.
+    allow_reactions: Atļaut reakcijas
+    allow_reactions_description: Atļaut dalībniekiem pievienot emocijzīmju reakcijas
+    topic_settings: Tēmas iestatījumi
+    thread_settings: Pavediena iestatījumi
+  delete_discussion_form:
+    body: Vai tiešām vēlies dzēst šo pavedienu?
+    body_with_deletion: Šis pavediens tiks nekavējoties noņemts no skata un neatgriezeniski dzēsts pēc %{days} dienām.
+    body_reversible: Šis pavediens tiks nekavējoties noņemts no skata. Tā dati netiek automātiski neatgriezeniski dzēsti, un vietnes administrators var tos atjaunot.
+    discussion_deleted: Diskusija dzēsta
+    deleted_after_grace_period: Pavediens noņemts. Tas tiks neatgriezeniski dzēsts pēc %{days} dienām
+    removed: Pavediens noņemts. Tā dati netiek automātiski neatgriezeniski dzēsti, un vietnes administrators var tos atjaunot
+  move_discussion_form:
+    title: Pārvietot diskusiju uz citu grupu
+    body: Mērķa grupa
+    confirm: Pārvietot diskusiju
+    confirm_change_to_private: "%{groupName} ir atvērta grupa. Ja turpināsi, šī diskusija būs publiska."
+    move_thread_title: Pārvietot pavedienu
+    members_losing_access: 'Cilvēki, kuri zaudētu atļauju piedalīties: %{count}'
+    keep_members_as_guests: Paturēt šos cilvēkus kā šī pavediena viesus
+    guest_access_unavailable: Šai pārvietošanai nevar piešķirt viesa piekļuvi
+    access_preview_error: Neizdevās pārbaudīt, kuri zaudētu atļauju piedalīties
+    destination: Mērķis
+    direct_thread: Tiešais pavediens
+    direct_thread_hint: Ikviens, kurš ir piedalījies, saglabās piekļuvi. Tu un pavediena autors būsiet pavediena administratori.
+    direct_thread_anonymous_poll: Pavedienus ar anonīmām aptaujām nevar pārvērst par tiešajiem pavedieniem, jo tas varētu atklāt, kas balsoja
+    messages:
+      success: Diskusija pārvietota uz %{name}
+  delete_comment_dialog:
+    title: Dzēst komentāru
+    question: Šis komentārs tiks neatgriezeniski dzēsts. Ja turpināsi, to nevarēs atjaunot.
+  contact_message_form:
+    alt_title: Sazināties ar Loomio atbalstu
+    need_message: Lūdzu, ievadi ziņojumu, lai varam tev palīdzēt :-)
+    respond_asap: Nosūti ziņojumu Loomio komandai, un mēs atbildēsim, tiklīdz varēsim.
+    happy_to_help_with: Labprāt palīdzēsim ar pārdošanas jautājumiem, atbalsta pieprasījumiem, funkciju ierosinājumiem, kļūdu ziņojumiem vai citām problēmām.
+    title: Sveiki! Kā varam palīdzēt?
+    contact_us_email: 'Vari arī rakstīt mums e-pastā: <a href="mailto:%{email}">%{email}</a>'
+    contact_us: Sazināties ar mums
+    name_label: Tavs vārds
+    name_placeholder: Ievadi savu vārdu...
+    subject_label: Temats
+    subject_placeholder: Piem., problēmas ar pierakstīšanos vai funkcijas ierosinājums
+    email_label: Tava e-pasta adrese
+    email_placeholder: Ievadi savu e-pasta adresi...
+    message_label: Tavs ziņojums
+    message_placeholder: Ja lūdz atbalstu, lūdzu, sniedz pēc iespējas vairāk informācijas.
+    send_message: Sūtīt ziņojumu
+    new_contact_message: Paldies, ka sazinājies; drīz tev atbildēsim!
+    consent_message: |
+      Sazinoties ar mums, tu piekrīti, ka mūsu darbinieki nepieciešamības gadījumā piekļūst tavam kontam. <br />
+      Mūsu atbalsta komanda runā angliski un nepieciešamības gadījumā iztulkos tavu ziņojumu ar Google Translate. <br />
+      Mēs cenšamies atbildēt uz visiem ziņojumiem 24 stundu laikā.
+    success: Paldies par ziņojumu, %{name}. Drīz tev atbildēsim.
+    success_via_email: Paldies par ziņojumu, %{name}. Atbildēsim pa e-pastu 24 stundu laikā.
+  explore_page:
+    header: Izpēti grupas
+    search_placeholder: Meklēt publiskas grupas
+    single_search_result: 1 publiska grupa, kas atbilst <strong>%{searchTerm}:</strong>
+    multiple_search_results: "%{resultCount} publiskas grupas, kas atbilst <strong>%{searchTerm}:</strong>"
+    no_results_found: "<strong>Nevari atrast meklēto grupu?</strong> Ja grupas privātums ir iestatīts kā 'slepena', tā šeit neparādīsies."
+    order_by: Kārtot pēc
+    most_members: Visvairāk dalībnieku
+    least_members: Vismazāk dalībnieku
+    newest: Jaunākās
+    oldest: Vecākās
+  global:
+    messages:
+      app_update: Ir izlaista jauna Loomio versija. Lūdzu, pārlādē lapu.
+      reload: Pārlādēt
+  poll_receipts_page:
+    no_receipts: Šī anonīmā aptauja tika slēgta pirms pārbaudes funkcijas ieviešanas, tāpēc pārbaude nav iespējama.
+    participation_records_explanation: Šeit redzams, kuram bija tiesības balsot un vai viņš balsoja. Šeit nav redzams, kā kāds balsoja.
+    participation_status_requires_min_votes: Šeit redzams, kuram bija tiesības balsot. Tas, vai katrs cilvēks balsoja, tiek rādīts tikai tad, kad nobalsojuši vismaz %{count} cilvēki.
+    see_votes_if_quorum_reached: Ja aptauja ir slēgta un kvorums ir sasniegts, redzēsi, kas balsoja
+    voter_name: Vārds
+    voter_email: E-pasts
+    email_addresses_only_for_group_admins: E-pasta adreses redz tikai grupas administratori
+    vote_cast: Balss nodota
+    voted: Balsojis
+    not_voted: Nav balsojis
+    member_since: Dalībnieks kopš
+    invited_by: Uzaicināja
+    invited_on: Uzaicināts
+  decision_tools_card:
+    choose_type: Izvēlies aptaujas veidu
+    title: Vadīt
+    recommended: Ieteicams
+    question_title: Jautājumu kārta
+    advice_title: Padoms
+    consent_title: Piekrišana
+    consensus_title: Konsenss
+    proposal_title: Priekšlikums
+    count_title: Pieteikšanās
+    check_title: Noskaņojuma pārbaude
+    poll_title: Aptauja
+    meeting: Tikšanās
+    score_title: Vērtēšanas aptauja
+    dot_vote_title: Punktu sadale
+    meeting_title: Laika aptauja
+    ranked_choice_title: Sarindošana
+    stv_title: STV vēlēšanas
+    majority_title: Vairākums
+    gradients_of_agreement_title: Piekrišanas pakāpes
+  poll_option_form:
+    thumb_up: Īkšķis uz augšu
+    thumb_down: Īkšķis uz leju
+    thumb_sideways: Īkšķis uz sāniem
+    hand_up: Pacelta roka
+    edit_option: Rediģēt variantu
+    option_name: Varianta nosaukums
+    option_name_hint: Īss šī varianta nosaukums
+    option_name_validation: Labāk izvēlēties īsu nosaukumu un detaļas ierakstīt laukā 'Nozīme'
+    icon: Ikona
+    meaning: Nozīme
+    please_select_an_icon: Lūdzu, izvēlies ikonu
+    meaning_hint: Viens vai divi teikumi, kas skaidro šī varianta nozīmi. Neobligāti
+    prompt: Pamatojuma jautājums
+    prompt_hint: Jautājums, kas mudina balsotājus dalīties ar pamatojumu vai pārdomāt savu nostāju. Neobligāti
+    of: 'no'
+    at_least: Vismaz
+    no_more_than: Ne vairāk kā
+    vote_share_requirement: Balsu īpatsvara prasība
+    for_the_proposal_to_pass: Lai priekšlikums tiktu pieņemts, šim variantam jāsaņem…
+    for_the_poll_to_be_valid: Lai %{poll_type} būtu spēkā, šim variantam jāsaņem…
+    votes_cast: Nodotās balsis
+    points_cast: Nodotie punkti
+    eligible_voters: Balsstiesīgie balsotāji
+    eligible_vote_weight: Balsstiesīgais balss svars
+    vote_weight_cast: Nodotais balss svars
+    name_gte_eligible_vote_weight: "%{name} nepieciešams vismaz %{percent}% no balsstiesīgā balss svara"
+    name_lte_eligible_vote_weight: "%{name} nedrīkst pārsniegt %{percent}% no balsstiesīgā balss svara"
+    name_gte_vote_weight_cast: "%{name} nepieciešams vismaz %{percent}% no nodotā balss svara"
+    name_lte_vote_weight_cast: "%{name} nedrīkst pārsniegt %{percent}% no nodotā balss svara"
+    total_assigned_vote_weight: Kopējais piešķirtais balss svars
+    weighted_votes_cast: Nodotās svērtās balsis
+    name_gte_assigned_vote_weight: "%{name}: nepieciešami vismaz %{percent}% no kopējā piešķirtā balss svara"
+    name_lte_assigned_vote_weight: "%{name}: nedrīkst pārsniegt %{percent}% no kopējā piešķirtā balss svara"
+    name_gte_weighted_votes_cast: "%{name}: nepieciešami vismaz %{percent}% no nodotajām svērtajām balsīm"
+    name_lte_weighted_votes_cast: "%{name}: nedrīkst pārsniegt %{percent}% no nodotajām svērtajām balsīm"
+    gte_score_percent: Nepieciešami vismaz %{percent}% no nodotajām balsīm
+    gte_voter_percent: Nepieciešami vismaz %{percent}% no balsstiesīgajiem balsotājiem
+    lte_score_percent: Nedrīkst pārsniegt %{percent}% no nodotajām balsīm
+    lte_voter_percent: Nedrīkst pārsniegt %{percent}% no balsstiesīgajiem balsotājiem
+    name_gte_score_percent: "%{name}: nepieciešami vismaz %{percent}% no nodotajām balsīm"
+    name_gte_voter_percent: "%{name}: nepieciešami vismaz %{percent}% no balsstiesīgajiem balsotājiem"
+    name_lte_score_percent: "%{name}: nedrīkst pārsniegt %{percent}% no nodotajām balsīm"
+    name_lte_voter_percent: "%{name}: nedrīkst pārsniegt %{percent}% no balsstiesīgajiem balsotājiem"
+  poll_common:
+    weighted_votes: Svērtās balsis
+    weighted_points: Svērtie punkti
+    pct_of_weighted_votes: "% no svērtajām balsīm"
+    pct_of_eligible_vote_weight: "% no balsstiesīgā balss svara"
+    pct_of_vote_weight_cast: "% no nodotā balss svara"
+    pct_of_assigned_vote_weight: "% no piešķirtā balss svara"
+    pct_of_weighted_points: "% no svērtajiem punktiem"
+    weighted_mean: Svērtais vidējais
+    your_vote_is_requested: Lūdzam tavu balsi
+    superseded: Aizstāts
+    outdated: Novecojis
+    need_help_with_templates: Vajag palīdzību savu lēmumu veidņu izveidē?
+    categorize_poll_templates: Kategorizēt aptauju veidnes
+    show_all_templates_in_one_list: Rādīt visas veidnes vienā sarakstā
+    advice_process: Padoma process
+    consent_process: Piekrišanas process
+    consensus_process: Konsensa process
+    question_round: Jautājumu kārta
+    edit_template: Rediģēt veidni
+    proposal: Priekšlikums
+    run_process: Uzsākt procesu
+    proposal_templates: Priekšlikumu veidnes
+    custom: Pielāgots
+    custom_process: Pielāgots process
+    custom_poll: Pielāgota aptauja
+    delete_poll: Dzēst aptauju
+    export_blt: Eksportēt biļetenus (BLT)
+    select_count_options: Izvēlies %{count} variantus
+    select_minimum_to_maximum_options: Izvēlies no %{minimum} līdz %{maximum} variantiem
+    write_your_response: Uzraksti savu atbildi
+    rank_at_least_one_candidate: Sarindo vismaz vienu kandidātu
+    check_scores: Pārbaudi vērtējumus
+    check_allocation: Pārbaudi punktu sadalījumu
+    reduce_allocation_by_points: Samazini sadalījumu par %{count} punktu | Samazini sadalījumu par %{count} punktiem
+    custom_poll_types: Pielāgoti aptauju veidi
+    hidden_poll_templates: Paslēptas aptauju veidnes
+    these_are_templates: Šīs ir tavas grupas priekšlikumu un aptauju veidnes.
+    example_templates: Veidņu piemēri
+    example_poll_templates: Aptauju veidņu piemēri
+    browse_example_templates: Pārlūkot veidņu piemērus
+    browse_example_templates_hint: Izveido jaunu aptaujas veidni no nulles vai sāc ar piemēru.
+    browse_example_use_hint: Noklikšķini uz veidnes nosaukuma, lai <b>sāktu aptauju</b>.
+    browse_example_fork_hint: "<b>Noklikšķini uz atzarošanas ikonas</b>, lai izveidotu jaunu aptaujas veidni, izmantojot piemēru kā pamatu."
+    browse_example_make_a_copy_hint: "<b>Noklikšķini uz kopēšanas ikonas</b>, lai izveidotu jaunu aptaujas veidni, izmantojot piemēru kā pamatu"
+    browse_unsure_help: Nezini, kā izmantot aptauju veidnes?
+    all_templates_hidden: Visas veidnes ir paslēptas
+    new_poll_template_title: Jauna aptaujas veidne
+    new_template_from_blank: Jauna tukša veidne
+    new_template_from_blank_subtitle: Izveido jaunu veidni, kas piemērota procesam tavā organizācijā
+    blank: Jauna
+    blank_subtitle: Izveido jaunu aptaujas veidni konkrētam procesam
+    poll_template: Aptaujas veidne
+    poll_template_saved: Aptaujas veidne saglabāta
+    reuse_voting_options_and_settings: Veidnes ļauj ikvienam tavā grupā atkārtoti izmantot balsošanas variantus, skaidrojumus un iestatījumus. Pirms saglabāšanas pārskati piemēra saturu, tad izvēlies veidni, sākot jaunu aptauju
+    poll_templates: Aptauju veidnes
+    start_a_poll: Sākt aptauju
+    poll_types: Aptauju veidi
+    new_proposal_template: Jauna priekšlikuma veidne
+    edit_proposal_template: Rediģēt priekšlikuma veidni
+    new_poll_template: Jauna aptaujas veidne
+    edit_poll_template: Rediģēt aptaujas veidni
+    new_poll_type: Jauns aptaujas veids
+    edit_poll_type: Rediģēt aptaujas veidu
+    new_custom_poll: Jauna pielāgota aptauja
+    edit_custom_poll: Rediģēt pielāgotu aptauju
+    create_a_custom_poll_type: Izveido jaunu aptaujas veidu ar pielāgotu terminoloģiju un iestatījumiem
+    create_a_custom_process: Izveido jaunu procesu ar savu terminoloģiju un variantiem
+    create_a_custom_poll: Izveidot aptauju ar pielāgotu terminoloģiju un iestatījumiem
+    decision: Lēmums
+    decision_templates: Lēmumu veidnes
+    remove_your_vote: Noņemt savu balsi
+    remove_your_response: Noņemt savu atbildi
+    status: Statuss
+    vote_now: Balsot tagad
+    review_due: Jāpārskata
+    have_your_say: Izsaki savu viedokli
+    you_voted: Tu nobalsoji
+    your_response: Tava atbilde
+    change_your_response: Rediģēt atbildi
+    please_vote: Lūdzu, balso
+    reason: Pamatojums
+    response: Atbilde
+    reason_placeholder: Īsi paskaidro, kāpēc balsoji tieši tā, un nospied 'Iesniegt balsi'
+    message: Ziņojums
+    results: Rezultāti
+    view_all_votes: Skatīt visas balsis
+    view_votes: Skatīt balsis
+    current_results: Pašreizējie rezultāti
+    responses: Atbildes
+    close_poll_type: Slēgt %{pollType}
+    close_early: Slēgt priekšlaicīgi
+    totals: Kopā
+    participate: Piedalīties
+    vote: Balsot
+    votes: Balsis
+    update_outcome: Atjaunināt secinājumu
+    outcome: Secinājums
+    outcomes: Secinājumi
+    statement: Paziņojums
+    change_your_stance: Rediģēt atbildi
+    load_more: Ielādēt vairāk
+    details: Detaļas
+    participant_name: Tavs vārds
+    participant_email: E-pasta adrese
+    submit_vote: Iesniegt balsi
+    submit_response: Iesniegt atbildi
+    update_vote: Atjaunināt balsi
+    update_response: Atjaunināt atbildi
+    share_poll: Kopīgot aptauju
+    share_proposal: Kopīgot priekšlikumu
+    share_count: Kopīgot pārbaudi
+    start_poll: Sākt lēmumu
+    publish_poll: Kopīgot aptauju
+    share_outcome: Kopīgot secinājumu
+    post_outcome: Publicēt secinājumu
+    view_all: Skatīt visu
+    save_changes: Saglabāt
+    change_vote: Mainīt savu balsi
+    change_response: Mainīt savu atbildi
+    max_score: Maksimālais punktu skaits
+    min_score: Minimālais punktu skaits
+    too_long: Pārāk garš
+    edit_warning: Rediģēšana ir ieteicama tikai nelielām izmaiņām vai pareizrakstības kļūdu labošanai. Būtiskām izmaiņām slēdz šo %{pollType} un sāc jaunu.
+    no_voting: Tikai diskusijai, balsošana atspējota
+  poll_common_attachment_form:
+    label: Pielikumi
+  poll_common_add_option:
+    button:
+      add_option: Pievienot vēl vienu variantu
+    modal:
+      title: Pievienot variantu
+    form:
+      add_options: Pievienot variantus
+      options_added: Pievienoti jauni varianti
+  poll_common_card:
+    show_results: Rādīt rezultātus
+    hide_results: Slēpt rezultātus
+    do_not_hide_results: Neslēpt rezultātus
+    until_vote: Līdz balss nodošanai
+    until_you_vote: Līdz tu nobalso
+    until_poll_type_closed: Līdz %{pollType} slēgšanai
+    until_voting_is_closed: Līdz balsošanas slēgšanai
+    deleted: Šī aptauja ir dzēsta
+  discussions_panel:
+    all: Visi
+    unread: Nelasīti (%{count})
+    locked: Aizslēgti
+    unlocked: Atslēgti
+    include_subgroups_mine: "%{name} un manas apakšgrupas"
+    include_subgroups_all: "%{name} un visas apakšgrupas"
+    no_results_found: Nav rezultātu vaicājumam "%{search}"
+    no_threads_found_that_match_your_query_or_filters: Nav atrasts neviens pavediens, kas atbilst tavam vaicājumam vai filtriem
+    no_threads_found_that_match_your_filters: Nav atrasts neviens pavediens, kas atbilst taviem filtriem
+    welcome_to_your_new_group: Laipni lūgts tavā jaunajā Loomio grupā!
+    lets_start_a_discussion: Sāksim diskusiju. Noklikšķini uz "Jauna diskusija", lai turpinātu.
+    new_discussion: Jauna diskusija
+    new_thread: Jauns pavediens
+  members_panel:
+    edit_vote_weights: Rediģēt balsu svarus
+    vote_weights_are_defaults: Šie noklusējuma balsu svari attiecas uz jaunām balsīm. Izmaiņas šeit neietekmē jau piešķirtos balsu svarus.
+    email_rejected: E-pasts noraidīts
+    email_rejected_meaning: Uz šo adresi nosūtītais e-pasts tika atgriezts vai atzīmēts kā mēstule. Uz šo adresi e-pasti vairs netiks sūtīti.
+    bot: Bots
+    no_results: Dalībnieki nav atrasti
+    everyone: Visi
+    all: Visi
+    sort: Kārtot
+    order_label: Secība
+    order_by_name: Vārds
+    order_by_created: Vecākie
+    show_users_in_subgroups: Rādīt arī lietotājus apakšgrupās
+    order_by_created_desc: Jaunākie
+    order_by_admin_desc: Administratori
+    delegates: Delegāti
+    loaded_of_total: "%{loaded} no %{total}"
+    topics_loaded_of_total: "%{loaded} no %{total}"
+    view_requests: Skatīt pieprasījumus
+    header_name: Vārds
+    header_username: Lietotājvārds
+    header_role: Loma
+    header_invited_by: Ielūdza
+    header_invited: Ielūgts
+    header_actions: Darbības
+    directory: Saraksts
+    invitations: Ielūgumi
+    requests: Pieprasījumi
+    admin: Administrators
+    delegate: Delegāts
+    delegate_popover: Delegāts ir grupas dalībnieks ar balsstiesībām
+    guest: Viesis
+    sharable_link: Koplietojama saite
+    last_seen: Pēdējo reizi redzēts %{date}
+    invited_by_name: Ielūdza %{name}
+    accepted: Dalībnieki
+  polls_panel:
+    new_poll: Jauna aptauja
+    any_type: Visi veidi
+    any_status: Jebkurš statuss
+    all: Visas
+    open: Atvērtas
+    closed: Slēgtas
+    need_vote: Jābalso
+    no_polls: Aptaujas nav atrastas
+  group_files_panel:
+    no_files: Faili nav atrasti
+    filename: Faila nosaukums
+    uploaded_by: Augšupielādēja
+    uploaded_at: Augšupielādēts
+    delete_confirmation: 'Vai tiešām vēlies dzēst šo pielikumu? Tas tiks noņemts no visiem saistītajiem komentāriem un pavedieniem. Šo darbību nevar atsaukt.
+
+      '
+  subgroups_panel:
+    search_subgroups_of_name: Meklēt %{name} apakšgrupas
+    group_without_subgroups: "%{name} bez apakšgrupām"
+    need_a_space_for_your_team: Vajadzīga atsevišķa vieta tavai komandai?
+    explainer: |
+      Apakšgrupas ir privātas vietas, kur komandas tavā organizācijā var rīkot diskusijas un pieņemt lēmumus.
+      Saturs apakšgrupās ir privāts no pārējās organizācijas. Apakšgrupu piemēri: Valde, Darbinieku atlases lēmumi vai Projekta komanda
+    upgrade: 'Lai izveidotu apakšgrupu, <a class="text-decoration-underline" href="%{url}" target="_blank">jaunini savu Loomio abonementu.</a> '
+  poll_common_action_panel:
+    votes_have_different_weights: Balsīm šajā aptaujā ir atšķirīgs svars, tāpēc dažām ir lielāka nozīme nekā citām.
+    from_the_group: No grupas
+    default_templates: Noklusējuma veidnes
+    default_template: Noklusējuma veidne
+    custom_template: Pielāgota veidne
+    default_poll_types: Noklusējuma aptauju veidi
+    suggested_templates: Ieteiktās veidnes
+    group_templates: Grupas veidnes
+    basic_templates: Pamata veidnes
+    anonymous: Balsis ir anonīmas
+    anonymous_votes_are_stored_separately_from_voter_identities: Anonīmās balsis tiek glabātas atsevišķi no balsotāju identitātes. Rezultāti parādās pēc balsošanas slēgšanas
+    anonymous_voting_participant_notice: Balsošana ir anonīma. Pēc balss iesniegšanas to nevar pārskatīt vai mainīt. Rezultāti nebūs pieejami, kamēr balsošana nebūs slēgta.
+    legacy_vote_reasons: Vecā formāta balss pamatojumi
+    legacy_vote_reasons_description: Pamatojumi no balsīm, kas nodotas vecajā anonīmās balsošanas formātā, tiek rādīti kā vienkāršs teksts
+    anonymous_vote_cannot_be_changed: Pēc balss iesniegšanas to nevar pārskatīt vai mainīt
+    anonymous_vote_recorded: Tava balss ir reģistrēta
+    results_hidden_until_closed: Rezultāti tiks parādīti pēc balsošanas slēgšanas
+    results_hidden_until_vote: Rezultāti tiks parādīti pēc tam, kad nobalsosi
+    unable_to_vote: 'Tu neesi uzaicināts balsot par šo: %{poll_type}'
+    draft_mode: Balsošana atspējota. Balsošana vēl nav atvērta.
+    voting_opens_at: Balsošana (%{poll_type}) tiks atvērta %{time}
+    for_this_proposal_to_pass: 'Lai šis priekšlikums tiktu pieņemts:'
+    for_this_poll_type_to_be_valid: 'Lai %{poll_type} būtu spēkā:'
+  poll_common_collapsed:
+    by_who: 'autors: %{name}'
+  poll_common_calendar_invite:
+    calendar_invite: Pievienot šim secinājumam kalendāra ielūgumu
+    poll_option_id: Tikšanās laiks
+    helptext_on: Lietotāji varēs pievienot šo tikšanos savam kalendāram
+    helptext_off: Tikšanās ielūgums netiks nosūtīts
+    event_duration: Ilgums
+    event_summary: Tikšanās nosaukums
+    event_summary_placeholder: Kā tu vēlies nosaukt šo tikšanos?
+    event_description: Tikšanās apraksts
+    event_description_placeholder: Kāda ir šīs tikšanās darba kārtība?
+    location: Vieta
+    location_placeholder: Kur notiks šī tikšanās?
+  poll_common_settings:
+    who_can_vote: Kas var balsot?
+    short_reason_can_be_helpful: Īsus balsojuma pamatojumus ir vieglāk saprast. Kodolīgu pamatojumu apkopojums ir lielisks palīgs lēmuma pieņemšanā.
+    specified_voters_only_true: Tikai ielūgtie cilvēki
+    selected_people_only: Tikai izvēlētie cilvēki
+    specified_voters_only_false_group: Ikviens grupā
+    specified_voters_only_false_discussion: Ikviens pavedienā
+    invite_people_next: Varēsi izvēlēties, ko ielūgt balsot, tiklīdz sāksi %{poll_type}
+    show_none_of_the_above: Iekļaut variantu "Neviens no iepriekšminētajiem"
+    shuffle_options: Sajaukt variantus
+    show_options_in_random_order: Rādīt variantus nejaušā secībā
+    reduce_bias_by_showing_options_in_random_order: Samazini neobjektivitāti, rādot variantus nejaušā secībā.
+    multiple_choice:
+      title: Vairāku variantu izvēle
+      helptext_on: Ja atzīmēts, dalībnieki varēs izvēlēties vairākus variantus.
+    anyone_can_participate:
+      title: Ikviens ar saiti var piedalīties
+      helptext_on: Ja atzīmēts, ikviens, kam ir saite uz aptauju, var piedalīties.
+    notify_on_closing_soon:
+      voting_closes_too_soon: Tā kā balsošana tiks slēgta 24 stundu laikā, atgādinājumi par drīzu slēgšanu netiks sūtīti.
+      closes_too_soon: Tā kā %{pollType} tiks slēgta 24 stundu laikā, atgādinājumi par drīzu slēgšanu netiks sūtīti.
+      title: 24 stundas pirms %{pollType} slēgšanas nosūtīt atgādinājumu
+      voting_title: 24 stundas pirms balsošanas slēgšanas nosūtīt atgādinājumu
+      nobody: Nevienam
+      author: Autoram (man)
+      people_who_have_not_voted: Tiem, kuri nav balsojuši
+      voters: Visiem balsotājiem
+    notify_on_participate:
+      title: Paziņot man, kad cilvēki piedalās
+      helptext_on: Ja atzīmēts, tu saņemsi paziņojumu ikreiz, kad kāds piedalās.
+    anonymous:
+      title: Anonīmi balsotāji
+      helptext_on: Ja atzīmēts, pie katras atbildes netiks rādīta informācija par dalībnieku.
+    can_respond_maybe:
+      title: Balsotāji var atbildēt "ja nepieciešams"
+    allow_long_reason:
+      title: Atļaut balss pamatojumu garāku par 500 rakstzīmēm
+    hide_results_until_closed:
+      title: Slēpt rezultātus līdz slēgšanai
+      helptext_on: Nerādīt, kā citi balsojuši, līdz aptauja tiek slēgta
+  poll_common_close_form:
+    title: Slēgt %{poll_type} tagad?
+    helptext: Vai tiešām vēlies slēgt šo %{poll_type} priekšlaicīgi un dalīties ar secinājumu?
+    close_poll_type: Slēgt %{poll_type}
+    poll_type_closed: "%{poll_type} slēgta"
+  poll_common_reopen_form:
+    title: Atvērt %{poll_type} no jauna
+    helptext: Atver %{poll_type} no jauna, ja cilvēkiem vajag vairāk laika dalībai
+    success: "%{poll_type} atvērta no jauna"
+  poll_common_move_form:
+    title: Pārvietot %{poll_type}
+    success: "%{poll_type} pārvietota uz %{group}"
+  poll_common_wip_field:
+    voting_enabled: Balsošana ieslēgta
+    enable_voting: Ieslēgt balsošanu
+    title: Izslēgt balsošanu
+    past_tense: Balsošana izslēgta
+    draft_mode: Melnraksta režīms
+    disable_voting_during_development: Šī %{poll_type} vēl nav gatava balsošanai
+    helptext: Šī %{poll_type} vēl ir izstrādē. Balsošanu varēsi ieslēgt vēlāk.
+    voting_open: Balsošana atvērta
+    this_is_ready_for_voting: šī %{poll_type} ir gatava balsošanai
+  poll_common_closing_at_field:
+    closing: Slēgšana
+    no_closing_date: Nav beigu datuma
+    closing_date: Beigu datums
+    closing_hour: Beigu laiks
+    invalid_date: Nederīgs datums
+  poll_common_opening_at_field:
+    voting_opens_immediately: Balsošana sākas uzreiz
+    opening_date: Sākuma datums
+    opening_hour: Sākuma laiks
+    scheduled_hint: Aptauja būs redzama, bet balsot varēs tikai no sākuma laika.
+    draft_hint: Šī aptauja tiks saglabāta kā melnraksts. Kad būsi gatavs sākt balsošanu, iestati sākuma datumu vai atzīmē "Balsošana sākas uzreiz".
+  poll_card:
+    poll_type_by_name: "%{poll_type} — %{name}"
+    started_by: Uzsāka %{name}
+  poll_common_votes_panel:
+    all_voters: Visi balsotāji
+    vote_weight_column: Balss svars
+    stance: Balss
+    participation_records_restricted: Dalībnieku sarakstu varēsi redzēt pēc balsošanas slēgšanas
+    vote_removed: Balss noņemta
+    reason_redacted: Pamatojums dzēsts
+    redact_reason_title: Dzēst balss pamatojumu?
+    redact_reason_helptext: Pamatojuma teksts un pielikumi tiks paslēpti, bet balss paliks rezultātos
+    redact_reason_confirm: Paslēpt pamatojumu
+    redact_reason_success: Balss pamatojums paslēpts
+    unredact_reason_title: Atjaunot balss pamatojumu?
+    unredact_reason_helptext: Pamatojuma teksts un pielikumi atkal būs redzami
+    unredact_reason_confirm: Atjaunot pamatojumu
+    unredact_reason_success: Balss pamatojums atjaunots
+    newest_first: Jaunākās vispirms
+    oldest_first: Vecākās vispirms
+    priority_first: Piekrītu vispirms
+    priority_last: Bloķēju vispirms
+    no_votes_yet: Vēl nav nevienas balss.
+    change_results_order: Mainīt rezultātu secību
+    name_or_username: Vārds vai lietotājvārds
+    vote_weight: Balss svars %{weight}
+  poll_common_details_meta:
+    opened: Atvērts
+    opens: Atveras
+    closed: Slēgts
+    closes: Tiks slēgts
+    opened_at: Atvērts
+    opening_at: Tiks atvērts
+    closed_at: Slēgts
+    closing_at: Tiks slēgts
+  poll_common_set_outcome_panel:
+    enter_an_outcome: Ievadi secinājumu
+    poll_type: Šis %{poll_type} ir slēgts. Izvērtē rezultātus un dalies ar secinājumu, lai citi zinātu, kas notiks tālāk.
+  poll_common_outcome_form:
+    review_due_in_days: Pēc cik dienām pārskatīt lēmumu?
+    review_due_in_days_hint: Dienu skaits līdz lēmuma pārskatīšanai (neobligāti).
+    review_date: Pārskatīšanas datums
+    review_date_hint: Iestati lēmuma pārskatīšanas datumu (neobligāti)
+    who_to_notify: Kam paziņot par šo secinājumu? (neobligāti)
+    outcome_statement_template: Secinājuma veidne
+    new_title: Dalīties ar secinājumu
+    update_title: Atjaunināt secinājumu
+    outcome_created: Secinājums izveidots
+    outcome_updated: Secinājums atjaunināts
+    statement_placeholder: Apkopo atbildes un paskaidro, kas notiks tālāk.
+    statement_template_hint: Norādi veidni lēmuma secinājuma rakstīšanai. (neobligāti)
+    statement_template_placeholder: Paldies par dalību! Kvorums ir sasniegts, un mums ir atbalsts turpināt.
+    you_will_be_notified: Pārskatīšanas datumā tu saņemsi paziņojumu.
+    submit: Dalīties ar secinājumu
+  poll_common_outcome_panel:
+    authored_by: 'Autors: %{name}'
+  poll_common_delete_modal:
+    question: Vai tiešām vēlies šo dzēst?
+    title: Dzēst %{pollType}
+    success: Veiksmīgi dzēsts
+  poll_common_form:
+    voters: Balsotāji
+    find_or_invite_voters: Atrast vai uzaicināt balsotājus
+    manage_voters: Pārvaldīt balsotājus
+    remove_voter: Noņemt balsotāju
+    remove_voter_named: Noņemt %{name} no aptaujas
+    remove_voter_and_any_vote_confirmation: Noņemt %{name} no šīs aptaujas? Tas noņems arī atdoto balsi.
+    voter_page_count: "%{first}–%{last} no %{total}"
+    weighted_voting: Svērtā balsošana
+    weighted_voting_is_not_available_with_anonymous_voting: Svērtā balsošana nav pieejama kopā ar anonīmo balsošanu
+    give_voters_different_vote_weights: Piešķir balsotājiem dažādu balss svaru. Rezultāti rāda gan parasto, gan svērto kopsummu.
+    use_weighted_voting: Izmantot svērto balsošanu
+    weighted_voting_off_warning: Izslēdzot svērto balsošanu, katras balss svars tiek iestatīts uz 1. Visas šajā aptaujā veiktās balss svara izmaiņas tiks zaudētas.
+    issued_vote_weights_will_change: Jau piešķirtie balss svari mainīsies.
+    weighted_voting_on_group: Ieslēdzot svērto balsošanu, tiek nokopēts katra dalībnieka noklusējuma balss svars. Pārējie balsotāji saņem balss svaru 1.
+    weighted_voting_on_direct: Ieslēdzot svērto balsošanu, katras balss svars tiek iestatīts uz 1
+    vote_weight_for: 'Balss svars: %{name}'
+    edit_vote_weight: Rediģēt balss svaru
+    edit_vote_weight_for: 'Rediģēt balss svaru: %{name} (pašlaik %{weight})'
+    save_vote_weights: Saglabāt balss svarus
+    vote_weights_updated: Balss svari atjaunināti
+    weight_for_all: Balss svars visiem
+    set_all_vote_weights: Iestatīt visus balss svarus
+    set_all_vote_weights_title: Iestatīt visus balss svarus
+    set_all_vote_weights_search_note: Tas maina visu aptaujas balsotāju balss svarus, tostarp tos, kas nav meklēšanas rezultātos
+    set_all: Iestatīt visiem
+    set_each_member_default_vote_weight: Iestatīt katra dalībnieka noklusējuma balss svaru
+    set_all_vote_weights_the_same: Iestatīt visiem vienādu balss svaru
+    member_vote_weights_hint: Balsotāji bez pašreizējas dalības grupā saņem balss svaru 1
+    anonymous_votes_are_stored_separately_from_voter_identities_description: Anonīmās balsis tiek glabātas atsevišķi no balsotāju identitātes. Rezultāti parādās pēc balsošanas slēgšanas. Balsotāji nevar pievienot pamatojumu, pārskatīt savu balsi pēc tās iesniegšanas vai to mainīt
+    quorum: Kvorums
+    quorum_vote_weight_hint: Kādai procentuālai daļai no balsstiesīgā balss svara jāpiedalās, lai rezultāts būtu derīgs? Neobligāti — atstāj tukšu, ja kvorums nav nepieciešams.
+    quorum_vote_weight_placeholder: Balsstiesīgā balss svara procents (0–100)
+    quorum_voters_placeholder: Balsstiesīgo balsotāju procents (0–100)
+    quorum_weighted_hint: Kādai procentuālai daļai no kopējā piešķirtā balss svara jāpiedalās, lai rezultāts būtu derīgs? Neobligāti — atstāj tukšu, ja kvorums nav nepieciešams.
+    participation_quorum: Dalības kvorums
+    quorum_hint: Kādai procentuālai daļai balsotāju jāpiedalās, lai rezultāts būtu derīgs? Neobligāti — atstāj tukšu, ja kvorums nav nepieciešams.
+    quorum_placeholder: Atstāj tukšu vai ievadi skaitli no 0 līdz 100
+    quorum_tip_vote_share_requirement: 'Padoms: vari arī norādīt priekšlikuma pieņemšanai nepieciešamo atbalsta līmeni. Rediģē variantu, lai iestatītu balsu īpatsvara prasību'
+    deadline: Termiņš
+    how_much_time_to_vote: Cik daudz laika dosi balsošanai?
+    voting_duration: Ilgums
+    voting_duration_hint: Kad balsošana sākas un kad tā tiek slēgta?
+    notify_everyone_when_poll_starts: Paziņot visiem, kad sākas %{poll_type}
+    option_has_votes_confirm_delete: Par šo variantu jau ir balsots. Vai tiešām vēlies to dzēst?
+    example_title: Piemēra nosaukums
+    example_title_hint: Norādi laba priekšlikuma nosaukuma piemēru
+    example_details_placeholder: Piedāvā sākumpunktu priekšlikumam vai aptaujai. Jautājumi palīdz rosināt rakstīšanu. Iekļauj noteikumus vai atgādinājumus, kas dalībniekiem jāzina.
+    confirm_delete: Vai tiešām vēlies dzēst šo aptaujas veidni? To nevarēs atsaukt.
+    advanced_settings: Papildu iestatījumi
+    show_advanced_settings: Rādīt papildu iestatījumus
+    hide_advanced_settings: Slēpt papildu iestatījumus
+    more_settings: Vairāk iestatījumu
+    choose_at_least: Izvēlies vismaz
+    choose_at_most: Izvēlies ne vairāk kā
+    please_review_the_form: Pārbaudi veidlapu
+    option_added_please_add_details: Variants pievienots. Pievieno aprakstu, lai citi saprastu, ko tas nozīmē.
+    default_duration_in_days: Noklusējuma ilgums dienās
+    default_duration_in_days_hint: Cik dienas cilvēkiem būs laika balsot?
+    how_many_options_can_a_voter_choose: Cik variantus balsotājs drīkst izvēlēties?
+    define_minimum_and_maxmimum_score: Norādi minimālo un maksimālo punktu skaitu, ko balsotājs var piešķirt variantam
+    how_many_points_does_each_voter_have_to_allocate: Cik punktu katram balsotājam ir jāsadala?
+    minimum_choices: Minimālais izvēļu skaits
+    maximum_choices: Maksimālais izvēļu skaits
+    content: Saturs
+    reminder: Atgādinājums
+    reminder_notification: Atgādinājuma paziņojums
+    your_in_zone: 'Pašreizējā laika josla: %{zone}'
+    show_other_zones: Rādīt citas laika joslas
+    hide_other_zones: Slēpt citas laika joslas
+    this_is_a_template_for_new_polls: Šī ir veidne jaunām aptaujām
+    voting_method: Balsošanas metode
+    none_of_the_above: Neviens no iepriekšējiem
+    voting_methods:
+      question: Jautājumu kārta
+      question_hint: Aicini uzdot jautājumus un pievienot komentārus par savu priekšlikumu
+      show_thumbs: Īkšķu balsojums
+      show_thumbs_hint: Balsotāji izvēlas īkšķi uz augšu, uz leju, sānis vai paceltu roku
+      choose: Izvēle
+      simple_poll: Vienkārša aptauja
+      choose_hint: Balsotāji izvēlas labāko variantu (vai variantus)
+      score: Vērtējums
+      score_hint: Balsotāji piešķir vērtējumu katram variantam
+      allocate: Sadale
+      allocate_hint: Balsotāji sadala punktu budžetu starp variantiem
+      rank: Sarindošana
+      ranked_choice: Sarindošana
+      ranked_choice_hint: Balsotāji sakārto variantus secībā no vēlamākā līdz mazāk vēlamajam
+      stv: STV vēlēšanas
+      stv_hint: Ievēlēt vairākus uzvarētājus proporcionāli, izmantojot vienu nododamu balsi
+      time: Laiks
+      time_poll: Laika aptauja
+      time_poll_hint: Balsotāji norāda, kad var tikties
+    process: Process
+    process_name: Veidnes nosaukums
+    process_name_hint: Kā nosaukt šo veidni? Piem., Lomas padoms, Noskaņojuma pārbaude, Protokola apstiprināšana
+    process_subtitle: Veidnes apakšvirsraksts
+    process_subtitle_hint: Vienas rindas apraksts, kad vai kāpēc izmantot šo veidni
+    process_introduction: Veidnes palīdzība
+    process_introduction_hint: Dažas rindkopas, kas paskaidro, kā izmantot veidni. Pievieno saites uz noderīgiem resursiem.
+    you_can_set_a_prompt_per_option: Rediģē uzvedni katram variantam sadaļā Detaļas
+    chart_type: Diagrammas veids
+    title: Nosaukums
+    title_hint: Kāds lēmums jāpieņem?
+    no_options_add_some: Šai aptaujai nav variantu, pievieno tos zemāk.
+    details: Detaļas
+    example_details: Piemēra detaļas
+    details_placeholder: Šeit vari paskaidrot, par ko cilvēki balso
+    options: Varianti
+    options_placeholder: Uzskaiti pieejamos variantus
+    no_options: Vēl neesi pievienojis nevienu variantu.
+    closing: Slēgšana
+    closed: Slēgta
+    start: Sākt
+    start_poll: Sākt aptauju
+    stance_reason_required_label: Pamatojuma norādīšana balsojot ir ...
+    stance_reason_required: Obligāta
+    stance_reason_required_when_disagreeing: Obligāta, ja nepiekrīt
+    stance_reason_required_for_disagree_or_block: Obligāts pie «Nepiekrītu» vai «Bloķēju»
+    stance_reason_required_for_block: Obligāts pie «Bloķēju»
+    stance_reason_optional: Neobligāts
+    stance_reason_disabled: Atspējots
+    stance_reason_is_required: Lūdzu, pievieno pamatojumu savai balsij
+    limit_reason_length: Ierobežo pamatojumu līdz 500 rakstzīmēm
+    save_poll: Saglabāt aptauju
+    start_poll_type: 'Sākt: %{poll_type}'
+    create_poll_type: 'Izveidot: %{poll_type}'
+    share_poll_type: 'Kopīgot: %{poll_type}'
+    who_may_vote: 'Kurš drīkst balsot par šo: %{poll_type}?'
+    update: Atjaunināt
+    add_voters: Pievienot balsotājus
+    notify_invitees: Sūtīt paziņojumus
+    no_notifications_warning: Balsotāji nesaņems paziņojumu. Tas noder, ja rīko daudz aptauju un plāno visiem paziņot vēlāk.
+    voters_will_not_be_notified: Balsotāji nesaņems paziņojumu. Pastāsti viņiem par aptauju citā veidā.
+    count_voters_added: Pievienoti %{count} balsotāji
+    notify_voters_when_voting_opens: Paziņot balsotājiem, kad sākas balsošana
+    voters_notified_when_opens: Balsotāji saņems paziņojumu, kad sākas balsošana
+    poll_type_created: "%{poll_type} — izveidots"
+    poll_type_started: "%{poll_type} — sākts"
+    poll_type_updated: "%{poll_type} — atjaunināts"
+    reason_prompt: Pamatojuma uzvedne
+    each_option_has_own_reason_prompt: Katram variantam ir sava pamatojuma uzvedne. Rediģē variantu, lai to skatītu vai mainītu.
+    anonymous_voting: Anonīma balsošana
+    anonymous_voting_description: Rādīt balsis un pamatojumus, bet ne to, kurš balsoja. To nevar mainīt pēc sākšanas (%{poll_type}).
+    anonymous_voting_explanation: Padara neiespējamu uzzināt, kā kāds balsoja. Anonīmas balsis tiek saglabātas atsevišķi no balsotāju identitātes. Rezultāti parādās tikai pēc balsošanas slēgšanas. Balsotāji nevar pievienot pamatojumu, apskatīt savu balsi pēc iesniegšanas vai to mainīt.
+    anonymous_voting_risk_explanation: Anonīmas balsis tiek glabātas atsevišķi no balsotāju identitātes. Rezultāti parādās tikai pēc balsošanas slēgšanas, un balsotāji nevar pievienot pamatojumu, apskatīt savu balsi pēc iesniegšanas vai to mainīt. Šie pasākumi mazina risku sasaistīt personu ar balsi, taču rezultāti tik un tā var atklāt informāciju, ja balsstiesīgo vai balsotāju ir maz, rezultāts ir vienbalsīgs, balsošanas paradumi ir atšķirīgi vai balsotāji paši atklāj savu izvēli.
+    anonymous_votes_stored_separately: Anonīmas balsis tiek glabātas atsevišķi no balsotāju identitātes. Rezultāti parādās tikai pēc balsošanas slēgšanas, un balsotāji nevar pievienot pamatojumu, apskatīt savu balsi pēc iesniegšanas vai to mainīt.
+    votes_are_anonymous: Balsis ir anonīmas
+    vote_reason: Balss pamatojums
+    vote_reason_description: Lūdz dalībniekiem balsojot pievienot pamatojumu vai sniegt papildu informāciju.
+    hide_results_description: Ja vēlies, lai dalībnieki balso, neredzot citu balsis, vari paslēpt rezultātus.
+    process_helptext: Nosauc un apraksti procesu, kas tiek izmantots šajā aptaujā.
+    reminder_helptext: |
+      Sūtīt paziņojumu «Drīz tiks slēgta» 24 stundas pirms termiņa.
+      Tas var palielināt līdzdalību un dot iespēju pārdomāt savu nostāju.
+  poll_proposal_form:
+    start_header: Sākt priekšlikumu
+    edit_header: Rediģēt priekšlikumu
+    title_placeholder: Piem., Dosimies uz Mēnesi!
+    details_placeholder: Kādas ir tava priekšlikuma detaļas?
+    proposal_created: Priekšlikums sākts
+    proposal_updated: Priekšlikums atjaunināts
+  record_modal:
+    record_video: Ierakstīt video
+    record_audio: Ierakstīt audio
+    record: Ierakstīt
+    stop: Apturēt
+    no_mic: Neizdevās atrast mikrofonu
+    no_camera: Neizdevās atrast kameru
+    listen_to_audio: Klausīties audio
+    watch_video: Skatīties video
+    audio_transcript: 'Audio transkripcija: %{text}'
+    why_type_when_you_can_talk: Kāpēc rakstīt, ja vari runāt? Nosūti balss ierakstu
+    transcript_included: Ieraksta transkripcija tiks pievienota tavai ziņai
+  poll_poll_form:
+    multiple_choice_subtitle: Vienkāršs veids, kā novērtēt variantu popularitāti
+    start_header: Sākt aptauju
+    edit_header: Rediģēt aptauju
+    tip: Piedāvā izvēli starp variantiem
+    title_placeholder: Piem., Kur vēlies doties atvaļinājumā?
+    details_placeholder: Sniedz skaidrojošu informāciju, kas cilvēkiem varētu būt nepieciešama, lai atbildētu uz jautājumu.
+    add_option_placeholder: Pievienot variantu
+    new_option: Jauns variants
+    add_option_hint: Ievadi īsu varianta nosaukumu
+    remove_option: Noņemt variantu
+    poll_created: Aptauja izveidota
+    poll_updated: Aptauja atjaunināta
+    option_added: Variants pievienots
+    option_already_added: Variants jau ir pievienots aptaujai
+  poll_dot_vote_form:
+    dots_per_person: Punkti uz cilvēku
+    dots_per_person_helptext: Kopējais punktu skaits, kas katram jāsadala.
+  poll_meeting_form:
+    timeslots: Laika posmi
+    no_options: Ievadi laikus savā pašreizējā laika joslā (%{zone}). Dalībnieki redzēs laikus savā vietējā laika joslā.
+    meeting_duration: Sapulces ilgums minūtēs
+    add_option_placeholder: Pievienot jaunu laiku
+    time_slot_added: Laika posms pievienots
+    time_slot_already_added: Laika posms jau ir pievienots
+    participants_see_local_times: Dalībnieki redzēs laikus savā laika joslā
+    use_24_hour_format: Kļūda! Izmanto 24 stundu formātu, piem., %{time}
+  poll_ranked_choice_form:
+    no_options: Tu vēl neesi pievienojis nevienu variantu.
+    add_option_placeholder: Ievadi jaunu izvēli
+    number_of_choices: Izvēļu skaits
+    how_many_ranking_positions_explained: 'Piemērs: ja iestatīts 3, katrs balsotājs var sarindot trīs variantus. Pirmā izvēle saņem 3 punktus, otrā – 2, bet trešā – 1. Nesarindotie varianti saņem 0 punktu.'
+    minimum_stance_choices: Sarindojamie varianti
+    minimum_stance_choices_helptext: Cik izvēļu ir katram balsotājam?
+    minimum_stance_choices_hint: piem., Sarindo savas 3 iecienītākās saldējuma garšas
+    ranked_choice_created: Sarindošana izveidota
+    ranked_choice_updated: Sarindošana atjaunināta
+    rank: Sarindošana
+    points: Punkti
+    average: Vidējais
+    mean: Vidējā vērtība
+    pct_of_points: "% no punktiem"
+    pct_of_votes_cast: "% no nodotajām balsīm"
+    pct_of_voters: "% no balsstiesīgajiem balsotājiem"
+    percent: Procenti
+  poll_meeting_time_field:
+    add_time_slot: Pievienot laiku
+    new_time_slot: Jauns laiks
+    closing_hour: Beigu stunda
+  poll_proposal_vote_form:
+    default_reason_placeholder: Paskaidro savu pamatojumu
+    abstain_reason_placeholder: Pastāsti, kāpēc atturies no šī lēmuma
+    agree_reason_placeholder: Kas tev patīk šajā priekšlikumā un kā tas palīdzēs grupai?
+    disagree_reason_placeholder: Kā šo priekšlikumu varētu uzlabot, lai tu to atbalstītu?
+    block_reason_placeholder: Paskaidro savu iebildumu pret šo priekšlikumu un kāpēc to nedrīkst virzīt tālāk
+    stance_created: Balss pievienota
+    stance_updated: Balss atjaunināta
+    vote: Balsot
+  poll_proposal_options:
+    select_an_option: Izvēlies variantu
+    agree: Piekrītu
+    consent: Piekrišana
+    abstain: Atturos
+    unsure: Nezinu
+    disagree: Nepiekrītu
+    objection: Iebildums
+    object: Iebilstu
+    block: Bloķēju
+    'yes': Jā
+    'no': Nē
+    no_voting: Bez balsošanas
+  poll_count_form:
+    pct_of_target: "% no mērķa"
+    agree_target_helptext: Cik brīvprātīgo vēlies piesaistīt?
+    agree_target_label: Mērķa skaits
+  poll_count_options:
+    accept: Pieņemt
+    decline: Noraidīt
+    'yes': Jā
+    'no': Nē
+  poll_common_percent_voted:
+    pct_vote_weight_participation: Nodotas %{num} no %{total} balsīm (%{pct}% no balss svara)
+    pct_of_eligible_vote_weight_must_participate: Jāpiedalās %{pct}% no balsstiesīgā balss svara
+    pct_weighted_participation: Nodotas %{num} no %{total} balsīm (piedalījās %{pct}% no piešķirtā balss svara)
+    pct_of_assigned_vote_weight_must_participate: Jāpiedalās %{pct}% no kopējā piešķirtā balss svara
+    pct_of_eligible_voters_must_participate: Jāpiedalās %{pct}% no balsstiesīgajiem balsotājiem
+    pct_participation: Nodotas %{num} no %{total} balsīm (%{pct}% dalība)
+    vote_short_of_quorum: Vajadzīga vēl 1 balss, lai sasniegtu %{pct}% kvorumu
+    votes_short_of_quorum: Vajadzīgas vēl %{num} balsis, lai sasniegtu %{pct}% kvorumu
+    quorum_reached: "%{pct}% kvorums ir sasniegts"
+  poll_meeting_chart_panel:
+    total: Kopā
+  poll_remove_vote:
+    title: Noņemt savu balsi?
+    helptext_not_voted: Vai tiešām vēlies noņemt savu balsi? Tavs statuss būs “Nav balsojuši”, un vēlāk varēsi balsot atkārtoti, ja vēlēsies.
+    confirm: Noņemt balsi
+    success: Balss noņemta
+  poll_poll_vote_form:
+    stance_created: Balss nodota
+    stance_updated: Balss atjaunināta
+  poll_score_vote_form:
+    stance_created: Balss nodota
+    stance_updated: Balss atjaunināta
+  poll_meeting_vote_form:
+    local_time_zone: Vietējais laiks - %{zone}
+    can_attend: Varu piedalīties
+    unable: Nevaru
+    if_need_be: Ja nepieciešams
+    your_response: Kad vari piedalīties?
+    stance_created: Pieejamība saglabāta
+    stance_updated: Pieejamība atjaunināta
+    reason_placeholder: Paskaidro, kad esi brīvs (vai aizņemts), ja nu autors vēlas pievienot variantus.
+  poll_dot_vote_vote_form:
+    dots_remaining: Atlikuši %{count} punkti
+    too_many_dots: Esi izmantojis pārāk daudz punktu
+    stance_created: Balss nodota
+    stance_updated: Balss atjaunināta
+  poll_ranked_choice_vote_form:
+    helptext: Velc un nomet variantus vēlamajā secībā (1 ir tavs vēlamākais variants). Tiks reģistrētas tavas %{count} augstākās izvēles.
+    stance_created: Izvēle reģistrēta
+    stance_updated: Izvēle atjaunināta
+  poll_stv_vote_form:
+    helptext: Velc kandidātus virs līnijas, lai tos sarindotu. Vienumi zem līnijas nav sarindoti. 1. vieta ir tavs vēlamākais kandidāts.
+    divider_text: velc kandidātus virs šīs līnijas, lai tos sarindotu
+    stance_created: Balss reģistrēta
+    stance_updated: Balss atjaunināta
+  poll_stv_form:
+    settings_title: STV vēlēšanu iestatījumi
+    settings_helptext: Iestati aizpildāmo vietu skaitu, skaitīšanas metodi un kvotas veidu šīm vēlēšanām.
+    seats_label: Aizpildāmo vietu skaits
+    method_label: Skaitīšanas metode
+    method_scottish: Skotijas STV (ieteicams)
+    method_meek: Mīka STV
+    quota_label: Kvotas veids
+    quota_droop: Drūpa kvota (ieteicama)
+    quota_hare: Hēra kvota
+  poll_stv_results:
+    title: Vēlēšanu rezultāti
+    elected: Ievēlēts
+    not_elected: Nav ievēlēts
+    tied: Neizšķirts
+    no_candidates_elected: Neviens kandidāts nav ievēlēts
+    round: "%{number}. kārta"
+    quota_info: "%{method}, %{quota_type} kvota (nepieciešamas %{quota} balsis)"
+    method_scottish: Skotijas STV
+    method_meek: Mīka STV
+    quota_droop: Drūpa
+    quota_hare: Hēra
+    elected_in_round: Ievēlēts %{round}. kārtā
+    eliminated_in_round: Izslēgts %{round}. kārtā
+    tied_in_round: Neizšķirts %{round}. kārtā
+    votes: balsis
+    candidate: Kandidāts
+    round_elected: Ievēlēšanas kārta
+    first_preferences: Pirmās izvēles
+    final_tally: Galīgais skaits
+    quota_surplus: Pārpalikums
+    round_details: Rezultāti pa kārtām
+    view_full_results: Skatīt pilnus rezultātus
+    results_available_when_closed: Rezultāti būs pieejami, kad balsošana tiks slēgta
+  thread_item:
+    new: jauns
+    removed: Vienums noņemts
+    deleted_group: Dzēsta grupa
+    comment_replied_to: "<a class='actor-link' href='/u/%{username}'>%{author}</a> atbildē uz <strong>%{title}</strong>"
+    discussion_title_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> rediģēja pavediena nosaukumu"
+    discussion_context_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> rediģēja pavediena kontekstu"
+    discussion_privacy_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> mainīja pavediena privātumu"
+    discussion_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> rediģēja pavediena kontekstu"
+    discussion_moved: "<a class='actor-link' href='/u/%{username}'>%{author}</a> pārvietoja pavedienu no <strong>%{title}</strong>"
+    discussion_moved_without_source: "<a class='actor-link' href='/u/%{username}'>%{author}</a> pārvietoja pavedienu"
+    discussion_closed: "<a class='actor-link' href='/u/%{username}'>%{author}</a> slēdza pavedienu"
+    thread_locked: "<a class='actor-link' href='/u/%{username}'>%{author}</a> bloķēja pavedienu"
+    discussion_reopened: "<a class='actor-link' href='/u/%{username}'>%{author}</a> atvēra pavedienu no jauna"
+    thread_unlocked: "<a class='actor-link' href='/u/%{username}'>%{author}</a> atbloķēja pavedienu"
+    new_comment: "<a class='actor-link' href='/u/%{username}'>%{author}</a>"
+    outcome_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> kopīgoja secinājumu"
+    poll_reopened: "<a class='actor-link' href='/u/%{username}'>%{author}</a> no jauna atvēra %{polltype}"
+    poll_closed_by_user: "<a class='actor-link' href='/u/%{username}'>%{author}</a> slēdza %{polltype}"
+    poll_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> izveidoja %{polltype}"
+    poll_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> rediģēja %{polltype}"
+    poll_option_added: "<a class='actor-link' href='/u/%{username}'>%{author}</a> pievienoja variantus: %{polltype}"
+    poll_expired: "%{polltype} slēgts"
+    stance_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> balsoja par: <strong>%{title}</strong>"
+    stance_updated: "<a class='actor-link' href='/u/%{username}'>%{author}</a> atjaunināja savu balsi par: <strong>%{title}</strong>"
+    event_removed: Noņemts no pavediena
+  add_poll_to_discussion_modal:
+    title: Pievienot diskusijai
+    explanation: "%{pollType}, kā arī visas balsis, komentāri un secinājums tiks pievienoti atlasītajam diskusijas pavedienam."
+    success: Izdevās, %{pollType} pievienots diskusijai!
+  auth_form:
+    code: '000000'
+    youre_invited: Tev ir ielūgums pievienoties %{group_name}.
+    youre_invited_discussion: Tev ir ielūgums pievienoties diskusijai.
+    youre_invited_poll: Tev ir ielūgums balsot.
+    existing_account_can_sign_in: Ja jau esi %{site_name} lietotājs, pieslēdzies ar savu esošo kontu
+    sign_up_or_log_in: Izveido kontu vai pieslēdzies %{site_name}
+    sign_in_to_loomio: Pieslēgties %{site_name}
+    sign_in_help: Problēmas ar pieslēgšanos?
+    sign_in: Pieslēgties
+    continue: Turpināt
+    create_account: Izveidot kontu
+    sign_up_as: Izveidot kontu kā %{email}
+    sign_in_as: Pieslēgties kā %{name}
+    continue_with_provider: Turpināt ar %{provider}
+    sign_in_with_provider: Pieslēgties ar %{provider}
+    continue_with_email: Turpināt ar e-pastu
+    or_enter_your_email: Vai ievadi savu e-pasta adresi
+    or_sign_in_with_password: Vai pieslēdzies ar paroli
+    enter_your_name: Ievadi savu vārdu
+    invitation_required_title: Nepieciešams ielūgums
+    invitation_required: Lai izveidotu kontu, tev nepieciešams ielūgums. Lai turpinātu, atver saiti ielūguma e-pastā.
+    more_providers: Vairāk
+    email_not_present: Nepieciešama e-pasta adrese
+    email_code_help: Ievadi savu e-pasta adresi, un mēs nosūtīsim sešciparu pierakstīšanās kodu
+    email_code_help_short: Nosūtīsim sešciparu kodu uz tavu e-pasta adresi
+    invalid_email: Atvaino, šī neizskatās pēc derīgas e-pasta adreses
+    invalid_password: Atvaino, šī parole nesakrīt ar saglabāto
+    invalid_token: Atvaino, neizdevās izmantot šo žetonu pierakstīšanai. Spied zemāk, lai nosūtītu jaunu.
+    account_locked: Tavs konts ir bloķēts pēc pārāk daudziem neveiksmīgiem pierakstīšanās mēģinājumiem. Pārbaudi e-pastu, lai atrastu atbloķēšanas saiti
+    invalid_login: Ar šiem datiem neizdevās pierakstīties
+    turnstile_required: Pirms turpināšanas pabeidz pārbaudi.
+    email_not_found: Atvaino, neatradām kontu ar šādu e-pasta adresi
+    email_taken: E-pasta adrese jau ir reģistrēta
+    email_placeholder: tu{'@'}piemers.lv
+    login_with_token: Viss gatavs! Lai turpinātu, spied uz saites zemāk.
+    login_link_helptext: Spied uz pogas zemāk, un mēs nosūtīsim pierakstīšanās saiti.
+    enter_your_password: Lai turpinātu, ievadi savu paroli
+    want_to_set_password: Vai nākamreiz vēlies pierakstīties ar paroli?
+    change_your_password: Vai vēlies iestatīt jaunu paroli?
+    check_spam_folder: Ja e-pasts drīz nepienāk, pārbaudi mēstuļu mapi.
+    sign_up_helptext: Aizpildi šo veidlapu, lai izveidotu lietotāja kontu
+    i_accept_all: Piekrītu %{termsLink} un %{privacyLink}
+    newsletter_label: Vēlos saņemt %{link}
+    name_placeholder: Tavs vārds
+    name_required: Lūdzu, ievadi vārdu
+    terms_required: Tev jāpiekrīt lietošanas noteikumiem
+    account_inactive: Ak vai, izskatās, ka konts e-pastam %{email} ir deaktivizēts!
+    privacy_notice: Mēs nekad nepārdosim tavus datus. <br><a href='%{privacyUrl}' target='_blank'>Privātuma politika</a>
+    welcome: Pirmo reizi %{siteName}?
+    welcome_back: Prieks tevi atkal redzēt, %{name}!
+    forgot_password: Aizmirsu paroli
+    login_link: Nosūtīt pierakstīšanās e-pastu
+    sign_in_via_email: Pierakstīties ar e-pastu
+    set_password: Iestatīt paroli
+    set_password_helptext: Vai nākamreiz vēlies izmantot paroli?
+    hello: Sveiki, %{name}!
+    new_to_loomio: Pirmo reizi %{site_name}?
+    already_a_user: Tev jau ir konts?
+    email_address_of_existing_account: Ievadi sava esošā konta e-pasta adresi
+    link_accounts: Saistīt kontus
+    check_your_email: Pārbaudi e-pastu!
+    login_link_sent: Nosūtījām e-pastu uz %{email}
+    login_link_sent_if_account_exists: Ja %{email} ir konts, nosūtīsim pierakstīšanās kodu
+    login_link_sent_if_account_exists_sentence: Ja %{email} ir konts, nosūtīsim pierakstīšanās kodu.
+    instructions: 'Spied uz saites, lai pierakstītos, vai ievadi kodu zemāk:'
+    instructions_code: 'Ievadi kodu no šī e-pasta:'
+    too_many_attempts: Pārāk daudz mēģinājumu; mēģini pierakstīties, spiežot uz saites e-pastā.
+    login_link_rate_limited: No šī tīkla pieprasīts pārāk daudz pierakstīšanās e-pastu. Pagaidi stundu un mēģini vēlreiz.
+    send_login_link_error: Neizdevās nosūtīt pierakstīšanās e-pastu. Lūdzu, mēģini vēlreiz.
+    invalid_code: Atvaino, šis kods neder. Pārbaudi e-pastu un mēģini vēlreiz.
+    password_link_sent: Nosūtījām e-pastu uz %{email} ar norādēm, kā iestatīt paroli.
+    reactivate_link_sent: Nosūtījām tev e-pastu ar norādēm, kā atjaunot kontu
+    signed_in: Pierakstīšanās izdevās
+    signed_out: Izrakstīšanās izdevās
+    email_verified: E-pasts apstiprināts
+    name: Vārds
+    email: E-pasts
+    password: Parole
+    use_a_passkey: Izmantot piekļuves atslēgu
+    send_me_a_code: Nosūtīt man kodu
+    sign_in_with_passkey: Pierakstīties ar piekļuves atslēgu
+    passkey_authentication_failed: Neizdevās pierakstīties ar šo piekļuves atslēgu
+    passkey_registration_failed: Neizdevās saglabāt šo piekļuves atslēgu
+    passkey_recent_authentication_required: Pieraksties vēlreiz, pirms maini piekļuves atslēgas
+    passkey_default_name: Piekļuves atslēga
+    local_login_disabled: Šajā vietnē nepieciešama vienotā pierakstīšanās
+    email_me_a_sign_in_code: Nosūtīt man pierakstīšanās kodu
+    sign_in_with_code: Pierakstīties ar kodu
+    new_to_site: Pirmo reizi šeit?
+    reactivate: Atjaunot kontu
+  chatbot:
+    chat_integrations: Čata integrācijas
+    no_chat_integrations_yet: Sūti paziņojumus par Loomio aktivitātēm uz savas grupas čata servisu
+    new_chat_integration: Jauna čata integrācija
+    delete_chat_integration: Dzēst čata integrāciju?
+    delete_chat_integration_helptext: Loomio vairs nesūtīs paziņojumus uz %{name}
+    chat_integration_deleted: Čata integrācija izdzēsta
+    configure_chatbot: Konfigurēt čatbotu
+    test_connection: Pārbaudīt savienojumu
+    test_connection_ok: Izskatās labi! Kanālā vajadzētu parādīties ziņojumam
+    test_connection_bad: Kaut kas nav kārtībā ar iestatījumiem
+    name: Čatbota nosaukums
+    connection_test_successful: Loomio bota savienojuma pārbaude izdevās!
+    chatbot: Čatbots
+    chatbots: Čatboti
+    saved: Čatbots saglabāts!
+    webhook_url: Webhook URL
+    homeserver_url: Mājas servera URL
+    channel: Kanāls
+    username: Lietotājvārds
+    password: Parole
+    access_token: Piekļuves pilnvara
+    add_chatbot: Pievienot čatbotu
+    webex: Webex
+    matrix: Matrix
+    slack: Slack
+    discord: Discord
+    mattermost: Mattermost
+    microsoft_teams: Microsoft Teams
+    event_kind_helptext: Izvēlies notikumus, par kuriem bots vienmēr saņems paziņojumu. Ja neesi pārliecināts, atstāj visus izslēgtus.
+    notification_only_label: Sūtīt tikai paziņojuma virsrakstu
+    check_for_test_message: Pārbaudi tērzētavā, vai ir pienākusi ziņa no bota!
+  webhook:
+    integrations: Integrācijas
+    api_keys: API atslēgas
+    webhooks: Webhooki
+    webhook: Webhook
+    add_api_key: Pievienot API atslēgu
+    edit_api_key: Rediģēt API atslēgu
+    api: API
+    format: Formāts
+    formats:
+      markdown: Markdown (Mattermost, Zapier un citiem)
+      microsoft: Microsoft Teams
+      slack: Slack
+      discord: Discord
+    subtitle: Savieno Loomio ar citiem rīkiem, izmantojot mūsu API
+    deprecated: Šis API ir novecojis. Lūdzu, pārej uz APIv2 (skati API dokumentāciju grupas iestatījumu izvēlnē)
+    we_have_guides: 'Skati mūsu <a href="%{url}" target="_blank">webhook iestatīšanas ceļvežus</a>, lai saņemtu palīdzību pakalpojuma savienošanā.
+
+      '
+    add_webhook: Pievienot webhook
+    show_docs: Skatīt API lietošanu
+    save_to_show_docs: Pēc saglabāšanas atgriezies šeit, lai atrastu savu API atslēgu
+    edit_integration: Rediģēt integrāciju
+    add_integration: Pievienot integrāciju
+    success: Integrācija pievienota!
+    remove: Noņemt integrāciju
+    confirm_remove: 'Vai tiešām vēlies noņemt integrāciju: %{name}?'
+    removed: Integrācija noņemta
+    url_label: Webhook URL
+    url_placeholder: https://hooks.example.com/...
+    name_label: Nosaukums
+    name_placeholder: Piešķir šai integrācijai nosaukumu, lai to atpazītu
+    event_kind_helptext: Par kuriem notikumiem vēlies paziņot uz webhook?
+    event_kinds:
+      new_discussion: Tiek sākta diskusija
+      discussion_edited: Tiek rediģēta diskusija
+      poll_edited: Tiek rediģēta aptauja
+      new_comment: Tiek pievienots komentārs
+      poll_created: Tiek sākta aptauja
+      stance_created: Tiek atdota balss
+      stance_updated: Tiek mainīta balss
+      poll_closing_soon: Aptauja drīz tiks slēgta
+      poll_expired: Beidzas aptaujas termiņš
+      poll_closed_by_user: Aptauja tiek slēgta manuāli
+      poll_reopened: Aptauja tiek atkārtoti atvērta balsošanai
+      outcome_created: Tiek kopīgots secinājums
+      outcome_updated: Tiek atjaunināts secinājums
+      outcome_review_due: Pienācis laiks pārskatīt secinājumu
+    permissions_explaination: Izvēlies, kuras darbības šī integrācija drīkst veikt
+    permissions:
+      show_discussion: skatīt diskusiju
+      create_discussion: izveidot diskusiju
+      create_poll: izveidot aptauju
+      show_poll: skatīt aptauju
+      read_memberships: skatīt dalību
+      manage_memberships: pārvaldīt dalību (pievienot vai noņemt grupas dalībniekus)
+    include_body_label: Iekļaut paziņojumā ziņojuma tekstu
+  powered_by:
+    this_is_loomio_md: Loomio ir lietotne kopīgai lēmumu pieņemšanai. [Izmēģini bez maksas](https://www.loomio.com)
+    slogan: Labāki lēmumi kopā
+    powered_by_loomio: Darbojas ar Loomio
+    about_loomio: Par Loomio
+    privacy_policy: Privātuma politika
+    terms_of_service: Lietošanas noteikumi
+    front_page: Sākumlapa
+  group_survey:
+    describe_other: Kura kategorija vislabāk raksturo tavu organizāciju
+    categories:
+      party: Politiskā partija
+      coop: Kooperatīvs
+      union: Arodbiedrība
+      board: Valdes un komitejas
+      nonprofit: Bezpeļņas organizācija
+      membership: Dalīborganizācijas
+      professional: Profesionālo pakalpojumu uzņēmums
+      self_managing: Pašpārvaldītas komandas un kooperatīvi
+      community: Kopienas grupa
+      government: Valsts/pašvaldības iestāde
+      cohousing: Mājokļu kopienas
+      other: Cits
+    category_descriptions:
+      board: Bezpeļņas organizāciju, uzņēmumu vai kopienu valdes, padomes un darba grupas
+      membership: Biedrības, klubi, arodbiedrības, politiskās partijas un kustības
+      self_managing: Darbinieku kooperatīvi, kolektīvi un komandas, kas lēmumus pieņem ar padomu, piekrišanu vai balsojumu
+      cohousing: Kopdzīves projekti, ekociemati, mājokļu kooperatīvi un māju īpašnieku biedrības

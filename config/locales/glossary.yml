@@ -21,6 +21,9 @@ locales:
   es:
     name: Spanish
     style: Address the reader informally with tú (tu, tus) and informal imperatives (Selecciona, Elige). Never usted or su for the reader.
+  et:
+    name: Estonian
+    style: Address the reader informally with sina forms and imperatives (Muuda, Salvesta, Hääleta), as Estonian software does. Never Teie. Keep thread (lõim) distinct from discussion (arutelu), and outcome (järeldus) distinct from vote results (tulemused). Keep all time zone path segments in order, separated by /; translate Etc as Muu.
   fi:
     name: Finnish
     style: Address the reader informally with sinä forms and informal imperatives (Valitse, Napsauta), as Finnish software does.
@@ -45,6 +48,12 @@ locales:
   ko:
     name: Korean
     style: Write standard South Korean (한국어) in Hangul, using contemporary South Korean spelling and vocabulary, not regional dialect or North Korean variants. Use polite 해요/하세요 requests and 합니다/습니다 statements consistently; keep button and menu labels short action nouns (저장, 취소, 투표). Omit unnecessary pronouns such as 당신. Do not add 님 to interpolation variables or change their spelling. Keep Loomio unchanged. Distinguish an author-written outcome (결론) from vote results (결과), a thread (스레드) from a discussion (토론), and consent (이의 없음) from consensus (합의). Keep all time zone path segments in order, separated by /; translate Etc as 기타.
+  lt:
+    name: Lithuanian
+    style: Address the reader informally with tu forms and imperatives (Redaguok, Išsaugok, Balsuok), or infinitives on short buttons (Redaguoti, Išsaugoti, Balsuoti). Prefer gender-neutral constructions where natural. Keep thread (gija) distinct from discussion (diskusija), and outcome (išvada) distinct from vote results (rezultatai). Keep all time zone path segments in order, separated by /; translate Etc as Kita.
+  lv:
+    name: Latvian
+    style: Address the reader informally with tu forms and imperatives (Rediģē, Saglabā, Balso), or infinitives on short buttons (Rediģēt, Saglabāt, Balsot). Keep thread (pavediens) distinct from discussion (diskusija), and outcome (secinājums) distinct from vote results (rezultāti). Keep all time zone path segments in order, separated by /; translate Etc as Cits.
   nb:
     name: Norwegian Bokmål
     style: Write Norwegian Bokmål. Address the reader informally with du and imperatives (Rediger, Lagre, Stem). Keep thread (tråd) distinct from discussion (diskusjon), and outcome (konklusjon) distinct from vote results (resultat). Keep all time zone path segments in order, separated by /; translate Etc as Annet.
@@ -197,6 +206,18 @@ terms:
       use: skupina
       stems:
       - skupin
+    lt:
+      use: grupė
+      stems:
+      - grup
+    et:
+      use: grupp
+      stems:
+      - grup
+    lv:
+      use: grupa
+      stems:
+      - grup
   subgroup:
     ko:
       use: 하위 그룹
@@ -324,6 +345,18 @@ terms:
       use: podskupina
       stems:
       - podskupin
+    lt:
+      use: pogrupis
+      stems:
+      - pogrup
+    et:
+      use: alamgrupp
+      stems:
+      - alamgrup
+    lv:
+      use: apakšgrupa
+      stems:
+      - apakšgrup
   parent group:
     ko:
       use: 상위 그룹
@@ -494,6 +527,18 @@ terms:
       use: nadřazená skupina
       stems:
       - nadřazen
+    lt:
+      use: pagrindinė grupė
+      stems:
+      - pagrindin
+    et:
+      use: põhigrupp
+      stems:
+      - põhigrup
+    lv:
+      use: pamatgrupa
+      stems:
+      - pamatgrup
   member:
     ko:
       use: 멤버
@@ -627,6 +672,19 @@ terms:
       use: člen
       stems:
       - člen
+    lt:
+      use: narys
+      stems:
+      - nar
+    et:
+      use: liige
+      stems:
+      - liige
+      - liikm
+    lv:
+      use: dalībnieks
+      stems:
+      - dalībniek
   admin:
     ko:
       use: 관리자
@@ -836,6 +894,25 @@ terms:
       - koordinátor
       stems:
       - správc
+    lt:
+      use: administratorius
+      avoid:
+      - koordinatorius
+      stems:
+      - administrat
+    et:
+      use: administraator
+      avoid:
+      - koordinaator
+      stems:
+      - administraat
+      - admin
+    lv:
+      use: administrators
+      avoid:
+      - koordinators
+      stems:
+      - administrat
   guest:
     ko:
       use: 게스트
@@ -961,6 +1038,20 @@ terms:
       use: host
       stems:
       - host
+    lt:
+      use: svečias
+      stems:
+      - sveč
+      - svet
+    et:
+      use: külaline
+      stems:
+      - külalis
+      - külalin
+    lv:
+      use: viesis
+      stems:
+      - vies
   invitation:
     ko:
       use: 초대
@@ -1082,6 +1173,18 @@ terms:
       stems:
       - pozvánk
       - pozván
+    lt:
+      use: kvietimas
+      stems:
+      - kvietim
+    et:
+      use: kutse
+      stems:
+      - kutse
+    lv:
+      use: ielūgums
+      stems:
+      - ielūgum
   membership request:
     ko:
       use: 가입 요청
@@ -1242,6 +1345,18 @@ terms:
       use: žádost o členství
       stems:
       - žádost o členství
+    lt:
+      use: prašymas prisijungti
+      stems:
+      - prašym
+    et:
+      use: liitumistaotlus
+      stems:
+      - liitumistaotlus
+    lv:
+      use: dalības pieprasījums
+      stems:
+      - dalības pieprasījum
   thread:
     ko:
       use: 스레드
@@ -1452,6 +1567,18 @@ terms:
       use: vlákno
       stems:
       - vlákn
+    lt:
+      use: gija
+      stems:
+      - gij
+    et:
+      use: lõim
+      stems:
+      - lõim
+    lv:
+      use: pavediens
+      stems:
+      - pavedien
   discussion:
     ko:
       use: 토론
@@ -1586,6 +1713,18 @@ terms:
       use: diskuse
       stems:
       - diskus
+    lt:
+      use: diskusija
+      stems:
+      - diskusij
+    et:
+      use: arutelu
+      stems:
+      - arutelu
+    lv:
+      use: diskusija
+      stems:
+      - diskusij
   direct thread:
     ko:
       use: 다이렉트 스레드
@@ -1781,6 +1920,18 @@ terms:
       stems:
       - přímé vlákn
       - přímého vlákn
+    lt:
+      use: tiesioginė gija
+      stems:
+      - tiesiogin
+    et:
+      use: otselõim
+      stems:
+      - otselõim
+    lv:
+      use: tiešais pavediens
+      stems:
+      - tieš
   context:
     ko:
       use: 배경
@@ -1922,6 +2073,18 @@ terms:
       use: kontext
       stems:
       - kontext
+    lt:
+      use: kontekstas
+      stems:
+      - kontekst
+    et:
+      use: kontekst
+      stems:
+      - kontekst
+    lv:
+      use: konteksts
+      stems:
+      - kontekst
   comment:
     ko:
       use: 댓글
@@ -2045,6 +2208,18 @@ terms:
       use: komentář
       stems:
       - komentář
+    lt:
+      use: komentaras
+      stems:
+      - komentar
+    et:
+      use: kommentaar
+      stems:
+      - kommentaar
+    lv:
+      use: komentārs
+      stems:
+      - komentār
   reply:
     ko:
       use: 답글
@@ -2186,6 +2361,20 @@ terms:
       stems:
       - odpověď
       - odpověd
+    lt:
+      use: atsakymas
+      stems:
+      - atsakym
+      - atsak
+    et:
+      use: vastus
+      stems:
+      - vastus
+      - vasta
+    lv:
+      use: atbilde
+      stems:
+      - atbild
   reaction:
     ko:
       use: 반응
@@ -2325,6 +2514,18 @@ terms:
       use: reakce
       stems:
       - reakc
+    lt:
+      use: reakcija
+      stems:
+      - reakcij
+    et:
+      use: reaktsioon
+      stems:
+      - reaktsioon
+    lv:
+      use: reakcija
+      stems:
+      - reakcij
   mention:
     ko:
       use: 멘션
@@ -2475,6 +2676,19 @@ terms:
       stems:
       - zmínk
       - zmín
+    lt:
+      use: paminėjimas
+      stems:
+      - paminėj
+      - paminėt
+    et:
+      use: mainimine
+      stems:
+      - maini
+    lv:
+      use: pieminēšana
+      stems:
+      - piemin
   tag:
     ko:
       use: 태그
@@ -2605,6 +2819,19 @@ terms:
       stems:
       - štítek
       - štítk
+    lt:
+      use: žyma
+      stems:
+      - žym
+    et:
+      use: silt
+      stems:
+      - silt
+      - sild
+    lv:
+      use: birka
+      stems:
+      - birk
   task:
     ko:
       use: 할 일
@@ -2725,6 +2952,18 @@ terms:
       use: úkol
       stems:
       - úkol
+    lt:
+      use: užduotis
+      stems:
+      - užduot
+    et:
+      use: ülesanne
+      stems:
+      - ülesan
+    lv:
+      use: uzdevums
+      stems:
+      - uzdevum
   template:
     ko:
       use: 템플릿
@@ -2849,6 +3088,18 @@ terms:
       use: šablona
       stems:
       - šablon
+    lt:
+      use: šablonas
+      stems:
+      - šablon
+    et:
+      use: mall
+      stems:
+      - mall
+    lv:
+      use: veidne
+      stems:
+      - veidn
   notification:
     ko:
       use: 알림
@@ -2966,6 +3217,18 @@ terms:
       use: oznámení
       stems:
       - oznámení
+    lt:
+      use: pranešimas
+      stems:
+      - pranešim
+    et:
+      use: teavitus
+      stems:
+      - teavitus
+    lv:
+      use: paziņojums
+      stems:
+      - paziņojum
   decision:
     ko:
       use: 결정
@@ -3098,6 +3361,18 @@ terms:
       stems:
       - rozhodnutí
       - rozhodnut
+    lt:
+      use: sprendimas
+      stems:
+      - sprendim
+    et:
+      use: otsus
+      stems:
+      - otsus
+    lv:
+      use: lēmums
+      stems:
+      - lēmum
   poll:
     ko:
       use: 투표
@@ -3272,6 +3547,20 @@ terms:
       use: anketa
       stems:
       - anket
+    lt:
+      use: apklausa
+      stems:
+      - apklaus
+    et:
+      use: hääletus
+      avoid:
+      - arvamusküsitlus
+      stems:
+      - hääletus
+    lv:
+      use: aptauja
+      stems:
+      - aptauj
   proposal:
     ko:
       use: 제안
@@ -3398,6 +3687,18 @@ terms:
       use: návrh
       stems:
       - návrh
+    lt:
+      use: pasiūlymas
+      stems:
+      - pasiūlym
+    et:
+      use: ettepanek
+      stems:
+      - ettepanek
+    lv:
+      use: priekšlikums
+      stems:
+      - priekšlikum
   vote:
     ko:
       use: 표
@@ -3553,6 +3854,18 @@ terms:
       use: hlas
       stems:
       - hlas
+    lt:
+      use: balsas
+      stems:
+      - bals
+    et:
+      use: hääl
+      stems:
+      - hääl
+    lv:
+      use: balss
+      stems:
+      - bals
   voter:
     ko:
       use: 투표자
@@ -3683,6 +3996,19 @@ terms:
       use: hlasující
       stems:
       - hlasující
+    lt:
+      use: balsuotojas
+      stems:
+      - balsuotoj
+      - balsuojan
+    et:
+      use: hääletaja
+      stems:
+      - hääletaja
+    lv:
+      use: balsotājs
+      stems:
+      - balsotāj
   participant:
     ko:
       use: 참여자
@@ -3805,6 +4131,18 @@ terms:
       stems:
       - účastník
       - účastníc
+    lt:
+      use: dalyvis
+      stems:
+      - dalyv
+    et:
+      use: osaleja
+      stems:
+      - osaleja
+    lv:
+      use: dalībnieks
+      stems:
+      - dalībniek
   option:
     ko:
       use: 선택지
@@ -3936,6 +4274,20 @@ terms:
       use: možnost
       stems:
       - možnost
+    lt:
+      use: parinktis
+      stems:
+      - parinkt
+      - variant
+    et:
+      use: valik
+      stems:
+      - valik
+    lv:
+      use: variants
+      stems:
+      - variant
+      - iespēj
   reason:
     ko:
       use: 이유
@@ -4081,6 +4433,19 @@ terms:
       use: důvod
       stems:
       - důvod
+    lt:
+      use: priežastis
+      stems:
+      - priežast
+      - paaiškinim
+    et:
+      use: põhjendus
+      stems:
+      - põhjendus
+    lv:
+      use: pamatojums
+      stems:
+      - pamatojum
   outcome:
     ko:
       use: 결론
@@ -4284,6 +4649,27 @@ terms:
       - výsledky
       stems:
       - závěr
+    lt:
+      use: išvada
+      avoid:
+      - rezultatas
+      - rezultatai
+      stems:
+      - išvad
+    et:
+      use: järeldus
+      avoid:
+      - tulemus
+      - tulemused
+      stems:
+      - järeldus
+    lv:
+      use: secinājums
+      avoid:
+      - rezultāts
+      - rezultāti
+      stems:
+      - secinājum
   results:
     ko:
       use: 결과
@@ -4415,6 +4801,18 @@ terms:
       stems:
       - výsledk
       - výsledek
+    lt:
+      use: rezultatai
+      stems:
+      - rezultat
+    et:
+      use: tulemused
+      stems:
+      - tulemus
+    lv:
+      use: rezultāti
+      stems:
+      - rezultāt
   closing date:
     ko:
       use: 마감일
@@ -4567,6 +4965,19 @@ terms:
       use: datum uzavření
       stems:
       - datum uzavření
+    lt:
+      use: pabaigos data
+      stems:
+      - pabaigos dat
+      - uždarymo dat
+    et:
+      use: lõppkuupäev
+      stems:
+      - lõppkuupäev
+    lv:
+      use: beigu datums
+      stems:
+      - beigu datum
   quorum:
     ko:
       use: 정족수
@@ -4696,6 +5107,18 @@ terms:
       use: kvórum
       stems:
       - kvór
+    lt:
+      use: kvorumas
+      stems:
+      - kvorum
+    et:
+      use: kvoorum
+      stems:
+      - kvoorum
+    lv:
+      use: kvorums
+      stems:
+      - kvorum
   anonymous:
     ko:
       use: 익명
@@ -4807,6 +5230,18 @@ terms:
       use: anonymní
       stems:
       - anonymn
+    lt:
+      use: anoniminis
+      stems:
+      - anonim
+    et:
+      use: anonüümne
+      stems:
+      - anonüüm
+    lv:
+      use: anonīms
+      stems:
+      - anonīm
   agree:
     ko:
       use: 동의
@@ -4982,6 +5417,18 @@ terms:
       stems:
       - souhlasím
       - souhlas
+    lt:
+      use: Pritariu
+      stems:
+      - pritar
+    et:
+      use: Nõus
+      stems:
+      - nõus
+    lv:
+      use: Piekrītu
+      stems:
+      - piekrīt
   abstain:
     ko:
       use: 기권
@@ -5127,6 +5574,18 @@ terms:
       stems:
       - zdržuj
       - zdržel
+    lt:
+      use: Susilaikau
+      stems:
+      - susilaik
+    et:
+      use: Erapooletu
+      stems:
+      - erapooletu
+    lv:
+      use: Atturos
+      stems:
+      - attur
   disagree:
     ko:
       use: 반대
@@ -5310,6 +5769,18 @@ terms:
       use: Nesouhlasím
       stems:
       - nesouhlas
+    lt:
+      use: Nepritariu
+      stems:
+      - nepritar
+    et:
+      use: Vastu
+      stems:
+      - vastu
+    lv:
+      use: Nepiekrītu
+      stems:
+      - nepiekrīt
   block:
     ko:
       use: 거부
@@ -5510,6 +5981,19 @@ terms:
       stems:
       - blokuj
       - blokov
+    lt:
+      use: Blokuoju
+      stems:
+      - blokuoj
+      - blokav
+    et:
+      use: Blokeerin
+      stems:
+      - blokeer
+    lv:
+      use: Bloķēju
+      stems:
+      - bloķē
   consent:
     ko:
       use: 이의 없음
@@ -5657,6 +6141,19 @@ terms:
       use: Souhlas
       stems:
       - souhlas
+    lt:
+      use: Sutikimas
+      stems:
+      - sutikim
+      - sutink
+    et:
+      use: Nõusolek
+      stems:
+      - nõusolek
+    lv:
+      use: Piekrišana
+      stems:
+      - piekrišan
   objection:
     ko:
       use: 이의
@@ -5783,6 +6280,18 @@ terms:
       use: Námitka
       stems:
       - námitk
+    lt:
+      use: Prieštaravimas
+      stems:
+      - prieštarav
+    et:
+      use: Vastuväide
+      stems:
+      - vastuväi
+    lv:
+      use: Iebildums
+      stems:
+      - iebildum
   sense check:
     ko:
       use: 의견 확인
@@ -6011,6 +6520,18 @@ terms:
       use: průzkum postojů
       stems:
       - průzkum postoj
+    lt:
+      use: nuomonių patikra
+      stems:
+      - nuomonių patikr
+    et:
+      use: meelsuskontroll
+      stems:
+      - meelsuskontroll
+    lv:
+      use: noskaņojuma pārbaude
+      stems:
+      - noskaņojum
   time poll:
     ko:
       use: 일정 투표
@@ -6198,6 +6719,18 @@ terms:
       use: výběr termínu
       stems:
       - výběr termín
+    lt:
+      use: laiko apklausa
+      stems:
+      - laiko apklaus
+    et:
+      use: ajahääletus
+      stems:
+      - ajahääletus
+    lv:
+      use: laika aptauja
+      stems:
+      - laika aptauj
   dot vote:
     ko:
       use: 점 배분 투표
@@ -6367,6 +6900,18 @@ terms:
       use: rozdělení bodů
       stems:
       - rozdělení bod
+    lt:
+      use: taškų skirstymas
+      stems:
+      - taškų skirstym
+    et:
+      use: punktide jagamine
+      stems:
+      - punktide jagam
+    lv:
+      use: punktu sadale
+      stems:
+      - punktu sadal
   score poll:
     ko:
       use: 점수 투표
@@ -6532,6 +7077,18 @@ terms:
       use: bodování
       stems:
       - bodování
+    lt:
+      use: vertinimo apklausa
+      stems:
+      - vertinimo apklaus
+    et:
+      use: hindamishääletus
+      stems:
+      - hindamishääletus
+    lv:
+      use: vērtēšanas aptauja
+      stems:
+      - vērtēšanas aptauj
   ranked choice:
     ko:
       use: 선호 순위 투표
@@ -6699,6 +7256,18 @@ terms:
       use: seřazení možností
       stems:
       - seřazení možn
+    lt:
+      use: reitingavimas
+      stems:
+      - reitingavim
+    et:
+      use: järjestamine
+      stems:
+      - järjesta
+    lv:
+      use: sarindošana
+      stems:
+      - sarindošan
   STV election:
     ko:
       use: 단기이양식 선거
@@ -6834,6 +7403,18 @@ terms:
       stems:
       - volby STV
       - voleb STV
+    lt:
+      use: STV rinkimai
+      stems:
+      - STV rinkim
+    et:
+      use: STV-valimised
+      stems:
+      - STV-valimis
+    lv:
+      use: STV vēlēšanas
+      stems:
+      - STV vēlēšan
   question round:
     ko:
       use: 질문 라운드
@@ -6984,6 +7565,18 @@ terms:
       use: kolo otázek
       stems:
       - kolo otázek
+    lt:
+      use: klausimų ratas
+      stems:
+      - klausimų rat
+    et:
+      use: küsimuste voor
+      stems:
+      - küsimuste voor
+    lv:
+      use: jautājumu kārta
+      stems:
+      - jautājumu kārt
   seat:
     ko:
       use: 의석
@@ -7116,6 +7709,19 @@ terms:
       use: místo
       stems:
       - míst
+    lt:
+      use: vieta
+      stems:
+      - viet
+    et:
+      use: koht
+      stems:
+      - koht
+      - koh
+    lv:
+      use: vieta
+      stems:
+      - viet
   quota:
     ko:
       use: 당선 기준표
@@ -7248,6 +7854,19 @@ terms:
       use: kvóta
       stems:
       - kvót
+    lt:
+      use: kvota
+      stems:
+      - kvot
+    et:
+      use: kvoot
+      stems:
+      - kvoot
+      - kvood
+    lv:
+      use: kvota
+      stems:
+      - kvot
   round:
     ko:
       use: 라운드
@@ -7377,6 +7996,19 @@ terms:
       use: kolo
       stems:
       - kol
+    lt:
+      use: turas
+      stems:
+      - tur
+      - rat
+    et:
+      use: voor
+      stems:
+      - voor
+    lv:
+      use: kārta
+      stems:
+      - kārt
   elected:
     ko:
       use: 당선
@@ -7505,6 +8137,18 @@ terms:
       use: zvolen
       stems:
       - zvolen
+    lt:
+      use: išrinktas
+      stems:
+      - išrinkt
+    et:
+      use: valitud
+      stems:
+      - valitud
+    lv:
+      use: ievēlēts
+      stems:
+      - ievēlēt
   eliminated:
     ko:
       use: 탈락
@@ -7638,6 +8282,18 @@ terms:
       use: vyřazen
       stems:
       - vyřazen
+    lt:
+      use: pašalintas
+      stems:
+      - pašalint
+    et:
+      use: välja langenud
+      stems:
+      - välja langen
+    lv:
+      use: izslēgts
+      stems:
+      - izslēgt
   vote weight:
     ko:
       use: 투표 가중치
@@ -7812,6 +8468,18 @@ terms:
       use: váha hlasu
       stems:
       - váh
+    lt:
+      use: balso svoris
+      stems:
+      - balso svor
+    et:
+      use: hääle kaal
+      stems:
+      - hääle kaal
+    lv:
+      use: balss svars
+      stems:
+      - balss svar
   voting method:
     ko:
       use: 투표 방식
@@ -7950,6 +8618,18 @@ terms:
       use: metoda hlasování
       stems:
       - metod
+    lt:
+      use: balsavimo būdas
+      stems:
+      - balsavimo būd
+    et:
+      use: hääletusviis
+      stems:
+      - hääletusviis
+    lv:
+      use: balsošanas metode
+      stems:
+      - balsošanas metod
   Choose:
     ko:
       use: 선택
@@ -8113,6 +8793,18 @@ terms:
       use: Výběr
       stems:
       - výběr
+    lt:
+      use: Pasirinkimas
+      stems:
+      - pasirinkim
+    et:
+      use: Valik
+      stems:
+      - valik
+    lv:
+      use: Izvēle
+      stems:
+      - izvēl
   Allocate:
     ko:
       use: 배분
@@ -8289,6 +8981,18 @@ terms:
       use: Rozdělení
       stems:
       - rozdělení
+    lt:
+      use: Paskirstymas
+      stems:
+      - paskirstym
+    et:
+      use: Jagamine
+      stems:
+      - jagamine
+    lv:
+      use: Sadale
+      stems:
+      - sadal
   Rank:
     ko:
       use: 순위
@@ -8474,6 +9178,18 @@ terms:
       use: Seřazení
       stems:
       - seřazení
+    lt:
+      use: Reitingavimas
+      stems:
+      - reitingavim
+    et:
+      use: Järjestamine
+      stems:
+      - järjestamine
+    lv:
+      use: Sarindošana
+      stems:
+      - sarindošan
   Score:
     ko:
       use: 점수
@@ -8640,6 +9356,18 @@ terms:
       use: Hodnocení
       stems:
       - hodnocení
+    lt:
+      use: Įvertinimas
+      stems:
+      - įvertinim
+    et:
+      use: Hindamine
+      stems:
+      - hindamine
+    lv:
+      use: Vērtējums
+      stems:
+      - vērtējum
   show of thumbs:
     ko:
       use: 엄지 투표
@@ -8811,6 +9539,18 @@ terms:
       use: palce
       stems:
       - palc
+    lt:
+      use: nykščių balsavimas
+      stems:
+      - nykščių
+    et:
+      use: pöidlahääletus
+      stems:
+      - pöidlahääletus
+    lv:
+      use: īkšķu balsojums
+      stems:
+      - īkšķu
   opt-in:
     ko:
       use: 참여 신청
@@ -8990,6 +9730,18 @@ terms:
       use: přihlášení
       stems:
       - přihláš
+    lt:
+      use: registracija
+      stems:
+      - registracij
+    et:
+      use: registreerumine
+      stems:
+      - registreeru
+    lv:
+      use: pieteikšanās
+      stems:
+      - pieteikšan
   consensus:
     ko:
       use: 합의
@@ -9141,6 +9893,18 @@ terms:
       use: konsenzus
       stems:
       - konsenz
+    lt:
+      use: konsensusas
+      stems:
+      - konsensus
+    et:
+      use: konsensus
+      stems:
+      - konsensus
+    lv:
+      use: konsenss
+      stems:
+      - konsens
   open group:
     ko:
       use: 공개 그룹
@@ -9289,6 +10053,18 @@ terms:
       use: otevřená skupina
       stems:
       - otevřen
+    lt:
+      use: atvira grupė
+      stems:
+      - atvir
+    et:
+      use: avatud grupp
+      stems:
+      - avatud grup
+    lv:
+      use: atvērta grupa
+      stems:
+      - atvērt
   closed group:
     ko:
       use: 비공개 그룹
@@ -9428,6 +10204,18 @@ terms:
       use: uzavřená skupina
       stems:
       - uzavřen
+    lt:
+      use: uždara grupė
+      stems:
+      - uždar
+    et:
+      use: suletud grupp
+      stems:
+      - suletud grup
+    lv:
+      use: slēgta grupa
+      stems:
+      - slēgt
   secret group:
     ko:
       use: 숨김 그룹
@@ -9561,6 +10349,18 @@ terms:
       use: tajná skupina
       stems:
       - tajn
+    lt:
+      use: slapta grupė
+      stems:
+      - slapt
+    et:
+      use: salajane grupp
+      stems:
+      - salaja
+    lv:
+      use: slepena grupa
+      stems:
+      - slepen
   close:
     ko:
       use: 마감
@@ -9732,6 +10532,19 @@ terms:
       stems:
       - uzavř
       - uzavír
+    lt:
+      use: uždaryti
+      stems:
+      - uždar
+    et:
+      use: sulge
+      stems:
+      - sulge
+      - sulet
+    lv:
+      use: slēgt
+      stems:
+      - slēg
   reopen:
     ko:
       use: 다시 열기
@@ -9885,6 +10698,18 @@ terms:
       use: znovu otevřít
       stems:
       - znovu otevř
+    lt:
+      use: vėl atidaryti
+      stems:
+      - vėl atidar
+    et:
+      use: ava uuesti
+      stems:
+      - ava uuesti
+    lv:
+      use: atvērt no jauna
+      stems:
+      - atvērt no jaun
   not voted:
     ko:
       use: 미투표
@@ -10091,6 +10916,19 @@ terms:
       use: nehlasovali
       stems:
       - nehlasov
+    lt:
+      use: nebalsavo
+      stems:
+      - nebalsav
+    et:
+      use: ei ole hääletanud
+      stems:
+      - hääletamata
+      - ei ole hääletanud
+    lv:
+      use: nav balsojuši
+      stems:
+      - nav balsoj
   results hidden:
     ko:
       use: 결과 숨김
@@ -10220,6 +11058,18 @@ terms:
       use: skryté výsledky
       stems:
       - skryté výsledk
+    lt:
+      use: rezultatai paslėpti
+      stems:
+      - paslėpt
+    et:
+      use: tulemused peidetud
+      stems:
+      - peidetud
+    lv:
+      use: rezultāti paslēpti
+      stems:
+      - paslēpt
   weighted voting:
     ko:
       use: 가중 투표
@@ -10335,6 +11185,18 @@ terms:
       use: vážené hlasování
       stems:
       - vážen
+    lt:
+      use: svertinis balsavimas
+      stems:
+      - svertin
+    et:
+      use: kaalutud hääletamine
+      stems:
+      - kaalutud häälet
+    lv:
+      use: svērtā balsošana
+      stems:
+      - svērt
   pin:
     ko:
       use: 고정
@@ -10513,6 +11375,19 @@ terms:
       use: připnout
       stems:
       - připn
+    lt:
+      use: prisegti
+      stems:
+      - priseg
+    et:
+      use: kinnita
+      stems:
+      - kinnita
+    lv:
+      use: piespraust
+      stems:
+      - piespraus
+      - piespraud
   mute:
     ko:
       use: 알림 끄기
@@ -10678,6 +11553,19 @@ terms:
       use: ztlumit
       stems:
       - ztlum
+    lt:
+      use: nutildyti
+      stems:
+      - nutild
+    et:
+      use: vaigista
+      stems:
+      - vaigista
+    lv:
+      use: izslēgt skaņu
+      stems:
+      - apklusin
+      - izslēgt skaņ
   catch-up email:
     ko:
       use: 활동 요약 이메일
@@ -10864,6 +11752,18 @@ terms:
       use: souhrnný e-mail
       stems:
       - souhrnn
+    lt:
+      use: apžvalgos el. laiškas
+      stems:
+      - apžvalgos
+    et:
+      use: kokkuvõtte e-kiri
+      stems:
+      - kokkuvõtte
+    lv:
+      use: kopsavilkuma e-pasts
+      stems:
+      - kopsavilkum
   dashboard:
     ko:
       use: 대시보드
@@ -11014,6 +11914,19 @@ terms:
       use: přehled
       stems:
       - přehled
+    lt:
+      use: suvestinė
+      stems:
+      - suvestin
+    et:
+      use: töölaud
+      stems:
+      - töölaud
+      - töölaua
+    lv:
+      use: pārskats
+      stems:
+      - pārskat
   inbox:
     ko:
       use: 받은 편지함
@@ -11159,3 +12072,15 @@ terms:
       use: doručená pošta
       stems:
       - doručen
+    lt:
+      use: gautieji
+      stems:
+      - gaut
+    et:
+      use: postkast
+      stems:
+      - postkast
+    lv:
+      use: iesūtne
+      stems:
+      - iesūtn
