@@ -230,7 +230,7 @@ class TrialInvitationLimitTest < ActiveSupport::TestCase
   def trial(name)
     user = User.create!(name: name, email: "ip-#{name}@example.com", email_verified: true)
     group = Group.create!(name: name, creator: user, group_privacy: 'secret',
-      subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 10))
+      subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 10, allow_email_invitations: true))
     group.add_admin!(user)
     [ user, group ]
   end
