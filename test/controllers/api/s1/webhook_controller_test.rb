@@ -40,6 +40,7 @@ class Api::S1::WebhookControllerTest < ActionDispatch::IntegrationTest
 
   test "applies max_subgroups entitlement for cap, disabled, and unlimited" do
     capped = versioned_payload("evt_cap", 1, state: "active")
+    capped["subscription"]["price_point"]["id"] = "price_cap"
     capped["subscription"]["price_point"]["entitlements"]["max_subgroups"] = 3
     post_update(capped)
     assert_response :ok
@@ -47,16 +48,48 @@ class Api::S1::WebhookControllerTest < ActionDispatch::IntegrationTest
     assert_equal 3, sub.max_subgroups
 
     disabled = versioned_payload("evt_zero", 2, state: "active")
+    disabled["subscription"]["price_point"]["id"] = "price_zero"
     disabled["subscription"]["price_point"]["entitlements"]["max_subgroups"] = 0
     post_update(disabled)
     assert_response :ok
     assert_equal 0, sub.reload.max_subgroups
 
     unlimited = versioned_payload("evt_unlimited", 3, state: "active")
+    unlimited["subscription"]["price_point"]["id"] = "price_unlimited"
     unlimited["subscription"]["price_point"]["entitlements"]["max_subgroups"] = nil
     post_update(unlimited)
     assert_response :ok
     assert_nil sub.reload.max_subgroups
+  end
+
+  test "preserves local entitlement overrides on renewals and reapplies entitlements on plan change" do
+    post_update(versioned_payload("evt_purchase", 1, state: "active"))
+    assert_response :ok
+    sub = @group.reload.subscription
+    assert_equal 100, sub.max_members
+    refute sub.allow_guests
+
+    sub.update!(max_members: 1000, allow_guests: true)
+
+    renewal = versioned_payload("evt_renewal", 2, state: "active")
+    renewal["subscription"]["next_billing_at"] = 2.months.from_now.iso8601
+    post_update(renewal)
+    assert_response :ok
+    sub.reload
+    assert_equal 1000, sub.max_members
+    assert sub.allow_guests
+
+    upgrade = versioned_payload("evt_upgrade", 3, state: "active")
+    upgrade["subscription"]["product"] = { "id" => "product_pro", "code" => "pro", "name" => "Pro" }
+    upgrade["subscription"]["price_point"]["id"] = "price_pro"
+    upgrade["subscription"]["price_point"]["entitlements"]["max_members"] = 300
+    upgrade["subscription"]["price_point"]["entitlements"]["allow_guests"] = true
+    post_update(upgrade)
+    assert_response :ok
+    sub.reload
+    assert_equal "pro", sub.plan
+    assert_equal 300, sub.max_members
+    assert sub.allow_guests
   end
 
   test "accepts a repeated delivery without applying it twice" do
@@ -241,8 +274,9 @@ class Api::S1::WebhookControllerTest < ActionDispatch::IntegrationTest
     assert_nil @group.reload.subscription
   end
 
-  test "moves a Chargify subscription to native billing on a matching cutover snapshot" do
+  test "moves a Chargify subscription to native billing on a matching cutover snapshot without overwriting local entitlements" do
     subscription = chargify_subscription
+    subscription.update!(max_members: 1000, allow_guests: true)
     cutover = versioned_payload("evt_cutover", 1, state: "active")
     cutover["cutover"] = { "chargify_subscription_id" => 123 }
 
@@ -254,11 +288,13 @@ class Api::S1::WebhookControllerTest < ActionDispatch::IntegrationTest
     assert_equal "loomio_subscriptions", subscription.payment_method
     assert_equal 123, subscription.chargify_subscription_id
     assert_equal "sub_123", subscription.billing_service_subscription_id
-    assert_equal 100, subscription.max_members
+    assert_equal 1000, subscription.max_members
+    assert subscription.allow_guests
 
     post_update(versioned_payload("evt_after", 2, state: "past_due"))
     assert_response :ok
     assert_equal "past_due", subscription.reload.state
+    assert_equal 1000, subscription.max_members
   end
 
   test "refuses a cutover snapshot naming another Chargify subscription" do

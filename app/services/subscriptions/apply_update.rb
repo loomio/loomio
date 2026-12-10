@@ -51,7 +51,7 @@ module Subscriptions
         raise InvalidUpdate if cutover && !cutover?(subscription)
 
         receipt = SubscriptionUpdateReceipt.create!(event_id: @event_id, payload_digest: @payload_digest)
-        attributes = subscription_attributes(subscription)
+        attributes = subscription_attributes(subscription, cutover: cutover)
         previous_update = subscription.billing_service_updated_at
         stale_timestamp = @version.nil? && previous_update && previous_update > attributes[:billing_service_updated_at]
         if stale?(subscription) || stale_timestamp
@@ -118,7 +118,7 @@ module Subscriptions
       raise InvalidUpdate if expected.blank? || @payload["installation_id"] != expected
     end
 
-    def subscription_attributes(subscription)
+    def subscription_attributes(subscription, cutover:)
       remote = @payload.fetch("subscription")
       product = remote.fetch("product")
       price_point = remote.fetch("price_point")
@@ -126,7 +126,7 @@ module Subscriptions
       state = STATE_MAP.fetch(remote.fetch("state"))
       occurred_at = Time.iso8601(@payload.fetch("occurred_at"))
 
-      {
+      attributes = {
         billing_service_subscription_id: remote.fetch("id"),
         billing_service_product_id: product.fetch("id"),
         billing_service_price_point_id: price_point.fetch("id"),
@@ -148,7 +148,20 @@ module Subscriptions
           "billing_service_interval_count" => Integer(remote.fetch("interval_count")),
           "billing_service_interval_unit" => remote.fetch("interval_unit")
         )
-      }.merge(entitlements)
+      }
+
+      # Only apply plan entitlements on a new purchase or plan/price-point change.
+      # Renewals, state updates, and Chargify cutovers leave local admin overrides intact.
+      attributes.merge!(entitlements) if apply_entitlements?(subscription, remote, product, price_point, cutover: cutover)
+      attributes
+    end
+
+    def apply_entitlements?(subscription, remote, product, price_point, cutover:)
+      return false if cutover
+
+      subscription.billing_service_subscription_id != remote.fetch("id") ||
+        subscription.billing_service_product_id != product.fetch("id") ||
+        subscription.billing_service_price_point_id != price_point.fetch("id")
     end
 
     def normalized_entitlements(entitlements)
