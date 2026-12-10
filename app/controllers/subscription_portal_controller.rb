@@ -11,26 +11,28 @@ class SubscriptionPortalController < ApplicationController
   # Native checkout is only offered to groups that Chargify does not bill.
   # Any member of a group without a paid subscription can start checkout.
   def show
+    open_portal_for_group
+  end
+
+  def manage
+    open_portal_for_group
+  end
+
+  private
+
+  def open_portal_for_group
     group = find_manageable_group(allow_member_for_new_purchase: true)
     return unless group
     return redirect_to "/upgrade/#{group.id}" if group.billing_owner == "chargify"
 
-    redirect_to_service(group)
-  rescue Subscriptions::Client::Error, Subscriptions::Registration::Error
-    render Views::Subscriptions::Unavailable.new, status: :bad_gateway
-  end
-
-  def manage
-    group = find_manageable_group
-    return unless group
-    return redirect_to "/upgrade/#{group.id}" if group.billing_owner == "chargify"
+    if group.subscription&.custom_managed_active? && params[:self_service] != "1"
+      return render Views::Subscriptions::CustomPlan.new(group: group, subscription: group.subscription)
+    end
 
     redirect_to_service(group)
   rescue Subscriptions::Client::Error, Subscriptions::Registration::Error
     render Views::Subscriptions::Unavailable.new, status: :bad_gateway
   end
-
-  private
 
   def manageable_groups
     admin_ids = current_user.adminable_groups.kept.parents_only.select(:id)
@@ -46,7 +48,9 @@ class SubscriptionPortalController < ApplicationController
     member_group = current_user.groups.kept.find_by(id: params[:group_id])
     member_group = member_group.parent if member_group&.parent_id.present?
     if member_group
-      return member_group if allow_member_for_new_purchase && member_group.billing_owner == "none"
+      if allow_member_for_new_purchase && member_group.billing_owner == "none" && !member_group.subscription&.custom_managed_active?
+        return member_group
+      end
 
       respond_to do |format|
         format.html { render Views::Subscriptions::AdminRequired.new(group: member_group, current_user: current_user), status: :forbidden }

@@ -64,15 +64,24 @@ class Subscription < ApplicationRecord
   # One billing system owns each subscription row. A native row keeps any
   # Chargify reference for history after an individual cutover.
   BILLING_OWNERS = %w[none chargify native].freeze
+  FREE_PLANS = %w[free free-tier].freeze
 
   def billing_owner
     if payment_method == "loomio_subscriptions"
       "native"
-    elsif chargify_subscription_id.present? || payment_method == "chargify"
+    elsif chargify_subscription_id.present? && !(payment_method == "none" && non_billable_plan?)
       "chargify"
     else
       "none"
     end
+  end
+
+  def non_billable_plan?
+    NON_PAID_PLANS.include?(plan) || FREE_PLANS.include?(plan)
+  end
+
+  def custom_managed_active?
+    billing_owner == "none" && !non_billable_plan? && is_active?
   end
 
   def billing_owner_native?

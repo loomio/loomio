@@ -42,12 +42,60 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
   end
 
   test "manages a Chargify subscription through the existing upgrade flow" do
-    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "chargify"))
+    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "chargify", chargify_subscription_id: 123))
 
     get :manage, params: { group_id: @group.id }
 
     assert_redirected_to "/upgrade/#{@group.id}"
     assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
+  end
+
+  test "shows custom-managed subscription status page for active manual/barter/paypal plans" do
+    @group.update!(subscription: Subscription.create!(
+      owner: @user,
+      plan: "medium-monthly",
+      payment_method: "manual"
+    ))
+
+    get :manage, params: { group_id: @group.id }
+
+    assert_response :success
+    assert_includes response.body, "Subscription managed by Loomio"
+    assert_includes response.body, "Medium Monthly"
+    assert_includes response.body, "contact@loomio.org"
+    assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
+
+    stub_portal_session
+    get :show, params: { group_id: @group.id, self_service: "1" }
+    assert_redirected_to "https://subscriptions.example/session/grant"
+  end
+
+  test "treats chargify payment_method without chargify_subscription_id as custom managed if active" do
+    @group.update!(subscription: Subscription.create!(
+      owner: @user,
+      plan: "plus-plan",
+      payment_method: "chargify",
+      chargify_subscription_id: nil
+    ))
+
+    get :manage, params: { group_id: @group.id }
+
+    assert_response :success
+    assert_includes response.body, "Subscription managed by Loomio"
+  end
+
+  test "ignores stale chargify_subscription_id on free plan with payment_method none" do
+    @group.update!(subscription: Subscription.create!(
+      owner: @user,
+      plan: "free",
+      payment_method: "none",
+      chargify_subscription_id: 999
+    ))
+    stub_portal_session
+
+    get :show, params: { group_id: @group.id }
+
+    assert_redirected_to "https://subscriptions.example/session/grant"
   end
 
   test "sends a free trial group hitting manage to the native subscription service" do
