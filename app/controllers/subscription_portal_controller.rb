@@ -23,7 +23,7 @@ class SubscriptionPortalController < ApplicationController
   def manage
     group = find_manageable_group
     return unless group
-    return redirect_to "/upgrade/#{group.id}" unless group.billing_owner == "native"
+    return redirect_to "/upgrade/#{group.id}" if group.billing_owner == "chargify"
 
     redirect_to_service(group)
   rescue Subscriptions::Client::Error, Subscriptions::Registration::Error

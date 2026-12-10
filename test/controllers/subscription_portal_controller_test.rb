@@ -50,6 +50,15 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
   end
 
+  test "sends a free trial group hitting manage to the native subscription service" do
+    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "none", plan: "trial"))
+    stub_portal_session
+
+    get :manage, params: { group_id: @group.id }
+
+    assert_redirected_to "https://subscriptions.example/session/grant"
+  end
+
   test "a coordinator with one enabled organization goes directly to its portal" do
     get :index
 
