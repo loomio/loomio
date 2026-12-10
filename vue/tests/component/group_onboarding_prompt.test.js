@@ -142,6 +142,18 @@ describe('GroupOnboardingPrompt', () => {
     expect(wrapper.find('.onboarding-prompt').exists()).toBe(false);
   });
 
+  it('still dismisses the modal on skip if the request fails', async () => {
+    mocks.post.mockRejectedValueOnce(new Error('422'));
+    const group = setupGroup();
+    wrapper = mountPrompt(group);
+
+    await wrapper.find('.onboarding-prompt__skip').trigger('click');
+    await flushPromises();
+
+    expect(wrapper.find('.onboarding-prompt').exists()).toBe(false);
+    expect(mocks.flashError).not.toHaveBeenCalled();
+  });
+
   it('hides when already completed, non-admin, or group has 3 or more members', () => {
     expect(mountPrompt(setupGroup({ id: 101, onboardingCompleted: true })).find('.onboarding-prompt').exists()).toBe(false);
     expect(mountPrompt(setupGroup({ id: 102, acceptedMembershipsCount: 3, membershipsCount: 3 })).find('.onboarding-prompt').exists()).toBe(false);

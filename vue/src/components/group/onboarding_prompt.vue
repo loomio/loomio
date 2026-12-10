@@ -51,7 +51,7 @@ const painOptions = computed(() => (
   PAIN_KEYS.map(key => ({ value: key, label: t(`onboarding_prompt.pains.${key}`) }))
 ));
 
-function submit(payload) {
+function submit(payload, { dismissOnError = false } = {}) {
   if (saving.value) { return; }
   saving.value = true;
   Records.remote.post(`groups/${group.id}/onboarding`, payload).then(data => {
@@ -61,7 +61,11 @@ function submit(payload) {
       Flash.success('onboarding_prompt.saved');
     }
   }).catch(() => {
-    Flash.error('common.please_try_again');
+    if (dismissOnError) {
+      completedLocally.value = true;
+    } else {
+      Flash.error('common.please_try_again');
+    }
   }).finally(() => {
     saving.value = false;
   });
@@ -76,7 +80,7 @@ function save() {
 }
 
 function skip() {
-  submit({});
+  submit({}, { dismissOnError: true });
 }
 </script>
 

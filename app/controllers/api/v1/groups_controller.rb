@@ -114,7 +114,7 @@ class Api::V1::GroupsController < Api::V1::RestfulController
       attrs[:description_format] = "md"
     end
 
-    resource.update!(attrs)
+    resource.update_columns(attrs.merge(updated_at: Time.current))
     EventBus.broadcast("group_onboarding_completed", resource, current_user)
     respond_with_resource
   end

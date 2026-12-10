@@ -467,4 +467,16 @@ class Api::V1::GroupsControllerTest < ActionController::TestCase
     assert_nil @group.reload.info["onboarding_completed_at"]
   end
 
+  test "group admin can complete or skip onboarding on a legacy public trial group" do
+    @group.update_columns(is_visible_to_public: true)
+    @group.update!(subscription: Subscription.create!(plan: "trial", state: "active"))
+    @group.add_admin!(@user)
+    sign_in @user
+
+    post :onboarding, params: { id: @group.id }
+
+    assert_response :success
+    assert @group.reload.info["onboarding_completed_at"].present?
+  end
+
 end
