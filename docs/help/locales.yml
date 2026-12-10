@@ -66,3 +66,9 @@ da:
 ca:
   name: Català
   published: true
+nb:
+  name: Norsk bokmål
+  published: true
+cs:
+  name: Čeština
+  published: true

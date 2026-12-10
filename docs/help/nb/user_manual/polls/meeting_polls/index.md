@@ -1,0 +1,66 @@
+---
+sections:
+  introduction: 8586dd16468554c8
+  time-poll: 83fe37c85a508993
+  voting: 852eefea6b16965b
+  outcome: d9ad86541aca516a
+generated:
+  introduction: a880db0acaaa1b7b
+  time-poll: 8e0b4cfce85dbbac
+  voting: 2478dece813f347e
+  outcome: 867b94244ecebcc5
+title: Tidsavstemning
+title_source: 8e2a07d7257fbc04
+title_generated: 57302a344d895485
+source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-10'
+---
+
+<!-- translation-section: introduction -->
+
+# Tidsavstemning
+
+Bruk en **tidsavstemning** til å finne et tidspunkt for et møte eller arrangement sammen med gruppens øvrige arbeid i Loomio. Hver deltaker ser alternativene for dato og klokkeslett i sin egen tidssone.
+
+![](meeting_polls.png)
+
+<!-- translation-section: time-poll -->
+
+## Sett opp avstemningen
+
+![](timepoll_label.png)
+
+Gi tidsavstemningen en tittel og legg til detaljer. Angi alternativer for dato og klokkeslett i din egen tidssone, og angi møtets varighet.
+
+Ta hensyn til personer i andre tidssoner når du velger alternativer, slik at alle får tidspunkter som passer.
+
+![](timepoll_options.png)
+
+<!-- translation-section: voting -->
+
+### Stemmegivning
+
+Deltakerne markerer hvert tidsalternativ som tilgjengelig, tilgjengelig ved behov eller utilgjengelig. De kan også legge til en begrunnelse for stemmen for å forklare når de er tilgjengelige eller foreslå andre tidspunkter. Hvis ingen av alternativene passer, kan du redigere avstemningen og legge til nye tidspunkter.
+
+![](timepoll_vote.png)
+
+Resultatene oppdateres etter hvert som folk stemmer, og viser hvem som er tilgjengelig på hvert tidspunkt.
+
+<!-- translation-section: outcome -->
+
+### Del en konklusjon
+
+Når tidsavstemningen lukkes, velg tidspunktet som passer best, og del en konklusjon. Se [Del en konklusjon](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for å lese om hvordan konklusjoner fungerer.
+
+![](timepoll_outcome.png)
+
+- **Varsle**: Legg til personene du inviterer til møtet eller arrangementet.
+- **Møtetidspunkt**: Velg tidspunktet som passer best. Alternativene bruker [tidssonen i profilen din](/en/user_manual/users/user_profile#time-zone).
+- **Møtenavn**: Gi møtet et navn. Loomio bruker tittelen på tidsavstemningen som standard.
+- **Sted**: Legg til en fysisk adresse eller en lenke til et nettmøte.
+- **Uttalelse**: Oppsummer beslutningen og ta med eventuelle instruksjoner for møtet.
+
+Loomio tar med det valgte tidspunktet, møtenavnet, varigheten, stedet og uttalelsen i varselet om konklusjonen og kalenderinvitasjonen.

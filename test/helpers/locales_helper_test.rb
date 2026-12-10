@@ -63,6 +63,18 @@ class LocalesHelperTest < ActiveSupport::TestCase
     assert_equal :ko, preferred_locale.to_sym
   end
 
+  test "uses Norwegian Bokmal for nb-NO and no browser locales" do
+    @request_env = { 'HTTP_ACCEPT_LANGUAGE' => 'nb-NO,nb;q=0.9,en;q=0.8' }
+    assert_equal :nb, preferred_locale.to_sym
+    @request_env = { 'HTTP_ACCEPT_LANGUAGE' => 'no,en;q=0.8' }
+    assert_equal :nb, preferred_locale.to_sym
+  end
+
+  test "uses Czech for a Czech browser locale" do
+    @request_env = { 'HTTP_ACCEPT_LANGUAGE' => 'cs-CZ,cs;q=0.9,en;q=0.8' }
+    assert_equal :cs, preferred_locale.to_sym
+  end
+
   test "does not set a bad locale via http header" do
     @request_env = { 'HTTP_ACCEPT_LANGUAGE' => 'notagoodone' }
     assert_equal I18n.default_locale, preferred_locale.to_sym

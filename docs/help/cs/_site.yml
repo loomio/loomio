@@ -1,0 +1,28 @@
+site_title: Nápověda Loomio
+menu: Nabídka
+open_navigation: Otevřít navigaci
+close_navigation: Zavřít navigaci
+search: Hledat
+search_label: Hledat v nápovědě Loomio
+help_contents: Obsah nápovědy
+on_this_page: Na této stránce
+page_navigation: Navigace po stránkách
+previous: Předchozí
+next: Další
+image_alt: Nápověda a dokumentace k Loomiu
+languages: Jazyky
+copy: Kopírovat
+copy_label: Zkopírovat kód do schránky
+copied: Zkopírováno
+copy_failed: Nepodařilo se zkopírovat
+machine_translation_notice: "Tato stránka byla přeložena strojově. Pokud je některé slovo nesprávné nebo nejasné, napiš na %{email} a opravíme ho."
+alerts:
+  note: Poznámka
+  tip: Tip
+  important: Důležité
+  warning: Upozornění
+  caution: Pozor
+sections:
+  User manual: Uživatelská příručka
+  Guides: Průvodci
+  Customer information: Informace pro zákazníky

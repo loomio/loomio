@@ -1,0 +1,174 @@
+---
+nb:
+  timezones:
+    local: Lokal tid (%{value})
+    regions:
+      Africa/Algiers: Afrika / Alger
+      Africa/Cairo: Afrika / Kairo
+      Africa/Casablanca: Afrika / Casablanca
+      Africa/Harare: Afrika / Harare (Zimbabwe)
+      Africa/Johannesburg: Afrika / Johannesburg (Sør-Afrika)
+      Africa/Monrovia: Afrika / Monrovia
+      Africa/Nairobi: Afrika / Nairobi
+      America/Adak: Amerika / Adak (Aleutene)
+      America/Argentina/Buenos_Aires: Amerika / Argentina / Buenos Aires
+      America/Asuncion: Amerika / Asunción
+      America/Bogota: Amerika / Bogotá
+      America/Cambridge_Bay: Amerika / Cambridge Bay (Nunavut)
+      America/Caracas: Amerika / Caracas
+      America/Chicago: Amerika / Chicago (sentraltid i USA)
+      America/Chihuahua: Amerika / Chihuahua
+      America/Dawson: Amerika / Dawson (Yukon)
+      America/Dawson_Creek: Amerika / Dawson Creek (Britisk Columbia)
+      America/Denver: Amerika / Denver (fjelltid i USA)
+      America/Edmonton: Amerika / Edmonton (Alberta)
+      America/Fort_Nelson: Amerika / Fort Nelson (Britisk Columbia)
+      America/Glace_Bay: Amerika / Glace Bay (Nova Scotia)
+      America/Goose_Bay: Amerika / Goose Bay (Labrador)
+      America/Guatemala: Amerika / Guatemala
+      America/Guyana: Amerika / Guyana
+      America/Halifax: Amerika / Halifax (Nova Scotia)
+      America/Havana: Amerika / Havanna
+      America/Indiana/Indianapolis: Amerika / Indiana / Indianapolis (Indiana)
+      America/Inuvik: Amerika / Inuvik (Nordvestterritoriene)
+      America/Iqaluit: Amerika / Iqaluit (Nunavut)
+      America/Juneau: Amerika / Juneau (Alaska)
+      America/La_Paz: Amerika / La Paz
+      America/Lima: Amerika / Lima
+      America/Los_Angeles: Amerika / Los Angeles (stillehavstid i USA)
+      America/Mazatlan: Amerika / Mazatlán
+      America/Mexico_City: Amerika / Mexico by
+      America/Miquelon: Amerika / Saint-Pierre og Miquelon
+      America/Moncton: Amerika / Moncton (New Brunswick)
+      America/Monterrey: Amerika / Monterrey
+      America/Montevideo: Amerika / Montevideo
+      America/New_York: Amerika / New York (USAs østkyst)
+      America/Nuuk: Amerika / Nuuk
+      America/Panama: Amerika / Panama
+      America/Phoenix: Amerika / Phoenix (Arizona)
+      America/Puerto_Rico: Amerika / Puerto Rico
+      America/Rankin_Inlet: Amerika / Rankin Inlet (Nunavut)
+      America/Regina: Amerika / Regina (Saskatchewan)
+      America/Resolute: Amerika / Resolute (Nunavut)
+      America/Santiago: Amerika / Santiago
+      America/Sao_Paulo: Amerika / São Paulo
+      America/St_Johns: Amerika / St. John's (Newfoundland)
+      America/Swift_Current: Amerika / Swift Current (Saskatchewan)
+      America/Tijuana: Amerika / Tijuana
+      America/Toronto: Amerika / Toronto (Ontario)
+      America/Vancouver: Amerika / Vancouver (British Columbia)
+      America/Whitehorse: Amerika / Whitehorse (Yukon)
+      America/Winnipeg: Amerika / Winnipeg (Manitoba)
+      Antarctica/Troll: Antarktis / Trollstasjonen (Antarktis)
+      Asia/Almaty: Asia / Almaty
+      Asia/Baghdad: Asia / Bagdad
+      Asia/Baku: Asia / Baku
+      Asia/Bangkok: Asia / Bangkok
+      Asia/Beirut: Asia / Beirut
+      Asia/Chongqing: Asia / Chongqing
+      Asia/Colombo: Asia / Colombo
+      Asia/Dhaka: Asia / Dhaka
+      Asia/Gaza: Asia / Gaza
+      Asia/Hong_Kong: Asia / Hongkong
+      Asia/Irkutsk: Asia / Irkutsk
+      Asia/Jakarta: Asia / Jakarta
+      Asia/Jerusalem: Asia / Jerusalem
+      Asia/Kabul: Asia / Kabul
+      Asia/Kamchatka: Asia / Kamtsjatka
+      Asia/Karachi: Asia / Karachi
+      Asia/Kathmandu: Asia / Katmandu
+      Asia/Kolkata: Asia / Kolkata (India)
+      Asia/Krasnoyarsk: Asia / Krasnojarsk
+      Asia/Kuala_Lumpur: Asia / Kuala Lumpur
+      Asia/Kuwait: Asia / Kuwait
+      Asia/Magadan: Asia / Magadan
+      Asia/Muscat: Asia / Muskat
+      Asia/Novosibirsk: Asia / Novosibirsk
+      Asia/Rangoon: Asia / Yangon (Myanmar)
+      Asia/Riyadh: Asia / Riyadh
+      Asia/Seoul: Asia / Seoul
+      Asia/Shanghai: Asia / Shanghai
+      Asia/Singapore: Asia / Singapore
+      Asia/Srednekolymsk: Asia / Srednekolymsk
+      Asia/Taipei: Asia / Taipei
+      Asia/Tashkent: Asia / Tasjkent
+      Asia/Tbilisi: Asia / Tbilisi
+      Asia/Tehran: Asia / Teheran
+      Asia/Tokyo: Asia / Tokyo
+      Asia/Ulaanbaatar: Asia / Ulan Bator
+      Asia/Urumqi: Asia / Ürümqi
+      Asia/Vladivostok: Asia / Vladivostok
+      Asia/Yakutsk: Asia / Jakutsk
+      Asia/Yekaterinburg: Asia / Jekaterinburg
+      Asia/Yerevan: Asia / Jerevan
+      Atlantic/Azores: Atlanterhavet / Azorene
+      Atlantic/Cape_Verde: Atlanterhavet / Kapp Verde
+      Atlantic/South_Georgia: Atlanterhavet / Sør-Georgia
+      Australia/Adelaide: Australia / Adelaide (Sør-Australia)
+      Australia/Brisbane: Australia / Brisbane (Queensland)
+      Australia/Canberra: Australia / Canberra (Australian Capital Territory)
+      Australia/Darwin: Australia / Darwin (Nordterritoriet)
+      Australia/Eucla: Australia / Eucla (Vest-Australia)
+      Australia/Hobart: Australia / Hobart (Tasmania)
+      Australia/Lord_Howe: Australia / Lord Howe-øya
+      Australia/Melbourne: Australia / Melbourne (Victoria)
+      Australia/Perth: Australia / Perth (Vest-Australia)
+      Australia/Sydney: Australia / Sydney (New South Wales)
+      Etc/GMT+12: Annet / Vest for den internasjonale datolinjen (UTC−12)
+      Etc/UTC: Annet / Koordinert universaltid (UTC)
+      Europe/Amsterdam: Europa / Amsterdam
+      Europe/Athens: Europa / Athen
+      Europe/Belgrade: Europa / Beograd
+      Europe/Berlin: Europa / Berlin
+      Europe/Bratislava: Europa / Bratislava
+      Europe/Brussels: Europa / Brussel
+      Europe/Bucharest: Europa / București
+      Europe/Budapest: Europa / Budapest
+      Europe/Copenhagen: Europa / København
+      Europe/Dublin: Europa / Dublin
+      Europe/Helsinki: Europa / Helsingfors
+      Europe/Istanbul: Europa / Istanbul
+      Europe/Kaliningrad: Europa / Kaliningrad
+      Europe/Kiev: Europa / Kyiv (Ukraina)
+      Europe/Lisbon: Europa / Lisboa
+      Europe/Ljubljana: Europa / Ljubljana
+      Europe/London: Europa / London
+      Europe/Madrid: Europa / Madrid
+      Europe/Minsk: Europa / Minsk
+      Europe/Moscow: Europa / Moskva
+      Europe/Paris: Europa / Paris
+      Europe/Prague: Europa / Praha
+      Europe/Riga: Europa / Riga
+      Europe/Rome: Europa / Roma
+      Europe/Samara: Europa / Samara
+      Europe/Sarajevo: Europa / Sarajevo
+      Europe/Skopje: Europa / Skopje
+      Europe/Sofia: Europa / Sofia
+      Europe/Stockholm: Europa / Stockholm
+      Europe/Tallinn: Europa / Tallinn
+      Europe/Vienna: Europa / Wien
+      Europe/Vilnius: Europa / Vilnius
+      Europe/Volgograd: Europa / Volgograd
+      Europe/Warsaw: Europa / Warszawa
+      Europe/Zagreb: Europa / Zagreb
+      Europe/Zurich: Europa / Zürich
+      Pacific/Apia: Stillehavet / Apia
+      Pacific/Auckland: Stillehavet / Auckland (New Zealand)
+      Pacific/Chatham: Stillehavet / Chathamøyene (New Zealand)
+      Pacific/Easter: Stillehavet / Påskeøya (Chile)
+      Pacific/Fakaofo: Stillehavet / Fakaofo (Tokelau)
+      Pacific/Fiji: Stillehavet / Fiji
+      Pacific/Gambier: Stillehavet / Gambierøyene
+      Pacific/Guadalcanal: Stillehavet / Guadalcanal (Salomonøyene)
+      Pacific/Guam: Stillehavet / Guam
+      Pacific/Honolulu: Stillehavet / Honolulu (Hawaii)
+      Pacific/Kiritimati: Stillehavet / Kiritimati (Kiribati)
+      Pacific/Majuro: Stillehavet / Majuro (Marshalløyene)
+      Pacific/Marquesas: Stillehavet / Marquesasøyene
+      Pacific/Midway: Stillehavet / Midwayøyene
+      Pacific/Norfolk: Stillehavet / Norfolkøya
+      Pacific/Noumea: Stillehavet / Nouméa (Ny-Caledonia)
+      Pacific/Pago_Pago: Stillehavet / Pago Pago (Amerikansk Samoa)
+      Pacific/Pitcairn: Stillehavet / Pitcairnøyene
+      Pacific/Port_Moresby: Stillehavet / Port Moresby (Papua Ny-Guinea)
+      Pacific/Tongatapu: Stillehavet / Tongatapu (Tonga)
