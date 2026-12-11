@@ -21,7 +21,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "haraka": "3.5.1",
+    "haraka": "3.5.2",
     "haraka-plugin-mailauth": "1.1.1"
   },
   "overrides": {
