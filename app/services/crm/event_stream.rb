@@ -52,7 +52,8 @@ module Crm
       SQL
       # Subscription lifecycle events are keyed by subscription, but one
       # subscription can cover several root groups. Emit a current snapshot
-      # per group so the sink never has to infer that many-to-one mapping.
+      # per root group so the sink never has to infer that many-to-one mapping,
+      # without flooding the sink with duplicate inherited subgroup rows.
       # updated_at makes assignment and subscription changes resumable.
       Stream.new(name: "group_subscriptions", id_column: "groups.id", time_cursor: true, sql: <<~SQL.squish),
         SELECT groups.id AS cursor_id,
@@ -69,7 +70,7 @@ module Crm
                  'payment_method', COALESCE(NULLIF(subscriptions.payment_method, ''), 'none'),
                  'expires_at', subscriptions.expires_at,
                  'members_count', subscriptions.members_count,
-                 'inherited', groups.parent_id IS NOT NULL,
+                 'inherited', FALSE,
                  'active', CASE
                    WHEN subscriptions.id IS NULL THEN TRUE
                    ELSE subscriptions.state IN ('active', 'pending')
@@ -77,10 +78,10 @@ module Crm
                  END
                ) AS meta_json
         FROM groups
-        LEFT JOIN groups parents ON parents.id = groups.parent_id
-        LEFT JOIN subscriptions ON subscriptions.id = COALESCE(groups.subscription_id, parents.subscription_id)
+        LEFT JOIN subscriptions ON subscriptions.id = groups.subscription_id
         LEFT JOIN users owners ON owners.id = subscriptions.owner_id
-        WHERE groups.updated_at IS NOT NULL
+        WHERE groups.parent_id IS NULL
+          AND groups.updated_at IS NOT NULL
       SQL
       Stream.new(name: "group_admins", id_column: "groups.id", time_cursor: true, sql: <<~SQL.squish),
         SELECT groups.id AS cursor_id,
