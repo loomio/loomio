@@ -47,12 +47,13 @@ export default new class Session {
     return user;
   }
 
-  signOut() {
+  signOut(redirectTo = '/') {
+    const target = typeof redirectTo === 'string' && redirectTo.startsWith('/') && !redirectTo.startsWith('//') ? redirectTo : '/';
     return signOutSession({
       disableBrowser: () => PushSubscriptionService.disableBrowser(),
       clearCurrentUser: () => { AppConfig.currentUserId = null; },
       destroySession: () => Records.sessions.remote.destroy(''),
-      reload: () => hardReload('/')
+      reload: () => hardReload(target)
     });
   }
 

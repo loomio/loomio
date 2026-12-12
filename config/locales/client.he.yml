@@ -417,6 +417,8 @@ he:
     signed_in_account_tip: ייתכן שנכנסת לחשבון הלא נכון. יש לצאת מהחשבון ולהיכנס שוב עם כתובת אימייל אחרת.
     page_not_found: אנחנו לא יכולים למצוא את זה. יתכן והוא נמחק או הוזז.
     internal_server_error: מצטערים,  היתה כאן שגיאה. אנא נסו שוב.
+    signed_in_account_tip_with_email: החשבון המחובר כעת הוא %{email}. ייתכן שנכנסת לחשבון הלא נכון. יש לצאת מהחשבון ולהיכנס שוב עם כתובת אימייל אחרת.
+    invited_account_mismatch: הזמנה זו נשלחה אל %{invited_email}, אך החשבון המחובר כעת הוא %{current_email}. יש לצאת מהחשבון ולהיכנס עם %{invited_email} כדי לצפות בזה.
   verify_email_notice:
     please_verify: תודה על השתתפותכם! אנא בדקו את המייל שלכם כדי לוודא את הצבעתכם.
   previous_polls_page:
@@ -461,8 +463,8 @@ he:
     title_label: כותרת
     hint: 'רמז לפעם הבאה: נסה להדגיש טקסט לפני שתלחץ על "הצמד".'
   change_volume_form:
-    mobile_channel: "נייד"
-    email_and_mobile_channel: "דוא\"ל ונייד"
+    mobile_channel: נייד
+    email_and_mobile_channel: דוא"ל ונייד
     context_title:
       thread: הגדרות התראות שרשור
       group: הגדרות התראות קבוצתיות
@@ -628,11 +630,11 @@ he:
   thread_nav:
     participants: משתתפים
   sidebar:
-    getting_started: "צעדים ראשונים"
-    get_mobile_app: "הורדת האפליקציה לנייד"
-    get_mobile_app_subtitle: "השתמשו ב-Loomio בטלפון או בטאבלט"
-    add_profile_picture: "הוספת תמונת פרופיל"
-    add_profile_picture_subtitle: "עזרו לאחרים לזהות אתכם"
+    getting_started: צעדים ראשונים
+    get_mobile_app: הורדת האפליקציה לנייד
+    get_mobile_app_subtitle: השתמשו ב-Loomio בטלפון או בטאבלט
+    add_profile_picture: הוספת תמונת פרופיל
+    add_profile_picture_subtitle: עזרו לאחרים לזהות אתכם
     my_groups: הקבוצות שלי
     other_groups: קבוצות אחרות
     all_groups: כל הקבוצות

@@ -452,6 +452,8 @@ lv:
     signed_in_account_tip: Iespējams, esi pierakstījies nepareizajā kontā. Izraksties un pieraksties ar citu e-pasta adresi.
     page_not_found: Lapa nav atrasta. Iespējams, tā ir dzēsta vai pārvietota.
     internal_server_error: Servera kļūda! Lūdzu, mēģini vēlreiz.
+    signed_in_account_tip_with_email: Esi pierakstījies kā %{email}. Iespējams, esi pierakstījies nepareizajā kontā. Izraksties un pieraksties ar citu e-pasta adresi.
+    invited_account_mismatch: Šis ielūgums tika nosūtīts uz %{invited_email}, bet esi pierakstījies kā %{current_email}. Izraksties un pieraksties kā %{invited_email}, lai to skatītu.
   verify_email_notice:
     please_verify: Paldies par dalību! Lūdzu, pārbaudi savu e-pastu — tur ir saite balss apstiprināšanai.
   previous_polls_page:

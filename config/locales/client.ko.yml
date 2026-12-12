@@ -452,6 +452,8 @@ ko:
     signed_in_account_tip: 다른 계정으로 로그인했을 수 있습니다. 로그아웃한 뒤 다른 이메일 주소로 로그인하세요.
     page_not_found: 페이지를 찾을 수 없습니다. 삭제되었거나 이동했을 수 있습니다.
     internal_server_error: 서버 오류가 발생했습니다. 다시 시도하세요.
+    signed_in_account_tip_with_email: "%{email} 계정으로 로그인되어 있습니다. 다른 계정으로 로그인했을 수 있습니다. 로그아웃한 뒤 다른 이메일 주소로 로그인하세요."
+    invited_account_mismatch: 이 초대는 %{invited_email} 주소로 발송되었지만, 현재 %{current_email} 계정으로 로그인되어 있습니다. 이 내용을 보려면 로그아웃한 뒤 %{invited_email} 계정으로 로그인하세요.
   verify_email_notice:
     please_verify: 참여해 주셔서 감사합니다. 이메일에서 투표 인증 링크를 확인하세요.
   previous_polls_page:
@@ -484,8 +486,8 @@ ko:
     email_address_copied_to_clipboard: 이메일 주소를 클립보드에 복사했습니다
     forward_email_to_move_conversation: '도움말: 결정을 내리거나 기록을 남겨야 할 때 이메일 대화를 Loomio로 전달하세요.'
   change_volume_form:
-    mobile_channel: "모바일"
-    email_and_mobile_channel: "이메일 및 모바일"
+    mobile_channel: 모바일
+    email_and_mobile_channel: 이메일 및 모바일
     context:
       group: 이 그룹
       default: 가입한 그룹
@@ -650,11 +652,11 @@ ko:
     public_privacy_notice: 댓글은 웹에서 누구나 볼 수 있습니다.
     sign_in: 로그인하고 참여하세요
   sidebar:
-    getting_started: "시작하기"
-    get_mobile_app: "모바일 앱 받기"
-    get_mobile_app_subtitle: "휴대폰이나 태블릿에서 Loomio 사용하기"
-    add_profile_picture: "프로필 사진 추가"
-    add_profile_picture_subtitle: "다른 사람들이 나를 알아볼 수 있게 하세요"
+    getting_started: 시작하기
+    get_mobile_app: 모바일 앱 받기
+    get_mobile_app_subtitle: 휴대폰이나 태블릿에서 Loomio 사용하기
+    add_profile_picture: 프로필 사진 추가
+    add_profile_picture_subtitle: 다른 사람들이 나를 알아볼 수 있게 하세요
     user_settings: 사용자 설정
     my_groups: 내 그룹
     other_groups: 다른 그룹

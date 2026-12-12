@@ -427,6 +427,8 @@ it:
     signed_in_account_tip: Potresti aver effettuato l'accesso con l'account sbagliato. Esci, quindi accedi con un altro indirizzo email.
     page_not_found: Oggetto non trovato. Potrebbe essere stato rimosso o cancellato.
     internal_server_error: 'Spiacenti, ma qualcosa è andato storto. Riprova più tardi '
+    signed_in_account_tip_with_email: Hai effettuato l'accesso come %{email}. Potresti aver effettuato l'accesso con l'account sbagliato. Esci, quindi accedi con un altro indirizzo email.
+    invited_account_mismatch: Questo invito è stato inviato a %{invited_email}, ma hai effettuato l'accesso come %{current_email}. Esci e accedi come %{invited_email} per vederlo.
   verify_email_notice:
     please_verify: Grazie della partecipazione! Cerca nella tua email un link e cliccaci per verificare il tuo voto.
   previous_polls_page:
@@ -471,8 +473,8 @@ it:
     title_label: Titolo
     hint: 'Suggerimento per la prossima volta: prova a evidenziare del testo prima di fare clic su "Aggiungi".'
   change_volume_form:
-    mobile_channel: "Mobile"
-    email_and_mobile_channel: "Email e mobile"
+    mobile_channel: Mobile
+    email_and_mobile_channel: Email e mobile
     context_title:
       thread: Impostazioni di notifica del thread
       group: Impostazioni di notifica di gruppo
@@ -638,11 +640,11 @@ it:
   thread_nav:
     participants: Partecipanti
   sidebar:
-    getting_started: "Per iniziare"
-    get_mobile_app: "Scarica l'app mobile"
-    get_mobile_app_subtitle: "Usa Loomio sul tuo telefono o tablet"
-    add_profile_picture: "Aggiungi una foto profilo"
-    add_profile_picture_subtitle: "Aiuta le persone a riconoscerti"
+    getting_started: Per iniziare
+    get_mobile_app: Scarica l'app mobile
+    get_mobile_app_subtitle: Usa Loomio sul tuo telefono o tablet
+    add_profile_picture: Aggiungi una foto profilo
+    add_profile_picture_subtitle: Aiuta le persone a riconoscerti
     my_groups: I miei gruppi
     other_groups: Altri gruppi
     all_groups: Tutti i gruppi

@@ -310,7 +310,25 @@ class Api::V1::SnorlaxBase < ActionController::Base
   def respond_with_access_denied(error)
     Rails.logger.error("API Error: #{error.class} - #{error.message}")
     track_forbidden(error)
-    render json: { error: error.message }, root: false, status: :forbidden
+    payload = { error: error.message }
+    if (email = mismatched_invitation_email(error))
+      payload[:invited_email] = email
+    end
+    render json: payload, root: false, status: :forbidden
+  end
+
+  def mismatched_invitation_email(error)
+    return unless respond_to?(:current_user, true) && current_user&.is_logged_in?
+    return unless params[:topic_reader_token].present?
+
+    reader = TopicReader.redeemable.includes(:user).find_by(token: params[:topic_reader_token])
+    return unless reader && reader.user_id != current_user.id && reader.user&.email_verified?
+
+    subject = error.respond_to?(:subject) ? error.subject : nil
+    subject_topic_id = subject.is_a?(Topic) ? subject.id : (subject.respond_to?(:topic_id) ? subject.topic_id : nil)
+    return if subject_topic_id && reader.topic_id != subject_topic_id
+
+    reader.user.email
   end
 
   def track_forbidden(error)

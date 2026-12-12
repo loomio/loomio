@@ -452,6 +452,8 @@ nb:
     signed_in_account_tip: Du kan være logget inn på feil konto. Logg ut og deretter inn med en annen e-postadresse.
     page_not_found: Fant ikke siden. Den kan ha blitt slettet eller flyttet.
     internal_server_error: Serverfeil. Prøv igjen.
+    signed_in_account_tip_with_email: Du er logget inn som %{email}. Du kan være logget inn på feil konto. Logg ut og deretter inn med en annen e-postadresse.
+    invited_account_mismatch: Denne invitasjonen ble sendt til %{invited_email}, men du er logget inn som %{current_email}. Logg ut og logg inn som %{invited_email} for å se dette.
   verify_email_notice:
     please_verify: Takk for at du deltar. Sjekk e-posten din for en lenke til å bekrefte stemmen din.
   previous_polls_page:

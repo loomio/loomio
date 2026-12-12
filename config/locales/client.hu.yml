@@ -419,6 +419,8 @@ hu:
     signed_in_account_tip: Lehet, hogy nem a megfelelő fiókba vagy bejelentkezve. Jelentkezz ki, majd jelentkezz be egy másik e-mail-címmel.
     page_not_found: Ezt nem találjuk. Lehet, hogy törölték vagy áthelyezték.
     internal_server_error: Sajnáljuk, de valami hiba történt. Kérlek próbáld újra.
+    signed_in_account_tip_with_email: A(z) %{email} címmel vagy bejelentkezve. Lehet, hogy nem a megfelelő fiókba vagy bejelentkezve. Jelentkezz ki, majd jelentkezz be egy másik e-mail-címmel.
+    invited_account_mismatch: Ezt a meghívót a(z) %{invited_email} címre küldtük, de a(z) %{current_email} címmel vagy bejelentkezve. A megtekintéshez jelentkezz ki, majd jelentkezz be a(z) %{invited_email} címmel.
   verify_email_notice:
     please_verify: Köszönjük a részvételt! Az e-mailben elküldött linken tudod ellenőrizni a szavazatod.
   previous_polls_page:
@@ -463,8 +465,8 @@ hu:
     title_label: Cím
     hint: 'Tipp a következő alkalomra: Próbáljon meg néhány szöveget kiemelni, mielőtt a „Rögzítés” gombra kattint.'
   change_volume_form:
-    mobile_channel: "Mobil"
-    email_and_mobile_channel: "E-mail és mobil"
+    mobile_channel: Mobil
+    email_and_mobile_channel: E-mail és mobil
     context_title:
       thread: Téma értesítési beállításai
       group: Csoportértesítési beállítások
@@ -630,11 +632,11 @@ hu:
   thread_nav:
     participants: Résztvevők
   sidebar:
-    getting_started: "Első lépések"
-    get_mobile_app: "Mobilalkalmazás letöltése"
-    get_mobile_app_subtitle: "Használd a Loomiót telefonon vagy tableten"
-    add_profile_picture: "Profilkép hozzáadása"
-    add_profile_picture_subtitle: "Segíts másoknak felismerni téged"
+    getting_started: Első lépések
+    get_mobile_app: Mobilalkalmazás letöltése
+    get_mobile_app_subtitle: Használd a Loomiót telefonon vagy tableten
+    add_profile_picture: Profilkép hozzáadása
+    add_profile_picture_subtitle: Segíts másoknak felismerni téged
     my_groups: Saját csoportjaim
     other_groups: Más csoportok
     all_groups: Összes csoport

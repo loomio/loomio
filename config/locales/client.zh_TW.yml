@@ -420,6 +420,8 @@ zh_TW:
     signed_in_account_tip: 您可能登入了錯誤的帳戶。請登出，然後使用其他電子郵件地址登入。
     page_not_found: 我們找不到它。它可能已經被刪除或移動了。
     internal_server_error: 很抱歉，但是有些事情不太對勁。請再試一次。
+    signed_in_account_tip_with_email: 您目前以 %{email} 登入。您可能登入了錯誤的帳戶。請登出，然後使用其他電子郵件地址登入。
+    invited_account_mismatch: 此邀請已寄至 %{invited_email}，但您目前以 %{current_email} 登入。請登出並以 %{invited_email} 登入以檢視此內容。
   verify_email_notice:
     please_verify: 感謝參與！請檢查您的電子郵件來找找驗證您的投票的連結。
   previous_polls_page:
@@ -464,8 +466,8 @@ zh_TW:
     title_label: 標題
     hint: 下次的提示：試著在您點擊「釘選」前先反白某些文字。
   change_volume_form:
-    mobile_channel: "行動裝置"
-    email_and_mobile_channel: "電子郵件與行動裝置"
+    mobile_channel: 行動裝置
+    email_and_mobile_channel: 電子郵件與行動裝置
     context_title:
       thread: 執行緒通知設定
       group: 群組通知設定
@@ -631,11 +633,11 @@ zh_TW:
   thread_nav:
     participants: 參與者
   sidebar:
-    getting_started: "開始使用"
-    get_mobile_app: "取得行動應用程式"
-    get_mobile_app_subtitle: "在手機或平板上使用 Loomio"
-    add_profile_picture: "新增個人頭像"
-    add_profile_picture_subtitle: "讓其他人更容易認出您"
+    getting_started: 開始使用
+    get_mobile_app: 取得行動應用程式
+    get_mobile_app_subtitle: 在手機或平板上使用 Loomio
+    add_profile_picture: 新增個人頭像
+    add_profile_picture_subtitle: 讓其他人更容易認出您
     my_groups: 我的群組
     other_groups: 其他群組
     all_groups: 所有群組

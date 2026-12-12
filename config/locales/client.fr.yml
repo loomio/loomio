@@ -427,6 +427,8 @@ fr:
     signed_in_account_tip: Vous êtes peut-être connecté avec le mauvais compte. Déconnectez-vous, puis reconnectez-vous avec une autre adresse e-mail.
     page_not_found: Nous n’avons pas pu trouver cela. Cela a dû être déplacé ou supprimé.
     internal_server_error: Désolé, mais quelque chose s’est mal passé. Réessayer.
+    signed_in_account_tip_with_email: Vous êtes connecté en tant que %{email}. Vous êtes peut-être connecté avec le mauvais compte. Déconnectez-vous, puis reconnectez-vous avec une autre adresse e-mail.
+    invited_account_mismatch: Cette invitation a été envoyée à %{invited_email}, mais vous êtes connecté en tant que %{current_email}. Déconnectez-vous et reconnectez-vous en tant que %{invited_email} pour le voir.
   verify_email_notice:
     please_verify: Merci d’avoir participé. Consultez vos courriels, un lien vous a été envoyé pour vérifier votre vote.
   previous_polls_page:
@@ -471,8 +473,8 @@ fr:
     title_label: Titre
     hint: 'Astuce pour la prochaine fois : surligner du texte avant de cliquer sur "Epingler".'
   change_volume_form:
-    mobile_channel: "Mobile"
-    email_and_mobile_channel: "E-mail et mobile"
+    mobile_channel: Mobile
+    email_and_mobile_channel: E-mail et mobile
     context_title:
       thread: Paramètres de notification des fils de discussion
       group: Paramètres de notification de groupe
@@ -638,11 +640,11 @@ fr:
   thread_nav:
     participants: Participants
   sidebar:
-    getting_started: "Bien démarrer"
-    get_mobile_app: "Télécharger l'application mobile"
-    get_mobile_app_subtitle: "Utilisez Loomio sur votre téléphone ou tablette"
-    add_profile_picture: "Ajouter une photo de profil"
-    add_profile_picture_subtitle: "Aidez les autres à vous reconnaître"
+    getting_started: Bien démarrer
+    get_mobile_app: Télécharger l'application mobile
+    get_mobile_app_subtitle: Utilisez Loomio sur votre téléphone ou tablette
+    add_profile_picture: Ajouter une photo de profil
+    add_profile_picture_subtitle: Aidez les autres à vous reconnaître
     my_groups: Mes groupes
     other_groups: autres groupes
     all_groups: Tous les groupes

@@ -417,6 +417,8 @@ el:
     signed_in_account_tip: Μπορεί να έχετε συνδεθεί σε λάθος λογαριασμό. Αποσυνδεθείτε και, στη συνέχεια, συνδεθείτε με άλλη διεύθυνση email.
     page_not_found: Ήταν αδύνατον να βρούμε αυτό. Πιθανώς έχει διαγραφεί ή μετακινηθεί.
     internal_server_error: Συγνώμη, αλλά κάτι πήγε λάθος. Παρακαλούμε προσπαθήστε ξανά.
+    signed_in_account_tip_with_email: Έχετε συνδεθεί ως %{email}. Μπορεί να έχετε συνδεθεί σε λάθος λογαριασμό. Αποσυνδεθείτε και, στη συνέχεια, συνδεθείτε με άλλη διεύθυνση email.
+    invited_account_mismatch: Αυτή η πρόσκληση στάλθηκε στο %{invited_email}, αλλά έχετε συνδεθεί ως %{current_email}. Αποσυνδεθείτε και συνδεθείτε ως %{invited_email} για να το δείτε.
   verify_email_notice:
     please_verify: Ευχαριστούμε για τη συμμετοχή! Ελέγξτε το email σας για έναν σύνδεσμο για να επαληθεύσετε την ψήφο σας.
   previous_polls_page:
@@ -461,8 +463,8 @@ el:
     title_label: Τίτλος
     hint: 'Συμβουλή για την επόμενη φορά: Δοκιμάστε να επισημάνετε κάποιο κείμενο προτού κάνετε κλικ στο "Καρφίτσωμα".'
   change_volume_form:
-    mobile_channel: "Κινητό"
-    email_and_mobile_channel: "Email και κινητό"
+    mobile_channel: Κινητό
+    email_and_mobile_channel: Email και κινητό
     context_title:
       thread: Ρυθμίσεις ειδοποιήσεων νήματος
       group: Ρυθμίσεις ειδοποιήσεων ομάδας
@@ -628,11 +630,11 @@ el:
   thread_nav:
     participants: Συμμετέχοντες
   sidebar:
-    getting_started: "Ξεκινώντας"
-    get_mobile_app: "Αποκτήστε την εφαρμογή"
-    get_mobile_app_subtitle: "Χρησιμοποιήστε το Loomio στο τηλέφωνο ή το tablet σας"
-    add_profile_picture: "Προσθήκη φωτογραφίας προφίλ"
-    add_profile_picture_subtitle: "Βοηθήστε τους άλλους να σας αναγνωρίζουν"
+    getting_started: Ξεκινώντας
+    get_mobile_app: Αποκτήστε την εφαρμογή
+    get_mobile_app_subtitle: Χρησιμοποιήστε το Loomio στο τηλέφωνο ή το tablet σας
+    add_profile_picture: Προσθήκη φωτογραφίας προφίλ
+    add_profile_picture_subtitle: Βοηθήστε τους άλλους να σας αναγνωρίζουν
     my_groups: Οι ομάδες μου
     other_groups: Άλλες ομάδες
     all_groups: Όλες οι ομάδες

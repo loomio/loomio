@@ -425,6 +425,8 @@ de:
     signed_in_account_tip: Du bist möglicherweise mit dem falschen Konto angemeldet. Melde dich ab und dann mit einer anderen E-Mail-Adresse wieder an.
     page_not_found: Das konnten wir nicht finden. Es wurde entweder gelöscht oder verschoben.
     internal_server_error: Entschuldigung, etwas ist schiefgegangen. Bitte versuche es erneut.
+    signed_in_account_tip_with_email: Du bist als %{email} angemeldet. Du bist möglicherweise mit dem falschen Konto angemeldet. Melde dich ab und dann mit einer anderen E-Mail-Adresse wieder an.
+    invited_account_mismatch: Diese Einladung wurde an %{invited_email} gesendet, aber du bist als %{current_email} angemeldet. Melde dich ab und als %{invited_email} wieder an, um dies anzuzeigen.
   verify_email_notice:
     please_verify: 'Vielen Dank für dein Teilnahme! Bitte bestätige jetzt deine Stimme via dem Link den wir dir per E-mail zugesendet haben. '
   previous_polls_page:
@@ -469,8 +471,8 @@ de:
     title_label: Titel
     hint: 'Hinweis für nächstes Mal: Versuche etwas Text auszuwählen, bevor du auf "Anheften" klickst.'
   change_volume_form:
-    mobile_channel: "Mobil"
-    email_and_mobile_channel: "E-Mail & Mobil"
+    mobile_channel: Mobil
+    email_and_mobile_channel: E-Mail & Mobil
     context_title:
       thread: Thread-Benachrichtigungseinstellungen
       group: Gruppenbenachrichtigungseinstellungen
@@ -636,11 +638,11 @@ de:
   thread_nav:
     participants: Teilnehmer
   sidebar:
-    getting_started: "Erste Schritte"
-    get_mobile_app: "Mobile App installieren"
-    get_mobile_app_subtitle: "Nutze Loomio auf deinem Smartphone oder Tablet"
-    add_profile_picture: "Profilbild hinzufügen"
-    add_profile_picture_subtitle: "Hilf anderen, dich zu erkennen"
+    getting_started: Erste Schritte
+    get_mobile_app: Mobile App installieren
+    get_mobile_app_subtitle: Nutze Loomio auf deinem Smartphone oder Tablet
+    add_profile_picture: Profilbild hinzufügen
+    add_profile_picture_subtitle: Hilf anderen, dich zu erkennen
     my_groups: Meine Gruppen
     other_groups: Andere Gruppen
     all_groups: Alle Gruppen

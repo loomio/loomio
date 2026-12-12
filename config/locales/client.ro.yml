@@ -417,6 +417,8 @@ ro:
     signed_in_account_tip: Este posibil să fiți conectat la contul greșit. Deconectați-vă, apoi conectați-vă cu o altă adresă de e-mail.
     page_not_found: Nu am gasit nimic corespunzator. Este posibil sa fie sters sau mutat.
     internal_server_error: Ne pare rau, ceva nu a mers cum trebuie. Te rugam sa mai incerci o data.
+    signed_in_account_tip_with_email: Ești conectat ca %{email}. Este posibil să fii conectat la contul greșit. Deconectează-te, apoi conectează-te cu o altă adresă de e-mail.
+    invited_account_mismatch: Această invitație a fost trimisă la %{invited_email}, dar ești conectat ca %{current_email}. Deconectează-te și conectează-te ca %{invited_email} pentru a vedea asta.
   verify_email_notice:
     please_verify: Mulțumim pentru participare! Vă rugăm să vă verificați e-mailul pentru un link pentru a vă verifica votul.
   previous_polls_page:
@@ -461,8 +463,8 @@ ro:
     title_label: Titlu
     hint: 'Sfat pentru data viitoare: încercați să evidențiați un text înainte de a da clic pe „Fixați”.'
   change_volume_form:
-    mobile_channel: "Mobil"
-    email_and_mobile_channel: "E-mail și mobil"
+    mobile_channel: Mobil
+    email_and_mobile_channel: E-mail și mobil
     context_title:
       thread: Setări de notificare pentru firele de discuție
       group: Setări de notificare de grup
@@ -628,11 +630,11 @@ ro:
   thread_nav:
     participants: Participanții
   sidebar:
-    getting_started: "Primii pași"
-    get_mobile_app: "Descarcă aplicația mobilă"
-    get_mobile_app_subtitle: "Folosește Loomio pe telefon sau tabletă"
-    add_profile_picture: "Adaugă o fotografie de profil"
-    add_profile_picture_subtitle: "Ajută-i pe ceilalți să te recunoască"
+    getting_started: Primii pași
+    get_mobile_app: Descarcă aplicația mobilă
+    get_mobile_app_subtitle: Folosește Loomio pe telefon sau tabletă
+    add_profile_picture: Adaugă o fotografie de profil
+    add_profile_picture_subtitle: Ajută-i pe ceilalți să te recunoască
     my_groups: Grupurile mele
     other_groups: Alte grupuri
     all_groups: Toate grupurile

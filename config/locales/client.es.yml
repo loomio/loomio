@@ -419,6 +419,8 @@ es:
     signed_in_account_tip: Es posible que hayas iniciado sesión con la cuenta equivocada. Cierra sesión y vuelve a iniciarla con otra dirección de correo electrónico.
     page_not_found: No encontramos lo que buscas. Puede haber sido borrado o movido.
     internal_server_error: Lo sentimos, algo ha salido mal. Inténtalo de nuevo.
+    signed_in_account_tip_with_email: Has iniciado sesión como %{email}. Es posible que hayas iniciado sesión con la cuenta equivocada. Cierra sesión y vuelve a iniciarla con otra dirección de correo electrónico.
+    invited_account_mismatch: Esta invitación se envió a %{invited_email}, pero has iniciado sesión como %{current_email}. Cierra sesión e inicia sesión como %{invited_email} para ver esto.
   verify_email_notice:
     please_verify: Gracias por participar. Busca en tu bandeja de entrada el enlace para verificar tu voto.
   previous_polls_page:
@@ -463,8 +465,8 @@ es:
     title_label: Título
     hint: 'Indicio para la próxima vez: Intenta resaltar algo de texto antes de clicar "Pin".'
   change_volume_form:
-    mobile_channel: "Móvil"
-    email_and_mobile_channel: "Correo y móvil"
+    mobile_channel: Móvil
+    email_and_mobile_channel: Correo y móvil
     context_title:
       thread: Configuración de notificaciones de subprocesos
       group: Configuración de notificaciones de grupo
@@ -630,11 +632,11 @@ es:
   thread_nav:
     participants: Participantes
   sidebar:
-    getting_started: "Primeros pasos"
-    get_mobile_app: "Obtén la aplicación móvil"
-    get_mobile_app_subtitle: "Usa Loomio en tu teléfono o tableta"
-    add_profile_picture: "Añade una foto de perfil"
-    add_profile_picture_subtitle: "Ayuda a las personas a reconocerte"
+    getting_started: Primeros pasos
+    get_mobile_app: Obtén la aplicación móvil
+    get_mobile_app_subtitle: Usa Loomio en tu teléfono o tableta
+    add_profile_picture: Añade una foto de perfil
+    add_profile_picture_subtitle: Ayuda a las personas a reconocerte
     my_groups: Mis grupos
     other_groups: Otros grupos
     all_groups: Todos los grupos

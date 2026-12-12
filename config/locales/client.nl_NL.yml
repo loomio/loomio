@@ -419,6 +419,8 @@ nl_NL:
     signed_in_account_tip: Je bent mogelijk aangemeld bij het verkeerde account. Meld je af en meld je daarna aan met een ander e-mailadres.
     page_not_found: Dat konden we niet vinden.  Wellicht is het verwijderd of verplaatst.
     internal_server_error: Helaas, er ging iets fout. Probeer het opnieuw.
+    signed_in_account_tip_with_email: Je bent aangemeld als %{email}. Je bent mogelijk aangemeld bij het verkeerde account. Meld je af en meld je daarna aan met een ander e-mailadres.
+    invited_account_mismatch: Deze uitnodiging is verstuurd naar %{invited_email}, maar je bent aangemeld als %{current_email}. Meld je af en meld je aan als %{invited_email} om dit te bekijken.
   verify_email_notice:
     please_verify: Bedankt voor de medewerking! Gelieve je e-mail te controleren op een toegekomen link ter bevestiging van je stemming.
   previous_polls_page:
@@ -463,8 +465,8 @@ nl_NL:
     title_label: Titel
     hint: 'Tip voor de volgende keer: Probeer wat tekst te selecteren voor je op "Pin" klikt.'
   change_volume_form:
-    mobile_channel: "Mobiel"
-    email_and_mobile_channel: "E-mail en mobiel"
+    mobile_channel: Mobiel
+    email_and_mobile_channel: E-mail en mobiel
     context_title:
       thread: Instellingen voor threadmeldingen
       group: Groepsmeldingsinstellingen
@@ -630,11 +632,11 @@ nl_NL:
   thread_nav:
     participants: Deelnemers
   sidebar:
-    getting_started: "Aan de slag"
-    get_mobile_app: "Download de mobiele app"
-    get_mobile_app_subtitle: "Gebruik Loomio op je telefoon of tablet"
-    add_profile_picture: "Profielfoto toevoegen"
-    add_profile_picture_subtitle: "Help anderen je te herkennen"
+    getting_started: Aan de slag
+    get_mobile_app: Download de mobiele app
+    get_mobile_app_subtitle: Gebruik Loomio op je telefoon of tablet
+    add_profile_picture: Profielfoto toevoegen
+    add_profile_picture_subtitle: Help anderen je te herkennen
     my_groups: Mijn groepen
     other_groups: Andere groepen
     all_groups: Alle groepen

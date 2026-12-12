@@ -417,6 +417,8 @@ ru:
     signed_in_account_tip: Возможно, вы вошли не в ту учётную запись. Выйдите из системы, затем войдите снова с другим адресом электронной почты.
     page_not_found: Не найдено. Возможно было удалено или перемещено.
     internal_server_error: Извините, что-то не так. Попробуйте снова.
+    signed_in_account_tip_with_email: Вы вошли как %{email}. Возможно, вы вошли не в ту учётную запись. Выйдите из системы, затем войдите снова с другим адресом электронной почты.
+    invited_account_mismatch: Это приглашение отправлено на %{invited_email}, но вы вошли как %{current_email}. Выйдите из системы и войдите как %{invited_email}, чтобы просмотреть это.
   verify_email_notice:
     please_verify: Спасибо за участие! Пожалуйста, проверьте почтовый ящик, мы выслали на него ссылку, чтобы верифицировать Ваше голосование
   previous_polls_page:
@@ -461,8 +463,8 @@ ru:
     title_label: Название
     hint: 'Совет на следующий раз: попробуйте выделить текст, прежде чем нажать «Закрепить».'
   change_volume_form:
-    mobile_channel: "Мобильный"
-    email_and_mobile_channel: "Эл. почта и мобильный"
+    mobile_channel: Мобильный
+    email_and_mobile_channel: Эл. почта и мобильный
     context_title:
       thread: Настройки уведомлений в ветке обсуждения
       group: Настройки групповых уведомлений
@@ -628,11 +630,11 @@ ru:
   thread_nav:
     participants: Участники
   sidebar:
-    getting_started: "Начало работы"
-    get_mobile_app: "Скачать мобильное приложение"
-    get_mobile_app_subtitle: "Пользуйтесь Loomio на телефоне или планшете"
-    add_profile_picture: "Добавить фото профиля"
-    add_profile_picture_subtitle: "Помогите участникам узнавать вас"
+    getting_started: Начало работы
+    get_mobile_app: Скачать мобильное приложение
+    get_mobile_app_subtitle: Пользуйтесь Loomio на телефоне или планшете
+    add_profile_picture: Добавить фото профиля
+    add_profile_picture_subtitle: Помогите участникам узнавать вас
     my_groups: Мои группы
     other_groups: Другие группы
     all_groups: Все группы

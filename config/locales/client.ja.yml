@@ -416,6 +416,8 @@ ja:
     signed_in_account_tip: 別のアカウントでログインしている可能性があります。ログアウトしてから、別のメールアドレスでログインしてください。
     page_not_found: それを見つけることができませんでした。削除または移動された可能性があります。
     internal_server_error: 申し訳ありませんが、問題が発生しました。もう一度試してください。
+    signed_in_account_tip_with_email: "%{email} でログインしています。別のアカウントでログインしている可能性があります。ログアウトしてから、別のメールアドレスでログインしてください。"
+    invited_account_mismatch: この招待は %{invited_email} に送信されましたが、現在は %{current_email} でログインしています。これを閲覧するには、ログアウトして %{invited_email} でログインしてください。
   verify_email_notice:
     please_verify: ご参加いただきありがとうございました！投票を確認するためのリンクがある電子メールを確認してください。
   previous_polls_page:
@@ -460,8 +462,8 @@ ja:
     title_label: タイトル
     hint: '次回のヒント: [ピン留め] をクリックする前に、テキストを強調表示してみてください。'
   change_volume_form:
-    mobile_channel: "モバイル"
-    email_and_mobile_channel: "メールとモバイル"
+    mobile_channel: モバイル
+    email_and_mobile_channel: メールとモバイル
     context_title:
       thread: スレッド通知設定
       group: グループ通知設定
@@ -627,11 +629,11 @@ ja:
   thread_nav:
     participants: 参加者
   sidebar:
-    getting_started: "はじめに"
-    get_mobile_app: "モバイルアプリを入手"
-    get_mobile_app_subtitle: "スマートフォンやタブレットでLoomioを使う"
-    add_profile_picture: "プロフィール写真を追加"
-    add_profile_picture_subtitle: "他のメンバーがあなたを認識しやすくなります"
+    getting_started: はじめに
+    get_mobile_app: モバイルアプリを入手
+    get_mobile_app_subtitle: スマートフォンやタブレットでLoomioを使う
+    add_profile_picture: プロフィール写真を追加
+    add_profile_picture_subtitle: 他のメンバーがあなたを認識しやすくなります
     my_groups: 私のグループ
     other_groups: その他のグループ
     all_groups: すべてのグループ

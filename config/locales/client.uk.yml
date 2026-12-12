@@ -420,6 +420,8 @@ uk:
     signed_in_account_tip: Можливо, ви ввійшли не в той обліковий запис. Вийдіть, а потім увійдіть з іншою адресою електронної пошти.
     page_not_found: Ми не змогли це знайти. Можливо воно було видалене або переміщено.
     internal_server_error: На жаль щось пішло не так. Будь ласка спробуйте ще раз.
+    signed_in_account_tip_with_email: Ви ввійшли як %{email}. Можливо, ви ввійшли не в той обліковий запис. Вийдіть, а потім увійдіть з іншою адресою електронної пошти.
+    invited_account_mismatch: Це запрошення надіслано на %{invited_email}, але ви ввійшли як %{current_email}. Вийдіть і ввійдіть як %{invited_email}, щоб переглянути це.
   verify_email_notice:
     please_verify: Дякуємо за участь! Будь ласка, перевірте свою пошту та підтвердіть свій голос за посиланням.
   previous_polls_page:
@@ -464,8 +466,8 @@ uk:
     title_label: Назва
     hint: 'Підказка для наступного разу: Спробуйте виділити текст, перш ніж натиснути кнопку "Закріпити".'
   change_volume_form:
-    mobile_channel: "Мобільний"
-    email_and_mobile_channel: "Ел. пошта та мобільний"
+    mobile_channel: Мобільний
+    email_and_mobile_channel: Ел. пошта та мобільний
     context_title:
       thread: Налаштування сповіщень про теми
       group: Налаштування групових сповіщень
@@ -631,11 +633,11 @@ uk:
   thread_nav:
     participants: Учасники
   sidebar:
-    getting_started: "Початок роботи"
-    get_mobile_app: "Встановити мобільний застосунок"
-    get_mobile_app_subtitle: "Користуйтеся Loomio на телефоні або планшеті"
-    add_profile_picture: "Додати фото профілю"
-    add_profile_picture_subtitle: "Допоможіть іншим упізнавати вас"
+    getting_started: Початок роботи
+    get_mobile_app: Встановити мобільний застосунок
+    get_mobile_app_subtitle: Користуйтеся Loomio на телефоні або планшеті
+    add_profile_picture: Додати фото профілю
+    add_profile_picture_subtitle: Допоможіть іншим упізнавати вас
     my_groups: Мої групи
     other_groups: Інші групи
     all_groups: Всі групи

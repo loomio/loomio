@@ -452,6 +452,8 @@ lt:
     signed_in_account_tip: Gali būti, kad prisijungei prie netinkamos paskyros. Atsijunk ir prisijunk su kitu el. pašto adresu.
     page_not_found: Puslapis nerastas. Jis galėjo būti ištrintas arba perkeltas.
     internal_server_error: Serverio klaida! Bandyk dar kartą.
+    signed_in_account_tip_with_email: Prisijungei kaip %{email}. Gali būti, kad prisijungei prie netinkamos paskyros. Atsijunk ir prisijunk su kitu el. pašto adresu.
+    invited_account_mismatch: Šis kvietimas išsiųstas %{invited_email}, bet prisijungei kaip %{current_email}. Atsijunk ir prisijunk kaip %{invited_email}, kad galėtum tai peržiūrėti.
   verify_email_notice:
     please_verify: Ačiū už dalyvavimą! Patikrink savo el. paštą – ten rasi nuorodą balsui patvirtinti.
   previous_polls_page:

@@ -439,6 +439,8 @@ be:
     signed_in_account_tip: Магчыма, вы ўвайшлі ў няправільны ўліковы запіс. Выйдзіце, а затым увайдзіце з іншым адрасам электроннай пошты.
     page_not_found: Старонка не знойдзена. Магчыма, яна была выдалена або перамешчана.
     internal_server_error: Памылка сервера! Паўтарыце спробу.
+    signed_in_account_tip_with_email: Вы ўвайшлі як %{email}. Магчыма, вы ўвайшлі ў няправільны ўліковы запіс. Выйдзіце, а затым увайдзіце з іншым адрасам электроннай пошты.
+    invited_account_mismatch: Гэта запрашэнне было адпраўлена на %{invited_email}, але вы ўвайшлі як %{current_email}. Выйдзіце і ўвайдзіце як %{invited_email}, каб праглядзець гэта.
   verify_email_notice:
     please_verify: Дзякуй за ўдзел! Калі ласка, праверце сваю электронную пошту, каб атрымаць спасылку для пацверджання вашага голасу.
   previous_polls_page:
@@ -481,8 +483,8 @@ be:
     title_label: Назва
     hint: 'Падказка на наступны раз: паспрабуйце вылучыць нейкі тэкст, перш чым націснуць кнопку «Замацаваць».'
   change_volume_form:
-    mobile_channel: "Мабільны"
-    email_and_mobile_channel: "Эл. пошта і мабільны"
+    mobile_channel: Мабільны
+    email_and_mobile_channel: Эл. пошта і мабільны
     context_title:
       thread: Налады апавяшчэнняў аб ланцужках паведамленняў
       group: Налады групавых апавяшчэнняў
@@ -648,11 +650,11 @@ be:
     public_privacy_notice: Ваш каментар будзе бачны ўсім у сеціве.
     sign_in: Увайдзіце, каб прыняць удзел
   sidebar:
-    getting_started: "Пачатак працы"
-    get_mobile_app: "Усталяваць мабільную праграму"
-    get_mobile_app_subtitle: "Карыстайцеся Loomio на тэлефоне або планшэце"
-    add_profile_picture: "Дадаць фота профілю"
-    add_profile_picture_subtitle: "Дапамажыце іншым пазнаваць вас"
+    getting_started: Пачатак працы
+    get_mobile_app: Усталяваць мабільную праграму
+    get_mobile_app_subtitle: Карыстайцеся Loomio на тэлефоне або планшэце
+    add_profile_picture: Дадаць фота профілю
+    add_profile_picture_subtitle: Дапамажыце іншым пазнаваць вас
     user_settings: Налады карыстальніка
     my_groups: Мае групы
     other_groups: Іншыя групы

@@ -419,6 +419,8 @@ pl:
     signed_in_account_tip: Możesz być zalogowany na niewłaściwe konto. Wyloguj się, a następnie zaloguj się przy użyciu innego adresu e-mail.
     page_not_found: Nie udało się tego znaleźć. Możliwe, że zostało to usunięte lub przeniesione.
     internal_server_error: Przykro nam, ale coś poszło nie tak. Spróbuj jeszcze raz.
+    signed_in_account_tip_with_email: Zalogowano jako %{email}. Możliwe, że to niewłaściwe konto. Wyloguj się, a następnie zaloguj przy użyciu innego adresu e-mail.
+    invited_account_mismatch: To zaproszenie wysłano na adres %{invited_email}, ale zalogowano jako %{current_email}. Wyloguj się i zaloguj jako %{invited_email}, aby to zobaczyć.
   verify_email_notice:
     please_verify: Dziękujemy za udział! Sprawdź swoją skrzynkę e-mail w poszukiwaniu linku do weryfikacji Twojego głosu.
   previous_polls_page:
@@ -463,8 +465,8 @@ pl:
     title_label: Tytuł
     hint: 'Wskazówka na następny raz: Spróbuj zaznaczyć jakiś tekst, zanim klikniesz "Przypnij". '
   change_volume_form:
-    mobile_channel: "Mobilne"
-    email_and_mobile_channel: "E-mail i mobilne"
+    mobile_channel: Mobilne
+    email_and_mobile_channel: E-mail i mobilne
     context_title:
       thread: Ustawienia powiadomień wątków
       group: Ustawienia powiadomień grupowych
@@ -630,11 +632,11 @@ pl:
   thread_nav:
     participants: Uczestnicy
   sidebar:
-    getting_started: "Pierwsze kroki"
-    get_mobile_app: "Pobierz aplikację mobilną"
-    get_mobile_app_subtitle: "Korzystaj z Loomio na telefonie lub tablecie"
-    add_profile_picture: "Dodaj zdjęcie profilowe"
-    add_profile_picture_subtitle: "Pomóż innym Cię rozpoznać"
+    getting_started: Pierwsze kroki
+    get_mobile_app: Pobierz aplikację mobilną
+    get_mobile_app_subtitle: Korzystaj z Loomio na telefonie lub tablecie
+    add_profile_picture: Dodaj zdjęcie profilowe
+    add_profile_picture_subtitle: Pomóż innym Cię rozpoznać
     my_groups: Moje grupy
     other_groups: Inne grupy
     all_groups: Wszystkie grupy

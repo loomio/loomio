@@ -417,6 +417,8 @@ tr:
     signed_in_account_tip: Yanlış hesapta oturum açmış olabilirsiniz. Oturumu kapatın, ardından başka bir e-posta adresiyle oturum açın.
     page_not_found: Bulunamadı. Bu taşınmış veya silinmiş olabilir.
     internal_server_error: Üzgünüz, yanlış giden birşeyler oldu. Lütfen tekrar deneyin.
+    signed_in_account_tip_with_email: "%{email} olarak oturum açtınız. Yanlış hesapta oturum açmış olabilirsiniz. Oturumu kapatın, ardından başka bir e-posta adresiyle oturum açın."
+    invited_account_mismatch: Bu davet %{invited_email} adresine gönderildi, ancak %{current_email} olarak oturum açtınız. Bunu görüntülemek için oturumu kapatın ve %{invited_email} olarak oturum açın.
   verify_email_notice:
     please_verify: Katıldığınız için teşekkürler! Oyunuzu doğrulamak için lütfen e-postanızı kontrol edin.
   previous_polls_page:
@@ -461,8 +463,8 @@ tr:
     title_label: Başlık
     hint: 'Bir sonraki sefer için ipucu: "Sabitle"ye tıklamadan önce bir metni vurgulamayı deneyin.'
   change_volume_form:
-    mobile_channel: "Mobil"
-    email_and_mobile_channel: "E-posta ve mobil"
+    mobile_channel: Mobil
+    email_and_mobile_channel: E-posta ve mobil
     context_title:
       thread: Konu bildirim ayarları
       group: Grup bildirim ayarları
@@ -628,11 +630,11 @@ tr:
   thread_nav:
     participants: Katılımcılar
   sidebar:
-    getting_started: "Başlarken"
-    get_mobile_app: "Mobil uygulamayı edinin"
-    get_mobile_app_subtitle: "Loomio'yu telefonunuzda veya tabletinizde kullanın"
-    add_profile_picture: "Profil fotoğrafı ekleyin"
-    add_profile_picture_subtitle: "İnsanların sizi tanımasına yardımcı olun"
+    getting_started: Başlarken
+    get_mobile_app: Mobil uygulamayı edinin
+    get_mobile_app_subtitle: Loomio'yu telefonunuzda veya tabletinizde kullanın
+    add_profile_picture: Profil fotoğrafı ekleyin
+    add_profile_picture_subtitle: İnsanların sizi tanımasına yardımcı olun
     my_groups: Gruplarım
     other_groups: Diğer gruplar
     all_groups: Tüm gruplar

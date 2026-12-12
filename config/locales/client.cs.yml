@@ -452,6 +452,8 @@ cs:
     signed_in_account_tip: Možná používáš jiný účet. Odhlas se a přihlas se s jinou e-mailovou adresou.
     page_not_found: Stránka nenalezena. Možná byla smazána nebo přesunuta.
     internal_server_error: Chyba serveru. Zkus to prosím znovu.
+    signed_in_account_tip_with_email: Máš přihlášený účet %{email}. Možná používáš jiný účet. Odhlas se a přihlas se s jinou e-mailovou adresou.
+    invited_account_mismatch: Tato pozvánka přišla na %{invited_email}, ale máš přihlášený účet %{current_email}. Pro zobrazení se odhlas a přihlas jako %{invited_email}.
   verify_email_notice:
     please_verify: Díky za účast. V e-mailu najdeš odkaz k ověření svého hlasu.
   previous_polls_page:

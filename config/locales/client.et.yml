@@ -452,6 +452,8 @@ et:
     signed_in_account_tip: Võid olla sisse logitud valele kontole. Logi välja ja logi sisse teise e-posti aadressiga.
     page_not_found: Lehte ei leitud. See võib olla kustutatud või teisaldatud.
     internal_server_error: Serveri viga! Palun proovi uuesti.
+    signed_in_account_tip_with_email: Oled sisse logitud kui %{email}. Võid olla sisse logitud valele kontole. Logi välja ja logi sisse teise e-posti aadressiga.
+    invited_account_mismatch: See kutse saadeti aadressile %{invited_email}, kuid oled sisse logitud kui %{current_email}. Selle vaatamiseks logi välja ja logi sisse kui %{invited_email}.
   verify_email_notice:
     please_verify: Aitäh osalemast! Kontrolli oma e-posti, et leida link oma hääle kinnitamiseks.
   previous_polls_page:

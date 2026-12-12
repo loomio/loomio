@@ -442,6 +442,8 @@ zh_CN:
     signed_in_account_tip: 您可能登录了错误的账户。请退出登录，然后使用其他电子邮件地址登录。
     page_not_found: 页面未找到。该页面可能已被删除或移动。
     internal_server_error: 服务器错误！请重试。
+    signed_in_account_tip_with_email: 您当前以 %{email} 登录。您可能登录了错误的账户。请退出登录，然后使用其他电子邮件地址登录。
+    invited_account_mismatch: 此邀请已发送给 %{invited_email}，但您当前以 %{current_email} 登录。请退出登录，再以 %{invited_email} 登录查看此内容。
   verify_email_notice:
     please_verify: 感谢您的参与！请查看您的电子邮件，其中包含验证投票的链接。
   previous_polls_page:
@@ -484,8 +486,8 @@ zh_CN:
     title_label: 标题
     hint: 下次提示：点击“固定”之前，请先选中一些文本。
   change_volume_form:
-    mobile_channel: "手机"
-    email_and_mobile_channel: "电子邮件和手机"
+    mobile_channel: 手机
+    email_and_mobile_channel: 电子邮件和手机
     context_title:
       thread: 帖子通知设置
       group: 群组通知设置
@@ -648,11 +650,11 @@ zh_CN:
     share_on_poll: 提出问题或分享新信息
     type_at_to_notify_people: 输入{'@'}即可通知他人
   sidebar:
-    getting_started: "开始使用"
-    get_mobile_app: "获取移动应用"
-    get_mobile_app_subtitle: "在手机或平板上使用 Loomio"
-    add_profile_picture: "添加个人头像"
-    add_profile_picture_subtitle: "让其他人更容易认出您"
+    getting_started: 开始使用
+    get_mobile_app: 获取移动应用
+    get_mobile_app_subtitle: 在手机或平板上使用 Loomio
+    add_profile_picture: 添加个人头像
+    add_profile_picture_subtitle: 让其他人更容易认出您
     user_settings: 用户设置
     my_groups: 我的群组
     other_groups: 其他群

@@ -435,4 +435,51 @@ class Api::V1::TopicItemsControllerTest < ActionController::TestCase
     assert json['discussions'].present?, "Expected discussions in response"
     assert json['topics'][0]['topic_reader_id'].present?
   end
+
+  # -- Topic reader token access & mismatch reporting --
+
+  test "signed in user with another verified user's topic_reader_token gets 403 with invited_email" do
+    reader = topic_readers(:guest_normal_reader)
+    sign_in users(:alien)
+
+    get :index, params: { discussion_id: @discussion.id, topic_reader_token: reader.token }, format: :json
+    assert_response :forbidden
+
+    json = JSON.parse(response.body)
+    assert_equal reader.user.email, json['invited_email']
+  end
+
+  test "signed in user with topic_reader_token for a different topic or revoked invite omits invited_email" do
+    sign_in users(:alien)
+
+    get :index, params: {
+      discussion_id: @discussion.id,
+      topic_reader_token: topic_readers(:direct_guest_normal_reader).token
+    }, format: :json
+    assert_response :forbidden
+    assert_nil JSON.parse(response.body)['invited_email']
+
+    get :index, params: {
+      discussion_id: @discussion.id,
+      topic_reader_token: topic_readers(:former_guest_loud_reader).token
+    }, format: :json
+    assert_response :forbidden
+    assert_nil JSON.parse(response.body)['invited_email']
+  end
+
+  test "logged out user with verified guest topic_reader_token gets 403 without invited_email" do
+    reader = topic_readers(:guest_normal_reader)
+
+    get :index, params: { discussion_id: @discussion.id, topic_reader_token: reader.token }, format: :json
+    assert_response :forbidden
+    assert_nil JSON.parse(response.body)['invited_email']
+  end
+
+  test "logged out user with unverified unaccepted guest topic_reader_token can preview topic_items" do
+    reader = topic_readers(:guest_normal_reader)
+    reader.user.update_column(:email_verified, false)
+
+    get :index, params: { discussion_id: @discussion.id, topic_reader_token: reader.token }, format: :json
+    assert_response :success
+  end
 end

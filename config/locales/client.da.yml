@@ -417,6 +417,8 @@ da:
     signed_in_account_tip: Du er muligvis logget ind på den forkerte konto. Log ud, og log derefter ind med en anden e-mailadresse.
     page_not_found: Vi kunne ikke finde det du bad om. Måske er det blevet slettet eller flyttet,
     internal_server_error: Noget gik desværre galt. Prøv igen.
+    signed_in_account_tip_with_email: Du er logget ind som %{email}. Du er muligvis logget ind på den forkerte konto. Log ud, og log derefter ind med en anden e-mailadresse.
+    invited_account_mismatch: Denne invitation blev sendt til %{invited_email}, men du er logget ind som %{current_email}. Log ud, og log ind som %{invited_email} for at se dette.
   verify_email_notice:
     please_verify: Tak for din deltagelse! Tjek venligst din e-mail for et link til at bekræfte din stemme.
   previous_polls_page:
@@ -461,8 +463,8 @@ da:
     title_label: Titel
     hint: 'Tip til næste gang: Prøv at fremhæve noget tekst, før du klikker på "Fastgør".'
   change_volume_form:
-    mobile_channel: "Mobil"
-    email_and_mobile_channel: "E-mail og mobil"
+    mobile_channel: Mobil
+    email_and_mobile_channel: E-mail og mobil
     context_title:
       thread: Indstillinger for trådnotifikationer
       group: Indstillinger for gruppenotifikationer
@@ -628,11 +630,11 @@ da:
   thread_nav:
     participants: Deltagere
   sidebar:
-    getting_started: "Kom godt i gang"
-    get_mobile_app: "Hent mobilappen"
-    get_mobile_app_subtitle: "Brug Loomio på din telefon eller tablet"
-    add_profile_picture: "Tilføj et profilbillede"
-    add_profile_picture_subtitle: "Hjælp andre med at genkende dig"
+    getting_started: Kom godt i gang
+    get_mobile_app: Hent mobilappen
+    get_mobile_app_subtitle: Brug Loomio på din telefon eller tablet
+    add_profile_picture: Tilføj et profilbillede
+    add_profile_picture_subtitle: Hjælp andre med at genkende dig
     my_groups: Mine grupper
     other_groups: Andre grupper
     all_groups: Alle grupper

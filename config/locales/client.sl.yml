@@ -417,6 +417,8 @@ sl:
     signed_in_account_tip: Morda ste prijavljeni v napačen račun. Odjavite se in se nato prijavite z drugim e-poštnim naslovom.
     page_not_found: Tega nismo mogli najti. Morda je bil izbrisan ali premaknjen.
     internal_server_error: Žal nam je, ampak nekaj je šlo narobe. Prosim poskusite ponovno.
+    signed_in_account_tip_with_email: Prijavljeni ste kot %{email}. Morda ste prijavljeni v napačen račun. Odjavite se in se nato prijavite z drugim e-poštnim naslovom.
+    invited_account_mismatch: To povabilo je bilo poslano na %{invited_email}, vendar ste prijavljeni kot %{current_email}. Za ogled se odjavite in prijavite kot %{invited_email}.
   verify_email_notice:
     please_verify: Hvala za sodelovanje! Preverite svojo e-pošto za povezavo za potrditev vašega glasovanja.
   previous_polls_page:
@@ -461,8 +463,8 @@ sl:
     title_label: Naslov
     hint: 'Namig za naslednjič: Poskusite označiti nekaj besedila, preden kliknete »Pripni«.'
   change_volume_form:
-    mobile_channel: "Mobilna"
-    email_and_mobile_channel: "E-pošta in mobilna"
+    mobile_channel: Mobilna
+    email_and_mobile_channel: E-pošta in mobilna
     context_title:
       thread: Nastavitve obveščanja o nitih
       group: Nastavitve obvestil skupine
@@ -628,11 +630,11 @@ sl:
   thread_nav:
     participants: Udeleženci
   sidebar:
-    getting_started: "Začetek"
-    get_mobile_app: "Prenesi mobilno aplikacijo"
-    get_mobile_app_subtitle: "Uporabljaj Loomio na telefonu ali tablici"
-    add_profile_picture: "Dodaj sliko profila"
-    add_profile_picture_subtitle: "Pomagaj drugim, da te prepoznajo"
+    getting_started: Začetek
+    get_mobile_app: Prenesi mobilno aplikacijo
+    get_mobile_app_subtitle: Uporabljaj Loomio na telefonu ali tablici
+    add_profile_picture: Dodaj sliko profila
+    add_profile_picture_subtitle: Pomagaj drugim, da te prepoznajo
     my_groups: Moje skupine
     other_groups: Druge skupine
     all_groups: Vse skupine

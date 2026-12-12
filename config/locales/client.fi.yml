@@ -417,6 +417,8 @@ fi:
     signed_in_account_tip: Olet ehkä kirjautunut väärälle tilille. Kirjaudu ulos ja kirjaudu sitten sisään toisella sähköpostiosoitteella.
     page_not_found: Emme voineet löytää tätä. Se voi olla poistettu tai siirretty.
     internal_server_error: Olemme pahoillamme, mutta jotain meni pieleen. Ole hyvä ja koeta uudestaan.
+    signed_in_account_tip_with_email: Olet kirjautunut sisään osoitteella %{email}. Olet ehkä kirjautunut väärälle tilille. Kirjaudu ulos ja kirjaudu sitten sisään toisella sähköpostiosoitteella.
+    invited_account_mismatch: Tämä kutsu lähetettiin osoitteeseen %{invited_email}, mutta olet kirjautunut sisään osoitteella %{current_email}. Kirjaudu ulos ja kirjaudu sisään osoitteella %{invited_email} nähdäksesi tämän.
   verify_email_notice:
     please_verify: Kiitos osallistumisesta! Tarkista sähköpostistasi linkki äänesi vahvistamiseksi.
   previous_polls_page:
@@ -461,8 +463,8 @@ fi:
     title_label: Otsikko
     hint: 'Vihje seuraavaa kertaa varten: Yritä korostaa tekstiä ennen kuin napsautat "Kiinnitä".'
   change_volume_form:
-    mobile_channel: "Mobiili"
-    email_and_mobile_channel: "Sähköposti ja mobiili"
+    mobile_channel: Mobiili
+    email_and_mobile_channel: Sähköposti ja mobiili
     context_title:
       thread: Keskusteluilmoitusten asetukset
       group: Ryhmäilmoitusten asetukset
@@ -628,11 +630,11 @@ fi:
   thread_nav:
     participants: Osallistujat
   sidebar:
-    getting_started: "Aloittaminen"
-    get_mobile_app: "Hanki mobiilisovellus"
-    get_mobile_app_subtitle: "Käytä Loomiota puhelimella tai tabletilla"
-    add_profile_picture: "Lisää profiilikuva"
-    add_profile_picture_subtitle: "Auta muita tunnistamaan sinut"
+    getting_started: Aloittaminen
+    get_mobile_app: Hanki mobiilisovellus
+    get_mobile_app_subtitle: Käytä Loomiota puhelimella tai tabletilla
+    add_profile_picture: Lisää profiilikuva
+    add_profile_picture_subtitle: Auta muita tunnistamaan sinut
     my_groups: Minun ryhmäni
     other_groups: Muut ryhmät
     all_groups: Kaikki ryhmät
