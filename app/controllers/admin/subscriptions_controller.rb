@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 class Admin::SubscriptionsController < Admin::BaseController
+  before_action :require_subscriptions_enabled!
   before_action :load_subscription, only: %i[show edit update]
 
   def index
@@ -25,6 +26,10 @@ class Admin::SubscriptionsController < Admin::BaseController
   end
 
   private
+
+  def require_subscriptions_enabled!
+    head :not_found unless AppConfig.subscriptions_enabled?
+  end
 
   def load_subscription
     @subscription = Subscription.find(params[:id])

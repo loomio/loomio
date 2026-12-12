@@ -4,6 +4,8 @@ require "test_helper"
 
 class Admin::SubscriptionsControllerTest < ActionController::TestCase
   setup do
+    @subscriptions_env_previous = ENV["LOOMIO_SUBSCRIPTIONS"]
+    ENV["LOOMIO_SUBSCRIPTIONS"] = "1"
     @admin = users(:admin)
     @subscription = Subscription.create!(
       owner: @admin,
@@ -12,6 +14,22 @@ class Admin::SubscriptionsControllerTest < ActionController::TestCase
       payment_method: "manual",
       chargify_subscription_id: 12345
     )
+  end
+
+  teardown do
+    if @subscriptions_env_previous.nil?
+      ENV.delete("LOOMIO_SUBSCRIPTIONS")
+    else
+      ENV["LOOMIO_SUBSCRIPTIONS"] = @subscriptions_env_previous
+    end
+  end
+
+  test "returns 404 when LOOMIO_SUBSCRIPTIONS is not enabled" do
+    ENV.delete("LOOMIO_SUBSCRIPTIONS")
+    sign_in @admin
+
+    get :index
+    assert_response :not_found
   end
 
   test "index redirects unauthenticated and non-admin users" do

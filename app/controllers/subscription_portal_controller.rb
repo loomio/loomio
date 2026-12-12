@@ -1,4 +1,5 @@
 class SubscriptionPortalController < ApplicationController
+  before_action :require_subscriptions_enabled!
   before_action :authenticate_user!
 
   def index
@@ -19,6 +20,10 @@ class SubscriptionPortalController < ApplicationController
   end
 
   private
+
+  def require_subscriptions_enabled!
+    head :not_found unless AppConfig.subscriptions_enabled?
+  end
 
   def open_portal_for_group
     group = find_manageable_group(allow_member_for_new_purchase: true)
