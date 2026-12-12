@@ -41,15 +41,6 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_redirected_to "https://subscriptions.example/session/grant"
   end
 
-  test "manages a Chargify subscription through the existing upgrade flow" do
-    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "chargify", chargify_subscription_id: 123))
-
-    get :manage, params: { group_id: @group.id }
-
-    assert_redirected_to "/upgrade/#{@group.id}"
-    assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
-  end
-
   test "shows custom-managed subscription status page without self-service switch for manual/barter/paypal plans" do
     @group.update!(subscription: Subscription.create!(
       owner: @user,
@@ -150,16 +141,6 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_requested(:post, "https://subscriptions.example/api/v1/sessions") do |request|
       JSON.parse(request.body).dig("session", "billing_owner") == "native"
     end
-  end
-
-  test "keeps a Chargify-billed group on its existing upgrade flow" do
-    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "manual",
-      chargify_subscription_id: 123))
-
-    get :show, params: { group_id: @group.id }
-
-    assert_redirected_to "/upgrade/#{@group.id}"
-    assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
   end
 
   test "manages a cut-over subscription natively" do

@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 class Admin::SubscriptionsController < Admin::BaseController
-  before_action :load_subscription, only: %i[show edit update refresh]
+  before_action :load_subscription, only: %i[show edit update]
 
   def index
     subscriptions, pagination = paginate(filtered_subscriptions)
@@ -18,24 +18,10 @@ class Admin::SubscriptionsController < Admin::BaseController
 
   def update
     if @subscription.update(subscription_params)
-      if params[:refresh_from_chargify].present? && !@subscription.billing_owner_native?
-        refresh_from_chargify
-        redirect_to admin_subscription_path(@subscription), notice: "Subscription updated and refreshed from Chargify"
-      else
-        redirect_to admin_subscription_path(@subscription), notice: "Subscription updated"
-      end
+      redirect_to admin_subscription_path(@subscription), notice: "Subscription updated"
     else
       render Views::Admin::Subscriptions::Edit.new(subscription: @subscription), status: :unprocessable_entity
     end
-  end
-
-  def refresh
-    if @subscription.billing_owner_native?
-      return redirect_to admin_subscription_path(@subscription), alert: "Loomio Subscriptions manages this subscription"
-    end
-
-    refresh_from_chargify
-    redirect_to admin_subscription_path(@subscription), notice: "Subscription refreshed"
   end
 
   private
@@ -77,16 +63,5 @@ class Admin::SubscriptionsController < Admin::BaseController
     )
     # Native plans are product codes owned by the subscription service.
     @subscription.billing_owner_native? ? permitted.except(:plan) : permitted
-  end
-
-  def subscription_service
-    SubscriptionService
-  end
-
-  def refresh_from_chargify
-    subscription_service.update(
-      subscription: @subscription,
-      params: subscription_service.chargify_get(@subscription.chargify_subscription_id)
-    )
   end
 end

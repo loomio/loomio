@@ -13,7 +13,7 @@ class Views::Admin::Subscriptions::Edit < Views::Admin::Layout
       if @subscription.billing_owner_native?
         plan_field_native(form)
       else
-        select_field(form, :plan, plan_choices)
+        field(form, :plan)
       end
       select_field(form, :payment_method, Subscription::PAYMENT_METHODS)
       select_field(form, :state, Subscription::STATES)
@@ -27,22 +27,10 @@ class Views::Admin::Subscriptions::Edit < Views::Admin::Layout
       field(form, :chargify_subscription_id)
       field(form, :owner_id, type: :number_field)
       form.submit("Save subscription", class: "admin-button")
-      unless @subscription.billing_owner_native?
-        form.button("Save and refresh from Chargify", name: "refresh_from_chargify", value: "1", class: "admin-button")
-      end
     end
   end
 
   private
-
-  # Keep the stored plan selectable so saving the form never silently resets
-  # it to the first Chargify plan.
-  def plan_choices
-    choices = Object.const_defined?(:SubscriptionService) ? SubscriptionService::PLANS.keys : []
-    return choices if @subscription.plan.blank? || choices.include?(@subscription.plan)
-
-    [ @subscription.plan, *choices ]
-  end
 
   # The subscription service owns native plans; a disabled field is not
   # submitted, so the stored product code is kept.

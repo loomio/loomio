@@ -212,13 +212,11 @@ class User < ApplicationRecord
   end
 
   def invitations_rate_limit
-    return unless ENV.key?('TRIAL_INVITATIONS_RATE_LIMIT') || ENV.key?('PAID_INVITATIONS_RATE_LIMIT')
+    trial_limit = AppConfig.trial_invitations_rate_limit
+    paid_limit = ENV["PAID_INVITATIONS_RATE_LIMIT"].presence&.to_i
+    return unless trial_limit || paid_limit
 
-    if user.is_paying?
-      ENV['PAID_INVITATIONS_RATE_LIMIT']&.to_i
-    else
-      ENV['TRIAL_INVITATIONS_RATE_LIMIT']&.to_i
-    end
+    is_paying? ? paid_limit : trial_limit
   end
 
   def browseable_group_ids

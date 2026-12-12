@@ -12,11 +12,6 @@ class Views::Admin::Subscriptions::Show < Views::Admin::Layout
     render_entitlements_panel
     render_groups_panel
     render_details_panel
-    if @subscription.billing_owner_chargify? && @subscription.chargify_subscription_id.present?
-      panel("Operations") do
-        button_to "Refresh from Chargify", refresh_admin_subscription_path(@subscription), method: :post, class: "admin-button", form: { data: { confirm: "Refresh this subscription from Chargify?" } }
-      end
-    end
   end
 
   private
@@ -63,13 +58,7 @@ class Views::Admin::Subscriptions::Show < Views::Admin::Layout
     panel("Technical & legacy details") do
       details(class: "admin-disclosure") do
         summary { "Show IDs and sync metadata" }
-        definition_list(@subscription, detail_keys) do |key, attribute|
-          if key == :chargify_subscription_id && attribute.present? && @subscription.billing_owner_chargify? && ENV["CHARGIFY_APP_NAME"].present?
-            link_to attribute.to_s, "https://#{ENV.fetch('CHARGIFY_APP_NAME')}.chargify.com/subscriptions/#{attribute}", target: "_blank", rel: "noopener noreferrer"
-          else
-            value(attribute)
-          end
-        end
+        definition_list(@subscription, detail_keys)
       end
     end
   end

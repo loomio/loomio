@@ -1,0 +1,5 @@
+# Loomio-specific disposable email domains merged with config/disposable_email_domains.txt.
+# Preserved when running `bin/rails loomio_subs:update_disposable_email_domains`.
+inkboxmail.com
+kosave.com
+spoilmail.com

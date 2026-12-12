@@ -85,14 +85,14 @@ Rails.application.routes.draw do
       end
     end
 
-    if Object.const_defined?("LoomioSubs")
-      resources :subscriptions, only: %i[index show edit update] do
-        post :refresh, on: :member
-      end
-    end
+    resources :subscriptions, only: %i[index show edit update]
   end
 
   namespace :api, defaults: {format: :json} do
+    namespace :v1 do
+      post "subscriptions/approve_email_invitations", to: "subscriptions#approve_email_invitations"
+    end
+
     namespace :s1 do
       post 'webhook', to: 'webhook#create'
       post 'subscriptions/verify', to: 'subscriptions#verify'

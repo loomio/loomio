@@ -225,16 +225,36 @@ class AppConfig
     host.present?
   end
 
+  def self.subscriptions_enabled?
+    ENV["LOOMIO_SUBSCRIPTIONS"].present?
+  end
+
+  def self.trial_days
+    raw = ENV["LOOMIO_TRIAL_DAYS"].presence || ENV["TRIAL_DAYS"].presence
+    days = raw.to_i
+    days if days.positive?
+  end
+
+  def self.trial_invitations_rate_limit
+    raw = ENV["LOOMIO_TRIAL_INVITATIONS_RATE_LIMIT"].presence || ENV["TRIAL_INVITATIONS_RATE_LIMIT"].presence
+    raw&.to_i
+  end
+
+  def self.disposable_email_guard_enabled?
+    ENV["LOOMIO_DISPOSABLE_EMAIL_GUARD"].present?
+  end
+
   def self.app_features
-    loomio_subscriptions = ENV['LOOMIO_SUBSCRIPTIONS'].present?
+    subscriptions = subscriptions_enabled?
+    days = trial_days
 
     {
       env: Rails.env,
-      subscriptions: ENV['CHARGIFY_API_KEY'].present? || loomio_subscriptions,
-      loomio_subscriptions: loomio_subscriptions,
+      subscriptions: subscriptions,
+      loomio_subscriptions: subscriptions,
       demos: demo_groups_enabled?,
-      trials: ENV.fetch('FEATURES_TRIALS', false),
-      trial_days: ENV.fetch('TRIAL_DAYS', nil),
+      trials: subscriptions && days.present?,
+      trial_days: days,
       training_call_url: ENV['LOOMIO_TRAINING_CALL_URL'].presence,
       gray_sidebar_logo_in_dark_mode: ENV.fetch('FEATURES_GRAY_SIDEBAR_LOGO_IN_DARK_MODE', false),
       new_thread_button: !!ENV.fetch('FEATURES_NEW_THREAD_BUTTON', false),
