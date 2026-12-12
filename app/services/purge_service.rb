@@ -1,6 +1,7 @@
 # Permanent destruction of discarded groups, subgroups, threads, and inactive orphan accounts.
 module PurgeService
-  INACTIVE_ORPHAN_USER_LIMIT = 1_000
+  INACTIVE_ORPHAN_USER_BATCH_SIZE = 2_000
+  INACTIVE_ORPHAN_USER_LIMIT = 30_000
   INACTIVE_ORPHAN_USER_RETENTION = 90.days
   DISCARDED_GROUP_DESTRUCTION_LIMIT = 500
 
@@ -33,49 +34,58 @@ module PurgeService
     users: %i[deactivator_id]
   }.freeze
 
-  # Legacy associations lack foreign keys, so row locks alone cannot exclude
-  # new references during destructive eligibility checks. Keep these sections
-  # short: skip locks held by existing writers, and release promptly so new
-  # writers can proceed. These locks are for maintenance, not request paths.
-  def self.with_write_lock(tables)
-    ActiveRecord::Base.transaction(requires_new: true) do
-      names = tables.map(&:to_s).uniq.sort.map { |table| ActiveRecord::Base.connection.quote_table_name(table) }
-      begin
-        ActiveRecord::Base.connection.execute("LOCK TABLE #{names.join(', ')} IN SHARE ROW EXCLUSIVE MODE NOWAIT")
-      rescue ActiveRecord::LockWaitTimeout => error
-        Rails.logger.info("Purge lock deferred: #{error.message}")
-        raise ActiveRecord::Rollback
-      end
-      yield
-    end
-  end
-
   # Destroy accounts outside the retention period only when they have no
   # durable association with the application. Administrators are always kept;
   # their removal requires an explicit administrative action.
-  def self.destroy_inactive_orphan_users(inactive_before: INACTIVE_ORPHAN_USER_RETENTION.ago)
-    user_ids = inactive_orphan_user_ids(inactive_before: inactive_before)
-
-    return if user_ids.empty?
-
+  def self.destroy_inactive_orphan_users(
+    inactive_before: INACTIVE_ORPHAN_USER_RETENTION.ago,
+    limit: INACTIVE_ORPHAN_USER_LIMIT,
+    batch_size: INACTIVE_ORPHAN_USER_BATCH_SIZE
+  )
     count = 0
-    user_ids.each do |id|
-      with_write_lock(USER_REFERENCES.keys + %i[users sessions login_tokens push_subscriptions notification_deliveries notifications active_storage_attachments versions pg_search_documents]) do
-        user = inactive_orphan_users(inactive_before: inactive_before).where(id: id).first
-        next unless user
+    processed = 0
+    after_id = nil
 
-        PaperTrail::Version.where(item_type: "User", item_id: user.id).delete_all
-        PgSearch::Document.where(author_id: user.id).delete_all
-        PaperTrail.request(enabled: false) { user.destroy! }
-        count += 1
+    while processed < limit
+      remaining = [ batch_size, limit - processed ].min
+      user_ids = if after_id
+        inactive_orphan_user_ids(inactive_before: inactive_before, limit: remaining, after_id: after_id)
+      else
+        inactive_orphan_user_ids(inactive_before: inactive_before, limit: remaining)
       end
+      break if user_ids.empty?
+
+      user_ids.each do |id|
+        ActiveRecord::Base.transaction(requires_new: true) do
+          locked = User.where(id: id).lock("FOR UPDATE SKIP LOCKED").pick(:id)
+          next unless locked
+
+          user = inactive_orphan_users(inactive_before: inactive_before).where(id: id).first
+          next unless user
+
+          PaperTrail::Version.where(item_type: "User", item_id: user.id).delete_all
+          PgSearch::Document.where(author_id: user.id).delete_all
+          PaperTrail.request(enabled: false) { user.destroy! }
+          count += 1
+        end
+      end
+
+      processed += user_ids.length
+      break if user_ids.length < remaining
+      after_id = user_ids.last
     end
 
     puts "Destroyed #{count} inactive orphan users" if count.positive? && !Rails.env.test?
   end
 
-  def self.inactive_orphan_user_ids(inactive_before: INACTIVE_ORPHAN_USER_RETENTION.ago, limit: INACTIVE_ORPHAN_USER_LIMIT)
-    inactive_orphan_users(inactive_before: inactive_before).order(:id).limit(limit).pluck(:id)
+  def self.inactive_orphan_user_ids(
+    inactive_before: INACTIVE_ORPHAN_USER_RETENTION.ago,
+    limit: INACTIVE_ORPHAN_USER_BATCH_SIZE,
+    after_id: nil
+  )
+    scope = inactive_orphan_users(inactive_before: inactive_before)
+    scope = scope.where("users.id > ?", after_id) if after_id
+    scope.order(:id).limit(limit).pluck(:id)
   end
 
   def self.inactive_orphan_users(inactive_before: INACTIVE_ORPHAN_USER_RETENTION.ago)
