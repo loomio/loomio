@@ -57,14 +57,37 @@ class TopicQuery
     public_group_ids = Array(public_group_ids).compact.map(&:to_i) if public_group_ids
 
     uid = (user.id || 0).to_i
+    # Logged-out topic_reader_token preview is limited to unaccepted guest
+    # invitations for active, unverified non-members. Verified accounts and
+    # already-accepted invitations must sign in rather than use a bearer URL.
+    token_preview_sql = <<~SQL.squish
+      (
+        tr.token = ?
+        AND tr.accepted_at IS NULL
+        AND EXISTS (
+          SELECT 1
+          FROM users token_user
+          WHERE token_user.id = tr.user_id
+            AND token_user.email_verified = FALSE
+            AND token_user.deactivated_at IS NULL
+        )
+        AND NOT EXISTS (
+          SELECT 1
+          FROM memberships token_membership
+          WHERE token_membership.group_id = topics.group_id
+            AND token_membership.user_id = tr.user_id
+            AND token_membership.revoked_at IS NULL
+        )
+      )
+    SQL
     topic_reader_join = if user.topic_reader_token
-      Topic.sanitize_sql_array(["LEFT JOIN topic_readers tr ON tr.topic_id = topics.id AND (tr.user_id = ? OR tr.token = ?)", uid, user.topic_reader_token])
+      Topic.sanitize_sql_array(["LEFT JOIN topic_readers tr ON tr.topic_id = topics.id AND (tr.user_id = ? OR #{token_preview_sql})", uid, user.topic_reader_token])
     else
       Topic.sanitize_sql_array(["LEFT JOIN topic_readers tr ON tr.topic_id = topics.id AND tr.user_id = ?", uid])
     end
 
     guest_topic_reader_join = if user.topic_reader_token
-      Topic.sanitize_sql_array(["JOIN topic_readers tr ON tr.topic_id = topics.id AND (tr.user_id = ? OR tr.token = ?) AND tr.revoked_at IS NULL AND tr.guest = TRUE", uid, user.topic_reader_token])
+      Topic.sanitize_sql_array(["JOIN topic_readers tr ON tr.topic_id = topics.id AND (tr.user_id = ? OR #{token_preview_sql}) AND tr.revoked_at IS NULL AND tr.guest = TRUE", uid, user.topic_reader_token])
     else
       Topic.sanitize_sql_array(["JOIN topic_readers tr ON tr.topic_id = topics.id AND tr.user_id = ? AND tr.revoked_at IS NULL AND tr.guest = TRUE", uid])
     end

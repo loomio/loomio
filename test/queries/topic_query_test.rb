@@ -331,4 +331,43 @@ class TopicQueryTest < ActiveSupport::TestCase
     results = TopicQuery.visible_to(user: @user)
     assert_includes results, poll.topic
   end
+
+  # -- Logged-out topic_reader_token preview --
+
+  test "logged out topic_reader_token only grants preview for unaccepted unverified active non-member guest readers" do
+    %i[guest_normal_reader direct_guest_normal_reader].each do |role|
+      reader = topic_readers(role)
+      viewer = LoggedOutUser.new(params: { topic_reader_token: reader.token })
+
+      # Verified guest must sign in rather than use a bearer URL.
+      assert reader.user.email_verified?
+      assert_not TopicQuery.visible_to(user: viewer, topic_id: reader.topic_id).exists?(reader.topic_id), "#{role} verified"
+      assert_not TopicQuery.visible_to(user: viewer).exists?(reader.topic_id), "#{role} verified full"
+
+      # Unverified, unaccepted, active guest can preview the thread.
+      reader.user.update_column(:email_verified, false)
+      assert TopicQuery.visible_to(user: viewer, topic_id: reader.topic_id).exists?(reader.topic_id), "#{role} unverified"
+      assert TopicQuery.visible_to(user: viewer).exists?(reader.topic_id), "#{role} unverified full"
+
+      # Once accepted, the bearer token no longer grants logged-out preview.
+      reader.update_column(:accepted_at, Time.current)
+      assert_not TopicQuery.visible_to(user: viewer, topic_id: reader.topic_id).exists?(reader.topic_id), "#{role} accepted"
+
+      reader.update_column(:accepted_at, nil)
+      reader.user.update_column(:email_verified, true)
+    end
+
+    # Revoked, non-guest, deactivated, and active group-member readers never grant preview even if unverified.
+    %i[former_guest_loud_reader direct_former_guest_reader
+       non_guest_loud_reader direct_non_guest_reader
+       inactive_guest_loud_reader direct_inactive_guest_reader
+       member_guest_loud_reader].each do |role|
+      reader = topic_readers(role)
+      reader.user.update_column(:email_verified, false)
+      viewer = LoggedOutUser.new(params: { topic_reader_token: reader.token })
+
+      assert_not TopicQuery.visible_to(user: viewer, topic_id: reader.topic_id).exists?(reader.topic_id), role
+      assert_not TopicQuery.visible_to(user: viewer).exists?(reader.topic_id), "#{role} full"
+    end
+  end
 end

@@ -207,20 +207,48 @@ class PollQueryTest < ActiveSupport::TestCase
     assert_not users(:alien).can?(:show, @authored)
   end
 
-  test "guest tokens grant poll access only for active guest readers" do
-    %i[guest_normal_reader direct_guest_normal_reader
-       former_guest_loud_reader direct_former_guest_reader
-       non_guest_loud_reader direct_non_guest_reader].each do |role|
+  test "guest tokens grant poll access only for active unaccepted unverified guest readers" do
+    %i[guest_normal_reader direct_guest_normal_reader].each do |role|
       reader = topic_readers(role)
       poll = make_poll(topic: reader.topic)
       viewer = LoggedOutUser.new(params: {topic_reader_token: reader.token})
-      expected = reader.revoked_at.nil? && reader.guest?
 
-      assert_equal expected, PollQuery.visible_to(user: viewer).exists?(poll.id), role
-      assert_equal expected, PollQuery.visible_to(user: viewer, topic_id: poll.topic_id).exists?(poll.id), role
-      assert_equal expected, PollQuery.visible_to(user: viewer, poll_ids: [poll.id]).exists?(poll.id), role
-      assert_equal expected, PollQuery.relevant_to(user: viewer).exists?(poll.id), role
-      assert_equal expected, viewer.can?(:show, poll), role
+      # Verified guest cannot read via bearer token while logged out.
+      assert_not PollQuery.visible_to(user: viewer).exists?(poll.id), "#{role} verified"
+      assert_not viewer.can?(:show, poll), "#{role} verified can? :show"
+
+      # Unverified, unaccepted guest can preview while logged out.
+      reader.user.update_column(:email_verified, false)
+      assert PollQuery.visible_to(user: viewer).exists?(poll.id), "#{role} unverified"
+      assert PollQuery.visible_to(user: viewer, topic_id: poll.topic_id).exists?(poll.id), "#{role} unverified topic_id"
+      assert PollQuery.visible_to(user: viewer, poll_ids: [poll.id]).exists?(poll.id), "#{role} unverified poll_ids"
+      assert PollQuery.relevant_to(user: viewer).exists?(poll.id), "#{role} unverified relevant"
+      assert viewer.can?(:show, poll), "#{role} unverified can? :show"
+      assert_not viewer.can?(:vote_in, poll), "#{role} unverified can? :vote_in"
+
+      # Accepted invite no longer grants logged-out access.
+      reader.update_column(:accepted_at, Time.current)
+      assert_not PollQuery.visible_to(user: viewer).exists?(poll.id), "#{role} accepted"
+      assert_not viewer.can?(:show, poll), "#{role} accepted can? :show"
+
+      reader.update_column(:accepted_at, nil)
+      reader.user.update_column(:email_verified, true)
+    end
+
+    %i[former_guest_loud_reader direct_former_guest_reader
+       non_guest_loud_reader direct_non_guest_reader
+       inactive_guest_loud_reader direct_inactive_guest_reader
+       member_guest_loud_reader].each do |role|
+      reader = topic_readers(role)
+      reader.user.update_column(:email_verified, false)
+      poll = make_poll(topic: reader.topic)
+      viewer = LoggedOutUser.new(params: {topic_reader_token: reader.token})
+
+      assert_not PollQuery.visible_to(user: viewer).exists?(poll.id), role
+      assert_not PollQuery.visible_to(user: viewer, topic_id: poll.topic_id).exists?(poll.id), role
+      assert_not PollQuery.visible_to(user: viewer, poll_ids: [poll.id]).exists?(poll.id), role
+      assert_not PollQuery.relevant_to(user: viewer).exists?(poll.id), role
+      assert_not viewer.can?(:show, poll), role
       assert_not viewer.can?(:vote_in, poll), role
     end
   end
