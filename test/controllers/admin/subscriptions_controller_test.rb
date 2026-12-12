@@ -31,7 +31,7 @@ class Admin::SubscriptionsControllerTest < ActionController::TestCase
     assert_response :success
     assert_includes response.body, "12345"
     refute_includes response.body, "canceled"
-    assert_operator response.body.index("Chargify subscription ID"), :<, response.body.index("admin-table")
+    assert_operator response.body.index("Subscription ID"), :<, response.body.index("admin-table")
   end
 
   test "admin can show edit and update a subscription" do
@@ -76,6 +76,38 @@ class Admin::SubscriptionsControllerTest < ActionController::TestCase
     assert_equal "noopener noreferrer", link["rel"]
   ensure
     ENV["CHARGIFY_APP_NAME"] = previous_app_name
+  end
+
+  test "native subscription links to Loomio Subscriptions and hides Chargify link" do
+    sign_in @admin
+    group = groups(:group)
+    @subscription.update!(
+      plan: "maxio-product-3725481",
+      payment_method: "loomio_subscriptions",
+      billing_service_subscription_id: "sub_abc123",
+      chargify_subscription_id: 20418028,
+      info: {
+        "billing_service_product_name" => "Gold",
+        "billing_service_currency" => "USD",
+        "billing_service_recurring_amount_cents" => 1900,
+        "billing_service_interval_count" => 1,
+        "billing_service_interval_unit" => "month"
+      }
+    )
+    group.update!(subscription: @subscription)
+
+    get :show, params: { id: @subscription.id }
+    assert_response :success
+    document = Nokogiri::HTML(response.body)
+    assert_includes response.body, "Gold (USD 19.00 / month)"
+    assert document.at_css("a[href='https://subscriptions.loomio.com/admin/subscriptions/sub_abc123']")
+    assert document.at_css("a[href^='https://subscriptions.loomio.com/admin/accounts?q=']")
+    refute document.at_css("a[href*='chargify.com']")
+    refute_includes response.body, "Refresh from Chargify"
+
+    get :index, params: { chargify_id: "sub_abc123" }
+    assert_response :success
+    assert_includes response.body, "https://subscriptions.loomio.com/admin/subscriptions/sub_abc123"
   end
 
   test "admin can update the Chargify ID and refresh in one action" do

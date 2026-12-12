@@ -43,8 +43,17 @@ class Views::Admin::Groups::Show < Views::Admin::Layout
     return unless subscription
 
     panel("Subscription") do
+      plan_name = subscription.info&.dig("billing_service_product_name").presence || subscription.plan
       p { link_to "Subscription ##{subscription.id}", admin_subscription_path(subscription) }
-      p { "#{subscription.plan} · #{subscription.state} · expires #{value(subscription.expires_at)}" }
+      p { "#{plan_name} · #{subscription.state} · renews #{value(subscription.renews_at&.to_date)} · expires #{value(subscription.expires_at&.to_date)}" }
+      if subscription.billing_service_subscription_id.present?
+        base = Subscriptions::Identity.service_url.chomp("/")
+        p do
+          link_to "Open in Loomio Subscriptions",
+            "#{base}/admin/subscriptions/#{subscription.billing_service_subscription_id}",
+            target: "_blank", rel: "noopener noreferrer"
+        end
+      end
     end
   end
 

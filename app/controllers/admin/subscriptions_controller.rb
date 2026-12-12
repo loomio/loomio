@@ -47,7 +47,14 @@ class Admin::SubscriptionsController < Admin::BaseController
   def filtered_subscriptions
     relation = Subscription.includes(:groups).order(created_at: :desc)
     filters = filter_params
-    relation = relation.where(chargify_subscription_id: filters[:chargify_id]) if filters[:chargify_id].present?
+    if filters[:chargify_id].present?
+      query = filters[:chargify_id].to_s.strip
+      relation = if query.match?(/\A\d+\z/)
+        relation.where(chargify_subscription_id: query.to_i)
+      else
+        relation.where(billing_service_subscription_id: query)
+      end
+    end
     relation = relation.where(plan: filters[:plan]) if filters[:plan].present?
     relation = relation.where(state: filters[:state]) if filters[:state].present?
     relation = relation.where(payment_method: filters[:payment_method]) if filters[:payment_method].present?
