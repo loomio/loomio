@@ -6,9 +6,11 @@ class SubscriptionBillingOwnerTest < ActiveSupport::TestCase
     assert_equal "none", Subscription.new(plan: "free", payment_method: "manual").billing_owner
   end
 
-  test "Chargify owns a subscription with a Chargify reference or payment method" do
-    assert_equal "chargify", Subscription.new(payment_method: "chargify").billing_owner
+  test "Chargify owns a subscription with a Chargify reference unless it is an unbilled non-paid plan" do
+    assert_equal "chargify", Subscription.new(payment_method: "chargify", chargify_subscription_id: 123).billing_owner
     assert_equal "chargify", Subscription.new(payment_method: "manual", chargify_subscription_id: 123).billing_owner
+    assert_equal "none", Subscription.new(payment_method: "chargify").billing_owner
+    assert_equal "none", Subscription.new(plan: "free", payment_method: "none", chargify_subscription_id: 123).billing_owner
   end
 
   test "the native service owns a cut-over subscription that keeps its Chargify reference" do
