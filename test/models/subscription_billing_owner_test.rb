@@ -37,22 +37,6 @@ class SubscriptionBillingOwnerTest < ActiveSupport::TestCase
     assert_equal "native", subgroup.reload.billing_owner
   end
 
-  test "a native product code has no Chargify plan level" do
-    subscription = Subscription.new(plan: "connected-standard", payment_method: "loomio_subscriptions")
-
-    assert_nil subscription.level
-    assert_nil subscription.config
-  end
-
-  test "config reads this subscription's plan" do
-    skip "requires the loomio_subs engine" unless Object.const_defined?(:SubscriptionService)
-
-    Subscription.create!(plan: "trial")
-    subscription = Subscription.new(plan: "free")
-
-    assert_equal "free", subscription.config[:plan]
-  end
-
   test "subgroups are allowed regardless of subscription max_subgroups" do
     user = User.create!(name: "Owner", email: "subcap-#{SecureRandom.hex(4)}@example.com", email_verified: true)
     group = Group.new(name: "Parent", group_privacy: "secret")

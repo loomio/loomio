@@ -187,8 +187,16 @@
     {
       "fingerprint": "5ae81b4393aa7cf3b05a23df12b6e80a57ea3f4bff22936707f896f07d4ab5ff",
       "note": "Reviewed 2026-11-23 — refreshed after moving permanent deletion into PurgeService. Every maintenance lock identifier is escaped with the PostgreSQL adapter's quote_table_name before joining. All callers supply code-defined table lists; the lock mode and NOWAIT clause are fixed, with no request-supplied SQL (SQL Injection @ app/services/purge_service.rb#with_write_lock)."
+    },
+    {
+      "fingerprint": "c4eb4f7f3b33c0764ed43a4952456baf0ac853bbe5dda56f1a228f908c5dd870",
+      "note": "Reviewed 2026-12-13 — stream.sql and stream.id_column come only from the hardcoded STREAMS constant; after_id and limit are coerced via Integer() (SQL Injection @ app/services/crm/event_stream.rb#id_batch)."
+    },
+    {
+      "fingerprint": "14ca15b829bb8d4f7e9e744e0eebc196196ee47d594a206c1673d34df4ddd001",
+      "note": "Reviewed 2026-12-13 — stream.sql comes only from the hardcoded STREAMS constant; after_sort, after_id, and limit are coerced via Integer() (SQL Injection @ app/services/crm/event_stream.rb#time_batch)."
     }
   ],
-  "updated": "2026-10-22",
+  "updated": "2026-12-13",
   "brakeman_version": "8.1.0"
 }

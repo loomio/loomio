@@ -141,15 +141,17 @@ class NotificationInvitationLimitTest < ActiveSupport::TestCase
     notify(@recipient_ids.first(10))
   end
 
-  test 'both managed billing integrations enable the allowance' do
-    [ 'CHARGIFY_API_KEY', 'LOOMIO_SUBSCRIPTIONS' ].each do |key|
-      ENV.delete('CHARGIFY_API_KEY')
-      ENV.delete('LOOMIO_SUBSCRIPTIONS')
-      ENV[key] = 'enabled'
+  test 'LOOMIO_SUBSCRIPTIONS enables the allowance' do
+    ENV.delete('CHARGIFY_API_KEY')
+    ENV.delete('LOOMIO_SUBSCRIPTIONS')
 
-      assert AppConfig.app_features[:subscriptions]
-      assert_raises(ThrottleService::LimitReached) { notify(@recipient_ids) }
-    end
+    ENV['CHARGIFY_API_KEY'] = 'enabled'
+    assert_not AppConfig.app_features[:subscriptions]
+
+    ENV.delete('CHARGIFY_API_KEY')
+    ENV['LOOMIO_SUBSCRIPTIONS'] = 'enabled'
+    assert AppConfig.app_features[:subscriptions]
+    assert_raises(ThrottleService::LimitReached) { notify(@recipient_ids) }
   end
 
   test 'private installations do not have the account allowance' do
