@@ -3,20 +3,20 @@ sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 28a13fa2f2502b0e
   time-poll: a41e4cf77601dd50
   voting: de27e6bc2a6e1870
-  outcome: 9ea7ce8f7543b174
+  outcome: b34a3b0c0d61b198
 title: Tidsomröstning
 title_source: 8e2a07d7257fbc04
 title_generated: b53bb74545a50ba1
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -63,4 +63,4 @@ När tidsomröstningen stängs väljer du den bästa tiden och delar en slutsats
 - **Plats**: Lägg till en fysisk adress eller en länk till ett onlinemöte.
 - **Påstående**: Sammanfatta beslutet och ta med eventuella instruktioner för mötet.
 
-Loomio tar med den valda tiden, mötesnamnet, mötets längd, platsen och påståendet i notisen om slutsatsen och i kalenderinbjudan.
+Slutsatsen sparar den valda tiden, mötesnamnet, mötets längd, platsen och påståendet. För att begära närvarobekräftelser väljer du **Skapa händelse** på slutsatsen. Det öppnar en separat [händelseomröstning](/en/user_manual/polls/events) med den valda tiden och platsen ifyllda. Svar om tillgänglighet stannar kvar i tidsomröstningen; närvarosvar hör till händelsen.

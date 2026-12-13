@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: fe46df8c462e35c6
+  introduction: 622b5ed373a83212
   simple-poll: fddf3ae32b55cafd
   score-poll: '08432bea6c503874'
   dot-vote: cbdbe1d628e76de3
@@ -18,13 +18,12 @@ generated:
 title: Omröstningar
 title_source: 996729458535904a
 title_generated: c6d62a2f2ceb3d06
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 needs_review:
-  introduction: use "Val" instead of "Välja" for "Choose"; use "Poäng" instead of "Göra" for "Score"
   simple-poll: use "Val" instead of "Välja" for "Choose"
 ---
 
@@ -34,14 +33,15 @@ needs_review:
 
 Omröstningar samlar in val, poäng, fördelningar, rangordningar, tillgänglighet eller valsedlar. Välj en röstningsmetod utifrån vad deltagarna behöver uttrycka och hur du planerar att använda resultatet. Använd ett [förslag](/en/user_manual/polls/proposals/) när deltagarna behöver ta ställning till ett påstående eller en föreslagen åtgärd.
 
-| Vad du vill göra | Metod | Så fungerar resultatet |
+| Vad du vill uppnå | Metod | Så fungerar resultatet |
 | --- | --- | --- |
 | Hitta populära alternativ eller ta fram ett mindre urval | [Val](/en/user_manual/polls/choose) (flervalsomröstning) | Räknar hur många som valt varje alternativ |
 | Jämföra hur starkt stödet är för olika alternativ | [Poäng](/en/user_manual/polls/score) | Sammanställer bedömningar på en gemensam skala |
 | Prioritera med ett begränsat antal poäng | [Fördelning](/en/user_manual/polls/allocate) (prickomröstning) | Summerar poängen som tilldelats varje alternativ |
 | Ordna alternativ efter preferens | [Rangordning](/en/user_manual/polls/rank) (rangordning) | Sammanställer rangordningar till en poängbaserad ordning |
 | Hitta en mötestid | [Tidsomröstning](/en/user_manual/polls/meeting_polls) | Visar tillgänglighet för varje tid |
-| Välja flera representanter proportionellt | [STV-val](/en/user_manual/polls/stv) | Räknar rangordnade valsedlar för att utse flera vinnare |
+| Bekräfta deltagande vid en schemalagd tid | [Evenemang](/en/user_manual/polls/events) | Registrerar svaren Kommer, Kanske och Kommer inte |
+| Utse flera representanter proportionellt | [STV-val](/en/user_manual/polls/stv) | Räknar rangordnade valsedlar för att utse flera vinnare |
 
 <!-- translation-section: simple-poll -->
 

@@ -1,20 +1,20 @@
 ---
 title: Moment bevragen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: b67850cf8050bfba
   time-poll: dea2ce8a09ce0202
   voting: 0d7baebd20950cc6
-  outcome: 52ead551cce605ef
+  outcome: 36ff026d16a1742e
 title_source: 8e2a07d7257fbc04
 title_generated: d6a157812dac4d19
 ---
@@ -63,4 +63,4 @@ Wanneer de tijdpeiling sluit, kies je het beste tijdstip en deel je een conclusi
 - **Locatie**: Voeg een fysiek adres of een link naar een online vergadering toe.
 - **Verklaring**: Vat het besluit samen en voeg eventuele instructies voor de vergadering toe.
 
-Loomio neemt het geselecteerde tijdstip, de naam van de vergadering, de duur, de locatie en de verklaring op in de melding over de conclusie en de agenda-uitnodiging.
+De conclusie legt het geselecteerde tijdstip, de naam van de vergadering, de duur, de locatie en de verklaring vast. Om aanwezigheidsbevestigingen op te vragen, kies je **Evenement aanmaken** bij de conclusie. Hiermee open je een aparte [evenementpeiling](/en/user_manual/polls/events) waarin het geselecteerde tijdstip en de locatie al zijn ingevuld. Reacties over beschikbaarheid blijven in de tijdpeiling; reacties over aanwezigheid horen bij het evenement.

@@ -1,12 +1,12 @@
 ---
 title: 投票
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: b4aea57a511b43e3
+  introduction: 5eeec76f37e4f136
   simple-poll: 34fcc491a1ccb21d
   score-poll: 459f368fce8d8fa0
   dot-vote: e179a34cd3c25a5e
@@ -38,6 +38,7 @@ title_generated: 3c5a0fdbcf55aaa8
 | 限られたポイントで優先順位を決める | [配分](/en/user_manual/polls/allocate)（ドット投票） | 各選択肢に配分されたポイントを合計します |
 | 好みの順に選択肢を並べる | [ランク](/en/user_manual/polls/rank)（ランク投票） | 順位をポイントに換算して集計し、全体の順位を決めます |
 | 会議の日時を決める | [日程調整](/en/user_manual/polls/meeting_polls) | 各日時の参加可否を表示します |
+| 予定された日時の出欠を確認する | [イベント](/en/user_manual/polls/events) | 参加、未定、不参加の回答を記録します |
 | 支持の割合に応じて複数の代表者を選出する | [STV選挙](/en/user_manual/polls/stv) | 候補者に順位を付けた票を集計し、複数の当選者を決めます |
 
 <!-- translation-section: simple-poll -->

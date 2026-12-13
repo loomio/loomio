@@ -3,20 +3,20 @@ sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 8895dfcdf86eecbc
   time-poll: 68bf3e9deab61fba
   voting: 2a4ceb585e39d76d
-  outcome: d9266a7e37fb7799
+  outcome: 718630097c013317
 title: Výběr termínu
 title_source: 8e2a07d7257fbc04
 title_generated: 4f5a110e7570eaa4
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -63,4 +63,4 @@ Po uzavření výběru termínu vyber nejvhodnější čas a sdílej závěr. Ja
 - **Místo**: Přidej adresu místa konání nebo odkaz na online schůzku.
 - **Prohlášení**: Shrň rozhodnutí a přidej případné pokyny ke schůzce.
 
-Loomio zahrne vybraný čas, název schůzky, délku, místo a prohlášení do oznámení o závěru i do pozvánky do kalendáře.
+Závěr zaznamenává vybraný čas, název schůzky, délku, místo a prohlášení. Chceš-li požádat o potvrzení účasti, vyber v závěru **Vytvořit událost**. Tím se otevře samostatná [anketa Událost](/en/user_manual/polls/events) s předvyplněným vybraným časem a místem. Odpovědi o dostupnosti zůstávají ve výběru termínu; odpovědi k účasti patří k události.

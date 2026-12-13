@@ -1,12 +1,12 @@
 ---
 title: Опитування
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 7b4c0192ae5021d5
+  introduction: e7b5d4a16c9e4827
   simple-poll: c7376e4feb5da33c
   score-poll: 50b3973e3f3b9f6a
   dot-vote: 6f63f83a74fd428b
@@ -23,15 +23,13 @@ generated:
   stv-election: 9fd74e8a63f5c20e
 title_source: 996729458535904a
 title_generated: cc2cec558a514895
-needs_review:
-  introduction: use "Вибір" instead of "Виберіть" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
 
 # Опитування
 
-Опитування збирають вибрані варіанти, оцінки, розподіли балів, ранжування, відомості про доступний час або виборчі бюлетені. Виберіть метод голосування залежно від того, що учасникам потрібно висловити та як ви плануєте використати результат. Використовуйте [пропозицію](/en/user_manual/polls/proposals/), коли людям потрібно висловити своє ставлення до твердження або плану дій.
+Опитування збирають вибрані варіанти, оцінки, розподіли балів, ранжування, відомості про доступний час або виборчі бюлетені. Оберіть метод голосування залежно від того, що учасникам потрібно висловити та як ви плануєте використати результат. Використовуйте [пропозицію](/en/user_manual/polls/proposals/), коли людям потрібно висловити своє ставлення до твердження або плану дій.
 
 | Що ви хочете зробити | Метод | Як формується результат |
 | --- | --- | --- |
@@ -40,6 +38,7 @@ needs_review:
 | Визначити пріоритети за допомогою обмеженої кількості балів | [Розподіл](/en/user_manual/polls/allocate) (розподіл балів) | Підсумовує бали, розподілені на кожен варіант |
 | Упорядкувати варіанти за вподобаннями | [Ранжування](/en/user_manual/polls/rank) (ранговий вибір) | Об’єднує ранжування в порядок на основі балів |
 | Знайти час для зустрічі | [Опитування щодо часу](/en/user_manual/polls/meeting_polls) | Показує доступність учасників для кожного запропонованого часу |
+| Підтвердити участь у запланований час | [Подія](/en/user_manual/polls/events) | Фіксує відповіді «Йду», «Можливо» та «Не йду» |
 | Пропорційно обрати кількох представників | [Вибори за STV](/en/user_manual/polls/stv) | Підраховує бюлетені з ранжуванням кандидатів, щоб обрати кількох переможців |
 
 <!-- translation-section: simple-poll -->

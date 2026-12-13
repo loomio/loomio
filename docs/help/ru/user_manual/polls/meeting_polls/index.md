@@ -1,20 +1,20 @@
 ---
 title: Опрос времени
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: c7fd7aec6a8649f0
   time-poll: c448b22f0600ab3c
   voting: 5193f1368f3f706d
-  outcome: 61a6c99cea6ed2dc
+  outcome: a61b3c4b2f577ef6
 title_source: 8e2a07d7257fbc04
 title_generated: 311367f75967ec43
 ---
@@ -63,4 +63,4 @@ title_generated: 311367f75967ec43
 - **Расположение**: Добавьте адрес места встречи или ссылку на онлайн-встречу.
 - **Заявление**: Кратко опишите решение и добавьте инструкции для встречи.
 
-Loomio включает выбранное время, название встречи, продолжительность, расположение и заявление в уведомление о выводах и приглашение в календаре.
+В выводах фиксируются выбранное время, название встречи, продолжительность, расположение и заявление. Чтобы запросить подтверждение участия, выберите **Создать событие** в выводах. Откроется отдельный [опрос события](/en/user_manual/polls/events) с уже заполненными выбранным временем и расположением. Ответы о доступности остаются в опросе времени; ответы об участии относятся к событию.

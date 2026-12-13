@@ -3,20 +3,20 @@ sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 81bf111c2817ec28
   time-poll: f677774cc744f998
   voting: 58e782a56b0ab632
-  outcome: 51c0c3175f85747c
+  outcome: 891b328a1b1f6b13
 title: Laika aptauja
 title_source: 8e2a07d7257fbc04
 title_generated: e119391a19ac889d
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -58,9 +58,9 @@ Kad laika aptauja tiek slēgta, izvēlies labāko laiku un kopīgo secinājumu. 
 ![](timepoll_outcome.png)
 
 - **Paziņot**: pievieno cilvēkus, kurus uzaicini uz sanāksmi vai pasākumu.
-- **Sanāksmes laiks**: izvēlies laiku, kas der vislabāk. Varianti izmanto [tava profila laika joslu](/en/user_manual/users/user_profile#time-zone).
-- **Sanāksmes nosaukums**: piešķir savai sanāksmei nosaukumu. Loomio pēc noklusējuma izmanto laika aptaujas nosaukumu.
+- **Tikšanās laiks**: izvēlies laiku, kas der vislabāk. Varianti izmanto [tava profila laika joslu](/en/user_manual/users/user_profile#time-zone).
+- **Tikšanās nosaukums**: piešķir savai sanāksmei nosaukumu. Loomio pēc noklusējuma izmanto laika aptaujas nosaukumu.
 - **Atrašanās vieta**: pievieno fizisku adresi vai tiešsaistes sanāksmes saiti.
-- **Izklāsts**: apkopo lēmumu un iekļauj jebkādus sanāksmes norādījumus.
+- **Paziņojums**: apkopo lēmumu un iekļauj jebkādus sanāksmes norādījumus.
 
-Loomio iekļauj izvēlēto laiku, sanāksmes nosaukumu, ilgumu, atrašanās vietu un izklāstu secinājuma paziņojumā un kalendāra ielūgumā.
+Secinājums fiksē izvēlēto laiku, tikšanās nosaukumu, ilgumu, atrašanās vietu un paziņojumu. Lai pieprasītu dalības apstiprinājumus, secinājumā izvēlies **Izveidot pasākumu**. Tas atver atsevišķu [pasākuma aptauju](/en/user_manual/polls/events) ar jau aizpildītu izvēlēto laiku un atrašanās vietu. Pieejamības atbildes paliek laika aptaujā; dalības atbildes pieder pasākumam.

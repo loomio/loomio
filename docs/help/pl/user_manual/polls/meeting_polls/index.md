@@ -3,20 +3,20 @@ sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 334f280bdab12f73
   time-poll: 5179a12d043475fb
   voting: f65cea08d7c9dd5d
-  outcome: 4d4445cea28cf9a4
+  outcome: 62e88f81079a798a
 title: Wybór terminu
 title_source: 8e2a07d7257fbc04
 title_generated: ed2ca7473a289bd6
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -63,4 +63,4 @@ Po zamknięciu ankiety wyboru terminu wybierz najlepszy termin i udostępnij kon
 - **Lokalizacja**: Dodaj adres miejsca lub link do spotkania online.
 - **Komunikat**: Podsumuj decyzję i dodaj instrukcje dotyczące spotkania.
 
-Loomio umieszcza wybrany termin, nazwę spotkania, czas trwania, lokalizację i komunikat w powiadomieniu o konkluzji oraz w zaproszeniu do kalendarza.
+Konkluzja zapisuje wybrany termin, nazwę spotkania, czas trwania, lokalizację i komunikat. Aby poprosić o potwierdzenie obecności, wybierz **Utwórz wydarzenie** w konkluzji. Otworzy to osobną [ankietę wydarzenia](/en/user_manual/polls/events) z wypełnionym wybranym terminem i lokalizacją. Odpowiedzi dotyczące dostępności pozostają w wyborze terminu; odpowiedzi dotyczące obecności należą do wydarzenia.

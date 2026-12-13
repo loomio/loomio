@@ -1,12 +1,12 @@
 ---
 title: Kyselyt
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: c1f266150c62e7a7
+  introduction: bb0465cae5539f65
   simple-poll: 952f8e7879e9821f
   score-poll: c79a526a798d88c8
   dot-vote: 319ecff41a7d837f
@@ -38,6 +38,7 @@ Kyselyillä kerätään valintoja, pisteytyksiä, pistejakoja, etusijajärjestyk
 | Aseta tärkeysjärjestys rajallisella pistemäärällä | [Pistejako](/en/user_manual/polls/allocate) (pisteäänestys) | Laskee kullekin vaihtoehdolle jaettujen pisteiden summan |
 | Järjestä vaihtoehdot mieltymysten mukaan | [Järjestys](/en/user_manual/polls/rank) (etusijajärjestys) | Yhdistää etusijajärjestykset pisteisiin perustuvaksi järjestykseksi |
 | Etsi kokousaika | [Aikakysely](/en/user_manual/polls/meeting_polls) | Näyttää kunkin ajankohdan sopivuuden osallistujille |
+| Vahvista osallistuminen sovittuun ajankohtaan | [Tapahtuma](/en/user_manual/polls/events) | Kirjaa Osallistun-, Ehkä- ja En osallistu -vastaukset |
 | Valitse useita edustajia suhteellisella vaalitavalla | [STV-vaalit](/en/user_manual/polls/stv) | Laskee etusijajärjestykseen perustuvat äänet usean valitun määrittämiseksi |
 
 <!-- translation-section: simple-poll -->

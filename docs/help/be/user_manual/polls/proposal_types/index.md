@@ -1,12 +1,12 @@
 ---
 title: Апытанні
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: a36e311bb539db22
+  introduction: c113ce081c712599
   simple-poll: 9cb62b13ed91a1a3
   score-poll: 15a469e268d2a25e
   dot-vote: 55eca73bb2aa1e8c
@@ -23,15 +23,13 @@ generated:
   stv-election: e28c6a6bcc6fef7b
 title_source: 996729458535904a
 title_generated: 3c497ef1a443acb5
-needs_review:
-  introduction: use "Выбар" instead of "Выберыце" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
 
 # Апытанні
 
-Апытанні збіраюць выбраныя варыянты, ацэнкі, размеркаванні балаў, ранжыраванні, звесткі пра даступны час або выбарчыя бюлетэні. Выберыце спосаб галасавання ў залежнасці ад таго, што ўдзельнікам трэба выказаць і як вы плануеце выкарыстаць вынік. Выкарыстоўвайце [прапанову](/en/user_manual/polls/proposals/), калі людзям трэба выказаць сваё стаўленне да сцвярджэння або плана дзеянняў.
+Апытанні збіраюць выбраныя варыянты, ацэнкі, размеркаванні балаў, ранжыраванні, звесткі пра даступны час або выбарчыя бюлетэні. Абярыце спосаб галасавання ў залежнасці ад таго, што ўдзельнікам трэба выказаць і як вы плануеце выкарыстаць вынік. Выкарыстоўвайце [прапанову](/en/user_manual/polls/proposals/), калі людзям трэба выказаць сваё стаўленне да сцвярджэння або плана дзеянняў.
 
 | Што вы хочаце зрабіць | Спосаб | Як вызначаецца вынік |
 | --- | --- | --- |
@@ -40,6 +38,7 @@ needs_review:
 | Вызначыць прыярытэты з абмежаванай колькасцю балаў | [Размеркаванне](/en/user_manual/polls/allocate) (размеркаванне балаў) | Падсумоўваюцца балы, размеркаваныя на кожны варыянт |
 | Упарадкаваць варыянты паводле пераваг | [Ранжыраванне](/en/user_manual/polls/rank) (рэйтынгавы выбар) | Ранжыраванні аб'ядноўваюцца ў парадак паводле набраных балаў |
 | Знайсці час для сустрэчы | [Апытанне пра час](/en/user_manual/polls/meeting_polls) | Паказваецца даступнасць удзельнікаў для кожнага часу |
+| Пацвердзіць удзел у запланаваны час | [Падзея](/en/user_manual/polls/events) | Фіксуюцца адказы «Пайду», «Магчыма» і «Не пайду» |
 | Прапарцыйна абраць некалькі прадстаўнікоў | [Выбары па STV](/en/user_manual/polls/stv) | Падлічваюцца бюлетэні з ранжыраваннем кандыдатур, каб вызначыць некалькі пераможцаў |
 
 <!-- translation-section: simple-poll -->

@@ -1,20 +1,20 @@
 ---
 title: Апытанне часу
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 600b3b6ae3eea350
   time-poll: 908a4b68b0cdac86
   voting: 293f7410ae3e1616
-  outcome: ba41b6c45363071d
+  outcome: 960e5c9f8de23c23
 title_source: 8e2a07d7257fbc04
 title_generated: d9104328ca98655e
 ---
@@ -63,4 +63,4 @@ title_generated: d9104328ca98655e
 - **Месцазнаходжанне**: Дадайце фізічны адрас або спасылку на анлайн-сустрэчу.
 - **Заява**: Падагульніце рашэнне і дадайце інструкцыі для сустрэчы.
 
-Loomio ўключае выбраны час, назву сустрэчы, працягласць, месцазнаходжанне і заяву ў апавяшчэнне пра выснову і запрашэнне ў календары.
+Выснова фіксуе выбраны час, назву сустрэчы, працягласць, месцазнаходжанне і заяву. Каб запытаць пацвярджэнне ўдзелу, выберыце **Стварыць падзею** ў выснове. Гэта адкрые асобнае [апытанне пра падзею](/en/user_manual/polls/events) з ужо запоўненымі выбраным часам і месцазнаходжаннем. Адказы пра даступнасць застаюцца ў апытанні пра час; адказы пра ўдзел адносяцца да падзеі.

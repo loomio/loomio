@@ -1,20 +1,20 @@
 ---
 title: סקר זמן
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: ee25e66b12de1da2
   time-poll: f3b9c12c50fba3cf
   voting: dadeaddbbfecbfb6
-  outcome: edcf9ad142f15f60
+  outcome: dc726462e981501d
 title_source: 8e2a07d7257fbc04
 title_generated: fe52860ad7a50271
 ---
@@ -63,4 +63,4 @@ title_generated: fe52860ad7a50271
 - **מיקום**: יש להוסיף כתובת פיזית או קישור לפגישה מקוונת.
 - **הצהרה**: יש לסכם את ההחלטה ולכלול הנחיות לפגישה לפי הצורך.
 
-Loomio כולל את המועד שנבחר, שם הפגישה, משך הפגישה, המיקום וההצהרה בהתראה על המסקנה ובהזמנה ליומן.
+המסקנה מתעדת את המועד שנבחר, שם הפגישה, משך הפגישה, המיקום וההצהרה. כדי לבקש אישורי הגעה, יש לבחור ב**יצירת אירוע** במסקנה. פעולה זו פותחת [סקר אירוע](/en/user_manual/polls/events) נפרד שבו המועד והמיקום שנבחרו כבר ממולאים. תגובות הזמינות נשארות בסקר הזמן; תגובות ההגעה שייכות לאירוע.

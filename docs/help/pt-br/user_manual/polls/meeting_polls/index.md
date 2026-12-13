@@ -1,20 +1,20 @@
 ---
 title: Enquete de horário
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: e9b59690416a4c98
   time-poll: bfd300622c27ce97
   voting: 2c7a35886388f518
-  outcome: bb12d7109be4e909
+  outcome: b8200a04fc09d549
 title_source: 8e2a07d7257fbc04
 title_generated: 04060d737aa295bd
 needs_review:
@@ -65,4 +65,4 @@ Quando a enquete de horário for encerrada, escolha o melhor horário e comparti
 - **Localização**: Adicione um endereço físico ou um link para uma reunião online.
 - **Resultado**: Resuma a decisão e inclua as instruções para a reunião.
 
-O Loomio inclui o horário selecionado, o nome da reunião, a duração, a localização e o texto do campo Resultado na notificação da conclusão e no convite de calendário.
+A conclusão registra o horário selecionado, o nome da reunião, a duração, a localização e a declaração. Para solicitar confirmações de presença, escolha **Criar um evento** na conclusão. Isso abre uma [Enquete de evento](/en/user_manual/polls/events) separada com o horário e a localização selecionados preenchidos. As respostas de disponibilidade permanecem na enquete de horário; as respostas de presença pertencem ao Evento.

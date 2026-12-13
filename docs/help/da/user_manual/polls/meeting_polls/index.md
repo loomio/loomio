@@ -3,20 +3,20 @@ sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 4f1f9e2f58256738
   time-poll: 3cf997764f53ea15
   voting: 1cea92b895096570
-  outcome: 9f3a5acb588b3e3f
+  outcome: 43eb7546bd89696f
 title: Tidsafstemning
 title_source: 8e2a07d7257fbc04
 title_generated: bda2a80b7525f833
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -63,4 +63,4 @@ Når tidsafstemningen lukker, skal du vælge det bedste tidspunkt og dele en kon
 - **Beliggenhed**: Tilføj en fysisk adresse eller et link til et onlinemøde.
 - **Statement**: Opsummer beslutningen, og medtag eventuelle mødeinstruktioner.
 
-Loomio medtager det valgte tidspunkt, mødenavn, varighed, beliggenhed og statement i notifikationen om konklusionen og kalenderinvitationen.
+Konklusionen registrerer det valgte tidspunkt, mødenavn, varighed, beliggenhed og statement. For at anmode om bekræftelse på deltagelse skal du vælge **Opret en begivenhed** på konklusionen. Det åbner en separat [begivenhedsafstemning](/en/user_manual/polls/events) med det valgte tidspunkt og beliggenheden udfyldt. Svar om tilgængelighed forbliver i tidsafstemningen; svar om deltagelse hører til begivenheden.

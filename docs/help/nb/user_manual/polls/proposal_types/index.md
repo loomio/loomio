@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: c2b66f926fccf83f
+  introduction: 455a0a2d8a0d7b81
   simple-poll: 815c0b0dd796dac7
   score-poll: a251acca624b2c49
   dot-vote: 0c603a53052a7df4
@@ -18,11 +18,11 @@ generated:
 title: Avstemninger
 title_source: 996729458535904a
 title_generated: 3c7c223d74b4ae44
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,6 +38,7 @@ Avstemninger samler inn valg, poeng, fordelinger, rangeringer, tilgjengelighet e
 | Prioriter med et begrenset antall poeng | [Fordeling](/en/user_manual/polls/allocate) (prikkavstemning) | Summerer poengene som er fordelt til hvert alternativ |
 | Ordne alternativer etter preferanse | [Rangering](/en/user_manual/polls/rank) (rangering) | Sammenstiller rangeringer til en poengbasert rekkefølge |
 | Finn et møtetidspunkt | [Tidsavstemning](/en/user_manual/polls/meeting_polls) | Viser tilgjengelighet for hvert tidspunkt |
+| Bekreft oppmøte til et fastsatt tidspunkt | [Arrangement](/en/user_manual/polls/events) | Registrerer svarene Deltar, Kanskje og Deltar ikke |
 | Velg flere representanter proporsjonalt | [STV-valg](/en/user_manual/polls/stv) | Teller rangerte stemmesedler for å velge flere vinnere |
 
 <!-- translation-section: simple-poll -->

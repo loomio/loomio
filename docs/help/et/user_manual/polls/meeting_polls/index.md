@@ -3,20 +3,20 @@ sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 741f4e8ff2aeaa8b
   time-poll: 82fdc62b7c670068
   voting: f6f7081257e7cae0
-  outcome: 4b9f64a0ba2c6268
+  outcome: 3a4891955b4a29d9
 title: Ajahääletus
 title_source: 8e2a07d7257fbc04
 title_generated: e228b59c40635947
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -61,6 +61,6 @@ Kui ajahääletus sulgub, vali parim aeg ja jaga järeldust. Vaata jaotisest [Ja
 - **Koosoleku aeg**: Vali kõige sobivam aeg. Valikud kasutavad [sinu profiilis määratud ajavööndit](/en/user_manual/users/user_profile#time-zone).
 - **Koosoleku nimi**: Anna oma koosolekule nimi. Vaikimisi kasutab Loomio ajahääletuse pealkirja.
 - **Asukoht**: Lisa füüsiline aadress või veebikoosoleku link.
-- **Kokkuvõte**: Võta otsus kokku ja lisa vajalikud koosoleku juhised.
+- **Avaldus**: Võta otsus kokku ja lisa vajalikud koosoleku juhised.
 
-Loomio lisab valitud aja, koosoleku nime, kestuse, asukoha ja kokkuvõtte järelduse teavitusse ning kalendrikutsesse.
+Järeldus salvestab valitud aja, koosoleku nime, kestuse, asukoha ja avalduse. Osalemise kinnituste küsimiseks vali järeldusel **Loo sündmus**. See avab eraldi [sündmuse hääletuse](/en/user_manual/polls/events), kus valitud aeg ja asukoht on juba täidetud. Sobivuse vastused jäävad ajahääletusse; osalemise vastused kuuluvad sündmuse juurde.

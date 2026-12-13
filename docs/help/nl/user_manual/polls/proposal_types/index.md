@@ -1,12 +1,12 @@
 ---
 title: Peilingen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 052d35bec25e3dad
+  introduction: d5806fc98aef3090
   simple-poll: e162902904f00767
   score-poll: 7e53dd247890c228
   dot-vote: 97bbedd0e1b5c8fc
@@ -38,6 +38,7 @@ Peilingen verzamelen keuzes, scores, puntenverdelingen, rangschikkingen, beschik
 | Prioriteiten stellen met een beperkt aantal punten | [Verdelen](/en/user_manual/polls/allocate) (puntenverdeling) | Telt de punten voor elke optie op |
 | Opties op volgorde van voorkeur zetten | [Rangschikken](/en/user_manual/polls/rank) (ranking) | Combineert rangschikkingen tot een volgorde op basis van punten |
 | Een tijdstip voor een vergadering vinden | [Tijdpeiling](/en/user_manual/polls/meeting_polls) | Toont de beschikbaarheid voor elk tijdstip |
+| Aanwezigheid op een gepland tijdstip bevestigen | [Evenement](/en/user_manual/polls/events) | Registreert de reacties Gaat, Misschien en Gaat niet |
 | Meerdere vertegenwoordigers naar evenredigheid kiezen | [STV-verkiezing](/en/user_manual/polls/stv) | Telt stemmen met gerangschikte voorkeuren om meerdere winnaars te kiezen |
 
 <!-- translation-section: simple-poll -->

@@ -3,20 +3,20 @@ sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 95b1d5d631247180
   time-poll: 1bfabbec1621ba39
   voting: 8de5a93f5717df3b
-  outcome: 0c2e2bb28349bec1
+  outcome: 6dba110ac687ac01
 title: Enquesta d'horari
 title_source: 8e2a07d7257fbc04
 title_generated: b9239fd98c8f5578
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -63,4 +63,4 @@ Quan es tanqui l'enquesta d'horari, tria l'hora que vagi millor i comparteix una
 - **Ubicació**: Afegeix una adreça física o un enllaç a una reunió en línia.
 - **Declaració**: Resumeix la decisió i inclou les instruccions per a la reunió.
 
-Loomio inclou l'hora triada, el nom de la reunió, la durada, la ubicació i la declaració a la notificació de la conclusió i a la invitació del calendari.
+La conclusió registra l'hora triada, el nom de la reunió, la durada, la ubicació i la declaració. Per demanar confirmacions d'assistència, tria **Crea un esdeveniment** a la conclusió. Això obre una [enquesta d'esdeveniment](/en/user_manual/polls/events) independent amb l'hora i la ubicació triades ja emplenades. Les respostes de disponibilitat es mantenen a l'enquesta d'horari; les respostes d'assistència pertanyen a l'esdeveniment.

@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: b542eef34e4c8f11
+  introduction: 1d479d9cd75e7a7c
   simple-poll: b0ef896b4d7a36ac
   score-poll: 87bce9bb08a39dd7
   dot-vote: cf6667763e424abd
@@ -18,11 +18,11 @@ generated:
 title: Aptaujas
 title_source: 996729458535904a
 title_generated: 1ce816f14f3fa808
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,6 +38,7 @@ Aptaujās tiek apkopotas izvēles, vērtējumi, punktu sadalījumi, sarindojumi,
 | Noteikt prioritātes ar ierobežotu punktu skaitu | [Sadale](/en/user_manual/polls/allocate) (balsošana ar punktiem) | Saskaita katram variantam piešķirtos punktus |
 | Sakārtot variantus pēc priekšrokas | [Sarindošana](/en/user_manual/polls/rank) (sarindošana) | Apvieno sarindojumus uz punktiem balstītā secībā |
 | Atrast tikšanās laiku | [Laika aptauja](/en/user_manual/polls/meeting_polls) | Parāda pieejamību katram laikam |
+| Apstiprināt dalību ieplānotā laikā | [Pasākums](/en/user_manual/polls/events) | Reģistrē atbildes „Piedalos“, „Varbūt“ un „Nepiedalos“ |
 | Proporcionāli ievēlēt vairākus pārstāvjus | [STV vēlēšanas](/en/user_manual/polls/stv) | Saskaita sarindotos biļetenus, lai ievēlētu vairākus uzvarētājus |
 
 <!-- translation-section: simple-poll -->
