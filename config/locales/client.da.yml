@@ -95,6 +95,23 @@ da:
     this_is_a_template_for_new_threads: Dette er en skabelon til nye tråde
     share_a_custom_configuration: Del en brugerdefineret konfiguration med andre i din gruppe
     invalid_template_file: Dette er ikke en gyldig Loomio-skabelonfil
+    choose_demo_title: Vælg en eksempelgruppe
+    choose_demo_subtitle: Vælg den demo, der passer bedst til din organisation. Du bliver gruppeadmin i din egen private kopi.
+    public_demo_title: Live Loomio-eksempel
+    public_demo_description: Se, hvordan en rigtig gruppe bruger Loomio. Klar til at prøve det med din egen gruppe?
+    private_demo_title: Privat demogruppe
+    private_demo_description: Du er gruppeadmin her, så prøv gerne indstillinger, skabeloner og afstemninger. Start en gratis prøveperiode for at invitere rigtige kolleger og sende e-mailnotifikationer.
+    try_interactive_copy: Prøv en interaktiv kopi
+    start_your_own_group: Start din egen gruppe
+    demo_markets:
+      boards_title: Bestyrelser og udvalg
+      boards_subtitle: Foreningsbestyrelser, fondsbestyrelser og tværgående netværk, der træffer beslutninger mellem møder.
+      housing_title: Bofællesskaber og boligforeninger
+      housing_subtitle: Ejerforeninger, andelsboligforeninger og bofællesskaber, der holder generalforsamlinger og behandler forslag.
+      member_orgs_title: Medlemsorganisationer
+      member_orgs_subtitle: Foreninger, fagforeninger, klubber og lokalafdelinger med forslag og STV-valg.
+      cooperatives_title: Selvstyrende teams og kooperativer
+      cooperatives_subtitle: Medarbejderejede kooperativer og sociokratiske teams, der bruger rådgivningsproces, samtykke og prikafstemning.
   doctypes:
     youtube_video: YouTube-video
     image: Billede

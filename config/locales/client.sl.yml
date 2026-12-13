@@ -95,6 +95,23 @@ sl:
     this_is_a_template_for_new_threads: To je predloga za nove teme
     share_a_custom_configuration: Delite konfiguracijo po meri z drugimi v vaši skupini
     invalid_template_file: To ni veljavna datoteka predloge Loomio
+    choose_demo_subtitle: Izberite demo, ki najbolje ustreza vaši organizaciji. V svoji zasebni kopiji boste skrbnik skupine.
+    public_demo_title: Primer Loomio v živo
+    public_demo_description: Oglejte si, kako prava skupina uporablja Loomio. Ste pripravljeni preizkusiti s svojo skupino?
+    private_demo_title: Zasebna demo skupina
+    private_demo_description: Tukaj ste skrbnik skupine, zato lahko preizkusite nastavitve, predloge in ankete. Začnite brezplačni preskus, da povabite sodelavce in pošiljate e-poštna obvestila.
+    try_interactive_copy: Preizkusite interaktivno kopijo
+    start_your_own_group: Začnite svojo skupino
+    demo_markets:
+      boards_title: Odbori in komisije
+      boards_subtitle: Neprofitni odbori, skrbniki in medorganizacijske mreže, ki odločajo med sestanki.
+      housing_title: Sobivanje in stanovanjske skupnosti
+      housing_subtitle: Nadzorni odbori, skupnosti etažnih lastnikov in stanovanjske skupnosti, ki vodijo sklepe in občne zbore.
+      member_orgs_title: Članske organizacije
+      member_orgs_subtitle: Društva, sindikati, klubi in podružnice, ki izvajajo predloge in volitve STV.
+      cooperatives_title: Samoupravne ekipe in zadruge
+      cooperatives_subtitle: Delavske zadruge in sociokratične ekipe, ki uporabljajo posvetovanje, privolitev in točkovno glasovanje.
+    choose_demo_title: Izbira vzorčne skupine
   doctypes:
     youtube_video: YouTube Video
     image: Slika

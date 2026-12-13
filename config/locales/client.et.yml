@@ -129,6 +129,23 @@ et:
     start_free_trial: Alusta tasuta prooviperioodi
     demo_needs_user: Demo alustamiseks pead registreeruma (või sisse logima) Loomio kasutajana. See on tasuta ja võtab vaid minuti.
     trial_needs_user: Tere tulemast! Tasuta prooviperioodi alustamiseks logi sisse
+    choose_demo_title: Vali näidisgrupp
+    choose_demo_subtitle: Vali demo, mis sobib kõige paremini sinu organisatsioonile. Oled oma privaatses koopias grupi administraator.
+    public_demo_title: Avalik Loomio näide
+    public_demo_description: Vaata, kuidas päris grupp Loomiot kasutab. Valmis seda oma grupiga proovima?
+    private_demo_title: Privaatne demogrupp
+    private_demo_description: Oled siin grupi administraator, nii et proovi julgelt seadeid, malle ja hääletusi. Alusta tasuta prooviperioodi, et kutsuda päris tiimikaaslasi ja saata e-posti teavitusi.
+    try_interactive_copy: Proovi interaktiivset koopiat
+    start_your_own_group: Loo oma grupp
+    demo_markets:
+      boards_title: Juhatused ja komisjonid
+      boards_subtitle: MTÜ-de juhatused, nõukogud ja organisatsioonidevahelised võrgustikud, kes teevad otsuseid koosolekute vahel.
+      housing_title: Ühiselamine ja korteriühistud
+      housing_subtitle: Korteriühistute juhatused, elamuühistud ja elamukogukonnad, kes korraldavad ettepanekuid ja üldkoosolekuid.
+      member_orgs_title: Liikmesorganisatsioonid
+      member_orgs_subtitle: Ühingud, ametiühingud, klubid ja osakonnad, kes korraldavad ettepanekuid ja STV-valimisi.
+      cooperatives_title: Isejuhtivad tiimid ja ühistud
+      cooperatives_subtitle: Töötajate ühistud ja sotsiokraatlikud tiimid, kes kasutavad nõuandeprotsessi, nõusolekut ja punktihääletust.
   doctypes:
     youtube_video: YouTube'i video
     image: Pilt

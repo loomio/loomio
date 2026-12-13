@@ -101,6 +101,23 @@ de:
     this_is_a_template_for_new_threads: Dies ist eine Vorlage für neue Threads
     share_a_custom_configuration: Teile eine benutzerdefinierte Konfiguration mit anderen in deiner Gruppe
     invalid_template_file: Dies ist keine gültige Loomio-Vorlagendatei
+    choose_demo_title: Wähle eine Beispielgruppe
+    choose_demo_subtitle: Wähle die Demo, die am besten zu deiner Organisation passt. In deiner eigenen privaten Kopie bist du Gruppen-Admin.
+    public_demo_title: Loomio-Live-Beispiel
+    public_demo_description: Schau dir an, wie eine echte Gruppe Loomio nutzt. Bereit, es mit deiner eigenen Gruppe auszuprobieren?
+    private_demo_title: Private Demogruppe
+    private_demo_description: Du bist hier Gruppen-Admin – probiere gern Einstellungen, Vorlagen und Abstimmungen aus. Starte eine kostenfreie Testphase, um echte Teammitglieder einzuladen und E-Mail-Benachrichtigungen zu senden.
+    try_interactive_copy: Interaktive Kopie ausprobieren
+    start_your_own_group: Eigene Gruppe starten
+    demo_markets:
+      boards_title: Vorstände & Ausschüsse
+      boards_subtitle: Gemeinnützige Vorstände, Kuratorien und organisationsübergreifende Netzwerke, die zwischen Sitzungen entscheiden.
+      housing_title: Wohnprojekte & WEGs
+      housing_subtitle: Verwaltungsbeiräte, WEGs und Wohngemeinschaften für Anträge und Jahresversammlungen.
+      member_orgs_title: Mitgliederorganisationen
+      member_orgs_subtitle: Verbände, Gewerkschaften, Vereine und Ortsgruppen für Vorschläge und STV-Wahlen.
+      cooperatives_title: Selbstverwaltete Teams & Genossenschaften
+      cooperatives_subtitle: Genossenschaften und soziokratische Teams mit Beratungsprozess, Konsent und Punktabstimmung.
   doctypes:
     youtube_video: YouTube Video
     image: Image

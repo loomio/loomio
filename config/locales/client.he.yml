@@ -95,6 +95,23 @@ he:
     this_is_a_template_for_new_threads: זוהי תבנית לשרשורים חדשים
     share_a_custom_configuration: שתף תצורה מותאמת אישית עם אחרים בקבוצה שלך
     invalid_template_file: קובץ תבנית Loomio אינו חוקי
+    choose_demo_title: בחירת קבוצה לדוגמה
+    choose_demo_subtitle: יש לבחור את ההדגמה המתאימה ביותר לארגון. בעותק הפרטי יהיו הרשאות מנהל קבוצה.
+    public_demo_title: דוגמה חיה של Loomio
+    public_demo_description: ניתן לראות איך קבוצה אמיתית משתמשת ב-Loomio. הגיע הזמן לנסות בקבוצה משלכם?
+    private_demo_title: קבוצת הדגמה פרטית
+    private_demo_description: כאן יש הרשאות מנהל קבוצה, כך שניתן לנסות בחופשיות הגדרות, תבניות וסקרים. יש להתחיל ניסיון חינם כדי להזמין חברי צוות אמיתיים ולשלוח התראות בדוא"ל.
+    try_interactive_copy: ניסיון בעותק אינטראקטיבי
+    start_your_own_group: פתיחת קבוצה חדשה
+    demo_markets:
+      boards_title: דירקטוריונים וועדות
+      boards_subtitle: ועדים מנהלים בעמותות, נאמנים ורשתות בין-ארגוניות שמקבלים החלטות בין פגישות.
+      housing_title: מגורים משותפים וועדי בתים
+      housing_subtitle: ועדי בתים, נציגויות דיירים וקהילות מגורים שמנהלים הצעות ואסיפות כלליות.
+      member_orgs_title: ארגוני חברים
+      member_orgs_subtitle: עמותות, איגודים, מועדונים וסניפים שמנהלים הצעות ובחירות STV.
+      cooperatives_title: צוותים בניהול עצמי וקואופרטיבים
+      cooperatives_subtitle: קואופרטיבים של עובדים וצוותים סוציוקרטיים שמשתמשים בתהליכי ייעוץ, הסכמה והצבעת נקודות.
   doctypes:
     youtube_video: סרטון יוטיוב
     image: תמונה

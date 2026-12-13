@@ -95,6 +95,23 @@ ro:
     this_is_a_template_for_new_threads: Acesta este un șablon pentru fire noi
     share_a_custom_configuration: Partajați o configurație personalizată altora din grupul dvs
     invalid_template_file: Acesta nu este un fișier șablon Loomio valid
+    choose_demo_title: Alege un grup exemplu
+    choose_demo_subtitle: Alege demonstrația cea mai potrivită pentru organizația ta. Vei fi admin de grup în propria ta copie privată.
+    public_demo_title: Exemplu Loomio live
+    public_demo_description: Explorează cum folosește un grup real Loomio. Ești gata să îl încerci cu propriul tău grup?
+    private_demo_title: Grup demonstrativ privat
+    private_demo_description: Ești admin de grup aici, așa că poți încerca setările, șabloanele și sondajele. Începe o perioadă de încercare gratuită pentru a invita colegi reali și a trimite notificări prin e-mail.
+    try_interactive_copy: Încearcă o copie interactivă
+    start_your_own_group: Începe propriul tău grup
+    demo_markets:
+      boards_title: Consilii și comitete
+      boards_subtitle: Consilii non-profit, administratori și rețele interorganizaționale care decid între ședințe.
+      housing_title: Coliving și asociații de proprietari
+      housing_subtitle: Comitete de bloc, asociații de proprietari și comunități locative care gestionează moțiuni și adunări generale.
+      member_orgs_title: Organizații cu membri
+      member_orgs_subtitle: Asociații, sindicate, cluburi și filiale care derulează propuneri și alegeri STV.
+      cooperatives_title: Echipe autogestionate și cooperative
+      cooperatives_subtitle: Cooperative de muncă și echipe sociocratice care folosesc procesul de sfat, consimțământ și vot cu puncte.
   doctypes:
     youtube_video: Video YouTube
     image: Imagine

@@ -95,6 +95,23 @@ nl_NL:
     this_is_a_template_for_new_threads: Dit is een sjabloon voor nieuwe threads
     share_a_custom_configuration: Deel een aangepaste configuratie met anderen in uw groep
     invalid_template_file: Dit is geen geldig Loomio-sjabloonbestand
+    choose_demo_title: Kies een voorbeeldgroep
+    choose_demo_subtitle: Kies de demo die het best bij je organisatie past. Je bent groepsadmin in je eigen privékopie.
+    public_demo_title: Live Loomio-voorbeeld
+    public_demo_description: Bekijk hoe een echte groep Loomio gebruikt. Klaar om het met je eigen groep te proberen?
+    private_demo_title: Privé-demogroep
+    private_demo_description: Je bent hier groepsadmin, dus probeer gerust instellingen, sjablonen en peilingen uit. Start een gratis proefperiode om echte teamleden uit te nodigen en e-mailmeldingen te versturen.
+    try_interactive_copy: Probeer een interactieve kopie
+    start_your_own_group: Start je eigen groep
+    demo_markets:
+      boards_title: Besturen & commissies
+      boards_subtitle: Non-profitbesturen, toezichthouders en netwerken die tussen vergaderingen door beslissen.
+      housing_title: Woongroepen & VvE's
+      housing_subtitle: VvE-besturen en woongemeenschappen die moties en algemene ledenvergaderingen organiseren.
+      member_orgs_title: Ledenorganisaties
+      member_orgs_subtitle: Verenigingen, vakbonden, clubs en afdelingen die voorstellen en STV-verkiezingen houden.
+      cooperatives_title: Zelfsturende teams & coöperaties
+      cooperatives_subtitle: Werkcoöperaties en sociocratische teams die advies, consent en stippenstemmen gebruiken.
   doctypes:
     youtube_video: YouTube Video
     image: Afbeelding

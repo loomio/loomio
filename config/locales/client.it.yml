@@ -103,6 +103,23 @@ it:
     this_is_a_template_for_new_threads: Questo è un modello per nuove discussioni
     share_a_custom_configuration: Condividi una configurazione personalizzata con altri nel tuo gruppo
     invalid_template_file: Questo non è un file modello Loomio valido
+    choose_demo_title: Scegli un gruppo di esempio
+    choose_demo_subtitle: Scegli la demo più adatta alla tua organizzazione. Sarai amministratore del gruppo nella tua copia privata.
+    public_demo_title: Esempio attivo di Loomio
+    public_demo_description: Scopri come un gruppo reale usa Loomio. Pronto a provarlo con il tuo gruppo?
+    private_demo_title: Gruppo demo privato
+    private_demo_description: Qui sei amministratore del gruppo, quindi prova pure impostazioni, modelli e sondaggi. Avvia una prova gratuita per invitare i tuoi colleghi e inviare notifiche via email.
+    try_interactive_copy: Prova una copia interattiva
+    start_your_own_group: Crea il tuo gruppo
+    demo_markets:
+      boards_title: Consigli e comitati
+      boards_subtitle: Consigli non profit, fiduciari e reti tra organizzazioni che decidono tra una riunione e l'altra.
+      housing_title: Coliving e condomini
+      housing_subtitle: Consigli di condominio e comunità abitative che gestiscono mozioni e assemblee.
+      member_orgs_title: Organizzazioni di membri
+      member_orgs_subtitle: Associazioni, sindacati, club e sezioni locali che gestiscono proposte ed elezioni STV.
+      cooperatives_title: Team autogestiti e cooperative
+      cooperatives_subtitle: Cooperative di lavoratori e team sociocratici che usano consulenza, consenso e votazione a punti.
   doctypes:
     youtube_video: YouTube Video
     image: Immagine

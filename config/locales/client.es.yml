@@ -95,6 +95,23 @@ es:
     this_is_a_template_for_new_threads: Esta es una plantilla para nuevos hilos
     share_a_custom_configuration: Compartir una configuración personalizada con otros miembros de tu grupo
     invalid_template_file: Este no es un archivo de plantilla de Loomio válido
+    choose_demo_title: Elige un grupo de ejemplo
+    choose_demo_subtitle: Elige la demo que mejor se adapte a tu organización. Serás admin del grupo en tu propia copia privada.
+    public_demo_title: Ejemplo en vivo de Loomio
+    public_demo_description: Explora cómo usa Loomio un grupo real. ¿Listo para probarlo con tu propio grupo?
+    private_demo_title: Grupo de demo privado
+    private_demo_description: Aquí eres admin del grupo, así que prueba los ajustes, las plantillas y las encuestas. Inicia una prueba gratuita para invitar a tu equipo y enviar notificaciones por correo.
+    try_interactive_copy: Prueba una copia interactiva
+    start_your_own_group: Crea tu propio grupo
+    demo_markets:
+      boards_title: Juntas y comités
+      boards_subtitle: Juntas sin fines de lucro, patronatos y redes entre organizaciones que deciden entre reuniones.
+      housing_title: Coliving, condominios y comunidades
+      housing_subtitle: Juntas de condominio, consorcios y comunidades de vivienda que gestionan mociones y asambleas.
+      member_orgs_title: Organizaciones de miembros
+      member_orgs_subtitle: Asociaciones, sindicatos, clubes y sedes que realizan propuestas y elecciones STV.
+      cooperatives_title: Equipos autogestionados y cooperativas
+      cooperatives_subtitle: Cooperativas de trabajo y equipos sociocráticos que usan consejo, consentimiento y votación por puntos.
   doctypes:
     youtube_video: Video Youtube
     image: Imagen

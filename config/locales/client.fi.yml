@@ -95,6 +95,23 @@ fi:
     this_is_a_template_for_new_threads: Tämä on malli uusille säikeille
     share_a_custom_configuration: Jaa mukautettu kokoonpano muiden ryhmäsi jäsenten kanssa
     invalid_template_file: Tämä ei ole kelvollinen Loomio-mallitiedosto
+    choose_demo_title: Valitse esimerkkiryhmä
+    choose_demo_subtitle: Valitse organisaatiotasi parhaiten vastaava demo. Olet ryhmän ylläpitäjä omassa yksityisessä kopiossasi.
+    public_demo_title: Aito Loomio-esimerkki
+    public_demo_description: Katso, miten aito ryhmä käyttää Loomiota. Valmis kokeilemaan omalla ryhmälläsi?
+    private_demo_title: Yksityinen demoryhmä
+    private_demo_description: Olet täällä ryhmän ylläpitäjä, joten kokeile vapaasti asetuksia, malleja ja kyselyitä. Aloita ilmainen kokeilu kutsuaksesi tiimisi jäseniä ja lähettääksesi sähköposti-ilmoituksia.
+    try_interactive_copy: Kokeile interaktiivista kopiota
+    start_your_own_group: Perusta oma ryhmä
+    demo_markets:
+      boards_title: Hallitukset ja toimikunnat
+      boards_subtitle: Yhdistysten hallitukset, luottamushenkilöt ja organisaatioiden väliset verkostot, jotka päättävät kokousten välillä.
+      housing_title: Yhteisöasuminen ja taloyhtiöt
+      housing_subtitle: Taloyhtiöiden hallitukset ja asumisyhteisöt, jotka käsittelevät aloitteita ja yhtiökokouksia.
+      member_orgs_title: Jäsenjärjestöt
+      member_orgs_subtitle: Yhdistykset, ammattiliitot, kerhot ja paikallisosastot, jotka järjestävät ehdotuksia ja STV-vaaleja.
+      cooperatives_title: Itseohjautuvat tiimit ja osuuskunnat
+      cooperatives_subtitle: Työosuuskunnat ja sosiokraattiset tiimit, jotka käyttävät neuvonantoa, suostumusta ja pistejakoa.
   doctypes:
     youtube_video: YouTube-video
     image: Kuva

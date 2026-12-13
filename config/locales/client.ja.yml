@@ -94,6 +94,23 @@ ja:
     this_is_a_template_for_new_threads: これは新しいスレッド用のテンプレートです
     share_a_custom_configuration: グループ内の他のユーザーとカスタム構成を共有する
     invalid_template_file: これは有効なLoomioテンプレートファイルではありません
+    choose_demo_title: サンプルグループを選ぶ
+    choose_demo_subtitle: 組織に最も近いデモを選んでください。専用のコピーでグループ管理者として試せます。
+    public_demo_title: Loomioの実例
+    public_demo_description: 実際のグループでのLoomioの使い方を確認できます。自分のグループでも試してみませんか？
+    private_demo_title: 非公開デモグループ
+    private_demo_description: ここではグループ管理者として、設定やテンプレート、アンケートを自由に試せます。無料トライアルを始めると、実際のメンバーを招待してメール通知を送れます。
+    try_interactive_copy: 体験用コピーを試す
+    start_your_own_group: 自分のグループを始める
+    demo_markets:
+      boards_title: 理事会・委員会
+      boards_subtitle: 会議の合間に意思決定を行うNPOの理事会、評議員会、組織横断ネットワーク向け。
+      housing_title: 共同住宅・管理組合
+      housing_subtitle: 動議や年次総会を運営するマンション管理組合や住宅コミュニティ向け。
+      member_orgs_title: 会員組織
+      member_orgs_subtitle: 提案やSTV選挙を実施する協会、労働組合、クラブ、支部向け。
+      cooperatives_title: 自律型チーム・協同組合
+      cooperatives_subtitle: 助言プロセス、同意、ドット投票を活用するワーカーズコープやソシオクラシーのチーム向け。
   doctypes:
     youtube_video: YouTubeビデオ
     image: 画像

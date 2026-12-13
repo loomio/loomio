@@ -129,6 +129,23 @@ ko:
     start_free_trial: 무료 체험 시작
     demo_needs_user: 데모를 시작하려면 Loomio에 가입하거나 로그인해야 합니다. 무료이며 1분이면 됩니다.
     trial_needs_user: 환영합니다. 무료 체험을 시작하려면 로그인하세요
+    choose_demo_title: 예시 그룹 선택
+    choose_demo_subtitle: 조직에 가장 잘 맞는 데모를 선택하세요. 나만의 비공개 사본에서 그룹 관리자가 됩니다.
+    public_demo_title: 실제 Loomio 예시
+    public_demo_description: 실제 그룹이 Loomio를 어떻게 사용하는지 둘러보세요. 내 그룹에서도 써 볼 준비가 되셨나요?
+    private_demo_title: 비공개 데모 그룹
+    private_demo_description: 여기서는 그룹 관리자이므로 설정, 템플릿, 투표를 자유롭게 체험해 보세요. 실제 팀원을 초대하고 이메일 알림을 보내려면 무료 체험을 시작하세요.
+    try_interactive_copy: 체험용 사본 써 보기
+    start_your_own_group: 내 그룹 시작
+    demo_markets:
+      boards_title: 이사회 및 위원회
+      boards_subtitle: 회의 사이에 의사결정을 내리는 비영리 이사회, 이사진 및 조직 간 네트워크.
+      housing_title: 코리빙, 입주자대표회의 및 주택관리조합
+      housing_subtitle: 안건과 정기총회를 운영하는 아파트 입주자대표회의, 주택관리위원회 및 주거 공동체.
+      member_orgs_title: 회원 조직
+      member_orgs_subtitle: 제안과 단기이양식 선거를 운영하는 협회, 노동조합, 동호회 및 지부.
+      cooperatives_title: 자율경영 팀 및 협동조합
+      cooperatives_subtitle: 조언, 이의 없는 의사결정, 도트 투표를 활용하는 노동자 협동조합 및 소시오크라시 팀.
   doctypes:
     youtube_video: YouTube 동영상
     image: 이미지

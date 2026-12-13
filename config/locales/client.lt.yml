@@ -129,6 +129,23 @@ lt:
     start_free_trial: Pradėti nemokamą bandymą
     demo_needs_user: Kad pradėtum demo, reikia užsiregistruoti (arba prisijungti) prie Loomio. Tai nemokama ir užtrunka vos minutę.
     trial_needs_user: Labas! Prisijunk, kad pradėtum nemokamą bandomąjį laikotarpį
+    choose_demo_title: Pasirink pavyzdinę grupę
+    choose_demo_subtitle: Pasirink tavo organizacijai labiausiai tinkančią demo versiją. Savo privačioje kopijoje būsi grupės administratorius.
+    public_demo_title: Veikiantis Loomio pavyzdys
+    public_demo_description: Pažiūrėk, kaip tikra grupė naudoja Loomio. Nori išbandyti su savo grupe?
+    private_demo_title: Privati demo grupė
+    private_demo_description: Čia esi grupės administratorius, tad drąsiai išbandyk nustatymus, šablonus ir apklausas. Pradėk nemokamą bandomąjį laikotarpį, kad galėtum pakviesti kolegas ir siųsti pranešimus el. paštu.
+    try_interactive_copy: Išbandyti interaktyvią kopiją
+    start_your_own_group: Sukurti savo grupę
+    demo_markets:
+      boards_title: Valdybos ir komitetai
+      boards_subtitle: NVO valdybos, patikėtiniai ir tarporganizaciniai tinklai, priimantys sprendimus tarp susirinkimų.
+      housing_title: Bendruomeninis būstas ir namų bendrijos
+      housing_subtitle: Namų bendrijų valdybos ir būsto bendruomenės, rengiančios siūlymus ir visuotinius susirinkimus.
+      member_orgs_title: Narystės organizacijos
+      member_orgs_subtitle: Asociacijos, profesinės sąjungos, klubai ir skyriai, rengiantys pasiūlymus ir STV rinkimus.
+      cooperatives_title: Savarankiškos komandos ir kooperatyvai
+      cooperatives_subtitle: Darbuotojų kooperatyvai ir sociokratinės komandos, taikančios patarimų procesą, sutikimą ir taškinį balsavimą.
   doctypes:
     youtube_video: YouTube vaizdo įrašas
     image: Paveikslėlis

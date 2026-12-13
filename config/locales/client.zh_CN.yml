@@ -122,6 +122,23 @@ zh_CN:
     demo_needs_user: 要开始演示，您需要注册（或登录）成为 Loomio 用户。注册是免费的，只需一分钟。
     trial_needs_user: 欢迎！请登录开始您的免费试用。
     invalid_template_file: 这不是有效的 Loomio 模板文件
+    choose_demo_title: 选择示例群组
+    choose_demo_subtitle: 选择最适合您组织的演示。您将在自己的私有副本中担任群组管理员。
+    public_demo_title: Loomio 实时示例
+    public_demo_description: 浏览真实群组如何使用 Loomio。准备好在您的群组中试用了吗？
+    private_demo_title: 私有演示群组
+    private_demo_description: 您在这里是群组管理员，可随意试用设置、模板和投票。开始免费试用，即可邀请真实团队成员并发送邮件通知。
+    try_interactive_copy: 试用交互式副本
+    start_your_own_group: 创建您的群组
+    demo_markets:
+      boards_title: 董事会与委员会
+      boards_subtitle: 非营利组织董事会、理事会和跨组织网络在会议间隙进行决策。
+      housing_title: 共居社区、业主协会与物业委员会
+      housing_subtitle: 公寓管委会、业主委员会和住宅社区开展动议和年度大会。
+      member_orgs_title: 成员组织
+      member_orgs_subtitle: 协会、工会、社团和分会开展提案和 STV 选举。
+      cooperatives_title: 自主管理团队与合作社
+      cooperatives_subtitle: 工人合作社与协作治理团队使用建议、同意和圆点投票。
   doctypes:
     youtube_video: Youtube 视频
     image: 图像
