@@ -48,9 +48,9 @@ test('shows the group calendar, provides a working subscription, and lets member
   await expect(page.locator('.poll-common-form__submit')).toHaveCount(0, { timeout: 10000 });
   await expect(page.locator('.poll-event-details')).toContainText('Workshop room');
   await expect(page.locator('.poll-common-vote-form__button')).toHaveCount(3);
-  await expect(page.locator('.poll-common-vote-form')).toContainText('Going');
-  await expect(page.locator('.poll-common-vote-form')).toContainText('Maybe');
-  await expect(page.locator('.poll-common-vote-form')).toContainText('Not attending');
+  await expect(page.locator('form.poll-common-vote-form')).toContainText('Going');
+  await expect(page.locator('form.poll-common-vote-form')).toContainText('Maybe');
+  await expect(page.locator('form.poll-common-vote-form')).toContainText('Not attending');
 });
 
 test('shows events across groups on the dashboard calendar', async ({ page }) => {
@@ -71,5 +71,5 @@ test('creates a linked event from a time poll outcome', async ({ page }) => {
 
   await expect(page.locator('.poll-common-form__submit')).toHaveCount(0, { timeout: 10000 });
   await expect(page.locator('.poll-event-details')).toContainText('Town hall');
-  await expect(page.locator('.poll-common-vote-form')).toContainText('Going');
+  await expect(page.locator('form.poll-common-vote-form')).toContainText('Going');
 });

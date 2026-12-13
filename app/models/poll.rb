@@ -283,7 +283,12 @@ class Poll < ApplicationRecord
     :stv_quota,
     :stv_seats,
     :show_none_of_the_above,
-    :attachments]
+    :attachments,
+    :event_starts_at,
+    :event_ends_at,
+    :event_all_day,
+    :event_location,
+    :event_cancelled_at]
 
   after_save :record_poll_option_names_change
   after_save :update_poll_counts, if: -> { saved_changes.keys.intersect?(%w[id topic_id]) }

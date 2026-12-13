@@ -13,9 +13,8 @@ async function startSubgroup(page, scenario) {
   await page.locator('.sidebar-start-subgroup').click();
 }
 
-async function editGroup(page, tab) {
-  await groupAction(page, 'edit_group');
-  await page.locator(`.group-form__${tab}-tab`).click();
+async function editGroup(page, section) {
+  await groupAction(page, `settings_${section}`);
 }
 
 test.describe('starting a subgroup', () => {
@@ -61,10 +60,10 @@ test.describe('starting a subgroup', () => {
     await submit(page).click();
     await expect(flash).toContainText('Group started');
 
-    // Each tab of the form links to its page of the manual.
-    await groupAction(page, 'edit_group');
+    // Each settings page links to its page of the manual.
+    await editGroup(page, 'profile');
     await expect(helpLink(page)).toHaveAttribute('href', /\/user_manual\/groups\/settings\/profile/);
-    await page.locator('.group-form__privacy-tab').click();
+    await editGroup(page, 'privacy');
     await expect(helpLink(page)).toHaveAttribute('href', /\/user_manual\/groups\/settings\/privacy/);
     await expect(privacy(page, 'parent_members').locator('input')).toBeChecked();
     await expect(joining(page, 'request').locator('input')).toBeChecked();
@@ -75,7 +74,10 @@ test.describe('starting a subgroup', () => {
     await editGroup(page, 'privacy');
     await expect(joining(page, 'approval').locator('input')).toBeChecked();
     await joining(page, 'request').locator('input').check();
-    await page.locator('.group-form__permissions-tab').click();
+    await submit(page).click();
+    await expect(flash).toContainText('Group updated');
+
+    await editGroup(page, 'permissions');
     await expect(helpLink(page)).toHaveAttribute('href', /\/user_manual\/groups\/settings\/permissions/);
     await page.locator('.group-form__parent-members-can-see-discussions input').check();
     await submit(page).click();
@@ -84,7 +86,7 @@ test.describe('starting a subgroup', () => {
     await editGroup(page, 'privacy');
     await expect(privacy(page, 'parent_members').locator('input')).toBeChecked();
     await expect(joining(page, 'request').locator('input')).toBeChecked();
-    await page.locator('.group-form__permissions-tab').click();
+    await editGroup(page, 'permissions');
     await expect(page.locator('.group-form__parent-members-can-see-discussions input')).toBeChecked();
   });
 });
@@ -96,7 +98,7 @@ test.describe('joining a subgroup', () => {
     await expect(flash).toContainText('You are now a member');
     await expect(page.locator('.membership-request-form')).toHaveCount(0);
     await groupAction(page, 'leave_group');
-    await expect(page.locator('.action-dock__button--edit_group')).toHaveCount(0);
+    await expect(page.locator('.action-dock__button--settings_profile')).toHaveCount(0);
     await page.locator('.confirm-modal__submit').click();
     await expect(flash).toContainText('You have left');
     await expect(page.locator('.group-page__name')).toContainText('Dirty Dancing Shoes');

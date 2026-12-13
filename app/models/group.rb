@@ -175,7 +175,9 @@ class Group < ApplicationRecord
                          :members_can_create_templates,
                          :admins_can_edit_user_content,
                          :listed_in_explore,
-                         :attachments]
+                         :attachments,
+                         :calendar_enabled,
+                         :tasks_enabled]
 
   validates :description, length: { maximum: AppConfig.app_features[:max_message_length] }
   before_validation :ensure_handle_is_not_empty

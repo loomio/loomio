@@ -129,6 +129,12 @@ class PollSerializer < ApplicationSerializer
     results_visible?
   end
 
+  def time_zone
+    return if object.discarded_at
+
+    object.custom_fields.fetch('time_zone') { author&.time_zone }
+  end
+
   def participation_visible?
     !object.anonymous? || object.closed?
   end

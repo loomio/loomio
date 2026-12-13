@@ -42,7 +42,7 @@ class DemoGroupTemplateServiceTest < ActiveSupport::TestCase
     assert_includes result.discussions.fetch("board_meeting").description, "<table>"
     assert_includes result.discussions.fetch("board_meeting").description, "<mark"
     assert_equal 0, result.discussions.fetch("board_meeting").files.count
-    assert_equal %w[check meeting poll proposal], result.polls.values.map(&:poll_type).uniq.sort
+    assert_equal %w[availability check poll proposal], result.polls.values.map(&:poll_type).uniq.sort
 
     active_polls = result.polls.values.select(&:active?)
     assert_equal 4, active_polls.length

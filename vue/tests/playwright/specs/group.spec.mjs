@@ -246,8 +246,7 @@ test.describe('starting groups', () => {
       await page.locator('.group-form__submit-button').click();
       await expect(flash).toContainText('Group started');
 
-      await groupAction(page, 'edit_group');
-      await page.locator('.group-form__permissions-tab').click();
+      await groupAction(page, 'settings_permissions');
       await expect(page.locator('.group-form__parent-members-can-see-discussions')).toHaveCount(shown(parentMembersCanSee));
     });
   }
@@ -259,7 +258,7 @@ test.describe('managing a group', () => {
   });
 
   test('edits the name and description', async ({ page }) => {
-    await groupAction(page, 'edit_group');
+    await groupAction(page, 'settings_profile');
     await page.locator('.group-form__name input').fill('Clean Dancing Shoes');
     await page.locator('.group-form__group-description .lmo-textarea textarea').fill('Dusty sandles');
     await page.locator('.group-form__submit-button').click();
@@ -353,7 +352,7 @@ test.describe('as a site admin', () => {
 
 test('removes the group logo and cover photo', async ({ page, flash }) => {
   await page.goto('/dev/setup_group_with_photos');
-  await groupAction(page, 'edit_group');
+  await groupAction(page, 'settings_profile');
   for (const [image, message] of [['logo', 'Logo removed'], ['cover-photo', 'Cover photo removed']]) {
     const remove = page.locator(`.group-form__remove-${image}`);
     await remove.click();
