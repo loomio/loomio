@@ -200,6 +200,7 @@ uk:
     score: оціночне опитування
     question: раунд питань
     stv: вибори за STV
+    event: подія
   common:
     value: "%{value}"
     admin_menu: Меню адміністратора
@@ -465,8 +466,8 @@ uk:
     title_label: Назва
     hint: 'Підказка для наступного разу: Спробуйте виділити текст, перш ніж натиснути кнопку "Закріпити".'
   change_volume_form:
-    mobile_channel: "Мобільний"
-    email_and_mobile_channel: "Ел. пошта та мобільний"
+    mobile_channel: Мобільний
+    email_and_mobile_channel: Ел. пошта та мобільний
     context_title:
       thread: Налаштування сповіщень про теми
       group: Налаштування групових сповіщень
@@ -632,11 +633,11 @@ uk:
   thread_nav:
     participants: Учасники
   sidebar:
-    getting_started: "Початок роботи"
-    get_mobile_app: "Встановити мобільний застосунок"
-    get_mobile_app_subtitle: "Користуйтеся Loomio на телефоні або планшеті"
-    add_profile_picture: "Додати фото профілю"
-    add_profile_picture_subtitle: "Допоможіть іншим упізнавати вас"
+    getting_started: Початок роботи
+    get_mobile_app: Встановити мобільний застосунок
+    get_mobile_app_subtitle: Користуйтеся Loomio на телефоні або планшеті
+    add_profile_picture: Додати фото профілю
+    add_profile_picture_subtitle: Допоможіть іншим упізнавати вас
     my_groups: Мої групи
     other_groups: Інші групи
     all_groups: Всі групи
@@ -2041,6 +2042,7 @@ uk:
     gradients_of_agreement_title: Градієнти згоди
     majority_title: Більшість
     stv_title: Вибори за STV
+    event_title: Подія
   poll_option_form:
     edit_option: Редагувати варіант
     option_name: Назва опції
@@ -3426,6 +3428,13 @@ uk:
     destroy_group_description: Заплануйте остаточне видалення цієї групи та її вмісту.
     change_volume_description: Вибір частоти отримання сповіщень електронною поштою та push-сповіщень від цієї групи.
     email_group_title: Надішліть листа, щоб почати тему
+    profile_description: Оновіть назву, коротке ім’я, опис, логотип і обкладинку групи
+    privacy_description: Керуйте тим, хто бачить групу і як до неї приєднуються
+    features: Функції
+    features_description: Увімкніть або вимкніть додаткові функції групи, як-от Календар і Завдання
+    calendar_feature_description: Показувати календар групи та зовнішні стрічки календарів
+    tasks_feature_description: Показувати вкладку завдань групи для відстеження справ
+    permissions_description: Вибір того, що учасники та адміністратори можуть робити в цій групі
   pagination:
     page_of: Сторінка {page} з {total}
     previous_page: Попередня сторінка
@@ -3475,3 +3484,79 @@ uk:
     sign_out_description: Вийдіть із Loomio на цьому пристрої.
     notification_preferences_description: Вибір способу й часу отримання сповіщень поштою та push-сповіщень.
     theme_description: Вибір світлої, темної теми або теми пристрою.
+  calendar:
+    attendance: Участь
+    people: Люди
+    not_attending: Не прийдуть
+    show_more: Показати більше
+    load_attendance_error: Не вдалося завантажити список учасників
+    view_event: Переглянути подію
+    response_requested: Підтвердьте вашу участь на поточний час події
+    attendance_recorded: Вашу відповідь щодо участі записано
+    view: Вигляд календаря
+    last_day: Останній день
+    calendar_link: Посилання на календар
+    link_copied: Посилання на календар скопійовано
+    attendance_hint: Участь відображає лише надані відповіді; відсутність відповіді не означає, чи було прочитано запрошення
+    event: Подія
+    event_description: Заплануйте подію та підтвердьте, хто прийде
+    availability_description: Знайдіть найкращий час для події
+    going: Піду
+    maybe: Можливо
+    not_going: Не піду
+    no_response: Без відповіді
+    calendar: Календар
+    events_and_deadlines: Події та терміни
+    upcoming_events_count: '1 майбутня подія | Майбутніх подій: {count}'
+    starts_at: Початок
+    ends_at: Кінець
+    all_day: Увесь день
+    location: Місце або посилання на зустріч
+    time_zone: Часовий пояс події
+    create_event: Створити подію
+    cancel_event: Скасувати подію
+    cancel_event_confirm: Скасувати цю подію та повідомити всіх, хто отримав запрошення до календаря?
+    cancelled: Скасовано
+    invitation: 'Запрошення: %{title}'
+    invitation_updated: 'Оновлене запрошення: %{title}'
+    invitation_cancelled: 'Скасовано: %{title}'
+    respond: Підтвердьте участь
+    invitation_hint: Відповідьте у календарі або підтвердьте участь у Loomio
+    reconfirm_hint: Час події змінився; будь ласка, підтвердьте участь ще раз
+    subscribe: Підписатися на календар
+    subscription_hint: Додайте цей календар у свій застосунок календаря, щоб бачити майбутні події та терміни рішень
+    private_link_hint: Це посилання дає доступ до деталей календаря вашої групи; не поширюйте його
+    refresh_hint: Частоту оновлень визначає ваш застосунок календаря; термінові оновлення надходять у запрошеннях і сповіщеннях
+    copy_link: Копіювати посилання на календар
+    reset_link: Скинути посилання на календар
+    reset_link_confirm: Скинути посилання на календар? Потрібно буде підписатися знову за новим посиланням
+    google_instructions: 'Google Календар: Інші календарі → За URL-адресою'
+    outlook_instructions: 'Outlook: Додати календар → Підписатися з Інтернету'
+    apple_instructions: 'Apple Календар: Файл → Нова підписка на календар'
+    deadline: 'Закриття голосування: %{title}'
+    review: 'Термін перегляду: %{title}'
+    year: Рік
+    month: Місяць
+    week: Тиждень
+    day: День
+    upcoming: Майбутні
+    today: Сьогодні
+    previous: Попередній
+    next: Наступний
+    load_error: Не вдалося завантажити календар
+    disabled: Календар для цієї групи вимкнено
+    members_only: Учасники групи можуть переглядати календар і підписуватися на нього
+    no_upcoming: Немає майбутніх подій або термінів рішень
+    external_calendars: Зовнішні календарі
+    external_calendars_hint: Додавайте події лише для перегляду із зовнішніх стрічок iCalendar (.ics або webcal://) до календаря цієї групи. Зовнішні події не включаються у стрічку підписки групи.
+    external_calendar_name: Назва календаря
+    external_calendar_url: URL iCalendar (.ics)
+    external_calendar_color: Колір
+    add_external_calendar: Додати календар
+    refresh_calendar: Оновити
+    remove_external_calendar: Видалити календар
+    remove_external_calendar_confirm: Видалити цей зовнішній календар і його події з календаря групи?
+    no_external_calendars: Зовнішні календарі ще не підключено
+    external_events_count: 'Подій: %{count}'
+    open_external_event: Відкрити посилання на подію
+    external_source: Зовнішній календар

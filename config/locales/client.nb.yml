@@ -232,6 +232,8 @@ nb:
     stv: STV-valg
     score: poengavstemning
     question: spørsmålsrunde
+    event: arrangement
+    availability: tidsavstemning
   mention_notifications_count:
     nobody_will_be_notified: Ingen blir varslet
     one_person_will_be_notified: 1 person blir varslet
@@ -1555,6 +1557,13 @@ nb:
     export_data_description: Last ned en kopi av gruppens tråder, avstemninger, kommentarer og medlemmer.
     leave_group_description: Meld deg ut av gruppen og slutt å motta varsler.
     destroy_group_description: Planlegg permanent sletting av gruppen og innholdet.
+    profile_description: Oppdater gruppens navn, brukernavn, beskrivelse, logo og forsidebilde
+    privacy_description: Styr hvem som kan se gruppen og hvordan folk blir med
+    permissions_description: Velg hva medlemmer og admins kan gjøre i denne gruppen
+    features: Funksjoner
+    features_description: Slå valgfrie gruppefunksjoner som Kalender og Oppgaver av eller på
+    calendar_feature_description: Vis gruppekalenderen og eksterne kalenderstrømmer
+    tasks_feature_description: Vis gruppens oppgavefane for å følge opp oppgaver
   user_settings_page:
     profile_and_preferences: Profil og innstillinger
     security_and_accounts: Sikkerhet og kontoer
@@ -2384,6 +2393,8 @@ nb:
     stv_title: STV-valg
     majority_title: Flertall
     gradients_of_agreement_title: Grader av enighet
+    event_title: Arrangement
+    availability_title: Tidsavstemning
   poll_option_form:
     thumb_up: Tommel opp
     thumb_down: Tommel ned
@@ -3392,3 +3403,79 @@ nb:
       membership: Foreninger, klubber, fagforeninger, politiske partier og bevegelser
       self_managing: Arbeidersamvirker, kollektiver og team som tar beslutninger gjennom råd, samtykke eller avstemning
       cohousing: Bofellesskap, økolandsbyer, borettslag, sameier og huseierforeninger
+  calendar:
+    attendance: Oppmøte
+    people: Personer
+    not_attending: Kommer ikke
+    show_more: Vis mer
+    load_attendance_error: Kunne ikke laste deltakere
+    view_event: Vis arrangement
+    response_requested: Bekreft om du kommer til det gjeldende tidspunktet
+    attendance_recorded: Svaret ditt er registrert
+    view: Kalendervisning
+    last_day: Siste dag
+    calendar_link: Kalenderlenke
+    link_copied: Kalenderlenke kopiert
+    attendance_hint: Oppmøte viser kun eksplisitte svar; manglende svar betyr ikke om en invitasjon er lest
+    event: Arrangement
+    event_description: Planlegg et arrangement og se hvem som kommer
+    availability_description: Finn det beste tidspunktet for et arrangement
+    going: Kommer
+    maybe: Kanskje
+    not_going: Kommer ikke
+    no_response: Ikke svart
+    calendar: Kalender
+    events_and_deadlines: Arrangementer og frister
+    upcoming_events_count: 1 kommende arrangement | {count} kommende arrangementer
+    starts_at: Starter
+    ends_at: Slutter
+    all_day: Hele dagen
+    location: Sted eller møtelenke
+    time_zone: Tidssone for arrangementet
+    create_event: Opprett et arrangement
+    cancel_event: Avlys arrangement
+    cancel_event_confirm: Avlyse dette arrangementet og varsle alle som har fått en kalenderinvitasjon?
+    cancelled: Avlyst
+    invitation: 'Invitasjon: %{title}'
+    invitation_updated: 'Oppdatert invitasjon: %{title}'
+    invitation_cancelled: 'Avlyst: %{title}'
+    respond: Bekreft deltakelse
+    invitation_hint: Svar i kalenderen din eller bekreft deltakelse i Loomio
+    reconfirm_hint: Tidspunktet er endret; bekreft deltakelsen din på nytt
+    subscribe: Abonner på kalender
+    subscription_hint: Legg til denne kalenderen i kalenderappen din for å se kommende arrangementer og beslutningsfrister
+    private_link_hint: Denne lenken gir tilgang til gruppekalenderens detaljer; hold den privat
+    refresh_hint: Kalenderappen din styrer hvor ofte oppdateringer vises; invitasjoner og varsler gir tidskritiske oppdateringer
+    copy_link: Kopier kalenderlenke
+    reset_link: Tilbakestill kalenderlenke
+    reset_link_confirm: Tilbakestille kalenderlenken din? Du må abonnere på nytt med den nye lenken
+    google_instructions: 'Google Kalender: Andre kalendere → Fra nettadresse'
+    outlook_instructions: 'Outlook: Legg til kalender → Abonner fra nettet'
+    apple_instructions: 'Apple Kalender: Arkiv → Nytt kalenderabonnement'
+    deadline: 'Avstemningen lukkes: %{title}'
+    review: 'Gjennomgangsfrist: %{title}'
+    year: År
+    month: Måned
+    week: Uke
+    day: Dag
+    upcoming: Kommende
+    today: I dag
+    previous: Forrige
+    next: Neste
+    load_error: Kunne ikke laste inn kalenderen
+    disabled: Kalender er slått av for denne gruppen
+    members_only: Gruppemedlemmer kan se og abonnere på kalenderen
+    no_upcoming: Ingen kommende arrangementer eller beslutningsfrister
+    external_calendars: Eksterne kalendere
+    external_calendars_hint: Inkluder skrivebeskyttede arrangementer fra eksterne iCalendar-strømmer (.ics eller webcal://) i denne gruppekalenderen. Eksterne arrangementer eksporteres ikke videre i gruppens abonnementsstrøm.
+    external_calendar_name: Kalendernavn
+    external_calendar_url: iCalendar-nettadresse (.ics)
+    external_calendar_color: Farge
+    add_external_calendar: Legg til kalender
+    refresh_calendar: Oppdater
+    remove_external_calendar: Fjern kalender
+    remove_external_calendar_confirm: Fjerne denne eksterne kalenderen og hendelsene dens fra gruppekalenderen?
+    no_external_calendars: Ingen eksterne kalendere koblet til ennå
+    external_events_count: "%{count} hendelser"
+    open_external_event: Åpne hendelseslenke
+    external_source: Ekstern kalender

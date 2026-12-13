@@ -11,6 +11,7 @@ import { useBookmarks } from '@/composables/useBookmarks';
 import { usePendingPolls } from '@/composables/usePendingPolls';
 import { useTasks } from '@/composables/useTasks';
 import { useFilesSummary } from '@/composables/useFilesSummary';
+import { useCalendarSummary } from '@/composables/useCalendarSummary';
 
 const { group } = defineProps({ group: Object });
 const { t } = useI18n();
@@ -22,15 +23,23 @@ const { loadBookmarks } = useBookmarks();
 const { loadPendingPolls, findPendingPolls } = usePendingPolls();
 const { loadTasks, taskIds } = useTasks();
 const { loadFilesSummary, getFilesCount } = useFilesSummary();
+const { loadCalendarSummary, getUpcomingCount } = useCalendarSummary();
 
 if (isSignedIn.value && Records.bookmarks?.fetch) { loadBookmarks(); }
 if (isSignedIn.value && Records.polls?.fetch) { loadPendingPolls(); }
 if (isSignedIn.value && Records.tasks?.remote?.fetch) { loadTasks(); }
-watch(() => group?.id, id => {
+const isMember = computed(() => (
+  isSignedIn.value && Boolean(group) &&
+  typeof group.membersInclude === 'function' && group.membersInclude(Session.user())
+));
+
+watch(() => [group?.id, group?.calendarEnabled, isMember.value], ([id, calEnabled, member]) => {
   if (isSignedIn.value && id) { loadFilesSummary(id); }
+  if (isSignedIn.value && id && calEnabled && member) { loadCalendarSummary(id); }
 }, { immediate: true });
 
 const filesCount = computed(() => getFilesCount(group?.id));
+const upcomingEventsCount = computed(() => getUpcomingCount(group?.id));
 
 const canAddMembers = computed(() => GroupAbility.canAddMembers(group));
 const highlightInvite = computed(() => canAddMembers.value && (group.membershipsCount || 0) < 3);
@@ -44,11 +53,6 @@ const calendarRoute = computed(() => `${basePath.value}/calendar`);
 const filesRoute = computed(() => `${basePath.value}/files`);
 const bookmarksRoute = computed(() => `${basePath.value}/bookmarks`);
 const settingsRoute = computed(() => `${basePath.value}/settings`);
-
-const isMember = computed(() => (
-  isSignedIn.value && Boolean(group) &&
-  typeof group.membersInclude === 'function' && group.membersInclude(Session.user())
-));
 
 const hasSettingsActions = computed(() => (
   isSignedIn.value && Boolean(group) && (
@@ -249,10 +253,15 @@ function isCollapsed(section) {
           :aria-label="t('calendar.calendar')"
         )
           .group-cards__inner
-            common-icon(name="mdi-calendar")
+            v-badge.group-cards__badge(
+              :model-value="Boolean(upcomingEventsCount && upcomingEventsCount > 0)"
+              :content="upcomingEventsCount"
+            )
+              common-icon(name="mdi-calendar")
             .group-cards__label
               .text-title-small.text-truncate {{ t('calendar.calendar') }}
-              .text-body-small.text-medium-emphasis.text-truncate {{ t('calendar.events_and_deadlines') }}
+              .text-body-small.text-medium-emphasis.text-truncate(v-if="upcomingEventsCount !== null") {{ t('calendar.upcoming_events_count', { count: upcomingEventsCount }, upcomingEventsCount) }}
+              .text-body-small.text-medium-emphasis.text-truncate(v-else) {{ t('calendar.events_and_deadlines') }}
 
     v-tooltip(location="bottom" :text="t('group_page.files')" :disabled="!isCollapsed('files')")
       template(#activator="{ props }")

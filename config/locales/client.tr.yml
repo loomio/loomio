@@ -200,6 +200,7 @@ tr:
     score: puanlama anketi
     question: soru turu
     stv: STV seçimi
+    event: etkinlik
   common:
     value: "%{value}"
     admin_menu: Yönetici menüsü
@@ -462,8 +463,8 @@ tr:
     title_label: Başlık
     hint: 'Bir sonraki sefer için ipucu: "Sabitle"ye tıklamadan önce bir metni vurgulamayı deneyin.'
   change_volume_form:
-    mobile_channel: "Mobil"
-    email_and_mobile_channel: "E-posta ve mobil"
+    mobile_channel: Mobil
+    email_and_mobile_channel: E-posta ve mobil
     context_title:
       thread: Konu bildirim ayarları
       group: Grup bildirim ayarları
@@ -629,11 +630,11 @@ tr:
   thread_nav:
     participants: Katılımcılar
   sidebar:
-    getting_started: "Başlarken"
-    get_mobile_app: "Mobil uygulamayı edinin"
-    get_mobile_app_subtitle: "Loomio'yu telefonunuzda veya tabletinizde kullanın"
-    add_profile_picture: "Profil fotoğrafı ekleyin"
-    add_profile_picture_subtitle: "İnsanların sizi tanımasına yardımcı olun"
+    getting_started: Başlarken
+    get_mobile_app: Mobil uygulamayı edinin
+    get_mobile_app_subtitle: Loomio'yu telefonunuzda veya tabletinizde kullanın
+    add_profile_picture: Profil fotoğrafı ekleyin
+    add_profile_picture_subtitle: İnsanların sizi tanımasına yardımcı olun
     my_groups: Gruplarım
     other_groups: Diğer gruplar
     all_groups: Tüm gruplar
@@ -2015,6 +2016,7 @@ tr:
     gradients_of_agreement_title: Anlaşmanın gradyanları
     majority_title: Çoğunluk
     stv_title: STV Seçimi
+    event_title: Etkinlik
   poll_option_form:
     edit_option: Düzenleme seçeneği
     option_name: Seçenek adı
@@ -3393,6 +3395,13 @@ tr:
     leave_group_description: Bu gruptan ayrılın ve bildirim almayı durdurun.
     destroy_group_description: Bu grubun ve içeriğinin kalıcı olarak silinmesini planlayın.
     email_group_title: İleti dizisi başlatmak için e-posta gönderin
+    profile_description: Grup adını, kullanıcı adını, açıklamasını, logosunu ve kapak fotoğrafını güncelleyin
+    privacy_description: Grubu kimlerin görebileceğini ve nasıl katılabileceğini belirleyin
+    permissions_description: Bu grupta üyelerin ve yöneticilerin neler yapabileceğini seçin
+    features: Özellikler
+    features_description: Takvim ve Görevler gibi isteğe bağlı grup özelliklerini açın veya kapatın
+    calendar_feature_description: Grup takvimini ve harici takvim akışlarını gösterin
+    tasks_feature_description: Yapılacakları takip etmek için grup görevleri sekmesini gösterin
   pagination:
     page_of: Sayfa {page} / {total}
     previous_page: Önceki sayfa
@@ -3442,3 +3451,79 @@ tr:
     api_access_description: Ajanları ve diğer araçları bağlamak için kullanıcı API anahtarınızı ve grup kimliklerini görüntüleyin.
     merge_accounts_description: Başka bir Loomio hesabını bu hesapla birleştirin.
     sign_out_description: Bu cihazda Loomio oturumunuzu kapatın.
+  calendar:
+    attendance: Katılım
+    people: Kişiler
+    not_attending: Katılmıyor
+    show_more: Daha fazla göster
+    load_attendance_error: Katılımcılar yüklenemedi
+    view_event: Etkinliği görüntüle
+    response_requested: Lütfen güncel etkinlik saati için katılımınızı onaylayın
+    attendance_recorded: Katılım yanıtınız kaydedildi
+    view: Takvim görünümü
+    last_day: Son gün
+    calendar_link: Takvim bağlantısı
+    link_copied: Takvim bağlantısı kopyalandı
+    attendance_hint: Katılım yalnızca verilen yanıtları gösterir; yanıt olmaması davetin okunup okunmadığını göstermez
+    event: Etkinlik
+    event_description: Etkinlik planlayın ve kimlerin katılacağını onaylayın
+    availability_description: Etkinlik için en uygun zamanı bulun
+    going: Katılıyor
+    maybe: Belki
+    not_going: Katılmıyor
+    no_response: Yanıt yok
+    calendar: Takvim
+    events_and_deadlines: Etkinlikler ve son tarihler
+    upcoming_events_count: 1 yaklaşan etkinlik | {count} yaklaşan etkinlik
+    starts_at: Başlangıç
+    ends_at: Bitiş
+    all_day: Tüm gün
+    location: Konum veya toplantı bağlantısı
+    time_zone: Etkinlik saat dilimi
+    create_event: Etkinlik oluştur
+    cancel_event: Etkinliği iptal et
+    cancel_event_confirm: Bu etkinliği iptal edip takvim daveti alan herkese bildirim gönderilsin mi?
+    cancelled: İptal edildi
+    invitation: 'Davet: %{title}'
+    invitation_updated: 'Güncellenen davet: %{title}'
+    invitation_cancelled: 'İptal edildi: %{title}'
+    respond: Katılımınızı onaylayın
+    invitation_hint: Takviminizde yanıtlayın veya Loomio'da katılımınızı onaylayın
+    reconfirm_hint: Etkinlik saati değişti; lütfen katılımınızı tekrar onaylayın
+    subscribe: Takvime abone ol
+    subscription_hint: Yaklaşan etkinlikleri ve karar son tarihlerini görmek için bu takvimi takvim uygulamanıza ekleyin
+    private_link_hint: Bu bağlantı grup takviminizin ayrıntılarına erişim sağlar; gizli tutun
+    refresh_hint: Güncellemelerin ne sıklıkla görüneceğini takvim uygulamanız belirler; davetler ve bildirimler zaman açısından kritik güncellemeler sunar
+    copy_link: Takvim bağlantısını kopyala
+    reset_link: Takvim bağlantısını sıfırla
+    reset_link_confirm: Takvim bağlantınız sıfırlansın mı? Yeni bağlantıyla yeniden abone olmanız gerekecek
+    google_instructions: 'Google Takvim: Diğer takvimler → URL''den'
+    outlook_instructions: 'Outlook: Takvim ekle → Web''den abone ol'
+    apple_instructions: 'Apple Takvim: Dosya → Yeni Takvim Aboneliği'
+    deadline: 'Oylama kapanışı: %{title}'
+    review: 'Gözden geçirme tarihi: %{title}'
+    year: Yıl
+    month: Ay
+    week: Hafta
+    day: Gün
+    upcoming: Yaklaşan
+    today: Bugün
+    previous: Önceki
+    next: Sonraki
+    load_error: Takvim yüklenemedi
+    disabled: Bu grup için takvim kapalı
+    members_only: Grup üyeleri takvimi görüntüleyebilir ve abone olabilir
+    no_upcoming: Yaklaşan etkinlik veya karar son tarihi yok
+    external_calendars: Harici takvimler
+    external_calendars_hint: Harici iCalendar (.ics veya webcal://) akışlarındaki salt okunur etkinlikleri bu grup takvimine dahil edin. Harici etkinlikler grup abonelik akışında yeniden dışa aktarılmaz.
+    external_calendar_name: Takvim adı
+    external_calendar_url: iCalendar URL'si (.ics)
+    external_calendar_color: Renk
+    add_external_calendar: Takvim ekle
+    refresh_calendar: Yenile
+    remove_external_calendar: Takvimi kaldır
+    remove_external_calendar_confirm: Bu harici takvim ve etkinlikleri grup takviminden kaldırılsın mı?
+    no_external_calendars: Henüz harici takvim bağlı değil
+    external_events_count: "%{count} etkinlik"
+    open_external_event: Etkinlik bağlantısını aç
+    external_source: Harici takvim

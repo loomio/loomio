@@ -3448,6 +3448,7 @@ en:
     no_response: No response
     calendar: Calendar
     events_and_deadlines: Events and deadlines
+    upcoming_events_count: "1 upcoming event | {count} upcoming events"
     starts_at: Starts
     ends_at: Ends
     all_day: All day

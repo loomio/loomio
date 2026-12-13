@@ -42,7 +42,7 @@ const group = computed(() => {
 const day = ref(format(new Date(), 'yyyy-MM-dd'));
 const view = ref(smAndDown.value ? 'upcoming' : 'month');
 const entries = ref([]);
-const loading = ref(false);
+const isLoading = ref(false);
 const error = ref(false);
 const subscriptionOpen = ref(false);
 const subscriptionUrl = ref('');
@@ -191,8 +191,8 @@ let requestNumber = 0;
 async function loadEntries() {
   const request = ++requestNumber;
   entries.value = [];
-  if (!canView.value) { loading.value = false; return; }
-  loading.value = true;
+  if (!canView.value) { isLoading.value = false; return; }
+  isLoading.value = true;
   error.value = false;
   try {
     const path = dashboard ? 'groups/calendar' : `groups/${group.value.id}/calendar`;
@@ -204,7 +204,7 @@ async function loadEntries() {
   } catch {
     if (request === requestNumber) error.value = true;
   } finally {
-    if (request === requestNumber) loading.value = false;
+    if (request === requestNumber) isLoading.value = false;
   }
 }
 
@@ -426,7 +426,7 @@ section.group-calendar-panel.py-2(:aria-label="t('calendar.calendar')")
       ) {{ t('calendar.create_event') }}
     v-card(variant="flat")
       .px-4.pt-3.pb-1.text-body-small.text-medium-emphasis {{ timeZone }}
-      v-progress-linear(v-if="loading" indeterminate :aria-label="t('common.loading')")
+      v-progress-linear(v-if="isLoading" indeterminate :aria-label="t('common.loading')")
       v-alert.ma-4(v-if="error" type="error" variant="tonal") {{ t('calendar.load_error') }}
       .group-calendar-year.pa-4(v-if="view === 'year'")
         .group-calendar-year__month(v-for="month in yearMonths" :key="month.key")
@@ -470,7 +470,7 @@ section.group-calendar-panel.py-2(:aria-label="t('calendar.calendar')")
         )
           template(#prepend)
             v-icon(:color="color(entry)" :icon="entryIcon(entry)")
-        v-list-item(v-if="!loading && !error && !entries.length" :title="t('calendar.no_upcoming')")
+        v-list-item(v-if="!isLoading && !error && !entries.length" :title="t('calendar.no_upcoming')")
 
   v-dialog(v-if="!dashboard" v-model="subscriptionOpen" max-width="640")
     v-card.group-calendar-subscription(:title="t('calendar.subscribe')")

@@ -13,13 +13,13 @@ const { t } = useI18n();
 const group = computed(() => Records.groups.fuzzyFind(route.params.key));
 const canManage = computed(() => Boolean(group.value && group.value.isEnabled() && group.value.adminsInclude(Session.user())));
 
-const loading = ref(true);
+const isLoading = ref(true);
 const addActions = computed(() => (group.value ? ChatbotService.addActions(group.value) : {}));
 const chatbots = computed(() => (group.value ? Records.chatbots.find({ groupId: group.value.id }) : []));
 
 watch(() => group.value?.id, async id => {
   if (!id || !canManage.value) {
-    loading.value = false;
+    isLoading.value = false;
     return;
   }
   EventBus.$emit('currentComponent', {
@@ -27,11 +27,11 @@ watch(() => group.value?.id, async id => {
     title: group.value.name,
     group: group.value
   });
-  loading.value = true;
+  isLoading.value = true;
   try {
     await Records.chatbots.fetch({ params: { group_id: id } });
   } finally {
-    loading.value = false;
+    isLoading.value = false;
   }
 }, { immediate: true });
 
@@ -55,7 +55,7 @@ function editChatbot(bot) {
   v-card.chatbot-list(v-else variant="flat")
     v-card-title.px-5.pt-4 {{ t('chatbot.chat_integrations') }}
     v-card-text.px-5
-      loading(v-if="loading")
+      loading(v-if="isLoading")
       template(v-else)
         v-alert.mb-3(v-if="chatbots.length === 0" type="info" variant="tonal" :icon="false")
           p.mb-0 {{ t('chatbot.no_chat_integrations_yet') }}

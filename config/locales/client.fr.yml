@@ -208,6 +208,7 @@ fr:
     score: notation
     question: tour de questions
     stv: Élection STV
+    event: événement
   common:
     value: "%{value}"
     admin_menu: Menu administrateur
@@ -472,8 +473,8 @@ fr:
     title_label: Titre
     hint: 'Astuce pour la prochaine fois : surligner du texte avant de cliquer sur "Epingler".'
   change_volume_form:
-    mobile_channel: "Mobile"
-    email_and_mobile_channel: "E-mail et mobile"
+    mobile_channel: Mobile
+    email_and_mobile_channel: E-mail et mobile
     context_title:
       thread: Paramètres de notification des fils de discussion
       group: Paramètres de notification de groupe
@@ -639,11 +640,11 @@ fr:
   thread_nav:
     participants: Participants
   sidebar:
-    getting_started: "Bien démarrer"
-    get_mobile_app: "Télécharger l'application mobile"
-    get_mobile_app_subtitle: "Utilisez Loomio sur votre téléphone ou tablette"
-    add_profile_picture: "Ajouter une photo de profil"
-    add_profile_picture_subtitle: "Aidez les autres à vous reconnaître"
+    getting_started: Bien démarrer
+    get_mobile_app: Télécharger l'application mobile
+    get_mobile_app_subtitle: Utilisez Loomio sur votre téléphone ou tablette
+    add_profile_picture: Ajouter une photo de profil
+    add_profile_picture_subtitle: Aidez les autres à vous reconnaître
     my_groups: Mes groupes
     other_groups: autres groupes
     all_groups: Tous les groupes
@@ -2057,6 +2058,7 @@ fr:
     gradients_of_agreement_title: Gradients d’accord
     majority_title: Majorité
     stv_title: Élection STV
+    event_title: Événement
   poll_option_form:
     edit_option: Option Modifier
     option_name: Nom de l’option
@@ -3441,6 +3443,13 @@ fr:
     leave_group_description: Quittez ce groupe et cessez de recevoir ses notifications.
     destroy_group_description: Programmez la suppression définitive de ce groupe et de son contenu.
     email_group_title: Envoyer un e-mail pour créer un fil
+    profile_description: Modifiez le nom, l’identifiant, la description, le logo et la photo de couverture du groupe
+    privacy_description: Contrôlez qui peut voir le groupe et comment le rejoindre
+    permissions_description: Choisissez ce que les membres et les administrateurs peuvent faire dans ce groupe
+    features: Fonctionnalités
+    features_description: Activez ou désactivez les fonctionnalités facultatives du groupe comme Calendrier et Tâches
+    calendar_feature_description: Affichez le calendrier du groupe et les flux de calendrier externes
+    tasks_feature_description: Affichez l’onglet des tâches du groupe pour suivre les actions à mener
   pagination:
     page_of: Page {page} sur {total}
     previous_page: Page précédente
@@ -3490,3 +3499,79 @@ fr:
     api_access_description: Consultez votre clé API utilisateur et les identifiants de vos groupes pour connecter des agents et d’autres outils.
     merge_accounts_description: Fusionnez un autre compte Loomio avec celui-ci.
     sign_out_description: Déconnectez-vous de Loomio sur cet appareil.
+  calendar:
+    attendance: Participation
+    people: Personnes
+    not_attending: Ne participe pas
+    show_more: Afficher plus
+    load_attendance_error: Impossible de charger les participants
+    view_event: Voir l’événement
+    response_requested: Veuillez confirmer votre participation pour l’horaire actuel de l’événement
+    attendance_recorded: Votre réponse de participation a été enregistrée
+    view: Vue calendrier
+    last_day: Dernier jour
+    calendar_link: Lien du calendrier
+    link_copied: Lien du calendrier copié
+    attendance_hint: La participation reflète les réponses explicites ; l’absence de réponse n’indique pas si une invitation a été lue
+    event: Événement
+    event_description: Planifiez un événement et confirmez qui participe
+    availability_description: Trouvez le meilleur moment pour un événement
+    going: Participe
+    maybe: Peut-être
+    not_going: Ne participe pas
+    no_response: Sans réponse
+    calendar: Calendrier
+    events_and_deadlines: Événements et échéances
+    upcoming_events_count: 1 événement à venir | {count} événements à venir
+    starts_at: Début
+    ends_at: Fin
+    all_day: Toute la journée
+    location: Lieu ou lien de réunion
+    time_zone: Fuseau horaire de l’événement
+    create_event: Créer un événement
+    cancel_event: Annuler l’événement
+    cancel_event_confirm: Annuler cet événement et avertir toutes les personnes ayant reçu une invitation de calendrier ?
+    cancelled: Annulé
+    invitation: 'Invitation : %{title}'
+    invitation_updated: 'Invitation mise à jour : %{title}'
+    invitation_cancelled: 'Annulé : %{title}'
+    respond: Confirmez votre présence
+    invitation_hint: Répondez dans votre calendrier ou confirmez votre présence dans Loomio
+    reconfirm_hint: L’horaire de l’événement a changé ; veuillez confirmer votre présence à nouveau
+    subscribe: S’abonner au calendrier
+    subscription_hint: Ajoutez ce calendrier à votre application de calendrier pour voir les événements à venir et les échéances des décisions
+    private_link_hint: Ce lien donne accès aux détails du calendrier de votre groupe ; gardez-le privé
+    refresh_hint: Votre application de calendrier contrôle la fréquence des mises à jour ; les invitations et notifications fournissent les mises à jour urgentes
+    copy_link: Copier le lien du calendrier
+    reset_link: Réinitialiser le lien du calendrier
+    reset_link_confirm: Réinitialiser le lien de votre calendrier ? Vous devrez vous réabonner avec le nouveau lien
+    google_instructions: 'Google Agenda : Autres agendas → À partir de l’URL'
+    outlook_instructions: 'Outlook : Ajouter un calendrier → S’abonner à partir du web'
+    apple_instructions: 'Calendrier Apple : Fichier → Nouvel abonnement à un calendrier'
+    deadline: 'Clôture du vote : %{title}'
+    review: 'Révision prévue : %{title}'
+    year: Année
+    month: Mois
+    week: Semaine
+    day: Jour
+    upcoming: À venir
+    today: Aujourd’hui
+    previous: Précédent
+    next: Suivant
+    load_error: Impossible de charger le calendrier
+    disabled: Le calendrier est désactivé pour ce groupe
+    members_only: Les membres du groupe peuvent consulter le calendrier et s’y abonner
+    no_upcoming: Aucun événement à venir ni échéance de décision
+    external_calendars: Calendriers externes
+    external_calendars_hint: Incluez des événements en lecture seule provenant de flux iCalendar externes (.ics ou webcal://) dans ce calendrier de groupe. Les événements externes ne sont pas réexportés dans le flux d’abonnement du groupe.
+    external_calendar_name: Nom du calendrier
+    external_calendar_url: URL iCalendar (.ics)
+    external_calendar_color: Couleur
+    add_external_calendar: Ajouter un calendrier
+    refresh_calendar: Actualiser
+    remove_external_calendar: Supprimer le calendrier
+    remove_external_calendar_confirm: Supprimer ce calendrier externe et ses événements du calendrier du groupe ?
+    no_external_calendars: Aucun calendrier externe connecté pour le moment
+    external_events_count: "%{count} événements"
+    open_external_event: Ouvrir le lien de l'événement
+    external_source: Calendrier externe

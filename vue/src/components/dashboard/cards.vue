@@ -10,6 +10,7 @@ import { useBookmarks } from '@/composables/useBookmarks';
 import { useTasks } from '@/composables/useTasks';
 import { usePeopleSummary } from '@/composables/usePeopleSummary';
 import { useFilesSummary } from '@/composables/useFilesSummary';
+import { useCalendarSummary } from '@/composables/useCalendarSummary';
 
 const { t } = useI18n();
 const route = useRoute();
@@ -19,6 +20,7 @@ const { loadBookmarks } = useBookmarks();
 const { loadTasks, taskIds } = useTasks();
 const { loadPeopleSummary, recentlyOnlineCount } = usePeopleSummary();
 const { loadFilesSummary, getFilesCount } = useFilesSummary();
+const { loadCalendarSummary, getUpcomingCount } = useCalendarSummary();
 
 const userGroups = computed(() => Session.user().groups());
 const hasCalendarEnabled = computed(() => userGroups.value.some(g => Boolean(g.calendarEnabled)));
@@ -27,10 +29,12 @@ const hasTasksEnabled = computed(() => userGroups.value.some(g => g.tasksEnabled
 loadPendingPolls();
 loadBookmarks();
 watch(hasTasksEnabled, enabled => { if (enabled) { loadTasks(); } }, { immediate: true });
+watch(hasCalendarEnabled, enabled => { if (enabled) { loadCalendarSummary(); } }, { immediate: true });
 loadPeopleSummary();
 loadFilesSummary();
 
 const filesCount = computed(() => getFilesCount(null));
+const upcomingEventsCount = computed(() => getUpcomingCount(null));
 
 const activeSection = computed(() => {
   const path = route?.path || '';
@@ -200,10 +204,15 @@ function isCollapsed(section) {
           :aria-label="t('calendar.calendar')"
         )
           .dashboard-cards__inner
-            common-icon(name="mdi-calendar")
+            v-badge.dashboard-cards__badge(
+              :model-value="Boolean(upcomingEventsCount && upcomingEventsCount > 0)"
+              :content="upcomingEventsCount"
+            )
+              common-icon(name="mdi-calendar")
             .dashboard-cards__label
               .text-title-small.text-truncate {{ t('calendar.calendar') }}
-              .text-body-small.text-medium-emphasis.text-truncate {{ t('calendar.events_and_deadlines') }}
+              .text-body-small.text-medium-emphasis.text-truncate(v-if="upcomingEventsCount !== null") {{ t('calendar.upcoming_events_count', { count: upcomingEventsCount }, upcomingEventsCount) }}
+              .text-body-small.text-medium-emphasis.text-truncate(v-else) {{ t('calendar.events_and_deadlines') }}
 
     v-tooltip(location="bottom" :text="t('group_page.files')" :disabled="!isCollapsed('files')")
       template(#activator="{ props }")

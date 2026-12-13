@@ -200,6 +200,7 @@ hr:
     score: ocjenjivanje
     question: krug pitanja
     stv: STV izbori
+    event: događaj
   common:
     value: "%{value}"
     admin_menu: Admin menu
@@ -462,8 +463,8 @@ hr:
     title_label: Titula
     hint: 'Savjet za sljedeći put: pokušajte označiti tekst prije nego što kliknete "Prikvači".'
   change_volume_form:
-    mobile_channel: "Mobitel"
-    email_and_mobile_channel: "E-pošta i mobitel"
+    mobile_channel: Mobitel
+    email_and_mobile_channel: E-pošta i mobitel
     context_title:
       thread: Postavke obavijesti o temama
       group: Postavke grupnih obavijesti
@@ -629,11 +630,11 @@ hr:
   thread_nav:
     participants: Sudionici
   sidebar:
-    getting_started: "Početak rada"
-    get_mobile_app: "Preuzmi mobilnu aplikaciju"
-    get_mobile_app_subtitle: "Koristi Loomio na telefonu ili tabletu"
-    add_profile_picture: "Dodaj profilnu sliku"
-    add_profile_picture_subtitle: "Pomozi drugima da te prepoznaju"
+    getting_started: Početak rada
+    get_mobile_app: Preuzmi mobilnu aplikaciju
+    get_mobile_app_subtitle: Koristi Loomio na telefonu ili tabletu
+    add_profile_picture: Dodaj profilnu sliku
+    add_profile_picture_subtitle: Pomozi drugima da te prepoznaju
     my_groups: Moje grupe
     other_groups: Ostale grupe
     all_groups: Sve grupe
@@ -2019,6 +2020,7 @@ hr:
     gradients_of_agreement_title: Gradijenti slaganja
     majority_title: Većina
     stv_title: STV izbori
+    event_title: Događaj
   poll_option_form:
     edit_option: Opcija uređivanja
     option_name: Naziv opcije
@@ -3397,6 +3399,13 @@ hr:
     destroy_group_description: Zakažite trajno brisanje ove grupe i njezina sadržaja.
     change_volume_description: Odabir učestalosti primanja obavijesti e-poštom i push obavijesti iz ove grupe.
     email_group_title: Pošaljite e-poštu za pokretanje niti
+    profile_description: Ažurirajte naziv grupe, korisničko ime, opis, logotip i naslovnu sliku
+    privacy_description: Odredite tko može vidjeti grupu i kako se ljudi pridružuju
+    features: Značajke
+    features_description: Uključite ili isključite dodatne značajke grupe poput Kalendara i Zadataka
+    calendar_feature_description: Prikažite kalendar grupe i vanjske kalendarske izvore
+    tasks_feature_description: Prikažite karticu zadataka grupe za praćenje zaduženja
+    permissions_description: Odabir onoga što članovi i admini mogu raditi u ovoj grupi
   pagination:
     page_of: Stranica {page} od {total}
     previous_page: Prethodna stranica
@@ -3446,3 +3455,79 @@ hr:
     sign_out_description: Odjavite se iz Loomija na ovom uređaju.
     notification_preferences_description: Odabir načina i vremena primanja obavijesti e-poštom i push obavijesti.
     theme_description: Odabir svijetle ili tamne teme ili teme prema postavci vašeg uređaja.
+  calendar:
+    attendance: Dolazak
+    people: Osobe
+    not_attending: Ne dolazi
+    show_more: Prikaži više
+    load_attendance_error: Nije moguće učitati sudionike
+    view_event: Prikaži događaj
+    response_requested: Potvrdite svoj dolazak za trenutačni termin događaja
+    attendance_recorded: Vaš odgovor o dolasku je zabilježen
+    view: Prikaz kalendara
+    last_day: Zadnji dan
+    calendar_link: Poveznica kalendara
+    link_copied: Poveznica kalendara kopirana
+    attendance_hint: Dolazak prikazuje izričite odgovore; izostanak odgovora ne pokazuje je li pozivnica pročitana
+    event: Događaj
+    event_description: Zakažite događaj i potvrdite tko dolazi
+    availability_description: Pronađite najbolji termin za događaj
+    going: Dolazim
+    maybe: Možda
+    not_going: Ne dolazim
+    no_response: Bez odgovora
+    calendar: Kalendar
+    events_and_deadlines: Događaji i rokovi
+    upcoming_events_count: 1 nadolazeći događaj | {count} nadolazećih događaja
+    starts_at: Počinje
+    ends_at: Završava
+    all_day: Cijeli dan
+    location: Lokacija ili poveznica za sastanak
+    time_zone: Vremenska zona događaja
+    create_event: Izradite događaj
+    cancel_event: Otkažite događaj
+    cancel_event_confirm: Otkazati ovaj događaj i obavijestiti sve koji su primili pozivnicu za kalendar?
+    cancelled: Otkazano
+    invitation: 'Pozivnica: %{title}'
+    invitation_updated: 'Ažurirana pozivnica: %{title}'
+    invitation_cancelled: 'Otkazano: %{title}'
+    respond: Potvrdite svoj dolazak
+    invitation_hint: Odgovorite u svom kalendaru ili potvrdite dolazak u Loomiju
+    reconfirm_hint: Vrijeme događaja se promijenilo; molimo vas da ponovno potvrdite svoj dolazak
+    subscribe: Pretplatite se na kalendar
+    subscription_hint: Dodajte ovaj kalendar u svoju aplikaciju za kalendar kako biste vidjeli nadolazeće događaje i rokove odluka
+    private_link_hint: Ova poveznica omogućuje pristup detaljima kalendara vaše grupe; čuvajte je privatnom
+    refresh_hint: Vaša aplikacija za kalendar određuje koliko se često prikazuju ažuriranja; pozivnice i obavijesti donose vremenski osjetljive novosti
+    copy_link: Kopirajte poveznicu kalendara
+    reset_link: Ponovno postavite poveznicu kalendara
+    reset_link_confirm: Ponovno postaviti poveznicu kalendara? Morat ćete se ponovno pretplatiti pomoću nove poveznice
+    google_instructions: 'Google kalendar: Ostali kalendari → Iz URL-a'
+    outlook_instructions: 'Outlook: Dodaj kalendar → Pretplati se s weba'
+    apple_instructions: 'Apple kalendar: Datoteka → Nova pretplata na kalendar'
+    deadline: 'Glasanje se zatvara: %{title}'
+    review: 'Rok za pregled: %{title}'
+    year: Godina
+    month: Mjesec
+    week: Tjedan
+    day: Dan
+    upcoming: Nadolazeće
+    today: Danas
+    previous: Prethodno
+    next: Sljedeće
+    load_error: Učitavanje kalendara nije uspjelo
+    disabled: Kalendar je isključen za ovu grupu
+    members_only: Članovi grupe mogu pregledavati kalendar i pretplatiti se na njega
+    no_upcoming: Nema nadolazećih događaja ni rokova odluka
+    external_calendars: Vanjski kalendari
+    external_calendars_hint: Uključite događaje samo za čitanje iz vanjskih iCalendar (.ics ili webcal://) izvora u kalendar ove grupe. Vanjski događaji ne izvoze se ponovno u izvor pretplate grupe.
+    external_calendar_name: Naziv kalendara
+    external_calendar_url: iCalendar URL (.ics)
+    external_calendar_color: Boja
+    add_external_calendar: Dodajte kalendar
+    refresh_calendar: Osvježite
+    remove_external_calendar: Uklonite kalendar
+    remove_external_calendar_confirm: Ukloniti ovaj vanjski kalendar i njegove događaje iz kalendara grupe?
+    no_external_calendars: Još nema povezanih vanjskih kalendara
+    external_events_count: "%{count} događaja"
+    open_external_event: Otvorite poveznicu događaja
+    external_source: Vanjski kalendar

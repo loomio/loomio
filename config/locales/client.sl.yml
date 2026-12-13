@@ -200,6 +200,7 @@ sl:
     score: ocenjevalna anketa
     question: krog vprašanj
     stv: Volitve STV
+    event: dogodek
   common:
     value: "%{value}"
     admin_menu: Administratorski meni
@@ -462,8 +463,8 @@ sl:
     title_label: Naslov
     hint: 'Namig za naslednjič: Poskusite označiti nekaj besedila, preden kliknete »Pripni«.'
   change_volume_form:
-    mobile_channel: "Mobilna"
-    email_and_mobile_channel: "E-pošta in mobilna"
+    mobile_channel: Mobilna
+    email_and_mobile_channel: E-pošta in mobilna
     context_title:
       thread: Nastavitve obveščanja o nitih
       group: Nastavitve obvestil skupine
@@ -629,11 +630,11 @@ sl:
   thread_nav:
     participants: Udeleženci
   sidebar:
-    getting_started: "Začetek"
-    get_mobile_app: "Prenesi mobilno aplikacijo"
-    get_mobile_app_subtitle: "Uporabljaj Loomio na telefonu ali tablici"
-    add_profile_picture: "Dodaj sliko profila"
-    add_profile_picture_subtitle: "Pomagaj drugim, da te prepoznajo"
+    getting_started: Začetek
+    get_mobile_app: Prenesi mobilno aplikacijo
+    get_mobile_app_subtitle: Uporabljaj Loomio na telefonu ali tablici
+    add_profile_picture: Dodaj sliko profila
+    add_profile_picture_subtitle: Pomagaj drugim, da te prepoznajo
     my_groups: Moje skupine
     other_groups: Druge skupine
     all_groups: Vse skupine
@@ -2015,6 +2016,7 @@ sl:
     gradients_of_agreement_title: Gradienti soglasja
     majority_title: Večina
     stv_title: Volitve STV
+    event_title: Dogodek
   poll_option_form:
     edit_option: Možnost urejanja
     option_name: Ime možnosti
@@ -3396,6 +3398,13 @@ sl:
     destroy_group_description: Načrtujte trajni izbris te skupine in njene vsebine.
     change_volume_description: Izbira pogostosti prejemanja e-poštnih in potisnih obvestil iz te skupine.
     email_group_title: Pošljite e-pošto za začetek niti
+    profile_description: Posodobite ime skupine, oznako, opis, logotip in naslovno sliko
+    privacy_description: Določite, kdo vidi skupino in kako se ljudje pridružijo
+    features: Funkcije
+    features_description: Vklopite ali izklopite izbirne funkcije skupine, kot sta Koledar in Opravila
+    calendar_feature_description: Prikažite koledar skupine in zunanje koledarske vire
+    tasks_feature_description: Prikažite zavihek opravil skupine za sledenje zadolžitvam
+    permissions_description: Izbira, kaj lahko člani in skrbniki počnejo v tej skupini
   pagination:
     page_of: Stran {page} od {total}
     previous_page: Prejšnja stran
@@ -3445,3 +3454,79 @@ sl:
     sign_out_description: Odjavite se iz Loomia v tej napravi.
     notification_preferences_description: Izbira načina in časa prejemanja e-poštnih in potisnih obvestil.
     theme_description: Izbira svetle ali temne teme ali prilagoditve nastavitvi naprave.
+  calendar:
+    attendance: Udeležba
+    people: Ljudje
+    not_attending: Se ne udeležijo
+    show_more: Prikažite več
+    load_attendance_error: Udeležencev ni bilo mogoče naložiti
+    view_event: Oglejte si dogodek
+    response_requested: Potrdite svojo udeležbo za trenutni termin dogodka
+    attendance_recorded: Vaš odgovor glede udeležbe je zabeležen
+    view: Koledarski pogled
+    last_day: Zadnji dan
+    calendar_link: Povezava do koledarja
+    link_copied: Povezava do koledarja je kopirana
+    attendance_hint: Udeležba prikazuje izrecne odgovore; odsotnost odgovora ne pomeni, ali je bilo povabilo prebrano
+    event: Dogodek
+    event_description: Načrtujte dogodek in potrdite, kdo pride
+    availability_description: Poiščite najboljši termin za dogodek
+    going: Pridem
+    maybe: Morda
+    not_going: Ne pridem
+    no_response: Brez odgovora
+    calendar: Koledar
+    events_and_deadlines: Dogodki in roki
+    upcoming_events_count: '1 prihajajoč dogodek | Prihajajoči dogodki: {count}'
+    starts_at: Začetek
+    ends_at: Konec
+    all_day: Ves dan
+    location: Lokacija ali povezava do srečanja
+    time_zone: Časovni pas dogodka
+    create_event: Ustvarite dogodek
+    cancel_event: Prekličite dogodek
+    cancel_event_confirm: Želite preklicati ta dogodek in obvestiti vse, ki so prejeli koledarsko povabilo?
+    cancelled: Preklicano
+    invitation: 'Povabilo: %{title}'
+    invitation_updated: 'Posodobljeno povabilo: %{title}'
+    invitation_cancelled: 'Preklicano: %{title}'
+    respond: Potrdite udeležbo
+    invitation_hint: Odgovorite v svojem koledarju ali potrdite udeležbo v Loomiu
+    reconfirm_hint: Čas dogodka se je spremenil; prosimo, znova potrdite udeležbo
+    subscribe: Naročite se na koledar
+    subscription_hint: Dodajte ta koledar v svojo aplikacijo za koledar, da boste videli prihajajoče dogodke in roke za odločitve
+    private_link_hint: Ta povezava omogoča dostop do podrobnosti koledarja skupine; hranite jo zasebno
+    refresh_hint: Vaša aplikacija za koledar določa, kako pogosto se prikažejo posodobitve; za časovno občutljive posodobitve poskrbijo povabila in obvestila
+    copy_link: Kopirajte povezavo do koledarja
+    reset_link: Ponastavite povezavo do koledarja
+    reset_link_confirm: Želite ponastaviti povezavo do koledarja? Z novo povezavo se boste morali znova naročiti
+    google_instructions: 'Google Koledar: Drugi koledarji → Iz URL-ja'
+    outlook_instructions: 'Outlook: Dodaj koledar → Naroči se iz spleta'
+    apple_instructions: 'Apple Koledar: Datoteka → Nova naročnina na koledar'
+    deadline: 'Glasovanje se zapre: %{title}'
+    review: 'Rok za pregled: %{title}'
+    year: Leto
+    month: Mesec
+    week: Teden
+    day: Dan
+    upcoming: Prihajajoče
+    today: Danes
+    previous: Prejšnji
+    next: Naslednji
+    load_error: Koledarja ni bilo mogoče naložiti
+    disabled: Koledar je za to skupino izklopljen
+    members_only: Člani skupine si lahko ogledajo koledar in se nanj naročijo
+    no_upcoming: Ni prihajajočih dogodkov ali rokov za odločitve
+    external_calendars: Zunanji koledarji
+    external_calendars_hint: V ta koledar skupine vključite dogodke samo za branje iz zunanjih virov iCalendar (.ics ali webcal://). Zunanji dogodki se ne izvozijo znova v naročniški vir skupine.
+    external_calendar_name: Ime koledarja
+    external_calendar_url: URL iCalendar (.ics)
+    external_calendar_color: Barva
+    add_external_calendar: Dodajte koledar
+    refresh_calendar: Osvežite
+    remove_external_calendar: Odstranite koledar
+    remove_external_calendar_confirm: Želite odstraniti ta zunanji koledar in njegove dogodke iz koledarja skupine?
+    no_external_calendars: Še ni povezanih zunanjih koledarjev
+    external_events_count: "%{count} dogodkov"
+    open_external_event: Odprite povezavo dogodka
+    external_source: Zunanji koledar

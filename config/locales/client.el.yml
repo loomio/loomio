@@ -200,6 +200,7 @@ el:
     score: δημοσκόπηση βαθμολογίας
     question: γύρος ερωτήσεων
     stv: Εκλογές STV
+    event: εκδήλωση
   common:
     value: "%{value}"
     admin_menu: Μενού διαχειριστή
@@ -462,8 +463,8 @@ el:
     title_label: Τίτλος
     hint: 'Συμβουλή για την επόμενη φορά: Δοκιμάστε να επισημάνετε κάποιο κείμενο προτού κάνετε κλικ στο "Καρφίτσωμα".'
   change_volume_form:
-    mobile_channel: "Κινητό"
-    email_and_mobile_channel: "Email και κινητό"
+    mobile_channel: Κινητό
+    email_and_mobile_channel: Email και κινητό
     context_title:
       thread: Ρυθμίσεις ειδοποιήσεων νήματος
       group: Ρυθμίσεις ειδοποιήσεων ομάδας
@@ -629,11 +630,11 @@ el:
   thread_nav:
     participants: Συμμετέχοντες
   sidebar:
-    getting_started: "Ξεκινώντας"
-    get_mobile_app: "Αποκτήστε την εφαρμογή"
-    get_mobile_app_subtitle: "Χρησιμοποιήστε το Loomio στο τηλέφωνο ή το tablet σας"
-    add_profile_picture: "Προσθήκη φωτογραφίας προφίλ"
-    add_profile_picture_subtitle: "Βοηθήστε τους άλλους να σας αναγνωρίζουν"
+    getting_started: Ξεκινώντας
+    get_mobile_app: Αποκτήστε την εφαρμογή
+    get_mobile_app_subtitle: Χρησιμοποιήστε το Loomio στο τηλέφωνο ή το tablet σας
+    add_profile_picture: Προσθήκη φωτογραφίας προφίλ
+    add_profile_picture_subtitle: Βοηθήστε τους άλλους να σας αναγνωρίζουν
     my_groups: Οι ομάδες μου
     other_groups: Άλλες ομάδες
     all_groups: Όλες οι ομάδες
@@ -2015,6 +2016,7 @@ el:
     gradients_of_agreement_title: Διαβαθμίσεις συμφωνίας
     majority_title: Πλειοψηφία
     stv_title: Εκλογές STV
+    event_title: Εκδήλωση
   poll_option_form:
     edit_option: Επιλογή επεξεργασίας
     option_name: Όνομα επιλογής
@@ -3396,6 +3398,13 @@ el:
     leave_group_description: Αποχωρήστε από αυτή την ομάδα και σταματήστε να λαμβάνετε ειδοποιήσεις.
     destroy_group_description: Προγραμματίστε την οριστική διαγραφή αυτής της ομάδας και του περιεχομένου της.
     email_group_title: Στείλτε email για να ξεκινήσετε νήμα
+    profile_description: Ενημερώστε το όνομα, το αναγνωριστικό, την περιγραφή, το λογότυπο και τη φωτογραφία εξωφύλλου της ομάδας
+    privacy_description: Ελέγξτε ποιοι μπορούν να βλέπουν την ομάδα και πώς γίνονται μέλη
+    permissions_description: Επιλέξτε τι μπορούν να κάνουν τα μέλη και οι διαχειριστές σε αυτή την ομάδα
+    features: Λειτουργίες
+    features_description: Ενεργοποιήστε ή απενεργοποιήστε προαιρετικές λειτουργίες της ομάδας, όπως το Ημερολόγιο και τις Εργασίες
+    calendar_feature_description: Εμφάνιση του ημερολογίου της ομάδας και των εξωτερικών ροών ημερολογίου
+    tasks_feature_description: Εμφάνιση της καρτέλας εργασιών της ομάδας για παρακολούθηση ενεργειών
   pagination:
     page_of: Σελίδα {page} από {total}
     previous_page: Προηγούμενη σελίδα
@@ -3445,3 +3454,79 @@ el:
     api_access_description: Δείτε το κλειδί API χρήστη και τα αναγνωριστικά ομάδων σας για να συνδέσετε πράκτορες και άλλα εργαλεία.
     merge_accounts_description: Συγχωνεύστε έναν άλλο λογαριασμό Loomio με αυτόν.
     sign_out_description: Αποσυνδεθείτε από το Loomio σε αυτή τη συσκευή.
+  calendar:
+    attendance: Συμμετοχή
+    people: Άτομα
+    not_attending: Δεν συμμετέχουν
+    show_more: Εμφάνιση περισσότερων
+    load_attendance_error: Αδυναμία φόρτωσης συμμετεχόντων
+    view_event: Προβολή εκδήλωσης
+    response_requested: Παρακαλούμε επιβεβαιώστε τη συμμετοχή σας για την τρέχουσα ώρα της εκδήλωσης
+    attendance_recorded: Η απάντηση συμμετοχής σας καταχωρήθηκε
+    view: Προβολή ημερολογίου
+    last_day: Τελευταία ημέρα
+    calendar_link: Σύνδεσμος ημερολογίου
+    link_copied: Ο σύνδεσμος ημερολογίου αντιγράφηκε
+    attendance_hint: Η συμμετοχή αντικατοπτρίζει ρητές απαντήσεις· η έλλειψη απάντησης δεν δείχνει αν διαβάστηκε η πρόσκληση
+    event: Εκδήλωση
+    event_description: Προγραμματίστε μια εκδήλωση και επιβεβαιώστε ποιοι θα έρθουν
+    availability_description: Βρείτε την καλύτερη ώρα για μια εκδήλωση
+    going: Θα πάω
+    maybe: Ίσως
+    not_going: Δεν θα πάω
+    no_response: Χωρίς απάντηση
+    calendar: Ημερολόγιο
+    events_and_deadlines: Εκδηλώσεις και προθεσμίες
+    upcoming_events_count: 1 επερχόμενη εκδήλωση | {count} επερχόμενες εκδηλώσεις
+    starts_at: Έναρξη
+    ends_at: Λήξη
+    all_day: Ολοήμερο
+    location: Τοποθεσία ή σύνδεσμος συνάντησης
+    time_zone: Ζώνη ώρας εκδήλωσης
+    create_event: Δημιουργία εκδήλωσης
+    cancel_event: Ακύρωση εκδήλωσης
+    cancel_event_confirm: Ακύρωση αυτής της εκδήλωσης και ειδοποίηση όλων όσοι έλαβαν πρόσκληση ημερολογίου;
+    cancelled: Ακυρώθηκε
+    invitation: 'Πρόσκληση: %{title}'
+    invitation_updated: 'Ενημερωμένη πρόσκληση: %{title}'
+    invitation_cancelled: 'Ακυρώθηκε: %{title}'
+    respond: Επιβεβαιώστε τη συμμετοχή σας
+    invitation_hint: Απαντήστε στο ημερολόγιό σας ή επιβεβαιώστε τη συμμετοχή σας στο Loomio
+    reconfirm_hint: Η ώρα της εκδήλωσης άλλαξε· παρακαλούμε επιβεβαιώστε ξανά τη συμμετοχή σας
+    subscribe: Εγγραφή στο ημερολόγιο
+    subscription_hint: Προσθέστε αυτό το ημερολόγιο στην εφαρμογή ημερολογίου σας για να βλέπετε επερχόμενες εκδηλώσεις και προθεσμίες αποφάσεων
+    private_link_hint: Αυτός ο σύνδεσμος δίνει πρόσβαση στις λεπτομέρειες του ημερολογίου της ομάδας σας· κρατήστε τον ιδιωτικό
+    refresh_hint: Η εφαρμογή ημερολογίου σας ελέγχει πόσο συχνά εμφανίζονται οι ενημερώσεις· οι προσκλήσεις και οι ειδοποιήσεις παρέχουν έγκαιρες ενημερώσεις
+    copy_link: Αντιγραφή συνδέσμου ημερολογίου
+    reset_link: Επαναφορά συνδέσμου ημερολογίου
+    reset_link_confirm: Επαναφορά του συνδέσμου ημερολογίου σας; Θα χρειαστεί να εγγραφείτε ξανά με τον νέο σύνδεσμο
+    google_instructions: 'Google Calendar: Άλλα ημερολόγια → Από URL'
+    outlook_instructions: 'Outlook: Προσθήκη ημερολογίου → Εγγραφή από τον ιστό'
+    apple_instructions: 'Apple Calendar: Αρχείο → Νέα συνδρομή ημερολογίου'
+    deadline: 'Η ψηφοφορία κλείνει: %{title}'
+    review: 'Προθεσμία ανασκόπησης: %{title}'
+    year: Έτος
+    month: Μήνας
+    week: Εβδομάδα
+    day: Ημέρα
+    upcoming: Επερχόμενα
+    today: Σήμερα
+    previous: Προηγούμενο
+    next: Επόμενο
+    load_error: Δεν ήταν δυνατή η φόρτωση του ημερολογίου
+    disabled: Το ημερολόγιο είναι απενεργοποιημένο για αυτή την ομάδα
+    members_only: Τα μέλη της ομάδας μπορούν να βλέπουν και να εγγράφονται στο ημερολόγιο
+    no_upcoming: Δεν υπάρχουν επερχόμενες εκδηλώσεις ή προθεσμίες αποφάσεων
+    external_calendars: Εξωτερικά ημερολόγια
+    external_calendars_hint: Συμπεριλάβετε εκδηλώσεις μόνο για ανάγνωση από εξωτερικές ροές iCalendar (.ics ή webcal://) σε αυτό το ημερολόγιο ομάδας. Οι εξωτερικές εκδηλώσεις δεν εξάγονται ξανά στη ροή συνδρομής της ομάδας.
+    external_calendar_name: Όνομα ημερολογίου
+    external_calendar_url: URL iCalendar (.ics)
+    external_calendar_color: Χρώμα
+    add_external_calendar: Προσθήκη ημερολογίου
+    refresh_calendar: Ανανέωση
+    remove_external_calendar: Αφαίρεση ημερολογίου
+    remove_external_calendar_confirm: Αφαίρεση αυτού του εξωτερικού ημερολογίου και των εκδηλώσεών του από το ημερολόγιο της ομάδας;
+    no_external_calendars: Δεν έχουν συνδεθεί εξωτερικά ημερολόγια ακόμα
+    external_events_count: "%{count} εκδηλώσεις"
+    open_external_event: Άνοιγμα συνδέσμου εκδήλωσης
+    external_source: Εξωτερικό ημερολόγιο

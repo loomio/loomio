@@ -46,6 +46,9 @@ vi.mock('@/composables/usePeopleSummary', () => ({
 vi.mock('@/composables/useFilesSummary', () => ({
   useFilesSummary: () => ({ loadFilesSummary: vi.fn(), getFilesCount: () => 0 })
 }));
+vi.mock('@/composables/useCalendarSummary', () => ({
+  useCalendarSummary: () => ({ loadCalendarSummary: vi.fn(), getUpcomingCount: () => 3 })
+}));
 
 import GroupCards from '@/components/group/cards.vue';
 import DashboardCards from '@/components/dashboard/cards.vue';

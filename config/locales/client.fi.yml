@@ -200,6 +200,7 @@ fi:
     score: pisteytys
     question: kysymyskierros
     stv: STV-vaalit
+    event: tapahtuma
   common:
     value: "%{value}"
     admin_menu: Admin valikko
@@ -462,8 +463,8 @@ fi:
     title_label: Otsikko
     hint: 'Vihje seuraavaa kertaa varten: Yritä korostaa tekstiä ennen kuin napsautat "Kiinnitä".'
   change_volume_form:
-    mobile_channel: "Mobiili"
-    email_and_mobile_channel: "Sähköposti ja mobiili"
+    mobile_channel: Mobiili
+    email_and_mobile_channel: Sähköposti ja mobiili
     context_title:
       thread: Keskusteluilmoitusten asetukset
       group: Ryhmäilmoitusten asetukset
@@ -629,11 +630,11 @@ fi:
   thread_nav:
     participants: Osallistujat
   sidebar:
-    getting_started: "Aloittaminen"
-    get_mobile_app: "Hanki mobiilisovellus"
-    get_mobile_app_subtitle: "Käytä Loomiota puhelimella tai tabletilla"
-    add_profile_picture: "Lisää profiilikuva"
-    add_profile_picture_subtitle: "Auta muita tunnistamaan sinut"
+    getting_started: Aloittaminen
+    get_mobile_app: Hanki mobiilisovellus
+    get_mobile_app_subtitle: Käytä Loomiota puhelimella tai tabletilla
+    add_profile_picture: Lisää profiilikuva
+    add_profile_picture_subtitle: Auta muita tunnistamaan sinut
     my_groups: Minun ryhmäni
     other_groups: Muut ryhmät
     all_groups: Kaikki ryhmät
@@ -2015,6 +2016,7 @@ fi:
     gradients_of_agreement_title: Sopimuksen gradientit
     majority_title: Enemmistö
     stv_title: STV-vaalit
+    event_title: Tapahtuma
   poll_option_form:
     edit_option: Muokkaa vaihtoehtoa
     option_name: Vaihtoehdon nimi
@@ -3396,6 +3398,13 @@ fi:
     destroy_group_description: Ajasta ryhmän ja sen sisällön pysyvä poisto.
     subtitle: Ryhmän vaihtoehdot
     email_group_title: Aloita ketju lähettämällä sähköposti
+    profile_description: Päivitä ryhmän nimi, tunnus, kuvaus, logo ja kansikuva
+    privacy_description: Hallitse, kuka näkee ryhmän ja miten siihen liitytään
+    permissions_description: Valitse, mitä jäsenet ja ylläpitäjät voivat tehdä tässä ryhmässä
+    features: Ominaisuudet
+    features_description: Ota käyttöön tai poista käytöstä valinnaisia ryhmäominaisuuksia, kuten Kalenteri ja Tehtävät
+    calendar_feature_description: Näytä ryhmän kalenteri ja ulkoiset kalenterisyötteet
+    tasks_feature_description: Näytä ryhmän tehtävät-välilehti tehtävien seuraamiseen
   pagination:
     page_of: Sivu {page}/{total}
     previous_page: Edellinen sivu
@@ -3445,3 +3454,79 @@ fi:
     api_access_description: Katso käyttäjäsi API-avain ja ryhmien tunnisteet, joilla yhdistät agentteja ja muita työkaluja.
     merge_accounts_description: Yhdistä toinen Loomio-tili tähän tiliin.
     sign_out_description: Kirjaudu ulos Loomiosta tällä laitteella.
+  calendar:
+    attendance: Osallistuminen
+    people: Henkilöt
+    not_attending: Ei osallistu
+    show_more: Näytä lisää
+    load_attendance_error: Osallistujia ei voitu ladata
+    view_event: Näytä tapahtuma
+    response_requested: Vahvista osallistumisesi tapahtuman nykyiseen ajankohtaan
+    attendance_recorded: Osallistumisvastauksesi on tallennettu
+    view: Kalenterinäkymä
+    last_day: Viimeinen päivä
+    calendar_link: Kalenterilinkki
+    link_copied: Kalenterilinkki kopioitu
+    attendance_hint: Osallistuminen perustuu annettuihin vastauksiin; vastaamattomuus ei kerro, onko kutsu luettu
+    event: Tapahtuma
+    event_description: Ajasta tapahtuma ja vahvista osallistujat
+    availability_description: Etsi paras aika tapahtumalle
+    going: Osallistuu
+    maybe: Ehkä
+    not_going: Ei osallistu
+    no_response: Ei vastausta
+    calendar: Kalenteri
+    events_and_deadlines: Tapahtumat ja määräajat
+    upcoming_events_count: 1 tuleva tapahtuma | {count} tulevaa tapahtumaa
+    starts_at: Alkaa
+    ends_at: Päättyy
+    all_day: Koko päivä
+    location: Sijainti tai kokouslinkki
+    time_zone: Tapahtuman aikavyöhyke
+    create_event: Luo tapahtuma
+    cancel_event: Peruuta tapahtuma
+    cancel_event_confirm: Peruutetaanko tämä tapahtuma ja ilmoitetaanko kaikille kalenterikutsun saaneille?
+    cancelled: Peruttu
+    invitation: 'Kutsu: %{title}'
+    invitation_updated: 'Päivitetty kutsu: %{title}'
+    invitation_cancelled: 'Peruttu: %{title}'
+    respond: Vahvista osallistumisesi
+    invitation_hint: Vastaa kalenterissasi tai vahvista osallistumisesi Loomiossa
+    reconfirm_hint: Tapahtuman aika on muuttunut; vahvista osallistumisesi uudelleen
+    subscribe: Tilaa kalenteri
+    subscription_hint: Lisää tämä kalenteri kalenterisovellukseesi nähdäksesi tulevat tapahtumat ja päätösten määräajat
+    private_link_hint: Tällä linkillä pääsee ryhmän kalenterin tietoihin; pidä se yksityisenä
+    refresh_hint: Kalenterisovelluksesi määrää, kuinka usein päivitykset näkyvät; kutsut ja ilmoitukset tuovat ajankohtaiset päivitykset
+    copy_link: Kopioi kalenterilinkki
+    reset_link: Nollaa kalenterilinkki
+    reset_link_confirm: Nollataanko kalenterilinkki? Sinun on tilattava kalenteri uudelleen uudella linkillä
+    google_instructions: 'Google Kalenteri: Muut kalenterit → URL-osoitteesta'
+    outlook_instructions: 'Outlook: Lisää kalenteri → Tilaa verkosta'
+    apple_instructions: 'Apple Kalenteri: Arkisto → Uusi kalenteritilaus'
+    deadline: 'Äänestys sulkeutuu: %{title}'
+    review: 'Tarkistus erääntyy: %{title}'
+    year: Vuosi
+    month: Kuukausi
+    week: Viikko
+    day: Päivä
+    upcoming: Tulevat
+    today: Tänään
+    previous: Edellinen
+    next: Seuraava
+    load_error: Kalenteria ei voitu ladata
+    disabled: Kalenteri ei ole käytössä tässä ryhmässä
+    members_only: Ryhmän jäsenet voivat tarkastella ja tilata kalenterin
+    no_upcoming: Ei tulevia tapahtumia tai päätösten määräaikoja
+    external_calendars: Ulkoiset kalenterit
+    external_calendars_hint: Sisällytä vain luku -tapahtumia ulkoisista iCalendar-syötteistä (.ics tai webcal://) tähän ryhmän kalenteriin. Ulkoisia tapahtumia ei viedä edelleen ryhmän tilaussyötteessä.
+    external_calendar_name: Kalenterin nimi
+    external_calendar_url: iCalendar-osoite (.ics)
+    external_calendar_color: Väri
+    add_external_calendar: Lisää kalenteri
+    refresh_calendar: Päivitä
+    remove_external_calendar: Poista kalenteri
+    remove_external_calendar_confirm: Poistetaanko tämä ulkoinen kalenteri ja sen tapahtumat ryhmän kalenterista?
+    no_external_calendars: Ulkoisia kalentereita ei ole vielä yhdistetty
+    external_events_count: "%{count} tapahtumaa"
+    open_external_event: Avaa tapahtuman linkki
+    external_source: Ulkoinen kalenteri

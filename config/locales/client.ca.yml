@@ -200,6 +200,7 @@ ca:
     score: vot amb puntuació
     question: ronda de preguntes
     stv: Eleccions STV
+    event: esdeveniment
   common:
     value: "%{value}"
     admin_menu: Menú d'administració
@@ -464,8 +465,8 @@ ca:
     title_label: Títol
     hint: 'Pista per la propera vegada: Subratlleu part del text abans de clicar "fixa".'
   change_volume_form:
-    mobile_channel: "Mòbil"
-    email_and_mobile_channel: "Correu electrònic i mòbil"
+    mobile_channel: Mòbil
+    email_and_mobile_channel: Correu electrònic i mòbil
     context_title:
       thread: Configuració de notificacions de fils
       group: Configuració de notificacions de grup
@@ -631,11 +632,11 @@ ca:
   thread_nav:
     participants: Participants
   sidebar:
-    getting_started: "Primers passos"
-    get_mobile_app: "Baixa l'aplicació mòbil"
-    get_mobile_app_subtitle: "Utilitza Loomio al telèfon o a la tauleta"
-    add_profile_picture: "Afegeix una foto de perfil"
-    add_profile_picture_subtitle: "Ajuda la gent a reconèixer-te"
+    getting_started: Primers passos
+    get_mobile_app: Baixa l'aplicació mòbil
+    get_mobile_app_subtitle: Utilitza Loomio al telèfon o a la tauleta
+    add_profile_picture: Afegeix una foto de perfil
+    add_profile_picture_subtitle: Ajuda la gent a reconèixer-te
     my_groups: Els meus grups
     other_groups: Altres grups
     all_groups: Tots els grups
@@ -2038,6 +2039,7 @@ ca:
     gradients_of_agreement_title: Gradients d'acord
     majority_title: Majoria
     stv_title: Eleccions STV
+    event_title: Esdeveniment
   poll_option_form:
     edit_option: Opció d'edició
     option_name: Nom de l'opció
@@ -3423,6 +3425,13 @@ ca:
     leave_group_description: Surt d'aquest grup i deixa de rebre'n notificacions.
     destroy_group_description: Programa l'eliminació definitiva d'aquest grup i del seu contingut.
     email_group_title: Envia un correu per iniciar un fil
+    profile_description: Actualitza el nom, l'identificador, la descripció, el logotip i la foto de portada del grup
+    privacy_description: Controla qui pot veure el grup i com s'hi uneix la gent
+    permissions_description: Tria què poden fer els membres i els admins en aquest grup
+    features: Funcions
+    features_description: Activa o desactiva funcions opcionals del grup com Calendari i Tasques
+    calendar_feature_description: Mostra el calendari del grup i els canals de calendari externs
+    tasks_feature_description: Mostra la pestanya de tasques del grup per fer el seguiment de les accions
   pagination:
     page_of: Pàgina {page} de {total}
     previous_page: Pàgina anterior
@@ -3472,3 +3481,79 @@ ca:
     api_access_description: Consulta la teva clau d'API d'usuari i els identificadors dels grups per connectar agents i altres eines.
     merge_accounts_description: Fusiona un altre compte de Loomio amb aquest.
     sign_out_description: Tanca la sessió de Loomio en aquest dispositiu.
+  calendar:
+    attendance: Assistència
+    people: Persones
+    not_attending: No assisteixen
+    show_more: Mostra'n més
+    load_attendance_error: No s'han pogut carregar els assistents
+    view_event: Mostra l'esdeveniment
+    response_requested: Confirma la teva assistència per a l'horari actual de l'esdeveniment
+    attendance_recorded: S'ha desat la teva resposta d'assistència
+    view: Vista de calendari
+    last_day: Últim dia
+    calendar_link: Enllaç del calendari
+    link_copied: Enllaç del calendari copiat
+    attendance_hint: L'assistència reflecteix les respostes explícites; la manca de resposta no indica si s'ha llegit la invitació
+    event: Esdeveniment
+    event_description: Programa un esdeveniment i confirma qui hi vindrà
+    availability_description: Troba el millor horari per a un esdeveniment
+    going: Hi vaig
+    maybe: Potser
+    not_going: No hi vaig
+    no_response: Sense resposta
+    calendar: Calendari
+    events_and_deadlines: Esdeveniments i terminis
+    upcoming_events_count: 1 esdeveniment proper | {count} esdeveniments propers
+    starts_at: Inici
+    ends_at: Fi
+    all_day: Tot el dia
+    location: Ubicació o enllaç de la reunió
+    time_zone: Fus horari de l'esdeveniment
+    create_event: Crea un esdeveniment
+    cancel_event: Cancel·la l'esdeveniment
+    cancel_event_confirm: Vols cancel·lar aquest esdeveniment i avisar tothom qui ha rebut una invitació de calendari?
+    cancelled: Cancel·lat
+    invitation: 'Invitació: %{title}'
+    invitation_updated: 'Invitació actualitzada: %{title}'
+    invitation_cancelled: 'Cancel·lat: %{title}'
+    respond: Confirma la teva assistència
+    invitation_hint: Respon al teu calendari o confirma la teva assistència a Loomio
+    reconfirm_hint: L'hora de l'esdeveniment ha canviat; torna a confirmar la teva assistència
+    subscribe: Subscriu-te al calendari
+    subscription_hint: Afegeix aquest calendari a la teva aplicació de calendari per veure els pròxims esdeveniments i terminis de decisions
+    private_link_hint: Aquest enllaç dona accés als detalls del calendari del teu grup; mantén-lo privat
+    refresh_hint: La teva aplicació de calendari controla amb quina freqüència apareixen les actualitzacions; les invitacions i les notificacions ofereixen actualitzacions urgents
+    copy_link: Copia l'enllaç del calendari
+    reset_link: Restableix l'enllaç del calendari
+    reset_link_confirm: Vols restablir l'enllaç del calendari? Hauràs de tornar-te a subscriure amb el nou enllaç
+    google_instructions: 'Google Calendar: Altres calendaris → Des d''un URL'
+    outlook_instructions: 'Outlook: Afegeix un calendari → Subscriu-te des del web'
+    apple_instructions: 'Apple Calendar: Arxiu → Nova subscripció a un calendari'
+    deadline: 'Tancament de la votació: %{title}'
+    review: 'Termini de revisió: %{title}'
+    year: Any
+    month: Mes
+    week: Setmana
+    day: Dia
+    upcoming: Pròxims
+    today: Avui
+    previous: Anterior
+    next: Següent
+    load_error: No s'ha pogut carregar el calendari
+    disabled: El calendari està desactivat per a aquest grup
+    members_only: Els membres del grup poden veure el calendari i subscriure-s'hi
+    no_upcoming: No hi ha pròxims esdeveniments ni terminis de decisions
+    external_calendars: Calendaris externs
+    external_calendars_hint: Inclou esdeveniments només de lectura de canals externs d'iCalendar (.ics o webcal://) en aquest calendari del grup. Els esdeveniments externs no es tornen a exportar al canal de subscripció del grup.
+    external_calendar_name: Nom del calendari
+    external_calendar_url: URL d'iCalendar (.ics)
+    external_calendar_color: Color
+    add_external_calendar: Afegeix calendari
+    refresh_calendar: Actualitza
+    remove_external_calendar: Elimina calendari
+    remove_external_calendar_confirm: Vols eliminar aquest calendari extern i els seus esdeveniments del calendari del grup?
+    no_external_calendars: Encara no hi ha cap calendari extern connectat
+    external_events_count: "%{count} esdeveniments"
+    open_external_event: Obre l'enllaç de l'esdeveniment
+    external_source: Calendari extern

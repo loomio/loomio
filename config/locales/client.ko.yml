@@ -232,6 +232,8 @@ ko:
     stv: 단기이양식 선거
     score: 점수 투표
     question: 질문 라운드
+    event: 일정
+    availability: 일정 투표
   mention_notifications_count:
     nobody_will_be_notified: 아무에게도 알림을 보내지 않습니다
     one_person_will_be_notified: 1명에게 알림을 보냅니다
@@ -484,8 +486,8 @@ ko:
     email_address_copied_to_clipboard: 이메일 주소를 클립보드에 복사했습니다
     forward_email_to_move_conversation: '도움말: 결정을 내리거나 기록을 남겨야 할 때 이메일 대화를 Loomio로 전달하세요.'
   change_volume_form:
-    mobile_channel: "모바일"
-    email_and_mobile_channel: "이메일 및 모바일"
+    mobile_channel: 모바일
+    email_and_mobile_channel: 이메일 및 모바일
     context:
       group: 이 그룹
       default: 가입한 그룹
@@ -650,11 +652,11 @@ ko:
     public_privacy_notice: 댓글은 웹에서 누구나 볼 수 있습니다.
     sign_in: 로그인하고 참여하세요
   sidebar:
-    getting_started: "시작하기"
-    get_mobile_app: "모바일 앱 받기"
-    get_mobile_app_subtitle: "휴대폰이나 태블릿에서 Loomio 사용하기"
-    add_profile_picture: "프로필 사진 추가"
-    add_profile_picture_subtitle: "다른 사람들이 나를 알아볼 수 있게 하세요"
+    getting_started: 시작하기
+    get_mobile_app: 모바일 앱 받기
+    get_mobile_app_subtitle: 휴대폰이나 태블릿에서 Loomio 사용하기
+    add_profile_picture: 프로필 사진 추가
+    add_profile_picture_subtitle: 다른 사람들이 나를 알아볼 수 있게 하세요
     user_settings: 사용자 설정
     my_groups: 내 그룹
     other_groups: 다른 그룹
@@ -2212,6 +2214,8 @@ ko:
     stv_title: 단기이양식 선거
     majority_title: 다수결
     gradients_of_agreement_title: 동의 수준
+    event_title: 일정
+    availability_title: 일정 투표
   poll_common:
     write_your_response: 응답을 작성하세요
     rank_at_least_one_candidate: 후보 하나 이상에 순위를 매기세요
@@ -3348,6 +3352,13 @@ ko:
     leave_group_description: 이 그룹에서 탈퇴하고 알림 수신을 중단하세요.
     destroy_group_description: 이 그룹과 콘텐츠의 영구 삭제를 예약하세요.
     email_group_title: 이메일로 스레드 시작
+    profile_description: 그룹 이름, 핸들, 설명, 로고, 커버 사진을 수정합니다
+    privacy_description: 그룹을 볼 수 있는 사람과 가입 방식을 설정합니다
+    permissions_description: 이 그룹에서 멤버와 관리자가 할 수 있는 작업을 선택합니다
+    features: 기능
+    features_description: 캘린더, 할 일 같은 선택 그룹 기능을 켜거나 끕니다
+    calendar_feature_description: 그룹 캘린더와 외부 캘린더 피드를 표시합니다
+    tasks_feature_description: 실행 항목을 관리하는 그룹 할 일 탭을 표시합니다
   pagination:
     page_of: 전체 {total}페이지 중 {page}페이지
     previous_page: 이전 페이지
@@ -3397,3 +3408,79 @@ ko:
     api_access_description: 에이전트와 다른 도구를 연결할 사용자 API 키와 그룹 ID를 확인하세요.
     merge_accounts_description: 다른 Loomio 계정을 이 계정으로 통합하세요.
     sign_out_description: 이 기기에서 Loomio를 로그아웃하세요.
+  calendar:
+    attendance: 참석 여부
+    people: 사람
+    not_attending: 불참
+    show_more: 더 보기
+    load_attendance_error: 참석자 목록을 불러올 수 없습니다
+    view_event: 일정 보기
+    response_requested: 현재 일정 시간에 참석 여부를 확인해 주세요
+    attendance_recorded: 참석 응답이 기록되었습니다
+    view: 캘린더 보기
+    last_day: 마지막 날
+    calendar_link: 캘린더 링크
+    link_copied: 캘린더 링크가 복사되었습니다
+    attendance_hint: 참석 여부에는 직접 응답한 내용만 반영되며, 무응답은 초대를 읽었는지 여부를 나타내지 않습니다
+    event: 일정
+    event_description: 일정을 잡고 참석자를 확인합니다
+    availability_description: 일정에 가장 적합한 시간을 찾습니다
+    going: 참석
+    maybe: 미정
+    not_going: 불참
+    no_response: 무응답
+    calendar: 캘린더
+    events_and_deadlines: 일정 및 마감일
+    upcoming_events_count: 예정된 일정 1개 | 예정된 일정 {count}개
+    starts_at: 시작
+    ends_at: 종료
+    all_day: 종일
+    location: 장소 또는 회의 링크
+    time_zone: 일정 시간대
+    create_event: 일정 만들기
+    cancel_event: 일정 취소
+    cancel_event_confirm: 이 일정을 취소하고 캘린더 초대를 받은 모든 사람에게 알림을 보낼까요?
+    cancelled: 취소됨
+    invitation: '초대: %{title}'
+    invitation_updated: '초대 변경: %{title}'
+    invitation_cancelled: '취소됨: %{title}'
+    respond: 참석 여부 확인
+    invitation_hint: 캘린더에서 응답하거나 Loomio에서 참석 여부를 확인하세요
+    reconfirm_hint: 일정 시간이 변경되었습니다. 참석 여부를 다시 확인해 주세요
+    subscribe: 캘린더 구독
+    subscription_hint: 캘린더 앱에 이 캘린더를 추가하면 예정된 일정과 결정 마감일을 볼 수 있습니다
+    private_link_hint: 이 링크로 그룹 캘린더 세부 정보에 접근할 수 있으므로 비공개로 유지하세요
+    refresh_hint: 업데이트 주기는 캘린더 앱에서 결정합니다. 시급한 변경 사항은 초대와 알림으로 전달됩니다
+    copy_link: 캘린더 링크 복사
+    reset_link: 캘린더 링크 재설정
+    reset_link_confirm: 캘린더 링크를 재설정할까요? 새 링크로 다시 구독해야 합니다
+    google_instructions: 'Google 캘린더: 다른 캘린더 → URL로 추가'
+    outlook_instructions: 'Outlook: 캘린더 추가 → 웹에서 구독'
+    apple_instructions: 'Apple 캘린더: 파일 → 새로운 캘린더 구독'
+    deadline: '투표 마감: %{title}'
+    review: '검토 기한: %{title}'
+    year: 연
+    month: 월
+    week: 주
+    day: 일
+    upcoming: 예정
+    today: 오늘
+    previous: 이전
+    next: 다음
+    load_error: 캘린더를 불러올 수 없습니다
+    disabled: 이 그룹에서는 캘린더가 꺼져 있습니다
+    members_only: 그룹 멤버만 캘린더를 보고 구독할 수 있습니다
+    no_upcoming: 예정된 일정이나 결정 마감일이 없습니다
+    external_calendars: 외부 캘린더
+    external_calendars_hint: 외부 iCalendar(.ics 또는 webcal://) 피드의 읽기 전용 일정을 이 그룹 캘린더에 표시합니다. 외부 일정은 그룹 구독 피드에 다시 내보내지지 않습니다.
+    external_calendar_name: 캘린더 이름
+    external_calendar_url: iCalendar URL (.ics)
+    external_calendar_color: 색상
+    add_external_calendar: 캘린더 추가
+    refresh_calendar: 새로고침
+    remove_external_calendar: 캘린더 제거
+    remove_external_calendar_confirm: 이 외부 캘린더와 일정을 그룹 캘린더에서 제거할까요?
+    no_external_calendars: 연결된 외부 캘린더가 아직 없습니다
+    external_events_count: 일정 %{count}개
+    open_external_event: 일정 링크 열기
+    external_source: 외부 캘린더

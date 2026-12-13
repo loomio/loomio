@@ -232,6 +232,8 @@ et:
     stv: STV-valimised
     score: hindamishääletus
     question: küsimuste voor
+    event: sündmus
+    availability: ajahääletus
   mention_notifications_count:
     nobody_will_be_notified: Kedagi ei teavitata
     one_person_will_be_notified: Teavitatakse 1 inimest
@@ -1555,6 +1557,13 @@ et:
     export_data_description: Laadi alla koopia selle grupi lõimedest, hääletustest, kommentaaridest ja liikmetest.
     leave_group_description: Eemalda end sellest grupist ja lõpeta teavituste saamine.
     destroy_group_description: Määra see grupp ja selle sisu jäädavalt kustutamisele.
+    profile_description: Muuda grupi nime, kasutajanime, kirjeldust, logo ja kaanepilti
+    privacy_description: Määra, kes gruppi näevad ja kuidas inimesed liituvad
+    permissions_description: Vali, mida liikmed ja administraatorid selles grupis teha saavad
+    features: Funktsioonid
+    features_description: Lülita valikulised grupi funktsioonid, nagu Kalender ja Ülesanded, sisse või välja
+    calendar_feature_description: Näita grupi kalendrit ja väliseid kalendrivooge
+    tasks_feature_description: Näita grupi ülesannete vahekaarti tegevuste jälgimiseks
   user_settings_page:
     profile_and_preferences: Profiil ja eelistused
     security_and_accounts: Turvalisus ja kontod
@@ -2384,6 +2393,8 @@ et:
     stv_title: STV-valimised
     majority_title: Enamus
     gradients_of_agreement_title: Nõustumise astmed
+    event_title: Sündmus
+    availability_title: Ajahääletus
   poll_option_form:
     thumb_up: Pöial püsti
     thumb_down: Pöial alla
@@ -3392,3 +3403,79 @@ et:
       membership: Ühingud, klubid, ametiühingud, erakonnad ja liikumised
       self_managing: Töötajate ühistud, kollektiivid ja tiimid, kes otsustavad nõuande, nõusoleku või hääletuse teel
       cohousing: Kogukondlikud elamud, ökokülad, elamu- ja korteriühistud
+  calendar:
+    attendance: Osalemine
+    people: Inimesed
+    not_attending: Ei osale
+    show_more: Näita rohkem
+    load_attendance_error: Osalejaid ei õnnestunud laadida
+    view_event: Vaata sündmust
+    response_requested: Palun kinnita oma osalemine sündmuse praegusel ajal
+    attendance_recorded: Sinu osalemise vastus on salvestatud
+    view: Kalendrivaade
+    last_day: Viimane päev
+    calendar_link: Kalendri link
+    link_copied: Kalendri link kopeeritud
+    attendance_hint: Osalemine kajastab selgeid vastuseid; vastuse puudumine ei näita, kas kutset on loetud
+    event: Sündmus
+    event_description: Kavanda sündmus ja kinnita, kes tulevad
+    availability_description: Leia sündmuseks parim aeg
+    going: Osalen
+    maybe: Võib-olla
+    not_going: Ei osale
+    no_response: Vastamata
+    calendar: Kalender
+    events_and_deadlines: Sündmused ja tähtajad
+    upcoming_events_count: 1 tulevane sündmus | {count} tulevast sündmust
+    starts_at: Algab
+    ends_at: Lõpeb
+    all_day: Kogu päev
+    location: Asukoht või koosoleku link
+    time_zone: Sündmuse ajavöönd
+    create_event: Loo sündmus
+    cancel_event: Tühista sündmus
+    cancel_event_confirm: Kas tühistada see sündmus ja teavitada kõiki, kes said kalendrikutse?
+    cancelled: Tühistatud
+    invitation: 'Kutse: %{title}'
+    invitation_updated: 'Uuendatud kutse: %{title}'
+    invitation_cancelled: 'Tühistatud: %{title}'
+    respond: Kinnita osalemine
+    invitation_hint: Vasta oma kalendris või kinnita osalemine Loomios
+    reconfirm_hint: Sündmuse aeg on muutunud; kinnita oma osalemine uuesti
+    subscribe: Telli kalender
+    subscription_hint: Lisa see kalender oma kalendrirakendusse, et näha tulevasi sündmusi ja otsuste tähtaegu
+    private_link_hint: See link annab juurdepääsu sinu grupi kalendri andmetele; hoia see privaatsena
+    refresh_hint: Uuenduste sageduse määrab sinu kalendrirakendus; ajakriitilised teated tulevad kutsete ja teavitustena
+    copy_link: Kopeeri kalendri link
+    reset_link: Lähtesta kalendri link
+    reset_link_confirm: Kas lähtestada kalendri link? Pead kalendri uue lingiga uuesti tellima
+    google_instructions: 'Google Calendar: Muud kalendrid → URL-ist'
+    outlook_instructions: 'Outlook: Lisa kalender → Telli veebist'
+    apple_instructions: 'Apple Calendar: Fail → Uus kalendritellimus'
+    deadline: 'Hääletamine sulgub: %{title}'
+    review: 'Ülevaatamise tähtaeg: %{title}'
+    year: Aasta
+    month: Kuu
+    week: Nädal
+    day: Päev
+    upcoming: Tulekul
+    today: Täna
+    previous: Eelmine
+    next: Järgmine
+    load_error: Kalendrit ei saanud laadida
+    disabled: Kalender on selle grupi jaoks välja lülitatud
+    members_only: Grupi liikmed saavad kalendrit vaadata ja tellida
+    no_upcoming: Tulevasi sündmusi ega otsuste tähtaegu pole
+    external_calendars: Välised kalendrid
+    external_calendars_hint: Lisa sellesse grupi kalendrisse kirjutuskaitstud sündmused välistest iCalendari (.ics või webcal://) voogudest. Väliseid sündmusi ei ekspordita edasi grupi tellimisvoogu.
+    external_calendar_name: Kalendri nimi
+    external_calendar_url: iCalendari URL (.ics)
+    external_calendar_color: Värv
+    add_external_calendar: Lisa kalender
+    refresh_calendar: Värskenda
+    remove_external_calendar: Eemalda kalender
+    remove_external_calendar_confirm: Kas eemaldada see väline kalender ja selle sündmused grupi kalendrist?
+    no_external_calendars: Väliseid kalendreid pole veel ühendatud
+    external_events_count: "%{count} sündmust"
+    open_external_event: Ava sündmuse link
+    external_source: Väline kalender

@@ -202,6 +202,7 @@ hu:
     score: pontozás
     question: kérdezési kör
     stv: STV-választás
+    event: esemény
   common:
     value: "%{value}"
     admin_menu: Admin menü
@@ -464,8 +465,8 @@ hu:
     title_label: Cím
     hint: 'Tipp a következő alkalomra: Próbáljon meg néhány szöveget kiemelni, mielőtt a „Rögzítés” gombra kattint.'
   change_volume_form:
-    mobile_channel: "Mobil"
-    email_and_mobile_channel: "E-mail és mobil"
+    mobile_channel: Mobil
+    email_and_mobile_channel: E-mail és mobil
     context_title:
       thread: Téma értesítési beállításai
       group: Csoportértesítési beállítások
@@ -631,11 +632,11 @@ hu:
   thread_nav:
     participants: Résztvevők
   sidebar:
-    getting_started: "Első lépések"
-    get_mobile_app: "Mobilalkalmazás letöltése"
-    get_mobile_app_subtitle: "Használd a Loomiót telefonon vagy tableten"
-    add_profile_picture: "Profilkép hozzáadása"
-    add_profile_picture_subtitle: "Segíts másoknak felismerni téged"
+    getting_started: Első lépések
+    get_mobile_app: Mobilalkalmazás letöltése
+    get_mobile_app_subtitle: Használd a Loomiót telefonon vagy tableten
+    add_profile_picture: Profilkép hozzáadása
+    add_profile_picture_subtitle: Segíts másoknak felismerni téged
     my_groups: Saját csoportjaim
     other_groups: Más csoportok
     all_groups: Összes csoport
@@ -2026,6 +2027,7 @@ hu:
     gradients_of_agreement_title: Az egyetértés gradiensei
     majority_title: Többség
     stv_title: STV választás
+    event_title: Esemény
   poll_option_form:
     edit_option: Szerkesztési lehetőség
     option_name: Opció neve
@@ -3407,6 +3409,13 @@ hu:
     leave_group_description: Lépj ki a csoportból, és ne kapj több értesítést.
     destroy_group_description: Ütemezd a csoport és tartalma végleges törlését.
     email_group_title: Küldj e-mailt új szál indításához
+    profile_description: Frissítsd a csoport nevét, azonosítóját, leírását, logóját és borítóképét
+    privacy_description: Állítsd be, ki láthatja a csoportot és hogyan csatlakozhatnak
+    permissions_description: Válaszd ki, mit tehetnek a tagok és az adminok ebben a csoportban
+    features: Funkciók
+    features_description: Kapcsold be vagy ki az opcionális csoportfunkciókat, például a Naptárt és a Feladatokat
+    calendar_feature_description: Csoportnaptár és külső naptárhírcsatornák megjelenítése
+    tasks_feature_description: Csoportfeladatok lap megjelenítése a teendők követéséhez
   pagination:
     page_of: "{page}. oldal / {total}"
     previous_page: Előző oldal
@@ -3456,3 +3465,79 @@ hu:
     api_access_description: Nézd meg a felhasználói API-kulcsod és a csoportazonosítókat az ágensek és más eszközök csatlakoztatásához.
     merge_accounts_description: Vond össze egy másik Loomio-fiókodat ezzel a fiókkal.
     sign_out_description: Jelentkezz ki a Loomióból ezen az eszközön.
+  calendar:
+    attendance: Részvétel
+    people: Emberek
+    not_attending: Nem vesz részt
+    show_more: Továbbiak megjelenítése
+    load_attendance_error: Nem sikerült betölteni a résztvevőket
+    view_event: Esemény megtekintése
+    response_requested: Kérlek, erősítsd meg a részvételedet az esemény aktuális időpontjára
+    attendance_recorded: Rögzítettük a részvételi válaszodat
+    view: Naptárnézet
+    last_day: Utolsó nap
+    calendar_link: Naptár link
+    link_copied: Naptár link másolva
+    attendance_hint: A részvétel a konkrét válaszokat mutatja; a válasz hiánya nem jelzi, hogy a meghívót elolvasták-e
+    event: Esemény
+    event_description: Ütemezz be egy eseményt, és tudd meg, kik jönnek
+    availability_description: Találd meg a legjobb időpontot egy eseményhez
+    going: Megyek
+    maybe: Talán
+    not_going: Nem megyek
+    no_response: Nincs válasz
+    calendar: Naptár
+    events_and_deadlines: Események és határidők
+    upcoming_events_count: 1 közelgő esemény | {count} közelgő esemény
+    starts_at: Kezdés
+    ends_at: Befejezés
+    all_day: Egész napos
+    location: Helyszín vagy találkozó linkje
+    time_zone: Esemény időzónája
+    create_event: Esemény létrehozása
+    cancel_event: Esemény lemondása
+    cancel_event_confirm: Lemondod ezt az eseményt, és értesítesz mindenkit, aki naptármeghívót kapott?
+    cancelled: Lemondva
+    invitation: 'Meghívó: %{title}'
+    invitation_updated: 'Frissített meghívó: %{title}'
+    invitation_cancelled: 'Lemondva: %{title}'
+    respond: Erősítsd meg a részvételed
+    invitation_hint: Válaszolj a naptáradban, vagy erősítsd meg a részvételed a Loomióban
+    reconfirm_hint: Az esemény időpontja megváltozott; erősítsd meg újra a részvételed
+    subscribe: Feliratkozás a naptárra
+    subscription_hint: Add hozzá ezt a naptárat a naptáralkalmazásodhoz, hogy lásd a közelgő eseményeket és a döntési határidőket
+    private_link_hint: Ez a link hozzáférést ad a csoportnaptárad részleteihez; tartsd titokban
+    refresh_hint: A naptáralkalmazásod szabja meg, milyen gyakran jelennek meg a frissítések; a meghívók és értesítések időérzékeny frissítéseket adnak
+    copy_link: Naptárlink másolása
+    reset_link: Naptárlink visszaállítása
+    reset_link_confirm: Visszaállítod a naptárlinkedet? Újra fel kell majd iratkoznod az új linkkel
+    google_instructions: 'Google Naptár: Más naptárak → URL-ből'
+    outlook_instructions: 'Outlook: Naptár hozzáadása → Feliratkozás az internetről'
+    apple_instructions: 'Apple Naptár: Fájl → Új naptár-előfizetés'
+    deadline: 'Szavazás lezárul: %{title}'
+    review: 'Felülvizsgálat esedékes: %{title}'
+    year: Év
+    month: Hónap
+    week: Hét
+    day: Nap
+    upcoming: Közelgő
+    today: Ma
+    previous: Előző
+    next: Következő
+    load_error: Nem sikerült betölteni a naptárat
+    disabled: A naptár ki van kapcsolva ennél a csoportnál
+    members_only: A csoport tagjai megtekinthetik a naptárat, és feliratkozhatnak rá
+    no_upcoming: Nincsenek közelgő események vagy döntési határidők
+    external_calendars: Külső naptárak
+    external_calendars_hint: Csak olvasható események megjelenítése külső iCalendar-hírcsatornákból (.ics vagy webcal://) ebben a csoportnaptárban. A külső események nem kerülnek újraexportálásra a csoport feliratkozási hírcsatornájában.
+    external_calendar_name: Naptár neve
+    external_calendar_url: iCalendar URL (.ics)
+    external_calendar_color: Szín
+    add_external_calendar: Naptár hozzáadása
+    refresh_calendar: Frissítés
+    remove_external_calendar: Naptár eltávolítása
+    remove_external_calendar_confirm: Eltávolítod ezt a külső naptárat és az eseményeit a csoportnaptárból?
+    no_external_calendars: Még nincs külső naptár csatlakoztatva
+    external_events_count: "%{count} esemény"
+    open_external_event: Esemény linkjének megnyitása
+    external_source: Külső naptár
