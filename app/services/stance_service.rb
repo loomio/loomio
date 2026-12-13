@@ -20,6 +20,7 @@ class StanceService
     publish_stance_directly!(stance, publication)
     Sentry.metrics.count("stance.create", attributes: { poll_type: stance.poll.poll_type })
     on_topic_item&.call(publication[:topic_item]) if publication[:topic_item]
+    EventBus.broadcast("vote_cast", stance.poll.group, stance.poll)
     stance
   end
 
@@ -92,6 +93,7 @@ class StanceService
     publish_stance_directly!(stance_changed, publication)
     Sentry.metrics.count(metric_name, attributes: { poll_type: stance.poll.poll_type })
     on_topic_item&.call(publication[:topic_item]) if publication[:topic_item]
+    EventBus.broadcast("vote_cast", stance.poll.group, stance.poll) if stance_changed.cast_at?
     stance_changed
   end
 
@@ -99,7 +101,10 @@ class StanceService
     stance.poll.with_topic_lock do
       stance.poll.lock!
       actor.ability.authorize! :set_weight, stance
-      stance.poll.stances.latest.where(id: stance.id).update_all(weight: VoteWeight.parse!(weight))
+      scope = stance.poll.stances.latest.where(id: stance.id)
+      WeightHistory.record(scope, actor_id: actor.id, event: Stance::WEIGHT_EVENT) do
+        scope.update_all(weight: VoteWeight.parse!(weight))
+      end
       stance.poll.update_counts!
     end
     stance.reload
@@ -114,9 +119,12 @@ class StanceService
       case mode
       when 'membership'
         raise ActionController::BadRequest, 'group membership weights require a group poll' unless poll.group_id
-        poll.reset_stance_weights_from_memberships!
+        PaperTrail.request(whodunnit: actor.id) { poll.reset_stance_weights_from_memberships! }
       when 'value'
-        poll.stances.latest.update_all(weight: VoteWeight.parse!(weight))
+        scope = poll.stances.latest
+        WeightHistory.record(scope, actor_id: actor.id, event: Stance::WEIGHT_EVENT) do
+          scope.update_all(weight: VoteWeight.parse!(weight))
+        end
       else
         raise ActionController::BadRequest, 'invalid weight mode'
       end

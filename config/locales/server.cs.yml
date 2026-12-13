@@ -1,0 +1,822 @@
+---
+cs:
+  group_export_started: Export dat skupiny zahájen
+  error:
+    access_denied: K tomu nemáš oprávnění
+  thread_markdown:
+    poll: Anketa
+    no_activity: Zatím žádné komentáře, ankety, hlasy ani závěry
+    voted: "%{author}: hlas %{response}"
+    voted_hidden: "%{author}: hlas odevzdán"
+    vote_removed: "%{author}: hlas odebrán"
+    not_voted: "%{author}: nehlasovali"
+    superseded: nahrazeno
+    shared_outcome: "%{author}: závěr sdílen"
+    removed: Odebráno
+    status: "**Stav:** %{value}"
+    anonymous_voting: "**Anonymní hlasování:** %{value}"
+    options: "**Možnosti:** %{value}"
+    'yes': Ano
+    closed: Uzavřeno %{value}
+    scheduled_to_open: Otevření naplánováno na %{value}
+    open_until: Otevřeno; uzavře se %{value}
+    open: Otevřeno
+    current_results: Průběžné výsledky
+    hidden_until_closed: Skryté do uzavření ankety
+    hidden_until_voted: Skryté, dokud nehlasuješ
+    voters: Hlasující
+    target: Cíl
+    available: K dispozici
+    available_if_needed: V případě potřeby k dispozici
+    unavailable: Není k dispozici
+    anonymous: Anonymní
+    no_voters: Žádní hlasující
+    score: 'skóre: %{value}'
+    none_of_the_above: Žádná z uvedených možností
+    no_option_selected: Není vybrána žádná možnost
+    review_date: "**Datum revize:** %{value}"
+  locale_names:
+    en: Angličtina
+    be-BY: Běloruština
+    bg-BG: Bulharština
+    ca: Katalánština
+    cs: Čeština
+    zh-TW: Čínština (tradiční, Tchaj-wan)
+    da: Dánština
+    de: Němčina
+    es: Španělština
+    eo: Esperanto
+    el: Řečtina
+    fr: Francouzština
+    he: Hebrejština
+    id: Indonéština
+    it: Italština
+    hu: Maďarština
+    ja: Japonština
+    ko: Korejština
+    ml: Malajálamština
+    nl-NL: Nizozemština
+    pl: Polština
+    pt-BR: Portugalština (Brazílie)
+    ro: Rumunština
+    sr: Srbština (latinka)
+    sr-RS: Srbština (cyrilice)
+    sk: Slovenština
+    sv: Švédština
+    vi: Vietnamština
+    tr: Turečtina
+    uk: Ukrajinština
+    an: Aragonština
+    ar: Arabština
+    cmn: Čínština (mandarínská)
+    hr: Chorvatština
+    it-CH: Italština (Švýcarsko)
+    fi: Finština
+    gl: Galicijština
+    ga-IE: Irština (Irsko)
+    hi: Hindština
+    km: Khmerština
+    lv: Lotyština
+    mk: Makedonština
+    mi: Maorština
+    fa-IR: Perština (Írán)
+    pt-PT: Portugalština
+    ru: Ruština
+    sl: Slovinština
+    te: Telugština
+    ur: Urdština
+    ur-PK: Urdština (Pákistán)
+    be: Běloruština
+    pt: Portugalština
+    zh: Čínština (tradiční, Tchaj-wan)
+    zh-HK: Čínština (tradiční, Tchaj-wan)
+  poll_templates:
+    practice_proposal:
+      title: Už tomu začínám rozumět
+      process_name: Návrh na zkoušku
+      process_subtitle: Vyzkoušej si, jak návrhy fungují
+      process_introduction: "<p>Pomoz své skupině zvyknout si na návrhy na Loomiu. Je to bezpečný a snadný způsob, jak si vyzkoušet hlasování a zjistit, jak vše do sebe zapadá.</p>"
+      details: "<p>Tohle je jen zkouška, aby si všichni mohli zvyknout na to, jak návrhy na Loomiu fungují.</p><p>Hlasuj prosím a přidej důvod, pokud chceš.</p><p>Bez tlaku a bez skutečných následků. Jde jen o vyzkoušení, jak návrhy fungují</p>"
+      outcome_statement: "<p>Díky za účast v tomto návrhu na zkoušku \U0001F389</p><p>Byla to jen příležitost zjistit, jak na Loomiu funguje hlasování a komentování. O ničem se tu doopravdy nerozhoduje — snad to ale všem pomohlo se s postupem seznámit.</p>"
+      title_v2: Ananas patří na pizzu
+      process_subtitle_v2: Vyzkoušej si návrh a zjisti, jak funguje hlasování
+      process_introduction_v2: "<p>Zábavný způsob, jak si ve skupině vyzkoušet hlasování na Loomiu. Vyber nenáročnou otázku, nech ostatní hlasovat a přidat důvod — žádné skutečné rozhodnutí, jen zkouška.</p>"
+      details_v2: "<p>Tohle je návrh na zkoušku — o ničem se tu doopravdy nerozhoduje.</p><p>Zkus hlasovat a přidat důvod, ať zjistíš, jak návrhy na Loomiu fungují.</p>"
+      outcome_statement_v2: "<p>Díky za vyzkoušení návrhu. Teď už víš, jak na Loomiu funguje hlasování.</p>"
+      agree_meaning: S tím souhlasím
+      agree_prompt: Proč souhlasíš?
+      abstain_meaning: Nemám na to názor
+      abstain_prompt: Co tě k tomu napadá?
+      disagree_meaning: S tím nesouhlasím
+      disagree_prompt: Proč nesouhlasíš?
+    try_loomio:
+      process_name: Vyzkoušejme Loomio
+      process_subtitle: Dohodněte se ve skupině, že společně vyzkoušíte Loomio
+      process_introduction: "<p>Aby Loomio přineslo co nejvíc, musí se zapojit celá skupina. Tento návrh pomůže tvé skupině rozhodnout, zda věnovat čas a úsilí tomu, abyste Loomio pořádně vyzkoušeli — ať už po zkušební dobu, nebo společným předplacením tarifu.</p>"
+      title: Zavažme se společně vyzkoušet Loomio
+      details: "<p>Dobré využití Loomia vyžaduje společné úsilí — funguje jen tehdy, když lidé přicházejí a zapojují se.</p><p>Tento návrh žádá všechny, aby se zavázali aktivně používat Loomio po naši zkušební dobu. To znamená sledovat dění, hlasovat o návrzích a zapojovat se do diskusí.</p><p>Pokud máš obavy, vznes námitku a řekni, co by se muselo změnit — právě k tomu možnost námitky slouží.</p>"
+      outcome_statement: "<p>Sdílej se skupinou závěr tohoto návrhu — jaké je rozhodnutí a co bude dál.</p>"
+      consent_meaning: Chci to zkusit
+      consent_prompt: Na co se při používání Loomia těšíš?
+      objection_meaning: Mám obavu, kterou musíme nejdřív vyřešit
+      objection_prompt: Co se musí změnit, aby ses mohl zapojit?
+    proposal:
+      process_subtitle: Předlož návrh k rozhodnutí
+      process_introduction: '<p>Klasický návrh v Loomiu ti pomůže dospět k rozhodnutí a převést diskusi v jasný závěr.</p><p>Navrhni postup a vyzvi ostatní, aby hlasovali: Souhlasím, Zdržuji se nebo Nesouhlasím.</p><p>Při hlasování mohou lidé uvést důvod svého hlasu. Uvidíš, jak se k věci staví ostatní a proč.</p><p>Návrhem tak můžeš vyzvat ostatní k vyjádření, získat nové informace a rozvíjet společné porozumění - a pomoci své skupině rozhodnout se lépe a na základě více informací.</p><p>Návrh a související diskuse tvoří záznam o tom, jak rozhodnutí vzniklo.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/simple_decision_process"><u>Přečti si více o klasickém návrhu v Loomiu v průvodci Jednoduchý rozhodovací proces</u></a>.</p>'
+      title: Schválit nový koncept značky
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>O čem potřebuješ rozhodnout?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co od ostatních žádáš?</strong></h3><p></p> <p>Aby návrh prošel, musí většina členů hlasovat Souhlasím.</p><p>Pokud hlasuješ Nesouhlasím, řekni proč a co se musí změnit, abys mohl hlasovat Souhlasím.</p>
+      agree: Souhlasím
+      agree_meaning: Podporuji návrh
+      agree_prompt: Co se ti na návrhu líbí a jak prospěje skupině?
+      abstain: Zdržuji se
+      abstain_meaning: Nechci nebo nemohu o tomto rozhodnutí hlasovat.
+      abstain_prompt: Proč se zdržuješ nebo nemůžeš o tomto rozhodnutí hlasovat?
+      disagree: Nesouhlasím
+      disagree_meaning: Abych mohl návrh podpořit, musí se v něm něco změnit.
+      disagree_prompt: Jak návrh vylepšit, aby pro tebe byl přijatelný?
+    advice:
+      process_subtitle: Požádej o radu k rozhodnutí, které potřebuješ udělat
+      process_introduction: <p>Požádej o radu lidi, kterých se rozhodnutí týká nebo kteří mají potřebné znalosti, ať se můžeš lépe rozhodnout ve prospěch své organizace.</p><ul><li><p>Rady ti pomohou lépe rozhodnout ve prospěch tvé organizace.</p></li><li><p>Rozvíjej vztahy, příležitosti k učení a rozmanité podněty.&nbsp;&nbsp;</p></li><li><p>Podporuj iniciativu, tvořivost a větší radost z práce.</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Přečti si více o procesu získávání rad</u></a>.</p>
+      title: Pomoz Takashimu koupit nový počítač
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>O čem potřebuješ rozhodnout?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-advice-are-you-asking-from-people-to-help-you-make-a-go"><strong>Jaké rady od ostatních potřebuješ pro dobré rozhodnutí?</strong></h3><p></p><p>Žádám o tvé podněty, které mi pomohou dobře rozhodnout ve prospěch naší organizace.</p>
+      agree: Souhlasím
+      agree_meaning: Má rada k tomuto rozhodnutí už zazněla
+      agree_prompt: Shrň svou radu nebo přidej užitečný komentář
+      abstain: Zdržuji se
+      abstain_meaning: Nemám žádnou radu
+      abstain_prompt: Máš nějaké užitečné připomínky?
+      outcome_statement: "<p>Díky za účast v mém kole rad</p>"
+    consent:
+      process_subtitle: Přijměte bez námitek rozhodnutí, které je ‚bezpečné vyzkoušet‘
+      process_subtitle_v2: Pokračujte, pokud nikdo nevznese námitku
+      process_introduction_v2: "<p><strong>Souhlas</strong> zjišťuje, zda je bezpečné návrh vyzkoušet, ne zda je dokonalý. Návrh projde, pokud nikdo nevznese opodstatněnou námitku. Pokud ji někdo vznese, skupina ji společně řeší — a protože účastníci mohou při úpravách návrhu měnit svůj hlas, námitky slouží ke zlepšení a nestojí v cestě.</p>"
+      process_introduction: <p>Hledej souhlas s rozhodnutím bez opodstatněných námitek k návrhu, aby tvá organizace mohla rychle přijmout rozhodnutí, které je 'bezpečné vyzkoušet'.</p><ul><li><p>Usiluj o ‚dostatečně dobré‘ rozhodnutí</p></li><li><p>Zapoj různé hlasy do tvorby funkčního návrhu</p></li><li><p>Zeptej se, zda má někdo opodstatněnou námitku</p></li><li><p>Uprav návrh tak, aby se námitky vyřešily</p></li></ul> <p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Přečti si více o procesu souhlasu</a>.</p>
+      title: Přijmout Chloe na pozici v designu
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>O čem potřebuješ rozhodnout?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-of-people-in-this-proposal"><strong>Co v tomto návrhu žádáš od ostatních?</strong></h3><p></p><p>Pokud máš námitku, řekni prosím proč a navrhni úpravu, díky které bude bezpečné návrh vyzkoušet.</p><p>Pamatuj, že hledáme souhlas s ‚dostatečně dobrým‘ rozhodnutím, které je 'bezpečné vyzkoušet', abychom dobře rozhodli ve prospěch naší organizace.</p>
+      consent: Souhlas
+      consent_meaning: Návrh lze bezpečně vyzkoušet
+      consent_prompt: Co se ti na návrhu líbí a jak prospěje organizaci?
+      objection: Námitka
+      objection_meaning: Mám oprávněnou námitku a myslím, že návrh způsobí škodu
+      objection_prompt: Co je třeba v návrhu změnit, aby šel 'bezpečně vyzkoušet' a mohl mít tvou podporu?
+      details_v2: "<h3><strong>Jaké rozhodnutí potřebuješ udělat?</strong></h3><p></p><h3><strong>Proč je to důležité?</strong></h3><p></p><h3><strong>Co v tomto návrhu od ostatních žádáš?</strong></h3><p></p><p>Nehledáme dokonalost — dej souhlas, pokud je návrh dost dobrý a lze ho bezpečně vyzkoušet. Pokud máš námitku, řekni, co je třeba změnit, aby mohl fungovat.</p>"
+      outcome_statement: "<p>Děkujeme za účast v procesu souhlasu.</p>"
+    consensus:
+      process_subtitle: Dojděte ke společné dohodě se všemi zúčastněnými
+      process_introduction_v2: "<p><strong>Konsenzus</strong> se hodí pro rozhodnutí, u kterých záleží na aktivním souhlasu všech. Účastníci společně poznávají potřeby ostatních a upravují návrh, dokud ho nemůže podpořit celá skupina. Lidé mohou během diskuse měnit svůj hlas, což podporuje skutečný dialog místo jednorázového rozhodnutí. Vyžaduje více trpělivosti než jiné metody, ale vede k nejsilnějšímu odhodlání rozhodnutí naplnit.</p><p>Tato šablona ve výchozím nastavení obsahuje možnost <strong>Blokuji</strong>. Blokování se nehodí pro každou skupinu — může vyvolávat spory nebo být zneužíváno. Pokud při rozhodování blokování nepoužíváte, doporučujeme tuto možnost ze šablony odstranit.</p>"
+      process_introduction: <p>Hledejte konsenzus o rozhodnutí, které potřebujete udělat, a dojděte k dohodě, která zohlední potřeby a obavy všech účastníků.</p><ul><li><p>Společně návrh proberte a rozvíjejte</p></li><li><p>Zapojte a respektujte všechny zúčastněné</p></li><li><p>Hledejte souhlas většiny lidí&nbsp;</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/consensus_process">Více o procesu konsenzu</a>.</p>
+      title: Schválit nový koncept značky
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Jaké rozhodnutí potřebuješ udělat?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co žádáš ostatní, aby udělali?</strong></h3><p></p><p>Aby návrh prošel, musí většina členů hlasovat Souhlasím. </p><p>Pokud hlasuješ Nesouhlasím, uveď proč a co se musí změnit, abys mohl dát hlas Souhlasím.</p>
+      details_v2: "<h3><strong>Jaké rozhodnutí potřebuješ udělat?</strong></h3><p></p><h3><strong>Proč je to důležité?</strong></h3><p></p><h3><strong>Co žádáš ostatní, aby udělali?</strong></h3><p></p><p>Sděl svůj postoj a důvody. Pokud nesouhlasíš, vysvětli, co by se muselo změnit, aby návrh získal tvou podporu.</p>"
+      outcome_statement: "<p>Děkujeme za účast v procesu konsenzu.</p>"
+      agree: Souhlasím
+      agree_meaning: Podporuji návrh
+      agree_prompt: Co se ti na návrhu líbí a jak prospěje organizaci?
+      abstain: Zdržuji se
+      abstain_meaning: Toto rozhodnutí se mě netýká a přijímám jakékoli rozhodnutí skupiny
+      abstain_prompt: Proč se zdržuješ nebo nemůžeš o tomto rozhodnutí hlasovat?
+      disagree: Nesouhlasím
+      disagree_meaning: Než návrh podpořím, je třeba v něm něco změnit
+      disagree_prompt: Jak lze návrh zlepšit, aby získal tvou podporu?
+      block: Blokuji
+      block_meaning: Blokuji tento návrh a myslím, že by se neměl uskutečnit
+      block_prompt: Vysvětli svou námitku k návrhu a proč by se neměl uskutečnit
+    majority:
+      process_subtitle: Rozhodněte většinou hlasů
+      process_introduction: "<p><strong>Většinové hlasování</strong> je nejjednodušší způsob skupinového rozhodování — účastníci hlasují Ano nebo Ne a návrh projde, pokud více než polovina hlasuje Ano. Nelze se zdržet ani návrh blokovat, takže každý hlas má stejnou váhu.</p><p>Většinové hlasování se hodí pro jednoduchá rozhodnutí, u kterých potřebujete jasný závěr. Pokud je důležité, aby si lidé společně porozuměli a našli společnou řeč, zvažte souhlas nebo konsenzus.</p>"
+      title: Schválit rozpočet na 3. čtvrtletí
+      details: "<h3><strong>Jaké rozhodnutí potřebuješ udělat?</strong></h3><p></p><h3><strong>Proč je to důležité?</strong></h3><p></p><h3><strong>Co žádáš ostatní, aby udělali?</strong></h3><p></p>"
+      yes_meaning: Podporuji tento návrh
+      yes_prompt: Proč tento návrh podporuješ?
+      no_meaning: Nepodporuji tento návrh
+      no_prompt: Proč tento návrh nepodporuješ?
+      outcome_statement: "<p>Děkujeme za účast v tomto většinovém hlasování.</p>"
+    question_round:
+      process_subtitle: Vyzvi k upřesňujícím otázkám, které pomohou porozumět návrhu
+      process_introduction: <p>Kolo otázek dává lidem prostor klást upřesňující otázky k návrhu, aby mu všichni porozuměli, než vyjádří svůj názor.</p><p>Kolo otázek v Loomiu je zvláštní návrh bez možností hlasování. Účastníci mohou klást otázky po dobu, kterou pro kolo nastavíš.</p><p>Kolo otázek se běžně používá jako krok v procesu souhlasu.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Více o procesu souhlasu</a>.</p>
+      title: Jaké máš otázky k pravidlům bezpečnosti a ochrany zdraví?
+      details: <h3 id="what-are-you-proposing"><strong>Co navrhuješ?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co žádáš ostatní, aby udělali?</strong></h3><p></p><p>Toto je kolo otázek, ve kterém můžeš klást upřesňující otázky.</p> <p>Co potřebuješ vědět, abys návrhu rozuměl?</p> <p>Odpověz prosím před uzavřením kola otázek.</p>
+      reason_prompt: Co potřebuješ vědět, abys návrhu rozuměl/a?
+      outcome_statement: "<p>Děkujeme za tvé otázky v tomto kole</p>"
+    sense_check:
+      process_subtitle: Požádej o zpětnou vazbu, otázky a obavy
+      process_subtitle_v2: Zjisti, jestli jdeš správným směrem
+      process_introduction_v2: "<p><strong>Průzkum postojů</strong> ti pomůže získat první zpětnou vazbu před přijetím rozhodnutí. Účastníci řeknou, zda to vypadá dobře, nebo upozorní na obavy, abys mohl/a upravit směr před předložením formálního návrhu. Nejde o rozhodnutí — jen o zjištění nálady.</p>"
+      process_introduction: <p>Průzkum postojů je dobrý způsob, jak získat zpětnou vazbu, vyzvat k otázkám a odhalit obavy. Pomáhá vyjasnit a zlepšit návrh před přijetím rozhodnutí.</p><p>Průzkum postojů dává lidem vědět, že vzniká návrh, a vybízí je k zapojení. Je to příležitost naslouchat lidem, vnímat jejich pocity a vhodně reagovat - a využít jejich podněty k lepšímu rozhodnutí.</p> <p>V procesu souhlasu použij průzkum postojů k získání reakcí a komentářů pro zlepšení návrhu, v procesu konsenzu k ověření konsenzu.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/simple_decision_process"><u>Přečti si více o průzkumu postojů v jednoduchém rozhodovacím procesu</u></a><span>.</span></p>
+      title: Co si myslíš o nových konceptech značky?
+      details: <h3 id="what-are-you-proposing"><strong>Co navrhuješ?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co mají lidé udělat?</strong></h3><p></p><p>Co si myslíš o návrhu?  Přidej komentář nebo navrhni zlepšení.</p><p>Tento průzkum postojů je příležitost přispět svými podněty a pomoci nám lépe rozhodnout.</p>
+      outcome_statement: "<p>Děkujeme za účast v průzkumu postojů.</p>"
+      not_sure: Nevím jistě
+      not_sure_meaning: Mám otázku nebo potřebuji více času
+      not_sure_prompt: Které části ti nejsou jasné? Jak by se to dalo vyřešit?
+      looks_good: Vypadá to dobře
+      looks_good_meaning: Vyhovuje mi, kam to směřuje
+      looks_good_prompt: Máš nějaké komentáře nebo podněty ke zlepšení návrhu?
+      abstain: Zdržuji se
+      abstain_meaning: Nemám co dodat ani žádné námitky k této práci.
+      abstain_prompt: Zdržení se hlasování znamená souhlas se směrem tohoto návrhu. Máš důvod, proč se zdržuješ?
+      concerned: Mám obavy
+      concerned_meaning: Možná bude potřeba něco změnit, abych s tím mohl/a souhlasit
+      concerned_prompt: Co tě znepokojuje a jak by se to dalo řešit?
+      details_v2: "<h3><strong>Co navrhuješ?</strong></h3><p></p><h3><strong>Proč je to důležité?</strong></h3><p></p><h3><strong>Co mají lidé udělat?</strong></h3><p></p><p>Řekni, jestli to vypadá dobře, mohlo by to být lepší, nebo je potřeba to přehodnotit — a uveď své důvody.</p>"
+      looks_good_meaning_v2: Tento směr mi vyhovuje
+      looks_good_prompt_v2: Co se ti na tom líbí?
+      could_be_better: Mohlo by to být lepší
+      could_be_better_meaning: Vidím v tom potenciál, ale mám podněty
+      could_be_better_prompt: Co by podle tebe mělo být jinak?
+      needs_a_rethink: Je potřeba to přehodnotit
+      needs_a_rethink_meaning: Podle mě je to špatný přístup
+      needs_a_rethink_prompt: Co tě znepokojuje?
+    gradients_of_agreement:
+      process_subtitle: Vyjádři podporu návrhu na osmibodové škále
+      process_introduction: "<p>Škála souhlasu umožňuje členům skupiny vyjádřit míru podpory návrhu na škále a nabízí více možností než jen „Souhlasím“ a „Nesouhlasím“.</p> <p>Použij škálu souhlasu jako úvodní kolo k ověření podpory návrhu před uzavřením formální dohody.</p><p>Škála souhlasu dává lidem vědět, že vzniká návrh, a vybízí je k zapojení. Je to příležitost naslouchat lidem, vnímat jejich pocity a vhodně reagovat - a využít jejich podněty k lepšímu rozhodnutí.</p>"
+      title: Jak se ti líbí nové prohlášení o hodnotách?
+      details: <h3 id="what-are-you-proposing"><strong>Co navrhuješ?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co mají lidé udělat?</strong></h3><p></p><p>Jak se ti návrh líbí?  Vyjádři svou podporu na škále níže a přidej komentář nebo navrhni zlepšení.</p><p>Tato škála souhlasu slouží k ověření podpory návrhu a dává ti prostor pro podněty před uzavřením formální dohody.</p>
+      whole_hearted_endorsement: Plná podpora
+      whole_hearted_endorsement_meaning: Moc se mi to líbí
+      whole_hearted_endorsement_prompt: Co se ti na tom líbí?
+      agreement_with_minor_contention: Souhlas s drobnými výhradami
+      agreement_with_minor_contention_meaning: Není to dokonalé, ale stačí to
+      agreement_with_minor_contention_prompt: Co tě znepokojuje?
+      support_with_reservations: Podpora s výhradami
+      support_with_reservations_meaning: Dokážu s tím žít
+      support_with_reservations_prompt: Jaké máš výhrady?
+      abstain_meaning: Tahle věc se mě netýká
+      abstain_prompt: Chceš něco dodat?
+      more_discussion_needed: Je potřeba další diskuse
+      more_discussion_needed_meaning: Zatím tomu dost nerozumím
+      more_discussion_needed_prompt: Čemu nerozumíš?
+      don_t_like_but_will_support: Nelíbí se mi to, ale podpořím to
+      don_t_like_but_will_support_meaning: Není to skvělé, ale nechci skupinu brzdit
+      don_t_like_but_will_support_prompt: Co chceš zlepšit?
+      serious_disagreement: Zásadní nesouhlas
+      serious_disagreement_meaning: S tímhle nesouhlasím - se mnou nepočítejte
+      serious_disagreement_prompt: S čím nesouhlasíš?
+      veto: Veto
+      veto_meaning: Blokuji tento návrh
+      veto_prompt: Proč návrh blokuješ? Co se musí změnit, abys ho podpořil/a?
+    simple_poll:
+      process_subtitle: Najdi nejoblíbenější možnost
+      process_subtitle_v2: Zjisti oblíbenost anketou s výběrem jedné či více možností
+      process_introduction: <p>Najdi nejoblíbenější možnost či možnosti anketou s výběrem jedné či více možností.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#simple-poll">Více o jednoduché anketě</a>.</p>
+      process_introduction_v2: <p><strong>Výběr</strong> ti pomůže najít nejoblíbenější možnost. Účastníci vybírají ze seznamu — můžeš nastavit, zda vyberou jednu, nebo více možností.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Více o Výběru</a>.</p>
+      title: Na co se má zaměřit naše strategie?
+      details: <h3 id="what-is-this-poll-about"><strong>O čem je tato anketa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co od lidí žádáš?</strong></h3><p></p><p>Vyber možnosti, které preferuješ.</p>
+    score_poll:
+      process_subtitle: Zjisti míru podpory každé možnosti
+      process_subtitle_v2: Zjisti míru podpory každé možnosti
+      process_subtitle_v3: Požádej hlasující, ať ohodnotí, jak moc podporují každou možnost
+      process_introduction: <p>Bodování použij, když chceš zjistit, jak moc si lidé jednotlivé možnosti přejí, preferují je nebo je zajímají.</p><p><span>Účastníci hodnotí každou možnost přidělením bodů pomocí posuvníku na stupnici.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Více o bodování</a>.</p>
+      process_introduction_v2: <p><strong>Hodnocení</strong> ti umožní zjistit míru podpory každé možnosti ve skupině. Účastníci hodnotí každou možnost přidělením bodů na posuvné stupnici, takže uvidíš, co lidé preferují i o kolik.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#score-poll">Více o bodování</a>.</p>
+      title: Hodnocení toho, jak se v naší organizaci rozhoduje
+      details: <h3 id="what-is-this-poll-about"><strong>O čem je tato anketa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co od lidí žádáš?</strong></h3><p></p><p>Vyber možnosti, které preferuješ.</p>
+    dot_vote:
+      process_subtitle: Rozděl přidělené body a zjisti priority
+      process_subtitle_v2: Zjisti priority, když jsou nutné kompromisy
+      process_subtitle_v3: Zjisti priority, když jsou nutné kompromisy. Známé také jako rozdělení bodů.
+      process_introduction: <p>Rozdělení bodů lze použít k rozdělení omezeného zdroje mezi více možností. Oproti jednoduché anketě pomáhá účastníkům zohlednit omezení při výběru možností.</p><p>Každý účastník dostane určitý počet bodů k rozdělení.</p><p>Účastníci mohou přidělit všechny body jedné možnosti nebo je rozdělit mezi více možností.</p><p>Účastníci nesmí překročit přidělený počet bodů, a proto musí jejich rozdělení pečlivě zvážit.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#dot-vote">Více o rozdělení bodů</a>.</p>
+      process_introduction_v2: <p><strong>Rozdělení</strong> ti pomůže pochopit priority skupiny, když jsou nutné kompromisy. Každý účastník dostane určitý počet bodů k rozdělení mezi možnosti — může dát všechny jedné možnosti nebo je rozdělit mezi několik. Protože je bodů omezený počet, každý přidělený bod skutečně ukazuje prioritu.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#dot-vote">Více o Rozdělení</a>.</p>
+      title: Výběr témat pro naši konferenci
+      details: <h3 id="what-is-this-poll-about"><strong>O čem je tato anketa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co od lidí žádáš?</strong></h3><p></p><p>V této anketě máš určitý počet bodů, které můžeš rozdělit mezi možnosti, které preferuješ. Můžeš dát všechny body jedné možnosti nebo je rozdělit.</p>
+    ranked_choice:
+      process_subtitle: Zjisti pořadí možností podle preferencí
+      process_subtitle_v2: Zjisti pořadí preferencí skupiny
+      process_subtitle_v3: Seřaď možnosti od nejvíce po nejméně preferovanou
+      process_introduction: <p>Seřazení možností se hodí, když máš hodně možností nebo pořádáš volby.</p><p>Hlasující přetahováním seřadí možnosti podle svých preferencí.</p><p>Výsledky se zobrazí v pořadí podle preferencí.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Více o seřazení možností</a>.</p>
+      process_introduction_v2: <p><strong>Seřazení</strong> ukáže pořadí preferencí skupiny. Účastníci přetahováním seřadí možnosti od nejvíce po nejméně preferovanou a výsledky ukážou celkové pořadí.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Více o Seřazení</a>.</p>
+      title: Zvolit členy správní rady
+      details: <h3 id="what-is-this-poll-about"><strong>O čem je tato anketa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co mají lidé udělat?</strong></h3><p></p><p>Hlasuj seřazením možností podle svých preferencí.  Vyhrává možnost, která ve výsledcích skončí první.</p>
+    stv:
+      process_subtitle: Zvolit více vítězů poměrným hlasováním
+      process_introduction: <p>STV (jeden přenosný hlas) je metoda poměrného zastoupení pro volby s více vítězi. Hlasující seřadí kandidáty podle svých preferencí. Kandidáti, kteří dosáhnou kvóty hlasů, jsou zvoleni. Přebytečné hlasy a hlasy vyřazených kandidátů se převádějí podle dalších preferencí.</p><p>Nastav počet míst, metodu sčítání (skotská nebo Meekova) a typ kvóty (Droopova nebo Hareova). Výsledky ukazují přehled převodů hlasů v jednotlivých kolech.</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">Více o volbách STV</a>.</p>
+      title: Zvolit členy výboru
+      details: <h3 id="what-is-this-election-about"><strong>O čem jsou tyto volby?</strong></h3><p></p><h3 id="how-many-seats"><strong>Kolik míst se obsazuje?</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>Kdo kandiduje?</strong></h3><p></p><p>Hlasuj přetažením kandidátů do pořadí podle svých preferencí. Na 1. místo patří tvůj nejvíce preferovaný kandidát. Můžeš seřadit libovolný počet kandidátů.</p>
+    time_poll:
+      process_subtitle: Najít nejlepší termín schůzky
+      process_subtitle_v2: Zjistit, kdy mají lidé čas
+      process_introduction: <p>Rychle najdi nejlepší termín schůzky nebo akce. Přidej název, podrobnosti a navržené termíny ve svém časovém pásmu. Účastníkům se zobrazí v jejich časovém pásmu.</p><p>Po uzavření výběru termínu napiš závěr s nejlepším termínem a pokyny ke schůzce. Loomio odešle závěr e-mailem spolu s pozvánkou do kalendáře, aby si účastníci mohli schůzku přidat do kalendáře.</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">Více o výběru termínu</a>.</p>
+      process_introduction_v2: <p><strong>Výběr termínu</strong> ti pomůže zjistit, kdy mají lidé čas. Přidej navržené termíny a účastníkům se zobrazí v jejich časovém pásmu. Po uzavření ankety napiš závěr a Loomio všem odešle pozvánku do kalendáře.</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">Více o výběru termínu</a>.</p>
+      title: Najděme termín příští schůzky
+      details: "<p><strong>O jakou schůzku nebo akci jde?</strong></p><p></p><p><strong>Proč je to důležité?</strong></p><p></p><p><strong>Co mají lidé udělat?</strong></p><p></p><p><span>Termíny, kdy máš čas, označ zelenou ikonou „palec nahoru“. Když čas nemáš, nech červenou ikonu „palec dolů“. </span></p><p><span>Ikonou „palec do strany“ dej najevo, že máš čas „v případě potřeby“.</span></p>"
+      reason_prompt: Můžeš nějak pomoct s výběrem vhodného termínu?
+    opt_in:
+      process_subtitle: Najít dobrovolníky nebo pozvat účastníky
+      process_introduction: '<p>Pomocí přihlášení pozvi lidi do týmu, výboru či pracovní skupiny nebo k účasti na akci.&nbsp;&nbsp;</p><p>„Přihlášení“ nabízí dvě možnosti hlasování: Přijmout nebo Odmítnout.&nbsp;</p><p>Můžeš nastavit cílový počet lidí, které hledáš, třeba 3 lidi do pracovní skupiny.</p> <p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#opt-in">Více o přihlášení</a>.</p> '
+      title: Pracovní skupina pro návrh nových zásad udržitelnosti
+      details: "<p><strong>Do jakého týmu či pracovní skupiny nebo na jakou akci zveš lidi?</strong></p><p></p><p><strong>Proč je to důležité?</strong></p><p></p><p><strong>Co mají lidé udělat?</strong></p><p></p><p>Pro účast vyber „Přijmout“</p>"
+      accept_meaning: Chci se zapojit
+      accept_prompt: Proč se chceš zapojit?
+      decline_meaning: Nemohu se zapojit
+      decline_prompt: Chceš něco dodat?
+  discussion_templates:
+    practice_thread:
+      process_name: Zkušební diskuse
+      process_subtitle: Přivítej lidi ve skupině a vyzkoušejte si Loomio
+      process_introduction: "<p>Přivítej nové členy a podpoř je v zapojení od začátku. Požádej je, ať se představí, a společně prozkoumejte funkce Loomia.</p>"
+      title: "\U0001F44B Vítej, pozdrav a vyzkoušej si to"
+      description: "<p>Vítej v naší skupině na Loomiu — těší nás, že jsi tu</p><p>V tomto vlákně můžeš:</p><ul>\n<li><p>Představit se skupině</p></li>\n<li><p>Vyzkoušet si některé funkce Loomia - třeba reakce \U0001F44D</p></li>\n<li><p>Zeptat se na cokoli, co tě teď zajímá</p></li>\n</ul><p>Pokud nevíš, co napsat, stačí pozdrav \U0001F642</p>"
+      process_subtitle_v2: Přivítej lidi a společně se seznamte s Loomiem
+      process_introduction_v2: "<p>Uvítací vlákno pro nové skupiny. Lidé se představí, vyzkoušejí si komentáře a reakce a spustí svůj první návrh.</p>"
+      title_v2: Vítej, představ se a vyzkoušej si to
+      description_v2: "<p>Vítej ve skupině. V tomto vlákně můžeš pozdravit, ptát se, zkoušet různé funkce a seznámit se s Loomiem.</p><p>Napiš komentář, přidej reakci nebo spusť jeden z návrhů níže.</p><p>Pokud nevíš, co napsat, stačí pozdrav. Nebo vyzkoušej některý z hlasovacích nástrojů níže.</p>"
+    blank:
+      process_name: Prázdná šablona
+      process_subtitle: Zahaj novou diskusi na libovolné téma
+      process_introduction: "<p>Zahaj ve své skupině diskusi na libovolné téma.</p> <p>Ve výchozím nastavení dostanou při zahájení diskuse upozornění všichni ve skupině. To můžeš změnit úpravou pole „pozvat“ níže.</p>"
+    discuss_a_topic:
+      title_placeholder: O jakém tématu chceš diskutovat?
+      process_name: Probrat téma
+      process_subtitle: Zahaj diskusi se svou skupinou
+      process_introduction: "<p>Chceš ve skupině otevřít nějakou otázku, problém nebo příležitost?</p><p>Představ téma, přidej odkazy na podklady a požádej o komentáře, nápady a pomoc.</p><p>Pozvi lidi, ať přispějí svými názory a souvisejícími informacemi. Pomocí @zmínky upozorni konkrétní lidi.</p><p>Průběžně upravuj kontext vlákna, aby diskuse směřovala k závěru.</p><p>Se založením vlákna nečekej, až budeš mít všechny informace. Využij ho k přizvání lidí, kteří ti pomohou téma prozkoumat a najít řešení.</p>"
+      description: <h3 id="introduce-and-describe-the-topic">Představ a popiš téma</h3><p></p><h3 id="why-is-this-important">Proč je to důležité?</h3><p></p><h3 id="how-would-you-like-people-to-respond">Jak mají lidé reagovat?</h3><p></p>
+    onboarding_to_loomio:
+      title: Loomio pro naši skupinu
+      process_name: Vyzkoušejme Loomio společně
+      process_subtitle: Vlákno, kde si noví uživatelé Loomia procvičí psaní komentářů a hlasování.
+      process_introduction: "<p>Seznam lidi s Loomiem.</p><p>Loomio si nejlépe vyzkoušíte v jednoduchém vlákně pro vzájemné představení a na cvičném návrhu</p>"
+      description: <h3 id="why-are-you-interested-in-using-loomio">Proč chceš používat Loomio?</h3><p>Chceme používat Loomio, abychom zapojili lidi do rozhodování o naší organizaci.</p><h3 id="what-are-you-asking-people-to-do">Co mají lidé udělat?</h3><p>Zajímá nás tvůj názor. Napiš níže komentář a hlasuj o návrhu.</p><p>Na komentář můžeš odpovědět kliknutím na ikonu odpovědi vpravo dole u komentáře.</p><p>Pomocí @zmínky upozorni ostatní.</p>
+      onboarding: Úvodní seznámení
+    consent_process:
+      title_placeholder: Tvorba našich pravidel bezpečnosti a ochrany zdraví
+      process_name: Rozhodování souhlasem
+      process_subtitle: Přijmi rozhodnutí bez námitek, které je „bezpečné vyzkoušet“.
+      process_introduction: '<p>Získej souhlas s rozhodnutím, které potřebuješ přijmout, bez zásadních námitek k návrhu, abyste mohli rychle rozhodnout o něčem, co je teď ''bezpečné vyzkoušet''.</p><p>Obvyklé role:</p><ul><li><p>Navrhovatel: Osoba, která otevírá téma vyžadující rozhodnutí.</p></li><li><p>Facilitátor: Někdo, kdo pomáhá navrhovateli účinně postupovat.</p></li></ul><p>Obvyklý postup:</p><p>Krok 1. Představ návrh ve vlákně na Loomiu.</p><p>Krok 2. Pomocí průzkumu postojů veď kolo otázek, reakcí a komentářů ke zlepšení návrhu.</p><p>Krok 3. Uprav návrh podle připomínek a komentářů.</p><p>Krok 4. Pomocí návrhu typu Souhlas zjisti, zda má někdo k upravenému návrhu zásadní námitku.</p><p>Krok 5. Zapracuj oprávněné námitky do upraveného návrhu, který je podle všech „bezpečné vyzkoušet“, a nakonec zapiš závěr rozhodování.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/consent_process">Více: Rozhodování souhlasem.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">O čem potřebuješ rozhodnout?</h3><h3 id=""></h3><h3 id="why-is-this-important-and-what-impact-does-it-have">Proč je to důležité a jaký to má dopad?</h3><p></p><h3 id="what-information-do-people-need-for-context">Jaké informace lidé potřebují pro pochopení kontextu?</h3><p></p><h3 id="who-is-the-facilitator-for-this-process">Kdo bude tento proces facilitovat?</h3><p></p>
+      consent: Souhlas
+    advice_process:
+      title_placeholder: Hledání rad k nákupu nového počítače
+      process_name: Rozhodování s radou
+      process_subtitle: Požádej o radu k rozhodnutí, které potřebuješ přijmout.
+      process_introduction: '<p>Rozhodni se s radou lidí, kterých se věc týká nebo kteří jí rozumí, abys pro svou organizaci našel co nejlepší řešení.</p><p>Obvyklé role:</p><ul><li><p>Facilitátor: Osoba, která rozhoduje, nebo někdo, koho požádáš o facilitaci.</p></li><li><p>Poradci: Lidé, kterých se věc týká nebo kteří jí rozumí a které přizveš.</p></li></ul><p>Obvyklý postup:</p><p>Krok 1. Než navrhneš postup, zjisti názory ostatních.</p><p>Krok 2. Předlož návrh a požádej o radu - spusť návrh typu Rada.</p><p>Krok 3. Zohledni získané rady, rozhodni a informuj lidi, kteří ti poradili - zapiš závěr.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/advice_process">Více: Rozhodování s radou.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">O čem potřebuješ rozhodnout?</h3><p></p><h3 id="why-is-this-important-and-what-impact-does-it-have">Proč je to důležité a jaký to má dopad?</h3><p></p><h3 id="what-advice-are-you-asking-to-help-you-make-a-good-decision">Jakou radu potřebuješ pro dobré rozhodnutí?</h3><p></p><h3 id="who-is-the-facilitator-for-this-process">Kdo bude tento proces facilitovat?</h3><p></p>
+      advice: Rada
+    pass_a_resolution:
+      title_placeholder: Usnesení o schválení strategie
+      process_name: Přijmout usnesení
+      process_subtitle: Představ usnesení s kontextem a podklady, odpověz na otázky a předlož návrh na jeho přijetí.
+      process_introduction: <p>Robertova pravidla jednání jsou souborem postupů a etických pravidel, která skupinám pomáhají vést řádné schůze, kde rozhoduje většina a prostor dostává i menšina. <a target="_blank" rel="noopener noreferrer nofollow" href="https://www.boardeffect.com/blog/roberts-rules-of-order-cheat-sheet/">https://www.boardeffect.com/blog/roberts-rules-of-order-cheat-sheet/</a> Člen předloží návrh na určitý krok nebo rozhodnutí slovy „Navrhuji…“. Další člen musí návrh podpořit slovy „Podporuji návrh.“ Jakmile někdo návrh podpoří, skupina o něm hlasuje. Návrh je přijat většinou hlasů nebo při splnění kvóra podle pravidel ve stanovách.</p>
+      description: "<p><strong>Uveď znění usnesení, které má být přijato</strong></p><p></p><p><strong>Popiš kontext a podklady</strong></p><p></p><p><strong>Vyzvi členy k otázkám, komentářům a sdílení informací pro společné porozumění</strong></p><p></p>"
+      resolution: Usnesení
+    decision_by_consensus:
+      title_placeholder: Revize stanov naší organizace
+      process_name: Rozhodování konsenzem
+      process_subtitle: Dospěj ke společné dohodě se všemi zúčastněnými.
+      process_introduction: '<p>Buduj konsenzus o společném rozhodnutí, abyste dospěli k dohodě, která zohlední potřeby a obavy všech účastníků.</p><p>Obvyklé role:</p><ul><li><p>Urči, kdo bude facilitovat.&nbsp; (Na schůzích vedení je to obvykle předsedající.)</p></li><li><p>Účast členů v počtu odpovídajícím kvóru nebo kvalifikované většině podle stanov organizace.</p></li></ul><p>Obvyklý postup:</p><p>Krok 1. Vytvoř otevřený prostor pro diskusi o tématu nebo navrhovaném rozhodnutí.</p><p>Krok 2. Pomocí průzkumu postojů ověř konsenzus a zjisti námitky.&nbsp;</p><p>Krok 3. Vyjasni nejasnosti, vyzvi ke konstruktivním úpravám a uprav návrh.</p><p>Krok 4. Pomocí návrhu typu Konsenzus ověř shodu a případné zbývající námitky.</p><p>Krok 5. Zaznamenej rozhodnutí v závěru a v oficiálním zápisu organizace.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/consensus_process">Více: Rozhodování konsenzem.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">O čem potřebuješ rozhodnout?</h3><p></p><h3 id="why-is-this-important-and-what-impact-does-it-have">Proč je to důležité a jaký to má dopad?</h3><p></p><h3 id="what-information-do-people-need-for-context">Jaké informace lidé potřebují pro pochopení kontextu?</h3><p></p><h3 id="who-is-the-facilitator">Kdo bude facilitovat?</h3><p></p><h3 id="what-conditions-need-to-be-met-for-a-decision">Jaké podmínky je třeba splnit pro přijetí rozhodnutí?</h3><h3 id=""></h3>
+      consensus: Konsenzus
+    share_links_and_info:
+      title_placeholder: Sdílení odkazů a informací
+      process_name: Sdílení odkazů a informací
+      process_subtitle: Sdílej informace, odkazy a zprávy ke komentování a diskusi.
+      process_introduction: "<p>Použij vlákno jako 'zeď' nebo 'nástěnku', kde může vaše skupina sdílet informace, novinky a nápady.</p><p>Vyzvi ostatní, ať používají nástroje <strong>Vložit odkaz</strong> a <strong>Vložit video</strong>, aby skupina měla přístup k informacím přímo v Loomiu. Přidej ke komentáři <strong>Nadpis</strong>, aby se zobrazil na časové ose vlákna a šel snadno najít.</p><p><strong>Připni</strong> vlákno, aby zůstalo na očích, a vybídni k používání <strong>Reakcí</strong>, které vlákno oživí a dají ostatním vědět, že si jejich příspěvků všímáš.</p><p>Výchozí zobrazení tohoto vlákna je <strong>Nejnovější</strong>, takže nejnovější komentáře jsou nahoře.</p>"
+      description: <p>V tomto vlákně sdílej informace, oznámení a další věci - je to místo, kde zjistíš, co se děje, a můžeš se zapojit.</p><p data-text-align="start">Sdílej akce, zprávy, podcasty a další zajímavé informace z internetu.</p><p data-text-align="start">Používej nástroje <strong>Vložit odkaz</strong> a <strong>Vložit video</strong>, aby ostatní měli přístup k informacím přímo v Loomiu.</p>
+      information: Informace
+    prepare_for_a_meeting:
+      title_placeholder: Příprava na naši příští schůzi
+      process_name: Příprava na schůzi
+      process_subtitle: Sestav program, sdílej podklady pro vedení a vyřiď organizační záležitosti, ať mají všichni aktuální informace, znají kontext a jsou připraveni.
+      description: <p><strong>Zaměření schůze</strong></p><p></p><p data-text-align="start"><strong>Návrh programu</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Úkoly z minulé schůze</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Jak se mají účastníci na schůzi připravit?</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Seznam podkladů pro schůzi</strong></p><p data-text-align="start"></p>
+      process_introduction: '<p>Naplánuj užitečné setkání: zapoj lidi od začátku, zaměřte se na nejdůležitější témata a lépe využijte vzácný společný čas.</p> <p>Použij vlákno jako společný prostor pro setkání: ujasni jeho cíl, sestav program, najdi vhodný termín, přidej klíčové dokumenty a zprávy, zahaj diskusi k bodům programu a po setkání doplň úkoly a zápis.</p><p>Všichni se tak mohou připravit, přečíst si podklady a promyslet témata diskuse i rozhodnutí, která je čekají. Členové pak spíše přijdou s přehledem a připravení.</p> <p>Více o <a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/board_processes/meeting"><u>přípravě na setkání</u></a> najdeš v průvodci dobrou správou organizací v Loomiu.</p>'
+      meeting: Setkání
+    build_a_policy:
+      title_placeholder: Revize našich pravidel náboru
+      process_name: Vytvořit pravidla
+      process_subtitle: Vytvoř s týmem dokument s pravidly nebo postupem a dohodněte se na něm.
+      process_introduction: "<p><span>Vlákno je prostor pro diskusi o pravidlech, kde se můžete dohodnout na požadavcích a zásadách a sdílet pracovní verze dokumentu k připomínkám.</span></p><p><span>Pomocí šablony tvoř pravidla v malé skupině nebo zapoj celou organizaci a vyzvi ji k připomínkování postupných verzí dokumentu.</span></p><p><span>Pomocí návrhu typu průzkum postojů upozorni členy skupiny, že je pracovní verze dokumentu připravená k posouzení, a vyzvi je k přečtení, připomínkám a otázkám.</span></p><p><span>Až bude připravená „konečná“ verze, vytvoř návrh typu souhlas nebo konsenzus ke schválení dokumentu.</span></p>"
+      description: "<p><strong><span>Jaká pravidla nebo dokument potřebujete vytvořit?</span></strong></p><p></p><p><strong><span>Proč je to důležité?</span></strong></p><p></p><p><strong><span>Co mají lidé udělat?</span></strong></p><p></p>"
+      policy: Pravidla
+    elect_a_governance_position:
+      title_placeholder: Nominace a volby do rady
+      process_name: Zvolit do vedení
+      process_subtitle: Navrhněte a zvolte někoho do rady, výboru nebo představenstva.
+      process_introduction: "<p>Představ funkci ve vedení a požadavky na ni, aby členové mohli posoudit kandidáty.</p><p>Vyzvi k nominacím pomocí ankety typu přihlášení. Požádej nominované o zveřejnění fotografie, životopisu a referencí. Vlož video se vzkazem kandidáta, aby ho členové mohli přímo vidět a slyšet.</p><p>Až budete připraveni někoho zvolit, použij návrh typu souhlas.</p><p>Pokud máte na jednu pozici více kandidátů, použij návrh typu seřazení možností, kde hlasující seřadí kandidáty podle svých preferencí.</p>"
+      description: '<h3 id="what-position-do-you-need-to-fill">Jakou pozici potřebujete obsadit?</h3><p></p><h3 id="why-is-this-important">Proč je to důležité?</h3><p></p><h3 id="what-qualifications-skills-and-experiences-make-a-good-cand">Jakou kvalifikaci, dovednosti a zkušenosti má mít vhodný kandidát?</h3><p></p><h3 id="what-is-the-election-process">Jak budou volby probíhat?</h3><p>1. fáze: Nominace – vyzýváme k nominaci vhodných kandidátů.</p><p>2. fáze: Představení kandidátů – přidej ke každému fotografii, krátký životopis a reference.</p><p>3. fáze: Volby – hlasujte o obsazení funkce.</p>'
+      election: Volby
+    funding_decision:
+      title_placeholder: Žádost o financování putovní přehlídky robotiky
+      process_name: Rozhodnutí o financování
+      process_subtitle: Posuďte žádost o grant, půjčku nebo investici a rozhodněte o financování.
+      process_introduction: "<p>Představ žádost o financování, přilož dokumenty a další podklady.</p><p>Shrň žádost v kontextu vlákna.</p><p>Vyzvi oprávněné osoby k posouzení žádosti a kladení otázek. Nech dostatek času na diskusi.</p><p>Vytvoř návrh typu konsenzus ke schválení financování.</p><p>Pokud někdo nesouhlasí, požádej o důvod – například mohou chybět informace. Vyzvi nesouhlasící, aby změnili hlas, až budou jejich výhrady vyřešené.</p><p>Až budete mít o žádosti o financování jasno, zapiš rozhodnutí do závěru.</p>"
+      description: <h3 id="introduce-and-summarize-the-funding-application">Představ a shrň žádost o financování</h3><p></p><h3 id="how-does-this-application-fit-with-funding-criteria">Jak tato žádost splňuje podmínky financování?</h3><p></p><h3 id="who-is-authorized-to-approve-this-funding-decision">Kdo smí schválit toto rozhodnutí o financování?</h3><p></p><h3 id="invite-questions-from-decision-makers-to-process-the-applica">Vyzvi rozhodující osoby k otázkám pro posouzení žádosti</h3><p></p>
+      funding: Financování
+    approve_a_document:
+      title_placeholder: Tvorba strategie naší značky
+      process_name: Schválit dokument
+      process_subtitle: Představte, prodiskutujte a vytvořte důležitý dokument, pravidla nebo dohodu.
+      process_introduction: "<p>Představ dokument i související informace. Uveď jeho účel, aby bylo jasné, na co se zaměřit.</p><p>Vyzvi lidi ke sdílení informací a odborných znalostí a využij je jako základ dokumentu. Oceň a zvaž jejich připomínky a příspěvky.</p><p>Zapracuj příspěvky do první pracovní verze dokumentu a dalších verzí, dokud nebude připravený ke schválení.</p><p>Pomocí ankety typu průzkum postojů zjisti názory a vyjasni případné problémy s pracovní verzí.</p><p>Po zvážení a zapracování připomínek do dokumentu přejdi ke schválení nebo dohodě pomocí návrhu typu souhlas nebo konsenzus.</p><p>Vlákno bude přehledným záznamem tvorby dokumentu a přijatých rozhodnutí.</p>"
+      description: <h3 id="what-is-the-purpose-of-the-document">Jaký je účel dokumentu?</h3><p></p><h3 id="why-is-this-important">Proč je to důležité?</h3><p></p><h3 id="what-are-you-asking-people-to-do">Co mají lidé udělat?</h3><p></p>
+      document: Dokument
+  explore:
+    header: Prozkoumat veřejné skupiny
+  activerecord:
+    errors:
+      messages:
+        blank: nesmí být prázdné
+        invalid: není platná hodnota
+  unauthorized:
+    manage:
+      all: Nemáš oprávnění k akci %{action} pro %{subject}.
+    add_guests:
+      all: Pro přidání hostů musíš přejít na vyšší předplatné Loomia. Můžeš je také pozvat jako členy své skupiny.
+  errors:
+    attachments_admin_only: Přílohy do tohoto vlákna mohou přidávat jen správci vlákna a správci skupiny
+    item_you_are_replying_to_deleted: Položka, na kterou odpovídáš, byla smazána
+    invitation_rate_limit_reached_contact_support: Byl dosažen limit pozvánek. Kontaktuj podporu.
+    subscription_thread_limit_reached: Tato organizace dosáhla limitu vláken. Pro další používání Loomia přejdi na vyšší předplatné.
+    new_account_trial_group_limit: Nové účty mohou mít jen jednu skupinu. Pokud jich potřebuješ víc, kontaktuj podporu.
+    clear_cache: Došlo k problému s načítáním. Podrž Shift a obnov stránku nebo vymaž mezipaměť prohlížeče.
+    direct_thread_anonymous_poll: Vlákno s anonymní anketou nelze převést na přímé vlákno
+    '400':
+      title: Chybný požadavek
+      body: Tomuto požadavku se nepodařilo porozumět
+    '401':
+      title: Bez oprávnění
+      body: K této stránce nemáš přístup. Možná se musíš přihlásit.
+    '403':
+      title: Přístup zakázán
+      body: K této stránce nemáš přístup. Možná se musíš přihlásit.
+    '404':
+      title: Nenalezeno
+      body: Požadovaná položka nebyla nalezena. Diskuse nebo anketa mohla být smazána.
+    '410':
+      title: Již neexistuje
+      body: Tato stránka už neexistuje
+    '417':
+      title: Nekompatibilní prohlížeč
+      body: Pro používání Loomia si prosím <a href="https://browser-update.org/update.html?force_outdated=true">aktualizuj prohlížeč</a>
+    '422':
+      title: Požadavek nelze zpracovat
+      body: Požadovaná změna byla zamítnuta. Možná ke změně nemáš oprávnění.
+    '429':
+      title: Příliš mnoho požadavků
+      body: Promiň, u této akce je překročen limit požadavků za minutu. Chvíli počkej a zkus to znovu.
+    '500':
+      title: Vnitřní chyba serveru
+      body: Promiň, něco se pokazilo. O problému víme a brzy se na něj podíváme.
+    noscript: Loomio potřebuje ke svému fungování JavaScript. Pro pokračování prosím zapni JavaScript v prohlížeči
+    return_home: Zpět na úvod
+    not_found: 404 soubor nenalezen.
+    messages:
+      email: neplatná e-mailová adresa
+      spoofed_media_type: Obsah souboru neodpovídá jeho názvu
+      pwned_password: Toto heslo se už objevilo při úniku dat a nemělo by se nikdy používat
+  group:
+    error:
+      handle_must_begin_with_parent_handle: Musí začínat na %{parent_handle}-
+      handle_must_be_url_friendly: Použij jen malá písmena (a-z), číslice (0-9) a spojovníky (-)
+      no_public_trials: Pro změnu soukromí skupiny přejdi ze zkušební verze na placený tarif
+    stats:
+      group_stats: Statistiky skupiny
+      org_stats: Statistiky organizace (včetně podskupin)
+      visits: Návštěvy
+      members: Členové
+      subgroups: Podskupiny
+      threads: Vlákna
+      polls: Ankety
+      votes: Hlasy
+      comments: Komentáře
+      general: Obecné
+      poll_types:
+        proposal: Návrh
+        count: Počet
+        choose: Výběr
+        allocate: Rozdělení
+        score: Hodnocení
+        rank: Seřazení
+        time: Výběr termínu
+  user:
+    deleted_user: Smazaný uživatel
+    placeholder_name: Pozvaný uživatel (%{hostname})
+    error:
+      sign_in_required_html: |
+        Pro pokračování se musíš přihlásit.
+        <a href="/dashboard" target="_blank">Přihlas se</a> a pak znovu načti tuto stránku.
+      bad_login: Toto heslo neodpovídá uloženému heslu
+      username_must_be_alphanumeric: Uživatelská jména smí obsahovat jen malá písmena a číslice
+      username_must_use_valid_characters: Uživatelská jména smí obsahovat jen malá písmena, číslice, podtržítka a spojovníky uvnitř jména
+  poll:
+    error:
+      cannot_add_options: Do této ankety nelze přidávat možnosti
+      cannot_remove_options: Z této ankety nelze odebírat možnosti
+      must_have_options: Anketa musí mít alespoň jednu možnost
+      must_be_in_the_future: Musí být v budoucnosti
+      templates_cannot_close: Šablony nelze uzavřít
+      opening_at_before_closing_at: Datum zahájení musí být před datem uzavření
+      poll_options_dont_match: Kvůli chybě v Loomiu se tvůj hlas neuložil. Pracujeme na opravě. Načti stránku znovu a zkus to ještě jednou.
+    export:
+      title: Název
+      author: Autor
+      email: E-mail
+      user_id: ID uživatele
+      created_at: Čas vytvoření
+      closing_at: Datum uzavření
+      closed_at: Čas uzavření
+      is_latest: Je nejnovější
+      engagement: Zapojení
+      stances: Postoje
+      participants: Účastníci
+      details: Podrobnosti
+      group_name: Název skupiny
+      discussion_title: Název vlákna
+      outcome_author: Autor závěru
+      outcome_created_at: Čas vytvoření závěru
+      outcome_statement: Znění závěru
+      poll_url: URL ankety
+      reason: Důvod
+      participant: Účastník
+      also_available: Také k dispozici v
+      total: Celkem
+    waiting_for_votes_from: Čekáme na hlasy od
+  stance:
+    error:
+      too_short: Vyber možnost
+  invitation:
+    invitation_cancelled: Správce skupiny tuto pozvánku zrušil. Požádej svou skupinu o novou pozvánku.
+    invitation_already_used: Tato pozvánka už byla použita. Přihlas se přímo do Loomia a přejdi do své skupiny.
+  subscriptions:
+    active: Aktivní
+    inactive: Neaktivní
+  base_mailer:
+    via_loomio: "%{name} (přes %{site_name})"
+  event_mailer:
+    notification_reason:
+      group_subscribed: Tato zpráva ti přišla, protože odebíráš veškerou aktivitu ve skupině.
+      discussion_subscribed: Tato zpráva ti přišla, protože odebíráš diskusi.
+      thread_subscribed: Tato zpráva ti přišla, protože odebíráš vlákno.
+      poll_subscribed: Tato zpráva ti přišla, protože odebíráš anketu.
+      group_mentioned: Tato zpráva ti přišla kvůli @zmínce o skupině.
+      user_mentioned: Tato zpráva ti přišla kvůli @zmínce o tobě.
+      notified: Tato zpráva ti přišla, protože tě autor upozornil.
+    received_email:
+      explaination_html: |
+        <p>Tento e-mail ti přišel, protože spravuješ skupinu na Loomiu: %{group}.</p>
+        <p>Skupina dostala e-mail z neznámé e-mailové adresy.</p>
+        <p>Pokud je zpráva od člena skupiny, zkontroluj e-mail a vyber člena.</p>
+        <p>Pokud je zpráva nevyžádaná, můžeš zablokovat další e-maily z této adresy.</p>
+  user_mailer:
+    group_export_ready:
+      subject: Export dat skupiny %{group_name}
+      body_html: Stáhni si data své skupiny <a href="%{url}">zde</a>. Odkaz vyprší za týden.
+    redacted:
+      subject: Tvůj uživatelský účet na %{site_name} byl smazán
+      body_html: |
+        <p>Tvůj uživatelský účet na %{site_name} byl smazán.</p>
+        <p>Všechny údaje umožňující tvou identifikaci byly odstraněny.</p>
+        <p>Pokud to nebylo na tvou žádost, napiš na %{support_email}</p>
+    accounts_merged:
+      subject: Tvé uživatelské účty na %{site_name} byly sloučeny.
+      body_html: |
+        Ahoj %{name},
+        Tvé dva účty na Loomiu byly sloučeny do jednoho.
+        Odteď při přihlašování do Loomia používej <strong>%{email}</strong>.
+    merge_verification:
+      subject: Ověř svou e-mailovou adresu na %{site_name} pro sloučení účtů
+      body_html: |
+        <p>Ahoj %{name},</p>
+        <p>Přišla žádost o sloučení tvého uživatelského účtu s adresou <strong>%{source_email}</strong> s účtem s touto adresou, <strong>%{target_email}</strong>.</p>
+        <p>Po sloučení už nebude možné přihlásit se přes <strong>%{source_email}</strong>, ale pouze přes <strong>%{target_email}</strong>.</p>
+        <p>Potvrď prosím, že si to přeješ.</p>
+      verify: Ověřit e-mail a pokračovat
+      confirm_page:
+        confirm: Potvrdit sloučení
+        body_html: |
+          <p>Potvrď prosím, že chceš sloučit účet s adresou <strong>%{source_email}</strong> do účtu s adresou <strong>%{target_email}</strong>.</p>
+          <p>Tvůj účet s adresou <strong>%{source_email}</strong> bude smazán a poté se budeš moct přihlásit jen přes <strong>%{target_email}</strong>.</p>
+          <p>Tuto změnu nelze vrátit zpět.</p>
+        merge: Sloučit účty
+      complete_page:
+        title: Sloučení proběhlo úspěšně
+        body_html: |
+          <p>Tvé uživatelské účty byly úspěšně sloučeny. Brzy ti přijde potvrzovací e-mail na <strong>%{target_email}</strong>.</p>
+          <p>Pokud máš další otázky, <a href="/contact" target="_blank">napiš nám</a>.</p>
+  merge_users:
+    not_target_user: Pro potvrzení sloučení se musíš přihlásit k cílovému účtu.
+  email:
+    content_was_translated_html: Tento obsah byl přeložen z jazyka %{source_locale}. <a href="%{profile_url}">Zobrazit nastavení<a>
+    common:
+      or_enter_code: Nebo zadej kód níže
+      resend: Platnost vyprší za 24 hodin a použít lze jen jednou
+    login:
+      subject: Přihlášení do %{site_name}
+      intro: Tady je tvůj odkaz pro přihlášení do %{site_name}
+      intro_code: Tady je tvůj kód pro přihlášení do %{site_name}
+      login: Přihlásit se jako %{name}
+    reactivate:
+      subject: Obnov svůj účet na %{site_name}
+      intro: Ahoj %{name}, tady je odkaz pro obnovení tvého účtu na %{site_name}
+      login: Obnovit účet %{name}
+    contact_request:
+      subject: "%{name} se s tebou chce spojit na %{site_name}"
+      intro: "%{name} (%{email}) ti posílá žádost o spojení."
+      footer: Odpovědí na tento e-mail můžeš odpovědět přímo osobě %{name}.
+    reset_password:
+      greeting: |
+        Ahoj %{name}
+        Tady je odkaz pro obnovení hesla k tvému účtu Loomio:
+      link_text: Obnovit heslo
+      signoff: |
+        Tento e-mail ti přišel, protože někdo zadal tvou e-mailovou adresu do formuláře „Zapomenuté heslo“ na %{hostname}.
+        Heslo se ale nezmění, dokud neotevřeš odkaz výše a nevyplníš formulář.
+        Pokud máš stále potíže s přihlášením, odpověz na tento e-mail a spojíš se s podporou.
+    by_who: od %{person}
+    reply_to_this_discussion: Odpovědět v této diskusi
+    loomio_app_description: Místo, kde organizace společně rozhodují.
+    view_group: Zobrazit skupinu
+    to_join_group:
+      subject: "%{member} tě zve do skupiny %{group_name} na %{site_name}"
+      invitation_text: "%{member} tě zve do své skupiny %{group_name}."
+      invitation_text_html: tě zve do své skupiny
+      link_help: 'Pozvánku přijmeš kliknutím na odkaz níže:'
+      accept_invitation: Přijmout pozvánku
+      stop_emails: Přestat dostávat e-maily z %{site_name}
+      accepting_is_important: Přijmi pozvánku, ať ti neuniknou oznámení o rozhodnutích, která se tě týkají.
+    resend_to_join_group:
+      subject: "%{member} čeká, až se přidáš ke skupině %{group_name} na %{site_name}"
+    user_added_to_group:
+      subject: "%{who} tě přidává do skupiny %{which_group} na %{site_name}"
+      content: "%{who} tě přidává do skupiny %{which_group}."
+      content_html: "<strong>%{who}</strong> tě přidává do skupiny <strong>%{which_group}</strong>."
+      link_help: 'Do skupiny přejdeš kliknutím na odkaz níže:'
+    unsubscribe: 'Odhlásit odběr nebo změnit nastavení e-mailů:'
+    unsubscribe_html: "<a href='%{link_path}'>%{link_text}</a> pro odhlášení odběru nebo změnu nastavení e-mailů."
+    catch_up:
+      daily_subject: Včera na %{site_name}
+      weekly_subject: Minulý týden na %{site_name}
+      other_subject: Poslední dění na %{site_name}
+      catch_up_heading: Tvůj přehled z %{site_name}
+      do_not_reply: Na tento e-mail prosím neodpovídej.
+      mark_as_read: Označit jako přečtené
+      thanks_for_reading: Díky za přečtení a hezký den
+      marked_as_read_success: Vše z e-mailu je označeno jako přečtené
+      click_here: Klikni sem
+      subject:
+        votes_to_cast:
+          one: Čeká tě 1 hlasování
+          other: Čeká tě %{count} hlasování
+        people_mentioned:
+          one: Máš zmínku od 1 člověka
+          other: Máš zmínku od %{count} lidí
+        polls_closing_soon:
+          one: 1 anketa se brzy uzavře
+          other: Brzy se uzavře %{count} anket
+        separator: " · "
+      unread_topics: Nepřečtená témata
+      unread_threads: Nepřečtená vlákna
+      mark_catch_up_as_read: Označit přehled jako přečtený
+    digest:
+      daily_subject: Včera na %{site_name}
+      weekly_subject: Minulý týden na %{site_name}
+      other_subject: V poslední době na %{site_name}
+      do_not_reply: Na tento e-mail prosím neodpovídej.
+      thanks_for_reading: Díky za přečtení a hezký den
+      marked_as_read_success: Vše z e-mailu je označeno jako přečtené
+      click_here: Klikni sem
+      subject:
+        votes_to_cast:
+          one: Čeká tě 1 hlasování
+          other: Čeká tě %{count} hlasování
+        people_mentioned:
+          one: Máš zmínku od 1 člověka
+          other: 'Počet lidí, kteří tě zmínili: %{count}'
+        polls_closing_soon:
+          one: 1 anketa se brzy uzavře
+          other: 'Počet anket, které se brzy uzavřou: %{count}'
+        separator: " · "
+      unread_topics: Nepřečtená témata
+      mark_as_read: Označit souhrn jako přečtený
+    group_membership_approved:
+      intro: Tvá žádost o přístup do skupiny %{group_name} je schválena.
+      intro_html: Tvá žádost o přístup do skupiny <strong>%{group_name}</strong> je schválena.
+      link_help: 'Klikni na odkaz níže, přidej se ke skupině %{group_name} a začni:'
+      subject: Tvá žádost o připojení ke skupině %{group_name} je schválena
+      join_group: Přidat se ke skupině
+    membership_request:
+      intro_html: žádá o přístup do jedné z tvých skupin.
+      subject: "%{who} žádá o připojení ke skupině %{which_group}"
+      view_group: Tady můžeš žádost schválit nebo zamítnout
+      button_text: Zobrazit žádost
+    membership_request_declined:
+      button_text: Požádat znovu
+  announcement_count_emails: 'Počet e-mailů: %{count}'
+  email_actions:
+    unfollowed_discussion: E-maily k vláknu jsou vypnuté.
+    catch_up_all_groups: Souhrnné e-maily (všechny skupiny)
+    catch_up_link: Nastavení souhrnných e-mailů
+    catch_up_title: Nastavení souhrnných e-mailů
+    catch_up_description: Vyber, jak často chceš dostávat souhrn dění ve svých skupinách
+    catch_up_schedule: Posílat souhrnný e-mail
+    catch_up_saved: Nastavení souhrnných e-mailů aktualizováno
+    catch_up_days:
+      never: Nikdy
+      every_day: Každý den
+      every_second_day: Obden
+      monday: Pondělí
+      tuesday: Úterý
+      wednesday: Středa
+      thursday: Čtvrtek
+      friday: Pátek
+      saturday: Sobota
+      sunday: Neděle
+  discussion_mailer:
+    reply_or_view_online_html: Odpověz na tento e-mail nebo <a href='%{url}'>si ho zobraz na %{hostname}</a>.
+    turn_off_notifications_html: "<a href='%{url}'>Vypni e-maily</a> pro tuto diskusi."
+    change_email_preferences_html: Uprav si <a href='%{email_preferences_url}'>nastavení e-mailů</a>.
+    unsubscribe_from_discussion_announced_html: "<a href='%{url}'>Odhlas se</a> z dalších oznámení v tomto vlákně."
+    unsubscribe_from_new_comment_html: "<a href='%{url}'>Odhlas se</a> z odběru komentářů v tomto vlákně."
+    unsubscribe_from_user_mentioned_html: Tento e-mail ti přišel kvůli @zmínce o tobě.
+    discussion_edited:
+      inline: "%{actor}: úprava kontextu vlákna"
+    discussion_closed:
+      inline: "%{actor}: uzavření vlákna"
+  footer:
+    about: O nás
+    blog: Blog
+    contact: Kontakt
+    help: Nápověda
+    privacy: Soukromí
+    pricing: Ceník
+    public_groups: Veřejné skupiny
+    terms: Podmínky
+    independent_install_html: 'Na %{hostname} běží nezávislá instalace Loomia: <a href="http://github.com/loomio/loomio">zjisti víc</a>.'
+  password_reset:
+    change_your_password: Změň si heslo
+    change_my_password: Změnit heslo
+    confirm_new_password: Potvrď heslo
+    new_password: Nové heslo
+    email_guidelines_html: |
+      <p>Zadej svou e-mailovou adresu a přijde ti odkaz pro obnovení hesla.</p>
+      <p>Pokud se běžně přihlašuješ přes Facebook nebo Google, zadej e-mailovou adresu spojenou s tímto účtem.</p>
+    reset_email_timeframe: Doručení e-mailu může trvat až 5 minut. Pokud nepřijde, zkontroluj složku se spamem.
+    length_restriction: Heslo musí mít alespoň 8 znaků.
+    forbidden_passwords: Běžná hesla jako „password“ nejsou kvůli ochraně tvého účtu povolena.
+  task_mailer:
+    task_due_reminder:
+      subject: 'Připomenutí úkolu: %{name}'
+      greeting: 'Ahoj %{name}, termín následujícího úkolu je %{due}:'
+      view_task: Zobrazit na %{site_name}
+      update_or_comment: Pokud už je úkol hotový, odškrtni ho prosím. Pokud ještě není hotový, napiš prosím, jak pokračuje.
+      due_today: dnes
+      due_in_count_days: za %{count} dní
+  group_mailer:
+    resend: 'PŘIPOMENUTÍ: %{member} čeká, až se přidáš ke skupině %{group_name}'
+    destroy_warning:
+      subject: Tvá skupina na Loomiu je naplánovaná ke smazání.
+      body: |
+        Tvá skupina na Loomiu: "%{group}" je na žádost %{deletor} naplánovaná ke smazání.
+        Pokud nechceš skupinu smazat, odpověz prosím na tento e-mail.
+        Pokud skupinu opravdu chceš smazat, nemusíš nic dělat.
+        Děkujeme.
+    destroy_warning_with_usage:
+      subject: Tvá skupina na Loomiu je naplánovaná ke smazání
+      requested: Tvá skupina na Loomiu "%{group}" je na žádost %{requestor} naplánovaná ke smazání.
+      trial_expired_warning: Zkušební období tvé skupiny "%{group}" na Loomiu skončilo před %{expired_days} dny.
+      trial_catch_up_warning: Před časem bylo pro skupinu „%{group}“ vytvořeno zkušební období na Loomiu. Uklízíme stará zkušební data a označili jsme skupinu ke smazání.
+      subscription_canceled: Předplatné skupiny „%{group}“ bylo zrušeno. Označili jsme skupinu ke smazání a nyní je nedostupná.
+      restore_or_export_before_deletion: Pokud chceš obnovit přístup nebo exportovat kopii dat své skupiny, odpověz hned na tento e-mail. Tvá skupina bude za %{days} dní trvale smazána.
+      unavailable_subject: Tvá skupina na Loomiu je nedostupná
+      requested_unavailable: Na žádost %{requestor} je tvá skupina „%{group}“ na Loomiu nedostupná.
+      trial_expired_unavailable: Zkušební období skupiny „%{group}“ na Loomiu skončilo před %{expired_days} dny. Skupina je nedostupná.
+      trial_catch_up_unavailable: Před časem bylo pro skupinu „%{group}“ vytvořeno zkušební období na Loomiu. Uklízíme stará zkušební období a skupina je nyní nedostupná.
+      subscription_canceled_unavailable: Předplatné skupiny „%{group}“ bylo zrušeno. Skupina je nedostupná.
+      restore_or_export: Data tvé skupiny se automaticky trvale nemažou. Pokud chceš obnovit přístup nebo exportovat kopii dat své skupiny, odpověz na tento e-mail.
+      trial_expired_process: Tvá skupina je nedostupná, dokud je označená ke smazání. Pokud pro svou skupinu stále chceš místo k diskusi a rozhodování, ještě není pozdě začít znovu. Odpověz hned na tento e-mail, pokud chceš požádat o prodloužení zkušebního období, přejít na placené předplatné nebo potřebuješ více času na export dat. Tvá skupina bude za %{grace_days} dní trvale smazána.
+      usage_heading: 'Přehled dat skupiny:'
+      subgroups: Podskupiny
+      members: Současní členové
+      discussions: Diskuse
+      polls: Ankety
+      comments: Komentáře
+      export_link: Více o exportu dat skupiny
+      group_key: 'Klíč skupiny: %{key}'
+    trial_expired:
+      subject: Tvá skupina na Loomiu bude smazána kvůli neaktivitě.
+      body: |
+        Tvá skupina "%{group}" na Loomiu je neaktivní a za 2 týdny bude smazána.
+        Pokud nechceš, aby byla tvá skupina smazána, odpověz prosím na tento e-mail.
+  forward_mailer:
+    bounce:
+      subject: Tvá zpráva do Loomia nebyla doručena
+      reason: Tvůj e-mailový klient odeslal zprávu na adresu v poli „Od“ místo na uvedenou adresu v poli „Odpovědět komu“.
+      recommendation: Otevři prosím Loomio v prohlížeči a vlož zprávu přímo.
+    comment_rejected:
+      subject: Tvá odpověď nebyla zveřejněna
+      recommendation: Abys předešel dalším potížím, otevři vlákno a vlož zprávu přímo
+      open_thread: Otevřít vlákno
+  poll_mailer:
+    common:
+      why_send_this: Tento e-mail dostáváš, protože %{reason}
+      view_on_loomio: Zobrazit na %{site_name}
+      create_outcome: Sdílet závěr
+      your_response: 'Tvůj hlas:'
+      you_voted: Tvůj hlas je uložen
+      not_invited: Bez pozvánky
+      please_respond: Prosím odpověz
+      time_zone: "(Časy jsou uvedeny v pásmu %{zone})"
+      vote_now: Hlasovat teď
+      you_have_until: Zapojit se můžeš do %{when}.
+      voting_opens_and_closes: Hlasování začíná %{opens} a končí %{closes}. (%{days} dní)
+      voting_closes: Hlasování končí %{when}.
+      voting_opened_and_closed: Hlasování začalo %{opens} a skončilo %{closes}. (%{days} dní)
+  upload:
+    file_too_large: Soubor je příliš velký. Maximální velikost pro nahrání je %{limit}.
+    filename_required: Je nutné zadat název souboru

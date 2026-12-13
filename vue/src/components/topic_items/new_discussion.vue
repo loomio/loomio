@@ -8,7 +8,8 @@ import { computed, onMounted, ref } from 'vue';
 const props = defineProps({
   topic_item: Object,
   itemable: Object,
-  collapsed: Boolean
+  collapsed: Boolean,
+  focused: Boolean
 });
 
 const actions = ref([]);

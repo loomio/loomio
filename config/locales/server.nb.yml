@@ -1,0 +1,822 @@
+---
+nb:
+  group_export_started: Eksport av gruppedata startet
+  error:
+    access_denied: Du har ikke tillatelse til å gjøre det
+  thread_markdown:
+    poll: Avstemning
+    no_activity: Ingen kommentarer, avstemninger, stemmer eller konklusjoner ennå
+    voted: "%{author} stemte %{response}"
+    voted_hidden: "%{author} stemte"
+    vote_removed: "%{author}: stemme fjernet"
+    not_voted: "%{author}: ikke stemt"
+    superseded: erstattet
+    shared_outcome: "%{author} delte en konklusjon"
+    removed: Fjernet
+    status: "**Status:** %{value}"
+    anonymous_voting: "**Anonym avstemning:** %{value}"
+    options: "**Alternativer:** %{value}"
+    'yes': Ja
+    closed: Lukket %{value}
+    scheduled_to_open: Planlagt åpnet %{value}
+    open_until: Åpen; lukkes %{value}
+    open: Åpen
+    current_results: Foreløpig resultat
+    hidden_until_closed: Skjult til avstemningen lukkes
+    hidden_until_voted: Skjult til du stemmer
+    voters: Velgere
+    target: Mål
+    available: Tilgjengelig
+    available_if_needed: Tilgjengelig ved behov
+    unavailable: Utilgjengelig
+    anonymous: Anonym
+    no_voters: Ingen velgere
+    score: 'poeng: %{value}'
+    none_of_the_above: Ingen av alternativene
+    no_option_selected: Ingen alternativ valgt
+    review_date: "**Vurderingsdato:** %{value}"
+  locale_names:
+    en: Engelsk
+    be-BY: Belarusisk
+    bg-BG: Bulgarsk
+    ca: Katalansk
+    cs: Tsjekkisk
+    zh-TW: Kinesisk (tradisjonell, Taiwan)
+    da: Dansk
+    de: Tysk
+    es: Spansk
+    eo: Esperanto
+    el: Gresk
+    fr: Fransk
+    he: Hebraisk
+    id: Indonesisk
+    it: Italiensk
+    hu: Ungarsk
+    ja: Japansk
+    ko: Koreansk
+    ml: Malayalam
+    nl-NL: Nederlandsk
+    pl: Polsk
+    pt-BR: Portugisisk (Brasil)
+    ro: Rumensk
+    sr: Serbisk (latinsk)
+    sr-RS: Serbisk (kyrillisk)
+    sk: Slovakisk
+    sv: Svensk
+    vi: Vietnamesisk
+    tr: Tyrkisk
+    uk: Ukrainsk
+    an: Aragonsk
+    ar: Arabisk
+    cmn: Kinesisk (mandarin)
+    hr: Kroatisk
+    it-CH: Italiensk (Sveits)
+    fi: Finsk
+    gl: Galisisk
+    ga-IE: Gælisk (Irland)
+    hi: Hindi
+    km: Khmer
+    lv: Latvisk
+    mk: Makedonsk
+    mi: Maori
+    fa-IR: Persisk (Iran)
+    pt-PT: Portugisisk
+    ru: Russisk
+    sl: Slovensk
+    te: Telugu
+    ur: Urdu
+    ur-PK: Urdu (Pakistan)
+    be: Belarusisk
+    pt: Portugisisk
+    zh: Kinesisk (tradisjonell, Taiwan)
+    zh-HK: Kinesisk (tradisjonell, Taiwan)
+  poll_templates:
+    practice_proposal:
+      title: Jeg begynner å få taket på dette
+      process_name: Øvingsforslag
+      process_subtitle: Lær hvordan forslag fungerer ved å prøve et
+      process_introduction: "<p>Hjelp gruppen din å bli trygg på å bruke forslag i Loomio. Det er en trygg og enkel måte å prøve å stemme og se hvordan alt henger sammen.</p>"
+      details: "<p>Dette er en øvelse så alle kan bli trygge på hvordan forslag fungerer i Loomio.</p><p>Stem, og legg gjerne igjen en begrunnelse.</p><p>Ikke noe press, ingen faktiske konsekvenser. Det er bare en måte å utforske hvordan forslag fungerer.</p>"
+      outcome_statement: "<p>Takk for at du deltok i dette øvingsforslaget. \U0001F389</p><p>Dette var bare en mulighet til å se hvordan du stemmer og kommenterer i Loomio. Ingen faktisk beslutning blir tatt her — men forhåpentligvis hjalp dette alle å bli kjent med prosessen.</p>"
+      title_v2: Ananas hører hjemme på pizza
+      process_subtitle_v2: Prøv et forslag så du vet hvordan du stemmer
+      process_introduction_v2: "<p>En morsom måte for gruppen din å prøve å stemme i Loomio. Velg et uhøytidelig spørsmål, la folk stemme og gi en begrunnelse — ingen faktisk beslutning, bare øvelse.</p>"
+      details_v2: "<p>Dette er et øvingsforslag — ingen faktisk beslutning blir tatt her.</p><p>Prøv å stemme og gi en begrunnelse for å se hvordan forslag fungerer i Loomio.</p>"
+      outcome_statement_v2: "<p>Takk for at du prøvde et forslag. Nå vet du hvordan du stemmer i Loomio.</p>"
+      agree_meaning: Jeg er enig i dette
+      agree_prompt: Hvorfor er du enig?
+      abstain_meaning: Jeg har ingen mening om dette
+      abstain_prompt: Noen tanker?
+      disagree_meaning: Jeg er uenig i dette
+      disagree_prompt: Hvorfor er du uenig?
+    try_loomio:
+      process_name: La oss prøve Loomio
+      process_subtitle: Få gruppen til å forplikte seg til å prøve Loomio sammen
+      process_introduction: "<p>For å få mest mulig ut av Loomio må gruppen forplikte seg. Dette forslaget hjelper gruppen med å avgjøre om den vil bruke tid og krefter på å prøve Loomio ordentlig — enten ved å avtale en prøveperiode eller velge et abonnement sammen.</p>"
+      title: La oss forplikte oss til å prøve Loomio sammen
+      details: "<p>God bruk av Loomio krever innsats fra gruppen — det fungerer bare når folk møter opp og deltar.</p><p>Dette forslaget ber alle om å forplikte seg til å bruke Loomio aktivt i prøveperioden vår. Det betyr å følge med, stemme på forslag og delta i diskusjoner.</p><p>Hvis du har bekymringer rundt dette, kom med en innvending og si hva som må endres — det er det alternativet Innvending er til for.</p>"
+      outcome_statement: "<p>Del konklusjonen fra dette forslaget med gruppen — hva som ble besluttet, og hva som skjer videre.</p>"
+      consent_meaning: Jeg er villig til å prøve
+      consent_prompt: Hva gleder du deg til ved å bruke Loomio?
+      objection_meaning: Jeg har en bekymring vi må ta tak i først
+      objection_prompt: Hva må endres før du kan forplikte deg?
+    proposal:
+      process_subtitle: Legg fram et forslag for å ta en beslutning
+      process_introduction: <p>Det klassiske Loomio-forslaget hjelper deg med å ta en beslutning ved å føre en diskusjon fram til en tydelig konklusjon.</p><p>Foreslå hva som skal gjøres, og inviter folk til å svare ved å stemme Enig, Avstår eller Uenig.</p><p>Når folk stemmer, kan de gi en begrunnelse for stemmen sin. Du kan se hva alle andre mener om saken, og hvorfor.</p><p>Slik kan du bruke et forslag til å få svar fra folk, få fram ny informasjon og bygge felles forståelse - slik at gruppen kan ta en bedre og mer informert beslutning.</p><p>Forslaget og diskusjonen rundt det dokumenterer hvordan beslutningen ble tatt.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/simple_decision_process"><u>Les mer om å bruke det klassiske Loomio-forslaget i en enkel beslutningsprosess</u></a>.</p>
+      title: Godkjenn det nye merkevarekonseptet
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Hvilken beslutning må du ta?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Hva ber du folk om å gjøre?</strong></h3><p></p> <p>For at dette forslaget skal vedtas, må flertallet av medlemmene stemme Enig.</p><p>Hvis du stemmer Uenig, si hvorfor og hva som må endres for at du skal kunne stemme Enig.</p>
+      agree: Enig
+      agree_meaning: Jeg støtter forslaget
+      agree_prompt: Hva liker du ved forslaget, og hvordan vil det være til nytte for gruppen?
+      abstain: Avstår
+      abstain_meaning: Velger å ikke stemme, eller kan ikke stemme om denne beslutningen.
+      abstain_prompt: Hvorfor avstår du, eller føler at du ikke kan stemme om denne beslutningen?
+      disagree: Uenig
+      disagree_meaning: Noe i dette forslaget må endres før jeg kan støtte det.
+      disagree_prompt: Hvordan kan dette forslaget forbedres slik at du kan støtte det?
+    advice:
+      process_subtitle: Be om råd om en beslutning du må ta
+      process_introduction: <p>Be om råd om en beslutning du må ta, fra folk som blir berørt eller har fagkunnskap, slik at du kan ta en bedre beslutning for organisasjonen din.</p><ul><li><p>Råd hjelper deg med å ta en bedre beslutning for organisasjonen din.</p></li><li><p>Bygg relasjoner, skap rom for læring og få ulike innspill.&nbsp;&nbsp;</p></li><li><p>Oppmuntre til initiativ, kreativitet og mer arbeidsglede.</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Les mer om rådgivningsprosessen</u></a>.</p>
+      title: Hjelp Takashi med å kjøpe en ny datamaskin
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Hvilken beslutning må du ta?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-advice-are-you-asking-from-people-to-help-you-make-a-go"><strong>Hvilke råd ber du folk om for å kunne ta en god beslutning?</strong></h3><p></p><p>Jeg ber om innspill fra deg for å kunne ta en god beslutning for organisasjonen vår.</p>
+      agree: Enig
+      agree_meaning: Jeg har gitt råd om denne beslutningen
+      agree_prompt: Oppsummer rådene dine eller skriv en nyttig kommentar
+      abstain: Avstår
+      abstain_meaning: Jeg har ingen råd å gi
+      abstain_prompt: Har du noen kommentarer som kan være til hjelp?
+      outcome_statement: "<p>Takk for at du deltok i rådgivningsrunden min</p>"
+    consent:
+      process_subtitle: Ta en beslutning som er ‘trygg å prøve’, uten innvendinger
+      process_subtitle_v2: Gå videre med mindre noen kommer med en innvending
+      process_introduction_v2: "<p><strong>Samtykke</strong> handler om hvorvidt et forslag er trygt å prøve, ikke om det er perfekt. Forslaget vedtas så lenge ingen kommer med en begrunnet innvending. Hvis noen har en innvending, jobber gruppen med å løse den — og siden deltakerne kan endre stemmen sin når forslaget endres, blir innvendinger et verktøy for forbedring framfor en hindring.</p>"
+      process_introduction: <p>Søk samtykke til en beslutning du må ta, uten begrunnede innvendinger mot forslaget ditt, slik at du raskt kan ta en beslutning for organisasjonen din som er 'trygg å prøve'.</p><ul><li><p>Sikt mot en ‘god nok’ beslutning</p></li><li><p>Involver mange stemmer for å utvikle et forslag som kan fungere</p></li><li><p>Spør om noen har en gyldig innvending</p></li><li><p>Endre forslaget for å løse innvendinger</p></li></ul> <p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Les mer om samtykkeprosessen</a>.</p>
+      title: Ansett Chloe som designer
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Hvilken beslutning må du ta?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-of-people-in-this-proposal"><strong>Hva ber du folk om i dette forslaget?</strong></h3><p></p><p>Hvis du har en innvending, si hvorfor og foreslå en endring som gjør forslaget trygt å prøve.</p><p>Husk at vi søker samtykke til en ‘god nok’ beslutning som er 'trygg å prøve', slik at vi kan ta en god beslutning for organisasjonen vår.</p>
+      consent: Samtykke
+      consent_meaning: Forslaget er trygt å prøve
+      consent_prompt: Hva liker du med forslaget, og hvordan vil det gagne organisasjonen?
+      objection: Innvending
+      objection_meaning: Jeg har en gyldig innvending og mener forslaget vil gjøre skade
+      objection_prompt: Hva må endres i forslaget for at det skal bli 'trygt å prøve', slik at du kan støtte det?
+      details_v2: "<h3><strong>Hvilken beslutning må dere ta?</strong></h3><p></p><h3><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3><strong>Hva ber du folk om i dette forslaget?</strong></h3><p></p><p>Vi sikter ikke mot det perfekte — gi ditt samtykke hvis forslaget er godt nok og trygt å prøve. Har du en innvending, si hva som må endres for at det skal fungere.</p>"
+      outcome_statement: "<p>Takk for at du deltok i samtykkeprosessen.</p>"
+    consensus:
+      process_subtitle: Bli enige med alle som er involvert
+      process_introduction_v2: "<p><strong>Konsensus</strong> passer for beslutninger der det er viktig at alle aktivt sier seg enige. Deltakerne samarbeider om å forstå hverandres behov og forme forslaget til hele gruppen kan støtte det. Siden folk kan endre stemmen sin underveis i samtalen, legger prosessen til rette for ekte dialog fremfor en engangsbeslutning. Det krever mer tålmodighet enn andre metoder, men skaper sterkest engasjement.</p><p>Denne malen har <strong>Blokkerer</strong> som standardalternativ. Blokkering passer ikke for alle grupper — det kan være omstridt eller bli misbrukt. Hvis dere ikke bruker blokkering i beslutningsprosessen, anbefaler vi å redigere malen og fjerne alternativet.</p>"
+      process_introduction: <p>Bygg konsensus om en beslutning dere må ta, for å komme frem til enighet som ivaretar alle deltakernes behov og bekymringer.</p><ul><li><p>Diskuter og utvikle et forslag sammen</p></li><li><p>Inkluder og respekter alle involverte</p></li><li><p>Søk enighet blant de fleste&nbsp;</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/consensus_process">Les mer om konsensusprosessen</a>.</p>
+      title: Godkjenn det nye merkevarekonseptet
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Hvilken beslutning må dere ta?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>For at forslaget skal bli vedtatt, må flertallet av medlemmene stemme Enig. </p><p>Stemmer du Uenig, si hvorfor og hva som må endres for at du skal stemme Enig.</p>
+      details_v2: "<h3><strong>Hvilken beslutning må dere ta?</strong></h3><p></p><h3><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>Si hva du mener og hvorfor. Hvis du er uenig, forklar hva som må endres for at du skal støtte dette.</p>"
+      outcome_statement: "<p>Takk for at du deltok i konsensusprosessen.</p>"
+      agree: Enig
+      agree_meaning: Jeg støtter forslaget
+      agree_prompt: Hva liker du med forslaget, og hvordan vil det gagne organisasjonen?
+      abstain: Avstår
+      abstain_meaning: Denne beslutningen berører ikke meg, og jeg er fornøyd med det gruppen bestemmer
+      abstain_prompt: Hvorfor avstår du, eller føler at du ikke kan stemme over denne beslutningen?
+      disagree: Uenig
+      disagree_meaning: Noe i dette forslaget må endres før jeg kan støtte det
+      disagree_prompt: Hvordan kan forslaget forbedres slik at du kan støtte det?
+      block: Blokkerer
+      block_meaning: Jeg blokkerer dette forslaget og mener det ikke bør gjennomføres
+      block_prompt: Forklar innvendingen din mot forslaget og hvorfor det ikke bør gjennomføres
+    majority:
+      process_subtitle: Ta en beslutning med flest stemmer
+      process_introduction: "<p><strong>Flertall</strong> er den enkleste måten å ta en beslutning i en gruppe på — deltakerne stemmer Ja eller Nei, og forslaget blir vedtatt hvis mer enn halvparten stemmer Ja. Det er ingen alternativer for å avstå eller blokkere, så hver stemme teller likt.</p><p>Flertall passer godt for enkle beslutninger der dere trenger en klar konklusjon. For beslutninger der det er viktig å samarbeide om å forstå hverandre og finne felles grunnlag, vurder Samtykke eller Konsensus.</p>"
+      title: Godkjenn budsjettet for 3. kvartal
+      details: "<h3><strong>Hvilken beslutning må dere ta?</strong></h3><p></p><h3><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3><strong>Hva ber du folk om å gjøre?</strong></h3><p></p>"
+      yes_meaning: Jeg støtter dette forslaget
+      yes_prompt: Hvorfor støtter du dette forslaget?
+      no_meaning: Jeg støtter ikke dette forslaget
+      no_prompt: Hvorfor støtter du ikke dette forslaget?
+      outcome_statement: "<p>Takk for at du deltok i denne flertallsavstemningen.</p>"
+    question_round:
+      process_subtitle: Inviter til oppklarende spørsmål så folk forstår et forslag
+      process_introduction: <p>En spørsmålsrunde gir folk mulighet til å stille oppklarende spørsmål om forslaget, slik at alle forstår det før de sier hva de mener om det.</p><p>Spørsmålsrunden i Loomio er et eget forslag uten stemmealternativer. Deltakerne kan stille spørsmål innenfor tidsrommet du setter for runden.</p><p>En spørsmålsrunde brukes ofte som et trinn i samtykkeprosessen.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Les mer om samtykkeprosessen</a>.</p>
+      title: Hvilke spørsmål har du om retningslinjene for helse og sikkerhet?
+      details: <h3 id="what-are-you-proposing"><strong>Hva foreslår du?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>Dette er en spørsmålsrunde der du er invitert til å stille oppklarende spørsmål.</p> <p>Hva trenger du å vite for å forstå forslaget?</p> <p>Svar før spørsmålsrunden lukkes.</p>
+      reason_prompt: Hva trenger du å vite for å forstå forslaget?
+      outcome_statement: "<p>Takk for at du stilte spørsmål i denne runden</p>"
+    sense_check:
+      process_subtitle: Be om tilbakemeldinger, spørsmål og bekymringer
+      process_subtitle_v2: Se om du er på rett spor
+      process_introduction_v2: "<p><strong>Stemningssjekk</strong> hjelper deg å få tidlige tilbakemeldinger før du tar en beslutning. Deltakerne sier om det ser bra ut eller melder fra om bekymringer, slik at du kan justere kursen før du går videre til et formelt forslag. Det er ingen beslutning — det er en temperaturmåling.</p>"
+      process_introduction: <p>En stemningssjekk er en god måte å få tilbakemeldinger, invitere til spørsmål og avdekke bekymringer på. Den hjelper dere å avklare og forbedre et forslag før dere tar en beslutning.</p><p>En stemningssjekk viser at et forslag tar form og oppmuntrer folk til å engasjere seg. Den gir rom for å lytte til folk, forstå hva de føler og følge opp - slik at innspillene deres kan bidra til en bedre beslutning.</p> <p>Bruk stemningssjekk i en samtykkeprosess for å invitere til reaksjoner og kommentarer som forbedrer forslaget, og i en konsensusprosess for å undersøke om det er konsensus.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/simple_decision_process"><u>Les mer om å bruke stemningssjekk i en enkel beslutningsprosess</u></a><span>.</span></p>
+      title: Hva synes du om de nye merkevarekonseptene?
+      details: <h3 id="what-are-you-proposing"><strong>Hva foreslår du?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>Hva synes du om forslaget?  Legg igjen en kommentar eller foreslå en forbedring.</p><p>Denne stemningssjekken gir deg mulighet til å bidra med innspill, slik at vi kan ta en bedre beslutning.</p>
+      outcome_statement: "<p>Takk for at du deltok i stemningssjekken.</p>"
+      not_sure: Usikker
+      not_sure_meaning: Jeg har et spørsmål eller trenger mer tid
+      not_sure_prompt: Hva er uklart for deg? Hvordan kan det løses?
+      looks_good: Ser bra ut
+      looks_good_meaning: Jeg er fornøyd med hvor dette er på vei
+      looks_good_prompt: Har du kommentarer eller forslag som kan forbedre forslaget?
+      abstain: Avstår
+      abstain_meaning: Jeg har verken noe å tilføye eller noen innvending mot dette arbeidet.
+      abstain_prompt: Å avstå innebærer samtykke til retningen i forslaget. Har du en grunn til å avstå?
+      concerned: Bekymret
+      concerned_meaning: Noe må kanskje endres før jeg kan samtykke eller være enig
+      concerned_prompt: Hva bekymrer deg, og hvordan kan det løses?
+      details_v2: "<h3><strong>Hva foreslår du?</strong></h3><p></p><h3><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>Si om dette ser bra ut, kan bli bedre eller må tenkes om — og del begrunnelsen din.</p>"
+      looks_good_meaning_v2: Jeg er fornøyd med retningen
+      looks_good_prompt_v2: Hva liker du ved det?
+      could_be_better: Kan bli bedre
+      could_be_better_meaning: Jeg ser potensial, men har forslag
+      could_be_better_prompt: Hva ville du endret?
+      needs_a_rethink: Må tenkes om
+      needs_a_rethink_meaning: Jeg synes dette er feil tilnærming
+      needs_a_rethink_prompt: Hva bekymrer deg?
+    gradients_of_agreement:
+      process_subtitle: Vis støtte til et forslag på en skala fra 1 til 8
+      process_introduction: "<p>Gradert enighet lar medlemmene i en gruppe vise hvor mye de støtter et forslag på en skala, med flere nyanser enn «enig» og «uenig».</p> <p>Bruk gradert enighet i en innledende runde for å undersøke støtten til et forslag før dere går videre til en formell enighet.</p><p>Gradert enighet viser at et forslag tar form og oppmuntrer folk til å engasjere seg. Det gir rom for å lytte til folk, forstå hva de føler og følge opp - slik at innspillene deres kan bidra til en bedre beslutning.</p>"
+      title: Hva synes du om det nye verdigrunnlaget?
+      details: <h3 id="what-are-you-proposing"><strong>Hva foreslår du?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>Hva synes du om forslaget?  Vis støtten din på skalaen nedenfor og legg igjen en kommentar eller foreslå en forbedring.</p><p>Denne avstemningen med gradert enighet undersøker støtten til forslaget og gir deg mulighet til å komme med innspill før vi går videre til en formell enighet.</p>
+      whole_hearted_endorsement: Full støtte
+      whole_hearted_endorsement_meaning: Jeg liker det veldig godt
+      whole_hearted_endorsement_prompt: Hva liker du ved det?
+      agreement_with_minor_contention: Enig med små forbehold
+      agreement_with_minor_contention_meaning: Ikke perfekt, men godt nok
+      agreement_with_minor_contention_prompt: Hva bekymrer deg?
+      support_with_reservations: Støtter med forbehold
+      support_with_reservations_meaning: Jeg kan leve med det
+      support_with_reservations_prompt: Hvilke forbehold har du?
+      abstain_meaning: Denne saken berører ikke meg
+      abstain_prompt: Har du noe du vil legge til?
+      more_discussion_needed: Trenger mer diskusjon
+      more_discussion_needed_meaning: Jeg forstår ikke saken godt nok ennå
+      more_discussion_needed_prompt: Hva forstår du ikke?
+      don_t_like_but_will_support: Liker det ikke, men vil støtte
+      don_t_like_but_will_support_meaning: Det er ikke så bra, men jeg vil ikke holde igjen gruppen
+      don_t_like_but_will_support_prompt: Hva vil du ha forbedret?
+      serious_disagreement: Sterkt uenig
+      serious_disagreement_meaning: Jeg er ikke med på dette - ikke regn med meg
+      serious_disagreement_prompt: Hva er du uenig i?
+      veto: Veto
+      veto_meaning: Jeg blokkerer dette forslaget
+      veto_prompt: Hvorfor blokkerer du forslaget? Hva må endres for at du skal støtte det?
+    simple_poll:
+      process_subtitle: Finn det mest populære alternativet
+      process_subtitle_v2: Mål popularitet med en avstemning med ett eller flere valg
+      process_introduction: <p>Finn det mest populære alternativet eller alternativene med en avstemning med ett eller flere valg.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#simple-poll">Les mer om enkel avstemning</a>.</p>
+      process_introduction_v2: <p><strong>Valg</strong> hjelper deg å finne det mest populære alternativet. Deltakerne velger fra en liste — du kan bestemme om de skal velge ett eller flere alternativer.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Les mer om Valg</a>.</p>
+      title: Hva bør vi legge vekt på i strategien vår?
+      details: <h3 id="what-is-this-poll-about"><strong>Hva handler denne avstemningen om?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>Velg alternativet eller alternativene du foretrekker.</p>
+    score_poll:
+      process_subtitle: Mål graden av støtte til hvert alternativ
+      process_subtitle_v2: Mål graden av støtte til hvert alternativ
+      process_subtitle_v3: Be velgerne vurdere hvor mye de støtter hvert alternativ
+      process_introduction: <p>Bruk poengavstemning når du vil kartlegge folks ønsker, preferanser eller interesse for hvert alternativ.</p><p><span>Deltakerne blir bedt om å vurdere hvert alternativ og gi poeng ved å flytte en glidebryter langs en skala.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Les mer om poengavstemning</a>.</p>
+      process_introduction_v2: <p><strong>Poeng</strong> lar deg måle gruppens støtte til hvert alternativ. Deltakerne vurderer hvert alternativ ved å gi poeng med en glidebryter, slik at du kan se både hva folk foretrekker og hvor mye.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#score-poll">Les mer om poengavstemning</a>.</p>
+      title: Vurdere hvordan beslutninger tas i organisasjonen vår
+      details: <h3 id="what-is-this-poll-about"><strong>Hva handler denne avstemningen om?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>Velg alternativet eller alternativene du foretrekker.</p>
+    dot_vote:
+      process_subtitle: Fordel et antall poeng for å vise prioriteringer
+      process_subtitle_v2: Vis prioriteringer når noe må velges bort
+      process_subtitle_v3: Vis prioriteringer når noe må velges bort. Også kjent som prikkavstemning.
+      process_introduction: <p>Prikkavstemning kan brukes til å fordele en begrenset ressurs mellom flere alternativer. Den går lenger enn en enkel avstemning ved å hjelpe deltakerne å forstå at de må begrense valgene sine.</p><p>Hver deltaker får et antall poeng å fordele.</p><p>Deltakerne kan gi alle poengene til ett alternativ eller fordele dem på flere alternativer.</p><p>Deltakerne kan ikke bruke flere poeng enn de har, så de må tenke nøye gjennom hvordan de fordeler dem.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#dot-vote">Les mer om prikkavstemning</a>.</p>
+      process_introduction_v2: <p><strong>Fordeling</strong> hjelper deg å forstå gruppens prioriteringer når noe må velges bort. Hver deltaker får et antall poeng å fordele på alternativene — de kan satse alt på ett alternativ eller fordele poengene på flere. Fordi antallet er begrenset, viser hvert poeng en tydelig prioritering.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#dot-vote">Les mer om Fordeling</a>.</p>
+      title: Velge temaer for konferansen vår
+      details: <h3 id="what-is-this-poll-about"><strong>Hva handler denne avstemningen om?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>I denne avstemningen har du et antall poeng å fordele på alternativene du foretrekker. Du kan gi alle poengene til ett alternativ eller fordele dem på flere.</p>
+    ranked_choice:
+      process_subtitle: Se hvilke alternativer som foretrekkes i hvilken rekkefølge
+      process_subtitle_v2: Finn gruppens foretrukne rekkefølge
+      process_subtitle_v3: Ranger alternativene fra mest til minst foretrukket
+      process_introduction: <p>Rangering er nyttig når du har mange alternativer eller holder et valg.</p><p>Velgerne drar og slipper alternativene i ønsket rekkefølge.</p><p>Resultatet vises i rangert rekkefølge.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Les mer om rangering</a>.</p>
+      process_introduction_v2: <p><strong>Rangering</strong> viser gruppens foretrukne rekkefølge. Deltakerne drar og slipper alternativene fra mest til minst foretrukket, og resultatet viser den samlede rangeringen.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Les mer om Rangering</a>.</p>
+      title: Velg styremedlemmer
+      details: <h3 id="what-is-this-poll-about"><strong>Hva handler avstemningen om?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>Stem ved å rangere alternativene i den rekkefølgen du foretrekker.  Alternativet som kommer først i resultatet, vinner.</p>
+    stv:
+      process_subtitle: Velg flere vinnere forholdsmessig
+      process_introduction: <p>STV (enkelt overførbar stemme) er en metode for forholdstallsvalg med flere vinnere. Velgerne rangerer kandidatene i ønsket rekkefølge. Kandidater som når en stemmekvote, blir valgt, og overskuddsstemmer eller stemmer på eliminerte kandidater overføres til neste foretrukne kandidat.</p><p>Angi antall plasser, opptellingsmetode (skotsk eller Meek) og kvotetype (Droop eller Hare). Resultatet viser hvordan stemmene ble overført i hver runde.</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">Les mer om STV-valg</a>.</p>
+      title: Velg komitémedlemmer
+      details: <h3 id="what-is-this-election-about"><strong>Hva handler valget om?</strong></h3><p></p><h3 id="how-many-seats"><strong>Hvor mange plasser skal fylles?</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>Hvem er kandidatene?</strong></h3><p></p><p>Stem ved å dra kandidatene i ønsket rekkefølge. Nummer 1 er kandidaten du foretrekker mest. Du kan rangere så mange eller så få kandidater du vil.</p>
+    time_poll:
+      process_subtitle: Finn det beste tidspunktet for et møte
+      process_subtitle_v2: Finn ut når folk er ledige
+      process_introduction: <p>Finn raskt det beste tidspunktet for møtet eller arrangementet ditt. Legg til tittel, detaljer og alternativer for dato og tid i din tidssone. Deltakerne ser tidene i sin egen tidssone.</p><p>Når tidsavstemningen lukkes, legg inn konklusjonen med det beste tidspunktet og praktisk møteinformasjon. Loomio sender konklusjonen på e-post med en kalenderinvitasjon, så deltakerne kan legge møtet i kalenderen sin.</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">Les mer om tidsavstemning</a>.</p>
+      process_introduction_v2: <p><strong>Tidsavstemning</strong> hjelper deg å finne ut når folk er ledige. Legg til tidspunktene du foreslår, så ser deltakerne dem i sin egen tidssone. Når avstemningen lukkes, legg inn konklusjonen, så sender Loomio alle en kalenderinvitasjon.</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">Les mer om tidsavstemning</a>.</p>
+      title: La oss finne en dato for neste møte
+      details: "<p><strong>Hva slags møte eller arrangement er dette?</strong></p><p></p><p><strong>Hvorfor er dette viktig?</strong></p><p></p><p><strong>Hva ber du folk om å gjøre?</strong></p><p></p><p><span>Marker tidene du er ledig med det grønne 'tommel opp'-ikonet, eller la det røde 'tommel ned'-ikonet stå når du ikke er ledig. </span></p><p><span>Bruk 'tommel til siden'-ikonet for å si at du kan 'om nødvendig'.</span></p>"
+      reason_prompt: Kan du si noe som hjelper arrangøren å finne et passende tidspunkt?
+    opt_in:
+      process_subtitle: Finn frivillige eller be om deltakere
+      process_introduction: '<p>Bruk påmelding for å invitere folk til et team, en komité eller arbeidsgruppe, eller til å delta på et arrangement.&nbsp;&nbsp;</p><p>‘Påmelding’ har to stemmealternativer: Godta eller Avslå.&nbsp;</p><p>Du kan angi hvor mange du trenger, for eksempel 3 personer til arbeidsgruppen din.</p> <p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#opt-in">Les mer om påmelding</a>.</p> '
+      title: Arbeidsgruppe for å utforme vår nye bærekraftspolicy
+      details: "<p><strong>Hvilket team, hvilken arbeidsgruppe eller hvilket arrangement inviterer du folk til?</strong></p><p></p><p><strong>Hvorfor er dette viktig?</strong></p><p></p><p><strong>Hva ber du folk om å gjøre?</strong></p><p></p><p>Velg 'Godta' for å delta</p>"
+      accept_meaning: Jeg vil delta
+      accept_prompt: Hvorfor melder du deg frivillig til dette?
+      decline_meaning: Jeg kan ikke delta
+      decline_prompt: Er det noe du vil si?
+  discussion_templates:
+    practice_thread:
+      process_name: Øvingsdiskusjon
+      process_subtitle: Ønsk folk velkommen til gruppen og øv på å bruke Loomio
+      process_introduction: "<p>Ønsk nye medlemmer velkommen og oppmuntre dem til å delta fra starten. Be folk presentere seg og utforsk funksjonene i Loomio sammen.</p>"
+      title: "\U0001F44B Velkommen! Si hei og prøv deg fram"
+      description: "<p>Velkommen til Loomio-gruppen vår — hyggelig å ha deg her!</p><p>I denne tråden kan du:</p><ul>\n<li><p>Presentere deg for gruppen</p></li>\n<li><p>Prøve noen av funksjonene i Loomio - for eksempel: prøv å bruke reaksjoner \U0001F44D</p></li>\n<li><p>Stille spørsmål du har nå</p></li>\n</ul><p>Hvis du er usikker på hva du skal si, holder det med et hei \U0001F642</p>"
+      process_subtitle_v2: Ønsk folk velkommen og bli trygge på å bruke Loomio sammen
+      process_introduction_v2: "<p>En velkomsttråd for nye grupper. Folk presenterer seg, prøver funksjoner som kommentarer og reaksjoner, og gjennomfører sitt første forslag.</p>"
+      title_v2: Velkommen! Presenter deg og prøv deg fram
+      description_v2: "<p>Velkommen til gruppen! Her kan du si hei, stille spørsmål, prøve deg fram og bli trygg på å bruke Loomio.</p><p>Skriv en kommentar, bruk en reaksjon eller start et av forslagene nedenfor.</p><p>Hvis du er usikker på hva du skal si, holder det med et hei! Eller prøv et av stemmeverktøyene nedenfor.</p>"
+    blank:
+      process_name: Tom mal
+      process_subtitle: Start en ny diskusjon om et valgfritt tema
+      process_introduction: "<p>Start en diskusjon i gruppen din om et tema du velger selv.</p> <p>Som standard blir alle i gruppen varslet når du starter diskusjonen. Du kan endre dette i 'inviter'-feltet nedenfor.</p>"
+    discuss_a_topic:
+      title_placeholder: Hvilket tema vil du diskutere?
+      process_name: Diskuter et tema
+      process_subtitle: Start en diskusjon med gruppen din
+      process_introduction: "<p>Er det en sak, et problem eller en mulighet du vil ta opp med gruppen din?</p><p>Presenter temaet, lenk til bakgrunnsinformasjon og be om kommentarer, ideer og hjelp.</p><p>Inviter folk til å delta med tanker og relevant informasjon. Bruk @omtale for å få oppmerksomheten til bestemte personer.</p><p>Oppdater trådens kontekst underveis i diskusjonen for å hjelpe den fram mot en konklusjon.</p><p>Ikke vent til du har all informasjonen før du starter en tråd. Bruk heller tråden til å invitere folk til å utforske temaet og finne en løsning sammen med deg.</p>"
+      description: <h3 id="introduce-and-describe-the-topic">Presenter og beskriv temaet</h3><p></p><h3 id="why-is-this-important">Hvorfor er dette viktig?</h3><p></p><h3 id="how-would-you-like-people-to-respond">Hvordan vil du at folk skal svare?</h3><p></p>
+    onboarding_to_loomio:
+      title: Bruk av Loomio i gruppen vår
+      process_name: La oss prøve Loomio sammen
+      process_subtitle: En tråd der nye Loomio-brukere kan øve på å skrive kommentarer og stemme.
+      process_introduction: "<p>Introduser Loomio for folk.</p><p>En enkel presentasjonstråd og et øvingsforslag er en god måte å prøve Loomio på</p>"
+      description: <h3 id="why-are-you-interested-in-using-loomio">Hvorfor vil dere bruke Loomio?</h3><p>Vi vil bruke Loomio for å involvere folk i beslutninger om organisasjonen vår.</p><h3 id="what-are-you-asking-people-to-do">Hva ber du folk om å gjøre?</h3><p>Jeg vil gjerne høre hva du tenker! Skriv en kommentar nedenfor og stem på forslaget.</p><p>Du kan svare på en kommentar ved å klikke på svarikonet nederst til høyre i kommentaren.</p><p>Bruk @omtale for å varsle folk.</p>
+      onboarding: Innføring
+    consent_process:
+      title_placeholder: Utvikle retningslinjer for helse og sikkerhet
+      process_name: Samtykkeprosess
+      process_subtitle: Ta en beslutning som er «trygg å prøve», uten innvendinger.
+      process_introduction: '<p>Søk samtykke til en beslutning du må ta, uten vesentlige innvendinger mot forslaget ditt, slik at du raskt kan ta en beslutning som er ''trygg å prøve'' nå.</p><p>Vanlige roller:</p><ul><li><p>Forslagsstiller: Personen som tar opp en sak som krever en beslutning.</p></li><li><p>Prosessleder: En som kan hjelpe forslagsstilleren med å gjøre jobben effektivt.</p></li></ul><p>Vanlige steg i prosessen:</p><p>Steg 1. Presenter et forslag i en Loomio-tråd.</p><p>Steg 2. Led en runde med spørsmål, reaksjoner og kommentarer for å forbedre forslaget med en stemningssjekk.</p><p>Steg 3. Endre forslaget ut fra innspill og kommentarer.</p><p>Steg 4. Spør om noen har en vesentlig innvending mot det endrede forslaget med et samtykkeforslag.</p><p>Steg 5. Ta hensyn til begrunnede innvendinger og lag en endret versjon av forslaget som alle samtykker til at er «trygg å prøve». Skriv konklusjonen når dere er ferdige.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/consent_process">Les mer: Samtykkeprosess.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Hvilken beslutning må du ta?</h3><h3 id=""></h3><h3 id="why-is-this-important-and-what-impact-does-it-have">Hvorfor er dette viktig, og hvilke følger får det?</h3><p></p><h3 id="what-information-do-people-need-for-context">Hvilken informasjon trenger folk for å forstå konteksten?</h3><p></p><h3 id="who-is-the-facilitator-for-this-process">Hvem leder denne prosessen?</h3><p></p>
+      consent: Samtykke
+    advice_process:
+      title_placeholder: Søke råd om kjøp av ny datamaskin
+      process_name: Rådgivningsprosess
+      process_subtitle: Søk råd om en beslutning du må ta.
+      process_introduction: '<p>Ta en beslutning med råd fra folk som blir berørt eller har fagkunnskap, slik at du kan ta en bedre beslutning for organisasjonen din.</p><p>Vanlige roller:</p><ul><li><p>Prosessleder: Personen som tar beslutningen, eller en annen du ber om å lede prosessen.</p></li><li><p>Rådgivere: Folk du inviterer som blir berørt eller har fagkunnskap.</p></li></ul><p>Vanlige steg i prosessen:</p><p>Steg 1. Be om innspill for å få frem ulike syn før du foreslår tiltak.</p><p>Steg 2. Legg frem et forslag og søk råd - bruk et rådgivningsforslag.</p><p>Steg 3. Ta hensyn til rådene du har fått, ta en beslutning og informer dem som har gitt råd - skriv en konklusjon.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/advice_process">Les mer: Rådgivningsprosess.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Hvilken beslutning må du ta?</h3><p></p><h3 id="why-is-this-important-and-what-impact-does-it-have">Hvorfor er dette viktig, og hvilke følger får det?</h3><p></p><h3 id="what-advice-are-you-asking-to-help-you-make-a-good-decision">Hvilke råd trenger du for å ta en god beslutning?</h3><p></p><h3 id="who-is-the-facilitator-for-this-process">Hvem leder denne prosessen?</h3><p></p>
+      advice: Råd
+    pass_a_resolution:
+      title_placeholder: Vedtak om å godkjenne strategien
+      process_name: Fatt et vedtak
+      process_subtitle: Presenter vedtaksforslaget med kontekst og bakgrunnsinformasjon, svar på spørsmål og legg det frem til avstemning.
+      process_introduction: <p>Robert’s Rules er et sett med møte- og etikkregler som hjelper grupper å holde ryddige møter der flertallet bestemmer og mindretallet blir hørt. <a target="_blank" rel="noopener noreferrer nofollow" href="https://www.boardeffect.com/blog/roberts-rules-of-order-cheat-sheet/">https://www.boardeffect.com/blog/roberts-rules-of-order-cheat-sheet/</a> Et medlem fremmer et forslag om et tiltak eller en beslutning ved å si «Jeg foreslår å …». Et annet medlem må støtte forslaget ved å si «Jeg støtter forslaget.» Når noen har støttet forslaget, stemmer gruppen over det. Det vedtas med flertall eller kvorum, avhengig av reglene i vedtektene.</p>
+      description: "<p><strong>Skriv vedtaksforslaget</strong></p><p></p><p><strong>Beskriv kontekst og bakgrunn kort</strong></p><p></p><p><strong>Inviter medlemmer til å stille spørsmål, kommentere og dele informasjon for å bygge felles forståelse</strong></p><p></p>"
+      resolution: Vedtak
+    decision_by_consensus:
+      title_placeholder: Revidere organisasjonens vedtekter
+      process_name: Beslutning ved konsensus
+      process_subtitle: Bli enige med alle involverte.
+      process_introduction: '<p>Bygg konsensus om en beslutning dere må ta sammen, slik at dere blir enige om noe som ivaretar alle deltakernes behov og bekymringer.</p><p>Vanlige roller:</p><ul><li><p>Velg en prosessleder.&nbsp; (I styremøter er dette vanligvis styrelederen.)</p></li><li><p>Et kvorum eller kvalifisert flertall av medlemmene må delta, slik organisasjonens vedtekter krever.</p></li></ul><p>Vanlige steg i prosessen:</p><p>Steg 1. Gi rom for åpen diskusjon om en sak eller en foreslått beslutning.</p><p>Steg 2. Sjekk om det er konsensus, og få frem innvendinger med en stemningssjekk.&nbsp;</p><p>Steg 3. Avklar uklarheter, be om konstruktive endringer og juster forslaget.</p><p>Steg 4. Sjekk om det er enighet eller gjenværende innvendinger med et konsensusforslag.</p><p>Steg 5. Dokumenter beslutningen med en konklusjon og i organisasjonens offisielle møteprotokoll.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/consensus_process">Les mer: Konsensusprosess.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Hvilken beslutning må du ta?</h3><p></p><h3 id="why-is-this-important-and-what-impact-does-it-have">Hvorfor er dette viktig, og hvilke følger får det?</h3><p></p><h3 id="what-information-do-people-need-for-context">Hvilken informasjon trenger folk for å forstå konteksten?</h3><p></p><h3 id="who-is-the-facilitator">Hvem leder prosessen?</h3><p></p><h3 id="what-conditions-need-to-be-met-for-a-decision">Hvilke vilkår må være oppfylt for å ta en beslutning?</h3><h3 id=""></h3>
+      consensus: Konsensus
+    share_links_and_info:
+      title_placeholder: Del lenker og info
+      process_name: Del lenker og info
+      process_subtitle: Del info, lenker og rapporter for kommentarer og diskusjon.
+      process_introduction: "<p>Bruk en tråd som en 'vegg' eller 'oppslagstavle' der gruppen kan dele informasjon, nyheter og ideer med hverandre.</p><p>Oppfordre folk til å bruke formateringsverktøyene <strong>Sett inn lenke</strong> og <strong>Bygg inn video</strong> for å gi gruppen tilgang til info i Loomio. Bruk en <strong>Overskrift</strong> i en kommentar for å legge den til i trådens tidslinje, så den er lett å finne.</p><p><strong>Fest</strong> tråden så den blir liggende øverst, og oppfordre til <strong>Reaksjoner</strong> for å holde den aktiv og vise folk at du har sett det de delte.</p><p>Standardvisningen for denne tråden er <strong>Nyeste</strong>, slik at de nyeste kommentarene vises øverst i tråden.</p>"
+      description: <p>Bruk denne tråden til å dele info, beskjeder og annet du vil dele - et sted der du kan se hva som skjer og engasjere deg.</p><p data-text-align="start">Del arrangementer, rapporter, podkaster og annen interessant info på nettet.</p><p data-text-align="start">Bruk formateringsverktøyene <strong>Sett inn lenke</strong> og <strong>Bygg inn video</strong> for å gi folk tilgang til info i Loomio.</p>
+      information: Informasjon
+    prepare_for_a_meeting:
+      title_placeholder: Forberede neste møte
+      process_name: Forbered et møte
+      process_subtitle: Lag en saksliste, del styrepapirer og ordne praktiske saker, slik at alle er oppdatert, kjenner konteksten og er forberedt.
+      description: <p><strong>Møtets tema</strong></p><p></p><p data-text-align="start"><strong>Utkast til saksliste</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Oppgaver fra forrige møte</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Hvordan bør deltakerne forberede seg til møtet?</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Liste over dokumenter til møtet</strong></p><p data-text-align="start"></p>
+      process_introduction: <p>Planlegg et effektivt møte ved å involvere folk fra starten, samle dere om de viktigste temaene og bruke den verdifulle tiden sammen bedre.</p> <p>Bruk en tråd som samlingssted for møtet for å avklare formålet, sette dagsorden, finne en passende dato, dele viktige dokumenter og rapporter, starte diskusjoner om sakene og følge opp med oppgaver og referat.</p><p>Dette hjelper alle å forberede seg til møtet ved å lese materialet og tenke gjennom diskusjonstemaene og beslutningene som skal tas. Da er det mer sannsynlig at medlemmene møter forberedt og kjenner bakgrunnen.</p> <p>Les mer om <a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/board_processes/meeting"><u>Forberedelser til et møte</u></a> i Loomios veiledning for god styring.</p>
+      meeting: Møte
+    build_a_policy:
+      title_placeholder: Revidere retningslinjene våre for ansettelser
+      process_name: Lag retningslinjer
+      process_subtitle: Samarbeid med teamet ditt om å lage og bli enige om retningslinjer eller rutiner.
+      process_introduction: "<p><span>Tråden er samlingsstedet for diskusjon om retningslinjene, der dere kan bli enige om krav og prinsipper og dele dokumentutkast for kommentarer.</span></p><p><span>Bruk malen til å utvikle retningslinjer med en liten gruppe, eller la hele organisasjonen følge arbeidet og kommentere nye versjoner av dokumentet.</span></p><p><span>Bruk et forslag med stemningssjekk for å varsle gruppemedlemmene om at et dokumentutkast er klart for gjennomgang, og be folk lese dokumentet og komme med kommentarer eller spørsmål.</span></p><p><span>Når et 'endelig' utkast er klart, opprett et forslag med samtykke eller konsensus for å godkjenne dokumentet.</span></p>"
+      description: "<p><strong><span>Hvilke retningslinjer eller hvilket dokument trenger dere å lage?</span></strong></p><p></p><p><strong><span>Hvorfor er dette viktig?</span></strong></p><p></p><p><strong><span>Hva ber du folk om å gjøre?</span></strong></p><p></p>"
+      policy: Retningslinjer
+    elect_a_governance_position:
+      title_placeholder: Nominasjon og valg til rådet
+      process_name: Velg noen til et styringsverv
+      process_subtitle: Nominer og velg noen til et verv i et råd, en komité eller et styre.
+      process_introduction: "<p>Presenter vervet og kravene for å hjelpe medlemmene å vurdere kandidater.</p><p>Be om nominasjoner med en påmeldingsavstemning. Be de nominerte dele et bilde av seg selv sammen med en kort presentasjon og referanser. Bygg inn en videohilsen fra kandidaten, slik at medlemmene kan se og høre kandidaten direkte.</p><p>Når du er klar til å velge en kandidat, bruk et forslag med samtykke.</p><p>Hvis du har flere kandidater til et verv, bruk et forslag med rangering der velgerne kan rangere kandidatene etter hvem de foretrekker.</p>"
+      description: '<h3 id="what-position-do-you-need-to-fill">Hvilket verv trenger dere å fylle?</h3><p></p><h3 id="why-is-this-important">Hvorfor er dette viktig?</h3><p></p><h3 id="what-qualifications-skills-and-experiences-make-a-good-cand">Hvilke kvalifikasjoner, ferdigheter og erfaringer kjennetegner en god kandidat?</h3><p></p><h3 id="what-is-the-election-process">Hvordan foregår valget?</h3><p>Trinn 1: Nominasjoner - vi ber om forslag til egnede kandidater.</p><p>Trinn 2: Presenter kandidatene - ta med et bilde, en kort presentasjon og en referanse for hver kandidat.</p><p>Trinn 3: Valg - stem for å velge en kandidat til vervet.</p>'
+      election: Valg
+    funding_decision:
+      title_placeholder: Søknad om finansiering av robotturneen
+      process_name: Beslutning om finansiering
+      process_subtitle: Behandle en søknad om tilskudd, lån eller investering og ta en beslutning om finansiering.
+      process_introduction: "<p>Presenter en søknad om finansiering, og legg ved dokumenter og annet relevant materiale.</p><p>Oppsummer søknaden i trådens kontekst.</p><p>Inviter dem som har myndighet til det, til å gå gjennom søknaden og stille spørsmål. Sett av nok tid til diskusjon.</p><p>Opprett et forslag med konsensus for å godkjenne finansieringen.</p><p>Hvis noen er uenige, be om en begrunnelse - det kan for eksempel være behov for mer informasjon. Be den som er uenig, om å endre stemmen sin når saken er avklart.</p><p>Når dere har tatt en klar beslutning om søknaden, skriv en konklusjon for å dokumentere beslutningen.</p>"
+      description: <h3 id="introduce-and-summarize-the-funding-application">Presenter og oppsummer søknaden om finansiering</h3><p></p><h3 id="how-does-this-application-fit-with-funding-criteria">Hvordan oppfyller søknaden kriteriene for finansiering?</h3><p></p><h3 id="who-is-authorized-to-approve-this-funding-decision">Hvem har myndighet til å godkjenne denne beslutningen om finansiering?</h3><p></p><h3 id="invite-questions-from-decision-makers-to-process-the-applica">Be beslutningstakerne stille spørsmål for å behandle søknaden</h3><p></p>
+      funding: Finansiering
+    approve_a_document:
+      title_placeholder: Utvikle merkevarestrategien vår
+      process_name: Godkjenn et dokument
+      process_subtitle: Presenter, diskuter og utvikle et viktig dokument, retningslinjer eller en avtale.
+      process_introduction: "<p>Presenter dokumentet sammen med relevant bakgrunnsinformasjon. Oppgi formålet med dokumentet for å holde fokus.</p><p>Be folk bidra med informasjon og fagkunnskap, og bruk dette til å forme dokumentet. Anerkjenn og vurder tilbakemeldinger og bidrag.</p><p>Samle bidragene i et første utkast, og bearbeid dokumentet videre til det er klart for godkjenning.</p><p>Bruk en stemningssjekk for å hente inn meninger og avklare eventuelle problemer med utkastet.</p><p>Når tilbakemeldingene er vurdert og innarbeidet i dokumentet, gå videre til godkjenning eller enighet med et forslag med samtykke eller konsensus.</p><p>Tråden gir en tydelig oversikt over arbeidet med dokumentet og beslutningene som er tatt.</p>"
+      description: <h3 id="what-is-the-purpose-of-the-document">Hva er formålet med dokumentet?</h3><p></p><h3 id="why-is-this-important">Hvorfor er dette viktig?</h3><p></p><h3 id="what-are-you-asking-people-to-do">Hva ber du folk om å gjøre?</h3><p></p>
+      document: Dokument
+  explore:
+    header: Utforsk offentlige grupper
+  activerecord:
+    errors:
+      messages:
+        blank: kan ikke være tom
+        invalid: er ikke en gyldig verdi
+  unauthorized:
+    manage:
+      all: Du har ikke tillatelse til å %{action} %{subject}.
+    add_guests:
+      all: Du må oppgradere Loomio-abonnementet ditt for å legge til gjester. Du kan også invitere dem som medlemmer i gruppen din.
+  errors:
+    attachments_admin_only: Bare trådadminer og gruppeadminer kan legge til vedlegg i denne tråden
+    item_you_are_replying_to_deleted: Det du svarer på, er slettet
+    invitation_rate_limit_reached_contact_support: Grensen for invitasjoner er nådd. Kontakt brukerstøtte.
+    subscription_thread_limit_reached: Denne organisasjonen har nådd grensen for antall tråder. Oppgrader for å fortsette å bruke Loomio.
+    new_account_trial_group_limit: Nye kontoer er begrenset til én gruppe. Kontakt brukerstøtte hvis du trenger flere.
+    clear_cache: Et innlastingsproblem ble oppdaget. Hold inne Shift og trykk på Last inn på nytt, eller tøm nettleserens hurtigbuffer.
+    direct_thread_anonymous_poll: En tråd med en anonym avstemning kan ikke gjøres om til en direktetråd
+    '400':
+      title: Ugyldig forespørsel
+      body: Beklager, vi kunne ikke forstå forespørselen
+    '401':
+      title: Ingen tilgang
+      body: Du har ikke tilgang til denne siden. Du må kanskje logge inn.
+    '403':
+      title: Tilgang nektet
+      body: Du har ikke tilgang til denne siden. Du må kanskje logge inn.
+    '404':
+      title: Ikke funnet
+      body: Det du ba om, ble ikke funnet. Dette kan skje hvis en diskusjon eller avstemning er slettet.
+    '410':
+      title: Fjernet
+      body: Denne siden finnes ikke lenger
+    '417':
+      title: Nettleseren støttes ikke
+      body: <a href="https://browser-update.org/update.html?force_outdated=true">Oppdater nettleseren din</a> for å bruke Loomio
+    '422':
+      title: Kan ikke behandle forespørselen
+      body: Endringen du ønsket, ble avvist. Kanskje du prøvde å endre noe du ikke hadde tilgang til.
+    '429':
+      title: For mange forespørsler
+      body: Beklager, du har overskredet grensen for antall forespørsler per minutt for denne handlingen. Vent litt og prøv igjen.
+    '500':
+      title: Intern serverfeil
+      body: Beklager, noe gikk galt. Vi har fått beskjed om problemet og skal se på det snart.
+    noscript: Loomio trenger javascript for å fungere! Aktiver javascript i nettleseren din for å fortsette
+    return_home: Til forsiden
+    not_found: 404 fil ikke funnet.
+    messages:
+      email: ikke en gyldig e-postadresse
+      spoofed_media_type: Innholdet i filen stemmer ikke med filnavnet
+      pwned_password: Dette passordet har tidligere vært med i en datalekkasje og bør aldri brukes
+  group:
+    error:
+      handle_must_begin_with_parent_handle: Må begynne med %{parent_handle}-
+      handle_must_be_url_friendly: Bruk bare små bokstaver (a-z), tall (0-9) og bindestreker (-)
+      no_public_trials: Oppgrader fra prøveperioden for å endre gruppens personverninnstilling
+    stats:
+      group_stats: Gruppestatistikk
+      org_stats: Organisasjonsstatistikk (inkludert undergrupper)
+      visits: Besøk
+      members: Medlemmer
+      subgroups: Undergrupper
+      threads: Tråder
+      polls: Avstemninger
+      votes: Stemmer
+      comments: Kommentarer
+      general: Generelt
+      poll_types:
+        proposal: Forslag
+        count: Opptelling
+        choose: Valg
+        allocate: Fordeling
+        score: Poeng
+        rank: Rangering
+        time: Tidsavstemning
+  user:
+    deleted_user: Slettet bruker
+    placeholder_name: Invitert bruker (%{hostname})
+    error:
+      sign_in_required_html: |
+        Du må være logget inn for å fortsette.
+        <a href="/dashboard" target="_blank">Logg inn</a> og last siden på nytt for å fortsette.
+      bad_login: Beklager, passordet stemmer ikke med det vi har lagret
+      username_must_be_alphanumeric: Brukernavn kan bare inneholde små bokstaver og tall
+      username_must_use_valid_characters: Brukernavn kan bare inneholde små bokstaver, tall, understreker og bindestreker inne i navnet
+  poll:
+    error:
+      cannot_add_options: Kan ikke legge til alternativer i denne avstemningen
+      cannot_remove_options: Kan ikke fjerne alternativer fra denne avstemningen
+      must_have_options: Må ha minst ett alternativ
+      must_be_in_the_future: Må være i fremtiden
+      templates_cannot_close: Maler kan ikke lukkes
+      opening_at_before_closing_at: Startdato må være før sluttdato
+      poll_options_dont_match: En feil i Loomio hindret at stemmen din ble lagret. Vi jobber med å rette feilen. Last siden på nytt og prøv igjen.
+    export:
+      title: Tittel
+      author: Forfatter
+      email: E-post
+      user_id: Bruker-ID
+      created_at: Opprettet
+      closing_at: Lukkes
+      closed_at: Lukket
+      is_latest: Er nyeste
+      engagement: Engasjement
+      stances: Stemmer
+      participants: Deltakere
+      details: Detaljer
+      group_name: Gruppenavn
+      discussion_title: Trådtittel
+      outcome_author: Konklusjonens forfatter
+      outcome_created_at: Konklusjon opprettet
+      outcome_statement: Konklusjonstekst
+      poll_url: Avstemningens URL
+      reason: Begrunnelse
+      participant: Deltaker
+      also_available: Også tilgjengelig i
+      total: Totalt
+    waiting_for_votes_from: Venter på stemmer fra
+  stance:
+    error:
+      too_short: Velg et alternativ
+  invitation:
+    invitation_cancelled: Beklager, denne invitasjonen er trukket tilbake av en gruppeadministrator. Be gruppen din om en ny invitasjon.
+    invitation_already_used: Denne invitasjonen er allerede brukt. Logg inn på loomio direkte for å gå til gruppen din.
+  subscriptions:
+    active: Aktiv
+    inactive: Inaktiv
+  base_mailer:
+    via_loomio: "%{name} (via %{site_name})"
+  event_mailer:
+    notification_reason:
+      group_subscribed: Du fikk dette fordi du abonnerer på all aktivitet i gruppen.
+      discussion_subscribed: Du fikk dette fordi du abonnerer på diskusjonen.
+      thread_subscribed: Du fikk dette fordi du abonnerer på tråden.
+      poll_subscribed: Du fikk dette fordi du abonnerer på avstemningen.
+      group_mentioned: Du fikk dette fordi gruppen ble @omtalt.
+      user_mentioned: Du fikk dette fordi du ble @omtalt.
+      notified: Du fikk dette fordi forfatteren varslet deg.
+    received_email:
+      explaination_html: |
+        <p>Du får denne e-posten fordi du er admin for Loomio-gruppen: %{group}.</p>
+        <p>Gruppen har fått en e-post fra en ukjent e-postadresse.</p>
+        <p>Hvis meldingen er fra et medlem i gruppen, se gjennom e-posten og velg medlemmet.</p>
+        <p>Hvis meldingen er uønsket, kan du blokkere flere e-poster fra den adressen.</p>
+  user_mailer:
+    group_export_ready:
+      subject: Eksport av gruppedata for %{group_name}
+      body_html: Last ned gruppedataene dine <a href="%{url}">her</a>. Merk at lenken utløper om én uke.
+    redacted:
+      subject: Brukerkontoen din på %{site_name} er slettet
+      body_html: |
+        <p>Brukerkontoen din på %{site_name} er slettet.</p>
+        <p>Alle opplysninger som kan identifisere deg, er fjernet.</p>
+        <p>Hvis du ikke ba om dette, kontakt %{support_email}</p>
+    accounts_merged:
+      subject: Brukerkontoene dine på %{site_name} er slått sammen.
+      body_html: |
+        Hei %{name},
+        De to loomio-kontoene dine er slått sammen til én konto.
+        Bruk <strong>%{email}</strong> når du logger inn på loomio fra nå av.
+    merge_verification:
+      subject: Bekreft e-postadressen din på %{site_name} for sammenslåing
+      body_html: |
+        <p>Hei %{name},</p>
+        <p>Vi har fått en forespørsel om å slå sammen brukerkontoen din med adressen <strong>%{source_email}</strong> med kontoen som tilhører denne adressen, <strong>%{target_email}</strong>.</p>
+        <p>Når dette er fullført, kan du ikke lenger logge inn med <strong>%{source_email}</strong>, bare med <strong>%{target_email}</strong>.</p>
+        <p>Bekreft at du ønsker dette.</p>
+      verify: Bekreft e-post og fortsett
+      confirm_page:
+        confirm: Bekreft sammenslåing
+        body_html: |
+          <p>Bekreft at du vil slå sammen kontoen med adressen <strong>%{source_email}</strong> med kontoen med adressen <strong>%{target_email}</strong>.</p>
+          <p>Kontoen din med adressen <strong>%{source_email}</strong> blir slettet, og etterpå kan du bare logge inn med <strong>%{target_email}</strong>.</p>
+          <p>Denne endringen kan ikke angres.</p>
+        merge: Slå sammen kontoer
+      complete_page:
+        title: Kontoene er slått sammen
+        body_html: |
+          <p>Brukerkontoene dine er slått sammen. Du får snart en bekreftelse på e-post til <strong>%{target_email}</strong>.</p>
+          <p><a href="/contact" target="_blank">Kontakt oss</a> hvis du har flere spørsmål.</p>
+  merge_users:
+    not_target_user: Du må være logget inn med kontoen du vil beholde, for å bekrefte sammenslåingen.
+  email:
+    content_was_translated_html: Dette innholdet er oversatt fra %{source_locale}. <a href="%{profile_url}">Se innstillinger<a>
+    common:
+      or_enter_code: Eller skriv inn koden nedenfor
+      resend: Dette utløper om 24 timer og kan bare brukes én gang
+    login:
+      subject: Logg inn på %{site_name}
+      intro: Her er lenken din for å logge inn på %{site_name}
+      intro_code: Her er koden din for å logge inn på %{site_name}
+      login: Logg inn som %{name}
+    reactivate:
+      subject: Aktiver kontoen din på %{site_name} igjen
+      intro: Hei %{name}, her er en lenke for å aktivere kontoen din på %{site_name} igjen
+      login: Aktiver %{name} igjen
+    contact_request:
+      subject: "%{name} vil ha kontakt med deg på %{site_name}"
+      intro: "%{name} (%{email}) har sendt deg en kontaktforespørsel."
+      footer: Du kan svare %{name} direkte ved å svare på denne e-posten.
+    reset_password:
+      greeting: |
+        Hei %{name}
+        Her er en lenke du kan bruke til å tilbakestille passordet til Loomio-kontoen din:
+      link_text: Tilbakestill passordet ditt
+      signoff: |
+        Du fikk denne e-posten fordi e-postadressen din ble skrevet inn i skjemaet «Glemt passord» på %{hostname}.
+        Passordet ditt endres først når du følger lenken ovenfor og fyller ut skjemaet.
+        Hvis du fortsatt har problemer med å logge inn, svar på denne e-posten for å få hjelp.
+    by_who: av %{person}
+    reply_to_this_discussion: Svar på denne diskusjonen
+    loomio_app_description: Et sted der organisasjoner kan ta beslutninger sammen.
+    view_group: Vis gruppe
+    to_join_group:
+      subject: "%{member} har invitert deg til å bli med i %{group_name} på %{site_name}"
+      invitation_text: "%{member} har invitert deg til å bli med i gruppen sin, %{group_name}."
+      invitation_text_html: har invitert deg til å bli med i gruppen sin
+      link_help: 'Klikk på lenken nedenfor for å godta invitasjonen:'
+      accept_invitation: Godta invitasjon
+      stop_emails: Slutt å motta e-post fra %{site_name}
+      accepting_is_important: Det er viktig å godta invitasjonen, så du ikke går glipp av varsler om beslutninger som angår deg.
+    resend_to_join_group:
+      subject: "%{member} venter på at du blir med i %{group_name} på %{site_name}"
+    user_added_to_group:
+      subject: "%{who} har lagt deg til i %{which_group} på %{site_name}"
+      content: "%{who} har lagt deg til i %{which_group}."
+      content_html: "<strong>%{who}</strong> har lagt deg til i <strong>%{which_group}</strong>."
+      link_help: 'Klikk på lenken nedenfor for å gå til gruppen:'
+    unsubscribe: 'Meld deg av eller endre e-postinnstillingene dine:'
+    unsubscribe_html: "<a href='%{link_path}'>%{link_text}</a> for å melde deg av eller endre e-postinnstillingene dine."
+    catch_up:
+      daily_subject: I går på %{site_name}
+      weekly_subject: Forrige uke på %{site_name}
+      other_subject: Nylig på %{site_name}
+      catch_up_heading: Din oppsummering fra %{site_name}
+      do_not_reply: Ikke svar på denne e-posten.
+      mark_as_read: Merk som lest
+      thanks_for_reading: Takk for at du leste, ha en fin dag!
+      marked_as_read_success: Alt fra e-posten er merket som lest
+      click_here: Klikk her
+      subject:
+        votes_to_cast:
+          one: Du har 1 stemme å avgi
+          other: Du har %{count} stemmer å avgi
+        people_mentioned:
+          one: 1 person omtalte deg
+          other: "%{count} personer omtalte deg"
+        polls_closing_soon:
+          one: 1 avstemning lukkes snart
+          other: "%{count} avstemninger lukkes snart"
+        separator: " · "
+      unread_topics: Uleste emner
+      unread_threads: Uleste tråder
+      mark_catch_up_as_read: Merk oppsummeringen som lest
+    digest:
+      daily_subject: I går på %{site_name}
+      weekly_subject: Forrige uke på %{site_name}
+      other_subject: Nylig på %{site_name}
+      do_not_reply: Ikke svar på denne e-posten.
+      thanks_for_reading: Takk for at du leste, ha en fin dag
+      marked_as_read_success: Alt fra e-posten er merket som lest
+      click_here: Klikk her
+      subject:
+        votes_to_cast:
+          one: Du har 1 stemme å avgi
+          other: Du har %{count} stemmer å avgi
+        people_mentioned:
+          one: 1 person omtalte deg
+          other: "%{count} personer omtalte deg"
+        polls_closing_soon:
+          one: 1 avstemning lukkes snart
+          other: "%{count} avstemninger lukkes snart"
+        separator: " · "
+      unread_topics: Uleste emner
+      mark_as_read: Merk oppsummeringen som lest
+    group_membership_approved:
+      intro: Forespørselen din om tilgang til gruppen %{group_name} er godkjent.
+      intro_html: Forespørselen din om tilgang til gruppen <strong>%{group_name}</strong> er godkjent.
+      link_help: 'Klikk på lenken nedenfor for å bli med i %{group_name} og komme i gang:'
+      subject: Forespørselen din om å bli med i %{group_name} er godkjent
+      join_group: Bli med i gruppen
+    membership_request:
+      intro_html: har bedt om tilgang til en av gruppene dine.
+      subject: "%{who} har bedt om å bli med i %{which_group}"
+      view_group: Du kan godkjenne eller avslå forespørselen her
+      button_text: Vis forespørsel
+    membership_request_declined:
+      button_text: Søk igjen
+  announcement_count_emails: "%{count} e-poster"
+  email_actions:
+    unfollowed_discussion: Du har slått av e-poster for tråden.
+    catch_up_all_groups: Oppsummerings-e-poster (alle grupper)
+    catch_up_link: Innstillinger for oppsummerings-e-post
+    catch_up_title: Innstillinger for oppsummerings-e-post
+    catch_up_description: Velg hvor ofte du vil få en oppsummering av aktiviteten i gruppene dine
+    catch_up_schedule: Send en oppsummerings-e-post
+    catch_up_saved: Innstillinger for oppsummerings-e-post er oppdatert
+    catch_up_days:
+      never: Aldri
+      every_day: Hver dag
+      every_second_day: Annenhver dag
+      monday: Mandag
+      tuesday: Tirsdag
+      wednesday: Onsdag
+      thursday: Torsdag
+      friday: Fredag
+      saturday: Lørdag
+      sunday: Søndag
+  discussion_mailer:
+    reply_or_view_online_html: Svar på denne e-posten eller <a href='%{url}'>se den på %{hostname}</a>.
+    turn_off_notifications_html: "<a href='%{url}'>Slå av e-poster</a> for denne diskusjonen."
+    change_email_preferences_html: Endre <a href='%{email_preferences_url}'>e-postinnstillingene dine</a>.
+    unsubscribe_from_discussion_announced_html: "<a href='%{url}'>Avslutt abonnementet</a> på flere kunngjøringer i denne tråden."
+    unsubscribe_from_new_comment_html: "<a href='%{url}'>Avslutt abonnementet</a> på kommentarer i denne tråden."
+    unsubscribe_from_user_mentioned_html: Du fikk denne e-posten fordi du ble @omtalt.
+    discussion_edited:
+      inline: "%{actor} redigerte trådens kontekst"
+    discussion_closed:
+      inline: "%{actor} lukket tråden"
+  footer:
+    about: Om
+    blog: Blogg
+    contact: Kontakt
+    help: Hjelp
+    privacy: Personvern
+    pricing: Priser
+    public_groups: Offentlige grupper
+    terms: Vilkår
+    independent_install_html: '%{hostname} kjører en uavhengig kopi av Loomio: <a href="http://github.com/loomio/loomio">les mer</a>.'
+  password_reset:
+    change_your_password: Endre passordet ditt
+    change_my_password: Endre passord
+    confirm_new_password: Bekreft passord
+    new_password: Nytt passord
+    email_guidelines_html: |
+      <p>Skriv inn e-postadressen din, så får du en lenke for å tilbakestille passordet.</p>
+      <p>Hvis du vanligvis logger inn via Facebook eller Google, skriv inn e-postadressen knyttet til den kontoen.</p>
+    reset_email_timeframe: Det kan ta opptil 5 minutter før e-posten kommer. Sjekk søppelpostmappen hvis den ikke dukker opp.
+    length_restriction: Passord må være minst 8 tegn lange.
+    forbidden_passwords: Vanlige passord som «password» er ikke tillatt for å holde kontoen din trygg.
+  task_mailer:
+    task_due_reminder:
+      subject: 'Oppgavepåminnelse: %{name}'
+      greeting: 'Hei %{name}, fristen for denne oppgaven er %{due}:'
+      view_task: Se på %{site_name}
+      update_or_comment: Hvis du allerede har fullført oppgaven, kryss den av. Hvis den ikke er ferdig, del en oppdatering om fremdriften.
+      due_today: i dag
+      due_in_count_days: om %{count} dager
+  group_mailer:
+    resend: 'PÅMINNELSE: %{member} venter på at du blir med i %{group_name}'
+    destroy_warning:
+      subject: Loomio-gruppen din er planlagt slettet.
+      body: |
+        Loomio-gruppen din: "%{group}" er planlagt slettet av %{deletor}.
+        Hvis du ikke vil at gruppen skal slettes, svar på denne e-posten.
+        Hvis du er sikker på at du vil slette gruppen, trenger du ikke gjøre noe.
+        Takk.
+    destroy_warning_with_usage:
+      subject: Loomio-gruppen din er planlagt slettet
+      requested: Loomio-gruppen din "%{group}" ble planlagt slettet av %{requestor}.
+      trial_expired_warning: Prøveperioden for Loomio-gruppen din "%{group}" utløp for %{expired_days} dager siden.
+      trial_catch_up_warning: En prøveperiode på Loomio ble opprettet for «%{group}» for en tid siden. Vi rydder opp i gamle prøvedata og har merket gruppen for sletting.
+      subscription_canceled: Abonnementet for «%{group}» ble sagt opp. Vi har merket gruppen for sletting, og den er nå utilgjengelig.
+      restore_or_export_before_deletion: Svar på denne e-posten straks hvis du vil at vi skal gjenopprette tilgangen eller eksportere en kopi av gruppens data. Gruppen din blir slettet permanent om %{days} dager.
+      unavailable_subject: Loomio-gruppen din er utilgjengelig
+      requested_unavailable: "%{requestor} gjorde Loomio-gruppen din «%{group}» utilgjengelig."
+      trial_expired_unavailable: Prøveperioden på Loomio for «%{group}» utløp for %{expired_days} dager siden. Gruppen er utilgjengelig.
+      trial_catch_up_unavailable: En prøveperiode på Loomio ble opprettet for «%{group}» for en tid siden. Vi rydder opp i gamle prøveperioder, og gruppen er nå utilgjengelig.
+      subscription_canceled_unavailable: Abonnementet for «%{group}» ble sagt opp. Gruppen er utilgjengelig.
+      restore_or_export: Gruppens data blir ikke automatisk slettet permanent. Svar på denne e-posten hvis du vil at vi skal gjenopprette tilgangen eller eksportere en kopi av gruppens data.
+      trial_expired_process: Gruppen din er utilgjengelig mens den er merket for sletting. Hvis du fortsatt vil ha et sted der gruppen kan diskutere og ta beslutninger, er det ikke for sent å starte igjen. Svar på denne e-posten straks hvis du vil be om en lengre prøveperiode, oppgradere til et betalt abonnement eller trenger mer tid til å eksportere gruppens data. Gruppen din blir slettet permanent om %{grace_days} dager.
+      usage_heading: 'Oversikt over gruppens data:'
+      subgroups: Undergrupper
+      members: Nåværende medlemmer
+      discussions: Diskusjoner
+      polls: Avstemninger
+      comments: Kommentarer
+      export_link: Les om eksport av gruppedata
+      group_key: 'Gruppenøkkel: %{key}'
+    trial_expired:
+      subject: Loomio-gruppen din blir slettet på grunn av inaktivitet.
+      body: |
+        Loomio-gruppen din "%{group}" har vært inaktiv og blir slettet om 2 uker.
+        Svar på denne e-posten hvis du ikke vil at gruppen skal slettes.
+  forward_mailer:
+    bounce:
+      subject: Meldingen din til Loomio ble ikke levert
+      reason: Dette skjedde fordi e-postprogrammet ditt sendte meldingen til «Fra»-adressen i stedet for den oppgitte «Svar til»-adressen.
+      recommendation: Åpne Loomio i nettleseren og legg inn meldingen din direkte.
+    comment_rejected:
+      subject: Svaret ditt ble ikke publisert
+      recommendation: Åpne tråden og skriv meldingen din direkte for å unngå flere problemer
+      open_thread: Åpne tråd
+  poll_mailer:
+    common:
+      why_send_this: Du får denne e-posten fordi %{reason}
+      view_on_loomio: Se på %{site_name}
+      create_outcome: Del konklusjon
+      your_response: 'Du stemte:'
+      you_voted: Du har stemt
+      not_invited: Ikke invitert
+      please_respond: Gi et svar
+      time_zone: "(Tidspunkter vises i %{zone})"
+      vote_now: Stem nå
+      you_have_until: Du kan delta frem til %{when}.
+      voting_opens_and_closes: Avstemningen åpner %{opens} og lukkes %{closes}. (%{days} dager)
+      voting_closes: Avstemningen lukkes %{when}.
+      voting_opened_and_closed: Avstemningen åpnet %{opens} og ble lukket %{closes}. (%{days} dager)
+  upload:
+    file_too_large: Filen er for stor. Maksimal opplastingsstørrelse er %{limit}.
+    filename_required: Filnavn kreves

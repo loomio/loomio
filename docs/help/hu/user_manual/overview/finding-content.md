@@ -1,28 +1,28 @@
 ---
 title: Tartalom keresése
-source_revision: 316c5c5d81b1ba8cd814d678f48deae613a09ff2
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-27'
+  'on': '2026-11-30'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 514f599496d28353
-  search-tips: 11a94b0fc8efa50c
-  filter-discussions: 8406e110b5b52ecf
-  category-tags: b021794cfa36788c
-  unread-discussions: 128b2d8a143abde3
-  polls-awaiting-your-vote: 037bf208ec166e84
-  bookmarks: 06b79827757caeeb
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
+  filter-discussions: d68e5cb2864afa2c
+  category-tags: b5cd24f91b729c3d
+  unread-discussions: 473dd3edf3cc3674
+  polls-awaiting-your-vote: f01b1b3f4219c4a5
+  bookmarks: d733891b082a2941
 generated:
   introduction: 61f73c522a97cf27
-  search: ebbf1e28c195a36a
-  search-tips: 33af6f9e9bb21d45
-  filter-discussions: a5afc403f56c405f
-  category-tags: 1e12ad8b20246779
-  unread-discussions: 5a321f8f5b3ec434
-  polls-awaiting-your-vote: a2c71ecbae9d4718
-  bookmarks: 21fc7353bd66d2ff
+  search: 97a20f1887fb9dc4
+  search-tips: e974b2d0dd8efc69
+  filter-discussions: ccc3671d4b2e44cf
+  category-tags: bb3d437b8c93a380
+  unread-discussions: e7b0d5ba64438c16
+  polls-awaiting-your-vote: f15e64049994c4ee
+  bookmarks: 0b74200f51acae1a
 title_source: 11acd4c6010fc176
 title_generated: 6a3673d6a62bc6c5
 ---
@@ -37,31 +37,35 @@ A Loomio többféle lehetőséget kínál arra, hogy megtaláld a csoportjaid be
 
 ## Keresés
 
-A felső navigációs sáv Keresés gombja a Loomio bármely oldaláról megnyitja a globális keresést.
-
 ![](search_button.png)
 
-A keresés a csoportjaidban és a közvetlen beszélgetéseidben elérhető tartalmakra terjed ki. Megtalálhatod vele a beszélgetések címét és leírását, a hozzászólásokat, a szavazásokat, a szavazatokat és a következtetéseket.
-
-Írj be egy szót vagy kifejezést, majd nyomd meg az Enter billentyűt, vagy válaszd ki a keresés ikonját. Például a **bottle** szóra keresve megtalálod az Oatmilk Cooperative azon tartalmait, amelyekben ez a szó szerepel.
+Válaszd ki a **Keresés** ikont az **Összes csoport** oldalon, bármely csoport oldalán vagy egy személy profiloldalán található szűrősávban, hogy az oldal elhagyása nélkül kereshess. Írj be egy szót vagy kifejezést — például **bottle** —, és a találatok közvetlenül a listában, kiemelve jelennek meg. Válaszd ki a **×** jelet (vagy nyomd meg az Escape billentyűt) a keresés bezárásához és a teljes listához való visszatéréshez.
 
 ![](search_strategy.png)
+
+A keresés az aktuális oldalhoz és a már kiválasztott szűrőkhöz igazodik:
+
+- Az **Összes csoport** oldalon a keresés minden olyan csoportra és közvetlen beszélgetésre kiterjed, amelyhez hozzáférsz (vagy csak a **Közvetlen** szálakra, ha ez a szűrő aktív).
+- Egy csoport oldalán a keresés az adott csoportra terjed ki, és figyelembe veszi az **Alcsoportok** szűrőben kiválasztott beállítást.
+- Egy személy profiloldalán a keresés az illető látható tevékenységére, szálaira vagy szavazásaira terjed ki, és figyelembe veszi a kiválasztott csoportot.
+
+A **Szálak** vagy a **Tevékenység** nézetben indított kereséssel megtalálhatod a beszélgetések címét, leírását, a hozzászólásokat, a szavazásokat, a szavazatokat és a következtetéseket. A **Szavazások** nézetben indított kereséssel szavazásokat találhatsz.
 
 <!-- translation-section: search-tips -->
 
 ### Keresési tippek
 
-- Kezdj egy-két jellegzetes szóval abból a címből vagy tartalomból, amelyre emlékszel.
+- Kezdj egy-két konkrét szóval a címből vagy a tartalomból.
 - A keresés a szavak elejét is felismeri, így például a **bott** szórészletre keresve a **bottle** szót is megtalálhatod.
-- Ha a megadott keresésre nagyon kevés találat van, a keresés az elírásokat is figyelembe veszi.
-- Használd a szűrőket, hogy a találatokat egy szervezetre, alcsoportra, címkére vagy tartalomtípusra, például hozzászólásokra vagy szavazásokra szűkítsd. A címkeszűrő azokat a tartalmi elemeket találja meg, amelyekhez kifejezetten hozzárendelték az adott címkét, és keresőkifejezés nélkül is működik.
-- Válaszd a **Legjobb találat** szerinti rendezést, ha a relevancia számít, vagy rendezz a legújabb vagy legrégebbi tartalmak szerint, ha nagyjából tudod, mikor tették közzé a keresett tartalmat.
+- Ha egy keresés kevés találatot ad, a keresés a kisebb elírásokat is kezeli.
+- Kombináld a keresést a szűrősávban már elérhető **Alcsoportok**, **Közvetlen** vagy **Címkék** szűrőkkel, vagy használd a keresés közben megjelenő tartalomtípus-menüt (**Minden tartalom**, **Szálak**, **Hozzászólások**, **Szavazások**, **Szavazatok**, **Következtetések**).
+- Alapértelmezés szerint a találatok a **Legújabb** szerinti sorrendben jelennek meg. A találatok alján található rendezési menüben válts a **Legjobb találat** vagy a **Legrégebbi** szerinti rendezésre.
 
 <!-- translation-section: filter-discussions -->
 
 ## Beszélgetések szűrése
 
-A Keresés melletti vezérlőkkel szűrd a beszélgetéseket nyitott vagy lezárt állapot, illetve kategóriacímke szerint. Egy keresőkifejezés és egy szűrő együttes használatával gyorsan leszűkítheted a beszélgetések hosszú listáját.
+Egy csoport **Szálak** oldalán zárolási állapot, olvasatlan tevékenység, kategóriacímke vagy alcsoport szerint szűrheted a szálakat (a **Csak ez a csoport**, **Az alcsoportjaim** vagy **Összes alcsoport** lehetőséget választva). Az **Összes csoport** oldalon az **Olvasatlan**, a **Közvetlen** és a kategóriacímke szerinti szűrést is használhatod, vagy a **Keresés** segítségével szűkítheted a listát.
 
 <!-- translation-section: category-tags -->
 
@@ -71,22 +75,24 @@ A címkék a csoportod által választott nevek alatt rendezik az összetartozó
 
 ![](tags.png)
 
-Válaszd ki az egyik címkét a **Beszélgetések** lapon az olyan szálak megjelenítéséhez, amelyek tartalmaznak a címkének megfelelő tartalmi elemet. Egy szálon belül válaszd ki az egyik címkét az oldalsávban, hogy megtaláld a megfelelő tartalmi elemeket a hozzájuk tartozó leírással együtt. A szerzők címkézhetik a saját tartalmi elemeiket. A csoportadminok, a száladminok és a beszélgetés leírásának szerkesztésére jogosult személyek bármelyik tartalmi elemet címkézhetik. A beállításokról és a jogosultságokról a [Kategóriacímkék](/en/user_manual/discussions/tags) oldalon olvashatsz.
+Válassz ki egy címkét a **Szálak**, **Szavazások** vagy **Feladatok** oldalon, hogy megjelenjenek az adott címkével ellátott elemek. Egy beszélgetésen belül válassz ki egy címkét az oldalsávban, hogy lásd a megfelelő hozzászólásokat, szavazásokat vagy következtetéseket azokkal az elemekkel együtt, amelyekre válaszolnak.
+
+A szerzők címkézhetik a saját bejegyzéseiket. A csoportadminok, a száladminok és a beszélgetés leírásának szerkesztésére jogosult személyek bármelyik elemet címkézhetik. A beállításokról és a jogosultságokról a [Kategóriacímkék](/en/user_manual/discussions/tags) oldalon olvashatsz.
 
 <!-- translation-section: unread-discussions -->
 
 ## Olvasatlan beszélgetések
 
-Válaszd ki az **Olvasatlan beszélgetések** lehetőséget az oldalsávban, hogy lásd azokat a beszélgetéseket, amelyekben még el nem olvasott tevékenység történt. A beszélgetésen belül az idővonal segít eljutni az olvasatlan elemekhez és a fontos eseményekhez.
+Válaszd ki az **Olvasatlan** lehetőséget az **Összes csoport** oldalon vagy egy csoport **Szálak** oldalán (vagy válaszd ki az olvasatlan elemek számát a **Szálak** kártyán), hogy lásd azokat a szálakat, amelyekben az elmúlt hat hétben új tevékenység történt. A beszélgetésen belül használd az idővonalat, hogy az olvasatlan elemekhez és a fontos eseményekhez ugorj.
 
 <!-- translation-section: polls-awaiting-your-vote -->
 
 ## A szavazatodra váró szavazások
 
-Válaszd ki a **Szavazások, amelyekre szavazni kell** lehetőséget az oldalsávban, hogy lásd azokat az aktív szavazásokat, amelyekre meghívtak, de még nem szavaztál. Egy csoport **Szavazások** lapját is megnyithatod, hogy lásd az aktív és lezárt szavazásait.
+Nyisd meg a **Szavazások** lehetőséget az **Összes csoport** oldalon (vagy válaszd ki a szavazatok számát a **Szavazások** kártyán), hogy lásd azokat a nyitott szavazásokat, amelyekre meghívtak, de még nem szavaztál. Az **Összes csoport** oldalon vagy bármelyik csoport oldalán a **Szavazásra van szükség**, **Nyitott**, **Zárt**, szavazástípus vagy címke szerinti szűrést is használhatod.
 
 <!-- translation-section: bookmarks -->
 
 ## Könyvjelzők
 
-Adj könyvjelzőt egy beszélgetéshez, hozzászóláshoz, szavazáshoz, szavazathoz vagy következtetéshez, ha később vissza szeretnél térni hozzá. Nyisd meg a **Könyvjelzők** lehetőséget a felhasználói menüdből, hogy lásd az összes mentett tartalmadat. A részletekről a [Könyvjelzők](/en/user_manual/users/bookmarks) oldalon olvashatsz.
+Adj könyvjelzőt egy beszélgetéshez, hozzászóláshoz, szavazáshoz, szavazathoz vagy következtetéshez, ha később vissza szeretnél térni hozzá. Nyisd meg a **Könyvjelzők** lehetőséget az **Összes csoport** oldalon, hogy lásd az összes mentett tartalmadat, vagy egy csoport oldalán, hogy az adott csoport könyvjelzőit lásd. A részletekről a [Könyvjelzők](/en/user_manual/users/bookmarks) oldalon olvashatsz.

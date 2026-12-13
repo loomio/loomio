@@ -1,12 +1,11 @@
 <script setup>
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
-import AbilityService from '@/shared/services/ability_service';
+import TopicAbility from '@/shared/abilities/topic_ability';
 import Flash from '@/shared/services/flash';
 import RecipientsAutocomplete from '@/components/common/recipients_autocomplete';
 import TopicReaderService from '@/shared/services/topic_reader_service';
 import {debounce} from 'lodash-es';
-import { useWatchRecords } from '@/composables/useWatchRecords';
 import { approximate } from '@/shared/helpers/format_time';
 import { useI18n } from 'vue-i18n';
 import { ref, computed } from 'vue';
@@ -17,22 +16,19 @@ const { topic } = defineProps({
 });
 
 const group = computed(() => topic.group());
-const canAddGuests = computed(() => AbilityService.canAddGuestsTopic(topic));
+const canAddGuests = computed(() => TopicAbility.canAddGuests(topic));
 const hasSpecifiedVotersOnlyPolls = computed(() =>
   Records.polls.collection.find({topicId: topic.id, specifiedVotersOnly: true}).length > 0
 );
 
-const readers = ref([]);
 const readerIds = ref([]);
 const readerTotal = ref(0);
 const page = ref(1);
 const per = 50;
-const loading = ref(false);
+const isLoading = ref(false);
 let fetchSequence = 0;
 const query = ref('');
 const recipients = ref([]);
-const membershipsByUserId = ref({});
-const readerUserIds = ref([]);
 const reset = ref(false);
 const saving = ref(false);
 const message = ref('');
@@ -114,16 +110,14 @@ function newQuery(q) {
   page.value = 1;
   readerIds.value = [];
   readerTotal.value = 0;
-  readers.value = [];
-  loading.value = true;
+  isLoading.value = true;
   fetchReaders();
 }
 
 function changePage(nextPage) {
   page.value = nextPage;
   readerIds.value = [];
-  readers.value = [];
-  loading.value = true;
+  isLoading.value = true;
   fetchReaders();
 }
 
@@ -134,7 +128,7 @@ const fetchReaders = debounce(function() {
   const currentQuery = query.value;
   const currentPage = page.value;
   const sequence = ++fetchSequence;
-  loading.value = true;
+  isLoading.value = true;
   Records.topicReaders.fetch({
     params: {
       query: currentQuery,
@@ -151,7 +145,6 @@ const fetchReaders = debounce(function() {
       return;
     }
     readerIds.value = data.topic_readers.map(reader => reader.id);
-    updateReaders();
     const userIds = readers.value.map(reader => reader.userId);
     if (group.value) {
       Records.memberships.fetch({
@@ -163,35 +156,32 @@ const fetchReaders = debounce(function() {
       });
     }
   }).catch(error => Flash.fromServer(error)).finally(() => {
-    if (sequence === fetchSequence && currentQuery === query.value && currentPage === page.value) loading.value = false;
+    if (sequence === fetchSequence && currentQuery === query.value && currentPage === page.value) isLoading.value = false;
   });
 } , 300);
 
-function updateReaders() {
-  readers.value = readerIds.value.map(id => Records.topicReaders.findById(id)).filter(reader => reader && !reader.revokedAt);
-  readerUserIds.value = readers.value.map(reader => reader.userId);
+const readers = computed(() =>
+  readerIds.value.map(id => Records.topicReaders.findById(id)).filter(reader => reader && !reader.revokedAt)
+);
+const readerUserIds = computed(() => readers.value.map(reader => reader.userId));
 
-  membershipsByUserId.value = {};
+const membershipsByUserId = computed(() => {
+  const byUserId = {};
   if (group.value) {
     Records.memberships.collection.find({userId: {$in: readerUserIds.value},
-                                         groupId: group.value.id}).forEach(m => {
-      membershipsByUserId.value[m.userId] = m;
+                                         groupId: group.value.id, revokedAt: null}).forEach(m => {
+      byUserId[m.userId] = m;
     });
   }
-}
+  return byUserId;
+});
 
 // init
 fetchReaders();
-
-const { watchRecords } = useWatchRecords();
-watchRecords({
-  collections: ['topicReaders', 'memberships', 'polls'],
-  query: () => updateReaders()
-});
 </script>
 
 <template lang="pug">
-v-card.topic-members-list(:title="t('strand_members_list.manage_thread_members')" style="height: 760px; max-height: 90vh; flex: none; display: flex; flex-direction: column; overflow-y: auto")
+v-card.topic-members-list(:title="t('strand_members_list.manage_thread_members')" style="max-height: 90vh; flex: none; display: flex; flex-direction: column; overflow-y: auto")
   template(v-slot:append)
     help-btn.text-medium-emphasis.mr-2(path="en/user_manual/discussions/using_discussions#invite-people" variant="text")
     dismiss-modal-button
@@ -200,7 +190,7 @@ v-card.topic-members-list(:title="t('strand_members_list.manage_thread_members')
     v-alert.mb-2(v-if="group && canAddGuests && !groupInfoDismissed" type="info" variant="tonal" density="compact" closable @click:close="dismissGroupInfo")
       span {{ t('strand_members_list.guest_access_info') }}
     v-alert.mb-2(v-if="hasSpecifiedVotersOnlyPolls && !voterInfoDismissed" type="warning" variant="tonal" density="compact" closable @click:close="dismissVoterInfo")
-      span(v-t="'strand_members_list.specified_voters_only_warning'")
+      span {{ t('strand_members_list.specified_voters_only_warning') }}
 
     recipients-autocomplete(
       :label="t('strand_members_list.find_or_invite_people')"
@@ -240,17 +230,17 @@ v-card.topic-members-list(:title="t('strand_members_list.manage_thread_members')
         span.mr-2 {{reader.user().nameWithTitle(group)}}
         v-chip.mr-1(v-if="isDelegate(reader)" variant="tonal" size="x-small" label :title="$t('members_panel.delegate_popover')")
           | {{ $t('members_panel.delegate') }}
-        v-chip.mr-1(v-if="group && reader.guest" variant="tonal" size="x-small" :title="$t('announcement.inviting_guests_to_discussion')")
-          span(v-t="'members_panel.guest'")
+        v-chip.mr-1(v-if="group && reader.guest" variant="tonal" size="x-small" :title="t('announcement.inviting_guests_to_discussion')")
+          span {{ t('members_panel.guest') }}
         v-chip.mr-1(v-if="reader.admin" variant="tonal" size="x-small")
-          span(v-t="'announcement.members_list.thread_admin'")
+          span {{ t('announcement.members_list.thread_admin') }}
         v-chip.mr-1(v-if="isGroupAdmin(reader)" variant="tonal" size="x-small")
-          span(v-t="'announcement.members_list.group_admin'")
-        v-chip.mr-1(v-if="!reader.user().emailVerified" variant="tonal" size="x-small" :title="$t('announcement.members_list.has_not_joined_yet_hint')")
-          span(v-t="'announcement.members_list.has_not_joined_yet'")
+          span {{ t('announcement.members_list.group_admin') }}
+        v-chip.mr-1(v-if="!reader.user().emailVerified" variant="tonal" size="x-small" :title="t('announcement.members_list.has_not_joined_yet_hint')")
+          span {{ t('announcement.members_list.has_not_joined_yet') }}
       v-list-item-subtitle
-        span(v-if="reader.lastReadAt" v-t="{ path: 'announcement.members_list.last_read_at', args: { time: approximateDate(reader.lastReadAt) } }")
-        span(v-else v-t="'announcement.members_list.has_not_read_discussion'")
+        span(v-if="reader.lastReadAt") {{ t('announcement.members_list.last_read_at', { time: approximateDate(reader.lastReadAt) }) }}
+        span(v-else) {{ t('announcement.members_list.has_not_read_discussion') }}
       template(v-slot:append)
         v-menu(
           v-if="performableActions(reader).length > 0"
@@ -262,9 +252,9 @@ v-card.topic-members-list(:title="t('strand_members_list.manage_thread_members')
           v-list
             v-list-item(v-for="action in performableActions(reader)" @click="performReaderAction(action, reader)" :key="action")
               v-list-item-title {{ t(service[action].name) }}
-    v-list-item(v-if="query && readers.length == 0 && !loading")
+    v-list-item(v-if="query && readers.length == 0 && !isLoading")
       v-list-item-title {{ t('discussions_panel.no_results_found', { search: query }) }}
-    .d-flex.justify-center(v-if="loading")
+    .d-flex.justify-center(v-if="isLoading")
       loading
   .d-flex.flex-wrap.align-center.justify-space-between.ga-2.px-4.py-2(v-if="!hasRecipients")
     span.topic-members-list__page-count.text-body-small.text-medium-emphasis {{ t('strand_members_list.member_page_count', {first: pageFirst, last: pageLast, total: readerTotal}) }}
@@ -273,6 +263,6 @@ v-card.topic-members-list(:title="t('strand_members_list.manage_thread_members')
       :model-value="page"
       :length="totalPages"
       :total-visible="7"
-      :disabled="loading"
+      :disabled="isLoading"
       @update:model-value="changePage")
 </template>

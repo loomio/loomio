@@ -1,0 +1,3394 @@
+---
+nb:
+  install_app:
+    install_title: Installer %{site_name}
+    install_description: Legg til %{site_name} på hjemskjermen for raskere tilgang
+    install_button: Installer
+    ios_install_description: Åpne Del i Safari og velg Legg til på Hjem-skjerm
+  start_trial:
+    title: Prøv Loomio gratis
+    intro: Dette er enkelt — fyll ut skjemaet for å starte gratisperioden
+    lets_get_started: La oss komme i gang
+    your_name: Navnet ditt
+    your_email: E-postadressen din
+    how_do_you_intend_to_use_loomio: Hvordan vil du bruke Loomio?
+    what_decisions_do_you_need_to_make: Hvilke beslutninger må du ta?
+    how_did_you_hear_about_loomio: Hvordan hørte du om Loomio?
+    newsletter_intro: Vil du høre om nye funksjoner, kundeintervjuer, brukshistorier og nyheter fra Loomio-teamet?
+    subscribe_to_newsletter: Abonner på Loomios nyhetsbrev
+    form_incomplete: Fyll ut alle feltene i skjemaet for å fortsette
+    success: Alt er klart
+    taken_first_step: Du har tatt det første steget mot å ta beslutninger sammen med Loomio.
+    account_created_for_you: Vi har opprettet en brukerkonto for %{email} og en gruppe på Loomio.
+    please_sign_in_to_continue: Logg inn for å fortsette.
+    please_complete_this_field: Fyll ut dette feltet
+    please_enter_a_valid_email_address: Skriv inn en gyldig e-postadresse
+    please_accept_the_terms: Godta vilkårene
+  tasks:
+    tasks: Oppgaver
+    your_tasks: Dine oppgaver
+    permission_denied: Du har ikke tilgang til å oppdatere denne oppgaven
+    due_date: Frist
+    send_reminder: Send påminnelse (hvis ikke fullført)
+    no_reminder: Ingen påminnelse
+    on_due_date: På fristen
+    1_day_before: 1 dag før
+    2_day_before: 2 dager før
+    3_day_before: 3 dager før
+    7_day_before: 7 dager før
+    task_placeholder: Skriv en oppgave og {'@'}omtal noen for å tildele den
+    add_due_date: Legg til frist
+    task_updated_done: Oppgaven er merket som fullført
+    task_updated_not_done: Oppgaven er merket som ufullført
+    status_todo: Å gjøre
+    status_done: Fullført
+    due_any: Alle frister
+    due_overdue: Forfalt
+    due_next_7_days: Neste 7 dager
+    due_later: Senere
+    due_none: Ingen frist
+    assigned_anyone: Hvem som helst
+    assigned_me: Tildelt meg
+    search_members: Søk etter medlemmer
+    search_tasks: Søk etter oppgaver
+    no_open_tasks: Du har ingen åpne oppgaver.
+    no_matching_tasks: Ingen oppgaver passer filtrene dine.
+    no_tasks_assigned: Ingen oppgaver er tildelt deg
+  tips:
+    get_started_here: Opplev Loomio i 4 enkle trinn
+    youve_completed_all_the_steps: "\U0001F389 Du har fullført alle trinnene"
+    getting_started_checklist: Sjekkliste for å komme i gang
+    try_loomio_with_your_group: Prøv Loomio med gruppen din
+    complete_these_steps_to_set_up_your_group: Fullfør disse trinnene for å oppleve Loomio med gruppen din
+    hide:
+      title: Skjul disse tipsene
+      hide_onboarding: Skjul oppstartstips
+      unhide_onboarding: Vis oppstartstips
+      helptext: |
+        <p>Dette fjerner "Sjekkliste for å komme i gang" fra tittellinjen.</p>
+        <p>Vil du hente den frem igjen senere, kan du velge <b>Vis oppstartstips</b> i innstillingene i sidepanelet</p>
+    group:
+      invite_people:
+        title: Inviter folk til gruppen
+      start_a_discussion:
+        title: Start en diskusjon
+        helptext: |
+          <p>Lag en diskusjon som folk ser når de har godtatt invitasjonen.</p>
+          <p>Målet er å oppmuntre folk til å skrive sin første kommentar i Loomio.</p>
+          <p>For å gjøre det enkelt har vi laget en mal du kan bruke: <b>Øvingsdiskusjon</b>.</p>
+        submit: Se diskusjonsmaler
+      start_a_proposal:
+        title: Start et forslag
+        helptext: |
+          <p>Bruk et forslag til å beskrive en plan og be om tilbakemeldinger gjennom avstemning.</p>
+          <p>Etter hvert som stemmene kommer inn, ser du støtte, bekymringer og muligheter til å forbedre forslaget.</p>
+          <p>Prøv å lage et forslag nå med malen Øvingsforslag.</p>
+        submit: Se forslagsmaler
+      share_an_outcome:
+        title: Del en konklusjon for forslaget
+        helptext: |
+          <p>Når fristen for forslaget er ute, lukkes avstemningen, og du blir bedt om å dele en konklusjon.</p>
+          <p>I konklusjonen forklarer du hva du har besluttet (eller hva som skjer videre) etter å ha gått gjennom stemmene og kommentarene.</p>
+          <p>Hvis fristen ikke er ute, men du er klar til å gå videre, kan du velge <b>Lukk tidlig</b>.</p>
+        submit: Se forslag
+        cancel: Gjør dette senere
+  templates:
+    template_gallery: Malgalleri
+    title_template: "%{title}-mal"
+    title_templates: "%{title}-maler"
+    title_copy: "%{title} – kopi"
+    copy_of_title: Kopi av %{title}
+    loomio_default_templates: Loomios standardmaler
+    which_templates_would_you_like_to_use: Hvilke maler vil du bruke?
+    login_to_start_demo: Dette er en demo av Loomio i bruk. Ta gjerne en titt rundt.
+    sign_in_to_try_features: Hvis du vil prøve å stemme i en demobeslutning eller starte en gratis prøveperiode for organisasjonen din, klikk på "Logg inn".
+    click_button_to_start_demo: Velkommen. Klikk på start demo for å prøve å stemme og bruke andre funksjoner.
+    welcome_to_your_demo: Dette er din egen demogruppe
+    try_voting_to_see_it_work: Prøv å stemme på et forslag for å se hvordan Loomio fungerer.
+    delete_will_be_deleted_in_x_days: Denne demoen slettes om %{x} dager.
+    to_use_loomio_with_your_org_start_trial: Start en gratis prøveperiode når du er klar til å prøve Loomio med organisasjonen din.
+    templates: Maler
+    make_a_copy: Lag en kopi
+    invalid_template_file: Dette er ikke en gyldig Loomio-malfil
+    try_loomio: Prøv Loomio
+    start_a_demo_group: Start en demogruppe
+    start_a_demo: Start en demo
+    demo_group: Demogruppe
+    play_with_an_example_group: Prøv en eksempelgruppe
+    look_and_feel: Se hvordan Loomio ser ut for en liten organisasjon. Lær appen ved å prøve den.
+    watch_then_start: Se videoen, og klikk deretter på "Start demo" for å prøve Loomio
+    generating_demo: Vent litt. Det tar rundt 20 sekunder å lage en demo.
+    start_a_x_day_free_trial: Start en gratis prøveperiode på %{day} dager
+    ready_to_trial: Klar til å prøve Loomio med organisasjonen din?
+    start_a_no_obligation_x_day_trial: Start en Loomio-gruppe for organisasjonen din med en gratis prøveperiode på %{day} dager.
+    you_can_test_it_out: Du kan invitere andre, koble til de andre verktøyene dine og prøve å ta noen beslutninger.
+    demo_created: Demogruppen er opprettet, bare for deg
+    start_demo: Start demo
+    view_demo: Vis demo
+    start_trial: Start prøveperiode
+    start_free_trial: Start gratis prøveperiode
+    demo_needs_user: For å starte en demo må du registrere deg (eller logge inn) som Loomio-bruker. Det er gratis og tar bare et minutt.
+    trial_needs_user: Velkommen. Logg inn for å starte den gratis prøveperioden din
+  doctypes:
+    youtube_video: YouTube-video
+    image: Bilde
+    pdf: PDF
+    excel: Excel-regneark
+    document: Dokument
+    csv: CSV-fil
+    video: Video
+    text: Tekstfil
+    google_doc: Google-dokument
+    google_sheet: Google-regneark
+    google_drive: Google Disk
+    pull_request: Pullforespørsel
+    trello_board: Trello-tavle
+    trello_card: Trello-kort
+  plan_names:
+    free: Gratis
+    starter: Start
+    trial: Prøveperiode
+    pro: Pro
+    pro_nonprofit: Pro for ideelle
+    community: Fellesskap
+    small: Liten
+    medium: Middels
+    large: Stor
+    monthly: Månedlig
+    yearly: Årlig
+  current_plan_button:
+    upgrade: Oppgrader
+    buy_now: Kjøp nå
+    is_old_plan: Loomio har nye, enkle abonnementer
+    change_plan: Bytt abonnement
+    view_plans: Se abonnementer
+    free_trial: Gratis prøveperiode. %{days} dager igjen.
+    trial_expired: Prøveperioden din er utløpt. Oppgrader for å fortsette å bruke Loomio.
+    tooltip: Vi har flotte priser. Oppgrader i dag og se hva Loomio kan tilby gruppen din.
+    was_gift_remaining: "%{days} dager igjen."
+    was_gift_expired: Gratisabonnementet ditt er nå utløpt.
+    subscription_ended: Loomio-abonnementet ditt er avsluttet. Oppgrader for å fortsette å bruke Loomio
+    was_gift_expired_or_mistake: 'Gratisabonnementet ditt er nå utløpt. Hvis du tror det har skjedd en feil, <a style=''text-decoration: underline'' href=''/contact''>kontakt oss</a>.'
+  subscription_status:
+    plan: Abonnement
+    state: Status
+    members: Medlemmer
+    active_members: Aktive medlemmer
+    max_threads: Maks tråder
+    max_members: Maks medlemmer
+    expires_at: Utløper
+    renews_at: Fornyes
+    referral_code: Vervekode
+    chargify_link: Betalingsportal
+    referral_code_help: Gi en venn rabatt og få kreditt selv
+    manage_payment_details: Administrer betalingsopplysninger
+    manage_subscription: Administrer abonnement
+    amount: Beløp
+  loomio_tags:
+    show_tags_from_other_groups: Vis tagger fra andre grupper
+    parent_group_and_subgroups_in_this_organization: Hovedgruppe og undergrupper i denne organisasjonen
+    all_tags: Alle tagger
+    show_all_tags_in_organization: Vis alle tagger i organisasjonen
+    show_tags_used_in_this_group: Vis tagger brukt i denne gruppen
+    only_show_tags_in_this_group: Vis bare tagger i denne gruppen
+    tags: Tagger
+    apply_tags: Legg til tagger
+    select_tags: Velg tagger
+    filter_placeholder: Filtrer tagger
+    new_named_tag: Ny tagg "%{name}"
+    new_tag: Ny tagg
+    name_label: Navn
+    color_label: Farge
+    pick_a_color: Velg en farge
+    card_title: Kategoritagger
+    edit_tags: Rediger tagger
+    modal_title: Lag en ny tagg
+    modal_edit_title: Rediger tagg
+    modal_destroy_title: Fjern tagg
+    destroy_tag: Slett tagg
+    destroy_helptext: Dette sletter taggen og fjerner den fra alle tråder i gruppen. Er du sikker?
+    merge_tag: Slå sammen tagg
+    merge: Slå sammen
+    merge_into: Slå sammen med
+    merge_helptext: Slå sammen "%{name}" med en annen tagg. Tråder med "%{name}" får den valgte taggen i stedet
+    tag_merged: Tagg slått sammen
+    helptext: Tagger lar deg kategorisere samtaler og enkelt finne dem igjen
+    discussions_count_singular: "(%{count} tråd)"
+    discussions_count_plural: "(%{count} tråder)"
+    tag_created: Tagg lagret
+    tag_destroyed: Tagg slettet
+    tags_marked: Tråder merket '%{name}' i %{groupName}
+    no_tags_present: Fant ingen tråder med denne taggen. Prøv å velge en annen
+    no_tags_in_group: Denne gruppen har ingen kategoritagger ennå
+    only_admins_can_edit_tags: Beklager, bare administratorer i %{group} kan lage, endre navn på eller slette tagger
+  poll_types:
+    proposal: forslag
+    count: påmelding
+    check: stemningssjekk
+    poll: avstemning
+    dot_vote: prikkavstemning
+    meeting: tidsavstemning
+    ranked_choice: rangering
+    stv: STV-valg
+    score: poengavstemning
+    question: spørsmålsrunde
+  mention_notifications_count:
+    nobody_will_be_notified: Ingen blir varslet
+    one_person_will_be_notified: 1 person blir varslet
+    x_people_will_be_notified: "%{count} personer blir varslet"
+  common:
+    commercial: Kommersiell
+    nonprofit: Ideell
+    value: "%{value}"
+    admin_menu: Adminmeny
+    templates_admin_hint: Som gruppeadmin kan du skjule eller slette maler du ikke vil ha, og redigere resten slik at de passer dine behov.
+    api_docs: API-dokumentasjon
+    prefix_eg: f.eks. %{val}
+    are_you_sure: Er du sikker?
+    loomio_help: Loomio-hjelp
+    user_manual: Brukerveiledning
+    visit_loomio_help: Gå til Loomio-hjelp
+    help_and_guides: Hjelp og veiledninger
+    please_wait: Vent litt
+    optional: "(Valgfritt)"
+    version: Versjon
+    none: Ingen
+    empty: Tom
+    no_results_found: Ingen treff
+    view: Vis
+    or: eller
+    history: Historikk
+    option: Alternativ
+    add: Legg til
+    you: Du
+    expand: Utvid
+    all_day: Hele dagen
+    ok_got_it: Ok, forstått
+    learn_more: Lær mer
+    read_more: Les mer
+    read: Lest
+    unread: Ulest
+    not_found: Ikke funnet
+    time_zone: Tidssone
+    local_time: Lokal tid
+    attachments: Vedlegg
+    template: Mal
+    links: Lenker
+    active_time_ago: Sist aktiv %{time_ago}
+    confirm_discard_changes: Forkaste endringene dine?
+    something_went_wrong: Oi! Noe gikk galt
+    check_for_errors_and_try_again: Se etter feil i skjemaet og prøv igjen
+    please_try_again: Prøv igjen
+    time:
+      am: a.m.
+      pm: p.m.
+    closing_in: Lukkes %{time}
+    closed_ago: Lukket %{time}
+    opening_in: Åpner %{time}
+    volume: Varslingsnivå
+    notification_volume: Varslingsnivå
+    group: Gruppe
+    thread: Tråd
+    discussion: Diskusjon
+    groups: Grupper
+    organization: Organisasjon
+    organizations: Organisasjoner
+    threads: Tråder
+    decisions: Beslutninger
+    settings: Innstillinger
+    help: Hjelp
+    user_guide: Brukerveiledning
+    anonymous: Anonym
+    required: Påkrevd
+    email_address: E-postadresse
+    minutes: Minutter
+    privacy:
+      privacy: Personvern
+      public: Offentlig
+      open: Åpen
+      closed: Lukket
+      private: Privat
+      parent_members: Synlig for hovedgruppen
+      secret: Hemmelig
+    selected: Valgt
+    today: i dag
+    in_x_days: om %{x} dager
+    date_range:
+      today: I dag
+      yesterday: I går
+      thisweek: Denne uken
+      thismonth: Denne måneden
+      older: Eldre
+    more_help: Mer hjelp
+    copy: Kopier
+    reset: Tilbakestill
+    copy_text: Kopier tekst
+    copied: Kopiert til utklippstavlen
+    points_abbrev: Hver stemme er verdt %{score} poeng
+    total: Totalt
+    action:
+      print: Skriv ut
+      preview: Forhåndsvis
+      pin: Fest
+      unpin: Løsne
+      search: Søk
+      filter: Filtrer
+      back: Tilbake
+      next: Neste
+      close: Lukk
+      reopen: Gjenåpne
+      add: Legg til
+      save: Lagre
+      save_template: Lagre mal
+      save_as_template: Lagre som mal
+      fork_template: Lag en kopi av malen
+      export_json: Eksporter json
+      import_json: Importer json
+      move: Flytt
+      save_changes: Lagre endringer
+      update_settings: Oppdater innstillinger
+      reply: Svar
+      edit: Rediger
+      rearrange: Endre rekkefølge
+      remove: Fjern
+      undo_remove: Angre fjerning
+      like: Lik
+      unlike: Liker ikke lenger
+      update: Oppdater
+      cancel: Avbryt
+      confirm: Bekreft
+      hide: Skjul
+      unhide: Vis igjen
+      show_more: Vis mer
+      show_fewer: Vis færre
+      view_count_more: Vis %{count} til
+      view_count_responses: Vis %{count} svar
+      count_more: "%{count} til"
+      count_responses: "%{count} svar"
+      view_all: Vis alle
+      add_subgroup: Ny undergruppe
+      loading: Laster
+      translate: Oversett
+      original: Original
+      upload: Last opp
+      uploading: Laster opp
+      load_more: Last inn flere
+      share: Del
+      ok: Ok
+      retry: Prøv igjen
+      clear: Tøm
+      done: Ferdig
+      start: Start
+      delete: Slett
+      discard: Forkast
+      restore: Gjenopprett
+      unsubscribe: Avslutt abonnement
+      subscribe: Abonner
+      unignore: Slutt å ignorere
+      remind: Minn på
+      resend: Send på nytt
+      send: Send
+      joined: Ble med
+      last_seen: Sist sett
+      invite: Inviter
+      resent: Invitasjon sendt på nytt
+      redact: Sladd
+      unredact: Gjenopprett
+      export: Eksporter
+      fork: Forgren
+      apply: Bruk
+      add_people: Legg til personer
+      zoom: Zoom
+      align: Juster
+      customize: Tilpass
+    formatting_help:
+      label: Formatering
+      title: Lær å bruke Markdown til å formatere teksten din
+  merge_accounts:
+    email_may_belong_to_another_account: Hvis denne adressen tilhører en annen konto, kan du slå sammen kontoene
+    modal:
+      title: Slå sammen kontoer
+      helptext: Du kan slå sammen kontoen til <strong>%{sourceEmail}</strong> med kontoen til <strong>%{targetEmail}</strong>. Klikk på Bekreft, så sendes en e-post til %{targetEmail} for å starte prosessen.
+      helptext_and_signout: Du kan slå sammen kontoen til <strong>%{sourceEmail}</strong> med kontoen til <strong>%{targetEmail}</strong>. Klikk på Bekreft, så sendes en e-post til %{targetEmail} for å starte prosessen. Du blir logget ut, slik at du kan logge inn på kontoen du slår sammen til, og fullføre sammenslåingen.
+      submit: Bekreft
+      flash: Bekreftelsesepost sendt
+      flash_and_signout: Bekreftelsesepost sendt til %{targetEmail}. Du er nå logget ut, slik at du kan logge inn på kontoen du slår sammen til, og fullføre sammenslåingen.
+      generic_helptext: Skriv inn e-postadressen til den andre kontoen. Hvis kontoen finnes, sender Loomio en e-post med instruksjoner for å bekrefte sammenslåingen.
+      email_label: E-post til den andre kontoen
+      send_verification: Send bekreftelsesepost
+      generic_flash_and_signout: Hvis en konto bruker denne e-postadressen, er en bekreftelsesepost sendt. Du er nå logget ut, slik at du kan fortsette med den andre kontoen
+      destination_helptext: Denne kontoen (%{sourceEmail}) slås sammen med kontoen du vil beholde. Skriv inn e-postadressen til kontoen du vil beholde. Hvis den finnes, sender Loomio en e-post til adressen for å bekrefte sammenslåingen.
+      destination_email_label: E-post til kontoen du vil beholde
+    email_taken: Denne e-postadressen er allerede knyttet til en annen bruker. Tilhører den deg?
+    find_out_more: Les mer.
+    placeholder_modal_text: |
+      <p>Hvis du vil slå sammen to kontoer, skriver du inn e-postadressen til den andre kontoen i e-postfeltet på profilsiden din og følger instruksjonene som vises.</p>
+      <p>Trenger du hjelp? <a href="/contact" target="_blank">Kontakt oss</a>.
+  emoji_picker:
+    search: Søk
+    common: Ofte brukt
+  ordinal:
+    _1: '1.'
+    _2: '2.'
+    _3: '3.'
+    _4: '4.'
+    _5: '5.'
+    _6: '6.'
+    _7: '7.'
+    _8: '8.'
+    _9: '9.'
+    _10: '10.'
+  auth:
+    oauth_cancelled: Innloggingen ble avbrutt
+    switching_accounts: Bytter konto. Logg inn med opplysningene til den nye kontoen din.
+  devise:
+    sessions:
+      signed_up: Du er registrert
+    failure:
+      inactive: Det finnes en deaktivert konto med denne e-postadressen. Kontakt oss hvis du vil aktivere kontoen din igjen.
+  error_page:
+    forbidden: Du har ikke tilgang til å gjøre dette.
+    forbidden_view: Du har ikke tilgang til å se dette.
+    signed_in_account_tip: Du kan være logget inn på feil konto. Logg ut og deretter inn med en annen e-postadresse.
+    page_not_found: Fant ikke siden. Den kan ha blitt slettet eller flyttet.
+    internal_server_error: Serverfeil. Prøv igjen.
+  verify_email_notice:
+    please_verify: Takk for at du deltar. Sjekk e-posten din for en lenke til å bekrefte stemmen din.
+  previous_polls_page:
+    heading: Aktiviteter i %{name}
+    polls_count: Viser %{loaded} av %{total} beslutninger
+    search_activities: Søk i beslutninger
+  email_to_group:
+    email_released: E-post frigitt og alias opprettet
+    not_available_to_trial_or_demo: Denne funksjonen er ikke tilgjengelig for prøve- eller demogrupper
+    review_email: Se gjennom e-post
+    add_alias: Legg til alias
+    who_is_the_owner_of_email: Hvem eier %{email}?
+    is_name_the_owner_of_email: Eier %{name} %{email}?
+    all_email_will_belong_to_name: Alle meldinger fra %{email} vil få %{name} som avsender
+    email_aliases: Aliaser og ignorerte adresser
+    belongs_to_name: Tilhører %{name}
+    block_email: Blokker adresse
+    no_emails_to_release: Ingen e-poster venter på frigivelse
+    release_rules: Regler for frigivelse
+    confirm_block: Blokkere denne e-postadressen?
+    confirm_block_body: Denne e-posten og alle senere e-poster fra %{sender} vil bli ignorert.
+    confirm_delete: Slette denne e-posten?
+    confirm_delete_body: Denne e-posten blir slettet. Fremtidige e-poster fra %{sender} blir ikke berørt.
+    unreleased_emails: E-poster som venter på frigivelse
+    start_a_discussion_by_email: Start en diskusjon via e-post
+    send_email_to_start_discussion: Send en e-post til denne adressen for å starte en diskusjon i gruppen din.
+    subject_body_attachments: E-postens emne blir tittelen på diskusjonen, og teksten blir beskrivelsen. Vedlegg blir også kopiert over.
+    copy_address: Kopier adresse
+    email_me_this_address: Send meg adressen på e-post
+    email_address_copied_to_clipboard: E-postadresse kopiert til utklippstavlen
+    forward_email_to_move_conversation: 'Tips: Videresend en e-postsamtale til Loomio når du trenger å ta en beslutning eller bevare samtalen.'
+  volume_levels:
+    loud: Høyt
+    normal: Normalt
+    quiet: Stille
+    mute: Demp
+    unmute: Opphev demping
+  pin_event_form:
+    title: Legg til på tidslinjen
+    title_label: Tittel
+    hint: 'Tips til neste gang: Prøv å markere litt tekst før du klikker på "Fest".'
+  change_volume_form:
+    mobile_channel: Mobil
+    email_and_mobile_channel: E-post og mobil
+    volume_email_label: E-post
+    volume_push_label: Mobil
+    delivery_method: Leveringsmåte
+    how_do_you_want_to_stay_updated: Hvordan vil du holde deg oppdatert?
+    catch_up_daily_hint: Oppsummeringen din er en daglig e-post med varsler du ikke har sett og aktivitet du ikke har lest
+    catch_up_every_second_day_hint: Oppsummeringen din er en e-post annenhver dag med varsler du ikke har sett og aktivitet du ikke har lest
+    catch_up_weekly_hint: Oppsummeringen din er en ukentlig e-post med varsler du ikke har sett og aktivitet du ikke har lest
+    context_title:
+      thread: Varselinnstillinger for tråden
+      group: Varselinnstillinger for gruppen
+      default: Standard varselinnstillinger
+    context:
+      thread: denne tråden
+      group: denne gruppen
+      default: grupper du blir med i
+    catch_up_only_option: Bare oppsummering
+    no_email_updates_option: Ingen e-postoppdateringer
+    no_push_updates_option: Ingen mobiloppdateringer
+    in_app_only_option: Bare i appen
+    catch_up_only_description: Ta med aktivitet fra %{context} i oppsummeringen min
+    catch_up_only_with_notifications_description: Ta med varsler og annen aktivitet fra %{context} i oppsummeringen min
+    no_email_updates_description: Ikke send meg e-post om aktivitet i %{context}
+    no_push_updates_description: Ikke send mobilvarsler om aktivitet i %{context}
+    email_when_notified_description: Send meg e-post når jeg får et varsel
+    email_when_notified_with_catch_up_description: Send meg e-post når jeg får et varsel, og ta med resten i oppsummeringen min
+    push_when_notified_description: Send et mobilvarsel når jeg får et varsel
+    push_when_notified_with_catch_up_description: Send et mobilvarsel når jeg får et varsel, og ta med resten i oppsummeringen min
+    email_all_activity_description: Send meg e-post hver gang det er aktivitet i %{context}
+    push_all_activity_description: Send et mobilvarsel hver gang det er aktivitet i %{context}
+    all_activity_option: All aktivitet
+    when_notified_option: Når jeg får et varsel
+    muted_option: Dempet
+    off_option: Av
+    volume_channel_label: Hvordan skal vi holde deg oppdatert?
+    email_channel: E-post
+    push_channel: Mobil
+    email_and_push_channel: E-post og mobil
+    when_do_you_want_to_be_emailed: Når vil du få e-post?
+    when_do_you_want_to_be_emailed_thread: Når vil du få e-post om denne tråden?
+    change_your_email_settings: Endre e-postinnstillingene dine
+    when_would_you_like_to_be_emailed_discussion: Når vil du få e-post om denne diskusjonen?
+    when_would_you_like_to_be_emailed_poll_type: Når vil du få e-post om denne %{poll_type}?
+    when_would_you_like_to_be_emailed_group: Når vil du få e-post om denne gruppen?
+    changes_all_discussions_and_polls_in_group: Dette endrer innstillingen for alle diskusjoner og avstemninger i gruppen.
+    apply_to_all_threads_in_group: Bruk disse innstillingene for alle tråder i %{group}
+    what_do_the_options_mean: Hva betyr alternativene?
+    what_the_options_mean: Hva alternativene betyr
+    loud_desc: Hver gang noen deltar
+    normal_desc: Når noen varsler meg
+    quiet_desc: Aldri
+    loud_option: Hver gang noen deltar (All aktivitet)
+    normal_option: Når noen vil ha min oppmerksomhet (Ved varsel)
+    quiet_option: Ingen e-post om denne tråden (Av)
+    quiet_explained: Du får ikke e-post, selv når noen prøver å varsle deg.
+    normal_explained: Når noen skriver navnet ditt i feltet "Varsle" i en diskusjon eller avstemning, eller {'@'}omtaler gruppen.
+    normal_excludes_mentioning_html: Det finnes en egen innstilling for når noen {'@'}omtaler deg (f.eks. når de svarer deg i en kommentar). <a href="%{url}">Klikk her for å endre innstillinger for @omtaler</a>
+    loud_explained: Du får e-post hver gang det kommer en ny kommentar, noen stemmer eller starter en avstemning eller tråd.
+    explain_scope:
+      thread: Dette endrer når du får varsler om denne tråden
+      group: Dette endrer når du får varsler om alle tråder i gruppen
+    simple:
+      label: Varsler
+      loud: Abonnerer
+      normal: Normal
+      quiet: Ignorer
+      question: Når vil du bli varslet?
+      loud_explain: hver gang det er aktivitet
+      normal_explain: når noen ber om din oppmerksomhet
+      quiet_explain: ingen varsler
+    aria_label: Skjema for å endre e-postinnstillinger
+    loud_label: All aktivitet
+    normal_label: Kunngjøringer
+    quiet_label: Ingen e-post
+    mute_label: Demp
+    saved: Varselinnstillinger oppdatert
+    discussion:
+      title: E-post om tråden
+      loud_description: Du får e-post om all aktivitet i denne tråden.
+      normal_description: Du får bare e-post om viktig aktivitet i denne tråden.
+      quiet_description: Du får ingen e-post om aktivitet i denne tråden.
+      apply_to_all: Bruk disse innstillingene for alle diskusjoner i denne gruppen.
+      group: Endre varsler for gruppen
+      user: Endre brukerens varselinnstillinger
+      messages:
+        loud: Du får e-post om aktivitet i denne tråden.
+        normal: Du får e-post om forslag i denne tråden.
+        quiet: Du får ikke e-post om denne tråden.
+    membership:
+      title: Varsler for %{title}
+      loud_description: Du får e-post hver gang det er aktivitet i denne gruppen.
+      normal_description: Du får e-post hver gang det er aktivitet i denne gruppen.
+      quiet_description: Du får ikke e-post om aktivitet i denne gruppen.
+      apply_to_all: Bruk disse innstillingene for alle gruppene mine.
+      apply_to_organization: Bruk for alle grupper i %{organization}
+      messages:
+        loud: Du får e-post om all aktivitet i denne gruppen.
+        normal: Du får bare e-post om kunngjøringer i denne gruppen.
+        quiet: Du får ikke e-post om denne gruppen.
+    all_groups:
+      title: Varselinnstillinger for alle grupper
+      loud_description: Du får e-post om all aktivitet i alle gruppene dine.
+      normal_description: Du får bare e-post om viktig aktivitet i alle gruppene dine.
+      quiet_description: Du får ikke e-post om aktivitet i noen av gruppene dine.
+      messages:
+        loud: Du får e-post om all aktivitet i alle gruppene dine.
+        normal: Du får bare e-post om kunngjøringer i alle gruppene dine.
+        quiet: Du får ikke e-post om noen av gruppene dine.
+    user:
+      title: E-postinnstillinger for nye grupper
+      loud_description: Du får e-post hver gang det er aktivitet i nye grupper du blir med i.
+      normal_description: Du får e-post om kunngjøringer i nye grupper du blir med i.
+      quiet_description: Du får ikke e-post om aktivitet i nye grupper du blir med i.
+      apply_to_all: Bruk disse innstillingene for alle gruppene mine.
+      messages:
+        loud: Du får e-post om all aktivitet i nye grupper.
+        normal: Du får e-post om kunngjøringer i nye grupper.
+        quiet: Du får ikke e-post om nye grupper.
+  push_notifications:
+    title: Pushvarsler
+    subtitle: Motta varsler i denne nettleseren
+    not_supported: Pushvarsler er ikke tilgjengelige i denne nettleseren
+    ios_add_to_home_screen_before_enabling: På iPhone eller iPad bruker du Del for å legge Loomio til på Hjem-skjermen. Åpne Loomio fra det nye ikonet, og slå deretter på pushvarsler her.
+    permission_denied: Pushvarsler er blokkert i nettleserinnstillingene dine
+    manage_devices: Administrer enheter for pushvarsler
+    enabled: Pushvarsler er slått på for denne nettleseren
+    disabled: Pushvarsler er slått av for denne nettleseren
+    device_removed: Enhet for pushvarsler fjernet
+    enable_device: Slå på i denne nettleseren
+    disable_device: Slå av i denne nettleseren
+    devices: Aktiverte nettlesere
+    browser_device: Nettleser
+    remove_device: Fjern nettleser
+    enable_from_loomio: Slå på pushvarsler i varselinnstillingene mens du er logget inn på Loomio
+  lock_thread_modal:
+    body: Lås tråder for å fjerne dem fra listen over åpne tråder og hindre folk i å kommentere.
+    explanation: Lås tråder for å hindre folk i å kommentere eller gjøre flere endringer
+  inbox:
+    clear: Tøm
+    latest: Siste
+    unread: Ulest
+    closing_in: 'Avsluttes '
+  sign_up_form:
+    password_label: 'Passord:'
+    password_confirmation_label: 'Passordet en gang til:'
+  signed_out_modal:
+    aria_label: Økten er avsluttet
+    title: Økten din er avsluttet
+    message: Du er logget ut fra et annet vindu. Logg inn igjen for å fortsette.
+    ok: OK
+  comment_reply_form:
+    aria_label: Legg til et svar
+  comment_form:
+    add_a_comment: Legg til en kommentar
+    attachments:
+      add_attachment: Legg ved fil
+      remove_attachment: Fjern vedlegg
+    messages:
+      created: Kommentar lagt til
+      replied: "%{name} er varslet om svaret"
+      updated: Kommentar oppdatert
+      destroyed: Kommentar slettet
+      removed: Kommentar fjernet
+      too_long: Kommentaren må være på høyst %{count} tegn
+    say_something: Si noe...
+    share_your_thoughts: Del tankene dine…
+    type_at_to_notify_people: Skriv {'@'} for å varsle folk
+    edit_comment: Rediger kommentar
+    delete_comment: Slett kommentar
+    cancel_reply: Avbryt svar
+    confirm_delete_message: Er du sikker på at du vil slette denne kommentaren?
+    confirm_delete: Slett kommentar
+    in_reply_to: Svar til %{name}
+    share_on_poll: Still et spørsmål eller del ny informasjon
+    write_a_comment: Skriv en kommentar...
+    post_comment: Publiser kommentar
+    submit_button:
+      label: Publiser
+    private_privacy_notice: Kommentaren din blir bare synlig for medlemmer av %{groupName}.
+    public_privacy_notice: Kommentaren din blir synlig for alle på nettet.
+    sign_in: Logg inn for å delta
+  sidebar:
+    getting_started: Kom i gang
+    get_mobile_app: Hent mobilappen
+    get_mobile_app_subtitle: Hold deg oppdatert, diskuter og stem fra mobilen
+    add_profile_picture: Legg til profilbilde
+    add_profile_picture_subtitle: Hjelp folk å kjenne deg igjen
+    user_settings: Brukerinnstillinger
+    my_groups: Mine grupper
+    other_groups: Andre grupper
+    all_groups: Alle grupper
+    invite_only_discussions: Diskusjoner kun for inviterte
+    direct_discussions: Direkte diskusjoner
+    direct_threads: Direktetråder
+    unread_discussions: Uleste diskusjoner
+    unread_discussions_count: Uleste diskusjoner (%{count})
+    unread_threads: Uleste tråder
+    unread_threads_count: Uleste tråder (%{count})
+    votes_count: 1 stemme | {count} stemmer
+    new_group: Ny gruppe
+    new_subgroup: Ny undergruppe
+    start_subgroup: Ny undergruppe
+    explore: Offentlige grupper
+    explore_groups: Utforsk grupper
+    find_a_group: Finn en gruppe
+    start_decision: Ny beslutning
+    more_groups: Flere grupper
+    template_gallery: Malgalleri
+    examples_and_templates: Eksempler & maler
+    help_docs: Hjelp
+    a_detailed_guide_to_loomio: En grundig veiledning til Loomio
+    talk_to_the_loomio_team: Snakk med Loomio-teamet
+    aria_labels:
+      heading: Sidefelt
+      threads_list: Trådhandlinger
+      groups_list: Grupper
+      user_list: Brukerhandlinger
+  strand_nav:
+    jump_to: Hopp til
+    timeline: Tidslinje
+    top: Øverst
+    start: Start
+    bottom: Nederst
+    latest: Siste
+    newest: Nyeste
+    new_to_you: Nytt for deg
+    unread: Ulest
+    oldest: Eldste
+    return: Tilbake
+    end: Slutten
+    notifications: Varsler
+    email_all_activity: E-post om all aktivitet
+    email_notifications: E-post ved varsel
+    email_none: Ingen e-post
+    email_and_push_when_notified: E-post & mobil ved varsel
+    email_when_notified: E-post ved varsel
+    push_when_notified: Mobil ved varsel
+    daily_catch_up_email: Daglig oppsummerings-e-post
+    catch_up_email_every_second_day: Oppsummerings-e-post annenhver dag
+    weekly_catch_up_email: Ukentlig oppsummerings-e-post
+    in_app_only: Bare i appen
+    email_and_device_when_notified: E-post & mobil - ved varsel
+    device_notification_when_notified: Mobilvarsel ved varsel
+    no_notifications: Ingen varsler
+    newest_first: Nyeste først
+    oldest_first: Eldste først
+    showing_latest: Viser siste
+    showing_unread: Viser uleste
+    add_comment: Legg til kommentar
+    start_decision: Start beslutning
+  search_modal:
+    all_content: Alt innhold
+    best_match: Beste treff
+    any_tag: Alle tagger
+    all_subgroups: Alle undergrupper
+    parent_only: Bare hovedgruppen
+  navbar:
+    thread_nav: Trådmeny
+    search_discussions_in_group: Søk i diskusjoner i %{name}
+    search_polls: Søk i avstemninger i %{name}
+    search_members: Søk etter medlemmer i %{name}
+    search_subgroups: Søk etter medlemmer i %{name}
+    search_members_short: Søk etter medlemmer
+    search_files_short: Søk etter filer
+    search_subgroups_short: Søk i undergrupper
+    search_files: Søk etter filer i %{name}
+    recent_title: Gå til oversikten
+    unread_title: Vis ulest aktivitet
+    notifications: Varselpanel
+    search:
+      close: Lukk søkepanelet
+      placeholder: Søk
+      loading: Laster resultat...
+      comments: Kommentarer
+    sign_in: Logg inn
+    toggle_sidebar: Vis eller skjul sidepanelet
+    open_sidebar: Åpne sidepanelet
+    close_sidebar: Lukk sidepanelet
+    logo_title: Hjem
+    group_and_subgroups: "%{group} & undergrupper"
+  user_dropdown:
+    pin_sidebar: Fest sidepanelet
+    unpin_sidebar: Løsne sidepanelet
+    enable_beta_features: Slå på betafunksjoner
+    disable_beta_features: Slå av betafunksjoner
+    theme: Tema
+    light: Lyst
+    light_blue: Lyseblått
+    dark: Mørkt
+    dark_blue: Mørkeblått
+    os: Operativsystem
+    button_label: Brukermeny
+    edit_profile: Rediger profil
+    email_settings: Varselinnstillinger
+    mobile_app_settings: Mobilinnstillinger
+    help: Hjelp
+    whats_new: Hva er nytt
+    contact_site_name: Kontakt %{site_name}
+    contact_support: Kontakt brukerstøtte
+    sign_out: Logg ut
+    beta_collab: "\U0001F9EA Betafunksjoner er slått på!"
+    outcomes: Konklusjoner
+  strand_members_list:
+    manage_thread_members: Administrer trådmedlemmer
+    find_or_invite_people: Finn eller inviter folk
+    invite_or_notify_explanation: Nye personer blir invitert til tråden. De som allerede er i tråden, blir varslet på nytt.
+    invite_or_notify: Inviter eller varsle
+    member_page_count: "%{first}–%{last} av %{total}"
+    guest_access_info: Gjester invitert via e-post kan delta i denne tråden uten tilgang til andre tråder i gruppen
+    notify_members_or_invite_guests_info: Varsle gruppemedlemmer ved navn, eller inviter andre via e-postadresse. Inviterte gjester kan delta i denne tråden, men får ikke tilgang til andre tråder i gruppen.
+    notify_members_info: Skriv inn navn på gruppemedlemmer for å varsle dem om denne tråden.
+    specified_voters_only_warning: Denne tråden har avstemninger der bare utvalgte personer kan stemme. Å legge til noen her gir dem ikke stemmerett — bruk "legg til velgere" i avstemningen i stedet.
+  membership_card:
+    thread_members: Trådmedlemmer
+    group_members: Gruppemedlemmer
+    discussion_members: Diskusjonsmedlemmer
+    poll_members: Medlemmer i %{pollType}
+    voters: Velgere
+    invite_to_group: Inviter til gruppen
+    invite_to_discussion: Inviter til diskusjonen
+    invite_to_poll: Inviter til å stemme
+    invite_to_wip_poll: Inviter til å gi tilbakemelding
+    invitations: Invitasjoner
+  membership_notification_history:
+    invitation_delivery_history: Leveringshistorikk for invitasjoner
+    email_delivery_blocked: Loomio har blokkert e-postlevering til denne adressen
+    delivery_result:
+      delivered: Levert
+      failed: Mislyktes
+    could_not_load_history: Kunne ikke laste varselhistorikken
+    no_invitations_recorded: Ingen invitasjoner registrert
+    membership_created: Invitasjon
+    membership_resent: Invitasjon sendt på nytt
+    no_custom_message: Ingen personlig melding
+    pending: E-post venter
+    not_sent: Ingen e-postlevering registrert
+    sent: Sendt til e-posttjenesten
+    delivered: Godtatt av mottakerens e-postserver
+    delayed: Leveringsforsinkelse meldt
+    rejected: E-post avvist
+    bounced: Retur meldt
+    complained: Søppelpostklage meldt
+    skipped: E-post ikke sendt
+  membership_dropdown:
+    view_profile: Vis profil
+    set_name_and_username: Angi navn og brukernavn
+    set_title: Angi tittel
+    resend: Send invitasjon på nytt
+    invitation_resent: Invitasjon sendt på nytt
+    make_coordinator: Gjør til admin
+    demote_coordinator: Fjern adminrollen
+    revoke_admin: Fjern adminrettigheter
+    make_delegate: Gjør til delegat
+    revoke_delegate: Fjern delegatrollen
+    remove_from:
+      discussion: Fjern fra diskusjonen
+      group: Fjern fra gruppen
+      poll: Fjern fra %{pollType}
+    cancel_invitation: Avbryt invitasjonen
+  notification_nouns:
+    comment: kommentar
+    discussion: diskusjon
+    outcome: konklusjon
+    stance: stemme
+  notifications:
+    header: Varsler
+    no_notifications: Du har ingen varsler
+    email_subject:
+      unknown_sender: Se gjennom e-post fra ukjent avsender
+      comment_replied_to: "%{actor} svarte deg i: %{title}"
+      discussion_announced: "%{title}"
+      discussion_edited: "%{actor} redigerte konteksten for diskusjonen: %{title}"
+      discussion_closed: "%{actor} lukket diskusjonen: %{title}"
+      thread_locked: "%{actor} låste tråden: %{title}"
+      invitation_accepted: "%{actor} godtok invitasjonen din til å bli med i %{title}"
+      membership_created: "%{actor} inviterte deg til å bli med i %{title} på %{site_name}"
+      membership_resent: "%{actor} inviterte deg til å bli med i %{title} på %{site_name}"
+      membership_requested: "%{actor} ba om å bli med i %{title}"
+      membership_request_approved: "%{actor} godkjente forespørselen din om å bli med i %{title}"
+      membership_request_declined: Forespørselen din om å bli med i %{title} ble avslått
+      new_comment: "%{actor} kommenterte i: %{title}"
+      new_coordinator: "%{actor} gjorde deg til admin for %{title}"
+      new_delegate: "%{actor} gjorde deg til delegat med stemmerett i %{title}"
+      new_discussion: "%{title}"
+      outcome_announced: 'Konklusjon for %{poll_type}: %{title}'
+      outcome_created: 'Konklusjon for %{poll_type}: %{title}'
+      outcome_updated: 'Konklusjon for %{poll_type} oppdatert: %{title}'
+      outcome_review_due: 'Det er på tide å se gjennom konklusjonen for: %{title}'
+      poll_announced: 'Stem: %{title}'
+      poll_closed_by_user: "%{actor} lukket %{poll_type}: %{title}"
+      poll_closing_soon: "%{poll_type} lukkes om 24 timer: %{title}"
+      poll_closing_soon_author: 'Din %{poll_type} lukkes om 24 timer: %{title}'
+      poll_created: "%{poll_type}: %{title}"
+      poll_edited: "%{actor} oppdaterte %{poll_type}: %{title}"
+      poll_expired: "%{poll_type} er lukket: %{title}"
+      poll_expired_author: 'Publiser en konklusjon: %{title}'
+      poll_option_added: "%{actor} la til alternativer i %{title}"
+      poll_reopened: 'Avstemningen er forlenget: %{title}'
+      poll_reminder: "%{actor} minner deg på å stemme i %{title}"
+      poll_reminder_wip: "%{actor} minner deg på å gi tilbakemelding: %{title}"
+      reaction_created: "%{actor} reagerte med %{reaction} på din %{model} i %{title}"
+      stance_created: "%{actor} stemte i: %{title}"
+      stance_updated: "%{actor} stemte i: %{title}"
+      stance_created_option: "%{actor} stemte %{option} i %{title}"
+      user_added_to_group: "%{actor} la deg til i gruppen: %{title}"
+      user_mentioned: "%{actor} omtalte deg i: %{title}"
+      group_mentioned: "%{actor} omtalte gruppen i: %{title}"
+      user_reminded: "%{actor} minner deg på å stemme i: %{title}"
+    with_title:
+      unknown_sender: Se gjennom e-post fra en ukjent avsender
+      comment_replied_to: "%{actor} svarte deg i: %{title}"
+      discussion_announced: "%{actor} inviterte deg til diskusjonen: %{title}"
+      discussion_edited: "%{actor} redigerte diskusjonens kontekst: %{title}"
+      discussion_closed: "%{actor} lukket diskusjonen: %{title}"
+      thread_locked: "%{actor} låste tråden: %{title}"
+      invitation_accepted: "%{actor} godtok invitasjonen din til å bli med i %{title}"
+      membership_created: "%{actor} inviterte deg til å bli med i %{title} på %{site_name}"
+      membership_resent: "%{actor} inviterte deg til å bli med i %{title} på %{site_name}"
+      membership_requested: "%{actor} ba om å bli med i %{title}"
+      membership_request_approved: "%{actor} godkjente forespørselen din om å bli med i %{title}"
+      membership_request_declined: Forespørselen din om å bli med i %{title} ble avslått
+      new_comment: "%{actor} kommenterte i: %{title}"
+      new_coordinator: "%{actor} gjorde deg til admin for %{title}"
+      new_delegate: "%{actor} gjorde deg til delegat med stemmerett i %{title}"
+      new_discussion: "%{actor} startet en diskusjon: %{title}"
+      outcome_announced: "%{actor} publiserte en konklusjon for %{poll_type}: %{title}"
+      outcome_created: "%{actor} publiserte en konklusjon for %{poll_type}: %{title}"
+      outcome_updated: "%{actor} oppdaterte konklusjonen for %{poll_type}: %{title}"
+      outcome_review_due: 'Det er på tide å se gjennom konklusjonen for: %{title}'
+      poll_announced: "%{actor} inviterte deg til å stemme: %{title}"
+      poll_closed_by_user: "%{actor} lukket %{poll_type}: %{title}"
+      poll_closing_soon: "%{poll_type} lukkes om 24 timer: %{title}"
+      poll_closing_soon_author: 'Din %{poll_type} lukkes om 24 timer: %{title}'
+      poll_created: "%{actor} opprettet en %{poll_type}: %{title}"
+      poll_edited: "%{actor} oppdaterte %{poll_type}: %{title}"
+      poll_expired: "%{poll_type} er lukket: %{title}"
+      poll_expired_author: 'Del konklusjonen for din %{poll_type}: %{title}'
+      poll_option_added: "%{actor} la til alternativer i %{title}"
+      poll_reopened: "%{actor} gjenåpnet %{poll_type}: %{title}"
+      poll_reminder: "%{actor} minner deg på å stemme i %{title}"
+      poll_reminder_wip: "%{actor} minner deg på å gi tilbakemelding: %{title}"
+      reaction_created: "%{actor} reagerte med %{reaction} på din %{model} i %{title}"
+      stance_created: "%{actor} stemte i: %{title}"
+      stance_updated: "%{actor} stemte i: %{title}"
+      stance_created_option: "%{actor} stemte %{option} i %{title}"
+      user_added_to_group: "%{actor} la deg til i gruppen: %{title}"
+      user_mentioned: "%{actor} omtalte deg i: %{title}"
+      group_mentioned: "%{actor} omtalte gruppen i: %{title}"
+      user_reminded: "%{actor} minner deg på å stemme i: %{title}"
+    without_title:
+      unknown_sender: Se gjennom e-post fra ukjent avsender
+      discussion_announced: "%{actor} inviterte deg til en diskusjon"
+      discussion_edited: "%{actor} redigerte diskusjonens kontekst"
+      discussion_closed: "%{actor} lukket diskusjonen"
+      thread_locked: "%{actor} låste tråden"
+      group_announced: "%{actor} inviterte deg til en gruppe"
+      comment_replied_to: "%{actor} svarte deg"
+      new_discussion: "%{actor} startet en diskusjon"
+      new_comment: "%{actor} kommenterte i en diskusjon"
+      membership_created: "%{actor} inviterte deg til å bli med i en gruppe"
+      membership_resent: "%{actor} inviterte deg til å bli med i en gruppe"
+      membership_requested: "%{actor} ba om å bli med i gruppen din"
+      membership_request_approved: "%{actor} godkjente forespørselen din om å bli med i %{title}"
+      membership_request_declined: Forespørselen din om å bli med i %{title} ble avslått
+      outcome_announced: "%{actor} delte en konklusjon for %{poll_type}"
+      outcome_created: "%{actor} delte en konklusjon for %{poll_type}"
+      outcome_updated: "%{actor} oppdaterte konklusjonen"
+      outcome_review_due: Det er på tide å vurdere konklusjonen for %{poll_type}
+      poll_announced: "%{actor} inviterte deg til å stemme i %{poll_type}"
+      poll_announced_wip: "%{actor} ønsker tilbakemelding fra deg på %{poll_type}"
+      poll_closed_by_user: "%{actor} lukket %{poll_type}"
+      poll_closing_soon: "%{poll_type} lukkes om 24 timer"
+      poll_closing_soon_author: Din %{poll_type} lukkes om 24 timer
+      poll_created: "%{actor} opprettet %{poll_type}"
+      poll_edited: "%{actor} oppdaterte %{poll_type}"
+      poll_expired: "%{poll_type} er lukket"
+      poll_expired_author: Del konklusjonen for din %{poll_type}
+      poll_option_added: "%{actor} la til alternativer i %{poll_type}"
+      poll_reopened: "%{actor} gjenåpnet %{poll_type}"
+      poll_reminder: "%{actor} minner deg på å stemme"
+      poll_reminder_wip: "%{actor} minner deg på å gi tilbakemelding"
+      reaction_created: "%{actor} reagerte med %{reaction} på din %{model}"
+      stance_created: "%{actor} stemte"
+      stance_updated: "%{actor} stemte"
+      stance_created_option: "%{actor} stemte %{option}"
+      user_mentioned: "%{actor} omtalte deg"
+      group_mentioned: "%{actor} omtalte gruppen"
+      user_reminded: "%{actor} minner deg på å stemme"
+    hints:
+      poll_closing_soon: Nå passer det å stemme, ombestemme deg eller oppfordre andre til å delta.
+      poll_closing_soon_author: Du kan minne folk på å stemme eller forlenge fristen.
+      outcome_review_due: Vurder å starte en avstemning for tilbakemeldinger eller en ny diskusjon om hvordan beslutningen er gjennomført.
+  discussion_fork_actions:
+    helptext: Velg det du vil flytte til en annen diskusjon
+    move: Flytt
+    search_placeholder: Finn diskusjon etter tittel
+    moved: Flytter kommentarer, dette kan ta litt tid
+    move_to_existing_thread: Flytt til eksisterende diskusjon
+    start_new_thread: Eller start en ny diskusjon
+  discussion_template:
+    browse_public_templates: Bla i malgalleriet
+    browse_example_templates: Bla i eksempelmaler
+    example_templates: Eksempelmaler
+    example_discussion_templates: Eksempler på diskusjonsmaler
+    start_a_new_discussion: Start en ny diskusjon
+    start_discussion: Start en diskusjon
+    start_a_direct_discussion: Start en direkte diskusjon
+    discussion_template_saved: Diskusjonsmal lagret
+    these_are_public_templates: Du kan kopiere eller tilpasse disse malene til gruppen din
+    browse_public_templates_hint: Lag en ny diskusjonsmal fra bunnen av, eller bruk et eksempel som utgangspunkt.
+    browse_example_use_hint: Klikk på maltittelen for å <b>starte en diskusjon</b>.
+    browse_example_fork_hint: "<b>Klikk på forgreningsikonet</b> for å lage en ny diskusjonsmal med eksemplet som utgangspunkt."
+    browse_example_make_a_copy_hint: "<b>Klikk på kopiikonet</b> for å lage en ny diskusjonsmal med eksemplet som utgangspunkt"
+    new_discussion_template_title: Ny diskusjonsmal
+    new_template_from_blank: Ny mal fra bunnen av
+    new_template_from_blank_subtitle: Lag en ny mal som passer en prosess i organisasjonen din
+    these_are_templates: Dette er diskusjonsmalene i gruppen din.
+    these_are_templates_v3: Dette er diskusjonsmalene i gruppen din. Klikk på en mal for å starte en ny diskusjon.
+    these_are_templates_admin_hint: Du kan skjule maler du ikke bruker og tilpasse resten til dine behov.
+    process_name_placeholder: f.eks. Ukentlig statusmøte
+    process_subtitle_placeholder: f.eks. En kort innsjekk med teamet hver uke
+    default_title_placeholder: f.eks. Statusmøte - 15. januar
+    default_title_label: Standardtittel
+    default_title_hint: Fyll ut tittelfeltet med tekst som kan redigeres. Dette er valgfritt - la feltet stå tomt hvis du er usikker.
+    title_placeholder_label: Eksempeltittel
+    title_placeholder_hint: Et eksempel som vises i bakgrunnen av tittelfeltet
+    title_placeholder_placeholder: f.eks. Slik ser bakgrunnstekst ut
+    example_description_label: Eksempelbeskrivelse
+    example_description_placeholder: Lag en mal som folk kan bruke til å starte en tråd
+    hidden_templates: Skjulte maler
+    more_templates: Flere maler
+    fewer_templates: Færre maler
+    show_hidden_templates: Vis skjulte maler
+    show_fewer: Vis færre
+    choose_a_group: Velg en gruppe
+    default_templates: Standardmaler
+    or_start_a_direct_discussion: Eller start en direkte diskusjon
+    choose_group_for_templates: Velg en gruppe for å se diskusjonsmalene
+    start_direct_discussion: Start direkte diskusjon
+    confirm_delete: Er du sikker på at du vil slette denne diskusjonsmalen?
+    add_poll_template: Legg til avstemningsmal
+    add_poll_template_help: Velg avstemningsmaler som hjelper med å fullføre denne prosessen
+    recommended_poll_templates: Anbefalte avstemningsmaler
+    share_in_template_gallery: Del denne malen i det offentlige malgalleriet
+    poll_templates: Avstemningsmaler
+    poll_templates_help: Malene du velger her, vises først når noen klikker på Start en avstemning
+    start_direct_discussion_from_blank: Start en direkte diskusjon fra en tom mal
+    default_to_direct_discussion: Sett gruppefeltet for diskusjoner til "Ingen (direkte diskusjon)" som standard
+    default_to_direct_discussion_helptext: Bruk dette hvis du vil at folk skal starte direkte diskusjoner fra denne malen.
+  discussion_form:
+    none_invite_only_discussion: Ingen (diskusjon kun for inviterte)
+    none_direct_discussion: Ingen (direkte diskusjon)
+    direct_discussion_hint: En direkte diskusjon er bare synlig for dem du inviterer. Den vises ikke i noen gruppes diskusjonsliste — du finner den på siden Direkte diskusjoner.
+    new_discussion_template: Ny diskusjonsmal
+    edit_discussion_template: Rediger diskusjonsmal
+    blank: Ny
+    blank_subtitle: Lag en ny diskusjonsmal for en bestemt prosess
+    new_template: Ny mal
+    new_template_subtitle: Lag et eksempel som andre kan kopiere
+    to: Til
+    invite_only_thread: Diskusjon kun for inviterte
+    direct_discussion: Direkte diskusjon
+    change_log_placeholder: Beskriv gjerne endringene dine. Meldingen legges til i diskusjonen.
+    change_log_label: Hva er endret?
+    invite: Inviter
+    start_discussion: Start diskusjon
+    discussion_updated: Diskusjon oppdatert
+    discussion_created: Diskusjon opprettet
+    discussion_started: Diskusjon startet
+    messages:
+      created: Diskusjon startet
+      updated: Diskusjon oppdatert
+      forked: Diskusjon forgrenet
+    new_discussion_title: Start en diskusjon
+    moving_items_title: Flytt elementer til en annen diskusjon
+    edit_discussion_title: Rediger diskusjon
+    edit_discussion_context: Rediger diskusjonens kontekst
+    group_label: Gruppe
+    group_placeholder: Velg en gruppe
+    title_label: Tittel
+    title_placeholder: Hva vil du diskutere?
+    tags_field_moved: Taggene er flyttet. Klikk på taggikonet øverst til høyre på trådsiden, til høyre for diskusjonens tittel.
+    context_label: Kontekst
+    context_placeholder: Gi litt kontekst for diskusjonen, så folk vet hvordan de kan delta
+    recommended_poll_templates: Anbefalte avstemningsmaler
+    privacy_label: Personvern
+    privacy_public: Alle med lenken kan se denne tråden
+    privacy_private: Bare gruppens medlemmer kan se denne tråden
+    privacy_organisation: Tråden blir synlig for medlemmer av %{parent} og %{group}.
+    fork_notice: En ny tråd opprettes med %{count} elementer fra %{title}
+    notify_group: Varsle gruppen
+  announcement:
+    send_discussion: Send tråd
+    send_group: Inviter folk til %{name}
+    send_poll: Send %{type}
+    send_outcome: Send konklusjon
+    cannot_reveal_when_anonymous: Beklager, vi kan ikke vise hvem som har eller ikke har stemt i en anonym avstemning.
+    topic_notification_history: Varselhistorikk for tråden
+    notification_history: Varselhistorikk
+    discussion_notification_history: Varselhistorikk for diskusjonen
+    group_notification_history: Invitasjonshistorikk for gruppen
+    poll_notification_history: Varselhistorikk for avstemningen
+    outcome_notification_history: Varselhistorikk for konklusjonen
+    comment_notification_history: Varselhistorikk for kommentarer
+    notification_history_explanation: "✓ viser at varselet er lest eller e-posten er åpnet"
+    quick_add: 'Legg til raskt:'
+    any_other_groups: Andre grupper?
+    notified_people: "%{name} varslet %{length} personer:"
+    preview: Forhåndsvis e-post
+    no_notifications_sent: Ingen varsler er sendt
+    history_error: Noe gikk galt. Kunne ikke laste historikken.
+    inviting_guests_to_discussion: Gjester er ikke med i gruppen din og har bare tilgang til denne diskusjonen
+    select_groups: Velg grupper
+    search_by_name_or_email: Søk etter navn, eller skriv inn e-postadresser for å invitere
+    search_by_name: Søk etter personer med navn
+    only_admins_can_announce: Bare gruppeadminer kan varsle hele gruppen
+    only_admins_can_invite: Bare adminer kan invitere gjester
+    only_admins_can_announce_or_invite: Bare gruppeadminer kan varsle hele gruppen eller invitere gjester
+    user_mentioned: "%{name} omtalte %{length} personer:"
+    group_mentioned: "%{name} omtalte gruppen med %{length} personer:"
+    comment_replied_to: "%{name} svarte %{length} personer:"
+    new_discussion: "%{name} inviterte %{length} personer til tråden:"
+    discussion_announced: "%{name} inviterte %{length} personer til tråden:"
+    poll_created: "%{name} inviterte %{length} personer til å stemme:"
+    poll_announced: "%{name} inviterte %{length} personer til å stemme:"
+    outcome_created: "%{name} delte en konklusjon med %{length} personer:"
+    outcome_announced: "%{name} delte en konklusjon med %{length} personer:"
+    announcement_created: "%{name} inviterte %{length} personer til tråden:"
+    discussion_edited: "%{name} redigerte tråden og varslet %{length} personer:"
+    poll_edited: "%{name} redigerte en avstemning og varslet %{length} personer:"
+    outcome_edited: "%{name} redigerte en konklusjon og varslet %{length} personer:"
+    outcome_updated: "%{name} redigerte en konklusjon og varslet %{length} personer:"
+    poll_closing_soon: 'Påminnelsen om at avstemningen til %{name} snart stenger, varslet %{length} personer:'
+    poll_reminder: "%{name} minnet %{length} personer på å stemme:"
+    audiences:
+      group: "%{name}"
+      delegates_of_group: Delegater fra %{name}
+      everyone_in_the_group: Alle i gruppen
+      topic: Alle i tråden
+      voters: Alle som er invitert til å stemme
+      everyone_who_voted: Alle som har stemt
+      people_who_have_not_voted: Personer som ikke har stemt
+      non_voters: Medlemmer av %{name} som ennå ikke er invitert
+    form:
+      group_has_no_members_yet: Du er det eneste medlemmet i gruppen din. Du kan gjerne invitere flere til gruppen før du starter en tråd eller en beslutning.
+      invite_people_to_evaluate_loomio: Inviter noen til Loomio-gruppen din for å ta en beslutning sammen
+      too_many_invitations: Invitasjonsgrensen er nådd. <a href="%{upgradeUrl}" target="_blank">Oppgrader</a>
+      no_invitations_remaining: |
+        <p>Du har brukt alle %{maxMembers} invitasjonene som er tilgjengelige for denne gruppen.</p>
+        <p>Neste steg er å <a href="%{upgradeUrl}" target="_blank">velge et abonnement</a> for å fortsette samarbeidet på Loomio.</p>
+      invitations_remaining: '%{count} invitasjoner igjen. <a href="%{upgradeUrl}" target="_blank">Oppgrader</a>'
+      who_to_invite: Hvem vil du invitere?
+      invitation_message_placeholder: En melding som tas med i e-postinvitasjonen. (valgfritt)
+      invitation_message_label: Melding
+      invitation_message_default: Jeg har opprettet denne Loomio-gruppen for å hjelpe oss med å ta beslutninger sammen. Ta gjerne imot invitasjonen min. Det tar bare et minutt å bli med. Takk.
+      group_announced:
+        title: Inviter til gruppe
+        helptext: Hvem vil du invitere til gruppen?
+      discussion_announced:
+        title: Inviter til tråd
+        helptext: Hvem vil du invitere til tråden?
+        notify_helptext: Hvem vil du varsle om tråden?
+      discussion_edited:
+        title: Varsle om endringer
+        helptext: Hvem vil du varsle om denne oppdateringen? (valgfritt)
+      poll_announced:
+        title: Inviter til å stemme
+        helptext: Hvem vil du invitere til å stemme?
+      wip_poll_announced:
+        title: Inviter til å gi tilbakemelding
+        helptext: Hvem vil du invitere til å gi tilbakemelding?
+      poll_reminder:
+        title: Minn på å stemme
+        helptext: Hvem vil du minne på å stemme?
+        message_label: Melding
+        message_placeholder: Valgfri melding om hvorfor folk bør stemme
+      wip_poll_reminder:
+        title: Minn på å gi tilbakemelding
+        helptext: Hvem vil du minne på å gi tilbakemelding?
+        message_label: Melding
+        message_placeholder: Valgfri melding som tas med i e-postvarselet
+      poll_edited:
+        title: Varsle om endringer
+        helptext: Hvem vil du varsle om denne oppdateringen?
+      outcome_announced:
+        title: Del konklusjon
+        helptext: Oppsummer resultatene av prosessen, inkludert felles forståelse dere har kommet fram til eller problemer som har kommet fram.
+      anyone_can_participate: Alle med lenken kan delta
+      placeholder: Du kan skrive inn navn eller e-postadresser
+      type_or_paste_email_addresses_to_invite: Skriv eller lim inn e-postadresser for å invitere
+      notified_empty: Ingen er valgt ennå
+      single_notification: 1 varsel blir sendt.
+      multiple_notifications: "%{notified} varsler blir sendt."
+      notified: "%{notified} personer blir varslet."
+      notified_singular: 1 person blir varslet.
+      notified_none: Ingen blir varslet.
+      added: "%{count} personer blir lagt til."
+      added_singular: 1 person blir lagt til.
+      added_none: Ingen blir lagt til.
+      group_title: "%{name} (%{count} personer)"
+      click_group_to_see_individuals: Klikk på gruppen for å se enkeltpersoner
+    members_list:
+      title: Delt med
+      last_notified: Varslet
+      not_notified: Ikke varslet ennå
+      no_members: Dette er ikke delt med noen ennå
+      group_admin: Gruppeadmin
+      discussion_admin: Trådadmin
+      thread_admin: Trådadmin
+      last_read_at: Sist sett %{time}
+      has_not_read_discussion: Har ikke sett diskusjonen
+      has_not_joined_yet: Har ikke blitt med ennå
+      has_not_joined_yet_hint: Denne brukeren har ikke godtatt invitasjonen til Loomio og får ikke flere varsler før det er gjort
+    group_form:
+      search_placeholder: Søk etter personer...
+      modal_title: Velg gruppemedlemmer
+    flash:
+      success: "%{count} varsler sendt"
+  action_dock:
+    add_to_timeline: Legg til på tidslinjen
+    remove_from_timeline: Fjern fra tidslinjen
+    copy_markdown: Kopier Markdown
+    copy_markdown_description: Kopier tråden som strukturert Markdown — passer godt til bruk med en KI-agent eller til å lage et enkelt dokument av innholdet i tråden.
+    download_markdown: Last ned Markdown
+    markdown: Markdown
+    vote_before_export: Stem før du eksporterer. Denne tråden har en avstemning som skjuler resultatet til du har stemt.
+    thread_markdown_copied: Tråden er kopiert som Markdown
+    copy_thread_for_ai: Kopier for KI
+    thread_copied_for_ai: Tråden er kopiert for KI
+    copy_thread_for_ai_help: Kopier instruksen for møteledelse og hele tråden til KI-assistenten din
+    copy_facilitation_prompt: Kopier instruks for møteledelse
+    facilitation_prompt_copied: Instruks for møteledelse kopiert
+    copy_prompt_and_thread: Kopier instruks og tråd
+    copy_prompt: Kopier instruks
+    copy_thread: Kopier tråd
+    copy_for_ai_description: Kopier tråden som strukturert Markdown for en KI-assistent. Ta med instruksen for møteledelse for veiledning basert på Loomios praksis for møteledelse.
+    copy_skill_and_thread: Kopier ferdighet og tråd
+    copy_skill: Kopier ferdighet
+    copy_for_ai_skill_description: Kopier tråden som strukturert Markdown for en KI-assistent. Ta med hele Loomios KI-ferdighet for møteledelse for veiledning basert på Loomios praksis for møteledelse.
+    share_ai_skill: Hvis du skriver en ny KI-ferdighet eller forbedrer den som følger med, kan du gjerne dele den med Loomio-teamet
+    share_ai_skill_contact: Kontakt Loomio-teamet
+    actions_menu: Handlingsmeny
+    more: Mer
+    more_actions: Flere handlinger
+    save_bookmark: Lagre bokmerke
+    remove_bookmark: Fjern bokmerke
+    react: Reager
+    notify: Varsle
+    add_resource: Legg til et vedlegg
+    edit_group: Rediger gruppekontekst
+    add_comment: Kommenter
+    copy_url: Kopier lenke
+    edit_thread: Rediger kontekst
+    announce_thread: Send tråd
+    invite_guests: Inviter gjester
+    edit_poll: Rediger avstemning
+    edit_poll_type: Rediger %{pollType}
+    new_poll_type: Ny %{pollType}
+    add_to_discussion: Legg til i diskusjon
+    move_items: Flytt elementer
+    announce_poll: Inviter folk til å stemme
+    announce_poll_active: "(Ingen er invitert ennå)"
+    translate_poll: Oversett avstemning
+    edit_stance: Endre standpunkt
+    translate_stance: Oversett stemme
+    edit_comment: Rediger kommentar
+    delete_comment: Slett kommentar
+    reply_to_comment: Svar
+    fork_comment: Forgren tråd
+    translate_comment: Oversett kommentar
+    edit_outcome: Rediger konklusjon
+    announce_outcome: Varsle folk om denne konklusjonen
+    announce_outcome_active: "(Ingen er varslet om denne konklusjonen ennå)"
+    translate_outcome: Oversett konklusjon
+    show_history: Vis redigeringshistorikk
+    edited: Redigert
+    show_edits: Vis endringer
+    show_notifications: Vis varsler
+    history: Historikk
+    pin_thread: Fest tråd
+    pin_discussion: Fest diskusjon
+    unpin_thread: Løsne tråd
+    unpin_discussion: Løsne diskusjon
+    pin_event: Legg til på tidslinjen
+    unpin_event: Fjern fra tidslinjen
+    comment_copied: Kommentarlenke kopiert til utklippstavlen
+    move_thread: Flytt til gruppe
+    move_thread_v2: Flytt tråd
+    poll_copied: Beslutningslenke kopiert til utklippstavlen
+    discussion_copied: Trådlenke kopiert til utklippstavlen
+    url_copied: Lenke kopiert til utklippstavlen
+    tag_thread: Administrer tagger
+    lock_thread: Lås tråd
+    lock_thread_disabled_open_polls: Lukk åpne avstemninger før du låser denne tråden
+    unlock_thread: Lås opp tråd
+    delete_thread: Slett tråd
+    delete_discussion: Slett diskusjon
+    notification_history: Varselhistorikk
+    move_item: Flytt element
+    add_poll_to_thread: Legg til i tråd
+    count_members: "%{count} medlemmer"
+    count_voters: "%{count} velgere"
+  formatting:
+    confirm_discard: Er du sikker på at du vil forkaste endringene dine?
+    discard_draft: Forkast utkast
+    formatting_tools: Verktøy for tekstformatering
+    colors: Farger
+    highlight: Uthev
+    alignment: Justering
+    lists: Lister
+    expand: Vis flere formateringsverktøy
+    collapse: Vis færre formateringsverktøy
+    bold: Fet
+    italicize: Kursiv
+    blockquote: Sitat
+    strikethrough: Gjennomstreking
+    underline: Understreking
+    link: Sett inn lenke
+    code_block: Kodeblokk
+    insert_image: Sett inn bilde
+    insert_emoji: Sett inn emoji
+    attach: Legg ved fil
+    heading_size: Overskriftsstørrelse
+    heading1: Overskrift 1
+    heading2: Overskrift 2
+    heading3: Overskrift 3
+    left_align: Venstrejuster
+    center_align: Midtstill
+    right_align: Høyrejuster
+    justify_align: Blokkjuster
+    paragraph: Avsnitt
+    bullet_list: Liste
+    number_list: Nummerert liste
+    check_list: Sjekkliste
+    task_list: Oppgaveliste
+    reset: Tilbakestill
+    text_color: Tekstfarge
+    background_color: Bakgrunnsfarge
+    quote: Sitat
+    embed: Bygg inn video
+    divider: Skillelinje
+    add_table: Legg til tabell
+    remove_table: Fjern tabell
+    add_column_before: Legg til kolonne før
+    add_column_after: Legg til kolonne etter
+    remove_column: Fjern kolonne
+    add_row_before: Legg til rad før
+    add_row_after: Legg til rad etter
+    remove_row: Fjern rad
+    merge_selected: Slå sammen valgte celler
+    wysiwyg: wysiwyg
+    edit_markdown: Rediger Markdown
+    markdown_confirm: Noe formatering kan gå tapt når wysiwyg-innhold konverteres til markdown.
+    upload_failed: Opplastingen mislyktes
+  bookmarks:
+    bookmarks: Bokmerker
+    saved: Bokmerke lagret
+    removed: Bokmerke fjernet
+    empty: Ingen bokmerker ennå
+    empty_help: Bokmerker hjelper deg å holde styr på ting du vil komme tilbake til.
+    subtitle: "%{type} av %{name}"
+    types:
+      Discussion: Diskusjon
+      Poll: Avstemning
+      Comment: Kommentar
+      Stance: Stemme
+      Outcome: Konklusjon
+  cover_photo_form:
+    heading: Nytt forsidebilde
+    upload_link: Last opp nytt forsidebilde
+    image_size_helptext: Ideell bildestørrelse er 1400×320px
+    upload_success: Forsidebildet er oppdatert
+  logo_photo_form:
+    heading: Ny gruppelogo
+    upload_link: Last opp ny gruppelogo
+    image_size_helptext: Ideell bildestørrelse er 100×100px
+    upload_success: Logoen er oppdatert
+  join_group_button:
+    not_a_member: Du er ikke medlem av denne gruppen.
+    membership_request_declined: 'Medlemsforespørselen din ble avslått: %{reason}'
+    request_membership_again: Be om å bli med igjen
+    join_group: Bli med i gruppen
+    membership_requested: Medlemsforespørsel sendt
+    messages:
+      joined_group: Du er nå medlem av %{group}
+  group_follow:
+    follow: Følg oppdateringer
+    unfollow: Slutt å følge oppdateringer
+    followed: Du følger nå oppdateringer fra denne gruppen
+    unfollowed: Du følger ikke lenger oppdateringer fra denne gruppen
+  membership_request_form:
+    aria_label: Skjema for medlemsforespørsel
+    heading: Be om å bli med i gruppen
+    name_label: Navn
+    email_label: E-post
+    introduction_label: Hvorfor vil du bli med?
+    submit_button: Be om å bli med
+    introduction_over_limit: Svaret er for langt
+    messages:
+      membership_requested: Du har bedt om å bli med i %{group}
+  revision_history_modal:
+    aria_label: Endringshistorikk
+    discussion_header: Endringer i diskusjonen
+    comment_header: Endringer i kommentaren
+    poll_header: Endringer i avstemningen
+    outcome_header: Endringer i konklusjonen
+    stance_header: Endringer i stemmen
+    started_by: Startet av <strong>%{name}</strong>
+    edited_by: Redigert av <strong>%{name}</strong>
+    edit_by: Endring av %{name} · %{date}
+    posted: Publisert
+    field: Felt
+    before: Før
+    after: Etter
+    original_text: Opprinnelig
+    current_revision: Siste
+    closing_at_changed: sluttid satt til %{time}
+    private_changed: personvern satt til %{private}
+    group_id_changed: flyttet til %{name}
+  reactions_input:
+    add_your_reaction: Legg til en reaksjon
+  reactions_display:
+    more_reactions: "%{count} til"
+    you: Du
+    you_and_name: Du og %{name}
+    you_and_name_and_count_more: Du, %{name} og %{count} til
+    name_and_count_more: "%{name} og %{count} til"
+  context_panel:
+    thread_status:
+      pinned: Denne diskusjonen er festet. Den blir værende øverst i gruppens diskusjonsliste for alle brukere.
+      locked: Denne diskusjonen er låst. Den vises ikke lenger i oversikten, men finnes under 'låst' på gruppesiden
+  delete_group_modal:
+    title: Slett gruppe
+    subgroup_title: Slett undergruppe
+    parent_body: |
+      <h2>Dette er hovedgruppen din – ikke en undergruppe</h2>
+      <br>
+      Hvis du sletter denne, blir alle undergrupper også slettet permanent.
+
+      Loomio-abonnementet ditt blir også sagt opp.
+
+      Vi anbefaler sterkt at du eksporterer gruppedataene og laster ned viktige filer manuelt før du gjør dette.
+      Er du sikker på at du vil fortsette?
+    body: |
+      Er du sikker på at du vil slette denne undergruppen?
+      Alle tråder, avstemninger, filer og annet gruppeinnhold blir slettet permanent.
+      Vi anbefaler at du eksporterer gruppedataene og laster ned viktige filer manuelt før du fortsetter.
+    confirm: Skriv '%{name}' for å bekrefte at du vil slette denne gruppen.
+    success: Denne gruppen er arkivert og blir slettet permanent om 2 uker.
+    scheduled_for_deletion: Denne gruppen blir slettet permanent om 2 uker
+    deletion_after_grace_period: Denne gruppen er utilgjengelig og blir slettet permanent etter %{days} dager
+    discard_title: Slett gruppe
+    discard_subgroup_title: Slett undergruppe
+    discard_parent_body: Denne gruppen og undergruppene skjules straks, og Loomio-abonnementet sies opp. Gruppedataene slettes ikke automatisk permanent og kan gjenopprettes av en nettstedsadministrator.
+    discard_body: Denne undergruppen skjules straks. Undergruppens data slettes ikke automatisk permanent og kan gjenopprettes av en nettstedsadministrator.
+    discard_confirm: Skriv '%{name}' for å bekrefte
+    discard_success: Gruppen er fjernet. Dataene slettes ikke automatisk permanent og kan gjenopprettes av en nettstedsadministrator
+  report:
+    all_votes_cast: Alle avgitte stemmer
+    votes_cast: Avgitte stemmer
+    votes_issued: Tildelte stemmer
+    votes_missed: Ubrukte stemmer
+    voting_record_per_user: Stemmehistorikk per bruker
+    yes_label: Ja
+    no_label: Nei
+    delegates_only: Bare delegater
+    start_on: Startdato
+    end_on: Sluttdato
+    interval: Intervall
+    total_users: Brukere totalt
+    total_discussions: Diskusjoner totalt
+    total_threads: Tråder totalt
+    total_polls: Avstemninger totalt
+    discussions_with_polls: Diskusjoner med avstemninger
+    threads_with_polls: Tråder med avstemninger
+    polls_with_outcomes: Avstemninger med konklusjoner
+    download_csv: Last ned CSV
+    actions_per_interval: Handlinger per %{interval}
+    actions_per_user: Handlinger per bruker
+    tag_threads_by_user: Taggede tråder per bruker
+    authored_only: Kun egenopprettede
+    filter_by_name: Filtrer etter navn
+    filter_by_country: Filtrer etter land
+    show_tags: Tagger
+    tags_per_interval: Tagger per %{interval}
+    all_groups_and_direct_threads: Alle grupper og direktetråder
+    custom_selection: Eget utvalg
+    users_per_country: Brukere per land
+    actions_per_country: Handlinger per land
+    country: Land
+    users: Brukere
+    day: Dag
+    week: Uke
+    month: Måned
+    year: År
+    country_disclaimer: Land er basert på brukerens IP-adresse og er ikke særlig nøyaktig. Bruk dette kun som en grov pekepinn.
+  dashboard_cards:
+    all_groups: Alle grupper
+    unread_count: "{count} uleste"
+    direct: Direkte
+    direct_count: "{count} direkte"
+    people: Personer
+    recently_online: Nylig pålogget
+    recently_online_count: "{count} nylig pålogget"
+    your_tasks: Dine oppgaver
+    tasks_todo_count: "{count} å gjøre"
+    bookmarks_saved_count: "{count} lagret"
+    search_people: Søk etter personer
+    direct_thread: Direktetråd
+    view_profile: Vis profil
+    no_people_found: Fant ingen personer
+  group_cards:
+    this_group_only: Bare denne gruppen
+    my_subgroups: Mine undergrupper
+    all_subgroups: Alle undergrupper
+    filter_tags: Filtrer tagger
+    filter_groups: Filtrer grupper
+    filter_subgroups: Filtrer undergrupper
+    filter_qualifier_unread: uleste
+    filter_qualifier_direct: direkte
+    filter_qualifier_locked: låste
+    filter_qualifier_unlocked: ulåste
+    no_filtered_threads: Det finnes ingen {filters} tråder
+    no_filtered_threads_with_tag: 'Det finnes ingen {filters} tråder med taggen: {tag}'
+    no_threads_with_tag: 'Det finnes ingen tråder med taggen: {tag}'
+    threads: Tråder
+    recent_count: "{count} nylige"
+    threads_count: 1 tråd | {count} tråder
+    no_threads: Ingen tråder
+    admins_count: 1 admin | {count} adminer
+    members_count: 1 medlem | {count} medlemmer
+    delegates_count: 1 delegat | {count} delegater
+    polls_count: 1 avstemning | {count} avstemninger
+    proposals_count: 1 forslag | {count} forslag
+    needs_your_vote: 1 trenger din stemme | {count} trenger din stemme
+    need_vote_count: 1 trenger stemmer | {count} trenger stemmer
+    open_count: "{count} åpne"
+    no_open_polls: Ingen åpne avstemninger
+    browse_files: Vis filer
+    files_count: 1 fil | {count} filer
+    invite_get_started: Klikk her for å komme i gang
+  group_settings_panel:
+    subtitle: Gruppevalg
+    group_administration: Gruppeadministrasjon
+    your_membership: Ditt medlemskap
+    integrations_and_data: Integrasjoner & data
+    leave_or_delete: Forlat eller slett
+    edit_group_description: Oppdater gruppens navn, beskrivelse, logo, forsidebilde, personvern og medlemstillatelser.
+    edit_tags_description: Lag, gi nytt navn til, slå sammen og fargekod tagger som brukes til å organisere tråder og avstemninger.
+    manage_subscription_description: Se abonnementet ditt, fakturadetaljer og medlemsgrenser.
+    change_volume_description: Velg hvor ofte du får e-post og mobilvarsler fra denne gruppen.
+    email_group_title: Send e-post for å starte en tråd
+    email_group_description: Start en ny tråd i denne gruppen ved å sende en e-post til denne adressen.
+    group_stats_description: Se medlemsaktivitet, engasjement i tråder og deltakelse i avstemninger over tid.
+    become_coordinator_description: Gi deg selv rettigheter som gruppeadmin i denne gruppen.
+    chatbots_description: Koble til Slack, Mattermost, Discord eller andre chatteverktøy for å legge ut gruppeoppdateringer.
+    api_docs_description: Sett opp API-tilgang og webhooks for å koble Loomio til dine egne verktøy.
+    export_data_description: Last ned en kopi av gruppens tråder, avstemninger, kommentarer og medlemmer.
+    leave_group_description: Meld deg ut av gruppen og slutt å motta varsler.
+    destroy_group_description: Planlegg permanent sletting av gruppen og innholdet.
+  user_settings_page:
+    profile_and_preferences: Profil og innstillinger
+    security_and_accounts: Sikkerhet og kontoer
+    deactivate_or_delete: Deaktiver eller slett
+    edit_profile_description: Oppdater navn, e-post, profilbilde, tidssone og språk.
+    notification_preferences_description: Velg hvordan og når du får varsler på e-post og mobil.
+    mobile_settings_description: Administrer tilkoblede servere, varsler og enhetsinnstillinger for mobilappen.
+    theme_description: Velg lyst, mørkt eller følg enhetens innstilling.
+    change_password_description: Oppdater passordet du bruker for å logge inn.
+    passkeys_description: Logg inn raskt og sikkert med en tilgangsnøkkel på enheten din.
+    api_access: API-tilgang
+    api_access_description: Se API-nøkkelen din og gruppe-ID-er for å koble til agenter og andre verktøy.
+    merge_accounts_description: Slå sammen en annen Loomio-konto med denne.
+    sign_out_description: Logg ut av Loomio på denne enheten.
+  pagination:
+    page_of: Side {page} av {total}
+    previous_page: Forrige side
+    next_page: Neste side
+    sort_by: Sorter etter
+    per_page: Per side
+    jump_to_page: Gå til side
+    sort:
+      recent_activity: Siste aktivitet
+      newest: Nyeste
+      oldest: Eldste
+      closing_soon: Avsluttes snart
+      name: Navn
+      last_seen: Sist sett
+  onboarding_card:
+    view_plans: Se abonnementer
+    upgrade_now: Oppgrader nå
+    extend_trial_title: Lås opp 30 ekstra dager
+    extend_trial_initial: Lås opp 30 ekstra dager når {count} andre blir med i gruppen.
+    extend_trial_remaining: Lås opp 30 ekstra dager når 1 person til blir med i gruppen. | Lås opp 30 ekstra dager når {count} personer til blir med i gruppen.
+    trial_extended_title: 30 ekstra dager låst opp
+    trial_extended_description: Prøveperioden din er forlenget med 30 dager.
+  onboarding_prompt:
+    title: Fortell oss litt om gruppen din
+    subtitle: Hjelper oss å tilpasse tips og støtte i prøveperioden
+    pain_points_label: Hva står i veien akkurat nå?
+    pain_points_hint: Velg opptil 2
+    description_label: Hva er formålet med gruppen?
+    description_hint: Vises til dem du inviterer
+    trial_intent_label: Hvilken diskusjon eller beslutning er mest aktuell nå?
+    trial_intent_placeholder: Valgfritt
+    skip: Hopp over
+    save: Lagre
+    saved: Lagret
+    pains:
+      too_many_meetings: Møter som drar ut / for mange møter
+      confusing_email_or_chat: Rotete e-posttråder eller chat
+      decisions_get_stuck: Beslutninger stopper opp
+      not_everyone_can_participate: Vanskelig for alle å delta
+      poor_decision_records: Beslutninger og begrunnelser er uklart dokumentert
+      few_voices_dominate: Noen få stemmer dominerer
+      unclear_who_decides: Uklart hvem som bestemmer
+      voting_without_discussion: Avstemning uten nok diskusjon
+  group_page:
+    stats: Gruppestatistikk
+    participation_report: Deltakelsesrapport
+    discussions: Diskusjoner
+    discussion_templates: Diskusjonsmaler
+    polls: Avstemninger
+    decisions: Beslutninger
+    members: Medlemmer
+    files: Filer
+    settings: Innstillinger
+    subgroups: Undergrupper
+    my_subgroups: Mine undergrupper
+    more_subgroups: Flere undergrupper
+    show_opened: "%{count} åpne"
+    show_locked: "%{count} låste"
+    no_discussions_here: Ingen diskusjoner å vise her
+    search_threads: Søk etter tråder...
+    private_discussions: Du må være medlem for å se private tråder i denne gruppen
+    view_locked_discussions: Vis låste diskusjoner
+    messages:
+      privacy:
+        members: Denne gruppen er nå bare synlig for medlemmer
+        parent_members: Denne gruppen er nå bare synlig for medlemmer av organisasjonen din
+        public: Denne gruppen er nå synlig for alle
+      leave_group_success: Du har forlatt denne gruppen
+      archive_group_success: Denne gruppen er deaktivert
+    group_logo: Gruppelogo
+    new_photo: nytt bilde
+    new_cover_photo: Last opp nytt forsidebilde
+    new_group_logo: Last opp ny gruppelogo
+    open_discussions: Åpne diskusjoner
+    locked_discussions: Låste diskusjoner
+    discussions_placeholder: En tråd er et sted der alle kan diskutere et tema og ta beslutninger sammen.
+    members_placeholder: 'Du er den eneste her: inviter andre til å bli med'
+    member_options: Medlemsvalg
+    see_all_members: Se alle %{count} medlemmer
+    pending_invitations: "+ %{count} venter"
+    subgroups_placeholder: Undergrupper gir team egne rom og sørger for at varsler når de rette personene.
+    invite_people: Inviter
+    visibility_label: Synlighet
+    options_label: Valg
+    options:
+      label: Valg
+      edit_group: Rediger gruppeinnstillinger
+      become_coordinator: Bli gruppeadmin
+      export_data: Eksporter gruppedata
+      export_data_as_json: Eksporter gruppedata som JSON
+      export_data_as_csv: Eksporter gruppedata som CSV
+      export_data_as_html: Eksporter gruppedata som HTML
+      manage_members: Administrer medlemmer
+      add_subgroup: Legg til undergruppe
+      manage_subscription: Administrer gruppeabonnement
+      email_settings: E-postinnstillinger
+      leave_group: Forlat gruppen
+      deactivate_group: Deaktiver gruppen
+      subscription_status: Abonnementsstatus
+    volume:
+      loud: Send e-post ved all aktivitet.
+      loud_aria_description: Varselnivået ditt for denne gruppen er satt til Høyt. Du får e-post ved all aktivitet.
+      loud_message: Du får e-post om all aktivitet i "%{name}."
+      normal: 'Send bare e-post om viktig aktivitet: nye tråder og forslag, konklusjoner osv.'
+      normal_aria_description: Varselnivået ditt for denne gruppen er satt til Normalt. Du får bare e-post om viktig aktivitet, som når noen starter en ny tråd, legger frem et forslag eller skriver en konklusjon.
+      normal_message: Du får bare e-post om viktige hendelser i "%{name}".
+      quiet: Ikke send e-post om denne gruppen. Aktivitet vises i oversikten.
+      quiet_aria_description: Varselnivået ditt for denne gruppen er satt til Stille. Du får ikke e-post om aktivitet i denne gruppen. Gruppeaktivitet vises i oversikten.
+      quiet_message: Du får ikke e-post om aktivitet i "%{name}".
+      mute: Skjul gruppen fra oversikten og varsle bare ved {'@'}omtale.
+      mute_aria_description: Varsler for denne gruppen er dempet. Du får bare e-post hvis noen omtaler deg, og gruppeaktivitet vises ikke i oversikten din.
+      mute_message: '"%{name}" er fjernet fra oversikten din.'
+    privacy:
+      private: 'Personvern: Gruppen er bare synlig for medlemmer'
+      parent_members: 'Personvern: Gruppen er synlig for medlemmer av %{parentGroupName} og %{groupName}'
+      public: 'Personvern: Gruppen er synlig på nettet'
+      aria_label: 'Gruppens personvern: %{privacy}'
+  export_data_modal:
+    title: Hvordan vil du bruke dataene dine?
+    as_csv: Åpne dem i et regneark
+    as_html: Åpne dem i en nettleser
+    as_json: Drifte gruppen på min egen server
+  description_card:
+    title: Gruppebeskrivelse
+    placeholder: Gruppeadminer kan beskrive gruppens formål her, så alle vet hvorfor de er her.
+    messages:
+      description_updated: Beskrivelse oppdatert
+  leave_group_form:
+    aria_label: Forlat gruppe
+    title: Forlat gruppe
+    question: Er du sikker på at du vil forlate gruppen?
+    submit: Ja, forlat gruppen
+  archive_group_form:
+    aria_label: Deaktiver gruppe
+    title: Deaktiver gruppe
+    question: Er du sikker på at du vil deaktivere gruppen?
+    submit: Ja, deaktiver gruppen
+  group_form:
+    share_this_url_with_people_who_want_to_join: Del denne lenken med folk som vil bli med
+    request_to_join_prompt: Ledetekst for forespørsler om medlemskap
+    default_request_to_join_prompt: Takk for interessen for gruppen vår. Presenter deg selv og forklar hvorfor du ønsker å bli med.
+    thread_defaults_help: Standardinnstillinger for nye tråder
+    click_to_change_image: Klikk for å endre forsidebildet (4x1) eller logoen (1x1)
+    upload_background: last opp bakgrunn
+    remove_background: fjern bakgrunn
+    upload_logo: last opp logo
+    remove_logo: fjern logo
+    permissions_explaination: |
+      En person kan ha én av to roller i en gruppe: admin eller medlem.
+      Adminer kan endre gruppeinnstillinger, gjøre andre til adminer og utføre alle handlingene nedenfor.
+    aria_label: Gruppeskjema
+    parent_group: Hovedgruppe
+    new_organisation: Ny organisasjon
+    new_group: Ny gruppe
+    new_subgroup: Ny undergruppe
+    new_group_explainer: Start en ny Loomio-gruppe for organisasjonen din.
+    new_subgroup_explainer: En undergruppe er et privat område for et team eller en komité i organisasjonen.
+    start_group_heading: Start en gruppe
+    upgrade_for_subgroups: '<a class="text-decoration-underline" style="color: inherit" href="/upgrade" target="_blank">Oppgrader abonnementet ditt</a> for å opprette en undergruppe'
+    start_subgroup_heading: Start en undergruppe
+    edit_group_heading: Rediger gruppeinnstillinger
+    edit_subgroup_heading: Rediger undergruppeinnstillinger
+    group_settings: Gruppeinnstillinger
+    subgroup_settings: Undergruppeinnstillinger
+    group_name: Gruppenavn
+    subgroup_name: Undergruppenavn
+    organization_name: Organisasjonsnavn
+    handle: Kortnavn
+    group_handle_placeholder: 'Til gruppens nettadresse og e-post: %{host}/%{handle}, %{handle}{''@''}%{host}'
+    group_handle_hint_new: Gruppens nettadresse og e-post blir %{host}/%{handle} og %{handle}{'@'}%{host}
+    handle_changed_hint: Den gamle nettadressen og e-postadressen din vil videresende til den nye adressen din.
+    start_organization_heading: Ny organisasjon
+    edit_organization_heading: Rediger organisasjonsinnstillinger
+    group_name_placeholder: Hva heter gruppen din?
+    subgroup_name_placeholder: F.eks. styret
+    organization_name_placeholder: Hva heter organisasjonen din?
+    description: Beskrivelse
+    description_placeholder: Beskriv formålet med gruppen din, så medlemmene vet hvorfor de er her.
+    new_description_placeholder: Hva gjør organisasjonen din? Hvilke beslutninger må dere ta sammen?
+    secret_by_default: Bare de som er invitert til å bli med, får tilgang til gruppen din. Du kan endre dette senere.
+    privacy_statement:
+      public_on_web: Navn, beskrivelse og vedlegg i gruppens kontekst blir synlige for alle
+      private_to_group: Navn og beskrivelse blir bare synlige for medlemmer.
+      private_to_parent_members: Navn og beskrivelse blir synlige for medlemmer av %{parent}
+    privacy: Personvern
+    list_in_the_groups_directory: Vis i gruppekatalogen?
+    list_in_directory_yes: Ja · vis denne gruppen på siden "finn en gruppe"
+    list_in_directory_no: Nei · folk må inviteres eller få en lenke for å finne gruppen
+    group_privacy_is_open_description: Gruppenavn, beskrivelse, diskusjoner, avstemninger og filer er offentlige. Medlemslisten er privat.
+    group_privacy_is_closed_description: Gruppenavn og beskrivelse er offentlige. Diskusjoner, avstemninger, medlemsliste og filer er private.
+    group_privacy_is_closed_public_threads_description: Ikke oppført. Alle med lenken kan be om å bli med. Tråder kan være offentlige eller private.
+    group_privacy_is_secret_description: Alt er privat.
+    confirm_change_to_secret: Hvis du fortsetter, blir alle tråder i denne gruppen og undergruppene private.
+    confirm_change_to_secret_subgroup: Hvis du fortsetter, blir alle tråder private.
+    confirm_change_to_public: Hvis du fortsetter, blir alle tråder i denne gruppen offentlige på nettet.
+    confirm_change_to_private_discussions_only: Hvis du fortsetter, blir alle offentlige tråder i denne gruppen private.
+    profile: Profil
+    subgroup_name_and_content_are_public: Alle kan finne denne undergruppen og lese trådene
+    subgroup_name_is_public_and_threads_are_private: Alle kan finne denne undergruppen; trådene er private
+    subgroup_is_visible_to_parent_members: Medlemmer av %{parent} kan finne denne undergruppen; trådene er private
+    subgroup_privacy_is_open_description: Alle kan finne denne undergruppen og be om å bli med. Alle tråder er offentlige.
+    subgroup_privacy_is_closed_description: Alle kan finne denne undergruppen og be om å bli med. Alle tråder er private.
+    subgroup_privacy_is_closed_public_threads_description: Alle kan finne denne undergruppen og be om å bli med. Tråder kan være offentlige eller private.
+    subgroup_privacy_is_closed_secret_parent_description: Medlemmer av %{parent} kan finne denne undergruppen og be om å bli med. Alle tråder er private.
+    subgroup_privacy_is_secret_description: Bare inviterte medlemmer kan se denne undergruppen.
+    advanced_settings: Avanserte innstillinger
+    how_do_people_join: Hvordan blir folk med?
+    join_without_approval: Bli med uten godkjenning
+    request_to_join: Be om å bli med
+    invitation_only: Kun med invitasjon
+    permissions: Tillatelser
+    thread_privacy: Synlighet for tråder
+    public_threads: Bare offentlige tråder
+    public_discussions_subgroup: Alle i %{parentGroupName} kan se diskusjoner
+    public_or_private_threads: Tillat offentlige og private tråder
+    private_threads: Bare medlemmer kan se diskusjoner
+    allow_public_threads: Tillat offentlige tråder i denne gruppen.
+    parent_group_members_can_see_private_threads: Medlemmer av hovedgruppen kan se private tråder
+    parent_group_members_can_see_private_threads_help: Tillat medlemmer av %{parent} å se tråder og avstemninger i denne gruppen, men ikke delta
+    members_can_announce: Medlemmer kan varsle alle i gruppen
+    members_can_announce_help: Tillat medlemmer å varsle alle i gruppen om en tråd eller avstemning
+    members_can_add_members: Medlemmer kan invitere medlemmer
+    members_can_add_members_help: Tillat medlemmer å invitere folk til å bli med i denne gruppen
+    members_can_add_guests: Medlemmer kan invitere gjester
+    members_can_add_guests_help: Tillat medlemmer å invitere gjester til tråder eller avstemninger i denne gruppen
+    members_can_create_subgroups: Medlemmer kan opprette undergrupper
+    members_can_create_subgroups_help: Tillat medlemmer å opprette og bli gruppeadminer for nye undergrupper
+    members_can_edit_discussions: Medlemmer kan administrere tråder og kommentarer
+    members_can_edit_discussions_help: Tillat medlemmer å redigere, flytte, feste, tagge eller lukke tråder
+    members_can_edit_comments: Medlemmer kan redigere egne kommentarer
+    members_can_edit_comments_help: Tillat medlemmer å redigere egne kommentarer når som helst
+    members_can_delete_comments: Medlemmer kan slette egne kommentarer
+    members_can_delete_comments_help: Tillat medlemmer å slette egne kommentarer fra tråder
+    members_can_start_discussions: Medlemmer kan starte nye tråder
+    members_can_start_discussions_help: Tillat medlemmer å starte nye tråder i gruppen
+    members_can_raise_motions: Medlemmer kan starte avstemninger
+    members_can_raise_motions_help: Tillat medlemmer å starte avstemninger og forslag i diskusjoner eller gruppen
+    members_can_create_templates: Medlemmer kan lage maler
+    members_can_create_discussion_and_poll_templates_help: Tillat medlemmer å lage maler for diskusjoner og avstemninger
+    members_can_start_discussions_v2: Medlemmer kan starte nye diskusjoner
+    members_can_start_discussions_help_v2: Tillat medlemmer å starte nye diskusjoner i gruppen
+    non_members_can_start_discussions: Ikke-medlemmer kan starte diskusjoner
+    non_members_can_start_discussions_help: Tillat ikke-medlemmer å starte en diskusjon fra en av gruppens maler
+    members_can_edit_discussions_v2: Medlemmer kan administrere diskusjoner og kommentarer
+    members_can_edit_discussions_help_v2: Tillat medlemmer å redigere, flytte, feste, tagge eller lukke alle diskusjoner og kommentarer i gruppen
+    members_can_create_tags: Medlemmer kan lage tagger
+    members_can_create_tags_help: Tillat medlemmer å lage nye tagger når de tagger tråder og avstemninger
+    admins_can_edit_user_content: Gruppeadminer kan redigere medlemmenes kommentarer
+    admins_can_edit_user_content_help: Tillat gruppeadminer å redigere innhold skrevet av medlemmer
+    submit_start_group: Start gruppe
+    submit_start_subgroup: Start undergruppe
+    submit_update: Oppdater innstillinger
+    messages:
+      group_created: Gruppe startet
+      group_updated: Gruppe oppdatert
+      logo_removed: Logo fjernet
+      cover_photo_removed: Forsidebilde fjernet
+  group_export_modal:
+    title: Eksporter gruppedata
+    body: |
+      <p>
+        Du kan når som helst laste ned en kopi av gruppens data.
+        <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Les mer.</a>
+      </p>
+      <p>
+        Det tar noen minutter, avhengig av gruppens størrelse.
+        Når filen er klar, får du en e-post med en lenke for å laste den ned.
+      </p>
+    submit: Start eksport
+    flash: Eksport av gruppedata startet
+  membership_requests_card:
+    heading: Medlemsforespørsler
+    manage_requests: Administrer forespørsler
+    manage_requests_with_count: Administrer forespørsler (%{count})
+  membership_requests_page:
+    heading: Medlemsforespørsler
+    approve: Godkjenn
+    decline: Avslå
+    decline_request: Avslå medlemsforespørsel
+    decline_reason: Begrunnelse for avslag
+    decline_help: Avslå sender begrunnelsen din til søkeren på e-post. Søkeren kan sende en ny forespørsel. Ignorer lukker forespørselen uten å varsle søkeren.
+    ignore: Ignorer
+    no_pending_requests: Denne gruppen har ingen ventende medlemsforespørsler.
+    no_previous_requests: Denne gruppen har ingen tidligere medlemsforespørsler.
+    previous_requests: Tidligere forespørsler
+    previous_request_response: "%{response} av %{responder} "
+    messages:
+      request_approved_success: Medlemsforespørsel godkjent
+      request_declined_success: Medlemsforespørsel avslått
+      request_ignored_success: Medlemsforespørsel ignorert
+  invitation_form:
+    group_url: Gruppens URL
+    reusable_invitation_link: Invitasjonslenke som kan brukes flere ganger
+    error: Kunne ikke kopiere til utklippstavlen
+    aria_label: Invitasjonsskjema
+    invite_people: Inviter folk
+    invite_guests: Inviter gjester
+    notify_people: Varsle folk
+    invite_people_to_group: Inviter til %{name}
+    group: Gruppe
+    group_placeholder: Velg en gruppe
+    shareable_link: Delbar lenke
+    share_group: Del gruppen din
+    copy_link: Kopier
+    copy_to_clipboard: Kopier til utklippstavlen
+    email_addresses: E-postadresser
+    already_chatting_somewhere: Chatter dere allerede et sted?
+    to_stop_people_reset_the_link: Klikk på "Tilbakestill lenken" for å hindre at folk blir med via denne lenken. Den gamle lenken vil slutte å virke, og en ny blir laget.
+    try_the_shareable_link_instead: Prøv den delbare lenken i stedet.
+    enter_emails_of_people_to_invite: Skriv inn e-postadressene til dem du vil invitere til gruppen. Har du en liste, kan du kopiere og lime inn alle på én gang.
+    email_addresses_placeholder: f.eks. helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
+    secret_group_url_explanation: Dette er adressen til gruppen din. Bare inviterte medlemmer kan se gruppen.
+    shareable_invitation_explanation: Alle med denne lenken kan bli med i gruppen din med en gang.
+    invite_link: Invitasjonslenke
+    include_intro_message: Ta med en innledning
+    shareable_invitation_message_label: Melding du kan kopiere til en e-post eller chat
+    members_used: "%{used} av %{max} medlemmer"
+    shareable_invitation_message: |-
+      Jeg har opprettet %{groupName} på %{site_name} så vi kan diskutere og ta beslutninger sammen. Bli med via denne lenken:
+      %{link}
+    trial_shareable_invitation_message: |-
+      Jeg har startet en prøveperiode på %{site_name} for %{groupName}. Tjenesten hjelper grupper med å ta beslutninger sammen og dokumentere dem underveis. Bli med her:
+      %{link}
+    trial_shareable_link_note: Kopier invitasjonslenken og send den på e-post eller chat for å invitere folk til gruppen din. <a href="%{upgradeUrl}">Oppgrader abonnementet ditt</a> for å sende invitasjoner på e-post.
+    shareable_link_to_join_group: Delbar lenke for å bli med i gruppen
+    shareable_link_reset: Den delbare lenken er tilbakestilt. Den gamle lenken vil ikke lenger virke.
+    reset_the_link: Tilbakestill lenken
+    email_explanation: Du kan også skrive inn e-postadresser nedenfor for å sende invitasjoner på e-post.
+    add_custom_message: 'Gjør invitasjonen personlig, '
+    add_custom_message_link: legg til en egen melding.
+    custom_message: Egen melding
+    custom_message_placeholder: Skriv en personlig melding som følger med invitasjonen.
+    add_members: Legg til medlemmer
+    from_parent_group: fra %{name}.
+    send: Send
+    done: Ferdig
+    messages:
+      invitation_sent: Invitasjon sendt.
+      invitations_sent: "%{count} invitasjoner sendt."
+      no_invitations: Oops. Sjekk at e-postadressen er riktig, og prøv igjen.
+      max_invitations: Bruk en teamlenke hvis du vil sende mer enn 100 invitasjoner.
+  memberships_page:
+    members: Medlemmer
+    name_label: Navn
+    coordinator_label: Admin
+    remove_member_label: Fjern
+    fragment_placeholder: Filtrer brukere etter navn eller brukernavn...
+    only_one_admin: Denne gruppen har bare én admin. Vi anbefaler at du gjør minst ett medlem til admin.
+    messages:
+      remove_member_success: Fjernet %{name}
+      make_admin_success: "%{name} er nå admin"
+      remove_admin_success: "%{name} er ikke lenger admin"
+    remove_admin_from_self:
+      question: Er du sikker på at du ikke lenger vil være admin?
+  membership_remove_modal:
+    invitation:
+      title: Trekk tilbake invitasjon
+      message: Er du sikker på at du vil trekke tilbake invitasjonen til %{name}?
+      flash: Invitasjon trukket tilbake
+      submit: Trekk tilbake invitasjon
+    membership:
+      title: Fjern medlem
+      message: Er du sikker på at du vil fjerne %{name}?
+      impact_for_subgroup: Dette fjerner medlemmets tilgang til undergruppen (inkludert tråder og avstemninger), men medlemmet blir værende i hovedgruppen.
+      impact_for_group: Dette fjerner medlemmets tilgang til gruppen (inkludert tråder og avstemninger) og alle undergrupper.
+      flash: Medlem fjernet
+      submit: Fjern medlem
+  memberships_panel:
+    add_coordinator: Gjør til admin
+    remove_coordinator: Fjern adminrolle
+  membership_form:
+    modal_title:
+      group: Angi tittel
+    title_helptext:
+      group: Denne tittelen vises ved siden av navnet til %{name} i denne gruppen. Bruk den til å vise hvilken rolle medlemmet har.
+    title_label: tittel
+    title_placeholder: F.eks. 'Admin' eller 'Møteleder'
+    updated: Medlemstittel oppdatert
+    weight_label: Stemmevekt
+  user_name_modal:
+    user_name_updated: Brukernavn oppdatert
+    set_user_name: Angi brukernavn
+  user_page:
+    contact_user: Kontakt %{name}
+    activity: Aktivitet
+    activity_count: Ingen nylig aktivitet | 1 nylig hendelse | %{count} nylige hendelser
+    recent_activity: Nylig aktivitet
+    no_recent_activity: Ingen nylig aktivitet
+    direct_threads: Direktetråder
+    direct_threads_subtitle: Private tråder
+    threads_subtitle: Diskusjoner & direktetråder
+    threads_count: Ingen tråder | 1 tråd | %{count} tråder
+    no_threads: Ingen tråder å vise.
+    no_matching_threads: Ingen tråder passer til disse filtrene.
+    no_direct_threads_with_user: Ingen direktetråder med %{name} ennå.
+    polls_subtitle: Avstemninger & forslag
+    polls_count: Ingen avstemninger | 1 avstemning | %{count} avstemninger
+    groups_count: Ingen grupper | 1 gruppe | %{count} grupper
+    no_groups: Ingen grupper å vise.
+    location_field: 'Sted: %{value}'
+    locale_field: 'Språk: %{value}'
+    online_field: 'Pålogget: %{value}'
+    invited: Invitert %{value}
+    message_user: Send melding til %{name}
+  contact_request_form:
+    modal_title: Send e-post til %{name}
+    message_placeholder: Presenter deg og fortell hvorfor du vil ta kontakt.
+    helptext: "%{name} får navnet ditt, e-postadressen din og meldingen din på e-post"
+    email_sent: E-post sendt til %{name}
+  profile_page:
+    translate_content_automatically: Oversett innhold til språket mitt automatisk
+    autodetect_time_zone: Finn tidssone automatisk
+    account_is_bot: Dette er en botkonto
+    bot_account_warning: Botkontoer blir ikke invitert til å stemme i avstemninger eller delta i diskusjoner
+    incomplete_profile: Ufullstendig profil
+    set_your_profile_picture: Velg profilbilde
+    messages:
+      updated: Profil oppdatert
+      picture_changed: Profilbilde oppdatert
+      password_changed: Passord oppdatert
+      deactivated: Konto deaktivert
+    deactivated_user: Deaktivert bruker
+    deleted_account: Slettet konto
+    date_time_pref_label: Dato- og tidsformat
+    merge_accounts: Slå sammen kontoer
+    change_picture_link: Endre bilde
+    change_password_link: Tilbakestill passord
+    delete_account: Slett konto permanent
+    delete_user_link: Slett konto
+    profile: Profil
+    edit_profile: Rediger profil
+    picture_label: Bilde
+    name_label: Navn
+    username_label: Brukernavn
+    username_helptext: Bare små bokstaver og tall, maks 30 tegn
+    email_label: E-post
+    short_bio_label: Presentasjon
+    locale_label: Språk
+    short_bio_placeholder: Presenter deg selv, med fagområder, interesser og organisasjoner du er tilknyttet
+    locale_placeholder: Velg ønsket språk
+    translations_are_made_by_machine: Teksten er maskinoversatt. Er et ord feil eller uklart, send en e-post til %{email}, så retter vi det.
+    location_label: Sted
+    location_placeholder: Hvor holder du til?
+    update_profile: Oppdater profil
+    deactivate_account: Deaktiver konto
+    deactivate_account_subtitle: Stopp e-poster og avslutt medlemskap. Behold profilen din slik at tidligere diskusjoner og beslutninger ikke påvirkes.
+    delete_account_subtitle: Slett kontoen din helt og fjern navnet ditt fra tidligere diskusjoner og beslutninger.
+    updated_on_sign_in: Hentes fra nettleseren din og oppdateres når du logger inn
+  text_editor:
+    x_of_y_characters: "%{x} / %{y} tegn"
+    select_text_to_link: Marker teksten du vil lenke, og prøv igjen
+    insert_link: Sett inn lenke
+    insert_embedded_url: Bygg inn video
+  change_picture_form:
+    aria_label: Skjema for profilbilde
+    title: Velg profilbilde
+    use_initials: Bruk initialer
+    use_gravatar: Bruk Gravatar
+    use_uploaded: Last opp nytt bilde
+    existing_upload: Tidligere opplasting
+    use_provider: Bruk bilde fra %{provider}
+  change_password_form:
+    set_password_title: Velg passord
+    set_password_helptext: Skriv inn et passord - minst 8 tegn
+    set_password: Lagre passord
+    password_changed: Passordet ditt er oppdatert
+  passkey_settings:
+    title: Tilgangsnøkler
+    helptext: Med tilgangsnøkler kan du logge inn med enheten din uten å skrive inn e-postadresse eller passord
+    none: Du har ikke lagt til noen tilgangsnøkkel
+    name: Navn på tilgangsnøkkel
+    name_placeholder: For eksempel Jobb-PC
+    add: Legg til tilgangsnøkkel
+    added: Tilgangsnøkkel lagt til
+    created_at: Lagt til %{date}
+    remove_named: Fjern %{name}
+    remove_confirm: Fjerne tilgangsnøkkelen %{name}?
+    removed: Tilgangsnøkkel fjernet
+    remove_failed: Tilgangsnøkkelen kunne ikke fjernes
+  set_password_prompt:
+    title: Lage et passord?
+    helptext: Du kan bruke et passord for å logge inn neste gang, i stedet for å vente på en lenke på e-post.
+    no_thanks: Nei takk
+  credential_prompt:
+    title: Legg til en annen måte å logge inn på
+    helptext: Legg til en tilgangsnøkkel eller lag et passord, så kan du logge inn uten å vente på en kode på e-post
+    passkey_description: En tilgangsnøkkel lar deg logge inn raskt med fingeravtrykk, ansiktsgjenkjenning eller skjermlås på enheten din
+    add_passkey: Legg til en tilgangsnøkkel
+    set_password: Lag et passord
+    set_new_password: Lag et nytt passord
+    not_now: Ikke nå
+  account_completion:
+    complete_your_account: Fullfør kontoen din
+    continue: Fortsett
+  deactivation_modal:
+    introduction: 'Når du sletter kontoen din:'
+    deactivate_introduction: 'Når du deaktiverer kontoen din:'
+    you_will_be_deactivated: Brukerkontoen din blir merket som deaktivert. E-postadressen din og opplysninger som kan identifisere deg, blir beholdt. Du kan aktivere kontoen igjen senere hvis du vil.
+    name_not_removed: Kommentarer, stemmer, forslag og diskusjoner du har lagt inn, blir beholdt slik at historikken ikke endres.
+    you_will_be_deleted: Brukerkontoen din, inkludert navn, e-postadresse, profilbilde og andre opplysninger som kan identifisere deg, blir slettet fra systemene våre.
+    name_removed: Kommentarer, stemmer, forslag og diskusjoner du har lagt inn, blir beholdt, men navnet og profilen din blir fjernet fra dem.
+    no_longer_group_member: Du vil ikke lenger stå som medlem i noen grupper.
+    no_emails: Du vil ikke lenger få varsler på e-post.
+    submit_delete: Slett kontoen min nå
+    submit_deactivate: Deaktiver kontoen min nå
+  email_settings_page:
+    monday: Mandag
+    tuesday: Tirsdag
+    wednesday: Onsdag
+    thursday: Torsdag
+    friday: Fredag
+    saturday: Lørdag
+    sunday: Søndag
+    every_day: Hver dag
+    every_second_day: Annenhver dag
+    never: Aldri
+    header: Varselinnstillinger
+    group_notifications: Gruppevarsler
+    group_notifications_description: Endre aktivitetsnivå og kanal for gruppene dine
+    choose_email_and_push_updates: Velg egne innstillinger for e-post og mobil
+    send_email: Send e-post
+    account_deactivated: Kontoen din er deaktivert. Du vil aldri mer få e-post.
+    deactivate_header: Stopp all e-post for alltid
+    deactivate_description: Hvis du aldri mer vil få e-post fra oss, kan du deaktivere brukerkontoen din.
+    email_newsletter: Loomios nyhetsbrev
+    email_catch_up_day: Oppsummerings-e-post
+    daily_summary_description: Velg når du vil få oppsummerings-e-posten. Den inneholder all ny aktivitet du ikke har sett. En god måte å holde deg oppdatert på hvis du ikke bruker Loomio jevnlig.
+    digest_email: Sammendrag på e-post
+    digest_email_description: Velg når du vil få et sammendrag av varsler du ikke har sett og aktivitet du ikke har lest
+    catch_up_email: Oppsummerings-e-post
+    catch_up_email_description: Velg når du vil få en oppsummering med varsler du ikke har sett og aktivitet du ikke har lest
+    announcement_label: Kunngjøringer
+    announcement_description: Du får e-post om alt innhold som folk i gruppene dine har kunngjort
+    mentioned_label: Omtaler & svar
+    mentioned_description: Når noen {'@'}omtaler deg i en kommentar, får du et varsel på e-post
+    update_settings: Lagre endringer
+    specific_groups: Innstillinger for bestemte grupper
+    default_settings:
+      loud_description: Når du blir med i en ny gruppe, får du e-post <strong>hver gang det er aktivitet</strong>.
+      normal_description: Når du blir med i en ny gruppe, får du e-post om <strong>nye tråder og forslag</strong>.
+      quiet_description: Når du blir med i en ny gruppe, <strong>får du ikke e-post om aktivitet</strong>.
+    edit: Rediger
+    messages:
+      updated: E-postinnstillinger oppdatert
+    learn_more: Les mer om e-postinnstillinger...
+  thread_preview:
+    replies_count: "%{count} svar"
+    items_count: "%{count} elementer"
+    unread_count: "%{count} uleste"
+  dashboard_page:
+    dashboard: Oversikt
+    polls_to_vote_on: Avstemninger å stemme i
+    polls_to_vote_on_count: Avstemninger å stemme i (%{count})
+    no_polls_to_vote_on: Du har ingen avstemninger du må stemme i
+    recent_polls: Siste avstemninger
+    current_polls: Pågående avstemninger
+    recent_discussions: Siste diskusjoner
+    recent_threads: Siste tråder
+    no_groups:
+      show_all: Velkommen. Du er ikke medlem av noen grupper ennå.
+      show_muted: Du har ingen dempede tråder fordi du ikke er medlem av noen grupper.
+    no_threads:
+      show_all: Du har ingen nylige diskusjoner.
+      show_proposals: Det er ingen aktive forslag nå.
+      show_muted: Du har ingen dempede tråder.
+    view_recent: Vis alle nylige diskusjoner?
+    mark_as_read: Merk som lest
+    dismiss: Lukk
+    discussion_marked_as_read: Diskusjonen er merket som lest
+    discussion_marked_as_unread: Diskusjonen er merket som ulest
+    explain_mute:
+      title: Du har ikke dempet noen tråder ennå.
+      explanation_html: |
+        Demping lar deg skjule eller stilne tråder du ikke er interessert i.
+        Dempede tråder vises ikke under <strong>Nylige</strong> eller <strong>Uleste</strong>, og du får ikke varsler om aktivitet i tråden, som forslag.
+        Du får bare varsel hvis noen <strong>{'@'}omtaler</strong> deg.
+      instructions: For å dempe en tråd, hold pekeren over den og klikk på dempeikonet.
+      see_muted_html: Klikk på <strong>"Dempet"</strong> for å se dempede tråder. Du kan slå av demping ved å holde pekeren over tråden og klikke på samme ikon.
+    filtering:
+      filter_threads: Filtrer tråder
+      filter_threads_aria_label: Filtrer tråder
+      dropdown_heading: Filtrer oversikten
+      all: Nylige diskusjoner
+      all_aria_label: Viser nylige tråder
+      all_description: Vis nylige tråder
+      proposals: Forslag
+      proposals_aria_label: Viser tråder med aktive forslag
+      proposals_description: Vis bare tråder med aktive forslag
+      muted: Dempede tråder
+      muted_aria_label: Viser dempede tråder
+      muted_description: Vis bare dempede tråder
+    thread_preview:
+      you_voted: Du stemte %{position}
+    threads_from:
+      group: Tråder fra
+      pinned: Festede tråder
+      proposals: Tråder med aktive beslutninger
+      starred: Stjernemerkede tråder
+      today: I dag
+      yesterday: I går
+      thisweek: Denne uken
+      thismonth: Denne måneden
+      older: Eldre enn en måned
+  threads_page:
+    no_direct_discussions: Du har ingen direkte diskusjoner
+    no_direct_discussions_title: Du har ingen direkte diskusjoner
+    no_direct_discussions_helptext: Direkte diskusjoner lar deg kontakte en annen bruker direkte, uten at diskusjonen tilhører en gruppe.
+  inbox_page:
+    no_discussions: Hurra! Du har lest alle diskusjonene i innboksen.
+    unread_threads: Uleste tråder
+    unread_discussions: Uleste diskusjoner
+    view_more: Vis flere
+    recent_activity_notice: Viser bare tråder med aktivitet de siste 6 ukene.
+    no_groups:
+      explanation: Du har ingen uleste diskusjoner fordi du ikke er medlem av noen grupper.
+      start: Start
+      or: eller
+      join_group: <a href="/explore">bli med</a> i en gruppe for å se tråder.
+  discussion:
+    invite_only: Kun inviterte
+    direct: Direkte
+    max_threads_reached: |
+      <p>Du har brukt alle %{maxThreads} trådene som er tilgjengelige for denne gruppen.</p>
+      <p>Neste steg er å <a href="%{upgradeUrl}" target="_blank">velge et abonnement</a> for å fortsette samarbeidet på Loomio.</p>
+    subscription_canceled: |
+      <p>Abonnementet ditt er ikke aktivt.</p>
+      <p><a href="%{upgradeUrl}" target="_blank">Oppgrader</a> for å fortsette å bruke Loomio.</p>
+    activity: Aktivitet
+    activity_placeholder: Ingen aktivitet ennå
+    load_previous: Last inn tidligere aktivitet
+    started_by: Startet av <strong>%{name}</strong>
+    pin:
+      pinned: Diskusjonen er festet
+      unpinned: Diskusjonen er løsnet
+    volume:
+      mute_message: Diskusjonen er dempet
+      unmute_message: Diskusjonen er ikke lenger dempet
+    locked:
+      unlocked: Tråden er låst opp
+      locked: Tråden er låst
+  discussion_last_seen_by:
+    title: Sett av
+    thread_engagement: Engasjement i tråden
+    no_one: Ingen har sett dette ennå
+    disabled_anonymous_polls: Visningshistorikken er slått av fordi tråden inneholder anonyme avstemninger
+  activity_card:
+    count_responses: "%{count} svar"
+    event_pinned: Lagt til i diskusjonens tidslinje
+    event_unpinned: Fjernet fra diskusjonens tidslinje
+    beginning: Start
+    end: Slutt
+    unread: Ulest (%{count})
+    latest: Nyeste
+    context: Kontekst
+    chronological: Kronologisk
+    nested: Nøstet
+    attachment_display:
+      aria_label: 'Vedlagt fil:'
+      image_alt: Vedlagt bilde
+    n_previous: Last inn %{count} tidligere svar
+    n_more: Last inn %{count} svar
+    add_comment: Legg til kommentar
+    add_poll: Legg til avstemning
+    add_outcome: Legg til konklusjon
+    comment: Kommenter
+    facilitate: Tilrettelegg
+    start_decision: Start beslutning
+    start_a_vote: Start en avstemning
+  thread_group:
+    aria_label: Gruppenavn
+  discussion_context:
+    current_poll_type_banner: Gjeldende %{pollType}
+    seen_by_count: Sett av %{count}
+    count_notified: Varslet %{count}
+    start_a_vote: Start en avstemning
+  pin_discussion_modal:
+    helptext: Festede diskusjoner vises alltid øverst i gruppens diskusjonsliste.
+  thread_arrangement_form:
+    only_admins_can_add_attachments: Bare administratorer kan legge til vedlegg
+    edit: Rediger oppsett
+    title: Trådoppsett
+    layout: Oppsett
+    for_everyone: Dette endrer oppsettet for alle, ikke bare deg.
+    sorting: Eldste eller nyeste først?
+    latest: Nyeste
+    latest_description: Les de nyeste innleggene først
+    earliest: Eldste
+    earliest_description: Les eldre kommentarer før du ser de nyere
+    replies: Hvordan skal svar vises?
+    items: Hvordan skal innlegg vises
+    linear: Flat liste
+    nested: Med innrykk
+    timeline: Tidslinje
+    timeline_description: Innlegg i rekkefølgen de ble publisert
+    threaded: I tråder
+    threaded_description: Svar samlet under det de svarer på
+    linear_description: Innlegg i tidsrekkefølge, ett etter ett.
+    nested_once: Rykk inn svar - bare første svarnivå
+    nested_once_description: Rykk inn svar under den opprinnelige kommentaren
+    nested_twice: Svar med to innrykksnivåer
+    nested_twice_description: Rykk inn svar høyst to nivåer.
+    changing_nesting_is_slow: Det kan ta et par minutter å endre innrykk.
+    allow_concurrent_polls: Tillat samtidige avstemninger
+    allow_multiple_polls: Tillat flere avstemninger samtidig
+    only_one_poll_at_a_time: Bare én avstemning om gangen
+    allow_concurrent_polls_description: Tillat at flere avstemninger er åpne samtidig
+    allow_comments: Tillat kommentarer
+    allow_comments_description: Tillat deltakere å skrive kommentarer i denne tråden
+    comment_length_max: Maksimal kommentarlengde
+    comment_length_max_help: La stå tomt for ingen emnegrense
+    comment_length_max_description: Oppmuntre til korte kommentarer ved å sette en makslengde
+    comment_length_max_hint: Maksimalt antall tegn per kommentar. La stå tomt for ingen grense.
+    allow_reactions: Tillat reaksjoner
+    allow_reactions_description: La deltakere legge til emoji-reaksjoner
+    topic_settings: Emneinnstillinger
+    thread_settings: Trådinnstillinger
+  delete_discussion_form:
+    body: Er du sikker på at du vil slette denne tråden?
+    body_with_deletion: Denne tråden skjules straks og slettes permanent etter %{days} dager.
+    body_reversible: Denne tråden skjules straks. Dataene slettes ikke automatisk permanent og kan gjenopprettes av en nettstedsadministrator.
+    discussion_deleted: Diskusjon slettet
+    deleted_after_grace_period: Tråd fjernet. Den slettes permanent etter %{days} dager
+    removed: Tråd fjernet. Dataene slettes ikke automatisk permanent og kan gjenopprettes av en nettstedsadministrator
+  move_discussion_form:
+    title: Flytt diskusjon til en annen gruppe
+    body: Målgruppe
+    confirm: Flytt diskusjon
+    confirm_change_to_private: "%{groupName} er en åpen gruppe. Hvis du fortsetter, blir denne diskusjonen offentlig."
+    move_thread_title: Flytt tråd
+    members_losing_access: 'Personer som vil miste retten til å delta: %{count}'
+    keep_members_as_guests: Behold disse personene som gjester i denne tråden
+    guest_access_unavailable: Gjestetilgang kan ikke gis ved denne flyttingen
+    access_preview_error: Kan ikke sjekke hvem som vil miste retten til å delta
+    destination: Mål
+    direct_thread: Direktetråd
+    direct_thread_hint: Alle som har deltatt, beholder tilgangen. Du og den som opprettet tråden, blir trådadministratorer.
+    direct_thread_anonymous_poll: Tråder med anonyme avstemninger kan ikke gjøres om til direktetråder fordi det kan avsløre hvem som stemte
+    messages:
+      success: Diskusjon flyttet til %{name}
+  delete_comment_dialog:
+    title: Slett kommentar
+    question: Dette sletter kommentaren permanent. Hvis du fortsetter, kan den ikke gjenopprettes.
+  contact_message_form:
+    alt_title: Kontakt Loomio brukerstøtte
+    need_message: Skriv en melding så vi kan hjelpe deg :-)
+    respond_asap: Send en melding til Loomio-teamet, så svarer vi så snart vi kan.
+    happy_to_help_with: Vi hjelper gjerne med spørsmål om kjøp, brukerstøtte, funksjonsønsker og rapportering av feil eller problemer du opplever.
+    title: Hei! Hva kan vi hjelpe med?
+    contact_us_email: 'Du kan også sende oss e-post: <a href="mailto:%{email}">%{email}</a>'
+    contact_us: Kontakt oss
+    name_label: Navnet ditt
+    name_placeholder: Skriv navnet ditt...
+    subject_label: Emne
+    subject_placeholder: 'F.eks.: Problemer med innlogging eller funksjonsønske'
+    email_label: E-postadressen din
+    email_placeholder: Skriv e-postadressen din...
+    message_label: Meldingen din
+    message_placeholder: Hvis du trenger hjelp, prøv å gi så mye informasjon som mulig.
+    send_message: Send melding
+    new_contact_message: Takk for at du tok kontakt. Vi svarer deg snart
+    consent_message: |
+      Ved å kontakte oss samtykker du til at våre ansatte får tilgang til kontoen din ved behov. <br />
+      Brukerstøtten vår snakker engelsk og oversetter meldingen din med Google Translate ved behov. <br />
+      Vi prøver å svare på alle meldinger innen 24 timer.
+    success: Takk for meldingen, %{name}. Du hører fra oss snart.
+    success_via_email: Takk for meldingen, %{name}. Vi svarer på e-post innen 24 timer.
+  explore_page:
+    header: Utforsk grupper
+    search_placeholder: Søk etter offentlige grupper
+    single_search_result: 1 offentlig gruppe som samsvarer med <strong>%{searchTerm}:</strong>
+    multiple_search_results: "%{resultCount} offentlige grupper som samsvarer med <strong>%{searchTerm}:</strong>"
+    no_results_found: "<strong>Finner du ikke gruppen du leter etter?</strong> Hvis gruppens personvern er satt til «hemmelig», vises den ikke her."
+    order_by: Sorter etter
+    most_members: Flest medlemmer
+    least_members: Færrest medlemmer
+    newest: Nyest
+    oldest: Eldst
+  global:
+    messages:
+      app_update: En ny versjon av Loomio er tilgjengelig. Last inn på nytt.
+      reload: Last inn på nytt
+  poll_receipts_page:
+    no_receipts: Denne anonyme avstemningen ble lukket før verifiseringsfunksjonen fantes, så verifisering er ikke mulig.
+    participation_records_explanation: Dette viser hvem som hadde stemmerett, og om de stemte. Det viser ikke hva noen stemte.
+    participation_status_requires_min_votes: Dette viser hvem som hadde stemmerett. Om hver person stemte, vises først når minst %{count} personer har stemt.
+    see_votes_if_quorum_reached: Hvis avstemningen er lukket og kvorum er nådd, ser du hvem som stemte
+    voter_name: Navn
+    voter_email: E-post
+    email_addresses_only_for_group_admins: E-postadresser vises bare til gruppeadminer
+    vote_cast: Stemme avgitt
+    voted: Stemt
+    not_voted: Ikke stemt
+    member_since: Medlem siden
+    invited_by: Invitert av
+    invited_on: Invitert den
+  decision_tools_card:
+    choose_type: Velg avstemningstype
+    title: Tilrettelegg
+    recommended: Anbefalt
+    question_title: Spørsmålsrunde
+    advice_title: Råd
+    consent_title: Samtykke
+    consensus_title: Konsensus
+    proposal_title: Forslag
+    count_title: Påmelding
+    check_title: Stemningssjekk
+    poll_title: Avstemning
+    meeting: Møte
+    score_title: Poengavstemning
+    dot_vote_title: Prikkavstemning
+    meeting_title: Tidsavstemning
+    ranked_choice_title: Rangering
+    stv_title: STV-valg
+    majority_title: Flertall
+    gradients_of_agreement_title: Grader av enighet
+  poll_option_form:
+    thumb_up: Tommel opp
+    thumb_down: Tommel ned
+    thumb_sideways: Tommel til siden
+    hand_up: Hånd opp
+    edit_option: Rediger alternativ
+    option_name: Alternativets navn
+    option_name_hint: Et kort navn på alternativet
+    option_name_validation: Hold helst navnet kort og legg detaljer i feltet 'Betydning'
+    icon: Ikon
+    meaning: Betydning
+    please_select_an_icon: Velg et ikon
+    meaning_hint: En setning eller to om hva det betyr å velge dette alternativet. Valgfritt
+    prompt: Spørsmål om begrunnelse
+    prompt_hint: Et spørsmål som får velgere til å dele begrunnelsen sin eller revurdere standpunktet sitt. Valgfritt
+    of: av
+    at_least: Minst
+    no_more_than: Høyst
+    vote_share_requirement: Krav til stemmeandel
+    for_the_proposal_to_pass: For at forslaget skal bli vedtatt, må dette alternativet få…
+    for_the_poll_to_be_valid: For at %{poll_type} skal være gyldig, må dette alternativet få…
+    votes_cast: Avgitte stemmer
+    points_cast: Avgitte poeng
+    eligible_voters: Stemmeberettigede velgere
+    eligible_vote_weight: Stemmeberettiget stemmevekt
+    vote_weight_cast: Avgitt stemmevekt
+    name_gte_eligible_vote_weight: "%{name} trenger minst %{percent}% av stemmeberettiget stemmevekt"
+    name_lte_eligible_vote_weight: "%{name} må ikke overstige %{percent}% av stemmeberettiget stemmevekt"
+    name_gte_vote_weight_cast: "%{name} trenger minst %{percent}% av avgitt stemmevekt"
+    name_lte_vote_weight_cast: "%{name} må ikke overstige %{percent}% av avgitt stemmevekt"
+    total_assigned_vote_weight: Samlet tildelt stemmevekt
+    weighted_votes_cast: Avgitte vektede stemmer
+    name_gte_assigned_vote_weight: "%{name} trenger minst %{percent}% av samlet tildelt stemmevekt"
+    name_lte_assigned_vote_weight: "%{name} må ikke overstige %{percent}% av samlet tildelt stemmevekt"
+    name_gte_weighted_votes_cast: "%{name} trenger minst %{percent}% av avgitte vektede stemmer"
+    name_lte_weighted_votes_cast: "%{name} må ikke overstige %{percent}% av avgitte vektede stemmer"
+    gte_score_percent: Trenger minst %{percent}% av avgitte stemmer
+    gte_voter_percent: Trenger minst %{percent}% av stemmeberettigede velgere
+    lte_score_percent: Må ikke overstige %{percent}% av avgitte stemmer
+    lte_voter_percent: Må ikke overstige %{percent}% av stemmeberettigede velgere
+    name_gte_score_percent: "%{name} trenger minst %{percent}% av avgitte stemmer"
+    name_gte_voter_percent: "%{name} trenger minst %{percent}% av stemmeberettigede velgere"
+    name_lte_score_percent: "%{name} må ikke overstige %{percent}% av avgitte stemmer"
+    name_lte_voter_percent: "%{name} må ikke overstige %{percent}% av stemmeberettigede velgere"
+  poll_common:
+    weighted_votes: Vektede stemmer
+    weighted_points: Vektede poeng
+    pct_of_weighted_votes: "% av vektede stemmer"
+    pct_of_eligible_vote_weight: "% av stemmeberettiget stemmevekt"
+    pct_of_vote_weight_cast: "% av avgitt stemmevekt"
+    pct_of_assigned_vote_weight: "% av tildelt stemmevekt"
+    pct_of_weighted_points: "% av vektede poeng"
+    weighted_mean: Vektet gjennomsnitt
+    your_vote_is_requested: Du er bedt om å stemme
+    superseded: Erstattet
+    outdated: Utdatert
+    need_help_with_templates: Trenger du hjelp til å lage egne beslutningsmaler?
+    categorize_poll_templates: Kategoriser avstemningsmaler
+    show_all_templates_in_one_list: Vis alle maler i én liste
+    advice_process: Rådgivningsprosess
+    consent_process: Samtykkeprosess
+    consensus_process: Konsensusprosess
+    question_round: Spørsmålsrunde
+    edit_template: Rediger mal
+    proposal: Forslag
+    run_process: Start prosess
+    proposal_templates: Forslagsmaler
+    custom: Egendefinert
+    custom_process: Egendefinert prosess
+    custom_poll: Egendefinert avstemning
+    delete_poll: Slett avstemning
+    export_blt: Eksporter stemmesedler (BLT)
+    select_count_options: Velg %{count} alternativer
+    select_minimum_to_maximum_options: Velg %{minimum} til %{maximum} alternativer
+    write_your_response: Skriv svaret ditt
+    rank_at_least_one_candidate: Ranger minst én kandidat
+    check_scores: Sjekk poengene
+    check_allocation: Sjekk poengfordelingen
+    reduce_allocation_by_points: Fordel %{count} poeng mindre | Fordel %{count} poeng mindre
+    custom_poll_types: Egendefinerte avstemningstyper
+    hidden_poll_templates: Skjulte avstemningsmaler
+    these_are_templates: Dette er malene for forslag og avstemninger i gruppen din.
+    example_templates: Eksempelmaler
+    example_poll_templates: Eksempelmaler for avstemninger
+    browse_example_templates: Se eksempelmaler
+    browse_example_templates_hint: Lag en ny avstemningsmal fra bunnen av, eller bruk et eksempel for å komme i gang.
+    browse_example_use_hint: Klikk på malens tittel for å <b>starte en avstemning</b>.
+    browse_example_fork_hint: "<b>Klikk på forgreningsikonet</b> for å lage en ny avstemningsmal med eksempelet som utgangspunkt."
+    browse_example_make_a_copy_hint: "<b>Klikk på kopiikonet</b> for å lage en ny avstemningsmal med eksempelet som utgangspunkt"
+    browse_unsure_help: Usikker på hvordan du bruker avstemningsmaler?
+    all_templates_hidden: Alle maler er skjult
+    new_poll_template_title: Ny avstemningsmal
+    new_template_from_blank: Ny mal fra bunnen av
+    new_template_from_blank_subtitle: Lag en ny mal som passer en prosess i organisasjonen din
+    blank: Ny
+    blank_subtitle: Lag en ny avstemningsmal for en bestemt prosess
+    poll_template: Avstemningsmal
+    poll_template_saved: Avstemningsmal lagret
+    reuse_voting_options_and_settings: Maler lar alle i gruppen din gjenbruke alternativer, forklaringer og innstillinger for avstemninger. Se gjennom eksempelinnholdet før du lagrer, og velg så malen når du starter en ny avstemning
+    poll_templates: Avstemningsmaler
+    start_a_poll: Start en avstemning
+    poll_types: Avstemningstyper
+    new_proposal_template: Ny forslagsmal
+    edit_proposal_template: Rediger forslagsmal
+    new_poll_template: Ny avstemningsmal
+    edit_poll_template: Rediger avstemningsmal
+    new_poll_type: Ny avstemningstype
+    edit_poll_type: Rediger avstemningstype
+    new_custom_poll: Ny egendefinert avstemning
+    edit_custom_poll: Rediger egendefinert avstemning
+    create_a_custom_poll_type: Lag en ny avstemningstype med egne begreper og innstillinger
+    create_a_custom_process: Lag en ny prosess med egne begreper og alternativer
+    create_a_custom_poll: Lag en avstemning med egne begreper og innstillinger
+    decision: Beslutning
+    decision_templates: Beslutningsmaler
+    remove_your_vote: Fjern stemmen din
+    remove_your_response: Fjern svaret ditt
+    status: Status
+    vote_now: Stem nå
+    review_due: Frist for gjennomgang
+    have_your_say: Si din mening
+    you_voted: Du har stemt
+    your_response: Svaret ditt
+    change_your_response: Rediger svar
+    please_vote: Avgi stemmen din
+    reason: Begrunnelse
+    response: Svar
+    reason_placeholder: Forklar kort hvorfor du stemte slik, og klikk deretter på 'Send inn stemme'
+    message: Melding
+    results: Resultat
+    view_all_votes: Se alle stemmer
+    view_votes: Se stemmer
+    current_results: Foreløpig resultat
+    responses: Svar
+    close_poll_type: Lukk %{pollType}
+    close_early: Lukk før tiden
+    totals: Totaler
+    participate: Delta
+    vote: Stem
+    votes: Stemmer
+    update_outcome: Oppdater konklusjon
+    outcome: Konklusjon
+    outcomes: Konklusjoner
+    statement: Uttalelse
+    change_your_stance: Rediger svar
+    load_more: Last inn flere
+    details: Detaljer
+    participant_name: Navnet ditt
+    participant_email: E-postadresse
+    submit_vote: Send inn stemme
+    submit_response: Send inn svar
+    update_vote: Oppdater stemme
+    update_response: Oppdater svar
+    share_poll: Del avstemning
+    share_proposal: Del forslag
+    share_count: Del sjekk
+    start_poll: Start en beslutning
+    publish_poll: Del avstemning
+    share_outcome: Del konklusjon
+    post_outcome: Publiser konklusjon
+    view_all: Vis alle
+    save_changes: Lagre
+    change_vote: Endre stemmen din
+    change_response: Endre svaret ditt
+    max_score: Høyeste poengsum
+    min_score: Laveste poengsum
+    too_long: For lang
+    edit_warning: Redigering anbefales bare for små endringer eller retting av skrivefeil. Ved større endringer bør du lukke denne %{pollType} og starte en ny.
+    no_voting: Kun for diskusjon, stemmegivning er deaktivert
+  poll_common_attachment_form:
+    label: Vedlegg
+  poll_common_add_option:
+    button:
+      add_option: Legg til et alternativ til
+    modal:
+      title: Legg til et alternativ
+    form:
+      add_options: Legg til alternativer
+      options_added: Nye alternativer lagt til
+  poll_common_card:
+    show_results: Vis resultat
+    hide_results: Skjul resultat
+    do_not_hide_results: Ikke skjul resultat
+    until_vote: Til stemmen er avgitt
+    until_you_vote: Til du stemmer
+    until_poll_type_closed: Til %{pollType} er lukket
+    until_voting_is_closed: Til stemmegivningen er lukket
+    deleted: Denne avstemningen er slettet
+  discussions_panel:
+    all: Alle
+    unread: Uleste (%{count})
+    locked: Låst
+    unlocked: Ulåst
+    include_subgroups_mine: "%{name} og mine undergrupper"
+    include_subgroups_all: "%{name} og alle undergrupper"
+    no_results_found: Ingen treff for "%{search}"
+    no_threads_found_that_match_your_query_or_filters: Ingen tråder samsvarer med søket eller filtrene dine
+    no_threads_found_that_match_your_filters: Ingen tråder samsvarer med filtrene dine
+    welcome_to_your_new_group: Velkommen til den nye Loomio-gruppen din
+    lets_start_a_discussion: La oss starte en diskusjon. Klikk på "Ny diskusjon" for å fortsette.
+    new_discussion: Ny diskusjon
+    new_thread: Ny tråd
+  members_panel:
+    edit_vote_weights: Rediger stemmevekter
+    vote_weights_are_defaults: Disse standardvektene gjelder for nye stemmer. Endringer her påvirker ikke stemmevekter som allerede er tildelt.
+    email_rejected: E-post avvist
+    email_rejected_meaning: E-post sendt til denne adressen har kommet i retur eller blitt merket som søppelpost. Det vil ikke bli sendt mer e-post til denne adressen.
+    bot: Bot
+    no_results: Ingen medlemmer funnet
+    everyone: Alle
+    all: Alle
+    sort: Sorter
+    order_label: Rekkefølge
+    order_by_name: Navn
+    order_by_created: Eldste
+    show_users_in_subgroups: Vis også brukere i undergrupper
+    order_by_created_desc: Nyeste
+    order_by_admin_desc: Adminer
+    delegates: Delegater
+    loaded_of_total: "%{loaded} av %{total}"
+    topics_loaded_of_total: "%{loaded} av %{total}"
+    view_requests: Vis forespørsler
+    header_name: Navn
+    header_username: Brukernavn
+    header_role: Rolle
+    header_invited_by: Invitert av
+    header_invited: Invitert
+    header_actions: Handlinger
+    directory: Medlemsliste
+    invitations: Invitasjoner
+    requests: Forespørsler
+    admin: Admin
+    delegate: Delegat
+    delegate_popover: En delegat er et gruppemedlem med stemmerett
+    guest: Gjest
+    sharable_link: Delbar lenke
+    last_seen: Sist sett %{date}
+    invited_by_name: Invitert av %{name}
+    accepted: Medlemmer
+  polls_panel:
+    new_poll: Ny avstemning
+    any_type: Alle typer
+    any_status: Alle statuser
+    all: Alle
+    open: Åpne
+    closed: Lukkede
+    need_vote: Trenger din stemme
+    no_polls: Ingen avstemninger funnet
+  group_files_panel:
+    no_files: Ingen filer funnet
+    filename: Filnavn
+    uploaded_by: Lastet opp av
+    uploaded_at: Lastet opp
+    delete_confirmation: 'Er du sikker på at du vil slette dette vedlegget? Det fjernes fra alle tilknyttede kommentarer og tråder. Dette kan ikke angres.
+
+      '
+  subgroups_panel:
+    search_subgroups_of_name: Søk i undergruppene til %{name}
+    group_without_subgroups: "%{name} uten undergrupper"
+    need_a_space_for_your_team: Trenger teamet ditt et eget rom?
+    explainer: |
+      Undergrupper er private rom der team i organisasjonen din kan diskutere og ta beslutninger.
+      Innhold i undergrupper er skjult for resten av organisasjonen. Eksempler på undergrupper: Styret, Ansettelser eller Prosjektteamet
+    upgrade: 'For å opprette en undergruppe må du <a class="text-decoration-underline" href="%{url}" target="_blank">oppgradere Loomio-abonnementet ditt.</a> '
+  poll_common_action_panel:
+    votes_have_different_weights: Stemmene i denne avstemningen har ulik vekt, så noen teller mer enn andre.
+    from_the_group: Fra gruppen
+    default_templates: Standardmaler
+    default_template: Standardmal
+    custom_template: Egendefinert mal
+    default_poll_types: Standard avstemningstyper
+    suggested_templates: Foreslåtte maler
+    group_templates: Gruppemaler
+    basic_templates: Enkle maler
+    anonymous: Stemmene er anonyme
+    anonymous_votes_are_stored_separately_from_voter_identities: Anonyme stemmer lagres atskilt fra velgernes identitet. Resultatet vises når avstemningen er lukket
+    anonymous_voting_participant_notice: Avstemningen er anonym. Du kan ikke se eller endre stemmen din etter at du har sendt den inn. Resultatet er ikke tilgjengelig før avstemningen er lukket.
+    legacy_vote_reasons: Eldre stemmebegrunnelser
+    legacy_vote_reasons_description: Begrunnelser fra stemmer avgitt med det gamle formatet for anonym stemmegivning vises som ren tekst
+    anonymous_vote_cannot_be_changed: Du kan ikke se eller endre stemmen din etter at du har sendt den inn
+    anonymous_vote_recorded: Stemmen din ble registrert
+    results_hidden_until_closed: Resultatet vises når avstemningen er lukket
+    results_hidden_until_vote: Resultatet vises når du har stemt
+    unable_to_vote: Du er ikke invitert til å stemme på denne %{poll_type}
+    draft_mode: Stemmegivning er deaktivert. Det er ikke åpent for å stemme ennå.
+    voting_opens_at: Denne %{poll_type} åpner for stemmegivning %{time}
+    for_this_proposal_to_pass: 'For at dette forslaget skal vedtas:'
+    for_this_poll_type_to_be_valid: 'For at denne %{poll_type} skal være gyldig:'
+  poll_common_collapsed:
+    by_who: av %{name}
+  poll_common_calendar_invite:
+    calendar_invite: Ta med en kalenderinvitasjon i denne konklusjonen
+    poll_option_id: Møtetid
+    helptext_on: Brukere kan legge møtet til i kalenderen sin
+    helptext_off: Ingen møteinvitasjon blir sendt
+    event_duration: Varighet
+    event_summary: Møtenavn
+    event_summary_placeholder: Hva vil du kalle møtet?
+    event_description: Møtebeskrivelse
+    event_description_placeholder: Hva er agendaen for møtet?
+    location: Sted
+    location_placeholder: Hvor skal møtet være?
+  poll_common_settings:
+    who_can_vote: Hvem kan stemme?
+    short_reason_can_be_helpful: Korte stemmebegrunnelser er lettere å forstå. En samling korte begrunnelser er til god hjelp når dere skal ta en beslutning.
+    specified_voters_only_true: Bare inviterte
+    selected_people_only: Bare utvalgte personer
+    specified_voters_only_false_group: Alle i gruppen
+    specified_voters_only_false_discussion: Alle i tråden
+    invite_people_next: Du kan velge hvem som inviteres til å stemme etter at du har startet %{poll_type}
+    show_none_of_the_above: Ta med alternativet "Ingen av disse"
+    shuffle_options: Bland alternativene
+    show_options_in_random_order: Vis alternativene i tilfeldig rekkefølge
+    reduce_bias_by_showing_options_in_random_order: Reduser skjevhet ved å vise alternativene i tilfeldig rekkefølge.
+    multiple_choice:
+      title: Flervalg
+      helptext_on: Når dette er valgt, kan deltakerne velge flere alternativer.
+    anyone_can_participate:
+      title: Alle med lenken kan delta
+      helptext_on: Når dette er valgt, kan alle med lenken til avstemningen delta.
+    notify_on_closing_soon:
+      voting_closes_too_soon: Siden stemmegivningen lukkes innen 24 timer, sendes ingen påminnelser om at den snart lukkes.
+      closes_too_soon: Siden %{pollType} lukkes innen 24 timer, sendes ingen påminnelser om at den snart lukkes.
+      title: Send en påminnelse 24 timer før %{pollType} lukkes til
+      voting_title: Send en påminnelse 24 timer før stemmegivningen lukkes til
+      nobody: Ingen
+      author: Forfatteren (meg)
+      people_who_have_not_voted: De som ikke har stemt
+      voters: Alle velgere
+    notify_on_participate:
+      title: Varsle meg når noen deltar
+      helptext_on: Når dette er valgt, blir du varslet hver gang noen deltar.
+    anonymous:
+      title: Anonyme velgere
+      helptext_on: Når dette er valgt, vises ikke deltakeropplysninger sammen med hvert svar.
+    can_respond_maybe:
+      title: Velgere kan svare "om nødvendig"
+    allow_long_reason:
+      title: Tillat stemmebegrunnelser over 500 tegn
+    hide_results_until_closed:
+      title: Skjul resultat til avstemningen er lukket
+      helptext_on: Ikke vis hvordan folk har stemt før avstemningen er lukket
+  poll_common_close_form:
+    title: Lukke %{poll_type} nå?
+    helptext: Er du sikker på at du vil lukke %{poll_type} tidlig og dele en konklusjon?
+    close_poll_type: Lukk %{poll_type}
+    poll_type_closed: "%{poll_type} lukket"
+  poll_common_reopen_form:
+    title: Gjenåpne %{poll_type}
+    helptext: Gjenåpne %{poll_type} hvis folk trenger mer tid til å delta
+    success: "%{poll_type} gjenåpnet"
+  poll_common_move_form:
+    title: Flytt %{poll_type}
+    success: "%{poll_type} flyttet til %{group}"
+  poll_common_wip_field:
+    voting_enabled: Stemmegivning aktivert
+    enable_voting: Aktiver stemmegivning
+    title: Deaktiver stemmegivning
+    past_tense: Stemmegivning deaktivert
+    draft_mode: Utkastmodus
+    disable_voting_during_development: "%{poll_type} er ikke klar for stemmegivning"
+    helptext: "%{poll_type} er under arbeid. Du kan aktivere stemmegivning senere."
+    voting_open: Åpent for stemmegivning
+    this_is_ready_for_voting: "%{poll_type} er klar for stemmegivning"
+  poll_common_closing_at_field:
+    closing: Lukkes
+    no_closing_date: Ingen sluttdato
+    closing_date: Sluttdato
+    closing_hour: Sluttid
+    invalid_date: Ugyldig dato
+  poll_common_opening_at_field:
+    voting_opens_immediately: Stemmegivningen åpner straks
+    opening_date: Startdato
+    opening_hour: Starttid
+    scheduled_hint: Avstemningen er synlig, men du kan ikke stemme før starttiden.
+    draft_hint: Avstemningen lagres som et utkast. Angi en startdato eller kryss av for "Stemmegivningen åpner straks" når du er klar til å starte stemmegivningen.
+  poll_card:
+    poll_type_by_name: "%{poll_type} av %{name}"
+    started_by: Startet av %{name}
+  poll_common_votes_panel:
+    all_voters: Alle velgere
+    vote_weight_column: Stemmevekt
+    stance: Stemme
+    participation_records_restricted: Du kan se hvem som deltok etter at stemmegivningen er lukket
+    vote_removed: Stemme fjernet
+    reason_redacted: Begrunnelse sladdet
+    redact_reason_title: Sladde stemmebegrunnelsen?
+    redact_reason_helptext: Begrunnelsen og vedleggene skjules, men stemmen blir med i resultatet
+    redact_reason_confirm: Skjul begrunnelse
+    redact_reason_success: Begrunnelse for stemmen skjult
+    unredact_reason_title: Gjenopprett begrunnelse for stemmen?
+    unredact_reason_helptext: Begrunnelsen og vedleggene blir synlige igjen
+    unredact_reason_confirm: Gjenopprett begrunnelse
+    unredact_reason_success: Begrunnelse for stemmen gjenopprettet
+    newest_first: Nyeste først
+    oldest_first: Eldste først
+    priority_first: Enig først
+    priority_last: Blokkerer først
+    no_votes_yet: Ingen har stemt ennå.
+    change_results_order: Endre rekkefølgen på resultatene
+    name_or_username: Navn eller brukernavn
+    vote_weight: Stemmevekt %{weight}
+  poll_common_details_meta:
+    opened: Åpnet
+    opens: Åpner
+    closed: Lukket
+    closes: Lukkes
+    opened_at: Åpnet
+    opening_at: Åpner
+    closed_at: Lukket
+    closing_at: Lukkes
+  poll_common_set_outcome_panel:
+    enter_an_outcome: Skriv en konklusjon
+    poll_type: Denne avstemningen (%{poll_type}) er lukket. Ta deg tid til å vurdere resultatet, og del så en konklusjon slik at alle vet hva som skjer videre.
+  poll_common_outcome_form:
+    review_due_in_days: Etter hvor mange dager skal beslutningen vurderes på nytt?
+    review_due_in_days_hint: Antall dager før beslutningen vurderes på nytt (valgfritt).
+    review_date: Dato for ny vurdering
+    review_date_hint: Velg en dato for å vurdere beslutningen på nytt (valgfritt)
+    who_to_notify: Hvem vil du varsle om denne konklusjonen? (valgfritt)
+    outcome_statement_template: Mal for konklusjon
+    new_title: Del konklusjonen
+    update_title: Oppdater konklusjon
+    outcome_created: Konklusjon opprettet
+    outcome_updated: Konklusjon oppdatert
+    statement_placeholder: Oppsummer svarene og forklar hva som skjer videre.
+    statement_template_hint: Lag en mal for å skrive en konklusjon om beslutningen. (valgfritt)
+    statement_template_placeholder: Takk for at du deltok. Kvorum ble nådd, og vi har støtte til å gå videre.
+    you_will_be_notified: Du får et varsel på datoen for ny vurdering.
+    submit: Del konklusjon
+  poll_common_outcome_panel:
+    authored_by: Av %{name}
+  poll_common_delete_modal:
+    question: Er du sikker på at du vil slette dette?
+    title: Slett %{pollType}
+    success: Slettet
+  poll_common_form:
+    voters: Velgere
+    find_or_invite_voters: Finn eller inviter velgere
+    manage_voters: Administrer velgere
+    remove_voter: Fjern velger
+    remove_voter_named: Fjern %{name} fra avstemningen
+    remove_voter_and_any_vote_confirmation: Fjerne %{name} fra denne avstemningen? Dette fjerner også eventuell stemme fra personen.
+    voter_page_count: "%{first}–%{last} av %{total}"
+    weighted_voting: Vektet avstemning
+    weighted_voting_is_not_available_with_anonymous_voting: Vektet avstemning er ikke tilgjengelig ved anonym avstemning
+    give_voters_different_vote_weights: Gi velgere ulik stemmevekt. Resultatet viser både uvektede og vektede totaler.
+    use_weighted_voting: Bruk vektet avstemning
+    weighted_voting_off_warning: Hvis du slår av vektet avstemning, settes alle stemmevekter til 1. Alle stemmevekter du har endret for denne avstemningen, går tapt.
+    issued_vote_weights_will_change: Stemmevekter som allerede er tildelt, vil endres.
+    weighted_voting_on_group: Hvis du slår på vektet avstemning, kopieres hvert medlems standard stemmevekt. Andre velgere får en stemmevekt på 1.
+    weighted_voting_on_direct: Hvis du slår på vektet avstemning, settes alle stemmevekter til 1
+    vote_weight_for: Stemmevekt for %{name}
+    edit_vote_weight: Rediger stemmevekt
+    edit_vote_weight_for: Rediger stemmevekt for %{name} (nå %{weight})
+    save_vote_weights: Lagre stemmevekter
+    vote_weights_updated: Stemmevekter oppdatert
+    weight_for_all: Stemmevekt for alle
+    set_all_vote_weights: Angi alle stemmevekter
+    set_all_vote_weights_title: Angi alle stemmevekter
+    set_all_vote_weights_search_note: Dette endrer stemmevektene til alle velgere i avstemningen, også de som ikke vises i søkeresultatet
+    set_all: Angi for alle
+    set_each_member_default_vote_weight: Angi hvert medlems standard stemmevekt
+    set_all_vote_weights_the_same: Sett alle stemmevekter likt
+    member_vote_weights_hint: Velgere som ikke er medlem av gruppen, får en stemmevekt på 1
+    anonymous_votes_are_stored_separately_from_voter_identities_description: Anonyme stemmer lagres atskilt fra velgernes identitet. Resultatet vises når avstemningen lukkes. Velgere kan ikke legge til begrunnelser, se stemmen sin etter at den er sendt inn, eller endre stemmen sin
+    quorum: Kvorum
+    quorum_vote_weight_hint: Hvor stor prosentandel av den stemmeberettigede stemmevekten må delta for at resultatet skal være gyldig? Valgfritt, la feltet stå tomt for å utelate kvorum.
+    quorum_vote_weight_placeholder: Prosentandel av stemmeberettiget stemmevekt (0–100)
+    quorum_voters_placeholder: Prosentandel av stemmeberettigede velgere (0–100)
+    quorum_weighted_hint: Hvor stor prosentandel av den samlede tildelte stemmevekten må delta for at resultatet skal være gyldig? Valgfritt, la feltet stå tomt for å utelate kvorum.
+    participation_quorum: Deltakelseskvorum
+    quorum_hint: Hvor stor prosentandel av velgerne må delta for at resultatet skal være gyldig? Valgfritt, la feltet stå tomt for å utelate kvorum.
+    quorum_placeholder: La stå tomt eller skriv et tall mellom 0 og 100
+    quorum_tip_vote_share_requirement: 'Tips: Du kan også angi hvor stor enighet som kreves for at et forslag skal vedtas. Rediger et alternativ for å angi kravet til stemmeandel'
+    deadline: Frist
+    how_much_time_to_vote: Hvor lang tid vil du gi folk til å stemme?
+    voting_duration: Varighet
+    voting_duration_hint: Når åpner avstemningen, og når lukkes den?
+    notify_everyone_when_poll_starts: Varsle alle når %{poll_type} starter
+    option_has_votes_confirm_delete: Noen har stemt på dette alternativet. Er du sikker på at du vil slette det?
+    example_title: Eksempeltittel
+    example_title_hint: Gi et eksempel på en god forslagstittel
+    example_details_placeholder: Gi et utgangspunkt for et forslag eller en avstemning. Spørsmål kan hjelpe folk i gang med å skrive. Ta med regler eller påminnelser deltakerne trenger å kjenne til.
+    confirm_delete: Er du sikker på at du vil slette denne avstemningsmalen? Dette kan ikke angres.
+    advanced_settings: Avanserte innstillinger
+    show_advanced_settings: Vis avanserte innstillinger
+    hide_advanced_settings: Skjul avanserte innstillinger
+    more_settings: Flere innstillinger
+    choose_at_least: Velg minst
+    choose_at_most: Velg høyst
+    please_review_the_form: Se over skjemaet
+    option_added_please_add_details: Alternativ lagt til. Legg til noen detaljer så folk vet hva det betyr.
+    default_duration_in_days: Standard varighet i dager
+    default_duration_in_days_hint: Hvor mange dager får folk til å stemme?
+    how_many_options_can_a_voter_choose: Hvor mange alternativer kan en velger velge?
+    define_minimum_and_maxmimum_score: Angi laveste og høyeste poengsum en velger kan gi et alternativ
+    how_many_points_does_each_voter_have_to_allocate: Hvor mange poeng har hver velger å fordele?
+    minimum_choices: Minste antall valg
+    maximum_choices: Største antall valg
+    content: Innhold
+    reminder: Påminnelse
+    reminder_notification: Påminnelsesvarsel
+    your_in_zone: 'Gjeldende tidssone: %{zone}'
+    show_other_zones: Vis andre tidssoner
+    hide_other_zones: Skjul andre tidssoner
+    this_is_a_template_for_new_polls: Dette er en mal for nye avstemninger
+    voting_method: Avstemningsmetode
+    none_of_the_above: Ingen av alternativene
+    voting_methods:
+      question: Spørsmålsrunde
+      question_hint: Inviter til spørsmål og kommentarer om forslaget ditt
+      show_thumbs: Tommelavstemning
+      show_thumbs_hint: Velgerne velger tommel opp, ned, til siden eller hånd opp
+      choose: Valg
+      simple_poll: Enkel avstemning
+      choose_hint: Velgerne velger det beste alternativet (eller alternativene)
+      score: Poeng
+      score_hint: Velgerne gir hvert alternativ poeng
+      allocate: Fordeling
+      allocate_hint: Velgerne fordeler et poengbudsjett mellom alternativene
+      rank: Rangering
+      ranked_choice: Rangering
+      ranked_choice_hint: Velgerne rangerer alternativene fra mest til minst foretrukket
+      stv: STV-valg
+      stv_hint: Velg flere vinnere proporsjonalt med overførbar stemme
+      time: Tid
+      time_poll: Tidsavstemning
+      time_poll_hint: Velgerne angir når de kan møtes
+    process: Prosess
+    process_name: Malens tittel
+    process_name_hint: Hva kaller du denne malen? F.eks. Råd om roller, Stemningssjekk, Godkjenning av referat
+    process_subtitle: Malens undertittel
+    process_subtitle_hint: Én linje om når eller hvorfor du bør bruke denne malen
+    process_introduction: Hjelp til malen
+    process_introduction_hint: Noen avsnitt som forklarer hvordan du bruker malen. Ta med lenker til nyttige ressurser.
+    you_can_set_a_prompt_per_option: Rediger spørsmålet for hvert alternativ i detaljfanen
+    chart_type: Diagramtype
+    title: Tittel
+    title_hint: Hvilken beslutning må du ta?
+    no_options_add_some: Denne avstemningen har ingen alternativer. Legg til noen nedenfor.
+    details: Detaljer
+    example_details: Eksempel på detaljer
+    details_placeholder: Her kan du forklare hva folk stemmer over
+    options: Alternativer
+    options_placeholder: List opp alternativene
+    no_options: Du har ikke lagt til noen alternativer ennå.
+    closing: Lukkes
+    closed: Lukket
+    start: Start
+    start_poll: Start avstemning
+    stance_reason_required_label: Å gi en begrunnelse når du stemmer er ...
+    stance_reason_required: Påkrevd
+    stance_reason_required_when_disagreeing: Påkrevd når du er uenig
+    stance_reason_required_for_disagree_or_block: Påkrevd ved Uenig eller Blokkerer
+    stance_reason_required_for_block: Påkrevd ved Blokkerer
+    stance_reason_optional: Valgfri
+    stance_reason_disabled: Deaktivert
+    stance_reason_is_required: Gi en begrunnelse for stemmen din
+    limit_reason_length: Begrens begrunnelsen til maks 500 tegn
+    save_poll: Lagre avstemning
+    start_poll_type: Start %{poll_type}
+    create_poll_type: Opprett %{poll_type}
+    share_poll_type: Del %{poll_type}
+    who_may_vote: Hvem kan stemme i denne avstemningen (%{poll_type})?
+    update: Oppdater
+    add_voters: Legg til velgere
+    notify_invitees: Send varsler
+    no_notifications_warning: Velgerne får ikke varsel. Dette er nyttig hvis du har mange avstemninger og vil varsle alle senere.
+    voters_will_not_be_notified: Velgerne får ikke varsel. Gi dem beskjed om avstemningen på en annen måte.
+    count_voters_added: "%{count} velgere lagt til"
+    notify_voters_when_voting_opens: Varsle velgerne når avstemningen åpner
+    voters_notified_when_opens: Velgerne får varsel når avstemningen åpner
+    poll_type_created: "%{poll_type} opprettet"
+    poll_type_started: "%{poll_type} startet"
+    poll_type_updated: "%{poll_type} oppdatert"
+    reason_prompt: Spørsmål til begrunnelsen
+    each_option_has_own_reason_prompt: Hvert alternativ har sitt eget spørsmål til begrunnelsen. Rediger et alternativ for å se eller endre spørsmålet.
+    anonymous_voting: Anonym avstemning
+    anonymous_voting_description: Vis stemmer og begrunnelser, men ikke hvem som ga dem. Dette kan ikke endres etter at avstemningen (%{poll_type}) har startet.
+    anonymous_voting_explanation: Gjør det umulig å vite hva noen stemte. Anonyme stemmer registreres atskilt fra velgernes identitet. Resultatet vises først etter at avstemningen er lukket. Velgerne kan ikke legge til begrunnelser, se stemmen sin etter at den er sendt inn, eller endre den.
+    anonymous_voting_risk_explanation: Anonyme stemmer lagres atskilt fra velgernes identitet. Resultatet vises først etter at avstemningen er lukket, og velgerne kan ikke legge til begrunnelser, se stemmen sin etter at den er sendt inn, eller endre den. Disse tiltakene reduserer risikoen for å knytte en person til en stemme, men resultatet kan fortsatt røpe informasjon når få har stemmerett eller stemmer, resultatet er enstemmig, stemmemønstre skiller seg ut, eller velgerne forteller hva de har valgt.
+    anonymous_votes_stored_separately: Anonyme stemmer lagres atskilt fra velgernes identitet. Resultatet vises først etter at avstemningen er lukket, og velgerne kan ikke legge til begrunnelser, se stemmen sin etter at den er sendt inn, eller endre den.
+    votes_are_anonymous: Stemmene er anonyme
+    vote_reason: Begrunnelse for stemmen
+    vote_reason_description: Be folk begrunne stemmen sin eller gi mer informasjon.
+    hide_results_description: Hvis du vil at folk skal stemme uten å se hva andre har stemt, kan du skjule resultatet.
+    process_helptext: Gi navn til og beskriv prosessen som brukes i denne avstemningen.
+    reminder_helptext: |
+      Send et 'Lukkes snart'-varsel 24 timer før fristen.
+      Dette kan øke deltakelsen og gi folk mulighet til å revurdere standpunktet sitt.
+  poll_proposal_form:
+    start_header: Start forslag
+    edit_header: Rediger forslag
+    title_placeholder: F.eks. La oss dra til månen
+    details_placeholder: Hva går forslaget ditt ut på?
+    proposal_created: Forslag startet
+    proposal_updated: Forslag oppdatert
+  record_modal:
+    record_video: Ta opp video
+    record_audio: Ta opp lyd
+    record: Ta opp
+    stop: Stopp
+    no_mic: Fant ingen mikrofon
+    no_camera: Fant ikke noe kamera
+    listen_to_audio: Lytt til lyd
+    watch_video: Se video
+    audio_transcript: 'Transkripsjon: %{text}'
+    why_type_when_you_can_talk: Hvorfor skrive når du kan snakke? Send et lydopptak
+    transcript_included: En transkripsjon av opptaket legges til i meldingen din
+  poll_poll_form:
+    multiple_choice_subtitle: En enkel måte å se hvor populære alternativene er
+    start_header: Start avstemning
+    edit_header: Rediger avstemning
+    tip: Gi et valg mellom alternativer
+    title_placeholder: F.eks. Hvor vil du dra på ferie?
+    details_placeholder: Gi opplysninger folk kan trenge for å svare på spørsmålet.
+    add_option_placeholder: Legg til alternativ
+    new_option: Nytt alternativ
+    add_option_hint: Gi alternativet et kort navn
+    remove_option: Fjern alternativ
+    poll_created: Avstemning opprettet
+    poll_updated: Avstemning oppdatert
+    option_added: Alternativ lagt til
+    option_already_added: Alternativet er allerede lagt til i avstemningen
+  poll_dot_vote_form:
+    dots_per_person: Poeng per person
+    dots_per_person_helptext: Totalt antall poeng hver person skal fordele.
+  poll_meeting_form:
+    timeslots: Tidspunkter
+    no_options: Oppgi tidspunkter i din nåværende tidssone (%{zone}). Deltakerne ser tidspunktene i sin lokale tidssone.
+    meeting_duration: Møtets varighet i minutter
+    add_option_placeholder: Legg til nytt tidspunkt
+    time_slot_added: Tidspunkt lagt til
+    time_slot_already_added: Tidspunktet er allerede lagt til
+    participants_see_local_times: Deltakerne ser tidspunktene i sin egen tidssone
+    use_24_hour_format: Feil. Bruk 24-timersformat, f.eks. %{time}
+  poll_ranked_choice_form:
+    no_options: Du har ikke lagt til noen alternativer ennå.
+    add_option_placeholder: Skriv inn et nytt alternativ
+    number_of_choices: Antall valg
+    how_many_ranking_positions_explained: 'Eksempel: Hvis satt til 3, kan hver velger rangere tre alternativer. Førstevalget får 3 poeng, andrevalget får 2 og tredjevalget får 1. Alternativer som ikke rangeres, får 0 poeng.'
+    minimum_stance_choices: Alternativer å rangere
+    minimum_stance_choices_helptext: Hvor mange alternativer får hver velger?
+    minimum_stance_choices_hint: f.eks. Ranger dine 3 favorittsmaker av iskrem
+    ranked_choice_created: Rangering opprettet
+    ranked_choice_updated: Rangering oppdatert
+    rank: Rangering
+    points: Poeng
+    average: Gjennomsnitt
+    mean: Gjennomsnitt
+    pct_of_points: "% av poengene"
+    pct_of_votes_cast: "% av avgitte stemmer"
+    pct_of_voters: "% av stemmeberettigede"
+    percent: Prosent
+  poll_meeting_time_field:
+    add_time_slot: Legg til tidspunkt
+    new_time_slot: Nytt tidspunkt
+    closing_hour: Sluttid
+  poll_proposal_vote_form:
+    default_reason_placeholder: Forklar begrunnelsen din
+    abstain_reason_placeholder: Fortell hvorfor du avstår fra denne beslutningen
+    agree_reason_placeholder: Hva liker du ved forslaget, og hvordan vil det gagne gruppen?
+    disagree_reason_placeholder: Hvordan kan forslaget forbedres slik at du kan støtte det?
+    block_reason_placeholder: Forklar innvendingen din mot forslaget og hvorfor det ikke bør gjennomføres
+    stance_created: Stemme opprettet
+    stance_updated: Stemme oppdatert
+    vote: Stem
+  poll_proposal_options:
+    select_an_option: Velg et alternativ
+    agree: Enig
+    consent: Samtykke
+    abstain: Avstår
+    unsure: Usikker
+    disagree: Uenig
+    objection: Innvending
+    object: Kom med en innvending
+    block: Blokkerer
+    'yes': Ja
+    'no': Nei
+    no_voting: Ingen stemmegivning
+  poll_count_form:
+    pct_of_target: "% av målet"
+    agree_target_helptext: Hvor mange frivillige ønsker du å få med?
+    agree_target_label: Målantall
+  poll_count_options:
+    accept: Godta
+    decline: Avslå
+    'yes': Ja
+    'no': Nei
+  poll_common_percent_voted:
+    pct_vote_weight_participation: "%{num} av %{total} stemmer avgitt (%{pct}% av stemmevekten)"
+    pct_of_eligible_vote_weight_must_participate: "%{pct}% av stemmevekten med stemmerett må delta"
+    pct_weighted_participation: "%{num} av %{total} stemmer avgitt (%{pct}% av tildelt stemmevekt deltok)"
+    pct_of_assigned_vote_weight_must_participate: "%{pct}% av samlet tildelt stemmevekt må delta"
+    pct_of_eligible_voters_must_participate: "%{pct}% av velgerne med stemmerett må delta"
+    pct_participation: "%{num} av %{total} stemmer avgitt (%{pct}% deltakelse)"
+    vote_short_of_quorum: 1 stemme til trengs for å nå kvorum på %{pct}%
+    votes_short_of_quorum: "%{num} stemmer til trengs for å nå kvorum på %{pct}%"
+    quorum_reached: Kvorum på %{pct}% er nådd
+  poll_meeting_chart_panel:
+    total: Totalt
+  poll_remove_vote:
+    title: Fjerne stemmen din?
+    helptext_not_voted: Er du sikker på at du vil fjerne stemmen din? Statusen din blir “Ikke stemt”, og du kan stemme igjen senere hvis du vil.
+    confirm: Fjern stemme
+    success: Stemme fjernet
+  poll_poll_vote_form:
+    stance_created: Stemme opprettet
+    stance_updated: Stemme oppdatert
+  poll_score_vote_form:
+    stance_created: Stemme opprettet
+    stance_updated: Stemme oppdatert
+  poll_meeting_vote_form:
+    local_time_zone: Lokal tid - %{zone}
+    can_attend: Kan delta
+    unable: Kan ikke
+    if_need_be: Om nødvendig
+    your_response: Når kan du delta?
+    stance_created: Tilgjengelighet lagret
+    stance_updated: Tilgjengelighet oppdatert
+    reason_placeholder: Forklar når du er ledig (eller opptatt), i tilfelle forfatteren vil legge til alternativer.
+  poll_dot_vote_vote_form:
+    dots_remaining: "%{count} prikker igjen"
+    too_many_dots: Du har brukt for mange prikker
+    stance_created: Stemme opprettet
+    stance_updated: Stemme oppdatert
+  poll_ranked_choice_vote_form:
+    helptext: Dra og slipp alternativene i ønsket rekkefølge (1 er alternativet du foretrekker mest). Dine %{count} øverste valg blir registrert.
+    stance_created: Valg registrert
+    stance_updated: Valg oppdatert
+  poll_stv_vote_form:
+    helptext: Dra kandidater over linjen for å rangere dem. Kandidater under linjen er ikke rangert. Plass 1 er den du foretrekker mest.
+    divider_text: dra kandidater over denne linjen for å rangere dem
+    stance_created: Stemme registrert
+    stance_updated: Stemme oppdatert
+  poll_stv_form:
+    settings_title: Innstillinger for STV-valg
+    settings_helptext: Velg antall plasser som skal fylles, opptellingsmetode og kvotetype for dette valget.
+    seats_label: Antall plasser som skal fylles
+    method_label: Opptellingsmetode
+    method_scottish: Skotsk STV (anbefalt)
+    method_meek: Meek STV
+    quota_label: Kvotetype
+    quota_droop: Droop-kvote (anbefalt)
+    quota_hare: Hare-kvote
+  poll_stv_results:
+    title: Valgresultat
+    elected: Valgt
+    not_elected: Ikke valgt
+    tied: Stemmelikhet
+    no_candidates_elected: Ingen kandidater valgt
+    round: Runde %{number}
+    quota_info: "%{method}, %{quota_type}-kvote (%{quota} stemmer kreves)"
+    method_scottish: Skotsk STV
+    method_meek: Meek STV
+    quota_droop: Droop
+    quota_hare: Hare
+    elected_in_round: Valgt i runde %{round}
+    eliminated_in_round: Eliminert i runde %{round}
+    tied_in_round: Stemmelikhet i runde %{round}
+    votes: stemmer
+    candidate: Kandidat
+    round_elected: Valgt i runde
+    first_preferences: Førstevalg
+    final_tally: Endelig stemmetall
+    quota_surplus: Overskudd
+    round_details: Detaljer per runde
+    view_full_results: Se fullstendig resultat
+    results_available_when_closed: Resultatet blir tilgjengelig når avstemningen lukkes
+  thread_item:
+    new: ny
+    removed: Element fjernet
+    deleted_group: Slettet gruppe
+    comment_replied_to: "<a class='actor-link' href='/u/%{username}'>%{author}</a> som svar på <strong>%{title}</strong>"
+    discussion_title_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> redigerte trådens tittel"
+    discussion_context_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> redigerte trådens kontekst"
+    discussion_privacy_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> endret trådens personverninnstillinger"
+    discussion_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> redigerte trådens kontekst"
+    discussion_moved: "<a class='actor-link' href='/u/%{username}'>%{author}</a> flyttet tråden fra <strong>%{title}</strong>"
+    discussion_moved_without_source: "<a class='actor-link' href='/u/%{username}'>%{author}</a> flyttet tråden"
+    discussion_closed: "<a class='actor-link' href='/u/%{username}'>%{author}</a> lukket tråden"
+    thread_locked: "<a class='actor-link' href='/u/%{username}'>%{author}</a> låste tråden"
+    discussion_reopened: "<a class='actor-link' href='/u/%{username}'>%{author}</a> gjenåpnet tråden"
+    thread_unlocked: "<a class='actor-link' href='/u/%{username}'>%{author}</a> låste opp tråden"
+    new_comment: "<a class='actor-link' href='/u/%{username}'>%{author}</a>"
+    outcome_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> delte en konklusjon"
+    poll_reopened: "<a class='actor-link' href='/u/%{username}'>%{author}</a> gjenåpnet %{polltype}"
+    poll_closed_by_user: "<a class='actor-link' href='/u/%{username}'>%{author}</a> lukket %{polltype}"
+    poll_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> opprettet %{polltype}"
+    poll_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> redigerte %{polltype}"
+    poll_option_added: "<a class='actor-link' href='/u/%{username}'>%{author}</a> la til alternativer i %{polltype}"
+    poll_expired: "%{polltype} lukket"
+    stance_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> stemte på: <strong>%{title}</strong>"
+    stance_updated: "<a class='actor-link' href='/u/%{username}'>%{author}</a> oppdaterte stemmen sin på: <strong>%{title}</strong>"
+    event_removed: Fjernet fra tråden
+  add_poll_to_discussion_modal:
+    title: Legg til i diskusjon
+    explanation: "%{pollType} og alle stemmer, kommentarer og konklusjonen legges til i den valgte diskusjonstråden."
+    success: "%{pollType} lagt til i diskusjonen!"
+  auth_form:
+    code: '000000'
+    youre_invited: Du er invitert til å bli med i %{group_name}.
+    youre_invited_discussion: Du er invitert til å delta i diskusjonen.
+    youre_invited_poll: Du er invitert til å stemme.
+    existing_account_can_sign_in: Hvis du allerede bruker %{site_name}, logg inn med kontoen din
+    sign_up_or_log_in: Opprett konto eller logg inn på %{site_name}
+    sign_in_to_loomio: Logg inn på %{site_name}
+    sign_in_help: Problemer med å logge inn?
+    sign_in: Logg inn
+    continue: Fortsett
+    create_account: Opprett konto
+    sign_up_as: Opprett konto som %{email}
+    sign_in_as: Logg inn som %{name}
+    continue_with_provider: Fortsett med %{provider}
+    sign_in_with_provider: Logg inn med %{provider}
+    continue_with_email: Fortsett med e-post
+    or_enter_your_email: Eller skriv inn e-postadressen din
+    or_sign_in_with_password: Eller logg inn med passord
+    enter_your_name: Skriv inn navnet ditt
+    invitation_required_title: Invitasjon kreves
+    invitation_required: Du trenger en invitasjon for å opprette en konto. Følg lenken i invitasjonen du fikk på e-post for å fortsette.
+    more_providers: Flere
+    email_not_present: Du må oppgi en e-postadresse
+    email_code_help: Skriv inn e-postadressen din, så sender vi deg en sekssifret innloggingskode
+    email_code_help_short: Vi sender en sekssifret kode til e-postadressen din
+    invalid_email: Beklager, dette ser ikke ut som en gyldig e-postadresse
+    invalid_password: Beklager, passordet stemmer ikke med det vi har lagret
+    invalid_token: Beklager, vi kunne ikke logge deg inn med denne koden. Klikk nedenfor for å få en ny.
+    account_locked: Kontoen din er låst etter for mange mislykkede innloggingsforsøk. Sjekk e-posten din for en lenke til å låse den opp
+    invalid_login: Kunne ikke logge deg inn med disse opplysningene
+    turnstile_required: Fullfør bekreftelsen før du fortsetter.
+    email_not_found: Beklager, vi fant ingen konto med denne e-postadressen
+    email_taken: E-postadressen er allerede registrert
+    email_placeholder: du{'@'}eksempel.no
+    login_with_token: Alt er klart. Klikk på lenken nedenfor for å fortsette.
+    login_link_helptext: Klikk på knappen nedenfor, så sender vi deg en lenke for å logge inn.
+    enter_your_password: Skriv inn passordet ditt for å fortsette
+    want_to_set_password: Vil du logge inn med passord neste gang?
+    change_your_password: Vil du velge et nytt passord?
+    check_spam_folder: Sjekk søppelpostmappen hvis e-posten ikke kommer snart.
+    sign_up_helptext: Fyll ut skjemaet for å opprette en brukerkonto
+    i_accept_all: Jeg godtar %{termsLink} og %{privacyLink}
+    newsletter_label: Jeg vil motta %{link}
+    name_placeholder: Navnet ditt
+    name_required: Skriv inn et navn
+    terms_required: Du må godta bruksvilkårene
+    account_inactive: Det ser ut til at kontoen til %{email} er deaktivert
+    privacy_notice: Vi selger aldri opplysningene dine. <br><a href='%{privacyUrl}' target='_blank'>Personvernerklæring</a>
+    welcome: Ny på %{siteName}?
+    welcome_back: Velkommen tilbake, %{name}
+    forgot_password: Glemt passord
+    login_link: Send e-post for innlogging
+    sign_in_via_email: Logg inn via e-post
+    set_password: Velg passord
+    set_password_helptext: Vil du bruke passord neste gang?
+    hello: Hei, %{name}
+    new_to_loomio: Første gang på %{site_name}?
+    already_a_user: Har du allerede en konto?
+    email_address_of_existing_account: Skriv inn e-postadressen til kontoen du allerede har
+    link_accounts: Koble sammen kontoer
+    check_your_email: Sjekk e-posten din
+    login_link_sent: Vi har sendt en e-post til %{email}
+    login_link_sent_if_account_exists: Hvis det finnes en konto for %{email}, sender vi en innloggingskode
+    login_link_sent_if_account_exists_sentence: Hvis det finnes en konto for %{email}, sender vi en innloggingskode.
+    instructions: 'Klikk på lenken for å logge inn, eller skriv inn koden nedenfor:'
+    instructions_code: 'Skriv inn koden fra e-posten:'
+    too_many_attempts: For mange forsøk. Prøv å klikke på lenken i e-posten for å logge inn.
+    login_link_rate_limited: Det er bedt om for mange innloggings-e-poster fra dette nettverket. Vent en time og prøv igjen.
+    send_login_link_error: Noe gikk galt da vi sendte e-posten for innlogging. Prøv igjen.
+    invalid_code: Koden stemte dessverre ikke. Sjekk e-posten og prøv igjen.
+    password_link_sent: Vi har sendt en e-post til %{email} med instruksjoner for å sette passordet ditt.
+    reactivate_link_sent: Vi har sendt deg en e-post med instruksjoner for å aktivere kontoen din igjen
+    signed_in: Du er logget inn
+    signed_out: Du er logget ut
+    email_verified: E-postadressen er bekreftet
+    name: Navn
+    email: E-post
+    password: Passord
+    use_a_passkey: Bruk en tilgangsnøkkel
+    send_me_a_code: Send meg en kode
+    sign_in_with_passkey: Logg inn med en tilgangsnøkkel
+    passkey_authentication_failed: Vi kunne ikke logge deg inn med denne tilgangsnøkkelen
+    passkey_registration_failed: Vi kunne ikke lagre denne tilgangsnøkkelen
+    passkey_recent_authentication_required: Logg inn igjen før du endrer tilgangsnøklene dine
+    passkey_default_name: Tilgangsnøkkel
+    local_login_disabled: Dette nettstedet krever felles pålogging
+    email_me_a_sign_in_code: Send meg en innloggingskode på e-post
+    sign_in_with_code: Logg inn med en kode
+    new_to_site: Ny her?
+    reactivate: Aktiver kontoen igjen
+  chatbot:
+    chat_integrations: Chatintegrasjoner
+    no_chat_integrations_yet: Send varsler om aktivitet i Loomio til gruppens chattjeneste
+    new_chat_integration: Ny chatintegrasjon
+    delete_chat_integration: Slett chatintegrasjon?
+    delete_chat_integration_helptext: Loomio slutter å sende varsler til %{name}
+    chat_integration_deleted: Chatintegrasjon slettet
+    configure_chatbot: Sett opp chatbot
+    test_connection: Test tilkoblingen
+    test_connection_ok: Ser bra ut. Du skal se en melding i kanalen
+    test_connection_bad: Noe er galt med innstillingene
+    name: Navn på chatbot
+    connection_test_successful: Tilkoblingstesten for Loomio-boten var vellykket
+    chatbot: Chatbot
+    chatbots: Chatboter
+    saved: Chatbot lagret
+    webhook_url: Webhook-URL
+    homeserver_url: Hjemmeserver-URL
+    channel: Kanal
+    username: Brukernavn
+    password: Passord
+    access_token: Tilgangstoken
+    add_chatbot: Legg til chatbot
+    webex: Webex
+    matrix: Matrix
+    slack: Slack
+    discord: Discord
+    mattermost: Mattermost
+    microsoft_teams: Microsoft Teams
+    event_kind_helptext: Velg hendelser boten alltid skal varsles om. Er du usikker, la alle være avslått.
+    notification_only_label: Send bare varselets overskrift
+    check_for_test_message: Se etter en melding fra boten i chatterommet ditt
+  webhook:
+    integrations: Integrasjoner
+    api_keys: API-nøkler
+    webhooks: Webhooks
+    webhook: Webhook
+    add_api_key: Legg til API-nøkkel
+    edit_api_key: Rediger API-nøkkel
+    api: API
+    format: Format
+    formats:
+      markdown: Markdown (for Mattermost, Zapier og andre)
+      microsoft: Microsoft Teams
+      slack: Slack
+      discord: Discord
+    subtitle: Koble Loomio til de andre verktøyene dine med vårt API
+    deprecated: Dette API-et er utfaset. Bytt til APIv2 (se API-dokumentasjonen i gruppens innstillingsmeny)
+    we_have_guides: 'Se våre <a href="%{url}" target="_blank">veiledninger for webhook-oppsett</a> for hjelp til å koble til tjenesten din.
+
+      '
+    add_webhook: Legg til webhook
+    show_docs: Se hvordan du bruker API-et
+    save_to_show_docs: Når du har lagret, kom tilbake hit for å finne API-nøkkelen din
+    edit_integration: Rediger integrasjon
+    add_integration: Legg til integrasjon
+    success: Integrasjon lagt til
+    remove: Fjern integrasjon
+    confirm_remove: 'Er du sikker på at du vil fjerne integrasjonen: %{name}?'
+    removed: Integrasjon fjernet
+    url_label: Webhook-URL
+    url_placeholder: https://hooks.example.com/...
+    name_label: Navn
+    name_placeholder: Gi integrasjonen et navn så du kjenner den igjen
+    event_kind_helptext: Hvilke hendelser vil du at webhooken skal varsles om?
+    event_kinds:
+      new_discussion: En diskusjon startes
+      discussion_edited: En diskusjon redigeres
+      poll_edited: En avstemning redigeres
+      new_comment: En kommentar legges til
+      poll_created: En avstemning startes
+      stance_created: En stemme avgis
+      stance_updated: En stemme endres
+      poll_closing_soon: En avstemning lukkes snart
+      poll_expired: En avstemning utløper
+      poll_closed_by_user: En avstemning lukkes manuelt
+      poll_reopened: En avstemning åpnes igjen for stemmegivning
+      outcome_created: En konklusjon deles
+      outcome_updated: En konklusjon oppdateres
+      outcome_review_due: Det er tid for å vurdere en konklusjon
+    permissions_explaination: Velg hvilke handlinger integrasjonen kan utføre
+    permissions:
+      show_discussion: vis diskusjon
+      create_discussion: opprett diskusjon
+      create_poll: opprett avstemning
+      show_poll: vis avstemning
+      read_memberships: les medlemskap
+      manage_memberships: administrer medlemskap (legg til eller fjern gruppemedlemmer)
+    include_body_label: Ta med meldingsteksten i varselet
+  powered_by:
+    this_is_loomio_md: Loomio er en app for å ta beslutninger sammen. [Prøv gratis](https://www.loomio.com)
+    slogan: Bedre beslutninger sammen
+    powered_by_loomio: Drevet av Loomio
+    about_loomio: Om Loomio
+    privacy_policy: Personvernerklæring
+    terms_of_service: Bruksvilkår
+    front_page: Forside
+  group_survey:
+    describe_other: Hvilken kategori beskriver organisasjonen din best
+    categories:
+      party: Politisk parti
+      coop: Samvirke
+      union: Fagforening
+      board: Styrer og komiteer
+      nonprofit: Ideell organisasjon
+      membership: Medlemsorganisasjoner
+      professional: Tjenestebedrift
+      self_managing: Selvstyrte team og samvirker
+      community: Lokalsamfunnsgruppe
+      government: Stat/kommune
+      cohousing: Bofellesskap
+      other: Annet
+    category_descriptions:
+      board: Styrer, råd og arbeidsgrupper i ideelle organisasjoner, bedrifter og lokalsamfunn
+      membership: Foreninger, klubber, fagforeninger, politiske partier og bevegelser
+      self_managing: Arbeidersamvirker, kollektiver og team som tar beslutninger gjennom råd, samtykke eller avstemning
+      cohousing: Bofellesskap, økolandsbyer, borettslag, sameier og huseierforeninger

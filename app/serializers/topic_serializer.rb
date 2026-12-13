@@ -70,6 +70,10 @@ class TopicSerializer < ApplicationSerializer
     cache_fetch(:anonymous_polls_by_topic_id, object.id) { object.has_anonymous_polls? }
   end
 
+  def active_polls_count
+    cache_fetch(:active_polls_counts_by_topic_id, object.id) { object.active_polls_count }
+  end
+
   def ranges
     object.ranges || []
   end
@@ -157,8 +161,10 @@ class TopicSerializer < ApplicationSerializer
     reader.present?
   end
 
+  # Revoked readers keep their flags so access can be restored, but they are
+  # no longer guests or thread admins.
   def reader_guest
-    reader&.guest
+    reader.revoked_at.nil? && reader.guest
   end
 
   def include_reader_guest?
@@ -166,7 +172,7 @@ class TopicSerializer < ApplicationSerializer
   end
 
   def reader_admin
-    reader&.admin
+    reader.revoked_at.nil? && reader.admin
   end
 
   def include_reader_admin?

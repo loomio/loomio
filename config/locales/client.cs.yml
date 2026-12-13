@@ -1,0 +1,3394 @@
+---
+cs:
+  install_app:
+    install_title: Nainstaluj %{site_name}
+    install_description: Přidej %{site_name} na plochu pro rychlejší přístup
+    install_button: Nainstalovat
+    ios_install_description: V Safari otevři Sdílet a vyber Přidat na plochu
+  start_trial:
+    title: Vyzkoušej Loomio zdarma
+    intro: Tohle je snadné — vyplň formulář a vyzkoušej Loomio zdarma
+    lets_get_started: Pusťme se do toho
+    your_name: Tvé jméno
+    your_email: Tvůj e-mail
+    how_do_you_intend_to_use_loomio: Jak chceš Loomio používat?
+    what_decisions_do_you_need_to_make: Jaká rozhodnutí potřebujete udělat?
+    how_did_you_hear_about_loomio: Odkud znáš Loomio?
+    newsletter_intro: Chceš od týmu Loomio dostávat zprávy o nových funkcích, rozhovory se zákazníky, případové studie a oznámení?
+    subscribe_to_newsletter: Odebírat zpravodaj Loomio
+    form_incomplete: Pro pokračování vyplň všechna pole formuláře
+    success: Hotovo
+    taken_first_step: První krok ke společnému rozhodování s Loomio je za tebou.
+    account_created_for_you: Vytvořili jsme uživatelský účet pro %{email} a skupinu na Loomio.
+    please_sign_in_to_continue: Pro pokračování se přihlas.
+    please_complete_this_field: Vyplň toto pole
+    please_enter_a_valid_email_address: Zadej platnou e-mailovou adresu
+    please_accept_the_terms: Přijmi podmínky
+  tasks:
+    tasks: Úkoly
+    your_tasks: Tvé úkoly
+    permission_denied: Nemáš oprávnění upravit tento úkol
+    due_date: Termín
+    send_reminder: Poslat připomenutí (pokud není hotovo)
+    no_reminder: Bez připomenutí
+    on_due_date: V den termínu
+    1_day_before: 1 den předem
+    2_day_before: 2 dny předem
+    3_day_before: 3 dny předem
+    7_day_before: 7 dní předem
+    task_placeholder: Zadej úkol a přiřaď ho někomu zmínkou s {'@'}
+    add_due_date: Přidat termín
+    task_updated_done: Úkol označen jako hotový
+    task_updated_not_done: Úkol označen jako nedokončený
+    status_todo: K vyřízení
+    status_done: Hotovo
+    due_any: Libovolný termín
+    due_overdue: Po termínu
+    due_next_7_days: Příštích 7 dní
+    due_later: Později
+    due_none: Bez termínu
+    assigned_anyone: Kdokoli
+    assigned_me: Přiřazené mně
+    search_members: Hledat členy
+    search_tasks: Hledat úkoly
+    no_open_tasks: Nemáš žádné otevřené úkoly.
+    no_matching_tasks: Žádné úkoly neodpovídají tvým filtrům.
+    no_tasks_assigned: Nemáš přiřazené žádné úkoly
+  tips:
+    get_started_here: Poznej Loomio ve 4 snadných krocích
+    youve_completed_all_the_steps: "\U0001F389 Všechny kroky máš hotové!"
+    getting_started_checklist: První kroky
+    try_loomio_with_your_group: Vyzkoušej Loomio se svou skupinou
+    complete_these_steps_to_set_up_your_group: Projdi tyto kroky a poznej Loomio se svou skupinou
+    hide:
+      title: Skrýt tyto tipy
+      hide_onboarding: Skrýt úvodní tipy
+      unhide_onboarding: Zobrazit úvodní tipy
+      helptext: |
+        <p>Tím z horní lišty odstraníš „První kroky“.</p>
+        <p>Pokud je budeš chtít později vrátit, v nastavení postranního panelu zvol <b>Zobrazit úvodní tipy</b></p>
+    group:
+      invite_people:
+        title: Pozvi lidi do skupiny
+      start_a_discussion:
+        title: Zahaj diskusi
+        helptext: |
+          <p>Vytvoř diskusi, kterou lidé uvidí po přijetí pozvánky.</p>
+          <p>Cílem je povzbudit lidi, aby v Loomiu napsali svůj první komentář.</p>
+          <p>Pro snazší začátek můžeš použít šablonu <b>Cvičná diskuse</b>.</p>
+        submit: Zobrazit šablony diskusí
+      start_a_proposal:
+        title: Předlož návrh
+        helptext: |
+          <p>V návrhu popiš další postup a požádej o zpětnou vazbu formou hlasování.</p>
+          <p>S přibývajícími hlasy uvidíš podporu, obavy i možnosti, jak návrh vylepšit.</p>
+          <p>Zkus teď vytvořit návrh pomocí šablony Cvičný návrh.</p>
+        submit: Zobrazit šablony návrhů
+      share_an_outcome:
+        title: Sdílej závěr návrhu
+        helptext: |
+          <p>Po uplynutí termínu návrhu se hlasování uzavře a zobrazí se výzva ke sdílení závěru.</p>
+          <p>V závěru po posouzení hlasů a komentářů vysvětlíš, jaké rozhodnutí padlo (nebo co bude dál).</p>
+          <p>Pokud termín ještě neuplynul, ale už chceš pokračovat, můžeš zvolit <b>Uzavřít dříve</b>.</p>
+        submit: Zobrazit návrh
+        cancel: Nechat na později
+  templates:
+    template_gallery: Galerie šablon
+    title_template: Šablona %{title}
+    title_templates: Šablony %{title}
+    title_copy: "%{title} – kopie"
+    copy_of_title: Kopie %{title}
+    loomio_default_templates: Výchozí šablony Loomia
+    which_templates_would_you_like_to_use: Které šablony chceš použít?
+    login_to_start_demo: Toto je ukázka Loomia v praxi. Klidně se tu porozhlédni.
+    sign_in_to_try_features: Pokud chceš vyzkoušet hlasování v ukázkovém rozhodnutí nebo začít bezplatné zkušební období pro svou organizaci, klikni na „Přihlásit se“.
+    click_button_to_start_demo: Vítej! Hlasování a další funkce si vyzkoušíš kliknutím na Spustit demo.
+    welcome_to_your_demo: Tohle je tvoje vlastní ukázková skupina
+    try_voting_to_see_it_work: Zkus hlasovat o návrhu a zjisti, jak Loomio funguje.
+    delete_will_be_deleted_in_x_days: Toto demo se smaže za %{x} dní.
+    to_use_loomio_with_your_org_start_trial: Až budeš chtít vyzkoušet Loomio se svou organizací, spusť bezplatné zkušební období.
+    templates: Šablony
+    make_a_copy: Vytvořit kopii
+    invalid_template_file: Tento soubor není platná šablona Loomio
+    try_loomio: Vyzkoušet Loomio
+    start_a_demo_group: Vytvořit ukázkovou skupinu
+    start_a_demo: Spustit demo
+    demo_group: Ukázková skupina
+    play_with_an_example_group: Vyzkoušej si ukázkovou skupinu
+    look_and_feel: Podívej se, jak Loomio vypadá v malé organizaci. Nejlépe ho poznáš, když si ho vyzkoušíš.
+    watch_then_start: Podívej se na video a pak klikni na "Spustit demo" a vyzkoušej Loomio
+    generating_demo: Chvíli počkej. Vytvoření dema trvá asi 20 sekund.
+    start_a_x_day_free_trial: Vyzkoušet zdarma na %{day} dní
+    ready_to_trial: Chceš vyzkoušet Loomio se svou organizací?
+    start_a_no_obligation_x_day_trial: Vytvoř pro svou organizaci skupinu v Loomio a vyzkoušej ji na %{day} dní zdarma.
+    you_can_test_it_out: Můžeš pozvat další lidi, propojit Loomio s dalšími nástroji a zkusit společně o něčem rozhodnout.
+    demo_created: Ukázková skupina je připravená jen pro tebe
+    start_demo: Spustit demo
+    view_demo: Zobrazit demo
+    start_trial: Spustit zkušební období
+    start_free_trial: Vyzkoušet zdarma
+    demo_needs_user: Pro spuštění dema se musíš zaregistrovat do Loomio (nebo se přihlásit). Je to zdarma a zabere to jen minutu.
+    trial_needs_user: Vítej! Přihlas se a vyzkoušej Loomio zdarma
+  doctypes:
+    youtube_video: Video na YouTube
+    image: Obrázek
+    pdf: PDF
+    excel: Tabulka Excel
+    document: Dokument
+    csv: Soubor CSV
+    video: Video
+    text: Textový soubor
+    google_doc: Dokument Google
+    google_sheet: Tabulka Google
+    google_drive: Disk Google
+    pull_request: Žádost o začlenění změn
+    trello_board: Nástěnka Trello
+    trello_card: Karta Trello
+  plan_names:
+    free: Zdarma
+    starter: Základní
+    trial: Zkušební
+    pro: Pro
+    pro_nonprofit: Pro pro neziskovky
+    community: Komunitní
+    small: Malý
+    medium: Střední
+    large: Velký
+    monthly: Měsíčně
+    yearly: Ročně
+  current_plan_button:
+    upgrade: Přejít na vyšší tarif
+    buy_now: Koupit
+    is_old_plan: Loomio má nové jednoduché tarify
+    change_plan: Změnit tarif
+    view_plans: Zobrazit tarify
+    free_trial: Zkouška zdarma. Zbývá %{days} dní.
+    trial_expired: Zkušební období skončilo. Přejdi na placený tarif a používej Loomio dál.
+    tooltip: Máme skvělé ceny. Přejdi dnes na vyšší tarif a využij vše, co Loomio nabízí tvé skupině.
+    was_gift_remaining: Zbývá %{days} dní.
+    was_gift_expired: Tvůj bezplatný tarif vypršel.
+    subscription_ended: Tvé předplatné Loomio skončilo. Pokud chceš Loomio používat dál, přejdi na placený tarif
+    was_gift_expired_or_mistake: 'Tvůj bezplatný tarif vypršel. Pokud si myslíš, že jde o chybu, <a style=''text-decoration: underline'' href=''/contact''>napiš nám</a>.'
+  subscription_status:
+    plan: Tarif
+    state: Stav
+    members: Členové
+    active_members: Aktivní členové
+    max_threads: Max. vláken
+    max_members: Max. členů
+    expires_at: Vyprší
+    renews_at: Obnoví se
+    referral_code: Doporučovací kód
+    chargify_link: Fakturační portál
+    referral_code_help: Dej někomu slevu a získej kredit
+    manage_payment_details: Spravovat platební údaje
+    manage_subscription: Spravovat předplatné
+    amount: Částka
+  loomio_tags:
+    show_tags_from_other_groups: Zobrazit štítky z jiných skupin
+    parent_group_and_subgroups_in_this_organization: Nadřazená skupina a podskupiny v této organizaci
+    all_tags: Všechny štítky
+    show_all_tags_in_organization: Zobrazit všechny štítky v organizaci
+    show_tags_used_in_this_group: Zobrazit štítky používané v této skupině
+    only_show_tags_in_this_group: Zobrazit jen štítky v této skupině
+    tags: Štítky
+    apply_tags: Použít štítky
+    select_tags: Vybrat štítky
+    filter_placeholder: Filtrovat štítky
+    new_named_tag: Nový štítek "%{name}"
+    new_tag: Nový štítek
+    name_label: Název
+    color_label: Barva
+    pick_a_color: Vyber barvu
+    card_title: Štítky kategorií
+    edit_tags: Upravit štítky
+    modal_title: Vytvořit nový štítek
+    modal_edit_title: Upravit štítek
+    modal_destroy_title: Odstranit štítek
+    destroy_tag: Smazat štítek
+    destroy_helptext: Tím se štítek smaže a odstraní ze všech vláken ve skupině. Chceš pokračovat?
+    merge_tag: Sloučit štítek
+    merge: Sloučit
+    merge_into: Sloučit se štítkem
+    merge_helptext: Sluč "%{name}" s jiným štítkem. Vlákna se štítkem "%{name}" budou místo něj používat vybraný štítek
+    tag_merged: Štítek sloučen
+    helptext: Štítky ti umožňují třídit konverzace a snadno je později najít
+    discussions_count_singular: "(%{count} vlákno)"
+    discussions_count_plural: "(%{count} vláken)"
+    tag_created: Štítek uložen
+    tag_destroyed: Štítek smazán
+    tags_marked: Vlákna se štítkem '%{name}' ve skupině %{groupName}
+    no_tags_present: S tímto štítkem se nenašla žádná vlákna. Zkus vybrat jiný
+    no_tags_in_group: Tato skupina zatím nemá žádné štítky kategorií
+    only_admins_can_edit_tags: Štítky mohou vytvářet, přejmenovávat a mazat jen správci skupiny %{group}
+  poll_types:
+    proposal: návrh
+    count: přihlášení
+    check: průzkum postojů
+    poll: anketa
+    dot_vote: rozdělení bodů
+    meeting: výběr termínu
+    ranked_choice: seřazení možností
+    stv: volby STV
+    score: bodování
+    question: kolo otázek
+  mention_notifications_count:
+    nobody_will_be_notified: Nikdo nedostane upozornění
+    one_person_will_be_notified: 1 člověk dostane upozornění
+    x_people_will_be_notified: Upozornění dostane %{count} lidí
+  common:
+    commercial: Komerční
+    nonprofit: Nezisková
+    value: "%{value}"
+    admin_menu: Nabídka správce
+    templates_admin_hint: Jako správce skupiny můžeš skrýt nebo smazat šablony, které nechceš, a ostatní upravit podle svých potřeb.
+    api_docs: Dokumentace API
+    prefix_eg: např. %{val}
+    are_you_sure: Opravdu?
+    loomio_help: Nápověda Loomio
+    user_manual: Uživatelská příručka
+    visit_loomio_help: Otevřít nápovědu Loomio
+    help_and_guides: Nápověda a návody
+    please_wait: Chvíli počkej
+    optional: "(Volitelné)"
+    version: Verze
+    none: Žádné
+    empty: Prázdné
+    no_results_found: Žádné výsledky
+    view: Zobrazit
+    or: nebo
+    history: Historie
+    option: Možnost
+    add: Přidat
+    you: Ty
+    expand: Rozbalit
+    all_day: Celý den
+    ok_got_it: Dobře, rozumím
+    learn_more: Zjistit víc
+    read_more: Číst dál
+    read: Přečtené
+    unread: Nepřečtené
+    not_found: Nenalezeno
+    time_zone: Časové pásmo
+    local_time: Místní čas
+    attachments: Přílohy
+    template: Šablona
+    links: Odkazy
+    active_time_ago: Poslední aktivita %{time_ago}
+    confirm_discard_changes: Zahodit změny?
+    something_went_wrong: Něco se pokazilo
+    check_for_errors_and_try_again: Zkontroluj chyby ve formuláři a zkus to znovu
+    please_try_again: Zkus to znovu
+    time:
+      am: dop.
+      pm: odp.
+    closing_in: Uzavření %{time}
+    closed_ago: Uzavřeno %{time}
+    opening_in: Otevření %{time}
+    volume: Míra oznámení
+    notification_volume: Míra oznámení
+    group: Skupina
+    thread: Vlákno
+    discussion: Diskuse
+    groups: Skupiny
+    organization: Organizace
+    organizations: Organizace
+    threads: Vlákna
+    decisions: Rozhodnutí
+    settings: Nastavení
+    help: Nápověda
+    user_guide: Uživatelská příručka
+    anonymous: Anonymní
+    required: Povinné
+    email_address: E-mailová adresa
+    minutes: Minuty
+    privacy:
+      privacy: Soukromí
+      public: Veřejná
+      open: Otevřená
+      closed: Uzavřená
+      private: Soukromá
+      parent_members: Viditelná pro nadřazenou skupinu
+      secret: Tajná
+    selected: Vybráno
+    today: dnes
+    in_x_days: za %{x} dní
+    date_range:
+      today: Dnes
+      yesterday: Včera
+      thisweek: Tento týden
+      thismonth: Tento měsíc
+      older: Starší
+    more_help: Další nápověda
+    copy: Kopírovat
+    reset: Obnovit
+    copy_text: Kopírovat text
+    copied: Zkopírováno do schránky
+    points_abbrev: Každý hlas má hodnotu %{score} bodů
+    total: Celkem
+    action:
+      print: Tisknout
+      preview: Náhled
+      pin: Připnout
+      unpin: Odepnout
+      search: Hledat
+      filter: Filtrovat
+      back: Zpět
+      next: Další
+      close: Uzavřít
+      reopen: Znovu otevřít
+      add: Přidat
+      save: Uložit
+      save_template: Uložit šablonu
+      save_as_template: Uložit jako šablonu
+      fork_template: Vytvořit kopii šablony
+      export_json: Exportovat JSON
+      import_json: Importovat JSON
+      move: Přesunout
+      save_changes: Uložit změny
+      update_settings: Aktualizovat nastavení
+      reply: Odpovědět
+      edit: Upravit
+      rearrange: Změnit pořadí
+      remove: Odebrat
+      undo_remove: Vrátit odebrání
+      like: To se mi líbí
+      unlike: Zrušit To se mi líbí
+      update: Aktualizovat
+      cancel: Zrušit
+      confirm: Potvrdit
+      hide: Skrýt
+      unhide: Znovu zobrazit
+      show_more: Zobrazit více
+      show_fewer: Zobrazit méně
+      view_count_more: Zobrazit další (%{count})
+      view_count_responses: Zobrazit odpovědi (%{count})
+      count_more: Další (%{count})
+      count_responses: Odpovědi (%{count})
+      view_all: Zobrazit vše
+      add_subgroup: Nová podskupina
+      loading: Načítání
+      translate: Přeložit
+      original: Originál
+      upload: Nahrát
+      uploading: Nahrávání
+      load_more: Načíst další
+      share: Sdílet
+      ok: OK
+      retry: Zkusit znovu
+      clear: Vymazat
+      done: Hotovo
+      start: Začít
+      delete: Smazat
+      discard: Zahodit
+      restore: Obnovit
+      unsubscribe: Zrušit odběr
+      subscribe: Odebírat
+      unignore: Přestat ignorovat
+      remind: Připomenout
+      resend: Poslat znovu
+      send: Poslat
+      joined: Datum připojení
+      last_seen: Poslední aktivita
+      invite: Pozvat
+      resent: Pozvánka znovu odeslána
+      redact: Odstranit obsah
+      unredact: Obnovit
+      export: Exportovat
+      fork: Rozvětvit
+      apply: Použít
+      add_people: Přidat lidi
+      zoom: Přiblížit
+      align: Zarovnat
+      customize: Přizpůsobit
+    formatting_help:
+      label: Formátování
+      title: Nauč se formátovat text pomocí Markdownu
+  merge_accounts:
+    email_may_belong_to_another_account: Pokud tato adresa patří jinému účtu, můžeš účty sloučit
+    modal:
+      title: Sloučit účty
+      helptext: Účet s adresou <strong>%{sourceEmail}</strong> můžeš sloučit do účtu s adresou <strong>%{targetEmail}</strong>. Kliknutím na Ověřit zahájíš sloučení a na adresu %{targetEmail} se odešle ověřovací e-mail.
+      helptext_and_signout: Účet s adresou <strong>%{sourceEmail}</strong> můžeš sloučit do účtu s adresou <strong>%{targetEmail}</strong>. Kliknutím na Ověřit zahájíš sloučení a na adresu %{targetEmail} se odešle ověřovací e-mail. Pak tě odhlásíme, aby ses mohl přihlásit k cílovému účtu a dokončit sloučení.
+      submit: Ověřit
+      flash: Ověřovací e-mail odeslán
+      flash_and_signout: Ověřovací e-mail byl odeslán na %{targetEmail}. Teď tě odhlásíme. Přihlas se k cílovému účtu a dokonči sloučení.
+      generic_helptext: Zadej e-mailovou adresu druhého účtu. Pokud tento účet existuje, Loomio na ni pošle e-mail s pokyny k potvrzení sloučení.
+      email_label: E-mail druhého účtu
+      send_verification: Odeslat ověřovací e-mail
+      generic_flash_and_signout: Pokud tuto e-mailovou adresu používá nějaký účet, byl na ni odeslán ověřovací e-mail. Teď tě odhlásíme. Pokračuj přihlášením k druhému účtu
+      destination_helptext: Tento účet (%{sourceEmail}) se sloučí do cílového účtu. Zadej e-mailovou adresu cílového účtu. Pokud účet existuje, Loomio na tuto adresu pošle e-mail k potvrzení sloučení.
+      destination_email_label: E-mail cílového účtu
+    email_taken: Tento e-mail už používá jiný uživatel. Patří tento e-mail tobě?
+    find_out_more: Zjistit víc.
+    placeholder_modal_text: |
+      <p>Pokud chceš sloučit dva účty, stačí na stránce profilu zadat do pole pro e-mail adresu druhého účtu a postupovat podle zobrazených pokynů.</p>
+      <p>Potřebuješ pomoc? <a href="/contact" target="_blank">Napiš nám</a>.
+  emoji_picker:
+    search: Hledat
+    common: Často používané
+  ordinal:
+    _1: '1.'
+    _2: '2.'
+    _3: '3.'
+    _4: '4.'
+    _5: '5.'
+    _6: '6.'
+    _7: '7.'
+    _8: '8.'
+    _9: '9.'
+    _10: '10.'
+  auth:
+    oauth_cancelled: Přihlášení bylo zrušeno
+    switching_accounts: Přepínání účtů. Přihlas se údaji nového účtu.
+  devise:
+    sessions:
+      signed_up: Registrace proběhla úspěšně
+    failure:
+      inactive: S touto e-mailovou adresou je spojený deaktivovaný účet. Pokud chceš účet znovu aktivovat, kontaktuj nás.
+  error_page:
+    forbidden: K této akci nemáš oprávnění.
+    forbidden_view: K zobrazení nemáš oprávnění.
+    signed_in_account_tip: Možná používáš jiný účet. Odhlas se a přihlas se s jinou e-mailovou adresou.
+    page_not_found: Stránka nenalezena. Možná byla smazána nebo přesunuta.
+    internal_server_error: Chyba serveru. Zkus to prosím znovu.
+  verify_email_notice:
+    please_verify: Díky za účast. V e-mailu najdeš odkaz k ověření svého hlasu.
+  previous_polls_page:
+    heading: Aktivity ve skupině %{name}
+    polls_count: Zobrazeno %{loaded} z %{total} rozhodnutí
+    search_activities: Hledat rozhodnutí
+  email_to_group:
+    email_released: E-mail schválen a alias vytvořen
+    not_available_to_trial_or_demo: Tato funkce není dostupná pro zkušební ani ukázkové skupiny
+    review_email: Zkontrolovat e-mail
+    add_alias: Přidat alias
+    who_is_the_owner_of_email: Komu patří adresa %{email}?
+    is_name_the_owner_of_email: Patří adresa %{email} osobě %{name}?
+    all_email_will_belong_to_name: Všechny zprávy z adresy %{email} budou přiřazeny osobě %{name}
+    email_aliases: Aliasy a ignorované adresy
+    belongs_to_name: Patří osobě %{name}
+    block_email: Zablokovat adresu
+    no_emails_to_release: Žádné e-maily nečekají na schválení
+    release_rules: Pravidla schvalování
+    confirm_block: Zablokovat tuto e-mailovou adresu?
+    confirm_block_body: Tento e-mail i všechny další e-maily od %{sender} budou ignorovány.
+    confirm_delete: Smazat tento e-mail?
+    confirm_delete_body: Tento e-mail bude smazán. Budoucí e-maily od %{sender} to neovlivní.
+    unreleased_emails: Neschválené e-maily
+    start_a_discussion_by_email: Zahájit diskusi e-mailem
+    send_email_to_start_discussion: Pošli e-mail na tuto adresu a zahaj tím diskusi ve své skupině.
+    subject_body_attachments: Předmět e-mailu se stane názvem diskuse, text e-mailu jejím popisem. Zkopírují se i přílohy.
+    copy_address: Kopírovat adresu
+    email_me_this_address: Poslat mi adresu e-mailem
+    email_address_copied_to_clipboard: E-mailová adresa zkopírována do schránky
+    forward_email_to_move_conversation: 'Tip: Přepošli e-mailovou konverzaci do Loomia, když potřebuješ dospět k rozhodnutí nebo uchovat záznam.'
+  volume_levels:
+    loud: Hlasitě
+    normal: Běžně
+    quiet: Tiše
+    mute: Ztlumit
+    unmute: Zrušit ztlumení
+  pin_event_form:
+    title: Připnout na časovou osu
+    title_label: Název
+    hint: 'Tip pro příště: Než klikneš na „Připnout“, zkus označit část textu.'
+  change_volume_form:
+    mobile_channel: Mobil
+    email_and_mobile_channel: E-mail a mobil
+    volume_email_label: E-mail
+    volume_push_label: Mobil
+    delivery_method: Způsob doručení
+    how_do_you_want_to_stay_updated: Jak chceš dostávat novinky?
+    catch_up_daily_hint: Tvůj přehled je denní e-mail s neviděnými oznámeními a nepřečtenou aktivitou
+    catch_up_every_second_day_hint: Tvůj přehled je e-mail zasílaný obden s neviděnými oznámeními a nepřečtenou aktivitou
+    catch_up_weekly_hint: Tvůj přehled je týdenní e-mail s neviděnými oznámeními a nepřečtenou aktivitou
+    context_title:
+      thread: Nastavení oznámení vlákna
+      group: Nastavení oznámení skupiny
+      default: Výchozí nastavení oznámení
+    context:
+      thread: tomto vlákně
+      group: této skupině
+      default: skupinách, ke kterým se přidáš
+    catch_up_only_option: Jen přehled
+    no_email_updates_option: Žádné novinky e-mailem
+    no_push_updates_option: Žádné novinky na mobil
+    in_app_only_option: Jen v aplikaci
+    catch_up_only_description: Zahrnout aktivitu v %{context} do mého přehledu
+    catch_up_only_with_notifications_description: Zahrnout oznámení a další aktivitu v %{context} do mého přehledu
+    no_email_updates_description: Neposílat mi e-maily o aktivitě v %{context}
+    no_push_updates_description: Neposílat mi na mobil oznámení o aktivitě v %{context}
+    email_when_notified_description: Poslat mi e-mail, když dostanu oznámení
+    email_when_notified_with_catch_up_description: Poslat mi e-mail, když dostanu oznámení, a zbytek zahrnout do mého přehledu
+    push_when_notified_description: Poslat mi oznámení na mobil, když dostanu oznámení
+    push_when_notified_with_catch_up_description: Poslat mi oznámení na mobil, když dostanu oznámení, a zbytek zahrnout do mého přehledu
+    email_all_activity_description: Poslat mi e-mail při každé aktivitě v %{context}
+    push_all_activity_description: Poslat mi oznámení na mobil při každé aktivitě v %{context}
+    all_activity_option: Veškerá aktivita
+    when_notified_option: Při oznámení
+    muted_option: Ztlumeno
+    off_option: Vypnuto
+    volume_channel_label: Jak ti máme posílat novinky?
+    email_channel: E-mail
+    push_channel: Mobil
+    email_and_push_channel: E-mail a mobil
+    when_do_you_want_to_be_emailed: Kdy chceš dostávat e-maily?
+    when_do_you_want_to_be_emailed_thread: Kdy chceš dostávat e-maily o tomto vlákně?
+    change_your_email_settings: Upravit nastavení e-mailů
+    when_would_you_like_to_be_emailed_poll_type: Kdy chceš dostávat e-maily o anketě typu %{poll_type}?
+    when_would_you_like_to_be_emailed_group: Kdy chceš dostávat e-maily o této skupině?
+    changes_all_discussions_and_polls_in_group: Tím se změní nastavení všech diskusí a anket ve skupině.
+    apply_to_all_threads_in_group: Použít toto nastavení pro všechna vlákna ve skupině %{group}
+    what_do_the_options_mean: Co znamenají jednotlivé možnosti?
+    what_the_options_mean: Co znamenají jednotlivé možnosti
+    loud_desc: Pokaždé, když se někdo zapojí
+    normal_desc: Když mě někdo upozorní
+    quiet_desc: Nikdy
+    loud_option: Pokaždé, když se někdo zapojí (Veškerá aktivita)
+    normal_option: Když někdo žádá mou pozornost (Při upozornění)
+    quiet_option: Žádné e-maily o tomto vlákně (Vypnuto)
+    quiet_explained: Nebudeš dostávat e-maily, ani když se tě někdo pokusí upozornit.
+    normal_explained: Když někdo zadá tvé jméno do pole „Upozornit“ u diskuse nebo ankety nebo přes {'@'}zmíní skupinu.
+    normal_excludes_mentioning_html: Pro případy, kdy tě někdo {'@'}zmíní (např. v odpovědi na tvůj komentář), je samostatné nastavení. <a href="%{url}">Zde upravíš nastavení @zmínek</a>
+    loud_explained: Dostaneš e-mail pokaždé, když přibude komentář, někdo hlasuje nebo založí anketu či vlákno.
+    explain_scope:
+      thread: Tím se změní, kdy dostaneš oznámení o tomto vlákně
+      group: Tím se změní, kdy dostaneš oznámení o všech vláknech ve skupině
+    simple:
+      label: Oznámení
+      loud: Odebírat
+      normal: Běžné
+      quiet: Ignorovat
+      question: Kdy chceš dostávat oznámení?
+      loud_explain: při každé aktivitě
+      normal_explain: když někdo žádá tvou pozornost
+      quiet_explain: žádná oznámení
+    aria_label: Formulář pro úpravu nastavení e-mailů
+    loud_label: Veškerá aktivita
+    normal_label: Sdělení
+    quiet_label: Žádné e-maily
+    mute_label: Ztlumit
+    saved: Nastavení oznámení aktualizováno
+    discussion:
+      title: E-maily o vlákně
+      loud_description: Budeš dostávat e-maily o veškeré aktivitě v tomto vlákně.
+      normal_description: Budeš dostávat e-maily jen o důležité aktivitě v tomto vlákně.
+      quiet_description: Nebudeš dostávat e-maily o žádné aktivitě v tomto vlákně.
+      apply_to_all: Použít toto nastavení pro všechny diskuse v této skupině.
+      group: Změnit oznámení pro skupinu
+      user: Změnit nastavení oznámení uživatele
+      messages:
+        loud: O aktivitě v tomto vlákně dostaneš e-mail.
+        normal: O návrzích v tomto vlákně dostaneš e-mail.
+        quiet: O tomto vlákně nebudeš dostávat e-maily.
+    when_would_you_like_to_be_emailed_discussion: Kdy chceš dostávat e-maily o této diskusi?
+    membership:
+      title: Oznámení pro %{title}
+      loud_description: Při každé aktivitě v této skupině dostaneš e-mail.
+      normal_description: Při každé aktivitě v této skupině dostaneš e-mail.
+      quiet_description: O aktivitě v této skupině nebudeš dostávat e-maily.
+      apply_to_all: Použít toto nastavení pro všechny mé skupiny.
+      apply_to_organization: Použít pro všechny skupiny v %{organization}
+      messages:
+        loud: O veškeré aktivitě v této skupině dostaneš e-mail.
+        normal: E-mailem dostaneš jen oznámení z této skupiny.
+        quiet: O této skupině nebudeš dostávat e-maily.
+    all_groups:
+      title: Nastavení oznámení pro všechny skupiny
+      loud_description: O veškeré aktivitě ve všech svých skupinách dostaneš e-mail.
+      normal_description: E-mail dostaneš jen o důležité aktivitě ve všech svých skupinách.
+      quiet_description: O žádné aktivitě v žádné ze svých skupin nebudeš dostávat e-maily.
+      messages:
+        loud: O veškeré aktivitě ve všech svých skupinách dostaneš e-mail.
+        normal: E-mailem dostaneš jen oznámení ze všech svých skupin.
+        quiet: O žádné ze svých skupin nebudeš dostávat e-maily.
+    user:
+      title: Nastavení e-mailů pro nové skupiny
+      loud_description: Při každé aktivitě v nových skupinách, ke kterým se přidáš, dostaneš e-mail.
+      normal_description: E-mailem dostaneš oznámení z nových skupin, ke kterým se přidáš.
+      quiet_description: O aktivitě v nových skupinách, ke kterým se přidáš, nebudeš dostávat e-maily.
+      apply_to_all: Použít toto nastavení pro všechny mé skupiny.
+      messages:
+        loud: O veškeré aktivitě v nových skupinách dostaneš e-mail.
+        normal: E-mailem dostaneš oznámení z nových skupin.
+        quiet: O nových skupinách nebudeš dostávat e-maily.
+  push_notifications:
+    title: Push oznámení
+    subtitle: Dostávat oznámení v tomto prohlížeči
+    not_supported: Push oznámení nejsou v tomto prohlížeči dostupná
+    ios_add_to_home_screen_before_enabling: Na iPhonu nebo iPadu přidej Loomio na plochu přes Sdílet. Otevři Loomio pomocí nové ikony a pak zde zapni push oznámení.
+    permission_denied: Push oznámení jsou v nastavení prohlížeče blokovaná
+    manage_devices: Spravovat zařízení pro push oznámení
+    enabled: Push oznámení jsou pro tento prohlížeč zapnutá
+    disabled: Push oznámení jsou pro tento prohlížeč vypnutá
+    device_removed: Zařízení pro push oznámení odebráno
+    enable_device: Zapnout v tomto prohlížeči
+    disable_device: Vypnout v tomto prohlížeči
+    devices: Povolené prohlížeče
+    browser_device: Prohlížeč
+    remove_device: Odebrat prohlížeč
+    enable_from_loomio: Po přihlášení do Loomia zapni push oznámení v nastavení oznámení
+  lock_thread_modal:
+    body: Uzamčením odebereš vlákna ze seznamu otevřených vláken a zabráníš přidávání komentářů.
+    explanation: Uzamčením vláken zabráníš přidávání komentářů a dalším změnám
+  inbox:
+    clear: Vymazat
+    latest: Nejnovější
+    unread: Nepřečtené
+    closing_in: 'Končí '
+  sign_up_form:
+    password_label: 'Heslo:'
+    password_confirmation_label: 'Heslo znovu:'
+  signed_out_modal:
+    aria_label: Relace skončila
+    title: Tvá relace skončila
+    message: V jiném okně došlo k odhlášení. Pro pokračování se prosím znovu přihlas.
+    ok: OK
+  comment_reply_form:
+    aria_label: Přidat odpověď
+  comment_form:
+    add_a_comment: Přidat komentář
+    attachments:
+      add_attachment: Přiložit soubor
+      remove_attachment: Odebrat přílohu
+    messages:
+      created: Komentář přidán
+      replied: Oznámení o odpovědi odesláno pro %{name}
+      updated: Komentář upraven
+      destroyed: Komentář smazán
+      removed: Komentář odebrán
+      too_long: Komentář může mít nejvýše %{count} znaků
+    say_something: Napiš něco...
+    share_your_thoughts: Poděl se o své myšlenky…
+    type_at_to_notify_people: Napiš {'@'} a upozorni ostatní
+    edit_comment: Upravit komentář
+    delete_comment: Smazat komentář
+    cancel_reply: Zrušit odpověď
+    confirm_delete_message: Opravdu chceš smazat tento komentář?
+    confirm_delete: Smazat komentář
+    in_reply_to: Odpověď pro %{name}
+    share_on_poll: Polož otázku nebo sdílej nové informace
+    write_a_comment: Napiš komentář...
+    post_comment: Odeslat komentář
+    submit_button:
+      label: Odeslat
+    private_privacy_notice: Tvůj komentář uvidí jen členové skupiny %{groupName}.
+    public_privacy_notice: Tvůj komentář uvidí kdokoli na webu.
+    sign_in: Přihlas se a zapoj se
+  sidebar:
+    getting_started: První kroky
+    get_mobile_app: Stáhnout mobilní aplikaci
+    get_mobile_app_subtitle: Sleduj novinky, diskutuj a hlasuj z telefonu
+    add_profile_picture: Přidat profilovou fotku
+    add_profile_picture_subtitle: Ať tě ostatní poznají
+    user_settings: Uživatelská nastavení
+    my_groups: Moje skupiny
+    other_groups: Další skupiny
+    all_groups: Všechny skupiny
+    invite_only_discussions: Diskuse jen pro pozvané
+    direct_discussions: Přímé diskuse
+    direct_threads: Přímá vlákna
+    unread_discussions: Nepřečtené diskuse
+    unread_discussions_count: Nepřečtené diskuse (%{count})
+    unread_threads: Nepřečtená vlákna
+    unread_threads_count: Nepřečtená vlákna (%{count})
+    votes_count: 1 hlas | {count} hlasů
+    new_group: Nová skupina
+    new_subgroup: Nová podskupina
+    start_subgroup: Nová podskupina
+    explore: Veřejné skupiny
+    explore_groups: Procházet skupiny
+    find_a_group: Najít skupinu
+    start_decision: Nové rozhodnutí
+    more_groups: Další skupiny
+    template_gallery: Galerie šablon
+    examples_and_templates: Příklady & šablony
+    help_docs: Nápověda
+    a_detailed_guide_to_loomio: Podrobný průvodce Loomiem
+    talk_to_the_loomio_team: Spoj se s týmem Loomio
+    aria_labels:
+      heading: Postranní panel
+      threads_list: Akce pro vlákna
+      groups_list: Skupiny
+      user_list: Uživatelské akce
+  strand_nav:
+    jump_to: Přejít na
+    timeline: Časová osa
+    top: Nahoru
+    start: Začátek
+    bottom: Dolů
+    latest: Poslední
+    newest: Nejnovější
+    new_to_you: Pro tebe nové
+    unread: Nepřečtené
+    oldest: Nejstarší
+    return: Zpět
+    end: Konec
+    notifications: Oznámení
+    email_all_activity: Veškerá aktivita e-mailem
+    email_notifications: Oznámení e-mailem
+    email_none: Žádné e-maily
+    email_and_push_when_notified: Oznámení e-mailem i na mobil
+    email_when_notified: Oznámení e-mailem
+    push_when_notified: Oznámení na mobil
+    daily_catch_up_email: Denní souhrnný e-mail
+    catch_up_email_every_second_day: Souhrnný e-mail obden
+    weekly_catch_up_email: Týdenní souhrnný e-mail
+    in_app_only: Jen v aplikaci
+    email_and_device_when_notified: Oznámení e-mailem i na mobil
+    device_notification_when_notified: Oznámení na mobil
+    no_notifications: Žádná oznámení
+    newest_first: Od nejnovějších
+    oldest_first: Od nejstarších
+    showing_latest: Zobrazeny poslední
+    showing_unread: Zobrazeny nepřečtené
+    add_comment: Přidat komentář
+    start_decision: Zahájit rozhodování
+  search_modal:
+    all_content: Veškerý obsah
+    best_match: Nejlepší shoda
+    any_tag: Libovolný štítek
+    all_subgroups: Všechny podskupiny
+    parent_only: Jen nadřazená skupina
+  navbar:
+    thread_nav: Nabídka vlákna
+    search_discussions_in_group: Hledat diskuse v %{name}
+    search_polls: Hledat ankety v %{name}
+    search_members: Hledat členy v %{name}
+    search_subgroups: Hledat členy v %{name}
+    search_members_short: Hledat členy
+    search_files_short: Hledat soubory
+    search_subgroups_short: Hledat podskupiny
+    search_files: Hledat soubory v %{name}
+    recent_title: Přejít na přehled
+    unread_title: Zobrazit nepřečtenou aktivitu
+    notifications: Panel oznámení
+    search:
+      close: Zavřít panel hledání
+      placeholder: Hledat
+      loading: Načítání výsledků...
+      comments: Komentáře
+    sign_in: Přihlásit se
+    toggle_sidebar: Přepnout postranní panel
+    open_sidebar: Otevřít postranní panel
+    close_sidebar: Zavřít postranní panel
+    logo_title: Úvodní stránka
+    group_and_subgroups: "%{group} & podskupiny"
+  user_dropdown:
+    pin_sidebar: Připnout postranní panel
+    unpin_sidebar: Odepnout postranní panel
+    enable_beta_features: Zapnout beta funkce
+    disable_beta_features: Vypnout beta funkce
+    theme: Motiv
+    light: Světlý
+    light_blue: Světle modrý
+    dark: Tmavý
+    dark_blue: Tmavě modrý
+    os: OS
+    button_label: Uživatelské menu
+    edit_profile: Upravit profil
+    email_settings: Nastavení oznámení
+    mobile_app_settings: Mobilní nastavení
+    help: Nápověda
+    whats_new: Co je nového
+    contact_site_name: Kontaktovat %{site_name}
+    contact_support: Kontaktovat podporu
+    sign_out: Odhlásit se
+    beta_collab: "\U0001F9EA Beta funkce zapnuty"
+    outcomes: Závěry
+  strand_members_list:
+    manage_thread_members: Spravovat členy vlákna
+    find_or_invite_people: Najít nebo pozvat lidi
+    invite_or_notify_explanation: Noví lidé dostanou pozvánku do vlákna. Lidé, kteří už ve vlákně jsou, dostanou další oznámení.
+    invite_or_notify: Pozvat nebo oznámit
+    member_page_count: "%{first}–%{last} z %{total}"
+    guest_access_info: Hosté pozvaní e-mailem se mohou zapojit do tohoto vlákna bez přístupu k ostatním vláknům skupiny
+    notify_members_or_invite_guests_info: Upozorni členy skupiny zadáním jména nebo pozvi nečleny zadáním e-mailové adresy. Pozvaní hosté se mohou zapojit do tohoto vlákna, ale nebudou mít přístup k ostatním vláknům skupiny.
+    notify_members_info: Zadej jména členů skupiny, které chceš upozornit na toto vlákno.
+    specified_voters_only_warning: V tomto vlákně jsou ankety, ve kterých mohou hlasovat jen vybraní lidé. Přidáním sem jim hlasovací právo nedáš — použij u ankety "přidat hlasující".
+  membership_card:
+    thread_members: Členové vlákna
+    group_members: Členové skupiny
+    discussion_members: Členové diskuse
+    poll_members: 'Členové: %{pollType}'
+    voters: Hlasující
+    invite_to_group: Pozvat do skupiny
+    invite_to_discussion: Pozvat do diskuse
+    invite_to_poll: Pozvat k hlasování
+    invite_to_wip_poll: Pozvat ke zpětné vazbě
+    invitations: Pozvánky
+  membership_notification_history:
+    invitation_delivery_history: Historie doručování pozvánek
+    email_delivery_blocked: Loomio zablokovalo doručování e-mailů na tuto adresu
+    delivery_result:
+      delivered: Doručeno
+      failed: Selhalo
+    could_not_load_history: Nepodařilo se načíst historii oznámení
+    no_invitations_recorded: Žádné zaznamenané pozvánky
+    membership_created: Pozvánka
+    membership_resent: Pozvánka znovu odeslána
+    no_custom_message: Bez vlastní zprávy
+    pending: E-mail čeká na odeslání
+    not_sent: Žádný záznam o doručení e-mailu
+    sent: Předáno e-mailové službě
+    delivered: Přijato poštovním serverem příjemce
+    delayed: Nahlášeno zpoždění doručení
+    rejected: E-mail odmítnut
+    bounced: Nahlášeno vrácení e-mailu
+    complained: Nahlášeno označení za spam
+    skipped: E-mail neodeslán
+  membership_dropdown:
+    view_profile: Zobrazit profil
+    set_name_and_username: Nastavit jméno a uživatelské jméno
+    set_title: Nastavit titul
+    resend: Znovu odeslat pozvánku
+    invitation_resent: Pozvánka znovu odeslána
+    make_coordinator: Udělit roli správce
+    demote_coordinator: Odebrat roli správce
+    revoke_admin: Odebrat roli správce
+    make_delegate: Udělit roli delegáta
+    revoke_delegate: Odebrat roli delegáta
+    remove_from:
+      discussion: Odebrat z diskuse
+      group: Odebrat ze skupiny
+      poll: Odebrat z %{pollType}
+    cancel_invitation: Zrušit pozvánku
+  notification_nouns:
+    comment: komentář
+    discussion: diskuse
+    outcome: závěr
+    stance: hlas
+  notifications:
+    header: Oznámení
+    no_notifications: Nemáš žádná oznámení
+    email_subject:
+      unknown_sender: Zkontroluj e-mail od neznámého odesílatele
+      comment_replied_to: "%{actor} ti odpovídá v: %{title}"
+      discussion_announced: "%{title}"
+      discussion_edited: "%{actor} upravuje kontext diskuse: %{title}"
+      discussion_closed: "%{actor} uzavírá diskusi: %{title}"
+      thread_locked: "%{actor} zamyká vlákno: %{title}"
+      invitation_accepted: "%{actor} přijímá tvou pozvánku do %{title}"
+      membership_created: "%{actor} tě zve do %{title} na %{site_name}"
+      membership_resent: "%{actor} tě zve do %{title} na %{site_name}"
+      membership_requested: "%{actor} žádá o připojení k %{title}"
+      membership_request_approved: "%{actor} schvaluje tvou žádost o připojení k %{title}"
+      membership_request_declined: Tvá žádost o připojení k %{title} byla zamítnuta
+      new_comment: "%{actor} komentuje v: %{title}"
+      new_coordinator: "%{actor} ti uděluje roli správce v %{title}"
+      new_delegate: "%{actor} ti uděluje roli delegáta s hlasovacím právem v %{title}"
+      new_discussion: "%{title}"
+      outcome_announced: 'Závěr %{poll_type}: %{title}'
+      outcome_created: 'Závěr %{poll_type}: %{title}'
+      outcome_updated: 'Závěr %{poll_type} aktualizován: %{title}'
+      outcome_review_due: 'Je čas zhodnotit závěr: %{title}'
+      poll_announced: 'Hlasuj: %{title}'
+      poll_closed_by_user: "%{actor} uzavírá %{poll_type}: %{title}"
+      poll_closing_soon: "%{poll_type} se uzavře za 24 hodin: %{title}"
+      poll_closing_soon_author: 'Tvoje %{poll_type} se uzavře za 24 hodin: %{title}'
+      poll_created: "%{poll_type}: %{title}"
+      poll_edited: "%{actor} aktualizuje %{poll_type}: %{title}"
+      poll_expired: "%{poll_type} už je uzavřeno: %{title}"
+      poll_expired_author: 'Zveřejni závěr: %{title}'
+      poll_option_added: "%{actor} přidává možnosti do %{title}"
+      poll_reopened: 'Hlasování prodlouženo: %{title}'
+      poll_reminder: "%{actor} ti připomíná hlasování v %{title}"
+      poll_reminder_wip: "%{actor} ti připomíná zpětnou vazbu: %{title}"
+      reaction_created: "%{actor} reaguje %{reaction} na tvůj příspěvek (%{model}) v %{title}"
+      stance_created: "%{actor} hlasuje v: %{title}"
+      stance_updated: "%{actor} hlasuje v: %{title}"
+      stance_created_option: "%{actor} hlasuje pro %{option} v %{title}"
+      user_added_to_group: "%{actor} tě přidává do skupiny: %{title}"
+      user_mentioned: "%{actor} tě zmiňuje v: %{title}"
+      group_mentioned: "%{actor} zmiňuje skupinu v: %{title}"
+      user_reminded: "%{actor} ti připomíná hlasování v: %{title}"
+    with_title:
+      unknown_sender: Zkontroluj prosím e-mail od neznámého odesílatele
+      comment_replied_to: "%{actor} ti odpovídá v: %{title}"
+      discussion_announced: "%{actor} tě zve do diskuse: %{title}"
+      discussion_edited: "%{actor} upravuje kontext diskuse: %{title}"
+      discussion_closed: "%{actor} uzavírá diskusi: %{title}"
+      thread_locked: "%{actor} zamyká vlákno: %{title}"
+      invitation_accepted: "%{actor} přijímá tvou pozvánku do %{title}"
+      membership_created: "%{actor} tě zve do %{title} na %{site_name}"
+      membership_resent: "%{actor} tě zve do %{title} na %{site_name}"
+      membership_requested: "%{actor} žádá o členství v %{title}"
+      membership_request_approved: "%{actor} schvaluje tvou žádost o členství v %{title}"
+      membership_request_declined: Tvá žádost o členství v %{title} byla zamítnuta
+      new_comment: "%{actor} přidává komentář v: %{title}"
+      new_coordinator: "%{actor} ti uděluje roli správce v %{title}"
+      new_delegate: "%{actor} ti uděluje roli delegáta s hlasovacím právem v %{title}"
+      new_discussion: "%{actor} zahajuje diskusi: %{title}"
+      outcome_announced: "%{actor} zveřejňuje závěr pro %{poll_type}: %{title}"
+      outcome_created: "%{actor} zveřejňuje závěr pro %{poll_type}: %{title}"
+      outcome_updated: "%{actor} aktualizuje závěr pro %{poll_type}: %{title}"
+      outcome_review_due: 'Je čas zhodnotit závěr: %{title}'
+      poll_announced: "%{actor} tě zve k hlasování: %{title}"
+      poll_closed_by_user: "%{actor} uzavírá %{poll_type}: %{title}"
+      poll_closing_soon: "%{poll_type} se uzavře za 24 hodin: %{title}"
+      poll_closing_soon_author: 'Tvůj %{poll_type} se uzavře za 24 hodin: %{title}'
+      poll_created: "%{actor} vytváří %{poll_type}: %{title}"
+      poll_edited: "%{actor} aktualizuje %{poll_type}: %{title}"
+      poll_expired: "%{poll_type} už je uzavřeno: %{title}"
+      poll_expired_author: 'Sdílej závěr svého hlasování typu %{poll_type}: %{title}'
+      poll_option_added: "%{actor} přidává možnosti do %{title}"
+      poll_reopened: "%{actor} znovu otevírá hlasování typu %{poll_type}: %{title}"
+      poll_reminder: "%{actor} ti připomíná hlasování v %{title}"
+      poll_reminder_wip: "%{actor} ti připomíná, ať dáš zpětnou vazbu: %{title}"
+      reaction_created: "%{actor} reaguje %{reaction} na tvůj příspěvek (%{model}) v %{title}"
+      stance_created: "%{actor} hlasuje v: %{title}"
+      stance_updated: "%{actor} hlasuje v: %{title}"
+      stance_created_option: "%{actor} hlasuje pro %{option} v %{title}"
+      user_added_to_group: "%{actor} tě přidává do skupiny: %{title}"
+      user_mentioned: "%{actor} tě zmiňuje v: %{title}"
+      group_mentioned: "%{actor} zmiňuje skupinu v: %{title}"
+      user_reminded: "%{actor} ti připomíná hlasování v: %{title}"
+    without_title:
+      unknown_sender: Zkontroluj prosím e-mail od neznámého odesílatele
+      discussion_announced: "%{actor} tě zve do diskuse"
+      discussion_edited: "%{actor} upravuje kontext diskuse"
+      discussion_closed: "%{actor} uzavírá diskusi"
+      thread_locked: "%{actor} zamyká vlákno"
+      group_announced: "%{actor} tě zve do skupiny"
+      comment_replied_to: "%{actor} ti odpovídá"
+      new_discussion: "%{actor} zahajuje diskusi"
+      new_comment: "%{actor} přidává komentář do diskuse"
+      membership_created: "%{actor} tě zve do skupiny"
+      membership_resent: "%{actor} tě zve do skupiny"
+      membership_requested: "%{actor} žádá o přijetí do tvé skupiny"
+      membership_request_approved: "%{actor} schvaluje tvou žádost o přijetí do %{title}"
+      membership_request_declined: Tvá žádost o přijetí do %{title} byla zamítnuta
+      outcome_announced: "%{actor} sdílí závěr hlasování typu %{poll_type}"
+      outcome_created: "%{actor} sdílí závěr hlasování typu %{poll_type}"
+      outcome_updated: "%{actor} aktualizuje závěr"
+      outcome_review_due: Je čas zhodnotit závěr hlasování typu %{poll_type}
+      poll_announced: "%{actor} tě zve k hlasování typu %{poll_type}"
+      poll_announced_wip: "%{actor} chce tvou zpětnou vazbu k hlasování typu %{poll_type}"
+      poll_closed_by_user: "%{actor} uzavírá hlasování typu %{poll_type}"
+      poll_closing_soon: Hlasování typu %{poll_type} se uzavře za 24 hodin
+      poll_closing_soon_author: Tvé hlasování typu %{poll_type} se uzavře za 24 hodin
+      poll_created: "%{actor} vytváří hlasování typu %{poll_type}"
+      poll_edited: "%{actor} aktualizuje hlasování typu %{poll_type}"
+      poll_expired: Hlasování typu %{poll_type} je uzavřené
+      poll_expired_author: Sdílej závěr svého hlasování typu %{poll_type}
+      poll_option_added: "%{actor} přidává možnosti do %{poll_type}"
+      poll_reopened: "%{actor} znovu otevírá %{poll_type}"
+      poll_reminder: "%{actor} ti připomíná hlasování"
+      poll_reminder_wip: "%{actor} ti připomíná, ať dáš zpětnou vazbu"
+      reaction_created: "%{actor} reaguje %{reaction} na tvůj %{model}"
+      stance_created: "%{actor} hlasuje"
+      stance_updated: "%{actor} hlasuje"
+      stance_created_option: "%{actor} hlasuje pro %{option}"
+      user_mentioned: "%{actor} tě zmiňuje"
+      group_mentioned: "%{actor} zmiňuje skupinu"
+      user_reminded: "%{actor} ti připomíná hlasování"
+    hints:
+      poll_closing_soon: Teď je vhodná chvíle hlasovat, změnit názor nebo povzbudit ostatní k účasti.
+      poll_closing_soon_author: Můžeš ostatním připomenout hlasování nebo prodloužit lhůtu.
+      outcome_review_due: Zvaž spuštění ankety pro zpětnou vazbu nebo nové diskuse o tom, jak se rozhodnutí osvědčilo v praxi.
+  discussion_fork_actions:
+    helptext: Vyber položky, které chceš přesunout do jiné diskuse
+    move: Přesunout
+    search_placeholder: Najít diskusi podle názvu
+    moved: Přesouvání komentářů, může to chvíli trvat
+    move_to_existing_thread: Přesunout do existující diskuse
+    start_new_thread: Nebo založit novou diskusi
+  discussion_template:
+    browse_public_templates: Procházet galerii šablon
+    browse_example_templates: Procházet ukázkové šablony
+    example_templates: Ukázkové šablony
+    example_discussion_templates: Ukázkové šablony diskusí
+    start_a_new_discussion: Založit novou diskusi
+    start_discussion: Založit diskusi
+    start_a_direct_discussion: Založit přímou diskusi
+    discussion_template_saved: Šablona diskuse uložena
+    these_are_public_templates: Tyto šablony si můžeš zkopírovat nebo upravit pro svou skupinu
+    browse_public_templates_hint: Vytvoř novou šablonu diskuse od začátku nebo použij ukázku jako základ.
+    browse_example_use_hint: Kliknutím na název šablony <b>založíš diskusi</b>.
+    browse_example_fork_hint: "<b>Klikni na ikonu rozvětvení</b> a vytvoř novou šablonu diskuse s ukázkou jako základem."
+    browse_example_make_a_copy_hint: "<b>Klikni na ikonu kopírování</b> a vytvoř novou šablonu diskuse s ukázkou jako základem"
+    new_discussion_template_title: Nová šablona diskuse
+    new_template_from_blank: Nová prázdná šablona
+    new_template_from_blank_subtitle: Vytvoř novou šablonu pro postup, který používáte ve své organizaci
+    these_are_templates: Toto jsou šablony diskusí ve tvé skupině.
+    these_are_templates_v3: Toto jsou šablony diskusí ve tvé skupině. Kliknutím na šablonu založíš novou diskusi.
+    these_are_templates_admin_hint: Nepoužívané šablony můžeš skrýt a ostatní upravit podle svých potřeb.
+    process_name_placeholder: např. Týdenní porada
+    process_subtitle_placeholder: např. Krátké sdílení novinek v týmu každý týden
+    default_title_placeholder: např. Týmová porada - 15. ledna
+    default_title_label: Výchozí název
+    default_title_hint: Předvyplň název textem, který lze upravit. Je to volitelné - pokud si nejsi jistý/jistá, nech pole prázdné.
+    title_placeholder_label: Ukázkový název
+    title_placeholder_hint: Příklad zobrazený na pozadí pole pro název
+    title_placeholder_placeholder: např. Takto vypadá text na pozadí
+    example_description_label: Ukázkový popis
+    example_description_placeholder: Vytvoř šablonu, podle které mohou ostatní založit vlákno
+    hidden_templates: Skryté šablony
+    more_templates: Více šablon
+    fewer_templates: Méně šablon
+    show_hidden_templates: Zobrazit skryté šablony
+    show_fewer: Zobrazit méně
+    choose_a_group: Vybrat skupinu
+    default_templates: Výchozí šablony
+    or_start_a_direct_discussion: Nebo zahaj přímou diskusi
+    choose_group_for_templates: Vyber skupinu a zobraz její šablony diskusí
+    start_direct_discussion: Zahájit přímou diskusi
+    confirm_delete: Opravdu chceš smazat tuto šablonu diskuse?
+    add_poll_template: Přidat šablonu ankety
+    add_poll_template_help: Vyber šablony anket, které pomohou dokončit tento proces
+    recommended_poll_templates: Doporučené šablony anket
+    share_in_template_gallery: Sdílet tuto šablonu ve veřejné galerii šablon
+    poll_templates: Šablony anket
+    poll_templates_help: Zde vybrané šablony se zobrazí jako první po kliknutí na Zahájit hlasování
+    start_direct_discussion_from_blank: Zahájit přímou diskusi z prázdné šablony
+    default_to_direct_discussion: Přednastavit pole skupiny diskuse na "Žádná (přímá diskuse)"
+    default_to_direct_discussion_helptext: Použij, pokud chceš, aby lidé z této šablony zakládali přímé diskuse.
+  discussion_form:
+    none_invite_only_discussion: Žádná (diskuse jen pro pozvané)
+    none_direct_discussion: Žádná (přímá diskuse)
+    direct_discussion_hint: Přímou diskusi vidí jen lidé, které pozveš. Nezobrazí se v seznamu diskusí žádné skupiny — najdeš ji na stránce Přímé diskuse.
+    new_discussion_template: Nová šablona diskuse
+    edit_discussion_template: Upravit šablonu diskuse
+    blank: Nová
+    blank_subtitle: Vytvoř novou šablonu diskuse pro konkrétní proces
+    new_template: Nová šablona
+    new_template_subtitle: Vytvoř příklad, který mohou ostatní zkopírovat
+    to: Komu
+    invite_only_thread: Diskuse jen pro pozvané
+    direct_discussion: Přímá diskuse
+    change_log_placeholder: Můžeš popsat své změny. Tato zpráva se přidá do diskuse.
+    change_log_label: Co se změnilo?
+    invite: Pozvat
+    start_discussion: Zahájit diskusi
+    discussion_updated: Diskuse aktualizována
+    discussion_created: Diskuse vytvořena
+    discussion_started: Diskuse zahájena
+    messages:
+      created: Diskuse zahájena
+      updated: Diskuse aktualizována
+      forked: Diskuse rozdělena
+    new_discussion_title: Zahájit diskusi
+    moving_items_title: Přesunout položky do jiné diskuse
+    edit_discussion_title: Upravit diskusi
+    edit_discussion_context: Upravit kontext diskuse
+    group_label: Skupina
+    group_placeholder: Vyber skupinu
+    title_label: Název
+    title_placeholder: O čem chceš diskutovat?
+    tags_field_moved: Štítky se přesunuly. Klikni na ikonu štítku v pravém horním rohu stránky vlákna, napravo od názvu diskuse.
+    context_label: Kontext
+    context_placeholder: Uveď kontext diskuse, aby ostatní věděli, jak se zapojit
+    recommended_poll_templates: Doporučené šablony anket
+    privacy_label: Soukromí
+    privacy_public: Toto vlákno může zobrazit kdokoli s odkazem
+    privacy_private: Toto vlákno mohou zobrazit jen členové skupiny
+    privacy_organisation: Vlákno uvidí členové skupiny %{parent} a členové skupiny %{group}.
+    fork_notice: Vznikne nové vlákno s %{count} položkami z %{title}
+    notify_group: Upozornit skupinu
+  announcement:
+    send_discussion: Odeslat vlákno
+    send_group: Pozvat lidi do %{name}
+    send_poll: Odeslat %{type}
+    send_outcome: Odeslat závěr
+    cannot_reveal_when_anonymous: U anonymní ankety bohužel nemůžeme ukázat, kdo už hlasoval a kdo ještě ne.
+    topic_notification_history: Historie oznámení vlákna
+    notification_history: Historie oznámení
+    discussion_notification_history: Historie oznámení diskuse
+    group_notification_history: Historie pozvánek do skupiny
+    poll_notification_history: Historie oznámení ankety
+    outcome_notification_history: Historie oznámení závěru
+    comment_notification_history: Historie oznámení o komentáři
+    notification_history_explanation: "✓ znamená, že oznámení je přečtené nebo e-mail otevřený"
+    quick_add: 'Rychle přidat:'
+    any_other_groups: Ještě další skupiny?
+    notified_people: "%{name} posílá oznámení %{length} lidem:"
+    preview: Náhled e-mailu
+    no_notifications_sent: Zatím nebyla odeslána žádná oznámení
+    history_error: Něco se pokazilo. Historii se nepodařilo načíst.
+    inviting_guests_to_discussion: Hosté nejsou členy tvé skupiny a mají přístup jen k této diskusi
+    select_groups: Vybrat skupiny
+    search_by_name_or_email: Hledej podle jména nebo zadej e-maily pro pozvání
+    search_by_name: Hledej lidi podle jména
+    only_admins_can_announce: Jen správci mohou posílat oznámení celé skupině
+    only_admins_can_invite: Jen správci mohou zvát hosty
+    only_admins_can_announce_or_invite: Jen správci mohou posílat oznámení celé skupině nebo zvát hosty
+    user_mentioned: "%{name} zmiňuje %{length} lidí:"
+    group_mentioned: "%{name} zmiňuje skupinu s %{length} lidmi:"
+    comment_replied_to: "%{name} odpovídá %{length} lidem:"
+    new_discussion: "%{name} zve %{length} lidí do vlákna:"
+    discussion_announced: "%{name} zve %{length} lidí do vlákna:"
+    poll_created: "%{name} zve %{length} lidí k hlasování:"
+    poll_announced: "%{name} zve %{length} lidí k hlasování:"
+    outcome_created: "%{name} sdílí závěr s %{length} lidmi:"
+    outcome_announced: "%{name} sdílí závěr s %{length} lidmi:"
+    announcement_created: "%{name} zve %{length} lidí do vlákna:"
+    discussion_edited: "%{name} upravuje vlákno a posílá oznámení %{length} lidem:"
+    poll_edited: "%{name} upravuje anketu a posílá oznámení %{length} lidem:"
+    outcome_edited: "%{name} upravuje závěr a posílá oznámení %{length} lidem:"
+    outcome_updated: "%{name} upravuje závěr a posílá oznámení %{length} lidem:"
+    poll_closing_soon: 'Připomínka konce ankety od %{name} byla odeslána %{length} lidem:'
+    poll_reminder: "%{name} připomíná %{length} lidem, aby hlasovali:"
+    audiences:
+      group: "%{name}"
+      delegates_of_group: Delegáti skupiny %{name}
+      everyone_in_the_group: Všichni ve skupině
+      topic: Všichni ve vlákně
+      voters: Všichni pozvaní k hlasování
+      everyone_who_voted: Všichni, kdo hlasovali
+      people_who_have_not_voted: Lidé, kteří ještě nehlasovali
+      non_voters: Dosud nepozvaní členové skupiny %{name}
+    form:
+      group_has_no_members_yet: Ve své skupině jsi zatím jen ty. Než založíš vlákno nebo zahájíš rozhodování, můžeš do skupiny pozvat další lidi.
+      invite_people_to_evaluate_loomio: Pozvi lidi do své skupiny na Loomiu a rozhodujte společně
+      too_many_invitations: Limit pozvánek překročen. <a href="%{upgradeUrl}" target="_blank">Přejít na vyšší tarif</a>
+      no_invitations_remaining: |
+        <p>Všech %{maxMembers} pozvánek dostupných pro tuto skupinu je vyčerpáno.</p>
+        <p>Dalším krokem je <a href="%{upgradeUrl}" target="_blank">výběr tarifu</a>, abyste mohli dál spolupracovat na Loomiu.</p>
+      invitations_remaining: 'Zbývající pozvánky: %{count}. <a href="%{upgradeUrl}" target="_blank">Přejít na vyšší tarif</a>'
+      who_to_invite: Koho chceš pozvat?
+      invitation_message_placeholder: Zpráva do e-mailu s pozvánkou. (nepovinné)
+      invitation_message_label: Zpráva
+      invitation_message_default: Tato skupina na Loomiu nám pomůže společně rozhodovat. Přijmi prosím mou pozvánku. Připojení zabere jen minutu. Díky.
+      group_announced:
+        title: Pozvat do skupiny
+        helptext: Koho chceš pozvat do skupiny?
+      discussion_announced:
+        title: Pozvat do vlákna
+        helptext: Koho chceš pozvat do vlákna?
+        notify_helptext: Koho chceš upozornit na vlákno?
+      discussion_edited:
+        title: Oznámit úpravy
+        helptext: Komu chceš oznámit tuto změnu? (nepovinné)
+      poll_announced:
+        title: Pozvat k hlasování
+        helptext: Koho chceš pozvat k hlasování?
+      wip_poll_announced:
+        title: Požádat o zpětnou vazbu
+        helptext: Koho chceš požádat o zpětnou vazbu?
+      poll_reminder:
+        title: Připomenout hlasování
+        helptext: Komu chceš připomenout hlasování?
+        message_label: Zpráva
+        message_placeholder: Nepovinná zpráva o tom, proč hlasovat
+      wip_poll_reminder:
+        title: Připomenout zpětnou vazbu
+        helptext: Komu chceš připomenout, aby poskytl zpětnou vazbu?
+        message_label: Zpráva
+        message_placeholder: Nepovinná zpráva do e-mailového oznámení
+      poll_edited:
+        title: Oznámit úpravy
+        helptext: Komu chceš oznámit tuto změnu?
+      outcome_announced:
+        title: Sdílet závěr
+        helptext: Shrň výsledky celého procesu včetně toho, na čem jste se shodli a jaké problémy vyšly najevo.
+      anyone_can_participate: Zapojit se může kdokoli s odkazem
+      placeholder: Můžeš zadat jména nebo e-mailové adresy
+      type_or_paste_email_addresses_to_invite: Napiš nebo vlož e-mailové adresy lidí, které chceš pozvat
+      notified_empty: Zatím není nikdo vybrán
+      single_notification: Odešle se 1 oznámení.
+      multiple_notifications: 'Počet oznámení k odeslání: %{notified}.'
+      notified: 'Počet lidí, kteří dostanou oznámení: %{notified}.'
+      notified_singular: Oznámení dostane 1 člověk.
+      notified_none: Nikdo nedostane oznámení.
+      added: Bude přidáno %{count} lidí.
+      added_singular: Bude přidána 1 osoba.
+      added_none: Nikdo nebude přidán.
+      group_title: "%{name} (%{count} lidí)"
+      click_group_to_see_individuals: Kliknutím na skupinu zobrazíš jednotlivé členy
+    members_list:
+      title: Sdíleno s
+      last_notified: Oznámení odesláno
+      not_notified: Oznámení zatím neodesláno
+      no_members: Zatím s nikým nesdíleno
+      group_admin: Správce skupiny
+      discussion_admin: Správce vlákna
+      thread_admin: Správce vlákna
+      last_read_at: Naposledy zobrazeno %{time}
+      has_not_read_discussion: Diskuse zatím nezobrazena
+      has_not_joined_yet: Zatím bez připojení
+      has_not_joined_yet_hint: Pozvánka do Loomia zatím nebyla přijata. Do jejího přijetí nebudou této osobě chodit další oznámení
+    group_form:
+      search_placeholder: Hledat lidi...
+      modal_title: Vybrat členy skupiny
+    flash:
+      success: Odesláno %{count} oznámení
+  action_dock:
+    add_to_timeline: Přidat na časovou osu
+    remove_from_timeline: Odebrat z časové osy
+    copy_markdown: Kopírovat Markdown
+    copy_markdown_description: Zkopíruj vlákno jako strukturovaný Markdown — ideální pro AI agenta nebo vytvoření jednoduchého dokumentu z obsahu vlákna.
+    download_markdown: Stáhnout Markdown
+    markdown: Markdown
+    vote_before_export: Před exportem hlasuj. V tomto vlákně je anketa, která skrývá výsledky, dokud nehlasuješ.
+    thread_markdown_copied: Markdown vlákna zkopírován
+    copy_thread_for_ai: Kopírovat pro AI
+    thread_copied_for_ai: Vlákno zkopírováno pro AI
+    copy_thread_for_ai_help: Zkopíruj zadání pro facilitaci a úplný přepis vlákna do svého AI asistenta
+    copy_facilitation_prompt: Kopírovat zadání pro facilitaci
+    facilitation_prompt_copied: Zadání pro facilitaci zkopírováno
+    copy_prompt_and_thread: Kopírovat zadání a vlákno
+    copy_prompt: Kopírovat zadání
+    copy_thread: Kopírovat vlákno
+    copy_for_ai_description: Zkopíruj vlákno jako strukturovaný Markdown pro AI asistenta. Přidej zadání pro facilitaci s pokyny podle facilitačních postupů Loomia.
+    copy_skill_and_thread: Kopírovat dovednost a vlákno
+    copy_skill: Kopírovat dovednost
+    copy_for_ai_skill_description: Zkopíruj vlákno jako strukturovaný Markdown pro AI asistenta. Přidej úplnou dovednost facilitátora Loomia s pokyny podle facilitačních postupů Loomia.
+    share_ai_skill: Pokud vytvoříš novou dovednost pro AI nebo vylepšíš tu dodanou, můžeš ji sdílet s týmem Loomia
+    share_ai_skill_contact: Kontaktovat tým Loomio
+    actions_menu: Nabídka akcí
+    more: Více
+    more_actions: Další akce
+    save_bookmark: Uložit záložku
+    remove_bookmark: Odstranit záložku
+    react: Reagovat
+    notify: Upozornit
+    add_resource: Přidat přílohu
+    edit_group: Upravit kontext skupiny
+    add_comment: Komentovat
+    copy_url: Kopírovat odkaz
+    edit_thread: Upravit kontext
+    announce_thread: Odeslat vlákno
+    invite_guests: Pozvat hosty
+    edit_poll: Upravit anketu
+    edit_poll_type: Upravit %{pollType}
+    new_poll_type: 'Nová anketa: %{pollType}'
+    add_to_discussion: Přidat do diskuse
+    move_items: Přesunout položky
+    announce_poll: Pozvat k hlasování
+    announce_poll_active: "(Zatím nikdo nedostal pozvánku)"
+    translate_poll: Přeložit anketu
+    edit_stance: Změnit postoj
+    translate_stance: Přeložit hlas
+    edit_comment: Upravit komentář
+    delete_comment: Smazat komentář
+    reply_to_comment: Odpovědět
+    fork_comment: Oddělit do nového vlákna
+    translate_comment: Přeložit komentář
+    edit_outcome: Upravit závěr
+    announce_outcome: Upozornit na tento závěr
+    announce_outcome_active: "(Zatím nikdo nedostal oznámení o tomto závěru)"
+    translate_outcome: Přeložit závěr
+    show_history: Zobrazit historii úprav
+    edited: Upraveno
+    show_edits: Zobrazit úpravy
+    show_notifications: Zobrazit oznámení
+    history: Historie
+    pin_thread: Připnout vlákno
+    pin_discussion: Připnout diskusi
+    unpin_thread: Odepnout vlákno
+    unpin_discussion: Odepnout diskusi
+    pin_event: Přidat na časovou osu
+    unpin_event: Odebrat z časové osy
+    comment_copied: Odkaz na komentář zkopírován do schránky
+    move_thread: Přesunout do skupiny
+    move_thread_v2: Přesunout vlákno
+    poll_copied: Odkaz na rozhodnutí zkopírován do schránky
+    discussion_copied: Odkaz na vlákno zkopírován do schránky
+    url_copied: Odkaz zkopírován do schránky
+    tag_thread: Spravovat štítky
+    lock_thread: Zamknout vlákno
+    lock_thread_disabled_open_polls: Před zamknutím vlákna uzavři otevřené ankety
+    unlock_thread: Odemknout vlákno
+    delete_thread: Smazat vlákno
+    delete_discussion: Smazat diskusi
+    notification_history: Historie oznámení
+    move_item: Přesunout položku
+    add_poll_to_thread: Přidat do vlákna
+    count_members: "%{count} členů"
+    count_voters: "%{count} hlasujících"
+  formatting:
+    confirm_discard: Opravdu chceš zahodit změny?
+    discard_draft: Zahodit koncept
+    formatting_tools: Nástroje pro formátování textu
+    colors: Barvy
+    highlight: Zvýraznění
+    alignment: Zarovnání
+    lists: Seznamy
+    expand: Zobrazit více nástrojů pro formátování
+    collapse: Zobrazit méně nástrojů pro formátování
+    bold: Tučné
+    italicize: Kurzíva
+    blockquote: Citace
+    strikethrough: Přeškrtnutí
+    underline: Podtržení
+    link: Vložit odkaz
+    code_block: Blok kódu
+    insert_image: Vložit obrázek
+    insert_emoji: Vložit emoji
+    attach: Připojit soubor
+    heading_size: Velikost nadpisu
+    heading1: Nadpis 1
+    heading2: Nadpis 2
+    heading3: Nadpis 3
+    left_align: Zarovnat vlevo
+    center_align: Zarovnat na střed
+    right_align: Zarovnat vpravo
+    justify_align: Zarovnat do bloku
+    paragraph: Odstavec
+    bullet_list: Seznam
+    number_list: Číslovaný seznam
+    check_list: Zaškrtávací seznam
+    task_list: Seznam úkolů
+    reset: Obnovit
+    text_color: Barva textu
+    background_color: Barva pozadí
+    quote: Citace
+    embed: Vložit video
+    divider: Oddělovač
+    add_table: Přidat tabulku
+    remove_table: Odstranit tabulku
+    add_column_before: Přidat sloupec před
+    add_column_after: Přidat sloupec za
+    remove_column: Odstranit sloupec
+    add_row_before: Přidat řádek před
+    add_row_after: Přidat řádek za
+    remove_row: Odstranit řádek
+    merge_selected: Sloučit vybrané buňky
+    wysiwyg: wysiwyg
+    edit_markdown: Upravit Markdown
+    markdown_confirm: Při převodu obsahu z wysiwyg do markdownu se může část formátování ztratit.
+    upload_failed: Nahrávání se nezdařilo
+  bookmarks:
+    bookmarks: Záložky
+    saved: Záložka uložena
+    removed: Záložka odstraněna
+    empty: Zatím žádné záložky
+    empty_help: Záložky ti pomáhají sledovat věci, ke kterým se chceš vrátit.
+    subtitle: "%{type} od %{name}"
+    types:
+      Discussion: Diskuse
+      Poll: Anketa
+      Comment: Komentář
+      Stance: Hlas
+      Outcome: Závěr
+  cover_photo_form:
+    heading: Nová úvodní fotka
+    upload_link: Nahrát novou úvodní fotku
+    image_size_helptext: Ideální velikost obrázku je 1400×320px
+    upload_success: Úvodní fotka byla aktualizována
+  logo_photo_form:
+    heading: Nové logo skupiny
+    upload_link: Nahrát nové logo skupiny
+    image_size_helptext: Ideální velikost obrázku je 100×100px
+    upload_success: Logo bylo aktualizováno
+  join_group_button:
+    not_a_member: Momentálně nejsi členem této skupiny.
+    membership_request_declined: 'Tvá žádost o členství byla zamítnuta: %{reason}'
+    request_membership_again: Znovu požádat o členství
+    join_group: Přidat se ke skupině
+    membership_requested: Žádost o členství odeslána
+    messages:
+      joined_group: Teď jsi členem skupiny %{group}
+  group_follow:
+    follow: Sledovat novinky
+    unfollow: Přestat sledovat novinky
+    followed: Teď sleduješ novinky z této skupiny
+    unfollowed: Už nesleduješ novinky z této skupiny
+  membership_request_form:
+    aria_label: Formulář žádosti o členství
+    heading: Požádat o členství ve skupině
+    name_label: Jméno
+    email_label: E-mail
+    introduction_label: Proč se chceš přidat?
+    submit_button: Požádat o členství
+    introduction_over_limit: Odpověď je příliš dlouhá
+    messages:
+      membership_requested: Tvá žádost o členství ve skupině %{group} byla odeslána
+  revision_history_modal:
+    aria_label: Historie úprav
+    discussion_header: Úpravy diskuse
+    comment_header: Úpravy komentáře
+    poll_header: Úpravy ankety
+    outcome_header: Úpravy závěru
+    stance_header: Úpravy hlasu
+    started_by: 'Zahájení: <strong>%{name}</strong>'
+    edited_by: 'Úprava: <strong>%{name}</strong>'
+    edit_by: 'Úprava: %{name} · %{date}'
+    posted: Zveřejněno
+    field: Pole
+    before: Před
+    after: Po
+    original_text: Původní
+    current_revision: Nejnovější
+    closing_at_changed: čas uzavření nastaven na %{time}
+    private_changed: soukromí nastaveno na %{private}
+    group_id_changed: přesunuto do %{name}
+  reactions_input:
+    add_your_reaction: Přidej svou reakci
+  reactions_display:
+    more_reactions: dalších %{count}
+    you: Ty
+    you_and_name: Ty a %{name}
+    you_and_name_and_count_more: Ty, %{name} a dalších %{count}
+    name_and_count_more: "%{name} a dalších %{count}"
+  context_panel:
+    thread_status:
+      pinned: Tato diskuse je připnutá. Zůstane nahoře v seznamu diskusí skupiny pro všechny uživatele.
+      locked: Tato diskuse je uzamčená. Už se nebude zobrazovat v přehledu a na stránce skupiny bude v části 'Uzamčené'
+  delete_group_modal:
+    title: Smazat skupinu
+    subgroup_title: Smazat podskupinu
+    parent_body: |
+      <h2>Toto je tvá nadřazená skupina – ne podskupina!</h2>
+      <br>
+      Pokud ji smažeš, trvale se smažou i všechny podskupiny.
+
+      Zruší se i tvé předplatné Loomia.
+
+      Před smazáním důrazně doporučujeme exportovat data skupiny a ručně stáhnout všechny důležité soubory.
+      Opravdu chceš pokračovat?
+    body: |
+      Opravdu chceš smazat tuto podskupinu?
+      Všechna vlákna, ankety, soubory a další obsah skupiny se trvale smažou.
+      Než budeš pokračovat, doporučujeme exportovat data skupiny a ručně stáhnout všechny důležité soubory.
+    confirm: Pro potvrzení smazání této skupiny napiš '%{name}'.
+    success: Tato skupina je archivovaná a za 2 týdny se trvale smaže.
+    scheduled_for_deletion: Tato skupina se za 2 týdny trvale smaže
+    deletion_after_grace_period: Tato skupina je nedostupná a po %{days} dnech se trvale smaže
+    discard_title: Smazat skupinu
+    discard_subgroup_title: Smazat podskupinu
+    discard_parent_body: Tato skupina i její podskupiny se ihned skryjí a její předplatné Loomia se zruší. Data skupiny se automaticky trvale nemažou a správce webu je může obnovit.
+    discard_body: Tato podskupina se ihned skryje. Data podskupiny se automaticky trvale nemažou a správce webu je může obnovit.
+    discard_confirm: Pro potvrzení napiš '%{name}'
+    discard_success: Skupina odstraněna. Její data se automaticky trvale nemažou a správce webu je může obnovit
+  report:
+    all_votes_cast: Všechny odevzdané hlasy
+    votes_cast: Odevzdané hlasy
+    votes_issued: Přidělené hlasy
+    votes_missed: Neodevzdané hlasy
+    voting_record_per_user: Přehled hlasování podle uživatelů
+    yes_label: Ano
+    no_label: Ne
+    delegates_only: Jen delegáti
+    start_on: Od
+    end_on: Do
+    interval: Interval
+    total_users: Celkem uživatelů
+    total_discussions: Celkem diskusí
+    total_threads: Celkem vláken
+    total_polls: Celkem anket
+    discussions_with_polls: Diskuse s anketami
+    threads_with_polls: Vlákna s anketami
+    polls_with_outcomes: Ankety se závěry
+    download_csv: Stáhnout CSV
+    actions_per_interval: Akce za %{interval}
+    actions_per_user: Akce podle uživatelů
+    tag_threads_by_user: Vlákna se štítky podle uživatelů
+    authored_only: Pouze vlastní tvorba
+    filter_by_name: Filtrovat podle jména
+    filter_by_country: Filtrovat podle země
+    show_tags: Štítky
+    tags_per_interval: Štítky za %{interval}
+    all_groups_and_direct_threads: Všechny skupiny a přímá vlákna
+    custom_selection: Vlastní výběr
+    users_per_country: Uživatelé podle zemí
+    actions_per_country: Akce podle zemí
+    country: Země
+    users: Uživatelé
+    day: Den
+    week: Týden
+    month: Měsíc
+    year: Rok
+    country_disclaimer: Země se určuje podle IP adresy uživatele a není příliš přesná. Ber ji jen jako orientační údaj.
+  dashboard_cards:
+    all_groups: Všechny skupiny
+    unread_count: "{count} nepřečtených"
+    direct: Přímá vlákna
+    direct_count: "{count} přímých vláken"
+    people: Lidé
+    recently_online: Nedávno online
+    recently_online_count: "{count} nedávno online"
+    your_tasks: Tvé úkoly
+    tasks_todo_count: "{count} k vyřízení"
+    bookmarks_saved_count: "{count} uložených"
+    search_people: Hledat lidi
+    direct_thread: Přímé vlákno
+    view_profile: Zobrazit profil
+    no_people_found: Nikdo nenalezen
+  group_cards:
+    this_group_only: Jen tato skupina
+    my_subgroups: Moje podskupiny
+    all_subgroups: Všechny podskupiny
+    filter_tags: Filtrovat štítky
+    filter_groups: Filtrovat skupiny
+    filter_subgroups: Filtrovat podskupiny
+    filter_qualifier_unread: nepřečtená
+    filter_qualifier_direct: přímá
+    filter_qualifier_locked: zamčená
+    filter_qualifier_unlocked: odemčená
+    no_filtered_threads: 'Žádná vlákna: {filters}'
+    no_filtered_threads_with_tag: 'Žádná vlákna se štítkem {tag}: {filters}'
+    no_threads_with_tag: 'Žádná vlákna se štítkem: {tag}'
+    threads: Vlákna
+    recent_count: 'Nedávná: {count}'
+    threads_count: 1 vlákno | {count} vláken
+    no_threads: Žádná vlákna
+    admins_count: 1 správce | {count} správců
+    members_count: 1 člen | {count} členů
+    delegates_count: 1 delegát | {count} delegátů
+    polls_count: 1 anketa | {count} anket
+    proposals_count: 1 návrh | {count} návrhů
+    needs_your_vote: 'Čeká na tvůj hlas: 1 | Čeká na tvůj hlas: {count}'
+    need_vote_count: 'Čeká na hlas: 1 | Čeká na hlas: {count}'
+    open_count: 'Otevřené: {count}'
+    no_open_polls: Žádné otevřené ankety
+    browse_files: Zobrazit soubory
+    files_count: 1 soubor | {count} souborů
+    invite_get_started: Začni kliknutím sem
+  group_settings_panel:
+    subtitle: Možnosti skupiny
+    group_administration: Správa skupiny
+    your_membership: Tvoje členství
+    integrations_and_data: Integrace a data
+    leave_or_delete: Opustit nebo smazat
+    edit_group_description: Uprav název skupiny, popis, logo, úvodní fotku, soukromí a oprávnění členů.
+    edit_tags_description: Vytvářej, přejmenovávej, slučuj a barevně označuj štítky pro třídění vláken a anket.
+    manage_subscription_description: Zobraz si tarif, fakturační údaje a limity počtu členů.
+    change_volume_description: Vyber, jak často chceš dostávat e-mailová a mobilní oznámení z této skupiny.
+    email_group_title: Založit vlákno e-mailem
+    email_group_description: Založ nové vlákno v této skupině odesláním e-mailu na tuto adresu.
+    group_stats_description: Sleduj aktivitu členů, zapojení ve vláknech a účast na hlasování v čase.
+    become_coordinator_description: Získej oprávnění správce této skupiny.
+    chatbots_description: Propoj Slack, Mattermost, Discord nebo jiné chatovací nástroje pro zveřejňování novinek ze skupiny.
+    api_docs_description: Nastav přístup k API a webhooky pro propojení Loomia s vlastními nástroji.
+    export_data_description: Stáhni kopii vláken, anket, komentářů a členů této skupiny.
+    leave_group_description: Opusť tuto skupinu a přestaň dostávat oznámení.
+    destroy_group_description: Naplánuj trvalé smazání této skupiny a jejího obsahu.
+  user_settings_page:
+    profile_and_preferences: Profil a předvolby
+    security_and_accounts: Zabezpečení a účty
+    deactivate_or_delete: Deaktivovat nebo smazat
+    edit_profile_description: Uprav své jméno, e-mail, profilovou fotku, časové pásmo a jazyk.
+    notification_preferences_description: Vyber, jak a kdy dostávat e-mailová a mobilní oznámení.
+    mobile_settings_description: Spravuj připojené servery, oznámení a nastavení zařízení pro mobilní aplikaci.
+    theme_description: Vyber světlý či tmavý vzhled nebo nastavení podle zařízení.
+    change_password_description: Změň heslo pro přihlášení.
+    passkeys_description: Přihlaš se rychle a bezpečně přístupovým klíčem na svém zařízení.
+    api_access: Přístup k API
+    api_access_description: Zobraz svůj uživatelský API klíč a ID skupin pro připojení agentů a dalších nástrojů.
+    merge_accounts_description: Sluč jiný účet Loomio s tímto.
+    sign_out_description: Odhlas se z Loomia na tomto zařízení.
+  pagination:
+    page_of: Stránka {page} z {total}
+    previous_page: Předchozí stránka
+    next_page: Další stránka
+    sort_by: Řadit podle
+    per_page: Na stránku
+    jump_to_page: Přejít na stránku
+    sort:
+      recent_activity: Nedávná aktivita
+      newest: Nejnovější
+      oldest: Nejstarší
+      closing_soon: Brzy končí
+      name: Název
+      last_seen: Poslední návštěva
+  onboarding_card:
+    view_plans: Zobrazit tarify
+    upgrade_now: Přejít na vyšší tarif
+    extend_trial_title: Získej 30 dní navíc
+    extend_trial_initial: Získej 30 dní navíc, když se ke skupině přidá {count} dalších lidí.
+    extend_trial_remaining: Získej 30 dní navíc, když se ke skupině přidá ještě 1 člověk. | Získej 30 dní navíc, když se ke skupině přidá ještě {count} lidí.
+    trial_extended_title: Získáno 30 dní navíc
+    trial_extended_description: Zkušební doba byla prodloužena o 30 dní.
+  onboarding_prompt:
+    title: Řekni nám něco o své skupině
+    subtitle: Pomůže nám to přizpůsobit tipy a podporu během zkušební doby
+    pain_points_label: Co vám teď brání v práci?
+    pain_points_hint: Vyber nejvýše 2
+    description_label: K čemu tato skupina slouží?
+    description_hint: Uvidí lidé, které pozveš
+    trial_intent_label: Jakou diskusi nebo rozhodnutí právě řešíte?
+    trial_intent_placeholder: Nepovinné
+    skip: Přeskočit
+    save: Uložit
+    saved: Uloženo
+    pains:
+      too_many_meetings: Schůzky se protahují / je jich příliš mnoho
+      confusing_email_or_chat: Nepřehledná e-mailová vlákna nebo chat
+      decisions_get_stuck: Rozhodování vázne
+      not_everyone_can_participate: Je těžké zapojit všechny
+      poor_decision_records: Rozhodnutí a důvody nejsou jasně zaznamenané
+      few_voices_dominate: Pár lidí má hlavní slovo
+      unclear_who_decides: Není jasné, kdo rozhoduje
+      voting_without_discussion: Hlasování bez dostatečné diskuse
+  group_page:
+    stats: Statistiky skupiny
+    participation_report: Přehled účasti
+    discussions: Diskuse
+    discussion_templates: Šablony diskusí
+    polls: Ankety
+    decisions: Rozhodnutí
+    members: Členové
+    files: Soubory
+    settings: Nastavení
+    subgroups: Podskupiny
+    my_subgroups: Moje podskupiny
+    more_subgroups: Další podskupiny
+    show_opened: "%{count} otevřených"
+    show_locked: "%{count} uzamčených"
+    no_discussions_here: Zatím tu nejsou žádné diskuse
+    search_threads: Hledat vlákna...
+    private_discussions: Soukromá vlákna v této skupině uvidíš až po vstupu do skupiny
+    view_locked_discussions: Zobrazit uzamčené diskuse
+    messages:
+      privacy:
+        members: Tato skupina je nyní viditelná jen pro členy
+        parent_members: Tato skupina je nyní viditelná jen pro členy tvé organizace
+        public: Tato skupina je nyní veřejně viditelná
+      leave_group_success: Už nejsi členem této skupiny
+      archive_group_success: Tato skupina byla deaktivována
+    group_logo: Logo skupiny
+    new_photo: nová fotka
+    new_cover_photo: Nahrát novou úvodní fotku
+    new_group_logo: Nahrát nové logo skupiny
+    open_discussions: Otevřené diskuse
+    locked_discussions: Uzamčené diskuse
+    discussions_placeholder: Vlákno je místo, kde mohou všichni diskutovat o tématu a společně rozhodovat.
+    members_placeholder: 'Zatím jsi tu jen ty: pozvi další lidi'
+    member_options: Možnosti člena
+    see_all_members: Zobrazit všechny členy (%{count})
+    pending_invitations: "+ %{count} čekajících"
+    subgroups_placeholder: Podskupiny dávají týmům vlastní prostor a směrují oznámení ke správným lidem.
+    invite_people: Pozvat
+    visibility_label: Viditelnost
+    options_label: Možnosti
+    options:
+      label: Možnosti
+      edit_group: Upravit nastavení skupiny
+      become_coordinator: Stát se správcem skupiny
+      export_data: Exportovat data skupiny
+      export_data_as_json: Exportovat data skupiny jako JSON
+      export_data_as_csv: Exportovat data skupiny jako CSV
+      export_data_as_html: Exportovat data skupiny jako HTML
+      manage_members: Spravovat členy
+      add_subgroup: Přidat podskupinu
+      manage_subscription: Spravovat předplatné skupiny
+      email_settings: Nastavení e-mailů
+      leave_group: Opustit skupinu
+      deactivate_group: Deaktivovat skupinu
+      subscription_status: Stav předplatného
+    volume:
+      loud: Posílat e-mail při každé aktivitě.
+      loud_aria_description: Oznámení pro tuto skupinu máš nastavená na Vše. Při každé aktivitě dostaneš e-mail.
+      loud_message: O veškeré aktivitě ve skupině "%{name}" dostaneš e-mail.
+      normal: 'Posílat e-mailem jen důležitou aktivitu: nová vlákna a návrhy, závěry apod.'
+      normal_aria_description: Oznámení pro tuto skupinu máš nastavená na Běžné. E-mailem dostaneš jen důležitou aktivitu, třeba když někdo založí nové vlákno, předloží návrh nebo zveřejní závěr.
+      normal_message: E-mail dostaneš jen o důležitých událostech ve skupině "%{name}".
+      quiet: Neposílat e-maily o této skupině. Aktivita se zobrazí v přehledu.
+      quiet_aria_description: Oznámení pro tuto skupinu máš nastavená na Tiché. O aktivitě v této skupině nebudeš dostávat e-maily. Aktivita skupiny se zobrazí v přehledu.
+      quiet_message: O aktivitě ve skupině "%{name}" ti nebudou chodit e-maily.
+      mute: Skrýt tuto skupinu z přehledu a posílat oznámení jen při {'@'}zmínce.
+      mute_aria_description: Oznámení pro tuto skupinu máš ztlumená. E-maily ti přijdou jen při zmínce a aktivita skupiny se nezobrazí v přehledu.
+      mute_message: Skupina "%{name}" byla odebrána z tvého přehledu.
+    privacy:
+      private: 'Soukromí: Tuto skupinu vidí jen členové'
+      parent_members: 'Soukromí: Tuto skupinu vidí členové skupin %{parentGroupName} a %{groupName}'
+      public: 'Soukromí: Tato skupina je viditelná na webu'
+      aria_label: 'Soukromí skupiny: %{privacy}'
+  export_data_modal:
+    title: Jak chceš svá data použít?
+    as_csv: Otevřít v tabulkovém editoru
+    as_html: Otevřít v prohlížeči
+    as_json: Hostovat tuto skupinu na vlastním serveru
+  description_card:
+    title: Popis skupiny
+    placeholder: Správci skupiny tu mohou popsat její účel, aby všichni věděli, proč tu jsou.
+    messages:
+      description_updated: Popis aktualizován
+  leave_group_form:
+    aria_label: Opustit skupinu
+    title: Opustit skupinu
+    question: Opravdu chceš opustit tuto skupinu?
+    submit: Ano, opustit tuto skupinu
+  archive_group_form:
+    aria_label: Deaktivovat skupinu
+    title: Deaktivovat skupinu
+    question: Opravdu chceš deaktivovat tuto skupinu?
+    submit: Ano, deaktivovat tuto skupinu
+  group_form:
+    share_this_url_with_people_who_want_to_join: Sdílej tuto URL s lidmi, kteří se chtějí přidat
+    request_to_join_prompt: Pokyny k žádosti o členství
+    default_request_to_join_prompt: Děkujeme za zájem o naši skupinu. Představ se prosím a vysvětli, proč se chceš přidat.
+    thread_defaults_help: Výchozí nastavení nových vláken
+    click_to_change_image: Kliknutím změň úvodní obrázek (4x1) nebo logo (1x1)
+    upload_background: nahrát pozadí
+    remove_background: odebrat pozadí
+    upload_logo: nahrát logo
+    remove_logo: odebrat logo
+    permissions_explaination: |
+      Ve skupině jsou dvě úrovně členství: správce a člen.
+      Správci mohou měnit nastavení skupiny, jmenovat další správce a provádět všechny níže uvedené akce.
+    aria_label: Formulář skupiny
+    parent_group: Nadřazená skupina
+    new_organisation: Nová organizace
+    new_group: Nová skupina
+    new_subgroup: Nová podskupina
+    new_group_explainer: Vytvoř novou skupinu na Loomiu pro svou organizaci.
+    new_subgroup_explainer: Podskupina je soukromý prostor pro tým nebo výbor v rámci organizace.
+    start_group_heading: Založit skupinu
+    upgrade_for_subgroups: 'Pro vytvoření podskupiny prosím <a class="text-decoration-underline" style="color: inherit" href="/upgrade" target="_blank">přejdi na vyšší předplatné</a>'
+    start_subgroup_heading: Založit podskupinu
+    edit_group_heading: Upravit nastavení skupiny
+    edit_subgroup_heading: Upravit nastavení podskupiny
+    group_settings: Nastavení skupiny
+    subgroup_settings: Nastavení podskupiny
+    group_name: Název skupiny
+    subgroup_name: Název podskupiny
+    organization_name: Název organizace
+    handle: Identifikátor
+    group_handle_placeholder: 'Pro URL a e-mail skupiny: %{host}/%{handle}, %{handle}{''@''}%{host}'
+    group_handle_hint_new: URL a e-mail tvé skupiny budou %{host}/%{handle} a %{handle}{'@'}%{host}
+    handle_changed_hint: Původní URL a e-mailová adresa budou přesměrovány na novou adresu.
+    start_organization_heading: Nová organizace
+    edit_organization_heading: Upravit nastavení organizace
+    group_name_placeholder: Jak se tvá skupina jmenuje?
+    subgroup_name_placeholder: Např. Výbor
+    organization_name_placeholder: Jak se tvá organizace jmenuje?
+    description: Popis
+    description_placeholder: Popiš účel skupiny, aby její členové věděli, proč tu jsou.
+    new_description_placeholder: Čemu se tvá organizace věnuje? O čem potřebujete společně rozhodovat?
+    secret_by_default: Tvá skupina bude přístupná jen těm, kdo dostanou pozvánku. Později to můžeš změnit.
+    privacy_statement:
+      public_on_web: Název, popis a přílohy kontextu skupiny budou veřejně viditelné
+      private_to_group: Název a popis uvidí jen členové.
+      private_to_parent_members: Název a popis uvidí členové skupiny %{parent}
+    privacy: Soukromí
+    list_in_the_groups_directory: Uvést v seznamu skupin?
+    list_in_directory_yes: Ano · zobrazit tuto skupinu na stránce „Najít skupinu“
+    list_in_directory_no: Ne · k nalezení skupiny je potřeba pozvánka nebo odkaz
+    group_privacy_is_open_description: Název skupiny, popis, diskuse, ankety a soubory jsou veřejné. Seznam členů je soukromý.
+    group_privacy_is_closed_description: Název a popis skupiny jsou veřejné. Diskuse, ankety, seznam členů a soubory jsou soukromé.
+    group_privacy_is_closed_public_threads_description: Není v seznamu. Kdokoli s odkazem může požádat o přijetí. Vlákna mohou být veřejná nebo soukromá.
+    group_privacy_is_secret_description: Vše je soukromé.
+    confirm_change_to_secret: Pokud budeš pokračovat, všechna vlákna v této skupině a jejích podskupinách budou soukromá.
+    confirm_change_to_secret_subgroup: Pokud budeš pokračovat, všechna vlákna budou soukromá.
+    confirm_change_to_public: Pokud budeš pokračovat, všechna vlákna v této skupině budou veřejná na webu.
+    confirm_change_to_private_discussions_only: Pokud budeš pokračovat, všechna veřejná vlákna v této skupině budou soukromá.
+    profile: Profil
+    subgroup_name_and_content_are_public: Kdokoli může tuto podskupinu najít a číst její vlákna
+    subgroup_name_is_public_and_threads_are_private: Tuto podskupinu může najít kdokoli; její vlákna jsou soukromá
+    subgroup_is_visible_to_parent_members: Členové skupiny %{parent} mohou tuto podskupinu najít; její vlákna jsou soukromá
+    subgroup_privacy_is_open_description: Tuto podskupinu může najít kdokoli a požádat o přijetí. Všechna vlákna jsou veřejná.
+    subgroup_privacy_is_closed_description: Tuto podskupinu může najít kdokoli a požádat o přijetí. Všechna vlákna jsou soukromá.
+    subgroup_privacy_is_closed_public_threads_description: Tuto podskupinu může najít kdokoli a požádat o přijetí. Vlákna mohou být veřejná nebo soukromá.
+    subgroup_privacy_is_closed_secret_parent_description: Členové skupiny %{parent} mohou tuto podskupinu najít a požádat o přijetí. Všechna vlákna jsou soukromá.
+    subgroup_privacy_is_secret_description: Tuto podskupinu vidí jen pozvaní členové.
+    advanced_settings: Pokročilá nastavení
+    how_do_people_join: Jak se lidé přidávají?
+    join_without_approval: Přidání bez schválení
+    request_to_join: Žádost o přijetí
+    invitation_only: Jen na pozvání
+    permissions: Oprávnění
+    thread_privacy: Soukromí vláken
+    public_threads: Jen veřejná vlákna
+    public_discussions_subgroup: Diskuse vidí každý ve skupině %{parentGroupName}
+    public_or_private_threads: Povolit veřejná i soukromá vlákna
+    private_threads: Diskuse vidí jen členové
+    allow_public_threads: Povolit veřejná vlákna v této skupině.
+    parent_group_members_can_see_private_threads: Členové nadřazené skupiny vidí soukromá vlákna
+    parent_group_members_can_see_private_threads_help: Povolit členům skupiny %{parent} prohlížet vlákna a ankety v této skupině, ale ne se jich účastnit
+    members_can_announce: Členové mohou upozornit všechny ve skupině
+    members_can_announce_help: Povolit členům upozornit všechny ve skupině na vlákno nebo anketu
+    members_can_add_members: Členové mohou zvát členy
+    members_can_add_members_help: Povolit členům zvát lidi do této skupiny
+    members_can_add_guests: Členové mohou zvát hosty
+    members_can_add_guests_help: Povolit členům zvát hosty do vláken nebo anket v této skupině
+    members_can_create_subgroups: Členové mohou vytvářet podskupiny
+    members_can_create_subgroups_help: Povolit členům vytvářet nové podskupiny a stát se jejich správci
+    members_can_edit_discussions: Členové mohou spravovat vlákna a komentáře
+    members_can_edit_discussions_help: Povolit členům upravovat, přesouvat, připínat, označovat štítky nebo uzavírat vlákna
+    members_can_edit_comments: Členové mohou upravovat své komentáře
+    members_can_edit_comments_help: Povolit členům kdykoli upravovat své komentáře
+    members_can_delete_comments: Členové mohou mazat své komentáře
+    members_can_delete_comments_help: Povolit členům mazat své komentáře z vláken
+    members_can_start_discussions: Členové mohou zakládat nová vlákna
+    members_can_start_discussions_help: Povolit členům zakládat nová vlákna ve skupině
+    members_can_raise_motions: Členové mohou zakládat ankety
+    members_can_raise_motions_help: Povolit členům zakládat ankety a návrhy v diskusích nebo ve skupině
+    members_can_create_templates: Členové mohou vytvářet šablony
+    members_can_create_discussion_and_poll_templates_help: Povolit členům vytvářet šablony diskusí a anket
+    members_can_start_discussions_v2: Členové mohou zahajovat nové diskuse
+    members_can_start_discussions_help_v2: Povolit členům zahajovat nové diskuse ve skupině
+    non_members_can_start_discussions: Nečlenové mohou zahajovat diskuse
+    non_members_can_start_discussions_help: Povolit nečlenům zahájit diskusi z některé ze šablon této skupiny
+    members_can_edit_discussions_v2: Členové mohou spravovat diskuse a komentáře
+    members_can_edit_discussions_help_v2: Povolit členům upravovat, přesouvat, připínat, označovat štítky nebo uzavírat jakoukoli diskusi či komentář ve skupině
+    members_can_create_tags: Členové mohou vytvářet štítky
+    members_can_create_tags_help: Povolit členům vytvářet nové štítky při označování vláken a anket
+    admins_can_edit_user_content: Správci mohou upravovat komentáře členů
+    admins_can_edit_user_content_help: Povolit správcům upravovat obsah napsaný členy
+    submit_start_group: Založit skupinu
+    submit_start_subgroup: Založit podskupinu
+    submit_update: Aktualizovat nastavení
+    messages:
+      group_created: Skupina založena
+      group_updated: Skupina aktualizována
+      logo_removed: Logo odstraněno
+      cover_photo_removed: Úvodní fotka odstraněna
+  group_export_modal:
+    title: Exportovat data skupiny
+    body: |
+      <p>
+        Kopii dat své skupiny si můžeš kdykoli stáhnout.
+        <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Zjistit více.</a>
+      </p>
+      <p>
+        Export trvá několik minut podle velikosti skupiny.
+        Až bude připravený, dostaneš e-mail s odkazem ke stažení souboru.
+      </p>
+    submit: Spustit export
+    flash: Export dat skupiny spuštěn
+  membership_requests_card:
+    heading: Žádosti o členství
+    manage_requests: Spravovat žádosti
+    manage_requests_with_count: Spravovat žádosti (%{count})
+  membership_requests_page:
+    heading: Žádosti o členství
+    approve: Schválit
+    decline: Zamítnout
+    decline_request: Zamítnout žádost o členství
+    decline_reason: Důvod zamítnutí
+    decline_help: Zamítnutím se odešle tvůj důvod žadateli e-mailem. Žádost lze podat znovu. Ignorováním se žádost uzavře bez upozornění žadatele.
+    ignore: Ignorovat
+    no_pending_requests: Tato skupina teď nemá žádné nevyřízené žádosti o členství.
+    no_previous_requests: Tato skupina teď nemá žádné předchozí žádosti o členství.
+    previous_requests: Předchozí žádosti
+    previous_request_response: "%{response} – %{responder} "
+    messages:
+      request_approved_success: Žádost o členství schválena
+      request_declined_success: Žádost o členství zamítnuta
+      request_ignored_success: Žádost o členství ignorována
+  invitation_form:
+    group_url: URL skupiny
+    reusable_invitation_link: Opakovaně použitelný odkaz s pozvánkou
+    error: Chyba při kopírování do schránky
+    aria_label: Formulář pozvánky
+    invite_people: Pozvat lidi
+    invite_guests: Pozvat hosty
+    notify_people: Upozornit lidi
+    invite_people_to_group: Pozvat do %{name}
+    group: Skupina
+    group_placeholder: Vyber skupinu
+    shareable_link: Odkaz ke sdílení
+    share_group: Sdílej svou skupinu
+    copy_link: Kopírovat
+    copy_to_clipboard: Kopírovat do schránky
+    email_addresses: E-mailové adresy
+    already_chatting_somewhere: Už si někde píšete?
+    to_stop_people_reset_the_link: Pokud chceš lidem zabránit v připojení přes tento odkaz, klikni na "Obnovit odkaz". Stávající odkaz přestane fungovat a vytvoří se nový.
+    try_the_shareable_link_instead: Zkus místo toho použít odkaz ke sdílení.
+    enter_emails_of_people_to_invite: Zadej e-mailové adresy lidí, které chceš pozvat do skupiny. Pokud máš seznam, stačí je zkopírovat a vložit všechny najednou.
+    email_addresses_placeholder: např. helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
+    secret_group_url_explanation: Toto je adresa tvé skupiny. Skupinu uvidí jen pozvaní členové.
+    shareable_invitation_explanation: Kdokoli s tímto odkazem se může ihned připojit ke tvé skupině.
+    invite_link: Odkaz s pozvánkou
+    include_intro_message: Přidat úvodní zprávu
+    shareable_invitation_message_label: Zpráva ke zkopírování do e-mailu nebo chatu
+    members_used: "%{used} z %{max} členů"
+    shareable_invitation_message: |-
+      Na %{site_name} je teď naše skupina %{groupName}, kde můžeme společně diskutovat a rozhodovat. Připoj se přes tento odkaz:
+      %{link}
+    trial_shareable_invitation_message: |-
+      Pro skupinu %{groupName} teď běží zkušební verze %{site_name}. Pomáhá skupinám společně rozhodovat a průběžně o tom vést záznam. Připoj se tady:
+      %{link}
+    trial_shareable_link_note: Zkopíruj odkaz s pozvánkou a pošli ho e-mailem nebo v chatu lidem, které chceš pozvat do skupiny. Pro posílání e-mailových pozvánek <a href="%{upgradeUrl}">přejdi na vyšší tarif</a>.
+    shareable_link_to_join_group: Odkaz ke sdílení pro připojení ke skupině
+    shareable_link_reset: Odkaz ke sdílení byl obnoven. Předchozí odkaz už nebude fungovat.
+    reset_the_link: Obnovit odkaz
+    email_explanation: Nebo níže zadej e-mailové adresy a pošli pozvánky e-mailem.
+    add_custom_message: 'Dej pozvánce osobní tón, '
+    add_custom_message_link: přidej vlastní zprávu.
+    custom_message: Vlastní zpráva
+    custom_message_placeholder: Zadej osobní zprávu, která se připojí k pozvánce.
+    add_members: Přidat členy
+    from_parent_group: ze skupiny %{name}.
+    send: Odeslat
+    done: Hotovo
+    messages:
+      invitation_sent: Pozvánka odeslána.
+      invitations_sent: 'Odeslané pozvánky: %{count}.'
+      no_invitations: Něco se nepovedlo. Ověř, že je e-mailová adresa správná, a zkus to znovu.
+      max_invitations: Pokud chceš poslat více než 100 pozvánek, použij týmový odkaz.
+  memberships_page:
+    members: Členové
+    name_label: Jméno
+    coordinator_label: Správce
+    remove_member_label: Odebrat
+    fragment_placeholder: Filtrovat podle jména nebo uživatelského jména...
+    only_one_admin: Tato skupina má jen jednoho správce. Doporučujeme přidělit roli správce alespoň jednomu dalšímu členovi.
+    messages:
+      remove_member_success: "%{name}: členství odebráno"
+      make_admin_success: "%{name} má nyní roli správce"
+      remove_admin_success: "%{name} už nemá roli správce"
+    remove_admin_from_self:
+      question: Opravdu už nechceš mít roli správce?
+  membership_remove_modal:
+    invitation:
+      title: Zrušit pozvánku
+      message: Opravdu chceš zrušit pozvánku pro %{name}?
+      flash: Pozvánka zrušena
+      submit: Zrušit pozvánku
+    membership:
+      title: Odebrat člena
+      message: Opravdu chceš odebrat %{name}?
+      impact_for_subgroup: Tím zrušíš přístup do podskupiny (včetně vláken a anket), ale členství v nadřazené skupině zůstane.
+      impact_for_group: Tím zrušíš přístup do skupiny (včetně vláken a anket) i všech jejích podskupin.
+      flash: Členství odebráno
+      submit: Odebrat člena
+  memberships_panel:
+    add_coordinator: Přidělit roli správce
+    remove_coordinator: Odebrat roli správce
+  membership_form:
+    modal_title:
+      group: Nastavit označení
+    title_helptext:
+      group: Toto označení se ve skupině zobrazí vedle jména %{name}. Pomůže ostatním poznat roli této osoby.
+    title_label: označení
+    title_placeholder: Např. 'Správce' nebo 'Facilitátor'
+    updated: Označení člena aktualizováno
+    weight_label: Váha hlasu
+  user_name_modal:
+    user_name_updated: Uživatelské jméno aktualizováno
+    set_user_name: Nastavit uživatelské jméno
+  user_page:
+    contact_user: Kontaktovat %{name}
+    activity: Aktivita
+    activity_count: Žádná nedávná aktivita | 1 nedávná položka | %{count} nedávných položek
+    recent_activity: Nedávná aktivita
+    no_recent_activity: Žádná nedávná aktivita
+    direct_threads: Přímá vlákna
+    direct_threads_subtitle: Soukromá vlákna
+    threads_subtitle: Diskuse a přímá vlákna
+    threads_count: Žádná vlákna | 1 vlákno | %{count} vláken
+    no_threads: Žádná vlákna k zobrazení.
+    no_matching_threads: Těmto filtrům neodpovídají žádná vlákna.
+    no_direct_threads_with_user: Zatím žádná přímá vlákna s %{name}.
+    polls_subtitle: Ankety a návrhy
+    polls_count: Žádné ankety | 1 anketa | %{count} anket
+    groups_count: Žádné skupiny | 1 skupina | %{count} skupin
+    no_groups: Žádné skupiny k zobrazení.
+    location_field: 'Místo: %{value}'
+    locale_field: 'Jazyk: %{value}'
+    online_field: 'Online: %{value}'
+    invited: 'Pozvání: %{value}'
+    message_user: Napsat %{name}
+  contact_request_form:
+    modal_title: Poslat e-mail %{name}
+    message_placeholder: Představ se a napiš, proč chceš navázat kontakt.
+    helptext: "%{name} dostane e-mailem tvé jméno, e-mailovou adresu a zprávu"
+    email_sent: E-mail odeslán %{name}
+  profile_page:
+    translate_content_automatically: Automaticky překládat obsah do mého jazyka
+    autodetect_time_zone: Automaticky zjistit časové pásmo
+    account_is_bot: Toto je účet bota
+    bot_account_warning: Účty botů nebudou zvány k hlasování v anketách ani k účasti v diskusích
+    incomplete_profile: Neúplný profil
+    set_your_profile_picture: Nastav si profilový obrázek
+    messages:
+      updated: Profil aktualizován
+      picture_changed: Profilový obrázek aktualizován
+      password_changed: Heslo aktualizováno
+      deactivated: Účet deaktivován
+    deactivated_user: Deaktivovaný uživatel
+    deleted_account: Smazaný účet
+    date_time_pref_label: Formát data a času
+    merge_accounts: Sloučit účty
+    change_picture_link: Změnit obrázek
+    change_password_link: Obnovit heslo
+    delete_account: Trvale smazat účet
+    delete_user_link: Smazat účet
+    profile: Profil
+    edit_profile: Upravit profil
+    picture_label: Obrázek
+    name_label: Jméno
+    username_label: Uživatelské jméno
+    username_helptext: Jen malá písmena a číslice, nejvýše 30 znaků
+    email_label: E-mail
+    short_bio_label: Představení
+    locale_label: Jazyk
+    short_bio_placeholder: Představ se, uveď své odborné znalosti, zájmy a organizace, ke kterým patříš
+    locale_placeholder: Vyber si jazyk
+    translations_are_made_by_machine: Překlady jsou strojové. Pokud je některé slovo chybné nebo nejasné, napiš na %{email} a opravíme ho.
+    location_label: Místo
+    location_placeholder: Kde působíš?
+    update_profile: Aktualizovat profil
+    deactivate_account: Deaktivovat účet
+    deactivate_account_subtitle: Zastav zasílání e-mailů a zruš členství. Zachovej svůj profil, aby to neovlivnilo dřívější diskuse a rozhodnutí.
+    delete_account_subtitle: Úplně smaž svůj účet a odstraň své jméno z dřívějších diskusí a rozhodnutí.
+    updated_on_sign_in: Údaj poskytuje prohlížeč a aktualizuje se při přihlášení
+  text_editor:
+    x_of_y_characters: "%{x} / %{y} znaků"
+    select_text_to_link: Vyber text odkazu a zkus to znovu
+    insert_link: Vložit odkaz
+    insert_embedded_url: Vložit video
+  change_picture_form:
+    aria_label: Formulář profilové fotky
+    title: Nastavit profilovou fotku
+    use_initials: Použít iniciály
+    use_gravatar: Použít Gravatar
+    use_uploaded: Nahrát novou fotku
+    existing_upload: Dříve nahraná fotka
+    use_provider: Použít fotku ze služby %{provider}
+  change_password_form:
+    set_password_title: Nastav si heslo
+    set_password_helptext: Zadej heslo - alespoň 8 znaků
+    set_password: Nastavit heslo
+    password_changed: Tvé heslo bylo aktualizováno
+  passkey_settings:
+    title: Přístupové klíče
+    helptext: Přístupové klíče ti umožní přihlásit se pomocí zařízení bez zadávání e-mailu nebo hesla
+    none: Zatím nemáš žádný přístupový klíč
+    name: Název přístupového klíče
+    name_placeholder: Například Pracovní notebook
+    add: Přidat přístupový klíč
+    added: Přístupový klíč přidán
+    created_at: Přidáno %{date}
+    remove_named: Odebrat %{name}
+    remove_confirm: Odebrat přístupový klíč %{name}?
+    removed: Přístupový klíč odebrán
+    remove_failed: Přístupový klíč se nepodařilo odebrat
+  set_password_prompt:
+    title: Nastavit heslo?
+    helptext: Příště se můžeš přihlásit heslem místo čekání na odkaz v e-mailu.
+    no_thanks: Ne, díky
+  credential_prompt:
+    title: Přidej další způsob přihlášení
+    helptext: Přidej přístupový klíč nebo nastav heslo pro přihlášení bez čekání na kód v e-mailu
+    passkey_description: Přístupový klíč umožňuje rychlé přihlášení otiskem prstu, obličejem nebo zámkem obrazovky tvého zařízení
+    add_passkey: Přidat přístupový klíč
+    set_password: Nastavit heslo
+    set_new_password: Nastavit nové heslo
+    not_now: Teď ne
+  account_completion:
+    complete_your_account: Dokonči svůj účet
+    continue: Pokračovat
+  deactivation_modal:
+    introduction: 'Když smažeš svůj účet:'
+    deactivate_introduction: 'Když deaktivuješ svůj účet:'
+    you_will_be_deactivated: Tvůj uživatelský účet bude označen jako deaktivovaný. Tvá e-mailová adresa a osobní údaje zůstanou zachovány. Účet můžeš později znovu aktivovat.
+    name_not_removed: Tvé komentáře, hlasy, návrhy a diskuse zůstanou zachovány, aby se neměnily historické záznamy.
+    you_will_be_deleted: Tvůj uživatelský účet včetně jména, e-mailové adresy, profilové fotky a dalších osobních údajů bude smazán z našich systémů.
+    name_removed: Tvé komentáře, hlasy, návrhy a diskuse zůstanou zachovány, ale tvé jméno a profil z nich budou odstraněny.
+    no_longer_group_member: Tvé členství ve všech skupinách skončí.
+    no_emails: Už nebudeš dostávat oznámení e-mailem.
+    submit_delete: Smazat můj účet teď
+    submit_deactivate: Deaktivovat můj účet teď
+  email_settings_page:
+    monday: Pondělí
+    tuesday: Úterý
+    wednesday: Středa
+    thursday: Čtvrtek
+    friday: Pátek
+    saturday: Sobota
+    sunday: Neděle
+    every_day: Každý den
+    every_second_day: Obden
+    never: Nikdy
+    header: Nastavení oznámení
+    group_notifications: Oznámení ze skupin
+    group_notifications_description: Změň rozsah a způsob doručování oznámení ze svých skupin
+    choose_email_and_push_updates: Zvol zvlášť nastavení pro e-mail a mobil
+    send_email: Posílat e-mail
+    account_deactivated: Tvůj účet je deaktivovaný. Už nikdy nebudeš dostávat žádné e-maily.
+    deactivate_header: Navždy zastavit všechny e-maily
+    deactivate_description: Pokud už od nás nikdy nechceš dostat žádný e-mail, můžeš svůj účet deaktivovat.
+    email_newsletter: Zpravodaj Loomio
+    email_catch_up_day: Souhrnný e-mail
+    daily_summary_description: Vyber, kdy chceš dostávat souhrnný e-mail. Obsahuje všechny nové aktivity, které ti unikly. Pomůže ti udržet si přehled, pokud Loomio nepoužíváš pravidelně.
+    digest_email: Souhrnný e-mail
+    digest_email_description: Vyber, kdy chceš dostávat souhrn nezobrazených oznámení a nepřečtených aktivit
+    catch_up_email: Souhrnný e-mail
+    catch_up_email_description: Vyber, kdy chceš dostávat souhrn nezobrazených oznámení a nepřečtených aktivit
+    announcement_label: Sdělení
+    announcement_description: Dostaneš e-mail o veškerém obsahu, na který lidé ve tvých skupinách upozorní
+    mentioned_label: Zmínky a odpovědi
+    mentioned_description: Když tě někdo zmíní pomocí {'@'} v komentáři, dostaneš oznámení e-mailem
+    update_settings: Uložit změny
+    specific_groups: Nastavení jednotlivých skupin
+    default_settings:
+      loud_description: Když se přidáš k nové skupině, dostaneš e-mail <strong>při každé aktivitě</strong>.
+      normal_description: Když se přidáš k nové skupině, dostaneš e-mail o <strong>nových vláknech a návrzích</strong>.
+      quiet_description: Když se přidáš k nové skupině, <strong>nebudeš dostávat e-maily o aktivitě</strong>.
+    edit: Upravit
+    messages:
+      updated: Nastavení e-mailů aktualizováno
+    learn_more: Více o nastavení e-mailů...
+  thread_preview:
+    replies_count: 'Odpovědi: %{count}'
+    items_count: 'Položky: %{count}'
+    unread_count: 'Nepřečtené: %{count}'
+  dashboard_page:
+    dashboard: Přehled
+    polls_to_vote_on: Ankety k hlasování
+    polls_to_vote_on_count: Ankety k hlasování (%{count})
+    no_polls_to_vote_on: Nemáš žádné ankety k hlasování
+    recent_polls: Nedávné ankety
+    current_polls: Aktuální ankety
+    recent_discussions: Nedávné diskuse
+    recent_threads: Nedávná vlákna
+    no_groups:
+      show_all: Vítej. Zatím nejsi členem žádné skupiny.
+      show_muted: Nemáš žádná ztlumená vlákna, protože nejsi členem žádné skupiny.
+    no_threads:
+      show_all: Nemáš žádné nedávné diskuse.
+      show_proposals: Žádné návrhy teď nejsou aktivní.
+      show_muted: Nemáš žádná ztlumená vlákna.
+    view_recent: Zobrazit všechny nedávné diskuse?
+    mark_as_read: Označit jako přečtené
+    dismiss: Zavřít
+    discussion_marked_as_read: Diskuse označena jako přečtená
+    discussion_marked_as_unread: Diskuse označena jako nepřečtená
+    explain_mute:
+      title: Zatím nemáš žádná ztlumená vlákna.
+      explanation_html: |
+        Ztlumením můžeš skrýt nebo ztišit vlákna, která tě nezajímají.
+        Ztlumené vlákno neuvidíš v <strong>Nedávných</strong> ani <strong>Nepřečtených</strong> a nebudou ti chodit oznámení o aktivitě v něm, třeba o návrzích.
+        Oznámení dostaneš jen tehdy, když někdo <strong>{'@'}zmíní</strong> tvé jméno.
+      instructions: Vlákno ztlumíš tak, že na něj najedeš myší a klikneš na ikonu ztlumení.
+      see_muted_html: Ztlumená vlákna zobrazíš kliknutím na <strong>"Ztlumená"</strong>. Ztlumení zrušíš najetím myší a kliknutím na stejnou ikonu.
+    filtering:
+      filter_threads: Filtrovat vlákna
+      filter_threads_aria_label: Filtrovat vlákna
+      dropdown_heading: Filtrovat přehled
+      all: Nedávné diskuse
+      all_aria_label: Právě se zobrazují nedávná vlákna
+      all_description: Zobrazit nedávná vlákna
+      proposals: Návrhy
+      proposals_aria_label: Právě se zobrazují vlákna s aktivními návrhy
+      proposals_description: Zobrazit jen vlákna s aktivními návrhy
+      muted: Ztlumená vlákna
+      muted_aria_label: Právě se zobrazují ztlumená vlákna
+      muted_description: Zobrazit jen ztlumená vlákna
+    thread_preview:
+      you_voted: 'Tvůj hlas: %{position}'
+    threads_from:
+      group: Vlákna ze skupiny
+      pinned: Připnutá vlákna
+      proposals: Vlákna s aktivními rozhodnutími
+      starred: Vlákna s hvězdičkou
+      today: Dnes
+      yesterday: Včera
+      thisweek: Tento týden
+      thismonth: Tento měsíc
+      older: Starší než měsíc
+  threads_page:
+    no_direct_discussions: Nemáš žádné přímé diskuse
+    no_direct_discussions_title: Nemáš žádné přímé diskuse
+    no_direct_discussions_helptext: Přímé diskuse slouží ke kontaktování jiného uživatele přímo, aniž by diskuse patřila do skupiny.
+  inbox_page:
+    no_discussions: Hurá, všechny diskuse v doručené poště máš přečtené.
+    unread_threads: Nepřečtená vlákna
+    unread_discussions: Nepřečtené diskuse
+    view_more: Zobrazit více
+    recent_activity_notice: Zobrazují se jen vlákna s aktivitou za posledních 6 týdnů.
+    no_groups:
+      explanation: Nemáš žádné nepřečtené diskuse, protože nejsi členem žádné skupiny.
+      start: Začít
+      or: nebo
+      join_group: <a href="/explore">Připoj se</a> ke skupině a zobrazí se ti vlákna.
+  discussion:
+    invite_only: Jen na pozvání
+    direct: Přímé
+    max_threads_reached: |
+      <p>Ve skupině už je využito všech %{maxThreads} dostupných vláken.</p>
+      <p>Teď si <a href="%{upgradeUrl}" target="_blank">vyber tarif</a> a pokračuj ve spolupráci na Loomiu.</p>
+    subscription_canceled: |
+      <p>Tvé předplatné není aktivní.</p>
+      <p>Pokud chceš Loomio dál používat, <a href="%{upgradeUrl}" target="_blank">přejdi na vyšší tarif</a>.</p>
+    activity: Aktivita
+    activity_placeholder: Zatím žádná aktivita
+    load_previous: Načíst starší aktivitu
+    started_by: 'Zahájeno: <strong>%{name}</strong>'
+    pin:
+      pinned: Diskuse připnuta
+      unpinned: Diskuse odepnuta
+    volume:
+      mute_message: Diskuse ztlumena
+      unmute_message: Ztlumení diskuse zrušeno
+    locked:
+      unlocked: Vlákno odemčeno
+      locked: Vlákno zamčeno
+  discussion_last_seen_by:
+    title: Kdo si to přečetl
+    thread_engagement: Zapojení ve vlákně
+    no_one: Zatím si to nikdo nepřečetl
+    disabled_anonymous_polls: Historie zobrazení je vypnutá, protože vlákno obsahuje anonymní ankety
+  activity_card:
+    count_responses: "%{count} odpovědí"
+    event_pinned: Přidáno na časovou osu diskuse
+    event_unpinned: Odebráno z časové osy diskuse
+    beginning: Začátek
+    end: Konec
+    unread: Nepřečtené (%{count})
+    latest: Nejnovější
+    context: Kontext
+    chronological: Chronologicky
+    nested: Vnořeně
+    attachment_display:
+      aria_label: 'Přiložený soubor:'
+      image_alt: Přiložený obrázek
+    n_previous: Načíst %{count} předchozích odpovědí
+    n_more: Načíst %{count} odpovědí
+    add_comment: Přidat komentář
+    add_poll: Přidat anketu
+    add_outcome: Přidat závěr
+    comment: Komentovat
+    facilitate: Usnadnit spolupráci
+    start_decision: Zahájit rozhodování
+    start_a_vote: Zahájit hlasování
+  thread_group:
+    aria_label: Název skupiny
+  discussion_context:
+    current_poll_type_banner: Aktuální %{pollType}
+    seen_by_count: 'Zobrazeno: %{count}'
+    count_notified: 'Upozorněno: %{count}'
+    start_a_vote: Zahájit hlasování
+  pin_discussion_modal:
+    helptext: Připnuté diskuse se vždy zobrazují nahoře v seznamu diskusí skupiny.
+  thread_arrangement_form:
+    only_admins_can_add_attachments: Přílohy mohou přidávat jen správci
+    edit: Upravit rozložení
+    title: Rozložení vlákna
+    layout: Rozložení
+    for_everyone: Tím změníš rozložení všem, nejen sobě.
+    sorting: Nejstarší, nebo nejnovější nejdřív?
+    latest: Nejnovější
+    latest_description: Čti nejdřív nejnovější položky
+    earliest: Nejstarší
+    earliest_description: Přečti si starší komentáře před novějšími
+    replies: Jak zobrazovat odpovědi?
+    items: Jak zobrazovat položky
+    linear: Plochý seznam
+    nested: Vnořené
+    timeline: Časová osa
+    timeline_description: Položky v pořadí zveřejnění
+    threaded: Ve vláknech
+    threaded_description: Odpovědi seskupené pod tím, na co reagují
+    linear_description: Položky v časovém pořadí, jedna za druhou.
+    nested_once: Vnořit odpovědi - jen první úroveň
+    nested_once_description: Odsadit odpovědi pod původním komentářem
+    nested_twice: Dvě úrovně vnořených odpovědí
+    nested_twice_description: Odsadit odpovědi nejvýše dvakrát.
+    changing_nesting_is_slow: Zpracování změn vnoření může trvat pár minut.
+    allow_concurrent_polls: Povolit souběžné ankety
+    allow_multiple_polls: Povolit více anket současně
+    only_one_poll_at_a_time: Jen jedna anketa současně
+    allow_concurrent_polls_description: Povolit více otevřených anket současně
+    allow_comments: Povolit komentáře
+    allow_comments_description: Povolit účastníkům přidávat komentáře do tohoto vlákna
+    comment_length_max: Limit délky komentáře
+    comment_length_max_help: Pro téma bez limitu nech prázdné
+    comment_length_max_description: Podpoř stručné komentáře nastavením maximální délky
+    comment_length_max_hint: Maximální počet znaků v komentáři. Pro neomezenou délku nech prázdné.
+    allow_reactions: Povolit reakce
+    allow_reactions_description: Povolit účastníkům přidávat emoji reakce
+    topic_settings: Nastavení tématu
+    thread_settings: Nastavení vlákna
+  delete_discussion_form:
+    body: Opravdu chceš smazat toto vlákno?
+    body_with_deletion: Toto vlákno se ihned skryje a po %{days} dnech se trvale smaže.
+    body_reversible: Toto vlákno se ihned skryje. Jeho data se automaticky trvale nemažou a správce webu je může obnovit.
+    discussion_deleted: Diskuse smazána
+    deleted_after_grace_period: Vlákno odstraněno. Po %{days} dnech se trvale smaže
+    removed: Vlákno odstraněno. Jeho data se automaticky trvale nemažou a správce webu je může obnovit
+  move_discussion_form:
+    title: Přesunout diskusi do jiné skupiny
+    body: Cílová skupina
+    confirm: Přesunout diskusi
+    confirm_change_to_private: "%{groupName} je otevřená skupina. Pokud budeš pokračovat, tato diskuse bude veřejná."
+    move_thread_title: Přesunout vlákno
+    members_losing_access: 'Lidé, kteří by ztratili právo účastnit se: %{count}'
+    keep_members_as_guests: Ponechat tyto lidi jako hosty vlákna
+    guest_access_unavailable: Při tomto přesunu nelze povolit přístup hostům
+    access_preview_error: Nelze ověřit, kdo by ztratil právo účastnit se
+    destination: Cíl
+    direct_thread: Přímé vlákno
+    direct_thread_hint: Všem dosavadním účastníkům zůstane přístup. Ty a autor vlákna budete správci vlákna.
+    direct_thread_anonymous_poll: Vlákna s anonymními anketami nelze převést na přímá vlákna, protože by to mohlo odhalit, kdo hlasoval
+    messages:
+      success: Diskuse přesunuta do %{name}
+  delete_comment_dialog:
+    title: Smazat komentář
+    question: Tímto se komentář trvale smaže. Pokud budeš pokračovat, nepůjde ho obnovit.
+  contact_message_form:
+    alt_title: Kontaktovat podporu Loomio
+    need_message: Napiš prosím zprávu, ať ti můžeme pomoct :-)
+    respond_asap: Napiš týmu Loomio a odpovíme, jakmile to půjde.
+    happy_to_help_with: Rádi zodpovíme dotazy k nákupu, pomůžeme s používáním a přijmeme návrhy funkcí i hlášení chyb nebo potíží.
+    title: Ahoj! Jak ti můžeme pomoct?
+    contact_us_email: 'Můžeš nám také napsat e-mail: <a href="mailto:%{email}">%{email}</a>'
+    contact_us: Napiš nám
+    name_label: Tvoje jméno
+    name_placeholder: Zadej svoje jméno...
+    subject_label: Předmět
+    subject_placeholder: 'Např.: Potíže s přihlášením nebo návrh funkce'
+    email_label: Tvůj e-mail
+    email_placeholder: Zadej svůj e-mail...
+    message_label: Tvoje zpráva
+    message_placeholder: Pokud žádáš o pomoc, uveď prosím co nejvíc informací.
+    send_message: Odeslat zprávu
+    new_contact_message: Díky, že se ozýváš; brzy ti odpovíme
+    consent_message: |
+      Kontaktováním souhlasíš s tím, že naši pracovníci mohou podle potřeby přistupovat k tvému účtu. <br />
+      Náš tým podpory mluví anglicky a v případě potřeby tvou zprávu přeloží pomocí Překladače Google. <br />
+      Snažíme se odpovědět na všechny zprávy do 24 hodin.
+    success: Díky za zprávu, %{name}. Brzy se ti ozveme.
+    success_via_email: Díky za zprávu, %{name}. Odpovíme ti e-mailem do 24 hodin.
+  explore_page:
+    header: Prozkoumat skupiny
+    search_placeholder: Hledat veřejné skupiny
+    single_search_result: 1 veřejná skupina odpovídající <strong>%{searchTerm}:</strong>
+    multiple_search_results: Veřejné skupiny odpovídající <strong>%{searchTerm}:</strong> %{resultCount}
+    no_results_found: "<strong>Nemůžeš najít hledanou skupinu?</strong> Pokud je skupina nastavená jako „tajná“, nezobrazí se tu."
+    order_by: Řadit podle
+    most_members: Nejvíc členů
+    least_members: Nejméně členů
+    newest: Nejnovější
+    oldest: Nejstarší
+  global:
+    messages:
+      app_update: Vyšla nová verze Loomia. Obnov prosím stránku.
+      reload: Obnovit
+  poll_receipts_page:
+    no_receipts: Tato anonymní anketa byla uzavřena ještě před zavedením funkce ověření, proto ji nelze ověřit.
+    participation_records_explanation: Zde vidíš, kdo měl právo hlasovat a zda hlasoval. Není tu vidět, jak kdo hlasoval.
+    participation_status_requires_min_votes: Zde vidíš, kdo měl právo hlasovat. Zda jednotliví lidé hlasovali, se zobrazí až po odevzdání alespoň %{count} hlasů.
+    see_votes_if_quorum_reached: Pokud je anketa uzavřená a bylo dosaženo kvóra, uvidíš, kdo hlasoval
+    voter_name: Jméno
+    voter_email: E-mail
+    email_addresses_only_for_group_admins: E-mailové adresy vidí jen správci skupiny
+    vote_cast: Hlas odevzdán
+    voted: Hlasovali
+    not_voted: Nehlasovali
+    member_since: Členství od
+    invited_by: Pozvání od
+    invited_on: Datum pozvání
+  decision_tools_card:
+    choose_type: Vybrat typ ankety
+    title: Usnadnit rozhodování
+    recommended: Doporučené
+    question_title: Kolo otázek
+    advice_title: Rada
+    consent_title: Souhlas
+    consensus_title: Konsenzus
+    proposal_title: Návrh
+    count_title: Přihlášení
+    check_title: Průzkum postojů
+    poll_title: Anketa
+    meeting: Schůzka
+    score_title: Bodování
+    dot_vote_title: Rozdělení bodů
+    meeting_title: Výběr termínu
+    ranked_choice_title: Seřazení možností
+    stv_title: Volby STV
+    majority_title: Většina
+    gradients_of_agreement_title: Stupně souhlasu
+  poll_option_form:
+    thumb_up: Palec nahoru
+    thumb_down: Palec dolů
+    thumb_sideways: Palec do strany
+    hand_up: Zvednutá ruka
+    edit_option: Upravit možnost
+    option_name: Název možnosti
+    option_name_hint: Krátký název této možnosti
+    option_name_validation: Název nech raději krátký a podrobnosti uveď do pole 'Význam'
+    icon: Ikona
+    meaning: Význam
+    please_select_an_icon: Vyber prosím ikonu
+    meaning_hint: Věta či dvě vysvětlující, co volba této možnosti znamená. Nepovinné
+    prompt: Otázka k důvodu
+    prompt_hint: Otázka, která hlasující vybídne ke sdílení důvodů nebo přehodnocení postoje. Nepovinné
+    of: z
+    at_least: Alespoň
+    no_more_than: Nejvýše
+    vote_share_requirement: Požadovaný podíl hlasů
+    for_the_proposal_to_pass: Aby návrh prošel, musí tato možnost získat…
+    for_the_poll_to_be_valid: Pro platnost hlasování typu %{poll_type} musí tato možnost získat…
+    votes_cast: Odevzdané hlasy
+    points_cast: Rozdělené body
+    eligible_voters: Oprávnění hlasující
+    eligible_vote_weight: Váha hlasů oprávněných hlasujících
+    vote_weight_cast: Váha odevzdaných hlasů
+    name_gte_eligible_vote_weight: "%{name} potřebuje alespoň %{percent}% váhy hlasů oprávněných hlasujících"
+    name_lte_eligible_vote_weight: "%{name} nesmí překročit %{percent}% váhy hlasů oprávněných hlasujících"
+    name_gte_vote_weight_cast: "%{name} potřebuje alespoň %{percent}% váhy odevzdaných hlasů"
+    name_lte_vote_weight_cast: "%{name} nesmí překročit %{percent}% váhy odevzdaných hlasů"
+    total_assigned_vote_weight: Celková přidělená váha hlasů
+    weighted_votes_cast: Odevzdané vážené hlasy
+    name_gte_assigned_vote_weight: "%{name} potřebuje alespoň %{percent}% celkové přidělené váhy hlasů"
+    name_lte_assigned_vote_weight: "%{name} nesmí překročit %{percent}% celkové přidělené váhy hlasů"
+    name_gte_weighted_votes_cast: "%{name} potřebuje alespoň %{percent}% odevzdaných vážených hlasů"
+    name_lte_weighted_votes_cast: "%{name} nesmí překročit %{percent}% odevzdaných vážených hlasů"
+    gte_score_percent: Potřebuje alespoň %{percent}% odevzdaných hlasů
+    gte_voter_percent: Potřebuje alespoň %{percent}% oprávněných hlasujících
+    lte_score_percent: Nesmí překročit %{percent}% odevzdaných hlasů
+    lte_voter_percent: Nesmí překročit %{percent}% oprávněných hlasujících
+    name_gte_score_percent: "%{name} potřebuje alespoň %{percent}% odevzdaných hlasů"
+    name_gte_voter_percent: "%{name} potřebuje alespoň %{percent}% oprávněných hlasujících"
+    name_lte_score_percent: "%{name} nesmí překročit %{percent}% odevzdaných hlasů"
+    name_lte_voter_percent: "%{name} nesmí překročit %{percent}% oprávněných hlasujících"
+  poll_common:
+    weighted_votes: Vážené hlasy
+    weighted_points: Vážené body
+    pct_of_weighted_votes: "% vážených hlasů"
+    pct_of_eligible_vote_weight: "% váhy oprávněných hlasů"
+    pct_of_vote_weight_cast: "% váhy odevzdaných hlasů"
+    pct_of_assigned_vote_weight: "% přidělené váhy hlasů"
+    pct_of_weighted_points: "% vážených bodů"
+    weighted_mean: Vážený průměr
+    your_vote_is_requested: Žádáme tě o hlas
+    superseded: Nahrazeno
+    outdated: Zastaralé
+    need_help_with_templates: Potřebuješ pomoc s tvorbou vlastních šablon rozhodnutí?
+    categorize_poll_templates: Rozdělit šablony anket do kategorií
+    show_all_templates_in_one_list: Zobrazit všechny šablony v jednom seznamu
+    advice_process: Poradní proces
+    consent_process: Proces souhlasu
+    consensus_process: Proces konsenzu
+    question_round: Kolo otázek
+    edit_template: Upravit šablonu
+    proposal: Návrh
+    run_process: Spustit proces
+    proposal_templates: Šablony návrhů
+    custom: Vlastní
+    custom_process: Vlastní proces
+    custom_poll: Vlastní anketa
+    delete_poll: Smazat anketu
+    export_blt: Exportovat hlasovací lístky (BLT)
+    select_count_options: Vyber %{count} možností
+    select_minimum_to_maximum_options: Vyber %{minimum} až %{maximum} možností
+    write_your_response: Napiš svou odpověď
+    rank_at_least_one_candidate: Zařaď alespoň jednoho kandidáta
+    check_scores: Zkontroluj skóre
+    check_allocation: Zkontroluj rozdělení bodů
+    reduce_allocation_by_points: Sniž příděl o %{count} bod | Sniž příděl o %{count} bodů
+    custom_poll_types: Vlastní typy anket
+    hidden_poll_templates: Skryté šablony anket
+    these_are_templates: Toto jsou šablony návrhů a anket ve tvé skupině.
+    example_templates: Ukázkové šablony
+    example_poll_templates: Ukázkové šablony anket
+    browse_example_templates: Procházet ukázkové šablony
+    browse_example_templates_hint: Vytvoř novou šablonu ankety od začátku nebo použij ukázku jako základ.
+    browse_example_use_hint: Kliknutím na název šablony <b>spustíš anketu</b>.
+    browse_example_fork_hint: "<b>Klikni na ikonu rozvětvení</b> a vytvoř novou šablonu ankety s ukázkou jako základem."
+    browse_example_make_a_copy_hint: "<b>Klikni na ikonu kopírování</b> a vytvoř novou šablonu ankety s ukázkou jako základem"
+    browse_unsure_help: Nevíš, jak používat šablony anket?
+    all_templates_hidden: Všechny šablony jsou skryté
+    new_poll_template_title: Nová šablona ankety
+    new_template_from_blank: Nová prázdná šablona
+    new_template_from_blank_subtitle: Vytvoř novou šablonu pro postup používaný ve tvé organizaci
+    blank: Nová
+    blank_subtitle: Vytvoř novou šablonu ankety pro konkrétní postup
+    poll_template: Šablona ankety
+    poll_template_saved: Šablona ankety uložena
+    reuse_voting_options_and_settings: Šablony umožňují komukoli ve tvé skupině znovu použít možnosti hlasování, vysvětlení a nastavení. Před uložením zkontroluj ukázkový obsah a při spouštění nové ankety vyber šablonu
+    poll_templates: Šablony anket
+    start_a_poll: Spustit anketu
+    poll_types: Typy anket
+    new_proposal_template: Nová šablona návrhu
+    edit_proposal_template: Upravit šablonu návrhu
+    new_poll_template: Nová šablona ankety
+    edit_poll_template: Upravit šablonu ankety
+    new_poll_type: Nový typ ankety
+    edit_poll_type: Upravit typ ankety
+    new_custom_poll: Nová vlastní anketa
+    edit_custom_poll: Upravit vlastní anketu
+    create_a_custom_poll_type: Vytvoř nový typ ankety s vlastními pojmy a nastavením
+    create_a_custom_process: Vytvoř nový postup s vlastními pojmy a možnostmi
+    create_a_custom_poll: Vytvořit anketu s vlastním názvoslovím a nastavením
+    decision: Rozhodnutí
+    decision_templates: Šablony rozhodnutí
+    remove_your_vote: Odebrat hlas
+    remove_your_response: Odebrat odpověď
+    status: Stav
+    vote_now: Hlasovat teď
+    review_due: Termín revize
+    have_your_say: Vyjádři se
+    you_voted: Tvůj hlas je odevzdaný
+    your_response: Tvá odpověď
+    change_your_response: Upravit odpověď
+    please_vote: Hlasuj prosím
+    reason: Důvod
+    response: Odpověď
+    reason_placeholder: Stručně vysvětli důvod svého hlasu a pak klikni na 'Odevzdat hlas'
+    message: Zpráva
+    results: Výsledky
+    view_all_votes: Zobrazit všechny hlasy
+    view_votes: Zobrazit hlasy
+    current_results: Průběžné výsledky
+    responses: Odpovědi
+    close_poll_type: Uzavřít %{pollType}
+    close_early: Uzavřít předčasně
+    totals: Součty
+    participate: Zapojit se
+    vote: Hlasovat
+    votes: Hlasy
+    update_outcome: Upravit závěr
+    outcome: Závěr
+    outcomes: Závěry
+    statement: Prohlášení
+    change_your_stance: Upravit odpověď
+    load_more: Načíst další
+    details: Podrobnosti
+    participant_name: Tvé jméno
+    participant_email: E-mailová adresa
+    submit_vote: Odevzdat hlas
+    submit_response: Odeslat odpověď
+    update_vote: Upravit hlas
+    update_response: Upravit odpověď
+    share_poll: Sdílet anketu
+    share_proposal: Sdílet návrh
+    share_count: Sdílet kontrolu
+    start_poll: Zahájit rozhodování
+    publish_poll: Sdílet anketu
+    share_outcome: Sdílet závěr
+    post_outcome: Zveřejnit závěr
+    view_all: Zobrazit vše
+    save_changes: Uložit
+    change_vote: Změnit hlas
+    change_response: Změnit odpověď
+    max_score: Nejvyšší skóre
+    min_score: Nejnižší skóre
+    too_long: Příliš dlouhé
+    edit_warning: Úpravy doporučujeme jen pro drobné změny nebo opravy překlepů. Pro větší změny uzavři %{pollType} a zahaj nové hlasování.
+    no_voting: Jen pro diskusi, hlasování vypnuto
+  poll_common_attachment_form:
+    label: Přílohy
+  poll_common_add_option:
+    button:
+      add_option: Přidat další možnost
+    modal:
+      title: Přidat možnost
+    form:
+      add_options: Přidat možnosti
+      options_added: Nové možnosti přidány
+  poll_common_card:
+    show_results: Zobrazit výsledky
+    hide_results: Skrýt výsledky
+    do_not_hide_results: Neskrývat výsledky
+    until_vote: Do odevzdání hlasu
+    until_you_vote: Dokud nezahlasuješ
+    until_poll_type_closed: Do uzavření %{pollType}
+    until_voting_is_closed: Do uzavření hlasování
+    deleted: Tato anketa byla smazána
+  discussions_panel:
+    all: Vše
+    unread: Nepřečtené (%{count})
+    locked: Zamčené
+    unlocked: Odemčené
+    include_subgroups_mine: "%{name} a moje podskupiny"
+    include_subgroups_all: "%{name} a všechny podskupiny"
+    no_results_found: Žádné výsledky pro "%{search}"
+    no_threads_found_that_match_your_query_or_filters: Žádná vlákna neodpovídají tvému dotazu ani filtrům
+    no_threads_found_that_match_your_filters: Žádná vlákna neodpovídají tvým filtrům
+    welcome_to_your_new_group: Vítej ve své nové skupině na Loomiu
+    lets_start_a_discussion: Začněme diskusi. Pokračuj kliknutím na „Nová diskuse“.
+    new_discussion: Nová diskuse
+    new_thread: Nové vlákno
+  members_panel:
+    edit_vote_weights: Upravit váhy hlasů
+    vote_weights_are_defaults: Tyto výchozí váhy hlasů platí pro nové hlasy. Změny zde neovlivní váhy již přidělených hlasů.
+    email_rejected: E-mail odmítnut
+    email_rejected_meaning: E-mail odeslaný na tuto adresu se vrátil nebo byl označen jako spam. Na tuto adresu se už nebudou posílat další e-maily.
+    bot: Bot
+    no_results: Žádní členové nenalezeni
+    everyone: Všichni
+    all: Všichni
+    sort: Seřadit
+    order_label: Pořadí
+    order_by_name: Jméno
+    order_by_created: Nejstarší
+    show_users_in_subgroups: Zobrazit i uživatele v podskupinách
+    order_by_created_desc: Nejnovější
+    order_by_admin_desc: Správci
+    delegates: Delegáti
+    loaded_of_total: "%{loaded} z %{total}"
+    topics_loaded_of_total: "%{loaded} z %{total}"
+    view_requests: Zobrazit žádosti
+    header_name: Jméno
+    header_username: Uživatelské jméno
+    header_role: Role
+    header_invited_by: Pozvánka od
+    header_invited: Datum pozvání
+    header_actions: Akce
+    directory: Seznam členů
+    invitations: Pozvánky
+    requests: Žádosti
+    admin: Správce
+    delegate: Delegát
+    delegate_popover: Delegát je člen skupiny s hlasovacím právem
+    guest: Host
+    sharable_link: Odkaz ke sdílení
+    last_seen: Poslední aktivita %{date}
+    invited_by_name: Pozvánka od %{name}
+    accepted: Členové
+  polls_panel:
+    new_poll: Nová anketa
+    any_type: Všechny typy
+    any_status: Libovolný stav
+    all: Vše
+    open: Otevřené
+    closed: Uzavřené
+    need_vote: Čekají na tvůj hlas
+    no_polls: Žádné ankety nenalezeny
+  group_files_panel:
+    no_files: Žádné soubory nenalezeny
+    filename: Název souboru
+    uploaded_by: Nahráno uživatelem
+    uploaded_at: Datum nahrání
+    delete_confirmation: 'Opravdu chceš smazat tuto přílohu? Odstraní se ze všech souvisejících komentářů a vláken. Tuto akci nelze vrátit zpět.
+
+      '
+  subgroups_panel:
+    search_subgroups_of_name: Hledat podskupiny skupiny %{name}
+    group_without_subgroups: "%{name} bez podskupin"
+    need_a_space_for_your_team: Potřebuješ samostatný prostor pro svůj tým?
+    explainer: |
+      Podskupiny jsou soukromé prostory, kde mohou týmy v rámci tvé organizace vést diskuse a rozhodovat.
+      Obsah podskupin je před zbytkem organizace skrytý. Příklady podskupin: správní rada, rozhodování o náboru nebo projektový tým
+    upgrade: 'Pro založení podskupiny je potřeba <a class="text-decoration-underline" href="%{url}" target="_blank">přejít na vyšší předplatné Loomio.</a> '
+  poll_common_action_panel:
+    votes_have_different_weights: Hlasy v této anketě mají různou váhu, takže některé se počítají více než jiné.
+    from_the_group: Ze skupiny
+    default_templates: Výchozí šablony
+    default_template: Výchozí šablona
+    custom_template: Vlastní šablona
+    default_poll_types: Výchozí typy anket
+    suggested_templates: Doporučené šablony
+    group_templates: Šablony skupiny
+    basic_templates: Základní šablony
+    anonymous: Hlasy jsou anonymní
+    anonymous_votes_are_stored_separately_from_voter_identities: Anonymní hlasy se ukládají odděleně od totožnosti hlasujících. Výsledky se zobrazí po uzavření hlasování
+    anonymous_voting_participant_notice: Hlasování je anonymní. Po odeslání si svůj hlas nemůžeš prohlédnout ani ho změnit. Výsledky budou dostupné až po uzavření hlasování.
+    legacy_vote_reasons: Důvody hlasů ze staršího formátu
+    legacy_vote_reasons_description: Důvody hlasů odevzdaných ve starším formátu anonymního hlasování se zobrazují jako prostý text
+    anonymous_vote_cannot_be_changed: Po odeslání si svůj hlas nemůžeš prohlédnout ani ho změnit
+    anonymous_vote_recorded: Tvůj hlas je zaznamenán
+    results_hidden_until_closed: Výsledky se zobrazí po uzavření hlasování
+    results_hidden_until_vote: Výsledky se zobrazí, až odevzdáš hlas
+    unable_to_vote: K hlasování v anketě typu %{poll_type} nemáš pozvánku
+    draft_mode: Hlasování je vypnuté. Zatím nelze hlasovat.
+    voting_opens_at: Hlasování v anketě typu %{poll_type} začne %{time}
+    for_this_proposal_to_pass: 'Aby tento návrh prošel:'
+    for_this_poll_type_to_be_valid: 'Aby hlasování typu %{poll_type} bylo platné:'
+  poll_common_collapsed:
+    by_who: od %{name}
+  poll_common_calendar_invite:
+    calendar_invite: Připojit k závěru pozvánku do kalendáře
+    poll_option_id: Čas schůzky
+    helptext_on: Uživatelé si budou moct přidat schůzku do kalendáře
+    helptext_off: Pozvánka na schůzku se neodešle
+    event_duration: Délka
+    event_summary: Název schůzky
+    event_summary_placeholder: Jak chceš schůzku nazvat?
+    event_description: Popis schůzky
+    event_description_placeholder: Jaký je program schůzky?
+    location: Místo
+    location_placeholder: Kde se schůzka koná?
+  poll_common_settings:
+    who_can_vote: Kdo může hlasovat?
+    short_reason_can_be_helpful: Krátké důvody hlasování jsou srozumitelnější. Přehled stručných důvodů je užitečný podklad pro rozhodnutí.
+    specified_voters_only_true: Jen pozvaní
+    selected_people_only: Jen vybraní lidé
+    specified_voters_only_false_group: Kdokoli ve skupině
+    specified_voters_only_false_discussion: Kdokoli ve vlákně
+    invite_people_next: Po spuštění %{poll_type} můžeš vybrat, koho pozveš k hlasování
+    show_none_of_the_above: Přidat možnost "Žádná z uvedených"
+    shuffle_options: Promíchat možnosti
+    show_options_in_random_order: Zobrazit možnosti v náhodném pořadí
+    reduce_bias_by_showing_options_in_random_order: Omez vliv pořadí možností tím, že je zobrazíš náhodně.
+    multiple_choice:
+      title: Výběr více možností
+      helptext_on: Po zapnutí budou účastníci moct vybrat více možností.
+    anyone_can_participate:
+      title: Zapojit se může kdokoli s odkazem
+      helptext_on: Po zapnutí se může zapojit kdokoli s odkazem na anketu.
+    notify_on_closing_soon:
+      voting_closes_too_soon: Hlasování se uzavírá do 24 hodin, proto se připomínky blížícího se uzavření neodešlou.
+      closes_too_soon: "%{pollType} se uzavírá do 24 hodin, proto se připomínky blížícího se uzavření neodešlou."
+      title: 24 hodin před uzavřením %{pollType} poslat připomínku
+      voting_title: 24 hodin před uzavřením hlasování poslat připomínku
+      nobody: Nikomu
+      author: Autorovi (mně)
+      people_who_have_not_voted: Lidem, kteří ještě nehlasovali
+      voters: Všem hlasujícím
+    notify_on_participate:
+      title: Upozornit mě, když se někdo zapojí
+      helptext_on: Po zapnutí dostaneš upozornění pokaždé, když se někdo zapojí.
+    anonymous:
+      title: Anonymní hlasující
+      helptext_on: Po zapnutí se u odpovědí nezobrazí údaje o účastnících.
+    can_respond_maybe:
+      title: Hlasující mohou odpovědět "v případě potřeby"
+    allow_long_reason:
+      title: Povolit důvod hlasu delší než 500 znaků
+    hide_results_until_closed:
+      title: Skrýt výsledky do uzavření
+      helptext_on: Nezobrazovat, jak lidé hlasovali, dokud se anketa neuzavře
+  poll_common_close_form:
+    title: Uzavřít %{poll_type} teď?
+    helptext: Opravdu chceš předčasně uzavřít %{poll_type} a sdílet závěr?
+    close_poll_type: Uzavřít %{poll_type}
+    poll_type_closed: "%{poll_type} – uzavřeno"
+  poll_common_reopen_form:
+    title: Znovu otevřít %{poll_type}
+    helptext: Znovu otevři %{poll_type}, pokud lidé potřebují víc času na účast
+    success: "%{poll_type} – znovu otevřeno"
+  poll_common_move_form:
+    title: Přesunout %{poll_type}
+    success: "%{poll_type} – přesunuto do skupiny %{group}"
+  poll_common_wip_field:
+    voting_enabled: Hlasování povoleno
+    enable_voting: Povolit hlasování
+    title: Zakázat hlasování
+    past_tense: Hlasování zakázáno
+    draft_mode: Režim konceptu
+    disable_voting_during_development: "%{poll_type} – zatím nelze hlasovat"
+    helptext: "%{poll_type} – příprava ještě probíhá. Hlasování můžeš povolit později."
+    voting_open: Hlasování otevřeno
+    this_is_ready_for_voting: "%{poll_type} – lze začít hlasovat"
+  poll_common_closing_at_field:
+    closing: Uzavření
+    no_closing_date: Bez data uzavření
+    closing_date: Datum uzavření
+    closing_hour: Čas uzavření
+    invalid_date: Neplatné datum
+  poll_common_opening_at_field:
+    voting_opens_immediately: Hlasování začne ihned
+    opening_date: Datum otevření
+    opening_hour: Čas otevření
+    scheduled_hint: Anketa bude viditelná, ale hlasovat půjde až od času otevření.
+    draft_hint: Tato anketa se uloží jako koncept. Až budeš chtít zahájit hlasování, nastav datum otevření nebo zaškrtni "Hlasování začne ihned".
+  poll_card:
+    poll_type_by_name: "%{poll_type} od %{name}"
+    started_by: 'Zahájeno: %{name}'
+  poll_common_votes_panel:
+    all_voters: Všichni hlasující
+    vote_weight_column: Váha hlasu
+    stance: Hlas
+    participation_records_restricted: Po uzavření hlasování uvidíš, kdo se zúčastnil
+    vote_removed: Hlas odstraněn
+    reason_redacted: Důvod skryt
+    redact_reason_title: Skrýt důvod hlasu?
+    redact_reason_helptext: Text důvodu a přílohy se skryjí, ale hlas zůstane ve výsledcích
+    redact_reason_confirm: Skrýt důvod
+    redact_reason_success: Důvod hlasu skryt
+    unredact_reason_title: Obnovit důvod hlasu?
+    unredact_reason_helptext: Text důvodu a přílohy budou znovu viditelné
+    unredact_reason_confirm: Obnovit důvod
+    unredact_reason_success: Důvod hlasu obnoven
+    newest_first: Od nejnovějších
+    oldest_first: Od nejstarších
+    priority_first: Nejdřív Souhlasím
+    priority_last: Nejdřív Blokuji
+    no_votes_yet: Zatím tu nejsou žádné hlasy.
+    change_results_order: Změnit pořadí výsledků
+    name_or_username: Jméno nebo uživatelské jméno
+    vote_weight: Váha hlasu %{weight}
+  poll_common_details_meta:
+    opened: Zahájeno
+    opens: Začíná
+    closed: Uzavřeno
+    closes: Uzavírá se
+    opened_at: Zahájeno
+    opening_at: Začíná
+    closed_at: Uzavřeno
+    closing_at: Uzavírá se
+  poll_common_set_outcome_panel:
+    enter_an_outcome: Zadej závěr
+    poll_type: Hlasování typu %{poll_type} je uzavřeno. V klidu zvaž výsledky a pak sdílej závěr, aby ostatní věděli, co bude dál.
+  poll_common_outcome_form:
+    review_due_in_days: Za kolik dní rozhodnutí přehodnotit?
+    review_due_in_days_hint: Počet dní do přehodnocení rozhodnutí (nepovinné).
+    review_date: Datum přehodnocení
+    review_date_hint: Nastav datum přehodnocení rozhodnutí (nepovinné)
+    who_to_notify: Koho chceš o tomto závěru informovat? (nepovinné)
+    outcome_statement_template: Šablona závěru
+    new_title: Sdílet závěr
+    update_title: Upravit závěr
+    outcome_created: Závěr vytvořen
+    outcome_updated: Závěr upraven
+    statement_placeholder: Shrň odpovědi a vysvětli, co bude dál.
+    statement_template_hint: Připrav šablonu pro sepsání závěru rozhodnutí. (nepovinné)
+    statement_template_placeholder: Díky za účast! Kvórum bylo dosaženo a máme podporu pro další postup.
+    you_will_be_notified: V den přehodnocení dostaneš upozornění.
+    submit: Sdílet závěr
+  poll_common_outcome_panel:
+    authored_by: Od %{name}
+  poll_common_delete_modal:
+    question: Opravdu to chceš smazat?
+    title: Smazat %{pollType}
+    success: Úspěšně smazáno
+  poll_common_form:
+    voters: Hlasující
+    find_or_invite_voters: Najít nebo pozvat hlasující
+    manage_voters: Spravovat hlasující
+    remove_voter: Odebrat hlasujícího
+    remove_voter_named: Odebrat %{name} z ankety
+    remove_voter_and_any_vote_confirmation: Odebrat %{name} z této ankety? Tím se odstraní i případný hlas.
+    voter_page_count: "%{first}–%{last} z %{total}"
+    weighted_voting: Vážené hlasování
+    weighted_voting_is_not_available_with_anonymous_voting: Vážené hlasování není dostupné při anonymním hlasování
+    give_voters_different_vote_weights: Přiřaď hlasujícím různé váhy hlasu. Výsledky ukazují prosté i vážené součty.
+    use_weighted_voting: Použít vážené hlasování
+    weighted_voting_off_warning: Vypnutím váženého hlasování se všechny váhy hlasu nastaví na 1. Veškeré úpravy vah hlasu pro tuto anketu se ztratí.
+    issued_vote_weights_will_change: Již přidělené váhy hlasu se změní.
+    weighted_voting_on_group: Zapnutím váženého hlasování se zkopíruje výchozí váha hlasu každého člena. Ostatní hlasující dostanou váhu hlasu 1.
+    weighted_voting_on_direct: Zapnutím váženého hlasování se všechny váhy hlasu nastaví na 1
+    vote_weight_for: Váha hlasu pro %{name}
+    edit_vote_weight: Upravit váhu hlasu
+    edit_vote_weight_for: Upravit váhu hlasu pro %{name} (nyní %{weight})
+    save_vote_weights: Uložit váhy hlasu
+    vote_weights_updated: Váhy hlasu aktualizovány
+    weight_for_all: Váha hlasu pro všechny
+    set_all_vote_weights: Nastavit všechny váhy hlasu
+    set_all_vote_weights_title: Nastavit všechny váhy hlasu
+    set_all_vote_weights_search_note: Tím se změní váhy hlasu všech hlasujících v anketě, včetně těch mimo výsledky vyhledávání
+    set_all: Nastavit všem
+    set_each_member_default_vote_weight: Nastavit každému členovi výchozí váhu hlasu
+    set_all_vote_weights_the_same: Nastavit všem stejnou váhu hlasu
+    member_vote_weights_hint: Hlasující, kteří nyní nejsou členy skupiny, dostanou váhu hlasu 1
+    anonymous_votes_are_stored_separately_from_voter_identities_description: Anonymní hlasy se ukládají odděleně od identity hlasujících. Výsledky se zobrazí po uzavření hlasování. Hlasující nemohou přidávat důvody, zkontrolovat svůj hlas po odeslání ani ho změnit
+    quorum: Kvórum
+    quorum_vote_weight_hint: Kolik procent váhy hlasů oprávněných hlasujících se musí zúčastnit, aby byl výsledek platný? Nepovinné, pro hlasování bez kvóra nech prázdné.
+    quorum_vote_weight_placeholder: Procento váhy hlasů oprávněných hlasujících (0–100)
+    quorum_voters_placeholder: Procento oprávněných hlasujících (0–100)
+    quorum_weighted_hint: Kolik procent celkové přidělené váhy hlasů se musí zúčastnit, aby byl výsledek platný? Nepovinné, pro hlasování bez kvóra nech prázdné.
+    participation_quorum: Kvórum účasti
+    quorum_hint: Kolik procent hlasujících se musí zúčastnit, aby byl výsledek platný? Nepovinné, pro hlasování bez kvóra nech prázdné.
+    quorum_placeholder: Nech prázdné nebo zadej číslo od 0 do 100
+    quorum_tip_vote_share_requirement: 'Tip: Můžeš také určit míru souhlasu potřebnou k přijetí návrhu. Uprav možnost a nastav požadovaný podíl hlasů'
+    deadline: Termín
+    how_much_time_to_vote: Kolik času dáš lidem na hlasování?
+    voting_duration: Doba trvání
+    voting_duration_hint: Kdy hlasování začne a kdy se uzavře?
+    notify_everyone_when_poll_starts: 'Oznámit všem zahájení: %{poll_type}'
+    option_has_votes_confirm_delete: Pro tuto možnost už někdo hlasoval. Opravdu ji chceš smazat?
+    example_title: Příklad názvu
+    example_title_hint: Uveď příklad dobrého názvu návrhu
+    example_details_placeholder: Připrav základ pro návrh nebo anketu. Otázky mohou lidem pomoct začít psát. Uveď všechna pravidla a připomenutí, která účastníci potřebují znát.
+    confirm_delete: Opravdu chceš smazat tuto šablonu ankety? Smazání nelze vrátit zpět.
+    advanced_settings: Pokročilá nastavení
+    show_advanced_settings: Zobrazit pokročilá nastavení
+    hide_advanced_settings: Skrýt pokročilá nastavení
+    more_settings: Další nastavení
+    choose_at_least: Vyber alespoň
+    choose_at_most: Vyber nejvýše
+    please_review_the_form: Zkontroluj prosím formulář
+    option_added_please_add_details: Možnost přidána. Doplň prosím podrobnosti, aby lidé věděli, co znamená.
+    default_duration_in_days: Výchozí doba trvání ve dnech
+    default_duration_in_days_hint: Kolik dní budou mít lidé na hlasování?
+    how_many_options_can_a_voter_choose: Kolik možností může hlasující vybrat?
+    define_minimum_and_maxmimum_score: Urči nejnižší a nejvyšší hodnocení, které může hlasující dát možnosti
+    how_many_points_does_each_voter_have_to_allocate: Kolik bodů má každý hlasující k rozdělení?
+    minimum_choices: Nejméně možností
+    maximum_choices: Nejvíce možností
+    content: Obsah
+    reminder: Připomenutí
+    reminder_notification: Oznámení s připomenutím
+    your_in_zone: 'Aktuální časové pásmo: %{zone}'
+    show_other_zones: Zobrazit další časová pásma
+    hide_other_zones: Skrýt další časová pásma
+    this_is_a_template_for_new_polls: Toto je šablona pro nové ankety
+    voting_method: Metoda hlasování
+    none_of_the_above: Nic z uvedeného
+    voting_methods:
+      question: Kolo otázek
+      question_hint: Vyzvi k otázkám a komentářům k tvému návrhu
+      show_thumbs: Palce
+      show_thumbs_hint: Hlasující volí palec nahoru, dolů, do strany nebo zvednutou ruku
+      choose: Výběr
+      simple_poll: Jednoduchá anketa
+      choose_hint: Hlasující vybírají nejlepší možnost (nebo možnosti)
+      score: Hodnocení
+      score_hint: Hlasující přidělují každé možnosti hodnocení
+      allocate: Rozdělení
+      allocate_hint: Hlasující rozdělují přidělené body mezi možnosti
+      rank: Seřazení
+      ranked_choice: Seřazení možností
+      ranked_choice_hint: Hlasující řadí možnosti od nejvíce po nejméně oblíbenou
+      stv: Volby STV
+      stv_hint: Zvol poměrně více vítězů pomocí jednoho přenosného hlasu
+      time: Čas
+      time_poll: Výběr termínu
+      time_poll_hint: Hlasující uvádějí, kdy se mohou sejít
+    process: Postup
+    process_name: Název šablony
+    process_name_hint: Jak šablonu nazveš? Např. Konzultace role, Zjištění nálady, Schválení zápisu
+    process_subtitle: Podtitul šablony
+    process_subtitle_hint: Jednořádkový popis, kdy nebo proč tuto šablonu použít
+    process_introduction: Nápověda k šabloně
+    process_introduction_hint: Několik odstavců vysvětlujících, jak šablonu používat. Přidej odkazy na užitečné zdroje.
+    you_can_set_a_prompt_per_option: Uprav zadání pro každou možnost na kartě podrobností
+    chart_type: Typ grafu
+    title: Název
+    title_hint: O čem potřebuješ rozhodnout?
+    no_options_add_some: Tato anketa nemá žádné možnosti, přidej je níže.
+    details: Podrobnosti
+    example_details: Příklad podrobností
+    details_placeholder: Tady můžeš vysvětlit, o čem lidé hlasují
+    options: Možnosti
+    options_placeholder: Uveď dostupné možnosti
+    no_options: Zatím tu nejsou žádné možnosti.
+    closing: Uzavření
+    closed: Uzavřeno
+    start: Spustit
+    start_poll: Spustit anketu
+    stance_reason_required_label: Uvedení důvodu při hlasování je ...
+    stance_reason_required: Povinné
+    stance_reason_required_when_disagreeing: Povinné při nesouhlasu
+    stance_reason_required_for_disagree_or_block: Povinný pro Nesouhlasím nebo Blokuji
+    stance_reason_required_for_block: Povinný pro Blokuji
+    stance_reason_optional: Volitelný
+    stance_reason_disabled: Vypnutý
+    stance_reason_is_required: Uveď k hlasu důvod
+    limit_reason_length: Omezit důvod na 500 znaků
+    save_poll: Uložit anketu
+    start_poll_type: Zahájit %{poll_type}
+    create_poll_type: Vytvořit %{poll_type}
+    share_poll_type: Sdílet %{poll_type}
+    who_may_vote: Kdo může hlasovat v %{poll_type}?
+    update: Aktualizovat
+    add_voters: Přidat hlasující
+    notify_invitees: Odeslat oznámení
+    no_notifications_warning: Hlasující nedostanou oznámení. To se hodí, pokud pořádáš hodně anket a chceš všechny upozornit později.
+    voters_will_not_be_notified: Hlasující nedostanou oznámení. Dej jim o anketě vědět jinak.
+    count_voters_added: 'Počet přidaných hlasujících: %{count}'
+    notify_voters_when_voting_opens: Upozornit hlasující při zahájení hlasování
+    voters_notified_when_opens: Hlasující dostanou oznámení při zahájení hlasování
+    poll_type_created: 'Vytvořeno: %{poll_type}'
+    poll_type_started: 'Zahájeno: %{poll_type}'
+    poll_type_updated: 'Aktualizováno: %{poll_type}'
+    reason_prompt: Výzva k uvedení důvodu
+    each_option_has_own_reason_prompt: Každá možnost má vlastní výzvu k uvedení důvodu. Uprav možnost, pokud chceš její výzvu zobrazit nebo změnit.
+    anonymous_voting: Anonymní hlasování
+    anonymous_voting_description: Zobrazit hlasy a důvody bez jmen hlasujících. Po zahájení %{poll_type} to nelze změnit.
+    anonymous_voting_explanation: Znemožni zjistit, jak kdo hlasoval. Anonymní hlasy se ukládají odděleně od identity hlasujících. Výsledky se zobrazí až po uzavření hlasování. Hlasující nemohou uvést důvod, zkontrolovat svůj hlas po odeslání ani ho změnit.
+    anonymous_voting_risk_explanation: Anonymní hlasy se ukládají odděleně od identity hlasujících. Výsledky se zobrazí až po uzavření hlasování a hlasující nemohou uvést důvod, zkontrolovat svůj hlas po odeslání ani ho změnit. Tato opatření snižují riziko propojení člověka s hlasem, ale výsledky mohou přesto něco prozradit, pokud může hlasovat nebo hlasuje jen málo lidí, výsledek je jednomyslný, způsob hlasování je rozpoznatelný nebo hlasující zveřejní svou volbu.
+    anonymous_votes_stored_separately: Anonymní hlasy se ukládají odděleně od identity hlasujících. Výsledky se zobrazí až po uzavření hlasování a hlasující nemohou uvést důvod, zkontrolovat svůj hlas po odeslání ani ho změnit.
+    votes_are_anonymous: Hlasy jsou anonymní
+    vote_reason: Důvod hlasu
+    vote_reason_description: Požádej lidi, aby při hlasování vysvětlili svou volbu nebo doplnili další informace.
+    hide_results_description: Pokud chceš, aby lidé hlasovali, aniž by viděli hlasy ostatních, můžeš výsledky skrýt.
+    process_helptext: Pojmenuj a popiš postup, kterým se tato anketa řídí.
+    reminder_helptext: |
+      Odeslat oznámení „Brzy se uzavře“ 24 hodin před koncem hlasování.
+      To může zvýšit účast a dát lidem příležitost přehodnotit svůj postoj.
+  poll_proposal_form:
+    start_header: Zahájit návrh
+    edit_header: Upravit návrh
+    title_placeholder: Např. Leťme na Měsíc
+    details_placeholder: Jaké jsou podrobnosti tvého návrhu?
+    proposal_created: Návrh zahájen
+    proposal_updated: Návrh aktualizován
+  record_modal:
+    record_video: Nahrát video
+    record_audio: Nahrát zvuk
+    record: Nahrávat
+    stop: Zastavit
+    no_mic: Mikrofon se nepodařilo najít
+    no_camera: Kameru se nepodařilo najít
+    listen_to_audio: Poslechnout nahrávku
+    watch_video: Přehrát video
+    audio_transcript: 'Přepis nahrávky: %{text}'
+    why_type_when_you_can_talk: Proč psát, když můžeš mluvit? Pošli hlasovou nahrávku
+    transcript_included: K tvé zprávě se připojí přepis nahrávky
+  poll_poll_form:
+    multiple_choice_subtitle: Jednoduchý způsob, jak zjistit oblíbenost možností
+    start_header: Spustit anketu
+    edit_header: Upravit anketu
+    tip: Nabídni výběr z možností
+    title_placeholder: Např. Kam chceš jet na dovolenou?
+    details_placeholder: Doplň podrobnosti, které lidem pomohou odpovědět na otázku.
+    add_option_placeholder: Přidat možnost
+    new_option: Nová možnost
+    add_option_hint: Zadej krátký název možnosti
+    remove_option: Odebrat možnost
+    poll_created: Anketa vytvořena
+    poll_updated: Anketa aktualizována
+    option_added: Možnost přidána
+    option_already_added: Možnost už je v anketě
+  poll_dot_vote_form:
+    dots_per_person: Body na osobu
+    dots_per_person_helptext: Celkový počet bodů, které má každý rozdělit.
+  poll_meeting_form:
+    timeslots: Termíny
+    no_options: Zadej časy ve svém aktuálním časovém pásmu (%{zone}). Účastníkům se zobrazí v jejich místním časovém pásmu.
+    meeting_duration: Délka schůzky v minutách
+    add_option_placeholder: Přidat nový termín
+    time_slot_added: Termín přidán
+    time_slot_already_added: Termín už je přidán
+    participants_see_local_times: Účastníkům se časy zobrazí v jejich časovém pásmu
+    use_24_hour_format: 'Chyba: Použij 24hodinový formát, např. %{time}'
+  poll_ranked_choice_form:
+    no_options: Zatím tu nejsou žádné možnosti.
+    add_option_placeholder: Zadej novou možnost
+    number_of_choices: Počet možností
+    how_many_ranking_positions_explained: 'Příklad: Při nastavení na 3 může každý hlasující seřadit tři možnosti. První získá 3 body, druhá 2 a třetí 1. Nezařazené možnosti získají 0 bodů.'
+    minimum_stance_choices: Možnosti k seřazení
+    minimum_stance_choices_helptext: Kolik možností může každý hlasující vybrat?
+    minimum_stance_choices_hint: např. Seřaď své 3 nejoblíbenější příchutě zmrzliny
+    ranked_choice_created: Seřazení možností vytvořeno
+    ranked_choice_updated: Seřazení možností aktualizováno
+    rank: Seřazení
+    points: Body
+    average: Průměr
+    mean: Průměr
+    pct_of_points: "% bodů"
+    pct_of_votes_cast: "% odevzdaných hlasů"
+    pct_of_voters: "% oprávněných hlasujících"
+    percent: Procento
+  poll_meeting_time_field:
+    add_time_slot: Přidat termín
+    new_time_slot: Nový termín
+    closing_hour: Hodina uzavření
+  poll_proposal_vote_form:
+    default_reason_placeholder: Vysvětli prosím své důvody
+    abstain_reason_placeholder: Dej ostatním vědět, proč se tohoto rozhodnutí neúčastníš
+    agree_reason_placeholder: Co se ti na návrhu líbí a jak pomůže skupině?
+    disagree_reason_placeholder: Jak lze návrh vylepšit, abys ho mohl podpořit?
+    block_reason_placeholder: Vysvětli svou námitku k návrhu a proč by se neměl uskutečnit
+    stance_created: Hlas vytvořen
+    stance_updated: Hlas aktualizován
+    vote: Hlasovat
+  poll_proposal_options:
+    select_an_option: Vyber možnost
+    agree: Souhlasím
+    consent: Souhlas
+    abstain: Zdržuji se
+    unsure: Nevím
+    disagree: Nesouhlasím
+    objection: Námitka
+    object: Mám námitku
+    block: Blokuji
+    'yes': Ano
+    'no': Ne
+    no_voting: Bez hlasování
+  poll_count_form:
+    pct_of_target: "% cíle"
+    agree_target_helptext: Kolik dobrovolníků chceš získat?
+    agree_target_label: Cílový počet
+  poll_count_options:
+    accept: Přijmout
+    decline: Odmítnout
+    'yes': Ano
+    'no': Ne
+  poll_common_percent_voted:
+    pct_vote_weight_participation: Odevzdáno %{num} z %{total} hlasů (%{pct}% váhy hlasů)
+    pct_of_eligible_vote_weight_must_participate: Musí se zapojit %{pct}% váhy hlasů oprávněných hlasujících
+    pct_weighted_participation: Odevzdáno %{num} z %{total} hlasů (zapojeno %{pct}% přidělené váhy hlasů)
+    pct_of_assigned_vote_weight_must_participate: Musí se zapojit %{pct}% celkové přidělené váhy hlasů
+    pct_of_eligible_voters_must_participate: Musí se zapojit %{pct}% oprávněných hlasujících
+    pct_participation: Odevzdáno %{num} z %{total} hlasů (%{pct}% účast)
+    vote_short_of_quorum: K dosažení kvóra %{pct}% chybí 1 hlas
+    votes_short_of_quorum: K dosažení kvóra %{pct}% chybí ještě %{num} hlasů
+    quorum_reached: Kvóra %{pct}% bylo dosaženo
+  poll_meeting_chart_panel:
+    total: Celkem
+  poll_remove_vote:
+    title: Odstranit tvůj hlas?
+    helptext_not_voted: Opravdu chceš odstranit svůj hlas? Tvůj stav bude „Nehlasovali“ a později můžeš hlasovat znovu, pokud chceš.
+    confirm: Odstranit hlas
+    success: Hlas odstraněn
+  poll_poll_vote_form:
+    stance_created: Hlas vytvořen
+    stance_updated: Hlas aktualizován
+  poll_score_vote_form:
+    stance_created: Hlas vytvořen
+    stance_updated: Hlas aktualizován
+  poll_meeting_vote_form:
+    local_time_zone: Místní čas - %{zone}
+    can_attend: Můžu se zúčastnit
+    unable: Nemůžu
+    if_need_be: V případě potřeby
+    your_response: Kdy se můžeš zúčastnit?
+    stance_created: Dostupnost uložena
+    stance_updated: Dostupnost aktualizována
+    reason_placeholder: Napiš, kdy máš čas (nebo nemáš), pro případ, že autor chce přidat možnosti.
+  poll_dot_vote_vote_form:
+    dots_remaining: Zbývá %{count} teček
+    too_many_dots: Používáš příliš mnoho teček
+    stance_created: Hlas vytvořen
+    stance_updated: Hlas aktualizován
+  poll_ranked_choice_vote_form:
+    helptext: Přetažením seřaď možnosti podle svých preferencí (1 je tvá nejvíce preferovaná možnost). Zaznamená se tvých prvních %{count} voleb.
+    stance_created: Volba zaznamenána
+    stance_updated: Volba aktualizována
+  poll_stv_vote_form:
+    helptext: Přetáhni kandidáty nad čáru a seřaď je. Položky pod čárou zůstanou bez pořadí. Pořadí 1 označuje tvou první volbu.
+    divider_text: přetáhni kandidáty nad tuto čáru a seřaď je
+    stance_created: Hlas zaznamenán
+    stance_updated: Hlas aktualizován
+  poll_stv_form:
+    settings_title: Nastavení voleb STV
+    settings_helptext: Nastav počet obsazovaných míst, metodu sčítání a typ kvóty pro tyto volby.
+    seats_label: Počet obsazovaných míst
+    method_label: Metoda sčítání
+    method_scottish: Skotská STV (doporučeno)
+    method_meek: Meekova STV
+    quota_label: Typ kvóty
+    quota_droop: Droopova kvóta (doporučeno)
+    quota_hare: Hareova kvóta
+  poll_stv_results:
+    title: Výsledky voleb
+    elected: Zvolen
+    not_elected: Nezvolen
+    tied: Shoda
+    no_candidates_elected: Nikdo nebyl zvolen
+    round: Kolo %{number}
+    quota_info: "%{method}, kvóta %{quota_type} (potřeba %{quota} hlasů)"
+    method_scottish: Skotská STV
+    method_meek: Meekova STV
+    quota_droop: Droop
+    quota_hare: Hare
+    elected_in_round: Zvolen v kole %{round}
+    eliminated_in_round: Vyřazen v kole %{round}
+    tied_in_round: Shoda v kole %{round}
+    votes: hlasů
+    candidate: Kandidát
+    round_elected: Kolo zvolení
+    first_preferences: První preference
+    final_tally: Konečný počet hlasů
+    quota_surplus: Přebytek
+    round_details: Podrobnosti jednotlivých kol
+    view_full_results: Zobrazit úplné výsledky
+    results_available_when_closed: Výsledky budou dostupné po uzavření hlasování
+  thread_item:
+    new: nové
+    removed: Položka odstraněna
+    deleted_group: Smazaná skupina
+    comment_replied_to: "<a class='actor-link' href='/u/%{username}'>%{author}</a> v odpovědi na <strong>%{title}</strong>"
+    discussion_title_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> – úprava názvu vlákna"
+    discussion_context_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> – úprava kontextu vlákna"
+    discussion_privacy_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> – změna soukromí vlákna"
+    discussion_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> – úprava kontextu vlákna"
+    discussion_moved: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: přesun vlákna z <strong>%{title}</strong>"
+    discussion_moved_without_source: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: přesun vlákna"
+    discussion_closed: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: uzavření vlákna"
+    thread_locked: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: zamčení vlákna"
+    discussion_reopened: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: opětovné otevření vlákna"
+    thread_unlocked: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: odemčení vlákna"
+    new_comment: "<a class='actor-link' href='/u/%{username}'>%{author}</a>"
+    outcome_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: sdílení závěru"
+    poll_reopened: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: opětovné otevření %{polltype}"
+    poll_closed_by_user: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: uzavření %{polltype}"
+    poll_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: vytvoření %{polltype}"
+    poll_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: úprava %{polltype}"
+    poll_option_added: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: přidání možností do %{polltype}"
+    poll_expired: "%{polltype}: uzavřeno"
+    stance_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: hlasování v: <strong>%{title}</strong>"
+    stance_updated: "<a class='actor-link' href='/u/%{username}'>%{author}</a>: změna hlasu v: <strong>%{title}</strong>"
+    event_removed: Odstraněno z vlákna
+  add_poll_to_discussion_modal:
+    title: Přidat do diskuse
+    explanation: "%{pollType} se všemi hlasy, komentáři a závěrem se přidá do vybraného diskusního vlákna."
+    success: Hotovo, %{pollType} je v diskusi!
+  auth_form:
+    code: '000000'
+    youre_invited: Máš pozvánku do skupiny %{group_name}.
+    youre_invited_discussion: Máš pozvánku do diskuse.
+    youre_invited_poll: Máš pozvánku k hlasování.
+    existing_account_can_sign_in: Pokud už máš účet na %{site_name}, přihlas se s ním
+    sign_up_or_log_in: Vytvoř si účet nebo se přihlas na %{site_name}
+    sign_in_to_loomio: Přihlas se na %{site_name}
+    sign_in_help: Potíže s přihlášením?
+    sign_in: Přihlásit se
+    continue: Pokračovat
+    create_account: Vytvořit účet
+    sign_up_as: Vytvořit účet jako %{email}
+    sign_in_as: Přihlásit se jako %{name}
+    continue_with_provider: Pokračovat přes %{provider}
+    sign_in_with_provider: Přihlásit se přes %{provider}
+    continue_with_email: Pokračovat e-mailem
+    or_enter_your_email: Nebo zadej svou e-mailovou adresu
+    or_sign_in_with_password: Nebo se přihlas heslem
+    enter_your_name: Zadej své jméno
+    invitation_required_title: Je potřeba pozvánka
+    invitation_required: K vytvoření účtu potřebuješ pozvánku. Pokračuj přes odkaz v e-mailu s pozvánkou.
+    more_providers: Další
+    email_not_present: E-mailová adresa je povinná
+    email_code_help: Zadej svou e-mailovou adresu a pošleme ti šestimístný přihlašovací kód
+    email_code_help_short: Na tvou e-mailovou adresu pošleme šestimístný kód
+    invalid_email: Tahle e-mailová adresa zřejmě není platná
+    invalid_password: Tohle heslo neodpovídá uloženému heslu
+    invalid_token: Tímto tokenem se nepodařilo přihlásit. Kliknutím níže si nech poslat nový.
+    account_locked: Tvůj účet byl zamčen po příliš mnoha neúspěšných pokusech o přihlášení. Odkaz k odemčení najdeš v e-mailu
+    invalid_login: S těmito údaji se nepodařilo přihlásit
+    turnstile_required: Před pokračováním dokonči ověření.
+    email_not_found: Účet s touto e-mailovou adresou se nepodařilo najít
+    email_taken: E-mailová adresa už je registrovaná
+    email_placeholder: ty{'@'}example.com
+    login_with_token: Vše je připraveno. Pokračuj kliknutím na odkaz níže.
+    login_link_helptext: Klikni na tlačítko níže a pošleme ti odkaz k přihlášení.
+    enter_your_password: Pro pokračování zadej své heslo
+    want_to_set_password: Chceš se příště přihlásit heslem?
+    change_your_password: Chceš si nastavit nové heslo?
+    check_spam_folder: Pokud e-mail brzy nedorazí, zkontroluj složku se spamem.
+    sign_up_helptext: Pro vytvoření účtu vyplň tento formulář
+    i_accept_all: Přijímám %{termsLink} a %{privacyLink}
+    newsletter_label: Chci dostávat %{link}
+    name_placeholder: Tvé jméno
+    name_required: Zadej jméno
+    terms_required: Musíš souhlasit s podmínkami používání
+    account_inactive: Zdá se, že účet pro %{email} byl deaktivován
+    privacy_notice: Tvé údaje nikdy neprodáme. <br><a href='%{privacyUrl}' target='_blank'>Zásady ochrany soukromí</a>
+    welcome: Jsi na %{siteName} poprvé?
+    welcome_back: Vítej zpět, %{name}
+    forgot_password: Zapomenuté heslo
+    login_link: Poslat přihlašovací e-mail
+    sign_in_via_email: Přihlásit se e-mailem
+    set_password: Nastavit heslo
+    set_password_helptext: Chceš příště použít heslo?
+    hello: Ahoj, %{name}
+    new_to_loomio: Poprvé na %{site_name}?
+    already_a_user: Už máš účet?
+    email_address_of_existing_account: Zadej e-mailovou adresu svého stávajícího účtu
+    link_accounts: Propojit účty
+    check_your_email: Zkontroluj si e-mail
+    login_link_sent: Poslali jsme e-mail na %{email}
+    login_link_sent_if_account_exists: Pokud pro %{email} existuje účet, pošleme přihlašovací kód
+    login_link_sent_if_account_exists_sentence: Pokud pro %{email} existuje účet, pošleme přihlašovací kód.
+    instructions: 'Přihlas se kliknutím na odkaz nebo zadej kód níže:'
+    instructions_code: 'Zadej kód z e-mailu:'
+    too_many_attempts: Příliš mnoho pokusů; zkus se přihlásit kliknutím na odkaz v e-mailu.
+    login_link_rate_limited: Z této sítě přišlo příliš mnoho žádostí o přihlašovací e-mail. Počkej hodinu a zkus to znovu.
+    send_login_link_error: Přihlašovací e-mail se nepodařilo odeslat. Zkus to znovu.
+    invalid_code: Kód nesouhlasí. Zkontroluj e-mail a zkus to znovu.
+    password_link_sent: Poslali jsme na %{email} e-mail s pokyny k nastavení hesla.
+    reactivate_link_sent: Poslali jsme ti e-mail s pokyny k obnovení účtu
+    signed_in: Přihlášení proběhlo úspěšně
+    signed_out: Odhlášení proběhlo úspěšně
+    email_verified: E-mail byl úspěšně ověřen
+    name: Jméno
+    email: E-mail
+    password: Heslo
+    use_a_passkey: Použít přístupový klíč
+    send_me_a_code: Poslat mi kód
+    sign_in_with_passkey: Přihlásit se přístupovým klíčem
+    passkey_authentication_failed: Tímto přístupovým klíčem se nepodařilo přihlásit
+    passkey_registration_failed: Přístupový klíč se nepodařilo uložit
+    passkey_recent_authentication_required: Před změnou přístupových klíčů se znovu přihlas
+    passkey_default_name: Přístupový klíč
+    local_login_disabled: Tento web vyžaduje jednotné přihlášení
+    email_me_a_sign_in_code: Poslat mi přihlašovací kód e-mailem
+    sign_in_with_code: Přihlásit se kódem
+    new_to_site: Jsi tu poprvé?
+    reactivate: Obnovit účet
+  chatbot:
+    chat_integrations: Propojení s chatem
+    no_chat_integrations_yet: Posílej oznámení o dění v Loomiu do chatu své skupiny
+    new_chat_integration: Nové propojení s chatem
+    delete_chat_integration: Smazat propojení s chatem?
+    delete_chat_integration_helptext: Loomio přestane posílat oznámení do %{name}
+    chat_integration_deleted: Propojení s chatem smazáno
+    configure_chatbot: Nastavit chatbota
+    test_connection: Otestovat připojení
+    test_connection_ok: Vypadá to dobře, v kanálu by se měla objevit zpráva
+    test_connection_bad: V nastavení je něco špatně
+    name: Název chatbota
+    connection_test_successful: Test připojení bota Loomio proběhl úspěšně
+    chatbot: Chatbot
+    chatbots: Chatboti
+    saved: Chatbot uložen
+    webhook_url: URL webhooku
+    homeserver_url: URL domovského serveru
+    channel: Kanál
+    username: Uživatelské jméno
+    password: Heslo
+    access_token: Přístupový token
+    add_chatbot: Přidat chatbota
+    webex: Webex
+    matrix: Matrix
+    slack: Slack
+    discord: Discord
+    mattermost: Mattermost
+    microsoft_teams: Microsoft Teams
+    event_kind_helptext: Vyber události, o kterých bude bot vždy dostávat oznámení. Pokud nevíš, nech vše vypnuté.
+    notification_only_label: Posílat jen nadpis oznámení
+    check_for_test_message: Podívej se do chatu na zprávu od bota
+  webhook:
+    integrations: Integrace
+    api_keys: Klíče API
+    webhooks: Webhooky
+    webhook: Webhook
+    add_api_key: Přidat klíč API
+    edit_api_key: Upravit klíč API
+    api: API
+    format: Formát
+    formats:
+      markdown: Markdown (pro Mattermost, Zapier a další)
+      microsoft: Microsoft Teams
+      slack: Slack
+      discord: Discord
+    subtitle: Propoj Loomio s ostatními nástroji pomocí našeho API
+    deprecated: Toto API je zastaralé. Přejdi na APIv2 (viz dokumentace API v nabídce nastavení skupiny)
+    we_have_guides: 'S připojením tvé služby ti pomohou naše <a href="%{url}" target="_blank">návody k nastavení webhooků</a>.
+
+      '
+    add_webhook: Přidat webhook
+    show_docs: Zobrazit použití API
+    save_to_show_docs: Po uložení se sem vrať pro svůj klíč API
+    edit_integration: Upravit integraci
+    add_integration: Přidat integraci
+    success: Integrace přidána
+    remove: Odebrat integraci
+    confirm_remove: 'Opravdu chceš odebrat integraci: %{name}?'
+    removed: Integrace odebrána
+    url_label: URL webhooku
+    url_placeholder: https://hooks.example.com/...
+    name_label: Název
+    name_placeholder: Pojmenuj tuto integraci, ať ji poznáš
+    event_kind_helptext: O kterých událostech má webhook dostávat oznámení?
+    event_kinds:
+      new_discussion: Zahájení diskuse
+      discussion_edited: Úprava diskuse
+      poll_edited: Úprava ankety
+      new_comment: Přidání komentáře
+      poll_created: Zahájení ankety
+      stance_created: Odevzdání hlasu
+      stance_updated: Změna hlasu
+      poll_closing_soon: Blížící se uzavření ankety
+      poll_expired: Vypršení lhůty ankety
+      poll_closed_by_user: Ruční uzavření ankety
+      poll_reopened: Opětovné otevření ankety pro hlasování
+      outcome_created: Sdílení závěru
+      outcome_updated: Aktualizace závěru
+      outcome_review_due: Termín přezkoumání závěru
+    permissions_explaination: Vyber, které akce může tato integrace provádět
+    permissions:
+      show_discussion: zobrazit diskusi
+      create_discussion: vytvořit diskusi
+      create_poll: vytvořit anketu
+      show_poll: zobrazit anketu
+      read_memberships: číst údaje o členství
+      manage_memberships: spravovat členství (přidávat nebo odebírat členy skupiny)
+    include_body_label: Zahrnout do oznámení text zprávy
+  powered_by:
+    this_is_loomio_md: Loomio je aplikace pro společné rozhodování. [Vyzkoušej zdarma](https://www.loomio.com)
+    slogan: Lepší rozhodnutí společně
+    powered_by_loomio: Běží na Loomio
+    about_loomio: O Loomio
+    privacy_policy: Ochrana soukromí
+    terms_of_service: Podmínky používání
+    front_page: Úvodní stránka
+  group_survey:
+    describe_other: Která kategorie nejlépe vystihuje tvou organizaci
+    categories:
+      party: Politická strana
+      coop: Družstvo
+      union: Odbory
+      board: Rady a výbory
+      nonprofit: Nezisková organizace
+      membership: Členské organizace
+      professional: Firma poskytující odborné služby
+      self_managing: Samosprávné týmy a družstva
+      community: Komunitní skupina
+      government: Státní správa / samospráva
+      cohousing: Komunity společného bydlení
+      other: Jiné
+    category_descriptions:
+      board: Rady, výbory a pracovní skupiny neziskových organizací, firem a komunit
+      membership: Spolky, kluby, odbory, politické strany a hnutí
+      self_managing: Pracovní družstva, kolektivy a týmy rozhodující na základě rad, souhlasu nebo hlasování
+      cohousing: Sdílené bydlení, ekovesnice, bytová družstva a společenství vlastníků

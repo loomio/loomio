@@ -1,39 +1,40 @@
 ---
 title: Discussions directes
-source_revision: c6076258c3438c0dd6dc8fbf1fc0b0df47c0aeb5
-source_file: docs/en/user_manual/discussions/direct_discussions/index.md
+source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-01'
+  'on': '2026-11-26'
 sections:
-  introduction: d84ab1e9a167cdee
-  contacting-someone-via-a-direct-discussion: 5a0b9426a2d88e62
+  introduction: 1a0632592c683296
+  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 1578f023e676b885
-  contacting-someone-via-a-direct-discussion: cdb24c4315fb3aa9
+  introduction: ee0a50324e53f089
+  contacting-someone-via-a-direct-discussion: e0d853ab28b06435
 title_source: ccfab058f1f7c146
 title_generated: b13de23899586289
 ---
 
 <!-- translation-section: introduction -->
 
-# Fils directs
+# Discussions directes
 
-Un fil direct est une discussion privée destinée à un ensemble précis de personnes.
+Une discussion directe est un fil privé destiné à des personnes précises. Elle n’appartient à aucun groupe, et les personnes invitées n’ont pas besoin d’être membres d’un groupe Loomio.
 
-Un fil direct n’appartient à aucun groupe. Les personnes invitées n’ont pas besoin d’être membres de votre groupe Loomio.
+Ajoutez des personnes ou des adresses e-mail dans le champ **Inviter** pour choisir qui peut consulter le fil et y participer.
 
-Vous contrôlez qui peut le consulter et y participer en ajoutant des personnes ou des adresses e-mail dans le champ **Inviter**.
+Les discussions directes proposent les mêmes commentaires, sondages et outils de mise en forme que les discussions de groupe. Elles conviennent aux conversations privées ou aux brouillons lorsqu’un sous-groupe n’est pas nécessaire.
 
-Les fils directs proposent les mêmes commentaires, sondages et autres outils que les discussions de groupe. Ils peuvent être utiles lorsqu’il n’est pas nécessaire de créer un sous-groupe.
+![Un formulaire de discussion directe sans groupe sélectionné et avec Samira Patel dans le champ Inviter](direct-discussion-example.png)
 
-![Un formulaire de fil direct sans groupe sélectionné et avec Samira Patel dans le champ Inviter](direct-discussion-example.png)
+Ouvrez **Tous les groupes** et sélectionnez **Directs** dans **Fils** (ou sélectionnez le nombre de fils directs sur la carte **Fils**) pour voir vos discussions directes. Sélectionnez ensuite **Nouveau fil** pour démarrer une discussion directe. Vous pouvez aussi ouvrir **Personnes** dans **Tous les groupes** et sélectionner **Fil direct** à côté du nom d’une personne.
 
-Sélectionnez **Discussions directes** dans la barre latérale pour voir vos fils directs. Sélectionnez **Nouvelle discussion** sur cette page pour en commencer un autre.
+Un sondage direct est visible uniquement par les personnes que vous invitez. Après l’avoir créé, utilisez [Gérer les électeurs](/en/user_manual/polls/manage_voters) pour inviter des personnes ou des adresses e-mail.
 
-![L’entrée Discussions directes dans la barre latérale et la liste des fils directs](direct-discussion-sidebar.png)
+![Le filtre Directs dans Tous les groupes affichant les discussions directes](direct-discussion-sidebar.png)
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Contacter une personne par une discussion directe
-Une discussion directe permet de contacter une ou plusieurs personnes en privé sans créer de sous-groupe.
+## Déplacer une discussion directe vers un groupe
+
+Si une conversation privée ou un brouillon devient un sujet à aborder en groupe, vous pouvez déplacer le fil vers un groupe ou un sous-groupe par la suite. Consultez [Déplacer un fil](/en/user_manual/discussions/using_discussions/#move-a-thread).

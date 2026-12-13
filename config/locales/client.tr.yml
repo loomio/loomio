@@ -7,7 +7,6 @@ tr:
     ios_install_description: Safari'de Paylaş'ı açın ve Ana Ekrana Ekle'yi seçin
   start_trial:
     title: Loomio'nun ücretsiz deneme sürümünü başlatın
-    intro: Loomio'ya gösterdiğiniz ilgi için teşekkür ederiz. Loomio'nun kuruluşunuza uygun olup olmadığını görebilmeniz için size %{day} günlük ücretsiz deneme olanağı sunmaktan mutluluk duyuyoruz.
     lets_get_started: Başlayalım!
     your_name: Adınız
     your_email: E-posta adresiniz
@@ -26,6 +25,7 @@ tr:
     please_accept_the_terms: Lütfen şartları kabul edin
     how_did_you_hear_about_loomio: Loomio'yu nasıl duydunuz?
     newsletter_intro: Loomio ekibinin yeni özellikleri, müşteri röportajları, vaka çalışmaları ve duyuruları hakkında bilgi edinmek ister misiniz?
+    intro: Bu kısım kolay — ücretsiz denemenizi başlatmak için bu formu doldurun
   tasks:
     tasks: Görevler
     your_tasks: Görevleriniz
@@ -43,6 +43,19 @@ tr:
     task_updated_not_done: Görev yapılmadı olarak işaretlendi
     no_tasks_assigned: Size atanan herhangi bir görev yok
     task_placeholder: Bir görev girin ve {'@'} atamak için birinden bahsedin
+    status_todo: Yapılacak
+    status_done: Tamamlandı
+    due_any: Herhangi bir bitiş tarihi
+    due_overdue: Süresi geçti
+    due_next_7_days: Önümüzdeki 7 gün
+    due_later: Daha sonra
+    due_none: Bitiş tarihi yok
+    assigned_anyone: Herkes
+    assigned_me: Bana atanan
+    search_members: Üye ara
+    search_tasks: Görev ara
+    no_open_tasks: Açık göreviniz yok.
+    no_matching_tasks: Filtrelerinize uyan görev yok.
   templates:
     template_gallery: Şablon galerisi
     title_template: "%{title} Şablonu"
@@ -449,6 +462,8 @@ tr:
     title_label: Başlık
     hint: 'Bir sonraki sefer için ipucu: "Sabitle"ye tıklamadan önce bir metni vurgulamayı deneyin.'
   change_volume_form:
+    mobile_channel: "Mobil"
+    email_and_mobile_channel: "E-posta ve mobil"
     context_title:
       thread: Konu bildirim ayarları
       group: Grup bildirim ayarları
@@ -614,6 +629,11 @@ tr:
   thread_nav:
     participants: Katılımcılar
   sidebar:
+    getting_started: "Başlarken"
+    get_mobile_app: "Mobil uygulamayı edinin"
+    get_mobile_app_subtitle: "Loomio'yu telefonunuzda veya tabletinizde kullanın"
+    add_profile_picture: "Profil fotoğrafı ekleyin"
+    add_profile_picture_subtitle: "İnsanların sizi tanımasına yardımcı olun"
     my_groups: Gruplarım
     other_groups: Diğer gruplar
     all_groups: Tüm gruplar
@@ -647,6 +667,7 @@ tr:
     direct_discussions: Doğrudan görüşmeler
     unread_discussions: Okunmamış tartışmalar
     unread_threads_count: Okunmamış iletiler (%{count})
+    votes_count: 1 oy | {count} oy
   strand_nav:
     newest: En yeni
     oldest: En eski
@@ -744,6 +765,7 @@ tr:
     dark_blue: Koyu mavi
     whats_new: Ne var ne yok
     mobile_app_settings: Mobil ayarlar
+    os: İşletim sistemi
   membership_card:
     group_members: Grup üyeleri
     poll_members: "%{pollType} üye"
@@ -1166,6 +1188,7 @@ tr:
     download_markdown: Markdown'ı İndir
     markdown: Markdown
     vote_before_export: Dışa aktarmadan önce oy verin. Bu başlıkta, siz oy verene kadar sonuçları gizleyen bir anket bulunmaktadır.
+    lock_thread_disabled_open_polls: Bu ileti dizisini kilitlemeden önce açık anketleri kapatın
   formatting:
     formatting_tools: Metin biçimlendirme araçları
     colors: Renkler
@@ -1282,6 +1305,12 @@ tr:
     success: Bu grup arşivlendi ve 2 hafta içinde kalıcı olarak silinmesi planlanıyor.
     scheduled_for_deletion: Bu grubun 2 hafta içinde kalıcı olarak silinmesi planlanıyor.
     deletion_after_grace_period: Bu grup kullanılamıyor ve %{days} gün sonra kalıcı olarak silinecek
+    discard_title: Grubu kaldır
+    discard_subgroup_title: Alt grubu kaldır
+    discard_parent_body: Bu grup ve alt grupları hemen görünümden kaldırılacak ve Loomio aboneliği iptal edilecektir. Grup verileri otomatik olarak kalıcı şekilde silinmez ve bir site yöneticisi tarafından geri yüklenebilir.
+    discard_body: Bu alt grup hemen görünümden kaldırılacaktır. Alt grup verileri otomatik olarak kalıcı şekilde silinmez ve bir site yöneticisi tarafından geri yüklenebilir.
+    discard_confirm: Onaylamak için '%{name}' yazın
+    discard_success: Grup kaldırıldı. Verileri otomatik olarak kalıcı şekilde silinmez ve bir site yöneticisi tarafından geri yüklenebilir
   group_page:
     stats: Grup istatistikleri
     threads: Müzakereler
@@ -1568,6 +1597,15 @@ tr:
     reset_the_link: Bağlantıyı sıfırla
     email_addresses_placeholder: örneğin helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Davetiye formu
+    invite_link: Davet bağlantısı
+    shareable_invitation_message_label: E-posta veya sohbete kopyalanacak mesaj
+    members_used: "%{max} üyeden %{used}"
+    shareable_invitation_message: |-
+      Birlikte tartışıp karar alabilmemiz için %{site_name} üzerinde %{groupName} grubunu kurdum. Bu bağlantıyla katılın:
+      %{link}
+    trial_shareable_link_note: Grubunuza kişi davet etmek için davet bağlantısını kopyalayıp e-posta veya sohbet yoluyla gönderin. Katıldıktan sonra onlara doğrudan Loomio'dan e-posta ve mobil bildirimler gönderebilirsiniz. E-postayla davet göndermek için <a href="%{upgradeUrl}">planınızı yükseltin</a>.
+    include_intro_message: Tanıtım mesajı ekle
+    trial_shareable_invitation_message: "%{groupName} içinde karar vermemize yardımcı olup olmayacağını görmek için 7 günlük %{site_name} denemesi başlattım. Birlikte deneyebilmemiz için lütfen bu bağlantıya tıklayıp katılın: %{link}"
   memberships_page:
     members: Üyeler
     name_label: İsim
@@ -1618,6 +1656,19 @@ tr:
     message_user: Mesaj %{name}
     recent_activity: Son etkinlikler
     no_recent_activity: Son zamanlarda herhangi bir aktivite yok
+    activity: Etkinlik
+    activity_count: Son etkinlik yok | 1 son etkinlik | %{count} son etkinlik
+    direct_threads: Doğrudan ileti dizileri
+    direct_threads_subtitle: Özel ileti dizileri
+    threads_subtitle: Tartışmalar & doğrudan ileti dizileri
+    threads_count: İleti dizisi yok | 1 ileti dizisi | %{count} ileti dizisi
+    no_threads: Gösterilecek ileti dizisi yok.
+    no_matching_threads: Bu filtrelere uyan ileti dizisi yok.
+    no_direct_threads_with_user: "%{name} ile henüz doğrudan ileti dizisi yok."
+    polls_subtitle: Anketler & teklifler
+    polls_count: Anket yok | 1 anket | %{count} anket
+    groups_count: Grup yok | 1 grup | %{count} grup
+    no_groups: Gösterilecek grup yok.
   contact_request_form:
     modal_title: "%{name}'a e-posta gönderin"
     message_placeholder: Kendinizi tanıtın ve neden iletişim kurmak istediğinizi paylaşın.
@@ -2009,6 +2060,11 @@ tr:
     name_gte_weighted_votes_cast: "%{name}, verilen ağırlıklı oyların en az %{percent}%'ini almalı"
     name_lte_weighted_votes_cast: "%{name}, verilen ağırlıklı oyların %{percent}%'ini aşmamalı"
   poll_common:
+    write_your_response: Yanıtınızı yazın
+    rank_at_least_one_candidate: En az bir adayı sıralayın
+    check_scores: Puanları kontrol edin
+    check_allocation: Puan dağılımını kontrol edin
+    reduce_allocation_by_points: Dağılımı %{count} puan azaltın | Dağılımı %{count} puan azaltın
     superseded: Değiştirildi
     outdated: Modası geçmiş
     need_help_with_templates: Kendi karar şablonlarınızı oluşturma konusunda yardıma mı ihtiyacınız var?
@@ -2161,6 +2217,7 @@ tr:
     unlocked: Kilidi Açıldı
     no_threads_found_that_match_your_query_or_filters: Sorgunuza veya filtrelerinize uyan hiçbir konu bulunamadı.
     no_threads_found_that_match_your_filters: Filtrelerinize uyan hiçbir konu bulunamadı.
+    new_thread: Yeni ileti dizisi
   members_panel:
     bot: Bot
     no_results: Üye bulunamadı
@@ -2703,15 +2760,20 @@ tr:
       party: Siyasi parti
       coop: Kooperatif
       union: Birlik
-      board: Yönetim ve kurullar
       nonprofit: Kâr amacı gütmeyen
-      membership: Üyelik organizasyonu
       professional: Profesyonel hizmet şirketi
-      self_managing: Kendi kendini yöneten organizasyon
       community: Topluluk grubu
       government: Hükümet/Yerel Yönetim
       other: Diğer
-      cohousing: Ortak yaşam ve ortak konut
+      board: Kurullar ve komiteler
+      membership: Üyelik temelli kuruluşlar
+      self_managing: Öz yönetimli ekipler ve kooperatifler
+      cohousing: Konut toplulukları
+    category_descriptions:
+      board: Kâr amacı gütmeyen kuruluş, şirket veya topluluk kurulları, konseyler ve çalışma grupları
+      membership: Dernekler, kulüpler, sendikalar, siyasi partiler ve hareketler
+      self_managing: İşçi kooperatifleri, kolektifler ve danışarak, onay süreciyle veya oy vererek karar alan ekipler
+      cohousing: Ortak yaşam toplulukları, ekoköyler, konut kooperatifleri, kat malikleri ve ev sahipleri birlikleri
   report:
     start_on: Başla
     end_on: Bitiş tarihi
@@ -3067,6 +3129,10 @@ tr:
   delete_discussion_form:
     discussion_deleted: Tartışma silindi
     body: Bu ileti dizisini silmek istediğinizden emin misiniz?
+    body_with_deletion: Bu başlık hemen görünümden kaldırılacak ve %{days} gün sonra kalıcı olarak silinecektir.
+    body_reversible: Bu başlık hemen görünümden kaldırılacaktır. Verileri otomatik olarak kalıcı şekilde silinmez ve bir site yöneticisi tarafından geri yüklenebilir.
+    deleted_after_grace_period: Başlık kaldırıldı. %{days} gün sonra kalıcı olarak silinecektir
+    removed: Başlık kaldırıldı. Verileri otomatik olarak kalıcı şekilde silinmez ve bir site yöneticisi tarafından geri yüklenebilir
   move_discussion_form:
     title: Tartışmayı başka bir gruba taşıyın
     body: Hedef grup
@@ -3079,6 +3145,10 @@ tr:
     direct_thread: Doğrudan konu
     direct_thread_hint: Katılan herkes erişim hakkını koruyacak. Siz ve konuyu oluşturan kişi, konunun yöneticileri olacaksınız.
     direct_thread_anonymous_poll: Anonim anketler içeren konular, kimin oy kullandığını ortaya çıkarabileceği için doğrudan konulara dönüştürülemez.
+    members_losing_access: 'Katılım iznini kaybedecek kişiler: %{count}'
+    keep_members_as_guests: Bu kişileri bu ileti dizisinde misafir olarak tut
+    access_preview_error: Kimlerin katılım iznini kaybedeceği kontrol edilemedi
+    guest_access_unavailable: Bu taşıma işleminde misafir erişimi verilemez
   auth:
     oauth_cancelled: Giriş işlemi iptal edildi.
     switching_accounts: Hesap değiştiriliyor. Lütfen yeni hesap bilgilerinizle giriş yapın.
@@ -3245,3 +3315,130 @@ tr:
     bounced: E-postanın geri döndüğü bildirildi
     complained: Spam şikayeti bildirildi
     skipped: E-posta gönderilmedi
+  group_cards:
+    admins_count: 1 yönetici | {count} yönetici
+    members_count: 1 üye | {count} üye
+    delegates_count: 1 delege | {count} delege
+    polls_count: 1 anket | {count} anket
+    proposals_count: 1 teklif | {count} teklif
+    needs_your_vote: 1 tanesi oyunuzu bekliyor | {count} tanesi oyunuzu bekliyor
+    no_open_polls: Açık anket yok
+    browse_files: Dosyaları görüntüle
+    invite_get_started: Başlamak için buraya tıklayın
+    threads: İleti dizileri
+    threads_count: 1 ileti dizisi | {count} ileti dizisi
+    view_threads: İleti dizilerini görüntüle
+    no_threads: İleti dizisi yok
+    this_group_only: Yalnızca bu grup
+    my_subgroups: Alt gruplarım
+    all_subgroups: Tüm alt gruplar
+    filter_tags: Etiketleri filtrele
+    filter_groups: Grupları filtrele
+    filter_subgroups: Alt grupları filtrele
+    filter_qualifier_unread: okunmamış
+    filter_qualifier_direct: doğrudan
+    filter_qualifier_locked: kilitli
+    filter_qualifier_unlocked: kilitsiz
+    no_filtered_threads: "{filters} ileti dizisi yok"
+    no_filtered_threads_with_tag: "{tag} etiketiyle eşleşen {filters} ileti dizisi yok"
+    no_threads_with_tag: "{tag} etiketiyle eşleşen ileti dizisi yok"
+    recent_count: "{count} yeni"
+    need_vote_count: 1 tanesi oy bekliyor | {count} tanesi oy bekliyor
+    open_count: "{count} açık"
+    files_count: 1 dosya | {count} dosya
+  onboarding_card:
+    verified_badge: Doğrulandı
+    view_plans: Planları gör
+    upgrade_now: Şimdi yükselt
+    extend_trial_title: 30 ek gün & ücretsiz eğitim görüşmesi kazanın
+    trial_verified: Grubunuzu gördük ve yardım için buradayız. Artık e-postayla davet gönderebilirsiniz — 30 ek gün, Pro özellikleri ve ekibimizle ücretsiz eğitim görüşmesi kazanmak için devam edin.
+    trial_extended_title: 30 ek gün & ücretsiz eğitim görüşmesi kazanıldı
+    book_training_call: Eğitim görüşmesi ayarlayın
+    extend_trial_initial: Gruba {count} kişi daha katıldığında 30 ek gün ve bir Loomio ekip üyesiyle ücretsiz eğitim görüşmesi kazanın.
+    extend_trial_remaining: Gruba 1 kişi daha katıldığında 30 ek gün ve bir Loomio ekip üyesiyle ücretsiz eğitim görüşmesi kazanın. | Gruba {count} kişi daha katıldığında 30 ek gün ve bir Loomio ekip üyesiyle ücretsiz eğitim görüşmesi kazanın.
+    trial_extended_description: Deneme süreniz 30 gün uzatıldı.
+    trial_approved: 'Denemeniz onaylandı: artık {link}'
+    invite_people_via_email: e-postayla kişi davet edebilirsiniz
+  dashboard_cards:
+    all_groups: Tüm gruplar
+    unread_count: "{count} okunmamış"
+    direct: Doğrudan
+    direct_count: "{count} doğrudan"
+    people: Kişiler
+    recently_online: Yakın zamanda çevrimiçi
+    recently_online_count: "{count} yakın zamanda çevrimiçi"
+    your_tasks: Görevleriniz
+    tasks_todo_count: "{count} yapılacak"
+    bookmarks_saved_count: "{count} kaydedilmiş"
+    search_people: Kişi ara
+    direct_thread: Doğrudan ileti dizisi
+    view_profile: Profili görüntüle
+    no_people_found: Kimse bulunamadı
+  group_settings_panel:
+    subtitle: Grup seçenekleri
+    group_administration: Grup yönetimi
+    your_membership: Üyeliğiniz
+    integrations_and_data: Entegrasyonlar & veriler
+    leave_or_delete: Ayrıl veya sil
+    edit_group_description: Grup adını, açıklamasını, logosunu, kapak fotoğrafını, gizliliğini ve üye izinlerini güncelleyin.
+    edit_tags_description: İleti dizilerini ve anketleri düzenlemek için kullanılan etiketleri oluşturun, yeniden adlandırın, birleştirin ve renklendirin.
+    manage_subscription_description: Planınızı, fatura bilgilerinizi ve üye sınırlarınızı görüntüleyin.
+    change_volume_description: Bu gruptan ne sıklıkla e-posta ve anlık bildirim alacağınızı seçin.
+    email_group_description: Bu adrese e-posta göndererek bu grupta yeni bir ileti dizisi başlatın.
+    group_stats_description: Zaman içindeki üye etkinliğini, ileti dizilerine ve oylamalara katılımı görün.
+    become_coordinator_description: Bu grubun yöneticisi olma yetkilerini alın.
+    chatbots_description: Grup güncellemelerini paylaşmak için Slack, Mattermost, Discord veya diğer sohbet araçlarını bağlayın.
+    api_docs_description: Loomio'yu kendi araçlarınızla entegre etmek için API erişimini ve webhook'ları yapılandırın.
+    export_data_description: Bu grubun ileti dizilerinin, anketlerinin, yorumlarının ve üyelerinin bir kopyasını indirin.
+    leave_group_description: Bu gruptan ayrılın ve bildirim almayı durdurun.
+    destroy_group_description: Bu grubun ve içeriğinin kalıcı olarak silinmesini planlayın.
+    email_group_title: İleti dizisi başlatmak için e-posta gönderin
+  pagination:
+    page_of: Sayfa {page} / {total}
+    previous_page: Önceki sayfa
+    next_page: Sonraki sayfa
+    sort_by: Sırala
+    per_page: Sayfa başına
+    jump_to_page: Sayfaya git
+    sort:
+      recent_activity: Son etkinlik
+      newest: En yeni
+      oldest: En eski
+      closing_soon: Yakında kapanacak
+      name: Ad
+      last_seen: Son görülme
+  onboarding_prompt:
+    title: Bize grubunuzdan biraz bahsedin
+    subtitle: Deneme sürenizde öneri ve desteği size göre uyarlamamıza yardımcı olur
+    pain_points_label: Şu an önünüzdeki engeller neler?
+    pain_points_hint: En fazla 2 tane seçin
+    description_label: Bu grubun amacı ne?
+    description_hint: Davet ettiğiniz kişilere gösterilir
+    trial_intent_label: Şu an aklınızdaki en önemli tartışma veya karar ne?
+    trial_intent_placeholder: İsteğe bağlı
+    skip: Atla
+    save: Kaydet
+    saved: Kaydedildi
+    pains:
+      too_many_meetings: Toplantılar uzuyor / çok fazla toplantı var
+      confusing_email_or_chat: Karışık e-posta ileti dizileri veya sohbetler
+      decisions_get_stuck: Kararlar tıkanıyor
+      not_everyone_can_participate: Herkesin katılması zor
+      poor_decision_records: Kararlar ve gerekçeler açıkça kaydedilmiyor
+      few_voices_dominate: Birkaç kişinin sözü baskın çıkıyor
+      unclear_who_decides: Kimin karar verdiği belirsiz
+      voting_without_discussion: Yeterince tartışmadan oy veriliyor
+  user_settings_page:
+    profile_and_preferences: Profil ve tercihler
+    security_and_accounts: Güvenlik ve hesaplar
+    deactivate_or_delete: Devre dışı bırak veya sil
+    edit_profile_description: Adınızı, e-postanızı, profil fotoğrafınızı, saat diliminizi ve dilinizi güncelleyin.
+    notification_preferences_description: E-posta ve anlık bildirimleri nasıl ve ne zaman alacağınızı seçin.
+    mobile_settings_description: Mobil uygulamanın bildirim ve cihaz ayarlarını yönetin.
+    theme_description: Açık veya koyu temayı seçin ya da cihaz ayarınızı kullanın.
+    change_password_description: Giriş yapmak için kullandığınız parolayı güncelleyin.
+    passkeys_description: Cihazınızdaki geçiş anahtarıyla hızlı ve güvenli giriş yapın.
+    api_access: API erişimi
+    api_access_description: Ajanları ve diğer araçları bağlamak için kullanıcı API anahtarınızı ve grup kimliklerini görüntüleyin.
+    merge_accounts_description: Başka bir Loomio hesabını bu hesapla birleştirin.
+    sign_out_description: Bu cihazda Loomio oturumunuzu kapatın.

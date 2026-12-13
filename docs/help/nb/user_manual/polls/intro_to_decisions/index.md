@@ -1,0 +1,167 @@
+---
+sections:
+  introduction: 640ab07f1e7726c6
+  find-the-right-help: bd9296ff081edb45
+  proposals: c1bb3deef645e2ba
+  polls: e07a1ab918bfc5c6
+  start-a-proposal-or-poll: 5890626db6dcbb68
+  choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
+  in-a-discussion: d57d23917bab162a
+  without-a-discussion: 5a89d96c028938d1
+  what-happens-next: 7fe113c92c0a58bd
+  1-create-it: 865fde10233c86d2
+  2-voting-opens: b8c98af780ab966d
+  3-people-vote: 8f224464c2e287c7
+  4-it-closes: c4df2e641d735e60
+  5-share-an-outcome: db206b84a8dcaf2c
+generated:
+  introduction: 8795c2db16b2d3b3
+  find-the-right-help: 34516684458f7f40
+  proposals: 5296311a6385a628
+  polls: 3749e9a00f0b40fe
+  start-a-proposal-or-poll: 421754bddc44a3b4
+  choose-whether-to-use-a-discussion: 125e244dc62f4f30
+  in-a-discussion: 4c3af8f9095bef53
+  without-a-discussion: 8e8a9c05e744fa2e
+  what-happens-next: 19ccdb5000edfcdc
+  1-create-it: 012fd5fde5357679
+  2-voting-opens: 4ce93e28b831bd04
+  3-people-vote: 65deb3bfc2e8349c
+  4-it-closes: 61483027e93892a6
+  5-share-an-outcome: c9c8d25aeedeca7e
+title: Forslag og avstemninger
+title_source: d45b4ba3cb7a27cb
+title_generated: 2d9c6d235f23661b
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-10'
+source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
+---
+
+<!-- translation-section: introduction -->
+
+# Forslag og avstemninger
+
+Forslag og avstemninger samler strukturerte svar fra en gruppe. Bruk dem til å teste en idé, ta en beslutning, sette prioriteringer, planlegge et møte eller velge representanter.
+
+<!-- translation-section: find-the-right-help -->
+
+## Finn riktig hjelp
+
+Disse delene av brukerhåndboken svarer på ulike spørsmål:
+
+| Hvis du vil … | Les … |
+|---|---|
+| Velge hva deltakerne skal uttrykke | [Forslag](../proposals/) eller [Avstemninger](../proposal_types/) |
+| Bruke en bestemt forslagsmal | [Stemningssjekk](../proposals/sense_check/), [Råd](../proposals/advice/), [Samtykke](../proposals/consent/) eller [Konsensus](../proposals/consensus/) |
+| Konfigurere malene som er tilgjengelige for en gruppe | [Avstemningsmaler](../poll_templates/) |
+| Lede en beslutningsprosess fra diskusjon til konklusjon | [Ta beslutninger](/guides/making-decisions/) |
+
+En **avstemningsmetode** definerer hvordan folk svarer, og hvordan resultatene beregnes. En **avstemningsmal** er et gjenbrukbart oppsett basert på en avstemningsmetode, med forhåndsdefinerte instruksjoner, alternativer og innstillinger. En **beslutningsprosess** kan bruke en diskusjon og flere maler før gruppen kommer frem til en konklusjon.
+
+<!-- translation-section: proposals -->
+
+## Forslag
+
+Et forslag ber folk ta stilling til en påstand eller en plan for handling. Loomio har maler for vanlige formål:
+
+- [Stemningssjekk](../proposals/sense_check/) samler tidlige reaksjoner;
+- [Råd](../proposals/advice/) samler innspill til en beslutningstaker;
+- [Samtykke](../proposals/consent/) undersøker om det finnes begrunnede innvendinger; og
+- [Konsensus](../proposals/consensus/) søker felles enighet.
+
+Se [Forslag](../proposals/) for å sammenligne dem.
+
+<!-- translation-section: polls -->
+
+## Avstemninger
+
+Bruk en avstemning når deltakerne skal velge, gi poeng, fordele, rangere, oppgi når de er tilgjengelige eller avgi en stemme i et valg:
+
+- [Valg](../choose/) finner populære alternativer;
+- [Poeng](../score/) vurderer hvert alternativ på en skala;
+- [Fordeling](../allocate/) fordeler et begrenset antall poeng;
+- [Rangering](../rank/) finner en samlet preferanserekkefølge;
+- [Tidsavstemning](../meeting_polls/) finner ut når folk er tilgjengelige; og
+- [STV-valg](../stv/) velger flere vinnere etter forholdstallsprinsippet.
+
+Se [Avstemninger](../proposal_types/) for å sammenligne dem.
+
+<!-- translation-section: start-a-proposal-or-poll -->
+
+## Start et forslag eller en avstemning
+
+<!-- translation-section: choose-whether-to-use-a-discussion -->
+
+### Velg om du vil bruke en diskusjon
+
+Start et forslag eller en avstemning i en diskusjon når folk trenger kontekst, spørsmål eller samtale før de svarer. En diskusjon kan inneholde flere forslag over tid, slik at endringer og den endelige konklusjonen holdes samlet på ett sted.
+
+Start en frittstående avstemning når diskusjonen allerede har funnet sted et annet sted, for eksempel på et møte, eller når spørsmålet er enkelt og du bare trenger å samle svar. Ta med nok detaljer eller en lenke til bakgrunnen, slik at velgerne vet hva de tar stilling til.
+
+<!-- translation-section: in-a-discussion -->
+
+### I en diskusjon
+
+Åpne diskusjonen, bla til svarfeltet, velg **Start en avstemning**, og velg en mal.
+
+![](process_run.png)
+
+<!-- translation-section: without-a-discussion -->
+
+### Uten en diskusjon
+
+Åpne fanen **Avstemninger** på gruppesiden, velg **Ny avstemning**, og velg en mal.
+
+![](standalone_poll.png)
+
+Hvis du oppretter en diskusjon og en avstemning samtidig bare for å gjennomføre en avstemning, bør du unngå å varsle folk to ganger. Start diskusjonen uten å varsle dem og bruk invitasjonen til avstemningen, eller gjennomfør avstemningen uten en diskusjon.
+
+<!-- translation-section: what-happens-next -->
+
+## Fra start til konklusjon
+
+Et forslag eller en avstemning går gjennom disse trinnene.
+
+<!-- translation-section: 1-create-it -->
+
+### 1. Opprett det
+
+Gi forslaget eller avstemningen en tittel og en beskrivelse, kontroller alternativene og innstillingene, og angi et lukketidspunkt. Velg deretter når stemmegivningen åpner:
+
+- **Stemmegivningen åpner umiddelbart** åpner den så snart du starter den.
+- En **Åpningsdato** planlegger åpningen. Folk kan se forslaget eller avstemningen før dette, men de kan ikke stemme før stemmegivningen åpner.
+- Hvis du ikke velger noen av delene, lagres forslaget eller avstemningen som et utkast.
+
+<!-- translation-section: 2-voting-opens -->
+
+### 2. Stemmegivningen åpner
+
+Når stemmegivningen åpner, varsler Loomio dem du har invitert. Se [Administrer velgere](../manage_voters/).
+
+<!-- translation-section: 3-people-vote -->
+
+### 3. Folk stemmer
+
+Mens avstemningen er åpen, kan folk stemme, legge til en begrunnelse og endre stemmen sin. Resultatene oppdateres etter hvert som folk stemmer, med mindre resultatene er skjult frem til avstemningen lukkes. Som standard får de som ikke har stemt, en påminnelse 24 timer før avstemningen lukkes.
+
+<!-- translation-section: 4-it-closes -->
+
+### 4. Avstemningen lukkes
+
+Avstemningen lukkes automatisk ved lukketidspunktet, eller en trådadmin kan lukke den tidligere. Etter at den er lukket, kan en trådadmin gjenåpne den med et nytt lukketidspunkt. Avstemninger som skjuler resultatet til avstemningen lukkes, inkludert anonyme avstemninger, kan ikke gjenåpnes. Du kan forlenge tiden frem til de lukkes mens de fortsatt er åpne.
+
+<!-- translation-section: 5-share-an-outcome -->
+
+### 5. Del en konklusjon
+
+Når avstemningen lukkes, ber Loomio trådens administratorer om å dele en konklusjon.
+
+![Oppfordringen til å skrive en konklusjon etter at et forslag er lukket](outcome_prompt.png)
+
+Konklusjonen beskriver hva som ble besluttet, og hva som skjer videre. Den vises over resultatet, slik at den er det første folk leser. Når du publiserer den, kan du varsle folk. De får da en e-post med resultatet og konklusjonen.
+
+Du kan også angi en **Dato for gjennomgang**, slik at Loomio minner deg på å gjennomgå beslutningen den dagen.
+
+![En publisert konklusjon med en dato for gjennomgang](outcome_published.png)

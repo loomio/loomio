@@ -12,7 +12,7 @@ class TopicItem < ApplicationRecord
   belongs_to :parent, class_name: "TopicItem", required: false
   has_many :children, class_name: "TopicItem", foreign_key: :parent_id
   has_many :notifications, as: :subject, dependent: :destroy
-  before_validation :set_kind, :set_itemable_version_id, :set_topic, :set_user_from_itemable, on: :create
+  before_validation :set_kind, :set_topic, :set_user_from_itemable, on: :create
   around_create :with_topic_write_lock_for_tree_change, prepend: true
   before_create :set_parent_and_depth
   before_create :increment_parent_child_count
@@ -24,7 +24,7 @@ class TopicItem < ApplicationRecord
 
   after_create  :update_sequence_info!
   after_create  :mark_actor_as_read!
-  after_destroy :update_sequence_info!
+  after_destroy :update_sequence_info!, unless: :destroyed_with_topic?
 
   after_update :update_parent_child_counts, if: :saved_change_to_parent_id?
   around_update :with_topic_write_lock_for_tree_change, if: -> { will_save_change_to_parent_id? || will_save_change_to_tags? }, prepend: true
@@ -290,12 +290,6 @@ class TopicItem < ApplicationRecord
 
   def set_kind
     self.kind ||= self.class.name.demodulize.underscore
-  end
-
-  def set_itemable_version_id
-    return if itemable_version_id || !itemable.respond_to?(:versions)
-
-    self.itemable_version_id = itemable.versions.last&.id
   end
 
   def set_topic

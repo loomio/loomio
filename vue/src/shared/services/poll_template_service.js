@@ -2,7 +2,6 @@ import Session        from '@/shared/services/session';
 import Records        from '@/shared/services/records';
 import Flash          from '@/shared/services/flash';
 import EventBus       from '@/shared/services/event_bus';
-import AbilityService from '@/shared/services/ability_service';
 import StanceService  from '@/shared/services/stance_service';
 import LmoUrlService  from '@/shared/services/lmo_url_service';
 import openModal      from '@/shared/helpers/open_modal';
@@ -19,8 +18,9 @@ export default new class PollTemplateService {
   }
 
   canEditTemplate(pollTemplate, group) {
+    // Signed out, Session.userId and an authorless template's authorId are both null.
     return group.adminsInclude(Session.user()) ||
-      (group.membersCanCreateTemplates && pollTemplate.authorId === Session.user().id);
+      (group.membersCanCreateTemplates && Session.isSignedIn() && pollTemplate.authorId === Session.userId);
   }
 
   actions(pollTemplate, group) {

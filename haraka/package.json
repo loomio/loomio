@@ -21,7 +21,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "haraka": "3.3.5",
+    "haraka": "3.5.1",
     "haraka-plugin-mailauth": "1.1.1"
   },
   "overrides": {
@@ -29,6 +29,8 @@
       "mailauth": "8.0.4"
     },
     "joi": "18.3.1",
-    "nodemailer": "10.2.1"
+    "nodemailer": "10.2.1",
+    "fast-xml-parser": "5.12.1",
+    "tar": "8.1.0"
   }
 }

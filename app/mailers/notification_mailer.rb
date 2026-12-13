@@ -148,11 +148,9 @@ class NotificationMailer < ApplicationMailer
 
     calendar = nil
     if poll&.event? && %w[poll_created poll_announced poll_opened poll_reminder poll_edited].include?(topic_item.kind) && recipient.can?(:vote_in, poll)
-      @calendar_invitation = CalendarInvitation.create_or_find_by!(poll: poll, user: recipient) { |invitation| invitation.email = recipient.email }
-      if @calendar_invitation.email == EmailAddress.normalize(recipient.email)
-        @calendar_sequence = poll.calendar_sequence
-        calendar = EventCalendarService.invitation(poll: poll, invitation: @calendar_invitation)
-      end
+      @calendar_invitation = CalendarInvitation.for_recipient!(poll: poll, user: recipient)
+      @calendar_sequence = poll.calendar_sequence
+      calendar = EventCalendarService.invitation(poll: poll, invitation: @calendar_invitation)
     end
 
     I18n.with_locale(first_supported_locale(recipient.locale)) do
@@ -166,7 +164,7 @@ class NotificationMailer < ApplicationMailer
         format.ics { render plain: calendar, content_type: 'text/calendar; method=REQUEST; charset=UTF-8' } if calendar
       end
     end
-    calendar_method!('REQUEST') if calendar
+    calendar_message!('REQUEST') if calendar
   end
 
   def record_calendar_delivery

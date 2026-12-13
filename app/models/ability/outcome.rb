@@ -6,9 +6,13 @@ module Ability::Outcome
       can? :show, outcome.poll
     end
 
+    # Outcomes conclude a vote, so they need a closed poll that still exists,
+    # in a thread that is not locked.
     can [:create, :update], ::Outcome do |outcome|
-      !outcome.poll.active? &&
-      (outcome.admins.exists?(user.id) || (outcome.group.members_can_edit_discussions && outcome.members.exists?(user.id)))
+      outcome.poll.closed? && outcome.poll.kept? && !outcome.poll.topic.locked_at &&
+      (outcome.admins.exists?(user.id) ||
+        (outcome.members.exists?(user.id) &&
+          ((user.is_logged_in? && outcome.poll.author_id == user.id) || outcome.group.members_can_edit_discussions)))
     end
 
     can [:announce], ::Outcome do |outcome|

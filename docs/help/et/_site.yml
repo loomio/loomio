@@ -1,0 +1,28 @@
+site_title: Loomio abi
+menu: Menüü
+open_navigation: Ava navigeerimine
+close_navigation: Sule navigeerimine
+search: Otsi
+search_label: Otsi Loomio abist
+help_contents: Abi sisukord
+on_this_page: Sellel lehel
+page_navigation: Lehe navigeerimine
+previous: Eelmine
+next: Järgmine
+image_alt: Loomio abi ja dokumentatsioon
+languages: Keeled
+copy: Kopeeri
+copy_label: Kopeeri kood lõikelauale
+copied: Kopeeritud
+copy_failed: Kopeerimine ebaõnnestus
+machine_translation_notice: "See leht on masintõlgitud. Kui mõni sõna on vale või ebaselge, kirjuta aadressile %{email} ja parandame selle."
+alerts:
+  note: Märkus
+  tip: Nõuanne
+  important: Tähtis
+  warning: Hoiatus
+  caution: Ettevaatust
+sections:
+  User manual: Kasutusjuhend
+  Guides: Juhendid
+  Customer information: Klienditeave

@@ -7,7 +7,6 @@ ro:
     ios_install_description: În Safari, deschide meniul de partajare și selectează Adăugați la ecranul principal
   start_trial:
     title: Începeți o încercare gratuită a Loomio
-    intro: Vă mulțumim pentru interesul manifestat față de Loomio. Suntem încântați să vă oferim o perioadă de încercare gratuită de %{day} zile, astfel încât să puteți vedea dacă Loomio este potrivit pentru organizația dvs.
     lets_get_started: Să începem!
     your_name: Numele dumneavoastră
     your_email: Email-ul tau
@@ -26,6 +25,7 @@ ro:
     please_accept_the_terms: Vă rugăm să acceptați termenii
     how_did_you_hear_about_loomio: Cum ai auzit de Loomio?
     newsletter_intro: Ai vrea să afli despre noile funcții, interviuri cu clienții, studii de caz și anunțuri de la echipa Loomio?
+    intro: Partea asta e simplă — completează formularul pentru a începe perioada de probă gratuită
   tasks:
     tasks: Sarcini
     your_tasks: Sarcinile tale
@@ -43,6 +43,19 @@ ro:
     task_updated_not_done: Sarcina marcată ca neterminată
     no_tasks_assigned: Nu vă sunt atribuite sarcini
     task_placeholder: Introduceți o sarcină și {'@'}menționați pe cineva căruia să i-o atribuiți
+    status_todo: De făcut
+    status_done: Finalizate
+    due_any: Orice dată scadentă
+    due_overdue: Întârziate
+    due_next_7_days: Următoarele 7 zile
+    due_later: Mai târziu
+    due_none: Fără dată scadentă
+    assigned_anyone: Oricine
+    assigned_me: Atribuite mie
+    search_members: Caută membri
+    search_tasks: Caută sarcini
+    no_open_tasks: Nu ai sarcini deschise.
+    no_matching_tasks: Nicio sarcină nu corespunde filtrelor tale.
   templates:
     template_gallery: Galerie de șabloane
     title_template: Șablon %{title}
@@ -449,6 +462,8 @@ ro:
     title_label: Titlu
     hint: 'Sfat pentru data viitoare: încercați să evidențiați un text înainte de a da clic pe „Fixați”.'
   change_volume_form:
+    mobile_channel: "Mobil"
+    email_and_mobile_channel: "E-mail și mobil"
     context_title:
       thread: Setări de notificare pentru firele de discuție
       group: Setări de notificare de grup
@@ -614,6 +629,11 @@ ro:
   thread_nav:
     participants: Participanții
   sidebar:
+    getting_started: "Primii pași"
+    get_mobile_app: "Descarcă aplicația mobilă"
+    get_mobile_app_subtitle: "Folosește Loomio pe telefon sau tabletă"
+    add_profile_picture: "Adaugă o fotografie de profil"
+    add_profile_picture_subtitle: "Ajută-i pe ceilalți să te recunoască"
     my_groups: Grupurile mele
     other_groups: Alte grupuri
     all_groups: Toate grupurile
@@ -647,6 +667,7 @@ ro:
     direct_discussions: Discuții directe
     unread_discussions: Discuții necitite
     unread_threads_count: Fire de discuție necitite (%{count})
+    votes_count: 1 vot | {count} voturi
   strand_nav:
     newest: Cel mai nou
     oldest: Cel mai vechi
@@ -744,6 +765,7 @@ ro:
     dark_blue: Albastru închis
     whats_new: Ce este nou
     mobile_app_settings: Setări mobile
+    os: Sistem de operare
   membership_card:
     group_members: Membrii grupului
     poll_members: "%{pollType} membri"
@@ -1166,6 +1188,7 @@ ro:
     download_markdown: Descărcați Markdown
     markdown: Markdown
     vote_before_export: Votează înainte de a exporta. Acest fir de discuție are un sondaj care ascunde rezultatele până când votezi.
+    lock_thread_disabled_open_polls: Închide sondajele deschise înainte de a bloca acest fir
   formatting:
     formatting_tools: Instrumente de formatare a textului
     colors: Culori
@@ -1282,6 +1305,12 @@ ro:
     success: Acest grup a fost arhivat și este programat pentru ștergere definitivă în 2 săptămâni.
     scheduled_for_deletion: Acest grup este programat pentru ștergere permanentă în 2 săptămâni.
     deletion_after_grace_period: Acest grup este indisponibil și va fi șters definitiv după %{days} de zile
+    discard_title: Elimină grupul
+    discard_subgroup_title: Elimină subgrupul
+    discard_parent_body: Acest grup și subgrupurile lui vor fi ascunse imediat, iar abonamentul său Loomio va fi anulat. Datele grupului nu sunt șterse permanent automat și pot fi restaurate de un administrator al site-ului.
+    discard_body: Acest subgrup va fi ascuns imediat. Datele subgrupului nu sunt șterse permanent automat și pot fi restaurate de un administrator al site-ului.
+    discard_confirm: Scrie «%{name}» pentru a confirma
+    discard_success: Grup eliminat. Datele sale nu sunt șterse permanent automat și pot fi restaurate de un administrator al site-ului
   group_page:
     stats: Statistici de grup
     threads: Discutii
@@ -1568,6 +1597,15 @@ ro:
     reset_the_link: Resetați linkul
     email_addresses_placeholder: de exemplu helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Formular de invitație
+    invite_link: Link de invitație
+    shareable_invitation_message_label: Mesaj de copiat într-un e-mail sau chat
+    members_used: "%{used} din %{max} membri"
+    shareable_invitation_message: |-
+      Am creat grupul %{groupName} pe %{site_name} ca să putem discuta și lua decizii împreună. Alătură-te folosind acest link:
+      %{link}
+    trial_shareable_link_note: Copiază linkul de invitație și trimite-l prin e-mail sau chat ca să inviți oameni în grupul tău. După ce se alătură, le poți trimite notificări prin e-mail și pe mobil direct din Loomio. <a href="%{upgradeUrl}">Treci la un plan superior</a> ca să trimiți invitații prin e-mail.
+    include_intro_message: Include un mesaj introductiv
+    trial_shareable_invitation_message: 'Am început o perioadă de probă de 7 zile pe %{site_name} ca să vedem dacă ne poate ajuta să luăm decizii în %{groupName}. Apasă pe acest link ca să te alături și să încercăm împreună: %{link}'
   memberships_page:
     members: Membri
     name_label: Nume
@@ -1618,6 +1656,19 @@ ro:
     message_user: Mesaj %{name}
     recent_activity: Activitate recentă
     no_recent_activity: Nicio activitate recentă
+    activity: Activitate
+    activity_count: Nicio activitate recentă | 1 element recent | %{count} elemente recente
+    direct_threads: Fire directe
+    direct_threads_subtitle: Fire private
+    threads_subtitle: Discuții & fire directe
+    threads_count: Niciun fir | 1 fir | %{count} fire
+    no_threads: Niciun fir de afișat.
+    no_matching_threads: Niciun fir nu corespunde acestor filtre.
+    no_direct_threads_with_user: Încă nu ai fire directe cu %{name}.
+    polls_subtitle: Sondaje & propuneri
+    polls_count: Niciun sondaj | 1 sondaj | %{count} sondaje
+    groups_count: Niciun grup | 1 grup | %{count} grupuri
+    no_groups: Niciun grup de afișat.
   contact_request_form:
     modal_title: E-mail %{name}
     message_placeholder: Prezentați-vă și spuneți de ce doriți să luați legătura.
@@ -2009,6 +2060,11 @@ ro:
     name_gte_weighted_votes_cast: "%{name} are nevoie de cel puțin %{percent}% din voturile ponderate exprimate"
     name_lte_weighted_votes_cast: "%{name} nu trebuie să depășească %{percent}% din voturile ponderate exprimate"
   poll_common:
+    write_your_response: Scrie răspunsul tău
+    rank_at_least_one_candidate: Ordonează cel puțin un candidat
+    check_scores: Verifică scorurile
+    check_allocation: Verifică alocarea punctelor
+    reduce_allocation_by_points: Redu alocarea cu %{count} punct | Redu alocarea cu %{count} puncte
     superseded: Inlocuit
     outdated: Învechit
     need_help_with_templates: Aveți nevoie de ajutor pentru a vă crea propriile șabloane de decizie?
@@ -2161,6 +2217,7 @@ ro:
     unlocked: Deblocat
     no_threads_found_that_match_your_query_or_filters: Nu s-au găsit subiecte care să corespundă interogării sau filtrelor dvs.
     no_threads_found_that_match_your_filters: Nu s-au găsit subiecte care să corespundă filtrelor dvs.
+    new_thread: Fir nou
   members_panel:
     bot: Bot
     no_results: Nu s-au găsit membri
@@ -2703,15 +2760,20 @@ ro:
       party: Partid politic
       coop: De cooperare
       union: Uniune
-      board: Guvernare și consilii
       nonprofit: Nonprofit
-      membership: Organizație de membru
       professional: Firma de servicii profesionale
-      self_managing: Organizație autogestionată
       community: Comunitate
       government: Guvern/Administrație locală
       other: Altele
-      cohousing: Co-living și co-housing
+      board: Consilii și comitete
+      membership: Organizații de membri
+      self_managing: Echipe și cooperative autogestionate
+      cohousing: Comunități de locuire
+    category_descriptions:
+      board: Consilii de conducere, consilii și grupuri de lucru din organizații nonprofit, firme sau comunități
+      membership: Asociații, cluburi, sindicate, partide politice și mișcări
+      self_managing: Cooperative de lucrători, colective și echipe care decid prin consultare, consimțământ sau vot
+      cohousing: Locuire în comun, ecosate, cooperative de locuințe, condominii și asociații de proprietari
   report:
     start_on: Începe
     end_on: Termină la
@@ -3070,6 +3132,10 @@ ro:
   delete_discussion_form:
     discussion_deleted: Discuția a fost ștearsă
     body: Sigur vrei să ștergi acest fir de discuție?
+    body_with_deletion: Acest fir va fi ascuns imediat și șters permanent după %{days} zile.
+    body_reversible: Acest fir va fi ascuns imediat. Datele sale nu sunt șterse permanent automat și pot fi restaurate de un administrator al site-ului.
+    deleted_after_grace_period: Fir eliminat. Va fi șters permanent după %{days} zile
+    removed: Fir eliminat. Datele sale nu sunt șterse permanent automat și pot fi restaurate de un administrator al site-ului
   move_discussion_form:
     title: Mută discuția în alt grup
     body: Grup de destinații
@@ -3082,6 +3148,10 @@ ro:
     direct_thread: Fir direct
     direct_thread_hint: Toți cei care au participat vor păstra accesul. Tu și creatorul firului de discuție veți fi administratori ai firului de discuție.
     direct_thread_anonymous_poll: Subiectele care conțin sondaje anonime nu pot fi convertite în subiecte directe, deoarece acest lucru ar putea dezvălui cine a votat.
+    members_losing_access: 'Persoane care ar pierde dreptul de a participa: %{count}'
+    keep_members_as_guests: Păstrează aceste persoane ca invitați în acest fir
+    access_preview_error: Nu se poate verifica cine ar pierde dreptul de a participa
+    guest_access_unavailable: Nu se poate acorda acces ca invitat la această mutare
   auth:
     oauth_cancelled: Conectarea a fost anulată
     switching_accounts: Schimbarea conturilor. Vă rugăm să vă conectați cu detaliile noului cont.
@@ -3248,3 +3318,130 @@ ro:
     bounced: Returnare raportată
     complained: Reclamație de spam raportată
     skipped: E-mail netrimis
+  group_cards:
+    admins_count: 1 admin | {count} admini
+    members_count: 1 membru | {count} membri
+    delegates_count: 1 delegat | {count} delegați
+    polls_count: 1 sondaj | {count} sondaje
+    proposals_count: 1 propunere | {count} propuneri
+    needs_your_vote: 1 are nevoie de votul tău | {count} au nevoie de votul tău
+    no_open_polls: Niciun sondaj deschis
+    browse_files: Vezi fișierele
+    invite_get_started: Apasă aici pentru a începe
+    threads: Fire
+    threads_count: 1 fir | {count} fire
+    view_threads: Vezi firele
+    no_threads: Niciun fir
+    this_group_only: Doar acest grup
+    my_subgroups: Subgrupurile mele
+    all_subgroups: Toate subgrupurile
+    filter_tags: Filtrează etichetele
+    filter_groups: Filtrează grupurile
+    filter_subgroups: Filtrează subgrupurile
+    filter_qualifier_unread: necitite
+    filter_qualifier_direct: directe
+    filter_qualifier_locked: blocate
+    filter_qualifier_unlocked: deblocate
+    no_filtered_threads: Nu există fire {filters}
+    no_filtered_threads_with_tag: 'Nu există fire {filters} cu eticheta: {tag}'
+    no_threads_with_tag: 'Nu există fire cu eticheta: {tag}'
+    recent_count: "{count} recente"
+    need_vote_count: 1 necesită vot | {count} necesită vot
+    open_count: "{count} deschise"
+    files_count: 1 fișier | {count} fișiere
+  onboarding_card:
+    verified_badge: Verificat
+    view_plans: Vezi planurile
+    upgrade_now: Treci acum la un plan superior
+    extend_trial_title: Deblochează încă 30 de zile și o sesiune gratuită de instruire
+    trial_verified: Am văzut grupul tău și suntem aici să te ajutăm. Acum poți trimite invitații prin e-mail — continuă pentru a debloca încă 30 de zile, funcții Pro și o sesiune gratuită de instruire cu echipa noastră.
+    trial_extended_title: Ai deblocat încă 30 de zile și o sesiune gratuită de instruire
+    book_training_call: Programează o sesiune de instruire
+    extend_trial_initial: Deblochează încă 30 de zile și o sesiune gratuită de instruire cu un membru al echipei Loomio când alte {count} persoane se alătură grupului.
+    extend_trial_remaining: Deblochează încă 30 de zile și o sesiune gratuită de instruire cu un membru al echipei Loomio când încă o persoană se alătură grupului. | Deblochează încă 30 de zile și o sesiune gratuită de instruire cu un membru al echipei Loomio când încă {count} persoane se alătură grupului.
+    trial_extended_description: Perioada ta de probă a fost prelungită cu 30 de zile.
+    trial_approved: 'Perioadă de probă aprobată: acum poți {link}'
+    invite_people_via_email: invita persoane prin e-mail
+  dashboard_cards:
+    all_groups: Toate grupurile
+    unread_count: "{count} necitite"
+    direct: Directe
+    direct_count: "{count} directe"
+    people: Persoane
+    recently_online: Online recent
+    recently_online_count: "{count} online recent"
+    your_tasks: Sarcinile tale
+    tasks_todo_count: "{count} de făcut"
+    bookmarks_saved_count: "{count} salvate"
+    search_people: Caută persoane
+    direct_thread: Fir direct
+    view_profile: Vezi profilul
+    no_people_found: Nicio persoană găsită
+  group_settings_panel:
+    subtitle: Opțiunile grupului
+    group_administration: Administrarea grupului
+    your_membership: Calitatea ta de membru
+    integrations_and_data: Integrări & date
+    leave_or_delete: Părăsește sau șterge
+    edit_group_description: Actualizează numele, descrierea, sigla, fotografia de copertă, confidențialitatea și permisiunile membrilor grupului.
+    edit_tags_description: Creează, redenumește, îmbină și colorează etichetele folosite pentru a organiza firele și sondajele.
+    manage_subscription_description: Vezi planul tău, detaliile de facturare și limitele de membri.
+    change_volume_description: Alege cât de des primești notificări prin e-mail și push de la acest grup.
+    email_group_description: Începe un fir nou în acest grup trimițând un e-mail la această adresă.
+    group_stats_description: Vezi activitatea membrilor, implicarea în fire și participarea la vot de-a lungul timpului.
+    become_coordinator_description: Preia permisiunile de admin al acestui grup.
+    chatbots_description: Conectează Slack, Mattermost, Discord sau alte aplicații de chat pentru a publica noutăți din grup.
+    api_docs_description: Configurează accesul API și webhookurile pentru a integra Loomio cu propriile instrumente.
+    export_data_description: Descarcă o copie a firelor, sondajelor, comentariilor și membrilor acestui grup.
+    leave_group_description: Părăsește acest grup și nu mai primi notificări.
+    destroy_group_description: Programează ștergerea definitivă a acestui grup și a conținutului său.
+    email_group_title: Trimite un e-mail pentru a începe un fir
+  pagination:
+    page_of: Pagina {page} din {total}
+    previous_page: Pagina anterioară
+    next_page: Pagina următoare
+    sort_by: Sortează după
+    per_page: Pe pagină
+    jump_to_page: Mergi la pagina
+    sort:
+      recent_activity: Activitate recentă
+      newest: Cele mai noi
+      oldest: Cele mai vechi
+      closing_soon: Se închid curând
+      name: Nume
+      last_seen: Ultima prezență
+  onboarding_prompt:
+    title: Spune-ne câte ceva despre grupul tău
+    subtitle: Ne ajută să adaptăm sfaturile și sprijinul în perioada de probă
+    pain_points_label: Ce vă încurcă acum?
+    pain_points_hint: Alege cel mult 2
+    description_label: Care e scopul acestui grup?
+    description_hint: Se afișează celor pe care îi inviți
+    trial_intent_label: Ce discuție sau decizie te preocupă acum?
+    trial_intent_placeholder: Opțional
+    skip: Sari peste
+    save: Salvează
+    saved: Salvat
+    pains:
+      too_many_meetings: Ședințe prea lungi / prea multe ședințe
+      confusing_email_or_chat: Fire de e-mail sau conversații pe chat dezordonate
+      decisions_get_stuck: Decizii blocate
+      not_everyone_can_participate: E greu să participe toată lumea
+      poor_decision_records: Deciziile și motivele nu sunt consemnate clar
+      few_voices_dominate: Câteva voci domină
+      unclear_who_decides: Nu e clar cine decide
+      voting_without_discussion: Vot fără suficientă discuție
+  user_settings_page:
+    profile_and_preferences: Profil și preferințe
+    security_and_accounts: Securitate și conturi
+    deactivate_or_delete: Dezactivează sau șterge
+    edit_profile_description: Actualizează numele, adresa de e-mail, poza de profil, fusul orar și limba.
+    notification_preferences_description: Alege cum și când primești notificări prin e-mail și push.
+    mobile_settings_description: Gestionează setările de notificare și de dispozitiv pentru aplicația mobilă.
+    theme_description: Alege tema luminoasă, întunecată sau setarea dispozitivului.
+    change_password_description: Actualizează parola cu care te conectezi.
+    passkeys_description: Conectează-te rapid și sigur cu o cheie de acces de pe dispozitivul tău.
+    api_access: Acces API
+    api_access_description: Vezi cheia ta API de utilizator și ID-urile grupurilor pentru a conecta agenți și alte instrumente.
+    merge_accounts_description: Unește un alt cont Loomio cu acesta.
+    sign_out_description: Deconectează-te de la Loomio pe acest dispozitiv.

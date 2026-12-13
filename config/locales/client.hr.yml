@@ -7,7 +7,6 @@ hr:
     ios_install_description: U pregledniku Safari otvori Dijeli i odaberi Dodaj na početni zaslon
   start_trial:
     title: Započnite besplatnu probnu verziju Loomija
-    intro: Hvala vam na interesu za Loomio. Drago nam je što vam možemo ponuditi %{day}-dnevno besplatno probno razdoblje kako biste mogli vidjeti odgovara li Loomio vašoj organizaciji.
     lets_get_started: Započnimo!
     your_name: Tvoje ime
     your_email: Tvoj email
@@ -26,6 +25,7 @@ hr:
     please_accept_the_terms: Molimo prihvatite uvjete
     how_did_you_hear_about_loomio: Kako ste čuli za Loomio?
     newsletter_intro: Želite li čuti o novim značajkama, intervjuima s kupcima, studijama slučaja i najavama Loomio tima?
+    intro: Ovaj je dio jednostavan — ispunite obrazac i započnite besplatno probno razdoblje
   tasks:
     tasks: Zadaci
     your_tasks: Vaši zadaci
@@ -43,6 +43,19 @@ hr:
     task_updated_not_done: Zadatak označen kao neizvršen
     no_tasks_assigned: Nema zadataka koji su vam dodijeljeni
     task_placeholder: Unesite zadatak i {'@'}spomenite nekoga da ga dodijeli
+    status_todo: Za obaviti
+    status_done: Obavljeno
+    due_any: Bilo koji rok
+    due_overdue: Rok je prošao
+    due_next_7_days: Sljedećih 7 dana
+    due_later: Kasnije
+    due_none: Bez roka
+    assigned_anyone: Bilo tko
+    assigned_me: Dodijeljeno meni
+    search_members: Pretražite članove
+    search_tasks: Pretražite zadatke
+    no_open_tasks: Nemate otvorenih zadataka.
+    no_matching_tasks: Nema zadataka koji odgovaraju vašim filtrima.
   templates:
     template_gallery: Galerija predložaka
     title_template: Predložak %{title}
@@ -449,6 +462,8 @@ hr:
     title_label: Titula
     hint: 'Savjet za sljedeći put: pokušajte označiti tekst prije nego što kliknete "Prikvači".'
   change_volume_form:
+    mobile_channel: "Mobitel"
+    email_and_mobile_channel: "E-pošta i mobitel"
     context_title:
       thread: Postavke obavijesti o temama
       group: Postavke grupnih obavijesti
@@ -614,6 +629,11 @@ hr:
   thread_nav:
     participants: Sudionici
   sidebar:
+    getting_started: "Početak rada"
+    get_mobile_app: "Preuzmi mobilnu aplikaciju"
+    get_mobile_app_subtitle: "Koristi Loomio na telefonu ili tabletu"
+    add_profile_picture: "Dodaj profilnu sliku"
+    add_profile_picture_subtitle: "Pomozi drugima da te prepoznaju"
     my_groups: Moje grupe
     other_groups: Ostale grupe
     all_groups: Sve grupe
@@ -647,6 +667,7 @@ hr:
     direct_discussions: Izravne rasprave
     unread_discussions: Nepročitane rasprave
     unread_threads_count: Nepročitane teme (%{count})
+    votes_count: 1 glas | {count} glasova
   strand_nav:
     newest: Najnoviji
     oldest: Najstariji
@@ -744,6 +765,7 @@ hr:
     dark_blue: Tamnoplava
     whats_new: Što je novo
     mobile_app_settings: Postavke za mobilne uređaje
+    os: OS
   membership_card:
     group_members: Članovi grupe
     poll_members: "%{pollType} članova"
@@ -1168,6 +1190,7 @@ hr:
     download_markdown: Preuzmi Markdown
     markdown: Markdown
     vote_before_export: Glasajte prije izvoza. Ova tema ima anketu koja skriva rezultate dok ne glasate.
+    lock_thread_disabled_open_polls: Zatvorite otvorene ankete prije zaključavanja ove niti
   formatting:
     formatting_tools: Alati za oblikovanje teksta
     colors: Boje
@@ -1284,6 +1307,12 @@ hr:
     success: Ova je grupa arhivirana i zakazano je za trajno brisanje za 2 tjedna.
     scheduled_for_deletion: Trajno brisanje ove grupe planirano je za 2 tjedna
     deletion_after_grace_period: Ova grupa nije dostupna i bit će trajno izbrisana nakon %{days} dana
+    discard_title: Ukloni grupu
+    discard_subgroup_title: Ukloni podgrupu
+    discard_parent_body: Ova grupa i njezine podgrupe bit će odmah uklonjene iz prikaza, a njezina pretplata na Loomio bit će otkazana. Podaci grupe ne brišu se automatski trajno i administrator stranice ih može vratiti.
+    discard_body: Ova podgrupa bit će odmah uklonjena iz prikaza. Podaci podgrupe ne brišu se automatski trajno i administrator stranice ih može vratiti.
+    discard_confirm: Upišite '%{name}' za potvrdu
+    discard_success: Grupa je uklonjena. Njezini podaci ne brišu se automatski trajno i administrator stranice ih može vratiti
   group_page:
     stats: Grupna statistika
     threads: niti
@@ -1570,6 +1599,15 @@ hr:
     reset_the_link: Resetiraj vezu
     email_addresses_placeholder: npr. helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Obrazac za pozivnicu
+    invite_link: Poveznica za poziv
+    shareable_invitation_message_label: Poruka za kopiranje u e-poštu ili chat
+    members_used: "%{used} od %{max} članova"
+    shareable_invitation_message: |-
+      Postavio/la sam grupu %{groupName} na %{site_name} kako bismo zajedno raspravljali i donosili odluke. Pridružite se putem ove poveznice:
+      %{link}
+    trial_shareable_link_note: Kopirajte poveznicu za poziv i pošaljite je e-poštom ili chatom kako biste pozvali ljude u svoju grupu. Kad se pridruže, možete im slati obavijesti e-poštom i na mobitel izravno iz Loomija. <a href="%{upgradeUrl}">Nadogradite svoj plan</a> za slanje pozivnica e-poštom.
+    include_intro_message: Uključite uvodnu poruku
+    trial_shareable_invitation_message: 'Pokrenuo sam probno razdoblje od 7 dana za %{site_name} kako bismo vidjeli može li pomoći u donošenju odluka u grupi %{groupName}. Kliknite ovu poveznicu i pridružite se kako bismo ga isprobali: %{link}'
   memberships_page:
     members: Članovi
     name_label: Ime
@@ -1620,6 +1658,19 @@ hr:
     message_user: Pošalji poruku %{name}
     recent_activity: Nedavna aktivnost
     no_recent_activity: Nema nedavnih aktivnosti
+    activity: Aktivnost
+    activity_count: Nema nedavnih aktivnosti | 1 nedavna stavka | %{count} nedavnih stavki
+    direct_threads: Izravne niti
+    direct_threads_subtitle: Privatne niti
+    threads_subtitle: Rasprave & izravne niti
+    threads_count: Nema niti | 1 nit | %{count} niti
+    no_threads: Nema niti za prikaz.
+    no_matching_threads: Nijedna nit ne odgovara ovim filtrima.
+    no_direct_threads_with_user: Još nema izravnih niti s %{name}.
+    polls_subtitle: Ankete & prijedlozi
+    polls_count: Nema anketa | 1 anketa | %{count} anketa
+    groups_count: Nema grupa | 1 grupa | %{count} grupa
+    no_groups: Nema grupa za prikaz.
   contact_request_form:
     modal_title: Email %{name}
     message_placeholder: Predstavite se i recite zašto želite uspostaviti kontakt.
@@ -2013,6 +2064,11 @@ hr:
     name_gte_weighted_votes_cast: "%{name} treba barem %{percent}% danih ponderiranih glasova"
     name_lte_weighted_votes_cast: "%{name} ne smije prelaziti %{percent}% danih ponderiranih glasova"
   poll_common:
+    write_your_response: Napišite svoj odgovor
+    rank_at_least_one_candidate: Rangirajte barem jednog kandidata
+    check_scores: Provjerite ocjene
+    check_allocation: Provjerite raspodjelu bodova
+    reduce_allocation_by_points: Smanjite ukupan broj bodova za %{count} | Smanjite ukupan broj bodova za %{count}
     superseded: Zamijenjeno
     outdated: Zastario
     need_help_with_templates: Trebate li pomoć u izradi vlastitih predložaka odluka?
@@ -2165,6 +2221,7 @@ hr:
     unlocked: Otključan
     no_threads_found_that_match_your_query_or_filters: Nisu pronađene teme koje odgovaraju vašem upitu ili filterima
     no_threads_found_that_match_your_filters: Nisu pronađene teme koje odgovaraju vašim filterima
+    new_thread: Nova nit
   members_panel:
     bot: Bot
     no_results: Nema pronađenih članova
@@ -2707,15 +2764,20 @@ hr:
       party: Politička stranka
       coop: Zadruga
       union: Unija
-      board: Upravljanje i odbori
       nonprofit: neprofitna
-      membership: Organizacija članstva
       professional: Tvrtka za profesionalne usluge
-      self_managing: Samoupravna organizacija
       community: Grupa zajednice
       government: Vlada/Lokalna uprava
       other: ostalo
-      cohousing: Zajednički život i zajedničko stanovanje
+      board: Odbori i povjerenstva
+      membership: Članske organizacije
+      self_managing: Samoupravni timovi i zadruge
+      cohousing: Stambene zajednice
+    category_descriptions:
+      board: Odbori, vijeća i radne grupe neprofitnih organizacija, tvrtki ili zajednica
+      membership: Udruge, klubovi, sindikati, političke stranke i pokreti
+      self_managing: Radničke zadruge, kolektivi i timovi koji odlučuju savjetovanjem, pristankom ili glasanjem
+      cohousing: Zajedničko stanovanje, ekosela, stambene zadruge, zajednice suvlasnika i udruge vlasnika nekretnina
   report:
     start_on: Počnite dalje
     end_on: Kraj na
@@ -3071,6 +3133,10 @@ hr:
   delete_discussion_form:
     discussion_deleted: Rasprava je izbrisana
     body: Jeste li sigurni da želite izbrisati ovu temu?
+    body_with_deletion: Ova nit bit će odmah uklonjena iz prikaza i trajno izbrisana nakon %{days} dana.
+    body_reversible: Ova nit bit će odmah uklonjena iz prikaza. Njezini podaci ne brišu se automatski trajno i administrator stranice ih može vratiti.
+    deleted_after_grace_period: Nit je uklonjena. Bit će trajno izbrisana nakon %{days} dana
+    removed: Nit je uklonjena. Njezini podaci ne brišu se automatski trajno i administrator stranice ih može vratiti
   move_discussion_form:
     title: Premjesti raspravu u drugu grupu
     body: Odredišna grupa
@@ -3083,6 +3149,10 @@ hr:
     direct_thread: Izravna nit
     direct_thread_hint: Svi koji su sudjelovali zadržat će pristup. Vi i kreator teme bit ćete administratori teme.
     direct_thread_anonymous_poll: Teme koje sadrže anonimne ankete ne mogu se pretvoriti u izravne teme jer bi to moglo otkriti tko je glasao
+    members_losing_access: 'Osobe koje bi izgubile pravo sudjelovanja: %{count}'
+    keep_members_as_guests: Zadržite ove osobe kao goste ove niti
+    access_preview_error: Nije moguće provjeriti tko bi izgubio pravo sudjelovanja
+    guest_access_unavailable: Pri ovom premještanju nije moguće dodijeliti pristup gostima
   auth:
     oauth_cancelled: Prijava je otkazana
     switching_accounts: Prebacivanje računa. Prijavite se s novim podacima računa.
@@ -3249,3 +3319,130 @@ hr:
     bounced: Prijavljen povrat e-pošte
     complained: Prijavljena neželjena pošta
     skipped: E-pošta nije poslana
+  group_cards:
+    admins_count: 1 admin | {count} admina
+    members_count: 1 član | {count} članova
+    delegates_count: 1 delegat | {count} delegata
+    polls_count: 1 anketa | {count} anketa
+    proposals_count: 1 prijedlog | {count} prijedloga
+    needs_your_vote: 1 čeka vaš glas | {count} čeka vaš glas
+    no_open_polls: Nema otvorenih anketa
+    browse_files: Pogledajte datoteke
+    invite_get_started: Kliknite ovdje za početak
+    threads: Niti
+    threads_count: 1 nit | {count} niti
+    view_threads: Pogledajte niti
+    no_threads: Nema niti
+    this_group_only: Samo ova grupa
+    my_subgroups: Moje podgrupe
+    all_subgroups: Sve podgrupe
+    filter_tags: Filtrirajte oznake
+    filter_groups: Filtrirajte grupe
+    filter_subgroups: Filtrirajte podgrupe
+    filter_qualifier_unread: nepročitanih
+    filter_qualifier_direct: izravnih
+    filter_qualifier_locked: zaključanih
+    filter_qualifier_unlocked: otključanih
+    no_filtered_threads: Nema {filters} niti
+    no_filtered_threads_with_tag: 'Nema {filters} niti s oznakom: {tag}'
+    no_threads_with_tag: 'Nema niti s oznakom: {tag}'
+    recent_count: "{count} nedavnih"
+    need_vote_count: 1 čeka glas | {count} čeka glas
+    open_count: "{count} otvorenih"
+    files_count: 1 datoteka | {count} datoteka
+  onboarding_card:
+    verified_badge: Potvrđeno
+    view_plans: Pogledajte pakete
+    upgrade_now: Nadogradite sada
+    extend_trial_title: Osigurajte 30 dodatnih dana & besplatan poziv za obuku
+    trial_verified: Pregledali smo vašu grupu i tu smo da pomognemo. Sada možete slati pozivnice e-poštom — nastavite kako biste osigurali 30 dodatnih dana, Pro značajke i besplatan poziv za obuku s našim timom.
+    trial_extended_title: Osigurano 30 dodatnih dana & besplatan poziv za obuku
+    book_training_call: Rezervirajte poziv za obuku
+    extend_trial_initial: Osigurajte 30 dodatnih dana i besplatan poziv za obuku s članom Loomio tima kada se grupi pridruži {count} drugih osoba.
+    extend_trial_remaining: Osigurajte 30 dodatnih dana i besplatan poziv za obuku s članom Loomio tima kada se grupi pridruži još 1 osoba. | Osigurajte 30 dodatnih dana i besplatan poziv za obuku s članom Loomio tima kada se grupi pridruži još {count} osoba.
+    trial_extended_description: Vaše probno razdoblje produljeno je za 30 dana.
+    trial_approved: 'Probno razdoblje odobreno: sada možete {link}'
+    invite_people_via_email: pozivati osobe e-poštom
+  dashboard_cards:
+    all_groups: Sve grupe
+    unread_count: "{count} nepročitanih"
+    direct: Izravne
+    direct_count: "{count} izravnih"
+    people: Osobe
+    recently_online: Nedavno na mreži
+    recently_online_count: "{count} nedavno na mreži"
+    your_tasks: Vaši zadaci
+    tasks_todo_count: "{count} za obaviti"
+    bookmarks_saved_count: "{count} spremljenih"
+    search_people: Pretražite osobe
+    direct_thread: Izravna nit
+    view_profile: Pogledajte profil
+    no_people_found: Nema pronađenih osoba
+  group_settings_panel:
+    subtitle: Opcije grupe
+    group_administration: Upravljanje grupom
+    your_membership: Vaše članstvo
+    integrations_and_data: Integracije i podaci
+    leave_or_delete: Napuštanje ili brisanje
+    edit_group_description: Uredite naziv, opis, logotip, naslovnu fotografiju, privatnost i ovlasti članova grupe.
+    edit_tags_description: Izradite, preimenujte, spojite i obojite oznake za organiziranje niti i anketa.
+    manage_subscription_description: Pogledajte svoj paket, podatke za naplatu i ograničenja broja članova.
+    email_group_description: Pokrenite novu nit u ovoj grupi slanjem e-pošte na ovu adresu.
+    group_stats_description: Pratite aktivnost članova, sudjelovanje u nitima i glasanju kroz vrijeme.
+    become_coordinator_description: Preuzmite ovlasti admina ove grupe.
+    chatbots_description: Povežite Slack, Mattermost, Discord ili druge alate za razgovor radi objave novosti iz grupe.
+    api_docs_description: Postavite API pristup i webhookove za povezivanje Loomija s vlastitim alatima.
+    export_data_description: Preuzmite kopiju niti, anketa, komentara i članova ove grupe.
+    leave_group_description: Napustite ovu grupu i prestanite primati obavijesti.
+    destroy_group_description: Zakažite trajno brisanje ove grupe i njezina sadržaja.
+    change_volume_description: Odabir učestalosti primanja obavijesti e-poštom i push obavijesti iz ove grupe.
+    email_group_title: Pošaljite e-poštu za pokretanje niti
+  pagination:
+    page_of: Stranica {page} od {total}
+    previous_page: Prethodna stranica
+    next_page: Sljedeća stranica
+    sort_by: Poredaj po
+    per_page: Po stranici
+    jump_to_page: Idite na stranicu
+    sort:
+      recent_activity: Nedavna aktivnost
+      newest: Najnovije
+      oldest: Najstarije
+      closing_soon: Uskoro se zatvara
+      name: Naziv
+      last_seen: Zadnji posjet
+  onboarding_prompt:
+    title: Recite nam nešto o svojoj grupi
+    subtitle: Pomaže nam prilagoditi savjete i podršku tijekom probnog razdoblja
+    pain_points_label: Što vam trenutačno otežava rad?
+    description_label: Čemu služi ova grupa?
+    description_hint: Vidljivo osobama koje pozovete
+    trial_intent_label: Koja vam je rasprava ili odluka trenutačno najvažnija?
+    trial_intent_placeholder: Neobavezno
+    skip: Preskočite
+    save: Spremite
+    saved: Spremljeno
+    pains:
+      too_many_meetings: Sastanci traju predugo / previše sastanaka
+      confusing_email_or_chat: Nepregledne niti e-pošte ili razgovori u chatu
+      decisions_get_stuck: Odlučivanje zapinje
+      not_everyone_can_participate: Teško je svima sudjelovati
+      poor_decision_records: Odluke i obrazloženja nisu jasno zabilježeni
+      few_voices_dominate: Nekoliko ljudi vodi glavnu riječ
+      unclear_who_decides: Nije jasno tko odlučuje
+      voting_without_discussion: Glasanje bez dovoljno rasprave
+    pain_points_hint: Odabir do 2
+  user_settings_page:
+    profile_and_preferences: Profil i postavke
+    security_and_accounts: Sigurnost i računi
+    deactivate_or_delete: Deaktivirajte ili izbrišite
+    edit_profile_description: Ažurirajte ime, e-adresu, profilnu sliku, vremensku zonu i jezik.
+    mobile_settings_description: Upravljajte postavkama obavijesti i uređaja za mobilnu aplikaciju.
+    change_password_description: Ažurirajte lozinku za prijavu.
+    passkeys_description: Prijavite se brzo i sigurno pristupnim ključem na svom uređaju.
+    api_access: API pristup
+    api_access_description: Pregledajte svoj korisnički API ključ i ID-jeve grupa za povezivanje agenata i drugih alata.
+    merge_accounts_description: Spojite drugi Loomio račun s ovim.
+    sign_out_description: Odjavite se iz Loomija na ovom uređaju.
+    notification_preferences_description: Odabir načina i vremena primanja obavijesti e-poštom i push obavijesti.
+    theme_description: Odabir svijetle ili tamne teme ili teme prema postavci vašeg uređaja.

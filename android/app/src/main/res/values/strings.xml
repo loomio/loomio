@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Loomio</string>
+    <string name="notification_channel_name">Loomio activity</string>
+    <string name="notification_channel_description">Notifications from your connected Loomio servers</string>
+</resources>

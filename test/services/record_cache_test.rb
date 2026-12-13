@@ -18,7 +18,8 @@ class RecordCacheTest < ActiveSupport::TestCase
     'Comment' => RecordCache::Loaders::Comment,
     'MembershipRequest' => RecordCache::Loaders::MembershipRequest,
     'SearchResult' => RecordCache::Loaders::SearchResult,
-    'TopicItem' => RecordCache::Loaders::TopicItem
+    'TopicItem' => RecordCache::Loaders::TopicItem,
+    'Task' => RecordCache::Loaders::Task
   }.freeze
 
   def capture_sql
@@ -346,6 +347,7 @@ class RecordCacheTest < ActiveSupport::TestCase
     items = TopicItem.where(topic_id: topic.id).order(:id).to_a
     cache = RecordCache.new
     cache.scope[:anonymous_polls_by_topic_id] = {topic.id => false}
+    cache.scope[:active_polls_counts_by_topic_id] = {topic.id => 0}
 
     queries = capture_sql do
       cache.add_topics([topic])

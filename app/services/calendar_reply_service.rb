@@ -1,7 +1,19 @@
 class CalendarReplyService
   ICON_BY_PARTSTAT = EventCalendarService::PARTSTAT_BY_ICON.invert.freeze
   CALENDAR_BYTES_MAX = 100_000
-  TRUSTED_CALENDAR_SENDERS = {'calendar-notification@google.com' => 'google.com'}.freeze
+  # Calendar services that send attendance replies from a provider mailbox
+  # rather than the attendee's own address. Each entry maps the normalized
+  # From address to the DKIM signing domain(s) that must pass authentication.
+  # The private route token, ATTENDEE, ORGANIZER, UID, revision, and poll
+  # permissions still apply.
+  TRUSTED_CALENDAR_SENDERS = {
+    'calendar-notification@google.com' => %w[google.com],
+    'noreply@email.apple.com' => %w[email.apple.com apple.com],
+    'calendar-notification@yahoo.com' => %w[yahoo.com],
+    'calendar-noreply@yahoo.com' => %w[yahoo.com],
+    'noreply@zohocalendar.com' => %w[zohocalendar.com zoho.com],
+    'calendar@zoho.com' => %w[zoho.com]
+  }.freeze
 
   def self.process(email)
     new(email).process
@@ -74,16 +86,10 @@ class CalendarReplyService
     sender = EmailAddress.normalize(@email.sender_email)
     return true if invitation.email == sender
 
-    # Google Calendar sends attendance replies on behalf of its users. Trust
-    # only its specific notification mailbox with a verified Google signature;
-    # the private route, attendee, UID, revision, and permissions still apply.
-    domain = TRUSTED_CALENDAR_SENDERS[sender]
-    return false unless domain
+    domains = TRUSTED_CALENDAR_SENDERS[sender]
+    return false unless domains
 
-    @email.header('authentication-results').to_s.split(';').any? do |result|
-      result.match?(/\bdkim=pass\b/i) &&
-        result.match?(/\bheader\.(?:d|i)=(?:[^\s;@]*@)?#{Regexp.escape(domain)}(?:\s|\z)/i)
-    end
+    dkim_pass_for_any?(domains)
   end
 
   def calendar_parts(part, depth = 0)
@@ -101,9 +107,20 @@ class CalendarReplyService
     # Haraka strips sender-provided Authentication-Results and adds its own.
     # A positive aligned result is required; an absent result is not a pass.
     domain = Regexp.escape(@email.sender_hostname)
-    @email.header('authentication-results').to_s.split(';').any? do |result|
+    return true if @email.header('authentication-results').to_s.split(';').any? do |result|
       (result.match?(/\bdmarc=pass\b/i) && result.match?(/\bheader\.from=#{domain}(?:\s|\z)/i)) ||
         (result.match?(/\bdkim=pass\b/i) && result.match?(/\bheader\.(?:d|i)=(?:[^\s;@]*@)?(?:[a-z0-9-]+\.)*#{domain}(?:\s|\z)/i))
+    end
+
+    trusted_domains = TRUSTED_CALENDAR_SENDERS[EmailAddress.normalize(@email.sender_email)]
+    trusted_domains.present? && dkim_pass_for_any?(trusted_domains)
+  end
+
+  def dkim_pass_for_any?(domains)
+    @email.header('authentication-results').to_s.split(';').any? do |result|
+      result.match?(/\bdkim=pass\b/i) && domains.any? do |domain|
+        result.match?(/\bheader\.(?:d|i)=(?:[^\s;@]*@)?#{Regexp.escape(domain)}(?:\s|\z)/i)
+      end
     end
   end
 end

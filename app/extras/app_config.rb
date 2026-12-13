@@ -27,9 +27,27 @@ class AppConfig
     @release ||= `git rev-parse HEAD`.strip.presence || File.mtime("app").to_i.to_s
   end
 
-  def self.group_deletion_delay_days
-    ENV.fetch("GROUP_DELETION_DELAY_DAYS", 90).to_i
+  def self.discarded_group_deletion_after_days
+    positive_integer_env("LOOMIO_DELETE_DISCARDED_GROUPS_AFTER_X_DAYS")
   end
+
+  def self.discarded_subgroup_deletion_after_days
+    positive_integer_env("LOOMIO_DELETE_DISCARDED_SUBGROUPS_AFTER_X_DAYS")
+  end
+
+  def self.discarded_thread_deletion_after_days
+    positive_integer_env("LOOMIO_DELETE_DISCARDED_THREADS_AFTER_X_DAYS")
+  end
+
+  def self.orphan_user_deletion_after_days
+    positive_integer_env("LOOMIO_DELETE_ORPHAN_USERS_AFTER_X_DAYS")
+  end
+
+  def self.positive_integer_env(key)
+    value = ENV[key]
+    value.to_i if value&.match?(/\A[1-9][0-9]*\z/)
+  end
+  private_class_method :positive_integer_env
 
   def self.default_onboarding_group_id
     ENV["DEFAULT_ONBOARDING_GROUP_ID"].presence&.to_i
@@ -113,7 +131,6 @@ class AppConfig
       grey800: "#121212",
       white: "#FFFFFF"
     }
-    default_hocuspocus_url = Rails.env.production? ? "wss://hocuspocus.#{ENV['CANONICAL_HOST']}" : "ws://localhost:4444"
 
     light = {
       background: ENV['THEME_LIGHT_BACKGROUND'],
@@ -155,12 +172,13 @@ class AppConfig
       warning: ENV['THEME_DARK_WARNING']
     }
 
+    site_name = ENV['SITE_NAME'].presence || ENV['CANONICAL_HOST'].presence
+
     {
       brand_colors: brand_colors,
-      site_name: ENV.fetch('SITE_NAME', 'Loomio'),
-      site_short_name: ENV.fetch('SITE_SHORT_NAME', ENV.fetch('SITE_NAME', 'Loomio')),
+      site_name: site_name,
+      site_short_name: ENV['SITE_SHORT_NAME'].presence || site_name,
       site_description: ENV.fetch('SITE_DESCRIPTION', I18n.t('email.loomio_app_description')),
-      hocuspocus_url: ENV.fetch('HOCUSPOCUS_URL', default_hocuspocus_url),
       terms_url: ENV['TERMS_URL'],
       privacy_url: ENV['PRIVACY_URL'],
       canonical_host: ENV['CANONICAL_HOST'],
@@ -217,6 +235,7 @@ class AppConfig
       demos: demo_groups_enabled?,
       trials: ENV.fetch('FEATURES_TRIALS', false),
       trial_days: ENV.fetch('TRIAL_DAYS', nil),
+      training_call_url: ENV['LOOMIO_TRAINING_CALL_URL'].presence,
       gray_sidebar_logo_in_dark_mode: ENV.fetch('FEATURES_GRAY_SIDEBAR_LOGO_IN_DARK_MODE', false),
       new_thread_button: !!ENV.fetch('FEATURES_NEW_THREAD_BUTTON', false),
       local_login: local_login_enabled?,
@@ -230,7 +249,7 @@ class AppConfig
       explore_public_groups: ENV.fetch('FEATURES_EXPLORE_PUBLIC_GROUPS', false),
       restrict_explore_to_signed_in_users: ENV.fetch('LOOMIO_RESTRICT_EXPLORE_TO_SIGNED_IN_USERS', false),
       template_gallery: ENV.fetch('FEATURES_TEMPLATE_GALLERY', false),
-      show_contact: ENV.fetch('FEATURES_SHOW_CONTACT', false),
+      show_contact: ENV['FEATURES_SHOW_CONTACT'].present?,
       show_contact_consent: ENV.fetch('FEATURES_SHOW_CONTACT_CONSENT', false),
       sso_disable_edit_profile: sso_disable_edit_user_profile?,
       sentry_sample_rate: ENV.fetch('SENTRY_SAMPLE_RATE', 0.05).to_f,

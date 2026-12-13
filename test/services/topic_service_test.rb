@@ -297,6 +297,34 @@ class TopicServiceTest < ActiveSupport::TestCase
     assert_equal @group.id, @topic.reload.group_id
   end
 
+  test "move from direct to group clears guest flag for destination group members while keeping non-member guests" do
+    author = users(:admin)
+    destination_member = users(:member)
+    non_member_guest = users(:alien)
+
+    direct = DiscussionService.create(params: { title: "Direct Draft", private: true }, actor: author)
+    topic = direct.topic
+    topic.add_guest!(destination_member, author)
+    topic.add_guest!(non_member_guest, author)
+
+    assert topic.topic_readers.find_by!(user: author).guest
+    assert topic.topic_readers.find_by!(user: destination_member).guest
+    assert topic.topic_readers.find_by!(user: non_member_guest).guest
+
+    TopicService.move(topic: topic, params: { group_id: @group.id }, actor: author)
+
+    author_reader = topic.topic_readers.find_by!(user: author)
+    member_reader = topic.topic_readers.find_by!(user: destination_member)
+    guest_reader = topic.topic_readers.find_by!(user: non_member_guest)
+
+    assert_equal @group.id, topic.reload.group_id
+    assert_not author_reader.guest
+    assert author_reader.admin
+    assert_not member_reader.guest
+    assert guest_reader.guest
+    assert_equal [topic.id], TopicQuery.relevant_to(user: author, group_ids: [@group.id]).where(id: topic.id).map(&:id)
+  end
+
   # -- Close / Reopen --
 
   test "locks a topic" do
@@ -319,6 +347,23 @@ class TopicServiceTest < ActiveSupport::TestCase
 
     TopicService.unlock(topic: discussion.topic, actor: @user)
     assert_nil discussion.topic.reload.locked_at
+  end
+
+  test "lock and unlock are recorded in the topic's version history" do
+    discussion = DiscussionService.create(params: {title: 'Audited lock', group_id: @group.id}, actor: @user)
+    topic = discussion.topic
+
+    assert_difference -> { topic.versions.count }, 2 do
+      TopicService.lock(topic: topic, actor: @user)
+      TopicService.unlock(topic: topic.reload, actor: @user)
+    end
+
+    locked, unlocked = topic.versions.last(2)
+    assert_equal @user.id, locked.whodunnit
+    assert_equal [nil, @user.id], locked.changeset["locker_id"]
+    assert_nil locked.changeset["locked_at"].first
+    assert_equal @user.id, unlocked.whodunnit
+    assert_equal [@user.id, nil], unlocked.changeset["locker_id"]
   end
 
   # -- Mark as read --

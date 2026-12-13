@@ -1,4 +1,85 @@
 class UserInviter
+  INVITATION_KINDS = %w[
+    membership_created membership_resent new_discussion discussion_edited
+    discussion_announced poll_announced poll_edited poll_reminder
+    outcome_created outcome_updated outcome_announced
+  ].freeze
+  DEFAULT_INVITATION_LIMIT = 10
+
+  # Call inside the invitation's transaction, so concurrent requests by this
+  # actor cannot both claim the last slot. Paid groups and private sites keep
+  # their existing limits; repeated contact with the same person is allowed.
+  def self.check_invitation_limit!(actor:, user_ids:)
+    recipients = user_ids.map(&:to_i).uniq - [ actor.id ]
+    return if recipients.empty? || !AppConfig.app_features[:subscriptions] || actor.is_paying?
+
+    recipients -= accepted_co_member_ids(actor: actor, user_ids: recipients)
+    return if recipients.empty?
+
+    connection = User.connection
+    lock_sql = User.sanitize_sql_array([ "SELECT pg_advisory_xact_lock(hashtext('loomio_invitation_limit'), ?)", actor.id ])
+    connection.execute(lock_sql)
+    limit = invitation_limit(actor: actor)
+    return if limit.nil?
+
+    invited_ids = User.uncached { invited_user_ids(actor: actor) }
+    new_ids = recipients - invited_ids
+    if new_ids.any? && (invited_ids | new_ids).length > limit
+      raise ThrottleService::LimitReached
+    end
+  end
+
+  def self.accepted_co_member_ids(actor:, user_ids:)
+    group_ids = Membership.where(user_id: actor.id, revoked_at: nil)
+      .where.not(accepted_at: nil)
+      .joins(:group).merge(Group.enabled)
+      .pluck(:group_id)
+    return [] if group_ids.empty?
+
+    Membership.where(group_id: group_ids, user_id: user_ids, revoked_at: nil)
+      .where.not(accepted_at: nil)
+      .distinct.pluck(:user_id)
+  end
+  private_class_method :accepted_co_member_ids
+
+  # Trial extensions also extend invitations. Subgroup members inherit their
+  # parent's allowance; multiple trials use the highest limit, not their sum.
+  # A nil member limit already means unlimited membership for that trial.
+  def self.invitation_limit(actor:)
+    invitation_limit_for(user_ids: [ actor.id ])
+  end
+  private_class_method :invitation_limit
+
+  def self.invitation_limit_for(user_ids:)
+    group_ids = Group.enabled.joins(:memberships)
+      .where(memberships: { user_id: user_ids, revoked_at: nil })
+      .pluck('groups.id', 'groups.parent_id').flatten.compact.uniq
+    trial_rows = Group.enabled.where(id: group_ids, parent_id: nil).joins(:subscription)
+      .where(subscriptions: { plan: 'trial' })
+      .pluck('subscriptions.max_members', 'subscriptions.allow_email_invitations')
+    return DEFAULT_INVITATION_LIMIT if trial_rows.empty?
+
+    approved_limits = trial_rows.select { |_, allowed| allowed }.map(&:first)
+    return Subscription::UNAPPROVED_TRIAL_INVITATION_LIMIT if approved_limits.empty?
+    return if approved_limits.include?(nil)
+
+    [ DEFAULT_INVITATION_LIMIT, *approved_limits ].max
+  end
+
+  # UNION counts each person once across access grants, electorate records and
+  # invitation notifications. Revoked rows count until they are actually deleted.
+  def self.invited_user_ids(actor:)
+    scopes = [
+      Membership.where(inviter_id: actor.id).select(:user_id),
+      TopicReader.where(inviter_id: actor.id, guest: true).select(:user_id),
+      Stance.where(inviter_id: actor.id).select(:participant_id),
+      AnonymousPollVoter.where(inviter_id: actor.id).select(:voter_id),
+      Notification.where(actor_id: actor.id, kind: INVITATION_KINDS).select('unnest(recipient_user_ids)')
+    ]
+    User.connection.select_values(scopes.map(&:to_sql).join(' UNION ')).map(&:to_i) - [ actor.id ]
+  end
+  private_class_method :invited_user_ids
+
   def self.count(emails:, user_ids:, chatbot_ids:, audience:, model:, actor:, exclude_members: false, include_actor: false)
     emails = Array(emails).map(&:presence).compact.uniq
     user_ids = Array(user_ids).uniq.compact.map(&:to_i)
@@ -31,6 +112,9 @@ class UserInviter
     Group.where(id: group_ids).each do |g|
       actor.ability.authorize!(:add_members, g)
     end
+
+    emails = Array(emails).map(&:presence).compact.uniq
+    authorize_email_invitations!(emails: emails, model: parent_group, actor: actor)
 
     check_members_limit!(parent_group: parent_group, emails: emails, user_ids: user_ids)
   end
@@ -80,12 +164,16 @@ class UserInviter
   def self.authorize_preview!(model:, actor:, emails:, audience:)
     authorize_recipient_discovery!(model: model, actor: actor)
     auth_target = model.respond_to?(:topic) ? model.topic : model
+    # audience may be a single ID, a comma-separated list (e.g. "group-10,group-20"),
+    # or an array; NotificationAudienceService.resolve authorizes every entry.
+    audience_kinds = NotificationAudienceService.normalize_kinds(audience)
 
-    if %w[group topic].include?(audience)
+    if audience_kinds.any? { |kind| %w[group topic].include?(kind) }
       NotificationAudienceService.authorize_notify!(model: model, actor: actor)
     end
 
-    emails = Array(emails).map(&:presence).compact
+    emails = Array(emails).map(&:presence).compact.uniq
+    authorize_email_invitations!(emails: emails, model: model, actor: actor)
     emails -= model.members.where(email: emails).pluck(:email) if model
     return if emails.empty? || auth_target.nil?
 
@@ -107,8 +195,18 @@ class UserInviter
     # check inviter can invite guests (from the org, or external) if that's happening
     user_ids = Array(user_ids).uniq.compact.map(&:to_i)
     emails = Array(emails).map(&:presence).compact.uniq
-    if audience.present?
-      NotificationAudienceService.resolve(model: model, kind: audience, actor: actor)
+    # audience may be a single ID, a comma-separated list (e.g. "group-10,group-20"),
+    # or an array; NotificationAudienceService.resolve authorizes every entry.
+    audience_kinds = NotificationAudienceService.normalize_kinds(audience)
+    authorize_email_invitations!(emails: emails, model: model, actor: actor)
+    # Nobody can notify people from a locked thread, including thread admins
+    # who can still edit it.
+    topic = model.is_a?(Topic) ? model : (model.topic if model.respond_to?(:topic))
+    if topic&.locked_at && (audience_kinds.any? || user_ids.any? || emails.any?)
+      raise CanCan::AccessDenied
+    end
+    if audience_kinds.any?
+      NotificationAudienceService.resolve(model: model, kind: audience_kinds, actor: actor)
     end
 
     # members belong to group
@@ -120,7 +218,7 @@ class UserInviter
     # guests are outside of the group, but allowed to be referenced by user query
     guest_ids = UserQuery.invitable_user_ids(model: model, actor: actor, user_ids: user_ids - member_ids)
 
-    if %w[group topic].include?(audience)
+    if audience_kinds.any? { |kind| %w[group topic].include?(kind) }
       NotificationAudienceService.authorize_notify!(model: model, actor: actor)
     end
     auth_target = model.respond_to?(:topic) ? model.topic : model
@@ -139,13 +237,24 @@ class UserInviter
   end
 
   def self.where_or_create!(emails:, user_ids:, audience: nil, model:, actor:, include_actor: false)
-    user_ids = Array(user_ids).uniq.compact.map(&:to_i)
-    emails = Array(emails).uniq.compact
+    SpamRules.with_context do
+      resolve_invitees!(emails: emails, user_ids: user_ids, audience: audience, model: model, actor: actor, include_actor: include_actor)
+    end
+  end
 
-    audience_user_ids = if audience
+  def self.resolve_invitees!(emails:, user_ids:, audience:, model:, actor:, include_actor:)
+    user_ids = Array(user_ids).uniq.compact.map(&:to_i)
+    emails = Array(emails).map(&:presence).compact.uniq
+    authorize_email_invitations!(emails: emails, model: model, actor: actor)
+    emails = safe_emails(emails)
+
+    # audience may be a single ID, a comma-separated list (e.g. "group-10,group-20"),
+    # or an array; NotificationAudienceService.resolve authorizes every entry.
+    audience_kinds = NotificationAudienceService.normalize_kinds(audience)
+    audience_user_ids = if audience_kinds.any?
       NotificationAudienceService.resolve(
         model: model,
-        kind: audience,
+        kind: audience_kinds,
         actor: actor,
         include_actor: include_actor
       ).pluck(:id)
@@ -171,19 +280,33 @@ class UserInviter
                              per: :day)
     end
 
-    users_insert_all(emails: safe_emails(emails), actor: actor)
-
-    User.active.where("id in (:ids) or email in (:emails)", ids: ids, emails: emails)
+    User.transaction do
+      users_insert_all(emails: emails, actor: actor)
+      users = User.active.where("id in (:ids) or email in (:emails)", ids: ids, emails: emails).load
+      blocked_ids = users.select { |user| SpamRules.blocked?(user.email, target: :email, action: 'invitation') }.map(&:id)
+      users = users.where.not(id: blocked_ids).load if blocked_ids.any?
+      check_invitation_limit!(actor: actor, user_ids: users.map(&:id))
+      users
+    end
   end
+  private_class_method :resolve_invitees!
 
   private
+
+  def self.authorize_email_invitations!(emails:, model:, actor:)
+    return if emails.empty?
+    return if Subscription.email_invitations_allowed?(model: model, actor: actor)
+
+    raise CanCan::AccessDenied
+  end
+  private_class_method :authorize_email_invitations!
 
   def self.safe_emails(emails)
     emails.uniq.select do |email|
       email.present? &&
         email.length <= 200 &&
         EmailValidator::EMAIL_REGEXP.match?(email) &&
-        NoSpam::SPAM_REGEX.match?(email) == false
+        !SpamRules.blocked?(email, target: :email, action: 'invitation')
     end
   end
 

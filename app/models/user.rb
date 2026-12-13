@@ -14,7 +14,7 @@ class User < ApplicationRecord
   extend NoSpam
   no_spam_for :name, :email
 
-  has_paper_trail only: [:name, :username, :email, :email_newsletter, :deactivated_at, :deactivator_id]
+  has_paper_trail only: [:name, :username, :email, :email_newsletter, :email_verified, :is_admin, :bot, :locked_at, :deactivated_at, :deactivator_id]
 
   MAX_AVATAR_IMAGE_SIZE_CONST = 100.megabytes
   MAXIMUM_LOGIN_ATTEMPTS = ENV.fetch('MAX_LOGIN_ATTEMPTS', 10).to_i
@@ -80,7 +80,12 @@ class User < ApplicationRecord
 
   has_many :discussions, through: :groups
 
-  has_many :authored_discussions, class_name: 'Discussion', foreign_key: 'author_id', dependent: :destroy
+  # A topic owns its thread or standalone poll, so deleting a user deletes the
+  # topics they started rather than the records under them. Callbacks run in
+  # declaration order: this must stay above authored_polls, which removes their
+  # remaining polls in other people's threads.
+  before_destroy :destroy_started_topics
+  has_many :authored_discussions, class_name: 'Discussion', foreign_key: 'author_id'
   has_many :authored_polls, class_name: 'Poll', foreign_key: :author_id, dependent: :destroy
   has_many :created_groups, class_name: 'Group', foreign_key: :creator_id, dependent: :destroy
 
@@ -99,6 +104,12 @@ class User < ApplicationRecord
     guest_topic_readers.pluck(:topic_id)
   end
 
+  def destroy_started_topics
+    Topic.where(topicable_type: 'Discussion', topicable_id: authored_discussions.select(:id))
+         .or(Topic.where(topicable_type: 'Poll', topicable_id: authored_polls.select(:id)))
+         .find_each(&:destroy!)
+  end
+
   has_many :guest_stances, -> { Stance.latest.invited }, class_name: 'Stance', dependent: :destroy, foreign_key: :participant_id
   has_many :guest_polls, through: :guest_stances, source: :poll
   has_many :notification_deliveries, as: :recipient, dependent: :destroy
@@ -111,11 +122,13 @@ class User < ApplicationRecord
   has_many :mobile_push_registrations, through: :mobile_devices
   has_many :topic_items, dependent: :destroy
   has_many :push_subscriptions, dependent: :destroy
+  has_many :calendar_invitations, dependent: :destroy
 
   has_many :tags, through: :groups
 
   before_save :set_avatar_initials
   after_save :join_default_onboarding_group, if: :became_registered_user?
+  after_update :rotate_calendar_invitations, if: :saved_change_to_email?
 
   initialized_with_token :unsubscribe_token
   initialized_with_token :email_api_key
@@ -183,8 +196,17 @@ class User < ApplicationRecord
   end
 
   def is_paying?
-    group_ids = (self.group_ids + self.groups.pluck(:parent_id).compact).uniq
-    Group.enabled.where(id: group_ids).where(parent_id: nil).joins(:subscription).where.not('subscriptions.plan': 'trial').exists?
+    group_ids = memberships.accepted.joins(:group).where(groups: { discarded_at: nil })
+      .pluck('groups.id', 'groups.parent_id').flatten.compact.uniq
+    Group.enabled.where(id: group_ids, parent_id: nil).joins(:subscription)
+      .where.not(subscriptions: { plan: Subscription::NON_PAID_PLANS }).exists?
+  end
+
+  def email_invitations_allowed?
+    group_ids = memberships.accepted.joins(:group).where(groups: { discarded_at: nil })
+      .pluck('groups.id', 'groups.parent_id').flatten.compact.uniq
+    Group.enabled.where(id: group_ids, parent_id: nil).joins(:subscription)
+      .where(subscriptions: { allow_email_invitations: true }).exists?
   end
 
   def is_paying
@@ -404,6 +426,10 @@ class User < ApplicationRecord
   end
 
   protected
+
+  def rotate_calendar_invitations
+    calendar_invitations.find_each(&:rotate_for_current_email!)
+  end
 
   def password_required?
     !password.nil? || !password_confirmation.nil?

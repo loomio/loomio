@@ -20,6 +20,8 @@ module Ability::Poll
       )
     end
 
+    # Exports hold nothing the viewer cannot already see, so visitors to
+    # public threads can export too, as with thread markdown.
     can [:export], ::Poll do |poll|
       next false unless user.can?(:show, poll)
 
@@ -43,52 +45,58 @@ module Ability::Poll
       (topic.topicable_type != 'Poll' || topic.topicable_id.nil?) &&
       group.enabled? &&
       !topic.locked_at &&
-      (!topic.polls_one_at_a_time? || topic.active_polls_count == 0) &&
+      (!topic.polls_one_at_a_time? || !topic.polls.active.exists?) &&
       (poll.poll_template_id.nil? || poll.poll_template.public? || user.group_ids.include?(poll.poll_template.group_id)) &&
       (group.admins_include?(user) || (group.members_can_raise_motions && group.members_include?(user)) ||
        topic.admins_include?(user) || (topic.members_can_raise_motions && topic.members_include?(user)))
     end
 
+    can_manage_poll = ->(poll) do
+      poll.admins.exists?(user.id) ||
+        (user.is_logged_in? && poll.author_id == user.id && poll.members.exists?(user.id))
+    end
+
     can [ :announce ], ::Poll do |poll|
       topic = poll.topic
       group = topic.group
+      next false if topic.locked_at
       if topic.group_id
-        group.admins.exists?(user.id) || (group.members_can_announce && topic.admins.exists?(user.id))
+        group.admins.exists?(user.id) || (group.members_can_announce && can_manage_poll.call(poll))
       else
-        topic.admins.exists?(user.id) || (!poll.specified_voters_only && topic.members.exists?(user.id))
+        can_manage_poll.call(poll) || (!poll.specified_voters_only && topic.members.exists?(user.id))
       end
     end
 
     can [ :remind ], ::Poll do |poll|
-      poll.opened? &&
+      poll.opened? && !poll.topic.locked_at &&
       if poll.group_id
         poll.group.admins.exists?(user.id) ||
-        (poll.group.members_can_announce && poll.admins.exists?(user.id))
+        (poll.group.members_can_announce && can_manage_poll.call(poll))
       else
-        poll.admins.exists?(user.id) ||
+        can_manage_poll.call(poll) ||
         (!poll.specified_voters_only && poll.members.exists?(user.id))
       end
     end
 
     can [:add_voters], ::Poll do |poll|
-      poll.admins.exists?(user.id)
+      can_manage_poll.call(poll)
     end
 
     can [:update], ::Poll do |poll|
       !poll.topic.locked_at &&
       !poll.discarded? &&
-      poll.admins.exists?(user.id) && !poll.closed?
+      can_manage_poll.call(poll) && !poll.closed?
     end
 
     can [:destroy], ::Poll do |poll|
       !poll.topic.locked_at &&
       !poll.discarded? &&
-      poll.admins.exists?(user.id)
+      can_manage_poll.call(poll)
     end
 
     can :close, ::Poll do |poll|
       poll.active? &&
-      poll.admins.exists?(user.id)
+      can_manage_poll.call(poll)
     end
 
     can :reopen, ::Poll do |poll|
@@ -97,7 +105,7 @@ module Ability::Poll
       poll.hide_results != 'until_closed' &&
       !poll.anonymous? &&
       !poll.topic.locked_at &&
-      poll.admins.exists?(user.id)
+      can_manage_poll.call(poll)
     end
   end
 end

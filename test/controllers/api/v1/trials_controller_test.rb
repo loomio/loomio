@@ -48,6 +48,24 @@ class Api::V1::TrialsControllerTest < ActionController::TestCase
     assert_response :forbidden
   end
 
+  test "turnstile not required: signed in user creates group without token" do
+    ENV['TURNSTILE_SECRET_KEY'] = 'test-secret'
+    user = User.create!(name: "Signed In", email: "signed-in-trial@example.com", email_verified: true)
+    sign_in(user)
+
+    assert_no_difference 'User.count' do
+      assert_difference 'Group.count', 1 do
+        post :create, params: {
+          group_name: "Signed In Group",
+          group_description: "Make decisions"
+        }
+      end
+    end
+    assert_response :success
+    group = user.adminable_groups.find_by!(name: "Signed In Group")
+    assert_equal "/#{group.handle}", JSON.parse(response.body)['group_path']
+  end
+
   test "invalid email returns error" do
     post :create, params: {
       user_email: "invalid_email",
@@ -55,6 +73,55 @@ class Api::V1::TrialsControllerTest < ActionController::TestCase
     }
     assert_response :unprocessable_entity
     assert_includes JSON.parse(response.body)["errors"]["user_email"], "Not a valid email"
+  end
+
+  test "creates a trial with the locale sent by the signup page" do
+    assert_difference ['User.count', 'Group.count'], 1 do
+      post :create, params: {
+        locale: 'ru',
+        user_name: 'Alex',
+        user_email: 'alex-locale@example.com',
+        user_email_newsletter: false,
+        user_legal_accepted: false,
+        group_name: 'Council'
+      }
+      assert_response :success
+    end
+
+    user = User.find_by!(email: 'alex-locale@example.com')
+    group = user.adminable_groups.first
+    assert_equal 'Council', group.name
+    assert_equal "/#{group.handle}", JSON.parse(response.body)['group_path']
+  end
+
+  test "creates a trial when newsletter and legal params are omitted" do
+    assert_difference ['User.count', 'Group.count'], 1 do
+      post :create, params: {
+        user_name: 'Sam',
+        user_email: 'sam-minimal@example.com',
+        group_name: 'Sam Group',
+        group_category: 'board'
+      }
+      assert_response :success
+    end
+
+    user = User.find_by!(email: 'sam-minimal@example.com')
+    assert_equal false, user.email_newsletter
+    assert_nil user.legal_accepted_at
+  end
+
+  test "rejects unexpected trial attributes even when a locale is supplied" do
+    assert_no_difference ['User.count', 'Group.count'] do
+      post :create, params: {
+        locale: 'ru',
+        user_name: 'Alex',
+        user_email: 'alex-unexpected@example.com',
+        group_name: 'Council',
+        admin: true
+      }
+    end
+
+    assert_response :bad_request
   end
 
   test "existing email returns error" do

@@ -9,20 +9,23 @@ class HourlyTaskJob < ApplicationJob
     SendTaskRemindersWorker.perform_later
     RetryPendingEmailsWorker.perform_later
     LoginToken.where("created_at <= ?", LoginToken::EXPIRATION.minutes.ago).delete_all
+    Session.purge_revoked!
+    SpamRuleHit.purge_expired!
+    TrialInvitationRecipient.purge_expired!
     Identity.stale(days: 7).delete_all
     Bookmark.discarded.where("discarded_at < ?", 24.hours.ago).delete_all
     GeoLocationWorker.perform_later
 
     SendDigestEmailWorker.perform_later
     EnsureDemoQueueWorker.perform_later
+    PurgeService.destroy_discarded_groups
+    PurgeService.destroy_discarded_subgroups
+    PurgeService.destroy_discarded_threads
 
     if hour == 0
       ThrottleService.reset!('day')
       DestroyExpiredDemoGroupsWorker.perform_later
-      if ENV["CLEANUP_ENABLED"].present?
-        CleanupOrphanRecordsWorker.perform_later
-        CleanupService.warn_and_discard_expired_trial_groups
-      end
+      DestroyOrphanUsersWorker.perform_later
       PublishReviewDueWorker.perform_later
     end
   end

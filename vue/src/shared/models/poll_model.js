@@ -12,14 +12,6 @@ export default class PollModel extends BaseModel {
   static uniqueIndices = ['id', 'key'];
   static indices = ['authorId', 'groupId', 'topicId'];
 
-  constructor(...args) {
-    super(...args);
-    this.close = this.close.bind(this);
-    this.reopen = this.reopen.bind(this);
-    this.addOption = this.addOption.bind(this);
-    this.poll = this.poll.bind(this);
-  }
-
   collabKeyParams() {
     return [this.groupId, this.sourceTemplateId, this.pollTemplateId, this.pollTemplateKey];
   }
@@ -139,7 +131,7 @@ export default class PollModel extends BaseModel {
     clone.id = null;
     clone.key = null;
     clone.sourceTemplateId = this.id;
-    clone.authorId = Session.user().id;
+    clone.authorId = Session.userId;
     clone.groupId = null;
     clone.topicId = null;
 
@@ -302,23 +294,13 @@ export default class PollModel extends BaseModel {
     return this.topic().adminsInclude(user);
   }
 
-  votersInclude(user) {
-    if (specifiedVotersOnly) {
-      return this.stanceFor(user);
-    } else {
-      return this.membersInclude(user);
-    }
-  }
-
+  // Thread members, as on the server. Voting rights come from stances.
   membersInclude(user) {
-    return !!(
-      this.stanceFor(user) ||
-      this.topic().membersInclude(user)
-    );
+    return this.topic().membersInclude(user);
   }
 
   stanceFor(user) {
-    if (user.id === AppConfig.currentUserId) {
+    if (user.id === Session.userId) {
       return this.myStance();
     } else {
       return head(orderBy(Records.stances.find({pollId: this.id, participantId: user.id, latest: true, revokedAt: null}), 'createdAt', 'desc'));
@@ -336,16 +318,16 @@ export default class PollModel extends BaseModel {
     return this.myStanceId && this.myStance() && this.myStance().castAt;
   }
 
+  // Matches the server's Poll#results_available?: until-closed polls hide
+  // results from everyone until they close.
+  resultsAvailable() {
+    return this.hideResults !== 'until_closed' || !!this.closedAt;
+  }
+
+  // Until-vote polls also wait for this user's vote.
   showResults() {
-    return !!this.closingAt &&
-    (() => { switch (this.hideResults) {
-      case "until_closed":
-        return this.closedAt;
-      case "until_vote":
-        return this.closedAt || this.iHaveVoted();
-      default:
-        return true;
-    } })();
+    return !!this.closingAt && this.resultsAvailable() &&
+      (this.hideResults !== 'until_vote' || !!this.closedAt || !!this.iHaveVoted());
   }
 
   optionsDiffer(options) {
@@ -407,8 +389,16 @@ export default class PollModel extends BaseModel {
     return !!this.openedAt;
   }
 
+  // Matches the server's Poll#scheduled?.
+  isScheduled() {
+    return !!this.openingAt && !this.isOpened();
+  }
+
+  // Match the server's Poll#active?: voting ends at closingAt, even before the
+  // expiry job sets closedAt.
   isVotable() {
-    return !this.discardedAt && this.closingAt && (this.closedAt == null) && this.isOpened();
+    return !this.discardedAt && !!this.closingAt && (this.closingAt > new Date()) &&
+      (this.closedAt == null) && this.isOpened();
   }
 
   isClosed() {

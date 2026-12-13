@@ -1,26 +1,30 @@
 ---
 title: Panoramica rapida
-source_revision: c6076258c3438c0dd6dc8fbf1fc0b0df47c0aeb5
-source_file: docs/en/user_manual/overview/orientation.md
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-01'
+  'on': '2026-11-29'
 sections:
-  introduction: bc1003860d699a8a
-  group-page: 1592d5e9a232df4e
-  tabs: add2af878c6f9279
-  sidebar: 89d50018647bdb7c
-  user-settings: f28c7bdfc7562d01
-  notifications: 54d12e26d4e87f79
+  introduction: ecd0fe0598db0af5
+  group-page: b351d5f2c21b5300
+  tabs: 86954790e9ef59f7
+  sidebar: c6de16f7a7779148
+  user-settings: d6f843d0d3edbbd6
+  notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
+  mobile-navigation: 2be6c40d260c3dd1
+  all-groups: d71bbbd8a059f5db
 generated:
-  introduction: f3bb6a4c8087a22b
-  group-page: b00fd40a5e58b279
-  tabs: a818e3ed0a0c20a8
-  sidebar: 4a41faf2745b15fe
-  user-settings: 899e59b9e128b1e8
-  notifications: '0767490815e4b9ae'
+  introduction: bf8768ad16cd7f16
+  group-page: 847d547e94769517
+  tabs: 3c66b0b1e1963023
+  sidebar: 4c0fe33a1cdbb70e
+  user-settings: ea02e38e2f5af070
+  notifications: 3bfc8116f9828818
   what-to-do-next: 1f6b6022f77503a7
+  mobile-navigation: 622bb294dc8e215c
+  all-groups: d5ec0a36cb1b3d04
 title_source: c41a33370cd580dd
 title_generated: 1567395c8aacbba6
 ---
@@ -29,61 +33,75 @@ title_generated: 1567395c8aacbba6
 
 # Panoramica rapida
 
-Questa pagina presenta le parti principali dell'interfaccia di Loomio e indica dove trovare il lavoro che ti riguarda.
+Questa pagina presenta le parti principali di Loomio e indica dove trovare il tuo lavoro.
 
 <!-- translation-section: group-page -->
 
 ## Pagina del gruppo
 
-La pagina iniziale del tuo gruppo presenta il gruppo e dà accesso al suo lavoro.
+La pagina iniziale del tuo gruppo descrive il gruppo e contiene i link al suo lavoro.
 
 ![](group_example.png)
 
 <!-- translation-section: tabs -->
 
-### Schede
+### Sezioni
 
-Le schede sotto la descrizione del gruppo danno accesso a:
+Le schede di navigazione sotto la descrizione del gruppo mostrano:
 
-**Discussioni** - Le conversazioni delle discussioni del gruppo e le attività recenti.
-
-**Sondaggi** - Un elenco dei sondaggi attivi nel tuo gruppo.
-
-**Membri** - Le persone che fanno parte del gruppo.
-
-**File** - Documenti e altri file allegati nelle varie parti del gruppo. La scheda raccoglie i file dai contesti delle discussioni, dai commenti, dalle proposte e dai sondaggi, così puoi trovare un documento senza ricordare dove è stato allegato.
+- **Conversazioni**: Le conversazioni delle discussioni del gruppo e le attività recenti o non lette.
+- **Sondaggi**: I sondaggi aperti e chiusi nel gruppo, compresi quelli in attesa del tuo voto.
+- **Membri**: Le persone che fanno parte del gruppo, con un collegamento rapido per invitare nuovi membri.
+- **File**: I file allegati a discussioni, commenti, proposte e sondaggi in tutto il gruppo, così puoi trovare un documento senza ricordare dove è stato condiviso.
+- **Compiti**: I compiti aperti e completati nel gruppo, con filtri per stato, scadenza, assegnatario e tag.
+- **Segnalibri**: Le discussioni, i commenti, i sondaggi, i voti e le conclusioni che hai aggiunto ai segnalibri nel gruppo.
+- **Configurazione**: L'amministrazione del gruppo, le opzioni di adesione, le impostazioni delle notifiche, le integrazioni e l'esportazione dei dati.
 
 Consulta [Trovare contenuti](/en/user_manual/overview/finding-content) per informazioni su ricerca, filtri, tag, segnalibri e discussioni non lette.
+
+<!-- translation-section: all-groups -->
+
+## Tutti i gruppi
+
+Seleziona **Tutti i gruppi** nella barra laterale per vedere il tuo lavoro in tutti i gruppi di cui fai parte. Questa pagina usa le stesse schede di navigazione della pagina di un gruppo, con **Conversazioni** (comprese quelle non lette e le conversazioni dirette), **Sondaggi**, **Persone** (un elenco consultabile tramite ricerca delle persone con cui condividi dei gruppi, che mostra chi è stato online di recente), **File**, **Compiti** e **Segnalibri**.
+
+![](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
 ## Barra laterale
 
-Apri la barra laterale con il pulsante del menu (**☰**) in alto a sinistra.
+Apri la barra laterale con il pulsante del menu (**☰**) in alto a sinistra sul computer o nella barra di navigazione in basso sui dispositivi mobili.
 
 ![](sidebar.png)
 
-Usa la barra laterale per aprire la tua dashboard, i sondaggi in attesa del tuo voto, le discussioni non lette e quelle dirette, i compiti e i gruppi. Contiene anche collegamenti al manuale utente e all'assistenza.
+Usa la barra laterale per passare da **Tutti i gruppi** ai tuoi gruppi e sottogruppi e per creare un nuovo gruppo o sottogruppo. Quando la barra laterale è chiusa, seleziona il nome del gruppo (o **Tutti i gruppi**) in cima alla pagina per passare a un altro gruppo o crearne uno nuovo. La barra laterale contiene anche collegamenti al manuale utente e all'assistenza.
 
 <!-- translation-section: user-settings -->
 
 ### Impostazioni utente
 
-Seleziona il tuo nome nella barra laterale per aprire il tuo menu utente.
+Seleziona il tuo nome nella barra laterale per aprire **Impostazioni utente**.
 
 ![](user_settings_sidebar.png)
 
-Usa questo menu per modificare il tuo profilo, cambiare le impostazioni delle notifiche, scegliere un tema, gestire le impostazioni dell'account e uscire.
+Da Impostazioni utente puoi modificare il tuo profilo, cambiare le impostazioni delle notifiche, scegliere un tema (Chiaro, Scuro o Sistema operativo), gestire la tua password, le passkey e l'accesso API, unire account, uscire oppure disattivare ed eliminare il tuo account.
 
 <!-- translation-section: notifications -->
 
 ## Notifiche
 
-Il pulsante con la campanella in alto a destra apre le tue notifiche nell'app. Un indicatore appare quando hai notifiche che non hai ancora visualizzato.
+Seleziona l'icona della campanella in alto a destra sul computer o nella barra di navigazione in basso sui dispositivi mobili per aprire le tue notifiche nell'app. Un indicatore segnala quando hai notifiche non lette.
 
 ![](../users/email_settings/in_app_notifications.png)
 
 Consulta [Notifiche](/en/user_manual/users/email_settings) per informazioni sulle notifiche nell'app, sulle preferenze email e sulle impostazioni delle notifiche per gruppi e discussioni.
+
+<!-- translation-section: mobile-navigation -->
+
+## Navigazione sui dispositivi mobili
+
+Sui dispositivi mobili, la barra di navigazione in basso apre la barra laterale, **Tutti i gruppi** e le notifiche. All'interno di una discussione, il menu della conversazione ne mostra i contenuti e le azioni disponibili.
 
 <!-- translation-section: what-to-do-next -->
 

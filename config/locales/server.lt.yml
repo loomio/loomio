@@ -1,0 +1,822 @@
+---
+lt:
+  group_export_started: Pradėtas grupės duomenų eksportas
+  error:
+    access_denied: Neturi leidimo tai atlikti
+  thread_markdown:
+    poll: Apklausa
+    no_activity: Dar nėra komentarų, apklausų, balsų ar išvadų
+    voted: "%{author} balsavo: %{response}"
+    voted_hidden: "%{author} balsavo"
+    vote_removed: "%{author}: balsas pašalintas"
+    not_voted: "%{author}: nebalsavo"
+    superseded: pakeistas
+    shared_outcome: "%{author} pasidalijo išvada"
+    removed: Pašalinta
+    status: "**Būsena:** %{value}"
+    anonymous_voting: "**Anoniminis balsavimas:** %{value}"
+    options: "**Parinktys:** %{value}"
+    'yes': Taip
+    closed: Uždaryta %{value}
+    scheduled_to_open: Suplanuota atidaryti %{value}
+    open_until: Atvira; uždaroma %{value}
+    open: Atvira
+    current_results: Dabartiniai rezultatai
+    hidden_until_closed: Paslėpta, kol apklausa bus uždaryta
+    hidden_until_voted: Paslėpta, kol nebus balsuota
+    voters: Balsuotojai
+    target: Tikslas
+    available: Gali dalyvauti
+    available_if_needed: Gali, jei reikia
+    unavailable: Negali dalyvauti
+    anonymous: Anoniminis
+    no_voters: Nėra balsuotojų
+    score: 'balas: %{value}'
+    none_of_the_above: Nė viena iš pateiktų
+    no_option_selected: Parinktis nepasirinkta
+    review_date: "**Peržiūros data:** %{value}"
+  locale_names:
+    en: Anglų
+    be-BY: Baltarusių
+    bg-BG: Bulgarų
+    ca: Katalonų
+    cs: Čekų
+    zh-TW: Kinų (tradicinė, Taivanas)
+    da: Danų
+    de: Vokiečių
+    es: Ispanų
+    eo: Esperanto
+    el: Graikų
+    fr: Prancūzų
+    he: Hebrajų
+    id: Indoneziečių
+    it: Italų
+    hu: Vengrų
+    ja: Japonų
+    ko: Korėjiečių
+    ml: Malajalių
+    nl-NL: Olandų
+    pl: Lenkų
+    pt-BR: Portugalų (Brazilija)
+    ro: Rumunų
+    sr: Serbų (lotynų)
+    sr-RS: Serbų (kirilica)
+    sk: Slovakų
+    sv: Švedų
+    vi: Vietnamiečių
+    tr: Turkų
+    uk: Ukrainiečių
+    an: Aragoniečių
+    ar: Arabų
+    cmn: Kinų (mandarinų)
+    hr: Kroatų
+    it-CH: Italų (Šveicarija)
+    fi: Suomių
+    gl: Galisų
+    ga-IE: Airių (Airija)
+    hi: Hindi
+    km: Khmerų
+    lv: Latvių
+    mk: Makedonų
+    mi: Maorių
+    fa-IR: Persų (Iranas)
+    pt-PT: Portugalų
+    ru: Rusų
+    sl: Slovėnų
+    te: Telugų
+    ur: Urdu
+    ur-PK: Urdu (Pakistanas)
+    be: Baltarusių
+    pt: Portugalų
+    zh: Kinų (tradicinė, Taivanas)
+    zh-HK: Kinų (tradicinė, Taivanas)
+  poll_templates:
+    practice_proposal:
+      title: Pradedu suprasti, kaip tai veikia
+      process_name: Bandomasis pasiūlymas
+      process_subtitle: Sužinok, kaip veikia pasiūlymai – išbandyk vieną
+      process_introduction: "<p>Padėk savo grupei priprasti prie pasiūlymų „Loomio“. Tai saugus ir paprastas būdas išbandyti balsavimą ir pamatyti, kaip viskas veikia.</p>"
+      details: "<p>Tai bandomasis pasiūlymas, kad visi galėtų priprasti prie to, kaip veikia pasiūlymai „Loomio“.</p><p>Balsuok ir, jei nori, nurodyk priežastį.</p><p>Jokio spaudimo ir jokių tikrų pasekmių. Tai tiesiog būdas išbandyti, kaip veikia pasiūlymai!</p>"
+      outcome_statement: "<p>Ačiū už dalyvavimą šiame bandomajame pasiūlyme! \U0001F389</p><p>Tai buvo tik proga pamatyti, kaip „Loomio“ veikia balsavimas ir komentavimas. Čia nepriimamas joks tikras sprendimas, bet tikimės, kad tai padėjo visiems susipažinti su procesu.</p>"
+      title_v2: Ananasai tinka ant picos
+      process_subtitle_v2: Išbandyk pasiūlymą ir sužinok, kaip veikia balsavimas
+      process_introduction_v2: "<p>Smagus būdas tavo grupei išbandyti balsavimą „Loomio“. Pasirink lengvą klausimą, leisk žmonėms balsuoti ir nurodyti priežastį – jokio tikro sprendimo, tik praktika.</p>"
+      details_v2: "<p>Tai bandomasis pasiūlymas – čia nepriimamas joks tikras sprendimas.</p><p>Pabandyk balsuoti ir nurodyti priežastį, kad pamatytum, kaip „Loomio“ veikia pasiūlymai.</p>"
+      outcome_statement_v2: "<p>Ačiū, kad išbandei pasiūlymą! Dabar žinai, kaip „Loomio“ veikia balsavimas.</p>"
+      agree_meaning: Pritariu tam
+      agree_prompt: Kodėl pritari?
+      abstain_meaning: Neturiu nuomonės šiuo klausimu
+      abstain_prompt: Kokių nors minčių?
+      disagree_meaning: Nepritariu tam
+      disagree_prompt: Kodėl nepritari?
+    try_loomio:
+      process_name: Išbandykime Loomio
+      process_subtitle: Pakviesk grupę kartu įsipareigoti išbandyti Loomio
+      process_introduction: "<p>Norint išnaudoti Loomio galimybes, reikia visos grupės įsipareigojimo. Šis pasiūlymas padės grupei nuspręsti, ar skirti laiko ir pastangų rimtai išbandyti Loomio – įsipareigojant bandomajam laikotarpiui arba kartu pasirenkant planą.</p>"
+      title: Įsipareigokime kartu išbandyti Loomio
+      details: "<p>Norint gerai naudotis Loomio, reikia bendrų grupės pastangų – tai veikia tik tada, kai žmonės prisijungia ir dalyvauja.</p><p>Šiuo pasiūlymu prašome visų įsipareigoti aktyviai naudotis Loomio bandomuoju laikotarpiu. Tai reiškia reguliariai užsukti, balsuoti dėl pasiūlymų ir dalyvauti diskusijose.</p><p>Jei turi abejonių, pareikšk prieštaravimą ir pasakyk, kas turėtų pasikeisti – tam ir skirta prieštaravimo parinktis.</p>"
+      outcome_statement: "<p>Pasidalyk šio pasiūlymo išvada su grupe – kas nuspręsta ir kas vyks toliau.</p>"
+      consent_meaning: Noriu pabandyti
+      consent_prompt: Ko labiausiai lauki naudodamasis Loomio?
+      objection_meaning: Turiu abejonę, kurią pirmiausia reikia išspręsti
+      objection_prompt: Kas turi pasikeisti, kad galėtum įsipareigoti?
+    proposal:
+      process_subtitle: Pateik pasiūlymą sprendimui priimti
+      process_introduction: <p>Klasikinis Loomio pasiūlymas padeda priimti sprendimą, paverčiant diskusiją aiškia išvada.</p><p>Pasiūlyk veiksmų planą ir pakviesk žmones atsakyti balsuojant Pritariu, Susilaikau arba Nepritariu.</p><p>Balsuodami žmonės gali nurodyti savo balso priežastį. Taip matysi, kokia yra kiekvieno pozicija ir kodėl.</p><p>Taip pasiūlymas padeda paskatinti žmones atsakyti, atskleisti naują informaciją ir sukurti bendrą supratimą – kad grupė priimtų geresnį, labiau pagrįstą sprendimą.</p><p>Pasiūlymas ir su juo susijusi diskusija sukuria aiškų įrašą, kaip buvo priimtas sprendimas.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/simple_decision_process"><u>Skaityk daugiau apie klasikinį Loomio pasiūlymą paprasto sprendimų priėmimo procese</u></a>.</p>
+      title: Patvirtinti naują prekės ženklo koncepciją
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Kokį sprendimą reikia priimti?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko prašai žmonių?</strong></h3><p></p> <p>Kad šis pasiūlymas būtų priimtas, reikia, kad dauguma narių balsuotų Pritariu.</p><p>Jei balsuoji Nepritariu, paaiškink kodėl ir kas turi pasikeisti, kad galėtum balsuoti Pritariu.</p>
+      agree: Pritariu
+      agree_meaning: Palaikau šį pasiūlymą
+      agree_prompt: Kas tau patinka šiame pasiūlyme ir kuo jis bus naudingas grupei?
+      abstain: Susilaikau
+      abstain_meaning: Renkuosi nebalsuoti arba negaliu balsuoti dėl šio sprendimo.
+      abstain_prompt: Kodėl susilaikai arba negali balsuoti dėl šio sprendimo?
+      disagree: Nepritariu
+      disagree_meaning: Kažką šiame pasiūlyme reikia pakeisti, kad galėčiau jį palaikyti.
+      disagree_prompt: Kaip būtų galima patobulinti šį pasiūlymą, kad galėtum jį palaikyti?
+    advice:
+      process_subtitle: Paprašyk patarimo dėl sprendimo, kurį turi priimti
+      process_introduction: <p>Paprašyk patarimo dėl sprendimo, kurį turi priimti, iš žmonių, kuriuos tai liečia arba kurie turi patirties, kad priimtum geresnį sprendimą savo organizacijai.</p><ul><li><p>Patarimai padeda priimti geresnį sprendimą organizacijai.</p></li><li><p>Skatina ryšius, mokymąsi ir įvairias įžvalgas.&nbsp;&nbsp;</p></li><li><p>Žadina iniciatyvą, kūrybiškumą ir daro darbą malonesnį.</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Skaityk daugiau apie patarimų procesą</u></a>.</p>
+      title: Padėk Takashi išsirinkti naują kompiuterį
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Kokį sprendimą reikia priimti?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-advice-are-you-asking-from-people-to-help-you-make-a-go"><strong>Kokio patarimo prašai iš žmonių, kad galėtum priimti gerą sprendimą?</strong></h3><p></p><p>Prašau jūsų įžvalgų, kad galėčiau priimti gerą sprendimą mūsų organizacijai.</p>
+      agree: Pritariu
+      agree_meaning: Pateikiau savo patarimą dėl šio sprendimo
+      agree_prompt: Apibendrink savo patarimą arba parašyk naudingą komentarą
+      abstain: Susilaikau
+      abstain_meaning: Neturiu ką patarti
+      abstain_prompt: Ar turi komentarų, kurie galėtų būti naudingi?
+      outcome_statement: "<p>Ačiū, kad dalyvavai mano patarimų ture!</p>"
+    consent:
+      process_subtitle: Priimk sprendimą, kurį „saugu išbandyti“, be prieštaravimų
+      process_subtitle_v2: Eik pirmyn, jei niekas nepareiškia prieštaravimo
+      process_introduction_v2: "<p><strong>Sutikimas</strong> klausia, ar pasiūlymą saugu išbandyti, o ne ar jis tobulas. Pasiūlymas priimamas, jei niekas nepareiškia pagrįsto prieštaravimo. Jei kas nors prieštarauja, grupė dirba, kad tai išspręstų – o kadangi dalyviai gali keisti savo balsą pasiūlymui tobulėjant, prieštaravimai tampa įrankiu tobulinti, o ne kliūtimi.</p>"
+      process_introduction: <p>Siek sutikimo dėl sprendimo, kurį turi priimti, kai pasiūlymui nėra pagrįstų prieštaravimų, kad galėtum greitai priimti organizacijai sprendimą, kurį „saugu išbandyti“.</p><ul><li><p>Siek „pakankamai gero“ sprendimo</p></li><li><p>Įtrauk daug balsų, kad sukurtum veikiantį pasiūlymą</p></li><li><p>Paklausk, ar kas nors turi pagrįstą prieštaravimą</p></li><li><p>Patikslink pasiūlymą, kad išspręstum prieštaravimus</p></li></ul> <p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Skaityk daugiau apie sutikimo procesą</a>.</p>
+      title: Pasamdyti Chloe dizainerės pareigoms
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Kokį sprendimą reikia priimti?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-of-people-in-this-proposal"><strong>Ko prašai žmonių šiame pasiūlyme?</strong></h3><p></p><p>Jei turi prieštaravimą, paaiškink kodėl ir pasiūlyk pakeitimą, kuris padarytų pasiūlymą saugų.</p><p>Atmink, kad siekiame sutikimo dėl „pakankamai gero“ sprendimo, kurį „saugu išbandyti“, kad priimtume gerą sprendimą savo organizacijai.</p>
+      consent: Sutikimas
+      consent_meaning: Pasiūlymą saugu išbandyti
+      consent_prompt: Kas tau patinka šiame pasiūlyme ir kokią naudą jis duos organizacijai?
+      objection: Prieštaravimas
+      objection_meaning: Turiu pagrįstą prieštaravimą ir manau, kad pasiūlymas padarys žalos
+      objection_prompt: Ką reikia pakeisti šiame pasiūlyme, kad jį būtų „saugu išbandyti“ ir galėtum jam pritarti?
+      details_v2: "<h3><strong>Kokį sprendimą reikia priimti?</strong></h3><p></p><h3><strong>Kodėl tai svarbu?</strong></h3><p></p><h3><strong>Ko prašai žmonių šiame pasiūlyme?</strong></h3><p></p><p>Nesiekiame tobulumo – duok sutikimą, jei pasiūlymas pakankamai geras ir saugus išbandyti. Jei turi prieštaravimą, pasakyk, ką reikia pakeisti, kad jis veiktų.</p>"
+      outcome_statement: "<p>Ačiū, kad dalyvavai sutikimo procese.</p>"
+    consensus:
+      process_subtitle: Pasiekite bendrą susitarimą su visais dalyvaujančiais
+      process_introduction_v2: "<p><strong>Konsensusas</strong> skirtas sprendimams, kuriems svarbu, kad visi aktyviai pritartų. Dalyviai kartu siekia suprasti vieni kitų poreikius ir tobulina pasiūlymą, kol jam gali pritarti visa grupė. Kadangi žmonės gali keisti savo balsą diskusijai vystantis, šis procesas skatina tikrą dialogą, o ne vienkartinį sprendimą. Tai reikalauja daugiau kantrybės nei kiti metodai, bet sukuria stipriausią įsipareigojimą.</p><p>Šiame šablone pagal numatytuosius nustatymus yra parinktis <strong>Blokuoju</strong>. Blokavimas tinka ne kiekvienai grupei – jis gali kelti ginčų ar būti naudojamas netinkamai. Jei savo sprendimų priėmimo procese blokavimo nenaudojate, rekomenduojame paredaguoti šabloną ir jį pašalinti.</p>"
+      process_introduction: <p>Siekite konsensuso priimdami sprendimą, kad pasiektumėte susitarimą, atitinkantį visų dalyvių poreikius ir lūkesčius.</p><ul><li><p>Kartu aptarkite ir tobulinkite pasiūlymą</p></li><li><p>Įtraukite ir gerbkite visus dalyvaujančius</p></li><li><p>Siekite daugumos žmonių pritarimo&nbsp;</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/consensus_process">Skaityk daugiau apie konsensuso procesą</a>.</p>
+      title: Patvirtinti naują prekės ženklo koncepciją
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Kokį sprendimą reikia priimti?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko prašai žmonių?</strong></h3><p></p><p>Kad šis pasiūlymas būtų priimtas, dauguma narių turi balsuoti „Pritariu“. </p><p>Jei pasirenki „Nepritariu“, pasakyk kodėl ir ką reikia pakeisti, kad pritartum.</p>
+      details_v2: "<h3><strong>Kokį sprendimą reikia priimti?</strong></h3><p></p><h3><strong>Kodėl tai svarbu?</strong></h3><p></p><h3><strong>Ko prašai žmonių?</strong></h3><p></p><p>Pasidalyk savo pozicija ir paaiškink kodėl. Jei nepritari, paaiškink, ką reikėtų pakeisti, kad galėtum tai palaikyti.</p>"
+      outcome_statement: "<p>Ačiū, kad dalyvavai konsensuso procese.</p>"
+      agree: Pritariu
+      agree_meaning: Palaikau pasiūlymą
+      agree_prompt: Kas tau patinka šiame pasiūlyme ir kokią naudą jis duos organizacijai?
+      abstain: Susilaikau
+      abstain_meaning: Šis sprendimas manęs neliečia ir mane tenkina bet koks grupės sprendimas
+      abstain_prompt: Kodėl susilaikai arba negali balsuoti dėl šio sprendimo?
+      disagree: Nepritariu
+      disagree_meaning: Kažką šiame pasiūlyme reikia pakeisti, kad galėčiau jam pritarti
+      disagree_prompt: Kaip būtų galima patobulinti šį pasiūlymą, kad galėtum jam pritarti?
+      block: Blokuoju
+      block_meaning: Blokuoju šį pasiūlymą ir manau, kad jis neturėtų būti priimtas
+      block_prompt: Paaiškink savo prieštaravimą šiam pasiūlymui ir kodėl jis neturėtų būti priimtas
+    majority:
+      process_subtitle: Priimkite sprendimą balsų dauguma
+      process_introduction: "<p><strong>Dauguma</strong> yra paprasčiausias būdas priimti grupės sprendimą – dalyviai balsuoja „Taip“ arba „Ne“, ir pasiūlymas priimamas, jei daugiau nei pusė balsuoja „Taip“. Nėra nei susilaikymo, nei blokavimo, todėl kiekvienas balsas turi vienodą svorį.</p><p>Dauguma puikiai tinka paprastiems sprendimams, kai reikia aiškios išvados. Sprendimams, kuriems svarbu, kad žmonės bendradarbiautų, suprastų vieni kitus ir rastų bendrą sutarimą, apsvarstykite sutikimą arba konsensusą.</p>"
+      title: Patvirtinti 3 ketvirčio biudžetą
+      details: "<h3><strong>Kokį sprendimą reikia priimti?</strong></h3><p></p><h3><strong>Kodėl tai svarbu?</strong></h3><p></p><h3><strong>Ko prašai žmonių?</strong></h3><p></p>"
+      yes_meaning: Palaikau šį pasiūlymą
+      yes_prompt: Kodėl palaikai šį pasiūlymą?
+      no_meaning: Nepalaikau šio pasiūlymo
+      no_prompt: Kodėl nepalaikai šio pasiūlymo?
+      outcome_statement: "<p>Ačiū, kad dalyvavai šiame balsavime dauguma.</p>"
+    question_round:
+      process_subtitle: Pakviesk užduoti patikslinančius klausimus, kad žmonės suprastų pasiūlymą
+      process_introduction: <p>Klausimų ratas – tai galimybė žmonėms užduoti patikslinančius klausimus apie pasiūlymą, kad visi jį suprastų prieš išsakydami savo nuomonę.</p><p>„Loomio“ klausimų ratas yra specialus pasiūlymas be balsavimo parinkčių. Jis leidžia dalyviams užduoti klausimus per tavo nustatytą turo trukmę.</p><p>Klausimų ratas dažnai naudojamas kaip vienas iš sutikimo proceso žingsnių.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Skaityk daugiau apie sutikimo procesą</a>.</p>
+      title: Kokių klausimų turi apie sveikatos ir saugos politiką?
+      details: <h3 id="what-are-you-proposing"><strong>Ką siūlai?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko prašai žmonių?</strong></h3><p></p><p>Tai klausimų ratas, kuriame kviečiame užduoti patikslinančius klausimus.</p> <p>Ką tau reikia žinoti, kad suprastum pasiūlymą?</p> <p>Atsakyk prieš uždarant klausimų ratą.</p>
+      reason_prompt: Ką tau reikia žinoti, kad suprastum pasiūlymą?
+      outcome_statement: "<p>Ačiū, kad pateikei savo klausimus šiame ture</p>"
+    sense_check:
+      process_subtitle: Paprašyk atsiliepimų, klausimų ir nuogąstavimų
+      process_subtitle_v2: Patikrink, ar eini teisinga kryptimi
+      process_introduction_v2: "<p><strong>Nuomonių patikra</strong> padeda gauti ankstyvus atsiliepimus prieš priimant sprendimą. Dalyviai pasako, ar viskas atrodo gerai, ar išsako nuogąstavimus, kad galėtum pakoreguoti kryptį prieš pereinant prie oficialaus pasiūlymo. Tai ne sprendimas — tai nuotaikų patikrinimas.</p>"
+      process_introduction: <p>Nuomonių patikros pasiūlymas yra geras būdas gauti atsiliepimų, paskatinti klausimus ir išaiškinti nuogąstavimus. Tai padeda patikslinti ir patobulinti pasiūlymą prieš priimant sprendimą.</p><p>Nuomonių patikra praneša žmonėms, kad formuojamas pasiūlymas, ir skatina juos įsitraukti. Tai proga išklausyti žmones, pajusti jų nuotaikas ir tinkamai reaguoti – taip atveriant galimybę įtraukti jų indėlį geresniam sprendimui priimti.</p> <p>Naudok nuomonių patikros pasiūlymą sutikimo procese, kad paskatintum reakcijas ir komentarus pasiūlymui patobulinti, o konsensuso procese – konsensusui patikrinti.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/simple_decision_process"><u>Skaityk daugiau apie nuomonių patikros naudojimą paprastame sprendimų priėmimo procese</u></a><span>.</span></p>
+      title: Ką manai apie naujas prekės ženklo koncepcijas?
+      details: <h3 id="what-are-you-proposing"><strong>Ką siūlai?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko prašai žmonių?</strong></h3><p></p><p>Ką manai apie šį pasiūlymą?  Palik komentarą arba pateik pasiūlymą, kaip jį patobulinti.</p><p>Ši nuomonių patikra yra proga išsakyti savo nuomonę ir prisidėti prie geresnio sprendimo.</p>
+      outcome_statement: "<p>Ačiū, kad dalyvavai nuomonių patikroje.</p>"
+      not_sure: Abejoju
+      not_sure_meaning: Turiu klausimą arba reikia daugiau laiko
+      not_sure_prompt: Kas tau neaišku? Kaip tai būtų galima išspręsti?
+      looks_good: Atrodo gerai
+      looks_good_meaning: Man patinka ši kryptis
+      looks_good_prompt: Ar turi komentarų ar pasiūlymų, kaip patobulinti pasiūlymą?
+      abstain: Susilaikau
+      abstain_meaning: Neturiu ką pridurti ir neturiu prieštaravimų dėl šio darbo.
+      abstain_prompt: Susilaikymas reiškia sutikimą su šio pasiūlymo kryptimi. Ar yra priežastis, kodėl balsuoji susilaikyti?
+      concerned: Turiu abejonių
+      concerned_meaning: Kai ką gali reikėti pakeisti, kad galėčiau sutikti ar pritarti
+      concerned_prompt: Kas tau kelia nerimą ir kaip tai būtų galima išspręsti?
+      details_v2: "<h3><strong>Ką siūlai?</strong></h3><p></p><h3><strong>Kodėl tai svarbu?</strong></h3><p></p><h3><strong>Ko prašai žmonių?</strong></h3><p></p><p>Pasakyk, ar tai atrodo gerai, galėtų būti geriau, ar reikia pergalvoti — ir pasidalyk savo priežastimi.</p>"
+      looks_good_meaning_v2: Man tinka ši kryptis
+      looks_good_prompt_v2: Kas tau čia patinka?
+      could_be_better: Galėtų būti geriau
+      could_be_better_meaning: Matau potencialo, bet turiu pasiūlymų
+      could_be_better_prompt: Ką pakeistum?
+      needs_a_rethink: Reikia pergalvoti
+      needs_a_rethink_meaning: Manau, kad tai netinkamas požiūris
+      needs_a_rethink_prompt: Kas tau kelia nerimą?
+    gradients_of_agreement:
+      process_subtitle: Išreikšk pritarimą pasiūlymui 8 balų skalėje
+      process_introduction: "<p>Pritarimo laipsnių pasiūlymas leidžia grupės nariams išreikšti pritarimą pasiūlymui skalėje, suteikiant daugiau būdų nei vien „Pritariu“ ir „Nepritariu“.</p> <p>Naudok pritarimo laipsnius kaip parengiamąjį turą, kad patikrintum palaikymą pasiūlymui prieš pereinant prie oficialaus susitarimo.</p><p>Pritarimo laipsniai praneša žmonėms, kad formuojamas pasiūlymas, ir skatina juos įsitraukti. Tai proga išklausyti žmones, pajusti jų nuotaikas ir tinkamai reaguoti – taip atveriant galimybę įtraukti jų indėlį geresniam sprendimui priimti.</p>"
+      title: Kaip tau patinka naujas vertybių pareiškimas?
+      details: <h3 id="what-are-you-proposing"><strong>Ką siūlai?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko prašai žmonių?</strong></h3><p></p><p>Kaip tau patinka šis pasiūlymas?  Išreikšk pritarimą žemiau esančioje skalėje ir palik komentarą arba pasiūlymą, kaip jį patobulinti.</p><p>Šis pritarimo laipsnių pasiūlymas skirtas patikrinti palaikymą ir suteikti galimybę išsakyti savo nuomonę prieš pereinant prie oficialaus susitarimo.</p>
+      whole_hearted_endorsement: Visiškas pritarimas
+      whole_hearted_endorsement_meaning: Man labai patinka
+      whole_hearted_endorsement_prompt: Kas tau čia patinka?
+      agreement_with_minor_contention: Pritarimas su nedidelėmis išlygomis
+      agreement_with_minor_contention_meaning: Netobula, bet pakankamai gerai
+      agreement_with_minor_contention_prompt: Kas tau kelia nerimą?
+      support_with_reservations: Pritariu su išlygomis
+      support_with_reservations_meaning: Galiu su tuo susitaikyti
+      support_with_reservations_prompt: Kokios tavo išlygos?
+      abstain_meaning: Šis klausimas manęs neliečia
+      abstain_prompt: Ar norėtum ką nors pridurti?
+      more_discussion_needed: Reikia daugiau diskusijos
+      more_discussion_needed_meaning: Dar nepakankamai gerai suprantu šį klausimą
+      more_discussion_needed_prompt: Ko nesupranti?
+      don_t_like_but_will_support: Nepatinka, bet pritarsiu
+      don_t_like_but_will_support_meaning: Nėra puiku, bet nenoriu stabdyti grupės
+      don_t_like_but_will_support_prompt: Ką norėtum patobulinti?
+      serious_disagreement: Rimtas nepritarimas
+      serious_disagreement_meaning: Tam nepritariu – nesikliaukite manimi
+      serious_disagreement_prompt: Kam nepritari?
+      veto: Veto
+      veto_meaning: Blokuoju šį pasiūlymą
+      veto_prompt: Kodėl blokuoji šį pasiūlymą? Kas turi pasikeisti, kad jam pritartum?
+    simple_poll:
+      process_subtitle: Rask populiariausią parinktį
+      process_subtitle_v2: Išmatuok populiarumą vieno ar kelių pasirinkimų apklausa
+      process_introduction: <p>Rask populiariausią parinktį ar parinktis vieno ar kelių pasirinkimų apklausa.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#simple-poll">Skaityk daugiau apie paprastą apklausą</a>.</p>
+      process_introduction_v2: <p><strong>Pasirinkimas</strong> padeda rasti populiariausią parinktį. Dalyviai renkasi iš sąrašo – gali nustatyti, ar jie renkasi vieną, ar kelias parinktis.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Skaityk daugiau apie Pasirinkimą</a>.</p>
+      title: Kokia turėtų būti mūsų strateginės krypties esmė?
+      details: <h3 id="what-is-this-poll-about"><strong>Apie ką ši apklausa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko prašai žmonių?</strong></h3><p></p><p>Pasirink parinktį (-is), kuriai (-ioms) pritari.</p>
+    score_poll:
+      process_subtitle: Išmatuok palaikymo laipsnį kiekvienai parinkčiai
+      process_subtitle_v2: Išmatuok palaikymo lygį kiekvienai parinkčiai
+      process_subtitle_v3: Paprašyk balsuotojų įvertinti, kiek jie palaiko kiekvieną parinktį
+      process_introduction: <p>Naudok vertinimo apklausą, kai nori sužinoti žmonių pageidavimus, pirmenybę ar susidomėjimą kiekviena parinktimi.</p><p><span>Dalyvių prašoma įvertinti kiekvieną parinktį ir skirti balą slenkant slankiklį skalėje.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Skaityk daugiau apie vertinimo apklausą</a>.</p>
+      process_introduction_v2: <p><strong>Įvertinimas</strong> leidžia išmatuoti grupės palaikymo lygį kiekvienai parinkčiai. Dalyviai įvertina kiekvieną parinktį skirdami balą slankiojoje skalėje, tad matai ne tik kam žmonės teikia pirmenybę, bet ir kiek stipriai.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#score-poll">Skaityk daugiau apie Įvertinimą</a>.</p>
+      title: Vertiname, kaip mūsų organizacijoje priimami sprendimai
+      details: <h3 id="what-is-this-poll-about"><strong>Apie ką ši apklausa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko prašai žmonių?</strong></h3><p></p><p>Pasirink parinktį (-is), kuriai (-ioms) pritari.</p>
+    dot_vote:
+      process_subtitle: Paskirstyk taškų biudžetą, kad išryškėtų prioritetai
+      process_subtitle_v2: Išryškink prioritetus, kai reikia rinktis kompromisus
+      process_subtitle_v3: Išryškink prioritetus, kai reikia rinktis kompromisus. Taip pat žinoma kaip taškų skirstymas.
+      process_introduction: <p>Taškų skirstymą galima naudoti ribotiems ištekliams paskirstyti tarp kelių parinkčių. Tai daugiau nei paprasta apklausa, nes padeda dalyviams pajusti ribotumą renkantis parinktis.</p><p>Kiekvienas dalyvis gauna taškų biudžetą paskirstymui.</p><p>Dalyviai gali skirti visus taškus vienai parinkčiai arba paskirstyti juos kelioms parinktims.</p><p>Dalyviai negali viršyti savo biudžeto, todėl turi apgalvotai paskirstyti taškus.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#dot-vote">Skaityk daugiau apie taškų skirstymą</a>.</p>
+      process_introduction_v2: <p><strong>Paskirstymas</strong> padeda suprasti grupės prioritetus, kai reikia rinktis kompromisus. Kiekvienas dalyvis gauna taškų biudžetą, kurį gali paskirstyti tarp parinkčių – visus skirti vienai parinkčiai arba padalyti kelioms. Kadangi biudžetas ribotas, kiekvienas skirtas taškas aiškiai rodo prioritetą.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#dot-vote">Skaityk daugiau apie Paskirstymą</a>.</p>
+      title: Renkamės mūsų konferencijos temas
+      details: <h3 id="what-is-this-poll-about"><strong>Apie ką ši apklausa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko prašai žmonių?</strong></h3><p></p><p>Šioje apklausoje turi taškų biudžetą, kurį gali paskirstyti pageidaujamoms parinktims. Gali skirti visus taškus vienai parinkčiai arba juos paskirstyti kelioms.</p>
+    ranked_choice:
+      process_subtitle: Suprask parinkčių eiliškumą pagal pirmenybę
+      process_subtitle_v2: Sužinok grupės pirmenybių eiliškumą
+      process_subtitle_v3: Surikiuok parinktis nuo labiausiai iki mažiausiai pageidaujamos
+      process_introduction: <p>Reitingavimas naudingas, kai turi daug parinkčių arba rengi rinkimus.</p><p>Balsuotojai tempdami išrikiuoja parinktis pagal prioritetą.</p><p>Rezultatai rodomi reitingo tvarka.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Skaityk daugiau apie reitingavimą</a>.</p>
+      process_introduction_v2: <p><strong>Reitingavimas</strong> atskleidžia grupės prioritetų tvarką. Dalyviai tempdami išrikiuoja parinktis nuo labiausiai iki mažiausiai pageidaujamos, o rezultatai parodo bendrą reitingą.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Skaityk daugiau apie reitingavimą</a>.</p>
+      title: Išrinkti valdybos direktorius
+      details: <h3 id="what-is-this-poll-about"><strong>Apie ką ši apklausa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko prašai žmonių?</strong></h3><p></p><p>Balsuok ir išrikiuok parinktis pagal savo prioritetą.  Laimi pirmoje rezultatų vietoje atsidūrusi parinktis.</p>
+    stv:
+      process_subtitle: Proporcingai išrink kelis laimėtojus
+      process_introduction: <p>STV (vieno perleidžiamo balso sistema) yra proporcinio atstovavimo metodas rinkimams su keliais laimėtojais. Balsuotojai išrikiuoja kandidatus pagal prioritetą. Kvotos ribą pasiekę kandidatai yra išrinkti, o pertekliniai arba pašalintų kandidatų balsai perleidžiami kitiems prioritetams.</p><p>Nustatyk vietų skaičių, skaičiavimo metodą (škotišką arba Meek) ir kvotos tipą (Droop arba Hare). Rezultatai parodo kiekvieno turo balsų perleidimo eigą.</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">Skaityk daugiau apie STV rinkimus</a>.</p>
+      title: Išrinkti komiteto narius
+      details: <h3 id="what-is-this-election-about"><strong>Apie ką šie rinkimai?</strong></h3><p></p><h3 id="how-many-seats"><strong>Kiek vietų renkama?</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>Kas yra kandidatai?</strong></h3><p></p><p>Balsuok ir nutempk kandidatus norima tvarka. 1 vieta skirta labiausiai pageidaujamam kandidatui. Gali išrikiuoti tiek kandidatų, kiek nori.</p>
+    time_poll:
+      process_subtitle: Rask tinkamiausią laiką susitikimui
+      process_subtitle_v2: Sužinok, kada žmonės gali dalyvauti
+      process_introduction: <p>Greitai rask tinkamiausią laiką susitikimui ar renginiui. Pridėk pavadinimą, aprašymą ir datos bei laiko parinktis savo laiko juostoje. Dalyviai matys laikus savo laiko juostoje.</p><p>Kai laiko apklausa bus uždaryta, nustatyk išvadą su tinkamiausiu laiku ir susitikimo informacija. Loomio išsiųs išvados el. laišką su kalendoriaus kvietimu, kad dalyviai galėtų jį pridėti prie savo kalendorių.</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">Skaityk daugiau apie laiko apklausą</a>.</p>
+      process_introduction_v2: <p><strong>Laiko apklausa</strong> padeda sužinoti, kada žmonės gali dalyvauti. Pridėk siūlomus laikus, o dalyviai juos matys savo laiko juostoje. Kai apklausa bus uždaryta, nustatyk išvadą ir Loomio visiems išsiųs kalendoriaus kvietimą.</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">Skaityk daugiau apie laiko apklausą</a>.</p>
+      title: Raskime datą kitam susitikimui
+      details: "<p><strong>Koks tai susitikimas ar renginys?</strong></p><p></p><p><strong>Kodėl tai svarbu?</strong></p><p></p><p><strong>Ko prašai žmonių?</strong></p><p></p><p><span>Pažymėk tau tinkamus laikus žalia „nykščio į viršų“ piktograma arba palik raudoną „nykštį žemyn“, jei negali dalyvauti. </span></p><p><span>Naudok „nykščio į šoną“ piktogramą, jei gali dalyvauti „esant poreikiui“.</span></p>"
+      reason_prompt: Ar nori ką nors pridurti, kas padėtų organizatoriui rasti tinkamą laiką?
+    opt_in:
+      process_subtitle: Rask savanorių arba pakviesk dalyvių
+      process_introduction: '<p>Naudok registraciją, kad pakviestum žmones prisijungti prie komandos, komiteto ar darbo grupės arba dalyvauti renginyje.&nbsp;&nbsp;</p><p>„Registracija“ turi dvi balsavimo parinktis: „Sutinku“ arba „Atsisakau“.&nbsp;</p><p>Gali nustatyti reikiamą žmonių skaičių, pavyzdžiui, 3 žmones darbo grupei.</p> <p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#opt-in">Skaityk daugiau apie registraciją</a>.</p> '
+      title: Darbo grupė naujai tvarumo politikai parengti
+      details: "<p><strong>Į kokią komandą, darbo grupę ar renginį kvieti žmones?</strong></p><p></p><p><strong>Kodėl tai svarbu?</strong></p><p></p><p><strong>Ko prašai žmonių?</strong></p><p></p><p>Pasirink „Sutinku“, kad dalyvautum!</p>"
+      accept_meaning: Noriu dalyvauti
+      accept_prompt: Kodėl nori dalyvauti?
+      decline_meaning: Negaliu dalyvauti
+      decline_prompt: Ar nori ką nors pridurti?
+  discussion_templates:
+    practice_thread:
+      process_name: Bandomoji diskusija
+      process_subtitle: Pasveikink žmones grupėje ir išbandykite Loomio
+      process_introduction: "<p>Pasveikink naujus narius ir paskatink juos įsitraukti. Paprašyk žmonių prisistatyti ir kartu išbandyti Loomio funkcijas.</p>"
+      title: "\U0001F44B Sveiki! Pasisveikinkite ir išbandykite"
+      description: "<p>Sveiki atvykę į mūsų Loomio grupę — smagu, kad esi čia!</p><p>Ši gija skirta:</p><ul>\n<li><p>Prisistatyti grupei</p></li>\n<li><p>Išbandyti kai kurias Loomio funkcijas, pavyzdžiui, reakcijas \U0001F44D</p></li>\n<li><p>Užduoti bet kokius šiuo metu kylančius klausimus</p></li>\n</ul><p>Jei nežinai, ką pasakyti, užtenka tiesiog pasisveikinti \U0001F642</p>"
+      process_subtitle_v2: Pasveikink žmones ir kartu susipažinkite su Loomio
+      process_introduction_v2: "<p>Pasveikinimo gija naujoms grupėms. Žmonės prisistato, išbando tokias funkcijas kaip komentarai ir reakcijos bei pateikia pirmąjį pasiūlymą.</p>"
+      title_v2: Sveiki! Prisistatykite ir išbandykite
+      description_v2: "<p>Sveiki atvykę į grupę! Ši gija skirta pasisveikinti, užduoti klausimų, viską išbandyti ir apsiprasti su Loomio.</p><p>Parašyk komentarą, palik reakciją arba pradėk vieną iš žemiau esančių pasiūlymų.</p><p>Jei nežinai, ką pasakyti, užtenka tiesiog pasisveikinti! Arba išbandyk vieną iš žemiau esančių balsavimo įrankių.</p>"
+    blank:
+      process_name: Tuščias šablonas
+      process_subtitle: Pradėk naują diskusiją bet kokia tema
+      process_introduction: "<p>Pradėk diskusiją savo grupėje bet kokia norima tema.</p> <p>Pagal numatytuosius nustatymus apie naują diskusiją pranešama visiems grupės nariams. Tai gali pakeisti žemiau esančiame kvietimo lauke.</p>"
+    discuss_a_topic:
+      title_placeholder: Kokią temą nori aptarti?
+      process_name: Aptarti temą
+      process_subtitle: Pradėk diskusiją su savo grupe
+      process_introduction: "<p>Ar yra klausimas, problema ar galimybė, kurią nori iškelti savo grupėje?</p><p>Pristatyk temą, pridėk nuorodų į papildomą informaciją ir paprašyk komentarų, idėjų bei pagalbos.</p><p>Pakviesk žmones dalyvauti dalijantis mintimis ir svarbia informacija. Naudok @paminėjimas, kad atkreiptum konkrečių žmonių dėmesį.</p><p>Diskusijai vykstant atnaujink gijos kontekstą, kad būtų lengviau prieiti prie išvados.</p><p>Nelauk, kol turėsi visą informaciją, kad pradėtum giją. Geriau naudok giją tam, kad žmonės padėtų išnagrinėti temą ir rasti sprendimą.</p>"
+      description: <h3 id="introduce-and-describe-the-topic">Pristatyk ir apibūdink temą</h3><p></p><h3 id="why-is-this-important">Kodėl tai svarbu?</h3><p></p><h3 id="how-would-you-like-people-to-respond">Kaip norėtum, kad žmonės atsakytų?</h3><p></p>
+    onboarding_to_loomio:
+      title: Loomio naudojimas mūsų grupėje
+      process_name: Išbandykime Loomio kartu
+      process_subtitle: Gija, padedanti naujiems Loomio naudotojams pasipraktikuoti rašyti komentarus ir balsuoti.
+      process_introduction: "<p>Supažindink žmones su Loomio.</p><p>Puikus būdas išbandyti Loomio – paprasta prisistatymo gija ir bandomasis pasiūlymas</p>"
+      description: <h3 id="why-are-you-interested-in-using-loomio">Kodėl domitės Loomio naudojimu?</h3><p>Norime naudoti Loomio, kad įtrauktume žmones į mūsų organizacijos sprendimus.</p><h3 id="what-are-you-asking-people-to-do">Ko prašai žmonių?</h3><p>Labai norėčiau išgirsti tavo nuomonę! Palik komentarą apačioje ir balsuok dėl pasiūlymo.</p><p>Į kito žmogaus komentarą gali atsakyti paspaudus atsakymo piktogramą komentaro apačioje dešinėje.</p><p>Naudok @paminėjimas, kad praneštum žmonėms.</p>
+      onboarding: Įvadas
+    consent_process:
+      title_placeholder: Mūsų sveikatos ir saugos politikos rengimas
+      process_name: Sutikimo procesas
+      process_subtitle: Priimk sprendimą, kurį „saugu išbandyti“, be prieštaravimų.
+      process_introduction: '<p>Siek sutikimo dėl sprendimo, kurį reikia priimti, kai nėra pagrįstų prieštaravimų tavo pasiūlymui, kad galėtum greitai priimti sprendimą, kurį „saugu išbandyti“ dabar.</p><p>Įprasti vaidmenys:</p><ul><li><p>Siūlytojas: asmuo, iškeliantis temą, dėl kurios reikia priimti sprendimą.</p></li><li><p>Moderatorius: asmuo, padedantis siūlytojui efektyviai atlikti savo darbą.</p></li></ul><p>Įprasti proceso žingsniai:</p><p>1 žingsnis. Pristatyk pasiūlymą Loomio gijoje.</p><p>2 žingsnis. Surengk klausimų, reakcijų ir komentarų turą pasiūlymui patobulinti naudojant nuomonių patikrą.</p><p>3 žingsnis. Pataisyk pasiūlymą atsižvelgiant į siūlymus ir komentarus.</p><p>4 žingsnis. Paklausk, ar kas nors turi pagrįstų prieštaravimų pataisytam pasiūlymui, naudodamas sutikimo pasiūlymą.</p><p>5 žingsnis. Įtrauk pagrįstus prieštaravimus, kad sukurtum pataisytą pasiūlymo versiją, dėl kurios visi sutinka, kad ją „saugu išbandyti“, o baigus paskelbk sprendimo išvadą.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/consent_process">Skaityk daugiau: Sutikimo procesas.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Kokį sprendimą reikia priimti?</h3><h3 id=""></h3><h3 id="why-is-this-important-and-what-impact-does-it-have">Kodėl tai svarbu ir kokį poveikį tai turi?</h3><p></p><h3 id="what-information-do-people-need-for-context">Kokios informacijos žmonėms reikia kontekstui?</h3><p></p><h3 id="who-is-the-facilitator-for-this-process">Kas yra šio proceso moderatorius?</h3><p></p>
+      consent: Sutikimas
+    advice_process:
+      title_placeholder: Patarimų paieška dėl naujo kompiuterio pirkimo
+      process_name: Patarimų procesas
+      process_subtitle: Paprašyk patarimo dėl sprendimo, kurį reikia priimti.
+      process_introduction: '<p>Priimk sprendimą remdamasis žmonių, kuriuos tai paliečia arba kurie turi patirties, patarimais, kad priimtum geresnį sprendimą savo organizacijai.</p><p>Įprasti vaidmenys:</p><ul><li><p>Moderatorius: sprendimą priimantis asmuo arba pakviestas moderuoti žmogus.</p></li><li><p>Patarėjai: pakviesti žmonės, kuriuos tai paliečia arba kurie turi patirties.</p></li></ul><p>Įprasti proceso žingsniai:</p><p>1 žingsnis. Surink nuomones ir įvertink požiūrius prieš siūlydamas veiksmus.</p><p>2 žingsnis. Pateik pasiūlymą ir paprašyk patarimo – pradėk patarimų pasiūlymą.</p><p>3 žingsnis. Atsižvelgęs į gautus patarimus priimk sprendimą ir informuok patarusius žmones – paskelbk išvadą.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/advice_process">Skaityk daugiau: Patarimų procesas.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Kokį sprendimą reikia priimti?</h3><p></p><h3 id="why-is-this-important-and-what-impact-does-it-have">Kodėl tai svarbu ir kokį poveikį tai turi?</h3><p></p><h3 id="what-advice-are-you-asking-to-help-you-make-a-good-decision">Kokio patarimo prašai, kad galėtum priimti gerą sprendimą?</h3><p></p><h3 id="who-is-the-facilitator-for-this-process">Kas yra šio proceso moderatorius?</h3><p></p>
+      advice: Patarimas
+    pass_a_resolution:
+      title_placeholder: Rezoliucija dėl strategijos patvirtinimo
+      process_name: Priimti rezoliuciją
+      process_subtitle: Pristatyk rezoliuciją su kontekstu ir papildoma informacija, atsakyk į klausimus ir pateik pasiūlymą dėl rezoliucijos priėmimo.
+      process_introduction: <p>Roberto taisyklės (Robert’s Rules) – tai taisyklių ir etikos normų rinkinys, padedantis grupėms vesti tvarkingus susitikimus, kuriuose sprendžia dauguma, tačiau išklausomi ir mažumos balsai. <a target="_blank" rel="noopener noreferrer nofollow" href="https://www.boardeffect.com/blog/roberts-rules-of-order-cheat-sheet/">https://www.boardeffect.com/blog/roberts-rules-of-order-cheat-sheet/</a> Narys pateikia siūlymą imtis veiksmų ar priimti sprendimą sakydamas „Siūlau…“. Kitas narys turi palaikyti siūlymą sakydamas „Palaikau siūlymą“. Kai kas nors palaiko siūlymą, grupė dėl jo balsuoja. Jis priimamas balsų dauguma arba pasiekus kvorumą, priklausomai nuo įstatų.</p>
+      description: "<p><strong>Suformuluok priimtiną rezoliuciją</strong></p><p></p><p><strong>Pateik kontekstą ir papildomą informaciją</strong></p><p></p><p><strong>Pakviesk narius užduoti klausimus, komentuoti ir pasidalyti informacija bendram supratimui sukurti</strong></p><p></p>"
+      resolution: Rezoliucija
+    decision_by_consensus:
+      title_placeholder: Mūsų organizacijos įstatų peržiūra
+      process_name: Sprendimas konsensusu
+      process_subtitle: Pasiek bendrą sutarimą su visais dalyviais.
+      process_introduction: '<p>Siek konsensuso dėl sprendimo, kurį reikia priimti kartu, kad pasiektumėte sutarimą, atitinkantį visų dalyvių poreikius ir lūkesčius.</p><p>Įprasti vaidmenys:</p><ul><li><p>Paskirk moderatorių.&nbsp; (Valdybos posėdžiuose tai paprastai būna pirmininkas.)</p></li><li><p>Dalyvaujančių narių kvorumas arba kvalifikuota dauguma, kaip numatyta organizacijos įstatuose.</p></li></ul><p>Įprasti proceso žingsniai:</p><p>1 žingsnis. Sukurk atvirą erdvę diskusijai apie klausimą arba siūlomą sprendimą.</p><p>2 žingsnis. Patikrink konsensusą ir išryškink prieštaravimus naudodamas nuomonių patikros pasiūlymą.&nbsp;</p><p>3 žingsnis. Patikslink neaiškumus, pakviesk konstruktyviems pakeitimams ir pataisyk pasiūlymą.</p><p>4 žingsnis. Patikrink sutarimą ir likusius prieštaravimus naudodamas konsensuso pasiūlymą.</p><p>5 žingsnis. Užfiksuok sprendimą paskelbdamas išvadą ir įrašydamas į oficialų organizacijos protokolą.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/consensus_process">Skaityk daugiau: Konsensuso procesas.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Kokį sprendimą reikia priimti?</h3><p></p><h3 id="why-is-this-important-and-what-impact-does-it-have">Kodėl tai svarbu ir kokį poveikį tai turi?</h3><p></p><h3 id="what-information-do-people-need-for-context">Kokios informacijos žmonėms reikia kontekstui?</h3><p></p><h3 id="who-is-the-facilitator">Kas yra moderatorius?</h3><p></p><h3 id="what-conditions-need-to-be-met-for-a-decision">Kokios sąlygos turi būti įvykdytos sprendimui priimti?</h3><h3 id=""></h3>
+      consensus: Konsensusas
+    share_links_and_info:
+      title_placeholder: Dalintis nuorodomis ir informacija
+      process_name: Dalintis nuorodomis ir informacija
+      process_subtitle: Skelbk informaciją, nuorodas ir ataskaitas komentarams ir diskusijai.
+      process_introduction: "<p>Naudok giją kaip „sieną“ arba „skelbimų lentą“ savo grupei – joje galite skelbti informaciją, naujienas ir idėjas, kuriomis norite pasidalyti.</p><p>Pakviesk žmones naudoti formatavimo įrankius <strong>Įterpti nuorodą</strong> ir <strong>Įterpti vaizdo įrašą</strong>, kad grupė galėtų pasiekti informaciją tiesiai per Loomio. Naudok <strong>Antraštę</strong> komentaruose, kad prisegtum komentarą gijos laiko juostoje ir jį būtų lengva rasti.</p><p><strong>Prisek</strong> giją, kad ji liktų matoma viršuje, ir skatink naudoti <strong>Reakcijas</strong>, kad žmonės matytų, jog jų įrašas pastebėtas.</p><p>Numatytoji šios gijos rikiavimo tvarka yra <strong>Naujausi</strong>, todėl naujausi komentarai rodomi gijos viršuje.</p>"
+      description: <p>Naudok šią giją informacijai, pranešimams ir kitiems dalykams, kuriais nori pasidalyti – tai vieta, kur gali matyti, kas vyksta, ir įsitraukti.</p><p data-text-align="start">Dalinkis renginiais, ataskaitomis, tinklalaidėmis ir kita įdomia informacija internete.</p><p data-text-align="start">Naudok formatavimo įrankius <strong>Įterpti nuorodą</strong> ir <strong>Įterpti vaizdo įrašą</strong>, kad žmonės galėtų pasiekti informaciją tiesiai per Loomio.</p>
+      information: Informacija
+    prepare_for_a_meeting:
+      title_placeholder: Pasiruošimas kitam susitikimui
+      process_name: Pasiruošti susitikimui
+      process_subtitle: Sudaryk darbotvarkę, įkelk posėdžio dokumentus ir sutvarkyk administracinius klausimus, kad visi būtų informuoti, žinotų kontekstą ir pasiruoštų.
+      description: <p><strong>Susitikimo tikslas</strong></p><p></p><p data-text-align="start"><strong>Darbotvarkės apžvalga</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Veiksmai iš praėjusio susitikimo</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Kaip dalyviai turėtų pasiruošti susitikimui?</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Susitikimo dokumentų sąrašas</strong></p><p data-text-align="start"></p>
+      process_introduction: '<p>Suplanuok efektyvų susitikimą: nuo pat pradžių įtrauk žmones, sutelk dėmesį į svarbiausias temas ir geriau išnaudok brangų bendrą laiką.</p> <p>Naudok giją kaip susitikimo erdvę: nustatyk susitikimo tikslą, sudaryk darbotvarkę, rask tinkamą datą, įkelk svarbiausius dokumentus ir ataskaitas, pradėk diskusiją darbotvarkės klausimais, o vėliau apibendrink veiksmus ir protokolą.</p><p>Tai padeda visiems pasiruošti susitikimui – perskaityti medžiagą ir apgalvoti diskusijos temas bei priimtinus sprendimus. Tada nariai dažniau ateina į susitikimą pasiruošę ir žinodami kontekstą.</p> <p>Daugiau apie <a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/board_processes/meeting"><u>pasiruošimą susitikimui</u></a> skaityk Loomio gerojo valdymo gide.</p>'
+      meeting: Susitikimas
+    build_a_policy:
+      title_placeholder: Samdymo politikos peržiūra
+      process_name: Sukurti politiką
+      process_subtitle: Kartu su komanda sukurk ir suderink politikos arba tvarkos dokumentą.
+      process_introduction: "<p><span>Gija yra diskusijos apie politiką erdvė, kurioje galite suderinti reikalavimus bei principus ir kelti dokumento juodraščius komentarams.</span></p><p><span>Naudok šį šabloną politikai kurti su nedidele žmonių grupe arba padaryk procesą skaidrų visai organizacijai ir kviesk komentuoti atnaujinamas dokumento versijas.</span></p><p><span>Naudok nuomonių patikros pasiūlymą, kad praneštum grupės nariams apie peržiūrai paruoštą dokumento juodraštį ir pakviestum žmones jį perskaityti bei pateikti komentarų ar klausimų.</span></p><p><span>Kai „galutinis“ juodraštis bus paruoštas, sukurk sutikimo arba konsensuso pasiūlymą dokumentui patvirtinti.</span></p>"
+      description: "<p><strong><span>Kokią politiką ar dokumentą reikia sukurti?</span></strong></p><p></p><p><strong><span>Kodėl tai svarbu?</span></strong></p><p></p><p><strong><span>Ko prašai žmonių?</span></strong></p><p></p>"
+      policy: Politika
+    elect_a_governance_position:
+      title_placeholder: Tarybos kandidatų kėlimas ir rinkimai
+      process_name: Išrinkti į valdymo pareigas
+      process_subtitle: Iškelk kandidatus ir išrink žmogų į valdymo pareigas taryboje, komitete ar valdyboje.
+      process_introduction: "<p>Pristatyk valdymo pareigas ir reikalavimus, kad nariai galėtų įvertinti kandidatus.</p><p>Kandidatams kelti naudok registracijos apklausą. Pakviesk kandidatus įkelti savo nuotrauką, trumpą biografiją ir rekomendacijas. Įterpk kandidato vaizdo žinutę, kad nariai galėtų tiesiogiai jį pamatyti ir išgirsti.</p><p>Kai būsite pasiruošę išrinkti kandidatą, naudok sutikimo pasiūlymą.</p><p>Jei į pareigas pretenduoja keli kandidatai, naudok reitingavimo pasiūlymą, kuriame balsuotojai galės surikiuoti kandidatus pagal pirmumą.</p>"
+      description: '<h3 id="what-position-do-you-need-to-fill">Kokias pareigas reikia užimti?</h3><p></p><h3 id="why-is-this-important">Kodėl tai svarbu?</h3><p></p><h3 id="what-qualifications-skills-and-experiences-make-a-good-cand">Kokia kvalifikacija, įgūdžiai ir patirtis tinka šiam kandidatui?</h3><p></p><h3 id="what-is-the-election-process">Koks yra rinkimų procesas?</h3><p>1 etapas: Kandidatų kėlimas – kviečiame siūlyti tinkamus kandidatus.</p><p>2 etapas: Kandidatų pristatymas – pateik kiekvieno kandidato nuotrauką, trumpą biografiją ir rekomendaciją.</p><p>3 etapas: Rinkimai – balsuokite, kad paskirtumėte kandidatą į pareigas.</p>'
+      election: Rinkimai
+    funding_decision:
+      title_placeholder: Finansavimo paraiška robotikos renginiui
+      process_name: Finansavimo sprendimas
+      process_subtitle: Įvertink dotacijos, paskolos ar investicijos paraišką ir priimk finansavimo sprendimą.
+      process_introduction: "<p>Pristatyk finansavimo paraišką, pridėk dokumentus ir kitą pagrindžiančią medžiagą.</p><p>Apibendrink paraišką gijos kontekste.</p><p>Pakviesk įgaliotus žmones peržiūrėti paraišką ir užduoti klausimų. Skirk pakankamai laiko diskusijai.</p><p>Sukurk konsensuso pasiūlymą finansavimui patvirtinti.</p><p>Jei kas nors nepritaria, paprašyk nurodyti priežastį – pavyzdžiui, gali trūkti informacijos. Pakviesk nepritariantį žmogų pakeisti savo balsą, kai klausimas bus išspręstas.</p><p>Kai turėsite aiškų sprendimą dėl finansavimo paraiškos, paskelbk išvadą ir užfiksuok sprendimą.</p>"
+      description: <h3 id="introduce-and-summarize-the-funding-application">Pristatyk ir apibendrink finansavimo paraišką</h3><p></p><h3 id="how-does-this-application-fit-with-funding-criteria">Kaip ši paraiška atitinka finansavimo kriterijus?</h3><p></p><h3 id="who-is-authorized-to-approve-this-funding-decision">Kas turi teisę patvirtinti šį finansavimo sprendimą?</h3><p></p><h3 id="invite-questions-from-decision-makers-to-process-the-applica">Pakviesk sprendimų priėmėjus užduoti klausimų dėl paraiškos</h3><p></p>
+      funding: Finansavimas
+    approve_a_document:
+      title_placeholder: Prekės ženklo strategijos kūrimas
+      process_name: Patvirtinti dokumentą
+      process_subtitle: Pristatyk, aptark ir parenk svarbų dokumentą, politiką ar susitarimą.
+      process_introduction: "<p>Pristatyk dokumentą ir pateik reikiamą kontekstą. Įvardyk dokumento tikslą, kad būtų lengviau išlaikyti kryptį.</p><p>Pakviesk žmones pasidalyti informacija ir savo patirtimi – tuo remkis rengiant dokumentą. Įvertink ir apsvarstyk žmonių atsiliepimus bei indėlį.</p><p>Įtrauk pasiūlymus į pirmąjį dokumento juodraštį ir tolesnes versijas, kol jis bus paruoštas tvirtinti.</p><p>Naudok nuomonių patikros apklausą, kad sužinotum nuomones ir išsiaiškintum neaiškumus dėl juodraščio.</p><p>Kai atsiliepimai bus apsvarstyti ir įtraukti į dokumentą, patvirtink jį arba susitark su sutikimo ar konsensuso pasiūlymu.</p><p>Gija taps aiškiu dokumento kūrimo eigos ir priimtų sprendimų įrašu.</p>"
+      description: <h3 id="what-is-the-purpose-of-the-document">Koks yra šio dokumento tikslas?</h3><p></p><h3 id="why-is-this-important">Kodėl tai svarbu?</h3><p></p><h3 id="what-are-you-asking-people-to-do">Ko prašai žmonių?</h3><p></p>
+      document: Dokumentas
+  explore:
+    header: Naršyk viešas grupes
+  activerecord:
+    errors:
+      messages:
+        blank: negali būti tuščias
+        invalid: yra netinkama reikšmė
+  unauthorized:
+    manage:
+      all: Neturi teisės atlikti veiksmo „%{action}“ su %{subject}.
+    add_guests:
+      all: Norint pridėti svečių, reikia atnaujinti Loomio prenumeratą. Taip pat gali pakviesti juos tapti savo grupės nariais.
+  errors:
+    attachments_admin_only: Priedus į šią giją gali pridėti tik gijos ir grupės administratoriai
+    item_you_are_replying_to_deleted: Įrašas, į kurį atsakai, buvo ištrintas
+    invitation_rate_limit_reached_contact_support: Pasiektas kvietimų limitas. Susisiek su pagalba.
+    subscription_thread_limit_reached: Ši organizacija pasiekė gijų limitą. Atnaujink planą, kad galėtum toliau naudotis Loomio.
+    new_account_trial_group_limit: Naujos paskyros gali turėti tik vieną grupę. Jei reikia daugiau, susisiek su pagalba.
+    clear_cache: Aptikta įkėlimo klaida. Laikyk nuspaustą Shift ir įkelk puslapį iš naujo arba išvalyk naršyklės podėlį.
+    direct_thread_anonymous_poll: Gijos, kurioje yra anoniminė apklausa, negalima paversti tiesiogine gija
+    '400':
+      title: Neteisinga užklausa
+      body: Atsiprašome, nepavyko suprasti šios užklausos
+    '401':
+      title: Neautorizuota
+      body: Neturi leidimo pasiekti šio puslapio. Gali tekti prisijungti.
+    '403':
+      title: Uždrausta
+      body: Neturi leidimo pasiekti šio puslapio. Gali tekti prisijungti.
+    '404':
+      title: Nerasta
+      body: Ieškomas elementas nerastas. Taip gali nutikti, jei diskusija ar apklausa buvo ištrinta.
+    '410':
+      title: Nebėra
+      body: Šis puslapis nebeegzistuoja
+    '417':
+      title: Naršyklė nesuderinama
+      body: Kad galėtum naudotis Loomio, <a href="https://browser-update.org/update.html?force_outdated=true">atnaujink savo naršyklę</a>
+    '422':
+      title: Nepavyko apdoroti užklausos
+      body: Norėtas pakeitimas buvo atmestas. Galbūt bandei pakeisti tai, prie ko neturi prieigos.
+    '429':
+      title: Per daug užklausų
+      body: Atsiprašome, viršijai didžiausią leistiną šio veiksmo užklausų skaičių per minutę. Šiek tiek palauk ir bandyk dar kartą.
+    '500':
+      title: Vidinė serverio klaida
+      body: Atsiprašome, įvyko klaida. Gavome pranešimą apie šią problemą ir netrukus ją peržiūrėsime.
+    noscript: Kad Loomio veiktų, reikalingas „JavaScript“. Įjunk „JavaScript“ savo naršyklėje, kad galėtum tęsti
+    return_home: Grįžti į pradžią
+    not_found: 404 failas nerastas.
+    messages:
+      email: netinkamas el. pašto adresas
+      spoofed_media_type: Šio failo turinys neatitinka jo pavadinimo
+      pwned_password: Šis slaptažodis anksčiau buvo nutekintas ir jo negalima naudoti
+  group:
+    error:
+      handle_must_begin_with_parent_handle: Turi prasidėti %{parent_handle}-
+      handle_must_be_url_friendly: Naudok tik mažąsias raides (a-z), skaičius (0-9) ir brūkšnelius (-)
+      no_public_trials: Atnaujink bandomąjį planą, kad galėtum pakeisti grupės privatumo nustatymą
+    stats:
+      group_stats: Grupės statistika
+      org_stats: Organizacijos statistika (įskaitant pogrupius)
+      visits: Apsilankymai
+      members: Nariai
+      subgroups: Pogrupiai
+      threads: Gijos
+      polls: Apklausos
+      votes: Balsai
+      comments: Komentarai
+      general: Bendra
+      poll_types:
+        proposal: Pasiūlymas
+        count: Skaičiavimas
+        choose: Pasirinkimas
+        allocate: Paskirstymas
+        score: Įvertinimas
+        rank: Reitingavimas
+        time: Laiko apklausa
+  user:
+    deleted_user: Ištrintas naudotojas
+    placeholder_name: Pakviestas naudotojas (%{hostname})
+    error:
+      sign_in_required_html: |
+        Norint tęsti, reikia prisijungti.
+        <a href="/dashboard" target="_blank">Prisijunk</a> ir įkelk šį puslapį iš naujo, kad galėtum tęsti.
+      bad_login: Atsiprašome, šis slaptažodis nesutampa su mūsų turimu
+      username_must_be_alphanumeric: Naudotojo vardą gali sudaryti tik mažosios raidės ir skaičiai
+      username_must_use_valid_characters: Naudotojo vardą gali sudaryti tik mažosios raidės, skaičiai, pabraukimai ir vidiniai brūkšneliai
+  poll:
+    error:
+      cannot_add_options: Į šią apklausą negalima pridėti parinkčių
+      cannot_remove_options: Iš šios apklausos negalima pašalinti parinkčių
+      must_have_options: Turi būti bent viena apklausos parinktis
+      must_be_in_the_future: Turi būti ateityje
+      templates_cannot_close: Šablonų negalima uždaryti
+      opening_at_before_closing_at: Pradžios data turi būti ankstesnė nei pabaigos data
+      poll_options_dont_match: Dėl Loomio klaidos tavo balso nepavyko išsaugoti. Dirbame, kad tai ištaisytume. Įkelk puslapį iš naujo ir bandyk dar kartą.
+    export:
+      title: Pavadinimas
+      author: Autorius
+      email: El. paštas
+      user_id: Naudotojo ID
+      created_at: Sukurta
+      closing_at: Uždaroma
+      closed_at: Uždaryta
+      is_latest: Naujausias
+      engagement: Įsitraukimas
+      stances: Pozicijos
+      participants: Dalyviai
+      details: Detalės
+      group_name: Grupės pavadinimas
+      discussion_title: Gijos pavadinimas
+      outcome_author: Išvados autorius
+      outcome_created_at: Išvada sukurta
+      outcome_statement: Išvados tekstas
+      poll_url: Apklausos nuoroda
+      reason: Priežastis
+      participant: Dalyvis
+      also_available: Taip pat prieinama
+      total: Iš viso
+    waiting_for_votes_from: Laukiama balsų iš
+  stance:
+    error:
+      too_short: Pasirink
+  invitation:
+    invitation_cancelled: Atsiprašome, šį kvietimą atšaukė grupės administratorius. Paprašyk savo grupės naujo kvietimo.
+    invitation_already_used: Šis kvietimas jau panaudotas. Prisijunk prie Loomio tiesiogiai, kad patektum į savo grupę.
+  subscriptions:
+    active: Aktyvi
+    inactive: Neaktyvi
+  base_mailer:
+    via_loomio: "%{name} (per %{site_name})"
+  event_mailer:
+    notification_reason:
+      group_subscribed: Gavai šį pranešimą, nes prenumeruoji visą grupės veiklą.
+      discussion_subscribed: Gavai šį pranešimą, nes prenumeruoji šią diskusiją.
+      thread_subscribed: Gavai šį pranešimą, nes prenumeruoji šią giją.
+      poll_subscribed: Gavai šį pranešimą, nes prenumeruoji šią apklausą.
+      group_mentioned: Gavai šį pranešimą, nes grupė buvo @paminėta.
+      user_mentioned: Gavai šį pranešimą, nes tave @paminėjo.
+      notified: Gavai šį pranešimą, nes autorius tau pranešė.
+    received_email:
+      explaination_html: |
+        <p>Gauni šį el. laišką, nes esi Loomio grupės %{group} administratorius.</p>
+        <p>Grupė gavo el. laišką iš neatpažinto el. pašto adreso.</p>
+        <p>Jei žinutę atsiuntė grupės narys, peržiūrėk laišką ir pasirink tą narį.</p>
+        <p>Jei žinutė nepageidaujama, gali užblokuoti visus būsimus laiškus iš to adreso.</p>
+  user_mailer:
+    group_export_ready:
+      subject: Grupės %{group_name} duomenų eksportas
+      body_html: Atsisiųsk savo grupės duomenis <a href="%{url}">čia</a>. Atkreipk dėmesį, kad ši nuoroda nustos galioti po savaitės.
+    redacted:
+      subject: Tavo %{site_name} paskyra ištrinta
+      body_html: |
+        <p>Tavo %{site_name} paskyra ištrinta.</p>
+        <p>Visi asmenį identifikuojantys duomenys pašalinti.</p>
+        <p>Jei to neprašei, susisiek su %{support_email}</p>
+    accounts_merged:
+      subject: Tavo %{site_name} paskyros sujungtos.
+      body_html: |
+        Labas, %{name},
+        Tavo dvi Loomio paskyros buvo sujungtos į vieną.
+        Nuo šiol prie Loomio prisijunk su <strong>%{email}</strong>.
+    merge_verification:
+      subject: Patvirtink savo %{site_name} el. pašto adresą paskyrų sujungimui
+      body_html: |
+        <p>Labas, %{name},</p>
+        <p>Gautas prašymas sujungti tavo paskyrą su adresu <strong>%{source_email}</strong> ir paskyrą su šiuo adresu – <strong>%{target_email}</strong>.</p>
+        <p>Baigus šį procesą, nebegalėsi prisijungti su <strong>%{source_email}</strong>, tik su <strong>%{target_email}</strong>.</p>
+        <p>Patvirtink, kad tikrai nori tai padaryti.</p>
+      verify: Patvirtinti el. paštą ir tęsti
+      confirm_page:
+        confirm: Patvirtinti sujungimą
+        body_html: |
+          <p>Patvirtink, kad nori sujungti paskyrą su adresu <strong>%{source_email}</strong> į paskyrą su adresu <strong>%{target_email}</strong>.</p>
+          <p>Tavo paskyra su adresu <strong>%{source_email}</strong> bus ištrinta, ir vėliau galėsi prisijungti tik per <strong>%{target_email}</strong>.</p>
+          <p>Šis pakeitimas negrįžtamas.</p>
+        merge: Sujungti paskyras
+      complete_page:
+        title: Paskyros sėkmingai sujungtos!
+        body_html: |
+          <p>Tavo paskyros sėkmingai sujungtos. Netrukus gausi patvirtinimo el. laišką adresu <strong>%{target_email}</strong>.</p>
+          <p>Jei turi klausimų, <a href="/contact" target="_blank">susisiek su mumis</a>.</p>
+  merge_users:
+    not_target_user: Norint patvirtinti sujungimą, reikia būti prisijungus prie tikslinės paskyros.
+  email:
+    content_was_translated_html: Šis turinys išverstas iš %{source_locale}. <a href="%{profile_url}">Peržiūrėti nustatymus<a>
+    common:
+      or_enter_code: Arba įvesk kodą žemiau
+      resend: Galioja 24 valandas ir gali būti panaudotas tik vieną kartą
+    login:
+      subject: Prisijunk prie %{site_name}
+      intro: Tai tavo nuoroda prisijungti prie %{site_name}
+      intro_code: Tai tavo kodas prisijungti prie %{site_name}
+      login: Prisijungti kaip %{name}
+    reactivate:
+      subject: Iš naujo aktyvuok savo %{site_name} paskyrą
+      intro: Labas, %{name}, štai nuoroda iš naujo aktyvuoti tavo %{site_name} paskyrą
+      login: Aktyvuoti %{name}
+    contact_request:
+      subject: "%{name} nori susisiekti su tavimi per %{site_name}!"
+      intro: "%{name} (%{email}) atsiuntė tau prašymą susisiekti."
+      footer: Gali atsakyti %{name} tiesiogiai į šį el. laišką.
+    reset_password:
+      greeting: |
+        Labas, %{name}
+        Štai nuoroda, kuria gali iš naujo nustatyti savo Loomio paskyros slaptažodį:
+      link_text: Nustatyti slaptažodį iš naujo
+      signoff: |
+        Gavai šį laišką, nes tavo el. pašto adresas buvo įvestas „Pamiršau slaptažodį“ formoje svetainėje %{hostname}.
+        Tačiau tavo slaptažodis nebus pakeistas, kol nepaspausi aukščiau esančios nuorodos ir neužpildysi formos.
+        Jei ir toliau kyla prisijungimo problemų, atsakyk į šį laišką, kad susisiektum su pagalbos komanda.
+    by_who: paskelbė %{person}
+    reply_to_this_discussion: Atsakyti į šią diskusiją
+    loomio_app_description: Vieta bendradarbiaujančioms organizacijoms kartu priimti sprendimus.
+    view_group: Peržiūrėti grupę
+    to_join_group:
+      subject: "%{member} pakvietė tave prisijungti prie %{group_name} svetainėje %{site_name}"
+      invitation_text: "%{member} pakvietė tave prisijungti prie savo grupės %{group_name}."
+      invitation_text_html: pakvietė tave prisijungti prie savo grupės
+      link_help: 'Paspausk žemiau esančią nuorodą, kad priimtum kvietimą:'
+      accept_invitation: Priimti kvietimą
+      stop_emails: Nebegauti el. laiškų iš %{site_name}
+      accepting_is_important: Svarbu priimti kvietimą, kad nepraleistum pranešimų apie tave liečiančius sprendimus.
+    resend_to_join_group:
+      subject: "%{member} laukia, kol prisijungsi prie %{group_name} svetainėje %{site_name}"
+    user_added_to_group:
+      subject: "%{who} pridėjo tave prie %{which_group} svetainėje %{site_name}"
+      content: "%{who} pridėjo tave prie %{which_group}."
+      content_html: "<strong>%{who}</strong> pridėjo tave prie <strong>%{which_group}</strong>."
+      link_help: 'Paspausk žemiau esančią nuorodą, kad eitum į grupę:'
+    unsubscribe: 'Atsisakyk prenumeratos arba pakeisk el. pašto nustatymus:'
+    unsubscribe_html: "<a href='%{link_path}'>%{link_text}</a>, jei nori atsisakyti prenumeratos arba pakeisti el. pašto nustatymus."
+    catch_up:
+      daily_subject: Vakar svetainėje %{site_name}
+      weekly_subject: Praėjusią savaitę svetainėje %{site_name}
+      other_subject: Neseniai svetainėje %{site_name}
+      catch_up_heading: Tavo %{site_name} santrauka
+      do_not_reply: Neatsakyk į šį el. laišką.
+      mark_as_read: Pažymėti kaip skaitytą
+      thanks_for_reading: Ačiū, kad skaitai, geros dienos!
+      marked_as_read_success: Viskas iš šio el. laiško pažymėta kaip skaityta
+      click_here: Spausk čia
+      subject:
+        votes_to_cast:
+          one: Turi atiduoti 1 balsą
+          other: Turi atiduoti balsus (%{count})
+        people_mentioned:
+          one: 1 žmogus tave paminėjo
+          other: "%{count} žmonės tave paminėjo"
+        polls_closing_soon:
+          one: 1 apklausa netrukus užsidarys
+          other: "%{count} apklausos netrukus užsidarys"
+        separator: " · "
+      unread_topics: Neskaitytos temos
+      unread_threads: Neskaitytos gijos
+      mark_catch_up_as_read: Pažymėti santrauką kaip skaitytą
+    digest:
+      daily_subject: Vakar %{site_name}
+      weekly_subject: Praėjusią savaitę %{site_name}
+      other_subject: Pastaruoju metu %{site_name}
+      do_not_reply: Neatsakyk į šį el. laišką.
+      thanks_for_reading: Ačiū, kad skaitai, geros dienos!
+      marked_as_read_success: Viskas iš šio el. laiško pažymėta kaip perskaityta
+      click_here: Spausk čia
+      subject:
+        votes_to_cast:
+          one: Turi atiduoti 1 balsą
+          other: Turi atiduoti %{count} balsus
+        people_mentioned:
+          one: 1 žmogus tave paminėjo
+          other: "%{count} žmonės tave paminėjo"
+        polls_closing_soon:
+          one: Netrukus uždaroma 1 apklausa
+          other: Netrukus uždaromos %{count} apklausos
+        separator: " · "
+      unread_topics: Neperskaitytos temos
+      mark_as_read: Pažymėti apžvalgą kaip perskaitytą
+    group_membership_approved:
+      intro: Tavo prašymas prisijungti prie grupės %{group_name} patvirtintas.
+      intro_html: Tavo prašymas prisijungti prie grupės <strong>%{group_name}</strong> patvirtintas.
+      link_help: 'Spausk žemiau esančią nuorodą, kad prisijungtum prie %{group_name} ir pradėtum:'
+      subject: Tavo prašymas prisijungti prie %{group_name} patvirtintas
+      join_group: Prisijungti prie grupės
+    membership_request:
+      intro_html: paprašė prieigos prie vienos iš tavo grupių.
+      subject: "%{who} prašo prisijungti prie %{which_group}"
+      view_group: Prašymą gali patvirtinti arba atmesti čia
+      button_text: Peržiūrėti prašymą
+    membership_request_declined:
+      button_text: Prašyti dar kartą
+  announcement_count_emails: "%{count} el. laiškai"
+  email_actions:
+    unfollowed_discussion: Išjungei el. laiškus šiai gijai.
+    catch_up_all_groups: Apžvalgos el. laiškai (visos grupės)
+    catch_up_link: Apžvalgos el. laiškų nustatymai
+    catch_up_title: Apžvalgos el. laiškų nustatymai
+    catch_up_description: Pasirink, kaip dažnai gauti savo grupių veiklos santrauką
+    catch_up_schedule: Siųsti apžvalgos el. laišką
+    catch_up_saved: Apžvalgos el. laiškų nustatymai atnaujinti
+    catch_up_days:
+      never: Niekada
+      every_day: Kasdien
+      every_second_day: Kas antrą dieną
+      monday: Pirmadienis
+      tuesday: Antradienis
+      wednesday: Trečiadienis
+      thursday: Ketvirtadienis
+      friday: Penktadienis
+      saturday: Šeštadienis
+      sunday: Sekmadienis
+  discussion_mailer:
+    reply_or_view_online_html: Atsakyk į šį el. laišką arba <a href='%{url}'>peržiūrėk %{hostname}</a>.
+    turn_off_notifications_html: "<a href='%{url}'>Išjunk el. laiškus</a> apie šią diskusiją."
+    change_email_preferences_html: Keisk <a href='%{email_preferences_url}'>el. pašto nustatymus</a>.
+    unsubscribe_from_discussion_announced_html: "<a href='%{url}'>Atsisakyk</a> tolimesnių pranešimų šioje gijoje."
+    unsubscribe_from_new_comment_html: "<a href='%{url}'>Atsisakyk</a> komentarų šioje gijoje."
+    unsubscribe_from_user_mentioned_html: Gavai šį el. laišką, nes tave @paminėjo.
+    discussion_edited:
+      inline: "%{actor} redagavo gijos kontekstą"
+    discussion_closed:
+      inline: "%{actor} uždarė giją"
+  footer:
+    about: Apie
+    blog: Tinklaraštis
+    contact: Kontaktai
+    help: Pagalba
+    privacy: Privatumas
+    pricing: Kainos
+    public_groups: Viešos grupės
+    terms: Sąlygos
+    independent_install_html: '%{hostname} naudoja nepriklausomą „Loomio“ kopiją: <a href="http://github.com/loomio/loomio">sužinok daugiau</a>.'
+  password_reset:
+    change_your_password: Pakeisk slaptažodį
+    change_my_password: Keisti slaptažodį
+    confirm_new_password: Patvirtink slaptažodį
+    new_password: Naujas slaptažodis
+    email_guidelines_html: |
+      <p>Įvesk el. pašto adresą ir atsiųsime slaptažodžio atkūrimo nuorodą.</p>
+      <p>Jei įprastai prisijungi per „Facebook“ arba „Google“, įvesk su ta paskyra susietą el. pašto adresą.</p>
+    reset_email_timeframe: El. laiškas gali keliauti iki 5 minučių. Jei jo negausi, patikrink šlamšto aplanką.
+    length_restriction: Slaptažodis turi būti bent 8 simbolių ilgio.
+    forbidden_passwords: Dažni slaptažodžiai, tokie kaip „password“, draudžiami dėl tavo paskyros saugumo.
+  task_mailer:
+    task_due_reminder:
+      subject: 'Priminimas apie užduotį: %{name}'
+      greeting: 'Labas, %{name}, šios užduoties terminas – %{due}:'
+      view_task: Peržiūrėti %{site_name}
+      update_or_comment: Jei šią užduotį jau atlikai, pažymėk ją kaip atliktą. Jei dar nebaigei, pasidalink eigos atnaujinimu.
+      due_today: šiandien
+      due_in_count_days: po %{count} d.
+  group_mailer:
+    resend: 'PRIMINIMAS: %{member} laukia, kol prisijungsi prie %{group_name}'
+    destroy_warning:
+      subject: Tavo „Loomio“ grupė suplanuota ištrinti.
+      body: |
+        %{deletor} suplanavo ištrinti tavo „Loomio“ grupę „%{group}“.
+        Jei nenori, kad tavo grupė būtų ištrinta, atsakyk į šį el. laišką.
+        Jei tikrai nori ištrinti grupę, nieko daryti nereikia.
+        Ačiū.
+    destroy_warning_with_usage:
+      subject: Tavo „Loomio“ grupė suplanuota ištrinti
+      requested: "%{requestor} suplanavo ištrinti tavo „Loomio“ grupę „%{group}“."
+      trial_expired_warning: Tavo Loomio grupės „%{group}“ bandomasis laikotarpis baigėsi prieš %{expired_days} d.
+      trial_catch_up_warning: Prieš kurį laiką grupei „%{group}“ buvo sukurtas Loomio bandomasis laikotarpis. Tvarkome senus bandomųjų laikotarpių duomenis ir pažymėjome grupę ištrynimui.
+      subscription_canceled: Grupės „%{group}“ prenumerata buvo atšaukta. Pažymėjome grupę ištrynimui, todėl ji šiuo metu nepasiekiama.
+      restore_or_export_before_deletion: Nedelsiant atsakyk į šį el. laišką, jei nori, kad atkurtume prieigą arba eksportuotume tavo grupės duomenų kopiją. Tavo grupė bus negrįžtamai ištrinta po %{days} d.
+      unavailable_subject: Tavo Loomio grupė nepasiekiama
+      requested_unavailable: "%{requestor} padarė tavo Loomio grupę „%{group}“ nepasiekiamą."
+      trial_expired_unavailable: Grupės „%{group}“ Loomio bandomasis laikotarpis baigėsi prieš %{expired_days} d. Grupė nepasiekiama.
+      trial_catch_up_unavailable: Prieš kurį laiką grupei „%{group}“ buvo sukurtas Loomio bandomasis laikotarpis. Tvarkome senus bandomuosius laikotarpius, todėl grupė dabar nepasiekiama.
+      subscription_canceled_unavailable: Grupės „%{group}“ prenumerata buvo atšaukta. Grupė nepasiekiama.
+      restore_or_export: Tavo grupės duomenys nėra automatiškai negrįžtamai ištrinami. Atsakyk į šį el. laišką, jei nori, kad atkurtume prieigą arba eksportuotume tavo grupės duomenų kopiją.
+      trial_expired_process: Kol grupė pažymėta ištrynimui, ji nepasiekiama. Jei vis dar nori vietos savo grupei diskutuoti ir priimti sprendimus, dar ne vėlu viską atnaujinti. Nedelsiant atsakyk į šį el. laišką, jei nori paprašyti pratęsti bandomąjį laikotarpį, pereiti prie mokamos prenumeratos arba reikia daugiau laiko duomenims eksportuoti. Tavo grupė bus negrįžtamai ištrinta po %{grace_days} d.
+      usage_heading: 'Grupės duomenų suvestinė:'
+      subgroups: Pogrupiai
+      members: Dabartiniai nariai
+      discussions: Diskusijos
+      polls: Apklausos
+      comments: Komentarai
+      export_link: Sužinok apie grupės duomenų eksportavimą
+      group_key: 'Grupės raktas: %{key}'
+    trial_expired:
+      subject: Tavo Loomio grupė bus ištrinta dėl neaktyvumo.
+      body: |
+        Tavo Loomio grupė „%{group}“ buvo neaktyvi ir bus ištrinta po 2 savaičių.
+        Jei nenori, kad tavo grupė būtų ištrinta, atsakyk į šį el. laišką.
+  forward_mailer:
+    bounce:
+      subject: Tavo žinutė į Loomio nebuvo pristatyta
+      reason: Taip nutiko, nes tavo el. pašto programa išsiuntė žinutę adresu „Nuo“ („From“), o ne nurodytu adresu „Atsakyti“ („Reply‑To“).
+      recommendation: Atidaryk Loomio savo naršyklėje ir paskelbk žinutę tiesiogiai.
+    comment_rejected:
+      subject: Tavo atsakymas nebuvo paskelbtas
+      recommendation: Kad išvengtum problemų ateityje, atidaryk giją ir įvesk žinutę tiesiogiai
+      open_thread: Atidaryti giją
+  poll_mailer:
+    common:
+      why_send_this: Gauni šį el. laišką, nes %{reason}
+      view_on_loomio: Peržiūrėti %{site_name}
+      create_outcome: Pasidalyti išvada
+      your_response: 'Balsavai:'
+      you_voted: Balsavai!
+      not_invited: Be kvietimo
+      please_respond: Atsakyk
+      time_zone: "(Laikas rodomas %{zone} laiko juosta)"
+      vote_now: Balsuoti dabar
+      you_have_until: Gali dalyvauti iki %{when}.
+      voting_opens_and_closes: Balsavimas prasideda %{opens} ir baigiasi %{closes}. (%{days} d.)
+      voting_closes: Balsavimas baigiasi %{when}.
+      voting_opened_and_closed: Balsavimas prasidėjo %{opens} ir baigėsi %{closes}. (%{days} d.)
+  upload:
+    file_too_large: Failas per didelis. Didžiausias įkėlimo dydis yra %{limit}.
+    filename_required: Būtinas failo pavadinimas

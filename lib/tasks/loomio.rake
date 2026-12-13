@@ -156,6 +156,20 @@ namespace :loomio do
     puts Version.current
   end
 
+  desc "Report topics whose thread or poll no longer exists, and destroy them when DESTROY_ORPHAN_TOPICS is present"
+  task orphan_topics: :environment do
+    orphans = Topic.where.not(id: Topic.with_topicable.select(:id))
+    orphans.order(:id).pluck(:id, :topicable_type, :topicable_id, :group_id, :private, :discarded_at).each do |row|
+      puts row.join("\t")
+    end
+    puts "#{orphans.count} topics without their thread or poll"
+
+    if ENV.key?("DESTROY_ORPHAN_TOPICS")
+      destroyed = orphans.find_each.count(&:destroy!)
+      puts "Destroyed #{destroyed}"
+    end
+  end
+
   desc "Audit missing inline image attachments, or queue repair when APPLY_INLINE_IMAGE_REPAIR is present"
   task repair_inline_image_attachments: :environment do
     if ENV.key?("APPLY_INLINE_IMAGE_REPAIR")
@@ -269,6 +283,7 @@ namespace :loomio do
   end
 
   task generate_email_icons: :environment do
+    require "vips"
     colors = AppConfig.colors.flatten.flatten.filter {|c| c.starts_with?("#")}.map {|c| c[1..-1]}
     source_path = Rails.root.join("app", "assets", "images", "icons", "svgs", "*.svg").to_s
     dest_path = Rails.root.join("app", "assets", "images", "icons")
@@ -351,27 +366,14 @@ namespace :loomio do
     SeededContentCleanupService.audit
   end
 
-  desc "Count topic-free free groups and expired trials older than 60 days (optional LIMIT)"
-  task audit_empty_groups: :environment do
-    limit = ENV["LIMIT"].presence&.to_i
-    plan_counts = CleanupService::EMPTY_GROUP_SUBSCRIPTION_PLANS.index_with do |plan|
-      {
-        empty_roots: CleanupService.audit_empty_groups(plan: plan, limit: limit)[:root_ids].size,
-        total_roots: Group.parents_only.joins(:subscription).where(subscriptions: { plan: plan }).count
-      }
+  desc "Report broken references and retained records in a read-only database transaction"
+  task audit_orphan_records: :environment do
+    connection = ActiveRecord::Base.connection
+    connection.transaction do
+      connection.execute("SET TRANSACTION ISOLATION LEVEL REPEATABLE READ, READ ONLY")
+      connection.execute("SET LOCAL statement_timeout = '2min'")
+      puts JSON.pretty_generate(IntegrityAuditService.audit_orphan_records)
     end
-    puts JSON.pretty_generate(plan_counts)
-  end
-
-  desc "Silently discard topic-free free groups and expired trials older than 60 days; requires CLEANUP_ENABLED (optional LIMIT)"
-  task discard_empty_groups: :environment do
-    abort "CLEANUP_ENABLED must be set" unless ENV["CLEANUP_ENABLED"].present?
-
-    limit = ENV["LIMIT"].presence&.to_i
-    result = CleanupService::EMPTY_GROUP_SUBSCRIPTION_PLANS.index_with do |plan|
-      CleanupService.discard_empty_groups!(plan: plan, limit: limit)
-    end
-    puts result.to_json
   end
 
   desc "Delete untouched legacy seeded discussions and polls. Supports LIMIT, SEEDED_CONTENT_TYPE, SHARD_COUNT, and SHARD_INDEX."

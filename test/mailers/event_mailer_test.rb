@@ -54,6 +54,26 @@ class EventMailerTest < ActionMailer::TestCase
     assert_equal 2, calendar.events.sole.sequence.to_i
   end
 
+  test 'encoded invitations keep readable alternatives separate from the scheduling part' do
+    message = Mail.read_from_string(NotificationMailer.topic_item(@user.id, @poll.created_topic_item.id).message.encoded)
+    assert_equal 'multipart/mixed', message.mime_type
+    assert_equal %w[multipart/alternative text/calendar application/ics], message.parts.map(&:mime_type)
+    assert_equal %w[text/plain text/html], message.parts.first.parts.map(&:mime_type)
+    assert_includes message.text_part.decoded, @poll.title
+    %w[Going Maybe].each { |label| assert_includes message.html_part.decoded, label }
+    assert_includes message.html_part.decoded, 'Not attending'
+
+    scheduling, download = message.parts.drop(1)
+    assert_equal 'inline', scheduling.content_disposition
+    assert_match(/method=REQUEST/i, scheduling.content_type)
+    assert_match(/^DTSTAMP:\d{8}T\d{6}Z\r?$/, scheduling.decoded)
+    assert_equal scheduling.decoded, download.decoded
+    assert_equal 'base64', download.content_transfer_encoding
+    assert_equal 'invite.ics', download.filename
+    organizer = Icalendar::Calendar.parse(scheduling.decoded).sole.events.sole.organizer
+    assert_equal ["mailto:#{message.from.sole}"], organizer.ical_params['sent-by']
+  end
+
   test 'all-day dates retain their event timezone and exclusive end' do
     zone = 'Pacific/Auckland'
     start = 3.days.from_now.in_time_zone(zone).beginning_of_day
@@ -63,6 +83,16 @@ class EventMailerTest < ActionMailer::TestCase
     assert_instance_of Icalendar::Values::Date, event.dtstart
     assert_equal start.to_date, event.dtstart.to_date
     assert_equal start.to_date + 1.day, event.dtend.to_date
+  end
+
+  test 'updated invitations include attendance links when the client cannot show native controls' do
+    invitation = calendar_invitation(@poll, @user)
+    message = EventMailer.invitation(invitation.id).message
+    %w[Going Maybe].each { |label| assert_includes message.html_part.decoded, label }
+    assert_includes message.html_part.decoded, 'Not attending'
+    @poll.poll_options.each do |option|
+      assert_includes message.html_part.decoded, "poll_option_id=#{option.id}"
+    end
   end
 
   test 'deleting an event or its discussion cancels delivered invitations' do

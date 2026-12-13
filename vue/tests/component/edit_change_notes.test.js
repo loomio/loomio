@@ -3,7 +3,7 @@ import { reactive, nextTick } from 'vue';
 import { createVuetify } from 'vuetify';
 import { createRouter, createMemoryHistory } from 'vue-router';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import Loki from 'lokijs';
+import Database from '@/shared/record_store/db';
 
 const mocks = vi.hoisted(() => ({
   fetch: vi.fn(),
@@ -86,15 +86,17 @@ describe.each(modelCases)('$kind edit notes and Notify controls', ({kind, Model,
       isEnabled: () => true,
       adminsInclude: () => true,
       membersInclude: () => true,
+      subscription: {allow_guests: true},
+      parentOrSelf() { return this; },
       chatbots: () => [{id: 91, name: 'Planning webhook'}]
     };
-    mocks.users = new Loki('edit-note-users').addCollection('users');
+    mocks.users = new Database().addCollection('users');
     mocks.user = new UserModel({id: 1, name: 'Alex Editor', username: 'alex', avatarKind: 'initials', avatarInitials: 'AE'});
     recipient = new UserModel({id: 2, name: 'Jamie Recipient', username: 'jamie', email: 'jamie@example.test', avatarKind: 'initials', avatarInitials: 'JR'});
-    mocks.users.insert([mocks.user, recipient]);
+    [mocks.user, recipient].forEach(user => mocks.users.insert(user));
     model = reactive(new Model({id: 41, key: 'editing-thread', groupId: 7, topicId: 61, title: 'Planning meeting'}));
     mocks.itemable = model;
-    mocks.topic = {topicable: () => model};
+    mocks.topic = {topicable: () => model, groupId: 7, group: () => mocks.group, adminsInclude: () => true, membersInclude: () => true};
     mocks.fetch.mockImplementation(({path}) => {
       if (path === 'chatbots') return Promise.resolve({});
       if (path === 'announcements/available_audiences') return Promise.resolve({audiences: [
@@ -161,6 +163,34 @@ describe.each(modelCases)('$kind edit notes and Notify controls', ({kind, Model,
     }));
   }
 
+  if (kind === 'discussion') {
+    it('lists, counts and expands the current group before saving', async () => {
+      model.id = null;
+      model.topicId = null;
+      mocks.fetch.mockResolvedValue({audiences: [{id: 'group', kind: 'group', name: 'Planning group', size: 3}]});
+      await mountFields();
+
+      const audienceRequest = mocks.fetch.mock.calls.find(([request]) => request.path === 'announcements/available_audiences')[0];
+      expect(audienceRequest.params).toMatchObject({group_id: 7});
+
+      await selectSuggestion('Planning group');
+      expect(model.recipientAudience).toBe('group');
+      expect(mocks.count).toHaveBeenLastCalledWith(expect.objectContaining({
+        params: expect.objectContaining({group_id: 7, recipient_audience: 'group'})
+      }));
+
+      mocks.fetch.mockResolvedValue({users: [{id: recipient.id}]});
+      await wrapper.get('.chip--select-multi').trigger('click');
+      await flushPromises();
+      expect(mocks.fetch).toHaveBeenLastCalledWith(expect.objectContaining({
+        path: 'announcements/audience',
+        params: expect.objectContaining({group_id: 7, recipient_audience: 'group'})
+      }));
+      expect(model.recipientUserIds).toEqual([recipient.id]);
+      expect(model.recipientAudience).toBeNull();
+    });
+  }
+
   it('sends the typed change note through the real model save path with nobody selected', async () => {
     await mountFields();
     expect(wrapper.text()).toContain("What's changed?");
@@ -171,7 +201,7 @@ describe.each(modelCases)('$kind edit notes and Notify controls', ({kind, Model,
     await expectSavedRecipients({
       recipient_user_ids: [], recipient_emails: [], recipient_chatbot_ids: [], notify_recipients: true
     });
-    expect(model.recipientAudience).toBeUndefined();
+    expect(model.recipientAudience).toBeNull();
     expect(mocks.count).not.toHaveBeenCalled();
   });
 
@@ -220,7 +250,7 @@ describe.each(modelCases)('$kind edit notes and Notify controls', ({kind, Model,
     expect(wrapper.get('.recipients-autocomplete').text()).toContain('Jamie Recipient');
     expect(mocks.count).toHaveBeenLastCalledWith({path: 'announcements/count', params: {
       recipient_emails_cmr: '', recipient_user_xids: '2', recipient_chatbot_xids: '',
-      recipient_audience: undefined, include_actor: null, [`${kind}_id`]: 41
+      recipient_audience: null, include_actor: null, [`${kind}_id`]: 41
     }});
     await expectSavedRecipients({recipient_user_ids: [2], recipient_emails: [], recipient_chatbot_ids: []});
   });
@@ -235,7 +265,7 @@ describe.each(modelCases)('$kind edit notes and Notify controls', ({kind, Model,
     expect(wrapper.get('.recipients-autocomplete').text()).toContain('guest@example.test');
     expect(mocks.count).toHaveBeenLastCalledWith({path: 'announcements/count', params: {
       recipient_emails_cmr: 'guest@example.test', recipient_user_xids: '', recipient_chatbot_xids: '',
-      recipient_audience: undefined, include_actor: null, [`${kind}_id`]: 41
+      recipient_audience: null, include_actor: null, [`${kind}_id`]: 41
     }});
     await expectSavedRecipients({recipient_user_ids: [], recipient_emails: ['guest@example.test'], recipient_chatbot_ids: []});
   });
@@ -248,7 +278,7 @@ describe.each(modelCases)('$kind edit notes and Notify controls', ({kind, Model,
     expect(model.recipientChatbotIds).toEqual([91]);
     expect(mocks.count).toHaveBeenLastCalledWith({path: 'announcements/count', params: {
       recipient_emails_cmr: '', recipient_user_xids: '', recipient_chatbot_xids: '91',
-      recipient_audience: undefined, include_actor: null, [`${kind}_id`]: 41
+      recipient_audience: null, include_actor: null, [`${kind}_id`]: 41
     }});
     await expectSavedRecipients({recipient_user_ids: [], recipient_emails: [], recipient_chatbot_ids: [91]});
   });
@@ -260,7 +290,7 @@ describe.each(modelCases)('$kind edit notes and Notify controls', ({kind, Model,
     await wrapper.get('.recipients-autocomplete .v-chip__close').trigger('click');
     await flushPromises();
 
-    expect(model.recipientAudience).toBeUndefined();
+    expect(model.recipientAudience).toBeNull();
     expect(wrapper.find('.recipients-autocomplete .v-chip').exists()).toBe(false);
     await expectSavedRecipients({recipient_user_ids: [], recipient_emails: [], recipient_chatbot_ids: []});
   });
@@ -278,7 +308,7 @@ describe.each(modelCases)('$kind edit notes and Notify controls', ({kind, Model,
     await flushPromises();
 
     expect(wrapper.find('.recipients-autocomplete .v-chip').exists()).toBe(false);
-    expect(model.recipientAudience).toBeUndefined();
+    expect(model.recipientAudience).toBeNull();
     expect(notifyInput().element.value).toBe('');
     await expectSavedRecipients({recipient_user_ids: [], recipient_emails: [], recipient_chatbot_ids: []});
   });

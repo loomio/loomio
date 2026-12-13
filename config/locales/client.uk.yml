@@ -7,7 +7,6 @@ uk:
     ios_install_description: У Safari відкрийте меню «Поширити» й виберіть «На початковий екран»
   start_trial:
     title: Почніть безкоштовну пробну версію Loomio
-    intro: Дякуємо за інтерес до Loomio. Ми раді запропонувати вам %{day}-денну безкоштовну пробну версію, щоб ви могли перевірити, чи Loomio добре підходить для вашої організації.
     lets_get_started: Давайте розпочнемо!
     your_name: Твоє ім'я
     your_email: Ваша електронна адреса
@@ -26,6 +25,7 @@ uk:
     please_accept_the_terms: Будь ласка, прийміть умови
     how_did_you_hear_about_loomio: Як ви дізналися про Loomio?
     newsletter_intro: Бажаєте дізнатися про нові функції, інтерв'ю з клієнтами, тематичні дослідження та оголошення від команди Loomio?
+    intro: Усе просто — заповніть цю форму, щоб почати безкоштовний пробний період
   tasks:
     tasks: Завдання
     your_tasks: Ваші завдання
@@ -43,6 +43,19 @@ uk:
     task_updated_not_done: Завдання позначено як невиконане
     no_tasks_assigned: Вам не призначено жодних завдань
     task_placeholder: Введіть завдання та {'@'}згадайте когось, щоб призначити його
+    status_todo: До виконання
+    status_done: Виконано
+    due_any: Будь-який термін
+    due_overdue: Прострочені
+    due_next_7_days: Наступні 7 днів
+    due_later: Пізніше
+    due_none: Без терміну
+    assigned_anyone: Будь-хто
+    assigned_me: Призначені мені
+    search_members: Пошук учасників
+    search_tasks: Пошук завдань
+    no_open_tasks: У вас немає невиконаних завдань.
+    no_matching_tasks: Немає завдань за вашими фільтрами.
   templates:
     template_gallery: Галерея шаблонів
     title_template: Шаблон %{title}
@@ -452,6 +465,8 @@ uk:
     title_label: Назва
     hint: 'Підказка для наступного разу: Спробуйте виділити текст, перш ніж натиснути кнопку "Закріпити".'
   change_volume_form:
+    mobile_channel: "Мобільний"
+    email_and_mobile_channel: "Ел. пошта та мобільний"
     context_title:
       thread: Налаштування сповіщень про теми
       group: Налаштування групових сповіщень
@@ -617,6 +632,11 @@ uk:
   thread_nav:
     participants: Учасники
   sidebar:
+    getting_started: "Початок роботи"
+    get_mobile_app: "Встановити мобільний застосунок"
+    get_mobile_app_subtitle: "Користуйтеся Loomio на телефоні або планшеті"
+    add_profile_picture: "Додати фото профілю"
+    add_profile_picture_subtitle: "Допоможіть іншим упізнавати вас"
     my_groups: Мої групи
     other_groups: Інші групи
     all_groups: Всі групи
@@ -650,6 +670,7 @@ uk:
     direct_discussions: Прямі обговорення
     unread_discussions: Непрочитані обговорення
     unread_threads_count: Непрочитані теми (%{count})
+    votes_count: 1 голос | {count} голосів
   strand_nav:
     newest: Найновіші
     oldest: Найстарші
@@ -747,6 +768,7 @@ uk:
     dark_blue: Темно-синій
     whats_new: Що нового
     mobile_app_settings: Мобільні налаштування
+    os: ОС
   membership_card:
     group_members: Учасники групи
     poll_members: учасники %{pollType}
@@ -1173,6 +1195,7 @@ uk:
     download_markdown: Завантажити Markdown
     markdown: Markdown
     vote_before_export: Проголосуйте перед експортом. У цій темі є опитування, результати якого приховуються, доки ви не проголосуєте.
+    lock_thread_disabled_open_polls: Закрийте відкриті опитування, перш ніж заблокувати цю тему
   formatting:
     formatting_tools: Інструменти форматування тексту
     colors: Кольори
@@ -1289,6 +1312,12 @@ uk:
     success: Цю групу заархівовано та заплановано на остаточне видалення через 2 тижні.
     scheduled_for_deletion: Цю групу планується остаточно видалити через 2 тижні
     deletion_after_grace_period: Ця група недоступна та буде остаточно видалена через %{days} днів
+    discard_title: Прибрати групу
+    discard_subgroup_title: Прибрати підгрупу
+    discard_parent_body: Цю групу та її підгрупи одразу буде приховано, а її підписку на Loomio — скасовано. Дані групи не видаляються назавжди автоматично, і адміністратор сайту може їх відновити.
+    discard_body: Цю підгрупу одразу буде приховано. Дані підгрупи не видаляються назавжди автоматично, і адміністратор сайту може їх відновити.
+    discard_confirm: Введіть «%{name}», щоб підтвердити
+    discard_success: Групу прибрано. Її дані не видаляються назавжди автоматично, і адміністратор сайту може їх відновити
   group_page:
     stats: Статистика групи
     threads: Теми
@@ -1585,6 +1614,15 @@ uk:
     reset_the_link: Скинути посилання
     email_addresses_placeholder: наприклад, helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Форма запрошення
+    invite_link: Посилання для запрошення
+    shareable_invitation_message_label: Повідомлення для копіювання в лист або чат
+    members_used: "%{used} із %{max} учасників"
+    shareable_invitation_message: |-
+      Ми тепер маємо групу %{groupName} на %{site_name}, щоб обговорювати й ухвалювати рішення разом. Приєднуйтеся за посиланням:
+      %{link}
+    trial_shareable_link_note: Скопіюйте посилання для запрошення й надішліть його поштою або в чаті, щоб запросити людей до вашої групи. Коли вони приєднаються, ви зможете надсилати їм сповіщення поштою та на телефон прямо з Loomio. <a href="%{upgradeUrl}">Перейдіть на вищий тариф</a>, щоб надсилати запрошення поштою.
+    include_intro_message: Додати вступне повідомлення
+    trial_shareable_invitation_message: 'Я розпочав 7-денний пробний період у %{site_name}, щоб ми могли перевірити, чи допоможе цей сервіс ухвалювати рішення в %{groupName}. Натисніть це посилання, щоб приєднатися й спробувати разом: %{link}'
   memberships_page:
     members: Учасники
     name_label: Ім’я
@@ -1635,6 +1673,19 @@ uk:
     message_user: Повідомлення %{name}
     recent_activity: Нещодавня активність
     no_recent_activity: Немає нещодавньої активності
+    activity: Активність
+    activity_count: Немає нещодавньої активності | 1 нещодавня дія | %{count} нещодавніх дій
+    direct_threads: Прямі теми
+    direct_threads_subtitle: Приватні теми
+    threads_subtitle: Обговорення & прямі теми
+    threads_count: Немає тем | 1 тема | %{count} тем
+    no_threads: Немає тем для показу.
+    no_matching_threads: Жодна тема не відповідає цим фільтрам.
+    no_direct_threads_with_user: Ще немає прямих тем з %{name}.
+    polls_subtitle: Опитування & пропозиції
+    polls_count: Немає опитувань | 1 опитування | %{count} опитувань
+    groups_count: Немає груп | 1 група | %{count} груп
+    no_groups: Немає груп для показу.
   contact_request_form:
     modal_title: Написати листа %{name}
     message_placeholder: Представте себе та поясніть, чому ви хотіли б зв'язатися.
@@ -2035,6 +2086,11 @@ uk:
     name_gte_weighted_votes_cast: "%{name} потребує щонайменше %{percent}% відданих зважених голосів"
     name_lte_weighted_votes_cast: "%{name} не повинен перевищувати %{percent}% відданих зважених голосів"
   poll_common:
+    write_your_response: Напишіть вашу відповідь
+    rank_at_least_one_candidate: Ранжуйте принаймні одного кандидата
+    check_scores: Перевірте оцінки
+    check_allocation: Перевірте розподіл балів
+    reduce_allocation_by_points: Зменште суму балів на %{count} | Зменште суму балів на %{count}
     superseded: Замінено
     outdated: Застаріла
     need_help_with_templates: Потрібна допомога у створенні власних шаблонів процесу?
@@ -2187,6 +2243,7 @@ uk:
     unlocked: Розблоковано
     no_threads_found_that_match_your_query_or_filters: Не знайдено тем, що відповідають вашому запиту або фільтрам
     no_threads_found_that_match_your_filters: Не знайдено тем, що відповідають вашим фільтрам
+    new_thread: Нова тема
   members_panel:
     bot: Бот
     no_results: Не знайдено учасників
@@ -2733,15 +2790,20 @@ uk:
       party: Політична партія
       coop: Кооператив
       union: Спілка
-      board: Рада або комітет
       nonprofit: Некомерційна або неурядова організація
-      membership: Членська організація
       professional: Професійна сервісна компанія
-      self_managing: Самокерована організація
       community: Громадська група
       government: Уряд / Місцеве самоврядування
       other: Інше
-      cohousing: Спільне проживання та кохаусинг
+      board: Ради й комітети
+      membership: Організації з членством
+      self_managing: Самоврядні команди й кооперативи
+      cohousing: Житлові спільноти
+    category_descriptions:
+      board: Ради некомерційних організацій, компаній і громад, дорадчі ради й робочі групи
+      membership: Асоціації, клуби, спілки, політичні партії та рухи
+      self_managing: Трудові кооперативи, колективи й команди, що ухвалюють рішення через поради, згоду чи голосування
+      cohousing: Спільне проживання, екопоселення, житлові кооперативи, об’єднання співвласників будинків і власників житла
   report:
     start_on: Почніть далі
     end_on: Кінець на
@@ -3100,6 +3162,10 @@ uk:
   delete_discussion_form:
     discussion_deleted: Обговорення видалено
     body: Ви впевнені, що хочете видалити цю тему?
+    body_with_deletion: Цю гілку одразу буде приховано й назавжди видалено через %{days} днів.
+    body_reversible: Цю гілку одразу буде приховано. Її дані не видаляються назавжди автоматично, і адміністратор сайту може їх відновити.
+    deleted_after_grace_period: Гілку прибрано. Її буде назавжди видалено через %{days} днів
+    removed: Гілку прибрано. Її дані не видаляються назавжди автоматично, і адміністратор сайту може їх відновити
   move_discussion_form:
     title: Перенести обговорення до іншої групи
     body: Група призначення
@@ -3112,6 +3178,10 @@ uk:
     direct_thread: Пряма тема
     direct_thread_hint: Усі, хто брав участь, збережуть доступ. Ви та автор теми будете адміністраторами теми.
     direct_thread_anonymous_poll: Теми, що містять анонімні опитування, не можна перетворити на прямі теми, оскільки це може розкрити, хто голосував
+    members_losing_access: 'Людей, які втратять право участі: %{count}'
+    keep_members_as_guests: Залишити цих людей гостями цієї теми
+    access_preview_error: Не вдалося перевірити, хто втратить право участі
+    guest_access_unavailable: Під час цього переміщення неможливо надати доступ гостям
   auth:
     oauth_cancelled: Вхід скасовано
     switching_accounts: Зміна облікових записів. Будь ласка, увійдіть, використовуючи дані нового облікового запису.
@@ -3278,3 +3348,130 @@ uk:
     bounced: Повідомлено про повернення листа
     complained: Отримано скаргу на спам
     skipped: Лист не надіслано
+  group_cards:
+    admins_count: 1 адміністратор | {count} адміністраторів
+    members_count: 1 учасник | {count} учасників
+    delegates_count: 1 делегат | {count} делегатів
+    polls_count: 1 опитування | {count} опитувань
+    proposals_count: 1 пропозиція | {count} пропозицій
+    needs_your_vote: 1 потребує вашого голосу | {count} потребують вашого голосу
+    no_open_polls: Немає відкритих опитувань
+    browse_files: Переглянути файли
+    invite_get_started: Натисніть тут, щоб почати
+    threads: Теми
+    threads_count: 1 тема | {count} тем
+    view_threads: Переглянути теми
+    no_threads: Немає тем
+    this_group_only: Лише ця група
+    my_subgroups: Мої підгрупи
+    all_subgroups: Усі підгрупи
+    filter_tags: Фільтрувати теги
+    filter_groups: Фільтрувати групи
+    filter_subgroups: Фільтрувати підгрупи
+    filter_qualifier_unread: непрочитаних
+    filter_qualifier_direct: прямих
+    filter_qualifier_locked: заблокованих
+    filter_qualifier_unlocked: розблокованих
+    no_filtered_threads: Немає {filters} тем
+    no_filtered_threads_with_tag: 'Немає {filters} тем із тегом: {tag}'
+    no_threads_with_tag: 'Немає тем із тегом: {tag}'
+    recent_count: "{count} нещодавніх"
+    need_vote_count: 1 потребує голосу | {count} потребують голосу
+    open_count: "{count} відкритих"
+    files_count: 1 файл | {count} файлів
+  onboarding_card:
+    verified_badge: Перевірено
+    view_plans: Перегляньте тарифи
+    upgrade_now: Оновіть тариф зараз
+    extend_trial_title: Отримайте ще 30 днів і безкоштовний навчальний дзвінок
+    trial_verified: Ми переглянули вашу групу й готові допомогти. Тепер ви можете надсилати запрошення електронною поштою — продовжуйте, щоб отримати ще 30 днів, функції Pro та безкоштовний навчальний дзвінок із нашою командою.
+    trial_extended_title: Ви отримали ще 30 днів і безкоштовний навчальний дзвінок
+    book_training_call: Заплануйте навчальний дзвінок
+    extend_trial_initial: Отримайте ще 30 днів і безкоштовний навчальний дзвінок із представником команди Loomio, коли до групи приєднаються ще {count} людей.
+    extend_trial_remaining: Отримайте ще 30 днів і безкоштовний навчальний дзвінок із представником команди Loomio, коли до групи приєднається ще 1 людина. | Отримайте ще 30 днів і безкоштовний навчальний дзвінок із представником команди Loomio, коли до групи приєднаються ще {count} людей.
+    trial_extended_description: Ваш пробний період продовжено на 30 днів.
+    trial_approved: 'Пробний період схвалено: тепер ви можете {link}'
+    invite_people_via_email: запрошувати людей електронною поштою
+  dashboard_cards:
+    all_groups: Усі групи
+    unread_count: "{count} непрочитаних"
+    direct: Прямі
+    direct_count: "{count} прямих"
+    people: Люди
+    recently_online: Нещодавно в мережі
+    recently_online_count: "{count} нещодавно в мережі"
+    your_tasks: Ваші завдання
+    tasks_todo_count: "{count} до виконання"
+    bookmarks_saved_count: "{count} збережених"
+    search_people: Пошук людей
+    direct_thread: Пряма тема
+    view_profile: Переглянути профіль
+    no_people_found: Нікого не знайдено
+  group_settings_panel:
+    subtitle: Налаштування групи
+    group_administration: Керування групою
+    your_membership: Ваша участь у групі
+    integrations_and_data: Інтеграції та дані
+    leave_or_delete: Вийти або видалити
+    edit_group_description: Оновіть назву групи, опис, логотип, фото обкладинки, приватність і права учасників.
+    edit_tags_description: Створюйте, перейменовуйте, об’єднуйте та позначайте кольорами теги для впорядкування тем і опитувань.
+    manage_subscription_description: Перегляньте свій тариф, платіжні дані та обмеження кількості учасників.
+    email_group_description: Створіть нову тему в цій групі, надіславши листа на цю адресу.
+    group_stats_description: Перегляньте активність учасників, участь у темах і голосуваннях за різні періоди.
+    become_coordinator_description: Отримайте права адміністратора цієї групи.
+    chatbots_description: Підключіть Slack, Mattermost, Discord або інші чати, щоб публікувати новини групи.
+    api_docs_description: Налаштуйте доступ до API та вебхуки для інтеграції Loomio з вашими інструментами.
+    export_data_description: Завантажте копію тем, опитувань, коментарів і списку учасників цієї групи.
+    leave_group_description: Вийдіть із цієї групи та припиніть отримувати сповіщення.
+    destroy_group_description: Заплануйте остаточне видалення цієї групи та її вмісту.
+    change_volume_description: Вибір частоти отримання сповіщень електронною поштою та push-сповіщень від цієї групи.
+    email_group_title: Надішліть листа, щоб почати тему
+  pagination:
+    page_of: Сторінка {page} з {total}
+    previous_page: Попередня сторінка
+    next_page: Наступна сторінка
+    sort_by: Сортувати за
+    per_page: На сторінці
+    jump_to_page: Перейти до сторінки
+    sort:
+      recent_activity: Остання активність
+      newest: Найновіші
+      oldest: Найстаріші
+      closing_soon: Скоро завершуються
+      name: Назва
+      last_seen: Останній візит
+  onboarding_prompt:
+    title: Розкажіть трохи про вашу групу
+    subtitle: Допоможе нам підібрати поради й підтримку на час пробного періоду
+    pain_points_label: Що зараз заважає?
+    description_label: Для чого ця група?
+    description_hint: Бачитимуть ті, кого ви запросите
+    trial_intent_label: Яке обговорення чи рішення зараз для вас найважливіше?
+    trial_intent_placeholder: Необов’язково
+    skip: Пропустити
+    save: Зберегти
+    saved: Збережено
+    pains:
+      too_many_meetings: Зустрічі затягуються / забагато зустрічей
+      confusing_email_or_chat: Плутанина в листуванні чи чаті
+      decisions_get_stuck: Рішення застрягають
+      not_everyone_can_participate: Не всім легко долучитися
+      poor_decision_records: Рішення та їхні обґрунтування нечітко записані
+      few_voices_dominate: Кілька людей домінують
+      unclear_who_decides: Незрозуміло, хто вирішує
+      voting_without_discussion: Голосування без достатнього обговорення
+    pain_points_hint: Вибір до 2
+  user_settings_page:
+    profile_and_preferences: Профіль і налаштування
+    security_and_accounts: Безпека й облікові записи
+    deactivate_or_delete: Деактивувати або видалити
+    edit_profile_description: Оновіть ваше ім’я, електронну адресу, фото профілю, часовий пояс і мову.
+    mobile_settings_description: Керуйте налаштуваннями сповіщень і пристрою для мобільного застосунку.
+    change_password_description: Оновіть пароль для входу.
+    passkeys_description: Входьте швидко й безпечно за допомогою ключа доступу на вашому пристрої.
+    api_access: Доступ до API
+    api_access_description: Перегляньте ваш ключ API користувача та ідентифікатори груп, щоб підключити агентів та інші інструменти.
+    merge_accounts_description: Об’єднайте інший обліковий запис Loomio із цим.
+    sign_out_description: Вийдіть із Loomio на цьому пристрої.
+    notification_preferences_description: Вибір способу й часу отримання сповіщень поштою та push-сповіщень.
+    theme_description: Вибір світлої, темної теми або теми пристрою.

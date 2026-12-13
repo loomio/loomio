@@ -2,10 +2,14 @@ import Session       from '@/shared/services/session';
 import Records       from '@/shared/services/records';
 import Flash         from '@/shared/services/flash';
 import EventBus      from '@/shared/services/event_bus';
-import AbilityService from '@/shared/services/ability_service';
+import TopicAbility from '@/shared/abilities/topic_ability';
+import DiscussionAbility from '@/shared/abilities/discussion_ability';
+import CommentAbility from '@/shared/abilities/comment_ability';
+import PollAbility from '@/shared/abilities/poll_ability';
 import LmoUrlService  from '@/shared/services/lmo_url_service';
 import ScrollService  from '@/shared/services/scroll_service';
 import openModal      from '@/shared/helpers/open_modal';
+import AppConfig      from '@/shared/services/app_config';
 import { hardReload } from '@/shared/helpers/window';
 import { downloadFile } from '@/shared/helpers/download_file';
 import { subMonths } from 'date-fns';
@@ -62,7 +66,7 @@ export default new class TopicService {
         icon: 'mdi-thumbs-up-down-outline',
         // collection: 'actions',
         canPerform() {
-          return AbilityService.canStartPoll(topic);
+          return PollAbility.canCreate(topic);
         },
         perform() {
           EventBus.$emit('show-add-poll-form');
@@ -76,7 +80,7 @@ export default new class TopicService {
         dockDisplay: 'icon',
         // collection: 'actions',
         canPerform() {
-          return AbilityService.canAddComment(topic);
+          return CommentAbility.canCreate(topic);
         },
         perform() {
           EventBus.$emit('show-add-comment-form');
@@ -91,7 +95,7 @@ export default new class TopicService {
         dock: 3,
         collection: 'members',
         canPerform() {
-          return AbilityService.canAnnounceTopic(topic) || AbilityService.canAddGuestsTopic(topic);
+          return TopicAbility.canAnnounce(topic) || TopicAbility.canAddGuests(topic);
         },
         perform() {
           return EventBus.$emit('openModal', {
@@ -216,7 +220,7 @@ export default new class TopicService {
         icon: 'mdi-pencil',
         // collection: 'actions',
         canPerform() {
-          return topic.topicableType === 'Discussion' && AbilityService.canEditDiscussion(topic.topicable());
+          return topic.topicableType === 'Discussion' && DiscussionAbility.canUpdate(topic.topicable());
   },
 
         to() { return `/d/${topic.topicable().key}/edit`; }
@@ -228,7 +232,7 @@ export default new class TopicService {
         icon: 'mdi-pencil',
         collection: 'actions',
         canPerform() {
-          return topic.topicableType === 'Poll' && AbilityService.canEditPoll(topic.topicable());
+          return topic.topicableType === 'Poll' && PollAbility.canUpdate(topic.topicable());
         },
         to() { return `/p/${topic.topicable().key}/edit`; }
       },
@@ -237,7 +241,7 @@ export default new class TopicService {
         icon: 'mdi-tag-plus-outline',
         name: 'loomio_tags.select_tags',
         canPerform() {
-          return AbilityService.canEditTags(topic);
+          return TopicAbility.canUpdateTags(topic);
         },
         async perform() {
           let topicItem = topic.createdTopicItem();
@@ -264,7 +268,7 @@ export default new class TopicService {
         name: 'action_dock.move_thread_v2',
         collection: 'actions',
         icon: 'mdi-file-move-outline',
-        canPerform() { return AbilityService.canMoveTopic(topic); },
+        canPerform() { return TopicAbility.canMove(topic); },
         perform() {
           return openModal({
             component: 'MoveTopicForm',
@@ -279,12 +283,19 @@ export default new class TopicService {
         collection: 'actions',
         icon: 'mdi-lock-outline',
         canPerform() {
-          return !topic.lockedAt && topic.activePollsCount === 0 && (
+          return !topic.lockedAt && (
             topic.adminsInclude(Session.user()) ||
             (topic.group().membersCanEditDiscussions && topic.membersInclude(Session.user()))
           );
         },
-        perform: () => this.lock(topic)
+        disabled() {
+          return topic.activePollsCount > 0;
+        },
+        disabledReason: 'action_dock.lock_thread_disabled_open_polls',
+        perform: () => {
+          if (topic.activePollsCount > 0) return;
+          return this.lock(topic);
+        }
       },
 
       unlock_thread: {
@@ -324,17 +335,25 @@ export default new class TopicService {
           return topic.adminsInclude(Session.user()) || (topic.author() === Session.user());
         },
         perform() {
+          const threadDeletionDays = AppConfig.threadDeletionDelayDays;
+          const helpText = threadDeletionDays
+            ? 'delete_discussion_form.body_with_deletion'
+            : 'delete_discussion_form.body_reversible';
+          const flash = threadDeletionDays
+            ? 'delete_discussion_form.deleted_after_grace_period'
+            : 'delete_discussion_form.removed';
           return openModal({
             component: 'ConfirmModal',
             props: {
               confirm: {
-                submit: topic.discard,
+                submit: () => topic.discard(),
                 text: {
                   title: 'action_dock.delete_thread',
-                  helptext: 'delete_discussion_form.body',
+                  helptext: helpText,
                   submit: 'action_dock.delete_thread',
-                  flash: 'delete_discussion_form.discussion_deleted'
+                  flash: flash
                 },
+                textArgs: { days: threadDeletionDays },
                 redirect: LmoUrlService.group(topic.group())
               }
             }
@@ -397,7 +416,7 @@ export default new class TopicService {
         component: 'ConfirmModal',
         props: {
           confirm: {
-            submit: topic.lock,
+            submit: () => topic.lock(),
             text: {
               title: 'action_dock.lock_thread',
               helptext: 'lock_thread_modal.explanation',
@@ -443,7 +462,7 @@ export default new class TopicService {
         component: 'ConfirmModal',
         props: {
           confirm: {
-            submit: topic.savePin,
+            submit: () => topic.savePin(),
             text: {
               title: 'action_dock.pin_discussion',
               flash: 'discussion.pin.pinned',

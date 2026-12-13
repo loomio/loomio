@@ -6,11 +6,12 @@ export default {
   props: {
     topic_item: Object,
     itemable: Object,
-    collapsed: Boolean
+    collapsed: Boolean,
+    focused: Boolean
   }
 };
 </script>
 
 <template lang="pug">
-stance-updated(:topic_item="topic_item" :itemable="itemable" :collapsed="collapsed")
+stance-updated(:topic_item="topic_item" :itemable="itemable" :collapsed="collapsed" :focused="focused")
 </template>

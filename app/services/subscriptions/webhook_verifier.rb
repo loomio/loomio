@@ -15,7 +15,7 @@ module Subscriptions
     def verify!
       raise InvalidSignature if @secret.blank?
 
-      timestamp = Integer(@request.headers["X-Loomio-Subscriptions-Timestamp"])
+      timestamp = Integer(@request.headers["X-Loomio-Subscriptions-Timestamp"].to_s, 10)
       raise InvalidSignature if (Time.current.to_i - timestamp).abs > AGE_MAX.to_i
 
       supplied = @request.headers["X-Loomio-Subscriptions-Signature"].to_s
@@ -28,7 +28,7 @@ module Subscriptions
       raise InvalidSignature unless event_id.present? && payload["event_id"] == event_id
 
       payload
-    rescue ArgumentError, JSON::ParserError
+    rescue ArgumentError, TypeError, JSON::ParserError
       raise InvalidSignature
     end
   end

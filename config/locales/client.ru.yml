@@ -7,7 +7,6 @@ ru:
     ios_install_description: В Safari откройте меню «Поделиться» и выберите «На экран „Домой“»
   start_trial:
     title: Начать бесплатную пробную версию Loomio
-    intro: Благодарим вас за интерес к Лумио. Мы рады предложить вам бесплатную пробную версию на %{day} дня, чтобы вы могли убедиться, подходит ли Loomio для вашей организации.
     lets_get_started: Давайте начнем!
     your_name: Ваше имя
     your_email: Ваш адрес электронной почты
@@ -26,6 +25,7 @@ ru:
     please_accept_the_terms: Пожалуйста, примите условия
     how_did_you_hear_about_loomio: Откуда вы узнали о Лумио?
     newsletter_intro: Хотите ли вы узнать о новых функциях, интервью с клиентами, тематических исследованиях и объявлениях от команды Loomio?
+    intro: Всё просто — заполните форму, чтобы начать бесплатный пробный период
   tasks:
     tasks: Задания
     your_tasks: Ваши задачи
@@ -43,6 +43,19 @@ ru:
     task_updated_not_done: Задача помечена как невыполненная
     no_tasks_assigned: Вам не назначено ни одной задачи
     task_placeholder: Введите задачу и {'@'}упомяните кого-нибудь, кто ее назначит
+    status_todo: К выполнению
+    status_done: Выполнено
+    due_any: Любой срок
+    due_overdue: Просрочено
+    due_next_7_days: Ближайшие 7 дней
+    due_later: Позже
+    due_none: Без срока
+    assigned_anyone: Кому угодно
+    assigned_me: Назначено мне
+    search_members: Поиск участников
+    search_tasks: Поиск задач
+    no_open_tasks: У вас нет невыполненных задач.
+    no_matching_tasks: Нет задач по вашим фильтрам.
   templates:
     template_gallery: Галерея шаблонов
     title_template: "%{title} Шаблон"
@@ -449,6 +462,8 @@ ru:
     title_label: Название
     hint: 'Совет на следующий раз: попробуйте выделить текст, прежде чем нажать «Закрепить».'
   change_volume_form:
+    mobile_channel: "Мобильный"
+    email_and_mobile_channel: "Эл. почта и мобильный"
     context_title:
       thread: Настройки уведомлений в ветке обсуждения
       group: Настройки групповых уведомлений
@@ -614,6 +629,11 @@ ru:
   thread_nav:
     participants: Участники
   sidebar:
+    getting_started: "Начало работы"
+    get_mobile_app: "Скачать мобильное приложение"
+    get_mobile_app_subtitle: "Пользуйтесь Loomio на телефоне или планшете"
+    add_profile_picture: "Добавить фото профиля"
+    add_profile_picture_subtitle: "Помогите участникам узнавать вас"
     my_groups: Мои группы
     other_groups: Другие группы
     all_groups: Все группы
@@ -647,6 +667,7 @@ ru:
     direct_discussions: Прямые обсуждения
     unread_discussions: Непрочитанные обсуждения
     unread_threads_count: Непрочитанные сообщения (%{count})
+    votes_count: 1 голос | {count} голосов
   strand_nav:
     newest: Новейший
     oldest: Самый старый
@@ -744,6 +765,7 @@ ru:
     dark_blue: Темно-синий
     whats_new: Что нового
     mobile_app_settings: Настройки мобильного устройства
+    os: ОС
   membership_card:
     group_members: Участники группы
     poll_members: "%{pollType} участников"
@@ -1166,6 +1188,7 @@ ru:
     download_markdown: Скачать Markdown
     markdown: Markdown
     vote_before_export: Проголосуйте перед экспортом. В этой теме есть опрос, результаты которого скрыты до вашего голосования.
+    lock_thread_disabled_open_polls: Закройте открытые опросы, прежде чем заблокировать эту ветку
   formatting:
     formatting_tools: Инструменты форматирования текста
     colors: Цвета
@@ -1282,6 +1305,12 @@ ru:
     success: Эта группа заархивирована, и ее планируется безвозвратно удалить через 2 недели.
     scheduled_for_deletion: Эта группа будет окончательно удалена через 2 недели.
     deletion_after_grace_period: Эта группа недоступна и будет безвозвратно удалена через %{days} дней
+    discard_title: Убрать группу
+    discard_subgroup_title: Убрать подгруппу
+    discard_parent_body: Эта группа и её подгруппы сразу будут скрыты, а её подписка на Loomio будет отменена. Данные группы не удаляются навсегда автоматически, и администратор сайта может их восстановить.
+    discard_body: Эта подгруппа сразу будет скрыта. Данные подгруппы не удаляются навсегда автоматически, и администратор сайта может их восстановить.
+    discard_confirm: Введите «%{name}», чтобы подтвердить
+    discard_success: Группа убрана. Её данные не удаляются навсегда автоматически, и администратор сайта может их восстановить
   group_page:
     stats: Статистика группы
     threads: Обсуждения
@@ -1568,6 +1597,15 @@ ru:
     reset_the_link: Сбросить ссылку
     email_addresses_placeholder: например helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Форма приглашения
+    invite_link: Ссылка-приглашение
+    shareable_invitation_message_label: Сообщение для письма или чата
+    members_used: "%{used} из %{max} участников"
+    shareable_invitation_message: |-
+      Группа %{groupName} на %{site_name} готова, чтобы мы могли обсуждать вопросы и принимать решения вместе. Присоединяйтесь по ссылке:
+      %{link}
+    trial_shareable_link_note: Скопируйте ссылку-приглашение и отправьте её по почте или в чате, чтобы пригласить людей в вашу группу. Когда они присоединятся, вы сможете отправлять им уведомления на почту и телефон прямо из Loomio. <a href="%{upgradeUrl}">Перейдите на платный тариф</a>, чтобы отправлять приглашения по почте.
+    include_intro_message: Добавить вводное сообщение
+    trial_shareable_invitation_message: 'Я подключил пробный доступ к %{site_name} на 7 дней, чтобы мы могли проверить, поможет ли он принимать решения в %{groupName}. Перейдите по ссылке и присоединитесь, чтобы попробовать вместе: %{link}'
   memberships_page:
     members: Участники
     name_label: Имя
@@ -1618,6 +1656,19 @@ ru:
     message_user: Сообщение %{name}
     recent_activity: Последние события
     no_recent_activity: Нет недавней активности
+    activity: Активность
+    activity_count: Нет недавней активности | 1 недавнее событие | %{count} недавних событий
+    direct_threads: Личные ветки
+    direct_threads_subtitle: Закрытые ветки
+    threads_subtitle: Обсуждения и личные ветки
+    threads_count: Нет веток | 1 ветка | %{count} веток
+    no_threads: Нет веток для показа.
+    no_matching_threads: Нет веток по этим фильтрам.
+    no_direct_threads_with_user: Личных веток с %{name} пока нет.
+    polls_subtitle: Опросы и предложения
+    polls_count: Нет опросов | 1 опрос | %{count} опросов
+    groups_count: Нет групп | 1 группа | %{count} групп
+    no_groups: Нет групп для показа.
   contact_request_form:
     modal_title: Электронная почта %{name}
     message_placeholder: Представьтесь и расскажите, почему вы хотели бы связаться.
@@ -2009,6 +2060,11 @@ ru:
     name_gte_weighted_votes_cast: "%{name} необходимо набрать не менее %{percent}% поданных голосов с учётом веса"
     name_lte_weighted_votes_cast: "%{name} не должен превышать %{percent}% поданных голосов с учётом веса"
   poll_common:
+    write_your_response: Напишите ваш ответ
+    rank_at_least_one_candidate: Включите в ранжирование хотя бы одного кандидата
+    check_scores: Проверьте оценки
+    check_allocation: Проверьте распределение баллов
+    reduce_allocation_by_points: Уменьшите сумму баллов на %{count} | Уменьшите сумму баллов на %{count}
     superseded: Заменено
     outdated: Устаревший
     need_help_with_templates: Нужна помощь в создании собственных шаблонов решений?
@@ -2161,6 +2217,7 @@ ru:
     unlocked: Разблокировано
     no_threads_found_that_match_your_query_or_filters: Не найдено ни одной темы, соответствующей вашему запросу или фильтрам.
     no_threads_found_that_match_your_filters: Соответствующие вашим фильтрам темы не найдены.
+    new_thread: Новая ветка
   members_panel:
     bot: Бот
     no_results: Участники не найдены
@@ -2703,15 +2760,20 @@ ru:
       party: Политическая партия
       coop: Кооператив
       union: Союз
-      board: Управление и советы
       nonprofit: Некоммерческая организация
-      membership: Членская организация
       professional: Профессиональная сервисная компания
-      self_managing: Самоуправляющаяся организация
       community: Общественные группы
       government: Правительство/местное самоуправление
       other: Другой
-      cohousing: Совместное проживание и совместное размещение
+      board: Советы и комитеты
+      membership: Организации с членством
+      self_managing: Самоуправляемые команды и кооперативы
+      cohousing: Жилищные сообщества
+    category_descriptions:
+      board: Правления, советы и рабочие группы НКО, компаний и сообществ
+      membership: Ассоциации, клубы, союзы, политические партии и движения
+      self_managing: Рабочие кооперативы, коллективы и команды, принимающие решения через консультации, согласие или подачу голосов
+      cohousing: Кохаузинг, экопоселения, жилищные кооперативы, кондоминиумы и товарищества собственников жилья
   report:
     start_on: Начать
     end_on: Заканчивается
@@ -3070,6 +3132,10 @@ ru:
   delete_discussion_form:
     discussion_deleted: Обсуждение удалено
     body: Вы уверены, что хотите удалить эту ветку обсуждения?
+    body_with_deletion: Эта ветка сразу будет скрыта и навсегда удалена через %{days} дн.
+    body_reversible: Эта ветка сразу будет скрыта. Её данные не удаляются навсегда автоматически, и администратор сайта может их восстановить.
+    deleted_after_grace_period: Ветка убрана. Она будет навсегда удалена через %{days} дн.
+    removed: Ветка убрана. Её данные не удаляются навсегда автоматически, и администратор сайта может их восстановить
   move_discussion_form:
     title: Перенести обсуждение в другую группу
     body: Группа назначения
@@ -3082,6 +3148,10 @@ ru:
     direct_thread: Личная ветка
     direct_thread_hint: Все участники сохранят доступ. Вы и создатель темы будете администраторами темы.
     direct_thread_anonymous_poll: Темы, содержащие анонимные опросы, нельзя преобразовать в прямые сообщения, поскольку это может раскрыть, кто голосовал.
+    members_losing_access: 'Потеряют право участвовать: %{count}'
+    keep_members_as_guests: Оставить этих людей гостями ветки
+    access_preview_error: Не удалось проверить, кто потеряет право участвовать
+    guest_access_unavailable: При этом переносе нельзя предоставить гостевой доступ
   auth:
     oauth_cancelled: Вход был отменен.
     switching_accounts: Переключение между учетными записями. Пожалуйста, войдите в систему, используя данные вашей новой учетной записи.
@@ -3248,3 +3318,130 @@ ru:
     bounced: Получено сообщение о возврате письма
     complained: Получена жалоба на спам
     skipped: Письмо не отправлено
+  group_cards:
+    admins_count: 1 администратор | {count} администраторов
+    members_count: 1 участник | {count} участников
+    delegates_count: 1 делегат | {count} делегатов
+    polls_count: 1 опрос | {count} опросов
+    proposals_count: 1 предложение | {count} предложений
+    needs_your_vote: 1 ждёт вашего голоса | {count} ждут вашего голоса
+    no_open_polls: Нет открытых опросов
+    browse_files: Просмотреть файлы
+    invite_get_started: Нажмите здесь, чтобы начать
+    threads: Ветки
+    threads_count: 1 ветка | {count} веток
+    view_threads: Просмотреть ветки
+    no_threads: Нет веток
+    this_group_only: Только эта группа
+    my_subgroups: Мои подгруппы
+    all_subgroups: Все подгруппы
+    filter_tags: Фильтр по тегам
+    filter_groups: Фильтр по группам
+    filter_subgroups: Фильтр по подгруппам
+    filter_qualifier_unread: непрочитанные
+    filter_qualifier_direct: личные
+    filter_qualifier_locked: заблокированные
+    filter_qualifier_unlocked: незаблокированные
+    no_filtered_threads: 'Нет веток по фильтрам: {filters}'
+    no_filtered_threads_with_tag: 'Нет веток по фильтрам {filters} с тегом: {tag}'
+    no_threads_with_tag: 'Нет веток с тегом: {tag}'
+    recent_count: "{count} недавних"
+    need_vote_count: 1 ждёт голоса | {count} ждут голоса
+    open_count: "{count} открытых"
+    files_count: 1 файл | {count} файлов
+  onboarding_card:
+    verified_badge: Подтверждено
+    view_plans: Посмотреть тарифы
+    upgrade_now: Перейти на платный тариф
+    extend_trial_title: Получите ещё 30 дней и бесплатное обучение на звонке
+    trial_verified: Мы ознакомились с вашей группой и готовы помочь. Теперь вы можете отправлять приглашения по почте — продолжайте, чтобы получить ещё 30 дней, функции Pro и бесплатное обучение на звонке с нашей командой.
+    trial_extended_title: Ещё 30 дней и бесплатное обучение на звонке доступны
+    book_training_call: Записаться на обучение
+    extend_trial_initial: Получите ещё 30 дней и бесплатное обучение на звонке с сотрудником Loomio, когда к группе присоединятся ещё {count} человек.
+    extend_trial_remaining: Получите ещё 30 дней и бесплатное обучение на звонке с сотрудником Loomio, когда к группе присоединится ещё 1 человек. | Получите ещё 30 дней и бесплатное обучение на звонке с сотрудником Loomio, когда к группе присоединятся ещё {count} человек.
+    trial_extended_description: Ваш пробный период продлён на 30 дней.
+    trial_approved: 'Пробный период одобрен: теперь вы можете {link}'
+    invite_people_via_email: приглашать людей по почте
+  dashboard_cards:
+    all_groups: Все группы
+    unread_count: "{count} непрочитанных"
+    direct: Личные
+    direct_count: "{count} личных"
+    people: Люди
+    recently_online: Недавно в сети
+    recently_online_count: "{count} недавно в сети"
+    your_tasks: Ваши задачи
+    tasks_todo_count: "{count} к выполнению"
+    bookmarks_saved_count: "{count} сохранено"
+    search_people: Поиск людей
+    direct_thread: Личная ветка
+    view_profile: Посмотреть профиль
+    no_people_found: Никого не найдено
+  group_settings_panel:
+    subtitle: Настройки группы
+    group_administration: Управление группой
+    your_membership: Ваше участие
+    integrations_and_data: Интеграции и данные
+    leave_or_delete: Выйти или удалить
+    edit_group_description: Измените название, описание, логотип, обложку, конфиденциальность и права участников группы.
+    edit_tags_description: Создавайте, переименовывайте, объединяйте и выделяйте цветом теги для веток и опросов.
+    manage_subscription_description: Посмотрите ваш тариф, платёжные данные и лимит участников.
+    change_volume_description: Выберите, как часто получать письма и push-уведомления от этой группы.
+    email_group_description: Начните новую ветку в этой группе, отправив письмо на этот адрес.
+    group_stats_description: Посмотрите, как меняется активность участников в группе, ветках и опросах.
+    become_coordinator_description: Получите права администратора этой группы.
+    chatbots_description: Подключите Slack, Mattermost, Discord или другие чаты для публикации обновлений группы.
+    api_docs_description: Настройте доступ к API и вебхуки для интеграции Loomio с вашими инструментами.
+    export_data_description: Скачайте копию веток, опросов, комментариев и списка участников этой группы.
+    leave_group_description: Выйдите из этой группы и перестаньте получать уведомления.
+    destroy_group_description: Запланируйте безвозвратное удаление этой группы и её содержимого.
+    email_group_title: Отправьте письмо, чтобы начать ветку
+  pagination:
+    page_of: Страница {page} из {total}
+    previous_page: Предыдущая страница
+    next_page: Следующая страница
+    sort_by: Сортировать по
+    per_page: На странице
+    jump_to_page: Перейти к странице
+    sort:
+      recent_activity: Последняя активность
+      newest: Сначала новые
+      oldest: Сначала старые
+      closing_soon: Скоро закроются
+      name: Название
+      last_seen: Последний визит
+  onboarding_prompt:
+    title: Расскажите немного о вашей группе
+    subtitle: Поможет нам подобрать советы и поддержку на пробный период
+    pain_points_label: Что сейчас мешает?
+    pain_points_hint: Выберите до 2
+    description_label: Для чего создана эта группа?
+    description_hint: Видно тем, кого вы приглашаете
+    trial_intent_label: Какое обсуждение или решение сейчас важнее всего?
+    trial_intent_placeholder: Необязательно
+    skip: Пропустить
+    save: Сохранить
+    saved: Сохранено
+    pains:
+      too_many_meetings: Встречи затягиваются / слишком много встреч
+      confusing_email_or_chat: Путаница в ветках писем или чате
+      decisions_get_stuck: Решения застревают
+      not_everyone_can_participate: Не всем удаётся участвовать
+      poor_decision_records: Решения и их обоснования записаны нечётко
+      few_voices_dominate: Несколько человек подавляют остальных
+      unclear_who_decides: Непонятно, кто решает
+      voting_without_discussion: Голосование без достаточного обсуждения
+  user_settings_page:
+    profile_and_preferences: Профиль и настройки
+    security_and_accounts: Безопасность и аккаунты
+    deactivate_or_delete: Отключить или удалить
+    edit_profile_description: Измените имя, почту, фото профиля, часовой пояс и язык.
+    notification_preferences_description: Выберите, как и когда получать уведомления по почте и push-уведомления.
+    mobile_settings_description: Настройте уведомления и устройство для мобильного приложения.
+    theme_description: Выберите светлую, темную тему или тему устройства.
+    change_password_description: Измените пароль для входа.
+    passkeys_description: Входите быстро и безопасно с ключом доступа на вашем устройстве.
+    api_access: Доступ к API
+    api_access_description: Посмотрите ваш ключ API пользователя и ID групп для подключения агентов и других инструментов.
+    merge_accounts_description: Объедините другой аккаунт Loomio с этим.
+    sign_out_description: Выйдите из Loomio на этом устройстве.

@@ -3,7 +3,10 @@ class Api::V1::PushSubscriptionsController < Api::V1::RestfulController
 
   def index
     self.collection = current_user.push_subscriptions.active.order(created_at: :desc)
-    respond_with_collection
+    render json: {
+      push_subscriptions: collection.map { |subscription| PushSubscriptionSerializer.new(subscription, root: false).as_json },
+      mobile_push_enabled: current_user.mobile_push_registrations.active.exists?
+    }
   end
 
   def create

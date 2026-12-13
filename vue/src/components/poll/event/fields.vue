@@ -64,15 +64,30 @@ watch(() => poll.timeZone, (zone, previous) => {
 });
 </script>
 
-<template>
-  <section class="poll-event-fields my-4">
-    <v-checkbox v-model="poll.eventAllDay" :label="t('calendar.all_day')" hide-details />
-    <div class="d-flex flex-wrap ga-4">
-      <v-text-field v-model="start" :type="poll.eventAllDay ? 'date' : 'datetime-local'" :label="t('calendar.starts_at')" :error-messages="poll.errors.eventStartsAt" required />
-      <v-text-field v-model="end" :type="poll.eventAllDay ? 'date' : 'datetime-local'" :label="t(poll.eventAllDay ? 'calendar.last_day' : 'calendar.ends_at')" :error-messages="poll.errors.eventEndsAt" required />
-    </div>
-    <v-autocomplete v-model="poll.timeZone" :items="zones" :label="t('calendar.time_zone')" :error-messages="poll.errors.timeZone" />
-    <v-text-field class="poll-event-location" v-model="poll.eventLocation" :label="t('calendar.location')" />
-    <p class="text-body-medium text-medium-emphasis">{{ t('calendar.invitation_hint') }}</p>
-  </section>
+<template lang="pug">
+section.poll-event-fields.my-4
+  v-checkbox(v-model="poll.eventAllDay" :label="t('calendar.all_day')" hide-details)
+  .d-flex.flex-wrap.ga-4
+    v-text-field(
+      v-model="start"
+      :type="poll.eventAllDay ? 'date' : 'datetime-local'"
+      :label="t('calendar.starts_at')"
+      :error-messages="poll.errors.eventStartsAt"
+      required
+    )
+    v-text-field(
+      v-model="end"
+      :type="poll.eventAllDay ? 'date' : 'datetime-local'"
+      :label="t(poll.eventAllDay ? 'calendar.last_day' : 'calendar.ends_at')"
+      :error-messages="poll.errors.eventEndsAt"
+      required
+    )
+  v-autocomplete(
+    v-model="poll.timeZone"
+    :items="zones"
+    :label="t('calendar.time_zone')"
+    :error-messages="poll.errors.timeZone"
+  )
+  v-text-field.poll-event-location(v-model="poll.eventLocation" :label="t('calendar.location')")
+  p.text-body-medium.text-medium-emphasis {{ t('calendar.invitation_hint') }}
 </template>

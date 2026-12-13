@@ -1,0 +1,92 @@
+---
+sections:
+  introduction: e43aeb91ae4679bf
+  how-loomio-works: 73cb4ad13aa3e86b
+  groups: ce8a9f06135ddefe
+  discussions: 8d14b581f16f5da2
+  polls-and-proposals: 49ef84f1578aca12
+  try-it-out: 362efa0fab0f53c9
+  how-people-use-loomio: 20717884ca33e601
+generated:
+  introduction: a8481a548f65dcb9
+  how-loomio-works: d8b14c869d61c41c
+  groups: c6ba549930f95b29
+  discussions: 745c35bc3bb9c9b4
+  polls-and-proposals: 0f2d7b121d5fcfbe
+  try-it-out: 5c93b3182dee1414
+  how-people-use-loomio: 2bca13e68dfea895
+title: Začínáme
+title_source: 831d0f72d242b7d1
+title_generated: 46fc2ce06261a5a7
+source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_file: docs/help/en/user_manual/overview/index.md
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-10'
+---
+
+<!-- translation-section: introduction -->
+
+# Začínáme
+
+Loomio je nástroj pro diskusi a rozhodování v organizacích založených na spolupráci.
+
+Pomáhá lidem diskutovat o tématech, zkoumat návrhy a společně se rozhodovat.
+
+<div class="iframe-container">
+<iframe width="660" height="415" src="https://www.youtube-nocookie.com/embed/K8ZRNtlRvAI" title="Loomio in 2 minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+<!-- translation-section: how-loomio-works -->
+
+## Jak Loomio funguje
+
+Loomio má tři hlavní části: skupiny, diskuse a ankety.
+
+<!-- translation-section: groups -->
+
+### Skupiny
+
+Skupina je prostor pro spolupráci organizace, týmu nebo komunity. Její úvodní stránka vysvětluje účel skupiny a odkazuje na její vlákna, ankety, členy, soubory, úkoly, záložky a nastavení.
+
+![](orientation_group.png)
+
+<!-- translation-section: discussions -->
+
+### Diskuse
+
+Diskuse uchovávají informace i rozhovor o daném tématu na jednom místě. Lidé mohou sdílet kontext, přidávat komentáře, odpovídat, reagovat a pomocí anket směřovat diskusi k závěru.
+
+![](orientation_discussion.png)
+
+Postupem času diskuse vytvářejí prohledávatelný záznam informací, které tvoje skupina zvažovala, a rozhodnutí, která přijala.
+
+<!-- translation-section: polls-and-proposals -->
+
+### Ankety a návrhy
+
+Ankety pomáhají skupině zjistit preference, získat rady a přijímat rozhodnutí. Různé šablony anket podporují různé postupy. Návrh vyzývá lidi, aby se vyjádřili k navrhovanému postupu a vysvětlili důvod své odpovědi.
+
+![](orientation_proposal.png)
+
+Ankety mohou být součástí diskuse nebo probíhat samostatně v části **Ankety** na stránce skupiny.
+
+Kde tyto části najdeš v rozhraní, se dozvíš ve [Stručné prohlídce](/en/user_manual/overview/orientation). Jak se zapojit, zjistíš v průvodci [Jak se zapojit](/en/user_manual/overview/how-to-participate).
+
+<!-- translation-section: try-it-out -->
+
+## Vyzkoušej si to
+
+Pokud chceš Loomio vyzkoušet se svou skupinou, [zahaj bezplatné zkušební období](/try).
+
+<!-- translation-section: how-people-use-loomio -->
+
+## Jak lidé používají Loomio
+
+**Členské organizace** používají Loomio k zapojení velkého počtu členů do rozhodování. Politické strany, spotřební a zaměstnanecká družstva a členská sdružení poskytují členům společný prostor, kde mohou otevírat témata, diskutovat o otázkách a hlasovat na členských shromážděních.
+
+**Samosprávné organizace** používají Loomio k zapojení pracovníků do rozhodování. Samosprávné týmy, zaměstnanecká družstva a sociokratické organizace využívají postupy založené na souhlasu, konsenzu a získávání rad napříč týmy na různých místech a v různých časových pásmech.
+
+**Správní rady, rady a sítě působící na různých místech** používají Loomio ke koordinaci zúčastněných stran v různých lokalitách a časových pásmech. Udržují diskuse přehledné, sledují rozhodnutí a uchovávají paměť organizace.
+
+**Sousedské komunity a bytová družstva** používají Loomio ke společnému rozhodování mezi sousedy. Cohousingové komunity, ekovesnice, družstva sdíleného bydlení, bytová družstva a pozemkové trusty ho využívají ke správě společných pozemků, prostor a komunitních dohod. Asynchronní diskuse umožňují obyvatelům zapojit se, ať už jsou na místě, nebo na cestách.

@@ -1,9 +1,10 @@
-import AppConfig        from '@/shared/services/app_config';
 import Session       from '@/shared/services/session';
 import Records       from '@/shared/services/records';
 import Flash         from '@/shared/services/flash';
 import EventBus       from '@/shared/services/event_bus';
-import AbilityService from '@/shared/services/ability_service';
+import TranslationAbility from '@/shared/abilities/translation_ability';
+import CommentAbility from '@/shared/abilities/comment_ability';
+import StanceAbility from '@/shared/abilities/stance_ability';
 import LmoUrlService  from '@/shared/services/lmo_url_service';
 import openModal      from '@/shared/helpers/open_modal';
 import BookmarkService from '@/shared/services/bookmark_service';
@@ -17,7 +18,7 @@ export default new class StanceService {
     perform(poll, user) {
       return Records.remote.post('stances/revoke', {participant_id: user.id, poll_id: poll.id})
       .then(() => {
-        if (user.id === Session.user().id) {
+        if (user.id === Session.userId) {
           EventBus.$emit('deleteMyStance', poll.id);
         }
         return Flash.success("membership_remove_modal.invitation.flash");
@@ -71,8 +72,8 @@ export default new class StanceService {
           !stance.discardedAt &&
           !stance.revokedAt &&
           !poll.anonymous &&
-          (poll.hideResults !== 'until_closed' || poll.closedAt) &&
-          AbilityService.canAddComment(topic);
+          poll.resultsAvailable() &&
+          CommentAbility.canCreate(topic);
         },
         perform() {
           const maxDepth = stance.poll().topic().maxDepth;
@@ -88,7 +89,7 @@ export default new class StanceService {
         name: (stance.poll().config().has_options && 'poll_common.change_vote') || 'poll_common.change_response',
         icon: 'mdi-pencil',
         dock: 3,
-        canPerform: () => !!this.canUpdateStance(stance),
+        canPerform: () => StanceAbility.canUpdate(stance) && !!stance.castAt,
         perform: () => this.updateStance(stance)
       },
 
@@ -96,7 +97,7 @@ export default new class StanceService {
         name: (stance.poll().config().has_options && 'poll_common.remove_your_vote') || 'poll_common.remove_your_response',
         icon: 'mdi-cancel',
         dock: 1,
-        canPerform: () => this.canUpdateStance(stance),
+        canPerform: () => StanceAbility.canUncast(stance),
         perform: () => this.uncastStance(stance)
       },
 
@@ -107,7 +108,7 @@ export default new class StanceService {
         canPerform() {
           return (stance.author() && Session.user()) &&
           (stance.author().locale !== Session.user().locale) &&
-          AbilityService.canTranslate(stance);
+          TranslationAbility.canTranslate(stance);
         },
         perform() {
           return stance.translate(Session.user().locale);
@@ -133,7 +134,10 @@ export default new class StanceService {
         name: 'common.action.redact',
         icon: 'mdi-eye-off',
         menu: true,
-        canPerform() { return AbilityService.canRedactStance(stance); },
+        canPerform() {
+          const hasContent = !stance.isBlank() || stance.attachments.length || stance.linkPreviews.length;
+          return !!hasContent && !stance.revokedAt && StanceAbility.canRedact(stance);
+        },
         perform() {
           return openModal({
             component: 'ConfirmModal',
@@ -158,7 +162,7 @@ export default new class StanceService {
         name: 'common.action.unredact',
         icon: 'mdi-eye',
         menu: true,
-        canPerform() { return AbilityService.canUnredactStance(stance); },
+        canPerform() { return StanceAbility.canUnredact(stance); },
         perform() {
           return openModal({
             component: 'ConfirmModal',
@@ -207,14 +211,5 @@ export default new class StanceService {
         }
       }
     });
-  }
-
-  canUpdateStance(stance) {
-    return stance &&
-    stance.latest &&
-    !stance.revokedAt &&
-    (stance.poll().myStanceId === stance.id) &&
-    stance.poll().isVotable() &&
-    stance.poll().iHaveVoted();
   }
 };

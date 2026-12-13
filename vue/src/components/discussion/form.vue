@@ -2,7 +2,7 @@
 import { ref, computed, watch, onMounted } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
 import Session from '@/shared/services/session';
-import AbilityService from '@/shared/services/ability_service';
+import DiscussionAbility from '@/shared/abilities/discussion_ability';
 import DiscussionService from '@/shared/services/discussion_service';
 import { compact } from 'lodash-es';
 import Records from '@/shared/services/records';
@@ -11,9 +11,9 @@ import Flash from '@/shared/services/flash';
 import { I18n } from '@/i18n';
 import LmoUrlService from '@/shared/services/lmo_url_service';
 import SubscriptionService from '@/shared/services/subscription_service';
+import NativeBridge from '@/shared/services/native_bridge.mjs';
 import RecipientsAutocomplete from '@/components/common/recipients_autocomplete';
 import DiscussionTemplateHelpPanel from '@/components/discussion_template/help_panel';
-import { useWatchRecords } from '@/composables/useWatchRecords';
 import { useCurrentUserGroups } from '@/composables/useCurrentUserGroups';
 
 const props = defineProps({
@@ -28,8 +28,6 @@ const route = useRoute();
 // url_for mixin functionality
 const urlFor = (model, action, params) => LmoUrlService.route({model, action, params});
 
-// watch_records composable
-const { watchRecords } = useWatchRecords();
 const { loadGroups } = useCurrentUserGroups();
 
 // Template refs
@@ -38,10 +36,9 @@ const form = ref(null);
 // Data
 const tab = ref(0);
 const upgradeUrl = SubscriptionService.upgradeUrl();
+const isIOS = NativeBridge.isIOS();
 const submitIsDisabled = ref(false);
 const searchResults = ref([]);
-const subscription = ref(props.discussion.group().parentOrSelf().subscription);
-const groupItems = ref([]);
 const initialRecipients = ref([]);
 const discussionTemplate = ref(null);
 const loaded = ref(false);
@@ -57,27 +54,24 @@ const validate = (field) => {
   return [ () => props.discussion.errors[field] === undefined || props.discussion.errors[field][0] ];
 };
 
-const updateGroupItems = () => {
+const groupItems = computed(() => {
   const groups = Session.user().groups().slice();
   const selectedGroup = props.discussion.groupId && props.discussion.group();
   if (selectedGroup && !groups.some(group => group.id === selectedGroup.id)) {
     groups.push(selectedGroup);
   }
-  groupItems.value = [{title: I18n.global.t('discussion_form.none_direct_discussion'), value: null}].concat(groups.map(g => ({
+  return [{title: I18n.global.t('discussion_form.none_direct_discussion'), value: null}].concat(groups.map(g => ({
     title: g.fullName,
     value: g.id
   })));
-};
+});
 
-// The record store is not reactive, so a computed membership check would keep
-// the value from before the current user's memberships loaded. Track it in a
-// ref and refresh it when groups or memberships change.
-const isGroupMember = ref(false);
-
-const updateIsGroupMember = () => {
-  isGroupMember.value = !!props.discussion.groupId &&
+const isGroupMember = computed(() => {
+  return !!props.discussion.groupId &&
     props.discussion.group().membersInclude(Session.user());
-};
+});
+
+// A locked thread cannot notify anyone, even when a thread admin edits it.
 
 const isNonMemberDiscussion = computed(() => {
   return props.discussion.isNew() &&
@@ -86,6 +80,7 @@ const isNonMemberDiscussion = computed(() => {
 });
 
 const submit = () => {
+  if (!props.discussion.id && !canStartThread.value) { return; }
   const actionName = props.discussion.id ? 'updated' : 'started';
   props.discussion.setErrors();
   form.value.resetValidation();
@@ -126,20 +121,17 @@ const titlePlaceholder = computed(() => {
   }
 });
 
-const subscriptionActive = computed(() => {
-  if (isNonMemberDiscussion.value) {
-    return props.discussion.group().isEnabled();
-  }
-  return subscription.value.active;
-});
+const subscriptionActive = computed(() => props.discussion.group().isEnabled());
 
 const canStartThread = computed(() => {
-  return subscriptionActive.value;
+  return DiscussionAbility.canCreate(props.discussion.group());
 });
 
 const showUpgradeMessage = computed(() => {
-  return !props.discussion.id && !canStartThread.value;
+  return !props.discussion.id && !subscriptionActive.value;
 });
+
+const canCompose = computed(() => !!props.discussion.id || (loaded.value && canStartThread.value));
 
 const isMovingItems = computed(() => {
   return props.discussion.selectedTopicItemIds.length;
@@ -147,8 +139,6 @@ const isMovingItems = computed(() => {
 
 // Watcher
 watch(() => props.discussion.groupId, (groupId) => {
-  updateIsGroupMember();
-  subscription.value = props.discussion.group().parentOrSelf().subscription;
   const users = compact([props.user]).map(u => ({
     id: u.id,
     type: 'user',
@@ -163,7 +153,6 @@ watch(() => props.discussion.groupId, (groupId) => {
 // Mounted
 onMounted(() => {
   loadGroups().then(() => {
-    updateIsGroupMember();
     if (isNonMemberDiscussion.value) {
       props.discussion.update({
         recipientAudience: null,
@@ -185,7 +174,7 @@ onMounted(() => {
         if ( props.discussion.isNew() &&
              (template.recipientAudience === 'group') &&
              props.discussion.groupId &&
-             AbilityService.canAnnounceDiscussion(props.discussion) )
+             DiscussionAbility.canAnnounce(props.discussion) )
         {
           initialRecipients.value = [{
             type: 'audience',
@@ -199,14 +188,6 @@ onMounted(() => {
       .finally(() => { loaded.value = true; });
     } else {
       loaded.value = true;
-    }
-  });
-
-  watchRecords({
-    collections: ['groups', 'memberships'],
-    query: records => {
-      updateGroupItems();
-      updateIsGroupMember();
     }
   });
 });
@@ -246,9 +227,12 @@ v-form(ref="form" @submit.prevent="submit")
       v-alert.mb-4(v-if="!discussion.groupId && !discussionTemplate && !discussion.id" type="info" variant="tonal" density="compact") {{ $t('discussion_form.direct_discussion_hint') }}
 
       div(v-if="showUpgradeMessage")
-        p(v-if="!subscriptionActive" v-html="$t('discussion.subscription_canceled', {upgradeUrl: upgradeUrl})")
+        p(v-if="!subscriptionActive && isIOS") {{ $t('current_plan_button.subscription_ended') }}
+        p(v-else-if="!subscriptionActive" v-html="$t('discussion.subscription_canceled', {upgradeUrl: upgradeUrl})")
 
-      .discussion-form__group-selected(v-if='!showUpgradeMessage')
+      v-alert.discussion-form__forbidden(v-if="loaded && !discussion.id && subscriptionActive && !canStartThread" type="error" variant="tonal") {{ $t('error_page.forbidden') }}
+
+      .discussion-form__group-selected(v-if="canCompose")
         v-text-field#discussion-title.discussion-form__title-input(
           :label="$t('discussion_form.title_label')"
           :placeholder="titlePlaceholder"
@@ -275,7 +259,7 @@ v-form(ref="form" @submit.prevent="submit")
             v-divider
 
         common-notify-fields(v-if="loaded && !isNonMemberDiscussion" :model="discussion" :initial-recipients="initialRecipients")
-    v-card-actions(v-if="!showUpgradeMessage")
+    v-card-actions(v-if="canCompose")
       help-btn(path='en/user_manual/discussions/starting_a_discussion')
       v-spacer
       v-btn.discussion-form__submit(

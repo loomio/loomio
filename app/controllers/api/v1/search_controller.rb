@@ -9,7 +9,8 @@ class Api::V1::SearchController < Api::V1::RestfulController
     elsif group_or_org_id.blank?
       rel = PgSearch::Document.where("group_id IN (:group_ids) OR topic_id in (:topic_ids)", group_ids: group_ids, topic_ids: guest_topic_ids)
     elsif group_or_org_id.to_i == 0
-      rel = PgSearch::Document.where("group_id is null and topic_id IN (:topic_ids)", topic_ids: guest_topic_ids)
+      direct_topic_ids = Topic.where(id: guest_topic_ids, group_id: nil).pluck(:id)
+      rel = PgSearch::Document.where(topic_id: direct_topic_ids)
     else
       rel = PgSearch::Document.where("group_id IN (:group_ids)", group_ids: group_ids)
     end
@@ -136,12 +137,18 @@ class Api::V1::SearchController < Api::V1::RestfulController
 
   private
   def result_highlight(result, title:, author_name:)
-    return result.pg_search_highlight if params[:query].present?
+    return format_highlight(result.pg_search_highlight) if params[:query].present?
 
     content = result.content.to_s
     content = content.delete_prefix(title.to_s).strip if title.present?
     content = content.delete_suffix(author_name.to_s).strip if author_name.present?
     ERB::Util.html_escape(content.truncate(240))
+  end
+
+  def format_highlight(raw)
+    ERB::Util.html_escape(raw.to_s)
+      .gsub(/#{SearchQuery::HIGHLIGHT_START}(.*?)#{SearchQuery::HIGHLIGHT_STOP}/m, '<b>\1</b>')
+      .delete("#{SearchQuery::HIGHLIGHT_START}#{SearchQuery::HIGHLIGHT_STOP}")
   end
 
   def access_by_id(collection, id_col = 'id')

@@ -13,7 +13,7 @@ vi.mock('@/shared/services/records', () => ({default: {
   topicItems: {find: mocks.findTopicItems, fetch: mocks.fetchTopicItems}
 }}));
 vi.mock('@/shared/services/session', () => ({default: {
-  user: () => mocks.user, isSignedIn: () => mocks.signedIn, returnTo: () => '/d/source'
+  user: () => mocks.user, get userId() { return mocks.user.id; }, isSignedIn: () => mocks.signedIn, returnTo: () => '/d/source'
 }}));
 vi.mock('@/shared/services/app_config', () => ({default: {
   templateSettings: {discussion_template: [
@@ -23,7 +23,6 @@ vi.mock('@/shared/services/app_config', () => ({default: {
   ]}
 }}));
 vi.mock('@/i18n', () => ({I18n: {global: {t: key => key}}}));
-vi.mock('@/shared/services/ability_service', () => ({default: {}}));
 vi.mock('@/shared/services/flash', () => ({default: {}}));
 vi.mock('@/shared/services/bookmark_service', () => ({default: {actions: () => ({})}}));
 vi.mock('@/shared/services/event_bus', () => ({default: {$emit: mocks.emit}}));

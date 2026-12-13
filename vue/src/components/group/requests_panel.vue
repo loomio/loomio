@@ -1,20 +1,18 @@
 <script lang="js">
 import Records        from '@/shared/services/records';
-import AbilityService from '@/shared/services/ability_service';
+import GroupAbility from '@/shared/abilities/group_ability';
 import RecordLoader   from '@/shared/services/record_loader';
 import Session        from '@/shared/services/session';
 import { orderBy } from 'lodash-es';
 import LmoUrlService from '@/shared/services/lmo_url_service';
 import { exact, approximate } from '@/shared/helpers/format_time';
 import UrlFor from '@/mixins/url_for';
-import WatchRecords from '@/mixins/watch_records';
 
 export default
 {
-  mixins: [UrlFor, WatchRecords],
+  mixins: [UrlFor],
   data() {
     return {
-      requests: [],
       group: null
     };
   },
@@ -23,13 +21,9 @@ export default
     Records.groups.findOrFetch(this.$route.params.key).then(group => {
       this.group = group;
 
-      if (AbilityService.canManageMembershipRequests(this.group)) {
+      if (GroupAbility.canManageMembershipRequests(this.group)) {
         Records.membershipRequests.fetchPendingByGroup(this.group.key, {per: 100});
         Records.membershipRequests.fetchPreviousByGroup(this.group.key, {per: 100});
-        this.watchRecords({
-          collections: ['membershipRequests'],
-          query: store => {this.requests = this.group.membershipRequests(); }
-        });
       }
     }).catch(() => {
       // GroupPage owns route-level group fetch error handling.
@@ -37,6 +31,11 @@ export default
   },
 
   computed: {
+    requests() {
+      if (!this.group || !GroupAbility.canManageMembershipRequests(this.group)) { return []; }
+      return this.group.membershipRequests();
+    },
+
     unapprovedRequestsByOldestFirst() {
       const unapproved = this.requests.filter(request => request.isPending());
       return orderBy(unapproved, ['createdAt'], ['asc']);

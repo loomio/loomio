@@ -1,4 +1,5 @@
 import BaseModel    from '@/shared/record_store/base_model';
+import AppConfig from '@/shared/services/app_config';
 import Records from '@/shared/services/records';
 import {filter, some, map, compact, sortBy} from 'lodash-es';
 
@@ -7,14 +8,6 @@ export default class GroupModel extends BaseModel {
   static plural = 'groups';
   static uniqueIndices = ['id', 'key'];
   static indices = ['parentId'];
-
-  constructor(...args) {
-    super(...args);
-    this.export = this.export.bind(this);
-    this.exportCSV = this.exportCSV.bind(this);
-    this.uploadLogo = this.uploadLogo.bind(this);
-    this.uploadCover = this.uploadCover.bind(this);
-  }
 
   defaultValues() {
     return {
@@ -44,7 +37,6 @@ export default class GroupModel extends BaseModel {
       attachments: [],
       linkPreviews: [],
       subscription: {},
-      enabled: false,
       specifiedVotersOnly: false,
       recipientMessage: null,
       recipientAudience: null,
@@ -53,7 +45,9 @@ export default class GroupModel extends BaseModel {
       recipientEmails: [],
       notifyRecipients: true,
       isMember: false,
-      isAdmin: false
+      isAdmin: false,
+      calendarEnabled: false,
+      tasksEnabled: true
     };
   }
 
@@ -62,7 +56,7 @@ export default class GroupModel extends BaseModel {
     this.hasMany('discussions', {find: {discardedAt: null}});
     this.hasMany('polls', {find: {discardedAt: null}});
     this.hasMany('membershipRequests');
-    this.hasMany('memberships');
+    this.hasMany('memberships', {find: {revokedAt: null}});
     this.hasMany('chatbots');
     this.hasMany('subgroups', {from: 'groups', with: 'parentId', of: 'id', orderBy: 'name'});
     this.belongsTo('parent', {from: 'groups'});
@@ -153,7 +147,7 @@ export default class GroupModel extends BaseModel {
   }
 
   membershipFor(user) {
-    return Records.memberships.find({groupId: this.id, userId: user.id})[0];
+    return Records.memberships.find({groupId: this.id, userId: user.id, revokedAt: null})[0];
   }
 
   members() {
@@ -169,7 +163,7 @@ export default class GroupModel extends BaseModel {
   }
 
   parentAndSelfMemberships() {
-    return Records.memberships.collection.find({groupId: {$in: this.parentOrSelf().selfAndSubgroupIds()}});
+    return Records.memberships.collection.find({groupId: {$in: this.parentOrSelf().selfAndSubgroupIds()}, revokedAt: null});
   }
 
   parentAndSelfMembershipIds() {
@@ -189,11 +183,11 @@ export default class GroupModel extends BaseModel {
   }
 
   adminsInclude(user) {
-    return !!Records.memberships.find({groupId: this.id, userId: user.id, admin: true})[0] || false;
+    return !!Records.memberships.find({groupId: this.id, userId: user.id, admin: true, revokedAt: null})[0] || false;
   }
 
   adminMemberships() {
-    return Records.memberships.find({groupId: this.id, admin: true});
+    return Records.memberships.find({groupId: this.id, admin: true, revokedAt: null});
   }
 
   admins() {
@@ -232,8 +226,17 @@ export default class GroupModel extends BaseModel {
     return (this.discardedAt != null);
   }
 
+  // Mirrors Group#enabled? from the raw subscription state, so a subscription
+  // that expires while the page is open disables the group without a reload.
   isEnabled() {
-    return this.enabled;
+    return !this.discardedAt && this.subscriptionActive();
+  }
+
+  // Mirrors Subscription#is_active?. Subgroups receive their organisation's
+  // subscription, and a group with none receives the active free tier.
+  subscriptionActive() {
+    const {state, expires_at} = this.subscription || {};
+    return ['active', 'pending'].includes(state) && (!expires_at || new Date(expires_at) > new Date());
   }
 
   isParent() {
@@ -269,6 +272,14 @@ export default class GroupModel extends BaseModel {
   }
 
   isTrialOrDemo() {
-    return ['trial', 'demo'].includes(this.parentOrSelf().subscription?.plan)
+    const plan = (this.parentOrSelf() || this).subscription?.plan;
+    return ['trial', 'demo'].includes(plan);
+  }
+
+  // Mirrors Subscription#email_invitations_allowed?.
+  emailInvitationsAllowed() {
+    if (!AppConfig.features?.app?.subscriptions) { return true; }
+    const sub = (this.parentOrSelf() || this).subscription;
+    return sub?.allow_email_invitations !== false || sub?.plan === 'trial';
   }
 };

@@ -7,23 +7,21 @@ import Session from '@/shared/services/session';
 import Flash from '@/shared/services/flash';
 import RecipientsAutocomplete from '@/components/common/recipients_autocomplete';
 import StanceService from '@/shared/services/stance_service';
-import { useWatchRecords } from '@/composables/useWatchRecords';
 import { voteWeightValid } from '@/shared/helpers/vote_weight';
 
 const { poll } = defineProps({ poll: Object });
 const { t } = useI18n();
-const { watchRecords } = useWatchRecords();
 
 const limit = 50;
 const initialRecipients = [];
-const users = ref([]);
 const userIds = ref([]);
+const users = computed(() => userIds.value.map(id => Records.users.findById(id)));
 const isGuest = ref({});
 const isGroupAdmin = ref({});
 const isTopicAdmin = ref({});
 const reset = ref(false);
 const saving = ref(false);
-const loading = ref(false);
+const isLoading = ref(false);
 const query = ref('');
 const message = ref('');
 const stanceIdsByUserId = ref({});
@@ -42,7 +40,7 @@ const voterTotal = ref(0);
 const page = ref(1);
 let fetchSequence = 0;
 
-const isScheduled = computed(() => poll.openingAt && !poll.openedAt);
+const isScheduled = computed(() => poll.isScheduled());
 const someRecipients = computed(() => poll.recipientAudience ||
   poll.recipientUserIds.length ||
   poll.recipientEmails.length ||
@@ -63,14 +61,10 @@ function toHash(ids) {
   return Object.fromEntries(ids.map(id => [id, true]));
 }
 
-function updateStances() {
-  users.value = userIds.value.map(id => Records.users.findById(id));
-}
-
 // Keep the server's page, total, and voter metadata together; ignore responses
 // from an older search or page.
 const fetchStances = debounce(() => {
-  loading.value = true;
+  isLoading.value = true;
   const currentQuery = query.value;
   const currentPage = page.value;
   const sequence = ++fetchSequence;
@@ -98,11 +92,10 @@ const fetchStances = debounce(() => {
       Object.assign(weightsByUserId.value, data.meta.weights_by_user_id);
     }
     userIds.value = map(data.users, 'id');
-    updateStances();
   }).catch(error => {
     Flash.fromServer(error);
   }).finally(() => {
-    if (sequence === fetchSequence && currentQuery === query.value && currentPage === page.value) loading.value = false;
+    if (sequence === fetchSequence && currentQuery === query.value && currentPage === page.value) isLoading.value = false;
   });
 }, 300);
 
@@ -111,17 +104,15 @@ function newQuery(value) {
   query.value = value;
   page.value = 1;
   userIds.value = [];
-  users.value = [];
   voterTotal.value = 0;
-  loading.value = true;
+  isLoading.value = true;
   fetchStances();
 }
 
 function changePage(value) {
   page.value = value;
   userIds.value = [];
-  users.value = [];
-  loading.value = true;
+  isLoading.value = true;
   fetchStances();
 }
 
@@ -214,13 +205,8 @@ function inviteRecipients() {
 }
 
 onMounted(() => {
-  poll.notifyRecipients = !(poll.openingAt && !poll.openedAt);
+  poll.notifyRecipients = !poll.isScheduled();
   fetchStances();
-  updateStances();
-  watchRecords({
-    collections: ['stances', 'memberships', 'users'],
-    query: () => updateStances()
-  });
 });
 </script>
 
@@ -290,9 +276,9 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
           @click="openRemoveDialog(user)")
           common-icon(name="mdi-delete-outline")
 
-    v-list-item(v-if="query && users.length == 0 && !loading")
+    v-list-item(v-if="query && users.length == 0 && !isLoading")
       v-list-item-title {{ t('discussions_panel.no_results_found', { search: query }) }}
-    .d-flex.justify-center(v-if="loading")
+    .d-flex.justify-center(v-if="isLoading")
       loading
   .d-flex.flex-wrap.align-center.justify-space-between.ga-2.px-4.py-2(v-if="!someRecipients")
     span.poll-members-form__page-count.text-body-small.text-medium-emphasis {{ t('poll_common_form.voter_page_count', {first: pageFirst, last: pageLast, total: voterTotal}) }}
@@ -301,7 +287,7 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
       :model-value="page"
       :length="totalPages"
       :total-visible="7"
-      :disabled="loading"
+      :disabled="isLoading"
       @update:model-value="changePage")
   v-dialog.poll-members-form__set-all-dialog(v-model="setAllDialog" max-width="480")
     v-card(:title="t('poll_common_form.set_all_vote_weights_title')")
@@ -332,7 +318,7 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
           inputmode="decimal"
           :label="t('poll_common_form.vote_weight_for', {name: weightUser.nameOrEmail()})"
           :error="!voteWeightValid(weightValue)"
-          @keydown.enter.prevent="saveWeight")
+          v-submit-on-mod-enter.enter="saveWeight")
       v-card-actions
         v-spacer
         v-btn(variant="text" :disabled="weightsSaving" @click="weightDialog = false") {{ t('common.action.cancel') }}

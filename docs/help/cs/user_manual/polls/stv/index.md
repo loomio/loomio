@@ -1,0 +1,199 @@
+---
+sections:
+  introduction: 17b273381bad13de
+  when-to-use-stv: d71b1619a6348f95
+  creating-an-stv-election: 2d475191d922803f
+  number-of-seats: 2a5074b9749c32ea
+  counting-method: b7ff2dce779d15c1
+  quota-type: cc4e99132e1ac8ab
+  how-voting-works: a7c4734c1c1fc12c
+  how-counting-works: 794084f981b2cf3f
+  understanding-results: 8442813a9c097112
+  method-and-quota: 90113296c3d59816
+  elected-candidates: 7ac0bae756fa5608
+  round-by-round-details: c0ccc83e51dcaa1a
+  share-an-outcome: 6a02aed173b368b9
+  exporting-ballots: 582555dd13633bf0
+generated:
+  introduction: fccd5d60d02ca853
+  when-to-use-stv: 5dbe4ac4276ff9c7
+  creating-an-stv-election: 0d41249808bab513
+  number-of-seats: 17d446713197e944
+  counting-method: 8ba4f6f891cffa11
+  quota-type: 5dc8661df2af3e49
+  how-voting-works: a29b7109fb1dac64
+  how-counting-works: 1928a198dd1e68ef
+  understanding-results: 9d289588cfd7c3f0
+  method-and-quota: 6867c4581198656c
+  elected-candidates: a11ed93bdd1828df
+  round-by-round-details: ebd508f302e65af3
+  share-an-outcome: fa5448c72fe460f1
+  exporting-ballots: 1191fd0d360f5b4a
+title: Volby STV
+title_source: cd3e1a4cdc2456a6
+title_generated: 7cffd944f4d875de
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-10'
+source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_file: docs/help/en/user_manual/polls/stv/index.md
+---
+
+<!-- translation-section: introduction -->
+
+# Volby STV
+
+**Systém jednoho přenosného hlasu (STV)** je metoda hlasování se seřazením kandidátů podle preferencí, která slouží k volbě jednoho nebo více vítězů z řady kandidátů. Ve volbách s více vítězi zajišťuje poměrné zastoupení, takže zvolení kandidáti odrážejí různé názory mezi hlasujícími. Při volbě jednoho vítěze funguje jako alternativní hlasování.
+
+<!-- translation-section: when-to-use-stv -->
+
+## Kdy použít STV
+
+Volby STV použij, když potřebuješ:
+
+- Zvolit **výbor, správní radu nebo delegáty** z navržených kandidátů
+- Zajistit **poměrné zastoupení**, při kterém mohou menšinové názorové proudy získat počet míst odpovídající jejich podpoře
+- Vybrat **jednoho vítěze** pomocí alternativního hlasování, při kterém se hlasy pro možnost s nejmenším počtem hlasů přenášejí na další preferované možnosti hlasujících, dokud jedna možnost nezíská většinu
+
+>[!NOTE]
+>STV **není** totéž jako [anketa Seřazení](/en/user_manual/polls/rank) v Loomiu. Seřazení sčítá body za všechny volby a vytváří celkové pořadí preferencí. STV používá vyřazovací kola a přenosy hlasů a funguje pro volby s jedním i více vítězi.
+
+<!-- translation-section: creating-an-stv-election -->
+
+## Vytvoření voleb STV
+
+Při zakládání ankety vyber jako typ ankety **Volby STV** a poté přidej kandidáty jako možnosti ankety. Anketu si můžeš přizpůsobit nastavením **počtu míst**, **metody sčítání** a **typu kvóty**.
+
+V tomto příkladu volí družstvo Oatmilk Cooperative tři osoby, které budou dohlížet na zkušební provoz vratných obalů. Formulář vysvětluje náplň role, uvádí pět kandidátů a používá skotskou metodu STV s Droopovou kvótou.
+
+![](form.png)
+
+<!-- translation-section: number-of-seats -->
+
+### Počet míst
+
+Počet vítězů, kteří mají být zvoleni. Musí být alespoň 1 a menší než počet kandidátů. Pro volbu jednoho vítěze pomocí alternativního hlasování nastav hodnotu 1.
+
+<!-- translation-section: counting-method -->
+
+### Metoda sčítání
+
+K dispozici jsou dvě metody sčítání hlasů:
+
+Skotská metoda STV
+  : Doporučeno. Vážená inkluzivní Gregoryho metoda (WIGM), která se od roku 2007 používá ve skotských komunálních volbách. Má jasně vymezená a jednoduchá pravidla. Nejvhodnější pro většinu organizací.
+  
+Meekova metoda STV
+  : Přesnější metoda, při které může hlasy sečíst pouze počítač. Po zvolení kandidáta Meekova metoda průběžně přenáší nepotřebnou část každého jeho hlasu na další preference hlasujícího, včetně hlasů, které kandidát získá později během sčítání. Po vyřazení kandidáta se hlasy přepočítají, jako by tento kandidát vůbec nekandidoval. Propadne méně hlasů než u skotské metody STV, ale sčítání nelze ověřit ručně.
+
+<!-- translation-section: quota-type -->
+
+### Typ kvóty
+
+Kvóta je minimální počet hlasů, který kandidát potřebuje k získání místa. Můžeš zvolit jednu z těchto kvót:
+
+Droopova
+  : Doporučeno. Standardní kvóta pro volby STV, používaná v Irsku, Austrálii a Skotsku. Je to nejmenší kvóta, které nemůže dosáhnout více kandidátů, než kolik je míst. Skupina hlasujících, která na první místa řadí své vlastní kandidáty, získá alespoň tolik míst, kolik celých kvót tvoří její hlasy. Vypočítá se takto:
+\\[ floor(\frac{votes}{(seats + 1)}) + 1 \\]
+
+Hareova
+  : Vyšší kvóta. Skupiny s velkým počtem hlasů jich spotřebují více na každé získané místo, takže menší skupiny mají větší šanci získat poslední místa. Vypočítá se takto:
+    \\[ \frac{votes}{seats}\\]
+
+V obou vzorcích označuje *votes* počet hlasovacích lístků, na kterých je uveden alespoň jeden kandidát.
+
+Meekova metoda STV počítá kvótu bez zaokrouhlení, u Droopovy kvóty jako počet hlasů ÷ (počet míst + 1). V každém kole kvótu přepočítá z hlasů, které kandidáti stále mají, a ke zvolení ji musí kandidát překročit.
+  
+  >[!TIP]
+  > Droopova kvóta vždy vychází na menší počet hlasů než Hareova. Při 100 hlasech a čtyřech místech je Droopova kvóta 21 a Hareova kvóta 25. Při 100 hlasech a jednom místě je Droopova kvóta 51 (většina, více než 50 %) a Hareova kvóta 100, takže pro volbu jednoho vítěze je správnou volbou Droopova kvóta.
+
+<!-- translation-section: how-voting-works -->
+
+## Jak funguje hlasování
+
+V tomto příkladu volí družstvo Oatmilk Cooperative tři osoby, které budou dohlížet na zkušební provoz opakovaně použitelných obalů. Hlasující přetáhnou kandidáty nad čáru a seřadí je podle svých preferencí:
+
+![](stv-vote-in-progress.png)
+
+- **Pořadí 1** = nejvíce preferovaný kandidát
+- **Pořadí 2** = druhá volba
+- Pokračuj v řazení tolika kandidátů, kolik chceš
+
+Hlasující musí do pořadí zařadit alespoň jednoho kandidáta, ale nemusí zařadit všechny. Počet kandidátů, které lze zařadit, není omezen počtem míst: i při volbě jednoho vítěze mohou hlasující uvést další preferované volby až po všechny kandidáty. Nezařazení kandidáti od daného hlasujícího nezískají žádnou podporu.
+
+Ankety STV nemají vestavěnou možnost Zdržuji se. Členové, kteří se chtějí zdržet, mohou jednoduše nehlasovat. Možnost „Zdržuji se“ nepřidávej mezi kandidáty, pokud nepotřebuješ zdržení se hlasování zaznamenat na hlasovacím lístku. Loomio ji totiž počítá jako jakéhokoli jiného kandidáta: lístky, na kterých je zařazena, se započítávají do výpočtu kvóty, a pokud ji dost hlasujících zařadí na první místo, může zůstat ve sčítání déle než jiné možnosti nebo je porazit.
+
+<!-- translation-section: how-counting-works -->
+
+## Jak funguje sčítání
+Sčítání probíhá takto:
+
+1. Vypočítá se **kvóta** (minimální počet hlasů potřebný k získání místa).
+2. U každého kandidáta se sečtou **první preference**.
+3. Každý kandidát, který dosáhne kvóty, je **zvolen**. Jeho přebytečné hlasy (nad kvótu) se **přenesou** na další preference hlasujících ve zlomkové hodnotě, počínaje největším přebytkem. Hlasy se přenášejí pouze na kandidáty, kteří jsou stále ve sčítání.
+4. Pokud už nezbývá žádný přebytek k přenosu, je **vyřazen kandidát s nejmenším počtem hlasů**. Jeho hlasy se přenesou na další preference hlasujících v plné hodnotě.
+5. Jakmile se počet zbývajících kandidátů rovná počtu zbývajících míst, jsou všichni zvoleni, i když nedosáhli kvóty.
+6. Jinak se sčítání opakuje od kroku 3, dokud nejsou obsazena všechna místa.
+
+Zlomková hodnota rozděluje pouze hlasy, které vítěz nepotřebuje. Pokud je například kvóta 26 a kandidát má 40 hlasů, jeho přebytek je 14. Každý z jeho 40 hlasovacích lístků se přenese na další preferenci s hodnotou 14 ÷ 40 = 0,35 hlasu.
+
+U skotské metody STV se hodnota každého přenášeného hlasu zaokrouhluje dolů na pět desetinných míst, stejně jako ve skotských komunálních volbách.
+
+Pokud má nejmenší počet hlasů více kandidátů, je vyřazen ten, který měl méně hlasů v nejbližším předchozím kole, ve kterém se jejich počty lišily.
+
+>[!TIP]
+>Hlasovací lístek se započítává, jen dokud obsahuje zařazeného kandidáta, který je stále ve sčítání. Když už žádný takový kandidát nezbývá, lístek je „vyčerpán“ a dál se nezapočítává.
+
+<!-- translation-section: understanding-results -->
+
+## Jak rozumět výsledkům
+
+Po uzavření ankety se výsledky zobrazí v několika částech. V těchto volbách obsadí tři místa ve výboru Samira Patel, Alex Morgan a Morgan Price:
+
+![](stv-results-summary.png)
+
+<!-- translation-section: method-and-quota -->
+
+### Metoda a kvóta
+
+Nahoře uvidíš metodu sčítání (skotskou nebo Meekovu metodu STV) a typ kvóty (Droopovu nebo Hareovu) spolu s kvótou — počtem hlasů, který kandidát potřeboval k získání místa.
+
+<!-- translation-section: elected-candidates -->
+
+### Zvolení kandidáti
+
+Souhrnná tabulka vítězů s pěti sloupci:
+
+| Sloupec | Význam |
+|--------|---------|
+| **Kandidát** | Jméno zvoleného kandidáta |
+| **Kolo zvolení** | Kolo sčítání, ve kterém kandidát dosáhl kvóty a získal místo. Kolo 1 znamená zvolení pouze na základě prvních preferencí; vyšší kola znamenají, že byly potřeba přenesené hlasy od vyřazených kandidátů nebo od kandidátů s přebytkem hlasů. |
+| **První preference** | Počet hlasujících, kteří kandidáta zařadili na první místo. Ukazuje přímou podporu kandidáta před jakýmkoli přenosem hlasů. |
+| **Konečný počet hlasů** | Počet hlasů kandidáta v okamžiku zvolení. Kvůli přenosům hlasů bývá často vyšší než počet prvních preferencí. |
+| **Přebytek** | O kolik konečný počet hlasů kandidáta překročil kvótu (konečný počet hlasů minus kvóta). Větší přebytek znamená silnější podporu nad rámec potřebný ke zvolení. U skotské metody STV se tento přebytek přerozděluje na další preference hlasujících. |
+
+Někdy nelze shodu hlasů rozhodnout ani podle předchozích kol. Pokud shoda nemění to, kdo bude zvolen, sčítání pokračuje. Pokud to ovlivňuje, sčítání se v daném kole zastaví. Kandidáti, kteří získají místo bez ohledu na způsob rozhodnutí shody, se zobrazí jako zvolení. Kandidáti, kteří mohou podle rozhodnutí shody získat nebo nezískat místo, se zobrazí v samostatné tabulce. Loomio u nich zobrazí shodu hlasů, místo aby náhodně vybralo jednoho z nich.
+
+<!-- translation-section: round-by-round-details -->
+
+### Podrobnosti jednotlivých kol
+
+Rozbal **Podrobnosti jednotlivých kol** a zobraz si přenosy hlasů a vyřazení. Každý řádek představuje kandidáta a každý sloupec jedno kolo sčítání. Každé číslo udává počet hlasů, které kandidát měl na začátku daného kola:
+
+![](stv-results.png)
+
+Zelené zvýraznění ukazuje, kdy byl kandidát zvolen, červené ukazuje vyřazení a oranžové shodu hlasů.
+
+<!-- translation-section: share-an-outcome -->
+
+## Sdílej závěr
+
+Po uzavření voleb sdílej závěr. Uveď jména zvolených osob a kdy začíná jejich funkční období. Jak závěry fungují, se dozvíš v části [Sdílej závěr](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
+
+![Závěr se jmény zvolených členů výboru](outcome.png)
+
+<!-- translation-section: exporting-ballots -->
+
+## Export hlasovacích lístků
+
+Po uzavření voleb mohou lidé s přístupem k výsledkům exportovat hlasovací lístky ve formátu BLT pro nezávislé přepočítání nebo audit. Export obsahuje pořadí kandidátů a slučuje shodná pořadí do jednoho řádku s počtem hlasovacích lístků. U anonymních voleb neobsahuje totožnost hlasujících, identifikátory hlasovacích lístků, časy odevzdání ani pořadí odevzdání.

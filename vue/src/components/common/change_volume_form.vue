@@ -50,13 +50,13 @@ const pushEnabled = ref(false);
 const pushStatusLoaded = ref(false);
 const deliveryChannelItems = computed(() => [
   { title: I18n.global.t('change_volume_form.email_channel'), value: 'email' },
-  { title: I18n.global.t('change_volume_form.push_channel'), value: 'push' },
-  { title: I18n.global.t('change_volume_form.email_and_push_channel'), value: 'email_and_push' }
+  { title: I18n.global.t('change_volume_form.mobile_channel'), value: 'push' },
+  { title: I18n.global.t('change_volume_form.email_and_mobile_channel'), value: 'email_and_push' }
 ]);
 
 onMounted(async () => {
   try {
-    pushEnabled.value = (await PushSubscriptionService.subscriptions()).length > 0;
+    pushEnabled.value = await PushSubscriptionService.hasAnyPush();
     if (pushEnabled.value) deliveryChannel.value = defaultDeliveryChannel();
   } catch (_error) {
     pushEnabled.value = false;

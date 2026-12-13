@@ -1,4 +1,6 @@
 class Api::V1::PollsController < Api::V1::RestfulController
+  before_action :require_current_user, only: :create
+
   # The votes page has one row shape for both voting modes. Anonymous rows
   # come only from the electorate; ballot choices are never joined to voters.
   def votes
@@ -86,7 +88,15 @@ class Api::V1::PollsController < Api::V1::RestfulController
 
   def index
     instantiate_collection do |collection|
-      PollQuery.filter(chain: collection, params: params, user: current_user).order(created_at: :desc, id: :desc)
+      filtered = PollQuery.filter(chain: collection, params: params, user: current_user)
+      case params[:sort]
+      when 'closing_soon'
+        filtered.order(Arel.sql('polls.closing_at ASC NULLS LAST, polls.id ASC'))
+      when 'oldest'
+        filtered.order(created_at: :asc, id: :asc)
+      else
+        filtered.order(created_at: :desc, id: :desc)
+      end
     end
     respond_with_collection
   end
@@ -196,6 +206,10 @@ class Api::V1::PollsController < Api::V1::RestfulController
   end
 
   def poll_group_ids
+    if params[:group_id].present?
+      group = Group.find_by(id: params[:group_id])
+      return group ? [group.id] : [-1]
+    end
     return [] if params[:group_key].blank?
     return [] unless group = Group.find_by(key: params[:group_key])
 

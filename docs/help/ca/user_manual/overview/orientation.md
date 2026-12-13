@@ -1,0 +1,112 @@
+---
+sections:
+  introduction: ecd0fe0598db0af5
+  group-page: b351d5f2c21b5300
+  tabs: 86954790e9ef59f7
+  all-groups: d71bbbd8a059f5db
+  sidebar: c6de16f7a7779148
+  user-settings: d6f843d0d3edbbd6
+  notifications: 76ef1d42418da2ee
+  mobile-navigation: 2be6c40d260c3dd1
+  what-to-do-next: 2946260092e30e4e
+generated:
+  introduction: a99f55f9942dfb27
+  group-page: 4f69e21ef35f3ee9
+  tabs: 33dc0b86a6e66c0a
+  all-groups: 40e8781d8b18d749
+  sidebar: e7efb0f2c35bd162
+  user-settings: 91b459561fc16391
+  notifications: 80e141a324cfc5cf
+  mobile-navigation: f1596ca606251b87
+  what-to-do-next: 7f8fbc51075c3ed9
+title: Visita ràpida
+title_source: c41a33370cd580dd
+title_generated: ccd923474c825c0a
+source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_file: docs/help/en/user_manual/overview/orientation.md
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-09'
+---
+
+<!-- translation-section: introduction -->
+
+# Visita ràpida
+
+Aquesta pàgina presenta les parts principals de Loomio i on trobar la teva feina.
+
+<!-- translation-section: group-page -->
+
+## Pàgina del grup
+
+La pàgina d'inici del teu grup descriu el grup i enllaça amb la seva feina.
+
+![](group_example.png)
+
+<!-- translation-section: tabs -->
+
+### Seccions
+
+Les targetes de navegació sota la descripció del grup mostren:
+
+- **Fils**: Els fils de les discussions del grup i l'activitat recent o no llegida.
+- **Enquestes**: Les enquestes obertes i tancades del grup, incloses les que esperen el teu vot.
+- **Membres**: Les persones que pertanyen al grup, amb una drecera per convidar membres nous.
+- **FItxers**: Els fitxers adjunts a discussions, comentaris, propostes i enquestes de tot el grup, perquè puguis trobar un document sense haver de recordar on es va compartir.
+- **Tasques**: Les tasques obertes i completades del grup, amb filtres per estat, data de venciment, persona assignada i etiquetes.
+- **Adreces d'interès**: Les discussions, els comentaris, les enquestes, els vots i les conclusions que has desat com a adreces d'interès al grup.
+- **Configuració**: L'administració del grup, les opcions de pertinença, la configuració de notificacions, les integracions i l'exportació de dades.
+
+Consulta [Trobar contingut](/en/user_manual/overview/finding-content) per obtenir ajuda amb la cerca, els filtres, les etiquetes, les adreces d'interès i les discussions no llegides.
+
+<!-- translation-section: all-groups -->
+
+## Tots els grups
+
+Tria **Tots els grups** a la barra lateral per veure la teva feina en tots els grups als quals pertanys. Fa servir les mateixes targetes de navegació que la pàgina d'un grup, amb **Fils** (inclosos els fils no llegits i els fils directes), **Enquestes**, **Persones** (un directori amb cerca de les persones amb qui comparteixes grups, que mostra qui s'ha connectat recentment), **FItxers**, **Tasques** i **Adreces d'interès**.
+
+![](all_groups.png)
+
+<!-- translation-section: sidebar -->
+
+## Barra lateral
+
+Obre la barra lateral amb el botó de menú (**☰**) de la part superior esquerra a l'ordinador, o de la barra de navegació inferior al mòbil.
+
+![](sidebar.png)
+
+Fes servir la barra lateral per canviar entre **Tots els grups**, els teus grups i subgrups, i per crear un grup o subgrup nou. Quan la barra lateral estigui tancada, tria el nom del grup (o **Tots els grups**) a la part superior de la pàgina per canviar de grup o crear-ne un de nou. La barra lateral també té enllaços al manual d'usuari i al suport.
+
+<!-- translation-section: user-settings -->
+
+### Configuració de l'usuari
+
+Tria el teu nom a la barra lateral per obrir **Configuració de l'usuari**.
+
+![](user_settings_sidebar.png)
+
+Des de Configuració de l'usuari, pots editar el teu perfil, canviar la configuració de notificacions, triar un tema (clar, fosc o del sistema operatiu), gestionar la teva contrasenya, les claus d'accés i l'accés a l'API, fusionar comptes, tancar la sessió o desactivar i suprimir el teu compte.
+
+<!-- translation-section: notifications -->
+
+## Notificacions
+
+Tria la icona de la campana de la part superior dreta a l'ordinador, o de la barra de navegació inferior al mòbil, per obrir les notificacions de l'aplicació. Un indicador mostra quan tens notificacions no llegides.
+
+![](../users/email_settings/in_app_notifications.png)
+
+Consulta [Notificacions](/en/user_manual/users/email_settings) per saber més sobre les notificacions de l'aplicació, les preferències de correu electrònic i la configuració de notificacions dels grups i les discussions.
+
+<!-- translation-section: mobile-navigation -->
+
+## Navegació al mòbil
+
+Al mòbil, la barra de navegació inferior obre la barra lateral, **Tots els grups** i les notificacions. Dins d'una discussió, el menú del fil obre els seus continguts i accions.
+
+<!-- translation-section: what-to-do-next -->
+
+## Què pots fer a continuació
+
+- Llegeix [Com participar](/en/user_manual/overview/how-to-participate) per aprendre a comentar, respondre, reaccionar i votar.
+- Llegeix [Trobar contingut](/en/user_manual/overview/finding-content) per aprendre a localitzar discussions i decisions.
+- Visita [Discussions](/en/user_manual/discussions) o [Propostes i enquestes](/en/user_manual/polls/intro_to_decisions) per obtenir orientacions detallades.

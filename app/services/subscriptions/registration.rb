@@ -1,3 +1,4 @@
+require "digest"
 require "json"
 require "net/http"
 require "uri"
@@ -5,6 +6,8 @@ require "uri"
 module Subscriptions
   class Registration
     class Error < StandardError; end
+
+    CACHE_TTL = 12.hours
 
     def initialize(base_url: Identity.service_url)
       @base_url = URI.parse(base_url.to_s)
@@ -16,20 +19,37 @@ module Subscriptions
       raise Error, error.message
     end
 
-    def register!
+    # Registration is idempotent on the service but rate limited, so a
+    # successful result is cached. Pass force: true after the service rejects
+    # this installation's credentials.
+    def register!(force: false)
       return true if ENV["LOOMIO_SUBSCRIPTIONS_API_TOKEN"].present?
+      return true if !force && Rails.cache.read(cache_key)
 
       response = post_registration
       body = JSON.parse(response.body)
       raise Error, "subscription service rejected registration" unless response.is_a?(Net::HTTPSuccess)
       raise Error, "subscription service did not activate this installation" unless body.fetch("status") == "active"
 
+      Rails.cache.write(cache_key, true, expires_in: CACHE_TTL)
       true
     rescue JSON::ParserError, KeyError, SocketError, Timeout::Error, URI::InvalidURIError => error
       raise Error, error.message
     end
 
     private
+
+    # The key changes with the installation, service, canonical origin, or
+    # derived secret. It never contains the secret itself.
+    def cache_key
+      digest = Digest::SHA256.hexdigest([
+        Identity.installation_id,
+        @base_url.to_s,
+        Identity.canonical_origin,
+        Digest::SHA256.hexdigest(Identity.integration_secret)
+      ].join("\n"))
+      "subscriptions/registration/v1/#{digest}"
+    end
 
     def post_registration
       uri = URI.join(@base_url, "/api/v1/loomio_host_registrations")

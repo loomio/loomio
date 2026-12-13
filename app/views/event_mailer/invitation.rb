@@ -15,6 +15,7 @@ class Views::EventMailer::Invitation < Views::ApplicationMailer::Component
           p { plain t('calendar.response_requested') }
         end
         render Views::EventMailer::Details.new(poll: @poll, recipient: @recipient)
+        render Views::NotificationMailer::Poll::Vote.new(poll: @poll, recipient: @recipient) if @poll.active?
         p { a(href: poll_url(@poll)) { plain t(@poll.event_cancelled? ? 'calendar.view_event' : 'calendar.respond') } }
       end
     end

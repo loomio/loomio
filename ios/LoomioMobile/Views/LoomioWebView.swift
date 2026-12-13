@@ -39,7 +39,7 @@ extension EnvironmentValues {
 }
 
 struct LoomioWebView: View {
-    @EnvironmentObject private var connectionStore: ConnectionStore
+    @EnvironmentObject private var connection: HostConnection
     @Environment(\.nativeBridgeAction) private var nativeBridgeAction
     @StateObject private var state = WebViewState()
     let notificationSignal: Int
@@ -49,16 +49,17 @@ struct LoomioWebView: View {
     }
 
     var body: some View {
-        if let host = connectionStore.connectedHost {
+        let host = connection.host
+        return Group {
             ZStack {
                 WebContainer(
                     host: host,
-                    bootstrap: connectionStore.webSessionBootstrap,
-                    destination: connectionStore.webDestination,
+                    bootstrap: connection.webSessionBootstrap,
+                    destination: connection.webDestination,
                     notificationSignal: notificationSignal,
                     state: state,
-                    didStartBootstrap: connectionStore.consumeWebSessionBootstrap,
-                    didStartDestination: connectionStore.consumeWebDestination,
+                    didStartBootstrap: connection.consumeWebSessionBootstrap,
+                    didStartDestination: connection.consumeWebDestination,
                     nativeBridgeAction: nativeBridgeAction
                 )
                     .ignoresSafeArea(edges: .bottom)
@@ -96,6 +97,130 @@ private final class WebViewState: ObservableObject {
     }
 }
 
+struct WebNavigationPlan: Equatable {
+    let request: URLRequest?
+    let consumeBootstrap: Bool
+    let consumeDestination: Bool
+}
+
+enum WebContentTerminationAction: Equatable {
+    case reloadSilently
+    case showErrorAndReport
+}
+
+struct WebNavigationState {
+    private(set) var isBootstrapping = false
+    private(set) var pendingDestination: URL?
+    private(set) var activeInitialDestination: URL?
+    private var lastForegroundTerminationAt: Date?
+    private var recentForegroundTerminationCount = 0
+
+    mutating func initialPlan(
+        host: ConnectedHost,
+        bootstrap: WebSessionBootstrap?,
+        destination: URL?
+    ) -> WebNavigationPlan {
+        if let bootstrap {
+            isBootstrapping = true
+            pendingDestination = destination
+            activeInitialDestination = nil
+            return WebNavigationPlan(
+                request: Self.bootstrapRequest(for: bootstrap),
+                consumeBootstrap: true,
+                consumeDestination: destination != nil
+            )
+        }
+        if let destination {
+            activeInitialDestination = destination
+            return WebNavigationPlan(
+                request: URLRequest(url: destination),
+                consumeBootstrap: false,
+                consumeDestination: true
+            )
+        }
+        activeInitialDestination = nil
+        return WebNavigationPlan(
+            request: URLRequest(url: host.dashboardURL),
+            consumeBootstrap: false,
+            consumeDestination: false
+        )
+    }
+
+    mutating func updatePlan(
+        bootstrap: WebSessionBootstrap?,
+        destination: URL?,
+        currentURL: URL?
+    ) -> WebNavigationPlan {
+        guard let destination else {
+            activeInitialDestination = nil
+            return WebNavigationPlan(request: nil, consumeBootstrap: false, consumeDestination: false)
+        }
+        guard bootstrap == nil else {
+            return WebNavigationPlan(request: nil, consumeBootstrap: false, consumeDestination: false)
+        }
+        if isBootstrapping {
+            pendingDestination = destination
+            return WebNavigationPlan(request: nil, consumeBootstrap: false, consumeDestination: true)
+        }
+        if activeInitialDestination == destination {
+            return WebNavigationPlan(request: nil, consumeBootstrap: false, consumeDestination: true)
+        }
+        activeInitialDestination = nil
+        if currentURL == destination {
+            return WebNavigationPlan(request: nil, consumeBootstrap: false, consumeDestination: true)
+        }
+        return WebNavigationPlan(
+            request: URLRequest(url: destination),
+            consumeBootstrap: false,
+            consumeDestination: true
+        )
+    }
+
+    mutating func didFinishNavigation() -> URLRequest? {
+        isBootstrapping = false
+        activeInitialDestination = nil
+        guard let destination = pendingDestination else { return nil }
+        pendingDestination = nil
+        return URLRequest(url: destination)
+    }
+
+    mutating func didFailNavigation(cancelled: Bool) {
+        guard !cancelled else { return }
+        isBootstrapping = false
+        activeInitialDestination = nil
+    }
+
+    mutating func didTerminateWebContentProcess(
+        isInForeground: Bool,
+        now: Date = Date()
+    ) -> WebContentTerminationAction {
+        isBootstrapping = false
+        activeInitialDestination = nil
+        guard isInForeground else {
+            recentForegroundTerminationCount = 0
+            lastForegroundTerminationAt = nil
+            return .reloadSilently
+        }
+        if let last = lastForegroundTerminationAt, now.timeIntervalSince(last) <= 30 {
+            recentForegroundTerminationCount += 1
+        } else {
+            recentForegroundTerminationCount = 1
+        }
+        lastForegroundTerminationAt = now
+        return recentForegroundTerminationCount >= 2 ? .showErrorAndReport : .reloadSilently
+    }
+
+    static func bootstrapRequest(for bootstrap: WebSessionBootstrap) -> URLRequest {
+        var request = URLRequest(url: bootstrap.endpoint)
+        request.httpMethod = "POST"
+        var components = URLComponents()
+        components.queryItems = [URLQueryItem(name: "ticket", value: bootstrap.ticket)]
+        request.httpBody = components.percentEncodedQuery?.data(using: .utf8)
+        request.setValue("application/x-www-form-urlencoded", forHTTPHeaderField: "Content-Type")
+        return request
+    }
+}
+
 private struct WebContainer: UIViewRepresentable {
     let host: ConnectedHost
     let bootstrap: WebSessionBootstrap?
@@ -112,7 +237,7 @@ private struct WebContainer: UIViewRepresentable {
 
     func makeUIView(context: Context) -> WKWebView {
         let configuration = WKWebViewConfiguration()
-        configuration.websiteDataStore = .default()
+        configuration.websiteDataStore = HostDataCleaner.websiteDataStore(for: host)
         configuration.defaultWebpagePreferences.allowsContentJavaScript = true
         configuration.preferences.isElementFullscreenEnabled = true
         configuration.mediaTypesRequiringUserActionForPlayback = []
@@ -136,20 +261,27 @@ private struct WebContainer: UIViewRepresentable {
             UIAccessibilityCustomAction(name: "Reload", target: context.coordinator, selector: #selector(Coordinator.accessibilityReload))
         ]
         state.webView = webView
-        if let bootstrap {
-            var request = URLRequest(url: bootstrap.endpoint)
-            request.httpMethod = "POST"
-            request.httpBody = formBody(ticket: bootstrap.ticket)
-            request.setValue("application/x-www-form-urlencoded", forHTTPHeaderField: "Content-Type")
+        let plan = context.coordinator.navigationState.initialPlan(
+            host: host,
+            bootstrap: bootstrap,
+            destination: destination
+        )
+        if let request = plan.request {
             webView.load(request)
+        }
+        if plan.consumeBootstrap {
             Task { @MainActor in didStartBootstrap() }
-        } else {
-            webView.load(URLRequest(url: host.origin))
+        }
+        if plan.consumeDestination {
+            Task { @MainActor in didStartDestination() }
         }
         return webView
     }
 
     static func dismantleUIView(_ webView: WKWebView, coordinator: Coordinator) {
+        webView.stopLoading()
+        webView.navigationDelegate = nil
+        webView.uiDelegate = nil
         webView.configuration.userContentController.removeScriptMessageHandler(
             forName: Coordinator.bridgeName,
             contentWorld: .page
@@ -157,20 +289,19 @@ private struct WebContainer: UIViewRepresentable {
     }
 
     func updateUIView(_ webView: WKWebView, context: Context) {
-        if bootstrap == nil, let destination {
-            if webView.url != destination {
-                webView.load(URLRequest(url: destination))
-            }
+        let plan = context.coordinator.navigationState.updatePlan(
+            bootstrap: bootstrap,
+            destination: destination,
+            currentURL: webView.url
+        )
+        if let request = plan.request {
+            webView.load(request)
+        }
+        if plan.consumeDestination {
             Task { @MainActor in didStartDestination() }
         }
 
         context.coordinator.deliverNotificationSignal(notificationSignal, to: webView)
-    }
-
-    private func formBody(ticket: String) -> Data? {
-        var components = URLComponents()
-        components.queryItems = [URLQueryItem(name: "ticket", value: ticket)]
-        return components.percentEncodedQuery?.data(using: .utf8)
     }
 
     @MainActor
@@ -180,6 +311,7 @@ private struct WebContainer: UIViewRepresentable {
         private let state: WebViewState
         private let nativeBridgeAction: @MainActor (NativeBridgeAction) async -> NativeBridgeResponse
         private var lastNotificationSignal = 0
+        var navigationState = WebNavigationState()
 
         init(
             host: ConnectedHost,
@@ -225,6 +357,9 @@ private struct WebContainer: UIViewRepresentable {
         }
 
         func webView(_ webView: WKWebView, didFinish navigation: WKNavigation?) {
+            if let request = navigationState.didFinishNavigation() {
+                webView.load(request)
+            }
             webView.scrollView.refreshControl?.endRefreshing()
             state.errorMessage = nil
             state.update(from: webView)
@@ -239,8 +374,22 @@ private struct WebContainer: UIViewRepresentable {
         }
 
         func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
-            state.errorMessage = "The web content process stopped unexpectedly. Reload to continue."
-            state.update(from: webView)
+            let isInForeground = UIApplication.shared.applicationState == .active
+            switch navigationState.didTerminateWebContentProcess(isInForeground: isInForeground) {
+            case .reloadSilently:
+                CrashReporting.recordBreadcrumb(
+                    category: "webview",
+                    message: "WebView content process terminated (\(isInForeground ? "foreground" : "background")); reloading",
+                    level: isInForeground ? .warning : .info
+                )
+                state.errorMessage = nil
+                webView.reload()
+                state.update(from: webView)
+            case .showErrorAndReport:
+                CrashReporting.captureNonFatal("WebView content process terminated repeatedly", category: "webview")
+                state.errorMessage = "The web content process stopped unexpectedly. Reload to continue."
+                state.update(from: webView)
+            }
         }
 
         func webView(
@@ -289,7 +438,14 @@ private struct WebContainer: UIViewRepresentable {
         private func handleFailure(_ error: Error, webView: WKWebView) {
             webView.scrollView.refreshControl?.endRefreshing()
             let nsError = error as NSError
-            guard nsError.code != NSURLErrorCancelled else { return }
+            let cancelled = nsError.code == NSURLErrorCancelled
+            navigationState.didFailNavigation(cancelled: cancelled)
+            guard !cancelled else { return }
+            CrashReporting.recordBreadcrumb(
+                category: "webview",
+                message: "WebView navigation failed (domain=\(nsError.domain), code=\(nsError.code))",
+                level: .warning
+            )
             state.errorMessage = nsError.localizedDescription
             state.update(from: webView)
         }

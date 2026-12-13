@@ -1,28 +1,28 @@
 ---
 title: Encontrar contenido
-source_revision: 316c5c5d81b1ba8cd814d678f48deae613a09ff2
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-27'
+  'on': '2026-11-30'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 514f599496d28353
-  search-tips: 11a94b0fc8efa50c
-  filter-discussions: 8406e110b5b52ecf
-  category-tags: b021794cfa36788c
-  unread-discussions: 128b2d8a143abde3
-  polls-awaiting-your-vote: 037bf208ec166e84
-  bookmarks: 06b79827757caeeb
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
+  filter-discussions: d68e5cb2864afa2c
+  category-tags: b5cd24f91b729c3d
+  unread-discussions: 473dd3edf3cc3674
+  polls-awaiting-your-vote: f01b1b3f4219c4a5
+  bookmarks: d733891b082a2941
 generated:
   introduction: 84dd3270fff74602
-  search: f9ec093a6c0ee664
-  search-tips: 819f3b5bd0c1726f
-  filter-discussions: be5257a6a68fc2f5
-  category-tags: 4c7357ef34cfa62d
-  unread-discussions: ec184519c6679451
-  polls-awaiting-your-vote: 5549051d9303538e
-  bookmarks: 95cdaf56f0b43029
+  search: edc66bce9d15ef8b
+  search-tips: 6ac659d6de589b12
+  filter-discussions: c049b63f2857db68
+  category-tags: 420b8e2686c8d43d
+  unread-discussions: 4c2673ed8bb8eba2
+  polls-awaiting-your-vote: 7b2d6b20a9be8388
+  bookmarks: 5d5c721704df3abc
 title_source: 11acd4c6010fc176
 title_generated: eb1d9071daf168d1
 ---
@@ -37,31 +37,35 @@ Loomio ofrece varias formas de encontrar discusiones y decisiones en tus grupos.
 
 ## Buscar
 
-El botón Buscar de la barra de navegación superior abre la búsqueda global desde cualquier página de Loomio.
-
 ![](search_button.png)
 
-La búsqueda incluye el contenido al que tienes acceso en todos tus grupos y discusiones directas. Puede encontrar títulos y contexto de discusiones, comentarios, encuestas, votos y conclusiones.
-
-Introduce una palabra o frase y pulsa Intro o selecciona el icono de búsqueda. Por ejemplo, buscar **bottle** encuentra contenido de Oatmilk Cooperative que contiene esa palabra.
+Selecciona el icono **Buscar** en la barra de filtros de **Todos los grupos**, de cualquier página de grupo o de la página de perfil de una persona para buscar sin salir de la página. Introduce una palabra o frase, como **bottle**, para ver los resultados resaltados en la lista y selecciona **×** (o pulsa Escape) para cerrar la búsqueda y volver a la lista completa.
 
 ![](search_strategy.png)
+
+La búsqueda se adapta a la página y a los filtros que ya tienes abiertos:
+
+- En **Todos los grupos**, la búsqueda abarca todos los grupos y discusiones directas a los que tienes acceso (o solo los hilos **Directos** cuando ese filtro está activo).
+- En la página de un grupo, la búsqueda abarca ese grupo y respeta tu selección de **Subgrupos**.
+- En la página de perfil de una persona, la búsqueda abarca la actividad, los hilos o las encuestas visibles de esa persona y respeta el grupo seleccionado.
+
+La búsqueda desde **Hilos** o **Actividad** encuentra títulos de discusiones, contexto, comentarios, encuestas, votos y conclusiones. La búsqueda desde **Sondeos** encuentra encuestas.
 
 <!-- translation-section: search-tips -->
 
 ### Consejos de búsqueda
 
-- Empieza con una o dos palabras distintivas del título o del contenido que recuerdes.
+- Empieza con una o dos palabras específicas del título o del contenido.
 - La búsqueda encuentra coincidencias con el principio de una palabra, por lo que una palabra parcial como **bott** puede coincidir con **bottle**.
-- La búsqueda compensa los errores ortográficos cuando hay muy pocos resultados para la consulta.
-- Usa los filtros para limitar los resultados a una organización, un subgrupo, una etiqueta o un tipo de contenido, como comentarios o encuestas. Un filtro de etiqueta encuentra aportaciones que llevan explícitamente esa etiqueta y funciona sin una frase de búsqueda.
-- Ordena por **Mejor partido** cuando te importe la relevancia, o por más reciente o más antiguo cuando sepas aproximadamente cuándo se publicó el contenido.
+- La búsqueda compensa los errores ortográficos leves cuando una consulta devuelve pocos resultados.
+- Combina la búsqueda con los filtros **Subgrupos**, **Directos** o **Etiquetas** que ya están en la barra de filtros, o usa el menú de tipos de contenido (**Todo el contenido**, **Hilos**, **Comentarios**, **Sondeos**, **Votos**, **Conclusiones**) que aparece durante la búsqueda.
+- Los resultados se ordenan por **Más recientes** de forma predeterminada. Usa el menú de ordenación al final de los resultados para cambiar a **Mejor partido** o **Más antiguos**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Filtrar discusiones
 
-Usa los controles junto a Buscar para filtrar las discusiones por su estado abierto o cerrado o por etiqueta de categoría. Combinar un término de búsqueda con un filtro puede reducir rápidamente una lista larga de discusiones.
+En la página **Hilos** de un grupo, puedes filtrar los hilos por estado de bloqueo, actividad no leída, etiqueta de categoría o subgrupo (eligiendo **Solo este grupo**, **Mis subgrupos** o **Todos los subgrupos**). En **Todos los grupos**, también puedes filtrar por **No leído**, **Directos** y etiqueta de categoría, o usar **Buscar** para reducir la lista.
 
 <!-- translation-section: category-tags -->
 
@@ -71,22 +75,24 @@ Las etiquetas agrupan discusiones, encuestas, conclusiones y comentarios relacio
 
 ![](tags.png)
 
-Selecciona una etiqueta en la pestaña **Discusiones** para mostrar hilos que contengan una aportación coincidente. Dentro de un hilo, selecciona una etiqueta en la barra lateral para encontrar aportaciones coincidentes junto con el contexto al que pertenecen. Los autores pueden etiquetar sus propias aportaciones. Los admins del grupo, los admins del hilo y las personas con permiso para editar el contexto de la discusión pueden etiquetar cualquier aportación. Consulta [Etiquetas de categoría](/en/user_manual/discussions/tags) para conocer los detalles de configuración y permisos.
+Selecciona una etiqueta en **Hilos**, **Sondeos** o **Tareas** para mostrar los elementos con esa etiqueta. Dentro de una discusión, selecciona una etiqueta en la barra lateral para ver los comentarios, encuestas o conclusiones coincidentes junto con los elementos a los que responden.
+
+Los autores pueden etiquetar sus propias publicaciones. Los admins del grupo, los admins del hilo y cualquier persona que pueda editar el contexto de la discusión pueden etiquetar cualquier elemento. Consulta [Etiquetas de categoría](/en/user_manual/discussions/tags) para conocer la configuración y los permisos.
 
 <!-- translation-section: unread-discussions -->
 
 ## Discusiones no leídas
 
-Selecciona **Discusiones no leídas** en la barra lateral para ver las discusiones con actividad que no has leído. Dentro de una discusión, la cronología te ayuda a ir a los elementos no leídos y a los eventos importantes.
+Selecciona **No leído** en **Todos los grupos** o en la página **Hilos** de un grupo (o selecciona el número de elementos no leídos en la tarjeta **Hilos**) para ver los hilos con actividad nueva en las últimas seis semanas. Dentro de una discusión, usa la cronología para ir a los elementos no leídos y a los eventos importantes.
 
 <!-- translation-section: polls-awaiting-your-vote -->
 
 ## Encuestas pendientes de tu voto
 
-Selecciona **Sondeos para votar** en la barra lateral para ver las encuestas activas a las que te han invitado y en las que aún no has votado. También puedes abrir la pestaña **Sondeos** de un grupo para ver sus encuestas activas y cerradas.
+Abre **Sondeos** en **Todos los grupos** (o selecciona el número de votos en la tarjeta **Sondeos**) para ver las encuestas abiertas a las que te han invitado y en las que aún no has votado. También puedes filtrar por **Se necesita votar**, **Abierto**, **Cerrado**, tipo de encuesta o etiqueta en **Todos los grupos** o en la página de cualquier grupo.
 
 <!-- translation-section: bookmarks -->
 
 ## Marcadores
 
-Añade a tus marcadores una discusión, un comentario, una encuesta, un voto o una conclusión cuando quieras volver a consultarlos. Abre **Marcadores** desde tu menú de usuario para ver todo lo que has guardado. Consulta [Marcadores](/en/user_manual/users/bookmarks) para obtener más información.
+Añade a tus marcadores una discusión, un comentario, una encuesta, un voto o una conclusión cuando quieras volver a consultarlos. Abre **Marcadores** en **Todos los grupos** para ver todo lo que has guardado, o abre **Marcadores** en la página de un grupo para ver los marcadores de ese grupo. Consulta [Marcadores](/en/user_manual/users/bookmarks) para obtener más información.

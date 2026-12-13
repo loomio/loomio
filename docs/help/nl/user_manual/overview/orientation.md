@@ -1,26 +1,30 @@
 ---
 title: Snel overzicht
-source_revision: 924e704b41670a012a16528cf88edf90f8d6b572
-source_file: docs/en/user_manual/overview/orientation.md
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-01'
+  'on': '2026-11-29'
 sections:
-  introduction: bc1003860d699a8a
-  group-page: 1592d5e9a232df4e
-  tabs: add2af878c6f9279
-  sidebar: 89d50018647bdb7c
-  user-settings: f28c7bdfc7562d01
-  notifications: 54d12e26d4e87f79
+  introduction: ecd0fe0598db0af5
+  group-page: b351d5f2c21b5300
+  tabs: 86954790e9ef59f7
+  sidebar: c6de16f7a7779148
+  user-settings: d6f843d0d3edbbd6
+  notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
+  mobile-navigation: 2be6c40d260c3dd1
+  all-groups: d71bbbd8a059f5db
 generated:
-  introduction: 37661474614d0302
-  group-page: 4456025528178efb
-  tabs: 03a2721f0efed789
-  sidebar: 84cd9d0c04f1c20b
-  user-settings: 72c322120115e1fa
-  notifications: b4c829211d43c9dd
+  introduction: 2bb02e1206d5ce89
+  group-page: f34d828735c41825
+  tabs: 6f63a42d3cea9735
+  sidebar: 1dab8cd2a3440b1a
+  user-settings: 9a7dfdcc5ce7cb93
+  notifications: 2a4d6b34c90778a7
   what-to-do-next: 9ad93f652345617a
+  mobile-navigation: 273ebdde5ee76ed6
+  all-groups: fae3023b49c056aa
 title_source: c41a33370cd580dd
 title_generated: '057569e85df4c620'
 ---
@@ -29,61 +33,75 @@ title_generated: '057569e85df4c620'
 
 # Snel overzicht
 
-Deze pagina introduceert de belangrijkste onderdelen van de Loomio-interface en laat zien waar je het werk vindt waarbij je betrokken bent.
+Deze pagina introduceert de belangrijkste onderdelen van Loomio en laat zien waar je jouw werk vindt.
 
 <!-- translation-section: group-page -->
 
 ## Groepspagina
 
-De startpagina van jouw groep introduceert de groep en geeft toegang tot het werk van de groep.
+De startpagina van jouw groep beschrijft de groep en bevat links naar het werk van de groep.
 
 ![](group_example.png)
 
 <!-- translation-section: tabs -->
 
-### Tabbladen
+### Onderdelen
 
-De tabbladen onder de groepsbeschrijving geven toegang tot:
+De navigatiekaarten onder de groepsbeschrijving tonen:
 
-**Discussies** - De discussiethreads van de groep en recente activiteit.
-
-**Peilingen** - Een lijst met actieve peilingen in jouw groep.
-
-**Leden** - De mensen die tot de groep behoren.
-
-**Bestanden** - Documenten en andere bestanden die op verschillende plekken in de groep zijn toegevoegd. Dit tabblad verzamelt bestanden uit de context van discussies, reacties, voorstellen en peilingen, zodat je een document kunt vinden zonder te hoeven onthouden waar het is toegevoegd.
+- **Threads**: De discussiethreads van de groep en recente of ongelezen activiteit.
+- **Peilingen**: Open en gesloten peilingen in de groep, waaronder peilingen die op jouw stem wachten.
+- **Leden**: De mensen die tot de groep behoren, met een snelkoppeling om nieuwe leden uit te nodigen.
+- **Bestanden**: Bestanden die op verschillende plekken in de groep zijn toegevoegd aan discussies, reacties, voorstellen en peilingen, zodat je een document kunt vinden zonder te hoeven onthouden waar het is gedeeld.
+- **Taken**: Open en voltooide taken in de groep, met filters voor status, vervaldatum, toegewezen persoon en labels.
+- **Bladwijzers**: Discussies, reacties, peilingen, stemmen en conclusies waarvoor je in de groep een bladwijzer hebt gemaakt.
+- **Instellingen**: Groepsbeheer, lidmaatschapsopties, meldingsinstellingen, integraties en gegevensexport.
 
 Zie [Inhoud vinden](/en/user_manual/overview/finding-content) voor hulp bij zoeken, filters, labels, bladwijzers en ongelezen discussies.
+
+<!-- translation-section: all-groups -->
+
+## Alle groepen
+
+Selecteer **Alle groepen** in de zijbalk om je werk te zien in alle groepen waartoe je behoort. Deze pagina gebruikt dezelfde navigatiekaarten als een groepspagina, met **Threads** (waaronder ongelezen en directe threads), **Peilingen**, **Mensen** (een doorzoekbaar overzicht van mensen met wie je groepen deelt, waarin je ziet wie onlangs online was), **Bestanden**, **Taken** en **Bladwijzers**.
+
+![](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
 ## Zijbalk
 
-Open de zijbalk met de menuknop (**☰**) linksboven.
+Open de zijbalk met de menuknop (**☰**) linksboven op een computer, of in de onderste navigatiebalk op een mobiel apparaat.
 
 ![](sidebar.png)
 
-Gebruik de zijbalk om je dashboard, peilingen die op jouw stem wachten, ongelezen en directe discussies, taken en groepen te openen. De zijbalk bevat ook links naar de gebruikershandleiding en ondersteuning.
+Gebruik de zijbalk om te wisselen tussen **Alle groepen**, je groepen en subgroepen, en om een nieuwe groep of subgroep te starten. Als de zijbalk gesloten is, selecteer je de groepsnaam (of **Alle groepen**) bovenaan de pagina om van groep te wisselen of een nieuwe groep te starten. De zijbalk bevat ook links naar de gebruikershandleiding en ondersteuning.
 
 <!-- translation-section: user-settings -->
 
 ### Gebruikersinstellingen
 
-Selecteer je naam in de zijbalk om je gebruikersmenu te openen.
+Selecteer je naam in de zijbalk om **Gebruikersinstellingen** te openen.
 
 ![](user_settings_sidebar.png)
 
-Gebruik dit menu om je profiel te bewerken, meldingsinstellingen te wijzigen, een thema te kiezen, accountinstellingen te beheren en uit te loggen.
+Via Gebruikersinstellingen kun je je profiel bewerken, meldingsinstellingen wijzigen, een thema kiezen (Licht, Donker of OS), je wachtwoord, passkeys en API-toegang beheren, accounts samenvoegen, uitloggen of je account deactiveren en verwijderen.
 
 <!-- translation-section: notifications -->
 
 ## Meldingen
 
-De belknop rechtsboven opent je meldingen in de app. Er verschijnt een badge als je meldingen hebt die je nog niet hebt bekeken.
+Selecteer het belpictogram rechtsboven op een computer, of in de onderste navigatiebalk op een mobiel apparaat, om je meldingen in de app te openen. Een badge geeft aan wanneer je ongelezen meldingen hebt.
 
 ![](../users/email_settings/in_app_notifications.png)
 
 Zie [Meldingen](/en/user_manual/users/email_settings) voor informatie over meldingen in de app, e-mailvoorkeuren en meldingsinstellingen voor groepen en discussies.
+
+<!-- translation-section: mobile-navigation -->
+
+## Mobiele navigatie
+
+Op een mobiel apparaat opent de onderste navigatiebalk de zijbalk, **Alle groepen** en de meldingen. Binnen een discussie opent het threadmenu de inhoudsopgave en acties voor de thread.
 
 <!-- translation-section: what-to-do-next -->
 

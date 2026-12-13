@@ -10,14 +10,14 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
+ActiveRecord::Schema[8.2].define(version: 2026_12_13_000001) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
-  enable_extension "pg_catalog.plpgsql"
   enable_extension "pg_stat_statements"
   enable_extension "pg_trgm"
   enable_extension "pgcrypto"
+  enable_extension "plpgsql"
 
   create_table "account_completion_proofs", force: :cascade do |t|
     t.datetime "created_at", null: false
@@ -42,13 +42,11 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
 
   create_table "active_storage_attachments", force: :cascade do |t|
     t.bigint "blob_id", null: false
-    t.datetime "created_at", precision: nil, null: false
-    t.integer "group_id"
+    t.datetime "created_at", null: false
     t.string "name", null: false
     t.bigint "record_id", null: false
     t.string "record_type", null: false
     t.index ["blob_id"], name: "index_active_storage_attachments_on_blob_id"
-    t.index ["group_id"], name: "index_active_storage_attachments_on_group_id"
     t.index ["record_type", "record_id", "name", "blob_id"], name: "index_active_storage_attachments_uniqueness", unique: true
   end
 
@@ -56,7 +54,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.bigint "byte_size", null: false
     t.string "checksum"
     t.string "content_type"
-    t.datetime "created_at", precision: nil, null: false
+    t.datetime "created_at", null: false
     t.string "filename", null: false
     t.string "key", null: false
     t.text "metadata"
@@ -115,16 +113,16 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   end
 
   create_table "calendar_invitations", force: :cascade do |t|
-    t.datetime "created_at", null: false
-    t.datetime "delivered_at"
-    t.integer "delivered_sequence"
-    t.string "email", null: false
     t.bigint "poll_id", null: false
-    t.datetime "response_dtstamp"
-    t.integer "response_sequence"
-    t.string "token", null: false
-    t.datetime "updated_at", null: false
     t.bigint "user_id", null: false
+    t.string "email", null: false
+    t.string "token", null: false
+    t.integer "delivered_sequence"
+    t.datetime "delivered_at"
+    t.integer "response_sequence"
+    t.datetime "response_dtstamp"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
     t.index ["poll_id", "user_id"], name: "index_calendar_invitations_on_poll_id_and_user_id", unique: true
     t.index ["poll_id"], name: "index_calendar_invitations_on_poll_id"
     t.index ["token"], name: "index_calendar_invitations_on_token", unique: true
@@ -132,9 +130,9 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   end
 
   create_table "calendar_subscriptions", force: :cascade do |t|
-    t.datetime "created_at", null: false
     t.bigint "membership_id", null: false
     t.string "token", null: false
+    t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.index ["membership_id"], name: "index_calendar_subscriptions_on_membership_id", unique: true
     t.index ["token"], name: "index_calendar_subscriptions_on_token", unique: true
@@ -161,14 +159,14 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.text "body", default: ""
     t.string "body_format", limit: 10, default: "md", null: false
     t.string "content_locale"
-    t.datetime "created_at", precision: nil
-    t.datetime "discarded_at", precision: nil
+    t.datetime "created_at"
+    t.datetime "discarded_at"
     t.integer "discarded_by"
-    t.datetime "edited_at", precision: nil
+    t.datetime "edited_at"
     t.jsonb "link_previews", default: [], null: false
     t.integer "parent_id"
     t.string "parent_type", null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.integer "user_id", default: 0
     t.integer "versions_count", default: 0
     t.index ["created_at"], name: "index_comments_on_created_at"
@@ -179,9 +177,9 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
 
   create_table "discussion_templates", force: :cascade do |t|
     t.boolean "allow_comments", default: true, null: false
+    t.boolean "allow_concurrent_polls", default: true, null: false
     t.boolean "allow_reactions", default: true, null: false
     t.jsonb "attachments", default: [], null: false
-    t.boolean "attachments_admin_only", default: false, null: false
     t.integer "author_id"
     t.integer "comment_length_max"
     t.string "content_locale"
@@ -192,14 +190,13 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.datetime "discarded_at"
     t.integer "discarded_by"
     t.integer "group_id"
-    t.datetime "hidden_at", precision: nil
+    t.datetime "hidden_at"
     t.integer "hider_id"
     t.string "key"
     t.jsonb "link_previews", default: [], null: false
     t.integer "max_depth", default: 3, null: false
     t.boolean "newest_first", default: false, null: false
     t.jsonb "poll_template_keys_or_ids", default: [], null: false
-    t.boolean "polls_one_at_a_time", default: false, null: false
     t.integer "position"
     t.string "process_introduction"
     t.string "process_introduction_format", default: "html", null: false
@@ -212,6 +209,8 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.string "title"
     t.string "title_placeholder"
     t.datetime "updated_at", null: false
+    t.boolean "attachments_admin_only", default: false, null: false
+    t.boolean "polls_one_at_a_time", default: false
     t.index ["author_id"], name: "index_discussion_templates_on_author_id"
     t.index ["discarded_at"], name: "index_discussion_templates_on_discarded_at"
     t.index ["discarded_by"], name: "index_discussion_templates_on_discarded_by"
@@ -223,10 +222,10 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.jsonb "attachments", default: [], null: false
     t.integer "author_id"
     t.string "content_locale"
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.text "description"
     t.string "description_format", limit: 10, default: "md", null: false
-    t.datetime "discarded_at", precision: nil
+    t.datetime "discarded_at"
     t.integer "discarded_by"
     t.integer "discussion_template_id"
     t.string "discussion_template_key"
@@ -237,8 +236,9 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.boolean "template", default: false, null: false
     t.string "title", limit: 255
     t.integer "topic_id"
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.integer "versions_count", default: 0
+    t.datetime "context_changed_at"
     t.index ["author_id"], name: "index_discussions_on_author_id"
     t.index ["created_at"], name: "index_discussions_on_created_at"
     t.index ["discarded_at"], name: "index_discussions_on_discarded_at", where: "(discarded_at IS NULL)"
@@ -272,6 +272,23 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.citext "handle", null: false
   end
 
+  create_table "group_external_calendars", force: :cascade do |t|
+    t.bigint "group_id", null: false
+    t.bigint "creator_id"
+    t.string "name", null: false
+    t.text "url", null: false
+    t.string "color", default: "teal", null: false
+    t.string "etag"
+    t.string "last_modified"
+    t.datetime "last_synced_at"
+    t.string "last_error"
+    t.jsonb "cached_events", default: [], null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["creator_id"], name: "index_group_external_calendars_on_creator_id"
+    t.index ["group_id"], name: "index_group_external_calendars_on_group_id"
+  end
+
   create_table "group_follows", force: :cascade do |t|
     t.datetime "created_at", null: false
     t.bigint "group_id", null: false
@@ -301,11 +318,11 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.string "city"
     t.string "content_locale"
     t.string "country"
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.integer "creator_id"
     t.text "description"
     t.string "description_format", limit: 10, default: "md", null: false
-    t.datetime "discarded_at", precision: nil
+    t.datetime "discarded_at"
     t.integer "discarded_by"
     t.string "discussion_privacy_options", default: "private_only", null: false
     t.integer "discussions_count", default: 0, null: false
@@ -344,12 +361,17 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.integer "subscription_id"
     t.integer "theme_id"
     t.string "token"
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
+    t.virtual "is_root", type: :boolean, as: "(parent_id IS NULL)", stored: true
+    t.virtual "parent_is_root", type: :boolean, as: "\nCASE\n    WHEN (parent_id IS NOT NULL) THEN true\n    ELSE NULL::boolean\nEND", stored: true
+    t.boolean "calendar_enabled", default: false, null: false
+    t.boolean "tasks_enabled", default: true, null: false
     t.index ["created_at"], name: "index_groups_on_created_at"
     t.index ["creator_id"], name: "index_groups_on_creator_id"
     t.index ["discarded_at"], name: "index_groups_on_discarded_at", where: "(discarded_at IS NULL)"
     t.index ["full_name"], name: "index_groups_on_full_name"
     t.index ["handle"], name: "index_groups_on_handle", unique: true
+    t.index ["id", "is_root"], name: "index_groups_on_id_and_is_root", unique: true
     t.index ["key"], name: "index_groups_on_key", unique: true
     t.index ["name"], name: "index_groups_on_name"
     t.index ["parent_id"], name: "index_groups_on_parent_id"
@@ -363,14 +385,14 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
 
   create_table "login_tokens", id: :serial, force: :cascade do |t|
     t.integer "code", null: false
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.integer "failed_attempts", default: 0, null: false
     t.boolean "is_reactivation", default: false, null: false
     t.string "redirect"
     t.string "token"
-    t.datetime "updated_at", precision: nil
-    t.boolean "used", default: false, null: false
+    t.datetime "updated_at"
     t.integer "user_id"
+    t.datetime "used_at"
     t.index ["token"], name: "index_login_tokens_on_token"
   end
 
@@ -388,7 +410,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
 
   create_table "membership_requests", id: :serial, force: :cascade do |t|
     t.datetime "approved_at"
-    t.datetime "created_at", precision: nil, null: false
+    t.datetime "created_at", null: false
     t.text "decline_reason"
     t.datetime "declined_at"
     t.string "email", limit: 255
@@ -397,25 +419,25 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.string "name", limit: 255
     t.integer "requestor_id"
     t.integer "responder_id"
-    t.datetime "updated_at", precision: nil, null: false
+    t.datetime "updated_at", null: false
     t.index ["group_id"], name: "index_membership_requests_on_group_id"
     t.index ["requestor_id"], name: "index_membership_requests_on_requestor_id"
     t.index ["responder_id"], name: "index_membership_requests_on_responder_id"
   end
 
   create_table "memberships", id: :serial, force: :cascade do |t|
-    t.datetime "accepted_at", precision: nil
+    t.datetime "accepted_at"
     t.boolean "admin", default: false, null: false
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.boolean "delegate", default: false, null: false
     t.jsonb "experiences", default: {}, null: false
     t.integer "group_id", null: false
     t.integer "inviter_id"
-    t.datetime "revoked_at", precision: nil
+    t.datetime "revoked_at"
     t.integer "revoker_id"
     t.string "title"
     t.string "token"
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.integer "user_id", null: false
     t.integer "volume_email", default: 2, null: false
     t.integer "volume_push", default: 2, null: false
@@ -543,6 +565,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.jsonb "translation_values", default: {}, null: false
     t.datetime "updated_at", null: false
     t.datetime "viewed_at"
+    t.index ["delivered_at", "id"], name: "index_notification_deliveries_on_email_send_cursor", where: "(((channel)::text = 'email'::text) AND (delivered_at IS NOT NULL))"
     t.index ["email_message_id"], name: "index_notification_deliveries_on_email_message_id", unique: true
     t.index ["notification_id", "channel", "recipient_type", "recipient_id"], name: "index_notification_deliveries_on_identity", unique: true
     t.index ["notification_id"], name: "index_notification_deliveries_on_notification_id"
@@ -586,14 +609,14 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
 
   create_table "omniauth_identities", id: :serial, force: :cascade do |t|
     t.string "access_token", default: ""
-    t.datetime "created_at", precision: nil, null: false
+    t.datetime "created_at", null: false
     t.jsonb "custom_fields", default: {}, null: false
     t.string "email", limit: 255
     t.string "identity_type", limit: 255
     t.string "logo"
     t.string "name", limit: 255
     t.string "uid", limit: 255
-    t.datetime "updated_at", precision: nil, null: false
+    t.datetime "updated_at", null: false
     t.integer "user_id"
     t.index ["email"], name: "index_personas_on_email"
     t.index ["identity_type", "uid"], name: "index_omniauth_identities_on_identity_type_and_uid", unique: true
@@ -604,7 +627,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.jsonb "attachments", default: [], null: false
     t.integer "author_id", null: false
     t.string "content_locale"
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.jsonb "custom_fields", default: {}, null: false
     t.boolean "latest", default: true, null: false
     t.jsonb "link_previews", default: [], null: false
@@ -613,7 +636,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.date "review_on"
     t.text "statement", null: false
     t.string "statement_format", limit: 10, default: "md", null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.integer "versions_count", default: 0, null: false
     t.index ["author_id"], name: "index_outcomes_on_author_id"
     t.index ["created_at"], name: "index_outcomes_on_created_at"
@@ -698,22 +721,22 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   end
 
   create_table "poll_options", id: :serial, force: :cascade do |t|
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.string "icon"
     t.string "meaning"
     t.string "name", null: false
     t.integer "poll_id", null: false
     t.integer "priority", default: 0, null: false
     t.string "prompt"
-    t.jsonb "scores_by_voter", default: {}, null: false
+    t.jsonb "vote_counts_by_score", default: {}, null: false
     t.string "test_against"
     t.string "test_operator"
     t.integer "test_percent"
     t.decimal "total_score", precision: 30, scale: 3, default: "0.0", null: false
     t.bigint "unweighted_score", default: 0, null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.integer "vote_count", default: 0, null: false
-    t.jsonb "vote_counts_by_score", default: {}, null: false
+    t.jsonb "scores_by_voter", default: {}, null: false
     t.decimal "vote_weight", precision: 30, scale: 3, default: "0.0", null: false
     t.index ["poll_id"], name: "index_poll_options_on_poll_id"
   end
@@ -723,12 +746,9 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.boolean "allow_comments", default: true, null: false
     t.boolean "allow_reactions", default: true, null: false
     t.boolean "anonymous", default: false, null: false
-    t.boolean "attachments_admin_only", default: false, null: false
     t.integer "author_id", null: false
     t.boolean "can_respond_maybe", default: true, null: false
     t.string "chart_type"
-    t.integer "choice_count_max"
-    t.integer "choice_count_min"
     t.integer "comment_length_max"
     t.string "content_locale"
     t.datetime "created_at", null: false
@@ -737,6 +757,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.string "details_format", limit: 10, default: "md", null: false
     t.datetime "discarded_at"
     t.integer "discarded_by"
+    t.integer "points_per_voter"
     t.integer "group_id", null: false
     t.datetime "hidden_at"
     t.integer "hide_results", default: 0, null: false
@@ -744,13 +765,16 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.string "key"
     t.boolean "limit_reason_length", default: true, null: false
     t.jsonb "link_previews", default: [], null: false
+    t.integer "score_max"
+    t.integer "choice_count_max"
     t.integer "meeting_duration"
+    t.integer "score_min"
+    t.integer "choice_count_min"
     t.integer "notify_on_closing_soon", default: 0, null: false
     t.boolean "notify_on_open", default: true, null: false
     t.integer "outcome_review_due_in_days"
     t.string "outcome_statement"
     t.string "outcome_statement_format", default: "html", null: false
-    t.integer "points_per_voter"
     t.string "poll_option_name_format", default: "plain", null: false
     t.jsonb "poll_options", default: [], null: false
     t.string "poll_type", null: false
@@ -762,8 +786,6 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.boolean "public", default: false, null: false
     t.integer "quorum_pct"
     t.string "reason_prompt"
-    t.integer "score_max"
-    t.integer "score_min"
     t.boolean "show_none_of_the_above", default: false, null: false
     t.boolean "shuffle_options", default: false, null: false
     t.boolean "specified_voters_only", default: false, null: false
@@ -776,6 +798,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.string "title_placeholder"
     t.datetime "updated_at", null: false
     t.boolean "weighted_voting", default: false, null: false
+    t.boolean "attachments_admin_only", default: false, null: false
     t.index ["discarded_at"], name: "index_poll_templates_on_discarded_at"
     t.index ["discarded_by"], name: "index_poll_templates_on_discarded_by"
     t.index ["hidden_at"], name: "index_poll_templates_on_hidden_at"
@@ -787,35 +810,31 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.boolean "anonymous", default: false, null: false
     t.jsonb "attachments", default: [], null: false
     t.integer "author_id", null: false
-    t.integer "calendar_sequence", default: 0, null: false
-    t.string "calendar_uid"
     t.string "chart_type"
-    t.integer "choice_count_max"
-    t.integer "choice_count_min"
-    t.datetime "closed_at", precision: nil
-    t.datetime "closing_at", precision: nil
+    t.datetime "closed_at"
+    t.datetime "closing_at"
     t.string "content_locale"
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.jsonb "custom_fields", default: {}, null: false
     t.integer "default_duration_in_days"
     t.text "details"
     t.string "details_format", limit: 10, default: "md", null: false
-    t.datetime "discarded_at", precision: nil
+    t.datetime "discarded_at"
     t.integer "discarded_by"
-    t.boolean "event_all_day", default: false, null: false
-    t.datetime "event_cancelled_at"
-    t.datetime "event_ends_at"
-    t.text "event_location"
-    t.datetime "event_starts_at"
+    t.integer "points_per_voter"
     t.integer "hide_results", default: 0, null: false
     t.string "key", null: false
     t.boolean "limit_reason_length", default: true, null: false
     t.jsonb "link_previews", default: [], null: false
+    t.integer "score_max"
+    t.integer "choice_count_max"
+    t.integer "score_min"
+    t.integer "choice_count_min"
+    t.integer "vote_count_none_of_the_above", default: 0, null: false
     t.integer "notify_on_closing_soon", default: 0, null: false
     t.boolean "notify_on_open", default: true, null: false
     t.datetime "opened_at"
     t.datetime "opening_at"
-    t.integer "points_per_voter"
     t.string "poll_option_name_format"
     t.integer "poll_template_id"
     t.string "poll_template_key"
@@ -825,13 +844,10 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.string "process_url"
     t.integer "quorum_pct"
     t.string "reason_prompt"
-    t.integer "score_max"
-    t.integer "score_min"
-    t.jsonb "scores_by_option", default: [], null: false
     t.boolean "show_none_of_the_above", default: false, null: false
     t.boolean "shuffle_options", default: false, null: false
-    t.bigint "source_outcome_id"
     t.boolean "specified_voters_only", default: false, null: false
+    t.jsonb "scores_by_option", default: [], null: false
     t.integer "stance_reason_required", default: 1, null: false
     t.string "stv_method"
     t.string "stv_quota"
@@ -840,12 +856,19 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.boolean "template", default: false, null: false
     t.string "title", null: false
     t.integer "topic_id"
-    t.datetime "updated_at", precision: nil
+    t.integer "vote_count_uncast", default: 0, null: false
+    t.datetime "updated_at"
     t.integer "versions_count", default: 0
     t.integer "vote_count_eligible", default: 0, null: false
-    t.integer "vote_count_none_of_the_above", default: 0, null: false
-    t.integer "vote_count_uncast", default: 0, null: false
     t.boolean "weighted_voting", default: false, null: false
+    t.datetime "event_starts_at"
+    t.datetime "event_ends_at"
+    t.boolean "event_all_day", default: false, null: false
+    t.text "event_location"
+    t.datetime "event_cancelled_at"
+    t.string "calendar_uid"
+    t.integer "calendar_sequence", default: 0, null: false
+    t.bigint "source_outcome_id"
     t.index ["author_id"], name: "index_polls_on_author_id"
     t.index ["calendar_uid"], name: "index_polls_on_calendar_uid", unique: true
     t.index ["closed_at", "closing_at"], name: "index_polls_on_closed_at_and_closing_at"
@@ -882,11 +905,11 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   end
 
   create_table "reactions", id: :serial, force: :cascade do |t|
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.integer "reactable_id"
     t.string "reactable_type", default: "Comment", null: false
     t.string "reaction", default: "+1", null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.integer "user_id"
     t.index ["created_at"], name: "index_reactions_on_created_at"
     t.index ["reactable_id", "reactable_type"], name: "index_reactions_on_reactable_id_and_reactable_type"
@@ -899,6 +922,8 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.datetime "updated_at", null: false
     t.string "user_agent"
     t.bigint "user_id", null: false
+    t.datetime "revoked_at"
+    t.index ["revoked_at"], name: "index_sessions_on_revoked_at", where: "(revoked_at IS NOT NULL)"
     t.index ["user_id"], name: "index_sessions_on_user_id"
   end
 
@@ -1073,12 +1098,36 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.index ["key"], name: "index_solid_queue_semaphores_on_key", unique: true
   end
 
+  create_table "spam_rule_hits", force: :cascade do |t|
+    t.bigint "spam_rule_id", null: false
+    t.string "action", null: false
+    t.datetime "bucket_at", null: false
+    t.bigint "count", default: 0, null: false
+    t.datetime "last_matched_at", null: false
+    t.index ["bucket_at"], name: "index_spam_rule_hits_on_bucket_at"
+    t.index ["spam_rule_id", "action", "bucket_at"], name: "index_spam_rule_hits_on_spam_rule_id_and_action_and_bucket_at", unique: true
+    t.index ["spam_rule_id"], name: "index_spam_rule_hits_on_spam_rule_id"
+    t.check_constraint "count > 0", name: "spam_rule_hits_positive_count"
+  end
+
+  create_table "spam_rules", force: :cascade do |t|
+    t.string "kind", null: false
+    t.text "pattern", null: false
+    t.text "reason"
+    t.datetime "expires_at"
+    t.datetime "discarded_at"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.check_constraint "kind::text = ANY (ARRAY['ip'::character varying::text, 'email_domain'::character varying::text, 'regex'::character varying::text])", name: "spam_rules_kind"
+    t.check_constraint "length(btrim(pattern)) >= 1 AND length(btrim(pattern)) <= 4096", name: "spam_rules_pattern_length"
+  end
+
   create_table "stance_choices", id: :serial, force: :cascade do |t|
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.integer "poll_option_id", null: false
     t.integer "score", default: 1, null: false
     t.integer "stance_id", null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.index ["poll_option_id"], name: "index_stance_choices_on_poll_option_id"
     t.index ["stance_id", "poll_option_id"], name: "index_stance_choices_on_stance_id_and_poll_option_id", unique: true
     t.index ["stance_id"], name: "index_stance_choices_on_stance_id"
@@ -1087,11 +1136,11 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   add_check_constraint "stance_choices", "score >= 0", name: "stance_choices_score_nonnegative", validate: false
 
   create_table "stances", id: :serial, force: :cascade do |t|
-    t.datetime "accepted_at", precision: nil
+    t.datetime "accepted_at"
     t.jsonb "attachments", default: [], null: false
-    t.datetime "cast_at", precision: nil
+    t.datetime "cast_at"
     t.string "content_locale"
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.integer "inviter_id"
     t.boolean "latest", default: true, null: false
     t.jsonb "link_previews", default: [], null: false
@@ -1103,10 +1152,10 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.string "reason_format", limit: 10, default: "md", null: false
     t.datetime "redacted_at"
     t.integer "redactor_id"
-    t.datetime "revoked_at", precision: nil
+    t.datetime "revoked_at"
     t.integer "revoker_id"
     t.string "token"
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.integer "versions_count", default: 0
     t.decimal "weight", precision: 12, scale: 3, default: "1.0", null: false
     t.index ["cast_at", "id"], name: "index_stances_on_cast_at_and_id_for_relay", where: "((cast_at IS NOT NULL) AND (redacted_at IS NULL))"
@@ -1134,17 +1183,16 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   end
 
   create_table "subscriptions", id: :serial, force: :cascade do |t|
-    t.datetime "activated_at", precision: nil
+    t.datetime "activated_at"
     t.boolean "allow_guests", default: true, null: false
-    t.boolean "allow_subgroups", default: true, null: false
     t.string "billing_service_price_point_id"
     t.string "billing_service_product_id"
     t.string "billing_service_subscription_id"
     t.datetime "billing_service_updated_at"
-    t.datetime "canceled_at", precision: nil
+    t.datetime "canceled_at"
     t.integer "chargify_subscription_id"
-    t.datetime "created_at", precision: nil
-    t.datetime "expires_at", precision: nil
+    t.datetime "created_at"
+    t.datetime "expires_at"
     t.jsonb "info"
     t.string "lead_status"
     t.integer "max_members"
@@ -1154,10 +1202,14 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.integer "owner_id"
     t.string "payment_method", default: "none", null: false
     t.string "plan", default: "free"
-    t.datetime "renewed_at", precision: nil
-    t.datetime "renews_at", precision: nil
+    t.datetime "renewed_at"
+    t.datetime "renews_at"
     t.string "state", default: "active", null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
+    t.boolean "allow_email_invitations", default: true, null: false
+    t.datetime "trial_extended_at"
+    t.bigint "billing_service_version"
+    t.integer "max_subgroups"
     t.index ["billing_service_subscription_id"], name: "index_subscriptions_on_billing_service_id", unique: true, where: "(billing_service_subscription_id IS NOT NULL)"
     t.index ["expires_at", "id"], name: "index_subscriptions_on_trial_expiry_for_relay", where: "(((plan)::text = 'trial'::text) AND (expires_at IS NOT NULL))"
     t.index ["owner_id"], name: "index_subscriptions_on_owner_id"
@@ -1165,22 +1217,22 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   end
 
   create_table "taggings", id: :serial, force: :cascade do |t|
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.integer "tag_id", null: false
     t.integer "taggable_id", null: false
     t.string "taggable_type", null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.index ["tag_id"], name: "index_taggings_on_tag_id"
     t.index ["taggable_type", "taggable_id"], name: "index_taggings_on_taggable_type_and_taggable_id"
   end
 
   create_table "tags", id: :serial, force: :cascade do |t|
     t.string "color"
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.integer "group_id", null: false
     t.citext "name", null: false
     t.integer "priority", default: 0, null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.integer "used_group_ids", default: [], null: false, array: true
     t.index ["group_id", "name"], name: "index_tags_on_group_id_and_name", unique: true
     t.index ["group_id"], name: "index_tags_on_group_id"
@@ -1191,22 +1243,20 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   create_table "tasks", force: :cascade do |t|
     t.bigint "author_id", null: false
     t.datetime "created_at", null: false
-    t.datetime "discarded_at", precision: nil
+    t.datetime "discarded_at"
     t.integer "doer_id"
-    t.boolean "done", null: false
-    t.datetime "done_at", precision: nil
+    t.datetime "done_at"
     t.date "due_on"
     t.string "name", null: false
     t.bigint "record_id"
     t.string "record_type"
     t.integer "remind"
-    t.datetime "remind_at", precision: nil
+    t.datetime "remind_at"
     t.integer "uid", null: false
     t.datetime "updated_at", null: false
     t.index ["author_id"], name: "index_tasks_on_author_id"
     t.index ["discarded_at"], name: "index_tasks_on_discarded_at"
     t.index ["doer_id"], name: "index_tasks_on_doer_id"
-    t.index ["done"], name: "index_tasks_on_done"
     t.index ["due_on"], name: "index_tasks_on_due_on"
     t.index ["record_type", "record_id"], name: "index_tasks_on_record_type_and_record_id"
     t.index ["remind_at"], name: "index_tasks_on_remind_at"
@@ -1223,11 +1273,10 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
 
   create_table "topic_items", id: :serial, force: :cascade do |t|
     t.integer "child_count", default: 0, null: false
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.integer "depth", default: 0, null: false
     t.integer "itemable_id", null: false
     t.string "itemable_type", limit: 255, null: false
-    t.integer "itemable_version_id"
     t.string "kind", limit: 255, null: false
     t.integer "parent_id"
     t.boolean "pinned", default: false, null: false
@@ -1235,10 +1284,10 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.integer "position", default: 0, null: false
     t.string "position_key"
     t.integer "sequence_id"
-    t.string "tags", default: [], null: false, array: true
     t.integer "topic_id", null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.integer "user_id"
+    t.string "tags", default: [], null: false, array: true
     t.index ["created_at"], name: "index_topic_items_on_created_at"
     t.index ["id", "topic_id"], name: "index_topic_items_on_id_and_topic_id", unique: true
     t.index ["itemable_id", "kind"], name: "index_topic_items_on_itemable_id_and_kind"
@@ -1261,19 +1310,19 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   end
 
   create_table "topic_readers", id: :serial, force: :cascade do |t|
-    t.datetime "accepted_at", precision: nil
+    t.datetime "accepted_at"
     t.boolean "admin", default: false, null: false
-    t.datetime "created_at", precision: nil
-    t.datetime "dismissed_at", precision: nil
+    t.datetime "created_at"
+    t.datetime "dismissed_at"
     t.boolean "guest", default: false, null: false
     t.integer "inviter_id"
-    t.datetime "last_read_at", precision: nil
+    t.datetime "last_read_at"
     t.string "read_ranges_string"
-    t.datetime "revoked_at", precision: nil
+    t.datetime "revoked_at"
     t.integer "revoker_id"
     t.string "token"
     t.integer "topic_id", null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.integer "user_id", null: false
     t.integer "volume_email", default: 2, null: false
     t.integer "volume_push", default: 2, null: false
@@ -1289,24 +1338,21 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   end
 
   create_table "topics", force: :cascade do |t|
-    t.integer "active_polls_count", default: 0, null: false
     t.boolean "allow_comments", default: true, null: false
+    t.boolean "allow_concurrent_polls", default: true, null: false
     t.boolean "allow_reactions", default: true, null: false
-    t.boolean "attachments_admin_only", default: false, null: false
     t.integer "comment_length_max"
     t.datetime "created_at", null: false
     t.datetime "discarded_at"
     t.integer "discarded_by"
     t.integer "group_id"
-    t.boolean "has_tagged_replies", default: false, null: false
     t.integer "items_count", default: 0, null: false
-    t.datetime "last_activity_at", precision: nil
-    t.datetime "locked_at", precision: nil
+    t.datetime "last_activity_at"
+    t.datetime "locked_at"
     t.integer "locker_id"
     t.integer "max_depth", default: 3, null: false
     t.boolean "newest_first", default: false, null: false
-    t.datetime "pinned_at", precision: nil
-    t.boolean "polls_one_at_a_time", default: false, null: false
+    t.datetime "pinned_at"
     t.boolean "private", default: true, null: false
     t.string "ranges_string"
     t.integer "seen_by_count", default: 0, null: false
@@ -1314,6 +1360,9 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.integer "topicable_id", null: false
     t.string "topicable_type", null: false
     t.datetime "updated_at", null: false
+    t.boolean "has_tagged_replies", default: false, null: false
+    t.boolean "attachments_admin_only", default: false, null: false
+    t.boolean "polls_one_at_a_time", default: false
     t.index ["discarded_at"], name: "index_topics_on_discarded_at_null", where: "(discarded_at IS NULL)"
     t.index ["discarded_by"], name: "index_topics_on_discarded_by"
     t.index ["group_id", "last_activity_at"], name: "index_topics_on_group_last_activity_inbox", order: { last_activity_at: :desc }, where: "(discarded_at IS NULL)"
@@ -1326,14 +1375,24 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   end
 
   create_table "translations", id: :serial, force: :cascade do |t|
-    t.datetime "created_at", precision: nil, null: false
+    t.datetime "created_at", null: false
     t.hstore "fields"
     t.string "language", limit: 255
     t.integer "translatable_id"
     t.string "translatable_type", limit: 255
-    t.datetime "updated_at", precision: nil, null: false
+    t.datetime "updated_at", null: false
     t.index ["language"], name: "index_translations_on_language"
     t.index ["translatable_type", "translatable_id"], name: "index_translations_on_translatable_type_and_translatable_id"
+  end
+
+  create_table "trial_invitation_recipients", force: :cascade do |t|
+    t.inet "ip_address", null: false
+    t.integer "actor_id", null: false
+    t.integer "recipient_id", null: false
+    t.datetime "invited_at", null: false
+    t.index ["invited_at"], name: "index_trial_invitation_recipients_on_invited_at"
+    t.index ["ip_address", "actor_id", "recipient_id"], name: "index_trial_invitation_recipients_identity", unique: true
+    t.index ["ip_address", "invited_at"], name: "index_trial_invitation_recipients_on_ip_address_and_invited_at"
   end
 
   create_table "users", id: :serial, force: :cascade do |t|
@@ -1347,11 +1406,11 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.string "city"
     t.string "content_locale"
     t.string "country"
-    t.datetime "created_at", precision: nil
-    t.datetime "current_sign_in_at", precision: nil
+    t.datetime "created_at"
+    t.datetime "current_sign_in_at"
     t.inet "current_sign_in_ip"
     t.string "date_time_pref"
-    t.datetime "deactivated_at", precision: nil
+    t.datetime "deactivated_at"
     t.integer "deactivator_id"
     t.string "detected_locale", limit: 255
     t.citext "email"
@@ -1364,13 +1423,13 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.integer "failed_attempts", default: 0, null: false
     t.boolean "is_admin", default: false
     t.string "key", limit: 255
-    t.datetime "last_seen_at", precision: nil
-    t.datetime "last_sign_in_at", precision: nil
+    t.datetime "last_seen_at"
+    t.datetime "last_sign_in_at"
     t.inet "last_sign_in_ip"
-    t.datetime "legal_accepted_at", precision: nil
+    t.datetime "legal_accepted_at"
     t.jsonb "link_previews", default: [], null: false
     t.string "location", default: "", null: false
-    t.datetime "locked_at", precision: nil
+    t.datetime "locked_at"
     t.integer "memberships_count", default: 0, null: false
     t.string "name", limit: 255
     t.string "password_digest", limit: 128, default: ""
@@ -1382,12 +1441,13 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
     t.integer "sign_in_count", default: 0
     t.string "time_zone", limit: 255
     t.string "unsubscribe_token", limit: 255, null: false
-    t.datetime "updated_at", precision: nil
+    t.datetime "updated_at"
     t.string "username", limit: 255
     t.integer "volume_email_default", default: 2, null: false
     t.integer "volume_push_default", default: 2, null: false
     t.string "webauthn_id"
     t.index ["api_key"], name: "index_users_on_api_key"
+    t.index ["created_at", "id"], name: "index_users_on_created_at_and_id_for_abuse_review"
     t.index ["deactivator_id"], name: "index_users_on_deactivator_id"
     t.index ["email"], name: "index_users_on_email", unique: true
     t.index ["email_verified"], name: "index_users_on_email_verified"
@@ -1400,7 +1460,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   end
 
   create_table "versions", id: :serial, force: :cascade do |t|
-    t.datetime "created_at", precision: nil
+    t.datetime "created_at"
     t.string "event", limit: 255, null: false
     t.integer "item_id", null: false
     t.string "item_type", limit: 255, null: false
@@ -1424,10 +1484,13 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   add_foreign_key "discussions", "topics", deferrable: :deferred
   add_foreign_key "email_suppressions", "notification_delivery_events", on_delete: :nullify
   add_foreign_key "email_suppressions", "users", column: "cleared_by_id", on_delete: :nullify
+  add_foreign_key "group_external_calendars", "groups", on_delete: :cascade
+  add_foreign_key "group_external_calendars", "users", column: "creator_id", on_delete: :nullify
   add_foreign_key "group_follows", "groups", on_delete: :cascade
   add_foreign_key "group_follows", "users", on_delete: :cascade
   add_foreign_key "group_handle_redirects", "groups"
   add_foreign_key "groups", "groups", column: "parent_id"
+  add_foreign_key "groups", "groups", column: ["parent_id", "parent_is_root"], primary_key: ["id", "is_root"], name: "fk_groups_single_level_subgroup"
   add_foreign_key "legacy_anonymous_vote_reasons", "anonymous_ballots", on_delete: :cascade
   add_foreign_key "membership_requests", "groups", on_delete: :cascade
   add_foreign_key "memberships", "groups", on_delete: :cascade
@@ -1449,7 +1512,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   add_foreign_key "pending_emails", "action_mailbox_inbound_emails", column: "inbound_email_id"
   add_foreign_key "pending_emails", "groups", on_delete: :cascade
   add_foreign_key "poll_options", "polls", on_delete: :cascade
-  add_foreign_key "polls", "outcomes", column: "source_outcome_id", on_delete: :nullify, deferrable: :deferred, validate: false
+  add_foreign_key "polls", "outcomes", column: "source_outcome_id", on_delete: :nullify, deferrable: :deferred
   add_foreign_key "polls", "topics", deferrable: :deferred
   add_foreign_key "push_subscriptions", "sessions", on_delete: :cascade
   add_foreign_key "push_subscriptions", "users", on_delete: :cascade
@@ -1462,6 +1525,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   add_foreign_key "solid_queue_ready_executions", "solid_queue_jobs", column: "job_id", on_delete: :cascade
   add_foreign_key "solid_queue_recurring_executions", "solid_queue_jobs", column: "job_id", on_delete: :cascade
   add_foreign_key "solid_queue_scheduled_executions", "solid_queue_jobs", column: "job_id", on_delete: :cascade
+  add_foreign_key "spam_rule_hits", "spam_rules", on_delete: :cascade
   add_foreign_key "stance_choices", "poll_options", on_delete: :cascade
   add_foreign_key "stance_choices", "stances", on_delete: :cascade
   add_foreign_key "stances", "polls"
@@ -1479,4 +1543,6 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_31_000002) do
   add_foreign_key "topic_readers", "topics", on_delete: :cascade
   add_foreign_key "topic_readers", "users", on_delete: :cascade
   add_foreign_key "topics", "groups"
+  add_foreign_key "trial_invitation_recipients", "users", column: "actor_id", on_delete: :cascade
+  add_foreign_key "trial_invitation_recipients", "users", column: "recipient_id", on_delete: :cascade
 end

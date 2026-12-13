@@ -60,6 +60,15 @@ module Dev::Scenarios::Group
     redirect_to group_path(create_group)
   end
 
+  def setup_trial_group
+    sign_in patrick
+    group = create_group
+    group.memberships.where.not(user: patrick).destroy_all
+    group.update!(group_privacy: 'secret', memberships_count: 1)
+    group.subscription.update!(plan: 'trial', expires_at: 7.days.from_now, max_members: 10, max_subgroups: 0, allow_guests: false)
+    redirect_to group_path(group)
+  end
+
   def setup_group_with_vote_weights
     group = create_group
     group.membership_for(emilio).update!(weight: 2, title: 'Treasurer', delegate: true)

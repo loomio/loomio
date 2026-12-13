@@ -3,17 +3,16 @@ import Records        from '@/shared/services/records';
 import EventBus from '@/shared/services/event_bus';
 import AppConfig      from '@/shared/services/app_config';
 import SubscriptionService from '@/shared/services/subscription_service';
+import NativeBridge from '@/shared/services/native_bridge.mjs';
 import RecipientsAutocomplete from '@/components/common/recipients_autocomplete';
-import AbilityService from '@/shared/services/ability_service';
+import GroupAbility from '@/shared/abilities/group_ability';
 import Flash   from '@/shared/services/flash';
 import { debounce } from 'lodash-es';
 import { I18n } from '@/i18n';
 import { mdiAccountMultiplePlus } from '@mdi/js';
-import WatchRecords from '@/mixins/watch_records';
 
 export default
 {
-  mixins: [WatchRecords],
   components: {
     RecipientsAutocomplete
   },
@@ -30,26 +29,15 @@ export default
       reset: false,
       saving: false,
       groupIds: [this.group.id],
-      excludedUserIds: [],
       message: null,
-      subscription: this.group.parentOrSelf().subscription,
-      cannotInvite: false,
       upgradeUrl: SubscriptionService.upgradeUrl(this.group.parentOrSelf()),
+      isIOS: NativeBridge.isIOS(),
       invitationsRemaining: ((this.subscription && this.subscription.max_members) || 0) - this.group.parentOrSelf().orgMembersCount
     };
   },
 
   mounted() {
     this.message = AppConfig.theme.default_invitation_message || I18n.global.t('announcement.form.invitation_message_default');
-    this.updateSuggestions();
-    this.watchRecords({
-      collections: ['memberships', 'groups'],
-      query: records => {
-        this.updateSuggestions();
-        this.subscription = this.group.parentOrSelf().subscription;
-        return this.cannotInvite = !this.subscription.active || (this.subscription.max_members && (this.invitationsRemaining < 1));
-      }
-    });
   },
 
   methods: {
@@ -78,6 +66,7 @@ export default
         recipient_message: this.message
       }).then(data => {
         Records.groups.findOrFetchById(this.group.id);
+        EventBus.$emit('membersInvited', this.group.id);
         Flash.success('announcement.flash.success', { count: data.memberships.length });
         EventBus.$emit('closeModal');
       }).catch(error => {
@@ -101,16 +90,11 @@ export default
     newQuery(query) {
       this.query = query;
       this.fetchMemberships();
-      this.updateSuggestions();
     },
 
     newRecipients(recipients) {
       this.recipients = recipients;
       this.updateInvitationsRemaining();
-    },
-
-    updateSuggestions() {
-      this.excludedUserIds = this.group.memberIds();
     },
 
     openShareableLinkForm() {
@@ -124,8 +108,17 @@ export default
   },
 
   computed: {
+    subscription() {
+      return this.group.parentOrSelf().subscription;
+    },
+    cannotInvite() {
+      return !this.group.subscriptionActive() || (this.subscription.max_members && (this.invitationsRemaining < 1));
+    },
+    excludedUserIds() {
+      return this.group.memberIds();
+    },
     invitableGroups() {
-      return this.group.parentOrSelf().selfAndSubgroups().filter(g => AbilityService.canAddMembersToGroup(g));
+      return this.group.parentOrSelf().selfAndSubgroups().filter(g => GroupAbility.canAddMembers(g));
     },
     tooManyInvitations() {
       return this.subscription.max_members && (this.invitationsRemaining < 0);
@@ -139,17 +132,18 @@ export default
 v-card.group-invitation-form(:title="$t('announcement.send_group',  {name: group.name})")
   template(v-slot:append)
     dismiss-modal-button
-  div.py-8(v-if="!subscription.active")
+  div.py-8(v-if="!group.subscriptionActive()")
     .announcement-form__invite
       //- p(v-if="invitationsRemaining < 1" v-html="$t('announcement.form.no_invitations_remaining', {upgradeUrl: upgradeUrl, maxMembers: subscription.max_members})")
-      p(v-html="$t('discussion.subscription_canceled', {upgradeUrl: upgradeUrl})")
+      p(v-if="isIOS") {{ $t('current_plan_button.subscription_ended') }}
+      p(v-else v-html="$t('discussion.subscription_canceled', {upgradeUrl: upgradeUrl})")
   v-card-text(v-else)
     v-alert.mb-4(variant="tonal" color="info")
       p.mb-2(v-t="'invitation_form.enter_emails_of_people_to_invite'")
       p
         span(v-t="'invitation_form.already_chatting_somewhere'")
         space
-        a.text-decoration-underline(style="color:inherit" @click="openShareableLinkForm" v-t="'invitation_form.try_the_shareable_link_instead'")
+        a.invitation-form__shareable-link.text-decoration-underline(style="color:inherit" @click="openShareableLinkForm" v-t="'invitation_form.try_the_shareable_link_instead'")
 
     recipients-autocomplete(
       :label="$t('announcement.form.who_to_invite')"
@@ -161,7 +155,7 @@ v-card.group-invitation-form(:title="$t('announcement.send_group',  {name: group
       exclude-members
       @new-query="newQuery"
       @new-recipients="newRecipients")
-    div.text-medium-emphasis(v-if="subscription.max_members")
+    div.text-medium-emphasis(v-if="subscription.max_members && !isIOS")
       p.text-body-small(v-if="!tooManyInvitations" v-html="$t('announcement.form.invitations_remaining', {count: invitationsRemaining, upgradeUrl: upgradeUrl })")
       p.text-body-small(v-if="tooManyInvitations" v-html="$t('announcement.form.too_many_invitations', {upgradeUrl: upgradeUrl})")
     div.mb-4(v-if="invitableGroups.length > 1")

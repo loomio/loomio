@@ -3,7 +3,6 @@ import AppConfig      from '@/shared/services/app_config';
 import Session        from '@/shared/services/session';
 import Records        from '@/shared/services/records';
 import EventBus       from '@/shared/services/event_bus';
-import AbilityService from '@/shared/services/ability_service';
 import LmoUrlService  from '@/shared/services/lmo_url_service';
 import openModal      from '@/shared/helpers/open_modal';
 import UserService    from '@/shared/services/user_service';
@@ -11,11 +10,10 @@ import Flash   from '@/shared/services/flash';
 import { pickBy } from 'lodash-es';
 import {exact} from '@/shared/helpers/format_time';
 import { I18n, loadLocaleMessages } from '@/i18n';
-import WatchRecords from '@/mixins/watch_records';
 import UrlFor from '@/mixins/url_for';
 
 export default {
-  mixins: [WatchRecords, UrlFor],
+  mixins: [UrlFor],
   data() {
     return {
       user: null,
@@ -178,16 +176,6 @@ v-main
             :loading="user.processing"
           )
             span(v-t="'profile_page.update_profile'")
-
-      v-card.profile-page-card.mt-4
-        v-list(lines="two")
-          v-list-item(v-for="(action, key) in actions" :key="key"  @click="action.perform()" :class="'user-page__' + key")
-            template(v-slot:prepend)
-              common-icon(:name="action.icon")
-            v-list-item-title(v-t="action.name")
-            v-list-item-subtitle(v-if="action.subtitle" v-t="action.subtitle")
-
-      passkey-settings(v-if="localLogin")
 
 </template>
 

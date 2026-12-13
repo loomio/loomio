@@ -1,7 +1,11 @@
 <script lang="js">
 import Records from '@/shared/services/records';
-import {map, debounce, filter, uniq, uniqBy, find, difference, escapeRegExp} from 'lodash-es';
-import AbilityService from '@/shared/services/ability_service';
+import AppConfig from '@/shared/services/app_config';
+import {map, debounce, filter, uniq, uniqBy, difference, escapeRegExp} from 'lodash-es';
+import DiscussionAbility from '@/shared/abilities/discussion_ability';
+import GroupAbility from '@/shared/abilities/group_ability';
+import PollAbility from '@/shared/abilities/poll_ability';
+import TopicAbility from '@/shared/abilities/topic_ability';
 import NotificationsCount from './notifications_count';
 import Session from '@/shared/services/session';
 
@@ -46,7 +50,7 @@ export default {
       recipients: [],
       menu: false,
       loading: false,
-      currentUserId: Session.user().id
+      currentUserId: Session.userId
     };
   },
 
@@ -179,8 +183,11 @@ export default {
       });
     },
 
+    // Multiple selected audiences are joined as a comma-separated string
+    // (e.g. "group-10,group-20") on the existing recipientAudience param/field.
     newRecipients(val) {
-      this.model.recipientAudience = (find(val, o => o.type === 'audience') || {}).id;
+      const audienceIds = map(filter(val, o => o.type === 'audience'), 'id');
+      this.model.recipientAudience = audienceIds.length ? audienceIds.join(',') : null;
       this.model.recipientUserIds = map(filter(val, o => o.type === 'user'), 'id');
       this.model.recipientEmails = map(filter(val, o => o.type === 'email'), 'name');
       this.model.recipientChatbotIds = map(filter(val, o => o.type === 'chatbot'), 'id');
@@ -213,17 +220,16 @@ export default {
           ...this.model.bestNamedId()
         }})
       .then(data => {
-        this.remove(item);
+        const remaining = filter(this.recipients, r => !((r.id === item.id) && (r.type === item.type)));
         const userIds = (data['users'] || []).map(u => u.id);
         this.suggestedUserIds = uniq(this.suggestedUserIds.concat(userIds));
-        Records.users.find(userIds).forEach(u => {
-          this.recipients.push({
-            id: u.id,
-            type: 'user',
-            name: u.nameOrEmail(),
-            user: u
-          });
-        });
+        const expanded = Records.users.find(userIds).map(u => ({
+          id: u.id,
+          type: 'user',
+          name: u.nameOrEmail(),
+          user: u
+        }));
+        this.recipients = uniqBy(remaining.concat(expanded), r => `${r.type}:${r.id}`);
       });
     },
 
@@ -258,7 +264,7 @@ export default {
     },
 
     updateSuggestions() {
-      if (this.query && this.canAddGuests) {
+      if (this.query && this.canInviteByEmail) {
         // seems like a problem with vuteify when query begins with a space
         if (this.query.trimStart().length < this.query.length){
           this.query = this.query.trimStart();
@@ -305,7 +311,7 @@ export default {
 
       // Order: poll voter audiences, this group and its delegates, chat rooms, then other groups.
       const group = this.model.isA('group') ? this.model : this.model.group();
-      const ownGroupIds = group ? [`group-${group.id}`, `delegates-${group.id}`] : [];
+      const ownGroupIds = group ? ['group', `group-${group.id}`, `delegates-${group.id}`] : [];
       const otherGroups = audiences.filter(a => ['group', 'delegates'].includes(a.kind) && !ownGroupIds.includes(a.id));
       const leading = audiences.filter(a => !otherGroups.includes(a));
 
@@ -314,9 +320,28 @@ export default {
   },
 
   computed: {
-    canAnnounceDiscussion() { return AbilityService.canAnnounceDiscussion(this.model) },
-    canAddGuests() { return AbilityService.canAddGuests(this.model); },
-    canNotifyGroup() { return AbilityService.canAnnounce(this.model); },
+    canAnnounceDiscussion() { return DiscussionAbility.canAnnounce(this.model) },
+    canAddGuests() {
+      const model = this.model;
+      if (model.isA('group')) { return GroupAbility.canAddMembers(model); }
+      if (model.isA('poll')) { return PollAbility.canAddGuests(model); }
+      if (model.isA('topic')) { return TopicAbility.canAddGuests(model); }
+      return DiscussionAbility.canAddGuests(model);
+    },
+    canInviteByEmail() {
+      if (!this.canAddGuests) { return false; }
+      if (!AppConfig.features?.app?.subscriptions) { return true; }
+      if (Session.user().emailInvitationsAllowed()) { return true; }
+      const group = this.model.isA('group') ? this.model : this.model.group();
+      return Boolean(group && !group.isNullGroup && group.emailInvitationsAllowed());
+    },
+    canNotifyGroup() {
+      const model = this.model;
+      if (model.isA('group')) { return GroupAbility.canNotify(model); }
+      if (model.isA('poll')) { return PollAbility.canAnnounce(model); }
+      if (model.isA('topic')) { return TopicAbility.canAnnounce(model); }
+      return DiscussionAbility.canAnnounce(model);
+    },
     modelName() { return this.model.constructor.singular; },
     // Bind menu only in hideEmptyMenu mode: Vuetify treats any bound menu prop,
     // even undefined, as controlled, which would keep other forms' menus closed.
@@ -327,8 +352,6 @@ export default {
     },
 
     audiences() {
-      if (this.recipients.length > 0) { return []; }
-
       return this.availableAudiences.map(audience => ({
         id: audience.id,
         type: 'audience',
@@ -385,8 +408,8 @@ div.recipients-autocomplete
         v-list-item-title
           span(v-if="query") {{ $t('common.no_results_found') }}
           span(v-else)
-            span(v-if="canAddGuests" v-t="'announcement.search_by_name_or_email'")
-            span(v-if="!canAddGuests" v-t="'announcement.search_by_name'")
+            span(v-if="canInviteByEmail") {{ $t('announcement.search_by_name_or_email') }}
+            span(v-else) {{ $t('announcement.search_by_name') }}
         v-list-item-subtitle
           span(v-if="!canAddGuests && !canNotifyGroup"
                v-t="'announcement.only_admins_can_announce_or_invite'")

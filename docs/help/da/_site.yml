@@ -1,0 +1,28 @@
+site_title: Loomio Hjælp
+menu: Menu
+open_navigation: Åbn navigation
+close_navigation: Luk navigation
+search: Søg
+search_label: Søg i Loomio Hjælp
+help_contents: Hjælpens indhold
+on_this_page: På denne side
+page_navigation: Sidenavigation
+previous: Forrige
+next: Næste
+image_alt: Hjælp og dokumentation til Loomio
+languages: Sprog
+copy: Kopiér
+copy_label: Kopiér kode til udklipsholder
+copied: Kopieret
+copy_failed: Kunne ikke kopiere
+machine_translation_notice: "Denne side er maskinoversat. Hvis et ord er forkert eller uklart, så skriv til %{email}, så retter vi det."
+alerts:
+  note: Bemærk
+  tip: Tip
+  important: Vigtigt
+  warning: Advarsel
+  caution: Forsigtig
+sections:
+  User manual: Brugermanual
+  Guides: Vejledninger
+  Customer information: Kundeinformation

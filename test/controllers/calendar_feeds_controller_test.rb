@@ -13,6 +13,7 @@ class CalendarFeedsControllerTest < ActionController::TestCase
     get :show, params: {token: @subscription.token}
     assert_response :success
     assert_equal 'text/calendar', response.media_type
+    assert_match(/^DTSTAMP:\d{8}T\d{6}Z\r?$/, response.body)
     assert_includes response.headers['Cache-Control'], 'no-store'
     calendar = Icalendar::Calendar.parse(response.body).sole
     event = calendar.events.find { |item| item.uid.to_s == @poll.calendar_uid }

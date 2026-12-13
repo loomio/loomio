@@ -1,28 +1,28 @@
 ---
 title: Inhoud vinden
-source_revision: 316c5c5d81b1ba8cd814d678f48deae613a09ff2
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-27'
+  'on': '2026-11-30'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 514f599496d28353
-  search-tips: 11a94b0fc8efa50c
-  filter-discussions: 8406e110b5b52ecf
-  category-tags: b021794cfa36788c
-  unread-discussions: 128b2d8a143abde3
-  polls-awaiting-your-vote: 037bf208ec166e84
-  bookmarks: 06b79827757caeeb
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
+  filter-discussions: d68e5cb2864afa2c
+  category-tags: b5cd24f91b729c3d
+  unread-discussions: 473dd3edf3cc3674
+  polls-awaiting-your-vote: f01b1b3f4219c4a5
+  bookmarks: d733891b082a2941
 generated:
   introduction: 0ae81f84f491641f
-  search: 3d10de67a3e5dd0a
-  search-tips: 4364609a0c79e00f
-  filter-discussions: 31e584e1aa043dc6
-  category-tags: d60668aba3fc92e0
-  unread-discussions: daf8fab91e73b4c3
-  polls-awaiting-your-vote: 75bf0b4728c130f4
-  bookmarks: a756900967f6ae85
+  search: 5d6563ffa360f9bc
+  search-tips: 163aeb647a4c59a2
+  filter-discussions: 6769ff500c1a32c5
+  category-tags: 03ef0e0372e7ef89
+  unread-discussions: fd0f51170d7647ed
+  polls-awaiting-your-vote: 45849c9954433103
+  bookmarks: ea3f3d3cb468fe42
 title_source: 11acd4c6010fc176
 title_generated: b3c589bb0b7f9d78
 ---
@@ -37,31 +37,35 @@ Loomio biedt verschillende manieren om discussies en besluiten in jouw groepen t
 
 ## Zoeken
 
-Met de knop Zoeken in de bovenste navigatiebalk open je vanaf elke pagina in Loomio de algemene zoekfunctie.
-
 ![](search_button.png)
 
-De zoekfunctie doorzoekt inhoud waar je toegang toe hebt in al jouw groepen en directe discussies. Je kunt zoeken in titels en context van discussies, reacties, peilingen, stemmen en conclusies.
-
-Voer een woord of woordgroep in en druk op Enter of selecteer het zoekpictogram. Als je bijvoorbeeld zoekt op **bottle**, vind je inhoud van Oatmilk Cooperative waarin dat woord voorkomt.
+Selecteer het pictogram **Zoek** in de filterbalk op **Alle groepen**, op een groepspagina of op iemands profielpagina om te zoeken zonder de pagina te verlaten. Voer een woord of woordgroep in — zoals **bottle** — om gemarkeerde resultaten direct in de lijst te zien, en selecteer **×** (of druk op Escape) om de zoekfunctie te sluiten en terug te keren naar de volledige lijst.
 
 ![](search_strategy.png)
+
+De zoekfunctie volgt de pagina en de filters die je al open hebt:
+
+- Op **Alle groepen** doorzoek je alle groepen en directe discussies waar je toegang toe hebt (of alleen **Direct**-threads wanneer dat filter actief is).
+- Op een groepspagina doorzoek je die groep en wordt rekening gehouden met jouw selectie bij **Subgroepen**.
+- Op iemands profielpagina doorzoek je de zichtbare activiteit, threads of peilingen van die persoon en wordt rekening gehouden met de geselecteerde groep.
+
+Zoeken vanuit **Threads** of **Activiteit** vindt titels en context van discussies, reacties, peilingen, stemmen en conclusies. Zoeken vanuit **Peilingen** vindt peilingen.
 
 <!-- translation-section: search-tips -->
 
 ### Zoektips
 
-- Begin met een of twee kenmerkende woorden uit de titel of inhoud die je je herinnert.
+- Begin met een of twee specifieke woorden uit de titel of inhoud.
 - De zoekfunctie zoekt op het begin van een woord, dus een gedeeltelijk woord zoals **bott** kan overeenkomen met **bottle**.
-- De zoekfunctie houdt rekening met spelfouten wanneer de zoekopdracht heel weinig resultaten oplevert.
-- Gebruik de filters om resultaten te beperken tot een organisatie, subgroep, label of inhoudstype, zoals reacties of peilingen. Een labelfilter vindt bijdragen die expliciet dat label hebben en werkt ook zonder zoekterm.
-- Sorteer op **Beste overeenkomst** als relevantie belangrijk is, of op nieuwste of oudste als je ongeveer weet wanneer de inhoud is geplaatst.
+- De zoekfunctie houdt rekening met kleine spelfouten wanneer een zoekopdracht weinig resultaten oplevert.
+- Combineer zoeken met de filters **Subgroepen**, **Direct** of **Labels** die al in de filterbalk staan, of gebruik het menu voor inhoudstype (**Alle inhoud**, **Threads**, **Reacties**, **Peilingen**, **Stemmen**, **Conclusies**) dat tijdens het zoeken verschijnt.
+- Resultaten worden standaard gesorteerd met **Nieuwste** eerst. Gebruik het sorteermenu onderaan de resultaten om over te schakelen naar **Beste overeenkomst** of **Oudste**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Discussies filteren
 
-Gebruik de opties naast Zoeken om discussies te filteren op open of gesloten status of op categorielabel. Door een zoekterm met een filter te combineren, kun je een lange lijst met discussies snel beperken.
+Op de pagina **Threads** van een groep kun je threads filteren op vergrendelingsstatus, ongelezen activiteit, categorielabel of subgroep (kies **Alleen deze groep**, **Mijn subgroepen** of **Alle subgroepen**). Op **Alle groepen** kun je ook filteren op **Ongelezen**, **Direct** en categorielabel, of **Zoek** gebruiken om de lijst te beperken.
 
 <!-- translation-section: category-tags -->
 
@@ -71,22 +75,24 @@ Labels groeperen gerelateerde discussies, peilingen, conclusies en reacties onde
 
 ![](tags.png)
 
-Selecteer een label op het tabblad **Discussies** om threads met een bijbehorende bijdrage te tonen. Selecteer binnen een thread een label in de zijbalk om bijbehorende bijdragen met hun bovenliggende context te vinden. Auteurs kunnen labels toevoegen aan hun eigen bijdragen. Groepsadmins, threadadmins en mensen met toestemming om de discussiecontext te bewerken, kunnen labels toevoegen aan elke bijdrage. Zie [Categorielabels](/en/user_manual/discussions/tags) voor meer informatie over het instellen en de toegangsrechten.
+Selecteer een label op **Threads**, **Peilingen** of **Taken** om items met dat label te tonen. Selecteer binnen een discussie een label in de zijbalk om bijbehorende reacties, peilingen of conclusies te zien, samen met de items waarop ze antwoorden.
+
+Auteurs kunnen labels toevoegen aan hun eigen bijdragen. Groepsadmins, threadadmins en iedereen die de discussiecontext kan bewerken, kunnen labels toevoegen aan elk item. Zie [Categorielabels](/en/user_manual/discussions/tags) voor meer informatie over het instellen en de toegangsrechten.
 
 <!-- translation-section: unread-discussions -->
 
 ## Ongelezen discussies
 
-Selecteer **Ongelezen discussies** in de zijbalk om discussies te zien met activiteit die je nog niet hebt gelezen. Binnen een discussie helpt de tijdlijn je om naar ongelezen items en belangrijke gebeurtenissen te gaan.
+Selecteer **Ongelezen** op **Alle groepen** of op de pagina **Threads** van een groep (of selecteer het aantal ongelezen items op de kaart **Threads**) om threads met nieuwe activiteit in de afgelopen zes weken te zien. Gebruik binnen een discussie de tijdlijn om naar ongelezen items en belangrijke gebeurtenissen te gaan.
 
 <!-- translation-section: polls-awaiting-your-vote -->
 
 ## Peilingen die op jouw stem wachten
 
-Selecteer **Polls om op te stemmen** in de zijbalk om actieve peilingen te zien waarvoor je bent uitgenodigd maar waarin je nog niet hebt gestemd. Je kunt ook het tabblad **Peilingen** van een groep openen om de actieve en gesloten peilingen van die groep te zien.
+Open **Peilingen** op **Alle groepen** (of selecteer het aantal stemmen op de kaart **Peilingen**) om open peilingen te zien waarvoor je bent uitgenodigd en waarin je nog niet hebt gestemd. Je kunt ook filteren op **Stem nodig**, **Open**, **Gesloten**, peilingtype of label op **Alle groepen** of op een groepspagina.
 
 <!-- translation-section: bookmarks -->
 
 ## Bladwijzers
 
-Voeg een bladwijzer toe aan een discussie, reactie, peiling, stem of conclusie als je die later wilt terugvinden. Open **Bladwijzers** vanuit jouw gebruikersmenu om alles te zien wat je hebt opgeslagen. Zie [Bladwijzers](/en/user_manual/users/bookmarks) voor meer informatie.
+Voeg een bladwijzer toe aan een discussie, reactie, peiling, stem of conclusie als je die later wilt terugvinden. Open **Bladwijzers** op **Alle groepen** om alles te zien wat je hebt opgeslagen, of open **Bladwijzers** op een groepspagina om bladwijzers in die groep te zien. Zie [Bladwijzers](/en/user_manual/users/bookmarks) voor meer informatie.

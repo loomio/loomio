@@ -1,39 +1,40 @@
 ---
 title: Discussões diretas
-source_revision: c6076258c3438c0dd6dc8fbf1fc0b0df47c0aeb5
-source_file: docs/en/user_manual/discussions/direct_discussions/index.md
+source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-01'
+  'on': '2026-11-26'
 sections:
-  introduction: d84ab1e9a167cdee
-  contacting-someone-via-a-direct-discussion: 5a0b9426a2d88e62
+  introduction: 1a0632592c683296
+  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 2fc3d76c04b9393a
-  contacting-someone-via-a-direct-discussion: ad93c482b0e01f3e
+  introduction: 06fedbf00b01d26a
+  contacting-someone-via-a-direct-discussion: f00b5aaa7440685c
 title_source: ccfab058f1f7c146
 title_generated: feca797a47aa59c6
 ---
 
 <!-- translation-section: introduction -->
 
-# Conversas diretas
+# Discussões diretas
 
-Uma conversa direta é uma discussão privada para um conjunto específico de pessoas.
+Uma discussão direta é uma conversa privada para pessoas específicas. Ela não pertence a um grupo, e as pessoas convidadas não precisam pertencer a nenhum grupo do Loomio.
 
-Uma conversa direta não pertence a um grupo. As pessoas convidadas não precisam ser membros do seu grupo no Loomio.
+Adicione pessoas ou endereços de e-mail ao campo **Convidar** para escolher quem pode ver e participar.
 
-Você controla quem pode ver e participar adicionando pessoas ou endereços de e-mail ao campo **Convidar**.
+As discussões diretas oferecem os mesmos comentários, enquetes e ferramentas de formatação que as discussões em grupo. Elas são úteis para conversas privadas ou rascunhos quando não é necessário criar um subgrupo.
 
-As conversas diretas oferecem os mesmos comentários, enquetes e outras ferramentas que as discussões em grupo. Elas podem ser úteis quando não é necessário criar um subgrupo.
+![Um formulário de discussão direta sem nenhum grupo selecionado e com Samira Patel no campo Convidar](direct-discussion-example.png)
 
-![Um formulário de conversa direta sem nenhum grupo selecionado e com Samira Patel no campo Convidar](direct-discussion-example.png)
+Abra **Todos os grupos** e selecione **Diretas** em **Conversas** (ou selecione a contagem de conversas diretas no cartão **Conversas**) para ver suas discussões diretas. Ali, selecione **Nova conversa** para iniciar uma discussão direta. Você também pode abrir **Pessoas** em **Todos os grupos** e selecionar **Conversa direta** ao lado do nome de alguém.
 
-Selecione **Tópicos diretos** na barra lateral para ver suas conversas diretas. Selecione **Nova discussão** nessa página para iniciar outra.
+Uma enquete direta fica visível apenas para as pessoas que você convida. Depois de criá-la, use [Gerenciar eleitores](/en/user_manual/polls/manage_voters) para convidar pessoas ou endereços de e-mail.
 
-![O item Tópicos diretos na barra lateral e a lista de conversas diretas](direct-discussion-sidebar.png)
+![O filtro Diretas em Todos os grupos mostrando discussões diretas](direct-discussion-sidebar.png)
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Entrar em contato com alguém por meio de uma discussão direta
-Uma discussão direta pode ser usada para entrar em contato com uma ou mais pessoas de forma privada, sem criar um subgrupo.
+## Mover uma discussão direta para um grupo
+
+Se uma conversa privada ou um rascunho passar a tratar de um assunto do grupo, você pode movê-la para um grupo ou subgrupo depois. Veja [Mover uma conversa](/en/user_manual/discussions/using_discussions/#move-a-thread).

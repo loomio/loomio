@@ -7,7 +7,6 @@ nl_NL:
     ios_install_description: Open in Safari Delen en selecteer Zet op beginscherm
   start_trial:
     title: Start een gratis proefperiode van Loomio
-    intro: Bedankt voor uw interesse in Loomio. We bieden u graag een gratis proefperiode van %{day} dagen aan, zodat u kunt zien of Loomio goed bij uw organisatie past.
     lets_get_started: Laten we beginnen!
     your_name: Uw naam
     your_email: Jouw email
@@ -26,6 +25,7 @@ nl_NL:
     please_accept_the_terms: Accepteer alstublieft de voorwaarden
     how_did_you_hear_about_loomio: Hoe heb je over Loomio gehoord?
     newsletter_intro: Wilt u op de hoogte blijven van nieuwe functies, klantinterviews, casestudies en aankondigingen van het Loomio-team?
+    intro: Dit is eenvoudig — vul dit formulier in om je gratis proefperiode te starten
   tasks:
     tasks: Taken
     your_tasks: Jouw taken
@@ -43,6 +43,19 @@ nl_NL:
     task_updated_not_done: Taak gemarkeerd als niet voltooid
     no_tasks_assigned: Er zijn geen taken aan u toegewezen
     task_placeholder: Voer een taak in en {'@'}noem iemand die deze moet toewijzen
+    status_todo: Te doen
+    status_done: Voltooid
+    due_any: Alle deadlines
+    due_overdue: Te laat
+    due_next_7_days: Komende 7 dagen
+    due_later: Later
+    due_none: Geen deadline
+    assigned_anyone: Iedereen
+    assigned_me: Aan mij toegewezen
+    search_members: Zoek leden
+    search_tasks: Zoek taken
+    no_open_tasks: Je hebt geen open taken.
+    no_matching_tasks: Geen taken passen bij je filters.
   templates:
     template_gallery: Sjabloongalerij
     title_template: "%{title} sjabloon"
@@ -451,6 +464,8 @@ nl_NL:
     title_label: Titel
     hint: 'Tip voor de volgende keer: Probeer wat tekst te selecteren voor je op "Pin" klikt.'
   change_volume_form:
+    mobile_channel: "Mobiel"
+    email_and_mobile_channel: "E-mail en mobiel"
     context_title:
       thread: Instellingen voor threadmeldingen
       group: Groepsmeldingsinstellingen
@@ -616,6 +631,11 @@ nl_NL:
   thread_nav:
     participants: Deelnemers
   sidebar:
+    getting_started: "Aan de slag"
+    get_mobile_app: "Download de mobiele app"
+    get_mobile_app_subtitle: "Gebruik Loomio op je telefoon of tablet"
+    add_profile_picture: "Profielfoto toevoegen"
+    add_profile_picture_subtitle: "Help anderen je te herkennen"
     my_groups: Mijn groepen
     other_groups: Andere groepen
     all_groups: Alle groepen
@@ -649,6 +669,7 @@ nl_NL:
     direct_discussions: Directe discussies
     unread_discussions: Ongelezen discussies
     unread_threads_count: Ongelezen threads (%{count})
+    votes_count: 1 stem | {count} stemmen
   strand_nav:
     newest: Nieuwste
     oldest: Oudste
@@ -746,6 +767,7 @@ nl_NL:
     dark_blue: Donkerblauw
     whats_new: Wat is er nieuw?
     mobile_app_settings: Mobiele instellingen
+    os: OS
   membership_card:
     group_members: Groepsleden
     poll_members: "%{pollType} gebruikers"
@@ -1172,6 +1194,7 @@ nl_NL:
     download_markdown: Markdown downloaden
     markdown: Markdown
     vote_before_export: Stem voordat je exporteert. Deze discussie bevat een poll waarvan de resultaten pas zichtbaar zijn nadat je hebt gestemd.
+    lock_thread_disabled_open_polls: Sluit open peilingen voordat je deze thread vergrendelt
   formatting:
     formatting_tools: Tekst-formatteer tools
     colors: Kleuren
@@ -1288,6 +1311,12 @@ nl_NL:
     success: De groep is gearchiveerd en zal over 2 weken permanent verwijderd worden.
     scheduled_for_deletion: Deze groep zal over 2 weken definitief worden verwijderd.
     deletion_after_grace_period: Deze groep is niet beschikbaar en wordt na %{days} dagen definitief verwijderd
+    discard_title: Groep verwijderen
+    discard_subgroup_title: Subgroep verwijderen
+    discard_parent_body: Deze groep en de subgroepen worden direct uit het overzicht gehaald en het Loomio-abonnement wordt opgezegd. Groepsgegevens worden niet automatisch definitief verwijderd en kunnen door een sitebeheerder worden hersteld.
+    discard_body: Deze subgroep wordt direct uit het overzicht gehaald. Gegevens van de subgroep worden niet automatisch definitief verwijderd en kunnen door een sitebeheerder worden hersteld.
+    discard_confirm: Typ '%{name}' om te bevestigen
+    discard_success: Groep verwijderd. De gegevens worden niet automatisch definitief verwijderd en kunnen door een sitebeheerder worden hersteld
   group_page:
     stats: Groep statistieken
     threads: Borden
@@ -1582,6 +1611,15 @@ nl_NL:
     reset_the_link: Link resetten
     email_addresses_placeholder: bijv. helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Uitnodigingsformulier
+    invite_link: Uitnodigingslink
+    shareable_invitation_message_label: Bericht om naar een e-mail of chat te kopiëren
+    members_used: "%{used} van %{max} leden"
+    shareable_invitation_message: |-
+      Ik heb %{groupName} op %{site_name} aangemaakt zodat we samen kunnen overleggen en besluiten nemen. Sluit je aan via deze link:
+      %{link}
+    trial_shareable_link_note: Kopieer de uitnodigingslink en stuur die via e-mail of chat om mensen uit te nodigen voor je groep. Zodra ze lid zijn, kun je ze rechtstreeks vanuit Loomio e-mail- en mobiele meldingen sturen. <a href="%{upgradeUrl}">Upgrade je abonnement</a> om uitnodigingen per e-mail te versturen.
+    include_intro_message: Voeg een welkomstbericht toe
+    trial_shareable_invitation_message: 'Ik ben een proefperiode van 7 dagen op %{site_name} gestart om te zien of het ons kan helpen besluiten te nemen binnen %{groupName}. Klik op deze link om mee te doen, zodat we het kunnen uitproberen: %{link}'
   memberships_page:
     members: Leden
     name_label: Naam
@@ -1632,6 +1670,19 @@ nl_NL:
     message_user: Bericht %{name}
     recent_activity: Recente activiteit
     no_recent_activity: Geen recente activiteit
+    activity: Activiteit
+    activity_count: Geen recente activiteit | 1 recent item | %{count} recente items
+    direct_threads: Directe threads
+    direct_threads_subtitle: Privéthreads
+    threads_subtitle: Discussies & directe threads
+    threads_count: Geen threads | 1 thread | %{count} threads
+    no_threads: Geen threads om te tonen.
+    no_matching_threads: Geen threads passen bij deze filters.
+    no_direct_threads_with_user: Nog geen directe threads met %{name}.
+    polls_subtitle: Peilingen & voorstellen
+    polls_count: Geen peilingen | 1 peiling | %{count} peilingen
+    groups_count: Geen groepen | 1 groep | %{count} groepen
+    no_groups: Geen groepen om te tonen.
   contact_request_form:
     modal_title: E-mail %{name}
     message_placeholder: Stel jezelf voor en vertel waarom je graag contact zou maken.
@@ -2032,6 +2083,11 @@ nl_NL:
     name_gte_weighted_votes_cast: "%{name} heeft minimaal %{percent}% van de uitgebrachte gewogen stemmen nodig"
     name_lte_weighted_votes_cast: "%{name} mag niet meer dan %{percent}% van de uitgebrachte gewogen stemmen bedragen"
   poll_common:
+    write_your_response: Schrijf je reactie
+    rank_at_least_one_candidate: Rangschik minstens één kandidaat
+    check_scores: Controleer scores
+    check_allocation: Controleer de puntenverdeling
+    reduce_allocation_by_points: Wijs %{count} punt minder toe | Wijs %{count} punten minder toe
     superseded: Vervangen
     outdated: Verouderd
     need_help_with_templates: Hulp nodig bij het maken van uw eigen processjablonen?
@@ -2184,6 +2240,7 @@ nl_NL:
     unlocked: Ontgrendeld
     no_threads_found_that_match_your_query_or_filters: Er zijn geen threads gevonden die overeenkomen met uw zoekopdracht of filters.
     no_threads_found_that_match_your_filters: Er zijn geen threads gevonden die overeenkomen met uw filters.
+    new_thread: Nieuwe thread
   members_panel:
     bot: Bot
     no_results: Geen leden gevonden
@@ -2730,15 +2787,20 @@ nl_NL:
       party: Politieke partij
       coop: Coöperatie
       union: Vakbond
-      board: Bestuur of commissie
       nonprofit: Zonder winstoogmerk of NGO
-      membership: Lidmaatschap organisatie
       professional: Professioneel dienstenbedrijf
-      self_managing: Zelfsturende organisatie
       community: Community groep
       government: Overheid/lokale overheid
       other: Andere
-      cohousing: Samenwonen en co-housing
+      board: Besturen & commissies
+      membership: Ledenorganisaties
+      self_managing: Zelfsturende teams & coöperaties
+      cohousing: Woongemeenschappen
+    category_descriptions:
+      board: Besturen, raden en werkgroepen van non-profits, bedrijven of gemeenschappen
+      membership: Verenigingen, clubs, vakbonden, politieke partijen en bewegingen
+      self_managing: Werknemerscoöperaties, collectieven en teams die besluiten via advies, consent of stemmen
+      cohousing: Gemeenschappelijk wonen, ecodorpen, wooncoöperaties, VvE's en huiseigenarenverenigingen
   report:
     start_on: Begin op
     end_on: Eindigt op
@@ -3097,6 +3159,10 @@ nl_NL:
   delete_discussion_form:
     discussion_deleted: Discussie verwijderd
     body: Weet je zeker dat je dit bericht wilt verwijderen?
+    body_with_deletion: Dit onderwerp wordt direct uit het overzicht gehaald en na %{days} dagen definitief verwijderd.
+    body_reversible: Dit onderwerp wordt direct uit het overzicht gehaald. De gegevens worden niet automatisch definitief verwijderd en kunnen door een sitebeheerder worden hersteld.
+    deleted_after_grace_period: Onderwerp verwijderd. Het wordt na %{days} dagen definitief verwijderd
+    removed: Onderwerp verwijderd. De gegevens worden niet automatisch definitief verwijderd en kunnen door een sitebeheerder worden hersteld
   move_discussion_form:
     title: Discussie verplaatsen naar een andere groep
     body: Bestemmingsgroep
@@ -3109,6 +3175,10 @@ nl_NL:
     direct_thread: Directe discussie
     direct_thread_hint: Iedereen die heeft deelgenomen, behoudt toegang. Jij en de maker van het topic worden de topicbeheerders.
     direct_thread_anonymous_poll: Discussies met anonieme peilingen kunnen niet worden omgezet naar directe discussies, omdat dit zou kunnen onthullen wie er heeft gestemd.
+    members_losing_access: 'Mensen die niet meer zouden mogen deelnemen: %{count}'
+    keep_members_as_guests: Behoud deze mensen als gasten van deze thread
+    access_preview_error: Kan niet controleren wie niet meer zou mogen deelnemen
+    guest_access_unavailable: Bij deze verplaatsing kan geen gasttoegang worden verleend
   auth:
     oauth_cancelled: Aanmelden is geannuleerd
     switching_accounts: Account overzetten. Log in met uw nieuwe accountgegevens.
@@ -3275,3 +3345,130 @@ nl_NL:
     bounced: Onbestelbare e-mail gemeld
     complained: Spamklacht gemeld
     skipped: E-mail niet verstuurd
+  group_cards:
+    admins_count: 1 admin | {count} admins
+    members_count: 1 lid | {count} leden
+    delegates_count: 1 afgevaardigde | {count} afgevaardigden
+    polls_count: 1 peiling | {count} peilingen
+    proposals_count: 1 voorstel | {count} voorstellen
+    needs_your_vote: 1 wacht op je stem | {count} wachten op je stem
+    no_open_polls: Geen open peilingen
+    browse_files: Bekijk bestanden
+    invite_get_started: Klik hier om te beginnen
+    threads: Threads
+    threads_count: 1 thread | {count} threads
+    view_threads: Bekijk threads
+    no_threads: Geen threads
+    this_group_only: Alleen deze groep
+    my_subgroups: Mijn subgroepen
+    all_subgroups: Alle subgroepen
+    filter_tags: Filter labels
+    filter_groups: Filter groepen
+    filter_subgroups: Filter subgroepen
+    filter_qualifier_unread: ongelezen
+    filter_qualifier_direct: directe
+    filter_qualifier_locked: vergrendelde
+    filter_qualifier_unlocked: ontgrendelde
+    no_filtered_threads: Er zijn geen {filters} threads
+    no_filtered_threads_with_tag: 'Er zijn geen {filters} threads met label: {tag}'
+    no_threads_with_tag: 'Er zijn geen threads met label: {tag}'
+    recent_count: "{count} recent"
+    need_vote_count: 1 wacht op je stem | {count} wachten op je stem
+    open_count: "{count} open"
+    files_count: 1 bestand | {count} bestanden
+  onboarding_card:
+    verified_badge: Geverifieerd
+    view_plans: Bekijk abonnementen
+    upgrade_now: Upgrade nu
+    extend_trial_title: Ontgrendel 30 extra dagen & een gratis trainingsgesprek
+    trial_verified: We hebben je groep bekeken en helpen je graag. Je kunt nu uitnodigingen per e-mail sturen — ga door om 30 extra dagen, Pro-functies en een gratis trainingsgesprek met ons team te ontgrendelen.
+    trial_extended_title: 30 extra dagen & gratis trainingsgesprek ontgrendeld
+    book_training_call: Boek een trainingsgesprek
+    extend_trial_initial: Ontgrendel 30 extra dagen en een gratis trainingsgesprek met iemand van het Loomio-team zodra {count} andere mensen lid worden van de groep.
+    extend_trial_remaining: Ontgrendel 30 extra dagen en een gratis trainingsgesprek met iemand van het Loomio-team zodra nog 1 persoon lid wordt van de groep. | Ontgrendel 30 extra dagen en een gratis trainingsgesprek met iemand van het Loomio-team zodra nog {count} mensen lid worden van de groep.
+    trial_extended_description: Je proefperiode is met 30 dagen verlengd.
+    trial_approved: 'Proefperiode goedgekeurd: je kunt nu {link}'
+    invite_people_via_email: mensen per e-mail uitnodigen
+  dashboard_cards:
+    all_groups: Alle groepen
+    unread_count: "{count} ongelezen"
+    direct: Direct
+    direct_count: "{count} direct"
+    people: Mensen
+    recently_online: Onlangs online
+    recently_online_count: "{count} onlangs online"
+    your_tasks: Jouw taken
+    tasks_todo_count: "{count} te doen"
+    bookmarks_saved_count: "{count} opgeslagen"
+    search_people: Zoek mensen
+    direct_thread: Directe thread
+    view_profile: Bekijk profiel
+    no_people_found: Geen mensen gevonden
+  group_settings_panel:
+    subtitle: Groepsopties
+    group_administration: Groepsbeheer
+    your_membership: Je lidmaatschap
+    integrations_and_data: Integraties & gegevens
+    leave_or_delete: Verlaten of verwijderen
+    edit_group_description: Wijzig de groepsnaam, beschrijving, het logo, de omslagfoto, privacy en rechten van leden.
+    edit_tags_description: Maak, hernoem, combineer en kleur labels om threads en peilingen te ordenen.
+    manage_subscription_description: Bekijk je abonnement, factuurgegevens en ledenlimieten.
+    change_volume_description: Kies hoe vaak je e-mails en pushmeldingen van deze groep ontvangt.
+    email_group_description: Start een nieuwe thread in deze groep door een e-mail naar dit adres te sturen.
+    group_stats_description: Bekijk de activiteit van leden, betrokkenheid bij threads en deelname aan peilingen door de tijd heen.
+    become_coordinator_description: Claim de rechten van een groepsadmin voor deze groep.
+    chatbots_description: Koppel Slack, Mattermost, Discord of andere chatapps om groepsupdates te plaatsen.
+    api_docs_description: Stel API-toegang en webhooks in om Loomio met je eigen tools te verbinden.
+    export_data_description: Download een kopie van de threads, peilingen, reacties en leden van deze groep.
+    leave_group_description: Verlaat deze groep en ontvang geen meldingen meer.
+    destroy_group_description: Plan het definitief verwijderen van deze groep en de inhoud ervan.
+    email_group_title: Stuur een e-mail om een thread te starten
+  pagination:
+    page_of: Pagina {page} van {total}
+    previous_page: Vorige pagina
+    next_page: Volgende pagina
+    sort_by: Sorteren op
+    per_page: Per pagina
+    jump_to_page: Ga naar pagina
+    sort:
+      recent_activity: Recente activiteit
+      newest: Nieuwste
+      oldest: Oudste
+      closing_soon: Sluit binnenkort
+      name: Naam
+      last_seen: Laatst gezien
+  onboarding_prompt:
+    title: Vertel ons iets over jouw groep
+    subtitle: Helpt ons tips en ondersteuning af te stemmen tijdens je proefperiode
+    pain_points_label: Wat zit er nu in de weg?
+    pain_points_hint: Kies er maximaal 2
+    description_label: Waarvoor is deze groep?
+    description_hint: Zichtbaar voor mensen die je uitnodigt
+    trial_intent_label: Welke discussie of welk besluit houdt je nu bezig?
+    trial_intent_placeholder: Optioneel
+    skip: Overslaan
+    save: Opslaan
+    saved: Opgeslagen
+    pains:
+      too_many_meetings: Vergaderingen lopen uit / te veel vergaderingen
+      confusing_email_or_chat: Onoverzichtelijke e-mailthreads of chat
+      decisions_get_stuck: Besluiten blijven hangen
+      not_everyone_can_participate: Lastig voor iedereen om mee te doen
+      poor_decision_records: Besluiten en redenen zijn niet duidelijk vastgelegd
+      few_voices_dominate: Een paar stemmen overheersen
+      unclear_who_decides: Onduidelijk wie beslist
+      voting_without_discussion: Stemmen zonder genoeg discussie
+  user_settings_page:
+    profile_and_preferences: Profiel & voorkeuren
+    security_and_accounts: Beveiliging & accounts
+    deactivate_or_delete: Deactiveren of verwijderen
+    edit_profile_description: Werk je naam, e-mailadres, profielfoto, tijdzone en taal bij.
+    notification_preferences_description: Kies hoe en wanneer je e-mails en pushmeldingen ontvangt.
+    mobile_settings_description: Beheer meldingen en apparaatinstellingen voor de mobiele app.
+    theme_description: Kies licht, donker of de instelling van je apparaat.
+    change_password_description: Wijzig het wachtwoord waarmee je inlogt.
+    passkeys_description: Log snel en veilig in met een passkey op je apparaat.
+    api_access: API-toegang
+    api_access_description: Bekijk je gebruikers-API-sleutel en groeps-ID's om agents en andere tools te koppelen.
+    merge_accounts_description: Voeg een ander Loomio-account samen met dit account.
+    sign_out_description: Log uit bij Loomio op dit apparaat.

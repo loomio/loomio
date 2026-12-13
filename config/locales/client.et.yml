@@ -1,0 +1,3394 @@
+---
+et:
+  install_app:
+    install_title: Paigalda %{site_name}
+    install_description: Lisa %{site_name} avakuvale kiiremaks ligipääsuks
+    install_button: Paigalda
+    ios_install_description: Ava Safaris Jaga ja vali Lisa avakuvale
+  start_trial:
+    title: Alusta Loomio tasuta prooviperioodi
+    intro: See osa on lihtne — täida see vorm tasuta prooviperioodi alustamiseks
+    lets_get_started: Hakkame pihta!
+    your_name: Sinu nimi
+    your_email: Sinu e-post
+    how_do_you_intend_to_use_loomio: Kuidas plaanid Loomiot kasutada?
+    what_decisions_do_you_need_to_make: Milliseid otsuseid pead tegema?
+    how_did_you_hear_about_loomio: Kust sa Loomiost kuulsid?
+    newsletter_intro: Kas soovid saada Loomio meeskonnalt uudiseid uute funktsioonide, kliendiintervjuude, kogemuslugude ja teadaannete kohta?
+    subscribe_to_newsletter: Telli Loomio uudiskiri
+    form_incomplete: Jätkamiseks täida kõik vormi väljad
+    success: Õnnestus!
+    taken_first_step: Oled astunud esimese sammu ühiste otsuste tegemiseks Loomioga.
+    account_created_for_you: Lõime kasutajakonto aadressile %{email} ja grupi Loomios.
+    please_sign_in_to_continue: Jätkamiseks logi sisse.
+    please_complete_this_field: Palun täida see väli
+    please_enter_a_valid_email_address: Palun sisesta kehtiv e-posti aadress
+    please_accept_the_terms: Palun nõustu tingimustega
+  tasks:
+    tasks: Ülesanded
+    your_tasks: Sinu ülesanded
+    permission_denied: Sul pole õigust seda ülesannet muuta
+    due_date: Tähtaeg
+    send_reminder: Saada meeldetuletus (kui pole tehtud)
+    no_reminder: Meeldetuletuseta
+    on_due_date: Tähtpäeval
+    1_day_before: 1 päev varem
+    2_day_before: 2 päeva varem
+    3_day_before: 3 päeva varem
+    7_day_before: 7 päeva varem
+    task_placeholder: Sisesta ülesanne ja {'@'}maini kedagi selle määramiseks
+    add_due_date: Lisa tähtaeg
+    task_updated_done: Ülesanne märgitud tehtuks!
+    task_updated_not_done: Ülesanne märgitud tegemata
+    status_todo: Teha
+    status_done: Tehtud
+    due_any: Mis tahes tähtaeg
+    due_overdue: Tähtaeg möödas
+    due_next_7_days: Järgmised 7 päeva
+    due_later: Hiljem
+    due_none: Tähtajata
+    assigned_anyone: Ükskõik kes
+    assigned_me: Mulle määratud
+    search_members: Otsi liikmeid
+    search_tasks: Otsi ülesandeid
+    no_open_tasks: Sul pole ühtegi avatud ülesannet.
+    no_matching_tasks: Ükski ülesanne ei vasta filtritele.
+    no_tasks_assigned: Sulle pole ülesandeid määratud
+  tips:
+    get_started_here: Tutvu Loomioga 4 lihtsa sammuga
+    youve_completed_all_the_steps: "\U0001F389 Oled kõik sammud läbinud!"
+    getting_started_checklist: Alustamise kontrollnimekiri
+    try_loomio_with_your_group: Proovi Loomiot oma grupiga
+    complete_these_steps_to_set_up_your_group: Läbi need sammud, et proovida Loomiot oma grupiga
+    hide:
+      title: Peida need nõuanded
+      hide_onboarding: Peida alustamise nõuanded
+      unhide_onboarding: Näita alustamise nõuandeid
+      helptext: |
+        <p>See eemaldab tiitliribalt „Alustamise kontrollnimekirja“.</p>
+        <p>Kui soovid selle hiljem tagasi tuua, saad külgriba seadetes valida <b>näita alustamise nõuandeid</b></p>
+    group:
+      invite_people:
+        title: Kutsu inimesi gruppi
+      start_a_discussion:
+        title: Alusta arutelu
+        helptext: |
+          <p>Loo arutelu, mida inimesed näevad pärast kutse vastuvõtmist.</p>
+          <p>Eesmärk on julgustada inimesi kirjutama Loomios oma esimene kommentaar.</p>
+          <p>Et see oleks lihtne, oleme lisanud malli <b>Harjutusarutelu</b>, mida saad kasutada.</p>
+        submit: Vaata arutelu malle
+      start_a_proposal:
+        title: Alusta ettepanekut
+        helptext: |
+          <p>Kasuta ettepanekut, et kirjeldada tegevusplaani ja küsida hääletamise teel tagasisidet.</p>
+          <p>Häälte laekudes näed toetust, muresid ja võimalusi seda täiustada.</p>
+          <p>Proovi kohe ettepanekut luua, kasutades harjutusettepaneku malli.</p>
+        submit: Vaata ettepaneku malle
+      share_an_outcome:
+        title: Jaga ettepaneku järeldust
+        helptext: |
+          <p>Kui ettepaneku tähtaeg saabub, hääletamine sulgub ja sul palutakse jagada järeldust.</p>
+          <p>Järelduses selgitad pärast häälte ja kommentaaride ülevaatamist, mida otsustati (või mis edasi saab).</p>
+          <p>Kui tähtaeg pole veel möödas, aga oled valmis edasi liikuma, saad valida <b>Sulge varem</b>.</p>
+        submit: Vaata ettepanekut
+        cancel: Tee seda hiljem
+  templates:
+    template_gallery: Mallide galerii
+    title_template: "%{title} mall"
+    title_templates: "%{title} mallid"
+    title_copy: "%{title} koopia"
+    copy_of_title: 'Koopia: %{title}'
+    loomio_default_templates: Loomio vaikemallid
+    which_templates_would_you_like_to_use: Milliseid malle soovid kasutada?
+    login_to_start_demo: See on Loomio demo. Oled teretulnud ringi vaatama.
+    sign_in_to_try_features: Kui soovid proovida hääletamist demo-otsuses või alustada oma organisatsioonile tasuta prooviperioodi, klõpsa „Logi sisse“.
+    click_button_to_start_demo: Tere tulemast! Hääletamise ja teiste võimaluste proovimiseks klõpsa Alusta demot.
+    welcome_to_your_demo: See on sinu enda demogrupp!
+    try_voting_to_see_it_work: Proovi ettepanekus hääletada, et näha, kuidas Loomio töötab.
+    delete_will_be_deleted_in_x_days: See demo kustutatakse %{x} päeva pärast.
+    to_use_loomio_with_your_org_start_trial: Kui oled valmis Loomiot oma organisatsiooniga proovima, alusta tasuta prooviperioodi.
+    templates: Mallid
+    make_a_copy: Tee koopia
+    invalid_template_file: See ei ole kehtiv Loomio mallifail
+    try_loomio: Proovi Loomiot
+    start_a_demo_group: Alusta demogruppi
+    start_a_demo: Alusta demot
+    demo_group: Demogrupp
+    play_with_an_example_group: Katseta näidisgrupiga
+    look_and_feel: Vaata, kuidas Loomio väikeses organisatsioonis välja näeb. Õpi rakendust seda proovides.
+    watch_then_start: Vaata videot ja klõpsa seejärel "Alusta demot", et Loomiot proovida
+    generating_demo: Oota hetk! Demo loomine võtab umbes 20 sekundit.
+    start_a_x_day_free_trial: Alusta %{day}-päevast tasuta prooviperioodi
+    ready_to_trial: Valmis Loomiot oma organisatsiooniga proovima?
+    start_a_no_obligation_x_day_trial: Alusta oma organisatsioonile Loomio grupp %{day}-päevase tasuta prooviperioodiga.
+    you_can_test_it_out: Saad kutsuda teisi liituma, siduda selle oma muude tööriistadega ja proovida otsuseid teha.
+    demo_created: Demogrupp on sinu jaoks loodud!
+    start_demo: Alusta demot
+    view_demo: Vaata demot
+    start_trial: Alusta prooviperioodi
+    start_free_trial: Alusta tasuta prooviperioodi
+    demo_needs_user: Demo alustamiseks pead registreeruma (või sisse logima) Loomio kasutajana. See on tasuta ja võtab vaid minuti.
+    trial_needs_user: Tere tulemast! Tasuta prooviperioodi alustamiseks logi sisse
+  doctypes:
+    youtube_video: YouTube'i video
+    image: Pilt
+    pdf: PDF
+    excel: Exceli tabel
+    document: Dokument
+    csv: CSV-fail
+    video: Video
+    text: Tekstifail
+    google_doc: Google'i dokument
+    google_sheet: Google'i arvutustabel
+    google_drive: Google Drive
+    pull_request: Tõmbepäring
+    trello_board: Trello tahvel
+    trello_card: Trello kaart
+  plan_names:
+    free: Tasuta
+    starter: Alustaja
+    trial: Prooviperiood
+    pro: Pro
+    pro_nonprofit: Pro MTÜ
+    community: Kogukond
+    small: Väike
+    medium: Keskmine
+    large: Suur
+    monthly: Kuupõhine
+    yearly: Aastapõhine
+  current_plan_button:
+    upgrade: Uuenda paketti
+    buy_now: Osta kohe
+    is_old_plan: Loomiol on uued lihtsad hinnapaketid
+    change_plan: Muuda paketti
+    view_plans: Vaata pakette
+    free_trial: Tasuta prooviperiood. %{days} päeva jäänud.
+    trial_expired: Sinu prooviperiood on lõppenud. Loomio kasutamise jätkamiseks uuenda paketti.
+    tooltip: Meie hinnad on suurepärased! Uuenda paketti juba täna ja naudi kõike, mida Loomio sinu grupile pakub.
+    was_gift_remaining: "%{days} päeva jäänud."
+    was_gift_expired: Sinu tasuta pakett on nüüd lõppenud.
+    subscription_ended: Sinu Loomio tellimus on lõppenud. Loomio kasutamise jätkamiseks uuenda palun paketti
+    was_gift_expired_or_mistake: 'Sinu tasuta pakett on nüüd lõppenud. Kui arvad, et tegemist on eksitusega, <a style=''text-decoration: underline'' href=''/contact''>võta meiega ühendust</a>.'
+  subscription_status:
+    plan: Pakett
+    state: Olek
+    members: Liikmed
+    active_members: Aktiivsed liikmed
+    max_threads: Max lõimi
+    max_members: Max liikmeid
+    expires_at: Aegub
+    renews_at: Uueneb
+    referral_code: Soovituskood
+    chargify_link: Arveldusportaal
+    referral_code_help: Kingi sõbrale soodustus ja saa ise krediiti!
+    manage_payment_details: Halda makseandmeid
+    manage_subscription: Halda tellimust
+    amount: Summa
+  loomio_tags:
+    show_tags_from_other_groups: Kuva silte teistest gruppidest
+    parent_group_and_subgroups_in_this_organization: Põhigrupp ja alamgrupid selles organisatsioonis
+    all_tags: Kõik sildid
+    show_all_tags_in_organization: Kuva kõik organisatsiooni sildid
+    show_tags_used_in_this_group: Kuva selles grupis kasutatavad sildid
+    only_show_tags_in_this_group: Kuva ainult selle grupi sildid
+    tags: Sildid
+    apply_tags: Rakenda sildid
+    select_tags: Vali sildid
+    filter_placeholder: Filtreeri silte
+    new_named_tag: Uus silt "%{name}"
+    new_tag: Uus silt
+    name_label: Nimi
+    color_label: Värv
+    pick_a_color: Vali värv
+    card_title: Kategooriasildid
+    edit_tags: Muuda silte
+    modal_title: Loo uus silt
+    modal_edit_title: Muuda silti
+    modal_destroy_title: Eemalda silt
+    destroy_tag: Kustuta silt
+    destroy_helptext: See kustutab selle sildi ja eemaldab selle kõigist grupi lõimedest. Kas oled kindel?
+    merge_tag: Ühenda silt
+    merge: Ühenda
+    merge_into: Ühenda sildiga
+    merge_helptext: Ühenda "%{name}" teise sildiga. Lõimed sildiga "%{name}" saavad selle asemel valitud sildi
+    tag_merged: Silt ühendatud
+    helptext: Siltidega saad vestlusi liigitada ja neid hiljem hõlpsalt üles leida
+    discussions_count_singular: "(%{count} lõim)"
+    discussions_count_plural: "(%{count} lõime)"
+    tag_created: Silt salvestatud
+    tag_destroyed: Silt kustutatud
+    tags_marked: Lõimed sildiga '%{name}' grupis %{groupName}
+    no_tags_present: Selle sildiga lõimi ei leitud. Proovi valida mõni teine
+    no_tags_in_group: Selles grupis pole veel kategooriasilte
+    only_admins_can_edit_tags: Ainult grupi %{group} administraatorid saavad silte luua, ümber nimetada või kustutada
+  poll_types:
+    proposal: ettepanek
+    count: registreerumine
+    check: meelsuskontroll
+    poll: hääletus
+    dot_vote: punktide jagamine
+    meeting: ajahääletus
+    ranked_choice: järjestamine
+    stv: STV-valimised
+    score: hindamishääletus
+    question: küsimuste voor
+  mention_notifications_count:
+    nobody_will_be_notified: Kedagi ei teavitata
+    one_person_will_be_notified: Teavitatakse 1 inimest
+    x_people_will_be_notified: Teavitatakse %{count} inimest
+  common:
+    commercial: Äriline
+    nonprofit: Mittetulunduslik
+    value: "%{value}"
+    admin_menu: Administraatori menüü
+    templates_admin_hint: Kuna oled grupi administraator, saad soovimatud mallid peita või kustutada ja ülejäänuid enda vajaduste järgi muuta.
+    api_docs: API dokumentatsioon
+    prefix_eg: nt %{val}
+    are_you_sure: Kas oled kindel?
+    loomio_help: Loomio abi
+    user_manual: Kasutusjuhend
+    visit_loomio_help: Külasta Loomio abi
+    help_and_guides: Abi ja juhendid
+    please_wait: Palun oota
+    optional: "(Valikuline)"
+    version: Versioon
+    none: Puudub
+    empty: Tühi
+    no_results_found: Tulemusi ei leitud
+    view: Vaata
+    or: või
+    history: Ajalugu
+    option: Valik
+    add: Lisa
+    you: Sina
+    expand: Laienda
+    all_day: Kogu päev
+    ok_got_it: Selge, sain aru
+    learn_more: Loe lisaks
+    read_more: Loe edasi
+    read: Loetud
+    unread: Lugemata
+    not_found: Ei leitud
+    time_zone: Ajavöönd
+    local_time: Kohalik aeg
+    attachments: Manused
+    template: Mall
+    links: Lingid
+    active_time_ago: Viimati aktiivne %{time_ago}
+    confirm_discard_changes: Loobu muudatustest?
+    something_went_wrong: Oi! Midagi läks valesti
+    check_for_errors_and_try_again: Kontrolli vormi vigu ja proovi uuesti
+    please_try_again: Proovi uuesti
+    time:
+      am: e.l.
+      pm: p.l.
+    closing_in: Sulgub %{time}
+    closed_ago: Suletud %{time}
+    opening_in: Avaneb %{time}
+    volume: Sagedus
+    notification_volume: Teavituste sagedus
+    group: Grupp
+    thread: Lõim
+    discussion: Arutelu
+    groups: Grupid
+    organization: Organisatsioon
+    organizations: Organisatsioonid
+    threads: Lõimed
+    decisions: Otsused
+    settings: Seaded
+    help: Abi
+    user_guide: Kasutusjuhend
+    anonymous: Anonüümne
+    required: Kohustuslik
+    email_address: E-posti aadress
+    minutes: Minutid
+    privacy:
+      privacy: Privaatsus
+      public: Avalik
+      open: Avatud
+      closed: Suletud
+      private: Privaatne
+      parent_members: Nähtav põhigrupile
+      secret: Salajane
+    selected: Valitud
+    today: täna
+    in_x_days: "%{x} päeva pärast"
+    date_range:
+      today: Täna
+      yesterday: Eile
+      thisweek: Sel nädalal
+      thismonth: Sel kuul
+      older: Vanemad
+    more_help: Rohkem abi
+    copy: Kopeeri
+    reset: Lähtesta
+    copy_text: Kopeeri tekst
+    copied: Kopeeritud lõikelauale
+    points_abbrev: Iga hääl on väärt %{score} punkti
+    total: Kokku
+    action:
+      print: Prindi
+      preview: Eelvaade
+      pin: Kinnita
+      unpin: Eemalda kinnitus
+      search: Otsi
+      filter: Filtreeri
+      back: Tagasi
+      next: Edasi
+      close: Sulge
+      reopen: Ava uuesti
+      add: Lisa
+      save: Salvesta
+      save_template: Salvesta mall
+      save_as_template: Salvesta mallina
+      fork_template: Kopeeri mall
+      export_json: Ekspordi JSON
+      import_json: Impordi JSON
+      move: Teisalda
+      save_changes: Salvesta muudatused
+      update_settings: Uuenda seadeid
+      reply: Vasta
+      edit: Muuda
+      rearrange: Järjesta ümber
+      remove: Eemalda
+      undo_remove: Võta eemaldamine tagasi
+      like: Meeldib
+      unlike: Eemalda meeldimine
+      update: Uuenda
+      cancel: Loobu
+      confirm: Kinnita
+      hide: Peida
+      unhide: Näita
+      show_more: Näita rohkem
+      show_fewer: Näita vähem
+      view_count_more: Vaata veel %{count}
+      view_count_responses: Vaata %{count} vastust
+      count_more: Veel %{count}
+      count_responses: "%{count} vastust"
+      view_all: Vaata kõiki
+      add_subgroup: Uus alamgrupp
+      loading: Laadimine
+      translate: Tõlgi
+      original: Originaal
+      upload: Laadi üles
+      uploading: Üleslaadimine
+      load_more: Laadi veel
+      share: Jaga
+      ok: OK
+      retry: Proovi uuesti
+      clear: Tühjenda
+      done: Valmis
+      start: Alusta
+      delete: Kustuta
+      discard: Hülga
+      restore: Taasta
+      unsubscribe: Loobu tellimusest
+      subscribe: Telli
+      unignore: Lõpeta eiramine
+      remind: Tuleta meelde
+      resend: Saada uuesti
+      send: Saada
+      joined: Liitunud
+      last_seen: Viimati nähtud
+      invite: Kutsu
+      resent: Kutse saadeti uuesti
+      redact: Varja
+      unredact: Taasta
+      export: Ekspordi
+      fork: Harusta
+      apply: Rakenda
+      add_people: Lisa inimesi
+      zoom: Suumi
+      align: Joonda
+      customize: Kohanda
+    formatting_help:
+      label: Vormindus
+      title: Vaata, kuidas teksti Markdowniga vormindada
+  merge_accounts:
+    email_may_belong_to_another_account: Kui see aadress kuulub teisele kontole, saad kontod ühendada
+    modal:
+      title: Ühenda kontod
+      helptext: Saad konto <strong>%{sourceEmail}</strong> ühendada kontoga <strong>%{targetEmail}</strong>. Klõpsa Kinnita ja aadressile %{targetEmail} saadetakse protsessi alustamiseks kinnituskiri.
+      helptext_and_signout: Saad konto <strong>%{sourceEmail}</strong> ühendada kontoga <strong>%{targetEmail}</strong>. Klõpsa Kinnita ja aadressile %{targetEmail} saadetakse protsessi alustamiseks kinnituskiri. Sind logitakse välja, et saaksid ühendamise lõpetamiseks sihtkontole sisse logida.
+      submit: Kinnita
+      flash: Kinnituskiri saadetud
+      flash_and_signout: Kinnituskiri saadeti aadressile %{targetEmail}. Oled nüüd välja logitud, et saaksid ühendamise lõpetamiseks sihtkontole sisse logida.
+      generic_helptext: Sisesta teise konto e-posti aadress. Kui see konto on olemas, saadab Loomio sellele kirja juhistega ühendamise kinnitamiseks.
+      email_label: Teise konto e-post
+      send_verification: Saada kinnituskiri
+      generic_flash_and_signout: Kui mõni konto kasutab seda e-posti aadressi, saadeti sellele kinnituskiri. Oled nüüd välja logitud, et saaksid jätkata teise kontoga.
+      destination_helptext: See konto (%{sourceEmail}) ühendatakse sihtkontoga. Sisesta sihtkonto e-posti aadress. Kui see on olemas, saadab Loomio sellele aadressile kirja ühendamise kinnitamiseks.
+      destination_email_label: Sihtkonto e-post
+    email_taken: Kahjuks on see e-posti aadress juba teise kasutajaga seotud. Kas see aadress kuulub sulle?
+    find_out_more: Loe lähemalt.
+    placeholder_modal_text: |
+      <p>Kui soovid kaks kontot ühendada, sisesta teisele kontole kuuluv e-posti aadress oma profiililehe e-posti väljale ja järgi ilmuvaid juhiseid.</p>
+      <p>Vajad abi? <a href="/contact" target="_blank">Võta meiega ühendust</a>.
+  emoji_picker:
+    search: Otsi
+    common: Sageli kasutatud
+  ordinal:
+    _1: '1.'
+    _2: '2.'
+    _3: '3.'
+    _4: '4.'
+    _5: '5.'
+    _6: '6.'
+    _7: '7.'
+    _8: '8.'
+    _9: '9.'
+    _10: '10.'
+  auth:
+    oauth_cancelled: Sisselogimine katkestati
+    switching_accounts: Kontode vahetamine. Logi sisse oma uue konto andmetega.
+  devise:
+    sessions:
+      signed_up: Registreerumine õnnestus
+    failure:
+      inactive: Selle e-posti aadressiga on seotud inaktiveeritud konto. Kui soovid oma konto uuesti aktiveerida, võta meiega ühendust.
+  error_page:
+    forbidden: Sul pole õigust seda teha.
+    forbidden_view: Sul pole õigust seda vaadata.
+    signed_in_account_tip: Võid olla sisse logitud valele kontole. Logi välja ja logi sisse teise e-posti aadressiga.
+    page_not_found: Lehte ei leitud. See võib olla kustutatud või teisaldatud.
+    internal_server_error: Serveri viga! Palun proovi uuesti.
+  verify_email_notice:
+    please_verify: Aitäh osalemast! Kontrolli oma e-posti, et leida link oma hääle kinnitamiseks.
+  previous_polls_page:
+    heading: 'Tegevused: %{name}'
+    polls_count: Kuvatakse %{loaded} / %{total} otsusest
+    search_activities: Otsi otsuseid
+  email_to_group:
+    email_released: E-kiri avaldatud ja alias loodud
+    not_available_to_trial_or_demo: See funktsioon pole proovi- ega demogruppidele saadaval
+    review_email: Vaata e-kiri üle
+    add_alias: Lisa alias
+    who_is_the_owner_of_email: Kellele kuulub %{email}?
+    is_name_the_owner_of_email: Kas %{name} on aadressi %{email} omanik?
+    all_email_will_belong_to_name: Kõik aadressilt %{email} saadetud sõnumid omistatakse kasutajale %{name}
+    email_aliases: Aliased ja eiratud aadressid
+    belongs_to_name: Kuulub kasutajale %{name}
+    block_email: Blokeeri aadress
+    no_emails_to_release: Ühtegi e-kirja ei oota avaldamist
+    release_rules: Avaldamisreeglid
+    confirm_block: Kas blokeerida see e-posti aadress?
+    confirm_block_body: Seda e-kirja ja kõiki tulevasi e-kirju saatjalt %{sender} eiratakse.
+    confirm_delete: Kas kustutada see e-kiri?
+    confirm_delete_body: See e-kiri kustutatakse. See ei mõjuta tulevasi e-kirju saatjalt %{sender}.
+    unreleased_emails: Avaldamata e-kirjad
+    start_a_discussion_by_email: Alusta arutelu e-kirjaga
+    send_email_to_start_discussion: Saada sellele aadressile e-kiri, et alustada oma grupis arutelu.
+    subject_body_attachments: E-kirja teemast saab arutelu pealkiri ja sisust kirjeldus. Kopeeritakse ka manused.
+    copy_address: Kopeeri aadress
+    email_me_this_address: Saada see aadress mulle e-postiga
+    email_address_copied_to_clipboard: E-posti aadress kopeeriti lõikelauale
+    forward_email_to_move_conversation: 'Nõuanne: edasta e-kirjavahetus Loomiosse, kui pead tegema otsuse või vestluse talletama.'
+  volume_levels:
+    loud: Vali
+    normal: Tavaline
+    quiet: Vaikne
+    mute: Vaigista
+    unmute: Tühista vaigistus
+  pin_event_form:
+    title: Kinnita ajajoonele
+    title_label: Pealkiri
+    hint: 'Vihje järgmiseks korraks: proovi enne nupule "Kinnita" klõpsamist teksti märgistada.'
+  change_volume_form:
+    mobile_channel: Mobiil
+    email_and_mobile_channel: E-post ja mobiil
+    volume_email_label: E-post
+    volume_push_label: Mobiil
+    delivery_method: Edastusviis
+    how_do_you_want_to_stay_updated: Kuidas soovid kursis püsida?
+    catch_up_daily_hint: Kokkuvõte on igapäevane e-kiri nägemata teavituste ja lugemata tegevusega
+    catch_up_every_second_day_hint: Kokkuvõte on ülepäeviti saadetav e-kiri nägemata teavituste ja lugemata tegevusega
+    catch_up_weekly_hint: Kokkuvõte on iganädalane e-kiri nägemata teavituste ja lugemata tegevusega
+    context_title:
+      thread: Lõime teavitusseaded
+      group: Grupi teavitusseaded
+      default: Vaikimisi teavitusseaded
+    context:
+      thread: selle lõime
+      group: selle grupi
+      default: liitutud gruppide
+    catch_up_only_option: Ainult kokkuvõte
+    no_email_updates_option: E-kirjadeta
+    no_push_updates_option: Mobiiliteavitusteta
+    in_app_only_option: Ainult rakenduses
+    catch_up_only_description: Kaasa %{context} tegevus minu kokkuvõttesse
+    catch_up_only_with_notifications_description: Kaasa %{context} teavitused ja muu tegevus minu kokkuvõttesse
+    no_email_updates_description: Ära saada mulle e-kirju %{context} tegevuse kohta
+    no_push_updates_description: Ära saada mobiiliteavitusi %{context} tegevuse kohta
+    email_when_notified_description: Saada mulle e-kiri, kui saan teavituse
+    email_when_notified_with_catch_up_description: Saada mulle e-kiri, kui saan teavituse, ja kaasa ülejäänu kokkuvõttesse
+    push_when_notified_description: Saada mobiiliteavitus, kui saan teavituse
+    push_when_notified_with_catch_up_description: Saada mobiiliteavitus, kui saan teavituse, ja kaasa ülejäänu kokkuvõttesse
+    email_all_activity_description: Saada mulle e-kiri %{context} iga tegevuse korral
+    push_all_activity_description: Saada mobiiliteavitus %{context} iga tegevuse korral
+    all_activity_option: Kogu tegevus
+    when_notified_option: Teavituse korral
+    muted_option: Vaigistatud
+    off_option: Väljas
+    volume_channel_label: Kuidas sind teavitame?
+    email_channel: E-post
+    push_channel: Mobiil
+    email_and_push_channel: E-post ja mobiil
+    when_do_you_want_to_be_emailed: Millal soovid e-kirju saada?
+    when_do_you_want_to_be_emailed_thread: Millal soovid selle lõime kohta e-kirju saada?
+    change_your_email_settings: Muuda oma e-posti seadeid
+    when_would_you_like_to_be_emailed_discussion: Millal soovid selle arutelu kohta e-kirju saada?
+    when_would_you_like_to_be_emailed_poll_type: Millal soovid selle %{poll_type} kohta e-kirju saada?
+    when_would_you_like_to_be_emailed_group: Millal soovid selle grupi kohta e-kirju saada?
+    changes_all_discussions_and_polls_in_group: See muudab seadet kõigi grupi arutelude ja hääletuste jaoks.
+    apply_to_all_threads_in_group: Rakenda need seaded kõigile grupi %{group} lõimedele
+    what_do_the_options_mean: Mida valikud tähendavad?
+    what_the_options_mean: Mida valikud tähendavad
+    loud_desc: Iga kord, kui keegi osaleb
+    normal_desc: Kui keegi teavitab mind
+    quiet_desc: Mitte kunagi
+    loud_option: Alati, kui keegi osaleb (Kogu tegevus)
+    normal_option: Kui keegi soovib minu tähelepanu (Teavitamisel)
+    quiet_option: Selle lõime kohta e-kirju ei saadeta (Väljas)
+    quiet_explained: Sulle ei saadeta e-kirju isegi siis, kui keegi püüab sind teavitada.
+    normal_explained: Kui keegi sisestab sinu nime arutelu või hääletuse väljale „Teavita“ või {'@'}mainib gruppi.
+    normal_excludes_mentioning_html: Eraldi seade kehtib selle kohta, kui keegi sind {'@'}mainib (nt sulle kommentaaris vastates). <a href="%{url}">Klõpsa siia, et muuta @mainimiste seadeid</a>
+    loud_explained: Sulle saadetakse e-kiri iga kord, kui lisatakse uus kommentaar, keegi hääletab või alustab hääletust või lõime.
+    explain_scope:
+      thread: See muudab, millal sind sellest lõimest teavitatakse
+      group: See muudab, millal sind kõigist grupi lõimedest teavitatakse
+    simple:
+      label: Teavitused
+      loud: Tellitud
+      normal: Tavaline
+      quiet: Eira
+      question: Millal soovid teavitusi saada?
+      loud_explain: iga tegevuse korral
+      normal_explain: kui keegi küsib sinu tähelepanu
+      quiet_explain: teavitusi ei saadeta
+    aria_label: E-posti seadete muutmise vorm
+    loud_label: Kogu tegevus
+    normal_label: Teadaanded
+    quiet_label: E-kirju pole
+    mute_label: Vaigista
+    saved: Teavituste seaded uuendatud
+    discussion:
+      title: Lõime e-kirjad
+      loud_description: Sulle saadetakse e-kiri kogu selle lõime tegevuse kohta.
+      normal_description: Sulle saadetakse e-kiri ainult selle lõime olulise tegevuse kohta.
+      quiet_description: Sulle ei saadeta e-kirju selle lõime tegevuse kohta.
+      apply_to_all: Rakenda need seaded kõigile selle grupi aruteludele.
+      group: Muuda grupi teavitusi
+      user: Muuda kasutaja teavituste seadeid
+      messages:
+        loud: Saad e-kirja selle lõime tegevuste kohta.
+        normal: Saad e-kirja selle lõime ettepanekute kohta.
+        quiet: Selle lõime kohta sulle e-kirju ei saadeta.
+    membership:
+      title: 'Teavitused: %{title}'
+      loud_description: Saad e-kirja iga kord, kui selles grupis midagi toimub.
+      normal_description: Saad e-kirja iga kord, kui selles grupis midagi toimub.
+      quiet_description: Selle grupi tegevuste kohta sulle e-kirju ei saadeta.
+      apply_to_all: Rakenda need seaded kõigile mu gruppidele.
+      apply_to_organization: Rakenda kõigile organisatsiooni %{organization} gruppidele
+      messages:
+        loud: Saad e-kirja kõigi selle grupi tegevuste kohta.
+        normal: Saad e-kirja ainult selle grupi teadaannete kohta.
+        quiet: Selle grupi kohta sulle e-kirju ei saadeta.
+    all_groups:
+      title: Teavituste eelistused kõigile gruppidele
+      loud_description: Saad e-kirja kõigi oma gruppide kõigi tegevuste kohta.
+      normal_description: Saad e-kirja ainult oma gruppide oluliste tegevuste kohta.
+      quiet_description: Ühegi oma grupi tegevuste kohta sulle e-kirju ei saadeta.
+      messages:
+        loud: Saad e-kirja kõigi oma gruppide kõigi tegevuste kohta.
+        normal: Saad e-kirja ainult oma gruppide teadaannete kohta.
+        quiet: Ühegi oma grupi kohta sulle e-kirju ei saadeta.
+    user:
+      title: E-posti seaded uutele gruppidele
+      loud_description: Saad e-kirja iga kord, kui uutes gruppides, millega liitud, midagi toimub.
+      normal_description: Saad e-kirja teadaannete kohta uutes gruppides, millega liitud.
+      quiet_description: Uute gruppide, millega liitud, tegevuste kohta sulle e-kirju ei saadeta.
+      apply_to_all: Rakenda need seaded kõigile mu gruppidele.
+      messages:
+        loud: Saad e-kirja kõigi uute gruppide tegevuste kohta.
+        normal: Saad e-kirja uute gruppide teadaannete kohta.
+        quiet: Uute gruppide kohta sulle e-kirju ei saadeta.
+  push_notifications:
+    title: Tõuketeavitused
+    subtitle: Saa teavitusi selles brauseris
+    not_supported: Tõuketeavitused pole selles brauseris saadaval
+    ios_add_to_home_screen_before_enabling: Kasuta iPhone'is või iPadis nuppu Jaga, et lisada Loomio avakuvale. Ava Loomio uuest ikoonist ja luba seejärel tõuketeavitused siin.
+    permission_denied: Tõuketeavitused on sinu brauseri seadetes blokeeritud
+    manage_devices: Halda tõuketeavituste seadmeid
+    enabled: Tõuketeavitused on selles brauseris lubatud
+    disabled: Tõuketeavitused on selles brauseris keelatud
+    device_removed: Tõuketeavituste seade eemaldatud
+    enable_device: Luba selles brauseris
+    disable_device: Keela selles brauseris
+    devices: Lubatud brauserid
+    browser_device: Brauser
+    remove_device: Eemalda brauser
+    enable_from_loomio: Luba tõuketeavitused Loomiosse sisse logituna teavituste seadetest
+  lock_thread_modal:
+    body: Lukusta lõimed, et eemaldada need avatud lõimede loendist ja takistada kommenteerimist.
+    explanation: Lukusta lõimed, et takistada kommenteerimist ja edasisi muudatusi
+  inbox:
+    clear: Tühjenda
+    latest: Viimased
+    unread: Lugemata
+    closing_in: 'Lõpeb '
+  sign_up_form:
+    password_label: 'Parool:'
+    password_confirmation_label: 'Parool uuesti:'
+  signed_out_modal:
+    aria_label: Seanss lõppes
+    title: Sinu seanss on lõppenud
+    message: Sind on teisest aknast välja logitud. Jätkamiseks logi uuesti sisse.
+    ok: OK
+  comment_reply_form:
+    aria_label: Lisa vastus
+  comment_form:
+    add_a_comment: Lisa kommentaar
+    attachments:
+      add_attachment: Lisa fail
+      remove_attachment: Eemalda manus
+    messages:
+      created: Kommentaar lisatud
+      replied: Kasutajat %{name} teavitati vastusest
+      updated: Kommentaar uuendatud
+      destroyed: Kommentaar kustutatud
+      removed: Kommentaar eemaldatud
+      too_long: Kommentaar tohib olla kuni %{count} tähemärki pikk
+    say_something: Ütle midagi...
+    share_your_thoughts: Jaga oma mõtteid…
+    type_at_to_notify_people: Inimeste teavitamiseks sisesta {'@'}
+    edit_comment: Muuda kommentaari
+    delete_comment: Kustuta kommentaar
+    cancel_reply: Tühista vastus
+    confirm_delete_message: Kas soovid kindlasti selle kommentaari kustutada?
+    confirm_delete: Kustuta kommentaar
+    in_reply_to: Vastus kasutajale %{name}
+    share_on_poll: Esita küsimus või jaga uut infot
+    write_a_comment: Kirjuta kommentaar...
+    post_comment: Postita kommentaar
+    submit_button:
+      label: Postita
+    private_privacy_notice: Sinu kommentaar on nähtav ainult grupi %{groupName} liikmetele.
+    public_privacy_notice: Sinu kommentaar on veebis kõigile nähtav.
+    sign_in: Osalemiseks logi sisse
+  sidebar:
+    getting_started: Alustamine
+    get_mobile_app: Hangi mobiilirakendus
+    get_mobile_app_subtitle: Ole kursis, arutle ja hääleta telefonis
+    add_profile_picture: Lisa profiilipilt
+    add_profile_picture_subtitle: Aita teistel sind ära tunda
+    user_settings: Kasutaja seaded
+    my_groups: Minu grupid
+    other_groups: Teised grupid
+    all_groups: Kõik grupid
+    invite_only_discussions: Kutsega arutelud
+    direct_discussions: Otsearutelud
+    direct_threads: Otselõimed
+    unread_discussions: Lugemata arutelud
+    unread_discussions_count: Lugemata arutelud (%{count})
+    unread_threads: Lugemata lõimed
+    unread_threads_count: Lugemata lõimed (%{count})
+    votes_count: 1 hääl | {count} häält
+    new_group: Uus grupp
+    new_subgroup: Uus alamgrupp
+    start_subgroup: Uus alamgrupp
+    explore: Avalikud grupid
+    explore_groups: Avasta gruppe
+    find_a_group: Leia grupp
+    start_decision: Uus otsus
+    more_groups: Veel gruppe
+    template_gallery: Mallide galerii
+    examples_and_templates: Näited ja mallid
+    help_docs: Kasutusjuhend
+    a_detailed_guide_to_loomio: Põhjalik Loomio juhend
+    talk_to_the_loomio_team: Räägi Loomio tiimiga
+    aria_labels:
+      heading: Külgriba
+      threads_list: Lõimede toimingud
+      groups_list: Grupid
+      user_list: Kasutaja toimingud
+  strand_nav:
+    jump_to: Liigu kohta
+    timeline: Ajajoon
+    top: Üles
+    start: Algus
+    bottom: Alla
+    latest: Uusimad
+    newest: Uusimad
+    new_to_you: Sulle uued
+    unread: Lugemata
+    oldest: Vanimad
+    return: Tagasi
+    end: Lõpp
+    notifications: Teavitused
+    email_all_activity: E-kiri kogu tegevusest
+    email_notifications: E-kiri teavituse korral
+    email_none: E-kirjadeta
+    email_and_push_when_notified: E-kiri ja mobiil teavituse korral
+    email_when_notified: E-kiri teavituse korral
+    push_when_notified: Mobiil teavituse korral
+    daily_catch_up_email: Igapäevane kokkuvõtte e-kiri
+    catch_up_email_every_second_day: Kokkuvõtte e-kiri üle päeva
+    weekly_catch_up_email: Iganädalane kokkuvõtte e-kiri
+    in_app_only: Ainult rakenduses
+    email_and_device_when_notified: E-kiri ja mobiil – teavituse korral
+    device_notification_when_notified: Mobiiliteavitus teavituse korral
+    no_notifications: Teavitusteta
+    newest_first: Uusimad enne
+    oldest_first: Vanimad enne
+    showing_latest: Kuvatakse uusimad
+    showing_unread: Kuvatakse lugemata
+    add_comment: Lisa kommentaar
+    start_decision: Alusta otsust
+  search_modal:
+    all_content: Kogu sisu
+    best_match: Parim vaste
+    any_tag: Mis tahes silt
+    all_subgroups: Kõik alamgrupid
+    parent_only: Ainult põhigrupp
+  navbar:
+    thread_nav: Lõime menüü
+    search_discussions_in_group: Otsi arutelusid grupis %{name}
+    search_polls: Otsi hääletusi grupis %{name}
+    search_members: Otsi liikmeid grupis %{name}
+    search_subgroups: Otsi liikmeid grupis %{name}
+    search_members_short: Otsi liikmeid
+    search_files_short: Otsi faile
+    search_subgroups_short: Otsi alamgruppe
+    search_files: 'Otsi faile: %{name}'
+    recent_title: Mine töölauale
+    unread_title: Vaata lugemata tegevusi
+    notifications: Teavituste paneel
+    search:
+      close: Sulge otsingupaneel
+      placeholder: Otsi
+      loading: Tulemuste laadimine...
+      comments: Kommentaarid
+    sign_in: Logi sisse
+    toggle_sidebar: Lülita külgriba
+    open_sidebar: Ava külgriba
+    close_sidebar: Sulge külgriba
+    logo_title: Avaleht
+    group_and_subgroups: "%{group} ja alamgrupid"
+  user_dropdown:
+    pin_sidebar: Kinnita külgriba
+    unpin_sidebar: Eemalda külgriba kinnitus
+    enable_beta_features: Luba beetafunktsioonid
+    disable_beta_features: Keela beetafunktsioonid
+    theme: Teema
+    light: Hele
+    light_blue: Helesinine
+    dark: Tume
+    dark_blue: Tumesinine
+    os: OS
+    button_label: Kasutajamenüü
+    edit_profile: Muuda profiili
+    email_settings: Teavituste seaded
+    mobile_app_settings: Mobiiliseaded
+    help: Abi
+    whats_new: Mis on uut
+    contact_site_name: 'Võta ühendust: %{site_name}'
+    contact_support: Võta ühendust toega
+    sign_out: Logi välja
+    beta_collab: "\U0001F9EA Beetafunktsioonid lubatud!"
+    outcomes: Järeldused
+  strand_members_list:
+    manage_thread_members: Halda lõime liikmeid
+    find_or_invite_people: Otsi või kutsu inimesi
+    invite_or_notify_explanation: Uued inimesed kutsutakse lõime. Juba lõimes olevaid inimesi teavitatakse uuesti.
+    invite_or_notify: Kutsu või teavita
+    member_page_count: "%{first}–%{last} / %{total}"
+    guest_access_info: E-postiga kutsutud külalised saavad selles lõimes osaleda ilma juurdepääsuta grupi teistele lõimedele
+    notify_members_or_invite_guests_info: Teavita grupi liikmeid nime järgi või kutsu mitteliikmeid e-posti aadressiga. Kutsutud külalised saavad selles lõimes osaleda, kuid neil puudub juurdepääs grupi teistele lõimedele.
+    notify_members_info: Sisesta grupi liikmete nimed, et neid sellest lõimest teavitada.
+    specified_voters_only_warning: Selles lõimes on hääletusi, kus saavad hääletada ainult valitud inimesed. Kellegi siia lisamine ei anna talle hääleõigust — kasuta selle asemel hääletusel valikut "lisa hääletajaid".
+  membership_card:
+    thread_members: Lõime liikmed
+    group_members: Grupi liikmed
+    discussion_members: Arutelu liikmed
+    poll_members: "%{pollType} liikmed"
+    voters: Hääletajad
+    invite_to_group: Kutsu gruppi
+    invite_to_discussion: Kutsu arutelusse
+    invite_to_poll: Kutsu hääletama
+    invite_to_wip_poll: Kutsu tagasisidet andma
+    invitations: Kutsed
+  membership_notification_history:
+    invitation_delivery_history: Kutsete kohaletoimetamise ajalugu
+    email_delivery_blocked: Loomio on blokeerinud e-kirjade saatmise sellele aadressile
+    delivery_result:
+      delivered: Kohale toimetatud
+      failed: Ebaõnnestus
+    could_not_load_history: Teavituste ajalugu ei õnnestunud laadida
+    no_invitations_recorded: Kutseid pole salvestatud
+    membership_created: Kutse
+    membership_resent: Kutse uuesti saadetud
+    no_custom_message: Kohandatud sõnum puudub
+    pending: E-kiri ootel
+    not_sent: E-kirja saatmist pole registreeritud
+    sent: Edastatud e-posti teenusele
+    delivered: Saaja meiliserver võttis vastu
+    delayed: Teatati kohaletoimetamise viivitusest
+    rejected: E-kiri lükati tagasi
+    bounced: Teatati tagasipõrkest
+    complained: Teatati rämpspostikaebusest
+    skipped: E-kirja ei saadetud
+  membership_dropdown:
+    view_profile: Vaata profiili
+    set_name_and_username: Määra nimi ja kasutajanimi
+    set_title: Määra tiitel
+    resend: Saada kutse uuesti
+    invitation_resent: Kutse uuesti saadetud
+    make_coordinator: Tee administraatoriks
+    demote_coordinator: Eemalda administraatori roll
+    revoke_admin: Eemalda administraatori roll
+    make_delegate: Määra delegaadiks
+    revoke_delegate: Eemalda delegaadi roll
+    remove_from:
+      discussion: Eemalda arutelust
+      group: Eemalda grupist
+      poll: 'Eemalda: %{pollType}'
+    cancel_invitation: Tühista kutse
+  notification_nouns:
+    comment: kommentaar
+    discussion: arutelu
+    outcome: järeldus
+    stance: hääl
+  notifications:
+    header: Teavitused
+    no_notifications: Sul ei ole ühtegi teavitust
+    email_subject:
+      unknown_sender: Vaata üle tundmatult saatjalt saadud e-kiri
+      comment_replied_to: "%{actor} vastas sulle: %{title}"
+      discussion_announced: "%{title}"
+      discussion_edited: "%{actor} muutis arutelu konteksti: %{title}"
+      discussion_closed: "%{actor} sulges arutelu: %{title}"
+      thread_locked: "%{actor} lukustas lõime: %{title}"
+      invitation_accepted: "%{actor} võttis vastu sinu kutse liituda: %{title}"
+      membership_created: "%{actor} kutsus sind liituma: %{title} (%{site_name})"
+      membership_resent: "%{actor} kutsus sind liituma: %{title} (%{site_name})"
+      membership_requested: "%{actor} palus liituda: %{title}"
+      membership_request_approved: "%{actor} kinnitas sinu liitumistaotluse: %{title}"
+      membership_request_declined: 'Sinu liitumistaotlus lükati tagasi: %{title}'
+      new_comment: "%{actor} kommenteeris: %{title}"
+      new_coordinator: "%{actor} määras sind administraatoriks: %{title}"
+      new_delegate: "%{actor} määras sind hääleõigusega delegaadiks: %{title}"
+      new_discussion: "%{title}"
+      outcome_announced: "%{poll_type} – järeldus: %{title}"
+      outcome_created: "%{poll_type} – järeldus: %{title}"
+      outcome_updated: "%{poll_type} – järeldust muudeti: %{title}"
+      outcome_review_due: 'Aeg on üle vaadata järeldus: %{title}'
+      poll_announced: 'Hääleta: %{title}'
+      poll_closed_by_user: "%{actor} sulges (%{poll_type}): %{title}"
+      poll_closing_soon: "%{poll_type} sulgub 24 tunni pärast: %{title}"
+      poll_closing_soon_author: 'Sinu %{poll_type} sulgub 24 tunni pärast: %{title}'
+      poll_created: "%{poll_type}: %{title}"
+      poll_edited: "%{actor} uuendas (%{poll_type}): %{title}"
+      poll_expired: "%{poll_type} on suletud: %{title}"
+      poll_expired_author: 'Avalda järeldus: %{title}'
+      poll_option_added: "%{actor} lisas valikuid: %{title}"
+      poll_reopened: 'Hääletust pikendati: %{title}'
+      poll_reminder: "%{actor} tuletab meelde hääletada: %{title}"
+      poll_reminder_wip: "%{actor} tuletab meelde tagasisidet anda: %{title}"
+      reaction_created: "%{actor} reageeris %{reaction} sinu %{model} peale: %{title}"
+      stance_created: "%{actor} hääletas: %{title}"
+      stance_updated: "%{actor} hääletas: %{title}"
+      stance_created_option: "%{actor} hääletas %{option}: %{title}"
+      user_added_to_group: "%{actor} lisas sind gruppi: %{title}"
+      user_mentioned: "%{actor} mainis sind: %{title}"
+      group_mentioned: "%{actor} mainis gruppi: %{title}"
+      user_reminded: "%{actor} tuletab meelde hääletada: %{title}"
+    with_title:
+      unknown_sender: Palun vaata üle tundmatult saatjalt saabunud e-kiri
+      comment_replied_to: "%{actor} vastas sulle: %{title}"
+      discussion_announced: "%{actor} kutsus sind arutellu: %{title}"
+      discussion_edited: "%{actor} muutis arutelu konteksti: %{title}"
+      discussion_closed: "%{actor} sulges arutelu: %{title}"
+      thread_locked: "%{actor} lukustas lõime: %{title}"
+      invitation_accepted: "%{actor} võttis vastu sinu kutse liituda: %{title}"
+      membership_created: "%{actor} kutsus sind liituma grupiga %{title} keskkonnas %{site_name}"
+      membership_resent: "%{actor} kutsus sind liituma grupiga %{title} keskkonnas %{site_name}"
+      membership_requested: "%{actor} palus luba liituda grupiga %{title}"
+      membership_request_approved: "%{actor} kinnitas sinu liitumistaotluse grupiga %{title}"
+      membership_request_declined: Sinu taotlus liituda grupiga %{title} lükati tagasi
+      new_comment: "%{actor} kommenteeris: %{title}"
+      new_coordinator: "%{actor} määras sind grupi %{title} administraatoriks"
+      new_delegate: "%{actor} määras sind hääleõigusega esindajaks grupis %{title}"
+      new_discussion: "%{actor} alustas arutelu: %{title}"
+      outcome_announced: "%{actor} avaldas järelduse (%{poll_type}): %{title}"
+      outcome_created: "%{actor} avaldas järelduse (%{poll_type}): %{title}"
+      outcome_updated: "%{actor} uuendas järeldust (%{poll_type}): %{title}"
+      outcome_review_due: 'On aeg üle vaadata järeldus: %{title}'
+      poll_announced: "%{actor} kutsus sind hääletama: %{title}"
+      poll_closed_by_user: "%{actor} sulges hääletuse (%{poll_type}): %{title}"
+      poll_closing_soon: "%{poll_type} sulgub 24 tunni pärast: %{title}"
+      poll_closing_soon_author: 'Sinu %{poll_type} sulgub 24 tunni pärast: %{title}'
+      poll_created: "%{actor} lõi uue (%{poll_type}): %{title}"
+      poll_edited: "%{actor} uuendas (%{poll_type}): %{title}"
+      poll_expired: "%{poll_type} on suletud: %{title}"
+      poll_expired_author: 'Jaga oma %{poll_type} järeldust: %{title}'
+      poll_option_added: "%{actor} lisas valikuid: %{title}"
+      poll_reopened: "%{actor} avas %{poll_type} uuesti: %{title}"
+      poll_reminder: "%{actor} tuletab meelde hääletada: %{title}"
+      poll_reminder_wip: "%{actor} tuletab meelde tagasisidet anda: %{title}"
+      reaction_created: "%{actor} reageeris %{reaction} sinu %{model} peale: %{title}"
+      stance_created: "%{actor} hääletas: %{title}"
+      stance_updated: "%{actor} hääletas: %{title}"
+      stance_created_option: "%{actor} hääletas %{option}: %{title}"
+      user_added_to_group: "%{actor} lisas sind gruppi: %{title}"
+      user_mentioned: "%{actor} mainis sind: %{title}"
+      group_mentioned: "%{actor} mainis gruppi: %{title}"
+      user_reminded: "%{actor} tuletab meelde hääletada: %{title}"
+    without_title:
+      unknown_sender: Vaata üle tundmatu saatja e-kiri
+      discussion_announced: "%{actor} kutsus sind arutelusse"
+      discussion_edited: "%{actor} muutis arutelu konteksti"
+      discussion_closed: "%{actor} sulges arutelu"
+      thread_locked: "%{actor} lukustas lõime"
+      group_announced: "%{actor} kutsus sind gruppi"
+      comment_replied_to: "%{actor} vastas sulle"
+      new_discussion: "%{actor} alustas arutelu"
+      new_comment: "%{actor} kommenteeris arutelus"
+      membership_created: "%{actor} kutsus sind grupiga liituma"
+      membership_resent: "%{actor} kutsus sind grupiga liituma"
+      membership_requested: "%{actor} soovib sinu grupiga liituda"
+      membership_request_approved: "%{actor} kiitis heaks sinu liitumistaotluse: %{title}"
+      membership_request_declined: 'Sinu liitumistaotlus lükati tagasi: %{title}'
+      outcome_announced: "%{actor} jagas %{poll_type} järeldust"
+      outcome_created: "%{actor} jagas %{poll_type} järeldust"
+      outcome_updated: "%{actor} uuendas järeldust"
+      outcome_review_due: Aeg on %{poll_type} järeldus üle vaadata
+      poll_announced: "%{actor} kutsus sind hääletama (%{poll_type})"
+      poll_announced_wip: "%{actor} ootab sinu tagasisidet (%{poll_type})"
+      poll_closed_by_user: "%{actor} sulges: %{poll_type}"
+      poll_closing_soon: "%{poll_type} sulgub 24 tunni pärast"
+      poll_closing_soon_author: Sinu %{poll_type} sulgub 24 tunni pärast
+      poll_created: "%{actor} lõi: %{poll_type}"
+      poll_edited: "%{actor} uuendas: %{poll_type}"
+      poll_expired: "%{poll_type} on suletud"
+      poll_expired_author: Jaga oma %{poll_type} järeldust
+      poll_option_added: "%{actor} lisas valikuid: %{poll_type}"
+      poll_reopened: "%{actor} avas uuesti: %{poll_type}"
+      poll_reminder: "%{actor} tuletab sulle meelde hääletada"
+      poll_reminder_wip: "%{actor} tuletab sulle meelde tagasisidet anda"
+      reaction_created: "%{actor} lisas reaktsiooni %{reaction}: sinu %{model}"
+      stance_created: "%{actor} hääletas"
+      stance_updated: "%{actor} hääletas"
+      stance_created_option: "%{actor} hääletas: %{option}"
+      user_mentioned: "%{actor} mainis sind"
+      group_mentioned: "%{actor} mainis gruppi"
+      user_reminded: "%{actor} tuletab sulle meelde hääletada"
+    hints:
+      poll_closing_soon: Praegu on hea aeg hääletada, oma meelt muuta või teisi osalema julgustada.
+      poll_closing_soon_author: Võid inimestele hääletamist meelde tuletada või tähtaega pikendada.
+      outcome_review_due: Kaalu tagasisidehääletuse või uue arutelu alustamist, et küsida mõtteid otsuse elluviimise kohta.
+  discussion_fork_actions:
+    helptext: Vali üksused, mida soovid teise arutellu teisaldada
+    move: Teisalda
+    search_placeholder: Otsi arutelu pealkirja järgi
+    moved: Kommentaaride teisaldamine, see võib hetke aega võtta
+    move_to_existing_thread: Teisalda olemasolevasse arutellu
+    start_new_thread: Või alusta uut arutelu
+  discussion_template:
+    browse_public_templates: Sirvi malligaleriid
+    browse_example_templates: Sirvi näidismalle
+    example_templates: Näidismallid
+    example_discussion_templates: Arutelude näidismallid
+    start_a_new_discussion: Alusta uut arutelu
+    start_discussion: Alusta arutelu
+    start_a_direct_discussion: Alusta otsearutelu
+    discussion_template_saved: Arutelumall salvestatud
+    these_are_public_templates: Saad neid malle kopeerida või oma grupile sobivaks muuta
+    browse_public_templates_hint: Loo uus tühi arutelumall või kasuta näidist lähtepunktina.
+    browse_example_use_hint: Klõpsa malli pealkirjal, et <b>alustada arutelu</b>.
+    browse_example_fork_hint: "<b>Klõpsa harundamise ikoonil</b>, et luua näidise põhjal uus arutelumall."
+    browse_example_make_a_copy_hint: "<b>Klõpsa kopeerimise ikoonil</b>, et luua näidise põhjal uus arutelumall"
+    new_discussion_template_title: Uus arutelumall
+    new_template_from_blank: Uus tühi mall
+    new_template_from_blank_subtitle: Loo uus mall, mis sobib sinu organisatsiooni töökorraldusega
+    these_are_templates: Need on sinu grupi arutelumallid.
+    these_are_templates_v3: Need on sinu grupi arutelumallid. Uue arutelu alustamiseks klõpsa mallil.
+    these_are_templates_admin_hint: Saad peita mallid, mida sa ei kasuta, ja muuta ülejäänud endale sobivaks.
+    process_name_placeholder: nt Iganädalane koosolek
+    process_subtitle_placeholder: nt Lühike iganädalane meeskonna ülevaade
+    default_title_placeholder: nt Kiirkoosolek – 15. jaanuar
+    default_title_label: Vaikimisi pealkiri
+    default_title_hint: Eeltäida pealkirjaväli muudetava tekstiga. See on valikuline – kui sa pole kindel, jäta tühjaks.
+    title_placeholder_label: Näidispealkiri
+    title_placeholder_hint: Pealkirjavälja taustal kuvatav näide
+    title_placeholder_placeholder: nt Selline näeb välja taustatekst
+    example_description_label: Näidiskirjeldus
+    example_description_placeholder: Lisa mall, mida inimesed saavad uue lõime alustamiseks kasutada
+    hidden_templates: Peidetud mallid
+    more_templates: Rohkem malle
+    fewer_templates: Vähem malle
+    show_hidden_templates: Kuva peidetud mallid
+    show_fewer: Kuva vähem
+    choose_a_group: Vali grupp
+    default_templates: Vaikimisi mallid
+    or_start_a_direct_discussion: Või alusta otsearutelu
+    choose_group_for_templates: Vali grupp, et näha selle arutelumalle
+    start_direct_discussion: Alusta otsearutelu
+    confirm_delete: Kas oled kindel, et soovid selle arutelumalli kustutada?
+    add_poll_template: Lisa hääletusmall
+    add_poll_template_help: Vali hääletusmallid, mis aitavad selle protsessi lõpule viia
+    recommended_poll_templates: Soovitatud hääletusmallid
+    share_in_template_gallery: Jaga seda malli avalikus malligaleriis
+    poll_templates: Hääletusmallid
+    poll_templates_help: Siin valitud mallid kuvatakse esimestena, kui keegi klõpsab „Alusta hääletust“
+    start_direct_discussion_from_blank: Alusta otsearutelu tühjast mallist
+    default_to_direct_discussion: Määra arutelu grupi välja vaikeväärtuseks „Puudub (otsearutelu)“
+    default_to_direct_discussion_helptext: Kasuta seda, kui soovid, et inimesed alustaksid sellest mallist otsearutelusid.
+  discussion_form:
+    none_invite_only_discussion: Puudub (ainult kutsega arutelu)
+    none_direct_discussion: Puudub (otsearutelu)
+    direct_discussion_hint: Otsearutelu on nähtav ainult sinu kutsutud inimestele. Seda ei kuvata ühegi grupi arutelude loendis — leiad selle lehelt Otsearutelud.
+    new_discussion_template: Uus arutelumall
+    edit_discussion_template: Muuda arutelumalli
+    blank: Uus
+    blank_subtitle: Loo uus arutelumall konkreetse protsessi jaoks
+    new_template: Uus mall
+    new_template_subtitle: Loo näidis, mida teised saavad kopeerida
+    to: Kellele
+    invite_only_thread: Ainult kutsega arutelu
+    direct_discussion: Otsearutelu
+    change_log_placeholder: Soovi korral kirjelda oma muudatusi. See sõnum lisatakse arutelusse.
+    change_log_label: Mis muutus?
+    invite: Kutsu
+    start_discussion: Alusta arutelu
+    discussion_updated: Arutelu uuendatud
+    discussion_created: Arutelu loodud
+    discussion_started: Arutelu alustatud
+    messages:
+      created: Arutelu alustatud
+      updated: Arutelu uuendatud
+      forked: Arutelu eraldatud
+    new_discussion_title: Alusta arutelu
+    moving_items_title: Teisalda üksused teise arutelusse
+    edit_discussion_title: Muuda arutelu
+    edit_discussion_context: Muuda arutelu konteksti
+    group_label: Grupp
+    group_placeholder: Vali grupp
+    title_label: Pealkiri
+    title_placeholder: Millist teemat soovid arutada?
+    tags_field_moved: Sildid on teisaldatud. Klõpsa sildi ikoonil lõime lehe paremas ülanurgas, arutelu pealkirjast paremal.
+    context_label: Kontekst
+    context_placeholder: Lisa arutelule konteksti, et inimesed teaksid, kuidas osaleda
+    recommended_poll_templates: Soovitatud hääletusmallid
+    privacy_label: Privaatsus
+    privacy_public: Igaüks, kellel on link, saab seda lõime vaadata
+    privacy_private: Ainult grupi liikmed saavad seda lõime vaadata
+    privacy_organisation: Lõim on nähtav %{parent} ja %{group} liikmetele.
+    fork_notice: Luuakse uus lõim %{count} üksusega lõimest %{title}
+    notify_group: Teavita gruppi
+  announcement:
+    send_discussion: Saada lõim
+    send_group: Kutsu inimesi gruppi %{name}
+    send_poll: Saada %{type}
+    send_outcome: Saada järeldus
+    cannot_reveal_when_anonymous: Vabandust, me ei saa avaldada, kes on anonüümsel hääletusel hääletanud ja kes ei ole hääletanud.
+    topic_notification_history: Lõime teavituste ajalugu
+    notification_history: Teavituste ajalugu
+    discussion_notification_history: Arutelu teavituste ajalugu
+    group_notification_history: Grupi kutsete ajalugu
+    poll_notification_history: Hääletuse teavituste ajalugu
+    outcome_notification_history: Järelduse teavituste ajalugu
+    comment_notification_history: Kommentaari teavituste ajalugu
+    notification_history_explanation: "✓ näitab, et teavitus on loetud või e-kiri on avatud"
+    quick_add: 'Kiirlisamine:'
+    any_other_groups: Veel mõni grupp?
+    notified_people: "%{name} teavitas %{length} inimest:"
+    preview: E-kirja eelvaade
+    no_notifications_sent: Teavitusi pole saadetud
+    history_error: Midagi läks valesti. Ajalugu ei õnnestunud laadida.
+    inviting_guests_to_discussion: Külalised ei kuulu sinu gruppi ja neil on ligipääs ainult sellele arutelule
+    select_groups: Vali grupid
+    search_by_name_or_email: Otsi nime järgi või sisesta kutsumiseks e-posti aadressid
+    search_by_name: Otsi inimesi nime järgi
+    only_admins_can_announce: Ainult administraatorid saavad kogu gruppi teavitada
+    only_admins_can_invite: Ainult administraatorid saavad külalisi kutsuda
+    only_admins_can_announce_or_invite: Ainult administraatorid saavad kogu gruppi teavitada või külalisi kutsuda
+    user_mentioned: "%{name} mainis %{length} inimest:"
+    group_mentioned: "%{name} mainis gruppi, kus on %{length} inimest:"
+    comment_replied_to: "%{name} vastas %{length} inimesele:"
+    new_discussion: "%{name} kutsus %{length} inimest lõime:"
+    discussion_announced: "%{name} kutsus %{length} inimest lõime:"
+    poll_created: "%{name} kutsus %{length} inimest hääletama:"
+    poll_announced: "%{name} kutsus %{length} inimest hääletama:"
+    outcome_created: "%{name} jagas järeldust %{length} inimesega:"
+    outcome_announced: "%{name} jagas järeldust %{length} inimesega:"
+    announcement_created: "%{name} kutsus %{length} inimest lõime:"
+    discussion_edited: "%{name} muutis lõime ja teavitas %{length} inimest:"
+    poll_edited: "%{name} muutis hääletust ja teavitas %{length} inimest:"
+    outcome_edited: "%{name} muutis järeldust ja teavitas %{length} inimest:"
+    outcome_updated: "%{name} muutis järeldust ja teavitas %{length} inimest:"
+    poll_closing_soon: "%{name} hääletuse lõppemise meeldetuletus teavitas %{length} inimest:"
+    poll_reminder: "%{name} tuletas %{length} inimesele meelde hääletada:"
+    audiences:
+      group: "%{name}"
+      delegates_of_group: "%{name} delegaadid"
+      everyone_in_the_group: Kõik grupis
+      topic: Kõik lõimes
+      voters: Kõik hääletama kutsutud
+      everyone_who_voted: Kõik hääletanud
+      people_who_have_not_voted: Inimesed, kes pole hääletanud
+      non_voters: "%{name} liikmed, keda pole veel kutsutud"
+    form:
+      group_has_no_members_yet: Oled oma grupi ainus liige. Enne lõime või otsuse alustamist võid gruppi veel inimesi kutsuda.
+      invite_people_to_evaluate_loomio: Kutsu inimesi oma Loomio gruppi koos otsust tegema
+      too_many_invitations: Kutsete limiit on täis. <a href="%{upgradeUrl}" target="_blank">Uuenda paketti</a>
+      no_invitations_remaining: |
+        <p>Oled kasutanud kõik sellele grupile saadaolevad %{maxMembers} kutset.</p>
+        <p>Järgmiseks <a href="%{upgradeUrl}" target="_blank">vali pakett</a>, et jätkata koostööd Loomios.</p>
+      invitations_remaining: '%{count} kutset alles. <a href="%{upgradeUrl}" target="_blank">Uuenda paketti</a>'
+      who_to_invite: Keda soovid kutsuda?
+      invitation_message_placeholder: Sõnum, mis lisatakse kutse e-kirjale. (valikuline)
+      invitation_message_label: Sõnum
+      invitation_message_default: Lõin selle Loomio grupi, et saaksime koos otsuseid teha. Palun võta mu kutse vastu. Liitumine võtab vaid hetke. Aitäh.
+      group_announced:
+        title: Kutsu gruppi
+        helptext: Keda soovid gruppi kutsuda?
+      discussion_announced:
+        title: Kutsu lõime
+        helptext: Keda soovid lõime kutsuda?
+        notify_helptext: Keda soovid lõimest teavitada?
+      discussion_edited:
+        title: Teavita muudatustest
+        helptext: Keda soovid sellest uuendusest teavitada? (valikuline)
+      poll_announced:
+        title: Kutsu hääletama
+        helptext: Keda soovid hääletama kutsuda?
+      wip_poll_announced:
+        title: Kutsu tagasisidet andma
+        helptext: Keda soovid tagasisidet andma kutsuda?
+      poll_reminder:
+        title: Tuleta meelde hääletada
+        helptext: Kellele soovid hääletamist meelde tuletada?
+        message_label: Sõnum
+        message_placeholder: Valikuline sõnum, mis selgitab, miks hääletada
+      wip_poll_reminder:
+        title: Tuleta meelde tagasisidet anda
+        helptext: Kellele soovid tagasiside andmist meelde tuletada?
+        message_label: Sõnum
+        message_placeholder: Valikuline sõnum teavituse e-kirja lisamiseks
+      poll_edited:
+        title: Teavita muudatustest
+        helptext: Keda soovid sellest uuendusest teavitada?
+      outcome_announced:
+        title: Jaga järeldust
+        helptext: Võta protsessi tulemused kokku, sealhulgas leitud kokkulepped või esile kerkinud probleemid.
+      anyone_can_participate: Osaleda saab igaüks, kellel on link
+      placeholder: Sisesta nimed või e-posti aadressid
+      type_or_paste_email_addresses_to_invite: Sisesta või kleebi kutsutavate e-posti aadressid
+      notified_empty: Kedagi pole veel valitud
+      single_notification: Saadetakse 1 teavitus.
+      multiple_notifications: Saadetakse %{notified} teavitust.
+      notified: Teavitatakse %{notified} inimest.
+      notified_singular: Teavitatakse 1 inimest.
+      notified_none: Kedagi ei teavitata.
+      added: Lisatakse %{count} inimest.
+      added_singular: Lisatakse 1 inimene.
+      added_none: Kedagi ei lisata.
+      group_title: "%{name} (%{count} inimest)"
+      click_group_to_see_individuals: Klõpsa grupil, et näha inimesi
+    members_list:
+      title: Jagatud
+      last_notified: Teavitatud
+      not_notified: Pole veel teavitatud
+      no_members: Seda pole veel kellegagi jagatud
+      group_admin: Grupi administraator
+      discussion_admin: Lõime administraator
+      thread_admin: Lõime administraator
+      last_read_at: Viimati vaadatud %{time}
+      has_not_read_discussion: Pole arutelu vaadanud
+      has_not_joined_yet: Pole veel liitunud
+      has_not_joined_yet_hint: See kasutaja pole veel Loomioga liitumise kutset vastu võtnud ega saa enne seda rohkem teavitusi
+    group_form:
+      search_placeholder: Otsi inimesi...
+      modal_title: Vali grupi liikmed
+    flash:
+      success: Saadeti %{count} teavitust
+  action_dock:
+    add_to_timeline: Lisa ajajoonele
+    remove_from_timeline: Eemalda ajajoonelt
+    copy_markdown: Kopeeri Markdown
+    copy_markdown_description: Kopeeri lõim struktureeritud Markdownina — sobib hästi AI-agendiga kasutamiseks või lõime sisust lihtsa dokumendi loomiseks.
+    download_markdown: Laadi Markdown alla
+    markdown: Markdown
+    vote_before_export: Hääleta enne eksportimist. Selles lõimes on hääletus, mille tulemused on peidetud, kuni oled hääletanud.
+    thread_markdown_copied: Lõime Markdown kopeeritud
+    copy_thread_for_ai: Kopeeri AI jaoks
+    thread_copied_for_ai: Lõim kopeeritud AI jaoks
+    copy_thread_for_ai_help: Kopeeri arutelu juhtimise viip ja kogu lõime tekst oma AI-assistendile
+    copy_facilitation_prompt: Kopeeri juhtimisviip
+    facilitation_prompt_copied: Juhtimisviip kopeeritud
+    copy_prompt_and_thread: Kopeeri viip ja lõim
+    copy_prompt: Kopeeri viip
+    copy_thread: Kopeeri lõim
+    copy_for_ai_description: Kopeeri lõim AI-assistendile struktureeritud Markdownina. Lisa juhtimisviip, et saada juhiseid Loomio arutelujuhtimise tavade põhjal.
+    copy_skill_and_thread: Kopeeri oskus ja lõim
+    copy_skill: Kopeeri oskus
+    copy_for_ai_skill_description: Kopeeri lõim AI-assistendile struktureeritud Markdownina. Lisa täielik Loomio arutelujuhi oskus, et saada juhiseid Loomio arutelujuhtimise tavade põhjal.
+    share_ai_skill: Kui kirjutad uue AI-oskuse või täiendad olemasolevat, jaga seda julgelt Loomio meeskonnaga
+    share_ai_skill_contact: Võta ühendust Loomio tiimiga
+    actions_menu: Tegevuste menüü
+    more: Veel
+    more_actions: Veel tegevusi
+    save_bookmark: Salvesta järjehoidja
+    remove_bookmark: Eemalda järjehoidja
+    react: Reageeri
+    notify: Teavita
+    add_resource: Lisa manus
+    edit_group: Muuda grupi konteksti
+    add_comment: Kommenteeri
+    copy_url: Kopeeri link
+    edit_thread: Muuda konteksti
+    announce_thread: Saada lõim
+    invite_guests: Kutsu külalisi
+    edit_poll: Muuda hääletust
+    edit_poll_type: Muuda %{pollType}
+    new_poll_type: Uus %{pollType}
+    add_to_discussion: Lisa arutellu
+    move_items: Liiguta üksusi
+    announce_poll: Kutsu inimesi hääletama
+    announce_poll_active: "(Kedagi pole veel kutsutud)"
+    translate_poll: Tõlgi hääletus
+    edit_stance: Muuda seisukohta
+    translate_stance: Tõlgi hääl
+    edit_comment: Muuda kommentaari
+    delete_comment: Kustuta kommentaar
+    reply_to_comment: Vasta
+    fork_comment: Haruta lõim
+    translate_comment: Tõlgi kommentaar
+    edit_outcome: Muuda järeldust
+    announce_outcome: Teavita inimesi sellest järeldusest
+    announce_outcome_active: "(Kedagi pole veel sellest järeldusest teavitatud)"
+    translate_outcome: Tõlgi järeldus
+    show_history: Kuva muudatuste ajalugu
+    edited: Muudetud
+    show_edits: Kuva muudatused
+    show_notifications: Kuva teavitused
+    history: Ajalugu
+    pin_thread: Kinnita lõim
+    pin_discussion: Kinnita arutelu
+    unpin_thread: Eemalda lõime kinnitus
+    unpin_discussion: Eemalda arutelu kinnitus
+    pin_event: Kinnita ajajoonele
+    unpin_event: Eemalda ajajoonelt
+    comment_copied: Kommentaari URL kopeeriti lõikelauale
+    move_thread: Teisalda gruppi
+    move_thread_v2: Teisalda lõim
+    poll_copied: Otsuse URL kopeeriti lõikelauale
+    discussion_copied: Lõime URL kopeeriti lõikelauale
+    url_copied: Link kopeeriti lõikelauale
+    tag_thread: Halda silte
+    lock_thread: Lukusta lõim
+    lock_thread_disabled_open_polls: Sulge avatud hääletused enne selle lõime lukustamist
+    unlock_thread: Eemalda lõime lukustus
+    delete_thread: Kustuta lõim
+    delete_discussion: Kustuta arutelu
+    notification_history: Teavituste ajalugu
+    move_item: Teisalda üksus
+    add_poll_to_thread: Lisa lõime
+    count_members: "%{count} liiget"
+    count_voters: "%{count} hääletajat"
+  formatting:
+    confirm_discard: Kas soovid kindlasti muudatused tühistada?
+    discard_draft: Loobu mustandist
+    formatting_tools: Teksti vormindamise tööriistad
+    colors: Värvid
+    highlight: Esiletõstmine
+    alignment: Joondus
+    lists: Loendid
+    expand: Kuva rohkem vormindamistööriistu
+    collapse: Kuva vähem vormindamistööriistu
+    bold: Paks kiri
+    italicize: Kaldkiri
+    blockquote: Tsitaat
+    strikethrough: Läbikriipsutus
+    underline: Allajoonimine
+    link: Lisa link
+    code_block: Koodiplokk
+    insert_image: Lisa pilt
+    insert_emoji: Lisa emotikon
+    attach: Lisa fail
+    heading_size: Pealkirja suurus
+    heading1: Pealkiri 1
+    heading2: Pealkiri 2
+    heading3: Pealkiri 3
+    left_align: Joonda vasakule
+    center_align: Joonda keskele
+    right_align: Joonda paremale
+    justify_align: Rööpjoonda
+    paragraph: Lõik
+    bullet_list: Loend
+    number_list: Nummerdatud loend
+    check_list: Kontroll-loend
+    task_list: Ülesannete loend
+    reset: Lähtesta
+    text_color: Teksti värv
+    background_color: Taustavärv
+    quote: Tsitaat
+    embed: Manusta video
+    divider: Eraldusjoon
+    add_table: Lisa tabel
+    remove_table: Eemalda tabel
+    add_column_before: Lisa veerg ette
+    add_column_after: Lisa veerg järele
+    remove_column: Eemalda veerg
+    add_row_before: Lisa rida ette
+    add_row_after: Lisa rida järele
+    remove_row: Eemalda rida
+    merge_selected: Ühenda valitud lahtrid
+    wysiwyg: wysiwyg
+    edit_markdown: Muuda Markdowni
+    markdown_confirm: WYSIWYG-sisu teisendamisel Markdowni võib osa vormindusest kaduma minna.
+    upload_failed: Üleslaadimine ebaõnnestus
+  bookmarks:
+    bookmarks: Järjehoidjad
+    saved: Järjehoidja salvestatud
+    removed: Järjehoidja eemaldatud
+    empty: Järjehoidjaid veel pole
+    empty_help: Järjehoidjatega saad alles hoida asju, mille juurde soovid tagasi tulla.
+    subtitle: "%{type}, autor %{name}"
+    types:
+      Discussion: Arutelu
+      Poll: Hääletus
+      Comment: Kommentaar
+      Stance: Hääl
+      Outcome: Järeldus
+  cover_photo_form:
+    heading: Uus kaanefoto
+    upload_link: Laadi üles uus kaanefoto
+    image_size_helptext: Soovituslik pildi suurus on 1400×320px
+    upload_success: Kaanefoto on uuendatud
+  logo_photo_form:
+    heading: Uus grupi logo
+    upload_link: Laadi üles uus grupi logo
+    image_size_helptext: Soovituslik pildi suurus on 100×100px
+    upload_success: Logo on uuendatud
+  join_group_button:
+    not_a_member: Sa ei ole praegu selle grupi liige.
+    membership_request_declined: 'Sinu liitumistaotlus lükati tagasi: %{reason}'
+    request_membership_again: Taotle uuesti liitumist
+    join_group: Liitu grupiga
+    membership_requested: Liitumistaotlus saadetud
+    messages:
+      joined_group: Oled nüüd grupi %{group} liige
+  group_follow:
+    follow: Jälgi uuendusi
+    unfollow: Lõpeta jälgimine
+    followed: Jälgid nüüd selle grupi uuendusi
+    unfollowed: Sa ei jälgi enam selle grupi uuendusi
+  membership_request_form:
+    aria_label: Liitumistaotluse vorm
+    heading: Taotle grupiga liitumist
+    name_label: Nimi
+    email_label: E-post
+    introduction_label: Miks soovid liituda?
+    submit_button: Taotle liitumist
+    introduction_over_limit: Vastus on liiga pikk
+    messages:
+      membership_requested: Saatsid liitumistaotluse gruppi %{group}
+  revision_history_modal:
+    aria_label: Muudatuste ajalugu
+    discussion_header: Arutelu muudatused
+    comment_header: Kommentaari muudatused
+    poll_header: Hääletuse muudatused
+    outcome_header: Järelduse muudatused
+    stance_header: Hääle muudatused
+    started_by: Alustas <strong>%{name}</strong>
+    edited_by: Muutis <strong>%{name}</strong>
+    edit_by: Muutis %{name} · %{date}
+    posted: Postitatud
+    field: Väli
+    before: Enne
+    after: Pärast
+    original_text: Algne
+    current_revision: Uusim
+    closing_at_changed: sulgemisajaks määrati %{time}
+    private_changed: privaatsuseks määrati %{private}
+    group_id_changed: teisaldati gruppi %{name}
+  reactions_input:
+    add_your_reaction: Lisa oma reaktsioon
+  reactions_display:
+    more_reactions: veel %{count}
+    you: Sina
+    you_and_name: Sina ja %{name}
+    you_and_name_and_count_more: Sina, %{name} ja veel %{count}
+    name_and_count_more: "%{name} ja veel %{count}"
+  context_panel:
+    thread_status:
+      pinned: See arutelu on kinnitatud. See jääb kõigi kasutajate jaoks grupi arutelude loendi algusesse.
+      locked: See arutelu on lukustatud. Seda ei kuvata enam töölaual ja see on grupi lehel jaotises 'lukustatud'
+  delete_group_modal:
+    title: Kustuta grupp
+    subgroup_title: Kustuta alamgrupp
+    parent_body: |
+      <h2>See on sinu põhigrupp – mitte alamgrupp!</h2>
+      <br>
+      Kui selle kustutad, kustutatakse jäädavalt ka kõik alamgrupid.
+
+      Ka sinu Loomio tellimus tühistatakse.
+
+      Enne jätkamist on tungivalt soovitatav grupi andmed eksportida ja kõik olulised failid käsitsi alla laadida.
+      Kas oled kindel, et soovid jätkata?
+    body: |
+      Kas oled kindel, et soovid selle alamgrupi kustutada?
+      Kõik lõimed, hääletused, failid ja muu grupi sisu kustutatakse jäädavalt.
+      Enne jätkamist on soovitatav grupi andmed eksportida ja kõik olulised failid käsitsi alla laadida.
+    confirm: Sisesta '%{name}', et kinnitada selle grupi kustutamine.
+    success: See grupp on arhiveeritud ja kustutatakse jäädavalt 2 nädala pärast.
+    scheduled_for_deletion: See grupp kustutatakse jäädavalt 2 nädala pärast
+    deletion_after_grace_period: See grupp ei ole saadaval ja kustutatakse jäädavalt %{days} päeva pärast
+    discard_title: Kustuta grupp
+    discard_subgroup_title: Kustuta alamgrupp
+    discard_parent_body: See grupp ja selle alamgrupid eemaldatakse kohe vaatest ning grupi Loomio tellimus tühistatakse. Grupi andmeid ei kustutata automaatselt jäädavalt ja saidi administraator saab need taastada.
+    discard_body: See alamgrupp eemaldatakse kohe vaatest. Alamgrupi andmeid ei kustutata automaatselt jäädavalt ja saidi administraator saab need taastada.
+    discard_confirm: Kinnitamiseks sisesta '%{name}'
+    discard_success: Grupp on eemaldatud. Selle andmeid ei kustutata automaatselt jäädavalt ja saidi administraator saab need taastada
+  report:
+    all_votes_cast: Kõik antud hääled
+    votes_cast: Antud hääled
+    votes_issued: Väljastatud hääled
+    votes_missed: Andmata hääled
+    voting_record_per_user: Hääletusajalugu kasutaja kohta
+    yes_label: Jah
+    no_label: Ei
+    delegates_only: Ainult delegaadid
+    start_on: Alguskuupäev
+    end_on: Lõppkuupäev
+    interval: Intervall
+    total_users: Kasutajaid kokku
+    total_discussions: Arutelusid kokku
+    total_threads: Lõimi kokku
+    total_polls: Hääletusi kokku
+    discussions_with_polls: Hääletusega arutelud
+    threads_with_polls: Hääletusega lõimed
+    polls_with_outcomes: Järeldusega hääletused
+    download_csv: Laadi CSV alla
+    actions_per_interval: Tegevusi / %{interval}
+    actions_per_user: Tegevusi kasutaja kohta
+    tag_threads_by_user: Sildistatud lõimed kasutaja järgi
+    authored_only: Ainult autori loodud
+    filter_by_name: Filtreeri nime järgi
+    filter_by_country: Filtreeri riigi järgi
+    show_tags: Sildid
+    tags_per_interval: Silte / %{interval}
+    all_groups_and_direct_threads: Kõik grupid ja otselõimed
+    custom_selection: Kohandatud valik
+    users_per_country: Kasutajaid riigi kohta
+    actions_per_country: Tegevusi riigi kohta
+    country: Riik
+    users: Kasutajad
+    day: Päev
+    week: Nädal
+    month: Kuu
+    year: Aasta
+    country_disclaimer: Riik põhineb kasutaja IP-aadressil ja ei ole kuigi täpne. Võta seda vaid umbkaudse hinnanguna.
+  dashboard_cards:
+    all_groups: Kõik grupid
+    unread_count: "{count} lugemata"
+    direct: Otselõimed
+    direct_count: "{count} otselõime"
+    people: Inimesed
+    recently_online: Hiljuti võrgus
+    recently_online_count: "{count} hiljuti võrgus"
+    your_tasks: Sinu ülesanded
+    tasks_todo_count: "{count} teha"
+    bookmarks_saved_count: "{count} salvestatud"
+    search_people: Otsi inimesi
+    direct_thread: Otselõim
+    view_profile: Vaata profiili
+    no_people_found: Inimesi ei leitud
+  group_cards:
+    this_group_only: Ainult see grupp
+    my_subgroups: Minu alamgrupid
+    all_subgroups: Kõik alamgrupid
+    filter_tags: Filtreeri silte
+    filter_groups: Filtreeri gruppe
+    filter_subgroups: Filtreeri alamgruppe
+    filter_qualifier_unread: lugemata
+    filter_qualifier_direct: otseseid
+    filter_qualifier_locked: lukustatud
+    filter_qualifier_unlocked: lukustamata
+    no_filtered_threads: Pole {filters} lõimi
+    no_filtered_threads_with_tag: 'Pole {filters} lõimi sildiga: {tag}'
+    no_threads_with_tag: 'Pole lõimi sildiga: {tag}'
+    threads: Lõimed
+    recent_count: "{count} hiljutist"
+    threads_count: 1 lõim | {count} lõime
+    no_threads: Lõimi pole
+    admins_count: 1 administraator | {count} administraatorit
+    members_count: 1 liige | {count} liiget
+    delegates_count: 1 delegaat | {count} delegaati
+    polls_count: 1 hääletus | {count} hääletust
+    proposals_count: 1 ettepanek | {count} ettepanekut
+    needs_your_vote: 1 ootab sinu häält | {count} ootab sinu häält
+    need_vote_count: 1 ootab häält | {count} ootab häält
+    open_count: "{count} avatud"
+    no_open_polls: Avatud hääletusi pole
+    browse_files: Vaata faile
+    files_count: 1 fail | {count} faili
+    invite_get_started: Alustamiseks klõpsa siia
+  group_settings_panel:
+    subtitle: Grupi valikud
+    group_administration: Grupi haldamine
+    your_membership: Sinu liikmelisus
+    integrations_and_data: Integratsioonid ja andmed
+    leave_or_delete: Lahku või kustuta
+    edit_group_description: Muuda grupi nime, kirjeldust, logo, kaanepilti, privaatsust ja liikmete õigusi.
+    edit_tags_description: Loo, nimeta ümber, ühenda ja värvi silte lõimede ja hääletuste korrastamiseks.
+    manage_subscription_description: Vaata oma paketti, arveldusandmeid ja liikmete piiranguid.
+    change_volume_description: Vali, kui tihti saad sellest grupist e-posti ja mobiiliteavitusi.
+    email_group_title: Saada e-kiri lõime alustamiseks
+    email_group_description: Alusta selles grupis uut lõime, saates e-kirja sellele aadressile.
+    group_stats_description: Vaata liikmete aktiivsust, lõimede aktiivsust ja hääletusaktiivsust ajas.
+    become_coordinator_description: Võta endale selle grupi administraatori õigused.
+    chatbots_description: Ühenda Slack, Mattermost, Discord või muu vestlusrakendus grupi uuenduste postitamiseks.
+    api_docs_description: Seadista API juurdepääs ja veebihaagid, et ühendada Loomio oma tööriistadega.
+    export_data_description: Laadi alla koopia selle grupi lõimedest, hääletustest, kommentaaridest ja liikmetest.
+    leave_group_description: Eemalda end sellest grupist ja lõpeta teavituste saamine.
+    destroy_group_description: Määra see grupp ja selle sisu jäädavalt kustutamisele.
+  user_settings_page:
+    profile_and_preferences: Profiil ja eelistused
+    security_and_accounts: Turvalisus ja kontod
+    deactivate_or_delete: Inaktiveeri või kustuta
+    edit_profile_description: Muuda oma nime, e-posti, profiilipilti, ajavööndit ja keelt.
+    notification_preferences_description: Vali, kuidas ja millal saad e-posti- ja mobiiliteavitusi.
+    mobile_settings_description: Halda mobiilirakenduse ühendatud servereid, teavitusi ja seadme sätteid.
+    theme_description: Vali hele, tume või seadme sätetele vastav teema.
+    change_password_description: Muuda sisselogimiseks kasutatavat parooli.
+    passkeys_description: Logi kiiresti ja turvaliselt sisse oma seadme pääsuvõtmega.
+    api_access: API juurdepääs
+    api_access_description: Vaata oma kasutaja API võtit ja grupi ID-sid agentide ja muude tööriistade ühendamiseks.
+    merge_accounts_description: Ühenda teine Loomio konto selle kontoga.
+    sign_out_description: Logi selles seadmes Loomiost välja.
+  pagination:
+    page_of: Lehekülg {page} / {total}
+    previous_page: Eelmine lehekülg
+    next_page: Järgmine lehekülg
+    sort_by: Sorteeri
+    per_page: Leheküljel
+    jump_to_page: Mine leheküljele
+    sort:
+      recent_activity: Viimane tegevus
+      newest: Uusimad
+      oldest: Vanimad
+      closing_soon: Peagi sulguvad
+      name: Nimi
+      last_seen: Viimati nähtud
+  onboarding_card:
+    view_plans: Vaata pakette
+    upgrade_now: Uuenda kohe
+    extend_trial_title: Ava 30 lisapäeva
+    extend_trial_initial: Ava 30 lisapäeva, kui grupiga liitub veel {count} inimest.
+    extend_trial_remaining: Ava 30 lisapäeva, kui grupiga liitub veel 1 inimene. | Ava 30 lisapäeva, kui grupiga liitub veel {count} inimest.
+    trial_extended_title: 30 lisapäeva avatud
+    trial_extended_description: Sinu prooviperioodi pikendati 30 päeva võrra.
+  onboarding_prompt:
+    title: Räägi meile veidi oma grupist
+    subtitle: Aitab meil prooviperioodil nõuandeid ja tuge kohandada
+    pain_points_label: Mis praegu takistuseks on?
+    pain_points_hint: Vali kuni 2
+    description_label: Milleks see grupp on?
+    description_hint: Nähtav inimestele, keda kutsud
+    trial_intent_label: Milline arutelu või otsus on praegu kõige olulisem?
+    trial_intent_placeholder: Valikuline
+    skip: Jäta vahele
+    save: Salvesta
+    saved: Salvestatud
+    pains:
+      too_many_meetings: Venivad koosolekud / liiga palju koosolekuid
+      confusing_email_or_chat: Segased meililõimed või vestlused
+      decisions_get_stuck: Otsused jäävad venima
+      not_everyone_can_participate: Kõigil on raske osaleda
+      poor_decision_records: Otsused ja põhjendused pole selgelt kirjas
+      few_voices_dominate: Mõned hääled domineerivad
+      unclear_who_decides: Pole selge, kes otsustab
+      voting_without_discussion: Hääletamine ilma piisava aruteluta
+  group_page:
+    stats: Grupi statistika
+    participation_report: Osalusraport
+    discussions: Arutelud
+    discussion_templates: Arutelu mallid
+    polls: Hääletused
+    decisions: Otsused
+    members: Liikmed
+    files: Failid
+    settings: Seaded
+    subgroups: Alamgrupid
+    my_subgroups: Minu alamgrupid
+    more_subgroups: Veel alamgruppe
+    show_opened: "%{count} avatud"
+    show_locked: "%{count} lukustatud"
+    no_discussions_here: Siin pole ühtegi arutelu!
+    search_threads: Otsi lõimi...
+    private_discussions: Selle grupi privaatsete lõimede vaatamiseks pead olema liige
+    view_locked_discussions: Vaata lukustatud arutelusid
+    messages:
+      privacy:
+        members: See grupp on nüüd nähtav ainult liikmetele
+        parent_members: See grupp on nüüd nähtav ainult sinu organisatsiooni liikmetele
+        public: See grupp on nüüd avalikult nähtav
+      leave_group_success: Lahkusid sellest grupist
+      archive_group_success: See grupp on deaktiveeritud
+    group_logo: Grupi logo
+    new_photo: uus foto
+    new_cover_photo: Laadi üles uus kaanefoto
+    new_group_logo: Laadi üles uus grupi logo
+    open_discussions: Avatud arutelud
+    locked_discussions: Lukustatud arutelud
+    discussions_placeholder: Lõim on koht, kus kõik saavad teemat arutada ja koos otsuseid teha.
+    members_placeholder: 'Oled siin praegu üksi: kutsu teisi endaga liituma!'
+    member_options: Liikme valikud
+    see_all_members: Vaata kõiki %{count} liiget
+    pending_invitations: "+ %{count} ootel"
+    subgroups_placeholder: Alamgrupid annavad tiimidele oma ruumi ja suunavad teavitused õigetele inimestele.
+    invite_people: Kutsu
+    visibility_label: Nähtavus
+    options_label: Valikud
+    options:
+      label: Valikud
+      edit_group: Muuda grupi seadeid
+      become_coordinator: Hakka administraatoriks
+      export_data: Ekspordi grupi andmed
+      export_data_as_json: Ekspordi grupi andmed JSON-ina
+      export_data_as_csv: Ekspordi grupi andmed CSV-na
+      export_data_as_html: Ekspordi grupi andmed HTML-ina
+      manage_members: Halda liikmeid
+      add_subgroup: Lisa alamgrupp
+      manage_subscription: Halda grupi tellimust
+      email_settings: E-posti eelistused
+      leave_group: Lahku grupist
+      deactivate_group: Deaktiveeri grupp
+      subscription_status: Tellimuse olek
+    volume:
+      loud: Saada e-kiri iga tegevuse kohta.
+      loud_aria_description: Selle grupi teavituste tase on Vali. Saad e-kirja iga tegevuse kohta.
+      loud_message: Saad e-kirja kogu tegevuse kohta grupis "%{name}".
+      normal: 'Saada e-kiri ainult olulise tegevuse kohta: uued lõimed ja ettepanekud, järeldused jne.'
+      normal_aria_description: Selle grupi teavituste tase on Tavaline. Saad e-kirja ainult olulise tegevuse kohta, näiteks kui keegi alustab uue lõime, teeb ettepaneku või lisab järelduse.
+      normal_message: Saad e-kirja ainult oluliste sündmuste kohta grupis "%{name}".
+      quiet: Ära saada selle grupi kohta e-kirju. Tegevust kuvatakse töölaual.
+      quiet_aria_description: Selle grupi teavituste tase on Vaikne. Sa ei saa selle grupi tegevuse kohta e-kirju. Grupi tegevust kuvatakse sinu töölaual.
+      quiet_message: Sulle ei saadeta e-kirju tegevuse kohta grupis "%{name}".
+      mute: Peida see grupp töölaualt ja teavita ainult {'@'}mainimisel.
+      mute_aria_description: Selle grupi teavituste tase on Vaigista. Sulle ei saadeta e-kirju, kui keegi sind ei maini, ja grupi tegevust ei kuvata sinu töölaual.
+      mute_message: '"%{name}" on sinu töölaualt eemaldatud.'
+    privacy:
+      private: 'Privaatsus: see grupp on nähtav ainult liikmetele'
+      parent_members: 'Privaatsus: see grupp on nähtav gruppide %{parentGroupName} ja %{groupName} liikmetele'
+      public: 'Privaatsus: see grupp on veebis nähtav'
+      aria_label: 'Grupi privaatsus: %{privacy}'
+  export_data_modal:
+    title: Kuidas soovid oma andmeid kasutada?
+    as_csv: Ava tabelarvutusprogrammis
+    as_html: Ava brauseris
+    as_json: Majuta seda gruppi oma serveris
+  description_card:
+    title: Grupi kirjeldus
+    placeholder: Grupi administraatorid saavad siin kirjeldada grupi eesmärki, et kõik teaksid, miks nad siin on.
+    messages:
+      description_updated: Kirjeldus uuendatud
+  leave_group_form:
+    aria_label: Lahku grupist
+    title: Lahku grupist
+    question: Kas oled kindel, et soovid sellest grupist lahkuda?
+    submit: Jah, lahku sellest grupist
+  archive_group_form:
+    aria_label: Deaktiveeri grupp
+    title: Deaktiveeri grupp
+    question: Kas oled kindel, et soovid selle grupi deaktiveerida?
+    submit: Jah, deaktiveeri see grupp
+  group_form:
+    share_this_url_with_people_who_want_to_join: Jaga seda URL-i inimestega, kes soovivad liituda
+    request_to_join_prompt: Liitumistaotluse küsimus
+    default_request_to_join_prompt: Aitäh, et tunned meie grupi vastu huvi. Palun tutvusta end ja selgita, miks soovid liituda.
+    thread_defaults_help: Uute lõimede vaikesätted
+    click_to_change_image: Klõpsa kaanepildi (4x1) või logo (1x1) muutmiseks
+    upload_background: laadi taust üles
+    remove_background: eemalda taust
+    upload_logo: laadi logo üles
+    remove_logo: eemalda logo
+    permissions_explaination: |
+      Grupis on kaks liikmelisuse taset: administraator ja liige.
+      Administraatorid saavad muuta grupi sätteid, määrata teisi administraatoriteks ja teha kõiki allpool loetletud toiminguid.
+    aria_label: Grupi vorm
+    parent_group: Põhigrupp
+    new_organisation: Uus organisatsioon
+    new_group: Uus grupp
+    new_subgroup: Uus alamgrupp
+    new_group_explainer: Loo oma organisatsioonile uus Loomio grupp.
+    new_subgroup_explainer: Alamgrupp on privaatne ruum meeskonnale või töörühmale organisatsiooni sees.
+    start_group_heading: Loo grupp
+    upgrade_for_subgroups: 'Alamgrupi loomiseks <a class="text-decoration-underline" style="color: inherit" href="/upgrade" target="_blank">uuenda oma paketti</a>'
+    start_subgroup_heading: Loo alamgrupp
+    edit_group_heading: Muuda grupi seadeid
+    edit_subgroup_heading: Muuda alamgrupi seadeid
+    group_settings: Grupi seaded
+    subgroup_settings: Alamgrupi seaded
+    group_name: Grupi nimi
+    subgroup_name: Alamgrupi nimi
+    organization_name: Organisatsiooni nimi
+    handle: Lühinimi
+    group_handle_placeholder: 'Grupi veebiaadressi ja e-posti jaoks: %{host}/%{handle}, %{handle}{''@''}%{host}'
+    group_handle_hint_new: Grupi veebiaadress ja e-post on %{host}/%{handle} ning %{handle}{'@'}%{host}
+    handle_changed_hint: Sinu eelmine veebiaadress ja e-posti aadress suunatakse uuele aadressile.
+    start_organization_heading: Uus organisatsioon
+    edit_organization_heading: Muuda organisatsiooni seadeid
+    group_name_placeholder: Mis on sinu grupi nimi?
+    subgroup_name_placeholder: Nt juhatus
+    organization_name_placeholder: Mis on sinu organisatsiooni nimi?
+    description: Kirjeldus
+    description_placeholder: Kirjelda grupi eesmärki, et liikmed teaksid, miks nad siin on.
+    new_description_placeholder: Millega sinu organisatsioon tegeleb? Milliseid otsuseid peate koos tegema?
+    secret_by_default: Sinu grupile pääsevad ligi ainult kutsutud inimesed. Saad seda hiljem muuta.
+    privacy_statement:
+      public_on_web: Nimi, kirjeldus ja grupi konteksti manused on avalikult nähtavad
+      private_to_group: Nimi ja kirjeldus on nähtavad ainult liikmetele.
+      private_to_parent_members: Nimi ja kirjeldus on nähtavad grupi %{parent} liikmetele
+    privacy: Privaatsus
+    list_in_the_groups_directory: Kas lisada gruppide kataloogi?
+    list_in_directory_yes: Jah · näita seda gruppi lehel "Leia grupp"
+    list_in_directory_no: Ei · inimesed peavad grupi leidmiseks saama kutse või lingi
+    group_privacy_is_open_description: Grupi nimi, kirjeldus, arutelud, hääletused ja failid on avalikud. Liikmed on privaatsed.
+    group_privacy_is_closed_description: Grupi nimi ja kirjeldus on avalikud. Arutelud, hääletused, liikmed ja failid on privaatsed.
+    group_privacy_is_closed_public_threads_description: Loendiväline. Kõik lingiga inimesed saavad paluda liitumist. Lõimed võivad olla avalikud või privaatsed.
+    group_privacy_is_secret_description: Kõik on privaatne.
+    confirm_change_to_secret: Kui jätkad, muudetakse kõik selle grupi ja selle alamgruppide lõimed privaatseks.
+    confirm_change_to_secret_subgroup: Kui jätkad, muudetakse kõik lõimed privaatseks.
+    confirm_change_to_public: Kui jätkad, muudetakse kõik selle grupi lõimed veebis avalikuks.
+    confirm_change_to_private_discussions_only: Kui jätkad, muudetakse kõik selle grupi avalikud lõimed privaatseks.
+    profile: Profiil
+    subgroup_name_and_content_are_public: Kõik saavad selle alamgrupi leida ja selle lõimi lugeda
+    subgroup_name_is_public_and_threads_are_private: Kõik saavad selle alamgrupi leida; selle lõimed on privaatsed
+    subgroup_is_visible_to_parent_members: "%{parent} liikmed saavad selle alamgrupi leida; selle lõimed on privaatsed"
+    subgroup_privacy_is_open_description: Kõik saavad selle alamgrupi leida ja liitumist taotleda. Kõik lõimed on avalikud.
+    subgroup_privacy_is_closed_description: Kõik saavad selle alamgrupi leida ja liitumist taotleda. Kõik lõimed on privaatsed.
+    subgroup_privacy_is_closed_public_threads_description: Kõik saavad selle alamgrupi leida ja liitumist taotleda. Lõimed võivad olla avalikud või privaatsed.
+    subgroup_privacy_is_closed_secret_parent_description: "%{parent} liikmed saavad selle alamgrupi leida ja liitumist taotleda. Kõik lõimed on privaatsed."
+    subgroup_privacy_is_secret_description: Seda alamgruppi näevad ainult kutsutud liikmed.
+    advanced_settings: Täpsemad seaded
+    how_do_people_join: Kuidas inimesed liituvad?
+    join_without_approval: Liitumine ilma kinnituseta
+    request_to_join: Liitumistaotlus
+    invitation_only: Ainult kutsega
+    permissions: Õigused
+    thread_privacy: Lõimede privaatsus
+    public_threads: Ainult avalikud lõimed
+    public_discussions_subgroup: Kõik grupis %{parentGroupName} näevad arutelusid
+    public_or_private_threads: Luba avalikud ja privaatsed lõimed
+    private_threads: Ainult liikmed näevad arutelusid
+    allow_public_threads: Luba selles grupis avalikud lõimed.
+    parent_group_members_can_see_private_threads: Põhigrupi liikmed näevad privaatseid lõimi
+    parent_group_members_can_see_private_threads_help: Luba %{parent} liikmetel selle grupi lõimi ja hääletusi näha, kuid mitte neis osaleda
+    members_can_announce: Liikmed saavad teavitada kõiki grupis
+    members_can_announce_help: Luba liikmetel teavitada kõiki grupis lõimest või hääletusest
+    members_can_add_members: Liikmed saavad liikmeid kutsuda
+    members_can_add_members_help: Luba liikmetel kutsuda inimesi selle grupiga liituma
+    members_can_add_guests: Liikmed saavad külalisi kutsuda
+    members_can_add_guests_help: Luba liikmetel kutsuda külalisi selle grupi lõimedesse või hääletustesse
+    members_can_create_subgroups: Liikmed saavad alamgruppe luua
+    members_can_create_subgroups_help: Luba liikmetel luua uusi alamgruppe ja saada nende administraatoriteks
+    members_can_edit_discussions: Liikmed saavad lõimi ja kommentaare hallata
+    members_can_edit_discussions_help: Luba liikmetel lõimi muuta, teisaldada, kinnitada, sildistada või sulgeda
+    members_can_edit_comments: Liikmed saavad oma kommentaare muuta
+    members_can_edit_comments_help: Luba liikmetel oma kommentaare igal ajal muuta
+    members_can_delete_comments: Liikmed saavad oma kommentaare kustutada
+    members_can_delete_comments_help: Luba liikmetel oma kommentaare lõimedest kustutada
+    members_can_start_discussions: Liikmed saavad uusi lõimi alustada
+    members_can_start_discussions_help: Luba liikmetel grupis uusi lõimi alustada
+    members_can_raise_motions: Liikmed saavad hääletusi alustada
+    members_can_raise_motions_help: Luba liikmetel aruteludes või grupis hääletusi ja ettepanekuid alustada
+    members_can_create_templates: Liikmed saavad malle luua
+    members_can_create_discussion_and_poll_templates_help: Luba liikmetel luua arutelu- ja hääletusmalle
+    members_can_start_discussions_v2: Liikmed saavad alustada uusi arutelusid
+    members_can_start_discussions_help_v2: Luba liikmetel alustada grupis uusi arutelusid
+    non_members_can_start_discussions: Mitteliikmed saavad alustada arutelusid
+    non_members_can_start_discussions_help: Luba mitteliikmetel alustada arutelu mõne selle grupi malli põhjal
+    members_can_edit_discussions_v2: Liikmed saavad hallata arutelusid ja kommentaare
+    members_can_edit_discussions_help_v2: Luba liikmetel muuta, teisaldada, kinnitada, sildistada või sulgeda kõiki grupi arutelusid ja kommentaare
+    members_can_create_tags: Liikmed saavad luua silte
+    members_can_create_tags_help: Luba liikmetel luua uusi silte lõimede ja hääletuste sildistamisel
+    admins_can_edit_user_content: Administraatorid saavad muuta liikmete kommentaare
+    admins_can_edit_user_content_help: Luba administraatoritel muuta liikmete kirjutatud sisu
+    submit_start_group: Loo grupp
+    submit_start_subgroup: Loo alamgrupp
+    submit_update: Uuenda seadeid
+    messages:
+      group_created: Grupp loodud
+      group_updated: Grupp uuendatud
+      logo_removed: Logo eemaldatud
+      cover_photo_removed: Kaanepilt eemaldatud
+  group_export_modal:
+    title: Ekspordi grupi andmed
+    body: |
+      <p>
+        Saad oma grupi andmete koopia igal ajal alla laadida.
+        <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Loe lähemalt.</a>
+      </p>
+      <p>
+        Selleks kulub olenevalt grupi suurusest mõni minut.
+        Kui fail on valmis, saad e-kirja allalaadimislingiga.
+      </p>
+    submit: Alusta eksporti
+    flash: Grupi andmete eksport alustatud
+  membership_requests_card:
+    heading: Liitumistaotlused
+    manage_requests: Halda taotlusi
+    manage_requests_with_count: Halda taotlusi (%{count})
+  membership_requests_page:
+    heading: Liitumistaotlused
+    approve: Kinnita
+    decline: Lükka tagasi
+    decline_request: Lükka liitumistaotlus tagasi
+    decline_reason: Tagasilükkamise põhjendus
+    decline_help: Tagasilükkamine saadab sinu põhjenduse taotlejale e-postiga. Ta saab esitada uue taotluse. Eiramine sulgeb taotluse teda teavitamata.
+    ignore: Eira
+    no_pending_requests: Sellel grupil pole praegu ühtegi ootel liitumistaotlust.
+    no_previous_requests: Sellel grupil pole praegu ühtegi varasemat liitumistaotlust.
+    previous_requests: Varasemad taotlused
+    previous_request_response: "%{response} – %{responder} "
+    messages:
+      request_approved_success: Liitumistaotlus kinnitatud
+      request_declined_success: Liitumistaotlus tagasi lükatud
+      request_ignored_success: Liitumistaotlus eiratud
+  invitation_form:
+    group_url: Grupi URL
+    reusable_invitation_link: Korduvkasutatav kutselink
+    error: Viga lõikelauale kopeerimisel
+    aria_label: Kutsevorm
+    invite_people: Kutsu inimesi
+    invite_guests: Kutsu külalisi
+    notify_people: Teavita inimesi
+    invite_people_to_group: Kutsu gruppi %{name}
+    group: Grupp
+    group_placeholder: Vali grupp
+    shareable_link: Jagatav link
+    share_group: Jaga oma gruppi
+    copy_link: Kopeeri
+    copy_to_clipboard: Kopeeri lõikelauale
+    email_addresses: E-posti aadressid
+    already_chatting_somewhere: Vestlete juba kuskil?
+    to_stop_people_reset_the_link: Et inimesed ei saaks enam selle lingiga liituda, klõpsa "Lähtesta link". Olemasolev link ei tööta enam ja luuakse uus link.
+    try_the_shareable_link_instead: Proovi selle asemel kasutada jagatavat linki.
+    enter_emails_of_people_to_invite: Sisesta nende inimeste e-posti aadressid, keda soovid gruppi kutsuda. Kui sul on nimekiri, kopeeri ja kleebi need kõik korraga.
+    email_addresses_placeholder: nt helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
+    secret_group_url_explanation: See on sinu grupi aadress. Gruppi näevad ainult kutsutud liikmed.
+    shareable_invitation_explanation: Igaüks, kellel on see link, saab sinu grupiga kohe liituda.
+    invite_link: Kutselink
+    include_intro_message: Lisa sissejuhatav sõnum
+    shareable_invitation_message_label: Sõnum e-kirja või vestlusesse kopeerimiseks
+    members_used: "%{used} / %{max} liiget"
+    shareable_invitation_message: |-
+      Lõin grupi %{groupName} keskkonnas %{site_name}, et saaksime koos arutada ja otsuseid teha. Liitu selle lingi kaudu:
+      %{link}
+    trial_shareable_invitation_message: |-
+      Alustasin %{site_name} prooviperioodi grupi %{groupName} jaoks. See aitab gruppidel koos otsuseid teha ja tehtut talletada. Liitu siin:
+      %{link}
+    trial_shareable_link_note: Kopeeri kutselink ja saada see e-kirja või vestluse kaudu, et inimesi gruppi kutsuda. E-posti kutsete saatmiseks <a href="%{upgradeUrl}">uuenda oma paketti</a>.
+    shareable_link_to_join_group: Jagatav link grupiga liitumiseks
+    shareable_link_reset: Jagatav link on lähtestatud. Eelmine link ei tööta enam.
+    reset_the_link: Lähtesta link
+    email_explanation: Teise võimalusena sisesta allpool e-posti aadressid, et saata kutsed e-postiga.
+    add_custom_message: 'Muuda kutse isiklikumaks, '
+    add_custom_message_link: lisa oma sõnum.
+    custom_message: Oma sõnum
+    custom_message_placeholder: Sisesta isiklik sõnum, mis lisatakse kutsele.
+    add_members: Lisa liikmeid
+    from_parent_group: grupist %{name}.
+    send: Saada
+    done: Valmis
+    messages:
+      invitation_sent: Kutse saadetud.
+      invitations_sent: "%{count} kutset saadetud."
+      no_invitations: Oih! Kontrolli, kas e-posti aadress on õige, ja proovi uuesti.
+      max_invitations: Kui soovid saata üle 100 kutse, kasuta meeskonnalinki.
+  memberships_page:
+    members: Liikmed
+    name_label: Nimi
+    coordinator_label: Administraator
+    remove_member_label: Eemalda
+    fragment_placeholder: Filtreeri kasutajaid nime või kasutajanime järgi...
+    only_one_admin: Selles grupis on ainult üks administraator. Soovitame määrata administraatoriks veel vähemalt ühe liikme.
+    messages:
+      remove_member_success: "%{name} eemaldatud"
+      make_admin_success: "%{name} on nüüd administraator"
+      remove_admin_success: "%{name} ei ole enam administraator"
+    remove_admin_from_self:
+      question: Kas oled kindel, et ei soovi enam administraator olla?
+  membership_remove_modal:
+    invitation:
+      title: Tühista kutse
+      message: Kas oled kindel, et soovid tühistada kutse kasutajale %{name}?
+      flash: Kutse tühistatud
+      submit: Tühista kutse
+    membership:
+      title: Eemalda liige
+      message: Kas oled kindel, et soovid kasutaja %{name} eemaldada?
+      impact_for_subgroup: See eemaldab tema ligipääsu alamgrupile (sh lõimedele ja hääletustele), kuid ta jääb põhigrupi liikmeks.
+      impact_for_group: See eemaldab tema ligipääsu grupile (sh lõimedele ja hääletustele) ja kõigile alamgruppidele.
+      flash: Liige eemaldatud
+      submit: Eemalda liige
+  memberships_panel:
+    add_coordinator: Tee administraatoriks
+    remove_coordinator: Eemalda administraatori õigused
+  membership_form:
+    modal_title:
+      group: Määra tiitel
+    title_helptext:
+      group: See tiitel kuvatakse selles grupis kasutaja %{name} nime kõrval. Kasuta seda tema rolli näitamiseks.
+    title_label: tiitel
+    title_placeholder: Nt 'Administraator' või 'Moderaator'
+    updated: Liikme tiitel uuendatud
+    weight_label: Hääle kaal
+  user_name_modal:
+    user_name_updated: Kasutajanimi uuendatud
+    set_user_name: Määra kasutajanimi
+  user_page:
+    contact_user: Võta ühendust kasutajaga %{name}
+    activity: Tegevus
+    activity_count: Hiljutine tegevus puudub | 1 hiljutine kirje | %{count} hiljutist kirjet
+    recent_activity: Hiljutine tegevus
+    no_recent_activity: Hiljutine tegevus puudub
+    direct_threads: Otselõimed
+    direct_threads_subtitle: Privaatsed lõimed
+    threads_subtitle: Arutelud ja otselõimed
+    threads_count: Lõimi pole | 1 lõim | %{count} lõime
+    no_threads: Kuvatavaid lõimi pole.
+    no_matching_threads: Nendele filtritele vastavaid lõimi pole.
+    no_direct_threads_with_user: Kasutajaga %{name} pole veel otselõimi.
+    polls_subtitle: Hääletused ja ettepanekud
+    polls_count: Hääletusi pole | 1 hääletus | %{count} hääletust
+    groups_count: Gruppe pole | 1 grupp | %{count} gruppi
+    no_groups: Kuvatavaid gruppe pole.
+    location_field: 'Asukoht: %{value}'
+    locale_field: 'Keel: %{value}'
+    online_field: 'Võrgus: %{value}'
+    invited: Kutsutud %{value}
+    message_user: 'Saada sõnum: %{name}'
+  contact_request_form:
+    modal_title: 'Saada e-kiri: %{name}'
+    message_placeholder: Tutvusta end ja selgita, miks soovid ühendust võtta.
+    helptext: Kasutajale %{name} saadetakse e-kirjaga sinu nimi, e-posti aadress ja sõnum
+    email_sent: E-kiri saadeti kasutajale %{name}
+  profile_page:
+    translate_content_automatically: Tõlgi sisu automaatselt minu keelde
+    autodetect_time_zone: Tuvasta ajavöönd automaatselt
+    account_is_bot: See on botikonto
+    bot_account_warning: Botikontosid ei kutsuta hääletustel hääletama ega aruteludes osalema
+    incomplete_profile: Poolik profiil!
+    set_your_profile_picture: Määra oma profiilipilt
+    messages:
+      updated: Profiil uuendatud
+      picture_changed: Profiilipilt uuendatud
+      password_changed: Parool uuendatud
+      deactivated: Konto inaktiveeritud
+    deactivated_user: Inaktiveeritud kasutaja
+    deleted_account: Kustutatud konto
+    date_time_pref_label: Kuupäeva ja kellaaja vorming
+    merge_accounts: Ühenda kontod
+    change_picture_link: Muuda pilti
+    change_password_link: Lähtesta parool
+    delete_account: Kustuta konto jäädavalt
+    delete_user_link: Kustuta konto
+    profile: Profiil
+    edit_profile: Muuda profiili
+    picture_label: Pilt
+    name_label: Nimi
+    username_label: Kasutajanimi
+    username_helptext: Ainult väiketähed ja numbrid, kuni 30 märki
+    email_label: E-post
+    short_bio_label: Tutvustus
+    locale_label: Keel
+    short_bio_placeholder: 'Tutvusta end: lisa oma erialad, huvipakkuvad teemad ja seotud organisatsioonid'
+    locale_placeholder: Vali eelistatud keel
+    translations_are_made_by_machine: Tõlked on tehtud masinaga. Kui mõni sõna on vale või ebaselge, kirjuta aadressile %{email} ja parandame selle.
+    location_label: Asukoht
+    location_placeholder: Kus sa asud?
+    update_profile: Uuenda profiili
+    deactivate_account: Deaktiveeri konto
+    deactivate_account_subtitle: Peata e-kirjad ja tühista liikmesused. Profiil jääb alles, et varasemad arutelud ja otsused ei muutuks.
+    delete_account_subtitle: Kustuta oma konto jäädavalt ja eemalda oma nimi varasematest aruteludest ja otsustest.
+    updated_on_sign_in: Saadud brauserist ja uuendatakse sisselogimisel
+  text_editor:
+    x_of_y_characters: "%{x} / %{y} märki"
+    select_text_to_link: Vali lingitav tekst ja proovi uuesti
+    insert_link: Lisa link
+    insert_embedded_url: Manusta video
+  change_picture_form:
+    aria_label: Profiilipildi vorm
+    title: Määra profiilipilt
+    use_initials: Kasuta initsiaale
+    use_gravatar: Kasuta Gravatari
+    use_uploaded: Laadi üles uus pilt
+    existing_upload: Olemasolev pilt
+    use_provider: Kasuta teenuse %{provider} pilti
+  change_password_form:
+    set_password_title: Määra oma parool
+    set_password_helptext: Sisesta parool – vähemalt 8 märki
+    set_password: Määra parool
+    password_changed: Sinu parool on uuendatud
+  passkey_settings:
+    title: Pääsuvõtmed
+    helptext: Pääsuvõtmed võimaldavad seadmega sisse logida ilma e-posti aadressi või parooli sisestamata
+    none: Sa pole ühtegi pääsuvõtit lisanud
+    name: Pääsuvõtme nimi
+    name_placeholder: Näiteks Töösülearvuti
+    add: Lisa pääsuvõti
+    added: Pääsuvõti lisatud
+    created_at: Lisatud %{date}
+    remove_named: Eemalda %{name}
+    remove_confirm: Kas eemaldada pääsuvõti %{name}?
+    removed: Pääsuvõti eemaldatud
+    remove_failed: Pääsuvõtit ei õnnestunud eemaldada
+  set_password_prompt:
+    title: Kas määrata parool?
+    helptext: Järgmine kord saad sisse logida parooliga, ilma et peaksid e-kirja linki ootama.
+    no_thanks: Ei, aitäh
+  credential_prompt:
+    title: Lisa veel üks sisselogimisviis
+    helptext: Lisa pääsuvõti või määra parool, et saaksid sisse logida ilma e-kirja koodi ootamata
+    passkey_description: Pääsuvõti võimaldab kiiresti sisse logida seadme sõrmejälje, näotuvastuse või ekraanilukuga
+    add_passkey: Lisa pääsuvõti
+    set_password: Määra parool
+    set_new_password: Määra uus parool
+    not_now: Mitte praegu
+  account_completion:
+    complete_your_account: Lõpeta konto seadistamine
+    continue: Jätka
+  deactivation_modal:
+    introduction: 'Kui kustutad oma konto:'
+    deactivate_introduction: 'Kui deaktiveerid oma konto:'
+    you_will_be_deactivated: Sinu kasutajakonto märgitakse deaktiveerituks. Sinu e-posti aadress ja isikuandmed jäävad alles. Soovi korral saad konto hiljem uuesti aktiveerida.
+    name_not_removed: Sinu postitatud kommentaarid, hääled, ettepanekud ja arutelud jäävad alles, et ajalugu ei muutuks.
+    you_will_be_deleted: Sinu kasutajakonto, sealhulgas nimi, e-posti aadress, profiilipilt ja muud isikuandmed kustutatakse meie süsteemidest.
+    name_removed: Sinu postitatud kommentaarid, hääled, ettepanekud ja arutelud jäävad alles, kuid sinu nimi ja profiil eemaldatakse neilt.
+    no_longer_group_member: Sind ei kuvata enam ühegi grupi liikmena.
+    no_emails: Sa ei saa enam teavituskirju.
+    submit_delete: Kustuta minu konto kohe
+    submit_deactivate: Deaktiveeri minu konto kohe
+  email_settings_page:
+    monday: Esmaspäev
+    tuesday: Teisipäev
+    wednesday: Kolmapäev
+    thursday: Neljapäev
+    friday: Reede
+    saturday: Laupäev
+    sunday: Pühapäev
+    every_day: Iga päev
+    every_second_day: Üle päeva
+    never: Mitte kunagi
+    header: Teavituste seaded
+    group_notifications: Grupi teavitused
+    group_notifications_description: Muuda oma gruppide aktiivsustaset ja kanalit
+    choose_email_and_push_updates: Vali eraldi seaded e-posti ja mobiili jaoks
+    send_email: Saada e-kiri
+    account_deactivated: Sinu konto on inaktiveeritud. Sa ei saa enam kunagi ühtegi e-kirja.
+    deactivate_header: Peata kõik e-kirjad igaveseks
+    deactivate_description: Kui sa ei soovi meilt enam kunagi ühtegi e-kirja saada, saad oma kasutajakonto inaktiveerida.
+    email_newsletter: Loomio uudiskiri
+    email_catch_up_day: Kokkuvõtte e-kiri
+    daily_summary_description: Vali, millal saada kokkuvõtte e-kiri. See sisaldab kõiki uusi tegevusi, mida sa pole veel näinud. Hea viis kursis püsimiseks, kui sa ei käi siin iga päev.
+    digest_email: Ülevaate e-kiri
+    digest_email_description: Vali, millal saada ülevaade nägemata teavitustest ja lugemata tegevustest
+    catch_up_email: Kokkuvõtte e-kiri
+    catch_up_email_description: Vali, millal saada kokkuvõte nägemata teavitustest ja lugemata tegevustest
+    announcement_label: Teadaanded
+    announcement_description: Saad e-kirja kogu sisu kohta, millest sinu gruppide liikmed teada annavad
+    mentioned_label: Mainimised ja vastused
+    mentioned_description: Kui keegi sind kommentaaris {'@'}mainib, saad teavituse e-kirjaga
+    update_settings: Salvesta muudatused
+    specific_groups: Kindlate gruppide seaded
+    default_settings:
+      loud_description: Kui liitud uue grupiga, saad e-kirja <strong>iga tegevuse kohta</strong>.
+      normal_description: Kui liitud uue grupiga, saad e-kirja <strong>uute lõimede ja ettepanekute kohta</strong>.
+      quiet_description: Kui liitud uue grupiga, <strong>ei saa sa tegevuste kohta e-kirju</strong>.
+    edit: Muuda
+    messages:
+      updated: E-posti seaded uuendatud
+    learn_more: Loe lähemalt e-posti seadete kohta...
+  thread_preview:
+    replies_count: "%{count} vastust"
+    items_count: "%{count} kirjet"
+    unread_count: "%{count} lugemata"
+  dashboard_page:
+    dashboard: Töölaud
+    polls_to_vote_on: Hääletused, kus hääletada
+    polls_to_vote_on_count: Hääletused, kus hääletada (%{count})
+    no_polls_to_vote_on: Ühtegi hääletust, kus peaksid hääletama, ei ole
+    recent_polls: Hiljutised hääletused
+    current_polls: Käimasolevad hääletused
+    recent_discussions: Hiljutised arutelud
+    recent_threads: Hiljutised lõimed
+    no_groups:
+      show_all: Tere tulemast! Sa ei ole veel ühegi grupi liige.
+      show_muted: Sul ei ole ühtegi vaigistatud lõime, sest sa ei ole ühegi grupi liige.
+    no_threads:
+      show_all: Sul ei ole hiljutisi arutelusid.
+      show_proposals: Hetkel ei ole ühtegi aktiivset ettepanekut.
+      show_muted: Sul ei ole ühtegi vaigistatud lõime.
+    view_recent: Kas vaadata kõiki hiljutisi arutelusid?
+    mark_as_read: Märgi loetuks
+    dismiss: Sule
+    discussion_marked_as_read: Arutelu märgitud loetuks
+    discussion_marked_as_unread: Arutelu märgitud lugemata
+    explain_mute:
+      title: Sa pole veel ühtegi lõime vaigistanud.
+      explanation_html: |
+        Vaigistamine võimaldab peita või vaigistada lõimi, mis sind ei huvita.
+        Vaigistatud lõime ei näidata vaadetes <strong>Hiljutised</strong> ega <strong>Lugemata</strong> ning sind ei teavitata selle lõime tegevustest, näiteks ettepanekutest.
+        Saad teavituse ainult siis, kui keegi sind <strong>{'@'}mainib</strong>.
+      instructions: Lõime vaigistamiseks liigu kursoriga selle kohale ja klõpsa vaigistamise ikoonil.
+      see_muted_html: Vaigistatud lõimede nägemiseks klõpsa <strong>"Vaigistatud"</strong>. Vaigistuse eemaldamiseks liigu kursoriga lõime kohale ja klõpsa samal ikoonil.
+    filtering:
+      filter_threads: Filtreeri lõimi
+      filter_threads_aria_label: Filtreeri lõimi
+      dropdown_heading: Filtreeri töölauda
+      all: Hiljutised arutelud
+      all_aria_label: Praegu kuvatakse hiljutisi lõimi
+      all_description: Vaata hiljutisi lõimi
+      proposals: Ettepanekud
+      proposals_aria_label: Praegu kuvatakse aktiivsete ettepanekutega lõimi
+      proposals_description: Vaata ainult aktiivsete ettepanekutega lõimi
+      muted: Vaigistatud lõimed
+      muted_aria_label: Praegu kuvatakse vaigistatud lõimi
+      muted_description: Vaata ainult vaigistatud lõimi
+    thread_preview:
+      you_voted: 'Hääletasid: %{position}'
+    threads_from:
+      group: Lõimed grupist
+      pinned: Kinnitatud lõimed
+      proposals: Aktiivsete otsustega lõimed
+      starred: Tärniga lõimed
+      today: Täna
+      yesterday: Eile
+      thisweek: Sel nädalal
+      thismonth: Sel kuul
+      older: Üle kuu vanad
+  threads_page:
+    no_direct_discussions: Sul pole otsearutelusid
+    no_direct_discussions_title: Sul pole otsearutelusid
+    no_direct_discussions_helptext: Otsearutelud on mõeldud teise kasutajaga otse suhtlemiseks, ilma et arutelu kuuluks mõnda gruppi.
+  inbox_page:
+    no_discussions: Hästi tehtud! Oled lugenud kõik arutelud oma postkastis.
+    unread_threads: Lugemata lõimed
+    unread_discussions: Lugemata arutelud
+    view_more: Kuva rohkem
+    recent_activity_notice: Kuvatakse ainult lõimi, kus on olnud tegevust viimase 6 nädala jooksul.
+    no_groups:
+      explanation: Sul pole lugemata arutelusid, sest sa ei ole ühegi grupi liige.
+      start: Alusta
+      or: või
+      join_group: <a href="/explore">liitu</a> grupiga, et näha lõimesid.
+  discussion:
+    invite_only: Ainult kutsega
+    direct: Otse
+    max_threads_reached: |
+      <p>Oled kasutanud kõik %{maxThreads} sellele grupile saadaolevat lõime.</p>
+      <p>Järgmiseks <a href="%{upgradeUrl}" target="_blank">vali pakett</a>, et Loomios koostööd jätkata.</p>
+    subscription_canceled: |
+      <p>Sinu tellimus ei ole aktiivne.</p>
+      <p><a href="%{upgradeUrl}" target="_blank">Uuenda paketti</a>, et Loomiot edasi kasutada.</p>
+    activity: Tegevus
+    activity_placeholder: Tegevust veel pole
+    load_previous: Laadi varasem tegevus
+    started_by: Alustas <strong>%{name}</strong>
+    pin:
+      pinned: Arutelu kinnitatud
+      unpinned: Arutelu kinnitus eemaldatud
+    volume:
+      mute_message: Arutelu vaigistatud
+      unmute_message: Arutelu vaigistus eemaldatud
+    locked:
+      unlocked: Lõim avatud
+      locked: Lõim lukustatud
+  discussion_last_seen_by:
+    title: Näinud
+    thread_engagement: Lõime kaasatus
+    no_one: Keegi pole seda veel näinud
+    disabled_anonymous_polls: Vaatamiste ajalugu on keelatud, sest lõim sisaldab anonüümseid hääletusi
+  activity_card:
+    count_responses: "%{count} vastust"
+    event_pinned: Lisatud arutelu ajajoonele
+    event_unpinned: Eemaldatud arutelu ajajoonelt
+    beginning: Algus
+    end: Lõpp
+    unread: Lugemata (%{count})
+    latest: Uusimad
+    context: Kontekst
+    chronological: Kronoloogiline
+    nested: Pesastatud
+    attachment_display:
+      aria_label: 'Manustatud fail:'
+      image_alt: Manustatud pilt
+    n_previous: Laadi %{count} eelmist vastust
+    n_more: Laadi %{count} vastust
+    add_comment: Lisa kommentaar
+    add_poll: Lisa hääletus
+    add_outcome: Lisa järeldus
+    comment: Kommenteeri
+    facilitate: Modereeri
+    start_decision: Alusta otsust
+    start_a_vote: Alusta hääletust
+  thread_group:
+    aria_label: Grupi nimi
+  discussion_context:
+    current_poll_type_banner: Praegune %{pollType}
+    seen_by_count: Näinud %{count}
+    count_notified: Teavitatud %{count}
+    start_a_vote: Alusta hääletust
+  pin_discussion_modal:
+    helptext: Kinnitatud arutelud kuvatakse alati grupi arutelude loendi alguses.
+  thread_arrangement_form:
+    only_admins_can_add_attachments: Manuseid saavad lisada ainult administraatorid
+    edit: Muuda paigutust
+    title: Lõime paigutus
+    layout: Paigutus
+    for_everyone: See muudab paigutust kõigi jaoks, mitte ainult sinu jaoks.
+    sorting: Kas vanimad või uusimad enne?
+    latest: Uusimad
+    latest_description: Loe uusimaid kirjeid enne
+    earliest: Vanimad
+    earliest_description: Loe vanemaid kommentaare enne uuemaid
+    replies: Kuidas vastuseid kuvada?
+    items: Kuidas kirjeid kuvada
+    linear: Lame loend
+    nested: Pesastatud
+    timeline: Ajajoon
+    timeline_description: Kirjed postitamise järjekorras
+    threaded: Lõimedena
+    threaded_description: Vastused koondatakse selle alla, millele vastati
+    linear_description: Kirjed kuvatakse toimumise järjekorras üksteise järel.
+    nested_once: Pesasta vastused – ainult esimene vastus
+    nested_once_description: Taanda vastused algse kommentaari alla
+    nested_twice: Kahetasemeline vastuste pesastamine
+    nested_twice_description: Taanda vastuseid kuni kaks korda.
+    changing_nesting_is_slow: Pesastamise muutmine võib võtta paar minutit.
+    allow_concurrent_polls: Luba samaaegsed hääletused
+    allow_multiple_polls: Luba mitu hääletust korraga
+    only_one_poll_at_a_time: Ainult üks hääletus korraga
+    allow_concurrent_polls_description: Luba korraga avatuna hoida rohkem kui üht hääletust
+    allow_comments: Luba kommentaarid
+    allow_comments_description: Luba osalejatel selles lõimes kommentaare postitada
+    comment_length_max: Kommentaari pikkuse piirang
+    comment_length_max_help: Piiranguta jätmiseks jäta tühjaks
+    comment_length_max_description: Soodusta lühidaid kommentaare, määrates maksimaalse pikkuse
+    comment_length_max_hint: Maksimaalne tähemärkide arv kommentaari kohta. Piiranguta jätmiseks jäta tühjaks.
+    allow_reactions: Luba reaktsioonid
+    allow_reactions_description: Luba osalejatel lisada emoji-reaktsioone
+    topic_settings: Teema seaded
+    thread_settings: Lõime seaded
+  delete_discussion_form:
+    body: Kas oled kindel, et soovid selle lõime kustutada?
+    body_with_deletion: See lõim eemaldatakse kohe vaatest ja kustutatakse jäädavalt %{days} päeva pärast.
+    body_reversible: See lõim eemaldatakse kohe vaatest. Selle andmeid ei kustutata automaatselt jäädavalt ja saidi administraator saab need taastada.
+    discussion_deleted: Arutelu kustutatud
+    deleted_after_grace_period: Lõim eemaldatud. See kustutatakse jäädavalt %{days} päeva pärast
+    removed: Lõim eemaldatud. Selle andmeid ei kustutata automaatselt jäädavalt ja saidi administraator saab need taastada
+  move_discussion_form:
+    title: Teisalda arutelu teise gruppi
+    body: Sihtgrupp
+    confirm: Teisalda arutelu
+    confirm_change_to_private: "%{groupName} on avatud grupp. Kui jätkad, muutub see arutelu avalikuks."
+    move_thread_title: Teisalda lõim
+    members_losing_access: 'Inimesi, kes kaotaksid osalemisõiguse: %{count}'
+    keep_members_as_guests: Jäta need inimesed selle lõime külalisteks
+    guest_access_unavailable: Selle teisaldamise puhul ei saa külalisjuurdepääsu anda
+    access_preview_error: Ei õnnestunud kontrollida, kes kaotaksid osalemisõiguse
+    destination: Sihtkoht
+    direct_thread: Otselõim
+    direct_thread_hint: Kõik osalenud säilitavad juurdepääsu. Sina ja lõime looja saate lõime administraatoriteks.
+    direct_thread_anonymous_poll: Anonüümseid hääletusi sisaldavaid lõimi ei saa otselõimedeks muuta, sest see võib paljastada, kes hääletas
+    messages:
+      success: 'Arutelu teisaldatud: %{name}'
+  delete_comment_dialog:
+    title: Kustuta kommentaar
+    question: See kustutab selle kommentaari jäädavalt. Kui jätkad, ei saa seda taastada.
+  contact_message_form:
+    alt_title: Võta ühendust Loomio klienditoega
+    need_message: Palun sisesta sõnum, et saaksime sind aidata :-)
+    respond_asap: Saada Loomio tiimile sõnum ja vastame esimesel võimalusel.
+    happy_to_help_with: Aitame hea meelega müügipäringute, tugisoovide, funktsiooniettepanekute ning vigadest või probleemidest teatamisega.
+    title: Tere! Kuidas saame aidata?
+    contact_us_email: 'Võid meile ka kirjutada: <a href="mailto:%{email}">%{email}</a>'
+    contact_us: Võta meiega ühendust
+    name_label: Sinu nimi
+    name_placeholder: Sisesta oma nimi...
+    subject_label: Teema
+    subject_placeholder: 'Nt: Sisselogimisprobleem või funktsiooniettepanek'
+    email_label: Sinu e-posti aadress
+    email_placeholder: Sisesta oma e-posti aadress...
+    message_label: Sinu sõnum
+    message_placeholder: Kui palud tuge, anna palun võimalikult palju infot.
+    send_message: Saada sõnum
+    new_contact_message: Aitäh, et võtsid ühendust, vastame sulle peagi.
+    consent_message: |
+      Meiega ühendust võttes nõustud, et meie töötajad pääsevad vajadusel sinu kontole ligi. <br />
+      Meie tugitiim räägib inglise keelt ja tõlgib sinu sõnumi vajadusel Google Translate'iga. <br />
+      Püüame kõigile sõnumitele vastata 24 tunni jooksul.
+    success: Aitäh sõnumi eest, %{name}. Võtame sinuga peagi ühendust.
+    success_via_email: Aitäh sõnumi eest, %{name}. Vastame e-posti teel 24 tunni jooksul.
+  explore_page:
+    header: Avasta gruppe
+    search_placeholder: Otsi avalikke gruppe
+    single_search_result: 1 avalik grupp otsingule <strong>%{searchTerm}:</strong>
+    multiple_search_results: "%{resultCount} avalikku gruppi otsingule <strong>%{searchTerm}:</strong>"
+    no_results_found: "<strong>Ei leia otsitud gruppi?</strong> Kui grupi privaatsus on määratud salajaseks, ei kuvata seda siin."
+    order_by: Järjesta
+    most_members: Enim liikmeid
+    least_members: Vähim liikmeid
+    newest: Uusimad
+    oldest: Vanimad
+  global:
+    messages:
+      app_update: Loomio uus versioon on väljas. Laadi leht uuesti.
+      reload: Laadi uuesti
+  poll_receipts_page:
+    no_receipts: See anonüümne hääletus sulgus enne kontrollimise funktsiooni lisamist, seega pole kontrollimine võimalik.
+    participation_records_explanation: Siin on näha, kellel oli hääleõigus ja kas ta hääletas. Siin ei ole näha, kuidas keegi hääletas.
+    participation_status_requires_min_votes: Siin on näha, kellel oli hääleõigus. Kas iga inimene hääletas, kuvatakse alles siis, kui hääletanud on vähemalt %{count} inimest.
+    see_votes_if_quorum_reached: Kui hääletus on suletud ja kvoorum täidetud, näed, kes hääletasid
+    voter_name: Nimi
+    voter_email: E-post
+    email_addresses_only_for_group_admins: E-posti aadresse näevad ainult grupi administraatorid
+    vote_cast: Hääl antud
+    voted: Hääletanud
+    not_voted: Ei ole hääletanud
+    member_since: Liige alates
+    invited_by: Kutsuja
+    invited_on: Kutsutud
+  decision_tools_card:
+    choose_type: Vali hääletuse tüüp
+    title: Hõlbusta
+    recommended: Soovitatav
+    question_title: Küsimuste voor
+    advice_title: Nõuanne
+    consent_title: Nõusolek
+    consensus_title: Konsensus
+    proposal_title: Ettepanek
+    count_title: Registreerumine
+    check_title: Meelsuskontroll
+    poll_title: Hääletus
+    meeting: Koosolek
+    score_title: Hindamishääletus
+    dot_vote_title: Punktide jagamine
+    meeting_title: Ajahääletus
+    ranked_choice_title: Järjestamine
+    stv_title: STV-valimised
+    majority_title: Enamus
+    gradients_of_agreement_title: Nõustumise astmed
+  poll_option_form:
+    thumb_up: Pöial püsti
+    thumb_down: Pöial alla
+    thumb_sideways: Pöial külili
+    hand_up: Käsi püsti
+    edit_option: Muuda valikut
+    option_name: Valiku nimi
+    option_name_hint: Selle valiku lühike nimi
+    option_name_validation: Hoia nimi lühike ja lisa üksikasjad väljale „Tähendus”
+    icon: Ikoon
+    meaning: Tähendus
+    please_select_an_icon: Vali ikoon
+    meaning_hint: Lause või kaks, mis selgitab, mida selle valiku valimine tähendab. Valikuline
+    prompt: Põhjenduse küsimus
+    prompt_hint: Küsimus, mis julgustab hääletajaid oma põhjendust jagama või seisukohta üle vaatama. Valikuline
+    of: hulgast
+    at_least: Vähemalt
+    no_more_than: Kuni
+    vote_share_requirement: Hääleosakaalu nõue
+    for_the_proposal_to_pass: Ettepaneku vastuvõtmiseks peab see valik saama…
+    for_the_poll_to_be_valid: Et %{poll_type} kehtiks, peab see valik saama…
+    votes_cast: Antud hääled
+    points_cast: Antud punktid
+    eligible_voters: Hääleõiguslikud hääletajad
+    eligible_vote_weight: Hääleõiguslik hääle kaal
+    vote_weight_cast: Antud hääle kaal
+    name_gte_eligible_vote_weight: "%{name} vajab vähemalt %{percent}% hääleõiguslikust hääle kaalust"
+    name_lte_eligible_vote_weight: "%{name} ei tohi ületada %{percent}% hääleõiguslikust hääle kaalust"
+    name_gte_vote_weight_cast: "%{name} vajab vähemalt %{percent}% antud hääle kaalust"
+    name_lte_vote_weight_cast: "%{name} ei tohi ületada %{percent}% antud hääle kaalust"
+    total_assigned_vote_weight: Määratud hääle kaal kokku
+    weighted_votes_cast: Antud kaalutud hääled
+    name_gte_assigned_vote_weight: "%{name} vajab vähemalt %{percent}% kogu määratud hääle kaalust"
+    name_lte_assigned_vote_weight: "%{name} ei tohi ületada %{percent}% kogu määratud hääle kaalust"
+    name_gte_weighted_votes_cast: "%{name} vajab vähemalt %{percent}% antud kaalutud häältest"
+    name_lte_weighted_votes_cast: "%{name} ei tohi ületada %{percent}% antud kaalutud häältest"
+    gte_score_percent: Vajab vähemalt %{percent}% antud häältest
+    gte_voter_percent: Vajab vähemalt %{percent}% hääleõiguslikest hääletajatest
+    lte_score_percent: Ei tohi ületada %{percent}% antud häältest
+    lte_voter_percent: Ei tohi ületada %{percent}% hääleõiguslikest hääletajatest
+    name_gte_score_percent: "%{name} vajab vähemalt %{percent}% antud häältest"
+    name_gte_voter_percent: "%{name} vajab vähemalt %{percent}% hääleõiguslikest hääletajatest"
+    name_lte_score_percent: "%{name} ei tohi ületada %{percent}% antud häältest"
+    name_lte_voter_percent: "%{name} ei tohi ületada %{percent}% hääleõiguslikest hääletajatest"
+  poll_common:
+    weighted_votes: Kaalutud hääled
+    weighted_points: Kaalutud punktid
+    pct_of_weighted_votes: "% kaalutud häältest"
+    pct_of_eligible_vote_weight: "% hääleõiguslikust hääle kaalust"
+    pct_of_vote_weight_cast: "% antud hääle kaalust"
+    pct_of_assigned_vote_weight: "% määratud hääle kaalust"
+    pct_of_weighted_points: "% kaalutud punktidest"
+    weighted_mean: Kaalutud keskmine
+    your_vote_is_requested: Sinu häält oodatakse
+    superseded: Asendatud
+    outdated: Aegunud
+    need_help_with_templates: Vajad abi oma otsusemallide loomisel?
+    categorize_poll_templates: Rühmita hääletusmallid
+    show_all_templates_in_one_list: Näita kõiki malle ühes loendis
+    advice_process: Nõuandeprotsess
+    consent_process: Nõusolekuprotsess
+    consensus_process: Konsensusprotsess
+    question_round: Küsimuste voor
+    edit_template: Muuda malli
+    proposal: Ettepanek
+    run_process: Käivita protsess
+    proposal_templates: Ettepanekute mallid
+    custom: Kohandatud
+    custom_process: Kohandatud protsess
+    custom_poll: Kohandatud hääletus
+    delete_poll: Kustuta hääletus
+    export_blt: Ekspordi hääletussedelid (BLT)
+    select_count_options: Vali %{count} valikut
+    select_minimum_to_maximum_options: Vali %{minimum} kuni %{maximum} valikut
+    write_your_response: Kirjuta oma vastus
+    rank_at_least_one_candidate: Järjesta vähemalt üks kandidaat
+    check_scores: Kontrolli hindeid
+    check_allocation: Kontrolli punktide jaotust
+    reduce_allocation_by_points: Vähenda jaotust %{count} punkti võrra | Vähenda jaotust %{count} punkti võrra
+    custom_poll_types: Kohandatud hääletustüübid
+    hidden_poll_templates: Peidetud hääletusmallid
+    these_are_templates: Need on sinu grupi ettepaneku- ja hääletusmallid.
+    example_templates: Näidismallid
+    example_poll_templates: Hääletusmallide näidised
+    browse_example_templates: Sirvi näidismalle
+    browse_example_templates_hint: Loo uus hääletusmall tühjalt lehelt või alusta näidisest.
+    browse_example_use_hint: "<b>Hääletuse alustamiseks</b> klõpsa malli pealkirjal."
+    browse_example_fork_hint: "<b>Klõpsa harundamise ikoonil</b>, et luua näidise põhjal uus hääletusmall."
+    browse_example_make_a_copy_hint: "<b>Klõpsa kopeerimise ikoonil</b>, et luua näidise põhjal uus hääletusmall"
+    browse_unsure_help: Pole kindel, kuidas hääletusmalle kasutada?
+    all_templates_hidden: Kõik mallid on peidetud
+    new_poll_template_title: Uus hääletusmall
+    new_template_from_blank: Uus tühi mall
+    new_template_from_blank_subtitle: Loo uus mall, mis sobib sinu organisatsiooni protsessiga
+    blank: Uus
+    blank_subtitle: Loo uus hääletusmall kindla protsessi jaoks
+    poll_template: Hääletusmall
+    poll_template_saved: Hääletusmall salvestatud
+    reuse_voting_options_and_settings: Mallid võimaldavad kõigil sinu grupis taaskasutada hääletusvalikuid, selgitusi ja seadeid. Vaata näidissisu enne salvestamist üle ja vali see mall uue hääletuse alustamisel
+    poll_templates: Hääletusmallid
+    start_a_poll: Alusta hääletust
+    poll_types: Hääletustüübid
+    new_proposal_template: Uus ettepanekumall
+    edit_proposal_template: Muuda ettepanekumalli
+    new_poll_template: Uus hääletusmall
+    edit_poll_template: Muuda hääletusmalli
+    new_poll_type: Uus hääletustüüp
+    edit_poll_type: Muuda hääletustüüpi
+    new_custom_poll: Uus kohandatud hääletus
+    edit_custom_poll: Muuda kohandatud hääletust
+    create_a_custom_poll_type: Loo uus hääletustüüp kohandatud terminoloogia ja seadetega
+    create_a_custom_process: Loo uus protsess oma terminoloogia ja valikutega
+    create_a_custom_poll: Loo kohandatud terminoloogia ja seadetega hääletus
+    decision: Otsus
+    decision_templates: Otsuse mallid
+    remove_your_vote: Eemalda oma hääl
+    remove_your_response: Eemalda oma vastus
+    status: Olek
+    vote_now: Hääleta kohe
+    review_due: Ülevaatuse tähtaeg
+    have_your_say: Avalda arvamust
+    you_voted: Sa hääletasid
+    your_response: Sinu vastus
+    change_your_response: Muuda vastust
+    please_vote: Palun hääleta
+    reason: Põhjendus
+    response: Vastus
+    reason_placeholder: Selgita lühidalt, miks nii hääletasid, ja klõpsa 'Esita hääl'
+    message: Sõnum
+    results: Tulemused
+    view_all_votes: Vaata kõiki hääli
+    view_votes: Vaata hääli
+    current_results: Praegused tulemused
+    responses: Vastused
+    close_poll_type: Sulge %{pollType}
+    close_early: Sulge varem
+    totals: Kokku
+    participate: Osale
+    vote: Hääleta
+    votes: Hääled
+    update_outcome: Uuenda järeldust
+    outcome: Järeldus
+    outcomes: Järeldused
+    statement: Avaldus
+    change_your_stance: Muuda vastust
+    load_more: Laadi rohkem
+    details: Üksikasjad
+    participant_name: Sinu nimi
+    participant_email: E-posti aadress
+    submit_vote: Esita hääl
+    submit_response: Esita vastus
+    update_vote: Uuenda häält
+    update_response: Uuenda vastust
+    share_poll: Jaga hääletust
+    share_proposal: Jaga ettepanekut
+    share_count: Jaga kontrolli
+    start_poll: Alusta otsust
+    publish_poll: Jaga hääletust
+    share_outcome: Jaga järeldust
+    post_outcome: Postita järeldus
+    view_all: Vaata kõiki
+    save_changes: Salvesta
+    change_vote: Muuda oma häält
+    change_response: Muuda oma vastust
+    max_score: Maksimaalne hinne
+    min_score: Minimaalne hinne
+    too_long: Liiga pikk
+    edit_warning: Muutmine on soovitatav ainult väikeste paranduste või kirjavigade parandamiseks. Suuremate muudatuste jaoks sulge see %{pollType} ja alusta uus.
+    no_voting: Ainult aruteluks, hääletamine on keelatud
+  poll_common_attachment_form:
+    label: Manused
+  poll_common_add_option:
+    button:
+      add_option: Lisa veel üks valik
+    modal:
+      title: Lisa valik
+    form:
+      add_options: Lisa valikud
+      options_added: Uued valikud on lisatud
+  poll_common_card:
+    show_results: Näita tulemusi
+    hide_results: Peida tulemused
+    do_not_hide_results: Ära peida tulemusi
+    until_vote: Kuni hääl on antud
+    until_you_vote: Kuni oled hääletanud
+    until_poll_type_closed: Kuni %{pollType} on suletud
+    until_voting_is_closed: Kuni hääletamine on suletud
+    deleted: See hääletus on kustutatud
+  discussions_panel:
+    all: Kõik
+    unread: Lugemata (%{count})
+    locked: Lukustatud
+    unlocked: Lukustamata
+    include_subgroups_mine: "%{name} ja minu alamgrupid"
+    include_subgroups_all: "%{name} ja kõik alamgrupid"
+    no_results_found: Otsingule "%{search}" tulemusi ei leitud
+    no_threads_found_that_match_your_query_or_filters: Sinu päringule või filtritele vastavaid lõimi ei leitud
+    no_threads_found_that_match_your_filters: Sinu filtritele vastavaid lõimi ei leitud
+    welcome_to_your_new_group: Tere tulemast oma uude Loomio gruppi!
+    lets_start_a_discussion: Alustame arutelu. Jätkamiseks klõpsa "Uus arutelu".
+    new_discussion: Uus arutelu
+    new_thread: Uus lõim
+  members_panel:
+    edit_vote_weights: Muuda hääle kaale
+    vote_weights_are_defaults: Need vaikimisi hääle kaalud kehtivad uutele häältele. Siinsed muudatused ei mõjuta juba antud hääle kaale.
+    email_rejected: E-kiri tagasi lükatud
+    email_rejected_meaning: Sellele aadressile saadetud e-kiri põrkas tagasi või märgiti rämpspostiks. Sellele aadressile rohkem e-kirju ei saadeta.
+    bot: Bott
+    no_results: Liikmeid ei leitud
+    everyone: Kõik
+    all: Kõik
+    sort: Sordi
+    order_label: Järjestus
+    order_by_name: Nimi
+    order_by_created: Vanimad
+    show_users_in_subgroups: Näita ka alamgruppide kasutajaid
+    order_by_created_desc: Uusimad
+    order_by_admin_desc: Administraatorid
+    delegates: Delegaadid
+    loaded_of_total: "%{loaded} / %{total}"
+    topics_loaded_of_total: "%{loaded} / %{total}"
+    view_requests: Vaata taotlusi
+    header_name: Nimi
+    header_username: Kasutajanimi
+    header_role: Roll
+    header_invited_by: Kutsuja
+    header_invited: Kutsutud
+    header_actions: Toimingud
+    directory: Nimekiri
+    invitations: Kutsed
+    requests: Taotlused
+    admin: Administraator
+    delegate: Delegaat
+    delegate_popover: Delegaat on hääleõigusega grupi liige
+    guest: Külaline
+    sharable_link: Jagatav link
+    last_seen: Viimati nähtud %{date}
+    invited_by_name: Kutsus %{name}
+    accepted: Liikmed
+  polls_panel:
+    new_poll: Uus hääletus
+    any_type: Kõik tüübid
+    any_status: Mis tahes olek
+    all: Kõik
+    open: Avatud
+    closed: Suletud
+    need_vote: Ootab häält
+    no_polls: Hääletusi ei leitud
+  group_files_panel:
+    no_files: Faile ei leitud
+    filename: Failinimi
+    uploaded_by: Üles laadinud
+    uploaded_at: Üles laaditud
+    delete_confirmation: 'Kas oled kindel, et soovid selle manuse kustutada? See eemaldatakse kõigist seotud kommentaaridest ja lõimedest. Seda ei saa tagasi võtta.
+
+      '
+  subgroups_panel:
+    search_subgroups_of_name: Otsi grupi %{name} alamgruppe
+    group_without_subgroups: "%{name} ilma alamgruppideta"
+    need_a_space_for_your_team: Vajad oma tiimile eraldi ruumi?
+    explainer: |
+      Alamgrupid on privaatsed ruumid, kus sinu organisatsiooni tiimid saavad pidada arutelusid ja teha otsuseid.
+      Alamgruppide sisu on ülejäänud organisatsiooni eest privaatne. Alamgruppide näited: juhatus, värbamisotsused või projektitiim
+    upgrade: 'Alamgrupi loomiseks pead <a class="text-decoration-underline" href="%{url}" target="_blank">uuendama oma Loomio tellimust.</a> '
+  poll_common_action_panel:
+    votes_have_different_weights: Selle hääletuse häältel on erinev kaal, mistõttu mõned loevad rohkem kui teised.
+    from_the_group: Grupist
+    default_templates: Vaikemallid
+    default_template: Vaikemall
+    custom_template: Kohandatud mall
+    default_poll_types: Vaikimisi hääletustüübid
+    suggested_templates: Soovitatud mallid
+    group_templates: Grupi mallid
+    basic_templates: Põhimallid
+    anonymous: Hääled on anonüümsed
+    anonymous_votes_are_stored_separately_from_voter_identities: Anonüümseid hääli hoitakse hääletajate isikutest eraldi. Tulemused ilmuvad pärast hääletuse sulgemist
+    anonymous_voting_participant_notice: Hääletus on anonüümne. Pärast hääle esitamist ei saa sa seda üle vaadata ega muuta. Tulemused on nähtavad alles pärast hääletuse sulgemist.
+    legacy_vote_reasons: Vana vormingu hääletuspõhjendused
+    legacy_vote_reasons_description: Vanas anonüümse hääletuse vormingus antud häälte põhjendusi kuvatakse lihttekstina
+    anonymous_vote_cannot_be_changed: Pärast hääle esitamist ei saa sa seda üle vaadata ega muuta
+    anonymous_vote_recorded: Sinu hääl on salvestatud
+    results_hidden_until_closed: Tulemused kuvatakse pärast hääletuse sulgemist
+    results_hidden_until_vote: Tulemused kuvatakse pärast hääletamist
+    unable_to_vote: Sind pole kutsutud selles hääletuses (%{poll_type}) hääletama
+    draft_mode: Hääletamine on keelatud. See ei ole veel hääletamiseks avatud.
+    voting_opens_at: See %{poll_type} avaneb hääletamiseks %{time}
+    for_this_proposal_to_pass: 'Et see ettepanek vastu võetaks:'
+    for_this_poll_type_to_be_valid: 'Et see %{poll_type} kehtiks:'
+  poll_common_collapsed:
+    by_who: 'autor: %{name}'
+  poll_common_calendar_invite:
+    calendar_invite: Lisa sellele järeldusele kalendrikutse
+    poll_option_id: Koosoleku aeg
+    helptext_on: Kasutajad saavad selle koosoleku oma kalendrisse lisada
+    helptext_off: Koosolekukutset ei saadeta
+    event_duration: Kestus
+    event_summary: Koosoleku nimi
+    event_summary_placeholder: Kuidas soovid seda koosolekut nimetada?
+    event_description: Koosoleku kirjeldus
+    event_description_placeholder: Mis on selle koosoleku päevakord?
+    location: Asukoht
+    location_placeholder: Kus see koosolek toimub?
+  poll_common_settings:
+    who_can_vote: Kes saab hääletada?
+    short_reason_can_be_helpful: Lühikesi põhjendusi on lihtsam mõista. Kokkuvõtlikud põhjendused aitavad otsuse tegemisel.
+    specified_voters_only_true: Ainult kutsutud inimesed
+    selected_people_only: Ainult valitud inimesed
+    specified_voters_only_false_group: Kõik grupis
+    specified_voters_only_false_discussion: Kõik lõimes
+    invite_people_next: Saad valida, keda hääletama kutsuda, kui %{poll_type} on alustatud
+    show_none_of_the_above: Lisa valik "Mitte ükski eelnevatest"
+    shuffle_options: Sega valikuid
+    show_options_in_random_order: Näita valikuid juhuslikus järjekorras
+    reduce_bias_by_showing_options_in_random_order: Vähenda kallutatust, näidates valikuid juhuslikus järjekorras.
+    multiple_choice:
+      title: Mitu valikut
+      helptext_on: Kui see on valitud, saavad osalejad valida mitu valikut.
+    anyone_can_participate:
+      title: Osaleda saab igaüks, kellel on link
+      helptext_on: Kui see on valitud, saab hääletusel osaleda igaüks, kellel on link.
+    notify_on_closing_soon:
+      voting_closes_too_soon: Kuna hääletamine sulgub 24 tunni jooksul, ei saadeta sulgemise meeldetuletusi.
+      closes_too_soon: Kuna see %{pollType} sulgub 24 tunni jooksul, ei saadeta sulgemise meeldetuletusi.
+      title: Saada meeldetuletus 24 tundi enne, kui %{pollType} sulgub
+      voting_title: Saada meeldetuletus 24 tundi enne hääletamise sulgemist
+      nobody: Mitte keegi
+      author: Autor (mina)
+      people_who_have_not_voted: Inimesed, kes pole hääletanud
+      voters: Kõik hääletajad
+    notify_on_participate:
+      title: Teavita mind, kui keegi osaleb
+      helptext_on: Kui see on valitud, saad teavituse iga kord, kui keegi osaleb.
+    anonymous:
+      title: Anonüümsed hääletajad
+      helptext_on: Kui see on valitud, ei näidata vastuste juures osaleja andmeid.
+    can_respond_maybe:
+      title: Hääletajad saavad vastata "vajadusel"
+    allow_long_reason:
+      title: Luba hääle 'põhjendusel' olla üle 500 tähemärgi
+    hide_results_until_closed:
+      title: Peida tulemused sulgemiseni
+      helptext_on: Ära näita, kuidas inimesed on hääletanud, enne hääletuse sulgemist
+  poll_common_close_form:
+    title: Kas sulgeda %{poll_type} kohe?
+    helptext: Kas oled kindel, et soovid sulgeda %{poll_type} varem ja jagada järeldust?
+    close_poll_type: Sulge %{poll_type}
+    poll_type_closed: "%{poll_type} suletud"
+  poll_common_reopen_form:
+    title: Ava %{poll_type} uuesti
+    helptext: Ava %{poll_type} uuesti, kui inimesed vajavad osalemiseks rohkem aega
+    success: "%{poll_type} uuesti avatud"
+  poll_common_move_form:
+    title: Teisalda %{poll_type}
+    success: "%{poll_type} teisaldati gruppi %{group}"
+  poll_common_wip_field:
+    voting_enabled: Hääletamine lubatud
+    enable_voting: Luba hääletamine
+    title: Keela hääletamine
+    past_tense: Hääletamine keelatud
+    draft_mode: Mustandirežiim
+    disable_voting_during_development: See %{poll_type} ei ole veel hääletamiseks valmis
+    helptext: See %{poll_type} on veel pooleli. Saad hääletamise hiljem lubada.
+    voting_open: Hääletamine avatud
+    this_is_ready_for_voting: see %{poll_type} on hääletamiseks valmis
+  poll_common_closing_at_field:
+    closing: Sulgemine
+    no_closing_date: Lõppkuupäev puudub
+    closing_date: Lõppkuupäev
+    closing_hour: Lõppkellaaeg
+    invalid_date: Vigane kuupäev
+  poll_common_opening_at_field:
+    voting_opens_immediately: Hääletamine avaneb kohe
+    opening_date: Avamiskuupäev
+    opening_hour: Avamisaeg
+    scheduled_hint: Hääletus on nähtav, kuid hääletada saab alles avamisajal.
+    draft_hint: See hääletus salvestatakse mustandina. Kui oled valmis hääletamist alustama, määra avamiskuupäev või märgi "Hääletamine avaneb kohe".
+  poll_card:
+    poll_type_by_name: "%{poll_type}, autor %{name}"
+    started_by: Alustas %{name}
+  poll_common_votes_panel:
+    all_voters: Kõik hääletajad
+    vote_weight_column: Hääle kaal
+    stance: Hääl
+    participation_records_restricted: Osalejaid näed pärast hääletuse sulgemist
+    vote_removed: Hääl eemaldatud
+    reason_redacted: Põhjendus peidetud
+    redact_reason_title: Kas peita hääle põhjendus?
+    redact_reason_helptext: Põhjenduse tekst ja manused peidetakse, kuid hääl jääb tulemustesse alles
+    redact_reason_confirm: Peida põhjendus
+    redact_reason_success: Hääle põhjendus peidetud
+    unredact_reason_title: Kas taastada hääle põhjendus?
+    unredact_reason_helptext: Põhjenduse tekst ja manused tehakse uuesti nähtavaks
+    unredact_reason_confirm: Taasta põhjendus
+    unredact_reason_success: Hääle põhjendus taastatud
+    newest_first: Uuemad eespool
+    oldest_first: Vanemad eespool
+    priority_first: Nõus eespool
+    priority_last: Blokeerin eespool
+    no_votes_yet: Hääli pole veel antud.
+    change_results_order: Muuda tulemuste järjekorda
+    name_or_username: Nimi või kasutajanimi
+    vote_weight: Hääle kaal %{weight}
+  poll_common_details_meta:
+    opened: Avatud
+    opens: Avaneb
+    closed: Suletud
+    closes: Sulgub
+    opened_at: Avatud
+    opening_at: Avaneb
+    closed_at: Suletud
+    closing_at: Sulgub
+  poll_common_set_outcome_panel:
+    enter_an_outcome: Sisesta järeldus
+    poll_type: See %{poll_type} on suletud. Tutvu tulemustega ja jaga seejärel järeldust, et inimesed teaksid, mis edasi saab.
+  poll_common_outcome_form:
+    review_due_in_days: Mitme päeva pärast otsus üle vaadata?
+    review_due_in_days_hint: Päevade arv enne otsuse ülevaatamist (valikuline).
+    review_date: Ülevaatamise kuupäev
+    review_date_hint: Määra kuupäev otsuse ülevaatamiseks (valikuline)
+    who_to_notify: Keda soovid sellest järeldusest teavitada? (valikuline)
+    outcome_statement_template: Järelduse mall
+    new_title: Jaga järeldust
+    update_title: Uuenda järeldust
+    outcome_created: Järeldus loodud
+    outcome_updated: Järeldus uuendatud
+    statement_placeholder: Tee vastustest kokkuvõte ja selgita, mis edasi saab.
+    statement_template_hint: Lisa mall otsuse järelduse kirjutamiseks. (valikuline)
+    statement_template_placeholder: Aitäh osalemast. Kvoorum sai täis ja meil on toetus edasi liikumiseks.
+    you_will_be_notified: Sind teavitatakse ülevaatamise kuupäeval.
+    submit: Jaga järeldust
+  poll_common_outcome_panel:
+    authored_by: 'Autor: %{name}'
+  poll_common_delete_modal:
+    question: Kas soovid selle kindlasti kustutada?
+    title: Kustuta %{pollType}
+    success: Kustutatud
+  poll_common_form:
+    voters: Hääletajad
+    find_or_invite_voters: Otsi või kutsu hääletajaid
+    manage_voters: Halda hääletajaid
+    remove_voter: Eemalda hääletaja
+    remove_voter_named: Eemalda %{name} hääletuselt
+    remove_voter_and_any_vote_confirmation: Kas eemaldada %{name} sellest hääletusest? See kustutab ka tema antud hääle.
+    voter_page_count: "%{first}–%{last} / %{total}"
+    weighted_voting: Kaalutud hääletamine
+    weighted_voting_is_not_available_with_anonymous_voting: Kaalutud hääletamine ei ole anonüümse hääletamisega saadaval
+    give_voters_different_vote_weights: Määra hääletajatele erinev hääle kaal. Tulemustes kuvatakse nii tavalised kui ka kaalutud kogusummad.
+    use_weighted_voting: Kasuta kaalutud hääletamist
+    weighted_voting_off_warning: Kaalutud hääletamise väljalülitamine määrab kõigi hääle kaaluks 1. Kõik selle hääletuse jaoks muudetud hääle kaalud lähevad kaotsi.
+    issued_vote_weights_will_change: Juba määratud hääle kaalud muutuvad.
+    weighted_voting_on_group: Kaalutud hääletamise sisselülitamine kopeerib iga liikme vaikimisi hääle kaalu. Teised hääletajad saavad hääle kaaluks 1.
+    weighted_voting_on_direct: Kaalutud hääletamise sisselülitamine määrab kõigi hääle kaaluks 1
+    vote_weight_for: 'Hääle kaal: %{name}'
+    edit_vote_weight: Muuda hääle kaalu
+    edit_vote_weight_for: Muuda kasutaja %{name} hääle kaalu (praegu %{weight})
+    save_vote_weights: Salvesta hääle kaalud
+    vote_weights_updated: Hääle kaalud uuendatud
+    weight_for_all: Hääle kaal kõigile
+    set_all_vote_weights: Määra kõigi hääle kaalud
+    set_all_vote_weights_title: Määra kõigi hääle kaalud
+    set_all_vote_weights_search_note: See muudab kõigi hääletuse hääletajate hääle kaalu, ka nende, kes ei ole sinu otsingutulemustes
+    set_all: Määra kõigile
+    set_each_member_default_vote_weight: Määra iga liikme vaikimisi hääle kaal
+    set_all_vote_weights_the_same: Määra kõigile sama hääle kaal
+    member_vote_weights_hint: Hääletajad, kes ei ole praegu grupi liikmed, saavad hääle kaaluks 1
+    anonymous_votes_are_stored_separately_from_voter_identities_description: Anonüümsed hääled salvestatakse hääletajate isikutest eraldi. Tulemused ilmuvad pärast hääletuse sulgemist. Hääletajad ei saa lisada põhjendusi ega oma häält pärast esitamist üle vaadata või muuta
+    quorum: Kvoorum
+    quorum_vote_weight_hint: Kui suur protsent hääleõiguslikust hääle kaalust peab osalema, et tulemus kehtiks? Valikuline, jäta tühjaks, kui kvoorumit pole.
+    quorum_vote_weight_placeholder: Protsent hääleõiguslikust hääle kaalust (0–100)
+    quorum_voters_placeholder: Protsent hääleõiguslikest hääletajatest (0–100)
+    quorum_weighted_hint: Kui suur protsent kogu määratud hääle kaalust peab osalema, et tulemus kehtiks? Valikuline, jäta tühjaks, kui kvoorumit pole.
+    participation_quorum: Osaluskvoorum
+    quorum_hint: Kui suur protsent hääletajatest peab osalema, et tulemus kehtiks? Valikuline, jäta tühjaks, kui kvoorumit pole.
+    quorum_placeholder: Jäta tühjaks või sisesta arv 0 ja 100 vahel
+    quorum_tip_vote_share_requirement: 'Nipp: saad määrata ka ettepaneku vastuvõtmiseks vajaliku nõusoleku taseme. Häälte osakaalu nõude määramiseks muuda valikut'
+    deadline: Tähtaeg
+    how_much_time_to_vote: Kui palju aega annad inimestele hääletamiseks?
+    voting_duration: Kestus
+    voting_duration_hint: Millal hääletamine algab ja millal sulgub?
+    notify_everyone_when_poll_starts: Teavita kõiki, kui %{poll_type} algab
+    option_has_votes_confirm_delete: Mõned inimesed on selle valiku poolt hääletanud. Kas soovid selle kindlasti kustutada?
+    example_title: Näidispealkiri
+    example_title_hint: Too näide heast ettepaneku pealkirjast
+    example_details_placeholder: Anna ettepanekule või hääletusele lähtepunkt. Küsimused aitavad inimestel kirjutamist alustada. Lisa reeglid või meeldetuletused, mida osalejad peavad teadma.
+    confirm_delete: Kas soovid selle hääletuse malli kindlasti kustutada? Seda ei saa tagasi võtta.
+    advanced_settings: Täpsemad seaded
+    show_advanced_settings: Kuva täpsemad seaded
+    hide_advanced_settings: Peida täpsemad seaded
+    more_settings: Rohkem seadeid
+    choose_at_least: Vali vähemalt
+    choose_at_most: Vali kõige rohkem
+    please_review_the_form: Vaata vorm üle
+    option_added_please_add_details: Valik on lisatud. Lisa üksikasju, et inimesed teaksid, mida see tähendab.
+    default_duration_in_days: Vaikimisi kestus päevades
+    default_duration_in_days_hint: Mitu päeva on inimestel aega hääletada?
+    how_many_options_can_a_voter_choose: Mitu valikut võib hääletaja valida?
+    define_minimum_and_maxmimum_score: Määra vähim ja suurim punktisumma, mille hääletaja saab valikule anda
+    how_many_points_does_each_voter_have_to_allocate: Mitu punkti saab iga hääletaja jagada?
+    minimum_choices: Vähim valikute arv
+    maximum_choices: Suurim valikute arv
+    content: Sisu
+    reminder: Meeldetuletus
+    reminder_notification: Meeldetuletuse teavitus
+    your_in_zone: 'Praegune ajavöönd: %{zone}'
+    show_other_zones: Kuva teised ajavööndid
+    hide_other_zones: Peida teised ajavööndid
+    this_is_a_template_for_new_polls: See on mall uute hääletuste jaoks
+    voting_method: Hääletusviis
+    none_of_the_above: Mitte ükski ülalnimetatutest
+    voting_methods:
+      question: Küsimuste voor
+      question_hint: Kutsu esitama küsimusi ja kommentaare oma ettepaneku kohta
+      show_thumbs: Pöidlahääletus
+      show_thumbs_hint: Hääletajad valivad pöial püsti, alla, külili või käsi püsti
+      choose: Valik
+      simple_poll: Lihthääletus
+      choose_hint: Hääletajad valivad parima valiku (või valikud)
+      score: Hindamine
+      score_hint: Hääletajad annavad igale valikule hinde
+      allocate: Jagamine
+      allocate_hint: Hääletajad jagavad punktid valikute vahel
+      rank: Järjestamine
+      ranked_choice: Järjestamine
+      ranked_choice_hint: Hääletajad järjestavad valikud kõige eelistatumast vähim eelistatuni
+      stv: STV-valimised
+      stv_hint: Vali mitu võitjat proportsionaalselt üksiku ülekantava hääle meetodil
+      time: Aeg
+      time_poll: Ajahääletus
+      time_poll_hint: Hääletajad märgivad, millal nad saavad kohtuda
+    process: Protsess
+    process_name: Malli pealkiri
+    process_name_hint: Kuidas seda malli nimetada? Nt Rollinõuanne, Meeleolu kontroll, Protokolli kinnitamine
+    process_subtitle: Malli alapealkiri
+    process_subtitle_hint: Üherealine kirjeldus, millal või miks seda malli kasutada
+    process_introduction: Malli juhend
+    process_introduction_hint: Paar lõiku, mis selgitavad, kuidas malli kasutada. Lisa linke abistavatele materjalidele.
+    you_can_set_a_prompt_per_option: Muuda iga valiku juhist üksikasjade vahekaardil
+    chart_type: Diagrammi tüüp
+    title: Pealkiri
+    title_hint: Milline otsus tuleb teha?
+    no_options_add_some: Sellel hääletusel pole valikuid, lisa need allpool.
+    details: Üksikasjad
+    example_details: Näidisüksikasjad
+    details_placeholder: Siin saad selgitada, mille üle hääletatakse
+    options: Valikud
+    options_placeholder: Loetle saadaolevad valikud
+    no_options: Sa pole veel ühtegi valikut lisanud.
+    closing: Sulgemine
+    closed: Suletud
+    start: Alusta
+    start_poll: Alusta hääletust
+    stance_reason_required_label: Põhjenduse lisamine hääletamisel on ...
+    stance_reason_required: Kohustuslik
+    stance_reason_required_when_disagreeing: Kohustuslik vastu hääletades
+    stance_reason_required_for_disagree_or_block: Kohustuslik „Vastu“ või „Blokeerin“ korral
+    stance_reason_required_for_block: Kohustuslik „Blokeerin“ korral
+    stance_reason_optional: Valikuline
+    stance_reason_disabled: Keelatud
+    stance_reason_is_required: Lisa oma häälele põhjendus
+    limit_reason_length: Piira põhjenduse pikkus 500 tähemärgiga
+    save_poll: Salvesta hääletus
+    start_poll_type: 'Alusta: %{poll_type}'
+    create_poll_type: 'Loo: %{poll_type}'
+    share_poll_type: 'Jaga: %{poll_type}'
+    who_may_vote: Kes saab hääletada (%{poll_type})?
+    update: Uuenda
+    add_voters: Lisa hääletajaid
+    notify_invitees: Saada teavitused
+    no_notifications_warning: Hääletajatele ei saadeta teavitust. See on kasulik, kui korraldad mitu hääletust ja plaanid kõiki hiljem korraga teavitada.
+    voters_will_not_be_notified: Hääletajatele ei saadeta teavitust. Anna neile hääletusest muul viisil teada.
+    count_voters_added: Lisati %{count} hääletajat
+    notify_voters_when_voting_opens: Teavita hääletajaid, kui hääletus algab
+    voters_notified_when_opens: Hääletajaid teavitatakse, kui hääletus algab
+    poll_type_created: "%{poll_type} on loodud"
+    poll_type_started: "%{poll_type} on alustatud"
+    poll_type_updated: "%{poll_type} on uuendatud"
+    reason_prompt: Põhjenduse küsimus
+    each_option_has_own_reason_prompt: Igal valikul on oma põhjenduse küsimus. Muuda valikut, et seda näha või muuta.
+    anonymous_voting: Anonüümne hääletamine
+    anonymous_voting_description: Näita hääli ja põhjendusi, kuid mitte hääletajaid. Seda ei saa muuta pärast seda, kui %{poll_type} on alanud.
+    anonymous_voting_explanation: Tee võimatuks teada saada, kuidas keegi hääletas. Anonüümsed hääled salvestatakse hääletajate isikutest eraldi. Tulemused ilmuvad alles pärast hääletuse sulgemist. Hääletajad ei saa lisada põhjendusi, oma häält pärast esitamist üle vaadata ega seda muuta.
+    anonymous_voting_risk_explanation: Anonüümsed hääled salvestatakse hääletajate isikutest eraldi. Tulemused ilmuvad alles pärast hääletuse sulgemist ning hääletajad ei saa lisada põhjendusi, oma häält pärast esitamist üle vaadata ega seda muuta. Need meetmed vähendavad riski, et inimene seostatakse häälega, kuid tulemused võivad siiski teavet paljastada, kui hääleõiguslikke või hääletajaid on vähe, tulemus on üksmeelne, hääletusmustrid on eristuvad või hääletajad avaldavad ise oma valikud.
+    anonymous_votes_stored_separately: Anonüümsed hääled salvestatakse hääletajate isikutest eraldi. Tulemused ilmuvad alles pärast hääletuse sulgemist ning hääletajad ei saa lisada põhjendusi, oma häält pärast esitamist üle vaadata ega seda muuta.
+    votes_are_anonymous: Hääled on anonüümsed
+    vote_reason: Hääle põhjendus
+    vote_reason_description: Palu inimestel hääletamisel oma põhjendust jagada või lisateavet anda.
+    hide_results_description: Kui soovid, et inimesed hääletaksid nägemata, kuidas teised on hääletanud, saad tulemused peita.
+    process_helptext: Nimeta ja kirjelda protsessi, mida selle hääletuse läbiviimiseks kasutatakse.
+    reminder_helptext: |
+      Saada 24 tundi enne tähtaega teavitus „Peagi sulgemas“.
+      See võib suurendada osalust ja anda inimestele võimaluse oma seisukoht üle vaadata.
+  poll_proposal_form:
+    start_header: Alusta ettepanekut
+    edit_header: Muuda ettepanekut
+    title_placeholder: Nt Lähme Kuule!
+    details_placeholder: Millised on sinu ettepaneku üksikasjad?
+    proposal_created: Ettepanek alustatud
+    proposal_updated: Ettepanek uuendatud
+  record_modal:
+    record_video: Salvesta video
+    record_audio: Salvesta heli
+    record: Salvesta
+    stop: Peata
+    no_mic: Mikrofoni ei leitud
+    no_camera: Kaamerat ei leitud
+    listen_to_audio: Kuula heli
+    watch_video: Vaata videot
+    audio_transcript: 'Heli transkriptsioon: %{text}'
+    why_type_when_you_can_talk: Miks trükkida, kui saad rääkida? Saada helisalvestis
+    transcript_included: Salvestise transkriptsioon lisatakse sinu sõnumi lõppu
+  poll_poll_form:
+    multiple_choice_subtitle: Lihtne viis valikute populaarsust hinnata
+    start_header: Alusta hääletust
+    edit_header: Muuda hääletust
+    tip: Lase valikute seast valida
+    title_placeholder: Nt Kuhu sa puhkusele minna tahad?
+    details_placeholder: Lisa täpsustavad üksikasjad, mida küsimusele vastamiseks vaja võib minna.
+    add_option_placeholder: Lisa valik
+    new_option: Uus valik
+    add_option_hint: Sisesta valikule lühike nimi
+    remove_option: Eemalda valik
+    poll_created: Hääletus loodud
+    poll_updated: Hääletus uuendatud
+    option_added: Valik lisatud
+    option_already_added: Valik on juba hääletusele lisatud
+  poll_dot_vote_form:
+    dots_per_person: Punkte inimese kohta
+    dots_per_person_helptext: Punktide koguarv, mille iga inimene saab jagada.
+  poll_meeting_form:
+    timeslots: Ajavahemikud
+    no_options: Sisesta ajad oma praeguses ajavööndis (%{zone}). Osalejad näevad aegu oma kohalikus ajavööndis.
+    meeting_duration: Kohtumise kestus minutites
+    add_option_placeholder: Lisa uus aeg
+    time_slot_added: Ajavahemik lisatud
+    time_slot_already_added: Ajavahemik on juba lisatud
+    participants_see_local_times: Osalejad näevad aegu oma kohalikus ajavööndis
+    use_24_hour_format: 'Viga: kasuta 24-tunnist vormingut, nt %{time}'
+  poll_ranked_choice_form:
+    no_options: Sa pole veel ühtegi valikut lisanud.
+    add_option_placeholder: Sisesta uus valik
+    number_of_choices: Valikute arv
+    how_many_ranking_positions_explained: 'Näide: kui väärtus on 3, saab iga hääletaja järjestada kolm valikut. Esimene valik saab 3 punkti, teine 2 ja kolmas 1 punkti. Järjestamata valikud saavad 0 punkti.'
+    minimum_stance_choices: Järjestatavad valikud
+    minimum_stance_choices_helptext: Mitu valikut iga hääletaja saab?
+    minimum_stance_choices_hint: Nt järjesta oma 3 lemmikjäätisemaitset
+    ranked_choice_created: Järjestamine loodud
+    ranked_choice_updated: Järjestamine uuendatud
+    rank: Koht
+    points: Punktid
+    average: Keskmine
+    mean: Aritmeetiline keskmine
+    pct_of_points: "% punktidest"
+    pct_of_votes_cast: "% antud häältest"
+    pct_of_voters: "% hääleõiguslikest"
+    percent: Protsent
+  poll_meeting_time_field:
+    add_time_slot: Lisa ajavahemik
+    new_time_slot: Uus ajavahemik
+    closing_hour: Sulgemisaeg
+  poll_proposal_vote_form:
+    default_reason_placeholder: Palun selgita oma põhjendust
+    abstain_reason_placeholder: Anna teada, miks sa sellest otsusest kõrvale jääd
+    agree_reason_placeholder: Mis sulle ettepaneku juures meeldib ja kuidas see grupile kasu toob?
+    disagree_reason_placeholder: Kuidas saaks seda ettepanekut parandada, et saaksid seda toetada?
+    block_reason_placeholder: Selgita oma vastuväidet sellele ettepanekule ja miks see ei tohiks edasi minna
+    stance_created: Hääl antud
+    stance_updated: Hääl uuendatud
+    vote: Hääleta
+  poll_proposal_options:
+    select_an_option: Tee valik
+    agree: Nõus
+    consent: Nõusolek
+    abstain: Erapooletu
+    unsure: Pole kindel
+    disagree: Vastu
+    objection: Vastuväide
+    object: Esitan vastuväite
+    block: Blokeerin
+    'yes': Jah
+    'no': Ei
+    no_voting: Ei hääleta
+  poll_count_form:
+    pct_of_target: "% eesmärgist"
+    agree_target_helptext: Kui palju vabatahtlikke soovid kokku saada?
+    agree_target_label: Sihtarv
+  poll_count_options:
+    accept: Nõustun
+    decline: Keeldu
+    'yes': Jah
+    'no': Ei
+  poll_common_percent_voted:
+    pct_vote_weight_participation: "%{num} häält %{total}-st antud (%{pct}% hääle kaalust)"
+    pct_of_eligible_vote_weight_must_participate: Osalema peab %{pct}% hääleõiguslikust hääle kaalust
+    pct_weighted_participation: "%{num} häält %{total}-st antud (osales %{pct}% määratud hääle kaalust)"
+    pct_of_assigned_vote_weight_must_participate: Osalema peab %{pct}% kogu määratud hääle kaalust
+    pct_of_eligible_voters_must_participate: Osalema peab %{pct}% hääleõiguslikest hääletajatest
+    pct_participation: "%{num} häält %{total}-st antud (%{pct}% osalus)"
+    vote_short_of_quorum: "%{pct}% kvoorumi saavutamiseks on vaja veel 1 häält"
+    votes_short_of_quorum: "%{pct}% kvoorumi saavutamiseks on vaja veel %{num} häält"
+    quorum_reached: "%{pct}% kvoorum on saavutatud"
+  poll_meeting_chart_panel:
+    total: Kokku
+  poll_remove_vote:
+    title: Eemalda oma hääl?
+    helptext_not_voted: Kas oled kindel, et soovid oma hääle eemaldada? Sinu olekuks saab „Ei ole hääletanud“ ja saad soovi korral hiljem uuesti hääletada.
+    confirm: Eemalda hääl
+    success: Hääl eemaldatud
+  poll_poll_vote_form:
+    stance_created: Hääl antud
+    stance_updated: Hääl uuendatud
+  poll_score_vote_form:
+    stance_created: Hääl antud
+    stance_updated: Hääl uuendatud
+  poll_meeting_vote_form:
+    local_time_zone: Kohalik aeg - %{zone}
+    can_attend: Saan osaleda
+    unable: Ei saa
+    if_need_be: Vajadusel
+    your_response: Millal saad osaleda?
+    stance_created: Saadavus salvestatud
+    stance_updated: Saadavus uuendatud
+    reason_placeholder: Selgita, millal oled vaba (või hõivatud), juhuks kui autor soovib valikuid lisada.
+  poll_dot_vote_vote_form:
+    dots_remaining: "%{count} punkti jäänud"
+    too_many_dots: Oled kasutanud liiga palju punkte
+    stance_created: Hääl antud
+    stance_updated: Hääl uuendatud
+  poll_ranked_choice_vote_form:
+    helptext: Lohista valikud eelistuse järjekorda (1 on sinu eelistatuim valik). Salvestatakse sinu %{count} esimest valikut.
+    stance_created: Valik salvestatud
+    stance_updated: Valik uuendatud
+  poll_stv_vote_form:
+    helptext: Lohista kandidaadid järjestamiseks joone kohale. Joone all olevad jäävad järjestamata. 1. koht on sinu eelistatuim.
+    divider_text: lohista kandidaadid järjestamiseks selle joone kohale
+    stance_created: Hääl salvestatud
+    stance_updated: Hääl uuendatud
+  poll_stv_form:
+    settings_title: STV-valimiste seaded
+    settings_helptext: Määra nende valimiste täidetavate kohtade arv, häälte lugemise meetod ja kvoodi tüüp.
+    seats_label: Täidetavate kohtade arv
+    method_label: Lugemismeetod
+    method_scottish: Šoti STV (soovitatav)
+    method_meek: Meeki STV
+    quota_label: Kvoodi tüüp
+    quota_droop: Droopi kvoot (soovitatav)
+    quota_hare: Hare'i kvoot
+  poll_stv_results:
+    title: Valimistulemused
+    elected: Valitud
+    not_elected: Valimata
+    tied: Viik
+    no_candidates_elected: Ühtegi kandidaati ei valitud
+    round: Voor %{number}
+    quota_info: "%{method}, %{quota_type} kvoot (vaja %{quota} häält)"
+    method_scottish: Šoti STV
+    method_meek: Meeki STV
+    quota_droop: Droopi
+    quota_hare: Hare'i
+    elected_in_round: Valitud %{round}. voorus
+    eliminated_in_round: Välja langenud %{round}. voorus
+    tied_in_round: Viik %{round}. voorus
+    votes: häält
+    candidate: Kandidaat
+    round_elected: Valimisvoor
+    first_preferences: Esimesed eelistused
+    final_tally: Lõpptulemus
+    quota_surplus: Ülejääk
+    round_details: Voorude üksikasjad
+    view_full_results: Vaata täielikke tulemusi
+    results_available_when_closed: Tulemused on nähtavad pärast hääletuse sulgemist
+  thread_item:
+    new: uus
+    removed: Üksus eemaldatud
+    deleted_group: Kustutatud grupp
+    comment_replied_to: "<a class='actor-link' href='/u/%{username}'>%{author}</a> vastuseks <strong>%{title}</strong>"
+    discussion_title_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> muutis lõime pealkirja"
+    discussion_context_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> muutis lõime konteksti"
+    discussion_privacy_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> muutis lõime privaatsust"
+    discussion_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> muutis lõime konteksti"
+    discussion_moved: "<a class='actor-link' href='/u/%{username}'>%{author}</a> teisaldas lõime grupist <strong>%{title}</strong>"
+    discussion_moved_without_source: "<a class='actor-link' href='/u/%{username}'>%{author}</a> teisaldas lõime"
+    discussion_closed: "<a class='actor-link' href='/u/%{username}'>%{author}</a> sulges lõime"
+    thread_locked: "<a class='actor-link' href='/u/%{username}'>%{author}</a> lukustas lõime"
+    discussion_reopened: "<a class='actor-link' href='/u/%{username}'>%{author}</a> avas lõime uuesti"
+    thread_unlocked: "<a class='actor-link' href='/u/%{username}'>%{author}</a> avas lõime lukust"
+    new_comment: "<a class='actor-link' href='/u/%{username}'>%{author}</a>"
+    outcome_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> jagas järeldust"
+    poll_reopened: "<a class='actor-link' href='/u/%{username}'>%{author}</a> avas uuesti: %{polltype}"
+    poll_closed_by_user: "<a class='actor-link' href='/u/%{username}'>%{author}</a> sulges: %{polltype}"
+    poll_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> lõi uue: %{polltype}"
+    poll_edited: "<a class='actor-link' href='/u/%{username}'>%{author}</a> muutis: %{polltype}"
+    poll_option_added: "<a class='actor-link' href='/u/%{username}'>%{author}</a> lisas valikuid: %{polltype}"
+    poll_expired: "%{polltype} on suletud"
+    stance_created: "<a class='actor-link' href='/u/%{username}'>%{author}</a> hääletas: <strong>%{title}</strong>"
+    stance_updated: "<a class='actor-link' href='/u/%{username}'>%{author}</a> muutis oma häält: <strong>%{title}</strong>"
+    event_removed: Lõimest eemaldatud
+  add_poll_to_discussion_modal:
+    title: Lisa arutelule
+    explanation: "%{pollType} ning kõik hääled, kommentaarid ja järeldus lisatakse valitud arutelulõime."
+    success: Valmis, %{pollType} lisati arutelule
+  auth_form:
+    code: '000000'
+    youre_invited: Sind on kutsutud liituma grupiga %{group_name}.
+    youre_invited_discussion: Sind on kutsutud aruteluga liituma.
+    youre_invited_poll: Sind on kutsutud hääletama.
+    existing_account_can_sign_in: Kui sul on juba %{site_name} konto, logi sisse olemasoleva kontoga
+    sign_up_or_log_in: Loo konto või logi sisse keskkonda %{site_name}
+    sign_in_to_loomio: Logi sisse keskkonda %{site_name}
+    sign_in_help: Probleemid sisselogimisega?
+    sign_in: Logi sisse
+    continue: Jätka
+    create_account: Loo konto
+    sign_up_as: Loo konto aadressiga %{email}
+    sign_in_as: Logi sisse kasutajana %{name}
+    continue_with_provider: Jätka teenusega %{provider}
+    sign_in_with_provider: Logi sisse teenusega %{provider}
+    continue_with_email: Jätka e-postiga
+    or_enter_your_email: Või sisesta oma e-posti aadress
+    or_sign_in_with_password: Või logi sisse parooliga
+    enter_your_name: Sisesta oma nimi
+    invitation_required_title: Vajalik on kutse
+    invitation_required: Konto loomiseks vajad kutset. Jätkamiseks ava link kutse e-kirjast.
+    more_providers: Rohkem
+    email_not_present: E-posti aadress on kohustuslik
+    email_code_help: Sisesta oma e-posti aadress ja saadame sulle kuuekohalise sisselogimiskoodi
+    email_code_help_short: Saadame sinu e-posti aadressile kuuekohalise koodi
+    invalid_email: Vabandust, see ei paista olevat kehtiv e-posti aadress
+    invalid_password: Vabandust, see parool ei vasta meie andmetele
+    invalid_token: Vabandust, selle koodiga ei õnnestunud sisse logida. Uue saatmiseks klõpsa allpool.
+    account_locked: Sinu konto lukustati liiga paljude ebaõnnestunud sisselogimiskatsete tõttu. Ava e-kirjas olev link konto avamiseks
+    invalid_login: Nende andmetega ei õnnestunud sisse logida
+    turnstile_required: Enne jätkamist läbi palun kinnitus.
+    email_not_found: Vabandust, selle e-posti aadressiga kontot ei leitud
+    email_taken: E-posti aadress on juba registreeritud
+    email_placeholder: sina{'@'}example.com
+    login_with_token: Kõik on valmis! Jätkamiseks klõpsa alloleval lingil.
+    login_link_helptext: Klõpsa alloleval nupul ja saadame sulle sisselogimislingi.
+    enter_your_password: Jätkamiseks sisesta parool
+    want_to_set_password: Kas soovid järgmine kord parooliga sisse logida?
+    change_your_password: Kas soovid määrata uue parooli?
+    check_spam_folder: Kui kiri peagi kohale ei jõua, kontrolli rämpsposti kausta.
+    sign_up_helptext: Kasutajakonto loomiseks täida see vorm
+    i_accept_all: 'Nõustun: %{termsLink} ja %{privacyLink}'
+    newsletter_label: 'Soovin tellida: %{link}'
+    name_placeholder: Sinu nimi
+    name_required: Palun sisesta nimi
+    terms_required: Pead nõustuma kasutustingimustega
+    account_inactive: Paistab, et aadressi %{email} konto on inaktiveeritud!
+    privacy_notice: Me ei müü kunagi sinu andmeid. <br><a href='%{privacyUrl}' target='_blank'>Privaatsuspoliitika</a>
+    welcome: Uus kasutaja keskkonnas %{siteName}?
+    welcome_back: Tere tulemast tagasi, %{name}!
+    forgot_password: Unustasid parooli
+    login_link: Saada sisselogimiskiri
+    sign_in_via_email: Logi sisse e-postiga
+    set_password: Määra parool
+    set_password_helptext: Kas soovid järgmine kord parooli kasutada?
+    hello: Tere, %{name}!
+    new_to_loomio: Esimest korda lehel %{site_name}?
+    already_a_user: Sul on juba konto?
+    email_address_of_existing_account: Sisesta oma olemasoleva konto e-posti aadress
+    link_accounts: Seo kontod
+    check_your_email: Vaata oma e-posti!
+    login_link_sent: Saatsime e-kirja aadressile %{email}
+    login_link_sent_if_account_exists: Kui aadressiga %{email} on konto, saadame sisselogimiskoodi
+    login_link_sent_if_account_exists_sentence: Kui aadressiga %{email} on konto, saadame sisselogimiskoodi.
+    instructions: 'Sisselogimiseks klõpsa lingil või sisesta allolev kood:'
+    instructions_code: 'Sisesta selles e-kirjas olev kood:'
+    too_many_attempts: Liiga palju katseid; proovi sisse logida e-kirjas oleva lingi kaudu.
+    login_link_rate_limited: Sellest võrgust on tellitud liiga palju sisselogimiskirju. Oota tund aega ja proovi uuesti.
+    send_login_link_error: Sisselogimiskirja saatmisel läks midagi valesti. Proovi uuesti.
+    invalid_code: Kahjuks see kood ei sobinud. Kontrolli e-kirja ja proovi uuesti.
+    password_link_sent: Saatsime aadressile %{email} e-kirja juhistega parooli määramiseks.
+    reactivate_link_sent: Saatsime sulle e-kirja juhistega konto taasaktiveerimiseks
+    signed_in: Sisselogimine õnnestus
+    signed_out: Väljalogimine õnnestus
+    email_verified: E-post on kinnitatud
+    name: Nimi
+    email: E-post
+    password: Parool
+    use_a_passkey: Kasuta pääsuvõtit
+    send_me_a_code: Saada mulle kood
+    sign_in_with_passkey: Logi sisse pääsuvõtmega
+    passkey_authentication_failed: Selle pääsuvõtmega ei õnnestunud sisse logida
+    passkey_registration_failed: Seda pääsuvõtit ei õnnestunud salvestada
+    passkey_recent_authentication_required: Enne pääsuvõtmete muutmist logi uuesti sisse
+    passkey_default_name: Pääsuvõti
+    local_login_disabled: See sait nõuab ühekordset sisselogimist
+    email_me_a_sign_in_code: Saada sisselogimiskood e-postiga
+    sign_in_with_code: Logi sisse koodiga
+    new_to_site: Uus siin?
+    reactivate: Taasaktiveeri konto
+  chatbot:
+    chat_integrations: Vestlusliidestused
+    no_chat_integrations_yet: Saada teavitusi Loomio tegevuse kohta oma grupi vestlusteenusesse
+    new_chat_integration: Uus vestlusliidestus
+    delete_chat_integration: Kustuta vestlusliidestus?
+    delete_chat_integration_helptext: Loomio lõpetab teavituste saatmise sihtkohta %{name}
+    chat_integration_deleted: Vestlusliidestus kustutatud
+    configure_chatbot: Seadista vestlusrobot
+    test_connection: Testi ühendust
+    test_connection_ok: Tundub korras! Kanalis peaks olema sõnum
+    test_connection_bad: Seadetega on midagi valesti
+    name: Vestlusroboti nimi
+    connection_test_successful: Loomio roboti ühenduse test õnnestus!
+    chatbot: Vestlusrobot
+    chatbots: Vestlusrobotid
+    saved: Vestlusrobot salvestatud!
+    webhook_url: Veebihaagi URL
+    homeserver_url: Koduserveri URL
+    channel: Kanal
+    username: Kasutajanimi
+    password: Parool
+    access_token: Juurdepääsutõend
+    add_chatbot: Lisa vestlusrobot
+    webex: Webex
+    matrix: Matrix
+    slack: Slack
+    discord: Discord
+    mattermost: Mattermost
+    microsoft_teams: Microsoft Teams
+    event_kind_helptext: Vali sündmused, millest robotile alati teavitus saadetakse. Kui sa pole kindel, jäta kõik välja lülitatuks.
+    notification_only_label: Saada ainult teavituse pealkiri
+    check_for_test_message: Vaata oma jututuba, kas robot saatis sõnumi!
+  webhook:
+    integrations: Integratsioonid
+    api_keys: API võtmed
+    webhooks: Veebihaagid
+    webhook: Veebihaak
+    add_api_key: Lisa API võti
+    edit_api_key: Muuda API võtit
+    api: API
+    format: Vorming
+    formats:
+      markdown: Markdown (Mattermosti, Zapieri ja teiste jaoks)
+      microsoft: Microsoft Teams
+      slack: Slack
+      discord: Discord
+    subtitle: Ühenda Loomio oma teiste tööriistadega meie API kaudu
+    deprecated: See API on aegunud. Mine üle versioonile APIv2 (vaata API dokumentatsiooni oma grupi seadete menüüst)
+    we_have_guides: 'Teenuse ühendamiseks vaata meie <a href="%{url}" target="_blank">veebihaagi seadistamise juhendeid</a>.
+
+      '
+    add_webhook: Lisa veebihaak
+    show_docs: Vaata API kasutust
+    save_to_show_docs: Pärast salvestamist naase siia, et leida oma API võti
+    edit_integration: Muuda integratsiooni
+    add_integration: Lisa integratsioon
+    success: Integratsioon lisatud!
+    remove: Eemalda integratsioon
+    confirm_remove: Kas oled kindel, et soovid integratsiooni %{name} eemaldada?
+    removed: Integratsioon eemaldatud
+    url_label: Webhooki URL
+    url_placeholder: https://hooks.example.com/...
+    name_label: Nimi
+    name_placeholder: Anna integratsioonile nimi, et saaksid selle ära tunda
+    event_kind_helptext: Millistest sündmustest soovid webhooki teavitada?
+    event_kinds:
+      new_discussion: Arutelu alustatakse
+      discussion_edited: Arutelu muudetakse
+      poll_edited: Hääletust muudetakse
+      new_comment: Lisatakse kommentaar
+      poll_created: Hääletus alustatakse
+      stance_created: Antakse hääl
+      stance_updated: Häält muudetakse
+      poll_closing_soon: Hääletus sulgub peagi
+      poll_expired: Hääletus aegub
+      poll_closed_by_user: Hääletus suletakse käsitsi
+      poll_reopened: Hääletus avatakse uuesti
+      outcome_created: Järeldus jagatakse
+      outcome_updated: Järeldust uuendatakse
+      outcome_review_due: Järelduse ülevaatamise tähtaeg on käes
+    permissions_explaination: Vali, milliseid toiminguid see integratsioon teha saab
+    permissions:
+      show_discussion: kuva arutelu
+      create_discussion: loo arutelu
+      create_poll: loo hääletus
+      show_poll: kuva hääletus
+      read_memberships: vaata liikmelisusi
+      manage_memberships: halda liikmelisusi (lisa või eemalda grupi liikmeid)
+    include_body_label: Lisa teavitusele sõnumi sisu
+  powered_by:
+    this_is_loomio_md: Loomio on rakendus ühiste otsuste tegemiseks. [Proovi tasuta](https://www.loomio.com)
+    slogan: Paremad otsused koos
+    powered_by_loomio: Töötab Loomio platvormil
+    about_loomio: Loomiost
+    privacy_policy: Privaatsuspoliitika
+    terms_of_service: Kasutustingimused
+    front_page: Avaleht
+  group_survey:
+    describe_other: Milline kategooria kirjeldab sinu organisatsiooni kõige paremini
+    categories:
+      party: Erakond
+      coop: Ühistu
+      union: Ametiühing
+      board: Juhatused ja komisjonid
+      nonprofit: Mittetulundusühing
+      membership: Liikmesorganisatsioonid
+      professional: Professionaalsete teenuste ettevõte
+      self_managing: Isejuhtivad tiimid ja ühistud
+      community: Kogukonnagrupp
+      government: Riigiasutus / kohalik omavalitsus
+      cohousing: Elamukogukonnad
+      other: Muu
+    category_descriptions:
+      board: Mittetulundusühingute, ettevõtete ja kogukondade juhatused, nõukogud ja töörühmad
+      membership: Ühingud, klubid, ametiühingud, erakonnad ja liikumised
+      self_managing: Töötajate ühistud, kollektiivid ja tiimid, kes otsustavad nõuande, nõusoleku või hääletuse teel
+      cohousing: Kogukondlikud elamud, ökokülad, elamu- ja korteriühistud

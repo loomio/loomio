@@ -1,0 +1,92 @@
+---
+sections:
+  introduction: e43aeb91ae4679bf
+  how-loomio-works: 73cb4ad13aa3e86b
+  groups: ce8a9f06135ddefe
+  discussions: 8d14b581f16f5da2
+  polls-and-proposals: 49ef84f1578aca12
+  try-it-out: 362efa0fab0f53c9
+  how-people-use-loomio: 20717884ca33e601
+generated:
+  introduction: d273e18b91b349a3
+  how-loomio-works: 9ae93708c609fb82
+  groups: '0793a7e55c380870'
+  discussions: b0449a40c76cbafc
+  polls-and-proposals: eb06c52910d3a17f
+  try-it-out: 626ad9dab9d7989f
+  how-people-use-loomio: 6a40961a8e49bc09
+title: Darba sākšana
+title_source: 831d0f72d242b7d1
+title_generated: 8863b09f8ae1ea5b
+source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_file: docs/help/en/user_manual/overview/index.md
+translated:
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-11'
+---
+
+<!-- translation-section: introduction -->
+
+# Darba sākšana
+
+Loomio ir diskusiju un lēmumu pieņemšanas rīks sadarbīgām organizācijām.
+
+Tas palīdz cilvēkiem apspriest tēmas, izpētīt priekšlikumus un kopīgi pieņemt lēmumus.
+
+<div class="iframe-container">
+<iframe width="660" height="415" src="https://www.youtube-nocookie.com/embed/K8ZRNtlRvAI" title="Loomio in 2 minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+<!-- translation-section: how-loomio-works -->
+
+## Kā darbojas Loomio
+
+Loomio sastāv no trim galvenajām daļām: grupām, diskusijām un aptaujām.
+
+<!-- translation-section: groups -->
+
+### Grupas
+
+Grupa ir vieta, kur kopā strādā organizācija, komanda vai kopiena. Tās sākumlapa izskaidro grupas mērķi un satur saites uz pavedieniem, aptaujām, dalībniekiem, failiem, uzdevumiem, grāmatzīmēm un iestatījumiem.
+
+![](orientation_group.png)
+
+<!-- translation-section: discussions -->
+
+### Diskusijas
+
+Diskusijas vienuviet apkopo informāciju un sarunu par noteiktu tēmu. Cilvēki var dalīties ar kontekstu, komentēt, atbildēt, reaģēt un izmantot aptaujas, lai virzītu diskusiju uz secinājumu.
+
+![](orientation_discussion.png)
+
+Laika gaitā diskusijas izveido meklējamu arhīvu par informāciju, ko tava grupa ir izskatījusi, un lēmumiem, ko tā ir pieņēmusi.
+
+<!-- translation-section: polls-and-proposals -->
+
+### Aptaujas un priekšlikumi
+
+Aptaujas palīdz grupai izprast preferences, apkopot padomus un pieņemt lēmumus. Dažādas aptauju veidnes atbalsta dažādus procesus. Priekšlikums aicina cilvēkus atbildēt uz ierosināto rīcības plānu un paskaidrot savas atbildes pamatojumu.
+
+![](orientation_proposal.png)
+
+Aptaujas var būt daļa no diskusijas vai tikt izveidotas neatkarīgi grupas lapas sadaļā **Aptaujas**.
+
+Lai uzzinātu, kur šīs daļas atrodas saskarnē, skati [Ātro ekskursiju](/en/user_manual/overview/orientation). Lai sāktu iesaistīties, skati [Kā piedalīties](/en/user_manual/overview/how-to-participate).
+
+<!-- translation-section: try-it-out -->
+
+## Izmēģini
+
+Lai izmēģinātu Loomio kopā ar savu grupu, [sāc bezmaksas izmēģinājumu](/try).
+
+<!-- translation-section: how-people-use-loomio -->
+
+## Kā cilvēki izmanto Loomio
+
+**Dalīborganizācijas** izmanto Loomio, lai plašā mērogā iesaistītu dalībniekus lēmumu pieņemšanā. Politiskās partijas, patērētāju un darbinieku kooperatīvi, kā arī biedrības nodrošina dalībniekiem kopīgu vietu, kur rosināt tēmas, apspriest jautājumus un balsot kopsapulcēs.
+
+**Pašpārvaldes organizācijas** izmanto Loomio, lai iesaistītu darbiniekus lēmumu pieņemšanā. Pašpārvaldes komandas, darbinieku kooperatīvi un sociokrātiskas organizācijas īsteno piekrišanas, konsensa un padoma procesus attālinātās komandās un dažādās laika zonās.
+
+**Valdes, padomes un izkliedēti tīkli** izmanto Loomio, lai koordinētu ieinteresētās puses dažādās atrašanās vietās un laika zonās. Tie uztur strukturētas diskusijas, seko līdzi lēmumiem un saglabā organizācijas atmiņu.
+
+**Dzīvojamās kopienas un mājokļu kooperatīvi** izmanto Loomio, lai kaimiņi varētu kopīgi pieņemt lēmumus. Kopdzīves kopienas, ekociemati, kopmītnes kooperatīvi, mājokļu kooperatīvi un zemes fondi to izmanto koplietošanas zemes, kopīgo telpu un kopienas vienošanos pārvaldībai. Asinhronās diskusijas ļauj iedzīvotājiem piedalīties neatkarīgi no tā, vai viņi atrodas uz vietas vai ceļojumā.

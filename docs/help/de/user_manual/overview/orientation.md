@@ -1,26 +1,30 @@
 ---
 title: Kurzer Rundgang
-source_revision: c6076258c3438c0dd6dc8fbf1fc0b0df47c0aeb5
-source_file: docs/en/user_manual/overview/orientation.md
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-01'
+  'on': '2026-11-29'
 sections:
-  introduction: bc1003860d699a8a
-  group-page: 1592d5e9a232df4e
-  tabs: add2af878c6f9279
-  sidebar: 89d50018647bdb7c
-  user-settings: f28c7bdfc7562d01
-  notifications: 54d12e26d4e87f79
+  introduction: ecd0fe0598db0af5
+  group-page: b351d5f2c21b5300
+  tabs: 86954790e9ef59f7
+  sidebar: c6de16f7a7779148
+  user-settings: d6f843d0d3edbbd6
+  notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
+  mobile-navigation: 2be6c40d260c3dd1
+  all-groups: d71bbbd8a059f5db
 generated:
-  introduction: d05f7bc67c11cd2a
-  group-page: b3f49d6f969273a8
-  tabs: 16a837ef148155b7
-  sidebar: e2415a7d847c3b4b
-  user-settings: 6f02090d5a174568
-  notifications: 7f21dfc0d17b1333
+  introduction: b7289601c5ba4dc7
+  group-page: a28445e2be052c68
+  tabs: 6765a52f8f27db98
+  sidebar: 66e08fc21fd1ef68
+  user-settings: 2469346f3aad148b
+  notifications: d9b2b36d8caf5b89
   what-to-do-next: 75df598e43c0f218
+  mobile-navigation: a2c78f2a8e913e3e
+  all-groups: 037f22e3de88f26a
 title_source: c41a33370cd580dd
 title_generated: 60a9792e09ce832a
 ---
@@ -29,61 +33,75 @@ title_generated: 60a9792e09ce832a
 
 # Kurzer Rundgang
 
-Diese Seite stellt die wichtigsten Bereiche der Loomio-Oberfläche vor und zeigt dir, wo du die Arbeit findest, an der du beteiligt bist.
+Diese Seite stellt die wichtigsten Bereiche von Loomio vor und zeigt dir, wo du deine Arbeit findest.
 
 <!-- translation-section: group-page -->
 
 ## Gruppenseite
 
-Die Startseite deiner Gruppe stellt die Gruppe vor und bietet Zugang zu ihrer Arbeit.
+Die Startseite deiner Gruppe beschreibt die Gruppe und verlinkt auf ihre Arbeit.
 
 ![](group_example.png)
 
 <!-- translation-section: tabs -->
 
-### Tabs
+### Bereiche
 
-Die Tabs unter der Gruppenbeschreibung bieten Zugang zu:
+Die Navigationskarten unter der Gruppenbeschreibung zeigen:
 
-**Diskussionen** - Die Diskussions-Threads der Gruppe und die neuesten Aktivitäten.
-
-**Abstimmungen** - Eine Liste der aktiven Abstimmungen in deiner Gruppe.
-
-**Mitglieder** - Die Personen, die zur Gruppe gehören.
-
-**Dokumente** - Dokumente und andere Dateien, die innerhalb der Gruppe angehängt wurden. Der Tab sammelt Dateien aus dem Kontext von Diskussionen, aus Kommentaren, Vorschlägen und Abstimmungen. So kannst du ein Dokument finden, ohne dich daran erinnern zu müssen, wo es angehängt wurde.
+- **Threads**: Die Diskussions-Threads der Gruppe und die neuesten oder ungelesenen Aktivitäten.
+- **Abstimmungen**: Offene und beendete Abstimmungen in der Gruppe, einschließlich derer, bei denen deine Stimme noch aussteht.
+- **Mitglieder**: Die Personen, die zur Gruppe gehören, mit einer Verknüpfung zum Einladen neuer Mitglieder.
+- **Dokumente**: Dateien, die in Diskussionen, Kommentaren, Vorschlägen und Abstimmungen innerhalb der Gruppe angehängt wurden. So kannst du ein Dokument finden, ohne dich daran erinnern zu müssen, wo es geteilt wurde.
+- **Aufgaben**: Offene und erledigte Aufgaben in der Gruppe, mit Filtern für Status, Fälligkeitsdatum, zugewiesene Person und Schlagwörter.
+- **Lesezeichen**: Diskussionen, Kommentare, Abstimmungen, Stimmen und Fazits, die du in der Gruppe mit einem Lesezeichen versehen hast.
+- **Einstellungen**: Gruppenverwaltung, Mitgliedschaftsoptionen, Benachrichtigungseinstellungen, Integrationen und Datenexport.
 
 Unter [Inhalte finden](/en/user_manual/overview/finding-content) findest du Hilfe zu Suche, Filtern, Schlagwörtern, Lesezeichen und ungelesenen Diskussionen.
+
+<!-- translation-section: all-groups -->
+
+## Alle Gruppen
+
+Wähle **Alle Gruppen** in der Seitenleiste, um deine Arbeit in allen Gruppen zu sehen, denen du angehörst. Dort findest du dieselben Navigationskarten wie auf einer Gruppenseite: **Threads** (einschließlich ungelesener und direkter Threads), **Abstimmungen**, **Personen** (ein durchsuchbares Verzeichnis der Personen, mit denen du Gruppen teilst und das zeigt, wer kürzlich online war), **Dokumente**, **Aufgaben** und **Lesezeichen**.
+
+![](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
 ## Seitenleiste
 
-Öffne die Seitenleiste mit der Menüschaltfläche (**☰**) oben links.
+Öffne die Seitenleiste mit der Menüschaltfläche (**☰**) auf dem Desktop oben links oder auf Mobilgeräten in der unteren Navigationsleiste.
 
 ![](sidebar.png)
 
-Über die Seitenleiste kannst du deine Übersicht, Abstimmungen, bei denen deine Stimme noch aussteht, ungelesene und direkte Diskussionen, Aufgaben und Gruppen öffnen. Dort findest du auch Links zum Benutzerhandbuch und zum Support.
+Über die Seitenleiste kannst du zwischen **Alle Gruppen**, deinen Gruppen und Untergruppen wechseln und eine neue Gruppe oder Untergruppe starten. Wenn die Seitenleiste geschlossen ist, wähle den Gruppennamen (oder **Alle Gruppen**) oben auf der Seite, um die Gruppe zu wechseln oder eine neue Gruppe zu starten. In der Seitenleiste findest du auch Links zum Benutzerhandbuch und zum Support.
 
 <!-- translation-section: user-settings -->
 
 ### Benutzereinstellungen
 
-Wähle deinen Namen in der Seitenleiste aus, um dein Benutzermenü zu öffnen.
+Wähle deinen Namen in der Seitenleiste aus, um die **Benutzereinstellungen** zu öffnen.
 
 ![](user_settings_sidebar.png)
 
-Über dieses Menü kannst du dein Profil bearbeiten, Benachrichtigungseinstellungen ändern, ein Design auswählen, Kontoeinstellungen verwalten und dich abmelden.
+Über die Benutzereinstellungen kannst du dein Profil bearbeiten, Benachrichtigungseinstellungen ändern, ein Design auswählen (Hell, Dunkel oder Betriebssystem), dein Passwort, deine Passkeys und deinen API-Zugriff verwalten, Konten zusammenführen, dich abmelden oder dein Konto deaktivieren und löschen.
 
 <!-- translation-section: notifications -->
 
 ## Benachrichtigungen
 
-Die Glockenschaltfläche oben rechts öffnet deine Benachrichtigungen in der App. Eine Markierung erscheint, wenn du Benachrichtigungen hast, die du noch nicht angesehen hast.
+Wähle das Glockensymbol auf dem Desktop oben rechts oder auf Mobilgeräten in der unteren Navigationsleiste aus, um deine Benachrichtigungen in der App zu öffnen. Eine Markierung zeigt an, wenn du ungelesene Benachrichtigungen hast.
 
 ![](../users/email_settings/in_app_notifications.png)
 
 Unter [Benachrichtigungen](/en/user_manual/users/email_settings) erfährst du mehr über Benachrichtigungen in der App, E-Mail-Einstellungen und Benachrichtigungseinstellungen für Gruppen und Diskussionen.
+
+<!-- translation-section: mobile-navigation -->
+
+## Mobile Navigation
+
+Auf Mobilgeräten öffnest du über die untere Navigationsleiste die Seitenleiste, **Alle Gruppen** und die Benachrichtigungen. Innerhalb einer Diskussion öffnet das Thread-Menü die Inhalte und Aktionen des Threads.
 
 <!-- translation-section: what-to-do-next -->
 

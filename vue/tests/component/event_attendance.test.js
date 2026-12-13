@@ -2,12 +2,8 @@ import { flushPromises, mount } from '@vue/test-utils';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { reactive } from 'vue';
 
-const mocks = vi.hoisted(() => ({fetch: vi.fn(), sync: null}));
+const mocks = vi.hoisted(() => ({fetch: vi.fn()}));
 vi.mock('@/shared/services/records', () => ({default: {fetch: mocks.fetch}}));
-vi.mock('@/composables/useWatchRecords', () => ({useWatchRecords: () => ({watchRecords: ({query}) => {
-  mocks.sync = query;
-  query();
-}})}));
 vi.mock('vue-i18n', () => ({useI18n: () => ({t: key => ({
   'calendar.going': 'Going', 'calendar.maybe': 'Maybe', 'calendar.not_attending': 'Not attending',
   'calendar.no_response': 'No response', 'calendar.show_more': 'Show more'
@@ -94,7 +90,7 @@ describe('Event attendance crowds', () => {
     const {wrapper, poll} = panel({results: [{id: 1, icon: 'agree', vote_count: 1}]});
     await settle();
     poll.results = [{id: 1, icon: 'agree', vote_count: 0}];
-    mocks.sync();
+    await flushPromises();
     resolve({voters: [voter(1, 1)]});
     await flushPromises();
     expect(wrapper.find('.test-avatar').exists()).toBe(false);

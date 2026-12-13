@@ -1,0 +1,170 @@
+---
+sections:
+  introduction: 640ab07f1e7726c6
+  find-the-right-help: bd9296ff081edb45
+  proposals: c1bb3deef645e2ba
+  polls: e07a1ab918bfc5c6
+  start-a-proposal-or-poll: 5890626db6dcbb68
+  choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
+  in-a-discussion: d57d23917bab162a
+  without-a-discussion: 5a89d96c028938d1
+  what-happens-next: 7fe113c92c0a58bd
+  1-create-it: 865fde10233c86d2
+  2-voting-opens: b8c98af780ab966d
+  3-people-vote: 8f224464c2e287c7
+  4-it-closes: c4df2e641d735e60
+  5-share-an-outcome: db206b84a8dcaf2c
+generated:
+  introduction: 484933b1d318659a
+  find-the-right-help: 377d4f0109a25b80
+  proposals: 8adc31725615dd93
+  polls: 0f12a3a24165b1ce
+  start-a-proposal-or-poll: 1e13e1554fc5473f
+  choose-whether-to-use-a-discussion: ac8f13e1f404269d
+  in-a-discussion: '07999ac730075eeb'
+  without-a-discussion: b9e2646cc9d28e75
+  what-happens-next: bf41bd9000bf9be1
+  1-create-it: b48ce9d8b3b6f772
+  2-voting-opens: cf4d735b204662e9
+  3-people-vote: 1a4b9fbc1c40fc09
+  4-it-closes: b29617b168186c03
+  5-share-an-outcome: 5bb753b441e67b9a
+title: Förslag och omröstningar
+title_source: d45b4ba3cb7a27cb
+title_generated: 18de3da2eb8edd2a
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-09'
+needs_review:
+  find-the-right-help: use "Val" instead of "Välja" for "Choose"
+  polls: use "Val" instead of "Välja" for "Choose"
+source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
+---
+
+<!-- translation-section: introduction -->
+
+# Förslag och omröstningar
+
+Förslag och omröstningar samlar in strukturerade svar från en grupp. Använd dem för att testa en idé, fatta ett beslut, prioritera, boka ett möte eller välja representanter.
+
+<!-- translation-section: find-the-right-help -->
+
+## Hitta rätt hjälp
+
+De här delarna av manualen besvarar olika frågor:
+
+| Om du vill… | Läs… |
+|---|---|
+| Välja vad deltagarna ska uttrycka | [Förslag](../proposals/) eller [Omröstningar](../proposal_types/) |
+| Använda en viss förslagsmall | [Stämningskoll](../proposals/sense_check/), [Råd](../proposals/advice/), [Samtycke](../proposals/consent/) eller [Konsensus](../proposals/consensus/) |
+| Ställa in vilka mallar som är tillgängliga för en grupp | [Omröstningsmallar](../poll_templates/) |
+| Leda en beslutsprocess från diskussion till slutsats | [Fatta beslut](/guides/making-decisions/) |
+
+En **röstningsmetod** definierar hur deltagarna svarar och hur resultatet beräknas. En **omröstningsmall** är en återanvändbar konfiguration som bygger på en röstningsmetod, med förinställda instruktioner, alternativ och inställningar. En **beslutsprocess** kan använda en diskussion och flera mallar innan gruppen når en slutsats.
+
+<!-- translation-section: proposals -->
+
+## Förslag
+
+Ett förslag ber deltagarna att ta ställning till ett påstående eller ett sätt att agera. Loomio har mallar för vanliga ändamål:
+
+- [Stämningskoll](../proposals/sense_check/) samlar in tidiga reaktioner;
+- [Råd](../proposals/advice/) samlar in synpunkter till en beslutsfattare;
+- [Samtycke](../proposals/consent/) prövar om det finns välgrundade invändningar; och
+- [Konsensus](../proposals/consensus/) söker gemensam enighet.
+
+Se [Förslag](../proposals/) för att jämföra dem.
+
+<!-- translation-section: polls -->
+
+## Omröstningar
+
+Använd en omröstning när deltagarna behöver välja, poängsätta, fördela, rangordna, ange när de är tillgängliga eller rösta i ett val:
+
+- [Val](../choose/) hittar populära alternativ;
+- [Poäng](../score/) bedömer varje alternativ på en skala;
+- [Fördelning](../allocate/) fördelar en begränsad mängd poäng;
+- [Rangordning](../rank/) tar fram en samlad preferensordning;
+- [Tidsomröstning](../meeting_polls/) hittar tider då deltagarna är tillgängliga; och
+- [STV-val](../stv/) utser flera vinnare proportionellt.
+
+Se [Omröstningar](../proposal_types/) för att jämföra dem.
+
+<!-- translation-section: start-a-proposal-or-poll -->
+
+## Starta ett förslag eller en omröstning
+
+<!-- translation-section: choose-whether-to-use-a-discussion -->
+
+### Välj om du vill använda en diskussion
+
+Starta ett förslag eller en omröstning i en diskussion när deltagarna behöver bakgrund, ställa frågor eller samtala innan de svarar. En diskussion kan innehålla flera förslag över tid, så att ändringar och den slutliga slutsatsen hålls samlade på ett ställe.
+
+Starta en fristående omröstning när diskussionen redan har ägt rum någon annanstans, till exempel på ett möte, eller när frågan är enkel och du bara behöver samla in svar. Ta med tillräckligt med information eller en länk till bakgrunden så att väljarna vet vad de tar ställning till.
+
+<!-- translation-section: in-a-discussion -->
+
+### I en diskussion
+
+Öppna diskussionen, bläddra till svarsfältet, välj **Starta en omröstning** och välj en mall.
+
+![](process_run.png)
+
+<!-- translation-section: without-a-discussion -->
+
+### Utan en diskussion
+
+Öppna fliken **Omröstningar** på gruppsidan, välj **Ny omröstning** och välj en mall.
+
+![](standalone_poll.png)
+
+Om du skapar en diskussion och en omröstning samtidigt bara för att genomföra en omröstning, undvik att skicka aviseringar till deltagarna två gånger. Starta diskussionen utan att avisera dem och använd inbjudan till omröstningen, eller genomför omröstningen utan en diskussion.
+
+<!-- translation-section: what-happens-next -->
+
+## Från start till slutsats
+
+Ett förslag eller en omröstning går igenom följande steg.
+
+<!-- translation-section: 1-create-it -->
+
+### 1. Skapa den
+
+Ange en titel och detaljer, kontrollera alternativen och inställningarna och ange en stängningstid. Välj sedan när röstningen ska öppna:
+
+- **Röstningen öppnar omedelbart** öppnar röstningen så snart du startar den.
+- Ett **Öppningsdatum** schemalägger röstningen. Deltagarna kan se omröstningen innan dess, men de kan inte rösta förrän den öppnar.
+- Om du inte väljer något av dessa alternativ sparas den som ett utkast.
+
+<!-- translation-section: 2-voting-opens -->
+
+### 2. Röstningen öppnar
+
+När röstningen öppnar aviserar Loomio dem du har bjudit in. Se [Hantera väljare](../manage_voters/).
+
+<!-- translation-section: 3-people-vote -->
+
+### 3. Deltagarna röstar
+
+Medan omröstningen är öppen kan deltagarna rösta, ange en anledning till sin röst och ändra sin röst. Resultaten uppdateras när deltagarna röstar, om resultaten inte är dolda tills omröstningen stänger. Som standard får de som inte har röstat en påminnelse 24 timmar innan omröstningen stänger.
+
+<!-- translation-section: 4-it-closes -->
+
+### 4. Omröstningen stängs
+
+Omröstningen stängs automatiskt vid stängningstiden, eller så kan en trådadmin stänga den i förtid. När den har stängts kan en trådadmin återöppna den med en ny stängningstid. Omröstningar som döljer resultaten tills röstningen stängs, inklusive anonyma omröstningar, kan inte återöppnas. Du kan förlänga deras stängningstid medan de fortfarande är öppna.
+
+<!-- translation-section: 5-share-an-outcome -->
+
+### 5. Dela en slutsats
+
+När omröstningen stängs ber Loomio trådens administratörer att dela en slutsats.
+
+![Uppmaningen att ange en slutsats efter att ett förslag har stängts](outcome_prompt.png)
+
+Slutsatsen anger vad som beslutades och vad som händer härnäst. Den visas ovanför resultaten så att den är det första deltagarna läser. När du publicerar den kan du meddela deltagarna – de får ett mejl med resultaten och slutsatsen.
+
+Du kan också ange ett **Gransknings datum** så att Loomio påminner dig om att granska beslutet det datumet.
+
+![En publicerad slutsats med ett granskningsdatum](outcome_published.png)

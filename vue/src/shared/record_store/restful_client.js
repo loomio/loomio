@@ -1,6 +1,8 @@
 import { encodeParams } from '@/shared/helpers/encode_params';
 import { omitBy, snakeCase, compact, isString, defaults, pickBy, isNil } from 'lodash-es';
 import * as Sentry from '@sentry/vue';
+import { takeInitialResponse } from '@/shared/services/initial_data';
+import AppConfig from '@/shared/services/app_config';
 
 const getCSRF = () => decodeURIComponent(document.cookie.match(/(?:^|;\s*)csrftoken=([^;]+)/)?.[1] || '');
 
@@ -22,6 +24,7 @@ export default class RestfulClient {
     this.defaultParams.topic_reader_token = new URLSearchParams(location.search).get('topic_reader_token');
     this.defaultParams = omitBy(this.defaultParams, isNil);
     this.processing = [];
+    this.pendingGets = new Map();
     if (resourcePlural) { this.resourcePlural = snakeCase(resourcePlural); }
   }
 
@@ -87,7 +90,23 @@ export default class RestfulClient {
 
   // NB: get requests place their params into the query string, rather than the request body
   get(path, params) {
-    return this.request(this.buildUrl(path, this.paramsFor(params)), 'GET');
+    params = this.paramsFor(params);
+    if (AppConfig.groupsLoaded && /^\/api\/v1\/(topics|topic_items|discussions|polls|stances|outcomes)(\/|$)/.test(this.buildUrl(path))) {
+      params.exclude_types = [...new Set([...(params.exclude_types || '').split(' ').filter(Boolean), 'group'])].join(' ');
+    }
+    const initial = takeInitialResponse(this.buildUrl(path), params);
+    if (initial) return Promise.resolve(initial).then(this.onSuccess);
+
+    const url = new URL(this.buildUrl(path, params), window.location.origin);
+    url.searchParams.sort();
+    const key = url.pathname + url.search;
+    if (this.pendingGets.has(key)) return this.pendingGets.get(key);
+
+    // Boot prefetch and navigation share only in-flight reads. A later visit
+    // still refreshes; completed responses live in the record store, not here.
+    const request = this.request(key, 'GET').finally(() => this.pendingGets.delete(key));
+    this.pendingGets.set(key, request);
+    return request;
   }
 
   async request(path, method, body = {}) {

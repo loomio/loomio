@@ -1,0 +1,174 @@
+---
+lv:
+  timezones:
+    local: Vietējais laiks (%{value})
+    regions:
+      Africa/Algiers: Āfrika / Alžīra
+      Africa/Cairo: Āfrika / Kaira
+      Africa/Casablanca: Āfrika / Kasablanka
+      Africa/Harare: Āfrika / Harare (Zimbabve)
+      Africa/Johannesburg: Āfrika / Johannesburga (Dienvidāfrika)
+      Africa/Monrovia: Āfrika / Monrovija
+      Africa/Nairobi: Āfrika / Nairobi
+      America/Adak: Amerika / Adaka (Aleutu salas)
+      America/Argentina/Buenos_Aires: Amerika / Argentīna / Buenosairesa
+      America/Asuncion: Amerika / Asunsjona
+      America/Bogota: Amerika / Bogota
+      America/Cambridge_Bay: Amerika / Kembridžbeja (Nunavuta)
+      America/Caracas: Amerika / Karakasa
+      America/Chicago: Amerika / Čikāga (ASV centrālais laiks)
+      America/Chihuahua: Amerika / Čivava
+      America/Dawson: Amerika / Dosona (Jukona)
+      America/Dawson_Creek: Amerika / Dosonkrīka (Britu Kolumbija)
+      America/Denver: Amerika / Denvera (ASV kalnu laiks)
+      America/Edmonton: Amerika / Edmontona (Alberta)
+      America/Fort_Nelson: Amerika / Fortnelsona (Britu Kolumbija)
+      America/Glace_Bay: Amerika / Gleisbeja (Jaunskotija)
+      America/Goose_Bay: Amerika / Gūsbeja (Labradora)
+      America/Guatemala: Amerika / Gvatemala
+      America/Guyana: Amerika / Gajāna
+      America/Halifax: Amerika / Helifeksa (Jaunskotija)
+      America/Havana: Amerika / Havana
+      America/Indiana/Indianapolis: Amerika / Indiāna / Indianapolisa (Indiāna)
+      America/Inuvik: Amerika / Inuvika (Ziemeļrietumu Teritorijas)
+      America/Iqaluit: Amerika / Ikalvita (Nunavuta)
+      America/Juneau: Amerika / Džūno (Aļaska)
+      America/La_Paz: Amerika / Lapasa
+      America/Lima: Amerika / Lima
+      America/Los_Angeles: Amerika / Losandželosa (ASV Klusā okeāna laiks)
+      America/Mazatlan: Amerika / Masatlana
+      America/Mexico_City: Amerika / Mehiko
+      America/Miquelon: Amerika / Senpjēra un Mikelona
+      America/Moncton: Amerika / Monktona (Ņūbransvika)
+      America/Monterrey: Amerika / Monterreja
+      America/Montevideo: Amerika / Montevideo
+      America/New_York: Amerika / Ņujorka (ASV austrumu laiks)
+      America/Nuuk: Amerika / Nūka
+      America/Panama: Amerika / Panama
+      America/Phoenix: Amerika / Fīniksa (Arizona)
+      America/Puerto_Rico: Amerika / Puertoriko
+      America/Rankin_Inlet: Amerika / Rankininleta (Nunavuta)
+      America/Regina: Amerika / Redžaina (Saskačevana)
+      America/Resolute: Amerika / Rezolūta (Nunavuta)
+      America/Santiago: Amerika / Santjago
+      America/Sao_Paulo: Amerika / Sanpaulu
+      America/St_Johns: Amerika / Sentdžonsa (Ņūfaundlenda)
+      America/Swift_Current: Amerika / Sviftkarenta (Saskačevana)
+      America/Tijuana: Amerika / Tihuana
+      America/Toronto: Amerika / Toronto (Ontārio)
+      America/Vancouver: Amerika / Vankūvera (Britu Kolumbija)
+      America/Whitehorse: Amerika / Vaithorsa (Jukona)
+      America/Winnipeg: Amerika / Vinipega (Manitoba)
+      Antarctica/Troll: Antarktīda / Trollas stacija (Antarktīda)
+      Asia/Almaty: Āzija / Almati
+      Asia/Baghdad: Āzija / Bagdāde
+      Asia/Baku: Āzija / Baku
+      Asia/Bangkok: Āzija / Bangkoka
+      Asia/Beirut: Āzija / Beirūta
+      Asia/Chongqing: Āzija / Čuncjina
+      Asia/Colombo: Āzija / Kolombo
+      Asia/Dhaka: Āzija / Daka
+      Asia/Gaza: Āzija / Gaza
+      Asia/Hong_Kong: Āzija / Honkonga
+      Asia/Irkutsk: Āzija / Irkutska
+      Asia/Jakarta: Āzija / Džakarta
+      Asia/Jerusalem: Āzija / Jeruzaleme
+      Asia/Kabul: Āzija / Kabula
+      Asia/Kamchatka: Āzija / Kamčatka
+      Asia/Karachi: Āzija / Karāči
+      Asia/Kathmandu: Āzija / Katmandu
+      Asia/Kolkata: Āzija / Kolkata (Indija)
+      Asia/Krasnoyarsk: Āzija / Krasnojarska
+      Asia/Kuala_Lumpur: Āzija / Kualalumpura
+      Asia/Kuwait: Āzija / Kuveita
+      Asia/Magadan: Āzija / Magadana
+      Asia/Muscat: Āzija / Maskata
+      Asia/Novosibirsk: Āzija / Novosibirska
+      Asia/Rangoon: Āzija / Jangona (Mjanma)
+      Asia/Riyadh: Āzija / Rijāda
+      Asia/Seoul: Āzija / Seula
+      Asia/Shanghai: Āzija / Šanhaja
+      Asia/Singapore: Āzija / Singapūra
+      Asia/Srednekolymsk: Āzija / Sredņekolimska
+      Asia/Taipei: Āzija / Taibei
+      Asia/Tashkent: Āzija / Taškenta
+      Asia/Tbilisi: Āzija / Tbilisi
+      Asia/Tehran: Āzija / Teherāna
+      Asia/Tokyo: Āzija / Tokija
+      Asia/Ulaanbaatar: Āzija / Ulanbatora
+      Asia/Urumqi: Āzija / Urumči
+      Asia/Vladivostok: Āzija / Vladivostoka
+      Asia/Yakutsk: Āzija / Jakutska
+      Asia/Yekaterinburg: Āzija / Jekaterinburga
+      Asia/Yerevan: Āzija / Erevāna
+      Atlantic/Azores: Atlantija / Azoru salas
+      Atlantic/Cape_Verde: Atlantija / Kaboverde
+      Atlantic/South_Georgia: Atlantija / Dienviddžordžijas sala
+      Australia/Adelaide: Austrālija / Adelaida (Dienvidaustrālija)
+      Australia/Brisbane: Austrālija / Brisbena (Kvīnslenda)
+      Australia/Canberra: Austrālija / Kanbera (Austrālijas galvaspilsētas teritorija)
+      Australia/Darwin: Austrālija / Dārvina (Ziemeļu teritorija)
+      Australia/Eucla: Austrālija / Jūkla (Rietumaustrālija)
+      Australia/Hobart: Austrālija / Hobārta (Tasmānija)
+      Australia/Lord_Howe: Austrālija / Lorda Hava sala
+      Australia/Melbourne: Austrālija / Melburna (Viktorija)
+      Australia/Perth: Austrālija / Pērta (Rietumaustrālija)
+      Australia/Sydney: Austrālija / Sidneja (Jaundienvidvelsa)
+      Etc/GMT+12: Cits / Starptautiskās datuma maiņas līnijas rietumi (UTC−12)
+      Etc/UTC: Cits / Koordinētais universālais laiks (UTC)
+      Europe/Amsterdam: Eiropa / Amsterdama
+      Europe/Athens: Eiropa / Atēnas
+      Europe/Belgrade: Eiropa / Belgrada
+      Europe/Berlin: Eiropa / Berlīne
+      Europe/Bratislava: Eiropa / Bratislava
+      Europe/Brussels: Eiropa / Brisele
+      Europe/Bucharest: Eiropa / Bukareste
+      Europe/Budapest: Eiropa / Budapešta
+      Europe/Copenhagen: Eiropa / Kopenhāgena
+      Europe/Dublin: Eiropa / Dublina
+      Europe/Helsinki: Eiropa / Helsinki
+      Europe/Istanbul: Eiropa / Stambula
+      Europe/Kaliningrad: Eiropa / Kaļiņingrada
+      Europe/Kiev: Eiropa / Kijiva (Ukraina)
+      Europe/Lisbon: Eiropa / Lisabona
+      Europe/Ljubljana: Eiropa / Ļubļana
+      Europe/London: Eiropa / Londona
+      Europe/Madrid: Eiropa / Madride
+      Europe/Minsk: Eiropa / Minska
+      Europe/Moscow: Eiropa / Maskava
+      Europe/Paris: Eiropa / Parīze
+      Europe/Prague: Eiropa / Prāga
+      Europe/Riga: Eiropa / Rīga
+      Europe/Rome: Eiropa / Roma
+      Europe/Samara: Eiropa / Samara
+      Europe/Sarajevo: Eiropa / Sarajeva
+      Europe/Skopje: Eiropa / Skopje
+      Europe/Sofia: Eiropa / Sofija
+      Europe/Stockholm: Eiropa / Stokholma
+      Europe/Tallinn: Eiropa / Tallina
+      Europe/Vienna: Eiropa / Vīne
+      Europe/Vilnius: Eiropa / Viļņa
+      Europe/Volgograd: Eiropa / Volgograda
+      Europe/Warsaw: Eiropa / Varšava
+      Europe/Zagreb: Eiropa / Zagreba
+      Europe/Zurich: Eiropa / Cīrihe
+      Pacific/Apia: Klusais okeāns / Apija
+      Pacific/Auckland: Klusais okeāns / Oklenda (Jaunzēlande)
+      Pacific/Chatham: Klusais okeāns / Četema salas (Jaunzēlande)
+      Pacific/Easter: Klusais okeāns / Lieldienu sala (Čīle)
+      Pacific/Fakaofo: Klusais okeāns / Fakaofo (Tokelau)
+      Pacific/Fiji: Klusais okeāns / Fidži
+      Pacific/Gambier: Klusais okeāns / Gambjē salas
+      Pacific/Guadalcanal: Klusais okeāns / Gvadalkanala (Zālamana salas)
+      Pacific/Guam: Klusais okeāns / Guama
+      Pacific/Honolulu: Klusais okeāns / Honolulu (Havaju salas)
+      Pacific/Kiritimati: Klusais okeāns / Kiritimati (Kiribati)
+      Pacific/Majuro: Klusais okeāns / Madžuro (Māršala salas)
+      Pacific/Marquesas: Klusais okeāns / Marķīza salas
+      Pacific/Midway: Klusais okeāns / Midveja salas
+      Pacific/Norfolk: Klusais okeāns / Norfolkas sala
+      Pacific/Noumea: Klusais okeāns / Numea (Jaunkaledonija)
+      Pacific/Pago_Pago: Klusais okeāns / Pagopago (Amerikāņu Samoa)
+      Pacific/Pitcairn: Klusais okeāns / Pitkērnas salas
+      Pacific/Port_Moresby: Klusais okeāns / Portmorsbi (Papua-Jaungvineja)
+      Pacific/Tongatapu: Klusais okeāns / Tongatapu (Tonga)

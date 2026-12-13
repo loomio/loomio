@@ -36,6 +36,10 @@ const selectRow = row => {
 };
 
 const onKeyDown = ({ event }) => {
+  if (event.isComposing || event.keyCode === 229) {
+    return false;
+  }
+
   if (event.key === 'ArrowUp') {
     if (items.length) {
       selectedIndex.value = (selectedIndex.value + items.length - 1) % items.length;

@@ -14,7 +14,7 @@ class Api::User0::MembershipsController < Api::User0::BaseController
     )
 
     removed_user_ids = []
-    if params[:remove_absent].to_i == 1
+    if ActiveModel::Type::Boolean.new.cast(params[:remove_absent])
       Membership.where(
         group_id: group.id,
         user_id: User.where(email: remove_emails).pluck(:id)

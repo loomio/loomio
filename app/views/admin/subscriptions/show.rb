@@ -22,7 +22,7 @@ class Views::Admin::Subscriptions::Show < Views::Admin::Layout
         @subscription.groups.each { |group| li { link_to group.name, admin_group_path(group) } }
       end
     end
-    if @subscription.chargify_subscription_id.present?
+    if @subscription.billing_owner_chargify? && @subscription.chargify_subscription_id.present?
       panel("Operations") do
         button_to "Refresh from Chargify", refresh_admin_subscription_path(@subscription), method: :post, class: "admin-button", form: { data: { confirm: "Refresh this subscription from Chargify?" } }
       end
@@ -32,6 +32,6 @@ class Views::Admin::Subscriptions::Show < Views::Admin::Layout
   private
 
   def subscription_keys
-    %i[id plan state expires_at renews_at renewed_at chargify_subscription_id payment_method owner_id max_threads max_members max_orgs allow_guests allow_subgroups info created_at updated_at]
+    %i[id plan state expires_at renews_at renewed_at trial_extended_at chargify_subscription_id payment_method owner_id max_threads max_members max_orgs max_subgroups allow_guests allow_email_invitations info created_at updated_at]
   end
 end

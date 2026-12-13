@@ -7,7 +7,6 @@ da:
     ios_install_description: Åbn Del i Safari, og vælg Føj til hjemmeskærm
   start_trial:
     title: Start en gratis prøveversion af Loomio
-    intro: Tak for din interesse i Loomio. Vi er glade for at kunne tilbyde dig en %{day}-dages gratis prøveperiode, så du kan se, om Loomio passer godt til din organisation.
     lets_get_started: Lad os komme igang!
     your_name: Dit navn
     your_email: Din email
@@ -26,6 +25,7 @@ da:
     please_accept_the_terms: Accepter venligst vilkårene
     how_did_you_hear_about_loomio: Hvordan hørte du om Loomio?
     newsletter_intro: Vil du gerne høre om nye funktioner, kundeinterviews, casestudier og annonceringer fra Loomio-teamet?
+    intro: Det er nemt — udfyld formularen for at starte din gratis prøveperiode
   tasks:
     tasks: Opgaver
     your_tasks: Dine opgaver
@@ -43,6 +43,19 @@ da:
     task_updated_not_done: Opgave markeret som ikke udført
     no_tasks_assigned: Der er ingen opgaver tildelt dig
     task_placeholder: Indtast en opgave og {'@'}nævn en person, der skal tildele den
+    status_todo: Skal gøres
+    status_done: Udført
+    due_any: Alle forfaldsdatoer
+    due_overdue: Overskredet
+    due_next_7_days: Næste 7 dage
+    due_later: Senere
+    due_none: Ingen forfaldsdato
+    assigned_anyone: Alle
+    assigned_me: Tildelt mig
+    search_members: Søg efter medlemmer
+    search_tasks: Søg efter opgaver
+    no_open_tasks: Du har ingen åbne opgaver.
+    no_matching_tasks: Ingen opgaver matcher dine filtre.
   templates:
     template_gallery: Skabelongalleri
     title_template: "%{title} skabelon"
@@ -449,6 +462,8 @@ da:
     title_label: Titel
     hint: 'Tip til næste gang: Prøv at fremhæve noget tekst, før du klikker på "Fastgør".'
   change_volume_form:
+    mobile_channel: "Mobil"
+    email_and_mobile_channel: "E-mail og mobil"
     context_title:
       thread: Indstillinger for trådnotifikationer
       group: Indstillinger for gruppenotifikationer
@@ -614,6 +629,11 @@ da:
   thread_nav:
     participants: Deltagere
   sidebar:
+    getting_started: "Kom godt i gang"
+    get_mobile_app: "Hent mobilappen"
+    get_mobile_app_subtitle: "Brug Loomio på din telefon eller tablet"
+    add_profile_picture: "Tilføj et profilbillede"
+    add_profile_picture_subtitle: "Hjælp andre med at genkende dig"
     my_groups: Mine grupper
     other_groups: Andre grupper
     all_groups: Alle grupper
@@ -647,6 +667,7 @@ da:
     direct_discussions: Direkte diskussioner
     unread_discussions: Ulæste diskussioner
     unread_threads_count: Ulæste tråde (%{count})
+    votes_count: 1 stemme | {count} stemmer
   strand_nav:
     newest: Nyeste
     oldest: Ældste
@@ -744,6 +765,7 @@ da:
     dark_blue: Mørkeblå
     whats_new: Hvad er nyt?
     mobile_app_settings: Mobilindstillinger
+    os: OS
   membership_card:
     group_members: Gruppemedlemmer
     poll_members: "%{pollType} medlemmer"
@@ -1168,6 +1190,7 @@ da:
     download_markdown: Download Markdown
     markdown: Markdown
     vote_before_export: Stem før eksport. Denne tråd har en afstemning, der skjuler resultaterne, indtil du stemmer.
+    lock_thread_disabled_open_polls: Luk åbne afstemninger, før du låser denne tråd
   formatting:
     formatting_tools: Tekstformateringsværktøjer
     colors: Farver
@@ -1292,6 +1315,12 @@ da:
     success: Denne gruppe er blevet arkiveret og er planlagt til permanent sletning om 2 uger.
     scheduled_for_deletion: Denne gruppe er planlagt til permanent sletning om 2 uger
     deletion_after_grace_period: Denne gruppe er ikke tilgængelig og vil blive slettet permanent efter %{days} dage
+    discard_title: Fjern gruppe
+    discard_subgroup_title: Fjern undergruppe
+    discard_parent_body: Denne gruppe og dens undergrupper skjules med det samme, og dens Loomio-abonnement opsiges. Gruppens data slettes ikke automatisk permanent og kan gendannes af en sideadministrator.
+    discard_body: Denne undergruppe skjules med det samme. Undergruppens data slettes ikke automatisk permanent og kan gendannes af en sideadministrator.
+    discard_confirm: Skriv '%{name}' for at bekræfte
+    discard_success: Gruppe fjernet. Dens data slettes ikke automatisk permanent og kan gendannes af en sideadministrator
   group_page:
     stats: Gruppestatistik
     threads: Debatter
@@ -1578,6 +1607,15 @@ da:
     reset_the_link: Nulstil linket
     email_addresses_placeholder: f.eks. helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Invitationsformular
+    invite_link: Invitationslink
+    shareable_invitation_message_label: Besked til at kopiere ind i en mail eller chat
+    members_used: "%{used} af %{max} medlemmer"
+    shareable_invitation_message: |-
+      Jeg har oprettet %{groupName} på %{site_name}, så vi kan diskutere og træffe beslutninger sammen. Deltag via dette link:
+      %{link}
+    trial_shareable_link_note: Kopier invitationslinket, og send det via mail eller chat for at invitere folk til din gruppe. Når de er med, kan du sende dem notifikationer via mail og mobil direkte fra Loomio. <a href="%{upgradeUrl}">Opgrader dit abonnement</a> for at sende invitationer via mail.
+    include_intro_message: Medtag en introduktion
+    trial_shareable_invitation_message: 'Jeg har startet en 7-dages prøveperiode på %{site_name}, så vi kan se, om det kan hjælpe os med at træffe beslutninger i %{groupName}. Klik på linket for at deltage, så vi kan prøve det: %{link}'
   memberships_page:
     members: Medlemmer
     name_label: Navn
@@ -1628,6 +1666,19 @@ da:
     message_user: Besked %{name}
     recent_activity: Seneste aktivitet
     no_recent_activity: Ingen nylig aktivitet
+    activity: Aktivitet
+    activity_count: Ingen nylig aktivitet | 1 nylig aktivitet | %{count} nylige aktiviteter
+    direct_threads: Direkte tråde
+    direct_threads_subtitle: Private tråde
+    threads_subtitle: Diskussioner & direkte tråde
+    threads_count: Ingen tråde | 1 tråd | %{count} tråde
+    no_threads: Ingen tråde at vise.
+    no_matching_threads: Ingen tråde matcher disse filtre.
+    no_direct_threads_with_user: Ingen direkte tråde med %{name} endnu.
+    polls_subtitle: Afstemninger & forslag
+    polls_count: Ingen afstemninger | 1 afstemning | %{count} afstemninger
+    groups_count: Ingen grupper | 1 gruppe | %{count} grupper
+    no_groups: Ingen grupper at vise.
   contact_request_form:
     modal_title: E-mail %{name}
     message_placeholder: Præsentér dig selv og del, hvorfor du gerne vil i kontakt.
@@ -2021,6 +2072,11 @@ da:
     name_gte_weighted_votes_cast: "%{name} skal have mindst %{percent}% af de afgivne vægtede stemmer"
     name_lte_weighted_votes_cast: "%{name} må ikke overstige %{percent}% af de afgivne vægtede stemmer"
   poll_common:
+    write_your_response: Skriv dit svar
+    rank_at_least_one_candidate: Ranger mindst én kandidat
+    check_scores: Tjek point
+    check_allocation: Tjek pointfordelingen
+    reduce_allocation_by_points: Fordel %{count} point mindre | Fordel %{count} point mindre
     superseded: Afløst
     outdated: Forældet
     need_help_with_templates: Har du brug for hjælp til at lave dine egne beslutningsskabeloner?
@@ -2173,6 +2229,7 @@ da:
     unlocked: Låst op
     no_threads_found_that_match_your_query_or_filters: Der blev ikke fundet nogen tråde, der matcher din forespørgsel eller dine filtre
     no_threads_found_that_match_your_filters: Der blev ikke fundet nogen tråde, der matcher dine filtre
+    new_thread: Ny tråd
   members_panel:
     bot: Bot
     no_results: Ingen medlemmer fundet
@@ -2715,15 +2772,20 @@ da:
       party: Politisk parti
       coop: Samarbejdsvillig
       union: Union
-      board: Ledelse og bestyrelser
       nonprofit: Nonprofit
-      membership: Medlemsorganisation
       professional: Professionel servicevirksomhed
-      self_managing: Selvstyrende organisation
       community: Lokalgruppe
       government: Regering/Lokalforvaltning
       other: Andre
-      cohousing: Bofællesskab og bofællesskab
+      board: Bestyrelser & udvalg
+      membership: Medlemsorganisationer
+      self_managing: Selvstyrende teams & kooperativer
+      cohousing: Boligfællesskaber
+    category_descriptions:
+      board: Bestyrelser, råd og arbejdsgrupper i nonprofitorganisationer, virksomheder eller lokalsamfund
+      membership: Foreninger, klubber, fagforeninger, politiske partier og bevægelser
+      self_managing: Medarbejderkooperativer, kollektiver og teams, der beslutter ud fra råd, samtykke eller afstemning
+      cohousing: Bofællesskaber, økolandsbyer, andelsboligforeninger, ejerforeninger og grundejerforeninger
   report:
     start_on: Start på
     end_on: Slut på
@@ -3082,6 +3144,10 @@ da:
   delete_discussion_form:
     discussion_deleted: Diskussion slettet
     body: Er du sikker på, at du vil slette denne tråd?
+    body_with_deletion: Denne tråd skjules med det samme og slettes permanent efter %{days} dage.
+    body_reversible: Denne tråd skjules med det samme. Dens data slettes ikke automatisk permanent og kan gendannes af en sideadministrator.
+    deleted_after_grace_period: Tråd fjernet. Den slettes permanent efter %{days} dage
+    removed: Tråd fjernet. Dens data slettes ikke automatisk permanent og kan gendannes af en sideadministrator
   move_discussion_form:
     title: Flyt diskussionen til en anden gruppe
     body: Destinationsgruppe
@@ -3094,6 +3160,10 @@ da:
     direct_thread: Direkte tråd
     direct_thread_hint: Alle, der har deltaget, vil beholde adgangen. Du og trådens opretter vil være trådadministratorer.
     direct_thread_anonymous_poll: Tråde, der indeholder anonyme afstemninger, kan ikke konverteres til direkte tråde, da dette kan afsløre, hvem der har stemt.
+    members_losing_access: 'Personer, der vil miste retten til at deltage: %{count}'
+    keep_members_as_guests: Behold disse personer som gæster i tråden
+    access_preview_error: Kunne ikke tjekke, hvem der vil miste retten til at deltage
+    guest_access_unavailable: Gæsteadgang kan ikke gives ved denne flytning
   auth:
     oauth_cancelled: Log ind blev annulleret
     switching_accounts: Skifter konto. Log venligst ind med dine nye kontooplysninger.
@@ -3260,3 +3330,130 @@ da:
     bounced: Returmail meldt
     complained: Spamklage meldt
     skipped: E-mail ikke sendt
+  group_cards:
+    admins_count: 1 admin | {count} admins
+    members_count: 1 medlem | {count} medlemmer
+    delegates_count: 1 delegeret | {count} delegerede
+    polls_count: 1 afstemning | {count} afstemninger
+    proposals_count: 1 forslag | {count} forslag
+    needs_your_vote: 1 mangler din stemme | {count} mangler din stemme
+    no_open_polls: Ingen åbne afstemninger
+    browse_files: Se filer
+    invite_get_started: Klik her for at komme i gang
+    threads: Tråde
+    threads_count: 1 tråd | {count} tråde
+    view_threads: Se tråde
+    no_threads: Ingen tråde
+    this_group_only: Kun denne gruppe
+    my_subgroups: Mine undergrupper
+    all_subgroups: Alle undergrupper
+    filter_tags: Filtrer tags
+    filter_groups: Filtrer grupper
+    filter_subgroups: Filtrer undergrupper
+    filter_qualifier_unread: ulæste
+    filter_qualifier_direct: direkte
+    filter_qualifier_locked: låste
+    filter_qualifier_unlocked: ulåste
+    no_filtered_threads: Der er ingen {filters} tråde
+    no_filtered_threads_with_tag: 'Der er ingen {filters} tråde med tag: {tag}'
+    no_threads_with_tag: 'Der er ingen tråde med tag: {tag}'
+    recent_count: "{count} seneste"
+    need_vote_count: 1 mangler stemmer | {count} mangler stemmer
+    open_count: "{count} åbne"
+    files_count: 1 fil | {count} filer
+  onboarding_card:
+    verified_badge: Bekræftet
+    view_plans: Se abonnementer
+    upgrade_now: Opgrader nu
+    extend_trial_title: Lås op for 30 ekstra dage & et gratis oplæringsmøde
+    trial_verified: Vi har set din gruppe og er klar til at hjælpe. Du kan nu sende invitationer via e-mail — fortsæt for at låse op for 30 ekstra dage, Pro-funktioner og et gratis oplæringsmøde med vores team.
+    trial_extended_title: 30 ekstra dage & gratis oplæringsmøde låst op
+    book_training_call: Book et oplæringsmøde
+    extend_trial_initial: Lås op for 30 ekstra dage og et gratis oplæringsmøde med en fra Loomio-teamet, når {count} andre har meldt sig ind i gruppen.
+    extend_trial_remaining: Lås op for 30 ekstra dage og et gratis oplæringsmøde med en fra Loomio-teamet, når 1 mere har meldt sig ind i gruppen. | Lås op for 30 ekstra dage og et gratis oplæringsmøde med en fra Loomio-teamet, når {count} flere har meldt sig ind i gruppen.
+    trial_extended_description: Din prøveperiode er forlænget med 30 dage.
+    trial_approved: 'Prøveperiode godkendt: du kan nu {link}'
+    invite_people_via_email: invitere folk via e-mail
+  dashboard_cards:
+    all_groups: Alle grupper
+    unread_count: "{count} ulæste"
+    direct: Direkte
+    direct_count: "{count} direkte"
+    people: Personer
+    recently_online: Online for nylig
+    recently_online_count: "{count} online for nylig"
+    your_tasks: Dine opgaver
+    tasks_todo_count: "{count} skal gøres"
+    bookmarks_saved_count: "{count} gemte"
+    search_people: Søg efter personer
+    direct_thread: Direkte tråd
+    view_profile: Se profil
+    no_people_found: Ingen personer fundet
+  group_settings_panel:
+    subtitle: Gruppeindstillinger
+    group_administration: Gruppeadministration
+    your_membership: Dit medlemskab
+    integrations_and_data: Integrationer & data
+    leave_or_delete: Forlad eller slet
+    edit_group_description: Opdater gruppens navn, beskrivelse, logo, coverbillede, privatliv og medlemsrettigheder.
+    edit_tags_description: Opret, omdøb, flet og farvekod tags til at organisere tråde og afstemninger.
+    manage_subscription_description: Se dit abonnement, dine faktureringsoplysninger og medlemsgrænser.
+    change_volume_description: Vælg, hvor ofte du modtager e-mail og pushnotifikationer fra denne gruppe.
+    email_group_description: Start en ny tråd i denne gruppe ved at sende en e-mail til denne adresse.
+    group_stats_description: Se medlemsaktivitet, engagement i tråde og deltagelse i afstemninger over tid.
+    become_coordinator_description: Giv dig selv rettigheder som gruppeadmin i denne gruppe.
+    chatbots_description: Tilslut Slack, Mattermost, Discord eller andre chatværktøjer for at dele nyt fra gruppen.
+    api_docs_description: Opsæt API-adgang og webhooks for at integrere Loomio med dine egne værktøjer.
+    export_data_description: Download en kopi af denne gruppes tråde, afstemninger, kommentarer og medlemmer.
+    leave_group_description: Meld dig ud af denne gruppe, og stop med at modtage notifikationer.
+    destroy_group_description: Planlæg permanent sletning af denne gruppe og dens indhold.
+    email_group_title: Send en e-mail for at starte en tråd
+  pagination:
+    page_of: Side {page} af {total}
+    previous_page: Forrige side
+    next_page: Næste side
+    sort_by: Sortér efter
+    per_page: Pr. side
+    jump_to_page: Gå til side
+    sort:
+      recent_activity: Seneste aktivitet
+      newest: Nyeste
+      oldest: Ældste
+      closing_soon: Lukker snart
+      name: Navn
+      last_seen: Sidst set
+  onboarding_prompt:
+    title: Fortæl os lidt om din gruppe
+    subtitle: Hjælper os med at tilpasse tips og støtte i din prøveperiode
+    pain_points_label: Hvad står i vejen lige nu?
+    pain_points_hint: Vælg op til 2
+    description_label: Hvad er gruppens formål?
+    description_hint: Vises til dem, du inviterer
+    trial_intent_label: Hvilken diskussion eller beslutning fylder mest lige nu?
+    trial_intent_placeholder: Valgfrit
+    skip: Spring over
+    save: Gem
+    saved: Gemt
+    pains:
+      too_many_meetings: Møder trækker ud / for mange møder
+      confusing_email_or_chat: Rod i mailtråde eller chat
+      decisions_get_stuck: Beslutninger går i stå
+      not_everyone_can_participate: Svært for alle at deltage
+      poor_decision_records: Beslutninger og begrundelser skrives ikke tydeligt ned
+      few_voices_dominate: Få stemmer dominerer
+      unclear_who_decides: Uklart hvem der beslutter
+      voting_without_discussion: Afstemning uden nok diskussion
+  user_settings_page:
+    profile_and_preferences: Profil og indstillinger
+    security_and_accounts: Sikkerhed og konti
+    deactivate_or_delete: Deaktiver eller slet
+    edit_profile_description: Opdater dit navn, din e-mail, dit profilbillede, din tidszone og dit sprog.
+    notification_preferences_description: Vælg, hvordan og hvornår du får e-mails og push-notifikationer.
+    mobile_settings_description: Administrer notifikationer og enhedsindstillinger for mobilappen.
+    theme_description: Vælg lys, mørk eller følg din enheds indstilling.
+    change_password_description: Opdater den adgangskode, du bruger til at logge ind.
+    passkeys_description: Log ind hurtigt og sikkert med en adgangsnøgle på din enhed.
+    api_access: API-adgang
+    api_access_description: Se din bruger-API-nøgle og dine gruppe-id'er for at tilslutte agenter og andre værktøjer.
+    merge_accounts_description: Flet en anden Loomio-konto ind i denne.
+    sign_out_description: Log ud af Loomio på denne enhed.

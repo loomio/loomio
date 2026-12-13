@@ -1,26 +1,30 @@
 ---
 title: Gyors áttekintés
-source_revision: 924e704b41670a012a16528cf88edf90f8d6b572
-source_file: docs/en/user_manual/overview/orientation.md
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-01'
+  'on': '2026-11-29'
 sections:
-  introduction: bc1003860d699a8a
-  group-page: 1592d5e9a232df4e
-  tabs: add2af878c6f9279
-  sidebar: 89d50018647bdb7c
-  user-settings: f28c7bdfc7562d01
-  notifications: 54d12e26d4e87f79
+  introduction: ecd0fe0598db0af5
+  group-page: b351d5f2c21b5300
+  tabs: 86954790e9ef59f7
+  sidebar: c6de16f7a7779148
+  user-settings: d6f843d0d3edbbd6
+  notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
+  mobile-navigation: 2be6c40d260c3dd1
+  all-groups: d71bbbd8a059f5db
 generated:
-  introduction: f2a5bb1e6c78251c
-  group-page: 8fac2eb11db76b9b
-  tabs: ab93e823e327c69a
-  sidebar: 4828c2b8ae60f526
-  user-settings: 020fdc0d2317d35d
-  notifications: 2d695893b8f6fb06
+  introduction: dbc5d4ac256e48ba
+  group-page: 88b5e1568f1c1744
+  tabs: fccc6d9caf1e3f52
+  sidebar: f465b684620f1d2d
+  user-settings: 29815a604f96c025
+  notifications: 4999d9a28ffdc31a
   what-to-do-next: c106e04cbffabed6
+  mobile-navigation: 12591d28f3abcee9
+  all-groups: 0d8a2fe46e91fec5
 title_source: c41a33370cd580dd
 title_generated: 4c340dbdce7d1abd
 ---
@@ -29,61 +33,75 @@ title_generated: 4c340dbdce7d1abd
 
 # Gyors áttekintés
 
-Ez az oldal bemutatja a Loomio felületének fő részeit, és megmutatja, hol találod a téged érintő munkát.
+Ez az oldal bemutatja a Loomio fő részeit, és megmutatja, hol találod a munkádat.
 
 <!-- translation-section: group-page -->
 
 ## A csoport oldala
 
-A csoportod kezdőoldala bemutatja a csoportot, és hozzáférést biztosít a munkájához.
+A csoportod kezdőoldala bemutatja a csoportot, és hivatkozásokat tartalmaz a munkájához.
 
 ![](group_example.png)
 
 <!-- translation-section: tabs -->
 
-### Fülek
+### Szakaszok
 
-A csoport leírása alatti füleken a következőket találod:
+A csoport leírása alatti navigációs kártyákon a következőket találod:
 
-**Beszélgetések** - A csoport beszélgetési szálai és legutóbbi tevékenységei.
-
-**Szavazások** - A csoportodban aktív szavazások listája.
-
-**Tagok** - A csoporthoz tartozó emberek.
-
-**Fájlok** - A csoportban csatolt dokumentumok és egyéb fájlok. Ez a fül összegyűjti a beszélgetések leírásához, a hozzászólásokhoz, a javaslatokhoz és a szavazásokhoz csatolt fájlokat, így akkor is megtalálhatsz egy dokumentumot, ha nem emlékszel, hol csatolták.
+- **Szálak**: A csoport beszélgetési szálai és legutóbbi vagy olvasatlan tevékenységei.
+- **Szavazások**: A csoport nyitott és lezárt szavazásai, köztük a szavazatodra váró szavazások.
+- **Tagok**: A csoporthoz tartozó emberek, valamint egy gomb új tagok meghívásához.
+- **Fájlok**: A csoport beszélgetéseihez, hozzászólásaihoz, javaslataihoz és szavazásaihoz csatolt fájlok, így akkor is megtalálhatsz egy dokumentumot, ha nem emlékszel, hol osztották meg.
+- **Feladatok**: A csoport nyitott és befejezett feladatai, állapot, határidő, felelős és címkék szerinti szűrőkkel.
+- **Könyvjelzők**: A csoportban könyvjelzővel megjelölt beszélgetéseid, hozzászólásaid, szavazásaid, szavazataid és következtetéseid.
+- **Beállítások**: A csoport kezelése, tagsági lehetőségek, értesítési beállítások, integrációk és adatexportálás.
 
 A keresésről, a szűrőkről, a címkékről, a könyvjelzőkről és az olvasatlan beszélgetésekről a [Tartalmak keresése](/en/user_manual/overview/finding-content) oldalon találsz segítséget.
+
+<!-- translation-section: all-groups -->
+
+## Összes csoport
+
+Válaszd ki az **Összes csoport** elemet az oldalsávban, hogy az összes csoportodban végzett munkádat egy helyen lásd. Itt ugyanazokat a navigációs kártyákat találod, mint egy csoport oldalán: **Szálak** (az olvasatlan és közvetlen szálakkal együtt), **Szavazások**, **Emberek** (azoknak az embereknek a kereshető névjegyzéke, akikkel közös csoportokhoz tartoztok, és azt is mutatja, ki volt nemrég online), **Fájlok**, **Feladatok** és **Könyvjelzők**.
+
+![](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
 ## Oldalsáv
 
-Nyisd meg az oldalsávot a bal felső sarokban található menügombbal (**☰**).
+Nyisd meg az oldalsávot a menügombbal (**☰**), amely asztali gépen a bal felső sarokban, mobilon pedig az alsó navigációs sávban található.
 
 ![](sidebar.png)
 
-Az oldalsávból megnyithatod az áttekintésedet, a szavazatodra váró szavazásokat, az olvasatlan és közvetlen beszélgetéseket, a feladatokat és a csoportokat. Innen a felhasználói kézikönyvet és a támogatást is elérheted.
+Az oldalsávban válthatsz az **Összes csoport** nézet, a csoportjaid és az alcsoportjaid között, valamint új csoportot vagy alcsoportot indíthatsz. Ha az oldalsáv zárva van, válaszd ki a csoport nevét (vagy az **Összes csoport** elemet) az oldal tetején, hogy csoportot válts vagy új csoportot indíts. Az oldalsávból a felhasználói kézikönyvet és a támogatást is elérheted.
 
 <!-- translation-section: user-settings -->
 
 ### Felhasználói beállítások
 
-Válaszd ki a nevedet az oldalsávban a felhasználói menüd megnyitásához.
+Válaszd ki a nevedet az oldalsávban a **Felhasználói beállítások** megnyitásához.
 
 ![](user_settings_sidebar.png)
 
-Ebben a menüben szerkesztheted a profilodat, módosíthatod az értesítési beállításaidat, kiválaszthatod a megjelenési témát, kezelheted a fiókbeállításaidat és kijelentkezhetsz.
+A Felhasználói beállításokban szerkesztheted a profilodat, módosíthatod az értesítési beállításaidat, kiválaszthatod a megjelenési témát (világos, sötét vagy az operációs rendszerhez igazodó), kezelheted a jelszavadat, a hozzáférési kulcsaidat és az API-hozzáférésedet, összevonhatod a fiókjaidat, kijelentkezhetsz, illetve inaktiválhatod és törölheted a fiókodat.
 
 <!-- translation-section: notifications -->
 
 ## Értesítések
 
-A jobb felső sarokban található haranggomb megnyitja az alkalmazáson belüli értesítéseidet. Egy jelvény jelenik meg, ha vannak még meg nem tekintett értesítéseid.
+Az alkalmazáson belüli értesítéseid megnyitásához válaszd ki a harang ikont, amely asztali gépen a jobb felső sarokban, mobilon pedig az alsó navigációs sávban található. Egy jelvény jelzi, ha olvasatlan értesítéseid vannak.
 
 ![](../users/email_settings/in_app_notifications.png)
 
 Az alkalmazáson belüli értesítésekről, az e-mail-beállításokról, valamint a csoportok és beszélgetések értesítési beállításairól az [Értesítések](/en/user_manual/users/email_settings) oldalon olvashatsz.
+
+<!-- translation-section: mobile-navigation -->
+
+## Mobilos navigáció
+
+Mobilon az alsó navigációs sávból megnyithatod az oldalsávot, az **Összes csoport** nézetet és az értesítéseket. Egy beszélgetésen belül a szál menüjéből elérheted a szál tartalmát és a hozzá kapcsolódó műveleteket.
 
 <!-- translation-section: what-to-do-next -->
 

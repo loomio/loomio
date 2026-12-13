@@ -1,7 +1,6 @@
 <script lang="js">
 import Session        from '@/shared/services/session';
 import Records        from '@/shared/services/records';
-import AbilityService from '@/shared/services/ability_service';
 import AppConfig      from '@/shared/services/app_config';
 import EventBus from '@/shared/services/event_bus';
 import Flash from '@/shared/services/flash';
@@ -27,7 +26,7 @@ export default {
     if (this.isLoggedIn) {
       this.message.name = Session.user().name;
       this.message.email = Session.user().email;
-      this.message.userId = Session.user().id;
+      this.message.userId = Session.userId;
       this.message.subject = this.$route.query.subject
     }
   },
@@ -43,7 +42,7 @@ export default {
           if (this.isLoggedIn) {
             this.message.name = Session.user().name;
             this.message.email = Session.user().email;
-            this.message.userId = Session.user().id;
+            this.message.userId = Session.userId;
           }
           this.needMessage = false;
         });

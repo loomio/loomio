@@ -4,8 +4,8 @@ class Trial
 
   attribute :user_name,  :string
   attribute :user_email, :string
-  attribute :user_legal_accepted, :boolean
-  attribute :user_email_newsletter, :boolean
+  attribute :user_legal_accepted, :boolean, default: false
+  attribute :user_email_newsletter, :boolean, default: false
   attribute :current_user
 
   attribute :group_name, :string
@@ -36,8 +36,8 @@ class Trial
     @current_or_create_user ||= current_user.presence || User.create(
       email: user_email.strip,
       name: user_name.strip,
-      legal_accepted: user_legal_accepted,
-      email_newsletter: user_email_newsletter
+      legal_accepted: !!user_legal_accepted,
+      email_newsletter: !!user_email_newsletter
     )
   end
 

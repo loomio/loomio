@@ -1,6 +1,6 @@
 <script lang="js">
 import Records        from '@/shared/services/records';
-import AbilityService from '@/shared/services/ability_service';
+import GroupAbility from '@/shared/abilities/group_ability';
 import { slice, orderBy } from 'lodash-es';
 
 export default
@@ -8,16 +8,12 @@ export default
   props: {
     group: Object
   },
-  data() {
-    return {membershipRequests: []};
+  computed: {
+    membershipRequests() {
+      return this.group.pendingMembershipRequests();
+    }
   },
   created() {
-    this.watchRecords({
-      collections: ['membershipRequests'],
-      query: store => {
-        this.membershipRequests = this.group.pendingMembershipRequests();
-      }
-    });
     this.init();
   },
   methods: {
@@ -32,7 +28,7 @@ export default
     },
 
     canManageMembershipRequests() {
-      return AbilityService.canManageMembershipRequests(this.group);
+      return GroupAbility.canManageMembershipRequests(this.group);
     }
   }
 };

@@ -17,7 +17,7 @@ export default {
     return {
       loading: false,
       poll: null,
-      group: null,
+      group: Records.groups.nullModel(),
       topic: null
     }
   },
@@ -67,23 +67,26 @@ export default {
       });
     }
 
+    const templateKey = this.$route.query.template_key;
     if (groupId = parseInt(this.$route.query.group_id)) {
       this.loading = true;
-      Records.groups.findOrFetchById(groupId).then(group => {
+      Records.groups.findOrFetchById(groupId).then(async group => {
         this.group = group;
-        this.loading = false;
-
-        let templateKey;
-        if (templateKey = this.$route.query.template_key) {
-          Records.pollTemplates.fetch({params: {group_id: groupId}}).then(() => {
-            const template = Records.pollTemplates.find(templateKey);
-            if (template) {
-              this.poll = template.buildPoll();
-              this.poll.groupId = groupId;
-            }
-          });
+        if (templateKey) {
+          const template = await Records.pollTemplates.findOrFetchByKeyOrId(templateKey);
+          if (template) {
+            this.poll = template.buildPoll();
+            this.poll.groupId = groupId;
+          }
         }
-      });
+      }).catch(error => EventBus.$emit('pageError', error)).finally(() => { this.loading = false; });
+    } else if (templateKey) {
+      this.loading = true;
+      Records.pollTemplates.findOrFetchByKeyOrId(templateKey).then(template => {
+        if (template) {
+          this.poll = template.buildPoll();
+        }
+      }).catch(error => EventBus.$emit('pageError', error)).finally(() => { this.loading = false; });
     }
 
     if (this.$route.params.key) {
@@ -134,7 +137,7 @@ export default {
 v-main.poll-form-page
   loading(:until="!loading")
     v-container.max-width-800
-      v-breadcrumbs.py-4(v-if="group" color="primary" :items="breadcrumbs")
+      v-breadcrumbs.py-4(v-if="group.id" color="primary" :items="breadcrumbs")
         template(v-slot:divider)
           common-icon(name="mdi-chevron-right")
       v-card.poll-common-form-card(v-if="poll")

@@ -122,6 +122,8 @@ module GroupPrivacy
   end
 
   def validate_trial_group_cannot_be_public
+    return unless new_record? || will_save_change_to_is_visible_to_public?
+
     if !self.parent_id &&
        self.subscription &&
        self.subscription.plan == 'trial' &&

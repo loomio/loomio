@@ -17,7 +17,7 @@ Rails.application.routes.draw do
   get "/up", to: proc { [200, {}, ["ok"]] }, as: :rails_health_check
 
   admin_session_constraint = lambda do |request|
-    session_record = Session.includes(:user).find_by(id: request.cookie_jar.signed[:session_id])
+    session_record = Session.active.includes(:user).find_by(id: request.cookie_jar.signed[:session_id])
     user = session_record&.user
 
     user&.active? && user.is_admin?
@@ -27,15 +27,17 @@ Rails.application.routes.draw do
     mount MissionControl::Jobs::Engine => '/admin/jobs'
   end
 
+  mount CollabServer.server => '/collab_server'
+
   if !Rails.env.production?
     namespace :dev do
       dev_routes_for(:discussions)
       dev_routes_for(:polls)
-      dev_routes_for(:nightwatch)
+      dev_routes_for(:scenarios)
 
-      get '/', to: 'nightwatch#index'
-      get 'last_email', to: 'nightwatch#last_email'
-      dev_actions_for(:nightwatch).map { |action| get action, to: "nightwatch##{action}" }
+      get '/', to: 'scenarios#index'
+      get 'last_email', to: 'scenarios#last_email'
+      dev_actions_for(:scenarios).map { |action| get action, to: "scenarios##{action}" }
     end
   end
 
@@ -44,11 +46,16 @@ Rails.application.routes.draw do
   namespace :admin do
     root to: "dashboard#show"
 
+    resources :spam_rules, except: [ :destroy ] do
+      post :test_pattern, on: :collection, as: :check
+      patch :disable, on: :member
+      patch :restore, on: :member
+    end
+
     resources :groups, only: %i[index show edit update] do
       collection do
         get :import
         post :import_json
-        post :delete_spam
         post :add_admin
         post :remove_admin
         get :export_users
@@ -87,8 +94,6 @@ Rails.application.routes.draw do
   end
 
   namespace :api, defaults: {format: :json} do
-    post 'hocuspocus', to: 'hocuspocus#create'
-
     namespace :s1 do
       post 'webhook', to: 'webhook#create'
       post 'subscriptions/verify', to: 'subscriptions#verify'
@@ -192,6 +197,9 @@ Rails.application.routes.draw do
       end
 
       resources :groups, only: [:index, :show, :create, :update, :destroy] do
+        collection do
+          get :calendar
+        end
         member do
           get :calendar
           post :calendar_subscription
@@ -203,12 +211,16 @@ Rails.application.routes.draw do
           post :export
           post :export_csv
           post :export_html
+          post :onboarding
           post 'upload_photo/:kind', action: :upload_photo
           delete 'remove_photo/:kind', action: :remove_photo
         end
         collection do
           get :count_explore_results
           get :suggest_handle
+        end
+        resources :external_calendars, controller: 'group_external_calendars', only: [:index, :create, :update, :destroy] do
+          post :sync, on: :member
         end
       end
 
@@ -220,6 +232,7 @@ Rails.application.routes.draw do
           post :user_name
           post :join_group
           get :for_user
+          get :people
           get :autocomplete, action: :index
           get :my_memberships
           get :invitables
@@ -350,6 +363,7 @@ Rails.application.routes.draw do
         patch :lock, on: :member
         patch :unlock, on: :member
         patch :move, on: :member
+        get :move_access, on: :member
         patch :move_comments, on: :member
         delete :discard, on: :member
       end
@@ -487,6 +501,9 @@ Rails.application.routes.draw do
   end
 
   get '/robots'     => 'robots#show'
+  get '/sitemap' => 'sitemaps#index', as: :sitemap, constraints: { format: :xml }
+  get '/sitemap/groups' => 'sitemaps#groups', as: :sitemap_groups, constraints: { format: :xml }
+  get '/sitemap/topics/:page' => 'sitemaps#topics', as: :sitemap_topics, constraints: { format: :xml }
   get '/manifest'   => 'manifest#show', format: :json
   get '/start_group', to: redirect('/try')
 
@@ -498,8 +515,13 @@ Rails.application.routes.draw do
   get 'polls'                              => 'application#index', as: :polls
   get 'report'                             => 'application#index', as: :report
   get 'explore'                            => 'groups#index',      as: :explore, constraints: lambda { |_| ENV['FEATURES_EXPLORE_PUBLIC_GROUPS'] }
-  get 'profile/api_access'                 => 'api_access#show',   as: :profile_api_access
+  get 'profile/api_access'                 => redirect('/settings/api'), as: :profile_api_access
   get 'profile'                            => 'application#index', as: :profile
+  get 'settings/api'                       => 'api_access#show',   as: :settings_api
+  get 'settings/passkeys'                  => 'application#index', as: :settings_passkeys
+  get 'settings/profile'                   => 'application#index', as: :settings_profile
+  get 'settings/notifications'             => 'application#index', as: :settings_notifications
+  get 'settings'                           => 'application#index', as: :settings
   get 'contact'                            => 'application#index', as: :contact
   get 'email_preferences'                  => 'application#index', as: :email_preferences
   get 'apps/registered'                    => 'application#index'
@@ -520,6 +542,8 @@ Rails.application.routes.draw do
   get 'p/new(/:type)'                      => 'application#index', as: :new_poll
   get 'dashboard/direct_discussions'       => 'application#index', as: :direct_discussions
   get 'tasks'                              => 'application#index', as: :tasks
+  get 'bookmarks'                          => 'application#index', as: :bookmarks
+  get 'notifications'                      => 'application#index', as: :notifications
   get 'poll_templates/browse'              => 'application#index'
   get 'poll_templates/new'                 => 'application#index'
   get 'poll_templates/:id'                 => 'application#index'
@@ -541,6 +565,7 @@ Rails.application.routes.draw do
   get 'u/undefined'                        => redirect('404.html')
   get 'u/anonymous'                        => redirect('404.html')
   get 'u/:username/'                       => 'users#show',                  as: :user
+  get 'u/:username/:section'               => 'users#show',                  constraints: { section: /threads|polls|groups/ }
 
   get '/login_tokens/:token'               => 'login_tokens#show',           as: :login_token
   get '/invitations/:token'                => 'memberships#show',            as: :membership
@@ -589,4 +614,5 @@ Rails.application.routes.draw do
   mount LoomioSubs::Engine, at: "/" if Object.const_defined?('LoomioSubs')
 
   get ":id", to: 'groups#show', as: :group_handle
+  get ":id/:section", to: 'groups#show', constraints: { section: /polls|members|files|tasks|bookmarks|settings/ }
 end

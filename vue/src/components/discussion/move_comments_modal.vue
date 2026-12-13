@@ -1,7 +1,7 @@
 <script lang="js">
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
-import AbilityService from '@/shared/services/ability_service';
+import TopicAbility from '@/shared/abilities/topic_ability';
 import Flash   from '@/shared/services/flash';
 import EventBus          from '@/shared/services/event_bus';
 import { sortBy, debounce } from 'lodash-es';
@@ -34,7 +34,7 @@ export default {
       this.searchResults = Records.topics.collection.chain()
         .find({groupId: this.groupId, topicableType: 'Discussion', discardedAt: null})
         .where(t => {
-          if (t.id === this.topic.id || !AbilityService.canMoveTopicItems(t)) { return false; }
+          if (t.id === this.topic.id || !TopicAbility.canMoveComments(t)) { return false; }
           if (!frag) { return true; }
           const disc = t.discussion();
           return disc && disc.title.toLowerCase().includes(frag);
@@ -48,7 +48,7 @@ export default {
       const params = {
         group_id: this.groupId,
         topicable_type: 'Discussion',
-        exclude_types: 'reaction group',
+        exclude_types: 'group',
         per: 50
       };
       if (this.searchFragment) {
@@ -104,16 +104,16 @@ export default {
 
 </script>
 <template lang="pug">
-v-card(:title="$t('action_dock.move_items')")
+v-card.move-comments-modal(:title="$t('action_dock.move_items')")
   template(v-slot:append)
     dismiss-modal-button(aria-hidden='true')
   v-card-text
     v-select(v-model="groupId" :items="groups" item-title="fullName" item-value="id")
-    v-autocomplete(hide-no-data return-object v-model="selectedTopic" @update:search="newQuery" :items="searchResults" item-title="title" :placeholder="$t('discussion_fork_actions.search_placeholder')" :label="$t('discussion_fork_actions.move_to_existing_thread')" :loading="loading")
+    v-autocomplete.move-comments-modal__thread(hide-no-data return-object v-model="selectedTopic" @update:search="newQuery" :items="searchResults" item-title="title" :placeholder="$t('discussion_fork_actions.search_placeholder')" :label="$t('discussion_fork_actions.move_to_existing_thread')" :loading="loading")
   v-card-actions
     v-spacer
-    v-btn(color="primary" outlined @click="startNewThread()" :loading="loading")
+    v-btn.move-comments-modal__new-thread(color="primary" outlined @click="startNewThread()" :loading="loading")
       span(v-t="'discussion_fork_actions.start_new_thread'")
-    v-btn(color="primary" @click="submit()" :disabled="!selectedTopic" :loading="loading")
+    v-btn.move-comments-modal__submit(color="primary" @click="submit()" :disabled="!selectedTopic" :loading="loading")
       span(v-t="'common.action.save'")
 </template>

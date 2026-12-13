@@ -14,7 +14,8 @@ class NotificationService
   # the notification; each kind-specific router applies its recipient rules.
   def self.create!(kind:, subject:, actor:,
                    recipient_user_ids: [], recipient_chatbot_ids: [],
-                   recipient_audience: nil, recipient_message: nil, recipient_context: {})
+                   recipient_audience: nil, recipient_message: nil, recipient_context: {},
+                   skip_invitation_limit: false)
     raise ArgumentError, "subject must be persisted" unless subject&.persisted?
     raise ArgumentError, "kind is required" if kind.blank?
 
@@ -22,7 +23,7 @@ class NotificationService
       actor: actor,
       kind: kind,
       subject: subject,
-      recipient_audience: recipient_audience.presence,
+      recipient_audience: NotificationAudienceService.serialize(recipient_audience),
       recipient_user_ids: Array(recipient_user_ids).compact.map(&:to_i).uniq,
       recipient_chatbot_ids: Array(recipient_chatbot_ids).compact.map(&:to_i).uniq,
       recipient_message: recipient_message.presence,
@@ -31,11 +32,30 @@ class NotificationService
     router = NotificationDeliveryRouter.for(notification)
     locale = actor&.locale || I18n.default_locale
     notification.translation_values = router.translated_values(locale: locale)
-    notification.save!
+    if skip_invitation_limit
+      notification.save!
+    else
+      save_with_invitation_limit!(notification)
+    end
 
     RouteNotificationDeliveriesWorker.perform_later(notification.id)
     notification
   end
+
+  def self.save_with_invitation_limit!(notification)
+    unless notification.actor && UserInviter::INVITATION_KINDS.include?(notification.kind)
+      return notification.save!
+    end
+
+    Notification.transaction do
+      UserInviter.check_invitation_limit!(actor: notification.actor, user_ids: notification.recipient_user_ids)
+      recipient_ids = notification.recipient_user_ids
+      recipient_ids = [ notification.subject_model.user_id ] if notification.kind == 'membership_resent'
+      TrialInvitationLimit.reserve!(actor: notification.actor, user_ids: recipient_ids)
+      notification.save!
+    end
+  end
+  private_class_method :save_with_invitation_limit!
 
   def self.mark_as_read(itemable_type, itemable_id, actor_id)
     deliveries = NotificationDelivery

@@ -32,10 +32,12 @@ import {
   mdiBullhorn,
   mdiBullhornOutline,
   mdiCalendar,
+  mdiCardAccountDetailsOutline,
   mdiCallSplit,
   mdiCamera,
   mdiCancel,
   mdiCarConvertible,
+  mdiCellphone,
   mdiChartBar,
   mdiChatProcessing,
   mdiCheck,
@@ -156,6 +158,7 @@ import {
   mdiRocket,
   mdiSend,
   mdiSendOutline,
+  mdiShieldAccountOutline,
   mdiShieldStar,
   mdiStar,
   mdiStarFace,
@@ -177,6 +180,7 @@ import {
   mdiTimelinePlusOutline,
   mdiTimelineRemoveOutline,
   mdiTranslate,
+  mdiTune,
   mdiUnfoldLessHorizontal,
   mdiUnfoldMoreHorizontal,
   mdiVideo,
@@ -189,7 +193,8 @@ import {
   mdiBookmarkOutline,
   mdiBookmarkRemoveOutline,
   mdiCheckboxMarkedCircleOutline,
-  mdiForumOutline
+  mdiForumOutline,
+  mdiViewDashboardOutline
 } from '@mdi/js';
 
 const icons = {
@@ -217,10 +222,12 @@ const icons = {
   mdiBullhorn,
   mdiBullhornOutline,
   mdiCalendar,
+  mdiCardAccountDetailsOutline,
   mdiCallSplit,
   mdiCamera,
   mdiCancel,
   mdiCarConvertible,
+  mdiCellphone,
   mdiChartBar,
   mdiChatProcessing,
   mdiCheck,
@@ -343,6 +350,7 @@ const icons = {
   mdiRocket,
   mdiSend,
   mdiSendOutline,
+  mdiShieldAccountOutline,
   mdiShieldStar,
   mdiSlack,
   mdiSourceBranch,
@@ -366,6 +374,7 @@ const icons = {
   mdiTimelinePlusOutline,
   mdiTimelineRemoveOutline,
   mdiTranslate,
+  mdiTune,
   mdiUnfoldLessHorizontal,
   mdiUnfoldMoreHorizontal,
   mdiVideo,
@@ -379,6 +388,7 @@ const icons = {
   mdiBookmarkRemoveOutline,
   mdiCheckboxMarkedCircleOutline,
   mdiForumOutline,
+  mdiViewDashboardOutline,
   webex
 };
 

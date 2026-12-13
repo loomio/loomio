@@ -2,25 +2,32 @@ import Session       from '@/shared/services/session';
 import Records       from '@/shared/services/records';
 import Flash         from '@/shared/services/flash';
 import EventBus       from '@/shared/services/event_bus';
-import AbilityService from '@/shared/services/ability_service';
+import TranslationAbility from '@/shared/abilities/translation_ability';
+import MembershipAbility from '@/shared/abilities/membership_ability';
+import GroupAbility from '@/shared/abilities/group_ability';
+import DiscussionAbility from '@/shared/abilities/discussion_ability';
 import LmoUrlService  from '@/shared/services/lmo_url_service';
 import openModal      from '@/shared/helpers/open_modal';
 import AppConfig      from '@/shared/services/app_config';
 import SubscriptionService from '@/shared/services/subscription_service';
+import NativeBridge from '@/shared/services/native_bridge.mjs';
 import { I18n } from '@/i18n';
 
 export default new class GroupService {
   actions(group) {
     const membership = group.membershipFor(Session.user());
+    const deletionDays = group.isParent() ? AppConfig.groupDeletionDelayDays : AppConfig.subgroupDeletionDelayDays;
+    const title = deletionDays
+      ? (group.isParent() ? 'title' : 'subgroup_title')
+      : (group.isParent() ? 'discard_title' : 'discard_subgroup_title');
 
     return {
       email_group: {
-        name: 'common.value',
-        nameArgs: () => { return {value: group.handle+"@"+AppConfig.theme.reply_hostname} },
+        name: 'group_settings_panel.email_group_title',
         icon: 'mdi-email',
-        dock: 2,
+        menu: true,
         canPerform() {
-          return group.handle && AbilityService.canStartThread(group) && AppConfig.features.app.thread_from_mail;
+          return group.handle && DiscussionAbility.canCreate(group) && AppConfig.features.app.thread_from_mail;
         },
         perform() {
           EventBus.$emit('openModal', {
@@ -39,7 +46,7 @@ export default new class GroupService {
         icon: 'mdi-translate',
         dock: 3,
         canPerform() {
-          return AbilityService.canTranslate(group);
+          return TranslationAbility.canTranslate(group);
         },
         perform() {
           return Records.translations.addTo(group, Session.user().locale)
@@ -51,7 +58,7 @@ export default new class GroupService {
         icon: 'mdi-translate',
         dock: 3,
         canPerform() {
-          return AbilityService.canUntranslate(group);
+          return TranslationAbility.canUntranslate(group);
         },
         perform() {
           group.translationId = null;
@@ -63,7 +70,7 @@ export default new class GroupService {
         icon: 'mdi-cog',
         menu: true,
         canPerform() {
-          return AbilityService.canEditGroup(group);
+          return GroupAbility.canUpdate(group);
         },
         perform() {
           return openModal({
@@ -81,7 +88,7 @@ export default new class GroupService {
         icon: 'mdi-email',
         menu: true,
         canPerform() {
-          return AbilityService.canChangeGroupVolume(group);
+          return GroupAbility.canSetVolume(group);
         },
         perform() {
           return openModal({
@@ -107,7 +114,7 @@ export default new class GroupService {
         icon: 'mdi-tag-outline',
         name: 'loomio_tags.card_title',
         menu: true,
-        canPerform() { return AbilityService.canAdminister(group); },
+        canPerform() { return GroupAbility.canUpdate(group); },
         perform() {
           EventBus.$emit('openModal', {
             component: 'TagsSelect',
@@ -154,7 +161,7 @@ export default new class GroupService {
         icon: 'mdi-webhook',
         menu: true,
         canPerform() { return group.adminsInclude(Session.user()); },
-        href() { return '/profile/api_access'; }
+        href() { return '/settings/api'; }
       },
 
       export_data: {
@@ -182,7 +189,8 @@ export default new class GroupService {
           return window.location = SubscriptionService.managementUrl(group);
         },
         canPerform() {
-          return AppConfig.features.app.subscriptions &&
+          return !NativeBridge.isIOS() &&
+          AppConfig.features.app.subscriptions &&
           group.isParent() &&
           group.adminsInclude(Session.user());
         }
@@ -193,7 +201,7 @@ export default new class GroupService {
         icon: 'mdi-exit-to-app',
         menu: true,
         canPerform() {
-          return AbilityService.canRemoveMembership(membership);
+          return !!membership && MembershipAbility.canDestroy(membership);
         },
         perform() {
           let returnUrl = '/dashboard'
@@ -223,14 +231,18 @@ export default new class GroupService {
       },
 
       destroy_group: {
-        name: 'delete_group_modal.title',
+        name: `delete_group_modal.${title}`,
         icon: 'mdi-delete',
         menu: true,
         canPerform() {
-          return AbilityService.canDeleteGroup(group);
+          return GroupAbility.canDestroy(group);
         },
         perform() {
           const confirmText = group.handle || group.name.trim();
+          const body = group.isParent() ? 'parent_body' : 'body';
+          const helpText = deletionDays ? body : `discard_${body}`;
+          const confirmKey = deletionDays ? 'confirm' : 'discard_confirm';
+          const flashKey = deletionDays ? 'deletion_after_grace_period' : 'discard_success';
           let returnUrl = '/dashboard'
           if (membership.group().parentId) {
             returnUrl = LmoUrlService.group(membership.group().parent())
@@ -239,16 +251,16 @@ export default new class GroupService {
             component: 'ConfirmModal',
             props: {
               confirm: {
-                submit: group.destroy,
+                submit: () => group.destroy(),
                 text: {
-                  title:    (group.isParent() && 'delete_group_modal.title') || 'delete_group_modal.subgroup_title',
-                  helptext: (group.isParent() && 'delete_group_modal.parent_body') || 'delete_group_modal.body',
-                  raw_confirm_text_placeholder: I18n.global.t('delete_group_modal.confirm', {name: confirmText}),
+                  title:    `delete_group_modal.${title}`,
+                  helptext: `delete_group_modal.${helpText}`,
+                  raw_confirm_text_placeholder: I18n.global.t(`delete_group_modal.${confirmKey}`, {name: confirmText}),
                   confirm_text: confirmText,
-                  flash:    'delete_group_modal.deletion_after_grace_period',
-                  submit:   'delete_group_modal.title'
+                  flash:    `delete_group_modal.${flashKey}`,
+                  submit:   `delete_group_modal.${title}`
                 },
-                textArgs: {days: AppConfig.groupDeletionDelayDays},
+                textArgs: {days: deletionDays},
                 redirect:   returnUrl
               }
             }

@@ -12,7 +12,8 @@ class ApiAccessController < ApplicationController
 
     render Views::Profile::ApiAccess.new(
       api_key: current_user.api_key,
-      groups: groups
+      groups: groups,
+      base_url: request.base_url
     )
   end
 end

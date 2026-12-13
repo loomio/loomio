@@ -1,0 +1,28 @@
+site_title: Ajuda de Loomio
+menu: Menú
+open_navigation: Obre la navegació
+close_navigation: Tanca la navegació
+search: Cerca
+search_label: Cerca a l'ajuda de Loomio
+help_contents: Contingut de l'ajuda
+on_this_page: En aquesta pàgina
+page_navigation: Navegació entre pàgines
+previous: Anterior
+next: Següent
+image_alt: Ajuda i documentació de Loomio
+languages: Idiomes
+copy: Copia
+copy_label: Copia el codi al porta-retalls
+copied: Copiat
+copy_failed: No s'ha pogut copiar
+machine_translation_notice: "Aquesta pàgina s'ha traduït automàticament. Si alguna paraula és incorrecta o poc clara, escriu a %{email} i la corregirem."
+alerts:
+  note: Nota
+  tip: Consell
+  important: Important
+  warning: Avís
+  caution: Precaució
+sections:
+  User manual: Manual d'usuari
+  Guides: Guies
+  Customer information: Informació per a clients

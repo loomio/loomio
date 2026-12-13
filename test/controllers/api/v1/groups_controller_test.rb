@@ -71,7 +71,7 @@ class Api::V1::GroupsControllerTest < ActionController::TestCase
     assert_includes all_ids, @subgroup.id
   end
 
-  test "show returns public group without subscription details when logged out" do
+  test "show returns the complete subscription field set of a public group when logged out" do
     get :show, params: { id: @public_group.id }, format: :json
 
     assert_response :success
@@ -79,17 +79,31 @@ class Api::V1::GroupsControllerTest < ActionController::TestCase
     group_data = json['groups'].find { |group| group['id'] == @public_group.id }
 
     assert_not_nil group_data
-    assert_not group_data.key?('subscription')
+    assert_equal %w[allow_email_invitations allow_guests expires_at max_members max_subgroups max_threads members_count plan state trial_extended_at], group_data['subscription'].keys.sort
   end
 
-  test "show returns public group without subscription details to a logged in nonmember" do
+  test "show returns the complete subscription field set of a public group to a logged in nonmember" do
     sign_in @alien
 
     get :show, params: { id: @public_group.id }, format: :json
 
     assert_response :success
     group_data = JSON.parse(response.body)['groups'].find { |group| group['id'] == @public_group.id }
-    assert_not group_data.key?('subscription')
+    assert_equal %w[allow_email_invitations allow_guests expires_at max_members max_subgroups max_threads members_count plan state trial_extended_at], group_data['subscription'].keys.sort
+  end
+
+  test "reset_token rotates the shareable link token on a trial group" do
+    @group.update!(subscription: Subscription.create!(plan: 'trial', state: 'active'))
+    old_token = @group.token
+    sign_in users(:admin)
+
+    post :reset_token, params: { id: @group.id }, format: :json
+
+    assert_response :success
+    new_token = @group.reload.token
+    assert_not_equal old_token, new_token
+    group_data = JSON.parse(response.body)['groups'].find { |group| group['id'] == @group.id }
+    assert_equal new_token, group_data['token']
   end
 
   test "show returns subscription details to an organization member" do
@@ -112,8 +126,8 @@ class Api::V1::GroupsControllerTest < ActionController::TestCase
 
     assert_response :success
     group_data = JSON.parse(response.body)['groups'].find { |group| group['id'] == @public_group.id }
-    assert_equal false, group_data['enabled']
-    assert_equal false, group_data.dig('subscription', 'active')
+    assert_equal "on_hold", group_data.dig('subscription', 'state')
+    assert_not group_data.key?('enabled')
   end
 
   test "show returns parent subscription details to a subgroup member" do
@@ -403,6 +417,66 @@ class Api::V1::GroupsControllerTest < ActionController::TestCase
 
     assert_response :forbidden
     assert group.reload.kept?
+  end
+
+  test "group admin can save trial onboarding answers and preserves existing info" do
+    @group.update!(info: { "how_did_you_hear_about_loomio" => "Word of mouth" })
+    @group.add_admin!(@user)
+    sign_in @user
+
+    post :onboarding, params: {
+      id: @group.id,
+      pain_points: %w[too_many_meetings poor_decision_records unknown_pain decisions_get_stuck],
+      description: "Board decisions between monthly meetings",
+      trial_intent: "Approve the Q3 budget"
+    }
+
+    assert_response :success
+    @group.reload
+    assert_equal %w[too_many_meetings poor_decision_records], @group.info["pain_points"]
+    assert_equal "Approve the Q3 budget", @group.info["trial_intent"]
+    assert_equal "Word of mouth", @group.info["how_did_you_hear_about_loomio"]
+    assert @group.info["onboarding_completed_at"].present?
+    assert_equal "Board decisions between monthly meetings", @group.description
+    assert_equal "md", @group.description_format
+
+    json = JSON.parse(response.body)
+    assert_equal true, json["groups"][0]["onboarding_completed"]
+  end
+
+  test "group admin can skip onboarding without overwriting existing description" do
+    @group.update!(description: "Existing description")
+    @group.add_admin!(@user)
+    sign_in @user
+
+    post :onboarding, params: { id: @group.id }
+
+    assert_response :success
+    @group.reload
+    assert_equal "Existing description", @group.description
+    assert @group.info["onboarding_completed_at"].present?
+  end
+
+  test "non-admin member cannot submit group onboarding" do
+    @group.add_member!(@user)
+    sign_in @user
+
+    post :onboarding, params: { id: @group.id, trial_intent: "Unauthorized" }
+
+    assert_response :forbidden
+    assert_nil @group.reload.info["onboarding_completed_at"]
+  end
+
+  test "group admin can complete or skip onboarding on a legacy public trial group" do
+    @group.update_columns(is_visible_to_public: true)
+    @group.update!(subscription: Subscription.create!(plan: "trial", state: "active"))
+    @group.add_admin!(@user)
+    sign_in @user
+
+    post :onboarding, params: { id: @group.id }
+
+    assert_response :success
+    assert @group.reload.info["onboarding_completed_at"].present?
   end
 
 end

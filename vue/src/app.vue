@@ -2,7 +2,6 @@
 import AppConfig from '@/shared/services/app_config';
 import AuthModalMixin from '@/mixins/auth_modal';
 import EventBus from '@/shared/services/event_bus';
-import AbilityService from '@/shared/services/ability_service';
 import Session from '@/shared/services/session';
 import Flash from '@/shared/services/flash';
 import { compact, truncate } from 'lodash-es';
@@ -13,8 +12,9 @@ import { useTheme } from 'vuetify';
 
 import SidebarPanel from '@/components/sidebar/panel';
 import MobileNavigation from '@/components/common/mobile_navigation';
+import { prefetchNavigation } from '@/shared/services/navigation_data';
+import { normalizeThemePreference, resolveThemeName } from '@/shared/helpers/theme.mjs';
 
-const themeNameNormalized = (name) => ['dark', 'darkBlue'].includes(name) ? 'dark' : 'light';
 const themeColorsApply = (theme, name, overrides) => {
   const colors = theme.themes.value[name].colors;
 
@@ -61,24 +61,39 @@ export default {
     themeColorsApply(theme, 'light', AppConfig.theme.light);
     themeColorsApply(theme, 'dark', AppConfig.theme.dark);
 
-    if (Session.user().experiences.theme != null) {
-      theme.change(themeNameNormalized(Session.user().experiences['theme']));
-    } else {
-      const defaultTheme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? AppConfig.theme.default_dark_theme : AppConfig.theme.default_light_theme;
-      theme.change(themeNameNormalized(defaultTheme));
+    const mediaQuery = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+    const applyResolvedTheme = () => {
+      const pref = Session.user().experiences?.theme;
+      theme.change(resolveThemeName(pref, AppConfig.theme, Boolean(mediaQuery?.matches)));
+    };
+    applyResolvedTheme();
+
+    if (mediaQuery?.addEventListener) {
+      this._onOsThemeChange = () => {
+        if (normalizeThemePreference(Session.user().experiences?.theme) === 'system') {
+          applyResolvedTheme();
+        }
+      };
+      mediaQuery.addEventListener('change', this._onOsThemeChange);
+      this._osThemeMediaQuery = mediaQuery;
     }
   },
 
   mounted() {
     if (Session.isSignedIn()) { initLiveUpdate(); }
+    // Wait for the initial route before warming the other navigation views.
+    this.$router.isReady().then(() => prefetchNavigation(this.$route.path));
     EventBus.$on('currentComponent',     this.setCurrentComponent);
     EventBus.$on('openAuthModal',     () => this.openAuthModal());
     EventBus.$on('pageError', error => { return this.pageError = error; });
-    EventBus.$on('signedIn',          () => { this.pageError = null; initLiveUpdate(); });
+    EventBus.$on('signedIn',          () => { this.pageError = null; initLiveUpdate(); prefetchNavigation(this.$route.path); });
     Flash.fromServer(AppConfig.flash);
   },
 
   destroyed() {
+    if (this._osThemeMediaQuery && this._onOsThemeChange) {
+      this._osThemeMediaQuery.removeEventListener('change', this._onOsThemeChange);
+    }
     closeLiveUpdate();
   },
 
@@ -104,6 +119,8 @@ export default {
       if (this.$route.query.sign_in) { return true; }
       if ((AppConfig.pendingIdentity || {}).identity_type != null) { return true; }
       if (Session.isSignedIn()) { return false; }
+
+      if (this.$route.path === '/settings' || this.$route.path.startsWith('/settings/')) { return true; }
 
       switch (this.$route.path) {
         case '/email_preferences': return true;

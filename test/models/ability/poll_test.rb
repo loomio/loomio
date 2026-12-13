@@ -12,6 +12,18 @@ class Ability::PollTest < ActiveSupport::TestCase
     assert user.can?(:export, poll)
   end
 
+  test "visitors to public threads can export, as with thread markdown" do
+    topic = topics(:public_discussion_topic)
+    member = users(:user)
+    Membership.create!(user: member, group: topic.group, admin: true, accepted_at: Time.current)
+    poll = PollService.create(params: poll_params(topic_id: topic.id), actor: member)
+    visitor = users(:alien)
+
+    assert visitor.can?(:show, poll), "the visitor can see the public poll"
+    assert visitor.can?(:export, poll)
+    assert member.can?(:export, poll)
+  end
+
   # Poll without group
   test "poll without group as topic admin can vote and manage" do
     user = users(:user)
@@ -277,6 +289,33 @@ class Ability::PollTest < ActiveSupport::TestCase
     guest_poll = PollService.create(params: poll_params(topic: discussion.topic), actor: guest)
     assert_not guest.can?(:announce, discussion)
     assert_not guest.can?(:announce, guest_poll)
+  end
+
+  test "revoked guest poll author loses poll management rights" do
+    topic = topics(:discussion_topic)
+    guest = users(:guest_normal)
+    poll = PollService.create(params: poll_params(topic: topic), actor: guest)
+
+    assert guest.can?(:update, poll)
+    assert guest.can?(:close, poll)
+    assert guest.can?(:destroy, poll)
+    assert guest.can?(:add_voters, poll)
+    assert guest.can?(:announce, poll)
+    assert guest.can?(:remind, poll)
+
+    TopicReader.find_by!(user: guest, topic: topic).update!(revoked_at: Time.current)
+
+    assert_not guest.can?(:update, poll)
+    assert_not guest.can?(:close, poll)
+    assert_not guest.can?(:destroy, poll)
+    assert_not guest.can?(:add_voters, poll)
+    assert_not guest.can?(:announce, poll)
+    assert_not guest.can?(:remind, poll)
+
+    PollService.close(poll: poll, actor: users(:admin))
+    poll.reload
+    assert_not guest.can?(:reopen, poll)
+    assert_not guest.can?(:create, Outcome.new(poll: poll, author: guest))
   end
 
   # Unrelated to group

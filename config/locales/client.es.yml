@@ -7,7 +7,6 @@ es:
     ios_install_description: En Safari, abre Compartir y selecciona Añadir a pantalla de inicio
   start_trial:
     title: Iniciar una prueba gratuita de Loomio
-    intro: Gracias por tu interés en Loomio. Estamos encantados de ofrecerte una prueba gratuita de %{day} días para que puedas ver si Loomio es una buena opción para tu organización.
     lets_get_started: "¡Empecemos!"
     your_name: Tu nombre
     your_email: Tu correo electrónico
@@ -26,6 +25,7 @@ es:
     please_accept_the_terms: Acepta los términos
     how_did_you_hear_about_loomio: "¿Cómo te enteraste de Loomio?"
     newsletter_intro: "¿Quieres saber sobre nuevas funciones, entrevistas con clientes, estudios de casos y anuncios del equipo de Loomio?"
+    intro: 'Esta parte es fácil: completa este formulario para iniciar tu prueba gratuita'
   tasks:
     tasks: Tareas
     your_tasks: Tus tareas
@@ -43,6 +43,19 @@ es:
     task_updated_not_done: "¡Tarea señalada como no hecha!"
     no_tasks_assigned: No hay tareas asignadas a ti
     task_placeholder: Introduce una tarea y {'@'}menciona a alguien para asignarla
+    status_todo: Por hacer
+    status_done: Hechas
+    due_any: Cualquier fecha de vencimiento
+    due_overdue: Vencidas
+    due_next_7_days: Próximos 7 días
+    due_later: Más adelante
+    due_none: Sin fecha de vencimiento
+    assigned_anyone: Cualquiera
+    assigned_me: Asignadas a mí
+    search_members: Busca miembros
+    search_tasks: Busca tareas
+    no_open_tasks: No tienes tareas pendientes.
+    no_matching_tasks: Ninguna tarea coincide con tus filtros.
   templates:
     template_gallery: Galería de plantillas
     title_template: "%{title} Plantilla"
@@ -451,6 +464,8 @@ es:
     title_label: Título
     hint: 'Indicio para la próxima vez: Intenta resaltar algo de texto antes de clicar "Pin".'
   change_volume_form:
+    mobile_channel: "Móvil"
+    email_and_mobile_channel: "Correo y móvil"
     context_title:
       thread: Configuración de notificaciones de subprocesos
       group: Configuración de notificaciones de grupo
@@ -616,6 +631,11 @@ es:
   thread_nav:
     participants: Participantes
   sidebar:
+    getting_started: "Primeros pasos"
+    get_mobile_app: "Obtén la aplicación móvil"
+    get_mobile_app_subtitle: "Usa Loomio en tu teléfono o tableta"
+    add_profile_picture: "Añade una foto de perfil"
+    add_profile_picture_subtitle: "Ayuda a las personas a reconocerte"
     my_groups: Mis grupos
     other_groups: Otros grupos
     all_groups: Todos los grupos
@@ -649,6 +669,7 @@ es:
     direct_discussions: Discusiones directas
     unread_discussions: Discusiones no leídas
     unread_threads_count: Hilos no leídos (%{count})
+    votes_count: 1 voto | {count} votos
   strand_nav:
     newest: El más nuevo
     oldest: El más viejo
@@ -746,6 +767,7 @@ es:
     dark_blue: Azul oscuro
     whats_new: Qué hay de nuevo
     mobile_app_settings: Configuración móvil
+    os: SO
   membership_card:
     group_members: Integrantes del grupo
     poll_members: "%{pollType} integrantes"
@@ -1170,6 +1192,7 @@ es:
     download_markdown: Descargar Markdown
     markdown: Markdown
     vote_before_export: Vota antes de exportar. Este hilo contiene una encuesta cuyos resultados permanecen ocultos hasta que votes.
+    lock_thread_disabled_open_polls: Cierra las encuestas abiertas antes de bloquear este hilo
   formatting:
     formatting_tools: Herramientas formateo de texto
     colors: Colores
@@ -1295,6 +1318,12 @@ es:
     success: 'Se ha archivado este grupo y se ha programado eliminarlo permanentemente en 2 semanas. '
     scheduled_for_deletion: Este grupo será eliminado permanentemente en 2 semanas.
     deletion_after_grace_period: Este grupo no está disponible y se eliminará permanentemente después de %{days} días
+    discard_title: Retirar grupo
+    discard_subgroup_title: Retirar subgrupo
+    discard_parent_body: Este grupo y sus subgrupos dejarán de mostrarse de inmediato y se cancelará su suscripción a Loomio. Los datos del grupo no se eliminan de forma permanente automáticamente y pueden ser restaurados por un administrador del sitio.
+    discard_body: Este subgrupo dejará de mostrarse de inmediato. Los datos del subgrupo no se eliminan de forma permanente automáticamente y pueden ser restaurados por un administrador del sitio.
+    discard_confirm: Escribe '%{name}' para confirmar
+    discard_success: Grupo retirado. Sus datos no se eliminan de forma permanente automáticamente y pueden ser restaurados por un administrador del sitio
   group_page:
     stats: Estadísticas de grupo
     threads: Hilos
@@ -1591,6 +1620,15 @@ es:
     reset_the_link: Restablecer el enlace
     email_addresses_placeholder: p. ej. helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Formulario de invitación
+    invite_link: Enlace de invitación
+    shareable_invitation_message_label: Mensaje para copiar en un correo o chat
+    members_used: "%{used} de %{max} miembros"
+    shareable_invitation_message: |-
+      He creado %{groupName} en %{site_name} para que podamos debatir y tomar decisiones juntos. Únete con este enlace:
+      %{link}
+    trial_shareable_link_note: Copia el enlace de invitación y envíalo por correo o chat para invitar a personas a tu grupo. Cuando se unan, podrás enviarles notificaciones por correo y al móvil directamente desde Loomio. <a href="%{upgradeUrl}">Mejora tu plan</a> para enviar invitaciones por correo.
+    include_intro_message: Incluir mensaje de presentación
+    trial_shareable_invitation_message: 'He iniciado una prueba de 7 días de %{site_name} para ver si nos ayuda a tomar decisiones en %{groupName}. Haz clic en este enlace para unirte y probarlo: %{link}'
   memberships_page:
     members: Integrantes
     name_label: Nombre
@@ -1641,6 +1679,19 @@ es:
     message_user: Mensaje %{name}
     recent_activity: Actividad reciente
     no_recent_activity: No hay actividad reciente
+    activity: Actividad
+    activity_count: Sin actividad reciente | 1 elemento reciente | %{count} elementos recientes
+    direct_threads: Hilos directos
+    direct_threads_subtitle: Hilos privados
+    threads_subtitle: Discusiones & hilos directos
+    threads_count: Sin hilos | 1 hilo | %{count} hilos
+    no_threads: No hay hilos para mostrar.
+    no_matching_threads: Ningún hilo coincide con estos filtros.
+    no_direct_threads_with_user: Aún no hay hilos directos con %{name}.
+    polls_subtitle: Encuestas & propuestas
+    polls_count: Sin encuestas | 1 encuesta | %{count} encuestas
+    groups_count: Sin grupos | 1 grupo | %{count} grupos
+    no_groups: No hay grupos para mostrar.
   contact_request_form:
     modal_title: 'Correo electrónico: %{name}'
     message_placeholder: Comparte una breve introducción personal y di porqué te quieres contactar.
@@ -2043,6 +2094,11 @@ es:
     name_gte_weighted_votes_cast: "%{name} necesita al menos el %{percent}% de los votos ponderados emitidos"
     name_lte_weighted_votes_cast: "%{name} no debe superar el %{percent}% de los votos ponderados emitidos"
   poll_common:
+    write_your_response: Escribe tu respuesta
+    rank_at_least_one_candidate: Ordena al menos un candidato
+    check_scores: Revisa las puntuaciones
+    check_allocation: Revisa el reparto de puntos
+    reduce_allocation_by_points: Reduce el reparto en %{count} punto | Reduce el reparto en %{count} puntos
     superseded: Reemplazado
     outdated: Anticuado
     need_help_with_templates: "¿Necesitas ayuda para crear tus propias plantillas de proceso?"
@@ -2195,6 +2251,7 @@ es:
     unlocked: Desbloqueado
     no_threads_found_that_match_your_query_or_filters: No se encontraron hilos que coincidan con su consulta o filtros.
     no_threads_found_that_match_your_filters: No se encontraron hilos que coincidan con sus filtros.
+    new_thread: Nuevo hilo
   members_panel:
     bot: Bot
     no_results: No se han encontrado miembros
@@ -2739,15 +2796,20 @@ es:
       party: Partido político
       coop: Cooperativa
       union: Unión
-      board: Junta o comité
       nonprofit: Sin fines de lucro o ONG
-      membership: organización de membresía
       professional: Empresa de servicios profesionales
-      self_managing: Organización autogestionaria
       community: Comunidad
       government: Gobierno/Gobierno local
       other: Otro
-      cohousing: Co-living y co-vivienda
+      board: Juntas y comités
+      membership: Organizaciones de miembros
+      self_managing: Equipos y cooperativas autogestionados
+      cohousing: Comunidades de vivienda
+    category_descriptions:
+      board: Juntas, consejos y grupos de trabajo de entidades sin fines de lucro, empresas o comunidades
+      membership: Asociaciones, clubes, sindicatos, partidos políticos y movimientos
+      self_managing: Cooperativas de trabajo, colectivos y equipos que deciden por consulta, consentimiento o voto
+      cohousing: Viviendas colaborativas, ecoaldeas, cooperativas de vivienda, condominios y asociaciones de propietarios
   report:
     start_on: Comienza en
     end_on: Finalizará el
@@ -3106,6 +3168,10 @@ es:
   delete_discussion_form:
     discussion_deleted: Discusión eliminada
     body: "¿Estás seguro de que quieres eliminar este hilo?"
+    body_with_deletion: Este hilo dejará de mostrarse de inmediato y se eliminará de forma permanente después de %{days} días.
+    body_reversible: Este hilo dejará de mostrarse de inmediato. Sus datos no se eliminan de forma permanente automáticamente y pueden ser restaurados por un administrador del sitio.
+    deleted_after_grace_period: Hilo retirado. Se eliminará de forma permanente después de %{days} días
+    removed: Hilo retirado. Sus datos no se eliminan de forma permanente automáticamente y pueden ser restaurados por un administrador del sitio
   move_discussion_form:
     title: Mover la discusión a otro grupo
     body: Grupo de destino
@@ -3118,6 +3184,10 @@ es:
     direct_thread: Hilo directo
     direct_thread_hint: Todos los participantes conservarán el acceso. Tú y la persona que creó el hilo serán sus administradores.
     direct_thread_anonymous_poll: Los hilos que contienen encuestas anónimas no se pueden convertir en hilos directos porque esto podría revelar quién votó.
+    members_losing_access: 'Personas que perderían el permiso para participar: %{count}'
+    keep_members_as_guests: Mantener a estas personas como invitadas de este hilo
+    access_preview_error: No se pudo comprobar quién perdería el permiso para participar
+    guest_access_unavailable: No se puede dar acceso a invitados al mover este hilo
   auth:
     oauth_cancelled: Se canceló el inicio de sesión
     switching_accounts: Cambiando de cuenta. Inicia sesión con los datos de tu nueva cuenta.
@@ -3284,3 +3354,130 @@ es:
     bounced: Rebote notificado
     complained: Queja por spam notificada
     skipped: Correo no enviado
+  group_cards:
+    admins_count: 1 admin | {count} admins
+    members_count: 1 miembro | {count} miembros
+    delegates_count: 1 delegado | {count} delegados
+    polls_count: 1 encuesta | {count} encuestas
+    proposals_count: 1 propuesta | {count} propuestas
+    needs_your_vote: 1 necesita tu voto | {count} necesitan tu voto
+    no_open_polls: No hay encuestas abiertas
+    browse_files: Ver archivos
+    invite_get_started: Haz clic aquí para empezar
+    threads: Hilos
+    threads_count: 1 hilo | {count} hilos
+    view_threads: Ver hilos
+    no_threads: No hay hilos
+    this_group_only: Solo este grupo
+    my_subgroups: Mis subgrupos
+    all_subgroups: Todos los subgrupos
+    filter_tags: Filtra etiquetas
+    filter_groups: Filtra grupos
+    filter_subgroups: Filtra subgrupos
+    filter_qualifier_unread: sin leer
+    filter_qualifier_direct: directos
+    filter_qualifier_locked: bloqueados
+    filter_qualifier_unlocked: desbloqueados
+    no_filtered_threads: No hay hilos {filters}
+    no_filtered_threads_with_tag: 'No hay hilos {filters} con la etiqueta: {tag}'
+    no_threads_with_tag: 'No hay hilos con la etiqueta: {tag}'
+    recent_count: "{count} recientes"
+    need_vote_count: 1 necesita voto | {count} necesitan voto
+    open_count: "{count} abiertas"
+    files_count: 1 archivo | {count} archivos
+  onboarding_card:
+    verified_badge: Verificado
+    view_plans: Ver planes
+    upgrade_now: Mejora tu plan ahora
+    extend_trial_title: Desbloquea 30 días extra y una llamada de formación gratis
+    trial_verified: Hemos revisado tu grupo y estamos aquí para ayudar. Ya puedes enviar invitaciones por correo — sigue adelante para desbloquear 30 días extra, funciones Pro y una llamada de formación gratis con nuestro equipo.
+    trial_extended_title: 30 días extra y una llamada de formación gratis desbloqueados
+    book_training_call: Reserva una llamada de formación
+    extend_trial_initial: Desbloquea 30 días extra y una llamada de formación gratis con alguien del equipo de Loomio cuando {count} personas más se unan al grupo.
+    extend_trial_remaining: Desbloquea 30 días extra y una llamada de formación gratis con alguien del equipo de Loomio cuando 1 persona más se una al grupo. | Desbloquea 30 días extra y una llamada de formación gratis con alguien del equipo de Loomio cuando {count} personas más se unan al grupo.
+    trial_extended_description: Tu periodo de prueba se ha ampliado 30 días.
+    trial_approved: 'Prueba aprobada: ya puedes {link}'
+    invite_people_via_email: invitar a personas por correo
+  dashboard_cards:
+    all_groups: Todos los grupos
+    unread_count: "{count} sin leer"
+    direct: Directos
+    direct_count: "{count} directos"
+    people: Personas
+    recently_online: En línea recientemente
+    recently_online_count: "{count} en línea recientemente"
+    your_tasks: Tus tareas
+    tasks_todo_count: "{count} por hacer"
+    bookmarks_saved_count: "{count} guardados"
+    search_people: Busca personas
+    direct_thread: Hilo directo
+    view_profile: Ver perfil
+    no_people_found: No se encontraron personas
+  group_settings_panel:
+    subtitle: Opciones del grupo
+    group_administration: Administración del grupo
+    your_membership: Tu membresía
+    integrations_and_data: Integraciones y datos
+    leave_or_delete: Salir o eliminar
+    edit_group_description: Actualiza el nombre, la descripción, el logo, la foto de portada, la privacidad y los permisos de los miembros del grupo.
+    edit_tags_description: Crea, renombra, combina y asigna colores a las etiquetas para organizar hilos y encuestas.
+    manage_subscription_description: Consulta tu plan, los datos de facturación y los límites de miembros.
+    change_volume_description: Elige con qué frecuencia recibes notificaciones por correo y push de este grupo.
+    email_group_description: Inicia un hilo en este grupo enviando un correo a esta dirección.
+    group_stats_description: Consulta la actividad de los miembros y la participación en hilos y votaciones a lo largo del tiempo.
+    become_coordinator_description: Obtén permisos de admin del grupo.
+    chatbots_description: Conecta Slack, Mattermost, Discord u otras herramientas de chat para publicar novedades del grupo.
+    api_docs_description: Configura el acceso a la API y los webhooks para integrar Loomio con tus herramientas.
+    export_data_description: Descarga una copia de los hilos, encuestas, comentarios y miembros de este grupo.
+    leave_group_description: Sal de este grupo y deja de recibir notificaciones.
+    destroy_group_description: Programa la eliminación permanente de este grupo y su contenido.
+    email_group_title: Envía un correo para iniciar un hilo
+  pagination:
+    page_of: Página {page} de {total}
+    previous_page: Página anterior
+    next_page: Página siguiente
+    sort_by: Ordenar por
+    per_page: Por página
+    jump_to_page: Ir a la página
+    sort:
+      recent_activity: Actividad reciente
+      newest: Más recientes
+      oldest: Más antiguos
+      closing_soon: Cierran pronto
+      name: Nombre
+      last_seen: Última conexión
+  onboarding_prompt:
+    title: Cuéntanos un poco sobre tu grupo
+    subtitle: Nos ayuda a adaptar los consejos y el apoyo durante tu prueba
+    pain_points_label: "¿Qué os está dificultando avanzar ahora?"
+    pain_points_hint: Elige hasta 2
+    description_label: "¿Para qué es este grupo?"
+    description_hint: Lo verán las personas que invites
+    trial_intent_label: "¿Qué discusión o decisión tienes en mente ahora?"
+    trial_intent_placeholder: Opcional
+    skip: Omitir
+    save: Guardar
+    saved: Guardado
+    pains:
+      too_many_meetings: Reuniones que se alargan / demasiadas reuniones
+      confusing_email_or_chat: Hilos de correo o chats desordenados
+      decisions_get_stuck: Las decisiones se atascan
+      not_everyone_can_participate: Cuesta que todo el mundo participe
+      poor_decision_records: Las decisiones y sus motivos no quedan claros por escrito
+      few_voices_dominate: Unas pocas voces dominan
+      unclear_who_decides: No está claro quién decide
+      voting_without_discussion: Se vota sin suficiente discusión
+  user_settings_page:
+    profile_and_preferences: Perfil y preferencias
+    security_and_accounts: Seguridad y cuentas
+    deactivate_or_delete: Desactivar o eliminar
+    edit_profile_description: Actualiza tu nombre, correo, foto de perfil, zona horaria e idioma.
+    notification_preferences_description: Elige cómo y cuándo recibes notificaciones por correo y push.
+    mobile_settings_description: Gestiona los ajustes de notificaciones y del dispositivo para la app móvil.
+    theme_description: Elige el modo claro, oscuro o el ajuste de tu dispositivo.
+    change_password_description: Actualiza tu contraseña de acceso.
+    passkeys_description: Inicia sesión de forma rápida y segura con una clave de acceso en tu dispositivo.
+    api_access: Acceso a la API
+    api_access_description: Consulta tu clave de API de usuario y los ID de grupo para conectar agentes y otras herramientas.
+    merge_accounts_description: Fusiona otra cuenta de Loomio con esta.
+    sign_out_description: Cierra sesión en Loomio en este dispositivo.

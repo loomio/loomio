@@ -79,7 +79,7 @@ export default {
     },
 
     stanceChoices() {
-      if ((this.model.constructor.singular === "stance") && this.version.objectChanges['option_scores']) {
+      if ((this.model.constructor.singular === "stance") && this.version.objectChanges?.['option_scores']) {
         const was = this.version.objectChanges['option_scores'][0];
         const now = this.version.objectChanges['option_scores'][1];
         const wasChoices = map(was, (score, pollOptionId) => {

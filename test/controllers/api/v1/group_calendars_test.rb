@@ -51,9 +51,53 @@ class Api::V1::GroupCalendarsTest < ActionController::TestCase
     end
   end
 
-  test 'calendar date ranges are bounded and malformed dates are rejected' do
+  test 'calendar date ranges support full year views and reject oversized or malformed ranges' do
     sign_in users(:member_normal)
-    assert_raises(ActionController::BadRequest) { get :calendar, params: @range.merge(end: 1.year.from_now.to_date.iso8601) }
+    get :calendar, params: @range.merge(start: '2026-01-01', end: '2027-01-01')
+    assert_response :success
+    assert_raises(ActionController::BadRequest) { get :calendar, params: @range.merge(end: 400.days.from_now.to_date.iso8601) }
     assert_raises(ActionController::BadRequest) { get :calendar, params: @range.merge(start: 'invalid') }
+  end
+
+  test 'dashboard calendar returns events across the signed-in member groups with group names' do
+    sign_in users(:member_normal)
+    get :calendar, params: @range.except(:id)
+    assert_response :success
+    entries = JSON.parse(response.body).fetch('entries')
+    event = entries.find { |entry| entry['id'] == @poll.calendar_uid }
+    assert event
+    assert_equal @group.name, event['group_name']
+  end
+
+  test 'dashboard calendar excludes unrelated groups and rejects signed-out requests' do
+    sign_in users(:alien_loud)
+    get :calendar, params: @range.except(:id)
+    assert_response :success
+    entries = JSON.parse(response.body).fetch('entries')
+    assert_not_includes entries.map { |entry| entry['id'] }, @poll.calendar_uid
+
+    sign_out users(:alien_loud)
+    get :calendar, params: @range.except(:id)
+    assert_includes [401, 403], response.status
+  end
+
+  test 'disabling group calendar blocks group calendar access, feed subscriptions, and dashboard entries' do
+    subscription = CalendarSubscription.create!(membership: memberships(:member_normal_membership))
+    assert subscription.available?
+
+    @group.update!(calendar_enabled: false)
+    assert_not subscription.reload.available?
+
+    sign_in users(:member_normal)
+    get :calendar, params: @range
+    assert_response :forbidden
+
+    post :calendar_subscription, params: { id: @group.id }
+    assert_response :forbidden
+
+    get :calendar, params: @range.except(:id)
+    assert_response :success
+    entries = JSON.parse(response.body).fetch('entries')
+    assert_not_includes entries.map { |entry| entry['id'] }, @poll.calendar_uid
   end
 end

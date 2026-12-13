@@ -3,7 +3,6 @@ import { ref, computed, watch, onMounted, onBeforeUnmount, toRef } from 'vue';
 import { useDisplay } from 'vuetify';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
-import AppConfig from '@/shared/services/app_config';
 import FilesList from './files_list.vue';
 import EventBus from '@/shared/services/event_bus';
 import { I18n } from '@/i18n';
@@ -56,10 +55,11 @@ const props = defineProps({
   autofocus: Boolean
 });
 
-const emit = defineEmits(['is-uploading']);
+const emit = defineEmits(['is-uploading', 'draft-text']);
 
 // Refs
-const loading = ref(true);
+// Whether the collaboration server holds this browser's copy of the document.
+const serverSynced = ref(false);
 const socket = ref(null);
 const count = ref(0);
 const editor = ref(null);
@@ -325,15 +325,17 @@ onMounted(() => {
   const extensions = contentExtensions({ attachFile, attachImageFile, mentionOptions, canAttachFiles: () => canAttachFiles.value });
   seedHtml = props.model[props.field] || '';
   const seed = collabSeed(seedHtml, extensions);
-  const docname = [props.model.collabKey(props.field, (Session.user().id || AppConfig.channel_token)), seed.hash].join('-');
+  const docname = [props.model.collabKey(props.field, Session.userId), seed.hash].join('-');
   ydoc = new Y.Doc();
   Y.applyUpdate(ydoc, seed.update);
 
   hocusProvider = new HocuspocusProvider({
-    url: AppConfig.theme.hocuspocus_url,
+    // Served by Rails (lib/collab_server), which identifies the user by session cookie.
+    url: `${window.location.protocol === 'https:' ? 'wss' : 'ws'}://${window.location.host}/collab_server`,
     name: docname,
     document: ydoc,
-    token: (Session.user().id || 0) + "," + AppConfig.channel_token,
+    onSynced: () => { serverSynced.value = true; },
+    onClose: () => { serverSynced.value = false; },
   });
 
   localProvider = new IndexeddbPersistence(docname, ydoc);
@@ -396,6 +398,7 @@ onMounted(() => {
     onUpdate: ({ editor: instance }) => {
       if (props.maxLength) { checkLength(); }
       updateMentionState(instance);
+      emit('draft-text', instance.getText({blockSeparator: ''}));
     },
     onFocus: () => {
       focused.value = true;
@@ -406,6 +409,7 @@ onMounted(() => {
     onCreate: ({ editor: instance }) => {
       if (props.maxLength) { checkLength(); }
       updateMentionState(instance);
+      emit('draft-text', instance.getText({blockSeparator: ''}));
       if (props.model.isNew() && (charCount() > 0) && props.autofocus) {
         editor.value.commands.focus('end');
       }
@@ -453,7 +457,7 @@ defineExpose({
 </script>
 
 <template lang="pug">
-div.mb-2
+div.mb-2.collab-editor(:class="{'collab-editor--server-synced': serverSynced}")
   .v-input--density-default.editor(v-if="editor")
     .v-input__control
       v-field(
@@ -610,10 +614,10 @@ div.mb-2
   files-list(:files="files", v-on:removeFile="removeFile")
 
   form(style="display: block" @change="fileSelected")
-    input.d-none(ref="filesField" type="file" name="files" multiple=true)
+    input.collab-editor__files-input.d-none(ref="filesField" type="file" name="files" multiple=true)
 
   form(style="display: block", @change="imageSelected")
-    input.d-none(ref="imagesField", type="file", name="files", multiple=true)
+    input.collab-editor__images-input.d-none(ref="imagesField", type="file", name="files", multiple=true)
 </template>
 <style>
 @charset "UTF-8";

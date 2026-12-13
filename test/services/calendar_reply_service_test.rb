@@ -55,6 +55,48 @@ class CalendarReplyServiceTest < ActiveSupport::TestCase
     assert_equal 'agree', @poll.stances.latest.find_by!(participant: @invitation.user).stance_choices.sole.poll_option.icon
   end
 
+  test 'authenticated Apple, Yahoo, and Zoho calendar relays can confirm the invited attendee' do
+    [
+      ['noreply@email.apple.com', 'mx.loomio.test; dkim=pass header.d=email.apple.com', 'agree'],
+      ['noreply@email.apple.com', 'mx.loomio.test; dkim=pass header.d=apple.com', 'abstain'],
+      ['calendar-notification@yahoo.com', 'mx.loomio.test; dkim=pass header.d=yahoo.com', 'disagree'],
+      ['noreply@zohocalendar.com', 'mx.loomio.test; dkim=pass header.d=zoho.com', 'agree']
+    ].each do |sender, authentication, expected_icon|
+      travel 1.second
+      status = EventCalendarService::PARTSTAT_BY_ICON.fetch(expected_icon)
+      reply = calendar_reply(@invitation, sender: sender, authentication: authentication, status: status)
+      assert_equal :delivered, InboundEmailService.process(reply), "#{sender} (#{authentication})"
+      assert_equal expected_icon, @poll.stances.latest.find_by!(participant: @invitation.user).stance_choices.sole.poll_option.icon
+    end
+  end
+
+  test 'changing a user email rotates calendar invitation tokens and allows replies from the new address' do
+    old_invitation = @invitation.dup
+    old_reply = calendar_reply(@invitation)
+    old_token = @invitation.token
+    old_email = @invitation.user.email
+
+    @invitation.user.update!(email: 'new-address@example.com')
+    @invitation.reload
+    assert_not_equal old_token, @invitation.token
+    assert_equal 'new-address@example.com', @invitation.email
+    assert_nil @invitation.delivered_sequence
+    assert_equal :bounced, InboundEmailService.process(old_reply)
+
+    # Delivering an update to the new address re-enables replies from the new mailbox only.
+    EventMailer.invitation(@invitation.id).deliver_now
+    @invitation.reload
+    assert_equal @poll.calendar_sequence, @invitation.delivered_sequence
+    assert_equal :delivered, InboundEmailService.process(calendar_reply(@invitation))
+    assert_equal 'agree', @poll.stances.latest.find_by!(participant: @invitation.user).stance_choices.sole.poll_option.icon
+
+    # Even if the user switches back to their old email, the original token stays invalid.
+    @invitation.user.update!(email: old_email)
+    travel 1.second
+    assert_equal :bounced, InboundEmailService.process(calendar_reply(old_invitation, status: 'DECLINED'))
+    assert_equal 'agree', @poll.stances.latest.find_by!(participant: @invitation.user).stance_choices.sole.poll_option.icon
+  end
+
   test 'provider-looking senders cannot bypass the signature or attendee binding' do
     [
       {sender: 'calendar-notification@google.com', authentication: 'mx.test; dmarc=pass header.from=google.com'},

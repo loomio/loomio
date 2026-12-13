@@ -7,7 +7,6 @@ fi:
     ios_install_description: Avaa Safarissa Jaa ja valitse Lisää Koti-valikkoon
   start_trial:
     title: Aloita ilmainen Loomio-kokeilu
-    intro: Kiitos mielenkiinnostasi Loomiota kohtaan. Meillä on ilo tarjota sinulle %{day} päivän ilmainen kokeilu, jotta voit nähdä, sopiiko Loomio organisaatiollesi.
     lets_get_started: Aloitetaan!
     your_name: Sinun nimesi
     your_email: Sähköpostisi
@@ -26,6 +25,7 @@ fi:
     please_accept_the_terms: Hyväksy ehdot
     how_did_you_hear_about_loomio: Mistä kuulit Loomiosta?
     newsletter_intro: Haluatko kuulla Loomio-tiimin uusista ominaisuuksista, asiakashaastatteluista, tapaustutkimuksista ja tiedotteista?
+    intro: Tämä on helppoa — täytä lomake ja aloita ilmainen kokeilu
   tasks:
     tasks: Tehtävät
     your_tasks: Sinun tehtäväsi
@@ -43,6 +43,19 @@ fi:
     task_updated_not_done: Tehtävä merkitty tekemättä
     no_tasks_assigned: Sinulle ei ole määrätty tehtäviä
     task_placeholder: Syötä tehtävä ja {'@'}mainitse joku, jolle haluat sen antaa
+    status_todo: Tekemättä
+    status_done: Tehty
+    due_any: Mikä tahansa eräpäivä
+    due_overdue: Myöhässä
+    due_next_7_days: Seuraavat 7 päivää
+    due_later: Myöhemmin
+    due_none: Ei eräpäivää
+    assigned_anyone: Kuka tahansa
+    assigned_me: Minulle osoitetut
+    search_members: Etsi jäseniä
+    search_tasks: Etsi tehtäviä
+    no_open_tasks: Sinulla ei ole avoimia tehtäviä.
+    no_matching_tasks: Mikään tehtävä ei vastaa suodattimiasi.
   templates:
     template_gallery: Malli galleria
     title_template: "%{title} Malli"
@@ -449,6 +462,8 @@ fi:
     title_label: Otsikko
     hint: 'Vihje seuraavaa kertaa varten: Yritä korostaa tekstiä ennen kuin napsautat "Kiinnitä".'
   change_volume_form:
+    mobile_channel: "Mobiili"
+    email_and_mobile_channel: "Sähköposti ja mobiili"
     context_title:
       thread: Keskusteluilmoitusten asetukset
       group: Ryhmäilmoitusten asetukset
@@ -614,6 +629,11 @@ fi:
   thread_nav:
     participants: Osallistujat
   sidebar:
+    getting_started: "Aloittaminen"
+    get_mobile_app: "Hanki mobiilisovellus"
+    get_mobile_app_subtitle: "Käytä Loomiota puhelimella tai tabletilla"
+    add_profile_picture: "Lisää profiilikuva"
+    add_profile_picture_subtitle: "Auta muita tunnistamaan sinut"
     my_groups: Minun ryhmäni
     other_groups: Muut ryhmät
     all_groups: Kaikki ryhmät
@@ -647,6 +667,7 @@ fi:
     direct_discussions: Suorat keskustelut
     unread_discussions: Lukemattomat keskustelut
     unread_threads_count: Lukemattomat ketjut (%{count})
+    votes_count: 1 ääni | {count} ääntä
   strand_nav:
     newest: Uusin
     oldest: Vanhin
@@ -744,6 +765,7 @@ fi:
     dark_blue: Tummansininen
     whats_new: Mitä uutta
     mobile_app_settings: Mobiiliasetukset
+    os: Käyttöjärjestelmä
   membership_card:
     group_members: Ryhmän jäsenet
     poll_members: "%{pollType} jäsentä"
@@ -1166,6 +1188,7 @@ fi:
     download_markdown: Lataa Markdown
     markdown: Markdown
     vote_before_export: Äänestä ennen vientiä. Tässä ketjussa on äänestys, joka piilottaa tulokset, kunnes äänestät.
+    lock_thread_disabled_open_polls: Sulje avoimet kyselyt ennen tämän ketjun lukitsemista
   formatting:
     formatting_tools: Tekstin muotoilutyökalut
     colors: värit
@@ -1282,6 +1305,12 @@ fi:
     success: Tämä ryhmä on arkistoitu ja se on tarkoitus poistaa pysyvästi 2 viikon kuluttua.
     scheduled_for_deletion: Tämä ryhmä on ajoitettu poistettavaksi pysyvästi kahden viikon kuluttua.
     deletion_after_grace_period: Tämä ryhmä ei ole käytettävissä, ja se poistetaan pysyvästi %{days} päivän kuluttua
+    discard_title: Poista ryhmä näkyvistä
+    discard_subgroup_title: Poista alaryhmä näkyvistä
+    discard_parent_body: Tämä ryhmä ja sen alaryhmät poistetaan näkyvistä heti, ja sen Loomio-tilaus peruutetaan. Ryhmän tietoja ei poisteta automaattisesti pysyvästi, ja sivuston ylläpitäjä voi palauttaa ne.
+    discard_body: Tämä alaryhmä poistetaan näkyvistä heti. Alaryhmän tietoja ei poisteta automaattisesti pysyvästi, ja sivuston ylläpitäjä voi palauttaa ne.
+    discard_confirm: Kirjoita '%{name}' vahvistaaksesi
+    discard_success: Ryhmä poistettu näkyvistä. Sen tietoja ei poisteta automaattisesti pysyvästi, ja sivuston ylläpitäjä voi palauttaa ne
   group_page:
     stats: Ryhmätilastot
     threads: Kierteet
@@ -1568,6 +1597,15 @@ fi:
     reset_the_link: Palauta linkki
     email_addresses_placeholder: esim. helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Kutsulomake
+    invite_link: Kutsulinkki
+    shareable_invitation_message_label: Sähköpostiin tai chattiin kopioitava viesti
+    members_used: "%{used} / %{max} jäsentä"
+    shareable_invitation_message: |-
+      Perustin ryhmän %{groupName} palveluun %{site_name}, jotta voimme keskustella ja tehdä päätöksiä yhdessä. Liity tästä linkistä:
+      %{link}
+    trial_shareable_link_note: Kopioi kutsulinkki ja lähetä se sähköpostitse tai chatissa kutsuaksesi ihmisiä ryhmääsi. Kun he liittyvät, voit lähettää heille sähköposti- ja mobiili-ilmoituksia suoraan Loomiosta. <a href="%{upgradeUrl}">Päivitä tilauksesi</a>, niin voit lähettää kutsuja sähköpostitse.
+    include_intro_message: Lisää esittelyviesti
+    trial_shareable_invitation_message: 'Aloitin palvelun %{site_name} 7 päivän kokeilun, jotta voimme katsoa, auttaako se ryhmän %{groupName} päätöksenteossa. Liity napsauttamalla tätä linkkiä, niin pääsemme kokeilemaan: %{link}'
   memberships_page:
     members: Jäsenet
     name_label: Nimi
@@ -1618,6 +1656,19 @@ fi:
     message_user: Viesti %{name}
     recent_activity: Viimeaikainen toiminta
     no_recent_activity: Ei viimeaikaista toimintaa
+    activity: Toiminta
+    activity_count: Ei viimeaikaista toimintaa | 1 viimeaikainen tapahtuma | %{count} viimeaikaista tapahtumaa
+    direct_threads: Suorat ketjut
+    direct_threads_subtitle: Yksityiset ketjut
+    threads_subtitle: Keskustelut & suorat ketjut
+    threads_count: Ei ketjuja | 1 ketju | %{count} ketjua
+    no_threads: Ei näytettäviä ketjuja.
+    no_matching_threads: Näitä suodattimia vastaavia ketjuja ei ole.
+    no_direct_threads_with_user: Ei vielä suoria ketjuja käyttäjän %{name} kanssa.
+    polls_subtitle: Kyselyt & ehdotukset
+    polls_count: Ei kyselyjä | 1 kysely | %{count} kyselyä
+    groups_count: Ei ryhmiä | 1 ryhmä | %{count} ryhmää
+    no_groups: Ei näytettäviä ryhmiä.
   contact_request_form:
     modal_title: Sähköposti %{name}
     message_placeholder: Esittele itsesi ja kerro, miksi haluat ottaa yhteyttä.
@@ -2009,6 +2060,11 @@ fi:
     name_gte_weighted_votes_cast: "%{name} tarvitsee vähintään %{percent}% annetuista painotetuista äänistä"
     name_lte_weighted_votes_cast: "%{name} ei saa ylittää %{percent}% annetuista painotetuista äänistä"
   poll_common:
+    write_your_response: Kirjoita vastauksesi
+    rank_at_least_one_candidate: Aseta vähintään yksi ehdokas järjestykseen
+    check_scores: Tarkista pisteet
+    check_allocation: Tarkista pistejako
+    reduce_allocation_by_points: Vähennä jaettuja pisteitä %{count} pisteellä | Vähennä jaettuja pisteitä %{count} pisteellä
     superseded: Korvattu
     outdated: Vanhentunut
     need_help_with_templates: Tarvitsetko apua omien päätösmallien luomisessa?
@@ -2161,6 +2217,7 @@ fi:
     unlocked: Lukitsematon
     no_threads_found_that_match_your_query_or_filters: Hakuasi tai suodattimiasi vastaavia ketjuja ei löytynyt
     no_threads_found_that_match_your_filters: Suodattimiasi vastaavia ketjuja ei löytynyt
+    new_thread: Uusi ketju
   members_panel:
     bot: Bot
     no_results: Jäseniä ei löytynyt
@@ -2703,15 +2760,20 @@ fi:
       party: Poliittinen puolue
       coop: osuuskunta
       union: liitto
-      board: Hallinto ja hallitukset
       nonprofit: Voittoa tavoittelematon
-      membership: Jäsenjärjestö
       professional: Ammattitaitoinen palveluyritys
-      self_managing: Itseään hoitava organisaatio
       community: yhteisön ryhmä
       government: Hallitus/paikallinen hallinto
       other: Muut
-      cohousing: Yhteisasuminen ja yhteisasuminen
+      board: Hallitukset ja toimikunnat
+      membership: Jäsenpohjaiset järjestöt
+      self_managing: Itseohjautuvat tiimit ja osuuskunnat
+      cohousing: Asuinyhteisöt
+    category_descriptions:
+      board: Järjestöjen, yritysten ja yhteisöjen hallitukset, neuvostot ja työryhmät
+      membership: Yhdistykset, kerhot, liitot, puolueet ja liikkeet
+      self_managing: Työosuuskunnat, kollektiivit ja tiimit, jotka päättävät neuvoja kysymällä, suostumuksella tai äänestämällä
+      cohousing: Yhteisöasuminen, ekokylät, asunto-osuuskunnat, taloyhtiöt ja asunnonomistajien yhdistykset
   report:
     start_on: Aloittaa
     end_on: Lopeta
@@ -3070,6 +3132,10 @@ fi:
   delete_discussion_form:
     discussion_deleted: Keskustelu poistettu
     body: Haluatko varmasti poistaa tämän ketjun?
+    body_with_deletion: Tämä ketju poistetaan näkyvistä heti ja poistetaan pysyvästi %{days} päivän kuluttua.
+    body_reversible: Tämä ketju poistetaan näkyvistä heti. Sen tietoja ei poisteta automaattisesti pysyvästi, ja sivuston ylläpitäjä voi palauttaa ne.
+    deleted_after_grace_period: Ketju poistettu näkyvistä. Se poistetaan pysyvästi %{days} päivän kuluttua
+    removed: Ketju poistettu näkyvistä. Sen tietoja ei poisteta automaattisesti pysyvästi, ja sivuston ylläpitäjä voi palauttaa ne
   move_discussion_form:
     title: Siirrä keskustelu toiseen ryhmään
     body: Kohderyhmä
@@ -3082,6 +3148,10 @@ fi:
     direct_thread: Suora ketju
     direct_thread_hint: Kaikki osallistuneet säilyttävät käyttöoikeuden. Sinusta ja ketjun luojasta tulee ketjun ylläpitäjiä.
     direct_thread_anonymous_poll: Anonyymejä kyselyitä sisältäviä ketjuja ei voida muuntaa suoriksi ketjuiksi, koska se voisi paljastaa, kuka äänesti.
+    members_losing_access: 'Osallistumisoikeuden menettäviä henkilöitä: %{count}'
+    keep_members_as_guests: Pidä nämä henkilöt ketjun vieraina
+    access_preview_error: Ei voitu tarkistaa, ketkä menettäisivät osallistumisoikeuden
+    guest_access_unavailable: Vieraille ei voi antaa pääsyä tässä siirrossa
   auth:
     oauth_cancelled: Kirjautuminen peruutettiin
     switching_accounts: Tilin vaihto. Kirjaudu sisään uusilla tilitiedoillasi.
@@ -3248,3 +3318,130 @@ fi:
     bounced: Sähköpostin palautuminen ilmoitettu
     complained: Roskaposti-ilmoitus kirjattu
     skipped: Sähköpostia ei lähetetty
+  group_cards:
+    admins_count: 1 ylläpitäjä | {count} ylläpitäjää
+    members_count: 1 jäsen | {count} jäsentä
+    delegates_count: 1 valtuutettu | {count} valtuutettua
+    polls_count: 1 kysely | {count} kyselyä
+    proposals_count: 1 ehdotus | {count} ehdotusta
+    needs_your_vote: 1 odottaa ääntäsi | {count} odottaa ääntäsi
+    no_open_polls: Ei avoimia kyselyjä
+    browse_files: Näytä tiedostot
+    invite_get_started: Aloita napsauttamalla tästä
+    threads: Ketjut
+    threads_count: 1 ketju | {count} ketjua
+    view_threads: Näytä ketjut
+    no_threads: Ei ketjuja
+    this_group_only: Vain tämä ryhmä
+    my_subgroups: Omat alaryhmäni
+    all_subgroups: Kaikki alaryhmät
+    filter_tags: Suodata tunnisteita
+    filter_groups: Suodata ryhmiä
+    filter_subgroups: Suodata alaryhmiä
+    filter_qualifier_unread: lukemattomia
+    filter_qualifier_direct: suoria
+    filter_qualifier_locked: lukittuja
+    filter_qualifier_unlocked: lukitsemattomia
+    no_filtered_threads: Ei {filters} ketjuja
+    no_filtered_threads_with_tag: 'Ei {filters} ketjuja tunnisteella: {tag}'
+    no_threads_with_tag: 'Ei ketjuja tunnisteella: {tag}'
+    recent_count: "{count} tuoretta"
+    need_vote_count: 1 odottaa ääntäsi | {count} odottaa ääntäsi
+    open_count: "{count} avointa"
+    files_count: 1 tiedosto | {count} tiedostoa
+  onboarding_card:
+    verified_badge: Vahvistettu
+    view_plans: Katso tilausvaihtoehdot
+    upgrade_now: Päivitä nyt
+    extend_trial_title: Hanki 30 lisäpäivää & maksuton koulutuspuhelu
+    trial_verified: Olemme tutustuneet ryhmääsi ja autamme mielellämme. Voit nyt lähettää sähköpostikutsuja — jatka, niin saat 30 lisäpäivää, Pro-ominaisuudet ja maksuttoman koulutuspuhelun tiimimme kanssa.
+    trial_extended_title: Sait 30 lisäpäivää & maksuttoman koulutuspuhelun
+    book_training_call: Varaa koulutuspuhelu
+    extend_trial_initial: Saat 30 lisäpäivää ja maksuttoman koulutuspuhelun Loomion tiimin jäsenen kanssa, kun {count} muuta henkilöä liittyy ryhmään.
+    extend_trial_remaining: Saat 30 lisäpäivää ja maksuttoman koulutuspuhelun Loomion tiimin jäsenen kanssa, kun vielä 1 henkilö liittyy ryhmään. | Saat 30 lisäpäivää ja maksuttoman koulutuspuhelun Loomion tiimin jäsenen kanssa, kun vielä {count} henkilöä liittyy ryhmään.
+    trial_extended_description: Kokeiluaikaasi on jatkettu 30 päivällä.
+    trial_approved: 'Kokeilu hyväksytty: voit nyt {link}'
+    invite_people_via_email: kutsua ihmisiä sähköpostitse
+  dashboard_cards:
+    all_groups: Kaikki ryhmät
+    unread_count: "{count} lukematonta"
+    direct: Suorat
+    direct_count: "{count} suoraa"
+    people: Ihmiset
+    recently_online: Äskettäin paikalla
+    recently_online_count: "{count} äskettäin paikalla"
+    your_tasks: Sinun tehtäväsi
+    tasks_todo_count: "{count} tekemättä"
+    bookmarks_saved_count: "{count} tallennettu"
+    search_people: Etsi ihmisiä
+    direct_thread: Suora ketju
+    view_profile: Näytä profiili
+    no_people_found: Ihmisiä ei löytynyt
+  group_settings_panel:
+    group_administration: Ryhmän hallinta
+    your_membership: Jäsenyytesi
+    integrations_and_data: Integraatiot & tiedot
+    leave_or_delete: Poistu tai poista
+    edit_group_description: Päivitä ryhmän nimi, kuvaus, logo, kansikuva, yksityisyys ja jäsenten oikeudet.
+    edit_tags_description: Luo, nimeä uudelleen, yhdistä ja värikoodaa ketjujen ja kyselyjen järjestämiseen käytettäviä tunnisteita.
+    manage_subscription_description: Katso tilauksesi, laskutustiedot ja jäsenrajat.
+    change_volume_description: Valitse, kuinka usein saat ryhmästä sähköposti- ja push-ilmoituksia.
+    email_group_description: Aloita ryhmässä uusi ketju lähettämällä sähköposti tähän osoitteeseen.
+    group_stats_description: Seuraa jäsenten aktiivisuutta sekä osallistumista ketjuihin ja äänestyksiin ajan mittaan.
+    become_coordinator_description: Ota ryhmän ylläpitäjän oikeudet itsellesi.
+    chatbots_description: Yhdistä Slack, Mattermost, Discord tai muu chat-työkalu ryhmän päivitysten julkaisemiseen.
+    api_docs_description: Määritä API-käyttö ja webhookit yhdistääksesi Loomion omiin työkaluihisi.
+    export_data_description: Lataa kopio ryhmän ketjuista, kyselyistä, kommenteista ja jäsenistä.
+    leave_group_description: Poistu ryhmästä ja lopeta sen ilmoitusten vastaanottaminen.
+    destroy_group_description: Ajasta ryhmän ja sen sisällön pysyvä poisto.
+    subtitle: Ryhmän vaihtoehdot
+    email_group_title: Aloita ketju lähettämällä sähköposti
+  pagination:
+    page_of: Sivu {page}/{total}
+    previous_page: Edellinen sivu
+    next_page: Seuraava sivu
+    sort_by: Järjestä
+    per_page: Sivulla
+    jump_to_page: Siirry sivulle
+    sort:
+      recent_activity: Viimeisin toiminta
+      newest: Uusimmat
+      oldest: Vanhimmat
+      closing_soon: Pian sulkeutuvat
+      name: Nimi
+      last_seen: Viimeksi nähty
+  onboarding_prompt:
+    title: Kerro vähän ryhmästäsi
+    subtitle: Auttaa meitä sovittamaan vinkit ja tuen kokeiluusi
+    pain_points_label: Mikä hankaloittaa toimintaa juuri nyt?
+    pain_points_hint: Valitse enintään 2
+    description_label: Mikä on ryhmän tarkoitus?
+    description_hint: Näkyy kutsumillesi ihmisille
+    trial_intent_label: Mikä keskustelu tai päätös on juuri nyt mielessäsi?
+    trial_intent_placeholder: Valinnainen
+    skip: Ohita
+    save: Tallenna
+    saved: Tallennettu
+    pains:
+      too_many_meetings: Kokoukset venyvät / kokouksia on liikaa
+      confusing_email_or_chat: Sekavat sähköpostiketjut tai chat
+      decisions_get_stuck: Päätökset jumittuvat
+      not_everyone_can_participate: Kaikkien on vaikea osallistua
+      poor_decision_records: Päätöksiä ja perusteluja ei kirjata selkeästi
+      few_voices_dominate: Muutaman ääni hallitsee
+      unclear_who_decides: Epäselvää, kuka päättää
+      voting_without_discussion: Äänestetään ilman riittävää keskustelua
+  user_settings_page:
+    profile_and_preferences: Profiili ja asetukset
+    security_and_accounts: Tietoturva ja tilit
+    deactivate_or_delete: Poista käytöstä tai poista kokonaan
+    edit_profile_description: Päivitä nimesi, sähköpostisi, profiilikuvasi, aikavyöhykkeesi ja kielesi.
+    notification_preferences_description: Valitse, miten ja milloin saat sähköposti- ja push-ilmoituksia.
+    mobile_settings_description: Hallitse mobiilisovelluksen ilmoitus- ja laiteasetuksia.
+    theme_description: Valitse vaalea tai tumma teema tai käytä laitteesi asetusta.
+    change_password_description: Päivitä kirjautumiseen käyttämäsi salasana.
+    passkeys_description: Kirjaudu nopeasti ja turvallisesti laitteesi pääsyavaimella.
+    api_access: API-käyttö
+    api_access_description: Katso käyttäjäsi API-avain ja ryhmien tunnisteet, joilla yhdistät agentteja ja muita työkaluja.
+    merge_accounts_description: Yhdistä toinen Loomio-tili tähän tiliin.
+    sign_out_description: Kirjaudu ulos Loomiosta tällä laitteella.

@@ -1,0 +1,174 @@
+---
+cs:
+  timezones:
+    local: Místní čas (%{value})
+    regions:
+      Africa/Algiers: Afrika / Alžír
+      Africa/Cairo: Afrika / Káhira
+      Africa/Casablanca: Afrika / Casablanca
+      Africa/Harare: Afrika / Harare (Zimbabwe)
+      Africa/Johannesburg: Afrika / Johannesburg (Jihoafrická republika)
+      Africa/Monrovia: Afrika / Monrovia
+      Africa/Nairobi: Afrika / Nairobi
+      America/Adak: Amerika / Adak (Aleutské ostrovy)
+      America/Argentina/Buenos_Aires: Amerika / Argentina / Buenos Aires
+      America/Asuncion: Amerika / Asunción
+      America/Bogota: Amerika / Bogotá
+      America/Cambridge_Bay: Amerika / Cambridge Bay (Nunavut)
+      America/Caracas: Amerika / Caracas
+      America/Chicago: Amerika / Chicago (centrální čas USA)
+      America/Chihuahua: Amerika / Chihuahua
+      America/Dawson: Amerika / Dawson (Yukon)
+      America/Dawson_Creek: Amerika / Dawson Creek (Britská Kolumbie)
+      America/Denver: Amerika / Denver (horský čas USA)
+      America/Edmonton: Amerika / Edmonton (Alberta)
+      America/Fort_Nelson: Amerika / Fort Nelson (Britská Kolumbie)
+      America/Glace_Bay: Amerika / Glace Bay (Nové Skotsko)
+      America/Goose_Bay: Amerika / Goose Bay (Labrador)
+      America/Guatemala: Amerika / Guatemala
+      America/Guyana: Amerika / Guyana
+      America/Halifax: Amerika / Halifax (Nové Skotsko)
+      America/Havana: Amerika / Havana
+      America/Indiana/Indianapolis: Amerika / Indiana / Indianapolis (Indiana)
+      America/Inuvik: Amerika / Inuvik (Severozápadní teritoria)
+      America/Iqaluit: Amerika / Iqaluit (Nunavut)
+      America/Juneau: Amerika / Juneau (Aljaška)
+      America/La_Paz: Amerika / La Paz
+      America/Lima: Amerika / Lima
+      America/Los_Angeles: Amerika / Los Angeles (pacifický čas USA)
+      America/Mazatlan: Amerika / Mazatlán
+      America/Mexico_City: Amerika / Ciudad de México
+      America/Miquelon: Amerika / Saint Pierre a Miquelon
+      America/Moncton: Amerika / Moncton (Nový Brunšvik)
+      America/Monterrey: Amerika / Monterrey
+      America/Montevideo: Amerika / Montevideo
+      America/New_York: Amerika / New York (východ USA)
+      America/Nuuk: Amerika / Nuuk
+      America/Panama: Amerika / Panama
+      America/Phoenix: Amerika / Phoenix (Arizona)
+      America/Puerto_Rico: Amerika / Portoriko
+      America/Rankin_Inlet: Amerika / Rankin Inlet (Nunavut)
+      America/Regina: Amerika / Regina (Saskatchewan)
+      America/Resolute: Amerika / Resolute (Nunavut)
+      America/Santiago: Amerika / Santiago
+      America/Sao_Paulo: Amerika / São Paulo
+      America/St_Johns: Amerika / St. John's (Newfoundland)
+      America/Swift_Current: Amerika / Swift Current (Saskatchewan)
+      America/Tijuana: Amerika / Tijuana
+      America/Toronto: Amerika / Toronto (Ontario)
+      America/Vancouver: Amerika / Vancouver (Britská Kolumbie)
+      America/Whitehorse: Amerika / Whitehorse (Yukon)
+      America/Winnipeg: Amerika / Winnipeg (Manitoba)
+      Antarctica/Troll: Antarktida / stanice Troll (Antarktida)
+      Asia/Almaty: Asie / Almaty
+      Asia/Baghdad: Asie / Bagdád
+      Asia/Baku: Asie / Baku
+      Asia/Bangkok: Asie / Bangkok
+      Asia/Beirut: Asie / Bejrút
+      Asia/Chongqing: Asie / Čchung-čching
+      Asia/Colombo: Asie / Kolombo
+      Asia/Dhaka: Asie / Dháka
+      Asia/Gaza: Asie / Gaza
+      Asia/Hong_Kong: Asie / Hongkong
+      Asia/Irkutsk: Asie / Irkutsk
+      Asia/Jakarta: Asie / Jakarta
+      Asia/Jerusalem: Asie / Jeruzalém
+      Asia/Kabul: Asie / Kábul
+      Asia/Kamchatka: Asie / Kamčatka
+      Asia/Karachi: Asie / Karáčí
+      Asia/Kathmandu: Asie / Káthmándú
+      Asia/Kolkata: Asie / Kalkata (Indie)
+      Asia/Krasnoyarsk: Asie / Krasnojarsk
+      Asia/Kuala_Lumpur: Asie / Kuala Lumpur
+      Asia/Kuwait: Asie / Kuvajt
+      Asia/Magadan: Asie / Magadan
+      Asia/Muscat: Asie / Maskat
+      Asia/Novosibirsk: Asie / Novosibirsk
+      Asia/Rangoon: Asie / Rangún (Myanmar)
+      Asia/Riyadh: Asie / Rijád
+      Asia/Seoul: Asie / Soul
+      Asia/Shanghai: Asie / Šanghaj
+      Asia/Singapore: Asie / Singapur
+      Asia/Srednekolymsk: Asie / Sredněkolymsk
+      Asia/Taipei: Asie / Tchaj-pej
+      Asia/Tashkent: Asie / Taškent
+      Asia/Tbilisi: Asie / Tbilisi
+      Asia/Tehran: Asie / Teherán
+      Asia/Tokyo: Asie / Tokio
+      Asia/Ulaanbaatar: Asie / Ulánbátar
+      Asia/Urumqi: Asie / Urumči
+      Asia/Vladivostok: Asie / Vladivostok
+      Asia/Yakutsk: Asie / Jakutsk
+      Asia/Yekaterinburg: Asie / Jekatěrinburg
+      Asia/Yerevan: Asie / Jerevan
+      Atlantic/Azores: Atlantik / Azory
+      Atlantic/Cape_Verde: Atlantik / Kapverdy
+      Atlantic/South_Georgia: Atlantik / ostrov Jižní Georgie
+      Australia/Adelaide: Austrálie / Adelaide (Jižní Austrálie)
+      Australia/Brisbane: Austrálie / Brisbane (Queensland)
+      Australia/Canberra: Austrálie / Canberra (Teritorium hlavního města Austrálie)
+      Australia/Darwin: Austrálie / Darwin (Severní teritorium)
+      Australia/Eucla: Austrálie / Eucla (Západní Austrálie)
+      Australia/Hobart: Austrálie / Hobart (Tasmánie)
+      Australia/Lord_Howe: Austrálie / ostrov Lorda Howa
+      Australia/Melbourne: Austrálie / Melbourne (Victoria)
+      Australia/Perth: Austrálie / Perth (Západní Austrálie)
+      Australia/Sydney: Austrálie / Sydney (Nový Jižní Wales)
+      Etc/GMT+12: Ostatní / západně od mezinárodní datové hranice (UTC−12)
+      Etc/UTC: Ostatní / koordinovaný světový čas (UTC)
+      Europe/Amsterdam: Evropa / Amsterdam
+      Europe/Athens: Evropa / Athény
+      Europe/Belgrade: Evropa / Bělehrad
+      Europe/Berlin: Evropa / Berlín
+      Europe/Bratislava: Evropa / Bratislava
+      Europe/Brussels: Evropa / Brusel
+      Europe/Bucharest: Evropa / Bukurešť
+      Europe/Budapest: Evropa / Budapešť
+      Europe/Copenhagen: Evropa / Kodaň
+      Europe/Dublin: Evropa / Dublin
+      Europe/Helsinki: Evropa / Helsinky
+      Europe/Istanbul: Evropa / Istanbul
+      Europe/Kaliningrad: Evropa / Kaliningrad
+      Europe/Kiev: Evropa / Kyjev (Ukrajina)
+      Europe/Lisbon: Evropa / Lisabon
+      Europe/Ljubljana: Evropa / Lublaň
+      Europe/London: Evropa / Londýn
+      Europe/Madrid: Evropa / Madrid
+      Europe/Minsk: Evropa / Minsk
+      Europe/Moscow: Evropa / Moskva
+      Europe/Paris: Evropa / Paříž
+      Europe/Prague: Evropa / Praha
+      Europe/Riga: Evropa / Riga
+      Europe/Rome: Evropa / Řím
+      Europe/Samara: Evropa / Samara
+      Europe/Sarajevo: Evropa / Sarajevo
+      Europe/Skopje: Evropa / Skopje
+      Europe/Sofia: Evropa / Sofie
+      Europe/Stockholm: Evropa / Stockholm
+      Europe/Tallinn: Evropa / Tallinn
+      Europe/Vienna: Evropa / Vídeň
+      Europe/Vilnius: Evropa / Vilnius
+      Europe/Volgograd: Evropa / Volgograd
+      Europe/Warsaw: Evropa / Varšava
+      Europe/Zagreb: Evropa / Záhřeb
+      Europe/Zurich: Evropa / Curych
+      Pacific/Apia: Tichomoří / Apia
+      Pacific/Auckland: Tichomoří / Auckland (Nový Zéland)
+      Pacific/Chatham: Tichomoří / Chathamské ostrovy (Nový Zéland)
+      Pacific/Easter: Tichomoří / Velikonoční ostrov (Chile)
+      Pacific/Fakaofo: Tichomoří / Fakaofo (Tokelau)
+      Pacific/Fiji: Tichomoří / Fidži
+      Pacific/Gambier: Tichomoří / Gambierovy ostrovy
+      Pacific/Guadalcanal: Tichomoří / Guadalcanal (Šalomounovy ostrovy)
+      Pacific/Guam: Tichomoří / Guam
+      Pacific/Honolulu: Tichomoří / Honolulu (Havaj)
+      Pacific/Kiritimati: Tichomoří / Kiritimati (Kiribati)
+      Pacific/Majuro: Tichomoří / Majuro (Marshallovy ostrovy)
+      Pacific/Marquesas: Tichomoří / Markézy
+      Pacific/Midway: Tichomoří / Midwayské ostrovy
+      Pacific/Norfolk: Tichomoří / Ostrov Norfolk
+      Pacific/Noumea: Tichomoří / Nouméa (Nová Kaledonie)
+      Pacific/Pago_Pago: Tichomoří / Pago Pago (Americká Samoa)
+      Pacific/Pitcairn: Tichomoří / Pitcairnovy ostrovy
+      Pacific/Port_Moresby: Tichomoří / Port Moresby (Papua Nová Guinea)
+      Pacific/Tongatapu: Tichomoří / Tongatapu (Tonga)

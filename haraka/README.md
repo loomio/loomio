@@ -20,7 +20,7 @@ PTR quality. It rejects messages that have an unresolvable MAIL FROM or are not
 addressed to REPLY_HOSTNAME. Loomio then uses SPF, DKIM, DMARC, and signed reply
 routes when deciding whether a received message may create content.
 
-It passes accepted messages to the app via `RAILS_INBOUND_EMAIL_URL`.
+It passes application messages to the app via `RAILS_INBOUND_EMAIL_URL`. Configured staff aliases are delivered directly by Haraka with their original headers and MIME content.
 
 ## SMTP TLS certificates
 
@@ -63,3 +63,44 @@ docker build \
   --build-arg NPM_VERSION="$(cat ../.npm-version)" \
   -t loomio/haraka-rails-docker .
 ```
+
+## Forwarding and ARC
+
+To enable staff forwarding, create `forwarding.json` in your deployment directory. Use local names or addresses at `REPLY_HOSTNAME` as keys. Each destination must be an address on a different domain or `${SUPPORT_EMAIL}`. The sample forwards postmaster mail to `SUPPORT_EMAIL`. [Sample rules](../deploy/forwarding.json)
+
+For the bundled Compose deployment, add the rules mount to `docker-compose.override.yml` alongside `docker-compose.yml`.
+
+```yaml
+services:
+  haraka:
+    volumes:
+      - type: bind
+        source: ./forwarding.json
+        target: /haraka/config/forwarding.json
+        read_only: true
+        bind:
+          create_host_path: false
+```
+
+Keep the persistent volume at `/haraka/queue` for delivery retries. Recreate Haraka after adding the mount or editing the rules. Set the file to `{}` to disable forwarding while keeping the mount.
+
+```sh
+docker compose up -d --no-deps --force-recreate haraka
+```
+
+The forwarding plugin accepts only explicitly configured local recipients. Staff and application recipients are separated at RCPT time. A temporary queue-write failure returns SMTP 450 so the sending server retries. After acceptance, Haraka's outbound queue retries temporary delivery failures. Include a postmaster rule so delivery failures reach a monitored address, or set `LOOMIO_MAIL_FORWARD_SENDER` to another configured alias.
+
+Direct delivery to the destination mail server requires outbound TCP port 25. By default, Haraka rewrites the SMTP envelope sender to `LOOMIO_MAIL_FORWARD_SENDER` (default `postmaster@REPLY_HOSTNAME`), so the SPF record for the local envelope sender must authorize the relay. When forwarding to a trusted Inbound Gateway that evaluates SPF against the upstream sender IP (such as Google Workspace Inbound Gateway), set `LOOMIO_MAIL_FORWARD_PRESERVE_ENVELOPE=true` to keep the original envelope sender intact. Haraka preserves `From`, `Reply-To`, `Date`, `Message-ID`, DKIM signatures, and MIME parts, including attachments.
+
+If you used Rails staff forwarding, export your existing rules, configure and verify them in Haraka, and let queued `ForwardMailer.forward_message` jobs finish before upgrading the app and worker. Staff mail now goes through Haraka directly and bypasses Rails Action Mailbox.
+
+### ARC signing
+
+ARC signing lets destinations inspect the authentication results from before forwarding. Mount an RSA private key read-only into the Haraka container, outside the public repository. For example, mount `./secrets/forwarding-arc.pem:/run/secrets/forwarding-arc.pem:ro` using a Compose override, and set these values in `.env`.
+
+```dotenv
+LOOMIO_MAIL_FORWARD_ARC_KEY_PATH=/run/secrets/forwarding-arc.pem
+LOOMIO_MAIL_FORWARD_ARC_SELECTOR=forwarding
+```
+
+Publish the corresponding DKIM-format public key as a TXT record at `forwarding._domainkey.REPLY_HOSTNAME`. The private key remains on the server. Haraka seals the authentication results for staff mail before changing the SMTP envelope. The signing key is never copied into queued transaction notes. Verify the DNS record and destination ARC results before relying on ARC for delivery of mail without aligned DKIM. The destination decides whether to trust an ARC chain.

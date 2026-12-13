@@ -1,6 +1,6 @@
 <script lang="js">
 import AppConfig      from '@/shared/services/app_config';
-import AbilityService from '@/shared/services/ability_service';
+import GroupAbility from '@/shared/abilities/group_ability';
 import Records  from '@/shared/services/records';
 import EventBus  from '@/shared/services/event_bus';
 import Session  from '@/shared/services/session';
@@ -10,13 +10,13 @@ import Flash   from '@/shared/services/flash';
 import { isEmpty, debounce } from 'lodash-es';
 import openModal from '@/shared/helpers/open_modal';
 import { I18n } from '@/i18n';
-import WatchRecords from '@/mixins/watch_records';
 import UrlFor from '@/mixins/url_for';
 import { useI18n } from 'vue-i18n';
+import { groupCategoryItems } from '@/shared/helpers/group_categories';
 
 export default
 {
-  mixins: [WatchRecords, UrlFor],
+  mixins: [UrlFor],
   props: {
     group: Object
   },
@@ -32,26 +32,11 @@ export default
         required(value) { return !!value || 'Required.'; }
       },
       hostname: AppConfig.theme.canonical_host,
-      parentGroups: [],
       loadingHandle: false
     };
   },
 
   created() {
-    this.watchRecords({
-      collections: ['groups', 'memberships'],
-      query: records => {
-        this.parentGroups = [{value: null, title: this.$t('common.none')}];
-        this.parentGroups = this.parentGroups.concat(Session.user().parentGroups().
-          filter(g => AbilityService.canCreateSubgroups(g)).
-          map(g => ({
-          value: g.id,
-          title: g.name
-        }))
-        );
-      }
-    });
-
     this.suggestHandle = debounce(function() {
       // if group is new, suggest handle whenever name changes
       // if group is old, suggest handle only if handle is empty
@@ -114,7 +99,6 @@ export default
         Records.groups.findOrFetchById(groupKey, {}, true).then(group => {
           EventBus.$emit('closeModal');
           this.$router.push(`/g/${groupKey}`);
-          if (!this.group.parentId) { Records.users.saveExperience('hideOnboarding', false) }
         });
       }).catch(error => true);
     },
@@ -126,12 +110,18 @@ export default
   },
 
   computed: {
+    parentGroups() {
+      return [{value: null, title: this.$t('common.none')}].concat(Session.user().parentGroups().
+        filter(g => GroupAbility.canAddSubgroup(g)).
+        map(g => ({
+        value: g.id,
+        title: g.name
+      }))
+      );
+    },
+
     categoryItems() {
-      // ['board', 'community', 'coop', 'membership', 'nonprofit', 'party', 'professional', 'self_managing', 'union', 'other'].map (category) ->
-      return ['board', 'membership', 'self_managing', 'cohousing', 'other'].map(category => ({
-        title: I18n.global.t('group_survey.categories.'+category),
-        value: category
-      }));
+      return groupCategoryItems(this.t);
     },
     actionName() {
       if (this.group.isNew()) { return 'created'; } else { return 'updated'; }
@@ -171,11 +161,7 @@ export default
     },
 
     submitIsDisabled() {
-      return !this.group.name || (this.group.parentId && !this.group.parent().subscription.allow_subgroups) || (!this.group.parentId && !this.group.category)
-    },
-
-    showUpgradeAlert() {
-      return (this.group.parentId && !this.group.parent().subscription.allow_subgroups)
+      return !this.group.name || (!this.group.parentId && !this.group.category)
     }
   }
 };
@@ -195,22 +181,24 @@ v-card.group-form(:title="group.parentId ? $t('group_form.start_subgroup_heading
         help-link(path="user_manual/groups/subgroups")
 
     v-select.group-form__parent-group(v-if="parentGroups.length > 1" v-model='group.parentId' :items="parentGroups" :label="$t('group_form.parent_group')")
-    v-alert.mb-4(v-if="showUpgradeAlert" color="error" variant="tonal")
-      span(v-html="$t('group_form.upgrade_for_subgroups', {parent: group.parent().name})")
     v-text-field.group-form__name#group-name(
       v-model='group.name'
       :placeholder="$t(groupNamePlaceholder)"
       :rules='[rules.required]'
       maxlength='255'
       :label="$t(groupNameLabel)"
-      @keyup="suggestHandle()")
+      @update:model-value="suggestHandle()")
     validation-errors(:subject="group", field="name")
 
     div(v-if="!group.parentId || (group.parentId && group.parent().handle)")
       v-text-field.group-form__handle#group-handle(:loading="loadingHandle" v-model='group.handle' :hint="$t('group_form.group_handle_hint_new', {host: hostname, handle: group.handle})" maxlength='100' :label="$t('group_form.handle')")
       validation-errors(:subject="group", field="handle")
 
-    v-select.group-form__category-select(v-if='!group.parentId' v-model="group.category" :items="categoryItems" :item-props="item => ({class: 'group-form__category--' + item.value})" :label="$t('group_survey.describe_other')")
+    v-select.group-form__category-select(v-if='!group.parentId' v-model="group.category" :items="categoryItems" :item-props="item => ({class: 'group-form__category--' + item.value, lines: item.subtitle ? 'two' : 'one'})" :label="$t('group_survey.describe_other')")
+      template(#item="{ props, item }")
+        v-list-item(v-bind="props" :title="(item.raw || item).title")
+          template(#subtitle v-if="(item.raw || item).subtitle")
+            span.text-wrap {{ (item.raw || item).subtitle }}
 
     lmo-textarea.group-form__group-description(
       :model='group'

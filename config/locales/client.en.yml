@@ -7,7 +7,7 @@ en:
     ios_install_description: In Safari, open Share and select Add to Home Screen
   start_trial:
     title: Start a free trial of Loomio
-    intro: Thank you for your interest in Loomio. We're delighted to offer you a %{day}-day free trial so you can see if Loomio is a good fit for you organization.
+    intro: This bit is easy — complete this form to start your free trial
     lets_get_started: Let's get started!
     your_name: Your name
     your_email: Your email
@@ -40,6 +40,19 @@ en:
     add_due_date: Add due date
     task_updated_done: Task marked as done!
     task_updated_not_done: Task marked as incomplete
+    status_todo: To do
+    status_done: Done
+    due_any: Any due date
+    due_overdue: Overdue
+    due_next_7_days: Next 7 days
+    due_later: Later
+    due_none: No due date
+    assigned_anyone: Anyone
+    assigned_me: Assigned to me
+    search_members: Search members
+    search_tasks: Search tasks
+    no_open_tasks: You don't have any open tasks.
+    no_matching_tasks: No tasks match your filters.
     no_tasks_assigned: There are no tasks assigned to you
   tips:
     get_started_here: Experience Loomio in 4 easy steps
@@ -499,8 +512,10 @@ en:
     title_label: Title
     hint: 'Hint for next time: Try highlighting some text before you click "Pin".'
   change_volume_form:
+    mobile_channel: "Mobile"
+    email_and_mobile_channel: "Email & mobile"
     volume_email_label: Email
-    volume_push_label: Push
+    volume_push_label: Mobile
     delivery_method: Delivery method
     how_do_you_want_to_stay_updated: How do you want to stay updated?
     catch_up_daily_hint: Your catch-up is a daily email with unseen notifications and unread activity
@@ -516,26 +531,26 @@ en:
       default: groups you join
     catch_up_only_option: Catch-up only
     no_email_updates_option: No email updates
-    no_push_updates_option: No push updates
+    no_push_updates_option: No mobile updates
     in_app_only_option: In-app only
     catch_up_only_description: Include activity from %{context} in my catch-up
     catch_up_only_with_notifications_description: Include notifications and other activity from %{context} in my catch-up
     no_email_updates_description: Don't email me about activity in %{context}
-    no_push_updates_description: Don't send push notifications about activity in %{context}
+    no_push_updates_description: Don't send mobile notifications about activity in %{context}
     email_when_notified_description: Email me when I'm notified
     email_when_notified_with_catch_up_description: Email me when I'm notified, and include the rest in my catch-up
-    push_when_notified_description: Send a push notification when I'm notified
-    push_when_notified_with_catch_up_description: Send a push notification when I'm notified, and include the rest in my catch-up
+    push_when_notified_description: Send a mobile notification when I'm notified
+    push_when_notified_with_catch_up_description: Send a mobile notification when I'm notified, and include the rest in my catch-up
     email_all_activity_description: Email me whenever there is activity in %{context}
-    push_all_activity_description: Send a push notification whenever there is activity in %{context}
+    push_all_activity_description: Send a mobile notification whenever there is activity in %{context}
     all_activity_option: All activity
     when_notified_option: When notified
     muted_option: Muted
     off_option: 'Off'
     volume_channel_label: How should we update you?
     email_channel: Email
-    push_channel: Push
-    email_and_push_channel: Email and push
+    push_channel: Mobile
+    email_and_push_channel: Email & mobile
     when_do_you_want_to_be_emailed: When do you want to be emailed?
     when_do_you_want_to_be_emailed_thread: When do you want to be emailed about this thread?
     change_your_email_settings: Change your email settings
@@ -680,6 +695,11 @@ en:
     public_privacy_notice: Your comment will be visible to anyone on the web.
     sign_in: Sign in to participate
   sidebar:
+    getting_started: "Getting started"
+    get_mobile_app: "Get the mobile app"
+    get_mobile_app_subtitle: "Stay updated, discuss, and vote from your phone"
+    add_profile_picture: "Add a profile photo"
+    add_profile_picture_subtitle: "Help people recognize you"
     user_settings: User settings
     my_groups: My groups
     other_groups: Other groups
@@ -691,6 +711,7 @@ en:
     unread_discussions_count: Unread discussions (%{count})
     unread_threads: Unread threads
     unread_threads_count: Unread threads (%{count})
+    votes_count: "1 vote | {count} votes"
     new_group: New group
     new_subgroup: New subgroup
     start_subgroup: New subgroup
@@ -726,15 +747,15 @@ en:
     email_all_activity: Email all activity
     email_notifications: Email when notified
     email_none: No emails
-    email_and_push_when_notified: Email & Push when notified
+    email_and_push_when_notified: Email & Mobile when notified
     email_when_notified: Email when notified
-    push_when_notified: Push when notified
+    push_when_notified: Mobile when notified
     daily_catch_up_email: Daily catch-up email
     catch_up_email_every_second_day: Catch-up email every second day
     weekly_catch_up_email: Weekly catch-up email
     in_app_only: In-app only
-    email_and_device_when_notified: Email & device - when notified
-    device_notification_when_notified: Device notification when notified
+    email_and_device_when_notified: Email & mobile - when notified
+    device_notification_when_notified: Mobile notification when notified
     no_notifications: No notifications
     newest_first: Newest first
     oldest_first: Oldest first
@@ -782,6 +803,7 @@ en:
     light_blue: Light blue
     dark: Dark
     dark_blue: Dark blue
+    os: OS
     button_label: User menu
     edit_profile: Edit profile
     email_settings: Notification settings
@@ -1284,6 +1306,7 @@ en:
     url_copied: Link copied to clipboard
     tag_thread: Manage tags
     lock_thread: Lock thread
+    lock_thread_disabled_open_polls: Close open polls before locking this thread
     unlock_thread: Unlock thread
     delete_thread: Delete thread
     delete_discussion: Delete discussion
@@ -1441,6 +1464,12 @@ en:
     success: This group has been archived and is scheduled for permanent deletion in 2 weeks.
     scheduled_for_deletion: This group is scheduled for permanent deletion in 2 weeks
     deletion_after_grace_period: This group is unavailable and will be permanently deleted after %{days} days
+    discard_title: "Delete group"
+    discard_subgroup_title: "Delete subgroup"
+    discard_parent_body: "This group and its subgroups will be removed from view immediately, and its Loomio subscription will be cancelled. Group data is not automatically permanently deleted and can be restored by a site administrator."
+    discard_body: "This subgroup will be removed from view immediately. Subgroup data is not automatically permanently deleted and can be restored by a site administrator."
+    discard_confirm: "Type '%{name}' to confirm"
+    discard_success: "Group removed. Its data is not automatically permanently deleted and can be restored by a site administrator"
   report:
     all_votes_cast: All votes cast
     votes_cast: Votes cast
@@ -1480,6 +1509,134 @@ en:
     month: Month
     year: Year
     country_disclaimer: Country is based on the user's IP address and is not very accurate. Consider this a rough guide only.
+  dashboard_cards:
+    all_groups: All groups
+    unread_count: "{count} unread"
+    direct: Direct
+    direct_count: "{count} direct"
+    people: People
+    recently_online: Recently online
+    recently_online_count: "{count} recently online"
+    your_tasks: Your tasks
+    tasks_todo_count: "{count} to do"
+    bookmarks_saved_count: "{count} saved"
+    search_people: Search people
+    direct_thread: Direct thread
+    view_profile: View profile
+    no_people_found: No people found
+  group_cards:
+    this_group_only: This group only
+    my_subgroups: My subgroups
+    all_subgroups: All subgroups
+    filter_tags: Filter tags
+    filter_groups: Filter groups
+    filter_subgroups: Filter subgroups
+    filter_qualifier_unread: unread
+    filter_qualifier_direct: direct
+    filter_qualifier_locked: locked
+    filter_qualifier_unlocked: unlocked
+    no_filtered_threads: "There are no {filters} threads"
+    no_filtered_threads_with_tag: "There are no {filters} threads matching tag: {tag}"
+    no_threads_with_tag: "There are no threads matching tag: {tag}"
+    threads: Threads
+    recent_count: "{count} recent"
+    threads_count: "1 thread | {count} threads"
+    no_threads: No threads
+    admins_count: "1 admin | {count} admins"
+    members_count: "1 member | {count} members"
+    delegates_count: "1 delegate | {count} delegates"
+    polls_count: "1 poll | {count} polls"
+    proposals_count: "1 proposal | {count} proposals"
+    needs_your_vote: "1 needs your vote | {count} need your vote"
+    need_vote_count: "1 needs vote | {count} need vote"
+    open_count: "{count} open"
+    no_open_polls: No open polls
+    browse_files: View files
+    files_count: "1 file | {count} files"
+    invite_get_started: Click here to get started
+  group_settings_panel:
+    subtitle: Group options
+    group_administration: Group administration
+    profile_description: Update the group name, handle, description, logo, and cover photo
+    privacy_description: Control who can see the group and how people join
+    permissions_description: Choose what members and admins can do in this group
+    features: Features
+    features_description: Turn optional group features like Calendar and Tasks on or off
+    calendar_feature_description: Show the group calendar and external calendar feeds
+    tasks_feature_description: Show the group tasks tab for tracking action items
+    your_membership: Your membership
+    integrations_and_data: Integrations & data
+    leave_or_delete: Leave or delete
+    edit_group_description: Update the group name, description, logo, cover photo, privacy, and member permissions.
+    edit_tags_description: Create, rename, merge, and color-code tags used to organize threads and polls.
+    manage_subscription_description: View your plan, billing details, and member limits.
+    change_volume_description: Choose how often you receive email and mobile notifications from this group.
+    email_group_title: Send email to start a thread
+    email_group_description: Start a new thread in this group by sending an email to this address.
+    group_stats_description: See member activity, thread engagement, and voting participation over time.
+    become_coordinator_description: Claim group admin permissions for this group.
+    chatbots_description: Connect Slack, Mattermost, Discord, or other chat tools to post group updates.
+    api_docs_description: Configure API access and webhooks to integrate Loomio with your own tools.
+    export_data_description: Download a copy of this group's threads, polls, comments, and members.
+    leave_group_description: Remove yourself from this group and stop receiving notifications.
+    destroy_group_description: Schedule this group and its content for permanent deletion.
+  user_settings_page:
+    profile_and_preferences: Profile & preferences
+    security_and_accounts: Security & accounts
+    deactivate_or_delete: Deactivate or delete
+    edit_profile_description: Update your name, email, profile photo, timezone, and language.
+    notification_preferences_description: Choose how and when you receive email and mobile notifications.
+    mobile_settings_description: Manage connected servers, notifications, and device settings for the mobile app.
+    theme_description: Choose light, dark, or match your device setting.
+    change_password_description: Update the password you use to sign in.
+    passkeys_description: Sign in quickly and securely with a passkey on your device.
+    api_access: API access
+    api_access_description: View your User API key and group IDs to connect agents and other tools.
+    merge_accounts_description: Combine another Loomio account into this one.
+    sign_out_description: Sign out of Loomio on this device.
+  pagination:
+    page_of: "Page {page} of {total}"
+    previous_page: Previous page
+    next_page: Next page
+    sort_by: Sort by
+    per_page: Per page
+    jump_to_page: Jump to page
+    sort:
+      recent_activity: Recent activity
+      newest: Newest
+      oldest: Oldest
+      closing_soon: Closing soon
+      name: Name
+      last_seen: Last seen
+  onboarding_card:
+    view_plans: View plans
+    upgrade_now: Upgrade now
+    extend_trial_title: Unlock 30 extra days
+    extend_trial_initial: "Unlock 30 extra days when {count} other people join the group."
+    extend_trial_remaining: "Unlock 30 extra days when 1 more person joins the group. | Unlock 30 extra days when {count} more people join the group."
+    trial_extended_title: 30 extra days unlocked
+    trial_extended_description: Your trial has been extended by 30 days.
+  onboarding_prompt:
+    title: Tell us a little about your group
+    subtitle: Helps us tailor tips and support during your trial
+    pain_points_label: What's getting in the way right now?
+    pain_points_hint: Choose up to 2
+    description_label: What is this group for?
+    description_hint: Shown to people you invite
+    trial_intent_label: What discussion or decision is top of mind right now?
+    trial_intent_placeholder: Optional
+    skip: Skip
+    save: Save
+    saved: Saved
+    pains:
+      too_many_meetings: Meetings going over time / too many meetings
+      confusing_email_or_chat: Messy email threads or chat
+      decisions_get_stuck: Decisions getting stuck
+      not_everyone_can_participate: Hard for everyone to participate
+      poor_decision_records: Decisions and reasoning aren't clearly recorded
+      few_voices_dominate: A few voices dominate
+      unclear_who_decides: Unclear who decides
+      voting_without_discussion: Voting without enough discussion
   group_page:
     stats: Group stats
     participation_report: Participation report
@@ -1751,6 +1908,17 @@ en:
     email_addresses_placeholder: e.g. helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     secret_group_url_explanation: This is the address for your group. Only invited members will be able to see the group.
     shareable_invitation_explanation: Anyone with this link can join your group immediately.
+    invite_link: Invite link
+    include_intro_message: Include intro message
+    shareable_invitation_message_label: Message to copy into an email or chat
+    members_used: "%{used} of %{max} members"
+    shareable_invitation_message: |-
+      I've set up %{groupName} on %{site_name} so we can discuss and make decisions together. Join using this link:
+      %{link}
+    trial_shareable_invitation_message: |-
+      I've started a %{site_name} trial for %{groupName}. It's designed to help groups make decisions together and keep a record along the way. Join here:
+      %{link}
+    trial_shareable_link_note: Copy the invite link and send it by email or chat to invite people to your group. <a href="%{upgradeUrl}">Upgrade your plan</a> to send email invitations.
     shareable_link_to_join_group: Shareable link to join group
     shareable_link_reset: Shareable link reset. The previous link will no longer work.
     reset_the_link: Reset the link
@@ -1811,8 +1979,21 @@ en:
     set_user_name: Set user name
   user_page:
     contact_user: Contact %{name}
+    activity: Activity
+    activity_count: "No recent activity | 1 recent item | %{count} recent items"
     recent_activity: Recent activity
     no_recent_activity: No recent activity
+    direct_threads: Direct threads
+    direct_threads_subtitle: Private threads
+    threads_subtitle: Discussions & direct threads
+    threads_count: "No threads | 1 thread | %{count} threads"
+    no_threads: No threads to display.
+    no_matching_threads: No threads match these filters.
+    no_direct_threads_with_user: "No direct threads with %{name} yet."
+    polls_subtitle: Polls & proposals
+    polls_count: "No polls | 1 poll | %{count} polls"
+    groups_count: "No groups | 1 group | %{count} groups"
+    no_groups: No groups to display.
     location_field: 'Location: %{value}'
     locale_field: 'Language: %{value}'
     online_field: 'Online: %{value}'
@@ -1933,7 +2114,7 @@ en:
     header: Notification settings
     group_notifications: Group notifications
     group_notifications_description: Change the activity level and channel for your groups
-    choose_email_and_push_updates: Choose separate settings for email and push
+    choose_email_and_push_updates: Choose separate settings for email and mobile
     send_email: Send email
     account_deactivated: Your account has been deactivated. You will not receive any emails, ever.
     deactivate_header: Stop all emails forever
@@ -2133,13 +2314,21 @@ en:
     thread_settings: Thread settings
   delete_discussion_form:
     body: Are you sure you want to delete this thread?
+    body_with_deletion: "This thread will be removed from view immediately and permanently deleted after %{days} days."
+    body_reversible: "This thread will be removed from view immediately. Its data is not automatically permanently deleted and can be restored by a site administrator."
     discussion_deleted: Discussion deleted
+    deleted_after_grace_period: "Thread removed. It will be permanently deleted after %{days} days"
+    removed: "Thread removed. Its data is not automatically permanently deleted and can be restored by a site administrator"
   move_discussion_form:
     title: Move discussion to another group
     body: Destination group
     confirm: Move discussion
     confirm_change_to_private: "%{groupName} is an open group. If you proceed, this discussion will be public."
     move_thread_title: Move thread
+    members_losing_access: "People who would lose permission to participate: %{count}"
+    keep_members_as_guests: Keep these people as guests of this thread
+    guest_access_unavailable: Guest access cannot be granted for this move
+    access_preview_error: Unable to check who would lose permission to participate
     destination: Destination
     direct_thread: Direct thread
     direct_thread_hint: Everyone who has participated will retain access. You and the thread creator will be thread administrators.
@@ -2301,6 +2490,11 @@ en:
     export_blt: Export ballots (BLT)
     select_count_options: Select %{count} options
     select_minimum_to_maximum_options: Select %{minimum} to %{maximum} options
+    write_your_response: Write your response
+    rank_at_least_one_candidate: Rank at least one candidate
+    check_scores: Check scores
+    check_allocation: Check point allocation
+    reduce_allocation_by_points: Reduce allocation by %{count} point | Reduce allocation by %{count} points
     custom_poll_types: Custom poll types
     hidden_poll_templates: Hidden poll templates
     these_are_templates: These are the proposal and poll templates in your group.
@@ -2423,6 +2617,7 @@ en:
     welcome_to_your_new_group: Welcome to your new Loomio group!
     lets_start_a_discussion: Let's start a discussion. Click "New discussion" to continue.
     new_discussion: New discussion
+    new_thread: New thread
   members_panel:
     edit_vote_weights: Edit vote weights
     vote_weights_are_defaults: These default vote weights apply to new votes. Changes here do not affect vote weights already issued.
@@ -3215,15 +3410,20 @@ en:
       party: Political party
       coop: Cooperative
       union: Union
-      board: Governance & boards
+      board: Boards & committees
       nonprofit: Nonprofit
-      membership: Membership organization
+      membership: Member organizations
       professional: Professional service company
-      self_managing: Self-managing organization
+      self_managing: Self-managing teams & co-ops
       community: Community group
       government: Government/Local Government
-      cohousing: Co-living & co-housing
+      cohousing: Housing communities
       other: Other
+    category_descriptions:
+      board: Nonprofit, company or community boards, councils and working groups
+      membership: Associations, clubs, unions, political parties and movements
+      self_managing: Worker co-ops, collectives, and teams deciding by advice, consent or vote
+      cohousing: Cohousing, ecovillages, housing co-ops, strata and homeowner associations
 
   calendar:
     attendance: Attendance
@@ -3247,6 +3447,7 @@ en:
     not_going: Not going
     no_response: No response
     calendar: Calendar
+    events_and_deadlines: Events and deadlines
     starts_at: Starts
     ends_at: Ends
     all_day: All day
@@ -3274,6 +3475,7 @@ en:
     apple_instructions: 'Apple Calendar: File → New Calendar Subscription'
     deadline: 'Voting closes: %{title}'
     review: 'Review due: %{title}'
+    year: Year
     month: Month
     week: Week
     day: Day
@@ -3282,5 +3484,19 @@ en:
     previous: Previous
     next: Next
     load_error: Could not load the calendar
+    disabled: Calendar is turned off for this group
     members_only: Group members can view and subscribe to the calendar
     no_upcoming: No upcoming events or decision deadlines
+    external_calendars: External calendars
+    external_calendars_hint: Include read-only events from external iCalendar (.ics or webcal://) feeds on this group calendar. External events are not re-exported in the group subscription feed.
+    external_calendar_name: Calendar name
+    external_calendar_url: iCalendar URL (.ics)
+    external_calendar_color: Color
+    add_external_calendar: Add calendar
+    refresh_calendar: Refresh
+    remove_external_calendar: Remove calendar
+    remove_external_calendar_confirm: Remove this external calendar and its events from the group calendar?
+    no_external_calendars: No external calendars connected yet
+    external_events_count: '%{count} events'
+    open_external_event: Open event link
+    external_source: External calendar

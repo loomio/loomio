@@ -1,30 +1,29 @@
 ---
 title: Wählen
-source_revision: c6076258c3438c0dd6dc8fbf1fc0b0df47c0aeb5
-source_file: docs/en/user_manual/polls/choose/index.md
+source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-01'
+  'on': '2026-11-22'
 sections:
-  introduction: f9d6a5bfb7445de0
-  when-to-use-choose: f8a798497cac5a43
-  example-set-a-planning-meeting-agenda: 32a94a916dbf84e5
-  set-up-the-poll: a16095b63c57e0c9
-  vote: d170451131c544cf
-  read-the-results: e675d12da1a4ba8a
+  introduction: 3570d7d235e7bfad
+  when-to-use-choose: 68cfcf5f85ef14c6
+  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
+  set-up-the-poll: 60f258f0eedb6323
+  vote: 958df5aed5589661
+  read-the-results: da240100a27bb2b4
   share-an-outcome: f6afc1713b921265
 generated:
-  introduction: ea93bd209b645538
-  when-to-use-choose: 2a6757d9d44dc26d
+  introduction: 4d2314110ad86b28
+  when-to-use-choose: c2603822f7797682
   example-set-a-planning-meeting-agenda: 5f4397d8a8e2fc1f
-  set-up-the-poll: e0f516e3930bd9be
-  vote: a1d8c64de3ca3263
-  read-the-results: 3806bf047596a58a
+  set-up-the-poll: 2cb90d7972c8d7c8
+  vote: abbbdf7d56ec2ccf
+  read-the-results: 3d6cdcdd06f6f1df
   share-an-outcome: 1ade3f43b17af736
 title_source: c7f937836f5d82d5
 title_generated: eda09c087d4db24d
 needs_review:
-  vote: use "Entscheidung" instead of "Abstimmung" for "decision"; use "Stimme" instead of "Abstimmung" for "vote"
   share-an-outcome: use "Fazit" instead of "Ergebnis" for "outcome"
 ---
 
@@ -32,7 +31,7 @@ needs_review:
 
 # Auswählen
 
-Auswählen ist eine einfache Abstimmung, mit der du die beliebteste Option finden oder eine engere Auswahl treffen kannst. Teilnehmende wählen eine oder mehrere Optionen aus, je nachdem, welche Grenzen du festlegst. Diese Abstimmungsart ist allgemein als Mehrfachauswahl bekannt.
+Auswählen ist eine einfache Abstimmung, mit der du die beliebteste Option finden oder eine engere Auswahl treffen kannst. Teilnehmende wählen eine oder mehrere Optionen aus, je nachdem, welche Grenzen du festlegst. Diese Abstimmungsart ist auch als Mehrfachauswahl bekannt.
 
 <!-- translation-section: when-to-use-choose -->
 
@@ -45,7 +44,7 @@ Verwende Auswählen, wenn sich die Optionen klar voneinander unterscheiden und d
 - zu entscheiden, welcher Entwurf in die nächste Runde kommen soll; oder
 - zu prüfen, welche Angebote Mitglieder nutzen möchten.
 
-Auswählen erfasst die Auswahl, aber nicht die Stärke oder Reihenfolge der Präferenzen einer Person. Verwende [Bewerten](/en/user_manual/polls/score/), um zu messen, wie stark die einzelnen Optionen unterstützt werden, [Verteilen](/en/user_manual/polls/allocate/), wenn das Budget begrenzt ist, oder [Ordnen](/en/user_manual/polls/rank/), wenn die Reihenfolge der Präferenzen wichtig ist.
+Auswählen erfasst die Auswahl, aber nicht die Stärke oder Reihenfolge der Präferenzen. Verwende [Bewerten](/en/user_manual/polls/score/), um zu messen, wie stark die einzelnen Optionen unterstützt werden, [Verteilen](/en/user_manual/polls/allocate/), wenn das Budget begrenzt ist, oder [Ordnen](/en/user_manual/polls/rank/), wenn die Reihenfolge der Präferenzen wichtig ist.
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
@@ -57,17 +56,17 @@ Die Oatmilk Cooperative muss entscheiden, welche Teile eines Versuchs mit Mehrwe
 
 ## Die Abstimmung einrichten
 
-Gib der Abstimmung eine konkrete Frage als Titel. Erkläre unter **Details**, was Teilnehmende berücksichtigen sollen und wie das Ergebnis verwendet wird. Füge alle verfügbaren Optionen hinzu und lege dann die **Mindestauswahl** und die **Maximale Auswahl** fest.
+Gib der Abstimmung eine konkrete Frage als Titel. Erkläre unter **Details**, was Teilnehmende berücksichtigen sollen und wie das Ergebnis verwendet wird. Füge jede Option hinzu und lege dann die **Mindestauswahl** und die **Maximale Auswahl** fest.
 
 ![](form.png)
 
 Setze beide Grenzen auf 1, wenn Teilnehmende genau eine Option auswählen müssen. Lege eine höhere maximale Auswahl fest, wenn du eine engere Auswahl treffen möchtest. Erlaube nicht so viele Auswahlmöglichkeiten, dass Teilnehmende fast jede Option auswählen können, denn dadurch wird das Ergebnis weniger aussagekräftig.
 
-Verwende das Stiftsymbol neben einer Option, um ihre Bedeutung oder eine weitere Erklärung hinzuzufügen. Das ist hilfreich, wenn ein kurzer Optionsname unterschiedlich verstanden werden könnte.
+Wähle das Stiftsymbol neben einer Option, um ihre Bedeutung oder eine weitere Erklärung hinzuzufügen. Das ist hilfreich, wenn ein kurzer Optionsname unterschiedlich verstanden werden könnte.
 
 ![](edit_option.png)
 
-Unter **Weitere Einstellungen** kann **Optionen in zufälliger Reihenfolge anzeigen** den Einfluss verringern, den es hat, wenn immer dieselbe Option zuerst angezeigt wird.
+Aktiviere unter **Weitere Einstellungen** die Einstellung **Optionen in zufälliger Reihenfolge anzeigen**, damit die erste Option keinen Vorteil erhält.
 
 ![](random_order.png)
 
@@ -75,21 +74,21 @@ Unter **Weitere Einstellungen** kann **Optionen in zufälliger Reihenfolge anzei
 
 ## Stimme abgeben
 
-Das Formular zur Stimmabgabe zeigt Teilnehmenden, wie viele Optionen sie auswählen dürfen. In diesem Beispiel wählt die abstimmende Person **Zeitplan für die Abholung bei Cafés** und **Ablauf der Reinigung** und gibt anschließend eine Begründung, die diese Auswahl mit dem Test verknüpft.
+Teilnehmende wählen ihre bevorzugten Optionen innerhalb der festgelegten Mindest- und Höchstgrenzen aus. In diesem Beispiel wählt die abstimmende Person **Zeitplan für die Abholung bei Cafés** und **Ablauf der Reinigung** und gibt anschließend eine Begründung für ihre Stimme, die diese Auswahl mit dem Versuch verknüpft.
 
 ![](voting.png)
 
-Eine Begründung kann zeigen, warum eine Option wichtig ist und welche Arbeiten Teilnehmende damit verbinden. Wenn Begründungen für die Entscheidung wichtig sind, konfiguriere die Einstellung für die Begründung der Stimme, bevor du die Abstimmung startest.
+Eine Begründung für die Stimme kann erklären, warum eine Option wichtig ist und welche Arbeiten Teilnehmende damit verbinden. Wenn Begründungen für die Entscheidung wichtig sind, lege vor dem Start der Abstimmung fest, dass eine Begründung für die Stimme erforderlich ist.
 
 <!-- translation-section: read-the-results -->
 
 ## Das Ergebnis lesen
 
-Das Ergebnis zeigt für jede Option ihren Anteil an allen ausgewählten Optionen, die Anzahl der Abstimmenden, die sie ausgewählt haben, und wer noch nicht abgestimmt hat. Da jede Person zwei Optionen auswählen konnte, beziehen sich die Prozentangaben auf die Auswahl und nicht auf den Anteil der Personen.
+Das Ergebnis zeigt für jede Option ihren Anteil an allen ausgewählten Optionen, die Anzahl der Abstimmenden, die sie ausgewählt haben, und wer noch nicht abgestimmt hat. Da jede Person zwei Optionen auswählen konnte, zeigen die Prozentangaben den Anteil an der gesamten Auswahl und nicht den Anteil der Personen.
 
 ![](results.png)
 
-In diesem Beispiel wurde **Zeitplan für die Abholung bei Cafés** dreimal ausgewählt. **Ablauf der Reinigung** und **Bericht zur Rückgabequote** wurden jeweils zweimal ausgewählt. Das Ergebnis spricht dafür, der Abholung bei Cafés die meiste Zeit auf der Tagesordnung einzuräumen. Für die gleichauf liegenden Themen muss die organisierende Person jedoch noch entscheiden, wie die verbleibende Zeit aufgeteilt wird.
+In diesem Beispiel wurde **Zeitplan für die Abholung bei Cafés** dreimal ausgewählt. **Ablauf der Reinigung** und **Bericht zur Rückgabequote** wurden jeweils zweimal ausgewählt. Das Ergebnis spricht dafür, der Abholung bei Cafés die meiste Zeit auf der Tagesordnung einzuräumen. Die organisierende Person entscheidet weiterhin, wie die verbleibende Zeit zwischen den gleichauf liegenden Themen aufgeteilt wird.
 
 <!-- translation-section: share-an-outcome -->
 

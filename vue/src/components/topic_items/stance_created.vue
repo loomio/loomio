@@ -13,7 +13,8 @@ export default {
     topic_item: Object,
     itemable: Object,
     collapsed: Boolean,
-    unread: Boolean
+    unread: Boolean,
+    focused: Boolean
   },
 
   computed: {

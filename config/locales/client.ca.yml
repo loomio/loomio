@@ -7,7 +7,6 @@ ca:
     ios_install_description: A Safari, obre Compartir i selecciona Afegeix a la pantalla d’inici
   start_trial:
     title: Inicieu una prova gratuïta de Loomio
-    intro: Gràcies pel teu interès en Loomio. Estem encantats d'oferir-vos una prova gratuïta de %{day} dies perquè pugueu veure si Loomio s'adapta bé a la vostra organització.
     lets_get_started: Comencem!
     your_name: El teu nom
     your_email: El teu email
@@ -26,6 +25,7 @@ ca:
     please_accept_the_terms: Accepteu els termes
     how_did_you_hear_about_loomio: Com vas saber parlar de Loomio?
     newsletter_intro: T'agradaria saber sobre noves funcions, entrevistes amb clients, casos d'estudi i anuncis de l'equip de Loomio?
+    intro: Aquesta part és fàcil — omple aquest formulari per començar la teva prova gratuïta
   tasks:
     tasks: Tasques
     your_tasks: Les teves tasques
@@ -43,6 +43,19 @@ ca:
     task_updated_not_done: Tasca marcada com a no feta
     no_tasks_assigned: No hi ha cap tasca assignada
     task_placeholder: Introdueix una tasca i {'@'}menciona algú per assignar-li-la
+    status_todo: Per fer
+    status_done: Fetes
+    due_any: Qualsevol data de venciment
+    due_overdue: Vençudes
+    due_next_7_days: Pròxims 7 dies
+    due_later: Més endavant
+    due_none: Sense data de venciment
+    assigned_anyone: Qualsevol
+    assigned_me: Assignades a mi
+    search_members: Cerca membres
+    search_tasks: Cerca tasques
+    no_open_tasks: No tens cap tasca pendent.
+    no_matching_tasks: Cap tasca coincideix amb els teus filtres.
   templates:
     template_gallery: Galeria de plantilles
     title_template: Plantilla %{title}
@@ -451,6 +464,8 @@ ca:
     title_label: Títol
     hint: 'Pista per la propera vegada: Subratlleu part del text abans de clicar "fixa".'
   change_volume_form:
+    mobile_channel: "Mòbil"
+    email_and_mobile_channel: "Correu electrònic i mòbil"
     context_title:
       thread: Configuració de notificacions de fils
       group: Configuració de notificacions de grup
@@ -616,6 +631,11 @@ ca:
   thread_nav:
     participants: Participants
   sidebar:
+    getting_started: "Primers passos"
+    get_mobile_app: "Baixa l'aplicació mòbil"
+    get_mobile_app_subtitle: "Utilitza Loomio al telèfon o a la tauleta"
+    add_profile_picture: "Afegeix una foto de perfil"
+    add_profile_picture_subtitle: "Ajuda la gent a reconèixer-te"
     my_groups: Els meus grups
     other_groups: Altres grups
     all_groups: Tots els grups
@@ -649,6 +669,7 @@ ca:
     direct_discussions: Discussions directes
     unread_discussions: Discussions no llegides
     unread_threads_count: Fils no llegits (%{count})
+    votes_count: 1 vot | {count} vots
   strand_nav:
     newest: Més recent
     oldest: Més antic
@@ -746,6 +767,7 @@ ca:
     dark_blue: Blau fosc
     whats_new: Què hi ha de nou?
     mobile_app_settings: Configuració mòbil
+    os: SO
   membership_card:
     group_members: Membres del grup
     poll_members: "%{pollType} membres"
@@ -1172,6 +1194,7 @@ ca:
     download_markdown: Descarregar Markdown
     markdown: Markdown
     vote_before_export: Vota abans d'exportar. Aquest fil té una enquesta que amaga els resultats fins que votes.
+    lock_thread_disabled_open_polls: Tanca les enquestes obertes abans de bloquejar aquest fil
   formatting:
     formatting_tools: Eines de formatació de text
     colors: Colors
@@ -1288,6 +1311,12 @@ ca:
     success: S'ha arxivat aquest grup, s'eliminarà de forma permanent en dues setmanes.
     scheduled_for_deletion: Està programat que aquest grup s'elimini permanentment d'aquí a 2 setmanes.
     deletion_after_grace_period: Aquest grup no està disponible i se suprimirà permanentment al cap de %{days} dies
+    discard_title: Retira el grup
+    discard_subgroup_title: Retira el subgrup
+    discard_parent_body: Aquest grup i els seus subgrups s'ocultaran immediatament i la seva subscripció a Loomio es cancel·larà. Les dades del grup no s'eliminen permanentment de manera automàtica i un administrador del lloc pot restaurar-les.
+    discard_body: Aquest subgrup s'ocultarà immediatament. Les dades del subgrup no s'eliminen permanentment de manera automàtica i un administrador del lloc pot restaurar-les.
+    discard_confirm: Escriu '%{name}' per confirmar
+    discard_success: Grup retirat. Les seves dades no s'eliminen permanentment de manera automàtica i un administrador del lloc pot restaurar-les
   group_page:
     stats: Estadístiques del grup
     threads: Fils
@@ -1582,6 +1611,15 @@ ca:
     reset_the_link: Restableix l'enllaç
     email_addresses_placeholder: p. ex. helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Formulari d'invitació
+    invite_link: Enllaç d'invitació
+    shareable_invitation_message_label: Missatge per copiar en un correu o xat
+    members_used: "%{used} de %{max} membres"
+    shareable_invitation_message: |-
+      He creat %{groupName} a %{site_name} perquè puguem debatre i prendre decisions junts. Uneix-t'hi amb aquest enllaç:
+      %{link}
+    trial_shareable_link_note: Copia l'enllaç d'invitació i envia'l per correu o xat per convidar gent al teu grup. Quan s'hi uneixin, els podràs enviar notificacions per correu i al mòbil directament des de Loomio. <a href="%{upgradeUrl}">Millora el teu pla</a> per enviar invitacions per correu.
+    include_intro_message: Inclou un missatge de presentació
+    trial_shareable_invitation_message: 'He iniciat una prova de 7 dies de %{site_name} per veure si ens pot ajudar a prendre decisions a %{groupName}. Fes clic en aquest enllaç per unir-t''hi i provar-ho: %{link}'
   memberships_page:
     members: Membres
     name_label: Nom
@@ -1632,6 +1670,19 @@ ca:
     message_user: Envia un missatge a %{name}
     recent_activity: Activitat recent
     no_recent_activity: Sense activitat recent
+    activity: Activitat
+    activity_count: Sense activitat recent | 1 element recent | %{count} elements recents
+    direct_threads: Fils directes
+    direct_threads_subtitle: Fils privats
+    threads_subtitle: Discussions & fils directes
+    threads_count: Cap fil | 1 fil | %{count} fils
+    no_threads: No hi ha fils per mostrar.
+    no_matching_threads: Cap fil coincideix amb aquests filtres.
+    no_direct_threads_with_user: Encara no hi ha fils directes amb %{name}.
+    polls_subtitle: Enquestes & propostes
+    polls_count: Cap enquesta | 1 enquesta | %{count} enquestes
+    groups_count: Cap grup | 1 grup | %{count} grups
+    no_groups: No hi ha grups per mostrar.
   contact_request_form:
     modal_title: Envia un correu electrònic a %{name}
     message_placeholder: Presenteu-vos i compartiu per què voleu entrar en contacte.
@@ -2032,6 +2083,11 @@ ca:
     name_gte_weighted_votes_cast: "%{name} necessita com a mínim un %{percent}% dels vots ponderats emesos"
     name_lte_weighted_votes_cast: "%{name} no pot superar el %{percent}% dels vots ponderats emesos"
   poll_common:
+    write_your_response: Escriu la teva resposta
+    rank_at_least_one_candidate: Ordena almenys un candidat
+    check_scores: Revisa les puntuacions
+    check_allocation: Revisa el repartiment de punts
+    reduce_allocation_by_points: Redueix el repartiment en %{count} punt | Redueix el repartiment en %{count} punts
     superseded: Substituït
     outdated: Antiquat
     need_help_with_templates: Necessites ajuda per crear les teves pròpies plantilles de decisió?
@@ -2184,6 +2240,7 @@ ca:
     unlocked: Desbloquejat
     no_threads_found_that_match_your_query_or_filters: No s'han trobat fils que coincideixin amb la consulta o els filtres.
     no_threads_found_that_match_your_filters: No s'han trobat fils que coincideixin amb els filtres
+    new_thread: Fil nou
   members_panel:
     bot: Bot
     everyone: Tothom
@@ -2730,15 +2787,20 @@ ca:
       party: Partit polític
       coop: Cooperativa
       union: Unió
-      board: Govern i juntes
       nonprofit: Sense ànim de lucre
-      membership: Organització de membres
       professional: Empresa de serveis professionals
-      self_managing: Organització autogestionada
       community: Comunitat
       government: Govern/Govern local
       other: Altres
-      cohousing: Co-vivència i cohabitatge
+      board: Juntes i comitès
+      membership: Organitzacions de membres
+      self_managing: Equips i cooperatives autogestionats
+      cohousing: Comunitats d'habitatge
+    category_descriptions:
+      board: Juntes, consells i grups de treball d'entitats sense ànim de lucre, empreses o comunitats
+      membership: Associacions, clubs, sindicats, partits polítics i moviments
+      self_managing: Cooperatives de treball, col·lectius i equips que decideixen per consell, consentiment o vot
+      cohousing: Cohabitatge, ecoviles, cooperatives d'habitatge, comunitats i associacions de propietaris
   report:
     start_on: Comença
     end_on: Acaba
@@ -3097,6 +3159,10 @@ ca:
   delete_discussion_form:
     discussion_deleted: Discussió suprimida
     body: Esteu segur que voleu eliminar aquest fil?
+    body_with_deletion: Aquest fil s'ocultarà immediatament i s'eliminarà permanentment al cap de %{days} dies.
+    body_reversible: Aquest fil s'ocultarà immediatament. Les seves dades no s'eliminen permanentment de manera automàtica i un administrador del lloc pot restaurar-les.
+    deleted_after_grace_period: Fil retirat. S'eliminarà permanentment al cap de %{days} dies
+    removed: Fil retirat. Les seves dades no s'eliminen permanentment de manera automàtica i un administrador del lloc pot restaurar-les
   move_discussion_form:
     title: Mou la discussió a un altre grup
     body: Grup de destinació
@@ -3109,6 +3175,10 @@ ca:
     direct_thread: Fil directe
     direct_thread_hint: Tothom qui ha participat conservarà l'accés. Tu i el creador del fil sereu administradors del fil.
     direct_thread_anonymous_poll: Els fils que contenen enquestes anònimes no es poden convertir en fils directes perquè això podria revelar qui ha votat.
+    members_losing_access: 'Persones que perdrien el permís per participar: %{count}'
+    keep_members_as_guests: Mantén aquestes persones com a convidades del fil
+    access_preview_error: No s'ha pogut comprovar qui perdria el permís per participar
+    guest_access_unavailable: No es pot donar accés com a convidat en moure aquest fil
   auth:
     oauth_cancelled: S'ha cancel·lat l'inici de sessió
     switching_accounts: Canvi de compte. Si us plau, inicia la sessió amb les dades del teu nou compte.
@@ -3275,3 +3345,130 @@ ca:
     bounced: Retorn notificat
     complained: Queixa per correu brossa notificada
     skipped: Correu no enviat
+  group_cards:
+    admins_count: 1 admin | {count} admins
+    members_count: 1 membre | {count} membres
+    delegates_count: 1 delegat | {count} delegats
+    polls_count: 1 enquesta | {count} enquestes
+    proposals_count: 1 proposta | {count} propostes
+    needs_your_vote: 1 necessita el teu vot | {count} necessiten el teu vot
+    no_open_polls: Cap enquesta oberta
+    browse_files: Mostra els fitxers
+    invite_get_started: Fes clic aquí per començar
+    threads: Fils
+    threads_count: 1 fil | {count} fils
+    view_threads: Mostra els fils
+    no_threads: Cap fil
+    this_group_only: Només aquest grup
+    my_subgroups: Els meus subgrups
+    all_subgroups: Tots els subgrups
+    filter_tags: Filtra etiquetes
+    filter_groups: Filtra grups
+    filter_subgroups: Filtra subgrups
+    filter_qualifier_unread: no llegits
+    filter_qualifier_direct: directes
+    filter_qualifier_locked: bloquejats
+    filter_qualifier_unlocked: desbloquejats
+    no_filtered_threads: No hi ha fils {filters}
+    no_filtered_threads_with_tag: 'No hi ha fils {filters} amb l''etiqueta: {tag}'
+    no_threads_with_tag: 'No hi ha fils amb l''etiqueta: {tag}'
+    recent_count: "{count} recents"
+    need_vote_count: 1 necessita un vot | {count} necessiten un vot
+    open_count: "{count} obertes"
+    files_count: 1 fitxer | {count} fitxers
+  onboarding_card:
+    verified_badge: Verificat
+    view_plans: Veure els plans
+    upgrade_now: Millora el pla ara
+    extend_trial_title: Desbloqueja 30 dies extra i una trucada de formació gratuïta
+    trial_verified: Hem vist el teu grup i som aquí per ajudar-te. Ja pots enviar invitacions per correu — continua per desbloquejar 30 dies extra, funcions Pro i una trucada de formació gratuïta amb el nostre equip.
+    trial_extended_title: 30 dies extra i una trucada de formació gratuïta desbloquejats
+    book_training_call: Reserva una trucada de formació
+    extend_trial_initial: Desbloqueja 30 dies extra i una trucada de formació gratuïta amb un membre de l'equip de Loomio quan {count} persones més s'uneixin al grup.
+    extend_trial_remaining: Desbloqueja 30 dies extra i una trucada de formació gratuïta amb un membre de l'equip de Loomio quan 1 persona més s'uneixi al grup. | Desbloqueja 30 dies extra i una trucada de formació gratuïta amb un membre de l'equip de Loomio quan {count} persones més s'uneixin al grup.
+    trial_extended_description: El teu període de prova s'ha ampliat 30 dies.
+    trial_approved: 'Prova aprovada: ja pots {link}'
+    invite_people_via_email: convidar persones per correu
+  dashboard_cards:
+    all_groups: Tots els grups
+    unread_count: "{count} no llegits"
+    direct: Directes
+    direct_count: "{count} directes"
+    people: Persones
+    recently_online: En línia fa poc
+    recently_online_count: "{count} en línia fa poc"
+    your_tasks: Les teves tasques
+    tasks_todo_count: "{count} per fer"
+    bookmarks_saved_count: "{count} desats"
+    search_people: Cerca persones
+    direct_thread: Fil directe
+    view_profile: Mostra el perfil
+    no_people_found: No s'ha trobat ningú
+  group_settings_panel:
+    subtitle: Opcions del grup
+    group_administration: Administració del grup
+    your_membership: La teva pertinença al grup
+    integrations_and_data: Integracions i dades
+    leave_or_delete: Surt o elimina
+    edit_group_description: Actualitza el nom, la descripció, el logotip, la foto de portada, la privacitat i els permisos dels membres del grup.
+    edit_tags_description: Crea, canvia el nom, fusiona i assigna colors a les etiquetes que organitzen fils i enquestes.
+    manage_subscription_description: Consulta el teu pla, les dades de facturació i els límits de membres.
+    change_volume_description: Tria amb quina freqüència reps notificacions per correu i notificacions push d'aquest grup.
+    email_group_description: Inicia un fil nou en aquest grup enviant un correu a aquesta adreça.
+    group_stats_description: Consulta l'activitat dels membres i la participació en fils i votacions al llarg del temps.
+    become_coordinator_description: Obtén permisos d'admin del grup.
+    chatbots_description: Connecta Slack, Mattermost, Discord o altres eines de xat per publicar novetats del grup.
+    api_docs_description: Configura l'accés a l'API i els webhooks per integrar Loomio amb les teves eines.
+    export_data_description: Descarrega una còpia dels fils, les enquestes, els comentaris i els membres d'aquest grup.
+    leave_group_description: Surt d'aquest grup i deixa de rebre'n notificacions.
+    destroy_group_description: Programa l'eliminació definitiva d'aquest grup i del seu contingut.
+    email_group_title: Envia un correu per iniciar un fil
+  pagination:
+    page_of: Pàgina {page} de {total}
+    previous_page: Pàgina anterior
+    next_page: Pàgina següent
+    sort_by: Ordena per
+    per_page: Per pàgina
+    jump_to_page: Ves a la pàgina
+    sort:
+      recent_activity: Activitat recent
+      newest: Més recents
+      oldest: Més antics
+      closing_soon: Tan =quen aviat
+      name: Nom
+      last_seen: Última visita
+  onboarding_prompt:
+    title: Explica'ns una mica com és el teu grup
+    subtitle: Ens ajuda a adaptar els consells i el suport durant la prova
+    pain_points_label: Què us dificulta avançar ara mateix?
+    pain_points_hint: Tria'n fins a 2
+    description_label: Quina finalitat té aquest grup?
+    description_hint: Ho veuran les persones que convidis
+    trial_intent_label: Quina discussió o decisió tens més present ara mateix?
+    trial_intent_placeholder: Opcional
+    skip: Omet
+    save: Desa
+    saved: Desat
+    pains:
+      too_many_meetings: Reunions que s'allarguen / massa reunions
+      confusing_email_or_chat: Fils de correu o xats desordenats
+      decisions_get_stuck: Decisions encallades
+      not_everyone_can_participate: Costa que tothom hi participi
+      poor_decision_records: Les decisions i els motius no queden ben recollits
+      few_voices_dominate: Unes poques veus dominen
+      unclear_who_decides: No queda clar qui decideix
+      voting_without_discussion: Votacions sense prou discussió
+  user_settings_page:
+    profile_and_preferences: Perfil i preferències
+    security_and_accounts: Seguretat i comptes
+    deactivate_or_delete: Desactiva o suprimeix
+    edit_profile_description: Actualitza el teu nom, correu, foto de perfil, fus horari i idioma.
+    notification_preferences_description: Tria com i quan reps notificacions per correu i notificacions push.
+    mobile_settings_description: Gestiona la configuració de notificacions i del dispositiu per a l'app mòbil.
+    theme_description: Tria el mode clar, fosc o el del teu dispositiu.
+    change_password_description: Actualitza la contrasenya que fas servir per iniciar sessió.
+    passkeys_description: Inicia sessió de manera ràpida i segura amb una clau d'accés al teu dispositiu.
+    api_access: Accés a l'API
+    api_access_description: Consulta la teva clau d'API d'usuari i els identificadors dels grups per connectar agents i altres eines.
+    merge_accounts_description: Fusiona un altre compte de Loomio amb aquest.
+    sign_out_description: Tanca la sessió de Loomio en aquest dispositiu.

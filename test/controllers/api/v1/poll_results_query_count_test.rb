@@ -15,7 +15,18 @@ require 'test_helper'
 # Loading the collection before choosing its serializer removed three more
 # poll-index queries, lowering that baseline from 35 to 32. Showing a poll
 # looks up the viewer's membership once to accept a pending invitation, which
-# raised the show baseline from 26 to 27.
+# raised the show baseline from 26 to 27. Reusing hydrated groups removed
+# a parent-ID lookup, lowering the show/index baselines to 26/31.
+# Consistent subscription payloads removed the viewer permission lookup,
+# lowering the current show/index baselines from 25/30 to 24/29.
+# Enforcing managed spam rules adds one rule-snapshot query per request,
+# raising the show/index baselines to 25/30 without per-poll queries.
+# Group serialization now includes one batched query for active_polls_count
+# via RecordCache, raising the show/index baselines to 26/31 without
+# per-poll or per-option growth.
+# Topic serialization now includes one batched query for active_polls_count
+# via RecordCache (replacing the stored column), raising the show/index
+# baselines to 27/32 without per-poll or per-option growth.
 #
 # Weighted polls may add a constant number of queries, but their cost must not
 # grow with the number of options, voters, or polls faster than unweighted

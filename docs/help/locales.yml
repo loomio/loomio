@@ -51,3 +51,33 @@ ja:
 be:
   name: Беларуская
   published: true
+ko:
+  name: 한국어
+  published: true
+pl:
+  name: Polski
+  published: true
+sv:
+  name: Svenska
+  published: true
+da:
+  name: Dansk
+  published: true
+ca:
+  name: Català
+  published: true
+nb:
+  name: Norsk bokmål
+  published: true
+cs:
+  name: Čeština
+  published: true
+lt:
+  name: Lietuvių
+  published: true
+et:
+  name: Eesti
+  published: true
+lv:
+  name: Latviešu
+  published: true

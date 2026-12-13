@@ -423,6 +423,10 @@ class GroupExportService
             COLUMNS_RENAMED.fetch(table, {}).each do |before, after|
               attrs[after] = attrs.delete(before) if attrs.key?(before)
             end
+            # Older exports record task completion in both done and done_at.
+            if table == 'tasks' && attrs.key?('done')
+              attrs['done_at'] = attrs.delete('done') ? (attrs['done_at'] || attrs['updated_at']) : nil
+            end
             if %w[polls poll_templates].include?(table) && attrs['notify_on_closing_soon'] == 'undecided_voters'
               attrs['notify_on_closing_soon'] = 'voters_uncast'
             end
@@ -471,7 +475,6 @@ class GroupExportService
         User.update_membership_counts_for_ids((migrate_ids['users']&.values || []) + membership_user_ids)
         topic_ids = migrate_ids['topics']&.values || []
         Topic.where(id: topic_ids).order(:id).each do |topic|
-          topic.recount_active_polls!
           RecordCounts.recount!(topic) { { seen_by_count: topic.topic_readers.where.not(last_read_at: nil).count } }
         end
         legacy_root_ids = datas.filter_map do |data|
@@ -625,13 +628,18 @@ class GroupExportService
     attrs['recipient_context'] = recipient_context
   end
 
+  # Translates single or comma-separated audience IDs (e.g. "group-10,delegates-12").
   def self.translate_recipient_audience(audience, group_ids)
-    match = audience.to_s.match(/\A(group|delegates)-(\d+)\z/)
-    return audience unless match
+    return audience if audience.blank?
 
-    group_id_old = match[2].to_i
-    group_id_new = group_ids&.fetch(group_id_old, group_id_old) || group_id_old
-    "#{match[1]}-#{group_id_new}"
+    audience.to_s.split(",").map do |part|
+      match = part.strip.match(/\A(group|delegates)-(\d+)\z/)
+      next part unless match
+
+      group_id_old = match[2].to_i
+      group_id_new = group_ids&.fetch(group_id_old, group_id_old) || group_id_old
+      "#{match[1]}-#{group_id_new}"
+    end.join(",")
   end
 
   def self.translate_ids(ids, id_map)

@@ -42,8 +42,7 @@ export default {
 <template lang="pug">
 v-card.auth-complete(
   :title="$t('auth_form.check_your_email')"
-  v-submit-on-mod-enter="submit"
-  @keydown.enter.exact="submit()")
+  v-submit-on-mod-enter.enter="submit")
   template(v-slot:append)
     auth-back-button(@click="back")
   v-sheet.mx-4.text-center

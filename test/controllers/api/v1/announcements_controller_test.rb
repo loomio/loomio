@@ -19,6 +19,116 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
   end
 
   # Count tests
+  test "direct discussion recipient previews enforce group membership when public signup is enabled" do
+    actor = users(:guest_normal)
+    assert_empty actor.group_ids
+    AppConfig.stub(:app_features, AppConfig.app_features.merge(create_user: true)) do
+      [actor, users(:user)].each do |user|
+        sign_in user
+        assert_no_difference ["Discussion.count", "Topic.count", "Notification.count"] do
+          get :search, params: {q: @admin.username}
+          assert_response user == actor ? :forbidden : :success
+
+          get :count, params: {recipient_emails_cmr: "invitee@example.com"}
+          assert_response user == actor ? :forbidden : :success
+        end
+      end
+    end
+  end
+
+  test "direct discussion recipient previews allow verified guests when public signup is disabled" do
+    actor = users(:guest_normal)
+    assert_empty actor.group_ids
+    sign_in actor
+    AppConfig.stub(:app_features, AppConfig.app_features.merge(create_user: false)) do
+      get :search, params: {q: @admin.username}
+      assert_response :success
+
+      get :count, params: {recipient_emails_cmr: "invitee@example.com"}
+      assert_response :success
+    end
+  end
+
+  test "direct discussion recipient previews require verified sign in" do
+    actor = users(:guest_normal)
+    actor.update!(email_verified: false)
+    sign_in actor
+    AppConfig.stub(:app_features, AppConfig.app_features.merge(create_user: false)) do
+      get :search, params: {q: @admin.username}
+      assert_response :forbidden
+      get :count, params: {recipient_emails_cmr: "invitee@example.com"}
+      assert_response :forbidden
+
+      sign_out actor
+      get :search, params: {q: @admin.username}
+      assert_response :unauthorized
+      get :count, params: {recipient_emails_cmr: "invitee@example.com"}
+      assert_response :unauthorized
+    end
+  end
+
+  test "new discussion previews offer and expand the current group without creating a thread" do
+    @group.update!(members_can_announce: true, members_can_add_members: false)
+    sign_in users(:user)
+    target = { group_id: @group.id }
+    audience = "group"
+    expected_ids = @group.members.active.humans.where.not(id: users(:user).id).pluck(:id).sort
+
+    assert_no_difference ["Discussion.count", "Topic.count", "Notification.count"] do
+      get :available_audiences, params: target
+      assert_response :success
+      assert_includes JSON.parse(response.body).fetch("audiences").pluck("id"), audience
+
+      get :audience, params: target.merge(recipient_audience: audience)
+      assert_response :success
+      assert_equal expected_ids, JSON.parse(response.body).fetch("users").pluck("id").sort
+
+      get :count, params: target.merge(recipient_audience: audience)
+      assert_response :success
+      assert_equal expected_ids.size, JSON.parse(response.body).fetch("count")
+
+      get :search, params: target.merge(q: @admin.username)
+      assert_response :success
+      assert_includes JSON.parse(response.body).fetch("users").pluck("id"), @admin.id
+    end
+  end
+
+  test "new discussion previews enforce group notification permission" do
+    @group.update!(members_can_announce: false)
+    sign_in users(:user)
+    target = { group_id: @group.id }
+    audience = "group"
+
+    get :available_audiences, params: target
+    assert_response :success
+    refute_includes JSON.parse(response.body).fetch("audiences").pluck("id"), audience
+
+    [:audience, :count].each do |action|
+      get action, params: target.merge(recipient_audience: audience)
+      assert_response :forbidden
+    end
+  end
+
+  test "new discussion previews deny nonmembers even when they can start public group threads" do
+    group = groups(:public_group)
+    group.update!(non_members_can_start_discussions: true)
+    sign_in @alien
+
+    [:available_audiences, :audience, :count, :search].each do |action|
+      get action, params: { group_id: group.id, recipient_audience: "group", q: @admin.username }
+      assert_response :forbidden
+    end
+  end
+
+  test "new discussion previews require sign in and reject unrelated audiences" do
+    get :audience, params: { group_id: @group.id, recipient_audience: "group-#{groups(:alien_group).id}" }
+    assert_response :not_found
+
+    sign_out @admin
+    get :available_audiences, params: { group_id: @group.id }
+    assert_response :unauthorized
+  end
+
   test "count returns a count of recipients" do
     hex = SecureRandom.hex(4)
     bill = User.create!(name: "bill#{hex}", email: "bill#{hex}@example.com", username: "bill#{hex}")
@@ -280,6 +390,7 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
 
     assert_equal subgroup.name, subgroup_audience.fetch("name")
     assert_equal 1, subgroup_audience.fetch("size")
+    refute_includes audiences.pluck("id"), "group"
     refute audiences.any? { |audience| audience["id"] == "group-#{@group.id}" }
   end
 
@@ -913,7 +1024,7 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
   end
 
   test "topic create explains when subscription does not allow guests" do
-    Subscription.for(@group).update!(allow_guests: false)
+    Subscription.for!(@group).update!(allow_guests: false)
 
     post :create, params: { topic_id: @discussion.topic_id, recipient_emails: ['jim@example.com'] }
 
@@ -1328,5 +1439,93 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
     end
 
     assert_response :not_found
+  end
+
+  test "topic count and create support inviting multiple groups at once without duplicates" do
+    hex = SecureRandom.hex(4)
+    alice = User.create!(name: "alice#{hex}", email: "alice#{hex}@example.com", username: "alice#{hex}")
+    bob = User.create!(name: "bob#{hex}", email: "bob#{hex}@example.com", username: "bob#{hex}")
+    carol = User.create!(name: "carol#{hex}", email: "carol#{hex}@example.com", username: "carol#{hex}")
+    sub_a = Group.create!(name: "Sub A #{hex}", parent: @group, group_privacy: @group.group_privacy, handle: "#{@group.handle}-suba-#{hex}")
+    sub_b = Group.create!(name: "Sub B #{hex}", parent: @group, group_privacy: @group.group_privacy, handle: "#{@group.handle}-subb-#{hex}")
+
+    sub_a.add_admin!(@admin)
+    sub_b.add_admin!(@admin)
+    sub_a.add_member!(alice, inviter: @admin)
+    sub_a.add_member!(bob, inviter: @admin)
+    sub_b.add_member!(bob, inviter: @admin)
+    sub_b.add_member!(carol, inviter: @admin)
+
+    audience = "group-#{sub_a.id},group-#{sub_b.id}"
+
+    get :count, params: { topic_id: @discussion.topic.id, recipient_audience: audience }
+    assert_response :success
+    assert_equal 3, JSON.parse(response.body).fetch("count")
+
+    assert_difference -> { Notification.where(kind: "discussion_announced").count }, 1 do
+      post :create, params: { topic_id: @discussion.topic.id, recipient_audience: audience }
+    end
+
+    assert_response :success
+    reader_user_ids = JSON.parse(response.body).fetch("topic_readers").pluck("user_id").sort
+    assert_equal [alice.id, bob.id, carol.id].sort, reader_user_ids
+
+    notification = Notification.where(kind: "discussion_announced").order(:id).last
+    assert_equal audience, notification.recipient_audience
+    assert_equal [alice.id, bob.id, carol.id].sort, notification.recipient_user_ids.sort
+  end
+
+  test "topic create rejects multiple audiences when any audience is unauthorized or from another org" do
+    hex = SecureRandom.hex(4)
+    alice = User.create!(name: "alice#{hex}", email: "alice#{hex}@example.com", username: "alice#{hex}")
+    member = users(:user)
+    sub_allowed = Group.create!(name: "Allowed #{hex}", parent: @group, group_privacy: @group.group_privacy, handle: "#{@group.handle}-allow-#{hex}", members_can_announce: true)
+    sub_denied = Group.create!(name: "Denied #{hex}", parent: @group, group_privacy: @group.group_privacy, handle: "#{@group.handle}-deny-#{hex}", members_can_announce: false)
+
+    sub_allowed.add_admin!(@admin)
+    sub_allowed.add_member!(member, inviter: @admin)
+    sub_allowed.add_member!(alice, inviter: @admin)
+    sub_denied.add_member!(member, inviter: @admin)
+    sub_denied.add_member!(alice, inviter: @admin)
+
+    sign_in member
+    assert_no_difference ["TopicReader.count", "Notification.count"] do
+      post :create, params: {
+        topic_id: @discussion.topic.id,
+        recipient_audience: "group-#{sub_allowed.id},group-#{sub_denied.id}"
+      }
+    end
+    assert_response :forbidden
+
+    sign_in @admin
+    assert_no_difference ["TopicReader.count", "Notification.count"] do
+      post :create, params: {
+        topic_id: @discussion.topic.id,
+        recipient_audience: "group-#{sub_allowed.id},group-#{groups(:alien_group).id}"
+      }
+    end
+    assert_response :not_found
+  end
+
+  test "topic create with multiple groups enforces add_guests permission" do
+    hex = SecureRandom.hex(4)
+    outsider = User.create!(name: "out#{hex}", email: "out#{hex}@example.com", username: "out#{hex}")
+    member = users(:user)
+    @group.update!(members_can_add_guests: false, members_can_announce: true)
+    sub_a = Group.create!(name: "Sub A #{hex}", parent: @group, group_privacy: @group.group_privacy, handle: "#{@group.handle}-ga-#{hex}", members_can_announce: true)
+    sub_b = Group.create!(name: "Sub B #{hex}", parent: @group, group_privacy: @group.group_privacy, handle: "#{@group.handle}-gb-#{hex}", members_can_announce: true)
+
+    sub_a.add_member!(member, inviter: @admin)
+    sub_b.add_member!(member, inviter: @admin)
+    sub_b.add_member!(outsider, inviter: @admin)
+
+    sign_in member
+    assert_no_difference ["TopicReader.count", "Notification.count"] do
+      post :create, params: {
+        topic_id: @discussion.topic.id,
+        recipient_audience: "group-#{sub_a.id},group-#{sub_b.id}"
+      }
+    end
+    assert_response :forbidden
   end
 end

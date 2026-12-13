@@ -2,7 +2,7 @@ class EventMailer < ApplicationMailer
   after_deliver :record_calendar_delivery
 
   def invitation(invitation_id)
-    @calendar_invitation = CalendarInvitation.find(invitation_id)
+    @calendar_invitation = CalendarInvitation.find(invitation_id).rotate_for_current_email!
     poll = @calendar_invitation.poll
     recipient = @calendar_invitation.user
     return unless @calendar_invitation.available?
@@ -19,7 +19,7 @@ class EventMailer < ApplicationMailer
         format.ics { render plain: calendar, content_type: "text/calendar; method=#{method}; charset=UTF-8" }
       end
     end
-    calendar_method!(method)
+    calendar_message!(method)
   end
 
   private

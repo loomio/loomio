@@ -23,12 +23,6 @@ Loomio supports "Reply by email" and to enable this you need an MX record so mai
 MX loomio.example.com, loomio.example.com, priority 0
 ```
 
-Additionally, create a CNAME record for the collaborative editing server.
-
-```
-CNAME hocuspocus.loomio.example.com, loomio.example.com
-```
-
 ### Firewall
 It's up to you to configure a firewall, but Loomio needs inbound traffic on ports 25, 80 and 443
 
@@ -88,7 +82,7 @@ The commands below assume this is your working directory.
 Create `.env` with your Loomio hostname and contact email:
 
 ```sh
-./create_env.sh loomio.example.com admin@loomio.example.com
+./create_env.sh loomio.example.com admin@example.org
 ```
 
 The script replaces every `REPLACE_WITH_...` placeholder, generates the PostgreSQL, Rails, inbound-email, and VAPID secrets, and writes `.env` with mode `0600`. It refuses to overwrite an existing `.env`.

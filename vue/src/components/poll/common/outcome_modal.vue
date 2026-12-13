@@ -3,7 +3,6 @@ import Records from '@/shared/services/records';
 import Flash from '@/shared/services/flash';
 import EventBus from '@/shared/services/event_bus';
 import Session        from '@/shared/services/session';
-import AbilityService from '@/shared/services/ability_service';
 
 import { map, sortBy, head } from 'lodash-es';
 import { format, formatDistance, parse, startOfHour, isValid, addHours, isAfter, parseISO } from 'date-fns';
@@ -84,7 +83,8 @@ export default {
 
     newRecipients(val) {
       this.recipients = val;
-      this.outcome.recipientAudience = (val.find(i => i.type === 'audience') || {}).id;
+      const audienceIds = val.filter(i => i.type === 'audience').map(i => i.id);
+      this.outcome.recipientAudience = audienceIds.length ? audienceIds.join(',') : null;
       this.outcome.recipientUserIds = map(filter(val, o => o.type === 'user'), 'id');
       this.outcome.recipientEmails = map(filter(val, o => o.type === 'email'), 'name');
     }

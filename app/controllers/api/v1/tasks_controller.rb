@@ -1,11 +1,28 @@
 class Api::V1::TasksController < Api::V1::RestfulController
   def index
-    # return tasks
+    if params[:group_id].present?
+      group = Group.kept.find(params[:group_id])
+      current_user.ability.authorize!(:show, group)
 
-    self.collection = Task.joins('left outer join tasks_users on tasks_users.task_id = tasks.id')
-        .where("author_id = :user_id OR doer_id = :user_id OR tasks_users.user_id = :user_id", user_id: current_user.id)
-        .distinct
-        .select { |task| current_user.can?(:show, task) }
+      group_ids = case params[:subgroups]
+      when 'mine'
+        [ group.id ] | (current_user.group_ids & group.id_and_subgroup_ids)
+      when 'all'
+        [ group.id ] | group.all_subgroups.kept.select { |sg| current_user.can?(:show, sg) }.map(&:id)
+      else
+        [ group.id ]
+      end
+
+      scope = group_tasks_scope(group_ids)
+      scope = tasks_for_user(scope, params[:user_id].to_i) if params[:user_id].present?
+
+      self.collection = filter_visible_tasks(scope.includes(:record, :tasks_users, :author).to_a)
+    else
+      tasks = tasks_for_user(Task.kept, current_user.id)
+          .includes(:record, :tasks_users, :author)
+          .to_a
+      self.collection = filter_visible_tasks(tasks)
+    end
 
     respond_with_collection
   end
@@ -40,6 +57,138 @@ class Api::V1::TasksController < Api::V1::RestfulController
   end
 
   private
+
+  def tasks_for_user(scope, user_id)
+    scope.where(
+      "tasks.author_id = :uid OR tasks.doer_id = :uid OR tasks.id IN (SELECT task_id FROM tasks_users WHERE user_id = :uid)",
+      uid: user_id
+    )
+  end
+
+  def filter_visible_tasks(tasks)
+    tasks = tasks.select { |task| task.record.present? }
+    return [] if tasks.empty?
+
+    discussion_ids = []
+    discussion_topic_ids = []
+    poll_ids = []
+    kept_comments = []
+
+    tasks.each do |task|
+      case task.record
+      when Discussion
+        if task.record.topic_id.present?
+          discussion_ids << task.record.id
+          discussion_topic_ids << task.record.topic_id
+        end
+      when Poll
+        poll_ids << task.record.id
+      when Outcome
+        poll_ids << task.record.poll_id if task.record.poll_id.present?
+      when Comment
+        kept_comments << task.record if task.record.kept?
+      end
+    end
+
+    comment_topic_map = {}
+    comment_topics = {}
+    if kept_comments.any?
+      comment_topic_map = TopicItem
+        .where(itemable_type: 'Comment', itemable_id: kept_comments.map(&:id))
+        .pluck(:itemable_id, :topic_id)
+        .to_h
+
+      kept_comments.each do |comment|
+        next if comment_topic_map.key?(comment.id)
+        topic_id = comment.parent&.topic_id
+        comment_topic_map[comment.id] = topic_id if topic_id.present?
+      end
+
+      comment_topic_ids = comment_topic_map.values.compact.uniq
+      if comment_topic_ids.any?
+        Topic.where(id: comment_topic_ids, discarded_at: nil)
+             .pluck(:id, :topicable_type, :topicable_id)
+             .each do |topic_id, topicable_type, topicable_id|
+          comment_topics[topic_id] = [ topicable_type, topicable_id ]
+          if topicable_type == 'Discussion'
+            discussion_topic_ids << topic_id
+            discussion_ids << topicable_id
+          elsif topicable_type == 'Poll'
+            poll_ids << topicable_id
+          end
+        end
+      end
+    end
+
+    visible_discussion_ids = if discussion_topic_ids.any?
+      TopicQuery.visible_to(user: current_user, topic_ids: discussion_topic_ids.uniq)
+                .except(:includes)
+                .where(topicable_type: 'Discussion', topicable_id: discussion_ids.uniq)
+                .pluck(:topicable_id)
+                .to_set
+    else
+      Set.new
+    end
+
+    visible_poll_ids = if poll_ids.any?
+      PollQuery.visible_to(user: current_user, chain: Poll.kept, poll_ids: poll_ids.uniq)
+               .pluck(:id)
+               .to_set
+    else
+      Set.new
+    end
+
+    group_visibility = {}
+
+    tasks.select do |task|
+      record = task.record
+      case record
+      when Discussion
+        visible_discussion_ids.include?(record.id)
+      when Poll
+        visible_poll_ids.include?(record.id)
+      when Outcome
+        visible_poll_ids.include?(record.poll_id)
+      when Comment
+        next false unless record.kept?
+        topicable_type, topicable_id = comment_topics[comment_topic_map[record.id]]
+        case topicable_type
+        when 'Discussion' then visible_discussion_ids.include?(topicable_id)
+        when 'Poll' then visible_poll_ids.include?(topicable_id)
+        else false
+        end
+      when Group
+        group_visibility.fetch(record.id) { group_visibility[record.id] = current_user.can?(:show, record) }
+      else
+        current_user.can?(:show, record)
+      end
+    end
+  end
+
+  def group_tasks_scope(group_ids)
+    discussion_ids = Discussion.kept.joins(:topic).where(topics: { group_id: group_ids, discarded_at: nil }).select(:id)
+    poll_ids = Poll.kept.joins(:topic).where(topics: { group_id: group_ids, discarded_at: nil }).select(:id)
+    comment_ids = Comment.kept
+      .joins("INNER JOIN topic_items ON topic_items.itemable_type = 'Comment' AND topic_items.itemable_id = comments.id")
+      .joins("INNER JOIN topics ON topics.id = topic_items.topic_id")
+      .where(topics: { group_id: group_ids, discarded_at: nil })
+      .select(:id)
+    outcome_ids = Outcome.joins(poll: :topic).where(topics: { group_id: group_ids, discarded_at: nil }, polls: { discarded_at: nil }).select(:id)
+
+    Task.kept.where(
+      "(tasks.record_type = 'Discussion' AND tasks.record_id IN (:discussion_ids)) OR " \
+      "(tasks.record_type = 'Poll' AND tasks.record_id IN (:poll_ids)) OR " \
+      "(tasks.record_type = 'Comment' AND tasks.record_id IN (:comment_ids)) OR " \
+      "(tasks.record_type = 'Outcome' AND tasks.record_id IN (:outcome_ids)) OR " \
+      "(tasks.record_type = 'Group' AND tasks.record_id IN (:group_ids))",
+      discussion_ids: discussion_ids,
+      poll_ids: poll_ids,
+      comment_ids: comment_ids,
+      outcome_ids: outcome_ids,
+      group_ids: group_ids
+    )
+  end
+
   def record
     load_and_authorize(:group, optional: true)      ||
     load_and_authorize(:discussion, optional: true) ||

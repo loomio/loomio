@@ -1,11 +1,13 @@
 supported:
   - be
   - ca
+  - cs
   - da
   - de
   - el
   - en
   - es
+  - et
   - fi
   - fr
   - he
@@ -13,6 +15,10 @@ supported:
   - hu
   - it
   - ja
+  - ko
+  - lt
+  - lv
+  - nb
   - nl_NL
   - pl
   - pt_BR
@@ -28,3 +34,4 @@ fallbacks:
   zh: zh_CN
   pt: pt_BR
   nl: nl_NL
+  "no": nb

@@ -7,7 +7,6 @@ el:
     ios_install_description: Στο Safari, ανοίξτε την Κοινοποίηση και επιλέξτε Προσθήκη στην οθόνη Αφετηρίας
   start_trial:
     title: Ξεκινήστε μια δωρεάν δοκιμή του Loomio
-    intro: Σας ευχαριστούμε για το ενδιαφέρον σας για το Loomio. Είμαστε στην ευχάριστη θέση να σας προσφέρουμε μια δωρεάν δοκιμή %{day}-ημέρας, ώστε να μπορείτε να δείτε εάν το Loomio είναι κατάλληλο για τον οργανισμό σας.
     lets_get_started: Ας αρχίσουμε!
     your_name: Το όνομα σου
     your_email: Η διεύθυνση του ηλεκτρονικού σου ταχυδρομείου
@@ -26,6 +25,7 @@ el:
     please_accept_the_terms: Παρακαλώ αποδεχτείτε τους όρους
     how_did_you_hear_about_loomio: Πώς μάθατε για το Loomio;
     newsletter_intro: Θα θέλατε να μάθετε για νέες δυνατότητες, συνεντεύξεις πελατών, μελέτες περιπτώσεων και ανακοινώσεις από την ομάδα Loomio;
+    intro: Αυτό είναι εύκολο — συμπληρώστε τη φόρμα για να ξεκινήσετε τη δωρεάν δοκιμή σας
   tasks:
     tasks: Καθήκοντα
     your_tasks: Τα καθήκοντά σας
@@ -43,6 +43,19 @@ el:
     task_updated_not_done: Η εργασία επισημάνθηκε ως μη ολοκληρωμένη
     no_tasks_assigned: Δεν σας έχουν ανατεθεί εργασίες
     task_placeholder: Εισαγάγετε μια εργασία και {'@'}αναφέρετε κάποιον για να την αναθέσει
+    status_todo: Προς ολοκλήρωση
+    status_done: Ολοκληρωμένες
+    due_any: Οποιαδήποτε ημερομηνία λήξης
+    due_overdue: Εκπρόθεσμες
+    due_next_7_days: Επόμενες 7 μέρες
+    due_later: Αργότερα
+    due_none: Χωρίς ημερομηνία λήξης
+    assigned_anyone: Οποιοσδήποτε
+    assigned_me: Ανατεθειμένες σε εμένα
+    search_members: Αναζήτηση μελών
+    search_tasks: Αναζήτηση εργασιών
+    no_open_tasks: Δεν έχετε ανοιχτές εργασίες.
+    no_matching_tasks: Καμία εργασία δεν ταιριάζει με τα φίλτρα σας.
   templates:
     template_gallery: Γκαλερί προτύπων
     title_template: Πρότυπο %{title}
@@ -449,6 +462,8 @@ el:
     title_label: Τίτλος
     hint: 'Συμβουλή για την επόμενη φορά: Δοκιμάστε να επισημάνετε κάποιο κείμενο προτού κάνετε κλικ στο "Καρφίτσωμα".'
   change_volume_form:
+    mobile_channel: "Κινητό"
+    email_and_mobile_channel: "Email και κινητό"
     context_title:
       thread: Ρυθμίσεις ειδοποιήσεων νήματος
       group: Ρυθμίσεις ειδοποιήσεων ομάδας
@@ -614,6 +629,11 @@ el:
   thread_nav:
     participants: Συμμετέχοντες
   sidebar:
+    getting_started: "Ξεκινώντας"
+    get_mobile_app: "Αποκτήστε την εφαρμογή"
+    get_mobile_app_subtitle: "Χρησιμοποιήστε το Loomio στο τηλέφωνο ή το tablet σας"
+    add_profile_picture: "Προσθήκη φωτογραφίας προφίλ"
+    add_profile_picture_subtitle: "Βοηθήστε τους άλλους να σας αναγνωρίζουν"
     my_groups: Οι ομάδες μου
     other_groups: Άλλες ομάδες
     all_groups: Όλες οι ομάδες
@@ -647,6 +667,7 @@ el:
     direct_discussions: Άμεσες συζητήσεις
     unread_discussions: Μη αναγνωσμένες συζητήσεις
     unread_threads_count: Μη αναγνωσμένα νήματα (%{count})
+    votes_count: 1 ψήφος | {count} ψήφοι
   strand_nav:
     newest: Νεότερο
     oldest: Το πιο παλιό
@@ -744,6 +765,7 @@ el:
     dark_blue: Σκούρο μπλε
     whats_new: Τι νέο υπάρχει
     mobile_app_settings: Ρυθμίσεις κινητού
+    os: Σύστημα
   membership_card:
     group_members: Μέλη ομάδας
     poll_members: "%{pollType} μέλη"
@@ -1166,6 +1188,7 @@ el:
     download_markdown: Λήψη Markdown
     markdown: Markdown
     vote_before_export: Ψηφίστε πριν από την εξαγωγή. Αυτό το νήμα έχει μια δημοσκόπηση που αποκρύπτει τα αποτελέσματα μέχρι να ψηφίσετε.
+    lock_thread_disabled_open_polls: Κλείστε τις ανοιχτές δημοσκοπήσεις πριν κλειδώσετε αυτό το νήμα
   formatting:
     formatting_tools: Εργαλεία μορφοποίησης κειμένου
     colors: Χρωματιστά
@@ -1282,6 +1305,12 @@ el:
     success: Αυτή η ομάδα έχει αρχειοθετηθεί και έχει προγραμματιστεί για οριστική διαγραφή σε 2 εβδομάδες.
     scheduled_for_deletion: Αυτή η ομάδα έχει προγραμματιστεί για οριστική διαγραφή σε 2 εβδομάδες
     deletion_after_grace_period: Αυτή η ομάδα δεν είναι διαθέσιμη και θα διαγραφεί οριστικά μετά από %{days} ημέρες
+    discard_title: Αφαίρεση ομάδας
+    discard_subgroup_title: Αφαίρεση υποομάδας
+    discard_parent_body: Αυτή η ομάδα και οι υποομάδες της θα αποκρυφτούν αμέσως και η συνδρομή της στο Loomio θα ακυρωθεί. Τα δεδομένα της ομάδας δεν διαγράφονται αυτόματα οριστικά και μπορούν να επαναφερθούν από διαχειριστή του ιστότοπου.
+    discard_body: Αυτή η υποομάδα θα αποκρυφτεί αμέσως. Τα δεδομένα της υποομάδας δεν διαγράφονται αυτόματα οριστικά και μπορούν να επαναφερθούν από διαχειριστή του ιστότοπου.
+    discard_confirm: Πληκτρολογήστε «%{name}» για επιβεβαίωση
+    discard_success: Η ομάδα αφαιρέθηκε. Τα δεδομένα της δεν διαγράφονται αυτόματα οριστικά και μπορούν να επαναφερθούν από διαχειριστή του ιστότοπου
   group_page:
     stats: Στατιστικά ομάδας
     threads: Θέματα
@@ -1568,6 +1597,15 @@ el:
     reset_the_link: Επαναφορά του συνδέσμου
     email_addresses_placeholder: π.χ. helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: Φόρμα πρόσκλησης
+    invite_link: Σύνδεσμος πρόσκλησης
+    shareable_invitation_message_label: Μήνυμα για αντιγραφή σε email ή συνομιλία
+    members_used: "%{used} από %{max} μέλη"
+    shareable_invitation_message: |-
+      Δημιούργησα την ομάδα %{groupName} στο %{site_name} για να συζητάμε και να παίρνουμε αποφάσεις μαζί. Μπείτε από αυτόν τον σύνδεσμο:
+      %{link}
+    trial_shareable_link_note: Αντιγράψτε τον σύνδεσμο πρόσκλησης και στείλτε τον με email ή σε συνομιλία για να προσκαλέσετε άτομα στην ομάδα σας. Μόλις γίνουν μέλη, μπορείτε να τους στέλνετε ειδοποιήσεις με email και στο κινητό απευθείας από το Loomio. <a href="%{upgradeUrl}">Αναβαθμίστε το πακέτο σας</a> για να στέλνετε προσκλήσεις με email.
+    include_intro_message: Συμπερίληψη εισαγωγικού μηνύματος
+    trial_shareable_invitation_message: 'Ξεκίνησα μια δοκιμή 7 ημερών του %{site_name} για να δούμε αν μπορεί να βοηθήσει στη λήψη αποφάσεων στην ομάδα %{groupName}. Πατήστε αυτόν τον σύνδεσμο για να συμμετάσχετε και να το δοκιμάσουμε: %{link}'
   memberships_page:
     members: Μέλη
     name_label: Όνομα
@@ -1618,6 +1656,19 @@ el:
     message_user: Μήνυμα %{name}
     recent_activity: Πρόσφατη δραστηριότητα
     no_recent_activity: Δεν υπάρχει πρόσφατη δραστηριότητα
+    activity: Δραστηριότητα
+    activity_count: Καμία πρόσφατη δραστηριότητα | 1 πρόσφατο στοιχείο | %{count} πρόσφατα στοιχεία
+    direct_threads: Άμεσα νήματα
+    direct_threads_subtitle: Ιδιωτικά νήματα
+    threads_subtitle: Συζητήσεις & άμεσα νήματα
+    threads_count: Κανένα νήμα | 1 νήμα | %{count} νήματα
+    no_threads: Δεν υπάρχουν νήματα για προβολή.
+    no_matching_threads: Κανένα νήμα δεν ταιριάζει με αυτά τα φίλτρα.
+    no_direct_threads_with_user: Δεν υπάρχουν ακόμη άμεσα νήματα με %{name}.
+    polls_subtitle: Δημοσκοπήσεις & προτάσεις
+    polls_count: Καμία δημοσκόπηση | 1 δημοσκόπηση | %{count} δημοσκοπήσεις
+    groups_count: Καμία ομάδα | 1 ομάδα | %{count} ομάδες
+    no_groups: Δεν υπάρχουν ομάδες για προβολή.
   contact_request_form:
     modal_title: email %{name}
     message_placeholder: Συστηθείτε και μοιραστείτε γιατί θέλετε να επικοινωνήσετε.
@@ -2009,6 +2060,11 @@ el:
     name_gte_weighted_votes_cast: "%{name} χρειάζεται τουλάχιστον %{percent}% των σταθμισμένων ψήφων που κατατέθηκαν"
     name_lte_weighted_votes_cast: "%{name} δεν πρέπει να υπερβαίνει το %{percent}% των σταθμισμένων ψήφων που κατατέθηκαν"
   poll_common:
+    write_your_response: Γράψτε την απάντησή σας
+    rank_at_least_one_candidate: Κατατάξτε τουλάχιστον έναν υποψήφιο
+    check_scores: Ελέγξτε τις βαθμολογίες
+    check_allocation: Ελέγξτε την κατανομή πόντων
+    reduce_allocation_by_points: Μειώστε την κατανομή κατά %{count} πόντο | Μειώστε την κατανομή κατά %{count} πόντους
     superseded: Αντικαταστάθηκε
     outdated: Απαρχαιωμένος
     need_help_with_templates: Χρειάζεστε βοήθεια για τη δημιουργία των δικών σας προτύπων αποφάσεων;
@@ -2161,6 +2217,7 @@ el:
     unlocked: Ακλείδωτος
     no_threads_found_that_match_your_query_or_filters: Δεν βρέθηκαν θέματα που να ταιριάζουν με το ερώτημά σας ή τα φίλτρα σας
     no_threads_found_that_match_your_filters: Δεν βρέθηκαν θέματα που να ταιριάζουν με τα φίλτρα σας
+    new_thread: Νέο νήμα
   members_panel:
     bot: Bot
     no_results: Δεν βρέθηκαν μέλη
@@ -2703,15 +2760,20 @@ el:
       party: Πολιτικό κόμμα
       coop: Συνεργατική
       union: Ενωση
-      board: Διακυβέρνηση & συμβούλια
       nonprofit: Μη κερδοσκοπικος
-      membership: Οργάνωση μελών
       professional: Επαγγελματική εταιρεία παροχής υπηρεσιών
-      self_managing: Αυτοδιαχειριζόμενος οργανισμός
       community: Ομάδα Κοινότητας
       government: Κυβέρνηση/Τοπική Αυτοδιοίκηση
       other: Άλλο
-      cohousing: Συγκατοίκηση και συμβίωση
+      board: Συμβούλια και επιτροπές
+      membership: Οργανώσεις με μέλη
+      self_managing: Αυτοδιαχειριζόμενες ομάδες και συνεταιρισμοί
+      cohousing: Κοινότητες κατοικίας
+    category_descriptions:
+      board: Συμβούλια και ομάδες εργασίας μη κερδοσκοπικών οργανώσεων, εταιρειών ή κοινοτήτων
+      membership: Ενώσεις, σύλλογοι, συνδικάτα, πολιτικά κόμματα και κινήματα
+      self_managing: Συνεταιρισμοί εργαζομένων, συλλογικότητες και ομάδες που αποφασίζουν με συμβουλές, συγκατάθεση ή ψήφο
+      cohousing: Συλλογική στέγαση, οικοχωριά, στεγαστικοί συνεταιρισμοί, ενώσεις συνιδιοκτητών και ιδιοκτητών κατοικιών
   report:
     start_on: Ξεκινήστε
     end_on: Τέλος σε
@@ -3070,6 +3132,10 @@ el:
   delete_discussion_form:
     discussion_deleted: Η συζήτηση διαγράφηκε
     body: Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το νήμα;
+    body_with_deletion: Αυτό το νήμα θα αποκρυφτεί αμέσως και θα διαγραφεί οριστικά μετά από %{days} ημέρες.
+    body_reversible: Αυτό το νήμα θα αποκρυφτεί αμέσως. Τα δεδομένα του δεν διαγράφονται αυτόματα οριστικά και μπορούν να επαναφερθούν από διαχειριστή του ιστότοπου.
+    deleted_after_grace_period: Το νήμα αφαιρέθηκε. Θα διαγραφεί οριστικά μετά από %{days} ημέρες
+    removed: Το νήμα αφαιρέθηκε. Τα δεδομένα του δεν διαγράφονται αυτόματα οριστικά και μπορούν να επαναφερθούν από διαχειριστή του ιστότοπου
   move_discussion_form:
     title: Μετακίνηση συζήτησης σε άλλη ομάδα
     body: Ομάδα προορισμού
@@ -3082,6 +3148,10 @@ el:
     direct_thread: Άμεσο νήμα
     direct_thread_hint: Όλοι όσοι έχουν συμμετάσχει θα διατηρήσουν την πρόσβαση. Εσείς και ο δημιουργός του νήματος θα είστε οι διαχειριστές του νήματος.
     direct_thread_anonymous_poll: Τα νήματα που περιέχουν ανώνυμες δημοσκοπήσεις δεν μπορούν να μετατραπούν σε άμεσα νήματα, επειδή αυτό θα μπορούσε να αποκαλύψει ποιος ψήφισε
+    members_losing_access: 'Άτομα που θα έχαναν το δικαίωμα συμμετοχής: %{count}'
+    keep_members_as_guests: Κρατήστε αυτά τα άτομα ως επισκέπτες του νήματος
+    access_preview_error: Δεν ήταν δυνατός ο έλεγχος για το ποιοι θα έχαναν το δικαίωμα συμμετοχής
+    guest_access_unavailable: Δεν μπορεί να δοθεί πρόσβαση σε επισκέπτες για αυτή τη μετακίνηση
   auth:
     oauth_cancelled: Η σύνδεση ακυρώθηκε
     switching_accounts: Αλλαγή λογαριασμών. Συνδεθείτε με τα στοιχεία του νέου σας λογαριασμού.
@@ -3248,3 +3318,130 @@ el:
     bounced: Αναφέρθηκε επιστροφή email
     complained: Αναφέρθηκε ως ανεπιθύμητο
     skipped: Το email δεν στάλθηκε
+  group_cards:
+    admins_count: 1 διαχειριστής | {count} διαχειριστές
+    members_count: 1 μέλος | {count} μέλη
+    delegates_count: 1 εκπρόσωπος | {count} εκπρόσωποι
+    polls_count: 1 δημοσκόπηση | {count} δημοσκοπήσεις
+    proposals_count: 1 πρόταση | {count} προτάσεις
+    needs_your_vote: 1 χρειάζεται την ψήφο σας | {count} χρειάζονται την ψήφο σας
+    no_open_polls: Δεν υπάρχουν ανοιχτές δημοσκοπήσεις
+    browse_files: Προβολή αρχείων
+    invite_get_started: Πατήστε εδώ για να ξεκινήσετε
+    threads: Νήματα
+    threads_count: 1 νήμα | {count} νήματα
+    view_threads: Προβολή νημάτων
+    no_threads: Δεν υπάρχουν νήματα
+    this_group_only: Μόνο αυτή η ομάδα
+    my_subgroups: Οι υποομάδες μου
+    all_subgroups: Όλες οι υποομάδες
+    filter_tags: Φιλτράρισμα ετικετών
+    filter_groups: Φιλτράρισμα ομάδων
+    filter_subgroups: Φιλτράρισμα υποομάδων
+    filter_qualifier_unread: αδιάβαστα
+    filter_qualifier_direct: άμεσα
+    filter_qualifier_locked: κλειδωμένα
+    filter_qualifier_unlocked: ξεκλείδωτα
+    no_filtered_threads: Δεν υπάρχουν {filters} νήματα
+    no_filtered_threads_with_tag: 'Δεν υπάρχουν {filters} νήματα με ετικέτα: {tag}'
+    no_threads_with_tag: 'Δεν υπάρχουν νήματα με ετικέτα: {tag}'
+    recent_count: "{count} πρόσφατα"
+    need_vote_count: 1 χρειάζεται ψήφο | {count} χρειάζονται ψήφο
+    open_count: "{count} ανοιχτά"
+    files_count: 1 αρχείο | {count} αρχεία
+  onboarding_card:
+    verified_badge: Επαληθεύτηκε
+    view_plans: Δείτε τα πακέτα
+    upgrade_now: Αναβαθμίστε τώρα
+    extend_trial_title: Ξεκλειδώστε 30 επιπλέον ημέρες & μια δωρεάν κλήση εκπαίδευσης
+    trial_verified: Είδαμε την ομάδα σας και είμαστε εδώ για να βοηθήσουμε. Μπορείτε πλέον να στέλνετε προσκλήσεις μέσω email — συνεχίστε για να ξεκλειδώσετε 30 επιπλέον ημέρες, λειτουργίες Pro και μια δωρεάν κλήση εκπαίδευσης με την ομάδα μας.
+    trial_extended_title: Ξεκλειδώθηκαν 30 επιπλέον ημέρες & μια δωρεάν κλήση εκπαίδευσης
+    book_training_call: Κλείστε μια κλήση εκπαίδευσης
+    extend_trial_initial: Ξεκλειδώστε 30 επιπλέον ημέρες και μια δωρεάν κλήση εκπαίδευσης με μέλος της ομάδας του Loomio όταν {count} άλλα άτομα μπουν στην ομάδα.
+    extend_trial_remaining: Ξεκλειδώστε 30 επιπλέον ημέρες και μια δωρεάν κλήση εκπαίδευσης με μέλος της ομάδας του Loomio όταν 1 ακόμη άτομο μπει στην ομάδα. | Ξεκλειδώστε 30 επιπλέον ημέρες και μια δωρεάν κλήση εκπαίδευσης με μέλος της ομάδας του Loomio όταν {count} ακόμη άτομα μπουν στην ομάδα.
+    trial_extended_description: Η δοκιμαστική σας περίοδος παρατάθηκε κατά 30 ημέρες.
+    trial_approved: 'Η δοκιμαστική περίοδος εγκρίθηκε: μπορείτε πλέον να {link}'
+    invite_people_via_email: προσκαλείτε άτομα μέσω email
+  dashboard_cards:
+    all_groups: Όλες οι ομάδες
+    unread_count: "{count} αδιάβαστα"
+    direct: Άμεσα
+    direct_count: "{count} άμεσα"
+    people: Άτομα
+    recently_online: Πρόσφατα σε σύνδεση
+    recently_online_count: "{count} πρόσφατα σε σύνδεση"
+    your_tasks: Οι εργασίες σας
+    tasks_todo_count: "{count} προς ολοκλήρωση"
+    bookmarks_saved_count: "{count} αποθηκευμένα"
+    search_people: Αναζήτηση ατόμων
+    direct_thread: Άμεσο νήμα
+    view_profile: Προβολή προφίλ
+    no_people_found: Δεν βρέθηκαν άτομα
+  group_settings_panel:
+    subtitle: Επιλογές ομάδας
+    group_administration: Διαχείριση ομάδας
+    your_membership: Η ιδιότητά σας ως μέλους
+    integrations_and_data: Διασυνδέσεις & δεδομένα
+    leave_or_delete: Αποχώρηση ή διαγραφή
+    edit_group_description: Ενημερώστε το όνομα, την περιγραφή, το λογότυπο, τη φωτογραφία εξωφύλλου, το απόρρητο και τα δικαιώματα των μελών της ομάδας.
+    edit_tags_description: Δημιουργήστε, μετονομάστε, συγχωνεύστε και χρωματίστε ετικέτες για την οργάνωση νημάτων και δημοσκοπήσεων.
+    manage_subscription_description: Δείτε το πρόγραμμά σας, τα στοιχεία χρέωσης και τα όρια μελών.
+    change_volume_description: Επιλέξτε πόσο συχνά λαμβάνετε email και ειδοποιήσεις push από αυτή την ομάδα.
+    email_group_description: Ξεκινήστε νέο νήμα σε αυτή την ομάδα στέλνοντας email σε αυτή τη διεύθυνση.
+    group_stats_description: Δείτε τη δραστηριότητα των μελών και τη συμμετοχή σε νήματα και ψηφοφορίες με την πάροδο του χρόνου.
+    become_coordinator_description: Αποκτήστε δικαιώματα διαχειριστή ομάδας για αυτή την ομάδα.
+    chatbots_description: Συνδέστε το Slack, το Mattermost, το Discord ή άλλα εργαλεία συνομιλίας για να δημοσιεύετε ενημερώσεις της ομάδας.
+    api_docs_description: Ρυθμίστε την πρόσβαση στο API και τα webhooks για να συνδέσετε το Loomio με τα δικά σας εργαλεία.
+    export_data_description: Κατεβάστε αντίγραφο των νημάτων, δημοσκοπήσεων, σχολίων και μελών αυτής της ομάδας.
+    leave_group_description: Αποχωρήστε από αυτή την ομάδα και σταματήστε να λαμβάνετε ειδοποιήσεις.
+    destroy_group_description: Προγραμματίστε την οριστική διαγραφή αυτής της ομάδας και του περιεχομένου της.
+    email_group_title: Στείλτε email για να ξεκινήσετε νήμα
+  pagination:
+    page_of: Σελίδα {page} από {total}
+    previous_page: Προηγούμενη σελίδα
+    next_page: Επόμενη σελίδα
+    sort_by: Ταξινόμηση κατά
+    per_page: Ανά σελίδα
+    jump_to_page: Μετάβαση στη σελίδα
+    sort:
+      recent_activity: Πρόσφατη δραστηριότητα
+      newest: Νεότερα
+      oldest: Παλαιότερα
+      closing_soon: Λήγουν σύντομα
+      name: Όνομα
+      last_seen: Τελευταία εμφάνιση
+  onboarding_prompt:
+    title: Πείτε μας λίγα για την ομάδα σας
+    subtitle: Μας βοηθά να προσαρμόσουμε τις συμβουλές και την υποστήριξη στη δοκιμή σας
+    pain_points_label: Τι σας δυσκολεύει αυτή την περίοδο;
+    pain_points_hint: Επιλέξτε έως 2
+    description_label: Ποιος είναι ο σκοπός αυτής της ομάδας;
+    description_hint: Εμφανίζεται σε όσους προσκαλείτε
+    trial_intent_label: Ποια συζήτηση ή απόφαση σας απασχολεί περισσότερο τώρα;
+    trial_intent_placeholder: Προαιρετικό
+    skip: Παραλείψτε
+    save: Αποθηκεύστε
+    saved: Αποθηκεύτηκε
+    pains:
+      too_many_meetings: Συναντήσεις που παρατείνονται / πάρα πολλές συναντήσεις
+      confusing_email_or_chat: Μπερδεμένα νήματα email ή συνομιλίες
+      decisions_get_stuck: Οι αποφάσεις κολλάνε
+      not_everyone_can_participate: Δυσκολία συμμετοχής όλων
+      poor_decision_records: Οι αποφάσεις και οι λόγοι τους δεν καταγράφονται ξεκάθαρα
+      few_voices_dominate: Λίγες φωνές κυριαρχούν
+      unclear_who_decides: Δεν είναι σαφές ποιος αποφασίζει
+      voting_without_discussion: Ψηφοφορία χωρίς αρκετή συζήτηση
+  user_settings_page:
+    profile_and_preferences: Προφίλ & προτιμήσεις
+    security_and_accounts: Ασφάλεια & λογαριασμοί
+    deactivate_or_delete: Απενεργοποίηση ή διαγραφή
+    edit_profile_description: Ενημερώστε το όνομα, το email, τη φωτογραφία προφίλ, τη ζώνη ώρας και τη γλώσσα σας.
+    notification_preferences_description: Επιλέξτε πώς και πότε λαμβάνετε ειδοποιήσεις μέσω email και push.
+    mobile_settings_description: Διαχειριστείτε τις ρυθμίσεις ειδοποιήσεων και συσκευής για την εφαρμογή κινητού.
+    theme_description: Επιλέξτε φωτεινό ή σκοτεινό θέμα ή τη ρύθμιση της συσκευής σας.
+    change_password_description: Ενημερώστε τον κωδικό που χρησιμοποιείτε για σύνδεση.
+    passkeys_description: Συνδεθείτε γρήγορα και με ασφάλεια με ένα κλειδί πρόσβασης στη συσκευή σας.
+    api_access: Πρόσβαση API
+    api_access_description: Δείτε το κλειδί API χρήστη και τα αναγνωριστικά ομάδων σας για να συνδέσετε πράκτορες και άλλα εργαλεία.
+    merge_accounts_description: Συγχωνεύστε έναν άλλο λογαριασμό Loomio με αυτόν.
+    sign_out_description: Αποσυνδεθείτε από το Loomio σε αυτή τη συσκευή.

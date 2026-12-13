@@ -1,10 +1,10 @@
-class Dev::PollsController < Dev::NightwatchController
+class Dev::PollsController < Dev::ScenariosController
   include Dev::ScenariosHelper
 
   def event_calendar
     admin = saved fake_user(name: 'Event organizer', time_zone: 'Pacific/Auckland')
     participant = saved fake_user(name: 'Event participant', time_zone: 'Pacific/Auckland')
-    group = saved fake_group(name: 'Community calendar')
+    group = saved fake_group(name: 'Community calendar', calendar_enabled: true)
     group.add_admin! admin
     group.add_member! participant
     start = 3.days.from_now.change(hour: 12, usec: 0)

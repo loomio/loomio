@@ -1,29 +1,17 @@
 <script lang="js">
 import EventBus from '@/shared/services/event_bus';
 import Records from '@/shared/services/records';
-import AbilityService from '@/shared/services/ability_service';
+import TopicAbility from '@/shared/abilities/topic_ability';
 
 export default {
   props: {
     discussion: Object
   },
 
-  data() {
-    return {readers: []};
-  },
-
   mounted() {
     Records.topicReaders.fetch({
       params: {
         discussion_id: this.discussion.id
-      }
-    });
-
-    this.watchRecords({
-      collections: ['topicReaders'],
-      query: records => {
-        this.readers = Records.topicReaders.collection.chain().
-          find({topicId: this.discussion.topicId}).simplesort('lastReadAt', true).limit(20).data();
       }
     });
   },
@@ -38,8 +26,13 @@ export default {
   },
 
   computed: {
+    readers() {
+      return Records.topicReaders.collection.chain().
+        find({topicId: this.discussion.topicId}).simplesort('lastReadAt', true).limit(20).data();
+    },
     canInvitePeople() {
-      return AbilityService.canAnnounceTopic(this.discussion.topic()) || AbilityService.canAddGuestsTopic(this.discussion.topic());
+      const topic = this.discussion.topic();
+      return (!topic.lockedAt && TopicAbility.canAnnounce(topic)) || TopicAbility.canAddGuests(topic);
     }
   }
 };

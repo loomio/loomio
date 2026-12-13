@@ -1,5 +1,6 @@
 import openModal from '@/shared/helpers/open_modal';
-import AbilityService from '@/shared/services/ability_service';
+import TranslationAbility from '@/shared/abilities/translation_ability';
+import OutcomeAbility from '@/shared/abilities/outcome_ability';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
 import BookmarkService from '@/shared/services/bookmark_service';
@@ -17,7 +18,7 @@ export default new class OutcomeService {
         icon: 'mdi-calendar-check',
         dock: 2,
         canPerform() {
-          return poll.pollType === 'availability' && !!outcome.pollOptionId && outcome.latest && AbilityService.canSetPollOutcome(poll);
+          return poll.pollType === 'availability' && !!outcome.pollOptionId && outcome.latest && OutcomeAbility.canCreate(poll);
         },
         to() { return {path: '/p/new', query: {source_poll: poll.key}}; }
       },
@@ -27,7 +28,7 @@ export default new class OutcomeService {
         icon: 'mdi-translate',
         dock: 3,
         canPerform() {
-          return AbilityService.canTranslate(outcome);
+          return TranslationAbility.canTranslate(outcome);
         },
         perform() {
           return Records.translations.addTo(outcome, Session.user().locale)
@@ -39,7 +40,7 @@ export default new class OutcomeService {
         icon: 'mdi-translate',
         dock: 3,
         canPerform() {
-          return AbilityService.canUntranslate(outcome);
+          return TranslationAbility.canUntranslate(outcome);
         },
         perform() {
           return outcome.translationId = null;
@@ -58,7 +59,7 @@ export default new class OutcomeService {
         name: 'common.action.edit',
         icon: 'mdi-pencil',
         dock: 1,
-        canPerform() { return AbilityService.canSetPollOutcome(poll); },
+        canPerform() { return OutcomeAbility.canCreate(poll); },
         perform() {
           return openModal({
             component: 'PollCommonOutcomeModal',

@@ -1,16 +1,16 @@
 ---
 title: Directe discussies
-source_revision: 924e704b41670a012a16528cf88edf90f8d6b572
-source_file: docs/en/user_manual/discussions/direct_discussions/index.md
+source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-01'
+  'on': '2026-11-26'
 sections:
-  introduction: d84ab1e9a167cdee
-  contacting-someone-via-a-direct-discussion: 5a0b9426a2d88e62
+  introduction: 1a0632592c683296
+  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: b0dae6767dd0e39f
-  contacting-someone-via-a-direct-discussion: 2458a7ecb77583b8
+  introduction: 56aa24c18e5f3ba9
+  contacting-someone-via-a-direct-discussion: 005212fcd97fd7d9
 title_source: ccfab058f1f7c146
 title_generated: 90913ba5a7c017ab
 ---
@@ -19,21 +19,22 @@ title_generated: 90913ba5a7c017ab
 
 # Directe discussies
 
-Een directe discussie is een privédiscussie voor een specifieke groep mensen.
+Een directe discussie is een privéthread voor specifieke mensen. De thread hoort niet bij een groep en uitgenodigde mensen hoeven geen lid te zijn van een Loomio-groep.
 
-Een directe discussie hoort niet bij een groep. Uitgenodigde mensen hoeven geen lid te zijn van jouw Loomio-groep.
+Voeg mensen of e-mailadressen toe aan het veld **Uitnodigen** om te bepalen wie de thread kan zien en eraan kan deelnemen.
 
-Je bepaalt wie de discussie kan zien en eraan kan deelnemen door mensen of e-mailadressen toe te voegen aan het veld **Uitnodigen**.
-
-Directe discussies ondersteunen dezelfde reacties, peilingen en andere hulpmiddelen als groepsdiscussies. Ze kunnen handig zijn wanneer het niet nodig is om een subgroep aan te maken.
+Directe discussies ondersteunen dezelfde reacties, peilingen en opmaakhulpmiddelen als groepsdiscussies. Ze zijn geschikt voor privégesprekken of concepten wanneer een subgroep niet nodig is.
 
 ![Een formulier voor een directe discussie waarin geen groep is geselecteerd en Samira Patel in het veld Uitnodigen staat](direct-discussion-example.png)
 
-Selecteer **Directe threads** in de zijbalk om jouw directe discussies te bekijken. Selecteer **Nieuwe discussie** op die pagina om een nieuwe te starten.
+Open **Alle groepen** en selecteer **Direct** bij **Threads** (of selecteer het aantal directe threads op de kaart **Threads**) om jouw directe discussies te bekijken. Selecteer daar **Nieuwe thread** om een directe discussie te starten. Je kunt ook **Mensen** openen onder **Alle groepen** en **Directe thread** naast iemands naam selecteren.
 
-![Het item Directe threads in de zijbalk en de lijst met directe discussies](direct-discussion-sidebar.png)
+Een directe peiling is alleen zichtbaar voor de mensen die je uitnodigt. Gebruik na het aanmaken [Kiezers beheren](/en/user_manual/polls/manage_voters) om mensen of e-mailadressen uit te nodigen.
+
+![Het filter Direct onder Alle groepen met directe discussies](direct-discussion-sidebar.png)
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Contact opnemen met iemand via een directe discussie
-Je kunt een directe discussie gebruiken om privé contact op te nemen met één of meer mensen zonder een subgroep aan te maken.
+## Een directe discussie naar een groep verplaatsen
+
+Als een privégesprek of concept uitgroeit tot een onderwerp voor een groep, kun je de thread later naar een groep of subgroep verplaatsen. Zie [Een thread verplaatsen](/en/user_manual/discussions/using_discussions/#move-a-thread).

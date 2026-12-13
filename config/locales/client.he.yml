@@ -7,7 +7,6 @@ he:
     ios_install_description: ב-Safari, יש לפתוח את השיתוף ולבחור באפשרות הוספה למסך הבית
   start_trial:
     title: התחל ניסיון חינם של Loomio
-    intro: תודה על התעניינותך ב-Loomio. אנו שמחים להציע לך ניסיון חינם של %{day} ימים כדי שתוכל לראות אם Loomio מתאים לארגון שלך.
     lets_get_started: בואו נתחיל!
     your_name: השם שלך
     your_email: האימייל שלך
@@ -26,6 +25,7 @@ he:
     please_accept_the_terms: אנא קבל את התנאים
     how_did_you_hear_about_loomio: איך שמעת על לומיו?
     newsletter_intro: האם תרצו לשמוע על תכונות חדשות, ראיונות עם לקוחות, מקרי בוחן והכרזות מצוות Loomio?
+    intro: זה החלק הקל — יש למלא את הטופס כדי להתחיל ניסיון חינם
   tasks:
     tasks: משימות
     your_tasks: המשימות שלך
@@ -43,6 +43,19 @@ he:
     task_updated_not_done: המשימה סומנה כלא בוצעה
     no_tasks_assigned: לא הוקצו לך משימות
     task_placeholder: הזן משימה ו-{'@'}אזכור מישהו להקצות אותה
+    status_todo: לביצוע
+    status_done: בוצע
+    due_any: כל תאריך יעד
+    due_overdue: באיחור
+    due_next_7_days: ב־7 הימים הקרובים
+    due_later: בהמשך
+    due_none: ללא תאריך יעד
+    assigned_anyone: כולם
+    assigned_me: הוקצו לי
+    search_members: חיפוש חברים
+    search_tasks: חיפוש משימות
+    no_open_tasks: אין לך משימות פתוחות.
+    no_matching_tasks: אין משימות שתואמות למסננים שלך.
   templates:
     template_gallery: גלריית תבניות
     title_template: תבנית %{title}
@@ -449,6 +462,8 @@ he:
     title_label: כותרת
     hint: 'רמז לפעם הבאה: נסה להדגיש טקסט לפני שתלחץ על "הצמד".'
   change_volume_form:
+    mobile_channel: "נייד"
+    email_and_mobile_channel: "דוא\"ל ונייד"
     context_title:
       thread: הגדרות התראות שרשור
       group: הגדרות התראות קבוצתיות
@@ -614,6 +629,11 @@ he:
   thread_nav:
     participants: משתתפים
   sidebar:
+    getting_started: "צעדים ראשונים"
+    get_mobile_app: "הורדת האפליקציה לנייד"
+    get_mobile_app_subtitle: "השתמשו ב-Loomio בטלפון או בטאבלט"
+    add_profile_picture: "הוספת תמונת פרופיל"
+    add_profile_picture_subtitle: "עזרו לאחרים לזהות אתכם"
     my_groups: הקבוצות שלי
     other_groups: קבוצות אחרות
     all_groups: כל הקבוצות
@@ -647,6 +667,7 @@ he:
     direct_discussions: דיונים ישירים
     unread_discussions: דיונים שלא נקראו
     unread_threads_count: שרשורים שלא נקראו (%{count})
+    votes_count: הצבעה אחת | {count} הצבעות
   strand_nav:
     newest: החדש ביותר
     oldest: הוותיק ביותר
@@ -744,6 +765,7 @@ he:
     dark_blue: כחול כהה
     whats_new: מה חדש
     mobile_app_settings: הגדרות ניידות
+    os: מערכת ההפעלה
   membership_card:
     group_members: חברי הקבוצה
     poll_members: חברי %{pollType}
@@ -1170,6 +1192,7 @@ he:
     download_markdown: הורד את Markdown
     markdown: Markdown
     vote_before_export: הצביעו לפני ייצוא. בשרשור הזה יש סקר שמסתיר את התוצאות עד שתצביעו.
+    lock_thread_disabled_open_polls: יש לסגור סקרים פתוחים לפני נעילת השרשור הזה
   formatting:
     formatting_tools: כלי עיצוב טקסט
     colors: צבעים
@@ -1286,6 +1309,12 @@ he:
     success: קבוצה זו הועברה לארכיון ומתוכננת למחיקה קבועה בעוד שבועיים.
     scheduled_for_deletion: קבוצה זו מתוכננת למחיקה לצמיתות בעוד שבועיים
     deletion_after_grace_period: הקבוצה הזו אינה זמינה ותימחק לצמיתות לאחר %{days} יום
+    discard_title: הסרת קבוצה
+    discard_subgroup_title: הסרת תת-קבוצה
+    discard_parent_body: קבוצה זו ותת-הקבוצות שלה יוסרו מהתצוגה מיד, והמנוי שלה ב-Loomio יבוטל. נתוני הקבוצה אינם נמחקים לצמיתות באופן אוטומטי וניתן לשחזר אותם באמצעות מנהל האתר.
+    discard_body: תת-קבוצה זו תוסר מהתצוגה מיד. נתוני תת-הקבוצה אינם נמחקים לצמיתות באופן אוטומטי וניתן לשחזר אותם באמצעות מנהל האתר.
+    discard_confirm: יש להקליד '%{name}' לאישור
+    discard_success: הקבוצה הוסרה. נתוניה אינם נמחקים לצמיתות באופן אוטומטי וניתן לשחזר אותם באמצעות מנהל האתר
   group_page:
     stats: נתונים סטטיסטיים של הקבוצה
     threads: שיחות
@@ -1580,6 +1609,15 @@ he:
     reset_the_link: אפס את הקישור
     email_addresses_placeholder: לדוגמה helperbot{'@'}loomio.org, friendlybot{'@'}loomio.org
     aria_label: טופס הזמנה
+    invite_link: קישור להזמנה
+    shareable_invitation_message_label: הודעה להעתקה למייל או לצ'אט
+    members_used: "%{used} מתוך %{max} חברים"
+    shareable_invitation_message: |-
+      הקמתי את %{groupName} ב־%{site_name} כדי שנוכל לדון ולקבל החלטות יחד. להצטרפות דרך הקישור:
+      %{link}
+    trial_shareable_link_note: ניתן להעתיק את קישור ההזמנה ולשלוח אותו במייל או בצ'אט כדי להזמין אנשים לקבוצה. לאחר ההצטרפות, ניתן לשלוח להם התראות במייל ובנייד ישירות מ־Loomio. <a href="%{upgradeUrl}">יש לשדרג את המסלול</a> כדי לשלוח הזמנות במייל.
+    include_intro_message: הוספת הודעת היכרות
+    trial_shareable_invitation_message: 'התחלתי תקופת ניסיון של 7 ימים ב־%{site_name} כדי שנוכל לבדוק אם השירות יכול לעזור בקבלת החלטות בקבוצה %{groupName}. להצטרפות ולהתנסות יחד, יש ללחוץ על הקישור: %{link}'
   memberships_page:
     members: חברים
     name_label: שם
@@ -1630,6 +1668,19 @@ he:
     message_user: הודעה %{name}
     recent_activity: פעילות אחרונה
     no_recent_activity: אין פעילות אחרונה
+    activity: פעילות
+    activity_count: אין פעילות אחרונה | פריט אחרון אחד | %{count} פריטים אחרונים
+    direct_threads: שרשורים ישירים
+    direct_threads_subtitle: שרשורים פרטיים
+    threads_subtitle: דיונים ושרשורים ישירים
+    threads_count: אין שרשורים | שרשור אחד | %{count} שרשורים
+    no_threads: אין שרשורים להצגה.
+    no_matching_threads: אין שרשורים שתואמים למסננים האלה.
+    no_direct_threads_with_user: עדיין אין שרשורים ישירים עם %{name}.
+    polls_subtitle: סקרים והצעות
+    polls_count: אין סקרים | סקר אחד | %{count} סקרים
+    groups_count: אין קבוצות | קבוצה אחת | %{count} קבוצות
+    no_groups: אין קבוצות להצגה.
   contact_request_form:
     modal_title: דואר אלקטרוני %{name}
     message_placeholder: הצג את עצמך ושתף למה היית רוצה ליצור קשר
@@ -2028,6 +2079,11 @@ he:
     name_gte_weighted_votes_cast: ל־%{name} נדרשים לפחות %{percent}% מהקולות המשוקללים שניתנו
     name_lte_weighted_votes_cast: מספר הקולות המשוקללים של %{name} לא יעלה על %{percent}% מהקולות המשוקללים שניתנו
   poll_common:
+    write_your_response: יש לכתוב תגובה
+    rank_at_least_one_candidate: יש לדרג לפחות מועמד אחד
+    check_scores: יש לבדוק את הציונים
+    check_allocation: יש לבדוק את חלוקת הנקודות
+    reduce_allocation_by_points: יש להפחית מהחלוקה %{count} נקודה | יש להפחית מהחלוקה %{count} נקודות
     superseded: הוחלף
     outdated: מְיוּשָׁן
     need_help_with_templates: זקוק לעזרה ביצירת תבניות החלטה משלך?
@@ -2180,6 +2236,7 @@ he:
     unlocked: לא נעול
     no_threads_found_that_match_your_query_or_filters: לא נמצאו שרשורים התואמים את השאילתה או המסננים שלך
     no_threads_found_that_match_your_filters: לא נמצאו שרשורים התואמים את המסננים שלך
+    new_thread: שרשור חדש
   members_panel:
     bot: בוט
     no_results: לא נמצאו חברים
@@ -2722,15 +2779,20 @@ he:
       party: מפלגה פוליטית
       coop: שיתופי
       union: הִתאַחֲדוּת
-      board: ממשל ומועצות
       nonprofit: ללא מטרות רווח
-      membership: ארגון חברות
       professional: חברת שירות מקצועית
-      self_managing: ארגון בניהול עצמי
       community: קבוצה קהילתית
       government: ממשלה/שלטון מקומי
       other: אחר
-      cohousing: מגורים משותפים ודיור משותף
+      board: דירקטוריונים וועדות
+      membership: ארגוני חברים
+      self_managing: צוותים וקואופרטיבים בניהול עצמי
+      cohousing: קהילות מגורים
+    category_descriptions:
+      board: הנהלות של עמותות, חברות וקהילות, מועצות וקבוצות עבודה
+      membership: אגודות, מועדונים, איגודים, מפלגות ותנועות
+      self_managing: קואופרטיבים של עובדים, קולקטיבים וצוותים שמחליטים בהתייעצות, בהסכמה או בהצבעה
+      cohousing: דיור שיתופי, כפרים אקולוגיים, קואופרטיבים לדיור, ועדי בתים ואגודות בעלי דירות
   report:
     start_on: התחל על
     end_on: להסתיים ב
@@ -3089,6 +3151,10 @@ he:
   delete_discussion_form:
     discussion_deleted: הדיון נמחק
     body: האם אתה בטוח שאתה רוצה למחוק את השרשור הזה?
+    body_with_deletion: שרשור זה יוסר מהתצוגה מיד ויימחק לצמיתות לאחר %{days} ימים.
+    body_reversible: שרשור זה יוסר מהתצוגה מיד. נתוניו אינם נמחקים לצמיתות באופן אוטומטי וניתן לשחזר אותם באמצעות מנהל האתר.
+    deleted_after_grace_period: השרשור הוסר. הוא יימחק לצמיתות לאחר %{days} ימים
+    removed: השרשור הוסר. נתוניו אינם נמחקים לצמיתות באופן אוטומטי וניתן לשחזר אותם באמצעות מנהל האתר
   move_discussion_form:
     title: העברת דיון לקבוצה אחרת
     body: קבוצת יעדים
@@ -3101,6 +3167,10 @@ he:
     direct_thread: שרשור ישיר
     direct_thread_hint: כל מי שהשתתף ישמור על הגישה. אתה ויוצר השרשור תהיו מנהלי השרשור.
     direct_thread_anonymous_poll: לא ניתן להמיר שרשורים המכילים סקרים אנונימיים לשרשורים ישירים מכיוון שזה עלול לחשוף מי הצביע
+    members_losing_access: 'מספר האנשים שיאבדו הרשאה להשתתף: %{count}'
+    keep_members_as_guests: להשאיר את האנשים האלה כאורחים בשרשור הזה
+    access_preview_error: לא ניתן לבדוק מי יאבד הרשאה להשתתף
+    guest_access_unavailable: לא ניתן להעניק גישת אורח בהעברה זו
   auth:
     oauth_cancelled: הכניסה בוטלה
     switching_accounts: החלפת חשבונות. אנא התחבר עם פרטי החשבון החדשים שלך.
@@ -3267,3 +3337,130 @@ he:
     bounced: דווח שהאימייל חזר
     complained: דווח על תלונת ספאם
     skipped: האימייל לא נשלח
+  group_cards:
+    admins_count: מנהל אחד | {count} מנהלים
+    members_count: חבר אחד | {count} חברים
+    delegates_count: נציג אחד | {count} נציגים
+    polls_count: סקר אחד | {count} סקרים
+    proposals_count: הצעה אחת | {count} הצעות
+    needs_your_vote: 1 ממתין להצבעה | {count} ממתינים להצבעה
+    no_open_polls: אין סקרים פתוחים
+    browse_files: הצגת קבצים
+    invite_get_started: להתחלה יש ללחוץ כאן
+    threads: שרשורים
+    threads_count: שרשור אחד | {count} שרשורים
+    view_threads: הצגת שרשורים
+    no_threads: אין שרשורים
+    this_group_only: רק הקבוצה הזו
+    my_subgroups: תת־הקבוצות שלי
+    all_subgroups: כל תת־הקבוצות
+    filter_tags: סינון תגיות
+    filter_groups: סינון קבוצות
+    filter_subgroups: סינון תת־קבוצות
+    filter_qualifier_unread: שלא נקראו
+    filter_qualifier_direct: ישירים
+    filter_qualifier_locked: נעולים
+    filter_qualifier_unlocked: לא נעולים
+    no_filtered_threads: אין שרשורים {filters}
+    no_filtered_threads_with_tag: 'אין שרשורים {filters} עם התגית: {tag}'
+    no_threads_with_tag: 'אין שרשורים עם התגית: {tag}'
+    recent_count: "{count} מהזמן האחרון"
+    need_vote_count: 1 ממתין להצבעה | {count} ממתינים להצבעה
+    open_count: "{count} פתוחים"
+    files_count: קובץ אחד | {count} קבצים
+  onboarding_card:
+    verified_badge: מאומת
+    view_plans: הצגת מסלולים
+    upgrade_now: שדרוג עכשיו
+    extend_trial_title: לקבל 30 ימים נוספים ושיחת הדרכה בחינם
+    trial_verified: ראינו את הקבוצה ואנחנו כאן לעזור. כעת ניתן לשלוח הזמנות בדוא״ל — כדאי להמשיך כדי לקבל 30 ימים נוספים, תכונות Pro ושיחת הדרכה בחינם עם הצוות שלנו.
+    trial_extended_title: נוספו 30 ימים ושיחת הדרכה בחינם
+    book_training_call: קביעת שיחת הדרכה
+    extend_trial_initial: כשיצטרפו לקבוצה עוד {count} אנשים, יתווספו 30 ימים ושיחת הדרכה בחינם עם הצוות של Loomio.
+    extend_trial_remaining: כשיצטרף לקבוצה עוד אדם אחד, יתווספו 30 ימים ושיחת הדרכה בחינם עם הצוות של Loomio. | כשיצטרפו לקבוצה עוד {count} אנשים, יתווספו 30 ימים ושיחת הדרכה בחינם עם הצוות של Loomio.
+    trial_extended_description: תקופת הניסיון הוארכה ב־30 ימים.
+    trial_approved: 'תקופת הניסיון אושרה: כעת ניתן {link}'
+    invite_people_via_email: להזמין אנשים בדוא״ל
+  dashboard_cards:
+    all_groups: כל הקבוצות
+    unread_count: "{count} שלא נקראו"
+    direct: ישירים
+    direct_count: "{count} ישירים"
+    people: אנשים
+    recently_online: התחברו לאחרונה
+    recently_online_count: "{count} התחברו לאחרונה"
+    your_tasks: המשימות שלך
+    tasks_todo_count: "{count} לביצוע"
+    bookmarks_saved_count: "{count} נשמרו"
+    search_people: חיפוש אנשים
+    direct_thread: שרשור ישיר
+    view_profile: הצגת פרופיל
+    no_people_found: לא נמצאו אנשים
+  group_settings_panel:
+    subtitle: אפשרויות הקבוצה
+    group_administration: ניהול הקבוצה
+    your_membership: החברות בקבוצה
+    integrations_and_data: חיבורים ונתונים
+    leave_or_delete: עזיבה או מחיקה
+    edit_group_description: ניתן לעדכן את שם הקבוצה, התיאור, הלוגו, תמונת הנושא, הפרטיות והרשאות החברים.
+    edit_tags_description: ניתן ליצור תגיות, לשנות את שמן, למזג ולסמן אותן בצבעים כדי לארגן שרשורים וסקרים.
+    manage_subscription_description: ניתן לצפות במסלול, בפרטי החיוב ובמגבלות מספר החברים.
+    email_group_description: ניתן לפתוח שרשור חדש בקבוצה הזו בשליחת מייל לכתובת הזו.
+    group_stats_description: ניתן לצפות בפעילות החברים, במעורבות בשרשורים ובהשתתפות בהצבעות לאורך זמן.
+    become_coordinator_description: ניתן לקבל הרשאות מנהל קבוצה בקבוצה הזו.
+    chatbots_description: ניתן לחבר את Slack, Mattermost, Discord או כלי צ'אט אחרים לפרסום עדכוני הקבוצה.
+    api_docs_description: ניתן להגדיר גישת API ו־webhooks כדי לחבר את Loomio לכלים שלך.
+    export_data_description: ניתן להוריד עותק של השרשורים, הסקרים, התגובות והחברים בקבוצה הזו.
+    leave_group_description: ניתן לעזוב את הקבוצה הזו ולהפסיק לקבל התראות.
+    destroy_group_description: ניתן לתזמן מחיקה לצמיתות של הקבוצה הזו והתוכן שלה.
+    change_volume_description: בחירה בתדירות קבלת התראות בדוא״ל והתראות דחיפה מהקבוצה הזו.
+    email_group_title: שליחת מייל לפתיחת שרשור
+  pagination:
+    page_of: עמוד {page} מתוך {total}
+    previous_page: העמוד הקודם
+    next_page: העמוד הבא
+    sort_by: מיון לפי
+    per_page: בכל עמוד
+    jump_to_page: מעבר לעמוד
+    sort:
+      recent_activity: פעילות אחרונה
+      newest: החדשים ביותר
+      oldest: הישנים ביותר
+      closing_soon: נסגרים בקרוב
+      name: שם
+      last_seen: ביקור אחרון
+  onboarding_prompt:
+    title: כמה מילים על הקבוצה
+    subtitle: עוזר לנו להתאים עצות ותמיכה בתקופת הניסיון
+    pain_points_label: מה מקשה כרגע?
+    description_label: מה מטרת הקבוצה?
+    description_hint: מוצג למי שהוזמנו
+    trial_intent_label: איזה דיון או החלטה מעסיקים את הקבוצה כרגע?
+    trial_intent_placeholder: לא חובה
+    skip: דילוג
+    save: שמירה
+    saved: נשמר
+    pains:
+      too_many_meetings: פגישות שמתארכות / יותר מדי פגישות
+      confusing_email_or_chat: שרשורי דוא״ל או צ׳אט מבולגנים
+      decisions_get_stuck: החלטות נתקעות
+      not_everyone_can_participate: קשה לאפשר לכולם להשתתף
+      poor_decision_records: החלטות ונימוקים לא מתועדים בבירור
+      few_voices_dominate: מעט קולות משתלטים
+      unclear_who_decides: לא ברור מי מחליט
+      voting_without_discussion: הצבעה בלי מספיק דיון
+    pain_points_hint: בחירה של עד 2
+  user_settings_page:
+    profile_and_preferences: פרופיל והעדפות
+    security_and_accounts: אבטחה וחשבונות
+    deactivate_or_delete: השבתה או מחיקה
+    edit_profile_description: לעדכן שם, דוא״ל, תמונת פרופיל, אזור זמן ושפה.
+    mobile_settings_description: לנהל את הגדרות ההתראות והמכשיר של האפליקציה לנייד.
+    change_password_description: לעדכן את הסיסמה המשמשת לכניסה.
+    passkeys_description: להיכנס במהירות ובאופן מאובטח עם מפתח גישה במכשיר.
+    api_access: גישה ל־API
+    api_access_description: לצפות במפתח ה־API האישי ובמזהי הקבוצות כדי לחבר סוכנים וכלים אחרים.
+    merge_accounts_description: למזג חשבון Loomio אחר לתוך החשבון הזה.
+    sign_out_description: לצאת מ־Loomio במכשיר הזה.
+    notification_preferences_description: בחירה באופן ובמועד קבלת התראות בדוא״ל ובדחיפה.
+    theme_description: בחירה בערכת נושא בהירה, כהה או לפי הגדרות המכשיר.

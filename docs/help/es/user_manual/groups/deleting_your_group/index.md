@@ -1,16 +1,16 @@
 ---
 title: Eliminar tu grupo
-source_revision: 316c5c5d81b1ba8cd814d678f48deae613a09ff2
+source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-27'
+  'on': '2026-11-26'
 sections:
-  introduction: 779d4a92736ca62a
-  group-data-is-permanently-deleted-after-90-days: e2074e63cb56c4cd
+  introduction: 4b1f2591fa0273ec
+  group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: b89c7b3e577e045e
-  group-data-is-permanently-deleted-after-90-days: eb20280f8a698767
+  introduction: 2a4266d4465f7a91
+  group-data-is-permanently-deleted-after-90-days: ae6453e71b6c8c82
 title_source: 9a0868f49f1262ea
 title_generated: 4b8bbecb323ce936
 ---
@@ -19,32 +19,29 @@ title_generated: 4b8bbecb323ce936
 
 # Eliminar tu grupo
 
-Eliminar tu grupo de Loomio inicia un proceso para borrar permanentemente todos los datos del grupo.
+Solo un admin del grupo puede eliminar un grupo. Eliminar un grupo retira el acceso inmediatamente y programa la eliminación permanente de todos los datos del grupo y sus subgrupos después de 90 días.
 
-Si quieres conservar algún dato, asegúrate de [exportar los datos del grupo](/en/user_manual/groups/data_export/) y descargar manualmente los archivos importantes que hayas subido antes de continuar.
+Antes de eliminar un grupo, [exporta los datos del grupo](/en/user_manual/groups/data_export) y descarga los archivos subidos que quieras conservar.
 
-Abre el menú desplegable del grupo haciendo clic en los tres puntos y selecciona la opción **Eliminar grupo** para retirar el acceso al grupo e iniciar la eliminación de todos los datos del grupo de nuestros registros. Debes ser admin para eliminar un grupo.
+Para eliminar un grupo, abre **Configuración ** en la página del grupo y selecciona **Eliminar grupo**.
 
-Cuando eliminas un grupo, deja de estar visible inmediatamente y se elimina permanentemente después de 90 días. Tú y los miembros del grupo perdéis el acceso al grupo inmediatamente. Si ha habido un error, contacta con nosotros dentro de los 90 días posteriores a la eliminación de tu grupo para solicitar que lo restauremos.
+![Acción Eliminar grupo en la página de configuración de Oatmilk Cooperative](group_delete_group.png)
 
-Los grupos pendientes de eliminación y sus subgrupos no están disponibles para que los miembros y admins los consulten, participen en ellos o los exporten. Esto incluye las encuestas abiertas desde enlaces guardados. Los miembros no pueden crear ni editar contenido, votar, enviar anuncios o recordatorios ni aceptar invitaciones. Exporta el grupo y descarga los archivos importantes antes de confirmar la eliminación. Las discusiones y encuestas directas no se ven afectadas.
-
-Programar la eliminación del grupo detiene las notificaciones de actividad y los recordatorios de encuestas pendientes del grupo y sus subgrupos. Los mensajes que ya se estén enviando pueden llegar igualmente.
-
-El correo de advertencia incluye el número de subgrupos, miembros, discusiones, encuestas y comentarios del grupo. Si necesitas conservar el grupo o [exportar sus datos](/en/user_manual/groups/data_export/), responde dentro de los 90 días para que podamos restablecer el acceso antes de la eliminación.
-
-Eliminar tu grupo también cancelará tu suscripción a Loomio.
-
-![Acción Eliminar grupo en el menú de Oatmilk Cooperative](group_delete_group.png)
-
-Se te pedirá que escribas el nombre de tu grupo (*distingue entre mayúsculas y minúsculas*) para confirmar que quieres eliminarlo.
+Introduce el identificador del grupo para confirmar la eliminación.
 
 ![Formulario de confirmación que requiere el identificador de Oatmilk Cooperative](group_delete_group_confirm.png)
+
+Cuando confirmas la eliminación:
+
+- El grupo y sus subgrupos dejan de estar visibles inmediatamente. Los miembros y admins del grupo pierden el acceso para consultar el contenido, participar o exportarlo, incluidas las encuestas abiertas desde enlaces guardados.
+- Se detienen las notificaciones de actividad y los recordatorios de encuestas pendientes del grupo y sus subgrupos, aunque los mensajes que ya se estén enviando pueden llegar igualmente.
+- Se cancela tu suscripción a Loomio.
+- Las discusiones y encuestas directas fuera del grupo no se ven afectadas.
+
+Loomio también envía un correo de advertencia que indica el número de subgrupos, miembros, discusiones, encuestas y comentarios del grupo. Si eliminaste el grupo por error o todavía necesitas exportar sus datos, responde a ese correo o contacta con nosotros dentro de los 90 días para restablecer el acceso.
 
 <!-- translation-section: group-data-is-permanently-deleted-after-90-days -->
 
 ## Los datos del grupo se eliminan permanentemente después de 90 días
 
-Después de 90 días, todos los hilos, encuestas, archivos y demás contenido del grupo se eliminarán permanentemente. ***Esta acción es irreversible.***
-
-Te recomendamos que [exportes los datos del grupo](/en/user_manual/groups/data_export/) y descargues manualmente los archivos importantes que hayas subido antes de continuar.
+Después de 90 días, Loomio elimina permanentemente todos los hilos, encuestas, archivos y demás contenido del grupo y sus subgrupos. Esta acción es irreversible.

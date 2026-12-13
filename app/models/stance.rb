@@ -68,7 +68,13 @@ class Stance < ApplicationRecord
   has_many :stance_choices, dependent: :destroy
   has_many :poll_options, through: :stance_choices
 
-  has_paper_trail only: [:reason, :option_scores, :revoked_at, :revoker_id, :redacted_at, :redactor_id, :inviter_id, :attachments]
+  # Weight changes are recorded by WeightHistory under their own event and kept
+  # out of the vote's revision history. Votes on polls with hidden results are
+  # not versioned while results are unavailable.
+  WEIGHT_EVENT = "weight".freeze
+  has_paper_trail only: [:reason, :option_scores, :none_of_the_above, :revoked_at, :revoker_id, :redacted_at, :redactor_id, :inviter_id, :attachments],
+                  if: proc { |stance| stance.poll&.results_available? },
+                  versions: {scope: -> { where.not(event: WEIGHT_EVENT).order(:created_at) }}
 
   accepts_nested_attributes_for :stance_choices
 
@@ -137,6 +143,13 @@ class Stance < ApplicationRecord
     )
   end
 
+
+  def created_topic_item
+    topic_items
+      .where(kind: %w[stance_created stance_updated], topic_id: poll.topic_id)
+      .order(:id)
+      .first
+  end
 
   def create_missing_created_topic_item!
     return unless add_to_thread?

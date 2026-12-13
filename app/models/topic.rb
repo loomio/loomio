@@ -9,7 +9,7 @@ class Topic < ApplicationRecord
   end
   private :with_tree_write_lock_for_destruction
 
-  has_paper_trail only: [:group_id, :attachments_admin_only]
+  has_paper_trail only: [:group_id, :private, :allow_comments, :allow_reactions, :attachments_admin_only, :locked_at, :locker_id, :discarded_at, :discarded_by]
 
   belongs_to :topicable, polymorphic: true
   belongs_to :group, class_name: 'Group', optional: true
@@ -38,6 +38,15 @@ class Topic < ApplicationRecord
     where(discarded_at: nil)
   }
 
+  # Topics are deleted from the top down, but older deletions could leave a
+  # topic whose thread or poll is gone; keep those out of lists.
+  scope :with_topicable, -> {
+    where(<<~SQL.squish)
+      (topics.topicable_type = 'Discussion' AND EXISTS (SELECT 1 FROM discussions WHERE discussions.id = topics.topicable_id))
+      OR (topics.topicable_type = 'Poll' AND EXISTS (SELECT 1 FROM polls WHERE polls.id = topics.topicable_id))
+    SQL
+  }
+
   scope :group_kept, -> {
     where(group_kept_condition)
   }
@@ -63,7 +72,7 @@ class Topic < ApplicationRecord
     where("topics.tags @> ARRAY[?]::varchar[]", tags)
   }
 
-  scope :recent_activity_first, -> { order(last_activity_at: :desc) }
+  scope :recent_activity_first, -> { order(Arel.sql("topics.last_activity_at DESC NULLS LAST")) }
 
   scope :visible_to, ->(user) {
     joins_groups
@@ -101,8 +110,8 @@ class Topic < ApplicationRecord
     self.class.with_anonymous_polls.exists?(id: id)
   end
 
-  def recount_active_polls!
-    RecordCounts.recount!(self) { { active_polls_count: polls.active.count } }
+  def active_polls_count
+    polls.active.count
   end
 
   validate :privacy_is_permitted_by_group

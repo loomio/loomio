@@ -2,7 +2,7 @@ class Api::V1::ProfileController < Api::V1::RestfulController
   before_action :require_current_user
 
   def index
-    ids = UserQuery.invitable_user_ids(model: nil, actor: current_user, user_ids: params[:xids].split('x').map(&:to_i).compact)
+    ids = UserQuery.invitable_user_ids(model: nil, actor: current_user, user_ids: params[:xids].to_s.split('x').map(&:to_i).compact)
     self.collection = User.where(id: ids)
     cache = RecordCache.for_collection(collection, current_user.id, exclude_types)
     respond_with_collection serializer: AuthorSerializer, root: :users, scope: {cache: cache, exclude_types: exclude_types}
@@ -14,15 +14,8 @@ class Api::V1::ProfileController < Api::V1::RestfulController
   end
 
   def groups
-    self.collection = GroupQuery.visible_to(user: current_user)
-
-    cache = RecordCache.for_collection(collection, current_user.id, exclude_types)
-
-    respond_with_collection serializer: GroupSerializer, root: :groups, scope: {
-      cache: cache,
-      current_user_id: current_user.id,
-      exclude_types: exclude_types
-    }
+    directory = GroupDirectory.new(user: current_user, exclude_types: exclude_types)
+    render json: directory.payload.merge(meta: {root: 'groups', total: nil})
   end
 
   def time_zones

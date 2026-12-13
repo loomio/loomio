@@ -8,31 +8,35 @@ Loomio provides several ways to find discussions and decisions across your group
 
 ## Search
 
-The Search button in the top navigation bar opens global search from any page in Loomio.
-
 ![](search_button.png)
 
-Search includes content you can access across all your groups and direct discussions. It can find discussion titles and context, comments, polls, votes, and outcomes.
-
-Enter a word or phrase, then press Enter or select the search icon. For example, searching for **bottle** finds Oatmilk Cooperative content containing that word.
+Select the **Search** icon in the filter bar on **All groups**, any group page, or a person's profile page to search inline without leaving the page. Type a word or phrase — such as **bottle** — to see highlighted results right in the list, and select **×** (or press Escape) to close search and return to the full list.
 
 ![](search_strategy.png)
+
+Search follows the page and filters you already have open:
+
+- On **All groups**, search covers all groups and direct discussions you can access (or only **Direct** threads when that filter is active).
+- On a group page, search covers that group and respects your **Subgroups** selection.
+- On a person's profile page, search covers that person's visible activity, threads, or polls and respects the selected group.
+
+Searching from **Threads** or **Activity** finds discussion titles, context, comments, polls, votes, and outcomes. Searching from **Polls** finds polls.
 
 <!-- translation-section: search-tips -->
 
 ### Search tips
 
-- Start with one or two distinctive words from the title or content you remember.
-- Search matches the beginning of a word, so a partial word such as **bott** can match **bottle**. 
-- It will compensate for misspellings when results for the given query are very few.
-- Use the filters to limit results to an organization, subgroup, tag, or content type such as comments or polls. A tag filter matches contributions explicitly carrying that tag, and works without a search phrase.
-- Sort by **Best match** when relevance matters, or by newest or oldest when you know roughly when the content was posted.
+- Start with one or two specific words from the title or content.
+- Search matches the beginning of a word, so a partial word such as **bott** can match **bottle**.
+- Search handles minor misspellings when a query returns few results.
+- Combine search with the **Subgroups**, **Direct**, or **Tags** filters already in the filter bar, or use the content-type menu (**All content**, **Threads**, **Comments**, **Polls**, **Votes**, **Outcomes**) that appears while searching.
+- Results are sorted **Newest** first by default. Use the sort menu at the bottom of the results to switch to **Best match** or **Oldest**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Filter discussions
 
-Use the controls beside Search to filter discussions by open or closed status or by category tag. Combining a search term with a filter can narrow a long discussion list quickly.
+On a group's **Threads** page, you can filter threads by lock status, unread activity, category tag, or subgroup (choosing **This group only**, **My subgroups**, or **All subgroups**). On **All groups**, you can also filter by **Unread**, **Direct**, and category tag, or use **Search** to narrow the list.
 
 <!-- translation-section: category-tags -->
 
@@ -42,22 +46,24 @@ Tags group related discussions, polls, outcomes, and comments under names chosen
 
 ![](tags.png)
 
-Select a tag on the **Discussions** tab to show threads containing a matching contribution. Within a thread, select a tag in the sidebar to find matching contributions with their parent context. Authors can tag their own contributions. Group admins, thread admins, and people with permission to edit the discussion context can tag any contribution. See [Category tags](/en/user_manual/discussions/tags) for setup and permission details.
+Select a tag on **Threads**, **Polls**, or **Tasks** to show items with that tag. Inside a discussion, select a tag in the sidebar to see matching comments, polls, or outcomes along with the items they reply to.
+
+Authors can tag their own posts. Group admins, thread admins, and anyone who can edit the discussion context can tag any item. See [Category tags](/en/user_manual/discussions/tags) for setup and permissions.
 
 <!-- translation-section: unread-discussions -->
 
 ## Unread discussions
 
-Select **Unread discussions** in the sidebar to see discussions with activity you have not read. Within a discussion, the timeline helps you move to unread items and important events.
+Select **Unread** on **All groups** or on a group's **Threads** page (or select the unread count on the **Threads** card) to see threads with new activity in the last six weeks. Inside a discussion, use the timeline to jump to unread items and key events.
 
 <!-- translation-section: polls-awaiting-your-vote -->
 
 ## Polls awaiting your vote
 
-Select **Polls to vote on** in the sidebar to see active polls where you have been invited but have not yet voted. You can also open a group's **Polls** tab to see its active and closed polls.
+Open **Polls** on **All groups** (or select the vote count on the **Polls** card) to see open polls you are invited to that you have not voted in yet. You can also filter by **Need Vote**, **Open**, **Closed**, poll type, or tag on **All groups** or any group page.
 
 <!-- translation-section: bookmarks -->
 
 ## Bookmarks
 
-Bookmark a discussion, comment, poll, vote, or outcome when you want to return to it. Open **Bookmarks** from your user menu to see everything you have saved. See [Bookmarks](/en/user_manual/users/bookmarks) for details.
+Bookmark a discussion, comment, poll, vote, or outcome when you want to return to it. Open **Bookmarks** on **All groups** to see everything you have saved, or open **Bookmarks** on a group page to see bookmarks in that group. See [Bookmarks](/en/user_manual/users/bookmarks) for details.

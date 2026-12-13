@@ -1,89 +1,109 @@
 ---
 title: Pikakierros
-source_revision: 924e704b41670a012a16528cf88edf90f8d6b572
-source_file: docs/en/user_manual/overview/orientation.md
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-01'
+  'on': '2026-11-29'
 sections:
-  introduction: bc1003860d699a8a
-  group-page: 1592d5e9a232df4e
-  tabs: add2af878c6f9279
-  sidebar: 89d50018647bdb7c
-  user-settings: f28c7bdfc7562d01
-  notifications: 54d12e26d4e87f79
+  introduction: ecd0fe0598db0af5
+  group-page: b351d5f2c21b5300
+  tabs: 86954790e9ef59f7
+  sidebar: c6de16f7a7779148
+  user-settings: d6f843d0d3edbbd6
+  notifications: 76ef1d42418da2ee
   what-to-do-next: 2946260092e30e4e
+  mobile-navigation: 2be6c40d260c3dd1
+  all-groups: d71bbbd8a059f5db
 generated:
-  introduction: 295f556ce787407f
-  group-page: 20ebbf5f68b41673
-  tabs: 69e9324e941f69ef
-  sidebar: 217094b2312f3f72
-  user-settings: 37cbf030c2d41e85
-  notifications: fa6b7220b8489bfd
+  introduction: 358f6ecdaa26bd11
+  group-page: af71cff080730232
+  tabs: f149baa2b301d43a
+  sidebar: 6243c78d9bf94c5f
+  user-settings: 90ba06328c40bd3f
+  notifications: 7f6ffc5cad3341cf
   what-to-do-next: '0652697dff629d8d'
+  mobile-navigation: 57256992eca6b576
+  all-groups: abc5d0efefce3c31
 title_source: c41a33370cd580dd
 title_generated: fa2ae81ceb5a86cf
+needs_review:
+  tabs: use "vaihtoehto" instead of "asetukset" for "option"
 ---
 
 <!-- translation-section: introduction -->
 
 # Pikakierros
 
-Tämä sivu esittelee Loomion käyttöliittymän tärkeimmät osat ja kertoo, mistä löydät sinua koskevan toiminnan.
+Tämä sivu esittelee Loomion tärkeimmät osat ja kertoo, mistä löydät oman toimintasi.
 
 <!-- translation-section: group-page -->
 
 ## Ryhmän sivu
 
-Ryhmäsi etusivu esittelee ryhmän ja tarjoaa pääsyn sen toimintaan.
+Ryhmäsi etusivu kuvaa ryhmää ja sisältää linkit sen toimintaan.
 
 ![](group_example.png)
 
 <!-- translation-section: tabs -->
 
-### Välilehdet
+### Osiot
 
-Ryhmän kuvauksen alla olevista välilehdistä löydät:
+Ryhmän kuvauksen alla olevista navigointikorteista löydät:
 
-**Keskustelut** - Ryhmän keskusteluketjut ja viimeaikaisen toiminnan.
-
-**Kyselyt** - Luettelon ryhmäsi avoimista kyselyistä.
-
-**Jäsenet** - Ryhmään kuuluvat ihmiset.
-
-**Tiedostot** - Ryhmän eri osiin liitetyt asiakirjat ja muut tiedostot. Välilehti kokoaa tiedostot keskustelujen konteksteista, kommenteista, ehdotuksista ja kyselyistä, joten löydät asiakirjan muistamatta, mihin se liitettiin.
+- **Ketjut**: Ryhmän keskusteluketjut sekä viimeaikaisen tai lukemattoman toiminnan.
+- **Kyselyt**: Ryhmän avoimet ja suljetut kyselyt, myös ääntäsi odottavat kyselyt.
+- **Jäsenet**: Ryhmään kuuluvat ihmiset sekä pikavalinnan uusien jäsenten kutsumiseen.
+- **Tiedostot**: Ryhmän keskusteluihin, kommentteihin, ehdotuksiin ja kyselyihin liitetyt tiedostot, joten löydät asiakirjan muistamatta, missä se jaettiin.
+- **Tehtävät**: Ryhmän avoimet ja valmiit tehtävät sekä suodattimet tilan, määräpäivän, vastuuhenkilön ja tunnisteiden mukaan.
+- **Kirjanmerkit**: Ryhmän keskustelut, kommentit, kyselyt, äänet ja johtopäätökset, jotka olet lisännyt kirjanmerkkeihin.
+- **asetukset**: Ryhmän hallinnan, jäsenyyden vaihtoehdot, ilmoitusasetukset, integraatiot ja tietojen viennin.
 
 Katso [Sisällön löytäminen](/en/user_manual/overview/finding-content), jos tarvitset apua haun, suodattimien, tunnisteiden, kirjanmerkkien ja lukemattomien keskustelujen kanssa.
+
+<!-- translation-section: all-groups -->
+
+## Kaikki ryhmät
+
+Valitse sivupalkista **Kaikki ryhmät**, niin näet työsi kaikissa ryhmissä, joihin kuulut. Näkymässä on samat navigointikortit kuin ryhmän sivulla: **Ketjut** (myös lukemattomat ja suorat ketjut), **Kyselyt**, **Ihmiset** (hakemisto ihmisistä, joiden kanssa kuulut samoihin ryhmiin; voit hakea ihmisiä ja nähdä, ketkä olivat äskettäin paikalla), **Tiedostot**, **Tehtävät** ja **Kirjanmerkit**.
+
+![](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
 ## Sivupalkki
 
-Avaa sivupalkki vasemman yläkulman valikkopainikkeella (**☰**).
+Avaa sivupalkki valikkopainikkeella (**☰**), joka on tietokoneella vasemmassa yläkulmassa ja mobiililaitteella alareunan navigointipalkissa.
 
 ![](sidebar.png)
 
-Sivupalkista voit avata yleiskatsauksesi, ääntäsi odottavat kyselyt, lukemattomat ja suorat keskustelut, tehtävät ja ryhmät. Siellä on myös linkit käyttöoppaaseen ja tukeen.
+Sivupalkista voit siirtyä **Kaikki ryhmät** -näkymän, ryhmiesi ja alaryhmiesi välillä sekä luoda uuden ryhmän tai alaryhmän. Kun sivupalkki on suljettu, valitse sivun yläreunasta ryhmän nimi tai **Kaikki ryhmät**, niin voit vaihtaa ryhmää tai luoda uuden ryhmän. Sivupalkissa on myös linkit käyttöoppaaseen ja tukeen.
 
 <!-- translation-section: user-settings -->
 
 ### Käyttäjäasetukset
 
-Avaa käyttäjävalikko valitsemalla nimesi sivupalkista.
+Avaa **Käyttäjäasetukset** valitsemalla nimesi sivupalkista.
 
 ![](user_settings_sidebar.png)
 
-Tässä valikossa voit muokata profiiliasi, muuttaa ilmoitusasetuksia, valita teeman, hallita tiliasetuksia ja kirjautua ulos.
+Käyttäjäasetuksissa voit muokata profiiliasi, muuttaa ilmoitusasetuksia, valita teeman (vaalea, tumma tai käyttöjärjestelmän mukainen), hallita salasanaasi, pääsyavaimia ja API-käyttöoikeuksia, yhdistää tilejä, kirjautua ulos tai poistaa tilisi käytöstä ja poistaa sen kokonaan.
 
 <!-- translation-section: notifications -->
 
 ## Ilmoitukset
 
-Oikean yläkulman kellopainike avaa sovelluksen sisäiset ilmoituksesi. Painikkeeseen ilmestyy merkki, kun sinulla on ilmoituksia, joita et ole katsonut.
+Avaa sovelluksen sisäiset ilmoituksesi valitsemalla kellokuvake, joka on tietokoneella oikeassa yläkulmassa ja mobiililaitteella alareunan navigointipalkissa. Kuvakkeessa näkyy merkki, kun sinulla on lukemattomia ilmoituksia.
 
 ![](../users/email_settings/in_app_notifications.png)
 
 Lue [Ilmoitukset](/en/user_manual/users/email_settings), niin saat tietoa sovelluksen sisäisistä ilmoituksista, sähköpostiasetuksista sekä ryhmien ja keskustelujen ilmoitusasetuksista.
+
+<!-- translation-section: mobile-navigation -->
+
+## Mobiilinavigointi
+
+Mobiililaitteella alareunan navigointipalkista voit avata sivupalkin, **Kaikki ryhmät** -näkymän ja ilmoitukset. Keskustelussa ketjun valikosta voit avata ketjun sisällön ja toiminnot.
 
 <!-- translation-section: what-to-do-next -->
 

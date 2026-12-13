@@ -116,6 +116,34 @@ class Admin::SubscriptionsControllerTest < ActionController::TestCase
     refute_equal "not permitted", @subscription.reload.lead_status
   end
 
+  test "editing a natively billed subscription keeps its product code" do
+    sign_in @admin
+    @subscription.update!(plan: "connected-standard", payment_method: "loomio_subscriptions")
+
+    get :edit, params: { id: @subscription.id }
+    document = Nokogiri::HTML(response.body)
+    assert document.at_css("#subscription_plan")["disabled"]
+    assert_equal [ "connected-standard" ], select_values(document, "subscription_plan")
+    refute_includes response.body, "Save and refresh from Chargify"
+
+    put :update, params: { id: @subscription.id, subscription: { plan: "trial", max_members: 50 } }
+
+    assert_redirected_to admin_subscription_path(@subscription)
+    assert_equal "connected-standard", @subscription.reload.plan
+    assert_equal 50, @subscription.max_members
+  end
+
+  test "a natively billed subscription is not refreshed from Chargify" do
+    sign_in @admin
+    @subscription.update!(plan: "connected-standard", payment_method: "loomio_subscriptions")
+
+    post :refresh, params: { id: @subscription.id }
+
+    assert_redirected_to admin_subscription_path(@subscription)
+    assert_equal "connected-standard", @subscription.reload.plan
+    assert_not_requested :any, /chargify\.com/
+  end
+
   test "subscription update shows validation errors" do
     sign_in @admin
     original_owner_id = @subscription.owner_id

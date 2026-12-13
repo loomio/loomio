@@ -64,7 +64,9 @@ class Api::V1::MembershipsControllerTest < ActionController::TestCase
     membership = group.membership_for(user)
     assert membership.accepted_at.present?
     assert_not membership.admin?
-    assert_equal membership.id, JSON.parse(response.body).fetch('memberships').first.fetch('id')
+    json = response.parsed_body.fetch('memberships').first
+    assert_equal membership.id, json.fetch('id')
+    assert_nil json.fetch('revoked_at')
 
     delete :destroy, params: {id: membership.id}
     assert_response :success
@@ -74,6 +76,9 @@ class Api::V1::MembershipsControllerTest < ActionController::TestCase
     assert_response :success
     assert_nil membership.reload.revoked_at
     assert_not membership.admin?
+    json = response.parsed_body.fetch('memberships').first
+    assert_equal membership.id, json.fetch('id')
+    assert_nil json.fetch('revoked_at')
   end
 
   test "outsiders and revoked parent members cannot join a subgroup visible only to parent members" do
@@ -831,5 +836,36 @@ class Api::V1::MembershipsControllerTest < ActionController::TestCase
 
     assert_response 403
     assert_equal true, membership.reload.delegate
+  end
+
+  test 'people returns accepted co-members ordered by last_seen_at descending' do
+    recent = User.create!(name: 'Recent Peer', email: 'recent-peer@example.test', email_verified: true, last_seen_at: 5.minutes.ago)
+    older = User.create!(name: 'Older Peer', email: 'older-peer@example.test', email_verified: true, last_seen_at: 2.days.ago)
+    outsider = User.create!(name: 'Outside User', email: 'outside-user@example.test', email_verified: true, last_seen_at: 1.minute.ago)
+    bot_user = User.create!(name: 'Helper Bot', email: 'helper-bot@example.test', email_verified: true, bot: true, last_seen_at: 1.minute.ago)
+    @test_group.add_member!(recent)
+    @test_group.add_member!(older)
+    @test_group.add_member!(bot_user)
+
+    sign_in @user
+    get :people
+
+    assert_response :success
+    json = JSON.parse(response.body)
+    returned_ids = json['users'].map { |u| u['id'] }
+    assert_includes returned_ids, recent.id
+    assert_includes returned_ids, older.id
+    assert_operator returned_ids.index(recent.id), :<, returned_ids.index(older.id)
+    refute_includes returned_ids, @user.id
+    refute_includes returned_ids, outsider.id
+    refute_includes returned_ids, bot_user.id
+    assert_not_nil json['users'].find { |u| u['id'] == recent.id }['last_seen_at']
+    assert_operator json['recently_online_count'], :>=, 1
+
+    get :people, params: { q: 'Recent' }
+    assert_response :success
+    filtered_json = JSON.parse(response.body)
+    assert_equal [ recent.id ], filtered_json['users'].map { |u| u['id'] }
+    assert_equal json['recently_online_count'], filtered_json['recently_online_count']
   end
 end

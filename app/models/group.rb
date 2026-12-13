@@ -51,6 +51,7 @@ class Group < ApplicationRecord
 
   has_many :polls, through: :topics, source: :polls
   has_many :poll_templates, dependent: :destroy
+  has_many :group_external_calendars, dependent: :destroy
 
   has_many :requested_users, through: :membership_requests, source: :user
   has_many :comments, through: :discussions
@@ -141,8 +142,8 @@ class Group < ApplicationRecord
   delegate :include?, to: :users, prefix: true
   delegate :members, to: :parent, prefix: true
 
-  has_one_attached :cover_photo, dependent: :detach
-  has_one_attached :logo, dependent: :detach
+  has_one_attached :cover_photo, dependent: :purge_later
+  has_one_attached :logo, dependent: :purge_later
 
   has_paper_trail only: [:name,
                          :parent_id,
@@ -157,6 +158,8 @@ class Group < ApplicationRecord
                          :is_visible_to_parent_members,
                          :discussion_privacy_options,
                          :members_can_add_members,
+                         :members_can_add_guests,
+                         :members_can_vote,
                          :membership_granted_upon,
                          :members_can_edit_discussions,
                          :members_can_edit_comments,
@@ -288,6 +291,11 @@ class Group < ApplicationRecord
     subscription_record.nil? || subscription_record.is_active?
   end
 
+  # Subgroups inherit the organisation's billing owner.
+  def billing_owner
+    parent_or_self.subscription&.billing_owner || "none"
+  end
+
   def enabled?
     return kept? && subscription_active? unless persisted?
 
@@ -334,10 +342,10 @@ class Group < ApplicationRecord
     self.handle = nil if self.handle.to_s.strip == ""
   end
 
-  def discard!(actor: nil, at: Time.current)
+  def discard!(actor: nil, at: Time.current, group_ids: id_and_subgroup_ids)
     Group.transaction do
       PaperTrail.request(whodunnit: actor&.id) do
-        Group.kept.where(id: id_and_subgroup_ids).find_each do |group|
+        Group.kept.where(id: group_ids).find_each do |group|
           group.assign_attributes(discarded_at: at, discarded_by: actor&.id)
           group.save!(validate: false)
         end
@@ -377,12 +385,11 @@ class Group < ApplicationRecord
   def self.subscription_active_sql
     subscription_id = "COALESCE(groups.subscription_id, " \
                       "(SELECT parent.subscription_id FROM groups parent WHERE parent.id = groups.parent_id))"
-    sanitize_sql_array([ <<~SQL.squish, { states: Subscription::ACTIVE_STATES, now: Time.current } ])
+    <<~SQL.squish
       (#{subscription_id} IS NULL OR EXISTS (
         SELECT 1 FROM subscriptions enabled_subscriptions
         WHERE enabled_subscriptions.id = #{subscription_id}
-          AND enabled_subscriptions.state IN (:states)
-          AND (enabled_subscriptions.expires_at IS NULL OR enabled_subscriptions.expires_at > :now)
+          AND #{Subscription.active_sql("enabled_subscriptions")}
       ))
     SQL
   end

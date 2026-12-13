@@ -1,7 +1,8 @@
 <script lang="js">
-import asyncComponent from '@/shared/services/async_component'
+import { defineAsyncComponent } from 'vue'
 
 export default {
+  emits: ['draft-text'],
   props: {
     focusId: String,
     model: Object,
@@ -17,8 +18,8 @@ export default {
   },
 
   components: {
-    'md-editor': asyncComponent(() => import('@/components/lmo_textarea/md_editor.vue')),
-    'collab-editor': asyncComponent(() => import('@/components/lmo_textarea/collab_editor.vue'))
+    'md-editor': defineAsyncComponent(() => import('@/components/lmo_textarea/md_editor.vue')),
+    'collab-editor': defineAsyncComponent(() => import('@/components/lmo_textarea/collab_editor.vue'))
   },
 
   computed: {
@@ -42,6 +43,7 @@ div
       :maxLength="maxLength"
       :autofocus="autofocus"
       :allow-mentions="allowMentions"
+      @draft-text="$emit('draft-text', $event)"
     )
       template(v-for="(_, name) in $slots" v-slot:[name]="slotProps")
         slot(v-if="slotProps" :name="name" v-bind="slotProps")

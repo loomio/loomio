@@ -1,15 +1,4 @@
 class InboundEmailService
-  def self.refresh_forward_email_rules
-    forward_email_rules = File.readlines(Rails.root.join("db/default_forward_email_rules.txt")).map(&:chomp).map do |handle|
-      {handle: handle, email: "#{handle}@#{ENV['REPLY_HOSTNAME']}"}
-    end
-
-    ForwardEmailRule.transaction(requires_new: true) do
-      ForwardEmailRule.delete_all
-      ForwardEmailRule.insert_all!(forward_email_rules, record_timestamps: false)
-    end
-  end
-
   def self.banned_sender_hosts
     ENV.slice('REPLY_HOSTNAME', 'CANONICAL_HOST').values.compact.map(&:downcase)
   end
@@ -85,8 +74,9 @@ class InboundEmailService
 
     # Handle personal email-to-thread and email-to-group routes first
     case email.route_path
-    when /d=.+&u=.+&k=.+/
-      # personal email-to-thread, eg. d=100&k=asdfghjkl&u=999@mail.loomio.com
+    when /(d|pi)=.+&u=.+&k=.+/
+      # personal email-to-thread, eg. d=100&u=999&k=asdfghjkl@mail.loomio.com
+      # a standalone poll's thread has no discussion, eg. pt=p&pi=100&u=999&k=asdfghjkl@mail.loomio.com
       Rails.logger.info("creating comment from email for #{email.sender_email}");
       create_comment_from_email(email)
       return :delivered
@@ -102,26 +92,12 @@ class InboundEmailService
       end
     end
 
-    # Forwarding rule by handle
-    if forward_email_rule = ForwardEmailRule.find_by(handle: email.route_path)
-      Rails.logger.info("email forwarded");
-      ForwardMailer.forward_message(
-        from: "\"#{email.sender_name}\" <#{ApplicationMailer::NOTIFICATIONS_EMAIL_ADDRESS}>",
-        to: forward_email_rule.email,
-        reply_to: email.from,
-        subject: email.subject,
-        body_text: email.body_text,
-        body_html: email.body_html
-      ).deliver_later
-      return :delivered
-    end
-
     if group = group_from_route_path(email.route_path)
       return route_to_group(email, group)
     end
 
     # Default: no suitable route
-    Rails.logger.info("no suitable route for address: #{email.route_path}")
+    Rails.logger.info("no suitable route for address: #{email.route_path.gsub(/\bk=[^&]*/, 'k=[FILTERED]')}")
     return :bounced
   rescue CanCan::AccessDenied, ActiveRecord::RecordNotFound
     :bounced

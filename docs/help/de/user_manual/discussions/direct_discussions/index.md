@@ -1,39 +1,42 @@
 ---
 title: Direkte Diskussionen
-source_revision: c27ee3b193231816878f1c074ff9fc2a086a88c0
-source_file: docs/en/user_manual/discussions/direct_discussions/index.md
+source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-02'
+  'on': '2026-11-26'
 sections:
-  introduction: d84ab1e9a167cdee
-  contacting-someone-via-a-direct-discussion: 5a0b9426a2d88e62
+  introduction: 1a0632592c683296
+  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: f735c7efc1a73e9a
-  contacting-someone-via-a-direct-discussion: acbc9446052f6468
+  introduction: ed7a4d6ae64ebe08
+  contacting-someone-via-a-direct-discussion: 1fbe7674c909103d
 title_source: ccfab058f1f7c146
 title_generated: de950bba13ca42dd
+needs_review:
+  contacting-someone-via-a-direct-discussion: use "Thread" instead of "Thema" for "thread"
 ---
 
 <!-- translation-section: introduction -->
 
 # Direkte Diskussionen
 
-Eine direkte Diskussion ist eine private Diskussion für einen bestimmten Personenkreis.
+Eine direkte Diskussion ist ein privater Thread für bestimmte Personen. Sie gehört zu keiner Gruppe, und eingeladene Personen müssen keiner Loomio-Gruppe angehören.
 
-Eine direkte Diskussion gehört zu keiner Gruppe. Eingeladene Personen müssen kein Mitglied deiner Loomio-Gruppe sein.
+Füge Personen oder E-Mail-Adressen zum Feld **Einladen** hinzu, um festzulegen, wer den Thread sehen und daran teilnehmen kann.
 
-Du bestimmst, wer die Diskussion sehen und daran teilnehmen kann, indem du Personen oder E-Mail-Adressen zum Feld **Einladen** hinzufügst.
-
-Direkte Diskussionen unterstützen dieselben Kommentare, Abstimmungen und anderen Werkzeuge wie Diskussionen in Gruppen. Sie können hilfreich sein, wenn keine Untergruppe benötigt wird.
+Direkte Diskussionen unterstützen dieselben Kommentare, Abstimmungen und Formatierungswerkzeuge wie Diskussionen in Gruppen. Sie eignen sich für private Gespräche oder Entwürfe, wenn keine Untergruppe benötigt wird.
 
 ![Formular für eine direkte Diskussion ohne ausgewählte Gruppe und mit Samira Patel im Feld Einladen](direct-discussion-example.png)
 
-Wähle **Direkte Diskussionen** in der Seitenleiste, um deine direkten Diskussionen zu sehen. Wähle auf dieser Seite **Neue Diskussion**, um eine weitere zu starten.
+Öffne **Alle Gruppen** und wähle unter **Threads** die Option **Direkt** (oder wähle die Anzahl der direkten Threads auf der Karte **Threads**), um deine direkten Diskussionen zu sehen. Wähle dort **Neuer Thread**, um eine direkte Diskussion zu starten. Du kannst auch unter **Alle Gruppen** den Bereich **Personen** öffnen und neben dem Namen einer Person **Direkter Thread** wählen.
 
-![Der Eintrag Direkte Diskussionen in der Seitenleiste und die Liste der direkten Diskussionen](direct-discussion-sidebar.png)
+Eine direkte Abstimmung ist nur für die Personen sichtbar, die du einlädst. Verwende nach dem Erstellen [Abstimmende verwalten](/en/user_manual/polls/manage_voters), um Personen oder E-Mail-Adressen einzuladen.
+
+![Der Filter Direkt unter Alle Gruppen mit direkten Diskussionen](direct-discussion-sidebar.png)
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Jemanden über eine direkte Diskussion kontaktieren
-Mit einer direkten Diskussion kannst du eine oder mehrere Personen privat kontaktieren, ohne eine Untergruppe zu erstellen.
+## Eine direkte Diskussion in eine Gruppe verschieben
+
+Wenn sich ein privates Gespräch oder ein Entwurf zu einem Thema für eine Gruppe entwickelt, kannst du es später in eine Gruppe oder Untergruppe verschieben. Siehe [Einen Thread verschieben](/en/user_manual/discussions/using_discussions/#move-a-thread).

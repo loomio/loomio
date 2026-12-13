@@ -2,8 +2,8 @@ module Null::Group
   include Null::Object
 
   Subscription = Struct.new(
-    :max_members, :max_threads, :allow_subgroups, :plan, :state,
-    :is_active?, :renews_at, :expires_at, :members_count,
+    :max_members, :max_threads, :max_subgroups, :allow_guests, :allow_email_invitations,
+    :trial_extended_at, :plan, :state, :is_active?, :renews_at, :expires_at, :members_count,
     keyword_init: true
   )
 
@@ -121,6 +121,10 @@ module Null::Group
       listed_in_explore
       custom_cover_photo?
       is_parent?
+      calendar_enabled
+      calendar_enabled?
+      tasks_enabled
+      tasks_enabled?
     )
   end
 
@@ -128,6 +132,7 @@ module Null::Group
     %w[
       memberships_count
       polls_count
+      active_polls_count
       discussions_count
       pending_memberships_count
       poll_templates_count
@@ -155,6 +160,10 @@ module Null::Group
 
   def discussion_templates=(arg)
     nil
+  end
+
+  def info
+    {}
   end
 
   def categorize_poll_templates
@@ -217,15 +226,18 @@ module Null::Group
 
   def subscription
     Subscription.new(
-      max_members:     nil,
-      max_threads:     nil,
-      allow_subgroups: true,
-      plan:            nil,
-      state:           nil,
-      is_active?:      true,
-      renews_at:       nil,
-      expires_at:      nil,
-      members_count:   0
+      max_members:             nil,
+      max_threads:             nil,
+      max_subgroups:           nil,
+      allow_guests:            true,
+      allow_email_invitations: true,
+      trial_extended_at:       nil,
+      plan:                    nil,
+      state:                   nil,
+      is_active?:              true,
+      renews_at:               nil,
+      expires_at:              nil,
+      members_count:           0
     )
   end
 end

@@ -19,13 +19,11 @@ export default {
 
 </script>
 <template lang="pug">
-v-card.auth-inactive.text-center
-  v-card-title
-    h1.text-headline-small(tabindex="-1" role="status" aria-live="assertive" v-t="'profile_page.messages.deactivated'")
-    v-spacer
+v-card.auth-inactive(:title="$t('profile_page.messages.deactivated')")
+  template(v-slot:append)
     auth-back-button(@click='user.authForm = null')
-  v-sheet.mx-4.pb-4
+  v-sheet.mx-4.pb-4.text-center
     p.text-title-large {{user.email}}
     p(v-t="'devise.failure.inactive'")
-    v-btn(to="/contact" v-t="{path: 'user_dropdown.contact_site_name', args: {site_name: siteName}}")
+    v-btn.mt-4(to="/contact" v-t="{path: 'user_dropdown.contact_site_name', args: {site_name: siteName}}")
 </template>

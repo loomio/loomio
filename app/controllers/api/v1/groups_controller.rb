@@ -1,4 +1,15 @@
 class Api::V1::GroupsController < Api::V1::RestfulController
+  ONBOARDING_PAIN_POINTS = %w[
+    too_many_meetings
+    confusing_email_or_chat
+    decisions_get_stuck
+    not_everyone_can_participate
+    poor_decision_records
+    few_voices_dominate
+    unclear_who_decides
+    voting_without_discussion
+  ].freeze
+
   before_action :require_signed_in_user_for_explore, only: [:index, :count_explore_results]
   before_action :require_current_user, :enforce_trial_group_limit, only: [:create]
 
@@ -8,10 +19,15 @@ class Api::V1::GroupsController < Api::V1::RestfulController
   end
 
   def calendar
-    group, = calendar_membership
+    group = if params[:id].present?
+      calendar_membership.first
+    else
+      raise CanCan::AccessDenied unless current_user.is_logged_in? && current_user.active?
+      nil
+    end
     starts_at = Date.iso8601(params.fetch(:start)).in_time_zone(current_user.time_zone)
     ends_at = Date.iso8601(params.fetch(:end)).in_time_zone(current_user.time_zone)
-    raise ActionController::BadRequest unless ends_at > starts_at && ends_at <= starts_at + 93.days
+    raise ActionController::BadRequest unless ends_at > starts_at && ends_at <= starts_at + 370.days
 
     render json: {entries: GroupCalendarService.new(group: group, user: current_user, starts_at: starts_at, ends_at: ends_at).entries}, root: false
   rescue ArgumentError, KeyError
@@ -47,7 +63,7 @@ class Api::V1::GroupsController < Api::V1::RestfulController
 
   def reset_token
     self.resource = load_and_authorize(:group, :invite_people)
-    resource.update(token: resource.class.generate_unique_secure_token)
+    resource.update_columns(token: resource.class.generate_unique_secure_token, updated_at: Time.current)
     respond_with_resource scope: {include_token: true, exclude_types: ['membership', 'user']}
   end
 
@@ -121,11 +137,32 @@ class Api::V1::GroupsController < Api::V1::RestfulController
     render json: { success: :ok }
   end
 
+  def onboarding
+    self.resource = load_and_authorize(:group, :update)
+    info = (resource.info || {}).dup
+    pain_points = Array(params[:pain_points]).map(&:to_s).select { |p| ONBOARDING_PAIN_POINTS.include?(p) }.uniq.first(2)
+    info["pain_points"] = pain_points if pain_points.any?
+    trial_intent = params[:trial_intent].to_s.strip.truncate(500)
+    info["trial_intent"] = trial_intent if trial_intent.present?
+    info["onboarding_completed_at"] = Time.current.iso8601
+
+    attrs = { info: info }
+    description = params[:description].to_s.strip
+    if description.present?
+      attrs[:description] = description
+      attrs[:description_format] = "md"
+    end
+
+    resource.update_columns(attrs.merge(updated_at: Time.current))
+    EventBus.broadcast("group_onboarding_completed", resource, current_user)
+    respond_with_resource
+  end
+
   private
 
   def calendar_membership
     group = load_and_authorize(:group)
-    raise CanCan::AccessDenied unless current_user.is_logged_in? && current_user.active? && group.enabled?
+    raise CanCan::AccessDenied unless current_user.is_logged_in? && current_user.active? && group.enabled? && group.calendar_enabled?
     membership = Membership.active.find_by!(user_id: current_user.id, group_id: group.id)
     [group, membership]
   end

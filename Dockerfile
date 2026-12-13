@@ -30,11 +30,6 @@ RUN NODE_OPTIONS=--max-old-space-size=2048 npm run build
 RUN cp "$(node -e "const name = '@pagefind/' + process.platform + '-' + process.arch + '/bin/pagefind_extended'; process.stdout.write(require.resolve(name))")" /tmp/pagefind
 RUN cp node_modules/pagefind/LICENSE/LICENSE /tmp/pagefind-LICENSE
 
-# Install hocuspocus dependencies
-WORKDIR /build/hocuspocus
-COPY hocuspocus/package.json hocuspocus/package-lock.json ./
-RUN npm ci --no-audit --no-fund
-
 FROM ruby:${RUBY_VERSION}-slim
 
 ENV MALLOC_ARENA_MAX=2 \
@@ -65,6 +60,12 @@ RUN apt-get update -qq && \
     apt-get clean && \
     rm -rf /var/lib/apt/lists/* /usr/share/doc /usr/share/man
 
+# Unprivileged user and socket mountpoint for the TASK=hotcell media-processing sidecar.
+RUN groupadd --gid 10001 hotcell && \
+    useradd --uid 10001 --gid 10001 --no-create-home --shell /usr/sbin/nologin hotcell && \
+    mkdir -p /run/hotcell/cell && \
+    chown -R hotcell:hotcell /run/hotcell
+
 # Copy Ruby dependency metadata first (better cache)
 COPY Gemfile Gemfile.lock .ruby-version ./
 
@@ -72,8 +73,17 @@ COPY Gemfile Gemfile.lock .ruby-version ./
 RUN bundle install && \
     bundle exec bootsnap precompile --gemfile app/ lib/
 
+# Install isolated Hot Cell sidecar bundle (used only by TASK=hotcell; never loads Rails)
+COPY hotcell/Gemfile hotcell/Gemfile.lock ./hotcell/
+RUN BUNDLE_GEMFILE=/loomio/hotcell/Gemfile \
+    BUNDLE_PATH=/loomio/hotcell/bundle \
+    BUNDLE_WITHOUT=development \
+    BUNDLE_FROZEN=true \
+    bundle install
+
 # Copy entire app source
 COPY . .
+RUN chmod -R go-w /loomio/hotcell
 
 COPY --from=nodebuild /tmp/pagefind /usr/local/bin/pagefind
 COPY --from=nodebuild /tmp/pagefind-LICENSE /usr/local/share/licenses/pagefind/LICENSE
@@ -109,8 +119,6 @@ COPY --from=nodebuild /build/public/vue /loomio/vue-build
 RUN ln -s client3 /loomio/public/vue && \
     ln -s client3/docs-screenshots /loomio/public/docs-screenshots
 
-# Copy Node.js binary and hocuspocus dependencies from nodebuild stage
-COPY --from=nodebuild /build/hocuspocus/node_modules /loomio/hocuspocus/node_modules
 
 EXPOSE 80
 

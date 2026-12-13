@@ -47,12 +47,20 @@ class PollService
     poll.tags_pending = TagService.permitted_tag_names(poll.group, poll.tags_pending, actor)
     return poll unless TopicService.validate_topicable(poll)
 
+    new_topic = poll.topic.new_record?
+
     topic_item = Poll.transaction do
       poll.save!
-      # The author joins the topic first, so a direct poll's author is among
-      # the members who receive a stance and can vote.
-      TopicReader.for(user: actor, topic: poll.topic)
-                  .update(admin: true, guest: !poll.topic.group_id.present?, inviter_id: actor.id)
+      if new_topic
+        # The author joins a new standalone poll topic first, so a direct poll's
+        # author is among the members who receive a stance and can vote. Adding
+        # a poll to an existing thread leaves the author's TopicReader untouched.
+        TopicReader.for(user: actor, topic: poll.topic).update(
+          admin: true,
+          guest: poll.topic.group.blank? || !poll.topic.group.members.exists?(actor.id),
+          inviter_id: actor.id
+        )
+      end
 
       if poll.anonymous?
         create_anonymous_poll_voters(poll: poll, actor: actor, params: params)
@@ -98,6 +106,7 @@ class PollService
       # Apply edits to current state under the opening/voting lock, so a form
       # loaded before opening cannot change frozen settings after it opens.
       poll.reload
+      actor.ability.authorize!(:update, poll.topic) if topic_params.any?
       AttachmentPermissionService.authorize_topic_settings!(topic: poll.topic, params: topic_params, actor: actor)
       AttachmentPermissionService.authorize!(record: poll, actor: actor, params: params)
       poll.assign_attributes_and_files(params.except(:poll_template_id, :poll_template_key, :source_outcome_id))
@@ -105,6 +114,7 @@ class PollService
         poll.assign_attributes(hide_results: :until_closed, stance_reason_required: :disabled,
           notify_on_closing_soon: :voters_uncast, weighted_voting: false)
       end
+      actor.ability.authorize!(:update, poll.topic) if poll.will_save_change_to_topic_id?
       actor.ability.authorize! :update, poll
       poll.prioritise_poll_options!
       unless poll.valid?
@@ -295,18 +305,22 @@ class PollService
     end
   end
 
-  def self.create_stances(poll:, actor:, user_ids: [], emails: [], audience: nil, include_actor: false)
+  def self.create_stances(poll:, actor:, user_ids: [], emails: [], audience: nil, include_actor: false, bypass_inviter: false)
     poll.with_topic_lock do
       existing_voter_ids = Stance.latest.where(poll_id: poll.id).pluck(:participant_id)
 
-      users = UserInviter.where_or_create!(
-        actor: actor,
-        model: poll,
-        user_ids: user_ids,
-        audience: audience,
-        include_actor: include_actor,
-        emails: emails
-      ).where.not(id: existing_voter_ids)
+      users = if bypass_inviter
+        User.active.where(id: user_ids).where.not(id: existing_voter_ids)
+      else
+        UserInviter.where_or_create!(
+          actor: actor,
+          model: poll,
+          user_ids: user_ids,
+          audience: audience,
+          include_actor: include_actor,
+          emails: emails
+        ).where.not(id: existing_voter_ids)
+      end
       next Stance.none unless users.exists?
 
       reinvited_user_ids = Stance.revoked.where(poll_id: poll.id).pluck(:participant_id) & users.pluck(:id)
@@ -346,8 +360,14 @@ class PollService
 
     Sentry.metrics.count("poll.discard", attributes: { poll_type: poll.poll_type })
     poll.with_topic_lock do |current_poll|
-      poll.calendar_sequence = current_poll.calendar_sequence + 1 if poll.event?
-      poll.update(discarded_at: Time.now, discarded_by: actor.id)
+      if poll.topic.topicable == poll
+        # A standalone poll owns its topic, so discard from the topic down, as threads do.
+        TopicService.discard_without_authorization(topic: poll.topic, actor: actor)
+        poll.reload
+      else
+        poll.calendar_sequence = current_poll.calendar_sequence + 1 if poll.event?
+        poll.update(discarded_at: Time.now, discarded_by: actor.id)
+      end
       TopicItem.where(
         kind: [ "stance_created", "stance_updated" ],
         itemable_type: "Stance",
@@ -488,7 +508,8 @@ class PollService
     create_stances(
       poll: poll,
       actor: poll.author,
-      user_ids: (member_ids - poll.voter_ids) - revoked_user_ids
+      user_ids: (member_ids - poll.voter_ids) - revoked_user_ids,
+      bypass_inviter: true
     )
   end
 
@@ -646,7 +667,7 @@ class PollService
         voter_percent: voter_percent.to_f,
         average: weighted_results ? option.weighted_average_score : option.average_score,
         scores_by_voter: option.scores_by_voter_for_results,
-        voter_ids: option.voter_ids.take(Poll::RESULT_VOTER_IDS_MAX),
+        voter_ids: option.result_voter_ids,
         vote_count: option.vote_count,
         color: option.color,
         test_operator: option.test_operator,
@@ -749,7 +770,7 @@ class PollService
         voter_percent: poll.vote_count_eligible > 0 ? ((option.vote_count.to_f / poll.vote_count_eligible.to_f) * 100) : 0,
         average: option.average_score,
         scores_by_voter: option.scores_by_voter_for_results,
-        voter_ids: option.voter_ids.take(Poll::RESULT_VOTER_IDS_MAX),
+        voter_ids: option.result_voter_ids,
         vote_count: option.vote_count,
         color: option.color,
         test_result: nil

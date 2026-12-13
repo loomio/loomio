@@ -1,26 +1,26 @@
 ---
 title: Primeiros passos
-source_revision: c6076258c3438c0dd6dc8fbf1fc0b0df47c0aeb5
-source_file: docs/en/user_manual/overview/index.md
+source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-01'
+  'on': '2026-11-26'
 sections:
-  introduction: ef3f289c364ccc11
+  introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 7f2736f94f3c7a39
-  discussions: 41df363ab87c2ae0
-  polls-and-proposals: cf99f58fbdae0d7b
-  try-it-out: 4e0a31e65733ef2a
-  how-people-use-loomio: b2d45fb7ddf29461
+  groups: ce8a9f06135ddefe
+  discussions: 8d14b581f16f5da2
+  polls-and-proposals: 49ef84f1578aca12
+  try-it-out: 362efa0fab0f53c9
+  how-people-use-loomio: 20717884ca33e601
 generated:
-  introduction: bc74f557844e43aa
+  introduction: 5983893968b754a8
   how-loomio-works: 4ad3541dac7638d0
-  groups: 00f0c470c6ccb81d
-  discussions: 1c1943c580a08da4
-  polls-and-proposals: 8be2e63d23579fb7
-  try-it-out: 757dd3a78d687d09
-  how-people-use-loomio: 3ea6d0f716515618
+  groups: 9b62e5c8df925ca2
+  discussions: 8a8836e203984927
+  polls-and-proposals: fbf5b567d3bf5790
+  try-it-out: f2b03c466eaff8d0
+  how-people-use-loomio: b0b04722ae885ffc
 title_source: 831d0f72d242b7d1
 title_generated: 6254a4354624a855
 ---
@@ -31,7 +31,7 @@ title_generated: 6254a4354624a855
 
 O Loomio é uma ferramenta de discussão e tomada de decisões para organizações colaborativas.
 
-Com ele, você pode reunir pessoas para discutir temas, explorar propostas e tomar decisões.
+Ele ajuda as pessoas a discutir temas, explorar propostas e tomar decisões em conjunto.
 
 <div class="iframe-container">
 <iframe width="660" height="415" src="https://www.youtube-nocookie.com/embed/K8ZRNtlRvAI" title="Loomio in 2 minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -47,7 +47,7 @@ O Loomio tem três partes principais: grupos, discussões e enquetes.
 
 ### Grupos
 
-Um grupo é um espaço para uma organização, equipe ou comunidade trabalhar em conjunto. Sua página inicial explica o propósito do grupo e dá acesso às suas discussões, enquetes, membros e arquivos.
+Um grupo é um espaço para uma organização, equipe ou comunidade trabalhar em conjunto. Sua página inicial explica o propósito do grupo e contém links para suas conversas, enquetes, membros, arquivos, tarefas, favoritos e configurações.
 
 ![](orientation_group.png)
 
@@ -55,7 +55,7 @@ Um grupo é um espaço para uma organização, equipe ou comunidade trabalhar em
 
 ### Discussões
 
-As discussões reúnem as informações e a conversa sobre um tema. As pessoas podem compartilhar contexto, comentar, responder, reagir e usar enquetes para conduzir a discussão a uma conclusão.
+As discussões reúnem as informações e a conversa sobre um tema. As pessoas podem compartilhar contexto, comentar, responder, reagir e usar enquetes para conduzir uma discussão a uma conclusão.
 
 ![](orientation_discussion.png)
 
@@ -69,7 +69,7 @@ As enquetes ajudam um grupo a entender preferências, reunir sugestões e tomar 
 
 ![](orientation_proposal.png)
 
-As enquetes podem fazer parte de uma discussão ou acontecer de forma independente na aba **Enquetes** da página de um grupo.
+As enquetes podem fazer parte de uma discussão ou acontecer de forma independente em **Enquetes** na página de um grupo.
 
 Para saber onde essas partes aparecem na interface, veja a [Visita rápida](/en/user_manual/overview/orientation). Para começar a contribuir, veja [Como participar](/en/user_manual/overview/how-to-participate).
 
@@ -77,18 +77,16 @@ Para saber onde essas partes aparecem na interface, veja a [Visita rápida](/en/
 
 ## Experimente
 
-A melhor maneira de conhecer o Loomio é [iniciar um teste gratuito](/try)
+Para experimentar o Loomio com seu grupo, [inicie um teste gratuito](/try).
 
 <!-- translation-section: how-people-use-loomio -->
 
 ## Como as pessoas usam o Loomio
 
-**Organizações com membros** para envolver membros em decisões em grande escala. Partidos políticos, cooperativas de consumidores e de trabalhadores e associações usam o Loomio para oferecer um espaço seguro e inclusivo onde os membros podem compartilhar informações, trazer temas para discussão, participar de decisões importantes e votar em assembleias gerais. Simplifique os processos de decisão, melhore a transparência e a prestação de contas, documente discussões, registre decisões e inclua a voz dos membros na organização de ações.
+**Organizações com membros** usam o Loomio para envolver membros em decisões em grande escala. Partidos políticos, cooperativas de consumidores e de trabalhadores e associações oferecem aos membros um espaço compartilhado para trazer temas, discutir questões e votar em assembleias gerais.
 
-**Organizações autogeridas** para envolver a equipe nas decisões. Equipes autogeridas, cooperativas de trabalhadores e organizações sociocráticas usam o Loomio para conduzir processos de decisão por consentimento, consenso e consulta a outras pessoas, com equipes distribuídas em diferentes fusos horários. Aproveite a inteligência coletiva, distribua a tomada de decisões, construa a governança e as políticas em conjunto e documente decisões e discussões.
+**Organizações autogeridas** usam o Loomio para envolver a equipe nas decisões. Equipes autogeridas, cooperativas de trabalhadores e organizações sociocráticas conduzem processos de consentimento, consenso e consulta a outras pessoas com equipes distribuídas em diferentes fusos horários.
 
-**Conselhos, colegiados e redes distribuídas** para envolver as partes interessadas nas decisões. Crie um espaço seguro para discussão, acompanhe as comunicações e coordene o trabalho entre diferentes regiões e fusos horários. Estruture os processos de tomada de decisões, melhore a agilidade e os tempos de resposta e preserve a memória da organização.
+**Conselhos, colegiados e redes distribuídas** usam o Loomio para coordenar as partes interessadas em diferentes locais e fusos horários. Mantêm as discussões estruturadas, acompanham as decisões e preservam a memória da organização.
 
-**Comunidades residenciais e cooperativas** para tomar decisões em conjunto como vizinhos. Comunidades de moradia compartilhada, ecovilas, cooperativas de moradia coletiva, cooperativas habitacionais e organizações de gestão coletiva de terras usam o Loomio para substituir ou complementar a administração tradicional de condomínios e imóveis com uma governança democrática. Os moradores participam das decisões sobre terrenos compartilhados, espaços comuns e acordos da comunidade. As discussões assíncronas permitem que os membros participem plenamente, estejam no local ou viajando, e mantêm um registro claro de como a comunidade escolheu viver em conjunto.
-
-O Loomio cria um registro vivo da sua organização: as decisões tomadas, quem participou e a discussão que levou a cada decisão.
+**Comunidades residenciais e cooperativas habitacionais** usam o Loomio para tomar decisões em conjunto como vizinhos. Comunidades de moradia compartilhada, ecovilas, cooperativas de moradia coletiva, cooperativas habitacionais e organizações de gestão coletiva de terras usam a ferramenta para administrar terrenos compartilhados, espaços comuns e acordos da comunidade. As discussões assíncronas permitem que os moradores participem, estejam no local ou viajando.

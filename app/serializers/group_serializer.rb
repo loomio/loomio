@@ -25,6 +25,7 @@ class GroupSerializer < ApplicationSerializer
              :admins_can_edit_user_content,
              :token,
              :polls_count,
+             :active_polls_count,
              :poll_templates_count,
              :discussions_count,
              :group_privacy,
@@ -37,7 +38,6 @@ class GroupSerializer < ApplicationSerializer
              :admin_memberships_count,
              :discarded_at,
              :discarded_by,
-             :enabled,
              :attachments,
              :link_previews,
              :has_custom_cover_photo,
@@ -52,7 +52,10 @@ class GroupSerializer < ApplicationSerializer
              :categorize_poll_templates,
              :category,
              :request_to_join_prompt,
-             :current_user_followed
+             :current_user_followed,
+             :onboarding_completed,
+             :calendar_enabled,
+             :tasks_enabled
 
   has_one :parent, serializer: GroupSerializer, root: :parent_groups
   has_one :current_user_membership, serializer: MembershipSerializer, root: :memberships
@@ -63,12 +66,22 @@ class GroupSerializer < ApplicationSerializer
     cache_fetch(:subgroups_counts_by_group_id, object.id) { object.subgroups.count }
   end
 
+  def active_polls_count
+    cache_fetch(:active_polls_counts_by_group_id, object.id) do
+      Poll.active.joins(:topic).where(topics: { group_id: object.id }).count
+    end
+  end
+
   def current_user_membership
     cache_fetch(:memberships_by_group_id, object.id) { nil }
   end
 
   def current_user_followed
     followed_group_ids.include?(object.id)
+  end
+
+  def onboarding_completed
+    object.info&.dig("onboarding_completed_at").present?
   end
 
   # Shared payloads omit follow state rather than send false, which would
@@ -85,33 +98,22 @@ class GroupSerializer < ApplicationSerializer
     cache_fetch(:groups_by_id, object.parent_id) { object.parent }
   end
 
-  def include_subscription?
-    return false unless scope[:current_user_id]
-    return true if User.where(id: scope[:current_user_id], is_admin: true).exists?
-
-    Membership.active.where(
-      group_id: object.parent_or_self.id_and_subgroup_ids,
-      user_id: scope[:current_user_id]
-    ).exists?
-  end
-
+  # Send the same group-wide subscription fields to every viewer and shared
+  # channel, so realtime updates cannot replace them with a partial object.
   def subscription
     sub = subscription_record
     {
-      max_members:     sub.max_members,
-      max_threads:     sub.max_threads,
-      allow_subgroups: sub.allow_subgroups,
-      plan:            sub.plan,
-      state:           sub.state,
-      active:          subscription_active?,
-      renews_at:       sub.renews_at,
-      expires_at:      sub.expires_at,
-      members_count:   sub.members_count
+      state:                   sub.state,
+      expires_at:              sub.expires_at,
+      max_members:             sub.max_members,
+      max_threads:             sub.max_threads,
+      max_subgroups:           sub.max_subgroups,
+      allow_guests:            sub.allow_guests,
+      allow_email_invitations: sub.allow_email_invitations,
+      trial_extended_at:       sub.trial_extended_at,
+      plan:                    sub.plan,
+      members_count:           sub.members_count
     }
-  end
-
-  def enabled
-    object.kept? && subscription_active?
   end
 
   def subscription_record
@@ -119,10 +121,6 @@ class GroupSerializer < ApplicationSerializer
     @subscription_record ||= cache_fetch(:subscriptions_by_group_id, group.id) do
       group.subscription || Subscription.new
     end
-  end
-
-  def subscription_active?
-    subscription_record.is_active?
   end
 
   def logo_url

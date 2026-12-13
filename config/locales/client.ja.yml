@@ -8,7 +8,6 @@ ja:
   start_trial:
     your_name: あなたの名前
     title: Loomioの無料トライアルを始める
-    intro: Loomio にご興味をお持ちいただきありがとうございます。Loomio が貴社に適しているかどうかご確認いただけるよう、%{day} 日間の無料トライアルをご提供いたします。
     lets_get_started: 始めましょう！
     your_email: あなたのメールアドレス
     how_do_you_intend_to_use_loomio: Loomioをどのように活用する予定ですか?
@@ -25,6 +24,7 @@ ja:
     please_enter_a_valid_email_address: 有効なメールアドレスを入力してください
     please_accept_the_terms: 利用規約に同意してください
     newsletter_intro: Loomio チームからの新機能、顧客インタビュー、ケーススタディ、お知らせなどを聞きたいですか?
+    intro: 簡単なフォームに入力して、無料トライアルを始めましょう
   tasks:
     tasks: タスク
     your_tasks: あなたのタスク
@@ -42,6 +42,19 @@ ja:
     task_updated_not_done: 未完了としてマークされたタスク
     no_tasks_assigned: あなたに割り当てられたタスクはありません
     task_placeholder: タスクを入力し、{'@'}メンションして割り当てる
+    status_todo: 未完了
+    status_done: 完了
+    due_any: 期日を問わず
+    due_overdue: 期日超過
+    due_next_7_days: 今後7日間
+    due_later: それ以降
+    due_none: 期日なし
+    assigned_anyone: 担当者を問わず
+    assigned_me: 自分が担当
+    search_members: メンバーを検索
+    search_tasks: タスクを検索
+    no_open_tasks: 自分が担当する未完了のタスクはありません。
+    no_matching_tasks: 条件に合うタスクはありません。
   templates:
     template_gallery: テンプレートギャラリー
     title_template: "%{title} テンプレート"
@@ -448,6 +461,8 @@ ja:
     title_label: タイトル
     hint: '次回のヒント: [ピン留め] をクリックする前に、テキストを強調表示してみてください。'
   change_volume_form:
+    mobile_channel: "モバイル"
+    email_and_mobile_channel: "メールとモバイル"
     context_title:
       thread: スレッド通知設定
       group: グループ通知設定
@@ -613,6 +628,11 @@ ja:
   thread_nav:
     participants: 参加者
   sidebar:
+    getting_started: "はじめに"
+    get_mobile_app: "モバイルアプリを入手"
+    get_mobile_app_subtitle: "スマートフォンやタブレットでLoomioを使う"
+    add_profile_picture: "プロフィール写真を追加"
+    add_profile_picture_subtitle: "他のメンバーがあなたを認識しやすくなります"
     my_groups: 私のグループ
     other_groups: その他のグループ
     all_groups: すべてのグループ
@@ -646,6 +666,7 @@ ja:
     direct_discussions: 直接の議論
     unread_discussions: 未読のディスカッション
     unread_threads_count: 未読スレッド（%{count}）
+    votes_count: 1票 | {count}票
   strand_nav:
     newest: 最新
     oldest: 最古の
@@ -743,6 +764,7 @@ ja:
     dark_blue: ダークブルー
     whats_new: 新着情報
     mobile_app_settings: モバイル設定
+    os: OS
   membership_card:
     group_members: グループの人（仲間）たち
     poll_members: "%{pollType} メンバー"
@@ -1165,6 +1187,7 @@ ja:
     download_markdown: Markdownをダウンロード
     markdown: Markdown
     vote_before_export: エクスポートする前に投票してください。このスレッドには投票があり、投票するまで結果は表示されません。
+    lock_thread_disabled_open_polls: このスレッドをロックする前に、受付中のアンケートを締め切ってください
   formatting:
     formatting_tools: テキスト書式設定ツール
     colors: 色
@@ -1281,6 +1304,12 @@ ja:
     success: このグループはアーカイブされており、2 週間以内に完全に削除される予定です。
     scheduled_for_deletion: このグループは2週間後に完全に削除される予定です
     deletion_after_grace_period: このグループは利用できず、%{days}日後に完全に削除されます
+    discard_title: グループを非表示にする
+    discard_subgroup_title: サブグループを非表示にする
+    discard_parent_body: このグループとサブグループはすぐに表示されなくなり、Loomio のサブスクリプションもキャンセルされます。グループのデータは自動的には完全削除されず、サイト管理者が復元できます。
+    discard_body: このサブグループはすぐに表示されなくなります。サブグループのデータは自動的には完全削除されず、サイト管理者が復元できます。
+    discard_confirm: 確認のため「%{name}」と入力してください
+    discard_success: グループを非表示にしました。データは自動的には完全削除されず、サイト管理者が復元できます
   group_page:
     stats: グループ統計
     threads: ディスカッション
@@ -1567,6 +1596,15 @@ ja:
     reset_the_link: リンクをリセットする
     email_addresses_placeholder: '例: helperbot{''@''}loomio.org、friendlybot{''@''}loomio.org'
     aria_label: 招待フォーム
+    invite_link: 招待リンク
+    shareable_invitation_message_label: メールやチャットにコピーするメッセージ
+    members_used: メンバー数：%{used} / %{max}
+    shareable_invitation_message: |-
+      一緒に話し合い、決定できるよう、%{site_name}に%{groupName}を作りました。このリンクから参加してください：
+      %{link}
+    trial_shareable_link_note: 招待リンクをコピーし、メールやチャットで送ってグループに招待できます。参加後は、Loomioから直接メールやモバイル通知を送れます。メールで招待を送るには、<a href="%{upgradeUrl}">プランをアップグレード</a>してください。
+    include_intro_message: 紹介メッセージを含める
+    trial_shareable_invitation_message: "%{groupName}の意思決定に役立つか試すため、%{site_name}の7日間の試用を始めました。一緒に試せるよう、このリンクから参加してください: %{link}"
   memberships_page:
     members: メンバー
     name_label: 氏名
@@ -1617,6 +1655,19 @@ ja:
     contact_user: "%{name} に連絡する"
     recent_activity: 最近の活動
     no_recent_activity: 最近アクティビティはありません
+    activity: 最近の活動
+    activity_count: 最近の活動はありません | 最近の活動1件 | 最近の活動%{count}件
+    direct_threads: ダイレクトスレッド
+    direct_threads_subtitle: 非公開のスレッド
+    threads_subtitle: ディスカッションとダイレクトスレッド
+    threads_count: スレッドはありません | スレッド1件 | スレッド%{count}件
+    no_threads: 表示するスレッドはありません。
+    no_matching_threads: この条件に合うスレッドはありません。
+    no_direct_threads_with_user: "%{name}とのダイレクトスレッドはまだありません。"
+    polls_subtitle: アンケートと提案
+    polls_count: アンケートはありません | アンケート1件 | アンケート%{count}件
+    groups_count: グループはありません | グループ1件 | グループ%{count}件
+    no_groups: 表示するグループはありません。
   contact_request_form:
     modal_title: メールアドレス %{name}
     message_placeholder: 自己紹介をして、連絡を取りたい理由を共有してください。
@@ -2008,6 +2059,11 @@ ja:
     name_gte_weighted_votes_cast: "%{name}には重み付きの投票数の%{percent}%以上が必要です"
     name_lte_weighted_votes_cast: "%{name}は重み付きの投票数の%{percent}%を超えてはいけません"
   poll_common:
+    write_your_response: 回答を入力してください
+    rank_at_least_one_candidate: 候補を1つ以上ランク付けしてください
+    check_scores: 点数を確認してください
+    check_allocation: ポイントの配分を確認してください
+    reduce_allocation_by_points: 配分を%{count}ポイント減らしてください | 配分を%{count}ポイント減らしてください
     superseded: 置き換えられました
     outdated: 時代遅れ
     need_help_with_templates: 独自の意思決定テンプレートを作成する際にサポートが必要ですか?
@@ -2160,6 +2216,7 @@ ja:
     unlocked: ロック解除済み
     no_threads_found_that_match_your_query_or_filters: 検索条件やフィルターに一致するスレッドは見つかりませんでした。
     no_threads_found_that_match_your_filters: フィルターに一致するスレッドは見つかりませんでした
+    new_thread: 新しいスレッド
   members_panel:
     bot: ボット
     no_results: メンバーが見つかりませんでした
@@ -2701,16 +2758,21 @@ ja:
       party: 政治団体
       coop: 協同組合
       union: 連合
-      board: ガバナンスと取締役会
       nonprofit: 非営利
-      membership: 会員組織
       professional: 専門サービス会社
-      self_managing: 自主管理組織
       community: コミュニティグループ
       government: 政府・地方自治体
       other: その他
-      cohousing: 共同生活と共同住宅
+      board: 理事会・委員会
+      membership: メンバー制の団体
+      self_managing: 自主管理チーム・協同組合
+      cohousing: 住まいのコミュニティ
     describe_other: あなたの組織に最も当てはまるカテゴリーはどれですか
+    category_descriptions:
+      board: 非営利団体・企業・地域の理事会、評議会、作業部会
+      membership: 協会、クラブ、労働組合、政党、社会運動
+      self_managing: 助言、同意、投票で意思決定する労働者協同組合、共同体、チーム
+      cohousing: コハウジング、エコビレッジ、住宅協同組合、マンション管理組合、住宅所有者組合
   report:
     start_on: 開始する
     end_on: 終了
@@ -3069,6 +3131,10 @@ ja:
   delete_discussion_form:
     discussion_deleted: ディスカッションを削除しました
     body: このスレッドを削除してもよろしいですか？
+    body_with_deletion: このスレッドはすぐに表示されなくなり、%{days}日後に完全に削除されます。
+    body_reversible: このスレッドはすぐに表示されなくなります。データは自動的には完全削除されず、サイト管理者が復元できます。
+    deleted_after_grace_period: スレッドを非表示にしました。%{days}日後に完全に削除されます
+    removed: スレッドを非表示にしました。データは自動的には完全削除されず、サイト管理者が復元できます
   move_discussion_form:
     title: ディスカッションを別のグループに移動する
     body: 宛先グループ
@@ -3081,6 +3147,10 @@ ja:
     direct_thread: ダイレクトスレッド
     direct_thread_hint: 参加者全員が引き続きアクセスできます。あなたとスレッド作成者がスレッド管理者となります。
     direct_thread_anonymous_poll: 匿名投票を含むスレッドは、誰が投票したかが明らかになる可能性があるため、直接投票スレッドに変換することはできません。
+    members_losing_access: '参加権限を失う人: %{count}'
+    keep_members_as_guests: この人たちをスレッドのゲストとして残します
+    access_preview_error: 参加権限を失う人を確認できませんでした
+    guest_access_unavailable: この移動ではゲストに参加権限を付与できません
   auth:
     oauth_cancelled: サインインはキャンセルされました
     switching_accounts: アカウントを切り替えています。新しいアカウント情報でサインインしてください。
@@ -3247,3 +3317,130 @@ ja:
     bounced: メール不達の報告がありました
     complained: 迷惑メールの報告がありました
     skipped: メールは送信されませんでした
+  group_cards:
+    admins_count: 管理者1人 | 管理者{count}人
+    members_count: メンバー1人 | メンバー{count}人
+    delegates_count: 代表者1人 | 代表者{count}人
+    polls_count: アンケート1件 | アンケート{count}件
+    proposals_count: 提案1件 | 提案{count}件
+    needs_your_vote: 未投票1件 | 未投票{count}件
+    no_open_polls: 受付中のアンケートはありません
+    browse_files: ファイルを見る
+    invite_get_started: ここをクリックして始めます
+    threads: スレッド
+    threads_count: スレッド1件 | スレッド{count}件
+    view_threads: スレッドを見る
+    no_threads: スレッドはありません
+    this_group_only: このグループのみ
+    my_subgroups: 参加中のサブグループ
+    all_subgroups: すべてのサブグループ
+    filter_tags: タグを絞り込む
+    filter_groups: グループを絞り込む
+    filter_subgroups: サブグループを絞り込む
+    filter_qualifier_unread: 未読
+    filter_qualifier_direct: ダイレクト
+    filter_qualifier_locked: ロック済み
+    filter_qualifier_unlocked: ロックなし
+    no_filtered_threads: "{filters}のスレッドはありません"
+    no_filtered_threads_with_tag: タグ「{tag}」に一致する{filters}のスレッドはありません
+    no_threads_with_tag: タグ「{tag}」に一致するスレッドはありません
+    recent_count: 最近{count}件
+    need_vote_count: 未投票1件 | 未投票{count}件
+    open_count: 受付中{count}件
+    files_count: ファイル1件 | ファイル{count}件
+  onboarding_card:
+    verified_badge: 確認済み
+    view_plans: プランを見る
+    upgrade_now: 今すぐアップグレード
+    extend_trial_title: 30日間の延長と無料トレーニング通話を利用可能に
+    trial_verified: グループを確認しました。サポートの準備ができています。メールで招待を送れるようになりました。このまま利用を続けると、試用期間が30日間延長され、Pro機能とチームとの無料トレーニング通話を利用できます。
+    trial_extended_title: 30日間の延長と無料トレーニング通話が利用可能になりました
+    book_training_call: トレーニング通話を予約
+    extend_trial_initial: 他に{count}人がグループに参加すると、試用期間が30日間延長され、Loomioチームのメンバーとの無料トレーニング通話を利用できます。
+    extend_trial_remaining: あと1人がグループに参加すると、試用期間が30日間延長され、Loomioチームのメンバーとの無料トレーニング通話を利用できます。 | あと{count}人がグループに参加すると、試用期間が30日間延長され、Loomioチームのメンバーとの無料トレーニング通話を利用できます。
+    trial_extended_description: 試用期間が30日間延長されました。
+    trial_approved: 試用が承認されました。{link}できるようになりました
+    invite_people_via_email: メールでメンバーを招待
+  dashboard_cards:
+    all_groups: すべてのグループ
+    unread_count: 未読{count}件
+    direct: ダイレクト
+    direct_count: ダイレクト{count}件
+    people: ユーザー
+    recently_online: 最近オンライン
+    recently_online_count: 最近オンライン{count}人
+    your_tasks: 自分のタスク
+    tasks_todo_count: 未完了{count}件
+    bookmarks_saved_count: 保存済み{count}件
+    search_people: ユーザーを検索
+    direct_thread: ダイレクトスレッド
+    view_profile: プロフィールを見る
+    no_people_found: ユーザーが見つかりません
+  group_settings_panel:
+    subtitle: グループ設定
+    group_administration: グループ管理
+    your_membership: メンバー登録
+    integrations_and_data: 連携とデータ
+    leave_or_delete: 退会または削除
+    edit_group_description: グループ名、説明、ロゴ、カバー写真、公開範囲、メンバーの権限を更新します。
+    edit_tags_description: スレッドやアンケートを整理するタグを作成、名前変更、統合、色分けします。
+    manage_subscription_description: プラン、請求情報、メンバー数の上限を確認します。
+    change_volume_description: このグループからのメールやプッシュ通知を受け取る頻度を選びます。
+    email_group_description: このアドレスにメールを送信して、グループに新しいスレッドを作成します。
+    group_stats_description: メンバーの活動、スレッドへの反応、投票への参加状況の推移を確認します。
+    become_coordinator_description: このグループの管理者権限を取得します。
+    chatbots_description: Slack、Mattermost、Discordなどのチャットツールと連携して、グループの更新情報を投稿します。
+    api_docs_description: APIアクセスとWebhookを設定して、Loomioを独自のツールと連携します。
+    export_data_description: このグループのスレッド、アンケート、コメント、メンバーのデータをダウンロードします。
+    leave_group_description: このグループを退会し、通知の受信を停止します。
+    destroy_group_description: このグループとその内容の完全削除を予約します。
+    email_group_title: メールを送ってスレッドを作成します
+  pagination:
+    page_of: "{total}ページ中{page}ページ"
+    previous_page: 前のページ
+    next_page: 次のページ
+    sort_by: 並び順
+    per_page: 1ページの表示件数
+    jump_to_page: ページへ移動
+    sort:
+      recent_activity: 最近の動き
+      newest: 新しい順
+      oldest: 古い順
+      closing_soon: 締切が近い順
+      name: 名前
+      last_seen: 最終アクセス
+  onboarding_prompt:
+    title: グループについて少し教えてください
+    subtitle: 試用中のヒントやサポートをグループに合わせてお届けします
+    pain_points_label: 今、何に困っていますか？
+    pain_points_hint: 2つまで選んでください
+    description_label: 何のためのグループですか？
+    description_hint: 招待した人に表示されます
+    trial_intent_label: 今、話し合いたいことや決めたいことは何ですか？
+    trial_intent_placeholder: 任意
+    skip: スキップ
+    save: 保存
+    saved: 保存しました
+    pains:
+      too_many_meetings: 会議が長引きます / 多すぎます
+      confusing_email_or_chat: メールのスレッドやチャットが混乱しています
+      decisions_get_stuck: 決定が滞ります
+      not_everyone_can_participate: 全員が参加するのが難しいです
+      poor_decision_records: 決定や理由が明確に記録されていません
+      few_voices_dominate: 一部の人の意見に偏ります
+      unclear_who_decides: 誰が決めるのか不明確です
+      voting_without_discussion: 十分に話し合わずに投票しています
+  user_settings_page:
+    profile_and_preferences: プロファイルと設定
+    security_and_accounts: セキュリティとアカウント
+    deactivate_or_delete: 利用停止または削除
+    edit_profile_description: 名前、メールアドレス、プロファイル写真、タイムゾーン、言語を更新します。
+    notification_preferences_description: メール通知とプッシュ通知の受け取り方やタイミングを選びます。
+    mobile_settings_description: モバイルアプリの通知と端末の設定を管理します。
+    theme_description: ライト、ダーク、端末の設定に合わせる、から選びます。
+    change_password_description: サインイン用のパスワードを更新します。
+    passkeys_description: 端末のパスキーで素早く安全にサインインします。
+    api_access: APIアクセス
+    api_access_description: エージェントや他のツールを接続するためのユーザーAPIキーとグループIDを確認します。
+    merge_accounts_description: 別のLoomioアカウントをこのアカウントに統合します。
+    sign_out_description: この端末でLoomioからサインアウトします。

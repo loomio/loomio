@@ -5,6 +5,6 @@ class CalendarSubscription < ApplicationRecord
   delegate :user, :group, to: :membership
 
   def available?
-    Membership.active.exists?(id: membership_id) && user.active? && group.enabled?
+    Membership.active.exists?(id: membership_id) && user.active? && group.enabled? && group.calendar_enabled?
   end
 end

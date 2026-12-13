@@ -1,11 +1,12 @@
 import { shallowMount } from '@vue/test-utils';
 import { describe, expect, it, vi } from 'vitest';
 
+vi.mock('vue-i18n', async importOriginal => {
+  const actual = await importOriginal();
+  return { ...actual, useI18n: () => ({ t: key => key }) };
+});
 vi.mock('@/shared/services/event_bus', () => ({default: {$emit: vi.fn()}}));
 vi.mock('@/shared/services/flash', () => ({default: {}}));
-vi.mock('@/mixins/watch_records', () => ({default: {methods: {
-  watchRecords({query}) { query(); }
-}}}));
 
 import VoteForm from '@/components/poll/common/vote_form.vue';
 

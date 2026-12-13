@@ -7,7 +7,8 @@ LOOMIO_CONTAINER_IMAGE=loomio/loomio
 LOOMIO_CONTAINER_TAG=3.5
 HARAKA_CONTAINER_IMAGE=loomio/haraka-rails-docker
 HARAKA_CONTAINER_TAG=stable
-NGINX_PROXY_CONTAINER_TAG=1.11-alpine
+LOOMIO_NGINX_PROXY_IMAGE=loomio/nginx-proxy
+NGINX_PROXY_CONTAINER_TAG=stable
 ACME_COMPANION_CONTAINER_TAG=2.8
 
 # human name of the app. eg: Loomio
@@ -28,6 +29,9 @@ PRIVATE_APP_URL=http://app:3000
 # email address of admin of the server for LetsEncrypt. eg: you@gmail.com
 SUPPORT_EMAIL=REPLACE_WITH_CONTACT_EMAIL
 
+# Enable the contact form. Messages are sent to SUPPORT_EMAIL.
+# FEATURES_SHOW_CONTACT=1
+
 # Web push notifications are enabled when all three VAPID settings are present.
 # create_env.sh generates one key pair for this installation.
 
@@ -40,9 +44,6 @@ REPLY_HOSTNAME=REPLACE_WITH_HOSTNAME
 
 # Uncomment to set a custom notifications email address
 # NOTIFICATIONS_EMAIL_ADDRESS=notifications@loomio.example.com
-
-# hocuspocus collaborative editing server
-HOCUSPOCUS_URL=wss://hocuspocus.REPLACE_WITH_HOSTNAME
 
 # url for haraka to post inbound emails
 RAILS_INBOUND_EMAIL_URL=http://app:3000/rails/action_mailbox/relay/inbound_emails
@@ -111,8 +112,11 @@ ACTIVE_STORAGE_SERVICE=local
 # Number of prepared demo groups to keep in Redis (default: 3)
 # FEATURES_DEMO_GROUPS_SIZE=3
 
-# Days a discarded group remains marked for deletion before deletion (default: 90)
-# GROUP_DELETION_DELAY_DAYS=90
+# Permanent deletion delays in days. Comment out or leave unset to never permanently delete.
+LOOMIO_DELETE_DISCARDED_GROUPS_AFTER_X_DAYS=90
+LOOMIO_DELETE_DISCARDED_SUBGROUPS_AFTER_X_DAYS=90
+LOOMIO_DELETE_DISCARDED_THREADS_AFTER_X_DAYS=90
+LOOMIO_DELETE_ORPHAN_USERS_AFTER_X_DAYS=90
 
 # Automatically add new users to this group.
 # DEFAULT_ONBOARDING_GROUP_ID=123
@@ -157,7 +161,7 @@ ACTIVE_STORAGE_SERVICE=local
 # Restrict explore page to signed-in users only
 # LOOMIO_RESTRICT_EXPLORE_TO_SIGNED_IN_USERS=1
 
-# Enable search engines to index public content
+# Enable search engines to index public content, and serve /sitemap.xml
 # ALLOW_ROBOTS=1
 
 # Sentry DSN
@@ -167,6 +171,10 @@ ACTIVE_STORAGE_SERVICE=local
 # SENTRY_PROFILES_SAMPLE_RATE=1.0
 # Sentry logs are off by default. Omit this variable to keep them disabled.
 # SENTRY_ENABLE_LOGS=1
+
+# Keep revoked session rows for 60 days after logout; they cannot authenticate.
+# Set to 0 to purge revoked sessions on the next hourly cleanup.
+# LOOMIO_SESSION_RETENTION_DAYS=60
 
 # Plausible metrics
 # PLAUSIBLE_SRC=https://plausible.io

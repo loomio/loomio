@@ -1,30 +1,32 @@
 ---
 title: プロフィール
-source_revision: 157d1a371459ea8e9348fb838541980f2f797205
+source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-11-02'
+  'on': '2026-11-29'
 sections:
-  introduction: 80eccb0578990d75
-  edit-profile: f782a6a3a9b074b2
-  update-your-personal-info: b5792b6600f971b0
-  uploading-a-profile-photo: ac78b9c659ca4c1f
-  language-settings: aa4b9c1287ea427e
-  resetting-your-password: a72e15b6e19412a7
-  merge-accounts: e1190f5e224e1047
-  deleting-your-account: 2799d5bcc8d5b528
-  time-zone: e341837e759e4369
+  introduction: ffcd4a1a9562ff09
+  edit-profile: '028c3e169e3a6df9'
+  update-your-personal-info: ec7518700b147003
+  uploading-a-profile-photo: 3863b5f9ce903f3a
+  language-settings: 1e2f9a34e8f367fe
+  resetting-your-password: 52146cb35e9707c0
+  merge-accounts: 67bf7312306a67a8
+  deleting-your-account: d943ed0aada0d074
+  time-zone: 688f390d3d9e7504
+  passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: c97f1dae26df431b
-  edit-profile: cc1a47bafc7e9f96
-  update-your-personal-info: ea027b0f57e581db
-  uploading-a-profile-photo: 597c141500ed243d
-  language-settings: 32582c72752838c8
-  resetting-your-password: 0cf1012b2363e60a
-  merge-accounts: 64ac83c28cba0693
-  deleting-your-account: cba72719e6844da2
-  time-zone: 9b4337fdba5b4a72
+  edit-profile: 258868d4912af5b6
+  update-your-personal-info: 2b3bde96d14a665f
+  uploading-a-profile-photo: d09e44701b744a3e
+  language-settings: e50615cd85033681
+  resetting-your-password: 7d3d355ddce1b525
+  merge-accounts: ba35b43e81b49b1f
+  deleting-your-account: e552f04c14b08cd8
+  time-zone: f878cf61714c10d7
+  passkeys: 936651aaa68f7c10
 title_source: 528d89ad72cba22e
 title_generated: d9251b856c472b7a
 ---
@@ -39,7 +41,7 @@ title_generated: d9251b856c472b7a
 
 ## プロフィールの編集
 
-サイドバーで自分の名前を選択してユーザーメニューを開き、**プロファイル編集**を選択します。サイドバーが閉じている場合は、メニューボタン（**☰**）で開きます。
+サイドバーで自分の名前を選択して**ユーザー設定**を開き、**プロファイル編集**を選択します。サイドバーが閉じている場合は、メニューボタン（**☰**）で開きます。
 
 ![](edit_profile.png)
 
@@ -47,20 +49,21 @@ title_generated: d9251b856c472b7a
 
 ## 個人情報の更新
 
-次の項目を変更して、個人情報を更新できます。
+プロフィールページで、次の項目を更新できます。
 
-* **氏名**
-* **Eメールアドレス** - Loomioアカウントに登録されているメールアドレスです。Loomioからの通知はこのアドレスに届きます。
-* **ユーザー名** - 他の人が誰であるかを確認したり、@メンションで通知したりする際に使う名前です。小文字の英字、数字、アンダースコア、先頭と末尾以外のハイフンを使用できます。
-* **導入** - グループの他のメンバーに向けて、自分について数行で紹介します。
-* **位置** - メンバーが各地にいるグループやリモートで活動するグループで、所在地を伝えるのに役立ちます。
+- **氏名**
+- **Eメールアドレス** — Loomioアカウントに登録されているメールアドレスです。Loomioからの通知はこのアドレスに届きます。
+- **ユーザー名** — 他の人が`@mention`で通知する際に使う名前です。小文字の英字、数字、アンダースコア、先頭と末尾以外のハイフンを使用できます。
+- **導入** — グループの他のメンバーに向けて、自分について数行で紹介します。
+- **位置** — メンバーが各地にいるグループやリモートで活動するグループで、所在地を伝えるのに役立ちます。
 
 ![](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## プロフィール写真のアップロード
-Loomioアカウントを作成すると、名前の頭文字がプロフィールの初期画像として表示されます。プロフィールページの自分の画像をクリックすると、プロフィール写真をアップロードできます。
+
+Loomioアカウントを作成すると、名前の頭文字がプロフィールの初期画像として表示されます。写真をアップロードするには、プロフィールページの自分の画像を選択します。
 
 ![](profile_photo.png)
 
@@ -68,26 +71,33 @@ Loomioアカウントを作成すると、名前の頭文字がプロフィー�
 
 ## 言語
 
-Loomioはブラウザーの言語設定を検出します。プロフィールページで、利用可能な言語から希望する言語を手動で設定することもできます。
+Loomioは標準でブラウザーの言語を検出します。プロフィールページで希望する言語を選択することもできます。画面の表示言語やコンテンツの翻訳については、[言語と翻訳](../translation)を参照してください。
 
 <!-- translation-section: time-zone -->
 
 ## タイムゾーン
 
-日程調整の選択肢には、プロフィールに保存されているタイムゾーンが使用されます。ブラウザーが報告するタイムゾーンを使用するには、**タイムゾーンを自動検出**を有効にします。手動で設定するには、無効にして**タイムゾーン**で地域を選択し、**プロフィールを更新する**を選択します。
+日程調整の選択肢には、プロフィールに保存されているタイムゾーンが使用されます。ブラウザーのタイムゾーンを使用するには、**タイムゾーンを自動検出**を有効にします。手動で設定するには、無効にして**タイムゾーン**で地域を選択し、**プロフィールを更新する**を選択します。
 
 <!-- translation-section: resetting-your-password -->
 
 ## パスワードの再設定
-プロフィールページで**パスワードを再設定**をクリックすると、パスワードを変更できます。
+
+パスワードを変更するには、サイドバーで自分の名前を選択して**ユーザー設定**を開き、**パスワードを再設定**を選択します。
 
 ![](reset_password.png#width-90)
+
+<!-- translation-section: passkeys -->
+
+## パスキー
+
+**ユーザー設定 → パスキー**でパスキーの追加、名前の設定、削除ができます。パスキーを使うと、端末の指紋認証、顔認証、PIN、またはセキュリティキーでサインインできます。[パスキーでサインイン](../signing_in#sign-in-with-a-passkey)を参照してください。
 
 <!-- translation-section: merge-accounts -->
 
 ## アカウントの統合
 
-Loomioのユーザーアカウントが2つある場合は、1つのアカウントに統合できます。
+Loomioアカウントが2つある場合は、1つのアカウントに統合できます。
 
 [アカウントの統合](../merge_accounts)を参照してください。
 
@@ -95,4 +105,4 @@ Loomioのユーザーアカウントが2つある場合は、1つのアカウン
 
 ## アカウントの削除
 
-Loomioのユーザーアカウントを削除し、所属しているすべてのLoomioグループから退会する場合は、[Loomioアカウントの削除](../deleting_your_account)を参照してください。
+Loomioアカウントを完全に削除し、所属しているグループから退会するには、[Loomioアカウントの削除](../deleting_your_account)を参照してください。

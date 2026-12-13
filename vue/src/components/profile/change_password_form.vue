@@ -31,8 +31,7 @@ export default {
 <template lang="pug">
 v-card.change-password-form(
   :title="$t('change_password_form.set_password_title')"
-  v-submit-on-mod-enter="submit"
-  @keydown.enter.exact="submit()")
+  v-submit-on-mod-enter.enter="submit")
   template(v-slot:append)
     dismiss-modal-button(:close="close")
   v-card-text

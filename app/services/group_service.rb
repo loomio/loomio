@@ -183,13 +183,17 @@ module GroupService
     group
   end
 
-  def self.discard(group:, actor:)
-    actor.ability.authorize! :destroy, group
+  def self.discard(group:, actor:, instance_admin_access: false)
+    unless instance_admin_access && actor.is_admin?
+      actor.ability.authorize! :destroy, group
+    end
     discard_and_notify(group: group, actor: actor)
   end
 
-  def self.warn_and_discard(group:, actor:)
-    actor.ability.authorize! :destroy, group
+  def self.warn_and_discard(group:, actor:, instance_admin_access: false)
+    unless instance_admin_access && actor.is_admin?
+      actor.ability.authorize! :destroy, group
+    end
     discard_and_notify(group: group, actor: actor) do
       group.admins.each do |admin|
         GroupMailer.admin_deletion_warning(group.id, admin.id, actor.id).deliver_later
@@ -197,13 +201,28 @@ module GroupService
     end
   end
 
-  def self.warn_and_discard_expired_trial(group_id:)
-    group = CleanupService.expired_trial_groups.find_by(id: group_id)
+  def self.warn_and_discard_canceled_subscription(group_id:, subscription_id:, source:, evidence:)
+    group = Group.kept.parents_only.find_by(id: group_id, subscription_id: subscription_id)
     return unless group
 
-    discard_and_notify(group: group, actor: nil, reason: "trial_expired") do
+    eligible = -> do
+      subscription = Subscription.lock.find_by(id: group.subscription_id, state: "canceled")
+      next false unless subscription&.id == subscription_id
+      next false if [subscription.expires_at, subscription.canceled_at].compact.any?(&:future?)
+      next false if subscription.groups.parents_only.where.not(id: group.id).exists?
+      next false if group.all_subgroups.where.not(subscription_id: [nil, subscription.id]).exists?
+
+      case source
+      when "billing_service"
+        subscription.billing_service_updated_at&.iso8601(6) == evidence
+      when "chargify"
+        subscription.chargify_subscription_id == evidence
+      end
+    end
+    discard_and_notify(group: group, actor: nil, reason: "subscription_canceled", eligible: eligible) do
+      discarded_at = group.discarded_at.iso8601(6)
       group.admins.each do |admin|
-        GroupMailer.expired_trial_deletion_warning(group.id, admin.id).deliver_later
+        GroupMailer.canceled_subscription_deletion_warning(group.id, admin.id, discarded_at).deliver_later
       end
     end
   end
@@ -211,21 +230,27 @@ module GroupService
   # All ordinary discard paths share one locked transition. Authorization or
   # automatic eligibility belongs to the entry point; warnings and broadcasts
   # happen only after commit, and repeated requests do not repeat notifications.
-  def self.discard_and_notify(group:, actor:, reason: "requested")
+  def self.discard_and_notify(group:, actor:, reason: "requested", eligible: nil)
     Group.transaction(requires_new: true) do |transaction|
       group.lock!
       next unless group.kept?
 
-      group.discard!(actor: actor)
+      group_ids = [group.id, *group.all_subgroups.order(:id).lock.ids]
+      next if eligible && !eligible.call
+
+      group.discard!(actor: actor, group_ids: group_ids)
+      cancel_native_billing = reason != "subscription_canceled" && group.is_parent? && group.billing_owner == "native"
       transaction.after_commit do
         yield if block_given?
         Sentry.metrics.count("group.discard", attributes: { reason: reason })
-        EventBus.broadcast("group_destroy", group, actor)
+        CancelSubscriptionTargetWorker.perform_later(group.key) if cancel_native_billing
+        event_args = [group, actor]
+        event_args << reason if reason == "subscription_canceled"
+        EventBus.broadcast("group_destroy", *event_args)
       end
     end
     group
   end
-  private_class_method :discard_and_notify
 
   def self.move(group:, parent:, actor:)
     actor.ability.authorize! :move, group
@@ -275,6 +300,7 @@ module GroupService
       User.where(id: user_ids).order(:id).with_write_lock(:id) do
         source.subgroups.update_all(parent_id: target.id)
         Topic.where(group_id: source.id).update_all(group_id: target.id)
+        PgSearch::Document.where(group_id: source.id).update_all(group_id: target.id)
         source.membership_requests.update_all(group_id: target.id)
         source.memberships.where.not(user_id: target.member_ids).update_all(group_id: target.id)
         source.destroy

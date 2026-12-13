@@ -6,6 +6,31 @@ class CalendarInvitation < ApplicationRecord
 
   validates :email, presence: true
 
+  def self.for_recipient!(poll:, user:)
+    invitation = create_or_find_by!(poll: poll, user: user) { |record| record.email = user.email }
+    invitation.rotate_for_current_email!
+  end
+
+  def rotate_for_current_email!
+    current_email = EmailAddress.normalize(user.email)
+    return self if email == current_email
+
+    with_lock do
+      reload
+      next if email == current_email
+
+      update!(
+        email: current_email,
+        token: self.class.generate_unique_secure_token,
+        delivered_sequence: nil,
+        delivered_at: nil,
+        response_sequence: nil,
+        response_dtstamp: nil
+      )
+    end
+    self
+  end
+
   def available?
     # Deletion hides the thread before its cancellation is delivered. Retain
     # that delivery only for invitees who still belong to the thread.

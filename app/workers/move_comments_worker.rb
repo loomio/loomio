@@ -21,8 +21,6 @@ class MoveCommentsWorker < ApplicationJob
 
       # update polls to point to target topic
       all_polls.update_all(topic_id: target_topic_id)
-      source_topic.recount_active_polls!
-      target_topic.recount_active_polls!
       if source_topic.group_id != target_topic.group_id
         Group.where(id: [source_topic.group_id, target_topic.group_id]).order(:id).each(&:update_content_counts)
       end
@@ -45,7 +43,7 @@ class MoveCommentsWorker < ApplicationJob
       source_topic.update!(discarded_at: Time.current, discarded_by: actor_id) if source_was_discarded
       TopicService.repair(source_topic_id) unless source_was_discarded
 
-      ActiveStorage::Attachment.where(record: all_topic_items.map(&:itemable).compact).update_all(group_id: target_topic.group_id)
+      # Attachments resolve their group through their record; no denormalized group_id to update.
     end
 
     ActiveRecord.after_all_transactions_commit do

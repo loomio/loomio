@@ -1,28 +1,28 @@
 ---
 title: Encontrar conteúdo
-source_revision: 316c5c5d81b1ba8cd814d678f48deae613a09ff2
+source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gpt-6.1-sol
-  'on': '2026-10-27'
+  'on': '2026-11-30'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 514f599496d28353
-  search-tips: 11a94b0fc8efa50c
-  filter-discussions: 8406e110b5b52ecf
-  category-tags: b021794cfa36788c
-  unread-discussions: 128b2d8a143abde3
-  polls-awaiting-your-vote: 037bf208ec166e84
-  bookmarks: 06b79827757caeeb
+  search: 12253851a9b43c84
+  search-tips: f97d18f0724a6237
+  filter-discussions: d68e5cb2864afa2c
+  category-tags: b5cd24f91b729c3d
+  unread-discussions: 473dd3edf3cc3674
+  polls-awaiting-your-vote: f01b1b3f4219c4a5
+  bookmarks: d733891b082a2941
 generated:
   introduction: 66286b7829c37639
-  search: 4f959dd1007491d2
-  search-tips: 60375ff1f35326eb
-  filter-discussions: 34da34d3f72e1f95
-  category-tags: 8c881d31fcb29e7c
-  unread-discussions: a0aee32fc32fc55a
-  polls-awaiting-your-vote: 2953d59f66ae0aec
-  bookmarks: 5947d3f191ee26e2
+  search: a413b7a65587a167
+  search-tips: 57755c2a8c60c50d
+  filter-discussions: f2d9c84fd24fb16f
+  category-tags: 8b2d5f8d9e539907
+  unread-discussions: 857b7d55a321724f
+  polls-awaiting-your-vote: 445b59361e4502a4
+  bookmarks: 71079cbd13aee430
 title_source: 11acd4c6010fc176
 title_generated: 1227a3ec8f2c1ff9
 ---
@@ -37,31 +37,35 @@ O Loomio oferece várias maneiras de encontrar discussões e decisões nos seus 
 
 ## Busca
 
-O botão de busca na barra de navegação superior abre a busca global a partir de qualquer página do Loomio.
-
 ![](search_button.png)
 
-A busca inclui o conteúdo que você pode acessar em todos os seus grupos e nas discussões diretas. Ela pode encontrar títulos e contexto de discussões, comentários, enquetes, votos e conclusões.
-
-Digite uma palavra ou frase e pressione Enter ou selecione o ícone de busca. Por exemplo, buscar **bottle** encontra conteúdo da Oatmilk Cooperative que contém essa palavra.
+Selecione o ícone **Pesquisar** na barra de filtros em **Todos os grupos**, em qualquer página de grupo ou na página de perfil de uma pessoa para fazer uma busca sem sair da página. Digite uma palavra ou frase — como **bottle** — para ver os resultados destacados na própria lista e selecione **×** (ou pressione Escape) para fechar a busca e voltar à lista completa.
 
 ![](search_strategy.png)
+
+A busca segue a página e os filtros que você já tem abertos:
+
+- Em **Todos os grupos**, a busca abrange todos os grupos e discussões diretas que você pode acessar (ou apenas conversas **Diretas** quando esse filtro está ativo).
+- Na página de um grupo, a busca abrange esse grupo e respeita sua seleção de **Subgrupos**.
+- Na página de perfil de uma pessoa, a busca abrange a atividade, as conversas ou as enquetes visíveis dessa pessoa e respeita o grupo selecionado.
+
+A busca em **Conversas** ou **Atividade** encontra títulos de discussões, contexto, comentários, enquetes, votos e conclusões. A busca em **Enquetes** encontra enquetes.
 
 <!-- translation-section: search-tips -->
 
 ### Dicas de busca
 
-- Comece com uma ou duas palavras específicas do título ou do conteúdo de que você se lembra.
+- Comece com uma ou duas palavras específicas do título ou do conteúdo.
 - A busca encontra correspondências pelo início de uma palavra, então uma palavra parcial como **bott** pode encontrar **bottle**.
-- A busca compensa erros de digitação quando há poucos resultados para o termo pesquisado.
-- Use os filtros para limitar os resultados a uma organização, subgrupo, tag ou tipo de conteúdo, como comentários ou enquetes. Um filtro de tag encontra contribuições que tenham essa tag explicitamente aplicada e funciona sem um termo de busca.
-- Ordene por **Melhor resultado** quando a relevância for importante, ou pelos mais recentes ou mais antigos quando você souber aproximadamente quando o conteúdo foi publicado.
+- A busca compensa pequenos erros de digitação quando há poucos resultados para o termo pesquisado.
+- Combine a busca com os filtros **Subgrupos**, **Diretas** ou **Tags** já disponíveis na barra de filtros, ou use o menu de tipo de conteúdo (**Todo o conteúdo**, **Conversas**, **Comentários**, **Enquetes**, **Votos**, **Conclusões**) que aparece durante a busca.
+- Por padrão, os resultados são ordenados pelos **Mais recentes** primeiro. Use o menu de ordenação na parte inferior dos resultados para mudar para **Melhor resultado** ou **Mais antigos**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Filtrar discussões
 
-Use os controles ao lado da busca para filtrar discussões pelo status de aberta ou encerrada ou por tag de categoria. Combinar um termo de busca com um filtro pode reduzir rapidamente uma longa lista de discussões.
+Na página **Conversas** de um grupo, você pode filtrar conversas pelo status de bloqueio, por atividade não lida, tag de categoria ou subgrupo (escolhendo **Só este grupo**, **Meus subgrupos** ou **Todos os subgrupos**). Em **Todos os grupos**, você também pode filtrar por **Não lida**, **Diretas** e tag de categoria, ou usar **Pesquisar** para restringir a lista.
 
 <!-- translation-section: category-tags -->
 
@@ -71,22 +75,24 @@ As tags agrupam discussões, enquetes, conclusões e comentários relacionados s
 
 ![](tags.png)
 
-Selecione uma tag na aba **Discussões** para exibir conversas que contenham uma contribuição correspondente. Dentro de uma conversa, selecione uma tag na barra lateral para encontrar contribuições correspondentes com o contexto ao qual pertencem. Autores podem adicionar tags às próprias contribuições. Admins de grupo, admins de conversa e pessoas com permissão para editar o contexto da discussão podem adicionar tags a qualquer contribuição. Consulte [Tags de categoria](/en/user_manual/discussions/tags) para obter detalhes sobre configuração e permissões.
+Selecione uma tag em **Conversas**, **Enquetes** ou **Tarefas** para exibir itens com essa tag. Dentro de uma discussão, selecione uma tag na barra lateral para ver comentários, enquetes ou conclusões com essa tag, junto com os itens aos quais respondem.
+
+Autores podem adicionar tags às próprias publicações. Admins de grupo, admins de conversa e qualquer pessoa que possa editar o contexto da discussão podem adicionar tags a qualquer item. Consulte [Tags de categoria](/en/user_manual/discussions/tags) para obter detalhes sobre configuração e permissões.
 
 <!-- translation-section: unread-discussions -->
 
 ## Discussões não lidas
 
-Selecione **Discussões não lidas** na barra lateral para ver discussões com atividades que você ainda não leu. Dentro de uma discussão, a linha do tempo ajuda você a navegar até itens não lidos e eventos importantes.
+Selecione **Não lida** em **Todos os grupos** ou na página **Conversas** de um grupo (ou selecione a contagem de conversas não lidas no cartão **Conversas**) para ver conversas com novas atividades nas últimas seis semanas. Dentro de uma discussão, use a linha do tempo para ir até itens não lidos e eventos importantes.
 
 <!-- translation-section: polls-awaiting-your-vote -->
 
 ## Enquetes aguardando seu voto
 
-Selecione **Enquetes para votar** na barra lateral para ver enquetes ativas para as quais você recebeu um convite, mas ainda não votou. Você também pode abrir a aba **Enquetes** de um grupo para ver suas enquetes ativas e encerradas.
+Abra **Enquetes** em **Todos os grupos** (ou selecione a contagem de votos no cartão **Enquetes**) para ver enquetes abertas para as quais você recebeu um convite e nas quais ainda não votou. Você também pode filtrar por **Precisa de votação**, **Aberto**, **Encerrado**, tipo de enquete ou tag em **Todos os grupos** ou na página de qualquer grupo.
 
 <!-- translation-section: bookmarks -->
 
 ## Favoritos
 
-Adicione uma discussão, comentário, enquete, voto ou conclusão aos favoritos quando quiser voltar a esse conteúdo. Abra **Favoritos** no seu menu de usuário para ver tudo o que você salvou. Consulte [Favoritos](/en/user_manual/users/bookmarks) para obter detalhes.
+Adicione uma discussão, comentário, enquete, voto ou conclusão aos favoritos quando quiser voltar a esse conteúdo. Abra **Favoritos** em **Todos os grupos** para ver tudo o que você salvou, ou abra **Favoritos** na página de um grupo para ver os favoritos desse grupo. Consulte [Favoritos](/en/user_manual/users/bookmarks) para obter detalhes.

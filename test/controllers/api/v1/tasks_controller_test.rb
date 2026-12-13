@@ -48,7 +48,6 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
       record: comment,
       author: @doer,
       doer: @doer,
-      done: false,
       name: "Follow up on the comment",
       uid: "comment-task"
     )
@@ -59,6 +58,28 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
     body = JSON.parse(response.body)
     assert_includes body.fetch("comments").map { |record| record.fetch("id") }, comment.id
     assert_includes body.fetch("topics").map { |record| record.fetch("id") }, comment.topic_id
+  end
+
+  test "index warms RecordCache for tasks without fallback queries" do
+    comment = comments(:public_discussion_comment)
+    Task.create!(
+      record: comment,
+      author: @doer,
+      doer: @doer,
+      name: "Follow up on the comment",
+      uid: "comment-task-cache"
+    )
+
+    fallbacks = []
+    subscriber = ActiveSupport::Notifications.subscribe('record_cache.fallback') do |_name, _start, _finish, _id, payload|
+      fallbacks << payload
+    end
+
+    get :index
+    assert_response :success
+    assert_empty fallbacks
+  ensure
+    ActiveSupport::Notifications.unsubscribe(subscriber) if subscriber
   end
 
   test "does not fetch tasks when record access is revoked" do
@@ -80,7 +101,7 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
 
     tasks = JSON.parse(response.body)['tasks']
     assert_equal task.id, tasks[0]['id']
-    assert tasks[0]['done']
+    assert tasks[0]['done_at']
     assert_not_nil tasks[0]['done_at']
     assert_equal 1, tasks.size
 
@@ -110,7 +131,7 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
 
     tasks = JSON.parse(response.body)['tasks']
     assert_equal task.id, tasks[0]['id']
-    assert tasks[0]['done']
+    assert tasks[0]['done_at']
     assert_not_nil tasks[0]['done_at']
     assert_equal 1, tasks.size
 
@@ -126,7 +147,7 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
 
     tasks = JSON.parse(response.body)['tasks']
     assert_equal task.id, tasks[0]['id']
-    refute tasks[0]['done']
+    assert_nil tasks[0]['done_at']
     assert_nil tasks[0]['done_at']
     assert_equal 1, tasks.size
 
@@ -145,7 +166,7 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
 
     tasks = JSON.parse(response.body)['tasks']
     assert_equal task.id, tasks[0]['id']
-    refute tasks[0]['done']
+    assert_nil tasks[0]['done_at']
     assert_nil tasks[0]['done_at']
     assert_equal 1, tasks.size
 
@@ -241,6 +262,108 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
       checkbox = Nokogiri::HTML::DocumentFragment.parse(record.reload.body).at_css("li[data-uid='93002']")
       assert_equal 'true', checkbox['data-checked']
     end
+  end
+
+  test "group index returns readable group tasks, supports user_id filter, and enforces group authorization" do
+    bystander = User.create!(
+      name: "Group Bystander",
+      email: "task-bystander@example.com",
+      username: "taskbystander",
+      email_verified: true
+    )
+    @group.add_member!(bystander)
+    sign_in bystander
+
+    get :index, params: { group_id: @group.id }
+    assert_response :success
+    tasks = response.parsed_body.fetch('tasks')
+    assert_equal [ 17688090 ], tasks.map { |t| t['uid'] }
+
+    get :index, params: { group_id: @group.id, user_id: @doer.id }
+    assert_response :success
+    assert_equal [ 17688090 ], response.parsed_body.fetch('tasks').map { |t| t['uid'] }
+
+    get :index, params: { group_id: @group.id, user_id: bystander.id }
+    assert_response :success
+    assert_empty response.parsed_body.fetch('tasks')
+
+    sign_in users(:alien)
+    @group.update!(is_visible_to_public: false)
+    get :index, params: { group_id: @group.id }
+    assert_response :forbidden
+  end
+
+  test "group index with subgroups includes readable subgroup tasks and excludes secret subgroups" do
+    visible_sub = Group.create!(name: "Visible Sub", parent: @group, group_privacy: "parent_members", parent_members_can_see_discussions: true)
+    visible_sub.add_admin!(@author)
+    secret_sub = Group.create!(name: "Secret Sub", parent: @group, group_privacy: "secret", is_visible_to_parent_members: false)
+    secret_sub.add_admin!(@author)
+
+    visible_disc = DiscussionService.create(params: { title: "Sub task disc", group_id: visible_sub.id }, actor: @author)
+    visible_disc.update!(description_format: 'html', description: task_list_html(94001, @author))
+    secret_disc = DiscussionService.create(params: { title: "Secret task disc", group_id: secret_sub.id }, actor: @author)
+    secret_disc.update!(description_format: 'html', description: task_list_html(94002, @author))
+
+    sign_in @doer
+    get :index, params: { group_id: @group.id, subgroups: 'all' }
+    assert_response :success
+    uids = response.parsed_body.fetch('tasks').map { |t| t['uid'] }
+    assert_includes uids, 17688090
+    assert_includes uids, 94001
+    refute_includes uids, 94002
+  end
+
+  test "index batches visibility checks across discussions, polls, outcomes, and comments without N+1 queries" do
+    topic = @discussion.topic
+    topic.update!(polls_one_at_a_time: false)
+    poll = PollService.create(params: {
+      topic_id: topic.id, title: 'Batch visibility poll', poll_type: 'proposal',
+      details: 'Poll details', details_format: 'html', poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now
+    }, actor: @author)
+    PollService.close(poll: poll, actor: @author)
+    outcome = OutcomeService.create(outcome: Outcome.new(poll: poll, statement: 'Outcome statement', statement_format: 'html'), actor: @author)
+    kept_comment = CommentService.create(comment: Comment.new(parent: @discussion, body: 'Kept comment', body_format: 'html'), actor: @author)
+    discarded_comment = CommentService.create(comment: Comment.new(parent: @discussion, body: 'Discarded comment', body_format: 'html'), actor: @author)
+    discarded_comment.discard!
+
+    secret_group = Group.create!(name: "Unrelated Secret Group", group_privacy: "secret", is_visible_to_public: false)
+    secret_group.add_admin!(@author)
+    secret_disc = DiscussionService.create(params: { title: "Secret disc", group_id: secret_group.id }, actor: @author)
+
+    t_poll = Task.create!(record: poll, author: @doer, doer: @doer, name: "Poll task", uid: "batch-poll")
+    t_outcome = Task.create!(record: outcome, author: @doer, doer: @doer, name: "Outcome task", uid: "batch-outcome")
+    t_comment = Task.create!(record: kept_comment, author: @doer, doer: @doer, name: "Comment task", uid: "batch-comment")
+    t_discarded = Task.create!(record: discarded_comment, author: @doer, doer: @doer, name: "Discarded comment task", uid: "batch-discarded")
+    t_secret = Task.create!(record: secret_disc, author: @doer, doer: @doer, name: "Secret task", uid: "batch-secret")
+
+    get :index
+    assert_response :success
+    returned_ids = response.parsed_body.fetch('tasks').map { |t| t['id'] }
+    assert_includes returned_ids, t_poll.id
+    assert_includes returned_ids, t_outcome.id
+    assert_includes returned_ids, t_comment.id
+    refute_includes returned_ids, t_discarded.id
+    refute_includes returned_ids, t_secret.id
+
+    # Adding 10 more discussion tasks must not add per-task TopicQuery UNION checks
+    count_union_queries = -> do
+      queries = []
+      callback = ->(_name, _start, _finish, _id, payload) do
+        sql = payload[:sql].to_s
+        queries << sql if sql.include?("UNION") && sql.include?("topics")
+      end
+      ActiveSupport::Notifications.subscribed(callback, "sql.active_record") { get :index }
+      queries.size
+    end
+
+    before_unions = count_union_queries.call
+    10.times do |i|
+      d = DiscussionService.create(params: { title: "Extra disc #{i}", group_id: @group.id }, actor: @author)
+      Task.create!(record: d, author: @doer, doer: @doer, name: "Extra task #{i}", uid: "extra-#{i}")
+    end
+    after_unions = count_union_queries.call
+
+    assert_equal before_unions, after_unions, "Expected constant TopicQuery UNION count regardless of task count"
   end
 
   private

@@ -1,0 +1,60 @@
+---
+sections:
+  introduction: 4526320029ca0268
+  save-a-bookmark: 3855beff6126a218
+  view-your-bookmarks: 36d441a4ada6425f
+  remove-a-bookmark: 5e66cedf4b86c3fa
+generated:
+  introduction: a9bd30529ce4d12c
+  save-a-bookmark: 8c4a7a9598ae143f
+  view-your-bookmarks: 8c85b1359b684122
+  remove-a-bookmark: 9341eedf210c39ad
+title: Bogmærker
+title_source: 96316f0f6404dbe1
+title_generated: 07a0a75cae4ca8d6
+source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_file: docs/help/en/user_manual/users/bookmarks/index.md
+translated:
+  provider: codex/gpt-6.1-sol
+  'on': '2026-12-09'
+---
+
+<!-- translation-section: introduction -->
+
+# Bogmærker
+
+Bogmærker er en personlig liste over indhold i Loomio, som du vil vende tilbage til. Dine bogmærker er kun synlige for dig, og ingen andre får besked, når du gemmer et bogmærke.
+
+Du kan gemme bogmærker til:
+
+- diskussioner
+- kommentarer
+- forslag og afstemninger
+- stemmer
+- konklusioner
+
+<!-- translation-section: save-a-bookmark -->
+
+## Gem et bogmærke
+
+Åbn handlingsmenuen for indholdet, og vælg **Gem bogmærke**. Handlingsmenuen vises som regel som tre prikker. For en diskussion skal du bruge handlingsmenuen ved diskussionens titel; for en kommentar, stemme, et forslag, en afstemning eller en konklusion skal du bruge menuen på selve indholdet.
+
+![](save_bookmark.png)
+
+<!-- translation-section: view-your-bookmarks -->
+
+## Se dine bogmærker
+
+Åbn **Bogmærker** under **Alle grupper** for at se alt, hvad du har gemt på tværs af dine grupper, eller åbn **Bogmærker** på en gruppeside for at se bogmærker i den gruppe (med et **Undergrupper**-filter i hovedgrupper).
+
+Siden Bogmærker viser det indhold, du senest har gemt, først. Hver række viser indholdets type og forfatter. Vælg en række for at vende tilbage til det indhold, du har gemt et bogmærke til.
+
+![](bookmarks_page.png)
+
+<!-- translation-section: remove-a-bookmark -->
+
+## Fjern et bogmærke
+
+Vælg knappen til at fjerne bogmærket i slutningen af en række på siden Bogmærker. Du kan også åbne handlingsmenuen for det indhold, du har gemt et bogmærke til, og vælge **Fjern bogmærke**.
+
+Når du fjerner et bogmærke, påvirker det kun din personlige liste. Du kan gemme et bogmærke til indholdet igen senere.

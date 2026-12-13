@@ -1,0 +1,822 @@
+---
+lv:
+  group_export_started: Grupas datu eksports sākts
+  error:
+    access_denied: Tev nav atļaujas to darīt
+  thread_markdown:
+    poll: Aptauja
+    no_activity: Vēl nav komentāru, aptauju, balsu vai secinājumu
+    voted: "%{author} nobalsoja: %{response}"
+    voted_hidden: "%{author} nobalsoja"
+    vote_removed: "%{author}: balss noņemta"
+    not_voted: "%{author}: nav balsojis"
+    superseded: aizstāta
+    shared_outcome: "%{author} kopīgoja secinājumu"
+    removed: Noņemts
+    status: "**Statuss:** %{value}"
+    anonymous_voting: "**Anonīma balsošana:** %{value}"
+    options: "**Varianti:** %{value}"
+    'yes': Jā
+    closed: Slēgta %{value}
+    scheduled_to_open: Plānots atvērt %{value}
+    open_until: Atvērta; tiks slēgta %{value}
+    open: Atvērta
+    current_results: Pašreizējie rezultāti
+    hidden_until_closed: Slēpti, līdz aptauja tiks slēgta
+    hidden_until_voted: Slēpti, līdz skatītājs nobalso
+    voters: Balsotāji
+    target: Mērķis
+    available: Pieejams
+    available_if_needed: Pieejams, ja nepieciešams
+    unavailable: Nav pieejams
+    anonymous: Anonīms
+    no_voters: Nav balsotāju
+    score: 'punkti: %{value}'
+    none_of_the_above: Neviens no iepriekšējiem
+    no_option_selected: Nav izvēlēts neviens variants
+    review_date: "**Pārskatīšanas datums:** %{value}"
+  locale_names:
+    en: Angļu
+    be-BY: Baltkrievu
+    bg-BG: Bulgāru
+    ca: Katalāņu
+    cs: Čehu
+    zh-TW: Ķīniešu (tradicionālā, Taivāna)
+    da: Dāņu
+    de: Vācu
+    es: Spāņu
+    eo: Esperanto
+    el: Grieķu
+    fr: Franču
+    he: Ivrits
+    id: Indonēziešu
+    it: Itāļu
+    hu: Ungāru
+    ja: Japāņu
+    ko: Korejiešu
+    ml: Malajalu
+    nl-NL: Holandiešu
+    pl: Poļu
+    pt-BR: Portugāļu (Brazīlija)
+    ro: Rumāņu
+    sr: Serbu (latīņu)
+    sr-RS: Serbu (kirilica)
+    sk: Slovāku
+    sv: Zviedru
+    vi: Vjetnamiešu
+    tr: Turku
+    uk: Ukraiņu
+    an: Aragoniešu
+    ar: Arābu
+    cmn: Ķīniešu (mandarīnu)
+    hr: Horvātu
+    it-CH: Itāļu (Šveice)
+    fi: Somu
+    gl: Galisiešu
+    ga-IE: Gēlu (Īrija)
+    hi: Hindi
+    km: Khmeru
+    lv: Latviešu
+    mk: Maķedoniešu
+    mi: Maoru
+    fa-IR: Persiešu (Irāna)
+    pt-PT: Portugāļu
+    ru: Krievu
+    sl: Slovēņu
+    te: Telugu
+    ur: Urdu
+    ur-PK: Urdu (Pakistāna)
+    be: Baltkrievu
+    pt: Portugāļu
+    zh: Ķīniešu (tradicionālā, Taivāna)
+    zh-HK: Ķīniešu (tradicionālā, Taivāna)
+  poll_templates:
+    practice_proposal:
+      title: Sāku saprast, kā tas darbojas
+      process_name: Mācību priekšlikums
+      process_subtitle: Uzzini, kā darbojas priekšlikumi, izmēģinot vienu
+      process_introduction: "<p>Palīdzi savai grupai aprast ar priekšlikumiem Loomio. Tas ir drošs un vienkāršs veids, kā izmēģināt balsošanu un redzēt, kā viss darbojas kopā.</p>"
+      details: "<p>Šis ir izmēģinājums, lai visi varētu aprast ar to, kā Loomio darbojas priekšlikumi.</p><p>Lūdzu, balso un, ja vēlies, pievieno pamatojumu.</p><p>Bez spiediena un bez reālām sekām. Tas ir tikai veids, kā iepazīt priekšlikumus!</p>"
+      outcome_statement: "<p>Paldies par dalību šajā mācību priekšlikumā! \U0001F389</p><p>Tā bija tikai iespēja redzēt, kā Loomio darbojas balsošana un komentēšana. Šeit netiek pieņemts reāls lēmums — bet cerams, ka tas palīdzēja visiem iepazīt procesu.</p>"
+      title_v2: Ananasi piederas uz picas
+      process_subtitle_v2: Izmēģini priekšlikumu, lai zinātu, kā darbojas balsošana
+      process_introduction_v2: "<p>Jautrs veids, kā tavai grupai izmēģināt balsošanu Loomio. Izvēlies vieglu jautājumu, ļauj cilvēkiem balsot un pievienot pamatojumu — bez reāla lēmuma, tikai izmēģinājumam.</p>"
+      details_v2: "<p>Šis ir mācību priekšlikums — šeit netiek pieņemts reāls lēmums.</p><p>Izmēģini balsot un pievienot pamatojumu, lai redzētu, kā Loomio darbojas priekšlikumi.</p>"
+      outcome_statement_v2: "<p>Paldies, ka izmēģināji priekšlikumu! Tagad zini, kā Loomio darbojas balsošana.</p>"
+      agree_meaning: Es tam piekrītu
+      agree_prompt: Kāpēc tu piekrīti?
+      abstain_meaning: Man par to nav viedokļa
+      abstain_prompt: Kādas domas?
+      disagree_meaning: Es tam nepiekrītu
+      disagree_prompt: Kāpēc tu nepiekrīti?
+    try_loomio:
+      process_name: Izmēģināsim Loomio
+      process_subtitle: Vienojies ar grupu kopā izmēģināt Loomio
+      process_introduction: "<p>Lai gūtu maksimālu labumu no Loomio, vajadzīga grupas apņemšanās. Šis priekšlikums palīdz tavai grupai izlemt, vai veltīt laiku un pūles Loomio kārtīgai izmēģināšanai — vai tā būtu apņemšanās izmēģinājuma periodam vai kopīga plāna izvēle.</p>"
+      title: Apņemsimies kopā izmēģināt Loomio
+      details: "<p>Lai Loomio lietotu veiksmīgi, vajadzīgs grupas ieguldījums — tas darbojas tikai tad, kad cilvēki iesaistās.</p><p>Šis priekšlikums aicina visus apņemties aktīvi lietot Loomio mūsu izmēģinājuma periodā. Tas nozīmē ieskatīties, balsot par priekšlikumiem un iesaistīties diskusijās.</p><p>Ja tev ir bažas, izsaki iebildumu un pasaki, kas būtu jāmaina — tam ir paredzēts variants Iebildums.</p>"
+      outcome_statement: "<p>Dalies ar šī priekšlikuma secinājumu ar grupu — kas tika nolemts un kas notiks tālāk.</p>"
+      consent_meaning: Esmu gatavs pamēģināt
+      consent_prompt: Ko tu visvairāk gaidi no Loomio lietošanas?
+      objection_meaning: Man ir bažas, kas vispirms jāatrisina
+      objection_prompt: Kam jāmainās, lai tu varētu apņemties?
+    proposal:
+      process_subtitle: Izvirzi priekšlikumu, lai pieņemtu lēmumu
+      process_introduction: <p>Klasiskais Loomio priekšlikums palīdz pieņemt lēmumu, pārvēršot diskusiju skaidrā secinājumā.</p><p>Iesaki rīcības plānu un aicini cilvēkus atbildēt, balsojot Piekrītu, Atturos vai Nepiekrītu.</p><p>Balsojot dalībnieki var norādīt savas balss pamatojumu. Tu vari redzēt, kāda ir citu nostāja un kāpēc.</p><p>Tā vari izmantot priekšlikumu, lai mudinātu cilvēkus atbildēt, atklātu jaunu informāciju un veidotu kopīgu izpratni — palīdzot grupai pieņemt labāku, pārdomātāku lēmumu.</p><p>Priekšlikums un saistītā diskusija izveido pārskatu par to, kā lēmums tika pieņemts.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/simple_decision_process"><u>Lasi vairāk par klasiskā Loomio priekšlikuma izmantošanu vienkāršajā lēmumu pieņemšanas procesā</u></a>.</p>
+      title: Apstiprināt jauno zīmola koncepciju
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Kāds lēmums tev jāpieņem?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p> <p>Lai šis priekšlikums tiktu pieņemts, vairākumam dalībnieku jābalso Piekrītu.</p><p>Ja balso Nepiekrītu, pasaki kāpēc un kam jāmainās, lai tu piekristu.</p>
+      agree: Piekrītu
+      agree_meaning: Es atbalstu priekšlikumu
+      agree_prompt: Kas tev patīk šajā priekšlikumā un kā tas nāks par labu grupai?
+      abstain: Atturos
+      abstain_meaning: Izvēlos nebalsot vai nevaru balsot par šo lēmumu.
+      abstain_prompt: Kāpēc tu atturies vai nejūties spējīgs balsot par šo lēmumu?
+      disagree: Nepiekrītu
+      disagree_meaning: Kaut kam šajā priekšlikumā jāmainās, lai es to varētu atbalstīt.
+      disagree_prompt: Kā šo priekšlikumu varētu uzlabot, lai tu to atbalstītu?
+    advice:
+      process_subtitle: Lūdz padomu par lēmumu, kas tev jāpieņem
+      process_introduction: <p>Lūdz padomu par lēmumu, kas tev jāpieņem, uzklausot iesaistītos vai pieredzējušos cilvēkus, lai pieņemtu labāku lēmumu savai organizācijai.</p><ul><li><p>Padoms palīdz pieņemt labāku lēmumu tavai organizācijai.</p></li><li><p>Veicina attiecības, mācīšanās iespējas un daudzveidīgu ieguldījumu.&nbsp;&nbsp;</p></li><li><p>Rosina iniciatīvu, radošumu un patīkamāku darbu.</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Lasi vairāk par padomu procesu</u></a>.</p>
+      title: Palīdzi Takaši nopirkt jaunu datoru
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Kāds lēmums tev jāpieņem?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-advice-are-you-asking-from-people-to-help-you-make-a-go"><strong>Kādu padomu tu lūdz cilvēkiem, lai pieņemtu labu lēmumu?</strong></h3><p></p><p>Es lūdzu jūsu viedokli, lai pieņemtu labu lēmumu mūsu organizācijai.</p>
+      agree: Piekrītu
+      agree_meaning: Esmu sniedzis savu padomu par šo lēmumu
+      agree_prompt: Apkopo savu padomu vai pievieno noderīgu komentāru
+      abstain: Atturos
+      abstain_meaning: Man nav padoma, ko sniegt
+      abstain_prompt: Vai tev ir kādi komentāri, kas varētu noderēt?
+      outcome_statement: "<p>Paldies par dalību manā padomu kārtā.</p>"
+    consent:
+      process_subtitle: Pieņem lēmumu, kas ir drošs izmēģināšanai, bez iebildumiem
+      process_subtitle_v2: Turpini, ja vien kāds neizsaka iebildumu
+      process_introduction_v2: "<p><strong>Piekrišana</strong> pārbauda, vai priekšlikums ir drošs izmēģināšanai, nevis vai tas ir ideāls. Priekšlikums tiek pieņemts, ja neviens neizsaka pamatotu iebildumu. Ja kāds iebilst, grupa strādā, lai to atrisinātu — un tā kā dalībnieki var mainīt savu balsi, priekšlikumam attīstoties, iebildumi kļūst par uzlabošanas rīku, nevis šķērsli.</p>"
+      process_introduction: <p>Lūdz piekrišanu lēmumam, kas tev jāpieņem, lai bez pamatotiem iebildumiem varētu ātri pieņemt organizācijai drošu izmēģināšanai lēmumu.</p><ul><li><p>Tiecies pēc pietiekami laba lēmuma</p></li><li><p>Iesaisti dažādus viedokļus, lai izstrādātu darboties spējīgu priekšlikumu</p></li><li><p>Jautā, vai kādam ir pamatots iebildums</p></li><li><p>Papildini priekšlikumu, lai atrisinātu iebildumus</p></li></ul> <p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Lasi vairāk par piekrišanas procesu</a>.</p>
+      title: Pieņemt darbā Hloju dizaineres lomā
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Kāds lēmums tev jāpieņem?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-of-people-in-this-proposal"><strong>Ko tu lūdz cilvēkiem šajā priekšlikumā?</strong></h3><p></p><p>Ja tev ir Iebildums, lūdzu, pasaki kāpēc un ierosini izmaiņas priekšlikumā, kas padarītu to drošu.</p><p>Atceries, ka mēs meklējam piekrišanu pietiekami labam lēmumam, ko ir droši izmēģināt, lai pieņemtu labu lēmumu mūsu organizācijai.</p>
+      consent: Piekrišana
+      consent_meaning: Priekšlikumu ir droši izmēģināt
+      consent_prompt: Kas tev patīk šajā priekšlikumā un kā tas nāks par labu organizācijai?
+      objection: Iebildums
+      objection_meaning: Man ir pamatots iebildums, un uzskatu, ka priekšlikums radīs kaitējumu
+      objection_prompt: Kas jāmaina šajā priekšlikumā, lai to būtu droši izmēģināt un tu varētu to atbalstīt?
+      details_v2: "<h3><strong>Kāds lēmums jāpieņem?</strong></h3><p></p><h3><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3><strong>Ko tu lūdz cilvēkiem šajā priekšlikumā?</strong></h3><p></p><p>Mēs netiecamies pēc pilnības — dod savu piekrišanu, ja priekšlikums ir pietiekami labs un droši izmēģināms. Ja tev ir iebildums, pasaki, kas jāmaina, lai tas darbotos.</p>"
+      outcome_statement: "<p>Paldies par dalību piekrišanas procesā.</p>"
+    consensus:
+      process_subtitle: Panāc kopīgu vienošanos ar visiem iesaistītajiem
+      process_introduction_v2: "<p><strong>Konsenss</strong> ir paredzēts lēmumiem, kuros ir svarīgi, lai visi aktīvi piekristu. Dalībnieki strādā kopā, lai izprastu cits cita vajadzības un pilnveidotu priekšlikumu, līdz visa grupa var to atbalstīt. Tā kā sarunas gaitā cilvēki var mainīt savu balsi, šis process veicina patiesu dialogu, nevis vienreizēju balsojumu. Tas prasa vairāk pacietības nekā citas metodes, taču rada visstiprāko apņemšanos.</p><p>Šajā veidnē pēc noklusējuma ir iekļauts variants <strong>Bloķēju</strong>. Bloķēšana nav piemērota katrai grupai — tā var būt pretrunīga vai tikt izmantota ļaunprātīgi. Ja savā lēmumu pieņemšanas procesā neizmanto bloķēšanu, iesakām rediģēt veidni un šo variantu noņemt.</p>"
+      process_introduction: <p>Veido konsensu par pieņemamo lēmumu, lai panāktu vienošanos, kas ņem vērā visu dalībnieku vajadzības un bažas.</p><ul><li><p>Apspriediet un izstrādājiet priekšlikumu kopā</p></li><li><p>Iesaistiet un cieniet ikvienu dalībnieku</p></li><li><p>Tiecieties pēc vairākuma vienošanās&nbsp;</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/consensus_process">Lasīt vairāk par konsensa procesu</a>.</p>
+      title: Apstiprināt jauno zīmola konceptu
+      details: <h3 id="what-is-the-decision-you-need-to-make"><strong>Kāds lēmums jāpieņem?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Lai šis priekšlikums tiktu pieņemts, vairākumam dalībnieku jābalso Piekrītu. </p><p>Ja balso Nepiekrītu, pasaki kāpēc un kas jāmaina, lai tu varētu balsot Piekrītu.</p>
+      details_v2: "<h3><strong>Kāds lēmums jāpieņem?</strong></h3><p></p><h3><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Padalies ar savu nostāju un pamatojumu. Ja nepiekrīti, paskaidro, kas būtu jāmaina, lai tu to atbalstītu.</p>"
+      outcome_statement: "<p>Paldies par dalību konsensa procesā.</p>"
+      agree: Piekrītu
+      agree_meaning: Es atbalstu priekšlikumu
+      agree_prompt: Kas tev patīk šajā priekšlikumā un kā tas nāks par labu organizācijai?
+      abstain: Atturos
+      abstain_meaning: Šis lēmums mani neietekmē, un mani apmierina jebkas, ko grupa nolems
+      abstain_prompt: Kāpēc tu atturies vai nejūties gatavs balsot par šo lēmumu?
+      disagree: Nepiekrītu
+      disagree_meaning: Šajā priekšlikumā kaut kas jāmaina, pirms varu to atbalstīt
+      disagree_prompt: Kā šo priekšlikumu varētu uzlabot, lai tu varētu to atbalstīt?
+      block: Bloķēju
+      block_meaning: Es bloķēju šo priekšlikumu un uzskatu, ka tam nevajadzētu virzīties tālāk
+      block_prompt: Paskaidro savu iebildumu pret šo priekšlikumu un kāpēc tam nevajadzētu virzīties tālāk
+    majority:
+      process_subtitle: Pieņem lēmumu ar balsu vairākumu
+      process_introduction: "<p><strong>Vairākums</strong> ir vienkāršākais veids, kā pieņemt grupas lēmumu — dalībnieki balso Jā vai Nē, un priekšlikums tiek pieņemts, ja vairāk nekā puse balso Jā. Nav iespējas atturēties vai bloķēt, tāpēc katrai balsij ir vienāds svars.</p><p>Vairākums labi darbojas vienkāršiem lēmumiem, kur vajadzīgs skaidrs secinājums. Lēmumiem, kuros svarīgi kopīgi izprast citam citu un atrast kopsaucēju, apsver Piekrišanu vai Konsensu.</p>"
+      title: Apstiprināt 3. ceturkšņa budžetu
+      details: "<h3><strong>Kāds lēmums jāpieņem?</strong></h3><p></p><h3><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p>"
+      yes_meaning: Es atbalstu šo priekšlikumu
+      yes_prompt: Kāpēc tu atbalsti šo priekšlikumu?
+      no_meaning: Es neatbalstu šo priekšlikumu
+      no_prompt: Kāpēc tu neatbalsti šo priekšlikumu?
+      outcome_statement: "<p>Paldies par dalību šajā vairākuma balsojumā.</p>"
+    question_round:
+      process_subtitle: Aicini uzdot precizējošus jautājumus, lai palīdzētu izprast priekšlikumu
+      process_introduction: <p>Jautājumu kārta ir iespēja uzdot precizējošus jautājumus par priekšlikumu, lai ikviens to izprastu, pirms izsaka savu viedokli.</p><p>Loomio jautājumu kārta ir īpašs priekšlikums bez balsošanas variantiem. Tā ļauj dalībniekiem uzdot jautājumus tavā noteiktajā kārtas termiņā.</p><p>Jautājumu kārtu bieži izmanto kā soli piekrišanas procesā.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Lasīt vairāk par piekrišanas procesu</a>.</p>
+      title: Kādi jautājumi tev ir par darba aizsardzības politiku?
+      details: <h3 id="what-are-you-proposing"><strong>Ko tu ierosini?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Šī ir jautājumu kārta, kurā aicinām uzdot precizējošus jautājumus.</p> <p>Kas tev jāzina, lai izprastu priekšlikumu?</p> <p>Lūdzu, atbildi, pirms jautājumu kārta tiek slēgta.</p>
+      reason_prompt: Kas tev jāzina, lai saprastu priekšlikumu?
+      outcome_statement: "<p>Paldies par jautājumu iesniegšanu šajā kārtā</p>"
+    sense_check:
+      process_subtitle: Lūdz atsauksmes, jautājumus un bažas
+      process_subtitle_v2: Noskaidro, vai esi uz pareizā ceļa
+      process_introduction_v2: "<p><strong>Noskaņojuma pārbaude</strong> palīdz iegūt agrīnas atsauksmes pirms lēmuma pieņemšanas. Dalībnieki norāda, vai viss izskatās labi vai ir kādas bažas, lai tu varētu pielāgot virzienu pirms oficiāla priekšlikuma. Tas nav lēmums — tā ir noskaņojuma pārbaude.</p>"
+      process_introduction: <p>Noskaņojuma pārbaudes priekšlikums ir labs veids, kā iegūt atsauksmes, aicināt uzdot jautājumus un atklāt bažas. Tas palīdz precizēt un uzlabot priekšlikumu pirms lēmuma pieņemšanas.</p><p>Noskaņojuma pārbaude ļauj cilvēkiem uzzināt, ka top priekšlikums, un mudina iesaistīties. Tā ir iespēja uzklausīt cilvēkus, sajust viņu noskaņojumu un atbilstoši reaģēt — paverot iespēju iekļaut viņu ieguldījumu labāka lēmuma pieņemšanai.</p> <p>Izmanto noskaņojuma pārbaudes priekšlikumu piekrišanas procesā, lai aicinātu dalīties ar reakcijām un komentāriem priekšlikuma uzlabošanai, un konsensa procesā, lai pārbaudītu konsensu.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/simple_decision_process"><u>Lasi vairāk par noskaņojuma pārbaudes izmantošanu vienkāršajā lēmumu pieņemšanas procesā</u></a><span>.</span></p>
+      title: Kā tev šķiet jaunie zīmola koncepti?
+      details: <h3 id="what-are-you-proposing"><strong>Ko tu piedāvā?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Kā tev šķiet šis priekšlikums? Atstāj komentāru vai izsaki ierosinājumu uzlabojumiem.</p><p>Šī noskaņojuma pārbaude ir iespēja tavam ieguldījumam, lai palīdzētu mums pieņemt labāku lēmumu.</p>
+      outcome_statement: "<p>Paldies par dalību noskaņojuma pārbaudē.</p>"
+      not_sure: Nezinu
+      not_sure_meaning: Man ir jautājums vai vajag vairāk laika
+      not_sure_prompt: Kuras daļas tev ir neskaidras? Kā to varētu atrisināt?
+      looks_good: Izskatās labi
+      looks_good_meaning: Man patīk, kurp tas virzās
+      looks_good_prompt: Vai tev ir komentāri vai ierosinājumi priekšlikuma uzlabošanai?
+      abstain: Atturos
+      abstain_meaning: Man nav ko piebilst, un man nav iebildumu pret šo darbu.
+      abstain_prompt: Atturēšanās nozīmē piekrišanu šī priekšlikuma virzienam. Vai ir kāds pamatojums, kāpēc balso par atturēšanos?
+      concerned: Ir bažas
+      concerned_meaning: Kaut kas būtu jāmaina, lai es varētu piekrist
+      concerned_prompt: Kādas ir tavas bažas un kā tās varētu risināt?
+      details_v2: "<h3><strong>Ko tu piedāvā?</strong></h3><p></p><h3><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Norādi, vai tas izskatās labi, varētu būt labāk vai jāpārdomā — un dalies ar savu pamatojumu.</p>"
+      looks_good_meaning_v2: Man patīk šis virziens
+      looks_good_prompt_v2: Kas tev tajā patīk?
+      could_be_better: Varētu būt labāk
+      could_be_better_meaning: Redzu potenciālu, bet man ir ierosinājumi
+      could_be_better_prompt: Ko tu mainītu?
+      needs_a_rethink: Jāpārdomā
+      needs_a_rethink_meaning: Manuprāt, šī ir nepareiza pieeja
+      needs_a_rethink_prompt: Kādas ir tavas bažas?
+    gradients_of_agreement:
+      process_subtitle: Izsaki atbalstu priekšlikumam 8 punktu skalā
+      process_introduction: "<p>Piekrišanas pakāpju priekšlikums ļauj grupas dalībniekiem izteikt atbalstu priekšlikumam skalā, piedāvājot vairāk veidu nekā tikai “Piekrītu” un “Nepiekrītu”.</p> <p>Izmanto piekrišanas pakāpes kā sākotnējo kārtu, lai pārbaudītu atbalstu priekšlikumam pirms oficiālas vienošanās.</p><p>Piekrišanas pakāpes ļauj cilvēkiem uzzināt, ka top priekšlikums, un mudina iesaistīties. Tā ir iespēja uzklausīt cilvēkus, sajust viņu noskaņojumu un atbilstoši reaģēt — paverot iespēju iekļaut viņu ieguldījumu labāka lēmuma pieņemšanai.</p>"
+      title: Kā tev patīk jaunais vērtību formulējums?
+      details: <h3 id="what-are-you-proposing"><strong>Ko tu piedāvā?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Kā tev patīk šis priekšlikums? Izsaki savu atbalstu zemāk redzamajā skalā un atstāj komentāru vai ierosinājumu uzlabojumiem.</p><p>Šis piekrišanas pakāpju priekšlikums palīdz pārbaudīt atbalstu priekšlikumam un dod iespēju tavam ieguldījumam pirms oficiālas vienošanās.</p>
+      whole_hearted_endorsement: Pilnīgs atbalsts
+      whole_hearted_endorsement_meaning: Man tas ļoti patīk!
+      whole_hearted_endorsement_prompt: Kas tev tajā patīk?
+      agreement_with_minor_contention: Piekrītu ar nelielām iebildēm
+      agreement_with_minor_contention_meaning: Nav ideāli, bet ir pietiekami labi
+      agreement_with_minor_contention_prompt: Kādas ir tavas bažas?
+      support_with_reservations: Atbalstu ar iebildēm
+      support_with_reservations_meaning: Varu ar to samierināties
+      support_with_reservations_prompt: Kādas ir tavas iebildes?
+      abstain_meaning: Šis jautājums mani neskar
+      abstain_prompt: Vai ir kas piebilstams?
+      more_discussion_needed: Vajadzīga plašāka diskusija
+      more_discussion_needed_meaning: Vēl pietiekami labi neizprotu šos jautājumus
+      more_discussion_needed_prompt: Kas tev nav skaidrs?
+      don_t_like_but_will_support: Nepatīk, bet atbalstīšu
+      don_t_like_but_will_support_meaning: Nav ideāli, bet negribu kavēt grupu
+      don_t_like_but_will_support_prompt: Ko tu vēlētos uzlabot?
+      serious_disagreement: Nopietnas domstarpības
+      serious_disagreement_meaning: Es tam nepiekrītu – uz mani nerēķinieties
+      serious_disagreement_prompt: Kam tu nepiekrīti?
+      veto: Veto
+      veto_meaning: Bloķēju šo priekšlikumu
+      veto_prompt: Kāpēc tu bloķē priekšlikumu? Kam jāmainās, lai tu to atbalstītu?
+    simple_poll:
+      process_subtitle: Noskaidro populārāko variantu
+      process_subtitle_v2: Novērtē popularitāti ar vienas vai vairāku izvēļu aptauju
+      process_introduction: <p>Noskaidro populārāko variantu vai variantus ar vienas vai vairāku izvēļu aptauju.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#simple-poll">Uzzini vairāk par vienkāršo aptauju</a>.</p>
+      process_introduction_v2: <p><strong>Izvēle</strong> palīdz noskaidrot populārāko variantu. Dalībnieki izvēlas no saraksta — tu vari iestatīt, vai viņi var izvēlēties vienu vai vairākus variantus.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Uzzini vairāk par Izvēli</a>.</p>
+      title: Uz ko jākoncentrē mūsu stratēģiskais virziens?
+      details: <h3 id="what-is-this-poll-about"><strong>Par ko ir šī aptauja?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Izvēlies sev tīkamāko(-os) variantu(-us).</p>
+    score_poll:
+      process_subtitle: Novērtē atbalsta pakāpi katram variantam
+      process_subtitle_v2: Novērtē atbalsta līmeni katram variantam
+      process_subtitle_v3: Lūdz balsotājiem novērtēt, cik ļoti viņi atbalsta katru variantu
+      process_introduction: <p>Izmanto vērtēšanas aptauju, kad vēlies noskaidrot cilvēku vēlmi, priekšroku vai interesi par katru variantu.</p><p><span>Dalībniekiem jānovērtē katrs variants, piešķirot punktu skaitu ar slīdni skalā.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Uzzini vairāk par vērtēšanas aptauju</a>.</p>
+      process_introduction_v2: <p><strong>Vērtējums</strong> ļauj novērtēt grupas atbalsta līmeni katram variantam. Dalībnieki novērtē katru variantu, piešķirot punktu skaitu skalā, tāpēc vari redzēt ne tikai to, kam cilvēki dod priekšroku, bet arī cik ļoti.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#score-poll">Uzzini vairāk par Vērtējumu</a>.</p>
+      title: Novērtējot, kā mūsu organizācijā tiek pieņemti lēmumi
+      details: <h3 id="what-is-this-poll-about"><strong>Par ko ir šī aptauja?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Izvēlies sev tīkamāko(-os) variantu(-us).</p>
+    dot_vote:
+      process_subtitle: Sadali punktu budžetu, lai atklātu prioritātes
+      process_subtitle_v2: Atklāj prioritātes, kad jāizdara kompromisi
+      process_subtitle_v3: Atklāj prioritātes, kad jāizdara kompromisi. Pazīstama arī kā punktu sadale.
+      process_introduction: <p>Punktu sadali var izmantot, lai sadalītu ierobežotu resursu starp vairākiem variantiem. Tā sniedz vairāk nekā vienkārša aptauja, palīdzot dalībniekiem apzināties ierobežojumus, izvēloties variantus.</p><p>Katram dalībniekam tiek piešķirts punktu budžets sadalīšanai.</p><p>Dalībnieki var piešķirt visus punktus vienam variantam vai sadalīt tos starp vairākiem variantiem.</p><p>Dalībnieki nedrīkst pārsniegt savu budžetu, tāpēc viņiem rūpīgi jāapsver, kā sadalīt punktus.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#dot-vote">Uzzini vairāk par punktu sadali</a>.</p>
+      process_introduction_v2: <p><strong>Sadale</strong> palīdz izprast grupas prioritātes, kad jāizdara kompromisi. Katrs dalībnieks saņem punktu budžetu, ko sadalīt starp variantiem — var likt visus punktus uz vienu variantu vai sadalīt starp vairākiem. Tā kā budžets ir ierobežots, katrs iztērētais punkts patiesi parāda prioritāti.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#dot-vote">Uzzini vairāk par Sadali</a>.</p>
+      title: Konferences tēmu izvēle
+      details: <h3 id="what-is-this-poll-about"><strong>Par ko ir šī aptauja?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Šajā aptaujā tev ir punktu budžets, ko sadalīt starp sev tīkamākajiem variantiem. Vari piešķirt visus punktus vienam variantam vai sadalīt tos starp vairākiem.</p>
+    ranked_choice:
+      process_subtitle: Noskaidro variantu secību pēc priekšrokas
+      process_subtitle_v2: Noskaidro grupas prioritāšu secību
+      process_subtitle_v3: Sakārto variantus no visvēlamākā līdz mazāk vēlamajam
+      process_introduction: <p>Sarindošana noder, ja tev ir daudz variantu vai rīko vēlēšanas.</p><p>Balsotāji velk un nomet variantus, sakārtojot tos pēc savas izvēles.</p><p>Rezultāti tiek parādīti sarindotā secībā.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Uzzini vairāk par sarindošanu</a>.</p>
+      process_introduction_v2: <p><strong>Sarindošana</strong> parāda grupas izvēļu secību. Dalībnieki velk un nomet variantus, sakārtojot tos no vēlamākā uz mazāk vēlamo, un rezultāti parāda kopējo secību.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Uzzini vairāk par sarindošanu</a>.</p>
+      title: Valdes locekļu ievēlēšana
+      details: <h3 id="what-is-this-poll-about"><strong>Par ko ir šī aptauja?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Balso, sarindojot variantus sev vēlamā secībā.  Uzvar variants, kas rezultātos ir pirmajā vietā.</p>
+    stv:
+      process_subtitle: Proporcionāli ievēli vairākus uzvarētājus
+      process_introduction: <p>STV (viena pārnesamā balss) ir proporcionālās pārstāvniecības metode vēlēšanām ar vairākiem uzvarētājiem. Balsotāji sarindo kandidātus sev vēlamā secībā. Kandidāti, kuri sasniedz balsu kvotu, tiek ievēlēti, un pārpalikušās vai izslēgto kandidātu balsis tiek pārnestas uz nākamajām izvēlēm.</p><p>Norādi vietu skaitu, skaitīšanas metodi (Skotijas vai Mīka) un kvotas veidu (Drūpa vai Hēra). Rezultāti parāda sadalījumu pa kārtām, kā balsis tika pārnestas.</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">Uzzini vairāk par STV vēlēšanām</a>.</p>
+      title: Komitejas locekļu ievēlēšana
+      details: <h3 id="what-is-this-election-about"><strong>Par ko ir šīs vēlēšanas?</strong></h3><p></p><h3 id="how-many-seats"><strong>Cik vietu tiek aizpildīts?</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>Kas ir kandidāti?</strong></h3><p></p><p>Balso, velkot kandidātus sev vēlamā secībā. 1. vieta ir tavs vēlamākais kandidāts. Vari sarindot tik daudz vai tik maz kandidātu, cik vēlies.</p>
+    time_poll:
+      process_subtitle: Atrodi labāko laiku tikšanās reizei
+      process_subtitle_v2: Noskaidro, kad cilvēki ir pieejami
+      process_introduction: <p>Ātri atrodi labāko laiku tikšanās reizei vai pasākumam. Pievieno nosaukumu, aprakstu un datuma/laika variantus savā laika joslā. Dalībnieki redzēs laikus savā laika joslā.</p><p>Kad laika aptauja tiks slēgta, iestati secinājumu ar labāko laiku un tikšanās norādēm. Loomio nosūtīs secinājuma e-pastu ar kalendāra ielūgumu, lai dalībnieki to varētu pievienot saviem kalendāriem.</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">Uzzini vairāk par laika aptauju</a>.</p>
+      process_introduction_v2: <p><strong>Laika aptauja</strong> palīdz noskaidrot, kad cilvēki ir pieejami. Pievieno piedāvātos laikus, un dalībnieki tos redzēs savā laika joslā. Kad aptauja tiks slēgta, iestati secinājumu, un Loomio nosūtīs visiem kalendāra ielūgumu.</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">Uzzini vairāk par laika aptauju</a>.</p>
+      title: Atrodam datumu mūsu nākamajai tikšanās reizei
+      details: "<p><strong>Kas ir šī tikšanās vai pasākums?</strong></p><p></p><p><strong>Kāpēc tas ir svarīgi?</strong></p><p></p><p><strong>Ko tu lūdz cilvēkiem darīt?</strong></p><p></p><p><span>Atzīmē laikus, kad esi pieejams, ar zaļo ikonu “īkšķis uz augšu” vai atstāj sarkano “īkšķis uz leju”, ja neesi pieejams. </span></p><p><span>Izmanto ikonu “īkšķis sānis”, lai norādītu, ka esi pieejams “ja nepieciešams”.</span></p>"
+      reason_prompt: Vai vari ko piebilst, lai palīdzētu organizatoram atrast piemērotu laiku?
+    opt_in:
+      process_subtitle: Atrodi brīvprātīgos vai aicini dalībniekus
+      process_introduction: '<p>Izmanto pieteikšanos, lai uzaicinātu cilvēkus pievienoties komandai, komitejai vai darba grupai, vai piedalīties pasākumā.&nbsp;&nbsp;</p><p>Pieteikšanās aptaujā ir divi balsošanas varianti: Pieņemt vai Noraidīt.&nbsp;</p><p>Vari norādīt vēlamo cilvēku skaitu, piemēram, 3 cilvēkus, lai pievienotos darba grupai.</p> <p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#opt-in">Uzzini vairāk par pieteikšanos</a>.</p> '
+      title: Darba grupa jaunās ilgtspējas politikas izstrādei
+      details: "<p><strong>Kādai komandai, darba grupai vai pasākumam tu aicini cilvēkus pievienoties?</strong></p><p></p><p><strong>Kāpēc tas ir svarīgi?</strong></p><p></p><p><strong>Ko tu lūdz cilvēkiem darīt?</strong></p><p></p><p>Izvēlies “Pieņemt”, lai piedalītos!</p>"
+      accept_meaning: Esmu gatavs piedalīties
+      accept_prompt: Kāpēc tu piesakies brīvprātīgi?
+      decline_meaning: Nevaru piedalīties
+      decline_prompt: Vai vēlies ko piebilst?
+  discussion_templates:
+    practice_thread:
+      process_name: Izmēģinājuma diskusija
+      process_subtitle: Sveicini cilvēkus grupā un izmēģini Loomio
+      process_introduction: "<p>Sveicini jaunos dalībniekus un mudini uz agrīnu iesaisti. Aicini cilvēkus iepazīstināt ar sevi un kopā izpētīt Loomio iespējas.</p>"
+      title: "\U0001F44B Sveiki! Sasveicinies un izmēģini iespējas"
+      description: "<p>Laipni lūgti mūsu Loomio grupā — prieks, ka esi šeit!</p><p>Šis pavediens ir vieta, kur:</p><ul>\n<li><p>Iepazīstināt grupu ar sevi</p></li>\n<li><p>Izmēģināt dažas Loomio iespējas — piemēram, izmanto reakcijas \U0001F44D</p></li>\n<li><p>Uzdot visus jautājumus, kas tev šobrīd radušies</p></li>\n</ul><p>Ja nezini, ko teikt, pietiks ar vienkāršu “sveiki” \U0001F642</p>"
+      process_subtitle_v2: Sveicini cilvēkus un kopā pierodiet pie Loomio
+      process_introduction_v2: "<p>Iepazīšanās pavediens jaunām grupām. Cilvēki iepazīstina ar sevi, izmēģina tādas iespējas kā komentēšana un reakcijas, un izveido pirmo priekšlikumu.</p>"
+      title_v2: Sveiki! Iepazīstini ar sevi un izmēģini iespējas
+      description_v2: "<p>Laipni lūgti grupā! Šis pavediens ir vieta, kur sasveicināties, uzdot jautājumus, izmēģināt iespējas un pierast pie Loomio.</p><p>Atstāj komentāru, izmanto reakciju vai sāc kādu no tālāk esošajiem priekšlikumiem.</p><p>Ja nezini, ko teikt, pietiks ar vienkāršu “sveiki”! Vai izmēģini kādu no tālāk esošajiem balsošanas rīkiem.</p>"
+    blank:
+      process_name: Tukša veidne
+      process_subtitle: Sāc jaunu diskusiju par jebkuru tēmu
+      process_introduction: "<p>Sāc diskusiju savā grupā par jebkuru tēmu.</p> <p>Pēc noklusējuma visi grupā saņems paziņojumu, kad sāksi diskusiju. To vari mainīt, rediģējot tālāk esošo lauku “Uzaicināt”.</p>"
+    discuss_a_topic:
+      title_placeholder: Par kādu tēmu vēlies diskutēt?
+      process_name: Apspriest tēmu
+      process_subtitle: Sāc diskusiju ar savu grupu
+      process_introduction: "<p>Vai ir kāds jautājums, problēma vai iespēja, ko vēlies pārrunāt ar savu grupu?</p><p>Iepazīstini ar tēmu, pievieno saites uz papildinformāciju un lūdz komentārus, idejas un palīdzību.</p><p>Aicini cilvēkus piedalīties, daloties ar domām un noderīgu informāciju. Izmanto @pieminēšanu, lai piesaistītu konkrētu cilvēku uzmanību.</p><p>Diskusijai attīstoties, atjaunini pavediena kontekstu, lai virzītu to uz secinājumu.</p><p>Negaidi, kamēr tev ir visa informācija, lai sāktu pavedienu. Labāk izmanto pavedienu, lai aicinātu cilvēkus palīdzēt izpētīt tēmu un rast risinājumu.</p>"
+      description: <h3 id="introduce-and-describe-the-topic">Iepazīstini ar tēmu un apraksti to</h3><p></p><h3 id="why-is-this-important">Kāpēc tas ir svarīgi?</h3><p></p><h3 id="how-would-you-like-people-to-respond">Kādu atbildi tu sagaidi no cilvēkiem?</h3><p></p>
+    onboarding_to_loomio:
+      title: Loomio izmantošana mūsu grupā
+      process_name: Izmēģināsim Loomio kopā
+      process_subtitle: Pavediens, kas palīdz jaunajiem Loomio lietotājiem izmēģināt komentāru rakstīšanu un balsošanu.
+      process_introduction: "<p>Iepazīstini cilvēkus ar Loomio.</p><p>Lielisks veids, kā izmēģināt Loomio, ir vienkāršs iepazīšanās pavediens un izmēģinājuma priekšlikums</p>"
+      description: <h3 id="why-are-you-interested-in-using-loomio">Kāpēc vēlies izmantot Loomio?</h3><p>Mēs vēlamies izmantot Loomio, lai iesaistītu cilvēkus lēmumos par mūsu organizāciju.</p><h3 id="what-are-you-asking-people-to-do">Ko tu lūdz cilvēkiem darīt?</h3><p>Labprāt dzirdētu tavas domas! Atstāj komentāru zemāk un nobalso par priekšlikumu.</p><p>Tu vari atbildēt uz kāda komentāru, noklikšķinot uz atbildes ikonas komentāra apakšējā labajā stūrī.</p><p>Izmanto @pieminēšanu, lai paziņotu cilvēkiem.</p>
+      onboarding: Ievads
+    consent_process:
+      title_placeholder: Mūsu darba drošības un veselības politikas izstrāde
+      process_name: Piekrišanas process
+      process_subtitle: Pieņem lēmumu, ko ir droši izmēģināt, bez iebildumiem.
+      process_introduction: '<p>Meklē piekrišanu lēmumam, kas jāpieņem, kad pret tavu priekšlikumu nav pamatotu iebildumu, lai vari ātri pieņemt lēmumu, ko ir droši izmēģināt jau tagad.</p><p>Tipiskās lomas:</p><ul><li><p>Priekšlikuma iesniedzējs: persona, kas izvirza tēmu, par kuru jāpieņem lēmums.</p></li><li><p>Moderators: kāds, kas palīdz priekšlikuma iesniedzējam efektīvi paveikt darbu.</p></li></ul><p>Parastie procesa soļi:</p><p>1. solis. Prezentē priekšlikumu Loomio pavedienā.</p><p>2. solis. Vadi jautājumu, reakciju un komentāru kārtu, lai uzlabotu priekšlikumu, izmantojot noskaņojuma pārbaudi.</p><p>3. solis. Papildini priekšlikumu ar ieteikumiem un komentāriem.</p><p>4. solis. Noskaidro, vai kādam ir pamatots iebildums pret papildināto priekšlikumu, izmantojot piekrišanas priekšlikumu.</p><p>5. solis. Iekļauj pamatotos iebildumus, lai izveidotu papildinātu priekšlikuma versiju, par kuru visi piekrīt, ka to ir droši izmēģināt, un pēc pabeigšanas norādi lēmuma secinājumu.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/consent_process">Uzzini vairāk: Piekrišanas process.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Kāds lēmums ir jāpieņem?</h3><h3 id=""></h3><h3 id="why-is-this-important-and-what-impact-does-it-have">Kāpēc tas ir svarīgi un kāda tam būs ietekme?</h3><p></p><h3 id="what-information-do-people-need-for-context">Kāda informācija cilvēkiem ir nepieciešama kontekstam?</h3><p></p><h3 id="who-is-the-facilitator-for-this-process">Kurš ir šī procesa moderators?</h3><p></p>
+      consent: Piekrišana
+    advice_process:
+      title_placeholder: Padoma meklēšana jauna datora iegādei
+      process_name: Padoma process
+      process_subtitle: Lūdz padomu par lēmumu, kas tev jāpieņem.
+      process_introduction: '<p>Pieņem lēmumu, uzklausot ietekmēto personu vai ekspertu padomus, lai pieņemtu labāku lēmumu savai organizācijai.</p><p>Tipiskās lomas:</p><ul><li><p>Moderators: persona, kas pieņem lēmumu, vai kāds, kam palūdz moderēt.</p></li><li><p>Padomdevēji: ietekmētie cilvēki vai eksperti, kurus tu uzaicini.</p></li></ul><p>Parastie procesa soļi:</p><p>1. solis. Apvaicājies par viedokļiem, pirms piedāvā rīcību.</p><p>2. solis. Izsaki priekšlikumu un lūdz padomu — izveido padoma priekšlikumu.</p><p>3. solis. Ņemot vērā saņemtos padomus, pieņem lēmumu un informē padomdevējus — norādi secinājumu.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/advice_process">Uzzini vairāk: Padoma process.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Kāds lēmums ir jāpieņem?</h3><p></p><h3 id="why-is-this-important-and-what-impact-does-it-have">Kāpēc tas ir svarīgi un kāda tam būs ietekme?</h3><p></p><h3 id="what-advice-are-you-asking-to-help-you-make-a-good-decision">Kādu padomu tu lūdz, lai pieņemtu labu lēmumu?</h3><p></p><h3 id="who-is-the-facilitator-for-this-process">Kurš ir šī procesa moderators?</h3><p></p>
+      advice: Padoms
+    pass_a_resolution:
+      title_placeholder: Rezolūcija par stratēģijas apstiprināšanu
+      process_name: Pieņemt rezolūciju
+      process_subtitle: Iepazīstini ar rezolūciju, sniedzot kontekstu un pamatinformāciju, atbildi uz jautājumiem un iesniedz priekšlikumu rezolūcijas pieņemšanai.
+      process_introduction: '<p>Roberta noteikumi ir kārtības un ētikas normu kopums, kas palīdz grupām vadīt sakārtotas sapulces, ļaujot vairākumam pieņemt lēmumus, vienlaikus uzklausot arī mazākuma viedokli. <a target="_blank" rel="noopener noreferrer nofollow" href="https://www.boardeffect.com/blog/roberts-rules-of-order-cheat-sheet/">https://www.boardeffect.com/blog/roberts-rules-of-order-cheat-sheet/</a> Dalībnieks iesniedz priekšlikumu rīcībai vai lēmumam, sakot: “Es ierosinu…”. Citam dalībniekam tas jāatbalsta, sakot: “Es atbalstu priekšlikumu.” Kad priekšlikums ir atbalstīts, grupa par to balso. Tas tiek pieņemts ar balsu vairākumu vai kvorumu atkarībā no statūtiem.</p>'
+      description: "<p><strong>Formulē pieņemamo rezolūciju</strong></p><p></p><p><strong>Izklāsti kontekstu un pamatinformāciju</strong></p><p></p><p><strong>Aicini dalībniekus uzdot jautājumus, rakstīt komentārus un pievienot informāciju kopīgas izpratnes veidošanai</strong></p><p></p>"
+      resolution: Rezolūcija
+    decision_by_consensus:
+      title_placeholder: Mūsu organizācijas statūtu pārskatīšana
+      process_name: Lēmums ar konsensu
+      process_subtitle: Panāc kopīgu vienošanos ar visiem iesaistītajiem.
+      process_introduction: '<p>Veido konsensu kopīgam lēmumam, lai panāktu vienošanos, kas apmierina visu dalībnieku vajadzības un kliedē bažas.</p><p>Tipiskās lomas:</p><ul><li><p>Iecel moderatoru.&nbsp; (Valdes sēdēs tas parasti ir priekšsēdētājs.)</p></li><li><p>Dalībnieku kvorums vai kvalificēts vairākums, kā noteikts organizācijas statūtos.</p></li></ul><p>Parastie procesa soļi:</p><p>1. solis. Izveido atvērtu telpu diskusijai par jautājumu vai ierosināto lēmumu.</p><p>2. solis. Pārbaudi konsensu un noskaidro iebildumus ar noskaņojuma pārbaudes priekšlikumu.&nbsp;</p><p>3. solis. Precizē neskaidros punktus, aicini ieteikt konstruktīvus uzlabojumus un papildini priekšlikumu.</p><p>4. solis. Pārbaudi vienošanos un atlikušos iebildumus ar konsensa priekšlikumu.</p><p>5. solis. Fiksē lēmumu ar secinājumu un organizācijas oficiālajā protokolā.</p><p><a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/making_decisions/consensus_process">Uzzini vairāk: Konsensa process.</a></p>'
+      description: <h3 id="what-is-the-decision-you-need-to-make">Kāds lēmums ir jāpieņem?</h3><p></p><h3 id="why-is-this-important-and-what-impact-does-it-have">Kāpēc tas ir svarīgi un kāda tam būs ietekme?</h3><p></p><h3 id="what-information-do-people-need-for-context">Kāda informācija cilvēkiem ir nepieciešama kontekstam?</h3><p></p><h3 id="who-is-the-facilitator">Kurš ir moderators?</h3><p></p><h3 id="what-conditions-need-to-be-met-for-a-decision">Kādiem nosacījumiem jāizpildās, lai pieņemtu lēmumu?</h3><h3 id=""></h3>
+      consensus: Konsenss
+    share_links_and_info:
+      title_placeholder: Dalīties ar saitēm un informāciju
+      process_name: Dalīties ar saitēm un informāciju
+      process_subtitle: Publicē informāciju, saites un pārskatus komentāriem un diskusijai.
+      process_introduction: "<p>Izmanto pavedienu kā ziņojumu dēli savai grupai, lai publicētu informāciju, jaunumus un idejas, ar kurām vēlaties dalīties.</p><p>Aicini izmantot formatēšanas rīkus <strong>Ievietot saiti</strong> un <strong>Iegult video</strong>, lai grupa varētu piekļūt informācijai tieši Loomio. Izmanto <strong>Virsrakstu</strong> komentāros, lai piespraustu komentāru pavediena laika skalā un to būtu viegli atrast.</p><p><strong>Piespraud</strong> pavedienu, lai tas vienmēr būtu augšpusē, un mudini izmantot <strong>Reakcijas</strong>, lai parādītu, ka esi redzējis ziņu.</p><p>Šī pavediena noklusējuma skats ir <strong>Jaunākie</strong>, tāpēc jaunākie komentāri ir pavediena augšpusē.</p>"
+      description: <p>Izmanto šo pavedienu, lai publicētu informāciju, paziņojumus un lietas, ar kurām vēlies dalīties — vieta, kur redzēt, kas notiek, un iesaistīties.</p><p data-text-align="start">Dalies ar pasākumiem, pārskatiem, podkāstiem un citu interesantu informāciju tiešsaistē.</p><p data-text-align="start">Izmanto formatēšanas rīkus <strong>Ievietot saiti</strong> un <strong>Iegult video</strong>, lai palīdzētu cilvēkiem piekļūt informācijai tieši Loomio.</p>
+      information: Informācija
+    prepare_for_a_meeting:
+      title_placeholder: Gatavošanās mūsu nākamajai sapulcei
+      process_name: Sagatavoties sapulcei
+      process_subtitle: Izveido darba kārtību, publicē sēdes materiālus un sakārto administratīvos jautājumus, lai visi būtu informēti, kontekstā un sagatavojušies.
+      description: <p><strong>Sapulces mērķis</strong></p><p></p><p data-text-align="start"><strong>Darba kārtības uzmetums</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Uzdevumi no iepriekšējās sapulces</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Kā dalībniekiem sagatavoties sapulcei?</strong></p><p data-text-align="start"></p><p data-text-align="start"><strong>Sapulces dokumentu saraksts</strong></p><p data-text-align="start"></p>
+      process_introduction: <p>Plāno efektīvu sanāksmi, iesaistot cilvēkus jau no sākuma, vienojoties par svarīgākajām tēmām un labāk izmantojot kopīgo laiku.</p> <p>Izmanto pavedienu kā sanāksmes vietu, lai noteiktu tās fokusu, izveidotu darba kārtību, atrastu piemērotu datumu, pievienotu galvenos dokumentus un pārskatus, sāktu diskusiju par darba kārtības jautājumiem un apkopotu uzdevumus un protokolu.</p><p>Tas palīdz visiem sagatavoties sanāksmei, iepazīstoties ar materiāliem un pārdomājot apspriežamās tēmas un pieņemamos lēmumus. Tā dalībnieki ierodas sanāksmē informēti un gatavi darbam.</p> <p>Lasi vairāk par <a target="_blank" rel="noopener noreferrer nofollow" href="/docs/en/guides/board_processes/meeting"><u>sagatavošanos sanāksmei</u></a> Loomio labas pārvaldības ceļvedī.</p>
+      meeting: Sanāksme
+    build_a_policy:
+      title_placeholder: Personāla atlases politikas pārskatīšana
+      process_name: Izstrādāt politiku
+      process_subtitle: Sadarbojies ar komandu, lai izstrādātu un saskaņotu politikas vai kārtības dokumentu.
+      process_introduction: "<p><span>Pavediens ir vieta diskusijai par politiku, kur varat vienoties par prasībām un principiem un publicēt dokumenta melnrakstus komentāriem.</span></p><p><span>Izmanto veidni, lai izstrādātu politiku nelielā grupā vai padarītu procesu caurskatāmu visai organizācijai, aicinot komentēt katru nākamo dokumenta versiju.</span></p><p><span>Izmanto noskaņojuma pārbaudes priekšlikumu, lai paziņotu grupas dalībniekiem, ka melnraksts ir gatavs pārskatīšanai, un aicinātu izlasīt dokumentu un atbildēt ar komentāriem vai jautājumiem.</span></p><p><span>Kad gala melnraksts ir gatavs, izvirzi piekrišanas vai konsensa priekšlikumu dokumenta apstiprināšanai.</span></p>"
+      description: "<p><strong><span>Kāda politika vai dokuments tev jāizstrādā?</span></strong></p><p></p><p><strong><span>Kāpēc tas ir svarīgi?</span></strong></p><p></p><p><strong><span>Ko tu lūdz cilvēkiem darīt?</span></strong></p><p></p>"
+      policy: Politika
+    elect_a_governance_position:
+      title_placeholder: Padomes nominācija un vēlēšanas
+      process_name: Ievēlēt pārvaldības amatā
+      process_subtitle: Izvirzi un ievēli kādu pārvaldības amatā padomē, komitejā vai valdē.
+      process_introduction: "<p>Iepazīstini ar pārvaldības amatu un tā kritērijiem, lai palīdzētu dalībniekiem izvērtēt kandidātus.</p><p>Izsludini nominācijas ar pieteikšanās aptauju. Aicini izvirzītājus pievienot kandidāta fotoattēlu, īsu biogrāfiju un atsauksmes. Ieguldi kandidāta video uzrunu, lai dalībnieki varētu viņu redzēt un dzirdēt tieši.</p><p>Kad esi gatavs ievēlēt kandidātu, izmanto piekrišanas priekšlikumu.</p><p>Ja uz amatu ir vairāki kandidāti, izmanto sarindošanas priekšlikumu, kurā balsotāji var sakārtot kandidātus prioritātes secībā.</p>"
+      description: '<h3 id="what-position-do-you-need-to-fill">Kāds amats jāaizpilda?</h3><p></p><h3 id="why-is-this-important">Kāpēc tas ir svarīgi?</h3><p></p><h3 id="what-qualifications-skills-and-experiences-make-a-good-cand">Kāda kvalifikācija, prasmes un pieredze raksturo labu kandidātu?</h3><p></p><h3 id="what-is-the-election-process">Kāds ir vēlēšanu process?</h3><p>1. posms: Nominācijas — aicinām izvirzīt piemērotus kandidātus.</p><p>2. posms: Kandidātu iepazīstināšana — pievieno katra kandidāta fotoattēlu, īsu biogrāfiju un atsauksmi.</p><p>3. posms: Vēlēšanas — balso, lai ieceltu kandidātu amatā.</p>'
+      election: Vēlēšanas
+    funding_decision:
+      title_placeholder: Finansējuma pieteikums robotikas izbraukuma pasākumam
+      process_name: Lēmums par finansējumu
+      process_subtitle: Izskati granta, aizdevuma vai investīciju pieteikumu un pieņem lēmumu par finansējumu.
+      process_introduction: "<p>Iepazīstini ar finansējuma pieteikumu, pievieno dokumentus un citus pamatojošos materiālus.</p><p>Apkopot pieteikumu pavediena kontekstā.</p><p>Uzaicini pilnvarotās personas pārskatīt pieteikumu un uzdot jautājumus. Atvēli pietiekami daudz laika diskusijai.</p><p>Izvirzi konsensa priekšlikumu finansējuma apstiprināšanai.</p><p>Ja kāds nepiekrīt, palūdz pamatojumu — piemēram, var būt nepieciešama papildu informācija. Aicini šo cilvēku mainīt savu balsi, kad jautājums ir atrisināts.</p><p>Kad ir skaidrs lēmums par finansējuma pieteikumu, norādi secinājumu, lai lēmumu fiksētu.</p>"
+      description: <h3 id="introduce-and-summarize-the-funding-application">Iepazīstini ar finansējuma pieteikumu un apkopo to</h3><p></p><h3 id="how-does-this-application-fit-with-funding-criteria">Kā šis pieteikums atbilst finansējuma kritērijiem?</h3><p></p><h3 id="who-is-authorized-to-approve-this-funding-decision">Kas ir pilnvarots apstiprināt šo lēmumu par finansējumu?</h3><p></p><h3 id="invite-questions-from-decision-makers-to-process-the-applica">Aicini lēmumu pieņēmējus uzdot jautājumus pieteikuma izskatīšanai</h3><p></p>
+      funding: Finansējums
+    approve_a_document:
+      title_placeholder: Zīmola stratēģijas izstrāde
+      process_name: Apstiprināt dokumentu
+      process_subtitle: Iepazīstini ar svarīgu dokumentu, politiku vai vienošanos, apspried un pilnveido to.
+      process_introduction: "<p>Iepazīstini ar dokumentu un sniedz nepieciešamo priekšvēsturi. Norādi dokumenta mērķi, lai palīdzētu saglabāt fokusu.</p><p>Aicini cilvēkus dalīties ar informāciju un zināšanām, un izmanto tās dokumenta veidošanai. Novērtē un ņem vērā saņemtās atsauksmes un ieguldījumu.</p><p>Apvieno ieteikumus pirmajā dokumenta melnrakstā un nākamajās versijās, līdz tas ir gatavs apstiprināšanai.</p><p>Izmanto noskaņojuma pārbaudes aptauju, lai noskaidrotu viedokļus un precizētu neskaidrības melnrakstā.</p><p>Kad atsauksmes ir izvērtētas un iekļautas dokumentā, pārej pie apstiprināšanas vai vienošanās ar piekrišanas vai konsensa priekšlikumu.</p><p>Pavediens kļūst par skaidru dokumenta izstrādes gaitas un pieņemto lēmumu pierakstu.</p>"
+      description: <h3 id="what-is-the-purpose-of-the-document">Kāds ir šī dokumenta mērķis?</h3><p></p><h3 id="why-is-this-important">Kāpēc tas ir svarīgi?</h3><p></p><h3 id="what-are-you-asking-people-to-do">Ko tu lūdz cilvēkiem darīt?</h3><p></p>
+      document: Dokuments
+  explore:
+    header: Izpēti publiskās grupas
+  activerecord:
+    errors:
+      messages:
+        blank: nevar būt tukšs
+        invalid: nav derīga vērtība
+  unauthorized:
+    manage:
+      all: Nav atļaujas veikt %{action} ar %{subject}.
+    add_guests:
+      all: Lai pievienotu viesus, tev jāuzlabo Loomio abonements. Vari arī uzaicināt viņus kļūt par grupas dalībniekiem.
+  errors:
+    attachments_admin_only: Tikai pavediena administratori un grupas administratori var pievienot pielikumus šim pavedienam
+    item_you_are_replying_to_deleted: Vienums, uz kuru atbildi, ir dzēsts
+    invitation_rate_limit_reached_contact_support: Sasniegts ielūgumu limits. Sazinies ar atbalstu.
+    subscription_thread_limit_reached: Šī organizācija ir sasniegusi pavedienu limitu. Lūdzu, uzlabo abonementu, lai turpinātu lietot Loomio.
+    new_account_trial_group_limit: Jauniem kontiem atļauta tikai viena grupa. Sazinies ar atbalstu, ja tev vajag vairāk.
+    clear_cache: Konstatēta ielādes problēma. Turi nospiestu Shift un pārlādē lapu vai iztīri pārlūka kešatmiņu.
+    direct_thread_anonymous_poll: Pavedienu, kurā ir anonīma aptauja, nevar pārvērst par tiešo pavedienu
+    '400':
+      title: Nederīgs pieprasījums
+      body: Atvaino, nevarējām saprast šo pieprasījumu
+    '401':
+      title: Nav autorizēts
+      body: Tev nav atļaujas piekļūt šai lapai. Iespējams, jāpierakstās.
+    '403':
+      title: Piekļuve liegta
+      body: Tev nav atļaujas piekļūt šai lapai. Iespējams, jāpierakstās.
+    '404':
+      title: Nav atrasts
+      body: Pieprasītais vienums netika atrasts. Tas var notikt, ja diskusija vai aptauja ir izdzēsta.
+    '410':
+      title: Vairs nepastāv
+      body: Šī lapa vairs nepastāv
+    '417':
+      title: Nesaderīga pārlūkprogramma
+      body: Lūdzu, <a href="https://browser-update.org/update.html?force_outdated=true">atjaunini pārlūkprogrammu</a>, lai lietotu Loomio
+    '422':
+      title: Neapstrādājams pieprasījums
+      body: Pieprasītās izmaiņas tika noraidītas. Iespējams, mēģināji mainīt ko tādu, kam tev nav piekļuves.
+    '429':
+      title: Pārāk daudz pieprasījumu
+      body: Atvaino, šai darbībai pārsniegts maksimālais atļauto pieprasījumu skaits minūtē. Lūdzu, nedaudz uzgaidi un mēģini vēlreiz.
+    '500':
+      title: Iekšēja servera kļūda
+      body: Atvaino, kaut kas nogāja greizi. Mēs esam saņēmuši paziņojumu par šo problēmu un drīz to izskatīsim.
+    noscript: Lai Loomio darbotos, nepieciešams JavaScript. Lūdzu, ieslēdz JavaScript pārlūkprogrammā, lai turpinātu
+    return_home: Uz sākumu
+    not_found: 404 fails nav atrasts.
+    messages:
+      email: nav derīga e-pasta adrese
+      spoofed_media_type: Šī faila saturs neatbilst tā nosaukumam
+      pwned_password: Šī parole iepriekš ir parādījusies datu noplūdē, tāpēc to nedrīkst izmantot
+  group:
+    error:
+      handle_must_begin_with_parent_handle: Jāsākas ar %{parent_handle}-
+      handle_must_be_url_friendly: Izmanto tikai mazos burtus (a-z), ciparus (0-9) un defises (-)
+      no_public_trials: Lūdzu, pārej no izmēģinājuma plāna, lai mainītu grupas privātuma iestatījumu
+    stats:
+      group_stats: Grupas statistika
+      org_stats: Organizācijas statistika (ieskaitot apakšgrupas)
+      visits: Apmeklējumi
+      members: Dalībnieki
+      subgroups: Apakšgrupas
+      threads: Pavedieni
+      polls: Aptaujas
+      votes: Balsis
+      comments: Komentāri
+      general: Vispārīgi
+      poll_types:
+        proposal: Priekšlikums
+        count: Skaitīšana
+        choose: Izvēle
+        allocate: Sadale
+        score: Vērtējums
+        rank: Sarindošana
+        time: Laika aptauja
+  user:
+    deleted_user: Dzēsts lietotājs
+    placeholder_name: Uzaicināts lietotājs (%{hostname})
+    error:
+      sign_in_required_html: |
+        Lai turpinātu, tev jāpierakstās.
+        Lūdzu, <a href="/dashboard" target="_blank">pieraksties</a> un pēc tam pārlādē šo lapu.
+      bad_login: Atvaino, šī parole nesakrīt ar mūsu saglabāto
+      username_must_be_alphanumeric: Lietotājvārdā drīkst būt tikai mazie burti un cipari
+      username_must_use_valid_characters: Lietotājvārdā drīkst būt tikai mazie burti, cipari, pasvītras un defises vārda iekšienē
+  poll:
+    error:
+      cannot_add_options: Šai aptaujai nevar pievienot variantus
+      cannot_remove_options: No šīs aptaujas nevar noņemt variantus
+      must_have_options: Jābūt vismaz vienam aptaujas variantam
+      must_be_in_the_future: Jābūt nākotnē
+      templates_cannot_close: Veidnes nevar slēgt
+      opening_at_before_closing_at: Sākuma datumam jābūt pirms beigu datuma
+      poll_options_dont_match: Kļūda Loomio neļāva saglabāt tavu balsi. Mēs strādājam pie tās novēršanas. Lūdzu, pārlādē lapu un mēģini vēlreiz.
+    export:
+      title: Nosaukums
+      author: Autors
+      email: E-pasts
+      user_id: Lietotāja ID
+      created_at: Izveidots
+      closing_at: Beigu datums
+      closed_at: Slēgts
+      is_latest: Ir jaunākais
+      engagement: Iesaiste
+      stances: Balsis
+      participants: Dalībnieki
+      details: Detaļas
+      group_name: Grupas nosaukums
+      discussion_title: Pavediena nosaukums
+      outcome_author: Secinājuma autors
+      outcome_created_at: Secinājuma izveides laiks
+      outcome_statement: Secinājuma teksts
+      poll_url: Aptaujas URL
+      reason: Pamatojums
+      participant: Dalībnieks
+      also_available: Pieejams arī
+      total: Kopā
+    waiting_for_votes_from: Gaida balsis no
+  stance:
+    error:
+      too_short: Lūdzu, veic izvēli
+  invitation:
+    invitation_cancelled: Atvaino, grupas administrators ir atsaucis šo ielūgumu. Lūdzu, pieprasi citu ielūgumu savai grupai.
+    invitation_already_used: Šis ielūgums jau ir izmantots. Pieraksties Loomio tieši, lai turpinātu uz savu grupu.
+  subscriptions:
+    active: Aktīvs
+    inactive: Neaktīvs
+  base_mailer:
+    via_loomio: "%{name} (caur %{site_name})"
+  event_mailer:
+    notification_reason:
+      group_subscribed: Tu saņēmi šo, jo abonē visas aktivitātes grupā.
+      discussion_subscribed: Tu saņēmi šo, jo abonē šo diskusiju.
+      thread_subscribed: Tu saņēmi šo, jo abonē šo pavedienu.
+      poll_subscribed: Tu saņēmi šo, jo abonē šo aptauju.
+      group_mentioned: Tu saņēmi šo, jo grupa tika @pieminēta.
+      user_mentioned: Tu saņēmi šo, jo tu tiki @pieminēts.
+      notified: Tu saņēmi šo, jo autors tev nosūtīja paziņojumu.
+    received_email:
+      explaination_html: |
+        <p>Tu saņem šo e-pastu, jo esi Loomio grupas administrators: %{group}.</p>
+        <p>Grupa ir saņēmusi e-pastu no neatpazītas e-pasta adreses.</p>
+        <p>Ja ziņa ir no grupas dalībnieka, pārskati e-pastu un izvēlies dalībnieku.</p>
+        <p>Ja ziņa ir nevēlama, vari bloķēt turpmākus e-pastus no šīs adreses.</p>
+  user_mailer:
+    group_export_ready:
+      subject: Grupas %{group_name} datu eksports
+      body_html: Lejupielādē grupas datus <a href="%{url}">šeit</a>. Ņem vērā, ka šīs saites derīguma termiņš beigsies pēc nedēļas.
+    redacted:
+      subject: Tavs %{site_name} lietotāja konts ir dzēsts
+      body_html: |
+        <p>Tavs %{site_name} lietotāja konts ir dzēsts.</p>
+        <p>Visi personu identificējošie dati ir noņemti.</p>
+        <p>Ja tu to nepieprasīji, sazinies ar %{support_email}</p>
+    accounts_merged:
+      subject: Tavi %{site_name} lietotāja konti ir apvienoti.
+      body_html: |
+        Sveiki, %{name},
+        Tavi divi Loomio konti ir apvienoti vienā kontā.
+        Lai turpmāk piekļūtu Loomio, pierakstoties izmanto <strong>%{email}</strong>.
+    merge_verification:
+      subject: Apstiprini savu %{site_name} e-pasta adresi apvienošanai
+      body_html: |
+        <p>Sveiki, %{name},</p>
+        <p>Ir saņemts pieprasījums apvienot tavu lietotāja kontu ar adresi <strong>%{source_email}</strong> ar kontu, kas pieder šai adresei: <strong>%{target_email}</strong>.</p>
+        <p>Kad šis process būs pabeigts, vairs nevarēsi pierakstīties ar <strong>%{source_email}</strong>, bet tikai ar <strong>%{target_email}</strong>.</p>
+        <p>Lūdzu, apstiprini, ka vēlies to darīt.</p>
+      verify: Apstiprināt e-pastu un turpināt
+      confirm_page:
+        confirm: Apstiprināt apvienošanu
+        body_html: |
+          <p>Lūdzu, apstiprini, ka vēlies apvienot kontu ar adresi <strong>%{source_email}</strong> kontā ar adresi <strong>%{target_email}</strong>.</p>
+          <p>Tavs konts ar adresi <strong>%{source_email}</strong> tiks dzēsts, un turpmāk varēsi pierakstīties tikai ar <strong>%{target_email}</strong>.</p>
+          <p>Šīs izmaiņas nav atgriezeniskas.</p>
+        merge: Apvienot kontus
+      complete_page:
+        title: Apvienošana izdevās!
+        body_html: |
+          <p>Tavu lietotāja kontu apvienošana izdevās. Drīz saņemsi apstiprinājuma e-pastu uz <strong>%{target_email}</strong>.</p>
+          <p>Ja tev ir vēl kādi jautājumi, <a href="/contact" target="_blank">sazinies ar mums</a>.</p>
+  merge_users:
+    not_target_user: Lai apstiprinātu apvienošanu, tev jābūt pierakstītam mērķa kontā.
+  email:
+    content_was_translated_html: Šis saturs tika tulkots no %{source_locale}. <a href="%{profile_url}">Skatīt iestatījumus<a>
+    common:
+      or_enter_code: Vai ievadi zemāk redzamo kodu
+      resend: Tas būs derīgs 24 stundas un izmantojams tikai vienreiz
+    login:
+      subject: Pierakstīties %{site_name}
+      intro: Šī ir tava saite pierakstīšanai %{site_name}
+      intro_code: Šis ir tavs kods pierakstīšanai %{site_name}
+      login: Pierakstīties kā %{name}
+    reactivate:
+      subject: Atkārtoti aktivizē savu %{site_name} kontu
+      intro: Sveiki, %{name}, šeit ir saite tava %{site_name} konta atkārtotai aktivizēšanai
+      login: Aktivizēt %{name}
+    contact_request:
+      subject: "%{name} vēlas sazināties ar tevi vietnē %{site_name}!"
+      intro: "%{name} (%{email}) nosūtīja tev saziņas pieprasījumu."
+      footer: Tu vari tieši atbildēt %{name}, atbildot uz šo e-pastu.
+    reset_password:
+      greeting: |
+        Sveiki, %{name}
+        Šeit ir saite, ar kuru vari atiestatīt sava Loomio konta paroli:
+      link_text: Atiestatīt paroli
+      signoff: |
+        Tu saņēmi šo e-pastu, jo tava e-pasta adrese tika ievadīta vietnes %{hostname} veidlapā "Aizmirsu paroli".
+        Tava parole netiks mainīta, kamēr neatvērsi augstāk esošo saiti un neaizpildīsi veidlapu.
+        Ja problēmas ar pieslēgšanos turpinās, atbildi uz šo e-pastu, lai sazinātos ar atbalstu.
+    by_who: 'autors: %{person}'
+    reply_to_this_discussion: Atbildēt uz šo diskusiju
+    loomio_app_description: Vieta, kur organizācijas var pieņemt lēmumus kopā.
+    view_group: Skatīt grupu
+    to_join_group:
+      subject: "%{member} uzaicināja tevi pievienoties grupai %{group_name} vietnē %{site_name}"
+      invitation_text: "%{member} uzaicināja tevi pievienoties savai grupai %{group_name}."
+      invitation_text_html: uzaicināja tevi pievienoties savai grupai
+      link_help: 'Noklikšķini uz saites zemāk, lai pieņemtu ielūgumu:'
+      accept_invitation: Pieņemt ielūgumu
+      stop_emails: Pārtraukt saņemt e-pastus no %{site_name}
+      accepting_is_important: Ir svarīgi pieņemt ielūgumu, lai nepalaistu garām paziņojumus par lēmumiem, kas skar tevi.
+    resend_to_join_group:
+      subject: "%{member} gaida, kad pievienosies grupai %{group_name} vietnē %{site_name}"
+    user_added_to_group:
+      subject: "%{who} pievienoja tevi grupai %{which_group} vietnē %{site_name}"
+      content: "%{who} pievienoja tevi grupai %{which_group}."
+      content_html: "<strong>%{who}</strong> pievienoja tevi grupai <strong>%{which_group}</strong>."
+      link_help: 'Noklikšķini uz saites zemāk, lai atvērtu grupu:'
+    unsubscribe: 'Atteikties vai mainīt e-pasta iestatījumus:'
+    unsubscribe_html: "<a href='%{link_path}'>%{link_text}</a>, lai atteiktos vai mainītu e-pasta iestatījumus."
+    catch_up:
+      daily_subject: Vakar vietnē %{site_name}
+      weekly_subject: Pagājušajā nedēļā vietnē %{site_name}
+      other_subject: Nesen vietnē %{site_name}
+      catch_up_heading: Tavs %{site_name} kopsavilkums
+      do_not_reply: Lūdzu, neatbildi uz šo e-pastu.
+      mark_as_read: Atzīmēt kā lasītu
+      thanks_for_reading: Paldies, ka lasīji, lai jauka diena!
+      marked_as_read_success: Viss no šī e-pasta ir atzīmēts kā lasīts
+      click_here: Noklikšķini šeit
+      subject:
+        votes_to_cast:
+          one: Tev ir 1 balss, ko nodot
+          other: Tev ir %{count} balsis, ko nodot
+        people_mentioned:
+          one: 1 persona tevi pieminēja
+          other: "%{count} personas tevi pieminēja"
+        polls_closing_soon:
+          one: 1 aptauja drīz tiks slēgta
+          other: "%{count} aptaujas drīz tiks slēgtas"
+        separator: " · "
+      unread_topics: Nelasītās tēmas
+      unread_threads: Nelasītie pavedieni
+      mark_catch_up_as_read: Atzīmēt kopsavilkumu kā lasītu
+    digest:
+      daily_subject: Vakar vietnē %{site_name}
+      weekly_subject: Pagājušajā nedēļā vietnē %{site_name}
+      other_subject: Nesen vietnē %{site_name}
+      do_not_reply: Lūdzu, neatbildi uz šo e-pastu.
+      thanks_for_reading: Paldies par lasīšanu, jauku dienu!
+      marked_as_read_success: Viss no šī e-pasta ir atzīmēts kā izlasīts
+      click_here: Spied šeit
+      subject:
+        votes_to_cast:
+          one: Tev jānodod 1 balss
+          other: Tev jānodod %{count} balsis
+        people_mentioned:
+          one: 1 cilvēks tevi pieminēja
+          other: "%{count} cilvēki tevi pieminēja"
+        polls_closing_soon:
+          one: Drīz tiks slēgta 1 aptauja
+          other: Drīz tiks slēgtas %{count} aptaujas
+        separator: " · "
+      unread_topics: Nelasītās tēmas
+      mark_as_read: Atzīmēt kopsavilkumu kā izlasītu
+    group_membership_approved:
+      intro: Tavs pieprasījums piekļūt grupai %{group_name} ir apstiprināts.
+      intro_html: Tavs pieprasījums piekļūt grupai <strong>%{group_name}</strong> ir apstiprināts.
+      link_help: 'Spied uz tālāk redzamās saites, lai pievienotos grupai %{group_name} un sāktu darbu:'
+      subject: Tavs pieprasījums pievienoties grupai %{group_name} ir apstiprināts
+      join_group: Pievienoties grupai
+    membership_request:
+      intro_html: pieprasīja piekļuvi vienai no tavām grupām.
+      subject: "%{who} pieprasīja pievienoties grupai %{which_group}"
+      view_group: Šeit vari apstiprināt vai noraidīt pieprasījumu
+      button_text: Skatīt pieprasījumu
+    membership_request_declined:
+      button_text: Pieteikties vēlreiz
+  announcement_count_emails: "%{count} e-pasti"
+  email_actions:
+    unfollowed_discussion: Tu izslēdzi e-pastus šim pavedienam.
+    catch_up_all_groups: Kopsavilkuma e-pasti (visas grupas)
+    catch_up_link: Kopsavilkuma e-pasta iestatījumi
+    catch_up_title: Kopsavilkuma e-pasta iestatījumi
+    catch_up_description: Izvēlies, cik bieži saņemt aktivitāšu kopsavilkumu savās grupās
+    catch_up_schedule: Sūtīt kopsavilkuma e-pastu
+    catch_up_saved: Kopsavilkuma e-pasta iestatījumi atjaunināti
+    catch_up_days:
+      never: Nekad
+      every_day: Katru dienu
+      every_second_day: Katru otro dienu
+      monday: Pirmdiena
+      tuesday: Otrdiena
+      wednesday: Trešdiena
+      thursday: Ceturtdiena
+      friday: Piektdiena
+      saturday: Sestdiena
+      sunday: Svētdiena
+  discussion_mailer:
+    reply_or_view_online_html: Atbildi uz šo e-pastu vai <a href='%{url}'>skati to vietnē %{hostname}</a>.
+    turn_off_notifications_html: "<a href='%{url}'>Izslēgt e-pastus</a> par šo diskusiju."
+    change_email_preferences_html: Maini savus <a href='%{email_preferences_url}'>e-pasta iestatījumus</a>.
+    unsubscribe_from_discussion_announced_html: "<a href='%{url}'>Atteikties</a> no turpmākiem paziņojumiem šajā pavedienā."
+    unsubscribe_from_new_comment_html: "<a href='%{url}'>Atteikties</a> no komentāriem šajā pavedienā."
+    unsubscribe_from_user_mentioned_html: Tu saņēmi šo e-pastu, jo tevi @pieminēja.
+    discussion_edited:
+      inline: "%{actor} rediģēja pavediena kontekstu"
+    discussion_closed:
+      inline: "%{actor} slēdza pavedienu"
+  footer:
+    about: Par mums
+    blog: Blogs
+    contact: Kontakti
+    help: Palīdzība
+    privacy: Privātums
+    pricing: Cenas
+    public_groups: Publiskās grupas
+    terms: Noteikumi
+    independent_install_html: 'Vietnē %{hostname} darbojas neatkarīga Loomio kopija: <a href="http://github.com/loomio/loomio">uzzini vairāk</a>.'
+  password_reset:
+    change_your_password: Maini savu paroli
+    change_my_password: Mainīt paroli
+    confirm_new_password: Apstiprini paroli
+    new_password: Jaunā parole
+    email_guidelines_html: |
+      <p>Ievadi savu e-pasta adresi, un mēs tev nosūtīsim paroles atiestatīšanas saiti.</p>
+      <p>Ja parasti pieslēdzies ar Facebook vai Google, ievadi ar to kontu saistīto e-pasta adresi.</p>
+    reset_email_timeframe: E-pasta saņemšana var ilgt līdz 5 minūtēm. Ja tas neparādās, pārbaudi surogātpasta mapi.
+    length_restriction: Parolei jābūt vismaz 8 rakstzīmes garai.
+    forbidden_passwords: Tava konta drošībai ir aizliegtas bieži izmantotas paroles, piemēram, “password”.
+  task_mailer:
+    task_due_reminder:
+      subject: 'Atgādinājums par uzdevumu: %{name}'
+      greeting: 'Sveiki, %{name}, šī uzdevuma termiņš ir %{due}:'
+      view_task: Skatīt vietnē %{site_name}
+      update_or_comment: Ja šis uzdevums jau ir paveikts, lūdzu, atzīmē to. Ja tas nav pabeigts, lūdzu, padalies ar progresu.
+      due_today: šodien
+      due_in_count_days: pēc %{count} dienām
+  group_mailer:
+    resend: 'ATGĀDINĀJUMS: %{member} gaida, kad pievienosies grupai %{group_name}'
+    destroy_warning:
+      subject: Tava Loomio grupa ir ieplānota dzēšanai.
+      body: |
+        %{deletor} ieplānoja dzēst tavu Loomio grupu "%{group}".
+        Ja nevēlies, lai tava grupa tiktu dzēsta, lūdzu, atbildi uz šo e-pastu.
+        Ja tiešām vēlies dzēst grupu, tev nekas nav jādara.
+        Paldies.
+    destroy_warning_with_usage:
+      subject: Tava Loomio grupa ir ieplānota dzēšanai
+      requested: '%{requestor} ieplānoja dzēst tavu Loomio grupu "%{group}".'
+      trial_expired_warning: Tavas Loomio grupas "%{group}" izmēģinājuma periods beidzās pirms %{expired_days} dienām.
+      trial_catch_up_warning: Grupai “%{group}” pirms kāda laika tika izveidots Loomio izmēģinājuma periods. Mēs tīrām vecos izmēģinājuma datus un esam atzīmējuši šo grupu dzēšanai.
+      subscription_canceled: Grupas “%{group}” abonements tika atcelts. Mēs esam atzīmējuši grupu dzēšanai, un tā pašlaik nav pieejama.
+      restore_or_export_before_deletion: Nekavējoties atbildi uz šo e-pastu, ja vēlies, lai atjaunojam piekļuvi vai eksportējam tavas grupas datu kopiju. Tava grupa tiks neatgriezeniski dzēsta pēc %{days} dienām.
+      unavailable_subject: Tava Loomio grupa nav pieejama
+      requested_unavailable: "%{requestor} padarīja tavu Loomio grupu “%{group}” nepieejamu."
+      trial_expired_unavailable: Grupas “%{group}” Loomio izmēģinājuma periods beidzās pirms %{expired_days} dienām. Grupa nav pieejama.
+      trial_catch_up_unavailable: Grupai “%{group}” pirms kāda laika tika izveidots Loomio izmēģinājuma periods. Mēs tīrām vecos izmēģinājumus, un grupa tagad nav pieejama.
+      subscription_canceled_unavailable: Grupas “%{group}” abonements tika atcelts. Grupa nav pieejama.
+      restore_or_export: Tavas grupas dati netiek automātiski neatgriezeniski dzēsti. Atbildi uz šo e-pastu, ja vēlies, lai atjaunojam piekļuvi vai eksportējam tavas grupas datu kopiju.
+      trial_expired_process: Tava grupa nav pieejama, kamēr tā ir atzīmēta dzēšanai. Ja joprojām vēlies vietu, kur tavai grupai diskutēt un pieņemt lēmumus, vēl nav par vēlu atsākt. Nekavējoties atbildi uz šo e-pastu, ja vēlies pieprasīt izmēģinājuma pagarinājumu, pāriet uz maksas abonementu vai tev nepieciešams vairāk laika datu eksportēšanai. Tava grupa tiks neatgriezeniski dzēsta pēc %{grace_days} dienām.
+      usage_heading: 'Grupas datu kopsavilkums:'
+      subgroups: Apakšgrupas
+      members: Pašreizējie dalībnieki
+      discussions: Diskusijas
+      polls: Aptaujas
+      comments: Komentāri
+      export_link: Uzzini par grupas datu eksportēšanu
+      group_key: 'Grupas atslēga: %{key}'
+    trial_expired:
+      subject: Tava Loomio grupa tiks dzēsta neaktivitātes dēļ.
+      body: |
+        Tava Loomio grupa "%{group}" ir bijusi neaktīva un tiks dzēsta pēc 2 nedēļām.
+        Ja nevēlies, lai tava grupa tiktu dzēsta, lūdzu, atbildi uz šo e-pastu.
+  forward_mailer:
+    bounce:
+      subject: Tava ziņa uz Loomio netika piegādāta
+      reason: Tas notika tāpēc, ka tavs e-pasta klients adresēja ziņu uz adresi “No”, nevis norādīto adresi “Atbildēt uz”.
+      recommendation: Lūdzu, atver Loomio savā pārlūkprogrammā un publicē savu ziņu tieši tur.
+    comment_rejected:
+      subject: Tava atbilde netika publicēta
+      recommendation: Lai izvairītos no turpmākām problēmām, atver pavedienu un ievadi savu ziņu tieši tur
+      open_thread: Atvērt pavedienu
+  poll_mailer:
+    common:
+      why_send_this: Tu saņem šo e-pastu, jo %{reason}
+      view_on_loomio: Skatīt vietnē %{site_name}
+      create_outcome: Dalīties ar secinājumu
+      your_response: 'Tu nobalsoji:'
+      you_voted: Tu nobalsoji!
+      not_invited: Nav uzaicināts
+      please_respond: Lūdzu, atbildi
+      time_zone: "(Laiks norādīts %{zone} laika joslā)"
+      vote_now: Balsot tagad
+      you_have_until: Tu vari piedalīties līdz %{when}.
+      voting_opens_and_closes: Balsošana sākas %{opens} un beidzas %{closes}. (%{days} dienas)
+      voting_closes: Balsošana beidzas %{when}.
+      voting_opened_and_closed: Balsošana sākās %{opens} un beidzās %{closes}. (%{days} dienas)
+  upload:
+    file_too_large: Fails ir pārāk liels. Maksimālais augšupielādes izmērs ir %{limit}.
+    filename_required: Nepieciešams faila nosaukums

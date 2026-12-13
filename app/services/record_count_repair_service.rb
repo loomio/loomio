@@ -2,7 +2,7 @@ class RecordCountRepairService
   COLUMNS = {
     'groups' => %w[memberships_count pending_memberships_count admin_memberships_count polls_count discussions_count poll_templates_count org_members_count],
     'users' => %w[memberships_count],
-    'topics' => %w[active_polls_count seen_by_count],
+    'topics' => %w[seen_by_count],
     'topic_items' => %w[child_count],
     'discussions' => %w[versions_count],
     'comments' => %w[versions_count],
@@ -144,11 +144,7 @@ class RecordCountRepairService
     when 'users'
       '(SELECT COUNT(*) FROM memberships WHERE user_id = owners.id AND revoked_at IS NULL) AS memberships_count'
     when 'topics'
-      <<~SQL
-        (SELECT COUNT(*) FROM polls WHERE topic_id = owners.id AND discarded_at IS NULL
-         AND closed_at IS NULL AND opened_at IS NOT NULL) AS active_polls_count,
-        (SELECT COUNT(*) FROM topic_readers WHERE topic_id = owners.id AND last_read_at IS NOT NULL) AS seen_by_count
-      SQL
+      '(SELECT COUNT(*) FROM topic_readers WHERE topic_id = owners.id AND last_read_at IS NOT NULL) AS seen_by_count'
     when 'topic_items'
       '(SELECT COUNT(*) FROM topic_items children WHERE children.parent_id = owners.id) AS child_count'
     else

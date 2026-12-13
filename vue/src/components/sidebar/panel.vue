@@ -1,51 +1,46 @@
 <script setup lang="js">
-import { ref, computed, watch, onMounted } from 'vue';
+import { ref, computed, watch, onMounted, onUnmounted } from 'vue';
+import { useI18n } from 'vue-i18n';
 import { useRouter, useRoute } from 'vue-router';
 import { useDisplay } from 'vuetify';
 import { useTheme } from 'vuetify';
 import { uniqBy } from 'lodash-es';
-import { subWeeks } from 'date-fns';
+import { unreadCutoffDate } from '@/shared/helpers/unread_cutoff.mjs';
 
 import AppConfig from '@/shared/services/app_config';
 import Session from '@/shared/services/session';
 import Records from '@/shared/services/records';
 import EventBus from '@/shared/services/event_bus';
-import AbilityService from '@/shared/services/ability_service';
+import GroupAbility from '@/shared/abilities/group_ability';
 import LmoUrlService from '@/shared/services/lmo_url_service';
+import { sidebarOpen } from '@/shared/services/sidebar_state';
 import { colorIsTransparent } from '@/shared/helpers/color.mjs';
 
 import SidebarSubgroups from '@/components/sidebar/subgroups';
-import SidebarSettings from '@/components/sidebar/settings';
+import SidebarActivityLinks from '@/components/sidebar/activity_links.vue';
 import SidebarHelp from '@/components/sidebar/help';
-import { useWatchRecords } from '@/composables/useWatchRecords';
 import { useCurrentUserGroups } from '@/composables/useCurrentUserGroups';
 import { useBookmarks } from '@/composables/useBookmarks';
+import { usePendingPolls } from '@/composables/usePendingPolls';
 
 import { mdiCog } from '@mdi/js';
 
+const { t } = useI18n();
 const router = useRouter();
 const route = useRoute();
 const display = useDisplay();
 const theme = useTheme();
 
-const user = ref(Session.user());
 const page = ref('dashboardPage');
 const organization = ref(null);
-const open = ref(false);
+const open = sidebarOpen;
 const group = ref(null);
-const organizations = ref([]);
-const unreadTopicCounts = ref({});
-const pollsToVoteOnCount = ref(0);
-const openGroups = ref([]);
-const openCounts = ref({});
-const showSettings = ref(false);
-const bookmarksCount = ref(0);
-const isSignedIn = ref(Session.isSignedIn());
-const canStartGroups = ref(AbilityService.canStartGroups());
+const drawerOpening = ref(false);
+let drawerOpeningTimer = null;
 
-const { watchRecords } = useWatchRecords();
 const { loadGroups } = useCurrentUserGroups();
 const { loadBookmarks } = useBookmarks();
+const { loadPendingPolls, findPendingPolls } = usePendingPolls();
 
 // Computed properties
 const greySidebarLogo = computed(() =>
@@ -55,20 +50,111 @@ const drawerColor = computed(() =>
   !display.mdAndUp.value && colorIsTransparent(theme.current.value.colors.drawer) ? 'surface' : 'drawer'
 );
 const activeGroup = computed(() => group.value ? [group.value.id] : []);
+const activeGroupId = computed(() => group.value?.id || null);
+const isDashboardRoute = computed(() => route.path === '/dashboard' || route.path.startsWith('/dashboard/'));
 const logoUrl = computed(() => AppConfig.theme.app_logo_src);
 const logoInline = computed(() => logoUrl.value === '/brand/logo-current-color.svg');
 const logoSvg = ref('');
 const showTemplateGallery = computed(() => AppConfig.features.app.template_gallery);
 
+const user = computed(() => Session.user());
+const isSignedIn = computed(() => Session.isSignedIn());
+const canStartGroups = computed(() => GroupAbility.canCreate());
+const showAllGroups = computed(() => Session.user().groups().length !== 1);
+
+const organizations = computed(() => {
+  const orphanOrganizations = Session.user().orphanSubgroups().map(subgroup => {
+    const parent = subgroup.parent();
+    return parent.isVisibleToPublic ? parent : subgroup;
+  });
+  return uniqBy(Session.user().parentGroups().concat(orphanOrganizations), 'id');
+});
+
+const openCounts = computed(() => {
+  const counts = {};
+  const recentCutoff = unreadCutoffDate();
+  Session.user().groups().forEach(g => {
+    counts[g.id] = g.topics().filter(topic => topic.isUnread() && topic.lastActivityAt > recentCutoff).length;
+  });
+  return counts;
+});
+
+const unreadTopicCounts = computed(() => {
+  const counts = {};
+  const recentCutoff = unreadCutoffDate();
+  Records.topics.collection.chain().find({discardedAt: null, lastActivityAt: {$gt: recentCutoff}}).where(t => t.isUnread()).data().forEach((t) => {
+    counts['total'] = (counts['total'] || 0) + 1;
+    const groupId = t.groupId || 'direct'
+    counts[groupId] = (counts[groupId] || 0) + 1;
+  });
+  return counts;
+});
+
+const votesNeededCounts = computed(() => {
+  const counts = {};
+  findPendingPolls().forEach(poll => {
+    counts.total = (counts.total || 0) + 1;
+    if (poll.groupId) {
+      counts[poll.groupId] = (counts[poll.groupId] || 0) + 1;
+    }
+  });
+  return counts;
+});
+
+function hasActivity(unread, votes) {
+  return (unread || 0) > 0 || (votes || 0) > 0;
+}
+
+function mySubgroups(org) {
+  return org.subgroups().filter(g => !g.isDiscarded() && g.membershipFor(Session.user()));
+}
+
+function isOrgExpanded(org) {
+  return organizations.value.length === 1 || organization.value?.id === org.id;
+}
+
+function orgUnreadCount(org) {
+  const own = openCounts.value[org.id] || 0;
+  if (isOrgExpanded(org)) { return own; }
+  return mySubgroups(org).reduce((sum, sub) => sum + (openCounts.value[sub.id] || 0), own);
+}
+
+function orgVotesCount(org) {
+  const own = votesNeededCounts.value[org.id] || 0;
+  if (isOrgExpanded(org)) { return own; }
+  return mySubgroups(org).reduce((sum, sub) => sum + (votesNeededCounts.value[sub.id] || 0), own);
+}
+
+function orgHasSubgroupUnread(org) {
+  return !isOrgExpanded(org) && mySubgroups(org).some(sub => (openCounts.value[sub.id] || 0) > 0);
+}
+
+function orgHasSubgroupVotes(org) {
+  return !isOrgExpanded(org) && mySubgroups(org).some(sub => (votesNeededCounts.value[sub.id] || 0) > 0);
+}
+
+const bookmarksCount = computed(() => Records.bookmarks.find({userId: Session.userId, discardedAt: null}).length);
+
+const CARRIED_THREAD_FILTERS = new Set(['locked', 'all']);
+const carriedThreadQuery = computed(() => {
+  const q = {};
+  if (CARRIED_THREAD_FILTERS.has(route.query?.t)) { q.t = route.query.t; }
+  return q;
+});
+
 const urlFor = (model, action, params) => {
   return LmoUrlService.route({model, action, params});
 };
 
-const updateSessionState = () => {
-  user.value = Session.user();
-  isSignedIn.value = Session.isSignedIn();
-  canStartGroups.value = AbilityService.canStartGroups();
-};
+const groupLink = (target) => ({
+  path: urlFor(target),
+  query: carriedThreadQuery.value
+});
+
+const dashboardLink = computed(() => ({
+  path: '/dashboard',
+  query: carriedThreadQuery.value
+}));
 
 const openIfPinned = () => {
   open.value = !!isSignedIn.value &&
@@ -96,7 +182,7 @@ EventBus.$on('currentComponent', data => {
 const fetchData = () => {
   loadGroups().then(() => {
     if (route.path === "/dashboard") {
-      if (Session.user().groups().length === 0 && AbilityService.canStartGroups()) {
+      if (Session.user().groups().length === 0 && GroupAbility.canCreate()) {
         router.replace("/g/new");
       }
       if (Session.user().groups().length === 1) {
@@ -104,76 +190,10 @@ const fetchData = () => {
       }
     }
   });
-  Records.topics.fetch({ params: { unread: 1, exclude_types: 'reaction', last_activity_gte: subWeeks(new Date(), 6).toISOString() } })
-  Records.stances.fetch({ path: 'my_stances' })
+  Records.topics.fetch({ params: { unread: 1, last_activity_gte: unreadCutoffDate().toISOString() } })
+  loadPendingPolls();
   loadBookmarks();
 };
-
-const updateBookmarks = () => {
-  bookmarksCount.value = Records.bookmarks.find({userId: Session.userId, discardedAt: null}).length;
-};
-
-
-const updateGroups = () => {
-  const orphanOrganizations = Session.user().orphanSubgroups().map(subgroup => {
-    const parent = subgroup.parent();
-    return parent.isVisibleToPublic ? parent : subgroup;
-  });
-  organizations.value = uniqBy(Session.user().parentGroups().concat(orphanOrganizations), 'id');
-  openCounts.value = {};
-  openGroups.value = [];
-  const recentCutoff = subWeeks(new Date(), 6);
-  Session.user().groups().forEach(g => {
-    openCounts.value[g.id] = g.topics().filter(topic => topic.isUnread() && topic.lastActivityAt > recentCutoff).length;
-  });
-  Session.user().parentGroups().forEach(g => {
-    if (organization.value && (organization.value.id === g.parentOrSelf().id)) {
-      openGroups.value[g.id] = true;
-    }
-  });
-};
-
-const updateUnreadCounts = () => {
-  unreadTopicCounts.value = {};
-  const recentCutoff = subWeeks(new Date, 6);
-  Records.topics.collection.chain().find({discardedAt: null, lastActivityAt: {$gt: recentCutoff}}).where(t => t.isUnread()).data().forEach((t) => {
-    unreadTopicCounts.value['total'] = (unreadTopicCounts.value['total'] || 0) + 1;
-    const groupId = t.groupId || 'direct'
-    unreadTopicCounts.value[groupId] = (unreadTopicCounts.value[groupId] || 0) + 1;
-  });
-}
-
-const updatePollsToVoteOnCount = () => {
-  pollsToVoteOnCount.value = Records.polls.collection.chain()
-    .find({discardedAt: null, closingAt: {$ne: null}, closedAt: null, myStanceId: {$ne: null}})
-    .data()
-    .filter(p => p.iCanVote() && !p.iHaveVoted()).length;
-}
-
-watchRecords({
-  collections: ['users'],
-  query: () => { updateSessionState() }
-});
-
-watchRecords({
-  collections: ['memberships'],
-  query: () => { updateGroups() }
-});
-
-watchRecords({
-  collections: ['topics'],
-  query: () => { updateUnreadCounts(); updateGroups(); }
-});
-
-watchRecords({
-  collections: ['stances'],
-  query: () => { updatePollsToVoteOnCount() }
-});
-
-watchRecords({
-  collections: ['bookmarks'],
-  query: () => { updateBookmarks() }
-});
 
 let hasFetched = false;
 const fetchOnce = () => {
@@ -183,12 +203,10 @@ const fetchOnce = () => {
 };
 
 EventBus.$on('signedIn', u => {
-  updateSessionState();
   openIfPinned();
 });
 
 onMounted(() => {
-  updateSessionState();
   openIfPinned();
   if (open.value) fetchOnce();
   if (logoInline.value) {
@@ -199,78 +217,103 @@ onMounted(() => {
   }
 });
 
-watch(organization, () => { updateGroups() });
 watch(open, (val) => {
+  if (drawerOpeningTimer) {
+    clearTimeout(drawerOpeningTimer);
+    drawerOpeningTimer = null;
+  }
+  if (val && !display.mdAndUp.value) {
+    // Prevent a mobile tap on the bottom-bar menu button from clicking through
+    // onto sidebar actions (such as "New group") while the drawer opens.
+    drawerOpening.value = true;
+    drawerOpeningTimer = setTimeout(() => {
+      drawerOpening.value = false;
+      drawerOpeningTimer = null;
+    }, 300);
+  } else {
+    drawerOpening.value = false;
+  }
   if (val) fetchOnce();
   EventBus.$emit("sidebarOpen", val);
+});
+
+onUnmounted(() => {
+  if (drawerOpeningTimer) {
+    clearTimeout(drawerOpeningTimer);
+    drawerOpeningTimer = null;
+  }
 });
 </script>
 
 <template lang="pug">
-v-navigation-drawer.sidenav-left.lmo-no-print(app v-model="open" :color="drawerColor")
-  sidebar-settings(
-    v-if="showSettings"
-    @closeSettings="showSettings = false"
-  )
+v-navigation-drawer.sidenav-left.lmo-no-print(
+  app
+  v-model="open"
+  :color="drawerColor"
+  :class="{ 'sidenav-left--opening': drawerOpening }"
+)
+  v-list(nav)
+    v-list-item.sidebar__user-dropdown(nav slim to="/settings" :append-icon="mdiCog")
+      template(v-slot:prepend)
+        user-avatar.mr-2(:user="user" :size="32")
+      v-list-item-title {{ user.name }}
+      v-list-item-subtitle {{ user.email }}
 
-  template(v-else)
-    v-list(nav)
-      v-list-item.sidebar__user-dropdown(nav slim @click.prevent="showSettings = true" :append-icon="mdiCog")
-        template(v-slot:prepend)
-          user-avatar.mr-2(:user="user" :size="32")
-        v-list-item-title {{ user.name }}
-        v-list-item-subtitle {{ user.email }}
-
-    v-divider
-    v-list(nav density="compact" :lines="false")
-      v-list-item.sidebar__list-item-button--recent(to="/dashboard" :title="$t('dashboard_page.dashboard')")
-      v-list-item(to="/dashboard/polls_to_vote_on")
-        v-list-item-title(:class="{'text-medium-emphasis': pollsToVoteOnCount === 0}") {{ $t('dashboard_page.polls_to_vote_on_count', {count: pollsToVoteOnCount}) }}
-      v-list-item(to="/inbox")
-        v-list-item-title(:class="{'text-medium-emphasis': unreadTopicCounts['total'] === 0}")
-          span(v-if="unreadTopicCounts['total']" v-t="{path: 'sidebar.unread_threads_count', args: {count: unreadTopicCounts['total']}}")
-          span(v-else v-t="'sidebar.unread_threads'")
-      v-list-item.sidebar__list-item-button--private(to="/dashboard/direct_discussions")
-        v-list-item-title(:class="{'text-medium-emphasis': !unreadTopicCounts['direct']}")
-          span(v-t="'sidebar.direct_threads'")
-          template(v-if="unreadTopicCounts['direct']")
-            | &nbsp;
-            span ({{unreadTopicCounts['direct']}})
-      v-list-item.sidebar__list-item-button--bookmarks(to="/bookmarks")
-        v-list-item-title(:class="{'text-medium-emphasis': !bookmarksCount}")
-          span(v-t="'bookmarks.bookmarks'")
-          template(v-if="bookmarksCount")
-            | &nbsp;
-            span ({{bookmarksCount}})
-      v-list-item(to="/tasks" :disabled="organizations.length == 0" :title="$t('tasks.tasks')")
-
-    v-divider
-    v-list.sidebar__groups(nav density="comfortable")
-      v-list-subheader
-        span(v-t="'common.groups'")
-      template(v-for="group in organizations" :key="group.id")
-        v-list-item(:to="urlFor(group)")
-          template(v-slot:prepend)
-            group-avatar.mr-2(:group="group")
-          v-list-item-title
-            span {{group.name}}
-            template(v-if='openCounts[group.id]')
-              | &nbsp;
-              span ({{openCounts[group.id]}})
-        sidebar-subgroups(v-if="group == organization" :organization="group" :open-counts="openCounts")
-
-      v-btn.sidebar-start-group(
-        block
-        variant="tonal"
-        color="primary"
-        v-if="canStartGroups"
-        to="/g/new"
+  v-divider
+  v-list.sidebar__groups(nav density="compact" :lines="false")
+    v-list-item.sidebar__list-item-button--recent(
+      v-if="showAllGroups"
+      slim
+      :to="dashboardLink"
+      :active="isDashboardRoute"
+      :lines="hasActivity(unreadTopicCounts['total'], votesNeededCounts.total) ? 'two' : false"
+    )
+      template(v-slot:prepend)
+        v-avatar(:size="24" color="transparent")
+          common-icon(name="mdi-account-group" :size="20")
+      v-list-item-title {{ t('dashboard_cards.all_groups') }}
+      sidebar-activity-links(
+        :unread="unreadTopicCounts['total'] || 0"
+        :votes="votesNeededCounts.total || 0"
+        base-path="/dashboard"
       )
-        span(v-t="'sidebar.new_group'")
 
-    v-divider
+    template(v-for="org in organizations" :key="org.id")
+      v-list-item.sidebar__group(
+        slim
+        :to="groupLink(org)"
+        :active="activeGroupId === org.id"
+        :lines="hasActivity(orgUnreadCount(org), orgVotesCount(org)) ? 'two' : false"
+      )
+        template(v-slot:prepend)
+          group-avatar(:group="org" :size="24")
+        v-list-item-title {{ org.name }}
+        sidebar-activity-links(
+          :unread="orgUnreadCount(org)"
+          :votes="orgVotesCount(org)"
+          :base-path="urlFor(org)"
+          :include-subgroups-unread="orgHasSubgroupUnread(org)"
+          :include-subgroups-votes="orgHasSubgroupVotes(org)"
+        )
+      sidebar-subgroups(
+        v-if="isOrgExpanded(org)"
+        :organization="org"
+        :open-counts="openCounts"
+        :votes-needed-counts="votesNeededCounts"
+        :active-group-id="activeGroupId"
+      )
 
-    sidebar-help
+    v-btn.sidebar-start-group.mt-2(
+      block
+      variant="tonal"
+      color="primary"
+      v-if="canStartGroups"
+      to="/g/new"
+    )
+      span {{ t('sidebar.new_group') }}
+
+  v-divider
+  sidebar-help
 
   template(v-slot:append)
     v-divider
@@ -280,6 +323,10 @@ v-navigation-drawer.sidenav-left.lmo-no-print(app v-model="open" :color="drawerC
 
 </template>
 <style>
+.sidenav-left--opening {
+  pointer-events: none;
+}
+
 .sidenav-left .v-list {
   background: inherit;
 }

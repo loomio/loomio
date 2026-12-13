@@ -40,8 +40,7 @@ export default {
 </script>
 <template lang="pug">
 v-card.auth-identity-form(
-  v-submit-on-mod-enter="submit"
-  @keydown.enter.exact="submit()"
+  v-submit-on-mod-enter.enter="submit"
   :title="$t('auth_form.hello', { name: user.name || user.email })"
 )
   template(v-slot:append)
