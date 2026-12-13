@@ -60,4 +60,46 @@ class DestroyTopicWorkerTest < ActiveSupport::TestCase
     DestroyTopicWorker.perform_now(topic.id, discarded_at)
     assert Topic.exists?(topic.id)
   end
+
+  test "destroys deeply nested comment chains bottom-up without recursion" do
+    discussion = discussions(:discussion)
+    topic = discussion.topic
+    author = users(:member_normal)
+    parent = discussion
+    chain_ids = []
+
+    25.times do |i|
+      comment = Comment.create!(parent: parent, user: author, body: "Nested reply #{i}")
+      comment.create_missing_created_topic_item!
+      chain_ids << comment.id
+      parent = comment
+    end
+
+    topic.update_column(:discarded_at, 31.days.ago)
+    discarded_at = topic.discarded_at.iso8601(6)
+    before = IntegrityAuditService.audit_orphan_records(include_ids: true)
+
+    destroyed_order = []
+    subscriber = ActiveSupport::Notifications.subscribe("sql.active_record") do |_name, _start, _finish, _id, payload|
+      next unless payload[:sql]&.start_with?('DELETE FROM "comments"')
+
+      bind = payload[:type_casted_binds]&.first
+      destroyed_order << bind.to_i if bind
+    end
+    begin
+      DestroyTopicWorker.perform_now(topic.id, discarded_at)
+    ensure
+      ActiveSupport::Notifications.unsubscribe(subscriber)
+    end
+
+    assert_not Topic.exists?(topic.id)
+    assert_equal chain_ids.reverse, destroyed_order.select { |id| chain_ids.include?(id) }
+
+    after = IntegrityAuditService.audit_orphan_records(include_ids: true)
+    after.slice(:dangling_records, :missing_polymorphic_targets).each do |category, scopes|
+      scopes.each do |name, ids|
+        assert_empty(ids - before.fetch(category).fetch(name, []), name)
+      end
+    end
+  end
 end

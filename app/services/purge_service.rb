@@ -227,6 +227,97 @@ module PurgeService
     ballots.delete_all
   end
 
+  # Deep reply chains (e.g. 2,800+ nested comments) overflow Ruby's call stack
+  # when destroyed recursively through Comment#child_comments. Clear timeline
+  # items first so individual comment destructions do not rebuild topic
+  # sequences, then destroy comments iteratively from deepest leaves upward.
+  def self.destroy_comments_for_topics!(topic_ids)
+    return if topic_ids.empty?
+
+    ordered_ids, cyclic_ids = bottom_up_comment_ids_for_topics(topic_ids)
+
+    topic_item_ids = TopicItem.where(topic_id: topic_ids).select(:id)
+    Notification.where(subject_type: "TopicItem", subject_id: topic_item_ids).find_each(&:destroy!)
+    TopicItem.where(topic_id: topic_ids).delete_all
+
+    return if ordered_ids.empty?
+
+    if cyclic_ids.any?
+      Comment.where(id: cyclic_ids, parent_type: "Comment", parent_id: cyclic_ids)
+             .update_all(parent_type: nil, parent_id: nil)
+    end
+
+    ordered_ids.each_slice(200) do |batch|
+      comments_by_id = Comment.where(id: batch).index_by(&:id)
+      batch.each do |comment_id|
+        comment = comments_by_id[comment_id]
+        next unless comment
+
+        PaperTrail.request(enabled: false) { comment.destroy! }
+      end
+    end
+  end
+
+  def self.bottom_up_comment_ids_for_topics(topic_ids)
+    ids = Array(topic_ids).map(&:to_i).uniq
+    return [ [], [] ] if ids.empty?
+
+    sql = ActiveRecord::Base.sanitize_sql_array([ <<~SQL.squish, { topic_ids: ids } ])
+      WITH RECURSIVE seed_comments AS (
+        SELECT c.id
+        FROM comments c
+        JOIN discussions d ON c.parent_type = 'Discussion' AND c.parent_id = d.id
+        WHERE d.topic_id IN (:topic_ids)
+        UNION
+        SELECT c.id
+        FROM comments c
+        JOIN polls p ON c.parent_type = 'Poll' AND c.parent_id = p.id
+        WHERE p.topic_id IN (:topic_ids)
+        UNION
+        SELECT c.id
+        FROM comments c
+        JOIN stances s ON c.parent_type = 'Stance' AND c.parent_id = s.id
+        JOIN polls p ON s.poll_id = p.id
+        WHERE p.topic_id IN (:topic_ids)
+        UNION
+        SELECT c.id
+        FROM comments c
+        JOIN outcomes o ON c.parent_type = 'Outcome' AND c.parent_id = o.id
+        JOIN polls p ON o.poll_id = p.id
+        WHERE p.topic_id IN (:topic_ids)
+        UNION
+        SELECT ti.itemable_id AS id
+        FROM topic_items ti
+        WHERE ti.topic_id IN (:topic_ids) AND ti.itemable_type = 'Comment' AND ti.itemable_id IS NOT NULL
+      ),
+      tree AS (
+        SELECT c.id, 1 AS depth, ARRAY[c.id] AS path
+        FROM comments c
+        JOIN seed_comments s ON s.id = c.id
+        WHERE c.parent_type IS DISTINCT FROM 'Comment'
+           OR NOT EXISTS (SELECT 1 FROM seed_comments p WHERE p.id = c.parent_id)
+        UNION ALL
+        SELECT child.id, tree.depth + 1, tree.path || child.id
+        FROM comments child
+        JOIN tree ON child.parent_type = 'Comment' AND child.parent_id = tree.id
+        WHERE NOT child.id = ANY(tree.path)
+      ),
+      ranked AS (
+        SELECT id, MAX(depth) AS max_depth FROM tree GROUP BY id
+        UNION ALL
+        SELECT s.id, 0 AS max_depth FROM seed_comments s
+        WHERE NOT EXISTS (SELECT 1 FROM tree WHERE tree.id = s.id)
+      )
+      SELECT id, max_depth FROM ranked ORDER BY max_depth DESC, id DESC
+    SQL
+
+    rows = ActiveRecord::Base.connection.select_rows(sql)
+    ordered_ids = rows.map { |id, _| id.to_i }
+    cyclic_ids = rows.select { |_, depth| depth.to_i == 0 }.map { |id, _| id.to_i }
+    [ ordered_ids, cyclic_ids ]
+  end
+  private_class_method :bottom_up_comment_ids_for_topics
+
   def self.delete_destroyed_versions!(record_ids)
     record_ids.each do |model, ids|
       ids.each_slice(1_000) do |batch|
