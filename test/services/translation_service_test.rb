@@ -142,4 +142,87 @@ class TranslationServiceTest < ActiveSupport::TestCase
       end
     end
   end
+
+  test "available? is true when LOOMIO_GEMINI_API_KEY is set without Google credentials" do
+    old_gemini = ENV["LOOMIO_GEMINI_API_KEY"]
+    old_google = ENV["TRANSLATE_CREDENTIALS"]
+    ENV["LOOMIO_GEMINI_API_KEY"] = "test-gemini-key"
+    ENV.delete("TRANSLATE_CREDENTIALS")
+
+    assert TranslationService.available?
+  ensure
+    old_gemini ? ENV["LOOMIO_GEMINI_API_KEY"] = old_gemini : ENV.delete("LOOMIO_GEMINI_API_KEY")
+    old_google ? ENV["TRANSLATE_CREDENTIALS"] = old_google : ENV.delete("TRANSLATE_CREDENTIALS")
+  end
+
+  test "uses Gemini when LOOMIO_GEMINI_API_KEY is set and translates all fields in one call" do
+    old_gemini = ENV["LOOMIO_GEMINI_API_KEY"]
+    ENV["LOOMIO_GEMINI_API_KEY"] = "test-gemini-key"
+    discussion = discussions(:discussion)
+    captured = nil
+
+    GeminiTranslationClient.stub(:translate_fields, ->(fields, to:, from:, html_fields:) {
+      captured = { fields: fields, to: to, from: from, html_fields: html_fields }
+      fields.transform_values { |v| "DE: #{v}" }
+    }) do
+      Google::Cloud::Translate.stub(:translation_v2_service, -> { flunk("Google Translate should not be called when Gemini succeeds") }) do
+        result = TranslationService.translated_fields_for(discussion, to: "de")
+        assert_equal "DE: #{discussion.title}", result["title"]
+        assert_includes captured[:html_fields], "description"
+        assert_equal "de", captured[:to]
+      end
+    end
+  ensure
+    old_gemini ? ENV["LOOMIO_GEMINI_API_KEY"] = old_gemini : ENV.delete("LOOMIO_GEMINI_API_KEY")
+  end
+
+  test "falls back to Google Translate when Gemini fails and Google credentials exist" do
+    old_gemini = ENV["LOOMIO_GEMINI_API_KEY"]
+    old_google = ENV["TRANSLATE_CREDENTIALS"]
+    ENV["LOOMIO_GEMINI_API_KEY"] = "test-gemini-key"
+    ENV["TRANSLATE_CREDENTIALS"] = '{"type":"service_account"}'
+    discussion = discussions(:discussion)
+
+    google_service = Object.new
+    google_service.define_singleton_method(:translate) { |text, **| "FALLBACK: #{text}" }
+
+    GeminiTranslationClient.stub(:translate_fields, ->(*, **) { raise GeminiTranslationClient::Error, "timeout" }) do
+      Google::Cloud::Translate.stub(:translation_v2_service, google_service) do
+        result = TranslationService.translated_fields_for(discussion, to: "fr")
+        assert_equal "FALLBACK: #{discussion.title}", result["title"]
+      end
+    end
+  ensure
+    old_gemini ? ENV["LOOMIO_GEMINI_API_KEY"] = old_gemini : ENV.delete("LOOMIO_GEMINI_API_KEY")
+    old_google ? ENV["TRANSLATE_CREDENTIALS"] = old_google : ENV.delete("TRANSLATE_CREDENTIALS")
+  end
+
+  test "GeminiTranslationClient builds prompt with glossary style and matching terms" do
+    client = GeminiTranslationClient.new(api_key: "test-key")
+    prompt = client.send(
+      :system_prompt,
+      to: "de",
+      from: "en",
+      fields: { "title" => "Vote on this proposal and record the outcome" },
+      html_fields: [ "description" ]
+    )
+
+    assert_includes prompt, "German (de)"
+    assert_includes prompt, "informally with du"
+    assert_includes prompt, "Loomio terminology glossary"
+    assert_includes prompt, "Fields containing HTML (description)"
+  end
+
+  test "GeminiTranslationClient fails explicitly when Vertex AI credentials lack a location" do
+    client = GeminiTranslationClient.new(
+      vertex_credentials: '{"type":"service_account","project_id":"demo"}',
+      location: nil
+    )
+
+    error = assert_raises(GeminiTranslationClient::Error) do
+      client.translate_fields({ "title" => "Hello" }, to: "de", from: "en")
+    end
+
+    assert_equal "LOOMIO_VERTEXAI_LOCATION must be set when using Vertex AI credentials", error.message
+  end
 end

@@ -1,0 +1,352 @@
+# Draft template for: Coliving Communities, HOAs & Stratas (/demo/housing)
+# Target location in loomio: config/demo_groups/housing.yml
+# Notes:
+# - Currently references placeholder avatar/cover paths from existing demo assets; replace with housing-specific artwork before shipping.
+# - Uses `hide_results_until_closed: true` on the AGM formal motion (requires adding to POLL_CONFIGURATION_KEYS in DemoGroupTemplateService).
+
+name: Glenwood Lofts Owners Association
+description: |
+  A shared space for Glenwood Lofts owners and our Board to discuss building issues, vote on motions, and keep a clear record of every decision.
+
+  We keep day-to-day neighbor banter in chat and bring spending, policies, and AGM motions here—so busy or remote owners can read the context, ask questions, and vote by web or email.
+group_privacy: closed
+membership_granted_upon: invitation
+cover_photo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-cover.jpg # TODO: replace with housing/lofts cover
+logo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-logo.png # TODO: replace with housing logo
+tags: [Start here, Board motions, Maintenance, AGM]
+
+facilitator: elena
+people:
+  - key: elena
+    name: Elena Vasquez
+    title: Board President
+    email: elena@glenwoodlofts.example
+    username: elena_glenwood
+    avatar: vue/tests/playwright/assets/avatars/samira-patel.png
+  - key: david
+    name: David Okafor
+    title: Treasurer
+    email: david@glenwoodlofts.example
+    username: david_glenwood
+    avatar: vue/tests/playwright/assets/avatars/alex-morgan.png
+  - key: priya
+    name: Priya Nair
+    title: Secretary · Unit 4B
+    email: priya@glenwoodlofts.example
+    username: priya_glenwood
+    avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
+  - key: marcus
+    name: Marcus Reid
+    title: Owner · Unit 2A
+    email: marcus@glenwoodlofts.example
+    username: marcus_glenwood
+  - key: hannah
+    name: Hannah Kowalski
+    title: Owner · Unit 3C
+    email: hannah@glenwoodlofts.example
+    username: hannah_glenwood
+  - key: kenji
+    name: Kenji Takahashi
+    title: Owner · Unit 5A
+    email: kenji@glenwoodlofts.example
+    username: kenji_glenwood
+  - key: sofia
+    name: Sofia Morales
+    title: Owner · Unit 1A
+    email: sofia@glenwoodlofts.example
+    username: sofia_glenwood
+  - key: owen
+    name: Owen Gallagher
+    title: Owner · Unit 4A
+    email: owen@glenwoodlofts.example
+    username: owen_glenwood
+  - key: rachel
+    name: Rachel Brooks
+    title: Owner · Unit 2C
+    email: rachel@glenwoodlofts.example
+    username: rachel_glenwood
+
+discussions:
+  - key: start_here
+    actor: elena
+    title: Welcome to Glenwood Lofts — try voting & see how to launch your own group
+    tags: [Start here]
+    description: |
+      This example shows how an HOA, condo board, or strata community uses Loomio between meetings.
+
+      - **No extra app required:** Owners can reply straight from email, tap a vote link dropped into iMessage or WhatsApp, or sign in with Google/email code—no passwords to remember.
+      - **Automatic reminders & clean minutes:** Loomio nudges anyone who hasn't voted 24 hours before closing, and every motion ends with a clear **Outcome** you can paste directly into monthly Board minutes.
+      - **Try it now:** Cast a vote in the quick meeting poll below or in the open parking policy motion.
+
+      ---
+
+      ### Ready to try this with your own community?
+      1. **Start a free trial** and invite **3–5 core people** (your Board or Strata Council) first.
+      2. **Pick one real upcoming decision**—like approving a maintenance quote or choosing a meeting date—and run it through to an Outcome email.
+      3. **Invite all owners** once the Board is comfortable, with a short note explaining they can participate right from email.
+
+  - key: courtyard_lighting_quote
+    actor: david
+    title: Approve quote for courtyard lighting & exterior touch-up
+    tags: [Board motions, Maintenance]
+    description_format: html
+    description: |
+      <p>Three courtyard bollards have failed and the west stairwell needs repainting before winter. I collected three quotes from licensed contractors so the Board can approve one between monthly meetings.</p>
+      <table><thead><tr><th>Contractor</th><th>Scope</th><th>Quote</th><th>Availability</th></tr></thead><tbody>
+      <tr><td><strong>BrightPath Electrical &amp; Paint</strong></td><td>Replace 6 LED bollards + west stairwell repaint (2-yr warranty)</td><td>$6,450</td><td>Next week</td></tr>
+      <tr><td>Metro Strata Services</td><td>Replace 6 bollards + repaint</td><td>$7,900</td><td>In 3 weeks</td></tr>
+      <tr><td>Harbour Maintenance Co.</td><td>Bollards only (no painting)</td><td>$4,800</td><td>In 2 weeks</td></tr>
+      </tbody></table>
+      <p>Funds are available in this year's <strong>Common Area Maintenance</strong> budget ($8,500 remaining). Once approved, Priya will record the outcome in the monthly Board minutes.</p>
+
+  - key: guest_parking_policy
+    actor: elena
+    title: "Proposal: Update visitor parking & EV charger policy"
+    tags: [Board motions]
+    description: |
+      Over the past six months, visitor bays 1–4 have frequently been occupied overnight by second resident vehicles, leaving no space for guests, tradespeople, or carers.
+
+      We also have two new Level 2 EV chargers installed in bays 5–6. Below is a proposed policy update for the Board and owners to review before it takes effect next month.
+
+      Please share any concerns in the comments or in your vote—we can adjust the wording before the motion closes.
+
+  - key: annual_general_meeting
+    actor: priya
+    title: Notice of Annual General Meeting (AGM) — Pre-discussion & Motions
+    tags: [AGM]
+    description_format: html
+    description: |
+      <h2>Annual General Meeting — Notice &amp; Pre-voting</h2>
+      <p>Not every owner can make the Tuesday evening Zoom/in-person AGM. <mark data-color="yellow">Use this thread to ask questions and suggest amendments first, then cast your formal vote before the meeting closes.</mark></p>
+      <h3>AGM Agenda</h3>
+      <table><thead><tr><th>Item</th><th>Action</th><th>Lead</th></tr></thead><tbody>
+      <tr><td>1. Previous AGM minutes</td><td>Formal motion (50% quorum)</td><td>Priya</td></tr>
+      <tr><td>2. Annual budget &amp; 3% reserve contribution</td><td>Formal motion (50% quorum, results hidden until closed)</td><td>David</td></tr>
+      <tr><td>3. Building priorities for next year</td><td>Owner input before drafting quotes</td><td>Elena</td></tr>
+      </tbody></table>
+      <p><mark data-color="green">Tip for Strata &amp; HOA admins:</mark> Save a thread like this as a <strong>Template</strong> so you can reuse your AGM notice and motions every year. After voting closes, export timestamped results (CSV/JSON) or use <strong>Print thread</strong> to save a complete PDF for your official minute book.</p>
+
+comments:
+  - discussion: courtyard_lighting_quote
+    actor: priya
+    body: Thanks for lining up all three quotes, David. Does BrightPath's quote include disposing of the old fittings and matching the existing warm-white light temperature?
+  - discussion: courtyard_lighting_quote
+    actor: david
+    body: Yes—disposal is included and they confirmed 3000K warm-white LEDs so it won't glare into ground-floor windows.
+    reactions:
+      - {person: priya, emoji: "👍"}
+      - {person: elena, emoji: "👍"}
+
+  - discussion: guest_parking_policy
+    actor: david
+    body: The 48-hour visitor pass limit makes sense, and charging $0.25/kWh at the EV bays will cover our common-area electricity bill cleanly.
+  - discussion: guest_parking_policy
+    key: accessibility_question
+    actor: priya
+    body: "One watch-out: Unit 1A has a visiting nurse three mornings a week. Can we exempt Bay 1 (closest to the lift) for medical/carer visits without needing to register a pass every time?"
+  - discussion: guest_parking_policy
+    actor: elena
+    reply_to: accessibility_question
+    body: Great catch, Priya. Let's reserve Bay 1 as a priority carer/accessibility visitor bay with a standing pass issued by the Secretary.
+    reactions:
+      - {person: priya, emoji: "❤️"}
+
+  - discussion: annual_general_meeting
+    actor: david
+    body: The full FY financial statement and reserve fund study are ready for review. Happy to answer any line-item questions here ahead of the AGM so we don't spend 45 minutes reading spreadsheets live.
+    reactions:
+      - {person: elena, emoji: "👍"}
+
+polls:
+  - key: owners_walkthrough_time
+    discussion: start_here
+    actor: elena
+    poll_type: meeting
+    title: Pick a time for the Q2 building walkthrough & coffee
+    details: Mark the times that work for you. A quick scheduling poll like this is the easiest first poll to try with a new group.
+    meeting_duration: 60
+    meeting_times:
+      - {day_offset: 2, hour: 10}
+      - {day_offset: 3, hour: 18}
+      - {day_offset: 5, hour: 10}
+      - {day_offset: 6, hour: 15}
+    closing_in_days: 5
+    votes:
+      - person: elena
+        scores: [2, 1, 2, 0]
+        reason: Weekend mornings usually get the best turnout.
+      - person: david
+        scores: [1, 2, 2, 1]
+        reason: Saturday morning works well for me too.
+      - person: priya
+        scores: [2, 2, 2, 1]
+        reason: Flexible this week—happy to take notes at whichever slot wins.
+      - person: marcus
+        scores: [0, 1, 2, 2]
+        reason: Traveling early in the week, back Friday night.
+      - person: hannah
+        scores: [1, 2, 2, 0]
+        reason: Saturday morning is easiest with the kids.
+      - person: kenji
+        scores: [2, 0, 2, 1]
+        reason: Evening meetings clash with my shift; mornings are great.
+      - person: sofia
+        scores: [1, 1, 2, 2]
+        reason: Weekend slots are much easier for me.
+      - person: owen
+        scores: [0, 2, 2, 1]
+        reason: Either evening or Saturday morning works.
+      - person: rachel
+        scores: [2, 1, 1, 2]
+        reason: Can make any morning or Sunday afternoon.
+
+  - key: approve_lighting_quote
+    discussion: courtyard_lighting_quote
+    actor: david
+    poll_type: proposal
+    title: "Motion: Approve BrightPath quote ($6,450) for courtyard lighting & repaint"
+    details: Authorize the Treasurer to engage BrightPath Electrical & Paint for $6,450 from the Common Area Maintenance budget.
+    options: [agree, abstain, disagree, block]
+    closing_in_days: 4
+    closed: true
+    outcome: |
+      **Motion passed (6–0).** BrightPath Electrical & Paint is approved for $6,450 from the Common Area Maintenance budget (including disposal and 3000K warm-white LEDs). David to sign the work order; Priya to log this outcome in the monthly Board minutes.
+    votes:
+      - person: david
+        choice: agree
+        reason: Best value, includes warranty, and available next week.
+      - person: priya
+        choice: agree
+        reason: Confirmed warm-white LEDs and disposal are included.
+      - person: elena
+        choice: agree
+        reason: Gets the stairwell and lighting fixed before winter without waiting for next month's meeting.
+      - person: marcus
+        choice: agree
+        reason: Clear comparison table—BrightPath is the obvious pick.
+      - person: hannah
+        choice: agree
+        reason: Glad to see the warm-white bulbs confirmed for the courtyard.
+      - person: kenji
+        choice: agree
+        reason: Within budget and 2-year warranty is reassuring.
+
+  - key: parking_ev_motion
+    discussion: guest_parking_policy
+    actor: elena
+    poll_type: proposal
+    title: "Motion: Adopt updated visitor parking & EV charger policy"
+    details: |
+      1. Visitor bays 2–4 are limited to 48 hours per visit (free digital pass via the Board).
+      2. EV charging bays 5–6 are open to all residents at $0.25/kWh (4-hour active charging limit).
+      3. Bay 1 (nearest the lift) is designated priority visitor/carer parking with standing passes available for medical or care visits.
+    options: [agree, abstain, disagree, block]
+    closing_in_days: 7
+    votes:
+      - person: elena
+        choice: agree
+        reason: Keeps visitor bays open for genuine guests while covering EV electricity costs fairly.
+      - person: david
+        choice: agree
+        reason: Clear, enforceable, and revenue-neutral for the association.
+      - person: marcus
+        choice: agree
+        reason: Looking forward to using the EV bays on weekends.
+      - person: sofia
+        choice: agree
+        reason: Thank you for adding the Bay 1 standing pass for medical visits!
+      - person: owen
+        choice: abstain
+        reason: I don't own a car, happy to go with what works for neighbors.
+      - person: priya
+        choice: disagree
+        reason: We need an exemption for regular medical/carer visits near the lift so Unit 1A isn't stuck registering passes three times a week.
+    vote_changes:
+      - person: priya
+        choice: agree
+        reason: Updated clause 3 designating Bay 1 for priority carer/accessibility visits solves my concern.
+
+  - key: agm_previous_minutes
+    discussion: annual_general_meeting
+    actor: priya
+    poll_type: proposal
+    title: "AGM Motion 1: Confirm previous Annual General Meeting minutes"
+    details: Confirm the minutes of last year's Annual General Meeting as a true and accurate record.
+    options: [agree, abstain, disagree, block]
+    quorum_pct: 50
+    closing_in_days: 7
+    closed: true
+    outcome: |
+      **AGM Motion 1 carried (quorum met, 6–0).** Previous AGM minutes confirmed and archived in the official minute book.
+    votes:
+      - person: priya
+        choice: agree
+        reason: Circulated to all owners with no corrections raised during pre-discussion.
+      - person: david
+        choice: agree
+        reason: Matches the treasurer's record.
+      - person: elena
+        choice: agree
+        reason: Accurate record of last year's AGM.
+      - person: marcus
+        choice: agree
+        reason: Looks accurate to me.
+      - person: hannah
+        choice: agree
+        reason: Confirmed.
+      - person: kenji
+        choice: agree
+        reason: Approved.
+
+  - key: agm_reserve_motion
+    discussion: annual_general_meeting
+    actor: priya
+    poll_type: proposal
+    title: "AGM Motion 2: Approve annual budget & 3% reserve fund contribution"
+    details: |
+      Approve the proposed annual operating budget and a 3% increase to the capital reserve contribution to fund next year's roof maintenance.
+
+      *This motion uses a **50% quorum** and **Hide results until voting closes** so owners vote independently. For secret ballots, switch on **Anonymous voting** (admins still see who has pre-voted to prevent double-voting at a live or Zoom AGM). Stratas with lot entitlements can also enable **Weighted voting**.*
+    options: [agree, abstain, disagree, block]
+    quorum_pct: 50
+    hide_results: until_closed
+    closing_in_days: 7
+    votes:
+      - person: david
+        choice: agree
+        reason: Keeps our reserve fund healthy and avoids special assessments later.
+      - person: elena
+        choice: agree
+        reason: Clear breakdown and avoids a surprise levy next year.
+      - person: priya
+        choice: agree
+        reason: Sensible 3% adjustment ahead of roof maintenance.
+      - person: hannah
+        choice: agree
+        reason: Prefer a steady 3% increase over a sudden special levy.
+      - person: kenji
+        choice: agree
+        reason: Appreciate having the full spreadsheet ahead of the AGM.
+
+poll_comments:
+  - key: parking_fix
+    poll: parking_ev_motion
+    parent_vote_by: priya
+    actor: elena
+    body: Good point, Priya—I've added clause 3 designating Bay 1 for priority carer/accessibility visits with a standing pass. Does that resolve your concern?
+  - key: parking_resolved
+    poll: parking_ev_motion
+    reply_to: parking_fix
+    actor: priya
+    body: Yes, that covers it completely. I've updated my vote to Agree.
+
+notifications:
+  - kind: poll_reminder
+    poll: owners_walkthrough_time
+    actor: elena
+  - kind: new_discussion
+    discussion: annual_general_meeting
+    actor: priya
+  - kind: poll_reminder
+    poll: parking_ev_motion
+    actor: elena

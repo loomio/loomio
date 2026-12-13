@@ -36,23 +36,23 @@ export default {
   },
 
   canAddMembers(group) {
-    return group.isEnabled() && (group.adminsInclude(Session.user()) ||
+    return !group.isDemo() && group.isEnabled() && (group.adminsInclude(Session.user()) ||
       (group.membersInclude(Session.user()) && group.membersCanAddMembers));
   },
 
   canAddGuests(group) {
     const user = Session.user();
-    return !!user.emailVerified && group.subscriptionActive() &&
+    return !group.isDemo() && !!user.emailVerified && group.subscriptionActive() &&
       (group.adminsInclude(user) || (group.membersCanAddGuests && group.membersInclude(user)));
   },
 
   canManageMembershipRequests(group) {
-    return group.isEnabled() && ((group.membersCanAddMembers && group.membersInclude(Session.user())) ||
+    return !group.isDemo() && group.isEnabled() && ((group.membersCanAddMembers && group.membersInclude(Session.user())) ||
       group.adminsInclude(Session.user()));
   },
 
   canNotify(group) {
-    return group.isEnabled() && (group.adminsInclude(Session.user()) ||
+    return !group.isDemo() && group.isEnabled() && (group.adminsInclude(Session.user()) ||
       (group.membersCanAnnounce && group.membersInclude(Session.user())));
   },
 

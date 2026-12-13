@@ -1,0 +1,279 @@
+# Draft template for: Boards & Committees (/demo/boards)
+# Target location in loomio: config/demo_groups/boards.yml
+# Notes:
+# - Also maps well to multi-organization steering committees / networks (e.g. Good Things Foundation's 12-org Tech Rescue Network).
+# - Placeholder avatar/cover paths from existing demo assets; replace with board/governance artwork before shipping.
+
+name: Harbour Community Trust Board
+description: |
+  Where our trustees and committee leads share board papers, answer questions, and vote on motions between monthly meetings.
+
+  Every resolution stays on record with the reasons behind it—so live meetings finish on time and focus on strategy instead of catching up on email threads.
+group_privacy: closed
+membership_granted_upon: invitation
+cover_photo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-cover.jpg # TODO: replace with board cover
+logo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-logo.png # TODO: replace with board logo
+tags: [Start here, Board meetings, Motions, Governance]
+
+facilitator: claire
+people:
+  - key: claire
+    name: Claire Bennett
+    title: Board Chair
+    email: claire@harbourtrust.example
+    username: claire_harbour
+    avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
+  - key: hemi
+    name: Hemi Tamati
+    title: Treasurer
+    email: hemi@harbourtrust.example
+    username: hemi_harbour
+    avatar: vue/tests/playwright/assets/avatars/alex-morgan.png
+  - key: nadia
+    name: Nadia Al-Mansoor
+    title: Trustee · Grants Committee
+    email: nadia@harbourtrust.example
+    username: nadia_harbour
+    avatar: vue/tests/playwright/assets/avatars/samira-patel.png
+  - key: tomoko
+    name: Tomoko Sato
+    title: Executive Director
+    email: tomoko@harbourtrust.example
+    username: tomoko_harbour
+  - key: liam
+    name: Liam O'Connor
+    title: Trustee · Finance
+    email: liam@harbourtrust.example
+    username: liam_harbour
+  - key: amina
+    name: Amina Diallo
+    title: Trustee · Partner Network
+    email: amina@harbourtrust.example
+    username: amina_harbour
+  - key: gareth
+    name: Gareth Evans
+    title: Trustee · Risk & Audit
+    email: gareth@harbourtrust.example
+    username: gareth_harbour
+  - key: mei
+    name: Mei-Ling Wu
+    title: Trustee · Community Programs
+    email: mei@harbourtrust.example
+    username: mei_harbour
+  - key: daniel
+    name: Daniel Lindqvist
+    title: Secretary
+    email: daniel@harbourtrust.example
+    username: daniel_harbour
+
+discussions:
+  - key: start_here
+    actor: claire
+    title: Welcome to Harbour Trust Board — try voting & see next steps for your board
+    tags: [Start here]
+    description: |
+      This example shows how nonprofit boards, trustees, and cross-organization steering committees make decisions between meetings without messy reply-all email chains.
+
+      - **Works across organizations:** Trustees and partner leads join from any email address (Google, Microsoft, or personal) and can participate right from email—no shared Slack or Teams tenant required.
+      - **"Let's take it to Loomio":** Move routine approvals (minutes, treasurer's reports, grants) and carryover items between meetings so live meetings finish on time and institutional memory survives board turnover.
+      - **Try it now:** Vote on the open board minutes motion or pick a workshop time below.
+
+      ---
+
+      ### Ready to try this with your board or committee?
+      1. **Start a free trial** and invite **3–5 trustees or committee leads** first.
+      2. **Run one real between-meeting decision** (approving previous minutes, a grant, or a meeting date) through to an Outcome email.
+      3. **Bring in the full board or network** once the core group sees how clean the record is.
+
+  - key: youth_tech_grant
+    actor: nadia
+    title: "Between-meeting motion: Approve £18,000 Youth Digital Access grant"
+    tags: [Motions, Governance]
+    description_format: html
+    description: |
+      <p>The Grants Committee reviewed 14 applications for the Q2 Digital Access round and recommends approving <strong>£18,000</strong> for the Eastside Youth Tech Hub before their school-term deadline (which falls two weeks before our next board meeting).</p>
+      <table><thead><tr><th>Line Item</th><th>Amount</th><th>Notes</th></tr></thead><tbody>
+      <tr><td>40 refurbished laptops</td><td>£12,000</td><td>Matched 50/50 by local corporate donor</td></tr>
+      <tr><td>Community tutor stipends (2 terms)</td><td>£4,500</td><td>2 evenings/week at library hub</td></tr>
+      <tr><td>Evaluation &amp; reporting</td><td>£1,500</td><td>Impact report due at Q4 board meeting</td></tr>
+      </tbody></table>
+      <p><strong>Total: £18,000</strong> (within approved Q2 grants allocation of £25,000).</p>
+
+  - key: board_meeting_prep
+    actor: claire
+    title: Prepare for May Board Meeting — Papers, Minutes & Agenda
+    tags: [Board meetings]
+    description_format: html
+    description: |
+      <h2>May Board Meeting Pack</h2>
+      <p><mark data-color="yellow">Please review the April minutes and vote to approve them ahead of the meeting</mark> so we can spend our 90 minutes on Q3 strategy.</p>
+      <h3>Draft Agenda</h3>
+      <table><thead><tr><th>Time</th><th>Item</th><th>Purpose</th><th>Lead</th></tr></thead><tbody>
+      <tr><td>0:00</td><td>Confirm April minutes</td><td>Done asynchronously in Loomio</td><td>Claire</td></tr>
+      <tr><td>0:10</td><td>Q2 Financial update</td><td>Review cashflow &amp; grant disbursements</td><td>Hemi</td></tr>
+      <tr><td>0:35</td><td>Partner network expansion</td><td>Discuss onboarding 4 new nonprofits</td><td>Nadia</td></tr>
+      <tr><td>1:10</td><td>Any other business &amp; actions</td><td>Confirm next steps</td><td>Claire</td></tr>
+      </tbody></table>
+      <h3>Summary of April Minutes &amp; Action Checklist</h3>
+      <blockquote><p>Board approved the Q2 grants allocation (£25,000) and agreed to bring time-sensitive motions to Loomio between meetings.</p></blockquote>
+      <ul><li>[x] <strong>Hemi:</strong> Publish Q2 Treasurer's report and cashflow summary before May 10.</li><li>[x] <strong>Nadia:</strong> Share Grants Committee recommendation for Youth Digital Access round.</li><li>[ ] <strong>Claire:</strong> Draft Conflict of Interest policy update for board review.</li></ul>
+
+  - key: conflict_policy_update
+    actor: claire
+    title: Update Conflict of Interest & Delegated Authority Policy
+    tags: [Governance]
+    description: |
+      As our partner network grows, trustees occasionally sit on committees of partner nonprofits applying for funding. This update clarifies when a trustee must declare an interest and step back from a vote, and raises the Executive Director's operational spending limit from £1,500 to £2,500.
+
+      Please review the proposed wording and raise any concerns in your vote so we can refine it before adoption.
+
+comments:
+  - discussion: youth_tech_grant
+    actor: hemi
+    body: I checked the Q2 grants budget—£18,000 leaves £7,000 uncommitted and cashflow is comfortable. No financial concerns from me.
+    reactions:
+      - {person: nadia, emoji: "👍"}
+      - {person: claire, emoji: "👍"}
+
+  - discussion: board_meeting_prep
+    actor: nadia
+    body: Could we add 5 minutes under Partner Network Expansion to share feedback from our 12 partner coordinators?
+  - discussion: board_meeting_prep
+    actor: claire
+    body: Done—I've noted that in the agenda pack so we leave space for partner feedback.
+    reactions:
+      - {person: nadia, emoji: "👍"}
+
+  - discussion: conflict_policy_update
+    actor: hemi
+    body: Raising operational authority to £2,500 will cut out a lot of minor routine approvals between meetings while keeping major grants with the Board.
+
+polls:
+  - key: strategy_workshop_time
+    discussion: start_here
+    actor: claire
+    poll_type: meeting
+    title: Find a time for the Q2 Board Strategy Workshop
+    details: Mark all times you can attend. Times automatically display in your local timezone.
+    meeting_duration: 90
+    meeting_times:
+      - {day_offset: 1, hour: 10}
+      - {day_offset: 2, hour: 14}
+      - {day_offset: 3, hour: 10}
+      - {day_offset: 4, hour: 16}
+    closing_in_days: 5
+    votes:
+      - person: claire
+        scores: [2, 2, 1, 0]
+        reason: Morning slots work best for me.
+      - person: hemi
+        scores: [1, 2, 2, 1]
+        reason: Second afternoon or third morning avoids my finance committee call.
+      - person: nadia
+        scores: [2, 2, 2, 0]
+        reason: Any of the first three slots work well.
+      - person: tomoko
+        scores: [2, 2, 1, 1]
+        reason: Prefer day 2 afternoon so I can finish the Q2 pack first.
+      - person: liam
+        scores: [0, 2, 2, 1]
+        reason: Busy Monday morning; free Tuesday afternoon onward.
+      - person: amina
+        scores: [1, 2, 1, 2]
+        reason: Afternoon slots fit best around partner visits.
+      - person: gareth
+        scores: [2, 2, 0, 1]
+        reason: Tuesday afternoon is ideal for me.
+      - person: mei
+        scores: [1, 2, 2, 0]
+        reason: Tuesday afternoon or Wednesday morning both work.
+      - person: daniel
+        scores: [2, 2, 2, 2]
+        reason: Open all week—happy to circulate the agenda once confirmed.
+
+  - key: approve_youth_grant
+    discussion: youth_tech_grant
+    actor: nadia
+    poll_type: proposal
+    title: "Motion: Approve £18,000 grant for Eastside Youth Tech Hub"
+    details: Approve £18,000 from the Q2 Digital Access allocation, subject to standard grant agreement and Q4 impact report.
+    options: [agree, abstain, disagree, block]
+    closing_in_days: 4
+    closed: true
+    outcome: |
+      **Resolution carried unanimously (3–0).** £18,000 grant approved for Eastside Youth Tech Hub from Q2 Digital Access allocation. Hemi to release first tranche upon signed agreement; recorded in May board minutes.
+    votes:
+      - person: nadia
+        choice: agree
+        reason: Strong match funding and clear community impact.
+      - person: hemi
+        choice: agree
+        reason: Within Q2 budget and cashflow verified.
+      - person: claire
+        choice: agree
+        reason: Great to get this decided in 48 hours instead of making them wait a month.
+
+  - key: approve_april_minutes
+    discussion: board_meeting_prep
+    actor: claire
+    poll_type: proposal
+    title: "Motion: Approve April board meeting minutes"
+    details: Review the minutes summary above and vote to approve, or note any correction needed in your vote reason.
+    options: [agree, abstain, disagree, block]
+    closing_in_days: 5
+    votes:
+      - person: claire
+        choice: agree
+        reason: Accurately reflects our decisions and action items.
+      - person: hemi
+        choice: agree
+        reason: Budget figures match the finance pack.
+
+  - key: adopt_conflict_policy
+    discussion: conflict_policy_update
+    actor: claire
+    poll_type: proposal
+    title: "Motion: Adopt updated Conflict of Interest & Delegated Authority Policy"
+    details: |
+      1. Trustees declare any board/staff role with an applicant org in the thread and abstain from voting on that grant.
+      2. Operational spending authority for the Executive Director increases from £1,500 to £2,500 (still reported in monthly finance pack).
+      3. Two trustees must co-sign any single transfer over £2,500.
+    options: [agree, abstain, disagree, block]
+    closing_in_days: 7
+    votes:
+      - person: claire
+        choice: agree
+        reason: Balances clear governance with faster day-to-day operations.
+      - person: nadia
+        choice: agree
+        reason: Clear guidance for trustees who work across partner nonprofits.
+      - person: hemi
+        choice: disagree
+        reason: Please make explicit that dual-signoff still applies above £2,500 so our audit controls stay watertight.
+    vote_changes:
+      - person: hemi
+        choice: agree
+        reason: Clause 3 makes the dual-signoff control explicit—happy to support now.
+
+poll_comments:
+  - key: dual_signoff_reply
+    poll: adopt_conflict_policy
+    parent_vote_by: hemi
+    actor: claire
+    body: Good catch, Hemi—I've added clause 3 explicitly requiring two trustees to co-sign any transfer over £2,500. Does that address your audit concern?
+  - key: dual_signoff_confirmed
+    poll: adopt_conflict_policy
+    reply_to: dual_signoff_reply
+    actor: hemi
+    body: Spot on, thanks Claire. Changing my vote to Agree.
+
+notifications:
+  - kind: poll_reminder
+    poll: approve_april_minutes
+    actor: claire
+  - kind: new_discussion
+    discussion: board_meeting_prep
+    actor: claire
+  - kind: poll_reminder
+    poll: adopt_conflict_policy
+    actor: claire

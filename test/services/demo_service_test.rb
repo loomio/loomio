@@ -19,18 +19,17 @@ class DemoServiceTest < ActiveSupport::TestCase
   end
 
   test "one source supplies multiple complete demo clones" do
-    DemoService.refill_queue
-    source = demo_source
-    first = Group.find(DemoService.demo_group_ids.fetch(0))
+    DemoService.refill_queue("cooperatives")
+    source = demo_source("cooperatives")
+    first = Group.find(DemoService.demo_group_ids("cooperatives").fetch(0))
 
     assert_equal "demo", source.subscription.plan
     assert_equal "demo", first.subscription.plan
     refute first.members_can_add_members?
     refute first.members_can_add_guests?
     assert_equal source.id, first.info.dig("source_record_ids", "Group-#{first.id}")
-    assert_equal 3, first.discussions.count
-    assert_equal 6, first.polls.count
-    assert_equal 5, first.comment_reactions.count
+    assert_equal 4, first.discussions.count
+    assert_equal 4, first.polls.count
     assert_equal source.comments.count, first.comments.count
     assert_equal source.tags.order(:name).pluck(:name), first.tags.order(:name).pluck(:name)
     assert first.discussions.all? { |discussion| discussion.topic.max_depth == 3 }
@@ -43,41 +42,39 @@ class DemoServiceTest < ActiveSupport::TestCase
       copied = first.polls.find_by!(title: poll.title)
       assert_equal poll.tags, copied.tags
     end
-    office = first.discussions.find_by!(title: "Is it time to move offices?")
-    assert_equal [
-      "Shall I come back with some options for a new office?",
-      "Maximum budget for a new office?",
-      "Move to The Orchard, Chalk Farm"
-    ], office.topic.polls.order(:created_at).pluck(:title)
 
-    DemoService.take_demo(users(:user))
-    DemoService.refill_queue
-    second = Group.find(DemoService.demo_group_ids.fetch(0))
+    DemoService.take_demo(users(:user), template_key: "cooperatives")
+    DemoService.refill_queue("cooperatives")
+    second = Group.find(DemoService.demo_group_ids("cooperatives").fetch(0))
     assert_equal source.id, second.info.dig("source_record_ids", "Group-#{second.id}")
     refute_equal first.id, second.id
-    assert_equal source.id, demo_source.id
+    assert_equal source.id, demo_source("cooperatives").id
   end
 
-  test "queued demo is claimed and recipient notifications are routed" do
+  test "queued demo is claimed as group admin with invite and email restrictions" do
     actor = users(:user)
-    DemoService.refill_queue
-    prepared_id = DemoService.demo_group_ids.fetch(0)
+    DemoService.refill_queue("cooperatives")
+    prepared_id = DemoService.demo_group_ids("cooperatives").fetch(0)
     unread_before = NotificationDelivery.where(recipient: actor, channel: "in_app", viewed_at: nil).count
 
-    group = DemoService.take_demo(actor)
+    group = DemoService.take_demo(actor, template_key: "cooperatives")
 
     assert_equal prepared_id, group.id
     assert_equal actor, group.creator
     assert_equal actor, group.subscription.owner
     assert group.members.exists?(actor.id)
-    refute group.admins.exists?(actor.id)
+    assert group.admins.exists?(actor.id)
+    assert actor.ability.can?(:update, group)
     assert group.admins.exists?(User.find_by!(email: "jamie@oatmilk.example").id)
     refute group.members_can_add_members?
     refute group.members_can_add_guests?
     refute actor.ability.can?(:add_members, group)
+    refute actor.ability.can?(:invite_people, group)
     refute actor.ability.can?(:add_guests, group)
+    refute actor.ability.can?(:email_members, group)
+    refute actor.ability.can?(:notify, group)
     refute group.info.fetch("demo_group_queued")
-    assert_empty DemoService.demo_group_ids
+    assert_empty DemoService.demo_group_ids("cooperatives")
     assert_equal unread_before + 3, NotificationDelivery.where(recipient: actor, channel: "in_app", viewed_at: nil).count
   end
 
@@ -85,27 +82,30 @@ class DemoServiceTest < ActiveSupport::TestCase
     actor = users(:user)
     unread_before = NotificationDelivery.where(recipient: actor, channel: "in_app", viewed_at: nil).count
 
-    group = DemoService.take_demo(actor)
+    group = DemoService.take_demo(actor, template_key: "cooperatives")
 
     assert_equal "demo", group.subscription.plan
-    assert_equal demo_source.id, group.info.dig("source_record_ids", "Group-#{group.id}")
+    assert_equal demo_source("cooperatives").id, group.info.dig("source_record_ids", "Group-#{group.id}")
     assert group.members.exists?(actor.id)
-    refute group.admins.exists?(actor.id)
-    refute group.members_can_add_members?
-    refute group.members_can_add_guests?
+    assert group.admins.exists?(actor.id)
+    refute actor.ability.can?(:add_members, group)
+    refute actor.ability.can?(:add_guests, group)
     assert_equal unread_before + 3, NotificationDelivery.where(recipient: actor, channel: "in_app", viewed_at: nil).count
   end
 
-  test "expired demo cleanup keeps the source and removes old clones" do
-    DemoService.refill_queue
-    source = demo_source
-    clone = Group.find(DemoService.demo_group_ids.fetch(0))
+  test "expired demo cleanup keeps sources and public showcases and removes old clones" do
+    DemoService.refill_queue("cooperatives")
+    showcase = DemoService.ensure_public_showcase!(template_key: "cooperatives", handle: "demo-cooperatives")
+    source = demo_source("cooperatives")
+    clone = Group.find(DemoService.demo_group_ids("cooperatives").fetch(0))
     source.update_columns(created_at: 8.days.ago)
+    showcase.update_columns(created_at: 8.days.ago)
     clone.update_columns(created_at: 8.days.ago)
 
     DemoService.destroy_expired_demo_groups
 
     assert Group.exists?(source.id)
+    assert Group.exists?(showcase.id)
     refute Group.exists?(clone.id)
   end
 
@@ -116,50 +116,50 @@ class DemoServiceTest < ActiveSupport::TestCase
     AppConfig.stub(:locales, locales) do
       TranslationService.stub(:available?, true) do
         TranslationService.stub(:translate_group_content!, ->(group, locale, cache_only) { calls << [group.id, locale, cache_only] }) do
-          2.times { DemoService.refill_queue }
+          2.times { DemoService.refill_queue("cooperatives") }
         end
       end
     end
 
-    assert_equal [[demo_source.id, "de", true]], calls
-    assert_equal ["de"], demo_source.info.fetch("demo_group_locales")
+    assert_equal [[demo_source("cooperatives").id, "de", true]], calls
+    assert_equal ["de"], demo_source("cooperatives").info.fetch("demo_group_locales")
   end
 
   test "refill discards queued demos from an older template" do
-    DemoService.refill_queue
-    old_clone = Group.find(DemoService.demo_group_ids.fetch(0))
+    DemoService.refill_queue("cooperatives")
+    old_clone = Group.find(DemoService.demo_group_ids("cooperatives").fetch(0))
     old_clone.update!(info: old_clone.info.except("demo_group_digest"))
 
-    DemoService.refill_queue
+    DemoService.refill_queue("cooperatives")
 
     refute Group.exists?(old_clone.id)
-    assert_equal 1, DemoService.demo_group_ids.length
-    assert_equal demo_source.info.fetch("demo_group_digest"), Group.find(DemoService.demo_group_ids.fetch(0)).info.fetch("demo_group_digest")
+    assert_equal 1, DemoService.demo_group_ids("cooperatives").length
+    assert_equal demo_source("cooperatives").info.fetch("demo_group_digest"), Group.find(DemoService.demo_group_ids("cooperatives").fetch(0)).info.fetch("demo_group_digest")
   end
 
   test "a changed template replaces its source and queue" do
-    DemoService.refill_queue
-    old_source = demo_source
-    old_clone_id = DemoService.demo_group_ids.fetch(0)
+    DemoService.refill_queue("cooperatives")
+    old_source = demo_source("cooperatives")
+    old_clone_id = DemoService.demo_group_ids("cooperatives").fetch(0)
     old_source.update!(info: old_source.info.merge("demo_group_digest" => "obsolete"))
     old_clone = Group.find(old_clone_id)
     old_clone.update!(info: old_clone.info.merge("demo_group_digest" => "obsolete"))
 
-    DemoService.refill_queue
+    DemoService.refill_queue("cooperatives")
 
     refute Group.exists?(old_source.id)
     refute Group.exists?(old_clone_id)
-    assert_equal DemoGroupTemplateService.template_digest("mobile"), demo_source.info.fetch("demo_group_digest")
+    assert_equal DemoGroupTemplateService.template_digest("cooperatives"), demo_source("cooperatives").info.fetch("demo_group_digest")
   end
 
   test "cached source translations are reused without translating clones" do
     actor = users(:user)
     actor.selected_locale = "de"
-    DemoService.refill_queue
-    source = demo_source
+    DemoService.refill_queue("cooperatives")
+    source = demo_source("cooperatives")
     source.update!(info: source.info.merge("demo_group_locales" => ["de"]))
     assert_equal "de", actor.locale
-    assert DemoService.send(:source_locale_ready?, Group.find(DemoService.demo_group_ids.fetch(0)), "de")
+    assert DemoService.send(:source_locale_ready?, Group.find(DemoService.demo_group_ids("cooperatives").fetch(0)), "de")
     calls = 0
     fake_translation = ->(model:, to:) do
       calls += 1
@@ -169,11 +169,11 @@ class DemoServiceTest < ActiveSupport::TestCase
     TranslationService.stub(:available?, true) do
       TranslationService.stub(:cached, fake_translation) do
         TranslationService.stub(:create, ->(**) { flunk("clone requested a new translation") }) do
-          group = DemoService.take_demo(actor)
+          group = DemoService.take_demo(actor, template_key: "cooperatives")
           assert_equal "Translated name #{source.id}", group.reload.name
           assert_operator calls, :>, 1
           start_tag = group.tags.find_by!(name: "Translated name #{source.tags.find_by!(name: 'Start here').id}")
-          thread = group.discussions.find_by!(title: "Translated title #{source.discussions.find_by!(title: 'Should we try returnable bottles?').id}")
+          thread = group.discussions.find_by!(title: "Translated title #{source.discussions.find_by!(title: 'Should we trial returnable glass bottles? (Start here)').id}")
           assert_equal [start_tag.name], thread.topic.reload.tags
         end
       end
@@ -183,20 +183,20 @@ class DemoServiceTest < ActiveSupport::TestCase
   test "missing translations leave the claimed demo in English" do
     actor = users(:user)
     actor.selected_locale = "de"
-    DemoService.refill_queue
-    source = demo_source
+    DemoService.refill_queue("cooperatives")
+    source = demo_source("cooperatives")
     source.update!(info: source.info.merge("demo_group_locales" => ["de"]))
 
     TranslationService.stub(:available?, true) do
       TranslationService.stub(:cached, nil) do
-        group = DemoService.take_demo(actor)
+        group = DemoService.take_demo(actor, template_key: "cooperatives")
         assert_equal "Oatmilk Cooperative", group.reload.name
       end
     end
   end
 
   test "claiming a demo ignores trial invitation limits for shared demo personas" do
-    DemoService.refill_queue
+    DemoService.refill_queue("cooperatives")
     jamie = User.find_by!(email: "jamie@oatmilk.example")
     prior_recipient_ids = Array.new(UserInviter::DEFAULT_INVITATION_LIMIT) do |index|
       User.create!(name: "Prior Demo #{index}", email: "prior-demo-#{index}@example.test").id
@@ -204,7 +204,7 @@ class DemoServiceTest < ActiveSupport::TestCase
     Notification.create!(
       actor: jamie,
       kind: "poll_reminder",
-      subject: demo_source.polls.first,
+      subject: demo_source("cooperatives").polls.first,
       recipient_user_ids: prior_recipient_ids
     )
     actor = users(:user)
@@ -212,7 +212,7 @@ class DemoServiceTest < ActiveSupport::TestCase
 
     Current.set(request_ip: "203.0.113.10") do
       AppConfig.stub(:app_features, AppConfig.app_features.merge(subscriptions: true)) do
-        group = DemoService.take_demo(actor)
+        group = DemoService.take_demo(actor, template_key: "cooperatives")
         assert group.members.exists?(actor.id)
       end
     end
@@ -221,9 +221,43 @@ class DemoServiceTest < ActiveSupport::TestCase
     assert_equal 0, TrialInvitationRecipient.where(ip_address: "203.0.113.10").count
   end
 
+  test "all four market templates provision and claim cleanly" do
+    actor = users(:user)
+
+    housing = DemoService.take_demo(actor, template_key: "housing")
+    assert_equal "Glenwood Lofts Owners Association", housing.name
+    agm_poll = housing.polls.find_by!(title: "AGM Motion 2: Approve annual budget & 3% reserve fund contribution")
+    assert_equal 50, agm_poll.quorum_pct
+    assert_equal "until_closed", agm_poll.hide_results
+
+    boards = DemoService.take_demo(actor, template_key: "boards")
+    assert_equal "Harbour Community Trust Board", boards.name
+    assert boards.admins.exists?(actor.id)
+
+    member_orgs = DemoService.take_demo(actor, template_key: "member-orgs")
+    assert_equal "Metro Civic Alliance", member_orgs.name
+    stv_poll = member_orgs.polls.find_by!(poll_type: "stv")
+    assert_equal 50, stv_poll.quorum_pct
+    assert_equal "until_closed", stv_poll.hide_results
+  end
+
+  test "public showcase groups refresh atomically at stable handles" do
+    first = DemoService.ensure_public_showcase!(template_key: "housing", handle: "demo-housing")
+    assert_equal "demo-housing", first.handle
+    assert_equal "open", first.group_privacy
+    assert first.info["demo_group_public"]
+    assert first.discussions.all? { |d| !d.topic.private? }
+
+    second = DemoService.ensure_public_showcase!(template_key: "housing", handle: "demo-housing", force: true)
+    refute_equal first.id, second.id
+    assert_equal "demo-housing", second.reload.handle
+    refute Group.exists?(first.id)
+    assert_equal 0, GroupHandleRedirect.where(handle: "demo-housing").count
+  end
+
   private
 
-  def demo_source
-    Group.where("info @> ?", { demo_group_source: true }.to_json).last
+  def demo_source(template_key = DemoService::DEFAULT_TEMPLATE_KEY)
+    Group.where("info @> ?", { demo_group_source: true, demo_group_template: template_key }.to_json).last
   end
 end

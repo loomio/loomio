@@ -11,6 +11,8 @@ class DemoGroupTemplateService
     stv_method
     stv_quota
     stv_seats
+    quorum_pct
+    hide_results
   ].freeze
 
   Result = Data.define(:group, :discussions, :polls, :notifications)
@@ -19,8 +21,8 @@ class DemoGroupTemplateService
     new(template_key: template_key, user: user).create!
   end
 
-  def self.prepare!(template_key:)
-    new(template_key: template_key, user: nil).prepare!
+  def self.prepare!(template_key:, public_showcase: false)
+    new(template_key: template_key, user: nil, public_showcase: public_showcase).prepare!
   end
 
   def self.template_digest(template_key)
@@ -34,6 +36,17 @@ class DemoGroupTemplateService
     group = result.group
     group.update!(info: group.info.merge(
       "demo_group_source" => true,
+      "demo_group_queued" => false,
+      "demo_group_digest" => template_digest(template_key)
+    ))
+    group
+  end
+
+  def self.prepare_public_showcase!(template_key:)
+    result = prepare!(template_key: template_key, public_showcase: true)
+    group = result.group
+    group.update!(info: group.info.merge(
+      "demo_group_public" => true,
       "demo_group_queued" => false,
       "demo_group_digest" => template_digest(template_key)
     ))
@@ -72,9 +85,10 @@ class DemoGroupTemplateService
     notifications.each { |notification| NotificationDeliveryRouter.for(notification).route! }
   end
 
-  def initialize(template_key:, user:)
+  def initialize(template_key:, user:, public_showcase: false)
     @template_key = template_key.to_s
     @user = user
+    @public_showcase = public_showcase
   end
 
   # Provisioning intentionally creates a fresh group on every run. This preserves
@@ -120,6 +134,7 @@ class DemoGroupTemplateService
       )
       group.subscription.update!(owner: user)
       MembershipService.add_member(group: group, user: user)
+      group.add_admin!(user)
       notifications = create_notifications!(load_template.fetch("notifications"), people, discussions, polls)
 
       Result.new(group: group, discussions: discussions, polls: polls, notifications: notifications)
@@ -132,9 +147,9 @@ class DemoGroupTemplateService
     template = load_template
     people = create_people!(template.fetch("people"))
     facilitator = people.fetch(template.fetch("facilitator"))
-    group = create_group!(template, actor: recipient || facilitator, queued: recipient.nil?)
+    group = create_group!(template, actor: recipient || facilitator, queued: recipient.nil? && !public_showcase)
     add_people!(group, people, template.fetch("people"), facilitator)
-    group.membership_for(recipient).update!(admin: false) if recipient
+    group.add_admin!(recipient) if recipient
     create_tags!(group, template.fetch("tags", []))
 
     discussions = create_discussions!(template.fetch("discussions"), group, people)
@@ -156,7 +171,7 @@ class DemoGroupTemplateService
     Result.new(group: group, discussions: discussions, polls: polls, notifications: notifications)
   end
 
-  attr_reader :template_key, :user
+  attr_reader :template_key, :user, :public_showcase
 
   def load_template
     unless template_key.match?(TEMPLATE_KEY_PATTERN)
@@ -178,7 +193,7 @@ class DemoGroupTemplateService
         new_person.detected_locale = "en"
         new_person.experiences = { hideOnboarding: true }
       end
-      attach_person_avatar!(person, attributes.fetch("avatar"))
+      attach_person_avatar!(person, attributes["avatar"]) if attributes["avatar"].present?
       [ attributes.fetch("key"), person ]
     end
   end
@@ -211,9 +226,9 @@ class DemoGroupTemplateService
       name: template.fetch("name"),
       description: template.fetch("description"),
       description_format: "md",
-      group_privacy: template.fetch("group_privacy"),
+      group_privacy: public_showcase ? "open" : template.fetch("group_privacy"),
       membership_granted_upon: template.fetch("membership_granted_upon"),
-      discussion_privacy_options: "private_only",
+      discussion_privacy_options: public_showcase ? "public_only" : "private_only",
       members_can_add_members: false,
       members_can_add_guests: false,
       creator: actor,
@@ -221,6 +236,7 @@ class DemoGroupTemplateService
       info: {
         "demo_group_template" => template_key,
         "demo_group_queued" => queued,
+        "demo_group_public" => public_showcase,
         "demo_group_recipient_id" => user&.id
       }
     )
@@ -266,7 +282,7 @@ class DemoGroupTemplateService
       discussion = DiscussionService.create(
         params: {
           group_id: group.id,
-          private: true,
+          private: !public_showcase,
           max_depth: 3,
           tags: definition.fetch("tags", []),
           polls_one_at_a_time: false,

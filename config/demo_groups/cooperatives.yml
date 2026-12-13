@@ -1,0 +1,278 @@
+# Draft template for: Self-Managing Teams & Cooperatives (/demo/cooperatives)
+# Target location in loomio: config/demo_groups/cooperatives.yml (aliased from `mobile` for backwards compatibility)
+# Notes:
+# - Rebuilt fresh to align with loomio-website/src/self-managing-orgs.njk (advice process, consent, objections that make plans stronger, worker co-op ownership).
+# - Reuses existing Oatmilk Cooperative cover, logo, and persona avatars cleanly.
+
+name: Oatmilk Cooperative
+description: |
+  We're a 24-person worker cooperative making oat milk for local cafes. We use Loomio for advice, consent, and shared decisions—without a boss having the last word.
+
+  Objections aren't roadblocks here; they help us spot risks early, improve proposals together, and keep moving without endless meetings.
+group_privacy: closed
+membership_granted_upon: invitation
+cover_photo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-cover.jpg
+logo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-logo.png
+tags: [Start here, Advice & Consent, Operations, Surplus]
+
+facilitator: jamie
+people:
+  - key: jamie
+    name: Jamie Chen
+    title: Operations & Facilitation
+    email: jamie@oatmilk.example
+    username: jamie_oatmilk
+    avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
+  - key: samira
+    name: Samira Patel
+    title: Production Lead
+    email: samira@oatmilk.example
+    username: samira_oatmilk
+    avatar: vue/tests/playwright/assets/avatars/samira-patel.png
+  - key: alex
+    name: Alex Morgan
+    title: Cafe Partnerships
+    email: alex@oatmilk.example
+    username: alex_oatmilk
+    avatar: vue/tests/playwright/assets/avatars/alex-morgan.png
+  - key: tessa
+    name: Tessa van Dijk
+    title: Delivery & Logistics
+    email: tessa@oatmilk.example
+    username: tessa_oatmilk
+  - key: mateo
+    name: Mateo Silva
+    title: Finance Circle
+    email: mateo@oatmilk.example
+    username: mateo_oatmilk
+  - key: chloe
+    name: Chloe Nguyen
+    title: Quality & Food Safety
+    email: chloe@oatmilk.example
+    username: chloe_oatmilk
+  - key: benji
+    name: Benji Osei
+    title: Production
+    email: benji@oatmilk.example
+    username: benji_oatmilk
+  - key: freya
+    name: Freya Lindstrom
+    title: People & Care Circle
+    email: freya@oatmilk.example
+    username: freya_oatmilk
+  - key: rajan
+    name: Rajan Verma
+    title: Equipment Maintenance
+    email: rajan@oatmilk.example
+    username: rajan_oatmilk
+
+discussions:
+  - key: start_here
+    actor: samira
+    title: Should we trial returnable glass bottles? (Start here)
+    tags: [Start here]
+    description: |
+      Three local cafes asked if we could deliver oat milk in returnable glass bottles. We keep fast day-to-day chat in Signal, and bring foundational co-op decisions here—starting with a quick **Sense Check** to surface questions before writing a full proposal.
+
+      Try casting a vote below—or explore the consent proposal and 10-point surplus dot vote to see how we make shared decisions without a boss.
+
+      ---
+
+      ### Ready to try Loomio with your team or co-op?
+      1. **Start a free trial** and invite **3–5 teammates** (or one circle/working group) first.
+      2. **Pick one real decision**—an advice check, a roster change, or a spending proposal—and take it all the way to an Outcome email.
+      3. **Bring in the whole team** once you have one real decision everyone can see.
+
+  - key: winter_roster_advice
+    actor: samira
+    title: "Advice process: 4-day production roster for winter"
+    tags: [Operations]
+    description_format: html
+    description: |
+      <p>Demand dips slightly in winter, and several production teammates asked to test a compressed <strong>4-day production week</strong> (Monday–Thursday, 9-hour shifts) so everyone gets Fridays off without cutting pay or cafe deliveries.</p>
+      <table><thead><tr><th>Day</th><th>Shift</th><th>Output</th></tr></thead><tbody>
+      <tr><td>Mon – Wed</td><td>07:00 – 16:30</td><td>Full batching &amp; bottling</td></tr>
+      <tr><td>Thursday</td><td>07:00 – 16:30</td><td>Final bottling + Friday morning cafe dispatch prep</td></tr>
+      <tr><td>Friday</td><td>Off (1 on-call driver for urgent top-ups)</td><td>Zero missed deliveries</td></tr>
+      </tbody></table>
+      <p>Following our advice process, we gathered input from delivery drivers and cafe partners before running a 4-week trial.</p>
+      <h3>Trial Checklist</h3>
+      <ul><li>[x] <strong>Alex:</strong> Confirm Thursday afternoon delivery window with top 10 cafes.</li><li>[x] <strong>Samira:</strong> Set up rotating Friday morning on-call driver roster.</li><li>[ ] <strong>Jamie:</strong> Open week-4 retrospective thread using our <em>Retrospective</em> template.</li></ul>
+
+  - key: workspace_move
+    actor: alex
+    title: "Consent proposal: Move to The Orchard workshop"
+    tags: [Advice & Consent]
+    description: |
+      Our current site is cramped and adds an hour to several teammates' commutes. After comparing three locations, **The Orchard** fits our budget (£2,900/month), has loading-bay access, and cuts average commute time in half.
+
+      We use **Consent** ("safe enough to try") for major operational moves: please raise an **Objection** if you see a risk that makes this plan unsafe to try, so we can solve it together before signing the lease.
+
+  - key: surplus_allocation
+    actor: jamie
+    title: How should we invest our Q3 cooperative surplus?
+    tags: [Surplus]
+    description: |
+      After setting aside our 20% emergency reserve and member patronage dividend, we have **£15,000** in Q3 surplus to reinvest in the cooperative.
+
+      Use the **Dot Vote** below to signal where you'd prioritize this £15,000. The top two options will go forward into concrete proposals.
+
+comments:
+  - discussion: start_here
+    actor: alex
+    body: Starting with just three cafes keeps the risk tiny—they're happy to collect empty bottles and hand them back to our driver on the next delivery.
+    reactions:
+      - {person: jamie, emoji: "👍"}
+  - discussion: start_here
+    actor: samira
+    body: We have room to wash a small batch. I'll check the food-safety signoff steps before we turn this into a formal proposal.
+
+  - discussion: winter_roster_advice
+    actor: alex
+    body: Checked with our top 10 cafes—Thursday afternoon delivery works for 9 of them, and one rotating driver on Friday morning handles the last one easily.
+    reactions:
+      - {person: samira, emoji: "❤️"}
+
+  - discussion: workspace_move
+    actor: jamie
+    body: Lease terms are clean (12 days of overlap with our current site so we don't lose a single production day).
+
+polls:
+  - key: bottle_trial_sense_check
+    discussion: start_here
+    actor: jamie
+    poll_type: check
+    title: Is the 6-week returnable bottle trial worth developing?
+    details: This is a sense check, not final approval. Let us know if the idea looks promising and what questions we should answer first.
+    options: [looks_good, not_sure, concerned]
+    closing_in_days: 7
+    votes:
+      - person: jamie
+        choice: looks_good
+        reason: Small, reversible experiment that gives us real customer data.
+      - person: samira
+        choice: not_sure
+        reason: Looks promising once we confirm the bottle-washing food-safety checklist.
+      - person: alex
+        choice: looks_good
+        reason: Three partner cafes are keen to pilot it next month.
+      - person: tessa
+        choice: looks_good
+        reason: Returning crates on the regular delivery route adds almost no extra mileage.
+      - person: mateo
+        choice: looks_good
+        reason: Easy to cap trial spend at £600 so financial risk stays tiny.
+      - person: chloe
+        choice: not_sure
+        reason: Happy to draft the sanitization SOP before we commit.
+      - person: benji
+        choice: looks_good
+        reason: Great alignment with our zero-waste co-op values.
+
+  - key: winter_roster_decision
+    discussion: winter_roster_advice
+    actor: samira
+    poll_type: proposal
+    title: "Proposal: Run a 4-week trial of the 4-day winter production roster"
+    details: Shift production to Mon–Thu (07:00–16:30) with one rotating Friday morning driver for urgent cafe top-ups, and review after 4 weeks.
+    options: [consent, objection]
+    closing_in_days: 4
+    closed: true
+    outcome: |
+      **Consent reached (3–0).** We're starting the 4-week trial next Monday with rotating Friday driver cover. Samira will open a retrospective thread at the end of week 4 to decide whether to make it permanent for winter.
+    votes:
+      - person: samira
+        choice: consent
+        reason: Production team is energized and output stays identical.
+      - person: alex
+        choice: consent
+        reason: Cafes are happy with Thursday delivery plus Friday backup.
+      - person: jamie
+        choice: consent
+        reason: Safe to try for 4 weeks with a clear review date.
+
+  - key: office_consent
+    discussion: workspace_move
+    actor: alex
+    poll_type: proposal
+    title: "Consent: Sign lease for The Orchard workshop (moving 21 Dec)"
+    details: |
+      Sign the 24-month lease at The Orchard (£2,900/month) with 12 days overlap and a permitted partition wall creating a private room beside the entrance for partner meetings and sensitive 1-on-1s.
+    options: [consent, objection]
+    closing_in_days: 7
+    votes:
+      - person: jamie
+        choice: consent
+        reason: Within budget, better commute, and clean overlap for moving equipment.
+      - person: alex
+        choice: consent
+        reason: Best loading-bay access of all three sites we toured.
+      - person: samira
+        choice: objection
+        reason: The open floor plan has no private room for supplier negotiations or sensitive teammate check-ins. We need that solved before signing.
+    vote_changes:
+      - person: samira
+        choice: consent
+        reason: Landlord approved the partition wall for the entrance room—that resolves my objection completely.
+
+  - key: surplus_dot_vote
+    discussion: surplus_allocation
+    actor: jamie
+    poll_type: dot_vote
+    title: Prioritize £15,000 Q3 cooperative surplus
+    details: You have 10 points to distribute across the co-op's priorities. Weigh the tradeoffs and put more points on what will help the cooperative most this quarter.
+    options:
+      - "Upgraded oat-milling filter (faster batches)"
+      - "Electric delivery cargo bike"
+      - "Team learning & facilitation fund"
+      - "Emergency reserve top-up"
+    points_per_voter: 10
+    closing_in_days: 6
+    votes:
+      - person: jamie
+        choice: {"Upgraded oat-milling filter (faster batches)": 4, "Team learning & facilitation fund": 4, "Emergency reserve top-up": 2}
+        reason: Investing in facilitation skills and a solid reserve pays off across every decision we make.
+      - person: samira
+        choice: {"Upgraded oat-milling filter (faster batches)": 6, "Electric delivery cargo bike": 2, "Emergency reserve top-up": 2}
+        reason: The upgraded filter cuts 90 minutes off every batch day.
+      - person: alex
+        choice: {"Electric delivery cargo bike": 5, "Upgraded oat-milling filter (faster batches)": 3, "Team learning & facilitation fund": 2}
+        reason: Cargo bike unlocks zero-emission inner-city cafe runs.
+      - person: tessa
+        choice: {"Electric delivery cargo bike": 6, "Upgraded oat-milling filter (faster batches)": 2, "Emergency reserve top-up": 2}
+        reason: Cuts parking headaches downtown by half.
+      - person: mateo
+        choice: {"Emergency reserve top-up": 5, "Upgraded oat-milling filter (faster batches)": 3, "Team learning & facilitation fund": 2}
+        reason: Strengthening our reserve gives us breathing room ahead of the workshop move.
+      - person: chloe
+        choice: {"Upgraded oat-milling filter (faster batches)": 5, "Team learning & facilitation fund": 3, "Emergency reserve top-up": 2}
+        reason: Better filter also improves batch consistency.
+      - person: freya
+        choice: {"Team learning & facilitation fund": 5, "Emergency reserve top-up": 3, "Electric delivery cargo bike": 2}
+        reason: Supporting newer worker-owners to facilitate rounds builds long-term resilience.
+      - person: rajan
+        choice: {"Upgraded oat-milling filter (faster batches)": 6, "Emergency reserve top-up": 4}
+        reason: Our current filter is our biggest maintenance bottleneck.
+
+poll_comments:
+  - key: partition_check
+    poll: office_consent
+    parent_vote_by: samira
+    actor: jamie
+    body: Great catch, Samira—Alex and I checked the floor plan and the landlord just confirmed we can add a partition wall to the room beside the entrance. Would that give you the private space you need?
+  - key: partition_agreed
+    poll: office_consent
+    reply_to: partition_check
+    actor: samira
+    body: Yes, as long as the partition goes in before we move. Thanks for checking so quickly—switching to Consent!
+
+notifications:
+  - kind: poll_reminder
+    poll: bottle_trial_sense_check
+    actor: jamie
+  - kind: new_discussion
+    discussion: workspace_move
+    actor: alex
+  - kind: poll_reminder
+    poll: surplus_dot_vote
+    actor: jamie

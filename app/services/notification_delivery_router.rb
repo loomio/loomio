@@ -207,9 +207,12 @@ class NotificationDeliveryRouter
     end
   end
 
-  # Filter complaints and production demo addresses before creating delivery rows.
-  # ApplicationMailer repeats these checks for queued and directly sent mail.
+  # Filter complaints, demo-plan groups, and production demo addresses before
+  # creating delivery rows. ApplicationMailer repeats address checks for queued
+  # and directly sent mail.
   def email_recipients_deliverable(email_recipients)
+    return [] if subject_group&.is_demo?
+
     user_ids = Array(email_recipients).map(&:id)
     return [] if user_ids.empty?
 
@@ -241,6 +244,8 @@ class NotificationDeliveryRouter
     model = subject_model
     if model.respond_to?(:group)
       model.group
+    else
+      subject_topic&.group
     end
   end
 

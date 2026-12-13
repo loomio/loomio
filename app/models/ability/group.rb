@@ -28,11 +28,14 @@ module Ability::Group
     end
 
     can [:update,
-         :email_members,
          :publish,
          :export,
          :view_pending_invitations], ::Group do |group|
       group.admins.exists?(user.id)
+    end
+
+    can [:email_members], ::Group do |group|
+      !group.is_demo? && group.admins.exists?(user.id)
     end
 
     can :destroy, ::Group do |group|
@@ -52,7 +55,7 @@ module Ability::Group
     end
 
     can [:add_guests], ::Group do |group|
-      user.email_verified? && group.subscription_active? &&
+      !group.is_demo? && user.email_verified? && group.subscription_active? &&
       ((group.members_can_add_guests && group.members.exists?(user.id)) || group.admins.exists?(user.id))
     end
 
@@ -60,12 +63,14 @@ module Ability::Group
          :invite_people,
          :announce,
          :manage_membership_requests], ::Group do |group|
-      (group.members_can_add_members? && group.members.exists?(user.id)) ||
-        group.admins.exists?(user.id)
+      !group.is_demo? &&
+        ((group.members_can_add_members? && group.members.exists?(user.id)) ||
+          group.admins.exists?(user.id))
     end
 
     can [:notify], ::Group do |group|
-      (group.members_can_announce && group.members.exists?(user.id)) || group.admins.exists?(user.id)
+      !group.is_demo? &&
+        ((group.members_can_announce && group.members.exists?(user.id)) || group.admins.exists?(user.id))
     end
 
     # please note that I don't like this duplication either.

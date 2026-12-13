@@ -12,11 +12,15 @@ class DemoGroupTemplateServiceTest < ActiveSupport::TestCase
     assert_equal "demo", result.group.subscription.plan
     assert_equal user, result.group.subscription.owner
     assert result.group.members.exists?(user.id)
-    refute result.group.admins.exists?(user.id)
+    assert result.group.admins.exists?(user.id)
+    assert user.ability.can?(:update, result.group)
     refute result.group.members_can_add_members?
     refute result.group.members_can_add_guests?
     refute user.ability.can?(:add_members, result.group)
+    refute user.ability.can?(:invite_people, result.group)
     refute user.ability.can?(:add_guests, result.group)
+    refute user.ability.can?(:email_members, result.group)
+    refute user.ability.can?(:notify, result.group)
     assert_equal 4, result.group.members.count
     assert result.group.logo.attached?
     assert result.group.cover_photo.attached?

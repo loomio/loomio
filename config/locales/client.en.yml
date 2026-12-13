@@ -123,6 +123,23 @@ en:
     try_voting_to_see_it_work: Try voting in a proposal to get a sense of how Loomio works.
     delete_will_be_deleted_in_x_days: This demo will be deleted in %{x} days.
     to_use_loomio_with_your_org_start_trial: When you're ready to try Loomio with your organization, start a free trial.
+    choose_demo_title: Choose an example group
+    choose_demo_subtitle: Pick the demo that best matches your organization. You'll be a group admin in your own private copy.
+    public_demo_title: Live Loomio example
+    public_demo_description: Browse how a real group uses Loomio. Ready to try it with your own group?
+    private_demo_title: Private demo group
+    private_demo_description: You're a group admin here, so feel free to try settings, templates, and polls. Start a free trial to invite real teammates and send email notifications.
+    try_interactive_copy: Try an interactive copy
+    start_your_own_group: Start your own group
+    demo_markets:
+      boards_title: Boards & Committees
+      boards_subtitle: Nonprofit boards, trustees, and cross-org networks deciding between meetings.
+      housing_title: Coliving, HOAs & Stratas
+      housing_subtitle: Condo boards, strata councils, and housing communities running motions and AGMs.
+      member_orgs_title: Member Organizations
+      member_orgs_subtitle: Associations, unions, clubs, and chapters running proposals and STV elections.
+      cooperatives_title: Self-Managing Teams & Cooperatives
+      cooperatives_subtitle: Worker co-ops and sociocratic teams using advice, consent, and dot voting.
     templates: Templates
     make_a_copy: Make a copy
     invalid_template_file: This is not a valid Loomio template file
