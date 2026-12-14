@@ -1,89 +1,125 @@
-# Draft template for: Coliving Communities, HOAs & Stratas (/demo/housing)
-# Target location in loomio: config/demo_groups/housing.yml
-# Notes:
-# - Currently references placeholder avatar/cover paths from existing demo assets; replace with housing-specific artwork before shipping.
-# - Uses `hide_results_until_closed: true` on the AGM formal motion (requires adding to POLL_CONFIGURATION_KEYS in DemoGroupTemplateService).
-
 name: Glenwood Lofts Owners Association
 description: |
-  A shared space for Glenwood Lofts owners and our Board to discuss building issues, vote on motions, and keep a clear record of every decision.
+  Welcome to the **Glenwood Lofts Owners Association** example group—a 32-unit condominium and strata community using Loomio for Board motions between meetings, contractor quotes, quarterly Council reports, and Annual General Meeting (AGM) pre-voting.
 
-  We keep day-to-day neighbor banter in chat and bring spending, policies, and AGM motions here—so busy or remote owners can read the context, ask questions, and vote by web or email.
+  Browse the threads below to see how an 8-motion AGM, a contractor quote with PDF attachment, and a policy revision all stay in one permanent, searchable record.
 group_privacy: closed
 membership_granted_upon: invitation
 cover_photo: config/demo_groups/assets/housing-cover.jpg
 logo: config/demo_groups/assets/housing-logo.jpg
-tags: [Start here, Board motions, Maintenance, AGM]
-
 facilitator: elena
+
+tags:
+  - Start here
+  - Board motions
+  - Maintenance
+  - AGM
+  - Council reports
+
 people:
   - key: elena
-    name: Elena Vasquez
-    title: Board President
-    email: elena@glenwoodlofts.example
+    name: Elena Alvarez
     username: elena_glenwood
-    avatar: vue/tests/playwright/assets/avatars/samira-patel.png
-  - key: david
-    name: David Okafor
-    title: Treasurer
-    email: david@glenwoodlofts.example
-    username: david_glenwood
+    email: elena@glenwoodlofts.example
+    title: Board President · Unit 6A
     avatar: vue/tests/playwright/assets/avatars/alex-morgan.png
+  - key: david
+    name: David Chen
+    username: david_glenwood
+    email: david@glenwoodlofts.example
+    title: Treasurer · Unit 3B
+    avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
   - key: priya
     name: Priya Nair
-    title: Secretary · Unit 4B
-    email: priya@glenwoodlofts.example
     username: priya_glenwood
-    avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
+    email: priya@glenwoodlofts.example
+    title: Secretary · Unit 4B
+    avatar: vue/tests/playwright/assets/avatars/samira-patel.png
   - key: marcus
     name: Marcus Reid
-    title: Owner · Unit 2A
-    email: marcus@glenwoodlofts.example
     username: marcus_glenwood
+    email: marcus@glenwoodlofts.example
+    title: Council Member · Unit 2A
+    avatar: config/demo_groups/assets/avatar-01.jpg
   - key: hannah
-    name: Hannah Kowalski
-    title: Owner · Unit 3C
-    email: hannah@glenwoodlofts.example
+    name: Hannah Brooks
     username: hannah_glenwood
+    email: hannah@glenwoodlofts.example
+    title: Owner · Unit 3C
+    avatar: config/demo_groups/assets/avatar-03.jpg
   - key: kenji
-    name: Kenji Takahashi
-    title: Owner · Unit 5A
-    email: kenji@glenwoodlofts.example
+    name: Kenji Sato
     username: kenji_glenwood
+    email: kenji@glenwoodlofts.example
+    title: Owner · Unit 5A
+    avatar: config/demo_groups/assets/avatar-04.jpg
   - key: sofia
-    name: Sofia Morales
-    title: Owner · Unit 1A
-    email: sofia@glenwoodlofts.example
+    name: Sofia Rossi
     username: sofia_glenwood
+    email: sofia@glenwoodlofts.example
+    title: Owner · Unit 1A
+    avatar: config/demo_groups/assets/avatar-05.jpg
   - key: owen
-    name: Owen Gallagher
-    title: Owner · Unit 4A
-    email: owen@glenwoodlofts.example
+    name: Owen Walsh
     username: owen_glenwood
+    email: owen@glenwoodlofts.example
+    title: Owner · Unit 4A
+    avatar: config/demo_groups/assets/avatar-06.jpg
   - key: rachel
-    name: Rachel Brooks
-    title: Owner · Unit 2C
-    email: rachel@glenwoodlofts.example
+    name: Rachel Kim
     username: rachel_glenwood
+    email: rachel@glenwoodlofts.example
+    title: Owner · Unit 2C
+    avatar: config/demo_groups/assets/avatar-07.jpg
+  - key: tariq
+    name: Tariq Hassan
+    username: tariq_glenwood
+    email: tariq@glenwoodlofts.example
+    title: Property Manager (External)
+    avatar: config/demo_groups/assets/avatar-08.jpg
 
 discussions:
   - key: start_here
     actor: elena
-    title: Welcome to Glenwood Lofts — try voting & see how to launch your own group
+    title: "Start here: Explore this HOA & Strata example group"
     tags: [Start here]
     description: |
-      This example shows how an HOA, condo board, or strata community uses Loomio between meetings.
+      Welcome to **Glenwood Lofts**, an example condo and strata community group.
 
-      - **No extra app required:** Owners can reply straight from email, tap a vote link dropped into iMessage or WhatsApp, or sign in with Google/email code—no passwords to remember.
-      - **Automatic reminders & clean minutes:** Loomio nudges anyone who hasn't voted 24 hours before closing, and every motion ends with a clear **Outcome** you can paste directly into monthly Board minutes.
-      - **Try it now:** Cast a vote in the quick meeting poll below or in the open parking policy motion.
+      ### What to explore in this group
+      - **Notice of AGM and Voting:** All 8 statutory AGM motions in **one** thread (use the right-hand **Jump to** sidebar to navigate by agenda item), with formal resolution tables, outcomes, and attached financial statements.
+      - **Courtyard lighting quote:** A between-meeting Board approval with a 3-quote comparison table, courtyard photo, and itemized vendor PDF.
+      - **Visitor parking & EV policy:** See how an owner's accessibility concern led to a revised motion and a changed vote before closing.
+      - **Q3 Council report & building priorities:** Transparent quarterly updates plus a Dot Vote to gather owner priorities before requesting quotes.
 
       ---
 
-      ### Ready to try this with your own community?
-      1. **Start a free trial** and invite **3–5 core people** (your Board or Strata Council) first.
-      2. **Pick one real upcoming decision**—like approving a maintenance quote or choosing a meeting date—and run it through to an Outcome email.
-      3. **Invite all owners** once the Board is comfortable, with a short note explaining they can participate right from email.
+      ### Ready to try this with your own Board or building?
+      1. **Start a free trial** and invite **3–5 Board or Council members** first (plus your property manager—external email domains work seamlessly).
+      2. **Run one real decision** (a contractor quote, minutes approval, or scheduling your next meeting) through to a recorded Outcome.
+      3. **Bring in all owners** once the Board is comfortable—less tech-savvy owners can reply directly by email and click vote buttons right from their inbox.
+
+  - key: annual_general_meeting
+    actor: elena
+    title: Notice of AGM and Voting — Annual General Meeting
+    tags: [AGM]
+    files:
+      - config/demo_groups/assets/Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf
+    description_format: html
+    description: |
+      <h2>The Owners of Glenwood Lofts</h2>
+      <p><strong>Owners Association Scheme:</strong> GL-4082<br>
+      <strong>Annual General Meeting:</strong> Wednesday, 7:00 PM (Hybrid: Courtyard Lounge &amp; Zoom)<br>
+      <strong>Online pre-voting closes:</strong> Tuesday, 7:00 PM (24 hours before the live meeting)</p>
+      <p>The agenda below sets out all eight formal motions to be considered, along with supporting documentation. You can ask questions, review the attached Annual Financial Statements &amp; Budget PDF, and cast your vote on each motion prior to the meeting.</p>
+      <p>During the live Zoom/in-person meeting, votes collected in Loomio will be combined with votes from Owners attending live. The final call for Council of Owners nominations will also be taken at the meeting.</p>
+      <h3>Quorum</h3>
+      <p>A quorum is reached when at least <strong>50% of unit owners</strong> are either present at the meeting or have voted online in Loomio. If a quorum is not present after 30 minutes from the scheduled start time, the owners present constitute a quorum in accordance with our bylaws.</p>
+      <h3>Supporting Documents</h3>
+      <ul>
+        <li><strong>Annual Financial Statements &amp; 2026 Proposed Budget</strong> (attached PDF below)</li>
+        <li>General Meeting Proxy &amp; Resolutions Policy (filed in the <em>AGM</em> tag archive)</li>
+      </ul>
 
   - key: courtyard_lighting_quote
     actor: david
@@ -93,14 +129,14 @@ discussions:
       - config/demo_groups/assets/BrightPath-LED-Courtyard-Quote-2026.pdf
     description_format: html
     description: |
-      <p>Three courtyard bollards have failed and the west stairwell needs repainting before winter. I collected three quotes from licensed contractors so the Board can approve one between monthly meetings (BrightPath's itemized PDF quote is attached below).</p>
-      <p><img src="demo-asset:config/demo_groups/assets/housing-courtyard-lighting.jpg" alt="Mockup of warm 2700K LED bollard pathway lighting in the courtyard at dusk"></p>
+      <p>Three courtyard pathway fixtures have failed and the west stairwell needs repainting before winter. @tariq_glenwood and I collected three quotes from licensed contractors so the Board can approve one between monthly meetings (BrightPath's itemized PDF quote is attached below).</p>
+      <p><img src="demo-asset:config/demo_groups/assets/housing-courtyard-lighting.jpg" alt="Glenwood Lofts brick courtyard walkway and overhead pathway lighting"></p>
       <table><thead><tr><th>Contractor</th><th>Scope</th><th>Quote</th><th>Availability</th></tr></thead><tbody>
-      <tr><td><strong>BrightPath Electrical &amp; Paint</strong></td><td>Replace 6 LED bollards + west stairwell repaint (2-yr warranty)</td><td>$6,450</td><td>Next week</td></tr>
-      <tr><td>Metro Strata Services</td><td>Replace 6 bollards + repaint</td><td>$7,900</td><td>In 3 weeks</td></tr>
-      <tr><td>Harbour Maintenance Co.</td><td>Bollards only (no painting)</td><td>$4,800</td><td>In 2 weeks</td></tr>
+      <tr><td><strong>BrightPath Electrical &amp; Paint</strong></td><td>Replace 6 LED fixtures + west stairwell repaint (2-yr warranty)</td><td>$6,450</td><td>Next week</td></tr>
+      <tr><td>Metro Strata Services</td><td>Replace 6 fixtures + repaint</td><td>$7,900</td><td>In 3 weeks</td></tr>
+      <tr><td>Harbour Maintenance Co.</td><td>Fixtures only (no painting)</td><td>$4,800</td><td>In 2 weeks</td></tr>
       </tbody></table>
-      <p>Funds are available in this year's <strong>Common Area Maintenance</strong> budget ($8,500 remaining). Once approved, Priya will record the outcome in the monthly Board minutes.</p>
+      <p>Funds are available in this year's <strong>Common Area Maintenance</strong> budget ($8,500 remaining). Once approved, @priya_glenwood will record the outcome in the monthly Board minutes.</p>
 
   - key: guest_parking_policy
     actor: elena
@@ -113,245 +149,361 @@ discussions:
 
       Please share any concerns in the comments or in your vote—we can adjust the wording before the motion closes.
 
-  - key: annual_general_meeting
+  - key: council_report_priorities
     actor: priya
-    title: Notice of Annual General Meeting (AGM) — Pre-discussion & Motions
-    tags: [AGM]
-    files:
-      - config/demo_groups/assets/Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf
-    description_format: html
+    title: Q3 Council of Owners Report & Next Year's Building Priorities
+    tags: [Council reports, Maintenance]
     description: |
-      <h2>Annual General Meeting — Notice &amp; Pre-voting</h2>
-      <p>Not every owner can make the Tuesday evening Zoom/in-person AGM. <mark data-color="yellow">Use this thread to ask questions and suggest amendments first, then cast your formal vote before the meeting closes.</mark></p>
-      <h3>AGM Agenda</h3>
-      <table><thead><tr><th>Item</th><th>Action</th><th>Lead</th></tr></thead><tbody>
-      <tr><td>1. Previous AGM minutes</td><td>Formal motion (50% quorum)</td><td>Priya</td></tr>
-      <tr><td>2. Annual budget &amp; 3% reserve contribution</td><td>Formal motion (50% quorum, results hidden until closed)</td><td>David</td></tr>
-      <tr><td>3. Building priorities for next year</td><td>Owner input before drafting quotes</td><td>Elena</td></tr>
-      </tbody></table>
-      <p><mark data-color="green">Tip for Strata &amp; HOA admins:</mark> Save a thread like this as a <strong>Template</strong> so you can reuse your AGM notice and motions every year. After voting closes, export timestamped results (CSV/JSON) or use <strong>Print thread</strong> to save a complete PDF for your official minute book.</p>
+      Here is our quarterly summary of what the Council of Owners has completed over the last three months, plus an advisory **Dot Vote** to help us prioritize which capital projects to gather contractor quotes for next year.
+
+      ### Completed this quarter
+      - **Roof & gutter inspection:** Cleared west-wing downpipes and resealed two flashing joints ($1,150 from routine maintenance).
+      - **Elevator service contract:** Renewed on a flat 2-year rate with a 4-hour emergency callout SLA.
+      - **Reserve study check-in:** @david_glenwood confirmed our 10-year reserve fund is 94% funded against schedule.
+
+      Use the Dot Vote below to show where you'd like the Council to focus quotes for next year.
 
 comments:
+  - discussion: annual_general_meeting
+    key: agm_reserve_q
+    actor: kenji
+    body: "@david_glenwood Thanks for attaching the full budget breakdown. Quick question on the +3% reserve contribution: does that keep us on track for the 2028 elevator modernization without needing a special levy?"
+  - discussion: annual_general_meeting
+    actor: david
+    reply_to: agm_reserve_q
+    body: "@kenji_glenwood Yes—based on last year's reserve study, adding $1,000/yr now keeps our reserve balance ~$14,000 above the projected 2028 elevator cost, avoiding a special assessment."
+    reactions:
+      - {person: kenji, emoji: "👍"}
+      - {person: hannah, emoji: "🙌"}
+      - {person: elena, emoji: "👍"}
+
   - discussion: courtyard_lighting_quote
+    key: lighting_q
     actor: priya
-    body: Thanks for lining up all three quotes, David. Does BrightPath's quote include disposing of the old fittings and matching the existing warm-white light temperature?
+    body: "@david_glenwood Thanks for lining up all three quotes. Does BrightPath's quote include disposing of the old fittings and matching the warm-white light temperature?"
   - discussion: courtyard_lighting_quote
     actor: david
-    body: Yes—disposal is included and they confirmed 2700K warm-white LEDs so it won't glare into ground-floor windows.
+    reply_to: lighting_q
+    body: "@priya_glenwood Yes—disposal is included (line 4 in the attached PDF) and they confirmed 2700K warm-white shielded LEDs so there's no glare into ground-floor bedrooms."
     reactions:
       - {person: priya, emoji: "👍"}
+      - {person: sofia, emoji: "❤️"}
+  - discussion: courtyard_lighting_quote
+    actor: tariq
+    body: "I've worked with BrightPath on two other buildings this year—their crew is tidy, insured, and they keep the courtyard walkway open during install."
+    reactions:
       - {person: elena, emoji: "👍"}
+      - {person: marcus, emoji: "👍"}
 
   - discussion: guest_parking_policy
     actor: david
-    body: The 48-hour visitor pass limit makes sense, and charging $0.25/kWh at the EV bays will cover our common-area electricity bill cleanly.
+    body: "The 48-hour visitor pass limit makes sense, and charging $0.25/kWh at the EV bays covers our common-area electricity bill cleanly without subsidizing charging from general levies."
   - discussion: guest_parking_policy
     key: accessibility_question
-    actor: priya
-    body: "One watch-out: Unit 1A has a visiting nurse three mornings a week. Can we exempt Bay 1 (closest to the lift) for medical/carer visits without needing to register a pass every time?"
+    actor: sofia
+    body: "@elena_glenwood One watch-out: Unit 1A has a visiting nurse three mornings a week. Can we exempt Bay 1 (closest to the lift) for medical/carer visits without needing to register a pass every single time?"
   - discussion: guest_parking_policy
     actor: elena
     reply_to: accessibility_question
-    body: Great catch, Priya. Let's reserve Bay 1 as a priority carer/accessibility visitor bay with a standing pass issued by the Secretary.
+    body: "@sofia_glenwood Great catch—thank you for flagging that. I'll update the proposal to reserve Bay 1 as a priority carer/accessibility visitor bay with a standing pass issued by @priya_glenwood."
+    reactions:
+      - {person: sofia, emoji: "❤️"}
+      - {person: priya, emoji: "👍"}
+      - {person: rachel, emoji: "💡"}
+
+  - discussion: council_report_priorities
+    actor: hannah
+    body: "Really appreciate these quarterly updates @priya_glenwood—much easier to follow than waiting for the AGM once a year."
     reactions:
       - {person: priya, emoji: "❤️"}
-
-  - discussion: annual_general_meeting
-    actor: david
-    body: The full FY financial statement and reserve fund study are ready for review. Happy to answer any line-item questions here ahead of the AGM so we don't spend 45 minutes reading spreadsheets live.
-    reactions:
-      - {person: elena, emoji: "👍"}
+      - {person: owen, emoji: "👍"}
 
 polls:
-  - key: owners_walkthrough_time
+  - key: next_board_meeting
     discussion: start_here
     actor: elena
     poll_type: meeting
-    title: Pick a time for the Q2 building walkthrough & coffee
-    details: Mark the times that work for you. A quick scheduling poll like this is the easiest first poll to try with a new group.
+    title: "When works for our next monthly Board & Owners Q&A?"
+    details: "Pick all times that work for you. Loomio adjusts automatically for each person's time zone."
     meeting_duration: 60
-    meeting_times:
-      - {day_offset: 2, hour: 10}
-      - {day_offset: 3, hour: 18}
-      - {day_offset: 5, hour: 10}
-      - {day_offset: 6, hour: 15}
     closing_in_days: 5
+    meeting_times:
+      - {day_offset: 2, hour: 18}
+      - {day_offset: 3, hour: 19}
+      - {day_offset: 4, hour: 18}
+      - {day_offset: 5, hour: 10}
     votes:
-      - person: elena
-        scores: [2, 1, 2, 0]
-        reason: Weekend mornings usually get the best turnout.
-      - person: david
-        scores: [1, 2, 2, 1]
-        reason: Saturday morning works well for me too.
-      - person: priya
-        scores: [2, 2, 2, 1]
-        reason: Flexible this week—happy to take notes at whichever slot wins.
-      - person: marcus
-        scores: [0, 1, 2, 2]
-        reason: Traveling early in the week, back Friday night.
-      - person: hannah
-        scores: [1, 2, 2, 0]
-        reason: Saturday morning is easiest with the kids.
-      - person: kenji
-        scores: [2, 0, 2, 1]
-        reason: Evening meetings clash with my shift; mornings are great.
-      - person: sofia
-        scores: [1, 1, 2, 2]
-        reason: Weekend slots are much easier for me.
-      - person: owen
-        scores: [0, 2, 2, 1]
-        reason: Either evening or Saturday morning works.
-      - person: rachel
-        scores: [2, 1, 1, 2]
-        reason: Can make any morning or Sunday afternoon.
+      - {person: elena, scores: [2, 2, 1, 0], reason: "Tuesday or Wednesday evening works best for me."}
+      - {person: david, scores: [2, 1, 2, 1]}
+      - {person: priya, scores: [1, 2, 2, 2], reason: "Wednesday or Thursday evening preferred."}
+      - {person: marcus, scores: [2, 2, 0, 2], reason: "Can't make Thursday evening."}
+      - {person: hannah, scores: [2, 2, 1, 2], reason: "Weekday evenings or Saturday morning both work."}
+      - {person: kenji, scores: [1, 2, 2, 0], reason: "Wednesday or Thursday after 6pm works."}
+      - {person: sofia, scores: [2, 2, 2, 1], reason: "Any weekday evening is good for me."}
+      - {person: owen, scores: [0, 2, 2, 2], reason: "Tuesday is tough; Wednesday onward is clear."}
+      - {person: rachel, scores: [2, 2, 1, 1], reason: "Tuesday or Wednesday evening preferred."}
+      - {person: tariq, scores: [2, 2, 2, 0], reason: "Available any weekday evening; unavailable Saturday."}
+
+  - key: agm_minutes
+    discussion: annual_general_meeting
+    actor: priya
+    poll_type: proposal
+    title: "1. Confirmation of Previous Minutes"
+    details: |
+      | Motion | Proposed Resolution | Supporting Documents |
+      |---|---|---|
+      | **Confirmation of Previous Minutes** | That the previously circulated minutes of the 2025 Annual General Meeting be confirmed as a true and accurate record of proceedings. *Resolution Type: Ordinary* | 2025 AGM Minutes (archived) |
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 7
+    closed: true
+    outcome: |
+      **Motion: ADOPTED**
+
+      - Total Votes Cast: 7 (Quorum reached: 70%)
+      - Agree: 6 · Abstain: 0 · Disagree: 1 *(note: Unit 4A noted they were not present at the 2025 AGM)*
+    votes:
+      - {person: elena, choice: agree, reason: "Accurate record of last year's meeting."}
+      - {person: david, choice: agree}
+      - {person: priya, choice: agree}
+      - {person: marcus, choice: agree}
+      - {person: hannah, choice: agree}
+      - {person: kenji, choice: agree, reason: "All motions recorded accurately."}
+      - {person: owen, choice: disagree, reason: "I wasn't living here yet for last year's AGM so I can't confirm the minutes."}
+
+  - key: agm_accounts
+    discussion: annual_general_meeting
+    actor: david
+    poll_type: proposal
+    title: "2. Consideration of Statement of Accounts"
+    details: |
+      | Motion | Proposed Resolution | Supporting Documents |
+      |---|---|---|
+      | **Consideration of Statement of Accounts** | That the Statement of Accounts for the period 1 July 2025 to 30 June 2026, showing net assets of **$48,620.00**, be adopted as presented. *Resolution Type: Ordinary* | Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf |
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 7
+    closed: true
+    outcome: |
+      **Motion: ADOPTED**
+
+      - Total Votes Cast: 7 (Quorum reached: 70%)
+      - Agree: 7 · Abstain: 0 · Disagree: 0
+    votes:
+      - {person: david, choice: agree, reason: "Reconciled against bank statements and audit review."}
+      - {person: elena, choice: agree}
+      - {person: priya, choice: agree}
+      - {person: marcus, choice: agree}
+      - {person: hannah, choice: agree, reason: "Thanks for the clear breakdown."}
+      - {person: kenji, choice: agree}
+      - {person: sofia, choice: agree}
+
+  - key: agm_insurance
+    discussion: annual_general_meeting
+    actor: elena
+    poll_type: proposal
+    title: "3. Building Insurance Renewal"
+    details: |
+      | Motion | Proposed Resolution | Supporting Documents |
+      |---|---|---|
+      | **Building Insurance Renewal** | That the Owners Association renew comprehensive building replacement ($12.4M) and public liability ($20M) insurance via Metro Strata Brokers at $42,800/yr. *Resolution Type: Ordinary* | Insurance Renewal Schedule |
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 7
+    closed: true
+    outcome: |
+      **Motion: ADOPTED**
+
+      - Total Votes Cast: 6 (Quorum reached: 60%)
+      - Agree: 6 · Abstain: 0 · Disagree: 0
+    votes:
+      - {person: elena, choice: agree, reason: "Best coverage-to-premium ratio across 3 broker quotes."}
+      - {person: david, choice: agree, reason: "Within the 2026 insurance budget line."}
+      - {person: priya, choice: agree}
+      - {person: marcus, choice: agree, reason: "Full replacement value verified."}
+      - {person: rachel, choice: agree}
+      - {person: owen, choice: agree}
+
+  - key: agm_council_size
+    discussion: annual_general_meeting
+    actor: elena
+    poll_type: proposal
+    title: "4. Number of Council of Owners Positions"
+    details: |
+      | Motion | Proposed Resolution | Supporting Documents |
+      |---|---|---|
+      | **Number of Council Positions** | That the Council of Owners for the 2026–2027 term consist of **five (5)** elected unit owners. *Resolution Type: Ordinary* | Bylaws §4.2 |
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 7
+    closed: true
+    outcome: |
+      **Motion: ADOPTED**
+
+      - Total Votes Cast: 6 (Quorum reached: 60%)
+      - Agree: 6 · Abstain: 0 · Disagree: 0
+    votes:
+      - {person: elena, choice: agree, reason: "Five seats keeps workload manageable across officers."}
+      - {person: david, choice: agree}
+      - {person: priya, choice: agree}
+      - {person: marcus, choice: agree, reason: "Good balance for a 32-unit building."}
+      - {person: hannah, choice: agree}
+      - {person: kenji, choice: agree}
+
+  - key: agm_council_nominations
+    discussion: annual_general_meeting
+    actor: priya
+    poll_type: poll
+    title: "5. Council of Owners Nominations (2026–2027)"
+    details: "Select up to 5 nominees for the 2026–2027 Council of Owners. Final nominations will also be taken at the live AGM."
+    choice_count_max: 5
+    options:
+      - "Elena Alvarez (Unit 6A — Incumbent President)"
+      - "David Chen (Unit 3B — Incumbent Treasurer)"
+      - "Priya Nair (Unit 4B — Incumbent Secretary)"
+      - "Marcus Reid (Unit 2A — Maintenance Liaison)"
+      - "Hannah Brooks (Unit 3C — New Nominee)"
+      - "Kenji Sato (Unit 5A — New Nominee)"
+    closing_in_days: 7
+    votes:
+      - {person: elena, choice: {"Elena Alvarez (Unit 6A — Incumbent President)": 1, "David Chen (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Marcus Reid (Unit 2A — Maintenance Liaison)": 1, "Hannah Brooks (Unit 3C — New Nominee)": 1}, reason: "Excited to welcome Hannah onto the Council."}
+      - {person: david, choice: {"Elena Alvarez (Unit 6A — Incumbent President)": 1, "David Chen (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Marcus Reid (Unit 2A — Maintenance Liaison)": 1, "Kenji Sato (Unit 5A — New Nominee)": 1}, reason: "Strong mix of continuity and fresh perspective."}
+      - {person: priya, choice: {"Elena Alvarez (Unit 6A — Incumbent President)": 1, "David Chen (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Hannah Brooks (Unit 3C — New Nominee)": 1, "Kenji Sato (Unit 5A — New Nominee)": 1}}
+      - {person: sofia, choice: {"Elena Alvarez (Unit 6A — Incumbent President)": 1, "David Chen (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Marcus Reid (Unit 2A — Maintenance Liaison)": 1, "Hannah Brooks (Unit 3C — New Nominee)": 1}}
+
+  - key: agm_admin_budget
+    discussion: annual_general_meeting
+    actor: david
+    poll_type: proposal
+    title: "6. Budget of Estimated Expenditure — Administrative Fund"
+    details: |
+      | Motion | Proposed Resolution | Supporting Documents |
+      |---|---|---|
+      | **Administrative Fund Budget** | That the Administrative Fund operating budget of **$150,000** for 2026 be adopted as presented. *Resolution Type: Ordinary* | Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf |
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    hide_results: until_closed
+    closing_in_days: 7
+    votes:
+      - {person: david, choice: agree, reason: "Covers 3.6% insurance renewal increase and routine courtyard upkeep."}
+      - {person: elena, choice: agree, reason: "Sensible, transparent operating budget."}
+      - {person: priya, choice: agree}
+      - {person: kenji, choice: agree}
+
+  - key: agm_admin_levies
+    discussion: annual_general_meeting
+    actor: david
+    poll_type: proposal
+    title: "7. Determination of Levies — Administrative Fund"
+    details: |
+      | Motion | Proposed Resolution | Supporting Documents |
+      |---|---|---|
+      | **Administrative Fund Levies** | That quarterly Administrative Fund levies totalling **$150,000** be payable in four equal installments in accordance with unit entitlement. *Resolution Type: Ordinary* | Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf |
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 7
+    votes:
+      - {person: david, choice: agree, reason: "Matches the adopted operating budget."}
+      - {person: elena, choice: agree}
+      - {person: hannah, choice: agree, reason: "Averages +$14/month per unit—very reasonable."}
+      - {person: marcus, choice: agree}
+
+  - key: agm_reserve_levies
+    discussion: annual_general_meeting
+    actor: david
+    poll_type: proposal
+    title: "8. Determination of Levies — Reserve Fund (+3%)"
+    details: |
+      | Motion | Proposed Resolution | Supporting Documents |
+      |---|---|---|
+      | **Reserve Fund Levies** | That annual Reserve Fund contributions be set at **$34,000** (+3% over 2025) to fund the 10-year roof and elevator capital plan. *Resolution Type: Ordinary* | Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf |
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 7
+    votes:
+      - {person: david, choice: agree, reason: "Keeps us ahead of the 2028 elevator modernization without a special levy."}
+      - {person: kenji, choice: agree, reason: "Much prefer steady reserve funding over surprise assessments."}
+      - {person: elena, choice: agree}
+      - {person: rachel, choice: agree, reason: "Smart long-term planning."}
 
   - key: approve_lighting_quote
     discussion: courtyard_lighting_quote
     actor: david
     poll_type: proposal
-    title: "Motion: Approve BrightPath quote ($6,450) for courtyard lighting & repaint"
-    details: Authorize the Treasurer to engage BrightPath Electrical & Paint for $6,450 from the Common Area Maintenance budget.
-    options: [agree, abstain, disagree, block]
+    title: "Motion: Approve BrightPath Electrical & Paint quote ($6,450)"
+    details: "Approve $6,450 from the Common Area Maintenance budget for BrightPath to replace 6 LED courtyard fixtures and repaint the west stairwell (see attached PDF quote)."
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
     closing_in_days: 4
-    closed: true
-    outcome: |
-      **Motion passed (6–0).** BrightPath Electrical & Paint is approved for $6,450 from the Common Area Maintenance budget (including disposal and 3000K warm-white LEDs). David to sign the work order; Priya to log this outcome in the monthly Board minutes.
     votes:
-      - person: david
-        choice: agree
-        reason: Best value, includes warranty, and available next week.
-      - person: priya
-        choice: agree
-        reason: Confirmed warm-white LEDs and disposal are included.
-      - person: elena
-        choice: agree
-        reason: Gets the stairwell and lighting fixed before winter without waiting for next month's meeting.
-      - person: marcus
-        choice: agree
-        reason: Clear comparison table—BrightPath is the obvious pick.
-      - person: hannah
-        choice: agree
-        reason: Glad to see the warm-white bulbs confirmed for the courtyard.
-      - person: kenji
-        choice: agree
-        reason: Within budget and 2-year warranty is reassuring.
+      - {person: david, choice: agree, reason: "Best combined price, 2-year warranty, and available next week."}
+      - {person: elena, choice: agree, reason: "Let's get this done before winter."}
+      - {person: priya, choice: agree, reason: "Warm-white 2700K fixtures and old-fitting disposal confirmed."}
+      - {person: marcus, choice: agree, reason: "BrightPath's warranty beats the other two quotes."}
+      - {person: sofia, choice: agree, reason: "Thank you for making sure the lights are shielded!"}
 
-  - key: parking_ev_motion
+  - key: parking_policy_vote
     discussion: guest_parking_policy
     actor: elena
     poll_type: proposal
-    title: "Motion: Adopt updated visitor parking & EV charger policy"
-    details: |
-      1. Visitor bays 2–4 are limited to 48 hours per visit (free digital pass via the Board).
-      2. EV charging bays 5–6 are open to all residents at $0.25/kWh (4-hour active charging limit).
-      3. Bay 1 (nearest the lift) is designated priority visitor/carer parking with standing passes available for medical or care visits.
+    title: "Adopt updated Visitor Parking & EV Charger Policy"
+    details: "Visitor bays 1–4 are limited to 48-hour passes for guests and tradespeople; EV bays 5–6 are metered at $0.25/kWh with a 4-hour daytime cap."
+    revised_details: "Updated after owner feedback: Bay 1 is reserved as a priority carer/accessibility visitor bay with a standing pass issued by the Secretary. Visitor bays 2–4 have a 48-hour pass limit; EV bays 5–6 are metered at $0.25/kWh."
     options: [agree, abstain, disagree, block]
-    closing_in_days: 7
+    closing_in_days: 5
     votes:
-      - person: elena
-        choice: agree
-        reason: Keeps visitor bays open for genuine guests while covering EV electricity costs fairly.
-      - person: david
-        choice: agree
-        reason: Clear, enforceable, and revenue-neutral for the association.
-      - person: marcus
-        choice: agree
-        reason: Looking forward to using the EV bays on weekends.
-      - person: sofia
-        choice: agree
-        reason: Thank you for adding the Bay 1 standing pass for medical visits!
-      - person: owen
-        choice: abstain
-        reason: I don't own a car, happy to go with what works for neighbors.
-      - person: priya
-        choice: disagree
-        reason: We need an exemption for regular medical/carer visits near the lift so Unit 1A isn't stuck registering passes three times a week.
+      - {person: elena, choice: agree, reason: "Keeps visitor bays available for actual guests and covers EV power costs."}
+      - {person: david, choice: agree, reason: "Metering at $0.25/kWh is fair to non-EV owners."}
+      - {person: sofia, choice: disagree, reason: "Bay 1 needs an exemption for visiting nurses and carers without having to register a 48-hour pass every visit."}
+      - {person: rachel, choice: agree, reason: "Much needed—tradespeople couldn't park last week."}
     vote_changes:
-      - person: priya
-        choice: agree
-        reason: Updated clause 3 designating Bay 1 for priority carer/accessibility visits solves my concern.
+      - {person: sofia, choice: agree, reason: "Standing carer pass for Bay 1 solves my concern completely—thank you @elena_glenwood!"}
 
-  - key: agm_previous_minutes
-    discussion: annual_general_meeting
+  - key: building_priorities_dot_vote
+    discussion: council_report_priorities
     actor: priya
-    poll_type: proposal
-    title: "AGM Motion 1: Confirm previous Annual General Meeting minutes"
-    details: Confirm the minutes of last year's Annual General Meeting as a true and accurate record.
-    options: [agree, abstain, disagree, block]
-    quorum_pct: 50
-    closing_in_days: 7
-    closed: true
-    outcome: |
-      **AGM Motion 1 carried (quorum met, 6–0).** Previous AGM minutes confirmed and archived in the official minute book.
+    poll_type: dot_vote
+    title: "Which capital projects should the Council get quotes for next year?"
+    details: "You have 6 points to spread across the options however you like. Put more points on what matters most to your household."
+    points_per_voter: 6
+    options:
+      - "Courtyard native planting & seating refresh"
+      - "Secure basement bicycle storage & e-bike rack"
+      - "Lobby intercom upgrade (smartphone entry)"
+      - "Solar panels for common-area electricity"
+    closing_in_days: 10
     votes:
-      - person: priya
-        choice: agree
-        reason: Circulated to all owners with no corrections raised during pre-discussion.
-      - person: david
-        choice: agree
-        reason: Matches the treasurer's record.
-      - person: elena
-        choice: agree
-        reason: Accurate record of last year's AGM.
-      - person: marcus
-        choice: agree
-        reason: Looks accurate to me.
-      - person: hannah
-        choice: agree
-        reason: Confirmed.
-      - person: kenji
-        choice: agree
-        reason: Approved.
-
-  - key: agm_reserve_motion
-    discussion: annual_general_meeting
-    actor: priya
-    poll_type: proposal
-    title: "AGM Motion 2: Approve annual budget & 3% reserve fund contribution"
-    details: |
-      Approve the proposed annual operating budget and a 3% increase to the capital reserve contribution to fund next year's roof maintenance.
-
-      *This motion uses a **50% quorum** and **Hide results until voting closes** so owners vote independently. For secret ballots, switch on **Anonymous voting** (admins still see who has pre-voted to prevent double-voting at a live or Zoom AGM). Stratas with lot entitlements can also enable **Weighted voting**.*
-    options: [agree, abstain, disagree, block]
-    quorum_pct: 50
-    hide_results: until_closed
-    closing_in_days: 7
-    votes:
-      - person: david
-        choice: agree
-        reason: Keeps our reserve fund healthy and avoids special assessments later.
-      - person: elena
-        choice: agree
-        reason: Clear breakdown and avoids a surprise levy next year.
-      - person: priya
-        choice: agree
-        reason: Sensible 3% adjustment ahead of roof maintenance.
-      - person: hannah
-        choice: agree
-        reason: Prefer a steady 3% increase over a sudden special levy.
-      - person: kenji
-        choice: agree
-        reason: Appreciate having the full spreadsheet ahead of the AGM.
+      - {person: elena, choice: {"Lobby intercom upgrade (smartphone entry)": 3, "Solar panels for common-area electricity": 3}, reason: "Both reduce ongoing costs and package theft."}
+      - {person: david, choice: {"Solar panels for common-area electricity": 4, "Lobby intercom upgrade (smartphone entry)": 2}, reason: "Solar pays back in ~4.5 years on common-area power."}
+      - {person: priya, choice: {"Secure basement bicycle storage & e-bike rack": 3, "Courtyard native planting & seating refresh": 3}, reason: "Bikes are currently overflowing in the stairwell."}
+      - {person: marcus, choice: {"Secure basement bicycle storage & e-bike rack": 4, "Solar panels for common-area electricity": 2}, reason: "We need safe e-bike racks."}
+      - {person: hannah, choice: {"Courtyard native planting & seating refresh": 4, "Lobby intercom upgrade (smartphone entry)": 2}, reason: "The courtyard is our shared front yard."}
+      - {person: kenji, choice: {"Solar panels for common-area electricity": 3, "Lobby intercom upgrade (smartphone entry)": 3}, reason: "Intercom upgrade is long overdue."}
 
 poll_comments:
-  - key: parking_fix
-    poll: parking_ev_motion
-    parent_vote_by: priya
+  - key: agm_minutes_clarify
+    poll: agm_minutes
+    parent_vote_by: owen
     actor: elena
-    body: Good point, Priya—I've added clause 3 designating Bay 1 for priority carer/accessibility visits with a standing pass. Does that resolve your concern?
-  - key: parking_resolved
-    poll: parking_ev_motion
-    reply_to: parking_fix
-    actor: priya
-    body: Yes, that covers it completely. I've updated my vote to Agree.
+    body: "@owen_glenwood Totally fair! For future AGM minutes, **Abstain** is the right choice if you weren't present—that way you're recorded as participating without objecting to the accuracy of the minutes."
+  - key: parking_amendment_reply
+    poll: parking_policy_vote
+    parent_vote_by: sofia
+    actor: elena
+    body: "@sofia_glenwood Updated the proposal wording to reserve Bay 1 as a priority carer/accessibility bay with a standing pass. Does that resolve your concern?"
+  - key: parking_confirm_reply
+    poll: parking_policy_vote
+    reply_to: parking_amendment_reply
+    actor: sofia
+    body: "@elena_glenwood Yes, that's perfect—updating my vote to Agree now."
 
 notifications:
-  - kind: poll_reminder
-    poll: owners_walkthrough_time
+  - discussion: annual_general_meeting
     actor: elena
-  - kind: new_discussion
-    discussion: annual_general_meeting
+    kind: new_discussion
+  - poll: approve_lighting_quote
+    actor: david
+    kind: poll_reminder
+  - poll: building_priorities_dot_vote
     actor: priya
-  - kind: poll_reminder
-    poll: parking_ev_motion
-    actor: elena
+    kind: poll_reminder

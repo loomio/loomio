@@ -1,291 +1,350 @@
-# Draft template for: Member Organizations (/demo/member-orgs)
-# Target location in loomio: config/demo_groups/member_orgs.yml
-# Notes:
-# - Covers associations, clubs, unions, and movements ("Decide in days, not months").
-# - Showcases STV ranked-choice election + Dot Vote + formal resolution with objection resolved.
-# - Placeholder avatar/cover paths from existing demo assets; replace with member-org artwork before shipping.
-
 name: Metro Civic Alliance
 description: |
-  A shared decision space for our 350 members, local chapters, and steering committee.
+  Welcome to the **Metro Civic Alliance** example group—a 340-member civic association and chapter network using Loomio for member-wide community funding votes, working group charters, policy resolutions, and ranked-choice STV Steering Committee elections.
 
-  We use chat for fast organizing and bring proposals, policy resolutions, and elections here—so every member has time to read, weigh in, and see what was decided and why, in days instead of waiting months for an AGM.
+  Explore how chapters and working groups deliberate transparently and make auditable member decisions without losing people in scattered chat threads.
 group_privacy: closed
 membership_granted_upon: invitation
 cover_photo: config/demo_groups/assets/member-orgs-cover.jpg
 logo: config/demo_groups/assets/member-orgs-logo.jpg
-tags: [Start here, Proposals, Elections, Chapters]
-
 facilitator: maya
+
+tags:
+  - Start here
+  - Governance
+  - Elections
+  - Community Fund
+  - Policy
+
 people:
   - key: maya
-    name: Maya Lin
-    title: Steering Committee Co-chair
+    name: Maya Morales
+    username: maya_metro
     email: maya@metrocivic.example
-    username: maya_metrocivic
-    avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
-  - key: carlos
-    name: Carlos Mendez
-    title: Membership Coordinator
-    email: carlos@metrocivic.example
-    username: carlos_metrocivic
+    title: Co-Chair · Organizing Circle
     avatar: vue/tests/playwright/assets/avatars/alex-morgan.png
+  - key: carlos
+    name: Carlos Rivera
+    username: carlos_metro
+    email: carlos@metrocivic.example
+    title: Treasurer · Downtown Chapter
+    avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
   - key: fiona
-    name: Fiona Gallagher
-    title: Northside Chapter Lead
+    name: Fiona Campbell
+    username: fiona_metro
     email: fiona@metrocivic.example
-    username: fiona_metrocivic
+    title: Northside Chapter Delegate
     avatar: vue/tests/playwright/assets/avatars/samira-patel.png
+  - key: priya
+    name: Priya Deshmukh
+    username: priya_metro
+    email: priya@metrocivic.example
+    title: Westside Chapter Organizer
+    avatar: config/demo_groups/assets/avatar-14.jpg
+  - key: samir
+    name: Samir Haddad
+    username: samir_metro
+    email: samir@metrocivic.example
+    title: Finance Working Group
+    avatar: config/demo_groups/assets/avatar-01.jpg
+  - key: tessa
+    name: Tessa Novak
+    username: tessa_metro
+    email: tessa@metrocivic.example
+    title: Communications Working Group
+    avatar: config/demo_groups/assets/avatar-03.jpg
   - key: devon
     name: Devon Brooks
-    title: Westside Chapter
+    username: devon_metro
     email: devon@metrocivic.example
-    username: devon_metrocivic
-  - key: ananya
-    name: Ananya Sharma
-    title: Treasurer
-    email: ananya@metrocivic.example
-    username: ananya_metrocivic
-  - key: lukas
-    name: Lukas Weber
-    title: Downtown Chapter
-    email: lukas@metrocivic.example
-    username: lukas_metrocivic
-  - key: zoe
-    name: Zoe Papadopoulos
-    title: Youth Caucus
-    email: zoe@metrocivic.example
-    username: zoe_metrocivic
-  - key: kwame
-    name: Kwame Mensah
-    title: Southside Chapter Lead
-    email: kwame@metrocivic.example
-    username: kwame_metrocivic
-  - key: nora
-    name: Nora Lindholm
     title: Policy Working Group
-    email: nora@metrocivic.example
-    username: nora_metrocivic
+    avatar: config/demo_groups/assets/avatar-04.jpg
+  - key: linnea
+    name: Linnea Berg
+    username: linnea_metro
+    email: linnea@metrocivic.example
+    title: Eastside Chapter Member
+    avatar: config/demo_groups/assets/avatar-05.jpg
+  - key: mateo
+    name: Mateo Silva
+    username: mateo_metro
+    email: mateo@metrocivic.example
+    title: Tenant Rights Working Group
+    avatar: config/demo_groups/assets/avatar-06.jpg
+  - key: anika
+    name: Anika Sharma
+    username: anika_metro
+    email: anika@metrocivic.example
+    title: New Member · Southside Chapter
+    avatar: config/demo_groups/assets/avatar-07.jpg
 
 discussions:
   - key: start_here
     actor: maya
-    title: Start with one small decision — try voting & see how to pilot Loomio
+    title: "Start here: Explore this Member Organization example group"
     tags: [Start here]
     description: |
-      Most associations, clubs, and unions ask the same first question: *"Will our members actually use it?"*
+      Welcome to **Metro Civic Alliance**, an example member-owned association and chapter network.
 
-      The secret is starting small—keep fast organizing in Discord or Slack (with automatic webhook updates from Loomio), let less technical members vote right from email, and require a short reason on any Disagree or Block so concerns lead to better proposals instead of flame wars.
-
-      Try allocating your points in the quarterly priority poll below, or explore the open resolution and ranked-choice election.
+      ### What to explore in this group
+      - **2026 Member Vote — Community Contributions Fund:** A member-wide **Dot Vote** allocating $12,000 across 5 member-nominated neighborhood projects.
+      - **AGM Ballot (STV Election & Dues):** Single Transferable Vote ranked-choice election for 2 Steering Committee seats (with candidate bios on the ballot) plus an annual dues resolution.
+      - **Charter for the Community Policy Working Group:** See how a volunteer-capacity concern reshapes a working-group charter before members approve it.
+      - **Policy Sense Check & Resolution — Regional Fair Transit Coalition:** A two-stage flow (closed Sense check → formal endorsement & chapter expense resolution) with a real streetscape photo and attached briefing PDF.
 
       ---
 
-      ### Ready to pilot Loomio with your organization?
-      1. **Start a free trial** and invite your **steering committee or chapter leads** first (5–10 people).
-      2. **Run one real decision**—like choosing a meeting time, setting priorities, or approving a statement—through to an Outcome email.
-      3. **Open it to wider members** once your committee has a real example to show them.
+      ### Ready to try this with your own association, union, or network?
+      1. **Start a free trial** and invite your **Organizing Circle or chapter leads (3–6 people)** first.
+      2. **Run one real member poll** (a community fund Dot Vote, working-group charter, or meeting time poll) through to an Outcome.
+      3. **Invite all members** once your core organizers see how clean the participation record is.
 
-  - key: annual_dues_update
+  - key: community_contributions_vote
     actor: carlos
-    title: "Proposal: Update annual membership dues & add hardship waiver"
-    tags: [Proposals]
-    description_format: html
+    title: "2026 Member Vote: Community Contributions Fund ($12,000)"
+    tags: [Community Fund]
     description: |
-      <p>Our venue and printing costs have risen 18% over the past three years while dues haven't changed since 2021. Instead of waiting six months for the AGM, the Steering Committee is putting a simple tiered update to members now.</p>
-      <table><thead><tr><th>Tier</th><th>Current</th><th>Proposed</th></tr></thead><tbody>
-      <tr><td>Standard Member</td><td>$40 / year</td><td>$50 / year</td></tr>
-      <tr><td>Student / Concession</td><td>$20 / year</td><td>$20 / year (unchanged)</td></tr>
-      <tr><td>Hardship Waiver</td><td>On request</td><td>$0 (automatic, no questions asked)</td></tr>
-      </tbody></table>
-      <p>This keeps our budget balanced while making sure nobody is ever priced out of membership.</p>
+      Every year we allocate **15% of membership dues surplus ($12,000 USD)** to local mutual-aid and civic projects nominated by members.
+
+      Five projects met our eligibility criteria (volunteer-led, local impact, open financial reporting). Use the **Dot Vote** below to distribute your **6 points** across the projects you most want Metro Civic Alliance to fund this year—funding is distributed proportionally to the top three projects.
 
   - key: steering_election
     actor: maya
-    title: "Annual General Meeting (AGM) Ballot: Elect 2 Steering Committee Representatives (STV)"
-    tags: [Elections]
+    title: "AGM Ballot: Elect 2 Steering Committee Representatives (STV) & Annual Dues"
+    tags: [Elections, Governance]
     description: |
-      Two seats on the Steering Committee are open for a 12-month term as part of our Annual General Meeting. We use **Single Transferable Vote (STV)** ranked-choice voting with a **50% quorum** and **results hidden until voting closes** (or full **Anonymous voting** for secret ballots) so members vote independently and round-by-round vote transfers remain auditable.
+      Two seats on the Steering Committee are open for a 12-month term as part of our Annual General Meeting, alongside our annual membership dues resolution.
 
-      ### Candidates
-      - **Priya Deshmukh (Westside Chapter):** 4 years organizing local transit forums; focused on volunteer onboarding.
-      - **Samir Haddad (Downtown Chapter):** Former nonprofit treasurer; focused on transparent finances and grant reporting.
+      ### Steering Committee Candidates
+      - **Priya Deshmukh (Westside Chapter):** 4 years organizing local transit forums; focused on volunteer onboarding and chapter coordination.
+      - **Samir Haddad (Downtown Chapter):** Former nonprofit treasurer; focused on transparent quarterly budget-vs-actual reporting.
       - **Tessa Novak (Northside Chapter):** Communications lead; focused on cross-chapter newsletters and coalition partnerships.
 
-      *(Organizations with both voting members and non-voting observers/allies can mark voting members as **Delegates** so only eligible voters cast ballots.)*
+      We use **Single Transferable Vote (STV)** ranked-choice voting with a **50% quorum** so round-by-round vote transfers remain transparent and auditable. *(Organizations with both voting members and non-voting observers can mark voting members as **Delegates** so only eligible voters cast ballots.)*
 
-      Rank your preferences in the ballot below.
+  - key: policy_wg_charter
+    actor: devon
+    title: "Proposal: Charter for the Community Policy Working Group"
+    tags: [Governance, Policy]
+    description: |
+      Over the past six months, ad-hoc policy requests have landed on the Organizing Circle without clear ownership. Several members volunteered to reboot a dedicated **Community Policy Working Group** with a clear mandate and budget ceiling.
+
+      ### Draft Charter Highlights
+      - **Mandate:** Draft city-council submissions and coalition endorsement briefs for full-member review.
+      - **Membership:** Open to any active member; minimum 3 core stewards to remain active.
+      - **Spending authority:** Up to $500 per quarter for town-hall room hire and printed flyers, reported in the quarterly Finance update.
+
+      Please share any concerns or amendments below before we adopt the charter.
 
   - key: transit_campaign_endorsement
     actor: fiona
-    title: "Draft Resolution: Endorse the Regional Fair Transit Coalition"
-    tags: [Proposals, Chapters]
+    title: "Policy Resolution: Endorse the Regional Fair Transit Coalition"
+    tags: [Policy]
     files:
       - config/demo_groups/assets/Metro-BRT-Corridor-Briefing-2026.pdf
     description: |
-      The Regional Fair Transit Coalition has invited Metro Civic Alliance to sign on as a founding endorser ahead of next month's city council budget hearing, and the Northside Chapter has requested **$450 from the campaign fund** for flyers and venue hire for a local town hall. The policy briefing PDF is attached below.
+      Following last week's **Sense Check** (where 85% of respondents supported endorsing the East–West Bus Rapid Transit corridor provided outer-neighborhood stops were included), the Organizing Circle and Northside Chapter have prepared a formal endorsement resolution and a **$450 campaign-fund request** for a local town hall. The full corridor briefing PDF is attached below.
 
-      ![Proposed bus rapid transit corridor with sheltered boarding platform and protected bike lane](demo-asset:config/demo_groups/assets/member-orgs-transit.jpg)
+      ![Dedicated bus rapid transit boarding platform and protected street corridor](demo-asset:config/demo_groups/assets/member-orgs-transit.jpg)
 
-      Instead of chasing one-on-one emails with the Co-chairs and Treasurer, we record endorsement and committee expense approvals here so every chapter can see the decision and reasoning. Please share feedback or vote below.
+      Please review the briefing and cast your vote on the formal resolution below.
 
 comments:
-  - discussion: annual_dues_update
-    actor: fiona
-    body: Making the hardship waiver explicit and automatic is huge—our chapter will gladly back the $10 standard adjustment with that in place.
+  - discussion: community_contributions_vote
+    key: contrib_q
+    actor: anika
+    body: "@carlos_metro As a newer member—do we have to spend all 6 points, or can we put all 6 on one project if we feel strongly about it?"
+  - discussion: community_contributions_vote
+    actor: carlos
+    reply_to: contrib_q
+    body: "@anika_metro Welcome to the alliance! You can spread your 6 points however you like—all 6 on one project, or 2-2-2 across three. Whatever best reflects your priorities."
     reactions:
-      - {person: carlos, emoji: "❤️"}
+      - {person: anika, emoji: "❤️"}
       - {person: maya, emoji: "👍"}
 
   - discussion: steering_election
     actor: carlos
-    body: Reminder that you don't have to rank every candidate—just rank as many as you want in order of preference.
+    body: "Reminder that in STV you don't have to rank every candidate—just rank as many as you want in order of preference."
+    reactions:
+      - {person: linnea, emoji: "👍"}
+
+  - discussion: policy_wg_charter
+    key: wg_capacity_q
+    actor: linnea
+    body: "@devon_metro Love the clarity here, but what happens if a working group drops below 3 active volunteers mid-year? We had a tech group stall out last year and nobody knew who held the passwords."
+  - discussion: policy_wg_charter
+    actor: devon
+    reply_to: wg_capacity_q
+    body: "@linnea_metro Really important point—I'll add a sunset/handover clause requiring shared credentials in our vault and a 60-day check-in with the Organizing Circle if active stewards drop below 3."
+    reactions:
+      - {person: linnea, emoji: "🙌"}
+      - {person: maya, emoji: "💡"}
+      - {person: samir, emoji: "👍"}
 
   - discussion: transit_campaign_endorsement
     actor: maya
-    body: We talked about this briefly in chat last night—bringing it here so chapters outside downtown can weigh in properly before we sign on.
+    body: "@fiona_metro Thanks for incorporating the Sense Check feedback on outer-ring feeder buses into the coalition letter before bringing this to a formal vote."
+    reactions:
+      - {person: fiona, emoji: "❤️"}
+      - {person: priya, emoji: "👍"}
 
 polls:
-  - key: quarterly_priorities
+  - key: quarterly_assembly_time
     discussion: start_here
     actor: maya
-    poll_type: dot_vote
-    title: Which campaign priorities should we focus on this quarter?
-    details: You have 6 points to spread across the options however you like. Put more points on what matters most to your chapter.
-    options:
-      - "Local transit frequency"
-      - "Tenant rights clinic"
-      - "Neighborhood green spaces"
-      - "Youth civic workshops"
-    points_per_voter: 6
-    closing_in_days: 6
+    poll_type: meeting
+    title: "When works for our Q3 All-Chapter Organizing Call?"
+    details: "Pick all times that work for your chapter. Loomio adjusts automatically for each member's time zone."
+    meeting_duration: 60
+    closing_in_days: 5
+    meeting_times:
+      - {day_offset: 2, hour: 17}
+      - {day_offset: 3, hour: 18}
+      - {day_offset: 4, hour: 19}
+      - {day_offset: 6, hour: 11}
     votes:
-      - person: maya
-        choice: {"Local transit frequency": 3, "Tenant rights clinic": 2, "Youth civic workshops": 1}
-        reason: Transit and tenant support have the strongest member energy right now.
-      - person: fiona
-        choice: {"Local transit frequency": 2, "Neighborhood green spaces": 3, "Youth civic workshops": 1}
-        reason: Northside has an active parks group ready to mobilize.
-      - person: carlos
-        choice: {"Tenant rights clinic": 4, "Local transit frequency": 2}
-        reason: Rent hikes are the #1 issue members bring to chapter meetings.
-      - person: devon
-        choice: {"Local transit frequency": 4, "Neighborhood green spaces": 2}
-        reason: Westside bus cuts are hitting commuters hard.
-      - person: ananya
-        choice: {"Tenant rights clinic": 3, "Local transit frequency": 2, "Youth civic workshops": 1}
-        reason: Both transit and tenant clinic have partner funding lined up.
-      - person: lukas
-        choice: {"Local transit frequency": 3, "Tenant rights clinic": 3}
-        reason: Let's focus our energy on the two biggest campaigns.
-      - person: zoe
-        choice: {"Youth civic workshops": 4, "Local transit frequency": 2}
-        reason: Great way to bring new student organizers into chapters.
-      - person: kwame
-        choice: {"Local transit frequency": 3, "Neighborhood green spaces": 2, "Tenant rights clinic": 1}
-        reason: Southside needs better bus connections first and foremost.
+      - {person: maya, scores: [2, 2, 1, 1], reason: "Tuesday or Wednesday evening works best."}
+      - {person: carlos, scores: [2, 2, 2, 0]}
+      - {person: fiona, scores: [1, 2, 2, 2], reason: "Wednesday evening or Saturday morning."}
+      - {person: priya, scores: [2, 2, 0, 2], reason: "Can't make Thursday evening."}
+      - {person: samir, scores: [2, 2, 1, 1], reason: "Tuesday or Wednesday works."}
+      - {person: tessa, scores: [1, 2, 2, 0], reason: "Wednesday or Thursday evening preferred."}
+      - {person: devon, scores: [2, 2, 2, 1]}
+      - {person: linnea, scores: [0, 2, 2, 2], reason: "Wednesday onward works for Eastside."}
+      - {person: mateo, scores: [2, 2, 1, 2], reason: "Wednesday evening works great."}
+      - {person: anika, scores: [1, 2, 2, 2], reason: "Excited to join my first all-chapter call!"}
 
-  - key: approve_dues_update
-    discussion: annual_dues_update
+  - key: community_fund_dot_vote
+    discussion: community_contributions_vote
     actor: carlos
-    poll_type: proposal
-    title: "Resolution: Adopt updated membership dues & automatic hardship waiver"
-    details: Update standard dues to $50/year from next renewal cycle, keep concession at $20, and formalize the $0 hardship waiver.
-    options: [agree, abstain, disagree, block]
-    closing_in_days: 3
-    closed: true
-    outcome: |
-      **Resolution passed in 3 days (3–0).** Standard dues update to $50/year at next renewal; concession remains $20/year; $0 hardship waiver is now automatic on the signup form. Carlos to update the membership page and notify chapters.
+    poll_type: dot_vote
+    title: "Allocate our $12,000 Community Contributions Fund"
+    details: "Spread your 6 points across the 5 member-nominated local projects. Top three projects share the $12,000 fund proportionally."
+    points_per_voter: 6
+    options:
+      - "Southside Tenant Legal Clinic (free eviction defense)"
+      - "Open-Source Civic Budget Tracker (local volunteer devs)"
+      - "Westside Community Tool Library & Repair Cafe"
+      - "Youth Climate & Transit Fellows Stipends"
+      - "Neighborhood Multilingual Voter Guides"
+    closing_in_days: 8
     votes:
-      - person: carlos
-        choice: agree
-        reason: Covers rising venue costs cleanly while keeping access open to everyone.
-      - person: fiona
-        choice: agree
-        reason: Strong support from Northside chapter with the hardship waiver included.
-      - person: maya
-        choice: agree
-        reason: Clear, fair, and decided in days instead of waiting for the AGM.
+      - {person: maya, choice: {"Southside Tenant Legal Clinic (free eviction defense)": 3, "Neighborhood Multilingual Voter Guides": 3}, reason: "Direct impact for renters and immigrant families."}
+      - {person: carlos, choice: {"Open-Source Civic Budget Tracker (local volunteer devs)": 3, "Southside Tenant Legal Clinic (free eviction defense)": 3}, reason: "Transparency tools plus direct tenant support."}
+      - {person: fiona, choice: {"Youth Climate & Transit Fellows Stipends": 4, "Westside Community Tool Library & Repair Cafe": 2}, reason: "Investing in young local organizers."}
+      - {person: priya, choice: {"Westside Community Tool Library & Repair Cafe": 4, "Neighborhood Multilingual Voter Guides": 2}, reason: "The repair cafe brought 90 neighbors together last month."}
+      - {person: samir, choice: {"Open-Source Civic Budget Tracker (local volunteer devs)": 4, "Southside Tenant Legal Clinic (free eviction defense)": 2}, reason: "Reusable civic infrastructure."}
+      - {person: mateo, choice: {"Southside Tenant Legal Clinic (free eviction defense)": 5, "Neighborhood Multilingual Voter Guides": 1}, reason: "Eviction filings are up 20% this quarter."}
+      - {person: anika, choice: {"Neighborhood Multilingual Voter Guides": 3, "Youth Climate & Transit Fellows Stipends": 3}, reason: "Helps bring new neighbors into local democracy."}
 
-  - key: steering_stv_ballot
+  - key: steering_committee_stv
     discussion: steering_election
     actor: maya
     poll_type: stv
-    title: "Ballot: Elect 2 Steering Committee Representatives"
-    details: Rank candidates in order of preference (1 = top choice). Two seats will be filled using Single Transferable Vote (STV). In a live election, enable Anonymous voting so ballots stay secret while round-by-round vote transfers remain auditable.
-    options:
-      - "Priya Deshmukh (Westside)"
-      - "Samir Haddad (Downtown)"
-      - "Tessa Novak (Northside)"
+    title: "Elect 2 Steering Committee Representatives (STV)"
+    details: "Rank candidates in order of preference (1st, 2nd, 3rd). 50% quorum required."
     stv_seats: 2
     stv_method: meek
     stv_quota: droop
     quorum_pct: 50
     hide_results: until_closed
-    closing_in_days: 7
+    options:
+      - "Priya Deshmukh (Westside Chapter)"
+      - "Samir Haddad (Downtown Chapter)"
+      - "Tessa Novak (Northside Chapter)"
+    closing_in_days: 9
     votes:
-      - person: maya
-        choice: {"Priya Deshmukh (Westside)": 1, "Samir Haddad (Downtown)": 2, "Tessa Novak (Northside)": 3}
-        reason: Priya's volunteer onboarding experience and Samir's finance background complement each other well.
-      - person: carlos
-        choice: {"Samir Haddad (Downtown)": 1, "Tessa Novak (Northside)": 2, "Priya Deshmukh (Westside)": 3}
-        reason: Finance transparency and cross-chapter comms are our biggest needs this year.
-      - person: fiona
-        choice: {"Tessa Novak (Northside)": 1, "Priya Deshmukh (Westside)": 2, "Samir Haddad (Downtown)": 3}
-        reason: Tessa has done great work connecting chapters.
-      - person: devon
-        choice: {"Priya Deshmukh (Westside)": 1, "Tessa Novak (Northside)": 2, "Samir Haddad (Downtown)": 3}
-        reason: Strong grassroots organizers.
-      - person: ananya
-        choice: {"Samir Haddad (Downtown)": 1, "Priya Deshmukh (Westside)": 2, "Tessa Novak (Northside)": 3}
-        reason: Samir will be a huge asset on budget oversight.
-      - person: kwame
-        choice: {"Priya Deshmukh (Westside)": 1, "Samir Haddad (Downtown)": 2, "Tessa Novak (Northside)": 3}
-        reason: Great balance of organizing and governance experience.
+      - {person: maya, choice: {"Priya Deshmukh (Westside Chapter)": 1, "Samir Haddad (Downtown Chapter)": 2, "Tessa Novak (Northside Chapter)": 3}, reason: "Strong chapter coordination plus financial rigor."}
+      - {person: carlos, choice: {"Samir Haddad (Downtown Chapter)": 1, "Tessa Novak (Northside Chapter)": 2, "Priya Deshmukh (Westside Chapter)": 3}, reason: "Samir's finance background is huge for our audit."}
+      - {person: fiona, choice: {"Tessa Novak (Northside Chapter)": 1, "Priya Deshmukh (Westside Chapter)": 2}, reason: "Both have deep grassroots chapter experience."}
+      - {person: devon, choice: {"Priya Deshmukh (Westside Chapter)": 1, "Tessa Novak (Northside Chapter)": 2, "Samir Haddad (Downtown Chapter)": 3}}
+      - {person: linnea, choice: {"Samir Haddad (Downtown Chapter)": 1, "Priya Deshmukh (Westside Chapter)": 2}}
 
-  - key: endorse_transit_coalition
+  - key: annual_dues_proposal
+    discussion: steering_election
+    actor: carlos
+    poll_type: proposal
+    title: "Motion: Set 2026 sliding-scale membership dues ($25–$60/yr + automatic hardship waiver)"
+    details: "Adjust standard annual dues from $35 to $45 to cover rising hall-hire costs, while keeping the $25 low-income tier and automatic no-questions-asked hardship waiver."
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 9
+    votes:
+      - {person: carlos, choice: agree, reason: "Keeps our operating budget balanced without excluding anyone."}
+      - {person: fiona, choice: agree, reason: "Keeping the automatic hardship waiver explicit makes this easy to back."}
+      - {person: maya, choice: agree}
+      - {person: samir, choice: agree, reason: "Covers our projected 2026 insurance and venue costs cleanly."}
+      - {person: mateo, choice: agree}
+
+  - key: policy_wg_charter_vote
+    discussion: policy_wg_charter
+    actor: devon
+    poll_type: proposal
+    title: "Adopt the Community Policy Working Group Charter"
+    details: "Charter the Community Policy Working Group with a $500/quarter event & flyer budget and open membership."
+    revised_details: "Updated after member feedback: Charter the Community Policy Working Group (min. 3 active stewards, $500/quarter budget, shared credentials in the org password vault, and a 60-day Organizing Circle check-in if active stewards drop below 3)."
+    options: [agree, abstain, disagree, block]
+    closing_in_days: 6
+    votes:
+      - {person: devon, choice: agree, reason: "Gives policy volunteers a clear mandate and budget."}
+      - {person: maya, choice: agree, reason: "Relieves bottlenecks on the Organizing Circle."}
+      - {person: linnea, choice: disagree, reason: "Needs a handover/sunset clause and shared vault requirement so accounts don't get stranded if volunteers burn out."}
+      - {person: tessa, choice: agree, reason: "Will make our council submissions much faster."}
+    vote_changes:
+      - {person: linnea, choice: agree, reason: "The 60-day check-in and shared vault clause solve my concern—happy to support @devon_metro!"}
+
+  - key: transit_sense_check
     discussion: transit_campaign_endorsement
     actor: fiona
     poll_type: proposal
-    title: "Resolution: Endorse the Regional Fair Transit Coalition open letter"
-    details: |
-      Sign on as a founding endorser of the Regional Fair Transit Coalition open letter, including explicit support for outer-suburb bus frequency alongside downtown rail, and share the council hearing date with all chapters.
-    options: [agree, abstain, disagree, block]
+    title: "Sense check: Should we endorse the Fair Transit Coalition?"
+    details: "Early temperature check before drafting the formal endorsement letter and Northside town-hall budget."
+    options: [looks_good, could_be_better, needs_a_rethink]
+    closing_in_days: 7
+    closed: true
+    outcome: |
+      **Sense Check Result:** Strong support (5 Looks good, 1 Could be better). Members asked that the endorsement letter explicitly highlight outer-neighborhood feeder bus connections—now included in the formal resolution below.
+    votes:
+      - {person: fiona, choice: looks_good, reason: "High impact ahead of next month's council budget hearing."}
+      - {person: maya, choice: looks_good, reason: "Strong alignment with our transit equity platform."}
+      - {person: priya, choice: could_be_better, reason: "Supportive if our endorsement letter explicitly calls for outer-neighborhood feeder routes too."}
+      - {person: mateo, choice: looks_good, reason: "Huge win for working-class commuters."}
+      - {person: tessa, choice: looks_good, reason: "Great coalition visibility."}
+      - {person: anika, choice: looks_good, reason: "Our neighborhood desperately needs faster buses."}
+
+  - key: transit_endorsement_vote
+    discussion: transit_campaign_endorsement
+    actor: fiona
+    poll_type: proposal
+    title: "Formal Resolution: Endorse Fair Transit Coalition & approve $450 Northside town hall"
+    details: "Sign on as a founding endorser (including outer-ring feeder bus language) and approve $450 from the Campaign Fund for Northside Chapter venue hire and bilingual flyers (see attached briefing PDF)."
+    options: [agree, abstain, disagree]
     closing_in_days: 5
     votes:
-      - person: fiona
-        choice: agree
-        reason: Aligns directly with our member priorities and builds coalition strength.
-      - person: maya
-        choice: agree
-        reason: High impact, zero financial cost, and timely before the budget hearing.
-      - person: carlos
-        choice: disagree
-        reason: The draft letter only mentions downtown rail—our outer-suburb chapters need bus frequency included before we put our name on it.
-    vote_changes:
-      - person: carlos
-        choice: agree
-        reason: Coalition confirmed they've added outer-suburb bus frequency to the letter—happy to endorse now.
+      - {person: fiona, choice: agree, reason: "Feeder bus language is now in the coalition letter."}
+      - {person: priya, choice: agree, reason: "Thanks for adding the outer-ring feeder routes—full support now!"}
+      - {person: carlos, choice: agree, reason: "$450 fits comfortably in the Campaign Fund."}
+      - {person: maya, choice: agree}
 
 poll_comments:
-  - key: bus_amendment
-    poll: endorse_transit_coalition
-    parent_vote_by: carlos
-    actor: fiona
-    body: Completely fair, Carlos. I spoke with the coalition coordinator and they added a dedicated point on outer-suburb bus frequency to the letter. Updated the resolution text above—does that cover it?
-  - key: bus_confirmed
-    poll: endorse_transit_coalition
-    reply_to: bus_amendment
-    actor: carlos
-    body: Yes! That makes it a genuine regional coalition. Switching my vote to Agree.
+  - key: wg_reply_devon
+    poll: policy_wg_charter_vote
+    parent_vote_by: linnea
+    actor: devon
+    body: "@linnea_metro Added the shared vault rule and 60-day check-in clause to the charter—let me know if that covers it!"
+  - key: wg_reply_linnea
+    poll: policy_wg_charter_vote
+    reply_to: wg_reply_devon
+    actor: linnea
+    body: "@devon_metro Spot on—updating my vote to Agree now."
 
 notifications:
-  - kind: poll_reminder
-    poll: quarterly_priorities
+  - discussion: community_contributions_vote
+    actor: carlos
+    kind: new_discussion
+  - poll: steering_committee_stv
     actor: maya
-  - kind: new_discussion
-    discussion: steering_election
-    actor: maya
-  - kind: poll_reminder
-    poll: endorse_transit_coalition
+    kind: poll_reminder
+  - poll: transit_endorsement_vote
     actor: fiona
+    kind: poll_reminder

@@ -3,6 +3,7 @@ import TopicItemAbility from '@/shared/abilities/topic_item_ability';
 import Flash from '@/shared/services/flash';
 import openModal from '@/shared/helpers/open_modal';
 import LmoUrlService  from '@/shared/services/lmo_url_service';
+import Session from '@/shared/services/session';
 
 export default new class TopicItemService {
   actions(topic_item, vm) {
@@ -63,7 +64,7 @@ export default new class TopicItemService {
         icon: 'mdi-link',
         menu: true,
         kinds: ['new_comment', 'poll_created', 'stance_created', 'stance_updated'],
-        canPerform() { return !topic_item.model().discardedAt; },
+        canPerform() { return Session.isSignedIn() && !topic_item.model().discardedAt; },
         perform() {
           const link = LmoUrlService.topic_item(topic_item, {}, {absolute: true});
           return navigator.clipboard.writeText(link).then(() => Flash.success("action_dock.url_copied"));

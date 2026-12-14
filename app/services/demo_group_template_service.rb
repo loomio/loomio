@@ -485,7 +485,7 @@ class DemoGroupTemplateService
       person = people.fetch(vote.fetch("person"))
       stance = poll.stances.uncast.find_by!(participant: person, latest: true)
       stance.choice = vote_choice(poll, vote, definition)
-      stance.reason = vote.fetch("reason")
+      stance.reason = vote["reason"].to_s
       StanceService.create(stance: stance, actor: person)
     end
   end
@@ -527,7 +527,7 @@ class DemoGroupTemplateService
         stance = poll.stances.latest.find_by!(participant: person)
         StanceService.update(
           stance: stance,
-          params: { choice: vote_choice(poll, change, definition), reason: change.fetch("reason") },
+          params: { choice: vote_choice(poll, change, definition), reason: change["reason"].to_s },
           actor: person
         )
       end

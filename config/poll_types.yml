@@ -38,7 +38,10 @@ count:
       color: "#C8E56E"
       default: true
 
+# Deprecated: kept for rendering historical polls only.
+# Use poll_type: proposal with sense-check options (looks_good, could_be_better, needs_a_rethink) instead.
 check:
+  deprecated: true
   ballot_rule: bounded
   material_icon: mdi-head-question
   vote_method: show_thumbs
@@ -172,7 +175,7 @@ proposal:
       prompt_i18n: poll_templates.consent.objection_prompt
       color: "#D38FE1"
     - key: looks_good
-      name_i18n: poll_check_options.looks_good
+      name_i18n: poll_templates.sense_check.looks_good
       icon: agree
       meaning_i18n: poll_templates.sense_check.looks_good_meaning_v2
       prompt_i18n: poll_templates.sense_check.looks_good_prompt_v2

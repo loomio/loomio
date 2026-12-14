@@ -338,7 +338,7 @@ v-form.poll-common-form(ref="form" @submit.prevent="submit")
         v-list-item.mb-2.poll-common-form__option(:class="option.icon && 'poll-common-form__option--' + option.icon" lines="two" rounded variant="tonal" style="user-select: none")
           template(v-slot:prepend v-if="hasOptionIcon" v-handle)
             v-avatar(size="48")
-              img(:src="'/img/' + option.icon + '.svg?v=20260721'" aria-hidden="true")
+              img(:src="'/img/' + option.icon + '.svg?v=20260721'" width="48" height="48" aria-hidden="true")
 
           v-list-item-title(v-handle)
             span(v-if="optionFormat == 'i18n'" v-t="'poll_proposal_options.'+option.name")
