@@ -1,6 +1,7 @@
 class DemoService
   DEMO_GROUP_IDS_CACHE_KEY_PREFIX = "demo_group_ids"
   DEMO_QUEUE_LOCK_KEY = 1_573_705_781
+  DEMO_PRETRANSLATE_LOCK_KEY = 1_573_705_782
   PUBLIC_SHOWCASE_REFRESH_INTERVAL = 24.hours
 
   PUBLIC_SHOWCASE_HANDLES = {
@@ -47,21 +48,24 @@ class DemoService
     keys.each { |key| refill_queue_for(key) }
   end
 
-  def self.refill_queue_for(template_key)
+  def self.refill_queue_for(template_key, pretranslate: true)
     key = normalize_template_key(template_key)
-    with_demo_queue_lock do
-      source = ensure_source!(template_key: key)
+    source = with_demo_queue_lock do
+      src = ensure_source!(template_key: key, pretranslate: false)
       ids = demo_group_ids(key).select do |id|
-        queued_group(id, template_key: key)&.info&.dig("demo_group_digest") == source.info.fetch("demo_group_digest")
+        queued_group(id, template_key: key)&.info&.dig("demo_group_digest") == src.info.fetch("demo_group_digest")
       end
       expected = ENV.fetch("FEATURES_DEMO_GROUPS_SIZE", 2).to_i
 
       [ expected - ids.size, 0 ].max.times do
-        ids << DemoGroupTemplateService.prepare_clone!(source: source).id
+        ids << DemoGroupTemplateService.prepare_clone!(source: src).id
       end
 
       write_demo_group_ids(ids, key)
+      src
     end
+    pretranslate_source!(source) if pretranslate
+    source
   end
 
   def self.take_demo(actor, template_key: nil)
@@ -104,13 +108,14 @@ class DemoService
     return unless AppConfig.demo_groups_enabled?
 
     keys = template_key ? [ normalize_template_key(template_key) ] : TEMPLATE_KEYS
-    keys.each do |key|
+    sources = keys.map do |key|
       with_demo_queue_lock do
         write_demo_group_ids(demo_group_ids(key).select { |id| queued_group?(id, template_key: key) }, key)
       end
-      refill_queue_for(key)
+      refill_queue_for(key, pretranslate: false)
     end
     ensure_public_showcases!(template_key: template_key)
+    sources.each { |source| pretranslate_source!(source) }
   end
 
   # Maintain one live, publicly browsable showcase group per market at a stable
@@ -242,22 +247,38 @@ class DemoService
   end
   private_class_method :discard_old_queued_groups!
 
+  def self.with_demo_pretranslate_lock
+    acquired = ActiveRecord::Base.connection.select_value("SELECT pg_try_advisory_lock(#{DEMO_PRETRANSLATE_LOCK_KEY})")
+    return unless acquired
+
+    begin
+      yield
+    ensure
+      ActiveRecord::Base.connection.execute("SELECT pg_advisory_unlock(#{DEMO_PRETRANSLATE_LOCK_KEY})")
+    end
+  end
+  private_class_method :with_demo_pretranslate_lock
+
   def self.pretranslate_source!(source)
     return unless TranslationService.available?
 
-    ready = Array(source.info["demo_group_locales"])
-    AppConfig.locales.fetch("supported").each do |locale|
-      next if locale == "en" || !TranslationService.supported_locale?(locale)
+    with_demo_pretranslate_lock do
+      source.reload
+      ready = Array(source.info["demo_group_locales"])
+      AppConfig.locales.fetch("supported").each do |locale|
+        next if locale == "en" || !TranslationService.supported_locale?(locale)
 
-      language = TranslationService.locale_for_google(locale)
-      next if ready.include?(language)
+        language = TranslationService.locale_for_google(locale)
+        next if ready.include?(language)
 
-      begin
-        TranslationService.translate_group_content!(source, locale, true)
-        ready << language
-        source.update!(info: source.info.merge("demo_group_locales" => ready))
-      rescue StandardError => error
-        Rails.logger.warn("Demo pretranslation skipped for #{locale}: #{error.class}: #{error.message}")
+        begin
+          TranslationService.translate_group_content!(source, locale, true)
+          ready << language
+          source.reload
+          source.update!(info: source.info.merge("demo_group_locales" => ready))
+        rescue StandardError => error
+          Rails.logger.warn("Demo pretranslation skipped for #{locale}: #{error.class}: #{error.message}")
+        end
       end
     end
   end
