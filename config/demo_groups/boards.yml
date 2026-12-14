@@ -89,9 +89,12 @@ discussions:
     actor: nadia
     title: "Between-meeting motion: Approve €18,000 Youth Digital Access grant"
     tags: [Motions, Governance]
+    files:
+      - config/demo_groups/assets/Q3-Youth-Tech-Grant-Assessment-Summary.pdf
     description_format: html
     description: |
-      <p>The Grants Committee reviewed 14 applications for the Q2 Digital Access round and recommends approving <strong>€18,000</strong> for the Eastside Youth Tech Hub before their school-term deadline (which falls two weeks before our next board meeting).</p>
+      <p>The Grants Committee reviewed 14 applications for the Q2 Digital Access round and recommends approving <strong>€18,000</strong> for the Eastside Youth Tech Hub before their school-term deadline (which falls two weeks before our next board meeting). The full assessment summary PDF is attached below.</p>
+      <p><img src="demo-asset:config/demo_groups/assets/boards-youth-lab.jpg" alt="Teenagers and a mentor collaborating with laptops at the Eastside Youth Tech Hub"></p>
       <table><thead><tr><th>Line Item</th><th>Amount</th><th>Notes</th></tr></thead><tbody>
       <tr><td>40 refurbished laptops</td><td>€12,000</td><td>Matched 50/50 by local corporate donor</td></tr>
       <tr><td>Community tutor stipends (2 terms)</td><td>€4,500</td><td>2 evenings/week at library hub</td></tr>

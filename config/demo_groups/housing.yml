@@ -89,9 +89,12 @@ discussions:
     actor: david
     title: Approve quote for courtyard lighting & exterior touch-up
     tags: [Board motions, Maintenance]
+    files:
+      - config/demo_groups/assets/BrightPath-LED-Courtyard-Quote-2026.pdf
     description_format: html
     description: |
-      <p>Three courtyard bollards have failed and the west stairwell needs repainting before winter. I collected three quotes from licensed contractors so the Board can approve one between monthly meetings.</p>
+      <p>Three courtyard bollards have failed and the west stairwell needs repainting before winter. I collected three quotes from licensed contractors so the Board can approve one between monthly meetings (BrightPath's itemized PDF quote is attached below).</p>
+      <p><img src="demo-asset:config/demo_groups/assets/housing-courtyard-lighting.jpg" alt="Mockup of warm 2700K LED bollard pathway lighting in the courtyard at dusk"></p>
       <table><thead><tr><th>Contractor</th><th>Scope</th><th>Quote</th><th>Availability</th></tr></thead><tbody>
       <tr><td><strong>BrightPath Electrical &amp; Paint</strong></td><td>Replace 6 LED bollards + west stairwell repaint (2-yr warranty)</td><td>$6,450</td><td>Next week</td></tr>
       <tr><td>Metro Strata Services</td><td>Replace 6 bollards + repaint</td><td>$7,900</td><td>In 3 weeks</td></tr>
@@ -114,6 +117,8 @@ discussions:
     actor: priya
     title: Notice of Annual General Meeting (AGM) — Pre-discussion & Motions
     tags: [AGM]
+    files:
+      - config/demo_groups/assets/Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf
     description_format: html
     description: |
       <h2>Annual General Meeting — Notice &amp; Pre-voting</h2>
@@ -132,7 +137,7 @@ comments:
     body: Thanks for lining up all three quotes, David. Does BrightPath's quote include disposing of the old fittings and matching the existing warm-white light temperature?
   - discussion: courtyard_lighting_quote
     actor: david
-    body: Yes—disposal is included and they confirmed 3000K warm-white LEDs so it won't glare into ground-floor windows.
+    body: Yes—disposal is included and they confirmed 2700K warm-white LEDs so it won't glare into ground-floor windows.
     reactions:
       - {person: priya, emoji: "👍"}
       - {person: elena, emoji: "👍"}

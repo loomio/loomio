@@ -103,8 +103,12 @@ discussions:
     actor: alex
     title: "Consent proposal: Move to The Orchard workshop"
     tags: [Advice & Consent]
+    files:
+      - config/demo_groups/assets/Oatmilk-Coop-Site-Comparison-2026.pdf
     description: |
-      Our current site is cramped and adds an hour to several teammates' commutes. After comparing three locations, **The Orchard** fits our budget (€2,900/month), has loading-bay access, and cuts average commute time in half.
+      Our current site is cramped and adds an hour to several teammates' commutes. After comparing three locations (full comparison sheet attached as a PDF below), **The Orchard** fits our budget (€2,900/month), has loading-bay access, and cuts average commute time in half.
+
+      ![Sunlit bottling and warehouse floor at The Orchard workshop](demo-asset:config/demo_groups/assets/cooperatives-warehouse.jpg)
 
       We use **Consent** ("safe enough to try") for major operational moves: please raise an **Objection** if you see a risk that makes this plan unsafe to try, so we can solve it together before signing the lease.
 

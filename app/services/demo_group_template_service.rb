@@ -337,6 +337,7 @@ class DemoGroupTemplateService
 
   def create_discussions!(definitions, group, people)
     definitions.to_h do |definition|
+      description, image_blobs = prepare_inline_images(definition.fetch("description"))
       discussion = DiscussionService.create(
         params: {
           group_id: group.id,
@@ -345,13 +346,14 @@ class DemoGroupTemplateService
           tags: definition.fetch("tags", []),
           polls_one_at_a_time: false,
           title: definition.fetch("title"),
-          description: definition.fetch("description"),
+          description: description,
           description_format: definition.fetch("description_format", "md")
         },
         actor: people.fetch(definition.fetch("actor"))
       )
       raise ActiveRecord::RecordInvalid, discussion unless discussion.persisted?
       attach_files!(discussion, definition.fetch("files", []))
+      attach_image_blobs!(discussion, image_blobs)
 
       [ definition.fetch("key"), discussion ]
     end
@@ -364,13 +366,16 @@ class DemoGroupTemplateService
       else
         discussions.fetch(definition.fetch("discussion"))
       end
+      body, image_blobs = prepare_inline_images(definition.fetch("body"))
       comment = Comment.new(
         parent: parent,
-        body: definition.fetch("body"),
+        body: body,
         body_format: "md"
       )
       CommentService.create(comment: comment, actor: people.fetch(definition.fetch("actor")))
       raise ActiveRecord::RecordInvalid, comment unless comment.persisted?
+      attach_files!(comment, definition.fetch("files", []))
+      attach_image_blobs!(comment, image_blobs)
       comments_by_key[definition.fetch("key")] = comment if definition["key"]
       definition.fetch("reactions", []).each do |reaction|
         Reaction.create!(
@@ -382,19 +387,46 @@ class DemoGroupTemplateService
     end
   end
 
-  def attach_files!(discussion, relative_paths)
+  def attach_files!(record, relative_paths)
+    return if relative_paths.empty?
+
     relative_paths.each do |relative_path|
       path = template_asset_path(relative_path)
       blob = ActiveStorage::Blob.create_and_upload!(io: StringIO.new(path.binread), filename: path.basename.to_s)
-      ActiveStorage::Attachment.create!(name: "files", record: discussion, blob: blob)
+      ActiveStorage::Attachment.create!(name: "files", record: record, blob: blob)
     end
-    discussion.reload.save! if relative_paths.any?
+    record.reload.save!
+  end
+
+  def prepare_inline_images(content)
+    blobs = []
+    return [ content, blobs ] unless content.to_s.include?("demo-asset:")
+
+    updated = content.to_s.gsub(/demo-asset:(config\/demo_groups\/assets\/[a-zA-Z0-9._-]+)/) do
+      relative_path = Regexp.last_match(1)
+      path = template_asset_path(relative_path)
+      blob = ActiveStorage::Blob.create_and_upload!(io: StringIO.new(path.binread), filename: path.basename.to_s)
+      blobs << blob
+      Rails.application.routes.url_helpers.rails_blob_path(blob, only_path: true)
+    end
+    [ updated, blobs ]
+  end
+
+  def attach_image_blobs!(record, blobs)
+    return if blobs.empty?
+
+    blobs.each do |blob|
+      ActiveStorage::Attachment.find_or_create_by!(name: "image_files", record: record, blob: blob)
+    end
+    record.reload
   end
 
   def create_polls!(definitions, group, people, discussions)
     definitions.to_h do |definition|
       discussion = discussions.fetch(definition.fetch("discussion"))
       actor = people.fetch(definition.fetch("actor"))
+      poll_config = definition.slice(*POLL_CONFIGURATION_KEYS).symbolize_keys
+      poll_config[:hide_results] = "off" if public_showcase && poll_config[:hide_results].present?
       poll = PollService.create(
         params: {
           group_id: group.id,
@@ -406,7 +438,7 @@ class DemoGroupTemplateService
           poll_option_names: poll_option_names(definition),
           closing_at: definition.fetch("closing_in_days").days.from_now,
           notify_on_open: false
-        }.merge(definition.slice(*POLL_CONFIGURATION_KEYS).symbolize_keys),
+        }.merge(poll_config),
         actor: actor
       )
       raise ActiveRecord::RecordInvalid, poll unless poll.persisted?

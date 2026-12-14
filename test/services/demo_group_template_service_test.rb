@@ -125,4 +125,18 @@ class DemoGroupTemplateServiceTest < ActiveSupport::TestCase
       assert_operator timestamps.last, :>, timestamps.first if timestamps.size > 1
     end
   end
+
+  test "attaches PDF files and embeds inline photos across market templates" do
+    result = DemoGroupTemplateService.create!(template_key: "housing", user: users(:user))
+    lighting = result.discussions.fetch("courtyard_lighting_quote")
+    agm = result.discussions.fetch("annual_general_meeting")
+
+    assert_equal 1, lighting.files.count
+    assert_equal "BrightPath-LED-Courtyard-Quote-2026.pdf", lighting.attachments.first["filename"]
+    assert_equal 1, lighting.image_files.count
+    refute_includes lighting.description, "demo-asset:"
+    assert_includes lighting.description, "/rails/active_storage/blobs/"
+    assert_equal 1, agm.files.count
+    assert_equal "Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf", agm.attachments.first["filename"]
+  end
 end
