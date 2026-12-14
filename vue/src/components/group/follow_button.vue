@@ -13,6 +13,7 @@ const { t } = useI18n();
 const processing = ref(false);
 
 const canFollow = computed(() =>
+  !group.isDemo() &&
   Session.isSignedIn() &&
   Session.user().emailVerified &&
   !Session.user().membershipFor(group) &&

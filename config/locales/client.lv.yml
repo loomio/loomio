@@ -146,6 +146,7 @@ lv:
       member_orgs_subtitle: Biedrības, arodbiedrības, klubi un nodaļas, kas rīko priekšlikumus un STV vēlēšanas.
       cooperatives_title: Pašpārvaldošas komandas un kooperatīvi
       cooperatives_subtitle: Darbinieku kooperatīvi un sociokrātiskas komandas, kas izmanto padomu procesu, piekrišanu un punktu balsošanu.
+    start_a_free_trial: Sākt bezmaksas izmēģinājumu
   doctypes:
     youtube_video: YouTube video
     image: Attēls

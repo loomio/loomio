@@ -1,14 +1,11 @@
 <script setup lang="js">
-import { computed, ref } from 'vue';
+import { computed } from 'vue';
 import { useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { differenceInDays, parseISO } from 'date-fns';
 import Session from '@/shared/services/session';
 import SubscriptionService from '@/shared/services/subscription_service';
 import NativeBridge from '@/shared/services/native_bridge.mjs';
-import Records from '@/shared/services/records';
-import PlausibleService from '@/shared/services/plausible_service';
-import LmoUrlService from '@/shared/services/lmo_url_service';
 
 const { group, showTrial = true } = defineProps({
   group: Object,
@@ -17,7 +14,6 @@ const { group, showTrial = true } = defineProps({
 const router = useRouter();
 const { t } = useI18n();
 const isIOS = NativeBridge.isIOS();
-const cloningDemo = ref(false);
 
 const REQUIRED_MEMBERS = 3;
 
@@ -86,23 +82,6 @@ const visible = computed(() => (
   (Boolean(subscription.value) && isLoggedIn.value && isMember.value && (isDisabled.value || (showTrial && !isIOS && isTrial.value && isAdmin.value)))
 ));
 
-const tryInteractiveCopy = async () => {
-  if (!isLoggedIn.value) {
-    router.push({ path: '/users/sign_in', query: { return_to: router.currentRoute.value.fullPath } });
-    return;
-  }
-  cloningDemo.value = true;
-  PlausibleService.trackEvent('start_demo');
-  const { default: Flash } = await import('@/shared/services/flash');
-  Flash.wait('templates.generating_demo');
-  const template = parentGroup.value.demoGroupTemplate || 'cooperatives';
-  Records.post({ path: 'demos/clone', data: { template } }).then(data => {
-    Flash.success('templates.demo_created');
-    router.push(LmoUrlService.route({ model: Records.groups.find(data.groups[0].id) }));
-  }).catch(error => Flash.serverError(error))
-    .finally(() => { cloningDemo.value = false; });
-};
-
 const startOwnGroup = () => {
   router.push('/start_group');
 };
@@ -126,28 +105,11 @@ v-alert.plan-banner.my-4(
           variant="elevated"
           @click="startOwnGroup"
         )
-          span {{ t('templates.start_your_own_group') }}
-        v-btn(
-          v-if="isLoggedIn"
-          color="primary"
-          variant="text"
-          :loading="cloningDemo"
-          @click="tryInteractiveCopy"
-        )
-          span {{ t('templates.try_interactive_copy') }}
+          span {{ t('templates.start_a_free_trial') }}
 
   template(v-else-if="isPrivateDemo")
-    .d-flex.align-center.justify-space-between.flex-wrap.ga-2
-      .pr-1
-        .text-title-medium {{ t('templates.private_demo_title') }}
-        p.text-body-medium.mt-1.mb-0 {{ t('templates.private_demo_description') }}
-      .d-flex.align-center.ga-2
-        v-btn(
-          color="primary"
-          variant="elevated"
-          @click="startOwnGroup"
-        )
-          span {{ t('templates.start_your_own_group') }}
+    .text-title-medium {{ t('templates.private_demo_title') }}
+    p.text-body-medium.mt-1.mb-0 {{ t('templates.private_demo_description') }}
 
   template(v-else)
     .d-flex.align-center.justify-space-between.flex-wrap.ga-2

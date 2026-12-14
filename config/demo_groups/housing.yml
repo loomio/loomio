@@ -11,8 +11,8 @@ description: |
   We keep day-to-day neighbor banter in chat and bring spending, policies, and AGM motions here—so busy or remote owners can read the context, ask questions, and vote by web or email.
 group_privacy: closed
 membership_granted_upon: invitation
-cover_photo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-cover.jpg # TODO: replace with housing/lofts cover
-logo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-logo.png # TODO: replace with housing logo
+cover_photo: config/demo_groups/assets/housing-cover.jpg
+logo: config/demo_groups/assets/housing-logo.jpg
 tags: [Start here, Board motions, Maintenance, AGM]
 
 facilitator: elena

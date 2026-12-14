@@ -21,7 +21,8 @@ module Ability::Group
     end
 
     can :follow, ::Group do |group|
-      user.email_verified? &&
+      !group.is_demo? &&
+        user.email_verified? &&
         group.kept? &&
         group.public_discussions_only? &&
         !group.members.exists?(user.id)

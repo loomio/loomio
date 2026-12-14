@@ -17,6 +17,9 @@ const { t } = useI18n();
 const route = useRoute();
 const router = useRouter();
 const isSignedIn = computed(() => Session.isSignedIn());
+const isMember = computed(() => (
+  isSignedIn.value && Boolean(group) && typeof group.membersInclude === 'function' && group.membersInclude(Session.user())
+));
 
 const { loadBookmarks } = useBookmarks();
 const { loadPendingPolls, findPendingPolls } = usePendingPolls();
@@ -272,7 +275,7 @@ function isCollapsed(section) {
                   @click.prevent.stop="go(tasksRoute + '?status=todo')"
                 ) {{ t('dashboard_cards.tasks_todo_count', { count: incompleteTasksCount }, incompleteTasksCount) }}
 
-    v-tooltip(v-if="isSignedIn" location="bottom" :text="t('bookmarks.bookmarks')" :disabled="!isCollapsed('bookmarks')")
+    v-tooltip(v-if="isMember" location="bottom" :text="t('bookmarks.bookmarks')" :disabled="!isCollapsed('bookmarks')")
       template(#activator="{ props }")
         v-card.group-cards__card.group-cards__bookmarks.group-cards__tile-default(
           v-bind="props"

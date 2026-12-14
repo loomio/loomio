@@ -131,15 +131,16 @@ en:
     private_demo_description: You're a group admin here, so feel free to try settings, templates, and polls. Start a free trial to invite real teammates and send email notifications.
     try_interactive_copy: Try an interactive copy
     start_your_own_group: Start your own group
+    start_a_free_trial: Start a free trial
     demo_markets:
-      boards_title: Boards & Committees
-      boards_subtitle: Nonprofit boards, trustees, and cross-org networks deciding between meetings.
-      housing_title: Coliving, HOAs & Stratas
-      housing_subtitle: Condo boards, strata councils, and housing communities running motions and AGMs.
-      member_orgs_title: Member Organizations
-      member_orgs_subtitle: Associations, unions, clubs, and chapters running proposals and STV elections.
-      cooperatives_title: Self-Managing Teams & Cooperatives
-      cooperatives_subtitle: Worker co-ops and sociocratic teams using advice, consent, and dot voting.
+      boards_title: Boards & committees
+      boards_subtitle: Decide between meetings and keep a record the next board can trust.
+      member_orgs_title: Member organizations
+      member_orgs_subtitle: Associations, clubs, unions and movements where every member gets a say.
+      cooperatives_title: Self-managing teams & co-ops
+      cooperatives_subtitle: Teams that decide by advice, consent or vote, without waiting for a boss.
+      housing_title: Housing communities
+      housing_subtitle: Cohousing, ecovillages, housing co-ops and homeowner associations.
     templates: Templates
     make_a_copy: Make a copy
     invalid_template_file: This is not a valid Loomio template file

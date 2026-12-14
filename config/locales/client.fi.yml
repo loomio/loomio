@@ -112,6 +112,7 @@ fi:
       member_orgs_subtitle: Yhdistykset, ammattiliitot, kerhot ja paikallisosastot, jotka järjestävät ehdotuksia ja STV-vaaleja.
       cooperatives_title: Itseohjautuvat tiimit ja osuuskunnat
       cooperatives_subtitle: Työosuuskunnat ja sosiokraattiset tiimit, jotka käyttävät neuvonantoa, suostumusta ja pistejakoa.
+    start_a_free_trial: Aloita ilmainen kokeilu
   doctypes:
     youtube_video: YouTube-video
     image: Kuva

@@ -12,8 +12,8 @@ description: |
   We use chat for fast organizing and bring proposals, policy resolutions, and elections here—so every member has time to read, weigh in, and see what was decided and why, in days instead of waiting months for an AGM.
 group_privacy: closed
 membership_granted_upon: invitation
-cover_photo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-cover.jpg # TODO: replace with member-org cover
-logo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-logo.png # TODO: replace with member-org logo
+cover_photo: config/demo_groups/assets/member-orgs-cover.jpg
+logo: config/demo_groups/assets/member-orgs-logo.jpg
 tags: [Start here, Proposals, Elections, Chapters]
 
 facilitator: maya

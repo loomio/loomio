@@ -32,14 +32,8 @@ const demoMarkets = computed(() => [
     subtitle: t('templates.demo_markets.boards_subtitle')
   },
   {
-    key: 'housing',
-    icon: 'mdi-home-city-outline',
-    title: t('templates.demo_markets.housing_title'),
-    subtitle: t('templates.demo_markets.housing_subtitle')
-  },
-  {
     key: 'member_orgs',
-    icon: 'mdi-account-group-outline',
+    icon: 'mdi-account-group',
     title: t('templates.demo_markets.member_orgs_title'),
     subtitle: t('templates.demo_markets.member_orgs_subtitle')
   },
@@ -48,6 +42,12 @@ const demoMarkets = computed(() => [
     icon: 'mdi-handshake-outline',
     title: t('templates.demo_markets.cooperatives_title'),
     subtitle: t('templates.demo_markets.cooperatives_subtitle')
+  },
+  {
+    key: 'housing',
+    icon: 'mdi-home-city-outline',
+    title: t('templates.demo_markets.housing_title'),
+    subtitle: t('templates.demo_markets.housing_subtitle')
   }
 ]);
 
@@ -61,6 +61,10 @@ const helpURL = computed(() => {
 
 const openDemoPicker = () => {
   demoDialogOpen.value = true;
+};
+
+const closeDemoPicker = () => {
+  demoDialogOpen.value = false;
 };
 
 const startDemo = (template) => {
@@ -94,11 +98,12 @@ v-list(nav lines="two")
       common-icon(name="mdi-face-agent")
 
 v-dialog(v-model="demoDialogOpen" max-width="560")
-  v-card
-    v-card-title {{ t('templates.choose_demo_title') }}
-    v-card-subtitle.text-wrap.pb-2 {{ t('templates.choose_demo_subtitle') }}
-    v-card-text.pt-2
-      v-list(lines="two")
+  v-card(:title="t('templates.choose_demo_title')")
+    template(v-slot:append)
+      dismiss-modal-button(:close="closeDemoPicker")
+    v-card-text.pt-0
+      p.text-medium-emphasis.mb-4 {{ t('templates.choose_demo_subtitle') }}
+      v-list.pa-0(lines="two")
         v-list-item.mb-2.rounded.border(
           v-for="market in demoMarkets"
           :key="market.key"
@@ -112,8 +117,5 @@ v-dialog(v-model="demoDialogOpen" max-width="560")
           template(v-slot:append)
             v-progress-circular(v-if="cloningTemplate === market.key" indeterminate size="20" width="2")
             common-icon(v-else name="mdi-chevron-right")
-    v-card-actions
-      v-spacer
-      v-btn(variant="text" @click="demoDialogOpen = false") {{ t('common.action.cancel') }}
 
 </template>

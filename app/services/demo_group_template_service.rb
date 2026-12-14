@@ -161,6 +161,7 @@ class DemoGroupTemplateService
     revise_polls_and_votes!(template.fetch("polls"), polls, people)
     close_polls!(template.fetch("polls"), polls, people)
     create_comments!(comments.select { |definition| definition["deferred"] }, discussions, people, comments_by_key)
+    stagger_timestamps!(group: group, discussions: discussions.values, polls: polls.values)
     store_references!(group, people: people, discussions: discussions, polls: polls)
     notifications = if recipient
       create_notifications!(template.fetch("notifications"), people, discussions, polls)
@@ -246,6 +247,63 @@ class DemoGroupTemplateService
 
       attach_group_asset!(created_group.cover_photo, template.fetch("cover_photo"))
       attach_group_asset!(created_group.logo, template.fetch("logo"))
+    end
+  end
+
+  def stagger_timestamps!(group:, discussions:, polls:)
+    anchor = group.created_at
+
+    discussions.each_with_index do |discussion, index|
+      topic = discussion.topic
+      items = topic.items.order(:sequence_id, :id).to_a
+      next if items.empty?
+
+      end_time = index.zero? ? anchor - 1.hour : anchor - (index * 28 + 3).hours
+      span = [ (items.size - 1) * 35.minutes, 18.hours ].min
+      start_time = end_time - span
+
+      items.each_with_index do |item, item_index|
+        timestamp = if items.size > 1
+          start_time + (span * item_index / (items.size - 1).to_f)
+        else
+          end_time
+        end
+
+        item.update_columns(created_at: timestamp, updated_at: timestamp)
+        apply_itemable_timestamp!(item, timestamp)
+      end
+
+      topic.update_columns(
+        created_at: start_time,
+        updated_at: end_time,
+        last_activity_at: end_time
+      )
+    end
+
+    discussions.each(&:reload)
+    polls.each(&:reload)
+  end
+
+  def apply_itemable_timestamp!(item, timestamp)
+    itemable = item.itemable
+    return unless itemable
+
+    case itemable
+    when Discussion
+      itemable.update_columns(created_at: timestamp, updated_at: timestamp) if item.kind == "new_discussion"
+    when Poll
+      if item.kind == "poll_created"
+        itemable.update_columns(created_at: timestamp, updated_at: timestamp, opened_at: timestamp)
+      elsif item.kind == "poll_closed_by_user" || item.kind == "poll_expired"
+        itemable.update_columns(closed_at: timestamp, updated_at: timestamp)
+      else
+        itemable.update_columns(updated_at: timestamp)
+      end
+    when Outcome
+      itemable.update_columns(created_at: timestamp, updated_at: timestamp)
+      itemable.poll&.update_columns(closed_at: timestamp, updated_at: timestamp)
+    when Comment, Stance
+      itemable.update_columns(created_at: timestamp, updated_at: timestamp)
     end
   end
 

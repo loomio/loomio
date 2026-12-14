@@ -110,4 +110,19 @@ class DemoGroupTemplateServiceTest < ActiveSupport::TestCase
 
     assert_equal "invalid demo group template key", error.message
   end
+
+  test "staggers discussion and thread item timestamps back incrementally" do
+    result = DemoGroupTemplateService.create!(template_key: "mobile", user: users(:user))
+    discussions = result.discussions.values.map(&:reload)
+
+    assert_operator discussions[0].topic.last_activity_at, :<, result.group.created_at - 30.minutes
+    assert_operator discussions[1].topic.last_activity_at, :<, discussions[0].topic.last_activity_at - 12.hours
+    assert_operator discussions[2].topic.last_activity_at, :<, discussions[1].topic.last_activity_at - 12.hours
+
+    discussions.each do |discussion|
+      timestamps = discussion.topic.items.order(:sequence_id).pluck(:created_at)
+      assert_equal timestamps.sort, timestamps
+      assert_operator timestamps.last, :>, timestamps.first if timestamps.size > 1
+    end
+  end
 end

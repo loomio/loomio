@@ -34,7 +34,7 @@ export default new class StanceService {
         menu: true,
         canPerform() {
           const poll = stance.poll();
-          return poll && poll.showResults() && Session.isSignedIn() && !BookmarkService.bookmarkFor(stance);
+          return poll && poll.showResults() && BookmarkService.canSaveBookmark(poll) && !BookmarkService.bookmarkFor(stance);
         },
         perform() { return BookmarkService.actions(stance).save_bookmark.perform(); }
       },

@@ -11,8 +11,8 @@ description: |
   Every resolution stays on record with the reasons behind it—so live meetings finish on time and focus on strategy instead of catching up on email threads.
 group_privacy: closed
 membership_granted_upon: invitation
-cover_photo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-cover.jpg # TODO: replace with board cover
-logo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-logo.png # TODO: replace with board logo
+cover_photo: config/demo_groups/assets/boards-cover.jpg
+logo: config/demo_groups/assets/boards-logo.jpg
 tags: [Start here, Board meetings, Motions, Governance]
 
 facilitator: claire
@@ -87,17 +87,17 @@ discussions:
 
   - key: youth_tech_grant
     actor: nadia
-    title: "Between-meeting motion: Approve £18,000 Youth Digital Access grant"
+    title: "Between-meeting motion: Approve €18,000 Youth Digital Access grant"
     tags: [Motions, Governance]
     description_format: html
     description: |
-      <p>The Grants Committee reviewed 14 applications for the Q2 Digital Access round and recommends approving <strong>£18,000</strong> for the Eastside Youth Tech Hub before their school-term deadline (which falls two weeks before our next board meeting).</p>
+      <p>The Grants Committee reviewed 14 applications for the Q2 Digital Access round and recommends approving <strong>€18,000</strong> for the Eastside Youth Tech Hub before their school-term deadline (which falls two weeks before our next board meeting).</p>
       <table><thead><tr><th>Line Item</th><th>Amount</th><th>Notes</th></tr></thead><tbody>
-      <tr><td>40 refurbished laptops</td><td>£12,000</td><td>Matched 50/50 by local corporate donor</td></tr>
-      <tr><td>Community tutor stipends (2 terms)</td><td>£4,500</td><td>2 evenings/week at library hub</td></tr>
-      <tr><td>Evaluation &amp; reporting</td><td>£1,500</td><td>Impact report due at Q4 board meeting</td></tr>
+      <tr><td>40 refurbished laptops</td><td>€12,000</td><td>Matched 50/50 by local corporate donor</td></tr>
+      <tr><td>Community tutor stipends (2 terms)</td><td>€4,500</td><td>2 evenings/week at library hub</td></tr>
+      <tr><td>Evaluation &amp; reporting</td><td>€1,500</td><td>Impact report due at Q4 board meeting</td></tr>
       </tbody></table>
-      <p><strong>Total: £18,000</strong> (within approved Q2 grants allocation of £25,000).</p>
+      <p><strong>Total: €18,000</strong> (within approved Q2 grants allocation of €25,000).</p>
 
   - key: board_meeting_prep
     actor: claire
@@ -115,7 +115,7 @@ discussions:
       <tr><td>1:10</td><td>Any other business &amp; actions</td><td>Confirm next steps</td><td>Claire</td></tr>
       </tbody></table>
       <h3>Summary of April Minutes &amp; Action Checklist</h3>
-      <blockquote><p>Board approved the Q2 grants allocation (£25,000) and agreed to bring time-sensitive motions to Loomio between meetings.</p></blockquote>
+      <blockquote><p>Board approved the Q2 grants allocation (€25,000) and agreed to bring time-sensitive motions to Loomio between meetings.</p></blockquote>
       <ul><li>[x] <strong>Hemi:</strong> Publish Q2 Treasurer's report and cashflow summary before May 10.</li><li>[x] <strong>Nadia:</strong> Share Grants Committee recommendation for Youth Digital Access round.</li><li>[ ] <strong>Claire:</strong> Draft Conflict of Interest policy update for board review.</li></ul>
 
   - key: conflict_policy_update
@@ -123,14 +123,14 @@ discussions:
     title: Update Conflict of Interest & Delegated Authority Policy
     tags: [Governance]
     description: |
-      As our partner network grows, trustees occasionally sit on committees of partner nonprofits applying for funding. This update clarifies when a trustee must declare an interest and step back from a vote, and raises the Executive Director's operational spending limit from £1,500 to £2,500.
+      As our partner network grows, trustees occasionally sit on committees of partner nonprofits applying for funding. This update clarifies when a trustee must declare an interest and step back from a vote, and raises the Executive Director's operational spending limit from €1,500 to €2,500.
 
       Please review the proposed wording and raise any concerns in your vote so we can refine it before adoption.
 
 comments:
   - discussion: youth_tech_grant
     actor: hemi
-    body: I checked the Q2 grants budget—£18,000 leaves £7,000 uncommitted and cashflow is comfortable. No financial concerns from me.
+    body: I checked the Q2 grants budget—€18,000 leaves €7,000 uncommitted and cashflow is comfortable. No financial concerns from me.
     reactions:
       - {person: nadia, emoji: "👍"}
       - {person: claire, emoji: "👍"}
@@ -146,7 +146,7 @@ comments:
 
   - discussion: conflict_policy_update
     actor: hemi
-    body: Raising operational authority to £2,500 will cut out a lot of minor routine approvals between meetings while keeping major grants with the Board.
+    body: Raising operational authority to €2,500 will cut out a lot of minor routine approvals between meetings while keeping major grants with the Board.
 
 polls:
   - key: strategy_workshop_time
@@ -195,13 +195,13 @@ polls:
     discussion: youth_tech_grant
     actor: nadia
     poll_type: proposal
-    title: "Motion: Approve £18,000 grant for Eastside Youth Tech Hub"
-    details: Approve £18,000 from the Q2 Digital Access allocation, subject to standard grant agreement and Q4 impact report.
+    title: "Motion: Approve €18,000 grant for Eastside Youth Tech Hub"
+    details: Approve €18,000 from the Q2 Digital Access allocation, subject to standard grant agreement and Q4 impact report.
     options: [agree, abstain, disagree, block]
     closing_in_days: 4
     closed: true
     outcome: |
-      **Resolution carried unanimously (3–0).** £18,000 grant approved for Eastside Youth Tech Hub from Q2 Digital Access allocation. Hemi to release first tranche upon signed agreement; recorded in May board minutes.
+      **Resolution carried unanimously (3–0).** €18,000 grant approved for Eastside Youth Tech Hub from Q2 Digital Access allocation. Hemi to release first tranche upon signed agreement; recorded in May board minutes.
     votes:
       - person: nadia
         choice: agree
@@ -236,8 +236,8 @@ polls:
     title: "Motion: Adopt updated Conflict of Interest & Delegated Authority Policy"
     details: |
       1. Trustees declare any board/staff role with an applicant org in the thread and abstain from voting on that grant.
-      2. Operational spending authority for the Executive Director increases from £1,500 to £2,500 (still reported in monthly finance pack).
-      3. Two trustees must co-sign any single transfer over £2,500.
+      2. Operational spending authority for the Executive Director increases from €1,500 to €2,500 (still reported in monthly finance pack).
+      3. Two trustees must co-sign any single transfer over €2,500.
     options: [agree, abstain, disagree, block]
     closing_in_days: 7
     votes:
@@ -249,7 +249,7 @@ polls:
         reason: Clear guidance for trustees who work across partner nonprofits.
       - person: hemi
         choice: disagree
-        reason: Please make explicit that dual-signoff still applies above £2,500 so our audit controls stay watertight.
+        reason: Please make explicit that dual-signoff still applies above €2,500 so our audit controls stay watertight.
     vote_changes:
       - person: hemi
         choice: agree
@@ -260,7 +260,7 @@ poll_comments:
     poll: adopt_conflict_policy
     parent_vote_by: hemi
     actor: claire
-    body: Good catch, Hemi—I've added clause 3 explicitly requiring two trustees to co-sign any transfer over £2,500. Does that address your audit concern?
+    body: Good catch, Hemi—I've added clause 3 explicitly requiring two trustees to co-sign any transfer over €2,500. Does that address your audit concern?
   - key: dual_signoff_confirmed
     poll: adopt_conflict_policy
     reply_to: dual_signoff_reply

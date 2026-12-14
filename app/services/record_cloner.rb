@@ -190,11 +190,11 @@ class RecordCloner
     if !clone_poll.template
       if poll.outcomes.empty?
         clone_poll.closed_at = nil
-        clone_poll.closing_at = 3.days.from_now
+        clone_poll.closing_at = 3.days.from_now unless clone_poll.closing_at && clone_poll.closing_at > Time.current
         clone_poll.opening_at = nil
-        clone_poll.opened_at = Time.now
+        clone_poll.opened_at ||= clone_poll.created_at || Time.current
       else
-        clone_poll.closed_at = poll.outcomes.first.created_at
+        clone_poll.closed_at = clone_poll.outcomes.first.created_at
       end
     end
 

@@ -104,7 +104,7 @@ discussions:
     title: "Consent proposal: Move to The Orchard workshop"
     tags: [Advice & Consent]
     description: |
-      Our current site is cramped and adds an hour to several teammates' commutes. After comparing three locations, **The Orchard** fits our budget (£2,900/month), has loading-bay access, and cuts average commute time in half.
+      Our current site is cramped and adds an hour to several teammates' commutes. After comparing three locations, **The Orchard** fits our budget (€2,900/month), has loading-bay access, and cuts average commute time in half.
 
       We use **Consent** ("safe enough to try") for major operational moves: please raise an **Objection** if you see a risk that makes this plan unsafe to try, so we can solve it together before signing the lease.
 
@@ -113,9 +113,9 @@ discussions:
     title: How should we invest our Q3 cooperative surplus?
     tags: [Surplus]
     description: |
-      After setting aside our 20% emergency reserve and member patronage dividend, we have **£15,000** in Q3 surplus to reinvest in the cooperative.
+      After setting aside our 20% emergency reserve and member patronage dividend, we have **€15,000** in Q3 surplus to reinvest in the cooperative.
 
-      Use the **Dot Vote** below to signal where you'd prioritize this £15,000. The top two options will go forward into concrete proposals.
+      Use the **Dot Vote** below to signal where you'd prioritize this €15,000. The top two options will go forward into concrete proposals.
 
 comments:
   - discussion: start_here
@@ -161,7 +161,7 @@ polls:
         reason: Returning crates on the regular delivery route adds almost no extra mileage.
       - person: mateo
         choice: looks_good
-        reason: Easy to cap trial spend at £600 so financial risk stays tiny.
+        reason: Easy to cap trial spend at €600 so financial risk stays tiny.
       - person: chloe
         choice: not_sure
         reason: Happy to draft the sanitization SOP before we commit.
@@ -197,7 +197,7 @@ polls:
     poll_type: proposal
     title: "Consent: Sign lease for The Orchard workshop (moving 21 Dec)"
     details: |
-      Sign the 24-month lease at The Orchard (£2,900/month) with 12 days overlap and a permitted partition wall creating a private room beside the entrance for partner meetings and sensitive 1-on-1s.
+      Sign the 24-month lease at The Orchard (€2,900/month) with 12 days overlap and a permitted partition wall creating a private room beside the entrance for partner meetings and sensitive 1-on-1s.
     options: [consent, objection]
     closing_in_days: 7
     votes:
@@ -219,7 +219,7 @@ polls:
     discussion: surplus_allocation
     actor: jamie
     poll_type: dot_vote
-    title: Prioritize £15,000 Q3 cooperative surplus
+    title: Prioritize €15,000 Q3 cooperative surplus
     details: You have 10 points to distribute across the co-op's priorities. Weigh the tradeoffs and put more points on what will help the cooperative most this quarter.
     options:
       - "Upgraded oat-milling filter (faster batches)"

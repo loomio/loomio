@@ -112,6 +112,7 @@ ca:
       member_orgs_subtitle: Associacions, sindicats, clubs i seccions locals que fan propostes i eleccions STV.
       cooperatives_title: Equips autogestionats i cooperatives
       cooperatives_subtitle: Cooperatives de treball i equips sociocràtics que fan servir consell, consentiment i votació per punts.
+    start_a_free_trial: Inicia una prova gratuïta
   doctypes:
     youtube_video: Vídeo de YouTube
     image: Imatge
