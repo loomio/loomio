@@ -85,7 +85,7 @@
   },
   "devDependencies": {
     "@originjs/vite-plugin-commonjs": "latest",
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/test-utils": "^2.6.0",
     "jsdom": "^31.0.1",
