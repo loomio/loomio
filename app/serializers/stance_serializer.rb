@@ -21,10 +21,12 @@ class StanceSerializer < ApplicationSerializer
              :redactor_id,
              :order_at,
              :option_scores,
-             :weight
+             :weight,
+             :translation_id
 
   has_one :poll, serializer: PollSerializer, root: :polls
   has_one :participant, serializer: AuthorSerializer, root: :users
+  has_one :translation, serializer: TranslationSerializer, root: :translations
   has_many :reactions, serializer: ReactionSerializer, root: :reactions
 
   def order_at

@@ -97,22 +97,22 @@ sv:
     invalid_template_file: Detta är inte en giltig Loomio-mallfil
     choose_demo_title: Välj en exempelgrupp
     choose_demo_subtitle: Välj den demo som bäst passar din organisation. Du blir gruppadmin i din egen privata kopia.
-    public_demo_title: Live-exempel på Loomio
-    public_demo_description: Se hur en riktig grupp använder Loomio. Redo att prova med din egen grupp?
-    private_demo_title: Privat demogrupp
-    private_demo_description: Du är gruppadmin här, så testa gärna inställningar, mallar och omröstningar. Starta en kostnadsfri provperiod för att bjuda in riktiga kollegor och skicka e-postnotiser.
     try_interactive_copy: Prova en interaktiv kopia
     start_your_own_group: Starta din egen grupp
-    demo_markets:
-      boards_title: Styrelser och kommittéer
-      boards_subtitle: Ideella styrelser, förtroendevalda och nätverk som fattar beslut mellan möten.
-      housing_title: Kollektiv, BRF och samfälligheter
-      housing_subtitle: Bostadsrättsstyrelser, samfälligheter och boendegemenskaper som hanterar motioner och årsmöten.
-      member_orgs_title: Medlemsorganisationer
-      member_orgs_subtitle: Föreningar, fackförbund, klubbar och lokalavdelningar som håller förslag och STV-val.
-      cooperatives_title: Självstyrande team och kooperativ
-      cooperatives_subtitle: Arbetarkooperativ och sociokratiska team som använder rådgivning, samtycke och prickröstning.
     start_a_free_trial: Starta en gratis provperiod
+    public_demo_title: Exempelgrupp i Loomio
+    public_demo_description: Utforska den här exempelgruppen för att se hur Loomio fungerar. Redo att prova med din egen grupp?
+    private_demo_title: Privat exempelgrupp
+    private_demo_description: Du är gruppadmin i den här exempelgruppen, så testa gärna inställningar, mallar och omröstningar. Använd din egen grupp för att bjuda in personer och skicka e-postnotiser.
+    demo_markets:
+      boards_title: Styrelser & kommittéer
+      boards_subtitle: Besluta mellan möten och för ett protokoll som nästa styrelse kan lita på.
+      member_orgs_title: Medlemsorganisationer
+      member_orgs_subtitle: Föreningar, klubbar, fackförbund och rörelser där varje medlem får komma till tals.
+      cooperatives_title: Självstyrande team & kooperativ
+      cooperatives_subtitle: Team som beslutar genom råd, samtycke eller röstning, utan att vänta på en chef.
+      housing_title: Boendegemenskaper
+      housing_subtitle: Kollektivhus, ekobyar, bostadsrättsföreningar och samfälligheter.
   doctypes:
     youtube_video: YouTubevideo
     image: Bild

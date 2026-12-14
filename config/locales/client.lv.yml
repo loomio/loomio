@@ -131,22 +131,22 @@ lv:
     trial_needs_user: Laipni lūdzam! Pieslēdzies, lai sāktu bezmaksas izmēģinājumu
     choose_demo_title: Izvēlies piemēra grupu
     choose_demo_subtitle: Izvēlies demo, kas vislabāk atbilst tavai organizācijai. Savā privātajā kopijā tu būsi grupas administrators.
-    public_demo_title: Loomio piemērs darbībā
-    public_demo_description: Apskati, kā īsta grupa izmanto Loomio. Vēlies izmēģināt to savā grupā?
-    private_demo_title: Privāta demo grupa
-    private_demo_description: Šeit tu esi grupas administrators, tāpēc droši izmēģini iestatījumus, veidnes un aptaujas. Sāc bezmaksas izmēģinājumu, lai uzaicinātu īstus komandas biedrus un sūtītu e-pasta paziņojumus.
     try_interactive_copy: Izmēģināt interaktīvu kopiju
     start_your_own_group: Izveidot savu grupu
+    start_a_free_trial: Sākt bezmaksas izmēģinājumu
+    public_demo_title: Loomio piemēra grupa
+    public_demo_description: Apskati šo piemēra grupu, lai redzētu, kā darbojas Loomio. Vēlies to izmēģināt savā grupā?
+    private_demo_title: Privāta piemēra grupa
+    private_demo_description: Šajā piemēra grupā tu esi grupas administrators, tāpēc droši izmēģini iestatījumus, veidnes un aptaujas. Lai uzaicinātu cilvēkus un sūtītu e-pasta paziņojumus, izmanto savu grupu.
     demo_markets:
       boards_title: Valdes un komitejas
-      boards_subtitle: NVO valdes, pilnvarnieki un starporganizāciju tīkli, kas pieņem lēmumus starp sapulcēm.
-      housing_title: Kopdzīve, māju un dzīvokļu biedrības
-      housing_subtitle: Dzīvokļu biedrību valdes, namu padomes un mājokļu kopienas, kas rīko balsojumus un kopsapulces.
+      boards_subtitle: Pieņem lēmumus starp sapulcēm un saglabā pierakstus, kuriem uzticēsies nākamā valde.
       member_orgs_title: Dalībnieku organizācijas
-      member_orgs_subtitle: Biedrības, arodbiedrības, klubi un nodaļas, kas rīko priekšlikumus un STV vēlēšanas.
-      cooperatives_title: Pašpārvaldošas komandas un kooperatīvi
-      cooperatives_subtitle: Darbinieku kooperatīvi un sociokrātiskas komandas, kas izmanto padomu procesu, piekrišanu un punktu balsošanu.
-    start_a_free_trial: Sākt bezmaksas izmēģinājumu
+      member_orgs_subtitle: Biedrības, klubi, arodbiedrības un kustības, kurās katram dalībniekam ir teikšana.
+      cooperatives_title: Pašpārvaldes komandas un kooperatīvi
+      cooperatives_subtitle: Komandas, kas lemj ar padomu, piekrišanu vai balsojumu, negaidot priekšnieku.
+      housing_title: Mājokļu kopienas
+      housing_subtitle: Kopmājokļi, ekociemati, dzīvokļu kooperatīvi un mājokļu īpašnieku biedrības.
   doctypes:
     youtube_video: YouTube video
     image: Attēls

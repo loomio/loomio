@@ -97,22 +97,22 @@ tr:
     invalid_template_file: Bu geçerli bir Loomio şablon dosyası değil
     choose_demo_title: Örnek bir grup seçin
     choose_demo_subtitle: Kuruluşunuza en uygun demoyu seçin. Kendi özel kopyanızda grup yöneticisi olacaksınız.
-    public_demo_title: Canlı Loomio örneği
-    public_demo_description: Gerçek bir grubun Loomio'yu nasıl kullandığına göz atın. Kendi grubunuzla denemeye hazır mısınız?
-    private_demo_title: Özel demo grubu
-    private_demo_description: Burada grup yöneticisisiniz; ayarları, şablonları ve anketleri rahatça deneyebilirsiniz. Gerçek ekip arkadaşlarınızı davet etmek ve e-posta bildirimleri göndermek için ücretsiz deneme başlatın.
     try_interactive_copy: Etkileşimli kopyayı dene
     start_your_own_group: Kendi grubunuzu başlatın
-    demo_markets:
-      boards_title: Yönetim Kurulları ve Komiteler
-      boards_subtitle: Toplantılar arasında karar alan kâr amacı gütmeyen kurullar, mütevelli heyetleri ve kuruluşlar arası ağlar.
-      housing_title: Ortak Yaşam ve Site Yönetimleri
-      housing_subtitle: Önerge ve genel kurul süreçlerini yürüten apartman, site yönetimleri ve konut toplulukları.
-      member_orgs_title: Üye Kuruluşlar
-      member_orgs_subtitle: Teklifler ve STV seçimleri yürüten dernekler, sendikalar, kulüpler ve şubeler.
-      cooperatives_title: Öz Yönetimli Ekipler ve Kooperatifler
-      cooperatives_subtitle: Danışma, onay ve nokta oylaması kullanan işçi kooperatifleri ve sosyokratik ekipler.
     start_a_free_trial: Ücretsiz deneme başlat
+    public_demo_title: Örnek Loomio grubu
+    public_demo_description: Loomio'nun nasıl çalıştığını görmek için bu örnek grubu keşfedin. Kendi grubunuzla denemeye hazır mısınız?
+    private_demo_title: Özel örnek grup
+    private_demo_description: Bu örnek grupta grup yöneticisisiniz; ayarları, şablonları ve anketleri rahatça deneyebilirsiniz. Kişileri davet etmek ve e-posta bildirimleri göndermek için kendi grubunuzu kullanın.
+    demo_markets:
+      boards_title: Kurullar ve komiteler
+      boards_subtitle: Toplantılar arasında karar alın ve bir sonraki kurulun güvenebileceği bir kayıt tutun.
+      member_orgs_title: Üye kuruluşlar
+      member_orgs_subtitle: Her üyenin söz hakkı olduğu dernekler, kulüpler, sendikalar ve hareketler.
+      cooperatives_title: Öz yönetimli ekipler ve kooperatifler
+      cooperatives_subtitle: Bir patronu beklemeden danışma, onay veya oy ile karar alan ekipler.
+      housing_title: Konut toplulukları
+      housing_subtitle: Ortak konutlar, ekoköyler, konut kooperatifleri ve site yönetimleri.
   doctypes:
     youtube_video: Youtube videosu
     image: Resim

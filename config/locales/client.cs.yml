@@ -131,22 +131,22 @@ cs:
     trial_needs_user: Vítej! Přihlas se a vyzkoušej Loomio zdarma
     choose_demo_title: Vyber si ukázkovou skupinu
     choose_demo_subtitle: Vyber si demo, které nejvíc odpovídá tvé organizaci. Ve vlastní soukromé kopii budeš správcem skupiny.
-    public_demo_title: Živá ukázka Loomia
-    public_demo_description: Podívej se, jak Loomio používá skutečná skupina. Chceš ho vyzkoušet s vlastní skupinou?
-    private_demo_title: Soukromá ukázková skupina
-    private_demo_description: Jsi tu správcem skupiny, takže si klidně vyzkoušej nastavení, šablony i ankety. Pro pozvání skutečných kolegů a posílání e-mailových oznámení spusť bezplatné zkušební období.
     try_interactive_copy: Vyzkoušet interaktivní kopii
     start_your_own_group: Vytvořit vlastní skupinu
+    start_a_free_trial: Vyzkoušet zdarma
+    public_demo_title: Ukázková skupina Loomio
+    public_demo_description: Prozkoumej tuto ukázkovou skupinu a podívej se, jak Loomio funguje. Chceš ho vyzkoušet se svou vlastní skupinou?
+    private_demo_title: Soukromá ukázková skupina
+    private_demo_description: V této ukázkové skupině máš roli správce skupiny, takže si klidně vyzkoušej nastavení, šablony i ankety. K pozvání lidí a posílání e-mailových oznámení použij vlastní skupinu.
     demo_markets:
       boards_title: Správní rady a výbory
-      boards_subtitle: Rady neziskovek, nadační rady a sítě organizací rozhodující mezi schůzemi.
-      housing_title: Spolubydlení, SVJ a bytová družstva
-      housing_subtitle: Výbory SVJ, bytová družstva a bytové komunity řešící usnesení a valné hromady.
+      boards_subtitle: Rozhodujte mezi schůzemi a uchovávejte záznamy, o které se příští rada může opřít.
       member_orgs_title: Členské organizace
-      member_orgs_subtitle: Spolky, odbory, kluby a pobočky využívající návrhy a volby STV.
-      cooperatives_title: Samořízené týmy a družstva
-      cooperatives_subtitle: Zaměstnanecká družstva a sociokratické týmy využívající proces porady, souhlas a bodové hlasování.
-    start_a_free_trial: Vyzkoušet zdarma
+      member_orgs_subtitle: Spolky, kluby, odbory a hnutí, kde má každý člen slovo.
+      cooperatives_title: Samosprávné týmy a družstva
+      cooperatives_subtitle: Týmy, které rozhodují poradou, souhlasem nebo hlasováním, bez čekání na šéfa.
+      housing_title: Bytové komunity
+      housing_subtitle: Cohousing, ekovesnice, bytová družstva a společenství vlastníků.
   doctypes:
     youtube_video: Video na YouTube
     image: Obrázek

@@ -103,22 +103,22 @@ de:
     invalid_template_file: Dies ist keine gültige Loomio-Vorlagendatei
     choose_demo_title: Wähle eine Beispielgruppe
     choose_demo_subtitle: Wähle die Demo, die am besten zu deiner Organisation passt. In deiner eigenen privaten Kopie bist du Gruppen-Admin.
-    public_demo_title: Loomio-Live-Beispiel
-    public_demo_description: Schau dir an, wie eine echte Gruppe Loomio nutzt. Bereit, es mit deiner eigenen Gruppe auszuprobieren?
-    private_demo_title: Private Demogruppe
-    private_demo_description: Du bist hier Gruppen-Admin – probiere gern Einstellungen, Vorlagen und Abstimmungen aus. Starte eine kostenfreie Testphase, um echte Teammitglieder einzuladen und E-Mail-Benachrichtigungen zu senden.
     try_interactive_copy: Interaktive Kopie ausprobieren
     start_your_own_group: Eigene Gruppe starten
-    demo_markets:
-      boards_title: Vorstände & Ausschüsse
-      boards_subtitle: Gemeinnützige Vorstände, Kuratorien und organisationsübergreifende Netzwerke, die zwischen Sitzungen entscheiden.
-      housing_title: Wohnprojekte & WEGs
-      housing_subtitle: Verwaltungsbeiräte, WEGs und Wohngemeinschaften für Anträge und Jahresversammlungen.
-      member_orgs_title: Mitgliederorganisationen
-      member_orgs_subtitle: Verbände, Gewerkschaften, Vereine und Ortsgruppen für Vorschläge und STV-Wahlen.
-      cooperatives_title: Selbstverwaltete Teams & Genossenschaften
-      cooperatives_subtitle: Genossenschaften und soziokratische Teams mit Beratungsprozess, Konsent und Punktabstimmung.
     start_a_free_trial: Starte eine kostenfreie Testphase
+    public_demo_title: Loomio-Beispielgruppe
+    public_demo_description: Erkunde diese Beispielgruppe, um zu sehen, wie Loomio funktioniert. Bereit, es mit deiner eigenen Gruppe auszuprobieren?
+    private_demo_title: Private Beispielgruppe
+    private_demo_description: Du bist Gruppen-Admin in dieser Beispielgruppe – probiere gerne Einstellungen, Vorlagen und Abstimmungen aus. Nutze deine eigene Gruppe, um Personen einzuladen und E-Mail-Benachrichtigungen zu senden.
+    demo_markets:
+      boards_title: Vorstände & Gremien
+      boards_subtitle: Zwischen Sitzungen entscheiden und alles nachvollziehbar für den nächsten Vorstand festhalten.
+      member_orgs_title: Mitgliederorganisationen
+      member_orgs_subtitle: Vereine, Verbände, Gewerkschaften und Bewegungen, in denen jedes Mitglied mitbestimmt.
+      cooperatives_title: Selbstorganisierte Teams & Genossenschaften
+      housing_title: Wohnprojekte
+      housing_subtitle: Cohousing, Ökodörfer, Wohnungsgenossenschaften und Eigentümergemeinschaften.
+      cooperatives_subtitle: Teams, die per Rat, Konsent oder Stimme entscheiden, ohne auf Vorgesetzte zu warten.
   doctypes:
     youtube_video: YouTube Video
     image: Image

@@ -255,6 +255,53 @@ class DemoServiceTest < ActiveSupport::TestCase
     assert_equal 0, GroupHandleRedirect.where(handle: "demo-housing").count
   end
 
+  test "public showcase serves pre-cached source translations to signed-out non-English visitors and survives daily refresh" do
+    showcase = DemoService.ensure_public_showcase!(template_key: "housing", handle: "demo-housing")
+    source = demo_source("housing")
+    assert source.present?
+    assert_equal source.id, showcase.info.dig("source_record_ids", "Group-#{showcase.id}")
+    assert showcase.polls.all? { |poll| poll.hide_results == "off" }
+
+    source_tr = Translation.create!(
+      translatable: source,
+      language: "fr",
+      fields: { "name" => "Association Glenwood Lofts", "description" => "<p>Bienvenue</p>" }
+    )
+
+    # Signed-out French visitor gets the pre-cached translation without any API call
+    I18n.with_locale(:fr) do
+      cache = RecordCache.for_collection([showcase], nil)
+      tr = cache.scope.dig(:translations_by_type_and_id, "Group", showcase.id)
+      assert tr.present?
+      assert_equal source_tr.id, tr.id
+      assert_equal showcase.id, tr.translatable_id
+      assert_equal "Association Glenwood Lofts", tr.fields["name"]
+
+      # Non-demo public groups do NOT get automatic signed-out translations
+      normal_group = groups(:public_group)
+      Translation.create!(translatable: normal_group, language: "fr", fields: { "name" => "Groupe Public" })
+      normal_cache = RecordCache.for_collection([normal_group], nil)
+      assert_nil normal_cache.scope.dig(:translations_by_type_and_id, "Group", normal_group.id)
+    end
+
+    # Signed-out English visitor gets no translation override
+    I18n.with_locale(:en) do
+      cache = RecordCache.for_collection([showcase], nil)
+      assert_nil cache.scope.dig(:translations_by_type_and_id, "Group", showcase.id)
+    end
+
+    # Daily force-refresh replaces the public showcase group while keeping the cached source translation intact
+    refreshed = DemoService.ensure_public_showcase!(template_key: "housing", handle: "demo-housing", force: true)
+    assert Translation.exists?(source_tr.id)
+    assert_equal source.id, refreshed.info.dig("source_record_ids", "Group-#{refreshed.id}")
+
+    I18n.with_locale(:fr) do
+      cache = RecordCache.for_collection([refreshed], nil)
+      tr = cache.scope.dig(:translations_by_type_and_id, "Group", refreshed.id)
+      assert_equal "Association Glenwood Lofts", tr&.fields&.dig("name")
+    end
+  end
+
   private
 
   def demo_source(template_key = DemoService::DEFAULT_TEMPLATE_KEY)

@@ -9,5 +9,8 @@ class PollOptionSerializer < ApplicationSerializer
              :prompt,
              :test_operator,
              :test_percent,
-             :test_against
+             :test_against,
+             :translation_id
+
+  has_one :translation, serializer: TranslationSerializer, root: :translations
 end

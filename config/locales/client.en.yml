@@ -125,10 +125,10 @@ en:
     to_use_loomio_with_your_org_start_trial: When you're ready to try Loomio with your organization, start a free trial.
     choose_demo_title: Choose an example group
     choose_demo_subtitle: Pick the demo that best matches your organization. You'll be a group admin in your own private copy.
-    public_demo_title: Live Loomio example
-    public_demo_description: Browse how a real group uses Loomio. Ready to try it with your own group?
-    private_demo_title: Private demo group
-    private_demo_description: You're a group admin here, so feel free to try settings, templates, and polls. Start a free trial to invite real teammates and send email notifications.
+    public_demo_title: Example Loomio group
+    public_demo_description: Explore this example group to see how Loomio works. Ready to try it with your own group?
+    private_demo_title: Private example group
+    private_demo_description: You're a group admin in this example group, so feel free to try settings, templates, and polls. Use your own group to invite people and send email notifications.
     try_interactive_copy: Try an interactive copy
     start_your_own_group: Start your own group
     start_a_free_trial: Start a free trial

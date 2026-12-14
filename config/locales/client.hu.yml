@@ -99,22 +99,22 @@ hu:
     invalid_template_file: Ez nem egy érvényes Loomio sablonfájl
     choose_demo_title: Válassz egy példacsoportot
     choose_demo_subtitle: Válaszd ki a szervezetedhez legjobban illő demót. A saját privát másolatodban csoportadmin leszel.
-    public_demo_title: Élő Loomio-példa
-    public_demo_description: Nézd meg, hogyan használ egy valódi csoport Loomiót. Kipróbálnád a saját csoportoddal?
-    private_demo_title: Privát demócsoport
-    private_demo_description: Itt csoportadmin vagy, így nyugodtan kipróbálhatod a beállításokat, sablonokat és szavazásokat. Indíts ingyenes próbaidőszakot, hogy valódi csapattársakat hívj meg és e-mail-értesítéseket küldj.
     try_interactive_copy: Próbálj ki egy interaktív másolatot
     start_your_own_group: Indíts saját csoportot
+    start_a_free_trial: Indíts ingyenes próbaidőszakot
+    public_demo_title: Loomio példacsoport
+    public_demo_description: Nézz körül ebben a példacsoportban, és lásd, hogyan működik a Loomio. Készen állsz kipróbálni a saját csoportoddal?
+    private_demo_title: Privát példacsoport
+    private_demo_description: Csoportadmin vagy ebben a példacsoportban, nyugodtan próbáld ki a beállításokat, a sablonokat és a szavazásokat. A saját csoportodban hívhatsz meg másokat és küldhetsz e-mailes értesítéseket.
     demo_markets:
       boards_title: Elnökségek és bizottságok
-      boards_subtitle: Nonprofit elnökségek, kuratóriumok és szervezetközi hálózatok, amelyek ülések között döntenek.
-      housing_title: Lakóközösségek és társasházak
-      housing_subtitle: Társasházi bizottságok, lakásszövetkezetek és lakóközösségek, amelyek indítványokat és közgyűléseket bonyolítanak le.
+      boards_subtitle: Dönts az ülések között is, és hagyj megbízható nyilvántartást a következő elnökségnek.
       member_orgs_title: Tagszervezetek
-      member_orgs_subtitle: Egyesületek, szakszervezetek, klubok és helyi szervezetek, amelyek javaslatokról döntenek és STV-választásokat tartanak.
+      member_orgs_subtitle: Egyesületek, klubok, szakszervezetek és mozgalmak, ahol minden tagnak van beleszólása.
       cooperatives_title: Önszerveződő csapatok és szövetkezetek
-      cooperatives_subtitle: Munkásszövetkezetek és szociokratikus csapatok, amelyek tanácsadást, beleegyezést és pontszavazást használnak.
-    start_a_free_trial: Indíts ingyenes próbaidőszakot
+      cooperatives_subtitle: Csapatok, amelyek tanácsadás, beleegyezés vagy szavazat alapján döntenek, főnökre várás nélkül.
+      housing_title: Lakóközösségek
+      housing_subtitle: Közösségi lakhatás, ökofalvak, lakásszövetkezetek és társasházak.
   doctypes:
     youtube_video: Youtube videó
     image: Kép

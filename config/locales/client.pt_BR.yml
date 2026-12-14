@@ -105,22 +105,22 @@ pt_BR:
     invalid_template_file: Este não é um arquivo de modelo válido do Loomio
     choose_demo_title: Escolha um grupo de exemplo
     choose_demo_subtitle: Escolha a demonstração que melhor combina com sua organização. Você será admin do grupo na sua própria cópia privada.
-    public_demo_title: Exemplo ao vivo do Loomio
-    public_demo_description: Veja como um grupo real usa o Loomio. Pronto para experimentar com seu próprio grupo?
-    private_demo_title: Grupo de demonstração privado
-    private_demo_description: Você é admin do grupo aqui, então fique à vontade para testar configurações, modelos e enquetes. Inicie uma avaliação gratuita para convidar colegas reais e enviar notificações por e-mail.
     try_interactive_copy: Experimente uma cópia interativa
     start_your_own_group: Inicie seu próprio grupo
+    start_a_free_trial: Inicie um teste gratuito
+    public_demo_title: Grupo de exemplo do Loomio
+    public_demo_description: Explore este grupo de exemplo para ver como o Loomio funciona. Pronto para experimentar com o seu próprio grupo?
+    private_demo_title: Grupo de exemplo privado
+    private_demo_description: Você é admin de grupo neste grupo de exemplo, então fique à vontade para testar configurações, modelos e enquetes. Use seu próprio grupo para convidar pessoas e enviar notificações por e-mail.
     demo_markets:
       boards_title: Conselhos e comitês
-      boards_subtitle: Conselhos sem fins lucrativos, curadores e redes interorganizacionais decidindo entre reuniões.
-      housing_title: Coliving, condomínios e associações
-      housing_subtitle: Conselhos de condomínio e comunidades habitacionais conduzindo moções e assembleias gerais.
+      boards_subtitle: Decida entre reuniões e mantenha um registro confiável para o próximo conselho.
       member_orgs_title: Organizações de membros
-      member_orgs_subtitle: Associações, sindicatos, clubes e núcleos conduzindo propostas e eleições STV.
+      member_orgs_subtitle: Associações, clubes, sindicatos e movimentos onde cada membro tem voz.
       cooperatives_title: Equipes autogeridas e cooperativas
-      cooperatives_subtitle: Cooperativas de trabalho e equipes sociocráticas usando processo de aconselhamento, consentimento e votação por pontos.
-    start_a_free_trial: Inicie um teste gratuito
+      cooperatives_subtitle: Equipes que decidem por aconselhamento, consentimento ou voto, sem esperar por um chefe.
+      housing_title: Comunidades habitacionais
+      housing_subtitle: Cohousing, ecovilas, cooperativas habitacionais e associações de moradores.
   doctypes:
     youtube_video: Vídeo do youtube
     image: Imagem

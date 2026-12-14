@@ -42,7 +42,30 @@ class DemoGroupTemplateService
     group
   end
 
-  def self.prepare_public_showcase!(template_key:)
+  def self.prepare_public_showcase!(source: nil, template_key: nil)
+    if source
+      clone = RecordCloner.new(recorded_at: source.created_at).create_clone_group(source)
+      clone.update!(
+        group_privacy: "open",
+        is_visible_to_public: true,
+        discussion_privacy_options: "public_only",
+        listed_in_explore: false,
+        membership_granted_upon: source.membership_granted_upon,
+        members_can_add_members: false,
+        members_can_add_guests: false,
+        subscription: Subscription.create!(plan: "demo", owner: source.creator),
+        info: clone.info.merge(
+          "demo_group_public" => true,
+          "demo_group_queued" => false,
+          "demo_group_template" => source.info.fetch("demo_group_template"),
+          "demo_group_digest" => source.info.fetch("demo_group_digest")
+        )
+      )
+      clone.topics.update_all(private: false)
+      clone.polls.where.not(hide_results: "off").update_all(hide_results: "off")
+      return clone
+    end
+
     result = prepare!(template_key: template_key, public_showcase: true)
     group = result.group
     group.update!(info: group.info.merge(

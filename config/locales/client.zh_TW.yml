@@ -98,22 +98,22 @@ zh_TW:
     invalid_template_file: 這不是有效的 Loomio 模板文件
     choose_demo_title: 選擇範例群組
     choose_demo_subtitle: 挑選最符合您組織的範例。您將成為專屬私人副本的群組管理員。
-    public_demo_title: Loomio 線上範例
-    public_demo_description: 瀏覽真實群組如何使用 Loomio。準備好在您的群組試用了嗎？
-    private_demo_title: 私人範例群組
-    private_demo_description: 您是這裡的群組管理員，歡迎自由試用設定、範本和投票。開始免費試用即可邀請團隊成員並傳送電子郵件通知。
     try_interactive_copy: 試用互動副本
     start_your_own_group: 建立自己的群組
+    start_a_free_trial: 開始免費試用
+    public_demo_title: Loomio 範例群組
+    public_demo_description: 探索這個範例群組，了解 Loomio 的運作方式。準備好用您自己的群組試試看了嗎？
+    private_demo_title: 私人範例群組
+    private_demo_description: 您是這個範例群組的群組管理員，歡迎試用設定、範本和投票。請使用您自己的群組來邀請他人並發送電子郵件通知。
     demo_markets:
       boards_title: 董事會與委員會
-      boards_subtitle: 非營利組織董事會、受託人及跨組織網絡，在會議間進行決策。
-      housing_title: 共生住宅、管委會與住宅社區
-      housing_subtitle: 公寓管委會、社區委員會與住宅社群，用於處理動議與年度大會。
+      boards_subtitle: 在會議之間做出決策，並保留下屆董事會可信賴的紀錄。
       member_orgs_title: 成員組織
-      member_orgs_subtitle: 協會、工會、社團與分會，用於進行提案與 STV 選舉。
+      member_orgs_subtitle: 讓每位成員都有發言權的協會、社團、工會與社會運動。
       cooperatives_title: 自主管理團隊與合作社
-      cooperatives_subtitle: 勞動合作社與協治團隊，運用建議流程、同意決策與點數投票。
-    start_a_free_trial: 開始免費試用
+      cooperatives_subtitle: 無需等待主管，透過徵詢意見、同意或投票來做決策的團隊。
+      housing_title: 住宅社區
+      housing_subtitle: 共居社區、生態村、住宅合作社與社區管委會。
   doctypes:
     youtube_video: YouTube 影片
     image: 圖片

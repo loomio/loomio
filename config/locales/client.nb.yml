@@ -131,22 +131,22 @@ nb:
     trial_needs_user: Velkommen. Logg inn for å starte den gratis prøveperioden din
     choose_demo_title: Velg en eksempelgruppe
     choose_demo_subtitle: Velg demoen som passer best for organisasjonen din. Du blir gruppeadmin i din egen private kopi.
-    public_demo_title: Eksempel på Loomio i bruk
-    public_demo_description: Se hvordan en ekte gruppe bruker Loomio. Klar til å prøve med din egen gruppe?
-    private_demo_title: Privat demogruppe
-    private_demo_description: Du er gruppeadmin her, så prøv gjerne innstillinger, maler og avstemninger. Start en gratis prøveperiode for å invitere kolleger og sende e-postvarsler.
     try_interactive_copy: Prøv en interaktiv kopi
     start_your_own_group: Start din egen gruppe
+    start_a_free_trial: Start en gratis prøveperiode
+    public_demo_title: Eksempelgruppe i Loomio
+    public_demo_description: Utforsk denne eksempelgruppen for å se hvordan Loomio fungerer. Klar til å prøve med din egen gruppe?
+    private_demo_title: Privat eksempelgruppe
+    private_demo_description: Du er gruppeadmin i denne eksempelgruppen, så prøv gjerne innstillinger, maler og avstemninger. Bruk din egen gruppe for å invitere folk og sende e-postvarsler.
     demo_markets:
       boards_title: Styrer og utvalg
-      boards_subtitle: Ideelle styrer, stiftelser og nettverk som tar beslutninger mellom møter.
-      housing_title: Bofellesskap, borettslag og sameier
-      housing_subtitle: Borettslag, sameier og bofellesskap som behandler forslag og årsmøter.
+      boards_subtitle: Ta beslutninger mellom møtene og hold en oversikt som neste styre kan stole på.
       member_orgs_title: Medlemsorganisasjoner
-      member_orgs_subtitle: Foreninger, fagforeninger, klubber og lokallag som kjører forslag og STV-valg.
+      member_orgs_subtitle: Foreninger, klubber, fagforeninger og bevegelser der hvert medlem får si sin mening.
       cooperatives_title: Selvstyrte team og samvirker
-      cooperatives_subtitle: Arbeidersamvirker og sosiokratiske team som bruker rådsprosess, samtykke og prikkavstemning.
-    start_a_free_trial: Start en gratis prøveperiode
+      cooperatives_subtitle: Team som tar beslutninger ved råd, samtykke eller avstemning, uten å vente på en sjef.
+      housing_title: Bofellesskap
+      housing_subtitle: Bofellesskap, økolandsbyer, borettslag og sameier.
   doctypes:
     youtube_video: YouTube-video
     image: Bilde

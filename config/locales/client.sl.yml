@@ -96,23 +96,23 @@ sl:
     share_a_custom_configuration: Delite konfiguracijo po meri z drugimi v vaši skupini
     invalid_template_file: To ni veljavna datoteka predloge Loomio
     choose_demo_subtitle: Izberite demo, ki najbolje ustreza vaši organizaciji. V svoji zasebni kopiji boste skrbnik skupine.
-    public_demo_title: Primer Loomio v živo
-    public_demo_description: Oglejte si, kako prava skupina uporablja Loomio. Ste pripravljeni preizkusiti s svojo skupino?
-    private_demo_title: Zasebna demo skupina
-    private_demo_description: Tukaj ste skrbnik skupine, zato lahko preizkusite nastavitve, predloge in ankete. Začnite brezplačni preskus, da povabite sodelavce in pošiljate e-poštna obvestila.
     try_interactive_copy: Preizkusite interaktivno kopijo
     start_your_own_group: Začnite svojo skupino
-    demo_markets:
-      boards_title: Odbori in komisije
-      boards_subtitle: Neprofitni odbori, skrbniki in medorganizacijske mreže, ki odločajo med sestanki.
-      housing_title: Sobivanje in stanovanjske skupnosti
-      housing_subtitle: Nadzorni odbori, skupnosti etažnih lastnikov in stanovanjske skupnosti, ki vodijo sklepe in občne zbore.
-      member_orgs_title: Članske organizacije
-      member_orgs_subtitle: Društva, sindikati, klubi in podružnice, ki izvajajo predloge in volitve STV.
-      cooperatives_title: Samoupravne ekipe in zadruge
-      cooperatives_subtitle: Delavske zadruge in sociokratične ekipe, ki uporabljajo posvetovanje, privolitev in točkovno glasovanje.
     choose_demo_title: Izbira vzorčne skupine
     start_a_free_trial: Začnite brezplačni preskus
+    public_demo_title: Primer skupine Loomio
+    public_demo_description: Raziščite to vzorčno skupino in spoznajte, kako Loomio deluje. Ste ga pripravljeni preizkusiti s svojo skupino?
+    private_demo_title: Zasebna vzorčna skupina
+    private_demo_description: V tej vzorčni skupini ste skrbnik skupine, zato lahko prosto preizkusite nastavitve, predloge in ankete. Za povabila in e-poštna obvestila uporabite svojo skupino.
+    demo_markets:
+      boards_title: Odbori in komisije
+      boards_subtitle: Odločajte se med sestanki in vodite zapis, ki mu bo lahko zaupal tudi naslednji odbor.
+      member_orgs_title: Članske organizacije
+      member_orgs_subtitle: Društva, klubi, sindikati in gibanja, kjer ima vsak član besedo.
+      cooperatives_title: Samoupravne ekipe in zadruge
+      cooperatives_subtitle: Ekipe, ki se odločajo s posvetovanjem, privolitvijo ali glasovanjem, ne da bi čakale na šefa.
+      housing_title: Stanovanjske skupnosti
+      housing_subtitle: Skupnostno bivanje, ekovasi, stanovanjske zadruge in združenja etažnih lastnikov.
   doctypes:
     youtube_video: YouTube Video
     image: Slika

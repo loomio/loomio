@@ -55,11 +55,12 @@ class GroupSerializer < ApplicationSerializer
              :current_user_followed,
              :onboarding_completed,
              :demo_group_template,
-             :demo_group_public
+             :demo_group_public,
+             :translation_id
 
   has_one :parent, serializer: GroupSerializer, root: :parent_groups
   has_one :current_user_membership, serializer: MembershipSerializer, root: :memberships
-  has_one :translation
+  has_one :translation, serializer: TranslationSerializer, root: :translations
   has_many :tags, serializer: TagSerializer, root: :tags
 
   def subgroups_count

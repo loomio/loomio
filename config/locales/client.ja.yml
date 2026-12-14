@@ -96,22 +96,22 @@ ja:
     invalid_template_file: これは有効なLoomioテンプレートファイルではありません
     choose_demo_title: サンプルグループを選ぶ
     choose_demo_subtitle: 組織に最も近いデモを選んでください。専用のコピーでグループ管理者として試せます。
-    public_demo_title: Loomioの実例
-    public_demo_description: 実際のグループでのLoomioの使い方を確認できます。自分のグループでも試してみませんか？
-    private_demo_title: 非公開デモグループ
-    private_demo_description: ここではグループ管理者として、設定やテンプレート、アンケートを自由に試せます。無料トライアルを始めると、実際のメンバーを招待してメール通知を送れます。
     try_interactive_copy: 体験用コピーを試す
     start_your_own_group: 自分のグループを始める
+    start_a_free_trial: 無料トライアルを開始する
+    public_demo_title: Loomioのサンプルグループ
+    public_demo_description: このサンプルグループでLoomioの仕組みを見てみましょう。自分のグループで試してみますか？
+    private_demo_title: 非公開のサンプルグループ
+    private_demo_description: このサンプルグループのグループ管理者として、設定、テンプレート、アンケートを自由にお試しください。人の招待やメール通知の送信には、自分のグループを使用してください。
     demo_markets:
       boards_title: 理事会・委員会
-      boards_subtitle: 会議の合間に意思決定を行うNPOの理事会、評議員会、組織横断ネットワーク向け。
-      housing_title: 共同住宅・管理組合
-      housing_subtitle: 動議や年次総会を運営するマンション管理組合や住宅コミュニティ向け。
-      member_orgs_title: 会員組織
-      member_orgs_subtitle: 提案やSTV選挙を実施する協会、労働組合、クラブ、支部向け。
+      boards_subtitle: 会議の合間に意思決定を行い、次の理事会も信頼できる記録を残せます。
+      member_orgs_title: 会員制組織
+      member_orgs_subtitle: すべてのメンバーが発言できる協会、クラブ、労働組合、社会運動向けです。
       cooperatives_title: 自律型チーム・協同組合
-      cooperatives_subtitle: 助言プロセス、同意、ドット投票を活用するワーカーズコープやソシオクラシーのチーム向け。
-    start_a_free_trial: 無料トライアルを開始する
+      cooperatives_subtitle: 上司の判断を待たず、助言・同意・投票で意思決定を行うチーム向けです。
+      housing_title: 居住コミュニティ
+      housing_subtitle: コハウジング、エコビレッジ、住宅協同組合、管理組合向けです。
   doctypes:
     youtube_video: YouTubeビデオ
     image: 画像

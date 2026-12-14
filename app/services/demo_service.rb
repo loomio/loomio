@@ -150,7 +150,8 @@ class DemoService
         return nil
       end
 
-      fresh = DemoGroupTemplateService.prepare_public_showcase!(template_key: key)
+      source = ensure_source!(template_key: key, pretranslate: false)
+      fresh = DemoGroupTemplateService.prepare_public_showcase!(source: source)
       ActiveRecord::Base.transaction do
         # Clear handles directly so GroupService does not create a
         # GroupHandleRedirect that would block immediate handle reuse.

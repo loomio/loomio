@@ -97,22 +97,22 @@ ca:
     invalid_template_file: Aquest no és un fitxer de plantilla de Loomio vàlid
     choose_demo_title: Tria un grup d'exemple
     choose_demo_subtitle: Tria la demostració que millor s'adapti a la teva organització. Seràs admin del grup a la teva còpia privada.
-    public_demo_title: Exemple en viu de Loomio
-    public_demo_description: Mira com un grup real utilitza Loomio. A punt per provar-ho amb el teu grup?
-    private_demo_title: Grup de demostració privat
-    private_demo_description: Aquí ets admin del grup, així que prova la configuració, les plantilles i les enquestes. Inicia una prova gratuïta per convidar el teu equip i enviar notificacions per correu.
     try_interactive_copy: Prova una còpia interactiva
     start_your_own_group: Crea el teu propi grup
+    start_a_free_trial: Inicia una prova gratuïta
+    public_demo_title: Grup d'exemple de Loomio
+    public_demo_description: Explora aquest grup d'exemple per veure com funciona Loomio. A punt per provar-ho amb el teu grup?
+    private_demo_title: Grup d'exemple privat
+    private_demo_description: Ets admin d'aquest grup d'exemple, així que pots provar la configuració, les plantilles i les enquestes. Fes servir el teu grup per convidar persones i enviar notificacions per correu.
     demo_markets:
       boards_title: Juntes i comitès
-      boards_subtitle: Juntes d'entitats, patronats i xarxes interorganitzatives que decideixen entre reunions.
-      housing_title: Cohabitatge i comunitats de veïns
-      housing_subtitle: Juntes de veïns, comunitats de propietaris i cooperatives d'habitatge que gestionen mocions i assemblees.
+      boards_subtitle: Pren decisions entre reunions i mantén un registre fiable per a la junta següent.
       member_orgs_title: Organitzacions de membres
-      member_orgs_subtitle: Associacions, sindicats, clubs i seccions locals que fan propostes i eleccions STV.
+      member_orgs_subtitle: Associacions, clubs, sindicats i moviments on cada membre té veu.
       cooperatives_title: Equips autogestionats i cooperatives
-      cooperatives_subtitle: Cooperatives de treball i equips sociocràtics que fan servir consell, consentiment i votació per punts.
-    start_a_free_trial: Inicia una prova gratuïta
+      cooperatives_subtitle: Equips que decideixen per consell, consentiment o vot, sense esperar cap superior.
+      housing_title: Comunitats d'habitatge
+      housing_subtitle: Cohabitatge, ecoaldees, cooperatives d'habitatge i comunitats de propietaris.
   doctypes:
     youtube_video: Vídeo de YouTube
     image: Imatge

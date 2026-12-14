@@ -97,22 +97,22 @@ ro:
     invalid_template_file: Acesta nu este un fișier șablon Loomio valid
     choose_demo_title: Alege un grup exemplu
     choose_demo_subtitle: Alege demonstrația cea mai potrivită pentru organizația ta. Vei fi admin de grup în propria ta copie privată.
-    public_demo_title: Exemplu Loomio live
-    public_demo_description: Explorează cum folosește un grup real Loomio. Ești gata să îl încerci cu propriul tău grup?
-    private_demo_title: Grup demonstrativ privat
-    private_demo_description: Ești admin de grup aici, așa că poți încerca setările, șabloanele și sondajele. Începe o perioadă de încercare gratuită pentru a invita colegi reali și a trimite notificări prin e-mail.
     try_interactive_copy: Încearcă o copie interactivă
     start_your_own_group: Începe propriul tău grup
+    start_a_free_trial: Începe o perioadă de încercare gratuită
+    public_demo_title: Exemplu de grup Loomio
+    public_demo_description: Explorează acest grup exemplu pentru a vedea cum funcționează Loomio. Ești gata să îl încerci cu propriul tău grup?
+    private_demo_title: Grup exemplu privat
+    private_demo_description: Ești admin de grup în acest grup exemplu, așa că poți încerca setările, șabloanele și sondajele. Folosește propriul tău grup pentru a invita persoane și a trimite notificări prin e-mail.
     demo_markets:
       boards_title: Consilii și comitete
-      boards_subtitle: Consilii non-profit, administratori și rețele interorganizaționale care decid între ședințe.
-      housing_title: Coliving și asociații de proprietari
-      housing_subtitle: Comitete de bloc, asociații de proprietari și comunități locative care gestionează moțiuni și adunări generale.
+      boards_subtitle: Decide între ședințe și păstrează o evidență pe care următorul consiliu se poate baza.
       member_orgs_title: Organizații cu membri
-      member_orgs_subtitle: Asociații, sindicate, cluburi și filiale care derulează propuneri și alegeri STV.
+      member_orgs_subtitle: Asociații, cluburi, sindicate și mișcări unde fiecare membru are un cuvânt de spus.
       cooperatives_title: Echipe autogestionate și cooperative
-      cooperatives_subtitle: Cooperative de muncă și echipe sociocratice care folosesc procesul de sfat, consimțământ și vot cu puncte.
-    start_a_free_trial: Începe o perioadă de încercare gratuită
+      cooperatives_subtitle: Echipe care decid prin consultare, consimțământ sau vot, fără să aștepte un șef.
+      housing_title: Comunități de locuire
+      housing_subtitle: Cohousing, ecosate, cooperative de locuințe și asociații de proprietari.
   doctypes:
     youtube_video: Video YouTube
     image: Imagine

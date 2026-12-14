@@ -105,22 +105,22 @@ fr:
     invalid_template_file: Ceci n'est pas un fichier modèle Loomio valide
     choose_demo_title: Choisissez un groupe d’exemple
     choose_demo_subtitle: Choisissez la démo la plus proche de votre organisation. Vous serez administrateur de groupe dans votre propre copie privée.
-    public_demo_title: Exemple Loomio en direct
-    public_demo_description: Découvrez comment un vrai groupe utilise Loomio. Prêt à l’essayer avec votre propre groupe ?
-    private_demo_title: Groupe de démonstration privé
-    private_demo_description: Vous êtes administrateur de groupe ici, n’hésitez donc pas à tester les paramètres, les modèles et les sondages. Démarrez un essai gratuit pour inviter vos collègues et envoyer des notifications par e-mail.
     try_interactive_copy: Essayer une copie interactive
     start_your_own_group: Créer votre propre groupe
+    start_a_free_trial: Commencer un essai gratuit
+    public_demo_title: Exemple de groupe Loomio
+    public_demo_description: Explorez cet exemple de groupe pour découvrir comment fonctionne Loomio. Prêt à l’essayer avec votre propre groupe ?
+    private_demo_title: Exemple de groupe privé
+    private_demo_description: Vous êtes administrateur de groupe dans cet exemple de groupe, vous pouvez donc essayer les paramètres, les modèles et les sondages. Utilisez votre propre groupe pour inviter des personnes et envoyer des notifications par e-mail.
     demo_markets:
       boards_title: Conseils et comités
-      boards_subtitle: Conseils d’associations, administrateurs et réseaux inter-organisations qui décident entre les réunions.
-      housing_title: Habitat partagé et copropriétés
-      housing_subtitle: Conseils syndicaux, copropriétés et collectifs d’habitants qui gèrent résolutions et assemblées générales.
+      boards_subtitle: Décidez entre les réunions et gardez une trace fiable pour le conseil suivant.
       member_orgs_title: Organisations de membres
-      member_orgs_subtitle: Associations, syndicats, clubs et sections locales qui mènent des propositions et des élections STV.
+      member_orgs_subtitle: Associations, clubs, syndicats et mouvements où chaque membre a voix au chapitre.
       cooperatives_title: Équipes autogérées et coopératives
-      cooperatives_subtitle: Coopératives de travailleurs et équipes sociocratiques utilisant la sollicitation d’avis, le consentement et le vote par points.
-    start_a_free_trial: Commencer un essai gratuit
+      cooperatives_subtitle: Des équipes qui décident par avis, consentement ou vote, sans attendre un chef.
+      housing_title: Habitats collectifs
+      housing_subtitle: Habitat participatif, écovillages, coopératives d’habitation et copropriétés.
   doctypes:
     youtube_video: Video Youtube
     image: Image

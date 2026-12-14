@@ -65,12 +65,14 @@ class PollSerializer < ApplicationSerializer
              :quorum_shortfall,
              :topic_id,
              :group_id,
-             :weighted_voting
+             :weighted_voting,
+             :translation_id
 
   has_one :author, serializer: AuthorSerializer, root: :users
   has_one :current_outcome, serializer: OutcomeSerializer, root: :outcomes
   has_one :topic, serializer: TopicSerializer, root: :topics
   has_one :my_stance, serializer: StanceSerializer, root: :stances
+  has_one :translation, serializer: TranslationSerializer, root: :translations
   has_many :poll_options, serializer: PollOptionSerializer, root: :poll_options
   has_many :reactions, serializer: ReactionSerializer, root: :reactions
 
