@@ -26,7 +26,7 @@ class Admin::DashboardController < Admin::BaseController
       ["Polls", Poll.count],
       ["Comments", Comment.count]
     ]
-    if Object.const_defined?("LoomioSubs")
+    if AppConfig.subscriptions_enabled?
       stats.concat([
         ["Subscriptions", Subscription.count],
         ["Active subscriptions", Subscription.active.count]

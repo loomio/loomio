@@ -91,12 +91,12 @@ class AppConfigTest < ActiveSupport::TestCase
     restore_env("FEATURES_REVEAL_EMAIL_ACCOUNT_STATUS", @reveal_email_account_status_previous)
   end
 
-  test "subscriptions are available when either billing integration is configured" do
+  test "subscriptions are available when LOOMIO_SUBSCRIPTIONS is configured" do
     refute AppConfig.app_features.fetch(:subscriptions)
     refute AppConfig.app_features.fetch(:loomio_subscriptions)
 
     ENV["CHARGIFY_API_KEY"] = "chargify-key"
-    assert AppConfig.app_features.fetch(:subscriptions)
+    refute AppConfig.app_features.fetch(:subscriptions)
     refute AppConfig.app_features.fetch(:loomio_subscriptions)
 
     ENV.delete("CHARGIFY_API_KEY")

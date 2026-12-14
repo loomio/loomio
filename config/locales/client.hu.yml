@@ -97,6 +97,24 @@ hu:
     this_is_a_template_for_new_threads: Ez egy sablon az új szálak számára
     share_a_custom_configuration: Egyéni konfiguráció megosztása a csoport többi tagjával
     invalid_template_file: Ez nem egy érvényes Loomio sablonfájl
+    choose_demo_title: Válassz egy példacsoportot
+    choose_demo_subtitle: Válaszd ki a szervezetedhez legjobban illő demót. A saját privát másolatodban csoportadmin leszel.
+    try_interactive_copy: Próbálj ki egy interaktív másolatot
+    start_your_own_group: Indíts saját csoportot
+    start_a_free_trial: Indíts ingyenes próbaidőszakot
+    public_demo_title: Loomio példacsoport
+    public_demo_description: Nézz körül ebben a példacsoportban, és lásd, hogyan működik a Loomio. Készen állsz kipróbálni a saját csoportoddal?
+    private_demo_title: Privát példacsoport
+    private_demo_description: Csoportadmin vagy ebben a példacsoportban, nyugodtan próbáld ki a beállításokat, a sablonokat és a szavazásokat. A saját csoportodban hívhatsz meg másokat és küldhetsz e-mailes értesítéseket.
+    demo_markets:
+      boards_title: Elnökségek és bizottságok
+      boards_subtitle: Dönts az ülések között is, és hagyj megbízható nyilvántartást a következő elnökségnek.
+      member_orgs_title: Tagszervezetek
+      member_orgs_subtitle: Egyesületek, klubok, szakszervezetek és mozgalmak, ahol minden tagnak van beleszólása.
+      cooperatives_title: Önszerveződő csapatok és szövetkezetek
+      cooperatives_subtitle: Csapatok, amelyek tanácsadás, beleegyezés vagy szavazat alapján döntenek, főnökre várás nélkül.
+      housing_title: Lakóközösségek
+      housing_subtitle: Közösségi lakhatás, ökofalvak, lakásszövetkezetek és társasházak.
   doctypes:
     youtube_video: Youtube videó
     image: Kép
@@ -421,6 +439,8 @@ hu:
     signed_in_account_tip: Lehet, hogy nem a megfelelő fiókba vagy bejelentkezve. Jelentkezz ki, majd jelentkezz be egy másik e-mail-címmel.
     page_not_found: Ezt nem találjuk. Lehet, hogy törölték vagy áthelyezték.
     internal_server_error: Sajnáljuk, de valami hiba történt. Kérlek próbáld újra.
+    signed_in_account_tip_with_email: A(z) %{email} címmel vagy bejelentkezve. Lehet, hogy nem a megfelelő fiókba vagy bejelentkezve. Jelentkezz ki, majd jelentkezz be egy másik e-mail-címmel.
+    invited_account_mismatch: Ezt a meghívót a(z) %{invited_email} címre küldtük, de a(z) %{current_email} címmel vagy bejelentkezve. A megtekintéshez jelentkezz ki, majd jelentkezz be a(z) %{invited_email} címmel.
   verify_email_notice:
     please_verify: Köszönjük a részvételt! Az e-mailben elküldött linken tudod ellenőrizni a szavazatod.
   previous_polls_page:

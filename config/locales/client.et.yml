@@ -129,6 +129,24 @@ et:
     start_free_trial: Alusta tasuta prooviperioodi
     demo_needs_user: Demo alustamiseks pead registreeruma (või sisse logima) Loomio kasutajana. See on tasuta ja võtab vaid minuti.
     trial_needs_user: Tere tulemast! Tasuta prooviperioodi alustamiseks logi sisse
+    choose_demo_title: Vali näidisgrupp
+    choose_demo_subtitle: Vali demo, mis sobib kõige paremini sinu organisatsioonile. Oled oma privaatses koopias grupi administraator.
+    try_interactive_copy: Proovi interaktiivset koopiat
+    start_your_own_group: Loo oma grupp
+    start_a_free_trial: Alusta tasuta prooviperioodi
+    public_demo_title: Loomio näidisgrupp
+    public_demo_description: Tutvu selle näidisgrupiga, et näha, kuidas Loomio töötab. Valmis seda oma grupiga proovima?
+    private_demo_title: Privaatne näidisgrupp
+    private_demo_description: Oled selles näidisgrupis grupi administraator, nii et proovi julgelt seadeid, malle ja hääletusi. Inimeste kutsumiseks ja e-posti teavituste saatmiseks kasuta oma gruppi.
+    demo_markets:
+      boards_title: Juhatused ja komisjonid
+      boards_subtitle: Tee otsuseid koosolekute vahel ja hoia ülevaadet, mida järgmine juhatus saab usaldada.
+      member_orgs_title: Liikmesorganisatsioonid
+      member_orgs_subtitle: Ühingud, klubid, ametiühingud ja liikumised, kus iga liige saab sõna sekka öelda.
+      cooperatives_title: Isejuhtivad tiimid ja ühistud
+      cooperatives_subtitle: Tiimid, kes otsustavad nõuande, nõusoleku või hääletuse teel, ilma ülemust ootamata.
+      housing_title: Elamukogukonnad
+      housing_subtitle: Kogukonnaelamud, ökokülad, elamuühistud ja korteriühistud.
   doctypes:
     youtube_video: YouTube'i video
     image: Pilt
@@ -454,6 +472,8 @@ et:
     signed_in_account_tip: Võid olla sisse logitud valele kontole. Logi välja ja logi sisse teise e-posti aadressiga.
     page_not_found: Lehte ei leitud. See võib olla kustutatud või teisaldatud.
     internal_server_error: Serveri viga! Palun proovi uuesti.
+    signed_in_account_tip_with_email: Oled sisse logitud kui %{email}. Võid olla sisse logitud valele kontole. Logi välja ja logi sisse teise e-posti aadressiga.
+    invited_account_mismatch: See kutse saadeti aadressile %{invited_email}, kuid oled sisse logitud kui %{current_email}. Selle vaatamiseks logi välja ja logi sisse kui %{invited_email}.
   verify_email_notice:
     please_verify: Aitäh osalemast! Kontrolli oma e-posti, et leida link oma hääle kinnitamiseks.
   previous_polls_page:

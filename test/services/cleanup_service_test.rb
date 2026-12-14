@@ -238,12 +238,7 @@ class CleanupServiceTest < ActiveSupport::TestCase
     PaperTrail::Version.create!(item_type: 'User', item_id: user.id, event: 'update')
     assert_includes PurgeService.inactive_orphan_user_ids, user.id
 
-    transaction = ->(_tables, &cleanup_block) do
-      ActiveRecord::Base.transaction(requires_new: true, &cleanup_block)
-    end
-    PurgeService.stub(:with_write_lock, transaction) do
-      PurgeService.destroy_inactive_orphan_users
-    end
+    PurgeService.destroy_inactive_orphan_users
 
     assert_not User.exists?(user.id)
     assert_not PaperTrail::Version.exists?(item_type: 'User', item_id: user.id)

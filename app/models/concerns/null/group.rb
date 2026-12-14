@@ -110,6 +110,8 @@ module Null::Group
     %w(
       parent_members_can_see_discussions
       public_discussions_only?
+      is_demo?
+      is_trial_or_demo?
       is_visible_to_public
       is_visible_to_parent_members
       members_can_add_members

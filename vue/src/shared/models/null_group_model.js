@@ -48,6 +48,7 @@ export default class NullGroupModel {
   memberships() { return []; }
   membershipRequests() { return []; }
   subgroups() { return []; }
+  isDemo() { return false; }
   parent() { return null; }
   parentOrSelf() { return this; }
   parentsAndSelf() { return [this]; }

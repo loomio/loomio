@@ -103,6 +103,24 @@ pt_BR:
     this_is_a_template_for_new_threads: Este é um modelo para novo tópicos
     share_a_custom_configuration: Compartilhe uma configuração personalizada com outras pessoas em seu grupo
     invalid_template_file: Este não é um arquivo de modelo válido do Loomio
+    choose_demo_title: Escolha um grupo de exemplo
+    choose_demo_subtitle: Escolha a demonstração que melhor combina com sua organização. Você será admin do grupo na sua própria cópia privada.
+    try_interactive_copy: Experimente uma cópia interativa
+    start_your_own_group: Inicie seu próprio grupo
+    start_a_free_trial: Inicie um teste gratuito
+    public_demo_title: Grupo de exemplo do Loomio
+    public_demo_description: Explore este grupo de exemplo para ver como o Loomio funciona. Pronto para experimentar com o seu próprio grupo?
+    private_demo_title: Grupo de exemplo privado
+    private_demo_description: Você é admin de grupo neste grupo de exemplo, então fique à vontade para testar configurações, modelos e enquetes. Use seu próprio grupo para convidar pessoas e enviar notificações por e-mail.
+    demo_markets:
+      boards_title: Conselhos e comitês
+      boards_subtitle: Decida entre reuniões e mantenha um registro confiável para o próximo conselho.
+      member_orgs_title: Organizações de membros
+      member_orgs_subtitle: Associações, clubes, sindicatos e movimentos onde cada membro tem voz.
+      cooperatives_title: Equipes autogeridas e cooperativas
+      cooperatives_subtitle: Equipes que decidem por aconselhamento, consentimento ou voto, sem esperar por um chefe.
+      housing_title: Comunidades habitacionais
+      housing_subtitle: Cohousing, ecovilas, cooperativas habitacionais e associações de moradores.
   doctypes:
     youtube_video: Vídeo do youtube
     image: Imagem
@@ -429,6 +447,8 @@ pt_BR:
     signed_in_account_tip: Talvez você tenha entrado na conta errada. Saia e entre novamente com outro endereço de e-mail.
     page_not_found: Não fomos capazes de encontrar. Pode ter sido excluído ou movido.
     internal_server_error: Lamentamos, mas algo deu errado. Tente novamente.
+    signed_in_account_tip_with_email: Você entrou como %{email}. Talvez você tenha entrado na conta errada. Saia e entre novamente com outro endereço de e-mail.
+    invited_account_mismatch: Este convite foi enviado para %{invited_email}, mas você entrou como %{current_email}. Saia e entre como %{invited_email} para ver isso.
   verify_email_notice:
     please_verify: Obrigado por participar. Confira seu e-mail para acessar o link que verificará seu voto.
   previous_polls_page:

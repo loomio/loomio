@@ -12,11 +12,15 @@ class DemoGroupTemplateServiceTest < ActiveSupport::TestCase
     assert_equal "demo", result.group.subscription.plan
     assert_equal user, result.group.subscription.owner
     assert result.group.members.exists?(user.id)
-    refute result.group.admins.exists?(user.id)
+    assert result.group.admins.exists?(user.id)
+    assert user.ability.can?(:update, result.group)
     refute result.group.members_can_add_members?
     refute result.group.members_can_add_guests?
     refute user.ability.can?(:add_members, result.group)
+    refute user.ability.can?(:invite_people, result.group)
     refute user.ability.can?(:add_guests, result.group)
+    refute user.ability.can?(:email_members, result.group)
+    refute user.ability.can?(:notify, result.group)
     assert_equal 4, result.group.members.count
     assert result.group.logo.attached?
     assert result.group.cover_photo.attached?
@@ -105,5 +109,34 @@ class DemoGroupTemplateServiceTest < ActiveSupport::TestCase
     end
 
     assert_equal "invalid demo group template key", error.message
+  end
+
+  test "staggers discussion and thread item timestamps back incrementally" do
+    result = DemoGroupTemplateService.create!(template_key: "mobile", user: users(:user))
+    discussions = result.discussions.values.map(&:reload)
+
+    assert_operator discussions[0].topic.last_activity_at, :<, result.group.created_at - 30.minutes
+    assert_operator discussions[1].topic.last_activity_at, :<, discussions[0].topic.last_activity_at - 12.hours
+    assert_operator discussions[2].topic.last_activity_at, :<, discussions[1].topic.last_activity_at - 12.hours
+
+    discussions.each do |discussion|
+      timestamps = discussion.topic.items.order(:sequence_id).pluck(:created_at)
+      assert_equal timestamps.sort, timestamps
+      assert_operator timestamps.last, :>, timestamps.first if timestamps.size > 1
+    end
+  end
+
+  test "attaches PDF files and embeds inline photos across market templates" do
+    result = DemoGroupTemplateService.create!(template_key: "housing", user: users(:user))
+    lighting = result.discussions.fetch("courtyard_lighting_quote")
+    agm = result.discussions.fetch("annual_general_meeting")
+
+    assert_equal 1, lighting.files.count
+    assert_equal "BrightPath-LED-Courtyard-Quote-2026.pdf", lighting.attachments.first["filename"]
+    assert_equal 1, lighting.image_files.count
+    refute_includes lighting.description, "demo-asset:"
+    assert_includes lighting.description, "/rails/active_storage/blobs/"
+    assert_equal 1, agm.files.count
+    assert_equal "Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf", agm.attachments.first["filename"]
   end
 end

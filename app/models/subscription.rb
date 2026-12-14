@@ -2,7 +2,6 @@ class Subscription < ApplicationRecord
   class MaxMembersExceeded < StandardError; end
   class MaxThreadsExceeded < StandardError; end
   class NotActive < StandardError; end
-  include SubscriptionConcern if Object.const_defined?('SubscriptionConcern')
 
   PAYMENT_METHODS = %w[barter none chargify loomio_subscriptions manual paypal].freeze
   # Billing services map their own states onto these when updates arrive.
@@ -20,11 +19,8 @@ class Subscription < ApplicationRecord
   has_many :groups
   belongs_to :owner, class_name: 'User'
 
-  attr_accessor :chargify_product_id
-
   has_paper_trail
   before_save :sync_allow_email_invitations_with_plan
-  after_update_commit :enqueue_chargify_cancellation, if: :saved_change_to_state?
 
   # The organisation's subscription, or the unsaved free tier when it has none.
   def self.for(group)
@@ -118,23 +114,8 @@ class Subscription < ApplicationRecord
     !AppConfig.app_features[:subscriptions] || allow_email_invitations || trial?
   end
 
-  # Native product codes are not Chargify plans, so they have no plan config.
-  def level
-    config&.fetch(:level, nil)
-  end
-
-  def config
-    return if plan.blank? || !Object.const_defined?(:SubscriptionService)
-
-    SubscriptionService::PLANS[plan]
-  end
-
   def is_active?
     ACTIVE_STATES.include?(state) && (expires_at.nil? || expires_at > Time.current)
-  end
-
-  def management_link
-    (self.info || {})['chargify_management_link']
   end
 
   private
@@ -153,14 +134,5 @@ class Subscription < ApplicationRecord
     end
   ensure
     @allow_email_invitations_explicit = false
-  end
-
-  def enqueue_chargify_cancellation
-    return unless state == "canceled" && payment_method == "chargify" && chargify_subscription_id.present?
-
-    root_ids = groups.parents_only.limit(2).pluck(:id)
-    return unless root_ids.one?
-
-    WarnAndDiscardCanceledGroupWorker.enqueue_for(root_ids.first, self, "chargify", chargify_subscription_id)
   end
 end

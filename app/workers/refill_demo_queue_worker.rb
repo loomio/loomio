@@ -1,5 +1,5 @@
 class RefillDemoQueueWorker < ApplicationJob
-  def perform
-    DemoService.refill_queue
+  def perform(template_key = nil)
+    DemoService.refill_queue(template_key)
   end
 end

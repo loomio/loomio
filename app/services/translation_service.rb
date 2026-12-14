@@ -111,8 +111,9 @@ class TranslationService
   end
 
   def self.translated_fields_for(model, to:)
-    service = Google::Cloud::Translate.translation_v2_service
     fields = {}
+    pending = {}
+    html_fields = []
     from_locale = if model.respond_to?(:content_locale) && model.content_locale.present?
       model.content_locale
     else
@@ -121,34 +122,51 @@ class TranslationService
 
     model.class.translatable_fields.each do |field|
       content = model.send(field)
-
-      translate_options = { to: to, format: :text }
+      key = field.to_s
 
       if content.blank?
-        fields[field.to_s] = nil
+        fields[key] = nil
         next
       end
 
       if (known = find_i18n_translation(content, from: from_locale, to: to))
-        fields[field.to_s] = known
+        fields[key] = known
         next
       end
 
       format_field = "#{field}_format"
-
       if model.respond_to?(format_field)
-        translate_options[:format] = :html
-        if model.send(format_field) == 'md'
-          content = MarkdownService.render_html(content)
-        end
+        html_fields << key
+        content = MarkdownService.render_html(content) if model.send(format_field) == 'md'
       end
 
-      translation_limit!(content)
-      fields[field.to_s] = service.translate(content, **translate_options)
+      pending[key] = content
     end
 
-    fields
+    return fields if pending.empty?
+
+    translation_limit!(pending.values.join)
+    fields.merge(translate_pending_fields(pending, to: to, from: from_locale, html_fields: html_fields))
   end
+
+  def self.translate_pending_fields(pending, to:, from:, html_fields:)
+    if gemini_available?
+      begin
+        return GeminiTranslationClient.translate_fields(pending, to: to, from: from, html_fields: html_fields)
+      rescue GeminiTranslationClient::Error => error
+        raise unless google_available?
+
+        Rails.logger.warn("Gemini translation failed, falling back to Google Translate: #{error.message}")
+      end
+    end
+
+    service = Google::Cloud::Translate.translation_v2_service
+    pending.each_with_object({}) do |(key, content), translated|
+      format = html_fields.include?(key) ? :html : :text
+      translated[key] = service.translate(content, to: to, format: format)
+    end
+  end
+  private_class_method :translate_pending_fields
 
   def self.create(model:, to:)
     locale = locale_for_google(to)
@@ -196,8 +214,16 @@ class TranslationService
     raise LimitReached, "Google Translation application character limit reached"
   end
 
-  def self.available?
+  def self.gemini_available?
+    GeminiTranslationClient.available?
+  end
+
+  def self.google_available?
     ENV['TRANSLATE_CREDENTIALS'].present?
+  end
+
+  def self.available?
+    gemini_available? || google_available?
   end
 
   def self.translate_group_content!(group, locale, cache_only = false, cached_only: false)

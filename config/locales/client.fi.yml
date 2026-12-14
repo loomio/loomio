@@ -95,6 +95,24 @@ fi:
     this_is_a_template_for_new_threads: Tämä on malli uusille säikeille
     share_a_custom_configuration: Jaa mukautettu kokoonpano muiden ryhmäsi jäsenten kanssa
     invalid_template_file: Tämä ei ole kelvollinen Loomio-mallitiedosto
+    choose_demo_title: Valitse esimerkkiryhmä
+    choose_demo_subtitle: Valitse organisaatiotasi parhaiten vastaava demo. Olet ryhmän ylläpitäjä omassa yksityisessä kopiossasi.
+    try_interactive_copy: Kokeile interaktiivista kopiota
+    start_your_own_group: Perusta oma ryhmä
+    start_a_free_trial: Aloita ilmainen kokeilu
+    public_demo_title: Loomio-esimerkkiryhmä
+    public_demo_description: Tutustu esimerkkiryhmään ja katso, miten Loomio toimii. Valmis kokeilemaan omassa ryhmässäsi?
+    private_demo_title: Yksityinen esimerkkiryhmä
+    private_demo_description: Olet tämän esimerkkiryhmän ylläpitäjä, joten voit vapaasti kokeilla asetuksia, malleja ja kyselyitä. Kutsu ihmisiä ja lähetä sähköposti-ilmoituksia omassa ryhmässäsi.
+    demo_markets:
+      boards_title: Hallitukset ja toimikunnat
+      boards_subtitle: Päätä kokousten välillä ja säilytä päätöshistoria, johon seuraava hallitus voi luottaa.
+      member_orgs_title: Jäsenjärjestöt
+      member_orgs_subtitle: Yhdistykset, seurat, liitot ja liikkeet, joissa jokainen jäsen pääsee vaikuttamaan.
+      cooperatives_title: Itseohjautuvat tiimit ja osuuskunnat
+      cooperatives_subtitle: Tiimit, jotka päättävät neuvonpidolla, suostumuksella tai äänestämällä ilman pomon odottelua.
+      housing_title: Asumisyhteisöt
+      housing_subtitle: Yhteisöasuminen, ekokylät, asunto-osuuskunnat ja taloyhtiöt.
   doctypes:
     youtube_video: YouTube-video
     image: Kuva
@@ -419,6 +437,8 @@ fi:
     signed_in_account_tip: Olet ehkä kirjautunut väärälle tilille. Kirjaudu ulos ja kirjaudu sitten sisään toisella sähköpostiosoitteella.
     page_not_found: Emme voineet löytää tätä. Se voi olla poistettu tai siirretty.
     internal_server_error: Olemme pahoillamme, mutta jotain meni pieleen. Ole hyvä ja koeta uudestaan.
+    signed_in_account_tip_with_email: Olet kirjautunut sisään osoitteella %{email}. Olet ehkä kirjautunut väärälle tilille. Kirjaudu ulos ja kirjaudu sitten sisään toisella sähköpostiosoitteella.
+    invited_account_mismatch: Tämä kutsu lähetettiin osoitteeseen %{invited_email}, mutta olet kirjautunut sisään osoitteella %{current_email}. Kirjaudu ulos ja kirjaudu sisään osoitteella %{invited_email} nähdäksesi tämän.
   verify_email_notice:
     please_verify: Kiitos osallistumisesta! Tarkista sähköpostistasi linkki äänesi vahvistamiseksi.
   previous_polls_page:

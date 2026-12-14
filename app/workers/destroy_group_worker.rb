@@ -44,6 +44,7 @@ class DestroyGroupWorker < ApplicationJob
     )
 
     PurgeService.delete_anonymous_ballots_for_topics!(topic_ids)
+    PurgeService.destroy_comments_for_topics!(topic_ids)
     PaperTrail.request(enabled: false) { group.destroy! }
     PurgeService.delete_destroyed_versions!(record_ids)
   end

@@ -31,10 +31,17 @@ class NotificationQueryTest < ActiveSupport::TestCase
         assert_equal visible ? notifications.map(&:id) : [], result, "#{fixture} #{role}"
       end
       assert_empty accessible_ids(LoggedOutUser.new, notifications)
-      assert_equal notifications.map(&:id), accessible_ids(
-        LoggedOutUser.new(params: {topic_reader_token: topic_readers(fixture == :direct_topic ? :direct_guest_normal_reader : :guest_normal_reader).token}),
+      reader = topic_readers(fixture == :direct_topic ? :direct_guest_normal_reader : :guest_normal_reader)
+      assert_empty accessible_ids(
+        LoggedOutUser.new(params: {topic_reader_token: reader.token}),
         notifications
       )
+      reader.user.update_column(:email_verified, false)
+      assert_equal notifications.map(&:id), accessible_ids(
+        LoggedOutUser.new(params: {topic_reader_token: reader.token}),
+        notifications
+      )
+      reader.user.update_column(:email_verified, true)
       comment.update!(discarded_at: Time.current)
       assert_equal notifications.first(2).map(&:id), accessible_ids(users(:guest_normal), notifications)
       if topic.group_id

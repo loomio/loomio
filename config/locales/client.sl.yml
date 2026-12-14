@@ -95,6 +95,24 @@ sl:
     this_is_a_template_for_new_threads: To je predloga za nove teme
     share_a_custom_configuration: Delite konfiguracijo po meri z drugimi v vaši skupini
     invalid_template_file: To ni veljavna datoteka predloge Loomio
+    choose_demo_subtitle: Izberite demo, ki najbolje ustreza vaši organizaciji. V svoji zasebni kopiji boste skrbnik skupine.
+    try_interactive_copy: Preizkusite interaktivno kopijo
+    start_your_own_group: Začnite svojo skupino
+    choose_demo_title: Izbira vzorčne skupine
+    start_a_free_trial: Začnite brezplačni preskus
+    public_demo_title: Primer skupine Loomio
+    public_demo_description: Raziščite to vzorčno skupino in spoznajte, kako Loomio deluje. Ste ga pripravljeni preizkusiti s svojo skupino?
+    private_demo_title: Zasebna vzorčna skupina
+    private_demo_description: V tej vzorčni skupini ste skrbnik skupine, zato lahko prosto preizkusite nastavitve, predloge in ankete. Za povabila in e-poštna obvestila uporabite svojo skupino.
+    demo_markets:
+      boards_title: Odbori in komisije
+      boards_subtitle: Odločajte se med sestanki in vodite zapis, ki mu bo lahko zaupal tudi naslednji odbor.
+      member_orgs_title: Članske organizacije
+      member_orgs_subtitle: Društva, klubi, sindikati in gibanja, kjer ima vsak član besedo.
+      cooperatives_title: Samoupravne ekipe in zadruge
+      cooperatives_subtitle: Ekipe, ki se odločajo s posvetovanjem, privolitvijo ali glasovanjem, ne da bi čakale na šefa.
+      housing_title: Stanovanjske skupnosti
+      housing_subtitle: Skupnostno bivanje, ekovasi, stanovanjske zadruge in združenja etažnih lastnikov.
   doctypes:
     youtube_video: YouTube Video
     image: Slika
@@ -419,6 +437,8 @@ sl:
     signed_in_account_tip: Morda ste prijavljeni v napačen račun. Odjavite se in se nato prijavite z drugim e-poštnim naslovom.
     page_not_found: Tega nismo mogli najti. Morda je bil izbrisan ali premaknjen.
     internal_server_error: Žal nam je, ampak nekaj je šlo narobe. Prosim poskusite ponovno.
+    signed_in_account_tip_with_email: Prijavljeni ste kot %{email}. Morda ste prijavljeni v napačen račun. Odjavite se in se nato prijavite z drugim e-poštnim naslovom.
+    invited_account_mismatch: To povabilo je bilo poslano na %{invited_email}, vendar ste prijavljeni kot %{current_email}. Za ogled se odjavite in prijavite kot %{invited_email}.
   verify_email_notice:
     please_verify: Hvala za sodelovanje! Preverite svojo e-pošto za povezavo za potrditev vašega glasovanja.
   previous_polls_page:

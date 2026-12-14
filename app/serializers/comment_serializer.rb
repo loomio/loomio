@@ -14,9 +14,11 @@ class CommentSerializer < ApplicationSerializer
              :link_previews,
              :author_id,
              :discarded_at,
-             :discarded_by
+             :discarded_by,
+             :translation_id
 
   has_one :author, serializer: AuthorSerializer, root: :users
+  has_one :translation, serializer: TranslationSerializer, root: :translations
   has_many :reactions, serializer: ReactionSerializer, root: :reactions
 
   # Timeline serialization already knows the topic. Reuse it instead of walking

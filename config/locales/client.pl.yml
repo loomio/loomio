@@ -95,6 +95,24 @@ pl:
     this_is_a_template_for_new_threads: To jest szablon dla nowych wątków
     share_a_custom_configuration: Udostępnij niestandardową konfigurację innym osobom w swojej grupie
     invalid_template_file: To nie jest prawidłowy plik szablonu Loomio
+    choose_demo_title: Wybierz przykładową grupę
+    choose_demo_subtitle: Wybierz demo najlepiej pasujące do Twojej organizacji. W swojej prywatnej kopii masz rolę administratora grupy.
+    try_interactive_copy: Wypróbuj interaktywną kopię
+    start_your_own_group: Załóż własną grupę
+    start_a_free_trial: Rozpocznij bezpłatny okres próbny
+    public_demo_title: Przykładowa grupa Loomio
+    public_demo_description: Przejrzyj tę przykładową grupę, aby zobaczyć, jak działa Loomio. Chcesz wypróbować je we własnej grupie?
+    private_demo_title: Prywatna grupa przykładowa
+    private_demo_description: Masz rolę administratora w tej przykładowej grupie, więc śmiało wypróbuj ustawienia, szablony i ankiety. Użyj własnej grupy, aby zapraszać osoby i wysyłać powiadomienia e-mail.
+    demo_markets:
+      boards_title: Zarządy i komisje
+      boards_subtitle: Podejmuj decyzje między spotkaniami i prowadź zapis, któremu zaufa kolejny zarząd.
+      member_orgs_title: Organizacje członkowskie
+      member_orgs_subtitle: Stowarzyszenia, kluby, związki i ruchy, w których każdy członek ma głos.
+      cooperatives_title: Zespoły samorządne i spółdzielnie
+      cooperatives_subtitle: Zespoły, które decydują przez konsultacje, zgodę lub głosowanie, bez czekania na szefa.
+      housing_title: Wspólnoty mieszkaniowe
+      housing_subtitle: Cohousing, ekowioski, spółdzielnie i wspólnoty mieszkaniowe.
   doctypes:
     youtube_video: Film z YouTube
     image: Obraz
@@ -421,6 +439,8 @@ pl:
     signed_in_account_tip: Możesz być zalogowany na niewłaściwe konto. Wyloguj się, a następnie zaloguj się przy użyciu innego adresu e-mail.
     page_not_found: Nie udało się tego znaleźć. Możliwe, że zostało to usunięte lub przeniesione.
     internal_server_error: Przykro nam, ale coś poszło nie tak. Spróbuj jeszcze raz.
+    signed_in_account_tip_with_email: Zalogowano jako %{email}. Możliwe, że to niewłaściwe konto. Wyloguj się, a następnie zaloguj przy użyciu innego adresu e-mail.
+    invited_account_mismatch: To zaproszenie wysłano na adres %{invited_email}, ale zalogowano jako %{current_email}. Wyloguj się i zaloguj jako %{invited_email}, aby to zobaczyć.
   verify_email_notice:
     please_verify: Dziękujemy za udział! Sprawdź swoją skrzynkę e-mail w poszukiwaniu linku do weryfikacji Twojego głosu.
   previous_polls_page:

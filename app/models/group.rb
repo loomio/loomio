@@ -20,7 +20,13 @@ class Group < ApplicationRecord
 
   belongs_to :parent, class_name: 'Group'
   scope :any_trial, -> { joins(:subscription).where('subscriptions.plan = ?', 'trial') }
-  scope :expired_demo, -> { joins(:subscription).where('subscriptions.plan = ?', 'demo').where('groups.created_at < ?', 7.days.ago).where.not("groups.info @> ?", { demo_group_source: true }.to_json) }
+  scope :expired_demo, -> {
+    joins(:subscription)
+      .where('subscriptions.plan = ?', 'demo')
+      .where('groups.created_at < ?', 7.days.ago)
+      .where.not("groups.info @> ?", { demo_group_source: true }.to_json)
+      .where.not("groups.info @> ?", { demo_group_public: true }.to_json)
+  }
   scope :not_demo, -> { joins(:subscription).where('subscriptions.plan != ?', 'demo') }
 
   has_many :topics, dependent: :destroy
@@ -404,10 +410,12 @@ class Group < ApplicationRecord
     Group.where(id: id_and_subgroup_ids).sum(:polls_count)
   end
 
+  def is_demo?
+    Subscription.for(parent_or_self).plan == 'demo'
+  end
+
   def is_trial_or_demo?
-    parent_group = parent_or_self
-    subscription = Subscription.for(parent_group)
-    ['trial', 'demo'].include?(subscription.plan)
+    ['trial', 'demo'].include?(Subscription.for(parent_or_self).plan)
   end
 
   def is_subgroup_of_hidden_parent?

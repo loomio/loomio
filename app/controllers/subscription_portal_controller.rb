@@ -1,4 +1,5 @@
 class SubscriptionPortalController < ApplicationController
+  before_action :require_subscriptions_enabled!
   before_action :authenticate_user!
 
   def index
@@ -20,10 +21,13 @@ class SubscriptionPortalController < ApplicationController
 
   private
 
+  def require_subscriptions_enabled!
+    head :not_found unless AppConfig.subscriptions_enabled?
+  end
+
   def open_portal_for_group
     group = find_manageable_group(allow_member_for_new_purchase: true)
     return unless group
-    return redirect_to "/upgrade/#{group.id}" if group.billing_owner == "chargify"
 
     subscription = group.subscription
     if subscription&.custom_managed_active?

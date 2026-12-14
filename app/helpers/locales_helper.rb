@@ -4,6 +4,10 @@ module LocalesHelper
   end
 
   def use_preferred_locale
+    if params[:locale].present? && respond_to?(:session) && session
+      normalized = normalize(params[:locale])
+      session[:preferred_locale] = normalized if supported_locales.include?(normalized)
+    end
     I18n.with_locale(preferred_locale) do
       yield if block_given?
       save_detected_locale
@@ -14,13 +18,19 @@ module LocalesHelper
     # allow unsupported locales via params
     normalize(params[:locale]) ||
     first_supported_locale(user_selected_locale,
+                           session_selected_locale,
                            browser_detected_locales,
                            user_detected_locale)
   end
 
   def logged_out_preferred_locale
     normalize(params[:locale]) ||
-    first_supported_locale(browser_detected_locales)
+    first_supported_locale(session_selected_locale,
+                           browser_detected_locales)
+  end
+
+  def session_selected_locale
+    session[:preferred_locale] if respond_to?(:session) && session
   end
 
   def supported_locales

@@ -339,23 +339,6 @@ namespace :loomio do
     MessageChannelService.publish_system_notice(ENV['LOOMIO_SYSTEM_NOTICE'])
   end
 
-  task update_subscription_members_counts: :environment do
-    SubscriptionService.update_member_counts
-  end
-
-  task refresh_expiring_chargify_management_links: :environment do
-    # run this once a week
-    if Date.today.sunday?
-      GenericWorker.perform_later('SubscriptionService', 'refresh_expiring_management_links')
-    end
-  end
-
-  task populate_chargify_management_links: :environment do
-    if Date.today.sunday?
-      GenericWorker.perform_later('SubscriptionService', 'populate_management_links')
-    end
-  end
-
   task rebuild_search_index: :environment do
     GenericWorker.perform_later('SearchService', 'reindex_everything')
     puts "SearchService.reindex_everything queued as background job"

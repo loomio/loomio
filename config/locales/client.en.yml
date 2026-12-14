@@ -123,6 +123,24 @@ en:
     try_voting_to_see_it_work: Try voting in a proposal to get a sense of how Loomio works.
     delete_will_be_deleted_in_x_days: This demo will be deleted in %{x} days.
     to_use_loomio_with_your_org_start_trial: When you're ready to try Loomio with your organization, start a free trial.
+    choose_demo_title: Choose an example group
+    choose_demo_subtitle: Pick the demo that best matches your organization. You'll be a group admin in your own private copy.
+    public_demo_title: Example Loomio group
+    public_demo_description: Explore this example group to see how Loomio works. Ready to try it with your own group?
+    private_demo_title: Private example group
+    private_demo_description: You're a group admin in this example group, so feel free to try settings, templates, and polls. Use your own group to invite people and send email notifications.
+    try_interactive_copy: Try an interactive copy
+    start_your_own_group: Start your own group
+    start_a_free_trial: Start a free trial
+    demo_markets:
+      boards_title: Boards & committees
+      boards_subtitle: Decide between meetings and keep a record the next board can trust.
+      member_orgs_title: Member organizations
+      member_orgs_subtitle: Associations, clubs, unions and movements where every member gets a say.
+      cooperatives_title: Self-managing teams & co-ops
+      cooperatives_subtitle: Teams that decide by advice, consent or vote, without waiting for a boss.
+      housing_title: Housing communities
+      housing_subtitle: Cohousing, ecovillages, housing co-ops and homeowner associations.
     templates: Templates
     make_a_copy: Make a copy
     invalid_template_file: This is not a valid Loomio template file
@@ -468,6 +486,8 @@ en:
     forbidden: You do not have permission to do this.
     forbidden_view: You do not have permission to view this.
     signed_in_account_tip: You may be signed in to the wrong account. Sign out, then sign in with another email address.
+    signed_in_account_tip_with_email: "You're signed in as %{email}. You may be signed in to the wrong account. Sign out, then sign in with another email address."
+    invited_account_mismatch: "This invitation was sent to %{invited_email}, but you're signed in as %{current_email}. Sign out and sign in as %{invited_email} to view this."
     page_not_found: Page not found. It may have been deleted or moved.
     internal_server_error: Server error! Please try again.
   verify_email_notice:

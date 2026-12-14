@@ -129,6 +129,24 @@ lt:
     start_free_trial: Pradėti nemokamą bandymą
     demo_needs_user: Kad pradėtum demo, reikia užsiregistruoti (arba prisijungti) prie Loomio. Tai nemokama ir užtrunka vos minutę.
     trial_needs_user: Labas! Prisijunk, kad pradėtum nemokamą bandomąjį laikotarpį
+    choose_demo_title: Pasirink pavyzdinę grupę
+    choose_demo_subtitle: Pasirink tavo organizacijai labiausiai tinkančią demo versiją. Savo privačioje kopijoje būsi grupės administratorius.
+    try_interactive_copy: Išbandyti interaktyvią kopiją
+    start_your_own_group: Sukurti savo grupę
+    start_a_free_trial: Pradėti nemokamą bandomąjį laikotarpį
+    public_demo_title: Pavyzdinė Loomio grupė
+    public_demo_description: Apsidairyk šioje pavyzdinėje grupėje ir pamatyk, kaip veikia Loomio. Nori išbandyti su savo grupe?
+    private_demo_title: Privati pavyzdinė grupė
+    private_demo_description: Šioje pavyzdinėje grupėje turi grupės administratoriaus teises, tad drąsiai išbandyk nustatymus, šablonus ir apklausas. Naudok savo grupę žmonėms kviesti ir el. pašto pranešimams siųsti.
+    demo_markets:
+      boards_title: Valdybos ir komitetai
+      boards_subtitle: Priimk sprendimus tarp posėdžių ir saugok įrašus, kuriais galės pasitikėti kita valdyba.
+      member_orgs_title: Narių organizacijos
+      member_orgs_subtitle: Asociacijos, klubai, profesinės sąjungos ir judėjimai, kuriuose kiekvienas narys turi balsą.
+      cooperatives_title: Savarankiškos komandos ir kooperatyvai
+      cooperatives_subtitle: Komandos, kurios sprendžia tardamosi, sutikimu ar balsu, nelaukdamos vadovo.
+      housing_title: Būsto bendruomenės
+      housing_subtitle: Bendragyvenimas, ekogyvenvietės, būsto kooperatyvai ir namų bendrijos.
   doctypes:
     youtube_video: YouTube vaizdo įrašas
     image: Paveikslėlis
@@ -454,6 +472,8 @@ lt:
     signed_in_account_tip: Gali būti, kad prisijungei prie netinkamos paskyros. Atsijunk ir prisijunk su kitu el. pašto adresu.
     page_not_found: Puslapis nerastas. Jis galėjo būti ištrintas arba perkeltas.
     internal_server_error: Serverio klaida! Bandyk dar kartą.
+    signed_in_account_tip_with_email: Prisijungei kaip %{email}. Gali būti, kad prisijungei prie netinkamos paskyros. Atsijunk ir prisijunk su kitu el. pašto adresu.
+    invited_account_mismatch: Šis kvietimas išsiųstas %{invited_email}, bet prisijungei kaip %{current_email}. Atsijunk ir prisijunk kaip %{invited_email}, kad galėtum tai peržiūrėti.
   verify_email_notice:
     please_verify: Ačiū už dalyvavimą! Patikrink savo el. paštą – ten rasi nuorodą balsui patvirtinti.
   previous_polls_page:

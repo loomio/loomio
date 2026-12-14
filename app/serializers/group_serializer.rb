@@ -54,12 +54,15 @@ class GroupSerializer < ApplicationSerializer
              :request_to_join_prompt,
              :current_user_followed,
              :onboarding_completed,
+             :demo_group_template,
+             :demo_group_public,
+             :translation_id,
              :calendar_enabled,
              :tasks_enabled
 
   has_one :parent, serializer: GroupSerializer, root: :parent_groups
   has_one :current_user_membership, serializer: MembershipSerializer, root: :memberships
-  has_one :translation
+  has_one :translation, serializer: TranslationSerializer, root: :translations
   has_many :tags, serializer: TagSerializer, root: :tags
 
   def subgroups_count
@@ -82,6 +85,14 @@ class GroupSerializer < ApplicationSerializer
 
   def onboarding_completed
     object.info&.dig("onboarding_completed_at").present?
+  end
+
+  def demo_group_template
+    object.info&.dig("demo_group_template")
+  end
+
+  def demo_group_public
+    ActiveModel::Type::Boolean.new.cast(object.info&.dig("demo_group_public")) == true
   end
 
   # Shared payloads omit follow state rather than send false, which would

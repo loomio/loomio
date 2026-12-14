@@ -1,0 +1,369 @@
+name: Bayside Sailing Club
+description: |
+  Welcome to the **Bayside Sailing Club** example group—a 210-member community dinghy, keelboat, and learn-to-sail club run by an elected volunteer committee.
+
+  Explore how a member-run club moves approvals out of noisy group chats so monthly committee meetings stay strategic, runs transparent **STV committee elections**, approves regatta budgets with clear Treasurer sign-off, and invites members to allocate club fleet funds together.
+group_privacy: closed
+membership_granted_upon: invitation
+cover_photo: config/demo_groups/assets/member-orgs-cover.jpg
+logo: config/demo_groups/assets/member-orgs-logo.jpg
+facilitator: jo
+
+tags:
+  - Start here
+  - Elections & Dues
+  - Regatta & Funding
+  - Safety & Racing
+  - Club Fleet
+
+people:
+  - key: jo
+    name: Jo Callaghan
+    username: jo_bayside
+    email: jo@bayside.example
+    title: Club Commodore
+    avatar: config/demo_groups/assets/avatar-06.jpg
+  - key: ryan
+    name: Ryan Tane
+    username: ryan_bayside
+    email: ryan@bayside.example
+    title: Treasurer & Sponsorships
+    avatar: config/demo_groups/assets/avatar-01.jpg
+  - key: mei
+    name: Mei-Ling Zhou
+    username: mei_bayside
+    email: mei@bayside.example
+    title: Head Coach · Dinghy Fleet
+    avatar: config/demo_groups/assets/avatar-02.jpg
+  - key: sam
+    name: Sam Patel
+    username: sam_bayside
+    email: sam@bayside.example
+    title: Club Secretary
+    avatar: config/demo_groups/assets/avatar-03.jpg
+  - key: tessa
+    name: Tessa Korhonen
+    username: tessa_bayside
+    email: tessa@bayside.example
+    title: Safety & Boatyard Officer
+    avatar: config/demo_groups/assets/avatar-04.jpg
+  - key: mateo
+    name: Mateo Silva
+    username: mateo_bayside
+    email: mateo@bayside.example
+    title: Keelboat Race Captain
+    avatar: config/demo_groups/assets/avatar-05.jpg
+  - key: hannah
+    name: Hannah Brooks
+    username: hannah_bayside
+    email: hannah@bayside.example
+    title: Social Sailing & New Members
+    avatar: config/demo_groups/assets/avatar-08.jpg
+  - key: devon
+    name: Devon Okafor
+    username: devon_bayside
+    email: devon@bayside.example
+    title: Inter-Club & Harbour Liaison
+    avatar: config/demo_groups/assets/avatar-07.jpg
+  - key: priya
+    name: Priya Nair
+    username: priya_bayside
+    email: priya@bayside.example
+    title: Youth Learn-to-Sail Lead
+    avatar: config/demo_groups/assets/avatar-10.jpg
+  - key: liam
+    name: Liam MacLeod
+    username: liam_bayside
+    email: liam@bayside.example
+    title: Rescue RIB Skipper & Race Officer
+    avatar: config/demo_groups/assets/avatar-09.jpg
+
+discussions:
+  - key: welcome_club_guide
+    actor: jo
+    title: "Welcome to Bayside Sailing Club — How we make decisions together"
+    pinned: true
+    tags: [Start here]
+    description: |
+      Welcome to **Bayside Sailing Club**—home to 210 sailors across our Youth Optimist & Laser fleet, Wednesday twilight keelboats, and weekend learn-to-sail sessions.
+
+      We moved club governance here from WhatsApp and email threads so our monthly committee meetings can focus on **strategy and member experience** rather than ticking off routine approvals.
+
+      ### How members participate
+      - **Elections & Dues:** Annual committee seats are elected by Single Transferable Vote (STV) so every fleet is fairly represented.
+      - **Regatta & Budget Approvals:** Funding requests include a clear budget PDF and Treasurer reserve check before voting.
+      - **Safety & Racing Protocols:** Race officers, coaches, and rescue-RIB skippers shape on-water rules asynchronously before we lock them in.
+      - **Annual Club Fleet Fund:** Every financial member gets 6 dot-vote points to help prioritize where club surplus goes.
+
+      *Tip:* You can reply to any notification email directly from your inbox, or click through to vote in seconds on your phone.
+    comments:
+      - key: welcome_c1
+        actor: sam
+        body: "Quick reminder for new members: you don't need to be on the committee to comment or suggest ideas! Just tag `@jo_bayside` or `@sam_bayside` if you'd like help setting up a member proposal."
+        reactions:
+          - {person: jo, emoji: "💛"}
+          - {person: hannah, emoji: "🙌"}
+          - {person: mateo, emoji: "👍"}
+
+  - key: committee_election_2026
+    actor: sam
+    title: "2026 Annual Committee Election (STV) & Membership Dues"
+    tags: [Elections & Dues]
+    description: |
+      It's time for our annual member ballot! All financial members are eligible to vote on two items below:
+
+      ### 1. Elect 3 Committee Members (Single Transferable Vote — STV)
+      Five members have been nominated for three open 2-year committee seats. Rank candidates in order of preference (1 = highest). STV ensures balanced representation across our dinghy, keelboat, social, and youth fleets.
+
+      - **Mei-Ling Zhou** — Head Dinghy Coach; focus on coaching pathways and winter racing safety.
+      - **Devon Okafor** — Harbour liaison; focus on reciprocal moorings and shared slipway access.
+      - **Priya Nair** — Youth lead; focus on school learn-to-sail days and youth scholarships.
+      - **Mateo Silva** — Keelboat captain; focus on regatta logistics and boatyard maintenance.
+      - **Hannah Brooks** — Social sailing lead; focus on welcoming beginners and Friday twilight BBQs.
+
+      ### 2. Set 2026–27 Annual Membership Dues
+      With marina berthage and marine insurance rising 8%, the committee proposes adjusting standard annual dues from **$150 to $165**, while keeping our **$75 Student / Concession / Hardship tier** unchanged.
+    comments:
+      - key: elec_c1
+        actor: hannah
+        body: "So glad we're keeping the $75 concession tier unchanged—several university sailors told me that's what made joining Bayside possible this season."
+        reactions:
+          - {person: priya, emoji: "💛"}
+          - {person: jo, emoji: "👍"}
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_bayside Agreed! Even with the $75 tier unchanged, the $15 adjustment on standard memberships covers our berthage and insurance increase with $1,400 to spare."
+
+  - key: nationals_regatta_funding
+    actor: mateo
+    title: "Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000)"
+    tags: [Regatta & Funding]
+    files:
+      - config/demo_groups/assets/Bayside-Regatta-Budget-2026.pdf
+    description: |
+      Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
+
+      Rather than bouncing spreadsheets back and forth over email, the full cost breakdown and Treasurer reserve check are attached as a 1-page PDF above.
+
+      ### Summary (USD)
+      | Item | Cost |
+      | :--- | ---: |
+      | Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+      | Multi-boat trailer haulage & slipway crane fees | $1,450 |
+      | Coach & rescue RIB fuel + race marks | $450 |
+      | Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+      | **Total** | **$5,000** |
+      | *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+      | **Net request from Club Regatta Reserve** | **$2,800** |
+    comments:
+      - key: regatta_c1
+        actor: ryan
+        body: "Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve—safely above our $8,000 emergency rescue-boat & moorings floor."
+        reactions:
+          - {person: jo, emoji: "👏"}
+          - {person: mateo, emoji: "🙌"}
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_bayside Love seeing 8 dedicated youth/hardship travel grants built directly into the regatta budget instead of handled ad hoc!"
+
+  - key: winter_safety_policy
+    actor: tessa
+    title: "Winter Twilight Racing & On-Water Safety Protocol (May–September)"
+    tags: [Safety & Racing]
+    description: |
+      With daylight shortening and harbour water temperatures dropping, our race officers and rescue-RIB skippers are finalizing the **Winter Safety & Racing Protocol** (May–September).
+
+      ![Bayside club yacht sailing at dusk](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+      ### Proposed winter rules
+      1. **Rescue RIB on water** for every club race or training session with 3+ dinghies launched.
+      2. **PFDs & working VHF channel 77** mandatory for all boats launching after 16:30.
+      3. **Signed shore-sheet log** (boat name, crew count, expected return) before leaving the slipway.
+      4. **Wind cutoff:** Automatic inner-bay course fallback if sustained gusts exceed 22 knots.
+
+      Quick sense check first, then a formal committee vote below.
+    comments:
+      - key: safety_c1
+        actor: liam
+        body: "As one of the rescue-RIB skippers, I back all four points—**one concern though**: in June/July we only have 3 licensed RIB skippers, so requiring a RIB for *every* 3-dinghy Saturday morning drill could force last-minute cancellations if someone is sick. Could we allow experienced adult sailors to run a buddy-sail inside the sheltered inner bay when wind is under 12 knots?"
+        reactions:
+          - {person: mei, emoji: "👀"}
+          - {person: tessa, emoji: "👍"}
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_bayside Super practical catch—I've updated the proposal below to allow sheltered inner-bay buddy-sailing under 12 knots for adult crews when no RIB skipper is available, while keeping the RIB mandatory for youth sessions and open-harbour racing. Does that work?"
+        reactions:
+          - {person: liam, emoji: "🙏"}
+          - {person: mei, emoji: "👏"}
+
+  - key: equipment_fund_dot_vote
+    actor: ryan
+    title: "Member Vote: Allocate $12,000 Club Fleet & Season Fund"
+    tags: [Club Fleet]
+    description: |
+      Thanks to strong summer regatta fundraising and a healthy surplus this year, we have **$12,000 USD** to invest back into the club for the 2026–27 season.
+
+      Five member-nominated projects met our safety and budget criteria. Use the **Dot Vote** below to spread your **6 points** across the priorities that matter most to you—the top two items will be funded in full this spring.
+    comments:
+      - key: equip_c1
+        actor: devon
+        body: "Our neighbouring harbour club offered to split slipway winch and ramp maintenance 50/50 if we upgrade the shared boatyard racks—so that option stretches our budget even further."
+        reactions:
+          - {person: ryan, emoji: "💡"}
+          - {person: jo, emoji: "👍"}
+
+polls:
+  - key: committee_stv_election
+    discussion: committee_election_2026
+    actor: sam
+    poll_type: stv
+    title: "Elect 3 Committee Members (Single Transferable Vote — STV)"
+    details: "Rank the 5 candidates in order of preference (1st choice, 2nd choice, etc.). Three seats are open; 50% member quorum required."
+    stv_seats: 3
+    stv_method: meek
+    stv_quota: droop
+    quorum_pct: 50
+    options:
+      - "Mei-Ling Zhou (Dinghy Coaching)"
+      - "Devon Okafor (Harbour & Moorings)"
+      - "Priya Nair (Youth Learn-to-Sail)"
+      - "Mateo Silva (Keelboats & Logistics)"
+      - "Hannah Brooks (Social & New Members)"
+    closing_in_days: 9
+    votes:
+      - {person: jo, choice: {"Mei-Ling Zhou (Dinghy Coaching)": 1, "Priya Nair (Youth Learn-to-Sail)": 2, "Hannah Brooks (Social & New Members)": 3, "Devon Okafor (Harbour & Moorings)": 4}, reason: "Strong balance of coaching, youth growth, and new-member welcome."}
+      - {person: ryan, choice: {"Mateo Silva (Keelboats & Logistics)": 1, "Devon Okafor (Harbour & Moorings)": 2, "Mei-Ling Zhou (Dinghy Coaching)": 3}}
+      - {person: tessa, choice: {"Mei-Ling Zhou (Dinghy Coaching)": 1, "Mateo Silva (Keelboats & Logistics)": 2, "Devon Okafor (Harbour & Moorings)": 3}, reason: "Boatyard and coaching coordination are top priorities this year."}
+      - {person: sam, choice: {"Priya Nair (Youth Learn-to-Sail)": 1, "Hannah Brooks (Social & New Members)": 2, "Mei-Ling Zhou (Dinghy Coaching)": 3}}
+      - {person: liam, choice: {"Mateo Silva (Keelboats & Logistics)": 1, "Mei-Ling Zhou (Dinghy Coaching)": 2, "Devon Okafor (Harbour & Moorings)": 3}}
+      - {person: hannah, choice: {"Hannah Brooks (Social & New Members)": 1, "Priya Nair (Youth Learn-to-Sail)": 2, "Devon Okafor (Harbour & Moorings)": 3}}
+      - {person: devon, choice: {"Devon Okafor (Harbour & Moorings)": 1, "Priya Nair (Youth Learn-to-Sail)": 2, "Hannah Brooks (Social & New Members)": 3}}
+      - {person: priya, choice: {"Priya Nair (Youth Learn-to-Sail)": 1, "Mei-Ling Zhou (Dinghy Coaching)": 2, "Hannah Brooks (Social & New Members)": 3}}
+      - {person: mei, choice: {"Mei-Ling Zhou (Dinghy Coaching)": 1, "Devon Okafor (Harbour & Moorings)": 2, "Priya Nair (Youth Learn-to-Sail)": 3}}
+
+  - key: annual_dues_2026
+    discussion: committee_election_2026
+    actor: ryan
+    poll_type: proposal
+    title: "Motion: Set 2026–27 Annual Dues at $165 standard / $75 student & hardship"
+    details: "Adjust standard annual membership from $150 to $165 to cover marina berthage and marine insurance increases, keeping the $75 student/concession/hardship tier unchanged."
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 9
+    votes:
+      - {person: ryan, choice: agree, reason: "Keeps our operating budget balanced without touching reserves."}
+      - {person: jo, choice: agree}
+      - {person: hannah, choice: agree, reason: "Protecting the $75 tier keeps sailing accessible."}
+      - {person: sam, choice: agree}
+      - {person: mei, choice: agree}
+      - {person: mateo, choice: agree}
+      - {person: tessa, choice: agree}
+      - {person: priya, choice: agree}
+
+  - key: nationals_funding_vote
+    discussion: nationals_regatta_funding
+    actor: mateo
+    poll_type: proposal
+    title: "Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships (with $2,200 sponsorship)"
+    details: "Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants (see attached PDF)."
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 5
+    votes:
+      - {person: mateo, choice: agree, reason: "Locks in early-bird entry fees before Friday's cutoff."}
+      - {person: ryan, choice: agree, reason: "Leaves $8,600 in reserve—above our $8,000 floor."}
+      - {person: jo, choice: agree}
+      - {person: mei, choice: agree, reason: "Our youth dinghy sailors have been training hard all winter."}
+      - {person: priya, choice: agree, reason: "Thank you for including the 8 travel grants!"}
+      - {person: sam, choice: agree}
+      - {person: tessa, choice: agree}
+      - {person: hannah, choice: agree}
+
+  - key: winter_safety_sense_check
+    discussion: winter_safety_policy
+    actor: tessa
+    poll_type: proposal
+    title: "Sense check: Winter Twilight Racing & On-Water Safety Protocol"
+    details: "Quick check with race officers, coaches, and RIB skippers before we lock in the formal May–September protocol."
+    options: [looks_good, could_be_better, needs_a_rethink]
+    closing_in_days: 6
+    closed: true
+    outcome: |
+      **Sense Check Result:** Broad support (6 Looks good, 1 Could be better). Incorporated `@liam_bayside`'s sheltered inner-bay buddy-sailing exception for calm mornings under 12 knots into the formal motion below.
+    votes:
+      - {person: tessa, choice: looks_good}
+      - {person: mei, choice: looks_good, reason: "Clear 22-knot cutoff saves a lot of weekend guesswork."}
+      - {person: liam, choice: could_be_better, reason: "Need an inner-bay calm-water buddy exception for adult crews when RIB skippers are short."}
+      - {person: jo, choice: looks_good}
+      - {person: mateo, choice: looks_good}
+      - {person: devon, choice: looks_good}
+      - {person: hannah, choice: looks_good}
+
+  - key: winter_safety_motion
+    discussion: winter_safety_policy
+    actor: tessa
+    poll_type: proposal
+    title: "Motion: Adopt 2026 Winter Safety & Racing Protocol"
+    details: "Adopt the 4-point winter protocol: rescue RIB for all 3+ dinghy sessions, mandatory PFDs & VHF ch. 77 after 16:30, signed shore-sheet log, and 22-knot inner-bay fallback."
+    revised_details: "Updated after RIB-skipper feedback: Adopt the 2026 Winter Safety Protocol—rescue RIB mandatory for youth sessions and open-harbour racing (sheltered inner-bay buddy sailing permitted for adult crews under 12 knots when a RIB skipper is unavailable), mandatory PFDs & VHF ch. 77, signed shore-sheet log, and 22-knot fallback."
+    options: [agree, abstain, disagree]
+    closing_in_days: 6
+    votes:
+      - {person: tessa, choice: agree}
+      - {person: mei, choice: agree}
+      - {person: liam, choice: disagree, reason: "Needs the sheltered inner-bay calm-water buddy exception so adult crews don't cancel 9am drills when only 2 RIB skippers are in town."}
+      - {person: jo, choice: agree}
+      - {person: mateo, choice: agree}
+      - {person: devon, choice: agree}
+      - {person: sam, choice: agree}
+    vote_changes:
+      - {person: liam, choice: agree, reason: "Updated calm-water inner-bay clause solves it—happy to support!"}
+
+  - key: equipment_dot_vote
+    discussion: equipment_fund_dot_vote
+    actor: ryan
+    poll_type: dot_vote
+    title: "Allocate our $12,000 Club Fleet & Season Fund"
+    details: "Distribute your 6 points across the five member-nominated priorities below. Top two priorities will be funded this spring."
+    points_per_voter: 6
+    options:
+      - "2 new club Optimist training dinghies & sail sets"
+      - "Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)"
+      - "Youth & high-school learn-to-sail scholarships"
+      - "Rescue RIB outboard motor service & handheld VHF radios"
+      - "Clubhouse deck awning & regatta start-line flags"
+    closing_in_days: 8
+    votes:
+      - {person: jo, choice: {"Youth & high-school learn-to-sail scholarships": 3, "Rescue RIB outboard motor service & handheld VHF radios": 3}, reason: "Safety gear first, plus growing our youth pipeline."}
+      - {person: ryan, choice: {"Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)": 4, "Rescue RIB outboard motor service & handheld VHF radios": 2}}
+      - {person: mei, choice: {"2 new club Optimist training dinghies & sail sets": 4, "Youth & high-school learn-to-sail scholarships": 2}, reason: "Fresh club dinghies help beginners get on the water immediately."}
+      - {person: tessa, choice: {"Rescue RIB outboard motor service & handheld VHF radios": 4, "Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)": 2}}
+      - {person: devon, choice: {"Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)": 5, "Youth & high-school learn-to-sail scholarships": 1}, reason: "50/50 cost split doubles our money."}
+      - {person: priya, choice: {"Youth & high-school learn-to-sail scholarships": 4, "2 new club Optimist training dinghies & sail sets": 2}}
+      - {person: hannah, choice: {"Clubhouse deck awning & regatta start-line flags": 3, "Youth & high-school learn-to-sail scholarships": 3}}
+      - {person: mateo, choice: {"2 new club Optimist training dinghies & sail sets": 3, "Clubhouse deck awning & regatta start-line flags": 3}}
+      - {person: liam, choice: {"Rescue RIB outboard motor service & handheld VHF radios": 5, "Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)": 1}}
+
+poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_bayside Added the sheltered inner-bay calm-water (<12kt) buddy exception for adult crews to the motion—ready for another look!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_bayside Spot on—switching my vote to Agree now."
+
+notifications:
+  - discussion: committee_election_2026
+    actor: sam
+    kind: new_discussion
+  - poll: nationals_funding_vote
+    actor: mateo
+    kind: poll_reminder
+  - poll: equipment_dot_vote
+    actor: ryan
+    kind: poll_reminder

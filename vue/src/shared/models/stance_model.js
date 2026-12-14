@@ -37,6 +37,7 @@ export default class StanceModel extends BaseModel {
   relationships() {
     this.belongsTo('poll');
     this.belongsTo('participant', {from: 'users'});
+    this.belongsTo('translation');
   }
 
   edited() {

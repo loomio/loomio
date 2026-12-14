@@ -129,6 +129,24 @@ nb:
     start_free_trial: Start gratis prøveperiode
     demo_needs_user: For å starte en demo må du registrere deg (eller logge inn) som Loomio-bruker. Det er gratis og tar bare et minutt.
     trial_needs_user: Velkommen. Logg inn for å starte den gratis prøveperioden din
+    choose_demo_title: Velg en eksempelgruppe
+    choose_demo_subtitle: Velg demoen som passer best for organisasjonen din. Du blir gruppeadmin i din egen private kopi.
+    try_interactive_copy: Prøv en interaktiv kopi
+    start_your_own_group: Start din egen gruppe
+    start_a_free_trial: Start en gratis prøveperiode
+    public_demo_title: Eksempelgruppe i Loomio
+    public_demo_description: Utforsk denne eksempelgruppen for å se hvordan Loomio fungerer. Klar til å prøve med din egen gruppe?
+    private_demo_title: Privat eksempelgruppe
+    private_demo_description: Du er gruppeadmin i denne eksempelgruppen, så prøv gjerne innstillinger, maler og avstemninger. Bruk din egen gruppe for å invitere folk og sende e-postvarsler.
+    demo_markets:
+      boards_title: Styrer og utvalg
+      boards_subtitle: Ta beslutninger mellom møtene og hold en oversikt som neste styre kan stole på.
+      member_orgs_title: Medlemsorganisasjoner
+      member_orgs_subtitle: Foreninger, klubber, fagforeninger og bevegelser der hvert medlem får si sin mening.
+      cooperatives_title: Selvstyrte team og samvirker
+      cooperatives_subtitle: Team som tar beslutninger ved råd, samtykke eller avstemning, uten å vente på en sjef.
+      housing_title: Bofellesskap
+      housing_subtitle: Bofellesskap, økolandsbyer, borettslag og sameier.
   doctypes:
     youtube_video: YouTube-video
     image: Bilde
@@ -454,6 +472,8 @@ nb:
     signed_in_account_tip: Du kan være logget inn på feil konto. Logg ut og deretter inn med en annen e-postadresse.
     page_not_found: Fant ikke siden. Den kan ha blitt slettet eller flyttet.
     internal_server_error: Serverfeil. Prøv igjen.
+    signed_in_account_tip_with_email: Du er logget inn som %{email}. Du kan være logget inn på feil konto. Logg ut og deretter inn med en annen e-postadresse.
+    invited_account_mismatch: Denne invitasjonen ble sendt til %{invited_email}, men du er logget inn som %{current_email}. Logg ut og logg inn som %{invited_email} for å se dette.
   verify_email_notice:
     please_verify: Takk for at du deltar. Sjekk e-posten din for en lenke til å bekrefte stemmen din.
   previous_polls_page:

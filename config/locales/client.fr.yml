@@ -103,6 +103,24 @@ fr:
     this_is_a_template_for_new_threads: Il s’agit d’un modèle pour les nouveaux threads
     share_a_custom_configuration: Partager une configuration personnalisée avec d’autres membres de votre groupe
     invalid_template_file: Ceci n'est pas un fichier modèle Loomio valide
+    choose_demo_title: Choisissez un groupe d’exemple
+    choose_demo_subtitle: Choisissez la démo la plus proche de votre organisation. Vous serez administrateur de groupe dans votre propre copie privée.
+    try_interactive_copy: Essayer une copie interactive
+    start_your_own_group: Créer votre propre groupe
+    start_a_free_trial: Commencer un essai gratuit
+    public_demo_title: Exemple de groupe Loomio
+    public_demo_description: Explorez cet exemple de groupe pour découvrir comment fonctionne Loomio. Prêt à l’essayer avec votre propre groupe ?
+    private_demo_title: Exemple de groupe privé
+    private_demo_description: Vous êtes administrateur de groupe dans cet exemple de groupe, vous pouvez donc essayer les paramètres, les modèles et les sondages. Utilisez votre propre groupe pour inviter des personnes et envoyer des notifications par e-mail.
+    demo_markets:
+      boards_title: Conseils et comités
+      boards_subtitle: Décidez entre les réunions et gardez une trace fiable pour le conseil suivant.
+      member_orgs_title: Organisations de membres
+      member_orgs_subtitle: Associations, clubs, syndicats et mouvements où chaque membre a voix au chapitre.
+      cooperatives_title: Équipes autogérées et coopératives
+      cooperatives_subtitle: Des équipes qui décident par avis, consentement ou vote, sans attendre un chef.
+      housing_title: Habitats collectifs
+      housing_subtitle: Habitat participatif, écovillages, coopératives d’habitation et copropriétés.
   doctypes:
     youtube_video: Video Youtube
     image: Image
@@ -429,6 +447,8 @@ fr:
     signed_in_account_tip: Vous êtes peut-être connecté avec le mauvais compte. Déconnectez-vous, puis reconnectez-vous avec une autre adresse e-mail.
     page_not_found: Nous n’avons pas pu trouver cela. Cela a dû être déplacé ou supprimé.
     internal_server_error: Désolé, mais quelque chose s’est mal passé. Réessayer.
+    signed_in_account_tip_with_email: Vous êtes connecté en tant que %{email}. Vous êtes peut-être connecté avec le mauvais compte. Déconnectez-vous, puis reconnectez-vous avec une autre adresse e-mail.
+    invited_account_mismatch: Cette invitation a été envoyée à %{invited_email}, mais vous êtes connecté en tant que %{current_email}. Déconnectez-vous et reconnectez-vous en tant que %{invited_email} pour le voir.
   verify_email_notice:
     please_verify: Merci d’avoir participé. Consultez vos courriels, un lien vous a été envoyé pour vérifier votre vote.
   previous_polls_page:

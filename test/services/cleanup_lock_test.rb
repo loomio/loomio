@@ -14,7 +14,7 @@ class CleanupLockTest < ActiveSupport::TestCase
     writer = Thread.new do
       connection.exec("SET lock_timeout = '3s'")
       connection.exec("BEGIN")
-      connection.exec("LOCK TABLE users IN ROW EXCLUSIVE MODE")
+      connection.exec_params("SELECT id FROM users WHERE id = $1 FOR UPDATE", [ user.id ])
       acquired << true
       release.pop
     rescue => error

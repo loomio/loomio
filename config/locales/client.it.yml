@@ -103,6 +103,24 @@ it:
     this_is_a_template_for_new_threads: Questo è un modello per nuove discussioni
     share_a_custom_configuration: Condividi una configurazione personalizzata con altri nel tuo gruppo
     invalid_template_file: Questo non è un file modello Loomio valido
+    choose_demo_title: Scegli un gruppo di esempio
+    choose_demo_subtitle: Scegli la demo più adatta alla tua organizzazione. Sarai amministratore del gruppo nella tua copia privata.
+    try_interactive_copy: Prova una copia interattiva
+    start_your_own_group: Crea il tuo gruppo
+    start_a_free_trial: Inizia una prova gratuita
+    public_demo_title: Gruppo Loomio di esempio
+    public_demo_description: Esplora questo gruppo di esempio per vedere come funziona Loomio. Vuoi provarlo con il tuo gruppo?
+    private_demo_title: Gruppo di esempio privato
+    private_demo_description: Sei amministratore di questo gruppo di esempio, quindi prova pure impostazioni, modelli e sondaggi. Usa il tuo gruppo per invitare persone e inviare notifiche email.
+    demo_markets:
+      boards_title: Consigli e comitati
+      boards_subtitle: Decidi tra una riunione e l'altra e mantieni uno storico affidabile per il prossimo consiglio.
+      member_orgs_title: Organizzazioni di membri
+      member_orgs_subtitle: Associazioni, club, sindacati e movimenti in cui ogni membro ha voce in capitolo.
+      cooperatives_title: Team autogestiti e cooperative
+      cooperatives_subtitle: Team che decidono per consultazione, consenso o voto, senza aspettare un capo.
+      housing_title: Comunità abitative
+      housing_subtitle: Cohousing, ecovillaggi, cooperative edilizie e associazioni di proprietari.
   doctypes:
     youtube_video: YouTube Video
     image: Immagine
@@ -429,6 +447,8 @@ it:
     signed_in_account_tip: Potresti aver effettuato l'accesso con l'account sbagliato. Esci, quindi accedi con un altro indirizzo email.
     page_not_found: Oggetto non trovato. Potrebbe essere stato rimosso o cancellato.
     internal_server_error: 'Spiacenti, ma qualcosa è andato storto. Riprova più tardi '
+    signed_in_account_tip_with_email: Hai effettuato l'accesso come %{email}. Potresti aver effettuato l'accesso con l'account sbagliato. Esci, quindi accedi con un altro indirizzo email.
+    invited_account_mismatch: Questo invito è stato inviato a %{invited_email}, ma hai effettuato l'accesso come %{current_email}. Esci e accedi come %{invited_email} per vederlo.
   verify_email_notice:
     please_verify: Grazie della partecipazione! Cerca nella tua email un link e cliccaci per verificare il tuo voto.
   previous_polls_page:

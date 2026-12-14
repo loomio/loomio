@@ -6,9 +6,11 @@ class SubscriptionBillingOwnerTest < ActiveSupport::TestCase
     assert_equal "none", Subscription.new(plan: "free", payment_method: "manual").billing_owner
   end
 
-  test "Chargify owns a subscription with a Chargify reference or payment method" do
-    assert_equal "chargify", Subscription.new(payment_method: "chargify").billing_owner
+  test "Chargify owns a subscription with a Chargify reference unless it is an unbilled non-paid plan" do
+    assert_equal "chargify", Subscription.new(payment_method: "chargify", chargify_subscription_id: 123).billing_owner
     assert_equal "chargify", Subscription.new(payment_method: "manual", chargify_subscription_id: 123).billing_owner
+    assert_equal "none", Subscription.new(payment_method: "chargify").billing_owner
+    assert_equal "none", Subscription.new(plan: "free", payment_method: "none", chargify_subscription_id: 123).billing_owner
   end
 
   test "the native service owns a cut-over subscription that keeps its Chargify reference" do
@@ -33,22 +35,6 @@ class SubscriptionBillingOwnerTest < ActiveSupport::TestCase
     group.update!(subscription: Subscription.create!(payment_method: "loomio_subscriptions"))
 
     assert_equal "native", subgroup.reload.billing_owner
-  end
-
-  test "a native product code has no Chargify plan level" do
-    subscription = Subscription.new(plan: "connected-standard", payment_method: "loomio_subscriptions")
-
-    assert_nil subscription.level
-    assert_nil subscription.config
-  end
-
-  test "config reads this subscription's plan" do
-    skip "requires the loomio_subs engine" unless Object.const_defined?(:SubscriptionService)
-
-    Subscription.create!(plan: "trial")
-    subscription = Subscription.new(plan: "free")
-
-    assert_equal "free", subscription.config[:plan]
   end
 
   test "subgroups are allowed regardless of subscription max_subgroups" do

@@ -523,8 +523,11 @@ class RecordCache
 
 
   def add_inline_translations
-    return unless TranslationService.available?
     return if exclude_types.include?('translation')
+
+    add_public_demo_translations
+
+    return unless TranslationService.available?
     user = scope.dig(:users_by_id, current_user_id) || User.find_by(id: current_user_id)
     return unless user && user.auto_translate
 
@@ -542,6 +545,56 @@ class RecordCache
         scope[:translations_by_type_and_id] ||= {}
         scope[:translations_by_type_and_id][type] ||= {}
         scope[:translations_by_type_and_id][type][tr.translatable_id] = tr
+      end
+    end
+  end
+
+  # Serve pre-cached source translations strictly for public demo showcase
+  # groups (demo_group_public: true) when the request locale is non-English.
+  # Never triggers live translation API calls and never affects non-demo groups.
+  def add_public_demo_translations
+    public_demo_groups = scope.fetch(:groups_by_id, {}).values.select do |group|
+      group.info.is_a?(Hash) && group.info['demo_group_public'] == true && group.info['source_record_ids'].is_a?(Hash)
+    end
+    return if public_demo_groups.empty?
+
+    locale = TranslationService.locale_for_google(I18n.locale)
+    return if locale.blank? || locale == 'en'
+
+    source_maps = public_demo_groups.map { |group| group.info['source_record_ids'] }
+
+    {
+      'Group' => scope.fetch(:groups_by_id, {}).keys,
+      'Discussion' => scope.fetch(:discussions_by_id, {}).keys,
+      'Poll' => scope.fetch(:polls_by_id, {}).keys,
+      'PollOption' => scope.fetch(:poll_options_by_id, {}).keys,
+      'Comment' => scope.fetch(:comments_by_id, {}).keys,
+      'Stance' => scope.fetch(:stances_by_id, {}).keys,
+      'Outcome' => scope.fetch(:outcomes_by_id, {}).keys
+    }.each_pair do |type, ids|
+      next if ids.empty?
+
+      source_to_clones = {}
+      ids.each do |clone_id|
+        key = "#{type}-#{clone_id}"
+        source_id = source_maps.lazy.map { |map| map[key] }.find(&:present?)
+        next unless source_id
+
+        (source_to_clones[source_id.to_i] ||= []) << clone_id
+      end
+      next if source_to_clones.empty?
+
+      Translation.where(language: locale,
+                        translatable_type: type,
+                        translatable_id: source_to_clones.keys).each do |source_tr|
+        source_to_clones.fetch(source_tr.translatable_id, []).each do |clone_id|
+          tr = source_tr.dup
+          tr.id = source_tr.id
+          tr.translatable_id = clone_id
+          scope[:translations_by_type_and_id] ||= {}
+          scope[:translations_by_type_and_id][type] ||= {}
+          scope[:translations_by_type_and_id][type][clone_id] = tr
+        end
       end
     end
   end

@@ -95,6 +95,24 @@ da:
     this_is_a_template_for_new_threads: Dette er en skabelon til nye tråde
     share_a_custom_configuration: Del en brugerdefineret konfiguration med andre i din gruppe
     invalid_template_file: Dette er ikke en gyldig Loomio-skabelonfil
+    choose_demo_title: Vælg en eksempelgruppe
+    choose_demo_subtitle: Vælg den demo, der passer bedst til din organisation. Du bliver gruppeadmin i din egen private kopi.
+    try_interactive_copy: Prøv en interaktiv kopi
+    start_your_own_group: Start din egen gruppe
+    start_a_free_trial: Start en gratis prøveperiode
+    public_demo_title: Loomio-eksempelgruppe
+    public_demo_description: Udforsk denne eksempelgruppe for at se, hvordan Loomio fungerer. Klar til at prøve det med din egen gruppe?
+    private_demo_title: Privat eksempelgruppe
+    private_demo_description: Du er gruppeadmin i denne eksempelgruppe, så prøv gerne indstillinger, skabeloner og afstemninger. Brug din egen gruppe til at invitere folk og sende e-mailnotifikationer.
+    demo_markets:
+      boards_title: Bestyrelser og udvalg
+      boards_subtitle: Træf beslutninger mellem møder og gem en historik, næste bestyrelse kan stole på.
+      member_orgs_title: Medlemsorganisationer
+      member_orgs_subtitle: Foreninger, klubber, fagforeninger og bevægelser, hvor hvert medlem har indflydelse.
+      cooperatives_title: Selvstyrende teams og kooperativer
+      cooperatives_subtitle: Teams, der beslutter gennem rådgivning, samtykke eller afstemning uden at vente på en chef.
+      housing_title: Bofællesskaber
+      housing_subtitle: Bofællesskaber, økosamfund, andelsboligforeninger og grundejerforeninger.
   doctypes:
     youtube_video: YouTube-video
     image: Billede
@@ -419,6 +437,8 @@ da:
     signed_in_account_tip: Du er muligvis logget ind på den forkerte konto. Log ud, og log derefter ind med en anden e-mailadresse.
     page_not_found: Vi kunne ikke finde det du bad om. Måske er det blevet slettet eller flyttet,
     internal_server_error: Noget gik desværre galt. Prøv igen.
+    signed_in_account_tip_with_email: Du er logget ind som %{email}. Du er muligvis logget ind på den forkerte konto. Log ud, og log derefter ind med en anden e-mailadresse.
+    invited_account_mismatch: Denne invitation blev sendt til %{invited_email}, men du er logget ind som %{current_email}. Log ud, og log ind som %{invited_email} for at se dette.
   verify_email_notice:
     please_verify: Tak for din deltagelse! Tjek venligst din e-mail for et link til at bekræfte din stemme.
   previous_polls_page:

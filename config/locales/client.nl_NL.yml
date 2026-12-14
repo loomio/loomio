@@ -95,6 +95,24 @@ nl_NL:
     this_is_a_template_for_new_threads: Dit is een sjabloon voor nieuwe threads
     share_a_custom_configuration: Deel een aangepaste configuratie met anderen in uw groep
     invalid_template_file: Dit is geen geldig Loomio-sjabloonbestand
+    choose_demo_title: Kies een voorbeeldgroep
+    choose_demo_subtitle: Kies de demo die het best bij je organisatie past. Je bent groepsadmin in je eigen privékopie.
+    try_interactive_copy: Probeer een interactieve kopie
+    start_your_own_group: Start je eigen groep
+    start_a_free_trial: Start een gratis proefperiode
+    public_demo_title: Loomio-voorbeeldgroep
+    public_demo_description: Verken deze voorbeeldgroep om te zien hoe Loomio werkt. Klaar om het met je eigen groep te proberen?
+    private_demo_title: Besloten voorbeeldgroep
+    private_demo_description: Je bent groepsadmin in deze voorbeeldgroep, dus probeer gerust instellingen, sjablonen en peilingen uit. Gebruik je eigen groep om mensen uit te nodigen en e-mailmeldingen te sturen.
+    demo_markets:
+      boards_title: Besturen & commissies
+      boards_subtitle: Neem besluiten tussen vergaderingen door en houd een verslag bij waarop het volgende bestuur kan vertrouwen.
+      member_orgs_title: Ledenorganisaties
+      member_orgs_subtitle: Verenigingen, clubs, vakbonden en bewegingen waar elk lid inspraak heeft.
+      cooperatives_title: Zelfsturende teams & coöperaties
+      cooperatives_subtitle: Teams die besluiten via advies, consent of stemmen, zonder op een baas te wachten.
+      housing_title: Woongemeenschappen
+      housing_subtitle: Centraal wonen, ecodorpen, wooncoöperaties en verenigingen van eigenaren.
   doctypes:
     youtube_video: YouTube Video
     image: Afbeelding
@@ -421,6 +439,8 @@ nl_NL:
     signed_in_account_tip: Je bent mogelijk aangemeld bij het verkeerde account. Meld je af en meld je daarna aan met een ander e-mailadres.
     page_not_found: Dat konden we niet vinden.  Wellicht is het verwijderd of verplaatst.
     internal_server_error: Helaas, er ging iets fout. Probeer het opnieuw.
+    signed_in_account_tip_with_email: Je bent aangemeld als %{email}. Je bent mogelijk aangemeld bij het verkeerde account. Meld je af en meld je daarna aan met een ander e-mailadres.
+    invited_account_mismatch: Deze uitnodiging is verstuurd naar %{invited_email}, maar je bent aangemeld als %{current_email}. Meld je af en meld je aan als %{invited_email} om dit te bekijken.
   verify_email_notice:
     please_verify: Bedankt voor de medewerking! Gelieve je e-mail te controleren op een toegekomen link ter bevestiging van je stemming.
   previous_polls_page:

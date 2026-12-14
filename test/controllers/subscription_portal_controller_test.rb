@@ -4,8 +4,10 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
   setup do
     @controller = SubscriptionPortalController.new
     @routes = Rails.application.routes
+    @subscriptions_previous = ENV["LOOMIO_SUBSCRIPTIONS"]
     @url_previous = ENV["LOOMIO_SUBSCRIPTIONS_URL"]
     @token_previous = ENV["LOOMIO_SUBSCRIPTIONS_API_TOKEN"]
+    ENV["LOOMIO_SUBSCRIPTIONS"] = "1"
     ENV["LOOMIO_SUBSCRIPTIONS_URL"] = "https://subscriptions.example"
     ENV["LOOMIO_SUBSCRIPTIONS_API_TOKEN"] = "client.token"
 
@@ -20,8 +22,16 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
   end
 
   teardown do
+    restore_env("LOOMIO_SUBSCRIPTIONS", @subscriptions_previous)
     restore_env("LOOMIO_SUBSCRIPTIONS_URL", @url_previous)
     restore_env("LOOMIO_SUBSCRIPTIONS_API_TOKEN", @token_previous)
+  end
+
+  test "returns 404 when LOOMIO_SUBSCRIPTIONS is not enabled" do
+    ENV.delete("LOOMIO_SUBSCRIPTIONS")
+
+    get :show, params: { group_id: @group.id }
+    assert_response :not_found
   end
 
   test "redirects an organization coordinator to the subscription service" do
@@ -39,15 +49,6 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     get :manage, params: { group_id: @group.id, format: :json }
 
     assert_redirected_to "https://subscriptions.example/session/grant"
-  end
-
-  test "manages a Chargify subscription through the existing upgrade flow" do
-    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "chargify", chargify_subscription_id: 123))
-
-    get :manage, params: { group_id: @group.id }
-
-    assert_redirected_to "/upgrade/#{@group.id}"
-    assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
   end
 
   test "shows custom-managed subscription status page without self-service switch for manual/barter/paypal plans" do
@@ -150,16 +151,6 @@ class SubscriptionPortalControllerTest < ActionController::TestCase
     assert_requested(:post, "https://subscriptions.example/api/v1/sessions") do |request|
       JSON.parse(request.body).dig("session", "billing_owner") == "native"
     end
-  end
-
-  test "keeps a Chargify-billed group on its existing upgrade flow" do
-    @group.update!(subscription: Subscription.create!(owner: @user, payment_method: "manual",
-      chargify_subscription_id: 123))
-
-    get :show, params: { group_id: @group.id }
-
-    assert_redirected_to "/upgrade/#{@group.id}"
-    assert_not_requested :post, "https://subscriptions.example/api/v1/sessions"
   end
 
   test "manages a cut-over subscription natively" do

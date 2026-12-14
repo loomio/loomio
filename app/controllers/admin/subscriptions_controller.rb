@@ -1,7 +1,8 @@
 # frozen_string_literal: true
 
 class Admin::SubscriptionsController < Admin::BaseController
-  before_action :load_subscription, only: %i[show edit update refresh]
+  before_action :require_subscriptions_enabled!
+  before_action :load_subscription, only: %i[show edit update]
 
   def index
     subscriptions, pagination = paginate(filtered_subscriptions)
@@ -18,27 +19,17 @@ class Admin::SubscriptionsController < Admin::BaseController
 
   def update
     if @subscription.update(subscription_params)
-      if params[:refresh_from_chargify].present? && !@subscription.billing_owner_native?
-        refresh_from_chargify
-        redirect_to admin_subscription_path(@subscription), notice: "Subscription updated and refreshed from Chargify"
-      else
-        redirect_to admin_subscription_path(@subscription), notice: "Subscription updated"
-      end
+      redirect_to admin_subscription_path(@subscription), notice: "Subscription updated"
     else
       render Views::Admin::Subscriptions::Edit.new(subscription: @subscription), status: :unprocessable_entity
     end
   end
 
-  def refresh
-    if @subscription.billing_owner_native?
-      return redirect_to admin_subscription_path(@subscription), alert: "Loomio Subscriptions manages this subscription"
-    end
-
-    refresh_from_chargify
-    redirect_to admin_subscription_path(@subscription), notice: "Subscription refreshed"
-  end
-
   private
+
+  def require_subscriptions_enabled!
+    head :not_found unless AppConfig.subscriptions_enabled?
+  end
 
   def load_subscription
     @subscription = Subscription.find(params[:id])
@@ -47,7 +38,14 @@ class Admin::SubscriptionsController < Admin::BaseController
   def filtered_subscriptions
     relation = Subscription.includes(:groups).order(created_at: :desc)
     filters = filter_params
-    relation = relation.where(chargify_subscription_id: filters[:chargify_id]) if filters[:chargify_id].present?
+    if filters[:chargify_id].present?
+      query = filters[:chargify_id].to_s.strip
+      relation = if query.match?(/\A\d+\z/)
+        relation.where(chargify_subscription_id: query.to_i)
+      else
+        relation.where(billing_service_subscription_id: query)
+      end
+    end
     relation = relation.where(plan: filters[:plan]) if filters[:plan].present?
     relation = relation.where(state: filters[:state]) if filters[:state].present?
     relation = relation.where(payment_method: filters[:payment_method]) if filters[:payment_method].present?
@@ -70,16 +68,5 @@ class Admin::SubscriptionsController < Admin::BaseController
     )
     # Native plans are product codes owned by the subscription service.
     @subscription.billing_owner_native? ? permitted.except(:plan) : permitted
-  end
-
-  def subscription_service
-    SubscriptionService
-  end
-
-  def refresh_from_chargify
-    subscription_service.update(
-      subscription: @subscription,
-      params: subscription_service.chargify_get(@subscription.chargify_subscription_id)
-    )
   end
 end

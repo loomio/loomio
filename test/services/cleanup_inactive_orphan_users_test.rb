@@ -90,10 +90,10 @@ class CleanupInactiveOrphanUsersTest < ActiveSupport::TestCase
     ENV["LOOMIO_DELETE_ORPHAN_USERS_AFTER_X_DAYS"] = previous
   end
 
-  test "limits each daily cleanup run" do
+  test "limits each batch query to the batch size" do
     relation = Minitest::Mock.new
     relation.expect(:order, relation, [ :id ])
-    relation.expect(:limit, relation, [ PurgeService::INACTIVE_ORPHAN_USER_LIMIT ])
+    relation.expect(:limit, relation, [ PurgeService::INACTIVE_ORPHAN_USER_BATCH_SIZE ])
     relation.expect(:pluck, [ 1, 2 ], [ :id ])
 
     PurgeService.stub(:inactive_orphan_users, relation) do
@@ -101,6 +101,16 @@ class CleanupInactiveOrphanUsersTest < ActiveSupport::TestCase
     end
 
     relation.verify
+  end
+
+  test "processes eligible users in chunks up to the daily limit" do
+    User.create!(name: "Old Orphan Two", email: "old-orphan-two@example.com", created_at: 120.days.ago, last_seen_at: 120.days.ago)
+    User.create!(name: "Old Orphan Three", email: "old-orphan-three@example.com", created_at: 120.days.ago, last_seen_at: 120.days.ago)
+
+    assert_operator PurgeService.inactive_orphan_users.count, :>=, 3
+    assert_difference "User.count", -2 do
+      PurgeService.destroy_inactive_orphan_users(limit: 2, batch_size: 1)
+    end
   end
 
   test "uses account age for former invitees who never signed in" do
@@ -237,11 +247,7 @@ class CleanupInactiveOrphanUsersTest < ActiveSupport::TestCase
 
     assert_includes PurgeService.inactive_orphan_user_ids, user.id
 
-    # Lock contention is covered separately; this test verifies that deleting an
-    # eligible account revokes each transient access record.
-    with_cleanup_transaction do
-      PurgeService.destroy_inactive_orphan_users
-    end
+    PurgeService.destroy_inactive_orphan_users
 
     assert_not User.exists?(user.id)
     assert_not Session.exists?(session.id)
@@ -270,9 +276,7 @@ class CleanupInactiveOrphanUsersTest < ActiveSupport::TestCase
       scope.expect(:first, user)
       PurgeService.stub(:inactive_orphan_user_ids, [ user.id ]) do
         PurgeService.stub(:inactive_orphan_users, scope) do
-          with_cleanup_transaction do
-            assert_raises(RuntimeError) { PurgeService.destroy_inactive_orphan_users }
-          end
+          assert_raises(RuntimeError) { PurgeService.destroy_inactive_orphan_users }
         end
       end
       scope.verify
@@ -281,12 +285,4 @@ class CleanupInactiveOrphanUsersTest < ActiveSupport::TestCase
     assert PaperTrail::Version.exists?(version.id)
   end
 
-  private
-
-  def with_cleanup_transaction(&test_block)
-    transaction = ->(_tables, &cleanup_block) do
-      ActiveRecord::Base.transaction(requires_new: true, &cleanup_block)
-    end
-    PurgeService.stub(:with_write_lock, transaction, &test_block)
-  end
 end

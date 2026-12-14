@@ -66,6 +66,10 @@ export default class GroupModel extends BaseModel {
 
   author() { return this.creator(); }
 
+  isDemo() {
+    return this.parentOrSelf().subscription?.plan === 'demo';
+  }
+
   isBlank() {
     return (this.description === '') || (this.description === null) || (this.description === '<p></p>');
   }

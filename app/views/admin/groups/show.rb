@@ -9,7 +9,7 @@ class Views::Admin::Groups::Show < Views::Admin::Layout
   def view_template
     page_header(@group.full_name, action_label: "Edit group", action_path: edit_admin_group_path(@group))
     render_stats
-    render_subscription if Object.const_defined?("LoomioSubs") && @group.subscription_id
+    render_subscription if AppConfig.subscriptions_enabled? && @group.subscription_id
     render_subgroups
     render_members
     panel("Group attributes") { definition_list(@group, group_attribute_keys) }
@@ -43,8 +43,17 @@ class Views::Admin::Groups::Show < Views::Admin::Layout
     return unless subscription
 
     panel("Subscription") do
+      plan_name = subscription.info&.dig("billing_service_product_name").presence || subscription.plan
       p { link_to "Subscription ##{subscription.id}", admin_subscription_path(subscription) }
-      p { "#{subscription.plan} · #{subscription.state} · expires #{value(subscription.expires_at)}" }
+      p { "#{plan_name} · #{subscription.state} · renews #{value(subscription.renews_at&.to_date)} · expires #{value(subscription.expires_at&.to_date)}" }
+      if subscription.billing_service_subscription_id.present?
+        base = Subscriptions::Identity.service_url.chomp("/")
+        p do
+          link_to "Open in Loomio Subscriptions",
+            "#{base}/admin/subscriptions/#{subscription.billing_service_subscription_id}",
+            target: "_blank", rel: "noopener noreferrer"
+        end
+      end
     end
   end
 

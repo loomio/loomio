@@ -168,7 +168,7 @@ form.poll-common-vote-form(@submit.prevent="submit()" v-submit-on-mod-enter="sub
         template(v-slot:prepend)
           template(v-if="hasOptionIcon")
             v-avatar.poll-common-vote-form__option-icon(size="48")
-              img(aria-hidden="true" :src="'/img/' + option.icon + '.svg?v=20260721'")
+              img(aria-hidden="true" width="48" height="48" :src="'/img/' + option.icon + '.svg?v=20260721'")
           template(v-else)
             common-icon.poll-common-vote-form__selection-icon(name="mdi-radiobox-blank" v-if="singleChoice && !isSelected(option)" color="on-surface")
             common-icon.poll-common-vote-form__selection-icon(name="mdi-radiobox-marked" v-if="singleChoice && isSelected(option)" color="primary")

@@ -237,8 +237,10 @@ class DocsLocalizationTest < Minitest::Test
   end
 
   def test_codex_transport_uses_sol_61_and_reads_the_json_response
+    provider = ENV["DOCS_TRANSLATOR_PROVIDER"]
     model = ENV.delete("DOCS_TRANSLATOR_MODEL")
     effort = ENV.delete("DOCS_TRANSLATOR_EFFORT")
+    ENV["DOCS_TRANSLATOR_PROVIDER"] = "codex"
     command = nil
     stdin = nil
     fake = lambda do |*arguments, stdin_data:|
@@ -257,14 +259,17 @@ class DocsLocalizationTest < Minitest::Test
     assert_includes command, 'model_reasoning_effort="low"'
     assert_equal "Translation prompt", stdin
   ensure
+    ENV["DOCS_TRANSLATOR_PROVIDER"] = provider
     ENV["DOCS_TRANSLATOR_MODEL"] = model if model
     ENV["DOCS_TRANSLATOR_EFFORT"] = effort if effort
   end
 
   def test_codex_transport_keeps_overrides_as_arguments_and_prompt_on_stdin
+    provider = ENV["DOCS_TRANSLATOR_PROVIDER"]
     model = ENV["DOCS_TRANSLATOR_MODEL"]
     effort = ENV["DOCS_TRANSLATOR_EFFORT"]
     marker = @root.join("shell-command-ran")
+    ENV["DOCS_TRANSLATOR_PROVIDER"] = "codex"
     ENV["DOCS_TRANSLATOR_MODEL"] = "custom-model; touch #{marker}"
     ENV["DOCS_TRANSLATOR_EFFORT"] = "$(touch #{marker})`touch #{marker}`"
     prompt = "Translation prompt; touch #{marker}"
@@ -289,6 +294,7 @@ class DocsLocalizationTest < Minitest::Test
     assert_equal prompt, response.fetch("stdin")
     refute marker.exist?, "argument and stdin content must not execute shell commands"
   ensure
+    ENV["DOCS_TRANSLATOR_PROVIDER"] = provider
     ENV["DOCS_TRANSLATOR_MODEL"] = model
     ENV["DOCS_TRANSLATOR_EFFORT"] = effort
   end

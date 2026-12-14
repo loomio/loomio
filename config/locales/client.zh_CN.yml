@@ -122,6 +122,24 @@ zh_CN:
     demo_needs_user: 要开始演示，您需要注册（或登录）成为 Loomio 用户。注册是免费的，只需一分钟。
     trial_needs_user: 欢迎！请登录开始您的免费试用。
     invalid_template_file: 这不是有效的 Loomio 模板文件
+    choose_demo_title: 选择示例群组
+    choose_demo_subtitle: 选择最适合您组织的演示。您将在自己的私有副本中担任群组管理员。
+    try_interactive_copy: 试用交互式副本
+    start_your_own_group: 创建您的群组
+    start_a_free_trial: 开始免费试用
+    public_demo_title: Loomio 示例群组
+    public_demo_description: 浏览此示例群组，了解 Loomio 的运作方式。准备好在您自己的群组中试用了吗？
+    private_demo_title: 私密示例群组
+    private_demo_description: 您是此示例群组的群组管理员，可以随意体验设置、模板和投票功能。若要邀请他人并发送邮件通知，请使用您自己的群组。
+    demo_markets:
+      boards_title: 理事会与委员会
+      boards_subtitle: 在会议间隙做出决策，并留下可供下一届理事会信赖的记录。
+      member_orgs_title: 成员组织
+      member_orgs_subtitle: 协会、俱乐部、工会及社会运动，让每位成员都有发言权。
+      cooperatives_title: 自主管理团队与合作社
+      cooperatives_subtitle: 通过征询意见、同意或投票自主决策，无需等待上级拍板的团队。
+      housing_title: 居住社区
+      housing_subtitle: 共居社区、生态村、住房合作社及业主委员会。
   doctypes:
     youtube_video: Youtube 视频
     image: 图像
@@ -444,6 +462,8 @@ zh_CN:
     signed_in_account_tip: 您可能登录了错误的账户。请退出登录，然后使用其他电子邮件地址登录。
     page_not_found: 页面未找到。该页面可能已被删除或移动。
     internal_server_error: 服务器错误！请重试。
+    signed_in_account_tip_with_email: 您当前以 %{email} 登录。您可能登录了错误的账户。请退出登录，然后使用其他电子邮件地址登录。
+    invited_account_mismatch: 此邀请已发送给 %{invited_email}，但您当前以 %{current_email} 登录。请退出登录，再以 %{invited_email} 登录查看此内容。
   verify_email_notice:
     please_verify: 感谢您的参与！请查看您的电子邮件，其中包含验证投票的链接。
   previous_polls_page:

@@ -22,6 +22,17 @@ export default new class BookmarkService {
     })[0];
   }
 
+  canSaveBookmark(model) {
+    if (!Session.isSignedIn() || this.bookmarkFor(model)) { return false; }
+    const group = typeof model?.group === 'function'
+      ? model.group()
+      : (typeof model?.topic === 'function' ? model.topic()?.group?.() : null);
+    if (group && !group.isNullGroup && typeof group.membersInclude === 'function') {
+      return group.membersInclude(Session.user());
+    }
+    return true;
+  }
+
   // Returns the save/remove bookmark menu actions for a bookmarkable model.
   // Only one is performable at a time, depending on whether a bookmark exists.
   actions(model) {
@@ -35,7 +46,7 @@ export default new class BookmarkService {
         icon: 'mdi-bookmark-outline',
         name: 'action_dock.save_bookmark',
         menu: true,
-        canPerform() { return Session.isSignedIn() && !service.bookmarkFor(model); },
+        canPerform() { return service.canSaveBookmark(model); },
         perform() {
           return Records.bookmarks.build({
             userId: Session.userId,

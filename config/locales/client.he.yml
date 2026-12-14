@@ -95,6 +95,24 @@ he:
     this_is_a_template_for_new_threads: זוהי תבנית לשרשורים חדשים
     share_a_custom_configuration: שתף תצורה מותאמת אישית עם אחרים בקבוצה שלך
     invalid_template_file: קובץ תבנית Loomio אינו חוקי
+    choose_demo_title: בחירת קבוצה לדוגמה
+    choose_demo_subtitle: יש לבחור את ההדגמה המתאימה ביותר לארגון. בעותק הפרטי יהיו הרשאות מנהל קבוצה.
+    try_interactive_copy: ניסיון בעותק אינטראקטיבי
+    start_your_own_group: פתיחת קבוצה חדשה
+    start_a_free_trial: התחלת ניסיון חינם
+    public_demo_title: קבוצת Loomio לדוגמה
+    public_demo_description: ניתן לעיין בקבוצה לדוגמה זו כדי לראות איך Loomio עובדת. לנסות את Loomio עם הקבוצה שלכם?
+    private_demo_title: קבוצה פרטית לדוגמה
+    private_demo_description: בקבוצה לדוגמה זו יש הרשאות מנהל קבוצה, כך שניתן לנסות הגדרות, תבניות וסקרים. כדי להזמין אנשים ולשלוח התראות בדוא״ל, יש להשתמש בקבוצה שלכם.
+    demo_markets:
+      boards_title: דירקטוריונים וועדות
+      boards_subtitle: קבלת החלטות בין ישיבות ושמירת תיעוד שהדירקטוריון הבא יוכל לסמוך עליו.
+      member_orgs_title: ארגוני חברים
+      member_orgs_subtitle: עמותות, מועדונים, איגודים ותנועות שבהם לכל חבר יש קול.
+      cooperatives_title: צוותים בניהול עצמי וקואופרטיבים
+      cooperatives_subtitle: צוותים שמחליטים באמצעות התייעצות, הסכמה או הצבעה, בלי לחכות לבוס.
+      housing_title: קהילות דיור
+      housing_subtitle: דיור שיתופי, כפרים אקולוגיים, קואופרטיבים לדיור וועדי בתים.
   doctypes:
     youtube_video: סרטון יוטיוב
     image: תמונה
@@ -419,6 +437,8 @@ he:
     signed_in_account_tip: ייתכן שנכנסת לחשבון הלא נכון. יש לצאת מהחשבון ולהיכנס שוב עם כתובת אימייל אחרת.
     page_not_found: אנחנו לא יכולים למצוא את זה. יתכן והוא נמחק או הוזז.
     internal_server_error: מצטערים,  היתה כאן שגיאה. אנא נסו שוב.
+    signed_in_account_tip_with_email: החשבון המחובר כעת הוא %{email}. ייתכן שנכנסת לחשבון הלא נכון. יש לצאת מהחשבון ולהיכנס שוב עם כתובת אימייל אחרת.
+    invited_account_mismatch: הזמנה זו נשלחה אל %{invited_email}, אך החשבון המחובר כעת הוא %{current_email}. יש לצאת מהחשבון ולהיכנס עם %{invited_email} כדי לצפות בזה.
   verify_email_notice:
     please_verify: תודה על השתתפותכם! אנא בדקו את המייל שלכם כדי לוודא את הצבעתכם.
   previous_polls_page:

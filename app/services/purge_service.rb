@@ -1,6 +1,7 @@
 # Permanent destruction of discarded groups, subgroups, threads, and inactive orphan accounts.
 module PurgeService
-  INACTIVE_ORPHAN_USER_LIMIT = 1_000
+  INACTIVE_ORPHAN_USER_BATCH_SIZE = 2_000
+  INACTIVE_ORPHAN_USER_LIMIT = 30_000
   INACTIVE_ORPHAN_USER_RETENTION = 90.days
   DISCARDED_GROUP_DESTRUCTION_LIMIT = 500
 
@@ -33,49 +34,58 @@ module PurgeService
     users: %i[deactivator_id]
   }.freeze
 
-  # Legacy associations lack foreign keys, so row locks alone cannot exclude
-  # new references during destructive eligibility checks. Keep these sections
-  # short: skip locks held by existing writers, and release promptly so new
-  # writers can proceed. These locks are for maintenance, not request paths.
-  def self.with_write_lock(tables)
-    ActiveRecord::Base.transaction(requires_new: true) do
-      names = tables.map(&:to_s).uniq.sort.map { |table| ActiveRecord::Base.connection.quote_table_name(table) }
-      begin
-        ActiveRecord::Base.connection.execute("LOCK TABLE #{names.join(', ')} IN SHARE ROW EXCLUSIVE MODE NOWAIT")
-      rescue ActiveRecord::LockWaitTimeout => error
-        Rails.logger.info("Purge lock deferred: #{error.message}")
-        raise ActiveRecord::Rollback
-      end
-      yield
-    end
-  end
-
   # Destroy accounts outside the retention period only when they have no
   # durable association with the application. Administrators are always kept;
   # their removal requires an explicit administrative action.
-  def self.destroy_inactive_orphan_users(inactive_before: INACTIVE_ORPHAN_USER_RETENTION.ago)
-    user_ids = inactive_orphan_user_ids(inactive_before: inactive_before)
-
-    return if user_ids.empty?
-
+  def self.destroy_inactive_orphan_users(
+    inactive_before: INACTIVE_ORPHAN_USER_RETENTION.ago,
+    limit: INACTIVE_ORPHAN_USER_LIMIT,
+    batch_size: INACTIVE_ORPHAN_USER_BATCH_SIZE
+  )
     count = 0
-    user_ids.each do |id|
-      with_write_lock(USER_REFERENCES.keys + %i[users sessions login_tokens push_subscriptions notification_deliveries notifications active_storage_attachments versions pg_search_documents]) do
-        user = inactive_orphan_users(inactive_before: inactive_before).where(id: id).first
-        next unless user
+    processed = 0
+    after_id = nil
 
-        PaperTrail::Version.where(item_type: "User", item_id: user.id).delete_all
-        PgSearch::Document.where(author_id: user.id).delete_all
-        PaperTrail.request(enabled: false) { user.destroy! }
-        count += 1
+    while processed < limit
+      remaining = [ batch_size, limit - processed ].min
+      user_ids = if after_id
+        inactive_orphan_user_ids(inactive_before: inactive_before, limit: remaining, after_id: after_id)
+      else
+        inactive_orphan_user_ids(inactive_before: inactive_before, limit: remaining)
       end
+      break if user_ids.empty?
+
+      user_ids.each do |id|
+        ActiveRecord::Base.transaction(requires_new: true) do
+          locked = User.where(id: id).lock("FOR UPDATE SKIP LOCKED").pick(:id)
+          next unless locked
+
+          user = inactive_orphan_users(inactive_before: inactive_before).where(id: id).first
+          next unless user
+
+          PaperTrail::Version.where(item_type: "User", item_id: user.id).delete_all
+          PgSearch::Document.where(author_id: user.id).delete_all
+          PaperTrail.request(enabled: false) { user.destroy! }
+          count += 1
+        end
+      end
+
+      processed += user_ids.length
+      break if user_ids.length < remaining
+      after_id = user_ids.last
     end
 
     puts "Destroyed #{count} inactive orphan users" if count.positive? && !Rails.env.test?
   end
 
-  def self.inactive_orphan_user_ids(inactive_before: INACTIVE_ORPHAN_USER_RETENTION.ago, limit: INACTIVE_ORPHAN_USER_LIMIT)
-    inactive_orphan_users(inactive_before: inactive_before).order(:id).limit(limit).pluck(:id)
+  def self.inactive_orphan_user_ids(
+    inactive_before: INACTIVE_ORPHAN_USER_RETENTION.ago,
+    limit: INACTIVE_ORPHAN_USER_BATCH_SIZE,
+    after_id: nil
+  )
+    scope = inactive_orphan_users(inactive_before: inactive_before)
+    scope = scope.where("users.id > ?", after_id) if after_id
+    scope.order(:id).limit(limit).pluck(:id)
   end
 
   def self.inactive_orphan_users(inactive_before: INACTIVE_ORPHAN_USER_RETENTION.ago)
@@ -216,6 +226,97 @@ module PurgeService
     LegacyAnonymousVoteReason.where(anonymous_ballot_id: ballot_ids).delete_all
     ballots.delete_all
   end
+
+  # Deep reply chains (e.g. 2,800+ nested comments) overflow Ruby's call stack
+  # when destroyed recursively through Comment#child_comments. Clear timeline
+  # items first so individual comment destructions do not rebuild topic
+  # sequences, then destroy comments iteratively from deepest leaves upward.
+  def self.destroy_comments_for_topics!(topic_ids)
+    return if topic_ids.empty?
+
+    ordered_ids, cyclic_ids = bottom_up_comment_ids_for_topics(topic_ids)
+
+    topic_item_ids = TopicItem.where(topic_id: topic_ids).select(:id)
+    Notification.where(subject_type: "TopicItem", subject_id: topic_item_ids).find_each(&:destroy!)
+    TopicItem.where(topic_id: topic_ids).delete_all
+
+    return if ordered_ids.empty?
+
+    if cyclic_ids.any?
+      Comment.where(id: cyclic_ids, parent_type: "Comment", parent_id: cyclic_ids)
+             .update_all(parent_type: nil, parent_id: nil)
+    end
+
+    ordered_ids.each_slice(200) do |batch|
+      comments_by_id = Comment.where(id: batch).index_by(&:id)
+      batch.each do |comment_id|
+        comment = comments_by_id[comment_id]
+        next unless comment
+
+        PaperTrail.request(enabled: false) { comment.destroy! }
+      end
+    end
+  end
+
+  def self.bottom_up_comment_ids_for_topics(topic_ids)
+    ids = Array(topic_ids).map(&:to_i).uniq
+    return [ [], [] ] if ids.empty?
+
+    sql = ActiveRecord::Base.sanitize_sql_array([ <<~SQL.squish, { topic_ids: ids } ])
+      WITH RECURSIVE seed_comments AS (
+        SELECT c.id
+        FROM comments c
+        JOIN discussions d ON c.parent_type = 'Discussion' AND c.parent_id = d.id
+        WHERE d.topic_id IN (:topic_ids)
+        UNION
+        SELECT c.id
+        FROM comments c
+        JOIN polls p ON c.parent_type = 'Poll' AND c.parent_id = p.id
+        WHERE p.topic_id IN (:topic_ids)
+        UNION
+        SELECT c.id
+        FROM comments c
+        JOIN stances s ON c.parent_type = 'Stance' AND c.parent_id = s.id
+        JOIN polls p ON s.poll_id = p.id
+        WHERE p.topic_id IN (:topic_ids)
+        UNION
+        SELECT c.id
+        FROM comments c
+        JOIN outcomes o ON c.parent_type = 'Outcome' AND c.parent_id = o.id
+        JOIN polls p ON o.poll_id = p.id
+        WHERE p.topic_id IN (:topic_ids)
+        UNION
+        SELECT ti.itemable_id AS id
+        FROM topic_items ti
+        WHERE ti.topic_id IN (:topic_ids) AND ti.itemable_type = 'Comment' AND ti.itemable_id IS NOT NULL
+      ),
+      tree AS (
+        SELECT c.id, 1 AS depth, ARRAY[c.id] AS path
+        FROM comments c
+        JOIN seed_comments s ON s.id = c.id
+        WHERE c.parent_type IS DISTINCT FROM 'Comment'
+           OR NOT EXISTS (SELECT 1 FROM seed_comments p WHERE p.id = c.parent_id)
+        UNION ALL
+        SELECT child.id, tree.depth + 1, tree.path || child.id
+        FROM comments child
+        JOIN tree ON child.parent_type = 'Comment' AND child.parent_id = tree.id
+        WHERE NOT child.id = ANY(tree.path)
+      ),
+      ranked AS (
+        SELECT id, MAX(depth) AS max_depth FROM tree GROUP BY id
+        UNION ALL
+        SELECT s.id, 0 AS max_depth FROM seed_comments s
+        WHERE NOT EXISTS (SELECT 1 FROM tree WHERE tree.id = s.id)
+      )
+      SELECT id, max_depth FROM ranked ORDER BY max_depth DESC, id DESC
+    SQL
+
+    rows = ActiveRecord::Base.connection.select_rows(sql)
+    ordered_ids = rows.map { |id, _| id.to_i }
+    cyclic_ids = rows.select { |_, depth| depth.to_i == 0 }.map { |id, _| id.to_i }
+    [ ordered_ids, cyclic_ids ]
+  end
+  private_class_method :bottom_up_comment_ids_for_topics
 
   def self.delete_destroyed_versions!(record_ids)
     record_ids.each do |model, ids|

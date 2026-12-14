@@ -16,10 +16,12 @@ class OutcomeSerializer < ApplicationSerializer
              :poll_option_id,
              :group_id,
              :author_id,
-             :versions_count
+             :versions_count,
+             :translation_id
 
   has_one :author, serializer: AuthorSerializer, root: :users
   has_one :poll, serializer: PollSerializer, root: :polls
+  has_one :translation, serializer: TranslationSerializer, root: :translations
   has_many :reactions, serializer: ReactionSerializer, root: :reactions
 
   def group_id

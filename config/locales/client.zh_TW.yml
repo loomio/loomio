@@ -96,6 +96,24 @@ zh_TW:
     this_is_a_template_for_new_threads: 這是新討論串的範本
     share_a_custom_configuration: 與群組中的其他人共用自訂配置
     invalid_template_file: 這不是有效的 Loomio 模板文件
+    choose_demo_title: 選擇範例群組
+    choose_demo_subtitle: 挑選最符合您組織的範例。您將成為專屬私人副本的群組管理員。
+    try_interactive_copy: 試用互動副本
+    start_your_own_group: 建立自己的群組
+    start_a_free_trial: 開始免費試用
+    public_demo_title: Loomio 範例群組
+    public_demo_description: 探索這個範例群組，了解 Loomio 的運作方式。準備好用您自己的群組試試看了嗎？
+    private_demo_title: 私人範例群組
+    private_demo_description: 您是這個範例群組的群組管理員，歡迎試用設定、範本和投票。請使用您自己的群組來邀請他人並發送電子郵件通知。
+    demo_markets:
+      boards_title: 董事會與委員會
+      boards_subtitle: 在會議之間做出決策，並保留下屆董事會可信賴的紀錄。
+      member_orgs_title: 成員組織
+      member_orgs_subtitle: 讓每位成員都有發言權的協會、社團、工會與社會運動。
+      cooperatives_title: 自主管理團隊與合作社
+      cooperatives_subtitle: 無需等待主管，透過徵詢意見、同意或投票來做決策的團隊。
+      housing_title: 住宅社區
+      housing_subtitle: 共居社區、生態村、住宅合作社與社區管委會。
   doctypes:
     youtube_video: YouTube 影片
     image: 圖片
@@ -422,6 +440,8 @@ zh_TW:
     signed_in_account_tip: 您可能登入了錯誤的帳戶。請登出，然後使用其他電子郵件地址登入。
     page_not_found: 我們找不到它。它可能已經被刪除或移動了。
     internal_server_error: 很抱歉，但是有些事情不太對勁。請再試一次。
+    signed_in_account_tip_with_email: 您目前以 %{email} 登入。您可能登入了錯誤的帳戶。請登出，然後使用其他電子郵件地址登入。
+    invited_account_mismatch: 此邀請已寄至 %{invited_email}，但您目前以 %{current_email} 登入。請登出並以 %{invited_email} 登入以檢視此內容。
   verify_email_notice:
     please_verify: 感謝參與！請檢查您的電子郵件來找找驗證您的投票的連結。
   previous_polls_page:

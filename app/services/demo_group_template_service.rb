@@ -11,6 +11,8 @@ class DemoGroupTemplateService
     stv_method
     stv_quota
     stv_seats
+    quorum_pct
+    hide_results
   ].freeze
 
   Result = Data.define(:group, :discussions, :polls, :notifications)
@@ -19,8 +21,8 @@ class DemoGroupTemplateService
     new(template_key: template_key, user: user).create!
   end
 
-  def self.prepare!(template_key:)
-    new(template_key: template_key, user: nil).prepare!
+  def self.prepare!(template_key:, public_showcase: false)
+    new(template_key: template_key, user: nil, public_showcase: public_showcase).prepare!
   end
 
   def self.template_digest(template_key)
@@ -34,6 +36,40 @@ class DemoGroupTemplateService
     group = result.group
     group.update!(info: group.info.merge(
       "demo_group_source" => true,
+      "demo_group_queued" => false,
+      "demo_group_digest" => template_digest(template_key)
+    ))
+    group
+  end
+
+  def self.prepare_public_showcase!(source: nil, template_key: nil)
+    if source
+      clone = RecordCloner.new(recorded_at: source.created_at).create_clone_group(source)
+      clone.update!(
+        group_privacy: "open",
+        is_visible_to_public: true,
+        discussion_privacy_options: "public_only",
+        listed_in_explore: false,
+        membership_granted_upon: source.membership_granted_upon,
+        members_can_add_members: false,
+        members_can_add_guests: false,
+        subscription: Subscription.create!(plan: "demo", owner: source.creator),
+        info: clone.info.merge(
+          "demo_group_public" => true,
+          "demo_group_queued" => false,
+          "demo_group_template" => source.info.fetch("demo_group_template"),
+          "demo_group_digest" => source.info.fetch("demo_group_digest")
+        )
+      )
+      clone.topics.update_all(private: false)
+      clone.polls.where.not(hide_results: "off").update_all(hide_results: "off")
+      return clone
+    end
+
+    result = prepare!(template_key: template_key, public_showcase: true)
+    group = result.group
+    group.update!(info: group.info.merge(
+      "demo_group_public" => true,
       "demo_group_queued" => false,
       "demo_group_digest" => template_digest(template_key)
     ))
@@ -72,9 +108,10 @@ class DemoGroupTemplateService
     notifications.each { |notification| NotificationDeliveryRouter.for(notification).route! }
   end
 
-  def initialize(template_key:, user:)
+  def initialize(template_key:, user:, public_showcase: false)
     @template_key = template_key.to_s
     @user = user
+    @public_showcase = public_showcase
   end
 
   # Provisioning intentionally creates a fresh group on every run. This preserves
@@ -120,6 +157,7 @@ class DemoGroupTemplateService
       )
       group.subscription.update!(owner: user)
       MembershipService.add_member(group: group, user: user)
+      group.add_admin!(user)
       notifications = create_notifications!(load_template.fetch("notifications"), people, discussions, polls)
 
       Result.new(group: group, discussions: discussions, polls: polls, notifications: notifications)
@@ -132,9 +170,9 @@ class DemoGroupTemplateService
     template = load_template
     people = create_people!(template.fetch("people"))
     facilitator = people.fetch(template.fetch("facilitator"))
-    group = create_group!(template, actor: recipient || facilitator, queued: recipient.nil?)
+    group = create_group!(template, actor: recipient || facilitator, queued: recipient.nil? && !public_showcase)
     add_people!(group, people, template.fetch("people"), facilitator)
-    group.membership_for(recipient).update!(admin: false) if recipient
+    group.add_admin!(recipient) if recipient
     create_tags!(group, template.fetch("tags", []))
 
     discussions = create_discussions!(template.fetch("discussions"), group, people)
@@ -146,6 +184,7 @@ class DemoGroupTemplateService
     revise_polls_and_votes!(template.fetch("polls"), polls, people)
     close_polls!(template.fetch("polls"), polls, people)
     create_comments!(comments.select { |definition| definition["deferred"] }, discussions, people, comments_by_key)
+    stagger_timestamps!(group: group, discussions: discussions.values, polls: polls.values)
     store_references!(group, people: people, discussions: discussions, polls: polls)
     notifications = if recipient
       create_notifications!(template.fetch("notifications"), people, discussions, polls)
@@ -156,7 +195,7 @@ class DemoGroupTemplateService
     Result.new(group: group, discussions: discussions, polls: polls, notifications: notifications)
   end
 
-  attr_reader :template_key, :user
+  attr_reader :template_key, :user, :public_showcase
 
   def load_template
     unless template_key.match?(TEMPLATE_KEY_PATTERN)
@@ -178,7 +217,7 @@ class DemoGroupTemplateService
         new_person.detected_locale = "en"
         new_person.experiences = { hideOnboarding: true }
       end
-      attach_person_avatar!(person, attributes.fetch("avatar"))
+      attach_person_avatar!(person, attributes["avatar"]) if attributes["avatar"].present?
       [ attributes.fetch("key"), person ]
     end
   end
@@ -211,9 +250,9 @@ class DemoGroupTemplateService
       name: template.fetch("name"),
       description: template.fetch("description"),
       description_format: "md",
-      group_privacy: template.fetch("group_privacy"),
+      group_privacy: public_showcase ? "open" : template.fetch("group_privacy"),
       membership_granted_upon: template.fetch("membership_granted_upon"),
-      discussion_privacy_options: "private_only",
+      discussion_privacy_options: public_showcase ? "public_only" : "private_only",
       members_can_add_members: false,
       members_can_add_guests: false,
       creator: actor,
@@ -221,6 +260,7 @@ class DemoGroupTemplateService
       info: {
         "demo_group_template" => template_key,
         "demo_group_queued" => queued,
+        "demo_group_public" => public_showcase,
         "demo_group_recipient_id" => user&.id
       }
     )
@@ -230,6 +270,63 @@ class DemoGroupTemplateService
 
       attach_group_asset!(created_group.cover_photo, template.fetch("cover_photo"))
       attach_group_asset!(created_group.logo, template.fetch("logo"))
+    end
+  end
+
+  def stagger_timestamps!(group:, discussions:, polls:)
+    anchor = group.created_at
+
+    discussions.each_with_index do |discussion, index|
+      topic = discussion.topic
+      items = topic.items.order(:sequence_id, :id).to_a
+      next if items.empty?
+
+      end_time = index.zero? ? anchor - 1.hour : anchor - (index * 28 + 3).hours
+      span = [ (items.size - 1) * 35.minutes, 18.hours ].min
+      start_time = end_time - span
+
+      items.each_with_index do |item, item_index|
+        timestamp = if items.size > 1
+          start_time + (span * item_index / (items.size - 1).to_f)
+        else
+          end_time
+        end
+
+        item.update_columns(created_at: timestamp, updated_at: timestamp)
+        apply_itemable_timestamp!(item, timestamp)
+      end
+
+      topic.update_columns(
+        created_at: start_time,
+        updated_at: end_time,
+        last_activity_at: end_time
+      )
+    end
+
+    discussions.each(&:reload)
+    polls.each(&:reload)
+  end
+
+  def apply_itemable_timestamp!(item, timestamp)
+    itemable = item.itemable
+    return unless itemable
+
+    case itemable
+    when Discussion
+      itemable.update_columns(created_at: timestamp, updated_at: timestamp) if item.kind == "new_discussion"
+    when Poll
+      if item.kind == "poll_created"
+        itemable.update_columns(created_at: timestamp, updated_at: timestamp, opened_at: timestamp)
+      elsif item.kind == "poll_closed_by_user" || item.kind == "poll_expired"
+        itemable.update_columns(closed_at: timestamp, updated_at: timestamp)
+      else
+        itemable.update_columns(updated_at: timestamp)
+      end
+    when Outcome
+      itemable.update_columns(created_at: timestamp, updated_at: timestamp)
+      itemable.poll&.update_columns(closed_at: timestamp, updated_at: timestamp)
+    when Comment, Stance
+      itemable.update_columns(created_at: timestamp, updated_at: timestamp)
     end
   end
 
@@ -263,21 +360,23 @@ class DemoGroupTemplateService
 
   def create_discussions!(definitions, group, people)
     definitions.to_h do |definition|
+      description, image_blobs = prepare_inline_images(definition.fetch("description"))
       discussion = DiscussionService.create(
         params: {
           group_id: group.id,
-          private: true,
+          private: !public_showcase,
           max_depth: 3,
           tags: definition.fetch("tags", []),
           polls_one_at_a_time: false,
           title: definition.fetch("title"),
-          description: definition.fetch("description"),
+          description: description,
           description_format: definition.fetch("description_format", "md")
         },
         actor: people.fetch(definition.fetch("actor"))
       )
       raise ActiveRecord::RecordInvalid, discussion unless discussion.persisted?
       attach_files!(discussion, definition.fetch("files", []))
+      attach_image_blobs!(discussion, image_blobs)
 
       [ definition.fetch("key"), discussion ]
     end
@@ -290,13 +389,16 @@ class DemoGroupTemplateService
       else
         discussions.fetch(definition.fetch("discussion"))
       end
+      body, image_blobs = prepare_inline_images(definition.fetch("body"))
       comment = Comment.new(
         parent: parent,
-        body: definition.fetch("body"),
+        body: body,
         body_format: "md"
       )
       CommentService.create(comment: comment, actor: people.fetch(definition.fetch("actor")))
       raise ActiveRecord::RecordInvalid, comment unless comment.persisted?
+      attach_files!(comment, definition.fetch("files", []))
+      attach_image_blobs!(comment, image_blobs)
       comments_by_key[definition.fetch("key")] = comment if definition["key"]
       definition.fetch("reactions", []).each do |reaction|
         Reaction.create!(
@@ -308,19 +410,46 @@ class DemoGroupTemplateService
     end
   end
 
-  def attach_files!(discussion, relative_paths)
+  def attach_files!(record, relative_paths)
+    return if relative_paths.empty?
+
     relative_paths.each do |relative_path|
       path = template_asset_path(relative_path)
       blob = ActiveStorage::Blob.create_and_upload!(io: StringIO.new(path.binread), filename: path.basename.to_s)
-      ActiveStorage::Attachment.create!(name: "files", record: discussion, blob: blob)
+      ActiveStorage::Attachment.create!(name: "files", record: record, blob: blob)
     end
-    discussion.reload.save! if relative_paths.any?
+    record.reload.save!
+  end
+
+  def prepare_inline_images(content)
+    blobs = []
+    return [ content, blobs ] unless content.to_s.include?("demo-asset:")
+
+    updated = content.to_s.gsub(/demo-asset:(config\/demo_groups\/assets\/[a-zA-Z0-9._-]+)/) do
+      relative_path = Regexp.last_match(1)
+      path = template_asset_path(relative_path)
+      blob = ActiveStorage::Blob.create_and_upload!(io: StringIO.new(path.binread), filename: path.basename.to_s)
+      blobs << blob
+      Rails.application.routes.url_helpers.rails_blob_path(blob, only_path: true)
+    end
+    [ updated, blobs ]
+  end
+
+  def attach_image_blobs!(record, blobs)
+    return if blobs.empty?
+
+    blobs.each do |blob|
+      ActiveStorage::Attachment.find_or_create_by!(name: "image_files", record: record, blob: blob)
+    end
+    record.reload
   end
 
   def create_polls!(definitions, group, people, discussions)
     definitions.to_h do |definition|
       discussion = discussions.fetch(definition.fetch("discussion"))
       actor = people.fetch(definition.fetch("actor"))
+      poll_config = definition.slice(*POLL_CONFIGURATION_KEYS).symbolize_keys
+      poll_config[:hide_results] = "off" if public_showcase && poll_config[:hide_results].present?
       poll = PollService.create(
         params: {
           group_id: group.id,
@@ -332,7 +461,7 @@ class DemoGroupTemplateService
           poll_option_names: poll_option_names(definition),
           closing_at: definition.fetch("closing_in_days").days.from_now,
           notify_on_open: false
-        }.merge(definition.slice(*POLL_CONFIGURATION_KEYS).symbolize_keys),
+        }.merge(poll_config),
         actor: actor
       )
       raise ActiveRecord::RecordInvalid, poll unless poll.persisted?
@@ -356,7 +485,7 @@ class DemoGroupTemplateService
       person = people.fetch(vote.fetch("person"))
       stance = poll.stances.uncast.find_by!(participant: person, latest: true)
       stance.choice = vote_choice(poll, vote, definition)
-      stance.reason = vote.fetch("reason")
+      stance.reason = vote["reason"].to_s
       StanceService.create(stance: stance, actor: person)
     end
   end
@@ -398,7 +527,7 @@ class DemoGroupTemplateService
         stance = poll.stances.latest.find_by!(participant: person)
         StanceService.update(
           stance: stance,
-          params: { choice: vote_choice(poll, change, definition), reason: change.fetch("reason") },
+          params: { choice: vote_choice(poll, change, definition), reason: change["reason"].to_s },
           actor: person
         )
       end

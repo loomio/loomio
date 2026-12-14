@@ -129,6 +129,24 @@ ko:
     start_free_trial: 무료 체험 시작
     demo_needs_user: 데모를 시작하려면 Loomio에 가입하거나 로그인해야 합니다. 무료이며 1분이면 됩니다.
     trial_needs_user: 환영합니다. 무료 체험을 시작하려면 로그인하세요
+    choose_demo_title: 예시 그룹 선택
+    choose_demo_subtitle: 조직에 가장 잘 맞는 데모를 선택하세요. 나만의 비공개 사본에서 그룹 관리자가 됩니다.
+    try_interactive_copy: 체험용 사본 써 보기
+    start_your_own_group: 내 그룹 시작
+    start_a_free_trial: 무료 체험 시작
+    public_demo_title: Loomio 예시 그룹
+    public_demo_description: 이 예시 그룹을 둘러보며 Loomio의 작동 방식을 살펴보세요. 직접 그룹을 만들어 써 볼 준비가 되셨나요?
+    private_demo_title: 비공개 예시 그룹
+    private_demo_description: 이 예시 그룹의 그룹 관리자이므로 설정, 템플릿, 투표를 자유롭게 체험해 보세요. 다른 사람을 초대하고 이메일 알림을 보내려면 직접 그룹을 만들어 사용하세요.
+    demo_markets:
+      boards_title: 이사회 및 위원회
+      boards_subtitle: 회의 사이에도 결정을 내리고 다음 이사회가 신뢰할 수 있는 기록을 남깁니다.
+      member_orgs_title: 회원 조직
+      member_orgs_subtitle: 모든 멤버가 의견을 낼 수 있는 협회, 동호회, 노조, 시민단체입니다.
+      cooperatives_title: 자율 경영 팀 및 협동조합
+      cooperatives_subtitle: 상사를 기다리지 않고 자문, 이의 없음, 투표로 결정하는 팀입니다.
+      housing_title: 주거 공동체
+      housing_subtitle: 공동주택, 생태마을, 주택협동조합, 입주자대표회의입니다.
   doctypes:
     youtube_video: YouTube 동영상
     image: 이미지
@@ -454,6 +472,8 @@ ko:
     signed_in_account_tip: 다른 계정으로 로그인했을 수 있습니다. 로그아웃한 뒤 다른 이메일 주소로 로그인하세요.
     page_not_found: 페이지를 찾을 수 없습니다. 삭제되었거나 이동했을 수 있습니다.
     internal_server_error: 서버 오류가 발생했습니다. 다시 시도하세요.
+    signed_in_account_tip_with_email: "%{email} 계정으로 로그인되어 있습니다. 다른 계정으로 로그인했을 수 있습니다. 로그아웃한 뒤 다른 이메일 주소로 로그인하세요."
+    invited_account_mismatch: 이 초대는 %{invited_email} 주소로 발송되었지만, 현재 %{current_email} 계정으로 로그인되어 있습니다. 이 내용을 보려면 로그아웃한 뒤 %{invited_email} 계정으로 로그인하세요.
   verify_email_notice:
     please_verify: 참여해 주셔서 감사합니다. 이메일에서 투표 인증 링크를 확인하세요.
   previous_polls_page:
