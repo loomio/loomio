@@ -83,7 +83,7 @@ const visible = computed(() => (
 ));
 
 const startOwnGroup = () => {
-  router.push('/start_group');
+  router.push('/try');
 };
 </script>
 

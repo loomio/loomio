@@ -261,7 +261,7 @@ polls:
       **Motion: ADOPTED**
 
       - Total Votes Cast: 7 (Quorum reached: 70%)
-      - Agree: 6 · Abstain: 0 · Disagree: 1 *(note: Unit 4A noted they were not present at the 2025 AGM)*
+      - Agree: 6 · Abstain: 1 · Disagree: 0
     votes:
       - {person: elena, choice: agree, reason: "Accurate record of last year's meeting."}
       - {person: david, choice: agree}
@@ -269,7 +269,7 @@ polls:
       - {person: marcus, choice: agree}
       - {person: hannah, choice: agree}
       - {person: kenji, choice: agree, reason: "All motions recorded accurately."}
-      - {person: owen, choice: disagree, reason: "I wasn't living here yet for last year's AGM so I can't confirm the minutes."}
+      - {person: owen, choice: abstain, reason: "Moved in after last year's AGM, so abstaining on the minutes."}
 
   - key: agm_accounts
     discussion: annual_general_meeting
@@ -481,11 +481,6 @@ polls:
       - {person: kenji, choice: {"Solar panels for common-area electricity": 3, "Lobby intercom upgrade (smartphone entry)": 3}, reason: "Intercom upgrade is long overdue."}
 
 poll_comments:
-  - key: agm_minutes_clarify
-    poll: agm_minutes
-    parent_vote_by: owen
-    actor: elena
-    body: "@owen_glenwood Totally fair! For future AGM minutes, **Abstain** is the right choice if you weren't present—that way you're recorded as participating without objecting to the accuracy of the minutes."
   - key: parking_amendment_reply
     poll: parking_policy_vote
     parent_vote_by: sofia
