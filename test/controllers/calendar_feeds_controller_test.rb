@@ -27,6 +27,8 @@ class CalendarFeedsControllerTest < ActionController::TestCase
   end
 
   test 'bad tokens revoked memberships inactive accounts and disabled groups cannot read the calendar' do
+    get :show, params: {token: ''}
+    assert_response :not_found
     get :show, params: {token: 'unknown'}
     assert_response :not_found
     @subscription.user.update!(deactivated_at: Time.current)

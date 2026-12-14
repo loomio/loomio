@@ -1,6 +1,7 @@
 require 'test_helper'
 
 class Api::V1::GroupExternalCalendarsTest < ActionController::TestCase
+  include ActiveJob::TestHelper
   tests Api::V1::GroupExternalCalendarsController
 
   setup do
@@ -33,25 +34,35 @@ class Api::V1::GroupExternalCalendarsTest < ActionController::TestCase
     assert_equal 1, list.length
     assert_equal @external.url, list.first['url']
 
-    ExternalCalendarSyncService.stub(:sync, true) do
+    assert_enqueued_jobs 1, only: SyncExternalCalendarsWorker do
       assert_difference 'GroupExternalCalendar.count', 1 do
         post :create, params: { group_id: @group.id, name: 'Public holidays', url: 'https://calendar.example.org/holidays.ics', color: 'teal' }
       end
-      assert_response :created
-      created_id = JSON.parse(response.body).dig('external_calendar', 'id')
-
-      post :sync, params: { group_id: @group.id, id: created_id }
-      assert_response :success
-
-      patch :update, params: { group_id: @group.id, id: created_id, name: 'National holidays', color: 'orange' }
-      assert_response :success
-      assert_equal 'National holidays', JSON.parse(response.body).dig('external_calendar', 'name')
-
-      assert_difference 'GroupExternalCalendar.count', -1 do
-        delete :destroy, params: { group_id: @group.id, id: created_id }
-      end
-      assert_response :no_content
     end
+    assert_response :created
+    created_id = JSON.parse(response.body).dig('external_calendar', 'id')
+    assert_equal true, JSON.parse(response.body)['syncing']
+
+    assert_enqueued_with(job: SyncExternalCalendarsWorker, args: [created_id]) do
+      post :sync, params: { group_id: @group.id, id: created_id }
+    end
+    assert_response :accepted
+
+    assert_no_enqueued_jobs only: SyncExternalCalendarsWorker do
+      patch :update, params: { group_id: @group.id, id: created_id, name: 'National holidays', color: 'orange' }
+    end
+    assert_response :success
+    assert_equal 'National holidays', JSON.parse(response.body).dig('external_calendar', 'name')
+
+    assert_enqueued_with(job: SyncExternalCalendarsWorker, args: [created_id]) do
+      patch :update, params: { group_id: @group.id, id: created_id, url: 'https://calendar.example.org/holidays-v2.ics' }
+    end
+    assert_response :success
+
+    assert_difference 'GroupExternalCalendar.count', -1 do
+      delete :destroy, params: { group_id: @group.id, id: created_id }
+    end
+    assert_response :no_content
   end
 
   test 'ordinary members can see calendar metadata without the secret url and cannot modify calendars' do
@@ -95,5 +106,27 @@ class Api::V1::GroupExternalCalendarsTest < ActionController::TestCase
     assert_equal 'external', ext[:kind]
     assert_equal @group.name, ext[:group_name]
     assert_equal 'Board schedule', ext[:calendar_name]
+  end
+
+  test 'discarded groups exclude external events from dashboard and disabled calendars skip background sync' do
+    range_start = Date.current.in_time_zone('UTC')
+    range_end = 14.days.from_now.in_time_zone('UTC')
+
+    @group.update!(calendar_enabled: false)
+    synced = false
+    ExternalCalendarSyncService.stub(:sync, ->(_) { synced = true }) do
+      SyncExternalCalendarsWorker.perform_now(@external.id)
+      SyncExternalCalendarsWorker.perform_now
+    end
+    assert_not synced
+
+    @group.update!(calendar_enabled: true, discarded_at: Time.current)
+    dashboard_service = GroupCalendarService.new(group: nil, user: users(:member_normal), starts_at: range_start, ends_at: range_end)
+    assert_not_includes dashboard_service.entries.map { |e| e[:name] }, 'Board sync'
+  end
+
+  test 'signed-out requests cannot probe group existence' do
+    get :index, params: { group_id: 999_999_999 }
+    assert_response :forbidden
   end
 end

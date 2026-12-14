@@ -286,6 +286,16 @@ function openExternalDialog() {
   loadExternalCalendars();
 }
 
+let externalRefreshTimer = null;
+function scheduleExternalRefresh() {
+  if (externalRefreshTimer) clearTimeout(externalRefreshTimer);
+  externalRefreshTimer = setTimeout(() => {
+    externalRefreshTimer = null;
+    loadExternalCalendars();
+    loadEntries();
+  }, 2500);
+}
+
 async function addExternalCalendar() {
   if (!group.value || !newCalendarName.value.trim() || !newCalendarUrl.value.trim()) return;
   externalSaving.value = true;
@@ -299,7 +309,8 @@ async function addExternalCalendar() {
     externalCalendars.value.push(data.external_calendar);
     newCalendarName.value = '';
     newCalendarUrl.value = '';
-    await loadEntries();
+    if (data.syncing) { scheduleExternalRefresh(); }
+    else { await loadEntries(); }
   } catch (err) {
     const messages = err?.data?.errors;
     externalError.value = Array.isArray(messages) && messages.length ? messages.join(', ') : t('calendar.load_error');
@@ -316,7 +327,8 @@ async function syncExternalCalendar(calendar) {
     const data = await Records.remote.post(`groups/${group.value.id}/external_calendars/${calendar.id}/sync`, {});
     const idx = externalCalendars.value.findIndex(item => item.id === calendar.id);
     if (idx !== -1) externalCalendars.value[idx] = data.external_calendar;
-    await loadEntries();
+    if (data.syncing) { scheduleExternalRefresh(); }
+    else { await loadEntries(); }
   } catch {
     externalError.value = t('calendar.load_error');
   } finally {
@@ -366,7 +378,11 @@ watch(() => [dashboard, route.params.key], async ([isDashboard, key]) => {
   }
 }, { immediate: true });
 
-onScopeDispose(() => { groupRequest++; requestNumber++; });
+onScopeDispose(() => {
+  groupRequest++;
+  requestNumber++;
+  if (externalRefreshTimer) clearTimeout(externalRefreshTimer);
+});
 watch([bounds, canView, () => group.value?.id, storeRevision], loadEntries, { immediate: true });
 </script>
 

@@ -59,7 +59,7 @@ class ExternalCalendarSyncService
   # every hop via SafeHttpService.
   def fetch_feed(url, redirect_depth: 0)
     uri = URI.parse(url.to_s)
-    return nil unless uri.scheme == 'https' && uri.host.present?
+    return nil unless uri.scheme == 'https' && uri.host.present? && uri.userinfo.blank?
 
     headers = { 'Accept' => 'text/calendar, */*;q=0.1', 'User-Agent' => 'Loomio Calendar Sync' }
     if redirect_depth == 0

@@ -29,7 +29,7 @@ class GroupExternalCalendar < ApplicationRecord
     return if url.blank?
 
     uri = URI.parse(url)
-    unless uri.scheme == 'https' && uri.host.present?
+    unless uri.scheme == 'https' && uri.host.present? && uri.userinfo.blank?
       errors.add(:url, :invalid)
       return
     end

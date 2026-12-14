@@ -82,7 +82,7 @@ class GroupCalendarService
     calendars = if @group
       @group.group_external_calendars.order(:id)
     else
-      GroupExternalCalendar.joins(:group)
+      GroupExternalCalendar.joins(:group).merge(Group.enabled)
         .where(group_id: @user.memberships.active.select(:group_id), groups: { calendar_enabled: true })
         .includes(:group).order(:id)
     end

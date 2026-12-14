@@ -5,6 +5,8 @@ class CalendarFeedsController < ActionController::Base
     response.cache_control.replace(no_store: true)
     response.headers['Referrer-Policy'] = 'no-referrer'
     response.headers['X-Robots-Tag'] = 'noindex, nofollow'
+    return head :not_found if params[:token].blank?
+
     subscription = CalendarSubscription.includes(membership: [:user, :group]).find_by!(token: params[:token])
     return head :not_found unless subscription.available?
 

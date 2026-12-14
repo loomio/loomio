@@ -13,8 +13,8 @@ class Api::V1::GroupExternalCalendarsController < Api::V1::RestfulController
   def create
     calendar = @group.group_external_calendars.new(calendar_params.merge(creator: current_user))
     if calendar.save
-      ExternalCalendarSyncService.sync(calendar)
-      render json: { external_calendar: serialize(calendar.reload, include_url: true) }, status: :created, root: false
+      SyncExternalCalendarsWorker.perform_later(calendar.id)
+      render json: { external_calendar: serialize(calendar, include_url: true), syncing: true }, status: :created, root: false
     else
       render json: { errors: calendar.errors.full_messages }, status: :unprocessable_entity, root: false
     end
@@ -26,17 +26,17 @@ class Api::V1::GroupExternalCalendarsController < Api::V1::RestfulController
     if @external_calendar.update(calendar_params)
       if url_changed
         @external_calendar.update!(etag: nil, last_modified: nil)
-        ExternalCalendarSyncService.sync(@external_calendar)
+        SyncExternalCalendarsWorker.perform_later(@external_calendar.id)
       end
-      render json: { external_calendar: serialize(@external_calendar.reload, include_url: true) }, root: false
+      render json: { external_calendar: serialize(@external_calendar.reload, include_url: true), syncing: url_changed }, root: false
     else
       render json: { errors: @external_calendar.errors.full_messages }, status: :unprocessable_entity, root: false
     end
   end
 
   def sync
-    ExternalCalendarSyncService.sync(@external_calendar)
-    render json: { external_calendar: serialize(@external_calendar.reload, include_url: true) }, root: false
+    SyncExternalCalendarsWorker.perform_later(@external_calendar.id)
+    render json: { external_calendar: serialize(@external_calendar, include_url: true), syncing: true }, status: :accepted, root: false
   end
 
   def destroy
@@ -47,8 +47,9 @@ class Api::V1::GroupExternalCalendarsController < Api::V1::RestfulController
   private
 
   def load_group
-    @group = Group.find_by!(id: params[:group_id])
-    raise CanCan::AccessDenied unless current_user.is_logged_in? && current_user.active? && @group.enabled? && @group.calendar_enabled?
+    raise CanCan::AccessDenied unless current_user.is_logged_in? && current_user.active?
+    @group = load_and_authorize(:group)
+    raise CanCan::AccessDenied unless @group.enabled? && @group.calendar_enabled?
   end
 
   def authorize_member!

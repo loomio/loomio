@@ -18,6 +18,10 @@ class ExternalCalendarSyncServiceTest < ActiveSupport::TestCase
     assert_not http_cal.valid?
     assert http_cal.errors[:url].any?
 
+    creds_cal = @group.group_external_calendars.new(name: 'Creds', url: 'https://user:pass@calendar.example.org/feed.ics')
+    assert_not creds_cal.valid?
+    assert creds_cal.errors[:url].any?
+
     with_env('CANONICAL_HOST' => 'loomio.example.org') do
       loop_cal = @group.group_external_calendars.new(name: 'Loop', url: 'https://loomio.example.org/calendar/group.ics?token=abc')
       assert_not loop_cal.valid?
