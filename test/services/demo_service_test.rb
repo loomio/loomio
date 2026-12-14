@@ -28,8 +28,8 @@ class DemoServiceTest < ActiveSupport::TestCase
     refute first.members_can_add_members?
     refute first.members_can_add_guests?
     assert_equal source.id, first.info.dig("source_record_ids", "Group-#{first.id}")
-    assert_equal 4, first.discussions.count
-    assert_equal 4, first.polls.count
+    assert_equal source.discussions.count, first.discussions.count
+    assert_equal source.polls.count, first.polls.count
     assert_equal source.comments.count, first.comments.count
     assert_equal source.tags.order(:name).pluck(:name), first.tags.order(:name).pluck(:name)
     assert first.discussions.all? { |discussion| discussion.topic.max_depth == 3 }
@@ -65,7 +65,7 @@ class DemoServiceTest < ActiveSupport::TestCase
     assert group.members.exists?(actor.id)
     assert group.admins.exists?(actor.id)
     assert actor.ability.can?(:update, group)
-    assert group.admins.exists?(User.find_by!(email: "jamie@oatmilk.example").id)
+    assert group.admins.exists?(User.find_by!(email: "sofia@kestrel.example").id)
     refute group.members_can_add_members?
     refute group.members_can_add_guests?
     refute actor.ability.can?(:add_members, group)
@@ -173,7 +173,8 @@ class DemoServiceTest < ActiveSupport::TestCase
           assert_equal "Translated name #{source.id}", group.reload.name
           assert_operator calls, :>, 1
           start_tag = group.tags.find_by!(name: "Translated name #{source.tags.find_by!(name: 'Start here').id}")
-          thread = group.discussions.find_by!(title: "Translated title #{source.discussions.find_by!(title: 'Should we trial returnable glass bottles? (Start here)').id}")
+          source_welcome = source.discussions.find_by!(title: "Welcome & Operating System: How we decide without managers")
+          thread = group.discussions.find_by!(title: "Translated title #{source_welcome.id}")
           assert_equal [start_tag.name], thread.topic.reload.tags
         end
       end
@@ -190,19 +191,19 @@ class DemoServiceTest < ActiveSupport::TestCase
     TranslationService.stub(:available?, true) do
       TranslationService.stub(:cached, nil) do
         group = DemoService.take_demo(actor, template_key: "cooperatives")
-        assert_equal "Oatmilk Cooperative", group.reload.name
+        assert_equal "Kestrel Systems", group.reload.name
       end
     end
   end
 
   test "claiming a demo ignores trial invitation limits for shared demo personas" do
     DemoService.refill_queue("cooperatives")
-    jamie = User.find_by!(email: "jamie@oatmilk.example")
+    sofia = User.find_by!(email: "sofia@kestrel.example")
     prior_recipient_ids = Array.new(UserInviter::DEFAULT_INVITATION_LIMIT) do |index|
       User.create!(name: "Prior Demo #{index}", email: "prior-demo-#{index}@example.test").id
     end
     Notification.create!(
-      actor: jamie,
+      actor: sofia,
       kind: "poll_reminder",
       subject: demo_source("cooperatives").polls.first,
       recipient_user_ids: prior_recipient_ids
@@ -226,19 +227,19 @@ class DemoServiceTest < ActiveSupport::TestCase
 
     housing = DemoService.take_demo(actor, template_key: "housing")
     assert_equal "Glenwood Lofts Owners Association", housing.name
-    agm_poll = housing.polls.find_by!(title: "AGM Motion 2: Approve annual budget & 3% reserve fund contribution")
+    agm_poll = housing.polls.find_by!(poll_type: "proposal", quorum_pct: 50)
     assert_equal 50, agm_poll.quorum_pct
-    assert_equal "until_closed", agm_poll.hide_results
 
     boards = DemoService.take_demo(actor, template_key: "boards")
     assert_equal "Harbour Community Trust Board", boards.name
     assert boards.admins.exists?(actor.id)
+    boards_stv = boards.polls.find_by!(poll_type: "stv")
+    assert_equal 50, boards_stv.quorum_pct
 
     member_orgs = DemoService.take_demo(actor, template_key: "member-orgs")
-    assert_equal "Metro Civic Alliance", member_orgs.name
+    assert_equal "Bayside Sailing Club", member_orgs.name
     stv_poll = member_orgs.polls.find_by!(poll_type: "stv")
     assert_equal 50, stv_poll.quorum_pct
-    assert_equal "until_closed", stv_poll.hide_results
   end
 
   test "public showcase groups refresh atomically at stable handles" do

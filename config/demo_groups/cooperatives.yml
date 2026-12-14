@@ -1,331 +1,421 @@
-name: Oatmilk Cooperative
+name: Kestrel Systems
 description: |
-  Welcome to the **Oatmilk Cooperative** example group—a 9-person worker-owned craft oatmilk roastery and bottling cooperative practicing the Advice Process, Consent ("safe enough to try"), and transparent financial governance.
+  Welcome to the **Kestrel Systems** example group—a 120-person distributed, worker-owned open-source software and product consultancy operating with a flat hierarchy across Europe and the Americas.
 
-  Explore how a self-managing team updates its financial agreements, resolves objections before signing a new lease, allocates cooperative surplus, and organizes a team retreat without waiting on a boss.
+  Explore how a self-managing company runs its **async General Assembly**, **Role Advice Processes**, **Consent decisions** ("safe enough to try, not unanimous"), collaborative R&D budgeting, and **Annual Company Retreats** in Loomio without middle managers.
 group_privacy: closed
 membership_granted_upon: invitation
-cover_photo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-cover.jpg
-logo: vue/tests/playwright/assets/avatars/oatmilk-cooperative-logo.png
-facilitator: jamie
+cover_photo: config/demo_groups/assets/cooperatives-cover.jpg
+logo: config/demo_groups/assets/cooperatives-logo.jpg
+facilitator: sofia
 
 tags:
   - Start here
+  - General Assembly
   - Advice & Consent
-  - Finance & Surplus
-  - Operations
-  - Retreats
+  - Role Advice
+  - Annual Retreat
 
 people:
-  - key: jamie
-    name: Jamie Brooks
-    username: jamie_oatmilk
-    email: jamie@oatmilk.example
-    title: Operations Steward
-    avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
-  - key: alex
-    name: Alex Rivera
-    username: alex_oatmilk
-    email: alex@oatmilk.example
-    title: Cafe Partnerships & Delivery
-    avatar: vue/tests/playwright/assets/avatars/alex-morgan.png
-  - key: samira
-    name: Samira Haddad
-    username: samira_oatmilk
-    email: samira@oatmilk.example
-    title: Production & Food Safety
-    avatar: vue/tests/playwright/assets/avatars/samira-patel.png
-  - key: noah
-    name: Noah Lindholm
-    username: noah_oatmilk
-    email: noah@oatmilk.example
-    title: Finance & Bookkeeping Circle
-    avatar: config/demo_groups/assets/avatar-08.jpg
-  - key: chloe
-    name: Chloe Osei
-    username: chloe_oatmilk
-    email: chloe@oatmilk.example
-    title: Bottling & Logistics
-    avatar: config/demo_groups/assets/avatar-11.jpg
-  - key: luca
-    name: Luca Moretti
-    username: luca_oatmilk
-    email: luca@oatmilk.example
-    title: Equipment & Maintenance
-    avatar: config/demo_groups/assets/avatar-09.jpg
-  - key: yuki
-    name: Yuki Tanaka
-    username: yuki_oatmilk
-    email: yuki@oatmilk.example
-    title: Brand & Wholesale
-    avatar: config/demo_groups/assets/avatar-12.jpg
+  - key: sofia
+    name: Sofia Alvarez
+    username: sofia_kestrel
+    email: sofia@kestrel.example
+    title: Web Platform & Assembly Facilitator (A Coruña)
+    avatar: config/demo_groups/assets/avatar-02.jpg
   - key: matej
-    name: Matej Horvat
-    username: matej_oatmilk
-    email: matej@oatmilk.example
-    title: Delivery & Fleet
+    name: Matej Kovač
+    username: matej_kestrel
+    email: matej@kestrel.example
+    title: Platform Engineering & Onboarding Sponsor (Ljubljana)
+    avatar: config/demo_groups/assets/avatar-01.jpg
+  - key: priya
+    name: Priya Nair
+    username: priya_kestrel
+    email: priya@kestrel.example
+    title: Finance Working Group (Toronto)
+    avatar: config/demo_groups/assets/avatar-04.jpg
+  - key: devon
+    name: Devon Park
+    username: devon_kestrel
+    email: devon@kestrel.example
+    title: Systems & Browser Engineering (Vancouver)
+    avatar: config/demo_groups/assets/avatar-03.jpg
+  - key: hannah
+    name: Hannah Lind
+    username: hannah_kestrel
+    email: hannah@kestrel.example
+    title: People & Culture Working Group (Stockholm)
+    avatar: config/demo_groups/assets/avatar-06.jpg
+  - key: kenji
+    name: Kenji Sato
+    username: kenji_kestrel
+    email: kenji@kestrel.example
+    title: Graphics & Kernel Upstream Maintainer (Berlin)
+    avatar: config/demo_groups/assets/avatar-05.jpg
+  - key: elena
+    name: Elena Rostova
+    username: elena_kestrel
+    email: elena@kestrel.example
+    title: Pre-Partner · Systems Engineering (Warsaw)
+    avatar: config/demo_groups/assets/avatar-08.jpg
+  - key: tomas
+    name: Tomás Herrera
+    username: tomas_kestrel
+    email: tomas@kestrel.example
+    title: Client Delivery & Tooling (Buenos Aires)
+    avatar: config/demo_groups/assets/avatar-07.jpg
+  - key: amara
+    name: Amara Okafor
+    username: amara_kestrel
+    email: amara@kestrel.example
+    title: Product Design & Accessibility (London)
     avatar: config/demo_groups/assets/avatar-10.jpg
-  - key: ines
-    name: Ines Ferreira
-    username: ines_oatmilk
-    email: ines@oatmilk.example
-    title: People & Onboarding Circle
-    avatar: config/demo_groups/assets/avatar-13.jpg
+  - key: lukas
+    name: Lukas Weber
+    username: lukas_kestrel
+    email: lukas@kestrel.example
+    title: Infrastructure & Security Working Group (Zurich)
+    avatar: config/demo_groups/assets/avatar-09.jpg
 
 discussions:
-  - key: start_here
-    actor: jamie
-    title: "Start here: Explore this Self-Managing Co-op example group"
+  - key: welcome_operating_system
+    actor: sofia
+    title: "Welcome & Operating System: How we decide without managers"
+    pinned: true
     tags: [Start here]
     description: |
-      Welcome to **Oatmilk Cooperative**, an example worker-owned cooperative and self-managing team.
+      Welcome to **Kestrel Systems**—our shared async decision space for 120 engineers, designers, and operations stewards across Europe and the Americas.
 
-      ### What to explore in this group
-      - **Returnable bottle trial (below):** A lightweight **Sense check** (`Looks good` / `Could be better` / `Needs a rethink`) and a **Time poll** with 9 teammates before turning an idea into a formal proposal.
-      - **Consent proposal — Move to The Orchard workshop:** Full Advice → Consent arc with a sunlit warehouse photo, attached PDF site comparison, a real objection that improves the lease terms, and a changed vote.
-      - **Update Financial Agreement:** Empowering working circles to spend up to €2,500 using the Advice Process without waiting for a full-team vote.
-      - **Q3 Cooperative Surplus Reinvestment:** A **Dot Vote** allocating €15,000 in surplus transparently across the team.
-      - **Autumn Co-op Retreat & Open Space Day:** An RSVP **Count** poll ("I'll be there") plus a session-topic chooser.
+      We operate without a CEO or middle managers. Chat handles day-to-day coordination; **Loomio is our boardroom in the cloud** where decisions are shaped, consented to, and preserved so anyone joining later can understand *why* an agreement exists.
 
-      ---
+      ### Our three decision practices
+      | Practice | When we use it | How it resolves |
+      | :--- | :--- | :--- |
+      | **Advice Process** | Individual decisions (work-location adjustments, role tweaks, purchases under €3,000) | Gather advice from affected peers & relevant Working Group, then decide and log the outcome |
+      | **Consent Decision** | Shared team policies, role transitions, core tooling changes | **Consent** ("safe enough to try, not unanimous"): 50% participation and no unresolved objections |
+      | **General Assembly** | Partner admissions, annual compensation, company budgets, strategic agreements | Multi-motion async thread open 10 days so every time zone participates equally |
 
-      ### Ready to try this with your own team or cooperative?
-      1. **Start a free trial** and invite **3–5 core teammates or circle stewards** first.
-      2. **Run one real decision** (an advice check, a spending agreement, or a consent proposal) through to a recorded Outcome.
-      3. **Bring in the whole team** once everyone sees how clear asynchronous consent feels.
+      ### Where to explore first
+      1. **Q3 General Assembly** — See partner admission (with PDF dossier), Phase 2 compensation consent despite reservations, and our €24,000 Investment Fund dot vote.
+      2. **Role Advice Process** — Watch how a teammate proposes a role transition across functions without asking a manager.
+      3. **Consent Decision (AI Coding Tools)** — See an objection surface a real upstream-community risk and reshape the proposal.
+      4. **Annual Company Retreat** — Pick dates across 4 time zones and sense-check our San Sebastián Open Space format.
+    comments:
+      - key: welcome_c1
+        actor: hannah
+        body: "For anyone new: if you're ever unsure which practice fits a decision, ping any of our trained facilitators (`@sofia_kestrel`, `@hannah_kestrel`, `@priya_kestrel`) or check our one-page Operating System chart. You never have to figure out a proposal alone."
+        reactions:
+          - {person: sofia, emoji: "💛"}
+          - {person: elena, emoji: "🙌"}
+          - {person: tomas, emoji: "👍"}
 
-  - key: workspace_move
-    actor: alex
-    title: "Consent proposal: Move to The Orchard workshop"
-    tags: [Advice & Consent, Operations]
+  - key: q3_general_assembly
+    actor: sofia
+    title: "Q3 General Assembly: Partner Admission, FY2026 Compensation & Investment Fund"
+    tags: [General Assembly]
     files:
-      - config/demo_groups/assets/Oatmilk-Coop-Site-Comparison-2026.pdf
+      - config/demo_groups/assets/Kestrel-Partner-Review-Summary-2026.pdf
     description: |
-      Our current site is cramped and adds an hour to several teammates' commutes. After comparing three light-industrial locations (full comparison sheet attached as a PDF below), **The Orchard** fits our budget (€2,900/month), has a ground-level loading bay, and cuts average commute time in half.
+      Welcome to our **Q3 2026 Async General Assembly**. All partners who have completed 12 months at Kestrel are eligible to vote on Motions 1 and 2; everyone (including pre-partners) is invited to discuss and vote in the Investment Fund dot vote.
 
-      ![Sunlit bottling and warehouse floor at The Orchard workshop](demo-asset:config/demo_groups/assets/cooperatives-warehouse.jpg)
+      ### Assembly agenda (open 10 days for all time zones)
+      1. **Partner Admission:** Confirm **Elena Rostova** as a full worker-partner following her 12-month onboarding (see attached 1-page Peer Review Summary PDF).
+      2. **FY2026 Variable Compensation & Learning Stipend (Phase 2 Specifics):** In Q2 the Assembly consented to the *principle* of raising our annual learning & conference stipend and tying Q4 surplus sharing to our team productivity ratio. Below, the Finance Working Group sets out the payout schedule and tax-neutral mechanics.
+      3. **Q3 Internal Investment & Open-Source Fund (€24,000):** Allocate our quarterly self-funded R&D pool across 5 engineer-pitched projects using 6 dot-vote points.
 
-      We use **Consent** ("safe enough to try") for major operational moves: please raise an **Objection** if you see a risk that makes this plan unsafe to try, so we can solve it together before signing the lease.
+      ### Finance Working Group summary (Motion 2)
+      | Component | FY2025 | Proposed FY2026 | Annual Impact (120 people) |
+      | :--- | ---: | ---: | ---: |
+      | Learning & Conference Stipend | €2,500 / yr | **€3,200 / yr** | +€84,000 |
+      | Transatlantic Travel Equity Top-up | None | **+€600** (non-EU/long-haul) | +€21,600 |
+      | Q4 Productivity Surplus Pool | 12% net margin | **15% net margin** (paid Jan) | Variable (~€190k est.) |
+    comments:
+      - key: ga_c1
+        actor: matej
+        body: "As `@elena_kestrel`'s onboarding sponsor, I strongly recommend admission. She led two tricky WebGPU client engagements this year and co-facilitated our Q2 Finance Q&A. The 9 peer reviews in the attached PDF speak for themselves."
+        reactions:
+          - {person: devon, emoji: "👏"}
+          - {person: sofia, emoji: "🎉"}
+          - {person: amara, emoji: "🙌"}
+      - key: ga_c2
+        actor: tomas
+        body: "@priya_kestrel Quick question on Motion 2: for folks in Latin America and North America, does the €600 travel equity top-up cover visa fees for European conferences too, or only flights?"
+      - key: ga_c3
+        actor: priya
+        reply_to: ga_c2
+        body: "@tomas_kestrel Yes—flights, rail, and visa fees are all eligible under the top-up! Good catch, I'll make sure that wording is explicit in the Finance handbook."
+        reactions:
+          - {person: tomas, emoji: "👍"}
+          - {person: devon, emoji: "🙏"}
+      - key: ga_c4
+        actor: devon
+        body: "On Motion 2, I still have reservations about paying the surplus pool in January rather than quarterly (quarterly feels closer to the work), **but I can live with January** for FY2026 since Finance flagged the cross-border payroll overhead. Consenting and noting this for next year's review."
+        reactions:
+          - {person: priya, emoji: "💛"}
+          - {person: hannah, emoji: "👏"}
 
-  - key: financial_agreement_update
-    actor: noah
-    title: "Update Financial Agreement: Allow circles to spend up to €2,500 via Advice Process"
-    tags: [Advice & Consent, Finance & Surplus]
+  - key: role_advice_process
+    actor: matej
+    title: "Role Advice Process: Moving from Platform Engineering to People & Onboarding"
+    tags: [Role Advice]
     description: |
-      Right now, any equipment repair or wholesale campaign spend over €500 requires a full-cooperative vote. That's slowing down @luca_oatmilk on routine bottling-line parts and @yuki_oatmilk on trade-show materials.
+      Over the last year I've realized my strongest energy is in mentoring new hires, running Advice Process workshops, and helping teams resolve friction—and I've been doing ~40% of my week in onboarding sponsorship already.
 
-      ### Proposed Change
-      - Working circles may approve expenditures up to **€2,500** using the **Advice Process**: post a short note in Loomio, seek advice from at least two affected teammates (including one Finance Circle member), and proceed after 48 hours if no one flags a cashflow risk.
-      - Expenditures above **€2,500** or recurring commitments (leases, salaries) still require a full-cooperative **Consent** proposal.
-      - All circle spends over €500 are logged in the monthly cashflow summary.
+      Following our **Role Advice Process**, I'm proposing a transition from **Platform Engineering (100%)** to **People & Onboarding Steward (70%) + Platform Advisory (30%)** starting November 1.
 
-  - key: surplus_allocation
-    actor: noah
-    title: How should we reinvest our Q3 cooperative surplus (€15,000)?
-    tags: [Finance & Surplus]
+      ### What I'm asking my advisors (`@sofia_kestrel`, `@hannah_kestrel`, `@devon_kestrel`, `@priya_kestrel`, `@lukas_kestrel`)
+      - **Strengths I bring:** 6 years inside Kestrel's engineering areas, deep familiarity with our flat governance norms, strong written facilitation.
+      - **Edges I'm watching:** I've never owned cross-country onboarding compliance or payroll handoffs—I'll need pairing with `@hannah_kestrel` and `@priya_kestrel` in Q4.
+      - **Handover plan:** `@elena_kestrel` and `@devon_kestrel` are ready to take over primary maintenance of the CI shader pipeline over the next 4 weeks.
+
+      Anyone else with material advice is welcome to weigh in below before we run the consent check.
+    comments:
+      - key: role_c1
+        actor: hannah
+        body: "Huge yes from People & Culture. Having someone with deep engineering context co-owning sponsorship and peer-review facilitation has been our biggest gap as we passed 100 people. Happy to pair weekly on onboarding compliance through Q4."
+        reactions:
+          - {person: matej, emoji: "🙏"}
+          - {person: sofia, emoji: "🎉"}
+      - key: role_c2
+        actor: devon
+        body: "@matej_kestrel On the engineering handover: 4 weeks is plenty for the CI pipeline as long as we document the release-signing runbook before you step back. `@elena_kestrel` and I can block two pairing sessions next week."
+      - key: role_c3
+        actor: elena
+        reply_to: role_c2
+        body: "@devon_kestrel @matej_kestrel Count me in—I've already got a draft of the signing runbook started."
+        reactions:
+          - {person: matej, emoji: "🙌"}
+      - key: role_c4
+        actor: priya
+        body: "From Finance: shifting 70% of `@matej_kestrel`'s time from billable client delivery to internal operations reduces Q4 billable capacity by ~1.5%—well within our approved 18% internal-stewardship ratio. No financial concern."
+
+  - key: ai_coding_policy
+    actor: lukas
+    title: "Consent Decision: Policy on AI Coding Tools Across Client & Open-Source Projects"
+    tags: [Advice & Consent]
     description: |
-      After setting aside our 20% emergency reserve and member patronage dividend, we have **€15,000** in Q3 surplus to reinvest in the cooperative.
+      Over the past six months, AI coding assistants have gone from occasional autocomplete to full agentic workflows. Inside Kestrel we have **both** very heavy daily users and engineers who have strong ethical, licensing, and code-quality objections.
 
-      Use the **Dot Vote** below to signal where you'd prioritize this €15,000. The top two options will go forward into concrete proposals.
+      Rather than leaving this to informal Slack debates (or a top-down mandate), the Infrastructure & Security Working Group drafted a company-wide baseline policy for consent:
+
+      1. **Respect upstream & client rules first:** If an open-source community (e.g., Servo, Linux kernel, specific browser engines) or client contract prohibits LLM-generated code, Kestrel follows that rule strictly—no exceptions.
+      2. **Approved privacy-safe accounts only:** Client code may only be sent to enterprise zero-data-retention endpoints approved by the Security Working Group.
+      3. **Human authorship & review:** Every engineer remains 100% accountable for every line they submit; no unreviewed AI-generated patches.
+      4. **Opt-in by default:** No engineer is ever required to use AI tools, and performance expectations will not penalize opting out.
+    comments:
+      - key: ai_c1
+        actor: kenji
+        body: "I appreciate the opt-in clause, **but I'm going to object on one missing piece**: several upstream communities allow AI for *codebase research and bug triage* while banning it for *patch authorship*. Right now our draft lumps all usage together. We also need a clear disclosure norm when an engineer uses AI assistance on internal Kestrel repos."
+        reactions:
+          - {person: amara, emoji: "👀"}
+          - {person: devon, emoji: "👍"}
+      - key: ai_c2
+        actor: tomas
+        body: "Agree with `@kenji_kestrel`—separating *research/analysis* from *code generation* matches how upstream maintainers actually think about this. On client projects where AI *is* permitted, having approved zero-retention seats has saved my team hours of boilerplate test writing."
+      - key: ai_c3
+        actor: lukas
+        reply_to: ai_c1
+        body: "@kenji_kestrel That's a sharp distinction. I've updated the proposal below to separate (a) research/triage vs. patch generation per upstream community rules, and (b) require a short `AI-assisted` note in internal PR descriptions when substantial code was generated. Does that resolve your objection?"
+        reactions:
+          - {person: kenji, emoji: "🙏"}
 
   - key: autumn_retreat
-    actor: ines
-    title: Autumn Co-op Retreat & 1-Day Open Space
-    tags: [Retreats]
+    actor: amara
+    title: "Annual Company Retreat — San Sebastián (Autumn 2026)"
+    tags: [Annual Retreat]
     description: |
-      We're planning our annual 1-day Autumn Open Space & strategy retreat next month at the riverside community hall (35 min by train from town, step-free access, catered plant-based lunch).
+      Once a year we bring all ~120 of us together in person to reconnect across time zones, run Open Space sessions, and tackle big-picture strategy face to face.
 
-      Let us know if you can make it in the **RSVP** poll below, and pick the two Open Space sessions you'd most like to co-host or join!
+      ![View of La Concha Bay in San Sebastián](demo-asset:config/demo_groups/assets/kestrel-retreat-sansebastian.jpg)
 
-comments:
-  - discussion: start_here
-    key: bottle_q
-    actor: alex
-    body: "Starting with just three partner cafes keeps the risk tiny—they're happy to collect empty glass bottles and hand them back to @matej_oatmilk on the next delivery."
-    reactions:
-      - {person: jamie, emoji: "👍"}
-      - {person: matej, emoji: "👍"}
-  - discussion: start_here
-    actor: samira
-    reply_to: bottle_q
-    body: "@alex_oatmilk We have room to wash a small batch on Thursdays. I'll check the food-safety signoff steps with @chloe_oatmilk before we turn this into a formal consent proposal."
-    reactions:
-      - {person: alex, emoji: "❤️"}
+      The Retreat Working Group has shortlisted **San Sebastián (Donostia)** for October 2026—direct rail links across Europe, easy connections via Bilbao/Madrid for Americas flights, and a walkable waterfront venue with 6 breakout rooms.
 
-  - discussion: workspace_move
-    actor: jamie
-    body: "Lease terms are clean—12 days of overlap with our current site so @luca_oatmilk and @chloe_oatmilk can move the bottling line without losing a single production day."
-    reactions:
-      - {person: luca, emoji: "🙌"}
-      - {person: chloe, emoji: "👍"}
+      ### Proposed 4-day structure
+      - **Day 1 (Tue):** Arrivals, informal welcome dinner, and newcomers' orientation
+      - **Day 2 (Wed):** Morning State-of-the-Co-op & Finance transparency review · Afternoon Open Space tracks
+      - **Day 3 (Thu):** Technical Area deep dives + Working Group working sessions · Coastal walk & group dinner
+      - **Day 4 (Fri):** Cross-company retrospectives, 2027 priorities harvest, and departures
 
-  - discussion: financial_agreement_update
-    key: fin_q
-    actor: luca
-    body: "@noah_oatmilk Huge help—last month waiting five days for a €780 pump seal vote cost us half a bottling shift. Is the 48-hour advice window waived for urgent breakdown repairs?"
-  - discussion: financial_agreement_update
-    actor: noah
-    reply_to: fin_q
-    body: "@luca_oatmilk Great catch—yes, emergency production-halting repairs up to €2,500 can proceed immediately with a quick heads-up to one Finance Circle member and a post-spend note."
-    reactions:
-      - {person: luca, emoji: "❤️"}
-      - {person: jamie, emoji: "👍"}
-
-  - discussion: autumn_retreat
-    actor: yuki
-    body: "@ines_oatmilk Thanks for checking step-free access and train times! Count me in for facilitating the 2027 wholesale story session."
-    reactions:
-      - {person: ines, emoji: "❤️"}
+      Please fill in the **Time Poll** below (dates shown in your local time zone) and give us a quick **Sense Check** on the 4-day format so we can lock in the venue deposit!
+    comments:
+      - key: retreat_c1
+        actor: tomas
+        body: "San Sebastián is a dream choice! One request for long-haul folks flying in from the Americas: can we keep Tuesday morning completely free of scheduled sessions so we can shake off jet lag?"
+        reactions:
+          - {person: devon, emoji: "🙌"}
+          - {person: priya, emoji: "👍"}
+      - key: retreat_c2
+        actor: amara
+        reply_to: retreat_c1
+        body: "@tomas_kestrel 100%—Tuesday is arrivals only, with nothing official until the 18:30 welcome dinner. We're also budgeting an extra hotel night for anyone flying 8+ hours."
+        reactions:
+          - {person: tomas, emoji: "💛"}
+          - {person: devon, emoji: "🎉"}
 
 polls:
-  - key: bottle_trial_sense_check
-    discussion: start_here
-    actor: jamie
+  - key: ga_partner_admission
+    discussion: q3_general_assembly
+    actor: sofia
     poll_type: proposal
-    title: "Sense check: Is the 6-week returnable bottle trial worth developing?"
-    details: "This is a temperature check, not final approval. Let us know if the idea looks promising and what questions we should answer first."
-    options: [looks_good, could_be_better, needs_a_rethink]
+    title: "Motion 1: Admit Elena Rostova to the General Assembly as a full partner"
+    details: "Confirm Elena Rostova as a full worker-partner effective October 1, 2026, following her 12-month onboarding and positive peer review (see attached PDF dossier). Requires 50% Assembly participation and no unresolved blocks."
+    options: [agree, abstain, disagree, block]
     closing_in_days: 7
     votes:
-      - {person: jamie, choice: looks_good, reason: "Small, reversible experiment that gives us real customer data."}
-      - {person: alex, choice: looks_good, reason: "Three cafes have already volunteered to pilot it."}
-      - {person: samira, choice: could_be_better, reason: "Looks promising once we confirm the bottle-washing food-safety checklist."}
-      - {person: matej, choice: looks_good, reason: "Easy to load return crates on the Thursday run."}
-      - {person: yuki, choice: looks_good, reason: "Customers ask about glass returns every week."}
+      - {person: sofia, choice: agree, reason: "Strong technical impact and already modeling our governance norms."}
+      - {person: matej, choice: agree, reason: "Proud to sponsor—ready for full partnership."}
+      - {person: devon, choice: agree, reason: "Fantastic collaborator on WebGPU."}
+      - {person: priya, choice: agree}
+      - {person: hannah, choice: agree}
+      - {person: kenji, choice: agree, reason: "Her upstream shader RFC was top-notch."}
+      - {person: tomas, choice: agree}
+      - {person: amara, choice: agree}
+      - {person: lukas, choice: agree}
 
-  - key: weekly_ops_sync_time
-    discussion: start_here
-    actor: jamie
-    poll_type: meeting
-    title: "When works for our monthly All-Hands Cooperative Circle call?"
-    details: "Pick all times that work for you. Loomio adjusts automatically for each teammate's time zone."
-    meeting_duration: 60
-    closing_in_days: 5
-    meeting_times:
-      - {day_offset: 2, hour: 10}
-      - {day_offset: 3, hour: 14}
-      - {day_offset: 4, hour: 11}
-      - {day_offset: 5, hour: 15}
-    votes:
-      - {person: jamie, scores: [2, 2, 1, 1], reason: "Tuesday or Wednesday works best."}
-      - {person: alex, scores: [2, 2, 2, 0], reason: "Free Tuesday–Thursday; Friday is cafe check-ins."}
-      - {person: samira, scores: [1, 2, 2, 2], reason: "Wednesday afternoon avoids morning bottling."}
-      - {person: noah, scores: [2, 2, 1, 2], reason: "Flexible across most slots."}
-      - {person: chloe, scores: [0, 2, 2, 2], reason: "Tuesday morning is pasteurizer run."}
-      - {person: luca, scores: [2, 2, 2, 1], reason: "Wednesday afternoon is ideal."}
-      - {person: yuki, scores: [2, 2, 1, 1], reason: "Tuesday or Wednesday works great."}
-      - {person: matej, scores: [1, 2, 2, 0], reason: "Wednesday afternoon after deliveries."}
-      - {person: ines, scores: [2, 2, 2, 2]}
-
-  - key: workspace_sense_check
-    discussion: workspace_move
-    actor: alex
+  - key: ga_compensation_phase2
+    discussion: q3_general_assembly
+    actor: priya
     poll_type: proposal
-    title: "Early sense check: Is The Orchard our top candidate site?"
-    details: "Quick temperature check before we negotiate final lease terms with the landlord."
-    options: [looks_good, could_be_better, needs_a_rethink]
+    title: "Motion 2: FY2026 Compensation & Learning Stipend (€3,200/yr) — Phase 2 Specifics"
+    details: "Consent to the Finance Working Group's Phase 2 payout plan: raise the annual learning/conference stipend to €3,200 (+€600 long-haul travel & visa equity top-up) effective Jan 1, and distribute the 15% net-margin productivity surplus pool annually in January."
+    options: [consent, abstain, objection]
     closing_in_days: 7
-    closed: true
-    outcome: |
-      **Sense Check Result:** Clear preference for The Orchard (6 Looks good, 1 Could be better). Proceeding to formal Consent proposal with full site comparison PDF.
     votes:
-      - {person: alex, choice: looks_good, reason: "Cuts average commute in half and fits our €3,200 ceiling."}
-      - {person: jamie, choice: looks_good, reason: "Ground-level loading bay saves hours every week."}
-      - {person: luca, choice: looks_good, reason: "3-phase power already installed."}
-      - {person: chloe, choice: looks_good, reason: "Much safer floor layout than our current bay."}
-      - {person: noah, choice: looks_good, reason: "€2,900/mo leaves comfortable runway."}
-      - {person: samira, choice: could_be_better, reason: "Love the space, just want to check quiet-room and washdown specs before signing."}
+      - {person: priya, choice: consent, reason: "Sustainable within our 12-month cash reserve target."}
+      - {person: sofia, choice: consent}
+      - {person: devon, choice: consent, reason: "Would still prefer quarterly surplus payouts, but safe enough to try annually for FY2026."}
+      - {person: tomas, choice: consent, reason: "Travel + visa equity top-up makes a real difference for Americas folks."}
+      - {person: hannah, choice: consent}
+      - {person: matej, choice: consent}
+      - {person: kenji, choice: consent, reason: "€3,200 covers two international upstream conferences cleanly."}
+      - {person: amara, choice: consent}
+      - {person: lukas, choice: abstain, reason: "No objection—deferring to Finance WG on the January payout timing."}
 
-  - key: workspace_consent
-    discussion: workspace_move
-    actor: alex
+  - key: ga_investment_dot_vote
+    discussion: q3_general_assembly
+    actor: sofia
+    poll_type: dot_vote
+    title: "Motion 3: Allocate €24,000 Q3 Internal Investment & Open-Source Fund"
+    details: "Distribute your 6 points across the engineer-pitched investment projects below. The top two projects receive dedicated engineering time and seed budget in Q4."
+    points_per_voter: 6
+    options:
+      - "Open-source GPU driver tooling for edge AI hardware"
+      - "Web Accessibility automated audit suite (open release)"
+      - "Upstream browser privacy & sandboxing prototype"
+      - "Internal Loomio-to-Matrix governance bot & handbook sync"
+      - "Sponsor 4 community contributors at FOSDEM & FOSSY"
+    closing_in_days: 8
+    votes:
+      - {person: sofia, choice: {"Web Accessibility automated audit suite (open release)": 3, "Sponsor 4 community contributors at FOSDEM & FOSSY": 3}, reason: "High community impact and builds visibility for our Accessibility area."}
+      - {person: kenji, choice: {"Open-source GPU driver tooling for edge AI hardware": 4, "Sponsor 4 community contributors at FOSDEM & FOSSY": 2}, reason: "Strong pipeline potential for new client work in 2027."}
+      - {person: amara, choice: {"Web Accessibility automated audit suite (open release)": 4, "Internal Loomio-to-Matrix governance bot & handbook sync": 2}}
+      - {person: devon, choice: {"Upstream browser privacy & sandboxing prototype": 3, "Open-source GPU driver tooling for edge AI hardware": 3}}
+      - {person: elena, choice: {"Open-source GPU driver tooling for edge AI hardware": 4, "Upstream browser privacy & sandboxing prototype": 2}, reason: "Builds directly on our Mesa and WebGPU momentum."}
+      - {person: matej, choice: {"Internal Loomio-to-Matrix governance bot & handbook sync": 4, "Sponsor 4 community contributors at FOSDEM & FOSSY": 2}, reason: "Helps new hires find active Advice Processes without hunting."}
+      - {person: priya, choice: {"Open-source GPU driver tooling for edge AI hardware": 3, "Web Accessibility automated audit suite (open release)": 3}}
+      - {person: tomas, choice: {"Internal Loomio-to-Matrix governance bot & handbook sync": 3, "Sponsor 4 community contributors at FOSDEM & FOSSY": 3}}
+      - {person: lukas, choice: {"Upstream browser privacy & sandboxing prototype": 4, "Internal Loomio-to-Matrix governance bot & handbook sync": 2}}
+
+  - key: role_transition_consent
+    discussion: role_advice_process
+    actor: matej
     poll_type: proposal
-    title: "Consent proposal: Sign 3-year lease for The Orchard (€2,900/mo)"
-    details: "Sign a 3-year lease (18-month break clause) for The Orchard workshop at €2,900/month with €4,200 food-grade washdown fit-out (see attached site comparison PDF)."
-    revised_details: "Updated after teammate objection: Sign 3-year lease (18-month break clause) for The Orchard at €2,900/mo, including landlord-approved acoustic partition for a private quiet/meeting room and food-grade washdown floor."
+    title: "Consent proposal: Matej Kovač transition to People & Onboarding Steward (70%) + Platform Advisory (30%)"
+    details: "Following the Role Advice Process above, approve Matej's transition starting November 1, with a 4-week CI shader pipeline handover to Elena and Devon, and a 6-month check-in with People & Culture."
     options: [consent, abstain, objection]
     closing_in_days: 5
     votes:
-      - {person: alex, choice: consent, reason: "Safe enough to try with the 18-month break clause."}
-      - {person: jamie, choice: consent, reason: "12-day overlap gives us a clean move."}
-      - {person: noah, choice: consent, reason: "Within our approved budget ceiling."}
-      - {person: samira, choice: objection, reason: "The open floor plan has no private room for supplier negotiations or sensitive teammate check-ins. We need a quiet room included before signing."}
-      - {person: luca, choice: consent, reason: "Washdown drainage and 3-phase power are ready to go."}
-    vote_changes:
-      - {person: samira, choice: consent, reason: "Landlord approved the acoustic partition for a private room—objection resolved, happy to consent!"}
+      - {person: matej, choice: consent}
+      - {person: hannah, choice: consent, reason: "Thrilled to have engineering fluency inside People & Culture."}
+      - {person: devon, choice: consent, reason: "Handover plan is solid—pairing sessions already booked."}
+      - {person: priya, choice: consent, reason: "Well within our internal stewardship budget ratio."}
+      - {person: sofia, choice: consent}
+      - {person: elena, choice: consent, reason: "Ready to take on the CI pipeline!"}
+      - {person: lukas, choice: consent}
+      - {person: amara, choice: consent}
 
-  - key: financial_agreement_vote
-    discussion: financial_agreement_update
-    actor: noah
+  - key: ai_policy_consent
+    discussion: ai_coding_policy
+    actor: lukas
     poll_type: proposal
-    title: "Consent proposal: Raise circle Advice-Process spending limit to €2,500"
-    details: "Allow working circles to spend up to €2,500 using the Advice Process (48h window, advice from 2+ affected teammates including Finance Circle; immediate for emergency breakdown repairs), logged in the monthly cashflow report."
+    title: "Consent proposal: Adopt Kestrel AI Coding Tools Policy v1 (6-month review)"
+    details: "Adopt the 4-point baseline policy: respect upstream/client bans strictly, use only Security-approved zero-retention endpoints, maintain 100% human authorship accountability, and keep AI usage strictly opt-in."
+    revised_details: "Updated after upstream-maintainer objection: Adopt Kestrel AI Coding Tools Policy v1 (6-month review), explicitly distinguishing codebase research/triage from patch generation per each upstream community's rules, requiring an 'AI-assisted' note on internal PRs with substantial generated code, using only approved zero-retention endpoints, and keeping usage strictly opt-in."
     options: [consent, abstain, objection]
     closing_in_days: 6
     votes:
-      - {person: noah, choice: consent, reason: "Balances autonomy with financial transparency."}
-      - {person: luca, choice: consent, reason: "Prevents costly bottling-line downtime."}
-      - {person: yuki, choice: consent, reason: "Makes wholesale campaigns much smoother."}
-      - {person: jamie, choice: consent, reason: "Clear guardrails and monthly visibility."}
-      - {person: ines, choice: consent, reason: "Great step toward deeper self-management."}
+      - {person: lukas, choice: consent, reason: "Protects client confidentiality while respecting engineer autonomy."}
+      - {person: tomas, choice: consent, reason: "Clear rules unblock teams whose clients want AI-accelerated testing."}
+      - {person: devon, choice: consent}
+      - {person: kenji, choice: objection, reason: "Need to separate codebase research/triage from patch generation per upstream community rules, and add an internal PR disclosure norm."}
+      - {person: amara, choice: consent, reason: "Opt-in guarantee is essential."}
+      - {person: sofia, choice: consent}
+      - {person: priya, choice: consent}
+      - {person: elena, choice: consent}
+    vote_changes:
+      - {person: kenji, choice: consent, reason: "The research vs. patch distinction and PR disclosure note address my concern—safe enough to try for 6 months!"}
 
-  - key: surplus_dot_vote
-    discussion: surplus_allocation
-    actor: noah
-    poll_type: dot_vote
-    title: "Where should we invest our €15,000 Q3 cooperative surplus?"
-    details: "Spread your 6 points across the options below. Top two priorities will move to concrete proposals."
-    points_per_voter: 6
-    options:
-      - "Electric cargo van lease deposit (zero-emission cafe deliveries)"
-      - "Automated bottle-washing & returnable glass equipment"
-      - "Member training & sociocracy facilitation fund"
-      - "Extra 5% contribution to cooperative solidarity reserve"
-    closing_in_days: 8
-    votes:
-      - {person: noah, choice: {"Extra 5% contribution to cooperative solidarity reserve": 3, "Automated bottle-washing & returnable glass equipment": 3}, reason: "Strengthens our buffer while backing the glass trial."}
-      - {person: alex, choice: {"Automated bottle-washing & returnable glass equipment": 4, "Electric cargo van lease deposit (zero-emission cafe deliveries)": 2}, reason: "Cafes are eager for returnable glass."}
-      - {person: samira, choice: {"Automated bottle-washing & returnable glass equipment": 4, "Member training & sociocracy facilitation fund": 2}, reason: "Proper washing gear makes the glass trial sustainable."}
-      - {person: matej, choice: {"Electric cargo van lease deposit (zero-emission cafe deliveries)": 5, "Extra 5% contribution to cooperative solidarity reserve": 1}, reason: "Our old diesel van is costing us in repairs."}
-      - {person: ines, choice: {"Member training & sociocracy facilitation fund": 4, "Extra 5% contribution to cooperative solidarity reserve": 2}, reason: "Investing in our new members' facilitation skills."}
-      - {person: yuki, choice: {"Electric cargo van lease deposit (zero-emission cafe deliveries)": 3, "Automated bottle-washing & returnable glass equipment": 3}, reason: "Both reinforce our sustainability story."}
-
-  - key: retreat_rsvp
+  - key: retreat_dates_time_poll
     discussion: autumn_retreat
-    actor: ines
-    poll_type: count
-    title: "RSVP: I'll be at the Autumn Co-op Open Space Day"
-    details: "Let us know if you're coming so we can confirm catering numbers and train carpools."
-    options: [accept, decline]
-    closing_in_days: 10
+    actor: amara
+    poll_type: meeting
+    title: "Which week works best for the San Sebastián Annual Retreat?"
+    details: "Mark every start date you can travel (or join remote plenary sessions). We'll lock in the highest-attendance week so folks can book flights and childcare early."
+    closing_in_days: 9
+    meeting_times:
+      - {day_offset: 28, hour: 9}
+      - {day_offset: 35, hour: 9}
+      - {day_offset: 42, hour: 9}
     votes:
-      - {person: ines, choice: accept, reason: "Bringing coffee thermoses and flipcharts!"}
-      - {person: jamie, choice: accept, reason: "I'll be there—taking the 8:40 train."}
-      - {person: alex, choice: accept}
-      - {person: samira, choice: accept}
-      - {person: noah, choice: accept}
-      - {person: yuki, choice: accept, reason: "Excited to co-host the 2027 wholesale session."}
-      - {person: luca, choice: decline, reason: "Family wedding that weekend—please share the notes!"}
+      - {person: amara, scores: [2, 2, 2], reason: "Flexible across all three weeks."}
+      - {person: sofia, scores: [2, 2, 1]}
+      - {person: matej, scores: [0, 2, 2], reason: "School autumn break is week 1 in Ljubljana, so week 2 or 3 is much easier."}
+      - {person: priya, scores: [1, 2, 2]}
+      - {person: devon, scores: [2, 2, 1]}
+      - {person: hannah, scores: [1, 2, 2]}
+      - {person: kenji, scores: [1, 2, 0], reason: "Linux Plumbers conference overlaps week 3—week 2 is ideal."}
+      - {person: elena, scores: [2, 2, 2]}
+      - {person: tomas, scores: [1, 2, 2]}
+      - {person: lukas, scores: [2, 2, 1]}
+
+  - key: retreat_format_sense_check
+    discussion: autumn_retreat
+    actor: amara
+    poll_type: proposal
+    title: "Sense check: 4-day Open Space + Working Group format in San Sebastián"
+    details: "Before we pay the venue deposit, how are you feeling about the proposed 4-day schedule (arrival Tuesday, Open Space Wednesday, Area/WG deep dives Thursday, retros Friday)?"
+    options: [looks_good, could_be_better, needs_a_rethink]
+    closing_in_days: 9
+    votes:
+      - {person: amara, choice: looks_good}
+      - {person: sofia, choice: looks_good, reason: "Great balance of structured Assembly time and unstructured hallway conversations."}
+      - {person: tomas, choice: looks_good, reason: "Keeping Tuesday morning clear for jet-lag recovery is huge."}
+      - {person: hannah, choice: looks_good}
+      - {person: devon, choice: looks_good}
+      - {person: matej, choice: could_be_better, reason: "Love the structure—let's make sure the Wednesday State-of-the-Co-op is streamed cleanly for folks who can't travel."}
+      - {person: priya, choice: looks_good}
+      - {person: elena, choice: looks_good}
 
 poll_comments:
-  - key: workspace_reply_alex
-    poll: workspace_consent
-    parent_vote_by: samira
-    actor: alex
-    body: "@samira_oatmilk Spoke with the landlord this morning—they agreed to include an acoustic partition for a private meeting room in the fit-out at no extra rent. Updated the proposal!"
-  - key: workspace_reply_samira
-    poll: workspace_consent
-    reply_to: workspace_reply_alex
-    actor: samira
-    body: "@alex_oatmilk That's awesome—changing my vote to Consent now."
+  - key: ai_policy_reply_lukas
+    poll: ai_policy_consent
+    parent_vote_by: kenji
+    actor: lukas
+    body: "@kenji_kestrel Updated the proposal text with both changes—explicit research vs. patch-generation split per upstream project, plus an 'AI-assisted' note on internal PRs. Ready for another look!"
+  - key: ai_policy_reply_kenji
+    poll: ai_policy_consent
+    reply_to: ai_policy_reply_lukas
+    actor: kenji
+    body: "@lukas_kestrel Appreciate the quick turnaround—switching my vote to Consent."
 
 notifications:
-  - discussion: workspace_move
-    actor: alex
+  - discussion: q3_general_assembly
+    actor: sofia
     kind: new_discussion
-  - poll: financial_agreement_vote
-    actor: noah
+  - poll: ga_compensation_phase2
+    actor: priya
     kind: poll_reminder
-  - poll: surplus_dot_vote
-    actor: noah
+  - poll: ai_policy_consent
+    actor: lukas
     kind: poll_reminder

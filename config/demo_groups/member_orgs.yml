@@ -1,350 +1,369 @@
-name: Metro Civic Alliance
+name: Bayside Sailing Club
 description: |
-  Welcome to the **Metro Civic Alliance** example group—a 340-member civic association and chapter network using Loomio for member-wide community funding votes, working group charters, policy resolutions, and ranked-choice STV Steering Committee elections.
+  Welcome to the **Bayside Sailing Club** example group—a 210-member community dinghy, keelboat, and learn-to-sail club run by an elected volunteer committee.
 
-  Explore how chapters and working groups deliberate transparently and make auditable member decisions without losing people in scattered chat threads.
+  Explore how a member-run club moves approvals out of noisy group chats so monthly committee meetings stay strategic, runs transparent **STV committee elections**, approves regatta budgets with clear Treasurer sign-off, and invites members to allocate club fleet funds together.
 group_privacy: closed
 membership_granted_upon: invitation
 cover_photo: config/demo_groups/assets/member-orgs-cover.jpg
 logo: config/demo_groups/assets/member-orgs-logo.jpg
-facilitator: maya
+facilitator: jo
 
 tags:
   - Start here
-  - Governance
-  - Elections
-  - Community Fund
-  - Policy
+  - Elections & Dues
+  - Regatta & Funding
+  - Safety & Racing
+  - Club Fleet
 
 people:
-  - key: maya
-    name: Maya Morales
-    username: maya_metro
-    email: maya@metrocivic.example
-    title: Co-Chair · Organizing Circle
-    avatar: vue/tests/playwright/assets/avatars/alex-morgan.png
-  - key: carlos
-    name: Carlos Rivera
-    username: carlos_metro
-    email: carlos@metrocivic.example
-    title: Treasurer · Downtown Chapter
-    avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
-  - key: fiona
-    name: Fiona Campbell
-    username: fiona_metro
-    email: fiona@metrocivic.example
-    title: Northside Chapter Delegate
-    avatar: vue/tests/playwright/assets/avatars/samira-patel.png
-  - key: priya
-    name: Priya Deshmukh
-    username: priya_metro
-    email: priya@metrocivic.example
-    title: Westside Chapter Organizer
-    avatar: config/demo_groups/assets/avatar-14.jpg
-  - key: samir
-    name: Samir Haddad
-    username: samir_metro
-    email: samir@metrocivic.example
-    title: Finance Working Group
+  - key: jo
+    name: Jo Callaghan
+    username: jo_bayside
+    email: jo@bayside.example
+    title: Club Commodore
+    avatar: config/demo_groups/assets/avatar-06.jpg
+  - key: ryan
+    name: Ryan Tane
+    username: ryan_bayside
+    email: ryan@bayside.example
+    title: Treasurer & Sponsorships
     avatar: config/demo_groups/assets/avatar-01.jpg
-  - key: tessa
-    name: Tessa Novak
-    username: tessa_metro
-    email: tessa@metrocivic.example
-    title: Communications Working Group
+  - key: mei
+    name: Mei-Ling Zhou
+    username: mei_bayside
+    email: mei@bayside.example
+    title: Head Coach · Dinghy Fleet
+    avatar: config/demo_groups/assets/avatar-02.jpg
+  - key: sam
+    name: Sam Patel
+    username: sam_bayside
+    email: sam@bayside.example
+    title: Club Secretary
     avatar: config/demo_groups/assets/avatar-03.jpg
-  - key: devon
-    name: Devon Brooks
-    username: devon_metro
-    email: devon@metrocivic.example
-    title: Policy Working Group
+  - key: tessa
+    name: Tessa Korhonen
+    username: tessa_bayside
+    email: tessa@bayside.example
+    title: Safety & Boatyard Officer
     avatar: config/demo_groups/assets/avatar-04.jpg
-  - key: linnea
-    name: Linnea Berg
-    username: linnea_metro
-    email: linnea@metrocivic.example
-    title: Eastside Chapter Member
-    avatar: config/demo_groups/assets/avatar-05.jpg
   - key: mateo
     name: Mateo Silva
-    username: mateo_metro
-    email: mateo@metrocivic.example
-    title: Tenant Rights Working Group
-    avatar: config/demo_groups/assets/avatar-06.jpg
-  - key: anika
-    name: Anika Sharma
-    username: anika_metro
-    email: anika@metrocivic.example
-    title: New Member · Southside Chapter
+    username: mateo_bayside
+    email: mateo@bayside.example
+    title: Keelboat Race Captain
+    avatar: config/demo_groups/assets/avatar-05.jpg
+  - key: hannah
+    name: Hannah Brooks
+    username: hannah_bayside
+    email: hannah@bayside.example
+    title: Social Sailing & New Members
+    avatar: config/demo_groups/assets/avatar-08.jpg
+  - key: devon
+    name: Devon Okafor
+    username: devon_bayside
+    email: devon@bayside.example
+    title: Inter-Club & Harbour Liaison
     avatar: config/demo_groups/assets/avatar-07.jpg
+  - key: priya
+    name: Priya Nair
+    username: priya_bayside
+    email: priya@bayside.example
+    title: Youth Learn-to-Sail Lead
+    avatar: config/demo_groups/assets/avatar-10.jpg
+  - key: liam
+    name: Liam MacLeod
+    username: liam_bayside
+    email: liam@bayside.example
+    title: Rescue RIB Skipper & Race Officer
+    avatar: config/demo_groups/assets/avatar-09.jpg
 
 discussions:
-  - key: start_here
-    actor: maya
-    title: "Start here: Explore this Member Organization example group"
+  - key: welcome_club_guide
+    actor: jo
+    title: "Welcome to Bayside Sailing Club — How we make decisions together"
+    pinned: true
     tags: [Start here]
     description: |
-      Welcome to **Metro Civic Alliance**, an example member-owned association and chapter network.
+      Welcome to **Bayside Sailing Club**—home to 210 sailors across our Youth Optimist & Laser fleet, Wednesday twilight keelboats, and weekend learn-to-sail sessions.
 
-      ### What to explore in this group
-      - **2026 Member Vote — Community Contributions Fund:** A member-wide **Dot Vote** allocating $12,000 across 5 member-nominated neighborhood projects.
-      - **AGM Ballot (STV Election & Dues):** Single Transferable Vote ranked-choice election for 2 Steering Committee seats (with candidate bios on the ballot) plus an annual dues resolution.
-      - **Charter for the Community Policy Working Group:** See how a volunteer-capacity concern reshapes a working-group charter before members approve it.
-      - **Policy Sense Check & Resolution — Regional Fair Transit Coalition:** A two-stage flow (closed Sense check → formal endorsement & chapter expense resolution) with a real streetscape photo and attached briefing PDF.
+      We moved club governance here from WhatsApp and email threads so our monthly committee meetings can focus on **strategy and member experience** rather than ticking off routine approvals.
 
-      ---
+      ### How members participate
+      - **Elections & Dues:** Annual committee seats are elected by Single Transferable Vote (STV) so every fleet is fairly represented.
+      - **Regatta & Budget Approvals:** Funding requests include a clear budget PDF and Treasurer reserve check before voting.
+      - **Safety & Racing Protocols:** Race officers, coaches, and rescue-RIB skippers shape on-water rules asynchronously before we lock them in.
+      - **Annual Club Fleet Fund:** Every financial member gets 6 dot-vote points to help prioritize where club surplus goes.
 
-      ### Ready to try this with your own association, union, or network?
-      1. **Start a free trial** and invite your **Organizing Circle or chapter leads (3–6 people)** first.
-      2. **Run one real member poll** (a community fund Dot Vote, working-group charter, or meeting time poll) through to an Outcome.
-      3. **Invite all members** once your core organizers see how clean the participation record is.
+      *Tip:* You can reply to any notification email directly from your inbox, or click through to vote in seconds on your phone.
+    comments:
+      - key: welcome_c1
+        actor: sam
+        body: "Quick reminder for new members: you don't need to be on the committee to comment or suggest ideas! Just tag `@jo_bayside` or `@sam_bayside` if you'd like help setting up a member proposal."
+        reactions:
+          - {person: jo, emoji: "💛"}
+          - {person: hannah, emoji: "🙌"}
+          - {person: mateo, emoji: "👍"}
 
-  - key: community_contributions_vote
-    actor: carlos
-    title: "2026 Member Vote: Community Contributions Fund ($12,000)"
-    tags: [Community Fund]
+  - key: committee_election_2026
+    actor: sam
+    title: "2026 Annual Committee Election (STV) & Membership Dues"
+    tags: [Elections & Dues]
     description: |
-      Every year we allocate **15% of membership dues surplus ($12,000 USD)** to local mutual-aid and civic projects nominated by members.
+      It's time for our annual member ballot! All financial members are eligible to vote on two items below:
 
-      Five projects met our eligibility criteria (volunteer-led, local impact, open financial reporting). Use the **Dot Vote** below to distribute your **6 points** across the projects you most want Metro Civic Alliance to fund this year—funding is distributed proportionally to the top three projects.
+      ### 1. Elect 3 Committee Members (Single Transferable Vote — STV)
+      Five members have been nominated for three open 2-year committee seats. Rank candidates in order of preference (1 = highest). STV ensures balanced representation across our dinghy, keelboat, social, and youth fleets.
 
-  - key: steering_election
-    actor: maya
-    title: "AGM Ballot: Elect 2 Steering Committee Representatives (STV) & Annual Dues"
-    tags: [Elections, Governance]
-    description: |
-      Two seats on the Steering Committee are open for a 12-month term as part of our Annual General Meeting, alongside our annual membership dues resolution.
+      - **Mei-Ling Zhou** — Head Dinghy Coach; focus on coaching pathways and winter racing safety.
+      - **Devon Okafor** — Harbour liaison; focus on reciprocal moorings and shared slipway access.
+      - **Priya Nair** — Youth lead; focus on school learn-to-sail days and youth scholarships.
+      - **Mateo Silva** — Keelboat captain; focus on regatta logistics and boatyard maintenance.
+      - **Hannah Brooks** — Social sailing lead; focus on welcoming beginners and Friday twilight BBQs.
 
-      ### Steering Committee Candidates
-      - **Priya Deshmukh (Westside Chapter):** 4 years organizing local transit forums; focused on volunteer onboarding and chapter coordination.
-      - **Samir Haddad (Downtown Chapter):** Former nonprofit treasurer; focused on transparent quarterly budget-vs-actual reporting.
-      - **Tessa Novak (Northside Chapter):** Communications lead; focused on cross-chapter newsletters and coalition partnerships.
+      ### 2. Set 2026–27 Annual Membership Dues
+      With marina berthage and marine insurance rising 8%, the committee proposes adjusting standard annual dues from **$150 to $165**, while keeping our **$75 Student / Concession / Hardship tier** unchanged.
+    comments:
+      - key: elec_c1
+        actor: hannah
+        body: "So glad we're keeping the $75 concession tier unchanged—several university sailors told me that's what made joining Bayside possible this season."
+        reactions:
+          - {person: priya, emoji: "💛"}
+          - {person: jo, emoji: "👍"}
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_bayside Agreed! Even with the $75 tier unchanged, the $15 adjustment on standard memberships covers our berthage and insurance increase with $1,400 to spare."
 
-      We use **Single Transferable Vote (STV)** ranked-choice voting with a **50% quorum** so round-by-round vote transfers remain transparent and auditable. *(Organizations with both voting members and non-voting observers can mark voting members as **Delegates** so only eligible voters cast ballots.)*
-
-  - key: policy_wg_charter
-    actor: devon
-    title: "Proposal: Charter for the Community Policy Working Group"
-    tags: [Governance, Policy]
-    description: |
-      Over the past six months, ad-hoc policy requests have landed on the Organizing Circle without clear ownership. Several members volunteered to reboot a dedicated **Community Policy Working Group** with a clear mandate and budget ceiling.
-
-      ### Draft Charter Highlights
-      - **Mandate:** Draft city-council submissions and coalition endorsement briefs for full-member review.
-      - **Membership:** Open to any active member; minimum 3 core stewards to remain active.
-      - **Spending authority:** Up to $500 per quarter for town-hall room hire and printed flyers, reported in the quarterly Finance update.
-
-      Please share any concerns or amendments below before we adopt the charter.
-
-  - key: transit_campaign_endorsement
-    actor: fiona
-    title: "Policy Resolution: Endorse the Regional Fair Transit Coalition"
-    tags: [Policy]
+  - key: nationals_regatta_funding
+    actor: mateo
+    title: "Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000)"
+    tags: [Regatta & Funding]
     files:
-      - config/demo_groups/assets/Metro-BRT-Corridor-Briefing-2026.pdf
+      - config/demo_groups/assets/Bayside-Regatta-Budget-2026.pdf
     description: |
-      Following last week's **Sense Check** (where 85% of respondents supported endorsing the East–West Bus Rapid Transit corridor provided outer-neighborhood stops were included), the Organizing Circle and Northside Chapter have prepared a formal endorsement resolution and a **$450 campaign-fund request** for a local town hall. The full corridor briefing PDF is attached below.
+      Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-      ![Dedicated bus rapid transit boarding platform and protected street corridor](demo-asset:config/demo_groups/assets/member-orgs-transit.jpg)
+      Rather than bouncing spreadsheets back and forth over email, the full cost breakdown and Treasurer reserve check are attached as a 1-page PDF above.
 
-      Please review the briefing and cast your vote on the formal resolution below.
+      ### Summary (USD)
+      | Item | Cost |
+      | :--- | ---: |
+      | Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+      | Multi-boat trailer haulage & slipway crane fees | $1,450 |
+      | Coach & rescue RIB fuel + race marks | $450 |
+      | Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+      | **Total** | **$5,000** |
+      | *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+      | **Net request from Club Regatta Reserve** | **$2,800** |
+    comments:
+      - key: regatta_c1
+        actor: ryan
+        body: "Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve—safely above our $8,000 emergency rescue-boat & moorings floor."
+        reactions:
+          - {person: jo, emoji: "👏"}
+          - {person: mateo, emoji: "🙌"}
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_bayside Love seeing 8 dedicated youth/hardship travel grants built directly into the regatta budget instead of handled ad hoc!"
 
-comments:
-  - discussion: community_contributions_vote
-    key: contrib_q
-    actor: anika
-    body: "@carlos_metro As a newer member—do we have to spend all 6 points, or can we put all 6 on one project if we feel strongly about it?"
-  - discussion: community_contributions_vote
-    actor: carlos
-    reply_to: contrib_q
-    body: "@anika_metro Welcome to the alliance! You can spread your 6 points however you like—all 6 on one project, or 2-2-2 across three. Whatever best reflects your priorities."
-    reactions:
-      - {person: anika, emoji: "❤️"}
-      - {person: maya, emoji: "👍"}
+  - key: winter_safety_policy
+    actor: tessa
+    title: "Winter Twilight Racing & On-Water Safety Protocol (May–September)"
+    tags: [Safety & Racing]
+    description: |
+      With daylight shortening and harbour water temperatures dropping, our race officers and rescue-RIB skippers are finalizing the **Winter Safety & Racing Protocol** (May–September).
 
-  - discussion: steering_election
-    actor: carlos
-    body: "Reminder that in STV you don't have to rank every candidate—just rank as many as you want in order of preference."
-    reactions:
-      - {person: linnea, emoji: "👍"}
+      ![Bayside club yacht sailing at dusk](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
 
-  - discussion: policy_wg_charter
-    key: wg_capacity_q
-    actor: linnea
-    body: "@devon_metro Love the clarity here, but what happens if a working group drops below 3 active volunteers mid-year? We had a tech group stall out last year and nobody knew who held the passwords."
-  - discussion: policy_wg_charter
-    actor: devon
-    reply_to: wg_capacity_q
-    body: "@linnea_metro Really important point—I'll add a sunset/handover clause requiring shared credentials in our vault and a 60-day check-in with the Organizing Circle if active stewards drop below 3."
-    reactions:
-      - {person: linnea, emoji: "🙌"}
-      - {person: maya, emoji: "💡"}
-      - {person: samir, emoji: "👍"}
+      ### Proposed winter rules
+      1. **Rescue RIB on water** for every club race or training session with 3+ dinghies launched.
+      2. **PFDs & working VHF channel 77** mandatory for all boats launching after 16:30.
+      3. **Signed shore-sheet log** (boat name, crew count, expected return) before leaving the slipway.
+      4. **Wind cutoff:** Automatic inner-bay course fallback if sustained gusts exceed 22 knots.
 
-  - discussion: transit_campaign_endorsement
-    actor: maya
-    body: "@fiona_metro Thanks for incorporating the Sense Check feedback on outer-ring feeder buses into the coalition letter before bringing this to a formal vote."
-    reactions:
-      - {person: fiona, emoji: "❤️"}
-      - {person: priya, emoji: "👍"}
+      Quick sense check first, then a formal committee vote below.
+    comments:
+      - key: safety_c1
+        actor: liam
+        body: "As one of the rescue-RIB skippers, I back all four points—**one concern though**: in June/July we only have 3 licensed RIB skippers, so requiring a RIB for *every* 3-dinghy Saturday morning drill could force last-minute cancellations if someone is sick. Could we allow experienced adult sailors to run a buddy-sail inside the sheltered inner bay when wind is under 12 knots?"
+        reactions:
+          - {person: mei, emoji: "👀"}
+          - {person: tessa, emoji: "👍"}
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_bayside Super practical catch—I've updated the proposal below to allow sheltered inner-bay buddy-sailing under 12 knots for adult crews when no RIB skipper is available, while keeping the RIB mandatory for youth sessions and open-harbour racing. Does that work?"
+        reactions:
+          - {person: liam, emoji: "🙏"}
+          - {person: mei, emoji: "👏"}
+
+  - key: equipment_fund_dot_vote
+    actor: ryan
+    title: "Member Vote: Allocate $12,000 Club Fleet & Season Fund"
+    tags: [Club Fleet]
+    description: |
+      Thanks to strong summer regatta fundraising and a healthy surplus this year, we have **$12,000 USD** to invest back into the club for the 2026–27 season.
+
+      Five member-nominated projects met our safety and budget criteria. Use the **Dot Vote** below to spread your **6 points** across the priorities that matter most to you—the top two items will be funded in full this spring.
+    comments:
+      - key: equip_c1
+        actor: devon
+        body: "Our neighbouring harbour club offered to split slipway winch and ramp maintenance 50/50 if we upgrade the shared boatyard racks—so that option stretches our budget even further."
+        reactions:
+          - {person: ryan, emoji: "💡"}
+          - {person: jo, emoji: "👍"}
 
 polls:
-  - key: quarterly_assembly_time
-    discussion: start_here
-    actor: maya
-    poll_type: meeting
-    title: "When works for our Q3 All-Chapter Organizing Call?"
-    details: "Pick all times that work for your chapter. Loomio adjusts automatically for each member's time zone."
-    meeting_duration: 60
-    closing_in_days: 5
-    meeting_times:
-      - {day_offset: 2, hour: 17}
-      - {day_offset: 3, hour: 18}
-      - {day_offset: 4, hour: 19}
-      - {day_offset: 6, hour: 11}
-    votes:
-      - {person: maya, scores: [2, 2, 1, 1], reason: "Tuesday or Wednesday evening works best."}
-      - {person: carlos, scores: [2, 2, 2, 0]}
-      - {person: fiona, scores: [1, 2, 2, 2], reason: "Wednesday evening or Saturday morning."}
-      - {person: priya, scores: [2, 2, 0, 2], reason: "Can't make Thursday evening."}
-      - {person: samir, scores: [2, 2, 1, 1], reason: "Tuesday or Wednesday works."}
-      - {person: tessa, scores: [1, 2, 2, 0], reason: "Wednesday or Thursday evening preferred."}
-      - {person: devon, scores: [2, 2, 2, 1]}
-      - {person: linnea, scores: [0, 2, 2, 2], reason: "Wednesday onward works for Eastside."}
-      - {person: mateo, scores: [2, 2, 1, 2], reason: "Wednesday evening works great."}
-      - {person: anika, scores: [1, 2, 2, 2], reason: "Excited to join my first all-chapter call!"}
-
-  - key: community_fund_dot_vote
-    discussion: community_contributions_vote
-    actor: carlos
-    poll_type: dot_vote
-    title: "Allocate our $12,000 Community Contributions Fund"
-    details: "Spread your 6 points across the 5 member-nominated local projects. Top three projects share the $12,000 fund proportionally."
-    points_per_voter: 6
-    options:
-      - "Southside Tenant Legal Clinic (free eviction defense)"
-      - "Open-Source Civic Budget Tracker (local volunteer devs)"
-      - "Westside Community Tool Library & Repair Cafe"
-      - "Youth Climate & Transit Fellows Stipends"
-      - "Neighborhood Multilingual Voter Guides"
-    closing_in_days: 8
-    votes:
-      - {person: maya, choice: {"Southside Tenant Legal Clinic (free eviction defense)": 3, "Neighborhood Multilingual Voter Guides": 3}, reason: "Direct impact for renters and immigrant families."}
-      - {person: carlos, choice: {"Open-Source Civic Budget Tracker (local volunteer devs)": 3, "Southside Tenant Legal Clinic (free eviction defense)": 3}, reason: "Transparency tools plus direct tenant support."}
-      - {person: fiona, choice: {"Youth Climate & Transit Fellows Stipends": 4, "Westside Community Tool Library & Repair Cafe": 2}, reason: "Investing in young local organizers."}
-      - {person: priya, choice: {"Westside Community Tool Library & Repair Cafe": 4, "Neighborhood Multilingual Voter Guides": 2}, reason: "The repair cafe brought 90 neighbors together last month."}
-      - {person: samir, choice: {"Open-Source Civic Budget Tracker (local volunteer devs)": 4, "Southside Tenant Legal Clinic (free eviction defense)": 2}, reason: "Reusable civic infrastructure."}
-      - {person: mateo, choice: {"Southside Tenant Legal Clinic (free eviction defense)": 5, "Neighborhood Multilingual Voter Guides": 1}, reason: "Eviction filings are up 20% this quarter."}
-      - {person: anika, choice: {"Neighborhood Multilingual Voter Guides": 3, "Youth Climate & Transit Fellows Stipends": 3}, reason: "Helps bring new neighbors into local democracy."}
-
-  - key: steering_committee_stv
-    discussion: steering_election
-    actor: maya
+  - key: committee_stv_election
+    discussion: committee_election_2026
+    actor: sam
     poll_type: stv
-    title: "Elect 2 Steering Committee Representatives (STV)"
-    details: "Rank candidates in order of preference (1st, 2nd, 3rd). 50% quorum required."
-    stv_seats: 2
+    title: "Elect 3 Committee Members (Single Transferable Vote — STV)"
+    details: "Rank the 5 candidates in order of preference (1st choice, 2nd choice, etc.). Three seats are open; 50% member quorum required."
+    stv_seats: 3
     stv_method: meek
     stv_quota: droop
     quorum_pct: 50
-    hide_results: until_closed
     options:
-      - "Priya Deshmukh (Westside Chapter)"
-      - "Samir Haddad (Downtown Chapter)"
-      - "Tessa Novak (Northside Chapter)"
+      - "Mei-Ling Zhou (Dinghy Coaching)"
+      - "Devon Okafor (Harbour & Moorings)"
+      - "Priya Nair (Youth Learn-to-Sail)"
+      - "Mateo Silva (Keelboats & Logistics)"
+      - "Hannah Brooks (Social & New Members)"
     closing_in_days: 9
     votes:
-      - {person: maya, choice: {"Priya Deshmukh (Westside Chapter)": 1, "Samir Haddad (Downtown Chapter)": 2, "Tessa Novak (Northside Chapter)": 3}, reason: "Strong chapter coordination plus financial rigor."}
-      - {person: carlos, choice: {"Samir Haddad (Downtown Chapter)": 1, "Tessa Novak (Northside Chapter)": 2, "Priya Deshmukh (Westside Chapter)": 3}, reason: "Samir's finance background is huge for our audit."}
-      - {person: fiona, choice: {"Tessa Novak (Northside Chapter)": 1, "Priya Deshmukh (Westside Chapter)": 2}, reason: "Both have deep grassroots chapter experience."}
-      - {person: devon, choice: {"Priya Deshmukh (Westside Chapter)": 1, "Tessa Novak (Northside Chapter)": 2, "Samir Haddad (Downtown Chapter)": 3}}
-      - {person: linnea, choice: {"Samir Haddad (Downtown Chapter)": 1, "Priya Deshmukh (Westside Chapter)": 2}}
+      - {person: jo, choice: {"Mei-Ling Zhou (Dinghy Coaching)": 1, "Priya Nair (Youth Learn-to-Sail)": 2, "Hannah Brooks (Social & New Members)": 3, "Devon Okafor (Harbour & Moorings)": 4}, reason: "Strong balance of coaching, youth growth, and new-member welcome."}
+      - {person: ryan, choice: {"Mateo Silva (Keelboats & Logistics)": 1, "Devon Okafor (Harbour & Moorings)": 2, "Mei-Ling Zhou (Dinghy Coaching)": 3}}
+      - {person: tessa, choice: {"Mei-Ling Zhou (Dinghy Coaching)": 1, "Mateo Silva (Keelboats & Logistics)": 2, "Devon Okafor (Harbour & Moorings)": 3}, reason: "Boatyard and coaching coordination are top priorities this year."}
+      - {person: sam, choice: {"Priya Nair (Youth Learn-to-Sail)": 1, "Hannah Brooks (Social & New Members)": 2, "Mei-Ling Zhou (Dinghy Coaching)": 3}}
+      - {person: liam, choice: {"Mateo Silva (Keelboats & Logistics)": 1, "Mei-Ling Zhou (Dinghy Coaching)": 2, "Devon Okafor (Harbour & Moorings)": 3}}
+      - {person: hannah, choice: {"Hannah Brooks (Social & New Members)": 1, "Priya Nair (Youth Learn-to-Sail)": 2, "Devon Okafor (Harbour & Moorings)": 3}}
+      - {person: devon, choice: {"Devon Okafor (Harbour & Moorings)": 1, "Priya Nair (Youth Learn-to-Sail)": 2, "Hannah Brooks (Social & New Members)": 3}}
+      - {person: priya, choice: {"Priya Nair (Youth Learn-to-Sail)": 1, "Mei-Ling Zhou (Dinghy Coaching)": 2, "Hannah Brooks (Social & New Members)": 3}}
+      - {person: mei, choice: {"Mei-Ling Zhou (Dinghy Coaching)": 1, "Devon Okafor (Harbour & Moorings)": 2, "Priya Nair (Youth Learn-to-Sail)": 3}}
 
-  - key: annual_dues_proposal
-    discussion: steering_election
-    actor: carlos
+  - key: annual_dues_2026
+    discussion: committee_election_2026
+    actor: ryan
     poll_type: proposal
-    title: "Motion: Set 2026 sliding-scale membership dues ($25–$60/yr + automatic hardship waiver)"
-    details: "Adjust standard annual dues from $35 to $45 to cover rising hall-hire costs, while keeping the $25 low-income tier and automatic no-questions-asked hardship waiver."
+    title: "Motion: Set 2026–27 Annual Dues at $165 standard / $75 student & hardship"
+    details: "Adjust standard annual membership from $150 to $165 to cover marina berthage and marine insurance increases, keeping the $75 student/concession/hardship tier unchanged."
     options: [agree, abstain, disagree]
     quorum_pct: 50
     closing_in_days: 9
     votes:
-      - {person: carlos, choice: agree, reason: "Keeps our operating budget balanced without excluding anyone."}
-      - {person: fiona, choice: agree, reason: "Keeping the automatic hardship waiver explicit makes this easy to back."}
-      - {person: maya, choice: agree}
-      - {person: samir, choice: agree, reason: "Covers our projected 2026 insurance and venue costs cleanly."}
+      - {person: ryan, choice: agree, reason: "Keeps our operating budget balanced without touching reserves."}
+      - {person: jo, choice: agree}
+      - {person: hannah, choice: agree, reason: "Protecting the $75 tier keeps sailing accessible."}
+      - {person: sam, choice: agree}
+      - {person: mei, choice: agree}
       - {person: mateo, choice: agree}
+      - {person: tessa, choice: agree}
+      - {person: priya, choice: agree}
 
-  - key: policy_wg_charter_vote
-    discussion: policy_wg_charter
-    actor: devon
+  - key: nationals_funding_vote
+    discussion: nationals_regatta_funding
+    actor: mateo
     poll_type: proposal
-    title: "Adopt the Community Policy Working Group Charter"
-    details: "Charter the Community Policy Working Group with a $500/quarter event & flyer budget and open membership."
-    revised_details: "Updated after member feedback: Charter the Community Policy Working Group (min. 3 active stewards, $500/quarter budget, shared credentials in the org password vault, and a 60-day Organizing Circle check-in if active stewards drop below 3)."
-    options: [agree, abstain, disagree, block]
-    closing_in_days: 6
-    votes:
-      - {person: devon, choice: agree, reason: "Gives policy volunteers a clear mandate and budget."}
-      - {person: maya, choice: agree, reason: "Relieves bottlenecks on the Organizing Circle."}
-      - {person: linnea, choice: disagree, reason: "Needs a handover/sunset clause and shared vault requirement so accounts don't get stranded if volunteers burn out."}
-      - {person: tessa, choice: agree, reason: "Will make our council submissions much faster."}
-    vote_changes:
-      - {person: linnea, choice: agree, reason: "The 60-day check-in and shared vault clause solve my concern—happy to support @devon_metro!"}
-
-  - key: transit_sense_check
-    discussion: transit_campaign_endorsement
-    actor: fiona
-    poll_type: proposal
-    title: "Sense check: Should we endorse the Fair Transit Coalition?"
-    details: "Early temperature check before drafting the formal endorsement letter and Northside town-hall budget."
-    options: [looks_good, could_be_better, needs_a_rethink]
-    closing_in_days: 7
-    closed: true
-    outcome: |
-      **Sense Check Result:** Strong support (5 Looks good, 1 Could be better). Members asked that the endorsement letter explicitly highlight outer-neighborhood feeder bus connections—now included in the formal resolution below.
-    votes:
-      - {person: fiona, choice: looks_good, reason: "High impact ahead of next month's council budget hearing."}
-      - {person: maya, choice: looks_good, reason: "Strong alignment with our transit equity platform."}
-      - {person: priya, choice: could_be_better, reason: "Supportive if our endorsement letter explicitly calls for outer-neighborhood feeder routes too."}
-      - {person: mateo, choice: looks_good, reason: "Huge win for working-class commuters."}
-      - {person: tessa, choice: looks_good, reason: "Great coalition visibility."}
-      - {person: anika, choice: looks_good, reason: "Our neighborhood desperately needs faster buses."}
-
-  - key: transit_endorsement_vote
-    discussion: transit_campaign_endorsement
-    actor: fiona
-    poll_type: proposal
-    title: "Formal Resolution: Endorse Fair Transit Coalition & approve $450 Northside town hall"
-    details: "Sign on as a founding endorser (including outer-ring feeder bus language) and approve $450 from the Campaign Fund for Northside Chapter venue hire and bilingual flyers (see attached briefing PDF)."
+    title: "Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships (with $2,200 sponsorship)"
+    details: "Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants (see attached PDF)."
     options: [agree, abstain, disagree]
+    quorum_pct: 50
     closing_in_days: 5
     votes:
-      - {person: fiona, choice: agree, reason: "Feeder bus language is now in the coalition letter."}
-      - {person: priya, choice: agree, reason: "Thanks for adding the outer-ring feeder routes—full support now!"}
-      - {person: carlos, choice: agree, reason: "$450 fits comfortably in the Campaign Fund."}
-      - {person: maya, choice: agree}
+      - {person: mateo, choice: agree, reason: "Locks in early-bird entry fees before Friday's cutoff."}
+      - {person: ryan, choice: agree, reason: "Leaves $8,600 in reserve—above our $8,000 floor."}
+      - {person: jo, choice: agree}
+      - {person: mei, choice: agree, reason: "Our youth dinghy sailors have been training hard all winter."}
+      - {person: priya, choice: agree, reason: "Thank you for including the 8 travel grants!"}
+      - {person: sam, choice: agree}
+      - {person: tessa, choice: agree}
+      - {person: hannah, choice: agree}
+
+  - key: winter_safety_sense_check
+    discussion: winter_safety_policy
+    actor: tessa
+    poll_type: proposal
+    title: "Sense check: Winter Twilight Racing & On-Water Safety Protocol"
+    details: "Quick check with race officers, coaches, and RIB skippers before we lock in the formal May–September protocol."
+    options: [looks_good, could_be_better, needs_a_rethink]
+    closing_in_days: 6
+    closed: true
+    outcome: |
+      **Sense Check Result:** Broad support (6 Looks good, 1 Could be better). Incorporated `@liam_bayside`'s sheltered inner-bay buddy-sailing exception for calm mornings under 12 knots into the formal motion below.
+    votes:
+      - {person: tessa, choice: looks_good}
+      - {person: mei, choice: looks_good, reason: "Clear 22-knot cutoff saves a lot of weekend guesswork."}
+      - {person: liam, choice: could_be_better, reason: "Need an inner-bay calm-water buddy exception for adult crews when RIB skippers are short."}
+      - {person: jo, choice: looks_good}
+      - {person: mateo, choice: looks_good}
+      - {person: devon, choice: looks_good}
+      - {person: hannah, choice: looks_good}
+
+  - key: winter_safety_motion
+    discussion: winter_safety_policy
+    actor: tessa
+    poll_type: proposal
+    title: "Motion: Adopt 2026 Winter Safety & Racing Protocol"
+    details: "Adopt the 4-point winter protocol: rescue RIB for all 3+ dinghy sessions, mandatory PFDs & VHF ch. 77 after 16:30, signed shore-sheet log, and 22-knot inner-bay fallback."
+    revised_details: "Updated after RIB-skipper feedback: Adopt the 2026 Winter Safety Protocol—rescue RIB mandatory for youth sessions and open-harbour racing (sheltered inner-bay buddy sailing permitted for adult crews under 12 knots when a RIB skipper is unavailable), mandatory PFDs & VHF ch. 77, signed shore-sheet log, and 22-knot fallback."
+    options: [agree, abstain, disagree]
+    closing_in_days: 6
+    votes:
+      - {person: tessa, choice: agree}
+      - {person: mei, choice: agree}
+      - {person: liam, choice: disagree, reason: "Needs the sheltered inner-bay calm-water buddy exception so adult crews don't cancel 9am drills when only 2 RIB skippers are in town."}
+      - {person: jo, choice: agree}
+      - {person: mateo, choice: agree}
+      - {person: devon, choice: agree}
+      - {person: sam, choice: agree}
+    vote_changes:
+      - {person: liam, choice: agree, reason: "Updated calm-water inner-bay clause solves it—happy to support!"}
+
+  - key: equipment_dot_vote
+    discussion: equipment_fund_dot_vote
+    actor: ryan
+    poll_type: dot_vote
+    title: "Allocate our $12,000 Club Fleet & Season Fund"
+    details: "Distribute your 6 points across the five member-nominated priorities below. Top two priorities will be funded this spring."
+    points_per_voter: 6
+    options:
+      - "2 new club Optimist training dinghies & sail sets"
+      - "Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)"
+      - "Youth & high-school learn-to-sail scholarships"
+      - "Rescue RIB outboard motor service & handheld VHF radios"
+      - "Clubhouse deck awning & regatta start-line flags"
+    closing_in_days: 8
+    votes:
+      - {person: jo, choice: {"Youth & high-school learn-to-sail scholarships": 3, "Rescue RIB outboard motor service & handheld VHF radios": 3}, reason: "Safety gear first, plus growing our youth pipeline."}
+      - {person: ryan, choice: {"Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)": 4, "Rescue RIB outboard motor service & handheld VHF radios": 2}}
+      - {person: mei, choice: {"2 new club Optimist training dinghies & sail sets": 4, "Youth & high-school learn-to-sail scholarships": 2}, reason: "Fresh club dinghies help beginners get on the water immediately."}
+      - {person: tessa, choice: {"Rescue RIB outboard motor service & handheld VHF radios": 4, "Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)": 2}}
+      - {person: devon, choice: {"Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)": 5, "Youth & high-school learn-to-sail scholarships": 1}, reason: "50/50 cost split doubles our money."}
+      - {person: priya, choice: {"Youth & high-school learn-to-sail scholarships": 4, "2 new club Optimist training dinghies & sail sets": 2}}
+      - {person: hannah, choice: {"Clubhouse deck awning & regatta start-line flags": 3, "Youth & high-school learn-to-sail scholarships": 3}}
+      - {person: mateo, choice: {"2 new club Optimist training dinghies & sail sets": 3, "Clubhouse deck awning & regatta start-line flags": 3}}
+      - {person: liam, choice: {"Rescue RIB outboard motor service & handheld VHF radios": 5, "Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)": 1}}
 
 poll_comments:
-  - key: wg_reply_devon
-    poll: policy_wg_charter_vote
-    parent_vote_by: linnea
-    actor: devon
-    body: "@linnea_metro Added the shared vault rule and 60-day check-in clause to the charter—let me know if that covers it!"
-  - key: wg_reply_linnea
-    poll: policy_wg_charter_vote
-    reply_to: wg_reply_devon
-    actor: linnea
-    body: "@devon_metro Spot on—updating my vote to Agree now."
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_bayside Added the sheltered inner-bay calm-water (<12kt) buddy exception for adult crews to the motion—ready for another look!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_bayside Spot on—switching my vote to Agree now."
 
 notifications:
-  - discussion: community_contributions_vote
-    actor: carlos
+  - discussion: committee_election_2026
+    actor: sam
     kind: new_discussion
-  - poll: steering_committee_stv
-    actor: maya
+  - poll: nationals_funding_vote
+    actor: mateo
     kind: poll_reminder
-  - poll: transit_endorsement_vote
-    actor: fiona
+  - poll: equipment_dot_vote
+    actor: ryan
     kind: poll_reminder

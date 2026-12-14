@@ -1,8 +1,8 @@
 name: Harbour Community Trust Board
 description: |
-  Welcome to the **Harbour Community Trust Board** example group—a 9-trustee nonprofit board using Loomio to run calmer monthly board meetings, approve time-sensitive grants between meetings, and keep an auditable governance record.
+  Welcome to the **Harbour Community Trust Board** example group—a 9-trustee nonprofit board using Loomio to run calmer monthly board meetings, handle between-meeting motions without broken email reply-all chains, and run our Annual General Meeting & Board Elections in one place.
 
-  Explore how routine approvals happen asynchronously before the board call so live meeting time stays focused on strategy.
+  Explore how routine approvals, AGM motions, and ranked-choice trustee elections happen asynchronously with a complete, auditable governance record.
 group_privacy: closed
 membership_granted_upon: invitation
 cover_photo: config/demo_groups/assets/boards-cover.jpg
@@ -11,6 +11,7 @@ facilitator: claire
 
 tags:
   - Start here
+  - AGM & Elections
   - Board meetings
   - Motions
   - Governance
@@ -81,16 +82,50 @@ discussions:
       Welcome to **Harbour Community Trust Board**, an example nonprofit board and committee group.
 
       ### What to explore in this group
+      - **2026 Annual General Meeting (AGM) & Trustee Election:** A full, simple 4-motion AGM in one thread—including a **Ranked Choice (STV) Board Election** that replaces separate voting tools like ElectionBuddy.
       - **Monthly Board Meeting — Papers, Approvals & Agenda:** A multi-poll meeting thread (Time poll → Approve previous minutes → Accept Treasurer's report → Pre-meeting Sense check) so routine items are cleared *before* the live call.
-      - **Out-of-session Grant Motion:** Approve a time-sensitive €18,000 grant between meetings with a budget table, workshop photo, and attached Grants Committee PDF.
+      - **Out-of-session Grant Motion:** Approve a time-sensitive €18,000 grant between meetings with a budget table, workshop photo, and attached Grants Committee PDF—no broken email reply-all chains.
       - **Conflict of Interest & Delegated Authority Policy:** See how a trustee raises a real governance concern, the wording is refined, and their vote changes before closing.
 
       ---
 
       ### Ready to try this with your own board or committee?
       1. **Start a free trial** and invite **3–5 trustees or committee leads** first.
-      2. **Run one real pre-meeting approval** (last month's minutes, a grant motion, or picking a meeting time) through to an Outcome email.
+      2. **Run one real pre-meeting approval** (last month's minutes, a grant motion, or picking a meeting time) through to an Outcome email—trustees can even reply directly from their inbox.
       3. **Bring in the full board** once everyone sees how much calmer the live meeting becomes.
+
+  - key: agm_2026
+    actor: claire
+    title: "2026 Annual General Meeting (AGM) — Financials, Budget & Board Election"
+    tags: [AGM & Elections]
+    files:
+      - config/demo_groups/assets/Harbour-Trust-2026-AGM-Annual-Report.pdf
+    description: |
+      Welcome to the **2026 Annual General Meeting** of Harbour Community Trust. Running our AGM business asynchronously in one Loomio thread gives every member and trustee 10 days to review the audited report, ask questions, vote on all three ordinary resolutions, and cast their **Ranked Choice (STV) Board Election ballot**—without needing a separate voting tool.
+
+      ### AGM Order of Business (4 Motions Below)
+      1. **Approve 2025 AGM Minutes** *(adopted)*
+      2. **Adopt FY2026 Audited Financial Statements & Annual Report** *(see attached 1-page PDF)*
+      3. **Approve FY2027 Annual Budget** *(€302,000 income · €264,000 community grants · 9.4% overhead)*
+      4. **Annual Board Election — Elect 2 Trustees (STV):** Four candidates are standing for two 3-year trustee seats:
+         - **Nadia Okafor (Incumbent)** — Grants Committee Chair; led our youth digital-access partnership.
+         - **Liam O'Connor (Incumbent)** — Audit & Risk Lead; chartered accountant overseeing annual compliance.
+         - **Elena Vasilescu (New Nominee)** — Community housing & nonprofit strategy advisor (12 years sector experience).
+         - **David Kalu (New Nominee)** — Local high-school principal and former civic foundation treasurer.
+    comments:
+      - key: agm_c1
+        actor: hemi
+        body: "Happy to walk anyone through the attached FY2026 audited summary—Northbridge Civic Assurance gave us a clean, unqualified audit opinion and our admin overhead stayed under 10% (9.4%)."
+        reactions:
+          - {person: claire, emoji: "👏"}
+          - {person: nadia, emoji: "🙌"}
+          - {person: liam, emoji: "👍"}
+      - key: agm_c2
+        actor: mei
+        body: "So nice having the annual report Q&A, budget vote, and trustee election in one place instead of emailing out separate survey and ballot links!"
+        reactions:
+          - {person: amara, emoji: "💛"}
+          - {person: soren, emoji: "👍"}
 
   - key: board_meeting_prep
     actor: claire
@@ -275,6 +310,92 @@ polls:
       - {person: claire, choice: agree, reason: "Strong governance check and clear Q4 reporting milestone."}
       - {person: mei, choice: agree, reason: "40 laptops before term starts makes an immediate difference."}
       - {person: tomas, choice: agree, reason: "No conflicts declared; meets all criteria."}
+
+  - key: agm_2025_minutes
+    discussion: agm_2026
+    actor: claire
+    poll_type: proposal
+    title: "AGM Motion 1: Approve 2025 Annual General Meeting Minutes"
+    details: "Confirm the circulated minutes of the November 2025 Annual General Meeting as a true and accurate record."
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 7
+    closed: true
+    outcome: |
+      **Motion: ADOPTED** (7 Agree, 0 Disagree, 1 Abstain — quorum reached). Signed and filed in the Trust governance register.
+    votes:
+      - {person: claire, choice: agree}
+      - {person: hemi, choice: agree}
+      - {person: nadia, choice: agree}
+      - {person: tomas, choice: agree}
+      - {person: amara, choice: agree}
+      - {person: liam, choice: agree}
+      - {person: mei, choice: agree}
+      - {person: soren, choice: abstain, reason: "Joined the board after the 2025 AGM."}
+
+  - key: agm_audited_financials
+    discussion: agm_2026
+    actor: hemi
+    poll_type: proposal
+    title: "AGM Motion 2: Adopt FY2026 Audited Financial Statements & Annual Report"
+    details: "Receive and adopt the FY2026 Annual Report and audited financial statements prepared by Northbridge Civic Assurance LLP (see attached PDF)."
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 7
+    votes:
+      - {person: hemi, choice: agree, reason: "Clean unqualified audit opinion; €248,500 distributed to 19 local nonprofits."}
+      - {person: liam, choice: agree, reason: "Audit & Risk Committee reviewed the full management letter—no issues."}
+      - {person: claire, choice: agree}
+      - {person: nadia, choice: agree}
+      - {person: tomas, choice: agree}
+      - {person: amara, choice: agree}
+      - {person: mei, choice: agree}
+      - {person: soren, choice: agree}
+
+  - key: agm_fy27_budget
+    discussion: agm_2026
+    actor: hemi
+    poll_type: proposal
+    title: "AGM Motion 3: Approve FY2027 Annual Budget (€302,000)"
+    details: "Approve the FY2027 operating budget: €302,000 projected income, €264,000 community grants allocation (+6.2%), €28,500 operations & audit, and €9,500 reserve contribution."
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
+    closing_in_days: 7
+    votes:
+      - {person: hemi, choice: agree}
+      - {person: claire, choice: agree, reason: "Healthy 6.2% increase in direct community grants while keeping overhead under 10%."}
+      - {person: nadia, choice: agree}
+      - {person: liam, choice: agree}
+      - {person: tomas, choice: agree}
+      - {person: amara, choice: agree}
+      - {person: mei, choice: agree}
+      - {person: soren, choice: agree}
+
+  - key: agm_trustee_election_stv
+    discussion: agm_2026
+    actor: claire
+    poll_type: stv
+    title: "AGM Motion 4: Annual Board Election — Elect 2 Trustees (Ranked Choice / STV)"
+    details: "Rank the 4 candidates in order of preference (1st choice, 2nd choice, etc.). Two 3-year trustee seats are open; 50% quorum required. Uses Meek STV with Droop quota for a transparent, verifiable tally."
+    stv_seats: 2
+    stv_method: meek
+    stv_quota: droop
+    quorum_pct: 50
+    options:
+      - "Nadia Okafor (Incumbent · Grants Chair)"
+      - "Liam O'Connor (Incumbent · Audit & Risk)"
+      - "Elena Vasilescu (Nonprofit Strategy)"
+      - "David Kalu (Education & Finance)"
+    closing_in_days: 8
+    votes:
+      - {person: claire, choice: {"Nadia Okafor (Incumbent · Grants Chair)": 1, "Elena Vasilescu (Nonprofit Strategy)": 2, "Liam O'Connor (Incumbent · Audit & Risk)": 3}, reason: "Continuity on grants plus fresh strategy perspective."}
+      - {person: hemi, choice: {"Liam O'Connor (Incumbent · Audit & Risk)": 1, "David Kalu (Education & Finance)": 2, "Nadia Okafor (Incumbent · Grants Chair)": 3}}
+      - {person: tomas, choice: {"Nadia Okafor (Incumbent · Grants Chair)": 1, "Liam O'Connor (Incumbent · Audit & Risk)": 2, "Elena Vasilescu (Nonprofit Strategy)": 3}}
+      - {person: amara, choice: {"Elena Vasilescu (Nonprofit Strategy)": 1, "Nadia Okafor (Incumbent · Grants Chair)": 2, "David Kalu (Education & Finance)": 3}, reason: "Elena's housing & community strategy background fills a real board gap."}
+      - {person: mei, choice: {"David Kalu (Education & Finance)": 1, "Nadia Okafor (Incumbent · Grants Chair)": 2, "Elena Vasilescu (Nonprofit Strategy)": 3}}
+      - {person: soren, choice: {"Liam O'Connor (Incumbent · Audit & Risk)": 1, "Nadia Okafor (Incumbent · Grants Chair)": 2, "Elena Vasilescu (Nonprofit Strategy)": 3}}
+      - {person: nadia, choice: {"Nadia Okafor (Incumbent · Grants Chair)": 1, "Elena Vasilescu (Nonprofit Strategy)": 2, "Liam O'Connor (Incumbent · Audit & Risk)": 3}}
+      - {person: liam, choice: {"Liam O'Connor (Incumbent · Audit & Risk)": 1, "David Kalu (Education & Finance)": 2, "Nadia Okafor (Incumbent · Grants Chair)": 3}}
 
   - key: conflict_policy_vote
     discussion: conflict_policy_update
