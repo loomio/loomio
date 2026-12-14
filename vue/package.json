@@ -91,7 +91,7 @@
     "jsdom": "^31.0.1",
     "pagefind": "1.6.0",
     "pug": "latest",
-    "sass-embedded": "^1.108.2",
+    "sass-embedded": "^1.109.0",
     "unplugin-vue-components": "latest",
     "vite": "8.4.1",
     "vite-plugin-env-compatible": "latest",
