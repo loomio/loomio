@@ -106,6 +106,27 @@ class TranslationServiceTest < ActiveSupport::TestCase
     ], calls
   end
 
+  test "charges demo pretranslation to separate demo limits without exhausting user quota" do
+    Rails.cache.clear
+    old_demo_day = ENV["LOOMIO_DEMO_TRANSLATION_CHARACTERS_DAY_MAX"]
+    ENV["LOOMIO_DEMO_TRANSLATION_CHARACTERS_DAY_MAX"] = "5"
+
+    TranslationService.translation_limit!("12345", throttle_scope: :demo)
+
+    error = assert_raises(TranslationService::LimitReached) do
+      TranslationService.translation_limit!("1", throttle_scope: :demo)
+    end
+    assert_equal "Demo translation character limit reached", error.message
+
+    # User translation quota remains completely unaffected
+    assert_nothing_raised do
+      TranslationService.translation_limit!("user text", throttle_scope: :user)
+    end
+  ensure
+    old_demo_day ? ENV["LOOMIO_DEMO_TRANSLATION_CHARACTERS_DAY_MAX"] = old_demo_day : ENV.delete("LOOMIO_DEMO_TRANSLATION_CHARACTERS_DAY_MAX")
+    Rails.cache.clear
+  end
+
   test "stops before calling Google when the application limit is reached" do
     google_service = Object.new
     google_service.define_singleton_method(:translate) do |*, **|

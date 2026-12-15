@@ -115,7 +115,9 @@ class DemoService
       refill_queue_for(key, pretranslate: false)
     end
     ensure_public_showcases!(template_key: template_key) if AppConfig.public_demo_groups_enabled?
-    sources.each { |source| pretranslate_source!(source) }
+    sources.each do |source|
+      break if pretranslate_source!(source) == :limit_reached
+    end
   end
 
   # Maintain one live, publicly browsable showcase group per market at a stable
@@ -272,10 +274,13 @@ class DemoService
         next if ready.include?(language)
 
         begin
-          TranslationService.translate_group_content!(source, locale, true)
+          TranslationService.translate_group_content!(source, locale, true, throttle_scope: :demo)
           ready << language
           source.reload
           source.update!(info: source.info.merge("demo_group_locales" => ready))
+        rescue TranslationService::LimitReached => error
+          Rails.logger.warn("Demo pretranslation paused at #{locale}: #{error.message}")
+          return :limit_reached
         rescue StandardError => error
           Rails.logger.warn("Demo pretranslation skipped for #{locale}: #{error.class}: #{error.message}")
         end

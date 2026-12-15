@@ -1,5 +1,6 @@
 import BaseRecordsInterface from '@/shared/record_store/base_records_interface';
 import TranslationModel     from '@/shared/models/translation_model';
+import Flash                from '@/shared/services/flash';
 import { snakeCase, camelCase, upperFirst } from 'lodash-es';
 
 export default class TranslationRecordsInterface extends BaseRecordsInterface {
@@ -11,8 +12,15 @@ export default class TranslationRecordsInterface extends BaseRecordsInterface {
 
   addTo(model, locale) {
     return this.findOrFetchByModel(model, locale).then((translation) => {
-      if (translation) model.translationId = translation.id
-    })
+      if (translation) model.translationId = translation.id;
+      return translation;
+    }).catch((error) => {
+      if (error && (error.status === 429 || error.status === 503)) {
+        Flash.serverError(error);
+        return null;
+      }
+      throw error;
+    });
   }
 
   findOrFetchByModel(model, locale) {

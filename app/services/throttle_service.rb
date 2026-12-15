@@ -16,7 +16,12 @@ module ThrottleService
   def self.can?(key: 'default-key', id: 1, max: 100, inc: 1, per: 'hour')
     per = normalize_period(per)
     limit = ENV.fetch(env_key(key), max).to_i
-    count = Rails.cache.increment(cache_key(key: key, id: id, per: per), inc, initial: 0, expires_in: PERIODS.fetch(per))
+    ck = cache_key(key: key, id: id, per: per)
+    # Stop before incrementing once the ceiling is already reached so repeated
+    # rejected calls do not keep extending the cache TTL on Redis.
+    return false if Rails.cache.read(ck, raw: true).to_i >= limit
+
+    count = Rails.cache.increment(ck, inc, initial: 0, expires_in: PERIODS.fetch(per))
 
     count.to_i <= limit
   end

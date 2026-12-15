@@ -5,6 +5,8 @@ class TranslationService
 
   CHARACTERS_MINUTE_MAX = 100_000
   CHARACTERS_DAY_MAX = 1_000_000
+  DEMO_CHARACTERS_MINUTE_MAX = 1_000_000
+  DEMO_CHARACTERS_DAY_MAX = 10_000_000
 
   class LimitReached < StandardError
   end
@@ -110,7 +112,7 @@ class TranslationService
     nil
   end
 
-  def self.translated_fields_for(model, to:)
+  def self.translated_fields_for(model, to:, throttle_scope: :user)
     fields = {}
     pending = {}
     html_fields = []
@@ -145,7 +147,7 @@ class TranslationService
 
     return fields if pending.empty?
 
-    translation_limit!(pending.values.join)
+    translation_limit!(pending.values.join, throttle_scope: throttle_scope)
     fields.merge(translate_pending_fields(pending, to: to, from: from_locale, html_fields: html_fields))
   end
 
@@ -168,7 +170,7 @@ class TranslationService
   end
   private_class_method :translate_pending_fields
 
-  def self.create(model:, to:)
+  def self.create(model:, to:, throttle_scope: :user)
     locale = locale_for_google(to)
 
     if translation = cached(model: model, to: locale)
@@ -176,7 +178,7 @@ class TranslationService
     end
 
     translation = Translation.new(translatable: model, language: locale, fields: {})
-    translation.fields = translated_fields_for(model, to: locale)
+    translation.fields = translated_fields_for(model, to: locale, throttle_scope: throttle_scope)
     translation.save!
     translation
   end
@@ -198,21 +200,49 @@ class TranslationService
     Rails.logger.warn("Translation update skipped: #{error.message}")
   end
 
-  # Charge only text sent to Google. Locale-file imports use their own rake task
-  # and intentionally bypass this application runtime spend guard.
-  def self.translation_limit!(content)
+  # Charge only uncached text sent to the provider. User content and demo
+  # pre-translation use separate buckets so bulk demo refreshes cannot exhaust
+  # the runtime budget for live users. Locale-file imports use their own rake
+  # task and intentionally bypass this guard.
+  def self.translation_limit!(content, throttle_scope: :user)
     characters = content.to_s.length
-    limits = [
-      { key: 'TranslationCharactersMinute', max: CHARACTERS_MINUTE_MAX, per: 'minute' },
-      { key: 'TranslationCharactersDay', max: CHARACTERS_DAY_MAX, per: 'day' }
-    ]
+    limits = translation_limits_for(throttle_scope)
 
     return if limits.all? do |limit|
-      ThrottleService.can?(**limit, id: 'application', inc: characters)
+      ThrottleService.can?(**limit, inc: characters)
     end
 
-    raise LimitReached, "Google Translation application character limit reached"
+    message = throttle_scope == :demo ? "Demo translation character limit reached" : "Google Translation application character limit reached"
+    raise LimitReached, message
   end
+
+  def self.translation_limits_for(throttle_scope)
+    case throttle_scope
+    when :user
+      [
+        { key: 'TranslationCharactersMinute', id: 'application', max: CHARACTERS_MINUTE_MAX, per: 'minute' },
+        { key: 'TranslationCharactersDay', id: 'application', max: CHARACTERS_DAY_MAX, per: 'day' }
+      ]
+    when :demo
+      [
+        {
+          key: 'DemoTranslationCharactersMinute',
+          id: 'demo',
+          max: ENV.fetch('LOOMIO_DEMO_TRANSLATION_CHARACTERS_MINUTE_MAX', DEMO_CHARACTERS_MINUTE_MAX).to_i,
+          per: 'minute'
+        },
+        {
+          key: 'DemoTranslationCharactersDay',
+          id: 'demo',
+          max: ENV.fetch('LOOMIO_DEMO_TRANSLATION_CHARACTERS_DAY_MAX', DEMO_CHARACTERS_DAY_MAX).to_i,
+          per: 'day'
+        }
+      ]
+    else
+      raise ArgumentError, "Unknown translation throttle scope: #{throttle_scope.inspect}"
+    end
+  end
+  private_class_method :translation_limits_for
 
   def self.gemini_available?
     GeminiTranslationClient.available?
@@ -226,43 +256,43 @@ class TranslationService
     gemini_available? || google_available?
   end
 
-  def self.translate_group_content!(group, locale, cache_only = false, cached_only: false)
+  def self.translate_group_content!(group, locale, cache_only = false, cached_only: false, throttle_scope: :user)
     return if locale == 'en'
 
-    translate_group_record(group, group, locale, cache_only, cached_only: cached_only)
+    translate_group_record(group, group, locale, cache_only, cached_only: cached_only, throttle_scope: throttle_scope)
 
     group.discussions.each do |discussion|
-      translate_group_record(group, discussion, locale, cache_only, cached_only: cached_only)
+      translate_group_record(group, discussion, locale, cache_only, cached_only: cached_only, throttle_scope: throttle_scope)
     end
 
     group.polls.each do |poll|
-      translate_group_record(group, poll, locale, cache_only, cached_only: cached_only)
+      translate_group_record(group, poll, locale, cache_only, cached_only: cached_only, throttle_scope: throttle_scope)
 
       poll.outcomes.each do |outcome|
-        translate_group_record(group, outcome, locale, cache_only, cached_only: cached_only)
+        translate_group_record(group, outcome, locale, cache_only, cached_only: cached_only, throttle_scope: throttle_scope)
       end
 
       poll.poll_options.each do |poll_option|
         if poll.poll_option_name_format != 'plain'
-          translate_group_record(group, poll_option, locale, cache_only, ignore: 'name', cached_only: cached_only)
+          translate_group_record(group, poll_option, locale, cache_only, ignore: 'name', cached_only: cached_only, throttle_scope: throttle_scope)
         else
-          translate_group_record(group, poll_option, locale, cache_only, cached_only: cached_only)
+          translate_group_record(group, poll_option, locale, cache_only, cached_only: cached_only, throttle_scope: throttle_scope)
         end
       end
 
       poll.stances.each do |stance|
-        translate_group_record(group, stance, locale, cache_only, cached_only: cached_only)
+        translate_group_record(group, stance, locale, cache_only, cached_only: cached_only, throttle_scope: throttle_scope)
       end
     end
 
     group.comments.each do |comment|
-      translate_group_record(group, comment, locale, cache_only, cached_only: cached_only)
+      translate_group_record(group, comment, locale, cache_only, cached_only: cached_only, throttle_scope: throttle_scope)
     end
 
     tag_names = {}
     group.tags.each do |tag|
       name = tag.name
-      translate_group_record(group, tag, locale, cache_only, cached_only: cached_only)
+      translate_group_record(group, tag, locale, cache_only, cached_only: cached_only, throttle_scope: throttle_scope)
       tag_names[name] = tag.reload.name unless cache_only
     end
 
@@ -280,7 +310,7 @@ class TranslationService
     end
   end
 
-  def self.translate_group_record(group, record, locale, cache_only = false, ignore: [], cached_only: false)
+  def self.translate_group_record(group, record, locale, cache_only = false, ignore: [], cached_only: false, throttle_scope: :user)
     translate_record = if source_record_id = group.info.dig('source_record_ids', "#{record.class}-#{record.id}")
       record.class.find(source_record_id)
     else
@@ -290,7 +320,7 @@ class TranslationService
     translation = if cached_only
       TranslationService.cached(model: translate_record, to: locale) || raise("missing cached demo translation for #{translate_record.class} #{translate_record.id}")
     else
-      TranslationService.create(model: translate_record, to: locale)
+      TranslationService.create(model: translate_record, to: locale, throttle_scope: throttle_scope)
     end
 
     return if cache_only

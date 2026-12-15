@@ -112,20 +112,39 @@ class DemoServiceTest < ActiveSupport::TestCase
     refute Group.exists?(clone.id)
   end
 
-  test "hourly refills pretranslate each source locale once" do
+  test "hourly refills pretranslate each source locale once using the demo quota" do
     calls = []
     locales = AppConfig.locales.merge("supported" => %w[en de])
 
     AppConfig.stub(:locales, locales) do
       TranslationService.stub(:available?, true) do
-        TranslationService.stub(:translate_group_content!, ->(group, locale, cache_only) { calls << [group.id, locale, cache_only] }) do
+        TranslationService.stub(:translate_group_content!, ->(group, locale, cache_only, throttle_scope: :user) { calls << [group.id, locale, cache_only, throttle_scope] }) do
           2.times { DemoService.refill_queue("cooperatives") }
         end
       end
     end
 
-    assert_equal [[demo_source("cooperatives").id, "de", true]], calls
+    assert_equal [[demo_source("cooperatives").id, "de", true, :demo]], calls
     assert_equal ["de"], demo_source("cooperatives").info.fetch("demo_group_locales")
+  end
+
+  test "demo pretranslation pauses immediately when the demo quota is reached" do
+    attempted = []
+    locales = AppConfig.locales.merge("supported" => %w[en de fr es])
+
+    AppConfig.stub(:locales, locales) do
+      TranslationService.stub(:available?, true) do
+        TranslationService.stub(:translate_group_content!, ->(_group, locale, _cache_only, throttle_scope: :user) {
+          attempted << [locale, throttle_scope]
+          raise TranslationService::LimitReached, "Demo translation character limit reached"
+        }) do
+          DemoService.refill_queue("cooperatives")
+        end
+      end
+    end
+
+    assert_equal [["de", :demo]], attempted
+    assert_empty Array(demo_source("cooperatives").info["demo_group_locales"])
   end
 
   test "refill discards queued demos from an older template" do

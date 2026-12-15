@@ -66,6 +66,15 @@ class ThrottleServiceTest < ActiveSupport::TestCase
     assert_equal false, ThrottleService.can?(key: 'jump', max: 5, per: 'hour', inc: 2)
   end
 
+  test "does not keep incrementing once the limit is reached" do
+    assert ThrottleService.can?(key: 'jump', max: 2, per: 'day', inc: 2)
+    refute ThrottleService.can?(key: 'jump', max: 2, per: 'day', inc: 2)
+    refute ThrottleService.can?(key: 'jump', max: 2, per: 'day', inc: 2)
+
+    ck = ThrottleService.cache_key(key: 'jump', id: 1, per: 'day')
+    assert_equal 2, Rails.cache.read(ck, raw: true).to_i
+  end
+
   test "raises exception for limit!" do
     assert_equal true, ThrottleService.limit!(key: 'jump', max: 1, per: 'hour', inc: 1)
     assert_raises ThrottleService::LimitReached do
