@@ -8,6 +8,9 @@ class TrialInvitationLimit
     recipients = user_ids.map(&:to_i).uniq - [ actor.id ]
     return if recipients.empty? || !AppConfig.app_features[:subscriptions] || actor.is_paying?
 
+    recipients -= UserInviter.accepted_co_member_ids(actor: actor, user_ids: recipients)
+    return if recipients.empty?
+
     ip = Current.request_ip.presence || actor.current_sign_in_ip
     return if ip.blank?
     ip = IPAddr.new(ip.to_s).native.to_s

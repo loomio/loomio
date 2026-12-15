@@ -155,9 +155,35 @@ class TrialInvitationLimitTest < ActiveSupport::TestCase
 
   test 'membership resends count their actual recipient even without explicit recipient IDs' do
     notify(@actor, @ids.first(10))
-    membership = @other_group.add_member!(User.find(@ids[10]))
+    membership = Membership.create!(group: @other_group, user: User.find(@ids[10]), inviter: @other)
     assert_raises(ThrottleService::LimitReached) do
       NotificationService.create!(kind: 'membership_resent', subject: membership, actor: @other)
+    end
+  end
+
+  test 'notifying accepted co-members of an unapproved trial does not consume or hit the IP allowance' do
+    @group.subscription.update!(allow_email_invitations: false, max_members: nil)
+    co_member_ids = @ids.first(10)
+    co_member_ids.each { |id| @group.add_member!(User.find(id)) }
+
+    assert_no_difference 'TrialInvitationRecipient.count' do
+      poll = PollService.create(
+        actor: @actor,
+        params: {
+          group_id: @group.id,
+          title: 'Co-member poll',
+          poll_type: 'proposal',
+          poll_option_names: [ 'Agree' ],
+          closing_at: 2.days.from_now,
+          notify_on_open: true
+        }
+      )
+      assert poll.persisted?
+    end
+
+    # External (non-co-member) recipients are still capped at UNAPPROVED_TRIAL_INVITATION_LIMIT (5)
+    assert_raises(ThrottleService::LimitReached) do
+      notify(@actor, @ids.slice(10, 6))
     end
   end
 

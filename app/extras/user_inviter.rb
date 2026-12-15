@@ -40,7 +40,6 @@ class UserInviter
       .where.not(accepted_at: nil)
       .distinct.pluck(:user_id)
   end
-  private_class_method :accepted_co_member_ids
 
   # Trial extensions also extend invitations. Subgroup members inherit their
   # parent's allowance; multiple trials use the highest limit, not their sum.
