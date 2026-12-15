@@ -114,7 +114,7 @@ class DemoService
       end
       refill_queue_for(key, pretranslate: false)
     end
-    ensure_public_showcases!(template_key: template_key)
+    ensure_public_showcases!(template_key: template_key) if AppConfig.public_demo_groups_enabled?
     sources.each { |source| pretranslate_source!(source) }
   end
 
@@ -122,7 +122,7 @@ class DemoService
   # group handle (/demo-boards, /demo-housing, etc.), refreshed daily or when
   # the template YAML changes so closing dates and meeting times stay current.
   def self.ensure_public_showcases!(template_key: nil, force: false)
-    return unless AppConfig.demo_groups_enabled?
+    return unless AppConfig.public_demo_groups_enabled?
 
     keys = template_key ? [ normalize_template_key(template_key) ] : TEMPLATE_KEYS
     keys.each do |key|

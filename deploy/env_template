@@ -106,11 +106,15 @@ REDIS_MAXMEMORY=256mb
 # cloud storage options: amazon, digitalocean or s3_compatible
 ACTIVE_STORAGE_SERVICE=local
 
-# Demo groups are enabled by default on regional and private hosts. Set
-# LOOMIO_DISABLE_DEMO_GROUPS=1 to disable them.
-# LOOMIO_DISABLE_DEMO_GROUPS=1
-# Number of prepared demo groups to keep in Redis (default: 3)
-# FEATURES_DEMO_GROUPS_SIZE=3
+# Demo groups are opt-in.
+# Set LOOMIO_DEMO_GROUPS=1 to enable personal cloneable example groups
+# (sidebar "Start a demo", empty-dashboard welcome options, and hourly queue priming).
+# LOOMIO_DEMO_GROUPS=1
+# Set LOOMIO_PUBLIC_DEMO_GROUPS=1 to maintain public showcase example groups
+# at /demo-boards, /demo-member-orgs, /demo-cooperatives, and /demo-housing.
+# LOOMIO_PUBLIC_DEMO_GROUPS=1
+# Number of pre-built demo clones to keep queued per template (default: 2)
+# FEATURES_DEMO_GROUPS_SIZE=2
 
 # Permanent deletion delays in days. Comment out or leave unset to never permanently delete.
 LOOMIO_DELETE_DISCARDED_GROUPS_AFTER_X_DAYS=90

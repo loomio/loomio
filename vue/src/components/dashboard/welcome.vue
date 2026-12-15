@@ -22,6 +22,14 @@ const { t } = useI18n();
 const cloningTemplate = ref(null);
 
 const canStartDemo = computed(() => AppConfig.features.app.demos);
+const isTrialFlow = computed(() => Boolean(AppConfig.features.app.trials));
+const canCreateGroup = computed(() => Boolean(AppConfig.features.app.create_group));
+const showCreateCard = computed(() => isTrialFlow.value || canCreateGroup.value);
+const createCardTitle = computed(() => t(isTrialFlow.value ? 'dashboard_welcome.trial_title' : 'group_form.start_group_heading'));
+const createCardCta = computed(() => t(isTrialFlow.value ? 'dashboard_welcome.trial_cta' : 'group_form.start_group_heading'));
+const welcomeSubtitle = computed(() => (
+  isTrialFlow.value ? t('dashboard_welcome.subtitle') : t('group_form.new_group_explainer')
+));
 const preferredTemplate = (() => {
   try {
     return sessionStorage.getItem('demo_onboarding_template');
@@ -61,9 +69,9 @@ const demoMarkets = computed(() => {
   return [...all].sort((a, b) => (a.key === preferredTemplate ? -1 : (b.key === preferredTemplate ? 1 : 0)));
 });
 
-function startTrial() {
+function startGroupOrTrial() {
   try { sessionStorage.removeItem('demo_onboarding_template'); } catch (_) {}
-  router.push('/try');
+  router.push(isTrialFlow.value ? '/try' : '/g/new');
 }
 
 function startDemo(template) {
@@ -84,20 +92,20 @@ function startDemo(template) {
 <template lang="pug">
 .dashboard-welcome.py-6
   h1.text-headline-large.mb-2 {{ t('dashboard_welcome.title') }}
-  p.text-body-large.text-medium-emphasis.mb-6 {{ t('dashboard_welcome.subtitle') }}
+  p.text-body-large.text-medium-emphasis.mb-6 {{ welcomeSubtitle }}
 
   v-row(dense)
-    v-col(cols="12" :md="canStartDemo ? 5 : 12")
+    v-col(v-if="showCreateCard" cols="12" :md="canStartDemo ? 5 : 12")
       v-card.h-100.d-flex.flex-column.pa-6(variant="outlined" rounded="lg")
         .mb-3
           v-icon(color="primary" size="32" :icon="mdiRocketLaunchOutline")
-        h2.text-title-large.mb-2 {{ t('dashboard_welcome.trial_title') }}
+        h2.text-title-large.mb-2 {{ createCardTitle }}
         p.text-body-medium.text-medium-emphasis.mb-6 {{ t('dashboard_welcome.trial_body') }}
         v-spacer
-        v-btn(color="primary" variant="elevated" size="large" block @click="startTrial")
-          | {{ t('dashboard_welcome.trial_cta') }}
+        v-btn(color="primary" variant="elevated" size="large" block @click="startGroupOrTrial")
+          | {{ createCardCta }}
 
-    v-col(v-if="canStartDemo" cols="12" md="7")
+    v-col(v-if="canStartDemo" cols="12" :md="showCreateCard ? 7 : 12")
       v-card.h-100.pa-6(variant="outlined" rounded="lg")
         .mb-3
           v-icon(color="primary" size="32" :icon="mdiCompassOutline")

@@ -219,10 +219,11 @@ class AppConfig
   end
 
   def self.demo_groups_enabled?
-    return false if ENV['LOOMIO_DISABLE_DEMO_GROUPS'].present?
+    ENV['LOOMIO_DEMO_GROUPS'].present?
+  end
 
-    host = ENV['CANONICAL_HOST'].to_s.downcase
-    host.present?
+  def self.public_demo_groups_enabled?
+    ENV['LOOMIO_PUBLIC_DEMO_GROUPS'].present?
   end
 
   def self.subscriptions_enabled?
@@ -253,6 +254,7 @@ class AppConfig
       subscriptions: subscriptions,
       loomio_subscriptions: subscriptions,
       demos: demo_groups_enabled?,
+      public_demos: public_demo_groups_enabled?,
       trials: subscriptions && days.present?,
       trial_days: days,
       training_call_url: ENV['LOOMIO_TRAINING_CALL_URL'].presence,

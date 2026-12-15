@@ -3,17 +3,20 @@ require "test_helper"
 class DemoServiceTest < ActiveSupport::TestCase
   setup do
     @canonical_host = ENV["CANONICAL_HOST"]
-    @loomio_disable_demo_groups = ENV["LOOMIO_DISABLE_DEMO_GROUPS"]
+    @loomio_demo_groups = ENV["LOOMIO_DEMO_GROUPS"]
+    @loomio_public_demo_groups = ENV["LOOMIO_PUBLIC_DEMO_GROUPS"]
     @features_demo_groups_size = ENV["FEATURES_DEMO_GROUPS_SIZE"]
     ENV["CANONICAL_HOST"] = "loomio.eu"
-    ENV.delete("LOOMIO_DISABLE_DEMO_GROUPS")
+    ENV["LOOMIO_DEMO_GROUPS"] = "1"
+    ENV["LOOMIO_PUBLIC_DEMO_GROUPS"] = "1"
     ENV["FEATURES_DEMO_GROUPS_SIZE"] = "1"
     DemoService.reset_queue!
   end
 
   teardown do
     ENV["CANONICAL_HOST"] = @canonical_host
-    ENV["LOOMIO_DISABLE_DEMO_GROUPS"] = @loomio_disable_demo_groups
+    ENV["LOOMIO_DEMO_GROUPS"] = @loomio_demo_groups
+    ENV["LOOMIO_PUBLIC_DEMO_GROUPS"] = @loomio_public_demo_groups
     ENV["FEATURES_DEMO_GROUPS_SIZE"] = @features_demo_groups_size
     DemoService.reset_queue!
   end

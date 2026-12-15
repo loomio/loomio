@@ -2,15 +2,15 @@ require 'test_helper'
 
 class Api::V1::DemosControllerTest < ActionController::TestCase
   setup do
-    @loomio_disable_demo_groups = ENV["LOOMIO_DISABLE_DEMO_GROUPS"]
-    @canonical_host = ENV["CANONICAL_HOST"]
-    ENV.delete("LOOMIO_DISABLE_DEMO_GROUPS")
-    ENV["CANONICAL_HOST"] = "loomio.eu"
+    @loomio_demo_groups = ENV["LOOMIO_DEMO_GROUPS"]
+    @loomio_public_demo_groups = ENV["LOOMIO_PUBLIC_DEMO_GROUPS"]
+    ENV["LOOMIO_DEMO_GROUPS"] = "1"
+    ENV.delete("LOOMIO_PUBLIC_DEMO_GROUPS")
   end
 
   teardown do
-    ENV["LOOMIO_DISABLE_DEMO_GROUPS"] = @loomio_disable_demo_groups
-    ENV["CANONICAL_HOST"] = @canonical_host
+    ENV["LOOMIO_DEMO_GROUPS"] = @loomio_demo_groups
+    ENV["LOOMIO_PUBLIC_DEMO_GROUPS"] = @loomio_public_demo_groups
   end
 
   test "clone is rate limited per user" do
@@ -48,8 +48,8 @@ class Api::V1::DemosControllerTest < ActionController::TestCase
     assert_equal group.id, response.parsed_body.fetch("groups").first.fetch("id")
   end
 
-  test "clone is unavailable when demo groups are disabled" do
-    ENV["LOOMIO_DISABLE_DEMO_GROUPS"] = "1"
+  test "clone is unavailable when LOOMIO_DEMO_GROUPS is not set" do
+    ENV.delete("LOOMIO_DEMO_GROUPS")
     sign_in users(:user)
 
     DemoService.stub(:take_demo, ->(*) { flunk("disabled demos must not provision a group") }) do
@@ -59,19 +59,14 @@ class Api::V1::DemosControllerTest < ActionController::TestCase
     assert_response :not_found
   end
 
-  test "demo groups are advertised on all configured hosts unless disabled" do
+  test "demo groups and public demo groups are opt-in via env vars" do
     assert AppConfig.app_features[:demos]
+    refute AppConfig.app_features[:public_demos]
 
-    ENV["CANONICAL_HOST"] = "private.example.org"
-    assert AppConfig.app_features[:demos]
+    ENV["LOOMIO_PUBLIC_DEMO_GROUPS"] = "1"
+    assert AppConfig.app_features[:public_demos]
 
-    ENV["CANONICAL_HOST"] = "loomio.com"
-    assert AppConfig.app_features[:demos]
-
-    ENV["CANONICAL_HOST"] = "www.loomio.com"
-    assert AppConfig.app_features[:demos]
-
-    ENV["LOOMIO_DISABLE_DEMO_GROUPS"] = "1"
+    ENV.delete("LOOMIO_DEMO_GROUPS")
     refute AppConfig.app_features[:demos]
   end
 end
