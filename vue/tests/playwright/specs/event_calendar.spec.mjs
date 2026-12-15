@@ -21,7 +21,7 @@ test('records event attendance and preserves it on reload', async ({ page }) => 
 test('shows the group calendar, provides a working subscription, and lets members create an event from the calendar', async ({ page }) => {
   await page.goto('/dev/polls/event_calendar?view=calendar&admin=1');
   await expect(page.locator('.group-cards__calendar')).toHaveClass(/group-cards__card--active/);
-  await expect(page.locator('.group-calendar-panel .v-calendar')).toBeVisible();
+  await expect(page.locator('.group-calendar-panel .group-calendar-month')).toBeVisible();
 
   await page.locator('.group-calendar-view-toggle button', { hasText: 'Upcoming' }).click();
   await expect(page.locator('.group-calendar-panel')).toContainText('Community gathering');
@@ -57,7 +57,7 @@ test('shows events across groups on the dashboard calendar', async ({ page }) =>
   await page.goto('/dev/polls/event_calendar?view=calendar');
   await page.goto('/dashboard/calendar');
   await expect(page.locator('.dashboard-cards__calendar')).toHaveClass(/dashboard-cards__card--active/);
-  await expect(page.locator('.group-calendar-panel .v-calendar')).toBeVisible();
+  await expect(page.locator('.group-calendar-panel .group-calendar-month')).toBeVisible();
   await expect(page.locator('.group-calendar-create-event')).toBeVisible();
 });
 

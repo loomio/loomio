@@ -3,7 +3,6 @@ import { computed, onScopeDispose, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { useDisplay } from 'vuetify';
-import { VCalendar } from 'vuetify/components/VCalendar';
 import {
   mdiCalendarCheck,
   mdiCalendarClock,
@@ -16,7 +15,7 @@ import {
   mdiOpenInNew,
   mdiRefresh
 } from '@mdi/js';
-import { addDays, addMonths, addYears, endOfMonth, endOfWeek, format, getDay, getDaysInMonth, parseISO, startOfMonth, startOfWeek, startOfYear } from 'date-fns';
+import { addDays, addMonths, addYears, differenceInCalendarDays, endOfMonth, endOfWeek, format, getDay, getDaysInMonth, parseISO, startOfMonth, startOfWeek, startOfYear } from 'date-fns';
 import { utcToZonedTime } from 'date-fns-tz';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
@@ -31,7 +30,7 @@ const { dashboard } = defineProps({
 
 const route = useRoute();
 const router = useRouter();
-const { t, locale } = useI18n();
+const { t } = useI18n();
 const { smAndDown } = useDisplay();
 
 const fetchedGroup = ref(null);
@@ -87,13 +86,116 @@ const views = computed(() => ['month', 'year', 'upcoming'].map(value => ({
 const timeZone = computed(() => Session.user().timeZone);
 const todayKey = format(new Date(), 'yyyy-MM-dd');
 const weekdayHeaders = ['S', 'M', 'T', 'W', 'T', 'F', 'S'];
+const monthWeekdayHeaders = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
-const calendarEntries = computed(() => entries.value.map(entry => ({
-  ...entry,
-  name: entry.cancelled ? `${t('calendar.cancelled')}: ${entry.name}` : entry.name,
-  start: entry.timed ? format(utcToZonedTime(parseISO(entry.start), timeZone.value), 'yyyy-MM-dd HH:mm') : entry.start,
-  end: entry.timed ? format(utcToZonedTime(parseISO(entry.end), timeZone.value), 'yyyy-MM-dd HH:mm') : format(addDays(parseISO(entry.end), -1), 'yyyy-MM-dd')
-})));
+const ENTRY_COLORS = {
+  event: '#1976D2',
+  poll: '#0288D1',
+  deadline: '#0288D1',
+  closed_poll: '#546E7A',
+  review: '#7B1FA2',
+  cancelled: '#757575',
+  teal: '#00897B',
+  purple: '#7E57C2',
+  orange: '#E65100',
+  pink: '#C2185B',
+  indigo: '#3949AB',
+  cyan: '#00838F'
+};
+
+function formatShortTime(zonedDate) {
+  return zonedDate.getMinutes() === 0
+    ? format(zonedDate, 'h a')
+    : format(zonedDate, 'h:mm a');
+}
+
+const calendarEntries = computed(() => entries.value.map(entry => {
+  const startDate = entry.timed ? utcToZonedTime(parseISO(entry.start), timeZone.value) : parseISO(entry.start);
+  const endDate = entry.timed ? utcToZonedTime(parseISO(entry.end), timeZone.value) : addDays(parseISO(entry.end), -1);
+  const startDay = format(startDate, 'yyyy-MM-dd');
+  const rawEndDay = format(endDate, 'yyyy-MM-dd');
+  const endDay = rawEndDay < startDay ? startDay : rawEndDay;
+  return {
+    ...entry,
+    name: entry.cancelled ? `${t('calendar.cancelled')}: ${entry.name}` : entry.name,
+    start: entry.timed ? format(startDate, 'yyyy-MM-dd HH:mm') : startDay,
+    end: entry.timed ? format(endDate, 'yyyy-MM-dd HH:mm') : endDay,
+    startDay,
+    endDay,
+    timeLabel: entry.timed ? formatShortTime(startDate) : ''
+  };
+}));
+
+const monthWeeks = computed(() => {
+  const selected = parseISO(day.value);
+  const currentMonth = format(selected, 'yyyy-MM');
+  const gridStart = startOfWeek(startOfMonth(selected));
+  const gridEnd = endOfWeek(endOfMonth(selected));
+  const weeks = [];
+  let cursor = gridStart;
+
+  while (cursor <= gridEnd) {
+    const days = Array.from({ length: 7 }, (_, idx) => {
+      const date = addDays(cursor, idx);
+      const key = format(date, 'yyyy-MM-dd');
+      const dayNumber = date.getDate();
+      return {
+        key,
+        dayNumber,
+        label: dayNumber === 1 ? format(date, 'MMM d') : String(dayNumber),
+        isCurrentMonth: key.slice(0, 7) === currentMonth,
+        isToday: key === todayKey
+      };
+    });
+
+    const weekStartKey = days[0].key;
+    const weekEndKey = days[6].key;
+    const weekStartDate = cursor;
+
+    const overlapping = calendarEntries.value
+      .filter(entry => entry.startDay <= weekEndKey && entry.endDay >= weekStartKey)
+      .map(entry => {
+        const clampedStart = entry.startDay < weekStartKey ? weekStartDate : parseISO(entry.startDay);
+        const clampedEnd = entry.endDay > weekEndKey ? addDays(weekStartDate, 6) : parseISO(entry.endDay);
+        const startCol = 1 + differenceInCalendarDays(clampedStart, weekStartDate);
+        const span = 1 + differenceInCalendarDays(clampedEnd, clampedStart);
+        return {
+          id: `${entry.id}:${weekStartKey}`,
+          entry,
+          startCol,
+          endCol: startCol + span - 1,
+          span,
+          continuesBefore: entry.startDay < weekStartKey,
+          continuesAfter: entry.endDay > weekEndKey,
+          isMultiDay: entry.startDay !== entry.endDay
+        };
+      })
+      .sort((a, b) => (
+        (b.isMultiDay - a.isMultiDay) ||
+        (a.startCol - b.startCol) ||
+        (b.span - a.span) ||
+        a.entry.start.localeCompare(b.entry.start) ||
+        a.entry.name.localeCompare(b.entry.name)
+      ));
+
+    const laneEnds = [];
+    const segments = overlapping.map(seg => {
+      let lane = laneEnds.findIndex(endCol => endCol < seg.startCol);
+      if (lane === -1) {
+        lane = laneEnds.length;
+        laneEnds.push(seg.endCol);
+      } else {
+        laneEnds[lane] = seg.endCol;
+      }
+      return { ...seg, lane };
+    });
+
+    weeks.push({ key: weekStartKey, days, segments });
+    cursor = addDays(cursor, 7);
+  }
+
+  return weeks;
+});
 
 const bounds = computed(() => {
   const selected = parseISO(day.value);
@@ -235,12 +337,9 @@ function openEntry(_click, context) {
 }
 
 function color(entry) {
-  if (entry.cancelled) return 'grey';
-  if (entry.kind === 'external') return entry.color || 'teal';
-  if (entry.kind === 'event') return 'primary';
-  if (entry.kind === 'poll' || entry.kind === 'deadline') return 'info';
-  if (entry.kind === 'closed_poll') return 'blue-grey';
-  return 'secondary';
+  if (entry.cancelled) return ENTRY_COLORS.cancelled;
+  if (entry.kind === 'external') return ENTRY_COLORS[entry.color] || ENTRY_COLORS.teal;
+  return ENTRY_COLORS[entry.kind] || ENTRY_COLORS.closed_poll;
 }
 
 function entryIcon(entry) {
@@ -502,18 +601,45 @@ section.group-calendar-panel.py-2(:aria-label="t('calendar.calendar')")
                       span.group-calendar-year__dot(
                         v-for="entry in cell.entries.slice(0, 3)"
                         :key="entry.id"
-                        :class="`bg-${color(entry)}`"
+                        :style="{ backgroundColor: color(entry) }"
                       )
-      v-calendar(
-        v-else-if="view !== 'upcoming'"
-        v-model="day"
-        :type="view"
-        :events="calendarEntries"
-        :event-color="color"
-        :locale="locale"
-        style="height: 600px"
-        @click:event="openEntry"
-      )
+      .group-calendar-month(v-else-if="view === 'month'")
+        .group-calendar-month__weekdays
+          .group-calendar-month__weekday.text-caption.text-medium-emphasis(v-for="wd in monthWeekdayHeaders" :key="wd") {{ wd }}
+        .group-calendar-month__week(v-for="week in monthWeeks" :key="week.key")
+          .group-calendar-month__bg(aria-hidden="true")
+            .group-calendar-month__bg-cell(
+              v-for="d in week.days"
+              :key="d.key"
+              :class="{ 'group-calendar-month__bg-cell--outside': !d.isCurrentMonth }"
+            )
+          .group-calendar-month__day-header(
+            v-for="(d, idx) in week.days"
+            :key="d.key"
+            :style="{ gridColumn: idx + 1, gridRow: 1 }"
+            :class="{ 'group-calendar-month__day-header--outside': !d.isCurrentMonth }"
+          )
+            span.group-calendar-month__day-number(:class="{ 'group-calendar-month__day-number--today': d.isToday }") {{ d.label }}
+          button.group-calendar-month__event(
+            v-for="seg in week.segments"
+            :key="seg.id"
+            type="button"
+            :title="seg.entry.name"
+            :class="{\
+              'group-calendar-month__event--multi': seg.isMultiDay,\
+              'group-calendar-month__event--cont-before': seg.continuesBefore,\
+              'group-calendar-month__event--cont-after': seg.continuesAfter,\
+              'group-calendar-month__event--cancelled': seg.entry.cancelled\
+            }"
+            :style="{\
+              gridColumn: `${seg.startCol} / span ${seg.span}`,\
+              gridRow: seg.lane + 2,\
+              backgroundColor: color(seg.entry)\
+            }"
+            @click="openEntry($event, { event: seg.entry })"
+          )
+            span.group-calendar-month__event-time(v-if="seg.entry.timeLabel && !seg.continuesBefore") {{ seg.entry.timeLabel }}
+            span.group-calendar-month__event-title {{ seg.entry.name }}
       v-list(v-else lines="two")
         v-list-item(
           v-for="entry in calendarEntries"
@@ -637,6 +763,139 @@ section.group-calendar-panel.py-2(:aria-label="t('calendar.calendar')")
 </template>
 
 <style scoped>
+.group-calendar-month {
+  border-top: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+}
+
+.group-calendar-month__weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+}
+
+.group-calendar-month__weekday {
+  text-align: center;
+  padding: 8px 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.group-calendar-month__week {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-auto-rows: auto;
+  align-content: start;
+  row-gap: 4px;
+  min-height: 112px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+}
+
+.group-calendar-month__bg {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  pointer-events: none;
+}
+
+.group-calendar-month__bg-cell {
+  border-right: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+}
+
+.group-calendar-month__bg-cell:last-child {
+  border-right: 0;
+}
+
+.group-calendar-month__bg-cell--outside {
+  background: rgba(var(--v-theme-on-surface), 0.035);
+}
+
+.group-calendar-month__day-header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  padding: 6px 4px 2px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.group-calendar-month__day-header--outside {
+  opacity: 0.55;
+}
+
+.group-calendar-month__day-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+}
+
+.group-calendar-month__day-number--today {
+  background: rgb(var(--v-theme-primary));
+  color: rgb(var(--v-theme-on-primary));
+  font-weight: 700;
+}
+
+.group-calendar-month__event {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 5px;
+  margin: 0 4px;
+  padding: 3px 7px;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 0.78rem;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+  white-space: normal;
+  word-break: break-word;
+  transition: filter 0.12s ease;
+}
+
+.group-calendar-month__event:hover {
+  filter: brightness(1.08);
+}
+
+.group-calendar-month__event--cont-before {
+  margin-left: 0;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  padding-left: 8px;
+}
+
+.group-calendar-month__event--cont-after {
+  margin-right: 0;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  padding-right: 8px;
+}
+
+.group-calendar-month__event--cancelled .group-calendar-month__event-title {
+  text-decoration: line-through;
+}
+
+.group-calendar-month__event-time {
+  font-weight: 700;
+  opacity: 0.92;
+  white-space: nowrap;
+}
+
+.group-calendar-month__event-title {
+  font-weight: 500;
+}
+
 .group-calendar-year {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));

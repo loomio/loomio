@@ -1,5 +1,5 @@
 import { flushPromises, shallowMount } from '@vue/test-utils';
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const mocks = vi.hoisted(() => ({
   findOrFetch: vi.fn(), get: vi.fn(), post: vi.fn(), push: vi.fn(), membersInclude: vi.fn(), isSignedIn: vi.fn()
@@ -23,6 +23,8 @@ import GroupCalendar from '@/components/group/calendar_panel.vue';
 
 describe('group calendar', () => {
   beforeEach(() => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date('2026-10-15T00:00:00Z'));
     vi.clearAllMocks();
     mocks.isSignedIn.mockReturnValue(true);
     mocks.membersInclude.mockReturnValue(true);
@@ -31,13 +33,19 @@ describe('group calendar', () => {
       start: '2026-10-30T00:00:00Z', end: '2026-10-30T01:00:00Z', timed: true, url: 'https://www.loomio.com/p/meeting'}]});
   });
 
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
   it('converts timed entries to the member timezone for the calendar UI', async () => {
     const wrapper = shallowMount(GroupCalendar, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
     await flushPromises();
     expect(mocks.get).toHaveBeenCalledWith('groups/12/calendar', expect.objectContaining({start: expect.any(String), end: expect.any(String)}));
-    const calendar = wrapper.findComponent({name: 'VCalendar'});
-    expect(calendar.props('events')[0].start).toBe('2026-10-30 13:00');
-    calendar.vm.$emit('click:event', {}, {event: calendar.props('events')[0]});
+    const event = wrapper.find('.group-calendar-month__event');
+    expect(event.exists()).toBe(true);
+    expect(event.text()).toContain('1 PM');
+    expect(event.text()).toContain('Gathering');
+    await event.trigger('click');
     expect(mocks.push).toHaveBeenCalledWith('/p/meeting');
     expect(wrapper.find('.group-calendar-create-event').attributes('to')).toBeDefined();
     wrapper.unmount();
@@ -48,7 +56,7 @@ describe('group calendar', () => {
     const wrapper = shallowMount(GroupCalendar, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
     await flushPromises();
     expect(mocks.get).not.toHaveBeenCalled();
-    expect(wrapper.findComponent({name: 'VCalendar'}).exists()).toBe(false);
+    expect(wrapper.find('.group-calendar-month').exists()).toBe(false);
     wrapper.unmount();
   });
 
@@ -67,11 +75,31 @@ describe('group calendar', () => {
       color: 'purple', location: 'Room B', start: '2026-10-30T00:00:00Z', end: '2026-10-30T01:00:00Z', timed: true}]});
     const wrapper = shallowMount(GroupCalendar, {global: {stubs: {VCard: {template: '<div><slot /></div>'}, VDialog: {template: '<div><slot /></div>'}}}});
     await flushPromises();
-    const calendar = wrapper.findComponent({name: 'VCalendar'});
-    calendar.vm.$emit('click:event', {}, {event: calendar.props('events')[0]});
+    const event = wrapper.find('.group-calendar-month__event');
+    expect(event.attributes('style')).toContain('background-color: rgb(126, 87, 194)');
+    await event.trigger('click');
     await flushPromises();
     expect(mocks.push).not.toHaveBeenCalled();
     expect(wrapper.find('.group-calendar-external-event-dialog').exists()).toBe(true);
+    wrapper.unmount();
+  });
+
+  it('renders multi-day closed polls as connected spanning bars across week boundaries', async () => {
+    mocks.get.mockResolvedValue({entries: [{id: 'poll-1', name: 'Move loomio.com to Hetzner in Germany', kind: 'closed_poll',
+      group_name: 'Our Group', start: '2026-10-22T00:00:00Z', end: '2026-10-26T00:00:00Z', timed: true,
+      url: 'https://www.loomio.com/p/hetzner'}]});
+    const wrapper = shallowMount(GroupCalendar, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
+    await flushPromises();
+    const segments = wrapper.findAll('.group-calendar-month__event');
+    expect(segments).toHaveLength(2);
+    expect(segments[0].classes()).toContain('group-calendar-month__event--multi');
+    expect(segments[0].classes()).toContain('group-calendar-month__event--cont-after');
+    expect(segments[0].classes()).not.toContain('group-calendar-month__event--cont-before');
+    expect(segments[0].element.style.gridColumn).toBe('5 / span 3');
+    expect(segments[0].attributes('style')).toContain('background-color: rgb(84, 110, 122)');
+    expect(segments[1].classes()).toContain('group-calendar-month__event--cont-before');
+    expect(segments[1].classes()).not.toContain('group-calendar-month__event--cont-after');
+    expect(segments[1].element.style.gridColumn).toBe('1 / span 2');
     wrapper.unmount();
   });
 
@@ -85,19 +113,6 @@ describe('group calendar', () => {
     await flushPromises();
     expect(wrapper.findAll('.group-calendar-year__month')).toHaveLength(12);
     expect(wrapper.findAll('.group-calendar-year__day--has-events').length).toBeGreaterThan(0);
-    wrapper.unmount();
-  });
-
-  it('does not re-fetch when selecting another day inside the same month', async () => {
-    const wrapper = shallowMount(GroupCalendar, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
-    await flushPromises();
-    expect(mocks.get).toHaveBeenCalledTimes(1);
-    const calendar = wrapper.findComponent({name: 'VCalendar'});
-    const today = new Date();
-    const otherDay = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${today.getDate() === 15 ? '16' : '15'}`;
-    calendar.vm.$emit('update:modelValue', otherDay);
-    await flushPromises();
-    expect(mocks.get).toHaveBeenCalledTimes(1);
     wrapper.unmount();
   });
 });

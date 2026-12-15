@@ -6,7 +6,7 @@ const spotlight = selector => ({ selector, padding: 12, radius: 12, opacity: 0.4
 test('group_calendar', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_oatmilk_calendar?view=calendar');
   await expect(page.locator('.group-cards__calendar')).toHaveClass(/group-cards__card--active/);
-  await expect(page.locator('.group-calendar-panel .v-calendar')).toBeVisible();
+  await expect(page.locator('.group-calendar-panel .group-calendar-month')).toBeVisible();
   await expect(page.locator('.group-calendar-panel')).toContainText('Monthly cooperative assembly');
   await page.locator('.v-app-bar').evaluate(bar => { bar.style.visibility = 'hidden'; });
   await screenshot.captureRegion(
@@ -18,7 +18,7 @@ test('group_calendar', async ({ page, manual: screenshot }) => {
 
 test('group_calendar_year', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_oatmilk_calendar?view=calendar');
-  await expect(page.locator('.group-calendar-panel .v-calendar')).toBeVisible();
+  await expect(page.locator('.group-calendar-panel .group-calendar-month')).toBeVisible();
   await page.locator('.group-calendar-view-toggle button', { hasText: 'Year' }).click();
   await expect(page.locator('.group-calendar-year__month')).toHaveCount(12);
   await expect(page.locator('.group-calendar-year__dot').first()).toBeVisible();
@@ -57,7 +57,7 @@ test('group_calendar_external', async ({ page, manual: screenshot }) => {
 test('dashboard_calendar', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_oatmilk_calendar?view=dashboard');
   await expect(page.locator('.dashboard-cards__calendar')).toHaveClass(/dashboard-cards__card--active/);
-  await expect(page.locator('.group-calendar-panel .v-calendar')).toBeVisible();
+  await expect(page.locator('.group-calendar-panel .group-calendar-month')).toBeVisible();
   await expect(page.locator('.group-calendar-panel')).toContainText('Bottle washer supplier demo');
   await page.locator('.v-app-bar').evaluate(bar => { bar.style.visibility = 'hidden'; });
   await screenshot.captureRegion(
