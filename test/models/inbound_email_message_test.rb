@@ -52,4 +52,29 @@ class InboundEmailMessageTest < ActiveSupport::TestCase
 
     assert_equal ['group@loomio.example'], email.recipient_emails
   end
+
+  test "route_address matches comma-separated REPLY_HOSTNAMES" do
+    with_env('REPLY_HOSTNAMES' => 'loomio.com, loomio.eu , reply.loomio.com', 'REPLY_HOSTNAME' => 'loomio.com', 'OLD_REPLY_HOSTNAME' => nil) do
+      email = InboundEmailMessage.new(build_inbound_email(headers: { 'To' => 'reply+abc@LOOMIO.EU' }))
+      assert_equal 'reply+abc@LOOMIO.EU', email.route_address
+      assert_equal 'reply+abc', email.route_path
+    end
+  end
+
+  test "route_address falls back to REPLY_HOSTNAME and OLD_REPLY_HOSTNAME when REPLY_HOSTNAMES is unset" do
+    with_env('REPLY_HOSTNAMES' => nil, 'REPLY_HOSTNAME' => 'loomio.com', 'OLD_REPLY_HOSTNAME' => 'reply.loomio.com') do
+      email = InboundEmailMessage.new(build_inbound_email(headers: { 'To' => 'reply+xyz@reply.loomio.com' }))
+      assert_equal 'reply+xyz@reply.loomio.com', email.route_address
+    end
+  end
+
+  private
+
+  def with_env(overrides)
+    previous = overrides.keys.index_with { |k| ENV[k] }
+    overrides.each { |k, v| v.nil? ? ENV.delete(k) : ENV[k] = v }
+    yield
+  ensure
+    previous.each { |k, v| v.nil? ? ENV.delete(k) : ENV[k] = v }
+  end
 end

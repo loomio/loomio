@@ -1,6 +1,6 @@
 class InboundEmailService
   def self.banned_sender_hosts
-    ENV.slice('REPLY_HOSTNAME', 'CANONICAL_HOST').values.compact.map(&:downcase)
+    (InboundEmailMessage.reply_hostnames + [ENV['CANONICAL_HOST']&.downcase]).compact.uniq
   end
 
   # Process the first stored source for each Message-ID. Relay retries may have

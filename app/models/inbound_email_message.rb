@@ -54,8 +54,17 @@ class InboundEmailMessage
     []
   end
 
+  def self.reply_hostnames
+    ENV.values_at('REPLY_HOSTNAMES', 'REPLY_HOSTNAME', 'OLD_REPLY_HOSTNAME')
+      .compact
+      .flat_map { |value| value.split(',') }
+      .map { |host| host.strip.downcase }
+      .reject(&:empty?)
+      .uniq
+  end
+
   def route_address
-    hostnames = ENV.values_at('REPLY_HOSTNAME', 'OLD_REPLY_HOSTNAME').compact.map(&:downcase)
+    hostnames = self.class.reply_hostnames
     recipient_emails.find { |address| hostnames.include?(address.split('@').last.downcase) }
   end
 
