@@ -3,20 +3,20 @@ sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: b6be02a931af9a3e
   time-poll: f1b6fdcfd2bd894f
   voting: 15e443d54206dd5d
-  outcome: c0aef503fdba03f9
+  outcome: 491987d4370c29f4
 title: Laiko apklausa
 title_source: 8e2a07d7257fbc04
 title_generated: 508615145583efd7
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -63,4 +63,4 @@ Kai laiko apklausa uždaroma, pasirink geriausią laiką ir pasidalyk išvada. K
 - **Vieta**: Pridėk fizinį adresą arba internetinio susitikimo nuorodą.
 - **Pareiškimas**: Apibendrink sprendimą ir įtrauk visas susitikimo instrukcijas.
 
-Loomio įtraukia pasirinktą laiką, susitikimo pavadinimą, trukmę, vietą ir pareiškimą į išvados pranešimą ir kalendoriaus kvietimą.
+Išvadoje užfiksuojamas pasirinktas laikas, susitikimo pavadinimas, trukmė, vieta ir pareiškimas. Jei nori paprašyti dalyvavimo patvirtinimų, išvadoje pasirink **Sukurti renginį**. Tai atveria atskirą [renginio apklausą](/en/user_manual/polls/events) su jau užpildytu pasirinktu laiku ir vieta. Atsakymai apie užimtumą lieka laiko apklausoje; atsakymai apie dalyvavimą priklauso renginiui.

@@ -1,12 +1,12 @@
 ---
 title: Szavazások
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 6a53ef2b63587672
+  introduction: 1fcd8a8deaa5f28c
   simple-poll: 507452ae38959a6f
   score-poll: f0866030f2eaeb8f
   dot-vote: 7b222392c3c7819c
@@ -38,6 +38,7 @@ A szavazások kiválasztásokat, pontszámokat, pontelosztásokat, rangsorokat, 
 | Prioritások meghatározása korlátozott számú ponttal | [Pontelosztás](/en/user_manual/polls/allocate) (pontszavazás) | Összeadja az egyes lehetőségekhez rendelt pontokat |
 | Lehetőségek sorrendbe állítása preferencia szerint | [Rangsorolás](/en/user_manual/polls/rank) (rangsorolás) | A rangsorokat pontokon alapuló sorrenddé összesíti |
 | Találkozó időpontjának keresése | [Időpontszavazás](/en/user_manual/polls/meeting_polls) | Megmutatja, hogy az egyes időpontok kinek felelnek meg |
+| Részvétel megerősítése egy megadott időpontban | [Esemény](/en/user_manual/polls/events) | Rögzíti az Ott leszek, a Talán és a Nem megyek válaszokat |
 | Több képviselő arányos megválasztása | [STV-választás](/en/user_manual/polls/stv) | A jelölteket rangsoroló szavazatok összeszámlálásával több győztest választ |
 
 <!-- translation-section: simple-poll -->

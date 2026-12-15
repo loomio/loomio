@@ -1,12 +1,12 @@
 ---
 title: Enquetes
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 17d0b4f7a535f3c5
+  introduction: 1d9bca9b7e675726
   simple-poll: 962b649d89824c89
   score-poll: 79b2f1c6a893921c
   dot-vote: 818353f0579b172a
@@ -38,6 +38,7 @@ As enquetes coletam seleções, pontuações, distribuições de pontos, classif
 | Definir prioridades com um número limitado de pontos | [Distribuir](/en/user_manual/polls/allocate) (enquete de distribuição) | Soma os pontos distribuídos para cada opção |
 | Ordenar opções por preferência | [Classificar](/en/user_manual/polls/rank) (enquete de classificação) | Combina as classificações em uma ordem baseada em pontos |
 | Encontrar um horário para uma reunião | [Enquete de horário](/en/user_manual/polls/meeting_polls) | Mostra a disponibilidade para cada horário |
+| Confirmar presença em um horário agendado | [Evento](/en/user_manual/polls/events) | Registra as respostas Vou, Talvez e Não vou |
 | Eleger vários representantes de forma proporcional | [Eleição STV](/en/user_manual/polls/stv) | Apura votos com candidatos ordenados por preferência para eleger vários vencedores |
 
 <!-- translation-section: simple-poll -->

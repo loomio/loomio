@@ -220,6 +220,7 @@ class PollTest < ActiveSupport::TestCase
       "check" => "bounded",
       "question" => "reason_only",
       "proposal" => "bounded",
+      "event" => "bounded",
       "meeting" => "bounded",
       "poll" => "bounded",
       "dot_vote" => "dot_vote",

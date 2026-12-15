@@ -217,6 +217,7 @@ ro:
     score: sondaj cu scor
     question: runda de intrebari
     stv: Alegerile STV
+    event: eveniment
   common:
     value: "%{value}"
     admin_menu: meniul admin
@@ -2033,6 +2034,7 @@ ro:
     gradients_of_agreement_title: Gradiente de acord
     majority_title: Majoritate
     stv_title: Alegeri STV
+    event_title: Eveniment
   poll_option_form:
     edit_option: Opțiune de editare
     option_name: Numele opțiunii
@@ -3414,6 +3416,13 @@ ro:
     leave_group_description: Părăsește acest grup și nu mai primi notificări.
     destroy_group_description: Programează ștergerea definitivă a acestui grup și a conținutului său.
     email_group_title: Trimite un e-mail pentru a începe un fir
+    profile_description: Actualizează numele, identificatorul, descrierea, logo-ul și fotografia de copertă a grupului
+    privacy_description: Controlează cine poate vedea grupul și cum se alătură oamenii
+    permissions_description: Alege ce pot face membrii și adminii în acest grup
+    features: Funcții
+    features_description: Activează sau dezactivează funcțiile opționale ale grupului, precum Calendar și Sarcini
+    calendar_feature_description: Afișează calendarul grupului și fluxurile de calendar externe
+    tasks_feature_description: Afișează fila de sarcini a grupului pentru urmărirea acțiunilor
   pagination:
     page_of: Pagina {page} din {total}
     previous_page: Pagina anterioară
@@ -3463,3 +3472,78 @@ ro:
     api_access_description: Vezi cheia ta API de utilizator și ID-urile grupurilor pentru a conecta agenți și alte instrumente.
     merge_accounts_description: Unește un alt cont Loomio cu acesta.
     sign_out_description: Deconectează-te de la Loomio pe acest dispozitiv.
+  calendar:
+    attendance: Participare
+    people: Persoane
+    not_attending: Nu participă
+    show_more: Arată mai mult
+    load_attendance_error: Nu s-au putut încărca participanții
+    view_event: Vezi evenimentul
+    response_requested: Te rugăm să confirmi participarea pentru ora actuală a evenimentului
+    attendance_recorded: Răspunsul tău privind participarea a fost înregistrat
+    view: Vizualizare calendar
+    last_day: Ultima zi
+    calendar_link: Link calendar
+    link_copied: Link calendar copiat
+    attendance_hint: Participarea reflectă răspunsurile explicite; lipsa unui răspuns nu indică dacă o invitație a fost citită
+    event: Eveniment
+    event_description: Programează un eveniment și confirmă cine vine
+    going: Particip
+    maybe: Poate
+    not_going: Nu particip
+    no_response: Fără răspuns
+    calendar: Calendar
+    events_and_deadlines: Evenimente și termene limită
+    upcoming_events_count: 1 eveniment viitor | {count} evenimente viitoare
+    starts_at: Începe
+    ends_at: Se termină
+    all_day: Toată ziua
+    location: Locație sau link de întâlnire
+    time_zone: Fusul orar al evenimentului
+    create_event: Creează un eveniment
+    cancel_event: Anulează evenimentul
+    cancel_event_confirm: Anulezi acest eveniment și notifici pe toți cei care au primit o invitație de calendar?
+    cancelled: Anulat
+    invitation: 'Invitație: %{title}'
+    invitation_updated: 'Invitație actualizată: %{title}'
+    invitation_cancelled: 'Anulat: %{title}'
+    respond: Confirmă participarea
+    invitation_hint: Răspunde în calendarul tău sau confirmă participarea în Loomio
+    reconfirm_hint: Ora evenimentului s-a schimbat; te rugăm să confirmi din nou participarea
+    subscribe: Abonează-te la calendar
+    subscription_hint: Adaugă acest calendar în aplicația ta de calendar pentru a vedea evenimentele viitoare și termenele deciziilor
+    private_link_hint: Acest link oferă acces la detaliile calendarului grupului; păstrează-l privat
+    refresh_hint: Aplicația ta de calendar controlează cât de des apar actualizările; invitațiile și notificările oferă actualizări urgente
+    copy_link: Copiază linkul calendarului
+    reset_link: Resetează linkul calendarului
+    reset_link_confirm: Resetezi linkul calendarului? Va trebui să te abonezi din nou folosind noul link
+    google_instructions: 'Google Calendar: Alte calendare → Din URL'
+    outlook_instructions: 'Outlook: Adaugă calendar → Abonează-te de pe web'
+    apple_instructions: 'Apple Calendar: Fișier → Abonament nou la calendar'
+    deadline: 'Votul se închide: %{title}'
+    review: 'Termen de revizuire: %{title}'
+    year: An
+    month: Lună
+    week: Săptămână
+    day: Zi
+    upcoming: Viitoare
+    today: Azi
+    previous: Anterior
+    next: Următor
+    load_error: Calendarul nu a putut fi încărcat
+    disabled: Calendarul este dezactivat pentru acest grup
+    members_only: Membrii grupului pot vedea calendarul și se pot abona la el
+    no_upcoming: Niciun eveniment viitor sau termen de decizie
+    external_calendars: Calendare externe
+    external_calendars_hint: Include evenimente doar pentru citire din fluxuri externe iCalendar (.ics sau webcal://) în acest calendar al grupului. Evenimentele externe nu sunt re-exportate în fluxul de abonament al grupului.
+    external_calendar_name: Numele calendarului
+    external_calendar_url: URL iCalendar (.ics)
+    external_calendar_color: Culoare
+    add_external_calendar: Adaugă calendar
+    refresh_calendar: Reîmprospătează
+    remove_external_calendar: Elimină calendarul
+    remove_external_calendar_confirm: Elimini acest calendar extern și evenimentele lui din calendarul grupului?
+    no_external_calendars: Niciun calendar extern conectat încă
+    external_events_count: "%{count} evenimente"
+    open_external_event: Deschide linkul evenimentului
+    external_source: Calendar extern

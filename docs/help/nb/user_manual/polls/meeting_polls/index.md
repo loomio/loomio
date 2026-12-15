@@ -3,20 +3,20 @@ sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: a880db0acaaa1b7b
   time-poll: 8e0b4cfce85dbbac
   voting: 2478dece813f347e
-  outcome: 867b94244ecebcc5
+  outcome: c378f8ad2b01f06e
 title: Tidsavstemning
 title_source: 8e2a07d7257fbc04
 title_generated: 57302a344d895485
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -58,9 +58,9 @@ Når tidsavstemningen lukkes, velg tidspunktet som passer best, og del en konklu
 ![](timepoll_outcome.png)
 
 - **Varsle**: Legg til personene du inviterer til møtet eller arrangementet.
-- **Møtetidspunkt**: Velg tidspunktet som passer best. Alternativene bruker [tidssonen i profilen din](/en/user_manual/users/user_profile#time-zone).
+- **Møtetid**: Velg tidspunktet som passer best. Alternativene bruker [tidssonen i profilen din](/en/user_manual/users/user_profile#time-zone).
 - **Møtenavn**: Gi møtet et navn. Loomio bruker tittelen på tidsavstemningen som standard.
 - **Sted**: Legg til en fysisk adresse eller en lenke til et nettmøte.
 - **Uttalelse**: Oppsummer beslutningen og ta med eventuelle instruksjoner for møtet.
 
-Loomio tar med det valgte tidspunktet, møtenavnet, varigheten, stedet og uttalelsen i varselet om konklusjonen og kalenderinvitasjonen.
+Konklusjonen registrerer det valgte tidspunktet, møtenavnet, varigheten, stedet og uttalelsen. Hvis du vil be om bekreftelse på oppmøte, velg **Opprett et arrangement** på konklusjonen. Dette åpner en egen [arrangementsavstemning](/en/user_manual/polls/events) med det valgte tidspunktet og stedet fylt ut. Svar om tilgjengelighet blir værende i tidsavstemningen; svar om oppmøte hører til arrangementet.

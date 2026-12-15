@@ -243,6 +243,7 @@ zh_CN:
     score: 评分投票
     question: 问答环节
     stv: 单记可转移投票制选举
+    event: 活动
   common:
     value: "%{value}"
     admin_menu: 管理员菜单
@@ -2148,6 +2149,7 @@ zh_CN:
     gradients_of_agreement_title: 一致性梯度
     majority_title: 多数
     stv_title: 单记可转移投票制选举
+    event_title: 活动
   poll_option_form:
     thumb_up: 点赞
     thumb_down: 差评
@@ -3338,6 +3340,13 @@ zh_CN:
     leave_group_description: 退出此群组并停止接收通知。
     destroy_group_description: 安排永久删除此群组及其内容。
     email_group_title: 发送邮件发起帖子
+    profile_description: 更新群组名称、标识、简介、徽标和封面图片
+    privacy_description: 控制谁可以查看群组以及如何加入
+    permissions_description: 选择成员和管理员在此群组中的权限
+    features: 功能
+    features_description: 开启或关闭日历和任务等可选群组功能
+    calendar_feature_description: 显示群组日历和外部日历订阅
+    tasks_feature_description: 显示用于跟踪待办事项的群组任务标签页
   pagination:
     page_of: 第 {page} 页，共 {total} 页
     previous_page: 上一页
@@ -3387,3 +3396,78 @@ zh_CN:
     api_access_description: 查看用户 API 密钥和群组 ID，以连接智能体和其他工具。
     merge_accounts_description: 将另一个 Loomio 账号合并到当前账号。
     sign_out_description: 在此设备上登出 Loomio。
+  calendar:
+    attendance: 出席情况
+    people: 人员
+    not_attending: 不参加
+    show_more: 显示更多
+    load_attendance_error: 无法加载参与者
+    view_event: 查看活动
+    response_requested: 请确认您是否参加当前时间的活动
+    attendance_recorded: 已记录您的出席回复
+    view: 日历视图
+    last_day: 最后一天
+    calendar_link: 日历链接
+    link_copied: 已复制日历链接
+    attendance_hint: 出席情况仅反映明确回复；未回复并不表示邀请是否已读
+    event: 活动
+    event_description: 安排活动并确认参与者
+    going: 参加
+    maybe: 可能参加
+    not_going: 不参加
+    no_response: 未回复
+    calendar: 日历
+    events_and_deadlines: 活动与截止日期
+    upcoming_events_count: 1 场即将举行的活动 | {count} 场即将举行的活动
+    starts_at: 开始时间
+    ends_at: 结束时间
+    all_day: 全天
+    location: 地点或会议链接
+    time_zone: 活动时区
+    create_event: 创建活动
+    cancel_event: 取消活动
+    cancel_event_confirm: 确定取消此活动并通知所有收到日历邀请的人吗？
+    cancelled: 已取消
+    invitation: 邀请：%{title}
+    invitation_updated: 邀请已更新：%{title}
+    invitation_cancelled: 已取消：%{title}
+    respond: 确认参加
+    invitation_hint: 请在日历中回复或在 Loomio 中确认参加
+    reconfirm_hint: 活动时间已更改，请重新确认参加
+    subscribe: 订阅日历
+    subscription_hint: 将此日历添加到日历应用，以查看即将举行的活动和决定截止时间
+    private_link_hint: 此链接可访问群组日历详情，请妥善保管
+    refresh_hint: 更新频率由日历应用控制；时效性更新将通过邀请和通知发送
+    copy_link: 复制日历链接
+    reset_link: 重置日历链接
+    reset_link_confirm: 确定重置日历链接吗？您需要使用新链接重新订阅
+    google_instructions: Google 日历：其他日历 → 通过网址
+    outlook_instructions: Outlook：添加日历 → 从 Web 订阅
+    apple_instructions: Apple 日历：文件 → 新建日历订阅
+    deadline: 投票结束：%{title}
+    review: 回顾截止：%{title}
+    year: 年
+    month: 月
+    week: 周
+    day: 日
+    upcoming: 即将到来
+    today: 今天
+    previous: 上一个
+    next: 下一个
+    load_error: 无法加载日历
+    disabled: 此群组已关闭日历
+    members_only: 群组成员可查看和订阅此日历
+    no_upcoming: 暂无即将举行的活动或决定截止时间
+    external_calendars: 外部日历
+    external_calendars_hint: 在此群组日历中显示来自外部 iCalendar（.ics 或 webcal://）订阅源的只读活动。外部活动不会再次导出到群组订阅源中。
+    external_calendar_name: 日历名称
+    external_calendar_url: iCalendar 网址（.ics）
+    external_calendar_color: 颜色
+    add_external_calendar: 添加日历
+    refresh_calendar: 刷新
+    remove_external_calendar: 移除日历
+    remove_external_calendar_confirm: 确定从群组日历中移除此外部日历及其活动吗？
+    no_external_calendars: 尚未连接外部日历
+    external_events_count: "%{count} 个活动"
+    open_external_event: 打开活动链接
+    external_source: 外部日历

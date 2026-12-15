@@ -1,20 +1,20 @@
 ---
 title: Aikakysely
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: d4dda12d10cc38bc
   time-poll: 463ac92f893a7459
   voting: 4275d34690d79e4f
-  outcome: 8ca39c34b0a34116
+  outcome: 833e8c652d68af36
 title_source: 8e2a07d7257fbc04
 title_generated: 5b8e364c933cbd94
 ---
@@ -63,4 +63,4 @@ Kun aikakysely sulkeutuu, valitse sopivin aika ja jaa johtopäätös. Katso [Jaa
 - **Sijainti**: Lisää fyysinen osoite tai verkkokokouksen linkki.
 - **lausunto**: Tee yhteenveto päätöksestä ja lisää mahdolliset kokousohjeet.
 
-Loomio sisällyttää valitun ajan, kokouksen nimen, keston, sijainnin ja lausunnon johtopäätöksestä kertovaan ilmoitukseen ja kalenterikutsuun.
+Johtopäätös tallentaa valitun ajan, kokouksen nimen, keston, sijainnin ja lausunnon. Jos haluat pyytää osallistumisvahvistuksia, valitse johtopäätöksessä **Luo tapahtuma**. Tämä avaa erillisen [tapahtumakyselyn](/en/user_manual/polls/events), jossa valittu aika ja sijainti ovat valmiiksi täytettyinä. Saatavuusvastaukset jäävät aikakyselyyn; osallistumisvastaukset kuuluvat tapahtumaan.

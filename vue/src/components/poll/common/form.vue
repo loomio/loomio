@@ -15,6 +15,7 @@ import { addMinutes, intervalToDuration, format, formatDuration, addHours, isAft
 import { utcToZonedTime, zonedTimeToUtc } from 'date-fns-tz';
 import { mdiCogOutline, mdiChevronDown, mdiChevronUp } from '@mdi/js';
 import PollTemplateInfoPanel  from '@/components/poll_template/info_panel';
+import PollEventFields from '@/components/poll/event/fields.vue';
 import { HandleDirective } from 'vue-slicksort';
 import { useCurrentUserGroups } from '@/composables/useCurrentUserGroups';
 import { pollReminderItems } from '@/shared/helpers/poll_reminder_items';
@@ -189,7 +190,7 @@ const submit = () => {
     }
   }).catch(error => {
     form.value.validate();
-    Flash.serverError(error, ['title', 'choiceCountMin', 'pointsPerVoter', 'closingAt', 'openingAt']);
+    Flash.serverError(error, ['title', 'choiceCountMin', 'pointsPerVoter', 'closingAt', 'openingAt', 'eventStartsAt', 'eventEndsAt', 'timeZone', 'pollOptions']);
   }).finally(() => loading.value = false);
 };
 
@@ -317,7 +318,9 @@ v-form.poll-common-form(ref="form" @submit.prevent="submit")
     :label="$t('poll_common_form.details')"
   )
 
-  template(v-if="hasOptions")
+  poll-event-fields(v-if="poll.pollType === 'event'" :poll="poll")
+
+  template(v-if="hasOptions && poll.pollType !== 'event'")
     v-divider.my-4
     .text-body-large.py-2.poll-common-form__options-heading( v-t="'poll_common_form.options'")
     //p.text-body-small.text-medium-emphasis(v-if="optionFormat == 'iso8601'" v-t="'poll_meeting_form.participants_see_local_times'")

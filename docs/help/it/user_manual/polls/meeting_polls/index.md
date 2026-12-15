@@ -1,20 +1,20 @@
 ---
 title: Sondaggio appuntamento
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: ea47d1a0cd6081de
   time-poll: 8f84896ee9a64958
   voting: 87b75a49eee9b887
-  outcome: ad28231ccb636a1e
+  outcome: 9e09a63df9dd4f00
 title_source: 8e2a07d7257fbc04
 title_generated: 8cb720b199ee4928
 ---
@@ -63,4 +63,4 @@ Quando il sondaggio appuntamento si chiude, scegli l'orario migliore e condividi
 - **Luogo**: Aggiungi un indirizzo fisico o un link per un incontro online.
 - **Dichiarazione**: Riassumi la decisione e includi eventuali istruzioni per l'incontro.
 
-Loomio include l'orario selezionato, il nome dell'incontro, la durata, il luogo e la dichiarazione nella notifica della conclusione e nell'invito del calendario.
+La conclusione registra l'orario selezionato, il nome dell'incontro, la durata, il luogo e la dichiarazione. Per richiedere conferme di partecipazione, scegli **Crea un evento** nella conclusione. Si apre un [sondaggio evento](/en/user_manual/polls/events) separato con l'orario e il luogo selezionati già compilati. Le risposte sulla disponibilità restano nel sondaggio appuntamento; le risposte sulla partecipazione appartengono all'evento.

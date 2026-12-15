@@ -5,9 +5,10 @@ import TopicItemService from '@/shared/services/topic_item_service';
 import { pickBy, assign, omit } from 'lodash-es';
 import UrlFor from '@/mixins/url_for';
 import ItemTags from '@/components/tags/item_tags.vue';
+import PollEventDetails from '@/components/poll/event/details.vue';
 
 export default {
-  components: { ItemTags },
+  components: { ItemTags, PollEventDetails },
   mixins: [UrlFor],
   props: {
     topic_item: Object,
@@ -66,6 +67,7 @@ section.topic-item.poll-created(v-intersect.once="{handler: viewed}")
   div(v-if="!collapsed")
     poll-common-details-meta(:poll="poll")
       item-tags.ml-auto(v-if="!poll.isTopicable()" :topic-item="topic_item")
+    poll-event-details(v-if="poll.pollType === 'event'" :poll="poll")
     poll-common-set-outcome-panel(:poll='poll' v-if="!poll.outcome()")
     poll-common-outcome-panel(:outcome='poll.outcome()' v-if='poll.outcome()')
     formatted-text.poll-common-details-panel__details(:model="poll" field="details")

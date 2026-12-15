@@ -56,7 +56,9 @@ class GroupSerializer < ApplicationSerializer
              :onboarding_completed,
              :demo_group_template,
              :demo_group_public,
-             :translation_id
+             :translation_id,
+             :calendar_enabled,
+             :tasks_enabled
 
   has_one :parent, serializer: GroupSerializer, root: :parent_groups
   has_one :current_user_membership, serializer: MembershipSerializer, root: :memberships

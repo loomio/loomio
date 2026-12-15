@@ -1,22 +1,24 @@
 ---
 title: Encuesta de tiempo
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 531ce6b8911caed2
   time-poll: 4632b2532c931fc6
   voting: 524edaddc993517c
-  outcome: eefd89ce3e6d343b
+  outcome: ad6847631151e589
 title_source: 8e2a07d7257fbc04
 title_generated: 878240a5be52ffbf
+needs_review:
+  outcome: check the interface label "**Horario de reunión **" for "**Meeting time**"
 ---
 
 <!-- translation-section: introduction -->
@@ -58,9 +60,9 @@ Cuando se cierre la encuesta de horario, elige el mejor horario y comparte una c
 ![](timepoll_outcome.png)
 
 - **Notificar**: Añade a las personas que invitas a la reunión o al evento.
-- **Horario de reunión **: Selecciona el horario que mejor encaje. Las opciones usan la [zona horaria de tu perfil](/en/user_manual/users/user_profile#time-zone).
+- **Horario de reunión**: Selecciona el horario que mejor encaje. Las opciones usan la [zona horaria de tu perfil](/en/user_manual/users/user_profile#time-zone).
 - **Nombre de la reunión**: Dale un nombre a tu reunión. Loomio usa el título de la encuesta de horario de forma predeterminada.
 - **Ubicación**: Añade una dirección física o un enlace a una reunión en línea.
 - **Declaración**: Resume la decisión e incluye las instrucciones para la reunión.
 
-Loomio incluye el horario seleccionado, el nombre de la reunión, la duración, la ubicación y la declaración en la notificación de la conclusión y en la invitación de calendario.
+La conclusión registra el horario seleccionado, el nombre de la reunión, la duración, la ubicación y la declaración. Para solicitar confirmaciones de asistencia, elige **Crear un evento** en la conclusión. Esto abre una [encuesta de evento](/en/user_manual/polls/events) independiente con el horario seleccionado y la ubicación ya completados. Las respuestas de disponibilidad permanecen en la encuesta de horario; las respuestas de asistencia pertenecen al evento.

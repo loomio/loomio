@@ -1,35 +1,35 @@
 ---
 sections:
-  introduction: e22d1f7356e9be93
+  introduction: 854447276875c05f
   group-profile: 673d2b31980f069a
   group-privacy: c6031b3bd445f30e
-  group-permissions: 3ddfc79177b464e5
+  group-permissions: ca7f81325f1ddf4d
+  group-features: df796bbd2c5af0fe
 generated:
-  introduction: 47c79fd21cb45706
+  introduction: '08bcbe8b0784fc9d'
   group-profile: d834252ebf7f34f8
   group-privacy: 8bd8b6ffad7b1856
-  group-permissions: 3e533fd485386199
+  group-permissions: 8d272d2567e6905d
+  group-features: d25317163fb59e75
 title: Gruppinställningar
 title_source: ba4062f844a984f5
 title_generated: 406bb99bc220d816
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
 source_file: docs/help/en/user_manual/groups/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
 ---
 
 <!-- translation-section: introduction -->
 
 # Gruppinställningar
 
-Gruppinställningarna styr hur din grupp presenteras, vem som kan hitta och gå med i den och vad medlemmarna får göra. Endast gruppadministratörer kan redigera dessa inställningar.
+Gruppinställningarna styr hur din grupp presenteras, vem som kan hitta och gå med i den, vad medlemmarna får göra och vilka valfria funktioner som är aktiverade. Endast gruppadministratörer kan redigera dessa inställningar.
 
-Öppna **Inställningar** på gruppsidan och välj **Redigera gruppinställningar**.
+Öppna fliken **Inställningar** på gruppsidan för att välja en inställningssida.
 
-![Redigera gruppinställningar från gruppsidan](group_settings.png)
-
-Inställningsformuläret är indelat i tre områden:
+![Menyn för gruppinställningar på gruppsidan](group_settings.png)
 
 <!-- translation-section: group-profile -->
 
@@ -47,4 +47,17 @@ Inställningsformuläret är indelat i tre områden:
 
 ## Gruppbehörigheter
 
-[Gruppbehörigheter](/en/user_manual/groups/settings/permissions) styr vilka åtgärder medlemmar, personer som inte är medlemmar och administratörer kan utföra.
+[Gruppbehörigheter](/en/user_manual/groups/settings/permissions) styr vilka åtgärder medlemmar, personer som inte är medlemmar och gruppadministratörer kan utföra.
+
+<!-- translation-section: group-features -->
+
+## Gruppfunktioner
+
+Öppna **Funktioner** för att aktivera eller inaktivera valfria gruppflikar för din grupp:
+
+- **Kalender** (av som standard): Aktiverar [gruppkalendern](/en/user_manual/groups/calendar), prenumerationer på kalenderflöden och externa kalenderflöden samt inkluderar gruppens kalender i medlemmarnas översikt.
+- **Uppgifter** (på som standard): Visar eller döljer gruppens flik [Uppgifter](/en/user_manual/discussions/tasks). Om ingen av en medlems grupper har Uppgifter eller Kalender aktiverat döljs den fliken även i medlemmens översikt.
+
+![Inställningar för gruppfunktioner](group_features.png)
+
+Gruppadministratörer kan också hantera **Kategoritaggar**, **Chattintegrationer** och **Exportera gruppdata** direkt från deras egna sidor under **Inställningar**.

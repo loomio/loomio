@@ -19,6 +19,35 @@ class ApplicationMailer < ActionMailer::Base
   end
 
   protected
+
+  # Keep readable content separate from the scheduling part. Some clients pick
+  # an ICS alternative instead of displaying HTML when both are alternatives.
+  # CalConnect's interoperability layout also includes a downloadable copy:
+  # https://standards.calconnect.org/docs/cc-r-18003-2019.html#_structure_of_a_best_practice_imip_message_containing_an_event
+  def calendar_message!(method)
+    calendar_part = message.all_parts.find { |item| item.mime_type == 'text/calendar' }
+    calendar = calendar_part.decoded
+    html_part = message.html_part
+    alternative = Mail::Part.new(content_type: 'multipart/alternative')
+    alternative.add_part(Mail::Part.new(content_type: 'text/plain; charset=UTF-8',
+      body: ReverseMarkdown.convert(html_part.decoded, unknown_tags: :bypass)))
+    alternative.add_part(html_part)
+
+    # The format collector drops the scheduling method; restore it after mail().
+    calendar_part.content_type = "text/calendar; method=#{method}; component=VEVENT; charset=UTF-8"
+    calendar_part.content_disposition = 'inline'
+    download = Mail::Part.new(content_type: 'application/ics; name="invite.ics"',
+      content_disposition: 'attachment; filename="invite.ics"',
+      content_transfer_encoding: 'base64', body: Base64.strict_encode64(calendar))
+
+    message.parts.clear
+    message.content_type = 'multipart/mixed'
+    message.add_part(alternative)
+    message.add_part(calendar_part)
+    message.add_part(download)
+    message
+  end
+
   def utm_hash
     @utm_hash = { utm_medium: 'email', utm_campaign: action_name }
   end

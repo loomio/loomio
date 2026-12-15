@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 253325a4acdc7384
+  introduction: 168f94c5dd3e04ea
   simple-poll: c651626fb30a9a08
   score-poll: 6530a9aca78e963f
   dot-vote: 9a25dfb1f08ff7c8
@@ -18,11 +18,11 @@ generated:
 title: Hääletused
 title_source: 996729458535904a
 title_generated: 8a98e813bd8b4d81
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,6 +38,7 @@ Hääletused koguvad valikuid, hindeid, punktijaotusi, järjestusi, saadavust v�
 | Seada prioriteedid piiratud arvu punktidega | [Jagamine](/en/user_manual/polls/allocate) (punktihääletus) | Liidab kokku igale valikule jagatud punktid |
 | Järjestada valikud eelistuse järgi | [Järjestamine](/en/user_manual/polls/rank) (eelistusjärjestus) | Ühendab järjestused punktidepõhiseks järjekorraks |
 | Leida koosoleku aeg | [Ajahääletus](/en/user_manual/polls/meeting_polls) | Näitab saadavust iga aja kohta |
+| Kinnitada osalemine planeeritud ajal | [Sündmus](/en/user_manual/polls/events) | Salvestab vastused „Osalen“, „Võib-olla“ ja „Ei osale“ |
 | Valida proportsionaalselt mitu esindajat | [STV-valimised](/en/user_manual/polls/stv) | Loeb kokku järjestatud sedelid mitme võitja valimiseks |
 
 <!-- translation-section: simple-poll -->

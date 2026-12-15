@@ -1,12 +1,12 @@
 ---
 title: Umfragen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 473ba52fc3ae5fb7
+  introduction: f49c8276125d92df
   simple-poll: 2c263ff6ae99289c
   score-poll: 2afb6daaf976e8c4
   dot-vote: bc94c3693bb3921c
@@ -23,23 +23,22 @@ generated:
   stv-election: c94cf55bae5a0cd1
 title_source: 996729458535904a
 title_generated: 3ea4c61ff06a1a9f
-needs_review:
-  introduction: use "Bewerten" instead of "Ergebnis" for "Score"
 ---
 
 <!-- translation-section: introduction -->
 
 # Abstimmungen
 
-Abstimmungen erfassen ausgewählte Optionen, Bewertungen, Punkteverteilungen, Rangfolgen, Verfügbarkeiten oder Wahlstimmen. Wähle die Abstimmungsart danach aus, was die Teilnehmenden ausdrücken müssen und wie du das Ergebnis verwenden möchtest. Verwende einen [Vorschlag](/en/user_manual/polls/proposals/), wenn Menschen zu einer Aussage oder einem geplanten Vorgehen Stellung nehmen sollen.
+Abstimmungen erfassen ausgewählte Optionen, Bewertungen, Punkteverteilungen, Rangfolgen, Verfügbarkeiten oder Wahlstimmen. Wähle die Abstimmungsart danach aus, was die Teilnehmenden ausdrücken müssen und wie du das Resultat verwenden möchtest. Verwende einen [Vorschlag](/en/user_manual/polls/proposals/), wenn Menschen zu einer Aussage oder einem geplanten Vorgehen Stellung nehmen sollen.
 
-| Was du tun möchtest | Abstimmungsart | Wie das Ergebnis ermittelt wird |
+| Was du tun möchtest | Abstimmungsart | Wie die Auswertung funktioniert |
 | --- | --- | --- |
 | Beliebte Optionen finden oder eine Vorauswahl treffen | [Auswählen](/en/user_manual/polls/choose) (Mehrfachauswahl) | Zählt, wie oft jede Option ausgewählt wurde |
 | Vergleichen, wie stark Optionen unterstützt werden | [Bewerten](/en/user_manual/polls/score) | Führt Bewertungen auf einer gemeinsamen Skala zusammen |
 | Mit einer begrenzten Anzahl von Punkten Prioritäten setzen | [Verteilen](/en/user_manual/polls/allocate) (Punktabstimmung) | Summiert die Punkte, die auf jede Option verteilt wurden |
 | Optionen nach Präferenz ordnen | [Ordnen](/en/user_manual/polls/rank) (Rangfolge) | Führt Rangfolgen zu einer auf Punkten basierenden Reihenfolge zusammen |
 | Einen Besprechungstermin finden | [Terminfindung](/en/user_manual/polls/meeting_polls) | Zeigt die Verfügbarkeit für jeden Termin |
+| Teilnahme an einem festgelegten Termin bestätigen | [Veranstaltung](/en/user_manual/polls/events) | Erfasst die Antworten „Nehme teil“, „Vielleicht“ und „Nehme nicht teil“ |
 | Mehrere Vertretungspersonen nach dem Verhältniswahlprinzip wählen | [STV-Wahl](/en/user_manual/polls/stv) | Zählt Stimmzettel mit Rangfolgen aus, um mehrere Personen zu wählen |
 
 <!-- translation-section: simple-poll -->

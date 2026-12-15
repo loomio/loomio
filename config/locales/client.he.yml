@@ -217,6 +217,7 @@ he:
     score: סקר ציון
     question: סבב שאלות
     stv: בחירות STV
+    event: אירוע
   common:
     value: "%{value}"
     admin_menu: תפריט ניהול
@@ -2052,6 +2053,7 @@ he:
     gradients_of_agreement_title: שיפועים של הסכמה
     majority_title: רוֹב
     stv_title: בחירות STV
+    event_title: אירוע
   poll_option_form:
     edit_option: אפשרות עריכה
     option_name: שם האופציה
@@ -3433,6 +3435,13 @@ he:
     destroy_group_description: ניתן לתזמן מחיקה לצמיתות של הקבוצה הזו והתוכן שלה.
     change_volume_description: בחירה בתדירות קבלת התראות בדוא״ל והתראות דחיפה מהקבוצה הזו.
     email_group_title: שליחת מייל לפתיחת שרשור
+    profile_description: עדכון שם הקבוצה, הכינוי, התיאור, הלוגו ותמונת הנושא
+    privacy_description: שליטה במי יכול לראות את הקבוצה ואיך מצטרפים
+    permissions_description: בחירה מה חברים ומנהלים יכולים לעשות בקבוצה זו
+    features: תכונות
+    features_description: הפעלה או השבתה של תכונות קבוצה אופציונליות כמו לוח שנה ומשימות
+    calendar_feature_description: הצגת לוח השנה של הקבוצה והזנות לוח שנה חיצוניות
+    tasks_feature_description: הצגת לשונית משימות הקבוצה למעקב אחר פעולות לביצוע
   pagination:
     page_of: עמוד {page} מתוך {total}
     previous_page: העמוד הקודם
@@ -3482,3 +3491,78 @@ he:
     sign_out_description: לצאת מ־Loomio במכשיר הזה.
     notification_preferences_description: בחירה באופן ובמועד קבלת התראות בדוא״ל ובדחיפה.
     theme_description: בחירה בערכת נושא בהירה, כהה או לפי הגדרות המכשיר.
+  calendar:
+    attendance: נוכחות
+    people: אנשים
+    not_attending: לא מגיעים
+    show_more: הצגת עוד
+    load_attendance_error: לא ניתן לטעון את הנוכחים
+    view_event: צפייה באירוע
+    response_requested: יש לאשר הגעה למועד הנוכחי של האירוע
+    attendance_recorded: תגובת הנוכחות נשמרה
+    view: תצוגת לוח שנה
+    last_day: יום אחרון
+    calendar_link: קישור ללוח השנה
+    link_copied: הקישור ללוח השנה הועתק
+    attendance_hint: הנוכחות משקפת תגובות מפורשות; היעדר תגובה אינו מעיד אם ההזמנה נקראה
+    event: אירוע
+    event_description: קביעת אירוע ואישור מי מגיע
+    going: הגעה
+    maybe: אולי
+    not_going: אי-הגעה
+    no_response: ללא תגובה
+    calendar: לוח שנה
+    events_and_deadlines: אירועים ומועדי יעד
+    upcoming_events_count: אירוע קרוב אחד | {count} אירועים קרובים
+    starts_at: התחלה
+    ends_at: סיום
+    all_day: כל היום
+    location: מיקום או קישור לפגישה
+    time_zone: אזור זמן של האירוע
+    create_event: יצירת אירוע
+    cancel_event: ביטול אירוע
+    cancel_event_confirm: לבטל אירוע זה ולשלוח הודעה לכל מי שקיבל הזמנה ללוח השנה?
+    cancelled: בוטל
+    invitation: 'הזמנה: %{title}'
+    invitation_updated: 'הזמנה מעודכנת: %{title}'
+    invitation_cancelled: 'בוטל: %{title}'
+    respond: אישור השתתפות
+    invitation_hint: ניתן להגיב בלוח השנה או לאשר השתתפות ב-Loomio
+    reconfirm_hint: מועד האירוע השתנה; יש לאשר השתתפות מחדש
+    subscribe: הרשמה ללוח השנה
+    subscription_hint: ניתן להוסיף לוח שנה זה לאפליקציית לוח השנה כדי לראות אירועים קרובים ומועדי סגירה של החלטות
+    private_link_hint: קישור זה מעניק גישה לפרטי לוח השנה של הקבוצה; יש לשמור אותו פרטי
+    refresh_hint: אפליקציית לוח השנה קובעת את תדירות העדכונים; הזמנות והתראות מספקות עדכונים דחופים
+    copy_link: העתקת קישור ללוח השנה
+    reset_link: איפוס קישור ללוח השנה
+    reset_link_confirm: לאפס את הקישור ללוח השנה? יהיה צורך להירשם מחדש באמצעות הקישור החדש
+    google_instructions: 'Google Calendar: יומנים אחרים ← מכתובת URL'
+    outlook_instructions: 'Outlook: הוספת לוח שנה ← הרשמה מהאינטרנט'
+    apple_instructions: 'Apple Calendar: קובץ ← הרשמה חדשה ללוח שנה'
+    deadline: 'סגירת ההצבעה: %{title}'
+    review: 'מועד לסקירה: %{title}'
+    year: שנה
+    month: חודש
+    week: שבוע
+    day: יום
+    upcoming: קרובים
+    today: היום
+    previous: הקודם
+    next: הבא
+    load_error: לא ניתן לטעון את לוח השנה
+    disabled: לוח השנה כבוי עבור קבוצה זו
+    members_only: חברי הקבוצה יכולים לצפות בלוח השנה ולהירשם אליו
+    no_upcoming: אין אירועים קרובים או מועדי סגירה של החלטות
+    external_calendars: לוחות שנה חיצוניים
+    external_calendars_hint: הוספת אירועים לקריאה בלבד מהזנות iCalendar חיצוניות (.ics או webcal://) ללוח השנה של קבוצה זו. אירועים חיצוניים אינם מיוצאים מחדש בהזנת ההרשמה של הקבוצה.
+    external_calendar_name: שם לוח השנה
+    external_calendar_url: כתובת iCalendar (.ics)
+    external_calendar_color: צבע
+    add_external_calendar: הוספת לוח שנה
+    refresh_calendar: רענון
+    remove_external_calendar: הסרת לוח שנה
+    remove_external_calendar_confirm: להסיר לוח שנה חיצוני זה ואת האירועים שלו מלוח השנה של הקבוצה?
+    no_external_calendars: עדיין לא חוברו יומנים חיצוניים
+    external_events_count: "%{count} אירועים"
+    open_external_event: פתיחת קישור לאירוע
+    external_source: יומן חיצוני

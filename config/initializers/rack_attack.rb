@@ -173,6 +173,14 @@ class Rack::Attack
     req.remote_ip if req.post? && req.path == '/api/v1/profile/send_merge_verification_email'
   end
 
+  throttle("external_calendars/ip", limit: 30 * RATE_MULTIPLIER, period: 1.hour) do |req|
+    req.remote_ip if req.post? && req.path.match?(%r{\A/api/v1/groups/[^/]+/external_calendars(?:/[^/]+/sync)?\z})
+  end
+
+  throttle("calendar_feed/ip", limit: 120 * RATE_MULTIPLIER, period: 5.minutes) do |req|
+    req.remote_ip if req.get? && req.path == '/calendar/group.ics'
+  end
+
   ActiveSupport::Notifications.subscribe('throttle.rack_attack') do |name, start, finish, request_id, req_h|
     req = req_h[:request]
     matched = req.env['rack.attack.matched']

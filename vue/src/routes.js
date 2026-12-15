@@ -17,12 +17,20 @@ const TasksPage = () => import('./components/tasks/page');
 const BookmarksPage = () => import('./components/bookmarks/page');
 const GroupThreadsPanel = () => import('./components/group/threads_panel');
 const GroupPollsPanel = () => import('./components/group/polls_panel');
+const GroupCalendarPanel = () => import('./components/group/calendar_panel.vue');
 const GroupEmailsPanel = () => import('./components/group/emails_panel');
 const MembersPanel = () => import('./components/group/members_panel');
 const MemberWeightsPage = () => import('./components/group/member_weights_page.vue');
 const GroupTagsPanel = () => import('./components/group/tags_panel');
 const GroupFilesPanel = () => import('./components/group/files_panel');
 const GroupSettingsPanel = () => import('./components/group/settings_panel.vue');
+const GroupSettingsProfilePage = () => import('./components/group/settings/profile_page.vue');
+const GroupSettingsPrivacyPage = () => import('./components/group/settings/privacy_page.vue');
+const GroupSettingsPermissionsPage = () => import('./components/group/settings/permissions_page.vue');
+const GroupSettingsFeaturesPage = () => import('./components/group/settings/features_page.vue');
+const GroupSettingsTagsPage = () => import('./components/group/settings/tags_page.vue');
+const GroupSettingsIntegrationsPage = () => import('./components/group/settings/integrations_page.vue');
+const GroupSettingsExportPage = () => import('./components/group/settings/export_page.vue');
 const MembershipRequestsPanel = () => import('./components/group/requests_panel');
 const StartGroupPage = () => import('./components/start_group/page');
 const ContactPage = () => import('./components/contact/page');
@@ -44,12 +52,20 @@ const groupPageChildren = [
   {path: 'tags/:tag?', component: GroupTagsPanel, meta: {noScroll: true} },
   {path: 'emails', component: GroupEmailsPanel, meta: {noScroll: true}},
   {path: 'polls', component: GroupPollsPanel, meta: {noScroll: true}},
+  {path: 'calendar', component: GroupCalendarPanel, meta: {noScroll: true}},
   {path: 'members/weights', component: MemberWeightsPage},
   {path: 'members', component: MembersPanel, meta: {noScroll: true}},
   {path: 'membership_requests', component: MembershipRequestsPanel, meta: {noScroll: true}},
   {path: 'files', component: GroupFilesPanel, meta: {noScroll: true}},
   {path: 'tasks', component: TasksPage, props: { embedded: true }, meta: {noScroll: true}},
   {path: 'bookmarks', component: BookmarksPage, props: { embedded: true }, meta: {noScroll: true}},
+  {path: 'settings/profile', component: GroupSettingsProfilePage, meta: {noScroll: true}},
+  {path: 'settings/privacy', component: GroupSettingsPrivacyPage, meta: {noScroll: true}},
+  {path: 'settings/permissions', component: GroupSettingsPermissionsPage, meta: {noScroll: true}},
+  {path: 'settings/features', component: GroupSettingsFeaturesPage, meta: {noScroll: true}},
+  {path: 'settings/tags', component: GroupSettingsTagsPage, meta: {noScroll: true}},
+  {path: 'settings/integrations', component: GroupSettingsIntegrationsPage, meta: {noScroll: true}},
+  {path: 'settings/export', component: GroupSettingsExportPage, meta: {noScroll: true}},
   {path: 'settings', component: GroupSettingsPanel, meta: {noScroll: true}},
   {path: ':stub?', component: GroupThreadsPanel, meta: {noScroll: true}}
 ];
@@ -84,6 +100,7 @@ const router = createRouter({
         { path: 'polls_to_vote_on', component: GroupPollsPanel, props: { dashboard: true, defaultStatus: 'vote' } },
         { path: 'members', alias: 'people', component: DashboardPeoplePage, props: { embedded: true } },
         { path: 'files', component: GroupFilesPanel, props: { dashboard: true } },
+        { path: 'calendar', component: GroupCalendarPanel, props: { dashboard: true } },
         { path: 'tasks', component: TasksPage, props: { embedded: true } },
         { path: 'bookmarks', component: BookmarksPage, props: { embedded: true } },
         { path: 'direct_discussions', component: TopicsPage, props: { embedded: true } }

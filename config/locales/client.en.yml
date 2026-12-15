@@ -256,6 +256,7 @@ en:
     no_tags_in_group: This group has no category tags yet
     only_admins_can_edit_tags: Sorry, only admins of %{group} can create, rename or delete tags
   poll_types:
+    event: event
     proposal: proposal
     count: opt-in
     check: sense check
@@ -1575,6 +1576,13 @@ en:
   group_settings_panel:
     subtitle: Group options
     group_administration: Group administration
+    profile_description: Update the group name, handle, description, logo, and cover photo
+    privacy_description: Control who can see the group and how people join
+    permissions_description: Choose what members and admins can do in this group
+    features: Features
+    features_description: Turn optional group features like Calendar and Tasks on or off
+    calendar_feature_description: Show the group calendar and external calendar feeds
+    tasks_feature_description: Show the group tasks tab for tracking action items
     your_membership: Your membership
     integrations_and_data: Integrations & data
     leave_or_delete: Leave or delete
@@ -2406,6 +2414,7 @@ en:
 
 
   decision_tools_card:
+    event_title: Event
     choose_type: Choose poll type
     title: Facilitate
     recommended: Recommended
@@ -3433,3 +3442,79 @@ en:
       membership: Associations, clubs, unions, political parties and movements
       self_managing: Worker co-ops, collectives, and teams deciding by advice, consent or vote
       cohousing: Cohousing, ecovillages, housing co-ops, strata and homeowner associations
+
+  calendar:
+    attendance: Attendance
+    people: People
+    not_attending: Not attending
+    show_more: Show more
+    load_attendance_error: Could not load attendees
+    view_event: View event
+    response_requested: Please confirm your attendance for the current event time
+    attendance_recorded: Your attendance response has been recorded
+    view: Calendar view
+    last_day: Last day
+    calendar_link: Calendar link
+    link_copied: Calendar link copied
+    attendance_hint: Attendance reflects explicit responses; no response does not indicate whether an invitation was read
+    event: Event
+    event_description: Schedule an event and confirm who’s coming
+    going: Going
+    maybe: Maybe
+    not_going: Not going
+    no_response: No response
+    calendar: Calendar
+    events_and_deadlines: Events and deadlines
+    upcoming_events_count: "1 upcoming event | {count} upcoming events"
+    starts_at: Starts
+    ends_at: Ends
+    all_day: All day
+    location: Location or meeting link
+    time_zone: Event time zone
+    create_event: Create an event
+    cancel_event: Cancel event
+    cancel_event_confirm: Cancel this event and notify everyone who received a calendar invitation?
+    cancelled: Cancelled
+    invitation: 'Invitation: %{title}'
+    invitation_updated: 'Updated invitation: %{title}'
+    invitation_cancelled: 'Cancelled: %{title}'
+    respond: Confirm your attendance
+    invitation_hint: Respond in your calendar or confirm your attendance in Loomio
+    reconfirm_hint: The event time has changed; please confirm your attendance again
+    subscribe: Subscribe to calendar
+    subscription_hint: Add this calendar to your calendar app to see upcoming events and decision deadlines
+    private_link_hint: This link gives access to your group calendar details; keep it private
+    refresh_hint: Your calendar app controls how often updates appear; invitations and notifications provide time-sensitive updates
+    copy_link: Copy calendar link
+    reset_link: Reset calendar link
+    reset_link_confirm: Reset your calendar link? You will need to subscribe again using the new link
+    google_instructions: 'Google Calendar: Other calendars → From URL'
+    outlook_instructions: 'Outlook: Add calendar → Subscribe from web'
+    apple_instructions: 'Apple Calendar: File → New Calendar Subscription'
+    deadline: 'Voting closes: %{title}'
+    review: 'Review due: %{title}'
+    year: Year
+    month: Month
+    week: Week
+    day: Day
+    upcoming: Upcoming
+    today: Today
+    previous: Previous
+    next: Next
+    load_error: Could not load the calendar
+    disabled: Calendar is turned off for this group
+    members_only: Group members can view and subscribe to the calendar
+    no_upcoming: No upcoming events or decision deadlines
+    external_calendars: External calendars
+    external_calendars_hint: Include read-only events from external iCalendar (.ics or webcal://) feeds on this group calendar. External events are not re-exported in the group subscription feed.
+    external_calendar_name: Calendar name
+    external_calendar_url: iCalendar URL (.ics)
+    external_calendar_color: Color
+    add_external_calendar: Add calendar
+    refresh_calendar: Refresh
+    remove_external_calendar: Remove calendar
+    remove_external_calendar_confirm: Remove this external calendar and its events from the group calendar?
+    no_external_calendars: No external calendars connected yet
+    external_events_count: '%{count} events'
+    open_external_event: Open event link
+    external_source: External calendar

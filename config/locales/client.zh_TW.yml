@@ -218,6 +218,7 @@ zh_TW:
     score: 分數投票
     question: 問答環節
     stv: 單記可轉移投票制選舉
+    event: 活動
   common:
     value: "%{value}"
     admin_menu: 管理選單
@@ -2059,6 +2060,7 @@ zh_TW:
     gradients_of_agreement_title: 一致性梯度
     majority_title: 多數
     stv_title: 單記可轉移投票制選舉
+    event_title: 活動
   poll_option_form:
     edit_option: 編輯選項
     option_name: 選項名稱
@@ -3442,6 +3444,13 @@ zh_TW:
     leave_group_description: 退出此群組並停止接收通知。
     destroy_group_description: 排程永久刪除此群組及其內容。
     email_group_title: 寄電子郵件以建立對話串
+    profile_description: 更新群組名稱、代號、簡介、標誌與封面相片
+    privacy_description: 控制誰能看到群組以及如何加入
+    permissions_description: 選擇成員與管理員在此群組的權限
+    features: 功能
+    features_description: 開啟或關閉行事曆、工作等選用群組功能
+    calendar_feature_description: 顯示群組行事曆與外部行事曆訂閱
+    tasks_feature_description: 顯示群組工作分頁以追蹤待辦事項
   pagination:
     page_of: 第 {page} 頁，共 {total} 頁
     previous_page: 上一頁
@@ -3491,3 +3500,78 @@ zh_TW:
     api_access_description: 查看使用者 API 金鑰和群組 ID，以連接代理程式和其他工具。
     merge_accounts_description: 將另一個 Loomio 帳號合併至此帳號。
     sign_out_description: 在此裝置上登出 Loomio。
+  calendar:
+    attendance: 出席狀況
+    people: 人員
+    not_attending: 不出席
+    show_more: 顯示更多
+    load_attendance_error: 無法載入出席名單
+    view_event: 檢視活動
+    response_requested: 請確認您是否出席目前的活動時間
+    attendance_recorded: 已記錄您的出席回覆
+    view: 行事曆檢視
+    last_day: 最後一天
+    calendar_link: 行事曆連結
+    link_copied: 已複製行事曆連結
+    attendance_hint: 出席狀況僅反映明確回覆；未回覆不代表是否已讀取邀請
+    event: 活動
+    event_description: 排定活動並確認出席人員
+    going: 參加
+    maybe: 可能
+    not_going: 不參加
+    no_response: 未回覆
+    calendar: 行事曆
+    events_and_deadlines: 活動與截止日期
+    upcoming_events_count: 1 個即將舉行的活動 | {count} 個即將舉行的活動
+    starts_at: 開始
+    ends_at: 結束
+    all_day: 全天
+    location: 地點或會議連結
+    time_zone: 活動時區
+    create_event: 建立活動
+    cancel_event: 取消活動
+    cancel_event_confirm: 確定要取消此活動並通知所有收到行事曆邀請的人嗎？
+    cancelled: 已取消
+    invitation: 邀請：%{title}
+    invitation_updated: 邀請已更新：%{title}
+    invitation_cancelled: 已取消：%{title}
+    respond: 確認出席
+    invitation_hint: 在行事曆中回覆，或在 Loomio 確認出席
+    reconfirm_hint: 活動時間已變更，請重新確認出席
+    subscribe: 訂閱行事曆
+    subscription_hint: 將此行事曆加入您的行事曆應用程式，即可查看即將到來的活動與決定截止時間
+    private_link_hint: 此連結可存取群組行事曆詳細內容，請妥善保管
+    refresh_hint: 更新頻率由您的行事曆應用程式決定；即時變動將透過邀請與通知提供
+    copy_link: 複製行事曆連結
+    reset_link: 重設行事曆連結
+    reset_link_confirm: 要重設行事曆連結嗎？您需要改用新連結重新訂閱
+    google_instructions: Google 日曆：其他日曆 → 透過網址
+    outlook_instructions: Outlook：新增行事曆 → 從網路訂閱
+    apple_instructions: Apple 行事曆：檔案 → 新增行事曆訂閱項目
+    deadline: 投票結束：%{title}
+    review: 檢視截止：%{title}
+    year: 年
+    month: 月
+    week: 週
+    day: 日
+    upcoming: 即將到來
+    today: 今天
+    previous: 上一個
+    next: 下一個
+    load_error: 無法載入行事曆
+    disabled: 此群組已停用行事曆
+    members_only: 群組成員可檢視並訂閱此行事曆
+    no_upcoming: 沒有即將到來的活動或決定截止時間
+    external_calendars: 外部行事曆
+    external_calendars_hint: 將外部 iCalendar（.ics 或 webcal://）來源的唯讀活動加入此群組行事曆。外部活動不會再次匯出至群組訂閱來源。
+    external_calendar_name: 行事曆名稱
+    external_calendar_url: iCalendar 網址 (.ics)
+    external_calendar_color: 顏色
+    add_external_calendar: 新增行事曆
+    refresh_calendar: 重新整理
+    remove_external_calendar: 移除行事曆
+    remove_external_calendar_confirm: 要從群組行事曆移除此外部行事曆及其活動嗎？
+    no_external_calendars: 尚未連結外部行事曆
+    external_events_count: "%{count} 個活動"
+    open_external_event: 開啟活動連結
+    external_source: 外部行事曆

@@ -42,8 +42,8 @@ class PaperTrailColumnsTest < ActiveSupport::TestCase
     },
     Poll => {
       counters: %w[versions_count vote_count_eligible vote_count_none_of_the_above vote_count_uncast],
-      derived: %w[content_locale custom_fields key link_previews scores_by_option],
-      structure: %w[topic_id template poll_template_id poll_template_key],
+      derived: %w[calendar_sequence calendar_uid content_locale custom_fields key link_previews scores_by_option],
+      structure: %w[topic_id template poll_template_id poll_template_key source_outcome_id],
       schedule: %w[opened_at default_duration_in_days],
       settings: %w[chart_type limit_reason_length poll_option_name_format process_name process_subtitle
                    process_url reason_prompt shuffle_options]

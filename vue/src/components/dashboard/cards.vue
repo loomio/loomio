@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useRoute, useRouter } from 'vue-router';
 import { unreadCutoffDate } from '@/shared/helpers/unread_cutoff.mjs';
@@ -10,6 +10,7 @@ import { useBookmarks } from '@/composables/useBookmarks';
 import { useTasks } from '@/composables/useTasks';
 import { usePeopleSummary } from '@/composables/usePeopleSummary';
 import { useFilesSummary } from '@/composables/useFilesSummary';
+import { useCalendarSummary } from '@/composables/useCalendarSummary';
 
 const { t } = useI18n();
 const route = useRoute();
@@ -19,20 +20,28 @@ const { loadBookmarks } = useBookmarks();
 const { loadTasks, taskIds } = useTasks();
 const { loadPeopleSummary, recentlyOnlineCount } = usePeopleSummary();
 const { loadFilesSummary, getFilesCount } = useFilesSummary();
+const { loadCalendarSummary, getUpcomingCount } = useCalendarSummary();
+
+const userGroups = computed(() => Session.user().groups());
+const hasCalendarEnabled = computed(() => userGroups.value.some(g => Boolean(g.calendarEnabled)));
+const hasTasksEnabled = computed(() => userGroups.value.some(g => g.tasksEnabled !== false));
 
 loadPendingPolls();
 loadBookmarks();
-loadTasks();
+watch(hasTasksEnabled, enabled => { if (enabled) { loadTasks(); } }, { immediate: true });
+watch(hasCalendarEnabled, enabled => { if (enabled) { loadCalendarSummary(); } }, { immediate: true });
 loadPeopleSummary();
 loadFilesSummary();
 
 const filesCount = computed(() => getFilesCount(null));
+const upcomingEventsCount = computed(() => getUpcomingCount(null));
 
 const activeSection = computed(() => {
   const path = route?.path || '';
   if (path.startsWith('/dashboard/polls')) { return 'polls'; }
   if (path.startsWith('/dashboard/members') || path.startsWith('/dashboard/people')) { return 'people'; }
   if (path.startsWith('/dashboard/tasks') || path.startsWith('/tasks')) { return 'tasks'; }
+  if (path.startsWith('/dashboard/calendar')) { return 'calendar'; }
   if (path.startsWith('/dashboard/files')) { return 'files'; }
   if (path.startsWith('/dashboard/bookmarks') || path.startsWith('/bookmarks')) { return 'bookmarks'; }
   return 'threads';
@@ -88,8 +97,8 @@ function isCollapsed(section) {
   const w = containerWidth.value;
   if (w <= 380) { return true; }
   if (activeSection.value === section) { return false; }
-  if (section === 'tasks' || section === 'bookmarks') { return true; }
-  if (section === 'files') { return w < 900; }
+  if (section === 'files' || section === 'tasks' || section === 'bookmarks') { return true; }
+  if (section === 'calendar') { return w < 900; }
   if (section === 'people') { return w <= 680; }
   if (section === 'polls') { return w <= 500; }
   return false;
@@ -183,9 +192,31 @@ function isCollapsed(section) {
                 template(v-if="recentlyOnlineCount !== null") {{ t('dashboard_cards.recently_online_count', { count: recentlyOnlineCount }, recentlyOnlineCount) }}
                 template(v-else) {{ t('dashboard_cards.recently_online') }}
 
+    v-tooltip(v-if="hasCalendarEnabled" location="bottom" :text="t('calendar.calendar')" :disabled="!isCollapsed('calendar')")
+      template(#activator="{ props }")
+        v-card.dashboard-cards__card.dashboard-cards__calendar(
+          v-bind="props"
+          variant="tonal"
+          :color="activeSection === 'calendar' ? 'primary' : undefined"
+          :class="{ 'dashboard-cards__card--active': activeSection === 'calendar' }"
+          :active="false"
+          to="/dashboard/calendar"
+          :aria-label="t('calendar.calendar')"
+        )
+          .dashboard-cards__inner
+            v-badge.dashboard-cards__badge(
+              :model-value="Boolean(upcomingEventsCount && upcomingEventsCount > 0)"
+              :content="upcomingEventsCount"
+            )
+              common-icon(name="mdi-calendar")
+            .dashboard-cards__label
+              .text-title-small.text-truncate {{ t('calendar.calendar') }}
+              .text-body-small.text-medium-emphasis.text-truncate(v-if="upcomingEventsCount !== null") {{ t('calendar.upcoming_events_count', { count: upcomingEventsCount }, upcomingEventsCount) }}
+              .text-body-small.text-medium-emphasis.text-truncate(v-else) {{ t('calendar.events_and_deadlines') }}
+
     v-tooltip(location="bottom" :text="t('group_page.files')" :disabled="!isCollapsed('files')")
       template(#activator="{ props }")
-        v-card.dashboard-cards__card.dashboard-cards__files(
+        v-card.dashboard-cards__card.dashboard-cards__files.dashboard-cards__tile-default(
           v-bind="props"
           variant="tonal"
           :color="activeSection === 'files' ? 'primary' : undefined"
@@ -200,7 +231,7 @@ function isCollapsed(section) {
               .text-title-small.text-truncate {{ t('group_page.files') }}
               .text-body-small.text-medium-emphasis.text-truncate(v-if="filesCount !== null") {{ t('group_cards.files_count', { count: filesCount }, filesCount) }}
 
-    v-tooltip(location="bottom" :text="t('tasks.tasks')" :disabled="!isCollapsed('tasks')")
+    v-tooltip(v-if="hasTasksEnabled" location="bottom" :text="t('tasks.tasks')" :disabled="!isCollapsed('tasks')")
       template(#activator="{ props }")
         v-card.dashboard-cards__card.dashboard-cards__tasks.dashboard-cards__tile-default(
           v-bind="props"
@@ -297,16 +328,16 @@ function isCollapsed(section) {
   display: inline-flex;
 }
 
-/* Collapse Files to tile below 900px */
+/* Collapse Calendar to tile below 900px */
 @container (max-width: 899px) {
-  .dashboard-cards__files {
+  .dashboard-cards__calendar {
     flex: 0 0 58px;
   }
-  .dashboard-cards__files .dashboard-cards__inner {
+  .dashboard-cards__calendar .dashboard-cards__inner {
     justify-content: center;
     padding: 0;
   }
-  .dashboard-cards__files .dashboard-cards__label {
+  .dashboard-cards__calendar .dashboard-cards__label {
     display: none;
   }
 }
@@ -332,6 +363,7 @@ function isCollapsed(section) {
 @container (max-width: 500px) {
   .dashboard-cards__polls,
   .dashboard-cards__people,
+  .dashboard-cards__calendar,
   .dashboard-cards__tasks,
   .dashboard-cards__files,
   .dashboard-cards__bookmarks {

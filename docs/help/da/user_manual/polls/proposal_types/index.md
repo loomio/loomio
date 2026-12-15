@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: aa2262897e4d8939
+  introduction: fe36cfdc74964e58
   simple-poll: 315affeb2b8aa12c
   score-poll: 56dc3792617e0d3f
   dot-vote: 6d1a861c4d8b7843
@@ -18,13 +18,12 @@ generated:
 title: Afstemninger
 title_source: 996729458535904a
 title_generated: d246fe9fb8b86dfb
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 needs_review:
-  introduction: use "Valg" instead of "Vælge" for "Choose"
   simple-poll: use "Valg" instead of "Vælge" for "Choose"
 ---
 
@@ -41,7 +40,8 @@ Afstemninger indsamler valg, scorer, pointfordelinger, rangeringer, tilgængelig
 | Prioriter med et begrænset antal point | [Fordeling](/en/user_manual/polls/allocate) (prikafstemning) | Lægger pointene for hver mulighed sammen |
 | Sæt muligheder i rækkefølge efter præference | [Rangering](/en/user_manual/polls/rank) (rangering) | Samler rangeringer til en pointbaseret rækkefølge |
 | Find et mødetidspunkt | [Tidsafstemning](/en/user_manual/polls/meeting_polls) | Viser, hvem der kan deltage på hvert tidspunkt |
-| Vælg flere repræsentanter forholdsmæssigt | [STV-valg](/en/user_manual/polls/stv) | Tæller rangordnede stemmesedler for at vælge flere vindere |
+| Bekræft deltagelse på et planlagt tidspunkt | [Begivenhed](/en/user_manual/polls/events) | Registrerer svarene Deltager, Måske og Deltager ikke |
+| Vælg flere repræsentanter forholdsmæssigt | [STV-valg](/en/user_manual/polls/stv) | Tæller rangordnede stemmesedler for at udpege flere vindere |
 
 <!-- translation-section: simple-poll -->
 

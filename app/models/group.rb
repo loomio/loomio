@@ -57,6 +57,7 @@ class Group < ApplicationRecord
 
   has_many :polls, through: :topics, source: :polls
   has_many :poll_templates, dependent: :destroy
+  has_many :group_external_calendars, dependent: :destroy
 
   has_many :requested_users, through: :membership_requests, source: :user
   has_many :comments, through: :discussions
@@ -180,7 +181,9 @@ class Group < ApplicationRecord
                          :members_can_create_templates,
                          :admins_can_edit_user_content,
                          :listed_in_explore,
-                         :attachments]
+                         :attachments,
+                         :calendar_enabled,
+                         :tasks_enabled]
 
   validates :description, length: { maximum: AppConfig.app_features[:max_message_length] }
   before_validation :ensure_handle_is_not_empty

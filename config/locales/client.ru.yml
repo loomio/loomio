@@ -217,6 +217,7 @@ ru:
     score: оценка
     question: раунд вопросов
     stv: выборы STV
+    event: событие
   common:
     value: "%{value}"
     admin_menu: Меню администратора
@@ -2033,6 +2034,7 @@ ru:
     gradients_of_agreement_title: Градиенты согласия
     majority_title: Большинство
     stv_title: Выборы STV
+    event_title: Событие
   poll_option_form:
     edit_option: Редактировать вариант
     option_name: Название опции
@@ -3414,6 +3416,13 @@ ru:
     leave_group_description: Выйдите из этой группы и перестаньте получать уведомления.
     destroy_group_description: Запланируйте безвозвратное удаление этой группы и её содержимого.
     email_group_title: Отправьте письмо, чтобы начать ветку
+    profile_description: Обновите название, адрес, описание, логотип и обложку группы
+    privacy_description: Настройте, кто видит группу и как к ней присоединяются
+    permissions_description: Выберите, что участники и администраторы могут делать в этой группе
+    features: Функции
+    features_description: Включите или отключите дополнительные функции группы, например «Календарь» и «Задачи»
+    calendar_feature_description: Показывать календарь группы и внешние ленты календаря
+    tasks_feature_description: Показывать вкладку задач группы для отслеживания дел
   pagination:
     page_of: Страница {page} из {total}
     previous_page: Предыдущая страница
@@ -3463,3 +3472,78 @@ ru:
     api_access_description: Посмотрите ваш ключ API пользователя и ID групп для подключения агентов и других инструментов.
     merge_accounts_description: Объедините другой аккаунт Loomio с этим.
     sign_out_description: Выйдите из Loomio на этом устройстве.
+  calendar:
+    attendance: Участие
+    people: Люди
+    not_attending: Не участвуют
+    show_more: Показать ещё
+    load_attendance_error: Не удалось загрузить список участников
+    view_event: Открыть событие
+    response_requested: Пожалуйста, подтвердите ваше участие в текущее время события
+    attendance_recorded: Ваш ответ об участии записан
+    view: Вид календаря
+    last_day: Последний день
+    calendar_link: Ссылка на календарь
+    link_copied: Ссылка на календарь скопирована
+    attendance_hint: Участие отражает только явные ответы; отсутствие ответа не означает, что приглашение не прочитано
+    event: Событие
+    event_description: Запланируйте событие и уточните, кто придёт
+    going: Пойду
+    maybe: Возможно
+    not_going: Не пойду
+    no_response: Нет ответа
+    calendar: Календарь
+    events_and_deadlines: События и сроки
+    upcoming_events_count: '1 предстоящее событие | Предстоящих событий: {count}'
+    starts_at: Начало
+    ends_at: Окончание
+    all_day: Весь день
+    location: Место или ссылка на встречу
+    time_zone: Часовой пояс события
+    create_event: Создать событие
+    cancel_event: Отменить событие
+    cancel_event_confirm: Отменить это событие и уведомить всех, кто получил приглашение в календарь?
+    cancelled: Отменено
+    invitation: 'Приглашение: %{title}'
+    invitation_updated: 'Обновлённое приглашение: %{title}'
+    invitation_cancelled: 'Отменено: %{title}'
+    respond: Подтвердите участие
+    invitation_hint: Ответьте в календаре или подтвердите участие в Loomio
+    reconfirm_hint: Время события изменилось — подтвердите участие снова
+    subscribe: Подписаться на календарь
+    subscription_hint: Добавьте этот календарь в ваше приложение, чтобы видеть предстоящие события и сроки решений
+    private_link_hint: Эта ссылка открывает доступ к календарю группы — не делитесь ею
+    refresh_hint: Частоту обновлений задаёт ваше приложение календаря; срочные обновления приходят в приглашениях и уведомлениях
+    copy_link: Копировать ссылку на календарь
+    reset_link: Сбросить ссылку на календарь
+    reset_link_confirm: Сбросить ссылку на календарь? Вам понадобится снова подписаться по новой ссылке
+    google_instructions: 'Google Календарь: Другие календари → Добавить по URL'
+    outlook_instructions: 'Outlook: Добавить календарь → Подписаться из интернета'
+    apple_instructions: 'Apple Календарь: Файл → Новая подписка на календарь'
+    deadline: 'Голосование закроется: %{title}'
+    review: 'Срок пересмотра: %{title}'
+    year: Год
+    month: Месяц
+    week: Неделя
+    day: День
+    upcoming: Предстоящие
+    today: Сегодня
+    previous: Назад
+    next: Вперёд
+    load_error: Не удалось загрузить календарь
+    disabled: Календарь отключён для этой группы
+    members_only: Участники группы могут просматривать календарь и подписываться на него
+    no_upcoming: Нет предстоящих событий и сроков решений
+    external_calendars: Внешние календари
+    external_calendars_hint: Показывайте события только для чтения из внешних лент iCalendar (.ics или webcal://) в календаре этой группы. Внешние события не включаются в ленту подписки группы.
+    external_calendar_name: Название календаря
+    external_calendar_url: URL iCalendar (.ics)
+    external_calendar_color: Цвет
+    add_external_calendar: Добавить календарь
+    refresh_calendar: Обновить
+    remove_external_calendar: Удалить календарь
+    remove_external_calendar_confirm: Удалить этот внешний календарь и его события из календаря группы?
+    no_external_calendars: Внешние календари ещё не подключены
+    external_events_count: 'Событий: %{count}'
+    open_external_event: Открыть ссылку на событие
+    external_source: Внешний календарь

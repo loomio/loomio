@@ -12,7 +12,7 @@ test('the thread form reports a missing title', async ({ page, flash }) => {
 
 test('the group form reports a missing name', async ({ page, flash }) => {
   await page.goto('/dev/setup_group')
-  await groupAction(page, 'edit_group')
+  await groupAction(page, 'settings_profile')
   await page.locator('#group-name').fill('')
   await page.locator('.group-form__submit-button').click()
   await expect(flash).toContainText('name')

@@ -1,20 +1,20 @@
 ---
 title: タイムポーリング
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 0af058deb75da4cc
   time-poll: f0eef1020d971c5d
   voting: fae51ec5cf1c991c
-  outcome: 90b4ae5624558b22
+  outcome: 36aa551e71009f1b
 title_source: 8e2a07d7257fbc04
 title_generated: ff7640acbf589312
 ---
@@ -63,4 +63,4 @@ title_generated: ff7640acbf589312
 - **位置**: 会場の所在地またはオンライン会議のリンクを追加します。
 - **声明**: 決定を要約し、会議に関する案内を追加します。
 
-Loomioは、選択した日時、会議名、所要時間、位置、声明を、結論の通知とカレンダーの招待に含めます。
+結論には、選択した日時、会議名、所要時間、位置、声明が記録されます。出席確認を求めるには、結論で**イベントを作成**を選択します。これにより、選択した日時と位置が入力された別の[イベントアンケート](/en/user_manual/polls/events)が開きます。都合の回答は日程調整に残り、出欠の回答はイベントに紐づきます。

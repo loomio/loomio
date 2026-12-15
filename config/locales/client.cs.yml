@@ -250,6 +250,7 @@ cs:
     stv: volby STV
     score: bodování
     question: kolo otázek
+    event: událost
   mention_notifications_count:
     nobody_will_be_notified: Nikdo nedostane upozornění
     one_person_will_be_notified: 1 člověk dostane upozornění
@@ -1575,6 +1576,13 @@ cs:
     export_data_description: Stáhni kopii vláken, anket, komentářů a členů této skupiny.
     leave_group_description: Opusť tuto skupinu a přestaň dostávat oznámení.
     destroy_group_description: Naplánuj trvalé smazání této skupiny a jejího obsahu.
+    profile_description: Uprav název skupiny, identifikátor, popis, logo a úvodní fotku
+    privacy_description: Urči, kdo skupinu uvidí a jak se lidé mohou připojit
+    permissions_description: Vyber, co mohou v této skupině dělat členové a správci
+    features: Funkce
+    features_description: Zapni nebo vypni volitelné funkce skupiny, jako je Kalendář a Úkoly
+    calendar_feature_description: Zobraz skupinový kalendář a externí kalendářové zdroje
+    tasks_feature_description: Zobraz záložku úkolů pro sledování bodů k vyřízení
   user_settings_page:
     profile_and_preferences: Profil a předvolby
     security_and_accounts: Zabezpečení a účty
@@ -2404,6 +2412,7 @@ cs:
     stv_title: Volby STV
     majority_title: Většina
     gradients_of_agreement_title: Stupně souhlasu
+    event_title: Událost
   poll_option_form:
     thumb_up: Palec nahoru
     thumb_down: Palec dolů
@@ -3412,3 +3421,78 @@ cs:
       membership: Spolky, kluby, odbory, politické strany a hnutí
       self_managing: Pracovní družstva, kolektivy a týmy rozhodující na základě rad, souhlasu nebo hlasování
       cohousing: Sdílené bydlení, ekovesnice, bytová družstva a společenství vlastníků
+  calendar:
+    attendance: Účast
+    people: Lidé
+    not_attending: Neúčastní se
+    show_more: Zobrazit více
+    load_attendance_error: Nepodařilo se načíst účastníky
+    view_event: Zobrazit událost
+    response_requested: Potvrď prosím svou účast v aktuálním termínu události
+    attendance_recorded: Tvoje odpověď ohledně účasti byla zaznamenána
+    view: Zobrazení kalendáře
+    last_day: Poslední den
+    calendar_link: Odkaz na kalendář
+    link_copied: Odkaz na kalendář zkopírován
+    attendance_hint: Účast vychází z výslovných odpovědí; chybějící odpověď neznamená, zda byla pozvánka přečtena
+    event: Událost
+    event_description: Naplánuj událost a zjisti, kdo přijde
+    going: Přijdu
+    maybe: Možná
+    not_going: Nepřijdu
+    no_response: Bez odpovědi
+    calendar: Kalendář
+    events_and_deadlines: Události a termíny
+    upcoming_events_count: 1 nadcházející událost | {count} nadcházejících událostí
+    starts_at: Začíná
+    ends_at: Končí
+    all_day: Celý den
+    location: Místo nebo odkaz na schůzku
+    time_zone: Časové pásmo události
+    create_event: Vytvořit událost
+    cancel_event: Zrušit událost
+    cancel_event_confirm: Zrušit tuto událost a upozornit všechny, kdo dostali pozvánku do kalendáře?
+    cancelled: Zrušeno
+    invitation: 'Pozvánka: %{title}'
+    invitation_updated: 'Aktualizovaná pozvánka: %{title}'
+    invitation_cancelled: 'Zrušeno: %{title}'
+    respond: Potvrdit účast
+    invitation_hint: Odpověz v kalendáři nebo potvrď účast v Loomiu
+    reconfirm_hint: Čas události se změnil; potvrď prosím svou účast znovu
+    subscribe: Odebírat kalendář
+    subscription_hint: Přidej tento kalendář do své kalendářové aplikace pro přehled nadcházejících událostí a termínů rozhodnutí
+    private_link_hint: Tento odkaz umožňuje přístup k detailům kalendáře skupiny; nesdílej ho
+    refresh_hint: Četnost aktualizací řídí tvá kalendářová aplikace; včasné změny chodí jako pozvánky a oznámení
+    copy_link: Zkopírovat odkaz kalendáře
+    reset_link: Obnovit odkaz kalendáře
+    reset_link_confirm: Obnovit odkaz kalendáře? Bude potřeba kalendář znovu odebírat přes nový odkaz
+    google_instructions: 'Kalendář Google: Jiné kalendáře → Pomocí adresy URL'
+    outlook_instructions: 'Outlook: Přidat kalendář → Přihlásit se k odběru z webu'
+    apple_instructions: 'Kalendář Apple: Soubor → Nový odebíraný kalendář'
+    deadline: 'Hlasování se uzavírá: %{title}'
+    review: 'Termín revize: %{title}'
+    year: Rok
+    month: Měsíc
+    week: Týden
+    day: Den
+    upcoming: Nadcházející
+    today: Dnes
+    previous: Předchozí
+    next: Další
+    load_error: Kalendář se nepodařilo načíst
+    disabled: Kalendář je pro tuto skupinu vypnutý
+    members_only: Členové skupiny mohou kalendář zobrazit a odebírat
+    no_upcoming: Žádné nadcházející události ani termíny rozhodnutí
+    external_calendars: Externí kalendáře
+    external_calendars_hint: Zobrazit v tomto skupinovém kalendáři události jen ke čtení z externích zdrojů iCalendar (.ics nebo webcal://). Externí události se znovu neexportují do odběru kalendáře skupiny.
+    external_calendar_name: Název kalendáře
+    external_calendar_url: URL iCalendar (.ics)
+    external_calendar_color: Barva
+    add_external_calendar: Přidat kalendář
+    refresh_calendar: Obnovit
+    remove_external_calendar: Odebrat kalendář
+    remove_external_calendar_confirm: Odebrat tento externí kalendář a jeho události z kalendáře skupiny?
+    no_external_calendars: Zatím žádné připojené externí kalendáře
+    external_events_count: "%{count} událostí"
+    open_external_event: Otevřít odkaz události
+    external_source: Externí kalendář

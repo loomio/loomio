@@ -53,6 +53,14 @@ class PollSerializer < ApplicationSerializer
              :choice_count_min,
              :choice_count_max,
              :meeting_duration,
+             :time_zone,
+             :event_starts_at,
+             :event_ends_at,
+             :event_all_day,
+             :event_location,
+             :event_cancelled_at,
+             :calendar_sequence,
+             :source_outcome_id,
              :stv_seats,
              :stv_method,
              :stv_quota,
@@ -108,11 +116,25 @@ class PollSerializer < ApplicationSerializer
     :stance_reason_required,
     :versions_count,
     :meeting_duration,
+    :time_zone,
+    :event_starts_at,
+    :event_ends_at,
+    :event_all_day,
+    :event_location,
+    :event_cancelled_at,
+    :calendar_sequence,
+    :source_outcome_id,
     :default_duration_in_days
   ]
 
   def include_scores_by_option?
     results_visible?
+  end
+
+  def time_zone
+    return if object.discarded_at
+
+    object.custom_fields.fetch('time_zone') { author&.time_zone }
   end
 
   def participation_visible?

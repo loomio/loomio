@@ -217,6 +217,7 @@ nl_NL:
     score: scorepeiling
     question: vragen ronde
     stv: STV-verkiezing
+    event: evenement
   common:
     value: "%{value}"
     admin_menu: Beheerdersmenu
@@ -2056,6 +2057,7 @@ nl_NL:
     gradients_of_agreement_title: Gradiënten van overeenkomst
     majority_title: Meerderheid
     stv_title: STV-verkiezing
+    event_title: Evenement
   poll_option_form:
     edit_option: Optie bewerken
     option_name: Optie naam
@@ -3441,6 +3443,13 @@ nl_NL:
     leave_group_description: Verlaat deze groep en ontvang geen meldingen meer.
     destroy_group_description: Plan het definitief verwijderen van deze groep en de inhoud ervan.
     email_group_title: Stuur een e-mail om een thread te starten
+    profile_description: Werk de groepsnaam, handle, beschrijving, het logo en de omslagfoto bij
+    privacy_description: Bepaal wie de groep kan zien en hoe mensen lid worden
+    permissions_description: Kies wat leden en admins in deze groep kunnen doen
+    features: Functies
+    features_description: Schakel optionele groepsfuncties zoals Agenda en Taken in of uit
+    calendar_feature_description: Toon de groepsagenda en externe agendafeeds
+    tasks_feature_description: Toon het tabblad Taken om actiepunten bij te houden
   pagination:
     page_of: Pagina {page} van {total}
     previous_page: Vorige pagina
@@ -3490,3 +3499,78 @@ nl_NL:
     api_access_description: Bekijk je gebruikers-API-sleutel en groeps-ID's om agents en andere tools te koppelen.
     merge_accounts_description: Voeg een ander Loomio-account samen met dit account.
     sign_out_description: Log uit bij Loomio op dit apparaat.
+  calendar:
+    attendance: Aanwezigheid
+    people: Mensen
+    not_attending: Niet aanwezig
+    show_more: Meer tonen
+    load_attendance_error: Kan deelnemers niet laden
+    view_event: Evenement bekijken
+    response_requested: Bevestig je aanwezigheid voor het huidige tijdstip
+    attendance_recorded: Je aanwezigheidsreactie is opgeslagen
+    view: Agendaweergave
+    last_day: Laatste dag
+    calendar_link: Agendalink
+    link_copied: Agendalink gekopieerd
+    attendance_hint: Aanwezigheid toont alleen expliciete reacties; geen reactie zegt niet of een uitnodiging is gelezen
+    event: Evenement
+    event_description: Plan een evenement en kijk wie er komt
+    going: Gaat
+    maybe: Misschien
+    not_going: Gaat niet
+    no_response: Geen reactie
+    calendar: Agenda
+    events_and_deadlines: Evenementen en deadlines
+    upcoming_events_count: 1 aankomend evenement | {count} aankomende evenementen
+    starts_at: Begint
+    ends_at: Eindigt
+    all_day: Hele dag
+    location: Locatie of vergaderlink
+    time_zone: Tijdzone van evenement
+    create_event: Evenement aanmaken
+    cancel_event: Evenement annuleren
+    cancel_event_confirm: Dit evenement annuleren en iedereen met een agendauitnodiging op de hoogte stellen?
+    cancelled: Geannuleerd
+    invitation: 'Uitnodiging: %{title}'
+    invitation_updated: 'Bijgewerkte uitnodiging: %{title}'
+    invitation_cancelled: 'Geannuleerd: %{title}'
+    respond: Bevestig je aanwezigheid
+    invitation_hint: Reageer in je agenda of bevestig je aanwezigheid in Loomio
+    reconfirm_hint: De tijd van het evenement is gewijzigd; bevestig je aanwezigheid opnieuw
+    subscribe: Abonneren op agenda
+    subscription_hint: Voeg deze agenda toe aan je agenda-app om aankomende evenementen en deadlines voor besluiten te zien
+    private_link_hint: Deze link geeft toegang tot de gegevens van je groepsagenda; houd hem privé
+    refresh_hint: Je agenda-app bepaalt hoe vaak updates verschijnen; uitnodigingen en meldingen geven tijdgevoelige updates
+    copy_link: Agendalink kopiëren
+    reset_link: Agendalink opnieuw instellen
+    reset_link_confirm: Je agendalink opnieuw instellen? Je moet je opnieuw abonneren met de nieuwe link
+    google_instructions: 'Google Agenda: Andere agenda''s → Via URL'
+    outlook_instructions: 'Outlook: Agenda toevoegen → Abonneren via internet'
+    apple_instructions: 'Apple Agenda: Archief → Nieuw agenda-abonnement'
+    deadline: 'Stemmen sluit: %{title}'
+    review: 'Te evalueren: %{title}'
+    year: Jaar
+    month: Maand
+    week: Week
+    day: Dag
+    upcoming: Aankomend
+    today: Vandaag
+    previous: Vorige
+    next: Volgende
+    load_error: Kan de agenda niet laden
+    disabled: Agenda staat uit voor deze groep
+    members_only: Groepsleden kunnen de agenda bekijken en zich erop abonneren
+    no_upcoming: Geen aankomende evenementen of deadlines voor besluiten
+    external_calendars: Externe agenda's
+    external_calendars_hint: Toon alleen-lezen evenementen uit externe iCalendar-feeds (.ics of webcal://) in deze groepsagenda. Externe evenementen worden niet opnieuw geëxporteerd in de abonnementsfeed van de groep.
+    external_calendar_name: Agendanaam
+    external_calendar_url: iCalendar-URL (.ics)
+    external_calendar_color: Kleur
+    add_external_calendar: Agenda toevoegen
+    refresh_calendar: Vernieuwen
+    remove_external_calendar: Agenda verwijderen
+    remove_external_calendar_confirm: Deze externe agenda en de bijbehorende evenementen uit de groepsagenda verwijderen?
+    no_external_calendars: Nog geen externe agenda's gekoppeld
+    external_events_count: "%{count} evenementen"
+    open_external_event: Open evenementlink
+    external_source: Externe agenda

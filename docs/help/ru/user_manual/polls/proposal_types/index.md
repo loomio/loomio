@@ -1,12 +1,12 @@
 ---
 title: Голосования
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: d400e86adde139cd
+  introduction: 7b786e0e4b0dc188
   simple-poll: 1b28e6fbdc38ce6e
   score-poll: 562a42ea1d1e656b
   dot-vote: deb880f2e84e6689
@@ -38,6 +38,7 @@ title_generated: 976c84f1c0e680c0
 | Определить приоритеты с ограниченным количеством баллов | [Распределение](/en/user_manual/polls/allocate) (распределение баллов) | Суммируются баллы, отданные каждому варианту |
 | Расположить варианты в порядке предпочтения | [Ранжирование](/en/user_manual/polls/rank) (ранжирование) | На основе ранжирований формируется порядок по сумме баллов |
 | Найти время для встречи | [Опрос времени](/en/user_manual/polls/meeting_polls) | Показывается, кто доступен в каждое из предложенных времён |
+| Подтвердить участие в запланированное время | [Событие](/en/user_manual/polls/events) | Фиксируются ответы «Иду», «Возможно» и «Не иду» |
 | Избрать нескольких представителей по принципу пропорционального представительства | [Выборы STV](/en/user_manual/polls/stv) | Подсчитываются бюллетени с ранжированными кандидатами для избрания нескольких победителей |
 
 <!-- translation-section: simple-poll -->

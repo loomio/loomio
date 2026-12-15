@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: a35cd550dd6c940d
+  introduction: 20f84428ba18dbdc
   simple-poll: 17af8526ad4f9795
   score-poll: ee361a7ca3b8371a
   dot-vote: 0544bc0dbb0c1ead
@@ -18,11 +18,11 @@ generated:
 title: Ankety
 title_source: 996729458535904a
 title_generated: f78ce312fe40efbf
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,6 +38,7 @@ Ankety shromažďují výběry možností, hodnocení, rozdělení bodů, pořad
 | Stanovit priority s omezeným počtem bodů | [Rozdělení](/en/user_manual/polls/allocate) (bodové hlasování) | Sčítá body přidělené jednotlivým možnostem |
 | Seřadit možnosti podle preferencí | [Seřazení](/en/user_manual/polls/rank) (seřazení možností) | Slučuje jednotlivá pořadí do výsledného pořadí podle bodů |
 | Najít termín schůzky | [Výběr termínu](/en/user_manual/polls/meeting_polls) | Ukazuje dostupnost pro každý termín |
+| Potvrdit účast v naplánovaném termínu | [Událost](/en/user_manual/polls/events) | Zaznamenává odpovědi Zúčastním se, Možná a Nezúčastním se |
 | Zvolit několik zástupců poměrným způsobem | [Volby STV](/en/user_manual/polls/stv) | Vyhodnocuje hlasy s pořadím kandidátů a určuje více vítězů |
 
 <!-- translation-section: simple-poll -->

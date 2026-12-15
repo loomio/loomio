@@ -33,6 +33,7 @@ export default {
 
   canReopen(poll) {
     return poll.group().isEnabled() && !poll.topic().lockedAt && !poll.discardedAt && !!poll.closedAt &&
+      (poll.pollType !== 'event' || !poll.eventCancelledAt) &&
       poll.hideResults !== 'until_closed' && !poll.anonymous && canManagePoll(poll, Session.user());
   },
 

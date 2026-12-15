@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.2].define(version: 2026_12_10_000000) do
+ActiveRecord::Schema[8.2].define(version: 2026_12_13_000001) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -110,6 +110,32 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_10_000000) do
     t.index ["discarded_at"], name: "index_bookmarks_on_discarded_at"
     t.index ["user_id", "bookmarkable_type", "bookmarkable_id"], name: "index_bookmarks_on_user_and_bookmarkable", unique: true
     t.index ["user_id"], name: "index_bookmarks_on_user_id"
+  end
+
+  create_table "calendar_invitations", force: :cascade do |t|
+    t.bigint "poll_id", null: false
+    t.bigint "user_id", null: false
+    t.string "email", null: false
+    t.string "token", null: false
+    t.integer "delivered_sequence"
+    t.datetime "delivered_at"
+    t.integer "response_sequence"
+    t.datetime "response_dtstamp"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["poll_id", "user_id"], name: "index_calendar_invitations_on_poll_id_and_user_id", unique: true
+    t.index ["poll_id"], name: "index_calendar_invitations_on_poll_id"
+    t.index ["token"], name: "index_calendar_invitations_on_token", unique: true
+    t.index ["user_id"], name: "index_calendar_invitations_on_user_id"
+  end
+
+  create_table "calendar_subscriptions", force: :cascade do |t|
+    t.bigint "membership_id", null: false
+    t.string "token", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["membership_id"], name: "index_calendar_subscriptions_on_membership_id", unique: true
+    t.index ["token"], name: "index_calendar_subscriptions_on_token", unique: true
   end
 
   create_table "chatbots", force: :cascade do |t|
@@ -245,6 +271,23 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_10_000000) do
     t.citext "handle", null: false
   end
 
+  create_table "group_external_calendars", force: :cascade do |t|
+    t.bigint "group_id", null: false
+    t.bigint "creator_id"
+    t.string "name", null: false
+    t.text "url", null: false
+    t.string "color", default: "teal", null: false
+    t.string "etag"
+    t.string "last_modified"
+    t.datetime "last_synced_at"
+    t.string "last_error"
+    t.jsonb "cached_events", default: [], null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["creator_id"], name: "index_group_external_calendars_on_creator_id"
+    t.index ["group_id"], name: "index_group_external_calendars_on_group_id"
+  end
+
   create_table "group_follows", force: :cascade do |t|
     t.datetime "created_at", null: false
     t.bigint "group_id", null: false
@@ -320,6 +363,8 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_10_000000) do
     t.datetime "updated_at"
     t.virtual "is_root", type: :boolean, as: "(parent_id IS NULL)", stored: true
     t.virtual "parent_is_root", type: :boolean, as: "\nCASE\n    WHEN (parent_id IS NOT NULL) THEN true\n    ELSE NULL::boolean\nEND", stored: true
+    t.boolean "calendar_enabled", default: false, null: false
+    t.boolean "tasks_enabled", default: true, null: false
     t.index ["created_at"], name: "index_groups_on_created_at"
     t.index ["creator_id"], name: "index_groups_on_creator_id"
     t.index ["discarded_at"], name: "index_groups_on_discarded_at", where: "(discarded_at IS NULL)"
@@ -815,12 +860,23 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_10_000000) do
     t.integer "versions_count", default: 0
     t.integer "vote_count_eligible", default: 0, null: false
     t.boolean "weighted_voting", default: false, null: false
+    t.datetime "event_starts_at"
+    t.datetime "event_ends_at"
+    t.boolean "event_all_day", default: false, null: false
+    t.text "event_location"
+    t.datetime "event_cancelled_at"
+    t.string "calendar_uid"
+    t.integer "calendar_sequence", default: 0, null: false
+    t.bigint "source_outcome_id"
     t.index ["author_id"], name: "index_polls_on_author_id"
+    t.index ["calendar_uid"], name: "index_polls_on_calendar_uid", unique: true
     t.index ["closed_at", "closing_at"], name: "index_polls_on_closed_at_and_closing_at"
     t.index ["closed_at", "topic_id"], name: "index_polls_on_closed_at_and_topic_id"
     t.index ["discarded_by"], name: "index_polls_on_discarded_by"
+    t.index ["event_starts_at"], name: "index_polls_on_event_starts_at", where: "((poll_type)::text = 'event'::text)"
     t.index ["key"], name: "index_polls_on_key", unique: true
     t.index ["opening_at"], name: "index_polls_on_pending_opening_at", where: "((opened_at IS NULL) AND (closed_at IS NULL) AND (discarded_at IS NULL) AND (opening_at IS NOT NULL))"
+    t.index ["source_outcome_id"], name: "index_polls_on_source_outcome_id"
     t.index ["tags"], name: "index_polls_on_tags", using: :gin
     t.index ["topic_id"], name: "index_polls_on_topic_id"
   end
@@ -1061,7 +1117,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_10_000000) do
     t.datetime "discarded_at"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
-    t.check_constraint "kind::text = ANY (ARRAY['ip'::character varying, 'email_domain'::character varying, 'regex'::character varying]::text[])", name: "spam_rules_kind"
+    t.check_constraint "kind::text = ANY (ARRAY['ip'::character varying::text, 'email_domain'::character varying::text, 'regex'::character varying::text])", name: "spam_rules_kind"
     t.check_constraint "length(btrim(pattern)) >= 1 AND length(btrim(pattern)) <= 4096", name: "spam_rules_pattern_length"
   end
 
@@ -1420,9 +1476,14 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_10_000000) do
   add_foreign_key "anonymous_poll_voters", "polls"
   add_foreign_key "anonymous_poll_voters", "users", column: "inviter_id"
   add_foreign_key "anonymous_poll_voters", "users", column: "voter_id"
+  add_foreign_key "calendar_invitations", "polls", on_delete: :cascade
+  add_foreign_key "calendar_invitations", "users", on_delete: :cascade
+  add_foreign_key "calendar_subscriptions", "memberships", on_delete: :cascade
   add_foreign_key "discussions", "topics", deferrable: :deferred
   add_foreign_key "email_suppressions", "notification_delivery_events", on_delete: :nullify
   add_foreign_key "email_suppressions", "users", column: "cleared_by_id", on_delete: :nullify
+  add_foreign_key "group_external_calendars", "groups", on_delete: :cascade
+  add_foreign_key "group_external_calendars", "users", column: "creator_id", on_delete: :nullify
   add_foreign_key "group_follows", "groups", on_delete: :cascade
   add_foreign_key "group_follows", "users", on_delete: :cascade
   add_foreign_key "group_handle_redirects", "groups"
@@ -1449,6 +1510,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_10_000000) do
   add_foreign_key "pending_emails", "action_mailbox_inbound_emails", column: "inbound_email_id"
   add_foreign_key "pending_emails", "groups", on_delete: :cascade
   add_foreign_key "poll_options", "polls", on_delete: :cascade
+  add_foreign_key "polls", "outcomes", column: "source_outcome_id", on_delete: :nullify, deferrable: :deferred
   add_foreign_key "polls", "topics", deferrable: :deferred
   add_foreign_key "push_subscriptions", "sessions", on_delete: :cascade
   add_foreign_key "push_subscriptions", "users", on_delete: :cascade

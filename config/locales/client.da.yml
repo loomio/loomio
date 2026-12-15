@@ -217,6 +217,7 @@ da:
     score: scoreafstemning
     question: spørgsmålsrunde
     stv: STV-valg
+    event: begivenhed
   common:
     value: "%{value}"
     admin_menu: Admin menu
@@ -2045,6 +2046,7 @@ da:
     gradients_of_agreement_title: Gradienter af enighed
     majority_title: Flertal
     stv_title: STV-valg
+    event_title: Begivenhed
   poll_option_form:
     edit_option: Rediger mulighed
     option_name: Mulighedens navn
@@ -3426,6 +3428,13 @@ da:
     leave_group_description: Meld dig ud af denne gruppe, og stop med at modtage notifikationer.
     destroy_group_description: Planlæg permanent sletning af denne gruppe og dens indhold.
     email_group_title: Send en e-mail for at starte en tråd
+    profile_description: Opdater gruppens navn, kaldenavn, beskrivelse, logo og forsidebillede
+    privacy_description: Styr, hvem der kan se gruppen, og hvordan folk bliver medlemmer
+    permissions_description: Vælg, hvad medlemmer og admins kan gøre i denne gruppe
+    features: Funktioner
+    features_description: Slå valgfrie gruppefunktioner som Kalender og Opgaver til eller fra
+    calendar_feature_description: Vis gruppekalenderen og eksterne kalenderfeeds
+    tasks_feature_description: Vis gruppens opgavefane til at holde styr på opgaver
   pagination:
     page_of: Side {page} af {total}
     previous_page: Forrige side
@@ -3475,3 +3484,78 @@ da:
     api_access_description: Se din bruger-API-nøgle og dine gruppe-id'er for at tilslutte agenter og andre værktøjer.
     merge_accounts_description: Flet en anden Loomio-konto ind i denne.
     sign_out_description: Log ud af Loomio på denne enhed.
+  calendar:
+    attendance: Deltagelse
+    people: Personer
+    not_attending: Deltager ikke
+    show_more: Vis flere
+    load_attendance_error: Kunne ikke indlæse deltagere
+    view_event: Vis begivenhed
+    response_requested: Bekræft din deltagelse på det aktuelle tidspunkt
+    attendance_recorded: Dit svar om deltagelse er registreret
+    view: Kalendervisning
+    last_day: Sidste dag
+    calendar_link: Kalenderlink
+    link_copied: Kalenderlink kopieret
+    attendance_hint: Deltagelse viser kun direkte svar; intet svar angiver ikke, om en invitation er læst
+    event: Begivenhed
+    event_description: Planlæg en begivenhed og få svar på, hvem der kommer
+    going: Deltager
+    maybe: Måske
+    not_going: Deltager ikke
+    no_response: Intet svar
+    calendar: Kalender
+    events_and_deadlines: Begivenheder og tidsfrister
+    upcoming_events_count: 1 kommende begivenhed | {count} kommende begivenheder
+    starts_at: Starter
+    ends_at: Slutter
+    all_day: Hele dagen
+    location: Sted eller mødelink
+    time_zone: Tidszone for begivenhed
+    create_event: Opret en begivenhed
+    cancel_event: Aflys begivenhed
+    cancel_event_confirm: Aflys denne begivenhed og giv besked til alle, der har modtaget en kalenderinvitation?
+    cancelled: Aflyst
+    invitation: 'Invitation: %{title}'
+    invitation_updated: 'Opdateret invitation: %{title}'
+    invitation_cancelled: 'Aflyst: %{title}'
+    respond: Bekræft din deltagelse
+    invitation_hint: Svar i din kalender eller bekræft din deltagelse i Loomio
+    reconfirm_hint: Tidspunktet er ændret; bekræft din deltagelse igen
+    subscribe: Abonner på kalender
+    subscription_hint: Tilføj denne kalender i din kalenderapp for at se kommende begivenheder og beslutningsfrister
+    private_link_hint: Dette link giver adgang til detaljerne i din gruppes kalender; hold det privat
+    refresh_hint: Din kalenderapp styrer, hvor ofte opdateringer vises; invitationer og notifikationer giver tidskritiske opdateringer
+    copy_link: Kopiér kalenderlink
+    reset_link: Nulstil kalenderlink
+    reset_link_confirm: Nulstil dit kalenderlink? Du skal abonnere igen med det nye link
+    google_instructions: 'Google Kalender: Andre kalendere → Fra webadresse'
+    outlook_instructions: 'Outlook: Tilføj kalender → Abonner fra internettet'
+    apple_instructions: 'Apple Kalender: Arkiv → Nyt kalenderabonnement'
+    deadline: 'Afstemning lukker: %{title}'
+    review: 'Gennemgang forfalder: %{title}'
+    year: År
+    month: Måned
+    week: Uge
+    day: Dag
+    upcoming: Kommende
+    today: I dag
+    previous: Forrige
+    next: Næste
+    load_error: Kunne ikke indlæse kalenderen
+    disabled: Kalenderen er slået fra for denne gruppe
+    members_only: Gruppemedlemmer kan se og abonnere på kalenderen
+    no_upcoming: Ingen kommende begivenheder eller beslutningsfrister
+    external_calendars: Eksterne kalendere
+    external_calendars_hint: Vis skrivebeskyttede begivenheder fra eksterne iCalendar-feeds (.ics eller webcal://) i denne gruppekalender. Eksterne begivenheder videresendes ikke i gruppens abonnementsfeed.
+    external_calendar_name: Kalendernavn
+    external_calendar_url: iCalendar-URL (.ics)
+    external_calendar_color: Farve
+    add_external_calendar: Tilføj kalender
+    refresh_calendar: Opdater
+    remove_external_calendar: Fjern kalender
+    remove_external_calendar_confirm: Fjern denne eksterne kalender og dens begivenheder fra gruppekalenderen?
+    no_external_calendars: Ingen eksterne kalendere forbundet endnu
+    external_events_count: "%{count} begivenheder"
+    open_external_event: Åbn begivenhedslink
+    external_source: Ekstern kalender

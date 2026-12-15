@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 59e0ce6b93e8c329
+  introduction: 70aefd9b32c32102
   simple-poll: c3aca0e929d7f5c7
   score-poll: 8c3d8b6eba4b0ceb
   dot-vote: b7f0e9a874addf6f
@@ -18,11 +18,11 @@ generated:
 title: 투표
 title_source: 996729458535904a
 title_generated: eb8dc84bf3cfa371
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,6 +38,7 @@ translated:
 | 제한된 점수로 우선순위 정하기 | [배분](/en/user_manual/polls/allocate) (점 배분 투표) | 선택지별로 배분된 점수를 합산합니다 |
 | 선호도에 따라 선택지 순서 정하기 | [순위](/en/user_manual/polls/rank) (선호 순위 투표) | 순위를 점수로 환산하고 종합하여 전체 순서를 정합니다 |
 | 회의 시간 정하기 | [일정 투표](/en/user_manual/polls/meeting_polls) | 시간별로 참석 가능 여부를 보여 줍니다 |
+| 예정된 시간의 참석 여부 확인하기 | [이벤트](/en/user_manual/polls/events) | 참석, 미정, 불참 응답을 기록합니다 |
 | 지지 비율에 따라 여러 대표 선출하기 | [단기이양식 선거](/en/user_manual/polls/stv) | 선호 순위가 표시된 표를 집계하여 여러 당선자를 선출합니다 |
 
 <!-- translation-section: simple-poll -->

@@ -1,20 +1,20 @@
 ---
 title: Sondage horaire de réunion
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: f5b846adc0197746
   time-poll: 1e788256edb28c9b
   voting: 1e9b94bb4401f71e
-  outcome: f3f6384660411d60
+  outcome: 1055bda7b2228e97
 title_source: 8e2a07d7257fbc04
 title_generated: ceca793eb22c2d93
 ---
@@ -63,4 +63,4 @@ Lorsque le sondage horaire est clôturé, choisissez l’horaire qui convient le
 - **Lieu** : Ajoutez une adresse physique ou un lien vers une réunion en ligne.
 - **Déclaration** : Résumez la décision et ajoutez les consignes pour la réunion.
 
-Loomio inclut l’horaire choisi, le titre de la réunion, la durée, le lieu et la déclaration dans la notification de conclusion et l’invitation de calendrier.
+La conclusion enregistre l’horaire choisi, le titre de la réunion, la durée, le lieu et la déclaration. Pour demander des confirmations de présence, choisissez **Créer un événement** sur la conclusion. Cela ouvre un [sondage d’événement](/en/user_manual/polls/events) distinct, prérempli avec l’horaire et le lieu choisis. Les réponses de disponibilité restent dans le sondage horaire ; les réponses de présence appartiennent à l’événement.

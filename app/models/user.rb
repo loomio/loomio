@@ -122,11 +122,13 @@ class User < ApplicationRecord
   has_many :mobile_push_registrations, through: :mobile_devices
   has_many :topic_items, dependent: :destroy
   has_many :push_subscriptions, dependent: :destroy
+  has_many :calendar_invitations, dependent: :destroy
 
   has_many :tags, through: :groups
 
   before_save :set_avatar_initials
   after_save :join_default_onboarding_group, if: :became_registered_user?
+  after_update :rotate_calendar_invitations, if: :saved_change_to_email?
 
   initialized_with_token :unsubscribe_token
   initialized_with_token :email_api_key
@@ -422,6 +424,10 @@ class User < ApplicationRecord
   end
 
   protected
+
+  def rotate_calendar_invitations
+    calendar_invitations.find_each(&:rotate_for_current_email!)
+  end
 
   def password_required?
     !password.nil? || !password_confirmation.nil?

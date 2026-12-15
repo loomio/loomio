@@ -45,7 +45,9 @@ export default class GroupModel extends BaseModel {
       recipientEmails: [],
       notifyRecipients: true,
       isMember: false,
-      isAdmin: false
+      isAdmin: false,
+      calendarEnabled: false,
+      tasksEnabled: true
     };
   }
 

@@ -216,6 +216,7 @@ ja:
     score: スコア投票
     question: 質問ラウンド
     stv: STV選挙
+    event: イベント
   common:
     value: "%{value}"
     admin_menu: 管理者メニュー
@@ -2032,6 +2033,7 @@ ja:
     gradients_of_agreement_title: 一致の勾配
     majority_title: 過半数
     stv_title: STV選挙
+    event_title: イベント
   poll_option_form:
     edit_option: 選択肢を編集します
     option_name: 選択肢名
@@ -3413,6 +3415,13 @@ ja:
     leave_group_description: このグループを退会し、通知の受信を停止します。
     destroy_group_description: このグループとその内容の完全削除を予約します。
     email_group_title: メールを送ってスレッドを作成します
+    profile_description: グループ名、ハンドル、説明、ロゴ、カバー写真を更新します
+    privacy_description: グループの公開範囲と参加方法を設定します
+    permissions_description: このグループでメンバーと管理者ができることを選択します
+    features: 機能
+    features_description: カレンダーやタスクなどのオプション機能のオン・オフを切り替えます
+    calendar_feature_description: グループカレンダーと外部カレンダーフィードを表示します
+    tasks_feature_description: アクションアイテムを管理するグループタスクタブを表示します
   pagination:
     page_of: "{total}ページ中{page}ページ"
     previous_page: 前のページ
@@ -3462,3 +3471,78 @@ ja:
     api_access_description: エージェントや他のツールを接続するためのユーザーAPIキーとグループIDを確認します。
     merge_accounts_description: 別のLoomioアカウントをこのアカウントに統合します。
     sign_out_description: この端末でLoomioからサインアウトします。
+  calendar:
+    attendance: 出欠
+    people: 参加者
+    not_attending: 不参加
+    show_more: もっと見る
+    load_attendance_error: 参加者を読み込めませんでした
+    view_event: イベントを見る
+    response_requested: 現在の開催日時で出欠を確認してください
+    attendance_recorded: 出欠の回答を記録しました
+    view: カレンダー表示
+    last_day: 最終日
+    calendar_link: カレンダーリンク
+    link_copied: カレンダーリンクをコピーしました
+    attendance_hint: 出欠には明示的な回答のみが反映されます。未回答は招待が既読かどうかを示すものではありません
+    event: イベント
+    event_description: イベントを予定し、参加者を確認します
+    going: 参加
+    maybe: 未定
+    not_going: 不参加
+    no_response: 未回答
+    calendar: カレンダー
+    events_and_deadlines: イベントと期限
+    upcoming_events_count: 今後のイベント1件 | 今後のイベント{count}件
+    starts_at: 開始
+    ends_at: 終了
+    all_day: 終日
+    location: 場所または会議リンク
+    time_zone: イベントのタイムゾーン
+    create_event: イベントを作成
+    cancel_event: イベントを中止
+    cancel_event_confirm: このイベントを中止し、カレンダー招待を受け取った全員に通知しますか？
+    cancelled: キャンセル済み
+    invitation: '招待: %{title}'
+    invitation_updated: '招待の更新: %{title}'
+    invitation_cancelled: 'キャンセル: %{title}'
+    respond: 出欠を確認する
+    invitation_hint: カレンダーから返信するか、Loomioで出欠を確認してください
+    reconfirm_hint: イベントの日時が変更されました。出欠を再度確認してください
+    subscribe: カレンダーを購読
+    subscription_hint: カレンダーアプリに追加すると、今後のイベントや決定の締め切りを確認できます
+    private_link_hint: このリンクからグループカレンダーの詳細にアクセスできるため、非公開にしてください
+    refresh_hint: 更新頻度はカレンダーアプリ側で制御されます。急ぎの更新は招待や通知でお知らせします
+    copy_link: カレンダーリンクをコピー
+    reset_link: カレンダーリンクをリセット
+    reset_link_confirm: カレンダーリンクをリセットしますか？新しいリンクで再度購読する必要があります
+    google_instructions: 'Googleカレンダー: 他のカレンダー → URLで追加'
+    outlook_instructions: 'Outlook: カレンダーを追加 → Webから登録'
+    apple_instructions: 'Appleカレンダー: ファイル → 新規カレンダー照会'
+    deadline: '投票締め切り: %{title}'
+    review: '見直し期限: %{title}'
+    year: 年
+    month: 月
+    week: 週
+    day: 日
+    upcoming: 予定
+    today: 今日
+    previous: 前へ
+    next: 次へ
+    load_error: カレンダーを読み込めませんでした
+    disabled: このグループではカレンダーが無効になっています
+    members_only: グループメンバーはカレンダーの閲覧と購読ができます
+    no_upcoming: 今後のイベントや決定の締め切りはありません
+    external_calendars: 外部カレンダー
+    external_calendars_hint: 外部のiCalendar（.icsまたはwebcal://）フィードから読み取り専用のイベントをこのグループカレンダーに表示します。外部イベントはグループの購読フィードには再出力されません。
+    external_calendar_name: カレンダー名
+    external_calendar_url: iCalendar URL (.ics)
+    external_calendar_color: 色
+    add_external_calendar: カレンダーを追加
+    refresh_calendar: 更新
+    remove_external_calendar: カレンダーを削除
+    remove_external_calendar_confirm: この外部カレンダーとそのイベントをグループカレンダーから削除しますか？
+    no_external_calendars: 外部カレンダーはまだ連携されていません
+    external_events_count: "%{count}件のイベント"
+    open_external_event: イベントリンクを開く
+    external_source: 外部カレンダー

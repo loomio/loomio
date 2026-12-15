@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 2796bf49cdebe697
+  introduction: 894bce45e2544f3b
   simple-poll: 78ba3c0d2a6b0de3
   score-poll: ec0b12fe9f55542d
   dot-vote: 432453050128f98c
@@ -18,11 +18,11 @@ generated:
 title: Apklausos
 title_source: 996729458535904a
 title_generated: 8d3d6342e5528362
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,6 +38,7 @@ Apklausos renka pasirinkimus, įvertinimus, paskirstymus, reitingus, užimtumą 
 | Nustatyti prioritetus su ribotu taškų skaičiumi | [Paskirstymas](/en/user_manual/polls/allocate) (taškinis balsavimas) | Susumuoja kiekvienai parinkčiai paskirstytus taškus |
 | Surikiuoti parinktis pagal pirmenybę | [Reitingavimas](/en/user_manual/polls/rank) (reitingavimas) | Sujungia reitingus į taškais pagrįstą tvarką |
 | Rasti susitikimo laiką | [Laiko apklausa](/en/user_manual/polls/meeting_polls) | Rodo galimybę dalyvauti kiekvienu laiku |
+| Patvirtinti dalyvavimą numatytu laiku | [Renginys](/en/user_manual/polls/events) | Registruoja atsakymus „Dalyvausiu“, „Galbūt“ ir „Nedalyvausiu“ |
 | Proporcingai išrinkti kelis atstovus | [STV rinkimai](/en/user_manual/polls/stv) | Suskaičiuoja reitinguotus biuletenius, kad išrinktų kelis laimėtojus |
 
 <!-- translation-section: simple-poll -->

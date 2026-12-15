@@ -3,20 +3,20 @@ sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 21b27e775fb887e9
   time-poll: 629d206ee6bf4591
   voting: 409b94587613fdca
-  outcome: 164ac77ebd334be1
+  outcome: 1d2fee39d823b98e
 title: 일정 투표
 title_source: 8e2a07d7257fbc04
 title_generated: b95d0e06e36f49ae
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -63,4 +63,4 @@ translated:
 - **장소**: 실제 주소나 온라인 회의 링크를 추가하세요.
 - **의견**: 결정을 요약하고 회의에 필요한 안내 사항을 포함하세요.
 
-Loomio는 선택한 시간, 회의 이름, 소요 시간, 장소, 의견을 결론 알림과 캘린더 초대에 포함합니다.
+결론에는 선택한 시간, 회의 이름, 소요 시간, 장소, 의견이 기록됩니다. 참석 여부 확인을 요청하려면 결론에서 **일정 만들기**를 선택하세요. 그러면 선택한 시간과 장소가 입력된 별도의 [행사 투표](/en/user_manual/polls/events)가 열립니다. 참여 가능 여부 응답은 일정 투표에 그대로 남으며, 참석 여부 응답은 행사에 기록됩니다.

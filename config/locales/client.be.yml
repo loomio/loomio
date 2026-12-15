@@ -239,6 +239,7 @@ be:
     stv: выбары па STV
     score: ацэначнае апытанне
     question: раўнд пытанняў
+    event: падзея
   mention_notifications_count:
     nobody_will_be_notified: Ніхто не будзе апавешчаны
     one_person_will_be_notified: 1 чалавек атрымае апавяшчэнне
@@ -2168,6 +2169,7 @@ be:
     stv_title: Выбары па STV
     majority_title: Большасць
     gradients_of_agreement_title: Градыенты згоды
+    event_title: Падзея
   poll_option_form:
     thumb_up: Палец уверх
     thumb_down: Палец уніз
@@ -3316,6 +3318,13 @@ be:
     destroy_group_description: Заплануйце незваротнае выдаленне гэтай групы і яе змесціва.
     change_volume_description: Выбар частаты атрымання апавяшчэнняў па электроннай пошце і пуш-апавяшчэнняў ад гэтай групы.
     email_group_title: Дашліце ліст, каб пачаць тэму
+    profile_description: Абнавіце назву групы, кароткае імя, апісанне, лагатып і вокладку
+    privacy_description: Наладзьце, хто бачыць групу і як да яе далучаюцца
+    features: Функцыі
+    features_description: Уключыце або адключыце дадатковыя функцыі групы, такія як Каляндар і Задачы
+    calendar_feature_description: Паказваць каляндар групы і знешнія стужкі календара
+    tasks_feature_description: Паказваць укладку задач групы для адсочвання дзеянняў
+    permissions_description: Выбар таго, што могуць рабіць удзельнікі і адміністратары ў гэтай групе
   pagination:
     page_of: Старонка {page} з {total}
     previous_page: Папярэдняя старонка
@@ -3365,3 +3374,78 @@ be:
     sign_out_description: Выйдзіце з Loomio на гэтай прыладзе.
     notification_preferences_description: Выбар спосабу і часу атрымання апавяшчэнняў па электроннай пошце і push-апавяшчэнняў.
     theme_description: Выбар светлай ці цёмнай тэмы або тэмы паводле налад прылады.
+  calendar:
+    attendance: Удзел
+    people: Людзі
+    not_attending: Не ўдзельнічаюць
+    show_more: Паказаць больш
+    load_attendance_error: Не ўдалося загрузіць спіс удзельнікаў
+    view_event: Адкрыць падзею
+    response_requested: Калі ласка, пацвердзіце ваш удзел на бягучы час падзеі
+    attendance_recorded: Ваш адказ пра ўдзел захаваны
+    view: Выгляд календара
+    last_day: Апошні дзень
+    calendar_link: Спасылка на каляндар
+    link_copied: Спасылка на каляндар скапіравана
+    attendance_hint: Удзел адлюстроўвае відавочныя адказы; адсутнасць адказу не азначае, што запрашэнне не прачытана
+    event: Падзея
+    event_description: Заплануйце падзею і даведайцеся, хто прыйдзе
+    going: Прыйду
+    maybe: Магчыма
+    not_going: Не прыйду
+    no_response: Без адказу
+    calendar: Каляндар
+    events_and_deadlines: Падзеі і тэрміны
+    upcoming_events_count: '1 запланаваная падзея | Запланаваных падзей: {count}'
+    starts_at: Пачатак
+    ends_at: Канец
+    all_day: Увесь дзень
+    location: Месца або спасылка на сустрэчу
+    time_zone: Часавы пояс падзеі
+    create_event: Стварыць падзею
+    cancel_event: Адмяніць падзею
+    cancel_event_confirm: Адмяніць гэту падзею і паведаміць усім, каму адпраўлена запрашэнне ў каляндар?
+    cancelled: Адменена
+    invitation: 'Запрашэнне: %{title}'
+    invitation_updated: 'Абноўленае запрашэнне: %{title}'
+    invitation_cancelled: 'Адменена: %{title}'
+    respond: Пацвердзіце ўдзел
+    invitation_hint: Адкажыце ў вашым календары або пацвердзіце ўдзел у Loomio
+    reconfirm_hint: Час падзеі змяніўся; калі ласка, пацвердзіце ўдзел яшчэ раз
+    subscribe: Падпісацца на каляндар
+    subscription_hint: Дадайце гэты каляндар у вашу праграму календара, каб бачыць будучыя падзеі і тэрміны рашэнняў
+    private_link_hint: Гэта спасылка дае доступ да звестак календара вашай групы; захоўвайце яе ў сакрэце
+    refresh_hint: Ваша праграма календара вызначае, як часта з'яўляюцца абнаўленні; запрашэнні і апавяшчэнні забяспечваюць тэрміновыя абнаўленні
+    copy_link: Скапіраваць спасылку на каляндар
+    reset_link: Скінуць спасылку на каляндар
+    reset_link_confirm: Скінуць спасылку на ваш каляндар? Вам спатрэбіцца падпісацца зноў па новай спасылцы
+    google_instructions: 'Google Calendar: Іншыя календары → Па URL'
+    outlook_instructions: 'Outlook: Дадаць каляндар → Падпісацца з інтэрнэту'
+    apple_instructions: 'Apple Calendar: Файл → Новая падпіска на каляндар'
+    deadline: 'Галасаванне закрываецца: %{title}'
+    review: 'Тэрмін перагляду: %{title}'
+    year: Год
+    month: Месяц
+    week: Тыдзень
+    day: Дзень
+    upcoming: Будучыя
+    today: Сёння
+    previous: Папярэдні
+    next: Наступны
+    load_error: Не ўдалося загрузіць каляндар
+    disabled: Каляндар адключаны для гэтай групы
+    members_only: Удзельнікі групы могуць праглядаць каляндар і падпісвацца на яго
+    no_upcoming: Няма будучых падзей або тэрмінаў рашэнняў
+    external_calendars: Знешнія календары
+    external_calendars_hint: Уключыце падзеі толькі для чытання са знешніх стужак iCalendar (.ics або webcal://) у каляндар гэтай групы. Знешнія падзеі не экспартуюцца паўторна ў стужку падпіскі групы.
+    external_calendar_name: Назва календара
+    external_calendar_url: URL iCalendar (.ics)
+    external_calendar_color: Колер
+    add_external_calendar: Дадаць каляндар
+    refresh_calendar: Абнавіць
+    remove_external_calendar: Выдаліць каляндар
+    remove_external_calendar_confirm: Выдаліць гэты знешні каляндар і яго падзеі з календара групы?
+    no_external_calendars: Знешнія календары яшчэ не падключаны
+    external_events_count: 'Падзей: %{count}'
+    open_external_event: Адкрыць спасылку на падзею
+    external_source: Знешні каляндар

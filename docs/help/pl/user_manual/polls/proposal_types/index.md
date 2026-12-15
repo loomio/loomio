@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: f81e6c1c55f9b922
+  introduction: 4954f230783c435b
   simple-poll: '08030d69618879cd'
   score-poll: c3e3b9bf3bfec216
   dot-vote: 42dd4932b4cd55d1
@@ -18,28 +18,27 @@ generated:
 title: Ankiety
 title_source: 996729458535904a
 title_generated: 4229f500a2f4fed1
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-needs_review:
-  introduction: use "Ocena" instead of "Wynik" for "Score"
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
 
 # Ankiety
 
-Ankiety zbierają wybory, oceny, przydziały punktów, rankingi, informacje o dostępności lub głosy w wyborach. Wybierz metodę głosowania w zależności od tego, co uczestnicy mają wyrazić i jak planujesz wykorzystać wynik. Użyj [propozycji](/en/user_manual/polls/proposals/), gdy uczestnicy mają ustosunkować się do stwierdzenia lub proponowanego działania.
+Ankiety zbierają wybory, oceny, przydziały punktów, rankingi, informacje o dostępności lub głosy w wyborach. Wybierz metodę głosowania w zależności od tego, co uczestnicy mają wyrazić i jak planujesz wykorzystać rezultat. Użyj [propozycji](/en/user_manual/polls/proposals/), gdy uczestnicy mają ustosunkować się do stwierdzenia lub proponowanego działania.
 
-| Co chcesz zrobić | Metoda | Jak ustalany jest wynik |
+| Co chcesz zrobić | Metoda | Jak ustalany jest rezultat |
 | --- | --- | --- |
 | Znaleźć popularne opcje lub stworzyć krótką listę | [Wybór](/en/user_manual/polls/choose) (wielokrotny wybór) | Zlicza wybory każdej opcji |
 | Porównać siłę poparcia dla opcji | [Ocena](/en/user_manual/polls/score) | Łączy oceny na wspólnej skali |
 | Ustalić priorytety przy ograniczonej liczbie punktów | [Podział](/en/user_manual/polls/allocate) (podział punktów) | Sumuje punkty przydzielone każdej opcji |
 | Uporządkować opcje według preferencji | [Ranking](/en/user_manual/polls/rank) (ranking opcji) | Łączy rankingi w kolejność opartą na punktach |
 | Znaleźć termin spotkania | [Wybór terminu](/en/user_manual/polls/meeting_polls) | Pokazuje dostępność dla każdego terminu |
+| Potwierdzić obecność w zaplanowanym terminie | [Wydarzenie](/en/user_manual/polls/events) | Zapisuje odpowiedzi „Wezmę udział”, „Może” i „Nie wezmę udziału” |
 | Wybrać kilku przedstawicieli w sposób proporcjonalny | [Wybory STV](/en/user_manual/polls/stv) | Zlicza głosy z rankingami kandydatów, aby wyłonić kilka zwycięskich osób |
 
 <!-- translation-section: simple-poll -->

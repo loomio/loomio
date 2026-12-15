@@ -38,8 +38,8 @@ class Api::V1::DemosControllerTest < ActionController::TestCase
     group = groups(:group)
     sign_in user
 
-    assert_enqueued_with(job: RefillDemoQueueWorker) do
-      DemoService.stub(:take_demo, ->(actor) { assert_equal user, actor; group }) do
+    assert_enqueued_with(job: RefillDemoQueueWorker, args: [ DemoService::DEFAULT_TEMPLATE_KEY ]) do
+      DemoService.stub(:take_demo, ->(actor, template_key:) { assert_equal user, actor; assert_equal DemoService::DEFAULT_TEMPLATE_KEY, template_key; group }) do
         post :clone
       end
     end

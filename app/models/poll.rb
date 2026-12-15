@@ -1,4 +1,5 @@
 class Poll < ApplicationRecord
+  include EventPoll
   include HasCountChanges
   include LocksTopicsForCounts
   PARTICIPATION_STATUS_VOTES_MIN = 3
@@ -280,7 +281,12 @@ class Poll < ApplicationRecord
     :stv_quota,
     :stv_seats,
     :show_none_of_the_above,
-    :attachments]
+    :attachments,
+    :event_starts_at,
+    :event_ends_at,
+    :event_all_day,
+    :event_location,
+    :event_cancelled_at]
 
   after_save :record_poll_option_names_change
   after_save :update_poll_counts, if: -> { saved_changes.keys.intersect?(%w[id topic_id]) }
@@ -492,6 +498,8 @@ class Poll < ApplicationRecord
 
   def unweighted_result_columns
     case poll_type
+    when 'event'
+      %w[name vote_count voters]
     when 'proposal'
       %w[chart name votes votes_cast_percent voter_percent voters]
     when 'check'
@@ -547,6 +555,10 @@ class Poll < ApplicationRecord
   end
 
   def result_heading_key(column)
+    if event?
+      return 'calendar.attendance' if column == 'name'
+      return 'calendar.people' if column == 'vote_count'
+    end
     weighted_keys = if !weighted_voting? then {}
     elsif one_point_choices? then WEIGHTED_VOTES_HEADING_KEYS
     else WEIGHTED_POINTS_HEADING_KEYS

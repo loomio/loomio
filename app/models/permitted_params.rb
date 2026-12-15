@@ -73,6 +73,11 @@ class PermittedParams < Struct.new(:params)
       :time_zone,
       :stance_reason_required,
       :meeting_duration,
+      :event_starts_at,
+      :event_ends_at,
+      :event_all_day,
+      :event_location,
+      :source_outcome_id,
       :choice_count_min,
       :choice_count_max,
       :chart_type,
@@ -162,7 +167,7 @@ class PermittedParams < Struct.new(:params)
      :description, :description_format, :is_visible_to_parent_members, :parent_members_can_see_discussions,
      :membership_granted_upon, :cover_photo, :logo, :category, :members_can_raise_motions,
      :members_can_start_discussions, :non_members_can_start_discussions, :members_can_create_subgroups, :members_can_create_tags, :members_can_create_templates, :admins_can_edit_user_content,
-     :request_to_join_prompt, :listed_in_explore,
+     :request_to_join_prompt, :listed_in_explore, :calendar_enabled, :tasks_enabled,
      :link_previews, :files, :image_files, {link_previews: [:image, :title, :description, :url, :hostname, :fit, :align]}, {files: []}, {image_files: []}
    ]
   end

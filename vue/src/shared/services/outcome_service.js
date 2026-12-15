@@ -13,6 +13,16 @@ export default new class OutcomeService {
     return {
       ...BookmarkService.actions(outcome),
 
+      create_event: {
+        name: 'calendar.create_event',
+        icon: 'mdi-calendar-check',
+        dock: 2,
+        canPerform() {
+          return poll.pollType === 'meeting' && !!outcome.pollOptionId && outcome.latest && OutcomeAbility.canCreate(poll);
+        },
+        to() { return {path: '/p/new', query: {source_poll: poll.key}}; }
+      },
+
       translate_outcome: {
         name: 'common.action.translate',
         icon: 'mdi-translate',

@@ -1,20 +1,20 @@
 ---
 title: Zeitumfrage
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 85478cddea59e195
   time-poll: 7920f65bdbe6df31
   voting: fc43ac3327f2fb7e
-  outcome: c74487ff9fdaa633
+  outcome: 82e110bf5045ba27
 title_source: 8e2a07d7257fbc04
 title_generated: 26b082e376938b2b
 ---
@@ -63,4 +63,4 @@ Wenn die Terminfindung beendet ist, wähle den besten Termin und teile ein Fazit
 - **Ort**: Füge eine Adresse oder einen Link zu einem Online-Treffen hinzu.
 - **Einschätzung**: Fasse die Entscheidung zusammen und ergänze Hinweise zum Treffen.
 
-Loomio fügt den ausgewählten Termin, den Namen des Treffens, die Dauer, den Ort und die Einschätzung in die Benachrichtigung zum Fazit und die Kalendereinladung ein.
+Das Fazit hält den ausgewählten Termin, den Namen des Treffens, die Dauer, den Ort und die Einschätzung fest. Um Teilnahmebestätigungen anzufordern, wähle im Fazit **Termin erstellen**. Dadurch wird eine separate [Termin-Abstimmung](/en/user_manual/polls/events) geöffnet, in der der ausgewählte Termin und der Ort bereits eingetragen sind. Rückmeldungen zur Verfügbarkeit bleiben in der Terminfindung; Rückmeldungen zur Teilnahme gehören zum Termin.

@@ -1,20 +1,20 @@
 ---
 title: Опитування щодо часу
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 846565988afdbc56
   time-poll: b939e4e1101fb8e3
   voting: d456f5ca8e6c9eb6
-  outcome: 315e66d02ce3bdd2
+  outcome: 2b7b68ebbfd3076f
 title_source: 8e2a07d7257fbc04
 title_generated: c6514a2133082a29
 ---
@@ -63,4 +63,4 @@ title_generated: c6514a2133082a29
 - **Місце**: Додайте фізичну адресу або посилання на онлайн-зустріч.
 - **Пояснення**: Коротко опишіть рішення та додайте інструкції щодо зустрічі.
 
-Loomio додає вибраний час, назву зустрічі, тривалість, місце та пояснення до сповіщення про висновок і запрошення в календарі.
+Висновок фіксує вибраний час, назву зустрічі, тривалість, місце та пояснення. Щоб запросити підтвердження участі, виберіть **Створити подію** у висновку. Це відкриє окреме [опитування щодо події](/en/user_manual/polls/events) із заповненим вибраним часом і місцем. Відповіді про доступність залишаються в опитуванні щодо часу; відповіді про участь належать до події.

@@ -5,11 +5,14 @@ import { useI18n } from 'vue-i18n';
 import EventBus from '@/shared/services/event_bus';
 import Records from '@/shared/services/records';
 import GroupService from '@/shared/services/group_service';
+import GroupAbility from '@/shared/abilities/group_ability';
 
 const route = useRoute();
 const { t } = useI18n();
 
 const group = computed(() => Records.groups.fuzzyFind(route.params.key));
+const basePath = computed(() => (group.value?.handle ? `/${group.value.handle}` : `/g/${group.value?.key || route.params.key}`));
+const canUpdate = computed(() => Boolean(group.value && GroupAbility.canUpdate(group.value)));
 
 onMounted(() => {
   if (group.value) {
@@ -30,7 +33,6 @@ const subscriptionNeedsAttention = computed(() => (
 ));
 
 const DESCRIPTIONS = {
-  edit_group: 'group_settings_panel.edit_group_description',
   edit_tags: 'group_settings_panel.edit_tags_description',
   manage_subscription: 'group_settings_panel.manage_subscription_description',
   change_volume: 'group_settings_panel.change_volume_description',
@@ -44,6 +46,12 @@ const DESCRIPTIONS = {
   destroy_group: 'group_settings_panel.destroy_group_description'
 };
 
+const PAGE_ROUTES = {
+  edit_tags: 'settings/tags',
+  chatbots: 'settings/integrations',
+  export_data: 'settings/export'
+};
+
 function buildItems(keys, { danger = false } = {}) {
   const actions = allActions.value;
   return keys
@@ -51,14 +59,15 @@ function buildItems(keys, { danger = false } = {}) {
       const action = actions[key];
       if (!action || !action.menu || !action.canPerform()) { return null; }
       const title = action.nameArgs ? t(action.name, action.nameArgs()) : t(action.name);
+      const pageRoute = PAGE_ROUTES[key] ? `${basePath.value}/${PAGE_ROUTES[key]}` : undefined;
       return {
         key,
         title,
         description: DESCRIPTIONS[key] ? t(DESCRIPTIONS[key]) : '',
         icon: action.icon === 'mdi-connection' ? 'mdi-robot-outline' : action.icon,
-        to: action.to ? action.to() : undefined,
-        href: action.href ? action.href() : undefined,
-        perform: action.perform,
+        to: pageRoute || (action.to ? action.to() : undefined),
+        href: pageRoute ? undefined : (action.href ? action.href() : undefined),
+        perform: pageRoute ? undefined : action.perform,
         danger,
         warning: key === 'manage_subscription' && subscriptionNeedsAttention.value
       };
@@ -66,11 +75,45 @@ function buildItems(keys, { danger = false } = {}) {
     .filter(Boolean);
 }
 
+const adminSettingsItems = computed(() => {
+  if (!canUpdate.value) { return []; }
+  return [
+    {
+      key: 'settings_profile',
+      title: t('group_form.profile'),
+      description: t('group_settings_panel.profile_description'),
+      icon: 'mdi-card-account-details-outline',
+      to: `${basePath.value}/settings/profile`
+    },
+    {
+      key: 'settings_privacy',
+      title: t('group_form.privacy'),
+      description: t('group_settings_panel.privacy_description'),
+      icon: 'mdi-lock-outline',
+      to: `${basePath.value}/settings/privacy`
+    },
+    {
+      key: 'settings_permissions',
+      title: t('group_form.permissions'),
+      description: t('group_settings_panel.permissions_description'),
+      icon: 'mdi-shield-account-outline',
+      to: `${basePath.value}/settings/permissions`
+    },
+    {
+      key: 'settings_features',
+      title: t('group_settings_panel.features'),
+      description: t('group_settings_panel.features_description'),
+      icon: 'mdi-tune',
+      to: `${basePath.value}/settings/features`
+    }
+  ];
+});
+
 const sections = computed(() => [
   {
     key: 'admin',
     title: t('group_settings_panel.group_administration'),
-    items: buildItems(['edit_group', 'edit_tags', 'manage_subscription'])
+    items: [...adminSettingsItems.value, ...buildItems(['edit_tags', 'manage_subscription'])]
   },
   {
     key: 'membership',
@@ -118,11 +161,5 @@ function trigger(item) {
         v-list-item-title(:class="item.danger ? 'text-error' : (item.warning ? 'text-warning' : '')") {{ item.title }}
         v-list-item-subtitle.text-wrap {{ item.description }}
         template(#append)
-          v-chip.mr-2(
-            v-if="item.warning"
-            color="warning"
-            size="small"
-            variant="tonal"
-          ) {{ parentGroup.subscription.state.replace('_', ' ') }}
           common-icon(name="mdi-chevron-right" size="small")
 </template>

@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 14c684ef3a5d03a8
+  introduction: 8e01755e8f3fb14f
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: e6aee11bc2286647
+  introduction: e9f4e07f1e03f226
   simple-poll: bc8393636e75070e
   score-poll: bcabac1350572f85
   dot-vote: 78c13786b591d9df
@@ -18,11 +18,11 @@ generated:
 title: Enquestes
 title_source: 996729458535904a
 title_generated: e9749712ca30cb02
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,6 +38,7 @@ Les enquestes recullen seleccions, puntuacions, repartiments de punts, ordres de
 | Establir prioritats amb un nombre limitat de punts | [Reparteix](/en/user_manual/polls/allocate) (vot per punts) | Suma els punts repartits a cada opció |
 | Ordenar opcions per preferència | [Ordena](/en/user_manual/polls/rank) (vot preferencial) | Combina els ordres de preferència en un ordre basat en punts |
 | Trobar un horari per a una reunió | [Enquesta d'horari](/en/user_manual/polls/meeting_polls) | Mostra la disponibilitat per a cada horari |
+| Confirmar l'assistència a una hora programada | [Esdeveniment](/en/user_manual/polls/events) | Registra les respostes Hi vaig, Potser i No hi vaig |
 | Elegir diversos representants de manera proporcional | [Eleccions STV](/en/user_manual/polls/stv) | Compta les paperetes amb candidats ordenats per preferència per elegir diversos guanyadors |
 
 <!-- translation-section: simple-poll -->

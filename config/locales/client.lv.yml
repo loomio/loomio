@@ -250,6 +250,7 @@ lv:
     stv: STV vēlēšanas
     score: vērtēšanas aptauja
     question: jautājumu kārta
+    event: pasākums
   mention_notifications_count:
     nobody_will_be_notified: Neviens netiks informēts
     one_person_will_be_notified: Tiks informēts 1 cilvēks
@@ -1575,6 +1576,13 @@ lv:
     export_data_description: Lejupielādē šīs grupas pavedienu, aptauju, komentāru un dalībnieku kopiju.
     leave_group_description: Izstājies no šīs grupas un pārtrauc saņemt paziņojumus.
     destroy_group_description: Ieplāno šīs grupas un tās satura neatgriezenisku dzēšanu.
+    profile_description: Atjaunini grupas nosaukumu, īso nosaukumu, aprakstu, logotipu un vāka fotoattēlu
+    privacy_description: Nosaki, kas var redzēt grupu un kā cilvēki pievienojas
+    permissions_description: Izvēlies, ko dalībnieki un administratori var darīt šajā grupā
+    features: Funkcijas
+    features_description: Ieslēdz vai izslēdz papildu grupas funkcijas, piemēram, Kalendāru un Uzdevumus
+    calendar_feature_description: Rādi grupas kalendāru un ārējo kalendāru plūsmas
+    tasks_feature_description: Rādi grupas uzdevumu cilni darāmo darbu pārskatīšanai
   user_settings_page:
     profile_and_preferences: Profils un iestatījumi
     security_and_accounts: Drošība un konti
@@ -2404,6 +2412,7 @@ lv:
     stv_title: STV vēlēšanas
     majority_title: Vairākums
     gradients_of_agreement_title: Piekrišanas pakāpes
+    event_title: Pasākums
   poll_option_form:
     thumb_up: Īkšķis uz augšu
     thumb_down: Īkšķis uz leju
@@ -3412,3 +3421,78 @@ lv:
       membership: Biedrības, klubi, arodbiedrības, politiskās partijas un kustības
       self_managing: Darbinieku kooperatīvi, kolektīvi un komandas, kas lēmumus pieņem ar padomu, piekrišanu vai balsojumu
       cohousing: Kopdzīves projekti, ekociemati, mājokļu kooperatīvi un māju īpašnieku biedrības
+  calendar:
+    attendance: Dalība
+    people: Cilvēki
+    not_attending: Nepiedalās
+    show_more: Rādīt vairāk
+    load_attendance_error: Neizdevās ielādēt dalībniekus
+    view_event: Skatīt pasākumu
+    response_requested: Lūdzu, apstiprini savu dalību pašreizējā pasākuma laikā
+    attendance_recorded: Tava atbilde par dalību ir saglabāta
+    view: Kalendāra skats
+    last_day: Pēdējā diena
+    calendar_link: Kalendāra saite
+    link_copied: Kalendāra saite nokopēta
+    attendance_hint: Dalība atspoguļo skaidras atbildes; atbildes trūkums nenorāda, vai ielūgums ir izlasīts
+    event: Pasākums
+    event_description: Ieplāno pasākumu un noskaidro, kas piedalīsies
+    going: Piedalos
+    maybe: Varbūt
+    not_going: Nepiedalos
+    no_response: Nav atbildes
+    calendar: Kalendārs
+    events_and_deadlines: Pasākumi un termiņi
+    upcoming_events_count: 1 gaidāms pasākums | {count} gaidāmi pasākumi
+    starts_at: Sākas
+    ends_at: Beidzas
+    all_day: Visu dienu
+    location: Atrašanās vieta vai sapulces saite
+    time_zone: Pasākuma laika josla
+    create_event: Izveidot pasākumu
+    cancel_event: Atcelt pasākumu
+    cancel_event_confirm: Atcelt šo pasākumu un paziņot visiem, kas saņēma kalendāra ielūgumu?
+    cancelled: Atcelts
+    invitation: 'Ielūgums: %{title}'
+    invitation_updated: 'Atjaunināts ielūgums: %{title}'
+    invitation_cancelled: 'Atcelts: %{title}'
+    respond: Apstiprini savu dalību
+    invitation_hint: Atbildi savā kalendārā vai apstiprini dalību Loomio
+    reconfirm_hint: Pasākuma laiks ir mainījies; lūdzu, apstiprini savu dalību vēlreiz
+    subscribe: Abonēt kalendāru
+    subscription_hint: Pievieno šo kalendāru savai kalendāra lietotnei, lai redzētu gaidāmos pasākumus un lēmumu termiņus
+    private_link_hint: Šī saite dod piekļuvi tavas grupas kalendāra detaļām; saglabā to privātu
+    refresh_hint: Tava kalendāra lietotne nosaka, cik bieži parādās atjauninājumi; ielūgumi un paziņojumi nodrošina steidzamu informāciju
+    copy_link: Kopēt kalendāra saiti
+    reset_link: Atiestatīt kalendāra saiti
+    reset_link_confirm: Atiestatīt kalendāra saiti? Tev būs jāabonē vēlreiz, izmantojot jauno saiti
+    google_instructions: 'Google Calendar: Citi kalendāri → No URL'
+    outlook_instructions: 'Outlook: Pievienot kalendāru → Abonēt no tīmekļa'
+    apple_instructions: 'Apple Calendar: Fails → Jauns kalendāra abonements'
+    deadline: 'Balsošana slēdzas: %{title}'
+    review: 'Pārskatīšanas termiņš: %{title}'
+    year: Gads
+    month: Mēnesis
+    week: Nedēļa
+    day: Diena
+    upcoming: Gaidāmie
+    today: Šodien
+    previous: Iepriekšējais
+    next: Nākamais
+    load_error: Neizdevās ielādēt kalendāru
+    disabled: Šai grupai kalendārs ir izslēgts
+    members_only: Grupas dalībnieki var skatīt un abonēt kalendāru
+    no_upcoming: Nav gaidāmu pasākumu vai lēmumu termiņu
+    external_calendars: Ārējie kalendāri
+    external_calendars_hint: Iekļauj šajā grupas kalendārā tikai lasāmus pasākumus no ārējām iCalendar (.ics vai webcal://) plūsmām. Ārējie pasākumi netiek atkārtoti eksportēti grupas abonēšanas plūsmā.
+    external_calendar_name: Kalendāra nosaukums
+    external_calendar_url: iCalendar URL (.ics)
+    external_calendar_color: Krāsa
+    add_external_calendar: Pievienot kalendāru
+    refresh_calendar: Atsvaidzināt
+    remove_external_calendar: Noņemt kalendāru
+    remove_external_calendar_confirm: Noņemt šo ārējo kalendāru un tā pasākumus no grupas kalendāra?
+    no_external_calendars: Vēl nav pieslēgti ārējie kalendāri
+    external_events_count: "%{count} pasākumi"
+    open_external_event: Atvērt pasākuma saiti
+    external_source: Ārējais kalendārs

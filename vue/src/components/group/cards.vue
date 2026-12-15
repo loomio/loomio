@@ -11,6 +11,7 @@ import { useBookmarks } from '@/composables/useBookmarks';
 import { usePendingPolls } from '@/composables/usePendingPolls';
 import { useTasks } from '@/composables/useTasks';
 import { useFilesSummary } from '@/composables/useFilesSummary';
+import { useCalendarSummary } from '@/composables/useCalendarSummary';
 
 const { group } = defineProps({ group: Object });
 const { t } = useI18n();
@@ -25,15 +26,19 @@ const { loadBookmarks } = useBookmarks();
 const { loadPendingPolls, findPendingPolls } = usePendingPolls();
 const { loadTasks, taskIds } = useTasks();
 const { loadFilesSummary, getFilesCount } = useFilesSummary();
+const { loadCalendarSummary, getUpcomingCount } = useCalendarSummary();
 
 if (isSignedIn.value && Records.bookmarks?.fetch) { loadBookmarks(); }
 if (isSignedIn.value && Records.polls?.fetch) { loadPendingPolls(); }
 if (isSignedIn.value && Records.tasks?.remote?.fetch) { loadTasks(); }
-watch(() => group?.id, id => {
+
+watch(() => [group?.id, group?.calendarEnabled, isMember.value], ([id, calEnabled, member]) => {
   if (isSignedIn.value && id) { loadFilesSummary(id); }
+  if (isSignedIn.value && id && calEnabled && member) { loadCalendarSummary(id); }
 }, { immediate: true });
 
 const filesCount = computed(() => getFilesCount(group?.id));
+const upcomingEventsCount = computed(() => getUpcomingCount(group?.id));
 
 const canAddMembers = computed(() => GroupAbility.canAddMembers(group));
 const highlightInvite = computed(() => canAddMembers.value && (group.membershipsCount || 0) < 3);
@@ -43,6 +48,7 @@ const threadsRoute = computed(() => basePath.value);
 const membersRoute = computed(() => `${basePath.value}/members`);
 const pollsRoute = computed(() => `${basePath.value}/polls`);
 const tasksRoute = computed(() => `${basePath.value}/tasks`);
+const calendarRoute = computed(() => `${basePath.value}/calendar`);
 const filesRoute = computed(() => `${basePath.value}/files`);
 const bookmarksRoute = computed(() => `${basePath.value}/bookmarks`);
 const settingsRoute = computed(() => `${basePath.value}/settings`);
@@ -59,6 +65,7 @@ const activeSection = computed(() => {
   if (segments.includes('members')) { return 'members'; }
   if (segments.includes('polls')) { return 'polls'; }
   if (segments.includes('tasks')) { return 'tasks'; }
+  if (segments.includes('calendar')) { return 'calendar'; }
   if (segments.includes('files')) { return 'files'; }
   if (segments.includes('bookmarks')) { return 'bookmarks'; }
   if (segments.includes('settings') || segments.includes('stats') || segments.includes('participation_report') ||
@@ -137,8 +144,8 @@ function isCollapsed(section) {
   const w = containerWidth.value;
   if (w <= 380) { return true; }
   if (activeSection.value === section) { return false; }
-  if (section === 'tasks' || section === 'bookmarks' || section === 'settings') { return true; }
-  if (section === 'files') { return w < 900; }
+  if (section === 'files' || section === 'tasks' || section === 'bookmarks' || section === 'settings') { return true; }
+  if (section === 'calendar') { return w < 900; }
   if (section === 'members') { return w <= 680; }
   if (section === 'polls') { return w <= 500; }
   return false;
@@ -233,9 +240,31 @@ function isCollapsed(section) {
                     @click.prevent.stop="invite"
                   ) {{ t('common.action.invite') }}
 
+    v-tooltip(v-if="isMember && group.calendarEnabled" location="bottom" :text="t('calendar.calendar')" :disabled="!isCollapsed('calendar')")
+      template(#activator="{ props }")
+        v-card.group-cards__card.group-cards__calendar.group-page-calendar-tab(
+          v-bind="props"
+          variant="tonal"
+          :color="activeSection === 'calendar' ? 'primary' : undefined"
+          :class="{ 'group-cards__card--active': activeSection === 'calendar' }"
+          :active="false"
+          :to="calendarRoute"
+          :aria-label="t('calendar.calendar')"
+        )
+          .group-cards__inner
+            v-badge.group-cards__badge(
+              :model-value="Boolean(upcomingEventsCount && upcomingEventsCount > 0)"
+              :content="upcomingEventsCount"
+            )
+              common-icon(name="mdi-calendar")
+            .group-cards__label
+              .text-title-small.text-truncate {{ t('calendar.calendar') }}
+              .text-body-small.text-medium-emphasis.text-truncate(v-if="upcomingEventsCount !== null") {{ t('calendar.upcoming_events_count', { count: upcomingEventsCount }, upcomingEventsCount) }}
+              .text-body-small.text-medium-emphasis.text-truncate(v-else) {{ t('calendar.events_and_deadlines') }}
+
     v-tooltip(location="bottom" :text="t('group_page.files')" :disabled="!isCollapsed('files')")
       template(#activator="{ props }")
-        v-card.group-cards__card.group-cards__files.group-page-files-tab(
+        v-card.group-cards__card.group-cards__files.group-cards__tile-default.group-page-files-tab(
           v-bind="props"
           variant="tonal"
           :color="activeSection === 'files' ? 'primary' : undefined"
@@ -250,7 +279,7 @@ function isCollapsed(section) {
               .text-title-small.text-truncate {{ t('group_page.files') }}
               .text-body-small.text-medium-emphasis.text-truncate(v-if="filesCount !== null") {{ t('group_cards.files_count', { count: filesCount }, filesCount) }}
 
-    v-tooltip(v-if="isSignedIn" location="bottom" :text="t('tasks.tasks')" :disabled="!isCollapsed('tasks')")
+    v-tooltip(v-if="isSignedIn && group.tasksEnabled !== false" location="bottom" :text="t('tasks.tasks')" :disabled="!isCollapsed('tasks')")
       template(#activator="{ props }")
         v-card.group-cards__card.group-cards__tasks.group-cards__tile-default(
           v-bind="props"
@@ -368,16 +397,16 @@ function isCollapsed(section) {
   display: inline-flex;
 }
 
-/* Collapse Files to tile below 900px */
+/* Collapse Calendar to tile below 900px */
 @container (max-width: 899px) {
-  .group-cards__files {
+  .group-cards__calendar {
     flex: 0 0 58px;
   }
-  .group-cards__files .group-cards__inner {
+  .group-cards__calendar .group-cards__inner {
     justify-content: center;
     padding: 0;
   }
-  .group-cards__files .group-cards__label {
+  .group-cards__calendar .group-cards__label {
     display: none;
   }
 }
@@ -400,6 +429,7 @@ function isCollapsed(section) {
 @container (max-width: 500px) {
   .group-cards__polls,
   .group-cards__members,
+  .group-cards__calendar,
   .group-cards__tasks,
   .group-cards__files,
   .group-cards__bookmarks,

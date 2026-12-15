@@ -123,6 +123,10 @@ module Null::Group
       listed_in_explore
       custom_cover_photo?
       is_parent?
+      calendar_enabled
+      calendar_enabled?
+      tasks_enabled
+      tasks_enabled?
     )
   end
 

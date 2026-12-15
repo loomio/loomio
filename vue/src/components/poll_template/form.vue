@@ -63,6 +63,10 @@ export default {
           title: 'poll_common_form.voting_methods.time_poll',
           hint: 'poll_common_form.voting_methods.time_poll_hint'
         },
+        event: {
+          title: 'calendar.event',
+          hint: 'calendar.event_description'
+        },
         count: {
           title: 'decision_tools_card.count_title',
           hint: 'poll_common_form.voting_methods.show_thumbs_hint'

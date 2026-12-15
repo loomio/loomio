@@ -1,20 +1,20 @@
 ---
 title: Időpont választás
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-14'
 sections:
   introduction: 8586dd16468554c8
   time-poll: 83fe37c85a508993
   voting: 852eefea6b16965b
-  outcome: d9ad86541aca516a
+  outcome: a795be3a28cdb0d4
 generated:
   introduction: 339c7f200f481af2
   time-poll: 3c29d182ec1468f4
   voting: 560495825512ec7e
-  outcome: 78ba09b78f9fd551
+  outcome: d90403337f4aed2e
 title_source: 8e2a07d7257fbc04
 title_generated: 1f347de25527b6bc
 ---
@@ -63,4 +63,4 @@ Amikor az időpontszavazás lezárul, válaszd ki a legjobb időpontot, és oszd
 - **Helyszín**: Adj meg egy fizikai címet vagy egy hivatkozást az online találkozóhoz.
 - **Nyilatkozat**: Foglald össze a döntést, és add meg a találkozóhoz szükséges tudnivalókat.
 
-A Loomio a következtetésről szóló értesítésben és a naptármeghívóban feltünteti a kiválasztott időpontot, a találkozó nevét, időtartamát, helyszínét és a nyilatkozatot.
+A következtetés rögzíti a kiválasztott időpontot, a találkozó nevét, időtartamát, helyszínét és a nyilatkozatot. Ha részvételi visszajelzéseket szeretnél kérni, válaszd az **Esemény létrehozása** lehetőséget a következtetésnél. Ez megnyit egy külön [eseményszavazást](/en/user_manual/polls/events) a kiválasztott időponttal és helyszínnel kitöltve. Az elérhetőségi válaszok az időpontszavazásban maradnak; a részvételi válaszok az eseményhez tartoznak.

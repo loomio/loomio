@@ -145,6 +145,23 @@ majority:
       prompt_i18n: poll_templates.majority.no_prompt
       color: "#D38FE1"
 
+event:
+  poll_type: event
+  process_name_i18n: calendar.event
+  process_subtitle_i18n: calendar.event_description
+  stance_reason_required: optional
+  default_duration_in_days: 7
+  poll_options:
+    - key: going
+      name_i18n: calendar.going
+      icon: agree
+    - key: maybe
+      name_i18n: calendar.maybe
+      icon: abstain
+    - key: not_going
+      name_i18n: calendar.not_attending
+      icon: disagree
+
 meeting:
   poll_type: meeting
   meeting_duration: 60

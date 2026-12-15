@@ -250,6 +250,7 @@ lt:
     stv: STV rinkimai
     score: vertinimo apklausa
     question: klausimų ratas
+    event: renginys
   mention_notifications_count:
     nobody_will_be_notified: Niekam nebus pranešta
     one_person_will_be_notified: 1 žmogui bus pranešta
@@ -1575,6 +1576,13 @@ lt:
     export_data_description: Atsisiųsk šios grupės gijų, apklausų, komentarų ir narių kopiją.
     leave_group_description: Išeik iš šios grupės ir nebegauk pranešimų.
     destroy_group_description: Suplanuok negrįžtamą šios grupės ir jos turinio ištrynimą.
+    profile_description: Atnaujink grupės pavadinimą, trumpąjį adresą, aprašymą, logotipą ir viršelio nuotrauką
+    privacy_description: Valdyk, kas gali matyti grupę ir kaip žmonės prie jos prisijungia
+    permissions_description: Pasirink, ką šioje grupėje gali daryti nariai ir administratoriai
+    features: Funkcijos
+    features_description: Įjunk arba išjunk papildomas grupės funkcijas, pvz., Kalendorių ir Užduotis
+    calendar_feature_description: Rodyk grupės kalendorių ir išorinius kalendoriaus srautus
+    tasks_feature_description: Rodyk grupės užduočių skirtuką veiksmams sekti
   user_settings_page:
     profile_and_preferences: Profilis ir nuostatos
     security_and_accounts: Saugumas ir paskyros
@@ -2404,6 +2412,7 @@ lt:
     stv_title: STV rinkimai
     majority_title: Dauguma
     gradients_of_agreement_title: Pritarimo skalė
+    event_title: Renginys
   poll_option_form:
     thumb_up: Nykštys aukštyn
     thumb_down: Nykštys žemyn
@@ -3412,3 +3421,78 @@ lt:
       membership: Asociacijos, klubai, profesinės sąjungos, politinės partijos ir judėjimai
       self_managing: Darbuotojų kooperatyvai, kolektyvai ir komandos, priimančios sprendimus patarimu, sutikimu ar balsavimu
       cohousing: Bendrabūtis, ekogyvenvietės, būsto kooperatyvai ir namų savininkų bendrijos
+  calendar:
+    attendance: Dalyvavimas
+    people: Žmonės
+    not_attending: Nedalyvauja
+    show_more: Rodyti daugiau
+    load_attendance_error: Nepavyko įkelti dalyvių
+    view_event: Peržiūrėti renginį
+    response_requested: Patvirtink savo dalyvavimą dabartiniam renginio laikui
+    attendance_recorded: Tavo atsakymas dėl dalyvavimo įrašytas
+    view: Kalendoriaus rodinys
+    last_day: Paskutinė diena
+    calendar_link: Kalendoriaus nuoroda
+    link_copied: Kalendoriaus nuoroda nukopijuota
+    attendance_hint: Dalyvavimas rodo aiškius atsakymus; atsakymo nebuvimas nereiškia, ar kvietimas buvo perskaitytas
+    event: Renginys
+    event_description: Suplanuok renginį ir patvirtink, kas dalyvaus
+    going: Dalyvausiu
+    maybe: Galbūt
+    not_going: Nedalyvausiu
+    no_response: Neatsakyta
+    calendar: Kalendorius
+    events_and_deadlines: Renginiai ir terminai
+    upcoming_events_count: 1 artėjantis renginys | {count} artėjantys renginiai
+    starts_at: Prasideda
+    ends_at: Baigiasi
+    all_day: Visą dieną
+    location: Vieta arba susitikimo nuoroda
+    time_zone: Renginio laiko juosta
+    create_event: Sukurti renginį
+    cancel_event: Atšaukti įvykį
+    cancel_event_confirm: Atšaukti šį įvykį ir pranešti visiems, gavusiems kalendoriaus kvietimą?
+    cancelled: Atšaukta
+    invitation: 'Kvietimas: %{title}'
+    invitation_updated: 'Atnaujintas kvietimas: %{title}'
+    invitation_cancelled: 'Atšaukta: %{title}'
+    respond: Patvirtink dalyvavimą
+    invitation_hint: Atsakyk savo kalendoriuje arba patvirtink dalyvavimą „Loomio“
+    reconfirm_hint: Įvykio laikas pasikeitė; patvirtink dalyvavimą dar kartą
+    subscribe: Prenumeruoti kalendorių
+    subscription_hint: Pridėk šį kalendorių prie savo kalendoriaus programėlės, kad matytum būsimus įvykius ir sprendimų terminus
+    private_link_hint: Ši nuoroda suteikia prieigą prie tavo grupės kalendoriaus informacijos; laikyk ją privačiai
+    refresh_hint: Tavo kalendoriaus programėlė nustato, kaip dažnai rodomi atnaujinimai; skubius atnaujinimus gausi per kvietimus ir pranešimus
+    copy_link: Kopijuoti kalendoriaus nuorodą
+    reset_link: Atkurti kalendoriaus nuorodą
+    reset_link_confirm: Atkurti kalendoriaus nuorodą? Reikės vėl užsiprenumeruoti naudojant naują nuorodą
+    google_instructions: "„Google“ kalendorius: Kiti kalendoriai → Iš URL"
+    outlook_instructions: "„Outlook“: Pridėti kalendorių → Prenumeruoti iš žiniatinklio"
+    apple_instructions: "„Apple“ kalendorius: Failas → Nauja kalendoriaus prenumerata"
+    deadline: 'Balsavimas uždaromas: %{title}'
+    review: 'Peržiūros terminas: %{title}'
+    year: Metai
+    month: Mėnuo
+    week: Savaitė
+    day: Diena
+    upcoming: Būsimi
+    today: Šiandien
+    previous: Ankstesnis
+    next: Kitas
+    load_error: Nepavyko įkelti kalendoriaus
+    disabled: Šiai grupei kalendorius išjungtas
+    members_only: Grupės nariai gali peržiūrėti ir prenumeruoti kalendorių
+    no_upcoming: Nėra būsimų įvykių ar sprendimų terminų
+    external_calendars: Išoriniai kalendoriai
+    external_calendars_hint: Įtrauk tik skaitymui skirtus įvykius iš išorinių „iCalendar“ (.ics arba webcal://) kanalų į šios grupės kalendorių. Išoriniai įvykiai nėra pakartotinai eksportuojami grupės prenumeratos kanale.
+    external_calendar_name: Kalendoriaus pavadinimas
+    external_calendar_url: "„iCalendar“ URL (.ics)"
+    external_calendar_color: Spalva
+    add_external_calendar: Pridėti kalendorių
+    refresh_calendar: Atnaujinti
+    remove_external_calendar: Pašalinti kalendorių
+    remove_external_calendar_confirm: Pašalinti šį išorinį kalendorių ir jo įvykius iš grupės kalendoriaus?
+    no_external_calendars: Dar neprijungta jokių išorinių kalendorių
+    external_events_count: 'Įvykių: %{count}'
+    open_external_event: Atidaryti įvykio nuorodą
+    external_source: Išorinis kalendorius
