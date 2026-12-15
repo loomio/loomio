@@ -213,7 +213,6 @@ da:
     poll: afstemning
     dot_vote: prikafstemning
     meeting: tidsafstemning
-    availability: tidsafstemning
     ranked_choice: rangeret valg
     score: scoreafstemning
     question: spørgsmålsrunde
@@ -2043,7 +2042,6 @@ da:
     score_title: Scoreafstemning
     dot_vote_title: Prik afstemning
     meeting_title: Find et tidspunkt
-    availability_title: Find et tidspunkt
     ranked_choice_title: Rangeret valg
     gradients_of_agreement_title: Gradienter af enighed
     majority_title: Flertal
@@ -3502,7 +3500,6 @@ da:
     attendance_hint: Deltagelse viser kun direkte svar; intet svar angiver ikke, om en invitation er læst
     event: Begivenhed
     event_description: Planlæg en begivenhed og få svar på, hvem der kommer
-    availability_description: Find det bedste tidspunkt for en begivenhed
     going: Deltager
     maybe: Måske
     not_going: Deltager ikke

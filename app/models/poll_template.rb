@@ -1,5 +1,4 @@
 class PollTemplate < ApplicationRecord
-  include AvailabilityPollType
   include HasCountChanges
   include Hideable
   include DiscardableBy

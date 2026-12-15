@@ -128,7 +128,7 @@ export default class StanceModel extends BaseModel {
 
     choices = choices.filter(c => c.pollOption);
 
-    if (poll.pollType === 'availability') {
+    if (poll.pollType === 'meeting') {
       return sortBy(choices, c => c.pollOption.priority);
     } else if (poll.pollType == 'ranked_choice') {
       return sortBy(choices, 'rank');

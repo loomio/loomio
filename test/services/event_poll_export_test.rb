@@ -7,7 +7,7 @@ class EventPollExportTest < ActiveSupport::TestCase
   test 'portable archives preserve event schedules but create fresh calendar identities and credentials' do
     poll = create_event_poll
     source = PollService.create(actor: users(:admin), params: {
-      title: 'Availability source', poll_type: 'availability', topic_id: poll.topic_id,
+      title: 'Availability source', poll_type: 'meeting', topic_id: poll.topic_id,
       poll_option_names: [poll.event_starts_at.iso8601], closing_at: 1.day.from_now, notify_on_open: false
     })
     PollService.close(poll: source, actor: users(:admin))

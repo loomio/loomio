@@ -39,7 +39,7 @@ export default {
     allPollActions() { return PollService.actions(this.poll, this, this.topic_item); },
     editStanceAction() { return this.allPollActions["edit_stance"]; },
     pollActions() {
-      if (this.poll.pollType != 'availability') {
+      if (this.poll.pollType != 'meeting') {
         return omit(this.allPollActions, "edit_stance");
       }
       return this.allPollActions;

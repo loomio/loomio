@@ -163,10 +163,10 @@ event:
       icon: disagree
 
 meeting:
-  poll_type: availability
+  poll_type: meeting
   meeting_duration: 60
   process_name_i18n: decision_tools_card.meeting_title
-  process_subtitle_i18n: calendar.availability_description
+  process_subtitle_i18n: poll_templates.time_poll.process_subtitle_v2
   process_introduction_i18n: poll_templates.time_poll.process_introduction_v2
   reason_prompt_i18n: poll_templates.time_poll.reason_prompt
   title_placeholder_i18n: poll_templates.time_poll.title

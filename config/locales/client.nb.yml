@@ -251,7 +251,6 @@ nb:
     score: poengavstemning
     question: spørsmålsrunde
     event: arrangement
-    availability: tidsavstemning
   mention_notifications_count:
     nobody_will_be_notified: Ingen blir varslet
     one_person_will_be_notified: 1 person blir varslet
@@ -2414,7 +2413,6 @@ nb:
     majority_title: Flertall
     gradients_of_agreement_title: Grader av enighet
     event_title: Arrangement
-    availability_title: Tidsavstemning
   poll_option_form:
     thumb_up: Tommel opp
     thumb_down: Tommel ned
@@ -3439,7 +3437,6 @@ nb:
     attendance_hint: Oppmøte viser kun eksplisitte svar; manglende svar betyr ikke om en invitasjon er lest
     event: Arrangement
     event_description: Planlegg et arrangement og se hvem som kommer
-    availability_description: Finn det beste tidspunktet for et arrangement
     going: Kommer
     maybe: Kanskje
     not_going: Kommer ikke

@@ -213,7 +213,6 @@ hr:
     poll: anketa
     dot_vote: raspodjela bodova
     meeting: anketa o terminu
-    availability: anketa o terminu
     ranked_choice: rangirani izbor
     score: ocjenjivanje
     question: krug pitanja
@@ -2035,7 +2034,6 @@ hr:
     score_title: Ocjenjivanje
     dot_vote_title: Raspodjela bodova
     meeting_title: Anketa o terminu
-    availability_title: Anketa o terminu
     ranked_choice_title: Rangirani izbor
     gradients_of_agreement_title: Gradijenti slaganja
     majority_title: Većina
@@ -3491,7 +3489,6 @@ hr:
     attendance_hint: Dolazak prikazuje izričite odgovore; izostanak odgovora ne pokazuje je li pozivnica pročitana
     event: Događaj
     event_description: Zakažite događaj i potvrdite tko dolazi
-    availability_description: Pronađite najbolji termin za događaj
     going: Dolazim
     maybe: Možda
     not_going: Ne dolazim

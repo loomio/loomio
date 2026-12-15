@@ -213,7 +213,6 @@ fi:
     poll: kysely
     dot_vote: pisteäänestys
     meeting: aikakysely
-    availability: aikakysely
     ranked_choice: etusijajärjestys
     score: pisteytys
     question: kysymyskierros
@@ -2031,7 +2030,6 @@ fi:
     score_title: Pisteytys
     dot_vote_title: Pisteäänestys
     meeting_title: Aikakysely
-    availability_title: Aikakysely
     ranked_choice_title: Etusijajärjestys
     gradients_of_agreement_title: Sopimuksen gradientit
     majority_title: Enemmistö
@@ -3490,7 +3488,6 @@ fi:
     attendance_hint: Osallistuminen perustuu annettuihin vastauksiin; vastaamattomuus ei kerro, onko kutsu luettu
     event: Tapahtuma
     event_description: Ajasta tapahtuma ja vahvista osallistujat
-    availability_description: Etsi paras aika tapahtumalle
     going: Osallistuu
     maybe: Ehkä
     not_going: Ei osallistu

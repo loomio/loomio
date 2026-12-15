@@ -22,7 +22,7 @@ describe('current attendance after a calendar revision', () => {
   });
 
   it('leaves ordinary poll updates on the existing path', () => {
-    const poll = new PollModel({id: 12, pollType: 'availability', calendarSequence: 0});
+    const poll = new PollModel({id: 12, pollType: 'meeting', calendarSequence: 0});
     poll.update({calendarSequence: 1});
     expect(mocks.fetchById).not.toHaveBeenCalled();
   });

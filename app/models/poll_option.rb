@@ -76,14 +76,14 @@ class PollOption < ApplicationRecord
   # Only the time poll grid reads each voter's score from results. Other poll
   # types would send every voter's score for every option.
   def scores_by_voter_for_results
-    poll.poll_type == 'availability' ? scores_by_voter : {}
+    poll.poll_type == 'meeting' ? scores_by_voter : {}
   end
 
   def result_voter_ids
     return [] if poll.anonymous?
 
     # A zero score is an availability response in time polls.
-    include_zero_scores = poll.poll_type == 'availability'
+    include_zero_scores = poll.poll_type == 'meeting'
     voter_ids = scores_by_voter.filter_map { |voter_id, score| voter_id.to_i if include_zero_scores || score != 0 }
     return voter_ids if voter_ids.size < 2
 

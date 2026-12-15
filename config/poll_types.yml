@@ -271,7 +271,7 @@ event:
       color: '#D38FE1'
       default: true
 
-availability:
+meeting:
   ballot_rule: bounded
   material_icon: mdi-calendar-multiselect
   prevent_anonymous: true

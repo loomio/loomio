@@ -4,12 +4,11 @@ require_relative '../support/event_poll_helper'
 class EventPollTest < ActiveSupport::TestCase
   include EventPollHelper
 
-  test 'legacy meeting records and new availability polls have the same voting rules' do
-    poll = Poll.instantiate('poll_type' => 'meeting')
-    assert_equal 'availability', poll.poll_type
+  test 'time polls keep meeting poll_type and voting rules alongside event polls' do
+    poll = Poll.new(poll_type: 'meeting')
+    assert_equal 'meeting', poll.poll_type
     assert_equal 'time_poll', poll.vote_method
-    assert Poll.new(poll_type: 'availability').prevent_anonymous
-    assert_equal 'availability', PollTemplate.new(poll_type: 'meeting').poll_type
+    assert poll.prevent_anonymous
   end
 
   test 'event ballots have stable attendance meanings and cannot be anonymous or weighted' do

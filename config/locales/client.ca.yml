@@ -213,7 +213,6 @@ ca:
     poll: enquesta
     dot_vote: vot per punts
     meeting: enquesta d'horari
-    availability: enquesta d'horari
     ranked_choice: vot preferencial
     score: vot amb puntuació
     question: ronda de preguntes
@@ -2054,7 +2053,6 @@ ca:
     score_title: Enquesta per puntuació
     dot_vote_title: Vot per punts
     meeting_title: Enquesta d'horari
-    availability_title: Enquesta d'horari
     ranked_choice_title: vot preferencial
     gradients_of_agreement_title: Gradients d'acord
     majority_title: Majoria
@@ -3517,7 +3515,6 @@ ca:
     attendance_hint: L'assistència reflecteix les respostes explícites; la manca de resposta no indica si s'ha llegit la invitació
     event: Esdeveniment
     event_description: Programa un esdeveniment i confirma qui hi vindrà
-    availability_description: Troba el millor horari per a un esdeveniment
     going: Hi vaig
     maybe: Potser
     not_going: No hi vaig

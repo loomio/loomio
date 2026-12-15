@@ -1,5 +1,4 @@
 class Poll < ApplicationRecord
-  include AvailabilityPollType
   include EventPoll
   include HasCountChanges
   include LocksTopicsForCounts
@@ -130,7 +129,6 @@ class Poll < ApplicationRecord
   # who voted, so they cannot carry weights, and poll_types.yml marks the
   # voting methods that do not support weighted totals.
   def self.weighted_voting_available?(poll_type:, anonymous:)
-    poll_type = 'availability' if poll_type == 'meeting'
     !anonymous && !AppConfig.poll_types.dig(poll_type, 'prevent_weighted_voting')
   end
 
@@ -441,7 +439,7 @@ class Poll < ApplicationRecord
   end
 
   def results_include_uncast_row?
-    poll_type != "availability"
+    poll_type != "meeting"
   end
 
   def dates_as_options
@@ -522,7 +520,7 @@ class Poll < ApplicationRecord
       %w[chart name score average vote_count]
     when 'poll'
       %w[chart name score_percent vote_count voters]
-    when 'availability'
+    when 'meeting'
       %w[chart name score voters]
     else
       []
@@ -854,7 +852,7 @@ class Poll < ApplicationRecord
     @poll_option_names_before ||= persisted? ? poll_options.reject(&:new_record?).map(&:name) : []
     names    = Array(names)
     existing = Array(poll_options.pluck(:name))
-    names = names.sort if poll_type == 'availability'
+    names = names.sort if poll_type == 'meeting'
     names.each_with_index do |name, priority|
       option = poll_options.find_or_initialize_by(name: name)
       option.priority = priority
@@ -880,7 +878,7 @@ class Poll < ApplicationRecord
   end
 
   def prioritise_poll_options!
-    if self.poll_type == 'availability'
+    if self.poll_type == 'meeting'
       self.poll_options.sort {|a,b| a.name <=> b.name }.each_with_index {|o, i| o.priority = i }
     end
   end

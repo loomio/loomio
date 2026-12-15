@@ -263,7 +263,6 @@ en:
     poll: poll
     dot_vote: dot vote
     meeting: time poll
-    availability: time poll
     ranked_choice: ranked choice
     stv: STV election
     score: score poll
@@ -2431,7 +2430,6 @@ en:
     score_title: Score poll
     dot_vote_title: Dot vote
     meeting_title: Time poll
-    availability_title: Time poll
     ranked_choice_title: Ranked choice
     stv_title: STV Election
     majority_title: Majority
@@ -3461,7 +3459,6 @@ en:
     attendance_hint: Attendance reflects explicit responses; no response does not indicate whether an invitation was read
     event: Event
     event_description: Schedule an event and confirm who’s coming
-    availability_description: Find the best time for an event
     going: Going
     maybe: Maybe
     not_going: Not going

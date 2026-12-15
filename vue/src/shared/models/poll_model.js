@@ -30,8 +30,7 @@ export default class PollModel extends BaseModel {
 
   voteSuccessKey(actionName) {
     if (this.pollType === 'event') return 'calendar.attendance_recorded';
-    const type = this.pollType === 'availability' ? 'meeting' : this.pollType;
-    return `poll_${type}_vote_form.stance_${actionName}`;
+    return `poll_${this.pollType}_vote_form.stance_${actionName}`;
   }
 
   poll() { return this; }
@@ -436,7 +435,7 @@ export default class PollModel extends BaseModel {
   addOption(option) {
     if (this.pollOptionNames.includes(option) || !option) { return false; }
     this.pollOptionNames.push(option);
-    if (this.pollType === "availability") { this.pollOptionNames.sort(); }
+    if (this.pollType === "meeting") { this.pollOptionNames.sort(); }
     return option;
   }
 

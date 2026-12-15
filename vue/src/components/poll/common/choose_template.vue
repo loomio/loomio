@@ -51,7 +51,7 @@ const pollTypeFilter = computed(() => {
     case 'proposal':
       return {pollType: {$in: ['proposal', 'question']}};
     case 'poll':
-      return {pollType: {$in: ['score', 'poll', 'ranked_choice', 'dot_vote', 'availability', 'event', 'count', 'stv']}};
+      return {pollType: {$in: ['score', 'poll', 'ranked_choice', 'dot_vote', 'meeting', 'event', 'count', 'stv']}};
   }
 });
 

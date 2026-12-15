@@ -213,7 +213,6 @@ pl:
     poll: głosowanie
     dot_vote: podział punktów
     meeting: wybór terminu
-    availability: wybór terminu
     ranked_choice: wybór rankingowy
     score: ocena
     question: runda pytań
@@ -2054,7 +2053,6 @@ pl:
     score_title: Ocena
     dot_vote_title: Podział punktów
     meeting_title: Wybór terminu
-    availability_title: Wybór terminu
     ranked_choice_title: Wybór rankingowy
     gradients_of_agreement_title: Gradienty zgodności
     majority_title: Większość
@@ -3517,7 +3515,6 @@ pl:
     attendance_hint: Obecność odzwierciedla wyraźne odpowiedzi; brak odpowiedzi nie oznacza, że zaproszenie zostało przeczytane
     event: Wydarzenie
     event_description: Zaplanuj wydarzenie i potwierdź, kto przyjdzie
-    availability_description: Znajdź najlepszy termin wydarzenia
     going: Będę
     maybe: Może
     not_going: Nie będę

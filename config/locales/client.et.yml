@@ -251,7 +251,6 @@ et:
     score: hindamishääletus
     question: küsimuste voor
     event: sündmus
-    availability: ajahääletus
   mention_notifications_count:
     nobody_will_be_notified: Kedagi ei teavitata
     one_person_will_be_notified: Teavitatakse 1 inimest
@@ -2414,7 +2413,6 @@ et:
     majority_title: Enamus
     gradients_of_agreement_title: Nõustumise astmed
     event_title: Sündmus
-    availability_title: Ajahääletus
   poll_option_form:
     thumb_up: Pöial püsti
     thumb_down: Pöial alla
@@ -3439,7 +3437,6 @@ et:
     attendance_hint: Osalemine kajastab selgeid vastuseid; vastuse puudumine ei näita, kas kutset on loetud
     event: Sündmus
     event_description: Kavanda sündmus ja kinnita, kes tulevad
-    availability_description: Leia sündmuseks parim aeg
     going: Osalen
     maybe: Võib-olla
     not_going: Ei osale

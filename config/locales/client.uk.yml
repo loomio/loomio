@@ -213,7 +213,6 @@ uk:
     poll: опитування
     dot_vote: розподіл балів
     meeting: опитування щодо часу
-    availability: опитування щодо часу
     ranked_choice: ранговий вибір
     score: оціночне опитування
     question: раунд питань
@@ -2057,7 +2056,6 @@ uk:
     score_title: Оціночне опитування
     dot_vote_title: Розподіл балів
     meeting_title: Опитування щодо часу
-    availability_title: Опитування щодо часу
     ranked_choice_title: Ранговий вибір
     gradients_of_agreement_title: Градієнти згоди
     majority_title: Більшість
@@ -3520,7 +3518,6 @@ uk:
     attendance_hint: Участь відображає лише надані відповіді; відсутність відповіді не означає, чи було прочитано запрошення
     event: Подія
     event_description: Заплануйте подію та підтвердьте, хто прийде
-    availability_description: Знайдіть найкращий час для події
     going: Піду
     maybe: Можливо
     not_going: Не піду

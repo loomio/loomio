@@ -213,7 +213,6 @@ nl_NL:
     poll: peiling
     dot_vote: puntenverdeling
     meeting: tijd peiling
-    availability: tijd peiling
     ranked_choice: gerangschikte keuze
     score: scorepeiling
     question: vragen ronde
@@ -2054,7 +2053,6 @@ nl_NL:
     score_title: Peiling scoren
     dot_vote_title: Puntenverdeling
     meeting_title: Tijdpeiling
-    availability_title: Tijdpeiling
     ranked_choice_title: Keuzes rangschikken
     gradients_of_agreement_title: Gradiënten van overeenkomst
     majority_title: Meerderheid
@@ -3517,7 +3515,6 @@ nl_NL:
     attendance_hint: Aanwezigheid toont alleen expliciete reacties; geen reactie zegt niet of een uitnodiging is gelezen
     event: Evenement
     event_description: Plan een evenement en kijk wie er komt
-    availability_description: Vind het beste tijdstip voor een evenement
     going: Gaat
     maybe: Misschien
     not_going: Gaat niet

@@ -212,7 +212,6 @@ ja:
     poll: アンケート
     dot_vote: ドット投票
     meeting: 時間投票
-    availability: 時間投票
     ranked_choice: ランク投票
     score: スコア投票
     question: 質問ラウンド
@@ -2030,7 +2029,6 @@ ja:
     score_title: スコア投票
     dot_vote_title: ドット投票
     meeting_title: 日程調整
-    availability_title: 日程調整
     ranked_choice_title: ランク投票
     gradients_of_agreement_title: 一致の勾配
     majority_title: 過半数
@@ -3489,7 +3487,6 @@ ja:
     attendance_hint: 出欠には明示的な回答のみが反映されます。未回答は招待が既読かどうかを示すものではありません
     event: イベント
     event_description: イベントを予定し、参加者を確認します
-    availability_description: イベントに最適な日時を見つけます
     going: 参加
     maybe: 未定
     not_going: 不参加

@@ -251,7 +251,6 @@ ko:
     score: 점수 투표
     question: 질문 라운드
     event: 일정
-    availability: 일정 투표
   mention_notifications_count:
     nobody_will_be_notified: 아무에게도 알림을 보내지 않습니다
     one_person_will_be_notified: 1명에게 알림을 보냅니다
@@ -2235,7 +2234,6 @@ ko:
     majority_title: 다수결
     gradients_of_agreement_title: 동의 수준
     event_title: 일정
-    availability_title: 일정 투표
   poll_common:
     write_your_response: 응답을 작성하세요
     rank_at_least_one_candidate: 후보 하나 이상에 순위를 매기세요
@@ -3444,7 +3442,6 @@ ko:
     attendance_hint: 참석 여부에는 직접 응답한 내용만 반영되며, 무응답은 초대를 읽었는지 여부를 나타내지 않습니다
     event: 일정
     event_description: 일정을 잡고 참석자를 확인합니다
-    availability_description: 일정에 가장 적합한 시간을 찾습니다
     going: 참석
     maybe: 미정
     not_going: 불참

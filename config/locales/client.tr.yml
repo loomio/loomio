@@ -213,7 +213,6 @@ tr:
     poll: anket
     dot_vote: nokta oylaması
     meeting: zaman anketi
-    availability: zaman anketi
     ranked_choice: sıralı tercih
     score: puanlama anketi
     question: soru turu
@@ -2031,7 +2030,6 @@ tr:
     score_title: Puan anketi
     dot_vote_title: Nokta oylaması
     meeting_title: Zaman anketi
-    availability_title: Zaman anketi
     ranked_choice_title: Sıralı tercih
     gradients_of_agreement_title: Anlaşmanın gradyanları
     majority_title: Çoğunluk
@@ -3487,7 +3485,6 @@ tr:
     attendance_hint: Katılım yalnızca verilen yanıtları gösterir; yanıt olmaması davetin okunup okunmadığını göstermez
     event: Etkinlik
     event_description: Etkinlik planlayın ve kimlerin katılacağını onaylayın
-    availability_description: Etkinlik için en uygun zamanı bulun
     going: Katılıyor
     maybe: Belki
     not_going: Katılmıyor

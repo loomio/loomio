@@ -213,7 +213,6 @@ el:
     poll: ψηφοφορία
     dot_vote: ψηφοφορία με πόντους
     meeting: δημοσκόπηση ώρας
-    availability: δημοσκόπηση ώρας
     ranked_choice: κατάταξης επιλογής
     score: δημοσκόπηση βαθμολογίας
     question: γύρος ερωτήσεων
@@ -2031,7 +2030,6 @@ el:
     score_title: Δημοσκόπηση βαθμολογίας
     dot_vote_title: Ψηφοφορία με πόντους
     meeting_title: Δημοσκόπηση ώρας
-    availability_title: Δημοσκόπηση ώρας
     ranked_choice_title: Κατάταξη επιλογή
     gradients_of_agreement_title: Διαβαθμίσεις συμφωνίας
     majority_title: Πλειοψηφία
@@ -3490,7 +3488,6 @@ el:
     attendance_hint: Η συμμετοχή αντικατοπτρίζει ρητές απαντήσεις· η έλλειψη απάντησης δεν δείχνει αν διαβάστηκε η πρόσκληση
     event: Εκδήλωση
     event_description: Προγραμματίστε μια εκδήλωση και επιβεβαιώστε ποιοι θα έρθουν
-    availability_description: Βρείτε την καλύτερη ώρα για μια εκδήλωση
     going: Θα πάω
     maybe: Ίσως
     not_going: Δεν θα πάω

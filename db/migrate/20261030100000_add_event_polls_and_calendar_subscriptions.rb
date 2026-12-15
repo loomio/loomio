@@ -1,6 +1,5 @@
 class AddEventPollsAndCalendarSubscriptions < ActiveRecord::Migration[8.1]
-  # Nullable schedule columns need no backfill. Existing availability polls
-  # retain their stored type and are normalized when read by the application.
+  # Nullable schedule columns need no backfill.
   def change
     add_column :polls, :event_starts_at, :datetime
     add_column :polls, :event_ends_at, :datetime

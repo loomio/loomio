@@ -213,7 +213,6 @@ sl:
     poll: anketa
     dot_vote: glasovanje s pikami
     meeting: časovna anketa
-    availability: časovna anketa
     ranked_choice: prednostno razvrščanje
     score: ocenjevalna anketa
     question: krog vprašanj
@@ -2031,7 +2030,6 @@ sl:
     score_title: Ocenjevalna anketa
     dot_vote_title: Glasovanje s pikami
     meeting_title: Časovna anketa
-    availability_title: Časovna anketa
     ranked_choice_title: Prednostno razvrščanje
     gradients_of_agreement_title: Gradienti soglasja
     majority_title: Večina
@@ -3490,7 +3488,6 @@ sl:
     attendance_hint: Udeležba prikazuje izrecne odgovore; odsotnost odgovora ne pomeni, ali je bilo povabilo prebrano
     event: Dogodek
     event_description: Načrtujte dogodek in potrdite, kdo pride
-    availability_description: Poiščite najboljši termin za dogodek
     going: Pridem
     maybe: Morda
     not_going: Ne pridem

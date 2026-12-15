@@ -8,7 +8,7 @@ export default {
     'poll-dot_vote-vote-form': defineAsyncComponent(() => import('@/components/poll/dot_vote/vote_form.vue')),
     'poll-score-vote-form': defineAsyncComponent(() => import('@/components/poll/score/vote_form.vue')),
     'poll-ranked_choice-vote-form': defineAsyncComponent(() => import('@/components/poll/ranked_choice/vote_form.vue')),
-    'poll-availability-vote-form': defineAsyncComponent(() => import('@/components/poll/meeting/vote_form.vue')),
+    'poll-meeting-vote-form': defineAsyncComponent(() => import('@/components/poll/meeting/vote_form.vue')),
     'poll-stv-vote-form': defineAsyncComponent(() => import('@/components/poll/stv/vote_form.vue'))
   },
 

@@ -137,7 +137,7 @@ class EventMailerTest < ActionMailer::TestCase
 
   test 'time poll outcomes record the time without sending an untracked calendar invitation' do
     poll = PollService.create(actor: users(:admin), params: {
-      title: 'Find a meeting time', poll_type: 'availability', topic_id: @poll.topic_id,
+      title: 'Find a meeting time', poll_type: 'meeting', topic_id: @poll.topic_id,
       poll_option_names: [@poll.event_starts_at.iso8601], closing_at: 1.day.from_now, notify_on_open: false
     })
     PollService.close(poll: poll, actor: users(:admin))

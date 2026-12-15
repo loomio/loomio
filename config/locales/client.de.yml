@@ -219,7 +219,6 @@ de:
     poll: Abstimmung
     dot_vote: Punktabstimmung
     meeting: Terminfindung
-    availability: Terminfindung
     ranked_choice: Prioritäten setzen
     score: Bewertung
     question: Fragerunde
@@ -2062,7 +2061,6 @@ de:
     score_title: Bewertung
     dot_vote_title: Punktabstimmung
     meeting_title: Terminfindung
-    availability_title: Terminfindung
     ranked_choice_title: Prioritätensetzung
     gradients_of_agreement_title: Übereinstimmungsgradienten
     majority_title: Mehrheitlich
@@ -3525,7 +3523,6 @@ de:
     attendance_hint: Die Teilnahme zeigt ausdrückliche Rückmeldungen; keine Antwort sagt nicht aus, ob eine Einladung gelesen wurde
     event: Termin
     event_description: Plane einen Termin und kläre, wer kommt
-    availability_description: Finde die beste Zeit für einen Termin
     going: Zusage
     maybe: Vielleicht
     not_going: Absage

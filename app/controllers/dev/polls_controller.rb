@@ -10,7 +10,7 @@ class Dev::PollsController < Dev::ScenariosController
     start = 3.days.from_now.change(hour: 12, usec: 0)
     if params[:source].present?
       poll = PollService.create(actor: admin, params: {
-        title: 'Find a gathering time', poll_type: 'availability', group_id: group.id,
+        title: 'Find a gathering time', poll_type: 'meeting', group_id: group.id,
         poll_template_key: 'meeting', poll_option_names: [start.iso8601, (start + 1.day).iso8601],
         closing_at: 1.day.from_now, notify_on_open: false
       })
@@ -377,7 +377,7 @@ class Dev::PollsController < Dev::ScenariosController
     options = poll.poll_options.order(:priority).to_a
     random = Random.new(poll.id * 10_000 + index)
     case poll.poll_type
-    when 'availability'
+    when 'meeting'
       options.each_with_index.map do |option, i|
         {poll_option_id: option.id, score: random.rand < [0.8, 0.55, 0.3][i] ? 2 : random.rand(0..1)}
       end

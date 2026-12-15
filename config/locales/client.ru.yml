@@ -213,7 +213,6 @@ ru:
     poll: голосование
     dot_vote: распределение баллов
     meeting: опрос времени
-    availability: опрос времени
     ranked_choice: ранжированный выбор
     score: оценка
     question: раунд вопросов
@@ -2031,7 +2030,6 @@ ru:
     score_title: Оценка опроса
     dot_vote_title: Распределение баллов
     meeting_title: Опрос времени
-    availability_title: Опрос времени
     ranked_choice_title: Порядок ранжированния
     gradients_of_agreement_title: Градиенты согласия
     majority_title: Большинство
@@ -3490,7 +3488,6 @@ ru:
     attendance_hint: Участие отражает только явные ответы; отсутствие ответа не означает, что приглашение не прочитано
     event: Событие
     event_description: Запланируйте событие и уточните, кто придёт
-    availability_description: Найдите лучшее время для события
     going: Пойду
     maybe: Возможно
     not_going: Не пойду

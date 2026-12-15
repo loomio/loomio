@@ -213,7 +213,6 @@ ro:
     poll: sondaj
     dot_vote: vot cu puncte
     meeting: sondaj pe perioadă
-    availability: sondaj pe perioadă
     ranked_choice: prioritizarea variantelor
     score: sondaj cu scor
     question: runda de intrebari
@@ -2031,7 +2030,6 @@ ro:
     score_title: Sondaj cu scor
     dot_vote_title: Vot cu puncte
     meeting_title: Sondaj de timp
-    availability_title: Sondaj de timp
     ranked_choice_title: Vot preferențial
     gradients_of_agreement_title: Gradiente de acord
     majority_title: Majoritate
@@ -3490,7 +3488,6 @@ ro:
     attendance_hint: Participarea reflectă răspunsurile explicite; lipsa unui răspuns nu indică dacă o invitație a fost citită
     event: Eveniment
     event_description: Programează un eveniment și confirmă cine vine
-    availability_description: Găsește cel mai bun moment pentru un eveniment
     going: Particip
     maybe: Poate
     not_going: Nu particip
