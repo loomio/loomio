@@ -438,11 +438,10 @@ export default class PollModel extends BaseModel {
 
   isTopicable() {
     const topic = this.topic();
-    return topic && topic.topicableType === 'Poll' && topic.topicableId === this.id;
+    return Boolean(topic && topic.topicableType === 'Poll' && topic.topicableId === this.id);
   }
 
   maxDepth() {
-    const topic = this.topic();
-    return topic ? topic.maxDepth : 3;
+    return this.topic().maxDepth;
   }
 };

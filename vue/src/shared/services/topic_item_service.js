@@ -23,15 +23,13 @@ export default new class TopicItemService {
         icon: 'mdi-call-split',
         kinds: ['new_discussion', 'poll_created', 'new_comment'],
         perform() {
-          const topic = topic_item.topic();
-          if (topic) { topic.selectedTopicItemIds.push(topic_item.id); }
+          topic_item.topic().selectedTopicItemIds.push(topic_item.id);
         },
         canPerform() {
           const topic = topic_item.topic();
-          return topic &&
-          !topic_item.model().discardedAt &&
-          !topic.lockedAt &&
-          TopicAbility.canMoveComments(topic);
+          return !topic_item.model().discardedAt &&
+                 !topic.lockedAt &&
+                 TopicAbility.canMoveComments(topic);
         }
       },
 

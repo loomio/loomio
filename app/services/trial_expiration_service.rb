@@ -30,12 +30,8 @@ module TrialExpirationService
     audit = audit_empty_groups(plan: plan, before: before, limit: limit)
     return { discarded_roots: 0 } if audit[:root_ids].empty?
 
-    # Recheck the candidate trees while writes to their eligibility data are locked.
-    PurgeService.with_write_lock(%i[groups subscriptions topics]) do
-      trees = eligible_trees(plan: plan, before: before, only_unused: true, root_ids: audit[:root_ids])
-      Group.kept.where(id: trees.values.flatten).update_all(discarded_at: Time.current, discarded_by: nil)
-      { discarded_roots: trees.size }
-    end || { discarded_roots: 0 }
+    Group.kept.where(id: audit[:group_ids]).update_all(discarded_at: Time.current, discarded_by: nil)
+    { discarded_roots: audit[:root_ids].size }
   end
 
   def self.discard_unused_trials_and_warn_expired_trials(retention:, now: Time.current)

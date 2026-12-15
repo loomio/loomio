@@ -20,18 +20,21 @@ export default {
   },
 
   computed: {
+    group() {
+      return this.topic_item.topic().group();
+    },
     isDelegate() {
       const actor = this.topic_item.actor();
-      const group = this.itemable.group();
+      const group = this.group;
       return actor && group && actor.delegates && actor.delegates[group.id]
     },
-    datetime() { return this.dateTime || this.itemable.castAt || this.itemable.createdAt; },
+    datetime() { return this.dateTime || this.itemable?.castAt || this.itemable?.createdAt || this.topic_item.createdAt; },
     headline() {
       const actor = this.topic_item.actor();
       return this.$t(eventHeadline(this.topic_item, true ), { // useNesting
-        author:   actor.nameWithTitle(this.itemable.group()),
+        author:   actor.nameWithTitle(this.group),
         username: actor.username,
-        key:      this.topic_item.model().key,
+        key:      this.itemable?.key,
         title:    eventTitle(this.topic_item),
         polltype: this.topic_item.isPollTopicItem() ? this.$t(eventPollType(this.topic_item)).toLowerCase() : null
       });

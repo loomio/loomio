@@ -111,7 +111,7 @@ export default new class StanceService {
           TranslationAbility.canTranslate(stance);
         },
         perform() {
-          return stance.translate(Session.user().locale);
+          return Records.translations.addTo(stance, Session.user().locale);
         }
       },
 

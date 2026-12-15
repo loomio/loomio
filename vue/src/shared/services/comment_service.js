@@ -59,10 +59,8 @@ export default new class CommentService {
           });
         },
         canPerform() {
-          const topic = comment.topic();
           return !comment.discardedAt &&
-                 topic &&
-                 topic.membersInclude(Session.user());
+                 comment.topic().membersInclude(Session.user());
         }
       },
 
@@ -72,8 +70,7 @@ export default new class CommentService {
         dock: 3,
         canPerform() { return !comment.discardedAt && CommentAbility.canReply(comment); },
         perform() {
-          const topic = comment.topic();
-          if (topic_item.depth === (topic ? topic.maxDepth : 3)) {
+          if (topic_item.depth === comment.topic().maxDepth) {
             return EventBus.$emit('toggle-reply', comment, topic_item.parentId);
           } else {
             return EventBus.$emit('toggle-reply', comment, topic_item.id);
@@ -119,9 +116,8 @@ export default new class CommentService {
         icon: 'mdi-history',
         dock: 3,
         canPerform() {
-          const topic = comment.topic();
           return comment.edited() && (!comment.discardedAt ||
-                               (topic && topic.adminsInclude(Session.user())));
+                               comment.topic().adminsInclude(Session.user()));
         },
         perform() {
           return openModal({

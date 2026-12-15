@@ -317,7 +317,7 @@ export default new class TopicService {
         icon: 'mdi-cog-outline',
         collection: 'actions',
         canPerform() {
-          return topic && topic.adminsInclude(Session.user());
+          return topic.adminsInclude(Session.user());
         },
         perform() {
           return openModal({

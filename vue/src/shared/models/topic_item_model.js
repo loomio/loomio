@@ -16,6 +16,7 @@ export default class TopicItemModel extends BaseModel {
     this.belongsTo('parent', { from: 'topicItems' });
     this.belongsTo('replyParent', { from: 'topicItems' });
     this.belongsTo('actor', { from: 'users' });
+    this.belongsTo('topic');
   }
 
   defaultValues() {
@@ -53,9 +54,7 @@ export default class TopicItemModel extends BaseModel {
 
   actorName() {
     if (this.actor()) {
-      const topic = this.topic();
-      const group = topic ? topic.group() : null;
-      return this.actor().nameWithTitle(group);
+      return this.actor().nameWithTitle(this.topic().group());
     } else {
       return I18n.global.t('common.anonymous');
     }
@@ -73,19 +72,12 @@ export default class TopicItemModel extends BaseModel {
     return ['Poll', 'Outcome', 'Stance'].includes(this.itemableType);
   }
 
-  topic() {
-    if (this.topicId) { return Records.topics.find(this.topicId); }
-  }
-
   isUnread() {
-    const topic = this.topic();
-    if (topic) { return !topic.hasRead(this.sequenceId); }
-    return false;
+    return !this.topic().hasRead(this.sequenceId);
   }
 
   markAsRead() {
-    const topic = this.topic();
-    if (topic) { return topic.markAsRead(this.sequenceId); }
+    return this.topic().markAsRead(this.sequenceId);
   }
 
   pin(title) {
@@ -118,7 +110,7 @@ export default class TopicItemModel extends BaseModel {
 
   isSelectedForMove() {
     const topic = this.topic();
-    return topic && topic.selectedTopicItemIds && (topic.selectedTopicItemIds.includes(this.id) || this.parentIsSelectedForMove());
+    return topic.selectedTopicItemIds && (topic.selectedTopicItemIds.includes(this.id) || this.parentIsSelectedForMove());
   }
 
   parentIsSelectedForMove() {

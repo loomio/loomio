@@ -108,12 +108,7 @@ export default class LmoUrlService {
   static topic_item(e, params, options) {
     if (params == null) { params = {}; }
     if (options == null) { options = {}; }
-    const topic = e.topic();
-    const topicable = topic ? topic.topicable() : (e.discussion ? e.discussion() : null);
-    if (topicable) {
-      return this.route({model: topicable, params, options}) + `/${e.sequenceId}`;
-    }
-    return '';
+    return this.route({model: e.topic().topicable(), params, options}) + `/${e.sequenceId}`;
   }
 
   static buildModelRoute(path, key, name, params, options) {
