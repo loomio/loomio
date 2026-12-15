@@ -1,20 +1,22 @@
 ---
 title: Paramètres du groupe
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
 source_file: docs/help/en/user_manual/groups/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
 sections:
-  introduction: e22d1f7356e9be93
+  introduction: 854447276875c05f
   group-profile: 673d2b31980f069a
   group-privacy: c6031b3bd445f30e
-  group-permissions: 3ddfc79177b464e5
+  group-permissions: ca7f81325f1ddf4d
+  group-features: df796bbd2c5af0fe
 generated:
-  introduction: e95d1f0d2bf6602b
+  introduction: a7109414b830ea96
   group-profile: 2eaa81e2b171684d
   group-privacy: da46cb5336a18db3
-  group-permissions: a202003bd3cc7a2f
+  group-permissions: 3556866ce006ef5c
+  group-features: 30049b63a7c769b3
 title_source: ba4062f844a984f5
 title_generated: 1e687cf13fc53296
 ---
@@ -23,13 +25,11 @@ title_generated: 1e687cf13fc53296
 
 # Paramètres du groupe
 
-Les paramètres du groupe déterminent la manière dont votre groupe est présenté, qui peut le trouver et le rejoindre, et ce que les membres sont autorisés à faire. Seuls les administrateurs du groupe peuvent modifier ces paramètres.
+Les paramètres du groupe déterminent la manière dont votre groupe est présenté, qui peut le trouver et le rejoindre, ce que les membres sont autorisés à faire et quelles fonctionnalités optionnelles sont activées. Seuls les administrateurs du groupe peuvent modifier ces paramètres.
 
-Sur la page du groupe, ouvrez **Paramètres** et sélectionnez **Modifier les paramètres du groupe**.
+Sur la page du groupe, ouvrez l’onglet **Paramètres** pour choisir une page de paramètres.
 
-![Modifier les paramètres du groupe depuis la page du groupe](group_settings.png)
-
-Le formulaire des paramètres est divisé en trois parties :
+![Menu des paramètres du groupe sur la page du groupe](group_settings.png)
 
 <!-- translation-section: group-profile -->
 
@@ -47,4 +47,17 @@ Les paramètres de [confidentialité du groupe](/en/user_manual/groups/settings/
 
 ## Permissions du groupe
 
-Les [permissions du groupe](/en/user_manual/groups/settings/permissions) déterminent les actions que les membres, les non-membres et les administrateurs peuvent effectuer.
+Les [permissions du groupe](/en/user_manual/groups/settings/permissions) déterminent les actions que les membres, les non-membres et les administrateurs du groupe peuvent effectuer.
+
+<!-- translation-section: group-features -->
+
+## Fonctionnalités du groupe
+
+Ouvrez **Fonctionnalités** pour activer ou désactiver les onglets optionnels de votre groupe :
+
+- **Calendrier** (désactivé par défaut) : active le [calendrier du groupe](/en/user_manual/groups/calendar), les abonnements aux flux de calendrier et les flux de calendrier externes, et inclut le calendrier du groupe sur le tableau de bord des membres.
+- **Tâches** (activé par défaut) : affiche ou masque l’onglet [Tâches](/en/user_manual/discussions/tasks) du groupe. Si aucun des groupes d’un membre n’a activé Tâches ou Calendrier, cet onglet est également masqué sur son tableau de bord.
+
+![Paramètres des fonctionnalités du groupe](group_features.png)
+
+Les administrateurs du groupe peuvent également gérer le **Classement par tags**, les **Intégrations de chat** et **Exporter les données de votre groupe** directement depuis leurs pages respectives sous **Paramètres**.

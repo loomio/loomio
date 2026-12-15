@@ -533,7 +533,9 @@ Rails.application.routes.draw do
   get 'g/:key/members/requests'            => 'application#index', as: :group_members_requests
   get 'g/:key/members/weights'             => 'application#index', as: :group_member_weights
   get 'g/:key/memberships'                 => 'application#index', as: :group_memberships
+  get 'g/:key/calendar'                    => 'application#index', as: :group_calendar
   get 'g/:key/settings'                    => 'application#index', as: :group_settings
+  get 'g/:key/settings/:settings_section'  => 'application#index', constraints: { settings_section: /profile|privacy|permissions|features|tags|integrations|export/ }
   get 'g/:key/previous_polls'              => 'application#index', as: :group_previous_polls
   get 'g/:key/memberships/:username'       => 'application#index', as: :group_memberships_username
   get 'g/:key/tags(/:tag_name)'            => 'application#index', as: :group_tags
@@ -614,5 +616,6 @@ Rails.application.routes.draw do
   mount LoomioSubs::Engine, at: "/" if Object.const_defined?('LoomioSubs')
 
   get ":id", to: 'groups#show', as: :group_handle
-  get ":id/:section", to: 'groups#show', constraints: { section: /polls|members|files|tasks|bookmarks|settings/ }
+  get ":id/:section", to: 'groups#show', constraints: { section: /polls|members|files|calendar|tasks|bookmarks|settings/ }
+  get ":id/settings/:settings_section", to: 'groups#show', constraints: { settings_section: /profile|privacy|permissions|features|tags|integrations|export/ }
 end

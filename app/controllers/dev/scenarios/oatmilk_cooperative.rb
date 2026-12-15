@@ -6,6 +6,264 @@ module Dev::Scenarios::OatmilkCooperative
     redirect_to group_path(group)
   end
 
+  def setup_manual_oatmilk_calendar
+    group, coordinator, discussion = create_manual_oatmilk_cooperative
+    group.update!(calendar_enabled: true)
+
+    samira = User.find_by!(email: 'samira@oatmilk.example')
+    alex = User.find_by!(email: 'alex@oatmilk.example')
+    priya = create_manual_oatmilk_member(name: 'Priya Nair', email: 'priya@oatmilk.example')
+    tom = create_manual_oatmilk_member(name: 'Tom Walker', email: 'tom@oatmilk.example')
+    lena = create_manual_oatmilk_member(name: 'Lena Fischer', email: 'lena@oatmilk.example')
+    taylor = create_manual_oatmilk_member(name: 'Taylor Reed', email: 'taylor@oatmilk.example')
+    morgan = create_manual_oatmilk_member(name: 'Morgan Price', email: 'morgan@oatmilk.example')
+    extra_members = [priya, tom, lena, taylor, morgan]
+    extra_members.each { |member| group.add_member!(member) }
+    all_invitees = [samira, alex, *extra_members]
+
+    subgroup = Group.new(
+      name: 'Bottle Trial Board',
+      description: 'Oversee the returnable bottle trial and report back to the cooperative.',
+      parent: group,
+      group_privacy: 'closed',
+      calendar_enabled: true,
+      creator: coordinator
+    )
+    GroupService.create(group: subgroup, actor: coordinator)
+    [samira, alex, priya].each { |member| subgroup.add_member!(member) }
+
+    zone = ActiveSupport::TimeZone['UTC']
+    base = Date.current
+    assembly_start = zone.local((base + 2.days).year, (base + 2.days).month, (base + 2.days).day, 10, 0)
+    assembly_poll = create_manual_oatmilk_event(
+      group: group,
+      actor: coordinator,
+      invitees: all_invitees,
+      title: 'Monthly cooperative assembly',
+      location: 'Roastery meeting room & https://meet.example.com/oatmilk-assembly',
+      starts_at: assembly_start,
+      ends_at: assembly_start + 2.hours,
+      details: <<~HTML
+        <p>Join our monthly assembly to review the six-week returnable bottle trial, confirm winter cafe delivery routes, and agree on Q1 equipment maintenance.</p>
+        <p><mark>Please confirm your attendance so we can set up chairs and tea in the roastery room.</mark> Remote participants can join via the meeting link above.</p>
+        <table><thead><tr><th>Agenda item</th><th>Owner</th></tr></thead><tbody><tr><td>Bottle trial launch plan</td><td>Samira Patel</td></tr><tr><td>Cafe partner onboarding</td><td>Alex Morgan</td></tr><tr><td>Quarterly budget check</td><td>Tom Walker</td></tr></tbody></table>
+      HTML
+    )
+
+    going = assembly_poll.poll_options.find_by!(icon: 'agree')
+    maybe = assembly_poll.poll_options.find_by!(icon: 'abstain')
+    not_attending = assembly_poll.poll_options.find_by!(icon: 'disagree')
+
+    [
+      [samira, going, 'I will bring the printed cafe bottle return checklist.'],
+      [alex, going, 'Confirming attendance from the roastery room.'],
+      [priya, going, nil],
+      [lena, going, nil],
+      [tom, maybe, 'Joining online if the bank reconciliation finishes on time.'],
+      [taylor, not_attending, 'Out on the Northside cafe delivery run.']
+    ].each do |voter, option, reason|
+      stance = assembly_poll.stances.latest.find_by!(participant: voter)
+      StanceService.update(
+        stance: stance,
+        actor: voter,
+        params: {
+          none_of_the_above: false,
+          reason: reason,
+          stance_choices_attributes: [{ poll_option_id: option.id, score: 1 }]
+        }.compact
+      )
+    end
+    assembly_poll.update_counts!
+
+    training_day = base + 5.days
+    create_manual_oatmilk_event(
+      group: group,
+      actor: samira,
+      invitees: [coordinator, alex, lena, taylor],
+      title: 'Cafe bottle return training',
+      location: 'Eastside Roasters training room',
+      starts_at: zone.local(training_day.year, training_day.month, training_day.day, 14, 0),
+      ends_at: zone.local(training_day.year, training_day.month, training_day.day, 15, 30),
+      details: '<p>Hands-on walkthrough of bottle deposit tracking, crate labelling, and weekly wash-line handoffs for participating cafes.</p>'
+    )
+
+    open_house_day = base + 1.month + 4.days
+    create_manual_oatmilk_event(
+      group: group,
+      actor: alex,
+      invitees: all_invitees,
+      title: 'Cafe partner tasting & open house',
+      location: 'Oatmilk Cooperative tasting bar',
+      starts_at: zone.local(open_house_day.year, open_house_day.month, open_house_day.day, 16, 0),
+      ends_at: zone.local(open_house_day.year, open_house_day.month, open_house_day.day, 18, 0),
+      details: '<p>Seasonal barista blend tasting for local cafe partners, with a short tour of the new bottle washing station.</p>'
+    )
+
+    agm_day = base + 2.months + 10.days
+    create_manual_oatmilk_event(
+      group: group,
+      actor: coordinator,
+      invitees: all_invitees,
+      title: 'Annual general meeting',
+      location: 'Community Hall, 42 Mill St',
+      starts_at: zone.local(agm_day.year, agm_day.month, agm_day.day, 0, 0),
+      ends_at: zone.local((agm_day + 1.day).year, (agm_day + 1.day).month, (agm_day + 1.day).day, 0, 0),
+      all_day: true,
+      details: '<p>Annual cooperative review, board elections, and member surplus distribution vote.</p>'
+    )
+
+    supplier_day = base + 4.days
+    create_manual_oatmilk_event(
+      group: subgroup,
+      actor: coordinator,
+      invitees: [samira, alex, priya],
+      title: 'Bottle washer supplier demo',
+      location: 'Warehouse bay 2',
+      starts_at: zone.local(supplier_day.year, supplier_day.month, supplier_day.day, 11, 0),
+      ends_at: zone.local(supplier_day.year, supplier_day.month, supplier_day.day, 12, 30),
+      details: '<p>Live throughput and sanitisation test with the compact rotary bottle washer.</p>'
+    )
+
+    contract_poll = PollService.create(
+      params: {
+        group_id: group.id,
+        title: 'Approve organic oat supplier contract',
+        details: '<p>Renew our 12-month supply agreement with Valley Organic Oats at the agreed cooperative rate.</p>',
+        details_format: 'html',
+        poll_type: 'proposal',
+        poll_option_names: %w[agree abstain disagree],
+        closing_at: 3.days.from_now
+      },
+      actor: coordinator
+    )
+    PollService.close(poll: contract_poll, actor: coordinator)
+    OutcomeService.create(
+      outcome: Outcome.new(
+        poll: contract_poll,
+        statement: 'Renewed the Valley Organic Oats contract for 12 months. Review delivery lead times and price indexing next week.',
+        review_on: base + 9.days
+      ),
+      actor: coordinator
+    )
+
+    market_one = base + 6.days
+    market_two = base + 13.days
+    expo_day = base + 1.month + 12.days
+    year_start = base.beginning_of_year
+    group.group_external_calendars.create!(
+      name: "Local farmers' markets",
+      url: 'https://calendar.example.org/farmers-markets.ics',
+      color: 'teal',
+      creator: coordinator,
+      last_synced_at: 12.minutes.ago,
+      cached_events: [
+        {
+          'uid' => 'spring-market-1',
+          'name' => 'Harbour farmers market',
+          'start' => zone.local(year_start.year, 2, 14, 8, 0).iso8601,
+          'end' => zone.local(year_start.year, 2, 14, 13, 0).iso8601,
+          'timed' => true,
+          'location' => 'Harbourside Pavilion'
+        },
+        {
+          'uid' => 'autumn-market-1',
+          'name' => 'Autumn harvest market',
+          'start' => zone.local(year_start.year, 4, 18, 8, 0).iso8601,
+          'end' => zone.local(year_start.year, 4, 18, 13, 0).iso8601,
+          'timed' => true,
+          'location' => 'Harbourside Pavilion'
+        },
+        {
+          'uid' => 'winter-coop-fair',
+          'name' => 'Winter co-op tasting fair',
+          'start' => Date.new(year_start.year, 7, 11).iso8601,
+          'end' => Date.new(year_start.year, 7, 12).iso8601,
+          'timed' => false,
+          'location' => 'Civic Exhibition Centre'
+        },
+        {
+          'uid' => 'spring-growers-1',
+          'name' => 'Spring growers market',
+          'start' => zone.local(year_start.year, 10, 10, 8, 0).iso8601,
+          'end' => zone.local(year_start.year, 10, 10, 13, 0).iso8601,
+          'timed' => true,
+          'location' => 'Harbourside Pavilion'
+        },
+        {
+          'uid' => 'harbour-market-1',
+          'name' => 'Harbour farmers market',
+          'start' => zone.local(market_one.year, market_one.month, market_one.day, 8, 0).iso8601,
+          'end' => zone.local(market_one.year, market_one.month, market_one.day, 13, 0).iso8601,
+          'timed' => true,
+          'location' => 'Harbourside Pavilion',
+          'description' => 'Weekly local producers market — Oatmilk Cooperative stall B4.',
+          'external_url' => 'https://example.org/harbour-market'
+        },
+        {
+          'uid' => 'harbour-market-2',
+          'name' => 'Harbour farmers market',
+          'start' => zone.local(market_two.year, market_two.month, market_two.day, 8, 0).iso8601,
+          'end' => zone.local(market_two.year, market_two.month, market_two.day, 13, 0).iso8601,
+          'timed' => true,
+          'location' => 'Harbourside Pavilion',
+          'description' => 'Weekly local producers market — Oatmilk Cooperative stall B4.'
+        },
+        {
+          'uid' => 'coop-expo',
+          'name' => 'Regional food co-op expo',
+          'start' => expo_day.iso8601,
+          'end' => (expo_day + 1.day).iso8601,
+          'timed' => false,
+          'location' => 'Civic Exhibition Centre',
+          'description' => 'Annual showcase of regional food cooperatives and sustainable packaging.'
+        }
+      ]
+    )
+
+    sign_in coordinator
+    case params[:view]
+    when 'event'
+      redirect_to poll_path(assembly_poll)
+    when 'dashboard'
+      redirect_to '/dashboard/calendar'
+    when 'features'
+      redirect_to "/#{group.handle}/settings/features"
+    else
+      redirect_to "/#{group.handle}/calendar"
+    end
+  end
+
+  def create_manual_oatmilk_event(actor:, invitees:, title:, location:, starts_at:, ends_at:, details:, group: nil, topic: nil, all_day: false)
+    options = [
+      { name: 'Going', icon: 'agree' },
+      { name: 'Maybe', icon: 'abstain' },
+      { name: 'Not attending', icon: 'disagree' }
+    ]
+    params = {
+      title: title,
+      details: details,
+      details_format: 'html',
+      poll_type: 'event',
+      time_zone: 'UTC',
+      event_starts_at: starts_at,
+      event_ends_at: ends_at,
+      event_all_day: all_day,
+      event_location: location,
+      closing_at: starts_at,
+      poll_options_attributes: options
+    }
+    params[:topic_id] = topic.id if topic
+    params[:group_id] = group.id if group && !topic
+
+    poll = PollService.create(params: params, actor: actor)
+    PollService.invite(
+      poll: poll,
+      params: { recipient_user_ids: invitees.map(&:id), notify_recipients: false },
+      actor: actor
+    )
+    poll
+  end
+
   def setup_manual_oatmilk_discussion
     _group, coordinator, discussion = create_manual_oatmilk_cooperative
 

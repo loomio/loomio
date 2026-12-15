@@ -15,12 +15,11 @@ async function openGroupMenu(page) {
   await expect(page.locator('.group-settings-panel')).toBeVisible();
 }
 
-// Opens the group settings form, on a tab other than the profile when given.
-async function openGroupSettings(page, tab) {
+// Opens the requested group settings page.
+async function openGroupSettings(page, section = 'profile') {
   await openGroupMenu(page);
-  await page.locator('.group-settings-panel .action-dock__button--edit_group').click();
+  await page.locator(`.group-settings-panel .action-dock__button--settings_${section}`).click();
   await expect(page.locator('.group-form')).toBeVisible();
-  if (tab) { await page.locator(`.group-form__${tab}-tab`).click(); }
 }
 
 test('group_overview', async ({ page, manual: screenshot }) => {
@@ -34,12 +33,18 @@ test('group_overview', async ({ page, manual: screenshot }) => {
 
 test('group_settings_menu', async ({ page, manual: screenshot }) => {
   await openGroupMenu(page);
-  await expect(page.locator('.group-settings-panel .action-dock__button--edit_group')).toBeVisible();
-  await screenshot.captureElement('groups/settings/group_settings', '.group-page', {
-    width: 1280,
-    height: 1600,
-    spotlight: menuSpotlight('.group-settings-panel .action-dock__button--edit_group')
-  });
+  await expect(page.locator('.group-settings-panel .action-dock__button--settings_profile')).toBeVisible();
+  await page.locator('.v-app-bar').evaluate(bar => { bar.style.visibility = 'hidden'; });
+  await screenshot.captureRegion(
+    'groups/settings/group_settings',
+    ['.group-page__name', '.group-cards', '.group-settings-panel'],
+    {
+      width: 1280,
+      height: 1500,
+      padding: 16,
+      spotlight: menuSpotlight('.group-settings-panel .v-card')
+    }
+  );
 });
 
 test('group_settings_profile', async ({ page, manual: screenshot }) => {

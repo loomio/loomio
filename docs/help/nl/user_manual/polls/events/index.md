@@ -1,35 +1,37 @@
 ---
 sections:
-  introduction: 43d0aea3444fd9e6
-  schedule: 729210a11f15daba
-  attendance: 54ec2140d03ab884
-  changes: 4771e5325db8e5f9
+  introduction: 5fa6e31316cc8770
+  schedule: bd69f316d2f0152c
+  attendance: 9eb0de5f3b42648c
+  changes: 12720ea0a416ae43
 generated:
-  introduction: b9c19824f13a9f37
-  schedule: bc3573427771a7f0
-  attendance: 2bac92d5f7425241
-  changes: f070c2d9a4d3fde1
+  introduction: e53df81bb36dc3ce
+  schedule: 62ddf87a75253b63
+  attendance: 403e466a90d76cbd
+  changes: 885a17b7b558cf02
 title: Evenementen
 title_source: 8d14f6e72de8f18a
 title_generated: 4e42236c956f9b5d
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-15'
 ---
 
 <!-- translation-section: introduction -->
 
 # Evenementen
 
-Gebruik een **Evenement** om een evenement te plannen en te bevestigen wie er komt. Mensen reageren met **Gaat**, **Misschien** of **Niet aanwezig**, in Loomio of via een compatibele e-mail- of agendaclient.
+Gebruik een **Evenement** om een evenement te plannen en te bevestigen wie er komt. Evenementen bieden uitgebreide agenda-integratie: genodigden ontvangen standaard agendauitnodigingen (`.ics`) en kunnen rechtstreeks vanuit hun agenda-app aanvaarden, als voorlopig markeren of weigeren — of in Loomio reageren met **Gaat**, **Misschien** of **Niet aanwezig**.
 
-Kies **Evenement** bij het starten van een peiling, of kies **Evenement aanmaken** bij een [conclusie van een tijdpeiling](/en/user_manual/polls/meeting_polls#share-an-outcome). Een tijdpeiling vindt het beste tijdstip; een Evenement vraagt mensen om hun aanwezigheid op het gekozen tijdstip te bevestigen.
+Kies **Evenement** bij het starten van een peiling, kies **Evenement aanmaken** vanuit de [groeps- of dashboardagenda](/en/user_manual/groups/calendar), of kies **Evenement aanmaken** bij een [conclusie van een tijdpeiling](/en/user_manual/polls/meeting_polls#share-an-outcome). Een tijdpeiling vindt het beste tijdstip; een Evenement vraagt mensen om hun aanwezigheid op het gekozen tijdstip te bevestigen.
 
 <!-- translation-section: schedule -->
 
 ## Een evenement plannen
+
+![Een evenement plannen](event_form.png)
 
 Geef het Evenement een titel, begin- en eindtijd, en een locatie of vergaderlink. Kies de tijdzone van het evenement, of selecteer **Hele dag** voor een evenement dat een of meer hele dagen duurt. Stel een reactiedeadline in; standaard sluit de aanwezigheidsregistratie wanneer het evenement begint.
 
@@ -37,22 +39,32 @@ Evenementen gebruiken dezelfde rechten als andere peilingen. Mensen die peilinge
 
 <!-- translation-section: attendance -->
 
-## Aanwezigheid bevestigen
+## Aanwezigheid bevestigen en reageren via agenda
 
-Nodig mensen uit met de kiezersinstellingen van het Evenement. Agendauitnodigingen vragen om een expliciete reactie. Accepteren registreert **Gaat**, een voorlopige reactie registreert **Misschien**, en weigeren registreert **Niet aanwezig**.
+![Aanwezigheid bevestigen bij een Evenement-peiling](event_attendance.png)
+
+Nodig mensen uit met de kiezersinstellingen van het Evenement. Elke genodigde ontvangt een standaard agendauitnodiging die werkt met Google Calendar, Apple Calendar (iCloud), Outlook en Microsoft 365, Fastmail, Proton Mail, Yahoo, Zoho en andere agenda-apps die e-mailreacties ondersteunen (iMIP).
+
+Wanneer iemand in zijn of haar agenda-app reageert, registreert Loomio automatisch de stem:
+
+- **Aanvaarden** registreert **Gaat**.
+- **Voorlopig / Misschien** registreert **Misschien**.
+- **Weigeren** registreert **Niet aanwezig**.
+
+Mensen kunnen ook rechtstreeks in Loomio reageren of hun reactie wijzigen met de opties **Gaat**, **Misschien** en **Niet aanwezig**. Als een agenda-app geen e-mailreacties verstuurt, gebruik dan de link in de uitnodiging om in Loomio te reageren.
 
 **Geen reactie** betekent dat Loomio geen aanwezigheidsreactie van die persoon heeft. Het geeft niet aan of diegene de uitnodiging heeft ontvangen of gelezen. Informatie over e-mailbezorging staat los van aanwezigheid.
 
-Aanwezigheid wordt weergegeven als drie groepen: **Gaat**, **Misschien** en **Niet aanwezig**. Elke groep toont een aantal en een verzameling avatars van deelnemers, waarbij namen zichtbaar worden wanneer je over een avatar beweegt of deze focust. Op grotere schermen staan de groepen naast elkaar en op mobiel onder elkaar. Kies **Meer tonen** om extra avatars te laden voor grotere groepen. **Geen reactie** wordt apart onder de verzamelingen weergegeven.
-
-Mensen kunnen ook rechtstreeks in Loomio reageren. Als een agendareactie niet in Loomio verschijnt, gebruik dan de link in de uitnodiging om de aanwezigheid daar te registreren.
+Aanwezigheid wordt weergegeven als drie groepen — **Gaat**, **Misschien** en **Niet aanwezig** — die elk een aantal en avatars van deelnemers tonen, met namen wanneer je eroverheen beweegt of ze focust. Kies **Meer tonen** om extra avatars te laden voor grotere groepen. **Geen reactie** wordt apart daaronder weergegeven.
 
 <!-- translation-section: changes -->
 
 ## Een evenement wijzigen of annuleren
 
-Als je de planning bewerkt, worden bijgewerkte agendauitnodigingen gestuurd naar mensen die er eerder een hebben ontvangen. Een wijziging van de begin- of eindtijd vraagt om nieuwe aanwezigheidsbevestigingen.
+Als je de titel, locatie, details of planning van het evenement bewerkt, worden bijgewerkte agendauitnodigingen gestuurd naar iedereen die er eerder een heeft ontvangen, waardoor de afspraak in hun agenda-app wordt bijgewerkt. Een wijziging van de begin- of eindtijd vraagt om nieuwe aanwezigheidsbevestigingen.
 
-Kies **Evenement annuleren** om het evenement te annuleren en agenda-annuleringen te versturen. Door de aanwezigheidsregistratie vroegtijdig te sluiten stoppen de reacties, terwijl het evenement gepland blijft.
+Kies **Evenement annuleren** om het evenement te annuleren en agenda-annuleringen te versturen, zodat het evenement als geannuleerd wordt gemarkeerd in de agenda's van genodigden. Door de aanwezigheidsregistratie vroegtijdig te sluiten stoppen de reacties, terwijl het evenement gepland blijft.
 
-Evenementen verschijnen ook op de [groepsagenda](/en/user_manual/groups/calendar). Door zich op die agenda te abonneren kunnen mensen aankomend werk volgen; ze moeten nog steeds op elk Evenement reageren om hun aanwezigheid te bevestigen.
+Als je je e-mailadres in Loomio wijzigt, worden je persoonlijke adressen voor agendauitnodigingen automatisch vernieuwd, zodat reacties blijven overeenkomen met je huidige e-mailadres.
+
+Evenementen verschijnen ook op de [groeps- en dashboardagenda's](/en/user_manual/groups/calendar). Door zich op een groepsagenda te abonneren kunnen mensen aankomend werk volgen; ze reageren nog steeds op elk Evenement (in Loomio of via de agendauitnodiging) om hun aanwezigheid te bevestigen.

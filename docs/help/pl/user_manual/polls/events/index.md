@@ -1,35 +1,37 @@
 ---
 sections:
-  introduction: 43d0aea3444fd9e6
-  schedule: 729210a11f15daba
-  attendance: 54ec2140d03ab884
-  changes: 4771e5325db8e5f9
+  introduction: 5fa6e31316cc8770
+  schedule: bd69f316d2f0152c
+  attendance: 9eb0de5f3b42648c
+  changes: 12720ea0a416ae43
 generated:
-  introduction: 2b1b65899b258f33
-  schedule: c5174357d9ca4046
-  attendance: 18e89f970de1ef89
-  changes: fa42b8b0e64bceb6
+  introduction: 2f997826d3c6a579
+  schedule: 50585d24a6d6795d
+  attendance: b1685970b56eab0f
+  changes: ae0f8a2e4a95d81d
 title: Wydarzenia
 title_source: 8d14f6e72de8f18a
 title_generated: 9487c532741b1880
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-15'
 ---
 
 <!-- translation-section: introduction -->
 
 # Wydarzenia
 
-Użyj **Wydarzenia**, aby zaplanować wydarzenie i potwierdzić, kto przyjdzie. Osoby odpowiadają **Będę**, **Może** lub **Nieobecni** – w Loomio albo w zgodnym kliencie poczty lub kalendarza.
+Użyj **Wydarzenia**, aby zaplanować wydarzenie i potwierdzić, kto przyjdzie. Wydarzenia obejmują pełną integrację z kalendarzem: zaproszone osoby otrzymują standardowe zaproszenia kalendarzowe (`.ics`) i mogą je zaakceptować, oznaczyć jako wstępne lub odrzucić bezpośrednio w swojej aplikacji kalendarza – albo odpowiedzieć w Loomio, wybierając **Będę**, **Może** lub **Nieobecni**.
 
-Wybierz **Wydarzenie** podczas rozpoczynania ankiety albo wybierz **Utwórz wydarzenie** w [konkluzji wyboru terminu](/en/user_manual/polls/meeting_polls#share-an-outcome). Wybór terminu pozwala znaleźć najlepszą porę, a Wydarzenie służy do potwierdzenia obecności w wybranym terminie.
+Wybierz **Wydarzenie** podczas rozpoczynania ankiety, wybierz **Utwórz wydarzenie** w [kalendarzu grupy lub panelu](/en/user_manual/groups/calendar) albo wybierz **Utwórz wydarzenie** w [konkluzji wyboru terminu](/en/user_manual/polls/meeting_polls#share-an-outcome). Wybór terminu pozwala znaleźć najlepszą porę, a Wydarzenie służy do potwierdzenia obecności w wybranym terminie.
 
 <!-- translation-section: schedule -->
 
 ## Zaplanuj wydarzenie
+
+![Zaplanuj wydarzenie](event_form.png)
 
 Nadaj Wydarzeniu tytuł, podaj czas rozpoczęcia i zakończenia oraz lokalizację lub link do spotkania. Wybierz strefę czasową wydarzenia albo zaznacz **Cały dzień**, jeśli wydarzenie trwa jeden lub więcej pełnych dni. Ustaw termin udzielania odpowiedzi – domyślnie potwierdzanie obecności zamyka się wraz z rozpoczęciem wydarzenia.
 
@@ -37,22 +39,32 @@ Wydarzenia korzystają z tych samych uprawnień co inne ankiety. Osoby, które m
 
 <!-- translation-section: attendance -->
 
-## Potwierdź obecność
+## Potwierdź obecność i odpowiedzi z kalendarza
 
-Zaproś osoby za pomocą ustawień głosujących w Wydarzeniu. Zaproszenia kalendarzowe wymagają wyraźnej odpowiedzi. Zaakceptowanie zapisuje odpowiedź **Będę**, wstępna akceptacja zapisuje **Może**, a odrzucenie zapisuje **Nieobecni**.
+![Potwierdź obecność w ankiecie Wydarzenie](event_attendance.png)
+
+Zaproś osoby za pomocą ustawień głosujących w Wydarzeniu. Każda zaproszona osoba otrzymuje standardowe zaproszenie kalendarzowe, które działa z Kalendarzem Google, Kalendarzem Apple (iCloud), programami Outlook i Microsoft 365, Fastmail, Proton Mail, Yahoo, Zoho oraz innymi aplikacjami kalendarza obsługującymi odpowiedzi e-mail (iMIP).
+
+Gdy ktoś odpowie w swojej aplikacji kalendarza, Loomio automatycznie zapisuje jego głos:
+
+- **Zaakceptować** zapisuje **Będę**.
+- **Wstępnie / Może** zapisuje **Może**.
+- **Odmowa** zapisuje **Nieobecni**.
+
+Można też odpowiedzieć lub zmienić swoją odpowiedź bezpośrednio w Loomio, korzystając z opcji **Będę**, **Może** i **Nieobecni**. Jeśli aplikacja kalendarza nie wysyła odpowiedzi e-mail, użyj linku w zaproszeniu, aby odpowiedzieć w Loomio.
 
 **Brak odpowiedzi** oznacza, że Loomio nie ma odpowiedzi dotyczącej obecności od danej osoby. Nie wskazuje to, czy zaproszenie zostało dostarczone ani przeczytane. Informacje o dostarczeniu wiadomości e-mail są niezależne od potwierdzenia obecności.
 
-Obecność wyświetla się w trzech grupach: **Będę**, **Może** i **Nieobecni**. Każda z nich pokazuje liczbę oraz zbiór awatarów uczestników, a po najechaniu kursorem lub ustawieniu fokusu na awatarze wyświetlają się imiona i nazwiska. Na większych ekranach grupy są wyświetlane obok siebie, a na urządzeniach mobilnych jedna pod drugą. Wybierz **Pokaż więcej**, aby wczytać dodatkowe awatary w większych grupach. **Brak odpowiedzi** wyświetla się osobno pod zbiorami awatarów.
-
-Można też odpowiedzieć bezpośrednio w Loomio. Jeśli odpowiedź z kalendarza nie pojawi się w Loomio, użyj linku w zaproszeniu, aby zapisać tam swoją obecność.
+Obecność wyświetla się w trzech grupach – **Będę**, **Może** i **Nieobecni** – z których każda pokazuje liczbę oraz awatary uczestników, a po najechaniu kursorem lub ustawieniu fokusu wyświetlają się imiona i nazwiska. Wybierz **Pokaż więcej**, aby wczytać dodatkowe awatary w większych grupach. **Brak odpowiedzi** wyświetla się osobno poniżej.
 
 <!-- translation-section: changes -->
 
 ## Zmień lub odwołaj wydarzenie
 
-Edycja harmonogramu wysyła zaktualizowane zaproszenia kalendarzowe do osób, które wcześniej je otrzymały. Zmiana czasu rozpoczęcia lub zakończenia wymaga ponownego potwierdzenia obecności.
+Edycja tytułu, lokalizacji, szczegółów lub harmonogramu wydarzenia wysyła zaktualizowane zaproszenia kalendarzowe do wszystkich osób, które wcześniej je otrzymały, aktualizując wpis w ich aplikacji kalendarza. Zmiana czasu rozpoczęcia lub zakończenia wymaga ponownego potwierdzenia obecności.
 
-Wybierz **Odwołaj wydarzenie**, aby odwołać wydarzenie i wysłać powiadomienia o odwołaniu w kalendarzu. Wcześniejsze zamknięcie potwierdzania obecności kończy przyjmowanie odpowiedzi, ale wydarzenie pozostaje zaplanowane.
+Wybierz **Odwołaj wydarzenie**, aby odwołać wydarzenie i wysłać powiadomienia o odwołaniu w kalendarzu, dzięki czemu wydarzenie zostanie oznaczone jako odwołane w kalendarzach zaproszonych osób. Wcześniejsze zamknięcie potwierdzania obecności kończy przyjmowanie odpowiedzi, ale wydarzenie pozostaje zaplanowane.
 
-Wydarzenia pojawiają się również w [kalendarzu grupy](/en/user_manual/groups/calendar). Subskrypcja tego kalendarza pozwala śledzić nadchodzące działania, ale nadal trzeba odpowiedzieć na każde Wydarzenie, aby potwierdzić obecność.
+Jeśli zmienisz swój adres e-mail w Loomio, Twoje osobiste adresy zaproszeń kalendarzowych zostaną automatycznie odświeżone, aby odpowiedzi nadal pasowały do Twojego aktualnego adresu e-mail.
+
+Wydarzenia pojawiają się również w [kalendarzach grupy i panelu](/en/user_manual/groups/calendar). Subskrypcja kalendarza grupy pozwala śledzić nadchodzące działania; nadal jednak trzeba odpowiedzieć na każde Wydarzenie (w Loomio lub przez zaproszenie kalendarzowe), aby potwierdzić obecność.

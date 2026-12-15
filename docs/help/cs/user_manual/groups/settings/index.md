@@ -1,35 +1,35 @@
 ---
 sections:
-  introduction: e22d1f7356e9be93
+  introduction: 854447276875c05f
   group-profile: 673d2b31980f069a
   group-privacy: c6031b3bd445f30e
-  group-permissions: 3ddfc79177b464e5
+  group-permissions: ca7f81325f1ddf4d
+  group-features: df796bbd2c5af0fe
 generated:
-  introduction: 2b0c30ed25572c82
+  introduction: 26132c4d7ef162db
   group-profile: 0250d71ec73659e6
   group-privacy: 24c2fe495bff5670
-  group-permissions: 3e25a53963f1ad3a
+  group-permissions: 2c3e6c2f2fc3c522
+  group-features: 5d37c5adf77966bc
 title: Nastavení skupiny
 title_source: ba4062f844a984f5
 title_generated: bdc66630ea6b48c0
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
 source_file: docs/help/en/user_manual/groups/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
 ---
 
 <!-- translation-section: introduction -->
 
 # Nastavení skupiny
 
-Nastavení skupiny určuje, jak se tvá skupina zobrazuje, kdo ji může najít a připojit se k ní a co mohou členové dělat. Tato nastavení mohou upravovat pouze správci skupiny.
+Nastavení skupiny určuje, jak se tvá skupina zobrazuje, kdo ji může najít a připojit se k ní, co mohou členové dělat a které volitelné funkce jsou zapnuté. Tato nastavení mohou upravovat pouze správci skupiny.
 
-Na stránce skupiny otevři **Nastavení** a vyber **Upravit nastavení skupiny**.
+Na stránce skupiny otevři kartu **Nastavení** a vyber stránku nastavení.
 
-![Úprava nastavení skupiny ze stránky skupiny](group_settings.png)
-
-Formulář nastavení je rozdělen do tří oblastí:
+![Nabídka nastavení skupiny na stránce skupiny](group_settings.png)
 
 <!-- translation-section: group-profile -->
 
@@ -47,4 +47,17 @@ Formulář nastavení je rozdělen do tří oblastí:
 
 ## Oprávnění ve skupině
 
-[Oprávnění ve skupině](/en/user_manual/groups/settings/permissions) určují, jaké akce mohou provádět členové, lidé mimo skupinu a správci.
+[Oprávnění ve skupině](/en/user_manual/groups/settings/permissions) určují, jaké akce mohou provádět členové, lidé mimo skupinu a správci skupiny.
+
+<!-- translation-section: group-features -->
+
+## Funkce skupiny
+
+Otevři **Funkce** a zapni nebo vypni volitelné karty pro svou skupinu:
+
+- **Kalendář** (ve výchozím nastavení vypnuto): Zapne [kalendář skupiny](/en/user_manual/groups/calendar), odběry kalendářových kanálů a externí kalendářové kanály a přidá kalendář skupiny do přehledu členů.
+- **Úkoly** (ve výchozím nastavení zapnuto): Zobrazí nebo skryje kartu [Úkoly](/en/user_manual/discussions/tasks) ve skupině. Pokud žádná ze skupin daného člena nemá zapnuté Úkoly nebo Kalendář, je tato karta skrytá také v jeho přehledu.
+
+![Nastavení funkcí skupiny](group_features.png)
+
+Správci skupiny mohou také spravovat **Štítky kategorií**, **Propojení s chatem** a **Exportovat data skupiny** přímo na jejich vlastních stránkách v sekci **Nastavení**.
