@@ -31,10 +31,6 @@ const { loadCalendarSummary, getUpcomingCount } = useCalendarSummary();
 if (isSignedIn.value && Records.bookmarks?.fetch) { loadBookmarks(); }
 if (isSignedIn.value && Records.polls?.fetch) { loadPendingPolls(); }
 if (isSignedIn.value && Records.tasks?.remote?.fetch) { loadTasks(); }
-const isMember = computed(() => (
-  isSignedIn.value && Boolean(group) &&
-  typeof group.membersInclude === 'function' && group.membersInclude(Session.user())
-));
 
 watch(() => [group?.id, group?.calendarEnabled, isMember.value], ([id, calEnabled, member]) => {
   if (isSignedIn.value && id) { loadFilesSummary(id); }
