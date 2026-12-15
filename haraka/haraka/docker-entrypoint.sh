@@ -16,9 +16,12 @@ set -e
 #   rm -rf /var/cache/apk/*
 # fi
 
-# Specify actual hostname.
+# Specify actual hostname and accepted recipient domains.
 echo "$REPLY_HOSTNAME" > /haraka/config/me
-echo "$REPLY_HOSTNAME" > /haraka/config/host_list
+printf '%s\n' "${REPLY_HOSTNAMES:-$REPLY_HOSTNAME}" "$REPLY_HOSTNAME" \
+  | tr ',' '\n' \
+  | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' \
+  | awk 'NF && !seen[tolower($0)]++' > /haraka/config/host_list
 
 # Configure STARTTLS after ACME has made both files readable. Deployments keep
 # accepting mail while a certificate is initially being provisioned.

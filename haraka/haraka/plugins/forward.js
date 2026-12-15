@@ -11,6 +11,13 @@ exports.register = function () {
   this.register_hook('queue', 'queue_forward', -10);
 };
 
+function replyHostnames() {
+  const raw = [process.env.REPLY_HOSTNAMES, process.env.REPLY_HOSTNAME]
+    .filter(Boolean)
+    .join(',');
+  return [...new Set(raw.split(',').map((h) => h.trim().toLowerCase()).filter(Boolean))];
+}
+
 exports.load_forwarding_config = function () {
   const rules = this.config.get('forwarding.json', 'json', () => this.load_forwarding_config());
   if (!rules || Array.isArray(rules) || typeof rules !== 'object') {
@@ -18,16 +25,21 @@ exports.load_forwarding_config = function () {
   }
   const forwardRules = new Map();
   const hostname = process.env.REPLY_HOSTNAME.toLowerCase();
+  const hostnames = new Set(replyHostnames());
   for (const [source, destination] of Object.entries(rules)) {
-    const sourceAddress = source.includes('@') ? source : `${source}@${hostname}`;
+    const sourceAddresses = source.includes('@')
+      ? [source]
+      : [...hostnames].map((host) => `${source}@${host}`);
     const destinationAddress = destination === '${SUPPORT_EMAIL}' ? process.env.SUPPORT_EMAIL : destination;
-    const from = new Address(sourceAddress);
     const to = new Address(destinationAddress);
-    if (from.address.toLowerCase() !== sourceAddress.toLowerCase() || from.host.toLowerCase() !== hostname ||
-        !to.host || to.host.toLowerCase() === hostname || to.address !== destinationAddress) {
-      throw new Error('Forwarding rules must map exact local addresses to external addresses');
+    for (const sourceAddress of sourceAddresses) {
+      const from = new Address(sourceAddress);
+      if (from.address.toLowerCase() !== sourceAddress.toLowerCase() || !hostnames.has(from.host.toLowerCase()) ||
+          !to.host || hostnames.has(to.host.toLowerCase()) || to.address !== destinationAddress) {
+        throw new Error('Forwarding rules must map exact local addresses to external addresses');
+      }
+      forwardRules.set(from.address.toLowerCase(), to.address);
     }
-    forwardRules.set(from.address.toLowerCase(), to.address);
   }
   let forwardSender;
   if (forwardRules.size) {
@@ -36,13 +48,14 @@ exports.load_forwarding_config = function () {
       throw new Error('LOOMIO_MAIL_FORWARD_SENDER must be a monitored forwarding alias');
     }
   }
+  this.reply_hostnames = hostnames;
   this.forward_rules = forwardRules;
   this.forward_sender = forwardSender;
   this.preserve_envelope = process.env.LOOMIO_MAIL_FORWARD_PRESERVE_ENVELOPE === 'true';
 };
 
 exports.route_recipient = function (next, connection, [recipient]) {
-  if (recipient.host?.toLowerCase() !== process.env.REPLY_HOSTNAME.toLowerCase()) return next();
+  if (!this.reply_hostnames.has(recipient.host?.toLowerCase())) return next();
 
   const transaction = connection.transaction;
   const route = this.forward_rules.has(recipient.address.toLowerCase()) ? 'forward' : 'rails';

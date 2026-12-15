@@ -10,7 +10,7 @@ global.OK = 906;
 global.DENYSOFT = 903;
 
 afterEach(() => {
-  for (const key of ['REPLY_HOSTNAME', 'SUPPORT_EMAIL', 'LOOMIO_MAIL_FORWARD_SENDER',
+  for (const key of ['REPLY_HOSTNAME', 'REPLY_HOSTNAMES', 'SUPPORT_EMAIL', 'LOOMIO_MAIL_FORWARD_SENDER',
     'LOOMIO_MAIL_FORWARD_PRESERVE_ENVELOPE',
     'LOOMIO_MAIL_FORWARD_ARC_KEY_PATH', 'LOOMIO_MAIL_FORWARD_ARC_SELECTOR']) delete process.env[key];
 });
@@ -150,4 +150,25 @@ test('the deployment default routes postmaster to SUPPORT_EMAIL without another 
   forward.register.call(plugin);
   assert.equal(plugin.forward_rules.get('postmaster@loomio.example'), 'support@example.net');
   assert.equal(plugin.forward_sender.address, 'postmaster@loomio.example');
+});
+
+test('local aliases apply across all comma-separated REPLY_HOSTNAMES and route application replies to rails', () => {
+  process.env.REPLY_HOSTNAME = 'loomio.example';
+  process.env.REPLY_HOSTNAMES = 'loomio.example, loomio.eu';
+  const plugin = pluginFor({postmaster: 'postmaster@example.net', contact: 'support@example.net'});
+
+  assert.equal(plugin.forward_rules.get('contact@loomio.example'), 'support@example.net');
+  assert.equal(plugin.forward_rules.get('contact@loomio.eu'), 'support@example.net');
+
+  const staffTx = {notes: {}};
+  let staffResult;
+  forward.route_recipient.call(plugin, (code) => { staffResult = code; }, {transaction: staffTx}, [new Address('contact@loomio.eu')]);
+  assert.equal(staffResult, OK);
+  assert.equal(staffTx.notes.loomio_mail_route, 'forward');
+
+  const replyTx = {notes: {}};
+  let replyResult;
+  forward.route_recipient.call(plugin, (code) => { replyResult = code; }, {transaction: replyTx}, [new Address('reply+abc@loomio.eu')]);
+  assert.equal(replyResult, undefined);
+  assert.equal(replyTx.notes.loomio_mail_route, 'rails');
 });
