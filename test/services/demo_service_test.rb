@@ -231,7 +231,7 @@ class DemoServiceTest < ActiveSupport::TestCase
     assert_equal 50, agm_poll.quorum_pct
 
     boards = DemoService.take_demo(actor, template_key: "boards")
-    assert_equal "Harbour Community Trust Board", boards.name
+    assert_equal "Community Ethical Lending Trust", boards.name
     assert boards.admins.exists?(actor.id)
     boards_stv = boards.polls.find_by!(poll_type: "stv")
     assert_equal 50, boards_stv.quorum_pct

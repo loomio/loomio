@@ -1,8 +1,8 @@
-name: Harbour Community Trust Board
+name: Community Ethical Lending Trust
 description: |
-  Welcome to the **Harbour Community Trust Board** example group—a 9-trustee nonprofit board using Loomio to run calmer monthly board meetings, handle between-meeting motions without broken email reply-all chains, and run our Annual General Meeting & Board Elections in one place.
+  Welcome to the **Community Ethical Lending Trust** example group—a charity board of 9 volunteer trustees and a part-time administrator providing **interest-free micro-loans ($500–$3,000)** to local families facing urgent car repairs, medical costs, or high-interest debt.
 
-  Explore how routine approvals, AGM motions, and ranked-choice trustee elections happen asynchronously with a complete, auditable governance record.
+  Because trustees have busy day jobs across the city, Loomio lets us approve urgent loan applications within 48 hours between meetings, prepare calmer monthly board meetings, and run our Annual General Meeting & Board Election in one auditable record.
 group_privacy: closed
 membership_granted_upon: invitation
 cover_photo: config/demo_groups/assets/boards-cover.jpg
@@ -12,215 +12,208 @@ facilitator: claire
 tags:
   - Start here
   - AGM & Elections
+  - Loan Applications
   - Board meetings
-  - Motions
   - Governance
-  - Grants
 
 people:
   - key: claire
     name: Claire Bennett
-    username: claire_harbour
-    email: claire@harbourtrust.example
+    username: claire_celt
+    email: claire@ethicallending.example
     title: Board Chair
     avatar: vue/tests/playwright/assets/avatars/alex-morgan.png
   - key: hemi
     name: Hemi Patel
-    username: hemi_harbour
-    email: hemi@harbourtrust.example
+    username: hemi_celt
+    email: hemi@ethicallending.example
     title: Treasurer
     avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
   - key: nadia
     name: Nadia Okafor
-    username: nadia_harbour
-    email: nadia@harbourtrust.example
-    title: Grants Committee Chair
+    username: nadia_celt
+    email: nadia@ethicallending.example
+    title: Lending Panel Chair
     avatar: vue/tests/playwright/assets/avatars/samira-patel.png
   - key: tomas
     name: Tomas Novak
-    username: tomas_harbour
-    email: tomas@harbourtrust.example
+    username: tomas_celt
+    email: tomas@ethicallending.example
     title: Trustee · Governance
     avatar: config/demo_groups/assets/avatar-02.jpg
   - key: amara
     name: Amara Mensah
-    username: amara_harbour
-    email: amara@harbourtrust.example
-    title: Trustee · Partnerships
+    username: amara_celt
+    email: amara@ethicallending.example
+    title: Trustee · Budgeting Services Liaison
     avatar: config/demo_groups/assets/avatar-11.jpg
   - key: liam
     name: Liam O'Connor
-    username: liam_harbour
-    email: liam@harbourtrust.example
+    username: liam_celt
+    email: liam@ethicallending.example
     title: Trustee · Audit & Risk
     avatar: config/demo_groups/assets/avatar-09.jpg
   - key: mei
     name: Mei-Ling Zhou
-    username: mei_harbour
-    email: mei@harbourtrust.example
-    title: Trustee · Youth Programs
+    username: mei_celt
+    email: mei@ethicallending.example
+    title: Trustee · Community Partnerships
     avatar: config/demo_groups/assets/avatar-12.jpg
   - key: soren
     name: Soren Lindqvist
-    username: soren_harbour
-    email: soren@harbourtrust.example
+    username: soren_celt
+    email: soren@ethicallending.example
     title: Trustee · Operations
     avatar: config/demo_groups/assets/avatar-10.jpg
   - key: fatima
     name: Fatima Al-Mansoor
-    username: fatima_harbour
-    email: fatima@harbourtrust.example
-    title: Executive Director (Non-voting)
+    username: fatima_celt
+    email: fatima@ethicallending.example
+    title: Trust Administrator (Non-voting)
     avatar: config/demo_groups/assets/avatar-13.jpg
 
 discussions:
   - key: start_here
     actor: claire
     title: "Start here: Explore this Boards & Committees example group"
+    pinned: true
     tags: [Start here]
     description: |
-      Welcome to **Harbour Community Trust Board**, an example nonprofit board and committee group.
+      Welcome to **Community Ethical Lending Trust**, an example nonprofit board providing interest-free micro-loans to local families who would otherwise face payday lenders.
 
       ### What to explore in this group
-      - **2026 Annual General Meeting (AGM) & Trustee Election:** A full, simple 4-motion AGM in one thread—including a **Ranked Choice (STV) Board Election** that replaces separate voting tools like ElectionBuddy.
-      - **Monthly Board Meeting — Papers, Approvals & Agenda:** A multi-poll meeting thread (Time poll → Approve previous minutes → Accept Treasurer's report → Pre-meeting Sense check) so routine items are cleared *before* the live call.
-      - **Out-of-session Grant Motion:** Approve a time-sensitive €18,000 grant between meetings with a budget table, workshop photo, and attached Grants Committee PDF—no broken email reply-all chains.
+      - **2026 Annual General Meeting (AGM) & Board Election:** A full, simple 4-motion AGM in one thread—including a **Ranked Choice (STV) Trustee Election** that replaces separate voting tools like ElectionBuddy.
+      - **Between-Meeting Loan Application #217:** Approve an urgent $1,800 interest-free car-repair loan in 48 hours with an anonymized PDF assessment—without waiting 30 days for the next board meeting.
+      - **Monthly Board Meeting — Papers, Approvals & Agenda:** A 4-poll meeting thread (Time poll → Approve previous minutes → Accept Treasurer's report → Pre-meeting Sense check) so routine items are cleared *before* the live call.
       - **Conflict of Interest & Delegated Authority Policy:** See how a trustee raises a real governance concern, the wording is refined, and their vote changes before closing.
 
       ---
 
       ### Ready to try this with your own board or committee?
       1. **Start a free trial** and invite **3–5 trustees or committee leads** first.
-      2. **Run one real pre-meeting approval** (last month's minutes, a grant motion, or picking a meeting time) through to an Outcome email—trustees can even reply directly from their inbox.
+      2. **Run one real pre-meeting approval** (last month's minutes, an urgent funding request, or picking a meeting time) through to an Outcome email—trustees can even reply directly from their inbox.
       3. **Bring in the full board** once everyone sees how much calmer the live meeting becomes.
 
   - key: agm_2026
     actor: claire
-    title: "2026 Annual General Meeting (AGM) — Financials, Budget & Board Election"
+    title: "2026 Annual General Meeting (AGM) — Audited Report, Budget & Board Election"
     tags: [AGM & Elections]
     files:
-      - config/demo_groups/assets/Harbour-Trust-2026-AGM-Annual-Report.pdf
+      - config/demo_groups/assets/CELT-2026-AGM-Annual-Report.pdf
     description: |
-      Welcome to the **2026 Annual General Meeting** of Harbour Community Trust. Running our AGM business asynchronously in one Loomio thread gives every member and trustee 10 days to review the audited report, ask questions, vote on all three ordinary resolutions, and cast their **Ranked Choice (STV) Board Election ballot**—without needing a separate voting tool.
+      Welcome to the **2026 Annual General Meeting** of Community Ethical Lending Trust. Running our AGM asynchronously in one Loomio thread gives every trustee and member 10 days to review the audited financials, ask questions, vote on all three ordinary resolutions, and cast their **Ranked Choice (STV) Board Election ballot**—without needing a separate voting tool.
 
       ### AGM Order of Business (4 Motions Below)
       1. **Approve 2025 AGM Minutes** *(adopted)*
-      2. **Adopt FY2026 Audited Financial Statements & Annual Report** *(see attached 1-page PDF)*
-      3. **Approve FY2027 Annual Budget** *(€302,000 income · €264,000 community grants · 9.4% overhead)*
+      2. **Adopt FY2026 Audited Financial Statements & Annual Report** *(see attached 1-page PDF: $68,400 lent to 42 local families, 96.2% on-time repayment rate)*
+      3. **Approve FY2027 Lending Pool Budget** *($102,000 funding · $78,000 interest-free micro-loans · $8,000 added to revolving reserve)*
       4. **Annual Board Election — Elect 2 Trustees (STV):** Four candidates are standing for two 3-year trustee seats:
-         - **Nadia Okafor (Incumbent)** — Grants Committee Chair; led our youth digital-access partnership.
+         - **Nadia Okafor (Incumbent)** — Lending Panel Chair; led our budgeting-service referral partnership.
          - **Liam O'Connor (Incumbent)** — Audit & Risk Lead; chartered accountant overseeing annual compliance.
-         - **Elena Vasilescu (New Nominee)** — Community housing & nonprofit strategy advisor (12 years sector experience).
-         - **David Kalu (New Nominee)** — Local high-school principal and former civic foundation treasurer.
+         - **Elena Vasilescu (New Nominee)** — Community housing & financial-inclusion advisor (12 years nonprofit experience).
+         - **David Kalu (New Nominee)** — Local high-school principal and former credit-union board treasurer.
     comments:
       - key: agm_c1
         actor: hemi
-        body: "Happy to walk anyone through the attached FY2026 audited summary—Northbridge Civic Assurance gave us a clean, unqualified audit opinion and our admin overhead stayed under 10% (9.4%)."
+        body: "Happy to walk anyone through the attached FY2026 audited summary—Northbridge Civic Assurance gave us a clean, unqualified audit opinion and our 96.2% repayment rate lets us recycle over $61k directly back into new family loans."
         reactions:
           - {person: claire, emoji: "👏"}
           - {person: nadia, emoji: "🙌"}
           - {person: liam, emoji: "👍"}
       - key: agm_c2
         actor: mei
-        body: "So nice having the annual report Q&A, budget vote, and trustee election in one place instead of emailing out separate survey and ballot links!"
+        body: "So nice having the annual report Q&A, lending budget vote, and trustee election in one place instead of emailing out separate survey and ballot links!"
         reactions:
           - {person: amara, emoji: "💛"}
           - {person: soren, emoji: "👍"}
 
+  - key: loan_application_217
+    actor: fatima
+    title: "Between-Meeting Loan Application #217: Emergency Car Repair ($1,800 interest-free)"
+    tags: [Loan Applications]
+    files:
+      - config/demo_groups/assets/CELT-Loan-Application-217-Summary.pdf
+    description: |
+      Hi trustees—we have an urgent between-meeting loan request referred by our partner **Local Family Budgeting Service**. Our next board meeting isn't for three weeks, and the applicant risks losing early-morning hospital care shifts if their car stays off the road.
+
+      The full anonymized assessment and verified mechanic quote are in the attached 1-page PDF above.
+
+      ### Summary (USD)
+      | Detail | Verified Terms |
+      | :--- | :--- |
+      | **Loan Principal** | **$1,800** (0% interest, $0 fees) |
+      | **Purpose** | Clutch replacement + front brakes (Eastside Auto quote #EA-4920) |
+      | **Disbursement** | Paid directly to repair garage upon completion |
+      | **Repayment Plan** | $35 / week × 52 weeks (confirmed affordable by budget advisor) |
+      | **Lending Pool After Loan** | $12,800 remaining (above $8,000 minimum reserve) |
+
+      Please ask any questions below and cast your vote within 48 hours so we can authorize the garage by Thursday morning.
+    comments:
+      - key: loan_c1
+        actor: nadia
+        body: "Thanks `@fatima_celt`—classic case of why this Trust exists. A 48% payday loan on $1,800 would trap this family for years. One quick check: did Eastside Auto confirm they can finish the repair before Monday's shift?"
+      - key: loan_c2
+        actor: fatima
+        reply_to: loan_c1
+        body: "@nadia_celt Yes! Spoke with the shop manager this morning—if we authorize Thursday, the car will be ready Friday afternoon."
+        reactions:
+          - {person: nadia, emoji: "🙌"}
+          - {person: claire, emoji: "💛"}
+          - {person: mei, emoji: "👍"}
+      - key: loan_c3
+        actor: hemi
+        body: "Cashflow check complete: we have $14,600 in the revolving lending pool right now, so $1,800 leaves $12,800—well above our $8,000 reserve floor. Happy to approve."
+
   - key: board_meeting_prep
     actor: claire
-    title: Monthly Board Meeting — Papers, Approvals & Agenda
+    title: "Monthly Board Meeting — Time Poll, Papers & Pre-Meeting Approvals"
     tags: [Board meetings]
     description_format: html
     description: |
       <h2>May Board Meeting Pack</h2>
-      <p>We clear routine approvals (April minutes and Q2 Treasurer's report) asynchronously in this thread ahead of the call so our 90 minutes together stay focused on Q3 strategy and partner onboarding.</p>
+      <p>We clear routine approvals (April minutes and Q2 Lending &amp; Repayment report) asynchronously in this thread ahead of the call so our 90 minutes together stay focused on strategy and our referral partners.</p>
       <h3>Draft Agenda</h3>
       <table><thead><tr><th>Time</th><th>Item</th><th>Purpose</th><th>Lead</th></tr></thead><tbody>
       <tr><td>0:00</td><td>Confirm April minutes &amp; Q2 finance report</td><td>Done asynchronously below — note outcomes (2 min)</td><td>Claire &amp; Hemi</td></tr>
-      <tr><td>0:05</td><td>Partner network expansion (4 new nonprofits)</td><td>Review Sense check concerns &amp; decide onboarding criteria</td><td>Nadia &amp; Amara</td></tr>
-      <tr><td>0:45</td><td>Q3 Grants pipeline &amp; reserve buffer</td><td>Strategic discussion</td><td>Hemi</td></tr>
-      <tr><td>1:15</td><td>Executive Director update &amp; actions</td><td>Review checklist &amp; next steps</td><td>Fatima</td></tr>
+      <tr><td>0:05</td><td>Q2 Lending Pool &amp; Repayment Health</td><td>Questions only (15 min)</td><td>Hemi &amp; Fatima</td></tr>
+      <tr><td>0:20</td><td>Raising our maximum loan cap from $2,500 to $3,500</td><td>Strategy discussion — see Sense check below (40 min)</td><td>Nadia &amp; Amara</td></tr>
+      <tr><td>1:00</td><td>Annual charity compliance &amp; trustee calendar</td><td>Confirm Q3 dates (20 min)</td><td>Tomas &amp; Liam</td></tr>
       </tbody></table>
-      <h3>Action Checklist from April</h3>
-      <ul>
-        <li>[x] <strong>Hemi:</strong> Publish Q2 Treasurer's report and cashflow summary before May 10.</li>
-        <li>[x] <strong>Nadia:</strong> Share Grants Committee assessment for Youth Digital Access round.</li>
-        <li>[ ] <strong>Claire:</strong> Finalize Conflict of Interest &amp; Delegated Authority policy update.</li>
-      </ul>
-
-  - key: youth_tech_grant
-    actor: nadia
-    title: "Out-of-session motion: Approve €18,000 Youth Digital Access grant"
-    tags: [Motions, Grants]
-    files:
-      - config/demo_groups/assets/Q3-Youth-Tech-Grant-Assessment-Summary.pdf
-    description_format: html
-    description: |
-      <p>The Grants Committee reviewed 14 applications for the Q2 Digital Access round and recommends approving <strong>€18,000</strong> for the Eastside Youth Tech Hub ahead of their school-term deadline (two weeks before our next board meeting). The full assessment summary PDF is attached below.</p>
-      <p><img src="demo-asset:config/demo_groups/assets/boards-youth-lab.jpg" alt="Eastside Public Library youth digital learning space"></p>
-      <table><thead><tr><th>Line Item</th><th>Amount</th><th>Notes</th></tr></thead><tbody>
-      <tr><td>40 refurbished laptops</td><td>€12,000</td><td>Matched 50/50 by local corporate donor</td></tr>
-      <tr><td>Community tutor stipends (2 terms)</td><td>€4,500</td><td>2 evenings/week at library hub</td></tr>
-      <tr><td>Evaluation &amp; reporting</td><td>€1,500</td><td>Impact report due at Q4 board meeting</td></tr>
-      </tbody></table>
-      <p><strong>Total: €18,000</strong> (within approved Q2 grants allocation of €25,000; conflict-of-interest register checked by @tomas_harbour).</p>
+    comments:
+      - key: prep_c1
+        actor: amara
+        body: "Budget advisors are seeing more essential car and dental bills landing right around $3,000 this year—really glad we're doing a quick sense check on raising the cap before we spend meeting time drafting terms."
+        reactions:
+          - {person: nadia, emoji: "👍"}
+          - {person: claire, emoji: "💛"}
 
   - key: conflict_policy_update
     actor: claire
-    title: Update Conflict of Interest & Delegated Authority Policy
+    title: "Policy Update: Conflict of Interest & Administrator Delegated Authority"
     tags: [Governance]
     description: |
-      As our partner network grows, trustees occasionally sit on committees of partner nonprofits applying for funding. This update clarifies when a trustee must declare an interest and step back from a vote, and proposes raising @fatima_harbour's operational spending limit from €1,500 to €2,500.
+      As our lending volume grows past 40 families a year, the Governance Committee recommends two clean updates to our Board Charter:
 
-      Please review the proposed wording and raise any concerns in your vote so we can refine it before adoption.
+      1. **Conflict of Interest:** Trustees must declare any personal or family connection to an applicant or referral agency before participating.
+      2. **Emergency Administrator Delegation:** Allow our Trust Administrator (`@fatima_celt`) to fast-track urgent utility or grocery micro-loans up to **$500** with Chair sign-off when a 48-hour board vote isn't fast enough.
 
-comments:
-  - discussion: board_meeting_prep
-    key: finance_q
-    actor: liam
-    body: "@hemi_harbour Quick question on the Q2 cashflow sheet—does the €7,000 buffer after the Youth Tech grant assume the municipal co-funding arrives in June or July?"
-  - discussion: board_meeting_prep
-    actor: hemi
-    reply_to: finance_q
-    body: "@liam_harbour Good catch—that assumes July, so even if the municipal tranche is delayed 30 days we stay comfortably above our 4-month operating reserve."
-    reactions:
-      - {person: liam, emoji: "👍"}
-      - {person: claire, emoji: "🙌"}
-
-  - discussion: youth_tech_grant
-    actor: hemi
-    body: "@nadia_harbour I checked the Q2 grants budget—€18,000 leaves €7,000 uncommitted and cashflow is comfortable. No financial concerns from me."
-    reactions:
-      - {person: nadia, emoji: "👍"}
-      - {person: mei, emoji: "❤️"}
-  - discussion: youth_tech_grant
-    actor: tomas
-    body: "Conflict-of-interest register checked—no trustee holds a governance or employment role with Eastside Youth Tech Hub."
-    reactions:
-      - {person: claire, emoji: "👍"}
-
-  - discussion: conflict_policy_update
-    key: spend_cap_q
-    actor: liam
-    body: "@claire_harbour Raising the operational spend limit to €2,500 makes sense for day-to-day agility, provided anything over €1,500 is still logged in the monthly Treasurer's report."
-  - discussion: conflict_policy_update
-    actor: fatima
-    reply_to: spend_cap_q
-    body: "@liam_harbour Completely happy with that—I already itemize every expense over €1,000 in my monthly pack for @hemi_harbour."
-    reactions:
-      - {person: liam, emoji: "👍"}
-      - {person: hemi, emoji: "👍"}
+      Please review and vote below—we'll record the final agreed wording in the Trust Governance Register.
+    comments:
+      - key: conflict_c1
+        actor: tomas
+        body: "Supportive of both points, **but I'm voting Disagree until we tighten two details**: (1) trustees with a declared conflict should be required to *abstain*, not just declare, and (2) any fast-tracked $500 loans should be itemized in the monthly Treasurer's report."
+        reactions:
+          - {person: liam, emoji: "👍"}
+          - {person: claire, emoji: "👀"}
 
 polls:
-  - key: may_meeting_time
+  - key: next_board_meeting
     discussion: board_meeting_prep
     actor: claire
     poll_type: meeting
-    title: "1. Pick a time for the May Board Meeting"
-    details: "Select all slots that work for you. Loomio adjusts automatically for each trustee's time zone."
-    meeting_duration: 90
-    closing_in_days: 4
+    title: "1. Find a time for our May Board Meeting (90 min)"
+    details: "Tick every evening/morning slot you can attend (times shown in your local time zone)."
+    closing_in_days: 5
     meeting_times:
       - {day_offset: 2, hour: 17}
       - {day_offset: 3, hour: 18}
@@ -251,7 +244,7 @@ polls:
       **Motion: ADOPTED** (7 Agree, 0 Disagree, 1 Abstain — quorum reached). To be noted in the May Board minutes.
     votes:
       - {person: claire, choice: agree, reason: "Accurate record."}
-      - {person: hemi, choice: agree, reason: "Grant allocation figures match."}
+      - {person: hemi, choice: agree, reason: "Lending pool figures match."}
       - {person: nadia, choice: agree}
       - {person: tomas, choice: agree}
       - {person: amara, choice: agree}
@@ -263,53 +256,52 @@ polls:
     discussion: board_meeting_prep
     actor: hemi
     poll_type: proposal
-    title: "3. Accept Q2 Treasurer's Report & Cashflow Summary"
-    details: "Accept the Q2 financial statements showing €142,400 operating balance and €25,000 Q2 grants pool."
+    title: "3. Accept Q2 Lending Pool & Repayment Report"
+    details: "Receive the Q2 financial summary showing $14,600 available in the revolving pool and 96.2% on-time repayments across 38 active loans."
     options: [agree, abstain, disagree]
     quorum_pct: 50
     closing_in_days: 5
-    closed: true
-    outcome: |
-      **Motion: ADOPTED** (7 Agree, 0 Disagree — accepted asynchronously ahead of the May Board call).
     votes:
-      - {person: hemi, choice: agree, reason: "Reconciled through April 30."}
+      - {person: hemi, choice: agree, reason: "All bank reconciliations verified."}
+      - {person: liam, choice: agree, reason: "Clean Q2 numbers and healthy reserve ratio."}
       - {person: claire, choice: agree}
-      - {person: liam, choice: agree, reason: "Conservative July municipal tranche assumption is reassuring."}
       - {person: nadia, choice: agree}
       - {person: tomas, choice: agree}
       - {person: amara, choice: agree}
       - {person: soren, choice: agree}
 
-  - key: partner_network_sense_check
+  - key: loan_cap_sense_check
     discussion: board_meeting_prep
-    actor: amara
+    actor: nadia
     poll_type: proposal
-    title: "4. Sense check: Onboard 4 new community nonprofits this quarter?"
-    details: "Before we spend live meeting time on the details, how are you feeling about expanding the partner network by 4 organizations in Q3? Surface any questions or concerns now."
+    title: "4. Sense check: Raise maximum interest-free loan cap from $2,500 to $3,500?"
+    details: "Before we spend live meeting time drafting policy wording, how are you feeling about raising our maximum loan size to $3,500 for essential car or medical costs? Surface any questions or concerns now."
     options: [looks_good, could_be_better, needs_a_rethink]
     closing_in_days: 5
     votes:
-      - {person: amara, choice: looks_good, reason: "All 4 have strong local track records and complement our existing hubs."}
-      - {person: nadia, choice: looks_good, reason: "Ready from a grants-review capacity standpoint."}
-      - {person: mei, choice: looks_good, reason: "Two of them directly expand our youth reach."}
-      - {person: liam, choice: could_be_better, reason: "Supportive overall, but let's confirm onboarding support hours for @fatima_harbour before committing to all 4 at once."}
-      - {person: soren, choice: could_be_better, reason: "Agree with @liam_harbour—maybe stagger 2 in July and 2 in September?"}
+      - {person: nadia, choice: looks_good, reason: "Matches real repair and dental costs our budget advisors are seeing."}
+      - {person: amara, choice: looks_good, reason: "Keeps families from topping up a $2,500 loan with a payday lender."}
+      - {person: mei, choice: looks_good}
+      - {person: liam, choice: could_be_better, reason: "Supportive overall, let's just model what a 78-week repayment term does to our revolving pool liquidity first."}
+      - {person: hemi, choice: could_be_better, reason: "Agree with @liam_celt—I'll bring a 1-page cashflow projection to the May meeting."}
 
-  - key: approve_youth_grant
-    discussion: youth_tech_grant
+  - key: approve_loan_217
+    discussion: loan_application_217
     actor: nadia
     poll_type: proposal
-    title: "Motion: Approve €18,000 grant to Eastside Youth Tech Hub"
-    details: "Approve €18,000 from the Q2 Digital Access allocation, conditional on signed grant agreement and Q4 impact report (see attached assessment PDF)."
+    title: "Motion: Approve Loan Application #217 ($1,800 interest-free car repair)"
+    details: "Approve $1,800 at 0% interest paid directly to Eastside Auto & Safety (quote #EA-4920), repaid at $35/week over 52 weeks (see attached assessment PDF)."
     options: [agree, abstain, disagree]
     quorum_pct: 50
-    closing_in_days: 4
+    closing_in_days: 2
     votes:
-      - {person: nadia, choice: agree, reason: "Unanimous Grants Committee recommendation; 50/50 hardware match doubles our impact."}
-      - {person: hemi, choice: agree, reason: "Within budget with €7,000 remaining."}
-      - {person: claire, choice: agree, reason: "Strong governance check and clear Q4 reporting milestone."}
-      - {person: mei, choice: agree, reason: "40 laptops before term starts makes an immediate difference."}
-      - {person: tomas, choice: agree, reason: "No conflicts declared; meets all criteria."}
+      - {person: nadia, choice: agree, reason: "Verified quote, realistic $35/week budget, protects applicant's hospital shifts."}
+      - {person: hemi, choice: agree, reason: "Leaves $12,800 in the revolving pool—comfortably above our $8,000 floor."}
+      - {person: claire, choice: agree, reason: "Direct payment to the garage and confirmed Friday turnaround."}
+      - {person: amara, choice: agree, reason: "Strong referral from Local Family Budgeting Service."}
+      - {person: mei, choice: agree}
+      - {person: tomas, choice: agree, reason: "No conflicts declared; meets all lending criteria."}
+      - {person: liam, choice: agree}
 
   - key: agm_2025_minutes
     discussion: agm_2026
@@ -343,7 +335,7 @@ polls:
     quorum_pct: 50
     closing_in_days: 7
     votes:
-      - {person: hemi, choice: agree, reason: "Clean unqualified audit opinion; €248,500 distributed to 19 local nonprofits."}
+      - {person: hemi, choice: agree, reason: "Clean unqualified audit opinion; $68,400 lent interest-free to 42 local families."}
       - {person: liam, choice: agree, reason: "Audit & Risk Committee reviewed the full management letter—no issues."}
       - {person: claire, choice: agree}
       - {person: nadia, choice: agree}
@@ -356,14 +348,14 @@ polls:
     discussion: agm_2026
     actor: hemi
     poll_type: proposal
-    title: "AGM Motion 3: Approve FY2027 Annual Budget (€302,000)"
-    details: "Approve the FY2027 operating budget: €302,000 projected income, €264,000 community grants allocation (+6.2%), €28,500 operations & audit, and €9,500 reserve contribution."
+    title: "AGM Motion 3: Approve FY2027 Lending Pool Budget ($102,000)"
+    details: "Approve the FY2027 budget: $102,000 projected funding ($68k recycled repayments + $34k donors/grants), $78,000 interest-free loans, $16,000 admin/audit, and $8,000 reserve addition."
     options: [agree, abstain, disagree]
     quorum_pct: 50
     closing_in_days: 7
     votes:
       - {person: hemi, choice: agree}
-      - {person: claire, choice: agree, reason: "Healthy 6.2% increase in direct community grants while keeping overhead under 10%."}
+      - {person: claire, choice: agree, reason: "Expands our lending pool by $9,600 while keeping admin lean."}
       - {person: nadia, choice: agree}
       - {person: liam, choice: agree}
       - {person: tomas, choice: agree}
@@ -382,57 +374,57 @@ polls:
     stv_quota: droop
     quorum_pct: 50
     options:
-      - "Nadia Okafor (Incumbent · Grants Chair)"
+      - "Nadia Okafor (Incumbent · Lending Panel)"
       - "Liam O'Connor (Incumbent · Audit & Risk)"
-      - "Elena Vasilescu (Nonprofit Strategy)"
-      - "David Kalu (Education & Finance)"
+      - "Elena Vasilescu (Financial Inclusion)"
+      - "David Kalu (Credit Union & Education)"
     closing_in_days: 8
     votes:
-      - {person: claire, choice: {"Nadia Okafor (Incumbent · Grants Chair)": 1, "Elena Vasilescu (Nonprofit Strategy)": 2, "Liam O'Connor (Incumbent · Audit & Risk)": 3}, reason: "Continuity on grants plus fresh strategy perspective."}
-      - {person: hemi, choice: {"Liam O'Connor (Incumbent · Audit & Risk)": 1, "David Kalu (Education & Finance)": 2, "Nadia Okafor (Incumbent · Grants Chair)": 3}}
-      - {person: tomas, choice: {"Nadia Okafor (Incumbent · Grants Chair)": 1, "Liam O'Connor (Incumbent · Audit & Risk)": 2, "Elena Vasilescu (Nonprofit Strategy)": 3}}
-      - {person: amara, choice: {"Elena Vasilescu (Nonprofit Strategy)": 1, "Nadia Okafor (Incumbent · Grants Chair)": 2, "David Kalu (Education & Finance)": 3}, reason: "Elena's housing & community strategy background fills a real board gap."}
-      - {person: mei, choice: {"David Kalu (Education & Finance)": 1, "Nadia Okafor (Incumbent · Grants Chair)": 2, "Elena Vasilescu (Nonprofit Strategy)": 3}}
-      - {person: soren, choice: {"Liam O'Connor (Incumbent · Audit & Risk)": 1, "Nadia Okafor (Incumbent · Grants Chair)": 2, "Elena Vasilescu (Nonprofit Strategy)": 3}}
-      - {person: nadia, choice: {"Nadia Okafor (Incumbent · Grants Chair)": 1, "Elena Vasilescu (Nonprofit Strategy)": 2, "Liam O'Connor (Incumbent · Audit & Risk)": 3}}
-      - {person: liam, choice: {"Liam O'Connor (Incumbent · Audit & Risk)": 1, "David Kalu (Education & Finance)": 2, "Nadia Okafor (Incumbent · Grants Chair)": 3}}
+      - {person: claire, choice: {"Nadia Okafor (Incumbent · Lending Panel)": 1, "Elena Vasilescu (Financial Inclusion)": 2, "Liam O'Connor (Incumbent · Audit & Risk)": 3}, reason: "Continuity on lending panel plus strong financial-inclusion experience."}
+      - {person: hemi, choice: {"Liam O'Connor (Incumbent · Audit & Risk)": 1, "David Kalu (Credit Union & Education)": 2, "Nadia Okafor (Incumbent · Lending Panel)": 3}}
+      - {person: tomas, choice: {"Nadia Okafor (Incumbent · Lending Panel)": 1, "Liam O'Connor (Incumbent · Audit & Risk)": 2, "Elena Vasilescu (Financial Inclusion)": 3}}
+      - {person: amara, choice: {"Elena Vasilescu (Financial Inclusion)": 1, "Nadia Okafor (Incumbent · Lending Panel)": 2, "David Kalu (Credit Union & Education)": 3}, reason: "Elena's community housing and debt-advocacy background fills a real gap."}
+      - {person: mei, choice: {"David Kalu (Credit Union & Education)": 1, "Nadia Okafor (Incumbent · Lending Panel)": 2, "Elena Vasilescu (Financial Inclusion)": 3}}
+      - {person: soren, choice: {"Liam O'Connor (Incumbent · Audit & Risk)": 1, "Nadia Okafor (Incumbent · Lending Panel)": 2, "Elena Vasilescu (Financial Inclusion)": 3}}
+      - {person: nadia, choice: {"Nadia Okafor (Incumbent · Lending Panel)": 1, "Elena Vasilescu (Financial Inclusion)": 2, "Liam O'Connor (Incumbent · Audit & Risk)": 3}}
+      - {person: liam, choice: {"Liam O'Connor (Incumbent · Audit & Risk)": 1, "David Kalu (Credit Union & Education)": 2, "Nadia Okafor (Incumbent · Lending Panel)": 3}}
 
   - key: conflict_policy_vote
     discussion: conflict_policy_update
     actor: claire
     poll_type: proposal
     title: "Adopt updated Conflict of Interest & Delegated Authority Policy"
-    details: "Trustees must declare any partner-organization role before voting; Executive Director operational spend limit raised from €1,500 to €2,500."
-    revised_details: "Updated after trustee feedback: Trustees must declare any partner-organization role and abstain from funding votes affecting that partner; Executive Director operational spend limit raised to €2,500 with all expenses over €1,500 itemized in the monthly Treasurer's report."
+    details: "Trustees must declare any personal connection to an applicant before voting; Trust Administrator may fast-track urgent micro-loans up to $500 with Chair sign-off."
+    revised_details: "Updated after trustee feedback: Trustees must declare any personal connection to an applicant or referral agency and abstain from that loan vote; Trust Administrator may fast-track urgent micro-loans up to $500 with Chair sign-off, with all fast-tracked loans itemized in the monthly Treasurer's report."
     options: [agree, abstain, disagree, block]
     closing_in_days: 6
     votes:
-      - {person: claire, choice: agree, reason: "Clarifies governance expectations as our network grows."}
-      - {person: hemi, choice: agree, reason: "Reduces routine small-expense bottlenecks."}
-      - {person: tomas, choice: disagree, reason: "Need explicit wording requiring mandatory abstention (not just declaration) and monthly reporting of expenses over €1,500."}
-      - {person: nadia, choice: agree, reason: "Helpful clarity for the Grants Committee."}
+      - {person: claire, choice: agree, reason: "Lets us help families with urgent utility or grocery bills in hours."}
+      - {person: hemi, choice: agree}
+      - {person: tomas, choice: disagree, reason: "Need explicit wording requiring mandatory abstention (not just declaration) and monthly reporting of fast-tracked loans."}
+      - {person: nadia, choice: agree, reason: "Helpful clarity for the Lending Panel."}
     vote_changes:
-      - {person: tomas, choice: agree, reason: "Updated mandatory-abstention and reporting wording addresses both points—happy to support!"}
+      - {person: tomas, choice: agree, reason: "Updated mandatory-abstention and monthly-reporting wording addresses both points—happy to support!"}
 
 poll_comments:
   - key: conflict_reply_claire
     poll: conflict_policy_vote
     parent_vote_by: tomas
     actor: claire
-    body: "@tomas_harbour Good catch—I've updated the proposal to require mandatory abstention on partner funding votes and monthly itemization over €1,500."
+    body: "@tomas_celt Good catch—I've updated the proposal to require mandatory abstention on conflicted loan votes and monthly itemization of any fast-tracked $500 loans."
   - key: conflict_reply_tomas
     poll: conflict_policy_vote
     reply_to: conflict_reply_claire
     actor: tomas
-    body: "@claire_harbour Thanks for the fast revision—changing my vote to Agree now."
+    body: "@claire_celt Thanks for the fast revision—changing my vote to Agree now."
 
 notifications:
-  - discussion: board_meeting_prep
-    actor: claire
+  - discussion: loan_application_217
+    actor: fatima
     kind: new_discussion
-  - poll: approve_youth_grant
+  - poll: approve_loan_217
     actor: nadia
     kind: poll_reminder
-  - poll: partner_network_sense_check
-    actor: amara
+  - poll: loan_cap_sense_check
+    actor: nadia
     kind: poll_reminder

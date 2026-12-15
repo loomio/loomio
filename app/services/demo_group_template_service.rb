@@ -26,7 +26,14 @@ class DemoGroupTemplateService
   end
 
   def self.template_digest(template_key)
-    Digest::SHA256.file(TEMPLATE_ROOT.join("#{template_key}.yml")).hexdigest
+    path = TEMPLATE_ROOT.join("#{template_key}.yml")
+    digest = Digest::SHA256.file(path)
+    yaml = YAML.safe_load_file(path)
+    %w[cover_photo logo].each do |key|
+      asset = yaml[key].presence && Rails.root.join(yaml[key])
+      digest.file(asset) if asset&.exist?
+    end
+    digest.hexdigest
   end
 
   # The source retains the YAML content and stable record IDs used by the
