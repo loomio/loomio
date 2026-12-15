@@ -3381,6 +3381,20 @@ ja:
     trial_extended_description: 試用期間が30日間延長されました。
     trial_approved: 試用が承認されました。{link}できるようになりました
     invite_people_via_email: メールでメンバーを招待
+  dashboard_welcome:
+    title: Loomioへようこそ
+    subtitle: グループの無料トライアルを始めるか、まずは個人用のサンプルグループをお試しください。
+    trial_title: 無料トライアルを始める
+    trial_body: グループ専用のスペースを作成し、メンバーを招待して最初の意思決定を行ってみましょう。
+    trial_cta: 無料トライアルを始める
+    demo_title: 個人用のサンプルグループを試す
+    demo_body: 自分専用のプライベートコピーで、投票やアンケートの作成、グループ管理者の設定を試せます。
+  demo_vote_modal:
+    title: 完了です — 投票は本当にこれだけ簡単です。
+    signed_out_body: サンプルグループを閲覧しているため、この投票は保存されていません。無料アカウントを作成してご自身のグループでトライアルを始めるか、{groupName}のプライベートコピーで試してみましょう。
+    signed_in_body: 実際に試してみませんか？{groupName}のプライベートコピーを開くと、投票や投票の作成、グループ管理者ツールを自由に試せます。
+    open_private_copy: プライベートコピーを開く
+    start_trial: 無料トライアルを始める
   dashboard_cards:
     all_groups: すべてのグループ
     unread_count: 未読{count}件

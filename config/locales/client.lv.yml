@@ -1512,6 +1512,26 @@ lv:
     month: Mēnesis
     year: Gads
     country_disclaimer: Valsts tiek noteikta pēc lietotāja IP adreses un nav īpaši precīza. Uztver to tikai kā aptuvenu norādi.
+  dashboard_welcome:
+    title: Laipni lūdzam Loomio
+    subtitle: Sāciet bezmaksas izmēģinājumu savai grupai vai vispirms izpētiet personīgu
+      piemēra grupu.
+    trial_title: Sākt bezmaksas izmēģinājumu
+    trial_body: Izveidojiet vietu savai grupai, uzaiciniet dalībniekus un pieņemiet
+      pirmo īsto lēmumu.
+    trial_cta: Sākt bezmaksas izmēģinājumu
+    demo_title: Izpētīt personīgu piemēra grupu
+    demo_body: Izmēģiniet balsošanu, aptauju veidošanu un grupas administratora iestatījumus
+      savā privātajā kopijā.
+  demo_vote_modal:
+    title: Tas arī viss — balsot tiešām ir tik vienkārši.
+    signed_out_body: Jūs apskatāt piemēra grupu, tāpēc šī balss netika saglabāta. Izveidojiet
+      bezmaksas kontu, lai sāktu izmēģinājumu ar savu grupu vai izmēģinātu visu privātā
+      {groupName} kopijā.
+    signed_in_body: Vēlaties izmēģināt pa īstam? Atveriet savu privāto {groupName} kopiju,
+      kurā varat balsot, veidot aptaujas un pārbaudīt grupas administratora rīkus.
+    open_private_copy: Atvērt manu privāto kopiju
+    start_trial: Sākt bezmaksas izmēģinājumu
   dashboard_cards:
     all_groups: Visas grupas
     unread_count: "{count} nelasīti"

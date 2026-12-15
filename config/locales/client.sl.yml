@@ -3382,6 +3382,26 @@ sl:
     trial_extended_description: Vaše preizkusno obdobje je podaljšano za 30 dni.
     trial_approved: 'Preizkusno obdobje odobreno: zdaj lahko {link}'
     invite_people_via_email: povabite ljudi po e-pošti
+  dashboard_welcome:
+    title: Dobrodošli v Loomiu
+    subtitle: Začnite brezplačni preizkus za svojo skupino ali najprej raziščite osebno
+      primerjavo skupine.
+    trial_title: Začni brezplačni preizkus
+    trial_body: Ustvarite prostor za svojo skupino, povabite člane in sprejmite prvo
+      pravo odločitev.
+    trial_cta: Začni brezplačni preizkus
+    demo_title: Razišči osebno vzorčno skupino
+    demo_body: Preizkusite glasovanje, ustvarjanje anket in nastavitve skrbnika skupine
+      v svoji zasebni kopiji.
+  demo_vote_modal:
+    title: To je to — glasovanje je res tako preprosto.
+    signed_out_body: Raziščete vzorčno skupino, zato ta glas ni bil shranjen. Ustvarite
+      brezplačen račun za začetek preizkusa s svojo skupino ali pa vse preizkusite v
+      zasebni kopiji skupine {groupName}.
+    signed_in_body: Želite preizkusiti zares? Odprite svojo zasebno kopijo skupine {groupName},
+      kjer lahko glasujete, ustvarjate ankete in preizkusite orodja skrbnika skupine.
+    open_private_copy: Odpri mojo zasebno kopijo
+    start_trial: Začni brezplačni preizkus
   dashboard_cards:
     all_groups: Vse skupine
     unread_count: 'Neprebrano: {count}'

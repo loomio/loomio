@@ -3410,6 +3410,27 @@ it:
     trial_extended_description: Il tuo periodo di prova è stato esteso di 30 giorni.
     trial_approved: 'Prova approvata: ora puoi {link}'
     invite_people_via_email: invitare persone via email
+  dashboard_welcome:
+    title: Benvenuto su Loomio
+    subtitle: Avvia una prova gratuita per il tuo gruppo oppure esplora prima un gruppo
+      di esempio personale.
+    trial_title: Avvia una prova gratuita
+    trial_body: Crea uno spazio per il tuo gruppo, invita i membri e prendete la vostra
+      prima vera decisione.
+    trial_cta: Avvia una prova gratuita
+    demo_title: Esplora un gruppo di esempio personale
+    demo_body: Prova a votare, avviare sondaggi e gestire le impostazioni di amministrazione
+      nella tua copia privata.
+  demo_vote_modal:
+    title: Tutto qui — votare è davvero così facile.
+    signed_out_body: Stai esplorando un gruppo di esempio, quindi questo voto non è
+      stato salvato. Crea un account gratuito per avviare una prova con il tuo gruppo
+      o provare tutto in una copia privata di {groupName}.
+    signed_in_body: Vuoi provarlo davvero? Apri la tua copia privata di {groupName},
+      dove puoi votare, avviare sondaggi e testare gli strumenti di amministrazione
+      del gruppo.
+    open_private_copy: Apri la mia copia privata
+    start_trial: Avvia una prova gratuita
   dashboard_cards:
     all_groups: Tutti i gruppi
     unread_count: "{count} non lette"

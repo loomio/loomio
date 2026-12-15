@@ -41,6 +41,7 @@ export default class Flash {
   }
 
   static serverError(error, inlineFields = []) {
+    if (!error || error.demoPreview) { return; }
     if (error.flash) { return Flash.fromServer(error.flash); }
     if (error.error) {
       const actionUrl = (error.action === 'upgrade' && !NativeBridge.isIOS()) ? SubscriptionService.upgradeUrl() : null;

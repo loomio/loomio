@@ -3382,6 +3382,27 @@ fi:
     trial_extended_description: Kokeiluaikaasi on jatkettu 30 päivällä.
     trial_approved: 'Kokeilu hyväksytty: voit nyt {link}'
     invite_people_via_email: kutsua ihmisiä sähköpostitse
+  dashboard_welcome:
+    title: Tervetuloa Loomioon
+    subtitle: Aloita maksuton kokeilu ryhmällesi tai tutustu ensin henkilökohtaiseen
+      esimerkkiryhmään.
+    trial_title: Aloita maksuton kokeilu
+    trial_body: Luo tila ryhmällesi, kutsu tiimisi tai jäsenesi mukaan ja tee ensimmäinen
+      oikea päätös.
+    trial_cta: Aloita maksuton kokeilu
+    demo_title: Tutustu henkilökohtaiseen esimerkkiryhmään
+    demo_body: Kokeile äänestämistä, kyselyjen luomista ja ryhmän ylläpitäjän asetuksia
+      omassa yksityisessä kopiossasi.
+  demo_vote_modal:
+    title: Siinä se — äänestäminen on todella näin helppoa.
+    signed_out_body: Tutustut esimerkkiryhmään, joten tätä ääntä ei tallennettu. Luo
+      maksuton tili aloittaaksesi kokeilun oman ryhmäsi kanssa tai kokeillaksesi kaikkea
+      omassa yksityisessä kopiossasi ryhmästä {groupName}.
+    signed_in_body: Haluatko kokeilla oikeasti? Avaa oma yksityinen kopiosi ryhmästä
+      {groupName}, jossa voit äänestää, aloittaa kyselyjä ja testata ryhmän ylläpitäjän
+      työkaluja.
+    open_private_copy: Avaa oma yksityinen kopioni
+    start_trial: Aloita maksuton kokeilu
   dashboard_cards:
     all_groups: Kaikki ryhmät
     unread_count: "{count} lukematonta"

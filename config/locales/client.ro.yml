@@ -3382,6 +3382,26 @@ ro:
     trial_extended_description: Perioada ta de probă a fost prelungită cu 30 de zile.
     trial_approved: 'Perioadă de probă aprobată: acum poți {link}'
     invite_people_via_email: invita persoane prin e-mail
+  dashboard_welcome:
+    title: Bun venit în Loomio
+    subtitle: Începe o perioadă de probă gratuită pentru grupul tău sau explorează mai
+      întâi un grup exemplu personal.
+    trial_title: Începe o probă gratuită
+    trial_body: Creează un spațiu pentru grupul tău, invită membrii și luați prima decizie
+      reală.
+    trial_cta: Începe o probă gratuită
+    demo_title: Explorează un grup exemplu personal
+    demo_body: Încearcă votarea, crearea de sondaje și setările de administrator al
+      grupului în propria ta copie privată.
+  demo_vote_modal:
+    title: Asta e tot — votarea chiar este atât de simplă.
+    signed_out_body: Explorezi un grup exemplu, deci acest vot nu a fost salvat. Creează
+      un cont gratuit pentru a începe o probă cu grupul tău sau pentru a încerca totul
+      într-o copie privată a {groupName}.
+    signed_in_body: Vrei să încerci pe bune? Deschide propria ta copie privată a {groupName},
+      unde poți vota, porni sondaje și testa instrumentele de administrator al grupului.
+    open_private_copy: Deschide copia mea privată
+    start_trial: Începe o probă gratuită
   dashboard_cards:
     all_groups: Toate grupurile
     unread_count: "{count} necitite"

@@ -3409,6 +3409,26 @@ nl_NL:
     trial_extended_description: Je proefperiode is met 30 dagen verlengd.
     trial_approved: 'Proefperiode goedgekeurd: je kunt nu {link}'
     invite_people_via_email: mensen per e-mail uitnodigen
+  dashboard_welcome:
+    title: Welkom bij Loomio
+    subtitle: Start een gratis proefperiode voor je groep of verken eerst een persoonlijke
+      voorbeeldgroep.
+    trial_title: Start een gratis proefperiode
+    trial_body: Maak een ruimte voor je groep, nodig teamgenoten of leden uit en neem
+      jullie eerste echte beslissing.
+    trial_cta: Start een gratis proefperiode
+    demo_title: Verken een persoonlijke voorbeeldgroep
+    demo_body: Probeer stemmen, peilingen starten en groepsbeheerinstellingen uit in
+      je eigen privékopie.
+  demo_vote_modal:
+    title: Dat was het — stemmen is echt zo eenvoudig.
+    signed_out_body: Je bekijkt een voorbeeldgroep, dus deze stem is niet opgeslagen.
+      Maak een gratis account aan om een proefperiode met je eigen groep te starten
+      of alles uit te proberen in een privékopie van {groupName}.
+    signed_in_body: Wil je het echt uitproberen? Open je eigen privékopie van {groupName},
+      waar je kunt stemmen, peilingen kunt starten en beheertools kunt testen.
+    open_private_copy: Mijn privékopie openen
+    start_trial: Start een gratis proefperiode
   dashboard_cards:
     all_groups: Alle groepen
     unread_count: "{count} ongelezen"

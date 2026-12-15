@@ -1512,6 +1512,27 @@ lt:
     month: Mėnuo
     year: Metai
     country_disclaimer: Šalis nustatoma pagal naudotojo IP adresą ir nėra labai tiksli. Vertink tai tik kaip apytikslį orientyrą.
+  dashboard_welcome:
+    title: Sveiki atvykę į Loomio
+    subtitle: Pradėkite nemokamą bandomąjį laikotarpį savo grupei arba pirmiausia išbandykite
+      asmeninę pavyzdinę grupę.
+    trial_title: Pradėti nemokamą bandomąjį laikotarpį
+    trial_body: Sukurkite erdvę savo grupei, pakvieskite narius ir priimkite pirmąjį
+      tikrą sprendimą.
+    trial_cta: Pradėti nemokamą bandomąjį laikotarpį
+    demo_title: Išbandyti asmeninę pavyzdinę grupę
+    demo_body: Išbandykite balsavimą, apklausų kūrimą ir grupės administratoriaus nustatymus
+      savo privačioje kopijoje.
+  demo_vote_modal:
+    title: Štai ir viskas — balsuoti tikrai taip paprasta.
+    signed_out_body: Peržiūrite pavyzdinę grupę, todėl šis balsas nebuvo išsaugotas.
+      Susikurkite nemokamą paskyrą, kad pradėtumėte bandomąjį laikotarpį su savo grupe
+      arba viską išbandytumėte privačioje {groupName} kopijoje.
+    signed_in_body: Norite išbandyti iš tikrųjų? Atverkite savo privačią {groupName}
+      kopiją, kurioje galėsite balsuoti, kurti apklausas ir išbandyti grupės administratoriaus
+      įrankius.
+    open_private_copy: Atverti mano privačią kopiją
+    start_trial: Pradėti nemokamą bandomąjį laikotarpį
   dashboard_cards:
     all_groups: Visos grupės
     unread_count: "{count} neskaityta"

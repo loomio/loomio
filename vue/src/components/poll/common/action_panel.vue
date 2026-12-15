@@ -79,6 +79,13 @@ export default
       } else if (this.isScheduled && !this.stance) {
         // build a temporary stance so the vote form preview can render
         this.stance = Records.stances.build({pollId: this.poll.id});
+      } else if (this.isPublicDemoPreview && !this.stance) {
+        // build a temporary interactive stance for public demo showcase visitors
+        const preview = Records.stances.build({pollId: this.poll.id});
+        preview.demoPreview = true;
+        this.stance = preview;
+      } else if (this.stance?.demoPreview && !this.isPublicDemoPreview) {
+        this.stance = null;
       }
     });
   },
@@ -90,6 +97,15 @@ export default
   computed: {
     isScheduled() {
       return this.poll.isScheduled();
+    },
+
+    isPublicDemoPreview() {
+      return Boolean(
+        this.poll.group()?.demoGroupPublic &&
+        this.poll.isVotable() &&
+        !this.poll.myStance() &&
+        !this.poll.anonymous
+      );
     },
 
     strippedReason() {

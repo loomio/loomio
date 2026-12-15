@@ -27,6 +27,7 @@ export default
     ChatbotMatrixForm: defineAsyncComponent(() => import('@/components/chatbot/matrix_form')),
     ChatbotWebhookForm: defineAsyncComponent(() => import('@/components/chatbot/webhook_form')),
     PollCommonOutcomeModal: defineAsyncComponent(() => import('@/components/poll/common/outcome_modal')),
+    PollCommonDemoVoteModal: defineAsyncComponent(() => import('@/components/poll/common/demo_vote_modal')),
     PollCommonReopenModal: defineAsyncComponent(() => import('@/components/poll/common/reopen_modal')),
     PollCommonAddToDiscussionModal: defineAsyncComponent(() => import('@/components/poll/common/add_to_discussion_modal')),
     PollOptionForm: defineAsyncComponent(() => import('@/components/poll/common/poll_option_form')),

@@ -86,7 +86,17 @@ export default {
     EventBus.$on('currentComponent',     this.setCurrentComponent);
     EventBus.$on('openAuthModal',     () => this.openAuthModal());
     EventBus.$on('pageError', error => { return this.pageError = error; });
-    EventBus.$on('signedIn',          () => { this.pageError = null; initLiveUpdate(); prefetchNavigation(this.$route.path); });
+    EventBus.$on('signedIn',          () => {
+      this.pageError = null;
+      initLiveUpdate();
+      prefetchNavigation(this.$route.path);
+      try {
+        if (sessionStorage.getItem('demo_onboarding_redirect') === 'dashboard' && Session.user().groups().length === 0) {
+          sessionStorage.removeItem('demo_onboarding_redirect');
+          this.$router.push('/dashboard');
+        }
+      } catch (_) {}
+    });
     Flash.fromServer(AppConfig.flash);
   },
 

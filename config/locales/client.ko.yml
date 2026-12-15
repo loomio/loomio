@@ -3336,6 +3336,22 @@ ko:
     trial_extended_description: 체험 기간이 30일 연장되었습니다.
     trial_approved: '체험 승인: 이제 {link}할 수 있습니다'
     invite_people_via_email: 이메일로 사람 초대
+  dashboard_welcome:
+    title: Loomio에 오신 것을 환영합니다
+    subtitle: 그룹을 위한 무료 체험을 시작하거나 개인 예시 그룹을 먼저 둘러보세요.
+    trial_title: 무료 체험 시작
+    trial_body: 그룹을 위한 공간을 만들고 구성원을 초대해 첫 실제 의사결정을 진행해 보세요.
+    trial_cta: 무료 체험 시작
+    demo_title: 개인 예시 그룹 둘러보기
+    demo_body: 나만의 비공개 사본에서 투표, 설문 생성, 그룹 관리자 설정을 직접 체험해 보세요.
+  demo_vote_modal:
+    title: 끝났습니다 — 투표가 정말 이렇게 쉽습니다.
+    signed_out_body: 예시 그룹을 둘러보는 중이므로 이 투표는 저장되지 않았습니다. 무료 계정을 만들어 내 그룹으로 체험을 시작하거나
+      {groupName}의 비공개 사본에서 직접 사용해 보세요.
+    signed_in_body: 직접 사용해 보시겠어요? {groupName}의 나만의 비공개 사본을 열어 투표하고, 설문을 만들고, 그룹 관리자
+      도구를 테스트해 보세요.
+    open_private_copy: 내 비공개 사본 열기
+    start_trial: 무료 체험 시작
   dashboard_cards:
     all_groups: 모든 그룹
     unread_count: 읽지 않음 {count}개

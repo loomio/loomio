@@ -1512,6 +1512,26 @@ nb:
     month: Måned
     year: År
     country_disclaimer: Land er basert på brukerens IP-adresse og er ikke særlig nøyaktig. Bruk dette kun som en grov pekepinn.
+  dashboard_welcome:
+    title: Velkommen til Loomio
+    subtitle: Start en gratis prøveperiode for gruppen din, eller utforsk en personlig
+      eksempelgruppe først.
+    trial_title: Start en gratis prøveperiode
+    trial_body: Opprett et rom for gruppen din, inviter medlemmene og ta deres første
+      virkelige beslutning.
+    trial_cta: Start en gratis prøveperiode
+    demo_title: Utforsk en personlig eksempelgruppe
+    demo_body: Prøv å stemme, opprette avstemninger og teste gruppeadministratorinnstillinger
+      i din egen private kopi.
+  demo_vote_modal:
+    title: Så enkelt er det faktisk å stemme.
+    signed_out_body: Du utforsker en eksempelgruppe, så denne stemmen ble ikke lagret.
+      Opprett en gratis konto for å starte en prøveperiode med din egen gruppe, eller
+      prøv alt selv i en privat kopi av {groupName}.
+    signed_in_body: Vil du prøve det på ordentlig? Åpne din egen private kopi av {groupName}
+      der du kan stemme, starte avstemninger og teste gruppeadministratorverktøy.
+    open_private_copy: Åpne min private kopi
+    start_trial: Start en gratis prøveperiode
   dashboard_cards:
     all_groups: Alle grupper
     unread_count: "{count} uleste"

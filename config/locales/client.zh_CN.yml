@@ -3306,6 +3306,20 @@ zh_CN:
     trial_extended_description: 您的试用期已延长 30 天。
     trial_approved: 试用已获批准：现在可以{link}
     invite_people_via_email: 发送邮件邀请
+  dashboard_welcome:
+    title: 欢迎使用 Loomio
+    subtitle: 为您的群组开始免费试用，或先探索一个个人示例群组。
+    trial_title: 开始免费试用
+    trial_body: 为您的群组创建专属空间，邀请成员加入并做出第一个真实决策。
+    trial_cta: 开始免费试用
+    demo_title: 探索个人示例群组
+    demo_body: 在您自己的私密副本中体验投票、发起表决以及群组管理员设置。
+  demo_vote_modal:
+    title: 完成了 — 投票就是这么简单。
+    signed_out_body: 您正在浏览示例群组，因此本次投票未被保存。创建免费账户以在您自己的群组中开始试用，或在 {groupName} 的私密副本中亲自体验所有功能。
+    signed_in_body: 想亲自体验一下吗？打开您自己的 {groupName} 私密副本，即可投票、发起表决并测试群组管理工具。
+    open_private_copy: 打开我的私密副本
+    start_trial: 开始免费试用
   dashboard_cards:
     all_groups: 所有群组
     unread_count: "{count} 条未读"

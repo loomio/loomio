@@ -43,6 +43,7 @@ export default {
         Flash.success(this.stance.poll().voteSuccessKey(actionName));
         EventBus.$emit("closeModal");
       }).catch((err) => {
+        if (err?.demoPreview) { return; }
         Flash.custom(err.error || Object.values(err.errors).join(", "));
       });
     },

@@ -150,6 +150,14 @@ export default class StanceModel extends BaseModel {
   }
 
   save() {
+    if (this.demoPreview) {
+      EventBus.$emit('openModal', {
+        component: 'PollCommonDemoVoteModal',
+        props: { poll: this.poll() }
+      });
+      return Promise.reject({ demoPreview: true });
+    }
+
     if (!this.poll().anonymous) {
       return super.save().then(data => {
         EventBus.$emit('stanceSaved', this.pollId);

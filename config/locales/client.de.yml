@@ -3417,6 +3417,28 @@ de:
     trial_extended_description: Deine Testphase wurde um 30 Tage verlängert.
     trial_approved: 'Testphase genehmigt: Du kannst jetzt {link}'
     invite_people_via_email: Personen per E-Mail einladen
+  dashboard_welcome:
+    title: Willkommen bei Loomio
+    subtitle: Starte eine kostenlose Testversion für deine Gruppe oder erkunde zuerst
+      eine persönliche Beispielgruppe.
+    trial_title: Kostenlose Testversion starten
+    trial_body: Erstelle einen Bereich für deine Gruppe, lade Teammitglieder oder Mitglieder
+      ein und trefft eure erste echte Entscheidung.
+    trial_cta: Kostenlose Testversion starten
+    demo_title: Persönliche Beispielgruppe erkunden
+    demo_body: Probiere Abstimmungen, Umfragen und Gruppen-Admin-Einstellungen in deiner
+      eigenen privaten Kopie aus.
+  demo_vote_modal:
+    title: Das war’s schon — so einfach ist Abstimmen.
+    signed_out_body: Du schaust dir gerade eine Beispielgruppe an, daher wurde diese
+      Stimme nicht gespeichert. Erstelle ein kostenloses Konto, um eine Testversion
+      mit deiner Gruppe zu starten oder alles in einer privaten Kopie von {groupName}
+      auszuprobieren.
+    signed_in_body: Möchtest du es richtig ausprobieren? Öffne deine eigene private
+      Kopie von {groupName}, in der du abstimmen, Umfragen starten und Gruppen-Admin-Tools
+      testen kannst.
+    open_private_copy: Meine private Kopie öffnen
+    start_trial: Kostenlose Testversion starten
   dashboard_cards:
     all_groups: Alle Gruppen
     unread_count: "{count} ungelesen"

@@ -1528,6 +1528,20 @@ en:
     month: Month
     year: Year
     country_disclaimer: Country is based on the user's IP address and is not very accurate. Consider this a rough guide only.
+  dashboard_welcome:
+    title: Welcome to Loomio
+    subtitle: Start a free trial for your group, or explore a personal example group first.
+    trial_title: Start a free trial
+    trial_body: Create a space for your group, invite your teammates or members, and run your first real decision.
+    trial_cta: Start a free trial
+    demo_title: Explore a personal example group
+    demo_body: Try voting, starting polls, and group admin settings in your own private copy.
+  demo_vote_modal:
+    title: That's it — voting really is that easy.
+    signed_out_body: "You're exploring an example group, so this vote wasn't saved. Create a free account to start a trial with your own group, or try everything yourself in a private copy of {groupName}."
+    signed_in_body: "Want to try it for real? Open your own private copy of {groupName} where you can vote, start polls, and test group admin tools."
+    open_private_copy: Open my private copy
+    start_trial: Start a free trial
   dashboard_cards:
     all_groups: All groups
     unread_count: "{count} unread"

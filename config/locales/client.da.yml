@@ -3394,6 +3394,26 @@ da:
     trial_extended_description: Din prøveperiode er forlænget med 30 dage.
     trial_approved: 'Prøveperiode godkendt: du kan nu {link}'
     invite_people_via_email: invitere folk via e-mail
+  dashboard_welcome:
+    title: Velkommen til Loomio
+    subtitle: Start en gratis prøveperiode for din gruppe, eller udforsk først en personlig
+      eksempelgruppe.
+    trial_title: Start en gratis prøveperiode
+    trial_body: Opret et rum til din gruppe, inviter dine kolleger eller medlemmer,
+      og tag jeres første rigtige beslutning.
+    trial_cta: Start en gratis prøveperiode
+    demo_title: Udforsk en personlig eksempelgruppe
+    demo_body: Prøv at stemme, oprette afstemninger og teste gruppeadministratorindstillinger
+      i din egen private kopi.
+  demo_vote_modal:
+    title: Så nemt er det faktisk at stemme.
+    signed_out_body: Du udforsker en eksempelgruppe, så denne stemme blev ikke gemt.
+      Opret en gratis konto for at starte en prøveperiode med din egen gruppe, eller
+      prøv det hele i en privat kopi af {groupName}.
+    signed_in_body: Vil du prøve det på rigtigt? Åbn din egen private kopi af {groupName},
+      hvor du kan stemme, oprette afstemninger og teste gruppeadministratorværktøjer.
+    open_private_copy: Åbn min private kopi
+    start_trial: Start en gratis prøveperiode
   dashboard_cards:
     all_groups: Alle grupper
     unread_count: "{count} ulæste"
