@@ -122,7 +122,7 @@ const calendarEntries = computed(() => entries.value.map(entry => {
     end: entry.timed ? format(endDate, 'yyyy-MM-dd HH:mm') : endDay,
     startDay,
     endDay,
-    timeLabel: entry.timed ? formatShortTime(startDate) : ''
+    timeLabel: entry.timed && (entry.kind === 'event' || entry.kind === 'external') ? formatShortTime(startDate) : ''
   };
 }));
 
@@ -852,6 +852,7 @@ section.group-calendar-panel.py-2(:aria-label="t('calendar.calendar')")
   column-gap: 5px;
   margin: 0 4px;
   padding: 3px 7px;
+  align-self: start;
   border: 0;
   border-radius: 6px;
   color: #fff;

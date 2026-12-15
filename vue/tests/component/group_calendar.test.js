@@ -97,6 +97,7 @@ describe('group calendar', () => {
     expect(segments[0].classes()).not.toContain('group-calendar-month__event--cont-before');
     expect(segments[0].element.style.gridColumn).toBe('5 / span 3');
     expect(segments[0].attributes('style')).toContain('background-color: rgb(84, 110, 122)');
+    expect(segments[0].find('.group-calendar-month__event-time').exists()).toBe(false);
     expect(segments[1].classes()).toContain('group-calendar-month__event--cont-before');
     expect(segments[1].classes()).not.toContain('group-calendar-month__event--cont-after');
     expect(segments[1].element.style.gridColumn).toBe('1 / span 2');
