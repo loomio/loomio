@@ -321,7 +321,7 @@ polls:
     discussion: role_advice_process
     actor: matej
     poll_type: proposal
-    title: "Consent proposal: Matej Kovač transition to People & Onboarding Steward (70%) + Platform Advisory (30%)"
+    title: "Matej Kovač transition to People & Onboarding Steward (70%) + Platform Advisory (30%)"
     details: "Following the Role Advice Process above, approve Matej's transition starting November 1, with a 4-week CI shader pipeline handover to Elena and Devon, and a 6-month check-in with People & Culture."
     options: [consent, abstain, objection]
     closing_in_days: 5
@@ -339,7 +339,7 @@ polls:
     discussion: ai_coding_policy
     actor: lukas
     poll_type: proposal
-    title: "Consent proposal: Adopt Kestrel AI Coding Tools Policy v1 (6-month review)"
+    title: "Adopt Kestrel AI Coding Tools Policy v1 (6-month review)"
     details: "Adopt the 4-point baseline policy: respect upstream/client bans strictly, use only Security-approved zero-retention endpoints, maintain 100% human authorship accountability, and keep AI usage strictly opt-in."
     revised_details: "Updated after upstream-maintainer objection: Adopt Kestrel AI Coding Tools Policy v1 (6-month review), explicitly distinguishing codebase research/triage from patch generation per each upstream community's rules, requiring an 'AI-assisted' note on internal PRs with substantial generated code, using only approved zero-retention endpoints, and keeping usage strictly opt-in."
     options: [consent, abstain, objection]
@@ -383,7 +383,7 @@ polls:
     discussion: autumn_retreat
     actor: amara
     poll_type: proposal
-    title: "Sense check: 4-day Open Space + Working Group format in San Sebastián"
+    title: "4-day Open Space + Working Group format in San Sebastián"
     details: "Before we pay the venue deposit, how are you feeling about the proposed 4-day schedule (arrival Tuesday, Open Space Wednesday, Area/WG deep dives Thursday, retros Friday)?"
     options: [looks_good, could_be_better, needs_a_rethink]
     closing_in_days: 9

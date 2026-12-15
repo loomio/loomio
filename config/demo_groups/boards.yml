@@ -274,16 +274,17 @@ polls:
     discussion: board_meeting_prep
     actor: nadia
     poll_type: proposal
-    title: "4. Sense check: Raise maximum interest-free loan cap from $2,500 to $3,500?"
-    details: "Before we spend live meeting time drafting policy wording, how are you feeling about raising our maximum loan size to $3,500 for essential car or medical costs? Surface any questions or concerns now."
-    options: [looks_good, could_be_better, needs_a_rethink]
+    title: "4. Raise maximum interest-free loan cap from $2,500 to $3,500"
+    details: "Increase our maximum interest-free loan from $2,500 to $3,500 for essential car repairs or medical costs, subject to verified quotes and budget-advisor confirmation."
+    options: [agree, abstain, disagree]
+    quorum_pct: 50
     closing_in_days: 5
     votes:
-      - {person: nadia, choice: looks_good, reason: "Matches real repair and dental costs our budget advisors are seeing."}
-      - {person: amara, choice: looks_good, reason: "Keeps families from topping up a $2,500 loan with a payday lender."}
-      - {person: mei, choice: looks_good}
-      - {person: liam, choice: could_be_better, reason: "Supportive overall, let's just model what a 78-week repayment term does to our revolving pool liquidity first."}
-      - {person: hemi, choice: could_be_better, reason: "Agree with @liam_celt—I'll bring a 1-page cashflow projection to the May meeting."}
+      - {person: nadia, choice: agree, reason: "Matches real repair and dental costs our budget advisors are seeing."}
+      - {person: amara, choice: agree, reason: "Keeps families from topping up a $2,500 loan with a payday lender."}
+      - {person: mei, choice: agree}
+      - {person: liam, choice: abstain, reason: "Supportive in principle—abstaining until we review what a 78-week repayment term does to our revolving pool liquidity."}
+      - {person: hemi, choice: abstain, reason: "Agree with @liam_celt—I'll bring a 1-page cashflow projection to the May meeting."}
 
   - key: approve_loan_217
     discussion: loan_application_217
@@ -396,7 +397,7 @@ polls:
     title: "Adopt updated Conflict of Interest & Delegated Authority Policy"
     details: "Trustees must declare any personal connection to an applicant before voting; Trust Administrator may fast-track urgent micro-loans up to $500 with Chair sign-off."
     revised_details: "Updated after trustee feedback: Trustees must declare any personal connection to an applicant or referral agency and abstain from that loan vote; Trust Administrator may fast-track urgent micro-loans up to $500 with Chair sign-off, with all fast-tracked loans itemized in the monthly Treasurer's report."
-    options: [agree, abstain, disagree, block]
+    options: [agree, abstain, disagree]
     closing_in_days: 6
     votes:
       - {person: claire, choice: agree, reason: "Lets us help families with urgent utility or grocery bills in hours."}

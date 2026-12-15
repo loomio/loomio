@@ -449,7 +449,7 @@ polls:
     title: "Adopt updated Visitor Parking & EV Charger Policy"
     details: "Visitor bays 1–4 are limited to 48-hour passes for guests and tradespeople; EV bays 5–6 are metered at $0.25/kWh with a 4-hour daytime cap."
     revised_details: "Updated after owner feedback: Bay 1 is reserved as a priority carer/accessibility visitor bay with a standing pass issued by the Secretary. Visitor bays 2–4 have a 48-hour pass limit; EV bays 5–6 are metered at $0.25/kWh."
-    options: [agree, abstain, disagree, block]
+    options: [agree, abstain, disagree]
     closing_in_days: 5
     votes:
       - {person: elena, choice: agree, reason: "Keeps visitor bays available for actual guests and covers EV power costs."}

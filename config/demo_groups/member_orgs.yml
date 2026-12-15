@@ -181,7 +181,7 @@ discussions:
       3. **Signed shore-sheet log** (boat name, crew count, expected return) before leaving the slipway.
       4. **Wind cutoff:** Automatic inner-bay course fallback if sustained gusts exceed 22 knots.
 
-      Quick sense check first, then a formal committee vote below.
+      Please review and vote below—we'll lock in the final protocol before May 1.
     comments:
       - key: safety_c1
         actor: liam
@@ -279,26 +279,6 @@ polls:
       - {person: sam, choice: agree}
       - {person: tessa, choice: agree}
       - {person: hannah, choice: agree}
-
-  - key: winter_safety_sense_check
-    discussion: winter_safety_policy
-    actor: tessa
-    poll_type: proposal
-    title: "Sense check: Winter Twilight Racing & On-Water Safety Protocol"
-    details: "Quick check with race officers, coaches, and RIB skippers before we lock in the formal May–September protocol."
-    options: [looks_good, could_be_better, needs_a_rethink]
-    closing_in_days: 6
-    closed: true
-    outcome: |
-      **Sense Check Result:** Broad support (6 Looks good, 1 Could be better). Incorporated `@liam_bayside`'s sheltered inner-bay buddy-sailing exception for calm mornings under 12 knots into the formal motion below.
-    votes:
-      - {person: tessa, choice: looks_good}
-      - {person: mei, choice: looks_good, reason: "Clear 22-knot cutoff saves a lot of weekend guesswork."}
-      - {person: liam, choice: could_be_better, reason: "Need an inner-bay calm-water buddy exception for adult crews when RIB skippers are short."}
-      - {person: jo, choice: looks_good}
-      - {person: mateo, choice: looks_good}
-      - {person: devon, choice: looks_good}
-      - {person: hannah, choice: looks_good}
 
   - key: winter_safety_motion
     discussion: winter_safety_policy
