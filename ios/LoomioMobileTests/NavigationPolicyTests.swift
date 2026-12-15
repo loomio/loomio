@@ -45,6 +45,18 @@ final class NavigationPolicyTests: XCTestCase {
         )
 #endif
     }
+
+    func testSubframePolicyAllowsHttpsAndAboutBlankAndRejectsUnsafeSchemes() {
+        XCTAssertEqual(
+            policy.subframeDecision(for: URL(string: "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b")!),
+            .allowInWebView
+        )
+        XCTAssertEqual(policy.subframeDecision(for: URL(string: "about:blank")!), .allowInWebView)
+        XCTAssertEqual(policy.subframeDecision(for: URL(string: "about:srcdoc")!), .allowInWebView)
+        for input in ["http://challenges.cloudflare.com/", "javascript:alert(1)", "file:///etc/passwd"] {
+            XCTAssertEqual(policy.subframeDecision(for: URL(string: input)!), .reject, input)
+        }
+    }
 }
 
 final class WebNavigationStateTests: XCTestCase {

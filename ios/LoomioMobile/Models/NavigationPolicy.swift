@@ -31,6 +31,18 @@ struct NavigationPolicy: Sendable {
         if authenticationOrigins.contains(where: destination.matchesOrigin) { return .allowInWebView }
         return .openExternally
     }
+
+    func subframeDecision(for destination: URL) -> NavigationDecision {
+        if decision(for: destination) == .allowInWebView { return .allowInWebView }
+        let normalized = destination.absoluteString.lowercased()
+        if normalized == "about:blank" || normalized == "about:srcdoc" {
+            return .allowInWebView
+        }
+        guard destination.scheme?.lowercased() == "https", destination.host() != nil else {
+            return .reject
+        }
+        return .allowInWebView
+    }
 }
 
 extension URL {

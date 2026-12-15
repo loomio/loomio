@@ -1,20 +1,22 @@
 ---
 sections:
-  introduction: 4599ed9202f2eae9
-  install-the-app: 6446aeb0d38476d4
-  connect-your-server: 370143fcda12e02f
+  introduction: 936880ef6b346107
+  install-the-app: 96c2a765a8b7d34b
+  connect-your-server: c820c86e3ead5b88
   push-notifications: 5895165b2f60303a
 generated:
-  introduction: 6a1c9988bf796d07
-  install-the-app: 335a18172656862c
-  connect-your-server: d5ba5c978e0fa283
+  introduction: c3a487bad1171f7a
+  install-the-app: 6e7ad93f92c61c4c
+  connect-your-server: bf5ed6544585a4d3
   push-notifications: cbc001f084abf124
 title: Мобільний застосунок
 title_source: 429bbfa117e2f108
 title_generated: 153e22a4f29809d9
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-05'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
+source_revision: b310f8f2343cf3710f9e22801cbfcb63ad6701da
+source_file: docs/help/en/user_manual/users/mobile_app/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -23,19 +25,15 @@ translated:
 
 Використовуйте мобільний застосунок Loomio, щоб стежити за обговореннями, голосувати за пропозиції та отримувати приватні push-сповіщення на телефоні чи планшеті.
 
-Ви можете підключити застосунок до **loomio.com**, **loomio.eu**, **loomio.nz** або сервера Loomio, який ваша організація розміщує самостійно.
+Ви можете підключити застосунок до **loomio.com** або сервера Loomio, який ваша організація розміщує самостійно.
 
 <!-- translation-section: install-the-app -->
 
 ## Встановлення застосунку
 
-### iPhone та iPad (бета-версія для iOS)
+### iPhone та iPad
 
-Застосунок Loomio для iOS наразі доступний через Apple TestFlight, поки версія для App Store проходить перевірку:
-
-1. Встановіть застосунок **TestFlight** від Apple з App Store, якщо у вас його ще немає.
-2. Відкрийте [запрошення до бета-тестування Loomio в TestFlight](https://testflight.apple.com/join/1xhrkX5y) на вашому iPhone або iPad.
-3. Виберіть **прийняти**, а потім **Встановити**, щоб завантажити Loomio.
+Завантажте [Loomio в Apple App Store](https://apps.apple.com/app/id6823402785) для iPhone та iPad.
 
 ### Android
 
@@ -45,9 +43,9 @@ translated:
 
 ## Підключення до вашого сервера Loomio
 
-1. Відкрийте застосунок Loomio та виберіть **loomio.com** або введіть адресу вашого сервера Loomio (наприклад, `loomio.eu`, `loomio.nz` або URL-адресу сервера, який ваша організація розміщує самостійно).
+1. Відкрийте застосунок Loomio та натисніть **Увійти в loomio.com** або виберіть **Використовувати інший сервер Loomio**, щоб ввести URL-адресу сервера, який ваша організація розміщує самостійно.
 2. Увійдіть у свій обліковий запис Loomio, коли з’явиться запит.
-3. Щоб пізніше додати другий сервер Loomio, відкрийте **Налаштування** → **Мобільні налаштування** → **Додати інший сервер**.
+3. Щоб пізніше додати ще один сервер Loomio, відкрийте **Налаштування** → **Мобільні налаштування** → **Додати сервер Loomio**.
 
 <!-- translation-section: push-notifications -->
 

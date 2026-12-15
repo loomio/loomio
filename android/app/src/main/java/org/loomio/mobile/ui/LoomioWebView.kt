@@ -154,10 +154,13 @@ fun LoomioWebView(
                             request: WebResourceRequest
                         ): Boolean {
                             val url = request.url.toString()
+                            if (!request.isForMainFrame) {
+                                return policy.subframeDecision(url) != NavigationDecision.ALLOW_IN_WEBVIEW
+                            }
                             return when (policy.decision(url)) {
                                 NavigationDecision.ALLOW_IN_WEBVIEW -> false
                                 NavigationDecision.OPEN_EXTERNALLY -> {
-                                    if (request.isForMainFrame) onOpenExternalUrl(url)
+                                    onOpenExternalUrl(url)
                                     true
                                 }
                                 NavigationDecision.REJECT -> true

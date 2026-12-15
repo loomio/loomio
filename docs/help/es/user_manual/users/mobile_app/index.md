@@ -1,20 +1,24 @@
 ---
 sections:
-  introduction: 4599ed9202f2eae9
-  install-the-app: 6446aeb0d38476d4
-  connect-your-server: 370143fcda12e02f
+  introduction: 936880ef6b346107
+  install-the-app: 96c2a765a8b7d34b
+  connect-your-server: c820c86e3ead5b88
   push-notifications: 5895165b2f60303a
 generated:
-  introduction: efa7fe12aa7b86bc
-  install-the-app: 551a9c95b1583976
-  connect-your-server: ae27981907a8a289
+  introduction: a6c2493bcfddb1e1
+  install-the-app: 7b014f61c0f599a6
+  connect-your-server: abff66aa31050b4e
   push-notifications: c033a9fbd0c5b18c
 title: Aplicación móvil
 title_source: 429bbfa117e2f108
 title_generated: bd3472671285448d
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-05'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
+source_revision: b310f8f2343cf3710f9e22801cbfcb63ad6701da
+source_file: docs/help/en/user_manual/users/mobile_app/index.md
+needs_review:
+  connect-your-server: check the interface label "**Configuración **" for "**Settings**"
 ---
 
 <!-- translation-section: introduction -->
@@ -23,19 +27,15 @@ translated:
 
 Usa la aplicación móvil de Loomio para seguir discusiones, votar en propuestas y recibir notificaciones push privadas en tu teléfono o tableta.
 
-Puedes conectar la aplicación a **loomio.com**, **loomio.eu**, **loomio.nz** o al servidor de Loomio alojado por tu organización.
+Puedes conectar la aplicación a **loomio.com** o al servidor de Loomio alojado por tu organización.
 
 <!-- translation-section: install-the-app -->
 
 ## Instalar la aplicación
 
-### iPhone y iPad (beta de iOS)
+### iPhone y iPad
 
-La aplicación de Loomio para iOS está disponible actualmente a través de TestFlight de Apple mientras la versión para la App Store está en revisión:
-
-1. Instala la aplicación **TestFlight** de Apple desde la App Store si aún no la tienes.
-2. Abre la [invitación a la beta de Loomio en TestFlight](https://testflight.apple.com/join/1xhrkX5y) en tu iPhone o iPad.
-3. Selecciona **Aceptar** y luego **Instalar** para descargar Loomio.
+Descarga [Loomio en la App Store de Apple](https://apps.apple.com/app/id6823402785) para iPhone y iPad.
 
 ### Android
 
@@ -45,9 +45,9 @@ Una aplicación complementaria para Android está en pruebas internas y aparecer
 
 ## Conecta tu servidor de Loomio
 
-1. Abre la aplicación de Loomio y elige **loomio.com**, o introduce la dirección de tu servidor de Loomio (por ejemplo, `loomio.eu`, `loomio.nz` o la URL del servidor de Loomio alojado por tu organización).
+1. Abre la aplicación de Loomio y toca **Iniciar sesión en loomio.com**, o elige **Usar otro servidor de Loomio** para introducir la URL alojada por tu organización.
 2. Inicia sesión con tu cuenta de Loomio cuando se te indique.
-3. Para añadir un segundo servidor de Loomio más adelante, abre **Configuración ** → **Configuración móvil** → **Añadir otro servidor**.
+3. Para añadir otro servidor de Loomio más adelante, abre **Configuración** → **Configuración móvil** → **Añadir un servidor de Loomio**.
 
 <!-- translation-section: push-notifications -->
 

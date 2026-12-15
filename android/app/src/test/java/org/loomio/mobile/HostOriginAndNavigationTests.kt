@@ -53,6 +53,16 @@ class HostOriginAndNavigationTests {
         assertEquals(NavigationDecision.OPEN_EXTERNALLY, policy.decision("https://example.com"))
         assertEquals(NavigationDecision.REJECT, policy.decision("javascript:alert(1)"))
         assertEquals(NavigationDecision.REJECT, policy.decision("http://www.loomio.com/dashboard"))
+
+        assertEquals(
+            NavigationDecision.ALLOW_IN_WEBVIEW,
+            policy.subframeDecision("https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b")
+        )
+        assertEquals(NavigationDecision.ALLOW_IN_WEBVIEW, policy.subframeDecision("about:blank"))
+        assertEquals(NavigationDecision.ALLOW_IN_WEBVIEW, policy.subframeDecision("about:srcdoc"))
+        assertEquals(NavigationDecision.REJECT, policy.subframeDecision("http://challenges.cloudflare.com/"))
+        assertEquals(NavigationDecision.REJECT, policy.subframeDecision("javascript:alert(1)"))
+        assertEquals(NavigationDecision.REJECT, policy.subframeDecision("file:///etc/passwd"))
     }
 
     @Test

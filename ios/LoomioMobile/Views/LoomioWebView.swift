@@ -402,6 +402,16 @@ private struct WebContainer: UIViewRepresentable {
                 return
             }
 
+            if navigationAction.targetFrame?.isMainFrame == false {
+                switch policy.subframeDecision(for: url) {
+                case .allowInWebView:
+                    decisionHandler(.allow)
+                case .openExternally, .reject:
+                    decisionHandler(.cancel)
+                }
+                return
+            }
+
             switch policy.decision(for: url) {
             case .allowInWebView:
                 decisionHandler(.allow)

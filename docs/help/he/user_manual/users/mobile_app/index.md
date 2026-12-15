@@ -1,20 +1,22 @@
 ---
 sections:
-  introduction: 4599ed9202f2eae9
-  install-the-app: 6446aeb0d38476d4
-  connect-your-server: 370143fcda12e02f
+  introduction: 936880ef6b346107
+  install-the-app: 96c2a765a8b7d34b
+  connect-your-server: c820c86e3ead5b88
   push-notifications: 5895165b2f60303a
 generated:
-  introduction: 349b01ba33aa3fde
-  install-the-app: 3f1e9591a558e4cc
-  connect-your-server: b2acb959cba63b54
+  introduction: 1ca44c4336e9412f
+  install-the-app: 448a960f5c86798e
+  connect-your-server: 2b664e7d8e8b40d7
   push-notifications: 0b09dda73036be09
 title: האפליקציה לנייד
 title_source: 429bbfa117e2f108
 title_generated: ed8921768204aae1
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-05'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
+source_revision: b310f8f2343cf3710f9e22801cbfcb63ad6701da
+source_file: docs/help/en/user_manual/users/mobile_app/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -23,19 +25,15 @@ translated:
 
 באפליקציית Loomio לנייד ניתן לעקוב אחר דיונים, להצביע על הצעות ולקבל התראות דחיפה פרטיות בטלפון או בטאבלט.
 
-ניתן לחבר את האפליקציה אל **loomio.com**, אל **loomio.eu**, אל **loomio.nz** או אל שרת Loomio באירוח עצמי של הארגון.
+ניתן לחבר את האפליקציה אל **loomio.com** או אל שרת Loomio באירוח עצמי של הארגון.
 
 <!-- translation-section: install-the-app -->
 
 ## התקנת האפליקציה
 
-### iPhone ו-iPad (גרסת בטא ל-iOS)
+### iPhone ו-iPad
 
-אפליקציית Loomio ל-iOS זמינה כעת דרך TestFlight של Apple, בזמן שהגרסה המיועדת ל-App Store נמצאת בבדיקה:
-
-1. יש להתקין את אפליקציית **TestFlight** של Apple מה-App Store אם היא עדיין אינה מותקנת.
-2. יש לפתוח את [ההזמנה לגרסת הבטא של Loomio ב-TestFlight](https://testflight.apple.com/join/1xhrkX5y) ב-iPhone או ב-iPad.
-3. יש לבחור **לְקַבֵּל** ולאחר מכן **התקנה** כדי להוריד את Loomio.
+ניתן להוריד את [Loomio ב-Apple App Store](https://apps.apple.com/app/id6823402785) עבור iPhone ו-iPad.
 
 ### Android
 
@@ -45,9 +43,9 @@ translated:
 
 ## חיבור שרת Loomio
 
-1. יש לפתוח את אפליקציית Loomio ולבחור **loomio.com**, או להזין את כתובת שרת Loomio הרצוי (למשל `loomio.eu`,‏ `loomio.nz` או כתובת השרת באירוח עצמי של הארגון).
+1. יש לפתוח את אפליקציית Loomio ולהקיש על **התחברות אל loomio.com**, או לבחור **שימוש בשרת Loomio אחר** כדי להזין את כתובת ה-URL של השרת באירוח עצמי של הארגון.
 2. יש להתחבר באמצעות חשבון Loomio כשמופיעה בקשה לכך.
-3. כדי להוסיף שרת Loomio נוסף בהמשך, יש לפתוח **הגדרות** → **הגדרות ניידות** → **הוספת שרת נוסף**.
+3. כדי להוסיף שרת Loomio נוסף בהמשך, יש לפתוח **הגדרות** → **הגדרות ניידות** → **הוספת שרת Loomio**.
 
 <!-- translation-section: push-notifications -->
 

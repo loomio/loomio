@@ -35,6 +35,24 @@ class NavigationPolicy(
         return NavigationDecision.OPEN_EXTERNALLY
     }
 
+    fun subframeDecision(destination: String): NavigationDecision {
+        if (decision(destination) == NavigationDecision.ALLOW_IN_WEBVIEW) {
+            return NavigationDecision.ALLOW_IN_WEBVIEW
+        }
+        val normalized = destination.lowercase()
+        if (normalized == "about:blank" || normalized == "about:srcdoc") {
+            return NavigationDecision.ALLOW_IN_WEBVIEW
+        }
+        val uri = runCatching { URI(destination) }.getOrNull() ?: return NavigationDecision.REJECT
+        val scheme = uri.scheme?.lowercase() ?: return NavigationDecision.REJECT
+        val host = uri.host?.lowercase()?.takeIf { it.isNotEmpty() } ?: return NavigationDecision.REJECT
+        return if (scheme == "https" && host.isNotEmpty()) {
+            NavigationDecision.ALLOW_IN_WEBVIEW
+        } else {
+            NavigationDecision.REJECT
+        }
+    }
+
     companion object {
         fun matchesOrigin(first: String, second: String): Boolean {
             val a = runCatching { URI(first) }.getOrNull() ?: return false

@@ -192,6 +192,34 @@ class ConnectionStore(
 
     suspend fun confirmConnection(launchBrowser: (String) -> Unit) {
         val proposal = _uiState.value.connectionProposal ?: return
+        performConnection(proposal, launchBrowser)
+    }
+
+    suspend fun connectDirectly(input: String, launchBrowser: (String) -> Unit) {
+        if (_uiState.value.isConnecting) return
+        val proposal = try {
+            ConnectionLinkParser.proposalForHostInput(input, allowLocalDebug)
+        } catch (e: Exception) {
+            _uiState.update { it.copy(connectionError = e.message ?: "Invalid Loomio host.") }
+            return
+        }
+        val existing = _uiState.value.connections.firstOrNull {
+            NavigationPolicy.matchesOrigin(it.host.origin, proposal.origin)
+        }
+        if (existing != null) {
+            select(existing.host.id)
+            _uiState.update {
+                it.copy(connectionProposal = null, addHostPresented = false, connectionError = null)
+            }
+            return
+        }
+        performConnection(proposal, launchBrowser)
+    }
+
+    private suspend fun performConnection(
+        proposal: ConnectionProposal,
+        launchBrowser: (String) -> Unit
+    ) {
         if (_uiState.value.isConnecting) return
         _uiState.update { it.copy(isConnecting = true, connectionError = null) }
         try {

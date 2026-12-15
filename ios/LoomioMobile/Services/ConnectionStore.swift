@@ -393,7 +393,29 @@ final class ConnectionStore: ObservableObject {
     }
 
     func confirmConnection() async {
-        guard let proposal = connectionProposal, !isConnecting else { return }
+        guard let proposal = connectionProposal else { return }
+        await performConnection(using: proposal)
+    }
+
+    func connectDirectly(to input: String) async {
+        guard !isConnecting else { return }
+        do {
+            connectionError = nil
+            let proposal = try ConnectionLinkParser.proposal(forHostInput: input)
+            if let existing = connections.first(where: { $0.host.origin.matchesOrigin(proposal.origin) }) {
+                select(existing)
+                connectionProposal = nil
+                addHostPresented = false
+                return
+            }
+            await performConnection(using: proposal)
+        } catch {
+            connectionError = (error as? LocalizedError)?.errorDescription ?? error.localizedDescription
+        }
+    }
+
+    private func performConnection(using proposal: ConnectionProposal) async {
+        guard !isConnecting else { return }
         isConnecting = true
         connectionError = nil
         defer { isConnecting = false }

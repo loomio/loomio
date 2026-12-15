@@ -1,20 +1,22 @@
 ---
 sections:
-  introduction: 4599ed9202f2eae9
-  install-the-app: 6446aeb0d38476d4
-  connect-your-server: 370143fcda12e02f
+  introduction: 936880ef6b346107
+  install-the-app: 96c2a765a8b7d34b
+  connect-your-server: c820c86e3ead5b88
   push-notifications: 5895165b2f60303a
 generated:
-  introduction: 3a4dc07265b67af5
-  install-the-app: aa10b7dc8edb818d
-  connect-your-server: 501c8565c9addecd
+  introduction: 4c47812d0e2b539c
+  install-the-app: 86721bfc94cf765b
+  connect-your-server: 7dfa34130f38d357
   push-notifications: 77c998c398cab1b0
 title: Mobilalkalmazás
 title_source: 429bbfa117e2f108
 title_generated: 39e2b02b7ab1ec1b
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-05'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
+source_revision: b310f8f2343cf3710f9e22801cbfcb63ad6701da
+source_file: docs/help/en/user_manual/users/mobile_app/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -23,31 +25,27 @@ translated:
 
 A Loomio mobilalkalmazásával követheted a beszélgetéseket, szavazhatsz a javaslatokról, és privát push értesítéseket kaphatsz a telefonodon vagy táblagépeden.
 
-Az alkalmazást a **loomio.com**, a **loomio.eu**, a **loomio.nz** vagy a szervezeted saját üzemeltetésű Loomio-szerveréhez csatlakoztathatod.
+Az alkalmazást a **loomio.com** szerverhez vagy a szervezeted saját üzemeltetésű Loomio-szerveréhez csatlakoztathatod.
 
 <!-- translation-section: install-the-app -->
 
 ## Az alkalmazás telepítése
 
-### iPhone és iPad (iOS béta)
+### iPhone és iPad
 
-A Loomio iOS-alkalmazása jelenleg az Apple TestFlighton keresztül érhető el, amíg az App Store-os kiadás elbírálás alatt áll:
-
-1. Telepítsd az Apple **TestFlight** alkalmazását az App Store-ból, ha még nincs telepítve.
-2. Nyisd meg a [Loomio TestFlight bétameghívóját](https://testflight.apple.com/join/1xhrkX5y) az iPhone-odon vagy iPadeden.
-3. A Loomio letöltéséhez válaszd az **Elfogad**, majd a **Telepítés** lehetőséget.
+Töltsd le a [Loomio alkalmazást az Apple App Store-ból](https://apps.apple.com/app/id6823402785) iPhone-ra és iPadre.
 
 ### Android
 
-Az androidos kísérőalkalmazás belső tesztelés alatt áll. Amint elérhető lesz a Google Playen, itt is feltüntetjük.
+Az androidos kísérőalkalmazás belső tesztelés alatt áll, és amint elérhető lesz a Google Playen, itt is feltüntetjük.
 
 <!-- translation-section: connect-your-server -->
 
 ## A Loomio-szervered csatlakoztatása
 
-1. Nyisd meg a Loomio alkalmazást, és válaszd a **loomio.com** lehetőséget, vagy add meg a Loomio-szervered címét (például `loomio.eu`, `loomio.nz` vagy a szervezeted saját üzemeltetésű szerverének URL-címét).
+1. Nyisd meg a Loomio alkalmazást, és koppints a **Bejelentkezés a loomio.com-ra** gombra, vagy válaszd a **Másik Loomio-szerver használata** lehetőséget a szervezeted saját üzemeltetésű URL-címének megadásához.
 2. Amikor az alkalmazás kéri, jelentkezz be a Loomio-fiókodba.
-3. Ha később egy második Loomio-szervert is hozzá szeretnél adni, nyisd meg a **Beállítások** → **Mobil beállítások** → **Másik szerver hozzáadása** menüpontot.
+3. Ha később egy másik Loomio-szervert is hozzá szeretnél adni, nyisd meg a **Beállítások** → **Mobil beállítások** → **Loomio-szerver hozzáadása** menüpontot.
 
 <!-- translation-section: push-notifications -->
 

@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 4599ed9202f2eae9
-  install-the-app: 6446aeb0d38476d4
-  connect-your-server: 370143fcda12e02f
+  introduction: 936880ef6b346107
+  install-the-app: 96c2a765a8b7d34b
+  connect-your-server: c820c86e3ead5b88
   push-notifications: 5895165b2f60303a
 generated:
-  introduction: 5d5ce128c4147daa
-  install-the-app: 469110685e410430
-  connect-your-server: c86eb7ef597dad42
+  introduction: 82a240b286136e45
+  install-the-app: 6cce610c11297bf4
+  connect-your-server: 848ba4f4b6a135cb
   push-notifications: 52b02a946b58192d
 title: Mobilioji programėlė
 title_source: 429bbfa117e2f108
 title_generated: d3e38ab2db9f013a
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: b310f8f2343cf3710f9e22801cbfcb63ad6701da
 source_file: docs/help/en/user_manual/users/mobile_app/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-15'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,19 +25,15 @@ translated:
 
 Naudokis „Loomio“ mobiliąja programėle, kad galėtum sekti diskusijas, balsuoti dėl pasiūlymų ir gauti privačius tiesioginius pranešimus savo telefone ar planšetėje.
 
-Programėlę gali prijungti prie **loomio.com**, **loomio.eu**, **loomio.nz** arba savo organizacijos savarankiškai talpinamo „Loomio“ serverio.
+Programėlę gali prijungti prie **loomio.com** arba savo organizacijos savarankiškai talpinamo „Loomio“ serverio.
 
 <!-- translation-section: install-the-app -->
 
 ## Įdiek programėlę
 
-### „iPhone“ ir „iPad“ („iOS“ beta versija)
+### „iPhone“ ir „iPad“
 
-Kol „App Store“ leidimas peržiūrimas, „Loomio“ programėlė „iOS“ įrenginiams šiuo metu pasiekiama per „Apple TestFlight“:
-
-1. Įdiek „Apple“ programėlę **TestFlight** iš „App Store“, jei jos dar neturi.
-2. Savo „iPhone“ arba „iPad“ įrenginyje atidaryk [„Loomio TestFlight“ beta versijos kvietimą](https://testflight.apple.com/join/1xhrkX5y).
-3. Pasirink **Priimti**, o tada **Įdiegti**, kad atsisiųstum „Loomio“.
+Atsisiųsk [„Loomio“ iš „Apple App Store“](https://apps.apple.com/app/id6823402785), skirtą „iPhone“ ir „iPad“.
 
 ### „Android“
 
@@ -47,9 +43,9 @@ Kol „App Store“ leidimas peržiūrimas, „Loomio“ programėlė „iOS“ 
 
 ## Prijunk savo „Loomio“ serverį
 
-1. Atidaryk „Loomio“ programėlę ir pasirink **loomio.com** arba įvesk savo „Loomio“ serverio adresą (pavyzdžiui, `loomio.eu`, `loomio.nz` arba savo organizacijos savarankiškai talpinamo serverio URL).
+1. Atidaryk „Loomio“ programėlę ir bakstelėk **Prisijungti prie loomio.com** arba pasirink **Naudoti kitą „Loomio“ serverį**, kad įvestum savo organizacijos savarankiškai talpinamo serverio URL.
 2. Prisijunk prie savo „Loomio“ paskyros, kai to paprašys.
-3. Jei vėliau norėsi pridėti antrą „Loomio“ serverį, atidaryk **Nustatymai** → **Mobilieji nustatymai** → **Pridėti kitą serverį**.
+3. Jei vėliau norėsi pridėti kitą „Loomio“ serverį, atidaryk **Nustatymai** → **Mobilieji nustatymai** → **Pridėti „Loomio“ serverį**.
 
 <!-- translation-section: push-notifications -->
 

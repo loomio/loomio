@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 4599ed9202f2eae9
-  install-the-app: 6446aeb0d38476d4
-  connect-your-server: 370143fcda12e02f
+  introduction: 936880ef6b346107
+  install-the-app: 96c2a765a8b7d34b
+  connect-your-server: c820c86e3ead5b88
   push-notifications: 5895165b2f60303a
 generated:
-  introduction: 2b9ed6a829e01c8f
-  install-the-app: 46009c0ce27bfe43
-  connect-your-server: 9bae80edbafbbfdf
+  introduction: 41210aace94f749e
+  install-the-app: e89e1b4b66095905
+  connect-your-server: 255fb5539a64b62a
   push-notifications: 5fc1ae05c68a3c9f
 title: Mobilní aplikace
 title_source: 429bbfa117e2f108
 title_generated: fd42a7c7621fc45b
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: b310f8f2343cf3710f9e22801cbfcb63ad6701da
 source_file: docs/help/en/user_manual/users/mobile_app/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,19 +25,15 @@ translated:
 
 Pomocí mobilní aplikace Loomio sleduj diskuse, hlasuj o návrzích a přijímej soukromá push oznámení na telefonu nebo tabletu.
 
-Aplikaci můžeš připojit k **loomio.com**, **loomio.eu**, **loomio.nz** nebo k serveru Loomio, který provozuje tvoje organizace.
+Aplikaci můžeš připojit k **loomio.com** nebo k serveru Loomio, který provozuje tvoje organizace.
 
 <!-- translation-section: install-the-app -->
 
 ## Instalace aplikace
 
-### iPhone a iPad (beta pro iOS)
+### iPhone a iPad
 
-Aplikace Loomio pro iOS je aktuálně dostupná přes Apple TestFlight, zatímco probíhá schvalování vydání v App Storu:
-
-1. Nainstaluj si z App Storu aplikaci **TestFlight** od Applu, pokud ji ještě nemáš.
-2. Na iPhonu nebo iPadu otevři [pozvánku do beta verze Loomio v TestFlight](https://testflight.apple.com/join/1xhrkX5y).
-3. Vyber **Přijmout** a potom **Nainstalovat** a stáhni si Loomio.
+Stáhni si [Loomio v Apple App Storu](https://apps.apple.com/app/id6823402785) pro iPhone a iPad.
 
 ### Android
 
@@ -47,9 +43,9 @@ Doprovodná aplikace pro Android prochází interním testováním. Odkaz sem p�
 
 ## Připojení k serveru Loomio
 
-1. Otevři aplikaci Loomio a vyber **loomio.com** nebo zadej adresu svého serveru Loomio (například `loomio.eu`, `loomio.nz` nebo URL serveru, který provozuje tvoje organizace).
+1. Otevři aplikaci Loomio a klepni na **Přihlásit se k loomio.com**, nebo vyber **Použít jiný server Loomio** a zadej URL serveru, který provozuje tvoje organizace.
 2. Po zobrazení výzvy se přihlas ke svému účtu Loomio.
-3. Pokud chceš později přidat druhý server Loomio, otevři **Nastavení** → **Mobilní nastavení** → **Přidat další server**.
+3. Pokud chceš později přidat další server Loomio, otevři **Nastavení** → **Mobilní nastavení** → **Přidat server Loomio**.
 
 <!-- translation-section: push-notifications -->
 

@@ -1,20 +1,22 @@
 ---
 sections:
-  introduction: 4599ed9202f2eae9
-  install-the-app: 6446aeb0d38476d4
-  connect-your-server: 370143fcda12e02f
+  introduction: 936880ef6b346107
+  install-the-app: 96c2a765a8b7d34b
+  connect-your-server: c820c86e3ead5b88
   push-notifications: 5895165b2f60303a
 generated:
-  introduction: cf64dc75813c337b
-  install-the-app: 76094c0ec402248d
-  connect-your-server: 461fb417f2c4bdbc
+  introduction: c87a2452714461c0
+  install-the-app: a33ef647f6aeb022
+  connect-your-server: 7539bf403f4f087f
   push-notifications: 5ed77573bef2ff29
 title: Mobiilisovellus
 title_source: 429bbfa117e2f108
 title_generated: a52a9a5d095a0dea
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-05'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
+source_revision: b310f8f2343cf3710f9e22801cbfcb63ad6701da
+source_file: docs/help/en/user_manual/users/mobile_app/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -23,19 +25,15 @@ translated:
 
 Loomion mobiilisovelluksella voit seurata keskusteluja, äänestää ehdotuksista ja vastaanottaa yksityisiä push-ilmoituksia puhelimellasi tai tabletillasi.
 
-Voit yhdistää sovelluksen palveluun **loomio.com**, **loomio.eu** tai **loomio.nz** tai organisaatiosi itse ylläpitämään Loomio-palvelimeen.
+Voit yhdistää sovelluksen palveluun **loomio.com** tai organisaatiosi itse ylläpitämään Loomio-palvelimeen.
 
 <!-- translation-section: install-the-app -->
 
 ## Asenna sovellus
 
-### iPhone ja iPad (iOS-beeta)
+### iPhone ja iPad
 
-Loomion iOS-sovellus on tällä hetkellä saatavilla Applen TestFlightin kautta, sillä App Store -julkaisu on vielä tarkistettavana:
-
-1. Asenna Applen **TestFlight**-sovellus App Storesta, jos sinulla ei vielä ole sitä.
-2. Avaa [Loomion TestFlight-beetakutsu](https://testflight.apple.com/join/1xhrkX5y) iPhonellasi tai iPadillasi.
-3. Lataa Loomio valitsemalla **Hyväksyä** ja sitten **Asenna**.
+Lataa [Loomio Apple App Storesta](https://apps.apple.com/app/id6823402785) iPhonelle ja iPadille.
 
 ### Android
 
@@ -45,9 +43,9 @@ Android-sovellus on sisäisessä testauksessa. Linkki siihen lisätään tänne 
 
 ## Yhdistä Loomio-palvelimeesi
 
-1. Avaa Loomio-sovellus ja valitse **loomio.com** tai anna Loomio-palvelimesi osoite (esimerkiksi `loomio.eu`, `loomio.nz` tai organisaatiosi itse ylläpitämän palvelimen URL-osoite).
+1. Avaa Loomio-sovellus ja napauta **Kirjaudu palveluun loomio.com**, tai valitse **Käytä toista Loomio-palvelinta** syöttääksesi organisaatiosi itse ylläpitämän palvelimen URL-osoitteen.
 2. Kirjaudu Loomio-tilillesi pyydettäessä.
-3. Voit lisätä myöhemmin toisen Loomio-palvelimen avaamalla **asetukset** → **Mobiiliasetukset** → **Lisää toinen palvelin**.
+3. Voit lisätä myöhemmin toisen Loomio-palvelimen avaamalla **asetukset** → **Mobiiliasetukset** → **Lisää Loomio-palvelin**.
 
 <!-- translation-section: push-notifications -->
 

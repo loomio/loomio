@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 4599ed9202f2eae9
-  install-the-app: 6446aeb0d38476d4
-  connect-your-server: 370143fcda12e02f
+  introduction: 936880ef6b346107
+  install-the-app: 96c2a765a8b7d34b
+  connect-your-server: c820c86e3ead5b88
   push-notifications: 5895165b2f60303a
 generated:
-  introduction: 353d4be686970dc8
-  install-the-app: a7de5505632ed7ec
-  connect-your-server: 529807fe8b59e5c8
+  introduction: 3d573454cc7b37f7
+  install-the-app: 2e6a35c6121c5fe6
+  connect-your-server: 49a16f3119187e71
   push-notifications: f76f9d757119ab1b
 title: Mobilapp
 title_source: 429bbfa117e2f108
 title_generated: 367364ed3d23c914
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: b310f8f2343cf3710f9e22801cbfcb63ad6701da
 source_file: docs/help/en/user_manual/users/mobile_app/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,19 +25,15 @@ translated:
 
 Bruk Loomios mobilapp til å følge diskusjoner, stemme på forslag og motta private pushvarsler på telefonen eller nettbrettet ditt.
 
-Du kan koble appen til **loomio.com**, **loomio.eu**, **loomio.nz** eller organisasjonens egen Loomio-server.
+Du kan koble appen til **loomio.com** eller organisasjonens egen Loomio-server.
 
 <!-- translation-section: install-the-app -->
 
 ## Installer appen
 
-### iPhone og iPad (iOS-beta)
+### iPhone og iPad
 
-Loomio-appen for iOS er foreløpig tilgjengelig via Apple TestFlight mens App Store-utgivelsen er til vurdering:
-
-1. Installer Apples **TestFlight**-app fra App Store hvis du ikke allerede har den.
-2. Åpne [invitasjonen til Loomio-betaen i TestFlight](https://testflight.apple.com/join/1xhrkX5y) på iPhone eller iPad.
-3. Velg **Godta** og deretter **Installer** for å laste ned Loomio.
+Last ned [Loomio fra Apple App Store](https://apps.apple.com/app/id6823402785) for iPhone og iPad.
 
 ### Android
 
@@ -47,9 +43,9 @@ En tilleggsapp for Android testes internt og blir oppført her så snart den er 
 
 ## Koble til Loomio-serveren din
 
-1. Åpne Loomio-appen og velg **loomio.com**, eller skriv inn adressen til Loomio-serveren din (for eksempel `loomio.eu`, `loomio.nz` eller nettadressen til organisasjonens egen server).
+1. Åpne Loomio-appen og trykk på **Logg inn på loomio.com**, eller velg **Bruk en annen Loomio-server** for å skrive inn nettadressen til organisasjonens egen server.
 2. Logg inn med Loomio-kontoen din når du blir bedt om det.
-3. For å legge til en Loomio-server til senere, åpne **Innstillinger** → **Mobilinnstillinger** → **Legg til en annen server**.
+3. For å legge til en annen Loomio-server senere, åpne **Innstillinger** → **Mobilinnstillinger** → **Legg til en Loomio-server**.
 
 <!-- translation-section: push-notifications -->
 

@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 4599ed9202f2eae9
-  install-the-app: 6446aeb0d38476d4
-  connect-your-server: 370143fcda12e02f
+  introduction: 936880ef6b346107
+  install-the-app: 96c2a765a8b7d34b
+  connect-your-server: c820c86e3ead5b88
   push-notifications: 5895165b2f60303a
 generated:
-  introduction: e453fc7751d16e20
-  install-the-app: 1b181596aae538b8
-  connect-your-server: 969819801b6b904f
+  introduction: c41028167eb26508
+  install-the-app: 707824ed74aad075
+  connect-your-server: 48d9490055fbb7f3
   push-notifications: 8e2076d4d456c56c
 title: Aplicació mòbil
 title_source: 429bbfa117e2f108
 title_generated: '013858c249c7a2db'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: b310f8f2343cf3710f9e22801cbfcb63ad6701da
 source_file: docs/help/en/user_manual/users/mobile_app/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-15'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,19 +25,15 @@ translated:
 
 Fes servir l'aplicació mòbil de Loomio per seguir discussions, votar propostes i rebre notificacions push privades al teu telèfon o tauleta.
 
-Pots connectar l'aplicació a **loomio.com**, **loomio.eu**, **loomio.nz** o al servidor de Loomio allotjat per la teva organització.
+Pots connectar l'aplicació a **loomio.com** o al servidor de Loomio allotjat per la teva organització.
 
 <!-- translation-section: install-the-app -->
 
 ## Instal·la l'aplicació
 
-### iPhone i iPad (beta per a iOS)
+### iPhone i iPad
 
-L'aplicació de Loomio per a iOS està disponible actualment a través d'Apple TestFlight mentre la versió per a l'App Store està en revisió:
-
-1. Instal·la l'aplicació **TestFlight** d'Apple des de l'App Store si encara no la tens.
-2. Obre la [invitació a la beta de Loomio a TestFlight](https://testflight.apple.com/join/1xhrkX5y) al teu iPhone o iPad.
-3. Tria **Acceptar** i després **Instal·la** per descarregar Loomio.
+Descarrega [Loomio a l'Apple App Store](https://apps.apple.com/app/id6823402785) per a iPhone i iPad.
 
 ### Android
 
@@ -47,9 +43,9 @@ Una aplicació complementària per a Android està en fase de proves internes i 
 
 ## Connecta el teu servidor de Loomio
 
-1. Obre l'aplicació de Loomio i tria **loomio.com**, o introdueix l'adreça del teu servidor de Loomio (per exemple, `loomio.eu`, `loomio.nz` o l'URL del servidor allotjat per la teva organització).
+1. Obre l'aplicació de Loomio i toca **Inicia la sessió a loomio.com**, o tria **Fes servir un altre servidor de Loomio** per introduir l'URL del servidor allotjat per la teva organització.
 2. Inicia la sessió amb el teu compte de Loomio quan se't demani.
-3. Per afegir un segon servidor de Loomio més endavant, obre **Configuració** → **Configuració mòbil** → **Afegeix un altre servidor**.
+3. Per afegir un altre servidor de Loomio més endavant, obre **Configuració** → **Configuració mòbil** → **Afegeix un servidor de Loomio**.
 
 <!-- translation-section: push-notifications -->
 
