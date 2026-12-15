@@ -36,11 +36,14 @@ class GroupCalendarService
       end
       events = polls.where(poll_type: 'event').where('event_starts_at < ? AND event_ends_at >= ?', @ends_at, @starts_at)
         .order(:event_starts_at, :id).limit(ITEMS_MAX).map { |poll| event_item(poll) }
-      deadlines = polls.where.not(poll_type: 'event').where(opened_at: ..Time.current, closing_at: @starts_at...@ends_at, closed_at: nil)
-        .order(:closing_at, :id).limit(ITEMS_MAX).map { |poll| deadline_item(poll) }
+      poll_start_sql = 'COALESCE(polls.opened_at, polls.opening_at, polls.created_at)'
+      poll_end_sql = 'COALESCE(polls.closed_at, polls.closing_at, polls.opened_at, polls.opening_at, polls.created_at)'
+      non_event_polls = polls.where.not(poll_type: 'event')
+        .where("#{poll_start_sql} < ? AND #{poll_end_sql} >= ?", @ends_at, @starts_at)
+        .order(Arel.sql("#{poll_start_sql}, polls.id")).limit(ITEMS_MAX).map { |poll| poll_item(poll) }
       reviews = Outcome.latest.where(poll_id: polls.except(:includes).select(:id), review_on: @starts_at.to_date...@ends_at.to_date)
         .includes(poll: {topic: :group}).order(:review_on, :id).limit(ITEMS_MAX).map { |outcome| review_item(outcome) }
-      (events + deadlines + reviews).sort_by { |item| [item[:start], item[:id]] }
+      (events + non_event_polls + reviews).sort_by { |item| [item[:start], item[:id]] }
     end
   end
 
@@ -53,12 +56,15 @@ class GroupCalendarService
      kind: 'event', cancelled: poll.event_cancelled?, group_name: group_name_for(poll), url: poll_url(poll), component: component}.compact
   end
 
-  def deadline_item(poll)
-    name = I18n.t('calendar.deadline', title: poll.title)
-    component = marker(uid: "deadline-#{poll.key}@loomio", name: name, url: poll_url(poll), updated_at: poll.updated_at)
-    component.dtstart = Icalendar::Values::DateTime.new(poll.closing_at.utc, tzid: 'UTC')
-    {id: component.uid.to_s, name: name, start: poll.closing_at.iso8601, end: poll.closing_at.iso8601,
-     timed: true, kind: 'deadline', group_name: group_name_for(poll), url: poll_url(poll), component: component}.compact
+  def poll_item(poll)
+    starts_at = poll.opened_at || poll.opening_at || poll.created_at
+    ends_at = [poll.closed_at || poll.closing_at || starts_at, starts_at].max
+    component = marker(uid: "poll-#{poll.key}@loomio", name: poll.title, url: poll_url(poll), updated_at: poll.updated_at)
+    component.dtstart = EventCalendarService.utc_time(starts_at)
+    component.dtend = EventCalendarService.utc_time(ends_at)
+    kind = poll.closed_at.present? ? 'closed_poll' : 'poll'
+    {id: component.uid.to_s, name: poll.title, start: starts_at.iso8601, end: ends_at.iso8601,
+     timed: true, kind: kind, group_name: group_name_for(poll), url: poll_url(poll), component: component}.compact
   end
 
   def review_item(outcome)

@@ -19,8 +19,7 @@ test('group_calendar', async ({ page, manual: screenshot }) => {
 test('group_calendar_year', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_oatmilk_calendar?view=calendar');
   await expect(page.locator('.group-calendar-panel .v-calendar')).toBeVisible();
-  await page.locator('.group-calendar-panel .v-select').click();
-  await page.locator('.v-overlay--active .v-list-item', { hasText: 'Year' }).click();
+  await page.locator('.group-calendar-view-toggle button', { hasText: 'Year' }).click();
   await expect(page.locator('.group-calendar-year__month')).toHaveCount(12);
   await expect(page.locator('.group-calendar-year__dot').first()).toBeVisible();
   await screenshot.captureElement('groups/calendar/group_calendar_year', '.group-calendar-panel', {
@@ -32,8 +31,9 @@ test('group_calendar_year', async ({ page, manual: screenshot }) => {
 test('group_calendar_subscribe', async ({ page, manual: screenshot }) => {
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto('/dev/setup_manual_oatmilk_calendar?view=calendar');
-  await expect(page.locator('.group-calendar-subscribe')).toBeVisible();
-  await page.locator('.group-calendar-subscribe').click();
+  await expect(page.locator('.group-calendar-menu-btn')).toBeVisible();
+  await page.locator('.group-calendar-menu-btn').click();
+  await page.locator('.v-overlay--active .group-calendar-subscribe').click();
   await expect(page.locator('.group-calendar-subscription .group-calendar-link input')).toHaveValue(/\/calendar\/group\.ics\?token=/);
   await screenshot.captureElement('groups/calendar/group_calendar_subscribe', '.group-calendar-subscription', {
     width: 1280,
@@ -44,8 +44,9 @@ test('group_calendar_subscribe', async ({ page, manual: screenshot }) => {
 test('group_calendar_external', async ({ page, manual: screenshot }) => {
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto('/dev/setup_manual_oatmilk_calendar?view=calendar');
-  await expect(page.locator('.group-calendar-external-btn')).toBeVisible();
-  await page.locator('.group-calendar-external-btn').click();
+  await expect(page.locator('.group-calendar-menu-btn')).toBeVisible();
+  await page.locator('.group-calendar-menu-btn').click();
+  await page.locator('.v-overlay--active .group-calendar-external-btn').click();
   await expect(page.locator('.group-calendar-external-dialog')).toContainText("Local farmers' markets");
   await screenshot.captureElement('groups/calendar/group_calendar_external', '.group-calendar-external-dialog', {
     width: 1280,

@@ -11,10 +11,12 @@ import {
   mdiChevronLeft,
   mdiChevronRight,
   mdiDelete,
+  mdiDotsVertical,
+  mdiLinkVariant,
   mdiOpenInNew,
   mdiRefresh
 } from '@mdi/js';
-import { addDays, addMonths, addWeeks, addYears, endOfMonth, endOfWeek, format, getDay, getDaysInMonth, parseISO, startOfMonth, startOfWeek, startOfYear } from 'date-fns';
+import { addDays, addMonths, addYears, endOfMonth, endOfWeek, format, getDay, getDaysInMonth, parseISO, startOfMonth, startOfWeek, startOfYear } from 'date-fns';
 import { utcToZonedTime } from 'date-fns-tz';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
@@ -79,7 +81,7 @@ const createEventRoute = computed(() => (
     : { path: '/p/new', query: { group_id: group.value.id, template_key: 'event' } }
 ));
 
-const views = computed(() => ['year', 'month', 'week', 'day', 'upcoming'].map(value => ({
+const views = computed(() => ['month', 'year', 'upcoming'].map(value => ({
   title: t('calendar.' + value), value
 })));
 const timeZone = computed(() => Session.user().timeZone);
@@ -101,10 +103,19 @@ const bounds = computed(() => {
       return [start, addYears(start, 1)];
     }
     case 'upcoming': return [selected, addDays(selected, 90)];
-    case 'day': return [selected, addDays(selected, 1)];
-    case 'week': return [startOfWeek(selected), addDays(endOfWeek(selected), 1)];
     default: return [startOfWeek(startOfMonth(selected)), addDays(endOfWeek(endOfMonth(selected)), 1)];
   }
+});
+
+// Watch a primitive range key so clicking days within the same month or year
+// does not trigger redundant network requests.
+const boundsKey = computed(() => `${format(bounds.value[0], 'yyyy-MM-dd')}:${format(bounds.value[1], 'yyyy-MM-dd')}`);
+
+const isCurrentPeriod = computed(() => {
+  const selected = parseISO(day.value);
+  if (view.value === 'year') return format(selected, 'yyyy') === todayKey.slice(0, 4);
+  if (view.value === 'month') return format(selected, 'yyyy-MM') === todayKey.slice(0, 7);
+  return day.value === todayKey;
 });
 
 const headerLabel = computed(() => {
@@ -174,7 +185,7 @@ function selectYearDay(cell) {
     return;
   }
   day.value = cell.key;
-  view.value = 'day';
+  view.value = 'month';
 }
 
 // Track reactive record store updates to polls and outcomes so calendar entries
@@ -209,7 +220,7 @@ async function loadEntries() {
 }
 
 function navigate(direction) {
-  const change = view.value === 'year' ? addYears : view.value === 'month' ? addMonths : view.value === 'week' ? addWeeks : addDays;
+  const change = view.value === 'year' ? addYears : addMonths;
   day.value = format(change(parseISO(day.value), direction), 'yyyy-MM-dd');
 }
 
@@ -224,9 +235,12 @@ function openEntry(_click, context) {
 }
 
 function color(entry) {
-  if (entry.cancelled) return 'secondary';
+  if (entry.cancelled) return 'grey';
   if (entry.kind === 'external') return entry.color || 'teal';
-  return entry.kind === 'event' ? 'primary' : entry.kind === 'deadline' ? 'info' : 'secondary';
+  if (entry.kind === 'event') return 'primary';
+  if (entry.kind === 'poll' || entry.kind === 'deadline') return 'info';
+  if (entry.kind === 'closed_poll') return 'blue-grey';
+  return 'secondary';
 }
 
 function entryIcon(entry) {
@@ -383,7 +397,7 @@ onScopeDispose(() => {
   requestNumber++;
   if (externalRefreshTimer) clearTimeout(externalRefreshTimer);
 });
-watch([bounds, canView, () => group.value?.id, storeRevision], loadEntries, { immediate: true });
+watch([boundsKey, canView, () => group.value?.id, storeRevision], loadEntries, { immediate: true });
 </script>
 
 <template lang="pug">
@@ -395,51 +409,75 @@ section.group-calendar-panel.py-2(:aria-label="t('calendar.calendar')")
   template(v-if="canView")
     .d-flex.flex-wrap.align-center.ga-2.pt-2.pb-3
       v-btn(
+        v-if="view !== 'upcoming'"
         :icon="mdiChevronLeft"
         variant="tonal"
         size="small"
         :aria-label="t('calendar.previous')"
         @click="navigate(-1)"
       )
+      v-btn.group-calendar-header-btn(
+        v-if="view === 'month'"
+        variant="text"
+        class="text-title-medium text-none px-2"
+        @click="view = 'year'"
+      ) {{ headerLabel }}
+      span.text-title-medium.mx-1(v-else-if="view === 'year'") {{ headerLabel }}
       v-btn(
-        variant="tonal"
-        size="small"
-        @click="day = format(new Date(), 'yyyy-MM-dd')"
-      ) {{ t('calendar.today') }}
-      v-btn(
+        v-if="view !== 'upcoming'"
         :icon="mdiChevronRight"
         variant="tonal"
         size="small"
         :aria-label="t('calendar.next')"
         @click="navigate(1)"
       )
-      span.text-title-medium.mx-1 {{ headerLabel }}
-      v-select(
+      v-btn(
+        v-if="!isCurrentPeriod"
+        variant="tonal"
+        size="small"
+        @click="day = todayKey"
+      ) {{ t('calendar.today') }}
+      v-btn-toggle.group-calendar-view-toggle(
         v-model="view"
-        :items="views"
-        :label="t('calendar.view')"
+        mandatory
         density="compact"
         variant="outlined"
-        hide-details
-        style="max-width: 160px"
+        divided
       )
+        v-btn(
+          v-for="item in views"
+          :key="item.value"
+          :value="item.value"
+          size="small"
+        ) {{ item.title }}
       v-spacer
-      v-btn.group-calendar-external-btn(
-        v-if="canManageExternalCalendars"
-        variant="tonal"
-        @click="openExternalDialog"
-      ) {{ t('calendar.external_calendars') }}
-      v-btn.group-calendar-subscribe(
-        v-if="!dashboard"
-        variant="tonal"
-        @click="subscriptionOpen = true; loadSubscription()"
-      ) {{ t('calendar.subscribe') }}
       v-btn.group-calendar-create-event(
         v-if="canCreateEvent"
         color="primary"
         variant="elevated"
         :to="createEventRoute"
       ) {{ t('calendar.create_event') }}
+      v-menu(v-if="!dashboard")
+        template(#activator="{ props }")
+          v-btn.group-calendar-menu-btn(
+            v-bind="props"
+            :icon="mdiDotsVertical"
+            variant="tonal"
+            size="small"
+            :aria-label="t('calendar.calendar')"
+          )
+        v-list(density="compact")
+          v-list-item.group-calendar-subscribe(
+            :prepend-icon="mdiLinkVariant"
+            :title="t('calendar.subscribe')"
+            @click="subscriptionOpen = true; loadSubscription()"
+          )
+          v-list-item.group-calendar-external-btn(
+            v-if="canManageExternalCalendars"
+            :prepend-icon="mdiCalendarImport"
+            :title="t('calendar.external_calendars')"
+            @click="openExternalDialog"
+          )
     v-card(variant="flat")
       .px-4.pt-3.pb-1.text-body-small.text-medium-emphasis {{ timeZone }}
       v-progress-linear(v-if="isLoading" indeterminate :aria-label="t('common.loading')")

@@ -81,10 +81,23 @@ describe('group calendar', () => {
       VTooltip: {template: '<div><slot name="activator" :props="{}" /></div>'}
     }}});
     await flushPromises();
-    wrapper.findComponent({name: 'VSelect'}).vm.$emit('update:modelValue', 'year');
+    wrapper.findComponent({name: 'VBtnToggle'}).vm.$emit('update:modelValue', 'year');
     await flushPromises();
     expect(wrapper.findAll('.group-calendar-year__month')).toHaveLength(12);
     expect(wrapper.findAll('.group-calendar-year__day--has-events').length).toBeGreaterThan(0);
+    wrapper.unmount();
+  });
+
+  it('does not re-fetch when selecting another day inside the same month', async () => {
+    const wrapper = shallowMount(GroupCalendar, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
+    await flushPromises();
+    expect(mocks.get).toHaveBeenCalledTimes(1);
+    const calendar = wrapper.findComponent({name: 'VCalendar'});
+    const today = new Date();
+    const otherDay = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${today.getDate() === 15 ? '16' : '15'}`;
+    calendar.vm.$emit('update:modelValue', otherDay);
+    await flushPromises();
+    expect(mocks.get).toHaveBeenCalledTimes(1);
     wrapper.unmount();
   });
 });

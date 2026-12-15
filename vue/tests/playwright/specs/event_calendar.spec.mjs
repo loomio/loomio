@@ -23,11 +23,11 @@ test('shows the group calendar, provides a working subscription, and lets member
   await expect(page.locator('.group-cards__calendar')).toHaveClass(/group-cards__card--active/);
   await expect(page.locator('.group-calendar-panel .v-calendar')).toBeVisible();
 
-  await page.locator('.group-calendar-panel .v-select').click();
-  await page.locator('.v-overlay--active .v-list-item', { hasText: 'Upcoming' }).click();
+  await page.locator('.group-calendar-view-toggle button', { hasText: 'Upcoming' }).click();
   await expect(page.locator('.group-calendar-panel')).toContainText('Community gathering');
 
-  await page.locator('.group-calendar-subscribe').click();
+  await page.locator('.group-calendar-menu-btn').click();
+  await page.locator('.v-overlay--active .group-calendar-subscribe').click();
   const linkInput = page.locator('.group-calendar-subscription .group-calendar-link input');
   await expect(linkInput).toHaveValue(/\/calendar\/group\.ics\?token=/);
   const feedUrl = await linkInput.inputValue();
