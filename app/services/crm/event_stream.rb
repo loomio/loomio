@@ -7,26 +7,19 @@ module Crm
     Batch = Struct.new(:last_id, :last_sort, :events, keyword_init: true)
 
     # Every event carries a top-level group_id (the loomio group it belongs to,
-    # directly or indirectly; NULL for account-level events like signup/session).
-    # Sendwich resolves that to a surrogate organization_id.
+    # directly or indirectly). CRM resolves that to a surrogate organization_id.
     #
     # meta_json is kept lean — ids, enums and flags only. We do NOT copy
-    # discussion/poll titles or bodies (needs customer permission). The one
-    # exception is the low-volume groups stream, which carries group name /
-    # handle so CRM can populate the organization record (never group description).
+    # discussion/poll titles or bodies, group descriptions, session IPs, or
+    # ordinary (non-admin) member names/emails. Contact identity (email/name) is
+    # sent only for group creators, group admins, and subscription owners;
+    # activity and membership streams carry an opaque participant_key so CRM can
+    # count distinct active participants without storing member PII.
+    def self.participant_key_sql(user_id_expr)
+      "CASE WHEN #{user_id_expr} IS NOT NULL THEN substr(encode(sha256(convert_to('participant:' || #{user_id_expr}::text, 'UTF8')), 'hex'), 1, 16) END"
+    end
+
     STREAMS = [
-      Stream.new(name: "users", id_column: "users.id", sql: <<~SQL.squish),
-        SELECT users.id AS cursor_id,
-               'user:' || users.id AS external_id,
-               'signup' AS kind,
-               users.created_at AS occurred_at,
-               users.email AS person_email,
-               users.name AS person_name,
-               NULL::integer AS group_id,
-               jsonb_build_object('user_id', users.id) AS meta_json
-        FROM users
-        WHERE users.email IS NOT NULL AND users.created_at IS NOT NULL
-      SQL
       Stream.new(name: "groups", id_column: "groups.id", sql: <<~SQL.squish),
         SELECT groups.id AS cursor_id,
                'group:' || groups.id AS external_id,
@@ -43,7 +36,9 @@ module Crm
                  'full_name', groups.full_name,
                  'handle', groups.handle,
                  'category', groups.category,
-                 'subscription_id', groups.subscription_id
+                 'subscription_id', groups.subscription_id,
+                 'user_id', groups.creator_id,
+                 'participant_key', #{participant_key_sql("groups.creator_id")}
                ) AS meta_json
         FROM groups
         LEFT JOIN users creators ON creators.id = groups.creator_id
@@ -65,6 +60,7 @@ module Crm
                groups.id AS group_id,
                jsonb_build_object(
                  'subscription_id', subscriptions.id,
+                 'user_id', subscriptions.owner_id,
                  'plan', COALESCE(subscriptions.plan, 'free'),
                  'state', COALESCE(subscriptions.state, 'active'),
                  'payment_method', COALESCE(NULLIF(subscriptions.payment_method, ''), 'none'),
@@ -93,7 +89,7 @@ module Crm
                groups.id AS group_id,
                jsonb_build_object(
                  'admins', COALESCE(
-                   jsonb_agg(jsonb_build_object('email', users.email, 'name', users.name))
+                   jsonb_agg(jsonb_build_object('email', users.email, 'name', users.name, 'user_id', users.id))
                      FILTER (WHERE memberships.admin = TRUE AND memberships.revoked_at IS NULL AND users.email IS NOT NULL),
                    '[]'::jsonb
                  )
@@ -109,20 +105,14 @@ module Crm
                'membership:' || memberships.id || CASE WHEN memberships.inviter_id IS NULL THEN ':joined' ELSE ':invited' END AS external_id,
                CASE WHEN memberships.inviter_id IS NULL THEN 'member_joined' ELSE 'member_invited' END AS kind,
                memberships.created_at AS occurred_at,
-               COALESCE(inviters.email, members.email) AS person_email,
-               COALESCE(inviters.name, members.name) AS person_name,
+               NULL::text AS person_email,
+               NULL::text AS person_name,
                memberships.group_id AS group_id,
                jsonb_build_object(
                  'membership_id', memberships.id,
-                 'actor_id', inviters.id,
-                 'invitee_id', members.id,
-                 'invitee_email', members.email,
-                 'invitee_name', members.name,
-                 'user_id', memberships.user_id
+                 'participant_key', #{participant_key_sql("COALESCE(memberships.inviter_id, memberships.user_id)")}
                ) AS meta_json
         FROM memberships
-        LEFT JOIN users members ON members.id = memberships.user_id
-        LEFT JOIN users inviters ON inviters.id = memberships.inviter_id
         WHERE memberships.created_at IS NOT NULL
       SQL
       Stream.new(name: "membership_acceptances", id_column: "notifications.id", sql: <<~SQL.squish),
@@ -130,16 +120,15 @@ module Crm
                'loomio_notification:' || notifications.id AS external_id,
                'membership_accepted' AS kind,
                notifications.created_at AS occurred_at,
-               members.email AS person_email,
-               members.name AS person_name,
+               NULL::text AS person_email,
+               NULL::text AS person_name,
                memberships.group_id AS group_id,
                jsonb_build_object(
                  'membership_id', memberships.id,
-                 'user_id', memberships.user_id
+                 'participant_key', #{participant_key_sql("memberships.user_id")}
                ) AS meta_json
         FROM notifications
         INNER JOIN memberships ON notifications.subject_type = 'Membership' AND notifications.subject_id = memberships.id
-        LEFT JOIN users members ON members.id = memberships.user_id
         WHERE notifications.kind = 'invitation_accepted' AND notifications.created_at IS NOT NULL
       SQL
       Stream.new(name: "membership_revocations", id_column: "memberships.id", time_cursor: true, sql: <<~SQL.squish),
@@ -147,19 +136,14 @@ module Crm
                'membership:' || memberships.id || ':revoked' AS external_id,
                'membership_revoked' AS kind,
                memberships.revoked_at AS occurred_at,
-               members.email AS person_email,
-               members.name AS person_name,
+               NULL::text AS person_email,
+               NULL::text AS person_name,
                memberships.group_id AS group_id,
                jsonb_build_object(
                  'membership_id', memberships.id,
-                 'user_id', memberships.user_id,
-                 'revoker_id', revokers.id,
-                 'revoker_email', revokers.email,
-                 'revoker_name', revokers.name
+                 'participant_key', #{participant_key_sql("memberships.user_id")}
                ) AS meta_json
         FROM memberships
-        LEFT JOIN users members ON members.id = memberships.user_id
-        LEFT JOIN users revokers ON revokers.id = memberships.revoker_id
         WHERE memberships.revoked_at IS NOT NULL
       SQL
       Stream.new(name: "discussions", id_column: "discussions.id", sql: <<~SQL.squish),
@@ -167,15 +151,15 @@ module Crm
                'discussion:' || discussions.id AS external_id,
                'discussion_created' AS kind,
                discussions.created_at AS occurred_at,
-               authors.email AS person_email,
-               authors.name AS person_name,
+               NULL::text AS person_email,
+               NULL::text AS person_name,
                topics.group_id AS group_id,
                jsonb_build_object(
                  'discussion_id', discussions.id,
-                 'topic_id', discussions.topic_id
+                 'topic_id', discussions.topic_id,
+                 'participant_key', #{participant_key_sql("discussions.author_id")}
                ) AS meta_json
         FROM discussions
-        LEFT JOIN users authors ON authors.id = discussions.author_id
         LEFT JOIN topics ON topics.id = discussions.topic_id
         WHERE discussions.created_at IS NOT NULL AND discussions.discarded_at IS NULL
       SQL
@@ -184,16 +168,16 @@ module Crm
                'poll:' || polls.id AS external_id,
                'poll_created' AS kind,
                polls.created_at AS occurred_at,
-               authors.email AS person_email,
-               authors.name AS person_name,
+               NULL::text AS person_email,
+               NULL::text AS person_name,
                topics.group_id AS group_id,
                jsonb_build_object(
                  'poll_id', polls.id,
                  'poll_type', polls.poll_type,
-                 'topic_id', polls.topic_id
+                 'topic_id', polls.topic_id,
+                 'participant_key', #{participant_key_sql("polls.author_id")}
                ) AS meta_json
         FROM polls
-        LEFT JOIN users authors ON authors.id = polls.author_id
         LEFT JOIN topics ON topics.id = polls.topic_id
         WHERE polls.created_at IS NOT NULL AND polls.discarded_at IS NULL
       SQL
@@ -202,17 +186,17 @@ module Crm
                'outcome:' || outcomes.id AS external_id,
                'poll_outcome_created' AS kind,
                outcomes.created_at AS occurred_at,
-               authors.email AS person_email,
-               authors.name AS person_name,
+               NULL::text AS person_email,
+               NULL::text AS person_name,
                topics.group_id AS group_id,
                jsonb_build_object(
                  'outcome_id', outcomes.id,
                  'poll_id', outcomes.poll_id,
                  'poll_type', polls.poll_type,
-                 'topic_id', polls.topic_id
+                 'topic_id', polls.topic_id,
+                 'participant_key', #{participant_key_sql("outcomes.author_id")}
                ) AS meta_json
         FROM outcomes
-        LEFT JOIN users authors ON authors.id = outcomes.author_id
         LEFT JOIN polls ON polls.id = outcomes.poll_id
         LEFT JOIN topics ON topics.id = polls.topic_id
         WHERE outcomes.created_at IS NOT NULL
@@ -222,17 +206,17 @@ module Crm
                'stance:' || stances.id AS external_id,
                'vote_cast' AS kind,
                stances.cast_at AS occurred_at,
-               participants.email AS person_email,
-               participants.name AS person_name,
+               NULL::text AS person_email,
+               NULL::text AS person_name,
                topics.group_id AS group_id,
                jsonb_build_object(
                  'stance_id', stances.id,
                  'poll_id', stances.poll_id,
                  'poll_type', polls.poll_type,
-                 'topic_id', polls.topic_id
+                 'topic_id', polls.topic_id,
+                 'participant_key', #{participant_key_sql("stances.participant_id")}
                ) AS meta_json
         FROM stances
-        LEFT JOIN users participants ON participants.id = stances.participant_id
         LEFT JOIN polls ON polls.id = stances.poll_id
         LEFT JOIN topics ON topics.id = polls.topic_id
         WHERE stances.cast_at IS NOT NULL AND stances.redacted_at IS NULL
@@ -247,6 +231,7 @@ module Crm
                owner_groups.id AS group_id,
                jsonb_build_object(
                  'subscription_id', subscriptions.id,
+                 'user_id', subscriptions.owner_id,
                  'plan', subscriptions.plan,
                  'state', subscriptions.state,
                  'payment_method', subscriptions.payment_method,
@@ -270,6 +255,7 @@ module Crm
                owner_groups.id AS group_id,
                jsonb_build_object(
                  'subscription_id', subscriptions.id,
+                 'user_id', subscriptions.owner_id,
                  'plan', subscriptions.plan,
                  'state', subscriptions.state,
                  'payment_method', subscriptions.payment_method,
@@ -290,6 +276,7 @@ module Crm
                owner_groups.id AS group_id,
                jsonb_build_object(
                  'subscription_id', subscriptions.id,
+                 'user_id', subscriptions.owner_id,
                  'plan', subscriptions.plan,
                  'state', subscriptions.state,
                  'payment_method', subscriptions.payment_method,
@@ -314,6 +301,7 @@ module Crm
                owner_groups.id AS group_id,
                jsonb_build_object(
                  'subscription_id', subscriptions.id,
+                 'user_id', subscriptions.owner_id,
                  'plan', subscriptions.plan,
                  'state', subscriptions.state,
                  'payment_method', subscriptions.payment_method,
@@ -329,16 +317,16 @@ module Crm
                'comment:' || comments.id AS external_id,
                'comment_created' AS kind,
                comments.created_at AS occurred_at,
-               authors.email AS person_email,
-               authors.name AS person_name,
+               NULL::text AS person_email,
+               NULL::text AS person_name,
                topics.group_id AS group_id,
                jsonb_build_object(
                  'comment_id', comments.id,
                  'topic_id', topics.id,
-                 'discussion_id', CASE WHEN topics.topicable_type = 'Discussion' THEN topics.topicable_id END
+                 'discussion_id', CASE WHEN topics.topicable_type = 'Discussion' THEN topics.topicable_id END,
+                 'participant_key', #{participant_key_sql("comments.user_id")}
                ) AS meta_json
         FROM comments
-        LEFT JOIN users authors ON authors.id = comments.user_id
         LEFT JOIN topic_items ON topic_items.itemable_type = 'Comment' AND topic_items.itemable_id = comments.id
         LEFT JOIN topic_items parent_topic_items ON comments.parent_type = 'Comment' AND parent_topic_items.itemable_type = 'Comment' AND parent_topic_items.itemable_id = comments.parent_id
         LEFT JOIN discussions parent_discussions ON comments.parent_type = 'Discussion' AND parent_discussions.id = comments.parent_id
@@ -350,18 +338,18 @@ module Crm
                'reaction:' || reactions.id AS external_id,
                'reaction_created' AS kind,
                reactions.created_at AS occurred_at,
-               reactors.email AS person_email,
-               reactors.name AS person_name,
+               NULL::text AS person_email,
+               NULL::text AS person_name,
                topics.group_id AS group_id,
                jsonb_build_object(
                  'reaction_id', reactions.id,
                  'reaction', reactions.reaction,
                  'reactable_type', reactions.reactable_type,
                  'reactable_id', reactions.reactable_id,
-                 'topic_id', topics.id
+                 'topic_id', topics.id,
+                 'participant_key', #{participant_key_sql("reactions.user_id")}
                ) AS meta_json
         FROM reactions
-        LEFT JOIN users reactors ON reactors.id = reactions.user_id
         LEFT JOIN topic_items ON topic_items.itemable_type = reactions.reactable_type AND topic_items.itemable_id = reactions.reactable_id
         LEFT JOIN discussions reacted_discussions ON reactions.reactable_type = 'Discussion' AND reacted_discussions.id = reactions.reactable_id
         LEFT JOIN polls reacted_polls ON reactions.reactable_type = 'Poll' AND reacted_polls.id = reactions.reactable_id
@@ -375,40 +363,22 @@ module Crm
         LEFT JOIN topics ON topics.id = COALESCE(topic_items.topic_id, reacted_discussions.topic_id, reacted_polls.topic_id, stance_polls.topic_id, outcome_polls.topic_id, reacted_parent_items.topic_id, reacted_parent_discussions.topic_id)
         WHERE reactions.created_at IS NOT NULL
       SQL
-      Stream.new(name: "chatbots", id_column: "chatbots.id", sql: <<~SQL.squish),
+      Stream.new(name: "chatbots", id_column: "chatbots.id", sql: <<~SQL.squish)
         SELECT chatbots.id AS cursor_id,
                'chatbot:' || chatbots.id AS external_id,
                'added_chatbot' AS kind,
                chatbots.created_at AS occurred_at,
-               authors.email AS person_email,
-               authors.name AS person_name,
+               NULL::text AS person_email,
+               NULL::text AS person_name,
                chatbots.group_id AS group_id,
                jsonb_build_object(
                  'chatbot_id', chatbots.id,
-                 'author_id', chatbots.author_id,
                  'kind', chatbots.kind,
-                 'webhook_kind', chatbots.webhook_kind
+                 'webhook_kind', chatbots.webhook_kind,
+                 'participant_key', #{participant_key_sql("chatbots.author_id")}
                ) AS meta_json
         FROM chatbots
-        LEFT JOIN users authors ON authors.id = chatbots.author_id
         WHERE chatbots.created_at IS NOT NULL
-      SQL
-      Stream.new(name: "sessions", id_column: "sessions.id", sql: <<~SQL.squish)
-        SELECT sessions.id AS cursor_id,
-               'session:' || sessions.id AS external_id,
-               'session_started' AS kind,
-               sessions.created_at AS occurred_at,
-               users.email AS person_email,
-               users.name AS person_name,
-               NULL::integer AS group_id,
-               jsonb_build_object(
-                 'session_id', sessions.id,
-                 'user_id', sessions.user_id,
-                 'ip_address', sessions.ip_address
-               ) AS meta_json
-        FROM sessions
-        LEFT JOIN users ON users.id = sessions.user_id
-        WHERE sessions.created_at IS NOT NULL
       SQL
     ].index_by(&:name).freeze
 

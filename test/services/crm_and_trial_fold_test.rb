@@ -38,11 +38,36 @@ class CrmAndTrialFoldTest < ActiveSupport::TestCase
 
   test "Crm::EventStream groups stream does not include group description" do
     group = groups(:group)
-    group.update!(description: "Private customer group content")
+    group.update!(creator: users(:user), description: "Private customer group content")
     batch = Crm::EventStream.new.batch(stream_name: "groups", after_id: 0, limit: 50)
     event = batch.events.find { |e| e[:group_id] == group.id }
     assert event, "expected group event"
     refute event[:meta_json].key?("description"), "group description must not be sent to CRM"
+    assert event[:meta_json]["participant_key"].present?, "group creator should have an opaque participant_key"
+  end
+
+  test "Crm::EventStream omits users and sessions streams and strips member PII from activity streams" do
+    stream = Crm::EventStream.new
+    refute_includes stream.stream_names, "users"
+    refute_includes stream.stream_names, "sessions"
+
+    batch = stream.batch(stream_name: "discussions", after_id: 0, limit: 50)
+    assert batch.events.any?, "expected discussion events in fixtures"
+    batch.events.each do |event|
+      assert_nil event[:person_email]
+      assert_nil event[:person_name]
+      assert event[:meta_json]["participant_key"].present?
+    end
+
+    membership_batch = stream.batch(stream_name: "membership_invitations", after_id: 0, limit: 50)
+    assert membership_batch.events.any?, "expected membership events in fixtures"
+    membership_batch.events.each do |event|
+      assert_nil event[:person_email]
+      assert_nil event[:person_name]
+      refute event[:meta_json].key?("invitee_email")
+      refute event[:meta_json].key?("invitee_name")
+      assert event[:meta_json]["participant_key"].present?
+    end
   end
 
   test "TrialService starts a trial on new parent groups when LOOMIO_SUBSCRIPTIONS and LOOMIO_TRIAL_DAYS are set" do
