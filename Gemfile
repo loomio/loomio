@@ -4,7 +4,7 @@ ruby file: '.ruby-version'
 gem 'rails', github: 'rails/rails', branch: 'main'
 # Active Support 8.1 passes JSON.parse options as a positional hash, which json 3 rejects.
 gem 'json', '< 3'
-gem 'uri', '1.1.2'
+gem 'uri', '1.1.3'
 gem 'rake'
 gem 'pg'
 gem 'phlex-rails'
