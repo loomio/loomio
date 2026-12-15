@@ -1,11 +1,13 @@
-name: Glenwood Lofts Owners Association
+name: Loomhouse Lofts
 description: |
-  Welcome to the **Glenwood Lofts Owners Association** example group—a 32-unit condominium and strata community using Loomio for Board motions between meetings, contractor quotes, quarterly Council reports, and Annual General Meeting (AGM) pre-voting.
+  Welcome to the **Loomhouse Lofts** example group—a 32-unit condominium and strata community using Loomio for Board motions between meetings, contractor quotes, quarterly Council reports, and Annual General Meeting (AGM) pre-voting.
 
   Browse the threads below to see how an 8-motion AGM, a contractor quote with PDF attachment, and a policy revision all stay in one permanent, searchable record.
+
+  *Inspired by real housing communities on Loomio, including [Coliving Semkovo](https://www.loomio.com/blog/2026/02/27/semkovo-cooperative-governance/), where 130 co-op owners across 32 countries have made over a hundred shared building decisions together without needing to be in the same room.*
 group_privacy: closed
 membership_granted_upon: invitation
-cover_photo: config/demo_groups/assets/housing-cover.jpg
+cover_photo: config/demo_groups/assets/housing-cover.png
 logo: config/demo_groups/assets/housing-logo.jpg
 facilitator: elena
 
@@ -84,7 +86,7 @@ discussions:
     title: "Start here: Explore this HOA & Strata example group"
     tags: [Start here]
     description: |
-      Welcome to **Glenwood Lofts**, an example condo and strata community group.
+      Welcome to **Loomhouse Lofts**, an example condo and strata community group.
 
       ### What to explore in this group
       - **Notice of AGM and Voting:** All 8 statutory AGM motions in **one** thread (use the right-hand **Jump to** sidebar to navigate by agenda item), with formal resolution tables, outcomes, and attached financial statements.
@@ -104,10 +106,10 @@ discussions:
     title: Notice of AGM and Voting — Annual General Meeting
     tags: [AGM]
     files:
-      - config/demo_groups/assets/Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf
+      - config/demo_groups/assets/Loomhouse-Lofts-2026-AGM-Notice-and-Budget.pdf
     description_format: html
     description: |
-      <h2>The Owners of Glenwood Lofts</h2>
+      <h2>The Owners of Loomhouse Lofts</h2>
       <p><strong>Owners Association Scheme:</strong> GL-4082<br>
       <strong>Annual General Meeting:</strong> Wednesday, 7:00 PM (Hybrid: Courtyard Lounge &amp; Zoom)<br>
       <strong>Online pre-voting closes:</strong> Tuesday, 7:00 PM (24 hours before the live meeting)</p>
@@ -130,7 +132,7 @@ discussions:
     description_format: html
     description: |
       <p>Three courtyard pathway fixtures have failed and the west stairwell needs repainting before winter. @tariq_glenwood and I collected three quotes from licensed contractors so the Board can approve one between monthly meetings (BrightPath's itemized PDF quote is attached below).</p>
-      <p><img src="demo-asset:config/demo_groups/assets/housing-courtyard-lighting.jpg" alt="Glenwood Lofts brick courtyard walkway and overhead pathway lighting"></p>
+      <p><img src="demo-asset:config/demo_groups/assets/housing-courtyard-lighting.jpg" alt="Loomhouse Lofts brick courtyard walkway and overhead pathway lighting"></p>
       <table><thead><tr><th>Contractor</th><th>Scope</th><th>Quote</th><th>Availability</th></tr></thead><tbody>
       <tr><td><strong>BrightPath Electrical &amp; Paint</strong></td><td>Replace 6 LED fixtures + west stairwell repaint (2-yr warranty)</td><td>$6,450</td><td>Next week</td></tr>
       <tr><td>Metro Strata Services</td><td>Replace 6 fixtures + repaint</td><td>$7,900</td><td>In 3 weeks</td></tr>
@@ -279,7 +281,7 @@ polls:
     details: |
       | Motion | Proposed Resolution | Supporting Documents |
       |---|---|---|
-      | **Consideration of Statement of Accounts** | That the Statement of Accounts for the period 1 July 2025 to 30 June 2026, showing net assets of **$48,620.00**, be adopted as presented. *Resolution Type: Ordinary* | Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf |
+      | **Consideration of Statement of Accounts** | That the Statement of Accounts for the period 1 July 2025 to 30 June 2026, showing net assets of **$48,620.00**, be adopted as presented. *Resolution Type: Ordinary* | Loomhouse-Lofts-2026-AGM-Notice-and-Budget.pdf |
     options: [agree, abstain, disagree]
     quorum_pct: 50
     closing_in_days: 7
@@ -379,7 +381,7 @@ polls:
     details: |
       | Motion | Proposed Resolution | Supporting Documents |
       |---|---|---|
-      | **Administrative Fund Budget** | That the Administrative Fund operating budget of **$150,000** for 2026 be adopted as presented. *Resolution Type: Ordinary* | Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf |
+      | **Administrative Fund Budget** | That the Administrative Fund operating budget of **$150,000** for 2026 be adopted as presented. *Resolution Type: Ordinary* | Loomhouse-Lofts-2026-AGM-Notice-and-Budget.pdf |
     options: [agree, abstain, disagree]
     quorum_pct: 50
     hide_results: until_closed
@@ -398,7 +400,7 @@ polls:
     details: |
       | Motion | Proposed Resolution | Supporting Documents |
       |---|---|---|
-      | **Administrative Fund Levies** | That quarterly Administrative Fund levies totalling **$150,000** be payable in four equal installments in accordance with unit entitlement. *Resolution Type: Ordinary* | Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf |
+      | **Administrative Fund Levies** | That quarterly Administrative Fund levies totalling **$150,000** be payable in four equal installments in accordance with unit entitlement. *Resolution Type: Ordinary* | Loomhouse-Lofts-2026-AGM-Notice-and-Budget.pdf |
     options: [agree, abstain, disagree]
     quorum_pct: 50
     closing_in_days: 7
@@ -416,7 +418,7 @@ polls:
     details: |
       | Motion | Proposed Resolution | Supporting Documents |
       |---|---|---|
-      | **Reserve Fund Levies** | That annual Reserve Fund contributions be set at **$34,000** (+3% over 2025) to fund the 10-year roof and elevator capital plan. *Resolution Type: Ordinary* | Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf |
+      | **Reserve Fund Levies** | That annual Reserve Fund contributions be set at **$34,000** (+3% over 2025) to fund the 10-year roof and elevator capital plan. *Resolution Type: Ordinary* | Loomhouse-Lofts-2026-AGM-Notice-and-Budget.pdf |
     options: [agree, abstain, disagree]
     quorum_pct: 50
     closing_in_days: 7

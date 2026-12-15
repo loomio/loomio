@@ -1,11 +1,13 @@
-name: Kestrel Systems
+name: Warp & Weft Co-op
 description: |
-  Welcome to the **Kestrel Systems** example group—a 120-person distributed, worker-owned open-source software and product consultancy operating with a flat hierarchy across Europe and the Americas.
+  Welcome to the **Warp & Weft Co-op** example group—a 120-person distributed, worker-owned open-source software and product consultancy operating with a flat hierarchy across Europe and the Americas.
 
   Explore how a self-managing company runs its **async General Assembly**, **Role Advice Processes**, **Consent decisions** ("safe enough to try, not unanimous"), collaborative R&D budgeting, and **Annual Company Retreats** in Loomio without middle managers.
+
+  *Inspired by two teams who have deeply shaped Loomio: [Igalia](https://www.loomio.com/blog/2022/09/19/igalia/), a 120-person open-source software co-op who run their company by General Assembly and have sponsored Loomio's development for years, and our good friends at [Raise](https://www.loomio.com/blog/2026/02/27/raise-self-management-journey/), who have been an influential voice from an early stage.*
 group_privacy: closed
 membership_granted_upon: invitation
-cover_photo: config/demo_groups/assets/cooperatives-cover.jpg
+cover_photo: config/demo_groups/assets/cooperatives-cover.png
 logo: config/demo_groups/assets/cooperatives-logo.jpg
 facilitator: sofia
 
@@ -85,7 +87,7 @@ discussions:
     pinned: true
     tags: [Start here]
     description: |
-      Welcome to **Kestrel Systems**—our shared async decision space for 120 engineers, designers, and operations stewards across Europe and the Americas.
+      Welcome to **Warp & Weft Co-op**—our shared async decision space for 120 engineers, designers, and operations stewards across Europe and the Americas.
 
       We operate without a CEO or middle managers. Chat handles day-to-day coordination; **Loomio is our boardroom in the cloud** where decisions are shaped, consented to, and preserved so anyone joining later can understand *why* an agreement exists.
 
@@ -115,9 +117,9 @@ discussions:
     title: "Q3 General Assembly: Partner Admission, FY2026 Compensation & Investment Fund"
     tags: [General Assembly]
     files:
-      - config/demo_groups/assets/Kestrel-Partner-Review-Summary-2026.pdf
+      - config/demo_groups/assets/Warp-and-Weft-Partner-Review-Summary-2026.pdf
     description: |
-      Welcome to our **Q3 2026 Async General Assembly**. All partners who have completed 12 months at Kestrel are eligible to vote on Motions 1 and 2; everyone (including pre-partners) is invited to discuss and vote in the Investment Fund dot vote.
+      Welcome to our **Q3 2026 Async General Assembly**. All partners who have completed 12 months at Warp & Weft are eligible to vote on Motions 1 and 2; everyone (including pre-partners) is invited to discuss and vote in the Investment Fund dot vote.
 
       ### Assembly agenda (open 10 days for all time zones)
       1. **Partner Admission:** Confirm **Elena Rostova** as a full worker-partner following her 12-month onboarding (see attached 1-page Peer Review Summary PDF).
@@ -165,7 +167,7 @@ discussions:
       Following our **Role Advice Process**, I'm proposing a transition from **Platform Engineering (100%)** to **People & Onboarding Steward (70%) + Platform Advisory (30%)** starting November 1.
 
       ### What I'm asking my advisors (`@sofia_kestrel`, `@hannah_kestrel`, `@devon_kestrel`, `@priya_kestrel`, `@lukas_kestrel`)
-      - **Strengths I bring:** 6 years inside Kestrel's engineering areas, deep familiarity with our flat governance norms, strong written facilitation.
+      - **Strengths I bring:** 6 years inside Warp & Weft's engineering areas, deep familiarity with our flat governance norms, strong written facilitation.
       - **Edges I'm watching:** I've never owned cross-country onboarding compliance or payroll handoffs—I'll need pairing with `@hannah_kestrel` and `@priya_kestrel` in Q4.
       - **Handover plan:** `@elena_kestrel` and `@devon_kestrel` are ready to take over primary maintenance of the CI shader pipeline over the next 4 weeks.
 
@@ -195,18 +197,18 @@ discussions:
     title: "Consent Decision: Policy on AI Coding Tools Across Client & Open-Source Projects"
     tags: [Advice & Consent]
     description: |
-      Over the past six months, AI coding assistants have gone from occasional autocomplete to full agentic workflows. Inside Kestrel we have **both** very heavy daily users and engineers who have strong ethical, licensing, and code-quality objections.
+      Over the past six months, AI coding assistants have gone from occasional autocomplete to full agentic workflows. Inside Warp & Weft we have **both** very heavy daily users and engineers who have strong ethical, licensing, and code-quality objections.
 
       Rather than leaving this to informal Slack debates (or a top-down mandate), the Infrastructure & Security Working Group drafted a company-wide baseline policy for consent:
 
-      1. **Respect upstream & client rules first:** If an open-source community (e.g., Servo, Linux kernel, specific browser engines) or client contract prohibits LLM-generated code, Kestrel follows that rule strictly—no exceptions.
+      1. **Respect upstream & client rules first:** If an open-source community (e.g., Servo, Linux kernel, specific browser engines) or client contract prohibits LLM-generated code, Warp & Weft follows that rule strictly—no exceptions.
       2. **Approved privacy-safe accounts only:** Client code may only be sent to enterprise zero-data-retention endpoints approved by the Security Working Group.
       3. **Human authorship & review:** Every engineer remains 100% accountable for every line they submit; no unreviewed AI-generated patches.
       4. **Opt-in by default:** No engineer is ever required to use AI tools, and performance expectations will not penalize opting out.
     comments:
       - key: ai_c1
         actor: kenji
-        body: "I appreciate the opt-in clause, **but I'm going to object on one missing piece**: several upstream communities allow AI for *codebase research and bug triage* while banning it for *patch authorship*. Right now our draft lumps all usage together. We also need a clear disclosure norm when an engineer uses AI assistance on internal Kestrel repos."
+        body: "I appreciate the opt-in clause, **but I'm going to object on one missing piece**: several upstream communities allow AI for *codebase research and bug triage* while banning it for *patch authorship*. Right now our draft lumps all usage together. We also need a clear disclosure norm when an engineer uses AI assistance on internal Warp & Weft repos."
         reactions:
           - {person: amara, emoji: "👀"}
           - {person: devon, emoji: "👍"}
@@ -339,9 +341,9 @@ polls:
     discussion: ai_coding_policy
     actor: lukas
     poll_type: proposal
-    title: "Adopt Kestrel AI Coding Tools Policy v1 (6-month review)"
+    title: "Adopt Warp & Weft AI Coding Tools Policy v1 (6-month review)"
     details: "Adopt the 4-point baseline policy: respect upstream/client bans strictly, use only Security-approved zero-retention endpoints, maintain 100% human authorship accountability, and keep AI usage strictly opt-in."
-    revised_details: "Updated after upstream-maintainer objection: Adopt Kestrel AI Coding Tools Policy v1 (6-month review), explicitly distinguishing codebase research/triage from patch generation per each upstream community's rules, requiring an 'AI-assisted' note on internal PRs with substantial generated code, using only approved zero-retention endpoints, and keeping usage strictly opt-in."
+    revised_details: "Updated after upstream-maintainer objection: Adopt Warp & Weft AI Coding Tools Policy v1 (6-month review), explicitly distinguishing codebase research/triage from patch generation per each upstream community's rules, requiring an 'AI-assisted' note on internal PRs with substantial generated code, using only approved zero-retention endpoints, and keeping usage strictly opt-in."
     options: [consent, abstain, objection]
     closing_in_days: 6
     votes:

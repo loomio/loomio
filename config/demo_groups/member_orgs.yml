@@ -1,11 +1,13 @@
-name: Bayside Sailing Club
+name: All Hands Sailing Club
 description: |
-  Welcome to the **Bayside Sailing Club** example group—a 210-member community dinghy, keelboat, and learn-to-sail club run by an elected volunteer committee.
+  Welcome to the **All Hands Sailing Club** example group—a 210-member community dinghy, keelboat, and learn-to-sail club run by an elected volunteer committee.
 
   Explore how a member-run club moves approvals out of noisy group chats so monthly committee meetings stay strategic, runs transparent **STV committee elections**, approves regatta budgets with clear Treasurer sign-off, and invites members to allocate club fleet funds together.
+
+  *Inspired by our friends at [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), a Wellington dragon boat club whose volunteer committee moved everyday decisions onto Loomio so their monthly meetings stay focused on the water.*
 group_privacy: closed
 membership_granted_upon: invitation
-cover_photo: config/demo_groups/assets/member-orgs-cover.jpg
+cover_photo: config/demo_groups/assets/member-orgs-cover.png
 logo: config/demo_groups/assets/member-orgs-logo.jpg
 facilitator: jo
 
@@ -81,11 +83,11 @@ people:
 discussions:
   - key: welcome_club_guide
     actor: jo
-    title: "Welcome to Bayside Sailing Club — How we make decisions together"
+    title: "Welcome to All Hands Sailing Club — How we make decisions together"
     pinned: true
     tags: [Start here]
     description: |
-      Welcome to **Bayside Sailing Club**—home to 210 sailors across our Youth Optimist & Laser fleet, Wednesday twilight keelboats, and weekend learn-to-sail sessions.
+      Welcome to **All Hands Sailing Club**—home to 210 sailors across our Youth Optimist & Laser fleet, Wednesday twilight keelboats, and weekend learn-to-sail sessions.
 
       We moved club governance here from WhatsApp and email threads so our monthly committee meetings can focus on **strategy and member experience** rather than ticking off routine approvals.
 
@@ -126,7 +128,7 @@ discussions:
     comments:
       - key: elec_c1
         actor: hannah
-        body: "So glad we're keeping the $75 concession tier unchanged—several university sailors told me that's what made joining Bayside possible this season."
+        body: "So glad we're keeping the $75 concession tier unchanged—several university sailors told me that's what made joining All Hands possible this season."
         reactions:
           - {person: priya, emoji: "💛"}
           - {person: jo, emoji: "👍"}
@@ -139,7 +141,7 @@ discussions:
     title: "Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000)"
     tags: [Regatta & Funding]
     files:
-      - config/demo_groups/assets/Bayside-Regatta-Budget-2026.pdf
+      - config/demo_groups/assets/All-Hands-Regatta-Budget-2026.pdf
     description: |
       Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
@@ -173,7 +175,7 @@ discussions:
     description: |
       With daylight shortening and harbour water temperatures dropping, our race officers and rescue-RIB skippers are finalizing the **Winter Safety & Racing Protocol** (May–September).
 
-      ![Bayside club yacht sailing at dusk](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+      ![All Hands club yacht sailing at dusk](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
 
       ### Proposed winter rules
       1. **Rescue RIB on water** for every club race or training session with 3+ dinghies launched.

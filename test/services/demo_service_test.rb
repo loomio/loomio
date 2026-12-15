@@ -191,7 +191,7 @@ class DemoServiceTest < ActiveSupport::TestCase
     TranslationService.stub(:available?, true) do
       TranslationService.stub(:cached, nil) do
         group = DemoService.take_demo(actor, template_key: "cooperatives")
-        assert_equal "Kestrel Systems", group.reload.name
+        assert_equal "Warp & Weft Co-op", group.reload.name
       end
     end
   end
@@ -226,18 +226,18 @@ class DemoServiceTest < ActiveSupport::TestCase
     actor = users(:user)
 
     housing = DemoService.take_demo(actor, template_key: "housing")
-    assert_equal "Glenwood Lofts Owners Association", housing.name
+    assert_equal "Loomhouse Lofts", housing.name
     agm_poll = housing.polls.find_by!(poll_type: "proposal", quorum_pct: 50)
     assert_equal 50, agm_poll.quorum_pct
 
     boards = DemoService.take_demo(actor, template_key: "boards")
-    assert_equal "Community Ethical Lending Trust", boards.name
+    assert_equal "Common Thread Lending Trust", boards.name
     assert boards.admins.exists?(actor.id)
     boards_stv = boards.polls.find_by!(poll_type: "stv")
     assert_equal 50, boards_stv.quorum_pct
 
     member_orgs = DemoService.take_demo(actor, template_key: "member-orgs")
-    assert_equal "Bayside Sailing Club", member_orgs.name
+    assert_equal "All Hands Sailing Club", member_orgs.name
     stv_poll = member_orgs.polls.find_by!(poll_type: "stv")
     assert_equal 50, stv_poll.quorum_pct
   end
@@ -266,7 +266,7 @@ class DemoServiceTest < ActiveSupport::TestCase
     source_tr = Translation.create!(
       translatable: source,
       language: "fr",
-      fields: { "name" => "Association Glenwood Lofts", "description" => "<p>Bienvenue</p>" }
+      fields: { "name" => "Loomhouse Lofts FR", "description" => "<p>Bienvenue</p>" }
     )
 
     # Signed-out French visitor gets the pre-cached translation without any API call
@@ -276,7 +276,7 @@ class DemoServiceTest < ActiveSupport::TestCase
       assert tr.present?
       assert_equal source_tr.id, tr.id
       assert_equal showcase.id, tr.translatable_id
-      assert_equal "Association Glenwood Lofts", tr.fields["name"]
+      assert_equal "Loomhouse Lofts FR", tr.fields["name"]
 
       # Non-demo public groups do NOT get automatic signed-out translations
       normal_group = groups(:public_group)
@@ -299,7 +299,7 @@ class DemoServiceTest < ActiveSupport::TestCase
     I18n.with_locale(:fr) do
       cache = RecordCache.for_collection([refreshed], nil)
       tr = cache.scope.dig(:translations_by_type_and_id, "Group", refreshed.id)
-      assert_equal "Association Glenwood Lofts", tr&.fields&.dig("name")
+      assert_equal "Loomhouse Lofts FR", tr&.fields&.dig("name")
     end
   end
 

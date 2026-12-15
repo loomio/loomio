@@ -1,11 +1,13 @@
-name: Community Ethical Lending Trust
+name: Common Thread Lending Trust
 description: |
-  Welcome to the **Community Ethical Lending Trust** example group—a charity board of 9 volunteer trustees and a part-time administrator providing **interest-free micro-loans ($500–$3,000)** to local families facing urgent car repairs, medical costs, or high-interest debt.
+  Welcome to the **Common Thread Lending Trust** example group—a charity board of 9 volunteer trustees and a part-time administrator providing **interest-free micro-loans ($500–$3,000)** to local families facing urgent car repairs, medical costs, or high-interest debt.
 
   Because trustees have busy day jobs across the city, Loomio lets us approve urgent loan applications within 48 hours between meetings, prepare calmer monthly board meetings, and run our Annual General Meeting & Board Election in one auditable record.
+
+  *Inspired by our neighbours at [Newtown Ethical Lending Trust](https://www.loomio.com/blog/2013/10/18/trustees-trust-loomio/), one of Loomio's very first groups. More than 14 years later, they're still approving interest-free community loans here every week.*
 group_privacy: closed
 membership_granted_upon: invitation
-cover_photo: config/demo_groups/assets/boards-cover.jpg
+cover_photo: config/demo_groups/assets/boards-cover.png
 logo: config/demo_groups/assets/boards-logo.jpg
 facilitator: claire
 
@@ -79,7 +81,7 @@ discussions:
     pinned: true
     tags: [Start here]
     description: |
-      Welcome to **Community Ethical Lending Trust**, an example nonprofit board providing interest-free micro-loans to local families who would otherwise face payday lenders.
+      Welcome to **Common Thread Lending Trust**, an example nonprofit board providing interest-free micro-loans to local families who would otherwise face payday lenders.
 
       ### What to explore in this group
       - **2026 Annual General Meeting (AGM) & Board Election:** A full, simple 4-motion AGM in one thread—including a **Ranked Choice (STV) Trustee Election** that replaces separate voting tools like ElectionBuddy.
@@ -99,9 +101,9 @@ discussions:
     title: "2026 Annual General Meeting (AGM) — Audited Report, Budget & Board Election"
     tags: [AGM & Elections]
     files:
-      - config/demo_groups/assets/CELT-2026-AGM-Annual-Report.pdf
+      - config/demo_groups/assets/Common-Thread-2026-AGM-Annual-Report.pdf
     description: |
-      Welcome to the **2026 Annual General Meeting** of Community Ethical Lending Trust. Running our AGM asynchronously in one Loomio thread gives every trustee and member 10 days to review the audited financials, ask questions, vote on all three ordinary resolutions, and cast their **Ranked Choice (STV) Board Election ballot**—without needing a separate voting tool.
+      Welcome to the **2026 Annual General Meeting** of Common Thread Lending Trust. Running our AGM asynchronously in one Loomio thread gives every trustee and member 10 days to review the audited financials, ask questions, vote on all three ordinary resolutions, and cast their **Ranked Choice (STV) Board Election ballot**—without needing a separate voting tool.
 
       ### AGM Order of Business (4 Motions Below)
       1. **Approve 2025 AGM Minutes** *(adopted)*
@@ -132,7 +134,7 @@ discussions:
     title: "Between-Meeting Loan Application #217: Emergency Car Repair ($1,800 interest-free)"
     tags: [Loan Applications]
     files:
-      - config/demo_groups/assets/CELT-Loan-Application-217-Summary.pdf
+      - config/demo_groups/assets/Common-Thread-Loan-Application-217-Summary.pdf
     description: |
       Hi trustees—we have an urgent between-meeting loan request referred by our partner **Local Family Budgeting Service**. Our next board meeting isn't for three weeks, and the applicant risks losing early-morning hospital care shifts if their car stays off the road.
 
