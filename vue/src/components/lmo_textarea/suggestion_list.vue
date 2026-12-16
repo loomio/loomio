@@ -2,7 +2,7 @@
 import { computed, nextTick, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import Session from '@/shared/services/session';
-import { groupThreadRows } from '@/shared/helpers/mention_suggestions.mjs';
+import { groupThreadRows, isLinkableMention } from '@/shared/helpers/mention_suggestions.mjs';
 import MentionThreadTargets from './mention_thread_targets.vue';
 
 const { query, loading, mentions, positionStyles, navigatedUserIndex, showUsername } = defineProps({
@@ -27,7 +27,11 @@ const selectedThread = ref(null);
 const listRef = ref(null);
 
 const peopleItems = computed(() =>
-  mentions.map((row, index) => ({ row, index })).filter(({ row }) => row.type !== 'thread')
+  mentions.map((row, index) => ({ row, index })).filter(({ row }) => !isLinkableMention(row))
+);
+
+const groupItems = computed(() =>
+  mentions.map((row, index) => ({ row, index })).filter(({ row }) => row.type === 'group_link')
 );
 
 const threadGroups = computed(() =>
@@ -63,7 +67,7 @@ const openThread = thread => {
 };
 
 const onSelectRow = row => {
-  if (row.type === 'thread') {
+  if (isLinkableMention(row)) {
     openThread(row);
   } else {
     emit('select-row', row);
@@ -71,9 +75,10 @@ const onSelectRow = row => {
 };
 
 const onSelectTarget = ({ label, url }) => {
+  const target = selectedThread.value;
   selectedThread.value = null;
   emit('select-row', {
-    type: 'thread',
+    type: target?.type || 'thread',
     name: label,
     url,
     resolved: true
@@ -125,7 +130,27 @@ v-card.suggestion-list(
               | {{ row.name }}
               span.text-medium-emphasis(v-if="row.handle == currentUser.username") &nbsp; ({{ t('common.you') }})
               span.text-medium-emphasis(v-if="showUsername") &nbsp; {{ "@" + row.handle }}
-      v-divider(v-if="peopleItems.length && threadGroups.length")
+      v-divider(v-if="peopleItems.length && (groupItems.length || threadGroups.length)")
+      template(v-if="groupItems.length")
+        v-list-subheader.suggestion-list__subheader {{ t('common.groups') }}
+        v-list-item(
+          v-for="{ row, index } in groupItems"
+          :key="`group_link:${row.id}`"
+          :data-mention-group-key="row.key"
+          :class="{ 'v-list-item--active': navigatedUserIndex === index }"
+          :aria-selected="navigatedUserIndex === index"
+          role="option"
+          @click="onSelectRow(row)"
+          @mousedown.prevent
+        )
+          v-list-item-title.d-flex.align-center
+            v-avatar.mr-2.flex-shrink-0(v-if="row.logo_url" :image="row.logo_url" :size="22")
+            v-avatar.mr-2.flex-shrink-0(v-else :size="22" color="surface-variant")
+              common-icon(name="mdi-account-group" size="x-small")
+            span.text-truncate.flex-grow-1 {{ row.name }}
+            common-icon.ml-1.flex-shrink-0.text-medium-emphasis(name="mdi-chevron-right" size="small")
+          v-list-item-subtitle(v-if="row.is_current") {{ t('mention_suggestions.this_group') }}
+      v-divider(v-if="groupItems.length && threadGroups.length")
       template(v-if="threadGroups.length")
         template(v-for="(group, groupIndex) in threadGroups" :key="group.key")
           v-divider(v-if="groupIndex > 0")

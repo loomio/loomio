@@ -5,6 +5,7 @@ import getCaretCoordinates from 'textarea-caret';
 import {
   extractMdMentionQuery,
   formatMarkdownThreadLink,
+  isLinkableMention,
   mentionItemKey,
   mentionItemsMatching
 } from '@/shared/helpers/mention_suggestions.mjs';
@@ -45,6 +46,13 @@ export function fetchMentionItems(model, query) {
 export function fetchMentionThreadTargets(topicId, query = '') {
   return Records.remote.get('mentions/thread_targets', {
     target_topic_id: topicId,
+    q: query
+  });
+}
+
+export function fetchMentionGroupTargets(groupId, query = '') {
+  return Records.remote.get('mentions/group_targets', {
+    target_group_id: groupId,
     q: query
   });
 }
@@ -148,7 +156,7 @@ export function useMdMentioning(model, field, textarea, query, mentions, navigat
       let item;
       if (item = mentions.value[navigatedUserIndex.value]) {
         event.preventDefault();
-        if (item.type === 'thread' && onOpenThread) {
+        if (isLinkableMention(item) && onOpenThread) {
           onOpenThread(item);
         } else {
           selectRow(item);
@@ -159,7 +167,7 @@ export function useMdMentioning(model, field, textarea, query, mentions, navigat
   };
 
   const selectRow = (item) => {
-    if (item.type === 'thread' && !item.resolved && onOpenThread) {
+    if (isLinkableMention(item) && !item.resolved && onOpenThread) {
       onOpenThread(item);
       return;
     }
@@ -171,8 +179,8 @@ export function useMdMentioning(model, field, textarea, query, mentions, navigat
     let beforeText;
     let inserted;
 
-    if (item.type === 'thread') {
-      // Replace the leading "@" as well so the thread is inserted as a plain Markdown link.
+    if (isLinkableMention(item)) {
+      // Replace the leading "@" as well so the thread or group is inserted as a plain Markdown link.
       beforeText = currentValue.slice(0, selectionStart - activeQuery.length - 1);
       inserted = formatMarkdownThreadLink(item.name, item.url);
     } else {

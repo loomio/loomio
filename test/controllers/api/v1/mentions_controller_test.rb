@@ -683,4 +683,183 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     # Hidden-results stance is never exposed even if pinned
     refute rows.any? { |r| r["id"] == stance_item.id || r["name"].include?("hidden") }
   end
+
+  test "thread_targets prefers comment headings, ignores author-name-only pinned_title, and searches pinned bodies" do
+    group = groups(:group)
+    admin = users(:admin)
+
+    discussion = DiscussionService.create(
+      params: { title: "Governance Transition", description: "<p>Context</p>", description_format: "html", group_id: group.id },
+      actor: admin
+    )
+    pinned_with_heading = CommentService.create(
+      comment: Comment.new(
+        parent: discussion,
+        body: '<h3 id="share-surrender-docs">Share surrender docs</h3><p>I have prepared the folder for 16 September.</p>',
+        body_format: "html"
+      ),
+      actor: admin
+    )
+    discussion.topic.items.find_by!(itemable: pinned_with_heading).update!(pinned: true, pinned_title: nil)
+
+    pinned_author_default = CommentService.create(
+      comment: Comment.new(
+        parent: discussion,
+        body: "<h3>Board Resolution Draft</h3><p>Full resolution text.</p>",
+        body_format: "html"
+      ),
+      actor: admin
+    )
+    discussion.topic.items.find_by!(itemable: pinned_author_default).update!(pinned: true, pinned_title: admin.name)
+
+    unpinned_with_heading = CommentService.create(
+      comment: Comment.new(
+        parent: discussion,
+        body: "<h2>Follow-up checklist</h2><p>Remaining items to confirm.</p>",
+        body_format: "html"
+      ),
+      actor: admin
+    )
+    discussion.topic.items.find_by!(itemable: unpinned_with_heading).update!(pinned: false)
+
+    sign_in admin
+    get :thread_targets, params: { target_topic_id: discussion.topic_id }
+    assert_response :success
+
+    rows = JSON.parse(response.body)
+    pinned_rows = rows.select { |r| r["type"] == "pinned" }
+    assert_equal ["Share surrender docs", "Board Resolution Draft"], pinned_rows.map { |r| r["name"] }
+
+    comment_row = rows.find { |r| r["type"] == "comment" && r["sequence_id"] == discussion.topic.items.find_by!(itemable: unpinned_with_heading).sequence_id }
+    assert_equal "Follow-up checklist", comment_row["name"]
+
+    # Searching a pinned comment by body text still returns it with its heading title
+    get :thread_targets, params: { target_topic_id: discussion.topic_id, q: "16 September" }
+    assert_response :success
+    searched = JSON.parse(response.body)
+    assert_equal ["Share surrender docs"], searched.map { |r| r["name"] }
+  end
+
+  test "thread_targets falls back to bold-line headings only when there are no real headings" do
+    group = groups(:group)
+    admin = users(:admin)
+
+    discussion = DiscussionService.create(
+      params: {
+        title: "ANMC Meetings",
+        description: <<~HTML,
+          <p><strong>Meeting Link</strong></p>
+          <p>Zoom details.</p>
+          <p><strong>============================</strong></p>
+          <p>Separator.</p>
+          <p><strong>Please vote by Friday.</strong></p>
+          <p>Body text.</p>
+          <p><strong>Roles:</strong></p>
+          <p>Facilitator and note-taker.</p>
+          <p><strong>Mike Strode</strong></p>
+          <p><strong>Strategist</strong></p>
+          <p>Signature block.</p>
+          <p><strong>Final line</strong></p>
+        HTML
+        description_format: "html",
+        group_id: group.id
+      },
+      actor: admin
+    )
+
+    structured = DiscussionService.create(
+      params: {
+        title: "Structured Notes",
+        description: '<h3 id="official-notes">Official Notes</h3><p><strong>Bold Callout</strong></p><p>Summary.</p>',
+        description_format: "html",
+        group_id: group.id
+      },
+      actor: admin
+    )
+
+    sign_in admin
+    get :thread_targets, params: { target_topic_id: discussion.topic_id }
+    assert_response :success
+
+    headings = JSON.parse(response.body).select { |r| r["type"] == "heading" }
+    assert_equal ["Meeting Link", "Roles:"], headings.map { |h| h["name"] }
+    assert_includes headings.first["url"], "#meeting-link"
+    assert_includes headings.last["url"], "#roles"
+
+    get :thread_targets, params: { target_topic_id: structured.topic_id }
+    assert_response :success
+    structured_headings = JSON.parse(response.body).select { |r| r["type"] == "heading" }
+    assert_equal ["Official Notes"], structured_headings.map { |h| h["name"] }
+  end
+
+  test "returns visible org group links without leaking private subgroups or unrelated orgs" do
+    group = groups(:group)
+    visible_subgroup = groups(:parent_join_subgroup)
+    private_subgroup = groups(:subgroup)
+    other_org = groups(:alien_group)
+    member = users(:member_normal)
+
+    sign_in member
+    get :index, params: { topic_id: topics(:discussion_topic).id }
+    assert_response :success
+
+    group_links = JSON.parse(response.body).select { |row| row["type"] == "group_link" }
+    group_link_ids = group_links.map { |row| row["id"] }
+
+    assert_includes group_link_ids, group.id
+    assert_includes group_link_ids, visible_subgroup.id
+    refute_includes group_link_ids, private_subgroup.id
+    refute_includes group_link_ids, other_org.id
+
+    group_row = group_links.find { |row| row["id"] == group.id }
+    assert_equal group.key, group_row["key"]
+    assert_equal group.name, group_row["name"]
+    assert_includes group_row["url"], "/g/#{group.key}/"
+    assert_equal false, group_row["is_current"]
+
+    # Editing the group itself marks it as is_current
+    get :index, params: { group_id: group.id }
+    assert_response :success
+    group_ctx_row = JSON.parse(response.body).find { |row| row["type"] == "group_link" && row["id"] == group.id }
+    assert_equal true, group_ctx_row["is_current"]
+  end
+
+  test "group_targets enforces authentication and group visibility and extracts description headings" do
+    group = groups(:group)
+    group.update!(
+      description: '<p><strong>How we decide</strong></p><p>Consensus process.</p><p><strong>Onboarding Checklist</strong></p><p>Read the handbook.</p>',
+      description_format: "html"
+    )
+    secret_subgroup = Group.create!(
+      name: "Secret Board",
+      parent: group,
+      group_privacy: "secret",
+      is_visible_to_public: false,
+      is_visible_to_parent_members: false,
+      description: "<h2>Secret Strategy</h2>",
+      description_format: "html"
+    )
+
+    # Unauthenticated request is rejected
+    get :group_targets, params: { target_group_id: group.id }
+    assert_response :redirect
+
+    # Non-member cannot inspect headings of a secret subgroup
+    sign_in users(:member_normal)
+    get :group_targets, params: { target_group_id: secret_subgroup.id }
+    assert_response :redirect
+
+    # Visible group returns real and bold-line headings and supports q filtering
+    get :group_targets, params: { target_group_id: group.id }
+    assert_response :success
+    headings = JSON.parse(response.body)
+    assert_equal ["How we decide", "Onboarding Checklist"], headings.map { |h| h["name"] }
+    assert_includes headings.first["url"], "/g/#{group.key}/"
+    assert_includes headings.first["url"], "#how-we-decide"
+    assert_includes headings.second["url"], "#onboarding-checklist"
+
+    get :group_targets, params: { target_group_id: group.id, q: "onboarding" }
+    assert_response :success
+    assert_equal ["Onboarding Checklist"], JSON.parse(response.body).map { |h| h["name"] }
+  end
 end

@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, onBeforeUnmount, ref, watch } from 'vue';
+import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { pickBy } from 'lodash-es';
 import Session from '@/shared/services/session';
@@ -7,14 +7,39 @@ import Records from '@/shared/services/records';
 import EventBus from '@/shared/services/event_bus';
 import GroupService from '@/shared/services/group_service';
 import LmoUrlService from '@/shared/services/lmo_url_service';
+import ScrollService from '@/shared/services/scroll_service';
+import { headingSelectorFromHash } from '@/shared/helpers/internal_spa_route.mjs';
 import GroupCards from '@/components/group/cards.vue';
 import GroupOnboardingPrompt from '@/components/group/onboarding_prompt.vue';
 import GroupsFilterMenu from '@/components/dashboard/groups_filter_menu.vue';
 
 const route = useRoute();
 const group = ref(null);
+let cancelSettledAnchorScroll = null;
 
 const dockActions = computed(() => pickBy(GroupService.actions(group.value), v => v.dock));
+
+function cancelSettledScroll() {
+  if (cancelSettledAnchorScroll) {
+    cancelSettledAnchorScroll();
+    cancelSettledAnchorScroll = null;
+  }
+}
+
+function scrollToRouteHash({ smoothIfPresent = false } = {}) {
+  const selector = headingSelectorFromHash(route.hash, '.group-page__description');
+  if (!selector || !group.value) { return; }
+
+  nextTick(() => {
+    if (smoothIfPresent && document.querySelector(selector)) {
+      cancelSettledScroll();
+      ScrollService.scrollTo(selector);
+    } else {
+      cancelSettledScroll();
+      cancelSettledAnchorScroll = ScrollService.scrollToSettled(selector, null);
+    }
+  });
+}
 
 function urlFor(model) {
   return LmoUrlService.route({ model });
@@ -25,11 +50,14 @@ function titleVisible(visible) {
 }
 
 function init() {
+  cancelSettledScroll();
   const existing = typeof Records.groups.fuzzyFind === 'function' ? Records.groups.fuzzyFind(route.params.key) : null;
   group.value = existing || null;
+  if (group.value && route.hash) { scrollToRouteHash(); }
   Records.groups.findOrFetch(route.params.key).then(fetched => {
     group.value = fetched;
     if (group.value.newHost) { window.location.host = group.value.newHost; }
+    if (route.hash) { scrollToRouteHash(); }
   }).catch(error => {
     EventBus.$emit('pageError', error);
     if ((error.status === 403) && !Session.isSignedIn()) { EventBus.$emit('openAuthModal'); }
@@ -41,11 +69,13 @@ EventBus.$on('signedIn', init);
 EventBus.$on('joinedGroup', init);
 
 onBeforeUnmount(() => {
+  cancelSettledScroll();
   EventBus.$off('signedIn', init);
   EventBus.$off('joinedGroup', init);
 });
 
 watch(() => route.params.key, init);
+watch(() => route.hash, () => scrollToRouteHash({ smoothIfPresent: true }));
 
 defineExpose({ group });
 </script>

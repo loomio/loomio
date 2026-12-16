@@ -4,6 +4,7 @@ import { VueRenderer } from '@tiptap/vue-3';
 import MentionSuggestionList from './mention_suggestion_list.vue';
 import { fetchMentionItems } from './composables/useMentioning';
 import {
+  isLinkableMention,
   isValidMentionQuery,
   mentionItemKey,
   mentionItemsMatching
@@ -15,7 +16,7 @@ export function insertMentionSelection({ editor, range, props }) {
     range.to += 1;
   }
 
-  const content = props.type === 'thread'
+  const content = isLinkableMention(props)
     ? [
         {
           type: 'text',

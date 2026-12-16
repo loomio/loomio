@@ -2,7 +2,7 @@
 import { computed, nextTick, onMounted, ref, watch } from 'vue';
 import { debounce } from 'lodash-es';
 import { useI18n } from 'vue-i18n';
-import { fetchMentionThreadTargets } from './composables/useMentioning';
+import { fetchMentionGroupTargets, fetchMentionThreadTargets } from './composables/useMentioning';
 import {
   filterThreadTargets,
   formatThreadTargetLinkLabel,
@@ -28,10 +28,12 @@ const filterInputRef = ref(null);
 const listRef = ref(null);
 let requestId = 0;
 
+const isGroup = computed(() => thread.type === 'group_link');
+
 const topOption = computed(() => ({
   type: 'top',
   id: 'top',
-  name: t('mention_suggestions.top_of_thread'),
+  name: isGroup.value ? t('mention_suggestions.top_of_group') : t('mention_suggestions.top_of_thread'),
   url: thread.url
 }));
 
@@ -67,7 +69,9 @@ const loadTargets = async query => {
   const currentRequest = ++requestId;
   loading.value = true;
   try {
-    const rows = await fetchMentionThreadTargets(thread.id, query);
+    const rows = isGroup.value
+      ? await fetchMentionGroupTargets(thread.id, query)
+      : await fetchMentionThreadTargets(thread.id, query);
     if (currentRequest !== requestId) { return; }
     if (!query) {
       initialTargets.value = rows;
@@ -86,7 +90,7 @@ const debouncedSearch = debounce(query => {
   loadTargets(query);
 }, 250);
 
-watch(() => thread.id, () => {
+watch(() => [thread.type, thread.id], () => {
   filterQuery.value = '';
   initialTargets.value = [];
   remoteTargets.value = null;
@@ -201,7 +205,7 @@ defineExpose({ onKeyDown });
       ref="filterInputRef"
       v-model="filterQuery"
       type="text"
-      :placeholder="t('mention_suggestions.filter_places')"
+      :placeholder="isGroup ? t('mention_suggestions.filter_headings') : t('mention_suggestions.filter_places')"
       @keydown="onKeyDown"
     )
   v-divider

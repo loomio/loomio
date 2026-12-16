@@ -16,6 +16,7 @@ import {
 test('mentionItemKey uniquely identifies people and threads', () => {
   assert.equal(mentionItemKey({ type: 'user', handle: 'alice' }), 'handle:alice');
   assert.equal(mentionItemKey({ type: 'group', handle: 'coop' }), 'handle:coop');
+  assert.equal(mentionItemKey({ type: 'group_link', id: 7, key: 'grp7' }), 'group_link:7');
   assert.equal(mentionItemKey({ type: 'thread', id: 42, key: 'abc' }), 'thread:42');
 });
 
@@ -146,4 +147,21 @@ test('mentionItemsMatching clusters threads by group while keeping the top match
       { label: 'Co-op', ids: [1, 4] }
     ]
   );
+});
+
+test('mentionItemsMatching orders people, then linkable groups, then threads', () => {
+  const items = [
+    { type: 'user', handle: 'alice', name: 'Alice Ops' },
+    { type: 'group_link', id: 2, key: 'ops', name: 'Operations', full_name: 'Co-op - Operations' },
+    { type: 'thread', id: 10, key: 't10', name: 'Operations roadmap', group_id: 2, group_name: 'Operations' }
+  ];
+
+  const matched = mentionItemsMatching(items, 'ops');
+  assert.deepEqual(matched.map(item => item.type), ['user']);
+
+  const matchedFull = mentionItemsMatching(items, 'oper');
+  assert.deepEqual(matchedFull.map(item => [item.type, item.name]), [
+    ['group_link', 'Operations'],
+    ['thread', 'Operations roadmap']
+  ]);
 });

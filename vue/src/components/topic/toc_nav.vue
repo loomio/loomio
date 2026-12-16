@@ -8,7 +8,7 @@ import ScrollService from '@/shared/services/scroll_service';
 import Session       from '@/shared/services/session';
 import PushSubscriptionService from '@/shared/services/push_subscription_service';
 import { colorIsTransparent } from '@/shared/helpers/color.mjs';
-import { extractHeadings } from '@/shared/helpers/extract_headings.mjs';
+import { extractHeadings, resolvePinnedTitle } from '@/shared/helpers/extract_headings.mjs';
 import { headingSelectorFromHash } from '@/shared/helpers/internal_spa_route.mjs';
 import { notificationCatchUpTitleKey } from '@/shared/helpers/notification_volume_options';
 import { ref, computed, onMounted, onUnmounted } from 'vue';
@@ -72,7 +72,7 @@ const pinnedItems = computed(() =>
       return {
         key: topic_item.positionKey,
         sequenceId: topic_item.sequenceId,
-        title: (model && model.title) || topic_item.pinnedTitle || topic_item.suggestedTitle(),
+        title: resolvePinnedTitle(topic_item.pinnedTitle, model, topic_item.actor()?.name || ''),
         poll,
         user: !isPoll && topic_item.actor() || null
       };

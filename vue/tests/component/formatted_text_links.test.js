@@ -97,4 +97,27 @@ describe('FormattedText internal SPA link navigation', () => {
       wrapper.unmount();
     }
   });
+
+  it('stamps anchor ids matching Rails parameterize on standalone bold-line headings without changing their tags', async () => {
+    const wrapper = mount(FormattedText, {
+      props: {
+        model: {
+          body: "<p><strong>Cluid's next actions:</strong></p><p>Send proposal.</p><p><strong>Trailing line</strong></p>",
+          bodyFormat: 'html'
+        },
+        field: 'body'
+      },
+      global: { plugins: [i18n] }
+    });
+
+    try {
+      await wrapper.vm.$nextTick();
+      const paragraphs = wrapper.findAll('p');
+      expect(paragraphs[0].attributes('id')).toBe('cluid-s-next-actions');
+      expect(paragraphs[1].attributes('id')).toBeUndefined();
+      expect(paragraphs[2].attributes('id')).toBeUndefined();
+    } finally {
+      wrapper.unmount();
+    }
+  });
 });

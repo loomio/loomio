@@ -278,7 +278,10 @@ en:
   mention_suggestions:
     this_thread: This thread
     top_of_thread: Top of thread
+    this_group: This group
+    top_of_group: Top of group
     filter_places: Filter headings, polls, comments
+    filter_headings: Filter headings
     headings: Headings
     polls_and_pinned: Polls and pinned
     comments: Comments

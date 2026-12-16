@@ -45,6 +45,7 @@ const i18n = createI18n({
     en: {
       common: {
         people: 'People',
+        groups: 'Groups',
         threads: 'Threads',
         you: 'you',
         no_results_found: 'No results found'
@@ -55,7 +56,10 @@ const i18n = createI18n({
       mention_suggestions: {
         this_thread: 'This thread',
         top_of_thread: 'Top of thread',
+        this_group: 'This group',
+        top_of_group: 'Top of group',
         filter_places: 'Filter headings, polls, comments',
+        filter_headings: 'Filter headings',
         headings: 'Headings',
         polls_and_pinned: 'Polls and pinned',
         comments: 'Comments',
@@ -262,6 +266,63 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
     try {
       expect(wrapper.vm.onKeyDown({ event: { key: 'Enter' } })).toBe(false);
       expect(command).not.toHaveBeenCalled();
+    } finally {
+      wrapper.unmount();
+    }
+  });
+
+  it('opens step 2 for a group link, loads description headings, and inserts a group heading link', async () => {
+    remoteGetMock.mockResolvedValueOnce([
+      {
+        type: 'heading',
+        id: 'how-we-decide',
+        level: 2,
+        name: 'How we decide',
+        url: 'https://loomio.test/g/grp1/operations#how-we-decide'
+      }
+    ]);
+    const command = vi.fn();
+    const wrapper = mount(MentionSuggestionList, {
+      props: {
+        command,
+        editor: { commands: { focus: vi.fn() } },
+        items: [
+          {
+            type: 'group_link',
+            id: 5,
+            key: 'grp1',
+            name: 'Operations',
+            full_name: 'Co-op - Operations',
+            url: 'https://loomio.test/g/grp1/operations',
+            logo_url: null,
+            is_current: false
+          }
+        ],
+        loading: false,
+        query: 'oper'
+      },
+      global: { plugins: [vuetify, i18n] }
+    });
+
+    try {
+      expect(wrapper.findAll('.suggestion-list__subheader').map(el => el.text())).toEqual(['Groups']);
+      await wrapper.find('[data-mention-group-key="grp1"]').trigger('click');
+      await flushPromises();
+
+      expect(remoteGetMock).toHaveBeenCalledWith('mentions/group_targets', {
+        target_group_id: 5,
+        q: ''
+      });
+      expect(wrapper.find('[data-mention-target-type="top"]').text()).toContain('Top of group');
+      await wrapper.find('[data-mention-target-type="heading"]').trigger('click');
+
+      expect(command).toHaveBeenCalledWith({
+        type: 'group_link',
+        id: 5,
+        key: 'grp1',
+        label: 'Operations › How we decide',
+        url: 'https://loomio.test/g/grp1/operations#how-we-decide'
+      });
     } finally {
       wrapper.unmount();
     }
