@@ -18,6 +18,7 @@
 		A10000000000000000000009 /* LoomioWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* LoomioWebView.swift */; };
 		A1000000000000000000000A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000A /* SettingsView.swift */; };
 		A1000000000000000000000B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000B /* Assets.xcassets */; };
+		A100000000000000000000F1 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = B100000000000000000000F1 /* AppIcon.icon */; };
 		A1000000000000000000000C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000C /* PrivacyInfo.xcprivacy */; };
 		A1000000000000000000000D /* HostOriginValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000D /* HostOriginValidatorTests.swift */; };
 		A1000000000000000000000E /* NavigationPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000E /* NavigationPolicyTests.swift */; };
@@ -93,6 +94,7 @@
 		B10000000000000000000009 /* LoomioWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoomioWebView.swift; sourceTree = "<group>"; };
 		B1000000000000000000000A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		B1000000000000000000000B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B100000000000000000000F1 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		B1000000000000000000000C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		B1000000000000000000000D /* HostOriginValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostOriginValidatorTests.swift; sourceTree = "<group>"; };
 		B1000000000000000000000E /* NavigationPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationPolicyTests.swift; sourceTree = "<group>"; };
@@ -227,6 +229,7 @@
 			isa = PBXGroup;
 			children = (
 				B1000000000000000000000B /* Assets.xcassets */,
+				B100000000000000000000F1 /* AppIcon.icon */,
 				B1000000000000000000000C /* PrivacyInfo.xcprivacy */,
 				B10000000000000000000019 /* Info.plist */,
 				B1000000000000000000001B /* LoomioMobile.entitlements */,
@@ -419,6 +422,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A1000000000000000000000B /* Assets.xcassets in Resources */,
+				A100000000000000000000F1 /* AppIcon.icon in Resources */,
 				A1000000000000000000000C /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
