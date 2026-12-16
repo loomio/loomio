@@ -4,7 +4,7 @@
 
 The **Members** tab on the group page is where you view the member directory, filter and search people, and manage membership settings:
 
-- **[Group roles](/en/user_manual/groups/roles):** Assign **Member**, **Moderator**, or **Admin** from a person's actions menu, and compare what each role can do.
+- **[Roles and permissions](/en/user_manual/groups/settings/permissions):** Assign **Admin**, **Moderator**, or **Member** from a person's actions menu, and compare what each role can do.
 - **[Inviting people](/en/user_manual/groups/inviting_people):** Invite new members by email or shareable link, resend pending invitations, and review join requests.
 - **[Delegated voters](/en/user_manual/groups/delegated_voters):** Mark members as delegates so they can be invited as a voting audience.
 - **[Weighted voting](/en/user_manual/polls/weighted_voting):** Use **Edit vote weights** to set default vote weights for members.
@@ -16,7 +16,7 @@ The **Members** tab on the group page is where you view the member directory, fi
 
 ## Administering your group
 
-A Loomio group has three roles: **member**, **moderator**, and **group admin**. See [Group roles](/en/user_manual/groups/roles) for a full comparison of what each role can do.
+A Loomio group has three roles: **group admin**, **moderator**, and **member**. See [Roles and permissions](/en/user_manual/groups/settings/permissions) for a full comparison of what each role can do.
 
 Group admins can add and remove members, manage member permissions, change group privacy settings, manage subscriptions, view member email addresses, and export group data. Moderators can start threads and polls and moderate any thread or comment in the group without holding group administration access.
 
@@ -44,6 +44,8 @@ Once you are a member of the subgroup, open the actions menu beside your name on
 <!-- translation-section: removing-members -->
 
 ## Removing members
+
+Group admins can remove anyone from the group. Moderators who have permission to invite members and approve join requests can also remove regular members and cancel pending invitations, but only group admins can remove group admins or moderators.
 
 To remove someone, open the actions menu beside their name and select **Remove from group**.
 

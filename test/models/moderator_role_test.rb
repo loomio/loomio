@@ -84,6 +84,7 @@ class ModeratorRoleTest < ActiveSupport::TestCase
   end
 
   test "moderator cannot perform group admin actions or escalate roles" do
+    @group.update!(members_can_add_members: false, moderators_can_add_members: false)
     target_membership = memberships(:user_membership)
 
     assert_not @moderator.can?(:update, @group)
@@ -103,6 +104,61 @@ class ModeratorRoleTest < ActiveSupport::TestCase
     assert_raises(CanCan::AccessDenied) do
       MembershipService.set_role(membership: target_membership, role: "moderator", actor: @moderator)
     end
+  end
+
+  test "moderator who can add members can remove regular members and pending invitations but not admins or moderators" do
+    @group.update!(members_can_add_members: false, moderators_can_add_members: false)
+    regular_membership = memberships(:user_membership)
+    admin_membership = memberships(:admin_membership)
+    other_moderator_user = User.create!(name: "Peer Mod", email: "peer-mod@example.com", email_verified: true)
+    other_moderator_membership = Membership.create!(group: @group, user: other_moderator_user, accepted_at: Time.current, moderator: true)
+    invitee = User.create!(email: "pending-invitee@example.com", email_verified: false)
+    pending_invitation = Membership.create!(group: @group, user: invitee, inviter: @admin, accepted_at: nil)
+
+    assert_not @moderator.can?(:revoke, regular_membership)
+    assert_not @moderator.can?(:revoke, pending_invitation)
+    assert_raises(CanCan::AccessDenied) do
+      MembershipService.revoke(membership: regular_membership, actor: @moderator)
+    end
+
+    @group.update!(moderators_can_add_members: true)
+    regular_membership.reload
+    pending_invitation.reload
+
+    assert @moderator.can?(:revoke, regular_membership)
+    assert @moderator.can?(:destroy, regular_membership)
+    assert @moderator.can?(:revoke, pending_invitation)
+    assert_not @moderator.can?(:revoke, admin_membership)
+    assert_not @moderator.can?(:remove_admin, admin_membership)
+    assert_not @moderator.can?(:revoke, other_moderator_membership)
+    assert_not @moderator.can?(:remove_moderator, other_moderator_membership)
+
+    assert_raises(CanCan::AccessDenied) do
+      MembershipService.revoke(membership: admin_membership, actor: @moderator)
+    end
+    assert_raises(CanCan::AccessDenied) do
+      MembershipService.revoke(membership: other_moderator_membership, actor: @moderator)
+    end
+
+    MembershipService.revoke(membership: regular_membership, actor: @moderator)
+    assert regular_membership.reload.revoked_at.present?
+    assert_equal @moderator.id, regular_membership.revoker_id
+
+    MembershipService.revoke(membership: pending_invitation, actor: @moderator)
+    assert pending_invitation.reload.revoked_at.present?
+
+    # Legacy groups with members_can_add_members enabled also grant moderators
+    # removal rights without allowing regular members to remove other members.
+    @group.update!(members_can_add_members: true, moderators_can_add_members: false)
+    another_regular = memberships(:member_normal_membership)
+    assert @moderator.can?(:revoke, another_regular)
+    assert_not @moderator.can?(:revoke, admin_membership)
+    assert_not users(:member_loud).can?(:revoke, another_regular)
+
+    # Demo groups disallow member addition and therefore also moderator removal.
+    @group.update!(subscription: Subscription.create!(plan: "demo", state: "active"))
+    another_regular.reload
+    assert_not @moderator.can?(:revoke, another_regular)
   end
 
   test "parent group moderator has no elevated access in subgroups" do

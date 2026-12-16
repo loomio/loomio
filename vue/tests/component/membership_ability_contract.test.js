@@ -11,9 +11,17 @@ abilityContract('membership_abilities', {
   update: membership => MembershipAbility.canUpdate(membership),
   resend: membership => MembershipAbility.canResend(membership),
   destroy: membership => MembershipAbility.canDestroy(membership),
+  remove_admin: membership => MembershipAbility.canRemoveAdmin(membership),
   make_moderator: membership => MembershipAbility.canMakeModerator(membership),
   remove_moderator: membership => MembershipAbility.canRemoveModerator(membership)
 }, (testCase, roles) => {
-  const group = {isEnabled: () => true, adminsInclude: () => roles.group_admin};
+  const group = {
+    isEnabled: () => true,
+    isDemo: () => testCase.group.is_demo,
+    moderatorsCanAddMembers: testCase.group.moderators_can_add_members,
+    membersCanAddMembers: testCase.group.members_can_add_members,
+    adminsInclude: () => roles.group_admin,
+    moderatorsInclude: () => roles.group_moderator
+  };
   return {...clientAttributes(testCase.membership), group: () => group};
 });

@@ -1873,7 +1873,7 @@ en:
     members_can_add_members: Members can invite members
     members_can_add_members_help: Allow members to invite people to join this group
     who_can_add_members: Who can invite members and approve requests
-    who_can_add_members_help: Choose which roles can invite people to join this group and review join requests
+    who_can_add_members_help: Choose which roles can invite people to join this group and review join requests. Moderators with this permission can also remove regular members.
     role_option_members: All members
     role_option_moderators: Moderators and group admins
     role_option_admins: Group admins only

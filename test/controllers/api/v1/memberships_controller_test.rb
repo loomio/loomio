@@ -909,4 +909,33 @@ class Api::V1::MembershipsControllerTest < ActionController::TestCase
     assert_response :success
     assert_equal false, memberships(:moderator_membership).reload.moderator?
   end
+
+  test "moderator can remove regular members via destroy only when allowed to add members, and never admins or moderators" do
+    moderator = users(:moderator)
+    regular_membership = memberships(:user_membership)
+    admin_membership = memberships(:admin_membership)
+    peer_mod_user = User.create!(name: "Peer Mod", email: "peer-mod-ctrl@example.com", email_verified: true)
+    peer_mod_membership = Membership.create!(group: @test_group, user: peer_mod_user, accepted_at: Time.current, moderator: true)
+
+    @test_group.update!(members_can_add_members: false, moderators_can_add_members: false)
+    sign_in moderator
+
+    delete :destroy, params: { id: regular_membership.id }
+    assert_response :forbidden
+    assert_nil regular_membership.reload.revoked_at
+
+    @test_group.update!(moderators_can_add_members: true)
+
+    delete :destroy, params: { id: admin_membership.id }
+    assert_response :forbidden
+    assert_nil admin_membership.reload.revoked_at
+
+    delete :destroy, params: { id: peer_mod_membership.id }
+    assert_response :forbidden
+    assert_nil peer_mod_membership.reload.revoked_at
+
+    delete :destroy, params: { id: regular_membership.id }
+    assert_response :success
+    assert regular_membership.reload.revoked_at.present?
+  end
 end

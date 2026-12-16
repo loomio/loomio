@@ -7,6 +7,7 @@ const mocks = vi.hoisted(() => ({
   flashSuccess: vi.fn(),
   flashFromServer: vi.fn(),
   canUpdateGroup: true,
+  canDestroy: false,
   availableRoles: ['member', 'moderator', 'admin'],
   userId: 1
 }));
@@ -33,7 +34,7 @@ vi.mock('@/shared/abilities/membership_ability', () => ({
   default: {
     canUpdate: () => false,
     canResend: () => false,
-    canDestroy: () => false,
+    canDestroy: () => mocks.canDestroy,
     availableRoles: () => mocks.availableRoles,
     canSetRole: () => mocks.availableRoles.length > 1
   }
@@ -93,15 +94,17 @@ describe('MembershipDropdown inline role picker', () => {
   beforeEach(() => {
     vi.clearAllMocks();
     mocks.canUpdateGroup = true;
+    mocks.canDestroy = false;
     mocks.availableRoles = ['member', 'moderator', 'admin'];
     mocks.userId = 1;
     mocks.setRole.mockResolvedValue({});
   });
 
-  it('shows inline role choices at the top of the menu and switches role in one click', async () => {
+  it('shows inline role choices at the top of the menu with a roles help link and switches role in one click', async () => {
     const membership = makeMembership();
     const wrapper = mount(MembershipDropdown, { props: { membership }, ...mountOptions });
 
+    expect(wrapper.get('.membership-dropdown__roles-help').attributes('href')).toContain('/user_manual/groups/settings/permissions');
     expect(wrapper.get('.membership-dropdown__role--member').attributes('data-active')).toBe('true');
 
     await wrapper.get('.membership-dropdown__role--moderator').trigger('click');
@@ -154,6 +157,19 @@ describe('MembershipDropdown inline role picker', () => {
     const wrapper = mount(MembershipDropdown, { props: { membership }, ...mountOptions });
 
     expect(wrapper.find('.membership-dropdown').exists()).toBe(false);
+    wrapper.unmount();
+  });
+
+  it('shows the dropdown with only remove when a moderator can remove a member', () => {
+    mocks.canUpdateGroup = false;
+    mocks.canDestroy = true;
+    mocks.availableRoles = [];
+    const membership = makeMembership();
+    const wrapper = mount(MembershipDropdown, { props: { membership }, ...mountOptions });
+
+    expect(wrapper.find('.membership-dropdown').exists()).toBe(true);
+    expect(wrapper.find('.membership-dropdown__role-header').exists()).toBe(false);
+    expect(wrapper.find('.membership-dropdown__remove').exists()).toBe(true);
     wrapper.unmount();
   });
 });

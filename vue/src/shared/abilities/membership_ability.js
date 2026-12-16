@@ -12,12 +12,20 @@ export default {
     return membership.group().isEnabled() && !membership.acceptedAt && membership.group().adminsInclude(Session.user());
   },
 
-  // Members can leave, admins can remove anyone, and inviters can cancel a
-  // pending invitation they sent.
+  // Members can leave, admins can remove anyone, inviters can cancel a
+  // pending invitation they sent, and moderators who can add members can remove
+  // regular members and pending invitations.
   canDestroy(membership) {
+    const user = Session.user();
+    const group = membership.group();
     return (membership.userId === Session.userId) ||
-      membership.group().adminsInclude(Session.user()) ||
-      (membership.inviterId === Session.userId && !membership.acceptedAt);
+      group.adminsInclude(user) ||
+      (membership.inviterId === Session.userId && !membership.acceptedAt) ||
+      (!membership.admin &&
+        !membership.moderator &&
+        !group.isDemo() &&
+        (group.moderatorsCanAddMembers || group.membersCanAddMembers) &&
+        group.moderatorsInclude(user));
   },
 
   canMakeAdmin(membership) {

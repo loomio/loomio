@@ -5,13 +5,14 @@ import GroupAbility from '@/shared/abilities/group_ability';
 import MembershipAbility from '@/shared/abilities/membership_ability';
 import FlashService   from '@/shared/services/flash';
 import EventBus from '@/shared/services/event_bus';
+import { manualUrl } from '@/shared/helpers/manual_url';
 import { useI18n } from 'vue-i18n';
 
 export default
 {
   setup() {
-    const { t } = useI18n();
-    return { t };
+    const { t, locale } = useI18n();
+    return { t, locale, manualUrl };
   },
   props: {
     membership: Object
@@ -173,8 +174,14 @@ export default
         common-icon(name="mdi-dots-vertical")
     v-list.group-actions-dropdown__menu-content
       template(v-if='canSetRole()')
-        .px-4.pt-1.pb-1.membership-dropdown__role-header
+        .d-flex.align-center.justify-space-between.px-4.pt-1.pb-1.membership-dropdown__role-header
           span.text-caption.text-medium-emphasis.font-weight-medium {{ t('membership_dropdown.role_heading') }}
+          a.text-caption.text-medium-emphasis.text-decoration-underline.membership-dropdown__roles-help(
+            :href="manualUrl('user_manual/groups/settings/permissions', locale)"
+            target="_blank"
+            rel="noopener noreferrer"
+            @click.stop
+          ) {{ t('common.help') }}
         v-list-item(
           v-for="option in roleOptions()"
           :key="option.value"

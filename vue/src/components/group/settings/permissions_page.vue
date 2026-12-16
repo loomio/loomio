@@ -62,7 +62,9 @@ async function submit() {
     v-card.group-form(variant="flat")
       v-card-title.px-5.pt-4 {{ t('group_form.permissions') }}
       v-card-text.px-5.group-form__section.group-form__permissions
-        p.text-body-medium.pb-4.group-form__privacy-statement.text-medium-emphasis {{ t('group_form.permissions_explanation_roles') }}
+        p.text-body-medium.pb-4.group-form__privacy-statement.text-medium-emphasis
+          span {{ t('group_form.permissions_explanation_roles') }}
+          help-link.ml-1(path="user_manual/groups/settings/permissions")
         v-checkbox.group-form__parent-members-can-see-discussions(
           v-if="draft.parentId && (draft.privacyIsClosed() || draft.privacyIsParentMembers())"
           v-model="draft.parentMembersCanSeeDiscussions"

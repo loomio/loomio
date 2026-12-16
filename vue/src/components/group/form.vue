@@ -339,7 +339,9 @@ v-form(ref="form" @submit.prevent="submit")
 
       v-tabs-window-item(value="permissions")
         .mt-8.px-4.group-form__section.group-form__permissions
-          p.text-body-medium.pb-4.group-form__privacy-statement.text-medium-emphasis {{ t('group_form.permissions_explanation_roles') }}
+          p.text-body-medium.pb-4.group-form__privacy-statement.text-medium-emphasis
+            span {{ t('group_form.permissions_explanation_roles') }}
+            help-link.ml-1(path="user_manual/groups/settings/permissions")
           v-checkbox.group-form__parent-members-can-see-discussions(hide-details v-model='group.parentMembersCanSeeDiscussions' v-if='group.parentId && (group.privacyIsClosed() || group.privacyIsParentMembers())')
             template(v-slot:label)
               div

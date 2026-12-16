@@ -12,6 +12,17 @@ To get started, [create a group](/en/user_manual/groups/starting_a_group), choos
 
 If you are preparing a new group, see [Introducing Loomio to your group](/en/user_manual/overview/introducing_loomio) for a practical sequence from choosing the first piece of work through to recording an outcome.
 
+<!-- translation-section: group-features -->
+
+## Group features
+
+Group admins can turn optional group tabs on or off from **Settings → Features**:
+
+- **Calendar** (off by default): Enables the [group calendar](/en/user_manual/groups/calendar), calendar feed subscriptions, and external calendar feeds, and includes the group’s calendar on members’ Dashboards.
+- **Tasks** (on by default): Shows or hides the group [Tasks](/en/user_manual/discussions/tasks) tab. If none of a member’s groups have Tasks or Calendar enabled, that tab is hidden on their Dashboard as well.
+
+![Group features settings](settings/group_features.png)
+
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 
 ## Code of conduct
