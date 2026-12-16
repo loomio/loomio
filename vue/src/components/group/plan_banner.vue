@@ -4,6 +4,7 @@ import { useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { differenceInDays, parseISO } from 'date-fns';
 import Session from '@/shared/services/session';
+import PlausibleService from '@/shared/services/plausible_service';
 import SubscriptionService from '@/shared/services/subscription_service';
 import NativeBridge from '@/shared/services/native_bridge.mjs';
 
@@ -83,7 +84,26 @@ const visible = computed(() => (
 ));
 
 const startOwnGroup = () => {
+  const template = parentGroup.value.demoGroupTemplate || 'unknown';
+  PlausibleService.trackEvent('start_trial_click', {
+    props: { source: 'public_demo_banner', template }
+  });
+  PlausibleService.trackEvent('plan_banner_click', {
+    props: { action: 'start_trial', banner_type: 'public_demo', template }
+  });
   router.push('/try');
+};
+
+const trackPlanBannerUpgrade = () => {
+  const action = needsAttention.value && isAdmin.value
+    ? 'manage_subscription'
+    : (isNearingExpiry.value ? 'upgrade_now' : 'view_plans');
+  const bannerType = isTrial.value
+    ? (isDisabled.value ? 'trial_expired' : (showExtendedBanner.value ? 'trial_extended' : 'trial_active'))
+    : (isFree.value ? 'free_ended' : 'subscription_ended');
+  PlausibleService.trackEvent('plan_banner_click', {
+    props: { action, banner_type: bannerType }
+  });
 };
 </script>
 
@@ -129,6 +149,7 @@ v-alert.plan-banner.my-4(
           :href="actionUrl"
           target="_blank"
           :title="t('current_plan_button.tooltip')"
+          @click="trackPlanBannerUpgrade"
         )
           common-icon.mr-1(:name="actionIcon" color="currentColor")
           span {{ upgradeLabel }}

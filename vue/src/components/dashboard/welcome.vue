@@ -85,6 +85,9 @@ const demoMarkets = computed(() => {
 
 function startGroupOrTrial() {
   try { sessionStorage.removeItem('demo_onboarding_template'); } catch (_) {}
+  PlausibleService.trackEvent('start_trial_click', {
+    props: { source: 'dashboard_welcome', flow: isTrialFlow.value ? 'trial' : 'create_group' }
+  });
   router.push(isTrialFlow.value ? '/try' : '/g/new');
 }
 

@@ -44,6 +44,9 @@ function openSignUp() {
   PlausibleService.trackEvent('demo_modal_cta', {
     props: { template: templateKey.value, signed_in: 'false' }
   });
+  PlausibleService.trackEvent('start_trial_click', {
+    props: { source: 'demo_vote_modal', template: templateKey.value }
+  });
   EventBus.$emit('openModal', { component: 'AuthModal', props: { preventClose: false, initialAuthForm: 'signUp' } });
 }
 

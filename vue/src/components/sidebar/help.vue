@@ -80,6 +80,7 @@ const helpURL = computed(() => {
 });
 
 const openDemoPicker = () => {
+  PlausibleService.trackEvent('demo_picker_open', { props: { source: 'sidebar_help' } });
   demoDialogOpen.value = true;
 };
 
