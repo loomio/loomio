@@ -201,7 +201,9 @@ class Api::V1::RegistrationsControllerTest < ActionController::TestCase
   test "does not complete an account after the pending authentication expires" do
     user = User.create!(email: "expired-completion@example.com", email_verified: false)
     @controller.stage_account_completion(user)
-    @controller.pending_account_completion_proof.update!(expires_at: Time.current)
+    session[:pending_user_id] = user.id
+    proof = @controller.pending_account_completion_proof
+    proof.update!(expires_at: Time.current)
 
     assert_no_difference "Session.count" do
       post :complete, params: { user: { name: "Expired Person", legal_accepted: true } }
@@ -209,6 +211,25 @@ class Api::V1::RegistrationsControllerTest < ActionController::TestCase
 
     assert_response :unauthorized
     assert_nil user.reload.name
+    assert_nil session[:pending_account_completion]
+    assert_nil session[:pending_user_id]
+    assert_not AccountCompletionProof.exists?(proof.id)
+  end
+
+  test "cancel_complete discards pending completion while preserving pending invitations" do
+    membership = pending_membership_for("cancel-completion@example.com")
+    @controller.stage_account_completion(membership.user)
+    session[:pending_user_id] = membership.user.id
+    session[:pending_membership_token] = membership.token
+    proof = @controller.pending_account_completion_proof
+
+    delete :cancel_complete
+
+    assert_response :success
+    assert_nil session[:pending_account_completion]
+    assert_nil session[:pending_user_id]
+    assert_equal membership.token, session[:pending_membership_token]
+    assert_not AccountCompletionProof.exists?(proof.id)
   end
 
   test "completion rejects a proof revoked after lookup before the transaction rechecks it" do

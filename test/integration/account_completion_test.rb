@@ -151,7 +151,118 @@ class AccountCompletionTest < ActionDispatch::IntegrationTest
     assert_equal false, profile['legal_acceptance_required']
   end
 
+  test 'expired or deleted SSO completion proofs clear pending_identity on next boot' do
+    user, proof = stage_with_oauth
+
+    get '/api/v1/boot/site', as: :json
+    assert_response :success
+    assert_equal true, response.parsed_body.dig('pending_identity', 'incomplete')
+    assert_equal user.email, response.parsed_body.dig('pending_identity', 'email')
+
+    proof.update!(expires_at: 1.minute.ago)
+
+    get '/api/v1/boot/site', as: :json
+    assert_response :success
+    assert_equal({}, response.parsed_body['pending_identity'])
+    assert_not AccountCompletionProof.exists?(proof.id)
+
+    assert_no_difference 'Session.count' do
+      complete_account
+    end
+    assert_response :unauthorized
+  end
+
+  test 'deleted completion proof clears stale SSO pending_user_id on boot' do
+    _user, proof = stage_with_oauth
+    AccountCompletionProof.where(id: proof.id).delete_all
+
+    get '/api/v1/boot/site', as: :json
+    assert_response :success
+    assert_equal({}, response.parsed_body['pending_identity'])
+  end
+
+  test 'completing an expired SSO proof returns 401 and clears pending_identity' do
+    _user, proof = stage_with_oauth
+    get '/dashboard'
+    proof.update!(expires_at: 1.minute.ago)
+
+    assert_no_difference 'Session.count' do
+      complete_account
+    end
+    assert_response :unauthorized
+    assert_not AccountCompletionProof.exists?(proof.id)
+
+    get '/api/v1/boot/site', as: :json
+    assert_response :success
+    assert_equal({}, response.parsed_body['pending_identity'])
+  end
+
+  test 'cancelling pending account completion revokes its proof and blocks replay' do
+    user, proof = stage_with_oauth
+    saved_cookie = cookies['_loomio']
+    get '/dashboard'
+
+    delete '/api/v1/registrations/complete', headers: csrf_headers, as: :json
+    assert_response :success
+    assert_not AccountCompletionProof.exists?(proof.id)
+
+    get '/api/v1/boot/site', as: :json
+    assert_response :success
+    assert_equal({}, response.parsed_body['pending_identity'])
+
+    assert_replay_rejected(user, saved_cookie)
+  end
+
+  test 'cancelling pending account completion works in SSO-only mode and requires CSRF' do
+    ENV['FEATURES_DISABLE_LOCAL_LOGIN'] = '1'
+    _user, proof = stage_with_oauth
+    get '/dashboard'
+
+    delete '/api/v1/registrations/complete', as: :json
+    assert_response :unprocessable_entity
+    assert AccountCompletionProof.exists?(proof.id)
+
+    delete '/api/v1/registrations/complete', headers: csrf_headers, as: :json
+    assert_response :success
+    assert_not AccountCompletionProof.exists?(proof.id)
+  end
+
+  test 'already completed user clears stale SSO completion state on boot' do
+    user, proof = stage_with_oauth
+    user.update!(name: 'Completed Elsewhere', legal_accepted_at: Time.current)
+
+    get '/api/v1/boot/site', as: :json
+    assert_response :success
+    assert_equal({}, response.parsed_body['pending_identity'])
+    assert_not AccountCompletionProof.exists?(proof.id)
+  end
+
   private
+
+  def stage_with_oauth
+    saved_oauth = %w[OAUTH_APP_KEY OAUTH_APP_SECRET OAUTH_AUTH_URL OAUTH_TOKEN_URL OAUTH_PROFILE_URL OAUTH_SCOPE].to_h { |k| [k, ENV[k]] }
+    ENV.update(
+      'OAUTH_APP_KEY' => 'client', 'OAUTH_APP_SECRET' => 'secret',
+      'OAUTH_AUTH_URL' => 'https://provider.example/authorize',
+      'OAUTH_TOKEN_URL' => 'https://provider.example/token',
+      'OAUTH_PROFILE_URL' => 'https://provider.example/profile',
+      'OAUTH_SCOPE' => 'openid email profile'
+    )
+    email = "sso-expiry-#{SecureRandom.hex(4)}@example.com"
+    stub_request(:post, ENV['OAUTH_TOKEN_URL']).to_return(status: 200, body: { access_token: 'token' }.to_json, headers: { 'Content-Type' => 'application/json' })
+    stub_request(:get, ENV['OAUTH_PROFILE_URL']).to_return(status: 200, body: { sub: email, email: email, name: 'SSO Person' }.to_json, headers: { 'Content-Type' => 'application/json' })
+
+    get '/oauth/oauth'
+    state = Rack::Utils.parse_query(URI(response.location).query).fetch('state')
+    get '/oauth/authorize', params: { code: 'code', state: state }
+    assert_response :redirect
+
+    user = User.find_by!(email: email)
+    proof = AccountCompletionProof.find_by!(user: user)
+    [user, proof]
+  ensure
+    saved_oauth.each { |k, v| v.nil? ? ENV.delete(k) : ENV[k] = v }
+  end
 
   def csrf_headers
     { 'X-CSRF-TOKEN' => cookies['csrftoken'], 'Origin' => 'null' }

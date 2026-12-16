@@ -1,7 +1,7 @@
 class Api::V1::RegistrationsController < ApplicationController
   include LocalesHelper
   include RequiresLocalLogin
-  skip_before_action :require_local_login, only: :complete
+  skip_before_action :require_local_login, only: [ :complete, :cancel_complete ]
   before_action :permission_check, only: :create
 
   def create
@@ -45,7 +45,10 @@ class Api::V1::RegistrationsController < ApplicationController
 
   def complete
     proof = pending_account_completion_proof
-    return respond_with_error(401) unless proof
+    unless proof&.active?
+      discard_account_completion
+      return respond_with_error(401)
+    end
 
     user = proof.user
     authentication_method = pending_account_completion_authentication_method
@@ -55,16 +58,24 @@ class Api::V1::RegistrationsController < ApplicationController
     # Lock the user before the proof, matching sign-in's update/revocation order.
     # Consuming the proof with the profile and session prevents concurrent or
     # restored-cookie replay while preserving retries after validation failure.
+    unauthorized = false
     User.transaction do
       user.lock!
       proof = AccountCompletionProof.lock.find_by(id: proof.id)
-      return respond_with_error(401) unless proof && proof.expires_at.future? && user.active?
+      unless proof&.active?
+        unauthorized = true
+        raise ActiveRecord::Rollback
+      end
 
       user.require_valid_signup = true
       user.assign_attributes(completion_params)
       user.save!
       proof.destroy!
       sign_in(user, handle_pending: false)
+    end
+    if unauthorized
+      discard_account_completion
+      return respond_with_error(401)
     end
 
     session.delete(:pending_account_completion)
@@ -78,6 +89,11 @@ class Api::V1::RegistrationsController < ApplicationController
     ).compact
   rescue ActiveRecord::RecordInvalid
     render json: { errors: user.errors }, status: :unprocessable_entity
+  end
+
+  def cancel_complete
+    discard_account_completion
+    render json: { success: :ok }
   end
 
   private

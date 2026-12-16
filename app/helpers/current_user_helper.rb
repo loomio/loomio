@@ -62,6 +62,7 @@ module CurrentUserHelper
   def discard_account_completion
     pending_account_completion_proof&.destroy!
     session.delete(:pending_account_completion)
+    session.delete(:pending_user_id)
   end
 
   def current_user

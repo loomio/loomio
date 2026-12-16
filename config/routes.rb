@@ -453,6 +453,7 @@ Rails.application.routes.draw do
       resource :sessions, only: [:create, :destroy]
       resource :registrations, only: :create do
         post :complete, on: :collection
+        delete :complete, action: :cancel_complete, on: :collection
       end
       # identities command route removed (dead code)
     end

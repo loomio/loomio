@@ -4,11 +4,15 @@ import { useI18n } from 'vue-i18n';
 import AppConfig from '@/shared/services/app_config';
 import Records from '@/shared/services/records';
 import AuthService from '@/shared/services/auth_service';
+import EventBus from '@/shared/services/event_bus';
+import Flash from '@/shared/services/flash';
+import AuthBackButton from '@/components/auth/back_button.vue';
 
-const { user, close, completed, authenticationPending, nameManaged } = defineProps({
+const { user, close, completed, cancel, authenticationPending, nameManaged } = defineProps({
   user: Object,
   close: Function,
   completed: Function,
+  cancel: Function,
   authenticationPending: Boolean,
   nameManaged: Boolean
 });
@@ -21,6 +25,26 @@ const loading = ref(false);
 const termsUrl = AppConfig.theme.terms_url;
 const privacyUrl = AppConfig.theme.privacy_url;
 const disabled = computed(() => !name.value.trim() || (user.legalAcceptanceRequired && !legalAccepted.value));
+
+const restartSignIn = () => {
+  AppConfig.pendingIdentity = {};
+  if (cancel) {
+    cancel();
+  } else {
+    EventBus.$emit('openAuthModal');
+  }
+};
+
+const cancelCompletion = async () => {
+  if (loading.value) return;
+  loading.value = true;
+  try {
+    await AuthService.cancelAccountCompletion().catch(() => {});
+    restartSignIn();
+  } finally {
+    loading.value = false;
+  }
+};
 
 const submit = async () => {
   if (disabled.value || loading.value) return;
@@ -40,6 +64,14 @@ const submit = async () => {
     }
     completed();
     close();
+  } catch (error) {
+    if (authenticationPending && error?.status === 401) {
+      Flash.error('common.please_try_again');
+      restartSignIn();
+      return;
+    }
+    if (error?.status === 422) return;
+    throw error;
   } finally {
     loading.value = false;
   }
@@ -48,8 +80,11 @@ const submit = async () => {
 
 <template lang="pug">
 v-card.account-completion(:title="t('account_completion.complete_your_account')")
+  template(v-if="authenticationPending" v-slot:append)
+    auth-back-button.account-completion__cancel(@click="cancelCompletion")
   form(@submit.prevent="submit" novalidate)
     v-card-text
+      p.account-completion__email.text-body-2.text-medium-emphasis.mb-4(v-if="authenticationPending && user.email") {{ user.email }}
       v-text-field.account-completion__name(
         v-model="name"
         name="name"

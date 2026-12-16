@@ -2,7 +2,7 @@ module PendingActionsHelper
   private
   def handle_pending_actions(user = current_user)
     if user.is_logged_in?
-      session.delete(:pending_user_id) if pending_user
+      session.delete(:pending_user_id)
       consume_pending_login_token
       consume_pending_identity(user)
       consume_pending_group(user)
@@ -102,8 +102,19 @@ module PendingActionsHelper
     Identity.pending.find_by(id: session[:pending_identity_id]) if session[:pending_identity_id]
   end
 
+  # Only resume a staged account completion while its server-side proof is
+  # still valid. Clearing stale session keys here keeps an expired or revoked
+  # proof from trapping the browser on the completion modal.
   def pending_user
-    User.find_by(id: session[:pending_user_id]) if session[:pending_user_id]
+    return unless session[:pending_user_id]
+
+    proof = pending_account_completion_proof
+    if proof&.active? && proof.user_id == session[:pending_user_id].to_i && proof.user.incomplete?
+      proof.user
+    else
+      discard_account_completion
+      nil
+    end
   end
 
   def serialized_pending_identity

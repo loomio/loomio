@@ -141,6 +141,10 @@ export default new class AuthService {
     });
   }
 
+  cancelAccountCompletion() {
+    return new RestfulClient('registrations').delete('complete');
+  }
+
   signUp(user) {
     return Records.registrations.build(
       pick(user, ['email', 'turnstileToken'])

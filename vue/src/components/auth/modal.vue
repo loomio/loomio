@@ -41,7 +41,21 @@ export default {
   },
 
   methods: {
-    back() { this.user.emailStatus = null; }
+    back() { this.user.emailStatus = null; },
+    cancelAccountCompletion() {
+      AppConfig.pendingIdentity = {};
+      this.nameManaged = false;
+      this.user.update({
+        authForm: null,
+        emailStatus: null,
+        email: '',
+        name: '',
+        errors: {},
+        incomplete: false,
+        legalAcceptanceRequired: false,
+        nameManaged: false
+      });
+    }
   },
 
   computed: {
@@ -65,5 +79,6 @@ export default {
     v-if='user.authForm == "accountCompletion"'
     :user='user'
     :authentication-pending='true'
-    :name-managed='nameManaged')
+    :name-managed='nameManaged'
+    :cancel='cancelAccountCompletion')
 </template>
