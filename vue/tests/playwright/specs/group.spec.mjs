@@ -324,7 +324,7 @@ test('a member leaves a group', async ({ page, flash }) => {
   await groupAction(page, 'leave_group');
   await page.locator('.confirm-modal__submit').click();
   await expect(flash).toContainText('You have left this group');
-  await expect(page.locator('.dashboard-page__empty')).toContainText('Welcome! You are not a member of any groups yet.');
+  await expect(page.locator('.dashboard-welcome')).toContainText('Welcome to Loomio');
 });
 
 test.describe('as a site admin', () => {

@@ -137,6 +137,6 @@ class DemoGroupTemplateServiceTest < ActiveSupport::TestCase
     refute_includes lighting.description, "demo-asset:"
     assert_includes lighting.description, "/rails/active_storage/blobs/"
     assert_equal 1, agm.files.count
-    assert_equal "Glenwood-Lofts-2026-AGM-Notice-and-Budget.pdf", agm.attachments.first["filename"]
+    assert_equal "Loomhouse-Lofts-2026-AGM-Notice-and-Budget.pdf", agm.attachments.first["filename"]
   end
 end

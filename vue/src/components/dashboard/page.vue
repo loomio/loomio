@@ -1,13 +1,71 @@
 <script setup>
-import { computed, onMounted } from 'vue';
+import { computed, onMounted, ref, watch } from 'vue';
+import { useRoute } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import EventBus from '@/shared/services/event_bus';
+import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
 import GroupsFilterMenu from '@/components/dashboard/groups_filter_menu.vue';
 import DashboardWelcome from '@/components/dashboard/welcome.vue';
 
+const route = useRoute();
 const { t } = useI18n();
-const showWelcome = computed(() => Session.isSignedIn() && Session.user().groups().length === 0);
+
+const hasNoGroups = computed(() => Session.isSignedIn() && Session.user().groups().length === 0);
+const isDefaultThreadsRoute = computed(() => (
+  (route.path === '/dashboard' || route.path === '/dashboard/') &&
+  !route.query.t && !route.query.direct && !route.query.unread && !route.query.q && !route.query.tag
+));
+const hasCachedGuestTopics = computed(() => (
+  Records.topics.collection.find({ discardedAt: null, readerGuest: true }).length > 0
+));
+
+const checkedServerTopics = ref(false);
+const hasServerTopics = ref(false);
+let topicCheckId = 0;
+
+// Thread guests and direct-thread-only users have zero group memberships but
+// still have threads to view on /dashboard. Only show the welcome screen when
+// they also have no visible threads; matching Boot::Page's preload params
+// avoids an extra round-trip on initial load.
+watch(
+  [hasNoGroups, isDefaultThreadsRoute, hasCachedGuestTopics],
+  ([noGroups, defaultRoute, cachedGuest]) => {
+    const reqId = ++topicCheckId;
+    if (!noGroups || !defaultRoute) {
+      checkedServerTopics.value = false;
+      hasServerTopics.value = false;
+      return;
+    }
+    if (cachedGuest) {
+      hasServerTopics.value = true;
+      checkedServerTopics.value = true;
+      return;
+    }
+    checkedServerTopics.value = false;
+    Records.remote.get('topics', { offset: 0, limit: 25, filter: 'unlocked' })
+      .then(data => {
+        if (reqId !== topicCheckId) { return; }
+        const total = data?.meta?.total ?? (data?.topics?.length || 0);
+        hasServerTopics.value = total > 0;
+      })
+      .catch(() => {
+        if (reqId !== topicCheckId) { return; }
+        hasServerTopics.value = false;
+      })
+      .finally(() => {
+        if (reqId === topicCheckId) { checkedServerTopics.value = true; }
+      });
+  },
+  { immediate: true }
+);
+
+const checkingWelcome = computed(() => (
+  hasNoGroups.value && isDefaultThreadsRoute.value && !hasCachedGuestTopics.value && !checkedServerTopics.value
+));
+const showWelcome = computed(() => (
+  hasNoGroups.value && isDefaultThreadsRoute.value && !hasCachedGuestTopics.value && checkedServerTopics.value && !hasServerTopics.value
+));
 
 function titleVisible(visible) {
   EventBus.$emit('content-title-visible', visible);
@@ -26,7 +84,8 @@ onMounted(() => {
 <template lang="pug">
 v-main
   v-container.dashboard-page.max-width-1024.px-2.px-sm-4
-    dashboard-welcome(v-if="showWelcome")
+    loading(v-if="checkingWelcome")
+    dashboard-welcome(v-else-if="showWelcome")
     template(v-else)
       .my-4
         groups-filter-menu
