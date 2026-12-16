@@ -182,19 +182,16 @@ polls:
     title: "CC Online Consensus: Co-sponsor Saturday's Riders for Transit Rally"
     details: "Approves Open Loop Party co-sponsoring Saturday's City Hall rally against Routes 14, 22, and 38 bus cuts. 51% Coordinating Council quorum required."
     quorum_pct: 51
-    options:
-      - "No concerns"
-      - "Stand aside"
-      - "Block (move to meeting)"
+    options: [consent, abstain, block]
     closing_in_days: 2
     votes:
-      - {person: sam, choice: "No concerns", reason: "Coalition partners ready to share the graphic today."}
-      - {person: elena, choice: "No concerns"}
-      - {person: margaret, choice: "No concerns", reason: "Vital for Ward 4 hospital workers."}
-      - {person: chloe, choice: "No concerns", reason: "Youth team already has 12 volunteers signed up."}
-      - {person: liam, choice: "No concerns", reason: "Compliance and imprint details checked."}
-      - {person: devon, choice: "No concerns"}
-      - {person: priya, choice: "No concerns"}
+      - {person: sam, choice: consent, reason: "Coalition partners ready to share the graphic today."}
+      - {person: elena, choice: consent}
+      - {person: margaret, choice: consent, reason: "Vital for Ward 4 hospital workers."}
+      - {person: chloe, choice: consent, reason: "Youth team already has 12 volunteers signed up."}
+      - {person: liam, choice: consent, reason: "Compliance and imprint details checked."}
+      - {person: devon, choice: consent}
+      - {person: priya, choice: consent}
     closed: true
     outcome: "Online Coordinating Council consensus achieved (7 of 10 voting, 0 blocks — 51% quorum met). Co-sponsorship confirmed with Riders for Transit Coalition."
 
@@ -205,18 +202,15 @@ polls:
     title: "CC Online Consensus: Publish Press Release Including Congestion-Charge Proposal"
     details: "Approves publishing the draft press release calling for a municipal congestion charge to fund evening bus routes. 51% quorum required."
     quorum_pct: 51
-    options:
-      - "No concerns"
-      - "Stand aside"
-      - "Block (move to meeting)"
+    options: [consent, abstain, block]
     closing_in_days: 2
     votes:
-      - {person: sam, choice: "No concerns"}
-      - {person: chloe, choice: "No concerns"}
-      - {person: priya, choice: "Stand aside", reason: "I support congestion pricing personally, though Liam's point about chapter mandate is fair."}
-      - {person: liam, choice: "Block (move to meeting)", reason: "Our chapter hasn't formally voted on congestion pricing yet—let's discuss at Tuesday's Council meeting or publish a shorter statement without that clause."}
-      - {person: devon, choice: "Stand aside"}
-      - {person: elena, choice: "Stand aside", reason: "Agree with Liam—let's put this on Tuesday's Council agenda."}
+      - {person: sam, choice: consent}
+      - {person: chloe, choice: consent}
+      - {person: priya, choice: abstain, reason: "I support congestion pricing personally, though Liam's point about chapter mandate is fair."}
+      - {person: liam, choice: block, reason: "Our chapter hasn't formally voted on congestion pricing yet—let's discuss at Tuesday's Council meeting or publish a shorter statement without that clause."}
+      - {person: devon, choice: abstain}
+      - {person: elena, choice: abstain, reason: "Agree with Liam—let's put this on Tuesday's Council agenda."}
     closed: true
     outcome: "Online consensus was not reached (1 block raising a policy-mandate concern). Per chapter bylaws, this item has been placed on Tuesday's Coordinating Council meeting agenda—and Sam will issue a short rally notice without the congestion-charge line in the meantime."
 
@@ -249,19 +243,15 @@ polls:
     title: "Delegate Guidance: Resolution 4 (STV for National Executive Elections)"
     details: "How should our chapter's two delegates vote on Constitutional Amendment Resolution 4 at November's National Conference?"
     quorum_pct: 50
-    options:
-      - "Agree"
-      - "Abstain"
-      - "Disagree"
-      - "Block"
+    options: [agree, abstain, disagree, block]
     closing_in_days: 8
     votes:
-      - {person: marcus, choice: "Agree", reason: "Proportional representation keeps smaller regional chapters heard."}
-      - {person: kenji, choice: "Agree"}
-      - {person: elena, choice: "Agree"}
-      - {person: priya, choice: "Agree"}
-      - {person: margaret, choice: "Agree", reason: "Worked smoothly in our local chapter elections."}
-      - {person: sofia, choice: "Agree"}
+      - {person: marcus, choice: agree, reason: "Proportional representation keeps smaller regional chapters heard."}
+      - {person: kenji, choice: agree}
+      - {person: elena, choice: agree}
+      - {person: priya, choice: agree}
+      - {person: margaret, choice: agree, reason: "Worked smoothly in our local chapter elections."}
+      - {person: sofia, choice: agree}
 
   - key: conf_motion_p26_21
     discussion: national_conference_docket
@@ -269,18 +259,14 @@ polls:
     poll_type: proposal
     title: "Delegate Guidance: Resolution 7 (Municipal Public Broadband Plank)"
     details: "Should our delegates support adding Municipal Public Broadband & Open-Source Civic Infrastructure to the 2026 National Platform?"
-    options:
-      - "Agree"
-      - "Abstain"
-      - "Disagree"
-      - "Block"
+    options: [agree, abstain, disagree, block]
     closing_in_days: 8
     votes:
-      - {person: kenji, choice: "Agree", reason: "Great alignment with open-source digital sovereignty."}
-      - {person: priya, choice: "Agree"}
-      - {person: devon, choice: "Agree", reason: "Strong local economic case for underserved wards."}
-      - {person: chloe, choice: "Agree"}
-      - {person: liam, choice: "Abstain", reason: "No objection, just want to check municipal bonding cost estimates before we campaign on it locally."}
+      - {person: kenji, choice: agree, reason: "Great alignment with open-source digital sovereignty."}
+      - {person: priya, choice: agree}
+      - {person: devon, choice: agree, reason: "Strong local economic case for underserved wards."}
+      - {person: chloe, choice: agree}
+      - {person: liam, choice: abstain, reason: "No objection, just want to check municipal bonding cost estimates before we campaign on it locally."}
 
   - key: conf_strategic_plan_sense_check
     discussion: national_conference_docket
@@ -288,16 +274,13 @@ polls:
     poll_type: proposal
     title: "Sense check: Draft 2026–2030 National Strategic Plan"
     details: "Early temperature check before formal conference amendments open next month. Use your vote reason to flag anything our chapter should propose amending."
-    options:
-      - "Looks good"
-      - "Could be better"
-      - "Needs a rethink"
+    options: [agree, unsure, disagree]
     closing_in_days: 6
     votes:
-      - {person: elena, choice: "Looks good", reason: "Strong focus on local ward organizing."}
-      - {person: margaret, choice: "Could be better", reason: "Needs clearer funding support for rural and suburban chapters, not just metro centres."}
-      - {person: sam, choice: "Looks good"}
-      - {person: sofia, choice: "Could be better", reason: "Seconding Margaret's point on chapter grants."}
+      - {person: elena, choice: agree, reason: "Strong focus on local ward organizing."}
+      - {person: margaret, choice: unsure, reason: "Needs clearer funding support for rural and suburban chapters, not just metro centres."}
+      - {person: sam, choice: agree}
+      - {person: sofia, choice: unsure, reason: "Seconding Margaret's point on chapter grants."}
 
   - key: pre_conference_huddle_time
     discussion: national_conference_docket

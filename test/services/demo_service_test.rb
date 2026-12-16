@@ -264,7 +264,7 @@ class DemoServiceTest < ActiveSupport::TestCase
     assert_equal 50, stv_poll.quorum_pct
 
     unions = DemoService.take_demo(actor, template_key: "unions")
-    assert_equal "Open Book Teachers Union", unions.name
+    assert_equal "Gold Star Teachers Union", unions.name
     union_stv = unions.polls.find_by!(poll_type: "stv")
     assert_equal 50, union_stv.quorum_pct
     assert unions.polls.exists?(poll_type: "ranked_choice")
