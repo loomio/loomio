@@ -2,6 +2,7 @@
 import { computed, nextTick, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import Session from '@/shared/services/session';
+import { groupThreadRows } from '@/shared/helpers/mention_suggestions.mjs';
 import MentionThreadTargets from './mention_thread_targets.vue';
 
 const { query, loading, mentions, positionStyles, navigatedUserIndex, showUsername } = defineProps({
@@ -29,8 +30,11 @@ const peopleItems = computed(() =>
   mentions.map((row, index) => ({ row, index })).filter(({ row }) => row.type !== 'thread')
 );
 
-const threadItems = computed(() =>
-  mentions.map((row, index) => ({ row, index })).filter(({ row }) => row.type === 'thread')
+const threadGroups = computed(() =>
+  groupThreadRows(
+    mentions.map((row, index) => ({ row, index })).filter(({ row }) => row.type === 'thread'),
+    t('sidebar.direct_threads')
+  )
 );
 
 watch(() => query, value => {
@@ -121,28 +125,29 @@ v-card.suggestion-list(
               | {{ row.name }}
               span.text-medium-emphasis(v-if="row.handle == currentUser.username") &nbsp; ({{ t('common.you') }})
               span.text-medium-emphasis(v-if="showUsername") &nbsp; {{ "@" + row.handle }}
-      v-divider(v-if="peopleItems.length && threadItems.length")
-      template(v-if="threadItems.length")
-        v-list-subheader.suggestion-list__subheader {{ t('common.threads') }}
-        v-list-item(
-          v-for="{ row, index } in threadItems"
-          :key="`thread:${row.id}`"
-          :data-mention-thread-key="row.key"
-          :class="{ 'v-list-item--active': navigatedUserIndex === index }"
-          :aria-selected="navigatedUserIndex === index"
-          role="option"
-          @click="onSelectRow(row)"
-          @mousedown.prevent
-        )
-          v-list-item-title.d-flex.align-center
-            common-icon.mr-2.flex-shrink-0(
-              :name="row.topicable_type === 'Poll' ? 'mdi-poll' : 'mdi-forum-outline'"
-              size="small"
-            )
-            span.text-truncate.flex-grow-1 {{ row.name }}
-            common-icon.ml-1.flex-shrink-0.text-medium-emphasis(name="mdi-chevron-right" size="small")
-          v-list-item-subtitle(v-if="row.is_current") {{ t('mention_suggestions.this_thread') }}
-          v-list-item-subtitle(v-else-if="row.group_name") {{ row.group_name }}
+      v-divider(v-if="peopleItems.length && threadGroups.length")
+      template(v-if="threadGroups.length")
+        template(v-for="(group, groupIndex) in threadGroups" :key="group.key")
+          v-divider(v-if="groupIndex > 0")
+          v-list-subheader.suggestion-list__subheader {{ group.label }}
+          v-list-item(
+            v-for="{ row, index } in group.items"
+            :key="`thread:${row.id}`"
+            :data-mention-thread-key="row.key"
+            :class="{ 'v-list-item--active': navigatedUserIndex === index }"
+            :aria-selected="navigatedUserIndex === index"
+            role="option"
+            @click="onSelectRow(row)"
+            @mousedown.prevent
+          )
+            v-list-item-title.d-flex.align-center
+              common-icon.mr-2.flex-shrink-0(
+                :name="row.topicable_type === 'Poll' ? 'mdi-poll' : 'mdi-forum-outline'"
+                size="small"
+              )
+              span.text-truncate.flex-grow-1 {{ row.name }}
+              common-icon.ml-1.flex-shrink-0.text-medium-emphasis(name="mdi-chevron-right" size="small")
+            v-list-item-subtitle(v-if="row.is_current") {{ t('mention_suggestions.this_thread') }}
     v-list(v-else bg-color="surface" density="compact")
       v-list-item
         v-progress-circular(

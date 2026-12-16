@@ -36,9 +36,14 @@ let pageGeneration = 0;
 let cancelSettledAnchorScroll = null;
 let stopCollectionWatch = null;
 
+const ACTION_HASHES = new Set(['#add-comment', '#start-vote']);
+const JUMP_HASHES = new Set(['#new-to-you', '#latest']);
+
 onMounted(() => {
   EventBus.$on('setAnchor', onSetAnchor);
   EventBus.$on('visibleKeys', onVisibleKeys);
+  EventBus.$on('jump-to-latest', jumpToLatest);
+  EventBus.$on('jump-to-unread', jumpToUnread);
 
   init();
 });
@@ -46,6 +51,8 @@ onMounted(() => {
 onUnmounted(() => {
   EventBus.$off('setAnchor', onSetAnchor);
   EventBus.$off('visibleKeys', onVisibleKeys);
+  EventBus.$off('jump-to-latest', jumpToLatest);
+  EventBus.$off('jump-to-unread', jumpToUnread);
   cancelSettledScroll();
   stopCollectionUpdates();
   pageGeneration += 1;
@@ -54,14 +61,28 @@ onUnmounted(() => {
 });
 
 watch(() => route.params.key, init);
-watch(() => route.params.sequence_id, respondToRoute);
-watch(() => route.params.comment_id, respondToRoute);
-watch(() => route.query.sequence_id, respondToRoute);
-watch(() => route.query.comment_id, respondToRoute);
-watch(() => route.query.p, respondToRoute);
-watch(() => route.query.k, respondToRoute);
-watch(() => route.query.current_action, respondToRoute);
-watch(() => route.hash, respondToHash);
+watch(
+  () => [
+    route.params.sequence_id,
+    route.params.comment_id,
+    route.query.sequence_id,
+    route.query.comment_id,
+    route.query.p,
+    route.query.k,
+    route.query.current_action,
+    route.hash
+  ],
+  (next, prev) => {
+    if (!topic.value || loadedKey.value !== route.params.key) { return; }
+
+    const paramsChanged = next.slice(0, 7).some((val, i) => val !== prev[i]);
+    if (paramsChanged) {
+      respondToRoute();
+    } else if (next[7] !== prev[7]) {
+      respondToHash(next[7], prev[7]);
+    }
+  }
+);
 
 function scrollToFocused() {
   if (focusSelector.value) {
@@ -210,6 +231,23 @@ function initialFetchParams() {
       ...remoteTopicParams,
       comment_id: commentId,
       order: 'sequence_id',
+      limit: padding
+    };
+  }
+
+  if (route.hash === '#latest') {
+    return {
+      ...remoteTopicParams,
+      order_by: 'sequence_id',
+      order_desc: 1,
+      limit: padding
+    };
+  }
+
+  if (route.hash === '#new-to-you') {
+    return {
+      ...remoteTopicParams,
+      unread_or_newest: 1,
       limit: padding
     };
   }
@@ -380,45 +418,107 @@ function loadContent(remoteTopicParams = null) {
     return;
   }
 
+  if (route.hash === '#latest') {
+    loader.value.addLoadNewestRule(remoteTopicParams);
+    focusSelector.value = `.sequenceId-${topic.value.lastSequenceId()}`;
+    return;
+  }
+
+  if (route.hash === '#new-to-you') {
+    const unreadSequenceId = loader.value.firstUnreadSequenceId();
+    if (unreadSequenceId != null) {
+      loader.value.addLoadUnreadRule(remoteTopicParams);
+      focusSelector.value = `.sequenceId-${unreadSequenceId}`;
+      return;
+    }
+    loader.value.addLoadNewestRule(remoteTopicParams);
+    focusSelector.value = `.sequenceId-${topic.value.lastSequenceId()}`;
+    return;
+  }
+
   loader.value.addLoadOldestRule(remoteTopicParams);
 }
 
 function respondToRoute() {
+  if (route.hash === '#latest') {
+    jumpToLatest();
+    return;
+  }
+  if (route.hash === '#new-to-you') {
+    jumpToUnread();
+    return;
+  }
+
   const load = loadContent();
   if (load) { return load; }
 
-  setAnchorFromRoute();
+  setAnchorFromRoute({ fallbackToStart: true });
 
-  scrollToAnchorIfPresent();
+  scrollToAnchorIfPresent({ smoothIfPresent: true });
   loader.value.updateCollection();
   refreshLoader();
 }
 
-function respondToHash() {
-  const hashSelector = headingSelectorFromHash(route.hash);
-  if (!hashSelector || !topic.value) { return; }
+function routeHashSelector() {
+  if (!route.hash || JUMP_HASHES.has(route.hash)) { return null; }
+  if (ACTION_HASHES.has(route.hash)) { return '#add-comment'; }
+  return headingSelectorFromHash(route.hash, routeSequenceId() ?? 0);
+}
+
+function respondToHash(newHash = route.hash, oldHash = '') {
+  if (!topic.value) { return; }
+
+  if (newHash === '#latest') {
+    jumpToLatest();
+    return;
+  }
+  if (newHash === '#new-to-you') {
+    jumpToUnread();
+    return;
+  }
+  if (!newHash && oldHash) {
+    if (!hasSequenceId(routeSequenceId()) && !routeCommentId() && !route.query.current_action) {
+      anchorSelector.value = '.sequenceId-0';
+      anchorOffset.value = null;
+      if (!document.querySelector('.sequenceId-0')) {
+        loader.value.addLoadOldestRule();
+        loader.value.updateCollection();
+        refreshLoader();
+      }
+      scrollToAnchorIfPresent({ smoothIfPresent: true });
+    }
+    return;
+  }
+
+  const hashSelector = routeHashSelector();
+  if (!hashSelector) { return; }
 
   anchorSelector.value = hashSelector;
   anchorOffset.value = null;
-  scrollToAnchorIfPresent();
+  scrollToAnchorIfPresent({ smoothIfPresent: true });
 }
 
-function setAnchorFromRoute() {
-  if (route.query.current_action) {
-    anchorSelector.value = '.actions-panel-end';
+function setAnchorFromRoute({ fallbackToStart = false } = {}) {
+  if (route.query.current_action || ACTION_HASHES.has(route.hash)) {
+    anchorSelector.value = '#add-comment';
+    anchorOffset.value = null;
   } else if (!anchorSelector.value) {
-    anchorSelector.value = focusSelector.value || headingSelectorFromHash(route.hash);
+    anchorSelector.value = routeHashSelector() || focusSelector.value || (fallbackToStart ? '.sequenceId-0' : null);
     anchorOffset.value = null;
   }
 }
 
-function scrollToAnchorIfPresent() {
+function scrollToAnchorIfPresent({ smoothIfPresent = false } = {}) {
   if (!anchorSelector.value) { return; }
 
-  if (shouldSettleAnchorScroll()) {
+  const targetPresent = Boolean(document.querySelector(anchorSelector.value));
+  if (smoothIfPresent && targetPresent) {
+    cancelSettledScroll();
+    ScrollService.scrollTo(anchorSelector.value);
+  } else if (shouldSettleAnchorScroll()) {
     cancelSettledScroll();
     cancelSettledAnchorScroll = ScrollService.scrollToSettled(anchorSelector.value, anchorOffset.value);
-  } else if (document.querySelector(anchorSelector.value)) {
+  } else if (targetPresent) {
     ScrollService.scrollTo(anchorSelector.value, anchorOffset.value);
   }
   lastAnchorSelector.value = anchorSelector.value;
@@ -439,8 +539,8 @@ function scrollToAnchorIfNew() {
 function shouldSettleAnchorScroll() {
   return anchorSelector.value && (
     anchorSelector.value === focusSelector.value ||
-    anchorSelector.value === '.actions-panel-end' ||
-    anchorSelector.value === headingSelectorFromHash(route.hash)
+    anchorSelector.value === '#add-comment' ||
+    anchorSelector.value === routeHashSelector()
   );
 }
 </script>
@@ -448,7 +548,7 @@ function shouldSettleAnchorScroll() {
 <template lang="pug">
 .topic-page
   v-main
-    v-container.max-width-800.px-0.px-sm-3.pb-0.pb-md-4#topic-page(v-if="topic")
+    v-container.max-width-800.px-0.px-sm-3#topic-page(v-if="topic")
       plan-banner(v-if="topic.groupId" :group="topic.group()" :show-trial="false")
       discussion-fork-actions(v-if="topic" :topic='topic' :key="'fork-actions'+ topic.id")
       tag-filter-toolbar(v-if="route.query.tag" :tag="route.query.tag" :group="topic.group()")
@@ -482,6 +582,10 @@ function shouldSettleAnchorScroll() {
 </template>
 
 <style>
+#topic-page {
+  padding-bottom: 96px;
+}
+
 .topic-page__latest {
   position: fixed;
   bottom: calc(var(--v-layout-bottom, 0px) + 16px);

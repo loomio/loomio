@@ -1,6 +1,7 @@
 import BaseModel from '@/shared/record_store/base_model';
 import { I18n } from '@/i18n';
 import Records from '@/shared/services/records';
+import { suggestPinnedTitle } from '@/shared/helpers/extract_headings.mjs';
 
 export default class TopicItemModel extends BaseModel {
   static singular = 'topicItem';
@@ -89,21 +90,7 @@ export default class TopicItemModel extends BaseModel {
   }
 
   suggestedTitle() {
-    const model = this.model();
-    if (!model) { return ''; }
-
-    if (model.title) {
-      return model.title.replace(new RegExp(`<[^>]*>?`, 'gm'), '');
-    } else {
-      let el;
-      const parser = new DOMParser();
-      const doc = parser.parseFromString(model.statement || model.body, 'text/html');
-      if ((el = doc.querySelector('h1,h2,h3'))) {
-        return el.textContent;
-      } else {
-        return this.actor().name;
-      }
-    }
+    return suggestPinnedTitle(this.model(), this.actor()?.name || '');
   }
 
   unpin() { return Records.topicItems.remote.patchMember(this.id, 'unpin'); }

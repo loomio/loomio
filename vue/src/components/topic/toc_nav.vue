@@ -8,12 +8,15 @@ import ScrollService from '@/shared/services/scroll_service';
 import Session       from '@/shared/services/session';
 import PushSubscriptionService from '@/shared/services/push_subscription_service';
 import { colorIsTransparent } from '@/shared/helpers/color.mjs';
+import { extractHeadings } from '@/shared/helpers/extract_headings.mjs';
+import { headingSelectorFromHash } from '@/shared/helpers/internal_spa_route.mjs';
 import { notificationCatchUpTitleKey } from '@/shared/helpers/notification_volume_options';
-import { ref, computed, onMounted, onUnmounted, nextTick } from 'vue';
-import { useRoute, useRouter } from 'vue-router';
+import { ref, computed, onMounted, onUnmounted } from 'vue';
+import { useI18n } from 'vue-i18n';
+import { useRoute } from 'vue-router';
 import { useDisplay, useTheme } from 'vuetify';
-import { sortBy, last, pickBy } from 'lodash-es';
-import { mdiArrowUpThin, mdiArrowDownThin, mdiCellphone, mdiEmailOutline, mdiLightningBolt, mdiMessageBadgeOutline } from '@mdi/js';
+import { pickBy } from 'lodash-es';
+import { mdiCellphone, mdiEmailOutline, mdiLightningBolt, mdiMessageBadgeOutline } from '@mdi/js';
 
 const volumeDisplayByState = {
   email_and_device_all_activity: { email: true,  device: true,  labelKey: 'change_volume_form.all_activity_option', summaryKey: 'change_volume_form.all_activity_option' },
@@ -31,15 +34,31 @@ const props = defineProps({
   loader:            Object,
 });
 
+const { t } = useI18n();
 const route = useRoute();
-const router = useRouter();
 const display = useDisplay();
 const theme = useTheme();
 
 const open        = ref(null);
 const deviceNotificationsAvailable = ref(false);
-const baseUrl     = ref('');
 const topicActions = computed(() => TopicService.actions(props.topic));
+const topicable = computed(() => props.topic?.topicable?.() || null);
+const baseUrl = computed(() => (topicable.value ? LmoUrlService.route({ model: topicable.value }) : ''));
+const topicTitle = computed(() => topicable.value?.title || '');
+const topicPoll = computed(() => (props.topic?.topicableType === 'Poll' ? topicable.value : null));
+const topicAuthor = computed(() => topicable.value?.author?.() || null);
+function extractModelHeadings(model, field) {
+  if (!model) { return []; }
+  const format = model[`${field}Format`] || 'html';
+  const body = model.translationId
+    ? model.translation()?.fields?.[field]
+    : model[field];
+  return extractHeadings(body, format, { maxLevel: 3 });
+}
+
+const contextHeadings = computed(() =>
+  extractModelHeadings(topicable.value, props.topic?.topicableType === 'Poll' ? 'details' : 'description')
+);
 const pinnedItems = computed(() =>
   Records.topicItems.collection.chain()
     .find({ topicId: props.topic.id, pinned: true })
@@ -60,8 +79,19 @@ const pinnedItems = computed(() =>
     })
 );
 
-const selectedSequenceId = computed(() => parseInt(route.params.sequence_id));
-const selectedCommentId  = computed(() => parseInt(route.params.comment_id));
+const selectedSequenceId = computed(() => {
+  const p = parseInt(route.params.sequence_id);
+  const q = parseInt(route.query.sequence_id);
+  if (Number.isInteger(p)) { return p; }
+  if (Number.isInteger(q)) { return q; }
+  return null;
+});
+const hasSelectedSequenceId = computed(() => Number.isInteger(selectedSequenceId.value));
+const isRootActive = computed(() =>
+  (!hasSelectedSequenceId.value || selectedSequenceId.value === 0) &&
+  !route.hash &&
+  !route.query.current_action
+);
 const isSignedIn         = computed(() => Session.isSignedIn());
 const drawerColor        = computed(() =>
   !display.mdAndUp.value && colorIsTransparent(theme.current.value.colors['thread-drawer']) ? 'background' : 'thread-drawer'
@@ -82,35 +112,6 @@ const volumeDisplay = computed(() => {
   return { ...volumeDisplayByState[state], labelKey, summaryKey: labelKey };
 });
 
-function scrollToEnd() {
-  props.loader.addLoadArgsRule({ order_by: 'position_key', order_desc: true });
-  props.loader.fetch().then(() => {
-    props.loader.updateCollection();
-    const endEvent = Records.topicItems.collection.chain()
-      .find({ topicId: props.topic.id })
-      .simplesort('positionKey', true)
-      .limit(1)
-      .data()[0];
-    if (endEvent) nextTick(() => ScrollService.scrollTo(`.positionKey-${endEvent.positionKey}`));
-  });
-}
-
-function scrollToLatest() {
-  props.loader.addLoadNewestRule();
-  props.loader.fetch().then(() => {
-    props.loader.updateCollection();
-    nextTick(() => ScrollService.scrollTo(`.sequenceId-${props.loader.lastSequenceId()}`));
-  });
-}
-
-function scrollToNewToYou() {
-  props.loader.addLoadUnreadRule();
-  props.loader.fetch().then(() => {
-    props.loader.updateCollection();
-    nextTick(() => ScrollService.scrollTo(`.sequenceId-${props.loader.firstUnreadSequenceId()}`));
-  });
-}
-
 function openVolumeForm() {
   EventBus.$emit('openModal', {
     component: 'ChangeVolumeForm',
@@ -118,13 +119,65 @@ function openVolumeForm() {
   });
 }
 
-
-function scrollToTop() {
-  ScrollService.scrollTo('.sequenceId-0');
+function closeDrawerOnMobile() {
+  if (!display.mdAndUp.value) { open.value = false; }
 }
 
-function scrollToSequenceId(id) {
-  ScrollService.scrollTo(`.sequenceId-${id}`);
+function isHeadingActive(id, sequenceId = 0) {
+  if (route.hash !== `#${id}`) { return false; }
+  const activeSeq = hasSelectedSequenceId.value ? selectedSequenceId.value : 0;
+  return activeSeq === sequenceId;
+}
+
+function isPinnedActive(sequenceId) {
+  return selectedSequenceId.value === sequenceId && !route.hash && !route.query.current_action;
+}
+
+function isActionActive(action) {
+  const hash = action === 'add-poll' ? '#start-vote' : '#add-comment';
+  return route.hash === hash || route.query.current_action === action;
+}
+
+// Navigation itself is handled by `:to` and TopicPage's route watcher; click
+// handlers only re-trigger the jump when clicking the already-active item and
+// close the drawer on mobile.
+function onRootClick() {
+  if (!hasSelectedSequenceId.value && !route.hash && !route.query.current_action) {
+    ScrollService.scrollTo('.sequenceId-0');
+  }
+  closeDrawerOnMobile();
+}
+
+function onHeadingClick(id, sequenceId = 0) {
+  if (isHeadingActive(id, sequenceId)) {
+    const selector = headingSelectorFromHash(`#${id}`, sequenceId);
+    if (selector) { ScrollService.scrollTo(selector); }
+  }
+  closeDrawerOnMobile();
+}
+
+function onNewToYouClick() {
+  if (route.hash === '#new-to-you') { EventBus.$emit('jump-to-unread'); }
+  closeDrawerOnMobile();
+}
+
+function onLatestClick() {
+  if (route.hash === '#latest') { EventBus.$emit('jump-to-latest'); }
+  closeDrawerOnMobile();
+}
+
+function onPinnedClick(sequenceId) {
+  if (isPinnedActive(sequenceId)) { ScrollService.scrollTo(`.sequenceId-${sequenceId}`); }
+  closeDrawerOnMobile();
+}
+
+function onActionClick(action) {
+  const targetHash = action === 'add-poll' ? '#start-vote' : '#add-comment';
+  if (route.hash === targetHash && !hasSelectedSequenceId.value) {
+    EventBus.$emit(action === 'add-poll' ? 'show-add-poll-form' : 'show-add-comment-form');
+    ScrollService.scrollTo('#add-comment');
+  }
+  closeDrawerOnMobile();
 }
 
 function toggleTopicNav() { open.value = !open.value; }
@@ -137,7 +190,6 @@ onMounted(() => {
     .catch(() => {});
 
   props.topic.fetchUsersNotifiedCount();
-  baseUrl.value = LmoUrlService.route({ model: props.topic.topicable() });
   EventBus.$on('toggleTopicNav', toggleTopicNav);
 
   Records.topicItems.fetch({
@@ -155,16 +207,90 @@ onMounted(() => {
 v-navigation-drawer.lmo-no-print.disable-select.topic-sidebar(v-if="topic" v-model="open" :permanent="$vuetify.display.mdAndUp" app fixed location="right" clipped :color="drawerColor" floating)
   v-list(nav slim density="compact" :lines="false")
     v-list-subheader(v-t="'strand_nav.jump_to'")
-    v-list-item(color="info" value="toc-start" :prepend-icon="mdiArrowUpThin" :title="$t('strand_nav.start')" @click="scrollToTop" :to="baseUrl+'/0'")
-    v-list-item(color="info" value="toc-new-to-you" :prepend-icon="mdiMessageBadgeOutline" :title="$t('strand_nav.new_to_you')" @click="scrollToNewToYou" v-if="loader.firstUnreadSequenceId()")
-    v-list-item(color="info" value="toc-latest" :prepend-icon="mdiLightningBolt" :title="$t('strand_nav.latest')" @click="scrollToLatest" v-if="loader.lastSequenceId() !== topic.lastSequenceId()")
-    v-list-item(v-for="item in pinnedItems" :key="item.key" :value="'toc-pinned-' + item.key" :title="item.title" :to="baseUrl+'/'+item.sequenceId" @click="scrollToSequenceId(item.sequenceId)")
+    v-list-item(
+      color="info"
+      value="toc-start"
+      :title="topicTitle"
+      :to="baseUrl"
+      :active="isRootActive"
+      @click="onRootClick"
+    )
+      template(v-slot:prepend)
+        poll-common-icon-panel(v-if="topicPoll && topicPoll.showResults()" :poll="topicPoll" show-my-stance :size="24" :stanceSize="12")
+        v-icon(v-else-if="topicAuthor")
+          user-avatar(:user="topicAuthor" :size="24" no-link)
+        v-icon(v-else) mdi-pin-outline
+    .topic-nav__headings(v-if="contextHeadings.length")
+      v-list-item.topic-nav__heading(
+        v-for="heading in contextHeadings"
+        :key="heading.id"
+        :value="'toc-heading-' + heading.id"
+        :to="`${baseUrl}#${heading.id}`"
+        :active="isHeadingActive(heading.id, 0)"
+        color="info"
+        @click="onHeadingClick(heading.id, 0)"
+      )
+        template(v-slot:prepend)
+          span.topic-nav__heading-prepend(aria-hidden="true")
+        v-list-item-title.topic-nav__heading-title {{ heading.text }}
+    v-list-item.topic-nav__pinned(
+      v-for="item in pinnedItems"
+      :key="item.key"
+      :class="{ 'topic-nav__pinned--comment': !item.poll }"
+      color="info"
+      :value="'toc-pinned-' + item.key"
+      :title="item.title"
+      :to="`${baseUrl}/${item.sequenceId}`"
+      :active="isPinnedActive(item.sequenceId)"
+      @click="onPinnedClick(item.sequenceId)"
+    )
       template(v-slot:prepend)
         poll-common-icon-panel(v-if="item.poll && item.poll.showResults()" :poll="item.poll" show-my-stance :size="24" :stanceSize="12")
         v-icon(v-else-if="item.user")
           user-avatar(:user="item.user" :size="24" no-link)
         v-icon(v-else) mdi-pin-outline
-    v-list-item(color="info" value="toc-end" :prepend-icon="mdiArrowDownThin" :title="$t('strand_nav.end')" @click="scrollToEnd")
+    v-list-item(
+      v-if="loader.firstUnreadSequenceId()"
+      color="info"
+      value="toc-new-to-you"
+      :prepend-icon="mdiMessageBadgeOutline"
+      :title="t('strand_nav.new_to_you')"
+      :to="`${baseUrl}#new-to-you`"
+      :active="route.hash === '#new-to-you'"
+      @click="onNewToYouClick"
+    )
+    v-list-item(
+      v-if="loader.lastSequenceId() !== topic.lastSequenceId()"
+      color="info"
+      value="toc-latest"
+      :prepend-icon="mdiLightningBolt"
+      :title="t('strand_nav.latest')"
+      :to="`${baseUrl}#latest`"
+      :active="route.hash === '#latest'"
+      @click="onLatestClick"
+    )
+    v-list-item(
+      v-if="topicActions.add_comment.canPerform()"
+      color="info"
+      value="toc-add-comment"
+      :title="t(topicActions.add_comment.name)"
+      :to="`${baseUrl}#add-comment`"
+      :active="isActionActive('add-comment')"
+      @click="onActionClick('add-comment')"
+    )
+      template(v-slot:prepend)
+        common-icon(:name="topicActions.add_comment.icon")
+    v-list-item(
+      v-if="topicActions.start_vote.canPerform()"
+      color="info"
+      value="toc-start-vote"
+      :title="t(topicActions.start_vote.name)"
+      :to="`${baseUrl}#start-vote`"
+      :active="isActionActive('add-poll')"
+      @click="onActionClick('add-poll')"
+    )
+      template(v-slot:prepend)
+        common-icon(:name="topicActions.start_vote.icon")
   thread-tags(:topic="topic")
   template(v-if="isSignedIn")
 
@@ -246,6 +372,52 @@ v-navigation-drawer.lmo-no-print.disable-select.topic-sidebar(v-if="topic" v-mod
   display: flex;
   flex-direction: column;
   min-height: 70%;
+}
+
+.topic-nav__headings {
+  position: relative;
+}
+
+.topic-nav__headings::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 20px;
+  top: 2px;
+  bottom: 6px;
+  width: 1px;
+  background-color: rgba(var(--v-border-color), var(--v-border-opacity));
+  pointer-events: none;
+  z-index: 1;
+}
+
+.topic-nav__heading {
+  min-height: 26px !important;
+  padding-top: 2px !important;
+  padding-bottom: 2px !important;
+}
+
+.topic-nav__heading-prepend {
+  display: inline-block;
+  width: 24px;
+  flex-shrink: 0;
+}
+
+.topic-nav__heading-title {
+  font-size: 0.8125rem !important;
+  font-weight: 400 !important;
+  line-height: 1.3 !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.topic-nav__heading:not(.v-list-item--active) .topic-nav__heading-title {
+  color: rgba(var(--v-theme-on-surface), 0.72);
+}
+
+.topic-nav__pinned--comment .v-list-item-title {
+  font-weight: 400 !important;
 }
 
 .topic-nav__entry:empty {

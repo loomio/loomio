@@ -30,6 +30,42 @@ export function formatMarkdownThreadLink(name, url) {
   return `[${escapedName}](${escapedUrl})`;
 }
 
+function threadGroupKey(item) {
+  if (item.group_id != null) { return `group:${item.group_id}`; }
+  if (item.group_name) { return `group-name:${item.group_name}`; }
+  return 'group:none';
+}
+
+function clusterThreadsByGroup(threads) {
+  const buckets = new Map();
+  for (const thread of threads) {
+    const key = threadGroupKey(thread);
+    if (!buckets.has(key)) { buckets.set(key, []); }
+    buckets.get(key).push(thread);
+  }
+  return Array.from(buckets.values()).flat();
+}
+
+export function groupThreadRows(indexedThreads, fallbackLabel = '') {
+  const groups = [];
+  const byKey = new Map();
+  for (const entry of indexedThreads) {
+    const key = threadGroupKey(entry.row);
+    let bucket = byKey.get(key);
+    if (!bucket) {
+      bucket = {
+        key,
+        label: entry.row.group_name || fallbackLabel,
+        items: []
+      };
+      byKey.set(key, bucket);
+      groups.push(bucket);
+    }
+    bucket.items.push(entry);
+  }
+  return groups;
+}
+
 export function mentionItemsMatching(items, query) {
   const people = [];
   const threads = [];
@@ -46,7 +82,7 @@ export function mentionItemsMatching(items, query) {
     if (!threads.length) { return people; }
     return [
       ...people.slice(0, MENTION_INITIAL_SECTION_LIMIT),
-      ...threads.slice(0, MENTION_INITIAL_SECTION_LIMIT)
+      ...clusterThreadsByGroup(threads.slice(0, MENTION_INITIAL_SECTION_LIMIT))
     ];
   }
 
@@ -67,17 +103,19 @@ export function mentionItemsMatching(items, query) {
       return rankOf(a) - rankOf(b);
     });
 
-  const matchedThreads = threads
-    .filter(item => (item.name || '').toLowerCase().includes(queryNormalized))
-    .sort((a, b) => {
-      const rankOf = item => {
-        const name = (item.name || '').toLowerCase();
-        if (name.startsWith(queryNormalized)) { return 0; }
-        if (name.includes(` ${queryNormalized}`)) { return 1; }
-        return 2;
-      };
-      return rankOf(a) - rankOf(b);
-    });
+  const matchedThreads = clusterThreadsByGroup(
+    threads
+      .filter(item => (item.name || '').toLowerCase().includes(queryNormalized))
+      .sort((a, b) => {
+        const rankOf = item => {
+          const name = (item.name || '').toLowerCase();
+          if (name.startsWith(queryNormalized)) { return 0; }
+          if (name.includes(` ${queryNormalized}`)) { return 1; }
+          return 2;
+        };
+        return rankOf(a) - rankOf(b);
+      })
+  );
 
   return [...matchedPeople, ...matchedThreads];
 }

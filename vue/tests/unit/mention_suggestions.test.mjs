@@ -7,6 +7,7 @@ import {
   filterThreadTargets,
   formatMarkdownThreadLink,
   formatThreadTargetLinkLabel,
+  groupThreadRows,
   isValidMentionQuery,
   mentionItemKey,
   mentionItemsMatching
@@ -115,4 +116,34 @@ test('filterThreadTargets matches names and comment authors case-insensitively',
   assert.deepEqual(filterThreadTargets(targets, 'time').map(t => t.id), ['timeline']);
   assert.deepEqual(filterThreadTargets(targets, 'sarah').map(t => t.id), [5]);
   assert.equal(filterThreadTargets(targets, '').length, 2);
+});
+
+test('mentionItemsMatching clusters threads by group while keeping the top match group first', () => {
+  const items = [
+    { type: 'thread', id: 1, key: 't1', name: 'Annual budget', group_id: 10, group_name: 'Co-op' },
+    { type: 'thread', id: 2, key: 't2', name: 'Budget review', group_id: 20, group_name: 'Operations' },
+    { type: 'thread', id: 3, key: 't3', name: 'Q4 budget notes', group_id: 20, group_name: 'Operations' },
+    { type: 'thread', id: 4, key: 't4', name: 'Draft budget', group_id: 10, group_name: 'Co-op' }
+  ];
+
+  // 'budget' matches 'Budget review' (startsWith, Operations) first, so Operations comes first with both its threads together
+  const matched = mentionItemsMatching(items, 'budget');
+  assert.deepEqual(
+    matched.map(item => [item.group_name, item.name]),
+    [
+      ['Operations', 'Budget review'],
+      ['Operations', 'Q4 budget notes'],
+      ['Co-op', 'Annual budget'],
+      ['Co-op', 'Draft budget']
+    ]
+  );
+
+  const grouped = groupThreadRows(matched.map((row, index) => ({ row, index })), 'Threads');
+  assert.deepEqual(
+    grouped.map(g => ({ label: g.label, ids: g.items.map(i => i.row.id) })),
+    [
+      { label: 'Operations', ids: [2, 3] },
+      { label: 'Co-op', ids: [1, 4] }
+    ]
+  );
 });

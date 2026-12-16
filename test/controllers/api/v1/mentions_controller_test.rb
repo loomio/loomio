@@ -375,16 +375,19 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     assert_equal "Discussion", sibling_row["topicable_type"]
     assert_equal sibling_discussion.title, sibling_row["name"]
     assert_includes sibling_row["url"], "/d/#{sibling_discussion.key}/"
-    assert_nil sibling_row["group_name"]
+    assert_equal group.id, sibling_row["group_id"]
+    assert_equal group.name, sibling_row["group_name"]
 
     poll_row = threads.find { |row| row["id"] == standalone_poll.topic_id }
     assert_equal standalone_poll.key, poll_row["key"]
     assert_equal "Poll", poll_row["topicable_type"]
     assert_equal standalone_poll.title, poll_row["name"]
     assert_includes poll_row["url"], "/p/#{standalone_poll.key}/"
-    assert_nil poll_row["group_name"]
+    assert_equal group.id, poll_row["group_id"]
+    assert_equal group.name, poll_row["group_name"]
 
     subgroup_row = threads.find { |row| row["id"] == topics(:subgroup_discussion_topic).id }
+    assert_equal subgroup.id, subgroup_row["group_id"]
     assert_equal subgroup.name, subgroup_row["group_name"]
   end
 

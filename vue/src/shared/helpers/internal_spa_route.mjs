@@ -19,7 +19,7 @@ export function internalSpaRoute(href, origin = typeof window !== 'undefined' ? 
   return `${url.pathname}${url.search}${url.hash}`;
 }
 
-export function headingSelectorFromHash(hash) {
+export function headingSelectorFromHash(hash, sequenceId = 0) {
   const id = String(hash || '').replace(/^#/, '');
   if (!id) { return null; }
 
@@ -34,5 +34,6 @@ export function headingSelectorFromHash(hash) {
   const escaped = typeof CSS !== 'undefined' && CSS.escape
     ? CSS.escape(decoded)
     : decoded.replace(/[^\w-]/g, '\\$&');
-  return `.sequenceId-0 #${escaped}, #${escaped}`;
+  const scope = Number.isInteger(sequenceId) ? sequenceId : 0;
+  return `.sequenceId-${scope} #${escaped}, #${escaped}`;
 }

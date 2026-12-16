@@ -273,7 +273,7 @@ test.describe('mentions', () => {
   test('mentioning a thread inserts a link without notifying anyone', async ({ page }) => {
     await page.goto('/dev/setup_forkable_discussion');
     await editor(commentForm(page)).pressSequentially('See @waking up');
-    await expect(page.locator('.suggestion-list .suggestion-list__subheader')).toContainText(['Threads']);
+    await expect(page.locator('.suggestion-list .suggestion-list__subheader')).toContainText(['Dirty Dancing Shoes']);
     await page.locator('.suggestion-list [data-mention-thread-key]', { hasText: 'Waking Up in Reno' }).click();
     await page.locator('.suggestion-list [data-mention-target-type="top"]').click();
     await expect(mentionCount(page)).toHaveCount(0);

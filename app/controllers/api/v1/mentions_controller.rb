@@ -25,7 +25,7 @@ class Api::V1::MentionsController < ApplicationController
     end
 
     mentionable_topics(group).each do |topic|
-      mentionables << topic_mention(topic, group_id)
+      mentionables << topic_mention(topic)
     end
 
     render json: mentionables, root: false
@@ -327,7 +327,7 @@ class Api::V1::MentionsController < ApplicationController
     }
   end
 
-  def topic_mention(topic, current_group_id)
+  def topic_mention(topic)
     topicable = topic.topicable
     {
       type: 'thread',
@@ -336,7 +336,8 @@ class Api::V1::MentionsController < ApplicationController
       topicable_type: topic.topicable_type,
       name: topicable.title,
       url: topic_mention_url(topicable),
-      group_name: topic.group_id && topic.group_id != current_group_id ? topic.group.name : nil,
+      group_id: topic.group_id,
+      group_name: topic.group&.name,
       is_current: @topic.present? && topic.id == @topic.id
     }
   end

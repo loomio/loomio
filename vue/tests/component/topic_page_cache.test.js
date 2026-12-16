@@ -231,4 +231,64 @@ describe('cached thread navigation', () => {
     expect(mocks.fetch).toHaveBeenCalledWith({params: expect.objectContaining({order_by: 'sequence_id'})});
     expect(mocks.settled).not.toHaveBeenCalled();
   });
+
+  it('opens #latest at the newest sequence', async () => {
+    mocks.route.hash = '#latest';
+    mountPage();
+    await nextTick();
+    expect(mocks.fetch).toHaveBeenCalledWith({params: {discussion_key: 'thread', include_polls_not_closed: 1, order_by: 'sequence_id', order_desc: 1, limit: 25}});
+    expect(mocks.settled).toHaveBeenCalledWith('.sequenceId-40', null);
+  });
+
+  it('opens #new-to-you at the first unread sequence', async () => {
+    mocks.route.hash = '#new-to-you';
+    mountPage();
+    await nextTick();
+    expect(mocks.fetch).toHaveBeenCalledWith({params: {discussion_key: 'thread', include_polls_not_closed: 1, unread_or_newest: 1, limit: 25}});
+    expect(mocks.settled).toHaveBeenCalledWith('.sequenceId-40', null);
+  });
+
+  it('opens #start-vote and #add-comment at the actions panel', async () => {
+    mocks.route.hash = '#start-vote';
+    mountPage();
+    await nextTick();
+    expect(mocks.settled).toHaveBeenCalledWith('#add-comment', null);
+    expect(window.scrollTo).not.toHaveBeenCalled();
+  });
+
+  it('smooth-scrolls when jumping via hashes to already-rendered targets and back to root', async () => {
+    const startEl = document.createElement('div');
+    startEl.className = 'sequenceId-0';
+    const headingEl = document.createElement('h2');
+    headingEl.id = 'overview';
+    startEl.appendChild(headingEl);
+    const actionsEl = document.createElement('section');
+    actionsEl.id = 'add-comment';
+    document.body.append(startEl, actionsEl);
+
+    try {
+      mountPage();
+      await nextTick();
+      mocks.scroll.mockClear();
+      mocks.settled.mockClear();
+
+      mocks.route.hash = '#overview';
+      await nextTick();
+      expect(mocks.scroll).toHaveBeenLastCalledWith('.sequenceId-0 #overview, #overview');
+      expect(mocks.settled).not.toHaveBeenCalled();
+
+      mocks.route.hash = '#start-vote';
+      await nextTick();
+      expect(mocks.scroll).toHaveBeenLastCalledWith('#add-comment');
+      expect(mocks.settled).not.toHaveBeenCalled();
+
+      mocks.route.hash = '';
+      await nextTick();
+      expect(mocks.scroll).toHaveBeenLastCalledWith('.sequenceId-0');
+      expect(mocks.settled).not.toHaveBeenCalled();
+    } finally {
+      startEl.remove();
+      actionsEl.remove();
+    }
+  });
 });

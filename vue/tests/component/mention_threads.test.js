@@ -49,6 +49,9 @@ const i18n = createI18n({
         you: 'you',
         no_results_found: 'No results found'
       },
+      sidebar: {
+        direct_threads: 'Direct threads'
+      },
       mention_suggestions: {
         this_thread: 'This thread',
         top_of_thread: 'Top of thread',
@@ -79,7 +82,8 @@ const sampleItems = [
     topicable_type: 'Discussion',
     name: 'Annual Budget 2026',
     url: 'https://loomio.test/d/disc10/annual-budget-2026',
-    group_name: null,
+    group_id: 1,
+    group_name: 'Co-op',
     is_current: false
   },
   {
@@ -89,6 +93,7 @@ const sampleItems = [
     topicable_type: 'Poll',
     name: 'Pick retreat dates',
     url: 'https://loomio.test/p/poll11/pick-retreat-dates',
+    group_id: 2,
     group_name: 'Operations',
     is_current: false
   }
@@ -143,7 +148,7 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
 
     try {
       const headers = wrapper.findAll('.suggestion-list__subheader').map(el => el.text());
-      expect(headers).toEqual(['People', 'Threads']);
+      expect(headers).toEqual(['People', 'Co-op', 'Operations']);
 
       const avatar = wrapper.find('[data-mention-handle="bob"] .user-avatar-stub');
       expect(avatar.exists()).toBe(true);
