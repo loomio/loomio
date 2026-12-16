@@ -98,6 +98,40 @@ class AuthenticationThrottlesTest < ActiveSupport::TestCase
     end
   end
 
+  test 'spoofed Forwarded header cannot trigger the private-network safelist' do
+    params = { user: { email: 'spoof@example.com', code: '123456' } }
+    headers = {
+      'HTTP_X_FORWARDED_FOR' => '203.0.113.1',
+      'HTTP_FORWARDED' => 'for=10.0.0.1'
+    }
+    freeze_time do
+      5.times do
+        assert_equal 200, request('/api/v1/sessions', params, ip: '127.0.0.1', headers: headers).first
+      end
+      assert_equal 429, request('/api/v1/sessions', params, ip: '127.0.0.1', headers: headers).first
+      assert_equal 'sessions/code/email', @last_env['rack.attack.matched']
+    end
+  end
+
+  test 'rotating a spoofed Forwarded header cannot evade per-IP throttles' do
+    freeze_time do
+      limit = 10 * Rack::Attack::RATE_MULTIPLIER
+      limit.times do |index|
+        headers = {
+          'HTTP_X_FORWARDED_FOR' => '203.0.113.1',
+          'HTTP_FORWARDED' => "for=198.51.100.#{index + 1}"
+        }
+        assert_equal 200, request('/api/v1/trials', {}, ip: '127.0.0.1', headers: headers).first
+      end
+      headers = {
+        'HTTP_X_FORWARDED_FOR' => '203.0.113.1',
+        'HTTP_FORWARDED' => 'for=198.51.100.99'
+      }
+      assert_equal 429, request('/api/v1/trials', {}, ip: '127.0.0.1', headers: headers).first
+      assert_equal '203.0.113.1', @last_env['rack.attack.match_discriminator']
+    end
+  end
+
   private
 
   def request(path, params, content_type: 'application/json', ip: '203.0.113.1', raw: false, headers: {})

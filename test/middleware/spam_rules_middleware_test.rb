@@ -41,6 +41,21 @@ class SpamRulesMiddlewareTest < ActiveSupport::TestCase
     assert_equal 200, @app.call(env('/', ip: '2001:db9::123')).first
   end
 
+  test 'spoofed Forwarded header cannot bypass IP bans even with ip_spoofing_check disabled' do
+    stack = ActionDispatch::RemoteIp.new(@app, false)
+    spoofed_banned = env('/', ip: '127.0.0.1').merge(
+      'HTTP_X_FORWARDED_FOR' => '198.51.100.7',
+      'HTTP_FORWARDED' => 'for=10.0.0.1'
+    )
+    assert_equal 403, stack.call(spoofed_banned).first
+
+    spoofed_allowed = env('/', ip: '127.0.0.1').merge(
+      'HTTP_X_FORWARDED_FOR' => '203.0.113.1',
+      'HTTP_FORWARDED' => 'for=198.51.100.7'
+    )
+    assert_equal 200, stack.call(spoofed_allowed).first
+  end
+
   private
 
   def env(path, ip:)

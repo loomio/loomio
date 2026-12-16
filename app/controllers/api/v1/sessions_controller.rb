@@ -168,8 +168,11 @@ class Api::V1::SessionsController < ApplicationController
 
     LoginToken.transaction do
       user = User.find_by(email: resource_params[:email])
-      token = user&.login_tokens&.redeemable&.lock&.order(created_at: :desc)&.find(&:useable?)
-      token&.record_failed_code_attempt!
+      next unless user
+
+      # Count every wrong code against all currently usable tokens for this
+      # account so requesting multiple codes does not multiply guess attempts.
+      user.login_tokens.redeemable.order(:id).lock.select(&:useable?).each(&:record_failed_code_attempt!)
     end
   end
 

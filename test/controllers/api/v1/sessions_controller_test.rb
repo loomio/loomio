@@ -293,6 +293,49 @@ class Api::V1::SessionsControllerTest < ActionController::TestCase
     assert_response :unauthorized
   end
 
+  test "requesting a second login code still allows signing in with the first" do
+    ENV['TURNSTILE_SECRET_KEY'] = 'test-secret'
+    user = User.create!(email: "twocodes@example.com", name: "Two Codes", legal_accepted_at: Time.current, email_verified: true)
+    first_token = LoginToken.create!(user: user, code: 111111)
+    second_token = LoginToken.create!(user: user, code: 222222)
+
+    assert_difference 'Session.count', 1 do
+      post :create, params: { user: { email: user.email, code: first_token.code } }
+    end
+
+    assert_response :success
+    assert first_token.reload.used_at
+    assert_nil second_token.reload.used_at
+  end
+
+  test "invalid login code attempts count against all usable tokens for that user" do
+    ENV.delete('TURNSTILE_SECRET_KEY')
+    user = User.create!(email: "multibadcode@example.com", name: "Multi Code", legal_accepted_at: Time.current, email_verified: true)
+    other = users(:member)
+    first_token = LoginToken.create!(user: user, code: 111111)
+    second_token = LoginToken.create!(user: user, code: 222222)
+    expired_token = LoginToken.create!(user: user, code: 333333, created_at: (LoginToken::EXPIRATION + 1).minutes.ago)
+    other_token = LoginToken.create!(user: other, code: 444444)
+
+    LoginToken::MAX_FAILED_CODE_ATTEMPTS.times do
+      post :create, params: { user: { email: user.email, code: 999999 } }
+      assert_response :unauthorized
+    end
+
+    assert_equal LoginToken::MAX_FAILED_CODE_ATTEMPTS, first_token.reload.failed_attempts
+    assert_equal LoginToken::MAX_FAILED_CODE_ATTEMPTS, second_token.reload.failed_attempts
+    assert_equal 0, expired_token.reload.failed_attempts
+    assert_equal 0, other_token.reload.failed_attempts
+
+    assert_no_difference 'Session.count' do
+      post :create, params: { user: { email: user.email, code: first_token.code } }
+      assert_response :unauthorized
+
+      post :create, params: { user: { email: user.email, code: second_token.code } }
+      assert_response :unauthorized
+    end
+  end
+
   test "signs in with password" do
     user = User.create!(
       email: "sessionsuser@example.com",
