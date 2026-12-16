@@ -19,11 +19,11 @@ const selectedGroup = ref(props.topic.group());
 const discussion = props.topic.discussion();
 const discussionTemplateId = discussion && discussion.discussionTemplateId;
 
-if (discussionTemplateId) {
+if (discussionTemplateId && selectedGroup.value.isNullGroup) {
   Records.discussionTemplates.findOrFetchById(discussionTemplateId).then(dt => {
-    const g = dt.group();
+    const g = dt && dt.group();
     if (g && selectedGroup.value.isNullGroup) { selectedGroup.value = g; }
-  });
+  }).catch(() => {});
 }
 
 const groups = computed(() => {

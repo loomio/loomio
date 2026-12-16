@@ -46,8 +46,13 @@ export default {
   canCreate(topic) {
     if (topic.topicableType === 'Poll' || topic.lockedAt) { return false; }
     if (topic.activePollsCount > 0 && topic.pollsOneAtATime) { return false; }
-    return topic.group().isEnabled() && (topic.adminsInclude(Session.user()) ||
-      (topic.group().membersCanRaiseMotions && topic.membersInclude(Session.user())));
+    const user = Session.user();
+    const group = topic.group();
+    if (!group.isEnabled()) { return false; }
+    if (topic.adminsInclude(user)) { return true; }
+    return topic.groupId
+      ? group.membersCanRaiseMotions && group.membersInclude(user)
+      : topic.membersInclude(user);
   },
 
   canAnnounce(poll) {

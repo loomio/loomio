@@ -41,13 +41,15 @@ class PollAudienceAbilityContractTest < ActiveSupport::TestCase
       Subscription.for!(topic.group).update_columns(allow_guests: true)
     end
     author = author_role ? users(author_role) : topic.admins.order(:id).first!
+    creator = (topic.group_id && author_role == :guest_normal) ? topic.admins.order(:id).first! : author
     anonymous = state == "closed_anonymous"
     poll = PollService.create(params: {
       title: "Audience contract", poll_type: "proposal", poll_option_names: %w[Agree Disagree],
       closing_at: 3.days.from_now, topic_id: topic.id, notify_on_open: false, specified_voters_only: specified,
       anonymous: anonymous, hide_results: (anonymous ? "until_closed" : "off")
-    }, actor: author)
-    PollService.close(poll: poll, actor: author) if state.start_with?("closed")
+    }, actor: creator)
+    poll.update_columns(author_id: author.id) if creator != author
+    PollService.close(poll: poll, actor: creator) if state.start_with?("closed")
     topic.update_columns(locked_at: 1.day.ago) if locked
     topic.reload
 

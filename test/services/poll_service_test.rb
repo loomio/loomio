@@ -1016,42 +1016,28 @@ class PollServiceTest < ActiveSupport::TestCase
     assert_equal false, poll.topic.private, "topic should be public for an open group"
   end
 
-  test "guest creating a poll in a group thread keeps guest status and cannot administer the thread" do
+  test "regular group-thread guest cannot create a poll, while thread-admin guest keeps guest status" do
     topic = topics(:discussion_topic)
     guest = users(:guest_normal)
-    other_comment = CommentService.create(
-      comment: Comment.new(parent: topic.topicable, body: "Member comment"),
-      actor: users(:member_normal)
-    )
-    reader = TopicReader.find_by!(user: guest, topic: topic)
-    original_inviter_id = reader.inviter_id
-    assert reader.guest
-    assert_not reader.admin
-
-    poll = PollService.create(params: poll_params(topic_id: topic.id, group_id: nil), actor: guest)
-
-    reader.reload
-    assert reader.guest, "creating a poll must not clear a guest's guest status on a group thread"
-    assert_not reader.admin, "a guest poll author must not become a thread administrator"
-    assert_equal original_inviter_id, reader.inviter_id, "creating a poll must preserve the guest's inviter"
-
-    assert guest.can?(:show, topic.topicable), "the poll author keeps the access their invitation gave them"
-    assert guest.can?(:update, poll), "a poll author can edit their own poll"
-    assert guest.can?(:close, poll), "a poll author can close their own poll"
-    assert guest.can?(:destroy, poll), "a poll author can delete their own poll"
-    assert guest.can?(:add_voters, poll), "a poll author can add voters to their own poll"
-
-    assert_not guest.can?(:update, topic), "a guest poll author cannot edit the thread"
-    assert_not guest.can?(:move, topic), "a guest poll author cannot move the thread"
-    assert_not guest.can?(:discard, topic), "a guest poll author cannot discard the thread"
-    assert_not guest.can?(:discard, other_comment), "a guest poll author cannot delete another member's comment"
+    guest_reader = TopicReader.find_by!(user: guest, topic: topic)
+    assert guest_reader.guest
+    assert_not guest_reader.admin
 
     assert_raises(CanCan::AccessDenied) do
-      PollService.update(poll: poll, params: { allow_comments: false }, actor: guest)
+      PollService.create(params: poll_params(topic_id: topic.id, group_id: nil), actor: guest)
     end
-    assert_raises(CanCan::AccessDenied) do
-      PollService.update(poll: poll, params: { topic_id: topics(:direct_topic).id }, actor: guest)
-    end
+
+    guest_admin = users(:guest_admin_normal)
+    admin_reader = TopicReader.find_by!(user: guest_admin, topic: topic)
+    original_inviter_id = admin_reader.inviter_id
+    assert admin_reader.guest
+    assert admin_reader.admin
+
+    poll = PollService.create(params: poll_params(topic_id: topic.id, group_id: nil), actor: guest_admin)
+
+    admin_reader.reload
+    assert admin_reader.guest, "creating a poll must not clear a guest's guest status on a group thread"
+    assert_equal original_inviter_id, admin_reader.inviter_id, "creating a poll must preserve the guest's inviter"
     assert_equal topic.id, poll.reload.topic_id
   end
 
@@ -1079,6 +1065,13 @@ class PollServiceTest < ActiveSupport::TestCase
     assert direct_guest.can?(:update, direct_poll)
     assert_not direct_guest.can?(:move, direct_topic)
     assert_not direct_guest.can?(:discard, direct_topic)
+    assert_raises(CanCan::AccessDenied) do
+      PollService.update(poll: direct_poll, params: { allow_comments: false }, actor: direct_guest)
+    end
+    assert_raises(CanCan::AccessDenied) do
+      PollService.update(poll: direct_poll, params: { topic_id: group_topic.id }, actor: direct_guest)
+    end
+    assert_equal direct_topic.id, direct_poll.reload.topic_id
   end
 
   test "standalone poll author becomes thread admin with expected guest flag" do

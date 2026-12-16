@@ -230,14 +230,33 @@ class Ability::PollTest < ActiveSupport::TestCase
     assert poll.topic.guests.exists?(guest.id)
   end
 
-  test "topic guest can create poll when members_can_raise_motions" do
+  test "regular topic guest cannot create poll on a group thread even when members_can_raise_motions" do
     guest = users(:alien)
     group = groups(:group)
     group.update_columns(members_can_raise_motions: true)
     discussion = DiscussionService.create(params: discussion_params(group_id: group.id), actor: users(:admin))
     discussion.topic.add_guest!(guest, discussion.author)
     poll = PollService.build(params: poll_params(topic: discussion.topic), actor: guest)
+    assert_not guest.can?(:create, poll)
+  end
+
+  test "topic admin guest can create poll on a group thread" do
+    guest = users(:alien)
+    group = groups(:group)
+    group.update_columns(members_can_raise_motions: false)
+    discussion = DiscussionService.create(params: discussion_params(group_id: group.id), actor: users(:admin))
+    discussion.topic.add_guest!(guest, discussion.author)
+    TopicReader.find_by!(user: guest, topic: discussion.topic).update!(admin: true)
+    poll = PollService.build(params: poll_params(topic: discussion.topic), actor: guest)
     assert guest.can?(:create, poll)
+  end
+
+  test "direct thread guest can create poll while outsiders and revoked guests cannot" do
+    topic = topics(:direct_topic)
+    assert users(:guest_normal).can?(:create, PollService.build(params: poll_params(topic: topic), actor: users(:guest_normal)))
+    assert users(:guest_admin_normal).can?(:create, PollService.build(params: poll_params(topic: topic), actor: users(:guest_admin_normal)))
+    assert_not users(:alien).can?(:create, PollService.build(params: poll_params(topic: topic), actor: users(:alien)))
+    assert_not users(:former_guest_loud).can?(:create, PollService.build(params: poll_params(topic: topic), actor: users(:former_guest_loud)))
   end
 
   test "topic guest cannot create poll when members_cannot_raise_motions" do
@@ -256,7 +275,8 @@ class Ability::PollTest < ActiveSupport::TestCase
     group.update_columns(members_can_announce: true, members_can_raise_motions: true)
     discussion = DiscussionService.create(params: discussion_params(group_id: group.id), actor: users(:admin))
     discussion.add_guest!(guest, discussion.author)
-    guest_poll = PollService.create(params: poll_params(topic: discussion.topic, specified_voters_only: true), actor: guest)
+    guest_poll = PollService.create(params: poll_params(topic: discussion.topic, specified_voters_only: true), actor: users(:admin))
+    guest_poll.update_columns(author_id: guest.id)
     assert guest.can?(:announce, guest_poll)
   end
 
@@ -276,7 +296,8 @@ class Ability::PollTest < ActiveSupport::TestCase
     group.update_columns(members_can_announce: true, members_can_raise_motions: true)
     discussion = DiscussionService.create(params: discussion_params(group_id: group.id), actor: users(:admin))
     discussion.topic.add_guest!(guest, discussion.author)
-    guest_poll = PollService.create(params: poll_params(topic: discussion.topic, specified_voters_only: false), actor: guest)
+    guest_poll = PollService.create(params: poll_params(topic: discussion.topic, specified_voters_only: false), actor: users(:admin))
+    guest_poll.update_columns(author_id: guest.id)
     assert guest.can?(:announce, guest_poll)
   end
 
@@ -286,7 +307,8 @@ class Ability::PollTest < ActiveSupport::TestCase
     group.update_columns(members_can_announce: false, members_can_raise_motions: true)
     discussion = DiscussionService.create(params: poll_params(group_id: group.id), actor: users(:admin))
     discussion.topic.add_guest!(guest, discussion.author)
-    guest_poll = PollService.create(params: poll_params(topic: discussion.topic), actor: guest)
+    guest_poll = PollService.create(params: poll_params(topic: discussion.topic), actor: users(:admin))
+    guest_poll.update_columns(author_id: guest.id)
     assert_not guest.can?(:announce, discussion)
     assert_not guest.can?(:announce, guest_poll)
   end
@@ -294,7 +316,8 @@ class Ability::PollTest < ActiveSupport::TestCase
   test "revoked guest poll author loses poll management rights" do
     topic = topics(:discussion_topic)
     guest = users(:guest_normal)
-    poll = PollService.create(params: poll_params(topic: topic), actor: guest)
+    poll = PollService.create(params: poll_params(topic: topic), actor: users(:admin))
+    poll.update_columns(author_id: guest.id)
 
     assert guest.can?(:update, poll)
     assert guest.can?(:close, poll)

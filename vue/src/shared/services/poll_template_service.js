@@ -60,7 +60,7 @@ export default new class PollTemplateService {
         name: 'common.action.export_json',
         icon: 'mdi-download',
         menu: true,
-        canPerform() { return !!(pollTemplate.id || pollTemplate.key); },
+        canPerform() { return !!(pollTemplate.id || pollTemplate.key) && Boolean(group.id) && group.membersInclude(Session.user()); },
         perform() {
           exportTemplateFile('poll_template', pollTemplate, group.id);
         }

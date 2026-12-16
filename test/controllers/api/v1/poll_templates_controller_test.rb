@@ -32,6 +32,19 @@ class Api::V1::PollTemplatesControllerTest < ActionController::TestCase
     assert templates.any? { |t| t['id'] == template.id }, "should include custom template"
   end
 
+  test "index returns built-in default templates without private group templates for a thread guest" do
+    private_template = create_poll_template(process_name: "Members Only Process")
+
+    sign_in users(:guest_normal)
+    get :index, params: { group_id: @group.id }
+    assert_response :success
+
+    templates = JSON.parse(response.body).fetch('poll_templates')
+    assert templates.any?, "should include built-in default templates"
+    assert templates.all? { |t| t['group_id'].nil? }
+    refute templates.any? { |t| t['id'] == private_template.id }
+  end
+
   test "index returns template by key_or_id" do
     template = create_poll_template
 

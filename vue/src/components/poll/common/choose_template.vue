@@ -33,6 +33,12 @@ const filterLabels = {
 
 const discussion = computed(() => props.topic && props.topic.discussion());
 
+const isGroupMember = computed(() => Boolean(props.group?.id && props.group.membersInclude(Session.user())));
+
+// Thread guests are not group members, so the server returns built-in default
+// templates (groupId: null) rather than the group's private templates.
+const templateGroupId = computed(() => (isGroupMember.value ? props.group.id : null));
+
 const userIsAdmin = computed(() => props.group.adminsInclude(Session.user()));
 
 const userCanCreateTemplates = computed(() => PollTemplateService.canCreateTemplate(props.group));
@@ -60,7 +66,7 @@ const queriedPollTemplates = computed(() => {
     return discussionTemplate.value.pollTemplates();
   }
   return Records.pollTemplates.collection.chain().
-    find({groupId: props.group.id || null}).
+    find({groupId: templateGroupId.value}).
     find({example: {$ne: true}}).
     find({hiddenAt: null, discardedAt: null}).
     find(pollTypeFilter.value).
@@ -73,7 +79,7 @@ watch(queriedPollTemplates, templates => { pollTemplates.value = templates; }, {
 const hiddenTemplates = computed(() => {
   if (filter.value === 'recommended') { return []; }
   return Records.pollTemplates.collection.chain().
-    find({groupId: props.group.id || null}).
+    find({groupId: templateGroupId.value}).
     find({example: {$ne: true}}).
     find({hiddenAt: {$ne: null}, discardedAt: null}).
     find(pollTypeFilter.value).
@@ -129,15 +135,16 @@ watch(filter, () => {
 });
 
 // init
-if (discussion.value && discussion.value.discussionTemplateId) {
+if (discussion.value && discussion.value.discussionTemplateId && (isGroupMember.value || !props.group?.id)) {
   Records.discussionTemplates.findOrFetchById(discussion.value.discussionTemplateId).then(dt => {
+    if (!dt) { return; }
     discussionTemplate.value = dt;
     if (dt.pollTemplateKeysOrIds.length) { filter.value = 'recommended'; }
-  });
+  }).catch(() => {});
 }
 
 if (props.group) {
-  Records.pollTemplates.fetchByGroupId(props.group.id);
+  Records.pollTemplates.fetchByGroupId(templateGroupId.value);
 }
 
 EventBus.$on('sortPollTemplates', () => { isSorting.value = true; });
