@@ -1,16 +1,18 @@
 ---
 title: Csoportok
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
+  group-features: e60e78f86e48e357
 generated:
   introduction: 82a99b0f9df6bd23
   administration-facilitation-and-moderation-code-of-conduct: 3c0317994debc17d
+  group-features: fd55b7ad916a08a3
 title_source: 39bbb719fa2b9d22
 title_generated: af564256c41cc70b
 ---
@@ -28,6 +30,17 @@ A csoportod oldalát névvel, leírással, logóval, borítóképpel és dokumen
 Kezdésként [hozz létre egy csoportot](/en/user_manual/groups/starting_a_group), válaszd ki az [adatvédelmi beállításait](/en/user_manual/groups/settings/privacy), és [hívj meg embereket](/en/user_manual/groups/inviting_people).
 
 Ha új csoportot készítesz elő, olvasd el [A Loomio bevezetése a csoportodban](/en/user_manual/overview/introducing_loomio) című útmutatót. Ez gyakorlati lépéseken vezet végig az első feladat kiválasztásától a következtetés rögzítéséig.
+
+<!-- translation-section: group-features -->
+
+## Csoportfunkciók
+
+A csoportadminok a **Beállítások → Funkciók** menüpontban kapcsolhatják be vagy ki az opcionális csoportfüleket:
+
+- **Naptár** (alapértelmezetten kikapcsolva): Engedélyezi a [csoportnaptárat](/en/user_manual/groups/calendar), a naptárcsatornákra való feliratkozást és a külső naptárcsatornákat, valamint megjeleníti a csoport naptárát a tagok Áttekintés oldalán.
+- **Feladatok** (alapértelmezetten bekapcsolva): Megjeleníti vagy elrejti a csoport [Feladatok](/en/user_manual/discussions/tasks) fülét. Ha egy tag egyik csoportjában sincs engedélyezve a Feladatok vagy a Naptár, az adott fül az Áttekintés oldalán is rejtve marad.
+
+![Csoportfunkciók beállításai](settings/group_features.png)
 
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 

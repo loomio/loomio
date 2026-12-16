@@ -1,13 +1,13 @@
 ---
 title: Підгрупи
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   permissions: b6dfa2fbf71913f7
@@ -19,7 +19,7 @@ sections:
   how-people-join: 4ea34789d1a261fd
 generated:
   introduction: c782109e6763c111
-  add-a-subgroup: d13db8a7b5c0609a
+  add-a-subgroup: 60430a22706bca02
   subgroup-settings: 149897399d8e1c0c
   privacy: e6830aa21869489b
   permissions: 4a2937647ce7315d
@@ -58,7 +58,7 @@ title_generated: 962484244de07e5d
 
 ![Форма створення нової підгрупи для робочої групи з пакування](subgroups_new.png)
 
-Коли підгрупа буде готова, [запросіть людей](/en/user_manual/groups/inviting_people) приєднатися до неї. Ви можете змінити [налаштування групи](/en/user_manual/groups/settings) для підгрупи в розділі **Налаштування** на її сторінці.
+Коли підгрупа буде готова, [запросіть людей](/en/user_manual/groups/inviting_people) приєднатися до неї. Ви можете змінити [профіль](/en/user_manual/groups/settings/profile), [конфіденційність](/en/user_manual/groups/settings/privacy) та [ролі й дозволи](/en/user_manual/groups/settings/permissions) підгрупи в розділі **Налаштування** на її сторінці.
 
 ![Дія «Редагувати налаштування групи» для робочої групи з пакування](subgroups_edit_group_settings.png)
 

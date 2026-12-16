@@ -820,6 +820,15 @@ zh_CN:
       group: 从组中移除
       poll: 从 %{pollType} 中移除
     cancel_invitation: 取消邀请
+    role_heading: 角色
+    roles:
+      member: 成员
+      moderator: 版主
+      admin: 管理员
+    role_messages:
+      member: "%{name} 现为成员"
+      moderator: "%{name} 现为版主"
+      admin: "%{name} 现为管理员"
   notifications:
     header: 通知
     no_notifications: 您没有任何通知
@@ -864,6 +873,7 @@ zh_CN:
       user_reminded: 演员 %{actor} 提醒您投票：%{title}
       thread_locked: "%{actor} 锁定了主题：%{title}"
       membership_request_declined: 您加入 %{title} 的请求已被拒绝
+      new_moderator: "%{actor} 将您设为 %{title} 的版主"
     with_title:
       unknown_sender: 请查收来自未知发件人的电子邮件
       comment_replied_to: "%{actor} 在 %{title} 中回复了您。"
@@ -905,6 +915,7 @@ zh_CN:
       user_reminded: 演员 %{actor} 提醒您投票：%{title}
       thread_locked: "%{actor} 锁定了主题：%{title}"
       membership_request_declined: 您加入 %{title} 的请求已被拒绝
+      new_moderator: "%{actor} 将您设为 %{title} 的版主"
     without_title:
       unknown_sender: 请查收来自未知发件人的电子邮件
       discussion_announced: "%{actor} 邀请您加入讨论"
@@ -1172,6 +1183,9 @@ zh_CN:
       success: 已发送 %{count} 条通知
     topic_notification_history: 帖子通知历史记录
     notification_history: 通知历史记录
+    only_admins_or_moderators_can_announce: 仅管理员和版主可通知整个群组
+    only_admins_or_moderators_can_invite: 仅管理员和版主可邀请访客
+    only_admins_or_moderators_can_announce_or_invite: 仅管理员和版主可通知整个群组或邀请访客
   action_dock:
     add_to_timeline: 添加到时间线
     remove_from_timeline: 从时间线移除
@@ -1636,6 +1650,14 @@ zh_CN:
     members_can_create_tags_help: 允许成员在标记帖子和投票时创建新标签。
     non_members_can_start_discussions: 非成员也可以发起讨论
     non_members_can_start_discussions_help: 允许非成员使用本群组提供的模板发起讨论。
+    permissions_explanation_roles: |
+      群组有三种角色：群组管理员、版主和成员。
+      群组管理员负责管理群组设置和角色。版主可以发起帖子和投票，并管理群组中的任何帖子或评论。使用以下设置来控制成员的权限。
+    who_can_add_members: 谁可以邀请成员和批准请求
+    who_can_add_members_help: 选择哪些角色可以邀请他人加入此群组并审核加入请求。拥有此权限的版主也可以移除普通成员。
+    role_option_members: 所有成员
+    role_option_moderators: 版主和群组管理员
+    role_option_admins: 仅群组管理员
   group_export_modal:
     title: 导出组数据
     body: <p>您可以随时下载您所在子群组的数据副本。<a href="https://help.loomio.org/en/user_manual/groups/data_export/">了解更多信息。</a></p><p>根据子群组人数，完成此操作大约需要几分钟。完成后，您将收到一封包含文件下载链接的电子邮件。</p>
@@ -2393,6 +2415,8 @@ zh_CN:
     accepted: 成员
     edit_vote_weights: 修改投票权重
     vote_weights_are_defaults: 这些默认投票权重适用于新投票。此处所做的更改不会影响已发布的投票权重。
+    moderators: 版主
+    moderator: 版主
   polls_panel:
     new_poll: 新建投票
     any_type: 所有类型

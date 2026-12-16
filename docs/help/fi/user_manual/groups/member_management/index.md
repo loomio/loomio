@@ -1,23 +1,23 @@
 ---
 title: Jäsenten hallinta
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
-  introduction: bc7d2de9abc2ea86
-  administering-your-group: 7ae1b105c20977fc
-  managing-subgroups: 2e4bdee3283e8ef8
-  removing-members: d70807bdd968d594
+  introduction: 560d611ab45e50e2
+  administering-your-group: e0c9239263131492
+  managing-subgroups: 966bb5bd7e4ca6fb
+  removing-members: 427303277a0ecb7f
   leaving-group: 69332aeda981c679
   set-title: eb9a52e3d6c21d43
   member-email-addresses: 0e800419a7bdacc6
 generated:
-  introduction: 47e7f75126ea80fc
-  administering-your-group: 475f7230143e8308
-  managing-subgroups: d90c34a838959a3d
-  removing-members: 4eba11294ab18323
+  introduction: 92b10a66ce66be97
+  administering-your-group: 9793b7b16626050e
+  managing-subgroups: 1f0d08db82bbfc7b
+  removing-members: 017ccc52cef7ae8e
   leaving-group: d31386b27d581327
   set-title: f476eb2801bc8979
   member-email-addresses: b68f9f8982b35b89
@@ -29,7 +29,13 @@ title_generated: 016c04a55abe893a
 
 # Jäsenten hallinta
 
-Ryhmän ylläpitäjät hallitsevat jäseniä ryhmän sivun **Jäsenet**-välilehdellä. Avaa jäsenen vieressä oleva toimintovalikko, niin voit asettaa hänelle otsikon, nimetä hänet ryhmän ylläpitäjäksi tai edustajaksi tai poistaa hänet ryhmästä.
+Ryhmän sivun **Jäsenet**-välilehdellä voit tarkastella jäsenluetteloa, suodattaa ja hakea henkilöitä sekä hallita jäsenyysasetuksia:
+
+- **[Roolit ja käyttöoikeudet](/en/user_manual/groups/settings/permissions):** Määritä henkilölle rooliksi **Ylläpitäjä**, **Moderaattori** tai **Jäsen** hänen toimintovalikostaan ja vertaile, mitä kukin rooli voi tehdä.
+- **[Henkilöiden kutsuminen](/en/user_manual/groups/inviting_people):** Kutsu uusia jäseniä sähköpostitse tai jaettavalla linkillä, lähetä odottavat kutsut uudelleen ja tarkastele liittymispyyntöjä.
+- **[Valtuutetut äänestäjät](/en/user_manual/groups/delegated_voters):** Merkitse jäseniä edustajiksi, jotta heidät voidaan kutsua äänestämään.
+- **[Painotettu äänestys](/en/user_manual/polls/weighted_voting):** Aseta jäsenten oletusäänipainot valitsemalla **Muokkaa äänimääriä**.
+- **Otsikot, sähköpostiosoitteet ja poistaminen:** Aseta jäsenten otsikoita, hae sähköpostiosoitteen perusteella tai poista henkilöitä ryhmästä alla olevilla toiminnoilla.
 
 ![Jäsenen toimintovalikko Oatmilk Cooperativen jäsensivulla](member_management.png)
 
@@ -37,13 +43,13 @@ Ryhmän ylläpitäjät hallitsevat jäseniä ryhmän sivun **Jäsenet**-välileh
 
 ## Ryhmäsi ylläpito
 
-Loomio-ryhmässä on kaksi roolia: **jäsen** ja **ryhmän ylläpitäjä**.
+Loomio-ryhmässä on kolme roolia: **ryhmän ylläpitäjä**, **moderaattori** ja **jäsen**. Katso täydellinen vertailu kunkin roolin oikeuksista sivulta [Roolit ja käyttöoikeudet](/en/user_manual/groups/settings/permissions).
 
-Ryhmän ylläpitäjät voivat lisätä ja poistaa jäseniä, hallita jäsenten käyttöoikeuksia, muuttaa ryhmän yksityisyysasetuksia, hallita tilauksia, nähdä jäsenten sähköpostiosoitteet ja viedä ryhmän tiedot.
+Ryhmän ylläpitäjät voivat lisätä ja poistaa jäseniä, hallita jäsenten käyttöoikeuksia, muuttaa ryhmän yksityisyysasetuksia, hallita tilauksia, nähdä jäsenten sähköpostiosoitteet ja viedä ryhmän tiedot. Moderaattorit voivat aloittaa ketjuja ja kyselyitä sekä moderoida mitä tahansa ryhmän ketjua tai kommenttia ilman ryhmän ylläpito-oikeuksia.
 
-Ryhmän luonut henkilö on oletuksena ryhmän ylläpitäjä. Suosittelemme, että ryhmässä on vähintään kaksi ylläpitäjää, jotta joku voi aina hallita ryhmää. Ryhmässä voi olla niin monta ylläpitäjää kuin tarvitset.
+Ryhmän luonut henkilö on oletuksena ryhmän ylläpitäjä. Suosittelemme, että ryhmässä on vähintään kaksi ylläpitäjää, jotta joku voi aina hallita ryhmää. Ryhmässä voi olla niin monta ylläpitäjää ja moderaattoria kuin tarvitset.
 
-Voit nimetä jäsenen ryhmän ylläpitäjäksi avaamalla hänen nimensä vieressä olevan toimintovalikon **Jäsenet**-välilehdellä ja valitsemalla **Nimeä ylläpitäjäksi**.
+Voit muuttaa henkilön roolia avaamalla hänen nimensä vieressä olevan toimintovalikon **Jäsenet**-välilehdellä ja valitsemalla **Jäsen**, **Moderaattori** tai **Ylläpitäjä**.
 
 ![Nimeä ylläpitäjäksi -toiminto jäsenen valikossa](member_make_admin.png)
 
@@ -57,7 +63,7 @@ Valitse alaryhmän sivulta **Liittyä ryhmään**.
 
 ![Liittyä ryhmään -painike Oatmilk Cooperativen suljetussa alaryhmässä](member_join_subgroup.png)
 
-Kun olet alaryhmän jäsen, avaa nimesi vieressä oleva toimintovalikko alaryhmän **Jäsenet**-välilehdellä ja valitse **Nimeä ylläpitäjäksi**.
+Kun olet alaryhmän jäsen, avaa nimesi vieressä oleva toimintovalikko alaryhmän **Jäsenet**-välilehdellä ja valitse **Ylläpitäjä**.
 
 >[!Note]
 >Tämä ei koske alaryhmiä, joiden asetus on [**Salainen**](/en/user_manual/groups/subgroups#permissions).
@@ -65,6 +71,8 @@ Kun olet alaryhmän jäsen, avaa nimesi vieressä oleva toimintovalikko alaryhm�
 <!-- translation-section: removing-members -->
 
 ## Jäsenten poistaminen
+
+Ryhmän ylläpitäjät voivat poistaa kenet tahansa ryhmästä. Moderaattorit, joilla on lupa kutsua jäseniä ja hyväksyä liittymispyyntöjä, voivat myös poistaa tavallisia jäseniä ja peruuttaa odottavia kutsuja, mutta vain ryhmän ylläpitäjät voivat poistaa ryhmän ylläpitäjiä tai moderaattoreita.
 
 Voit poistaa jäsenen avaamalla hänen nimensä vieressä olevan toimintovalikon ja valitsemalla **Poista ryhmästä**.
 

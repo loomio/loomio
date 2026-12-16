@@ -1,7 +1,7 @@
 ---
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   how-people-join: 4ea34789d1a261fd
@@ -13,7 +13,7 @@ sections:
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 719a5d8245bea79f
-  add-a-subgroup: 4ff1c5f3704c9d82
+  add-a-subgroup: a1b1dd814bdac756
   subgroup-settings: 7dd78bcddc0ebf2a
   privacy: ceeb10e38d4ce3f1
   how-people-join: 83fdc2292823c99f
@@ -26,11 +26,11 @@ generated:
 title: Pogrupiai
 title_source: 9f81e728f70cae3e
 title_generated: b38058c90d4f4d80
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -52,13 +52,13 @@ Pogrupiai veikia kaip įprastos grupės ir turi daugumą tų pačių funkcijų b
 >[!Note]
 >Kas gali pridėti pogrupius, nustatoma pagrindinės grupės [leidimų nustatymuose](/en/user_manual/groups/settings/permissions). Pagal numatytuosius nustatymus pogrupius kurti gali tik grupės administratoriai.
 
-Kad sukurtum pogrupį, atidaryk savo pagrindinės grupės puslapį, šoninėje juostoje pasirink **Naujas pogrupis**, įvesk pavadinimą, pasirink privatumo nustatymą ir pasirink **Pradėti pogrupį**.
+Kad sukurtum pogrupį, atidaryk savo pagrindinės grupės puslapį, šoninėje juostoje pasirink **Naujas pogrupis**, įvesk pavadinimą, pasirink privatumo nustatymą ir pasirink **Sukurti pogrupį**.
 
 ![Mygtukas „Naujas pogrupis“ „Oatmilk Cooperative“ šoninėje juostoje](subgroups-sidebar.png)
 
 ![Naujo pogrupio forma „Packaging Working Group“](subgroups_new.png)
 
-Kai pogrupis bus paruoštas, [pakviesk žmones](/en/user_manual/groups/inviting_people) prie jo prisijungti. Pogrupio [grupės nustatymus](/en/user_manual/groups/settings) gali keisti pogrupio puslapio skiltyje **Nustatymai**.
+Kai pogrupis bus paruoštas, [pakviesk žmones](/en/user_manual/groups/inviting_people) prie jo prisijungti. Pogrupio [profilį](/en/user_manual/groups/settings/profile), [privatumą](/en/user_manual/groups/settings/privacy) ir [vaidmenis bei leidimus](/en/user_manual/groups/settings/permissions) gali keisti pogrupio puslapio skiltyje **Nustatymai**.
 
 ![Veiksmas „Redaguoti grupės nustatymus“ pogrupyje „Packaging Working Group“](subgroups_edit_group_settings.png)
 

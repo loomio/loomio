@@ -1,23 +1,23 @@
 ---
 title: Ledenbeheer
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
-  introduction: bc7d2de9abc2ea86
-  administering-your-group: 7ae1b105c20977fc
-  managing-subgroups: 2e4bdee3283e8ef8
-  removing-members: d70807bdd968d594
+  introduction: 560d611ab45e50e2
+  administering-your-group: e0c9239263131492
+  managing-subgroups: 966bb5bd7e4ca6fb
+  removing-members: 427303277a0ecb7f
   leaving-group: 69332aeda981c679
   set-title: eb9a52e3d6c21d43
   member-email-addresses: 0e800419a7bdacc6
 generated:
-  introduction: cb974d69a3f9589e
-  administering-your-group: ef5255a06591361c
-  managing-subgroups: 6a61939fd2c88f1f
-  removing-members: f7cb53773dba6d4a
+  introduction: 32e78198615dc5fc
+  administering-your-group: d5d8259e9740bdb3
+  managing-subgroups: e6df7ecc58c70d6c
+  removing-members: 8e46549929b39a17
   leaving-group: 66ecad30dfd740c0
   set-title: e991082ac315798c
   member-email-addresses: e3c4cc1175f9cf84
@@ -29,7 +29,13 @@ title_generated: 1b36e79e2303b520
 
 # Ledenbeheer
 
-Groepsadmins beheren leden via het tabblad **Leden** op de groepspagina. Open het actiemenu naast een lid om een titel in te stellen, het lid groepsadmin of gedelegeerde te maken, of het lid uit de groep te verwijderen.
+Op het tabblad **Leden** op de groepspagina kun je de ledenlijst bekijken, personen filteren en zoeken, en lidmaatschapsinstellingen beheren:
+
+- **[Rollen en rechten](/en/user_manual/groups/settings/permissions):** Wijs **Admin**, **Moderator** of **Lid** toe via het actiemenu van een persoon en vergelijk wat elke rol kan doen.
+- **[Mensen uitnodigen](/en/user_manual/groups/inviting_people):** Nodig nieuwe leden uit via e-mail of een deelbare link, verstuur openstaande uitnodigingen opnieuw en beoordeel lidmaatschapsverzoeken.
+- **[Gedelegeerde kiezers](/en/user_manual/groups/delegated_voters):** Markeer leden als gedelegeerde zodat ze kunnen worden uitgenodigd als kiezersgroep.
+- **[Gewogen stemmen](/en/user_manual/polls/weighted_voting):** Gebruik **Stemgewichten bewerken** om standaard stemgewichten voor leden in te stellen.
+- **Titels, e-mailadressen en verwijderen:** Stel titels voor leden in, zoek op e-mailadres of verwijder mensen uit de groep met de acties hieronder.
 
 ![Menu met ledenacties op de ledenpagina van Oatmilk Cooperative](member_management.png)
 
@@ -37,13 +43,13 @@ Groepsadmins beheren leden via het tabblad **Leden** op de groepspagina. Open he
 
 ## Jouw groep beheren
 
-Een Loomio-groep heeft twee rollen: **lid** en **groepsadmin**.
+Een Loomio-groep heeft drie rollen: **groepsadmin**, **moderator** en **lid**. Zie [Rollen en rechten](/en/user_manual/groups/settings/permissions) voor een volledige vergelijking van wat elke rol kan doen.
 
-Groepsadmins kunnen leden toevoegen en verwijderen, rechten van leden beheren, de privacyinstellingen van de groep wijzigen, abonnementen beheren, e-mailadressen van leden bekijken en groepsgegevens exporteren.
+Groepsadmins kunnen leden toevoegen en verwijderen, rechten van leden beheren, de privacyinstellingen van de groep wijzigen, abonnementen beheren, e-mailadressen van leden bekijken en groepsgegevens exporteren. Moderators kunnen threads en peilingen starten en elke thread of reactie in de groep modereren zonder beheerrechten voor de groep te hebben.
 
-Wie een groep aanmaakt, wordt standaard groepsadmin. We raden aan om minstens twee groepsadmins te hebben, zodat er altijd iemand is die de groep kan beheren. Een groep kan zoveel groepsadmins hebben als je nodig hebt.
+Wie een groep aanmaakt, wordt standaard groepsadmin. We raden aan om minstens twee groepsadmins te hebben, zodat er altijd iemand is die de groep kan beheren. Een groep kan zoveel groepsadmins en moderators hebben als je nodig hebt.
 
-Om een lid groepsadmin te maken, open je het actiemenu naast de naam op het tabblad **Leden** en selecteer je **Admin maken**.
+Om iemands rol te wijzigen, open je het actiemenu naast de naam op het tabblad **Leden** en kies je **Lid**, **Moderator** of **Admin**.
 
 ![Actie Admin maken in het menu van een lid](member_make_admin.png)
 
@@ -57,7 +63,7 @@ Selecteer **Word lid van de groep** op de subgroeppagina.
 
 ![Knop om lid te worden van een besloten subgroep van Oatmilk Cooperative](member_join_subgroup.png)
 
-Zodra je lid bent van de subgroep, open je het actiemenu naast jouw naam op het tabblad **Leden** van de subgroep en selecteer je **Admin maken**.
+Zodra je lid bent van de subgroep, open je het actiemenu naast jouw naam op het tabblad **Leden** van de subgroep en selecteer je **Admin**.
 
 >[!Note]
 >Dit geldt niet voor subgroepen met de instelling [**Geheim**](/en/user_manual/groups/subgroups#permissions).
@@ -65,6 +71,8 @@ Zodra je lid bent van de subgroep, open je het actiemenu naast jouw naam op het 
 <!-- translation-section: removing-members -->
 
 ## Leden verwijderen
+
+Groepsadmins kunnen iedereen uit de groep verwijderen. Moderators die rechten hebben om leden uit te nodigen en lidmaatschapsverzoeken goed te keuren, kunnen ook gewone leden verwijderen en openstaande uitnodigingen annuleren, maar alleen groepsadmins kunnen groepsadmins of moderators verwijderen.
 
 Om iemand te verwijderen, open je het actiemenu naast de naam en selecteer je **Van groep verwijderen**.
 

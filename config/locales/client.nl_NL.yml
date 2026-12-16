@@ -107,13 +107,13 @@ nl_NL:
     demo_markets:
       boards_title: Besturen & commissies
       boards_subtitle: Neem besluiten tussen vergaderingen door en houd een verslag bij waarop het volgende bestuur kan vertrouwen.
-      member_orgs_title: "Clubs & verenigingen"
+      member_orgs_title: Clubs & verenigingen
       member_orgs_subtitle: Sportclubs, ledenverenigingen en federaties waar elk lid mee kan beslissen.
       unions_title: Vakbonden
       unions_subtitle: Afdelingen, onderhandelingsteams en besturen die besluiten nemen met quorum en geheime stemming.
-      parties_title: "Politieke partijen & bewegingen"
+      parties_title: Politieke partijen & bewegingen
       parties_subtitle: Afdelingen, raden en afgevaardigden die op campagnetempo beslissen met een helder verslag.
-      cooperatives_title: "Bedrijven & coöperaties"
+      cooperatives_title: Bedrijven & coöperaties
       cooperatives_subtitle: Teams die besluiten via advies, consent of stemmen, zonder op een baas te wachten.
       housing_title: Woongemeenschappen
       housing_subtitle: Centraal wonen, ecodorpen, wooncoöperaties en verenigingen van eigenaren.
@@ -819,6 +819,15 @@ nl_NL:
     revoke_admin: Herroep admin
     make_delegate: Maak gedelegeerde
     revoke_delegate: Afgevaardigde intrekken
+    role_heading: Rol
+    roles:
+      member: Lid
+      moderator: Moderator
+      admin: Admin
+    role_messages:
+      member: "%{name} is nu lid"
+      moderator: "%{name} is nu moderator"
+      admin: "%{name} is nu admin"
   notifications:
     header: Meldingen
     no_notifications: Je hebt geen meldingen
@@ -863,6 +872,7 @@ nl_NL:
       user_reminded: "%{actor} herinnert je eraan om te stemmen op: %{title}"
       thread_locked: "%{actor} heeft de thread vergrendeld: %{title}"
       membership_request_declined: Je verzoek om lid te worden van %{title} is afgewezen
+      new_moderator: "%{actor} heeft je moderator gemaakt van %{title}"
     without_title:
       unknown_sender: Controleer de e-mail van een onbekende afzender
       group_announced: "%{actor} heeft je uitgenodigd voor een groep"
@@ -947,6 +957,7 @@ nl_NL:
       user_reminded: "%{actor} herinnert je eraan om te stemmen op: %{title}"
       thread_locked: "%{actor} heeft de thread vergrendeld: %{title}"
       membership_request_declined: Je verzoek om lid te worden van %{title} is afgewezen
+      new_moderator: "%{actor} heeft je moderator gemaakt van %{title}"
   discussion_fork_actions:
     move: Verplaatsen
     moved: Reacties aan het verplaatsen, dit kan even duren
@@ -1134,6 +1145,9 @@ nl_NL:
     inviting_guests_to_discussion: Gasten behoren niet tot uw groep en hebben alleen toegang tot deze discussie
     topic_notification_history: Geschiedenis van threadmeldingen
     notification_history: Meldingsgeschiedenis
+    only_admins_or_moderators_can_announce: Alleen admins en moderators kunnen de hele groep een melding sturen
+    only_admins_or_moderators_can_invite: Alleen admins en moderators kunnen gasten uitnodigen
+    only_admins_or_moderators_can_announce_or_invite: Alleen admins en moderators kunnen de hele groep een melding sturen of gasten uitnodigen
   action_dock:
     add_to_timeline: Voeg toe aan tijdlijn
     remove_from_timeline: Verwijder uit tijdlijn
@@ -1561,6 +1575,14 @@ nl_NL:
     members_can_create_tags_help: Sta leden toe om nieuwe tags aan te maken bij het taggen van discussies en enquêtes.
     non_members_can_start_discussions: Niet-leden kunnen discussies starten
     non_members_can_start_discussions_help: Sta niet-leden toe om een discussie te starten via een van de sjablonen van deze groep
+    permissions_explanation_roles: |
+      Groepen hebben drie rollen: groepsadmin, moderator en lid.
+      Groepsadmins beheren groepsinstellingen en rollen. Moderators kunnen threads en peilingen starten en elke thread of reactie in de groep modereren. Gebruik de instellingen hieronder om te bepalen wat leden kunnen doen.
+    who_can_add_members: Wie kan leden uitnodigen en verzoeken goedkeuren
+    who_can_add_members_help: Kies welke rollen mensen kunnen uitnodigen voor deze groep en lidmaatschapsverzoeken kunnen beoordelen. Moderators met deze bevoegdheid kunnen ook gewone leden verwijderen.
+    role_option_members: Alle leden
+    role_option_moderators: Moderators en groepsadmins
+    role_option_admins: Alleen groepsadmins
   group_export_modal:
     title: Groepsdata exporteren
     body: |
@@ -2302,6 +2324,8 @@ nl_NL:
     delegates: Afgevaardigden
     edit_vote_weights: Stemgewichten bewerken
     vote_weights_are_defaults: Deze standaard stemwegingen gelden voor nieuwe stemmen. Wijzigingen hierin hebben geen invloed op reeds toegekende stemwegingen.
+    moderators: Moderators
+    moderator: Moderator
   polls_panel:
     new_poll: Nieuwe peiling
     any_type: Alle types
@@ -2808,7 +2832,7 @@ nl_NL:
   group_survey:
     describe_other: Welke categorie zou u uw groep geven?
     categories:
-      party: "Politieke partijen & bewegingen"
+      party: Politieke partijen & bewegingen
       coop: Coöperatie
       union: Vakbonden
       nonprofit: Zonder winstoogmerk of NGO
@@ -2817,8 +2841,8 @@ nl_NL:
       government: Overheid/lokale overheid
       other: Andere
       board: Besturen & commissies
-      membership: "Clubs & verenigingen"
-      self_managing: "Bedrijven & coöperaties"
+      membership: Clubs & verenigingen
+      self_managing: Bedrijven & coöperaties
       cohousing: Woongemeenschappen
     category_descriptions:
       board: Besturen, raden en werkgroepen van non-profits, bedrijven of gemeenschappen
@@ -3417,22 +3441,16 @@ nl_NL:
     invite_people_via_email: mensen per e-mail uitnodigen
   dashboard_welcome:
     title: Welkom bij Loomio
-    subtitle: Start een gratis proefperiode voor je groep of verken eerst een persoonlijke
-      voorbeeldgroep.
+    subtitle: Start een gratis proefperiode voor je groep of verken eerst een persoonlijke voorbeeldgroep.
     trial_title: Start een gratis proefperiode
-    trial_body: Maak een ruimte voor je groep, nodig teamgenoten of leden uit en neem
-      jullie eerste echte beslissing.
+    trial_body: Maak een ruimte voor je groep, nodig teamgenoten of leden uit en neem jullie eerste echte beslissing.
     trial_cta: Start een gratis proefperiode
     demo_title: Verken een persoonlijke voorbeeldgroep
-    demo_body: Probeer stemmen, peilingen starten en groepsbeheerinstellingen uit in
-      je eigen privékopie.
+    demo_body: Probeer stemmen, peilingen starten en groepsbeheerinstellingen uit in je eigen privékopie.
   demo_vote_modal:
     title: Dat was het — stemmen is echt zo eenvoudig.
-    signed_out_body: Je bekijkt een voorbeeldgroep, dus deze stem is niet opgeslagen.
-      Maak een gratis account aan om een proefperiode met je eigen groep te starten
-      of alles uit te proberen in een privékopie van {groupName}.
-    signed_in_body: Wil je het echt uitproberen? Open je eigen privékopie van {groupName},
-      waar je kunt stemmen, peilingen kunt starten en beheertools kunt testen.
+    signed_out_body: Je bekijkt een voorbeeldgroep, dus deze stem is niet opgeslagen. Maak een gratis account aan om een proefperiode met je eigen groep te starten of alles uit te proberen in een privékopie van {groupName}.
+    signed_in_body: Wil je het echt uitproberen? Open je eigen privékopie van {groupName}, waar je kunt stemmen, peilingen kunt starten en beheertools kunt testen.
     open_private_copy: Mijn privékopie openen
     start_trial: Start een gratis proefperiode
   dashboard_cards:

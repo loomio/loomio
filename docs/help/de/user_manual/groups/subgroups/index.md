@@ -1,13 +1,13 @@
 ---
 title: Untergruppen
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   permissions: b6dfa2fbf71913f7
@@ -19,7 +19,7 @@ sections:
   how-people-join: 4ea34789d1a261fd
 generated:
   introduction: acf8b10d6441dd8c
-  add-a-subgroup: 77f21592cf88234a
+  add-a-subgroup: 701268b7562599d5
   subgroup-settings: e79b4c0cb34a6e3c
   privacy: 7152d78e15ca3ebb
   permissions: 1e71998a7fe07864
@@ -58,7 +58,7 @@ Um eine Untergruppe zu erstellen, öffne die Seite deiner Hauptgruppe, wähle in
 
 ![Formular für eine neue Untergruppe namens Packaging Working Group](subgroups_new.png)
 
-Wenn die Untergruppe bereit ist, [lade Personen ein](/en/user_manual/groups/inviting_people), ihr beizutreten. Du kannst die [Gruppeneinstellungen](/en/user_manual/groups/settings) der Untergruppe über **Einstellungen** auf der Seite der Untergruppe ändern.
+Wenn die Untergruppe bereit ist, [lade Personen ein](/en/user_manual/groups/inviting_people), ihr beizutreten. Du kannst das [Profil](/en/user_manual/groups/settings/profile), die [Sichtbarkeit](/en/user_manual/groups/settings/privacy) sowie [Rollen und Berechtigungen](/en/user_manual/groups/settings/permissions) der Untergruppe über **Einstellungen** auf der Seite der Untergruppe ändern.
 
 ![Aktion zum Bearbeiten der Gruppeneinstellungen der Packaging Working Group](subgroups_edit_group_settings.png)
 

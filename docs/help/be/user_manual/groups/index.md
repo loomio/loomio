@@ -1,16 +1,18 @@
 ---
 title: Групы
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
+  group-features: e60e78f86e48e357
 generated:
   introduction: 672accb835f75c35
   administration-facilitation-and-moderation-code-of-conduct: b61eccf7b3e0f8d2
+  group-features: 31cc8fc1738d938f
 title_source: 39bbb719fa2b9d22
 title_generated: '0393103017c0e11c'
 ---
@@ -28,6 +30,17 @@ title_generated: '0393103017c0e11c'
 Каб пачаць, [стварыце групу](/en/user_manual/groups/starting_a_group), выберыце яе [налады прыватнасці](/en/user_manual/groups/settings/privacy) і [запрасіце людзей](/en/user_manual/groups/inviting_people).
 
 Калі вы рыхтуеце новую групу, звярніцеся да старонкі [Знаёмства вашай групы з Loomio](/en/user_manual/overview/introducing_loomio), дзе апісана практычная паслядоўнасць дзеянняў ад выбару першай задачы да запісу высновы.
+
+<!-- translation-section: group-features -->
+
+## Функцыі групы
+
+Адміністратары групы могуць уключаць або выключаць дадатковыя ўкладкі групы ў раздзеле **Налады → Функцыі**:
+
+- **Каляндар** (выключана па змаўчанні): уключае [каляндар групы](/en/user_manual/groups/calendar), падпіскі на стужкі календара і знешнія стужкі календара, а таксама дадае каляндар групы ў стужкі ўдзельнікаў.
+- **Задачы** (уключана па змаўчанні): паказвае або хавае ўкладку групы [Задачы](/en/user_manual/discussions/tasks). Калі ні ў адной з груп удзельнікаў не ўключаны Задачы або Каляндар, гэтая ўкладка таксама хаваецца ў іх стужцы.
+
+![Налады функцый групы](settings/group_features.png)
 
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 

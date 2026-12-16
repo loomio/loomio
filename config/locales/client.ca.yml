@@ -819,6 +819,15 @@ ca:
     revoke_admin: Revoca l'administrador
     make_delegate: Fer delegat
     revoke_delegate: Revocar delegat
+    role_heading: Rol
+    roles:
+      member: Membre
+      moderator: Moderador
+      admin: Admin
+    role_messages:
+      member: "%{name} ara és membre"
+      moderator: "%{name} ara és moderador"
+      admin: "%{name} ara és admin"
   notifications:
     header: Notificacions
     no_notifications: No teniu cap notificació
@@ -863,6 +872,7 @@ ca:
       user_reminded: "%{actor} et recorda que votes per: %{title}"
       thread_locked: "%{actor} ha bloquejat el fil: %{title}"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
+      new_moderator: "%{actor} t'ha fet moderador de %{title}"
     without_title:
       unknown_sender: Reviseu el correu electrònic d'un remitent no reconegut
       group_announced: "%{actor} t'ha convidat a un grup"
@@ -947,6 +957,7 @@ ca:
       user_reminded: "%{actor} et recorda que votes per: %{title}"
       thread_locked: "%{actor} ha bloquejat el fil: %{title}"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
+      new_moderator: "%{actor} t'ha fet moderador de %{title}"
   discussion_fork_actions:
     move: Mou
     moved: S'estan movent els comentaris, aquesta acció podria tardar uns minuts
@@ -1134,6 +1145,9 @@ ca:
     inviting_guests_to_discussion: Els convidats no pertanyen al vostre grup i només tenen accés a aquesta discussió.
     topic_notification_history: Historial de notificacions de fils
     notification_history: Historial de notificacions
+    only_admins_or_moderators_can_announce: Només els admins i moderadors poden notificar a tot el grup
+    only_admins_or_moderators_can_invite: Només els admins i moderadors poden convidar convidats
+    only_admins_or_moderators_can_announce_or_invite: Només els admins i moderadors poden notificar a tot el grup o convidar convidats
   action_dock:
     add_to_timeline: Afegeix a la línia de temps
     remove_from_timeline: Elimina de la línia de temps
@@ -1561,6 +1575,14 @@ ca:
     members_can_create_tags_help: Permet que els membres creïn etiquetes noves en etiquetar fils i enquestes
     non_members_can_start_discussions: Els no membres poden iniciar debats
     non_members_can_start_discussions_help: Permet que els no membres iniciïn una discussió des d'una de les plantilles d'aquest grup
+    permissions_explanation_roles: |
+      Els grups tenen tres rols: admin del grup, moderador i membre.
+      Els admins del grup gestionen la configuració i els rols del grup. Els moderadors poden iniciar fils i enquestes i moderar qualsevol fil o comentari del grup. Fes servir la configuració següent per controlar què poden fer els membres.
+    who_can_add_members: Qui pot convidar membres i aprovar sol·licituds
+    who_can_add_members_help: Tria quins rols poden convidar persones a unir-se a aquest grup i revisar les sol·licituds d'accés. Els moderadors amb aquest permís també poden eliminar membres ordinaris.
+    role_option_members: Tots els membres
+    role_option_moderators: Moderadors i admins del grup
+    role_option_admins: Només admins del grup
   group_export_modal:
     title: Exporta dades del grup
     body: |
@@ -2302,6 +2324,8 @@ ca:
     no_results: No s'han trobat membres
     edit_vote_weights: Edita el pes dels vots
     vote_weights_are_defaults: Aquests pesos de vot predeterminats s'apliquen als vots nous. Els canvis aquí no afecten els pesos de vot ja emesos.
+    moderators: Moderadors
+    moderator: Moderador
   polls_panel:
     new_poll: Nova enquesta
     any_type: Tots els tipus
@@ -3417,22 +3441,16 @@ ca:
     invite_people_via_email: convidar persones per correu
   dashboard_welcome:
     title: Us donem la benvinguda a Loomio
-    subtitle: Comenceu una prova gratuïta per al vostre grup o exploreu primer un grup
-      d'exemple personal.
+    subtitle: Comenceu una prova gratuïta per al vostre grup o exploreu primer un grup d'exemple personal.
     trial_title: Comença una prova gratuïta
-    trial_body: Creeu un espai per al vostre grup, convideu els membres i preneu la
-      primera decisió real.
+    trial_body: Creeu un espai per al vostre grup, convideu els membres i preneu la primera decisió real.
     trial_cta: Comença una prova gratuïta
     demo_title: Explora un grup d'exemple personal
-    demo_body: Proveu de votar, iniciar enquestes i configurar l'administració del grup
-      en la vostra còpia privada.
+    demo_body: Proveu de votar, iniciar enquestes i configurar l'administració del grup en la vostra còpia privada.
   demo_vote_modal:
     title: 'Ja està: votar és realment així de fàcil.'
-    signed_out_body: Esteu explorant un grup d'exemple, així que aquest vot no s'ha
-      desat. Creeu un compte gratuït per començar una prova amb el vostre grup o provar-ho
-      tot en una còpia privada de {groupName}.
-    signed_in_body: Voleu provar-ho de debò? Obriu la vostra còpia privada de {groupName}
-      on podreu votar, iniciar enquestes i provar les eines d'administració del grup.
+    signed_out_body: Esteu explorant un grup d'exemple, així que aquest vot no s'ha desat. Creeu un compte gratuït per començar una prova amb el vostre grup o provar-ho tot en una còpia privada de {groupName}.
+    signed_in_body: Voleu provar-ho de debò? Obriu la vostra còpia privada de {groupName} on podreu votar, iniciar enquestes i provar les eines d'administració del grup.
     open_private_copy: Obre la meva còpia privada
     start_trial: Comença una prova gratuïta
   dashboard_cards:

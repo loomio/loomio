@@ -1,13 +1,13 @@
 ---
 title: Подгруппы
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   permissions: b6dfa2fbf71913f7
@@ -19,7 +19,7 @@ sections:
   how-people-join: 4ea34789d1a261fd
 generated:
   introduction: 173a14e01373b060
-  add-a-subgroup: 8de74025921b2eee
+  add-a-subgroup: 1b90397668bb0c72
   subgroup-settings: 1be409cb3865a31e
   privacy: 24c0936556ee1966
   permissions: ad0db7331204bfac
@@ -58,7 +58,7 @@ title_generated: a3ec35ef95a0fb4a
 
 ![Форма создания подгруппы для рабочей группы по упаковке](subgroups_new.png)
 
-Когда подгруппа будет готова, [пригласите людей](/en/user_manual/groups/inviting_people) вступить в неё. Вы можете изменить [настройки группы](/en/user_manual/groups/settings) для подгруппы в разделе **Настройки** на её странице.
+Когда подгруппа будет готова, [пригласите людей](/en/user_manual/groups/inviting_people) вступить в неё. Вы можете изменить [профиль](/en/user_manual/groups/settings/profile), [конфиденциальность](/en/user_manual/groups/settings/privacy), а также [роли и разрешения](/en/user_manual/groups/settings/permissions) подгруппы в разделе **Настройки** на её странице.
 
 ![Действие для изменения настроек рабочей группы по упаковке](subgroups_edit_group_settings.png)
 

@@ -817,6 +817,15 @@ sl:
     revoke_admin: Preklic skrbnika
     make_delegate: Naredi pooblaščenca
     revoke_delegate: Prekliči pooblaščenca
+    role_heading: Vloga
+    roles:
+      member: Član
+      moderator: Moderator
+      admin: Skrbnik
+    role_messages:
+      member: "%{name} je zdaj član"
+      moderator: "%{name} je zdaj moderator"
+      admin: "%{name} je zdaj skrbnik"
   notifications:
     header: Obvestila
     no_notifications: Nimate nobenih obvestil
@@ -861,6 +870,7 @@ sl:
       user_reminded: "%{actor} vas opominja, da glasujete o: %{title}"
       thread_locked: "%{actor} je zaklenil nit: %{title}"
       membership_request_declined: Vaša zahteva za pridružitev %{title} je bila zavrnjena
+      new_moderator: "%{actor} vas je postavil za moderatorja %{title}"
     without_title:
       unknown_sender: Preglejte e-pošto neprepoznanega pošiljatelja
       group_announced: "%{actor} vas je povabil v skupino"
@@ -945,6 +955,7 @@ sl:
       user_reminded: "%{actor} vas opominja, da glasujete o: %{title}"
       thread_locked: "%{actor} je zaklenil nit: %{title}"
       membership_request_declined: Vaša zahteva za pridružitev %{title} je bila zavrnjena
+      new_moderator: "%{actor} vas je postavil za moderatorja %{title}"
   discussion_fork_actions:
     move: Premakni se
     moved: Ganljivi komentarji, to lahko traja nekaj časa
@@ -1128,6 +1139,9 @@ sl:
     inviting_guests_to_discussion: Gostje ne pripadajo vaši skupini in imajo dostop samo do te razprave.
     topic_notification_history: Zgodovina obvestil o nitih
     notification_history: Zgodovina obvestil
+    only_admins_or_moderators_can_announce: Samo skrbniki in moderatorji lahko obvestijo celotno skupino
+    only_admins_or_moderators_can_invite: Samo skrbniki in moderatorji lahko povabijo goste
+    only_admins_or_moderators_can_announce_or_invite: Samo skrbniki in moderatorji lahko obvestijo celotno skupino ali povabijo goste
   action_dock:
     add_to_timeline: Dodajte na časovnico
     remove_from_timeline: Odstranite s časovnice
@@ -1555,6 +1569,14 @@ sl:
     members_can_create_tags_help: Dovoli članom ustvarjanje novih oznak pri označevanju niti in anket
     non_members_can_start_discussions: Nečlani lahko začnejo razprave
     non_members_can_start_discussions_help: Dovoli nečlanom, da začnejo razpravo iz ene od predlog te skupine
+    permissions_explanation_roles: |
+      Skupine imajo tri vloge: skrbnik skupine, moderator in član.
+      Skrbniki skupine upravljajo nastavitve skupine in vloge. Moderatorji lahko začnejo niti in ankete ter moderirajo katero koli nit ali komentar v skupini. S spodnjimi nastavitvami določite, kaj lahko počnejo člani.
+    who_can_add_members: Kdo lahko povabi člane in odobri prošnje
+    role_option_members: Vsi člani
+    role_option_moderators: Moderatorji in skrbniki skupine
+    role_option_admins: Samo skrbniki skupine
+    who_can_add_members_help: Določite, katere vloge lahko povabijo ljudi v to skupino in pregledujejo prošnje za pridružitev. Moderatorji s tem dovoljenjem lahko odstranijo tudi navadne člane.
   group_export_modal:
     title: Izvoz podatkov skupine
     body: <p>Kopijo podatkov svoje skupine lahko prenesete kadar koli. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Izvedi več.</a></p><p> Izpolnitev traja nekaj minut, odvisno od velikosti vaše skupine. Ko bo pripravljena, boste prejeli e-poštno sporočilo s povezavo za prenos datoteke.</p>
@@ -2279,6 +2301,8 @@ sl:
     delegates: Delegati
     edit_vote_weights: Urejanje uteži glasov
     vote_weights_are_defaults: Te privzete uteži glasov veljajo za nove glasove. Spremembe tukaj ne vplivajo na že dodeljene uteži glasov.
+    moderators: Moderatorji
+    moderator: Moderator
   polls_panel:
     new_poll: Nova anketa
     any_type: Vse vrste
@@ -3390,22 +3414,16 @@ sl:
     invite_people_via_email: povabite ljudi po e-pošti
   dashboard_welcome:
     title: Dobrodošli v Loomiu
-    subtitle: Začnite brezplačni preizkus za svojo skupino ali najprej raziščite osebno
-      primerjavo skupine.
+    subtitle: Začnite brezplačni preizkus za svojo skupino ali najprej raziščite osebno primerjavo skupine.
     trial_title: Začni brezplačni preizkus
-    trial_body: Ustvarite prostor za svojo skupino, povabite člane in sprejmite prvo
-      pravo odločitev.
+    trial_body: Ustvarite prostor za svojo skupino, povabite člane in sprejmite prvo pravo odločitev.
     trial_cta: Začni brezplačni preizkus
     demo_title: Razišči osebno vzorčno skupino
-    demo_body: Preizkusite glasovanje, ustvarjanje anket in nastavitve skrbnika skupine
-      v svoji zasebni kopiji.
+    demo_body: Preizkusite glasovanje, ustvarjanje anket in nastavitve skrbnika skupine v svoji zasebni kopiji.
   demo_vote_modal:
     title: To je to — glasovanje je res tako preprosto.
-    signed_out_body: Raziščete vzorčno skupino, zato ta glas ni bil shranjen. Ustvarite
-      brezplačen račun za začetek preizkusa s svojo skupino ali pa vse preizkusite v
-      zasebni kopiji skupine {groupName}.
-    signed_in_body: Želite preizkusiti zares? Odprite svojo zasebno kopijo skupine {groupName},
-      kjer lahko glasujete, ustvarjate ankete in preizkusite orodja skrbnika skupine.
+    signed_out_body: Raziščete vzorčno skupino, zato ta glas ni bil shranjen. Ustvarite brezplačen račun za začetek preizkusa s svojo skupino ali pa vse preizkusite v zasebni kopiji skupine {groupName}.
+    signed_in_body: Želite preizkusiti zares? Odprite svojo zasebno kopijo skupine {groupName}, kjer lahko glasujete, ustvarjate ankete in preizkusite orodja skrbnika skupine.
     open_private_copy: Odpri mojo zasebno kopijo
     start_trial: Začni brezplačni preizkus
   dashboard_cards:

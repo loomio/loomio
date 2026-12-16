@@ -1,35 +1,41 @@
 ---
 sections:
-  introduction: bc7d2de9abc2ea86
-  administering-your-group: 7ae1b105c20977fc
-  managing-subgroups: 2e4bdee3283e8ef8
-  removing-members: d70807bdd968d594
+  introduction: 560d611ab45e50e2
+  administering-your-group: e0c9239263131492
+  managing-subgroups: 966bb5bd7e4ca6fb
+  removing-members: 427303277a0ecb7f
   leaving-group: 69332aeda981c679
   set-title: eb9a52e3d6c21d43
   member-email-addresses: 0e800419a7bdacc6
 generated:
-  introduction: cd8cc65073659c88
-  administering-your-group: 877289ad87af6898
-  managing-subgroups: 9c43d44b7d634a0e
-  removing-members: 81cfacd19e539c71
+  introduction: 9e64ea5eb7e5ccd5
+  administering-your-group: 418e1b200d809f16
+  managing-subgroups: 70092edc565a9efb
+  removing-members: 149a9909788b25da
   leaving-group: aa4d8044ad4dbc37
   set-title: b1768ece1323fe13
   member-email-addresses: 50654a13513386df
 title: Dalībnieku pārvaldība
 title_source: 23ac3a7fe9ee72a2
 title_generated: 96075ab326cda394
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
 
 # Dalībnieku pārvaldība
 
-Grupas administratori pārvalda dalībniekus grupas lapas cilnē **Dalībnieki**. Atver darbību izvēlni blakus dalībniekam, lai iestatītu viņa amatu, padarītu viņu par grupas administratoru, padarītu viņu par delegātu vai izņemtu viņu no grupas.
+Grupas lapas cilnē **Dalībnieki** vari skatīt dalībnieku sarakstu, filtrēt un meklēt cilvēkus, kā arī pārvaldīt dalības iestatījumus:
+
+- **[Lomas un atļaujas](/en/user_manual/groups/settings/permissions):** Piešķir lomu **Administrators**, **Moderators** vai **Dalībnieks** personas darbību izvēlnē un salīdzini, ko katra loma var darīt.
+- **[Cilvēku uzaicināšana](/en/user_manual/groups/inviting_people):** Uzaicini jaunus dalībniekus pa e-pastu vai ar kopīgojamu saiti, atkārtoti nosūti neapstiprinātos ielūgumus un pārskati pievienošanās pieprasījumus.
+- **[Deleģētie balsotāji](/en/user_manual/groups/delegated_voters):** Atzīmē dalībniekus kā delegātus, lai viņus varētu uzaicināt kā balsošanas auditoriju.
+- **[Svērtā balsošana](/en/user_manual/polls/weighted_voting):** Izmanto **Rediģēt balsu svarus**, lai iestatītu noklusējuma balsu svarus dalībniekiem.
+- **Amati, e-pasta adreses un izņemšana:** Iestati dalībnieku amatus, meklē pēc e-pasta adreses vai izņem cilvēkus no grupas, izmantojot tālāk norādītās darbības.
 
 ![Dalībnieka darbību izvēlne Oatmilk Cooperative dalībnieku lapā](member_management.png)
 
@@ -37,13 +43,13 @@ Grupas administratori pārvalda dalībniekus grupas lapas cilnē **Dalībnieki**
 
 ## Grupas administrēšana
 
-Loomio grupā ir divas lomas: **dalībnieks** un **grupas administrators**.
+Loomio grupā ir trīs lomas: **grupas administrators**, **moderators** un **dalībnieks**. Pilnu salīdzinājumu par to, ko katra loma var darīt, skati sadaļā [Lomas un atļaujas](/en/user_manual/groups/settings/permissions).
 
-Grupas administratori var pievienot un izņemt dalībniekus, pārvaldīt dalībnieku atļaujas, mainīt grupas privātuma iestatījumus, pārvaldīt abonementus, skatīt dalībnieku e-pasta adreses un eksportēt grupas datus.
+Grupas administratori var pievienot un izņemt dalībniekus, pārvaldīt dalībnieku atļaujas, mainīt grupas privātuma iestatījumus, pārvaldīt abonementus, skatīt dalībnieku e-pasta adreses un eksportēt grupas datus. Moderatori var sākt pavedienus un aptaujas un moderēt jebkuru pavedienu vai komentāru grupā bez piekļuves grupas administrēšanai.
 
-Persona, kas izveido grupu, pēc noklusējuma ir grupas administrators. Iesakām, lai grupā būtu vismaz divi grupas administratori, tā nodrošinot, ka kāds vienmēr var pārvaldīt grupu. Grupā var būt tik daudz grupas administratoru, cik nepieciešams.
+Persona, kas izveido grupu, pēc noklusējuma ir grupas administrators. Iesakām, lai grupā būtu vismaz divi grupas administratori, tā nodrošinot, ka kāds vienmēr var pārvaldīt grupu. Grupā var būt tik daudz grupas administratoru un moderatoru, cik nepieciešams.
 
-Lai paaugstinātu dalībnieku, atver darbību izvēlni blakus viņa vārdam cilnē **Dalībnieki** un izvēlies **Padarīt par administratoru**.
+Lai mainītu kāda lomu, atver darbību izvēlni blakus viņa vārdam cilnē **Dalībnieki** un izvēlies **Dalībnieks**, **Moderators** vai **Administrators**.
 
 ![Darbība Padarīt par administratoru dalībnieka izvēlnē](member_make_admin.png)
 
@@ -57,7 +63,7 @@ Apakšgrupas lapā izvēlies **Pievienoties grupai**.
 
 ![Poga Pievienoties grupai slēgtā Oatmilk Cooperative apakšgrupā](member_join_subgroup.png)
 
-Kad esi apakšgrupas dalībnieks, tās cilnē **Dalībnieki** atver darbību izvēlni blakus savam vārdam un izvēlies **Padarīt par administratoru**.
+Kad esi apakšgrupas dalībnieks, tās cilnē **Dalībnieki** atver darbību izvēlni blakus savam vārdam un izvēlies **Administrators**.
 
 >[!Note]
 >Tas neattiecas uz [apakšgrupām ar statusu **Slepens**](/en/user_manual/groups/subgroups#permissions).
@@ -65,6 +71,8 @@ Kad esi apakšgrupas dalībnieks, tās cilnē **Dalībnieki** atver darbību izv
 <!-- translation-section: removing-members -->
 
 ## Dalībnieku izņemšana
+
+Grupas administratori var izņemt no grupas jebkuru dalībnieku. Moderatori, kuriem ir atļauja uzaicināt dalībniekus un apstiprināt pievienošanās pieprasījumus, var arī izņemt parastos dalībniekus un atcelt neapstiprinātos ielūgumus, taču tikai grupas administratori var izņemt grupas administratorus vai moderatorus.
 
 Lai kādu izņemtu, atver darbību izvēlni blakus viņa vārdam un izvēlies **Izņemt no grupas**.
 

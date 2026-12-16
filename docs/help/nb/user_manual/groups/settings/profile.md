@@ -1,22 +1,24 @@
 ---
 sections:
   introduction: ec55705bb0966c86
-  name-and-handle: b932cfc15a8280f6
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
+  name: 102112d4d3ff7370
+  handle: 1c011667a0c1e27b
 generated:
   introduction: 8c1e62218b8b0085
-  name-and-handle: 1998f4d9a102fdd0
   description: ba4132491c5e5c6c
   cover-image-and-logo: 667b3b27ab9bc5c1
-title: Profil
-title_source: d696a35bdd1883da
-title_generated: e267d343821f264e
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  name: d4005888692ab883
+  handle: b394b0ef4bfc0a5a
+title: Gruppeprofil
+title_source: 4932e030e9b908fe
+title_generated: cb517f0328fa67b3
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -27,13 +29,19 @@ Profilfanen styrer hvordan gruppen din identifiseres og presenteres. Åpne **Inn
 
 ![Innstillinger for gruppeprofil](group_profile.png)
 
-<!-- translation-section: name-and-handle -->
+<!-- translation-section: name -->
 
-## Navn og kortnavn
+## Navn
 
-Velg et kort og tydelig gruppenavn, særlig hvis gruppen skal inneholde undergrupper. Loomio bruker kortnavnet i gruppens nettadresse og e-postadresse, for eksempel `loomio.com/your-group-handle` og `your-group-handle@loomio.com`.
+Velg et kortfattet gruppenavn, spesielt hvis gruppen skal inneholde undergrupper. Du kan endre gruppens navn når som helst uten at det påvirker nettadressen eller e-postadressen.
 
-Når du endrer kortnavnet, blir lenker med det forrige kortnavnet omdirigert til den nye adressen, og e-post sendt til den forrige gruppeadressen kommer fortsatt frem til gruppen. Loomio beholder opptil tre tidligere kortnavn. Hvis du endrer kortnavnet igjen etter det, slutter det eldste å virke.
+<!-- translation-section: handle -->
+
+## Kortnavn
+
+Loomio bruker kortnavnet i gruppens nettadresse og [gruppens e-postadresse](/en/user_manual/groups/email), for eksempel `loomio.com/your-group-handle` og `your-group-handle@loomio.com`. Kortnavn må være unike og URL-vennlige (små bokstaver, tall og bindestreker), og kortnavn for undergrupper begynner med hovedgruppens kortnavn.
+
+Når du endrer kortnavnet, videresendes lenker som bruker det forrige kortnavnet til den nye adressen, og e-post som sendes til den forrige gruppeadressen når fortsatt frem til gruppen. Loomio beholder opptil tre tidligere kortnavn; hvis du endrer kortnavnet på nytt etter det, utløper det eldste.
 
 <!-- translation-section: description -->
 

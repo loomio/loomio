@@ -1,7 +1,7 @@
 ---
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   how-people-join: 4ea34789d1a261fd
@@ -13,7 +13,7 @@ sections:
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 81898586eb9850b0
-  add-a-subgroup: 94f24abf1ad10099
+  add-a-subgroup: '09d44e967a86da1a'
   subgroup-settings: 24455c34b3744525
   privacy: 910fb80b51d4c3b0
   how-people-join: bcdfe188f69753b9
@@ -26,11 +26,11 @@ generated:
 title: Apakšgrupas
 title_source: 9f81e728f70cae3e
 title_generated: 81781840700ca8a6
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -58,7 +58,7 @@ Lai izveidotu apakšgrupu, atver pamatgrupas lapu, sānjoslā izvēlies **Jauna 
 
 ![Jaunas apakšgrupas veidlapa Packaging Working Group](subgroups_new.png)
 
-Kad apakšgrupa ir gatava, [ielūdz cilvēkus](/en/user_manual/groups/inviting_people) tai pievienoties. Apakšgrupas [grupas iestatījumus](/en/user_manual/groups/settings) vari mainīt sadaļā **Iestatījumi** apakšgrupas lapā.
+Kad apakšgrupa ir gatava, [ielūdz cilvēkus](/en/user_manual/groups/inviting_people) tai pievienoties. Apakšgrupas [profilu](/en/user_manual/groups/settings/profile), [privātumu](/en/user_manual/groups/settings/privacy) un [lomas un atļaujas](/en/user_manual/groups/settings/permissions) vari mainīt sadaļā **Iestatījumi** apakšgrupas lapā.
 
 ![Darbība Rediģēt grupas iestatījumus grupā Packaging Working Group](subgroups_edit_group_settings.png)
 

@@ -1,7 +1,7 @@
 ---
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   how-people-join: 4ea34789d1a261fd
@@ -13,7 +13,7 @@ sections:
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 705648191fd1eec8
-  add-a-subgroup: 62aefa6b437f2f55
+  add-a-subgroup: ebba57a677e8fafa
   subgroup-settings: 34397680f81d1667
   privacy: 13dda760c9303529
   how-people-join: 36415bc46cd28cf8
@@ -26,11 +26,11 @@ generated:
 title: Undergrupper
 title_source: 9f81e728f70cae3e
 title_generated: 27acd230d3a121e4
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -58,7 +58,7 @@ For at oprette en undergruppe skal du åbne hovedgruppens side, vælge **Ny unde
 
 ![Formular til oprettelse af en ny undergruppe for Packaging Working Group](subgroups_new.png)
 
-Når undergruppen er klar, kan du [invitere personer](/en/user_manual/groups/inviting_people) til at deltage. Du kan ændre undergruppens [gruppeindstillinger](/en/user_manual/groups/settings) under **Indstillinger** på undergruppens side.
+Når undergruppen er klar, kan du [invitere personer](/en/user_manual/groups/inviting_people) til at deltage. Du kan ændre undergruppens [profil](/en/user_manual/groups/settings/profile), [privatindstillinger](/en/user_manual/groups/settings/privacy) og [roller og rettigheder](/en/user_manual/groups/settings/permissions) under **Indstillinger** på undergruppens side.
 
 ![Handlingen Rediger gruppe indstillinger i Packaging Working Group](subgroups_edit_group_settings.png)
 

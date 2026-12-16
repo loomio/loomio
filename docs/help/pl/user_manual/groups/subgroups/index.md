@@ -1,7 +1,7 @@
 ---
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   how-people-join: 4ea34789d1a261fd
@@ -13,7 +13,7 @@ sections:
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 653fa7ce6e990428
-  add-a-subgroup: e4a4a099d321a39a
+  add-a-subgroup: 8d8df4997e08f09a
   subgroup-settings: 40e0a2490f340657
   privacy: e54b0c7f18e001f6
   how-people-join: ad77906d63648051
@@ -26,11 +26,11 @@ generated:
 title: Podgrupy
 title_source: 9f81e728f70cae3e
 title_generated: 153b71b5a84f68f8
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -58,7 +58,7 @@ Aby utworzyć podgrupę, otwórz stronę grupy nadrzędnej, wybierz **Nowa podgr
 
 ![Formularz tworzenia podgrupy Packaging Working Group](subgroups_new.png)
 
-Gdy podgrupa będzie gotowa, [zaproś osoby](/en/user_manual/groups/inviting_people), aby do niej dołączyły. Możesz zmienić [ustawienia grupy](/en/user_manual/groups/settings) dla podgrupy, wybierając **Ustawienia** na jej stronie.
+Gdy podgrupa będzie gotowa, [zaproś osoby](/en/user_manual/groups/inviting_people), aby do niej dołączyły. Możesz zmienić [profil](/en/user_manual/groups/settings/profile), [prywatność](/en/user_manual/groups/settings/privacy) oraz [role i uprawnienia](/en/user_manual/groups/settings/permissions) podgrupy, wybierając **Ustawienia** na jej stronie.
 
 ![Opcja Edytuj ustawienia grupy w Packaging Working Group](subgroups_edit_group_settings.png)
 

@@ -827,6 +827,15 @@ fr:
     revoke_admin: Révoquer l'administrateur
     make_delegate: Faire déléguer
     revoke_delegate: Révoquer le délégué
+    role_heading: Rôle
+    roles:
+      member: Membre
+      moderator: Modérateur
+      admin: Admin
+    role_messages:
+      member: "%{name} est maintenant membre"
+      moderator: "%{name} est maintenant modérateur"
+      admin: "%{name} est maintenant admin"
   notifications:
     header: Notifications
     no_notifications: Aucune nouvelle notification
@@ -871,6 +880,7 @@ fr:
       user_reminded: "%{actor} vous rappelle de voter pour : %{title}"
       thread_locked: "%{actor} a verrouillé la discussion : %{title}"
       membership_request_declined: Votre demande d'adhésion à %{title} a été refusée
+      new_moderator: "%{actor} vous a nommé modérateur de %{title}"
     without_title:
       unknown_sender: Examinez les e-mails provenant d'un expéditeur non reconnu
       group_announced: "%{actor} vous a invité dans le group"
@@ -955,6 +965,7 @@ fr:
       user_reminded: "%{actor} vous rappelle de voter pour : %{title}"
       thread_locked: "%{actor} a verrouillé la discussion : %{title}"
       membership_request_declined: Votre demande d'adhésion à %{title} a été refusée
+      new_moderator: "%{actor} vous a nommé modérateur de %{title}"
   discussion_fork_actions:
     move: Déplacer
     moved: Déplacer des commentaires, cette action peut prendre un moment
@@ -1142,6 +1153,9 @@ fr:
     inviting_guests_to_discussion: Les invités ne font pas partie de votre groupe et n'ont accès qu'à cette discussion.
     topic_notification_history: Historique des notifications du fil de discussion
     notification_history: Historique des notifications
+    only_admins_or_moderators_can_announce: Seuls les administrateurs et les modérateurs peuvent notifier tout le groupe
+    only_admins_or_moderators_can_invite: Seuls les administrateurs et les modérateurs peuvent inviter des invités
+    only_admins_or_moderators_can_announce_or_invite: Seuls les administrateurs et les modérateurs peuvent notifier tout le groupe ou inviter des invités
   action_dock:
     add_to_timeline: Ajouter à la timeline
     remove_from_timeline: Retirer de la timeline
@@ -1582,6 +1596,14 @@ fr:
     members_can_create_tags_help: Autoriser les membres à créer de nouvelles étiquettes lors de l'étiquetage des sujets et des sondages.
     non_members_can_start_discussions: Les non-membres peuvent démarrer des discussions
     non_members_can_start_discussions_help: Autorise les non-membres à démarrer une discussion à partir de l'un des modèles de ce groupe
+    permissions_explanation_roles: |
+      Les groupes ont trois rôles : administrateur de groupe, modérateur et membre.
+      Les administrateurs de groupe gèrent les paramètres et les rôles du groupe. Les modérateurs peuvent lancer des fils et des sondages, et modérer tout fil ou commentaire du groupe. Utilisez les paramètres ci-dessous pour définir ce que les membres peuvent faire.
+    who_can_add_members: Qui peut inviter des membres et approuver les demandes
+    who_can_add_members_help: Choisissez quels rôles peuvent inviter des personnes à rejoindre ce groupe et examiner les demandes d'adhésion. Les modérateurs disposant de cette autorisation peuvent aussi retirer des membres ordinaires.
+    role_option_members: Tous les membres
+    role_option_moderators: Modérateurs et administrateurs de groupe
+    role_option_admins: Administrateurs de groupe uniquement
   group_export_modal:
     title: Exporter les données de votre groupe
     body: |
@@ -2321,6 +2343,8 @@ fr:
     delegates: Délégués
     edit_vote_weights: Modifier les pondérations des votes
     vote_weights_are_defaults: Ces pondérations de vote par défaut s'appliquent aux nouveaux votes. Les modifications apportées ici n'affectent pas les pondérations de vote déjà attribuées.
+    moderators: Modérateurs
+    moderator: Modérateur
   polls_panel:
     new_poll: Nouveau sondage
     any_type: Tous types
@@ -3435,23 +3459,16 @@ fr:
     invite_people_via_email: inviter des personnes par e-mail
   dashboard_welcome:
     title: Bienvenue sur Loomio
-    subtitle: Démarrez un essai gratuit pour votre groupe ou explorez d'abord un groupe
-      d'exemple personnel.
+    subtitle: Démarrez un essai gratuit pour votre groupe ou explorez d'abord un groupe d'exemple personnel.
     trial_title: Démarrer un essai gratuit
-    trial_body: Créez un espace pour votre groupe, invitez vos membres et prenez votre
-      première vraie décision.
+    trial_body: Créez un espace pour votre groupe, invitez vos membres et prenez votre première vraie décision.
     trial_cta: Démarrer un essai gratuit
     demo_title: Explorer un groupe d'exemple personnel
-    demo_body: Testez les votes, les sondages et les paramètres d'administration dans
-      votre propre copie privée.
+    demo_body: Testez les votes, les sondages et les paramètres d'administration dans votre propre copie privée.
   demo_vote_modal:
     title: Et voilà — voter est vraiment aussi simple que ça.
-    signed_out_body: Vous explorez un groupe d'exemple, ce vote n'a donc pas été enregistré.
-      Créez un compte gratuit pour démarrer un essai avec votre groupe ou tout essayer
-      dans une copie privée de {groupName}.
-    signed_in_body: Envie d'essayer pour de vrai ? Ouvrez votre propre copie privée
-      de {groupName} pour voter, lancer des sondages et tester les outils d'administration
-      du groupe.
+    signed_out_body: Vous explorez un groupe d'exemple, ce vote n'a donc pas été enregistré. Créez un compte gratuit pour démarrer un essai avec votre groupe ou tout essayer dans une copie privée de {groupName}.
+    signed_in_body: Envie d'essayer pour de vrai ? Ouvrez votre propre copie privée de {groupName} pour voter, lancer des sondages et tester les outils d'administration du groupe.
     open_private_copy: Ouvrir ma copie privée
     start_trial: Démarrer un essai gratuit
   dashboard_cards:

@@ -820,6 +820,15 @@ zh_TW:
     revoke_admin: 撤銷管理員
     make_delegate: 任命代表
     revoke_delegate: 撤銷委託
+    role_heading: 角色
+    roles:
+      member: 成員
+      moderator: 版主
+      admin: 管理員
+    role_messages:
+      member: "%{name} 現為成員"
+      moderator: "%{name} 現為版主"
+      admin: "%{name} 現為管理員"
   notifications:
     header: 通知
     no_notifications: 您沒有任何通知
@@ -864,6 +873,7 @@ zh_TW:
       user_reminded: 演員 %{actor} 提醒您投票：%{title}
       thread_locked: "%{actor} 鎖定了主題：%{title}"
       membership_request_declined: 您加入 %{title} 的請求已被拒絕
+      new_moderator: "%{actor} 讓您成為了 %{title} 的版主"
     without_title:
       unknown_sender: 請檢查來自無法識別的寄件者的電子郵件
       group_announced: "%{actor} 邀請您加入群組"
@@ -948,6 +958,7 @@ zh_TW:
       user_reminded: 演員 %{actor} 提醒您投票：%{title}
       thread_locked: "%{actor} 鎖定了主題：%{title}"
       membership_request_declined: 您加入 %{title} 的請求已被拒絕
+      new_moderator: "%{actor} 讓您成為了 %{title} 的版主"
   discussion_fork_actions:
     move: 移動
     moved: 正在移動留言，這可能需要一點時間
@@ -1135,6 +1146,9 @@ zh_TW:
     inviting_guests_to_discussion: 訪客不屬於您的群組，他們只能訪問此討論。
     topic_notification_history: 對話串通知歷史記錄
     notification_history: 通知歷史記錄
+    only_admins_or_moderators_can_announce: 只有管理員和版主能通知整個群組
+    only_admins_or_moderators_can_invite: 只有管理員和版主能邀請訪客
+    only_admins_or_moderators_can_announce_or_invite: 只有管理員和版主能通知整個群組或邀請訪客
   action_dock:
     add_to_timeline: 新增至時間軸
     remove_from_timeline: 從時間軸移除
@@ -1564,6 +1578,14 @@ zh_TW:
     members_can_create_tags_help: 允許成員在標記貼文和投票時建立新標籤。
     non_members_can_start_discussions: 非成員也可以發起討論
     non_members_can_start_discussions_help: 允許非成員使用本群組提供的範本發起討論。
+    permissions_explanation_roles: |
+      群組有三種角色：群組管理員、版主與成員。
+      群組管理員負責管理群組設定與角色。版主可以發起對話串與投票，並管理群組中的任何對話串或評論。使用下方設定來控制成員可以執行的操作。
+    who_can_add_members: 誰能邀請成員並核准加入請求
+    who_can_add_members_help: 選擇哪些角色可以邀請他人加入此群組並審核加入請求。擁有此權限的版主也可以移除一般成員。
+    role_option_members: 所有成員
+    role_option_moderators: 版主與群組管理員
+    role_option_admins: 僅群組管理員
   group_export_modal:
     title: 匯出群組資料
     body: |
@@ -2305,6 +2327,8 @@ zh_TW:
     accepted: 成員
     edit_vote_weights: 修改投票權重
     vote_weights_are_defaults: 這些預設投票權重適用於新投票。此處所做的更改不會影響已發布的投票權重。
+    moderators: 版主
+    moderator: 版主
   polls_panel:
     new_poll: 新投票
     any_type: 所有類型

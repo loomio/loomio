@@ -817,6 +817,15 @@ sv:
     revoke_admin: Återkalla admin
     make_delegate: Gör ombud
     revoke_delegate: Återkalla delegat
+    role_heading: Roll
+    roles:
+      member: Medlem
+      moderator: Moderator
+      admin: Admin
+    role_messages:
+      member: "%{name} är nu medlem"
+      moderator: "%{name} är nu moderator"
+      admin: "%{name} är nu admin"
   notifications:
     header: Notifieringar
     no_notifications: Du har inga aviseringar
@@ -861,6 +870,7 @@ sv:
       user_reminded: "%{actor} påminner dig om att rösta på: %{title}"
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din begäran om att gå med i %{title} avslogs
+      new_moderator: "%{actor} gjorde dig till moderator för %{title}"
     without_title:
       unknown_sender: Granska e-post från okänd avsändare
       group_announced: "%{actor} bjöd in dig till en grupp"
@@ -945,6 +955,7 @@ sv:
       user_reminded: "%{actor} påminner dig om att rösta på: %{title}"
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din begäran om att gå med i %{title} avslogs
+      new_moderator: "%{actor} gjorde dig till moderator för %{title}"
   discussion_fork_actions:
     move: Flytta
     moved: Rörande kommentarer, det här kan ta en stund
@@ -1128,6 +1139,9 @@ sv:
     inviting_guests_to_discussion: Gäster tillhör inte din grupp och har endast tillgång till den här diskussionen.
     topic_notification_history: Historik för trådmeddelanden
     notification_history: Aviseringshistorik
+    only_admins_or_moderators_can_announce: Endast admins och moderatorer kan meddela hela gruppen
+    only_admins_or_moderators_can_invite: Endast admins och moderatorer kan bjuda in gäster
+    only_admins_or_moderators_can_announce_or_invite: Endast admins och moderatorer kan meddela hela gruppen eller bjuda in gäster
   action_dock:
     add_to_timeline: Lägg till i tidslinjen
     remove_from_timeline: Ta bort från tidslinjen
@@ -1563,6 +1577,14 @@ sv:
     members_can_create_tags_help: Tillåt medlemmar att skapa nya taggar när de taggar trådar och omröstningar
     non_members_can_start_discussions: Icke-medlemmar kan starta diskussioner
     non_members_can_start_discussions_help: Tillåt icke-medlemmar att starta en diskussion från en av den här gruppens mallar
+    permissions_explanation_roles: |
+      Grupper har tre roller: gruppadmin, moderator och medlem.
+      Gruppadmins hanterar gruppinställningar och roller. Moderatorer kan starta trådar och omröstningar och moderera alla trådar och kommentarer i gruppen. Använd inställningarna nedan för att styra vad medlemmar kan göra.
+    who_can_add_members: Vem kan bjuda in medlemmar och godkänna förfrågningar
+    who_can_add_members_help: Välj vilka roller som kan bjuda in personer till gruppen och granska medlemsförfrågningar. Moderatorer med denna behörighet kan även ta bort vanliga medlemmar.
+    role_option_members: Alla medlemmar
+    role_option_moderators: Moderatorer och gruppadmins
+    role_option_admins: Endast gruppadmins
   group_export_modal:
     title: Exportera gruppdata
     body: <p>Du kan ladda ner en kopia av din grupps data när som helst. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Få reda på mer.</a></p><p> Det tar några minuter att slutföra, beroende på storleken på din grupp. När den är klar får du ett e-postmeddelande med en länk för att ladda ner filen.</p>
@@ -2287,6 +2309,8 @@ sv:
     delegates: Delegater
     edit_vote_weights: Redigera röstvikter
     vote_weights_are_defaults: Dessa standardröstvikter gäller för nya röster. Ändringar här påverkar inte röstvikter som redan utfärdats.
+    moderators: Moderatorer
+    moderator: Moderator
   polls_panel:
     new_poll: Ny omröstning
     any_type: Alla typer
@@ -3398,22 +3422,16 @@ sv:
     invite_people_via_email: bjuda in personer via e-post
   dashboard_welcome:
     title: Välkommen till Loomio
-    subtitle: Starta en gratis provperiod för din grupp eller utforska en personlig
-      exempelgrupp först.
+    subtitle: Starta en gratis provperiod för din grupp eller utforska en personlig exempelgrupp först.
     trial_title: Starta en gratis provperiod
-    trial_body: Skapa en plats för din grupp, bjud in medlemmar och fatta ert första
-      riktiga beslut.
+    trial_body: Skapa en plats för din grupp, bjud in medlemmar och fatta ert första riktiga beslut.
     trial_cta: Starta en gratis provperiod
     demo_title: Utforska en personlig exempelgrupp
-    demo_body: Prova att rösta, starta omröstningar och testa gruppadministratörsinställningar
-      i din egen privata kopia.
+    demo_body: Prova att rösta, starta omröstningar och testa gruppadministratörsinställningar i din egen privata kopia.
   demo_vote_modal:
     title: Så enkelt är det faktiskt att rösta.
-    signed_out_body: Du utforskar en exempelgrupp, så den här rösten sparades inte.
-      Skapa ett gratiskonto för att starta en provperiod med din grupp eller prova allt
-      själv i en privat kopia av {groupName}.
-    signed_in_body: Vill du prova på riktigt? Öppna din egen privata kopia av {groupName}
-      där du kan rösta, starta omröstningar och testa gruppadministratörsverktyg.
+    signed_out_body: Du utforskar en exempelgrupp, så den här rösten sparades inte. Skapa ett gratiskonto för att starta en provperiod med din grupp eller prova allt själv i en privat kopia av {groupName}.
+    signed_in_body: Vill du prova på riktigt? Öppna din egen privata kopia av {groupName} där du kan rösta, starta omröstningar och testa gruppadministratörsverktyg.
     open_private_copy: Öppna min privata kopia
     start_trial: Starta en gratis provperiod
   dashboard_cards:

@@ -817,6 +817,15 @@ ro:
     revoke_admin: Revocați admin
     make_delegate: Faceți delegat
     revoke_delegate: Revocați delegatul
+    role_heading: Rol
+    roles:
+      member: Membru
+      moderator: Moderator
+      admin: Admin
+    role_messages:
+      member: "%{name} este acum membru"
+      moderator: "%{name} este acum moderator"
+      admin: "%{name} este acum admin"
   notifications:
     header: Notificari
     no_notifications: Nu ai nici o notificare
@@ -861,6 +870,7 @@ ro:
       user_reminded: "%{actor} vă reamintește să votați pentru: %{title}"
       thread_locked: "%{actor} a blocat firul de discuție: %{title}"
       membership_request_declined: Cererea ta de a te alătura la %{title} a fost respinsă
+      new_moderator: "%{actor} te-a făcut moderator în %{title}"
     without_title:
       unknown_sender: Vă rugăm să examinați e-mailul de la expeditor nerecunoscut
       group_announced: "%{actor} te-a invitat într-un grup"
@@ -945,6 +955,7 @@ ro:
       user_reminded: "%{actor} vă reamintește să votați pentru: %{title}"
       thread_locked: "%{actor} a blocat firul de discuție: %{title}"
       membership_request_declined: Cererea ta de a te alătura la %{title} a fost respinsă
+      new_moderator: "%{actor} te-a făcut moderator în %{title}"
   discussion_fork_actions:
     move: Mișcare
     moved: Comentarii în mișcare, acest lucru ar putea dura un moment
@@ -1128,6 +1139,9 @@ ro:
     inviting_guests_to_discussion: Invitații nu aparțin grupului dvs. și au acces doar la această discuție.
     topic_notification_history: Istoricul notificărilor firului de discuție
     notification_history: Istoricul notificărilor
+    only_admins_or_moderators_can_announce: Doar adminii și moderatorii pot notifica întregul grup
+    only_admins_or_moderators_can_invite: Doar adminii și moderatorii pot adăuga invitați
+    only_admins_or_moderators_can_announce_or_invite: Doar adminii și moderatorii pot notifica întregul grup sau adăuga invitați
   action_dock:
     add_to_timeline: Adaugă în cronologie
     remove_from_timeline: Elimină din cronologie
@@ -1555,6 +1569,14 @@ ro:
     members_can_create_tags_help: Permite membrilor să creeze etichete noi atunci când etichetează firele de discuție și sondajele
     non_members_can_start_discussions: Persoanele care nu sunt membri pot începe discuții
     non_members_can_start_discussions_help: Permiteți membrilor care nu sunt membri să înceapă o discuție dintr-unul dintre șabloanele acestui grup
+    permissions_explanation_roles: |
+      Grupurile au trei roluri: admin de grup, moderator și membru.
+      Adminii de grup gestionează setările și rolurile grupului. Moderatorii pot porni fire și sondaje și pot modera orice fir sau comentariu din grup. Folosește setările de mai jos pentru a controla ce pot face membrii.
+    who_can_add_members: Cine poate invita membri și aproba cereri
+    who_can_add_members_help: Alege ce roluri pot invita persoane în acest grup și pot analiza cererile de aderare. Moderatorii cu această permisiune pot elimina și membri obișnuiți.
+    role_option_members: Toți membrii
+    role_option_moderators: Moderatori și admini de grup
+    role_option_admins: Doar admini de grup
   group_export_modal:
     title: Exportați datele grupului
     body: <p>Puteți descărca oricând o copie a datelor grupului dvs. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Află mai multe.</a></p><p> Este nevoie de câteva minute pentru a finaliza, în funcție de dimensiunea grupului dvs. Când este gata, veți primi un e-mail cu un link pentru a descărca fișierul.</p>
@@ -2279,6 +2301,8 @@ ro:
     delegates: Delegații
     edit_vote_weights: Editați ponderile voturilor
     vote_weights_are_defaults: Aceste ponderi implicite ale voturilor se aplică voturilor noi. Modificările de aici nu afectează ponderile voturilor deja emise.
+    moderators: Moderatori
+    moderator: Moderator
   polls_panel:
     new_poll: Sondaj nou
     any_type: Toate tipurile
@@ -3390,22 +3414,16 @@ ro:
     invite_people_via_email: invita persoane prin e-mail
   dashboard_welcome:
     title: Bun venit în Loomio
-    subtitle: Începe o perioadă de probă gratuită pentru grupul tău sau explorează mai
-      întâi un grup exemplu personal.
+    subtitle: Începe o perioadă de probă gratuită pentru grupul tău sau explorează mai întâi un grup exemplu personal.
     trial_title: Începe o probă gratuită
-    trial_body: Creează un spațiu pentru grupul tău, invită membrii și luați prima decizie
-      reală.
+    trial_body: Creează un spațiu pentru grupul tău, invită membrii și luați prima decizie reală.
     trial_cta: Începe o probă gratuită
     demo_title: Explorează un grup exemplu personal
-    demo_body: Încearcă votarea, crearea de sondaje și setările de administrator al
-      grupului în propria ta copie privată.
+    demo_body: Încearcă votarea, crearea de sondaje și setările de administrator al grupului în propria ta copie privată.
   demo_vote_modal:
     title: Asta e tot — votarea chiar este atât de simplă.
-    signed_out_body: Explorezi un grup exemplu, deci acest vot nu a fost salvat. Creează
-      un cont gratuit pentru a începe o probă cu grupul tău sau pentru a încerca totul
-      într-o copie privată a {groupName}.
-    signed_in_body: Vrei să încerci pe bune? Deschide propria ta copie privată a {groupName},
-      unde poți vota, porni sondaje și testa instrumentele de administrator al grupului.
+    signed_out_body: Explorezi un grup exemplu, deci acest vot nu a fost salvat. Creează un cont gratuit pentru a începe o probă cu grupul tău sau pentru a încerca totul într-o copie privată a {groupName}.
+    signed_in_body: Vrei să încerci pe bune? Deschide propria ta copie privată a {groupName}, unde poți vota, porni sondaje și testa instrumentele de administrator al grupului.
     open_private_copy: Deschide copia mea privată
     start_trial: Începe o probă gratuită
   dashboard_cards:

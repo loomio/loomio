@@ -1,37 +1,41 @@
 ---
 title: Gestão de membros
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
-  introduction: bc7d2de9abc2ea86
-  administering-your-group: 7ae1b105c20977fc
-  managing-subgroups: 2e4bdee3283e8ef8
-  removing-members: d70807bdd968d594
+  introduction: 560d611ab45e50e2
+  administering-your-group: e0c9239263131492
+  managing-subgroups: 966bb5bd7e4ca6fb
+  removing-members: 427303277a0ecb7f
   leaving-group: 69332aeda981c679
   set-title: eb9a52e3d6c21d43
   member-email-addresses: 0e800419a7bdacc6
 generated:
-  introduction: 40569bd8c705e801
-  administering-your-group: 1dd3c7b80e9f9a0d
-  managing-subgroups: 115711aea17202e9
-  removing-members: dcd913321cdfe87b
+  introduction: ace5fda76252ad17
+  administering-your-group: 3c7f95e9c1714e8d
+  managing-subgroups: 8d3e2bcf3676e9f1
+  removing-members: dc65677f3cfc2cd7
   leaving-group: c4bd989a7b26a293
   set-title: 5a665487a9e8f7d8
   member-email-addresses: 9428295fb6e1655d
 title_source: 23ac3a7fe9ee72a2
 title_generated: 01e14267068e4466
-needs_review:
-  managing-subgroups: check the interface label "**Secreto**" for "**Secret**"
 ---
 
 <!-- translation-section: introduction -->
 
 # Gestão de membros
 
-Os admins do grupo gerenciam os membros na aba **Membros** da página do grupo. Abra o menu de ações ao lado de um membro para definir seu cargo, torná-lo admin do grupo, torná-lo delegado ou removê-lo do grupo.
+A aba **Membros** na página do grupo é onde você visualiza o diretório de membros, filtra e busca pessoas e gerencia as configurações de participação:
+
+- **[Funções e permissões](/en/user_manual/groups/settings/permissions):** Atribua **Admin**, **Moderador** ou **Membro** no menu de ações de uma pessoa e compare o que cada função pode fazer.
+- **[Convidar pessoas](/en/user_manual/groups/inviting_people):** Convide novos membros por email ou link compartilhável, reenvie convites pendentes e analise pedidos de entrada.
+- **[Eleitores delegados](/en/user_manual/groups/delegated_voters):** Marque membros como delegados para que possam ser convidados como público votante.
+- **[Votação ponderada](/en/user_manual/polls/weighted_voting):** Use **Editar pesos de voto** para definir os pesos de voto padrão dos membros.
+- **Cargos, emails e remoção:** Defina cargos de membros, busque por endereço de email ou remova pessoas do grupo usando as ações abaixo.
 
 ![Menu de ações de um membro na página de membros da Oatmilk Cooperative](member_management.png)
 
@@ -39,13 +43,13 @@ Os admins do grupo gerenciam os membros na aba **Membros** da página do grupo. 
 
 ## Administração do seu grupo
 
-Um grupo do Loomio tem duas funções: **membro** e **admin do grupo**.
+Um grupo do Loomio tem três funções: **admin do grupo**, **moderador** e **membro**. Consulte [Funções e permissões](/en/user_manual/groups/settings/permissions) para uma comparação completa do que cada função pode fazer.
 
-Os admins do grupo podem adicionar e remover membros, gerenciar as permissões dos membros, alterar as configurações de privacidade do grupo, gerenciar assinaturas, ver os endereços de email dos membros e exportar os dados do grupo.
+Os admins do grupo podem adicionar e remover membros, gerenciar as permissões dos membros, alterar as configurações de privacidade do grupo, gerenciar assinaturas, ver os endereços de email dos membros e exportar os dados do grupo. Os moderadores podem iniciar conversas e enquetes e moderar qualquer conversa ou comentário no grupo sem ter acesso à administração do grupo.
 
-A pessoa que cria um grupo se torna admin do grupo por padrão. Recomendamos ter pelo menos dois admins do grupo para que sempre haja alguém que possa gerenciar o grupo. Um grupo pode ter quantos admins você precisar.
+A pessoa que cria um grupo se torna admin do grupo por padrão. Recomendamos ter pelo menos dois admins do grupo para que sempre haja alguém que possa gerenciar o grupo. Um grupo pode ter quantos admins do grupo e moderadores você precisar.
 
-Para promover um membro, abra o menu de ações ao lado do nome dele na aba **Membros** e selecione **Tornar Admin**.
+Para alterar a função de alguém, abra o menu de ações ao lado do nome da pessoa na aba **Membros** e escolha **Membro**, **Moderador** ou **Admin**.
 
 ![Ação Tornar Admin no menu de um membro](member_make_admin.png)
 
@@ -59,14 +63,16 @@ Selecione **Entrar no grupo** na página do subgrupo.
 
 ![Botão Entrar no grupo em um subgrupo fechado da Oatmilk Cooperative](member_join_subgroup.png)
 
-Depois que você se tornar membro do subgrupo, abra o menu de ações ao lado do seu nome na aba **Membros** e selecione **Tornar Admin**.
+Depois que você se tornar membro do subgrupo, abra o menu de ações ao lado do seu nome na aba **Membros** e selecione **Admin**.
 
 >[!Note]
->Isso não se aplica a [subgrupos **Secretos**](/en/user_manual/groups/subgroups#permissions).
+>Isso não se aplica a [subgrupos definidos como **Secreto**](/en/user_manual/groups/subgroups#permissions).
 
 <!-- translation-section: removing-members -->
 
 ## Remoção de membros
+
+Os admins do grupo podem remover qualquer pessoa do grupo. Moderadores com permissão para convidar membros e aprovar pedidos de entrada também podem remover membros comuns e cancelar convites pendentes, mas apenas admins do grupo podem remover admins do grupo ou moderadores.
 
 Para remover alguém, abra o menu de ações ao lado do nome da pessoa e selecione **Eliminar do grupo**.
 

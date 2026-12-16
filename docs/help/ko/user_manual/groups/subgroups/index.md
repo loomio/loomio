@@ -1,7 +1,7 @@
 ---
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   how-people-join: 4ea34789d1a261fd
@@ -13,7 +13,7 @@ sections:
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: f3ac9d07359d6e59
-  add-a-subgroup: b4498c695a93716d
+  add-a-subgroup: e799ebe456f6c0ab
   subgroup-settings: e930404d0f6aa343
   privacy: 9153ee64e114947b
   how-people-join: 8a5339a63ef8e86a
@@ -26,11 +26,11 @@ generated:
 title: 하위 그룹
 title_source: 9f81e728f70cae3e
 title_generated: 34581ed54e06ef7d
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -58,7 +58,7 @@ translated:
 
 ![Packaging Working Group의 새 하위 그룹 양식](subgroups_new.png)
 
-하위 그룹이 준비되면 가입할 [사람들을 초대하세요](/en/user_manual/groups/inviting_people). 하위 그룹 페이지의 **설정**에서 하위 그룹의 [그룹 설정](/en/user_manual/groups/settings)을 변경할 수 있습니다.
+하위 그룹이 준비되면 가입할 [사람들을 초대하세요](/en/user_manual/groups/inviting_people). 하위 그룹 페이지의 **설정**에서 하위 그룹의 [프로필](/en/user_manual/groups/settings/profile), [공개 범위](/en/user_manual/groups/settings/privacy), [역할 및 권한](/en/user_manual/groups/settings/permissions)을 변경할 수 있습니다.
 
 ![Packaging Working Group의 그룹 설정 수정 메뉴](subgroups_edit_group_settings.png)
 

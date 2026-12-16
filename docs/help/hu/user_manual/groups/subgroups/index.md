@@ -1,13 +1,13 @@
 ---
 title: Alcsoportok
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   permissions: b6dfa2fbf71913f7
@@ -19,7 +19,7 @@ sections:
   how-people-join: 4ea34789d1a261fd
 generated:
   introduction: 4bb8687343ab3cc4
-  add-a-subgroup: bf5d55e15ff8a305
+  add-a-subgroup: be04db95f67489d8
   subgroup-settings: 16d3adb394b9f23e
   privacy: a1fc74869109bc25
   permissions: 76698e8be0416225
@@ -58,7 +58,7 @@ Alcsoport létrehozásához nyisd meg a szülőcsoportod oldalát, válaszd ki a
 
 ![Új alcsoport létrehozására szolgáló űrlap a csomagolási munkacsoporthoz](subgroups_new.png)
 
-Ha elkészült az alcsoport, [hívj meg embereket](/en/user_manual/groups/inviting_people), hogy csatlakozzanak hozzá. Az alcsoport [csoportbeállításait](/en/user_manual/groups/settings) az alcsoport oldalán található **Beállítások** menüpontban módosíthatod.
+Ha elkészült az alcsoport, [hívj meg embereket](/en/user_manual/groups/inviting_people), hogy csatlakozzanak hozzá. Az alcsoport [profilját](/en/user_manual/groups/settings/profile), [adatvédelmi beállításait](/en/user_manual/groups/settings/privacy), valamint [szerepköreit és engedélyeit](/en/user_manual/groups/settings/permissions) az alcsoport oldalán található **Beállítások** menüpontban módosíthatod.
 
 ![Csoportbeállítások szerkesztése művelet a csomagolási munkacsoportban](subgroups_edit_group_settings.png)
 

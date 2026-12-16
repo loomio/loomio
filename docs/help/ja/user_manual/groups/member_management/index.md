@@ -1,23 +1,23 @@
 ---
 title: メンバー管理
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
-  introduction: bc7d2de9abc2ea86
-  administering-your-group: 7ae1b105c20977fc
-  managing-subgroups: 2e4bdee3283e8ef8
-  removing-members: d70807bdd968d594
+  introduction: 560d611ab45e50e2
+  administering-your-group: e0c9239263131492
+  managing-subgroups: 966bb5bd7e4ca6fb
+  removing-members: 427303277a0ecb7f
   leaving-group: 69332aeda981c679
   set-title: eb9a52e3d6c21d43
   member-email-addresses: 0e800419a7bdacc6
 generated:
-  introduction: 35af21ae6ea9f3e6
-  administering-your-group: 5dfb71e077150269
-  managing-subgroups: 83e6ad6e2dfdba9a
-  removing-members: 2be6214bae88cbc0
+  introduction: 374d50e78b463eea
+  administering-your-group: d142893efee0454c
+  managing-subgroups: d02d5e15da09f4db
+  removing-members: f2989f5ef24fdc96
   leaving-group: 2aa02cba000b9656
   set-title: 4b11777c024c4aa2
   member-email-addresses: 273daa8c6d54a2e2
@@ -29,7 +29,13 @@ title_generated: 99e203b79a12e3b3
 
 # メンバー管理
 
-グループの管理者は、グループページの**メンバー**タブからメンバーを管理します。メンバーの横にある操作メニューを開くと、タイトルの設定、グループの管理者や代理人への変更、グループからの削除ができます。
+グループページの**メンバー**タブでは、メンバー一覧の表示、メンバーの絞り込みや検索、メンバーシップ設定の管理ができます。
+
+- **[役割と権限](/en/user_manual/groups/settings/permissions):** メンバーの操作メニューから**管理者**、**モデレーター**、または**メンバー**を割り当て、各役割でできることを比較できます。
+- **[メンバーの招待](/en/user_manual/groups/inviting_people):** メールまたは共有リンクで新しいメンバーを招待し、保留中の招待を再送信したり、参加リクエストを確認したりできます。
+- **[代理投票者](/en/user_manual/groups/delegated_voters):** メンバーを代理人に指定すると、投票の対象者として招待できるようになります。
+- **[加重投票](/en/user_manual/polls/weighted_voting):** **投票の重みを編集する**を使用して、メンバーのデフォルトの票の重みを設定します。
+- **タイトル、メールアドレス、削除:** 以下の操作を使用して、メンバーのタイトルを設定したり、メールアドレスで検索したり、グループからメンバーを削除したりできます。
 
 ![Oatmilk Cooperativeのメンバーページにあるメンバー操作メニュー](member_management.png)
 
@@ -37,13 +43,13 @@ title_generated: 99e203b79a12e3b3
 
 ## グループの管理
 
-Loomioのグループには、**メンバー**と**グループの管理者**の2つの役割があります。
+Loomioのグループには、**グループ管理者**、**モデレーター**、**メンバー**の3つの役割があります。各役割でできることの詳しい比較については、[役割と権限](/en/user_manual/groups/settings/permissions)をご覧ください。
 
-グループの管理者は、メンバーの追加と削除、メンバーの権限管理、グループのプライバシー設定の変更、サブスクリプションの管理、メンバーのメールアドレスの確認、グループのデータのエクスポートができます。
+グループ管理者は、メンバーの追加と削除、メンバーの権限管理、グループのプライバシー設定の変更、サブスクリプションの管理、メンバーのメールアドレスの確認、グループのデータのエクスポートができます。モデレーターは、グループの管理権限を持たずに、スレッドやアンケートを開始したり、グループ内のすべてのスレッドやコメントをモデレーションしたりできます。
 
-グループを作成した人は、初期設定でグループの管理者になります。常に誰かがグループを管理できるように、グループの管理者を少なくとも2人にすることをお勧めします。グループの管理者の人数に制限はありません。
+グループを作成した人は、初期設定でグループ管理者になります。常に誰かがグループを管理できるように、グループ管理者を少なくとも2人にすることをお勧めします。グループ管理者とモデレーターの人数に制限はありません。
 
-メンバーをグループの管理者にするには、**メンバー**タブで名前の横にある操作メニューを開き、**管理者を作ります**を選択します。
+メンバーの役割を変更するには、**メンバー**タブで名前の横にある操作メニューを開き、**メンバー**、**モデレーター**、または**管理者**を選択します。
 
 ![メンバーのメニューにある管理者への変更操作](member_make_admin.png)
 
@@ -57,7 +63,7 @@ Loomioのグループには、**メンバー**と**グループの管理者**の
 
 ![非公開のOatmilk Cooperativeサブグループにあるグループ参加ボタン](member_join_subgroup.png)
 
-サブグループのメンバーになったら、そのサブグループの**メンバー**タブで自分の名前の横にある操作メニューを開き、**管理者を作ります**を選択します。
+サブグループのメンバーになったら、そのサブグループの**メンバー**タブで自分の名前の横にある操作メニューを開き、**管理者**を選択します。
 
 >[!Note]
 >これは、[**秘密**のサブグループ](/en/user_manual/groups/subgroups#permissions)には適用されません。
@@ -65,6 +71,8 @@ Loomioのグループには、**メンバー**と**グループの管理者**の
 <!-- translation-section: removing-members -->
 
 ## メンバーの削除
+
+グループ管理者は、誰でもグループから削除できます。メンバーの招待と参加リクエストの承認権限を持つモデレーターも、一般メンバーを削除したり保留中の招待をキャンセルしたりできますが、グループ管理者やモデレーターを削除できるのはグループ管理者だけです。
 
 メンバーを削除するには、名前の横にある操作メニューを開き、**グループから削除**を選択します。
 

@@ -1,22 +1,24 @@
 ---
 sections:
   introduction: ec55705bb0966c86
-  name-and-handle: b932cfc15a8280f6
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
+  name: 102112d4d3ff7370
+  handle: 1c011667a0c1e27b
 generated:
   introduction: f636fd6e0648bc21
-  name-and-handle: 23713150c748b6e0
   description: 50d760898fc29d49
   cover-image-and-logo: a5db3a90b4deb0ee
-title: Profil
-title_source: d696a35bdd1883da
-title_generated: e267d343821f264e
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  name: 1cac6cd7e7a455d5
+  handle: ac87b3c416e8fa1f
+title: Gruppeprofil
+title_source: 4932e030e9b908fe
+title_generated: cb517f0328fa67b3
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -27,13 +29,19 @@ Fanen Profil styrer, hvordan din gruppe identificeres og præsenteres. Åbn **In
 
 ![Indstillinger for gruppeprofil](group_profile.png)
 
-<!-- translation-section: name-and-handle -->
+<!-- translation-section: name -->
 
-## Navn og adresse-id
+## Navn
 
-Vælg et kort gruppenavn, især hvis gruppen skal indeholde undergrupper. Loomio bruger adresse-id'et i gruppens webadresse og e-mailadresse, f.eks. `loomio.com/your-group-handle` og `your-group-handle@loomio.com`.
+Vælg et kortfattet gruppenavn, især hvis gruppen skal indeholde undergrupper. Du kan til enhver tid ændre gruppens navn uden at påvirke dens webadresse eller e-mailadresse.
 
-Når du ændrer adresse-id'et, omdirigeres links med det tidligere adresse-id til den nye adresse, og e-mails sendt til den tidligere gruppeadresse når fortsat frem til gruppen. Loomio gemmer op til tre tidligere adresse-id'er. Hvis du derefter ændrer adresse-id'et igen, udløber det ældste.
+<!-- translation-section: handle -->
+
+## Handle
+
+Loomio bruger gruppens handle i gruppens webadresse og [gruppe-e-mailadresse](/en/user_manual/groups/email), såsom `loomio.com/your-group-handle` og `your-group-handle@loomio.com`. Handles skal være unikke og URL-venlige (små bogstaver, tal og bindestreger), og undergruppers handles begynder med deres hovedgruppes handle.
+
+Når du ændrer gruppens handle, viderestiller links med det tidligere handle til den nye adresse, og e-mails sendt til den tidligere gruppeadresse når fortsat frem til gruppen. Loomio gemmer op til tre tidligere handles; hvis du ændrer det igen derefter, udløber det ældste.
 
 <!-- translation-section: description -->
 

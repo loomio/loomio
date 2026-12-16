@@ -17,14 +17,14 @@ generated:
   secret: d4d4016f1a800c06
   how-people-join: e3993eb88952514b
   group-directory: 5569e75bff113e35
-title: Personvern
-title_source: 54a57c3147c49f33
-title_generated: c0d76d99394f54a2
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+title: Gruppepersonvern
+title_source: 8b4497d54a7fcd97
+title_generated: 98c4abfffa3d2aec
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->

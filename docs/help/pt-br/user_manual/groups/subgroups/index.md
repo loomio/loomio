@@ -1,13 +1,13 @@
 ---
 title: Subgrupos
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   permissions: b6dfa2fbf71913f7
@@ -19,7 +19,7 @@ sections:
   how-people-join: 4ea34789d1a261fd
 generated:
   introduction: 3ae078e3e901a8b1
-  add-a-subgroup: dfcd16d5e472e21f
+  add-a-subgroup: d141a3212c68e2d1
   subgroup-settings: 8cd85ca7ab755581
   privacy: 7dfa0da7b40bc8a0
   permissions: b24d5289ce2031c1
@@ -58,7 +58,7 @@ Para criar um subgrupo, abra a página do seu grupo principal, selecione **Novo 
 
 ![Formulário de novo subgrupo para o Grupo de Trabalho de Embalagens](subgroups_new.png)
 
-Quando o subgrupo estiver pronto, [convide pessoas](/en/user_manual/groups/inviting_people) para entrar nele. Você pode alterar as [configurações do grupo](/en/user_manual/groups/settings) do subgrupo em **Configurações** na página do subgrupo.
+Quando o subgrupo estiver pronto, [convide pessoas](/en/user_manual/groups/inviting_people) para entrar nele. Você pode alterar o [perfil](/en/user_manual/groups/settings/profile), a [privacidade](/en/user_manual/groups/settings/privacy) e as [funções e permissões](/en/user_manual/groups/settings/permissions) do subgrupo em **Configurações** na página do subgrupo.
 
 ![Ação para editar as configurações do grupo no Grupo de Trabalho de Embalagens](subgroups_edit_group_settings.png)
 

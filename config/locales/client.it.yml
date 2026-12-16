@@ -827,6 +827,15 @@ it:
     revoke_admin: Revoca amministratore
     make_delegate: Rendi delegato
     revoke_delegate: Revoca delegato
+    role_heading: Ruolo
+    roles:
+      member: Membro
+      moderator: Moderatore
+      admin: Amministratore
+    role_messages:
+      member: "%{name} ora è un membro"
+      moderator: "%{name} ora è un moderatore"
+      admin: "%{name} ora è un amministratore"
   notifications:
     header: Notifiche
     no_notifications: Non hai notifiche
@@ -871,6 +880,7 @@ it:
       user_reminded: "%{actor} ti ricorda di votare su: %{title}"
       thread_locked: "%{actor} ha bloccato la discussione: %{title}"
       membership_request_declined: La tua richiesta di iscrizione a %{title} è stata rifiutata
+      new_moderator: "%{actor} ti ha nominato moderatore di %{title}"
     without_title:
       unknown_sender: Controlla l'e-mail proveniente da un mittente non riconosciuto
       group_announced: "%{actor} ti ha invitato a un gruppo"
@@ -955,6 +965,7 @@ it:
       user_reminded: "%{actor} ti ricorda di votare su: %{title}"
       thread_locked: "%{actor} ha bloccato la discussione: %{title}"
       membership_request_declined: La tua richiesta di iscrizione a %{title} è stata rifiutata
+      new_moderator: "%{actor} ti ha nominato moderatore di %{title}"
   discussion_fork_actions:
     move: Sposta
     moved: Commenti in movimento, questo potrebbe richiedere un momento
@@ -1142,6 +1153,9 @@ it:
     inviting_guests_to_discussion: Gli ospiti non appartengono al tuo gruppo e hanno accesso solo a questa discussione
     topic_notification_history: Cronologia delle notifiche dei thread
     notification_history: Cronologia delle notifiche
+    only_admins_or_moderators_can_announce: Solo amministratori e moderatori possono avvisare tutto il gruppo
+    only_admins_or_moderators_can_invite: Solo amministratori e moderatori possono invitare ospiti
+    only_admins_or_moderators_can_announce_or_invite: Solo amministratori e moderatori possono avvisare tutto il gruppo o invitare ospiti
   action_dock:
     add_to_timeline: Aggiungi alla sequenza temporale
     remove_from_timeline: Rimuovi dalla sequenza temporale
@@ -1581,6 +1595,14 @@ it:
     members_can_create_tags_help: Consenti ai membri di creare nuovi tag quando etichettano discussioni e sondaggi.
     non_members_can_start_discussions: Anche i non membri possono avviare discussioni
     non_members_can_start_discussions_help: Consenti ai non membri di avviare una discussione utilizzando uno dei modelli di questo gruppo.
+    permissions_explanation_roles: |
+      I gruppi hanno tre ruoli: amministratore del gruppo, moderatore e membro.
+      Gli amministratori del gruppo gestiscono le impostazioni e i ruoli del gruppo. I moderatori possono avviare conversazioni e sondaggi e moderare qualsiasi conversazione o commento nel gruppo. Usa le impostazioni qui sotto per decidere cosa possono fare i membri.
+    who_can_add_members: Chi può invitare membri e approvare le richieste
+    who_can_add_members_help: Scegli quali ruoli possono invitare persone in questo gruppo e gestire le richieste di partecipazione. I moderatori con questo permesso possono anche rimuovere i membri ordinari.
+    role_option_members: Tutti i membri
+    role_option_moderators: Moderatori e amministratori del gruppo
+    role_option_admins: Solo amministratori del gruppo
   group_export_modal:
     title: Esporta i dati del gruppo
     body: <p>Puoi scaricare una copia dei dati del tuo gruppo in qualsiasi momento. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Scopri di più.</a></p><p> Il completamento richiede alcuni minuti, a seconda delle dimensioni del gruppo. Quando sarà pronto riceverai un'e-mail con un link per scaricare il file.</p>
@@ -2307,6 +2329,8 @@ it:
     delegates: Delegati
     edit_vote_weights: Modifica i pesi di voto
     vote_weights_are_defaults: Questi pesi di voto predefiniti si applicano alle nuove votazioni. Le modifiche apportate qui non influiscono sui pesi di voto già assegnati.
+    moderators: Moderatori
+    moderator: Moderatore
   polls_panel:
     new_poll: Nuova votazione
     any_type: Tutti i tipi
@@ -3418,23 +3442,16 @@ it:
     invite_people_via_email: invitare persone via email
   dashboard_welcome:
     title: Benvenuto su Loomio
-    subtitle: Avvia una prova gratuita per il tuo gruppo oppure esplora prima un gruppo
-      di esempio personale.
+    subtitle: Avvia una prova gratuita per il tuo gruppo oppure esplora prima un gruppo di esempio personale.
     trial_title: Avvia una prova gratuita
-    trial_body: Crea uno spazio per il tuo gruppo, invita i membri e prendete la vostra
-      prima vera decisione.
+    trial_body: Crea uno spazio per il tuo gruppo, invita i membri e prendete la vostra prima vera decisione.
     trial_cta: Avvia una prova gratuita
     demo_title: Esplora un gruppo di esempio personale
-    demo_body: Prova a votare, avviare sondaggi e gestire le impostazioni di amministrazione
-      nella tua copia privata.
+    demo_body: Prova a votare, avviare sondaggi e gestire le impostazioni di amministrazione nella tua copia privata.
   demo_vote_modal:
     title: Tutto qui — votare è davvero così facile.
-    signed_out_body: Stai esplorando un gruppo di esempio, quindi questo voto non è
-      stato salvato. Crea un account gratuito per avviare una prova con il tuo gruppo
-      o provare tutto in una copia privata di {groupName}.
-    signed_in_body: Vuoi provarlo davvero? Apri la tua copia privata di {groupName},
-      dove puoi votare, avviare sondaggi e testare gli strumenti di amministrazione
-      del gruppo.
+    signed_out_body: Stai esplorando un gruppo di esempio, quindi questo voto non è stato salvato. Crea un account gratuito per avviare una prova con il tuo gruppo o provare tutto in una copia privata di {groupName}.
+    signed_in_body: Vuoi provarlo davvero? Apri la tua copia privata di {groupName}, dove puoi votare, avviare sondaggi e testare gli strumenti di amministrazione del gruppo.
     open_private_copy: Apri la mia copia privata
     start_trial: Avvia una prova gratuita
   dashboard_cards:

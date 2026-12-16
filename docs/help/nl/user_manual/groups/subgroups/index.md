@@ -1,13 +1,13 @@
 ---
 title: Subgroepen
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   permissions: b6dfa2fbf71913f7
@@ -19,7 +19,7 @@ sections:
   how-people-join: 4ea34789d1a261fd
 generated:
   introduction: a3b87b9571e51e1a
-  add-a-subgroup: 6390a1ca55b2e7d9
+  add-a-subgroup: 1f3aa09124f4a4d4
   subgroup-settings: ad0c7b923b9ddc01
   privacy: 30b0f59dc28ef42e
   permissions: 0ea18cffc3f75b8c
@@ -58,7 +58,7 @@ Open de pagina van jouw hoofdgroep om een subgroep te maken, selecteer **Nieuwe 
 
 ![Formulier voor een nieuwe subgroep voor de Packaging Working Group](subgroups_new.png)
 
-Als de subgroep klaar is, kun je [mensen uitnodigen](/en/user_manual/groups/inviting_people) om lid te worden. Je kunt de [groepsinstellingen](/en/user_manual/groups/settings) van de subgroep wijzigen via **Instellingen** op de pagina van de subgroep.
+Als de subgroep klaar is, kun je [mensen uitnodigen](/en/user_manual/groups/inviting_people) om lid te worden. Je kunt het [profiel](/en/user_manual/groups/settings/profile), de [privacy](/en/user_manual/groups/settings/privacy) en de [rollen en toestemmingen](/en/user_manual/groups/settings/permissions) van de subgroep wijzigen via **Instellingen** op de pagina van de subgroep.
 
 ![Actie om de groepsinstellingen van de Packaging Working Group te bewerken](subgroups_edit_group_settings.png)
 

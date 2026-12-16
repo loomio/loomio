@@ -1,10 +1,10 @@
 ---
-title: Adatvédelem
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+title: Csoport adatvédelme
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: cdfbf70ebf9b92ae
   open: 3913f73fccf45868
@@ -23,8 +23,8 @@ generated:
   how-people-join: 7ead3106ffc4e786
   group-directory: f49d5685cf2bb3eb
   visible-to-parent-group: c306b4bac9127b0f
-title_source: 54a57c3147c49f33
-title_generated: ea2f113c76e353a2
+title_source: 8b4497d54a7fcd97
+title_generated: d40af6560297b51f
 ---
 
 <!-- translation-section: introduction -->

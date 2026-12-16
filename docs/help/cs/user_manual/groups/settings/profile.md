@@ -1,22 +1,24 @@
 ---
 sections:
   introduction: ec55705bb0966c86
-  name-and-handle: b932cfc15a8280f6
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
+  name: 102112d4d3ff7370
+  handle: 1c011667a0c1e27b
 generated:
   introduction: 1756f4807d3259c9
-  name-and-handle: 42fd76a87527c155
   description: b507b2497ab46d81
   cover-image-and-logo: 90892e58cd7c58da
-title: Profil
-title_source: d696a35bdd1883da
-title_generated: e267d343821f264e
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  name: cfed39987d1f99e3
+  handle: 37ead66931549f13
+title: Profil skupiny
+title_source: 4932e030e9b908fe
+title_generated: 4d23e9c86d0adb99
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -27,13 +29,19 @@ Na kartě Profil nastavíš, jak se tvoje skupina označuje a představuje. Na s
 
 ![Nastavení profilu skupiny](group_profile.png)
 
-<!-- translation-section: name-and-handle -->
+<!-- translation-section: name -->
 
-## Název a identifikátor
+## Název
 
-Zvol stručný název skupiny, zejména pokud bude skupina obsahovat podskupiny. Loomio používá identifikátor ve webové adrese a e-mailové adrese skupiny, například `loomio.com/your-group-handle` a `your-group-handle@loomio.com`.
+Zvol stručný název skupiny, zvláště pokud bude skupina obsahovat podskupiny. Název skupiny můžeš kdykoli změnit, aniž by to ovlivnilo její webovou nebo e-mailovou adresu.
 
-Když identifikátor změníš, odkazy s předchozím identifikátorem se přesměrují na novou adresu a e-maily odeslané na předchozí adresu skupiny budou skupině nadále doručovány. Loomio uchovává až tři předchozí identifikátory; při další změně přestane nejstarší z nich fungovat.
+<!-- translation-section: handle -->
+
+## Identifikátor
+
+Loomio používá identifikátor ve webové adrese skupiny a v [e-mailové adrese skupiny](/en/user_manual/groups/email), například `loomio.com/your-group-handle` a `your-group-handle@loomio.com`. Identifikátory musí být jedinečné a vhodné pro URL (malá písmena, číslice a pomlčky) a identifikátory podskupin začínají identifikátorem jejich nadřazené skupiny.
+
+Když identifikátor změníš, odkazy používající předchozí identifikátor se přesměrují na novou adresu a e-maily odeslané na předchozí adresu skupiny do ní budou nadále doručovány. Loomio uchovává až tři předchozí identifikátory; při další změně identifikátoru nejstarší z nich vyprší.
 
 <!-- translation-section: description -->
 

@@ -1,37 +1,41 @@
 ---
 title: Gestión de integrantes
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
-  introduction: bc7d2de9abc2ea86
-  administering-your-group: 7ae1b105c20977fc
-  managing-subgroups: 2e4bdee3283e8ef8
-  removing-members: d70807bdd968d594
+  introduction: 560d611ab45e50e2
+  administering-your-group: e0c9239263131492
+  managing-subgroups: 966bb5bd7e4ca6fb
+  removing-members: 427303277a0ecb7f
   leaving-group: 69332aeda981c679
   set-title: eb9a52e3d6c21d43
   member-email-addresses: 0e800419a7bdacc6
 generated:
-  introduction: f8cdc33bb3a5705b
-  administering-your-group: c70addb5b31bbd2c
-  managing-subgroups: c8b6a79a182b33ea
-  removing-members: 5bab31d20bbb04bb
+  introduction: 5e2c0cf4ec2f7947
+  administering-your-group: 5363f06a80eaa003
+  managing-subgroups: 7ab403baef609677
+  removing-members: 02adc9f59c725cc6
   leaving-group: 67b09c1f3ae14e17
   set-title: 00c0c2432fade0f1
   member-email-addresses: 5071f8a179794ef8
 title_source: 23ac3a7fe9ee72a2
 title_generated: c8901090fb721909
-needs_review:
-  managing-subgroups: check the interface label "**Secreto**" for "**Secret**"
 ---
 
 <!-- translation-section: introduction -->
 
 # Gestión de integrantes
 
-Los admins del grupo gestionan a los miembros desde la pestaña **Integrantes** de la página del grupo. Abre el menú de acciones junto a un miembro para añadir un título, convertirlo en admin del grupo, nombrarlo delegado o eliminarlo del grupo.
+En la pestaña **Integrantes** de la página del grupo puedes ver el directorio de miembros, filtrar y buscar personas y gestionar la configuración de membresía:
+
+- **[Roles y permisos](/en/user_manual/groups/settings/permissions):** Asigna **Admin**, **Moderador** o **Miembro** desde el menú de acciones de una persona y compara lo que puede hacer cada rol.
+- **[Invitar personas](/en/user_manual/groups/inviting_people):** Invita a nuevos miembros por correo electrónico o mediante un enlace para compartir, reenvía invitaciones pendientes y revisa las solicitudes de ingreso.
+- **[Votantes delegados](/en/user_manual/groups/delegated_voters):** Marca a los miembros como delegados para poder invitarlos como público votante.
+- **[Votación ponderada](/en/user_manual/polls/weighted_voting):** Usa **Editar ponderaciones de voto** para establecer el peso del voto predeterminado de los miembros.
+- **Títulos, correos electrónicos y eliminación:** Establece títulos para los miembros, busca por dirección de correo electrónico o elimina personas del grupo con las acciones que se muestran a continuación.
 
 ![Menú de acciones de un miembro en la página de integrantes de Oatmilk Cooperative](member_management.png)
 
@@ -39,13 +43,13 @@ Los admins del grupo gestionan a los miembros desde la pestaña **Integrantes** 
 
 ## Administrar tu grupo
 
-Un grupo de Loomio tiene dos roles: **miembro** y **admin del grupo**.
+Un grupo de Loomio tiene tres roles: **admin del grupo**, **moderador** y **miembro**. Consulta [Roles y permisos](/en/user_manual/groups/settings/permissions) para ver una comparación completa de lo que puede hacer cada rol.
 
-Los admins del grupo pueden añadir y eliminar miembros, gestionar los permisos de los miembros, cambiar la configuración de privacidad del grupo, gestionar las suscripciones, ver las direcciones de correo electrónico de los miembros y exportar los datos del grupo.
+Los admins del grupo pueden añadir y eliminar miembros, gestionar los permisos de los miembros, cambiar la configuración de privacidad del grupo, gestionar las suscripciones, ver las direcciones de correo electrónico de los miembros y exportar los datos del grupo. Los moderadores pueden iniciar hilos y encuestas y moderar cualquier hilo o comentario del grupo sin tener acceso de administración del grupo.
 
-La persona que crea un grupo se convierte en admin del grupo de forma predeterminada. Te recomendamos que haya al menos dos admins del grupo para que siempre haya alguien que pueda gestionarlo. Un grupo puede tener tantos admins como necesites.
+La persona que crea un grupo se convierte en admin del grupo de forma predeterminada. Te recomendamos que haya al menos dos admins del grupo para que siempre haya alguien que pueda gestionarlo. Un grupo puede tener tantos admins del grupo y moderadores como necesites.
 
-Para convertir a un miembro en admin del grupo, abre el menú de acciones junto a su nombre en la pestaña **Integrantes** y selecciona **Convertir en admin**.
+Para cambiar el rol de una persona, abre el menú de acciones junto a su nombre en la pestaña **Integrantes** y elige **Miembro**, **Moderador** o **Admin**.
 
 ![Acción Convertir en admin en el menú de un miembro](member_make_admin.png)
 
@@ -59,14 +63,16 @@ Selecciona **Unirse al grupo** en la página del subgrupo.
 
 ![Botón Unirse al grupo en un subgrupo cerrado de Oatmilk Cooperative](member_join_subgroup.png)
 
-Una vez que seas miembro del subgrupo, abre el menú de acciones junto a tu nombre en la pestaña **Integrantes** del subgrupo y selecciona **Convertir en admin**.
+Una vez que seas miembro del subgrupo, abre el menú de acciones junto a tu nombre en la pestaña **Integrantes** del subgrupo y selecciona **Admin**.
 
 >[!Note]
->Esto no se aplica a los [subgrupos **Secretos**](/en/user_manual/groups/subgroups#permissions).
+>Esto no se aplica a los [subgrupos de tipo **Secreto**](/en/user_manual/groups/subgroups#permissions).
 
 <!-- translation-section: removing-members -->
 
 ## Eliminar miembros
+
+Los admins del grupo pueden eliminar a cualquier persona del grupo. Los moderadores que tienen permiso para invitar miembros y aprobar solicitudes de ingreso también pueden eliminar a miembros regulares y cancelar invitaciones pendientes, pero solo los admins del grupo pueden eliminar a otros admins del grupo o a moderadores.
 
 Para eliminar a alguien, abre el menú de acciones junto a su nombre y selecciona **Eliminar del grupo**.
 

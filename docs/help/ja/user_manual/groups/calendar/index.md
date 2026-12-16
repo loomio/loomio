@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: c62d8e3cee8cc5b6
+  introduction: d9a67009bf19f01e
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: 42c6ad1cbecf9a6b
+  introduction: 642e973239cbbcca
   subscribe: a2fb455259dc3d8d
   privacy-and-updates: 53e6d2488543ee98
   views: 61799e5924957b4c
@@ -16,11 +16,11 @@ generated:
 title: カレンダー
 title_source: d5d0a30b517e3bea
 title_generated: e6f6d06c444531e3
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ translated:
 
 ![月表示のグループカレンダー](group_calendar.png)
 
-カレンダー機能は初期設定ではオフになっており、必要のないグループではシンプルなインターフェースを保てます。グループ管理者は**設定 → 機能**からいつでもオンにできます（[グループ設定](/en/user_manual/groups/settings#group-features)を参照）。
+カレンダー機能は初期設定ではオフになっており、必要のないグループではシンプルなインターフェースを保てます。グループ管理者は**設定 → 機能**からいつでもオンにできます（[グループ機能](/en/user_manual/groups#group-features)を参照）。
 
 <!-- translation-section: views -->
 

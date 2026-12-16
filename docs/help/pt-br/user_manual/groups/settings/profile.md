@@ -1,22 +1,24 @@
 ---
-title: Perfil
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+title: Perfil do grupo
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: ec55705bb0966c86
-  name-and-handle: b932cfc15a8280f6
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
+  name: 102112d4d3ff7370
+  handle: 1c011667a0c1e27b
 generated:
   introduction: 63ef711bf9e1e8e0
-  name-and-handle: c153225df4c6c4d1
   description: 5645a03f87a981b4
   cover-image-and-logo: cf9cb967d9b98ab2
-title_source: d696a35bdd1883da
-title_generated: 00d551e63dd540fc
+  name: e0a8d1c5058c856b
+  handle: 0fb73095afa97487
+title_source: 4932e030e9b908fe
+title_generated: 91ffaf4a556b67d9
 ---
 
 <!-- translation-section: introduction -->
@@ -27,13 +29,19 @@ A aba de perfil controla como seu grupo é identificado e apresentado. Na págin
 
 ![Configurações do perfil do grupo](group_profile.png)
 
-<!-- translation-section: name-and-handle -->
+<!-- translation-section: name -->
 
-## Nome e identificador
+## Nome
 
-Escolha um nome curto para o grupo, especialmente se ele tiver subgrupos. O Loomio usa o identificador no endereço web e no endereço de e-mail do grupo, como `loomio.com/your-group-handle` e `your-group-handle@loomio.com`.
+Escolha um nome conciso para o grupo, especialmente se o grupo tiver subgrupos. Você pode alterar o nome do grupo a qualquer momento sem afetar o endereço da web ou o endereço de e-mail.
 
-Quando você altera o identificador, os links que usam o identificador anterior redirecionam para o novo endereço, e os e-mails enviados ao endereço anterior do grupo continuam chegando ao grupo. O Loomio mantém até três identificadores anteriores; se você alterar o identificador novamente depois disso, o mais antigo expirará.
+<!-- translation-section: handle -->
+
+## Identificador
+
+O Loomio usa o identificador no endereço da web do grupo e no [endereço de e-mail do grupo](/en/user_manual/groups/email), como `loomio.com/your-group-handle` e `your-group-handle@loomio.com`. Os identificadores devem ser únicos e compatíveis com URLs (letras minúsculas, números e hífens), e os identificadores de subgrupos começam com o identificador do grupo principal.
+
+Quando você altera o identificador, os links que usam o identificador anterior redirecionam para o novo endereço, e os e-mails enviados para o endereço anterior do grupo continuam chegando ao grupo. O Loomio mantém até três identificadores anteriores; alterar o identificador novamente depois disso faz com que o mais antigo expire.
 
 <!-- translation-section: description -->
 

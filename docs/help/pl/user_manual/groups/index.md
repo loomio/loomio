@@ -2,17 +2,19 @@
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
+  group-features: e60e78f86e48e357
 generated:
   introduction: a7b7f32960a950c8
   administration-facilitation-and-moderation-code-of-conduct: '08f59d3f370f9f7a'
+  group-features: 1d1e62afc1380741
 title: Grupy
 title_source: 39bbb719fa2b9d22
 title_generated: 013f959c6fe2378e
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -28,6 +30,17 @@ Możesz dostosować stronę grupy, dodając nazwę, opis, logo, obraz w tle i li
 Aby zacząć, [utwórz grupę](/en/user_manual/groups/starting_a_group), wybierz jej [ustawienia prywatności](/en/user_manual/groups/settings/privacy) i [zaproś inne osoby](/en/user_manual/groups/inviting_people).
 
 Jeśli przygotowujesz nową grupę, zajrzyj do poradnika [Wprowadzenie Loomio do twojej grupy](/en/user_manual/overview/introducing_loomio), który przedstawia praktyczne kroki od wyboru pierwszego zadania po zapisanie konkluzji.
+
+<!-- translation-section: group-features -->
+
+## Funkcje grupy
+
+Administratorzy grupy mogą włączać lub wyłączać opcjonalne karty grupy w **Ustawienia → Funkcje**:
+
+- **Kalendarz** (domyślnie wyłączony): Włącza [kalendarz grupy](/en/user_manual/groups/calendar), subskrypcje kanałów kalendarza oraz zewnętrzne kanały kalendarza, a także wyświetla kalendarz grupy w panelach członków.
+- **Zadania** (domyślnie włączone): Pokazuje lub ukrywa kartę [Zadania](/en/user_manual/discussions/tasks) grupy. Jeśli żadna z grup członka nie ma włączonych Zadań ani Kalendarza, ta karta jest ukryta również w panelu.
+
+![Ustawienia funkcji grupy](settings/group_features.png)
 
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 

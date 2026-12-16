@@ -1,35 +1,41 @@
 ---
 sections:
-  introduction: bc7d2de9abc2ea86
-  administering-your-group: 7ae1b105c20977fc
-  managing-subgroups: 2e4bdee3283e8ef8
-  removing-members: d70807bdd968d594
+  introduction: 560d611ab45e50e2
+  administering-your-group: e0c9239263131492
+  managing-subgroups: 966bb5bd7e4ca6fb
+  removing-members: 427303277a0ecb7f
   leaving-group: 69332aeda981c679
   set-title: eb9a52e3d6c21d43
   member-email-addresses: 0e800419a7bdacc6
 generated:
-  introduction: 86ea02a095ab8ad8
-  administering-your-group: f34f63ef4fba5af6
-  managing-subgroups: fc69973b520d0037
-  removing-members: 96626bdac7cb6e22
+  introduction: 202ca67640c7132e
+  administering-your-group: 3fcd6ddfe2467890
+  managing-subgroups: 9cbcc916a63bcf73
+  removing-members: 24e80d7a6cdbbf09
   leaving-group: c79b8c4d418b0a5a
   set-title: f4a7f9b5574b52bd
   member-email-addresses: 123d1f09ef1d0a2c
 title: Medlemshantering
 title_source: 23ac3a7fe9ee72a2
 title_generated: a81a193299581edf
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
 
 # Medlemshantering
 
-Gruppadmins hanterar medlemmar på fliken **Medlemmar** på gruppsidan. Öppna åtgärdsmenyn bredvid en medlem för att ställa in medlemmens titel, göra medlemmen till gruppadmin eller delegat eller ta bort medlemmen från gruppen.
+På fliken **Medlemmar** på gruppsidan ser du medlemsförteckningen, kan filtrera och söka efter personer och hantera medlemskapsinställningar:
+
+- **[Roller och behörigheter](/en/user_manual/groups/settings/permissions):** Tilldela rollen **Admin**, **Moderator** eller **Medlem** från en persons åtgärdsmeny och jämför vad varje roll kan göra.
+- **[Bjuda in personer](/en/user_manual/groups/inviting_people):** Bjud in nya medlemmar via e-post eller delbar länk, skicka väntande inbjudningar på nytt och granska förfrågningar om att gå med.
+- **[Delegerade väljare](/en/user_manual/groups/delegated_voters):** Markera medlemmar som delegater så att de kan bjudas in som en röstningsgrupp.
+- **[Viktad röstning](/en/user_manual/polls/weighted_voting):** Använd **Redigera röstvikter** för att ange standardröstvikter för medlemmar.
+- **Titlar, e-postadresser och borttagning:** Ställ in medlemstitlar, sök via e-postadress eller ta bort personer från gruppen med åtgärderna nedan.
 
 ![Åtgärdsmeny för en medlem på Oatmilk Cooperatives medlemssida](member_management.png)
 
@@ -37,13 +43,13 @@ Gruppadmins hanterar medlemmar på fliken **Medlemmar** på gruppsidan. Öppna �
 
 ## Administrera din grupp
 
-En Loomio-grupp har två roller: **medlem** och **gruppadmin**.
+En Loomio-grupp har tre roller: **gruppadmin**, **moderator** och **medlem**. Se [Roller och behörigheter](/en/user_manual/groups/settings/permissions) för en fullständig jämförelse av vad varje roll kan göra.
 
-Gruppadmins kan lägga till och ta bort medlemmar, hantera medlemmarnas behörigheter, ändra gruppens sekretessinställningar, hantera abonnemang, se medlemmarnas e-postadresser och exportera gruppdata.
+Gruppadmins kan lägga till och ta bort medlemmar, hantera medlemmarnas behörigheter, ändra gruppens sekretessinställningar, hantera abonnemang, se medlemmarnas e-postadresser och exportera gruppdata. Moderatorer kan starta trådar och omröstningar och moderera alla trådar och kommentarer i gruppen utan att ha åtkomst till gruppadministration.
 
-Den som skapar en grupp blir gruppadmin som standard. Vi rekommenderar att gruppen har minst två gruppadmins så att någon alltid kan hantera gruppen. En grupp kan ha så många gruppadmins som ni behöver.
+Den som skapar en grupp blir gruppadmin som standard. Vi rekommenderar att gruppen har minst två gruppadmins så att någon alltid kan hantera gruppen. En grupp kan ha så många gruppadmins och moderatorer som ni behöver.
 
-För att göra en medlem till gruppadmin öppnar du åtgärdsmenyn bredvid medlemmens namn på fliken **Medlemmar** och väljer **Gör admin**.
+För att ändra någons roll öppnar du åtgärdsmenyn bredvid personens namn på fliken **Medlemmar** och väljer **Medlem**, **Moderator** eller **Admin**.
 
 ![Åtgärden Gör admin i en medlems meny](member_make_admin.png)
 
@@ -57,7 +63,7 @@ Välj **Bli medlem i gruppen** på undergruppens sida.
 
 ![Knappen Bli medlem i gruppen i en stängd undergrupp i Oatmilk Cooperative](member_join_subgroup.png)
 
-När du är medlem i undergruppen öppnar du åtgärdsmenyn bredvid ditt namn på fliken **Medlemmar** och väljer **Gör admin**.
+När du är medlem i undergruppen öppnar du åtgärdsmenyn bredvid ditt namn på fliken **Medlemmar** och väljer **Admin**.
 
 >[!Note]
 >Detta gäller inte [undergrupper med inställningen **Hemlig**](/en/user_manual/groups/subgroups#permissions).
@@ -65,6 +71,8 @@ När du är medlem i undergruppen öppnar du åtgärdsmenyn bredvid ditt namn p�
 <!-- translation-section: removing-members -->
 
 ## Ta bort medlemmar
+
+Gruppadmins kan ta bort vem som helst från gruppen. Moderatorer som har behörighet att bjuda in medlemmar och godkänna förfrågningar om att gå med kan också ta bort vanliga medlemmar och avbryta väntande inbjudningar, men bara gruppadmins kan ta bort gruppadmins eller moderatorer.
 
 För att ta bort någon öppnar du åtgärdsmenyn bredvid personens namn och väljer **Ta bort från grupp**.
 

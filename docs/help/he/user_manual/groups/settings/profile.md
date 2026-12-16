@@ -1,22 +1,24 @@
 ---
-title: פרופיל
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+title: פרופיל קבוצה
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: ec55705bb0966c86
-  name-and-handle: b932cfc15a8280f6
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
+  name: 102112d4d3ff7370
+  handle: 1c011667a0c1e27b
 generated:
   introduction: c3e40320d9109407
-  name-and-handle: 2fd2615d53398c8d
   description: d473ab169e8a5855
   cover-image-and-logo: 6ac65e228d2d1c75
-title_source: d696a35bdd1883da
-title_generated: aa9852b5aa7fef2f
+  name: '08f52657e8bf43c5'
+  handle: 5a5fbee3193143be
+title_source: 4932e030e9b908fe
+title_generated: '08480d84ccd73752'
 ---
 
 <!-- translation-section: introduction -->
@@ -27,13 +29,19 @@ title_generated: aa9852b5aa7fef2f
 
 ![הגדרות פרופיל הקבוצה](group_profile.png)
 
-<!-- translation-section: name-and-handle -->
+<!-- translation-section: name -->
 
-## שם ומזהה
+## שם
 
-מומלץ לתת לקבוצה שם קצר, במיוחד אם היא עתידה לכלול תת־קבוצות. Loomio משתמש במזהה בכתובת האתר ובכתובת הדוא״ל של הקבוצה, למשל `loomio.com/your-group-handle` ו־`your-group-handle@loomio.com`.
+מומלץ להגדיר שם קבוצה תמציתי, במיוחד אם הקבוצה תכיל תת־קבוצות. ניתן לשנות את שם הקבוצה בכל עת מבלי להשפיע על כתובת האינטרנט או על כתובת הדוא"ל שלה.
 
-לאחר שינוי המזהה, קישורים המשתמשים במזהה הקודם מפנים לכתובת החדשה, ודוא״ל שנשלח לכתובת הקודמת של הקבוצה ממשיך להגיע לקבוצה. Loomio שומר עד שלושה מזהים קודמים; שינוי נוסף של המזהה לאחר מכן גורם למזהה הישן ביותר לצאת משימוש.
+<!-- translation-section: handle -->
+
+## מזהה
+
+Loomio משתמשת במזהה בכתובת האינטרנט של הקבוצה וב[כתובת הדוא"ל של הקבוצה](/en/user_manual/groups/email), כגון `loomio.com/your-group-handle` ו-`your-group-handle@loomio.com`. מזהים חייבים להיות ייחודיים וידידותיים לכתובות URL (אותיות קטנות באנגלית, ספרות ומקפים), ומזהים של תת־קבוצות מתחילים במזהה של קבוצת האם שלהן.
+
+בעת שינוי המזהה, קישורים המשתמשים במזהה הקודם מפנים לכתובת החדשה, ודוא"ל הנשלח לכתובת הקבוצה הקודמת ממשיך להגיע לקבוצה. Loomio שומרת עד שלושה מזהים קודמים; שינוי נוסף של המזהה לאחר מכן גורם לפקיעת התוקף של המזהה הוותיק ביותר.
 
 <!-- translation-section: description -->
 

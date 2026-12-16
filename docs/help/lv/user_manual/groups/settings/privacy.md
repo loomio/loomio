@@ -17,14 +17,14 @@ generated:
   secret: f1c4c5336867afb0
   how-people-join: f0c2b24f1809aff8
   group-directory: fefdf76c0ae387de
-title: Privātums
-title_source: 54a57c3147c49f33
-title_generated: 203e723afeeca684
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+title: Grupas privātums
+title_source: 8b4497d54a7fcd97
+title_generated: 4f8dab49e3e9a41b
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->

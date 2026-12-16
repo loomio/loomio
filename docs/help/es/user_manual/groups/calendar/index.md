@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: c62d8e3cee8cc5b6
+  introduction: d9a67009bf19f01e
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: ac6da922da9a2a2f
+  introduction: 4e93420c4d460967
   subscribe: c4ebc0bef9e2289c
   privacy-and-updates: 8217e465b4e011da
   views: 45efbeae925977c6
@@ -16,11 +16,11 @@ generated:
 title: Calendario
 title_source: d5d0a30b517e3bea
 title_generated: 68de201e0ef3fd85
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ La pestaña **Calendario** reúne los próximos eventos de tu grupo, los plazos 
 
 ![Calendario del grupo en vista Mes](group_calendar.png)
 
-El calendario está desactivado de forma predeterminada para que los grupos que no lo necesitan mantengan una interfaz más sencilla. Los admins del grupo pueden activarlo en cualquier momento en **Configuración → Funcionalidades** (consulta [Configuración del grupo](/en/user_manual/groups/settings#group-features)).
+El calendario está desactivado de forma predeterminada para que los grupos que no lo necesitan mantengan una interfaz más sencilla. Los admins del grupo pueden activarlo en cualquier momento en **Configuración → Funcionalidades** (consulta [Funcionalidades del grupo](/en/user_manual/groups#group-features)).
 
 <!-- translation-section: views -->
 

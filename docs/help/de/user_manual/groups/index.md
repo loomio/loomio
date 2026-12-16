@@ -1,16 +1,18 @@
 ---
 title: Gruppen
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
+  group-features: e60e78f86e48e357
 generated:
   introduction: d2ddcc4dfb1598af
   administration-facilitation-and-moderation-code-of-conduct: 957e2c18d5571588
+  group-features: 817ea237be80ba1a
 title_source: 39bbb719fa2b9d22
 title_generated: 8fd276c8ccfa4de9
 ---
@@ -28,6 +30,17 @@ Du kannst deine Gruppenseite mit einem Namen, einer Beschreibung, einem Logo, ei
 [Erstelle zunächst eine Gruppe](/en/user_manual/groups/starting_a_group), wähle ihre [Datenschutzeinstellungen](/en/user_manual/groups/settings/privacy) und [lade Menschen ein](/en/user_manual/groups/inviting_people).
 
 Wenn du eine neue Gruppe vorbereitest, findest du unter [Loomio in deiner Gruppe einführen](/en/user_manual/overview/introducing_loomio) eine praktische Schrittfolge von der Auswahl der ersten Aufgabe bis zum Festhalten eines Fazits.
+
+<!-- translation-section: group-features -->
+
+## Gruppenfunktionen
+
+Gruppen-Admins können optionale Gruppen-Tabs unter **Einstellungen → Funktionen** ein- oder ausschalten:
+
+- **Kalender** (standardmäßig deaktiviert): Aktiviert den [Gruppenkalender](/en/user_manual/groups/calendar), Kalender-Feed-Abonnements sowie externe Kalender-Feeds und zeigt den Kalender der Gruppe in der Übersicht der Mitglieder an.
+- **Aufgaben** (standardmäßig aktiviert): Zeigt den Gruppen-Tab [Aufgaben](/en/user_manual/discussions/tasks) an oder blendet ihn aus. Wenn in keiner der Gruppen eines Mitglieds „Aufgaben“ oder „Kalender“ aktiviert ist, wird der jeweilige Tab auch in dessen Übersicht ausgeblendet.
+
+![Einstellungen für Gruppenfunktionen](settings/group_features.png)
 
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 

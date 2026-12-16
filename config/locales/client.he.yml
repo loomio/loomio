@@ -817,6 +817,15 @@ he:
     revoke_admin: בטל את הניהול
     make_delegate: לעשות נציג
     revoke_delegate: בטל נציג
+    role_heading: תפקיד
+    roles:
+      member: חבר
+      moderator: מודרטור
+      admin: מנהל
+    role_messages:
+      member: "%{name} כעת חבר"
+      moderator: "%{name} כעת מודרטור"
+      admin: "%{name} כעת מנהל"
   notifications:
     header: התרעות
     no_notifications: אין לך עדכונים
@@ -861,6 +870,7 @@ he:
       user_reminded: "%{actor} מזכיר לך להצביע על: %{title}"
       thread_locked: "%{actor} נעל את השרשור: %{title}"
       membership_request_declined: בקשתך להצטרף ל- %{title} נדחתה
+      new_moderator: "%{actor} הפך אותך למודרטור של %{title}"
     without_title:
       unknown_sender: אנא עיין באימייל משולח לא מזוהה
       group_announced: "%{actor} הזמין אותך לקבוצה"
@@ -945,6 +955,7 @@ he:
       user_reminded: "%{actor} מזכיר לך להצביע על: %{title}"
       thread_locked: "%{actor} נעל את השרשור: %{title}"
       membership_request_declined: בקשתך להצטרף ל- %{title} נדחתה
+      new_moderator: "%{actor} הפך אותך למודרטור של %{title}"
   discussion_fork_actions:
     move: העבר
     moved: הערות מרגשות, זה עשוי לקחת רגע
@@ -1132,6 +1143,9 @@ he:
     inviting_guests_to_discussion: אורחים אינם שייכים לקבוצה שלך, ויש להם גישה לדיון זה בלבד
     topic_notification_history: היסטוריית התראות של השרשור
     notification_history: היסטוריית התראות
+    only_admins_or_moderators_can_announce: רק מנהלים ומודרטורים יכולים לשלוח התראה לכל הקבוצה
+    only_admins_or_moderators_can_invite: רק מנהלים ומודרטורים יכולים להזמין אורחים
+    only_admins_or_moderators_can_announce_or_invite: רק מנהלים ומודרטורים יכולים לשלוח התראה לכל הקבוצה או להזמין אורחים
   action_dock:
     add_to_timeline: להוסיף לציר הזמן
     remove_from_timeline: להסיר מציר הזמן
@@ -1559,6 +1573,14 @@ he:
     members_can_create_tags_help: אפשר לחברים ליצור תגיות חדשות בעת תיוג שרשורים וסקרים
     non_members_can_start_discussions: מי שאינם חברים יכולים לפתוח דיונים
     non_members_can_start_discussions_help: אפשר לאנשים שאינם חברים להתחיל דיון מאחת התבניות של קבוצה זו
+    permissions_explanation_roles: |
+      לקבוצות יש שלושה תפקידים: מנהל קבוצה, מודרטור וחבר.
+      מנהלי קבוצה מנהלים את הגדרות הקבוצה והתפקידים. מודרטורים יכולים לפתוח שרשורים וסקרים ולנהל כל שרשור או תגובה בקבוצה. ניתן להשתמש בהגדרות שלהלן כדי לקבוע מה חברים יכולים לעשות.
+    who_can_add_members: מי יכול להזמין חברים ולאשר בקשות
+    role_option_members: כל החברים
+    role_option_moderators: מודרטורים ומנהלי קבוצה
+    role_option_admins: מנהלי קבוצה בלבד
+    who_can_add_members_help: בחירה אילו תפקידים יכולים להזמין אנשים להצטרף לקבוצה זו ולבדוק בקשות הצטרפות. מודרטורים עם הרשאה זו יכולים גם להסיר חברים רגילים.
   group_export_modal:
     title: יצוא נתונים מהקבוצה
     body: |
@@ -2298,6 +2320,8 @@ he:
     delegates: נציגים
     edit_vote_weights: עריכת משקלי קולות
     vote_weights_are_defaults: משקלי ברירת המחדל הללו חלים על קולות חדשים. שינויים כאן אינם משפיעים על משקלי קולות שכבר פורסמו.
+    moderators: מודרטורים
+    moderator: מודרטור
   polls_panel:
     new_poll: סקר חדש
     any_type: כל הסוגים
@@ -3417,10 +3441,8 @@ he:
     demo_body: נסו הצבעות, פתיחת סקרים והגדרות ניהול קבוצה בעותק הפרטי שלכם.
   demo_vote_modal:
     title: זהו — להצביע באמת כל כך פשוט.
-    signed_out_body: אתם צופים בקבוצת דוגמה, ולכן ההצבעה הזו לא נשמרה. צרו חשבון בחינם
-      כדי להתחיל ניסיון עם הקבוצה שלכם או לנסות הכול בעותק פרטי של {groupName}.
-    signed_in_body: רוצים לנסות באמת? פתחו עותק פרטי משלכם של {groupName} שבו תוכלו
-      להצביע, לפתוח סקרים ולבדוק כלי ניהול קבוצה.
+    signed_out_body: אתם צופים בקבוצת דוגמה, ולכן ההצבעה הזו לא נשמרה. צרו חשבון בחינם כדי להתחיל ניסיון עם הקבוצה שלכם או לנסות הכול בעותק פרטי של {groupName}.
+    signed_in_body: רוצים לנסות באמת? פתחו עותק פרטי משלכם של {groupName} שבו תוכלו להצביע, לפתוח סקרים ולבדוק כלי ניהול קבוצה.
     open_private_copy: פתח את העותק הפרטי שלי
     start_trial: התחילו תקופת ניסיון בחינם
   dashboard_cards:

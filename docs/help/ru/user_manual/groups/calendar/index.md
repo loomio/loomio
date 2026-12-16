@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: c62d8e3cee8cc5b6
+  introduction: d9a67009bf19f01e
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: e898f0b38ffb0cea
+  introduction: c8dd68dd8dfacb4a
   subscribe: 7eaef4eb2356b6bb
   privacy-and-updates: 6f063f7c1474564f
   views: '09c6b535c46305b9'
@@ -16,11 +16,11 @@ generated:
 title: Календарь
 title_source: d5d0a30b517e3bea
 title_generated: 2ea15d96b2d0fe76
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ translated:
 
 ![Календарь группы в режиме «Месяц»](group_calendar.png)
 
-По умолчанию календарь отключён, чтобы группы, которым он не нужен, сохраняли более простой интерфейс. Администраторы группы могут включить его в любое время в разделе **Настройки → Функции** (см. [Настройки группы](/en/user_manual/groups/settings#group-features)).
+По умолчанию календарь отключён, чтобы группы, которым он не нужен, сохраняли более простой интерфейс. Администраторы группы могут включить его в любое время в разделе **Настройки → Функции** (см. [Функции группы](/en/user_manual/groups#group-features)).
 
 <!-- translation-section: views -->
 

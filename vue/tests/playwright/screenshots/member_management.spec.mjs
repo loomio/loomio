@@ -34,9 +34,20 @@ test('member_actions', async ({ page, manual: screenshot }) => {
 
 test('make_admin', async ({ page, manual: screenshot }) => {
   await openMemberMenu(page);
-  await expectLabel(page.locator('.v-overlay .membership-dropdown__toggle-admin'), 'Make admin')
+  await expectLabel(page.locator('.v-overlay .membership-dropdown__role--admin'), 'Admin')
   await screenshot.capture('groups/member_management/member_make_admin', {
-    spotlight: menuSpotlight('.v-overlay .membership-dropdown__toggle-admin')
+    spotlight: {
+      selectors: [
+        '.v-overlay .membership-dropdown__role-header',
+        '.v-overlay .membership-dropdown__role--member',
+        '.v-overlay .membership-dropdown__role--moderator',
+        '.v-overlay .membership-dropdown__role--admin'
+      ],
+      padding: 14,
+      radius: 14,
+      opacity: 0.4,
+      outlineWidth: 0
+    }
   });
 });
 

@@ -2,17 +2,19 @@
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
+  group-features: e60e78f86e48e357
 generated:
   introduction: 4745a2db52b7be0d
   administration-facilitation-and-moderation-code-of-conduct: 870de03c7ac74f00
+  group-features: 532d6a0cd970c857
 title: Grups
 title_source: 39bbb719fa2b9d22
 title_generated: 768cb2c6b19020d9
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -28,6 +30,17 @@ Pots personalitzar la pàgina del teu grup amb un nom, una descripció, un logot
 Per començar, [crea un grup](/en/user_manual/groups/starting_a_group), tria'n la [configuració de privadesa](/en/user_manual/groups/settings/privacy) i [convida-hi persones](/en/user_manual/groups/inviting_people).
 
 Si estàs preparant un grup nou, consulta [Com presentar Loomio al teu grup](/en/user_manual/overview/introducing_loomio) per seguir una seqüència pràctica, des de triar la primera tasca fins a deixar constància d'una conclusió.
+
+<!-- translation-section: group-features -->
+
+## Funcions del grup
+
+Els admins del grup poden activar o desactivar pestanyes opcionals del grup des de **Configuració → Funcions**:
+
+- **Calendari** (desactivat per defecte): Activa el [calendari del grup](/en/user_manual/groups/calendar), les subscripcions a canals de calendari i els canals de calendari externs, i inclou el calendari del grup al tauler dels membres.
+- **Tasques** (activat per defecte): Mostra o amaga la pestanya [Tasques](/en/user_manual/discussions/tasks) del grup. Si cap dels grups d'un membre té activades les Tasques o el Calendari, aquesta pestanya també s'amaga al seu tauler.
+
+![Configuració de les funcions del grup](settings/group_features.png)
 
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 
