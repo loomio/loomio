@@ -141,9 +141,13 @@ ko:
     demo_markets:
       boards_title: 이사회 및 위원회
       boards_subtitle: 회의 사이에도 결정을 내리고 다음 이사회가 신뢰할 수 있는 기록을 남깁니다.
-      member_orgs_title: 회원 조직
-      member_orgs_subtitle: 모든 멤버가 의견을 낼 수 있는 협회, 동호회, 노조, 시민단체입니다.
-      cooperatives_title: 자율 경영 팀 및 협동조합
+      member_orgs_title: 동호회 및 협회
+      member_orgs_subtitle: 모든 회원이 의견을 낼 수 있는 스포츠 클럽, 회원 협회 및 연합체.
+      unions_title: 노동조합
+      unions_subtitle: 정족수와 비밀 투표로 의사결정하는 지부, 교섭단 및 집행위원회.
+      parties_title: 정당 및 시민운동
+      parties_subtitle: 명확한 기록을 남기며 캠페인 속도로 의사결정하는 지역위원회, 평의회 및 대의원.
+      cooperatives_title: 기업 및 협동조합
       cooperatives_subtitle: 상사를 기다리지 않고 자문, 이의 없음, 투표로 결정하는 팀입니다.
       housing_title: 주거 공동체
       housing_subtitle: 공동주택, 생태마을, 주택협동조합, 입주자대표회의입니다.
@@ -3275,7 +3279,7 @@ ko:
   group_survey:
     describe_other: 조직을 가장 잘 설명하는 유형을 선택하세요
     categories:
-      party: 정당
+      party: 정당 및 시민운동
       coop: 협동조합
       union: 노동조합
       nonprofit: 비영리 단체
@@ -3284,13 +3288,15 @@ ko:
       government: 정부/지방자치단체
       other: 기타
       board: 이사회 및 위원회
-      membership: 멤버 기반 단체
-      self_managing: 자율 운영 팀 및 협동조합
+      membership: 동호회 및 협회
+      self_managing: 기업 및 협동조합
       cohousing: 주거 공동체
     category_descriptions:
       board: 비영리 단체·기업·지역사회의 이사회, 협의회 및 실무 그룹
-      membership: 협회, 동호회, 노동조합, 정당 및 사회운동 단체
-      self_managing: 조언, 이의 없는 의사결정 또는 투표로 결정하는 노동자 협동조합, 공동체 및 팀
+      membership: 스포츠 클럽, 회원 협회 및 연합체
+      union: 노동조합, 지부, 대의원 및 단체교섭팀
+      party: 정당 지역위원회, 캠페인 및 풀뿌리 시민운동
+      self_managing: 조언, 동의 또는 투표로 의사결정하는 노동자 협동조합, 콜렉티브 및 자율경영 기업
       cohousing: 공동체 주택, 생태마을, 주택 협동조합, 집합주택 관리단 및 주택 소유자 협회
   group_cards:
     admins_count: 그룹 관리자 1명 | 그룹 관리자 {count}명

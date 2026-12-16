@@ -107,9 +107,13 @@ tr:
     demo_markets:
       boards_title: Kurullar ve komiteler
       boards_subtitle: Toplantılar arasında karar alın ve bir sonraki kurulun güvenebileceği bir kayıt tutun.
-      member_orgs_title: Üye kuruluşlar
-      member_orgs_subtitle: Her üyenin söz hakkı olduğu dernekler, kulüpler, sendikalar ve hareketler.
-      cooperatives_title: Öz yönetimli ekipler ve kooperatifler
+      member_orgs_title: Kulüpler ve dernekler
+      member_orgs_subtitle: Her üyenin söz hakkına sahip olduğu spor kulüpleri, üye dernekleri ve federasyonlar.
+      unions_title: Sendikalar
+      unions_subtitle: Yeter sayı ve gizli oylama ile karar alan şubeler, toplu sözleşme ekipleri ve yönetim kurulları.
+      parties_title: Siyasi partiler ve hareketler
+      parties_subtitle: Net bir kayıt tutarak kampanya hızında karar alan yerel teşkilatlar, meclisler ve delegeler.
+      cooperatives_title: Şirketler ve kooperatifler
       cooperatives_subtitle: Bir patronu beklemeden danışma, onay veya oy ile karar alan ekipler.
       housing_title: Konut toplulukları
       housing_subtitle: Ortak konutlar, ekoköyler, konut kooperatifleri ve site yönetimleri.
@@ -2777,22 +2781,24 @@ tr:
   group_survey:
     describe_other: Grubunuzu en iyi tanımlayan kategoriyi seçin
     categories:
-      party: Siyasi parti
+      party: Siyasi partiler ve hareketler
       coop: Kooperatif
-      union: Birlik
+      union: Sendikalar
       nonprofit: Kâr amacı gütmeyen
       professional: Profesyonel hizmet şirketi
       community: Topluluk grubu
       government: Hükümet/Yerel Yönetim
       other: Diğer
       board: Kurullar ve komiteler
-      membership: Üyelik temelli kuruluşlar
-      self_managing: Öz yönetimli ekipler ve kooperatifler
+      membership: Kulüpler ve dernekler
+      self_managing: Şirketler ve kooperatifler
       cohousing: Konut toplulukları
     category_descriptions:
       board: Kâr amacı gütmeyen kuruluş, şirket veya topluluk kurulları, konseyler ve çalışma grupları
-      membership: Dernekler, kulüpler, sendikalar, siyasi partiler ve hareketler
-      self_managing: İşçi kooperatifleri, kolektifler ve danışarak, onay süreciyle veya oy vererek karar alan ekipler
+      membership: Spor kulüpleri, üye dernekleri ve federasyonlar
+      union: Sendikalar, şubeler, işyeri temsilcileri ve toplu sözleşme ekipleri
+      party: Siyasi parti teşkilatları, kampanyalar ve taban hareketleri
+      self_managing: Danışma, rıza veya oylama ile karar alan işçi kooperatifleri, kolektifler ve öz-yönetimli şirketler
       cohousing: Ortak yaşam toplulukları, ekoköyler, konut kooperatifleri, kat malikleri ve ev sahipleri birlikleri
   report:
     start_on: Başla

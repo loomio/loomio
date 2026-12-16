@@ -5,11 +5,13 @@ import { useI18n } from 'vue-i18n';
 import {
   mdiAccountGroup,
   mdiAccountTie,
+  mdiBullhornOutline,
   mdiChevronRight,
   mdiCompassOutline,
   mdiHandshakeOutline,
   mdiHomeCityOutline,
-  mdiRocketLaunchOutline
+  mdiRocketLaunchOutline,
+  mdiVoteOutline
 } from '@mdi/js';
 import AppConfig from '@/shared/services/app_config';
 import Flash from '@/shared/services/flash';
@@ -51,6 +53,18 @@ const demoMarkets = computed(() => {
       icon: mdiAccountGroup,
       title: t('templates.demo_markets.member_orgs_title'),
       subtitle: t('templates.demo_markets.member_orgs_subtitle')
+    },
+    {
+      key: 'unions',
+      icon: mdiBullhornOutline,
+      title: t('templates.demo_markets.unions_title'),
+      subtitle: t('templates.demo_markets.unions_subtitle')
+    },
+    {
+      key: 'parties',
+      icon: mdiVoteOutline,
+      title: t('templates.demo_markets.parties_title'),
+      subtitle: t('templates.demo_markets.parties_subtitle')
     },
     {
       key: 'cooperatives',

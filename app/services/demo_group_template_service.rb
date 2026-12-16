@@ -4,6 +4,7 @@ class DemoGroupTemplateService
   TEMPLATE_ROOT = Rails.root.join("config", "demo_groups")
   POLL_CONFIGURATION_KEYS = %w[
     agree_target
+    anonymous
     points_per_voter
     choice_count_max
     meeting_duration

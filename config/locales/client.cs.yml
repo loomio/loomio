@@ -141,9 +141,13 @@ cs:
     demo_markets:
       boards_title: Správní rady a výbory
       boards_subtitle: Rozhodujte mezi schůzemi a uchovávejte záznamy, o které se příští rada může opřít.
-      member_orgs_title: Členské organizace
-      member_orgs_subtitle: Spolky, kluby, odbory a hnutí, kde má každý člen slovo.
-      cooperatives_title: Samosprávné týmy a družstva
+      member_orgs_title: Kluby a spolky
+      member_orgs_subtitle: Sportovní kluby, členské spolky a federace, kde má každý člen svůj hlas.
+      unions_title: Odbory
+      unions_subtitle: Pobočky, vyjednávací týmy a výkonné výbory rozhodující s kvórem a tajným hlasováním.
+      parties_title: Politické strany a hnutí
+      parties_subtitle: Místní organizace, rady a delegáti rozhodující v tempu kampaně s jasným záznamem.
+      cooperatives_title: Firmy a družstva
       cooperatives_subtitle: Týmy, které rozhodují poradou, souhlasem nebo hlasováním, bez čekání na šéfa.
       housing_title: Bytové komunity
       housing_subtitle: Cohousing, ekovesnice, bytová družstva a společenství vlastníků.
@@ -3425,22 +3429,24 @@ cs:
   group_survey:
     describe_other: Která kategorie nejlépe vystihuje tvou organizaci
     categories:
-      party: Politická strana
+      party: Politické strany a hnutí
       coop: Družstvo
       union: Odbory
       board: Rady a výbory
       nonprofit: Nezisková organizace
-      membership: Členské organizace
+      membership: Kluby a spolky
       professional: Firma poskytující odborné služby
-      self_managing: Samosprávné týmy a družstva
+      self_managing: Firmy a družstva
       community: Komunitní skupina
       government: Státní správa / samospráva
       cohousing: Komunity společného bydlení
       other: Jiné
     category_descriptions:
       board: Rady, výbory a pracovní skupiny neziskových organizací, firem a komunit
-      membership: Spolky, kluby, odbory, politické strany a hnutí
-      self_managing: Pracovní družstva, kolektivy a týmy rozhodující na základě rad, souhlasu nebo hlasování
+      membership: Sportovní kluby, členské spolky a federace
+      union: Odborové organizace, pobočky, důvěrníci a vyjednávací týmy
+      party: Místní organizace politických stran, kampaně a občanská hnutí
+      self_managing: Zaměstnanecká družstva, kolektivy a samosprávné firmy rozhodující radou, souhlasem nebo hlasováním
       cohousing: Sdílené bydlení, ekovesnice, bytová družstva a společenství vlastníků
   calendar:
     attendance: Účast

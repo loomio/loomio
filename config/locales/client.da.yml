@@ -107,9 +107,13 @@ da:
     demo_markets:
       boards_title: Bestyrelser og udvalg
       boards_subtitle: Træf beslutninger mellem møder og gem en historik, næste bestyrelse kan stole på.
-      member_orgs_title: Medlemsorganisationer
-      member_orgs_subtitle: Foreninger, klubber, fagforeninger og bevægelser, hvor hvert medlem har indflydelse.
-      cooperatives_title: Selvstyrende teams og kooperativer
+      member_orgs_title: Klubber og foreninger
+      member_orgs_subtitle: Idrætsklubber, medlemsforeninger og forbund, hvor alle medlemmer har en stemme.
+      unions_title: Fagforeninger
+      unions_subtitle: Afdelinger, forhandlingsudvalg og bestyrelser, der beslutter med beslutningsdygtighed og hemmelige afstemninger.
+      parties_title: Politiske partier og bevægelser
+      parties_subtitle: Lokalafdelinger, råd og delegerede, der træffer beslutninger i kampagnetempo med et klart referat.
+      cooperatives_title: Virksomheder og kooperativer
       cooperatives_subtitle: Teams, der beslutter gennem rådgivning, samtykke eller afstemning uden at vente på en chef.
       housing_title: Bofællesskaber
       housing_subtitle: Bofællesskaber, økosamfund, andelsboligforeninger og grundejerforeninger.
@@ -2789,22 +2793,24 @@ da:
   group_survey:
     describe_other: Vælg den kategori, der bedst beskriver din gruppe
     categories:
-      party: Politisk parti
+      party: Politiske partier og bevægelser
       coop: Samarbejdsvillig
-      union: Union
+      union: Fagforeninger
       nonprofit: Nonprofit
       professional: Professionel servicevirksomhed
       community: Lokalgruppe
       government: Regering/Lokalforvaltning
       other: Andre
       board: Bestyrelser & udvalg
-      membership: Medlemsorganisationer
-      self_managing: Selvstyrende teams & kooperativer
+      membership: Klubber og foreninger
+      self_managing: Virksomheder og kooperativer
       cohousing: Boligfællesskaber
     category_descriptions:
       board: Bestyrelser, råd og arbejdsgrupper i nonprofitorganisationer, virksomheder eller lokalsamfund
-      membership: Foreninger, klubber, fagforeninger, politiske partier og bevægelser
-      self_managing: Medarbejderkooperativer, kollektiver og teams, der beslutter ud fra råd, samtykke eller afstemning
+      membership: Idrætsklubber, medlemsforeninger og forbund
+      union: Fagforeninger, afdelinger, tillidsrepræsentanter og forhandlingsudvalg
+      party: Politiske partiafdelinger, kampagner og græsrodsbevægelser
+      self_managing: Arbejderkooperativer, kollektiver og selvstyrende virksomheder, der beslutter ved råd, samtykke eller afstemning
       cohousing: Bofællesskaber, økolandsbyer, andelsboligforeninger, ejerforeninger og grundejerforeninger
   report:
     start_on: Start på

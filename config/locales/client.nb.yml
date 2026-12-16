@@ -141,9 +141,13 @@ nb:
     demo_markets:
       boards_title: Styrer og utvalg
       boards_subtitle: Ta beslutninger mellom møtene og hold en oversikt som neste styre kan stole på.
-      member_orgs_title: Medlemsorganisasjoner
-      member_orgs_subtitle: Foreninger, klubber, fagforeninger og bevegelser der hvert medlem får si sin mening.
-      cooperatives_title: Selvstyrte team og samvirker
+      member_orgs_title: Klubber og foreninger
+      member_orgs_subtitle: Idrettsklubber, medlemsforeninger og forbund der alle medlemmer får en stemme.
+      unions_title: Fagforeninger
+      unions_subtitle: Avdelinger, forhandlingsutvalg og styrer som fatter vedtak med beslutningsdyktighet og hemmelig valg.
+      parties_title: Politiske partier og bevegelser
+      parties_subtitle: Lokallag, råd og delegater som tar beslutninger i kampanjetempo med en tydelig protokoll.
+      cooperatives_title: Bedrifter og samvirker
       cooperatives_subtitle: Team som tar beslutninger ved råd, samtykke eller avstemning, uten å vente på en sjef.
       housing_title: Bofellesskap
       housing_subtitle: Bofellesskap, økolandsbyer, borettslag og sameier.
@@ -3424,22 +3428,24 @@ nb:
   group_survey:
     describe_other: Hvilken kategori beskriver organisasjonen din best
     categories:
-      party: Politisk parti
+      party: Politiske partier og bevegelser
       coop: Samvirke
-      union: Fagforening
+      union: Fagforeninger
       board: Styrer og komiteer
       nonprofit: Ideell organisasjon
-      membership: Medlemsorganisasjoner
+      membership: Klubber og foreninger
       professional: Tjenestebedrift
-      self_managing: Selvstyrte team og samvirker
+      self_managing: Bedrifter og samvirker
       community: Lokalsamfunnsgruppe
       government: Stat/kommune
       cohousing: Bofellesskap
       other: Annet
     category_descriptions:
       board: Styrer, råd og arbeidsgrupper i ideelle organisasjoner, bedrifter og lokalsamfunn
-      membership: Foreninger, klubber, fagforeninger, politiske partier og bevegelser
-      self_managing: Arbeidersamvirker, kollektiver og team som tar beslutninger gjennom råd, samtykke eller avstemning
+      membership: Idrettsklubber, medlemsforeninger og forbund
+      union: Fagforeninger, avdelinger, tillitsvalgte og forhandlingsutvalg
+      party: Politiske partilag, kampanjer og grasrotbevegelser
+      self_managing: Arbeidersamvirker, kollektiver og selvstyrte bedrifter som beslutter ved råd, samtykke eller avstemning
       cohousing: Bofellesskap, økolandsbyer, borettslag, sameier og huseierforeninger
   calendar:
     attendance: Oppmøte

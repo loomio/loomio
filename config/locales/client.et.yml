@@ -141,9 +141,13 @@ et:
     demo_markets:
       boards_title: Juhatused ja komisjonid
       boards_subtitle: Tee otsuseid koosolekute vahel ja hoia ülevaadet, mida järgmine juhatus saab usaldada.
-      member_orgs_title: Liikmesorganisatsioonid
-      member_orgs_subtitle: Ühingud, klubid, ametiühingud ja liikumised, kus iga liige saab sõna sekka öelda.
-      cooperatives_title: Isejuhtivad tiimid ja ühistud
+      member_orgs_title: Klubid ja ühingud
+      member_orgs_subtitle: Spordiklubid, liikmesühingud ja liidud, kus igal liikmel on sõnaõigus.
+      unions_title: Ametiühingud
+      unions_subtitle: Osakonnad, läbirääkimismeeskonnad ja juhatused, kes otsustavad kvoorumi ja salajase hääletusega.
+      parties_title: Erakonnad ja liikumised
+      parties_subtitle: Piirkonnad, volikogud ja delegaadid, kes otsustavad kampaaniakiirusel selge protokolliga.
+      cooperatives_title: Ettevõtted ja ühistud
       cooperatives_subtitle: Tiimid, kes otsustavad nõuande, nõusoleku või hääletuse teel, ilma ülemust ootamata.
       housing_title: Elamukogukonnad
       housing_subtitle: Kogukonnaelamud, ökokülad, elamuühistud ja korteriühistud.
@@ -3422,22 +3426,24 @@ et:
   group_survey:
     describe_other: Milline kategooria kirjeldab sinu organisatsiooni kõige paremini
     categories:
-      party: Erakond
+      party: Erakonnad ja liikumised
       coop: Ühistu
-      union: Ametiühing
+      union: Ametiühingud
       board: Juhatused ja komisjonid
       nonprofit: Mittetulundusühing
-      membership: Liikmesorganisatsioonid
+      membership: Klubid ja ühingud
       professional: Professionaalsete teenuste ettevõte
-      self_managing: Isejuhtivad tiimid ja ühistud
+      self_managing: Ettevõtted ja ühistud
       community: Kogukonnagrupp
       government: Riigiasutus / kohalik omavalitsus
       cohousing: Elamukogukonnad
       other: Muu
     category_descriptions:
       board: Mittetulundusühingute, ettevõtete ja kogukondade juhatused, nõukogud ja töörühmad
-      membership: Ühingud, klubid, ametiühingud, erakonnad ja liikumised
-      self_managing: Töötajate ühistud, kollektiivid ja tiimid, kes otsustavad nõuande, nõusoleku või hääletuse teel
+      membership: Spordiklubid, liikmesühingud ja liidud
+      union: Ametiühingud, osakonnad, usaldusisikud ja läbirääkimismeeskonnad
+      party: Erakondade piirkonnad, kampaaniad ja rohujuuretasandi liikumised
+      self_managing: Töötajate ühistud, kollektiivid ja isejuhtivad ettevõtted, kes otsustavad nõuande, nõusoleku või hääletusega
       cohousing: Kogukondlikud elamud, ökokülad, elamu- ja korteriühistud
   calendar:
     attendance: Osalemine

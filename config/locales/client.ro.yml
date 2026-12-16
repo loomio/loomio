@@ -107,9 +107,13 @@ ro:
     demo_markets:
       boards_title: Consilii și comitete
       boards_subtitle: Decide între ședințe și păstrează o evidență pe care următorul consiliu se poate baza.
-      member_orgs_title: Organizații cu membri
-      member_orgs_subtitle: Asociații, cluburi, sindicate și mișcări unde fiecare membru are un cuvânt de spus.
-      cooperatives_title: Echipe autogestionate și cooperative
+      member_orgs_title: Cluburi și asociații
+      member_orgs_subtitle: Cluburi sportive, asociații de membri și federații unde fiecare membru are un cuvânt de spus.
+      unions_title: Sindicate
+      unions_subtitle: Filiale, echipe de negociere și comitete executive care decid cu cvorum și vot secret.
+      parties_title: Partide politice și mișcări
+      parties_subtitle: Filiale, consilii și delegați care decid în ritm de campanie cu o evidență clară.
+      cooperatives_title: Companii și cooperative
       cooperatives_subtitle: Echipe care decid prin consultare, consimțământ sau vot, fără să aștepte un șef.
       housing_title: Comunități de locuire
       housing_subtitle: Cohousing, ecosate, cooperative de locuințe și asociații de proprietari.
@@ -2777,22 +2781,24 @@ ro:
   group_survey:
     describe_other: Selectați categoria care descrie cel mai bine grupul dvs
     categories:
-      party: Partid politic
+      party: Partide politice și mișcări
       coop: De cooperare
-      union: Uniune
+      union: Sindicate
       nonprofit: Nonprofit
       professional: Firma de servicii profesionale
       community: Comunitate
       government: Guvern/Administrație locală
       other: Altele
       board: Consilii și comitete
-      membership: Organizații de membri
-      self_managing: Echipe și cooperative autogestionate
+      membership: Cluburi și asociații
+      self_managing: Companii și cooperative
       cohousing: Comunități de locuire
     category_descriptions:
       board: Consilii de conducere, consilii și grupuri de lucru din organizații nonprofit, firme sau comunități
-      membership: Asociații, cluburi, sindicate, partide politice și mișcări
-      self_managing: Cooperative de lucrători, colective și echipe care decid prin consultare, consimțământ sau vot
+      membership: Cluburi sportive, asociații de membri și federații
+      union: Sindicate, filiale, reprezentanți și echipe de negociere
+      party: Filiale de partide politice, campanii și mișcări civice
+      self_managing: Cooperative de muncă, colective și companii autogestionate care decid prin consultare, consimțământ sau vot
       cohousing: Locuire în comun, ecosate, cooperative de locuințe, condominii și asociații de proprietari
   report:
     start_on: Începe

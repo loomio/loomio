@@ -141,9 +141,13 @@ lv:
     demo_markets:
       boards_title: Valdes un komitejas
       boards_subtitle: Pieņem lēmumus starp sapulcēm un saglabā pierakstus, kuriem uzticēsies nākamā valde.
-      member_orgs_title: Dalībnieku organizācijas
-      member_orgs_subtitle: Biedrības, klubi, arodbiedrības un kustības, kurās katram dalībniekam ir teikšana.
-      cooperatives_title: Pašpārvaldes komandas un kooperatīvi
+      member_orgs_title: Klubi un biedrības
+      member_orgs_subtitle: Sporta klubi, biedrības un federācijas, kur katram biedram ir balss.
+      unions_title: Arodbiedrības
+      unions_subtitle: Nodaļas, sarunu komandas un valdes, kas lemj ar kvorumu un aizklātu balsošanu.
+      parties_title: Politiskās partijas un kustības
+      parties_subtitle: Nodaļas, padomes un delegāti, kas pieņem lēmumus kampaņas tempā ar skaidru protokolu.
+      cooperatives_title: Uzņēmumi un kooperatīvi
       cooperatives_subtitle: Komandas, kas lemj ar padomu, piekrišanu vai balsojumu, negaidot priekšnieku.
       housing_title: Mājokļu kopienas
       housing_subtitle: Kopmājokļi, ekociemati, dzīvokļu kooperatīvi un mājokļu īpašnieku biedrības.
@@ -3424,22 +3428,24 @@ lv:
   group_survey:
     describe_other: Kura kategorija vislabāk raksturo tavu organizāciju
     categories:
-      party: Politiskā partija
+      party: Politiskās partijas un kustības
       coop: Kooperatīvs
-      union: Arodbiedrība
+      union: Arodbiedrības
       board: Valdes un komitejas
       nonprofit: Bezpeļņas organizācija
-      membership: Dalīborganizācijas
+      membership: Klubi un biedrības
       professional: Profesionālo pakalpojumu uzņēmums
-      self_managing: Pašpārvaldītas komandas un kooperatīvi
+      self_managing: Uzņēmumi un kooperatīvi
       community: Kopienas grupa
       government: Valsts/pašvaldības iestāde
       cohousing: Mājokļu kopienas
       other: Cits
     category_descriptions:
       board: Bezpeļņas organizāciju, uzņēmumu vai kopienu valdes, padomes un darba grupas
-      membership: Biedrības, klubi, arodbiedrības, politiskās partijas un kustības
-      self_managing: Darbinieku kooperatīvi, kolektīvi un komandas, kas lēmumus pieņem ar padomu, piekrišanu vai balsojumu
+      membership: Sporta klubi, biedrības un federācijas
+      union: Arodbiedrības, nodaļas, pārstāvji un sarunu komandas
+      party: Politisko partiju nodaļas, kampaņas un sabiedriskās kustības
+      self_managing: Darbinieku kooperatīvi, kolektīvi un pašpārvaldes uzņēmumi, kas lemj ar padomu, piekrišanu vai balsošanu
       cohousing: Kopdzīves projekti, ekociemati, mājokļu kooperatīvi un māju īpašnieku biedrības
   calendar:
     attendance: Dalība

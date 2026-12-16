@@ -141,9 +141,13 @@ lt:
     demo_markets:
       boards_title: Valdybos ir komitetai
       boards_subtitle: Priimk sprendimus tarp posėdžių ir saugok įrašus, kuriais galės pasitikėti kita valdyba.
-      member_orgs_title: Narių organizacijos
-      member_orgs_subtitle: Asociacijos, klubai, profesinės sąjungos ir judėjimai, kuriuose kiekvienas narys turi balsą.
-      cooperatives_title: Savarankiškos komandos ir kooperatyvai
+      member_orgs_title: Klubai ir asociacijos
+      member_orgs_subtitle: Sporto klubai, narių asociacijos ir federacijos, kur kiekvienas narys turi balsą.
+      unions_title: Profesinės sąjungos
+      unions_subtitle: Skyriai, derybų komandos ir valdybos, priimančios sprendimus su kvorumu ir slaptu balsavimu.
+      parties_title: Politinės partijos ir judėjimai
+      parties_subtitle: Skyriai, tarybos ir delegatai, priimantys sprendimus kampanijos tempu su aiškiu protokolu.
+      cooperatives_title: Įmonės ir kooperatyvai
       cooperatives_subtitle: Komandos, kurios sprendžia tardamosi, sutikimu ar balsu, nelaukdamos vadovo.
       housing_title: Būsto bendruomenės
       housing_subtitle: Bendragyvenimas, ekogyvenvietės, būsto kooperatyvai ir namų bendrijos.
@@ -3425,22 +3429,24 @@ lt:
   group_survey:
     describe_other: Kuri kategorija geriausiai apibūdina tavo organizaciją
     categories:
-      party: Politinė partija
+      party: Politinės partijos ir judėjimai
       coop: Kooperatyvas
-      union: Profesinė sąjunga
+      union: Profesinės sąjungos
       board: Valdybos ir komitetai
       nonprofit: Ne pelno organizacija
-      membership: Narystės organizacijos
+      membership: Klubai ir asociacijos
       professional: Profesinių paslaugų įmonė
-      self_managing: Savivaldžios komandos ir kooperatyvai
+      self_managing: Įmonės ir kooperatyvai
       community: Bendruomenės grupė
       government: Valdžia / savivalda
       cohousing: Būsto bendruomenės
       other: Kita
     category_descriptions:
       board: Ne pelno organizacijų, įmonių ar bendruomenių valdybos, tarybos ir darbo grupės
-      membership: Asociacijos, klubai, profesinės sąjungos, politinės partijos ir judėjimai
-      self_managing: Darbuotojų kooperatyvai, kolektyvai ir komandos, priimančios sprendimus patarimu, sutikimu ar balsavimu
+      membership: Sporto klubai, narių asociacijos ir federacijos
+      union: Profesinės sąjungos, skyriai, atstovai ir derybų komandos
+      party: Politinių partijų skyriai, kampanijos ir pilietiniai judėjimai
+      self_managing: Darbuotojų kooperatyvai, kolektyvai ir savivaldžios įmonės, sprendžiančios patarimu, pritarimu ar balsavimu
       cohousing: Bendrabūtis, ekogyvenvietės, būsto kooperatyvai ir namų savininkų bendrijos
   calendar:
     attendance: Dalyvavimas

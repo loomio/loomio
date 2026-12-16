@@ -107,9 +107,13 @@ hr:
     demo_markets:
       boards_title: Odbori i povjerenstva
       boards_subtitle: Odlučujte između sastanaka i vodite zapisnik kojem sljedeći odbor može vjerovati.
-      member_orgs_title: Članske organizacije
-      member_orgs_subtitle: Udruge, klubovi, sindikati i pokreti u kojima svaki član ima pravo glasa.
-      cooperatives_title: Samoupravni timovi i zadruge
+      member_orgs_title: Klubovi i udruge
+      member_orgs_subtitle: Sportski klubovi, udruge članova i savezi u kojima svaki član ima glas.
+      unions_title: Sindikati
+      unions_subtitle: Podružnice, pregovarački timovi i izvršni odbori koji odlučuju s kvorumom i tajnim glasanjem.
+      parties_title: Političke stranke i pokreti
+      parties_subtitle: Ogranci, vijeća i delegati koji odlučuju u tempu kampanje uz jasan zapis.
+      cooperatives_title: Tvrtke i zadruge
       cooperatives_subtitle: Timovi koji odlučuju savjetovanjem, pristankom ili glasanjem, bez čekanja šefa.
       housing_title: Stambene zajednice
       housing_subtitle: Zajedničko stanovanje, ekosela, stambene zadruge i udruge suvlasnika.
@@ -2781,22 +2785,24 @@ hr:
   group_survey:
     describe_other: Odaberite kategoriju koja najbolje opisuje vašu grupu
     categories:
-      party: Politička stranka
+      party: Političke stranke i pokreti
       coop: Zadruga
-      union: Unija
+      union: Sindikati
       nonprofit: neprofitna
       professional: Tvrtka za profesionalne usluge
       community: Grupa zajednice
       government: Vlada/Lokalna uprava
       other: ostalo
       board: Odbori i povjerenstva
-      membership: Članske organizacije
-      self_managing: Samoupravni timovi i zadruge
+      membership: Klubovi i udruge
+      self_managing: Tvrtke i zadruge
       cohousing: Stambene zajednice
     category_descriptions:
       board: Odbori, vijeća i radne grupe neprofitnih organizacija, tvrtki ili zajednica
-      membership: Udruge, klubovi, sindikati, političke stranke i pokreti
-      self_managing: Radničke zadruge, kolektivi i timovi koji odlučuju savjetovanjem, pristankom ili glasanjem
+      membership: Sportski klubovi, udruge članova i savezi
+      union: Sindikati, podružnice, povjerenici i pregovarački timovi
+      party: Ogranci političkih stranaka, kampanje i građanski pokreti
+      self_managing: Radničke zadruge, kolektivi i samoupravne tvrtke koje odlučuju savjetovanjem, pristankom ili glasanjem
       cohousing: Zajedničko stanovanje, ekosela, stambene zadruge, zajednice suvlasnika i udruge vlasnika nekretnina
   report:
     start_on: Počnite dalje

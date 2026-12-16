@@ -115,9 +115,13 @@ fr:
     demo_markets:
       boards_title: Conseils et comités
       boards_subtitle: Décidez entre les réunions et gardez une trace fiable pour le conseil suivant.
-      member_orgs_title: Organisations de membres
-      member_orgs_subtitle: Associations, clubs, syndicats et mouvements où chaque membre a voix au chapitre.
-      cooperatives_title: Équipes autogérées et coopératives
+      member_orgs_title: Clubs et associations
+      member_orgs_subtitle: Clubs sportifs, associations de membres et fédérations où chacun a voix au chapitre.
+      unions_title: Syndicats
+      unions_subtitle: Sections, équipes de négociation et bureaux exécutifs qui décident avec quorum et vote à bulletin secret.
+      parties_title: Partis politiques et mouvements
+      parties_subtitle: Groupes locaux, conseils et délégués qui décident au rythme d’une campagne avec une trace claire.
+      cooperatives_title: Entreprises et coopératives
       cooperatives_subtitle: Des équipes qui décident par avis, consentement ou vote, sans attendre un chef.
       housing_title: Habitats collectifs
       housing_subtitle: Habitat participatif, écovillages, coopératives d’habitation et copropriétés.
@@ -2821,22 +2825,24 @@ fr:
   group_survey:
     describe_other: Quelle catégorie donneriez-vous à votre groupe ?
     categories:
-      party: Parti politique
+      party: Partis politiques et mouvements
       coop: Cooperative
-      union: Syndicat
+      union: Syndicats
       nonprofit: Organisme à but non lucratif ou ONG
       professional: Entreprise de services professionnels
       community: Groupe communautaire
       government: Gouvernement ou collectivités locales
       other: Autre
       board: Conseils et comités
-      membership: Organisations de membres
-      self_managing: Équipes et coopératives autogérées
+      membership: Clubs et associations
+      self_managing: Entreprises et coopératives
       cohousing: Communautés d’habitat
     category_descriptions:
       board: Conseils d’administration, conseils et groupes de travail d’associations, d’entreprises ou de communautés
-      membership: Associations, clubs, syndicats, partis politiques et mouvements
-      self_managing: Coopératives de travail, collectifs et équipes décidant par consultation, consentement ou vote
+      membership: Clubs sportifs, associations de membres et fédérations
+      union: Syndicats, sections locales, délégués et équipes de négociation
+      party: Sections de partis politiques, campagnes et mouvements citoyens
+      self_managing: Coopératives de travail, collectifs et entreprises autogérées décidant par avis, consentement ou vote
       cohousing: Habitats participatifs, écovillages, coopératives d’habitation, copropriétés et associations de propriétaires
   report:
     start_on: Démarrer

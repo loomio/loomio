@@ -107,9 +107,13 @@ nl_NL:
     demo_markets:
       boards_title: Besturen & commissies
       boards_subtitle: Neem besluiten tussen vergaderingen door en houd een verslag bij waarop het volgende bestuur kan vertrouwen.
-      member_orgs_title: Ledenorganisaties
-      member_orgs_subtitle: Verenigingen, clubs, vakbonden en bewegingen waar elk lid inspraak heeft.
-      cooperatives_title: Zelfsturende teams & coöperaties
+      member_orgs_title: "Clubs & verenigingen"
+      member_orgs_subtitle: Sportclubs, ledenverenigingen en federaties waar elk lid mee kan beslissen.
+      unions_title: Vakbonden
+      unions_subtitle: Afdelingen, onderhandelingsteams en besturen die besluiten nemen met quorum en geheime stemming.
+      parties_title: "Politieke partijen & bewegingen"
+      parties_subtitle: Afdelingen, raden en afgevaardigden die op campagnetempo beslissen met een helder verslag.
+      cooperatives_title: "Bedrijven & coöperaties"
       cooperatives_subtitle: Teams die besluiten via advies, consent of stemmen, zonder op een baas te wachten.
       housing_title: Woongemeenschappen
       housing_subtitle: Centraal wonen, ecodorpen, wooncoöperaties en verenigingen van eigenaren.
@@ -2804,22 +2808,24 @@ nl_NL:
   group_survey:
     describe_other: Welke categorie zou u uw groep geven?
     categories:
-      party: Politieke partij
+      party: "Politieke partijen & bewegingen"
       coop: Coöperatie
-      union: Vakbond
+      union: Vakbonden
       nonprofit: Zonder winstoogmerk of NGO
       professional: Professioneel dienstenbedrijf
       community: Community groep
       government: Overheid/lokale overheid
       other: Andere
       board: Besturen & commissies
-      membership: Ledenorganisaties
-      self_managing: Zelfsturende teams & coöperaties
+      membership: "Clubs & verenigingen"
+      self_managing: "Bedrijven & coöperaties"
       cohousing: Woongemeenschappen
     category_descriptions:
       board: Besturen, raden en werkgroepen van non-profits, bedrijven of gemeenschappen
-      membership: Verenigingen, clubs, vakbonden, politieke partijen en bewegingen
-      self_managing: Werknemerscoöperaties, collectieven en teams die besluiten via advies, consent of stemmen
+      membership: Sportclubs, ledenverenigingen en federaties
+      union: Vakbonden, afdelingen, kaderleden en onderhandelingsteams
+      party: Partijafdelingen, campagnes en maatschappelijke bewegingen
+      self_managing: Werkcoöperaties, collectieven en zelfsturende bedrijven die beslissen via advies, consent of stemming
       cohousing: Gemeenschappelijk wonen, ecodorpen, wooncoöperaties, VvE's en huiseigenarenverenigingen
   report:
     start_on: Begin op

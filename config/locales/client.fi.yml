@@ -107,9 +107,13 @@ fi:
     demo_markets:
       boards_title: Hallitukset ja toimikunnat
       boards_subtitle: Päätä kokousten välillä ja säilytä päätöshistoria, johon seuraava hallitus voi luottaa.
-      member_orgs_title: Jäsenjärjestöt
-      member_orgs_subtitle: Yhdistykset, seurat, liitot ja liikkeet, joissa jokainen jäsen pääsee vaikuttamaan.
-      cooperatives_title: Itseohjautuvat tiimit ja osuuskunnat
+      member_orgs_title: Seurat ja yhdistykset
+      member_orgs_subtitle: Urheiluseurat, jäsenyhdistykset ja liitot, joissa jokaisella jäsenellä on äänivalta.
+      unions_title: Ammattiliitot
+      unions_subtitle: Osastot, neuvotteluryhmät ja hallitukset, jotka päättävät päätösvaltaisuudella ja suljetuin äänestyksin.
+      parties_title: Puolueet ja liikkeet
+      parties_subtitle: Paikallisyhdistykset, valtuustot ja edustajat, jotka päättävät kampanjatahdissa selkeällä pöytäkirjalla.
+      cooperatives_title: Yritykset ja osuuskunnat
       cooperatives_subtitle: Tiimit, jotka päättävät neuvonpidolla, suostumuksella tai äänestämällä ilman pomon odottelua.
       housing_title: Asumisyhteisöt
       housing_subtitle: Yhteisöasuminen, ekokylät, asunto-osuuskunnat ja taloyhtiöt.
@@ -2777,22 +2781,24 @@ fi:
   group_survey:
     describe_other: Valitse ryhmääsi parhaiten kuvaava luokka
     categories:
-      party: Poliittinen puolue
+      party: Puolueet ja liikkeet
       coop: osuuskunta
-      union: liitto
+      union: Ammattiliitot
       nonprofit: Voittoa tavoittelematon
       professional: Ammattitaitoinen palveluyritys
       community: yhteisön ryhmä
       government: Hallitus/paikallinen hallinto
       other: Muut
       board: Hallitukset ja toimikunnat
-      membership: Jäsenpohjaiset järjestöt
-      self_managing: Itseohjautuvat tiimit ja osuuskunnat
+      membership: Seurat ja yhdistykset
+      self_managing: Yritykset ja osuuskunnat
       cohousing: Asuinyhteisöt
     category_descriptions:
       board: Järjestöjen, yritysten ja yhteisöjen hallitukset, neuvostot ja työryhmät
-      membership: Yhdistykset, kerhot, liitot, puolueet ja liikkeet
-      self_managing: Työosuuskunnat, kollektiivit ja tiimit, jotka päättävät neuvoja kysymällä, suostumuksella tai äänestämällä
+      membership: Urheiluseurat, jäsenyhdistykset ja liitot
+      union: Ammattiliitot, osastot, luottamusmiehet ja neuvotteluryhmät
+      party: Puolueosastot, kampanjat ja kansalaisliikkeet
+      self_managing: Työosuuskunnat, kollektiivit ja itseohjautuvat yritykset, jotka päättävät neuvojen, suostumuksen tai äänestyksen avulla
       cohousing: Yhteisöasuminen, ekokylät, asunto-osuuskunnat, taloyhtiöt ja asunnonomistajien yhdistykset
   report:
     start_on: Aloittaa

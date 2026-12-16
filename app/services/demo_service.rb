@@ -8,6 +8,8 @@ class DemoService
     "cooperatives" => "demo-cooperatives",
     "boards" => "demo-boards",
     "member_orgs" => "demo-member-orgs",
+    "unions" => "demo-unions",
+    "parties" => "demo-parties",
     "housing" => "demo-housing"
   }.freeze
   TEMPLATE_KEYS = PUBLIC_SHOWCASE_HANDLES.keys.freeze
@@ -19,6 +21,8 @@ class DemoService
     "demo-cooperatives" => "cooperatives",
     "demo-boards" => "boards",
     "demo-member-orgs" => "member_orgs",
+    "demo-unions" => "unions",
+    "demo-parties" => "parties",
     "demo-housing" => "housing"
   }.freeze
 

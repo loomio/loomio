@@ -108,9 +108,13 @@ zh_TW:
     demo_markets:
       boards_title: 董事會與委員會
       boards_subtitle: 在會議之間做出決策，並保留下屆董事會可信賴的紀錄。
-      member_orgs_title: 成員組織
-      member_orgs_subtitle: 讓每位成員都有發言權的協會、社團、工會與社會運動。
-      cooperatives_title: 自主管理團隊與合作社
+      member_orgs_title: 俱樂部與協會
+      member_orgs_subtitle: 讓每位成員都能發聲的運動俱樂部、會員協會和聯合會。
+      unions_title: 工會
+      unions_subtitle: 透過法定人數與不記名投票做出決策的分會、談判團隊和執行委員會。
+      parties_title: 政黨與社會運動
+      parties_subtitle: 以競選與行動節奏做出決策並保留清晰紀錄的地方分會、理事會和代表。
+      cooperatives_title: 企業與合作社
       cooperatives_subtitle: 無需等待主管，透過徵詢意見、同意或投票來做決策的團隊。
       housing_title: 住宅社區
       housing_subtitle: 共居社區、生態村、住宅合作社與社區管委會。
@@ -2805,22 +2809,24 @@ zh_TW:
   group_survey:
     describe_other: 您的群組是哪種分類？
     categories:
-      party: 政黨
+      party: 政黨與社會運動
       coop: 合作社
-      union: 聯盟
+      union: 工會
       nonprofit: 非營利組織或非政府組織
       professional: 專業服務公司
       community: 社群團體
       government: 政府／地方政府
       other: 其他
       board: 董事會與委員會
-      membership: 成員制組織
-      self_managing: 自主管理團隊與合作社
+      membership: 俱樂部與協會
+      self_managing: 企業與合作社
       cohousing: 居住社群
     category_descriptions:
       board: 非營利組織、公司或社群的董理事會、議事會與工作小組
-      membership: 協會、社團、工會、政黨與社會運動
-      self_managing: 勞動合作社、集體組織，以及透過徵詢建議、同意或投票做決定的團隊
+      membership: 運動俱樂部、會員協會和聯合會
+      union: 工會、分會、工會代表和團體協商團隊
+      party: 政黨地方分會、競選活動和草根社會運動
+      self_managing: 透過建議、同意或投票做出決策的工人合作社、集體和自主管理企業
       cohousing: 共居社區、生態村、住宅合作社、公寓大廈管委會與屋主協會
   report:
     start_on: 開始

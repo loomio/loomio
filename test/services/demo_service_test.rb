@@ -262,6 +262,18 @@ class DemoServiceTest < ActiveSupport::TestCase
     assert_equal "All Hands Sailing Club", member_orgs.name
     stv_poll = member_orgs.polls.find_by!(poll_type: "stv")
     assert_equal 50, stv_poll.quorum_pct
+
+    unions = DemoService.take_demo(actor, template_key: "unions")
+    assert_equal "Open Book Teachers Union", unions.name
+    union_stv = unions.polls.find_by!(poll_type: "stv")
+    assert_equal 50, union_stv.quorum_pct
+    assert unions.polls.exists?(poll_type: "ranked_choice")
+
+    parties = DemoService.take_demo(actor, template_key: "parties")
+    assert_equal "Open Loop Party", parties.name
+    assert parties.polls.exists?(poll_type: "ranked_choice")
+    assert parties.polls.exists?(poll_type: "meeting")
+    assert parties.polls.exists?(quorum_pct: 51)
   end
 
   test "public showcase groups refresh atomically at stable handles" do

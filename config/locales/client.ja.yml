@@ -106,9 +106,13 @@ ja:
     demo_markets:
       boards_title: 理事会・委員会
       boards_subtitle: 会議の合間に意思決定を行い、次の理事会も信頼できる記録を残せます。
-      member_orgs_title: 会員制組織
-      member_orgs_subtitle: すべてのメンバーが発言できる協会、クラブ、労働組合、社会運動向けです。
-      cooperatives_title: 自律型チーム・協同組合
+      member_orgs_title: クラブ・協会
+      member_orgs_subtitle: すべての会員が発言できるスポーツクラブ、会員制協会、連盟向け。
+      unions_title: 労働組合
+      unions_subtitle: 定足数と無記名投票を使って意思決定する支部、交渉チーム、執行委員会向け。
+      parties_title: 政党・社会運動
+      parties_subtitle: 明確な記録を残しながら選挙・キャンペーンのスピードで意思決定する支部、評議会、代議員向け。
+      cooperatives_title: 企業・協同組合
       cooperatives_subtitle: 上司の判断を待たず、助言・同意・投票で意思決定を行うチーム向けです。
       housing_title: 居住コミュニティ
       housing_subtitle: コハウジング、エコビレッジ、住宅協同組合、管理組合向けです。
@@ -2775,23 +2779,25 @@ ja:
     front_page: 表紙
   group_survey:
     categories:
-      party: 政治団体
+      party: 政党・社会運動
       coop: 協同組合
-      union: 連合
+      union: 労働組合
       nonprofit: 非営利
       professional: 専門サービス会社
       community: コミュニティグループ
       government: 政府・地方自治体
       other: その他
       board: 理事会・委員会
-      membership: メンバー制の団体
-      self_managing: 自主管理チーム・協同組合
+      membership: クラブ・協会
+      self_managing: 企業・協同組合
       cohousing: 住まいのコミュニティ
     describe_other: あなたの組織に最も当てはまるカテゴリーはどれですか
     category_descriptions:
       board: 非営利団体・企業・地域の理事会、評議会、作業部会
-      membership: 協会、クラブ、労働組合、政党、社会運動
-      self_managing: 助言、同意、投票で意思決定する労働者協同組合、共同体、チーム
+      membership: スポーツクラブ、会員制協会、連盟
+      union: 労働組合、支部、組合役員、団体交渉チーム
+      party: 政党の支部、キャンペーン、草の根の社会運動
+      self_managing: アドバイスプロセス・同意・投票で意思決定するワーカーズコープ、コレクティブ、自律分散型企業
       cohousing: コハウジング、エコビレッジ、住宅協同組合、マンション管理組合、住宅所有者組合
   report:
     start_on: 開始する

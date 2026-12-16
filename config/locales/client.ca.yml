@@ -107,9 +107,13 @@ ca:
     demo_markets:
       boards_title: Juntes i comitès
       boards_subtitle: Pren decisions entre reunions i mantén un registre fiable per a la junta següent.
-      member_orgs_title: Organitzacions de membres
-      member_orgs_subtitle: Associacions, clubs, sindicats i moviments on cada membre té veu.
-      cooperatives_title: Equips autogestionats i cooperatives
+      member_orgs_title: Clubs i associacions
+      member_orgs_subtitle: Clubs esportius, associacions de socis i federacions on tothom té veu.
+      unions_title: Sindicats
+      unions_subtitle: Seccions, equips negociadors i comitès executius que decideixen amb quòrum i vot secret.
+      parties_title: Partits polítics i moviments
+      parties_subtitle: Agrupacions, consells i delegats que decideixen al ritme de campanya amb un registre clar.
+      cooperatives_title: Empreses i cooperatives
       cooperatives_subtitle: Equips que decideixen per consell, consentiment o vot, sense esperar cap superior.
       housing_title: Comunitats d'habitatge
       housing_subtitle: Cohabitatge, ecoaldees, cooperatives d'habitatge i comunitats de propietaris.
@@ -2804,22 +2808,24 @@ ca:
   group_survey:
     describe_other: Seleccioneu la categoria que millor descrigui el vostre grup
     categories:
-      party: Partit polític
+      party: Partits polítics i moviments
       coop: Cooperativa
-      union: Unió
+      union: Sindicats
       nonprofit: Sense ànim de lucre
       professional: Empresa de serveis professionals
       community: Comunitat
       government: Govern/Govern local
       other: Altres
       board: Juntes i comitès
-      membership: Organitzacions de membres
-      self_managing: Equips i cooperatives autogestionats
+      membership: Clubs i associacions
+      self_managing: Empreses i cooperatives
       cohousing: Comunitats d'habitatge
     category_descriptions:
       board: Juntes, consells i grups de treball d'entitats sense ànim de lucre, empreses o comunitats
-      membership: Associacions, clubs, sindicats, partits polítics i moviments
-      self_managing: Cooperatives de treball, col·lectius i equips que decideixen per consell, consentiment o vot
+      membership: Clubs esportius, associacions de socis i federacions
+      union: Sindicats, seccions, delegats sindicals i equips negociadors
+      party: Agrupacions de partits polítics, campanyes i moviments ciutadans
+      self_managing: Cooperatives de treball, col·lectius i empreses autogestionades que decideixen per consell, consentiment o votació
       cohousing: Cohabitatge, ecoviles, cooperatives d'habitatge, comunitats i associacions de propietaris
   report:
     start_on: Comença

@@ -109,9 +109,13 @@ hu:
     demo_markets:
       boards_title: Elnökségek és bizottságok
       boards_subtitle: Dönts az ülések között is, és hagyj megbízható nyilvántartást a következő elnökségnek.
-      member_orgs_title: Tagszervezetek
-      member_orgs_subtitle: Egyesületek, klubok, szakszervezetek és mozgalmak, ahol minden tagnak van beleszólása.
-      cooperatives_title: Önszerveződő csapatok és szövetkezetek
+      member_orgs_title: Klubok és egyesületek
+      member_orgs_subtitle: Sportklubok, tagsági egyesületek és szövetségek, ahol minden tag beleszólhat.
+      unions_title: Szakszervezetek
+      unions_subtitle: Alapszervezetek, tárgyalócsoportok és elnökségek határozatképességgel és titkos szavazással.
+      parties_title: Politikai pártok és mozgalmak
+      parties_subtitle: Helyi szervezetek, tanácsok és küldöttek, amelyek kampánytempóban, átlátható jegyzőkönyvvel döntenek.
+      cooperatives_title: Vállalatok és szövetkezetek
       cooperatives_subtitle: Csapatok, amelyek tanácsadás, beleegyezés vagy szavazat alapján döntenek, főnökre várás nélkül.
       housing_title: Lakóközösségek
       housing_subtitle: Közösségi lakhatás, ökofalvak, lakásszövetkezetek és társasházak.
@@ -2788,22 +2792,24 @@ hu:
   group_survey:
     describe_other: Milyen kategóriába esik az általad képviselt csoport?
     categories:
-      party: Párt
+      party: Politikai pártok és mozgalmak
       coop: Szövetkezet
-      union: Szakszervezet
+      union: Szakszervezetek
       nonprofit: Nonprofit vagy nem kormányzati szerv
       professional: Professzionális szolgáltató cég
       community: Közösségi csoport
       government: Önkormányzat / Helyi önkormányzat
       other: Egyéb
       board: Testületek és bizottságok
-      membership: Tagsági szervezetek
-      self_managing: Önirányító csapatok és szövetkezetek
+      membership: Klubok és egyesületek
+      self_managing: Vállalatok és szövetkezetek
       cohousing: Lakóközösségek
     category_descriptions:
       board: Nonprofit, vállalati vagy közösségi testületek, tanácsok és munkacsoportok
-      membership: Egyesületek, klubok, szakszervezetek, politikai pártok és mozgalmak
-      self_managing: Dolgozói szövetkezetek, kollektívák és tanácskéréssel, beleegyezéssel vagy szavazatokkal döntő csapatok
+      membership: Sportklubok, tagsági egyesületek és szövetségek
+      union: Szakszervezetek, alapszervezetek, bizalmiak és tárgyalócsoportok
+      party: Pártszervezetek, kampányok és alulról szerveződő mozgalmak
+      self_managing: Munkásszövetkezetek, kollektívák és önirányító vállalatok, amelyek tanácsadással, beleegyezéssel vagy szavazással döntenek
       cohousing: Közösségi lakhatás, ökofalvak, lakásszövetkezetek, társasházak és lakástulajdonosi egyesületek
   report:
     start_on: Kezdje el

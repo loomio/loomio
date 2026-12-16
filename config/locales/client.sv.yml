@@ -107,9 +107,13 @@ sv:
     demo_markets:
       boards_title: Styrelser & kommittéer
       boards_subtitle: Besluta mellan möten och för ett protokoll som nästa styrelse kan lita på.
-      member_orgs_title: Medlemsorganisationer
-      member_orgs_subtitle: Föreningar, klubbar, fackförbund och rörelser där varje medlem får komma till tals.
-      cooperatives_title: Självstyrande team & kooperativ
+      member_orgs_title: Klubbar och föreningar
+      member_orgs_subtitle: Idrottsklubbar, medlemsföreningar och förbund där varje medlem har en röst.
+      unions_title: Fackföreningar
+      unions_subtitle: Avdelningar, förhandlingsgrupper och styrelser som beslutar med beslutförhet och sluten omröstning.
+      parties_title: Politiska partier och rörelser
+      parties_subtitle: Lokalavdelningar, råd och ombud som fattar beslut i kampanjtempo med ett tydligt protokoll.
+      cooperatives_title: Företag och kooperativ
       cooperatives_subtitle: Team som beslutar genom råd, samtycke eller röstning, utan att vänta på en chef.
       housing_title: Boendegemenskaper
       housing_subtitle: Kollektivhus, ekobyar, bostadsrättsföreningar och samfälligheter.
@@ -2785,22 +2789,24 @@ sv:
   group_survey:
     describe_other: Välj den kategori som bäst beskriver din grupp
     categories:
-      party: Politiskt parti
+      party: Politiska partier och rörelser
       coop: Kooperativ
-      union: Union
+      union: Fackföreningar
       nonprofit: Ideell organisation
       professional: Professionellt serviceföretag
       community: Gemenskap grupp
       government: Regering/Lokalförvaltning
       other: Andra
       board: Styrelser och kommittéer
-      membership: Medlemsorganisationer
-      self_managing: Självstyrande team och kooperativ
+      membership: Klubbar och föreningar
+      self_managing: Företag och kooperativ
       cohousing: Boendegemenskaper
     category_descriptions:
       board: Styrelser, råd och arbetsgrupper i föreningar, företag och lokalsamhällen
-      membership: Föreningar, klubbar, fackförbund, politiska partier och rörelser
-      self_managing: Arbetskooperativ, kollektiv och team som fattar beslut genom råd, samtycke eller röstning
+      membership: Idrottsklubbar, medlemsföreningar och förbund
+      union: Fackföreningar, avdelningar, förtroendevalda och förhandlingsgrupper
+      party: Partiavdelningar, kampanjer och gräsrotsrörelser
+      self_managing: Arbetarkooperativ, kollektiv och självstyrande företag som beslutar genom råd, samtycke eller omröstning
       cohousing: Kollektivhus, ekobyar, bostadskooperativ, bostadsrätts- och villaägarföreningar
   report:
     start_on: Börja på

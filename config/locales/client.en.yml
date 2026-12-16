@@ -135,9 +135,13 @@ en:
     demo_markets:
       boards_title: Boards & committees
       boards_subtitle: Decide between meetings and keep a record the next board can trust.
-      member_orgs_title: Member organizations
-      member_orgs_subtitle: Associations, clubs, unions and movements where every member gets a say.
-      cooperatives_title: Self-managing teams & co-ops
+      member_orgs_title: Clubs & associations
+      member_orgs_subtitle: Sports clubs, member associations and federations where every member gets a say.
+      unions_title: Unions
+      unions_subtitle: Branches, bargaining teams and executive committees deciding with quorum and secret ballots.
+      parties_title: Political parties & movements
+      parties_subtitle: Chapters, councils and delegates deciding at campaign speed with a clear record.
+      cooperatives_title: Companies & co-ops
       cooperatives_subtitle: Teams that decide by advice, consent or vote, without waiting for a boss.
       housing_title: Housing communities
       housing_subtitle: Cohousing, ecovillages, housing co-ops and homeowner associations.
@@ -3439,22 +3443,24 @@ en:
   group_survey:
     describe_other: Which category best describes your organization
     categories:
-      party: Political party
+      party: Political parties & movements
       coop: Cooperative
-      union: Union
+      union: Unions
       board: Boards & committees
       nonprofit: Nonprofit
-      membership: Member organizations
+      membership: Clubs & associations
       professional: Professional service company
-      self_managing: Self-managing teams & co-ops
+      self_managing: Companies & co-ops
       community: Community group
       government: Government/Local Government
       cohousing: Housing communities
       other: Other
     category_descriptions:
       board: Nonprofit, company or community boards, councils and working groups
-      membership: Associations, clubs, unions, political parties and movements
-      self_managing: Worker co-ops, collectives, and teams deciding by advice, consent or vote
+      membership: Sports clubs, member associations and federations
+      union: Labor unions, branches, stewards and bargaining teams
+      party: Political party chapters, campaigns and grassroots movements
+      self_managing: Worker co-ops, collectives and self-managing companies deciding by advice, consent or vote
       cohousing: Cohousing, ecovillages, housing co-ops, strata and homeowner associations
 
   calendar:

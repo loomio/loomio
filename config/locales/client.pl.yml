@@ -107,9 +107,13 @@ pl:
     demo_markets:
       boards_title: Zarządy i komisje
       boards_subtitle: Podejmuj decyzje między spotkaniami i prowadź zapis, któremu zaufa kolejny zarząd.
-      member_orgs_title: Organizacje członkowskie
-      member_orgs_subtitle: Stowarzyszenia, kluby, związki i ruchy, w których każdy członek ma głos.
-      cooperatives_title: Zespoły samorządne i spółdzielnie
+      member_orgs_title: Kluby i stowarzyszenia
+      member_orgs_subtitle: Kluby sportowe, stowarzyszenia członkowskie i federacje, w których każdy ma głos.
+      unions_title: Związki zawodowe
+      unions_subtitle: Oddziały, zespoły negocjacyjne i zarządy podejmujące decyzje z kworum i tajnym głosowaniem.
+      parties_title: Partie polityczne i ruchy
+      parties_subtitle: Koła, rady i delegaci podejmujący decyzje w tempie kampanii z przejrzystym protokołem.
+      cooperatives_title: Firmy i spółdzielnie
       cooperatives_subtitle: Zespoły, które decydują przez konsultacje, zgodę lub głosowanie, bez czekania na szefa.
       housing_title: Wspólnoty mieszkaniowe
       housing_subtitle: Cohousing, ekowioski, spółdzielnie i wspólnoty mieszkaniowe.
@@ -2804,22 +2808,24 @@ pl:
   group_survey:
     describe_other: Jaką kategorię nadałbyś swojej grupie?
     categories:
-      party: Partia polityczna
+      party: Partie polityczne i ruchy
       coop: Spółdzielnia
-      union: Unia
+      union: Związki zawodowe
       nonprofit: Organizacja non-profit lub organizacja pozarządowa
       professional: Profesjonalna firma usługowa
       community: Grupa społecznościowa
       government: Rząd/Samorząd lokalny
       other: Inne
       board: Zarządy i komisje
-      membership: Organizacje członkowskie
-      self_managing: Samorządne zespoły i spółdzielnie
+      membership: Kluby i stowarzyszenia
+      self_managing: Firmy i spółdzielnie
       cohousing: Społeczności mieszkaniowe
     category_descriptions:
       board: Zarządy, rady i grupy robocze organizacji non-profit, firm i społeczności
-      membership: Stowarzyszenia, kluby, związki zawodowe, partie polityczne i ruchy społeczne
-      self_managing: Spółdzielnie pracy, kolektywy i zespoły decydujące przez konsultacje, zgodę lub oddawanie głosów
+      membership: Kluby sportowe, stowarzyszenia członkowskie i federacje
+      union: Związki zawodowe, oddziały, przedstawiciele i zespoły negocjacyjne
+      party: Koła partii politycznych, kampanie i ruchy społeczne
+      self_managing: Spółdzielnie pracy, kolektywy i samozarządzające się firmy decydujące przez konsultacje, zgodę lub głosowanie
       cohousing: Cohousing, ekowioski, spółdzielnie i wspólnoty mieszkaniowe oraz stowarzyszenia właścicieli domów
   report:
     start_on: Zaczynaj na

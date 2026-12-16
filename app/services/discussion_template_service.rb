@@ -74,6 +74,8 @@ class DiscussionTemplateService
     names = {
       board:         ['blank', 'practice_thread', 'approve_a_document', 'prepare_for_a_meeting', 'funding_decision'],
       membership:    ['blank', 'practice_thread', 'share_links_and_info', 'decision_by_consensus', 'elect_a_governance_position'],
+      union:         ['blank', 'practice_thread', 'approve_a_document', 'decision_by_consensus', 'elect_a_governance_position'],
+      party:         ['blank', 'practice_thread', 'share_links_and_info', 'decision_by_consensus', 'elect_a_governance_position'],
       self_managing: ['blank', 'practice_thread', 'advice_process', 'consent_process'],
       other:         ['blank', 'practice_thread', 'approve_a_document', 'advice_process', 'consent_process'],
     }.with_indifferent_access.fetch(category, fallbacks)

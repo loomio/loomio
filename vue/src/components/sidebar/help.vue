@@ -2,6 +2,14 @@
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
+import {
+  mdiAccountGroup,
+  mdiAccountTie,
+  mdiBullhornOutline,
+  mdiHandshakeOutline,
+  mdiHomeCityOutline,
+  mdiVoteOutline
+} from '@mdi/js';
 import { manualUrl } from '@/shared/helpers/manual_url';
 
 import AppConfig from '@/shared/services/app_config';
@@ -27,25 +35,37 @@ const showContact = computed(() => AppConfig.features.app.show_contact);
 const demoMarkets = computed(() => [
   {
     key: 'boards',
-    icon: 'mdi-account-tie',
+    icon: mdiAccountTie,
     title: t('templates.demo_markets.boards_title'),
     subtitle: t('templates.demo_markets.boards_subtitle')
   },
   {
     key: 'member_orgs',
-    icon: 'mdi-account-group',
+    icon: mdiAccountGroup,
     title: t('templates.demo_markets.member_orgs_title'),
     subtitle: t('templates.demo_markets.member_orgs_subtitle')
   },
   {
+    key: 'unions',
+    icon: mdiBullhornOutline,
+    title: t('templates.demo_markets.unions_title'),
+    subtitle: t('templates.demo_markets.unions_subtitle')
+  },
+  {
+    key: 'parties',
+    icon: mdiVoteOutline,
+    title: t('templates.demo_markets.parties_title'),
+    subtitle: t('templates.demo_markets.parties_subtitle')
+  },
+  {
     key: 'cooperatives',
-    icon: 'mdi-handshake-outline',
+    icon: mdiHandshakeOutline,
     title: t('templates.demo_markets.cooperatives_title'),
     subtitle: t('templates.demo_markets.cooperatives_subtitle')
   },
   {
     key: 'housing',
-    icon: 'mdi-home-city-outline',
+    icon: mdiHomeCityOutline,
     title: t('templates.demo_markets.housing_title'),
     subtitle: t('templates.demo_markets.housing_subtitle')
   }

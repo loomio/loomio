@@ -107,9 +107,13 @@ sl:
     demo_markets:
       boards_title: Odbori in komisije
       boards_subtitle: Odločajte se med sestanki in vodite zapis, ki mu bo lahko zaupal tudi naslednji odbor.
-      member_orgs_title: Članske organizacije
-      member_orgs_subtitle: Društva, klubi, sindikati in gibanja, kjer ima vsak član besedo.
-      cooperatives_title: Samoupravne ekipe in zadruge
+      member_orgs_title: Klubi in društva
+      member_orgs_subtitle: Športni klubi, članska društva in zveze, kjer ima vsak član svoj glas.
+      unions_title: Sindikati
+      unions_subtitle: Podružnice, pogajalske skupine in izvršni odbori, ki odločajo s kvorumom in tajnim glasovanjem.
+      parties_title: Politične stranke in gibanja
+      parties_subtitle: Lokalni odbori, sveti in delegati, ki odločajo v tempu kampanje z jasnim zapisnikom.
+      cooperatives_title: Podjetja in zadruge
       cooperatives_subtitle: Ekipe, ki se odločajo s posvetovanjem, privolitvijo ali glasovanjem, ne da bi čakale na šefa.
       housing_title: Stanovanjske skupnosti
       housing_subtitle: Skupnostno bivanje, ekovasi, stanovanjske zadruge in združenja etažnih lastnikov.
@@ -2777,22 +2781,24 @@ sl:
   group_survey:
     describe_other: Izberite kategorijo, ki najbolje opisuje vašo skupino
     categories:
-      party: Politična stranka
+      party: Politične stranke in gibanja
       coop: Zadruga
-      union: zveza
+      union: Sindikati
       nonprofit: Neprofitna
       professional: Podjetje za profesionalne storitve
       community: Skupina za skupnost
       government: Vlada/lokalna uprava
       other: Drugo
       board: Odbori in komisije
-      membership: Članske organizacije
-      self_managing: Samoupravne ekipe in zadruge
+      membership: Klubi in društva
+      self_managing: Podjetja in zadruge
       cohousing: Stanovanjske skupnosti
     category_descriptions:
       board: Odbori, sveti in delovne skupine neprofitnih organizacij, podjetij ali skupnosti
-      membership: Društva, klubi, sindikati, politične stranke in gibanja
-      self_managing: Delavske zadruge, kolektivi in ekipe, ki odločajo s posvetovanjem, privolitvijo ali glasovanjem
+      membership: Športni klubi, članska društva in zveze
+      union: Sindikati, podružnice, zaupniki in pogajalske skupine
+      party: Lokalni odbori političnih strank, kampanje in ljudska gibanja
+      self_managing: Delavske zadruge, kolektivi in samoupravna podjetja, ki odločajo s posvetom, soglasjem ali glasovanjem
       cohousing: Sobivanjske skupnosti, ekovasi, stanovanjske zadruge, skupnosti etažnih lastnikov in združenja lastnikov stanovanj
   report:
     start_on: Začni naprej
