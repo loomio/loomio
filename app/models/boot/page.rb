@@ -27,8 +27,6 @@ module Boot
           params = {status: 'vote', limit: 100, offset: 0}
           polls = PollQuery.filter(chain: PollQuery.relevant_to(user: @user), params: params, user: @user).order(created_at: :desc, id: :desc)
           add('polls', params, polls.limit(100), PollSerializer, total: polls.count)
-        when 'inbox'
-          add_topics({unread: 1, per: 50}, limit: 50)
         end
       end
 

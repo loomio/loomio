@@ -136,7 +136,6 @@ export default {
         case '/email_preferences': return true;
         case '/dashboard': return true;
         case '/notifications': return true;
-        case '/inbox':
         case '/profile':
         case '/polls':
         case '/p/new':

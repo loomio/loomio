@@ -2,7 +2,6 @@ import DashboardPage from './components/dashboard/page';
 import GroupPage from './components/group/page.vue';
 import TopicPage from './components/topic/page';
 
-const InboxPage = () => import('./components/inbox/page');
 const DashboardPeoplePage = () => import('./components/dashboard/people_page.vue');
 const NotificationsPage = () => import('./components/notifications/page');
 const ExplorePage = () => import('./components/explore/page');
@@ -107,7 +106,7 @@ const router = createRouter({
       ]
     },
     {path: '/notifications', component: NotificationsPage},
-    {path: '/inbox', component: InboxPage },
+    {path: '/inbox', redirect: to => ({ path: '/dashboard', query: { ...to.query, unread: '1' } })},
     {path: '/explore', component: ExplorePage},
     {path: '/profile', redirect: '/settings/profile'},
     {path: '/settings', component: SettingsPage},

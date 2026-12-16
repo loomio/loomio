@@ -62,10 +62,6 @@ export default class UserModel extends BaseModel {
     return filter(this.groups(), group => !group.parentId);
   }
 
-  inboxGroups() {
-    return flatten([this.parentGroups(), this.orphanSubgroups()]);
-  }
-
   allThreads() {
     return flatten(this.groups().map(group => group.discussions())
     );

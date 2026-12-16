@@ -511,7 +511,10 @@ Rails.application.routes.draw do
   get 'try'                                => 'application#index', as: :start_trial
   get 'dashboard'                          => 'application#index', as: :dashboard
   get 'dashboard/:filter'                  => 'application#index'
-  get 'inbox'                              => 'application#index', as: :inbox
+  get 'inbox'                              => redirect { |_params, request|
+    query = Rack::Utils.parse_nested_query(request.query_string).merge('unread' => '1')
+    "/dashboard?#{query.to_query}"
+  }, as: :inbox
   get 'groups'                             => 'application#index', as: :groups
   get 'polls'                              => 'application#index', as: :polls
   get 'report'                             => 'application#index', as: :report

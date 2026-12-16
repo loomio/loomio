@@ -9,41 +9,36 @@ class InitialPageDataTest < ActionDispatch::IntegrationTest
     @saved_env.each { |key, value| value.nil? ? ENV.delete(key) : ENV[key] = value }
   end
 
-  test 'dashboard and inbox embed exactly the authorized API responses for members guests and revoked users' do
+  test 'dashboard embeds exactly the authorized API responses for members guests and revoked users' do
     %i[member_normal guest_normal guest_admin_normal former_member_loud former_guest_loud server_admin].each do |role|
       authenticate(users(role))
-      ['/dashboard', '/inbox'].each do |path|
-        get path, headers: browser_headers
+      get '/dashboard', headers: browser_headers
+      assert_response :success
+      assert_equal 'no-store', response.headers['Cache-Control']
+      data = initial_data
+      assert_equal users(role).id, data['boot']['current_user_id']
+      assert_equal %w[/api/v1/topics /api/v1/polls], data['requests'].pluck('path')
+
+      data['requests'].each do |request|
+        get request['path'], params: request['params'], as: :json
         assert_response :success
-        assert_equal 'no-store', response.headers['Cache-Control']
-        data = initial_data
-        assert_equal users(role).id, data['boot']['current_user_id']
-        expected_paths = path == '/dashboard' ? %w[/api/v1/topics /api/v1/polls] : ['/api/v1/topics']
-        assert_equal expected_paths, data['requests'].pluck('path')
+        assert_equal response.parsed_body, request['records'], "#{role}: /dashboard #{request['path']} #{request['params']}"
+      end
 
-        data['requests'].each do |request|
-          get request['path'], params: request['params'], as: :json
-          assert_response :success
-          assert_equal response.parsed_body, request['records'], "#{role}: #{path} #{request['path']} #{request['params']}"
-        end
-
-        if %i[former_member_loud former_guest_loud server_admin].include?(role)
-          topic_ids = data['requests'].flat_map { |request| request['records'].fetch('topics', []).pluck('id') }
-          refute_includes topic_ids, topics(:discussion_topic).id
-          refute_includes topic_ids, topics(:direct_topic).id
-        end
+      if %i[former_member_loud former_guest_loud server_admin].include?(role)
+        topic_ids = data['requests'].flat_map { |request| request['records'].fetch('topics', []).pluck('id') }
+        refute_includes topic_ids, topics(:discussion_topic).id
+        refute_includes topic_ids, topics(:direct_topic).id
       end
       delete '/api/v1/sessions', as: :json
     end
   end
 
   test 'signed out list pages contain only boot configuration and no personal records' do
-    ['/dashboard', '/inbox'].each do |path|
-      get path, headers: browser_headers
-      assert_response :success
-      assert_nil initial_data['boot']['current_user_id']
-      assert_empty initial_data['requests']
-    end
+    get '/dashboard', headers: browser_headers
+    assert_response :success
+    assert_nil initial_data['boot']['current_user_id']
+    assert_empty initial_data['requests']
   end
 
   test 'ordinary discussion opens preload the beginning even when the reader has unread replies' do
@@ -158,14 +153,23 @@ class InitialPageDataTest < ActionDispatch::IntegrationTest
     assert_select '#initial-data', count: 0
   end
 
-  test 'inbox excludes read and dismissed threads while dashboard retains them' do
+  test 'inbox redirects to dashboard unread filter while preserving query parameters' do
+    get '/inbox', headers: browser_headers
+    assert_redirected_to '/dashboard?unread=1'
+
+    get '/inbox?tag=Planning', headers: browser_headers
+    assert_redirected_to '/dashboard?tag=Planning&unread=1'
+  end
+
+  test 'unread topics filter excludes read and dismissed threads while dashboard retains them' do
     user = users(:member_normal)
     authenticate(user)
     reader = TopicReader.for(user: user, topic: topics(:discussion_topic))
     reader.update!(last_read_at: Time.current, dismissed_at: Time.current)
 
-    get '/inbox', headers: browser_headers
-    assert_empty page_topics.select { |topic| topic['id'] == topics(:discussion_topic).id }
+    get '/api/v1/topics', params: {unread: 1}, as: :json
+    assert_response :success
+    assert_empty response.parsed_body['topics'].select { |topic| topic['id'] == topics(:discussion_topic).id }
     get '/dashboard', headers: browser_headers
     assert_includes page_topics.pluck('id'), topics(:discussion_topic).id
   end

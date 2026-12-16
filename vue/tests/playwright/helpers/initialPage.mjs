@@ -6,7 +6,7 @@ export async function blockMainContentRequests(page, {group = false} = {}) {
     const url = new URL(route.request().url());
     const params = url.searchParams;
     const currentPath = new URL(page.url()).pathname;
-    const topicListPage = group || ['/dashboard', '/inbox'].includes(currentPath);
+    const topicListPage = group || currentPath === '/dashboard';
     // Other pages warm the dashboard's unfiltered list after startup. Keep
     // intercepting the dashboard's own list and all filtered/group queries.
     const dashboardWarmup = currentPath !== '/dashboard' &&

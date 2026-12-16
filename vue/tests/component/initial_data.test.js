@@ -67,7 +67,7 @@ describe('initial response data', () => {
     const router = createRouter({history: createMemoryHistory(), routes: [
       {path: '/', redirect: '/dashboard'},
       {path: '/dashboard', component: {}},
-      {path: '/inbox', component: {}}
+      {path: '/notifications', component: {}}
     ]});
     router.afterEach(clearInitialDataAfterNavigation);
     await router.replace('/');
@@ -86,7 +86,7 @@ describe('initial response data', () => {
     embed();
     const {takeInitialResponse} = await import('@/shared/services/initial_data');
     const router = await initialRouter();
-    await router.push('/inbox');
+    await router.push('/notifications');
     expect(takeInitialResponse(path, params)).toBeUndefined();
     await router.push('/dashboard');
     expect(takeInitialResponse(path, params)).toBeUndefined();
