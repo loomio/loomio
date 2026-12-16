@@ -6,11 +6,13 @@ The **Permissions** tab controls what members can do in the group and, for non-s
 
 ![Group permission settings](group_group_settings_permissions.png)
 
-Group admins always keep full management permissions. Turning on a permission lets members perform that action without making them group admins.
+Group admins always keep full management permissions, and [moderators](/en/user_manual/groups/roles) can always start threads, start polls, announce, add guests, create tags and templates, and moderate threads and comments. Turning on a permission below lets regular members perform that action as well.
 
-Permissions control whether members can:
+Use **Who can invite members and approve requests** to choose whether invitations and join requests are handled by **All members**, **Moderators and group admins**, or **Group admins only**.
 
-- Add members or invite guests
+Other permissions control whether members can:
+
+- Invite guests
 - Send announcements
 - Create subgroups
 - Start and manage discussions

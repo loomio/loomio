@@ -27,7 +27,7 @@ export default
             this.canSetName()          ||
             this.canRemoveMembership() ||
             this.canResendMembership() ||
-            this.canToggleAdmin();
+            this.canSetRole();
     },
 
     canSetName() {
@@ -112,10 +112,17 @@ export default
       });
     },
 
-    canToggleAdmin() {
-      return ((this.membership.group().adminMembershipsCount === 0) && (this.membership.user() === Session.user())) ||
-      (GroupAbility.canUpdate(this.membership.group()) && (!this.membership.admin || this.canRemoveMembership(this.membership))) ||
-      (this.membership.userIs(Session.user()) && this.membership.group().parentOrSelf().adminsInclude(Session.user()));
+    canSetRole() {
+      return MembershipAbility.canSetRole(this.membership);
+    },
+
+    openSelectRoleModal() {
+      EventBus.$emit('openModal', {
+        component: 'SelectRoleModal',
+        props: {
+          membership: this.membership
+        }
+      });
     },
 
     canMakeDelegate() {
@@ -132,14 +139,6 @@ export default
 
     removeDelegate() {
       Records.memberships.remote.postMember(this.membership.id, 'remove_delegate')
-    },
-
-    toggleAdmin(membership) {
-      const method = this.membership.admin ? 'removeAdmin' : 'makeAdmin';
-      if (this.membership.admin && (this.membership.user() === Session.user()) && !confirm(this.$t('memberships_page.remove_admin_from_self.question'))) { return; }
-      Records.memberships[method](this.membership).then(() => {
-        FlashService.success(`memberships_page.messages.${snakeCase(method)}_success`, {name: (this.membership.userName() || this.membership.userEmail)});
-      });
     }
   }
 };
@@ -164,9 +163,8 @@ export default
         v-list-item-title(v-t="'membership_dropdown.invitation_resent'", v-if='membership.resent')
       v-list-item.membership-dropdown__notification-history(v-if='canViewNotificationHistory()' @click='viewNotificationHistory()')
         v-list-item-title {{ t('membership_notification_history.invitation_delivery_history') }}
-      v-list-item.membership-dropdown__toggle-admin(v-if='canToggleAdmin()' @click='toggleAdmin()')
-        v-list-item-title(v-t="'membership_dropdown.make_coordinator'", v-if='!membership.admin')
-        v-list-item-title(v-t="'membership_dropdown.revoke_admin'", v-if='membership.admin')
+      v-list-item.membership-dropdown__change-role(v-if='canSetRole()' @click='openSelectRoleModal()')
+        v-list-item-title {{ t('membership_dropdown.change_role') }}
       v-list-item.membership-dropdown__make-delegate(v-if='canMakeDelegate()' @click='makeDelegate()')
         v-list-item-title(v-t="'membership_dropdown.make_delegate'")
       v-list-item.membership-dropdown__make-delegate(v-if='canRemoveDelegate()' @click='removeDelegate()')

@@ -152,6 +152,18 @@ export default
   },
 
   computed: {
+    addMembersRole: {
+      get() {
+        if (this.group.membersCanAddMembers) { return 'members'; }
+        if (this.group.moderatorsCanAddMembers) { return 'moderators'; }
+        return 'admins';
+      },
+      set(role) {
+        this.group.membersCanAddMembers = role === 'members';
+        this.group.moderatorsCanAddMembers = role === 'members' || role === 'moderators';
+      }
+    },
+
     guidePath() {
       return `user_manual/groups/settings/${this.tab}`;
     },
@@ -327,19 +339,20 @@ v-form(ref="form" @submit.prevent="submit")
 
       v-tabs-window-item(value="permissions")
         .mt-8.px-4.group-form__section.group-form__permissions
-          p.text-body-medium.pb-4.group-form__privacy-statement.text-medium-emphasis(v-t="'group_form.permissions_explaination'")
+          p.text-body-medium.pb-4.group-form__privacy-statement.text-medium-emphasis {{ t('group_form.permissions_explanation_roles') }}
           v-checkbox.group-form__parent-members-can-see-discussions(hide-details v-model='group.parentMembersCanSeeDiscussions' v-if='group.parentId && (group.privacyIsClosed() || group.privacyIsParentMembers())')
             template(v-slot:label)
               div
                 span {{ t('group_form.parent_group_members_can_see_private_threads') }}
                 br
                 span.text-body-small {{ t('group_form.parent_group_members_can_see_private_threads_help', {parent: group.parent().name}) }}
-          v-checkbox.group-form__members-can-add-members(hide-details v-model='group.membersCanAddMembers')
-            template(v-slot:label)
-              div
-                span(v-t="'group_form.members_can_add_members'")
-                br
-                span.text-body-small(v-t="'group_form.members_can_add_members_help'")
+          .group-form__add-members-role.my-3
+            .text-body-medium.font-weight-medium {{ t('group_form.who_can_add_members') }}
+            .text-body-small.text-medium-emphasis.mb-2 {{ t('group_form.who_can_add_members_help') }}
+            v-radio-group(v-model="addMembersRole" hide-details)
+              v-radio.group-form__add-members-role--members(value="members" :label="t('group_form.role_option_members')")
+              v-radio.group-form__add-members-role--moderators(value="moderators" :label="t('group_form.role_option_moderators')")
+              v-radio.group-form__add-members-role--admins(value="admins" :label="t('group_form.role_option_admins')")
           v-checkbox.group-form__members-can-add-guests(hide-details v-model='group.membersCanAddGuests')
             template(v-slot:label)
               div

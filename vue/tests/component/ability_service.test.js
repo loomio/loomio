@@ -32,6 +32,7 @@ describe('TagAbility.canCreate', () => {
       isEnabled: () => true,
       parentOrSelf: () => parent,
       adminsInclude: () => groupAdmin,
+      adminsOrModeratorsInclude: () => groupAdmin,
       membersInclude: () => member,
       membersCanCreateTags: enabled
     };
@@ -56,6 +57,7 @@ describe('TagAbility.canCreate', () => {
     const group = {
       parentOrSelf: () => group,
       adminsInclude: user => user.id === 1,
+      adminsOrModeratorsInclude: user => user.id === 1,
       membersInclude: () => false,
       membersCanCreateTags: true
     };

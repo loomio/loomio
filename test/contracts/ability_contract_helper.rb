@@ -7,9 +7,9 @@ module AbilityContractHelper
   CONTRACT_TIME = Time.utc(2026, 1, 1, 12)
   CONTRACT_DIR = Rails.root.join("tmp/contracts")
 
-  # The shared access-control matrix: group admins and members, thread guests
-  # and thread admins, members of another group, and former members.
-  ROLES = %i[admin user guest_normal guest_admin_normal alien former_member_loud].freeze
+  # The shared access-control matrix: group admins, moderators and members,
+  # thread guests and thread admins, members of another group, and former members.
+  ROLES = %i[admin moderator user guest_normal guest_admin_normal alien former_member_loud].freeze
   TOPICS = %i[discussion_topic direct_topic].freeze
 
   def write_ability_contract(name, cases)
@@ -32,6 +32,7 @@ module AbilityContractHelper
       email_verified: user.email_verified?,
       server_admin: user.is_admin?,
       group_admin: group.present? && group.admins.exists?(user.id),
+      group_moderator: group.present? && group.moderators.exists?(user.id),
       group_member: group.present? && group.members.exists?(user.id),
       parent_admin: group.present? && group.parent_or_self.admins.exists?(user.id),
       topic_admin: topic.admins_include?(user),

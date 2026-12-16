@@ -16,7 +16,7 @@ module Null::User
   end
 
   def false_methods
-    [:active?, :deactivated?, :auto_translate, :is_logged_in?, :is_member_of?, :is_admin_of?, :is_admin?, :is_admin, :api_key_changed?,
+    [:active?, :deactivated?, :auto_translate, :is_logged_in?, :is_member_of?, :is_admin_of?, :is_moderator_of?, :is_admin?, :is_admin, :api_key_changed?,
      :has_password, :bot, :bot?, :is_paying?, :is_paying, :email_invitations_allowed?,
      :email_verified, :email_verified?, :email_newsletter, :marked_for_destruction?]
   end

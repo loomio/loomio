@@ -10,7 +10,9 @@ import MembershipAbility from '@/shared/abilities/membership_ability';
 abilityContract('membership_abilities', {
   update: membership => MembershipAbility.canUpdate(membership),
   resend: membership => MembershipAbility.canResend(membership),
-  destroy: membership => MembershipAbility.canDestroy(membership)
+  destroy: membership => MembershipAbility.canDestroy(membership),
+  make_moderator: membership => MembershipAbility.canMakeModerator(membership),
+  remove_moderator: membership => MembershipAbility.canRemoveModerator(membership)
 }, (testCase, roles) => {
   const group = {isEnabled: () => true, adminsInclude: () => roles.group_admin};
   return {...clientAttributes(testCase.membership), group: () => group};

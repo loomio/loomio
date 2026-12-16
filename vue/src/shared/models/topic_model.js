@@ -167,7 +167,7 @@ export default class TopicModel extends BaseModel {
   adminsInclude(user) {
     if (this.readerAdmin && Session.userId === user.id) { return true; }
     const group = this.group();
-    return group && group.adminsInclude(user);
+    return group && group.adminsOrModeratorsInclude(user);
   }
 
   membership() {

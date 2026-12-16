@@ -27,10 +27,19 @@ vi.mock('@/shared/abilities/group_ability', () => ({ default: { canUpdate: () =>
 
 import GroupSettingsPanel from '@/components/group/settings_panel.vue';
 import GroupSettingsFeaturesPage from '@/components/group/settings/features_page.vue';
+import GroupSettingsPermissionsPage from '@/components/group/settings/permissions_page.vue';
 
 const stubs = {
   VCard: { template: '<div><slot /></div>' },
   VCardTitle: { template: '<h2><slot /></h2>' },
+  VCardText: { template: '<div><slot /></div>' },
+  VCardActions: { template: '<div><slot /></div>' },
+  VForm: { emits: ['submit'], template: '<form @submit="$emit(\'submit\', $event)"><slot /></form>' },
+  VCheckbox: { props: ['modelValue'], template: '<input type="checkbox" :checked="modelValue" />' },
+  VRadioGroup: { props: ['modelValue'], emits: ['update:modelValue'], template: '<div><slot /></div>' },
+  VRadio: { props: ['value', 'label'], template: '<label :data-value="value">{{ label }}</label>' },
+  VSpacer: { template: '<span />' },
+  HelpBtn: { props: ['path'], template: '<a :data-path="path" />' },
   VList: { template: '<div><slot /></div>' },
   VListItem: { props: ['to'], template: '<a :data-to="to"><slot name="prepend" /><slot /><slot name="append" /></a>' },
   VListItemTitle: { template: '<span><slot /></span>' },
@@ -54,6 +63,12 @@ describe('group settings pages', () => {
       name: 'Our Group',
       calendarEnabled: true,
       tasksEnabled: true,
+      membersCanAddMembers: false,
+      moderatorsCanAddMembers: false,
+      isParent: () => true,
+      privacyIsClosed: () => false,
+      privacyIsParentMembers: () => false,
+      privacyIsSecret: () => true,
       clone() {
         return { ...this, save: mocks.save };
       }
@@ -86,6 +101,24 @@ describe('group settings pages', () => {
     await checkbox.setValue(false);
     await flushPromises();
     expect(mocks.save).toHaveBeenCalledTimes(1);
+    wrapper.unmount();
+  });
+
+  it('maps the 3-way member intake role selector onto member and moderator flags', async () => {
+    const wrapper = mount(GroupSettingsPermissionsPage, { global: { stubs } });
+    expect(wrapper.vm.$.setupState.addMembersRole).toBe('admins');
+
+    wrapper.vm.$.setupState.addMembersRole = 'moderators';
+    expect(wrapper.vm.$.setupState.draft.membersCanAddMembers).toBe(false);
+    expect(wrapper.vm.$.setupState.draft.moderatorsCanAddMembers).toBe(true);
+
+    wrapper.vm.$.setupState.addMembersRole = 'members';
+    expect(wrapper.vm.$.setupState.draft.membersCanAddMembers).toBe(true);
+    expect(wrapper.vm.$.setupState.draft.moderatorsCanAddMembers).toBe(true);
+
+    wrapper.vm.$.setupState.addMembersRole = 'admins';
+    expect(wrapper.vm.$.setupState.draft.membersCanAddMembers).toBe(false);
+    expect(wrapper.vm.$.setupState.draft.moderatorsCanAddMembers).toBe(false);
     wrapper.unmount();
   });
 });

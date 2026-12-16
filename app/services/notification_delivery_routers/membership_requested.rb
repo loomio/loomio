@@ -14,7 +14,13 @@ module NotificationDeliveryRouters
 
     def recipients_by_channel
       membership_request = subject_model
-      recipients(membership_request.admins.active, volume: membership_request.group)
+      group = membership_request.group
+      reviewers = if group.moderators_can_add_members?
+                    group.members.where("memberships.admin = TRUE OR memberships.moderator = TRUE")
+                  else
+                    membership_request.admins.active
+                  end
+      recipients(reviewers, volume: group)
     end
   end
 end

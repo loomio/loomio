@@ -868,4 +868,45 @@ class Api::V1::MembershipsControllerTest < ActionController::TestCase
     assert_equal [ recent.id ], filtered_json['users'].map { |u| u['id'] }
     assert_equal json['recently_online_count'], filtered_json['recently_online_count']
   end
+
+  test "set_role lets group admins assign roles and filters moderators without exposing directory emails" do
+    membership = memberships(:user_membership)
+    moderator = users(:moderator)
+
+    sign_in @admin
+    patch :set_role, params: { id: membership.id, role: 'moderator' }
+    assert_response :success
+    json = response.parsed_body.fetch('memberships').first
+    assert_equal true, json.fetch('moderator')
+    assert_equal false, json.fetch('admin')
+
+    get :index, params: { group_id: @test_group.id, filter: 'moderator' }
+    assert_response :success
+    returned_user_ids = response.parsed_body.fetch('memberships').map { |m| m.fetch('user_id') }
+    assert_includes returned_user_ids, @user.id
+    assert_includes returned_user_ids, moderator.id
+    refute_includes returned_user_ids, @admin.id
+
+    patch :set_role, params: { id: membership.id, role: 'invalid' }
+    assert_response :bad_request
+
+    # Moderators cannot see other members' emails or weights in the directory,
+    # cannot escalate roles, and can step down themselves.
+    sign_in moderator
+    get :index, params: { group_id: @test_group.id, user_ids: [@admin.id, moderator.id] }
+    assert_response :success
+    by_user = response.parsed_body.fetch('memberships').index_by { |m| m.fetch('user_id') }
+    refute by_user.fetch(@admin.id).key?('user_email')
+    refute by_user.fetch(@admin.id).key?('weight')
+
+    patch :set_role, params: { id: memberships(:moderator_membership).id, role: 'admin' }
+    assert_response :forbidden
+
+    patch :set_role, params: { id: membership.id, role: 'member' }
+    assert_response :forbidden
+
+    patch :set_role, params: { id: memberships(:moderator_membership).id, role: 'member' }
+    assert_response :success
+    assert_equal false, memberships(:moderator_membership).reload.moderator?
+  end
 end

@@ -118,6 +118,11 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
     render json: { history: rows, email_delivery_blocked: membership.user.email_delivery_blocked? }
   end
 
+  def set_role
+    service.set_role(membership: load_resource, role: params.require(:role), actor: current_user)
+    respond_with_resource
+  end
+
   def make_admin
     service.make_admin(membership: load_resource, actor: current_user)
     respond_with_resource
@@ -125,6 +130,16 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
 
   def remove_admin
     service.remove_admin(membership: load_resource, actor: current_user)
+    respond_with_resource
+  end
+
+  def make_moderator
+    service.make_moderator(membership: load_resource, actor: current_user)
+    respond_with_resource
+  end
+
+  def remove_moderator
+    service.remove_moderator(membership: load_resource, actor: current_user)
     respond_with_resource
   end
 

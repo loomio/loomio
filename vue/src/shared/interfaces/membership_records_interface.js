@@ -96,6 +96,10 @@ export default class MemberhipRecordsInterface extends BaseRecordsInterface {
     });
   }
 
+  setRole(membership, role) {
+    return this.remote.patchMember(membership.id, "set_role", { role });
+  }
+
   makeAdmin(membership) {
     return this.remote.postMember(membership.id, "make_admin");
   }

@@ -7,7 +7,7 @@ require_relative "ability_contract_helper"
 class MembershipAbilityContractTest < ActiveSupport::TestCase
   include AbilityContractHelper
 
-  ACTIONS = %i[update resend destroy].freeze
+  ACTIONS = %i[update resend destroy make_moderator remove_moderator].freeze
   MEMBERSHIP_ROLES = (ROLES + %i[member server_admin]).freeze
 
   test "writes the membership ability contract for the client" do
@@ -20,7 +20,7 @@ class MembershipAbilityContractTest < ActiveSupport::TestCase
             name: "#{role} #{kind}",
             roles: {user_id: user.id, signed_in: user.is_logged_in?, email_verified: user.email_verified?,
                     server_admin: user.is_admin?, group_admin: group.admins.exists?(user.id)},
-            membership: raw(membership, %i[user_id inviter_id accepted_at admin]),
+            membership: raw(membership, %i[user_id inviter_id accepted_at admin moderator]),
             expected: answers(user, membership, ACTIONS)
           }
         end

@@ -15,6 +15,7 @@
     - [Permissions](user_manual/groups/settings/permissions.md)
   - [Inviting people](user_manual/groups/inviting_people/index.md)
   - [Member management](user_manual/groups/member_management/index.md)
+  - [Roles](user_manual/groups/roles/index.md)
   - [Delegated voters](user_manual/groups/delegated_voters/index.md)
   - [Subgroups](user_manual/groups/subgroups/index.md)
   - [Email address](user_manual/groups/email/index.md)

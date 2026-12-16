@@ -6,7 +6,7 @@ export default {
   canCreate(group) {
     const user = Session.user();
     return group.parentOrSelf().adminsInclude(user) ||
-      group.adminsInclude(user) ||
+      group.adminsOrModeratorsInclude(user) ||
       !!(group.membersCanCreateTags && group.membersInclude(user));
   }
 };

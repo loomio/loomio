@@ -297,6 +297,7 @@ watch(() => route.params.key, initGroup);
         template(v-slot:activator="{ props }")
           v-btn.members-panel__filters.text-capitalize.text-medium-emphasis(v-bind="props" variant="tonal")
             span(v-if="route.query.filter == 'admin'") {{ t('members_panel.order_by_admin_desc') }}
+            span(v-else-if="route.query.filter == 'moderator'") {{ t('members_panel.moderators') }}
             span(v-else-if="route.query.filter == 'delegate'") {{ t('members_panel.delegates') }}
             span(v-else-if="route.query.filter == 'pending'") {{ t('members_panel.invitations') }}
             span(v-else-if="route.query.filter == 'accepted'") {{ t('members_panel.accepted') }}
@@ -309,6 +310,8 @@ watch(() => route.params.key, initGroup);
             v-list-item-title {{ t('members_panel.accepted') }}
           v-list-item.members-panel__filters-admins(:to="mergeQuery({filter: 'admin', page: null})")
             v-list-item-title {{ t('members_panel.order_by_admin_desc') }}
+          v-list-item.members-panel__filters-moderators(:to="mergeQuery({filter: 'moderator', page: null})")
+            v-list-item-title {{ t('members_panel.moderators') }}
           v-list-item.members-panel__filters-delegates(:to="mergeQuery({filter: 'delegate', page: null})")
             v-list-item-title {{ t('members_panel.delegates') }}
           v-list-item.members-panel__filters-invitations(:to="mergeQuery({filter: 'pending', page: null})")
@@ -390,6 +393,11 @@ watch(() => route.params.key, initGroup);
                 space
                 v-chip(variant="tonal" size="x-small" label)
                   span {{ t('members_panel.admin') }}
+
+              template(v-if="membership.groupId == group.id && membership.moderator")
+                space
+                v-chip(variant="tonal" size="x-small" label)
+                  span {{ t('members_panel.moderator') }}
 
               template(v-if="membership.groupId == group.id && membership.delegate")
                 space

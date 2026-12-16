@@ -234,22 +234,66 @@ class MembershipService
     )
   end
 
-  def self.make_admin(membership:, actor:)
-    actor.ability.authorize! :make_admin, membership
+  ROLES = %w[member moderator admin].freeze
+
+  def self.set_role(membership:, role:, actor:)
+    role = role.to_s
+    raise ActionController::BadRequest, "Invalid role" unless ROLES.include?(role)
+
+    case role
+    when "admin"
+      actor.ability.authorize! :make_admin, membership
+      attributes = { admin: true, moderator: false }
+    when "moderator"
+      actor.ability.authorize! :remove_admin, membership if membership.admin?
+      actor.ability.authorize! :make_moderator, membership
+      attributes = { admin: false, moderator: true }
+    when "member"
+      if membership.admin?
+        actor.ability.authorize! :remove_admin, membership
+      elsif membership.moderator?
+        actor.ability.authorize! :remove_moderator, membership
+      else
+        actor.ability.authorize! :make_moderator, membership
+      end
+      attributes = { admin: false, moderator: false }
+    end
+
     Membership.transaction do
-      membership.update!(admin: true)
-      NotificationService.create!(
-        kind: "new_coordinator",
-        subject: membership,
-        actor: actor
-      )
+      membership.update!(attributes)
+      if membership.saved_change_to_admin? && membership.admin?
+        NotificationService.create!(
+          kind: "new_coordinator",
+          subject: membership,
+          actor: actor
+        )
+      elsif membership.saved_change_to_moderator? && membership.moderator?
+        NotificationService.create!(
+          kind: "new_moderator",
+          subject: membership,
+          actor: actor
+        )
+      end
     end
     membership
+  end
+
+  def self.make_admin(membership:, actor:)
+    set_role(membership: membership, role: "admin", actor: actor)
   end
 
   def self.remove_admin(membership:, actor:)
     actor.ability.authorize! :remove_admin, membership
     membership.update admin: false
+  end
+
+  def self.make_moderator(membership:, actor:)
+    set_role(membership: membership, role: "moderator", actor: actor)
+  end
+
+  def self.remove_moderator(membership:, actor:)
+    actor.ability.authorize! :remove_moderator, membership
+    membership.update moderator: false
   end
 
   def self.make_delegate(membership:, actor:)

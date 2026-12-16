@@ -16,7 +16,7 @@ class TagAbilityContractTest < ActiveSupport::TestCase
           {
             name: "#{role} #{name}#{' members-create' if members_can_create}",
             roles: {user_id: user.id, signed_in: user.is_logged_in?, email_verified: user.email_verified?, server_admin: user.is_admin?,
-                    group_admin: group.admins_include?(user), group_member: group.members_include?(user),
+                    group_admin: group.admins_include?(user), group_moderator: group.moderators_include?(user), group_member: group.members_include?(user),
                     parent_admin: group.parent_or_self.admins_include?(user)},
             group: {members_can_create_tags: members_can_create},
             expected: {create: TagService.can_create_tag?(group, user)}

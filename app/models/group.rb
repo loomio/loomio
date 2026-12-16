@@ -52,6 +52,9 @@ class Group < ApplicationRecord
   has_many :admin_memberships, -> { active.where(admin: true) }, class_name: 'Membership'
   has_many :admins, -> { active }, through: :admin_memberships, source: :user
 
+  has_many :moderator_memberships, -> { active.where(moderator: true) }, class_name: 'Membership'
+  has_many :moderators, -> { active }, through: :moderator_memberships, source: :user
+
   has_many :membership_requests, dependent: :destroy
   has_many :pending_membership_requests, -> { pending }, class_name: 'MembershipRequest'
 
@@ -164,6 +167,7 @@ class Group < ApplicationRecord
                          :is_visible_to_parent_members,
                          :discussion_privacy_options,
                          :members_can_add_members,
+                         :moderators_can_add_members,
                          :members_can_add_guests,
                          :members_can_vote,
                          :membership_granted_upon,
@@ -230,6 +234,14 @@ class Group < ApplicationRecord
 
   def admins_include?(user)
     admins.exists?(user.id)
+  end
+
+  def moderators_include?(user)
+    moderators.exists?(user.id)
+  end
+
+  def admins_or_moderators_include?(user)
+    members.where("memberships.admin = TRUE OR memberships.moderator = TRUE").exists?(user.id)
   end
 
   def members_include?(user)
@@ -320,7 +332,7 @@ class Group < ApplicationRecord
 
     if membership = Membership.find_by(user_id: user.id, group_id: id)
       if membership.revoked_at
-        membership.update!(admin: false, revoked_at: nil, revoker_id: nil, accepted_at: DateTime.now, inviter: inviter)
+        membership.update!(admin: false, moderator: false, revoked_at: nil, revoker_id: nil, accepted_at: DateTime.now, inviter: inviter)
       end
     else
       membership = Membership.create!(user_id: user.id, group_id: id, inviter: inviter, accepted_at: DateTime.now)
@@ -344,6 +356,10 @@ class Group < ApplicationRecord
       m.make_admin!
       update(creator: user) if creator.blank?
     end.reload
+  end
+
+  def add_moderator!(user)
+    add_member!(user).tap(&:make_moderator!).reload
   end
 
   def ensure_handle_is_not_empty

@@ -381,6 +381,10 @@ class User < ApplicationRecord
     !!memberships.find_by(group_id: group&.id, admin: true)
   end
 
+  def is_moderator_of?(group)
+    !!memberships.find_by(group_id: group&.id, moderator: true)
+  end
+
   def first_name
     self.name.to_s.split(' ').first
   end

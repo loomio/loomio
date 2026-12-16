@@ -20,6 +20,14 @@ module Ability::Membership
       (user_is_admin_of?(membership.group.parent_id) && user == membership.user)
     end
 
+    can [:make_moderator], ::Membership do |membership|
+      membership.group.admins.exists?(user.id)
+    end
+
+    can [:remove_moderator], ::Membership do |membership|
+      membership.user == user || user_is_admin_of?(membership.group_id)
+    end
+
     can [:make_delegate, :remove_delegate], ::Membership do |membership|
       membership.group.admins.exists?(user.id)
     end

@@ -23,7 +23,7 @@ class Api::Server0::MembershipsController < Api::Server0::BaseController
 
   def update
     membership = Membership.active.find(params[:id])
-    attributes = params.require(:membership).permit(:admin, :delegate).to_h.symbolize_keys
+    attributes = params.require(:membership).permit(:admin, :moderator, :delegate).to_h.symbolize_keys
     ServerMembershipService.update(membership: membership, params: attributes)
     render json: { membership: membership_json(membership) }
   end
@@ -49,6 +49,7 @@ class Api::Server0::MembershipsController < Api::Server0::BaseController
       user_email: membership.user.email,
       user_name: membership.user.name,
       admin: membership.admin,
+      moderator: membership.moderator,
       delegate: membership.delegate,
       accepted_at: membership.accepted_at,
       pending: membership.accepted_at.nil?

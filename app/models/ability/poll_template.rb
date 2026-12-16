@@ -4,13 +4,13 @@ module Ability::PollTemplate
 
     can(:create, ::PollTemplate) do |poll_template|
       group = poll_template.group
-      group.admins.exists?(user.id) ||
+      group.admins_or_moderators_include?(user) ||
         (group.members_can_create_templates && group.members.exists?(user.id))
     end
 
     can(:update, ::PollTemplate) do |poll_template|
       group = poll_template.group
-      group.admins.exists?(user.id) ||
+      group.admins_or_moderators_include?(user) ||
         (group.members_can_create_templates && poll_template.author_id == user.id && group.members.exists?(user.id))
     end
   end

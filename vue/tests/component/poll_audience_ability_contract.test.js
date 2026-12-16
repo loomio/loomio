@@ -28,6 +28,8 @@ abilityContract('poll_audience_abilities', {
       isEnabled: () => true,
       parentOrSelf() { return this; },
       adminsInclude: () => roles.group_admin,
+      moderatorsInclude: () => roles.group_moderator,
+      adminsOrModeratorsInclude: () => roles.group_admin || roles.group_moderator,
       membersInclude: () => roles.group_member
     };
   } else {

@@ -2,7 +2,7 @@
 
 # Member management
 
-Group admins manage members from the **Members** tab on the group page. Open the actions menu beside a member to set their title, make them a group admin, make them a delegate, or remove them from the group.
+Group admins manage members from the **Members** tab on the group page. Open the actions menu beside a member to set their title, change their role, make them a delegate, or remove them from the group.
 
 ![Member actions menu on the Oatmilk Cooperative members page](member_management.png)
 
@@ -10,13 +10,13 @@ Group admins manage members from the **Members** tab on the group page. Open the
 
 ## Administering your group
 
-A Loomio group has two roles: **member** and **group admin**.
+A Loomio group has three roles: **member**, **moderator**, and **group admin**. See [Group roles](/en/user_manual/groups/roles) for a full comparison of what each role can do.
 
-Group admins can add and remove members, manage member permissions, change group privacy settings, manage subscriptions, view member email addresses, and export group data.
+Group admins can add and remove members, manage member permissions, change group privacy settings, manage subscriptions, view member email addresses, and export group data. Moderators can start threads and polls and moderate any thread or comment in the group without holding group administration access.
 
-The person who creates a group is a group admin by default. We recommend having at least two group admins so someone can always manage the group. A group can have as many group admins as you need.
+The person who creates a group is a group admin by default. We recommend having at least two group admins so someone can always manage the group. A group can have as many group admins and moderators as you need.
 
-To promote a member, open the actions menu beside their name on the **Members** tab and select **Make admin**.
+To change someone's role, open the actions menu beside their name on the **Members** tab and select **Change role**.
 
 ![Make admin action in a member's menu](member_make_admin.png)
 
@@ -30,7 +30,7 @@ Select **Join group** on the subgroup page.
 
 ![Join group button on a closed Oatmilk Cooperative subgroup](member_join_subgroup.png)
 
-Once you are a member of the subgroup, open the actions menu beside your name on its **Members** tab and select **Make admin**.
+Once you are a member of the subgroup, open the actions menu beside your name on its **Members** tab, select **Change role**, and choose **Group admin**.
 
 >[!Note]
 >This does not apply to [**Secret** subgroups](/en/user_manual/groups/subgroups#permissions).

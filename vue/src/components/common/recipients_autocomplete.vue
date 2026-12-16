@@ -411,12 +411,9 @@ div.recipients-autocomplete
             span(v-if="canInviteByEmail") {{ $t('announcement.search_by_name_or_email') }}
             span(v-else) {{ $t('announcement.search_by_name') }}
         v-list-item-subtitle
-          span(v-if="!canAddGuests && !canNotifyGroup"
-               v-t="'announcement.only_admins_can_announce_or_invite'")
-          span(v-if="!canAddGuests && canNotifyGroup"
-               v-t="'announcement.only_admins_can_invite'")
-          span(v-if="canAddGuests && !canNotifyGroup"
-               v-t="'announcement.only_admins_can_announce'")
+          span(v-if="!canAddGuests && !canNotifyGroup") {{ $t('announcement.only_admins_or_moderators_can_announce_or_invite') }}
+          span(v-if="!canAddGuests && canNotifyGroup") {{ $t('announcement.only_admins_or_moderators_can_invite') }}
+          span(v-if="canAddGuests && !canNotifyGroup") {{ $t('announcement.only_admins_or_moderators_can_announce') }}
     template(v-slot:chip='{ props, internalItem }')
       v-chip.chip--select-multi(
         v-if="internalItem.raw.type =='audience'"

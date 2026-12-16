@@ -16,6 +16,8 @@ export default class MembershipModel extends BaseModel {
     return {
       userId: null,
       groupId: null,
+      admin: false,
+      moderator: false,
       archivedAt: null,
       revokedAt: null,
       inviterId: null,
@@ -28,6 +30,12 @@ export default class MembershipModel extends BaseModel {
     this.belongsTo('group');
     this.belongsTo('user');
     this.belongsTo('inviter', {from: 'users'});
+  }
+
+  role() {
+    if (this.admin) { return 'admin'; }
+    if (this.moderator) { return 'moderator'; }
+    return 'member';
   }
 
   userName() {

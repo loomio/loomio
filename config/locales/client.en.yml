@@ -885,6 +885,7 @@ en:
     set_title: Set title
     resend: Resend invitation
     invitation_resent: Invitation resent
+    change_role: Change role
     make_coordinator: Make admin
     demote_coordinator: Demote admin
     revoke_admin: Revoke admin
@@ -918,6 +919,7 @@ en:
       membership_request_declined: "Your request to join %{title} was declined"
       new_comment: "%{actor} commented in: %{title}"
       new_coordinator: "%{actor} made you an admin of %{title}"
+      new_moderator: "%{actor} made you a moderator of %{title}"
       new_delegate: "%{actor} made you a delegate with voting rights in %{title}"
       new_discussion: "%{title}"
       outcome_announced: "%{poll_type} outcome: %{title}"
@@ -959,6 +961,7 @@ en:
       membership_request_declined: "Your request to join %{title} was declined"
       new_comment: "%{actor} commented in: %{title}"
       new_coordinator: "%{actor} made you an admin of %{title}"
+      new_moderator: "%{actor} made you a moderator of %{title}"
       new_delegate: "%{actor} made you a delegate with voting rights in %{title}"
       new_discussion: "%{actor} started a discussion: %{title}"
       outcome_announced: "%{actor} published a %{poll_type} outcome: %{title}"
@@ -1154,6 +1157,9 @@ en:
     only_admins_can_announce: Only admins can notify the whole group
     only_admins_can_invite: Only admins can invite guests
     only_admins_can_announce_or_invite: Only admins can notify the whole group or invite guests
+    only_admins_or_moderators_can_announce: Only admins and moderators can notify the whole group
+    only_admins_or_moderators_can_invite: Only admins and moderators can invite guests
+    only_admins_or_moderators_can_announce_or_invite: Only admins and moderators can notify the whole group or invite guests
     user_mentioned: "%{name} mentioned %{length} people:"
     group_mentioned: "%{name} mentioned the group with %{length} people:"
     comment_replied_to: "%{name} replied to %{length} people:"
@@ -1781,6 +1787,9 @@ en:
     permissions_explaination: |
       There are two levels of membership a person can have to a group: admin and member.
       Admins can edit group settings, make other people admins, and perform all the actions listed below.
+    permissions_explanation_roles: |
+      Groups have three roles: group admin, moderator, and member.
+      Group admins manage group settings and roles. Moderators can start threads and polls and moderate any thread or comment in the group. Use the settings below to control what members can do.
     aria_label: Group form
     parent_group: Parent group
     new_organisation: New organization
@@ -1855,6 +1864,11 @@ en:
     members_can_announce_help: Allow members to notify everyone in the group about a thread or poll
     members_can_add_members: Members can invite members
     members_can_add_members_help: Allow members to invite people to join this group
+    who_can_add_members: Who can invite members and approve requests
+    who_can_add_members_help: Choose which roles can invite people to join this group and review join requests
+    role_option_members: All members
+    role_option_moderators: Moderators and group admins
+    role_option_admins: Group admins only
     members_can_add_guests: Members can invite guests
     members_can_add_guests_help: Allow members to invite guests into threads or polls in this group
     members_can_create_subgroups: Members can create subgroups
@@ -1986,6 +2000,23 @@ en:
       remove_admin_success: "%{name} is no longer an admin"
     remove_admin_from_self:
       question: Are you sure you no longer want to be an admin?
+  select_role_modal:
+    title: Change role
+    intro: Choose a role for %{name}
+    roles:
+      member:
+        title: Member
+        description: Participates in threads and polls according to the group's permissions
+      moderator:
+        title: Moderator
+        description: Can start threads and polls and moderate any thread or comment in the group, without changing group settings or other people's roles
+      admin:
+        title: Group admin
+        description: Full control over group settings, permissions, members, roles, and data export
+    messages:
+      member: "%{name} is now a member"
+      moderator: "%{name} is now a moderator"
+      admin: "%{name} is now a group admin"
   membership_remove_modal:
     invitation:
       title: Cancel invitation
@@ -2670,6 +2701,7 @@ en:
     show_users_in_subgroups: Show users in subgroups as well
     order_by_created_desc: Newest
     order_by_admin_desc: Admins
+    moderators: Moderators
     delegates: Delegates
     loaded_of_total: "%{loaded} of %{total}"
     topics_loaded_of_total: "%{loaded} of %{total}"
@@ -2684,6 +2716,7 @@ en:
     invitations: Invitations
     requests: Requests
     admin: Admin
+    moderator: Moderator
     delegate: Delegate
     delegate_popover: A delegate is a group member with voting rights
     guest: Guest

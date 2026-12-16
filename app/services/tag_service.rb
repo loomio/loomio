@@ -85,7 +85,7 @@ class TagService
 
   def self.can_create_tag?(group, actor)
     group.parent_or_self.admins_include?(actor) ||
-      group.admins_include?(actor) ||
+      group.admins_or_moderators_include?(actor) ||
       (group.members_can_create_tags && group.members_include?(actor))
   end
 

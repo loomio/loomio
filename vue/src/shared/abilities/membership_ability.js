@@ -18,5 +18,51 @@ export default {
     return (membership.userId === Session.userId) ||
       membership.group().adminsInclude(Session.user()) ||
       (membership.inviterId === Session.userId && !membership.acceptedAt);
+  },
+
+  canMakeAdmin(membership) {
+    const user = Session.user();
+    const group = membership.group();
+    return group.isEnabled() && (
+      group.adminsInclude(user) ||
+      (group.membersInclude(user) && membership.userId === user.id && group.adminMembershipsCount === 0) ||
+      (!!group.parentId && group.parent().adminsInclude(user) && membership.userId === user.id)
+    );
+  },
+
+  canRemoveAdmin(membership) {
+    return (membership.userId === Session.userId) || membership.group().adminsInclude(Session.user());
+  },
+
+  canMakeModerator(membership) {
+    return membership.group().isEnabled() && membership.group().adminsInclude(Session.user());
+  },
+
+  canRemoveModerator(membership) {
+    return (membership.userId === Session.userId) || membership.group().adminsInclude(Session.user());
+  },
+
+  availableRoles(membership) {
+    const group = membership.group();
+    if (!group.isEnabled()) { return []; }
+
+    const user = Session.user();
+    if (group.adminsInclude(user)) {
+      return ['member', 'moderator', 'admin'];
+    }
+
+    if (membership.userId !== user.id) { return []; }
+
+    const roles = new Set([membership.role()]);
+    if (this.canMakeAdmin(membership)) { roles.add('admin'); }
+    if (membership.admin && this.canRemoveAdmin(membership)) { roles.add('member'); }
+    if (membership.moderator && this.canRemoveModerator(membership)) { roles.add('member'); }
+
+    const ordered = ['member', 'moderator', 'admin'].filter(role => roles.has(role));
+    return ordered.length > 1 ? ordered : [];
+  },
+
+  canSetRole(membership) {
+    return this.availableRoles(membership).length > 1;
   }
 };

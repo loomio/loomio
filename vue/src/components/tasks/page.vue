@@ -283,7 +283,7 @@ function canUpdateTask(task) {
   if (task.authorId === user.id) { return true; }
   if (Array.isArray(task.assigneeIds) && task.assigneeIds.includes(user.id)) { return true; }
   const g = groupForRecord(task.record());
-  if (g && typeof g.adminsInclude === 'function' && g.adminsInclude(user)) { return true; }
+  if (g && typeof g.adminsOrModeratorsInclude === 'function' && g.adminsOrModeratorsInclude(user)) { return true; }
   if (g && g.membersCanEditDiscussions && typeof g.membersInclude === 'function' && g.membersInclude(user)) { return true; }
   return false;
 }

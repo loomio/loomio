@@ -239,8 +239,11 @@ Rails.application.routes.draw do
           get :uncast
         end
         member do
+          patch :set_role
           post :make_admin
           post :remove_admin
+          post :make_moderator
+          post :remove_moderator
           post :make_delegate
           post :remove_delegate
           post :save_experience

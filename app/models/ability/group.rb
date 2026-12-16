@@ -51,13 +51,13 @@ module Ability::Group
 
     can [:move_discussions_to], ::Group do |group|
       user.email_verified? &&
-      (group.admins.exists?(user.id) ||
+      (group.admins_or_moderators_include?(user) ||
       (group.members_can_start_discussions? && group.members.exists?(user.id)))
     end
 
     can [:add_guests], ::Group do |group|
       !group.is_demo? && user.email_verified? && group.subscription_active? &&
-      ((group.members_can_add_guests && group.members.exists?(user.id)) || group.admins.exists?(user.id))
+      ((group.members_can_add_guests && group.members.exists?(user.id)) || group.admins_or_moderators_include?(user))
     end
 
     can [:add_members,
@@ -66,12 +66,13 @@ module Ability::Group
          :manage_membership_requests], ::Group do |group|
       !group.is_demo? &&
         ((group.members_can_add_members? && group.members.exists?(user.id)) ||
+          (group.moderators_can_add_members? && group.moderators_include?(user)) ||
           group.admins.exists?(user.id))
     end
 
     can [:notify], ::Group do |group|
       !group.is_demo? &&
-        ((group.members_can_announce && group.members.exists?(user.id)) || group.admins.exists?(user.id))
+        ((group.members_can_announce && group.members.exists?(user.id)) || group.admins_or_moderators_include?(user))
     end
 
     # please note that I don't like this duplication either.
