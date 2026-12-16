@@ -360,6 +360,7 @@ watch(() => route.params.key, initGroup);
           variant="text"
         )
           span {{ t('members_panel.requests') }}
+        help-btn.members-panel__help(path="user_manual/groups/member_management")
 
     v-card(variant="flat")
       div(v-if="loader && loader.status == 403")

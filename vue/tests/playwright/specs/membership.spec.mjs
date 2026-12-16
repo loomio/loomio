@@ -65,21 +65,15 @@ test.describe('as a group admin', () => {
   test('changes another admin\'s role to member', async ({ page, flash }) => {
     await page.goto('/dev/setup_group_with_multiple_coordinators');
     await openMembers(page);
-    await memberAction(page, 'Emilio Estevez', 'change-role');
-    await page.locator('.select-role-modal__option--member input').click();
-    await page.locator('.select-role-modal__submit').click();
+    await memberAction(page, 'Emilio Estevez', 'role--member');
     await expect(flash).toContainText('Emilio Estevez is now a member');
   });
 
   test('assigns a moderator role and filters moderators', async ({ page, flash }) => {
     await page.goto('/dev/setup_group');
     await openMembers(page);
-    await memberAction(page, 'Emilio Estevez', 'change-role');
-    const modal = page.locator('.select-role-modal');
-    await expect(modal).toBeVisible();
-    await expect(modal.locator('.select-role-modal__guide-link')).toHaveAttribute('href', /user_manual\/groups\/roles/);
-    await modal.locator('.select-role-modal__option--moderator input').click();
-    await modal.locator('.select-role-modal__submit').click();
+    await expect(page.locator('.members-panel__help')).toHaveAttribute('href', /user_manual\/groups\/member_management/);
+    await memberAction(page, 'Emilio Estevez', 'role--moderator');
     await expect(flash).toContainText('Emilio Estevez is now a moderator');
     await expect(member(page, 'Emilio Estevez')).toContainText('Moderator');
 
@@ -132,6 +126,6 @@ test.describe('as a member', () => {
   test('cannot make themselves an admin', async ({ page }) => {
     await member(page, 'Jennifer Grey').locator('.membership-dropdown__button').click();
     await expect(page.locator('.v-overlay--active .v-list')).toBeVisible();
-    await expect(page.locator('.v-overlay--active .membership-dropdown__change-role')).toHaveCount(0);
+    await expect(page.locator('.v-overlay--active .membership-dropdown__role--admin')).toHaveCount(0);
   });
 });

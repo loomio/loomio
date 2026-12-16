@@ -17,7 +17,6 @@ export default
     AuthModal: defineAsyncComponent(() => import('@/components/auth/modal')),
     MembershipRequestForm: defineAsyncComponent(() => import('@/components/group/membership_request_form')),
     MembershipModal: defineAsyncComponent(() => import('@/components/group/membership_modal')),
-    SelectRoleModal: defineAsyncComponent(() => import('@/components/group/select_role_modal.vue')),
     EmailToGroupSettings: defineAsyncComponent(() => import('@/components/group/email_to_group_settings')),
     MemberEmailAliasModal: defineAsyncComponent(() => import('@/components/group/member_email_alias_modal')),
     ChangePasswordForm: defineAsyncComponent(() => import('@/components/profile/change_password_form')),

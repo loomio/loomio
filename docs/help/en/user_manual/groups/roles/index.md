@@ -46,6 +46,6 @@ We recommend having at least two group admins so someone can always manage the g
 
 ## Changing a member's role
 
-To change someone's role, open the **Members** tab on the group page, open the actions menu beside their name, and select **Change role**. Choose **Member**, **Moderator**, or **Group admin**, then select **Save**.
+To change someone's role, open the **Members** tab on the group page, open the actions menu beside their name, and choose **Member**, **Moderator**, or **Admin** under **Role**.
 
-Group admins and moderators can also use **Change role** on their own membership to step down to a lower role. In a non-secret subgroup, a parent group admin who joins the subgroup can use **Change role** on their own membership to become a subgroup admin.
+Group admins and moderators can also open their own actions menu to step down to a lower role. In a non-secret subgroup, a parent group admin who joins the subgroup can open their own actions menu and select **Admin** to become a subgroup admin.

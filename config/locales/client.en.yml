@@ -885,7 +885,15 @@ en:
     set_title: Set title
     resend: Resend invitation
     invitation_resent: Invitation resent
-    change_role: Change role
+    role_heading: Role
+    roles:
+      member: Member
+      moderator: Moderator
+      admin: Admin
+    role_messages:
+      member: "%{name} is now a member"
+      moderator: "%{name} is now a moderator"
+      admin: "%{name} is now an admin"
     make_coordinator: Make admin
     demote_coordinator: Demote admin
     revoke_admin: Revoke admin
@@ -2000,23 +2008,6 @@ en:
       remove_admin_success: "%{name} is no longer an admin"
     remove_admin_from_self:
       question: Are you sure you no longer want to be an admin?
-  select_role_modal:
-    title: Change role
-    intro: Choose a role for %{name}
-    roles:
-      member:
-        title: Member
-        description: Participates in threads and polls according to the group's permissions
-      moderator:
-        title: Moderator
-        description: Can start threads and polls and moderate any thread or comment in the group, without changing group settings or other people's roles
-      admin:
-        title: Group admin
-        description: Full control over group settings, permissions, members, roles, and data export
-    messages:
-      member: "%{name} is now a member"
-      moderator: "%{name} is now a moderator"
-      admin: "%{name} is now a group admin"
   membership_remove_modal:
     invitation:
       title: Cancel invitation
