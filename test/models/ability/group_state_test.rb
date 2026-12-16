@@ -274,17 +274,25 @@ class Ability::GroupStateTest < ActiveSupport::TestCase
     end
   end
 
-  test "discarded relationships no longer grant contact permission while direct relationships still do" do
+  test "disabled groups keep contact permission for co-members while discarded groups revoke it" do
+    group = groups(:group)
+    subscription = Subscription.create!(plan: "free", state: "active", expires_at: 1.day.ago)
+    group.update!(subscription: subscription)
     member = users(:member_normal)
     other_member = users(:member_loud)
     guest = users(:guest_normal)
     direct_guest = users(:guest_loud)
+
+    assert_not group.reload.enabled?
     assert member.can?(:contact, other_member)
+    assert member.can?(:contact, guest)
     assert guest.can?(:contact, direct_guest)
-    groups(:group).discard!
+
+    group.discard!
     member.reload
     other_member.reload
     assert_not member.can?(:contact, other_member)
+    assert_not member.can?(:contact, guest)
     assert guest.can?(:contact, direct_guest)
   end
 
