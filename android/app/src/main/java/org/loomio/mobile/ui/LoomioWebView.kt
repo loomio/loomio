@@ -147,6 +147,11 @@ fun LoomioWebView(
                     settings.javaScriptEnabled = true
                     settings.domStorageEnabled = true
                     settings.mediaPlaybackRequiresUserGesture = false
+                    settings.useWideViewPort = true
+                    settings.loadWithOverviewMode = true
+                    settings.setSupportZoom(false)
+                    settings.builtInZoomControls = false
+                    settings.displayZoomControls = false
 
                     webViewClient = object : WebViewClient() {
                         override fun shouldOverrideUrlLoading(
