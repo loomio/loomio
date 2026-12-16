@@ -82,8 +82,7 @@ FORCE_SSL=1
 
 # Enable rate limiting on group creation, other POST actions
 USE_RACK_ATTACK=1
-RACK_ATTACK_RATE_MULTPLIER=1
-RACK_ATTACK_TIME_MULTPLIER=1
+RACK_ATTACK_RATE_MULTIPLIER=1
 
 # Optional override for the shared link-preview request limit per hour (default: 100).
 # THROTTLE_MAX_LINK_PREVIEWS_GLOBAL=100
