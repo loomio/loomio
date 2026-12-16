@@ -133,7 +133,7 @@ v-dialog(v-model="demoDialogOpen" max-width="560")
           @click="startDemo(market.key)"
         )
           template(v-slot:prepend)
-            common-icon(:name="market.icon")
+            v-icon(:icon="market.icon")
           template(v-slot:append)
             v-progress-circular(v-if="cloningTemplate === market.key" indeterminate size="20" width="2")
             common-icon(v-else name="mdi-chevron-right")
