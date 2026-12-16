@@ -11,6 +11,13 @@ en:
         access: "This lets the app keep you signed in on this device and access:"
         notifications: Your mobile notification settings
         web_session: Loomio in the app's secure web view
+      android:
+        title: Connect Loomio Mobile
+        heading: Connect Loomio Mobile?
+        introduction: "The Loomio app would like to connect to %{host} as:"
+        access: "This lets the app keep you signed in on this device and access:"
+        notifications: Your mobile notification settings
+        web_session: Loomio in the app's secure web view
       desktop:
         title: Connect Loomio Desktop
         heading: Connect Loomio Desktop?
