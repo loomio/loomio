@@ -21,9 +21,9 @@ export default new class PlausibleService {
     }
   }
 
-  trackEvent(name) {
+  trackEvent(name, options) {
     if (plausible) {
-      return plausible.trackEvent(name);
+      return plausible.trackEvent(name, options);
     }
   }
 };

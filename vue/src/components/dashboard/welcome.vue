@@ -90,7 +90,7 @@ function startGroupOrTrial() {
 
 function startDemo(template) {
   cloningTemplate.value = template;
-  PlausibleService.trackEvent('start_demo');
+  PlausibleService.trackEvent('start_demo', { props: { template } });
   Flash.wait('templates.generating_demo');
   Records.post({ path: 'demos/clone', data: { template } })
     .then(data => {

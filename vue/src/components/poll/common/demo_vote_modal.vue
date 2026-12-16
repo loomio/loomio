@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, ref } from 'vue';
+import { computed, onMounted, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { mdiCheckCircleOutline } from '@mdi/js';
@@ -26,6 +26,12 @@ const templateKey = computed(() => {
 });
 const isSignedIn = computed(() => Session.isSignedIn());
 
+onMounted(() => {
+  PlausibleService.trackEvent('demo_vote_modal', {
+    props: { template: templateKey.value, signed_in: String(isSignedIn.value) }
+  });
+});
+
 function saveDemoIntent() {
   try {
     sessionStorage.setItem('demo_onboarding_template', templateKey.value);
@@ -35,12 +41,18 @@ function saveDemoIntent() {
 
 function openSignUp() {
   saveDemoIntent();
+  PlausibleService.trackEvent('demo_modal_cta', {
+    props: { template: templateKey.value, signed_in: 'false' }
+  });
   EventBus.$emit('openModal', { component: 'AuthModal', props: { preventClose: false, initialAuthForm: 'signUp' } });
 }
 
 function startPrivateCopy() {
   cloning.value = true;
-  PlausibleService.trackEvent('start_demo');
+  PlausibleService.trackEvent('demo_modal_cta', {
+    props: { template: templateKey.value, signed_in: 'true' }
+  });
+  PlausibleService.trackEvent('start_demo', { props: { template: templateKey.value } });
   Flash.wait('templates.generating_demo');
   Records.post({ path: 'demos/clone', data: { template: templateKey.value } })
     .then(data => {
