@@ -35,6 +35,7 @@ const preview = ref(false);
 const converting = ref(false);
 const fieldRef = ref(null);
 const filesField = ref(null);
+const suggestionListRef = ref(null);
 
 // Composables
 const modelRef = toRef(props, 'model');
@@ -66,7 +67,8 @@ const editorEmpty = computed(() => String(props.model[props.field]).trim().lengt
 const {
   onKeyUp,
   onKeyDown,
-  selectRow
+  selectRow,
+  focusTextarea
 } = useMdMentioning(
   modelRef,
   fieldNameRef,
@@ -76,7 +78,8 @@ const {
   navigatedUserIndex,
   suggestionListStyles,
   fetchMentionable,
-  updateMentions
+  updateMentions,
+  thread => suggestionListRef.value?.openThread(thread)
 );
 
 const {
@@ -226,7 +229,7 @@ div(style="position: relative")
     v-spacer
     v-btn.mr-4(variant="text" size="small" @click="preview = !preview" v-t="previewAction")
     slot(name="actions")
-  suggestion-list(v-if="allowMentions" :query="query" :loading="fetchingMentions" :mentions="mentions" :positionStyles="suggestionListStyles" :navigatedUserIndex="navigatedUserIndex" showUsername @select-row="selectRow")
+  suggestion-list(v-if="allowMentions" ref="suggestionListRef" :query="query" :loading="fetchingMentions" :mentions="mentions" :positionStyles="suggestionListStyles" :navigatedUserIndex="navigatedUserIndex" showUsername @select-row="selectRow" @back="focusTextarea")
 
   files-list(:files="files" v-on:removeFile="removeFile")
 

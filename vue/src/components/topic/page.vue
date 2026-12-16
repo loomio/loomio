@@ -8,6 +8,7 @@ import TagFilterToolbar from '@/components/topic/tag_filter_toolbar.vue';
 import TopicActionsPanel from '@/components/topic/actions_panel';
 import TopicHeader from '@/components/topic/header';
 import ScrollService     from '@/shared/services/scroll_service';
+import { headingSelectorFromHash } from '@/shared/helpers/internal_spa_route.mjs';
 import { ref, computed, onMounted, onUnmounted, watch, nextTick } from 'vue';
 import { useRoute } from 'vue-router';
 import { useI18n } from 'vue-i18n';
@@ -60,6 +61,7 @@ watch(() => route.query.comment_id, respondToRoute);
 watch(() => route.query.p, respondToRoute);
 watch(() => route.query.k, respondToRoute);
 watch(() => route.query.current_action, respondToRoute);
+watch(() => route.hash, respondToHash);
 
 function scrollToFocused() {
   if (focusSelector.value) {
@@ -392,11 +394,20 @@ function respondToRoute() {
   refreshLoader();
 }
 
+function respondToHash() {
+  const hashSelector = headingSelectorFromHash(route.hash);
+  if (!hashSelector || !topic.value) { return; }
+
+  anchorSelector.value = hashSelector;
+  anchorOffset.value = null;
+  scrollToAnchorIfPresent();
+}
+
 function setAnchorFromRoute() {
   if (route.query.current_action) {
     anchorSelector.value = '.actions-panel-end';
   } else if (!anchorSelector.value) {
-    anchorSelector.value = focusSelector.value;
+    anchorSelector.value = focusSelector.value || headingSelectorFromHash(route.hash);
     anchorOffset.value = null;
   }
 }
@@ -428,7 +439,8 @@ function scrollToAnchorIfNew() {
 function shouldSettleAnchorScroll() {
   return anchorSelector.value && (
     anchorSelector.value === focusSelector.value ||
-    anchorSelector.value === '.actions-panel-end'
+    anchorSelector.value === '.actions-panel-end' ||
+    anchorSelector.value === headingSelectorFromHash(route.hash)
   );
 }
 </script>
