@@ -1,26 +1,26 @@
 ---
 title: Funções e permissões
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-17'
 sections:
-  introduction: a942059340e917db
-  group-admin: c00d20577c6c3feb
-  moderator: 901bf6ff8725a46a
-  member: f238a89b656efd8a
-  comparing-roles: 7cec607ff17b2022
-  group-permissions: 97aca667443b670b
-  changing-roles: 2c61f2fc9dbadbd3
+  introduction: 9b0d2d0cf0c8f5c8
+  group-admin: a688a5dd6895966c
+  moderator: 36f6712ddfc5efa9
+  member: 173368788bd3c9b5
+  comparing-roles: 3a01dbceb05dc358
+  group-permissions: ad5fb0a330f380b5
+  changing-roles: 28f9d3976f5f0201
 generated:
-  introduction: 2d66f1bde7f43c2b
-  group-admin: c381d8085a90404c
-  moderator: 1dd88a5a1b497b93
-  member: a0c7cb978380d781
-  comparing-roles: 77c61a03ec1ce4fd
-  group-permissions: 5b20728c70fc078d
-  changing-roles: de5ba99fc3b38a2e
+  introduction: 8463175e575c7db0
+  group-admin: 2e11e772cede5e3b
+  moderator: 99c8b85c206b7541
+  member: 443fac6c32b3c514
+  comparing-roles: 032fdbea88352883
+  group-permissions: aad73740bf3a0930
+  changing-roles: fdaeec7bd728317a
 title_source: 17060310ffb1e91b
 title_generated: 109b33f75ba86155
 ---
@@ -29,59 +29,57 @@ title_generated: 109b33f75ba86155
 
 # Funções e permissões
 
-Os grupos têm três funções de participação: **admin do grupo**, **moderador** e **membro**. As funções e as permissões trabalham juntas para que você possa compartilhar tarefas de facilitação e moderação sem dar a todos controle administrativo total.
+Os grupos têm três funções: **admin**, **moderador** e **membro**.
 
 <!-- translation-section: group-admin -->
 
-## Admin do grupo
+## Admin
 
-Os admins do grupo têm controle total sobre o grupo, incluindo perfil, privacidade, permissões, assinaturas, funções dos membros, remoção de admins ou moderadores, endereços de e-mail do diretório de membros, pesos dos votos, chatbots, exportação de dados e exclusão. Os admins do grupo também podem realizar todas as ações disponíveis para moderadores e membros.
+Os admins têm controle total sobre o grupo: configurações, privacidade, permissões, funções, assinaturas, e-mails do diretório de membros, pesos dos votos, chatbots, exportação de dados e exclusão.
 
-Recomendamos ter pelo menos dois admins do grupo para que sempre haja alguém capaz de gerenciar o grupo.
+Recomendamos ter pelo menos dois admins para que sempre haja alguém capaz de gerenciar o grupo.
 
 <!-- translation-section: moderator -->
 
 ## Moderador
 
-Os moderadores facilitam as discussões e a tomada de decisões do dia a dia em todo o grupo. Um moderador tem permissões de **admin da conversa** em todas as conversas e enquetes do grupo, e pode sempre iniciar conversas, iniciar enquetes, enviar anúncios, convidar convidados, criar tags e criar modelos — mesmo quando essas permissões estão desativadas para membros comuns.
+Os moderadores podem sempre iniciar conversas e enquetes, enviar anúncios, convidar convidados, criar tags e modelos, além de editar, mover, fixar, encerrar ou remover qualquer conversa, comentário ou enquete no grupo — mesmo quando essas permissões estão desativadas para membros.
 
-Os moderadores não podem alterar configurações ou permissões do grupo, mudar as funções de outras pessoas, remover admins do grupo ou outros moderadores, ver endereços de e-mail dos membros no diretório, definir pesos dos votos do grupo, gerenciar cobranças nem exportar ou excluir o grupo. A maioria das ações de remoção de conteúdo em conversas e enquetes descarta itens em vez de apagá-los permanentemente, mantendo a moderação com baixo risco.
+Os moderadores não podem editar configurações do grupo, ver endereços de e-mail dos membros, definir pesos dos votos, gerenciar cobranças, exportar ou excluir o grupo, nem tornar outras pessoas admins ou moderadores.
 
-Por padrão, apenas admins do grupo podem convidar novos membros, aprovar pedidos de entrada e remover membros. Os admins do grupo podem permitir que moderadores (ou todos os membros) lidem com convites e pedidos de entrada nas configurações de permissões abaixo; quando os moderadores têm essa permissão, eles também podem remover membros comuns e cancelar convites pendentes.
-
-Se você quiser que alguém gerencie apenas uma única discussão ou enquete em vez do grupo inteiro, torne essa pessoa **admin da conversa** nessa conversa em vez de moderador do grupo.
+Em **Permissões** abaixo, os admins também podem permitir que moderadores convidem pessoas, analisem pedidos de entrada e removam membros. Apenas admins podem remover admins ou outros moderadores.
 
 <!-- translation-section: member -->
 
 ## Membro
 
-Os membros participam de discussões, comentários e enquetes. O que os membros podem criar ou gerenciar — como iniciar conversas, iniciar enquetes, editar discussões ou enviar anúncios — é controlado pelas configurações de permissões abaixo.
+Os membros leem, comentam e votam em conversas e enquetes do grupo. Use as configurações de permissões abaixo para controlar o que os membros podem criar ou gerenciar.
 
 <!-- translation-section: comparing-roles -->
 
 ## Comparação das funções
 
-| Capacidade | Admin do grupo | Moderador | Membro |
+| Capacidade | Admin | Moderador | Membro |
 | --- | --- | --- | --- |
-| Gerenciar configurações do grupo, privacidade, permissões, funções, cobrança, chatbots, pesos dos votos ou exportar e excluir o grupo | Sempre | Não | Não |
-| Remover admins do grupo ou moderadores | Sempre | Não | Não |
-| Remover membros comuns e cancelar convites pendentes | Sempre | Quando autorizado a convidar membros | Apenas os próprios convites |
+| Editar configurações do grupo, funções, cobrança, pesos dos votos, chatbots ou exportar e excluir o grupo | Sempre | Não | Não |
+| Remover admins ou moderadores | Sempre | Não | Não |
+| Remover membros e cancelar convites pendentes | Sempre | Quando autorizado a convidar membros | Apenas os próprios convites |
 | Convidar membros e aprovar pedidos de entrada | Sempre | Configurável abaixo | Configurável abaixo |
-| Moderar qualquer conversa, comentário ou enquete no grupo (admin da conversa em tudo) | Sempre | Sempre | Apenas as próprias conversas |
-| Iniciar conversas e enquetes, enviar anúncios, adicionar convidados, criar tags e modelos | Sempre | Sempre | Configurável abaixo |
+| Editar, mover, fixar, encerrar ou remover qualquer conversa, comentário ou enquete | Sempre | Sempre | Apenas as próprias conversas |
+| Iniciar conversas e enquetes, enviar anúncios, convidar convidados, criar tags e modelos | Sempre | Sempre | Configurável abaixo |
 | Ler, comentar e votar em conversas e enquetes do grupo | Sim | Sim | Sim |
 
 <!-- translation-section: group-permissions -->
 
 ## Permissões do grupo
 
-Na página do grupo, abra **Configurações** e escolha **Permissões** para controlar quem pode convidar membros, o que os membros comuns podem fazer e (em grupos que não são secretos) se pessoas que não são membros podem iniciar discussões.
+Na página do grupo, abra **Configurações** e escolha **Permissões** para controlar quem pode convidar membros, o que os membros podem fazer e (em grupos que não são secretos) se pessoas que não são membros podem iniciar discussões.
 
 ![Configurações de permissões do grupo](group_group_settings_permissions.png)
 
-Use **Quem pode convidar membros e aprovar pedidos** para escolher se convites e pedidos de entrada são gerenciados por **Todos os membros**, **Moderadores e admins do grupo** ou **Apenas admins do grupo**. Quando os moderadores podem convidar membros, eles também podem remover membros comuns e cancelar convites pendentes (apenas admins do grupo podem remover admins do grupo ou moderadores).
+Use **Quem pode convidar membros e aprovar pedidos** para escolher se convites e pedidos de entrada são gerenciados por **Todos os membros**, **Moderadores e admins do grupo** ou **Apenas admins do grupo**. Quando os moderadores podem convidar membros, eles também podem remover membros e cancelar convites pendentes (apenas admins podem remover admins ou moderadores).
 
-Outras permissões definem se os membros comuns podem:
+Outras permissões definem se os membros podem:
 
 - Convidar convidados
 - Enviar anúncios
@@ -92,9 +90,9 @@ Outras permissões definem se os membros comuns podem:
 - Iniciar propostas e enquetes
 - Criar modelos de discussão e enquete
 
-Em grupos que não são secretos, os admins do grupo também podem permitir que pessoas que não são membros iniciem discussões. Uma pessoa que não é membro e inicia uma discussão se torna convidada nessa conversa, mas não se torna membro do grupo nem ganha acesso a outras discussões privadas.
+Em grupos que não são secretos, os admins também podem permitir que pessoas que não são membros iniciem discussões. Uma pessoa que não é membro e inicia uma discussão se torna convidada nessa conversa, mas não se torna membro do grupo nem ganha acesso a outras discussões privadas.
 
-A configuração **Os administradores podem editar os comentários dos membros** permite que os admins do grupo editem conteúdo escrito por membros. Ative essa opção somente se seu grupo tiver concordado que os admins do grupo devem poder alterar os comentários dos membros.
+A configuração **Os administradores podem editar os comentários dos membros** permite que os admins editem conteúdo escrito por membros. Ative essa opção somente se seu grupo tiver concordado que os admins devem poder alterar os comentários dos membros.
 
 <!-- translation-section: changing-roles -->
 
@@ -102,4 +100,4 @@ A configuração **Os administradores podem editar os comentários dos membros**
 
 Para alterar a função de alguém, abra a aba **Membros** na página do grupo, abra o menu de ações ao lado do nome da pessoa e escolha **Admin**, **Moderador** ou **Membro** em **Função**.
 
-Os admins do grupo e os moderadores também podem abrir seu próprio menu de ações para passar para uma função inferior. Em um subgrupo que não seja secreto, um admin do grupo principal que entrar no subgrupo pode abrir seu próprio menu de ações e selecionar **Admin** para se tornar admin do subgrupo.
+Os admins e os moderadores também podem abrir seu próprio menu de ações para passar para uma função inferior. Em um subgrupo que não seja secreto, um admin do grupo principal que entrar no subgrupo pode abrir seu próprio menu de ações e selecionar **Admin** para se tornar admin do subgrupo.

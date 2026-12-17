@@ -1,24 +1,24 @@
 ---
 sections:
-  introduction: a942059340e917db
-  group-admin: c00d20577c6c3feb
-  moderator: 901bf6ff8725a46a
-  member: f238a89b656efd8a
-  comparing-roles: 7cec607ff17b2022
-  group-permissions: 97aca667443b670b
-  changing-roles: 2c61f2fc9dbadbd3
+  introduction: 9b0d2d0cf0c8f5c8
+  group-admin: a688a5dd6895966c
+  moderator: 36f6712ddfc5efa9
+  member: 173368788bd3c9b5
+  comparing-roles: 3a01dbceb05dc358
+  group-permissions: ad5fb0a330f380b5
+  changing-roles: 28f9d3976f5f0201
 generated:
-  introduction: 43d453c2f422c97b
-  group-admin: c2b4074fcd094010
-  moderator: 51cf6be313c1d198
-  member: 8327ae553c1a25a3
-  comparing-roles: 27f361f0b4267276
-  group-permissions: 54d653e5b4af435f
-  changing-roles: 97d548ac09cc252a
+  introduction: fdf1330c31eeea25
+  group-admin: a896201974b126d7
+  moderator: cee185fd74f6106b
+  member: 0addd692b5212d24
+  comparing-roles: 8456e21cd32836ef
+  group-permissions: f193c8156fedcb6a
+  changing-roles: 3e6c78a13787a336
 title: Role a oprávnění
 title_source: 17060310ffb1e91b
 title_generated: 0c40bdde669d8bc3
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -29,59 +29,57 @@ translated:
 
 # Role a oprávnění
 
-Skupiny mají tři členské role: **správce skupiny**, **moderátor** a **člen**. Role a oprávnění fungují společně, takže můžeš rozdělit úkoly spojené s vedením diskusí a moderováním, aniž by všichni měli plnou správcovskou kontrolu.
+Skupiny mají tři role: **správce**, **moderátor** a **člen**.
 
 <!-- translation-section: group-admin -->
 
-## Správce skupiny
+## Správce
 
-Správci skupiny mají nad skupinou plnou kontrolu, včetně jejího profilu, soukromí, oprávnění, předplatného, rolí členů, odebírání správců nebo moderátorů, e-mailových adres v adresáři členů, vah hlasů, chatbotů, exportu dat a smazání skupiny. Správci skupiny mohou také provádět všechny akce dostupné moderátorům a členům.
+Správci mají nad skupinou plnou kontrolu: nastavení, soukromí, oprávnění, role, předplatné, e-mailové adresy v adresáři členů, váhy hlasů, chatboty, export dat a smazání skupiny.
 
-Doporučujeme mít alespoň dva správce skupiny, aby skupinu mohl vždy někdo spravovat.
+Doporučujeme mít alespoň dva správce, aby skupinu mohl vždy někdo spravovat.
 
 <!-- translation-section: moderator -->
 
 ## Moderátor
 
-Moderátoři pomáhají s každodenními diskusemi a rozhodováním v celé skupině. Moderátor má oprávnění **správce vlákna** u každého vlákna a každé ankety ve skupině a může vždy zakládat vlákna, spouštět ankety, posílat oznámení, zvát hosty, vytvářet štítky a vytvářet šablony – i když jsou tato oprávnění pro běžné členy vypnutá.
+Moderátoři mohou vždy zakládat vlákna a ankety, posílat oznámení, zvát hosty, vytvářet štítky a šablony a upravovat, přesouvat, připínat, uzavírat nebo odebírat jakékoli vlákno, komentář nebo anketu ve skupině – i když jsou tato oprávnění pro členy vypnutá.
 
-Moderátoři nemohou měnit nastavení ani oprávnění skupiny, měnit role ostatních lidí, odebírat správce skupiny ani jiné moderátory, zobrazovat e-mailové adresy členů v adresáři, nastavovat váhy hlasů ve skupině, spravovat fakturaci ani skupinu exportovat nebo smazat. Většina akcí pro odebrání obsahu ve vláknech a anketách položky pouze vyřadí, nikoli trvale vymaže, takže moderování zůstává bezpečné.
+Moderátoři nemohou upravovat nastavení skupiny, zobrazovat e-mailové adresy členů, nastavovat váhy hlasů, spravovat fakturaci, skupinu exportovat nebo smazat ani udělat z jiných lidí správce nebo moderátory.
 
-Ve výchozím nastavení mohou zvát nové členy, schvalovat žádosti o vstup a odebírat členy pouze správci skupiny. Správci skupiny mohou v nastavení oprávnění níže povolit vyřizování pozvánek a žádostí o vstup moderátorům (nebo všem členům); když toto oprávnění moderátoři mají, mohou také odebírat běžné členy a rušit čekající pozvánky.
-
-Pokud chceš, aby někdo spravoval jen jednu diskusi nebo anketu místo celé skupiny, udělej z něj **správce vlákna** v daném vlákně místo moderátora skupiny.
+V části **Oprávnění** níže mohou správci moderátorům také povolit zvát lidi, posuzovat žádosti o vstup a odebírat členy. Správce nebo jiné moderátory mohou odebírat pouze správci.
 
 <!-- translation-section: member -->
 
 ## Člen
 
-Členové se zapojují do diskusí, komentářů a anket. Co mohou členové vytvářet nebo spravovat – například zakládání vláken, spouštění anket, upravování diskusí nebo posílání oznámení – určuje nastavení oprávnění níže.
+Členové čtou, komentují a hlasují ve vláknech a anketách skupiny. Pomocí nastavení oprávnění níže urči, co mohou členové vytvářet nebo spravovat.
 
 <!-- translation-section: comparing-roles -->
 
 ## Porovnání rolí
 
-| Možnost | Správce skupiny | Moderátor | Člen |
+| Možnost | Správce | Moderátor | Člen |
 | --- | --- | --- | --- |
-| Spravovat nastavení skupiny, soukromí, oprávnění, role, fakturaci, chatboty, váhy hlasů nebo skupinu exportovat a smazat | Vždy | Ne | Ne |
-| Odebírat správce skupiny nebo moderátory | Vždy | Ne | Ne |
-| Odebírat běžné členy a rušit čekající pozvánky | Vždy | Pokud může zvát členy | Jen vlastní pozvánky |
+| Upravovat nastavení skupiny, role, fakturaci, váhy hlasů, chatboty nebo skupinu exportovat a smazat | Vždy | Ne | Ne |
+| Odebírat správce nebo moderátory | Vždy | Ne | Ne |
+| Odebírat členy a rušit čekající pozvánky | Vždy | Pokud může zvát členy | Jen vlastní pozvánky |
 | Zvát členy a schvalovat žádosti o vstup | Vždy | Nastavitelné níže | Nastavitelné níže |
-| Moderovat jakékoli vlákno, komentář nebo anketu ve skupině (správce vlákna všude) | Vždy | Vždy | Jen vlastní vlákna |
-| Zakládat vlákna a ankety, posílat oznámení, přidávat hosty, vytvářet štítky a šablony | Vždy | Vždy | Nastavitelné níže |
+| Upravovat, přesouvat, připínat, uzavírat nebo odebírat jakékoli vlákno, komentář nebo anketu | Vždy | Vždy | Jen vlastní vlákna |
+| Zakládat vlákna a ankety, posílat oznámení, zvát hosty, vytvářet štítky a šablony | Vždy | Vždy | Nastavitelné níže |
 | Číst, komentovat a hlasovat ve vláknech a anketách skupiny | Ano | Ano | Ano |
 
 <!-- translation-section: group-permissions -->
 
 ## Oprávnění ve skupině
 
-Na stránce skupiny otevři **Nastavení** a zvol **Oprávnění**, kde můžeš určit, kdo může zvát členy, co mohou dělat běžní členové a (u skupin, které nejsou tajné) zda mohou diskuse zahajovat i lidé, kteří nejsou členy.
+Na stránce skupiny otevři **Nastavení** a zvol **Oprávnění**, kde můžeš určit, kdo může zvát členy, co mohou dělat členové a (u skupin, které nejsou tajné) zda mohou diskuse zahajovat i lidé, kteří nejsou členy.
 
 ![Nastavení oprávnění ve skupině](group_group_settings_permissions.png)
 
-Pomocí nastavení **Kdo může zvát členy a schvalovat žádosti** vyber, zda pozvánky a žádosti o vstup vyřizují **Všichni členové**, **Moderátoři a správci skupiny**, nebo **Jen správci skupiny**. Když mají moderátoři povoleno zvát členy, mohou také odebírat běžné členy a rušit čekající pozvánky (správce skupiny nebo moderátory mohou odebírat pouze správci skupiny).
+Pomocí nastavení **Kdo může zvát členy a schvalovat žádosti** vyber, zda pozvánky a žádosti o vstup vyřizují **Všichni členové**, **Moderátoři a správci skupiny**, nebo **Jen správci skupiny**. Když mají moderátoři povoleno zvát členy, mohou také odebírat členy a rušit čekající pozvánky (správce nebo moderátory mohou odebírat pouze správci).
 
-Další oprávnění určují, zda běžní členové mohou:
+Další oprávnění určují, zda členové mohou:
 
 - Zvát hosty
 - Posílat oznámení
@@ -92,9 +90,9 @@ Další oprávnění určují, zda běžní členové mohou:
 - Vytvářet návrhy a ankety
 - Vytvářet šablony diskusí a anket
 
-U skupin, které nejsou tajné, mohou správci skupiny povolit zahajování diskusí také lidem, kteří nejsou členy. Člověk, který není členem a zahájí diskusi, se stane hostem v daném vlákně, ale nestane se členem skupiny ani nezíská přístup k ostatním soukromým diskusím.
+U skupin, které nejsou tajné, mohou správci povolit zahajování diskusí také lidem, kteří nejsou členy. Člověk, který není členem a zahájí diskusi, se stane hostem v daném vlákně, ale nestane se členem skupiny ani nezíská přístup k ostatním soukromým diskusím.
 
-Nastavení **Správci mohou upravovat komentáře členů** umožňuje správcům skupiny upravovat obsah napsaný členy. Zapni ho pouze tehdy, pokud se tvoje skupina dohodla, že správci skupiny mají mít možnost měnit komentáře členů.
+Nastavení **Správci mohou upravovat komentáře členů** umožňuje správcům upravovat obsah napsaný členy. Zapni ho pouze tehdy, pokud se tvoje skupina dohodla, že správci mají mít možnost měnit komentáře členů.
 
 <!-- translation-section: changing-roles -->
 
@@ -102,4 +100,4 @@ Nastavení **Správci mohou upravovat komentáře členů** umožňuje správců
 
 Chceš-li změnit něčí roli, otevři na stránce skupiny kartu **Členové**, otevři nabídku akcí vedle jeho jména a v části **Role** vyber **Správce**, **Moderátor** nebo **Člen**.
 
-Správci skupiny a moderátoři mohou také otevřít vlastní nabídku akcí a přejít na nižší roli. V podskupině, která není tajná, může správce nadřazené skupiny po vstupu do podskupiny otevřít vlastní nabídku akcí a vybrat **Správce**, aby se stal správcem podskupiny.
+Správci a moderátoři mohou také otevřít vlastní nabídku akcí a přejít na nižší roli. V podskupině, která není tajná, může správce nadřazené skupiny po vstupu do podskupiny otevřít vlastní nabídku akcí a vybrat **Správce**, aby se stal správcem podskupiny.

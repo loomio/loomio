@@ -1,24 +1,24 @@
 ---
 sections:
-  introduction: a942059340e917db
-  group-admin: c00d20577c6c3feb
-  moderator: 901bf6ff8725a46a
-  member: f238a89b656efd8a
-  comparing-roles: 7cec607ff17b2022
-  group-permissions: 97aca667443b670b
-  changing-roles: 2c61f2fc9dbadbd3
+  introduction: 9b0d2d0cf0c8f5c8
+  group-admin: a688a5dd6895966c
+  moderator: 36f6712ddfc5efa9
+  member: 173368788bd3c9b5
+  comparing-roles: 3a01dbceb05dc358
+  group-permissions: ad5fb0a330f380b5
+  changing-roles: 28f9d3976f5f0201
 generated:
-  introduction: 1f81d83673c12ace
-  group-admin: f0d73ef32dcbe4dd
-  moderator: 4859ac09a7398515
-  member: bde78a406713e2ee
-  comparing-roles: 3765e78f1b95c58b
-  group-permissions: 38bf0533c8d3ff6a
-  changing-roles: 8c168aae6f25f87d
+  introduction: e7d94076a4420fd0
+  group-admin: 75eadd355529f705
+  moderator: 14b18631f8ac5367
+  member: 80aa387b6293983e
+  comparing-roles: 7e7c8485e52cb262
+  group-permissions: bf4d6a9cb0b964d6
+  changing-roles: f3bb7c76d0d65796
 title: Vaidmenys ir leidimai
 title_source: 17060310ffb1e91b
 title_generated: 72130f6079099614
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -29,59 +29,57 @@ translated:
 
 # Vaidmenys ir leidimai
 
-Grupėse yra trys narystės vaidmenys: **grupės administratorius**, **moderatorius** ir **narys**. Vaidmenys ir leidimai veikia kartu, kad galėtum pasidalyti moderavimo ir diskusijų vedimo pareigomis nesuteikiant visiems visiškos administracinės kontrolės.
+Grupėse yra trys vaidmenys: **administratorius**, **moderatorius** ir **narys**.
 
 <!-- translation-section: group-admin -->
 
-## Grupės administratorius
+## Administratorius
 
-Grupės administratoriai turi visišką grupės kontrolę, įskaitant jos profilį, privatumą, leidimus, prenumeratas, narių vaidmenis, administratorių ar moderatorių pašalinimą, narių sąrašo el. pašto adresus, balsų svorius, pokalbių robotus, duomenų eksportavimą ir grupės ištrynimą. Grupės administratoriai taip pat gali atlikti visus veiksmus, prieinamus moderatoriams ir nariams.
+Administratoriai turi visišką grupės kontrolę: nustatymus, privatumą, leidimus, vaidmenis, prenumeratas, narių sąrašo el. pašto adresus, balsų svorius, pokalbių robotus, duomenų eksportavimą ir ištrynimą.
 
-Rekomenduojame turėti bent du grupės administratorius, kad visada būtų kas nors, galintis valdyti grupę.
+Rekomenduojame turėti bent du administratorius, kad visada būtų kas nors, galintis valdyti grupę.
 
 <!-- translation-section: moderator -->
 
 ## Moderatorius
 
-Moderatoriai padeda vesti kasdienes diskusijas ir priimti sprendimus visoje grupėje. Moderatorius turi **gijos administratoriaus** leidimus kiekvienoje grupės gijoje ir apklausoje ir visada gali pradėti gijas, pradėti apklausas, siųsti pranešimus, kviesti svečius, kurti žymas ir kurti šablonus – net kai šie leidimai įprastiems nariams yra išjungti.
+Moderatoriai visada gali pradėti gijas ir apklausas, siųsti pranešimus, kviesti svečius, kurti žymas ir šablonus bei redaguoti, perkelti, prisegti, uždaryti arba pašalinti bet kurią grupės giją, komentarą ar apklausą – net kai šie leidimai nariams yra išjungti.
 
-Moderatoriai negali keisti grupės nustatymų ar leidimų, keisti kitų žmonių vaidmenų, šalinti grupės administratorių ar kitų moderatorių, matyti narių el. pašto adresų sąraše, nustatyti grupės balsų svorių, tvarkyti atsiskaitymų arba eksportuoti ar ištrinti grupės. Dauguma turinio šalinimo veiksmų gijose ir apklausose elementus pašalina į archyvą, o ne ištrina visam laikui, todėl moderavimas yra mažos rizikos.
+Moderatoriai negali redaguoti grupės nustatymų, matyti narių el. pašto adresų, nustatyti balsų svorių, tvarkyti atsiskaitymų, eksportuoti ar ištrinti grupės arba skirti kitų žmonių administratoriais ar moderatoriais.
 
-Pagal numatytuosius nustatymus tik grupės administratoriai gali kviesti naujus narius, tvirtinti prisijungimo prašymus ir šalinti narius. Grupės administratoriai gali leisti moderatoriams (arba visiems nariams) tvarkyti kvietimus ir prisijungimo prašymus žemiau esančiuose leidimų nustatymuose; kai moderatoriai turi šį leidimą, jie taip pat gali šalinti įprastus narius ir atšaukti laukiančius kvietimus.
-
-Jei nori, kad kas nors valdytų tik vieną diskusiją ar apklausą, o ne visą grupę, skirk jam **gijos administratoriaus** vaidmenį toje gijoje, o ne grupės moderatoriaus.
+Žemiau esančioje skiltyje **Leidimai** administratoriai taip pat gali leisti moderatoriams kviesti žmones, peržiūrėti prisijungimo prašymus ir šalinti narius. Šalinti administratorius ar kitus moderatorius gali tik administratoriai.
 
 <!-- translation-section: member -->
 
 ## Narys
 
-Nariai dalyvauja diskusijose, komentaruose ir apklausose. Ką nariai gali kurti ar valdyti – pavyzdžiui, pradėti gijas, pradėti apklausas, redaguoti diskusijas ar siųsti pranešimus – nustatoma žemiau esančiuose leidimų nustatymuose.
+Nariai skaito, komentuoja ir balsuoja grupės gijose bei apklausose. Naudok žemiau esančius leidimų nustatymus, kad valdytum, ką nariai gali kurti ar tvarkyti.
 
 <!-- translation-section: comparing-roles -->
 
 ## Vaidmenų palyginimas
 
-| Galimybė | Grupės administratorius | Moderatorius | Narys |
+| Galimybė | Administratorius | Moderatorius | Narys |
 | --- | --- | --- | --- |
-| Valdyti grupės nustatymus, privatumą, leidimus, vaidmenis, atsiskaitymus, pokalbių robotus, balsų svorius arba eksportuoti ir ištrinti grupę | Visada | Ne | Ne |
-| Šalinti grupės administratorius arba moderatorius | Visada | Ne | Ne |
-| Šalinti įprastus narius ir atšaukti laukiančius kvietimus | Visada | Kai leidžiama kviesti narius | Tik savo kvietimus |
+| Redaguoti grupės nustatymus, vaidmenis, atsiskaitymus, balsų svorius, pokalbių robotus arba eksportuoti ir ištrinti grupę | Visada | Ne | Ne |
+| Šalinti administratorius arba moderatorius | Visada | Ne | Ne |
+| Šalinti narius ir atšaukti laukiančius kvietimus | Visada | Kai leidžiama kviesti narius | Tik savo kvietimus |
 | Kviesti narius ir tvirtinti prisijungimo prašymus | Visada | Konfigūruojama žemiau | Konfigūruojama žemiau |
-| Moderuoti bet kurią grupės giją, komentarą ar apklausą (gijos administratorius visur) | Visada | Visada | Tik savo gijose |
-| Pradėti gijas ir apklausas, siųsti pranešimus, pridėti svečių, kurti žymas ir šablonus | Visada | Visada | Konfigūruojama žemiau |
+| Redaguoti, perkelti, prisegti, uždaryti arba pašalinti bet kurią giją, komentarą ar apklausą | Visada | Visada | Tik savo gijose |
+| Pradėti gijas ir apklausas, siųsti pranešimus, kviesti svečius, kurti žymas ir šablonus | Visada | Visada | Konfigūruojama žemiau |
 | Skaityti, komentuoti ir balsuoti grupės gijose ir apklausose | Taip | Taip | Taip |
 
 <!-- translation-section: group-permissions -->
 
 ## Grupės leidimai
 
-Grupės puslapyje atidaryk **Nustatymai** ir pasirink **Leidimai**, kad nustatytum, kas gali kviesti narius, ką gali daryti įprasti nariai ir (neslaptose grupėse) ar ne nariai gali pradėti diskusijas.
+Grupės puslapyje atidaryk **Nustatymai** ir pasirink **Leidimai**, kad nustatytum, kas gali kviesti narius, ką gali daryti nariai ir (neslaptose grupėse) ar ne nariai gali pradėti diskusijas.
 
 ![Grupės leidimų nustatymai](group_group_settings_permissions.png)
 
-Naudok nustatymą **Kas gali kviesti narius ir tvirtinti prašymus**, kad pasirinktum, ar kvietimus ir prisijungimo prašymus tvarko **Visi nariai**, **Moderatoriai ir grupės administratoriai**, ar **Tik grupės administratoriai**. Kai moderatoriams leidžiama kviesti narius, jie taip pat gali šalinti įprastus narius ir atšaukti laukiančius kvietimus (šalinti grupės administratorius ar moderatorius gali tik grupės administratoriai).
+Naudok nustatymą **Kas gali kviesti narius ir tvirtinti prašymus**, kad pasirinktum, ar kvietimus ir prisijungimo prašymus tvarko **Visi nariai**, **Moderatoriai ir grupės administratoriai**, ar **Tik grupės administratoriai**. Kai moderatoriams leidžiama kviesti narius, jie taip pat gali šalinti narius ir atšaukti laukiančius kvietimus (šalinti administratorius ar moderatorius gali tik administratoriai).
 
-Kiti leidimai nustato, ar įprasti nariai gali:
+Kiti leidimai nustato, ar nariai gali:
 
 - Kviesti svečių
 - Siųsti pranešimus
@@ -92,9 +90,9 @@ Kiti leidimai nustato, ar įprasti nariai gali:
 - Pradėti pasiūlymus ir apklausas
 - Kurti diskusijų ir apklausų šablonus
 
-Neslaptose grupėse grupės administratoriai taip pat gali leisti ne nariams pradėti diskusijas. Diskusiją pradėjęs ne narys tampa tos gijos svečiu, tačiau netampa grupės nariu ir negauna prieigos prie kitų privačių diskusijų.
+Neslaptose grupėse administratoriai taip pat gali leisti ne nariams pradėti diskusijas. Diskusiją pradėjęs ne narys tampa tos gijos svečiu, tačiau netampa grupės nariu ir negauna prieigos prie kitų privačių diskusijų.
 
-Nustatymas **Administratoriai gali redaguoti narių komentarus** leidžia grupės administratoriams redaguoti narių parašytą turinį. Įjunk jį tik tada, jei tavo grupė sutarė, kad grupės administratoriai gali keisti narių komentarus.
+Nustatymas **Administratoriai gali redaguoti narių komentarus** leidžia administratoriams redaguoti narių parašytą turinį. Įjunk jį tik tada, jei tavo grupė sutarė, kad administratoriai gali keisti narių komentarus.
 
 <!-- translation-section: changing-roles -->
 
@@ -102,4 +100,4 @@ Nustatymas **Administratoriai gali redaguoti narių komentarus** leidžia grupė
 
 Norint pakeisti kieno nors vaidmenį, grupės puslapyje atidaryk skirtuką **Nariai**, atidaryk veiksmų meniu šalia jo vardo ir skiltyje **Vaidmuo** pasirink **Administratorius**, **Moderatorius** arba **Narys**.
 
-Grupės administratoriai ir moderatoriai taip pat gali atidaryti savo veiksmų meniu ir pereiti į žemesnį vaidmenį. Neslaptame pogrupyje pagrindinės grupės administratorius, prisijungęs prie pogrupio, gali atidaryti savo veiksmų meniu ir pasirinkti **Administratorius**, kad taptų pogrupio administratoriumi.
+Administratoriai ir moderatoriai taip pat gali atidaryti savo veiksmų meniu ir pereiti į žemesnį vaidmenį. Neslaptame pogrupyje pagrindinės grupės administratorius, prisijungęs prie pogrupio, gali atidaryti savo veiksmų meniu ir pasirinkti **Administratorius**, kad taptų pogrupio administratoriumi.

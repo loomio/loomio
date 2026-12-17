@@ -1,26 +1,26 @@
 ---
 title: Szerepkörök és engedélyek
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-17'
 sections:
-  introduction: a942059340e917db
-  group-admin: c00d20577c6c3feb
-  moderator: 901bf6ff8725a46a
-  member: f238a89b656efd8a
-  comparing-roles: 7cec607ff17b2022
-  group-permissions: 97aca667443b670b
-  changing-roles: 2c61f2fc9dbadbd3
+  introduction: 9b0d2d0cf0c8f5c8
+  group-admin: a688a5dd6895966c
+  moderator: 36f6712ddfc5efa9
+  member: 173368788bd3c9b5
+  comparing-roles: 3a01dbceb05dc358
+  group-permissions: ad5fb0a330f380b5
+  changing-roles: 28f9d3976f5f0201
 generated:
-  introduction: 6c6809c6f29df54b
-  group-admin: 5fe46830bae81ced
-  moderator: 9c57f3ee4dff805a
-  member: 7f44fceb45a4da3d
-  comparing-roles: 6820698ee77d67da
-  group-permissions: cbfe307117b3a8e8
-  changing-roles: 8b28611195ca6351
+  introduction: 547493ef0da3f1a9
+  group-admin: 047a08f45bc7934c
+  moderator: 39609150887fc6e8
+  member: b3377a9ea7651ca9
+  comparing-roles: 94d199403dd319e7
+  group-permissions: e2a50cb25afe0500
+  changing-roles: e46d8f439c53f453
 title_source: 17060310ffb1e91b
 title_generated: 033a43de1a548279
 ---
@@ -29,59 +29,57 @@ title_generated: 033a43de1a548279
 
 # Szerepkörök és engedélyek
 
-A csoportokban három tagsági szerepkör létezik: **csoportadmin**, **moderátor** és **tag**. A szerepkörök és az engedélyek együttműködnek, így megoszthatod a facilitálási és moderálási feladatokat anélkül, hogy mindenkinek teljes körű adminisztrátori jogosultságot adnál.
+A csoportokban három szerepkör létezik: **admin**, **moderátor** és **tag**.
 
 <!-- translation-section: group-admin -->
 
-## Csoportadmin
+## Admin
 
-A csoportadminok teljes körű irányítással rendelkeznek a csoport felett, beleértve a profilját, az adatvédelmi beállításait, az engedélyeket, az előfizetéseket, a tagok szerepköreit, az adminok vagy moderátorok eltávolítását, a tagjegyzékben szereplő e-mail-címeket, a szavazati súlyokat, a chatbotokat, az adatexportálást és a törlést. A csoportadminok emellett minden olyan műveletet elvégezhetnek, amely a moderátorok és a tagok számára elérhető.
+Az adminok teljes körű irányítással rendelkeznek a csoport felett: beállítások, adatvédelem, engedélyek, szerepkörök, előfizetések, a tagjegyzékben szereplő e-mail-címek, szavazati súlyok, chatbotok, adatexportálás és törlés.
 
-Azt javasoljuk, hogy legyen legalább két csoportadmin, így mindig lesz valaki, aki kezelni tudja a csoportot.
+Azt javasoljuk, hogy legyen legalább két admin, így mindig lesz valaki, aki kezelni tudja a csoportot.
 
 <!-- translation-section: moderator -->
 
 ## Moderátor
 
-A moderátorok a csoport mindennapi beszélgetéseit és döntéshozatalát segítik. A moderátor **száladmin** jogosultságokkal rendelkezik a csoport minden szálán és szavazásán, és mindig indíthat szálakat, indíthat szavazásokat, küldhet közleményeket, meghívhat vendégeket, létrehozhat címkéket és készíthet sablonokat – akkor is, ha ezek az engedélyek a sima tagok számára ki vannak kapcsolva.
+A moderátorok mindig indíthatnak szálakat és szavazásokat, küldhetnek közleményeket, meghívhatnak vendégeket, létrehozhatnak címkéket és sablonokat, valamint szerkeszthetnek, áthelyezhetnek, kitűzhetnek, lezárhatnak vagy eltávolíthatnak bármilyen szálat, hozzászólást vagy szavazást a csoportban – akkor is, ha ezek az engedélyek a tagok számára ki vannak kapcsolva.
 
-A moderátorok nem módosíthatják a csoport beállításait vagy engedélyeit, nem változtathatják meg mások szerepkörét, nem távolíthatnak el csoportadminokat vagy más moderátorokat, nem láthatják a tagok e-mail-címeit a tagjegyzékben, nem állíthatnak be csoportos szavazati súlyokat, nem kezelhetik a számlázást, és nem exportálhatják vagy törölhetik a csoportot. A szálakban és szavazásokban végzett legtöbb tartalomeltávolítási művelet csak elveti az elemeket, ahelyett hogy véglegesen törölné őket, így a moderálás alacsony kockázatú marad.
+A moderátorok nem szerkeszthetik a csoport beállításait, nem láthatják a tagok e-mail-címeit, nem állíthatnak be szavazati súlyokat, nem kezelhetik a számlázást, nem exportálhatják vagy törölhetik a csoportot, és nem tehetnek másokat adminná vagy moderátorrá.
 
-Alapértelmezés szerint csak a csoportadminok hívhatnak meg új tagokat, hagyhatnak jóvá csatlakozási kérelmeket és távolíthatnak el tagokat. A csoportadminok az alábbi engedélybeállításokban lehetővé tehetik a moderátoroknak (vagy minden tagnak) a meghívók és csatlakozási kérelmek kezelését; ha a moderátorok rendelkeznek ezzel az engedéllyel, a sima tagokat is eltávolíthatják, és visszavonhatják a függőben lévő meghívókat.
-
-Ha csak azt szeretnéd, hogy valaki egyetlen beszélgetést vagy szavazást kezeljen az egész csoport helyett, tedd **száladminná** azon a szálon csoportmoderátor helyett.
+Az alábbi **Engedélyek** részben az adminok azt is engedélyezhetik a moderátoroknak, hogy embereket hívjanak meg, bírálják el a csatlakozási kérelmeket és távolítsanak el tagokat. Adminokat vagy más moderátorokat csak az adminok távolíthatnak el.
 
 <!-- translation-section: member -->
 
 ## Tag
 
-A tagok részt vesznek a beszélgetésekben, a hozzászólásokban és a szavazásokban. Az alábbi engedélybeállítások határozzák meg, hogy mit hozhatnak létre vagy kezelhetnek a tagok – például indíthatnak-e szálakat, indíthatnak-e szavazásokat, szerkeszthetnek-e beszélgetéseket vagy küldhetnek-e közleményeket.
+A tagok olvasnak, hozzászólnak és szavaznak a csoport szálaiban és szavazásaiban. Az alábbi engedélybeállításokkal szabályozhatod, hogy a tagok mit hozhatnak létre vagy kezelhetnek.
 
 <!-- translation-section: comparing-roles -->
 
 ## Szerepkörök összehasonlítása
 
-| Jogosultság | Csoportadmin | Moderátor | Tag |
+| Jogosultság | Admin | Moderátor | Tag |
 | --- | --- | --- | --- |
-| Csoportbeállítások, adatvédelem, engedélyek, szerepkörök, számlázás, chatbotok, szavazati súlyok kezelése, illetve a csoport exportálása és törlése | Mindig | Nem | Nem |
-| Csoportadminok vagy moderátorok eltávolítása | Mindig | Nem | Nem |
-| Sima tagok eltávolítása és függőben lévő meghívók visszavonása | Mindig | Ha meghívhat tagokat | Csak saját meghívók |
+| Csoportbeállítások, szerepkörök, számlázás, szavazati súlyok, chatbotok szerkesztése, illetve a csoport exportálása és törlése | Mindig | Nem | Nem |
+| Adminok vagy moderátorok eltávolítása | Mindig | Nem | Nem |
+| Tagok eltávolítása és függőben lévő meghívók visszavonása | Mindig | Ha meghívhat tagokat | Csak saját meghívók |
 | Tagok meghívása és csatlakozási kérelmek jóváhagyása | Mindig | Alább beállítható | Alább beállítható |
-| Bármely szál, hozzászólás vagy szavazás moderálása a csoportban (mindenhol száladmin) | Mindig | Mindig | Csak saját szálak |
-| Szálak és szavazások indítása, közlemények küldése, vendégek hozzáadása, címkék és sablonok létrehozása | Mindig | Mindig | Alább beállítható |
+| Bármely szál, hozzászólás vagy szavazás szerkesztése, áthelyezése, kitűzése, lezárása vagy eltávolítása | Mindig | Mindig | Csak saját szálak |
+| Szálak és szavazások indítása, közlemények küldése, vendégek meghívása, címkék és sablonok létrehozása | Mindig | Mindig | Alább beállítható |
 | Olvasás, hozzászólás és szavazás a csoport szálaiban és szavazásaiban | Igen | Igen | Igen |
 
 <!-- translation-section: group-permissions -->
 
 ## Csoportengedélyek
 
-A csoport oldalán nyisd meg a **Beállítások** menüt, és válaszd az **Engedélyek** lehetőséget annak szabályozásához, hogy ki hívhat meg tagokat, mit tehetnek a sima tagok, valamint (nem titkos csoportok esetén) hogy a csoporton kívüli személyek indíthatnak-e beszélgetéseket.
+A csoport oldalán nyisd meg a **Beállítások** menüt, és válaszd az **Engedélyek** lehetőséget annak szabályozásához, hogy ki hívhat meg tagokat, mit tehetnek a tagok, valamint (nem titkos csoportok esetén) hogy a csoporton kívüli személyek indíthatnak-e beszélgetéseket.
 
 ![A csoport engedélybeállításai](group_group_settings_permissions.png)
 
-A **Ki hívhat meg tagokat és hagyhat jóvá kérelmeket** beállítással választhatod ki, hogy a meghívókat és a csatlakozási kérelmeket **Minden tag**, **Moderátorok és csoportadminok**, vagy **Csak csoportadminok** kezelhessék. Ha a moderátorok meghívhatnak tagokat, akkor a sima tagokat is eltávolíthatják, és visszavonhatják a függőben lévő meghívókat (csoportadminokat vagy moderátorokat csak csoportadminok távolíthatnak el).
+A **Ki hívhat meg tagokat és hagyhat jóvá kérelmeket** beállítással választhatod ki, hogy a meghívókat és a csatlakozási kérelmeket **Minden tag**, **Moderátorok és csoportadminok**, vagy **Csak csoportadminok** kezelhessék. Ha a moderátorok meghívhatnak tagokat, akkor a tagokat is eltávolíthatják, és visszavonhatják a függőben lévő meghívókat (adminokat vagy moderátorokat csak adminok távolíthatnak el).
 
-A többi engedéllyel szabályozhatod, hogy a sima tagok:
+A többi engedéllyel szabályozhatod, hogy a tagok:
 
 - Meghívhatnak-e vendégeket
 - Küldhetnek-e közleményeket
@@ -92,9 +90,9 @@ A többi engedéllyel szabályozhatod, hogy a sima tagok:
 - Indíthatnak-e javaslatokat és szavazásokat
 - Létrehozhatnak-e beszélgetés- és szavazássablonokat
 
-A nem titkos csoportokban a csoportadminok azt is engedélyezhetik, hogy a csoporton kívüli személyek beszélgetéseket indítsanak. Aki csoporton kívüli személyként beszélgetést indít, az adott szál vendégévé válik, de nem válik a csoport tagjává, és nem kap hozzáférést más privát beszélgetésekhez.
+A nem titkos csoportokban az adminok azt is engedélyezhetik, hogy a csoporton kívüli személyek beszélgetéseket indítsanak. Aki csoporton kívüli személyként beszélgetést indít, az adott szál vendégévé válik, de nem válik a csoport tagjává, és nem kap hozzáférést más privát beszélgetésekhez.
 
-Az **Az adminisztrátorok szerkeszthetik a tagok megjegyzéseit** beállítás lehetővé teszi, hogy a csoportadminok szerkesszék a tagok által írt tartalmakat. Csak akkor kapcsold be, ha a csoportod megállapodott abban, hogy a csoportadminok módosíthatják a tagok hozzászólásait.
+Az **Az adminisztrátorok szerkeszthetik a tagok megjegyzéseit** beállítás lehetővé teszi, hogy az adminok szerkesszék a tagok által írt tartalmakat. Csak akkor kapcsold be, ha a csoportod megállapodott abban, hogy az adminok módosíthatják a tagok hozzászólásait.
 
 <!-- translation-section: changing-roles -->
 
@@ -102,4 +100,4 @@ Az **Az adminisztrátorok szerkeszthetik a tagok megjegyzéseit** beállítás l
 
 Valaki szerepkörének módosításához nyisd meg a **Tagok** lapot a csoport oldalán, nyisd meg a neve melletti műveletek menüt, majd a **Szerepkör** alatt válaszd az **Admin**, **Moderátor** vagy **Tag** lehetőséget.
 
-A csoportadminok és a moderátorok a saját műveletek menüjüket is megnyithatják, hogy alacsonyabb szerepkörbe lépjenek vissza. Egy nem titkos alcsoportban a szülőcsoport adminja, aki csatlakozik az alcsoporthoz, megnyithatja a saját műveletek menüjét, és kiválaszthatja az **Admin** lehetőséget, hogy alcsoport-adminná váljon.
+Az adminok és a moderátorok a saját műveletek menüjüket is megnyithatják, hogy alacsonyabb szerepkörbe lépjenek vissza. Egy nem titkos alcsoportban a szülőcsoport adminja, aki csatlakozik az alcsoporthoz, megnyithatja a saját műveletek menüjét, és kiválaszthatja az **Admin** lehetőséget, hogy alcsoport-adminná váljon.

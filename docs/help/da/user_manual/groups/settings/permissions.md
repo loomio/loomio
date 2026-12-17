@@ -1,24 +1,24 @@
 ---
 sections:
-  introduction: a942059340e917db
-  group-admin: c00d20577c6c3feb
-  moderator: 901bf6ff8725a46a
-  member: f238a89b656efd8a
-  comparing-roles: 7cec607ff17b2022
-  group-permissions: 97aca667443b670b
-  changing-roles: 2c61f2fc9dbadbd3
+  introduction: 9b0d2d0cf0c8f5c8
+  group-admin: a688a5dd6895966c
+  moderator: 36f6712ddfc5efa9
+  member: 173368788bd3c9b5
+  comparing-roles: 3a01dbceb05dc358
+  group-permissions: ad5fb0a330f380b5
+  changing-roles: 28f9d3976f5f0201
 generated:
-  introduction: 4df477e818561d71
-  group-admin: 4a4c1ba77d3447ff
-  moderator: 62d298dab99d4c8c
-  member: 22de8c1e22be284e
-  comparing-roles: 6bc92297c3a296d4
-  group-permissions: a400926cbc9b6510
-  changing-roles: 61bbc614d6b432dd
+  introduction: af03055d2e8fb737
+  group-admin: e5f11fa5b34e3d76
+  moderator: 875b55bab0209d65
+  member: d3d69d4784ef0b91
+  comparing-roles: 6403178f0d43d9a0
+  group-permissions: 1006e5719784add5
+  changing-roles: 8468b7f2dedce020
 title: Roller og rettigheder
 title_source: 17060310ffb1e91b
 title_generated: e843f5a3aaa4f283
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -29,59 +29,57 @@ translated:
 
 # Roller og rettigheder
 
-Grupper har tre medlemsroller: **gruppeadmin**, **moderator** og **medlem**. Roller og rettigheder fungerer sammen, så du kan dele opgaver med facilitering og moderation uden at give alle fuld administrativ kontrol.
+Grupper har tre roller: **admin**, **moderator** og **medlem**.
 
 <!-- translation-section: group-admin -->
 
-## Gruppeadmin
+## Admin
 
-Gruppeadmins har fuld kontrol over gruppen, herunder dens profil, privatliv, rettigheder, abonnementer, medlemsroller, fjernelse af admins eller moderatorer, e-mailadresser i medlemsoversigten, stemmevægte, chatbots, dataeksport og sletning. Gruppeadmins kan også udføre alle handlinger, som moderatorer og medlemmer har adgang til.
+Admins har fuld kontrol over gruppen: indstillinger, privatliv, rettigheder, roller, abonnementer, e-mailadresser i medlemsoversigten, stemmevægte, chatbots, dataeksport og sletning.
 
-Vi anbefaler at have mindst to gruppeadmins, så der altid er nogen, der kan administrere gruppen.
+Vi anbefaler at have mindst to admins, så der altid er nogen, der kan administrere gruppen.
 
 <!-- translation-section: moderator -->
 
 ## Moderator
 
-Moderatorer faciliterer daglige diskussioner og beslutninger i hele gruppen. En moderator har **trådadmin**-rettigheder i alle tråde og afstemninger i gruppen og kan altid starte tråde, starte afstemninger, sende meddelelser, invitere gæster, oprette tags og oprette skabeloner – også når disse rettigheder er slået fra for almindelige medlemmer.
+Moderatorer kan altid starte tråde og afstemninger, sende meddelelser, invitere gæster, oprette tags og skabeloner samt redigere, flytte, fastgøre, lukke eller fjerne enhver tråd, kommentar eller afstemning i gruppen – også når disse rettigheder er slået fra for medlemmer.
 
-Moderatorer kan ikke ændre gruppeindstillinger eller rettigheder, ændre andres roller, fjerne gruppeadmins eller andre moderatorer, se medlemmers e-mailadresser i oversigten, indstille gruppens stemmevægte, administrere fakturering eller eksportere eller slette gruppen. De fleste handlinger til fjernelse af indhold i tråde og afstemninger kasserer elementer i stedet for at slette dem permanent, så risikoen ved moderation holdes lav.
+Moderatorer kan ikke redigere gruppeindstillinger, se medlemmers e-mailadresser, indstille stemmevægte, administrere fakturering, eksportere eller slette gruppen eller gøre andre til admins eller moderatorer.
 
-Som standard kan kun gruppeadmins invitere nye medlemmer, godkende medlemsanmodninger og fjerne medlemmer. Gruppeadmins kan give moderatorer (eller alle medlemmer) tilladelse til at håndtere invitationer og medlemsanmodninger i rettighedsindstillingerne nedenfor. Når moderatorer har denne rettighed, kan de også fjerne almindelige medlemmer og annullere afventende invitationer.
-
-Hvis du kun vil have nogen til at administrere en enkelt diskussion eller afstemning i stedet for hele gruppen, skal du gøre dem til **trådadmin** i den pågældende tråd i stedet for gruppemoderator.
+Under **Rettigheder** nedenfor kan admins også give moderatorer tilladelse til at invitere personer, gennemgå medlemsanmodninger og fjerne medlemmer. Kun admins kan fjerne admins eller andre moderatorer.
 
 <!-- translation-section: member -->
 
 ## Medlem
 
-Medlemmer deltager i diskussioner, kommentarer og afstemninger. Hvad medlemmer kan oprette eller administrere – såsom at starte tråde, starte afstemninger, redigere diskussioner eller sende meddelelser – styres af rettighedsindstillingerne nedenfor.
+Medlemmer læser, kommenterer og stemmer i gruppens tråde og afstemninger. Brug rettighedsindstillingerne nedenfor til at styre, hvad medlemmer kan oprette eller administrere.
 
 <!-- translation-section: comparing-roles -->
 
 ## Sammenligning af roller
 
-| Mulighed | Gruppeadmin | Moderator | Medlem |
+| Mulighed | Admin | Moderator | Medlem |
 | --- | --- | --- | --- |
-| Administrere gruppeindstillinger, privatliv, rettigheder, roller, fakturering, chatbots, stemmevægte eller eksportere og slette gruppen | Altid | Nej | Nej |
-| Fjerne gruppeadmins eller moderatorer | Altid | Nej | Nej |
-| Fjerne almindelige medlemmer og annullere afventende invitationer | Altid | Når de må invitere medlemmer | Kun egne invitationer |
+| Redigere gruppeindstillinger, roller, fakturering, stemmevægte, chatbots eller eksportere og slette gruppen | Altid | Nej | Nej |
+| Fjerne admins eller moderatorer | Altid | Nej | Nej |
+| Fjerne medlemmer og annullere afventende invitationer | Altid | Når de må invitere medlemmer | Kun egne invitationer |
 | Invitere medlemmer og godkende medlemsanmodninger | Altid | Kan indstilles nedenfor | Kan indstilles nedenfor |
-| Moderere enhver tråd, kommentar eller afstemning i gruppen (trådadmin overalt) | Altid | Altid | Kun egne tråde |
-| Starte tråde og afstemninger, sende meddelelser, tilføje gæster, oprette tags og skabeloner | Altid | Altid | Kan indstilles nedenfor |
+| Redigere, flytte, fastgøre, lukke eller fjerne enhver tråd, kommentar eller afstemning | Altid | Altid | Kun egne tråde |
+| Starte tråde og afstemninger, sende meddelelser, invitere gæster, oprette tags og skabeloner | Altid | Altid | Kan indstilles nedenfor |
 | Læse, kommentere og stemme i gruppens tråde og afstemninger | Ja | Ja | Ja |
 
 <!-- translation-section: group-permissions -->
 
 ## Gruppens rettigheder
 
-Åbn **Indstillinger** på gruppesiden, og vælg **Rettigheder** for at styre, hvem der kan invitere medlemmer, hvad almindelige medlemmer kan gøre, og (for grupper, der ikke er hemmelige) om personer, der ikke er medlemmer, kan starte diskussioner.
+Åbn **Indstillinger** på gruppesiden, og vælg **Rettigheder** for at styre, hvem der kan invitere medlemmer, hvad medlemmer kan gøre, og (for grupper, der ikke er hemmelige) om personer, der ikke er medlemmer, kan starte diskussioner.
 
 ![Indstillinger for gruppens rettigheder](group_group_settings_permissions.png)
 
-Brug **Hvem kan invitere medlemmer og godkende anmodninger** til at vælge, om invitationer og medlemsanmodninger håndteres af **Alle medlemmer**, **Moderatorer og gruppeadmins** eller **Kun gruppeadmins**. Når moderatorer må invitere medlemmer, kan de også fjerne almindelige medlemmer og annullere afventende invitationer (kun gruppeadmins kan fjerne gruppeadmins eller moderatorer).
+Brug **Hvem kan invitere medlemmer og godkende anmodninger** til at vælge, om invitationer og medlemsanmodninger håndteres af **Alle medlemmer**, **Moderatorer og gruppeadmins** eller **Kun gruppeadmins**. Når moderatorer må invitere medlemmer, kan de også fjerne medlemmer og annullere afventende invitationer (kun admins kan fjerne admins eller moderatorer).
 
-Andre rettigheder styrer, om almindelige medlemmer kan:
+Andre rettigheder styrer, om medlemmer kan:
 
 - Invitere gæster
 - Sende meddelelser
@@ -92,9 +90,9 @@ Andre rettigheder styrer, om almindelige medlemmer kan:
 - Starte forslag og afstemninger
 - Oprette skabeloner til diskussioner og afstemninger
 
-I grupper, der ikke er hemmelige, kan gruppeadmins også tillade personer, der ikke er medlemmer, at starte diskussioner. En person, der starter en diskussion uden at være medlem, bliver gæst i den pågældende tråd, men bliver ikke medlem af gruppen og får ikke adgang til andre private diskussioner.
+I grupper, der ikke er hemmelige, kan admins også tillade personer, der ikke er medlemmer, at starte diskussioner. En person, der starter en diskussion uden at være medlem, bliver gæst i den pågældende tråd, men bliver ikke medlem af gruppen og får ikke adgang til andre private diskussioner.
 
-Indstillingen **Administratorer kan redigere medlemmers kommentarer** giver gruppeadmins mulighed for at redigere indhold skrevet af medlemmer. Aktivér kun denne indstilling, hvis din gruppe har aftalt, at gruppeadmins skal kunne ændre medlemmers kommentarer.
+Indstillingen **Administratorer kan redigere medlemmers kommentarer** giver admins mulighed for at redigere indhold skrevet af medlemmer. Aktivér kun denne indstilling, hvis din gruppe har aftalt, at admins skal kunne ændre medlemmers kommentarer.
 
 <!-- translation-section: changing-roles -->
 
@@ -102,4 +100,4 @@ Indstillingen **Administratorer kan redigere medlemmers kommentarer** giver grup
 
 For at ændre nogens rolle skal du åbne fanen **Medlemmer** på gruppesiden, åbne handlingsmenuen ved siden af deres navn og vælge **Admin**, **Moderator** eller **Medlem** under **Rolle**.
 
-Gruppeadmins og moderatorer kan også åbne deres egen handlingsmenu for at skifte til en lavere rolle. I en undergruppe, der ikke er hemmelig, kan en hovedgruppeadmin, der melder sig ind i undergruppen, åbne sin egen handlingsmenu og vælge **Admin** for at blive undergruppeadmin.
+Admins og moderatorer kan også åbne deres egen handlingsmenu for at skifte til en lavere rolle. I en undergruppe, der ikke er hemmelig, kan en hovedgruppeadmin, der melder sig ind i undergruppen, åbne sin egen handlingsmenu og vælge **Admin** for at blive undergruppeadmin.

@@ -1,24 +1,24 @@
 ---
 sections:
-  introduction: a942059340e917db
-  group-admin: c00d20577c6c3feb
-  moderator: 901bf6ff8725a46a
-  member: f238a89b656efd8a
-  comparing-roles: 7cec607ff17b2022
-  group-permissions: 97aca667443b670b
-  changing-roles: 2c61f2fc9dbadbd3
+  introduction: 9b0d2d0cf0c8f5c8
+  group-admin: a688a5dd6895966c
+  moderator: 36f6712ddfc5efa9
+  member: 173368788bd3c9b5
+  comparing-roles: 3a01dbceb05dc358
+  group-permissions: ad5fb0a330f380b5
+  changing-roles: 28f9d3976f5f0201
 generated:
-  introduction: 5f98a79cd75fc021
-  group-admin: 6e4d6ccec777b43b
-  moderator: 1fde4d87e17d655f
-  member: 166361697a854475
-  comparing-roles: 9555006946ec79d4
-  group-permissions: 013f321f01d7ea73
-  changing-roles: 0b8919e9964f05fe
+  introduction: 5b1d5d85569829c6
+  group-admin: 577d81226e3d5559
+  moderator: 4f06b95129d3513d
+  member: ad0df88ab5d3796e
+  comparing-roles: 05c19622d602e396
+  group-permissions: 330dcbc764557145
+  changing-roles: 0d1e0eaa8fdbcf92
 title: Rollid ja õigused
 title_source: 17060310ffb1e91b
 title_generated: 803de3d0c994c051
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -29,59 +29,57 @@ translated:
 
 # Rollid ja õigused
 
-Gruppides on kolm liikmerolli: **grupi administraator**, **moderaator** ja **liige**. Rollid ja õigused töötavad koos, et saaksid jagada arutelude juhtimise ja modereerimise ülesandeid ilma kõigile täielikku halduskontrolli andmata.
+Gruppides on kolm rolli: **administraator**, **moderaator** ja **liige**.
 
 <!-- translation-section: group-admin -->
 
-## Grupi administraator
+## Administraator
 
-Grupi administraatoritel on täielik kontroll grupi üle, sealhulgas selle profiili, privaatsuse, õiguste, tellimuste, liikmerollide, administraatorite või moderaatorite eemaldamise, liikmete nimekirja e-posti aadresside, hääle kaalude, vestlusrobotite, andmete eksportimise ja kustutamise üle. Grupi administraatorid saavad teha ka kõiki toiminguid, mis on kättesaadavad moderaatoritele ja liikmetele.
+Administraatoritel on täielik kontroll grupi üle: seaded, privaatsus, õigused, rollid, tellimused, liikmete nimekirja e-posti aadressid, hääle kaalud, vestlusrobotid, andmete eksportimine ja kustutamine.
 
-Soovitame määrata vähemalt kaks grupi administraatorit, et keegi saaks gruppi alati hallata.
+Soovitame määrata vähemalt kaks administraatorit, et keegi saaks gruppi alati hallata.
 
 <!-- translation-section: moderator -->
 
 ## Moderaator
 
-Moderaatorid toetavad igapäevaseid arutelusid ja otsuste tegemist kogu grupis. Moderaatoril on **lõime administraatori** õigused igas grupi lõimes ja hääletuses ning ta saab alati alustada lõimi, alustada hääletusi, saata teadaandeid, kutsuda külalisi, luua silte ja luua malle – isegi siis, kui need õigused on tavaliikmetele välja lülitatud.
+Moderaatorid saavad alati alustada lõimi ja hääletusi, saata teadaandeid, kutsuda külalisi, luua silte ja malle ning muuta, teisaldada, kinnitada, sulgeda või eemaldada mis tahes lõime, kommentaari või hääletust grupis – isegi siis, kui need õigused on liikmetele välja lülitatud.
 
-Moderaatorid ei saa muuta grupi seadeid ega õigusi, muuta teiste inimeste rolle, eemaldada grupi administraatoreid ega teisi moderaatoreid, vaadata liikmete nimekirjas e-posti aadresse, määrata grupi hääle kaalusid, hallata arveldust ega gruppi eksportida või kustutada. Enamik sisu eemaldamise toiminguid lõimedes ja hääletustes peidab üksused, mitte ei kustuta neid jäädavalt, hoides modereerimise madala riskiga.
+Moderaatorid ei saa muuta grupi seadeid, vaadata liikmete e-posti aadresse, määrata hääle kaalusid, hallata arveldust, gruppi eksportida või kustutada ega määrata teisi inimesi administraatoriks või moderaatoriks.
 
-Vaikimisi saavad ainult grupi administraatorid kutsuda uusi liikmeid, kinnitada liitumistaotlusi ja eemaldada liikmeid. Grupi administraatorid saavad allpool toodud õiguste seadetes lubada moderaatoritel (või kõigil liikmetel) hallata kutseid ja liitumistaotlusi; kui moderaatoritel on see õigus, saavad nad ka eemaldada tavaliikmeid ja tühistada ootel kutseid.
-
-Kui soovid, et keegi haldaks ainult ühte arutelu või hääletust, mitte kogu gruppi, määra ta grupi moderaatori asemel selle lõime **lõime administraatoriks**.
+Allpool jaotises **Õigused** saavad administraatorid lubada moderaatoritel ka inimesi kutsuda, liitumistaotlusi üle vaadata ja liikmeid eemaldada. Ainult administraatorid saavad eemaldada administraatoreid või teisi moderaatoreid.
 
 <!-- translation-section: member -->
 
 ## Liige
 
-Liikmed osalevad aruteludes, kommentaarides ja hääletustes. Seda, mida liikmed saavad luua või hallata – näiteks lõimede alustamist, hääletuste alustamist, arutelude muutmist või teadaannete saatmist –, juhivad allpool toodud õiguste seaded.
+Liikmed loevad, kommenteerivad ja hääletavad grupi lõimedes ja hääletustes. Kasuta allpool toodud õiguste seadeid, et määrata, mida liikmed saavad luua või hallata.
 
 <!-- translation-section: comparing-roles -->
 
 ## Rollide võrdlus
 
-| Võimalus | Grupi administraator | Moderaator | Liige |
+| Võimalus | Administraator | Moderaator | Liige |
 | --- | --- | --- | --- |
-| Hallata grupi seadeid, privaatsust, õigusi, rolle, arveldust, vestlusroboteid, hääle kaalusid või eksportida ja kustutada gruppi | Alati | Ei | Ei |
-| Eemaldada grupi administraatoreid või moderaatoreid | Alati | Ei | Ei |
-| Eemaldada tavaliikmeid ja tühistada ootel kutseid | Alati | Kui on lubatud liikmeid kutsuda | Ainult oma kutsed |
+| Muuta grupi seadeid, rolle, arveldust, hääle kaalusid, vestlusroboteid või eksportida ja kustutada gruppi | Alati | Ei | Ei |
+| Eemaldada administraatoreid või moderaatoreid | Alati | Ei | Ei |
+| Eemaldada liikmeid ja tühistada ootel kutseid | Alati | Kui on lubatud liikmeid kutsuda | Ainult oma kutsed |
 | Kutsuda liikmeid ja kinnitada liitumistaotlusi | Alati | Seadistatav allpool | Seadistatav allpool |
-| Modereerida mis tahes lõime, kommentaari või hääletust grupis (lõime administraator kõikjal) | Alati | Alati | Ainult oma lõimed |
-| Alustada lõimi ja hääletusi, saata teadaandeid, lisada külalisi, luua silte ja malle | Alati | Alati | Seadistatav allpool |
+| Muuta, teisaldada, kinnitada, sulgeda või eemaldada mis tahes lõime, kommentaari või hääletust | Alati | Alati | Ainult oma lõimed |
+| Alustada lõimi ja hääletusi, saata teadaandeid, kutsuda külalisi, luua silte ja malle | Alati | Alati | Seadistatav allpool |
 | Lugeda, kommenteerida ja hääletada grupi lõimedes ja hääletustes | Jah | Jah | Jah |
 
 <!-- translation-section: group-permissions -->
 
 ## Grupi õigused
 
-Ava grupi lehel **Seaded** ja vali **Õigused**, et määrata, kes saab liikmeid kutsuda, mida tavaliikmed saavad teha ning (mittesalajaste gruppide puhul) kas mitteliikmed saavad arutelusid alustada.
+Ava grupi lehel **Seaded** ja vali **Õigused**, et määrata, kes saab liikmeid kutsuda, mida liikmed saavad teha ning (mittesalajaste gruppide puhul) kas mitteliikmed saavad arutelusid alustada.
 
 ![Grupi õiguste seaded](group_group_settings_permissions.png)
 
-Kasuta seadet **Kes saab liikmeid kutsuda ja taotlusi kinnitada**, et valida, kas kutseid ja liitumistaotlusi haldavad **Kõik liikmed**, **Moderaatorid ja grupi administraatorid** või **Ainult grupi administraatorid**. Kui moderaatoritel on lubatud liikmeid kutsuda, saavad nad ka eemaldada tavaliikmeid ja tühistada ootel kutseid (ainult grupi administraatorid saavad eemaldada grupi administraatoreid või moderaatoreid).
+Kasuta seadet **Kes saab liikmeid kutsuda ja taotlusi kinnitada**, et valida, kas kutseid ja liitumistaotlusi haldavad **Kõik liikmed**, **Moderaatorid ja grupi administraatorid** või **Ainult grupi administraatorid**. Kui moderaatoritel on lubatud liikmeid kutsuda, saavad nad ka eemaldada liikmeid ja tühistada ootel kutseid (ainult administraatorid saavad eemaldada administraatoreid või moderaatoreid).
 
-Muud õigused määravad, kas tavaliikmed saavad:
+Muud õigused määravad, kas liikmed saavad:
 
 - Kutsuda külalisi
 - Saata teadaandeid
@@ -92,9 +90,9 @@ Muud õigused määravad, kas tavaliikmed saavad:
 - Alustada ettepanekuid ja hääletusi
 - Luua arutelu- ja hääletusmalle
 
-Mittesalajaste gruppide puhul saavad grupi administraatorid lubada ka mitteliikmetel arutelusid alustada. Mitteliige, kes alustab arutelu, saab selles lõimes külaliseks, kuid temast ei saa grupi liiget ega saa ta ligipääsu teistele privaatsetele aruteludele.
+Mittesalajaste gruppide puhul saavad administraatorid lubada ka mitteliikmetel arutelusid alustada. Mitteliige, kes alustab arutelu, saab selles lõimes külaliseks, kuid temast ei saa grupi liiget ega saa ta ligipääsu teistele privaatsetele aruteludele.
 
-Seade **Administraatorid saavad muuta liikmete kommentaare** lubab grupi administraatoritel muuta liikmete kirjutatud sisu. Lülita see sisse ainult siis, kui sinu grupp on kokku leppinud, et grupi administraatorid võivad liikmete kommentaare muuta.
+Seade **Administraatorid saavad muuta liikmete kommentaare** lubab administraatoritel muuta liikmete kirjutatud sisu. Lülita see sisse ainult siis, kui sinu grupp on kokku leppinud, et administraatorid võivad liikmete kommentaare muuta.
 
 <!-- translation-section: changing-roles -->
 
@@ -102,4 +100,4 @@ Seade **Administraatorid saavad muuta liikmete kommentaare** lubab grupi adminis
 
 Kellegi rolli muutmiseks ava grupi lehel vahekaart **Liikmed**, ava tema nime kõrval olev toimingute menüü ja vali jaotises **Roll** suvand **Administraator**, **Moderaator** või **Liige**.
 
-Grupi administraatorid ja moderaatorid saavad avada ka oma toimingute menüü, et astuda madalamale rollile. Mittesalajases alamgrupis saab alamgrupiga liitunud põhigrupi administraator avada oma toimingute menüü ja valida **Administraator**, et saada alamgrupi administraatoriks.
+Administraatorid ja moderaatorid saavad avada ka oma toimingute menüü, et astuda madalamale rollile. Mittesalajases alamgrupis saab alamgrupiga liitunud põhigrupi administraator avada oma toimingute menüü ja valida **Administraator**, et saada alamgrupi administraatoriks.
