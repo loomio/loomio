@@ -98,16 +98,16 @@ class GroupExportServiceTest < ActiveSupport::TestCase
     refute imported.email_delivery_blocked?
   end
 
-  test 'old task exports keep completion in done_at' do
+  test 'old task exports keep completion in done_at and drop retired columns' do
     discussion = discussions(:discussion)
     updated_at = 2.days.ago.change(usec: 0)
     records = [
       [true, nil],
       [false, 3.days.ago.change(usec: 0)]
     ].each_with_index.map do |(done, done_at), index|
-      task = Task.create!(record: discussion, author: discussion.author, name: "Legacy #{index}", uid: 900 + index)
+      task = Task.create!(record: discussion, name: "Legacy #{index}", position: index)
       GroupExportService.export_record(task, 'tasks')
-        .merge('done' => done, 'done_at' => done_at, 'updated_at' => updated_at)
+        .merge('done' => done, 'done_at' => done_at, 'updated_at' => updated_at, 'uid' => 900 + index, 'author_id' => discussion.author_id, 'due_on' => '2026-01-01')
         .tap { task.destroy! }
     end
 
@@ -117,8 +117,8 @@ class GroupExportServiceTest < ActiveSupport::TestCase
       GroupExportService.import(file.path)
     end
 
-    assert_equal updated_at, Task.find_by!(uid: 900).done_at
-    assert_nil Task.find_by!(uid: 901).done_at
+    assert_equal updated_at, Task.find_by!(name: 'Legacy 0').done_at
+    assert_nil Task.find_by!(name: 'Legacy 1').done_at
   end
 
   test "simultaneous same-name exports never share a temporary file" do

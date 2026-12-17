@@ -114,10 +114,23 @@ class Topic < ApplicationRecord
     polls.active.count
   end
 
+  def tasks_counts
+    done, total = Task.where(topic_id: id, discarded_at: nil, dismissed_at: nil)
+                      .pick(Arel.sql("COUNT(*) FILTER (WHERE done_at IS NOT NULL)"), Arel.sql("COUNT(*)"))
+    { done: done.to_i, total: total.to_i }
+  end
+
   validate :privacy_is_permitted_by_group
 
   before_create :enforce_subscription_thread_limit!
+  after_create :sync_topicable_tasks_topic_id
   after_destroy :drop_sequence_id_sequence
+
+  def sync_topicable_tasks_topic_id
+    return unless topicable_type.present? && topicable_id.present?
+
+    Task.where(record_type: topicable_type, record_id: topicable_id, topic_id: nil).update_all(topic_id: id)
+  end
 
   normalizes :comment_length_max, with: ->(v) { v.presence&.to_i }
 

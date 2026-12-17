@@ -27,35 +27,21 @@ ca:
     newsletter_intro: T'agradaria saber sobre noves funcions, entrevistes amb clients, casos d'estudi i anuncis de l'equip de Loomio?
     intro: Aquesta part és fàcil — omple aquest formulari per començar la teva prova gratuïta
   tasks:
-    tasks: Tasques
-    your_tasks: Les teves tasques
-    permission_denied: No teniu permís per actualitzar aquesta tasca
-    due_date: Data de venciment
-    send_reminder: Envia un recordatori (si no s'ha fet)
-    no_reminder: Cap recordatori
-    on_due_date: En data de venciment
-    1_day_before: 1 dia abans
-    2_day_before: 2 dies abans
-    3_day_before: 3 dies abans
-    7_day_before: 7 dies abans
-    add_due_date: Afegeix una data de venciment
-    task_updated_done: Tasca marcada com a feta!
-    task_updated_not_done: Tasca marcada com a no feta
-    no_tasks_assigned: No hi ha cap tasca assignada
-    task_placeholder: Introdueix una tasca i {'@'}menciona algú per assignar-li-la
     status_todo: Per fer
     status_done: Fetes
-    due_any: Qualsevol data de venciment
-    due_overdue: Vençudes
-    due_next_7_days: Pròxims 7 dies
-    due_later: Més endavant
-    due_none: Sense data de venciment
     assigned_anyone: Qualsevol
     assigned_me: Assignades a mi
     search_members: Cerca membres
-    search_tasks: Cerca tasques
-    no_open_tasks: No tens cap tasca pendent.
-    no_matching_tasks: Cap tasca coincideix amb els teus filtres.
+    tasks: Llistes de comprovació
+    your_tasks: Les teves llistes de comprovació
+    permission_denied: No tens permís per actualitzar aquest element de la llista
+    task_placeholder: Afegeix un element a la llista i {'@'}menciona algú si cal
+    status_dismissed: Descartades
+    search_tasks: Cerca llistes de comprovació
+    no_open_tasks: No tens cap element de llista obert
+    no_matching_tasks: Cap element de llista coincideix amb els teus filtres
+    no_tasks_assigned: No tens cap element de llista assignat
+    progress_label: "{done} de {total} completats"
   templates:
     template_gallery: Galeria de plantilles
     title_template: Plantilla %{title}
@@ -378,6 +364,7 @@ ca:
       export_json: Exporta JSON
       import_json: Importa json
       save_as_template: Desa com a plantilla
+      dismiss: Descarta
     formatting_help:
       label: Formatació
       title: Aprèn a escriure el text en format Markdown
@@ -1264,7 +1251,6 @@ ca:
     bullet_list: Llista
     number_list: Llista numerada
     check_list: Llista de verificació
-    task_list: Llista de tasques
     reset: Reinicia
     text_color: Color de la lletra
     background_color: Color del fons
@@ -1286,6 +1272,7 @@ ca:
     upload_failed: No s'ha pogut pujar
     confirm_discard: Esteu segur que voleu descartar els vostres canvis?
     discard_draft: Descartar l'esborrany
+    task_list: Llista de comprovació
   cover_photo_form:
     heading: Nova foto de portada
     upload_link: Penja una foto de portada nova
@@ -3462,13 +3449,13 @@ ca:
     people: Persones
     recently_online: En línia fa poc
     recently_online_count: "{count} en línia fa poc"
-    your_tasks: Les teves tasques
     tasks_todo_count: "{count} per fer"
     bookmarks_saved_count: "{count} desats"
     search_people: Cerca persones
     direct_thread: Fil directe
     view_profile: Mostra el perfil
     no_people_found: No s'ha trobat ningú
+    your_tasks: Les teves llistes de comprovació
   group_settings_panel:
     subtitle: Opcions del grup
     group_administration: Administració del grup
@@ -3492,9 +3479,9 @@ ca:
     privacy_description: Controla qui pot veure el grup i com s'hi uneix la gent
     permissions_description: Tria què poden fer els membres i els admins en aquest grup
     features: Funcions
-    features_description: Activa o desactiva funcions opcionals del grup com Calendari i Tasques
     calendar_feature_description: Mostra el calendari del grup i els canals de calendari externs
-    tasks_feature_description: Mostra la pestanya de tasques del grup per fer el seguiment de les accions
+    features_description: Activa o desactiva funcions opcionals del grup com el Calendari i les Llistes de comprovació
+    tasks_feature_description: Mostra la pestanya de llistes de comprovació del grup per fer seguiment dels elements
   pagination:
     page_of: Pàgina {page} de {total}
     previous_page: Pàgina anterior

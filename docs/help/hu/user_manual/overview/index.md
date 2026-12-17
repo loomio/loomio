@@ -1,14 +1,14 @@
 ---
 title: Első lépések
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: e08a064602063fdb
   how-loomio-works: 8835efeec60174ca
-  groups: fda9d634071f4ca9
+  groups: 4310db0dc0ece712
   discussions: af7897d12c921718
   polls-and-proposals: bea728a1fc807cc4
   try-it-out: a53119e783fa417c
@@ -47,7 +47,7 @@ A Loomio három fő részből áll: csoportokból, beszélgetésekből és szava
 
 ### Csoportok
 
-A csoport egy szervezet, csapat vagy közösség közös munkájának helye. A kezdőoldala bemutatja a csoport célját, és hivatkozásokat tartalmaz a szálaira, szavazásaira, tagjaira, fájljaira, feladataira, könyvjelzőire és beállításaira.
+A csoport egy szervezet, csapat vagy közösség közös munkájának helye. A kezdőoldala bemutatja a csoport célját, és hivatkozásokat tartalmaz a szálaira, szavazásaira, tagjaira, fájljaira, ellenőrzőlistáira, könyvjelzőire és beállításaira.
 
 ![](orientation_group.png)
 

@@ -1,6 +1,6 @@
 ---
 title: Groepen
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,11 +8,11 @@ translated:
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: 82e4999048c1beda
   administration-facilitation-and-moderation-code-of-conduct: 5883cf55667a7ae1
-  group-features: f78966a07d584e2c
+  group-features: 24f352b806cf7cf7
 title_source: 39bbb719fa2b9d22
 title_generated: 954618df1bbc3db1
 ---
@@ -38,7 +38,7 @@ Als je een nieuwe groep voorbereidt, vind je in [Loomio introduceren in jouw gro
 Groepsadmins kunnen optionele groepstabbladen in- of uitschakelen via **Instellingen → Functies**:
 
 - **Agenda** (standaard uitgeschakeld): Schakelt de [groepsagenda](/en/user_manual/groups/calendar), abonnementen op agendafeeds en externe agendafeeds in, en toont de agenda van de groep op het dashboard van leden.
-- **Taken** (standaard ingeschakeld): Toont of verbergt het groepstabblad [Taken](/en/user_manual/discussions/tasks). Als geen van de groepen van een lid Taken of Agenda heeft ingeschakeld, wordt dat tabblad ook op hun dashboard verborgen.
+- **Checklists** (standaard ingeschakeld): Toont of verbergt het groepstabblad [Checklists](/en/user_manual/discussions/tasks). Als geen van de groepen van een lid Checklists of Agenda heeft ingeschakeld, wordt dat tabblad ook op hun dashboard verborgen.
 
 ![Instellingen voor groepsfuncties](settings/group_features.png)
 

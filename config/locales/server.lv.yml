@@ -749,14 +749,6 @@ lv:
     reset_email_timeframe: E-pasta saņemšana var ilgt līdz 5 minūtēm. Ja tas neparādās, pārbaudi surogātpasta mapi.
     length_restriction: Parolei jābūt vismaz 8 rakstzīmes garai.
     forbidden_passwords: Tava konta drošībai ir aizliegtas bieži izmantotas paroles, piemēram, “password”.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Atgādinājums par uzdevumu: %{name}'
-      greeting: 'Sveiki, %{name}, šī uzdevuma termiņš ir %{due}:'
-      view_task: Skatīt vietnē %{site_name}
-      update_or_comment: Ja šis uzdevums jau ir paveikts, lūdzu, atzīmē to. Ja tas nav pabeigts, lūdzu, padalies ar progresu.
-      due_today: šodien
-      due_in_count_days: pēc %{count} dienām
   group_mailer:
     resend: 'ATGĀDINĀJUMS: %{member} gaida, kad pievienosies grupai %{group_name}'
     destroy_warning:

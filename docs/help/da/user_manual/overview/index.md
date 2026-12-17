@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 9778126f8c0284c9
   how-loomio-works: 1c745d29d1ccecb2
-  groups: ec9115b4b25ca8a9
+  groups: 2ad5db506c92f658
   discussions: 23231827a00d3c44
   polls-and-proposals: d19346ebc9938093
   try-it-out: 3adcc93d49352958
@@ -18,11 +18,11 @@ generated:
 title: Kom godt i gang
 title_source: 831d0f72d242b7d1
 title_generated: b883a65b5db60e77
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,7 @@ Loomio har tre hoveddele: grupper, diskussioner og afstemninger.
 
 ### Grupper
 
-En gruppe er et sted, hvor en organisation, et team eller et fællesskab kan arbejde sammen. Gruppens startside forklarer gruppens formål og linker til dens tråde, afstemninger, medlemmer, filer, opgaver, bogmærker og indstillinger.
+En gruppe er et sted, hvor en organisation, et team eller et fællesskab kan arbejde sammen. Gruppens startside forklarer gruppens formål og linker til dens tråde, afstemninger, medlemmer, filer, tjeklister, bogmærker og indstillinger.
 
 ![](orientation_group.png)
 

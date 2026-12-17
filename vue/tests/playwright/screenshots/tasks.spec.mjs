@@ -9,7 +9,7 @@ let scenarioKey = 100;
 const input = page => editor(commentForm(page));
 const taskListButton = page => commentForm(page).locator('.text-editor__task-list');
 const taskItem = page => commentForm(page).locator('.task-item-text');
-const assignee = page => commentForm(page).locator('.task-item-text + .v-chip');
+const assignee = page => commentForm(page).locator('.task-item-text span[data-mention-id]');
 
 // Each test uses its own thread, so drafts from other tests stay out.
 async function openTaskEditor(page) {
@@ -23,10 +23,10 @@ async function openTaskEditor(page) {
 // Turns the editor's text into a task, then clears the selection so the
 // capture shows no highlight.
 async function makeTask(page) {
-  await input(page).selectText();
   await taskListButton(page).click();
   await expect(taskItem(page)).toBeVisible();
-  await page.evaluate(() => { window.getSelection().removeAllRanges(); document.activeElement.blur(); });
+  await page.mouse.click(5, 5);
+  await page.evaluate(() => { window.getSelection().removeAllRanges(); document.activeElement?.blur(); });
 }
 
 async function fillTask(page) {
@@ -70,23 +70,14 @@ test('task_list', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_oatmilk_tasks');
   await page.goto('/dashboard/tasks');
   await expectLabel(page.locator('.dashboard-page'), 'Confirm bottle washer capacity with suppliers');
-  await screenshot.captureElement('discussions/tasks/task_list', '.dashboard-page', {
+  await screenshot.captureRegion('discussions/tasks/task_list', ['.dashboard-page h1', '.tasks-page__list'], {
     spotlight: {
       selector: '.dashboard-cards__tasks',
       padding: 10,
       radius: 12
     },
+    padding: 24,
     width: 1280,
-    height: 1200
-  });
-});
-
-test('taskreminderform', async ({ page, manual: screenshot }) => {
-  await fillAssignedTask(page);
-  await assignee(page).click();
-  await expect(page.locator('.v-dialog .v-card')).toBeVisible();
-  await screenshot.captureElement('discussions/tasks/taskreminderform', '.v-dialog .v-card', {
-    width: 1100,
     height: 1200
   });
 });

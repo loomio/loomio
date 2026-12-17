@@ -31,7 +31,7 @@
   - [Collect private submissions](user_manual/discussions/private_submissions/index.md)
   - [Moving items between threads](user_manual/discussions/moving_items/index.md)
   - [Formatting](user_manual/discussions/formatting/index.md)
-  - [Tasks](user_manual/discussions/tasks/index.md)
+  - [Checklists](user_manual/discussions/tasks/index.md)
   - [Direct discussions](user_manual/discussions/direct_discussions/index.md)
   - [Category tags](user_manual/discussions/tags/index.md)
 

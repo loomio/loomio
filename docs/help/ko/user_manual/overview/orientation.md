@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: 9bfdbfc505f641b3
   group-page: f3daea3944d16fc0
-  tabs: 5dbfd85c94f36ce0
+  tabs: 2099d0fdf58333bd
   sidebar: 0cc35edadf9fbef6
   user-settings: 59b118dcbe610285
   notifications: cf9654de39abcde2
@@ -22,11 +22,11 @@ generated:
 title: 둘러보기
 title_source: c41a33370cd580dd
 title_generated: 1d71c370510428ee
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -53,7 +53,7 @@ translated:
 - **투표**: 그룹에서 진행 중이거나 마감된 투표이며, 참여를 기다리는 투표도 포함됩니다.
 - **멤버**: 그룹에 속한 사람들과 새 멤버를 초대하는 바로가기입니다.
 - **파일**: 그룹 전반의 토론, 댓글, 제안, 투표에 첨부된 파일입니다. 파일이 공유된 위치를 기억하지 않아도 문서를 찾을 수 있습니다.
-- **할 일**: 그룹의 미완료 및 완료된 할 일입니다. 상태, 마감일, 담당자, 태그로 필터링할 수 있습니다.
+- **체크리스트**: 그룹 전반의 잠기지 않은 스레드에 있는 미완료, 완료, 제외된 체크리스트 항목입니다. 상태, 담당자, 태그로 필터링할 수 있습니다.
 - **북마크**: 그룹에서 북마크한 토론, 댓글, 투표, 표, 결론입니다.
 - **설정**: 그룹 관리, 멤버십 옵션, 알림 설정, 연동, 데이터 내보내기입니다.
 

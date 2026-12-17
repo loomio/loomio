@@ -36,6 +36,8 @@ export default class TopicModel extends BaseModel {
       commentLengthMax: null,
       attachmentsAdminOnly: false,
       activePollsCount: 0,
+      tasksDoneCount: 0,
+      tasksTotalCount: 0,
       lastActivityAt: null,
       topicableId: null,
       topicableType: null,

@@ -2,15 +2,15 @@
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: e387e72d2b2cb301
   administration-facilitation-and-moderation-code-of-conduct: 6009e182d4bd8237
-  group-features: c4d8e14860215daf
+  group-features: ca67b35ffbbeaca0
 title: Grupper
 title_source: 39bbb719fa2b9d22
 title_generated: 8849f7325da15892
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -38,7 +38,7 @@ Hvis du forbereder en ny gruppe, se [Introduser Loomio for gruppen din](/en/user
 Gruppeadministratorer kan slå valgfrie gruppefaner av eller på under **Innstillinger → Funksjoner**:
 
 - **Kalender** (av som standard): Aktiverer [gruppekalenderen](/en/user_manual/groups/calendar), abonnementer på kalenderstrømmer og eksterne kalenderstrømmer, og inkluderer gruppens kalender på medlemmenes oversikt.
-- **Oppgaver** (på som standard): Viser eller skjuler gruppens [Oppgaver](/en/user_manual/discussions/tasks)-fane. Hvis ingen av et medlems grupper har Oppgaver eller Kalender aktivert, skjules den fanen også på oversikten deres.
+- **Sjekklister** (på som standard): Viser eller skjuler gruppens [Sjekklister](/en/user_manual/discussions/tasks)-fane. Hvis ingen av et medlems grupper har Sjekklister eller Kalender aktivert, skjules den fanen også på oversikten deres.
 
 ![Innstillinger for gruppefunksjoner](settings/group_features.png)
 

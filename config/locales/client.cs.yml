@@ -25,35 +25,21 @@ cs:
     please_enter_a_valid_email_address: Zadej platnou e-mailovou adresu
     please_accept_the_terms: Přijmi podmínky
   tasks:
-    tasks: Úkoly
-    your_tasks: Tvé úkoly
-    permission_denied: Nemáš oprávnění upravit tento úkol
-    due_date: Termín
-    send_reminder: Poslat připomenutí (pokud není hotovo)
-    no_reminder: Bez připomenutí
-    on_due_date: V den termínu
-    1_day_before: 1 den předem
-    2_day_before: 2 dny předem
-    3_day_before: 3 dny předem
-    7_day_before: 7 dní předem
-    task_placeholder: Zadej úkol a přiřaď ho někomu zmínkou s {'@'}
-    add_due_date: Přidat termín
-    task_updated_done: Úkol označen jako hotový
-    task_updated_not_done: Úkol označen jako nedokončený
     status_todo: K vyřízení
     status_done: Hotovo
-    due_any: Libovolný termín
-    due_overdue: Po termínu
-    due_next_7_days: Příštích 7 dní
-    due_later: Později
-    due_none: Bez termínu
     assigned_anyone: Kdokoli
     assigned_me: Přiřazené mně
     search_members: Hledat členy
-    search_tasks: Hledat úkoly
-    no_open_tasks: Nemáš žádné otevřené úkoly.
-    no_matching_tasks: Žádné úkoly neodpovídají tvým filtrům.
-    no_tasks_assigned: Nemáš přiřazené žádné úkoly
+    tasks: Seznamy úkolů
+    your_tasks: Tvé seznamy úkolů
+    permission_denied: Nemáš oprávnění upravovat tuto položku seznamu
+    task_placeholder: Přidej položku a v případě potřeby někoho {'@'}zmiň
+    status_dismissed: Zavrhnuto
+    search_tasks: Hledat seznamy úkolů
+    no_open_tasks: Nemáš žádné otevřené položky seznamu
+    no_matching_tasks: Tvým filtrům neodpovídají žádné položky seznamu
+    no_tasks_assigned: Nemáš přiřazené žádné položky seznamu
+    progress_label: "{done} z {total} hotovo"
   tips:
     get_started_here: Poznej Loomio ve 4 snadných krocích
     youve_completed_all_the_steps: "\U0001F389 Všechny kroky máš hotové!"
@@ -424,6 +410,7 @@ cs:
       zoom: Přiblížit
       align: Zarovnat
       customize: Přizpůsobit
+      dismiss: Zavrhnout
     formatting_help:
       label: Formátování
       title: Nauč se formátovat text pomocí Markdownu
@@ -1369,7 +1356,6 @@ cs:
     bullet_list: Seznam
     number_list: Číslovaný seznam
     check_list: Zaškrtávací seznam
-    task_list: Seznam úkolů
     reset: Obnovit
     text_color: Barva textu
     background_color: Barva pozadí
@@ -1389,6 +1375,7 @@ cs:
     edit_markdown: Upravit Markdown
     markdown_confirm: Při převodu obsahu z wysiwyg do markdownu se může část formátování ztratit.
     upload_failed: Nahrávání se nezdařilo
+    task_list: Seznam úkolů
   bookmarks:
     bookmarks: Záložky
     saved: Záložka uložena
@@ -1553,13 +1540,13 @@ cs:
     people: Lidé
     recently_online: Nedávno online
     recently_online_count: "{count} nedávno online"
-    your_tasks: Tvé úkoly
     tasks_todo_count: "{count} k vyřízení"
     bookmarks_saved_count: "{count} uložených"
     search_people: Hledat lidi
     direct_thread: Přímé vlákno
     view_profile: Zobrazit profil
     no_people_found: Nikdo nenalezen
+    your_tasks: Tvé seznamy úkolů
   group_cards:
     this_group_only: Jen tato skupina
     my_subgroups: Moje podskupiny
@@ -1613,9 +1600,9 @@ cs:
     privacy_description: Urči, kdo skupinu uvidí a jak se lidé mohou připojit
     permissions_description: Vyber, co mohou v této skupině dělat členové a správci
     features: Funkce
-    features_description: Zapni nebo vypni volitelné funkce skupiny, jako je Kalendář a Úkoly
     calendar_feature_description: Zobraz skupinový kalendář a externí kalendářové zdroje
-    tasks_feature_description: Zobraz záložku úkolů pro sledování bodů k vyřízení
+    features_description: Zapni nebo vypni volitelné funkce skupiny, jako je Kalendář a Seznamy úkolů
+    tasks_feature_description: Zobrazit kartu seznamů úkolů skupiny pro sledování položek
   user_settings_page:
     profile_and_preferences: Profil a předvolby
     security_and_accounts: Zabezpečení a účty

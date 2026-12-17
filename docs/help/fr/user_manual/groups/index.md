@@ -1,6 +1,6 @@
 ---
 title: Groupes
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,11 +8,11 @@ translated:
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: f538e13406fb4c7f
   administration-facilitation-and-moderation-code-of-conduct: 00c1586ef445437f
-  group-features: 89c4cb0c11166012
+  group-features: 6a0f26cad8cb260b
 title_source: 39bbb719fa2b9d22
 title_generated: 0144dbff81bec13a
 ---
@@ -38,7 +38,7 @@ Si vous préparez un nouveau groupe, consultez [Présenter Loomio à votre group
 Les administrateurs du groupe peuvent activer ou désactiver les onglets facultatifs du groupe depuis **Paramètres → Fonctionnalités** :
 
 - **Calendrier** (désactivé par défaut) : active le [calendrier du groupe](/en/user_manual/groups/calendar), les abonnements aux flux de calendrier et les flux de calendrier externes, et inclut le calendrier du groupe dans le tableau de bord des membres.
-- **Tâches** (activé par défaut) : affiche ou masque l’onglet [Tâches](/en/user_manual/discussions/tasks) du groupe. Si aucun des groupes d’un membre n’a activé Tâches ou Calendrier, cet onglet est également masqué sur son tableau de bord.
+- **Listes de tâches** (activé par défaut) : affiche ou masque l’onglet [Listes de tâches](/en/user_manual/discussions/tasks) du groupe. Si aucun des groupes d’un membre n’a activé Listes de tâches ou Calendrier, cet onglet est également masqué sur son tableau de bord.
 
 ![Paramètres des fonctionnalités du groupe](settings/group_features.png)
 

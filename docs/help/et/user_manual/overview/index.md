@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 4cd991a7a5a9d369
   how-loomio-works: f504be36c890a8e1
-  groups: 86a1c21cf28e2995
+  groups: 902e56011e961727
   discussions: '0908d9743d4c5530'
   polls-and-proposals: 89652ce3ab87aff4
   try-it-out: ca1836d8c191fc8b
@@ -18,11 +18,11 @@ generated:
 title: Alustamine
 title_source: 831d0f72d242b7d1
 title_generated: e209a2ef7ff4704d
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,7 @@ Loomiol on kolm põhiosa: grupid, arutelud ja hääletused.
 
 ### Grupid
 
-Grupp on koht, kus organisatsioon, meeskond või kogukond saab koos töötada. Selle avaleht selgitab grupi eesmärki ja viitab selle lõimedele, hääletustele, liikmetele, failidele, ülesannetele, järjehoidjatele ja sätetele.
+Grupp on koht, kus organisatsioon, meeskond või kogukond saab koos töötada. Selle avaleht selgitab grupi eesmärki ja viitab selle lõimedele, hääletustele, liikmetele, failidele, kontrollnimekirjadele, järjehoidjatele ja sätetele.
 
 ![](orientation_group.png)
 

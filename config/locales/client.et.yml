@@ -25,35 +25,21 @@ et:
     please_enter_a_valid_email_address: Palun sisesta kehtiv e-posti aadress
     please_accept_the_terms: Palun nõustu tingimustega
   tasks:
-    tasks: Ülesanded
-    your_tasks: Sinu ülesanded
-    permission_denied: Sul pole õigust seda ülesannet muuta
-    due_date: Tähtaeg
-    send_reminder: Saada meeldetuletus (kui pole tehtud)
-    no_reminder: Meeldetuletuseta
-    on_due_date: Tähtpäeval
-    1_day_before: 1 päev varem
-    2_day_before: 2 päeva varem
-    3_day_before: 3 päeva varem
-    7_day_before: 7 päeva varem
-    task_placeholder: Sisesta ülesanne ja {'@'}maini kedagi selle määramiseks
-    add_due_date: Lisa tähtaeg
-    task_updated_done: Ülesanne märgitud tehtuks!
-    task_updated_not_done: Ülesanne märgitud tegemata
     status_todo: Teha
     status_done: Tehtud
-    due_any: Mis tahes tähtaeg
-    due_overdue: Tähtaeg möödas
-    due_next_7_days: Järgmised 7 päeva
-    due_later: Hiljem
-    due_none: Tähtajata
     assigned_anyone: Ükskõik kes
     assigned_me: Mulle määratud
     search_members: Otsi liikmeid
-    search_tasks: Otsi ülesandeid
-    no_open_tasks: Sul pole ühtegi avatud ülesannet.
-    no_matching_tasks: Ükski ülesanne ei vasta filtritele.
-    no_tasks_assigned: Sulle pole ülesandeid määratud
+    tasks: Kontrollnimekirjad
+    your_tasks: Sinu kontrollnimekirjad
+    permission_denied: Sul pole õigust seda kontrollnimekirja punkti uuendada
+    task_placeholder: Lisa kontrollnimekirja punkt ja vajadusel {'@'}maini kedagi
+    status_dismissed: Kõrvale jäetud
+    search_tasks: Otsi kontrollnimekirju
+    no_open_tasks: Sul pole ühtegi avatud kontrollnimekirja punkti
+    no_matching_tasks: Ükski kontrollnimekirja punkt ei vasta sinu filtritele
+    no_tasks_assigned: Sulle pole määratud ühtegi kontrollnimekirja punkti
+    progress_label: "{done}/{total} tehtud"
   tips:
     get_started_here: Tutvu Loomioga 4 lihtsa sammuga
     youve_completed_all_the_steps: "\U0001F389 Oled kõik sammud läbinud!"
@@ -424,6 +410,7 @@ et:
       zoom: Suumi
       align: Joonda
       customize: Kohanda
+      dismiss: Jäta kõrvale
     formatting_help:
       label: Vormindus
       title: Vaata, kuidas teksti Markdowniga vormindada
@@ -1369,7 +1356,6 @@ et:
     bullet_list: Loend
     number_list: Nummerdatud loend
     check_list: Kontroll-loend
-    task_list: Ülesannete loend
     reset: Lähtesta
     text_color: Teksti värv
     background_color: Taustavärv
@@ -1389,6 +1375,7 @@ et:
     edit_markdown: Muuda Markdowni
     markdown_confirm: WYSIWYG-sisu teisendamisel Markdowni võib osa vormindusest kaduma minna.
     upload_failed: Üleslaadimine ebaõnnestus
+    task_list: Kontrollnimekiri
   bookmarks:
     bookmarks: Järjehoidjad
     saved: Järjehoidja salvestatud
@@ -1553,13 +1540,13 @@ et:
     people: Inimesed
     recently_online: Hiljuti võrgus
     recently_online_count: "{count} hiljuti võrgus"
-    your_tasks: Sinu ülesanded
     tasks_todo_count: "{count} teha"
     bookmarks_saved_count: "{count} salvestatud"
     search_people: Otsi inimesi
     direct_thread: Otselõim
     view_profile: Vaata profiili
     no_people_found: Inimesi ei leitud
+    your_tasks: Sinu kontrollnimekirjad
   group_cards:
     this_group_only: Ainult see grupp
     my_subgroups: Minu alamgrupid
@@ -1613,9 +1600,9 @@ et:
     privacy_description: Määra, kes gruppi näevad ja kuidas inimesed liituvad
     permissions_description: Vali, mida liikmed ja administraatorid selles grupis teha saavad
     features: Funktsioonid
-    features_description: Lülita valikulised grupi funktsioonid, nagu Kalender ja Ülesanded, sisse või välja
     calendar_feature_description: Näita grupi kalendrit ja väliseid kalendrivooge
-    tasks_feature_description: Näita grupi ülesannete vahekaarti tegevuste jälgimiseks
+    features_description: Lülita sisse või välja grupi lisafunktsioonid, nagu kalender ja kontrollnimekirjad
+    tasks_feature_description: Kuva grupi kontrollnimekirjade vahekaart punktide jälgimiseks
   user_settings_page:
     profile_and_preferences: Profiil ja eelistused
     security_and_accounts: Turvalisus ja kontod

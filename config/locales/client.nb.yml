@@ -25,35 +25,21 @@ nb:
     please_enter_a_valid_email_address: Skriv inn en gyldig e-postadresse
     please_accept_the_terms: Godta vilkårene
   tasks:
-    tasks: Oppgaver
-    your_tasks: Dine oppgaver
-    permission_denied: Du har ikke tilgang til å oppdatere denne oppgaven
-    due_date: Frist
-    send_reminder: Send påminnelse (hvis ikke fullført)
-    no_reminder: Ingen påminnelse
-    on_due_date: På fristen
-    1_day_before: 1 dag før
-    2_day_before: 2 dager før
-    3_day_before: 3 dager før
-    7_day_before: 7 dager før
-    task_placeholder: Skriv en oppgave og {'@'}omtal noen for å tildele den
-    add_due_date: Legg til frist
-    task_updated_done: Oppgaven er merket som fullført
-    task_updated_not_done: Oppgaven er merket som ufullført
     status_todo: Å gjøre
     status_done: Fullført
-    due_any: Alle frister
-    due_overdue: Forfalt
-    due_next_7_days: Neste 7 dager
-    due_later: Senere
-    due_none: Ingen frist
     assigned_anyone: Hvem som helst
     assigned_me: Tildelt meg
     search_members: Søk etter medlemmer
-    search_tasks: Søk etter oppgaver
-    no_open_tasks: Du har ingen åpne oppgaver.
-    no_matching_tasks: Ingen oppgaver passer filtrene dine.
-    no_tasks_assigned: Ingen oppgaver er tildelt deg
+    tasks: Sjekklister
+    your_tasks: Dine sjekklister
+    permission_denied: Du har ikke tillatelse til å oppdatere dette sjekklistepunktet
+    task_placeholder: Legg til et sjekklistepunkt og {'@'}omtal noen om nødvendig
+    status_dismissed: Avvist
+    search_tasks: Søk i sjekklister
+    no_open_tasks: Du har ingen åpne sjekklistepunkter
+    no_matching_tasks: Ingen sjekklistepunkter samsvarer med filtrene dine
+    no_tasks_assigned: Ingen sjekklistepunkter er tildelt deg
+    progress_label: "{done} av {total} fullført"
   tips:
     get_started_here: Opplev Loomio i 4 enkle trinn
     youve_completed_all_the_steps: "\U0001F389 Du har fullført alle trinnene"
@@ -424,6 +410,7 @@ nb:
       zoom: Zoom
       align: Juster
       customize: Tilpass
+      dismiss: Avvis
     formatting_help:
       label: Formatering
       title: Lær å bruke Markdown til å formatere teksten din
@@ -1369,7 +1356,6 @@ nb:
     bullet_list: Liste
     number_list: Nummerert liste
     check_list: Sjekkliste
-    task_list: Oppgaveliste
     reset: Tilbakestill
     text_color: Tekstfarge
     background_color: Bakgrunnsfarge
@@ -1389,6 +1375,7 @@ nb:
     edit_markdown: Rediger Markdown
     markdown_confirm: Noe formatering kan gå tapt når wysiwyg-innhold konverteres til markdown.
     upload_failed: Opplastingen mislyktes
+    task_list: Sjekkliste
   bookmarks:
     bookmarks: Bokmerker
     saved: Bokmerke lagret
@@ -1553,13 +1540,13 @@ nb:
     people: Personer
     recently_online: Nylig pålogget
     recently_online_count: "{count} nylig pålogget"
-    your_tasks: Dine oppgaver
     tasks_todo_count: "{count} å gjøre"
     bookmarks_saved_count: "{count} lagret"
     search_people: Søk etter personer
     direct_thread: Direktetråd
     view_profile: Vis profil
     no_people_found: Fant ingen personer
+    your_tasks: Dine sjekklister
   group_cards:
     this_group_only: Bare denne gruppen
     my_subgroups: Mine undergrupper
@@ -1613,9 +1600,9 @@ nb:
     privacy_description: Styr hvem som kan se gruppen og hvordan folk blir med
     permissions_description: Velg hva medlemmer og admins kan gjøre i denne gruppen
     features: Funksjoner
-    features_description: Slå valgfrie gruppefunksjoner som Kalender og Oppgaver av eller på
     calendar_feature_description: Vis gruppekalenderen og eksterne kalenderstrømmer
-    tasks_feature_description: Vis gruppens oppgavefane for å følge opp oppgaver
+    features_description: Slå valgfrie gruppefunksjoner som Kalender og Sjekklister av eller på
+    tasks_feature_description: Vis fanen for gruppesjekklister for å følge opp sjekklistepunkter
   user_settings_page:
     profile_and_preferences: Profil og innstillinger
     security_and_accounts: Sikkerhet og kontoer

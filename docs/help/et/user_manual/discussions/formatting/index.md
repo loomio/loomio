@@ -10,7 +10,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -18,7 +18,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -32,7 +32,7 @@ generated:
   bold-italicize-strikethrough: bf9c0d271213cd7b
   list: 1f489321d8f37050
   numbered-list: bafca54540d9097c
-  task-list: 2abe44a499c00ed7
+  task-list: ecfb2aaff6997aa0
   colors: 7af3ebe1eb619bc5
   align: e4390377ae7e7a23
   embed-videos-and-webpages: ae476bedd28795c4
@@ -40,7 +40,7 @@ generated:
   code-block: 3b79c392dfb49003
   divider: ad0644ee8e4fea21
   add-table: 0d682a0754be1e3e
-  markdown: 6ed8a95d3010a27b
+  markdown: bd3afedce6dd5304
   rich-text: 03e0df0b1144856a
   linking-to-threads-and-groups: dcd90d53b34ac89e
 title: Vormindamine
@@ -49,7 +49,7 @@ title_generated: 844d6c763fe4c1b4
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -163,13 +163,13 @@ Järjestatud sammude või üksuste jaoks kasuta valikut **Nummerdatud loend**.
 
 <!-- translation-section: task-list -->
 
-## Ülesannete loend
+## Kontrollnimekiri
 
-Märkeruutude lisamiseks kasuta valikut **Ülesannete loend**. Sisesta ülesande kirjutamisel @mainimine, et määrata see grupi liikmele, ja seejärel vali **Lisa tähtaeg**, et seada tähtaeg ja meeldetuletus.
+Märkeruutude lisamiseks kasuta valikut **Kontrollnimekiri**. Sisesta kontrollnimekirja üksusesse @mainimine, et määrata see grupi liikmele.
 
 ![](format_tasks.png)
 
-Üksikasju vaata lehelt [Ülesannete määramine ja jälgimine](/en/user_manual/discussions/tasks/).
+Üksikasju vaata lehelt [Kontrollnimekirjad](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -241,9 +241,9 @@ Lisa tabel ja kasuta tabeli juhtelemente ridade ning veergude lisamiseks või ee
 
 Vali **Muuda Markdowni**, et kirjutada Markdownis.
 
-Markdowniks teisendamisel säilivad pealkirjad, paks ja kaldkiri, loendid, lihtsad tabelid, märgitud ülesanded, pildid, lingid ja @-mainimised. Videod, heli ja manustatud sisu muutuvad linkideks.
+Markdowniks teisendamisel säilivad pealkirjad, paks ja kaldkiri, loendid, lihtsad tabelid, kontrollnimekirjad (`- [ ]`, `- [x]` ja `- [-]`), pildid, lingid ja @-mainimised. Videod, heli ja manustatud sisu muutuvad linkideks.
 
-Tekstivärvid, esiletõstmised, allajoonimine, joondus ja kohandatud tabelipaigutused võivad kaduma minna. Ülesannete tähtajad ja meeldetuletused eemaldatakse; vormindatud tekstile tagasi lülitamisel luuakse uued ülesanded sama teksti ja märgitud olekuga.
+Tekstivärvid, esiletõstmised, allajoonimine, joondus ja kohandatud tabelipaigutused võivad kaduma minna.
 
 <!-- translation-section: rich-text -->
 

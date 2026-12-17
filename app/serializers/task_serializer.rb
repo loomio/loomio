@@ -1,16 +1,14 @@
 class TaskSerializer < ApplicationSerializer
   attributes :id,
              :name,
-             :author_id,
-             :uid,
+             :position,
              :done_at,
-             :due_on,
+             :dismissed_at,
              :record_type,
              :record_id,
              :assignee_ids
 
   has_one :record, polymorphic: true, key: 'record_obj'
-  has_one :author, serializer: AuthorSerializer, root: :users
   has_one :topic, serializer: TopicSerializer, root: :topics
 
   def assignee_ids

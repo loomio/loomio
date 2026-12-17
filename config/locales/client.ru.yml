@@ -27,35 +27,21 @@ ru:
     newsletter_intro: Хотите ли вы узнать о новых функциях, интервью с клиентами, тематических исследованиях и объявлениях от команды Loomio?
     intro: Всё просто — заполните форму, чтобы начать бесплатный пробный период
   tasks:
-    tasks: Задания
-    your_tasks: Ваши задачи
-    permission_denied: У вас недостаточно прав для обновления этой задачи.
-    due_date: Срок оплаты
-    send_reminder: Отправить напоминание (если не сделано)
-    no_reminder: Нет напоминаний
-    on_due_date: В срок
-    1_day_before: 1 день назад
-    2_day_before: за 2 дня до этого
-    3_day_before: за 3 дня до этого
-    7_day_before: 7 дней назад
-    add_due_date: Добавить дату сдачи
-    task_updated_done: Задача отмечена как выполненная!
-    task_updated_not_done: Задача помечена как невыполненная
-    no_tasks_assigned: Вам не назначено ни одной задачи
-    task_placeholder: Введите задачу и {'@'}упомяните кого-нибудь, кто ее назначит
     status_todo: К выполнению
     status_done: Выполнено
-    due_any: Любой срок
-    due_overdue: Просрочено
-    due_next_7_days: Ближайшие 7 дней
-    due_later: Позже
-    due_none: Без срока
     assigned_anyone: Кому угодно
     assigned_me: Назначено мне
     search_members: Поиск участников
-    search_tasks: Поиск задач
-    no_open_tasks: У вас нет невыполненных задач.
-    no_matching_tasks: Нет задач по вашим фильтрам.
+    tasks: Чек-листы
+    your_tasks: Ваши чек-листы
+    permission_denied: У вас нет прав на изменение этого пункта чек-листа
+    task_placeholder: Добавьте пункт чек-листа и при необходимости {'@'}упомяните кого-нибудь
+    status_dismissed: Отклонено
+    search_tasks: Поиск чек-листов
+    no_open_tasks: У вас нет открытых пунктов чек-листа
+    no_matching_tasks: Нет пунктов чек-листа, соответствующих фильтрам
+    no_tasks_assigned: Нет пунктов чек-листа, назначенных вам
+    progress_label: Выполнено {done} из {total}
   templates:
     template_gallery: Галерея шаблонов
     title_template: "%{title} Шаблон"
@@ -378,6 +364,7 @@ ru:
       export_json: Экспорт в формате JSON
       import_json: Импортировать json
       save_as_template: Сохранить как шаблон
+      dismiss: Отклонить
     formatting_help:
       label: Форматирование
       title: Узнайте, как использовать Markdown для форматирования текста.
@@ -1258,7 +1245,6 @@ ru:
     bullet_list: Список
     number_list: Нумерованный список
     check_list: Контрольный список
-    task_list: Список заданий
     reset: Перезагрузить
     text_color: Цвет текста
     background_color: Фоновый цвет
@@ -1280,6 +1266,7 @@ ru:
     upload_failed: Загрузка не удалась
     confirm_discard: Вы уверены, что хотите отменить изменения?
     discard_draft: Отменить черновик
+    task_list: Чек-лист
   cover_photo_form:
     heading: Новое фото обложки
     upload_link: Загрузить новое фото обложки
@@ -3435,13 +3422,13 @@ ru:
     people: Люди
     recently_online: Недавно в сети
     recently_online_count: "{count} недавно в сети"
-    your_tasks: Ваши задачи
     tasks_todo_count: "{count} к выполнению"
     bookmarks_saved_count: "{count} сохранено"
     search_people: Поиск людей
     direct_thread: Личная ветка
     view_profile: Посмотреть профиль
     no_people_found: Никого не найдено
+    your_tasks: Ваши чек-листы
   group_settings_panel:
     subtitle: Настройки группы
     group_administration: Управление группой
@@ -3465,9 +3452,9 @@ ru:
     privacy_description: Настройте, кто видит группу и как к ней присоединяются
     permissions_description: Выберите, что участники и администраторы могут делать в этой группе
     features: Функции
-    features_description: Включите или отключите дополнительные функции группы, например «Календарь» и «Задачи»
     calendar_feature_description: Показывать календарь группы и внешние ленты календаря
-    tasks_feature_description: Показывать вкладку задач группы для отслеживания дел
+    features_description: Включите или отключите дополнительные функции группы, такие как Календарь и Чек-листы
+    tasks_feature_description: Показывать вкладку чек-листов группы для отслеживания пунктов
   pagination:
     page_of: Страница {page} из {total}
     previous_page: Предыдущая страница

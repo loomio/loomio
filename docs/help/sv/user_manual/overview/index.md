@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 65c90b92027adaa4
   how-loomio-works: 9cff971bf82a77d1
-  groups: 164c7b04ebd413f0
+  groups: 2399c1d36513a116
   discussions: 98ffd7a9f4d025af
   polls-and-proposals: b5d972e501ac7bb4
   try-it-out: c35609627eac82ba
@@ -18,11 +18,11 @@ generated:
 title: Kom igång
 title_source: 831d0f72d242b7d1
 title_generated: '09d42dba98465e09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,7 @@ Loomio har tre huvuddelar: grupper, diskussioner och omröstningar.
 
 ### Grupper
 
-En grupp är en plats där en organisation, ett team eller en gemenskap kan arbeta tillsammans. Gruppens startsida beskriver gruppens syfte och länkar till dess trådar, omröstningar, medlemmar, filer, uppgifter, bokmärken och inställningar.
+En grupp är en plats där en organisation, ett team eller en gemenskap kan arbeta tillsammans. Gruppens startsida beskriver gruppens syfte och länkar till dess trådar, omröstningar, medlemmar, filer, checklistor, bokmärken och inställningar.
 
 ![](orientation_group.png)
 

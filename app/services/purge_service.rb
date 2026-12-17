@@ -27,7 +27,6 @@ module PurgeService
     reactions: %i[user_id],
     stances: %i[participant_id inviter_id revoker_id redactor_id],
     subscriptions: %i[owner_id],
-    tasks: %i[author_id doer_id],
     tasks_users: %i[user_id],
     topic_readers: %i[user_id inviter_id revoker_id],
     topics: %i[locker_id discarded_by],

@@ -10,7 +10,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -18,7 +18,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -32,7 +32,7 @@ generated:
   bold-italicize-strikethrough: '010682a23ed3b202'
   list: b3d442d866cff2fe
   numbered-list: 6227bb9719f3c9c1
-  task-list: bbe36fa63325b705
+  task-list: 32389b35311256cf
   colors: 1f5332e72ac1361f
   align: 82fabd040acfdda7
   embed-videos-and-webpages: 1f8539286ae03452
@@ -40,7 +40,7 @@ generated:
   code-block: b02cd32d153c24a7
   divider: 4d18bbd0aca5c1a9
   add-table: ac8186be2f5711ae
-  markdown: 36a16b783a7e7504
+  markdown: f36af484c8bb3d27
   rich-text: b08a7cc16afc0a10
   linking-to-threads-and-groups: e2874572d5650572
 title: Formatavimas
@@ -49,7 +49,7 @@ title_generated: 43747a41fd55a094
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -163,13 +163,13 @@ Naudok **Numeruotas sąrašas** sunumeruotiems veiksmams ar elementams.
 
 <!-- translation-section: task-list -->
 
-## Užduočių sąrašas
+## Patikros sąrašas
 
-Naudok **Užduočių sąrašas**, kad pridėtum žymimuosius langelius. Rašant užduotį įvesk @paminėjimą, kad priskirtum ją grupės nariui, tada pasirink **Pridėti terminą**, kad nustatytum terminą ir priminimą.
+Naudok **Patikros sąrašas**, kad pridėtum žymimuosius langelius. Patikros sąrašo elemente įvesk @paminėjimą, kad priskirtum jį grupės nariui.
 
 ![](format_tasks.png)
 
-Daugiau informacijos rasi puslapyje [Užduočių priskyrimas ir sekimas](/en/user_manual/discussions/tasks/).
+Daugiau informacijos rasi puslapyje [Patikros sąrašai](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -241,9 +241,9 @@ Naudok **Skirtukas**, kad tarp skyrių įterptum horizontalią liniją.
 
 Pasirink **Redaguoti Markdown**, kad rašytum Markdown formatu.
 
-Konvertuojant į Markdown išsaugomos antraštės, paryškintas ir pasvirasis tekstas, sąrašai, paprastos lentelės, pažymėtos užduotys, paveikslėliai, nuorodos ir @paminėjimai. Vaizdo įrašai, garso įrašai ir įterptas turinys tampa nuorodomis.
+Konvertuojant į Markdown išsaugomos antraštės, paryškintas ir pasvirasis tekstas, sąrašai, paprastos lentelės, patikros sąrašai (`- [ ]`, `- [x]` ir `- [-]`), paveikslėliai, nuorodos ir @paminėjimai. Vaizdo įrašai, garso įrašai ir įterptas turinys tampa nuorodomis.
 
-Teksto spalvos, paryškinimai, pabraukimai, lygiavimas ir pasirinktiniai lentelių išdėstymai gali būti prarasti. Užduočių terminai ir priminimai pašalinami; grįžus prie raiškiojo teksto sukuriamos naujos užduotys su tuo pačiu tekstu ir pažymėjimo būsena.
+Teksto spalvos, paryškinimai, pabraukimai, lygiavimas ir pasirinktiniai lentelių išdėstymai gali būti prarasti.
 
 <!-- translation-section: rich-text -->
 

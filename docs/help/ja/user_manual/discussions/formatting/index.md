@@ -1,6 +1,6 @@
 ---
 title: 書式設定
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -24,7 +24,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: b556335be5005db9
   list: 6ad9c1d735712a5e
   numbered-list: 90c6bd1c810fe703
-  task-list: 6883d4fe795e394d
+  task-list: 9dc6b661c6be390b
   colors: e862c5a06a3237e4
   align: fcc27f0b6ee7b667
   embed-videos-and-webpages: ac379ebd0ee94d99
@@ -46,7 +46,7 @@ generated:
   code-block: 84439a1f238cd5e9
   divider: 9ec5fd6193070f49
   add-table: '079dd692d530d403'
-  markdown: 9cf911cb8279328d
+  markdown: 3020bec5a9b3e594
   rich-text: 0c2d55e86880ce49
   linking-to-threads-and-groups: cc894af9e95a3abd
 title_source: 29d4198e41d8221a
@@ -163,13 +163,13 @@ title_generated: 7a32dd7be63ea4ca
 
 <!-- translation-section: task-list -->
 
-## タスクリスト
+## チェックリスト
 
-**タスクリスト**を使うと、チェックボックスを追加できます。タスクの入力中に@メンションを入力すると、グループのメンバーにタスクを割り当てられます。続いて**期限を追加**を選択すると、期限とリマインダーを設定できます。
+**チェックリスト**を使うと、チェックボックスを追加できます。チェックリストの項目内で@メンションを入力すると、グループのメンバーに割り当てられます。
 
 ![](format_tasks.png)
 
-詳しくは、[タスクの割り当てと進捗管理](/en/user_manual/discussions/tasks/)を参照してください。
+詳しくは、[チェックリスト](/en/user_manual/discussions/tasks)を参照してください。
 
 <!-- translation-section: colors -->
 
@@ -241,9 +241,9 @@ title_generated: 7a32dd7be63ea4ca
 
 Markdownで記述するには、**マークダウンの編集**を選択します。
 
-Markdownに変換しても、見出し、太字と斜体のテキスト、リスト、基本的な表、チェック済みのタスク、画像、リンク、@メンションは保持されます。動画、音声、埋め込みコンテンツはリンクになります。
+Markdownに変換しても、見出し、太字と斜体のテキスト、リスト、基本的な表、チェックリスト（`- [ ]`、`- [x]`、`- [-]`）、画像、リンク、@メンションは保持されます。動画、音声、埋め込みコンテンツはリンクになります。
 
-文字色、ハイライト、下線、配置、独自に設定した表のレイアウトは失われる場合があります。タスクの期限とリマインダーは削除されます。リッチテキストに戻すと、同じテキストとチェック状態を持つ新しいタスクが作成されます。
+文字色、ハイライト、下線、配置、独自に設定した表のレイアウトは失われる場合があります。
 
 <!-- translation-section: rich-text -->
 

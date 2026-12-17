@@ -61,16 +61,19 @@ describe('Markdown mode conversion', () => {
     expect(display(markdown).textContent.trim()).toBe('Colour highlight underline');
   });
 
-  it('preserves checked tasks and nesting, giving each imported task its own identity', () => {
-    const markdown = fromHtml('<ul data-type="taskList"><li data-type="taskItem" data-checked="true"><p>Done</p><ul data-type="taskList"><li data-type="taskItem" data-checked="false"><p>Next</p></li></ul></li></ul>');
+  it('preserves checked, dismissed, and nested checklist items across Markdown and HTML', () => {
+    const markdown = fromHtml('<ul data-type="taskList"><li data-type="taskItem" data-checked="true"><p>Done</p><ul data-type="taskList"><li data-type="taskItem" data-checked="false"><p>Next</p></li></ul></li><li data-type="taskItem" data-checked="false" data-dismissed="true"><p>Skipped</p></li></ul>');
     expect(markdown).toContain('- [x] Done');
     expect(markdown).toContain('  - [ ] Next');
+    expect(markdown).toContain('- [-] Skipped');
     const doc = fragment(markdownToHtml(markdown));
     const tasks = [...doc.querySelectorAll('li[data-type="taskItem"]')];
-    expect(tasks.map(task => task.dataset.checked)).toEqual(['true', 'false']);
-    expect(new Set(tasks.map(task => task.dataset.uid)).size).toBe(2);
+    expect(tasks.map(task => task.dataset.checked)).toEqual(['true', 'false', 'false']);
+    expect(tasks.map(task => task.dataset.dismissed)).toEqual([undefined, undefined, 'true']);
     expect(tasks[0].querySelector('ul li')).toBe(tasks[1]);
-    expect(display(markdown).querySelectorAll('input[type="checkbox"]')).toHaveLength(2);
+    const displayed = [...display(markdown).querySelectorAll('li[data-type="taskItem"]')];
+    expect(displayed.map(task => task.dataset.checked)).toEqual(['true', 'false', 'false']);
+    expect(displayed.map(task => task.dataset.dismissed)).toEqual([undefined, undefined, 'true']);
   });
 
   it('exports mentions by handle and restores them as mention nodes', () => {

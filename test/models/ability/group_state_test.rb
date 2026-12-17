@@ -12,7 +12,7 @@ class Ability::GroupStateTest < ActiveSupport::TestCase
     group.update!(subscription: subscription)
     poll = PollService.create(params: poll_params(topic_id: topic.id), actor: coordinator)
     reaction = Reaction.new(reactable: topic.discussion, user: member)
-    task = Task.new(record: topic.discussion, author: member, doer: member)
+    task = Task.create!(record: topic.discussion, name: "Check", position: 0).tap { |t| t.users << member }
 
     assert group.enabled?
     assert coordinator.can?(:export, group)

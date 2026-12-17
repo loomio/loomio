@@ -155,7 +155,7 @@ pt_BR:
       pwned_password: Esta senha já apareceu em uma violação de dados e nunca deve ser usada
     new_account_trial_group_limit: As novas contas estão limitadas a um grupo. Entre em contato com o suporte se precisar de mais.
     direct_thread_anonymous_poll: Uma thread contendo uma enquete anônima não pode ser convertida em uma thread direta.
-    invitation_rate_limit_reached_contact_support: "Limite de convites atingido. Entre em contato com o suporte."
+    invitation_rate_limit_reached_contact_support: Limite de convites atingido. Entre em contato com o suporte.
     subscription_thread_limit_reached: Esta organização atingiu o limite de tópicos. Atualize seu plano para continuar usando o Loomio.
     attachments_admin_only: Só admins da conversa e do grupo podem adicionar anexos a esta conversa
   group:
@@ -443,14 +443,6 @@ pt_BR:
     reset_email_timeframe: Poderá demorar até 5 minutos para o e-mail chegar. Se não aparecer, certifique-se de verificar sua pasta de spam.
     length_restriction: Senhas devem ter pelo menos 8 caracteres.
     forbidden_passwords: Senhas comuns como, por exemplo, “senha” são proibidas para manter a sua conta segura.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Lembrete de tarefa: %{name}'
-      greeting: 'Oi %{name}, a seguinte tarefa é devido %{due}:'
-      view_task: Ver em %{site_name}
-      update_or_comment: Se você já concluiu esta tarefa, marque-a. Se não estiver completo, compartilhe uma atualização de progresso.
-      due_today: hoje
-      due_in_count_days: em %{count} dias
   group_mailer:
     resend: 'LEMBRETE: %{member} está esperando você participar de %{group_name}'
     destroy_warning:
@@ -469,13 +461,13 @@ pt_BR:
       trial_expired_warning: O período de teste do seu grupo Loomio "%{group}" expirou há %{expired_days} dias.
       trial_catch_up_warning: Há algum tempo, foi iniciado um período de teste do Loomio para o grupo “%{group}”. Estamos limpando dados de testes antigos e marcamos o grupo para exclusão.
       subscription_canceled: A assinatura do grupo “%{group}” foi cancelada. Marcamos o grupo para exclusão e ele está indisponível no momento.
-      restore_or_export_before_deletion: "Responda imediatamente a este e-mail se quiser que a gente restaure o acesso ou exporte uma cópia dos dados do seu grupo. Seu grupo será excluído permanentemente daqui a %{days} dias."
-      unavailable_subject: "Seu grupo do Loomio está indisponível"
+      restore_or_export_before_deletion: Responda imediatamente a este e-mail se quiser que a gente restaure o acesso ou exporte uma cópia dos dados do seu grupo. Seu grupo será excluído permanentemente daqui a %{days} dias.
+      unavailable_subject: Seu grupo do Loomio está indisponível
       requested_unavailable: "%{requestor} desativou o acesso ao seu grupo do Loomio “%{group}”."
-      trial_expired_unavailable: "O período de teste do Loomio para “%{group}” terminou há %{expired_days} dias. O grupo está indisponível."
-      trial_catch_up_unavailable: "Há algum tempo, foi criado um teste do Loomio para “%{group}”. Estamos organizando os grupos de teste antigos, e o grupo está indisponível."
-      subscription_canceled_unavailable: "A assinatura de “%{group}” foi cancelada. O grupo está indisponível."
-      restore_or_export: "Os dados do seu grupo não são excluídos permanentemente de forma automática. Responda a este e-mail se quiser que restauremos o acesso ou exportemos uma cópia dos dados do seu grupo."
+      trial_expired_unavailable: O período de teste do Loomio para “%{group}” terminou há %{expired_days} dias. O grupo está indisponível.
+      trial_catch_up_unavailable: Há algum tempo, foi criado um teste do Loomio para “%{group}”. Estamos organizando os grupos de teste antigos, e o grupo está indisponível.
+      subscription_canceled_unavailable: A assinatura de “%{group}” foi cancelada. O grupo está indisponível.
+      restore_or_export: Os dados do seu grupo não são excluídos permanentemente de forma automática. Responda a este e-mail se quiser que restauremos o acesso ou exportemos uma cópia dos dados do seu grupo.
       trial_expired_process: Seu grupo está indisponível enquanto estiver marcado para exclusão. Se você ainda deseja um espaço para que seu grupo discuta e tome decisões, ainda é possível reativá-lo. Responda imediatamente a este e-mail se quiser pedir uma prorrogação do período de teste, mudar para uma assinatura paga ou tiver necessidade de mais tempo para exportar os dados. Seu grupo será excluído permanentemente daqui a %{grace_days} dias.
       trial_expired: Seu grupo no Loomio "%{group}" está em período de teste expirado há pelo menos 60 dias. Ele será excluído permanentemente após %{days} dias.
       usage_heading: 'Resumo dos dados do grupo:'

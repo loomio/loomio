@@ -19,7 +19,7 @@ If you are preparing a new group, see [Introducing Loomio to your group](/en/use
 Group admins can turn optional group tabs on or off from **Settings → Features**:
 
 - **Calendar** (off by default): Enables the [group calendar](/en/user_manual/groups/calendar), calendar feed subscriptions, and external calendar feeds, and includes the group’s calendar on members’ Dashboards.
-- **Tasks** (on by default): Shows or hides the group [Tasks](/en/user_manual/discussions/tasks) tab. If none of a member’s groups have Tasks or Calendar enabled, that tab is hidden on their Dashboard as well.
+- **Checklists** (on by default): Shows or hides the group [Checklists](/en/user_manual/discussions/tasks) tab. If none of a member’s groups have Checklists or Calendar enabled, that tab is hidden on their Dashboard as well.
 
 ![Group features settings](settings/group_features.png)
 

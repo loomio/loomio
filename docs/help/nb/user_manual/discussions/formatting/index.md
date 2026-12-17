@@ -10,7 +10,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -18,7 +18,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -32,7 +32,7 @@ generated:
   bold-italicize-strikethrough: 21aba84e240426e8
   list: be1f6dd3abdc1696
   numbered-list: bf38a42baa6d73f2
-  task-list: b42aa57d8736aa34
+  task-list: c092dafaa7ec3505
   colors: 1c6e6df0dc502827
   align: 53037c0261138724
   embed-videos-and-webpages: 91ce46452e8a589d
@@ -40,7 +40,7 @@ generated:
   code-block: ee5fe2e81d13dcaa
   divider: d65e6a52562aac53
   add-table: 1364ef751322ed96
-  markdown: 57ef4e45a1ecdd56
+  markdown: ba99e7df4b91d683
   rich-text: 0b3d8e9099d62dbe
   linking-to-threads-and-groups: f4001e9c62b9de7a
 title: Formatering
@@ -49,7 +49,7 @@ title_generated: d2e35a950a5463df
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -163,13 +163,13 @@ Bruk **Nummerert liste** for trinn eller punkter i rekkefølge.
 
 <!-- translation-section: task-list -->
 
-## Oppgaveliste
+## Sjekkliste
 
-Bruk **Oppgaveliste** for å legge til avkrysningsbokser. Skriv en @omtale mens du skriver en oppgave for å tilordne den til et gruppemedlem. Velg deretter **Legg til frist** for å angi en frist og en påminnelse.
+Bruk **Sjekkliste** for å legge til avkrysningsbokser. Skriv en @omtale i et sjekklistepunkt for å tilordne det til et gruppemedlem.
 
 ![](format_tasks.png)
 
-Se [Tilordne og følg opp oppgaver](/en/user_manual/discussions/tasks/) for mer informasjon.
+Se [Sjekklister](/en/user_manual/discussions/tasks) for mer informasjon.
 
 <!-- translation-section: colors -->
 
@@ -241,9 +241,9 @@ Sett inn en tabell og bruk tabellkontrollene til å legge til eller fjerne rader
 
 Velg **Rediger Markdown** for å skrive i Markdown.
 
-Konvertering til Markdown bevarer overskrifter, fet og kursiv tekst, lister, enkle tabeller, avkryssede oppgaver, bilder, lenker og @omtaler. Videoer, lyd og innebygd innhold blir til lenker.
+Konvertering til Markdown bevarer overskrifter, fet og kursiv tekst, lister, enkle tabeller, sjekklister (`- [ ]`, `- [x]` og `- [-]`), bilder, lenker og @omtaler. Videoer, lyd og innebygd innhold blir til lenker.
 
-Tekstfarger, utheving, understreking, justering og egendefinerte tabelloppsett kan gå tapt. Oppgavefrister og påminnelser fjernes. Hvis du bytter tilbake til rik tekst, opprettes nye oppgaver med samme tekst og avkryssingsstatus.
+Tekstfarger, utheving, understreking, justering og egendefinerte tabelloppsett kan gå tapt.
 
 <!-- translation-section: rich-text -->
 

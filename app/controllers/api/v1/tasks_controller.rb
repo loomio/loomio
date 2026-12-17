@@ -16,10 +16,11 @@ class Api::V1::TasksController < Api::V1::RestfulController
       scope = group_tasks_scope(group_ids)
       scope = tasks_for_user(scope, params[:user_id].to_i) if params[:user_id].present?
 
-      self.collection = filter_visible_tasks(scope.includes(:record, :tasks_users, :author).to_a)
+      self.collection = filter_visible_tasks(scope.includes(:record, :tasks_users).order(:record_type, :record_id, :position).to_a)
     else
       tasks = tasks_for_user(Task.kept, current_user.id)
-          .includes(:record, :tasks_users, :author)
+          .includes(:record, :tasks_users)
+          .order(:record_type, :record_id, :position)
           .to_a
       self.collection = filter_visible_tasks(tasks)
     end
@@ -28,13 +29,12 @@ class Api::V1::TasksController < Api::V1::RestfulController
   end
 
   def update_done
-    @task = Task.find_by(record: record, uid: params[:uid])
+    @task = Task.kept.find_by!(record: record, position: params.require(:position).to_i)
     current_user.ability.authorize!(:update, @task)
 
     TaskService.update_done(@task, current_user, params[:done] == 'true')
 
     respond_with_resource
-    # we should also serialize the assocated record
   end
 
   def mark_as_done
@@ -56,11 +56,20 @@ class Api::V1::TasksController < Api::V1::RestfulController
     respond_with_resource
   end
 
+  def dismiss
+    @task = Task.find(params[:id])
+    current_user.ability.authorize!(:update, @task)
+
+    TaskService.dismiss(@task, current_user)
+
+    respond_with_resource
+  end
+
   private
 
   def tasks_for_user(scope, user_id)
     scope.where(
-      "tasks.author_id = :uid OR tasks.doer_id = :uid OR tasks.id IN (SELECT task_id FROM tasks_users WHERE user_id = :uid)",
+      "tasks.id IN (SELECT task_id FROM tasks_users WHERE user_id = :uid)",
       uid: user_id
     )
   end
@@ -106,7 +115,7 @@ class Api::V1::TasksController < Api::V1::RestfulController
 
       comment_topic_ids = comment_topic_map.values.compact.uniq
       if comment_topic_ids.any?
-        Topic.where(id: comment_topic_ids, discarded_at: nil)
+        Topic.where(id: comment_topic_ids, discarded_at: nil, locked_at: nil)
              .pluck(:id, :topicable_type, :topicable_id)
              .each do |topic_id, topicable_type, topicable_id|
           comment_topics[topic_id] = [ topicable_type, topicable_id ]
@@ -123,7 +132,7 @@ class Api::V1::TasksController < Api::V1::RestfulController
     visible_discussion_ids = if discussion_topic_ids.any?
       TopicQuery.visible_to(user: current_user, topic_ids: discussion_topic_ids.uniq)
                 .except(:includes)
-                .where(topicable_type: 'Discussion', topicable_id: discussion_ids.uniq)
+                .where(locked_at: nil, topicable_type: 'Discussion', topicable_id: discussion_ids.uniq)
                 .pluck(:topicable_id)
                 .to_set
     else
@@ -131,7 +140,7 @@ class Api::V1::TasksController < Api::V1::RestfulController
     end
 
     visible_poll_ids = if poll_ids.any?
-      PollQuery.visible_to(user: current_user, chain: Poll.kept, poll_ids: poll_ids.uniq)
+      PollQuery.visible_to(user: current_user, chain: Poll.kept.joins(:topic).where(topics: { locked_at: nil }), poll_ids: poll_ids.uniq)
                .pluck(:id)
                .to_set
     else
@@ -166,14 +175,14 @@ class Api::V1::TasksController < Api::V1::RestfulController
   end
 
   def group_tasks_scope(group_ids)
-    discussion_ids = Discussion.kept.joins(:topic).where(topics: { group_id: group_ids, discarded_at: nil }).select(:id)
-    poll_ids = Poll.kept.joins(:topic).where(topics: { group_id: group_ids, discarded_at: nil }).select(:id)
+    discussion_ids = Discussion.kept.joins(:topic).where(topics: { group_id: group_ids, discarded_at: nil, locked_at: nil }).select(:id)
+    poll_ids = Poll.kept.joins(:topic).where(topics: { group_id: group_ids, discarded_at: nil, locked_at: nil }).select(:id)
     comment_ids = Comment.kept
       .joins("INNER JOIN topic_items ON topic_items.itemable_type = 'Comment' AND topic_items.itemable_id = comments.id")
       .joins("INNER JOIN topics ON topics.id = topic_items.topic_id")
-      .where(topics: { group_id: group_ids, discarded_at: nil })
+      .where(topics: { group_id: group_ids, discarded_at: nil, locked_at: nil })
       .select(:id)
-    outcome_ids = Outcome.joins(poll: :topic).where(topics: { group_id: group_ids, discarded_at: nil }, polls: { discarded_at: nil }).select(:id)
+    outcome_ids = Outcome.joins(poll: :topic).where(topics: { group_id: group_ids, discarded_at: nil, locked_at: nil }, polls: { discarded_at: nil }).select(:id)
 
     Task.kept.where(
       "(tasks.record_type = 'Discussion' AND tasks.record_id IN (:discussion_ids)) OR " \

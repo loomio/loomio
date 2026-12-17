@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: aa636334b9322d42
   how-loomio-works: 9c2ce20cba63ddf5
-  groups: '085919e406667d39'
+  groups: 51c45f5a1be83f07
   discussions: 71554189a62321ed
   polls-and-proposals: 60df66c685b277c3
   try-it-out: 57930d033a054983
@@ -18,11 +18,11 @@ generated:
 title: 시작하기
 title_source: 831d0f72d242b7d1
 title_generated: 8779a905898386e4
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,7 @@ Loomio는 그룹, 토론, 투표라는 세 가지 주요 요소로 구성됩니�
 
 ### 그룹
 
-그룹은 조직, 팀 또는 공동체가 함께 활동하는 공간입니다. 그룹 홈페이지에서는 그룹의 목적을 설명하고 스레드, 투표, 멤버, 파일, 할 일, 북마크, 설정으로 연결되는 링크를 제공합니다.
+그룹은 조직, 팀 또는 공동체가 함께 활동하는 공간입니다. 그룹 홈페이지에서는 그룹의 목적을 설명하고 스레드, 투표, 멤버, 파일, 체크리스트, 북마크, 설정으로 연결되는 링크를 제공합니다.
 
 ![](orientation_group.png)
 

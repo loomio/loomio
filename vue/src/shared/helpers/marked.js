@@ -16,7 +16,24 @@ export var customRenderer = function(opts) {
   const renderer = clone(_super);
 
   renderer.paragraph = text => _super.paragraph(text);
-  renderer.listitem  = text => _super.listitem(text);
+  renderer.list = (body, ordered, start) => {
+    const html = _super.list(body, ordered, start);
+    return !ordered && body.includes('data-type="taskItem"')
+      ? html.replace('<ul>', '<ul data-type="taskList">')
+      : html;
+  };
+  renderer.listitem = (text, task, checked) => {
+    if (task) {
+      const cleaned = text.replace(/^<input[^>]*type="checkbox"[^>]*>\s*/, '');
+      return `<li data-type="taskItem" data-checked="${checked ? 'true' : 'false'}"><p>${cleaned}</p></li>\n`;
+    }
+    const dismissedMatch = text.match(/^(<p>)?\[[-~]\]\s+/);
+    if (dismissedMatch) {
+      const cleaned = text.replace(/^(<p>)?\[[-~]\]\s+/, '$1');
+      return `<li data-type="taskItem" data-checked="false" data-dismissed="true">${dismissedMatch[1] ? cleaned : `<p>${cleaned}</p>`}</li>\n`;
+    }
+    return _super.listitem(text);
+  };
   renderer.tablecell = (text, flags) => _super.tablecell(text, flags);
 
   renderer.heading   = (text, level) => _super.heading(text, level, text, {slug: parameterize});

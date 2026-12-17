@@ -27,35 +27,21 @@ tr:
     newsletter_intro: Loomio ekibinin yeni özellikleri, müşteri röportajları, vaka çalışmaları ve duyuruları hakkında bilgi edinmek ister misiniz?
     intro: Bu kısım kolay — ücretsiz denemenizi başlatmak için bu formu doldurun
   tasks:
-    tasks: Görevler
-    your_tasks: Görevleriniz
-    permission_denied: Bu görevi güncelleme izniniz yok
-    due_date: Bitiş tarihi
-    send_reminder: Hatırlatıcı gönder (yapılmadıysa)
-    no_reminder: Hatırlatma yok
-    on_due_date: Vade tarihinde
-    1_day_before: 1 gün önce
-    2_day_before: 2 gün önce
-    3_day_before: 3 gün önce
-    7_day_before: 7 gün önce
-    add_due_date: Son tarih ekle
-    task_updated_done: Görev tamamlandı olarak işaretlendi!
-    task_updated_not_done: Görev yapılmadı olarak işaretlendi
-    no_tasks_assigned: Size atanan herhangi bir görev yok
-    task_placeholder: Bir görev girin ve {'@'} atamak için birinden bahsedin
     status_todo: Yapılacak
     status_done: Tamamlandı
-    due_any: Herhangi bir bitiş tarihi
-    due_overdue: Süresi geçti
-    due_next_7_days: Önümüzdeki 7 gün
-    due_later: Daha sonra
-    due_none: Bitiş tarihi yok
     assigned_anyone: Herkes
     assigned_me: Bana atanan
     search_members: Üye ara
-    search_tasks: Görev ara
-    no_open_tasks: Açık göreviniz yok.
-    no_matching_tasks: Filtrelerinize uyan görev yok.
+    tasks: Kontrol listeleri
+    your_tasks: Kontrol listeleriniz
+    permission_denied: Bu kontrol listesi öğesini güncelleme izniniz yok
+    task_placeholder: Bir kontrol listesi öğesi ekleyin ve gerekirse {'@'} ile birinden bahsedin
+    status_dismissed: Yoksayıldı
+    search_tasks: Kontrol listesi ara
+    no_open_tasks: Açık kontrol listesi öğeniz yok
+    no_matching_tasks: Filtrelerinizle eşleşen kontrol listesi öğesi yok
+    no_tasks_assigned: Size atanmış kontrol listesi öğesi yok
+    progress_label: "{done} / {total} tamamlandı"
   templates:
     template_gallery: Şablon galerisi
     title_template: "%{title} Şablonu"
@@ -378,6 +364,7 @@ tr:
       export_json: JSON'u dışa aktar
       import_json: JSON'u içe aktar
       save_as_template: Şablon olarak kaydet
+      dismiss: Yoksay
     formatting_help:
       label: Biçimlendirme
       title: Metninizi biçimlendirmek için Markdown'u nasıl kullanacağınızı öğrenin
@@ -1258,7 +1245,6 @@ tr:
     bullet_list: Liste
     number_list: Numaralı liste
     check_list: Kontrol listesi
-    task_list: Görev listesi
     reset: Sıfırla
     text_color: Metin rengi
     background_color: Arka plan rengi
@@ -1280,6 +1266,7 @@ tr:
     upload_failed: Yükleme başarısız
     confirm_discard: Değişikliklerinizi silmek istediğinizden emin misiniz?
     discard_draft: Taslağı sil
+    task_list: Kontrol listesi
   cover_photo_form:
     heading: Yeni kapak fotoğrafı
     upload_link: Yeni kapak fotoğrafı yükle
@@ -3432,13 +3419,13 @@ tr:
     people: Kişiler
     recently_online: Yakın zamanda çevrimiçi
     recently_online_count: "{count} yakın zamanda çevrimiçi"
-    your_tasks: Görevleriniz
     tasks_todo_count: "{count} yapılacak"
     bookmarks_saved_count: "{count} kaydedilmiş"
     search_people: Kişi ara
     direct_thread: Doğrudan ileti dizisi
     view_profile: Profili görüntüle
     no_people_found: Kimse bulunamadı
+    your_tasks: Kontrol listeleriniz
   group_settings_panel:
     subtitle: Grup seçenekleri
     group_administration: Grup yönetimi
@@ -3462,9 +3449,9 @@ tr:
     privacy_description: Grubu kimlerin görebileceğini ve nasıl katılabileceğini belirleyin
     permissions_description: Bu grupta üyelerin ve yöneticilerin neler yapabileceğini seçin
     features: Özellikler
-    features_description: Takvim ve Görevler gibi isteğe bağlı grup özelliklerini açın veya kapatın
     calendar_feature_description: Grup takvimini ve harici takvim akışlarını gösterin
-    tasks_feature_description: Yapılacakları takip etmek için grup görevleri sekmesini gösterin
+    features_description: Takvim ve Kontrol listeleri gibi isteğe bağlı grup özelliklerini açın veya kapatın
+    tasks_feature_description: Kontrol listesi öğelerini takip etmek için grup kontrol listeleri sekmesini gösterin
   pagination:
     page_of: Sayfa {page} / {total}
     previous_page: Önceki sayfa

@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: d71bbbd8a059f5db
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: 263800b669e3d50b
   group-page: 7f03dcf1a80dd68c
-  tabs: 170afb86678c1a1d
+  tabs: e708be8647273847
   all-groups: 56cbdc39f58d77cd
   sidebar: 83d72529a9e02f2b
   user-settings: 255b1bbfa57f7195
@@ -22,11 +22,11 @@ generated:
 title: Trumpa apžvalga
 title_source: c41a33370cd580dd
 title_generated: d881d0bfbdb17432
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -53,11 +53,11 @@ Naršymo kortelėse po grupės aprašymu rodoma:
 - **Apklausos**: atviros ir uždarytos grupės apklausos, įskaitant laukiančias tavo balso.
 - **Nariai**: žmonės, priklausantys grupei, su sparčiąja nuoroda pakviesti naujus narius.
 - **Failai**: failai, pridėti prie diskusijų, komentarų, pasiūlymų ir apklausų visoje grupėje, kad dokumentą būtų galima rasti neprisimenant, kur juo buvo pasidalinta.
-- **Užduotys**: atviros ir užbaigtos grupės užduotys su būsenos, termino, vykdytojo ir žymų filtrais.
-- **Žymelės**: diskusijos, komentarai, apklausos, balsai ir išvados, kurias grupėje pasižymėjai žymelėmis.
+- **Kontroliniai sąrašai**: atviri, užbaigti ir atmesti kontrolinio sąrašo elementai neužrakintose gijose visoje grupėje su būsenos, vykdytojo ir žymų filtrais.
+- **Žymės**: diskusijos, komentarai, apklausos, balsai ir išvados, kurias grupėje pasižymėjai žymėmis.
 - **Nustatymai**: grupės administravimas, narystės parinktys, pranešimų nustatymai, integracijos ir duomenų eksportavimas.
 
-Žr. [Turinio paieška](/en/user_manual/overview/finding-content), jei reikia pagalbos dėl paieškos, filtrų, žymų, žymelių ir neskaitytų diskusijų.
+Žr. [Turinio paieška](/en/user_manual/overview/finding-content), jei reikia pagalbos dėl paieškos, filtrų, žymų, žymių ir neskaitytų diskusijų.
 
 <!-- translation-section: all-groups -->
 

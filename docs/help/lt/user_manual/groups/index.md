@@ -2,15 +2,15 @@
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: d592b0694ea8aeac
   administration-facilitation-and-moderation-code-of-conduct: 16d1e7728c593be8
-  group-features: 81b53bdc6f18d1dc
+  group-features: c77c84300bcf91cd
 title: Grupės
 title_source: 39bbb719fa2b9d22
 title_generated: 12f6248e52931439
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -38,7 +38,7 @@ Jei ruoši naują grupę, žr. [„Loomio“ pristatymas tavo grupei](/en/user_m
 Grupės administratoriai gali įjungti arba išjungti pasirenkamas grupės korteles skiltyje **Nustatymai → Funkcijos**:
 
 - **Kalendorius** (pagal numatytuosius nustatymus išjungta): įjungia [grupės kalendorių](/en/user_manual/groups/calendar), kalendoriaus srautų prenumeratas ir išorinius kalendoriaus srautus bei įtraukia grupės kalendorių į narių suvestines.
-- **Užduotys** (pagal numatytuosius nustatymus įjungta): rodo arba slepia grupės kortelę [Užduotys](/en/user_manual/discussions/tasks). Jei nė vienoje iš nario grupių nėra įjungtos Užduotys arba Kalendorius, ta kortelė slepiama ir jo suvestinėje.
+- **Kontroliniai sąrašai** (pagal numatytuosius nustatymus įjungta): rodo arba slepia grupės kortelę [Kontroliniai sąrašai](/en/user_manual/discussions/tasks). Jei nė vienoje iš nario grupių nėra įjungti Kontroliniai sąrašai arba Kalendorius, ta kortelė slepiama ir jo suvestinėje.
 
 ![Grupės funkcijų nustatymai](settings/group_features.png)
 

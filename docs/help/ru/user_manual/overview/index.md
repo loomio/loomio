@@ -1,14 +1,14 @@
 ---
 title: Начало работы
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 4252682d3dd3f4fe
   how-loomio-works: 024160c76b130fa9
-  groups: 2c928b8c7f01ecb3
+  groups: 282e31c6aa2cd2ff
   discussions: c7715abe26ec8215
   polls-and-proposals: 0feb218c37a9ab65
   try-it-out: f49d817c348576ca
@@ -47,7 +47,7 @@ Loomio — инструмент для обсуждений и принятия 
 
 ### Группы
 
-Группа — это пространство для совместной работы организации, команды или сообщества. На её главной странице описана цель группы и размещены ссылки на её ветки, опросы, участников, файлы, задачи, закладки и настройки.
+Группа — это пространство для совместной работы организации, команды или сообщества. На её главной странице описана цель группы и размещены ссылки на её ветки, опросы, участников, файлы, чек-листы, закладки и настройки.
 
 ![](orientation_group.png)
 

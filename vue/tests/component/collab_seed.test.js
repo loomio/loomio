@@ -65,12 +65,10 @@ describe('collaborative editor seed', () => {
     expect(json.content.map(node => node.type)).toEqual(['paragraph']);
   });
 
-  it('gives task items without a uid the same uid on every client', () => {
-    const legacy = '<ul data-type="taskList"><li data-type="taskItem"><p>a</p></li><li data-type="taskItem"><p>b</p></li></ul>';
-    const a = collabSeed(legacy, contentExtensions());
-    expect(collabSeed(legacy, contentExtensions()).update).toEqual(a.update);
-    const uids = text(seeded(legacy)).match(/uid="(\d+)"/g);
-    expect(uids).toHaveLength(2);
-    expect(uids[0]).not.toBe(uids[1]);
+  it('seeds checklist items deterministically across clients without uids', () => {
+    const html = '<ul data-type="taskList"><li data-type="taskItem" data-checked="false"><p>a</p></li><li data-type="taskItem" data-checked="true"><p>b</p></li></ul>';
+    const a = collabSeed(html, contentExtensions());
+    expect(collabSeed(html, contentExtensions()).update).toEqual(a.update);
+    expect(text(seeded(html))).not.toContain('uid=');
   });
 });

@@ -1,14 +1,14 @@
 ---
 title: מתחילים
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 89425758038d8d03
   how-loomio-works: 0d3c9d7fd639c845
-  groups: a8b4fcd9e8e0d943
+  groups: a77321822301fe65
   discussions: 930d99675d3eef2d
   polls-and-proposals: 6b6838088281f359
   try-it-out: be7803f028264719
@@ -47,7 +47,7 @@ Loomio הוא כלי לדיון ולקבלת החלטות עבור ארגוני�
 
 ### קבוצות
 
-קבוצה היא מקום שבו ארגון, צוות או קהילה יכולים לעבוד יחד. דף הבית שלה מסביר את מטרת הקבוצה ומקשר לשרשורים, לסקרים, לחברים, לקבצים, למשימות, לסימניות ולהגדרות שלה.
+קבוצה היא מקום שבו ארגון, צוות או קהילה יכולים לעבוד יחד. דף הבית שלה מסביר את מטרת הקבוצה ומקשר לשרשורים, לסקרים, לחברים, לקבצים, לרשימות הבדיקה, לסימניות ולהגדרות שלה.
 
 ![](orientation_group.png)
 

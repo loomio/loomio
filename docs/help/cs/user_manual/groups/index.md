@@ -2,15 +2,15 @@
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: d531d80170371509
   administration-facilitation-and-moderation-code-of-conduct: 6c72aa134fbaca46
-  group-features: 58827d1b8dd1d71e
+  group-features: 3c84e7604ccc4add
 title: Skupiny
 title_source: 39bbb719fa2b9d22
 title_generated: 8f4dd108d0c8045d
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -38,7 +38,7 @@ Pokud připravuješ novou skupinu, podívej se na [Představení Loomia tvé sku
 Správci skupiny mohou zapínat nebo vypínat volitelné karty skupiny v **Nastavení → Funkce**:
 
 - **Kalendář** (ve výchozím nastavení vypnuto): Zapne [kalendář skupiny](/en/user_manual/groups/calendar), odběry kalendářových kanálů a externí kalendářové kanály a zahrne kalendář skupiny do Přehledů členů.
-- **Úkoly** (ve výchozím nastavení zapnuto): Zobrazí nebo skryje kartu [Úkoly](/en/user_manual/discussions/tasks) ve skupině. Pokud žádná ze skupin člena nemá zapnuté Úkoly nebo Kalendář, tato karta se skryje i v jeho Přehledu.
+- **Seznamy úkolů** (ve výchozím nastavení zapnuto): Zobrazí nebo skryje kartu [Seznamy úkolů](/en/user_manual/discussions/tasks) ve skupině. Pokud žádná ze skupin člena nemá zapnuté Seznamy úkolů nebo Kalendář, tato karta se skryje i v jeho Přehledu.
 
 ![Nastavení funkcí skupiny](settings/group_features.png)
 

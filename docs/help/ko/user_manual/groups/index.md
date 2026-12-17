@@ -2,15 +2,15 @@
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: 4d212b0bb3d7b247
   administration-facilitation-and-moderation-code-of-conduct: 36785bb7247042bd
-  group-features: b5128d1da3713ceb
+  group-features: 1591ef4ebfee3316
 title: 그룹
 title_source: 39bbb719fa2b9d22
 title_generated: 5d908dddbd3ade6c
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -38,7 +38,7 @@ Loomio 그룹은 멤버가 토론하고 정보를 공유하며 함께 결정을 
 그룹 관리자는 **설정 → 기능**에서 선택적인 그룹 탭을 켜거나 끌 수 있습니다.
 
 - **캘린더**(기본값: 꺼짐): [그룹 캘린더](/en/user_manual/groups/calendar), 캘린더 피드 구독, 외부 캘린더 피드를 활성화하며, 멤버의 대시보드에 그룹 캘린더를 포함합니다.
-- **할 일**(기본값: 켜짐): 그룹의 [할 일](/en/user_manual/discussions/tasks) 탭을 표시하거나 숨깁니다. 멤버가 속한 그룹 중 할 일 또는 캘린더가 활성화된 그룹이 없으면 해당 탭은 대시보드에서도 숨겨집니다.
+- **체크리스트**(기본값: 켜짐): 그룹의 [체크리스트](/en/user_manual/discussions/tasks) 탭을 표시하거나 숨깁니다. 멤버가 속한 그룹 중 체크리스트 또는 캘린더가 활성화된 그룹이 없으면 해당 탭은 대시보드에서도 숨겨집니다.
 
 ![그룹 기능 설정](settings/group_features.png)
 

@@ -1,0 +1,119 @@
+import { mount } from '@vue/test-utils';
+import { createI18n } from 'vue-i18n';
+import { createVuetify } from 'vuetify';
+import * as components from 'vuetify/components';
+import * as directives from 'vuetify/directives';
+import { defineComponent, h, nextTick } from 'vue';
+import { describe, expect, it, vi } from 'vitest';
+
+import TaskItemComponent from '@/components/lmo_textarea/task_item_component.vue';
+
+const vuetify = createVuetify({ components, directives });
+const i18n = createI18n({
+  legacy: false,
+  locale: 'en',
+  messages: {
+    en: {
+      common: { action: { restore: 'Restore' } },
+      tasks: { task_placeholder: 'Add a checklist item' }
+    }
+  }
+});
+
+function fakeNode({ checked = false, dismissed = false } = {}) {
+  return {
+    attrs: { checked, dismissed },
+    toString: () => 'taskItem(paragraph(text))'
+  };
+}
+
+function mountTaskItem({ checked = false, dismissed = false, editable = true, updateAttributes = vi.fn(), parentClick = vi.fn() } = {}) {
+  const Host = defineComponent({
+    props: { node: { type: Object, required: true } },
+    setup(props) {
+      return () => h('div', { class: 'field-wrapper', onClick: parentClick }, [
+        h(TaskItemComponent, {
+          editor: { isEditable: editable },
+          node: props.node,
+          decorations: [],
+          innerDecorations: [],
+          selected: false,
+          extension: {},
+          getPos: () => 0,
+          updateAttributes,
+          deleteNode: () => {},
+          view: {},
+          HTMLAttributes: {}
+        })
+      ]);
+    }
+  });
+
+  return mount(Host, {
+    props: { node: fakeNode({ checked, dismissed }) },
+    global: {
+      plugins: [vuetify, i18n],
+      stubs: {
+        NodeViewWrapper: { template: '<li><slot /></li>' },
+        NodeViewContent: { template: '<span class="task-item-text"><slot /></span>' }
+      }
+    }
+  });
+}
+
+describe('TaskItemComponent', () => {
+  it('syncs checked state via modelValue and stops click and mousedown bubbling', async () => {
+    const updateAttributes = vi.fn();
+    const parentClick = vi.fn();
+    const wrapper = mountTaskItem({ checked: true, updateAttributes, parentClick });
+
+    try {
+      const checkbox = wrapper.find('.task-item__checkbox');
+      const input = checkbox.find('input[type="checkbox"]');
+      expect(input.element.checked).toBe(true);
+      expect(checkbox.classes()).toContain('v-selection-control--dirty');
+
+      const mousedown = new MouseEvent('mousedown', { bubbles: true, cancelable: true });
+      input.element.dispatchEvent(mousedown);
+      expect(mousedown.defaultPrevented).toBe(true);
+
+      await input.setValue(false);
+      await input.trigger('click');
+
+      expect(updateAttributes).toHaveBeenCalledWith({ checked: false, dismissed: false });
+      expect(parentClick).not.toHaveBeenCalled();
+
+      await wrapper.setProps({ node: fakeNode({ checked: false }) });
+      await nextTick();
+      expect(input.element.checked).toBe(false);
+      expect(checkbox.classes()).not.toContain('v-selection-control--dirty');
+    } finally {
+      wrapper.unmount();
+    }
+  });
+
+  it('renders dismissed items as a restore button and reopens them cleanly without checking', async () => {
+    const updateAttributes = vi.fn();
+    const parentClick = vi.fn();
+    const wrapper = mountTaskItem({ dismissed: true, updateAttributes, parentClick });
+
+    try {
+      const btn = wrapper.find('.task-item__dismissed-btn');
+      expect(btn.exists()).toBe(true);
+      expect(wrapper.find('.task-item__checkbox').exists()).toBe(false);
+      expect(wrapper.find('.task-item-text').classes()).toContain('task-item-is-dismissed');
+
+      await btn.trigger('click');
+      expect(updateAttributes).toHaveBeenCalledWith({ checked: false, dismissed: false });
+      expect(parentClick).not.toHaveBeenCalled();
+
+      await wrapper.setProps({ node: fakeNode({ checked: false, dismissed: false }) });
+      await nextTick();
+      const input = wrapper.find('.task-item__checkbox input[type="checkbox"]');
+      expect(input.exists()).toBe(true);
+      expect(input.element.checked).toBe(false);
+    } finally {
+      wrapper.unmount();
+    }
+  });
+});

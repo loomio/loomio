@@ -27,35 +27,21 @@ fr:
     newsletter_intro: Souhaitez-vous être informé des nouvelles fonctionnalités, des entretiens avec les clients, des études de cas et des annonces de l'équipe Loomio ?
     intro: C’est simple — remplissez ce formulaire pour commencer votre essai gratuit
   tasks:
-    tasks: Tâches
-    your_tasks: Vos tâches
-    permission_denied: Vous n’avez pas la permission de faire cette tâche.
-    due_date: Échéance
-    send_reminder: Envoyer un rappel (si ce n'est pas fait)
-    no_reminder: Pas rappel
-    on_due_date: 'Dans échéance '
-    1_day_before: 1 jour avant
-    2_day_before: 2 jours avant
-    3_day_before: 3 jours avant
-    7_day_before: 7 jours avant
-    add_due_date: Ajouter échéance
-    task_updated_done: Tâche marquée comme terminée !
-    task_updated_not_done: Tâche marquée comme pas terminée !
-    no_tasks_assigned: Aucune tâche ne vous a été assignée
-    task_placeholder: Saisissez une tâche et {'@'}mentionnez quelqu'un à qui l'attribuer
     status_todo: À faire
     status_done: Terminées
-    due_any: Toutes les échéances
-    due_overdue: En retard
-    due_next_7_days: 7 prochains jours
-    due_later: Plus tard
-    due_none: Sans échéance
     assigned_anyone: Tout le monde
     assigned_me: Attribuées à moi
     search_members: Rechercher des membres
-    search_tasks: Rechercher des tâches
-    no_open_tasks: Vous n’avez aucune tâche en cours.
-    no_matching_tasks: Aucune tâche ne correspond à vos filtres.
+    tasks: Listes de tâches
+    your_tasks: Vos listes de tâches
+    permission_denied: Vous n’avez pas l’autorisation de modifier cet élément de la liste
+    task_placeholder: Ajoutez un élément et {'@'}mentionnez quelqu’un si besoin
+    status_dismissed: Ignorées
+    search_tasks: Rechercher dans les listes de tâches
+    no_open_tasks: Vous n’avez aucun élément de liste en cours
+    no_matching_tasks: Aucun élément ne correspond à vos filtres
+    no_tasks_assigned: Aucun élément ne vous est attribué
+    progress_label: "{done} sur {total} terminés"
   templates:
     template_gallery: Galerie de modèles
     title_template: "%{title} Modèle"
@@ -386,6 +372,7 @@ fr:
       export_json: Exporter au format JSON
       import_json: Importer du JSON
       save_as_template: Enregistrer comme modèle
+      dismiss: Ignorer
     formatting_help:
       label: Mise en forme
       title: Apprenez à utiliser Markdown pour mettre en forme votre texte
@@ -1272,7 +1259,6 @@ fr:
     bullet_list: Liste
     number_list: Liste numérotée
     check_list: Checkliste
-    task_list: Liste des tâches
     reset: Réinitialiser
     text_color: Couleur du texte
     background_color: Couleur du fond
@@ -1294,6 +1280,7 @@ fr:
     upload_failed: Echec du téléversement
     confirm_discard: Êtes-vous sûr de vouloir annuler vos modifications ?
     discard_draft: Supprimer le brouillon
+    task_list: Liste de tâches
   cover_photo_form:
     heading: Nouvelle photo de couverture
     upload_link: Charger une nouvelle photo de couverture
@@ -3480,13 +3467,13 @@ fr:
     people: Personnes
     recently_online: En ligne récemment
     recently_online_count: "{count} en ligne récemment"
-    your_tasks: Vos tâches
     tasks_todo_count: "{count} à faire"
     bookmarks_saved_count: "{count} enregistrés"
     search_people: Rechercher des personnes
     direct_thread: Fil direct
     view_profile: Voir le profil
     no_people_found: Aucune personne trouvée
+    your_tasks: Vos listes de tâches
   group_settings_panel:
     subtitle: Options du groupe
     group_administration: Administration du groupe
@@ -3510,9 +3497,9 @@ fr:
     privacy_description: Contrôlez qui peut voir le groupe et comment le rejoindre
     permissions_description: Choisissez ce que les membres et les administrateurs peuvent faire dans ce groupe
     features: Fonctionnalités
-    features_description: Activez ou désactivez les fonctionnalités facultatives du groupe comme Calendrier et Tâches
     calendar_feature_description: Affichez le calendrier du groupe et les flux de calendrier externes
-    tasks_feature_description: Affichez l’onglet des tâches du groupe pour suivre les actions à mener
+    features_description: Activez ou désactivez les fonctionnalités optionnelles du groupe, comme le Calendrier et les Listes de tâches
+    tasks_feature_description: Afficher l’onglet Listes de tâches du groupe pour suivre les éléments
   pagination:
     page_of: Page {page} sur {total}
     previous_page: Page précédente

@@ -27,35 +27,21 @@ es:
     newsletter_intro: "¿Quieres saber sobre nuevas funciones, entrevistas con clientes, estudios de casos y anuncios del equipo de Loomio?"
     intro: 'Esta parte es fácil: completa este formulario para iniciar tu prueba gratuita'
   tasks:
-    tasks: Tareas
-    your_tasks: Tus tareas
-    permission_denied: No tienes permiso para hacer esta tarea
-    due_date: Fecha de vencimiento
-    send_reminder: Enviar recordatorio (si no se ha enviado todavía)
-    no_reminder: No hay recordatorio
-    on_due_date: En fecha de vencimiento
-    1_day_before: 1 día antes
-    2_day_before: 2 días antes
-    3_day_before: 3 días antes
-    7_day_before: 7 días antes
-    add_due_date: Añadir fecha de vencimiento
-    task_updated_done: "¡Tarea señalada como hecha!"
-    task_updated_not_done: "¡Tarea señalada como no hecha!"
-    no_tasks_assigned: No hay tareas asignadas a ti
-    task_placeholder: Introduce una tarea y {'@'}menciona a alguien para asignarla
     status_todo: Por hacer
     status_done: Hechas
-    due_any: Cualquier fecha de vencimiento
-    due_overdue: Vencidas
-    due_next_7_days: Próximos 7 días
-    due_later: Más adelante
-    due_none: Sin fecha de vencimiento
     assigned_anyone: Cualquiera
     assigned_me: Asignadas a mí
     search_members: Busca miembros
-    search_tasks: Busca tareas
-    no_open_tasks: No tienes tareas pendientes.
-    no_matching_tasks: Ninguna tarea coincide con tus filtros.
+    tasks: Listas de tareas
+    your_tasks: Tus listas de tareas
+    permission_denied: No tienes permiso para actualizar este elemento de la lista
+    task_placeholder: Añade un elemento a la lista y {'@'}menciona a alguien si hace falta
+    status_dismissed: Descartadas
+    search_tasks: Busca listas de tareas
+    no_open_tasks: No tienes elementos pendientes en tus listas
+    no_matching_tasks: Ningún elemento coincide con tus filtros
+    no_tasks_assigned: No tienes elementos asignados
+    progress_label: "{done} de {total} completados"
   templates:
     template_gallery: Galería de plantillas
     title_template: "%{title} Plantilla"
@@ -378,6 +364,7 @@ es:
       export_json: Exportar json
       import_json: Importar json
       save_as_template: Guardar como plantilla
+      dismiss: Descartar
     formatting_help:
       label: 'Formato '
       title: Aprende a usar Markdown para dar formato a tu texto
@@ -1262,7 +1249,6 @@ es:
     bullet_list: Lista
     number_list: Lista numerada
     check_list: Lista de control
-    task_list: Lista de tareas
     reset: Reiniciar
     text_color: Color del texto
     background_color: Color de fondo
@@ -1284,6 +1270,7 @@ es:
     upload_failed: Carga fallida
     confirm_discard: "¿Estás seguro de que deseas descartar los cambios?"
     discard_draft: Descartar borrador
+    task_list: Lista de tareas
   cover_photo_form:
     heading: Nueva foto de portada
     upload_link: Cargar una nueva foto de portada
@@ -3471,13 +3458,13 @@ es:
     people: Personas
     recently_online: En línea recientemente
     recently_online_count: "{count} en línea recientemente"
-    your_tasks: Tus tareas
     tasks_todo_count: "{count} por hacer"
     bookmarks_saved_count: "{count} guardados"
     search_people: Busca personas
     direct_thread: Hilo directo
     view_profile: Ver perfil
     no_people_found: No se encontraron personas
+    your_tasks: Tus listas de tareas
   group_settings_panel:
     subtitle: Opciones del grupo
     group_administration: Administración del grupo
@@ -3501,9 +3488,9 @@ es:
     privacy_description: Controla quién puede ver el grupo y cómo se une la gente
     permissions_description: Elige qué pueden hacer los miembros y admins en este grupo
     features: Funciones
-    features_description: Activa o desactiva funciones opcionales del grupo como Calendario y Tareas
     calendar_feature_description: Muestra el calendario del grupo y las fuentes de calendario externas
-    tasks_feature_description: Muestra la pestaña de tareas del grupo para seguir las acciones pendientes
+    features_description: Activa o desactiva funciones opcionales del grupo como Calendario y Listas de tareas
+    tasks_feature_description: Muestra la pestaña de listas de tareas del grupo para hacer seguimiento
   pagination:
     page_of: Página {page} de {total}
     previous_page: Página anterior

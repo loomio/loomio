@@ -1,14 +1,14 @@
 ---
 title: Erste Schritte
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 2afe00de215498ac
   how-loomio-works: 684d1b51e3e0fc88
-  groups: 6f3f3026804fe62d
+  groups: f1aec8fd16d896f7
   discussions: 2cfec18ce29a80d2
   polls-and-proposals: ade7f80cd4ae7bd2
   try-it-out: 94722e34d708a5f9
@@ -47,7 +47,7 @@ Loomio hat drei Hauptbereiche: Gruppen, Diskussionen und Abstimmungen.
 
 ### Gruppen
 
-Eine Gruppe ist ein Ort, an dem eine Organisation, ein Team oder eine Gemeinschaft zusammenarbeitet. Ihre Startseite erklärt den Zweck der Gruppe und verlinkt auf ihre Threads, Abstimmungen, Mitglieder, Dateien, Aufgaben, Lesezeichen und Einstellungen.
+Eine Gruppe ist ein Ort, an dem eine Organisation, ein Team oder eine Gemeinschaft zusammenarbeitet. Ihre Startseite erklärt den Zweck der Gruppe und verlinkt auf ihre Threads, Abstimmungen, Mitglieder, Dateien, Checklisten, Lesezeichen und Einstellungen.
 
 ![](orientation_group.png)
 

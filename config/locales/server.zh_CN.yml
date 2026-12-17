@@ -423,7 +423,7 @@ zh_CN:
       pwned_password: 此密码曾出现在数据泄露事件中，绝对不能使用。
     new_account_trial_group_limit: 新账号仅限加入一个群组。如需加入更多群组，请联系客服。
     direct_thread_anonymous_poll: 包含匿名投票的帖子无法转换为私人帖子
-    invitation_rate_limit_reached_contact_support: "已达到邀请上限。请联系支持团队。"
+    invitation_rate_limit_reached_contact_support: 已达到邀请上限。请联系支持团队。
     subscription_thread_limit_reached: 此组织已达到帖子上限。请升级以继续使用 Loomio。
     attachments_admin_only: 仅帖子管理员和群组管理员可在此帖子中添加附件
   group:
@@ -685,14 +685,6 @@ zh_CN:
     reset_email_timeframe: 邮件可能需要最多 5 分钟才能送达。如果未收到，请务必检查您的垃圾邮件文件夹。
     length_restriction: 密码长度必须至少为 8 个字符。
     forbidden_passwords: 为了保障您的账户安全，禁止使用“password”等常见密码。
-  task_mailer:
-    task_due_reminder:
-      subject: 任务提醒：%{name}
-      greeting: 您好 %{name}，以下任务的截止日期为 %{due}：
-      view_task: 在 %{site_name} 上查看
-      update_or_comment: 如果您已完成此任务，请勾选。如果尚未完成，请分享进度更新。
-      due_today: 今天
-      due_in_count_days: 用 %{count} 天
   group_mailer:
     resend: 提醒：%{member} 正在等待您加入 %{group_name}
     destroy_warning:
@@ -707,13 +699,13 @@ zh_CN:
       trial_expired_warning: 您的 Loomio 群组“%{group}”试用期已于 %{expired_days} 天前到期。
       trial_catch_up_warning: 一段时间前，群组“%{group}”开通了 Loomio 试用。我们正在清理旧的试用数据，已将该群组标记为待删除。
       subscription_canceled: 群组“%{group}”的订阅已取消。我们已将该群组标记为待删除，目前无法访问。
-      restore_or_export_before_deletion: "如需我们恢复访问权限或导出群组数据的副本，请立即回复此邮件。您的群组将在 %{days} 天后被永久删除。"
-      unavailable_subject: "您的 Loomio 群组目前无法访问"
+      restore_or_export_before_deletion: 如需我们恢复访问权限或导出群组数据的副本，请立即回复此邮件。您的群组将在 %{days} 天后被永久删除。
+      unavailable_subject: 您的 Loomio 群组目前无法访问
       requested_unavailable: "%{requestor} 已停用您的 Loomio 群组“%{group}”的访问权限。"
       trial_expired_unavailable: "“%{group}”的 Loomio 试用已于 %{expired_days} 天前到期。该群组目前无法访问。"
-      trial_catch_up_unavailable: "一段时间前，“%{group}”开通了 Loomio 试用。我们正在整理旧试用群组，该群组目前无法访问。"
+      trial_catch_up_unavailable: 一段时间前，“%{group}”开通了 Loomio 试用。我们正在整理旧试用群组，该群组目前无法访问。
       subscription_canceled_unavailable: "“%{group}”的订阅已取消。该群组目前无法访问。"
-      restore_or_export: "您的群组数据不会自动永久删除。如果您希望我们恢复访问权限或导出群组数据副本，请回复此邮件。"
+      restore_or_export: 您的群组数据不会自动永久删除。如果您希望我们恢复访问权限或导出群组数据副本，请回复此邮件。
       trial_expired_process: 您的群组已被标记为删除，因此暂时无法使用。如果您仍然希望群组能够继续讨论和决策，现在重新开始还不算晚。如果您想申请延长试用期、升级到付费订阅或需要更多时间导出数据，请立即回复此邮件。您的群组将在 %{grace_days} 天后被永久删除。
       trial_expired: 您的 Loomio 群组“%{group}”已处于试用期至少 60 天，试用期已过期。该群组将在 %{days} 天后被永久删除。
       usage_heading: 组数据汇总：

@@ -27,35 +27,21 @@ fi:
     newsletter_intro: Haluatko kuulla Loomio-tiimin uusista ominaisuuksista, asiakashaastatteluista, tapaustutkimuksista ja tiedotteista?
     intro: Tämä on helppoa — täytä lomake ja aloita ilmainen kokeilu
   tasks:
-    tasks: Tehtävät
-    your_tasks: Sinun tehtäväsi
-    permission_denied: Sinulla ei ole lupaa päivittää tätä tehtävää
-    due_date: Eräpäivä
-    send_reminder: Lähetä muistutus (jos sitä ei ole tehty)
-    no_reminder: Ei muistutusta
-    on_due_date: Eräpäivänä
-    1_day_before: 1 päivää ennen
-    2_day_before: 2 päivää ennen
-    3_day_before: 3 päivää ennen
-    7_day_before: 7 päivää ennen
-    add_due_date: Lisää eräpäivä
-    task_updated_done: Tehtävä merkitty suoritetuksi!
-    task_updated_not_done: Tehtävä merkitty tekemättä
-    no_tasks_assigned: Sinulle ei ole määrätty tehtäviä
-    task_placeholder: Syötä tehtävä ja {'@'}mainitse joku, jolle haluat sen antaa
     status_todo: Tekemättä
     status_done: Tehty
-    due_any: Mikä tahansa eräpäivä
-    due_overdue: Myöhässä
-    due_next_7_days: Seuraavat 7 päivää
-    due_later: Myöhemmin
-    due_none: Ei eräpäivää
     assigned_anyone: Kuka tahansa
     assigned_me: Minulle osoitetut
     search_members: Etsi jäseniä
-    search_tasks: Etsi tehtäviä
-    no_open_tasks: Sinulla ei ole avoimia tehtäviä.
-    no_matching_tasks: Mikään tehtävä ei vastaa suodattimiasi.
+    tasks: Tarkistuslistat
+    your_tasks: Omat tarkistuslistat
+    permission_denied: Sinulla ei ole oikeutta päivittää tätä tarkistuslistan kohtaa
+    task_placeholder: Lisää tarkistuslistan kohta ja {'@'}mainitse joku tarvittaessa
+    status_dismissed: Ohitettu
+    search_tasks: Hae tarkistuslistoista
+    no_open_tasks: Sinulla ei ole avoimia tarkistuslistan kohtia
+    no_matching_tasks: Yksikään tarkistuslistan kohta ei vastaa suodattimia
+    no_tasks_assigned: Sinulle ei ole osoitettu tarkistuslistan kohtia
+    progress_label: "{done} / {total} tehty"
   templates:
     template_gallery: Malli galleria
     title_template: "%{title} Malli"
@@ -378,6 +364,7 @@ fi:
       export_json: Vie JSON-tiedosto
       import_json: Tuo JSON-tiedosto
       save_as_template: Tallenna mallina
+      dismiss: Ohita
     formatting_help:
       label: Muotoilu
       title: Opi käyttämään Markdownia tekstin muotoiluun
@@ -1258,7 +1245,6 @@ fi:
     bullet_list: Lista
     number_list: Numeroitu luettelo
     check_list: Tarkistuslista
-    task_list: Tehtävälista
     reset: Nollaa
     text_color: Tekstin väri
     background_color: Taustaväri
@@ -1280,6 +1266,7 @@ fi:
     upload_failed: Lataus epäonnistui
     confirm_discard: Haluatko varmasti hylätä tekemäsi muutokset?
     discard_draft: Hylkää luonnos
+    task_list: Tarkistuslista
   cover_photo_form:
     heading: Uusi kansikuva
     upload_link: Lataa uusi kansikuva
@@ -3435,13 +3422,13 @@ fi:
     people: Ihmiset
     recently_online: Äskettäin paikalla
     recently_online_count: "{count} äskettäin paikalla"
-    your_tasks: Sinun tehtäväsi
     tasks_todo_count: "{count} tekemättä"
     bookmarks_saved_count: "{count} tallennettu"
     search_people: Etsi ihmisiä
     direct_thread: Suora ketju
     view_profile: Näytä profiili
     no_people_found: Ihmisiä ei löytynyt
+    your_tasks: Omat tarkistuslistat
   group_settings_panel:
     group_administration: Ryhmän hallinta
     your_membership: Jäsenyytesi
@@ -3465,9 +3452,9 @@ fi:
     privacy_description: Hallitse, kuka näkee ryhmän ja miten siihen liitytään
     permissions_description: Valitse, mitä jäsenet ja ylläpitäjät voivat tehdä tässä ryhmässä
     features: Ominaisuudet
-    features_description: Ota käyttöön tai poista käytöstä valinnaisia ryhmäominaisuuksia, kuten Kalenteri ja Tehtävät
     calendar_feature_description: Näytä ryhmän kalenteri ja ulkoiset kalenterisyötteet
-    tasks_feature_description: Näytä ryhmän tehtävät-välilehti tehtävien seuraamiseen
+    features_description: Ota käyttöön tai poista käytöstä valinnaisia ryhmän ominaisuuksia, kuten Kalenteri ja Tarkistuslistat
+    tasks_feature_description: Näytä ryhmän Tarkistuslistat-välilehti tarkistuslistan kohtien seurantaan
   pagination:
     page_of: Sivu {page}/{total}
     previous_page: Edellinen sivu

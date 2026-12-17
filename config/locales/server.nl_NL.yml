@@ -156,7 +156,7 @@ nl_NL:
       title: Ongeautoriseerd
     new_account_trial_group_limit: Nieuwe accounts zijn beperkt tot één groep. Neem contact op met de supportafdeling als u meer groepen nodig heeft.
     direct_thread_anonymous_poll: Een discussie met een anonieme peiling kan niet worden omgezet in een directe discussie
-    invitation_rate_limit_reached_contact_support: "De uitnodigingslimiet is bereikt. Neem contact op met de ondersteuning."
+    invitation_rate_limit_reached_contact_support: De uitnodigingslimiet is bereikt. Neem contact op met de ondersteuning.
     subscription_thread_limit_reached: Deze organisatie heeft de limiet voor discussies bereikt. Upgrade je abonnement om Loomio te blijven gebruiken.
     attachments_admin_only: Alleen threadadmins en groepsadmins kunnen bijlagen aan deze thread toevoegen
   group:
@@ -444,14 +444,6 @@ nl_NL:
     reset_email_timeframe: Het kan tot 5 minuten duren voordat de e-mail binnenkomt. Als het niet in je postvak in verschijnt, controleer dan voor de zekerheid even je spammap.
     length_restriction: Wachtwoorden moeten minimaal 8 tekens lang zijn.
     forbidden_passwords: Veelvoorkomende wachtwoorden als "wachtwoord" zijn niet toegestaan om je account veilig te houden.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Taakherinnering: %{name}'
-      greeting: 'Hallo %{name}, de volgende taak moet %{due} zijn:'
-      view_task: Bekijk op %{site_name}
-      update_or_comment: Als je deze taak al hebt voltooid, vink deze dan af. Als het niet compleet is, deel dan een voortgangsupdate.
-      due_today: Vandaag
-      due_in_count_days: over %{count} dagen
   group_mailer:
     resend: 'HERINNERING: %{member} wacht op jou om mee te doen met %{group_name}'
     destroy_warning:
@@ -466,13 +458,13 @@ nl_NL:
       trial_expired_warning: De proefperiode voor je Loomio-groep "%{group}" is %{expired_days} dagen geleden verlopen.
       trial_catch_up_warning: Enige tijd geleden is er een Loomio-proefperiode gestart voor de groep ‘%{group}’. We ruimen oude proefgegevens op en hebben de groep gemarkeerd voor verwijdering.
       subscription_canceled: Het abonnement voor de groep ‘%{group}’ is opgezegd. We hebben de groep gemarkeerd voor verwijdering en deze is momenteel niet beschikbaar.
-      restore_or_export_before_deletion: "Beantwoord deze e-mail direct als je wilt dat we de toegang herstellen of een kopie van je groepsgegevens exporteren. Je groep wordt over %{days} dagen definitief verwijderd."
-      unavailable_subject: "Je Loomio-groep is niet beschikbaar"
+      restore_or_export_before_deletion: Beantwoord deze e-mail direct als je wilt dat we de toegang herstellen of een kopie van je groepsgegevens exporteren. Je groep wordt over %{days} dagen definitief verwijderd.
+      unavailable_subject: Je Loomio-groep is niet beschikbaar
       requested_unavailable: "%{requestor} heeft je Loomio-groep ‘%{group}’ ontoegankelijk gemaakt."
-      trial_expired_unavailable: "De Loomio-proefperiode voor ‘%{group}’ verliep %{expired_days} dagen geleden. De groep is niet beschikbaar."
-      trial_catch_up_unavailable: "Voor ‘%{group}’ is enige tijd geleden een Loomio-proefperiode gestart. We ruimen oude proefgroepen op. De groep is nu niet beschikbaar."
-      subscription_canceled_unavailable: "Het abonnement voor ‘%{group}’ is opgezegd. De groep is niet beschikbaar."
-      restore_or_export: "De gegevens van je groep worden niet automatisch definitief verwijderd. Beantwoord deze e-mail als je wilt dat we de toegang herstellen of een kopie van de gegevens van je groep exporteren."
+      trial_expired_unavailable: De Loomio-proefperiode voor ‘%{group}’ verliep %{expired_days} dagen geleden. De groep is niet beschikbaar.
+      trial_catch_up_unavailable: Voor ‘%{group}’ is enige tijd geleden een Loomio-proefperiode gestart. We ruimen oude proefgroepen op. De groep is nu niet beschikbaar.
+      subscription_canceled_unavailable: Het abonnement voor ‘%{group}’ is opgezegd. De groep is niet beschikbaar.
+      restore_or_export: De gegevens van je groep worden niet automatisch definitief verwijderd. Beantwoord deze e-mail als je wilt dat we de toegang herstellen of een kopie van de gegevens van je groep exporteren.
       trial_expired_process: Je groep is niet beschikbaar zolang deze is gemarkeerd voor verwijdering. Als je je groep toch een plek wilt bieden om te discussiëren en beslissingen te nemen, is het nog niet te laat om de groep opnieuw te starten. Beantwoord deze e-mail direct als je de proefperiode wilt verlengen, wilt overstappen op een betaald abonnement of meer tijd nodig hebt om de gegevens te exporteren. Je groep wordt over %{grace_days} dagen definitief verwijderd.
       trial_expired: Je Loomio-groep "%{group}" heeft een verlopen proefperiode van minimaal 60 dagen. Deze wordt na %{days} dagen definitief verwijderd.
       usage_heading: 'Samenvatting van de groepsgegevens:'

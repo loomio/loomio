@@ -1,6 +1,6 @@
 ---
 title: Grupos
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,11 +8,11 @@ translated:
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: a7e3dd7c69a0ec67
   administration-facilitation-and-moderation-code-of-conduct: ad06647bcc99711c
-  group-features: 4827aae4f68f3575
+  group-features: a5de5823290fe013
 title_source: 39bbb719fa2b9d22
 title_generated: 053f0755eeb3d882
 ---
@@ -38,7 +38,7 @@ Se você está preparando um novo grupo, consulte [Apresentando o Loomio ao seu 
 Os admins do grupo podem ativar ou desativar abas opcionais do grupo em **Configurações → Recursos**:
 
 - **Calendário** (desativado por padrão): ativa o [calendário do grupo](/en/user_manual/groups/calendar), assinaturas de feeds de calendário e feeds de calendário externos, além de incluir o calendário do grupo no Painel dos membros.
-- **Tarefas** (ativado por padrão): exibe ou oculta a aba [Tarefas](/en/user_manual/discussions/tasks) do grupo. Se nenhum dos grupos de um membro tiver Tarefas ou Calendário ativado, essa aba também ficará oculta no Painel dele.
+- **Checklists** (ativado por padrão): exibe ou oculta a aba [Checklists](/en/user_manual/discussions/tasks) do grupo. Se nenhum dos grupos de um membro tiver Checklists ou Calendário ativado, essa aba também ficará oculta no Painel dele.
 
 ![Configurações de recursos do grupo](settings/group_features.png)
 

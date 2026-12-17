@@ -1,14 +1,14 @@
 ---
 title: Kurzer Rundgang
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: b7289601c5ba4dc7
   group-page: a28445e2be052c68
-  tabs: 6765a52f8f27db98
+  tabs: fe3e3cf012969f9e
   sidebar: 66e08fc21fd1ef68
   user-settings: 2469346f3aad148b
   notifications: d9b2b36d8caf5b89
@@ -53,7 +53,7 @@ Die Navigationskarten unter der Gruppenbeschreibung zeigen:
 - **Abstimmungen**: Offene und beendete Abstimmungen in der Gruppe, einschließlich derer, bei denen deine Stimme noch aussteht.
 - **Mitglieder**: Die Personen, die zur Gruppe gehören, mit einer Verknüpfung zum Einladen neuer Mitglieder.
 - **Dokumente**: Dateien, die in Diskussionen, Kommentaren, Vorschlägen und Abstimmungen innerhalb der Gruppe angehängt wurden. So kannst du ein Dokument finden, ohne dich daran erinnern zu müssen, wo es geteilt wurde.
-- **Aufgaben**: Offene und erledigte Aufgaben in der Gruppe, mit Filtern für Status, Fälligkeitsdatum, zugewiesene Person und Schlagwörter.
+- **Checklisten**: Offene, erledigte und verworfene Checklistenpunkte in nicht gesperrten Threads in der gesamten Gruppe, mit Filtern für Status, zugewiesene Person und Schlagwörter.
 - **Lesezeichen**: Diskussionen, Kommentare, Abstimmungen, Stimmen und Fazits, die du in der Gruppe mit einem Lesezeichen versehen hast.
 - **Einstellungen**: Gruppenverwaltung, Mitgliedschaftsoptionen, Benachrichtigungseinstellungen, Integrationen und Datenexport.
 

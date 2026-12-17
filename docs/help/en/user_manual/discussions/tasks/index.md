@@ -1,41 +1,72 @@
 <!-- translation-section: introduction -->
 
-# Assign and track tasks
+# Checklists
 
-Use tasks in threads and comments to name an action, assign it to someone, set a due date, and track whether it is complete.
+Checklists let you add interactive checkboxes inside discussions, comments, polls, and outcomes, then view open items across a group or assigned to you.
 
-<!-- translation-section: add-a-task -->
+Checklists live inside your posts rather than in a separate task manager. Their sweet spot is keeping agreed follow-ups next to the context where they were decided — such as meeting minutes, next steps in a poll outcome, event preparation lists, or recording who volunteered for an action.
 
-## Add a task
+<!-- translation-section: add-a-checklist -->
 
-While writing a thread or comment, expand the formatting toolbar and click **Task list**. Type the action beside the checkbox.
+## Add a checklist
+
+While writing a discussion, poll, outcome, or comment, expand the formatting toolbar and select **Checklist**, then type each item beside its checkbox.
 
 ![](tasklist1.png)
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+If you write in Markdown, you can create checklists directly using standard checkbox syntax:
 
-## Name and assign the task to a person
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-Use an @mention in the task to assign it to a group member. An **Add due date** button appears once the task has an assignee.
+Mention a group member with **@** inside a checklist item to assign it to them. Mentioning someone notifies them as usual and adds the item to their personal **Checklists** view.
 
 ![](tasklist2.png)
 
-Open **Tasks** on **All groups** to see tasks assigned to you across your groups, or open **Tasks** on a group page to view tasks in that group. Tasks are grouped by thread or poll, and you can filter them by status (**To do**, **Done**, or **All**), due date (**Overdue**, **Next 7 days**, **Later**, or **No due date**), assignee (on a group page), subgroup, category tag, or search.
+<!-- translation-section: checklists-views -->
+
+## Checklists views
+
+Loomio gathers checklist items from unlocked threads into two views, grouped by the thread, poll, or comment they belong to:
+
+- **All groups → Checklists** shows checklist items across your groups where you are **@mentioned**.
+- **Group page → Checklists** shows checklist items across the group (and optionally subgroups), with filters for status (**To do**, **Done**, **Dismissed**, or **All**), person, subgroup, category tag, and search.
+
+Each item links straight back to the source post so you can read the surrounding context. When a thread is locked, its checklist items drop out of active Checklists views automatically while remaining intact in the thread.
+
+Group admins can turn the Checklists tab on or off in **Settings → Features**.
 
 ![](task_list.png)
 
-<!-- translation-section: set-a-reminder -->
+<!-- translation-section: working-with-items -->
 
-## Set a reminder
-
-Click **Add due date** to choose a due date and when Loomio should email the assignee a reminder. You can also remove an existing due date from this dialog.
-
-![](taskreminderform.png)
-
-<!-- translation-section: mark-it-as-done -->
-
-## Mark it as done
+## Completing, dismissing, and editing items
 
 ![](taskdone.png)
 
-Click the checkbox beside a task to mark it as done. You can do this while editing the text, while reading it if you are the assignee, or from the **Tasks** page. Click it again to reopen the task.
+Checklist items have three states, all stored directly in the post's content:
+
+- **Open (`[ ]`):** appears under **To do** and counts toward the open items badge.
+- **Done (`[x]`):** select the checkbox beside an item while editing, while reading the post, or from the **Checklists** view. Select it again to reopen the item.
+- **Dismissed (`[-]`):** select **Dismiss** on an open item in the **Checklists** view when an item is no longer needed. The item stays visible in the post as struck-through rather than erasing meeting notes, and no longer counts as open. Select **Restore** in the **Checklists** view (or select its dismissed box in the post) to reopen it.
+
+### Permissions and history
+
+- **Ticking or dismissing:** Anyone who can edit the post — or anyone **@mentioned** in that checklist item — can mark it done, reopen it, or dismiss it. This means someone assigned an item in another member's comment can complete or dismiss it without needing permission to edit that comment.
+- **Editing or deleting:** On the **Checklists** view, select **Edit** on a card to modify or delete checklist items in the source discussion, poll, or comment. The **Edit** button appears only when you have permission to edit that post.
+- **Revision history:** Because checklist states live in the post's content, ticking, dismissing, editing, or deleting an item is recorded in the post's revision history.
+
+Checklists also carry through to email notifications (`☐`, `☑`, `⊘`), chat integrations, and Markdown exports.
+
+<!-- translation-section: intended-limits -->
+
+## Intended limits
+
+Checklists are intentionally lightweight so Loomio stays focused on discussion and decision-making rather than becoming a project management system.
+
+- There are no due dates, automated reminder emails, priorities, dependencies, Kanban boards, or recurring task workflows.
+- Checklists work best for short lists of concrete follow-ups tied to a thread or decision.
+- If your team needs project or sprint tracking, keep the decision and high-level outcome in Loomio and link to your dedicated project-management tool. See [Integrations](/en/user_manual/integrations) for how Loomio fits alongside other tools.
