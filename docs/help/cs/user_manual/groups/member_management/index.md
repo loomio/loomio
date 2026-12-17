@@ -1,35 +1,41 @@
 ---
 sections:
-  introduction: bc7d2de9abc2ea86
-  administering-your-group: 7ae1b105c20977fc
-  managing-subgroups: 2e4bdee3283e8ef8
-  removing-members: d70807bdd968d594
+  introduction: 560d611ab45e50e2
+  administering-your-group: e0c9239263131492
+  managing-subgroups: 966bb5bd7e4ca6fb
+  removing-members: 427303277a0ecb7f
   leaving-group: 69332aeda981c679
   set-title: eb9a52e3d6c21d43
   member-email-addresses: 0e800419a7bdacc6
 generated:
-  introduction: ebbe5c9aff5863b0
-  administering-your-group: f9ee068832872f3c
-  managing-subgroups: 83931e324c2f492b
-  removing-members: fcc191275279485d
+  introduction: 896f8daf2906a8d3
+  administering-your-group: 7f70db2717974a5f
+  managing-subgroups: 673d71910d850e1a
+  removing-members: 8ac1938d17027e90
   leaving-group: 38b98e101097c3f4
   set-title: b25b42b0d4dbb12c
   member-email-addresses: e5feda46fbca3996
 title: Správa členů
 title_source: 23ac3a7fe9ee72a2
 title_generated: c8fadb66d28d2cd1
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
 
 # Správa členů
 
-Správci skupiny spravují členy na kartě **Členové** na stránce skupiny. Otevři nabídku akcí vedle člena a nastav jeho označení, přiděl mu roli správce skupiny nebo delegáta, případně ho odeber ze skupiny.
+Na kartě **Členové** na stránce skupiny můžeš zobrazit seznam členů, filtrovat a vyhledávat lidi a spravovat nastavení členství:
+
+- **[Role a oprávnění](/en/user_manual/groups/settings/permissions):** Přiděl roli **Správce**, **Moderátor** nebo **Člen** z nabídky akcí dané osoby a porovnej, co jednotlivé role mohou dělat.
+- **[Pozvání lidí](/en/user_manual/groups/inviting_people):** Pozvi nové členy e-mailem nebo sdíleným odkazem, znovu pošli nevyřízené pozvánky a zkontroluj žádosti o vstup.
+- **[Delegovaní hlasující](/en/user_manual/groups/delegated_voters):** Označ členy jako delegáty, aby je bylo možné pozvat jako hlasující skupinu.
+- **[Vážené hlasování](/en/user_manual/polls/weighted_voting):** Pomocí **Upravit váhy hlasů** nastav výchozí váhy hlasů pro členy.
+- **Označení, e-maily a odebírání:** Nastav označení členů, vyhledávej podle e-mailové adresy nebo odeber lidi ze skupiny pomocí níže uvedených akcí.
 
 ![Nabídka akcí člena na stránce členů skupiny Oatmilk Cooperative](member_management.png)
 
@@ -37,13 +43,13 @@ Správci skupiny spravují členy na kartě **Členové** na stránce skupiny. O
 
 ## Správa skupiny
 
-Skupina v Loomiu má dvě role: **člen** a **správce skupiny**.
+Skupina v Loomiu má tři role: **správce skupiny**, **moderátor** a **člen**. Úplné porovnání toho, co jednotlivé role mohou dělat, najdeš na stránce [Role a oprávnění](/en/user_manual/groups/settings/permissions).
 
-Správci skupiny mohou přidávat a odebírat členy, spravovat oprávnění členů, měnit nastavení soukromí skupiny, spravovat předplatné, zobrazovat e-mailové adresy členů a exportovat data skupiny.
+Správci skupiny mohou přidávat a odebírat členy, spravovat oprávnění členů, měnit nastavení soukromí skupiny, spravovat předplatné, zobrazovat e-mailové adresy členů a exportovat data skupiny. Moderátoři mohou zakládat vlákna a ankety a moderovat jakékoli vlákno nebo komentář ve skupině, aniž by měli oprávnění ke správě skupiny.
 
-Osoba, která skupinu vytvoří, se ve výchozím nastavení stává správcem skupiny. Doporučujeme mít alespoň dva správce skupiny, aby ji vždy mohl někdo spravovat. Skupina může mít tolik správců, kolik potřebuješ.
+Osoba, která skupinu vytvoří, se ve výchozím nastavení stává správcem skupiny. Doporučujeme mít alespoň dva správce skupiny, aby ji vždy mohl někdo spravovat. Skupina může mít tolik správců a moderátorů, kolik potřebuješ.
 
-Chceš-li členovi přidělit roli správce skupiny, otevři nabídku akcí vedle jeho jména na kartě **Členové** a vyber **Jmenovat správcem**.
+Chceš-li změnit něčí roli, otevři nabídku akcí vedle jeho jména na kartě **Členové** a vyber **Člen**, **Moderátor** nebo **Správce**.
 
 ![Akce Jmenovat správcem v nabídce člena](member_make_admin.png)
 
@@ -53,11 +59,11 @@ Chceš-li členovi přidělit roli správce skupiny, otevři nabídku akcí vedl
 
 Správci nadřazené skupiny se mohou připojit k libovolné podskupině, která není tajná, a poté se nastavit jako správci této podskupiny.
 
-Na stránce podskupiny vyber **Připojit se ke skupině**.
+Na stránce podskupiny vyber **Přidat se ke skupině**.
 
-![Tlačítko Připojit se ke skupině v uzavřené podskupině Oatmilk Cooperative](member_join_subgroup.png)
+![Tlačítko Přidat se ke skupině v uzavřené podskupině Oatmilk Cooperative](member_join_subgroup.png)
 
-Po připojení k podskupině otevři nabídku akcí vedle svého jména na kartě **Členové** a vyber **Nastavit jako správce**.
+Po připojení k podskupině otevři nabídku akcí vedle svého jména na kartě **Členové** a vyber **Správce**.
 
 >[!Note]
 >Toto neplatí pro [podskupiny s nastavením **Tajná**](/en/user_manual/groups/subgroups#permissions).
@@ -65,6 +71,8 @@ Po připojení k podskupině otevři nabídku akcí vedle svého jména na kart�
 <!-- translation-section: removing-members -->
 
 ## Odebírání členů
+
+Správci skupiny mohou ze skupiny odebrat kohokoli. Moderátoři, kteří mají oprávnění zvát členy a schvalovat žádosti o vstup, mohou také odebírat běžné členy a rušit nevyřízené pozvánky, ale správce skupiny nebo moderátory mohou odebrat pouze správci skupiny.
 
 Chceš-li někoho odebrat, otevři nabídku akcí vedle jeho jména a vyber **Odebrat ze skupiny**.
 

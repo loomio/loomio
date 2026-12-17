@@ -2,17 +2,19 @@
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
+  group-features: e60e78f86e48e357
 generated:
   introduction: d592b0694ea8aeac
   administration-facilitation-and-moderation-code-of-conduct: 16d1e7728c593be8
+  group-features: 81b53bdc6f18d1dc
 title: Grupės
 title_source: 39bbb719fa2b9d22
 title_generated: 12f6248e52931439
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -28,6 +30,17 @@ Gali pritaikyti savo grupės puslapį – pridėti pavadinimą, aprašymą, logo
 Kad pradėtum, [sukurk grupę](/en/user_manual/groups/starting_a_group), pasirink jos [privatumo nustatymus](/en/user_manual/groups/settings/privacy) ir [pakviesk žmones](/en/user_manual/groups/inviting_people).
 
 Jei ruoši naują grupę, žr. [„Loomio“ pristatymas tavo grupei](/en/user_manual/overview/introducing_loomio), kur pateikta praktinė veiksmų seka nuo pirmosios užduoties pasirinkimo iki išvados užfiksavimo.
+
+<!-- translation-section: group-features -->
+
+## Grupės funkcijos
+
+Grupės administratoriai gali įjungti arba išjungti pasirenkamas grupės korteles skiltyje **Nustatymai → Funkcijos**:
+
+- **Kalendorius** (pagal numatytuosius nustatymus išjungta): įjungia [grupės kalendorių](/en/user_manual/groups/calendar), kalendoriaus srautų prenumeratas ir išorinius kalendoriaus srautus bei įtraukia grupės kalendorių į narių suvestines.
+- **Užduotys** (pagal numatytuosius nustatymus įjungta): rodo arba slepia grupės kortelę [Užduotys](/en/user_manual/discussions/tasks). Jei nė vienoje iš nario grupių nėra įjungtos Užduotys arba Kalendorius, ta kortelė slepiama ir jo suvestinėje.
+
+![Grupės funkcijų nustatymai](settings/group_features.png)
 
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 

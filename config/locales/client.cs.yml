@@ -879,6 +879,15 @@ cs:
       group: Odebrat ze skupiny
       poll: Odebrat z %{pollType}
     cancel_invitation: Zrušit pozvánku
+    role_heading: Role
+    roles:
+      member: Člen
+      moderator: Moderátor
+      admin: Správce
+    role_messages:
+      member: "%{name} má nyní roli člena"
+      moderator: "%{name} má nyní roli moderátora"
+      admin: "%{name} má nyní roli správce"
   notification_nouns:
     comment: komentář
     discussion: diskuse
@@ -928,6 +937,7 @@ cs:
       user_mentioned: "%{actor} tě zmiňuje v: %{title}"
       group_mentioned: "%{actor} zmiňuje skupinu v: %{title}"
       user_reminded: "%{actor} ti připomíná hlasování v: %{title}"
+      new_moderator: "%{actor} ti uděluje roli moderátora v %{title}"
     with_title:
       unknown_sender: Zkontroluj prosím e-mail od neznámého odesílatele
       comment_replied_to: "%{actor} ti odpovídá v: %{title}"
@@ -969,6 +979,7 @@ cs:
       user_mentioned: "%{actor} tě zmiňuje v: %{title}"
       group_mentioned: "%{actor} zmiňuje skupinu v: %{title}"
       user_reminded: "%{actor} ti připomíná hlasování v: %{title}"
+      new_moderator: "%{actor} ti uděluje roli moderátora v %{title}"
     without_title:
       unknown_sender: Zkontroluj prosím e-mail od neznámého odesílatele
       discussion_announced: "%{actor} tě zve do diskuse"
@@ -1238,6 +1249,9 @@ cs:
       modal_title: Vybrat členy skupiny
     flash:
       success: Odesláno %{count} oznámení
+    only_admins_or_moderators_can_announce: Upozornit celou skupinu mohou jen správci a moderátoři
+    only_admins_or_moderators_can_invite: Pozvat hosty mohou jen správci a moderátoři
+    only_admins_or_moderators_can_announce_or_invite: Upozornit celou skupinu nebo pozvat hosty mohou jen správci a moderátoři
   action_dock:
     add_to_timeline: Přidat na časovou osu
     remove_from_timeline: Odebrat z časové osy
@@ -1518,23 +1532,16 @@ cs:
     country_disclaimer: Země se určuje podle IP adresy uživatele a není příliš přesná. Ber ji jen jako orientační údaj.
   dashboard_welcome:
     title: Vítejte v Loomio
-    subtitle: Spusťte bezplatnou zkušební verzi pro svou skupinu nebo nejprve prozkoumejte
-      osobní ukázkovou skupinu.
+    subtitle: Spusťte bezplatnou zkušební verzi pro svou skupinu nebo nejprve prozkoumejte osobní ukázkovou skupinu.
     trial_title: Spustit bezplatnou zkušební verzi
-    trial_body: Vytvořte prostor pro svou skupinu, pozvěte kolegy nebo členy a učiňte
-      první skutečné rozhodnutí.
+    trial_body: Vytvořte prostor pro svou skupinu, pozvěte kolegy nebo členy a učiňte první skutečné rozhodnutí.
     trial_cta: Spustit bezplatnou zkušební verzi
     demo_title: Prozkoumat osobní ukázkovou skupinu
-    demo_body: Vyzkoušejte hlasování, vytváření anket a nastavení správce skupiny ve
-      své vlastní soukromé kopii.
+    demo_body: Vyzkoušejte hlasování, vytváření anket a nastavení správce skupiny ve své vlastní soukromé kopii.
   demo_vote_modal:
     title: To je vše — hlasování je opravdu tak snadné.
-    signed_out_body: Prohlížíte si ukázkovou skupinu, takže tento hlas nebyl uložen.
-      Vytvořte si bezplatný účet a spusťte zkušební verzi se svou skupinou, nebo si
-      vše vyzkoušejte v soukromé kopii {groupName}.
-    signed_in_body: Chcete si to vyzkoušet doopravdy? Otevřete si vlastní soukromou
-      kopii {groupName}, kde můžete hlasovat, zakládat ankety a testovat nástroje správce
-      skupiny.
+    signed_out_body: Prohlížíte si ukázkovou skupinu, takže tento hlas nebyl uložen. Vytvořte si bezplatný účet a spusťte zkušební verzi se svou skupinou, nebo si vše vyzkoušejte v soukromé kopii {groupName}.
+    signed_in_body: Chcete si to vyzkoušet doopravdy? Otevřete si vlastní soukromou kopii {groupName}, kde můžete hlasovat, zakládat ankety a testovat nástroje správce skupiny.
     open_private_copy: Otevřít moji soukromou kopii
     start_trial: Spustit bezplatnou zkušební verzi
   dashboard_cards:
@@ -1879,6 +1886,14 @@ cs:
       group_updated: Skupina aktualizována
       logo_removed: Logo odstraněno
       cover_photo_removed: Úvodní fotka odstraněna
+    permissions_explanation_roles: |
+      Skupiny mají tři role: správce skupiny, moderátor a člen.
+      Správci skupiny řídí nastavení skupiny a role. Moderátoři mohou zakládat vlákna a ankety a moderovat jakékoli vlákno nebo komentář ve skupině. Pomocí nastavení níže urči, co mohou dělat členové.
+    who_can_add_members: Kdo může zvát členy a schvalovat žádosti
+    who_can_add_members_help: Vyber, které role mohou zvát lidi do této skupiny a posuzovat žádosti o připojení. Moderátoři s tímto oprávněním mohou také odebírat běžné členy.
+    role_option_members: Všichni členové
+    role_option_moderators: Moderátoři a správci skupiny
+    role_option_admins: Jen správci skupiny
   group_export_modal:
     title: Exportovat data skupiny
     body: |
@@ -2677,6 +2692,8 @@ cs:
     last_seen: Poslední aktivita %{date}
     invited_by_name: Pozvánka od %{name}
     accepted: Členové
+    moderators: Moderátoři
+    moderator: Moderátor
   polls_panel:
     new_poll: Nová anketa
     any_type: Všechny typy

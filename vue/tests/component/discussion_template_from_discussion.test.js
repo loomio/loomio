@@ -40,7 +40,7 @@ let source, group, topic, creationItem, wrapper;
 beforeEach(() => {
   vi.clearAllMocks();
   mocks.signedIn = true;
-  group = {id: 7, membersCanCreateTemplates: false, adminsInclude: () => true, membersInclude: () => true};
+  group = {id: 7, membersCanCreateTemplates: false, adminsInclude: () => true, adminsOrModeratorsInclude(u) { return this.adminsInclude(u); }, membersInclude: () => true};
   topic = {id: 8, newestFirst: true, maxDepth: 2, pollsOneAtATime: true,
     allowComments: false, allowReactions: false, commentLengthMax: 400, attachmentsAdminOnly: true, tags: ['Review', 'Reply tag']};
   creationItem = {tags: ['Review']};

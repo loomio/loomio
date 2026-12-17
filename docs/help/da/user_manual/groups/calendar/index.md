@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: c62d8e3cee8cc5b6
+  introduction: d9a67009bf19f01e
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: ce76ca8a37f6f6e4
+  introduction: 5b0720aebc61f3a3
   subscribe: 77ec7e9f5e8ee3ba
   privacy-and-updates: 69a64dfa06c44cd6
   views: 179d3d0dec95835e
@@ -16,11 +16,11 @@ generated:
 title: Kalender
 title_source: d5d0a30b517e3bea
 title_generated: 36f1504f51182fee
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Fanen **Kalender** samler din gruppes kommende begivenheder, afstemningsfrister,
 
 ![Gruppekalender i månedsvisning](group_calendar.png)
 
-Kalender er slået fra som standard, så grupper, der ikke har brug for den, beholder en enklere brugerflade. Gruppeadmins kan slå den til når som helst under **Indstillinger → Funktioner** (se [Gruppeindstillinger](/en/user_manual/groups/settings#group-features)).
+Kalender er slået fra som standard, så grupper, der ikke har brug for den, beholder en enklere brugerflade. Gruppeadmins kan slå den til når som helst under **Indstillinger → Funktioner** (se [Gruppefunktioner](/en/user_manual/groups#group-features)).
 
 <!-- translation-section: views -->
 

@@ -47,6 +47,15 @@ member_membership:
   admin: false
   created_at: <%= 30.days.ago %>
 
+moderator_membership:
+  user: moderator
+  group: group
+  token: modusertestgrouptoken1234567
+  accepted_at: <%= 30.days.ago %>
+  admin: false
+  moderator: true
+  created_at: <%= 30.days.ago %>
+
 admin_subgroup_other_membership:
   user: admin
   group: subgroup_other

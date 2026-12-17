@@ -15,7 +15,7 @@ export default {
   canAnnounce(topic) {
     if (topic.lockedAt) { return false; }
     if (topic.groupId) {
-      return topic.group().isEnabled() && (topic.group().adminsInclude(Session.user()) ||
+      return topic.group().isEnabled() && (topic.group().adminsOrModeratorsInclude(Session.user()) ||
         (topic.group().membersCanAnnounce && topic.group().membersInclude(Session.user())));
     } else {
       return topic.adminsInclude(Session.user());
@@ -27,7 +27,7 @@ export default {
     if (topic.lockedAt) { return false; }
     if (topic.groupId) {
       return topic.group().isEnabled() && !!topic.group().parentOrSelf().subscription?.allow_guests &&
-        (topic.group().adminsInclude(Session.user()) ||
+        (topic.group().adminsOrModeratorsInclude(Session.user()) ||
           (topic.group().membersCanAddGuests && topic.group().membersInclude(Session.user())));
     } else {
       return topic.adminsInclude(Session.user());

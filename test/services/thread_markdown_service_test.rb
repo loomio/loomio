@@ -74,8 +74,8 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
       assert_includes markdown, "- **Status:** Closed"
       assert_includes markdown, "- **Options:** Agree; Disagree"
       assert_includes markdown, "### Current results"
-      assert_match(/\| Agree\s+\| 1\s+\| 100%\s+\| 10%\s+\| #{@member.name}\s+\|/, markdown)
-      assert_match(/\| Not voted\s+\| 9\s+\|\s+\| 90%\s+\| .*#{@admin.name}.*\|/, markdown)
+      assert_match(/\| Agree\s+\| 1\s+\| 100%\s+\| 9%\s+\| #{@member.name}\s+\|/, markdown)
+      assert_match(/\| Not voted\s+\| 10\s+\|\s+\| 91%\s+\| .*#{@admin.name}.*\|/, markdown)
       assert_match(/^> \*\*#{@member.name}\*\* voted \*\*Agree\*\* · 2026-07-15 10:00 · #\d+\n>\n> It addresses the main concern\.$/, markdown)
       refute_includes markdown, "\n- Agree\n"
       refute_includes markdown, "**Response:**"
@@ -131,7 +131,7 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
     markdown = render(discussion.topic)
 
     assert_includes markdown, "| Option | Votes | % of votes cast | % of eligible voters | Voters |"
-    assert_match(/\| Agree\s+\| 1\s+\| 100%\s+\| 10%\s+\| #{@member.name}\s+\|/, markdown)
+    assert_match(/\| Agree\s+\| 1\s+\| 100%\s+\| 9%\s+\| #{@member.name}\s+\|/, markdown)
     assert_match(/\| Disagree\s+\| 0\s+\| 0%\s+\| 0%\s+\| No voters\s+\|/, markdown)
     refute_includes markdown, "#### Reactions"
     # Reactions end the item's header line, so they stay out of people's text.
@@ -183,8 +183,8 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
 
     PollService.close(poll: poll, actor: @admin)
     closed_markdown = render(discussion.topic)
-    assert_match(/\| Agree\s+\| 1\s+\| 100%\s+\| 10%\s+\| Anonymous\s+\|/, closed_markdown)
-    assert_match(/\| Not voted\s+\| 9\s+\|\s+\| 90%\s+\| Anonymous\s+\|/, closed_markdown)
+    assert_match(/\| Agree\s+\| 1\s+\| 100%\s+\| 9%\s+\| Anonymous\s+\|/, closed_markdown)
+    assert_match(/\| Not voted\s+\| 10\s+\|\s+\| 91%\s+\| Anonymous\s+\|/, closed_markdown)
     assert_equal 1, closed_markdown.scan(/^## Proposal: Detached anonymous check/).length
     refute_match(/^###? .* voted/, closed_markdown)
     refute_includes closed_markdown, @member.name

@@ -819,6 +819,15 @@ hu:
     revoke_admin: Adminjog visszavonása
     make_delegate: Legyen küldött
     revoke_delegate: Meghatalmazott visszavonása
+    role_heading: Szerepkör
+    roles:
+      member: Tag
+      moderator: Moderátor
+      admin: Admin
+    role_messages:
+      member: "%{name} mostantól tag"
+      moderator: "%{name} mostantól moderátor"
+      admin: "%{name} mostantól admin"
   notifications:
     header: Értesítések
     no_notifications: Nincsenek új értesítéseid
@@ -863,6 +872,7 @@ hu:
       user_reminded: "%{actor} emlékeztet, hogy szavazz erre: %{title}"
       thread_locked: "%{actor} zárolta a témát: %{title}"
       membership_request_declined: A(z) %{title} közösséghez való csatlakozási kérelmét elutasították
+      new_moderator: "%{actor} moderátorrá tett itt: %{title}"
     without_title:
       unknown_sender: Kérjük, tekintse át az ismeretlen feladótól kapott e-mailt
       group_announced: "%{actor} meghívott egy csoportba"
@@ -947,6 +957,7 @@ hu:
       user_reminded: "%{actor} emlékeztet, hogy szavazz erre: %{title}"
       thread_locked: "%{actor} zárolta a témát: %{title}"
       membership_request_declined: A(z) %{title} közösséghez való csatlakozási kérelmét elutasították
+      new_moderator: "%{actor} moderátorrá tett itt: %{title}"
   discussion_fork_actions:
     move: Mozgat
     moved: A megjegyzések áthelyezése eltarthat egy ideig
@@ -1134,6 +1145,9 @@ hu:
     inviting_guests_to_discussion: A vendégek nem tartoznak a csoportodhoz, és csak ehhez a beszélgetéshez férhetnek hozzá.
     topic_notification_history: Téma értesítési előzményei
     notification_history: Értesítési előzmények
+    only_admins_or_moderators_can_announce: Csak adminok és moderátorok értesíthetik az egész csoportot
+    only_admins_or_moderators_can_invite: Csak adminok és moderátorok hívhatnak meg vendégeket
+    only_admins_or_moderators_can_announce_or_invite: Csak adminok és moderátorok értesíthetik az egész csoportot vagy hívhatnak meg vendégeket
   action_dock:
     add_to_timeline: Add hozzá az idővonalhoz
     remove_from_timeline: Távolítsd el az idővonalról
@@ -1561,6 +1575,14 @@ hu:
     members_can_create_tags_help: A tagok új címkéket hozhatnak létre a témák és szavazások címkézésekor
     non_members_can_start_discussions: Nem tagok is indíthatnak beszélgetéseket
     non_members_can_start_discussions_help: Engedélyezze a nem tagok számára, hogy beszélgetést indítsanak a csoport egyik sablonjából
+    permissions_explanation_roles: |
+      A csoportokban három szerepkör van: csoportadmin, moderátor és tag.
+      A csoportadminok kezelik a csoport beállításait és szerepköreit. A moderátorok szálakat és szavazásokat indíthatnak, és moderálhatnak bármely szálat vagy hozzászólást a csoportban. Az alábbi beállításokkal szabályozhatod, mit tehetnek a tagok.
+    who_can_add_members: Ki hívhat meg tagokat és hagyhat jóvá kérelmeket
+    who_can_add_members_help: Válaszd ki, mely szerepkörök hívhatnak meg másokat a csoportba és bírálhatják el a csatlakozási kérelmeket. Az ezzel a jogosultsággal rendelkező moderátorok tagokat is eltávolíthatnak.
+    role_option_members: Minden tag
+    role_option_moderators: Moderátorok és csoportadminok
+    role_option_admins: Csak csoportadminok
   group_export_modal:
     title: Csoport adatok letöltése
     body: <p>A csoport adatainak másolatát bármikor letöltheti. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Tudj meg többet.</a></p><p> A kitöltése a csoport méretétől függően néhány percet vesz igénybe. Ha készen áll, e-mailben kap egy linket a fájl letöltéséhez.</p>
@@ -2290,6 +2312,8 @@ hu:
     delegates: Küldöttek
     edit_vote_weights: Szavazati súlyok szerkesztése
     vote_weights_are_defaults: Ezek az alapértelmezett szavazati súlyok az új szavazatokra vonatkoznak. Az itt végrehajtott változtatások nem befolyásolják a már kiadott szavazati súlyokat.
+    moderators: Moderátorok
+    moderator: Moderátor
   polls_panel:
     new_poll: Új szavazás
     any_type: Minden típus
@@ -3401,23 +3425,16 @@ hu:
     invite_people_via_email: küldhetsz meghívókat e-mailben
   dashboard_welcome:
     title: Üdvözlünk a Loomióban
-    subtitle: Indíts ingyenes próbaidőszakot a csoportodnak, vagy fedezz fel előbb egy
-      saját példacsoportot.
+    subtitle: Indíts ingyenes próbaidőszakot a csoportodnak, vagy fedezz fel előbb egy saját példacsoportot.
     trial_title: Ingyenes próbaidőszak indítása
-    trial_body: Hozz létre teret a csoportodnak, hívj meg tagokat, és hozzátok meg az
-      első valódi döntést.
+    trial_body: Hozz létre teret a csoportodnak, hívj meg tagokat, és hozzátok meg az első valódi döntést.
     trial_cta: Ingyenes próbaidőszak indítása
     demo_title: Saját példacsoport felfedezése
-    demo_body: Próbáld ki a szavazást, a szavazások indítását és a csoportadmin-beállításokat
-      a saját privát másolatodban.
+    demo_body: Próbáld ki a szavazást, a szavazások indítását és a csoportadmin-beállításokat a saját privát másolatodban.
   demo_vote_modal:
     title: Ennyi az egész — a szavazás tényleg ilyen egyszerű.
-    signed_out_body: Egy példacsoportot böngészel, ezért ez a szavazat nem került mentésre.
-      Hozz létre ingyenes fiókot, hogy próbaidőszakot indíts a saját csoportoddal, vagy
-      kipróbálj mindent a(z) {groupName} privát másolatában.
-    signed_in_body: Szeretnéd élesben kipróbálni? Nyisd meg a saját privát másolatodat
-      a(z) {groupName} csoportból, ahol szavazhatsz, szavazásokat indíthatsz és tesztelheted
-      a csoportadmin-eszközöket.
+    signed_out_body: Egy példacsoportot böngészel, ezért ez a szavazat nem került mentésre. Hozz létre ingyenes fiókot, hogy próbaidőszakot indíts a saját csoportoddal, vagy kipróbálj mindent a(z) {groupName} privát másolatában.
+    signed_in_body: Szeretnéd élesben kipróbálni? Nyisd meg a saját privát másolatodat a(z) {groupName} csoportból, ahol szavazhatsz, szavazásokat indíthatsz és tesztelheted a csoportadmin-eszközöket.
     open_private_copy: Saját privát másolat megnyitása
     start_trial: Ingyenes próbaidőszak indítása
   dashboard_cards:

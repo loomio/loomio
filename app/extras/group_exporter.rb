@@ -3,7 +3,7 @@ class GroupExporter
 
   EXPORT_MODELS = {
     groups:        %w[id key name description created_at],
-    memberships:   %w[group_id user_id user_name user_email admin created_at accepted_at],
+    memberships:   %w[group_id user_id user_name user_email admin moderator created_at accepted_at],
     discussions:   %w[id topic_id author_id author_name title description created_at],
     comments:      %w[id group_id topic_id author_id author_name title author_name body created_at],
     polls:         %w[id key topic_id author_id author_name title details closing_at closed_at created_at poll_type custom_fields],

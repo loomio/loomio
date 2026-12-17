@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: c62d8e3cee8cc5b6
+  introduction: d9a67009bf19f01e
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: b0cfa9eb7a3de414
+  introduction: f934fb37e202002e
   subscribe: 2f6d89f700ed7b03
   privacy-and-updates: 2aaa1569bf6bab76
   views: 6b90071dce2dbaa4
@@ -16,11 +16,11 @@ generated:
 title: 캘린더
 title_source: d5d0a30b517e3bea
 title_generated: 74b26fc4e214ba84
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ translated:
 
 ![월 보기의 그룹 캘린더](group_calendar.png)
 
-캘린더는 기본적으로 꺼져 있어 필요하지 않은 그룹은 더 간결한 인터페이스를 유지할 수 있습니다. 그룹 관리자는 **설정 → 기능**에서 언제든지 캘린더를 켤 수 있습니다([그룹 설정](/en/user_manual/groups/settings#group-features) 참고).
+캘린더는 기본적으로 꺼져 있어 필요하지 않은 그룹은 더 간결한 인터페이스를 유지할 수 있습니다. 그룹 관리자는 **설정 → 기능**에서 언제든지 캘린더를 켤 수 있습니다([그룹 기능](/en/user_manual/groups#group-features) 참고).
 
 <!-- translation-section: views -->
 

@@ -30,6 +30,8 @@ class MembershipQuery
     case params[:filter]
     when 'admin'
       chain = chain.admin
+    when 'moderator'
+      chain = chain.moderators
     when 'delegate'
       chain = chain.delegates
     when 'pending'

@@ -817,6 +817,15 @@ da:
     revoke_admin: Tilbagekald admin
     make_delegate: Gør delegeret
     revoke_delegate: Tilbagekald delegeret
+    role_heading: Rolle
+    roles:
+      member: Medlem
+      moderator: Moderator
+      admin: Admin
+    role_messages:
+      member: "%{name} er nu medlem"
+      moderator: "%{name} er nu moderator"
+      admin: "%{name} er nu admin"
   notifications:
     header: Notifikationer
     no_notifications: Du har ikke nogen notifikationer
@@ -861,6 +870,7 @@ da:
       user_reminded: "%{actor} minder dig om at stemme på: %{title}"
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
+      new_moderator: "%{actor} har gjort dig til moderator af %{title}"
     without_title:
       unknown_sender: Gennemgå venligst e-mail fra ukendt afsender
       group_announced: "%{actor} inviterede dig til en gruppe"
@@ -945,6 +955,7 @@ da:
       user_reminded: "%{actor} minder dig om at stemme på: %{title}"
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
+      new_moderator: "%{actor} har gjort dig til moderator af %{title}"
   discussion_fork_actions:
     move: Flyt
     moved: Bevægende kommentarer, det kan tage et øjeblik
@@ -1130,6 +1141,9 @@ da:
     inviting_guests_to_discussion: Gæster tilhører ikke din gruppe og har kun adgang til denne diskussion
     topic_notification_history: Historik over trådnotifikationer
     notification_history: Notifikationshistorik
+    only_admins_or_moderators_can_announce: Kun admins og moderatorer kan give hele gruppen besked
+    only_admins_or_moderators_can_invite: Kun admins og moderatorer kan invitere gæster
+    only_admins_or_moderators_can_announce_or_invite: Kun admins og moderatorer kan give hele gruppen besked eller invitere gæster
   action_dock:
     add_to_timeline: Føj til tidslinjen
     remove_from_timeline: Fjern fra tidslinjen
@@ -1565,6 +1579,14 @@ da:
     members_can_create_tags_help: Tillad medlemmer at oprette nye tags, når de tagger tråde og afstemninger
     non_members_can_start_discussions: Ikke-medlemmer kan starte diskussioner
     non_members_can_start_discussions_help: Tillad ikke-medlemmer at starte en diskussion fra en af denne gruppes skabeloner
+    permissions_explanation_roles: |
+      Grupper har tre roller: gruppeadmin, moderator og medlem.
+      Gruppeadmins administrerer gruppeindstillinger og roller. Moderatorer kan starte tråde og afstemninger samt moderere enhver tråd eller kommentar i gruppen. Brug indstillingerne nedenfor til at styre, hvad medlemmer kan gøre.
+    who_can_add_members: Hvem kan invitere medlemmer og godkende anmodninger
+    who_can_add_members_help: Vælg, hvilke roller der kan invitere folk til denne gruppe og gennemgå anmodninger om medlemskab. Moderatorer med denne tilladelse kan også fjerne almindelige medlemmer.
+    role_option_members: Alle medlemmer
+    role_option_moderators: Moderatorer og gruppeadmins
+    role_option_admins: Kun gruppeadmins
   group_export_modal:
     title: Eksporter gruppedata
     body: <p>Du kan til enhver tid downloade en kopi af din gruppes data. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Find ud af mere.</a></p><p> Det tager et par minutter at gennemføre, afhængigt af størrelsen på din gruppe. Når den er klar, modtager du en e-mail med et link til at downloade filen.</p>
@@ -2291,6 +2313,8 @@ da:
     delegates: Delegerede
     edit_vote_weights: Rediger stemmevægte
     vote_weights_are_defaults: Disse standardstemmevægte gælder for nye stemmer. Ændringer her påvirker ikke stemmevægte, der allerede er udstedt.
+    moderators: Moderatorer
+    moderator: Moderator
   polls_panel:
     new_poll: Ny afstemning
     any_type: Alle typer
@@ -3402,22 +3426,16 @@ da:
     invite_people_via_email: invitere folk via e-mail
   dashboard_welcome:
     title: Velkommen til Loomio
-    subtitle: Start en gratis prøveperiode for din gruppe, eller udforsk først en personlig
-      eksempelgruppe.
+    subtitle: Start en gratis prøveperiode for din gruppe, eller udforsk først en personlig eksempelgruppe.
     trial_title: Start en gratis prøveperiode
-    trial_body: Opret et rum til din gruppe, inviter dine kolleger eller medlemmer,
-      og tag jeres første rigtige beslutning.
+    trial_body: Opret et rum til din gruppe, inviter dine kolleger eller medlemmer, og tag jeres første rigtige beslutning.
     trial_cta: Start en gratis prøveperiode
     demo_title: Udforsk en personlig eksempelgruppe
-    demo_body: Prøv at stemme, oprette afstemninger og teste gruppeadministratorindstillinger
-      i din egen private kopi.
+    demo_body: Prøv at stemme, oprette afstemninger og teste gruppeadministratorindstillinger i din egen private kopi.
   demo_vote_modal:
     title: Så nemt er det faktisk at stemme.
-    signed_out_body: Du udforsker en eksempelgruppe, så denne stemme blev ikke gemt.
-      Opret en gratis konto for at starte en prøveperiode med din egen gruppe, eller
-      prøv det hele i en privat kopi af {groupName}.
-    signed_in_body: Vil du prøve det på rigtigt? Åbn din egen private kopi af {groupName},
-      hvor du kan stemme, oprette afstemninger og teste gruppeadministratorværktøjer.
+    signed_out_body: Du udforsker en eksempelgruppe, så denne stemme blev ikke gemt. Opret en gratis konto for at starte en prøveperiode med din egen gruppe, eller prøv det hele i en privat kopi af {groupName}.
+    signed_in_body: Vil du prøve det på rigtigt? Åbn din egen private kopi af {groupName}, hvor du kan stemme, oprette afstemninger og teste gruppeadministratorværktøjer.
     open_private_copy: Åbn min private kopi
     start_trial: Start en gratis prøveperiode
   dashboard_cards:

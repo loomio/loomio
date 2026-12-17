@@ -819,6 +819,15 @@ es:
     revoke_admin: Revocar administrador
     make_delegate: Hacer delegado
     revoke_delegate: Revocar delegado
+    role_heading: Rol
+    roles:
+      member: Miembro
+      moderator: Moderador
+      admin: Admin
+    role_messages:
+      member: "%{name} ahora es miembro"
+      moderator: "%{name} ahora es moderador"
+      admin: "%{name} ahora es admin"
   notifications:
     header: Notificaciones
     no_notifications: No tienes notificaciones
@@ -863,6 +872,7 @@ es:
       user_reminded: "%{actor} te recuerda que votes por: %{title}"
       thread_locked: "%{actor} bloqueó el hilo: %{title}"
       membership_request_declined: Tu solicitud para unirte a %{title} fue rechazada
+      new_moderator: "%{actor} te hizo moderador de %{title}"
     without_title:
       unknown_sender: Revisa el correo electrónico del remitente no reconocido
       group_announced: "%{actor} te invitó al grupo"
@@ -947,6 +957,7 @@ es:
       user_reminded: "%{actor} te recuerda que votes por: %{title}"
       thread_locked: "%{actor} bloqueó el hilo: %{title}"
       membership_request_declined: Tu solicitud para unirte a %{title} fue rechazada
+      new_moderator: "%{actor} te hizo moderador de %{title}"
   discussion_fork_actions:
     move: Mover
     moved: Moviendo comentarios, esto podría llevar un tiempo
@@ -1132,6 +1143,9 @@ es:
     inviting_guests_to_discussion: Los invitados no pertenecen a tu grupo y solo tienen acceso a esta discusión.
     topic_notification_history: Historial de notificaciones de hilos
     notification_history: Historial de notificaciones
+    only_admins_or_moderators_can_announce: Solo admins y moderadores pueden notificar a todo el grupo
+    only_admins_or_moderators_can_invite: Solo admins y moderadores pueden invitar a invitados
+    only_admins_or_moderators_can_announce_or_invite: Solo admins y moderadores pueden notificar a todo el grupo o invitar a invitados
   action_dock:
     add_to_timeline: Añade a la cronología
     remove_from_timeline: Elimina de la cronología
@@ -1570,6 +1584,14 @@ es:
     members_can_create_tags_help: Permitir a los miembros crear nuevas etiquetas al etiquetar hilos y encuestas.
     non_members_can_start_discussions: Los no miembros pueden iniciar debates
     non_members_can_start_discussions_help: Permite que personas que no son miembros inicien un debate a partir de una de las plantillas de este grupo
+    permissions_explanation_roles: |
+      Los grupos tienen tres roles: admin del grupo, moderador y miembro.
+      Los admins del grupo gestionan la configuración y los roles del grupo. Los moderadores pueden iniciar hilos y encuestas, y moderar cualquier hilo o comentario del grupo. Usa los ajustes de abajo para controlar qué pueden hacer los miembros.
+    who_can_add_members: Quién puede invitar miembros y aprobar solicitudes
+    who_can_add_members_help: Elige qué roles pueden invitar personas a unirse a este grupo y revisar solicitudes de ingreso. Los moderadores con este permiso también pueden eliminar miembros comunes.
+    role_option_members: Todos los miembros
+    role_option_moderators: Moderadores y admins del grupo
+    role_option_admins: Solo admins del grupo
   group_export_modal:
     title: Exportar la data grupal
     body: |
@@ -2313,6 +2335,8 @@ es:
     delegates: Delegados
     edit_vote_weights: Editar ponderaciones de voto
     vote_weights_are_defaults: Estos valores de ponderación predeterminados se aplican a las nuevas votaciones. Los cambios realizados aquí no afectan a los valores de ponderación ya emitidos.
+    moderators: Moderadores
+    moderator: Moderador
   polls_panel:
     new_poll: Nuevo sondeo
     any_type: Todos los tipos
@@ -3426,23 +3450,16 @@ es:
     invite_people_via_email: invitar a personas por correo
   dashboard_welcome:
     title: Te damos la bienvenida a Loomio
-    subtitle: Comienza una prueba gratuita para tu grupo o explora primero un grupo
-      de ejemplo personal.
+    subtitle: Comienza una prueba gratuita para tu grupo o explora primero un grupo de ejemplo personal.
     trial_title: Comenzar prueba gratuita
-    trial_body: Crea un espacio para tu grupo, invita a tu equipo o miembros y toma
-      tu primera decisión real.
+    trial_body: Crea un espacio para tu grupo, invita a tu equipo o miembros y toma tu primera decisión real.
     trial_cta: Comenzar prueba gratuita
     demo_title: Explorar un grupo de ejemplo personal
-    demo_body: Prueba a votar, crear encuestas y ajustar la configuración de administración
-      en tu propia copia privada.
+    demo_body: Prueba a votar, crear encuestas y ajustar la configuración de administración en tu propia copia privada.
   demo_vote_modal:
     title: Listo — votar es realmente así de fácil.
-    signed_out_body: Estás explorando un grupo de ejemplo, así que este voto no se ha
-      guardado. Crea una cuenta gratuita para iniciar una prueba con tu grupo o probarlo
-      todo en una copia privada de {groupName}.
-    signed_in_body: "¿Quieres probarlo de verdad? Abre tu propia copia privada de {groupName},
-      donde puedes votar, iniciar encuestas y probar las herramientas de administración
-      del grupo."
+    signed_out_body: Estás explorando un grupo de ejemplo, así que este voto no se ha guardado. Crea una cuenta gratuita para iniciar una prueba con tu grupo o probarlo todo en una copia privada de {groupName}.
+    signed_in_body: "¿Quieres probarlo de verdad? Abre tu propia copia privada de {groupName}, donde puedes votar, iniciar encuestas y probar las herramientas de administración del grupo."
     open_private_copy: Abrir mi copia privada
     start_trial: Comenzar prueba gratuita
   dashboard_cards:

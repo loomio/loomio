@@ -1,35 +1,41 @@
 ---
 sections:
-  introduction: bc7d2de9abc2ea86
-  administering-your-group: 7ae1b105c20977fc
-  managing-subgroups: 2e4bdee3283e8ef8
-  removing-members: d70807bdd968d594
+  introduction: 560d611ab45e50e2
+  administering-your-group: e0c9239263131492
+  managing-subgroups: 966bb5bd7e4ca6fb
+  removing-members: 427303277a0ecb7f
   leaving-group: 69332aeda981c679
   set-title: eb9a52e3d6c21d43
   member-email-addresses: 0e800419a7bdacc6
 generated:
-  introduction: b50ed6e9e4fed6a7
-  administering-your-group: 58c94124d983b47d
-  managing-subgroups: a33bb3841fba7886
-  removing-members: d27d86f6e2f0edab
+  introduction: 77c98aaf623a96f9
+  administering-your-group: 157550cf8bcd3ca4
+  managing-subgroups: 7149b9194a95e920
+  removing-members: 0ec687daf6e945ef
   leaving-group: 66f18a65865f85c2
   set-title: 2a9faf4261cfd030
   member-email-addresses: be1f80500ee575f6
 title: Zarządzanie członkami
 title_source: 23ac3a7fe9ee72a2
 title_generated: c36d12aee86ac60c
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
 
 # Zarządzanie członkami
 
-Administratorzy grupy zarządzają członkami na karcie **Członkowie** na stronie grupy. Otwórz menu działań obok członka, aby nadać mu tytuł, mianować go administratorem grupy lub delegatem albo usunąć go z grupy.
+Na karcie **Członkowie** na stronie grupy możesz przeglądać listę członków, filtrować i wyszukiwać osoby oraz zarządzać ustawieniami członkostwa:
+
+- **[Role i uprawnienia](/en/user_manual/groups/settings/permissions):** Przypisz rolę **Administrator**, **Moderator** lub **Członek** z menu działań danej osoby i porównaj uprawnienia każdej roli.
+- **[Zapraszanie osób](/en/user_manual/groups/inviting_people):** Zapraszaj nowych członków przez e-mail lub link do udostępnienia, ponownie wysyłaj oczekujące zaproszenia i rozpatruj prośby o dołączenie.
+- **[Delegowani głosujący](/en/user_manual/groups/delegated_voters):** Oznacz członków jako delegatów, aby móc zapraszać ich jako grupę głosujących.
+- **[Głosowanie ważone](/en/user_manual/polls/weighted_voting):** Użyj opcji **Edytuj wagi głosów**, aby ustawić domyślne wagi głosów dla członków.
+- **Tytuły, adresy e-mail i usuwanie:** Nadawaj tytuły członkom, wyszukuj według adresu e-mail lub usuwaj osoby z grupy za pomocą poniższych działań.
 
 ![Menu działań członka na stronie członków Oatmilk Cooperative](member_management.png)
 
@@ -37,13 +43,13 @@ Administratorzy grupy zarządzają członkami na karcie **Członkowie** na stron
 
 ## Administrowanie grupą
 
-W grupie Loomio są dwie role: **członek** i **administrator grupy**.
+W grupie Loomio są trzy role: **administrator grupy**, **moderator** i **członek**. Pełne porównanie uprawnień każdej roli znajdziesz na stronie [Role i uprawnienia](/en/user_manual/groups/settings/permissions).
 
-Administratorzy grupy mogą dodawać i usuwać członków, zarządzać ich uprawnieniami, zmieniać ustawienia prywatności grupy, zarządzać subskrypcjami, przeglądać adresy e-mail członków i eksportować dane grupy.
+Administratorzy grupy mogą dodawać i usuwać członków, zarządzać ich uprawnieniami, zmieniać ustawienia prywatności grupy, zarządzać subskrypcjami, przeglądać adresy e-mail członków i eksportować dane grupy. Moderatorzy mogą rozpoczynać wątki i ankiety oraz moderować dowolny wątek lub komentarz w grupie bez uprawnień administracyjnych grupy.
 
-Osoba tworząca grupę domyślnie zostaje jej administratorem. Zalecamy, aby grupa miała co najmniej dwóch administratorów, tak aby zawsze ktoś mógł nią zarządzać. Grupa może mieć tylu administratorów, ilu potrzebujesz.
+Osoba tworząca grupę domyślnie zostaje jej administratorem. Zalecamy, aby grupa miała co najmniej dwóch administratorów, tak aby zawsze ktoś mógł nią zarządzać. Grupa może mieć tylu administratorów i moderatorów, ilu potrzebujesz.
 
-Aby mianować członka administratorem grupy, otwórz menu działań obok jego imienia i nazwiska na karcie **Członkowie** i wybierz **Mianuj administratorem**.
+Aby zmienić czyjąś rolę, otwórz menu działań obok imienia i nazwiska tej osoby na karcie **Członkowie** i wybierz **Członek**, **Moderator** lub **Administrator**.
 
 ![Opcja Mianuj administratorem w menu członka](member_make_admin.png)
 
@@ -57,7 +63,7 @@ Wybierz **Dołącz do grupy** na stronie podgrupy.
 
 ![Przycisk Dołącz do grupy w zamkniętej podgrupie Oatmilk Cooperative](member_join_subgroup.png)
 
-Po dołączeniu do podgrupy otwórz menu działań obok swojego imienia i nazwiska na jej karcie **Członkowie** i wybierz **Mianuj administratorem**.
+Po dołączeniu do podgrupy otwórz menu działań obok swojego imienia i nazwiska na jej karcie **Członkowie** i wybierz **Administrator**.
 
 >[!Note]
 >Nie dotyczy to [podgrup z ustawieniem **Tajna**](/en/user_manual/groups/subgroups#permissions).
@@ -65,6 +71,8 @@ Po dołączeniu do podgrupy otwórz menu działań obok swojego imienia i nazwis
 <!-- translation-section: removing-members -->
 
 ## Usuwanie członków
+
+Administratorzy grupy mogą usunąć z grupy każdego. Moderatorzy z uprawnieniem do zapraszania członków i zatwierdzania próśb o dołączenie mogą również usuwać zwykłych członków i anulować oczekujące zaproszenia, ale tylko administratorzy grupy mogą usuwać administratorów grupy lub moderatorów.
 
 Aby usunąć kogoś z grupy, otwórz menu działań obok imienia i nazwiska tej osoby i wybierz **Usuń z grupy**.
 

@@ -819,6 +819,15 @@ pl:
     revoke_admin: Odwołaj uprawnienia administratora
     make_delegate: Utwórz delegata
     revoke_delegate: Odwołaj delegata
+    role_heading: Rola
+    roles:
+      member: Członek
+      moderator: Moderator
+      admin: Administrator
+    role_messages:
+      member: "%{name} jest teraz członkiem"
+      moderator: "%{name} jest teraz moderatorem"
+      admin: "%{name} jest teraz administratorem"
   notifications:
     header: Powiadomienia
     no_notifications: Nie masz żadnych powiadomień
@@ -863,6 +872,7 @@ pl:
       user_reminded: "%{actor} przypomina o głosowaniu na: %{title}"
       thread_locked: "%{actor} zablokował wątek: %{title}"
       membership_request_declined: Twoja prośba o dołączenie do %{title} została odrzucona
+      new_moderator: "%{actor} mianuje Cię moderatorem %{title}"
     without_title:
       unknown_sender: Sprawdź wiadomość e-mail od nierozpoznanego nadawcy
       group_announced: "%{actor} zaprosił Cię do grupy"
@@ -947,6 +957,7 @@ pl:
       user_reminded: "%{actor} przypomina o głosowaniu na: %{title}"
       thread_locked: "%{actor} zablokował wątek: %{title}"
       membership_request_declined: Twoja prośba o dołączenie do %{title} została odrzucona
+      new_moderator: "%{actor} mianuje Cię moderatorem %{title}"
   discussion_fork_actions:
     move: Przenieś
     moved: Przenoszenie komentarzy, to może zająć chwilę
@@ -1134,6 +1145,9 @@ pl:
     inviting_guests_to_discussion: Goście nie należą do Twojej grupy i mają dostęp tylko do tej dyskusji
     topic_notification_history: Historia powiadomień wątku
     notification_history: Historia powiadomień
+    only_admins_or_moderators_can_announce: Tylko administratorzy i moderatorzy mogą powiadamiać całą grupę
+    only_admins_or_moderators_can_invite: Tylko administratorzy i moderatorzy mogą zapraszać gości
+    only_admins_or_moderators_can_announce_or_invite: Tylko administratorzy i moderatorzy mogą powiadamiać całą grupę lub zapraszać gości
   action_dock:
     add_to_timeline: Dodaj do osi czasu
     remove_from_timeline: Usuń z osi czasu
@@ -1561,6 +1575,14 @@ pl:
     members_can_create_tags_help: Zezwalaj członkom na tworzenie nowych tagów podczas tagowania wątków i ankiet
     non_members_can_start_discussions: Osoby niebędące członkami mogą rozpoczynać dyskusje
     non_members_can_start_discussions_help: Zezwól osobom niebędącym członkami na rozpoczęcie dyskusji z jednego z szablonów tej grupy
+    permissions_explanation_roles: |
+      Grupy mają trzy role: administrator grupy, moderator i członek.
+      Administratorzy grupy zarządzają ustawieniami grupy i rolami. Moderatorzy mogą rozpoczynać wątki i ankiety oraz moderować dowolny wątek lub komentarz w grupie. Użyj poniższych ustawień, aby określić, co mogą robić członkowie.
+    who_can_add_members: Kto może zapraszać członków i zatwierdzać prośby
+    who_can_add_members_help: Wybierz, które role mogą zapraszać osoby do grupy i rozpatrywać prośby o dołączenie. Moderatorzy z tym uprawnieniem mogą też usuwać zwykłych członków.
+    role_option_members: Wszyscy członkowie
+    role_option_moderators: Moderatorzy i administratorzy grupy
+    role_option_admins: Tylko administratorzy grupy
   group_export_modal:
     title: Eksportuj dane grupy
     body: |
@@ -2302,6 +2324,8 @@ pl:
     delegates: Delegaci
     edit_vote_weights: Edytuj wagi głosów
     vote_weights_are_defaults: Te domyślne wagi głosów dotyczą nowych głosów. Zmiany w tym zakresie nie mają wpływu na wagi głosów już nadanych.
+    moderators: Moderatorzy
+    moderator: Moderator
   polls_panel:
     new_poll: Nowe głosowanie
     any_type: Wszystkie rodzaje
@@ -3417,23 +3441,16 @@ pl:
     invite_people_via_email: zapraszać osoby e-mailem
   dashboard_welcome:
     title: Witamy w Loomio
-    subtitle: Rozpocznij bezpłatny okres próbny dla swojej grupy lub najpierw poznaj
-      własną grupę przykładową.
+    subtitle: Rozpocznij bezpłatny okres próbny dla swojej grupy lub najpierw poznaj własną grupę przykładową.
     trial_title: Rozpocznij bezpłatny okres próbny
-    trial_body: Stwórz przestrzeń dla swojej grupy, zaproś członków i podejmijcie pierwszą
-      prawdziwą decyzję.
+    trial_body: Stwórz przestrzeń dla swojej grupy, zaproś członków i podejmijcie pierwszą prawdziwą decyzję.
     trial_cta: Rozpocznij bezpłatny okres próbny
     demo_title: Poznaj własną grupę przykładową
-    demo_body: Wypróbuj głosowanie, tworzenie ankiet i ustawienia administratora grupy
-      we własnej prywatnej kopii.
+    demo_body: Wypróbuj głosowanie, tworzenie ankiet i ustawienia administratora grupy we własnej prywatnej kopii.
   demo_vote_modal:
     title: To wszystko — głosowanie naprawdę jest takie proste.
-    signed_out_body: Przeglądasz grupę przykładową, więc ten głos nie został zapisany.
-      Utwórz darmowe konto, aby rozpocząć okres próbny ze swoją grupą lub wypróbować
-      wszystko w prywatnej kopii {groupName}.
-    signed_in_body: Chcesz wypróbować to naprawdę? Otwórz własną prywatną kopię {groupName},
-      w której możesz głosować, tworzyć ankiety i testować narzędzia administratora
-      grupy.
+    signed_out_body: Przeglądasz grupę przykładową, więc ten głos nie został zapisany. Utwórz darmowe konto, aby rozpocząć okres próbny ze swoją grupą lub wypróbować wszystko w prywatnej kopii {groupName}.
+    signed_in_body: Chcesz wypróbować to naprawdę? Otwórz własną prywatną kopię {groupName}, w której możesz głosować, tworzyć ankiety i testować narzędzia administratora grupy.
     open_private_copy: Otwórz moją prywatną kopię
     start_trial: Rozpocznij bezpłatny okres próbny
   dashboard_cards:

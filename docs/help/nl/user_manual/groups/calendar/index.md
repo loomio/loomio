@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: c62d8e3cee8cc5b6
+  introduction: d9a67009bf19f01e
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: b5fe1f0e8a1791ea
+  introduction: eb31fec8f1c13000
   subscribe: decf84764d344cb9
   privacy-and-updates: 298b806339141575
   views: 722353c4607dcde6
@@ -16,11 +16,11 @@ generated:
 title: Agenda
 title_source: d5d0a30b517e3bea
 title_generated: 0fdf485f5bfd3762
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Het tabblad **Agenda** brengt de aankomende evenementen van je groep, stemdeadli
 
 ![Groepsagenda in maandweergave](group_calendar.png)
 
-Agenda staat standaard uit, zodat groepen die het niet nodig hebben een eenvoudigere interface houden. Groepsadmins kunnen het op elk moment inschakelen onder **Instellingen → Functies** (zie [Groepsinstellingen](/en/user_manual/groups/settings#group-features)).
+Agenda staat standaard uit, zodat groepen die het niet nodig hebben een eenvoudigere interface houden. Groepsadmins kunnen het op elk moment inschakelen onder **Instellingen → Functies** (zie [Groepsfuncties](/en/user_manual/groups#group-features)).
 
 <!-- translation-section: views -->
 

@@ -21,6 +21,7 @@ export default class GroupModel extends BaseModel {
       membershipGrantedUpon: 'approval',
       membersCanAnnounce: true,
       membersCanAddMembers: true,
+      moderatorsCanAddMembers: false,
       membersCanEditDiscussions: true,
       membersCanEditComments: true,
       membersCanDeleteComments: true,
@@ -190,12 +191,28 @@ export default class GroupModel extends BaseModel {
     return !!Records.memberships.find({groupId: this.id, userId: user.id, admin: true, revokedAt: null})[0] || false;
   }
 
+  moderatorsInclude(user) {
+    return !!Records.memberships.find({groupId: this.id, userId: user.id, moderator: true, revokedAt: null})[0] || false;
+  }
+
+  adminsOrModeratorsInclude(user) {
+    return this.adminsInclude(user) || this.moderatorsInclude(user);
+  }
+
   adminMemberships() {
     return Records.memberships.find({groupId: this.id, admin: true, revokedAt: null});
   }
 
+  moderatorMemberships() {
+    return Records.memberships.find({groupId: this.id, moderator: true, revokedAt: null});
+  }
+
   admins() {
     return Records.users.find({id: {$in: this.adminIds()}});
+  }
+
+  moderators() {
+    return Records.users.find({id: {$in: map(this.moderatorMemberships(), 'userId')}});
   }
 
   memberIds() {

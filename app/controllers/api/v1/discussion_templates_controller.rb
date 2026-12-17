@@ -62,7 +62,7 @@ class Api::V1::DiscussionTemplatesController < Api::V1::RestfulController
       self.collection = template_accessible?(template) ? [ template ] : []
     elsif (group = find_accessible_group(params[:group_id]))
       self.collection = DiscussionTemplateService.group_templates(group: group)
-      unless group.admins.exists?(current_user.id)
+      unless group.admins_or_moderators_include?(current_user)
         self.collection = self.collection.reject(&:hidden?)
       end
     else
@@ -156,7 +156,7 @@ class Api::V1::DiscussionTemplatesController < Api::V1::RestfulController
       group = current_user.groups.find_by!(id: template.group_id)
     end
 
-    unless group.admins.exists?(current_user.id) || template.author_id == current_user.id
+    unless group.admins_or_moderators_include?(current_user) || template.author_id == current_user.id
       raise CanCan::AccessDenied
     end
 

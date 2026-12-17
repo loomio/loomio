@@ -1,22 +1,24 @@
 ---
 sections:
   introduction: ec55705bb0966c86
-  name-and-handle: b932cfc15a8280f6
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
+  name: 102112d4d3ff7370
+  handle: 1c011667a0c1e27b
 generated:
   introduction: e3ee54b7a4ea612a
-  name-and-handle: 7dfb7ed2af2328b2
   description: 114d58e4fd63726e
   cover-image-and-logo: dc790f13111ad737
-title: 프로필
-title_source: d696a35bdd1883da
-title_generated: 4a7849864c3b8d40
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+  name: 17ceee0b2a7551b6
+  handle: fc07f25709fbba03
+title: 그룹 프로필
+title_source: 4932e030e9b908fe
+title_generated: e493dcb0d43f3e76
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -27,13 +29,19 @@ translated:
 
 ![그룹 프로필 설정](group_profile.png)
 
-<!-- translation-section: name-and-handle -->
+<!-- translation-section: name -->
 
-## 이름과 핸들
+## 이름
 
-특히 하위 그룹을 만들 예정이라면 그룹 이름을 간결하게 정하세요. Loomio는 `loomio.com/your-group-handle`과 `your-group-handle@loomio.com`처럼 그룹의 웹 주소와 이메일 주소에 핸들을 사용합니다.
+특히 그룹에 하위 그룹이 포함될 예정이라면 간결한 그룹 이름을 선택하세요. 그룹 이름은 웹 주소나 이메일 주소에 영향을 주지 않고 언제든지 변경할 수 있습니다.
 
-핸들을 변경하면 이전 핸들을 사용하는 링크는 새 주소로 연결되며, 이전 그룹 주소로 보낸 이메일도 계속 그룹에 전달됩니다. Loomio는 이전 핸들을 최대 3개까지 유지합니다. 그 이후에 핸들을 다시 변경하면 가장 오래된 핸들이 만료됩니다.
+<!-- translation-section: handle -->
+
+## 핸들
+
+Loomio는 `loomio.com/your-group-handle` 및 `your-group-handle@loomio.com`과 같이 그룹의 웹 주소와 [그룹 이메일 주소](/en/user_manual/groups/email)에 핸들을 사용합니다. 핸들은 고유하고 URL에 적합한 형식(소문자, 숫자, 하이픈)이어야 하며, 하위 그룹의 핸들은 상위 그룹의 핸들로 시작합니다.
+
+핸들을 변경하면 이전 핸들을 사용한 링크는 새 주소로 리디렉션되며, 이전 그룹 주소로 보낸 이메일도 계속 그룹으로 전달됩니다. Loomio는 이전 핸들을 최대 3개까지 유지하며, 그 이후에 핸들을 다시 변경하면 가장 오래된 핸들이 만료됩니다.
 
 <!-- translation-section: description -->
 

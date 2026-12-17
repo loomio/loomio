@@ -868,4 +868,74 @@ class Api::V1::MembershipsControllerTest < ActionController::TestCase
     assert_equal [ recent.id ], filtered_json['users'].map { |u| u['id'] }
     assert_equal json['recently_online_count'], filtered_json['recently_online_count']
   end
+
+  test "set_role lets group admins assign roles and filters moderators without exposing directory emails" do
+    membership = memberships(:user_membership)
+    moderator = users(:moderator)
+
+    sign_in @admin
+    patch :set_role, params: { id: membership.id, role: 'moderator' }
+    assert_response :success
+    json = response.parsed_body.fetch('memberships').first
+    assert_equal true, json.fetch('moderator')
+    assert_equal false, json.fetch('admin')
+
+    get :index, params: { group_id: @test_group.id, filter: 'moderator' }
+    assert_response :success
+    returned_user_ids = response.parsed_body.fetch('memberships').map { |m| m.fetch('user_id') }
+    assert_includes returned_user_ids, @user.id
+    assert_includes returned_user_ids, moderator.id
+    refute_includes returned_user_ids, @admin.id
+
+    patch :set_role, params: { id: membership.id, role: 'invalid' }
+    assert_response :bad_request
+
+    # Moderators cannot see other members' emails or weights in the directory,
+    # cannot escalate roles, and can step down themselves.
+    sign_in moderator
+    get :index, params: { group_id: @test_group.id, user_ids: [@admin.id, moderator.id] }
+    assert_response :success
+    by_user = response.parsed_body.fetch('memberships').index_by { |m| m.fetch('user_id') }
+    refute by_user.fetch(@admin.id).key?('user_email')
+    refute by_user.fetch(@admin.id).key?('weight')
+
+    patch :set_role, params: { id: memberships(:moderator_membership).id, role: 'admin' }
+    assert_response :forbidden
+
+    patch :set_role, params: { id: membership.id, role: 'member' }
+    assert_response :forbidden
+
+    patch :set_role, params: { id: memberships(:moderator_membership).id, role: 'member' }
+    assert_response :success
+    assert_equal false, memberships(:moderator_membership).reload.moderator?
+  end
+
+  test "moderator can remove regular members via destroy only when allowed to add members, and never admins or moderators" do
+    moderator = users(:moderator)
+    regular_membership = memberships(:user_membership)
+    admin_membership = memberships(:admin_membership)
+    peer_mod_user = User.create!(name: "Peer Mod", email: "peer-mod-ctrl@example.com", email_verified: true)
+    peer_mod_membership = Membership.create!(group: @test_group, user: peer_mod_user, accepted_at: Time.current, moderator: true)
+
+    @test_group.update!(members_can_add_members: false, moderators_can_add_members: false)
+    sign_in moderator
+
+    delete :destroy, params: { id: regular_membership.id }
+    assert_response :forbidden
+    assert_nil regular_membership.reload.revoked_at
+
+    @test_group.update!(moderators_can_add_members: true)
+
+    delete :destroy, params: { id: admin_membership.id }
+    assert_response :forbidden
+    assert_nil admin_membership.reload.revoked_at
+
+    delete :destroy, params: { id: peer_mod_membership.id }
+    assert_response :forbidden
+    assert_nil peer_mod_membership.reload.revoked_at
+
+    delete :destroy, params: { id: regular_membership.id }
+    assert_response :success
+    assert regular_membership.reload.revoked_at.present?
+  end
 end

@@ -18,7 +18,7 @@ class TopicTest < ActiveSupport::TestCase
   test "members match the fixture access matrix exactly" do
     matrix = {
       current_members: %i[
-        admin user member member_quiet member_normal member_loud
+        admin moderator user member member_quiet member_normal member_loud
         reader_quiet reader_normal reader_loud member_guest_loud
       ],
       current_guests: %i[
@@ -41,7 +41,7 @@ class TopicTest < ActiveSupport::TestCase
   test "admins and guests match the fixture access matrix exactly" do
     topic = topics(:discussion_topic)
 
-    assert_equal users(:admin, :guest_admin_normal).map(&:id).sort, topic.admins.pluck(:id).sort
+    assert_equal users(:admin, :moderator, :guest_admin_normal).map(&:id).sort, topic.admins.pluck(:id).sort
     assert_equal users(
       :guest_quiet,
       :guest_normal,
@@ -67,6 +67,7 @@ class TopicTest < ActiveSupport::TestCase
     quiet = fixture_users(:member_quiet, :guest_quiet, :reader_quiet)
     normal = fixture_users(
       :admin,
+      :moderator,
       :user,
       :member,
       :member_normal,

@@ -23,7 +23,7 @@ To create a subgroup, open your parent group page, select **New subgroup** in th
 
 ![New subgroup form for the Packaging Working Group](subgroups_new.png)
 
-When the subgroup is ready, [invite people](/en/user_manual/groups/inviting_people) to join it. You can change the subgroup's [group settings](/en/user_manual/groups/settings) from **Settings** on the subgroup page.
+When the subgroup is ready, [invite people](/en/user_manual/groups/inviting_people) to join it. You can change the subgroup's [profile](/en/user_manual/groups/settings/profile), [privacy](/en/user_manual/groups/settings/privacy), and [roles and permissions](/en/user_manual/groups/settings/permissions) from **Settings** on the subgroup page.
 
 ![Edit group settings action on the Packaging Working Group](subgroups_edit_group_settings.png)
 

@@ -17,6 +17,14 @@ module Null::Group
     false
   end
 
+  def moderators_include?(user)
+    false
+  end
+
+  def admins_or_moderators_include?(user)
+    false
+  end
+
   def members_include?(user)
     false
   end
@@ -115,6 +123,7 @@ module Null::Group
       is_visible_to_public
       is_visible_to_parent_members
       members_can_add_members
+      moderators_can_add_members
       members_can_create_subgroups
       members_can_start_discussions
       non_members_can_start_discussions
@@ -156,7 +165,8 @@ module Null::Group
       poll_templates: :poll_template,
       discussion_templates: :discussion_template,
       memberships: :membership,
-      admins: :user
+      admins: :user,
+      moderators: :user
     }
   end
 

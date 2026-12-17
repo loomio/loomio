@@ -1,23 +1,23 @@
 ---
 title: Mitglieder verwalten
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
-  introduction: bc7d2de9abc2ea86
-  administering-your-group: 7ae1b105c20977fc
-  managing-subgroups: 2e4bdee3283e8ef8
-  removing-members: d70807bdd968d594
+  introduction: 560d611ab45e50e2
+  administering-your-group: e0c9239263131492
+  managing-subgroups: 966bb5bd7e4ca6fb
+  removing-members: 427303277a0ecb7f
   leaving-group: 69332aeda981c679
   set-title: eb9a52e3d6c21d43
   member-email-addresses: 0e800419a7bdacc6
 generated:
-  introduction: 45def013032b3506
-  administering-your-group: 709f8405da353488
-  managing-subgroups: a85f7d9f9a32bcfd
-  removing-members: 52ca082da674a83a
+  introduction: 28d077be7bb4c288
+  administering-your-group: b021e4679c9bd1cd
+  managing-subgroups: 326b81f9b09c2e7a
+  removing-members: 9565a8ccd12bf7c3
   leaving-group: 3a5e6f1543290db0
   set-title: 3ffc8f442a04c75d
   member-email-addresses: 10e30dea503a52ae
@@ -29,7 +29,13 @@ title_generated: 86b1e1341b307b0b
 
 # Mitglieder verwalten
 
-Gruppenadmins verwalten Mitglieder über den Tab **Mitglieder** auf der Gruppenseite. Öffne das Aktionsmenü neben einem Mitglied, um dessen Titel festzulegen, es zum Gruppenadmin zu machen, als delegierte Person festzulegen oder aus der Gruppe zu entfernen.
+Im Tab **Mitglieder** auf der Gruppenseite kannst du das Mitgliederverzeichnis einsehen, Personen filtern und suchen sowie Mitgliedschaftseinstellungen verwalten:
+
+- **[Rollen und Berechtigungen](/en/user_manual/groups/settings/permissions):** Weise über das Aktionsmenü einer Person die Rolle **Admin**, **Moderator** oder **Mitglied** zu und vergleiche, was jede Rolle tun kann.
+- **[Personen einladen](/en/user_manual/groups/inviting_people):** Lade neue Mitglieder per E-Mail oder teilbarem Link ein, sende ausstehende Einladungen erneut und prüfe Beitrittsanfragen.
+- **[Delegierte Abstimmende](/en/user_manual/groups/delegated_voters):** Markiere Mitglieder als Delegierte, damit sie als Gruppe von Abstimmenden eingeladen werden können.
+- **[Gewichtete Abstimmung](/en/user_manual/polls/weighted_voting):** Verwende **Stimmgewichte bearbeiten**, um Standard-Stimmgewichte für Mitglieder festzulegen.
+- **Titel, E-Mail-Adressen und Entfernen:** Lege Mitgliedertitel fest, suche nach E-Mail-Adressen oder entferne Personen mit den unten beschriebenen Aktionen aus der Gruppe.
 
 ![Aktionsmenü für Mitglieder auf der Mitgliederseite der Oatmilk Cooperative](member_management.png)
 
@@ -37,13 +43,13 @@ Gruppenadmins verwalten Mitglieder über den Tab **Mitglieder** auf der Gruppens
 
 ## Deine Gruppe verwalten
 
-Eine Loomio-Gruppe hat zwei Rollen: **Mitglied** und **Gruppenadmin**.
+Eine Loomio-Gruppe hat drei Rollen: **Gruppenadmin**, **Moderator** und **Mitglied**. Unter [Rollen und Berechtigungen](/en/user_manual/groups/settings/permissions) findest du einen vollständigen Vergleich, was jede Rolle tun kann.
 
-Gruppenadmins können Mitglieder hinzufügen und entfernen, Mitgliederberechtigungen verwalten, die Privatsphäre-Einstellungen der Gruppe ändern, Abonnements verwalten, die E-Mail-Adressen der Mitglieder sehen und Gruppendaten exportieren.
+Gruppenadmins können Mitglieder hinzufügen und entfernen, Mitgliederberechtigungen verwalten, die Privatsphäre-Einstellungen der Gruppe ändern, Abonnements verwalten, die E-Mail-Adressen der Mitglieder sehen und Gruppendaten exportieren. Moderatorinnen und Moderatoren können Threads und Abstimmungen starten sowie jeden Thread und Kommentar in der Gruppe moderieren, ohne Zugang zur Gruppenverwaltung zu haben.
 
-Wer eine Gruppe erstellt, ist standardmäßig Gruppenadmin. Wir empfehlen mindestens zwei Gruppenadmins, damit immer jemand die Gruppe verwalten kann. Deine Gruppe kann so viele Gruppenadmins haben, wie du benötigst.
+Wer eine Gruppe erstellt, ist standardmäßig Gruppenadmin. Wir empfehlen mindestens zwei Gruppenadmins, damit immer jemand die Gruppe verwalten kann. Eine Gruppe kann so viele Gruppenadmins und Moderatorinnen und Moderatoren haben, wie du benötigst.
 
-Um ein Mitglied zum Gruppenadmin zu machen, öffne das Aktionsmenü neben dessen Namen im Tab **Mitglieder** und wähle **Zum Admin machen**.
+Um die Rolle einer Person zu ändern, öffne das Aktionsmenü neben ihrem Namen im Tab **Mitglieder** und wähle **Mitglied**, **Moderator** oder **Admin**.
 
 ![Aktion „Zum Admin machen“ im Menü eines Mitglieds](member_make_admin.png)
 
@@ -57,7 +63,7 @@ Wähle **Gruppe beitreten** auf der Untergruppenseite.
 
 ![Schaltfläche „Gruppe beitreten“ in einer geschlossenen Untergruppe der Oatmilk Cooperative](member_join_subgroup.png)
 
-Sobald du Mitglied der Untergruppe bist, öffne auf deren Tab **Mitglieder** das Aktionsmenü neben deinem Namen und wähle **Zum Admin machen**.
+Sobald du Mitglied der Untergruppe bist, öffne auf deren Tab **Mitglieder** das Aktionsmenü neben deinem Namen und wähle **Admin**.
 
 >[!Note]
 >Dies gilt nicht für [Untergruppen mit der Einstellung **Geheim**](/en/user_manual/groups/subgroups#permissions).
@@ -65,6 +71,8 @@ Sobald du Mitglied der Untergruppe bist, öffne auf deren Tab **Mitglieder** das
 <!-- translation-section: removing-members -->
 
 ## Mitglieder entfernen
+
+Gruppenadmins können jede Person aus der Gruppe entfernen. Moderatorinnen und Moderatoren mit der Berechtigung, Mitglieder einzuladen und Beitrittsanfragen zu genehmigen, können ebenfalls reguläre Mitglieder entfernen und ausstehende Einladungen zurückziehen, aber nur Gruppenadmins können Gruppenadmins oder Moderatorinnen und Moderatoren entfernen.
 
 Um eine Person zu entfernen, öffne das Aktionsmenü neben ihrem Namen und wähle **Aus der Gruppe entfernen**.
 

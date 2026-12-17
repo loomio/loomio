@@ -14,6 +14,8 @@ abilityContract('tag_abilities', {
     ...clientAttributes(testCase.group),
     parentOrSelf: () => parent,
     adminsInclude: () => roles.group_admin,
+    moderatorsInclude: () => roles.group_moderator,
+    adminsOrModeratorsInclude: () => roles.group_admin || roles.group_moderator,
     membersInclude: () => roles.group_member
   };
 });

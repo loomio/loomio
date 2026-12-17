@@ -28,7 +28,7 @@ module Ability::Topic
       group = topic.group
       next false if topic.locked_at
       if topic.group_id
-        group.admins_include?(user) ||
+        group.admins_or_moderators_include?(user) ||
         (group.members_can_announce && group.members_include?(user))
       else
         topic.admins_include?(user)
@@ -55,7 +55,7 @@ module Ability::Topic
       next false if topic.locked_at
       if topic.group_id
         Subscription.for(group).allow_guests &&
-        (group.admins_include?(user) || (group.members_can_add_guests && group.members_include?(user)))
+        (group.admins_or_moderators_include?(user) || (group.members_can_add_guests && group.members_include?(user)))
       else
         topic.admins_include?(user)
       end

@@ -113,13 +113,13 @@ de:
     demo_markets:
       boards_title: Vorstände & Gremien
       boards_subtitle: Zwischen Sitzungen entscheiden und alles nachvollziehbar für den nächsten Vorstand festhalten.
-      member_orgs_title: "Vereine & Verbände"
+      member_orgs_title: Vereine & Verbände
       member_orgs_subtitle: Sportvereine, Mitgliederverbände und Zusammenschlüsse, in denen jedes Mitglied mitbestimmt.
       unions_title: Gewerkschaften
       unions_subtitle: Ortsgruppen, Tarifkommissionen und Vorstände mit Quorum und geheimen Abstimmungen.
-      parties_title: "Politische Parteien & Bewegungen"
+      parties_title: Politische Parteien & Bewegungen
       parties_subtitle: Ortsverbände, Gremien und Delegierte, die im Kampagnentempo mit klarem Protokoll entscheiden.
-      cooperatives_title: "Unternehmen & Genossenschaften"
+      cooperatives_title: Unternehmen & Genossenschaften
       housing_title: Wohnprojekte
       housing_subtitle: Cohousing, Ökodörfer, Wohnungsgenossenschaften und Eigentümergemeinschaften.
       cooperatives_subtitle: Teams, die per Rat, Konsent oder Stimme entscheiden, ohne auf Vorgesetzte zu warten.
@@ -825,6 +825,15 @@ de:
     revoke_admin: Administrator widerrufen
     make_delegate: Delegieren
     revoke_delegate: Delegierten widerrufen
+    role_heading: Rolle
+    roles:
+      member: Mitglied
+      moderator: Moderator
+      admin: Admin
+    role_messages:
+      member: "%{name} ist jetzt Mitglied"
+      moderator: "%{name} ist jetzt Moderator"
+      admin: "%{name} ist jetzt Admin"
   notifications:
     header: Benachrichtigungen
     no_notifications: Es liegen keine Benachrichtigungen vor
@@ -869,6 +878,7 @@ de:
       user_reminded: "%{actor} erinnert dich daran, über Folgendes abzustimmen: %{title}"
       thread_locked: "%{actor} hat den Thread gesperrt: %{title}"
       membership_request_declined: Deine Anfrage zur Mitgliedschaft in %{title} wurde abgelehnt
+      new_moderator: "%{actor} hat dich zum Moderator von %{title} gemacht"
     without_title:
       unknown_sender: Bitte überprüfe die E-Mail von einem unbekannten Absender
       group_announced: "%{actor} hat dich zu einer Gruppe eingeladen"
@@ -953,6 +963,7 @@ de:
       user_reminded: "%{actor} erinnert dich daran, über Folgendes abzustimmen: %{title}"
       thread_locked: "%{actor} hat den Thread gesperrt: %{title}"
       membership_request_declined: Deine Anfrage zur Mitgliedschaft in %{title} wurde abgelehnt
+      new_moderator: "%{actor} hat dich zum Moderator von %{title} gemacht"
   discussion_fork_actions:
     move: Verschieben
     moved: Kommentare bewegen, dies kann einen Moment dauern
@@ -1140,6 +1151,9 @@ de:
     inviting_guests_to_discussion: Gäste gehören nicht zu Ihrer Gruppe und haben nur Zugriff auf diese Diskussion.
     topic_notification_history: Thread-Benachrichtigungsverlauf
     notification_history: Benachrichtigungsverlauf
+    only_admins_or_moderators_can_announce: Nur Admins und Moderatoren können die ganze Gruppe benachrichtigen
+    only_admins_or_moderators_can_invite: Nur Admins und Moderatoren können Gäste einladen
+    only_admins_or_moderators_can_announce_or_invite: Nur Admins und Moderatoren können die ganze Gruppe benachrichtigen oder Gäste einladen
   action_dock:
     add_to_timeline: Zur Timeline hinzufügen
     remove_from_timeline: Aus Timeline entfernen
@@ -1569,6 +1583,14 @@ de:
     members_can_create_tags_help: Erlauben Sie Mitgliedern, beim Taggen von Threads und Umfragen neue Tags zu erstellen.
     non_members_can_start_discussions: Nichtmitglieder können Diskussionen starten
     non_members_can_start_discussions_help: Erlaube Nichtmitgliedern, eine Diskussion anhand einer Vorlage dieser Gruppe zu starten
+    permissions_explanation_roles: |
+      Gruppen haben drei Rollen: Gruppen-Admin, Moderator und Mitglied.
+      Gruppen-Admins verwalten Gruppeneinstellungen und Rollen. Moderatoren können Threads und Abstimmungen starten und alle Threads oder Kommentare in der Gruppe moderieren. Mit den folgenden Einstellungen legst du fest, was Mitglieder tun können.
+    who_can_add_members: Wer Mitglieder einladen und Anfragen genehmigen kann
+    who_can_add_members_help: Wähle, welche Rollen Personen in diese Gruppe einladen und Beitrittsanfragen prüfen können. Moderatoren mit dieser Berechtigung können auch reguläre Mitglieder entfernen.
+    role_option_members: Alle Mitglieder
+    role_option_moderators: Moderatoren und Gruppen-Admins
+    role_option_admins: Nur Gruppen-Admins
   group_export_modal:
     title: Gruppendaten exportieren
     body: |
@@ -2310,6 +2332,8 @@ de:
     delegates: Delegierte
     edit_vote_weights: Stimmgewichte bearbeiten
     vote_weights_are_defaults: Diese Standardgewichtungen gelten für neue Abstimmungen. Änderungen hier haben keine Auswirkungen auf bereits vergebene Gewichtungen.
+    moderators: Moderatoren
+    moderator: Moderator
   polls_panel:
     new_poll: Neue Abstimmung
     any_type: Alle Typen
@@ -2816,7 +2840,7 @@ de:
   group_survey:
     describe_other: Welcher Kategorie würdest Du Deiner Gruppe zuordnen?
     categories:
-      party: "Politische Parteien & Bewegungen"
+      party: Politische Parteien & Bewegungen
       coop: Genossenschaft
       union: Gewerkschaften
       nonprofit: Nonprofit oder NGO
@@ -2825,8 +2849,8 @@ de:
       government: Regierung/Örtliche Regierung
       other: Andere
       board: Vorstände & Ausschüsse
-      membership: "Vereine & Verbände"
-      self_managing: "Unternehmen & Genossenschaften"
+      membership: Vereine & Verbände
+      self_managing: Unternehmen & Genossenschaften
       cohousing: Wohngemeinschaften
     category_descriptions:
       board: Vorstände, Räte und Arbeitsgruppen in Nonprofits, Unternehmen oder Gemeinschaften
@@ -3425,24 +3449,16 @@ de:
     invite_people_via_email: Personen per E-Mail einladen
   dashboard_welcome:
     title: Willkommen bei Loomio
-    subtitle: Starte eine kostenlose Testversion für deine Gruppe oder erkunde zuerst
-      eine persönliche Beispielgruppe.
+    subtitle: Starte eine kostenlose Testversion für deine Gruppe oder erkunde zuerst eine persönliche Beispielgruppe.
     trial_title: Kostenlose Testversion starten
-    trial_body: Erstelle einen Bereich für deine Gruppe, lade Teammitglieder oder Mitglieder
-      ein und trefft eure erste echte Entscheidung.
+    trial_body: Erstelle einen Bereich für deine Gruppe, lade Teammitglieder oder Mitglieder ein und trefft eure erste echte Entscheidung.
     trial_cta: Kostenlose Testversion starten
     demo_title: Persönliche Beispielgruppe erkunden
-    demo_body: Probiere Abstimmungen, Umfragen und Gruppen-Admin-Einstellungen in deiner
-      eigenen privaten Kopie aus.
+    demo_body: Probiere Abstimmungen, Umfragen und Gruppen-Admin-Einstellungen in deiner eigenen privaten Kopie aus.
   demo_vote_modal:
     title: Das war’s schon — so einfach ist Abstimmen.
-    signed_out_body: Du schaust dir gerade eine Beispielgruppe an, daher wurde diese
-      Stimme nicht gespeichert. Erstelle ein kostenloses Konto, um eine Testversion
-      mit deiner Gruppe zu starten oder alles in einer privaten Kopie von {groupName}
-      auszuprobieren.
-    signed_in_body: Möchtest du es richtig ausprobieren? Öffne deine eigene private
-      Kopie von {groupName}, in der du abstimmen, Umfragen starten und Gruppen-Admin-Tools
-      testen kannst.
+    signed_out_body: Du schaust dir gerade eine Beispielgruppe an, daher wurde diese Stimme nicht gespeichert. Erstelle ein kostenloses Konto, um eine Testversion mit deiner Gruppe zu starten oder alles in einer privaten Kopie von {groupName} auszuprobieren.
+    signed_in_body: Möchtest du es richtig ausprobieren? Öffne deine eigene private Kopie von {groupName}, in der du abstimmen, Umfragen starten und Gruppen-Admin-Tools testen kannst.
     open_private_copy: Meine private Kopie öffnen
     start_trial: Kostenlose Testversion starten
   dashboard_cards:

@@ -12,14 +12,14 @@ import { exportTemplateFile } from '@/shared/helpers/template_file';
 export default new class PollTemplateService {
   canCreateTemplate(group) {
     return Session.isSignedIn() && !!group.id && (
-      group.adminsInclude(Session.user()) ||
+      group.adminsOrModeratorsInclude(Session.user()) ||
       (group.membersCanCreateTemplates && group.membersInclude(Session.user()))
     );
   }
 
   canEditTemplate(pollTemplate, group) {
     // Signed out, Session.userId and an authorless template's authorId are both null.
-    return group.adminsInclude(Session.user()) ||
+    return group.adminsOrModeratorsInclude(Session.user()) ||
       (group.membersCanCreateTemplates && Session.isSignedIn() && pollTemplate.authorId === Session.userId);
   }
 

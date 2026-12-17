@@ -1,10 +1,10 @@
 ---
-title: Конфиденциальность
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+title: Конфиденциальность группы
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: cdfbf70ebf9b92ae
   open: 3913f73fccf45868
@@ -23,8 +23,8 @@ generated:
   how-people-join: 2aa0c5dd9ce10191
   group-directory: f4d2f46e7f1eba32
   visible-to-parent-group: eea736726154f4a0
-title_source: 54a57c3147c49f33
-title_generated: 6d5c24967752a415
+title_source: 8b4497d54a7fcd97
+title_generated: 5240ef2e3f1aeed3
 ---
 
 <!-- translation-section: introduction -->

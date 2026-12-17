@@ -54,7 +54,7 @@ let wrapper;
 beforeEach(() => {
   vi.clearAllMocks();
   mocks.signedIn = true;
-  group = {id: 7, membersCanCreateTemplates: false, adminsInclude: () => true, membersInclude: () => true};
+  group = {id: 7, membersCanCreateTemplates: false, adminsInclude: () => true, adminsOrModeratorsInclude(u) { return this.adminsInclude(u); }, membersInclude: () => true};
   topic = {topicableType: 'Discussion', topicableId: 12,
     allowComments: false, allowReactions: false, commentLengthMax: 300, attachmentsAdminOnly: true,
     tags: ['Bargaining', 'Other thread category']};

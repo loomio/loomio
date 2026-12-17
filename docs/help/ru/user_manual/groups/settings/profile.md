@@ -1,22 +1,24 @@
 ---
-title: Профиль
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+title: Профиль группы
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: ec55705bb0966c86
-  name-and-handle: b932cfc15a8280f6
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
+  name: 102112d4d3ff7370
+  handle: 1c011667a0c1e27b
 generated:
   introduction: 8ced4f5761f5be38
-  name-and-handle: ad2571e690c53862
   description: 884a09d9e6f5fb1b
   cover-image-and-logo: 69af8e7adab609b1
-title_source: d696a35bdd1883da
-title_generated: 359497aff53e7d5d
+  name: 4ac477c25714f99b
+  handle: bef0700fccf90702
+title_source: 4932e030e9b908fe
+title_generated: 605f4272ceff4051
 ---
 
 <!-- translation-section: introduction -->
@@ -27,13 +29,19 @@ title_generated: 359497aff53e7d5d
 
 ![Настройки профиля группы](group_profile.png)
 
-<!-- translation-section: name-and-handle -->
+<!-- translation-section: name -->
 
-## Название и идентификатор
+## Название
 
-Выберите короткое название группы, особенно если в ней будут подгруппы. Loomio использует идентификатор в веб-адресе группы и её адресе электронной почты, например `loomio.com/your-group-handle` и `your-group-handle@loomio.com`.
+Выберите краткое название группы, особенно если в ней будут подгруппы. Вы можете изменить название группы в любое время, и это не повлияет на её веб-адрес или адрес электронной почты.
 
-Когда вы меняете идентификатор, ссылки с прежним идентификатором перенаправляют на новый адрес, а письма, отправленные на прежний адрес группы, продолжают поступать в группу. Loomio сохраняет до трёх прежних идентификаторов; при следующем изменении самый старый из них перестаёт действовать.
+<!-- translation-section: handle -->
+
+## Идентификатор
+
+Loomio использует идентификатор в веб-адресе группы и [адресе электронной почты группы](/en/user_manual/groups/email), например `loomio.com/your-group-handle` и `your-group-handle@loomio.com`. Идентификаторы должны быть уникальными и подходить для URL (строчные буквы, цифры и дефисы), а идентификаторы подгрупп начинаются с идентификатора родительской группы.
+
+При изменении идентификатора ссылки с прежним идентификатором перенаправляются на новый адрес, а письма, отправленные на прежний адрес группы, продолжают поступать в группу. Loomio сохраняет до трёх предыдущих идентификаторов; при последующем изменении самый старый из них перестаёт действовать.
 
 <!-- translation-section: description -->
 

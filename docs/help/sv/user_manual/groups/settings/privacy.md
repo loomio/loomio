@@ -17,14 +17,14 @@ generated:
   secret: 0f71cc134e3261e6
   how-people-join: '086759ebc4d2cadc'
   group-directory: 899cdf58eb622d3e
-title: Integritet
-title_source: 54a57c3147c49f33
-title_generated: d92007bd4d179b27
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+title: Gruppintegritet
+title_source: 8b4497d54a7fcd97
+title_generated: 19347786fb1f33f5
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->

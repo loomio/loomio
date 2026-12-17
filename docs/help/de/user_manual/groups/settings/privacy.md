@@ -1,10 +1,10 @@
 ---
-title: Datenschutz
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+title: Gruppendatenschutz
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: cdfbf70ebf9b92ae
   open: 3913f73fccf45868
@@ -23,8 +23,8 @@ generated:
   how-people-join: 53d05ef99b1f21e9
   group-directory: a2a04a18ff62ac2e
   visible-to-parent-group: faccdafacf3ca7b2
-title_source: 54a57c3147c49f33
-title_generated: f624fcf0dcbb39c0
+title_source: 8b4497d54a7fcd97
+title_generated: 49b1830c54665e12
 ---
 
 <!-- translation-section: introduction -->

@@ -816,6 +816,15 @@ ja:
     revoke_admin: 管理者の取り消し
     make_delegate: 委任する
     revoke_delegate: 委任を取り消す
+    role_heading: 役割
+    roles:
+      member: メンバー
+      moderator: モデレーター
+      admin: 管理者
+    role_messages:
+      member: "%{name} がメンバーになりました"
+      moderator: "%{name} がモデレーターになりました"
+      admin: "%{name} が管理者になりました"
   notifications:
     header: 通知
     no_notifications: 通知はありません
@@ -860,6 +869,7 @@ ja:
       user_reminded: "%{actor} が、%{title} への投票を呼びかけています。"
       thread_locked: "%{actor} がスレッドをロックしました: %{title}"
       membership_request_declined: "%{title}への参加申請は却下されました"
+      new_moderator: "%{actor} により %{title} のモデレーターになりました"
     without_title:
       unknown_sender: 認識できない送信者からのメールを確認してください
       group_announced: "%{actor} があなたをグループに招待しました"
@@ -944,6 +954,7 @@ ja:
       user_reminded: "%{actor} が、%{title} への投票を呼びかけています。"
       thread_locked: "%{actor} がスレッドをロックしました: %{title}"
       membership_request_declined: "%{title}への参加申請は却下されました"
+      new_moderator: "%{actor} により %{title} のモデレーターになりました"
   discussion_fork_actions:
     move: 動く
     moved: コメントを移動しています。少し時間がかかる場合があります
@@ -1127,6 +1138,9 @@ ja:
     inviting_guests_to_discussion: ゲストはあなたのグループに属しておらず、このディスカッションにのみアクセスできます
     topic_notification_history: スレッド通知履歴
     notification_history: 通知履歴
+    only_admins_or_moderators_can_announce: グループ全体に通知できるのは管理者とモデレーターのみです
+    only_admins_or_moderators_can_invite: ゲストを招待できるのは管理者とモデレーターのみです
+    only_admins_or_moderators_can_announce_or_invite: グループ全体に通知したりゲストを招待したりできるのは管理者とモデレーターのみです
   action_dock:
     add_to_timeline: タイムラインに追加
     remove_from_timeline: タイムラインから削除
@@ -1554,6 +1568,14 @@ ja:
     members_can_create_tags_help: メンバーがスレッドやアンケートにタグを付ける際に、新しいタグを作成できるようにする
     non_members_can_start_discussions: 非会員でも議論を開始できます
     non_members_can_start_discussions_help: 非メンバーがこのグループのテンプレートのいずれかからディスカッションを開始できるようにする
+    permissions_explanation_roles: |
+      グループにはグループ管理者、モデレーター、メンバーの3つの役割があります。
+      グループ管理者はグループの設定と役割を管理します。モデレーターはスレッドやアンケートを作成し、グループ内のすべてのスレッドやコメントを管理できます。メンバーの権限は下の設定で管理できます。
+    who_can_add_members: メンバーの招待と参加リクエストの承認ができる人
+    who_can_add_members_help: このグループへの招待や参加リクエストの確認ができる役割を選択してください。この権限を持つモデレーターは、一般メンバーを削除することもできます。
+    role_option_members: すべてのメンバー
+    role_option_moderators: モデレーターとグループ管理者
+    role_option_admins: グループ管理者のみ
   group_export_modal:
     title: グループデータのエクスポート
     body: <p>グループのデータのコピーはいつでもダウンロードできます。<a href="https://help.loomio.org/en/user_manual/groups/data_export/">もっと詳しく調べてください。</a></p><p>グループの規模に応じて、完了までに数分かかります。準備が完了すると、ファイルをダウンロードするためのリンクが記載された電子メールが届きます。</p>
@@ -2278,6 +2300,8 @@ ja:
     delegates: 代表者
     edit_vote_weights: 投票の重みを編集する
     vote_weights_are_defaults: これらのデフォルトの投票重みは、新規投票に適用されます。ここでの変更は、既に発行された投票重みには影響しません。
+    moderators: モデレーター
+    moderator: モデレーター
   polls_panel:
     new_poll: 新しい投票
     any_type: いろんなタイプ

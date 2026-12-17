@@ -7,7 +7,7 @@ class Api::V1::PollTemplatesController < Api::V1::RestfulController
       respond_with_resource
     else
       self.collection = PollTemplateService.group_templates(group: group)
-      unless group.admins.exists?(current_user.id)
+      unless group.admins_or_moderators_include?(current_user)
         self.collection = self.collection.reject(&:hidden?)
       end
       respond_with_collection
@@ -170,7 +170,7 @@ class Api::V1::PollTemplatesController < Api::V1::RestfulController
       group = current_user.groups.find_by!(id: template.group_id)
     end
 
-    unless group.admins.exists?(current_user.id) || template.author_id == current_user.id
+    unless group.admins_or_moderators_include?(current_user) || template.author_id == current_user.id
       raise CanCan::AccessDenied
     end
 

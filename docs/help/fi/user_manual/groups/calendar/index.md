@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: c62d8e3cee8cc5b6
+  introduction: d9a67009bf19f01e
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: ad3ac48c3f5928a4
+  introduction: 67b72cf4b7243fe9
   subscribe: 69f80822a00a7bb4
   privacy-and-updates: 207dfc4a066f24e3
   views: 0f6fec07e785f8a7
@@ -16,11 +16,11 @@ generated:
 title: Kalenteri
 title_source: d5d0a30b517e3bea
 title_generated: eab7dd1572a59a4f
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ translated:
 
 ![Ryhmän kalenteri Kuukausi-näkymässä](group_calendar.png)
 
-Kalenteri on oletuksena pois päältä, jotta sitä tarvitsemattomien ryhmien käyttöliittymä pysyy yksinkertaisempana. Ryhmän ylläpitäjät voivat ottaa sen käyttöön milloin tahansa kohdasta **Asetukset → Ominaisuudet** (katso [Ryhmän asetukset](/en/user_manual/groups/settings#group-features)).
+Kalenteri on oletuksena pois päältä, jotta sitä tarvitsemattomien ryhmien käyttöliittymä pysyy yksinkertaisempana. Ryhmän ylläpitäjät voivat ottaa sen käyttöön milloin tahansa kohdasta **Asetukset → Ominaisuudet** (katso [Ryhmän ominaisuudet](/en/user_manual/groups#group-features)).
 
 <!-- translation-section: views -->
 

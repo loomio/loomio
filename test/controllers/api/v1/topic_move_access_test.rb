@@ -15,7 +15,7 @@ class Api::V1::TopicMoveAccessTest < ActionController::TestCase
     get :move_access, params: {id: @topic.id, group_id: @destination.id}
 
     assert_response :success
-    assert_equal({'members_losing_access_count' => 7, 'can_retain_members_as_guests' => true}, response.parsed_body)
+    assert_equal({'members_losing_access_count' => 8, 'can_retain_members_as_guests' => true}, response.parsed_body)
     assert_equal groups(:group).id, @topic.reload.group_id
   end
 
@@ -75,7 +75,7 @@ class Api::V1::TopicMoveAccessTest < ActionController::TestCase
     sign_in @admin
     get :move_access, params: {id: @topic.id, make_direct: true}
     assert_response :success
-    assert_equal({'members_losing_access_count' => 14, 'can_retain_members_as_guests' => true}, response.parsed_body)
+    assert_equal({'members_losing_access_count' => 15, 'can_retain_members_as_guests' => true}, response.parsed_body)
 
     assert_no_difference -> { Notification.count } do
       patch :move, params: {id: @topic.id, make_direct: true, retain_members_as_guests: true}

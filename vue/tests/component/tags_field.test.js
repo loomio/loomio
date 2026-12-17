@@ -27,6 +27,7 @@ describe('tags field', () => {
       membersCanCreateTags: false,
       membersInclude: () => true,
       adminsInclude: () => false,
+      adminsOrModeratorsInclude(user) { return this.adminsInclude(user); },
       parentOrSelf: () => group,
       tags: () => [{name: 'Existing', color: '#123456'}]
     });

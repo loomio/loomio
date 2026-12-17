@@ -73,6 +73,7 @@ class GroupTest < ActiveSupport::TestCase
   test "members and admins match the fixture membership matrix exactly" do
     expected_member_ids = users(
       :admin,
+      :moderator,
       :user,
       :member,
       :member_quiet,
@@ -98,7 +99,7 @@ class GroupTest < ActiveSupport::TestCase
   end
 
   test "delivery scopes match the fixture membership volume matrix exactly" do
-    normal = users(:admin, :user, :member, :member_normal)
+    normal = users(:admin, :moderator, :user, :member, :member_normal)
     loud = users(:member_loud, :reader_quiet)
     expectations = {
       email_enabled_members: normal + loud,

@@ -38,7 +38,7 @@ describe('item tagging', () => {
     vi.stubGlobal('matchMedia', () => ({matches: false, addEventListener() {}, removeEventListener() {}}));
     group = {
       id: 1, subgroupsCount: 0, isEnabled: () => true, membersCanCreateTags: false, membersCanEditDiscussions: false,
-      membersInclude: () => true, adminsInclude: () => false,
+      membersInclude: () => true, adminsInclude: () => false, adminsOrModeratorsInclude() { return this.adminsInclude(); },
       parentOrSelf: () => group,
       tags: () => [{id: 1, name: 'Budget', usedGroupIds: [1]}, {id: 2, name: 'Governance', usedGroupIds: [1]}]
     };

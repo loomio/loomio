@@ -47,6 +47,7 @@ class MemberLookupContractTest < ActiveSupport::TestCase
         poll_id: poll.id,
         expected: {
           group_admin: topic.group_id.present? && topic.group.admins_include?(user),
+          group_moderator: topic.group_id.present? && topic.group.moderators_include?(user),
           group_member: topic.group_id.present? && topic.group.members_include?(user),
           topic_admin: topic.admins_include?(user),
           topic_member: topic.members_include?(user),

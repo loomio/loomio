@@ -38,7 +38,7 @@ module Ability::GroupState
       group_disabled_or_discarded?(group) || group_disabled_or_discarded?(group.parent)
     end
 
-    cannot [ :make_admin, :make_delegate, :resend ], ::Membership do |membership|
+    cannot [ :make_admin, :make_moderator, :make_delegate, :resend ], ::Membership do |membership|
       group_disabled_or_discarded?(membership.group)
     end
     cannot :update, ::Membership do |membership|

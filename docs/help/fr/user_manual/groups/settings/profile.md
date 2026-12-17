@@ -1,21 +1,23 @@
 ---
 title: Profil
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: ec55705bb0966c86
-  name-and-handle: b932cfc15a8280f6
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
+  name: 102112d4d3ff7370
+  handle: 1c011667a0c1e27b
 generated:
   introduction: f1c11fc1cfc9780e
-  name-and-handle: 516f57da289c7f47
   description: 0a785e49b76f850d
   cover-image-and-logo: 25d48f2063a0b456
-title_source: d696a35bdd1883da
+  name: c7cc6b2dfd192064
+  handle: 628ddcc3a02dfaac
+title_source: 4932e030e9b908fe
 title_generated: e267d343821f264e
 ---
 
@@ -27,13 +29,19 @@ L’onglet Profil permet de définir comment votre groupe est identifié et pré
 
 ![Paramètres du profil du groupe](group_profile.png)
 
-<!-- translation-section: name-and-handle -->
+<!-- translation-section: name -->
 
-## Nom et identifiant
+## Nom
 
-Choisissez un nom de groupe concis, en particulier si le groupe doit contenir des sous-groupes. Loomio utilise l’identifiant dans l’adresse web et l’adresse e-mail du groupe, par exemple `loomio.com/your-group-handle` et `your-group-handle@loomio.com`.
+Choisissez un nom de groupe concis, en particulier si le groupe contiendra des sous-groupes. Vous pouvez modifier le nom du groupe à tout moment sans affecter son adresse web ni son adresse e-mail.
 
-Lorsque vous modifiez l’identifiant, les liens utilisant l’ancien identifiant redirigent vers la nouvelle adresse, et les e-mails envoyés à l’ancienne adresse du groupe continuent de parvenir au groupe. Loomio conserve jusqu’à trois anciens identifiants ; toute modification supplémentaire de l’identifiant entraîne l’expiration du plus ancien.
+<!-- translation-section: handle -->
+
+## Identifiant
+
+Loomio utilise l'identifiant dans l'adresse web du groupe et dans [l'adresse e-mail du groupe](/en/user_manual/groups/email), par exemple `loomio.com/your-group-handle` et `your-group-handle@loomio.com`. Les identifiants doivent être uniques et compatibles avec les URL (lettres minuscules, chiffres et tirets), et les identifiants de sous-groupe commencent par l'identifiant de leur groupe parent.
+
+Lorsque vous modifiez l'identifiant, les liens utilisant l'identifiant précédent redirigent vers la nouvelle adresse, et les e-mails envoyés à l'ancienne adresse du groupe continuent d'arriver dans le groupe. Loomio conserve jusqu'à trois identifiants précédents ; toute nouvelle modification après cela entraîne l'expiration du plus ancien.
 
 <!-- translation-section: description -->
 

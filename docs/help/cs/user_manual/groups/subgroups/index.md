@@ -1,7 +1,7 @@
 ---
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   how-people-join: 4ea34789d1a261fd
@@ -13,7 +13,7 @@ sections:
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 78eb245317556fd6
-  add-a-subgroup: 0fa201ed87626c75
+  add-a-subgroup: 8f383b5425c3b3da
   subgroup-settings: 1110df04a0867a55
   privacy: 78a60d57b1dd9b4b
   how-people-join: dcc74d9742eb3737
@@ -26,11 +26,11 @@ generated:
 title: Podskupiny
 title_source: 9f81e728f70cae3e
 title_generated: f61079245d82ab42
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -52,13 +52,13 @@ Podskupiny fungují jako běžné skupiny a mají většinu stejných funkcí a 
 >[!Note]
 >Kdo může přidávat podskupiny, určuje [nastavení oprávnění](/en/user_manual/groups/settings/permissions) nadřazené skupiny. Ve výchozím nastavení mohou podskupiny vytvářet pouze správci skupiny.
 
-Pokud chceš vytvořit podskupinu, otevři stránku nadřazené skupiny, v postranním panelu vyber **Nová podskupina**, zadej název, zvol nastavení soukromí a vyber **Vytvořit podskupinu**.
+Pokud chceš vytvořit podskupinu, otevři stránku nadřazené skupiny, v postranním panelu vyber **Nová podskupina**, zadej název, zvol nastavení soukromí a vyber **Založit podskupinu**.
 
 ![Tlačítko Nová podskupina v postranním panelu družstva Oatmilk](subgroups-sidebar.png)
 
 ![Formulář nové podskupiny pro pracovní skupinu pro obaly](subgroups_new.png)
 
-Až bude podskupina připravená, [pozvi lidi](/en/user_manual/groups/inviting_people), aby se k ní připojili. [Nastavení skupiny](/en/user_manual/groups/settings) můžeš změnit přes **Nastavení** na stránce podskupiny.
+Až bude podskupina připravená, [pozvi lidi](/en/user_manual/groups/inviting_people), aby se k ní připojili. [Profil](/en/user_manual/groups/settings/profile), [soukromí](/en/user_manual/groups/settings/privacy) a [role a oprávnění](/en/user_manual/groups/settings/permissions) podskupiny můžeš změnit přes **Nastavení** na stránce podskupiny.
 
 ![Akce Upravit nastavení skupiny u pracovní skupiny pro obaly](subgroups_edit_group_settings.png)
 

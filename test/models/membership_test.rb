@@ -65,6 +65,7 @@ class MembershipTest < ActiveSupport::TestCase
   test "active and admin scopes match the fixture membership matrix exactly" do
     active = users(
       :admin,
+      :moderator,
       :user,
       :member,
       :member_quiet,
@@ -85,6 +86,7 @@ class MembershipTest < ActiveSupport::TestCase
   test "permission membership lookups agree from the user and group sides" do
     matrix_users = users(
       :admin,
+      :moderator,
       :user,
       :member,
       :member_quiet,

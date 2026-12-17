@@ -1,7 +1,7 @@
 ---
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   how-people-join: 4ea34789d1a261fd
@@ -13,7 +13,7 @@ sections:
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 809d8c0a7bd2dfeb
-  add-a-subgroup: d33757bdbe29c749
+  add-a-subgroup: 8a5035969b105fd8
   subgroup-settings: '06494f410b92455b'
   privacy: b8bc704ec04ddf53
   how-people-join: caaae12c3a59b37a
@@ -26,11 +26,11 @@ generated:
 title: Subgrups
 title_source: 9f81e728f70cae3e
 title_generated: abec0e69032d237a
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -58,7 +58,7 @@ Per crear un subgrup, obre la pàgina del teu grup principal, selecciona **Nou s
 
 ![Formulari de nou subgrup per al grup de treball d'embalatge](subgroups_new.png)
 
-Quan el subgrup estigui a punt, [convida persones](/en/user_manual/groups/inviting_people) a unir-s'hi. Pots canviar la [configuració del grup](/en/user_manual/groups/settings) del subgrup des de **Configuració** a la pàgina del subgrup.
+Quan el subgrup estigui a punt, [convida persones](/en/user_manual/groups/inviting_people) a unir-s'hi. Pots canviar el [perfil](/en/user_manual/groups/settings/profile), la [privacitat](/en/user_manual/groups/settings/privacy) i els [rols i permisos](/en/user_manual/groups/settings/permissions) del subgrup des de **Configuració** a la pàgina del subgrup.
 
 ![Acció Edita la configuració del grup al grup de treball d'embalatge](subgroups_edit_group_settings.png)
 

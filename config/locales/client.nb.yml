@@ -879,6 +879,15 @@ nb:
       group: Fjern fra gruppen
       poll: Fjern fra %{pollType}
     cancel_invitation: Avbryt invitasjonen
+    role_heading: Rolle
+    roles:
+      member: Medlem
+      moderator: Moderator
+      admin: Admin
+    role_messages:
+      member: "%{name} er nå medlem"
+      moderator: "%{name} er nå moderator"
+      admin: "%{name} er nå admin"
   notification_nouns:
     comment: kommentar
     discussion: diskusjon
@@ -928,6 +937,7 @@ nb:
       user_mentioned: "%{actor} omtalte deg i: %{title}"
       group_mentioned: "%{actor} omtalte gruppen i: %{title}"
       user_reminded: "%{actor} minner deg på å stemme i: %{title}"
+      new_moderator: "%{actor} gjorde deg til moderator for %{title}"
     with_title:
       unknown_sender: Se gjennom e-post fra en ukjent avsender
       comment_replied_to: "%{actor} svarte deg i: %{title}"
@@ -969,6 +979,7 @@ nb:
       user_mentioned: "%{actor} omtalte deg i: %{title}"
       group_mentioned: "%{actor} omtalte gruppen i: %{title}"
       user_reminded: "%{actor} minner deg på å stemme i: %{title}"
+      new_moderator: "%{actor} gjorde deg til moderator for %{title}"
     without_title:
       unknown_sender: Se gjennom e-post fra ukjent avsender
       discussion_announced: "%{actor} inviterte deg til en diskusjon"
@@ -1238,6 +1249,9 @@ nb:
       modal_title: Velg gruppemedlemmer
     flash:
       success: "%{count} varsler sendt"
+    only_admins_or_moderators_can_announce: Bare admins og moderatorer kan varsle hele gruppen
+    only_admins_or_moderators_can_invite: Bare admins og moderatorer kan invitere gjester
+    only_admins_or_moderators_can_announce_or_invite: Bare admins og moderatorer kan varsle hele gruppen eller invitere gjester
   action_dock:
     add_to_timeline: Legg til på tidslinjen
     remove_from_timeline: Fjern fra tidslinjen
@@ -1518,22 +1532,16 @@ nb:
     country_disclaimer: Land er basert på brukerens IP-adresse og er ikke særlig nøyaktig. Bruk dette kun som en grov pekepinn.
   dashboard_welcome:
     title: Velkommen til Loomio
-    subtitle: Start en gratis prøveperiode for gruppen din, eller utforsk en personlig
-      eksempelgruppe først.
+    subtitle: Start en gratis prøveperiode for gruppen din, eller utforsk en personlig eksempelgruppe først.
     trial_title: Start en gratis prøveperiode
-    trial_body: Opprett et rom for gruppen din, inviter medlemmene og ta deres første
-      virkelige beslutning.
+    trial_body: Opprett et rom for gruppen din, inviter medlemmene og ta deres første virkelige beslutning.
     trial_cta: Start en gratis prøveperiode
     demo_title: Utforsk en personlig eksempelgruppe
-    demo_body: Prøv å stemme, opprette avstemninger og teste gruppeadministratorinnstillinger
-      i din egen private kopi.
+    demo_body: Prøv å stemme, opprette avstemninger og teste gruppeadministratorinnstillinger i din egen private kopi.
   demo_vote_modal:
     title: Så enkelt er det faktisk å stemme.
-    signed_out_body: Du utforsker en eksempelgruppe, så denne stemmen ble ikke lagret.
-      Opprett en gratis konto for å starte en prøveperiode med din egen gruppe, eller
-      prøv alt selv i en privat kopi av {groupName}.
-    signed_in_body: Vil du prøve det på ordentlig? Åpne din egen private kopi av {groupName}
-      der du kan stemme, starte avstemninger og teste gruppeadministratorverktøy.
+    signed_out_body: Du utforsker en eksempelgruppe, så denne stemmen ble ikke lagret. Opprett en gratis konto for å starte en prøveperiode med din egen gruppe, eller prøv alt selv i en privat kopi av {groupName}.
+    signed_in_body: Vil du prøve det på ordentlig? Åpne din egen private kopi av {groupName} der du kan stemme, starte avstemninger og teste gruppeadministratorverktøy.
     open_private_copy: Åpne min private kopi
     start_trial: Start en gratis prøveperiode
   dashboard_cards:
@@ -1878,6 +1886,14 @@ nb:
       group_updated: Gruppe oppdatert
       logo_removed: Logo fjernet
       cover_photo_removed: Forsidebilde fjernet
+    permissions_explanation_roles: |
+      Grupper har tre roller: gruppeadmin, moderator og medlem.
+      Gruppeadmins administrerer gruppeinnstillinger og roller. Moderatorer kan starte tråder og avstemninger og moderere alle tråder og kommentarer i gruppen. Bruk innstillingene nedenfor for å styre hva medlemmer kan gjøre.
+    who_can_add_members: Hvem kan invitere medlemmer og godkjenne forespørsler
+    who_can_add_members_help: Velg hvilke roller som kan invitere folk til å bli med i denne gruppen og behandle forespørsler om medlemskap. Moderatorer med denne tillatelsen kan også fjerne vanlige medlemmer.
+    role_option_members: Alle medlemmer
+    role_option_moderators: Moderatorer og gruppeadmins
+    role_option_admins: Bare gruppeadmins
   group_export_modal:
     title: Eksporter gruppedata
     body: |
@@ -2676,6 +2692,8 @@ nb:
     last_seen: Sist sett %{date}
     invited_by_name: Invitert av %{name}
     accepted: Medlemmer
+    moderators: Moderatorer
+    moderator: Moderator
   polls_panel:
     new_poll: Ny avstemning
     any_type: Alle typer

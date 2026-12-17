@@ -123,8 +123,8 @@ test('become_subgroup_admin', async ({ page, manual: screenshot }) => {
   await expectLabel(page.locator('.group-page__name'), 'Packaging Working Group')
   await page.locator('.group-page-members-tab').click()
   await member(page, 'Jamie Chen').locator('.membership-dropdown__button').click()
-  await expectLabel(page.locator('.v-overlay--active .membership-dropdown__toggle-admin'), 'Make admin')
+  await expectLabel(page.locator('.v-overlay--active .membership-dropdown__role--admin'), 'Admin')
   await screenshot.capture('groups/subgroups/member_make_admin', {
-    spotlight: spotlight('.v-overlay .membership-dropdown__toggle-admin')
+    spotlight: spotlight('.v-overlay .membership-dropdown__role--admin')
   });
 });

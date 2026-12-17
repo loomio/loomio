@@ -9,6 +9,7 @@ import Records from '@/shared/services/records';
 // asks the client models who counts as an admin or member.
 abilityContract('member_lookups', {
   group_admin: ({topic, user}) => topic.group().adminsInclude(user),
+  group_moderator: ({topic, user}) => topic.group().moderatorsInclude(user),
   group_member: ({topic, user}) => topic.group().membersInclude(user),
   topic_admin: ({topic, user}) => topic.adminsInclude(user),
   topic_member: ({topic, user}) => topic.membersInclude(user),

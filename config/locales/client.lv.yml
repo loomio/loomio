@@ -879,6 +879,15 @@ lv:
       group: Izņemt no grupas
       poll: Izņemt no %{pollType}
     cancel_invitation: Atcelt ielūgumu
+    role_heading: Loma
+    roles:
+      member: Dalībnieks
+      moderator: Moderators
+      admin: Administrators
+    role_messages:
+      member: "%{name} tagad ir dalībnieks"
+      moderator: "%{name} tagad ir moderators"
+      admin: "%{name} tagad ir administrators"
   notification_nouns:
     comment: komentārs
     discussion: diskusija
@@ -928,6 +937,7 @@ lv:
       user_mentioned: "%{actor} pieminēja tevi: %{title}"
       group_mentioned: "%{actor} pieminēja grupu: %{title}"
       user_reminded: "%{actor} atgādina tev balsot: %{title}"
+      new_moderator: "%{actor} iecēla tevi par %{title} moderatoru"
     with_title:
       unknown_sender: Lūdzu, pārbaudi e-pastu no neatpazīta sūtītāja
       comment_replied_to: "%{actor} atbildēja tev: %{title}"
@@ -969,6 +979,7 @@ lv:
       user_mentioned: "%{actor} pieminēja tevi: %{title}"
       group_mentioned: "%{actor} pieminēja grupu: %{title}"
       user_reminded: "%{actor} atgādina nobalsot: %{title}"
+      new_moderator: "%{actor} iecēla tevi par %{title} moderatoru"
     without_title:
       unknown_sender: Pārskati e-pastu no neatpazīta sūtītāja
       discussion_announced: "%{actor} uzaicināja tevi uz diskusiju"
@@ -1238,6 +1249,9 @@ lv:
       modal_title: Atlasīt grupas dalībniekus
     flash:
       success: Nosūtīti %{count} paziņojumi
+    only_admins_or_moderators_can_announce: Tikai administratori un moderatori var paziņot visai grupai
+    only_admins_or_moderators_can_invite: Tikai administratori un moderatori var ielūgt viesus
+    only_admins_or_moderators_can_announce_or_invite: Tikai administratori un moderatori var paziņot visai grupai vai ielūgt viesus
   action_dock:
     add_to_timeline: Pievienot laika joslai
     remove_from_timeline: Noņemt no laika joslas
@@ -1518,22 +1532,16 @@ lv:
     country_disclaimer: Valsts tiek noteikta pēc lietotāja IP adreses un nav īpaši precīza. Uztver to tikai kā aptuvenu norādi.
   dashboard_welcome:
     title: Laipni lūdzam Loomio
-    subtitle: Sāciet bezmaksas izmēģinājumu savai grupai vai vispirms izpētiet personīgu
-      piemēra grupu.
+    subtitle: Sāciet bezmaksas izmēģinājumu savai grupai vai vispirms izpētiet personīgu piemēra grupu.
     trial_title: Sākt bezmaksas izmēģinājumu
-    trial_body: Izveidojiet vietu savai grupai, uzaiciniet dalībniekus un pieņemiet
-      pirmo īsto lēmumu.
+    trial_body: Izveidojiet vietu savai grupai, uzaiciniet dalībniekus un pieņemiet pirmo īsto lēmumu.
     trial_cta: Sākt bezmaksas izmēģinājumu
     demo_title: Izpētīt personīgu piemēra grupu
-    demo_body: Izmēģiniet balsošanu, aptauju veidošanu un grupas administratora iestatījumus
-      savā privātajā kopijā.
+    demo_body: Izmēģiniet balsošanu, aptauju veidošanu un grupas administratora iestatījumus savā privātajā kopijā.
   demo_vote_modal:
     title: Tas arī viss — balsot tiešām ir tik vienkārši.
-    signed_out_body: Jūs apskatāt piemēra grupu, tāpēc šī balss netika saglabāta. Izveidojiet
-      bezmaksas kontu, lai sāktu izmēģinājumu ar savu grupu vai izmēģinātu visu privātā
-      {groupName} kopijā.
-    signed_in_body: Vēlaties izmēģināt pa īstam? Atveriet savu privāto {groupName} kopiju,
-      kurā varat balsot, veidot aptaujas un pārbaudīt grupas administratora rīkus.
+    signed_out_body: Jūs apskatāt piemēra grupu, tāpēc šī balss netika saglabāta. Izveidojiet bezmaksas kontu, lai sāktu izmēģinājumu ar savu grupu vai izmēģinātu visu privātā {groupName} kopijā.
+    signed_in_body: Vēlaties izmēģināt pa īstam? Atveriet savu privāto {groupName} kopiju, kurā varat balsot, veidot aptaujas un pārbaudīt grupas administratora rīkus.
     open_private_copy: Atvērt manu privāto kopiju
     start_trial: Sākt bezmaksas izmēģinājumu
   dashboard_cards:
@@ -1878,6 +1886,14 @@ lv:
       group_updated: Grupa atjaunināta
       logo_removed: Logotips noņemts
       cover_photo_removed: Vāka attēls noņemts
+    permissions_explanation_roles: |
+      Grupās ir trīs lomas: grupas administrators, moderators un dalībnieks.
+      Grupas administratori pārvalda grupas iestatījumus un lomas. Moderatori var sākt pavedienus un aptaujas, kā arī moderēt jebkuru pavedienu vai komentāru grupā. Izmanto tālāk esošos iestatījumus, lai noteiktu, ko var darīt dalībnieki.
+    who_can_add_members: Kurš var ielūgt dalībniekus un apstiprināt pieprasījumus
+    who_can_add_members_help: Izvēlies, kuras lomas var ielūgt cilvēkus pievienoties šai grupai un izskatīt pievienošanās pieprasījumus. Moderatori ar šo atļauju var arī izņemt parastos dalībniekus.
+    role_option_members: Visi dalībnieki
+    role_option_moderators: Moderatori un grupas administratori
+    role_option_admins: Tikai grupas administratori
   group_export_modal:
     title: Eksportēt grupas datus
     body: |
@@ -2676,6 +2692,8 @@ lv:
     last_seen: Pēdējo reizi redzēts %{date}
     invited_by_name: Ielūdza %{name}
     accepted: Dalībnieki
+    moderators: Moderatori
+    moderator: Moderators
   polls_panel:
     new_poll: Jauna aptauja
     any_type: Visi veidi

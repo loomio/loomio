@@ -1,16 +1,18 @@
 ---
 title: Групи
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
+  group-features: e60e78f86e48e357
 generated:
   introduction: 063f3b379d48d7d7
   administration-facilitation-and-moderation-code-of-conduct: 984028c02c20f1e9
+  group-features: 8c320d068e7730e8
 title_source: 39bbb719fa2b9d22
 title_generated: 8e3d9da9ed4e6b9b
 ---
@@ -28,6 +30,17 @@ title_generated: 8e3d9da9ed4e6b9b
 Щоб розпочати, [створіть групу](/en/user_manual/groups/starting_a_group), виберіть її [налаштування приватності](/en/user_manual/groups/settings/privacy) та [запросіть людей](/en/user_manual/groups/inviting_people).
 
 Якщо ви готуєте нову групу, перегляньте сторінку [Знайомство вашої групи з Loomio](/en/user_manual/overview/introducing_loomio), де наведено практичну послідовність дій від вибору першого завдання до запису висновку.
+
+<!-- translation-section: group-features -->
+
+## Функції групи
+
+Адміністратори групи можуть увімкнути або вимкнути додаткові вкладки групи в розділі **Налаштування → Функції**:
+
+- **Календар** (вимкнено за замовчуванням): вмикає [календар групи](/en/user_manual/groups/calendar), підписки на стрічки календаря та зовнішні стрічки календаря, а також додає календар групи до стрічки учасників.
+- **Завдання** (увімкнено за замовчуванням): показує або приховує вкладку групи [Завдання](/en/user_manual/discussions/tasks). Якщо в жодній із груп учасника не ввімкнено Завдання або Календар, відповідна вкладка також приховується в його стрічці.
+
+![Налаштування функцій групи](settings/group_features.png)
 
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 

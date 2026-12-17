@@ -5,29 +5,29 @@ import GroupAbility from '@/shared/abilities/group_ability';
 import MembershipAbility from '@/shared/abilities/membership_ability';
 import FlashService   from '@/shared/services/flash';
 import EventBus from '@/shared/services/event_bus';
-import { snakeCase } from 'lodash-es';
-import UrlFor from '@/mixins/url_for';
+import { manualUrl } from '@/shared/helpers/manual_url';
 import { useI18n } from 'vue-i18n';
 
 export default
 {
   setup() {
-    const { t } = useI18n();
-    return { t };
+    const { t, locale } = useI18n();
+    return { t, locale, manualUrl };
   },
-  mixins: [UrlFor],
   props: {
     membership: Object
   },
 
   methods: {
     canPerformAction() {
-      return true ||
-            this.canSetTitle()        ||
-            this.canSetName()          ||
-            this.canRemoveMembership() ||
-            this.canResendMembership() ||
-            this.canToggleAdmin();
+      return this.canSetTitle() ||
+             this.canSetName() ||
+             this.canRemoveMembership() ||
+             this.canResendMembership() ||
+             this.canViewNotificationHistory() ||
+             this.canSetRole() ||
+             this.canMakeDelegate() ||
+             this.canRemoveDelegate();
     },
 
     canSetName() {
@@ -112,10 +112,38 @@ export default
       });
     },
 
-    canToggleAdmin() {
-      return ((this.membership.group().adminMembershipsCount === 0) && (this.membership.user() === Session.user())) ||
-      (GroupAbility.canUpdate(this.membership.group()) && (!this.membership.admin || this.canRemoveMembership(this.membership))) ||
-      (this.membership.userIs(Session.user()) && this.membership.group().parentOrSelf().adminsInclude(Session.user()));
+    canSetRole() {
+      return MembershipAbility.canSetRole(this.membership);
+    },
+
+    availableRoles() {
+      return MembershipAbility.availableRoles(this.membership);
+    },
+
+    roleOptions() {
+      return [
+        { value: 'member', title: this.t('membership_dropdown.roles.member') },
+        { value: 'moderator', title: this.t('membership_dropdown.roles.moderator') },
+        { value: 'admin', title: this.t('membership_dropdown.roles.admin') }
+      ];
+    },
+
+    setRole(role) {
+      if (role === this.membership.role()) { return; }
+      if (!this.availableRoles().includes(role)) { return; }
+
+      const demotingSelfFromAdmin = this.membership.admin &&
+        role !== 'admin' &&
+        this.membership.userId === Session.userId;
+
+      if (demotingSelfFromAdmin && !window.confirm(this.t('memberships_page.remove_admin_from_self.question'))) {
+        return;
+      }
+
+      const name = this.membership.userName() || this.membership.userEmail;
+      return Records.memberships.setRole(this.membership, role)
+        .then(() => FlashService.success(`membership_dropdown.role_messages.${role}`, { name }))
+        .catch(error => FlashService.fromServer(error));
     },
 
     canMakeDelegate() {
@@ -132,14 +160,6 @@ export default
 
     removeDelegate() {
       Records.memberships.remote.postMember(this.membership.id, 'remove_delegate')
-    },
-
-    toggleAdmin(membership) {
-      const method = this.membership.admin ? 'removeAdmin' : 'makeAdmin';
-      if (this.membership.admin && (this.membership.user() === Session.user()) && !confirm(this.$t('memberships_page.remove_admin_from_self.question'))) { return; }
-      Records.memberships[method](this.membership).then(() => {
-        FlashService.success(`memberships_page.messages.${snakeCase(method)}_success`, {name: (this.membership.userName() || this.membership.userEmail)});
-      });
     }
   }
 };
@@ -153,8 +173,31 @@ export default
         //- span(v-t="'membership_dropdown.membership_options'")
         common-icon(name="mdi-dots-vertical")
     v-list.group-actions-dropdown__menu-content
-      v-list-item.membership-dropdown__view-profile(:to="urlFor(membership.user())")
-        v-list-item-title(v-t="'membership_dropdown.view_profile'")
+      template(v-if='canSetRole()')
+        .d-flex.align-center.justify-space-between.px-4.pt-1.pb-1.membership-dropdown__role-header
+          span.text-caption.text-medium-emphasis.font-weight-medium {{ t('membership_dropdown.role_heading') }}
+          a.text-caption.text-medium-emphasis.text-decoration-underline.membership-dropdown__roles-help(
+            :href="manualUrl('user_manual/groups/settings/permissions', locale)"
+            target="_blank"
+            rel="noopener noreferrer"
+            @click.stop
+          ) {{ t('common.help') }}
+        v-list-item(
+          v-for="option in roleOptions()"
+          :key="option.value"
+          :class="`membership-dropdown__role--${option.value}`"
+          :active="membership.role() === option.value"
+          :disabled="!availableRoles().includes(option.value)"
+          @click="setRole(option.value)"
+        )
+          template(v-slot:prepend)
+            common-icon.mr-2(
+              size="small"
+              :name="membership.role() === option.value ? 'mdi-radiobox-marked' : 'mdi-radiobox-blank'"
+              :color="membership.role() === option.value ? 'primary' : undefined"
+            )
+          v-list-item-title {{ option.title }}
+        v-divider.my-1
       v-list-item.membership-dropdown__set-name(v-if='canSetName()' @click='setName()')
         v-list-item-title(v-t="'membership_dropdown.set_name_and_username'")
       v-list-item.membership-dropdown__set-title(v-if='canSetTitle()' @click='setTitle()')
@@ -164,9 +207,6 @@ export default
         v-list-item-title(v-t="'membership_dropdown.invitation_resent'", v-if='membership.resent')
       v-list-item.membership-dropdown__notification-history(v-if='canViewNotificationHistory()' @click='viewNotificationHistory()')
         v-list-item-title {{ t('membership_notification_history.invitation_delivery_history') }}
-      v-list-item.membership-dropdown__toggle-admin(v-if='canToggleAdmin()' @click='toggleAdmin()')
-        v-list-item-title(v-t="'membership_dropdown.make_coordinator'", v-if='!membership.admin')
-        v-list-item-title(v-t="'membership_dropdown.revoke_admin'", v-if='membership.admin')
       v-list-item.membership-dropdown__make-delegate(v-if='canMakeDelegate()' @click='makeDelegate()')
         v-list-item-title(v-t="'membership_dropdown.make_delegate'")
       v-list-item.membership-dropdown__make-delegate(v-if='canRemoveDelegate()' @click='removeDelegate()')

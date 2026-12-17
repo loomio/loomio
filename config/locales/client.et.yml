@@ -879,6 +879,15 @@ et:
       group: Eemalda grupist
       poll: 'Eemalda: %{pollType}'
     cancel_invitation: Tühista kutse
+    role_heading: Roll
+    roles:
+      member: Liige
+      moderator: Moderaator
+      admin: Administraator
+    role_messages:
+      member: "%{name} on nüüd liige"
+      moderator: "%{name} on nüüd moderaator"
+      admin: "%{name} on nüüd administraator"
   notification_nouns:
     comment: kommentaar
     discussion: arutelu
@@ -928,6 +937,7 @@ et:
       user_mentioned: "%{actor} mainis sind: %{title}"
       group_mentioned: "%{actor} mainis gruppi: %{title}"
       user_reminded: "%{actor} tuletab meelde hääletada: %{title}"
+      new_moderator: "%{actor} määras sind moderaatoriks: %{title}"
     with_title:
       unknown_sender: Palun vaata üle tundmatult saatjalt saabunud e-kiri
       comment_replied_to: "%{actor} vastas sulle: %{title}"
@@ -969,6 +979,7 @@ et:
       user_mentioned: "%{actor} mainis sind: %{title}"
       group_mentioned: "%{actor} mainis gruppi: %{title}"
       user_reminded: "%{actor} tuletab meelde hääletada: %{title}"
+      new_moderator: "%{actor} määras sind moderaatoriks: %{title}"
     without_title:
       unknown_sender: Vaata üle tundmatu saatja e-kiri
       discussion_announced: "%{actor} kutsus sind arutelusse"
@@ -1238,6 +1249,9 @@ et:
       modal_title: Vali grupi liikmed
     flash:
       success: Saadeti %{count} teavitust
+    only_admins_or_moderators_can_announce: Ainult administraatorid ja moderaatorid saavad kogu gruppi teavitada
+    only_admins_or_moderators_can_invite: Ainult administraatorid ja moderaatorid saavad külalisi kutsuda
+    only_admins_or_moderators_can_announce_or_invite: Ainult administraatorid ja moderaatorid saavad kogu gruppi teavitada või külalisi kutsuda
   action_dock:
     add_to_timeline: Lisa ajajoonele
     remove_from_timeline: Eemalda ajajoonelt
@@ -1523,15 +1537,11 @@ et:
     trial_body: Loo oma grupile ruum, kutsu liikmed ja tee esimene päris otsus.
     trial_cta: Alusta tasuta prooviperioodi
     demo_title: Tutvu isikliku näidisgrupiga
-    demo_body: Proovi hääletamist, küsitluste loomist ja grupi administraatori seadeid
-      oma privaatses koopias.
+    demo_body: Proovi hääletamist, küsitluste loomist ja grupi administraatori seadeid oma privaatses koopias.
   demo_vote_modal:
     title: Ongi kõik — hääletamine on tõesti nii lihtne.
-    signed_out_body: Sirvid näidisgruppi, seega seda häält ei salvestatud. Loo tasuta
-      konto, et alustada prooviperioodi oma grupiga või proovida kõike {groupName} privaatses
-      koopias.
-    signed_in_body: Soovid päriselt proovida? Ava oma privaatne koopia grupist {groupName},
-      kus saad hääletada, luua küsitlusi ja katsetada grupi administraatori tööriistu.
+    signed_out_body: Sirvid näidisgruppi, seega seda häält ei salvestatud. Loo tasuta konto, et alustada prooviperioodi oma grupiga või proovida kõike {groupName} privaatses koopias.
+    signed_in_body: Soovid päriselt proovida? Ava oma privaatne koopia grupist {groupName}, kus saad hääletada, luua küsitlusi ja katsetada grupi administraatori tööriistu.
     open_private_copy: Ava minu privaatne koopia
     start_trial: Alusta tasuta prooviperioodi
   dashboard_cards:
@@ -1876,6 +1886,14 @@ et:
       group_updated: Grupp uuendatud
       logo_removed: Logo eemaldatud
       cover_photo_removed: Kaanepilt eemaldatud
+    permissions_explanation_roles: |
+      Gruppides on kolm rolli: grupi administraator, moderaator ja liige.
+      Grupi administraatorid haldavad grupi seadeid ja rolle. Moderaatorid saavad alustada lõimi ja hääletusi ning modereerida kõiki grupi lõimi ja kommentaare. Kasuta allolevaid seadeid, et määrata, mida liikmed saavad teha.
+    who_can_add_members: Kes saab liikmeid kutsuda ja taotlusi kinnitada
+    who_can_add_members_help: Vali, millised rollid saavad inimesi sellesse gruppi kutsuda ja liitumistaotlusi üle vaadata. Selle õigusega moderaatorid saavad eemaldada ka tavaliikmeid.
+    role_option_members: Kõik liikmed
+    role_option_moderators: Moderaatorid ja grupi administraatorid
+    role_option_admins: Ainult grupi administraatorid
   group_export_modal:
     title: Ekspordi grupi andmed
     body: |
@@ -2674,6 +2692,8 @@ et:
     last_seen: Viimati nähtud %{date}
     invited_by_name: Kutsus %{name}
     accepted: Liikmed
+    moderators: Moderaatorid
+    moderator: Moderaator
   polls_panel:
     new_poll: Uus hääletus
     any_type: Kõik tüübid

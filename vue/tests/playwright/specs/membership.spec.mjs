@@ -62,11 +62,24 @@ test.describe('as a group admin', () => {
     await expect(member(page, 'Emilio Estevez')).toContainText('Suzerain');
   });
 
-  test('removes another admin\'s admin role', async ({ page, flash }) => {
+  test('changes another admin\'s role to member', async ({ page, flash }) => {
     await page.goto('/dev/setup_group_with_multiple_coordinators');
     await openMembers(page);
-    await memberAction(page, 'Emilio Estevez', 'toggle-admin');
-    await expect(flash).toContainText('Emilio Estevez is no longer an admin');
+    await memberAction(page, 'Emilio Estevez', 'role--member');
+    await expect(flash).toContainText('Emilio Estevez is now a member');
+  });
+
+  test('assigns a moderator role and filters moderators', async ({ page, flash }) => {
+    await page.goto('/dev/setup_group');
+    await openMembers(page);
+    await expect(page.locator('.members-panel__help')).toHaveAttribute('href', /user_manual\/groups\/member_management/);
+    await memberAction(page, 'Emilio Estevez', 'role--moderator');
+    await expect(flash).toContainText('Emilio Estevez is now a moderator');
+    await expect(member(page, 'Emilio Estevez')).toContainText('Moderator');
+
+    await page.locator('.members-panel__filters').click();
+    await page.locator('.members-panel__filters-moderators').click();
+    await expect(member(page, 'Emilio Estevez')).toBeVisible();
   });
 
   test('edits vote weights', async ({ page, flash }) => {
@@ -113,6 +126,6 @@ test.describe('as a member', () => {
   test('cannot make themselves an admin', async ({ page }) => {
     await member(page, 'Jennifer Grey').locator('.membership-dropdown__button').click();
     await expect(page.locator('.v-overlay--active .v-list')).toBeVisible();
-    await expect(page.locator('.v-overlay--active .membership-dropdown__toggle-admin')).toHaveCount(0);
+    await expect(page.locator('.v-overlay--active .membership-dropdown__role--admin')).toHaveCount(0);
   });
 });

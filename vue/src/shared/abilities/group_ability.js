@@ -36,24 +36,35 @@ export default {
   },
 
   canAddMembers(group) {
-    return !group.isDemo() && group.isEnabled() && (group.adminsInclude(Session.user()) ||
-      (group.membersInclude(Session.user()) && group.membersCanAddMembers));
+    const user = Session.user();
+    return !group.isDemo() && group.isEnabled() && (
+      group.adminsInclude(user) ||
+      (group.moderatorsCanAddMembers && group.moderatorsInclude(user)) ||
+      (group.membersInclude(user) && group.membersCanAddMembers)
+    );
   },
 
   canAddGuests(group) {
     const user = Session.user();
     return !group.isDemo() && !!user.emailVerified && group.subscriptionActive() &&
-      (group.adminsInclude(user) || (group.membersCanAddGuests && group.membersInclude(user)));
+      (group.adminsOrModeratorsInclude(user) || (group.membersCanAddGuests && group.membersInclude(user)));
   },
 
   canManageMembershipRequests(group) {
-    return !group.isDemo() && group.isEnabled() && ((group.membersCanAddMembers && group.membersInclude(Session.user())) ||
-      group.adminsInclude(Session.user()));
+    const user = Session.user();
+    return !group.isDemo() && group.isEnabled() && (
+      group.adminsInclude(user) ||
+      (group.moderatorsCanAddMembers && group.moderatorsInclude(user)) ||
+      (group.membersCanAddMembers && group.membersInclude(user))
+    );
   },
 
   canNotify(group) {
-    return !group.isDemo() && group.isEnabled() && (group.adminsInclude(Session.user()) ||
-      (group.membersCanAnnounce && group.membersInclude(Session.user())));
+    const user = Session.user();
+    return !group.isDemo() && group.isEnabled() && (
+      group.adminsOrModeratorsInclude(user) ||
+      (group.membersCanAnnounce && group.membersInclude(user))
+    );
   },
 
   canAddSubgroup(group) {

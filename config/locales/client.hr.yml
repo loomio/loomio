@@ -817,6 +817,15 @@ hr:
     revoke_admin: Opozovi administratora
     make_delegate: Napravi delegata
     revoke_delegate: Opozovi delegata
+    role_heading: Uloga
+    roles:
+      member: Član
+      moderator: Moderator
+      admin: Admin
+    role_messages:
+      member: "%{name} je sada član"
+      moderator: "%{name} je sada moderator"
+      admin: "%{name} je sada admin"
   notifications:
     header: Notifikacije
     no_notifications: Nemate nijednu obavijest
@@ -861,6 +870,7 @@ hr:
       user_reminded: "%{actor} vas podsjeća da glasate za: %{title}"
       thread_locked: "%{actor} je zaključao temu: %{title}"
       membership_request_declined: Vaš zahtjev za pridruživanje %{title} je odbijen
+      new_moderator: "%{actor} vas je postavio za moderatora %{title}"
     without_title:
       unknown_sender: Pregledajte e-poštu neprepoznatog pošiljatelja
       group_announced: "%{actor} vas je pozvao u grupu"
@@ -945,6 +955,7 @@ hr:
       user_reminded: "%{actor} vas podsjeća da glasate za: %{title}"
       thread_locked: "%{actor} je zaključao temu: %{title}"
       membership_request_declined: Vaš zahtjev za pridruživanje %{title} je odbijen
+      new_moderator: "%{actor} vas je postavio za moderatora %{title}"
   discussion_fork_actions:
     move: Potez
     moved: Dirljivi komentari, ovo bi moglo potrajati
@@ -1130,6 +1141,9 @@ hr:
     inviting_guests_to_discussion: Gosti ne pripadaju vašoj grupi i imaju pristup samo ovoj raspravi
     topic_notification_history: Povijest obavijesti o temama
     notification_history: Povijest obavijesti
+    only_admins_or_moderators_can_announce: Samo admini i moderatori mogu obavijestiti cijelu grupu
+    only_admins_or_moderators_can_invite: Samo admini i moderatori mogu pozvati goste
+    only_admins_or_moderators_can_announce_or_invite: Samo admini i moderatori mogu obavijestiti cijelu grupu ili pozvati goste
   action_dock:
     add_to_timeline: Dodajte na vremensku traku
     remove_from_timeline: Uklonite s vremenske trake
@@ -1557,6 +1571,14 @@ hr:
     members_can_create_tags_help: Omogući članovima stvaranje novih oznaka prilikom označavanja tema i anketa
     non_members_can_start_discussions: Nečlanovi mogu započeti rasprave
     non_members_can_start_discussions_help: Dopusti osobama koje nisu članovi da započnu raspravu iz jednog od predložaka ove grupe
+    permissions_explanation_roles: |
+      Grupe imaju tri uloge: admin grupe, moderator i član.
+      Admini grupe upravljaju postavkama i ulogama grupe. Moderatori mogu pokretati niti i ankete te moderirati bilo koju nit ili komentar u grupi. Koristite postavke u nastavku kako biste odredili što članovi mogu raditi.
+    who_can_add_members: Tko može pozivati članove i odobravati zahtjeve
+    role_option_members: Svi članovi
+    role_option_moderators: Moderatori i admini grupe
+    role_option_admins: Samo admini grupe
+    who_can_add_members_help: Izaberite koje uloge mogu pozivati osobe da se pridruže ovoj grupi i pregledavati zahtjeve za pridruživanje. Moderatori s ovom dozvolom također mogu uklanjati obične članove.
   group_export_modal:
     title: Izvoz grupnih podataka
     body: <p>U bilo kojem trenutku možete preuzeti kopiju podataka svoje grupe. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Saznaj više.</a></p><p> Za dovršetak je potrebno nekoliko minuta, ovisno o veličini vaše grupe. Kada bude spremna, primit ćete e-poruku s vezom za preuzimanje datoteke.</p>
@@ -2283,6 +2305,8 @@ hr:
     delegates: Delegati
     edit_vote_weights: Uredi težine glasova
     vote_weights_are_defaults: Ove zadane težine glasova primjenjuju se na nove glasove. Promjene ovdje ne utječu na već dodijeljene težine glasova.
+    moderators: Moderatori
+    moderator: Moderator
   polls_panel:
     new_poll: Nova anketa
     any_type: Svi tipovi
@@ -3391,23 +3415,16 @@ hr:
     invite_people_via_email: pozivati osobe e-poštom
   dashboard_welcome:
     title: Dobro došli u Loomio
-    subtitle: Započnite besplatno probno razdoblje za svoju grupu ili prvo istražite
-      osobnu oglednu grupu.
+    subtitle: Započnite besplatno probno razdoblje za svoju grupu ili prvo istražite osobnu oglednu grupu.
     trial_title: Započni besplatno probno razdoblje
-    trial_body: Stvorite prostor za svoju grupu, pozovite suradnike ili članove i donesite
-      prvu stvarnu odluku.
+    trial_body: Stvorite prostor za svoju grupu, pozovite suradnike ili članove i donesite prvu stvarnu odluku.
     trial_cta: Započni besplatno probno razdoblje
     demo_title: Istraži osobnu oglednu grupu
-    demo_body: Isprobajte glasanje, pokretanje anketa i postavke administratora grupe
-      u vlastitoj privatnoj kopiji.
+    demo_body: Isprobajte glasanje, pokretanje anketa i postavke administratora grupe u vlastitoj privatnoj kopiji.
   demo_vote_modal:
     title: To je to — glasanje je stvarno tako jednostavno.
-    signed_out_body: Istražujete oglednu grupu pa ovaj glas nije spremljen. Izradite
-      besplatan račun kako biste započeli probu sa svojom grupom ili sve isprobali u
-      privatnoj kopiji grupe {groupName}.
-    signed_in_body: Želite li isprobati za ozbiljno? Otvorite vlastitu privatnu kopiju
-      grupe {groupName} u kojoj možete glasati, pokretati ankete i testirati alate administratora
-      grupe.
+    signed_out_body: Istražujete oglednu grupu pa ovaj glas nije spremljen. Izradite besplatan račun kako biste započeli probu sa svojom grupom ili sve isprobali u privatnoj kopiji grupe {groupName}.
+    signed_in_body: Želite li isprobati za ozbiljno? Otvorite vlastitu privatnu kopiju grupe {groupName} u kojoj možete glasati, pokretati ankete i testirati alate administratora grupe.
     open_private_copy: Otvori moju privatnu kopiju
     start_trial: Započni besplatno probno razdoblje
   dashboard_cards:

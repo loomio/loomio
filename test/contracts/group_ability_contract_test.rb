@@ -11,10 +11,11 @@ class GroupAbilityContractTest < ActiveSupport::TestCase
   GROUPS = %i[group subgroup parent_join_subgroup].freeze
   GROUP_ROLES = (ROLES + %i[subgroup_user server_admin]).freeze
   GROUP_FIELDS = %i[parent_id discarded_at is_visible_to_public is_visible_to_parent_members membership_granted_upon
-                    members_can_add_members members_can_add_guests members_can_announce members_can_create_subgroups].freeze
+                    members_can_add_members moderators_can_add_members members_can_add_guests members_can_announce members_can_create_subgroups].freeze
   SETTINGS = {
-    "permissive" => {members_can_add_members: true, members_can_add_guests: true, members_can_announce: true, members_can_create_subgroups: true},
-    "restrictive" => {members_can_add_members: false, members_can_add_guests: false, members_can_announce: false, members_can_create_subgroups: false}
+    "permissive" => {members_can_add_members: true, moderators_can_add_members: true, members_can_add_guests: true, members_can_announce: true, members_can_create_subgroups: true},
+    "moderators_intake" => {members_can_add_members: false, moderators_can_add_members: true, members_can_add_guests: false, members_can_announce: false, members_can_create_subgroups: false},
+    "restrictive" => {members_can_add_members: false, moderators_can_add_members: false, members_can_add_guests: false, members_can_announce: false, members_can_create_subgroups: false}
   }.freeze
 
   test "writes the group ability contract for the client" do
@@ -44,8 +45,8 @@ class GroupAbilityContractTest < ActiveSupport::TestCase
         name: "#{role} #{name} #{privacy} #{setting}#{' on_hold' if state == 'on_hold'}",
         roles: {
           user_id: user.id, signed_in: user.is_logged_in?, email_verified: user.email_verified?, server_admin: user.is_admin?,
-          group_admin: group.admins.exists?(user.id), group_member: group.members.exists?(user.id),
-          parent_admin: parent.admins.exists?(user.id), parent_member: parent.members.exists?(user.id)
+          group_admin: group.admins.exists?(user.id), group_moderator: group.moderators.exists?(user.id), group_member: group.members.exists?(user.id),
+          parent_admin: parent.admins.exists?(user.id), parent_moderator: parent.moderators.exists?(user.id), parent_member: parent.members.exists?(user.id)
         },
         group: raw(group, GROUP_FIELDS).merge("group_privacy" => group.group_privacy,
                                                   "subscription" => {"state" => state, "expires_at" => nil}),

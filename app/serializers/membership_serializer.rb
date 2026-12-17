@@ -6,6 +6,7 @@ class MembershipSerializer < ApplicationSerializer
              :volume_email,
              :volume_push,
              :admin,
+             :moderator,
              :delegate,
              :weight,
              :experiences,

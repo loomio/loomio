@@ -11,7 +11,7 @@ export default {
     if (group.isNullGroup) {
       return !AppConfig.features.app.create_user || user.groupIds().length > 0;
     }
-    return group.isEnabled() && (group.adminsInclude(user) ||
+    return group.isEnabled() && (group.adminsOrModeratorsInclude(user) ||
       (group.membersInclude(user) && group.membersCanStartDiscussions) ||
       (!group.privacyIsSecret() &&
         group.nonMembersCanStartDiscussions && !group.membersInclude(user)));
@@ -29,7 +29,7 @@ export default {
   canAnnounce(discussion) {
     if (discussion.discardedAt || (discussion.topicId && discussion.topic().lockedAt)) { return false; }
     if (discussion.groupId) {
-      return discussion.group().isEnabled() && (discussion.group().adminsInclude(Session.user()) ||
+      return discussion.group().isEnabled() && (discussion.group().adminsOrModeratorsInclude(Session.user()) ||
         (discussion.group().membersCanAnnounce && discussion.group().membersInclude(Session.user())));
     } else {
       return !discussion.id || discussion.topic().adminsInclude(Session.user());
@@ -40,7 +40,7 @@ export default {
     if (discussion.groupId) {
       const group = discussion.group();
       return group.isEnabled() && !!group.parentOrSelf().subscription?.allow_guests &&
-        (group.adminsInclude(Session.user()) || (group.membersCanAddGuests && group.membersInclude(Session.user())));
+        (group.adminsOrModeratorsInclude(Session.user()) || (group.membersCanAddGuests && group.membersInclude(Session.user())));
     } else {
       return !discussion.id || discussion.topic().adminsInclude(Session.user());
     }

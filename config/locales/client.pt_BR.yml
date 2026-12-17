@@ -827,6 +827,15 @@ pt_BR:
     revoke_admin: Revogar administrador
     make_delegate: Fazer delegado
     revoke_delegate: Revogar delegado
+    role_heading: Função
+    roles:
+      member: Membro
+      moderator: Moderador
+      admin: Admin
+    role_messages:
+      member: "%{name} agora é membro"
+      moderator: "%{name} agora é moderador"
+      admin: "%{name} agora é admin"
   notifications:
     header: Notificações
     no_notifications: Você não possui nenhuma notificação.
@@ -871,6 +880,7 @@ pt_BR:
       user_reminded: "%{actor} está te lembrando de votar em: %{title}"
       thread_locked: "%{actor} bloqueou a thread: %{title}"
       membership_request_declined: Seu pedido para participar do %{title} foi recusado
+      new_moderator: "%{actor} tornou você moderador de %{title}"
     without_title:
       unknown_sender: Revise o e-mail de um remetente não reconhecido
       group_announced: "%{actor} convidou você para um grupo"
@@ -955,6 +965,7 @@ pt_BR:
       user_reminded: "%{actor} está te lembrando de votar em: %{title}"
       thread_locked: "%{actor} bloqueou a thread: %{title}"
       membership_request_declined: Seu pedido para participar do %{title} foi recusado
+      new_moderator: "%{actor} tornou você moderador de %{title}"
   discussion_fork_actions:
     move: Mover
     moved: Mudando os comentários, isso pode demorar um pouco
@@ -1142,6 +1153,9 @@ pt_BR:
     inviting_guests_to_discussion: Os convidados não pertencem ao seu grupo e têm acesso apenas a esta discussão.
     topic_notification_history: Histórico de notificações da thread
     notification_history: Histórico de notificações
+    only_admins_or_moderators_can_announce: Apenas admins e moderadores podem notificar todo o grupo
+    only_admins_or_moderators_can_invite: Apenas admins e moderadores podem convidar convidados
+    only_admins_or_moderators_can_announce_or_invite: Apenas admins e moderadores podem notificar todo o grupo ou convidar convidados
   action_dock:
     add_to_timeline: Adicione à linha do tempo
     remove_from_timeline: Remova da linha do tempo
@@ -1582,6 +1596,14 @@ pt_BR:
     members_can_create_tags_help: Permitir que os membros criem novas etiquetas ao etiquetar tópicos e enquetes.
     non_members_can_start_discussions: Quem não é membro pode iniciar discussões.
     non_members_can_start_discussions_help: Permitir que não membros iniciem uma discussão a partir de um dos modelos deste grupo.
+    permissions_explanation_roles: |
+      Os grupos têm três funções: admin do grupo, moderador e membro.
+      Admins do grupo gerenciam as configurações e funções do grupo. Moderadores podem iniciar conversas e enquetes e moderar qualquer conversa ou comentário no grupo. Use as configurações abaixo para controlar o que os membros podem fazer.
+    who_can_add_members: Quem pode convidar membros e aprovar pedidos
+    who_can_add_members_help: Escolha quais funções podem convidar pessoas para participar deste grupo e analisar pedidos de adesão. Moderadores com esta permissão também podem remover membros comuns.
+    role_option_members: Todos os membros
+    role_option_moderators: Moderadores e admins do grupo
+    role_option_admins: Apenas admins do grupo
   group_export_modal:
     title: Exportar data do grupo
     body: |
@@ -2323,6 +2345,8 @@ pt_BR:
     delegates: Delegados
     edit_vote_weights: Editar pesos de voto
     vote_weights_are_defaults: Esses pesos de voto padrão se aplicam a novas votações. Alterações aqui não afetam os pesos de voto já atribuídos.
+    moderators: Moderadores
+    moderator: Moderador
   polls_panel:
     new_poll: Nova enquete
     any_type: Todos tipos
@@ -3435,23 +3459,16 @@ pt_BR:
     invite_people_via_email: convidar pessoas por e-mail
   dashboard_welcome:
     title: Boas-vindas ao Loomio
-    subtitle: Inicie um teste gratuito para o seu grupo ou explore primeiro um grupo
-      de exemplo pessoal.
+    subtitle: Inicie um teste gratuito para o seu grupo ou explore primeiro um grupo de exemplo pessoal.
     trial_title: Iniciar um teste gratuito
-    trial_body: Crie um espaço para o seu grupo, convide seus membros e tome a primeira
-      decisão real.
+    trial_body: Crie um espaço para o seu grupo, convide seus membros e tome a primeira decisão real.
     trial_cta: Iniciar um teste gratuito
     demo_title: Explorar um grupo de exemplo pessoal
-    demo_body: Experimente votar, criar enquetes e configurar ferramentas de administração
-      na sua própria cópia privada.
+    demo_body: Experimente votar, criar enquetes e configurar ferramentas de administração na sua própria cópia privada.
   demo_vote_modal:
     title: Pronto — votar é realmente simples assim.
-    signed_out_body: Você está explorando um grupo de exemplo, então este voto não foi
-      salvo. Crie uma conta gratuita para iniciar um teste com o seu grupo ou experimentar
-      tudo em uma cópia privada de {groupName}.
-    signed_in_body: Quer experimentar de verdade? Abra a sua própria cópia privada de
-      {groupName}, onde você pode votar, criar enquetes e testar as ferramentas de administração
-      do grupo.
+    signed_out_body: Você está explorando um grupo de exemplo, então este voto não foi salvo. Crie uma conta gratuita para iniciar um teste com o seu grupo ou experimentar tudo em uma cópia privada de {groupName}.
+    signed_in_body: Quer experimentar de verdade? Abra a sua própria cópia privada de {groupName}, onde você pode votar, criar enquetes e testar as ferramentas de administração do grupo.
     open_private_copy: Abrir minha cópia privada
     start_trial: Iniciar um teste gratuito
   dashboard_cards:

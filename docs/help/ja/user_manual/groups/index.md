@@ -1,16 +1,18 @@
 ---
 title: グループ
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
+  group-features: e60e78f86e48e357
 generated:
   introduction: e3a7ad0baba6431e
   administration-facilitation-and-moderation-code-of-conduct: 63131ab2da0316fd
+  group-features: 9ad58ed53e55cfee
 title_source: 39bbb719fa2b9d22
 title_generated: 22e44df705a2e22a
 ---
@@ -28,6 +30,17 @@ Loomioのグループは、メンバーがディスカッションを行い、�
 まず、[グループを作成](/en/user_manual/groups/starting_a_group)し、[プライバシー設定](/en/user_manual/groups/settings/privacy)を選び、[参加者を招待](/en/user_manual/groups/inviting_people)します。
 
 新しいグループを準備する場合は、[グループにLoomioを導入する](/en/user_manual/overview/introducing_loomio)を参照してください。最初に取り組む活動の選択から結論の記録まで、具体的な手順を紹介しています。
+
+<!-- translation-section: group-features -->
+
+## グループ機能
+
+グループ管理者は、**設定 → 機能** からオプションのグループタブのオン／オフを切り替えられます。
+
+- **カレンダー**（デフォルトではオフ）：[グループカレンダー](/en/user_manual/groups/calendar)、カレンダーフィードの購読、外部カレンダーフィードを有効にし、メンバーのダッシュボードにグループのカレンダーを表示します。
+- **タスク**（デフォルトではオン）：グループの[タスク](/en/user_manual/discussions/tasks)タブを表示または非表示にします。メンバーが所属するどのグループでもタスクまたはカレンダーが有効になっていない場合、そのタブはダッシュボード上でも非表示になります。
+
+![グループ機能の設定](settings/group_features.png)
 
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 

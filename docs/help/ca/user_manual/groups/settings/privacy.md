@@ -17,14 +17,14 @@ generated:
   secret: 4ff7df30c007fb92
   how-people-join: 92bb662a7deddb8a
   group-directory: 36a7db1c75f14d9b
-title: Privacitat
-title_source: 54a57c3147c49f33
-title_generated: c0bede3ace3a7a2a
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+title: Privacitat del grup
+title_source: 8b4497d54a7fcd97
+title_generated: 493c42ea017a06e4
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->

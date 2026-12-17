@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: c62d8e3cee8cc5b6
+  introduction: d9a67009bf19f01e
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: 520d52d163d271d3
+  introduction: d29bb5db50ab1e0b
   subscribe: 7f2247ba32a17848
   privacy-and-updates: a838a88d0aee8c1f
   views: d6276d75a052be09
@@ -16,11 +16,11 @@ generated:
 title: Naptár
 title_source: d5d0a30b517e3bea
 title_generated: f10597b31c7b9459
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ A **Naptár** fül összegyűjti a csoportod közelgő eseményeit, szavazási h
 
 ![Csoportnaptár Hónap nézetben](group_calendar.png)
 
-A Naptár alapértelmezés szerint ki van kapcsolva, így azok a csoportok, amelyeknek nincs rá szükségük, egyszerűbb felületet használhatnak. A csoportadminok bármikor bekapcsolhatják a **Beállítások → Funkciók** menüpontban (lásd: [Csoportbeállítások](/en/user_manual/groups/settings#group-features)).
+A Naptár alapértelmezés szerint ki van kapcsolva, így azok a csoportok, amelyeknek nincs rá szükségük, egyszerűbb felületet használhatnak. A csoportadminok bármikor bekapcsolhatják a **Beállítások → Funkciók** menüpontban (lásd: [Csoportfunkciók](/en/user_manual/groups#group-features)).
 
 <!-- translation-section: views -->
 

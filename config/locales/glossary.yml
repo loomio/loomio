@@ -725,7 +725,7 @@ terms:
       - Koordinatorin
       stems:
       - admin
-      note: Moderation/Moderator means facilitation in the manual, so it must not stand for admin; Administrator is acceptable but Admin is the majority.
+      note: Moderator is Loomio's moderator role, so it must not stand for admin; Administrator is acceptable but Admin is the majority.
     el:
       use: διαχειριστής
       avoid:
@@ -913,6 +913,133 @@ terms:
       - koordinators
       stems:
       - administrat
+  moderator:
+    means: 'A group permission role between member and group admin. A moderator can start threads and polls, moderate any thread or comment in the group, and optionally manage membership, without changing group settings or roles. Keep distinct from admin.'
+    be:
+      use: мадэратар
+      stems:
+      - мадэратар
+    ca:
+      use: moderador
+      stems:
+      - moderador
+    cs:
+      use: moderátor
+      stems:
+      - moderátor
+    da:
+      use: moderator
+      stems:
+      - moderator
+    de:
+      use: Moderator
+      stems:
+      - moderat
+      note: Distinct from Admin.
+    el:
+      use: συντονιστής
+      stems:
+      - συντονιστ
+      note: Distinct from διαχειριστής (admin).
+    es:
+      use: moderador
+      stems:
+      - moderador
+    et:
+      use: moderaator
+      stems:
+      - moderaator
+    fi:
+      use: moderaattori
+      stems:
+      - moderaattor
+    fr:
+      use: modérateur
+      stems:
+      - modérat
+    he:
+      use: מודרטור
+      stems:
+      - מודרטור
+      note: Plural מודרטורים; distinct from מנהל (admin).
+    hr:
+      use: moderator
+      stems:
+      - moderator
+    hu:
+      use: moderátor
+      stems:
+      - moderátor
+    it:
+      use: moderatore
+      stems:
+      - moderat
+    ja:
+      use: モデレーター
+      stems:
+      - モデレーター
+    ko:
+      use: 모더레이터
+      stems:
+      - 모더레이터
+    lt:
+      use: moderatorius
+      stems:
+      - moderat
+    lv:
+      use: moderators
+      stems:
+      - moderator
+    nb:
+      use: moderator
+      stems:
+      - moderator
+    nl_NL:
+      use: moderator
+      stems:
+      - moderator
+    pl:
+      use: moderator
+      stems:
+      - moderator
+    pt_BR:
+      use: moderador
+      stems:
+      - moderador
+    ro:
+      use: moderator
+      stems:
+      - moderator
+    ru:
+      use: модератор
+      stems:
+      - модератор
+    sl:
+      use: moderator
+      stems:
+      - moderator
+    sv:
+      use: moderator
+      stems:
+      - moderator
+    tr:
+      use: moderatör
+      stems:
+      - moderatör
+    uk:
+      use: модератор
+      stems:
+      - модератор
+    zh_CN:
+      use: 版主
+      stems:
+      - 版主
+      note: Standard concise term for moderator, distinct from 管理员 (admin).
+    zh_TW:
+      use: 版主
+      stems:
+      - 版主
+      note: Standard concise term for moderator, distinct from 管理員 (admin).
   guest:
     ko:
       use: 게스트

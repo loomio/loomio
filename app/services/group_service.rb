@@ -77,6 +77,7 @@ module GroupService
             revoked_at: nil,
             revoker_id: nil,
             admin: false,
+            moderator: false,
           )
 
           new_memberships = users.map do |user|

@@ -1,13 +1,13 @@
 ---
 title: Падгрупы
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   permissions: b6dfa2fbf71913f7
@@ -19,7 +19,7 @@ sections:
   how-people-join: 4ea34789d1a261fd
 generated:
   introduction: b2e5dbbf4a65e4b5
-  add-a-subgroup: 2381ff2042a74d26
+  add-a-subgroup: 28880c33eb4cf1f1
   subgroup-settings: 7f07de40f539d0f6
   privacy: fd2d90995b1929a0
   permissions: 8c327a236e35959d
@@ -58,7 +58,7 @@ title_generated: 419292afc0b8cfee
 
 ![Форма стварэння новай падгрупы для рабочай групы па ўпакоўцы](subgroups_new.png)
 
-Калі падгрупа будзе гатовая, [запрасіце людзей](/en/user_manual/groups/inviting_people) далучыцца да яе. Вы можаце змяніць [налады групы](/en/user_manual/groups/settings) для падгрупы праз **Налады** на яе старонцы.
+Калі падгрупа будзе гатовая, [запрасіце людзей](/en/user_manual/groups/inviting_people) далучыцца да яе. Вы можаце змяніць [профіль](/en/user_manual/groups/settings/profile), [канфідэнцыяльнасць](/en/user_manual/groups/settings/privacy), а таксама [ролі і дазволы](/en/user_manual/groups/settings/permissions) падгрупы праз **Налады** на яе старонцы.
 
 ![Дзеянне «Рэдагаваць налады групы» для рабочай групы па ўпакоўцы](subgroups_edit_group_settings.png)
 

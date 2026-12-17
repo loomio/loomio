@@ -68,8 +68,13 @@ class ServerMembershipService
   # Role notifications and denormalized delegate titles belong to the same
   # transaction as the role change. Retries do not send duplicate notifications.
   def self.update(membership:, params:)
-    raise InvalidParameters, 'Provide admin or delegate' if params.empty?
+    raise InvalidParameters, 'Provide admin, moderator, or delegate' if params.empty?
     attributes = params.transform_values { |value| boolean(value) }
+    if attributes[:admin] && attributes[:moderator]
+      raise InvalidParameters, 'Membership cannot be both admin and moderator'
+    end
+    attributes[:moderator] = false if attributes[:admin] == true && !attributes.key?(:moderator)
+    attributes[:admin] = false if attributes[:moderator] == true && !attributes.key?(:admin)
     raise Subscription::NotActive unless membership.group.enabled?
 
     User.where(id: membership.user_id).with_write_lock(:id) do
@@ -77,7 +82,7 @@ class ServerMembershipService
       raise ActiveRecord::RecordNotFound if membership.revoked_at?
 
       membership.update!(attributes)
-      { admin: 'new_coordinator', delegate: 'new_delegate' }.each do |field, kind|
+      { admin: 'new_coordinator', moderator: 'new_moderator', delegate: 'new_delegate' }.each do |field, kind|
         if membership.saved_change_to_attribute?(field) && membership.public_send(field)
           NotificationService.create!(kind: kind, subject: membership, actor: nil)
         end

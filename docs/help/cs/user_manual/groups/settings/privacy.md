@@ -17,14 +17,14 @@ generated:
   secret: fc969804a46614d9
   how-people-join: 1567763a55a26511
   group-directory: e803614487d36a6b
-title: Soukromí
-title_source: 54a57c3147c49f33
-title_generated: 93af77053750d9a8
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+title: Soukromí skupiny
+title_source: 8b4497d54a7fcd97
+title_generated: f461d8679122a63c
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->

@@ -817,6 +817,15 @@ tr:
     revoke_admin: Yöneticiyi iptal et
     make_delegate: Delege et
     revoke_delegate: Temsilciyi iptal et
+    role_heading: Rol
+    roles:
+      member: Üye
+      moderator: Moderatör
+      admin: Yönetici
+    role_messages:
+      member: "%{name} artık bir üye"
+      moderator: "%{name} artık bir moderatör"
+      admin: "%{name} artık bir yönetici"
   notifications:
     header: Bildirimler
     no_notifications: Hiçbir bildiriminiz yok
@@ -861,6 +870,7 @@ tr:
       user_reminded: "%{actor} size şu konuda oy kullanmanızı hatırlatıyor: %{title}"
       thread_locked: "%{actor} şu konuyu kilitledi: %{title}"
       membership_request_declined: "%{title}'a katılma isteğiniz reddedildi"
+      new_moderator: "%{actor} sizi %{title} moderatörü yaptı"
     without_title:
       unknown_sender: Lütfen tanınmayan gönderenden gelen e-postayı inceleyin
       group_announced: "%{actor} sizi bir gruba davet etti"
@@ -945,6 +955,7 @@ tr:
       user_reminded: "%{actor} size şu konuda oy kullanmanızı hatırlatıyor: %{title}"
       thread_locked: "%{actor} şu konuyu kilitledi: %{title}"
       membership_request_declined: "%{title}'a katılma isteğiniz reddedildi"
+      new_moderator: "%{actor} sizi %{title} moderatörü yaptı"
   discussion_fork_actions:
     move: Taşı
     moved: Yorumlar taşınıyor, bu işlem biraz zaman alabilir
@@ -1128,6 +1139,9 @@ tr:
     inviting_guests_to_discussion: Misafirler grubunuza ait değil ve yalnızca bu tartışmaya erişebilirler
     topic_notification_history: Konu bildirim geçmişi
     notification_history: Bildirim geçmişi
+    only_admins_or_moderators_can_announce: Yalnızca yöneticiler ve moderatörler tüm gruba bildirim gönderebilir
+    only_admins_or_moderators_can_invite: Yalnızca yöneticiler ve moderatörler misafir davet edebilir
+    only_admins_or_moderators_can_announce_or_invite: Yalnızca yöneticiler ve moderatörler tüm gruba bildirim gönderebilir veya misafir davet edebilir
   action_dock:
     add_to_timeline: Zaman çizelgesine ekle
     remove_from_timeline: Zaman çizelgesinden kaldır
@@ -1555,6 +1569,14 @@ tr:
     members_can_create_tags_help: Üyelerin konuları ve anketleri etiketlerken yeni etiketler oluşturmasına izin verin.
     non_members_can_start_discussions: Üye olmayanlar da tartışma başlatabilir.
     non_members_can_start_discussions_help: Üye olmayanların bu grubun şablonlarından birini kullanarak tartışma başlatmasına izin verin.
+    permissions_explanation_roles: |
+      Gruplarda üç rol vardır: grup yöneticisi, moderatör ve üye.
+      Grup yöneticileri grup ayarlarını ve rolleri yönetir. Moderatörler ileti dizileri ve anketler başlatabilir, gruptaki herhangi bir ileti dizisini veya yorumu denetleyebilir. Üyelerin neler yapabileceğini belirlemek için aşağıdaki ayarları kullanın.
+    who_can_add_members: Kimler üye davet edebilir ve istekleri onaylayabilir
+    who_can_add_members_help: Bu gruba kimlerin üye davet edebileceğini ve katılım isteklerini inceleyebileceğini seçin. Bu izne sahip moderatörler normal üyeleri de kaldırabilir.
+    role_option_members: Tüm üyeler
+    role_option_moderators: Moderatörler ve grup yöneticileri
+    role_option_admins: Yalnızca grup yöneticileri
   group_export_modal:
     title: Grup verilerini dışa aktar
     body: <p>Grubunuzun verilerinin bir kopyasını istediğiniz zaman indirebilirsiniz. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Daha fazlasını bul.</a></p><p> Grubunuzun büyüklüğüne bağlı olarak tamamlanması birkaç dakika sürer. Hazır olduğunda dosyayı indirme bağlantısını içeren bir e-posta alacaksınız.</p>
@@ -2279,6 +2301,8 @@ tr:
     delegates: Delegeler
     edit_vote_weights: Oy ağırlıklarını düzenle
     vote_weights_are_defaults: Bu varsayılan oy ağırlıkları yeni oylara uygulanır. Burada yapılan değişiklikler, daha önce verilmiş olan oy ağırlıklarını etkilemez.
+    moderators: Moderatörler
+    moderator: Moderatör
   polls_panel:
     new_poll: Yeni anket
     any_type: Her türlü
@@ -3387,22 +3411,16 @@ tr:
     invite_people_via_email: e-postayla kişi davet edebilirsiniz
   dashboard_welcome:
     title: Loomio'ya hoş geldiniz
-    subtitle: Grubunuz için ücretsiz deneme başlatın veya önce kişisel bir örnek grubu
-      keşfedin.
+    subtitle: Grubunuz için ücretsiz deneme başlatın veya önce kişisel bir örnek grubu keşfedin.
     trial_title: Ücretsiz deneme başlat
-    trial_body: Grubunuz için bir alan oluşturun, üyelerinizi davet edin ve ilk gerçek
-      kararınızı alın.
+    trial_body: Grubunuz için bir alan oluşturun, üyelerinizi davet edin ve ilk gerçek kararınızı alın.
     trial_cta: Ücretsiz deneme başlat
     demo_title: Kişisel bir örnek grubu keşfet
-    demo_body: Kendi özel kopyanızda oy kullanmayı, anket başlatmayı ve grup yöneticisi
-      ayarlarını deneyin.
+    demo_body: Kendi özel kopyanızda oy kullanmayı, anket başlatmayı ve grup yöneticisi ayarlarını deneyin.
   demo_vote_modal:
     title: İşte bu kadar — oy kullanmak gerçekten bu kadar kolay.
-    signed_out_body: Bir örnek grubu inceliyorsunuz, bu yüzden bu oy kaydedilmedi. Kendi
-      grubunuzla deneme başlatmak veya {groupName} grubunun özel bir kopyasında her
-      şeyi denemek için ücretsiz bir hesap oluşturun.
-    signed_in_body: Gerçekten denemek ister misiniz? Oy kullanabileceğiniz, anket başlatabileceğiniz
-      ve grup yöneticisi araçlarını test edebileceğiniz {groupName} özel kopyanızı açın.
+    signed_out_body: Bir örnek grubu inceliyorsunuz, bu yüzden bu oy kaydedilmedi. Kendi grubunuzla deneme başlatmak veya {groupName} grubunun özel bir kopyasında her şeyi denemek için ücretsiz bir hesap oluşturun.
+    signed_in_body: Gerçekten denemek ister misiniz? Oy kullanabileceğiniz, anket başlatabileceğiniz ve grup yöneticisi araçlarını test edebileceğiniz {groupName} özel kopyanızı açın.
     open_private_copy: Özel kopyamı aç
     start_trial: Ücretsiz deneme başlat
   dashboard_cards:

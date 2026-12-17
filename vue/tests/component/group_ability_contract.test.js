@@ -27,8 +27,10 @@ abilityContract('group_abilities', {
   const parent = new GroupModel({id: 1});
   parent.membersInclude = () => roles.parent_member;
   parent.adminsInclude = () => roles.parent_admin;
+  parent.moderatorsInclude = () => roles.parent_moderator;
   group.membersInclude = () => roles.group_member;
   group.adminsInclude = () => roles.group_admin;
+  group.moderatorsInclude = () => roles.group_moderator;
   group.parent = () => (group.parentId ? parent : undefined);
   group.parentOrSelf = () => (group.parentId ? parent : group);
   return group;

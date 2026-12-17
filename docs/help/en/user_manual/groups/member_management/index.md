@@ -2,7 +2,13 @@
 
 # Member management
 
-Group admins manage members from the **Members** tab on the group page. Open the actions menu beside a member to set their title, make them a group admin, make them a delegate, or remove them from the group.
+The **Members** tab on the group page is where you view the member directory, filter and search people, and manage membership settings:
+
+- **[Roles and permissions](/en/user_manual/groups/settings/permissions):** Assign **Admin**, **Moderator**, or **Member** from a person's actions menu, and compare what each role can do.
+- **[Inviting people](/en/user_manual/groups/inviting_people):** Invite new members by email or shareable link, resend pending invitations, and review join requests.
+- **[Delegated voters](/en/user_manual/groups/delegated_voters):** Mark members as delegates so they can be invited as a voting audience.
+- **[Weighted voting](/en/user_manual/polls/weighted_voting):** Use **Edit vote weights** to set default vote weights for members.
+- **Titles, emails, and removal:** Set member titles, search by email address, or remove people from the group using the actions below.
 
 ![Member actions menu on the Oatmilk Cooperative members page](member_management.png)
 
@@ -10,13 +16,13 @@ Group admins manage members from the **Members** tab on the group page. Open the
 
 ## Administering your group
 
-A Loomio group has two roles: **member** and **group admin**.
+A Loomio group has three roles: **group admin**, **moderator**, and **member**. See [Roles and permissions](/en/user_manual/groups/settings/permissions) for a full comparison of what each role can do.
 
-Group admins can add and remove members, manage member permissions, change group privacy settings, manage subscriptions, view member email addresses, and export group data.
+Group admins can add and remove members, manage member permissions, change group privacy settings, manage subscriptions, view member email addresses, and export group data. Moderators can start threads and polls and moderate any thread or comment in the group without holding group administration access.
 
-The person who creates a group is a group admin by default. We recommend having at least two group admins so someone can always manage the group. A group can have as many group admins as you need.
+The person who creates a group is a group admin by default. We recommend having at least two group admins so someone can always manage the group. A group can have as many group admins and moderators as you need.
 
-To promote a member, open the actions menu beside their name on the **Members** tab and select **Make admin**.
+To change someone's role, open the actions menu beside their name on the **Members** tab and choose **Member**, **Moderator**, or **Admin**.
 
 ![Make admin action in a member's menu](member_make_admin.png)
 
@@ -30,7 +36,7 @@ Select **Join group** on the subgroup page.
 
 ![Join group button on a closed Oatmilk Cooperative subgroup](member_join_subgroup.png)
 
-Once you are a member of the subgroup, open the actions menu beside your name on its **Members** tab and select **Make admin**.
+Once you are a member of the subgroup, open the actions menu beside your name on its **Members** tab and select **Admin**.
 
 >[!Note]
 >This does not apply to [**Secret** subgroups](/en/user_manual/groups/subgroups#permissions).
@@ -38,6 +44,8 @@ Once you are a member of the subgroup, open the actions menu beside your name on
 <!-- translation-section: removing-members -->
 
 ## Removing members
+
+Group admins can remove anyone from the group. Moderators who have permission to invite members and approve join requests can also remove regular members and cancel pending invitations, but only group admins can remove group admins or moderators.
 
 To remove someone, open the actions menu beside their name and select **Remove from group**.
 

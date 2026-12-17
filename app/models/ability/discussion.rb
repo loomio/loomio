@@ -19,7 +19,7 @@ module Ability::Discussion
       user.email_verified? &&
       (
         (group.blank? && (!AppConfig.app_features[:create_user] || user.group_ids.any?)) ||
-        group.admins.exists?(user.id) ||
+        group.admins_or_moderators_include?(user) ||
         (group.members_can_start_discussions && group.members.exists?(user.id)) ||
         (
           group.group_privacy != 'secret' &&
@@ -35,7 +35,7 @@ module Ability::Discussion
     can [ :announce ], ::Discussion do |discussion|
       discussion.kept? && !discussion.topic&.locked_at &&
       if discussion.group_id
-        discussion.group.admins.exists?(user.id) ||
+        discussion.group.admins_or_moderators_include?(user) ||
         (discussion.group.members_can_announce && discussion.group.members.exists?(user.id))
       else
         discussion.topic.admins_include?(user)

@@ -157,7 +157,7 @@ class Topic < ApplicationRecord
       admins.exists?(user.id)
     else
       if group.present?
-        group.admins_include?(user)
+        group.admins_or_moderators_include?(user)
       else
         topicable.author == user
       end
@@ -196,7 +196,7 @@ class Topic < ApplicationRecord
     # admin-membership / admin-reader sets instead of seq-scanning all users.
     member_arm = User.active
         .joins("JOIN memberships m ON m.user_id = users.id")
-        .where("m.group_id = ? AND m.admin = TRUE AND m.revoked_at IS NULL", group_id || 0)
+        .where("m.group_id = ? AND (m.admin = TRUE OR m.moderator = TRUE) AND m.revoked_at IS NULL", group_id || 0)
 
     guest_arm = User.active
         .joins("JOIN topic_readers tr ON tr.user_id = users.id")

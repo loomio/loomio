@@ -18,13 +18,13 @@ generated:
   how-people-join: d27174dc262f06b1
   group-directory: a04dd4178c637266
 title: Privatindstillinger
-title_source: 54a57c3147c49f33
+title_source: 8b4497d54a7fcd97
 title_generated: 9c678c2e43dac7de
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->

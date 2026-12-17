@@ -18,6 +18,7 @@ class Membership < ApplicationRecord
 
   validates_presence_of :group, :user
   validates_uniqueness_of :user_id, scope: :group_id
+  validate :single_role_assignment
 
   belongs_to :group
   belongs_to :user
@@ -35,8 +36,9 @@ class Membership < ApplicationRecord
 
   scope :for_group, lambda {|group| where(group_id: group)}
   scope :admin, -> { where(admin: true) }
+  scope :moderators, -> { where(moderator: true) }
 
-  has_paper_trail only: [:group_id, :user_id, :inviter_id, :admin, :delegate, :title, :revoked_at, :revoker_id, :volume_email, :volume_push, :accepted_at]
+  has_paper_trail only: [:group_id, :user_id, :inviter_id, :admin, :moderator, :delegate, :title, :revoked_at, :revoker_id, :volume_email, :volume_push, :accepted_at]
   delegate :name, :email, to: :user, prefix: :user, allow_nil: true
   delegate :parent, to: :group, prefix: :group, allow_nil: true
   delegate :name, :full_name, to: :group, prefix: :group
@@ -66,8 +68,21 @@ class Membership < ApplicationRecord
 
 
 
+  def role
+    return 'admin' if admin?
+    return 'moderator' if moderator?
+
+    'member'
+  end
+
   def make_admin!
-    update_attribute(:admin, true)
+    assign_attributes(admin: true, moderator: false)
+    save(validate: false)
+  end
+
+  def make_moderator!
+    assign_attributes(admin: false, moderator: true)
+    save(validate: false)
   end
 
   def topic_readers
@@ -85,6 +100,10 @@ class Membership < ApplicationRecord
   end
 
   private
+
+  def single_role_assignment
+    errors.add(:base, 'Membership cannot be both admin and moderator') if admin? && moderator?
+  end
 
   def revoke_calendar_subscriptions
     CalendarSubscription.where(membership_id: id).delete_all

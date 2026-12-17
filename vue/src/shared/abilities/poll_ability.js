@@ -12,7 +12,7 @@ export default {
   // Starting a standalone poll in a group, before a topic exists.
   canCreateInGroup(group) {
     const user = Session.user();
-    return group.isEnabled() && (group.adminsInclude(user) ||
+    return group.isEnabled() && (group.adminsOrModeratorsInclude(user) ||
       (group.membersCanRaiseMotions && group.membersInclude(user)));
   },
 
@@ -59,7 +59,7 @@ export default {
     const user = Session.user();
     if (poll.discardedAt || (poll.topicId && poll.topic().lockedAt)) { return false; }
     if (poll.groupId) {
-      return poll.group().isEnabled() && (poll.group().adminsInclude(user) ||
+      return poll.group().isEnabled() && (poll.group().adminsOrModeratorsInclude(user) ||
         (poll.group().membersCanAnnounce && canManagePoll(poll, user)));
     } else {
       return canManagePoll(poll, user) || (!poll.specifiedVotersOnly && poll.membersInclude(user));

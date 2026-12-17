@@ -13,6 +13,7 @@ module Ability::MembershipRequest
       group = membership_request.group
 
       user_is_admin_of?(group.id) or
+        (group.moderators_can_add_members? and group.moderators_include?(user)) or
         (user_is_member_of?(group.id) and group.members_can_add_members?)
     end
   end

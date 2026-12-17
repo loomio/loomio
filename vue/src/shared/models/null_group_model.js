@@ -18,6 +18,7 @@ export default class NullGroupModel {
       membershipGrantedUpon: 'approval',
       membersCanAnnounce: true,
       membersCanAddMembers: true,
+      moderatorsCanAddMembers: false,
       membersCanEditDiscussions: true,
       membersCanEditComments: true,
       membersCanDeleteComments: true,
@@ -63,8 +64,12 @@ export default class NullGroupModel {
   members() { return []; }
   membersInclude() { return false; }
   adminsInclude() { return false; }
+  moderatorsInclude() { return false; }
+  adminsOrModeratorsInclude() { return false; }
   adminMemberships() { return []; }
+  moderatorMemberships() { return []; }
   admins() { return []; }
+  moderators() { return []; }
   memberIds() { return []; }
   adminIds() { return []; }
   parentName() { return null; }

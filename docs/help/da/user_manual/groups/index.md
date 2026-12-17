@@ -2,17 +2,19 @@
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
+  group-features: e60e78f86e48e357
 generated:
   introduction: 11cf225ecb0a3c82
   administration-facilitation-and-moderation-code-of-conduct: b66f4941775e05a6
+  group-features: 5e92ec4e1c634a1e
 title: Grupper
 title_source: 39bbb719fa2b9d22
 title_generated: 8849f7325da15892
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -28,6 +30,17 @@ Du kan tilpasse din gruppeside med et navn, en beskrivelse, et logo, et forsideb
 Kom i gang ved at [oprette en gruppe](/en/user_manual/groups/starting_a_group), vælge dens [privatlivsindstillinger](/en/user_manual/groups/settings/privacy) og [invitere folk](/en/user_manual/groups/inviting_people).
 
 Hvis du er ved at forberede en ny gruppe, kan du læse [Introducer Loomio til din gruppe](/en/user_manual/overview/introducing_loomio) for at få en praktisk fremgangsmåde fra valg af den første opgave til at skrive en konklusion.
+
+<!-- translation-section: group-features -->
+
+## Gruppefunktioner
+
+Gruppeadmins kan slå valgfrie gruppefaner til eller fra under **Indstillinger → Funktioner**:
+
+- **Kalender** (slået fra som standard): Aktiverer [gruppekalenderen](/en/user_manual/groups/calendar), abonnementer på kalenderfeeds og eksterne kalenderfeeds samt inkluderer gruppens kalender på medlemmernes oversigt.
+- **Opgaver** (slået til som standard): Viser eller skjuler gruppens fane [Opgaver](/en/user_manual/discussions/tasks). Hvis ingen af et medlems grupper har Opgaver eller Kalender aktiveret, skjules den pågældende fane også på deres oversigt.
+
+![Indstillinger for gruppefunktioner](settings/group_features.png)
 
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 

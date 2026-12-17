@@ -1,13 +1,13 @@
 ---
 title: תת־קבוצות
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: c656e4398a0d0fef
-  add-a-subgroup: d59b74cbe0493d41
+  add-a-subgroup: 2dafbed21d147c02
   subgroup-settings: 737225cc4bebe7e8
   privacy: d66210a7ca87eb23
   permissions: b6dfa2fbf71913f7
@@ -19,7 +19,7 @@ sections:
   how-people-join: 4ea34789d1a261fd
 generated:
   introduction: '080d5b7724660438'
-  add-a-subgroup: d0cbce2e31113720
+  add-a-subgroup: fb278b82ae521d52
   subgroup-settings: 635934af0becacdc
   privacy: '086897a3d975644c'
   permissions: c9b7bb43cb581f68
@@ -58,7 +58,7 @@ title_generated: 1a4886ce36d6939b
 
 ![טופס תת־קבוצה חדשה עבור קבוצת העבודה בנושא אריזות](subgroups_new.png)
 
-כשתת־הקבוצה מוכנה, ניתן [להזמין אנשים](/en/user_manual/groups/inviting_people) להצטרף אליה. ניתן לשנות את [הגדרות הקבוצה](/en/user_manual/groups/settings) של תת־הקבוצה דרך **הגדרות** בעמוד תת־הקבוצה.
+כשתת־הקבוצה מוכנה, ניתן [להזמין אנשים](/en/user_manual/groups/inviting_people) להצטרף אליה. ניתן לשנות את [הפרופיל](/en/user_manual/groups/settings/profile), [הפרטיות](/en/user_manual/groups/settings/privacy) ו[התפקידים וההרשאות](/en/user_manual/groups/settings/permissions) של תת־הקבוצה דרך **הגדרות** בעמוד תת־הקבוצה.
 
 ![פעולת עריכת הגדרות הקבוצה בקבוצת העבודה בנושא אריזות](subgroups_edit_group_settings.png)
 

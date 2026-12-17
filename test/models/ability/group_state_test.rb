@@ -180,7 +180,7 @@ class Ability::GroupStateTest < ActiveSupport::TestCase
       DiscussionTemplate.new(group: topic.group, author: admin) => %i[create update],
       Tag.new(group: topic.group) => %i[show create update destroy],
       Chatbot.new(group: topic.group, author: admin) => %i[create update test],
-      membership => %i[make_admin make_delegate resend],
+      membership => %i[make_admin make_moderator make_delegate resend],
       reader => %i[make_admin resend redeem],
       request => %i[show approve]
     }

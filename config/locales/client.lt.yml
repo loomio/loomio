@@ -879,6 +879,15 @@ lt:
       group: Pašalinti iš grupės
       poll: Pašalinti iš %{pollType}
     cancel_invitation: Atšaukti kvietimą
+    role_heading: Vaidmuo
+    roles:
+      member: Narys
+      moderator: Moderatorius
+      admin: Administratorius
+    role_messages:
+      member: "%{name} dabar yra narys"
+      moderator: "%{name} dabar yra moderatorius"
+      admin: "%{name} dabar yra administratorius"
   notification_nouns:
     comment: komentaras
     discussion: diskusija
@@ -928,6 +937,7 @@ lt:
       user_mentioned: "%{actor} paminėjo tave: %{title}"
       group_mentioned: "%{actor} paminėjo grupę: %{title}"
       user_reminded: "%{actor} primena balsuoti: %{title}"
+      new_moderator: "%{actor} paskyrė tave %{title} moderatoriumi"
     with_title:
       unknown_sender: Peržiūrėk el. laišką iš neatpažinto siuntėjo
       comment_replied_to: "%{actor} atsakė tau: %{title}"
@@ -969,6 +979,7 @@ lt:
       user_mentioned: "%{actor} paminėjo tave: %{title}"
       group_mentioned: "%{actor} paminėjo grupę: %{title}"
       user_reminded: "%{actor} primena tau balsuoti: %{title}"
+      new_moderator: "%{actor} paskyrė tave %{title} moderatoriumi"
     without_title:
       unknown_sender: Peržiūrėk neatpažinto siuntėjo laišką
       discussion_announced: "%{actor} pakvietė tave į diskusiją"
@@ -1238,6 +1249,9 @@ lt:
       modal_title: Pasirink grupės narius
     flash:
       success: 'Išsiųsta pranešimų: %{count}'
+    only_admins_or_moderators_can_announce: Tik administratoriai ir moderatoriai gali pranešti visai grupei
+    only_admins_or_moderators_can_invite: Tik administratoriai ir moderatoriai gali kviesti svečius
+    only_admins_or_moderators_can_announce_or_invite: Tik administratoriai ir moderatoriai gali pranešti visai grupei arba kviesti svečius
   action_dock:
     add_to_timeline: Pridėti prie laiko juostos
     remove_from_timeline: Pašalinti iš laiko juostos
@@ -1518,23 +1532,16 @@ lt:
     country_disclaimer: Šalis nustatoma pagal naudotojo IP adresą ir nėra labai tiksli. Vertink tai tik kaip apytikslį orientyrą.
   dashboard_welcome:
     title: Sveiki atvykę į Loomio
-    subtitle: Pradėkite nemokamą bandomąjį laikotarpį savo grupei arba pirmiausia išbandykite
-      asmeninę pavyzdinę grupę.
+    subtitle: Pradėkite nemokamą bandomąjį laikotarpį savo grupei arba pirmiausia išbandykite asmeninę pavyzdinę grupę.
     trial_title: Pradėti nemokamą bandomąjį laikotarpį
-    trial_body: Sukurkite erdvę savo grupei, pakvieskite narius ir priimkite pirmąjį
-      tikrą sprendimą.
+    trial_body: Sukurkite erdvę savo grupei, pakvieskite narius ir priimkite pirmąjį tikrą sprendimą.
     trial_cta: Pradėti nemokamą bandomąjį laikotarpį
     demo_title: Išbandyti asmeninę pavyzdinę grupę
-    demo_body: Išbandykite balsavimą, apklausų kūrimą ir grupės administratoriaus nustatymus
-      savo privačioje kopijoje.
+    demo_body: Išbandykite balsavimą, apklausų kūrimą ir grupės administratoriaus nustatymus savo privačioje kopijoje.
   demo_vote_modal:
     title: Štai ir viskas — balsuoti tikrai taip paprasta.
-    signed_out_body: Peržiūrite pavyzdinę grupę, todėl šis balsas nebuvo išsaugotas.
-      Susikurkite nemokamą paskyrą, kad pradėtumėte bandomąjį laikotarpį su savo grupe
-      arba viską išbandytumėte privačioje {groupName} kopijoje.
-    signed_in_body: Norite išbandyti iš tikrųjų? Atverkite savo privačią {groupName}
-      kopiją, kurioje galėsite balsuoti, kurti apklausas ir išbandyti grupės administratoriaus
-      įrankius.
+    signed_out_body: Peržiūrite pavyzdinę grupę, todėl šis balsas nebuvo išsaugotas. Susikurkite nemokamą paskyrą, kad pradėtumėte bandomąjį laikotarpį su savo grupe arba viską išbandytumėte privačioje {groupName} kopijoje.
+    signed_in_body: Norite išbandyti iš tikrųjų? Atverkite savo privačią {groupName} kopiją, kurioje galėsite balsuoti, kurti apklausas ir išbandyti grupės administratoriaus įrankius.
     open_private_copy: Atverti mano privačią kopiją
     start_trial: Pradėti nemokamą bandomąjį laikotarpį
   dashboard_cards:
@@ -1879,6 +1886,14 @@ lt:
       group_updated: Grupė atnaujinta
       logo_removed: Logotipas pašalintas
       cover_photo_removed: Viršelio nuotrauka pašalinta
+    permissions_explanation_roles: |
+      Grupėse yra trys vaidmenys: grupės administratorius, moderatorius ir narys.
+      Grupės administratoriai valdo grupės nustatymus ir vaidmenis. Moderatoriai gali kurti gijas ir apklausas bei moderuoti bet kurią grupės giją ar komentarą. Žemiau esančiais nustatymais pasirink, ką gali daryti nariai.
+    who_can_add_members: Kas gali kviesti narius ir tvirtinti prašymus
+    who_can_add_members_help: Pasirink, kurie vaidmenys gali kviesti žmones prisijungti prie šios grupės ir peržiūrėti prisijungimo prašymus. Šį leidimą turintys moderatoriai taip pat gali pašalinti paprastus narius.
+    role_option_members: Visi nariai
+    role_option_moderators: Moderatoriai ir grupės administratoriai
+    role_option_admins: Tik grupės administratoriai
   group_export_modal:
     title: Eksportuoti grupės duomenis
     body: |
@@ -2677,6 +2692,8 @@ lt:
     last_seen: Paskutinį kartą prisijungė %{date}
     invited_by_name: Pakvietė %{name}
     accepted: Nariai
+    moderators: Moderatoriai
+    moderator: Moderatorius
   polls_panel:
     new_poll: Nauja apklausa
     any_type: Visi tipai

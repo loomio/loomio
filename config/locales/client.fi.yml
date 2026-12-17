@@ -817,6 +817,15 @@ fi:
     revoke_admin: Poista ylläpitäjän oikeudet
     make_delegate: Tee valtuutettu
     revoke_delegate: Peruuta edustaja
+    role_heading: Rooli
+    roles:
+      member: Jäsen
+      moderator: Moderaattori
+      admin: Ylläpitäjä
+    role_messages:
+      member: "%{name} on nyt jäsen"
+      moderator: "%{name} on nyt moderaattori"
+      admin: "%{name} on nyt ylläpitäjä"
   notifications:
     header: Ilmoitukset
     no_notifications: Sinulla ei ole ilmoituksia
@@ -861,6 +870,7 @@ fi:
       user_reminded: "%{actor} muistuttaa sinua äänestämään aiheesta: %{title}"
       thread_locked: "%{actor} lukitsi ketjun: %{title}"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
+      new_moderator: "%{actor} teki sinusta ryhmän %{title} moderaattorin"
     without_title:
       unknown_sender: Tarkista tuntemattoman lähettäjän sähköposti
       group_announced: "%{actor} kutsui sinut ryhmään"
@@ -945,6 +955,7 @@ fi:
       user_reminded: "%{actor} muistuttaa sinua äänestämään aiheesta: %{title}"
       thread_locked: "%{actor} lukitsi ketjun: %{title}"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
+      new_moderator: "%{actor} teki sinusta ryhmän %{title} moderaattorin"
   discussion_fork_actions:
     move: Liikkua
     moved: Siirretään kommentteja, tämä voi kestää hetken
@@ -1128,6 +1139,9 @@ fi:
     inviting_guests_to_discussion: Vieraat eivät kuulu ryhmääsi, ja heillä on pääsy vain tähän keskusteluun.
     topic_notification_history: Keskusteluilmoitusten historia
     notification_history: Ilmoitushistoria
+    only_admins_or_moderators_can_announce: Vain ylläpitäjät ja moderaattorit voivat ilmoittaa koko ryhmälle
+    only_admins_or_moderators_can_invite: Vain ylläpitäjät ja moderaattorit voivat kutsua vieraita
+    only_admins_or_moderators_can_announce_or_invite: Vain ylläpitäjät ja moderaattorit voivat ilmoittaa koko ryhmälle tai kutsua vieraita
   action_dock:
     add_to_timeline: Lisää aikajanalle
     remove_from_timeline: Poista aikajanalta
@@ -1555,6 +1569,14 @@ fi:
     members_can_create_tags_help: Salli jäsenten luoda uusia tunnisteita tunnisteita lisätessään tunnisteita keskusteluketjuihin ja kyselyihin
     non_members_can_start_discussions: Muutkin kuin jäsenet voivat aloittaa keskusteluja
     non_members_can_start_discussions_help: Salli muiden kuin jäsenten aloittaa keskustelun jostakin tämän ryhmän mallista
+    permissions_explanation_roles: |
+      Ryhmissä on kolme roolia: ryhmän ylläpitäjä, moderaattori ja jäsen.
+      Ryhmän ylläpitäjät hallinnoivat ryhmän asetuksia ja rooleja. Moderaattorit voivat aloittaa ketjuja ja kyselyjä sekä moderoida mitä tahansa ryhmän ketjua tai kommenttia. Määritä alla olevilla asetuksilla, mitä jäsenet voivat tehdä.
+    who_can_add_members: Kuka voi kutsua jäseniä ja hyväksyä pyyntöjä
+    who_can_add_members_help: Valitse, mitkä roolit voivat kutsua ihmisiä tähän ryhmään ja käsitellä liittymispyyntöjä. Tämän oikeuden saaneet moderaattorit voivat myös poistaa tavallisia jäseniä.
+    role_option_members: Kaikki jäsenet
+    role_option_moderators: Moderaattorit ja ryhmän ylläpitäjät
+    role_option_admins: Vain ryhmän ylläpitäjät
   group_export_modal:
     title: Vie ryhmätiedot
     body: <p>Voit ladata kopion ryhmäsi tiedoista milloin tahansa. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Lue lisää.</a></p><p> Suorittaminen kestää muutaman minuutin ryhmäsi koosta riippuen. Kun se on valmis, saat sähköpostin, jossa on linkki tiedoston lataamiseen.</p>
@@ -2279,6 +2301,8 @@ fi:
     delegates: Edustajat
     edit_vote_weights: Muokkaa äänimääriä
     vote_weights_are_defaults: Nämä oletusarvoiset äänipainotukset koskevat uusia ääniä. Muutokset tässä eivät vaikuta jo annettuihin äänipainotuksiin.
+    moderators: Moderaattorit
+    moderator: Moderaattori
   polls_panel:
     new_poll: Uusi kysely
     any_type: Kaikki tyypit
@@ -3390,23 +3414,16 @@ fi:
     invite_people_via_email: kutsua ihmisiä sähköpostitse
   dashboard_welcome:
     title: Tervetuloa Loomioon
-    subtitle: Aloita maksuton kokeilu ryhmällesi tai tutustu ensin henkilökohtaiseen
-      esimerkkiryhmään.
+    subtitle: Aloita maksuton kokeilu ryhmällesi tai tutustu ensin henkilökohtaiseen esimerkkiryhmään.
     trial_title: Aloita maksuton kokeilu
-    trial_body: Luo tila ryhmällesi, kutsu tiimisi tai jäsenesi mukaan ja tee ensimmäinen
-      oikea päätös.
+    trial_body: Luo tila ryhmällesi, kutsu tiimisi tai jäsenesi mukaan ja tee ensimmäinen oikea päätös.
     trial_cta: Aloita maksuton kokeilu
     demo_title: Tutustu henkilökohtaiseen esimerkkiryhmään
-    demo_body: Kokeile äänestämistä, kyselyjen luomista ja ryhmän ylläpitäjän asetuksia
-      omassa yksityisessä kopiossasi.
+    demo_body: Kokeile äänestämistä, kyselyjen luomista ja ryhmän ylläpitäjän asetuksia omassa yksityisessä kopiossasi.
   demo_vote_modal:
     title: Siinä se — äänestäminen on todella näin helppoa.
-    signed_out_body: Tutustut esimerkkiryhmään, joten tätä ääntä ei tallennettu. Luo
-      maksuton tili aloittaaksesi kokeilun oman ryhmäsi kanssa tai kokeillaksesi kaikkea
-      omassa yksityisessä kopiossasi ryhmästä {groupName}.
-    signed_in_body: Haluatko kokeilla oikeasti? Avaa oma yksityinen kopiosi ryhmästä
-      {groupName}, jossa voit äänestää, aloittaa kyselyjä ja testata ryhmän ylläpitäjän
-      työkaluja.
+    signed_out_body: Tutustut esimerkkiryhmään, joten tätä ääntä ei tallennettu. Luo maksuton tili aloittaaksesi kokeilun oman ryhmäsi kanssa tai kokeillaksesi kaikkea omassa yksityisessä kopiossasi ryhmästä {groupName}.
+    signed_in_body: Haluatko kokeilla oikeasti? Avaa oma yksityinen kopiosi ryhmästä {groupName}, jossa voit äänestää, aloittaa kyselyjä ja testata ryhmän ylläpitäjän työkaluja.
     open_private_copy: Avaa oma yksityinen kopioni
     start_trial: Aloita maksuton kokeilu
   dashboard_cards:

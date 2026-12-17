@@ -2,17 +2,19 @@
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
+  group-features: e60e78f86e48e357
 generated:
   introduction: 8a310fce791e39cf
   administration-facilitation-and-moderation-code-of-conduct: 0ea7c28dd739e11e
+  group-features: 1b1fe238e781b7f8
 title: Grupas
 title_source: 39bbb719fa2b9d22
 title_generated: 332d4703b30179d3
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -28,6 +30,17 @@ Tu vari pielāgot savas grupas lapu ar nosaukumu, aprakstu, logotipu, vāka att�
 Lai sāktu, [izveido grupu](/en/user_manual/groups/starting_a_group), izvēlies tās [privātuma iestatījumus](/en/user_manual/groups/settings/privacy) un [uzaicini cilvēkus](/en/user_manual/groups/inviting_people).
 
 Ja gatavo jaunu grupu, skati [Loomio ieviešana savā grupā](/en/user_manual/overview/introducing_loomio), kur aprakstīta praktiska secība no pirmā uzdevuma izvēles līdz secinājuma fiksēšanai.
+
+<!-- translation-section: group-features -->
+
+## Grupas funkcijas
+
+Grupas administratori var ieslēgt vai izslēgt papildu grupas cilnes sadaļā **Iestatījumi → Funkcijas**:
+
+- **Kalendārs** (pēc noklusējuma izslēgts): ieslēdz [grupas kalendāru](/en/user_manual/groups/calendar), kalendāra plūsmas abonēšanu un ārējās kalendāra plūsmas, kā arī iekļauj grupas kalendāru dalībnieku pārskatos.
+- **Uzdevumi** (pēc noklusējuma ieslēgts): parāda vai paslēpj grupas cilni [Uzdevumi](/en/user_manual/discussions/tasks). Ja nevienā no dalībnieka grupām nav ieslēgti Uzdevumi vai Kalendārs, šī cilne ir paslēpta arī viņa pārskatā.
+
+![Grupas funkciju iestatījumi](settings/group_features.png)
 
 <!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
 
