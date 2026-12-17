@@ -5,6 +5,7 @@ require "bundler/setup"
 require "optparse"
 require_relative "../docs/help/localization"
 require_relative "../docs/help/screenshots"
+require_relative "../docs/help/screenshot_content"
 
 options = {output: Docs::Screenshots::ROOT.join("public/docs-screenshots"), refresh: false, status: false, publish: false}
 parser = OptionParser.new do |args|
@@ -48,10 +49,13 @@ generate = lambda do
       titles = pending.map { |recipe, _| Regexp.escape(recipe.fetch("testcase")) }.uniq
       labels = staging.join("labels.json")
       labels.write(JSON.generate(Docs::Screenshots.labels(locale.app_locale)))
+      content_file = staging.join("content.json")
+      content_file.write(Docs::ScreenshotContent.export_json(locale.code))
       environment = {
         "DOCS_SCREENSHOT_LOCALE" => locale.code, "DOCS_SCREENSHOT_APP_LOCALE" => locale.app_locale,
         "DOCS_SCREENSHOT_OUTPUT" => staging.join("images").to_s,
         "DOCS_SCREENSHOT_LABELS" => labels.to_s,
+        "DOCS_SCREENSHOT_CONTENT" => content_file.to_s,
         "SCREENSHOT_DEVICE_SCALE_FACTOR" => "2"
       }
       arguments = [*specs, "--grep", "(?:^| )(?:#{titles.join("|")})$"]

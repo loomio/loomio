@@ -8,9 +8,9 @@ class DocsScreenshotsTest < Minitest::Test
   end
 
   def test_catalog_resolves_composed_names_and_excludes_unapproved_assets
-    assert_equal "bookmarks.spec.mjs", recipe.fetch("spec")
+    assert_equal "users_profile.spec.mjs", recipe.fetch("spec")
     assert_equal "save_bookmark", recipe.fetch("testcase")
-    assert Docs::Screenshots.images.key?("user_manual/discussions/examples/document_approval.png")
+    assert Docs::Screenshots.images.key?("user_manual/polls/proposals/proposal_sense_check_voting.png")
     refute Docs::Screenshots.images.key?("guides/facilitators_guide/collaboration-process.png")
     assert Docs::Screenshots.catalog.all? { |entry| Docs::Screenshots::ROOT.join("docs/help/en", entry.fetch("image")).file? }
   end

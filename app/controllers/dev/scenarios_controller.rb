@@ -15,6 +15,7 @@ class Dev::ScenariosController < Dev::BaseController
   include Dev::Scenarios::MembershipRequest
   include Dev::Scenarios::Membership
   include Dev::Scenarios::Notification
+  include Dev::Scenarios::AllHandsSailing
   include Dev::Scenarios::OatmilkCooperative
   include Dev::Scenarios::Profile
   include Dev::Scenarios::Tags

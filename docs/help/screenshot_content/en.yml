@@ -1,0 +1,491 @@
+# Complete English Screenshot Content Pack — All Hands Sailing Club
+#
+# Canonical base: config/demo_groups/member_orgs.yml (cast, assets, tags, 5 core threads & 5 polls)
+# Updated base conventions (confirmed 2026-12-17):
+#   - Usernames: @<key>_allhands   Emails: <key>@allhands.example
+#   - STV method: scottish (Droop quota)
+#   - Currency & units kept consistent ($5,000, $12,000, $165, $75, 22 knots)
+#
+# Everything below is the manual-only extension layer + overrides + Playwright live inputs.
+# Every translatable string here (plus the base strings in member_orgs.yml) is reviewed in English
+# first, then translated into docs/help/screenshot_content/locales/<locale>.yml.
+
+meta:
+  locale: en
+  base_template: config/demo_groups/member_orgs.yml
+  group_handle: all-hands-sailing-club
+  group_email: all-hands-sailing-club@loomio.com
+  shareable_invite_url: https://www.loomio.com/join/group/all-hands-example/
+  calendar_subscribe_url: https://www.loomio.com/calendar/group.ics?key=all-hands-example
+
+# ---------------------------------------------------------------------------
+# 1. Group, Profile, Tags, Subgroups & Manual-Only Personas
+# ---------------------------------------------------------------------------
+group:
+  # Base name & description come from member_orgs.yml; this concise variant is used
+  # where a group profile form or compact overview needs clean links without demo-banner copy.
+  name: All Hands Sailing Club
+  manual_description: |
+    A 210-member community dinghy, keelboat, and learn-to-sail club run by an elected volunteer committee.
+
+    We use Loomio for **committee elections**, **regatta budgets**, **on-water safety protocols**, and **annual club fleet priorities**. Read our [Club Constitution & Safety Handbook](https://example.com/all-hands-handbook) before joining a race series.
+
+profile:
+  jo_introduction: "Club Commodore at All Hands Sailing Club. Dinghy racer, race officer, and weekend harbour cruiser."
+  jo_location: "Wellington Harbour"
+  merge_retire_email: "jo.callaghan@harbourmail.example"
+
+extra_tags:
+  boatyard: "Boatyard"
+  clubhouse_social: "Clubhouse & Social"
+
+subgroups:
+  committee:
+    name: "Committee"
+    handle: "all-hands-sailing-club-committee"
+    description: "Elected volunteer committee coordinating club governance, budgets, and annual policies."
+  race_safety:
+    name: "Race & Safety Team"
+    handle: "all-hands-sailing-club-race-safety-team"
+    description: "Race officers, coaches, and rescue-RIB skippers managing racing schedules and on-water safety."
+  youth_scholarships:
+    name: "Youth Scholarships"
+    handle: "all-hands-sailing-club-youth-scholarships"
+    description: "Submit a private application for youth learn-to-sail places or regatta travel grants. Only the scholarship panel can read your submission."
+
+manual_people:
+  # Names and emails are NOT translated; titles are translated.
+  nadia:
+    name: "Nadia Okafor"
+    username: "nadia_harbour"
+    email: "nadia@harbourmail.example"
+    avatar: "config/demo_groups/assets/all-hands-avatar-nadia.png"
+  grant:
+    name: "Grant Ellis"
+    username: "grant_portbay"
+    email: "harbourmaster@portbay.example"
+    avatar: "config/demo_groups/assets/all-hands-avatar-grant.png"
+
+# ---------------------------------------------------------------------------
+# 2. Core Thread & Poll Manual Additions (Layered onto T1-T5 & P1-P5)
+# ---------------------------------------------------------------------------
+core_additions:
+  # Outcomes published on core polls for Intro to decisions, How to participate, Bookmarks
+  outcomes:
+    nationals_funding_vote:
+      statement: "Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday."
+      review_in_days: 90
+    winter_safety_motion:
+      statement: "Adopted the 2026 Winter Safety & Racing Protocol (May–September), including the <12kt sheltered inner-bay buddy exception for adult crews. Tessa and Liam will review incident logs and RIB coverage at the end of winter."
+      review_in_days: 150
+    committee_stv_election:
+      statement: "Mei-Ling Zhou, Priya Nair, and Mateo Silva are elected to the 2026–28 Club Committee by Scottish STV (Droop quota). Their two-year term begins on 1 May."
+
+  # 10th ballot cast by Mateo when closing P1 for deterministic Scottish STV results
+  # (produces 1 surplus transfer + 1 elimination transfer, zero ties: elects Mei-Ling, Priya, Mateo)
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      "Mei-Ling Zhou (Dinghy Coaching)": 1
+      "Devon Okafor (Harbour & Moorings)": 2
+      "Mateo Silva (Keelboats & Logistics)": 3
+      "Priya Nair (Youth Learn-to-Sail)": 4
+    reason: "Strong coaching leadership and practical boatyard continuity across all fleets."
+
+  # Thread navigation scenario (T4 headings + realistic thread comments so Jump To shines)
+  thread_navigation_description: |
+    <p>With daylight shortening and harbour water temperatures dropping, our race officers and rescue-RIB skippers are finalising the <strong>Winter Safety &amp; Racing Protocol</strong> (May–September).</p>
+    <h2>Rescue boat coverage</h2>
+    <p>Confirm rescue-RIB skipper cover for youth sessions, open-harbour racing, and calm-water adult inner-bay drills.</p>
+    <h2>Equipment and wind limits</h2>
+    <p>Require PFDs, working VHF channel 77 after 16:30, signed shore-sheet logs, and an automatic inner-bay fallback above 22 knots.</p>
+  thread_navigation_comments:
+    - { actor: liam, body: "Rescue RIB 2 passed its radio check; spare VHF handsets are charged in the boatshed." }
+    - { actor: mei, body: "Youth Optimist sailors will finish 30 minutes earlier from mid-May so we are off the water before dusk." }
+    - { actor: mateo, body: "Keelboat skippers agreed to log crew headcounts on the shore sheet before leaving the marina." }
+    - { actor: hannah, body: "I will add the winter PFD and VHF checklist to the new-member welcome pack." }
+    - { actor: devon, body: "Neighbouring harbour club confirmed they will monitor VHF channel 77 on Wednesday evenings too." }
+    - { actor: priya, body: "Parents asked whether the 22-knot cutoff applies to the sheltered inner bay — can we clarify that in the final text?" }
+    - { actor: tessa, body: "Good catch @priya_allhands — youth drills will pause above 18 knots even in the inner bay." }
+    - { actor: ryan, body: "Spare thermal drybags and strobe lights are covered under this quarter's safety budget." }
+
+  # Comment edit diff scenario (using_discussions/comment_edits.png)
+  comment_edit:
+    actor: tessa
+    before: "Skippers briefing starts at 09:30 in the boatshed loft. Please bring your boat registration number."
+    after: "Skippers briefing starts at 10:15 in the boatshed loft. Please bring your boat registration number and a working VHF handset tuned to channel 77."
+
+  # Catch-up digest email comments (users/email_settings/digest_email_example.png)
+  digest_comments:
+    - { actor: tessa, body: "@jo_allhands Could you confirm the rescue-RIB skipper roster before Saturday's twilight briefing?" }
+    - { actor: ryan, body: "I added the updated Regatta Reserve figures and youth travel grant breakdown to the PDF." }
+
+  # In-app notification mention comment (users/email_settings/in_app_notifications.png)
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Could you review the updated inner-bay clause before we open the final vote?"
+
+  # Unreleased group email (groups/email/email_unreleased_emails.png)
+  unreleased_email:
+    from_name: "Mateo Silva"
+    from_email: "mateo.silva@harbourmail.example"
+    subject: "Harbourmaster notice: temporary inner-bay buoy relocation"
+    body: "The port authority is shifting inner-bay mark #4 north by 80 metres for dredging next week. Should we update the Wednesday twilight course sheet?"
+
+# ---------------------------------------------------------------------------
+# 3. Additional Proposal & Poll Scenarios (Manual-Only Extensions)
+# ---------------------------------------------------------------------------
+manual_polls:
+  # 4.3 Sense check (T4 early draft)
+  sense_check:
+    discussion: winter_safety_policy
+    title: "Is the draft Winter Safety & Racing Protocol ready for committee sign-off?"
+    details: |
+      <p>Before we open a formal vote on the May–September safety rules, we want a quick sense check from skippers, coaches, and race officers.</p>
+      <p>Review the rescue-RIB rules, VHF channel 77 requirement, shore-sheet sign-out, and 22-knot wind cutoff. Let us know what still needs work.</p>
+    votes:
+      - { person: jo, icon: agree, reason: "Clear, practical rules that every fleet can follow without extra paperwork." }
+      - { person: liam, icon: abstain, reason: "Close, but we should add a sheltered inner-bay calm-water exception for experienced adult crews when RIB skippers are short." }
+      - { person: mei, icon: agree, reason: "Works well for the youth dinghy fleet and winter coaching hours." }
+
+  # 4.4 Advice (choosing a marine mechanic)
+  advice:
+    discussion: winter_safety_policy
+    actor: tessa
+    title: "Choose a marine mechanic for our rescue RIB outboard service"
+    details: |
+      <p>As Safety &amp; Boatyard Officer, I need to book our annual service for both rescue RIB outboards before May 1. I am inviting advice before choosing between Harbour Marine and Eastside Outboards.</p>
+      <p>Please share any experience with their <strong>turnaround time</strong>, <strong>warranty cover</strong>, and <strong>parts availability</strong>.</p>
+    votes:
+      - { person: liam, icon: agree, reason: "Harbour Marine turned around RIB 1 in 48 hours last winter and carries spare impellers in stock." }
+      - { person: ryan, icon: agree, reason: "Eastside Outboards is $180 cheaper, but Harbour Marine includes a 12-month commercial parts warranty." }
+      - { person: mei, icon: agree, reason: "Fast turnaround matters most so youth Saturday sessions are not cancelled." }
+
+  # 4.5 Consent (P4 adapted to Consent template)
+  consent:
+    discussion: winter_safety_policy
+    actor: tessa
+    title: "Adopt 2026 Winter Safety & Racing Protocol (May–September)"
+    details: |
+      <p>Adopt the four-point winter safety protocol for May–September: rescue RIB on water for 3+ dinghies, PFDs and VHF channel 77 after 16:30, signed shore-sheet log, and 22-knot inner-bay fallback.</p>
+      <p>The protocol applies for one winter season and will be reviewed in September. Is it safe enough to try?</p>
+    votes:
+      - { person: tessa, icon: agree, reason: "Gives race officers clear thresholds before daylight drops." }
+      - { person: mei, icon: agree, reason: "Covers our youth dinghy training sessions well." }
+      - { person: liam, icon: disagree, reason: "Objection: in June/July we only have 3 licensed RIB skippers. Allow experienced adult crews a sheltered inner-bay buddy-sail under 12 knots so drills are not cancelled." }
+      - { person: jo, icon: agree, reason: "Supportive once we add Liam's calm-water adult exception." }
+
+  # 4.6 Consensus (Club Code of Conduct & Youth Safeguarding Policy)
+  consensus:
+    discussion: welcome_club_guide
+    actor: jo
+    title: "Adopt the All Hands Code of Conduct & Youth Safeguarding Policy"
+    details: |
+      <p>This charter sets shared standards for coaches, race officers, skippers, parents, and volunteers across all club activities and away regattas.</p>
+      <p>Because every member is bound by these commitments, we are seeking consensus before publishing it in the Club Handbook.</p>
+    votes:
+      - { person: jo, icon: agree, reason: "Clear expectations that protect both youth sailors and volunteer coaches." }
+      - { person: priya, icon: agree, reason: "Matches national yachting safeguarding guidelines." }
+      - { person: sam, icon: disagree, reason: "Please name an independent safeguarding contact outside the coaching team so families have a neutral person to approach." }
+      - { person: hannah, icon: agree, reason: "Supportive with Sam's addition of an independent contact." }
+
+  # 4.8 Choose (Committee meeting agenda topics, min 1 / max 2)
+  choose:
+    discussion: committee_election_2026
+    actor: sam
+    title: "Which two topics need the most time at next week's Committee Meeting?"
+    details: |
+      <p>We have 45 minutes of open agenda time at Tuesday's committee meeting. Choose up to <strong>two topics</strong> that need live discussion rather than async approval.</p>
+      <p>We will order the agenda by the top selections and assign pre-reading beforehand.</p>
+    choice_count_min: 1
+    choice_count_max: 2
+    options:
+      - { name: "Winter racing calendar", meaning: "Confirm race officer cover and backup inner-bay dates" }
+      - { name: "Youth scholarship criteria", meaning: "Review application guidelines and travel grant caps" }
+      - { name: "Slipway winch repairs", meaning: "Compare quotes for the shared boatyard hoist" }
+      - { name: "Friday twilight BBQ roster", meaning: "Coordinate volunteer galley shifts for spring" }
+    votes:
+      - { person: jo, choices: ["Winter racing calendar", "Youth scholarship criteria"], reason: "Both need committee alignment before May 1." }
+      - { person: ryan, choices: ["Slipway winch repairs", "Youth scholarship criteria"], reason: "Winch quotes expire next week and scholarships affect the budget." }
+      - { person: tessa, choices: ["Winter racing calendar", "Slipway winch repairs"], reason: "Safety roster and slipway work both depend on contractor timing." }
+      - { person: priya, choices: ["Youth scholarship criteria", "Winter racing calendar"], reason: "Families need scholarship dates before school term starts." }
+      - { person: hannah, choices: ["Friday twilight BBQ roster", "Winter racing calendar"], reason: "New members rely on the twilight schedule." }
+
+  # 4.9 Score (Spring Inter-Club Regatta venues, 0–10)
+  # Means: Sheltered Inner Bay 8.5, Outer Harbour Course 7.5, East Point Marina 7.0, South Cove Beach 5.25
+  score:
+    discussion: nationals_regatta_funding
+    actor: mateo
+    title: "Score candidate venues for the Spring Inter-Club Regatta"
+    details: |
+      <p>Score each venue from <strong>0 (unsuitable)</strong> to <strong>10 (ideal)</strong> based on wind shelter, launch ramp capacity, multi-boat trailer parking, and spectator access.</p>
+    score_min: 0
+    score_max: 10
+    options:
+      - { name: "Sheltered Inner Bay", meaning: "Protected water, wide club slipway, easy spectator viewing" }
+      - { name: "Outer Harbour Course", meaning: "Cleaner breeze for keelboats, longer RIB transit" }
+      - { name: "East Point Marina", meaning: "Good trailer parking, limited dinghy rigging lawn" }
+      - { name: "South Cove Beach", meaning: "Beach launch only, exposed in southerly swell" }
+    votes:
+      - { person: jo, scores: [9, 7, 8, 5], reason: "Inner Bay gives the safest launch for both youth dinghies and visiting trailers." }
+      - { person: mateo, scores: [8, 9, 7, 4], reason: "Outer Harbour has the best keelboat wind, though Inner Bay works for all fleets." }
+      - { person: tessa, scores: [9, 6, 7, 6], reason: "Shorter rescue-RIB response times make Inner Bay much safer in spring gusts." }
+      - { person: mei, scores: [8, 8, 6, 6], reason: "Youth Optimist fleet needs shelter and rigging lawn space." }
+
+  # 4.10 Allocate (P5 options + meanings for form/voting/results)
+  allocate_meanings:
+    "2 new club Optimist training dinghies & sail sets": "Replace two ageing beginner hulls for weekend learn-to-sail"
+    "Covered boatyard rack & slipway winch upgrade (50/50 split with neighbouring club)": "Shared capital upgrade that doubles our club contribution"
+    "Youth & high-school learn-to-sail scholarships": "Fund 16 term places for local students"
+    "Rescue RIB outboard motor service & handheld VHF radios": "Overhaul safety boat engines and add 4 waterproof VHFs"
+    "Clubhouse deck awning & regatta start-line flags": "Weather shade for briefings and fresh race-officer flags"
+
+  # 4.11 Rank (Training dinghy classes for fleet expansion)
+  rank:
+    discussion: equipment_fund_dot_vote
+    actor: mei
+    title: "Rank training dinghy classes for our next fleet expansion"
+    details: |
+      <p>Rank these four dinghy classes in order of preference for our club training fleet, considering beginner stability, rigging time, spare-parts availability, and boatyard rack space.</p>
+    options:
+      - { name: "RS Feva", meaning: "Double-handed, durable rotomoulded hull, great for teens and adults" }
+      - { name: "ILCA / Laser", meaning: "Single-handed Olympic class, easy parts, active club racing" }
+      - { name: "Optimist", meaning: "Ideal for ages 8–13, stacks neatly on existing youth racks" }
+      - { name: "420", meaning: "High-performance double-handed trainer, higher rigging complexity" }
+    votes:
+      - { person: mei, ranking: ["RS Feva", "Optimist", "ILCA / Laser", "420"], reason: "RS Feva bridges youth and adult learn-to-sail with minimal hull maintenance." }
+      - { person: priya, ranking: ["Optimist", "RS Feva", "ILCA / Laser", "420"], reason: "Strongest demand right now is from 9–12 year olds." }
+      - { person: jo, ranking: ["RS Feva", "ILCA / Laser", "Optimist", "420"], reason: "Double-handed boats help new members sail with a buddy on day one." }
+      - { person: tessa, ranking: ["RS Feva", "Optimist", "ILCA / Laser", "420"], reason: "Durable hulls and simple rigging keep boatyard repairs low." }
+      - { person: liam, ranking: ["ILCA / Laser", "RS Feva", "Optimist", "420"], reason: "Easy to launch and rescue in winter breeze." }
+
+  # 4.12 Time poll (Pre-Season Race Officers & RIB Skippers Briefing)
+  time_poll:
+    discussion: winter_safety_policy
+    actor: tessa
+    title: "Schedule the Pre-Season Race Officers & RIB Skippers Briefing"
+    details: "Select the 90-minute slots that work for you so we can walk through the winter course sheets, VHF procedures, and rescue-RIB checks."
+    meeting_duration: 90
+    meeting_name: "Pre-Season Race Officers & RIB Skippers Briefing"
+    meeting_location: "All Hands Clubhouse — Boatshed Loft"
+    vote_reason: "I can swap my boatyard shift if Thursday evening is the most popular slot."
+    outcome_statement: "We will hold the Pre-Season Race Officers & RIB Skippers Briefing at the Boatshed Loft. Please bring your VHF handset and current skipper log."
+
+  # 4.15 Quorum (P3 with 60% quorum on 5-person committee: Mateo, Ryan, Jo, Mei-Ling, Priya)
+  quorum:
+    quorum_pct: 60
+    votes:
+      - { person: mateo, icon: agree, reason: "Locks in early-bird regatta entry fees before Friday's cutoff." }
+      - { person: ryan, icon: agree, reason: "Leaves $8,600 in the Regatta Reserve — safely above our $8,000 floor." }
+      - { person: jo, icon: agree, reason: "Great balance of competitive entries and 8 youth travel grants." }
+
+  # 4.16 Weighted voting (Harbour Mooring & Syndicate Allocation)
+  # Electorate total weight = 6 (Mateo 2, Jo 2, Ryan 1, Mei-Ling 1, Priya 0, Hannah 0)
+  # Partial turnout: Mateo (2, Agree) vs Mei-Ling (1), Priya (0), Hannah (0) (Disagree) → distinguishes headcount vs weight!
+  weighted_voting:
+    discussion: committee_election_2026
+    title: "Approve winter slipway & mooring berth allocation"
+    details: "<p>Allocate winter hardstand cradles and swing moorings across club keelboat syndicates and dinghy fleets. Full keelboat syndicates hold weight 2, dinghy fleet reps hold weight 1, and youth/social observers hold weight 0.</p>"
+    weights:
+      mateo: { title: "Keelboat Syndicate Rep", weight: 2 }
+      jo: { title: "Club Commodore (Keelboats)", weight: 2 }
+      ryan: { title: "Treasurer · Dinghy Fleet", weight: 1 }
+      mei: { title: "Head Coach · Dinghy Fleet", weight: 1 }
+      priya: { title: "Youth Observer", weight: 0 }
+      hannah: { title: "Social Observer", weight: 0 }
+
+  # 4.17 Vote share requirements (P2 Annual Dues bylaw vote: 75% Agree of eligible voters + 60% quorum)
+  vote_share:
+    quorum_pct: 60
+    agree_min_pct: 75
+    votes:
+      - { person: ryan, icon: agree, reason: "Covers our 8% marina berthage and insurance increase without touching reserves." }
+      - { person: jo, icon: agree, reason: "Keeps operating costs balanced for the 2026–27 season." }
+      - { person: hannah, icon: agree, reason: "Protecting the $75 student & hardship tier keeps sailing accessible." }
+      - { person: liam, icon: disagree, reason: "Would prefer phasing the $15 increase over two seasons." }
+      - { person: tessa, icon: agree, reason: "Reasonable adjustment given rising boatyard maintenance costs." }
+
+# ---------------------------------------------------------------------------
+# 4. Calendar & Events (2.11 Calendar + 4.13 Events)
+# ---------------------------------------------------------------------------
+calendar:
+  events:
+    committee_meeting:
+      title: "Monthly Committee Meeting"
+      location: "All Hands Clubhouse & https://meet.example.com/all-hands-committee"
+      details: |
+        <p>Monthly volunteer committee meeting to review the Regional Championships budget, confirm winter twilight safety cover, and check boatyard maintenance priorities.</p>
+        <p><mark>Please confirm your attendance so we can set up the Boatshed Loft.</mark> Remote members can join via the link above.</p>
+        <table><thead><tr><th>Agenda item</th><th>Owner</th></tr></thead><tbody><tr><td>Regional Championships funding</td><td>Mateo Silva</td></tr><tr><td>Winter safety protocol</td><td>Tessa Korhonen</td></tr><tr><td>Club Fleet Fund results</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+        - { person: jo, icon: agree, reason: "Chairing from the Boatshed Loft." }
+        - { person: ryan, icon: agree, reason: "Bringing the printed Regatta Reserve summary." }
+        - { person: tessa, icon: agree, reason: "Confirmed — will bring the winter RIB roster." }
+        - { person: mei, icon: agree, reason: "" }
+        - { person: sam, icon: agree, reason: "" }
+        - { person: mateo, icon: abstain, reason: "Joining online if keelboat haul-out runs late." }
+        - { person: liam, icon: disagree, reason: "Away on coastal delivery." }
+    twilight_race:
+      title: "Winter Twilight Race #1"
+      location: "All Hands Slipway & Inner Harbour"
+      details: "<p>Opening race of the winter twilight series. Skippers briefing at 16:45, warning signal at 17:15, VHF channel 77.</p>"
+    working_bee:
+      title: "Pre-Season Boatyard Rigging & Working Bee"
+      location: "All Hands Boatyard & Slipway"
+      details: "<p>Check Optimist rigging, pressure-wash slipway ramp, and inspect rescue RIB lifejackets and VHF handsets. BBQ lunch provided.</p>"
+    open_day:
+      title: "Youth Learn-to-Sail Open Day"
+      location: "All Hands Dinghy Beach"
+      details: "<p>Free 30-minute taster sails for local high-school students and families, hosted by our coaching team.</p>"
+    agm:
+      title: "2026 Annual General Meeting"
+      location: "All Hands Clubhouse — Main Hall"
+      details: "<p>Annual club report, Scottish STV committee election results, and 2026–27 membership dues confirmation.</p>"
+    subgroup_rib_check:
+      title: "Rescue RIB Safety & Outboard Check"
+      location: "Boatyard Bay 2"
+      details: "<p>Pre-winter outboard run-up, kill-cord check, and waterproof VHF channel 77 test for Race &amp; Safety Team skippers.</p>"
+  outcome_review:
+    title: "Approve marine insurance renewal"
+    details: "<p>Renew club hull, public liability, and rescue-RIB marine insurance for the 2026–27 season.</p>"
+    statement: "Renewed marine insurance with Harbour Underwriters. Review rescue-RIB valuation and excess before winter racing starts."
+  external_calendar:
+    name: "Harbour Tide & Racing Fixtures"
+    url: "https://calendar.example.org/harbour-racing.ics"
+    events:
+      - { uid: "summer-cup", name: "Harbour Summer Cup", location: "Outer Harbour" }
+      - { uid: "autumn-regatta", name: "Autumn Inter-Club Regatta", location: "Sheltered Inner Bay" }
+      - { uid: "winter-series", name: "Regional Winter Dinghy Series", location: "Harbour Sailing Centre" }
+      - { uid: "spring-opening", name: "Spring Season Opening Day", location: "All Hands Slipway" }
+      - { uid: "tide-1", name: "Spring High Tide & Channel Race", location: "Harbour Entrance", description: "Regional harbour fixture — All Hands keelboats start at 09:30." }
+      - { uid: "tide-2", name: "Inter-Club Twilight Pursuit", location: "Inner Harbour", description: "Joint Wednesday twilight pursuit with neighbouring harbour clubs." }
+      - { uid: "coastal-champs", name: "2026 Regional Coastal Championships", location: "Port Bay Yacht Basin", description: "Two-day regional championship for dinghy and keelboat fleets." }
+
+# ---------------------------------------------------------------------------
+# 5. Discussion & Poll Templates (3.6 + 4.20)
+# ---------------------------------------------------------------------------
+templates:
+  discussion_template:
+    name: "Regatta funding request"
+    description: "Standard template for fleet regatta budgets and reserve requests"
+    default_title: "Regatta funding request: [Event name]"
+    help: "Attach a 1-page budget PDF and ask the Treasurer to confirm reserve balances before opening the vote."
+    tag: "Regatta & Funding"
+    body: |
+      <p><strong>Event &amp; fleet summary</strong><br>List participating boats, sailor numbers, and registration cutoff dates.</p>
+      <p><strong>Budget breakdown</strong><br>Include entry fees, trailer haulage, coach/RIB fuel, youth travel grants, and confirmed sponsorships.</p>
+      <p><strong>Treasurer check</strong><br>Confirm net draw from the Club Regatta Reserve stays above our $8,000 emergency floor.</p>
+  poll_template:
+    name: "Regatta funding motion"
+    subtitle: "Approve club reserve spending with 50% quorum and Treasurer sign-off"
+    help: "Use this motion for regatta budgets over $1,000. Attach the budget summary PDF to the thread before opening voting."
+    example_title: "Motion: Approve $[amount] from Club Regatta Reserve"
+    example_details: |
+      <p><strong>Net reserve request</strong><br>State total budget, confirmed sponsorships, and net draw from the Regatta Reserve.</p>
+      <p><strong>Treasurer reserve check</strong><br>Confirm the remaining balance stays above the $8,000 rescue-boat &amp; moorings floor.</p>
+    tag: "Regatta & Funding"
+    options:
+      - { name: "Agree", icon: "agree", meaning: "Approve the regatta funding as budgeted", prompt: "Any conditions or notes for the Treasurer?" }
+      - { name: "Abstain", icon: "abstain", meaning: "Neutral or stepping back due to a conflict of interest", prompt: "Why are you abstaining?" }
+      - { name: "Disagree", icon: "disagree", meaning: "Do not approve this funding as currently proposed", prompt: "What budget change would address your concern?" }
+
+# ---------------------------------------------------------------------------
+# 6. Discussions Extras: Formatting, Tasks, Direct, Move, Translation, Chat
+# ---------------------------------------------------------------------------
+formatting_showcase:
+  # Single rich showcase draft for discussions/formatting/thread_format_bar.png
+  title: "Spring Regatta safety & course briefing"
+  body_html: |
+    <h2>Course and safety summary</h2>
+    <p>All <strong>18 club boats</strong> launching for Saturday's regatta must sign the shore sheet and monitor <em>VHF channel 77</em>. <mark>Inner-bay fallback applies above 22 knots.</mark></p>
+    <ul><li>Rescue RIB 1 covers the youth Optimist course</li><li>Rescue RIB 2 covers the outer keelboat mark</li></ul>
+    <blockquote><p>No dinghy launches without a checked PFD and signed crew headcount.</p></blockquote>
+    <table><thead><tr><th>Fleet</th><th>Briefing</th><th>First start</th></tr></thead><tbody><tr><td>Youth Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Keelboats</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+  attachment: "config/demo_groups/assets/All-Hands-Regatta-Budget-2026.pdf"
+  inline_image: "config/demo_groups/assets/bayside-sailing-twilight.jpg"
+  embed_url: "https://www.youtube.com/watch?v=AJnjTd9u4zg"
+
+tasks:
+  # Attached to T3 (Regatta Funding Approval)
+  items:
+    - { text: "Confirm slipway crane booking for multi-boat trailer", assignee: mateo, done: true }
+    - { text: "Inspect lifejackets and VHF handsets on Rescue RIB 2", assignee: liam, done: false }
+    - { text: "Release youth regatta travel grants", assignee: ryan, done: false }
+
+direct_discussions:
+  existing_title: "Harbourfront Chandlery sponsorship invoice"
+  existing_body: "<p>Hi Ryan — Harbourfront Chandlery confirmed the $2,200 regatta sponsorship. Could you check their GST receipt details before I update the club funding thread?</p>"
+
+move_items:
+  side_comment: "Quick side note while we are talking trailer haulage: the twin-axle boat trailer brake cable needs replacing before next month's coastal trip."
+  new_thread_title: "Multi-boat trailer brake & hitch repair"
+  new_thread_body: "<p>Moved from the Regional Championships funding thread so we can track the twin-axle trailer brake cable and warrant inspection separately.</p>"
+
+translation_example:
+  # Shown on users/translation/ (content_translation + content_translated) and discussions/comments/ (comment_translated)
+  # Non-Spanish locales see Spanish source translated to <locale>.
+  # Spanish (es) manual sees Portuguese (pt_BR) or English (en) source translated to Spanish!
+  actor: mateo
+  source_locale_default: "es"
+  source_body_es: "Como capitán de quilla, confirmo que cuatro barcos del club están listos para la regata del sábado y podemos compartir el remolque."
+  source_locale_for_es: "pt_BR"
+  source_body_pt_br: "Como capitão dos barcos de quilha, confirmo que quatro barcos do clube estão prontos para a regata de sábado e podemos compartilhar o reboque."
+  translated_body: "As keelboat captain, I can confirm four club boats are ready for Saturday's regatta and we can share the multi-boat trailer."
+
+chatbots:
+  webhook_name: "All Hands Sailing Club chat"
+  webhook_url: "https://hooks.slack.com/services/T00000000/B00000000/allhandsdemo"
+  matrix_name: "All Hands Matrix #clubhouse"
+  matrix_homeserver: "https://matrix.org"
+  matrix_channel: "!allhandsclubhouse:matrix.org"
+  invite_message: "Regatta funding vote is now open — please review the attached budget PDF and cast your vote by Friday."
+
+# ---------------------------------------------------------------------------
+# 7. Playwright Live-Typed Inputs & Search Terms (100% Localized!)
+# ---------------------------------------------------------------------------
+playwright_inputs:
+  # MUST appear (case-insensitive) in >= 2 translated threads in every locale!
+  search_query: "regatta"
+  # Prefix for @-linking threads in formatting/format_at_link_list.png
+  at_link_prefix: "Review the budget details in @"
+  at_link_query: "regatta"
+  # Comment & reply drafts (overview/how-to-participate & discussions/comments)
+  comment_draft: "I can bring spare VHF radios and check the rescue RIB fuel before Saturday."
+  comment_reply_draft: "Thanks — I will add the calm-water exception to the briefing notes."
+  comment_mention_prefix: "Could you confirm the safety briefing time, "
+  group_mention_prefix: "Winter safety update for "
+  # New group form (groups/starting_a_group/new_group_start.png)
+  new_group_name: "Harbour Sailing Alliance"
+  new_group_handle: "harbour-sailing-alliance"
+  new_group_description: "Coordinating inter-club regattas, shared moorings, and safety training across the harbour."
+  # New subgroup form (groups/subgroups/subgroups_new.png)
+  new_subgroup_name: "Race & Safety Team"
+  new_subgroup_handle: "all-hands-sailing-club-race-safety-team"
+  new_subgroup_description: "Race officers, coaches, and rescue-RIB skippers managing racing schedules and on-water safety."
+  # Membership request & invitations
+  join_request_intro: "I crew on a keelboat at the east marina and would like to join Wednesday twilight racing and help on race committee."
+  parent_group_invite_message: "The Committee would like all club members to review the winter racing safety protocol before we lock it in for May 1."
+  guest_invite_message: "We would appreciate your harbour traffic feedback before finalising Saturday's race course."
+  poll_reminder_message: "Please cast your vote before Friday so we can lock in the winter safety protocol."
+  # Member title modal
+  set_title_value: "Safety & Boatyard Officer"
+  # New thread form (discussions/starting_a_discussion/new-discussion-example.png)
+  new_thread_title: "Spring Regatta volunteer roster & safety plan"
+  new_thread_body: "<p>Let's confirm race officers, rescue-RIB skippers, and slipway launch helpers for next month's Spring Regatta.</p><p>Add your preferred morning or afternoon shift in a comment below.</p>"
+  # Context edit summary (discussions/using_discussions)
+  context_edit_summary: "Added calm-water inner-bay buddy exception for adult crews under 12 knots."
+  # Tasks typed live in editor (discussions/tasks/tasklist2.png)
+  task_draft_1: "Confirm slipway crane booking"
+  task_draft_2: "Inspect lifejackets on Rescue RIB 2"
+  # New tag typed live (discussions/tags/tags_create_new.png)
+  new_tag_name: "Boatyard"
+  # Proposal vote reason typed live (overview/how-to-participate)
+  vote_reason_draft: "Locks in early-bird entry fees and guarantees 8 youth travel grants."
+  vote_change_reason: "Updated calm-water inner-bay clause solves it — happy to support!"
+  # Event form typed live (polls/events/event_form.png)
+  event_form_title: "Pre-Season Boatyard Rigging & Working Bee"
+  event_form_location: "All Hands Boatyard & Slipway"
+  event_form_details: "Check Optimist rigging, pressure-wash the slipway ramp, and test all handheld VHF radios before winter racing."
+  # Direct discussion typed live (discussions/direct_discussions)
+  direct_form_title: "Harbourfront Chandlery sponsorship invoice"
+  direct_form_body: "Could you check the GST receipt details on the $2,200 sponsorship before I update the club regatta thread?"
