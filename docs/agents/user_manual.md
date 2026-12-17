@@ -77,4 +77,4 @@ The source and builder for the public help site live under `docs/help/`. The sta
   Import `cloudflare-help-exact.csv` first and `cloudflare-help-prefixes.csv` second. Enable one Bulk Redirect Rule for each list in that order so exact legacy mappings take precedence over prefixes.
 
 - The renderer derives search descriptions from the first substantive paragraph. Add a near-top `<!-- seo-description: ... -->` override when that paragraph is not a useful page summary.
-- The renderer concatenates dated files under `docs/help/en/user_manual/changelog/` into the static changelog index, newest first. Do not add dated entries to `docs/help/SUMMARY.md`; they are published only as part of the consolidated changelog page.
+- The renderer groups dated files under `docs/help/en/user_manual/changelog/` by year and month, newest first. The latest year renders on `/en/user_manual/changelog`, and earlier years are generated automatically at `/en/user_manual/changelog/<year>` under **Recent changes**. Do not add dated entries or year pages to `docs/help/SUMMARY.md`.

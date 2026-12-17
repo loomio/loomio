@@ -26,6 +26,7 @@ module Docs
   SITE_PREFIX = "#{BASE_PATH}/en".freeze
   CHANGELOG_INDEX = "user_manual/changelog/index.md"
   CHANGELOG_PATTERN = /\A\d{4}-\d{2}-\d{2}_.+\.md\z/
+  CHANGELOG_YEAR_PATTERN = %r{\Auser_manual/changelog/(\d{4})\.md\z}
   # These paths come from @mdi/js, matching the mdi-svg icon set used by Vuetify.
   MARKDOWN_ALERTS = {
     "note" => {
@@ -86,10 +87,15 @@ module Docs
     end
 
     def changelog?
-      source_path == Docs::CHANGELOG_INDEX || (
-        source_path.start_with?("user_manual/changelog/") &&
-        File.basename(source_path).match?(Docs::CHANGELOG_PATTERN)
-      )
+      source_path == Docs::CHANGELOG_INDEX ||
+        !changelog_year.nil? || (
+          source_path.start_with?("user_manual/changelog/") &&
+          File.basename(source_path).match?(Docs::CHANGELOG_PATTERN)
+        )
+    end
+
+    def changelog_year
+      source_path[Docs::CHANGELOG_YEAR_PATTERN, 1]
     end
 
     def search_indexed?
@@ -168,6 +174,7 @@ module Docs
     def run
       sections, pages = parse_summary
       raise "SUMMARY.md does not contain any pages" if pages.empty?
+      expand_changelog_pages(sections, pages)
 
       FileUtils.rm_rf(OUTPUT_ROOT)
       FileUtils.mkdir_p(OUTPUT_ROOT)
@@ -413,6 +420,8 @@ module Docs
     def render_markdown(page, pages_by_source, pages_by_url, markdown: nil, localized: nil)
       markdown ||= if page.source_path == CHANGELOG_INDEX
         changelog_markdown
+      elsif page.changelog_year
+        changelog_markdown(year: page.changelog_year)
       else
         ENGLISH_ROOT.join(page.source_path).read
       end
@@ -436,7 +445,8 @@ module Docs
 
       page.title = fragment.at_css("h1")&.text&.strip || page.navigation_title
       page.description = description_for(fragment, description_override, page.title)
-      page.headings = fragment.css("h2, h3").map do |heading|
+      toc_selector = page.changelog? ? "h2" : "h2, h3"
+      page.headings = fragment.css(toc_selector).map do |heading|
         Heading.new(level: heading.name.delete_prefix("h").to_i, id: heading["id"], title: heading.text.strip)
       end
       page.html = fragment.to_html
@@ -481,24 +491,94 @@ module Docs
       end
     end
 
-    def changelog_markdown
-      index = ENGLISH_ROOT.join(CHANGELOG_INDEX).read.rstrip.gsub("{{LOOMIO_VERSION}}", Version.current)
-      directory = ENGLISH_ROOT.join(File.dirname(CHANGELOG_INDEX))
-      entries = directory.children
-        .select { |path| path.file? && path.basename.to_s.match?(CHANGELOG_PATTERN) }
-        .sort_by { |path| path.basename.to_s }
-        .reverse
+    def expand_changelog_pages(sections, pages)
+      changelog_index = pages.index { |page| page.source_path == CHANGELOG_INDEX }
+      return unless changelog_index
 
-      raise "No changelog entries found in #{directory}" if entries.empty?
+      changelog_node = find_navigation_node(sections, pages[changelog_index])
+      archive_years = changelog_entries_by_year.keys[1..] || []
+      return if archive_years.empty?
 
-      content = entries.map do |path|
-        date_iso = path.basename.to_s[0, 10]
-        date = Date.iso8601(date_iso).strftime("%-d %B %Y")
-        markdown = path.read.strip.gsub(/^(#+)(?=\s)/) { |hashes| hashes.length < 6 ? "##{hashes}" : hashes }
-        %(<p class="changelog-date"><time datetime="#{date_iso}">#{date}</time></p>\n\n#{markdown})
+      archive_pages = archive_years.map do |year|
+        Page.new(navigation_title: year, source_path: "user_manual/changelog/#{year}.md")
       end
 
-      "#{index}\n\n#{content.join("\n\n")}\n"
+      archive_pages.each { |archive_page| changelog_node.children << NavigationNode.new(archive_page) } if changelog_node
+      pages.insert(changelog_index + 1, *archive_pages)
+    end
+
+    def find_navigation_node(sections, target_page)
+      queue = sections.flat_map(&:nodes)
+      until queue.empty?
+        node = queue.shift
+        return node if node.page.equal?(target_page)
+
+        queue.concat(node.children)
+      end
+      nil
+    end
+
+    def changelog_entries_by_year
+      @changelog_entries_by_year ||= begin
+        directory = ENGLISH_ROOT.join(File.dirname(CHANGELOG_INDEX))
+        entries = directory.children
+          .select { |path| path.file? && path.basename.to_s.match?(CHANGELOG_PATTERN) }
+          .sort_by { |path| path.basename.to_s }
+          .reverse
+
+        raise "No changelog entries found in #{directory}" if entries.empty?
+
+        entries.group_by { |path| path.basename.to_s[0, 4] }
+      end
+    end
+
+    def changelog_markdown(year: nil)
+      entries_by_year = changelog_entries_by_year
+      years = entries_by_year.keys
+      latest_year = years.first
+      target_year = year || latest_year
+      entries = entries_by_year.fetch(target_year)
+
+      header = if year.nil?
+        ENGLISH_ROOT.join(CHANGELOG_INDEX).read.rstrip.gsub("{{LOOMIO_VERSION}}", Version.current)
+      else
+        <<~MARKDOWN.rstrip
+          # What's new in Loomio (#{target_year})
+
+          <!-- seo-description: User-visible changes and release updates to Loomio in #{target_year}, from newest to oldest. -->
+
+          This page lists user-visible changes to Loomio in #{target_year}, from newest to oldest.
+        MARKDOWN
+      end
+
+      months = entries.group_by { |path| path.basename.to_s[0, 7] }.map do |year_month, month_entries|
+        month_heading = Date.iso8601("#{year_month}-01").strftime("%B %Y")
+        rendered_entries = month_entries.map do |path|
+          date_iso = path.basename.to_s[0, 10]
+          date = Date.iso8601(date_iso).strftime("%-d %B %Y")
+          markdown = path.read.strip.gsub(/^(#+)(?=\s)/) { |hashes| "#" * [hashes.length + 2, 6].min }
+          %(<p class="changelog-date"><time datetime="#{date_iso}">#{date}</time></p>\n\n#{markdown})
+        end
+        "## #{month_heading}\n\n#{rendered_entries.join("\n\n")}"
+      end
+
+      parts = [header]
+      parts << changelog_year_nav(years, current_year: target_year, latest_year: latest_year) if years.length > 1
+      parts << months.join("\n\n")
+      "#{parts.join("\n\n")}\n"
+    end
+
+    def changelog_year_nav(years, current_year:, latest_year:)
+      items = years.map do |year|
+        if year == current_year
+          %(  <span class="changelog-year current" aria-current="page">#{year}</span>)
+        else
+          href = year == latest_year ? "/en/user_manual/changelog" : "/en/user_manual/changelog/#{year}"
+          %(  <a class="changelog-year" href="#{href}">#{year}</a>)
+        end
+      end
+
+      %(<nav class="changelog-years" aria-label="Changelog by year">\n#{items.join("\n")}\n</nav>)
     end
 
     def rewrite_links(fragment, page, pages_by_source, pages_by_url, localized)

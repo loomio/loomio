@@ -510,9 +510,48 @@ thead {
   background: var(--table-heading-background);
 }
 
+.changelog-years {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0 32px;
+}
+
+.changelog-year {
+  background: var(--button-background);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--link);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 4px 12px;
+}
+
+.changelog-year:hover {
+  background: var(--button-hover-background);
+  text-decoration: none;
+}
+
+.changelog-year.current {
+  background: var(--navigation-current-background);
+  border-color: var(--navigation-current-foreground);
+  color: var(--navigation-current-foreground);
+}
+
 .changelog-date {
   color: var(--foreground-muted);
-  margin-top: 48px;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+  margin-top: 36px;
+}
+
+main h2 + .changelog-date {
+  margin-top: 16px;
+}
+
+.changelog-date + h3,
+.changelog-date + h4 {
+  margin-top: 4px;
 }
 
 .page-toc {

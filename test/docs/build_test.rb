@@ -107,6 +107,54 @@ class DocsBuildTest < Minitest::Test
     assert_equal image["src"], JSON.parse(image["data-screenshot-sources"]).first
   end
 
+  def test_changelog_expands_older_years_under_recent_changes
+    changelog_page = Docs::Page.new(navigation_title: "Recent changes", source_path: Docs::CHANGELOG_INDEX)
+    node = Docs::NavigationNode.new(changelog_page)
+    sections = [Docs::Section.new(title: "User manual", nodes: [node])]
+    pages = [changelog_page]
+
+    builder = Docs::Builder.new
+    builder.send(:expand_changelog_pages, sections, pages)
+
+    years = builder.send(:changelog_entries_by_year).keys
+    expected_archive_years = years[1..]
+    assert_equal expected_archive_years, node.children.map { |child| child.page.navigation_title }
+    assert_equal [Docs::CHANGELOG_INDEX, *expected_archive_years.map { |y| "user_manual/changelog/#{y}.md" }], pages.map(&:source_path)
+
+    archive_page = node.children.first.page
+    assert archive_page.changelog?
+    refute archive_page.search_indexed?
+    refute Docs::Localization.translated?(archive_page.source_path)
+    assert_equal expected_archive_years.first, archive_page.changelog_year
+  end
+
+  def test_changelog_renders_by_year_and_month_with_month_only_toc
+    builder = Docs::Builder.new
+    years = builder.send(:changelog_entries_by_year).keys
+    latest_year = years.first
+    archive_year = years[1]
+
+    index_page = Docs::Page.new(navigation_title: "Recent changes", source_path: Docs::CHANGELOG_INDEX)
+    archive_page = Docs::Page.new(navigation_title: archive_year, source_path: "user_manual/changelog/#{archive_year}.md")
+    pages = [index_page, archive_page]
+    pages_by_source = pages.to_h { |p| [p.source_path, p] }
+    pages_by_url = builder.send(:page_url_lookup, pages)
+
+    builder.send(:render_markdown, index_page, pages_by_source, pages_by_url)
+    builder.send(:render_markdown, archive_page, pages_by_source, pages_by_url)
+
+    index_doc = Nokogiri::HTML5.fragment(index_page.html)
+    assert_equal latest_year, index_doc.at_css(".changelog-year.current").text.strip
+    assert_equal "#{Docs::BASE_PATH}/en/user_manual/changelog/#{archive_year}", index_doc.at_css("a.changelog-year")["href"]
+    assert index_page.headings.all? { |h| h.level == 2 && h.title.end_with?(latest_year) }
+
+    archive_doc = Nokogiri::HTML5.fragment(archive_page.html)
+    assert_equal "What's new in Loomio (#{archive_year})", archive_page.title
+    assert_equal archive_year, archive_doc.at_css(".changelog-year.current").text.strip
+    assert_equal "#{Docs::BASE_PATH}/en/user_manual/changelog", archive_doc.at_css("a.changelog-year")["href"]
+    assert archive_page.headings.all? { |h| h.level == 2 && h.title.end_with?(archive_year) }
+  end
+
   private
 
   def render_markdown(markdown)
