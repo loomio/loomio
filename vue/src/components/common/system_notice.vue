@@ -68,12 +68,11 @@ v-system-bar.system-notice(v-if="showNotice" app color="primary" height="40")
 
 <style>
 .system-notice p {
-  color: #fff;
   margin-top: 0;
   margin-bottom: 0;
 }
-.system-notice p a {
-  color: #fff;
+.system-notice__message a {
+  color: inherit;
   text-decoration: underline;
 }
 </style>
