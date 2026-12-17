@@ -28,35 +28,20 @@ zh_TW:
     newsletter_intro: 您想了解 Loomio 團隊的新功能、客戶訪談、案例研究和公告嗎？
     intro: 很簡單，填妥此表單即可開始免費試用
   tasks:
-    tasks: 工作
-    your_tasks: 您的工作
-    permission_denied: 您無權更新此工作的權限
-    due_date: 到期日
-    send_reminder: 傳送提醒（若未完成）
-    no_reminder: 無提醒
-    on_due_date: 到期日
-    1_day_before: 1天前
-    2_day_before: 2天前
-    3_day_before: 3天前
-    7_day_before: 7天前
-    add_due_date: 新增到期日
-    task_updated_done: 工作已標記為完成！
-    task_updated_not_done: 工作被標記為未完成
-    no_tasks_assigned: 沒有分配給您的工作
-    task_placeholder: 輸入任務並{'@'}提及某人來分配它
     status_todo: 待辦
     status_done: 已完成
-    due_any: 任何到期日
-    due_overdue: 已逾期
-    due_next_7_days: 未來 7 天
-    due_later: 更晚
-    due_none: 無到期日
     assigned_anyone: 任何人
     assigned_me: 指派給我
     search_members: 搜尋成員
-    search_tasks: 搜尋工作
-    no_open_tasks: 您沒有待辦工作。
-    no_matching_tasks: 沒有符合篩選條件的工作。
+    tasks: 檢查清單
+    your_tasks: 您的檢查清單
+    permission_denied: 您沒有權限更新此檢查清單項目
+    task_placeholder: 新增檢查清單項目，需要時可 {'@'}提及他人
+    status_dismissed: 已忽略
+    search_tasks: 搜尋檢查清單
+    no_open_tasks: 您沒有任何未完成的檢查清單項目
+    no_matching_tasks: 沒有符合篩選條件的檢查清單項目
+    no_tasks_assigned: 沒有指派給您的檢查清單項目
   templates:
     template_gallery: 範本庫
     title_template: "%{title} 模板"
@@ -380,6 +365,7 @@ zh_TW:
       export_json: 導出 JSON
       import_json: 導入 JSON
       save_as_template: 另存為範本
+      dismiss: 忽略
     formatting_help:
       label: 格式化
       title: 學習如何使用 Markdown 來格式化您的文字
@@ -1265,7 +1251,6 @@ zh_TW:
     bullet_list: 清單
     number_list: 編號清單
     check_list: 清單
-    task_list: 工作清單
     reset: 重設
     text_color: 文字色彩
     background_color: 背景色彩
@@ -1287,6 +1272,7 @@ zh_TW:
     upload_failed: 上傳失敗
     confirm_discard: 您確定要放棄更改嗎？
     discard_draft: 丟棄草稿
+    task_list: 檢查清單
   cover_photo_form:
     heading: 新的封面圖片
     upload_link: 上傳新的封面圖片
@@ -3463,13 +3449,13 @@ zh_TW:
     people: 人員
     recently_online: 最近上線
     recently_online_count: "{count} 人最近上線"
-    your_tasks: 您的工作
     tasks_todo_count: "{count} 項待辦"
     bookmarks_saved_count: "{count} 個已儲存"
     search_people: 搜尋人員
     direct_thread: 私人對話串
     view_profile: 查看個人資料
     no_people_found: 找不到人員
+    your_tasks: 您的檢查清單
   group_settings_panel:
     subtitle: 群組選項
     group_administration: 群組管理
@@ -3493,9 +3479,9 @@ zh_TW:
     privacy_description: 控制誰能看到群組以及如何加入
     permissions_description: 選擇成員與管理員在此群組的權限
     features: 功能
-    features_description: 開啟或關閉行事曆、工作等選用群組功能
     calendar_feature_description: 顯示群組行事曆與外部行事曆訂閱
-    tasks_feature_description: 顯示群組工作分頁以追蹤待辦事項
+    features_description: 開啟或關閉行事曆和檢查清單等選用群組功能
+    tasks_feature_description: 顯示群組檢查清單分頁以追蹤檢查清單項目
   pagination:
     page_of: 第 {page} 頁，共 {total} 頁
     previous_page: 上一頁

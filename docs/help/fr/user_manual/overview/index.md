@@ -1,14 +1,14 @@
 ---
 title: Premiers pas
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 06c107e2d5a15773
   how-loomio-works: 6be545c9e54236d8
-  groups: 94d899f70dc7ba9e
+  groups: 8d5067c5d49d27d6
   discussions: 3edabda0887e9279
   polls-and-proposals: afc527b9a7fafad3
   try-it-out: b95dfe6ca7cef9ad
@@ -47,7 +47,7 @@ Loomio comporte trois éléments principaux : les groupes, les discussions et 
 
 ### Groupes
 
-Un groupe est un espace où une organisation, une équipe ou une communauté peut travailler ensemble. Sa page d’accueil explique l’objectif du groupe et propose des liens vers ses fils, sondages, membres, fichiers, tâches, favoris et paramètres.
+Un groupe est un espace où une organisation, une équipe ou une communauté peut travailler ensemble. Sa page d’accueil explique l’objectif du groupe et propose des liens vers ses fils, sondages, membres, fichiers, listes de contrôle, favoris et paramètres.
 
 ![](orientation_group.png)
 

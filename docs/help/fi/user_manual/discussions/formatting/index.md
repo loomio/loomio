@@ -1,6 +1,6 @@
 ---
 title: Muotoilu
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -24,7 +24,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: 7a494cf7909f11e5
   list: b7bac94063e8678c
   numbered-list: 743d7947bee07506
-  task-list: 750b79d86877a811
+  task-list: 8d745a284b144fc0
   colors: 32858c0705938663
   align: 570154f41c619da6
   embed-videos-and-webpages: 014c85cf98c9496b
@@ -46,7 +46,7 @@ generated:
   code-block: 631b96e0c0d14d83
   divider: f13e1c4f881d85c4
   add-table: c41be2e659adaae1
-  markdown: 56f8471a137f025c
+  markdown: 8cfb2658eed85a84
   rich-text: aedb780f8e4c5140
   linking-to-threads-and-groups: ca070df8b2c37734
 title_source: 29d4198e41d8221a
@@ -163,13 +163,13 @@ Käytä **Numeroitu luettelo** -työkalua vaiheisiin tai kohtiin, joilla on tiet
 
 <!-- translation-section: task-list -->
 
-## Tehtävälista
+## Tarkistuslista
 
-Lisää valintaruutuja **Tehtävälista**-työkalulla. Osoita tehtävä ryhmän jäsenelle lisäämällä @maininta tehtävää kirjoittaessasi. Aseta sitten eräpäivä ja muistutus valitsemalla **Lisää eräpäivä**.
+Lisää valintaruutuja **Tarkistuslista**-työkalulla. Osoita tarkistuslistan kohta ryhmän jäsenelle lisäämällä siihen @maininta.
 
 ![](format_tasks.png)
 
-Lue lisää sivulta [Osoita ja seuraa tehtäviä](/en/user_manual/discussions/tasks/).
+Lue lisää sivulta [Tarkistuslistat](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -241,9 +241,9 @@ Lisää taulukko ja käytä taulukon työkaluja rivien ja sarakkeiden lisäämis
 
 Valitse **Muokkaa merkintää**, kun haluat kirjoittaa Markdown-muodossa.
 
-Markdowniksi muuntaminen säilyttää otsikot, lihavoidun ja kursivoidun tekstin, listat, yksinkertaiset taulukot, valmiiksi merkityt tehtävät, kuvat, linkit ja @maininnat. Videot, ääni ja upotettu sisältö muuttuvat linkeiksi.
+Markdowniksi muuntaminen säilyttää otsikot, lihavoidun ja kursivoidun tekstin, listat, yksinkertaiset taulukot, tarkistuslistat (`- [ ]`, `- [x]` ja `- [-]`), kuvat, linkit ja @maininnat. Videot, ääni ja upotettu sisältö muuttuvat linkeiksi.
 
-Tekstin värit, korostukset, alleviivaukset, tasaus ja taulukoiden mukautetut asettelut voivat kadota. Tehtävien määräpäivät ja muistutukset poistetaan. Siirtyminen takaisin muotoiltuun tekstiin luo uusia tehtäviä, joiden teksti ja valmiiksi merkintä vastaavat alkuperäisiä.
+Tekstin värit, korostukset, alleviivaukset, tasaus ja taulukoiden mukautetut asettelut voivat kadota.
 
 <!-- translation-section: rich-text -->
 

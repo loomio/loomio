@@ -1,6 +1,6 @@
 ---
 title: Formatação
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -24,7 +24,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: 288efb6c97065dd8
   list: c700ce751e6ae104
   numbered-list: eb90d471790ed673
-  task-list: 383f467af9cfb29d
+  task-list: 64826ba21b76e165
   colors: 2453355f6d8039f3
   align: a93aa139703da7c8
   embed-videos-and-webpages: 4df69978b5ad9b8d
@@ -46,7 +46,7 @@ generated:
   code-block: d2545a54095ea87b
   divider: 690d205aa8c6ba17
   add-table: 60111c5a18ad9766
-  markdown: 0e37c27778ccbec5
+  markdown: e70f6ba49a0624f4
   rich-text: 2d1ee2d1bab4a61d
   linking-to-threads-and-groups: 49d154008fe6f228
 title_source: 29d4198e41d8221a
@@ -165,13 +165,13 @@ Use **Lista enumerada** para etapas ou itens ordenados.
 
 <!-- translation-section: task-list -->
 
-## Lista de tarefas
+## Checklist
 
-Use **Lista de tarefas** para adicionar caixas de seleção. Digite uma @menção ao escrever uma tarefa para atribuí-la a um membro do grupo e selecione **Adicionar data de vencimento** para definir uma data de vencimento e um lembrete.
+Use **Checklist** para adicionar caixas de seleção. Digite uma @menção dentro de um item do checklist para atribuí-lo a um membro do grupo.
 
 ![](format_tasks.png)
 
-Consulte [Atribuir e acompanhar tarefas](/en/user_manual/discussions/tasks/) para mais detalhes.
+Consulte [Checklists](/en/user_manual/discussions/tasks) para mais detalhes.
 
 <!-- translation-section: colors -->
 
@@ -243,9 +243,9 @@ Insira uma tabela e use os controles da tabela para adicionar ou remover linhas 
 
 Selecione **Editar Markdown** para escrever em Markdown.
 
-A conversão para Markdown preserva títulos, texto em negrito e itálico, listas, tabelas básicas, tarefas marcadas como concluídas, imagens, links e @menções. Vídeos, áudios e conteúdo incorporado são convertidos em links.
+A conversão para Markdown preserva títulos, texto em negrito e itálico, listas, tabelas básicas, checklists (`- [ ]`, `- [x]` e `- [-]`), imagens, links e @menções. Vídeos, áudios e conteúdo incorporado são convertidos em links.
 
-Cores do texto, realces, sublinhados, alinhamento e disposições personalizadas das tabelas podem ser perdidos. Os prazos e lembretes das tarefas são removidos; ao voltar para texto formatado, novas tarefas são criadas com o mesmo texto e o mesmo estado de conclusão.
+Cores do texto, realces, sublinhados, alinhamento e disposições personalizadas das tabelas podem ser perdidos.
 
 <!-- translation-section: rich-text -->
 

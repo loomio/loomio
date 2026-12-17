@@ -1,14 +1,14 @@
 ---
 title: Per iniziare
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: d770754b76b54744
   how-loomio-works: 533bdb675cc06a38
-  groups: c231fc39b54b849a
+  groups: '088e6fabd6fd4641'
   discussions: b0e3d9c1b204c33d
   polls-and-proposals: 50b3101f79f951bf
   try-it-out: 1231e560d2d91400
@@ -47,7 +47,7 @@ Loomio ha tre parti principali: gruppi, discussioni e sondaggi.
 
 ### Gruppi
 
-Un gruppo è uno spazio in cui un'organizzazione, un team o una comunità possono lavorare insieme. La sua pagina iniziale spiega lo scopo del gruppo e contiene collegamenti alle sue conversazioni, ai sondaggi, ai membri, ai file, ai compiti, ai segnalibri e alle impostazioni.
+Un gruppo è uno spazio in cui un'organizzazione, un team o una comunità possono lavorare insieme. La sua pagina iniziale spiega lo scopo del gruppo e contiene collegamenti alle sue conversazioni, ai sondaggi, ai membri, ai file, alle checklist, ai segnalibri e alle impostazioni.
 
 ![](orientation_group.png)
 

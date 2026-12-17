@@ -1,64 +1,95 @@
 ---
 sections:
-  introduction: 1c8fbf5fd4e7be46
-  add-a-task: 2e3141ad862d640d
-  name-and-assign-the-task-to-a-person: 7a3c928320e3c2a4
-  set-a-reminder: 5991fc639ca19605
-  mark-it-as-done: 793004b43676d64e
+  introduction: 1ebb4ca7303b08b6
+  add-a-checklist: d14d992eb2736e47
+  checklists-views: 19f776bd13c84877
+  working-with-items: ab69c75e639a4118
+  intended-limits: e493e96ae1ac227d
 generated:
-  introduction: d4baa41665f47a3b
-  add-a-task: b57072ce0b557953
-  name-and-assign-the-task-to-a-person: 2d4eb0b9fc38ad1e
-  set-a-reminder: 73337b5eb8971dd8
-  mark-it-as-done: f74f265db7123793
-title: Uppgifter
-title_source: b3a60e61a5233d05
-title_generated: 5383bb6a819dba51
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  introduction: 8f1b6d065690a521
+  add-a-checklist: dacf3ba2a7c2c115
+  checklists-views: 34fbff8de378854e
+  working-with-items: 050ae5ac7251f16e
+  intended-limits: 9b96d6a17e986d2e
+title: Checklistor
+title_source: 4d03ed9d62c879a9
+title_generated: 7f1874c21bbac4c5
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
 
-# Tilldela och följ upp uppgifter
+# Checklistor
 
-Använd uppgifter i trådar och kommentarer för att ange en åtgärd, tilldela den till någon, ange ett förfallodatum och följa upp om den är klar.
+Med checklistor kan du lägga till interaktiva kryssrutor i diskussioner, kommentarer, omröstningar och slutsatser, och sedan se öppna punkter i en grupp eller sådana som är tilldelade till dig.
 
-<!-- translation-section: add-a-task -->
+Checklistor finns direkt i dina inlägg i stället för i en separat uppgiftshanterare. De passar bäst för att hålla överenskomna uppföljningar nära den kontext där de beslutades – till exempel mötesprotokoll, nästa steg i en omröstnings slutsats, förberedelselistor inför evenemang eller för att notera vem som anmält sig frivillig för en åtgärd.
 
-## Lägg till en uppgift
+<!-- translation-section: add-a-checklist -->
 
-När du skriver en tråd eller kommentar, expandera verktygsfältet för formatering och klicka på **Uppgiftslista**. Skriv åtgärden bredvid kryssrutan.
+## Lägg till en checklista
+
+När du skriver en diskussion, omröstning, slutsats eller kommentar, fäll ut formateringsverktygsfältet och välj **Checklista**, och skriv sedan varje punkt bredvid dess kryssruta.
 
 ![](tasklist1.png)
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+Om du skriver i Markdown kan du skapa checklistor direkt med vanlig kryssrutesyntax:
 
-## Beskriv uppgiften och tilldela den till en person
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-Använd ett @omnämnande i uppgiften för att tilldela den till en gruppmedlem. Knappen **Lägg till förfallodatum** visas när uppgiften har tilldelats någon.
+Nämn en gruppmedlem med **@** i en checklistepunkt för att tilldela den till personen. När du nämner någon får personen en notis som vanligt och punkten läggs till i personens egen vy **Checklistor**.
 
 ![](tasklist2.png)
 
-Öppna **Uppgifter** under **Alla grupper** för att se uppgifter som tilldelats dig i alla dina grupper, eller öppna **Uppgifter** på en gruppsida för att se uppgifterna i den gruppen. Uppgifterna är grupperade efter tråd eller omröstning. Du kan filtrera dem efter status (**Att göra**, **Klar** eller **Alla**), förfallodatum (**Försenade**, **Nästa 7 dagar**, **Senare** eller **Inget förfallodatum**), tilldelad person (på en gruppsida), undergrupp eller kategoritagg, eller använda sökfunktionen.
+<!-- translation-section: checklists-views -->
+
+## Vyer för checklistor
+
+Loomio samlar checklistepunkter från olåsta trådar i två vyer, grupperade efter den tråd, omröstning eller kommentar de hör till:
+
+- **Alla grupper → Checklistor** visar checklistepunkter från alla dina grupper där du är **@nämnd**.
+- **Gruppsida → Checklistor** visar checklistepunkter i hela gruppen (och valfritt även undergrupper), med filter för status (**Att göra**, **Klar**, **Avfärdad** eller **Alla**), person, undergrupp, kategoritagg och sökning.
+
+Varje punkt länkar direkt tillbaka till ursprungsinlägget så att du kan läsa den omgivande kontexten. När en tråd låses försvinner dess checklistepunkter automatiskt från aktiva vyer för Checklistor samtidigt som de finns kvar oförändrade i tråden.
+
+Gruppadmins kan slå på eller av fliken Checklistor under **Inställningar → Funktioner**.
 
 ![](task_list.png)
 
-<!-- translation-section: set-a-reminder -->
+<!-- translation-section: working-with-items -->
 
-## Ställ in en påminnelse
-
-Klicka på **Lägg till förfallodatum** för att välja ett förfallodatum och när Loomio ska skicka en påminnelse via e-post till den tilldelade personen. Du kan också ta bort ett befintligt förfallodatum i den här dialogrutan.
-
-![](taskreminderform.png)
-
-<!-- translation-section: mark-it-as-done -->
-
-## Markera uppgiften som klar
+## Markera som klar, avfärda och redigera punkter
 
 ![](taskdone.png)
 
-Klicka på kryssrutan bredvid en uppgift för att markera den som klar. Du kan göra detta när du redigerar texten, när du läser den om uppgiften är tilldelad dig, eller från sidan **Uppgifter**. Klicka på kryssrutan igen för att återöppna uppgiften.
+Checklistepunkter har tre tillstånd som alla lagras direkt i inläggets innehåll:
+
+- **Öppen (`[ ]`):** visas under **Att göra** och räknas med i brickan för öppna punkter.
+- **Klar (`[x]`):** markera kryssrutan bredvid en punkt när du redigerar, när du läser inlägget eller i vyn **Checklistor**. Markera den igen för att återöppna punkten.
+- **Avfärdad (`[-]`):** välj **Avfärda** på en öppen punkt i vyn **Checklistor** när punkten inte längre behövs. Punkten ligger kvar synlig i inlägget som genomstruken i stället för att radera mötesanteckningar, och räknas inte längre som öppen. Välj **Återställ** i vyn **Checklistor** (eller markera dess avfärdade ruta i inlägget) för att återöppna den.
+
+### Behörigheter och historik
+
+- **Bocka av eller avfärda:** Alla som kan redigera inlägget – eller alla som är **@nämnda** i den aktuella checklistepunkten – kan markera den som klar, återöppna den eller avfärda den. Det innebär att någon som tilldelats en punkt i en annan medlems kommentar kan klarmarkera eller avfärda den utan att behöva behörighet att redigera kommentaren.
+- **Redigera eller ta bort:** I vyn **Checklistor**, välj **Redigera** på ett kort för att ändra eller ta bort checklistepunkter i den ursprungliga diskussionen, omröstningen eller kommentaren. Knappen **Redigera** visas bara om du har behörighet att redigera inlägget.
+- **Ändringshistorik:** Eftersom checklistors tillstånd lagras i inläggets innehåll registreras avbockning, avfärdande, redigering och borttagning av en punkt i inläggets ändringshistorik.
+
+Checklistor följer även med i e-postnotiser (`☐`, `☑`, `⊘`), chattintegrationer och Markdown-exporter.
+
+<!-- translation-section: intended-limits -->
+
+## Avsiktliga begränsningar
+
+Checklistor är medvetet enkla så att Loomio förblir fokuserat på diskussion och beslutsfattande i stället för att bli ett projektledningssystem.
+
+- Det finns inga förfallodatum, automatiska påminnelsemejl, prioriteringar, beroenden, Kanban-tavlor eller arbetsflöden för återkommande uppgifter.
+- Checklistor fungerar bäst för korta listor med konkreta uppföljningar kopplade till en tråd eller ett beslut.
+- Om ditt team behöver projekt- eller sprintuppföljning, behåll beslutet och den övergripande slutsatsen i Loomio och länka till ert dedikerade projektledningsverktyg. Se [Integrationer](/en/user_manual/integrations) för hur Loomio fungerar tillsammans med andra verktyg.

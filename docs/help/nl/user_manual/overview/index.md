@@ -1,14 +1,14 @@
 ---
 title: Aan de slag
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: ce2e70ad020bae80
   how-loomio-works: 6285228aba199186
-  groups: 2e5ccd39f66a7bbe
+  groups: 3696d9074fa6e15f
   discussions: f6bcba7d6b90ed44
   polls-and-proposals: 15601e9c62ae84ba
   try-it-out: 0d87ae04de8f9e3d
@@ -47,7 +47,7 @@ Loomio heeft drie hoofdonderdelen: groepen, discussies en peilingen.
 
 ### Groepen
 
-Een groep is een plek waar een organisatie, team of gemeenschap samenwerkt. De startpagina legt het doel van de groep uit en bevat links naar de threads, peilingen, leden, bestanden, taken, bladwijzers en instellingen van de groep.
+Een groep is een plek waar een organisatie, team of gemeenschap samenwerkt. De startpagina legt het doel van de groep uit en bevat links naar de threads, peilingen, leden, bestanden, checklists, bladwijzers en instellingen van de groep.
 
 ![](orientation_group.png)
 

@@ -1,6 +1,6 @@
 ---
 title: Grupos
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,11 +8,11 @@ translated:
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: 47cf3689fe103222
   administration-facilitation-and-moderation-code-of-conduct: 6732c878a0d32b66
-  group-features: 23f38e58e9147a20
+  group-features: be18bf485012cd8a
 title_source: 39bbb719fa2b9d22
 title_generated: 053f0755eeb3d882
 ---
@@ -38,7 +38,7 @@ Si estás preparando un grupo nuevo, consulta [Cómo presentar Loomio a tu grupo
 Los admins del grupo pueden activar o desactivar pestañas opcionales del grupo desde **Configuración → Funcionalidades**:
 
 - **Calendario** (desactivado de forma predeterminada): activa el [calendario del grupo](/en/user_manual/groups/calendar), las suscripciones a canales de calendario y los canales de calendario externos, e incluye el calendario del grupo en el panel de los miembros.
-- **Tareas** (activado de forma predeterminada): muestra u oculta la pestaña [Tareas](/en/user_manual/discussions/tasks) del grupo. Si ninguno de los grupos de un miembro tiene activadas las opciones Tareas o Calendario, esa pestaña también se oculta en su panel.
+- **Listas de tareas** (activado de forma predeterminada): muestra u oculta la pestaña [Listas de tareas](/en/user_manual/discussions/tasks) del grupo. Si ninguno de los grupos de un miembro tiene activadas las opciones Listas de tareas o Calendario, esa pestaña también se oculta en su panel.
 
 ![Configuración de funcionalidades del grupo](settings/group_features.png)
 

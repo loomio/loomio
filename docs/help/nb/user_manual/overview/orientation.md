@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: d71bbbd8a059f5db
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: a4711ef338a04871
   group-page: 411de072e911bf89
-  tabs: 2a73b165443ee3ce
+  tabs: abccd71ed2818588
   all-groups: d4e2694939e4a341
   sidebar: 1c6212463f30d730
   user-settings: b6f7e9ee6ba76458
@@ -22,11 +22,11 @@ generated:
 title: Rask omvisning
 title_source: c41a33370cd580dd
 title_generated: 1b1a019720ae9d70
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -53,7 +53,7 @@ Navigasjonskortene under gruppebeskrivelsen viser:
 - **Avstemninger**: Åpne og lukkede avstemninger i gruppen, inkludert avstemninger som venter på stemmen din.
 - **Medlemmer**: Personene som tilhører gruppen, med en snarvei for å invitere nye medlemmer.
 - **Filer**: Filer som er lagt ved diskusjoner, kommentarer, forslag og avstemninger i hele gruppen, slik at du kan finne et dokument uten å huske hvor det ble delt.
-- **Oppgaver**: Åpne og fullførte oppgaver i gruppen, med filtre for status, frist, ansvarlig og tagger.
+- **Sjekklister**: Åpne, fullførte og avviste sjekklistepunkter i ulåste tråder i hele gruppen, med filtre for status, ansvarlig og tagger.
 - **Bokmerker**: Diskusjoner, kommentarer, avstemninger, stemmer og konklusjoner du har bokmerket i gruppen.
 - **Innstillinger**: Gruppeadministrasjon, medlemskapsalternativer, varslingsinnstillinger, integrasjoner og dataeksport.
 

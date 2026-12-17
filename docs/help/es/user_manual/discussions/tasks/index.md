@@ -1,64 +1,95 @@
 ---
-title: Tareas
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+title: Listas de tareas
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
-  introduction: 1c8fbf5fd4e7be46
-  add-a-task: 2e3141ad862d640d
-  name-and-assign-the-task-to-a-person: 7a3c928320e3c2a4
-  set-a-reminder: 5991fc639ca19605
-  mark-it-as-done: 793004b43676d64e
+  introduction: 1ebb4ca7303b08b6
+  add-a-checklist: d14d992eb2736e47
+  checklists-views: 19f776bd13c84877
+  working-with-items: ab69c75e639a4118
+  intended-limits: e493e96ae1ac227d
 generated:
-  introduction: 683878b2363a7566
-  add-a-task: aa8cb935638c2802
-  name-and-assign-the-task-to-a-person: 42a1a0364f0f4f17
-  set-a-reminder: 132f564df470ef87
-  mark-it-as-done: 4212698d6c333b70
-title_source: b3a60e61a5233d05
-title_generated: ab434464d1900142
+  introduction: 8b662de4b0351e65
+  add-a-checklist: 0411241ad9b1ecbb
+  checklists-views: cc1a87010dba777f
+  working-with-items: 277dabfca9ee261a
+  intended-limits: be4b28d05a2f3143
+title_source: 4d03ed9d62c879a9
+title_generated: afac9570d0cf96bd
 ---
 
 <!-- translation-section: introduction -->
 
-# Asigna y haz seguimiento de tareas
+# Listas de tareas
 
-Usa tareas en hilos y comentarios para indicar una acción, asignársela a alguien, establecer una fecha de vencimiento y comprobar si está completada.
+Las listas de tareas te permiten añadir casillas de verificación interactivas dentro de discusiones, comentarios, encuestas y conclusiones, y luego ver los elementos abiertos en un grupo o asignados a ti.
 
-<!-- translation-section: add-a-task -->
+Las listas de tareas viven dentro de tus publicaciones en lugar de en un gestor de tareas separado. Su punto fuerte es mantener los seguimientos acordados junto al contexto en el que se decidieron, como actas de reuniones, próximos pasos en la conclusión de una encuesta, listas de preparación de eventos o el registro de quién se ofreció para una acción.
 
-## Añadir una tarea
+<!-- translation-section: add-a-checklist -->
 
-Mientras escribes un hilo o comentario, despliega la barra de herramientas de formato y haz clic en **Lista de tareas**. Escribe la acción junto a la casilla de verificación.
+## Añadir una lista de tareas
+
+Mientras escribes una discusión, encuesta, conclusión o comentario, despliega la barra de herramientas de formato y selecciona **Lista de tareas**, luego escribe cada elemento junto a su casilla.
 
 ![](tasklist1.png)
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+Si escribes en Markdown, puedes crear listas de tareas directamente usando la sintaxis estándar de casillas de verificación:
 
-## Indicar la tarea y asignarla a una persona
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-Usa una @mención en la tarea para asignársela a un miembro del grupo. El botón **Añadir fecha de vencimiento** aparece cuando la tarea tiene una persona asignada.
+Menciona a un miembro del grupo con **@** dentro de un elemento de la lista de tareas para asignárselo. Mencionar a alguien le envía una notificación como de costumbre y añade el elemento a su vista personal de **Listas de tareas**.
 
 ![](tasklist2.png)
 
-Abre **Tareas** en **Todos los grupos** para ver las tareas que tienes asignadas en todos tus grupos, o abre **Tareas** en la página de un grupo para ver las tareas de ese grupo. Las tareas se agrupan por hilo o encuesta, y puedes filtrarlas por estado (**Por hacer**, **Hechas** o **Todo**), fecha de vencimiento (**Vencidas**, **Próximos 7 días**, **Más adelante** o **Sin fecha de vencimiento**), persona asignada (en la página de un grupo), subgrupo o etiqueta de categoría, o usar la búsqueda.
+<!-- translation-section: checklists-views -->
+
+## Vistas de Listas de tareas
+
+Loomio reúne los elementos de las listas de tareas de los hilos desbloqueados en dos vistas, agrupados por el hilo, la encuesta o el comentario al que pertenecen:
+
+- **Todos los grupos → Listas de tareas** muestra los elementos de listas de tareas de tus grupos en los que te han **@mencionado**.
+- **Página del grupo → Listas de tareas** muestra los elementos de listas de tareas del grupo (y opcionalmente de los subgrupos), con filtros por estado (**Por hacer**, **Hechas**, **Descartadas** o **Todo**), persona, subgrupo, etiqueta de categoría y búsqueda.
+
+Cada elemento enlaza directamente a la publicación original para que puedas leer el contexto que lo rodea. Cuando se bloquea un hilo, los elementos de su lista de tareas desaparecen automáticamente de las vistas activas de Listas de tareas, aunque permanecen intactos en el hilo.
+
+Los admins del grupo pueden activar o desactivar la pestaña Listas de tareas en **Ajustes → Funciones**.
 
 ![](task_list.png)
 
-<!-- translation-section: set-a-reminder -->
+<!-- translation-section: working-with-items -->
 
-## Establecer un recordatorio
-
-Haz clic en **Añadir fecha de vencimiento** para elegir una fecha de vencimiento y cuándo debe enviar Loomio un recordatorio por correo electrónico a la persona asignada. También puedes eliminar una fecha de vencimiento existente desde este cuadro de diálogo.
-
-![](taskreminderform.png)
-
-<!-- translation-section: mark-it-as-done -->
-
-## Marcarla como completada
+## Completar, descartar y editar elementos
 
 ![](taskdone.png)
 
-Haz clic en la casilla de verificación junto a una tarea para marcarla como completada. Puedes hacerlo mientras editas el texto, mientras lo lees si tienes asignada la tarea o desde la página de **Tareas**. Haz clic de nuevo para reabrir la tarea.
+Los elementos de una lista de tareas tienen tres estados, todos almacenados directamente en el contenido de la publicación:
+
+- **Abierto (`[ ]`):** aparece en **Por hacer** y cuenta para el indicador de elementos abiertos.
+- **Hecho (`[x]`):** selecciona la casilla junto a un elemento mientras editas, mientras lees la publicación o desde la vista **Listas de tareas**. Selecciónala de nuevo para reabrir el elemento.
+- **Descartado (`[-]`):** selecciona **Descartar** en un elemento abierto en la vista **Listas de tareas** cuando ya no sea necesario. El elemento sigue visible tachado en la publicación en lugar de borrar las notas de la reunión, y deja de contar como abierto. Selecciona **Restaurar** en la vista **Listas de tareas** (o selecciona su casilla descartada en la publicación) para reabrirlo.
+
+### Permisos e historial
+
+- **Marcar o descartar:** Cualquier persona que pueda editar la publicación —o cualquier persona **@mencionada** en ese elemento de la lista de tareas— puede marcarlo como hecho, reabrirlo o descartarlo. Esto significa que alguien a quien se le asigna un elemento en el comentario de otro miembro puede completarlo o descartarlo sin necesidad de tener permiso para editar ese comentario.
+- **Editar o eliminar:** En la vista **Listas de tareas**, selecciona **Editar** en una tarjeta para modificar o eliminar elementos de la lista de tareas en la discusión, encuesta o comentario original. El botón **Editar** solo aparece cuando tienes permiso para editar esa publicación.
+- **Historial de revisiones:** Como los estados de la lista de tareas viven en el contenido de la publicación, marcar, descartar, editar o eliminar un elemento queda registrado en el historial de revisiones de la publicación.
+
+Las listas de tareas también se reflejan en las notificaciones por correo electrónico (`☐`, `☑`, `⊘`), las integraciones de chat y las exportaciones en Markdown.
+
+<!-- translation-section: intended-limits -->
+
+## Límites previstos
+
+Las listas de tareas son intencionadamente ligeras para que Loomio siga centrado en la discusión y la toma de decisiones en lugar de convertirse en un sistema de gestión de proyectos.
+
+- No hay fechas de vencimiento, correos electrónicos de recordatorio automáticos, prioridades, dependencias, tableros Kanban ni flujos de tareas recurrentes.
+- Las listas de tareas funcionan mejor para listas cortas de seguimientos concretos vinculados a un hilo o a una decisión.
+- Si tu equipo necesita seguimiento de proyectos o sprints, mantén la decisión y la conclusión general en Loomio y enlaza a tu herramienta dedicada de gestión de proyectos. Consulta [Integraciones](/en/user_manual/integrations) para ver cómo encaja Loomio junto con otras herramientas.

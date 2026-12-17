@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: d273e18b91b349a3
   how-loomio-works: 9ae93708c609fb82
-  groups: '0793a7e55c380870'
+  groups: 6c92d4d256854d5a
   discussions: b0449a40c76cbafc
   polls-and-proposals: eb06c52910d3a17f
   try-it-out: 626ad9dab9d7989f
@@ -18,11 +18,11 @@ generated:
 title: Darba sākšana
 title_source: 831d0f72d242b7d1
 title_generated: 8863b09f8ae1ea5b
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,7 @@ Loomio sastāv no trim galvenajām daļām: grupām, diskusijām un aptaujām.
 
 ### Grupas
 
-Grupa ir vieta, kur kopā strādā organizācija, komanda vai kopiena. Tās sākumlapa izskaidro grupas mērķi un satur saites uz pavedieniem, aptaujām, dalībniekiem, failiem, uzdevumiem, grāmatzīmēm un iestatījumiem.
+Grupa ir vieta, kur kopā strādā organizācija, komanda vai kopiena. Tās sākumlapa izskaidro grupas mērķi un satur saites uz pavedieniem, aptaujām, dalībniekiem, failiem, kontrolsarakstiem, grāmatzīmēm un iestatījumiem.
 
 ![](orientation_group.png)
 

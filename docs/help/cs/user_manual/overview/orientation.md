@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: d71bbbd8a059f5db
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: cd3a5873d3273aa5
   group-page: bf0eed8d0ff60bfd
-  tabs: 256dabc39e1a5163
+  tabs: 9c8f36684b9c2f3a
   all-groups: 8bb179d0892ae24d
   sidebar: 5f19ec5530210b8d
   user-settings: efe3dc1e13fb6e3e
@@ -22,11 +22,11 @@ generated:
 title: Rychlá prohlídka
 title_source: c41a33370cd580dd
 title_generated: 7227e741b0c349be
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -53,7 +53,7 @@ Navigační karty pod popisem skupiny zobrazují:
 - **Ankety**: Otevřené a uzavřené ankety ve skupině, včetně těch, které čekají na tvůj hlas.
 - **Členové**: Lidi, kteří patří do skupiny, a zkratku pro pozvání nových členů.
 - **Soubory**: Soubory připojené k diskusím, komentářům, návrhům a anketám v celé skupině, takže dokument najdeš, i když si nepamatuješ, kde byl sdílen.
-- **Úkoly**: Otevřené a dokončené úkoly ve skupině s filtry podle stavu, termínu, přiřazené osoby a štítků.
+- **Seznamy úkolů**: Otevřené, dokončené a zamítnuté položky seznamů úkolů v odemčených vláknech v celé skupině s filtry podle stavu, přiřazené osoby a štítků.
 - **Záložky**: Diskuse, komentáře, ankety, hlasy a závěry, které máš ve skupině uložené v záložkách.
 - **Nastavení**: Správu skupiny, možnosti členství, nastavení oznámení, integrace a export dat.
 

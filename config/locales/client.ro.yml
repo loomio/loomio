@@ -27,35 +27,20 @@ ro:
     newsletter_intro: Ai vrea să afli despre noile funcții, interviuri cu clienții, studii de caz și anunțuri de la echipa Loomio?
     intro: Partea asta e simplă — completează formularul pentru a începe perioada de probă gratuită
   tasks:
-    tasks: Sarcini
-    your_tasks: Sarcinile tale
-    permission_denied: Nu aveți permisiunea de a actualiza această sarcină
-    due_date: Data scadenței
-    send_reminder: Trimiteți memento (dacă nu ați făcut)
-    no_reminder: Nici un memento
-    on_due_date: La data scadentă
-    1_day_before: cu 1 zi inainte
-    2_day_before: cu 2 zile inainte
-    3_day_before: cu 3 zile inainte
-    7_day_before: cu 7 zile inainte
-    add_due_date: Adăugați data scadentă
-    task_updated_done: Sarcina marcată ca finalizată!
-    task_updated_not_done: Sarcina marcată ca neterminată
-    no_tasks_assigned: Nu vă sunt atribuite sarcini
-    task_placeholder: Introduceți o sarcină și {'@'}menționați pe cineva căruia să i-o atribuiți
     status_todo: De făcut
     status_done: Finalizate
-    due_any: Orice dată scadentă
-    due_overdue: Întârziate
-    due_next_7_days: Următoarele 7 zile
-    due_later: Mai târziu
-    due_none: Fără dată scadentă
     assigned_anyone: Oricine
     assigned_me: Atribuite mie
     search_members: Caută membri
-    search_tasks: Caută sarcini
-    no_open_tasks: Nu ai sarcini deschise.
-    no_matching_tasks: Nicio sarcină nu corespunde filtrelor tale.
+    tasks: Liste de verificare
+    your_tasks: Listele tale de verificare
+    permission_denied: Nu ai permisiunea să actualizezi acest element din lista de verificare
+    task_placeholder: Adaugă un element în lista de verificare și {'@'}menționează pe cineva dacă e nevoie
+    status_dismissed: Ignorate
+    search_tasks: Caută liste de verificare
+    no_open_tasks: Nu ai niciun element deschis în listele de verificare
+    no_matching_tasks: Niciun element din listele de verificare nu corespunde filtrelor tale
+    no_tasks_assigned: Nu există elemente din listele de verificare atribuite ție
   templates:
     template_gallery: Galerie de șabloane
     title_template: Șablon %{title}
@@ -378,6 +363,7 @@ ro:
       export_json: Exportați JSON
       import_json: Importați json
       save_as_template: Salvează ca șablon
+      dismiss: Ignoră
     formatting_help:
       label: Formatare
       title: Invață să folosești Markdown pentru a formata textul
@@ -1258,7 +1244,6 @@ ro:
     bullet_list: Listă
     number_list: Lista numerotata
     check_list: Lista de verificare
-    task_list: Lista de sarcini
     reset: Resetează
     text_color: Culoarea textului
     background_color: Culoare de fundal
@@ -1280,6 +1265,7 @@ ro:
     upload_failed: Încărcare eșuată
     confirm_discard: Sigur doriți să renunțați la modificările dvs.?
     discard_draft: Aruncați schița
+    task_list: Listă de verificare
   cover_photo_form:
     heading: Poza noua de fundal
     upload_link: Uploadeaza o noua poza de fundal
@@ -3435,13 +3421,13 @@ ro:
     people: Persoane
     recently_online: Online recent
     recently_online_count: "{count} online recent"
-    your_tasks: Sarcinile tale
     tasks_todo_count: "{count} de făcut"
     bookmarks_saved_count: "{count} salvate"
     search_people: Caută persoane
     direct_thread: Fir direct
     view_profile: Vezi profilul
     no_people_found: Nicio persoană găsită
+    your_tasks: Listele tale de verificare
   group_settings_panel:
     subtitle: Opțiunile grupului
     group_administration: Administrarea grupului
@@ -3465,9 +3451,9 @@ ro:
     privacy_description: Controlează cine poate vedea grupul și cum se alătură oamenii
     permissions_description: Alege ce pot face membrii și adminii în acest grup
     features: Funcții
-    features_description: Activează sau dezactivează funcțiile opționale ale grupului, precum Calendar și Sarcini
     calendar_feature_description: Afișează calendarul grupului și fluxurile de calendar externe
-    tasks_feature_description: Afișează fila de sarcini a grupului pentru urmărirea acțiunilor
+    features_description: Activează sau dezactivează funcțiile opționale ale grupului, precum Calendar și Liste de verificare
+    tasks_feature_description: Afișează fila de liste de verificare a grupului pentru urmărirea elementelor
   pagination:
     page_of: Pagina {page} din {total}
     previous_page: Pagina anterioară

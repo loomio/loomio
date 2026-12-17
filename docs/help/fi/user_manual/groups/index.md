@@ -1,6 +1,6 @@
 ---
 title: Ryhmät
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,11 +8,11 @@ translated:
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: 8272510cb552b491
   administration-facilitation-and-moderation-code-of-conduct: '08ce2603019cea14'
-  group-features: c86b392e83193f4c
+  group-features: 4c6e1a1acbd06487
 title_source: 39bbb719fa2b9d22
 title_generated: 7c07beca688f5e39
 ---
@@ -38,7 +38,7 @@ Jos valmistelet uutta ryhmää, katso [Loomion käyttöönotto ryhmässäsi](/en
 Ryhmän ylläpitäjät voivat ottaa valinnaisia ryhmän välilehtiä käyttöön tai poistaa ne käytöstä kohdasta **Asetukset → Ominaisuudet**:
 
 - **Kalenteri** (oletusarvoisesti pois käytöstä): Ottaa käyttöön [ryhmän kalenterin](/en/user_manual/groups/calendar), kalenterisyötteiden tilaukset ja ulkoiset kalenterisyötteet sekä sisällyttää ryhmän kalenterin jäsenten yleiskatsaukseen.
-- **Tehtävät** (oletusarvoisesti käytössä): Näyttää tai piilottaa ryhmän [Tehtävät](/en/user_manual/discussions/tasks)-välilehden. Jos yhdessäkään jäsenen ryhmässä ei ole Tehtävät- tai Kalenteri-ominaisuutta käytössä, kyseinen välilehti piilotetaan myös hänen yleiskatsauksestaan.
+- **Tarkistuslistat** (oletusarvoisesti käytössä): Näyttää tai piilottaa ryhmän [Tarkistuslistat](/en/user_manual/discussions/tasks)-välilehden. Jos yhdessäkään jäsenen ryhmässä ei ole Tarkistuslistat- tai Kalenteri-ominaisuutta käytössä, kyseinen välilehti piilotetaan myös hänen yleiskatsauksestaan.
 
 ![Ryhmän ominaisuuksien asetukset](settings/group_features.png)
 

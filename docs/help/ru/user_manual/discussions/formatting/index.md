@@ -1,6 +1,6 @@
 ---
 title: Форматирование
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -24,7 +24,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: f996c2ecdfd9f760
   list: 15941880f5b402ce
   numbered-list: 88f7207b618aa827
-  task-list: b389d26a38d794f9
+  task-list: 1e6f9187ec831e17
   colors: f5e86b0285bce09a
   align: c561ae7f488e9b2a
   embed-videos-and-webpages: 2c3ab7ac0497784a
@@ -46,7 +46,7 @@ generated:
   code-block: 5ff7c4714842ebd4
   divider: f2c975d14252048b
   add-table: 0b2d7baa712d8647
-  markdown: 15326a1aa9e161cf
+  markdown: e60b1f7195595a21
   rich-text: 2090b998f638bad5
   linking-to-threads-and-groups: 52d16848f00f312a
 title_source: 29d4198e41d8221a
@@ -163,13 +163,13 @@ title_generated: 65f12809f629d490
 
 <!-- translation-section: task-list -->
 
-## Список задач
+## Чек-лист
 
-Используйте **Список заданий**, чтобы добавить флажки. При написании задачи добавьте @упоминание, чтобы назначить её участнику группы, затем нажмите **Добавить дату сдачи**, чтобы установить срок выполнения и напоминание.
+Используйте **Чек-лист**, чтобы добавить флажки. Введите @упоминание внутри пункта чек-листа, чтобы назначить его участнику группы.
 
 ![](format_tasks.png)
 
-Подробнее см. на странице [Назначение и отслеживание задач](/en/user_manual/discussions/tasks/).
+Подробнее см. на странице [Чек-листы](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -241,9 +241,9 @@ title_generated: 65f12809f629d490
 
 Выберите **Редактировать уценку**, чтобы писать в Markdown.
 
-При преобразовании в Markdown сохраняются заголовки, полужирный и курсивный текст, списки, простые таблицы, отмеченные задачи, изображения, ссылки и @упоминания. Видео, аудио и встроенный контент преобразуются в ссылки.
+При преобразовании в Markdown сохраняются заголовки, полужирный и курсивный текст, списки, простые таблицы, чек-листы (`- [ ]`, `- [x]` и `- [-]`), изображения, ссылки и @упоминания. Видео, аудио и встроенный контент преобразуются в ссылки.
 
-Цвета текста, выделение цветом, подчёркивание, выравнивание и нестандартное оформление таблиц могут быть потеряны. Сроки выполнения задач и напоминания удаляются; при обратном преобразовании в форматированный текст создаются новые задачи с тем же текстом и состоянием отметки.
+Цвета текста, выделение цветом, подчёркивание, выравнивание и нестандартное оформление таблиц могут быть потеряны.
 
 <!-- translation-section: rich-text -->
 

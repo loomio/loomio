@@ -152,7 +152,7 @@ da:
       body: Det element, du anmodede om, blev ikke fundet. Dette kan ske, hvis en diskussion eller afstemning er blevet slettet.
     new_account_trial_group_limit: Nye konti er begrænset til én gruppe. Kontakt venligst support, hvis du har brug for flere.
     direct_thread_anonymous_poll: En tråd, der indeholder en anonym afstemning, kan ikke konverteres til en direkte tråd
-    invitation_rate_limit_reached_contact_support: "Invitationsgrænsen er nået. Kontakt support."
+    invitation_rate_limit_reached_contact_support: Invitationsgrænsen er nået. Kontakt support.
     subscription_thread_limit_reached: Denne organisation har nået sin trådgrænse. Opgrader venligst for at fortsætte med at bruge Loomio.
     attachments_admin_only: Kun trådadministratorer og gruppeadministratorer kan vedhæfte filer i denne tråd
   group:
@@ -423,14 +423,6 @@ da:
     reset_email_timeframe: Vent venligst i op til 5 minutter på at emailen kommer. Hvis den ikke kommer, så kontroller din spam folder.
     length_restriction: Adgangskode skal være mindst 8 tegn.
     forbidden_passwords: Almindelige adgangskoder så som "password" er forbudt for at sikre dun konto.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Opgavepåmindelse: %{name}'
-      greeting: 'Hej %{name}, følgende opgave skal betales %{due}:'
-      view_task: Vis på %{site_name}
-      update_or_comment: Hvis du allerede har fuldført denne opgave, skal du sætte kryds ved den. Hvis det ikke er komplet, bedes du dele en statusopdatering.
-      due_today: i dag
-      due_in_count_days: om %{count} dage
   group_mailer:
     resend: 'PÅMINDELSE: %{member} venter på, at du bliver medlem af %{group_name}'
     destroy_warning:
@@ -445,13 +437,13 @@ da:
       trial_expired_warning: Din prøveperiode på Loomio-gruppen "%{group}" udløb for %{expired_days} dage siden.
       trial_catch_up_warning: Der blev oprettet en Loomio-prøveperiode for gruppen “%{group}” for noget tid siden. Vi rydder op i gamle prøvedata og har markeret gruppen til sletning.
       subscription_canceled: Abonnementet for gruppen “%{group}” er blevet opsagt. Vi har markeret gruppen til sletning, og den er i øjeblikket utilgængelig.
-      restore_or_export_before_deletion: "Svar straks på denne mail, hvis du vil have os til at gendanne adgangen eller eksportere en kopi af din gruppes data. Din gruppe bliver slettet permanent om %{days} dage."
-      unavailable_subject: "Din Loomio-gruppe er utilgængelig"
+      restore_or_export_before_deletion: Svar straks på denne mail, hvis du vil have os til at gendanne adgangen eller eksportere en kopi af din gruppes data. Din gruppe bliver slettet permanent om %{days} dage.
+      unavailable_subject: Din Loomio-gruppe er utilgængelig
       requested_unavailable: "%{requestor} har gjort din Loomio-gruppe “%{group}” utilgængelig."
-      trial_expired_unavailable: "Loomio-prøveperioden for “%{group}” udløb for %{expired_days} dage siden. Gruppen er utilgængelig."
-      trial_catch_up_unavailable: "Der blev oprettet en Loomio-prøve for “%{group}” for nogen tid siden. Vi rydder op i gamle prøvegrupper, og gruppen er nu utilgængelig."
-      subscription_canceled_unavailable: "Abonnementet for “%{group}” er opsagt. Gruppen er utilgængelig."
-      restore_or_export: "Din gruppes data slettes ikke automatisk permanent. Svar på denne e-mail, hvis du vil have os til at gendanne adgangen eller eksportere en kopi af din gruppes data."
+      trial_expired_unavailable: Loomio-prøveperioden for “%{group}” udløb for %{expired_days} dage siden. Gruppen er utilgængelig.
+      trial_catch_up_unavailable: Der blev oprettet en Loomio-prøve for “%{group}” for nogen tid siden. Vi rydder op i gamle prøvegrupper, og gruppen er nu utilgængelig.
+      subscription_canceled_unavailable: Abonnementet for “%{group}” er opsagt. Gruppen er utilgængelig.
+      restore_or_export: Din gruppes data slettes ikke automatisk permanent. Svar på denne e-mail, hvis du vil have os til at gendanne adgangen eller eksportere en kopi af din gruppes data.
       trial_expired_process: Din gruppe er ikke tilgængelig, mens den er markeret til sletning. Hvis du stadig ønsker et sted, hvor din gruppe kan diskutere og træffe beslutninger, er det ikke for sent at genstarte. Svar straks på denne mail, hvis du vil anmode om en forlængelse af prøveperioden, skifte til et betalt abonnement eller har brug for mere tid til at eksportere gruppens data. Din gruppe bliver slettet permanent om %{grace_days} dage.
       trial_expired: Din Loomio-gruppe "%{group}" har haft en udløbet prøveperiode i mindst 60 dage. Den vil blive slettet permanent efter %{days} dage.
       usage_heading: 'Oversigt over gruppedata:'

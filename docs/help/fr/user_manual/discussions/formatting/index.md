@@ -1,6 +1,6 @@
 ---
 title: Mise en forme
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -24,7 +24,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: b1196db1c551f62e
   list: 38b9d9216edd25a3
   numbered-list: 53ebbcad3398eea6
-  task-list: 28240cd6a0c3f1b5
+  task-list: f601859ff203e1ac
   colors: 57dcb23a726df6cf
   align: 852213f7359e9afc
   embed-videos-and-webpages: d9e0dfdf9b64d83f
@@ -46,7 +46,7 @@ generated:
   code-block: 95aef71c957c4b13
   divider: 9382c4c7295e886f
   add-table: 6f005ef578692c27
-  markdown: 6e09067d5cbab725
+  markdown: 3d1ec9acd2278c09
   rich-text: 65bf4f35b1ff72fa
   linking-to-threads-and-groups: 034d06db6f10d873
 title_source: 29d4198e41d8221a
@@ -165,13 +165,13 @@ Utilisez **Liste numérotée** pour présenter des étapes ou des éléments dan
 
 <!-- translation-section: task-list -->
 
-## Liste des tâches
+## Liste de tâches
 
-Utilisez **Liste des tâches** pour ajouter des cases à cocher. Saisissez une @mention pendant la rédaction d’une tâche pour l’attribuer à un membre du groupe, puis cliquez sur **Ajouter échéance** pour définir une date d’échéance et un rappel.
+Utilisez **Liste de tâches** pour ajouter des cases à cocher. Saisissez une @mention dans un élément de liste de tâches pour l’attribuer à un membre du groupe.
 
 ![](format_tasks.png)
 
-Consultez [Attribuer et suivre les tâches](/en/user_manual/discussions/tasks/) pour en savoir plus.
+Consultez [Listes de tâches](/en/user_manual/discussions/tasks) pour en savoir plus.
 
 <!-- translation-section: colors -->
 
@@ -243,9 +243,9 @@ Insérez un tableau et utilisez ses commandes pour ajouter ou supprimer des lign
 
 Sélectionnez **Editer Markdown** pour écrire en Markdown.
 
-La conversion en Markdown conserve les titres, le texte en gras et en italique, les listes, les tableaux simples, les tâches cochées, les images, les liens et les @mentions. Les vidéos, les contenus audio et les contenus intégrés deviennent des liens.
+La conversion en Markdown conserve les titres, le texte en gras et en italique, les listes, les tableaux simples, les listes de tâches (`- [ ]`, `- [x]` et `- [-]`), les images, les liens et les @mentions. Les vidéos, les contenus audio et les contenus intégrés deviennent des liens.
 
-Les couleurs du texte, le surlignage, le soulignement, l’alignement et les dispositions personnalisées des tableaux peuvent être perdus. Les dates d’échéance et les rappels des tâches sont supprimés ; le retour au texte enrichi crée de nouvelles tâches avec le même texte et le même état coché ou non coché.
+Les couleurs du texte, le surlignage, le soulignement, l’alignement et les dispositions personnalisées des tableaux peuvent être perdus.
 
 <!-- translation-section: rich-text -->
 

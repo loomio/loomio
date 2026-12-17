@@ -1,6 +1,6 @@
 ---
 title: Групи
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,11 +8,11 @@ translated:
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: 063f3b379d48d7d7
   administration-facilitation-and-moderation-code-of-conduct: 984028c02c20f1e9
-  group-features: 8c320d068e7730e8
+  group-features: 306474cf93f56e3a
 title_source: 39bbb719fa2b9d22
 title_generated: 8e3d9da9ed4e6b9b
 ---
@@ -38,7 +38,7 @@ title_generated: 8e3d9da9ed4e6b9b
 Адміністратори групи можуть увімкнути або вимкнути додаткові вкладки групи в розділі **Налаштування → Функції**:
 
 - **Календар** (вимкнено за замовчуванням): вмикає [календар групи](/en/user_manual/groups/calendar), підписки на стрічки календаря та зовнішні стрічки календаря, а також додає календар групи до стрічки учасників.
-- **Завдання** (увімкнено за замовчуванням): показує або приховує вкладку групи [Завдання](/en/user_manual/discussions/tasks). Якщо в жодній із груп учасника не ввімкнено Завдання або Календар, відповідна вкладка також приховується в його стрічці.
+- **Чеклісти** (увімкнено за замовчуванням): показує або приховує вкладку групи [Чеклісти](/en/user_manual/discussions/tasks). Якщо в жодній із груп учасника не ввімкнено Чеклісти або Календар, відповідна вкладка також приховується в його стрічці.
 
 ![Налаштування функцій групи](settings/group_features.png)
 

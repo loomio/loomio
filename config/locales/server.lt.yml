@@ -749,14 +749,6 @@ lt:
     reset_email_timeframe: El. laiškas gali keliauti iki 5 minučių. Jei jo negausi, patikrink šlamšto aplanką.
     length_restriction: Slaptažodis turi būti bent 8 simbolių ilgio.
     forbidden_passwords: Dažni slaptažodžiai, tokie kaip „password“, draudžiami dėl tavo paskyros saugumo.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Priminimas apie užduotį: %{name}'
-      greeting: 'Labas, %{name}, šios užduoties terminas – %{due}:'
-      view_task: Peržiūrėti %{site_name}
-      update_or_comment: Jei šią užduotį jau atlikai, pažymėk ją kaip atliktą. Jei dar nebaigei, pasidalink eigos atnaujinimu.
-      due_today: šiandien
-      due_in_count_days: po %{count} d.
   group_mailer:
     resend: 'PRIMINIMAS: %{member} laukia, kol prisijungsi prie %{group_name}'
     destroy_warning:

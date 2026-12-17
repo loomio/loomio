@@ -310,6 +310,14 @@ const fileSelected = () => {
   fileSelectedBase(filesField);
 };
 
+const onFieldClick = (event) => {
+  if (!editor.value) return;
+  if (event.target?.closest?.('[contenteditable="false"], button, input, a, video, audio')) return;
+  if (!editor.value.isFocused) {
+    editor.value.commands.focus();
+  }
+};
+
 const imageSelected = () => {
   imageSelectedBase(imagesField, editor);
 };
@@ -466,7 +474,7 @@ div.mb-2.collab-editor(:class="{'collab-editor--server-synced': serverSynced}")
         :focused="focused"
         :label="label"
         variant="outlined"
-        @click="editor.commands.focus()"
+        @click="onFieldClick"
       )
         template(v-slot:default="{ props: fieldProps }")
           editor-content.html-editor__textarea.lmo-markdown-wrapper(

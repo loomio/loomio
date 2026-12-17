@@ -2023,17 +2023,19 @@ module Dev::Scenarios::OatmilkCooperative
   end
 
   def add_manual_oatmilk_tasks(discussion, coordinator)
-    due_on = 2.weeks.from_now.to_date.iso8601
     discussion.update!(
       description_format: 'html',
       description: <<~HTML
-        <p>Tasks for preparing the returnable bottle trial:</p>
+        <p>Checklist for preparing the returnable bottle trial:</p>
         <ul data-type="taskList">
-          <li data-uid="81001" data-type="taskItem" data-checked="false" data-author-id="#{coordinator.id}" data-due-on="#{due_on}" data-remind="1">
+          <li data-type="taskItem" data-checked="false">
             <p>Confirm bottle washer capacity with suppliers <span class="mention" data-mention-id="#{coordinator.username}">@#{coordinator.name}</span></p>
           </li>
-          <li data-uid="81002" data-type="taskItem" data-checked="true" data-author-id="#{coordinator.id}">
+          <li data-type="taskItem" data-checked="true">
             <p>Share cafe collection dates <span class="mention" data-mention-id="#{coordinator.username}">@#{coordinator.name}</span></p>
+          </li>
+          <li data-type="taskItem" data-checked="false" data-dismissed="true">
+            <p>Order disposable paper sample cups <span class="mention" data-mention-id="#{coordinator.username}">@#{coordinator.name}</span></p>
           </li>
         </ul>
       HTML

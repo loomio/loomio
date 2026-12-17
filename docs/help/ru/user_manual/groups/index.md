@@ -1,6 +1,6 @@
 ---
 title: Группы
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,11 +8,11 @@ translated:
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: 661457bb4c8742ba
   administration-facilitation-and-moderation-code-of-conduct: 881e6f52e5772683
-  group-features: 486bac9d9346c99e
+  group-features: fdd7a14b29a88fb2
 title_source: 39bbb719fa2b9d22
 title_generated: cd8c587351082be4
 ---
@@ -38,7 +38,7 @@ title_generated: cd8c587351082be4
 Администраторы группы могут включать и отключать дополнительные вкладки группы в разделе **Настройки → Функции**:
 
 - **Календарь** (отключено по умолчанию): включает [календарь группы](/en/user_manual/groups/calendar), подписки на ленты календаря и внешние ленты календаря, а также добавляет календарь группы в ленты участников.
-- **Задания** (включено по умолчанию): показывает или скрывает вкладку [Задания](/en/user_manual/discussions/tasks) группы. Если ни в одной из групп участника не включены Задания или Календарь, эта вкладка также скрывается в его ленте.
+- **Чек-листы** (включено по умолчанию): показывает или скрывает вкладку [Чек-листы](/en/user_manual/discussions/tasks) группы. Если ни в одной из групп участника не включены Чек-листы или Календарь, эта вкладка также скрывается в его ленте.
 
 ![Настройки функций группы](settings/group_features.png)
 

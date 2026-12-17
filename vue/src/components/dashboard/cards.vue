@@ -72,7 +72,7 @@ const openPollsCount = computed(() => {
   return Math.max(fromGroups, pendingPollsCount.value);
 });
 const incompleteTasksCount = computed(() => (
-  taskIds.value.length > 0 ? Records.tasks.find(taskIds.value).filter(t => !t.doneAt).length : 0
+  taskIds.value.length > 0 ? Records.tasks.find(taskIds.value).filter(t => !t.doneAt && !t.dismissedAt).length : 0
 ));
 const bookmarksCount = computed(() => Records.bookmarks.find({ userId: Session.userId, discardedAt: null }).length);
 

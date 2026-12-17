@@ -27,35 +27,20 @@ sv:
     newsletter_intro: Vill du höra om nya funktioner, kundintervjuer, fallstudier och tillkännagivanden från Loomio-teamet?
     intro: Det här är enkelt — fyll i formuläret för att starta din gratis provperiod
   tasks:
-    tasks: Uppgifter
-    your_tasks: Dina uppgifter
-    permission_denied: Du har inte behörighet att uppdatera den här uppgiften
-    due_date: Förfallodatum
-    send_reminder: Skicka påminnelse (om inte gjort)
-    no_reminder: Ingen påminnelse
-    on_due_date: På förfallodatum
-    1_day_before: 1 dag innan
-    2_day_before: 2 dagar innan
-    3_day_before: 3 dagar innan
-    7_day_before: 7 dagar innan
-    add_due_date: Lägg till förfallodatum
-    task_updated_done: Uppgift markerad som klar!
-    task_updated_not_done: Uppgift markerad som ej klar
-    no_tasks_assigned: Det finns inga uppgifter tilldelade dig
-    task_placeholder: Ange en uppgift och {'@'}nämn någon att tilldela den
     status_todo: Att göra
     status_done: Klar
-    due_any: Alla förfallodatum
-    due_overdue: Försenade
-    due_next_7_days: Nästa 7 dagar
-    due_later: Senare
-    due_none: Inget förfallodatum
     assigned_anyone: Vem som helst
     assigned_me: Tilldelade mig
     search_members: Sök medlemmar
-    search_tasks: Sök uppgifter
-    no_open_tasks: Du har inga öppna uppgifter.
-    no_matching_tasks: Inga uppgifter matchar dina filter.
+    tasks: Checklistor
+    your_tasks: Dina checklistor
+    permission_denied: Du har inte behörighet att uppdatera den här checklistepunkten
+    task_placeholder: Lägg till en checklistepunkt och {'@'}nämn någon vid behov
+    status_dismissed: Avfärdad
+    search_tasks: Sök checklistor
+    no_open_tasks: Du har inga öppna checklistepunkter
+    no_matching_tasks: Inga checklistepunkter matchar dina filter
+    no_tasks_assigned: Det finns inga checklistepunkter tilldelade dig
   templates:
     template_gallery: Mallgalleri
     title_template: "%{title} mall"
@@ -378,6 +363,7 @@ sv:
       export_json: Exportera json
       import_json: Importera json
       save_as_template: Spara som mall
+      dismiss: Avfärda
     formatting_help:
       label: Utformning
       title: Lär dig hur du använder Märkspråk för att formatera din text
@@ -1258,7 +1244,6 @@ sv:
     bullet_list: Lista
     number_list: Numrerad lista
     check_list: Checklista
-    task_list: Uppgiftslista
     reset: Återställa
     text_color: Text färg
     background_color: Bakgrundsfärg
@@ -1280,6 +1265,7 @@ sv:
     upload_failed: Uppladdningen misslyckades
     confirm_discard: Är du säker på att du vill ignorera dina ändringar?
     discard_draft: Släng utkast
+    task_list: Checklista
   cover_photo_form:
     heading: Nytt omslagsfoto
     upload_link: Ladda upp nytt omslagsfoto
@@ -3443,13 +3429,13 @@ sv:
     people: Personer
     recently_online: Nyligen online
     recently_online_count: "{count} nyligen online"
-    your_tasks: Dina uppgifter
     tasks_todo_count: "{count} att göra"
     bookmarks_saved_count: "{count} sparade"
     search_people: Sök personer
     direct_thread: Direkt tråd
     view_profile: Visa profil
     no_people_found: Inga personer hittades
+    your_tasks: Dina checklistor
   group_settings_panel:
     subtitle: Gruppalternativ
     group_administration: Gruppadministration
@@ -3473,9 +3459,9 @@ sv:
     privacy_description: Styr vem som kan se gruppen och hur man går med
     permissions_description: Välj vad medlemmar och admins kan göra i gruppen
     features: Funktioner
-    features_description: Slå på eller av valfria gruppfunktioner som Kalender och Uppgifter
     calendar_feature_description: Visa gruppens kalender och externa kalenderflöden
-    tasks_feature_description: Visa gruppens uppgiftsflik för att följa upp åtgärder
+    features_description: Slå på eller av valfria gruppfunktioner som Kalender och Checklistor
+    tasks_feature_description: Visa gruppens flik för checklistor för att följa upp checklistepunkter
   pagination:
     page_of: Sida {page} av {total}
     previous_page: Föregående sida

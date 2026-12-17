@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: a8481a548f65dcb9
   how-loomio-works: d8b14c869d61c41c
-  groups: c6ba549930f95b29
+  groups: '00749c9109a9fdc4'
   discussions: 745c35bc3bb9c9b4
   polls-and-proposals: 0f2d7b121d5fcfbe
   try-it-out: 5c93b3182dee1414
@@ -18,11 +18,11 @@ generated:
 title: Začínáme
 title_source: 831d0f72d242b7d1
 title_generated: 46fc2ce06261a5a7
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,7 @@ Loomio má tři hlavní části: skupiny, diskuse a ankety.
 
 ### Skupiny
 
-Skupina je prostor pro spolupráci organizace, týmu nebo komunity. Její úvodní stránka vysvětluje účel skupiny a odkazuje na její vlákna, ankety, členy, soubory, úkoly, záložky a nastavení.
+Skupina je prostor pro spolupráci organizace, týmu nebo komunity. Její úvodní stránka vysvětluje účel skupiny a odkazuje na její vlákna, ankety, členy, soubory, kontrolní seznamy, záložky a nastavení.
 
 ![](orientation_group.png)
 

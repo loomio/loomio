@@ -1,6 +1,6 @@
 ---
 title: Групы
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,11 +8,11 @@ translated:
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: 672accb835f75c35
   administration-facilitation-and-moderation-code-of-conduct: b61eccf7b3e0f8d2
-  group-features: 31cc8fc1738d938f
+  group-features: e2a377271408640b
 title_source: 39bbb719fa2b9d22
 title_generated: '0393103017c0e11c'
 ---
@@ -38,7 +38,7 @@ title_generated: '0393103017c0e11c'
 Адміністратары групы могуць уключаць або выключаць дадатковыя ўкладкі групы ў раздзеле **Налады → Функцыі**:
 
 - **Каляндар** (выключана па змаўчанні): уключае [каляндар групы](/en/user_manual/groups/calendar), падпіскі на стужкі календара і знешнія стужкі календара, а таксама дадае каляндар групы ў стужкі ўдзельнікаў.
-- **Задачы** (уключана па змаўчанні): паказвае або хавае ўкладку групы [Задачы](/en/user_manual/discussions/tasks). Калі ні ў адной з груп удзельнікаў не ўключаны Задачы або Каляндар, гэтая ўкладка таксама хаваецца ў іх стужцы.
+- **Чэклісты** (уключана па змаўчанні): паказвае або хавае ўкладку групы [Чэклісты](/en/user_manual/discussions/tasks). Калі ні ў адной з груп удзельнікаў не ўключаны Чэклісты або Каляндар, гэтая ўкладка таксама хаваецца ў іх стужцы.
 
 ![Налады функцый групы](settings/group_features.png)
 

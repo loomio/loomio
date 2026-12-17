@@ -27,35 +27,20 @@ hr:
     newsletter_intro: Želite li čuti o novim značajkama, intervjuima s kupcima, studijama slučaja i najavama Loomio tima?
     intro: Ovaj je dio jednostavan — ispunite obrazac i započnite besplatno probno razdoblje
   tasks:
-    tasks: Zadaci
-    your_tasks: Vaši zadaci
-    permission_denied: Nemate dopuštenje za ažuriranje ovog zadatka
-    due_date: Datum dospijeća
-    send_reminder: Pošalji podsjetnik (ako nije učinjeno)
-    no_reminder: Nema podsjetnika
-    on_due_date: Na datum dospijeća
-    1_day_before: 1 dan prije
-    2_day_before: 2 dana prije
-    3_day_before: 3 dana prije
-    7_day_before: 7 dana prije
-    add_due_date: Dodajte rok
-    task_updated_done: Zadatak je označen kao obavljen!
-    task_updated_not_done: Zadatak označen kao neizvršen
-    no_tasks_assigned: Nema zadataka koji su vam dodijeljeni
-    task_placeholder: Unesite zadatak i {'@'}spomenite nekoga da ga dodijeli
     status_todo: Za obaviti
     status_done: Obavljeno
-    due_any: Bilo koji rok
-    due_overdue: Rok je prošao
-    due_next_7_days: Sljedećih 7 dana
-    due_later: Kasnije
-    due_none: Bez roka
     assigned_anyone: Bilo tko
     assigned_me: Dodijeljeno meni
     search_members: Pretražite članove
-    search_tasks: Pretražite zadatke
-    no_open_tasks: Nemate otvorenih zadataka.
-    no_matching_tasks: Nema zadataka koji odgovaraju vašim filtrima.
+    tasks: Kontrolne liste
+    your_tasks: Vaše kontrolne liste
+    permission_denied: Nemate dopuštenje za ažuriranje ove stavke kontrolne liste
+    task_placeholder: Dodajte stavku kontrolne liste i po potrebi nekoga {'@'}spomenite
+    status_dismissed: Odbačeno
+    search_tasks: Pretražite kontrolne liste
+    no_open_tasks: Nemate otvorenih stavki kontrolne liste
+    no_matching_tasks: Nijedna stavka kontrolne liste ne odgovara vašim filtrima
+    no_tasks_assigned: Nijedna stavka kontrolne liste nije vam dodijeljena
   templates:
     template_gallery: Galerija predložaka
     title_template: Predložak %{title}
@@ -378,6 +363,7 @@ hr:
       export_json: Izvoz JSON-a
       import_json: Uvoz JSON-a
       save_as_template: Spremite kao predložak
+      dismiss: Odbacite
     formatting_help:
       label: Oblikovanje
       title: Naučite kako koristiti Markdown za oblikovanje teksta
@@ -1260,7 +1246,6 @@ hr:
     bullet_list: Popis
     number_list: Numerirani popis
     check_list: Spisak
-    task_list: Lista zadataka
     reset: Resetiraj
     text_color: Boja teksta
     background_color: Boja pozadine
@@ -1282,6 +1267,7 @@ hr:
     upload_failed: Prijenos nije uspio
     confirm_discard: Jeste li sigurni da želite odbaciti svoje promjene?
     discard_draft: Odbaci nacrt
+    task_list: Kontrolna lista
   cover_photo_form:
     heading: Nova naslovna fotografija
     upload_link: Prenesi novu naslovnu fotografiju
@@ -3436,13 +3422,13 @@ hr:
     people: Osobe
     recently_online: Nedavno na mreži
     recently_online_count: "{count} nedavno na mreži"
-    your_tasks: Vaši zadaci
     tasks_todo_count: "{count} za obaviti"
     bookmarks_saved_count: "{count} spremljenih"
     search_people: Pretražite osobe
     direct_thread: Izravna nit
     view_profile: Pogledajte profil
     no_people_found: Nema pronađenih osoba
+    your_tasks: Vaše kontrolne liste
   group_settings_panel:
     subtitle: Opcije grupe
     group_administration: Upravljanje grupom
@@ -3465,10 +3451,10 @@ hr:
     profile_description: Ažurirajte naziv grupe, korisničko ime, opis, logotip i naslovnu sliku
     privacy_description: Odredite tko može vidjeti grupu i kako se ljudi pridružuju
     features: Značajke
-    features_description: Uključite ili isključite dodatne značajke grupe poput Kalendara i Zadataka
     calendar_feature_description: Prikažite kalendar grupe i vanjske kalendarske izvore
-    tasks_feature_description: Prikažite karticu zadataka grupe za praćenje zaduženja
     permissions_description: Odabir onoga što članovi i admini mogu raditi u ovoj grupi
+    features_description: Uključite ili isključite neobavezne značajke grupe kao što su Kalendar i Kontrolne liste
+    tasks_feature_description: Prikažite karticu kontrolnih lista grupe za praćenje stavki
   pagination:
     page_of: Stranica {page} od {total}
     previous_page: Prethodna stranica

@@ -1,14 +1,14 @@
 ---
 title: Panoramica rapida
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: bf8768ad16cd7f16
   group-page: 847d547e94769517
-  tabs: 3c66b0b1e1963023
+  tabs: db83c14dd1917639
   sidebar: 4c0fe33a1cdbb70e
   user-settings: ea02e38e2f5af070
   notifications: 3bfc8116f9828818
@@ -53,7 +53,7 @@ Le schede di navigazione sotto la descrizione del gruppo mostrano:
 - **Sondaggi**: I sondaggi aperti e chiusi nel gruppo, compresi quelli in attesa del tuo voto.
 - **Membri**: Le persone che fanno parte del gruppo, con un collegamento rapido per invitare nuovi membri.
 - **File**: I file allegati a discussioni, commenti, proposte e sondaggi in tutto il gruppo, così puoi trovare un documento senza ricordare dove è stato condiviso.
-- **Compiti**: I compiti aperti e completati nel gruppo, con filtri per stato, scadenza, assegnatario e tag.
+- **Checklist**: Gli elementi delle checklist aperti, completati e scartati nelle conversazioni sbloccate in tutto il gruppo, con filtri per stato, assegnatario e tag.
 - **Segnalibri**: Le discussioni, i commenti, i sondaggi, i voti e le conclusioni che hai aggiunto ai segnalibri nel gruppo.
 - **Configurazione**: L'amministrazione del gruppo, le opzioni di adesione, le impostazioni delle notifiche, le integrazioni e l'esportazione dei dati.
 

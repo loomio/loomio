@@ -108,13 +108,13 @@ Use **Numbered list** for ordered steps or items.
 
 <!-- translation-section: task-list -->
 
-## Task list
+## Checklist
 
-Use **Task list** to add checkboxes. Type an @mention while writing a task to assign it to a group member, then select **Add due date** to set a due date and reminder.
+Use **Checklist** to add checkboxes. Type an @mention inside a checklist item to assign it to a group member.
 
 ![](format_tasks.png)
 
-See [Assign and track tasks](/en/user_manual/discussions/tasks/) for details.
+See [Checklists](/en/user_manual/discussions/tasks) for details.
 
 <!-- translation-section: colors -->
 
@@ -186,9 +186,9 @@ Insert a table and use the table controls to add or remove rows and columns.
 
 Select **Edit Markdown** to write in Markdown.
 
-Converting to Markdown keeps headings, bold and italic text, lists, basic tables, checked tasks, images, links, and @mentions. Videos, audio, and embedded content become links.
+Converting to Markdown keeps headings, bold and italic text, lists, basic tables, checklists (`- [ ]`, `- [x]`, and `- [-]`), images, links, and @mentions. Videos, audio, and embedded content become links.
 
-Text colors, highlights, underlining, alignment, and custom table layouts may be lost. Task due dates and reminders are removed; switching back to rich text creates new tasks with the same text and checked state.
+Text colors, highlights, underlining, alignment, and custom table layouts may be lost.
 
 <!-- translation-section: rich-text -->
 

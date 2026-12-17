@@ -25,35 +25,20 @@ en:
     please_enter_a_valid_email_address: Please enter a valid email address
     please_accept_the_terms: Please accept the terms
   tasks:
-    tasks: Tasks
-    your_tasks: Your tasks
-    permission_denied: You don't have permission to update this task
-    due_date: Due date
-    send_reminder: Send reminder (if not done)
-    no_reminder: No reminder
-    on_due_date: On due date
-    1_day_before: 1 day before
-    2_day_before: 2 days before
-    3_day_before: 3 days before
-    7_day_before: 7 days before
-    task_placeholder: Enter a task and {'@'}mention someone to assign it
-    add_due_date: Add due date
-    task_updated_done: Task marked as done!
-    task_updated_not_done: Task marked as incomplete
+    tasks: Checklists
+    your_tasks: Your checklists
+    permission_denied: You don't have permission to update this checklist item
+    task_placeholder: Add a checklist item and {'@'}mention someone if needed
     status_todo: To do
     status_done: Done
-    due_any: Any due date
-    due_overdue: Overdue
-    due_next_7_days: Next 7 days
-    due_later: Later
-    due_none: No due date
+    status_dismissed: Dismissed
     assigned_anyone: Anyone
     assigned_me: Assigned to me
     search_members: Search members
-    search_tasks: Search tasks
-    no_open_tasks: You don't have any open tasks.
-    no_matching_tasks: No tasks match your filters.
-    no_tasks_assigned: There are no tasks assigned to you
+    search_tasks: Search checklists
+    no_open_tasks: You don't have any open checklist items
+    no_matching_tasks: No checklist items match your filters
+    no_tasks_assigned: There are no checklist items assigned to you
   tips:
     get_started_here: Experience Loomio in 4 easy steps
     youve_completed_all_the_steps: "\U0001F389 You've completed all the steps!"
@@ -434,6 +419,7 @@ en:
       start: Start
       delete: Delete
       discard: Discard
+      dismiss: Dismiss
       restore: Restore
       unsubscribe: Unsubscribe
       subscribe: Subscribe
@@ -1398,7 +1384,7 @@ en:
     bullet_list: List
     number_list: Numbered list
     check_list: Checklist
-    task_list: Task list
+    task_list: Checklist
     reset: Reset
     text_color: Text color
     background_color: Background color
@@ -1582,7 +1568,7 @@ en:
     people: People
     recently_online: Recently online
     recently_online_count: "{count} recently online"
-    your_tasks: Your tasks
+    your_tasks: Your checklists
     tasks_todo_count: "{count} to do"
     bookmarks_saved_count: "{count} saved"
     search_people: Search people
@@ -1626,9 +1612,9 @@ en:
     privacy_description: Control who can see the group and how people join
     permissions_description: Choose what members and admins can do in this group
     features: Features
-    features_description: Turn optional group features like Calendar and Tasks on or off
+    features_description: Turn optional group features like Calendar and Checklists on or off
     calendar_feature_description: Show the group calendar and external calendar feeds
-    tasks_feature_description: Show the group tasks tab for tracking action items
+    tasks_feature_description: Show the group checklists tab for tracking checklist items
     your_membership: Your membership
     integrations_and_data: Integrations & data
     leave_or_delete: Leave or delete

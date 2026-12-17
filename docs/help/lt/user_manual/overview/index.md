@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 9575d0bcc25503e0
   how-loomio-works: ddec784062023585
-  groups: ab940f053f998010
+  groups: af441f20f669f5e1
   discussions: 0504030daaf55b7e
   polls-and-proposals: f1c76b6b6ed9bda0
   try-it-out: 1c65d8ab23aa511f
@@ -18,11 +18,11 @@ generated:
 title: Darbo pradžia
 title_source: 831d0f72d242b7d1
 title_generated: 63aba950e42d43cc
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,7 @@ Jis padeda žmonėms aptarti temas, nagrinėti pasiūlymus ir kartu priimti spre
 
 ### Grupės
 
-Grupė yra vieta, kurioje organizacija, komanda ar bendruomenė gali dirbti kartu. Jos pagrindiniame puslapyje paaiškinamas grupės tikslas ir pateikiamos nuorodos į jos gijas, apklausas, narius, failus, užduotis, žymes ir nustatymus.
+Grupė yra vieta, kurioje organizacija, komanda ar bendruomenė gali dirbti kartu. Jos pagrindiniame puslapyje paaiškinamas grupės tikslas ir pateikiamos nuorodos į jos gijas, apklausas, narius, failus, kontrolinius sąrašus, žymes ir nustatymus.
 
 ![](orientation_group.png)
 

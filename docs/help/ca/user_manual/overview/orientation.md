@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: d71bbbd8a059f5db
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: a99f55f9942dfb27
   group-page: 4f69e21ef35f3ee9
-  tabs: 33dc0b86a6e66c0a
+  tabs: ac118fa9942670ba
   all-groups: 40e8781d8b18d749
   sidebar: e7efb0f2c35bd162
   user-settings: 91b459561fc16391
@@ -22,11 +22,11 @@ generated:
 title: Visita ràpida
 title_source: c41a33370cd580dd
 title_generated: ccd923474c825c0a
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -53,7 +53,7 @@ Les targetes de navegació sota la descripció del grup mostren:
 - **Enquestes**: Les enquestes obertes i tancades del grup, incloses les que esperen el teu vot.
 - **Membres**: Les persones que pertanyen al grup, amb una drecera per convidar membres nous.
 - **FItxers**: Els fitxers adjunts a discussions, comentaris, propostes i enquestes de tot el grup, perquè puguis trobar un document sense haver de recordar on es va compartir.
-- **Tasques**: Les tasques obertes i completades del grup, amb filtres per estat, data de venciment, persona assignada i etiquetes.
+- **Llistes de comprovació**: Els elements de llistes de comprovació oberts, completats i descartats en fils desbloquejats de tot el grup, amb filtres per estat, persona assignada i etiquetes.
 - **Adreces d'interès**: Les discussions, els comentaris, les enquestes, els vots i les conclusions que has desat com a adreces d'interès al grup.
 - **Configuració**: L'administració del grup, les opcions de pertinença, la configuració de notificacions, les integracions i l'exportació de dades.
 

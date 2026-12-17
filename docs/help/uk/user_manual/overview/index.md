@@ -1,14 +1,14 @@
 ---
 title: Початок роботи
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: b0c0afe9353dcc90
   how-loomio-works: 892f451d861cba11
-  groups: 818be40dd366663d
+  groups: fe0a8bbff92af099
   discussions: 5a454cc8726c18c6
   polls-and-proposals: 7644eaa90caa664d
   try-it-out: 85f12fb9118a0567
@@ -47,7 +47,7 @@ Loomio має три основні складові: групи, обговор
 
 ### Групи
 
-Група — це місце для спільної роботи організації, команди або спільноти. Її головна сторінка пояснює мету групи та містить посилання на її теми, опитування, учасників, файли, завдання, закладки та налаштування.
+Група — це місце для спільної роботи організації, команди або спільноти. Її головна сторінка пояснює мету групи та містить посилання на її теми, опитування, учасників, файли, чеклісти, закладки та налаштування.
 
 ![](orientation_group.png)
 

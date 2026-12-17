@@ -29,20 +29,3 @@ for (const [width, colorScheme] of [[1000, 'light'], [390, 'dark']]) {
     await page.screenshot({path: testInfo.outputPath('time-poll-form.png')});
   });
 }
-
-test('a task calendar loads when assigning a due date', async ({ page }) => {
-  await page.goto('/dev/setup_discussion');
-  const form = commentForm(page);
-  const input = editor(form);
-  await input.pressSequentially('Prepare the agenda @jennifer');
-  await page.locator('.suggestion-list [data-mention-handle="jennifergrey"]').click();
-  await form.locator('.html-editor__expand').click();
-  await input.selectText();
-  await form.locator('.text-editor__task-list').click();
-
-  const dueDate = form.locator('.task-item__due-date');
-  await dueDate.click();
-  await expect(page.locator('.task-item__date-picker')).toBeVisible();
-  await page.locator('.task-item__save-date').click();
-  await expect(dueDate).toContainText(/\d{4}-\d{2}-\d{2}/);
-});

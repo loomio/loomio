@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: d71bbbd8a059f5db
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: 59a4acb1118cbaba
   group-page: eb64ccabd2f99416
-  tabs: b96d8e565774b490
+  tabs: f63b3f8798fb1b38
   all-groups: c7b2168cbb7513fa
   sidebar: ecd7c760f94d5890
   user-settings: '097d9dea273aaac4'
@@ -22,11 +22,11 @@ generated:
 title: Kiirtutvustus
 title_source: c41a33370cd580dd
 title_generated: 49a1a81bfdb932b7
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -53,7 +53,7 @@ Grupi kirjelduse all olevad navigeerimiskaardid näitavad:
 - **Hääletused**: grupi avatud ja suletud hääletused, sealhulgas need, mis ootavad sinu häält.
 - **Liikmed**: inimesed, kes gruppi kuuluvad, koos otseteega uute liikmete kutsumiseks.
 - **Failid**: failid, mis on lisatud aruteludele, kommentaaridele, ettepanekutele ja hääletustele kogu grupis, nii et leiad dokumendi üles ka siis, kui ei mäleta, kus seda jagati.
-- **Ülesanded**: grupi avatud ja täidetud ülesanded koos filtritega oleku, tähtaja, vastutaja ja siltide järgi.
+- **Kontrollnimekirjad**: avatud, täidetud ja kõrvale jäetud kontrollnimekirja üksused kogu grupi lukustamata lõimedes koos filtritega oleku, vastutaja ja siltide järgi.
 - **Järjehoidjad**: arutelud, kommentaarid, hääletused, hääled ja järeldused, mille oled grupis järjehoidjatesse lisanud.
 - **Seaded**: grupi haldamine, liikmelisuse valikud, teavituste seaded, integratsioonid ja andmete eksport.
 

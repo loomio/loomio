@@ -26,35 +26,20 @@ ja:
     newsletter_intro: Loomio チームからの新機能、顧客インタビュー、ケーススタディ、お知らせなどを聞きたいですか?
     intro: 簡単なフォームに入力して、無料トライアルを始めましょう
   tasks:
-    tasks: タスク
-    your_tasks: あなたのタスク
-    permission_denied: このタスクを更新する権限がありません
-    due_date: 期日
-    send_reminder: リマインダーを送信する（まだ完了していない場合）
-    no_reminder: リマインダーなし
-    on_due_date: 期日通り
-    1_day_before: 1日前
-    2_day_before: 2日前
-    3_day_before: 3日前
-    7_day_before: 7日前
-    add_due_date: 期限を追加
-    task_updated_done: タスクは完了としてマークされました!
-    task_updated_not_done: 未完了としてマークされたタスク
-    no_tasks_assigned: あなたに割り当てられたタスクはありません
-    task_placeholder: タスクを入力し、{'@'}メンションして割り当てる
     status_todo: 未完了
     status_done: 完了
-    due_any: 期日を問わず
-    due_overdue: 期日超過
-    due_next_7_days: 今後7日間
-    due_later: それ以降
-    due_none: 期日なし
     assigned_anyone: 担当者を問わず
     assigned_me: 自分が担当
     search_members: メンバーを検索
-    search_tasks: タスクを検索
-    no_open_tasks: 自分が担当する未完了のタスクはありません。
-    no_matching_tasks: 条件に合うタスクはありません。
+    tasks: チェックリスト
+    your_tasks: 自分のチェックリスト
+    permission_denied: このチェックリスト項目を更新する権限がありません
+    task_placeholder: チェックリスト項目を追加し、必要に応じて{'@'}メンションしてください
+    status_dismissed: 却下
+    search_tasks: チェックリストを検索
+    no_open_tasks: 未完了のチェックリスト項目はありません
+    no_matching_tasks: 条件に一致するチェックリスト項目はありません
+    no_tasks_assigned: 担当のチェックリスト項目はありません
   templates:
     template_gallery: テンプレートギャラリー
     title_template: "%{title} テンプレート"
@@ -376,6 +361,7 @@ ja:
       export_json: JSONをエクスポート
       import_json: JSONをインポート
       save_as_template: テンプレートとして保存
+      dismiss: 却下
     formatting_help:
       label: 書式設定
       title: Markdown を使用してテキストの書式を設定する方法を学びます
@@ -1257,7 +1243,6 @@ ja:
     bullet_list: リスト
     number_list: 番号付きリスト
     check_list: チェックリスト
-    task_list: タスクリスト
     reset: リセット
     text_color: テキストの色
     background_color: 背景色
@@ -1279,6 +1264,7 @@ ja:
     upload_failed: アップロードに失敗しました
     confirm_discard: 変更内容を破棄してもよろしいですか?
     discard_draft: 下書きを破棄
+    task_list: チェックリスト
   cover_photo_form:
     heading: 新しいカバー写真
     upload_link: 新しいカバー写真をアップロードする
@@ -3434,13 +3420,13 @@ ja:
     people: ユーザー
     recently_online: 最近オンライン
     recently_online_count: 最近オンライン{count}人
-    your_tasks: 自分のタスク
     tasks_todo_count: 未完了{count}件
     bookmarks_saved_count: 保存済み{count}件
     search_people: ユーザーを検索
     direct_thread: ダイレクトスレッド
     view_profile: プロフィールを見る
     no_people_found: ユーザーが見つかりません
+    your_tasks: 自分のチェックリスト
   group_settings_panel:
     subtitle: グループ設定
     group_administration: グループ管理
@@ -3464,9 +3450,9 @@ ja:
     privacy_description: グループの公開範囲と参加方法を設定します
     permissions_description: このグループでメンバーと管理者ができることを選択します
     features: 機能
-    features_description: カレンダーやタスクなどのオプション機能のオン・オフを切り替えます
     calendar_feature_description: グループカレンダーと外部カレンダーフィードを表示します
-    tasks_feature_description: アクションアイテムを管理するグループタスクタブを表示します
+    features_description: カレンダーやチェックリストなどのグループ機能のオン・オフを切り替えます
+    tasks_feature_description: チェックリスト項目を管理するグループのチェックリストタブを表示します
   pagination:
     page_of: "{total}ページ中{page}ページ"
     previous_page: 前のページ

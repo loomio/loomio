@@ -1,6 +1,6 @@
 ---
 title: Фарматаванне
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -24,7 +24,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: adecc29c7afc1477
   list: c1f4b2d5cb958baf
   numbered-list: 1bbb9152d4b94a7f
-  task-list: f2bccaba2a1a718a
+  task-list: 7036de5d77e81505
   colors: 757dd555588c19b8
   align: 11fcbdc2a4ee125c
   embed-videos-and-webpages: aca8f8ec0f752f4e
@@ -46,7 +46,7 @@ generated:
   code-block: 40ff844f77cc5af1
   divider: d589174128973c9a
   add-table: 2469265733618ca3
-  markdown: 1ed258483e46cdae
+  markdown: 2b2cad996ca409ff
   rich-text: b069a576bdfd49c2
   linking-to-threads-and-groups: a9ef47efa50546da
 title_source: 29d4198e41d8221a
@@ -165,13 +165,13 @@ needs_review:
 
 <!-- translation-section: task-list -->
 
-## Спіс задач
+## Кантрольны спіс
 
-Выкарыстоўвайце **Спіс задач**, каб дадаць палі для птушак. Падчас напісання задачы ўвядзіце @згадку, каб прызначыць задачу ўдзельнікам групы, затым выберыце **Дадаць тэрмін выканання**, каб задаць тэрмін выканання і напамін.
+Выкарыстоўвайце **Кантрольны спіс**, каб дадаць палі для птушак. Увядзіце @згадку ў пункце кантрольнага спіса, каб прызначыць яго ўдзельнікам групы.
 
 ![](format_tasks.png)
 
-Падрабязнасці глядзіце на старонцы [Прызначэнне і адсочванне задач](/en/user_manual/discussions/tasks/).
+Падрабязнасці глядзіце на старонцы [Кантрольныя спісы](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -243,9 +243,9 @@ needs_review:
 
 Выберыце **Рэдагаваць Markdown**, каб пісаць у Markdown.
 
-Пры пераўтварэнні ў Markdown захоўваюцца загалоўкі, тлусты і курсіўны тэкст, спісы, простыя табліцы, задачы з пазнакамі выканання, выявы, спасылкі і @згадкі. Відэа, аўдыя і ўбудаваны змест ператвараюцца ў спасылкі.
+Пры пераўтварэнні ў Markdown захоўваюцца загалоўкі, тлусты і курсіўны тэкст, спісы, простыя табліцы, кантрольныя спісы (`- [ ]`, `- [x]` і `- [-]`), выявы, спасылкі і @згадкі. Відэа, аўдыя і ўбудаваны змест ператвараюцца ў спасылкі.
 
-Колеры тэксту, вылучэнне колерам, падкрэсліванне, выраўноўванне і нестандартныя макеты табліц могуць згубіцца. Тэрміны выканання задач і напаміны выдаляюцца; пры зваротным пераходзе да фарматаванага тэксту ствараюцца новыя задачы з тым самым тэкстам і станам пазнакі выканання.
+Колеры тэксту, вылучэнне колерам, падкрэсліванне, выраўноўванне і нестандартныя макеты табліц могуць згубіцца.
 
 <!-- translation-section: rich-text -->
 

@@ -10,7 +10,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -18,7 +18,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -32,7 +32,7 @@ generated:
   bold-italicize-strikethrough: e97fe3ae24c82ac4
   list: ed84658f76c988b1
   numbered-list: d76bb5d12b872c57
-  task-list: e1fb2e2fcbfa0404
+  task-list: '072440352977e4eb'
   colors: d1300a4486e772e4
   align: 8b6d14fc54f631f1
   embed-videos-and-webpages: 96d9c62a08ad7b56
@@ -40,7 +40,7 @@ generated:
   code-block: 61c4ee8853a12017
   divider: cf28e14946f50c6e
   add-table: ab7aadcdcc526294
-  markdown: a69d4c5b096e7cd5
+  markdown: 22b890c8b49d59dd
   rich-text: 141d0efef8eb28bc
   linking-to-threads-and-groups: d46b2324e8a26e46
 title: Formátování
@@ -49,7 +49,7 @@ title_generated: f5fc58e991d5153b
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -163,13 +163,13 @@ Použij **Číslovaný seznam** pro kroky nebo položky, u kterých záleží na
 
 <!-- translation-section: task-list -->
 
-## Seznam úkolů
+## Zaškrtávací seznam
 
-Pomocí **Seznamu úkolů** přidej zaškrtávací políčka. Při psaní úkolu zadej @zmínku a přiřaď ho členovi skupiny. Potom vyber **Přidat termín** a nastav termín a připomenutí.
+Pomocí **Zaškrtávacího seznamu** přidej zaškrtávací políčka. V položce zaškrtávacího seznamu zadej @zmínku a přiřaď ji členovi skupiny.
 
 ![](format_tasks.png)
 
-Podrobnosti najdeš v části [Přiřazování a sledování úkolů](/en/user_manual/discussions/tasks/).
+Podrobnosti najdeš v části [Zaškrtávací seznamy](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -241,9 +241,9 @@ Vlož tabulku a pomocí jejích ovládacích prvků přidej nebo odeber řádky 
 
 Vyber **Upravit Markdown**, pokud chceš psát v Markdownu.
 
-Převod do Markdownu zachová nadpisy, tučný text a kurzívu, seznamy, základní tabulky, zaškrtnuté úkoly, obrázky, odkazy a @zmínky. Videa, zvukové nahrávky a vložený obsah se převedou na odkazy.
+Převod do Markdownu zachová nadpisy, tučný text a kurzívu, seznamy, základní tabulky, zaškrtávací seznamy (`- [ ]`, `- [x]` a `- [-]`), obrázky, odkazy a @zmínky. Videa, zvukové nahrávky a vložený obsah se převedou na odkazy.
 
-Barvy textu, zvýraznění, podtržení, zarovnání a vlastní rozvržení tabulek se mohou ztratit. Termíny úkolů a připomenutí se odstraní; přepnutím zpět na formátovaný text vzniknou nové úkoly se stejným textem a stavem zaškrtnutí.
+Barvy textu, zvýraznění, podtržení, zarovnání a vlastní rozvržení tabulek se mohou ztratit.
 
 <!-- translation-section: rich-text -->
 

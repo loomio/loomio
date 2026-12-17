@@ -1,14 +1,14 @@
 ---
 title: Visão geral rápida
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: 8fdd3a592eb466dd
   group-page: 3f9560f4f2f09912
-  tabs: 39fc0abef1cd2d72
+  tabs: c36b4211d1d04069
   sidebar: 4ca0454e676872ca
   user-settings: a3a5ae0708fc0708
   notifications: 526b0762dcb93750
@@ -53,7 +53,7 @@ Os cartões de navegação abaixo da descrição do grupo mostram:
 - **Enquetes**: Enquetes abertas e encerradas no grupo, incluindo as que aguardam seu voto.
 - **Membros**: As pessoas que pertencem ao grupo, com um atalho para convidar novos membros.
 - **Arquivos**: Arquivos anexados a discussões, comentários, propostas e enquetes em todo o grupo, para que você possa encontrar um documento sem precisar lembrar onde ele foi compartilhado.
-- **Tarefas**: Tarefas abertas e concluídas no grupo, com filtros por status, prazo, responsável e tags.
+- **Checklists**: Itens de checklist abertos, concluídos e dispensados em conversas desbloqueadas em todo o grupo, com filtros por status, responsável e tags.
 - **Favoritos**: Discussões, comentários, enquetes, votos e conclusões que você adicionou aos favoritos no grupo.
 - **Configurações**: Administração do grupo, opções de participação, configurações de notificação, integrações e exportação de dados.
 

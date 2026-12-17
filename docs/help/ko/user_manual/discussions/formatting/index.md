@@ -10,7 +10,7 @@ sections:
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
+  task-list: 7fa6e8cc6aa36698
   colors: ee012d29d5f51c38
   align: 133f773bd3f4126c
   embed-videos-and-webpages: ad3a5e0752c3522b
@@ -18,7 +18,7 @@ sections:
   code-block: b7d155fbf02fecdc
   divider: fccd21475ed4930a
   add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -32,7 +32,7 @@ generated:
   bold-italicize-strikethrough: 5f75af602fd007ac
   list: a350a7432c3cf46c
   numbered-list: 4cc062e218507ad2
-  task-list: e89d066fdd3cda8c
+  task-list: e48954d917686465
   colors: c74b29f58c7ebbe9
   align: 0d8cd8fb65f649d5
   embed-videos-and-webpages: 78a29637f12cd6df
@@ -40,7 +40,7 @@ generated:
   code-block: bd24f47ccef2fa59
   divider: f7ebdceeb7e8d82f
   add-table: 7abc90e4824e1526
-  markdown: 0fa6299a690fa054
+  markdown: 659df858b2f27581
   rich-text: 59be062f9ad6e48b
   linking-to-threads-and-groups: 8bb5fd79e5280d27
 title: 서식
@@ -49,7 +49,7 @@ title_generated: f0394b2e401a7ef4
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -163,13 +163,13 @@ source_file: docs/help/en/user_manual/discussions/formatting/index.md
 
 <!-- translation-section: task-list -->
 
-## 할 일 목록
+## 체크리스트
 
-**할 일 목록**을 사용해 확인란을 추가하세요. 할 일을 작성하면서 @멘션을 입력해 그룹 멤버에게 배정한 다음, **마감일 추가**를 선택해 마감일과 알림을 설정하세요.
+**체크리스트**를 사용해 확인란을 추가하세요. 체크리스트 항목 안에 @멘션을 입력해 그룹 멤버에게 배정하세요.
 
 ![](format_tasks.png)
 
-자세한 내용은 [할 일 배정 및 추적](/en/user_manual/discussions/tasks/)을 참고하세요.
+자세한 내용은 [체크리스트](/en/user_manual/discussions/tasks)를 참고하세요.
 
 <!-- translation-section: colors -->
 
@@ -241,9 +241,9 @@ source_file: docs/help/en/user_manual/discussions/formatting/index.md
 
 마크다운으로 작성하려면 **마크다운 편집**을 선택하세요.
 
-마크다운으로 변환하면 제목, 굵은 글씨와 기울임꼴, 목록, 기본 표, 완료 표시된 할 일, 이미지, 링크, @멘션이 유지됩니다. 동영상, 오디오, 삽입된 콘텐츠는 링크로 바뀝니다.
+마크다운으로 변환하면 제목, 굵은 글씨와 기울임꼴, 목록, 기본 표, 체크리스트(`- [ ]`, `- [x]`, `- [-]`), 이미지, 링크, @멘션이 유지됩니다. 동영상, 오디오, 삽입된 콘텐츠는 링크로 바뀝니다.
 
-텍스트 색상, 강조 색상, 밑줄, 정렬, 사용자 지정 표 배치는 유지되지 않을 수 있습니다. 할 일의 마감일과 알림은 삭제됩니다. 서식 있는 텍스트로 다시 전환하면 텍스트와 완료 표시 상태가 동일한 새 할 일이 생성됩니다.
+텍스트 색상, 강조 색상, 밑줄, 정렬, 사용자 지정 표 배치는 유지되지 않을 수 있습니다.
 
 <!-- translation-section: rich-text -->
 

@@ -1,14 +1,14 @@
 ---
 title: סיור קצר
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
   notifications: 76ef1d42418da2ee
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: 0630cb9eb8337956
   group-page: ffa4f214978f72c9
-  tabs: a62b8b32b3d9eecc
+  tabs: abe5a0cc6d2e1b34
   sidebar: '058a35547e7d39b0'
   user-settings: fca0f24d1add33b4
   notifications: 63fb02fe3f851240
@@ -53,7 +53,7 @@ title_generated: 5352bebcbe636bfe
 - **סקרים**: סקרים פתוחים וסגורים בקבוצה, כולל סקרים הממתינים להצבעה.
 - **חברים**: האנשים השייכים לקבוצה, עם קיצור דרך להזמנת חברים חדשים.
 - **קבצים**: קבצים שצורפו לדיונים, לתגובות, להצעות ולסקרים ברחבי הקבוצה, כך שניתן למצוא מסמך בלי לזכור היכן שותף.
-- **משימות**: משימות פתוחות ומשימות שהושלמו בקבוצה, עם מסננים לפי מצב, תאריך יעד, אחראים ותגיות.
+- **רשימות משימות**: פריטי רשימת משימות פתוחים, שהושלמו ושנדחו בשרשורים לא נעולים ברחבי הקבוצה, עם מסננים לפי מצב, אחראים ותגיות.
 - **סימניות**: דיונים, תגובות, סקרים, הצבעות ומסקנות שנשמרו בסימניות בקבוצה.
 - **הגדרות**: ניהול הקבוצה, אפשרויות חברות, הגדרות התראות, שילובים וייצוא נתונים.
 

@@ -25,35 +25,20 @@ lt:
     please_enter_a_valid_email_address: Įvesk galiojantį el. pašto adresą
     please_accept_the_terms: Sutik su sąlygomis
   tasks:
-    tasks: Užduotys
-    your_tasks: Tavo užduotys
-    permission_denied: Neturi teisės atnaujinti šios užduoties
-    due_date: Terminas
-    send_reminder: Siųsti priminimą (jei neatlikta)
-    no_reminder: Be priminimo
-    on_due_date: Termino dieną
-    1_day_before: Prieš 1 dieną
-    2_day_before: Prieš 2 dienas
-    3_day_before: Prieš 3 dienas
-    7_day_before: Prieš 7 dienas
-    task_placeholder: Įvesk užduotį ir paminėk ką nors su {'@'}, kad ją priskirtum
-    add_due_date: Pridėti terminą
-    task_updated_done: Užduotis pažymėta kaip atlikta!
-    task_updated_not_done: Užduotis pažymėta kaip neatlikta
     status_todo: Atlikti
     status_done: Atlikta
-    due_any: Bet koks terminas
-    due_overdue: Vėluoja
-    due_next_7_days: Kitos 7 dienos
-    due_later: Vėliau
-    due_none: Be termino
     assigned_anyone: Bet kas
     assigned_me: Priskirta man
     search_members: Ieškoti narių
-    search_tasks: Ieškoti užduočių
-    no_open_tasks: Neturi jokių atvirų užduočių.
-    no_matching_tasks: Nėra užduočių, atitinkančių tavo filtrus.
-    no_tasks_assigned: Tau nepriskirta jokių užduočių
+    tasks: Kontroliniai sąrašai
+    your_tasks: Tavo kontroliniai sąrašai
+    permission_denied: Neturi teisės atnaujinti šio kontrolinio sąrašo punkto
+    task_placeholder: Pridėk kontrolinio sąrašo punktą ir, jei reikia, {'@'}paminėk ką nors
+    status_dismissed: Atmesta
+    search_tasks: Ieškoti kontrolinių sąrašų
+    no_open_tasks: Neturi atvirų kontrolinio sąrašo punktų
+    no_matching_tasks: Nėra filtrus atitinkančių kontrolinio sąrašo punktų
+    no_tasks_assigned: Tau nepriskirta jokių kontrolinio sąrašo punktų
   tips:
     get_started_here: Išbandyk Loomio per 4 paprastus žingsnius
     youve_completed_all_the_steps: "\U0001F389 Atlikai visus žingsnius!"
@@ -424,6 +409,7 @@ lt:
       zoom: Priartinti
       align: Lygiuoti
       customize: Tinkinti
+      dismiss: Atmesti
     formatting_help:
       label: Formatavimas
       title: Sužinok, kaip formatuoti tekstą naudojant „Markdown“
@@ -1369,7 +1355,6 @@ lt:
     bullet_list: Sąrašas
     number_list: Numeruotas sąrašas
     check_list: Patikros sąrašas
-    task_list: Užduočių sąrašas
     reset: Atstatyti
     text_color: Teksto spalva
     background_color: Fono spalva
@@ -1389,6 +1374,7 @@ lt:
     edit_markdown: Redaguoti Markdown
     markdown_confirm: Konvertuojant wysiwyg turinį į markdown, dalis formatavimo gali būti prarasta.
     upload_failed: Įkelti nepavyko
+    task_list: Kontrolinis sąrašas
   bookmarks:
     bookmarks: Žymės
     saved: Žymė išsaugota
@@ -1553,13 +1539,13 @@ lt:
     people: Žmonės
     recently_online: Neseniai prisijungę
     recently_online_count: "{count} neseniai prisijungę"
-    your_tasks: Tavo užduotys
     tasks_todo_count: "{count} atlikti"
     bookmarks_saved_count: "{count} išsaugota"
     search_people: Ieškoti žmonių
     direct_thread: Tiesioginė gija
     view_profile: Peržiūrėti profilį
     no_people_found: Žmonių nerasta
+    your_tasks: Tavo kontroliniai sąrašai
   group_cards:
     this_group_only: Tik ši grupė
     my_subgroups: Mano pogrupiai
@@ -1613,9 +1599,9 @@ lt:
     privacy_description: Valdyk, kas gali matyti grupę ir kaip žmonės prie jos prisijungia
     permissions_description: Pasirink, ką šioje grupėje gali daryti nariai ir administratoriai
     features: Funkcijos
-    features_description: Įjunk arba išjunk papildomas grupės funkcijas, pvz., Kalendorių ir Užduotis
     calendar_feature_description: Rodyk grupės kalendorių ir išorinius kalendoriaus srautus
-    tasks_feature_description: Rodyk grupės užduočių skirtuką veiksmams sekti
+    features_description: Įjunk arba išjunk papildomas grupės funkcijas, pvz., Kalendorių ir Kontrolinius sąrašus
+    tasks_feature_description: Rodyti grupės kontrolinių sąrašų kortelę punktams sekti
   user_settings_page:
     profile_and_preferences: Profilis ir nuostatos
     security_and_accounts: Saugumas ir paskyros

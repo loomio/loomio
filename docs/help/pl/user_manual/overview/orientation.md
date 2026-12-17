@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: d71bbbd8a059f5db
   sidebar: c6de16f7a7779148
   user-settings: d6f843d0d3edbbd6
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: 9403924cde2f3dc1
   group-page: 04d1c7a4404962bc
-  tabs: 575370e21c58cfd2
+  tabs: 3cada0e870c70703
   all-groups: 4d497cf4b9466eb8
   sidebar: dabc41c4adc068ee
   user-settings: aa638c77c06ef444
@@ -22,11 +22,11 @@ generated:
 title: Krótki przewodnik
 title_source: c41a33370cd580dd
 title_generated: 13b8c8373638039f
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 ---
 
 <!-- translation-section: introduction -->
@@ -53,7 +53,7 @@ Karty nawigacyjne pod opisem grupy pokazują:
 - **Ankiety**: Otwarte i zamknięte ankiety w grupie, w tym te, które czekają na twój głos.
 - **Członkowie**: Członkowie grupy oraz skrót do zapraszania nowych członków.
 - **Pliki**: Pliki dołączone do dyskusji, komentarzy, propozycji i ankiet w całej grupie, dzięki czemu możesz znaleźć dokument bez pamiętania, gdzie został udostępniony.
-- **Zadania**: Otwarte i ukończone zadania w grupie, z filtrami według statusu, terminu, przypisanej osoby i tagów.
+- **Listy kontrolne**: Otwarte, ukończone i odrzucone elementy list kontrolnych w odblokowanych wątkach w całej grupie, z filtrami według statusu, przypisanej osoby i tagów.
 - **Zakładki**: Dyskusje, komentarze, ankiety, głosy i konkluzje zapisane w twoich zakładkach w grupie.
 - **Ustawienia**: Zarządzanie grupą, opcje członkostwa, ustawienia powiadomień, integracje i eksport danych.
 

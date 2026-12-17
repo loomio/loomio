@@ -147,7 +147,7 @@ ja:
       body: 要求されたアイテムは見つかりませんでした。ディスカッションまたはアンケートが削除されている場合に発生する可能性があります。
     new_account_trial_group_limit: 新規アカウントはグループ登録が1つに制限されています。それ以上のグループ登録が必要な場合は、サポートまでお問い合わせください。
     direct_thread_anonymous_poll: 匿名アンケートを含むスレッドは、ダイレクトスレッドに変換できません
-    invitation_rate_limit_reached_contact_support: "招待の上限に達しました。サポートにお問い合わせください。"
+    invitation_rate_limit_reached_contact_support: 招待の上限に達しました。サポートにお問い合わせください。
     subscription_thread_limit_reached: この組織はスレッド数の上限に達しました。Loomioを引き続きご利用いただくには、アップグレードしてください。
     attachments_admin_only: このスレッドに添付ファイルを追加できるのは、スレッド管理者とグループ管理者のみです
   group:
@@ -412,14 +412,6 @@ ja:
     reset_email_timeframe: メールが届くまでに最大 5 分ほどかかる場合があります。表示されない場合は、必ず迷惑メールフォルダーを確認してください。
     length_restriction: パスワードは 8 文字以上である必要があります。
     forbidden_passwords: アカウントを安全に保つために、「password」などの一般的なパスワードは禁止されています。
-  task_mailer:
-    task_due_reminder:
-      subject: 'タスクリマインダー: %{name}'
-      greeting: 'こんにちは %{name}。次のタスクの期限は %{due} です:'
-      view_task: "%{site_name} で表示"
-      update_or_comment: このタスクをすでに完了している場合は、チェックを入れてください。完了していない場合は、進捗状況を共有してください。
-      due_today: 今日
-      due_in_count_days: "%{count} 日後"
   group_mailer:
     resend: 'リマインダー: %{member} はあなたが %{group_name} に参加するのを待っています'
     destroy_warning:
@@ -434,13 +426,13 @@ ja:
       trial_expired_warning: あなたのLoomioグループ「%{group}」のトライアル期間は%{expired_days}日前に終了しました。
       trial_catch_up_warning: 以前、グループ「%{group}」の Loomio トライアルが開始されました。古いトライアルのデータを整理しており、このグループを削除対象に指定しました。
       subscription_canceled: グループ「%{group}」のサブスクリプションは解約されました。このグループは削除対象となり、現在は利用できません。
-      restore_or_export_before_deletion: "アクセスの復元やグループデータのコピーのエクスポートをご希望の場合は、すぐにこのメールに返信してください。グループは今から%{days}日後に完全に削除されます。"
-      unavailable_subject: "Loomio グループが利用できません"
+      restore_or_export_before_deletion: アクセスの復元やグループデータのコピーのエクスポートをご希望の場合は、すぐにこのメールに返信してください。グループは今から%{days}日後に完全に削除されます。
+      unavailable_subject: Loomio グループが利用できません
       requested_unavailable: "%{requestor} さんが Loomio グループ「%{group}」を利用できない状態にしました。"
       trial_expired_unavailable: "「%{group}」の Loomio トライアルは %{expired_days} 日前に終了しました。このグループは利用できません。"
-      trial_catch_up_unavailable: "以前、「%{group}」の Loomio トライアルが開始されました。古いトライアルグループの整理に伴い、このグループは現在利用できません。"
+      trial_catch_up_unavailable: 以前、「%{group}」の Loomio トライアルが開始されました。古いトライアルグループの整理に伴い、このグループは現在利用できません。
       subscription_canceled_unavailable: "「%{group}」のサブスクリプションは解約されました。このグループは利用できません。"
-      restore_or_export: "グループのデータは自動的には完全削除されません。アクセスの復元やグループデータのコピーのエクスポートをご希望の場合は、このメールに返信してください。"
+      restore_or_export: グループのデータは自動的には完全削除されません。アクセスの復元やグループデータのコピーのエクスポートをご希望の場合は、このメールに返信してください。
       trial_expired_process: 削除対象としてマークされたグループは、現在ご利用いただけません。グループで議論や意思決定を行う場が必要な場合は、再開することも可能です。トライアル期間の延長、有料プランへのアップグレード、またはデータのエクスポートにさらに時間が必要な場合は、すぐにこのメールに返信してください。グループは今から%{grace_days}日後に完全に削除されます。
       trial_expired: あなたのLoomioグループ「%{group}」は、少なくとも60日間のトライアル期間が終了しています。%{days}日後に完全に削除されます。
       usage_heading: グループデータの概要：

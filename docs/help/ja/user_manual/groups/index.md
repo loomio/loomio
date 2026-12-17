@@ -1,6 +1,6 @@
 ---
 title: グループ
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,11 +8,11 @@ translated:
 sections:
   introduction: 898c4f0b7d3b8a80
   administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  group-features: e12867a53ae81022
 generated:
   introduction: e3a7ad0baba6431e
   administration-facilitation-and-moderation-code-of-conduct: 63131ab2da0316fd
-  group-features: 9ad58ed53e55cfee
+  group-features: e4f660f792457adb
 title_source: 39bbb719fa2b9d22
 title_generated: 22e44df705a2e22a
 ---
@@ -38,7 +38,7 @@ Loomioのグループは、メンバーがディスカッションを行い、�
 グループ管理者は、**設定 → 機能** からオプションのグループタブのオン／オフを切り替えられます。
 
 - **カレンダー**（デフォルトではオフ）：[グループカレンダー](/en/user_manual/groups/calendar)、カレンダーフィードの購読、外部カレンダーフィードを有効にし、メンバーのダッシュボードにグループのカレンダーを表示します。
-- **タスク**（デフォルトではオン）：グループの[タスク](/en/user_manual/discussions/tasks)タブを表示または非表示にします。メンバーが所属するどのグループでもタスクまたはカレンダーが有効になっていない場合、そのタブはダッシュボード上でも非表示になります。
+- **チェックリスト**（デフォルトではオン）：グループの[チェックリスト](/en/user_manual/discussions/tasks)タブを表示または非表示にします。メンバーが所属するどのグループでもチェックリストまたはカレンダーが有効になっていない場合、そのタブはダッシュボード上でも非表示になります。
 
 ![グループ機能の設定](settings/group_features.png)
 

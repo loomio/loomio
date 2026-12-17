@@ -25,35 +25,20 @@ lv:
     please_enter_a_valid_email_address: Lūdzu, ievadi derīgu e-pasta adresi
     please_accept_the_terms: Lūdzu, piekrīti noteikumiem
   tasks:
-    tasks: Uzdevumi
-    your_tasks: Tavi uzdevumi
-    permission_denied: Tev nav tiesību atjaunināt šo uzdevumu
-    due_date: Termiņš
-    send_reminder: Sūtīt atgādinājumu (ja nav izpildīts)
-    no_reminder: Bez atgādinājuma
-    on_due_date: Termiņa dienā
-    1_day_before: 1 dienu iepriekš
-    2_day_before: 2 dienas iepriekš
-    3_day_before: 3 dienas iepriekš
-    7_day_before: 7 dienas iepriekš
-    task_placeholder: Ievadi uzdevumu un {'@'}piemini kādu, lai to piešķirtu
-    add_due_date: Pievienot termiņu
-    task_updated_done: Uzdevums atzīmēts kā izpildīts!
-    task_updated_not_done: Uzdevums atzīmēts kā nepabeigts
     status_todo: Darāms
     status_done: Izpildīts
-    due_any: Jebkurš termiņš
-    due_overdue: Nokavēts
-    due_next_7_days: Nākamās 7 dienas
-    due_later: Vēlāk
-    due_none: Bez termiņa
     assigned_anyone: Jebkurš
     assigned_me: Piešķirti man
     search_members: Meklēt dalībniekus
-    search_tasks: Meklēt uzdevumus
-    no_open_tasks: Tev nav neviena atvērta uzdevuma.
-    no_matching_tasks: Neviens uzdevums neatbilst taviem filtriem.
-    no_tasks_assigned: Tev nav piešķirts neviens uzdevums
+    tasks: Kontrolsaraksti
+    your_tasks: Tavi kontrolsaraksti
+    permission_denied: Tev nav atļaujas atjaunināt šo kontrolsaraksta vienumu
+    task_placeholder: Pievieno kontrolsaraksta vienumu un, ja vajag, {'@'}piemini kādu
+    status_dismissed: Noraidīts
+    search_tasks: Meklēt kontrolsarakstos
+    no_open_tasks: Tev nav neviena atvērta kontrolsaraksta vienuma
+    no_matching_tasks: Neviens kontrolsaraksta vienums neatbilst taviem filtriem
+    no_tasks_assigned: Tev nav piešķirts neviens kontrolsaraksta vienums
   tips:
     get_started_here: Iepazīsti Loomio 4 vienkāršos soļos
     youve_completed_all_the_steps: "\U0001F389 Visi soļi ir izpildīti!"
@@ -424,6 +409,7 @@ lv:
       zoom: Tālummaiņa
       align: Līdzināt
       customize: Pielāgot
+      dismiss: Noraidīt
     formatting_help:
       label: Formatēšana
       title: Uzzini, kā formatēt tekstu ar Markdown
@@ -1369,7 +1355,6 @@ lv:
     bullet_list: Saraksts
     number_list: Numurēts saraksts
     check_list: Kontrolsaraksts
-    task_list: Uzdevumu saraksts
     reset: Atiestatīt
     text_color: Teksta krāsa
     background_color: Fona krāsa
@@ -1389,6 +1374,7 @@ lv:
     edit_markdown: Rediģēt Markdown
     markdown_confirm: Pārveidojot wysiwyg saturu uz markdown, daļa formatējuma var pazust.
     upload_failed: Augšupielāde neizdevās
+    task_list: Kontrolsaraksts
   bookmarks:
     bookmarks: Grāmatzīmes
     saved: Grāmatzīme saglabāta
@@ -1553,13 +1539,13 @@ lv:
     people: Cilvēki
     recently_online: Nesen tiešsaistē
     recently_online_count: "{count} nesen tiešsaistē"
-    your_tasks: Tavi uzdevumi
     tasks_todo_count: "{count} veicami"
     bookmarks_saved_count: "{count} saglabāti"
     search_people: Meklēt cilvēkus
     direct_thread: Tiešais pavediens
     view_profile: Skatīt profilu
     no_people_found: Cilvēki nav atrasti
+    your_tasks: Tavi kontrolsaraksti
   group_cards:
     this_group_only: Tikai šī grupa
     my_subgroups: Manas apakšgrupas
@@ -1613,9 +1599,9 @@ lv:
     privacy_description: Nosaki, kas var redzēt grupu un kā cilvēki pievienojas
     permissions_description: Izvēlies, ko dalībnieki un administratori var darīt šajā grupā
     features: Funkcijas
-    features_description: Ieslēdz vai izslēdz papildu grupas funkcijas, piemēram, Kalendāru un Uzdevumus
     calendar_feature_description: Rādi grupas kalendāru un ārējo kalendāru plūsmas
-    tasks_feature_description: Rādi grupas uzdevumu cilni darāmo darbu pārskatīšanai
+    features_description: Ieslēdz vai izslēdz izvēles grupas funkcijas, piemēram, Kalendāru un Kontrolsarakstus
+    tasks_feature_description: Rādīt grupas kontrolsarakstu cilni kontrolsaraksta vienumu izsekošanai
   user_settings_page:
     profile_and_preferences: Profils un iestatījumi
     security_and_accounts: Drošība un konti

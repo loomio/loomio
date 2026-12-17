@@ -1,16 +1,15 @@
 <script setup lang="js">
-import { ref, computed, watch, onMounted } from 'vue';
+import { ref, computed, watch, onMounted, onUnmounted } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
-import { format, isSameYear, startOfDay, addDays } from 'date-fns';
 import { debounce, groupBy } from 'lodash-es';
 import { mdiMagnify } from '@mdi/js';
-import { dateLocale } from '@/i18n';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
 import Flash from '@/shared/services/flash';
 import EventBus from '@/shared/services/event_bus';
 import LmoUrlService from '@/shared/services/lmo_url_service';
+import TaskAbility from '@/shared/abilities/task_ability';
 import { taskRecordTitle } from '@/shared/helpers/task_record_title.mjs';
 import { useTasks } from '@/composables/useTasks';
 import TagsFilterMenu from '@/components/tags/filter_menu.vue';
@@ -22,7 +21,7 @@ const { embedded } = defineProps({
 
 const route = useRoute();
 const router = useRouter();
-const { t, locale } = useI18n();
+const { t } = useI18n();
 const { loadTasks, taskIds } = useTasks();
 
 const group = computed(() => (
@@ -38,18 +37,10 @@ const loadingMembers = ref(false);
 const selectedAssignee = ref(null);
 
 const statusFilter = computed({
-  get: () => (['todo', 'done', 'all'].includes(route.query?.status) ? route.query.status : 'todo'),
+  get: () => (['todo', 'done', 'dismissed', 'all'].includes(route.query?.status) ? route.query.status : 'todo'),
   set: (val) => {
     const query = { ...route.query };
     if (val === 'todo') { delete query.status; } else { query.status = val; }
-    router.replace({ query });
-  }
-});
-const dueFilter = computed({
-  get: () => (['overdue', 'next_7_days', 'later', 'none'].includes(route.query?.due) ? route.query.due : null),
-  set: (val) => {
-    const query = { ...route.query };
-    if (!val) { delete query.due; } else { query.due = val; }
     router.replace({ query });
   }
 });
@@ -79,10 +70,71 @@ const subgroupsFilter = computed({
 const selectedTag = ref(null);
 const searchQuery = ref('');
 const recentlyToggledIds = ref(new Set());
+const fadingOutIds = ref(new Set());
+const removalTimers = new Map();
 
-watch([statusFilter, dueFilter, assigneeId, subgroupsFilter, selectedTag, searchQuery, () => group.value?.id], () => {
+function clearRemovalTimer(taskId) {
+  const timers = removalTimers.get(taskId);
+  if (!timers) { return; }
+  clearTimeout(timers.fade);
+  clearTimeout(timers.remove);
+  removalTimers.delete(taskId);
+}
+
+function clearAllRemovalTimers() {
+  for (const taskId of [...removalTimers.keys()]) {
+    clearRemovalTimer(taskId);
+  }
   recentlyToggledIds.value = new Set();
-});
+  fadingOutIds.value = new Set();
+}
+
+function matchesStatusFilter(task) {
+  if (statusFilter.value === 'todo') { return !task.doneAt && !task.dismissedAt; }
+  if (statusFilter.value === 'done') { return Boolean(task.doneAt); }
+  if (statusFilter.value === 'dismissed') { return Boolean(task.dismissedAt); }
+  return true;
+}
+
+function scheduleRemovalIfFilteredOut(task) {
+  clearRemovalTimer(task.id);
+
+  if (matchesStatusFilter(task)) {
+    const nextRecent = new Set(recentlyToggledIds.value);
+    nextRecent.delete(task.id);
+    recentlyToggledIds.value = nextRecent;
+    const nextFading = new Set(fadingOutIds.value);
+    nextFading.delete(task.id);
+    fadingOutIds.value = nextFading;
+    return;
+  }
+
+  const nextRecent = new Set(recentlyToggledIds.value);
+  nextRecent.add(task.id);
+  recentlyToggledIds.value = nextRecent;
+
+  const fade = setTimeout(() => {
+    const nextFading = new Set(fadingOutIds.value);
+    nextFading.add(task.id);
+    fadingOutIds.value = nextFading;
+  }, 700);
+
+  const remove = setTimeout(() => {
+    removalTimers.delete(task.id);
+    const nextFading = new Set(fadingOutIds.value);
+    nextFading.delete(task.id);
+    fadingOutIds.value = nextFading;
+    const nextRecentAfter = new Set(recentlyToggledIds.value);
+    nextRecentAfter.delete(task.id);
+    recentlyToggledIds.value = nextRecentAfter;
+  }, 1050);
+
+  removalTimers.set(task.id, { fade, remove });
+}
+
+watch([statusFilter, assigneeId, subgroupsFilter, selectedTag, searchQuery, () => group.value?.id], clearAllRemovalTimers);
+
+onUnmounted(clearAllRemovalTimers);
 
 function fetchCurrentTasks() {
   if (group.value) {
@@ -188,35 +240,14 @@ const allTasks = computed(() => {
   return Records.tasks.find(ids).filter(task => task.record() != null);
 });
 
-function parseDueDate(dueOn) {
-  if (!dueOn) { return null; }
-  const date = dueOn instanceof Date ? dueOn : new Date(dueOn);
-  return Number.isNaN(date.getTime()) ? null : date;
-}
-
-function isOverdue(task) {
-  if (task.doneAt || !task.dueOn) { return false; }
-  const date = parseDueDate(task.dueOn);
-  return Boolean(date && startOfDay(date) < startOfDay(new Date()));
-}
-
 const filteredTasks = computed(() => {
   const q = searchQuery.value.trim().toLowerCase();
-  const today = startOfDay(new Date());
-  const in7Days = addDays(today, 7);
 
   return allTasks.value.filter(task => {
     const keepVisible = recentlyToggledIds.value.has(task.id);
-    if (!keepVisible && statusFilter.value === 'todo' && task.doneAt) { return false; }
+    if (!keepVisible && statusFilter.value === 'todo' && (task.doneAt || task.dismissedAt)) { return false; }
     if (!keepVisible && statusFilter.value === 'done' && !task.doneAt) { return false; }
-
-    if (dueFilter.value) {
-      const due = parseDueDate(task.dueOn);
-      if (dueFilter.value === 'none' && due) { return false; }
-      if (dueFilter.value === 'overdue' && (!due || startOfDay(due) >= today)) { return false; }
-      if (dueFilter.value === 'next_7_days' && (!due || startOfDay(due) < today || startOfDay(due) > in7Days)) { return false; }
-      if (dueFilter.value === 'later' && (!due || startOfDay(due) <= in7Days)) { return false; }
-    }
+    if (!keepVisible && statusFilter.value === 'dismissed' && !task.dismissedAt) { return false; }
 
     const record = task.record();
     if (selectedTag.value && !tagsForRecord(record).includes(selectedTag.value)) {
@@ -253,46 +284,63 @@ const groupedEntries = computed(() => {
 
 const statusLabel = computed(() => {
   if (statusFilter.value === 'done') { return t('tasks.status_done'); }
+  if (statusFilter.value === 'dismissed') { return t('tasks.status_dismissed'); }
   if (statusFilter.value === 'all') { return t('discussions_panel.all'); }
   return t('tasks.status_todo');
 });
 
-const dueLabel = computed(() => {
-  if (dueFilter.value === 'overdue') { return t('tasks.due_overdue'); }
-  if (dueFilter.value === 'next_7_days') { return t('tasks.due_next_7_days'); }
-  if (dueFilter.value === 'later') { return t('tasks.due_later'); }
-  if (dueFilter.value === 'none') { return t('tasks.due_none'); }
-  return t('tasks.due_any');
-});
-
 const hasActiveFilters = computed(() => (
-  statusFilter.value !== 'todo' || Boolean(dueFilter.value) || Boolean(assigneeId.value) || Boolean(selectedTag.value) || Boolean(searchQuery.value.trim())
+  statusFilter.value !== 'todo' || Boolean(assigneeId.value) || Boolean(selectedTag.value) || Boolean(searchQuery.value.trim())
 ));
-
-function formatDueDate(dueOn) {
-  if (!dueOn) { return ''; }
-  const date = dueOn instanceof Date ? dueOn : new Date(dueOn);
-  if (Number.isNaN(date.getTime())) { return String(dueOn); }
-  const pattern = isSameYear(date, new Date()) ? 'MMM d' : 'MMM d, yyyy';
-  return format(date, pattern, { locale: dateLocale });
-}
 
 function canUpdateTask(task) {
   const user = Session.user();
   if (!user?.id) { return false; }
-  if (task.authorId === user.id) { return true; }
-  if (Array.isArray(task.assigneeIds) && task.assigneeIds.includes(user.id)) { return true; }
-  const g = groupForRecord(task.record());
-  if (g && typeof g.adminsOrModeratorsInclude === 'function' && g.adminsOrModeratorsInclude(user)) { return true; }
-  if (g && g.membersCanEditDiscussions && typeof g.membersInclude === 'function' && g.membersInclude(user)) { return true; }
-  return false;
+  const mentioned = Array.isArray(task.assigneeIds) && task.assigneeIds.includes(user.id);
+  return TaskAbility.canUpdate(task.record(), { mentioned });
+}
+
+function canEditRecord(record) {
+  return Boolean(record && TaskAbility.canUpdateRecord(record));
+}
+
+function editRecord(record, fallbackUrl) {
+  if (!record) { return; }
+  if (record.isA?.('discussion')) {
+    router.push(`/d/${record.key}/edit`);
+  } else if (record.isA?.('poll')) {
+    router.push(`/p/${record.key}/edit`);
+  } else if (record.isA?.('comment')) {
+    EventBus.$emit('openModal', {
+      component: 'EditCommentForm',
+      maxWidth: 800,
+      props: { comment: record.clone() }
+    });
+  } else {
+    router.push(fallbackUrl);
+  }
 }
 
 function toggleDone(task) {
-  const next = new Set(recentlyToggledIds.value);
-  next.add(task.id);
-  recentlyToggledIds.value = next;
-  return task.toggleDone().catch(error => Flash.serverError(error));
+  const promise = task.toggleDone();
+  scheduleRemovalIfFilteredOut(task);
+  return promise.catch(error => {
+    scheduleRemovalIfFilteredOut(task);
+    Flash.serverError(error);
+  });
+}
+
+function dismissTask(task) {
+  const promise = task.dismiss();
+  scheduleRemovalIfFilteredOut(task);
+  return promise.catch(error => {
+    scheduleRemovalIfFilteredOut(task);
+    Flash.serverError(error);
+  });
+}
+
+function reopenTask(task) {
+  return toggleDone(task);
 }
 </script>
 
@@ -315,30 +363,10 @@ component(:is="embedded ? 'div' : 'v-main'")
             v-list-item-title {{ t('tasks.status_todo') }}
           v-list-item(:active="statusFilter === 'done'" @click="statusFilter = 'done'")
             v-list-item-title {{ t('tasks.status_done') }}
+          v-list-item(:active="statusFilter === 'dismissed'" @click="statusFilter = 'dismissed'")
+            v-list-item-title {{ t('tasks.status_dismissed') }}
           v-list-item(:active="statusFilter === 'all'" @click="statusFilter = 'all'")
             v-list-item-title {{ t('discussions_panel.all') }}
-
-      v-menu
-        template(#activator="{ props }")
-          v-btn.tasks-page__due-filter(
-            v-bind="props"
-            variant="tonal"
-            :color="dueFilter ? 'primary' : undefined"
-            :class="{ 'text-medium-emphasis': !dueFilter }"
-          )
-            span {{ dueLabel }}
-            common-icon(name="mdi-menu-down" color="currentColor")
-        v-list(density="compact")
-          v-list-item(:active="!dueFilter" @click="dueFilter = null")
-            v-list-item-title {{ t('tasks.due_any') }}
-          v-list-item(:active="dueFilter === 'overdue'" @click="dueFilter = 'overdue'")
-            v-list-item-title {{ t('tasks.due_overdue') }}
-          v-list-item(:active="dueFilter === 'next_7_days'" @click="dueFilter = 'next_7_days'")
-            v-list-item-title {{ t('tasks.due_next_7_days') }}
-          v-list-item(:active="dueFilter === 'later'" @click="dueFilter = 'later'")
-            v-list-item-title {{ t('tasks.due_later') }}
-          v-list-item(:active="dueFilter === 'none'" @click="dueFilter = 'none'")
-            v-list-item-title {{ t('tasks.due_none') }}
 
       v-menu(v-if="group" v-model="memberMenuOpen" :close-on-content-click="false")
         template(#activator="{ props }")
@@ -403,16 +431,31 @@ component(:is="embedded ? 'div' : 'v-main'")
         :key="entry.key"
         variant="flat"
       )
-        .px-5.pt-4.pb-2
-          .text-caption.text-medium-emphasis.mb-1(v-if="(!group || subgroupsFilter) && entry.group && entry.group.name") {{ entry.group.name }}
-          router-link.text-title-medium.text-high-emphasis.text-decoration-none.underline-on-hover(:to="entry.url") {{ entry.title }}
+        .d-flex.align-start.justify-space-between.px-5.pt-4.pb-2
+          div
+            .text-caption.text-medium-emphasis.mb-1(v-if="(!group || subgroupsFilter) && entry.group && entry.group.name") {{ entry.group.name }}
+            router-link.text-title-medium.text-high-emphasis.text-decoration-none.underline-on-hover(:to="entry.url") {{ entry.title }}
+          v-btn.tasks-page__edit-source(
+            v-if="canEditRecord(entry.record)"
+            icon
+            size="small"
+            variant="text"
+            :title="t('common.action.edit')"
+            :aria-label="t('common.action.edit')"
+            @click="editRecord(entry.record, entry.url)"
+          )
+            common-icon(name="mdi-pencil" size="small")
         v-list.px-2.pb-2(density="comfortable")
           v-list-item.tasks-page__item(
             v-for="task in entry.tasks"
             :key="task.id"
+            :class="{ 'tasks-page__item--fading': fadingOutIds.has(task.id) }"
           )
             template(#prepend)
+              .tasks-page__dismissed-icon.mr-2(v-if="task.dismissedAt" :title="t('tasks.status_dismissed')")
+                common-icon(name="mdi-minus-box-outline")
               v-checkbox-btn.mr-2(
+                v-else
                 :model-value="Boolean(task.doneAt)"
                 :disabled="Boolean(task.processing) || !canUpdateTask(task)"
                 @update:model-value="toggleDone(task)"
@@ -420,12 +463,31 @@ component(:is="embedded ? 'div' : 'v-main'")
             v-list-item-title.text-body-medium.text-wrap
               router-link.text-decoration-none.underline-on-hover(
                 :to="entry.url"
-                :class="task.doneAt ? 'text-decoration-line-through text-medium-emphasis' : 'text-high-emphasis'"
+                :class="(task.doneAt || task.dismissedAt) ? 'text-decoration-line-through text-medium-emphasis' : 'text-high-emphasis'"
               ) {{ task.name }}
-            template(#append v-if="task.dueOn")
-              .d-flex.align-center.ga-1.text-caption.ml-3.text-no-wrap(:class="isOverdue(task) ? 'text-error' : 'text-medium-emphasis'")
-                common-icon(name="mdi-calendar" size="14" :color="isOverdue(task) ? 'error' : undefined")
-                span {{ formatDueDate(task.dueOn) }}
+            template(#append v-if="canUpdateTask(task) && (!task.doneAt || task.dismissedAt)")
+              v-btn.tasks-page__restore(
+                v-if="task.dismissedAt"
+                icon
+                size="small"
+                variant="text"
+                :disabled="Boolean(task.processing)"
+                :title="t('common.action.restore')"
+                :aria-label="t('common.action.restore')"
+                @click="reopenTask(task)"
+              )
+                common-icon(name="mdi-restore" size="small")
+              v-btn.tasks-page__dismiss(
+                v-else
+                icon
+                size="small"
+                variant="text"
+                :disabled="Boolean(task.processing)"
+                :title="t('common.action.dismiss')"
+                :aria-label="t('common.action.dismiss')"
+                @click="dismissTask(task)"
+              )
+                common-icon(name="mdi-close" size="small")
 
     v-card(v-else variant="flat")
       v-card-text.text-center.text-medium-emphasis.pa-6
@@ -433,3 +495,22 @@ component(:is="embedded ? 'div' : 'v-main'")
         template(v-else-if="hasActiveFilters") {{ t('tasks.no_matching_tasks') }}
         template(v-else) {{ t('tasks.no_open_tasks') }}
 </template>
+
+<style>
+.tasks-page__dismissed-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.tasks-page__item {
+  transition: opacity 0.35s ease;
+}
+
+.tasks-page__item--fading {
+  opacity: 0;
+  pointer-events: none;
+}
+</style>

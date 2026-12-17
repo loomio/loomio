@@ -1,14 +1,14 @@
 ---
 title: はじめに
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: 40c4188d88caa57bdf3a78d639031a03fcee385d
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
+  groups: 2378568c30245044
   discussions: 8d14b581f16f5da2
   polls-and-proposals: 49ef84f1578aca12
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 00a8c5f1d9d0f031
   how-loomio-works: cd6cd08682bb0091
-  groups: 715ff49cfac5c605
+  groups: 71abeba0050761e5
   discussions: c426d9f792108161
   polls-and-proposals: b1afbd3613b0a44f
   try-it-out: f831c4f90c870b10
@@ -47,7 +47,7 @@ Loomioには、グループ、ディスカッション、アンケートとい�
 
 ### グループ
 
-グループは、組織、チーム、コミュニティが協力して活動する場所です。ホームページにはグループの目的が示され、スレッド、アンケート、メンバー、ファイル、タスク、ブックマーク、設定へのリンクがあります。
+グループは、組織、チーム、コミュニティが協力して活動する場所です。ホームページにはグループの目的が示され、スレッド、アンケート、メンバー、ファイル、チェックリスト、ブックマーク、設定へのリンクがあります。
 
 ![](orientation_group.png)
 

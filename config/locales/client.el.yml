@@ -27,35 +27,20 @@ el:
     newsletter_intro: Θα θέλατε να μάθετε για νέες δυνατότητες, συνεντεύξεις πελατών, μελέτες περιπτώσεων και ανακοινώσεις από την ομάδα Loomio;
     intro: Αυτό είναι εύκολο — συμπληρώστε τη φόρμα για να ξεκινήσετε τη δωρεάν δοκιμή σας
   tasks:
-    tasks: Καθήκοντα
-    your_tasks: Τα καθήκοντά σας
-    permission_denied: Δεν έχετε άδεια να ενημερώσετε αυτήν την εργασία
-    due_date: Ημερομηνία λήξης
-    send_reminder: Αποστολή υπενθύμισης (αν δεν έχει γίνει)
-    no_reminder: Καμία υπενθύμιση
-    on_due_date: Στην προθεσμία
-    1_day_before: 1 μέρα πριν
-    2_day_before: 2 μέρες πριν
-    3_day_before: 3 μέρες πριν
-    7_day_before: 7 μέρες πριν
-    add_due_date: Προσθήκη ημερομηνίας λήξης
-    task_updated_done: Η εργασία επισημάνθηκε ως ολοκληρωμένη!
-    task_updated_not_done: Η εργασία επισημάνθηκε ως μη ολοκληρωμένη
-    no_tasks_assigned: Δεν σας έχουν ανατεθεί εργασίες
-    task_placeholder: Εισαγάγετε μια εργασία και {'@'}αναφέρετε κάποιον για να την αναθέσει
     status_todo: Προς ολοκλήρωση
     status_done: Ολοκληρωμένες
-    due_any: Οποιαδήποτε ημερομηνία λήξης
-    due_overdue: Εκπρόθεσμες
-    due_next_7_days: Επόμενες 7 μέρες
-    due_later: Αργότερα
-    due_none: Χωρίς ημερομηνία λήξης
     assigned_anyone: Οποιοσδήποτε
     assigned_me: Ανατεθειμένες σε εμένα
     search_members: Αναζήτηση μελών
-    search_tasks: Αναζήτηση εργασιών
-    no_open_tasks: Δεν έχετε ανοιχτές εργασίες.
-    no_matching_tasks: Καμία εργασία δεν ταιριάζει με τα φίλτρα σας.
+    tasks: Λίστες ελέγχου
+    your_tasks: Οι λίστες ελέγχου σας
+    permission_denied: Δεν έχετε άδεια να ενημερώσετε αυτό το στοιχείο της λίστας ελέγχου
+    task_placeholder: Προσθέστε ένα στοιχείο λίστας ελέγχου και {'@'}αναφέρετε κάποιον αν χρειάζεται
+    status_dismissed: Απορριφθείσες
+    search_tasks: Αναζήτηση λιστών ελέγχου
+    no_open_tasks: Δεν έχετε ανοιχτά στοιχεία λίστας ελέγχου
+    no_matching_tasks: Κανένα στοιχείο λίστας ελέγχου δεν ταιριάζει με τα φίλτρα σας
+    no_tasks_assigned: Δεν υπάρχουν στοιχεία λίστας ελέγχου που να σας έχουν ανατεθεί
   templates:
     template_gallery: Γκαλερί προτύπων
     title_template: Πρότυπο %{title}
@@ -378,6 +363,7 @@ el:
       export_json: Εξαγωγή json
       import_json: Εισαγωγή json
       save_as_template: Αποθήκευση ως πρότυπο
+      dismiss: Απόρριψη
     formatting_help:
       label: Μορφοποίηση
       title: Μάθετε πώς να χρησιμοποιείτε το Markdown για να μορφοποιήσετε το κείμενό σας
@@ -1258,7 +1244,6 @@ el:
     bullet_list: Λίστα
     number_list: Αριθμημένη λίστα
     check_list: ΛΙΣΤΑ ΕΛΕΓΧΟΥ
-    task_list: Λίστα εργασιών
     reset: Επαναφορά
     text_color: Χρώμα κειμένου
     background_color: Χρώμα του φόντου
@@ -1280,6 +1265,7 @@ el:
     upload_failed: Η μεταφόρτωση απέτυχε
     confirm_discard: Είστε βέβαιοι ότι θέλετε να απορρίψετε τις αλλαγές σας;
     discard_draft: Απορρίψτε το σχέδιο
+    task_list: Λίστα ελέγχου
   cover_photo_form:
     heading: Νέα φωτογραφία εξωφύλλου
     upload_link: Ανεβάστε νέα φωτογραφία εξωφύλλου
@@ -3435,13 +3421,13 @@ el:
     people: Άτομα
     recently_online: Πρόσφατα σε σύνδεση
     recently_online_count: "{count} πρόσφατα σε σύνδεση"
-    your_tasks: Οι εργασίες σας
     tasks_todo_count: "{count} προς ολοκλήρωση"
     bookmarks_saved_count: "{count} αποθηκευμένα"
     search_people: Αναζήτηση ατόμων
     direct_thread: Άμεσο νήμα
     view_profile: Προβολή προφίλ
     no_people_found: Δεν βρέθηκαν άτομα
+    your_tasks: Οι λίστες ελέγχου σας
   group_settings_panel:
     subtitle: Επιλογές ομάδας
     group_administration: Διαχείριση ομάδας
@@ -3465,9 +3451,9 @@ el:
     privacy_description: Ελέγξτε ποιοι μπορούν να βλέπουν την ομάδα και πώς γίνονται μέλη
     permissions_description: Επιλέξτε τι μπορούν να κάνουν τα μέλη και οι διαχειριστές σε αυτή την ομάδα
     features: Λειτουργίες
-    features_description: Ενεργοποιήστε ή απενεργοποιήστε προαιρετικές λειτουργίες της ομάδας, όπως το Ημερολόγιο και τις Εργασίες
     calendar_feature_description: Εμφάνιση του ημερολογίου της ομάδας και των εξωτερικών ροών ημερολογίου
-    tasks_feature_description: Εμφάνιση της καρτέλας εργασιών της ομάδας για παρακολούθηση ενεργειών
+    features_description: Ενεργοποιήστε ή απενεργοποιήστε προαιρετικές λειτουργίες της ομάδας, όπως το Ημερολόγιο και τις Λίστες ελέγχου
+    tasks_feature_description: Εμφάνιση της καρτέλας λιστών ελέγχου της ομάδας για την παρακολούθηση στοιχείων λίστας ελέγχου
   pagination:
     page_of: Σελίδα {page} από {total}
     previous_page: Προηγούμενη σελίδα
