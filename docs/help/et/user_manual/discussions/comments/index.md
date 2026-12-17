@@ -3,7 +3,7 @@ sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -17,7 +17,7 @@ generated:
   introduction: 7755e21558e8a353
   reading-comments: 9daf533655f87b1b
   writing-a-comment: 7fefbad874c82037
-  mentioning-people: 22477d87a272a1f5
+  mentioning-people: db5325b24ee1f3fd
   replying-to-a-comment: c5f29663337353fd
   reactions: 26823a508c39226e
   translating-comments: 13a134ca91edb6f2
@@ -32,8 +32,8 @@ title_source: 355f79f29d7d3c2d
 title_generated: 7942de406adf3bfd
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -80,6 +80,8 @@ Kõigi grupi liikmete teavitamiseks sisesta **@**, alusta grupi nime tippimist j
 ![Oatmilk Cooperative valitud grupi mainimiseks](../notifying_people/mentioning_group_2.png)
 
 Kellegi mainimine ei anna talle lõimele ligipääsu. Kui ta ei ole veel lõime liige, kasuta lõime külgribal valikut **Kutsu inimesi**.
+
+Saad sisestada ka **@**, et linkida otse lõimele, pealkirjale, kommentaarile või grupile ilma kedagi teavitamata. Vaata [Lõimedele, pealkirjadele ja gruppidele linkimine](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

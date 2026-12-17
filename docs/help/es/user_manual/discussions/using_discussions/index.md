@@ -1,16 +1,16 @@
 ---
 title: Usar los hilos
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: dc4982325b40786c
   discussion-context: '039eb8762623d74d'
   notify-people-about-context-changes: fce2daac0f07e250
-  navigation: 452fabce1c992961
+  navigation: e24e6f132b0accab
   notifications-and-members: 54c49b049023ed14
   email-notifications-for-this-thread: e9979e7ab97bcc2b
   invite-people: 4cd76eec4db5848f
@@ -104,13 +104,13 @@ El hilo registra que has editado el contexto, y las personas a las que notificas
 
 La sección **Saltar a** de la barra lateral derecha te ayuda a desplazarte por un hilo:
 
-- **Comenzar** lleva al contexto de la discusión.
+- El título del hilo en la parte superior lleva al contexto de la discusión, seguido de los encabezados `H1`–`H3` del contexto.
+- Los enlaces a hitos llevan directamente a comentarios anclados, encuestas y conclusiones.
 - **Nuevo para ti** aparece cuando el hilo tiene actividad sin leer.
 - **Últimos** aparece cuando hay actividad más reciente que los elementos cargados.
-- Los enlaces a hitos llevan directamente a comentarios, encuestas y conclusiones importantes.
-- **Fin** lleva al último elemento del hilo.
+- **Añadir un comentario** e **Iniciar una votación** llevan al editor en la parte inferior del hilo.
 
-Los comentarios con un encabezado H2 o H3, las encuestas y las propuestas aparecen automáticamente como enlaces a hitos. Selecciona cualquier hito para ir directamente a él.
+Los comentarios con un encabezado `H1`–`H3`, las encuestas y las propuestas aparecen automáticamente como enlaces a hitos. Selecciona cualquier elemento en **Saltar a** para ir directamente a él.
 
 ![](thread_timeline_1.png)
 

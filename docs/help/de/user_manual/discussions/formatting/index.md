@@ -1,10 +1,10 @@
 ---
 title: Formatierung
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: 35a15fc488df95bb
   attach-file: c67e20b8072441ac
@@ -33,7 +34,7 @@ generated:
   insert-image: c37ae20169ea472c
   insert-link: '08a2efb2fad4c864'
   insert-emoji: 33c5e28def884f87
-  headings: 025d08f20eb437af
+  headings: 43528c5b8b5ade7b
   bold-italicize-strikethrough: 8c93e6060160de58
   list: c31e6358e952ad56
   numbered-list: 6462fc4bbf8dc5d5
@@ -47,6 +48,7 @@ generated:
   add-table: 371b2b10fbf5afe9
   markdown: 814720475ee27fcc
   rich-text: 021b1fae1a3e91a0
+  linking-to-threads-and-groups: 8ce2bed69f425582
 title_source: 29d4198e41d8221a
 title_generated: f4a6018874ae1f36
 needs_review:
@@ -101,6 +103,24 @@ Prüfe die Freigabeberechtigungen externer Dokumente, damit Teilnehmende sie öf
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Auf Threads, Überschriften und Gruppen verlinken
+
+Tippe irgendwo im Editor **@**, um direkt auf einen anderen Thread, eine bestimmte Stelle in einem Thread oder eine Gruppenseite zu verlinken, ohne jemanden zu benachrichtigen.
+
+Beginne nach **@**, einen Thread-Titel oder Gruppennamen einzugeben, und wähle ihn dann aus der Liste aus.
+
+![Eingabe von @, um im Editor nach Threads und Gruppen zum Verlinken zu suchen](format_at_link_list.png)
+
+In einem zweiten Schritt kannst du den Anfang des Threads oder der Gruppe wählen oder den Link auf eine Überschrift, eine Abstimmung, ein angepinntes Element oder einen Kommentar eingrenzen.
+
+![Auswahl einer Überschrift, einer Abstimmung oder eines Kommentars in einem ausgewählten Thread](format_at_link_targets.png)
+
+- Das Verlinken auf einen Thread oder eine Gruppe fügt einen normalen Link ein und sendet keine Benachrichtigungen.
+- In der Liste erscheinen nur Threads und Gruppen derselben Organisation, die du sehen kannst. In einem direkten Thread erscheinen nur Stellen innerhalb dieses Threads.
+- Durch das Verlinken erhalten Personen keinen Zugriff, wenn sie den Ziel-Thread oder die Zielgruppe nicht bereits sehen können.
+
 <!-- translation-section: insert-emoji -->
 
 ## Emoji einfügen
@@ -113,9 +133,9 @@ Wähle das Smiley-Symbol, um ein Emoji auszuwählen.
 
 ## Überschriften
 
-Nutze **Überschrift 1**, **Überschrift 2** und **Überschrift 3**, um lange Diskussionen oder Kommentare zu strukturieren.
+Nutze **Überschrift 1**, **Überschrift 2** und **Überschrift 3**, um lange Diskussionen, Gruppenbeschreibungen oder Kommentare zu strukturieren.
 
-Kommentare mit einer **Überschrift 2** oder **Überschrift 3** werden automatisch zur Liste **Springen zu** des Threads hinzugefügt.
+`H1`–`H3`-Überschriften im Kontext eines Threads erscheinen direkt in der Seitenleiste **Springen zu**, und Kommentare mit einer `H1`–`H3`-Überschrift werden automatisch als Meilenstein-Links zu **Springen zu** hinzugefügt. Außerdem kannst du direkt auf jede Überschrift in einem Thread oder einer Gruppenbeschreibung verlinken, indem du **@** tippst.
 
 ![](format_heading.png)
 

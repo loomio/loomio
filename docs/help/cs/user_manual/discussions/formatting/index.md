@@ -6,7 +6,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -20,6 +20,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: d28f6386e8f95642
   attach-file: e4e9f105f40d9ba9
@@ -27,7 +28,7 @@ generated:
   insert-image: b4b1cf65e2fe5c25
   insert-link: 68b4a1b288a39bbb
   insert-emoji: 73ae27eeb737960a
-  headings: b17d17d77e07f29f
+  headings: 6b970d6543e27b94
   bold-italicize-strikethrough: e97fe3ae24c82ac4
   list: ed84658f76c988b1
   numbered-list: d76bb5d12b872c57
@@ -41,13 +42,14 @@ generated:
   add-table: ab7aadcdcc526294
   markdown: a69d4c5b096e7cd5
   rich-text: 141d0efef8eb28bc
+  linking-to-threads-and-groups: d46b2324e8a26e46
 title: Formátování
 title_source: 29d4198e41d8221a
 title_generated: f5fc58e991d5153b
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -99,6 +101,24 @@ Zkontroluj oprávnění ke sdílení externích dokumentů, aby je účastníci 
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Odkazování na vlákna, nadpisy a skupiny
+
+Napiš kdekoli v editoru **@** a vytvoř přímý odkaz na jiné vlákno, konkrétní místo ve vlákně nebo stránku skupiny, aniž by se někomu poslalo oznámení.
+
+Za **@** začni psát název vlákna nebo skupiny a vyber ho ze seznamu.
+
+![Psaní @ pro vyhledání vláken a skupin k vložení odkazu v editoru](format_at_link_list.png)
+
+V druhém kroku si můžeš vybrat začátek vlákna nebo skupiny, nebo odkaz upřesnit na nadpis, anketu, připnutou položku či komentář.
+
+![Výběr nadpisu, ankety nebo komentáře ve vybraném vlákně](format_at_link_targets.png)
+
+- Odkazování na vlákno nebo skupinu vloží běžný odkaz a neodesílá oznámení.
+- V seznamu se zobrazují jen vlákna a skupiny ve stejné organizaci, které můžeš zobrazit. V přímém vlákně se zobrazují jen místa v rámci tohoto vlákna.
+- Vložení odkazu neuděluje přístup lidem, kteří cílové vlákno nebo skupinu nemohou zobrazit už předtím.
+
 <!-- translation-section: insert-emoji -->
 
 ## Vložit emoji
@@ -111,9 +131,9 @@ Vyber ikonu smajlíka a zvol emoji.
 
 ## Nadpisy
 
-Pomocí **Nadpisu 1**, **Nadpisu 2** a **Nadpisu 3** dej dlouhým diskusím nebo komentářům přehlednou strukturu.
+Použij **Nadpis 1**, **Nadpis 2** a **Nadpis 3** ke strukturování dlouhých diskusí, popisů skupin nebo komentářů.
 
-Komentáře obsahující **Nadpis 2** nebo **Nadpis 3** se automaticky přidávají do seznamu **Přejít na** ve vlákně.
+Nadpisy `H1`–`H3` v kontextu vlákna se zobrazují přímo v postranním panelu **Přejít na** a komentáře obsahující nadpis `H1`–`H3` se do **Přejít na** automaticky přidávají jako odkazy na milníky. Na libovolný nadpis ve vlákně nebo v popisu skupiny můžeš také přímo odkázat napsáním **@**.
 
 ![](format_heading.png)
 

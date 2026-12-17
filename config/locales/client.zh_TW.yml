@@ -392,6 +392,7 @@ zh_TW:
     unread: 未讀
     discussion: 討論
     user_guide: 使用者指南
+    people: 人員
   merge_accounts:
     modal:
       title: 合併帳號
@@ -3595,3 +3596,16 @@ zh_TW:
     external_events_count: "%{count} 個活動"
     open_external_event: 開啟活動連結
     external_source: 外部行事曆
+  mention_suggestions:
+    this_thread: 此對話串
+    top_of_thread: 對話串頂端
+    this_group: 此群組
+    top_of_group: 群組頂端
+    filter_places: 篩選標題、投票、評論
+    filter_headings: 篩選標題
+    headings: 標題
+    polls_and_pinned: 投票與釘選
+    comments: 評論
+    back: 返回
+    notify: 通知
+    link_to: 連結至

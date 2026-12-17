@@ -427,6 +427,7 @@ lt:
     formatting_help:
       label: Formatavimas
       title: Sužinok, kaip formatuoti tekstą naudojant „Markdown“
+    people: Žmonės
   merge_accounts:
     email_may_belong_to_another_account: Jei šis adresas priklauso kitai paskyrai, gali sujungti paskyras
     modal:
@@ -1518,23 +1519,16 @@ lt:
     country_disclaimer: Šalis nustatoma pagal naudotojo IP adresą ir nėra labai tiksli. Vertink tai tik kaip apytikslį orientyrą.
   dashboard_welcome:
     title: Sveiki atvykę į Loomio
-    subtitle: Pradėkite nemokamą bandomąjį laikotarpį savo grupei arba pirmiausia išbandykite
-      asmeninę pavyzdinę grupę.
+    subtitle: Pradėkite nemokamą bandomąjį laikotarpį savo grupei arba pirmiausia išbandykite asmeninę pavyzdinę grupę.
     trial_title: Pradėti nemokamą bandomąjį laikotarpį
-    trial_body: Sukurkite erdvę savo grupei, pakvieskite narius ir priimkite pirmąjį
-      tikrą sprendimą.
+    trial_body: Sukurkite erdvę savo grupei, pakvieskite narius ir priimkite pirmąjį tikrą sprendimą.
     trial_cta: Pradėti nemokamą bandomąjį laikotarpį
     demo_title: Išbandyti asmeninę pavyzdinę grupę
-    demo_body: Išbandykite balsavimą, apklausų kūrimą ir grupės administratoriaus nustatymus
-      savo privačioje kopijoje.
+    demo_body: Išbandykite balsavimą, apklausų kūrimą ir grupės administratoriaus nustatymus savo privačioje kopijoje.
   demo_vote_modal:
     title: Štai ir viskas — balsuoti tikrai taip paprasta.
-    signed_out_body: Peržiūrite pavyzdinę grupę, todėl šis balsas nebuvo išsaugotas.
-      Susikurkite nemokamą paskyrą, kad pradėtumėte bandomąjį laikotarpį su savo grupe
-      arba viską išbandytumėte privačioje {groupName} kopijoje.
-    signed_in_body: Norite išbandyti iš tikrųjų? Atverkite savo privačią {groupName}
-      kopiją, kurioje galėsite balsuoti, kurti apklausas ir išbandyti grupės administratoriaus
-      įrankius.
+    signed_out_body: Peržiūrite pavyzdinę grupę, todėl šis balsas nebuvo išsaugotas. Susikurkite nemokamą paskyrą, kad pradėtumėte bandomąjį laikotarpį su savo grupe arba viską išbandytumėte privačioje {groupName} kopijoje.
+    signed_in_body: Norite išbandyti iš tikrųjų? Atverkite savo privačią {groupName} kopiją, kurioje galėsite balsuoti, kurti apklausas ir išbandyti grupės administratoriaus įrankius.
     open_private_copy: Atverti mano privačią kopiją
     start_trial: Pradėti nemokamą bandomąjį laikotarpį
   dashboard_cards:
@@ -3523,3 +3517,16 @@ lt:
     external_events_count: 'Įvykių: %{count}'
     open_external_event: Atidaryti įvykio nuorodą
     external_source: Išorinis kalendorius
+  mention_suggestions:
+    this_thread: Ši gija
+    top_of_thread: Gijos viršus
+    this_group: Ši grupė
+    top_of_group: Grupės viršus
+    filter_places: Filtruoti antraštes, apklausas, komentarus
+    filter_headings: Filtruoti antraštes
+    headings: Antraštės
+    polls_and_pinned: Apklausos ir prisegti
+    comments: Komentarai
+    back: Atgal
+    notify: Pranešti
+    link_to: Nuoroda į

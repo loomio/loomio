@@ -391,6 +391,7 @@ sv:
     unread: Oläst
     discussion: Diskussion
     user_guide: Användarhandbok
+    people: Personer
   merge_accounts:
     modal:
       title: Slå samman konton
@@ -3398,22 +3399,16 @@ sv:
     invite_people_via_email: bjuda in personer via e-post
   dashboard_welcome:
     title: Välkommen till Loomio
-    subtitle: Starta en gratis provperiod för din grupp eller utforska en personlig
-      exempelgrupp först.
+    subtitle: Starta en gratis provperiod för din grupp eller utforska en personlig exempelgrupp först.
     trial_title: Starta en gratis provperiod
-    trial_body: Skapa en plats för din grupp, bjud in medlemmar och fatta ert första
-      riktiga beslut.
+    trial_body: Skapa en plats för din grupp, bjud in medlemmar och fatta ert första riktiga beslut.
     trial_cta: Starta en gratis provperiod
     demo_title: Utforska en personlig exempelgrupp
-    demo_body: Prova att rösta, starta omröstningar och testa gruppadministratörsinställningar
-      i din egen privata kopia.
+    demo_body: Prova att rösta, starta omröstningar och testa gruppadministratörsinställningar i din egen privata kopia.
   demo_vote_modal:
     title: Så enkelt är det faktiskt att rösta.
-    signed_out_body: Du utforskar en exempelgrupp, så den här rösten sparades inte.
-      Skapa ett gratiskonto för att starta en provperiod med din grupp eller prova allt
-      själv i en privat kopia av {groupName}.
-    signed_in_body: Vill du prova på riktigt? Öppna din egen privata kopia av {groupName}
-      där du kan rösta, starta omröstningar och testa gruppadministratörsverktyg.
+    signed_out_body: Du utforskar en exempelgrupp, så den här rösten sparades inte. Skapa ett gratiskonto för att starta en provperiod med din grupp eller prova allt själv i en privat kopia av {groupName}.
+    signed_in_body: Vill du prova på riktigt? Öppna din egen privata kopia av {groupName} där du kan rösta, starta omröstningar och testa gruppadministratörsverktyg.
     open_private_copy: Öppna min privata kopia
     start_trial: Starta en gratis provperiod
   dashboard_cards:
@@ -3581,3 +3576,16 @@ sv:
     external_events_count: "%{count} händelser"
     open_external_event: Öppna händelselänk
     external_source: Extern kalender
+  mention_suggestions:
+    this_thread: Denna tråd
+    top_of_thread: Överst i tråden
+    this_group: Denna grupp
+    top_of_group: Överst i gruppen
+    filter_places: Filtrera rubriker, omröstningar, kommentarer
+    filter_headings: Filtrera rubriker
+    headings: Rubriker
+    polls_and_pinned: Omröstningar och fästa
+    comments: Kommentarer
+    back: Tillbaka
+    notify: Meddela
+    link_to: Länka till

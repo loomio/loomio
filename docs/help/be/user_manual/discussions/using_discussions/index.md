@@ -1,16 +1,16 @@
 ---
 title: Як карыстацца тэмамі
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: 9105b9baa8d06b6e
   discussion-context: d08b6ce14b79c05a
   notify-people-about-context-changes: f9fe58e7339f270e
-  navigation: ca2e66a234d6af00
+  navigation: 444b5a20f0766d1a
   notifications-and-members: 3d428c701190f7e0
   email-notifications-for-this-thread: 59a32c4c31c7c5c8
   invite-people: 046df990d0fbb1a5
@@ -104,13 +104,13 @@ needs_review:
 
 Раздзел **Перайсці да** на правай бакавой панэлі дапамагае перамяшчацца па тэме:
 
-- **Пачатак** вядзе да кантэксту абмеркавання.
+- Назва тэмы ўверсе вядзе да кантэксту абмеркавання, а за ёй ідуць загалоўкі `H1`–`H3` з кантэксту.
+- Спасылкі на ключавыя падзеі вядуць непасрэдна да замацаваных каментарыяў, апытанняў і высноў.
 - **Новае для цябе** з’яўляецца, калі ў тэме ёсць непрачытаныя дзеянні.
 - **Апошнія** з’яўляецца, калі ёсць больш новыя дзеянні, чым тыя, што ўжо загружаны.
-- Спасылкі на ключавыя падзеі вядуць непасрэдна да важных каментарыяў, апытанняў і высноў.
-- **Канец** вядзе да апошняга элемента ў тэме.
+- **Дадаць каментар** і **Пачаць галасаванне** вядуць да поля ўводу ўнізе тэмы.
 
-Каментарыі з загалоўкам H2 або H3, апытанні і прапановы аўтаматычна дадаюцца як спасылкі на ключавыя падзеі. Выберыце любую такую спасылку, каб перайсці да адпаведнага элемента.
+Каментарыі з загалоўкам `H1`–`H3`, апытанні і прапановы аўтаматычна дадаюцца як спасылкі на ключавыя падзеі. Выберыце любы пункт у раздзеле **Перайсці да**, каб перайсці непасрэдна да яго.
 
 ![](thread_timeline_1.png)
 

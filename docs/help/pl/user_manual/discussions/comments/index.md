@@ -3,7 +3,7 @@ sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -17,7 +17,7 @@ generated:
   introduction: f7c4e6599091807c
   reading-comments: 3fa91cf370bf30d9
   writing-a-comment: 262b1ada9239b051
-  mentioning-people: 6018157710c8bdce
+  mentioning-people: 627afd6796a46b7d
   replying-to-a-comment: 8e36da25068c9344
   reactions: cacde1dd7cbbac31
   translating-comments: 37ff175bb8b3f76d
@@ -31,9 +31,9 @@ title: Komentarze
 title_source: 355f79f29d7d3c2d
 title_generated: fe6f8513226bdb82
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -80,6 +80,8 @@ Aby powiadomić wszystkich członków grupy, wpisz **@**, zacznij wpisywać nazw
 ![Oatmilk Cooperative wybrane jako wzmianka o grupie](../notifying_people/mentioning_group_2.png)
 
 Wzmianka o osobie nie daje jej dostępu do wątku. Użyj opcji **Zaproś ludzi** na pasku bocznym wątku, jeśli ta osoba nie jest jeszcze członkiem wątku.
+
+Możesz też wpisać **@**, aby dodać bezpośredni link do wątku, nagłówka, komentarza lub grupy bez powiadamiania kogokolwiek. Zobacz [Linkowanie do wątków, nagłówków i grup](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

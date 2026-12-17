@@ -276,6 +276,8 @@ en:
     one_person_will_be_notified: 1 person will be notified
     x_people_will_be_notified: "%{count} people will be notified"
   mention_suggestions:
+    notify: Notify
+    link_to: Link to
     this_thread: This thread
     top_of_thread: Top of thread
     this_group: This group

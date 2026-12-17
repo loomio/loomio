@@ -1,10 +1,10 @@
 ---
 title: Форматирование
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: df6ea96278aa9d65
   attach-file: bb75951d8561d56a
@@ -33,7 +34,7 @@ generated:
   insert-image: cf451d230056640f
   insert-link: 6d159b19c050ce91
   insert-emoji: 702f351481ecbd80
-  headings: 7f8c57ce291f6936
+  headings: 6e79a189a346bf6a
   bold-italicize-strikethrough: f996c2ecdfd9f760
   list: 15941880f5b402ce
   numbered-list: 88f7207b618aa827
@@ -47,6 +48,7 @@ generated:
   add-table: 0b2d7baa712d8647
   markdown: 15326a1aa9e161cf
   rich-text: 2090b998f638bad5
+  linking-to-threads-and-groups: 52d16848f00f312a
 title_source: 29d4198e41d8221a
 title_generated: 65f12809f629d490
 ---
@@ -99,6 +101,24 @@ title_generated: 65f12809f629d490
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Ссылки на ветки, заголовки и группы
+
+Введите **@** в любом месте редактора, чтобы вставить прямую ссылку на другую ветку, определённое место в ветке или страницу группы без отправки уведомлений.
+
+Начните вводить название ветки или группы после **@**, затем выберите нужный вариант из списка.
+
+![Ввод @ для поиска веток и групп для ссылки в редакторе](format_at_link_list.png)
+
+На втором шаге вы можете выбрать начало ветки или группы либо указать конкретный заголовок, опрос, закреплённый элемент или комментарий.
+
+![Выбор заголовка, опроса или комментария внутри выбранной ветки](format_at_link_targets.png)
+
+- Ссылка на ветку или группу вставляется как обычная ссылка и не отправляет уведомления.
+- В списке отображаются только доступные вам ветки и группы из той же организации. В личной ветке отображаются только разделы внутри этой ветки.
+- Ссылка не предоставляет доступ пользователям, у которых ещё нет прав на просмотр целевой ветки или группы.
+
 <!-- translation-section: insert-emoji -->
 
 ## Вставка эмодзи
@@ -111,9 +131,9 @@ title_generated: 65f12809f629d490
 
 ## Заголовки
 
-Используйте **Заголовок 1**, **Заголовок 2** и **Заголовок 3**, чтобы структурировать длинные обсуждения или комментарии.
+Используйте **Заголовок 1**, **Заголовок 2** и **Заголовок 3**, чтобы структурировать длинные обсуждения, описания групп или комментарии.
 
-Комментарии, содержащие **Заголовок 2** или **Заголовок 3**, автоматически добавляются в список **Перейти к** в ветке.
+Заголовки `H1`–`H3` в описании ветки отображаются прямо на боковой панели **Перейти к**, а комментарии с заголовком `H1`–`H3` автоматически добавляются в **Перейти к** в виде ссылок на ключевые этапы. Вы также можете вставить прямую ссылку на любой заголовок в ветке или описании группы, введя **@**.
 
 ![](format_heading.png)
 

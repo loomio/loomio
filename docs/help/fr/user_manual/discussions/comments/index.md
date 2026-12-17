@@ -1,15 +1,15 @@
 ---
 title: Commentaires
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -23,7 +23,7 @@ generated:
   introduction: 14c80a9ea897ad6e
   reading-comments: 02e0151d8db40caf
   writing-a-comment: 8925db26f1e49465
-  mentioning-people: 063b9760a818ef3b
+  mentioning-people: 62e653ae2e2491c1
   replying-to-a-comment: dde0710d986655f4
   reactions: db9f120047431686
   translating-comments: 9d4c773995ce5099
@@ -80,6 +80,8 @@ Pour avertir toutes les personnes du groupe, saisissez **@**, commencez à saisi
 ![Oatmilk Cooperative sélectionné comme mention de groupe](../notifying_people/mentioning_group_2.png)
 
 Mentionner une personne ne lui donne pas accès au fil. Utilisez **Inviter des personnes** dans la barre latérale du fil si elle n’en est pas déjà membre.
+
+Vous pouvez également saisir **@** pour créer un lien direct vers un fil, un titre, un commentaire ou un groupe sans envoyer de notification. Consultez [Créer un lien vers des fils, des titres et des groupes](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

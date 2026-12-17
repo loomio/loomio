@@ -391,6 +391,7 @@ fi:
     unread: Lukematon
     discussion: Keskustelu
     user_guide: Käyttöopas
+    people: Ihmiset
   merge_accounts:
     modal:
       title: Yhdistä tilit
@@ -3390,23 +3391,16 @@ fi:
     invite_people_via_email: kutsua ihmisiä sähköpostitse
   dashboard_welcome:
     title: Tervetuloa Loomioon
-    subtitle: Aloita maksuton kokeilu ryhmällesi tai tutustu ensin henkilökohtaiseen
-      esimerkkiryhmään.
+    subtitle: Aloita maksuton kokeilu ryhmällesi tai tutustu ensin henkilökohtaiseen esimerkkiryhmään.
     trial_title: Aloita maksuton kokeilu
-    trial_body: Luo tila ryhmällesi, kutsu tiimisi tai jäsenesi mukaan ja tee ensimmäinen
-      oikea päätös.
+    trial_body: Luo tila ryhmällesi, kutsu tiimisi tai jäsenesi mukaan ja tee ensimmäinen oikea päätös.
     trial_cta: Aloita maksuton kokeilu
     demo_title: Tutustu henkilökohtaiseen esimerkkiryhmään
-    demo_body: Kokeile äänestämistä, kyselyjen luomista ja ryhmän ylläpitäjän asetuksia
-      omassa yksityisessä kopiossasi.
+    demo_body: Kokeile äänestämistä, kyselyjen luomista ja ryhmän ylläpitäjän asetuksia omassa yksityisessä kopiossasi.
   demo_vote_modal:
     title: Siinä se — äänestäminen on todella näin helppoa.
-    signed_out_body: Tutustut esimerkkiryhmään, joten tätä ääntä ei tallennettu. Luo
-      maksuton tili aloittaaksesi kokeilun oman ryhmäsi kanssa tai kokeillaksesi kaikkea
-      omassa yksityisessä kopiossasi ryhmästä {groupName}.
-    signed_in_body: Haluatko kokeilla oikeasti? Avaa oma yksityinen kopiosi ryhmästä
-      {groupName}, jossa voit äänestää, aloittaa kyselyjä ja testata ryhmän ylläpitäjän
-      työkaluja.
+    signed_out_body: Tutustut esimerkkiryhmään, joten tätä ääntä ei tallennettu. Luo maksuton tili aloittaaksesi kokeilun oman ryhmäsi kanssa tai kokeillaksesi kaikkea omassa yksityisessä kopiossasi ryhmästä {groupName}.
+    signed_in_body: Haluatko kokeilla oikeasti? Avaa oma yksityinen kopiosi ryhmästä {groupName}, jossa voit äänestää, aloittaa kyselyjä ja testata ryhmän ylläpitäjän työkaluja.
     open_private_copy: Avaa oma yksityinen kopioni
     start_trial: Aloita maksuton kokeilu
   dashboard_cards:
@@ -3574,3 +3568,16 @@ fi:
     external_events_count: "%{count} tapahtumaa"
     open_external_event: Avaa tapahtuman linkki
     external_source: Ulkoinen kalenteri
+  mention_suggestions:
+    this_thread: Tämä ketju
+    top_of_thread: Ketjun alku
+    this_group: Tämä ryhmä
+    top_of_group: Ryhmän alku
+    filter_places: Suodata otsikot, kyselyt, kommentit
+    filter_headings: Suodata otsikot
+    headings: Otsikot
+    polls_and_pinned: Kyselyt ja kiinnitetyt
+    comments: Kommentit
+    back: Takaisin
+    notify: Ilmoita
+    link_to: Linkitä

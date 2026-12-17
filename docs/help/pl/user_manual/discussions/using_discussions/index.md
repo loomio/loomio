@@ -4,7 +4,7 @@ sections:
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -23,7 +23,7 @@ generated:
   thread-anatomy: e37ee239e14a76fb
   discussion-context: 333f531302a3c2b4
   notify-people-about-context-changes: d7de220cbd8f8364
-  navigation: 8ac78e6d79592e43
+  navigation: 9b52bb0ba6c9fa1c
   notifications-and-members: c242b47fc3fddf4d
   email-notifications-for-this-thread: 158025b76b12a14a
   invite-people: cbaa4844137dd611
@@ -41,9 +41,9 @@ title: Korzystanie z wątków
 title_source: 99e2d1eb313f35c4
 title_generated: ca2fbfc4b19c0fe3
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -102,13 +102,13 @@ Wątek odnotowuje edycję kontekstu, a wskazane osoby otrzymują Twoje podsumowa
 
 Sekcja **Przejdź do** w prawym panelu bocznym ułatwia poruszanie się po wątku:
 
-- **Start** prowadzi do kontekstu dyskusji.
+- Tytuł wątku na górze prowadzi do kontekstu dyskusji, a pod nim znajdują się nagłówki `H1`–`H3` z kontekstu.
+- Odnośniki do ważnych punktów wątku prowadzą bezpośrednio do przypiętych komentarzy, ankiet i konkluzji.
 - **Nowe dla Ciebie** pojawia się, gdy w wątku są nieprzeczytane elementy.
 - **Najnowsze** pojawia się, gdy poza wczytanymi elementami są nowsze wpisy.
-- Odnośniki do ważnych punktów wątku prowadzą bezpośrednio do istotnych komentarzy, ankiet i konkluzji.
-- **Koniec** prowadzi do najnowszego elementu w wątku.
+- **Dodaj komentarz** oraz **Rozpocznij głosowanie** przenoszą do edytora na dole wątku.
 
-Komentarze z nagłówkiem H2 lub H3, ankiety i propozycje automatycznie pojawiają się jako odnośniki do ważnych punktów wątku. Wybierz dowolny z nich, aby do niego przejść.
+Komentarze z nagłówkiem `H1`–`H3`, ankiety i propozycje automatycznie pojawiają się jako odnośniki do ważnych punktów wątku. Wybierz dowolny element w sekcji **Przejdź do**, aby przejść bezpośrednio do niego.
 
 ![](thread_timeline_1.png)
 

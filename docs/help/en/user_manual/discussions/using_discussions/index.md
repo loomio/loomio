@@ -53,13 +53,13 @@ The thread records that you edited the context, and the people you notify receiv
 
 The **Jump to** section in the right sidebar helps you move through a thread:
 
-- **Start** goes to the discussion context.
+- The thread title at the top goes to the discussion context, followed by `H1`–`H3` headings from the context.
+- Milestone links jump directly to pinned comments, polls, and outcomes.
 - **New to you** appears when the thread has unread activity.
 - **Latest** appears when newer activity exists beyond the loaded items.
-- Milestone links jump directly to important comments, polls, and outcomes.
-- **End** goes to the latest item in the thread.
+- **Add a comment** and **Start a vote** jump to the composer at the bottom of the thread.
 
-Comments with an H2 or H3 heading, polls, and proposals appear as milestone links automatically. Select any milestone to jump to it.
+Comments with an `H1`–`H3` heading, polls, and proposals appear as milestone links automatically. Select any item in **Jump to** to move directly to it.
 
 ![](thread_timeline_1.png)
 

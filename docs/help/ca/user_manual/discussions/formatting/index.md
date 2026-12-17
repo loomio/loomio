@@ -6,7 +6,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -20,6 +20,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: c271bfa7814cb16c
   attach-file: 8d1cdd66ab46816b
@@ -27,7 +28,7 @@ generated:
   insert-image: d9a3f8053c9482fe
   insert-link: 673f40e4a90756bf
   insert-emoji: b3358433aabe1cde
-  headings: f228ffae205bf881
+  headings: e4eefd27beafb043
   bold-italicize-strikethrough: 8ead77e16b3f2a3b
   list: 0e8fb766645a560e
   numbered-list: 10297be4a2f175f8
@@ -41,13 +42,14 @@ generated:
   add-table: 677ca69f3cbc6c5a
   markdown: cbca781075429729
   rich-text: 5e8490770536614a
+  linking-to-threads-and-groups: b8f1e92d5f279d0c
 title: Format
 title_source: 29d4198e41d8221a
 title_generated: 2f343666aaa88c44
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 needs_review:
   code-block: use "Bloqueig" instead of "Bloc" for "block"
@@ -101,6 +103,24 @@ Comprova els permisos de compartició de qualsevol document extern perquè els p
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Enllaçar a fils, encapçalaments i grups
+
+Escriu **@** en qualsevol lloc de l'editor per enllaçar directament a un altre fil, a un punt concret d'un fil o a la pàgina d'un grup sense notificar ningú.
+
+Comença a escriure el títol d'un fil o el nom d'un grup després de **@** i selecciona'l de la llista.
+
+![Escriure @ per cercar fils i grups per enllaçar a l'editor](format_at_link_list.png)
+
+Un segon pas et permet triar l'inici del fil o del grup, o concretar l'enllaç a un encapçalament, una enquesta, un element fixat o un comentari.
+
+![Triar un encapçalament, una enquesta o un comentari dins d'un fil seleccionat](format_at_link_targets.png)
+
+- Enllaçar a un fil o grup insereix un enllaç estàndard i no envia notificacions.
+- Només apareixen a la llista els fils i grups de la mateixa organització que pots veure. En un fil directe, només apareixen punts dins d'aquell mateix fil.
+- Enllaçar no dona accés a les persones que encara no poden veure el fil o el grup de destinació.
+
 <!-- translation-section: insert-emoji -->
 
 ## Insereix un emoji
@@ -113,9 +133,9 @@ Tria la icona de la cara somrient per triar un emoji.
 
 ## Encapçalaments
 
-Fes servir **Encapçalament 1**, **Encapçalament 2** i **Encapçalament 3** per estructurar discussions o comentaris llargs.
+Fes servir **Encapçalament 1**, **Encapçalament 2** i **Encapçalament 3** per estructurar discussions llargues, descripcions de grups o comentaris.
 
-Els comentaris que inclouen un **Encapçalament 2** o un **Encapçalament 3** s'afegeixen automàticament a la llista **Salta a** del fil.
+Els encapçalaments `H1`–`H3` del context d'un fil apareixen directament a la barra lateral **Salta a**, i els comentaris que inclouen un encapçalament `H1`–`H3` s'afegeixen automàticament a **Salta a** com a enllaços de fita. També pots enllaçar directament a qualsevol encapçalament d'un fil o d'una descripció de grup escrivint **@**.
 
 ![](format_heading.png)
 

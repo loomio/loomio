@@ -1,16 +1,16 @@
 ---
 title: Threads gebruiken
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: f774e623d45da1be
   discussion-context: 1e001171cb6a7074
   notify-people-about-context-changes: f977f7cb4df5d70f
-  navigation: a0083ec46fc9eeec
+  navigation: 9dc390156390b55c
   notifications-and-members: af9ab8968b82eb3e
   email-notifications-for-this-thread: f3a0414376657dd2
   invite-people: c9701f842a8b34c9
@@ -104,13 +104,13 @@ De thread legt vast dat je de context hebt bewerkt en de mensen die je een meldi
 
 Het onderdeel **Spring naar** in de rechterzijbalk helpt je door een thread te navigeren:
 
-- **Start** gaat naar de discussiecontext.
+- De threadtitel bovenaan gaat naar de discussiecontext, gevolgd door `H1`–`H3`-koppen uit de context.
+- Mijlpaallinks gaan rechtstreeks naar vastgezette reacties, peilingen en conclusies.
 - **Nieuw voor jou** verschijnt wanneer de thread ongelezen activiteit bevat.
 - **Laatste** verschijnt wanneer er nieuwere activiteit is dan de geladen items.
-- Mijlpaallinks gaan rechtstreeks naar belangrijke reacties, peilingen en conclusies.
-- **Einde** gaat naar het laatste item in de thread.
+- **Voeg een opmerking toe** en **Start een stemming** gaan naar het tekstvak onderaan de thread.
 
-Reacties met een H2- of H3-kop, peilingen en voorstellen verschijnen automatisch als mijlpaallinks. Selecteer een mijlpaal om er rechtstreeks naartoe te gaan.
+Reacties met een `H1`–`H3`-kop, peilingen en voorstellen verschijnen automatisch als mijlpaallinks. Selecteer een item in **Spring naar** om er rechtstreeks naartoe te gaan.
 
 ![](thread_timeline_1.png)
 

@@ -399,6 +399,7 @@ fr:
     unread: Non lu
     discussion: Discussion
     user_guide: Guide de l'utilisateur
+    people: Personnes
   merge_accounts:
     modal:
       title: Fusionner les comptes
@@ -3435,23 +3436,16 @@ fr:
     invite_people_via_email: inviter des personnes par e-mail
   dashboard_welcome:
     title: Bienvenue sur Loomio
-    subtitle: Démarrez un essai gratuit pour votre groupe ou explorez d'abord un groupe
-      d'exemple personnel.
+    subtitle: Démarrez un essai gratuit pour votre groupe ou explorez d'abord un groupe d'exemple personnel.
     trial_title: Démarrer un essai gratuit
-    trial_body: Créez un espace pour votre groupe, invitez vos membres et prenez votre
-      première vraie décision.
+    trial_body: Créez un espace pour votre groupe, invitez vos membres et prenez votre première vraie décision.
     trial_cta: Démarrer un essai gratuit
     demo_title: Explorer un groupe d'exemple personnel
-    demo_body: Testez les votes, les sondages et les paramètres d'administration dans
-      votre propre copie privée.
+    demo_body: Testez les votes, les sondages et les paramètres d'administration dans votre propre copie privée.
   demo_vote_modal:
     title: Et voilà — voter est vraiment aussi simple que ça.
-    signed_out_body: Vous explorez un groupe d'exemple, ce vote n'a donc pas été enregistré.
-      Créez un compte gratuit pour démarrer un essai avec votre groupe ou tout essayer
-      dans une copie privée de {groupName}.
-    signed_in_body: Envie d'essayer pour de vrai ? Ouvrez votre propre copie privée
-      de {groupName} pour voter, lancer des sondages et tester les outils d'administration
-      du groupe.
+    signed_out_body: Vous explorez un groupe d'exemple, ce vote n'a donc pas été enregistré. Créez un compte gratuit pour démarrer un essai avec votre groupe ou tout essayer dans une copie privée de {groupName}.
+    signed_in_body: Envie d'essayer pour de vrai ? Ouvrez votre propre copie privée de {groupName} pour voter, lancer des sondages et tester les outils d'administration du groupe.
     open_private_copy: Ouvrir ma copie privée
     start_trial: Démarrer un essai gratuit
   dashboard_cards:
@@ -3619,3 +3613,16 @@ fr:
     external_events_count: "%{count} événements"
     open_external_event: Ouvrir le lien de l'événement
     external_source: Calendrier externe
+  mention_suggestions:
+    this_thread: Ce fil
+    top_of_thread: Haut du fil
+    this_group: Ce groupe
+    top_of_group: Haut du groupe
+    filter_places: Filtrer titres, sondages, commentaires
+    filter_headings: Filtrer les titres
+    headings: Titres
+    polls_and_pinned: Sondages et épinglés
+    comments: Commentaires
+    back: Retour
+    notify: Notifier
+    link_to: Lier à

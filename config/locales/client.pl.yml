@@ -391,6 +391,7 @@ pl:
     unread: Niewykształcony
     discussion: Dyskusja
     user_guide: Instrukcja obsługi
+    people: Osoby
   merge_accounts:
     modal:
       title: Połącz konta
@@ -3417,23 +3418,16 @@ pl:
     invite_people_via_email: zapraszać osoby e-mailem
   dashboard_welcome:
     title: Witamy w Loomio
-    subtitle: Rozpocznij bezpłatny okres próbny dla swojej grupy lub najpierw poznaj
-      własną grupę przykładową.
+    subtitle: Rozpocznij bezpłatny okres próbny dla swojej grupy lub najpierw poznaj własną grupę przykładową.
     trial_title: Rozpocznij bezpłatny okres próbny
-    trial_body: Stwórz przestrzeń dla swojej grupy, zaproś członków i podejmijcie pierwszą
-      prawdziwą decyzję.
+    trial_body: Stwórz przestrzeń dla swojej grupy, zaproś członków i podejmijcie pierwszą prawdziwą decyzję.
     trial_cta: Rozpocznij bezpłatny okres próbny
     demo_title: Poznaj własną grupę przykładową
-    demo_body: Wypróbuj głosowanie, tworzenie ankiet i ustawienia administratora grupy
-      we własnej prywatnej kopii.
+    demo_body: Wypróbuj głosowanie, tworzenie ankiet i ustawienia administratora grupy we własnej prywatnej kopii.
   demo_vote_modal:
     title: To wszystko — głosowanie naprawdę jest takie proste.
-    signed_out_body: Przeglądasz grupę przykładową, więc ten głos nie został zapisany.
-      Utwórz darmowe konto, aby rozpocząć okres próbny ze swoją grupą lub wypróbować
-      wszystko w prywatnej kopii {groupName}.
-    signed_in_body: Chcesz wypróbować to naprawdę? Otwórz własną prywatną kopię {groupName},
-      w której możesz głosować, tworzyć ankiety i testować narzędzia administratora
-      grupy.
+    signed_out_body: Przeglądasz grupę przykładową, więc ten głos nie został zapisany. Utwórz darmowe konto, aby rozpocząć okres próbny ze swoją grupą lub wypróbować wszystko w prywatnej kopii {groupName}.
+    signed_in_body: Chcesz wypróbować to naprawdę? Otwórz własną prywatną kopię {groupName}, w której możesz głosować, tworzyć ankiety i testować narzędzia administratora grupy.
     open_private_copy: Otwórz moją prywatną kopię
     start_trial: Rozpocznij bezpłatny okres próbny
   dashboard_cards:
@@ -3601,3 +3595,16 @@ pl:
     external_events_count: 'Wydarzenia: %{count}'
     open_external_event: Otwórz link do wydarzenia
     external_source: Zewnętrzny kalendarz
+  mention_suggestions:
+    this_thread: Ten wątek
+    top_of_thread: Początek wątku
+    this_group: Ta grupa
+    top_of_group: Początek grupy
+    filter_places: Filtruj nagłówki, ankiety, komentarze
+    filter_headings: Filtruj nagłówki
+    headings: Nagłówki
+    polls_and_pinned: Ankiety i przypięte
+    comments: Komentarze
+    back: Wstecz
+    notify: Powiadom
+    link_to: Link do

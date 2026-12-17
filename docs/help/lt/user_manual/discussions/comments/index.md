@@ -3,7 +3,7 @@ sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -17,7 +17,7 @@ generated:
   introduction: c99bd9442c2b911f
   reading-comments: 781ce4fe3ed744a9
   writing-a-comment: f3b4027720b525e1
-  mentioning-people: bb2689a55822421a
+  mentioning-people: cadfd587390065e4
   replying-to-a-comment: be4827ca21804879
   reactions: 464b059467c89ef8
   translating-comments: 61f9de483e122d6d
@@ -32,8 +32,8 @@ title_source: 355f79f29d7d3c2d
 title_generated: 8ed5f3b3a9401208
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -80,6 +80,8 @@ Kad praneštum visiems grupės nariams, įvesk **@**, pradėk rašyti grupės pa
 ![„Oatmilk Cooperative“ pasirinkta kaip grupės paminėjimas](../notifying_people/mentioning_group_2.png)
 
 Žmogaus paminėjimas nesuteikia jam prieigos prie gijos. Jei jis dar nėra gijos narys, naudok **Pakviesti žmones** gijos šoninėje juostoje.
+
+Taip pat gali įvesti **@**, kad pridėtum tiesioginę nuorodą į giją, antraštę, komentarą ar grupę niekam nepranešant. Žr. [Nuorodos į gijas, antraštes ir grupes](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

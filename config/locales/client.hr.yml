@@ -391,6 +391,7 @@ hr:
     unread: Nepročitano
     discussion: Rasprava
     user_guide: Vodič za korisnike
+    people: Ljudi
   merge_accounts:
     modal:
       title: Spajanje računa
@@ -3391,23 +3392,16 @@ hr:
     invite_people_via_email: pozivati osobe e-poštom
   dashboard_welcome:
     title: Dobro došli u Loomio
-    subtitle: Započnite besplatno probno razdoblje za svoju grupu ili prvo istražite
-      osobnu oglednu grupu.
+    subtitle: Započnite besplatno probno razdoblje za svoju grupu ili prvo istražite osobnu oglednu grupu.
     trial_title: Započni besplatno probno razdoblje
-    trial_body: Stvorite prostor za svoju grupu, pozovite suradnike ili članove i donesite
-      prvu stvarnu odluku.
+    trial_body: Stvorite prostor za svoju grupu, pozovite suradnike ili članove i donesite prvu stvarnu odluku.
     trial_cta: Započni besplatno probno razdoblje
     demo_title: Istraži osobnu oglednu grupu
-    demo_body: Isprobajte glasanje, pokretanje anketa i postavke administratora grupe
-      u vlastitoj privatnoj kopiji.
+    demo_body: Isprobajte glasanje, pokretanje anketa i postavke administratora grupe u vlastitoj privatnoj kopiji.
   demo_vote_modal:
     title: To je to — glasanje je stvarno tako jednostavno.
-    signed_out_body: Istražujete oglednu grupu pa ovaj glas nije spremljen. Izradite
-      besplatan račun kako biste započeli probu sa svojom grupom ili sve isprobali u
-      privatnoj kopiji grupe {groupName}.
-    signed_in_body: Želite li isprobati za ozbiljno? Otvorite vlastitu privatnu kopiju
-      grupe {groupName} u kojoj možete glasati, pokretati ankete i testirati alate administratora
-      grupe.
+    signed_out_body: Istražujete oglednu grupu pa ovaj glas nije spremljen. Izradite besplatan račun kako biste započeli probu sa svojom grupom ili sve isprobali u privatnoj kopiji grupe {groupName}.
+    signed_in_body: Želite li isprobati za ozbiljno? Otvorite vlastitu privatnu kopiju grupe {groupName} u kojoj možete glasati, pokretati ankete i testirati alate administratora grupe.
     open_private_copy: Otvori moju privatnu kopiju
     start_trial: Započni besplatno probno razdoblje
   dashboard_cards:
@@ -3575,3 +3569,16 @@ hr:
     external_events_count: "%{count} događaja"
     open_external_event: Otvorite poveznicu događaja
     external_source: Vanjski kalendar
+  mention_suggestions:
+    this_thread: Ova nit
+    top_of_thread: Vrh niti
+    this_group: Ova grupa
+    top_of_group: Vrh grupe
+    filter_places: Filtrirajte naslove, ankete, komentare
+    filter_headings: Filtrirajte naslove
+    headings: Naslovi
+    polls_and_pinned: Ankete i prikvačeno
+    comments: Komentari
+    back: Natrag
+    notify: Obavijestite
+    link_to: Povežite s

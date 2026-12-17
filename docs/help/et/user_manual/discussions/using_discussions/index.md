@@ -4,7 +4,7 @@ sections:
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -23,7 +23,7 @@ generated:
   thread-anatomy: 1bcec54252c528c7
   discussion-context: 25a738fd4f77032b
   notify-people-about-context-changes: 267308011f34a1f5
-  navigation: f11683c76984f757
+  navigation: 4ae8518aa05efb0b
   notifications-and-members: c6e606687d14d772
   email-notifications-for-this-thread: 6348c554fcb5f5ce
   invite-people: a7ea679708e22dd2
@@ -42,8 +42,8 @@ title_source: 99e2d1eb313f35c4
 title_generated: 4a5a7e2d0504ad5c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -102,13 +102,13 @@ Lõim salvestab, et muutsid konteksti, ja sinu valitud inimesed saavad sinu kokk
 
 Paremal külgribal asuv jaotis **Liigu kohta** aitab sul lõimes liikuda:
 
-- **Algus** viib arutelu konteksti juurde.
+- Ülaosas olev lõime pealkiri viib arutelu konteksti juurde, millele järgnevad konteksti `H1`–`H3` pealkirjad.
+- Verstapostide lingid viivad otse kinnitatud kommentaaride, hääletuste ja järelduste juurde.
 - **Sulle uued** ilmub siis, kui lõimes on lugemata tegevust.
 - **Viimased** ilmub siis, kui laaditud kirjetest edasi on uuemat tegevust.
-- Verstapostide lingid viivad otse oluliste kommentaaride, hääletuste ja järelduste juurde.
-- **Lõpp** viib lõime uusima kirje juurde.
+- **Lisa kommentaar** ja **Alusta hääletust** viivad lõime allosas oleva koostaja juurde.
 
-H2- või H3-pealkirjaga kommentaarid, hääletused ja ettepanekud ilmuvad verstapostide linkidena automaatselt. Vali ükskõik milline verstapost, et selle juurde liikuda.
+`H1`–`H3` pealkirjaga kommentaarid, hääletused ja ettepanekud ilmuvad verstapostide linkidena automaatselt. Vali jaotises **Liigu kohta** ükskõik milline kirje, et otse selle juurde liikuda.
 
 ![](thread_timeline_1.png)
 

@@ -1,10 +1,10 @@
 ---
 title: 書式設定
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: 8a22a22dbf517d63
   attach-file: 4b9db7ff2637ec2a
@@ -33,7 +34,7 @@ generated:
   insert-image: bc466bdacb6e98e9
   insert-link: 83f76fb5a66d208c
   insert-emoji: f39a66a9eaed8fc4
-  headings: 63328faba2891062
+  headings: e41704408f4bc142
   bold-italicize-strikethrough: b556335be5005db9
   list: 6ad9c1d735712a5e
   numbered-list: 90c6bd1c810fe703
@@ -47,6 +48,7 @@ generated:
   add-table: '079dd692d530d403'
   markdown: 9cf911cb8279328d
   rich-text: 0c2d55e86880ce49
+  linking-to-threads-and-groups: cc894af9e95a3abd
 title_source: 29d4198e41d8221a
 title_generated: 7a32dd7be63ea4ca
 ---
@@ -99,6 +101,24 @@ title_generated: 7a32dd7be63ea4ca
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### スレッド、見出し、グループへのリンク
+
+エディターの任意の場所で **@** を入力すると、誰にも通知を送ることなく、別のスレッド、スレッド内の特定の場所、またはグループページへ直接リンクできます。
+
+**@** の後にスレッドのタイトルやグループ名を入力し、一覧から選択します。
+
+![エディターで @ を入力してリンク先のスレッドやグループを検索している画面](format_at_link_list.png)
+
+次のステップでは、スレッドやグループの先頭を選択するか、見出し、アンケート、ピン留めされた項目、コメントなどにリンク先を絞り込めます。
+
+![選択したスレッド内の見出し、アンケート、またはコメントを選んでいる画面](format_at_link_targets.png)
+
+- スレッドやグループへのリンクは通常のリンクとして挿入され、通知は送信されません。
+- 一覧に表示されるのは、同じ組織内で閲覧権限のあるスレッドとグループのみです。ダイレクトスレッドでは、そのスレッド内の場所のみが表示されます。
+- リンクを作成しても、リンク先のスレッドやグループをもともと閲覧できない人にアクセス権が付与されることはありません。
+
 <!-- translation-section: insert-emoji -->
 
 ## 絵文字を挿入
@@ -111,9 +131,9 @@ title_generated: 7a32dd7be63ea4ca
 
 ## 見出し
 
-**見出し1**、**見出し2**、**見出し 3**を使うと、長いディスカッションやコメントの文章を整理できます。
+**見出し1**、**見出し2**、**見出し 3**を使うと、長いディスカッション、グループの説明、またはコメントの文章を整理できます。
 
-**見出し2**または**見出し 3**を含むコメントは、スレッドの**ジャンプ**リストに自動的に追加されます。
+スレッドの背景説明にある `H1`–`H3` の見出しは**ジャンプ**サイドバーに直接表示され、`H1`–`H3` の見出しを含むコメントはマイルストーンリンクとして**ジャンプ**に自動的に追加されます。また、**@** を入力して、スレッドやグループの説明にある任意の見出しへ直接リンクすることもできます。
 
 ![](format_heading.png)
 

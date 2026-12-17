@@ -391,6 +391,7 @@ ca:
     unread: No llegit
     discussion: Discussió
     user_guide: Guia de l'usuari
+    people: Persones
   merge_accounts:
     modal:
       title: Combina comptes
@@ -3417,22 +3418,16 @@ ca:
     invite_people_via_email: convidar persones per correu
   dashboard_welcome:
     title: Us donem la benvinguda a Loomio
-    subtitle: Comenceu una prova gratuïta per al vostre grup o exploreu primer un grup
-      d'exemple personal.
+    subtitle: Comenceu una prova gratuïta per al vostre grup o exploreu primer un grup d'exemple personal.
     trial_title: Comença una prova gratuïta
-    trial_body: Creeu un espai per al vostre grup, convideu els membres i preneu la
-      primera decisió real.
+    trial_body: Creeu un espai per al vostre grup, convideu els membres i preneu la primera decisió real.
     trial_cta: Comença una prova gratuïta
     demo_title: Explora un grup d'exemple personal
-    demo_body: Proveu de votar, iniciar enquestes i configurar l'administració del grup
-      en la vostra còpia privada.
+    demo_body: Proveu de votar, iniciar enquestes i configurar l'administració del grup en la vostra còpia privada.
   demo_vote_modal:
     title: 'Ja està: votar és realment així de fàcil.'
-    signed_out_body: Esteu explorant un grup d'exemple, així que aquest vot no s'ha
-      desat. Creeu un compte gratuït per començar una prova amb el vostre grup o provar-ho
-      tot en una còpia privada de {groupName}.
-    signed_in_body: Voleu provar-ho de debò? Obriu la vostra còpia privada de {groupName}
-      on podreu votar, iniciar enquestes i provar les eines d'administració del grup.
+    signed_out_body: Esteu explorant un grup d'exemple, així que aquest vot no s'ha desat. Creeu un compte gratuït per començar una prova amb el vostre grup o provar-ho tot en una còpia privada de {groupName}.
+    signed_in_body: Voleu provar-ho de debò? Obriu la vostra còpia privada de {groupName} on podreu votar, iniciar enquestes i provar les eines d'administració del grup.
     open_private_copy: Obre la meva còpia privada
     start_trial: Comença una prova gratuïta
   dashboard_cards:
@@ -3600,3 +3595,16 @@ ca:
     external_events_count: "%{count} esdeveniments"
     open_external_event: Obre l'enllaç de l'esdeveniment
     external_source: Calendari extern
+  mention_suggestions:
+    this_thread: Aquest fil
+    top_of_thread: Inici del fil
+    this_group: Aquest grup
+    top_of_group: Inici del grup
+    filter_places: Filtra encapçalaments, enquestes, comentaris
+    filter_headings: Filtra encapçalaments
+    headings: Encapçalaments
+    polls_and_pinned: Enquestes i fixats
+    comments: Comentaris
+    back: Enrere
+    notify: Notifica
+    link_to: Enllaça a

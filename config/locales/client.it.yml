@@ -399,6 +399,7 @@ it:
     unread: Non letto
     discussion: Discussione
     user_guide: Guida per l'utente
+    people: Persone
   merge_accounts:
     modal:
       title: Unisci account
@@ -3418,23 +3419,16 @@ it:
     invite_people_via_email: invitare persone via email
   dashboard_welcome:
     title: Benvenuto su Loomio
-    subtitle: Avvia una prova gratuita per il tuo gruppo oppure esplora prima un gruppo
-      di esempio personale.
+    subtitle: Avvia una prova gratuita per il tuo gruppo oppure esplora prima un gruppo di esempio personale.
     trial_title: Avvia una prova gratuita
-    trial_body: Crea uno spazio per il tuo gruppo, invita i membri e prendete la vostra
-      prima vera decisione.
+    trial_body: Crea uno spazio per il tuo gruppo, invita i membri e prendete la vostra prima vera decisione.
     trial_cta: Avvia una prova gratuita
     demo_title: Esplora un gruppo di esempio personale
-    demo_body: Prova a votare, avviare sondaggi e gestire le impostazioni di amministrazione
-      nella tua copia privata.
+    demo_body: Prova a votare, avviare sondaggi e gestire le impostazioni di amministrazione nella tua copia privata.
   demo_vote_modal:
     title: Tutto qui — votare è davvero così facile.
-    signed_out_body: Stai esplorando un gruppo di esempio, quindi questo voto non è
-      stato salvato. Crea un account gratuito per avviare una prova con il tuo gruppo
-      o provare tutto in una copia privata di {groupName}.
-    signed_in_body: Vuoi provarlo davvero? Apri la tua copia privata di {groupName},
-      dove puoi votare, avviare sondaggi e testare gli strumenti di amministrazione
-      del gruppo.
+    signed_out_body: Stai esplorando un gruppo di esempio, quindi questo voto non è stato salvato. Crea un account gratuito per avviare una prova con il tuo gruppo o provare tutto in una copia privata di {groupName}.
+    signed_in_body: Vuoi provarlo davvero? Apri la tua copia privata di {groupName}, dove puoi votare, avviare sondaggi e testare gli strumenti di amministrazione del gruppo.
     open_private_copy: Apri la mia copia privata
     start_trial: Avvia una prova gratuita
   dashboard_cards:
@@ -3602,3 +3596,16 @@ it:
     external_events_count: "%{count} eventi"
     open_external_event: Apri link dell'evento
     external_source: Calendario esterno
+  mention_suggestions:
+    this_thread: Questa conversazione
+    top_of_thread: Inizio conversazione
+    this_group: Questo gruppo
+    top_of_group: Inizio gruppo
+    filter_places: Filtra titoli, sondaggi, commenti
+    filter_headings: Filtra titoli
+    headings: Titoli
+    polls_and_pinned: Sondaggi e fissati
+    comments: Commenti
+    back: Indietro
+    notify: Notifica
+    link_to: Collega a

@@ -4,7 +4,7 @@ sections:
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -23,7 +23,7 @@ generated:
   thread-anatomy: bf475ec2dfb1e0c7
   discussion-context: 73e8da4f93a47874
   notify-people-about-context-changes: 96efb604c46dd7ca
-  navigation: e5920357185e74e7
+  navigation: 15cbd6d7380bfddf
   notifications-and-members: 0f1be1c3faab1220
   email-notifications-for-this-thread: c24cc9d7e1c6423f
   invite-people: a8ec59e43a4b7a49
@@ -41,9 +41,9 @@ title: Používání vláken
 title_source: 99e2d1eb313f35c4
 title_generated: 304364f6a63f25fd
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -102,13 +102,13 @@ Ve vlákně se zaznamená úprava kontextu a lidé, které upozorníš, dostanou
 
 Sekce **Přejít na** v pravém postranním panelu ti pomůže procházet vlákno:
 
-- **Začít** přejde na kontext diskuse.
-- **Nové pro tebe** se zobrazí, když vlákno obsahuje nepřečtenou aktivitu.
+- Název vlákna nahoře přejde na kontext diskuse, za ním následují nadpisy `H1`–`H3` z kontextu.
+- Odkazy na milníky přejdou přímo na připnuté komentáře, ankety a závěry.
+- **Pro tebe nové** se zobrazí, když vlákno obsahuje nepřečtenou aktivitu.
 - **Nejnovější** se zobrazí, když existuje novější aktivita než načtené položky.
-- Odkazy na milníky přejdou přímo na důležité komentáře, ankety a závěry.
-- **Konec** přejde na nejnovější položku ve vlákně.
+- **Přidat komentář** a **Zahájit hlasování** přejdou na editor ve spodní části vlákna.
 
-Komentáře s nadpisem H2 nebo H3, ankety a návrhy se automaticky zobrazují jako odkazy na milníky. Vyber libovolný milník a přejdi na něj.
+Komentáře s nadpisem `H1`–`H3`, ankety a návrhy se automaticky zobrazují jako odkazy na milníky. Vyber libovolnou položku v sekci **Přejít na** a přejdi přímo na ni.
 
 ![](thread_timeline_1.png)
 

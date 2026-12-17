@@ -1,10 +1,10 @@
 ---
 title: Фарматаванне
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: 023e763b940a6ba9
   attach-file: d32c8794c223be7a
@@ -33,7 +34,7 @@ generated:
   insert-image: 286e2ad5e34ddc8d
   insert-link: 279fe7be407d7cd2
   insert-emoji: 45a7e5849ae20263
-  headings: 3df34d9d42ce5ed9
+  headings: e9be2739c0bf2f49
   bold-italicize-strikethrough: adecc29c7afc1477
   list: c1f4b2d5cb958baf
   numbered-list: 1bbb9152d4b94a7f
@@ -47,6 +48,7 @@ generated:
   add-table: 2469265733618ca3
   markdown: 1ed258483e46cdae
   rich-text: b069a576bdfd49c2
+  linking-to-threads-and-groups: a9ef47efa50546da
 title_source: 29d4198e41d8221a
 title_generated: d3d09eaf6040ff72
 needs_review:
@@ -101,6 +103,24 @@ needs_review:
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Спасылкі на тэмы, загалоўкі і групы
+
+Увядзіце **@** у любым месцы рэдактара, каб уставіць прамую спасылку на іншую тэму, пэўнае месца ў тэме або старонку групы без адпраўкі апавяшчэнняў.
+
+Пачніце ўводзіць назву тэмы або групы пасля **@**, а затым выберыце яе са спіса.
+
+![Увод @ для пошуку тэм і груп для ўстаўкі спасылкі ў рэдактары](format_at_link_list.png)
+
+На другім кроку вы можаце выбраць пачатак тэмы або групы, альбо ўдакладніць спасылку да загалоўка, апытання, замацаванага элемента ці каментарыя.
+
+![Выбар загалоўка, апытання або каментарыя ўнутры выбранай тэмы](format_at_link_targets.png)
+
+- Спасылка на тэму або групу ўстаўляецца як звычайная спасылка і не адпраўляе апавяшчэнні.
+- У спісе паказваюцца толькі тыя тэмы і групы ў той жа арганізацыі, якія вы можаце праглядаць. У прамой тэме паказваюцца толькі месцы ў межах гэтай тэмы.
+- Устаўка спасылкі не дае доступу людзям, якія яшчэ не маюць права праглядаць мэтавую тэму або групу.
+
 <!-- translation-section: insert-emoji -->
 
 ## Уставіць эмодзі
@@ -113,9 +133,9 @@ needs_review:
 
 ## Загалоўкі
 
-Выкарыстоўвайце **Загаловак 1**, **Загаловак 2** і **Загаловак 3**, каб упарадкаваць доўгія абмеркаванні або каментарыі.
+Выкарыстоўвайце **Загаловак 1**, **Загаловак 2** і **Загаловак 3**, каб упарадкаваць доўгія абмеркаванні, апісанні груп або каментарыі.
 
-Каментарыі, якія змяшчаюць **Загаловак 2** або **Загаловак 3**, аўтаматычна дадаюцца ў спіс **Перайсці да** ў тэме.
+Загалоўкі `H1`–`H3` у кантэксце тэмы адлюстроўваюцца непасрэдна на бакавой панэлі **Перайсці да**, а каментарыі, якія змяшчаюць загаловак `H1`–`H3`, аўтаматычна дадаюцца ў **Перайсці да** як ключавыя спасылкі. Вы таксама можаце ўставіць прамую спасылку на любы загаловак у тэме або апісанні групы, увёўшы **@**.
 
 ![](format_heading.png)
 

@@ -1,15 +1,15 @@
 ---
 title: Kommentare
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -23,7 +23,7 @@ generated:
   introduction: 3889ac8209ce9804
   reading-comments: 1770eba62e5d9de1
   writing-a-comment: 0634fe03820a9f4e
-  mentioning-people: 9b0f53f62cfa9b2a
+  mentioning-people: 40fe05c7db70010e
   replying-to-a-comment: 2a57b7c52ea8ef9a
   reactions: cd977e062e4dfb5d
   translating-comments: 28f7a6a8a8dfb9d2
@@ -80,6 +80,8 @@ Um alle in der Gruppe zu benachrichtigen, gib **@** ein, beginne den Gruppenname
 ![Oatmilk Cooperative als Gruppenerwähnung ausgewählt](../notifying_people/mentioning_group_2.png)
 
 Eine Erwähnung gibt der erwähnten Person keinen Zugriff auf den Thread. Verwende **Leute einladen** in der Seitenleiste des Threads, wenn sie noch kein Mitglied des Threads ist.
+
+Du kannst auch **@** eingeben, um direkt auf einen Thread, eine Überschrift, einen Kommentar oder eine Gruppe zu verlinken, ohne jemanden zu benachrichtigen. Siehe [Auf Threads, Überschriften und Gruppen verlinken](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

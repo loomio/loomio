@@ -416,6 +416,7 @@ zh_CN:
     unread: 未读
     discussion: 讨论
     user_guide: 用户指南
+    people: 人员
   merge_accounts:
     modal:
       title: 合并账户
@@ -3491,3 +3492,16 @@ zh_CN:
     external_events_count: "%{count} 个活动"
     open_external_event: 打开活动链接
     external_source: 外部日历
+  mention_suggestions:
+    this_thread: 此帖子
+    top_of_thread: 帖子顶部
+    this_group: 此群组
+    top_of_group: 群组顶部
+    filter_places: 筛选标题、投票、评论
+    filter_headings: 筛选标题
+    headings: 标题
+    polls_and_pinned: 投票和置顶
+    comments: 评论
+    back: 返回
+    notify: 通知
+    link_to: 链接到

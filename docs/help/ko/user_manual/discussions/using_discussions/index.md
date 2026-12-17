@@ -4,7 +4,7 @@ sections:
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -23,7 +23,7 @@ generated:
   thread-anatomy: 3bd0caa4a05092de
   discussion-context: 8fa7acfafef13f5a
   notify-people-about-context-changes: b85658d66fef86e2
-  navigation: ce4cc2290e6cbd29
+  navigation: 779b0664d65c68c2
   notifications-and-members: 3dde6822299bd33f
   email-notifications-for-this-thread: 2c67e6e11a5b4f35
   invite-people: b24eebad3d055fb3
@@ -41,9 +41,9 @@ title: 스레드 사용하기
 title_source: 99e2d1eb313f35c4
 title_generated: f9f56e0b6f80016d
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**동의**" for "**Agree**"; check the interface label "**기권**" for "**Abstain**"
@@ -104,13 +104,13 @@ needs_review:
 
 오른쪽 사이드바의 **바로 이동** 영역에서 스레드 내의 원하는 위치로 이동할 수 있습니다.
 
-- **시작**을 선택하면 토론 배경으로 이동합니다.
+- 맨 위의 스레드 제목을 선택하면 토론 배경으로 이동하며, 그 아래에 배경의 `H1`–`H3` 제목이 이어집니다.
+- 주요 항목 링크를 선택하면 고정된 댓글, 투표, 결론으로 바로 이동합니다.
 - **아직 안 본 내용**은 스레드에 읽지 않은 활동이 있을 때 표시됩니다.
 - **최신**은 현재 불러온 항목보다 더 새로운 활동이 있을 때 표시됩니다.
-- 주요 항목 링크를 선택하면 중요한 댓글, 투표, 결론으로 바로 이동합니다.
-- **끝**을 선택하면 스레드의 마지막 항목으로 이동합니다.
+- **댓글 추가**와 **투표 시작**을 선택하면 스레드 하단의 작성 영역으로 바로 이동합니다.
 
-H2 또는 H3 제목이 포함된 댓글, 투표, 제안은 주요 항목 링크에 자동으로 추가됩니다. 주요 항목을 선택하면 해당 위치로 바로 이동합니다.
+`H1`–`H3` 제목이 포함된 댓글, 투표, 제안은 주요 항목 링크에 자동으로 추가됩니다. **바로 이동**에서 원하는 항목을 선택하면 해당 위치로 바로 이동합니다.
 
 ![](thread_timeline_1.png)
 

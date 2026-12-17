@@ -427,6 +427,7 @@ nb:
     formatting_help:
       label: Formatering
       title: Lær å bruke Markdown til å formatere teksten din
+    people: Personer
   merge_accounts:
     email_may_belong_to_another_account: Hvis denne adressen tilhører en annen konto, kan du slå sammen kontoene
     modal:
@@ -1518,22 +1519,16 @@ nb:
     country_disclaimer: Land er basert på brukerens IP-adresse og er ikke særlig nøyaktig. Bruk dette kun som en grov pekepinn.
   dashboard_welcome:
     title: Velkommen til Loomio
-    subtitle: Start en gratis prøveperiode for gruppen din, eller utforsk en personlig
-      eksempelgruppe først.
+    subtitle: Start en gratis prøveperiode for gruppen din, eller utforsk en personlig eksempelgruppe først.
     trial_title: Start en gratis prøveperiode
-    trial_body: Opprett et rom for gruppen din, inviter medlemmene og ta deres første
-      virkelige beslutning.
+    trial_body: Opprett et rom for gruppen din, inviter medlemmene og ta deres første virkelige beslutning.
     trial_cta: Start en gratis prøveperiode
     demo_title: Utforsk en personlig eksempelgruppe
-    demo_body: Prøv å stemme, opprette avstemninger og teste gruppeadministratorinnstillinger
-      i din egen private kopi.
+    demo_body: Prøv å stemme, opprette avstemninger og teste gruppeadministratorinnstillinger i din egen private kopi.
   demo_vote_modal:
     title: Så enkelt er det faktisk å stemme.
-    signed_out_body: Du utforsker en eksempelgruppe, så denne stemmen ble ikke lagret.
-      Opprett en gratis konto for å starte en prøveperiode med din egen gruppe, eller
-      prøv alt selv i en privat kopi av {groupName}.
-    signed_in_body: Vil du prøve det på ordentlig? Åpne din egen private kopi av {groupName}
-      der du kan stemme, starte avstemninger og teste gruppeadministratorverktøy.
+    signed_out_body: Du utforsker en eksempelgruppe, så denne stemmen ble ikke lagret. Opprett en gratis konto for å starte en prøveperiode med din egen gruppe, eller prøv alt selv i en privat kopi av {groupName}.
+    signed_in_body: Vil du prøve det på ordentlig? Åpne din egen private kopi av {groupName} der du kan stemme, starte avstemninger og teste gruppeadministratorverktøy.
     open_private_copy: Åpne min private kopi
     start_trial: Start en gratis prøveperiode
   dashboard_cards:
@@ -3522,3 +3517,16 @@ nb:
     external_events_count: "%{count} hendelser"
     open_external_event: Åpne hendelseslenke
     external_source: Ekstern kalender
+  mention_suggestions:
+    this_thread: Denne tråden
+    top_of_thread: Øverst i tråden
+    this_group: Denne gruppen
+    top_of_group: Øverst i gruppen
+    filter_places: Filtrer overskrifter, avstemninger, kommentarer
+    filter_headings: Filtrer overskrifter
+    headings: Overskrifter
+    polls_and_pinned: Avstemninger og festede
+    comments: Kommentarer
+    back: Tilbake
+    notify: Varsle
+    link_to: Lenk til

@@ -321,9 +321,7 @@ defineExpose({ onKeyDown });
 .suggestion-list__subheader {
   min-height: 28px;
   font-size: 0.75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  font-weight: 500;
 }
 
 .suggestion-list__heading-badge {

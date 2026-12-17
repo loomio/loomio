@@ -4,7 +4,7 @@ sections:
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -23,7 +23,7 @@ generated:
   thread-anatomy: 69fecc46e6190486
   discussion-context: 6359d16cb61c1237
   notify-people-about-context-changes: 32ffb9f77698c862
-  navigation: 188be2939cddb5e8
+  navigation: 68cfc4ad73d2eef0
   notifications-and-members: b2f3ca53413822bf
   email-notifications-for-this-thread: 41812d8072b93b97
   invite-people: 69147c4a8261dc18
@@ -42,8 +42,8 @@ title_source: 99e2d1eb313f35c4
 title_generated: 729471c57085c0c8
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -102,13 +102,13 @@ Pavedienā tiek fiksēts, ka rediģēji kontekstu, un cilvēki, kuriem nosūtīj
 
 Sadaļa **Pāriet uz** labajā sānjoslā palīdz pārvietoties pavedienā:
 
-- **Sākums** aizved uz diskusijas kontekstu.
+- Pavediena nosaukums augšpusē aizved uz diskusijas kontekstu, kam seko `H1`–`H3` virsraksti no konteksta.
+- Atskaites punktu saites aizved tieši uz piespraustiem komentāriem, aptaujām un secinājumiem.
 - **Jauns tev** parādās, kad pavedienā ir nelasīta aktivitāte.
 - **Jaunākais** parādās, kad aiz ielādētajiem ierakstiem ir jaunāka aktivitāte.
-- Atskaites punktu saites aizved tieši uz svarīgiem komentāriem, aptaujām un secinājumiem.
-- **Beigas** aizved uz jaunāko ierakstu pavedienā.
+- **Pievienot komentāru** un **Sākt balsošanu** aizved uz rakstīšanas lauku pavediena apakšā.
 
-Komentāri ar H2 vai H3 virsrakstu, aptaujas un priekšlikumi automātiski parādās kā atskaites punktu saites. Izvēlies jebkuru atskaites punktu, lai uz to pārietu.
+Komentāri ar `H1`–`H3` virsrakstu, aptaujas un priekšlikumi automātiski parādās kā atskaites punktu saites. Izvēlies jebkuru vienumu sadaļā **Pāriet uz**, lai pārietu tieši uz to.
 
 ![](thread_timeline_1.png)
 

@@ -391,6 +391,7 @@ da:
     unread: Ulæst
     discussion: Diskussion
     user_guide: Brugervejledning
+    people: Personer
   merge_accounts:
     modal:
       title: Flet konti
@@ -3402,22 +3403,16 @@ da:
     invite_people_via_email: invitere folk via e-mail
   dashboard_welcome:
     title: Velkommen til Loomio
-    subtitle: Start en gratis prøveperiode for din gruppe, eller udforsk først en personlig
-      eksempelgruppe.
+    subtitle: Start en gratis prøveperiode for din gruppe, eller udforsk først en personlig eksempelgruppe.
     trial_title: Start en gratis prøveperiode
-    trial_body: Opret et rum til din gruppe, inviter dine kolleger eller medlemmer,
-      og tag jeres første rigtige beslutning.
+    trial_body: Opret et rum til din gruppe, inviter dine kolleger eller medlemmer, og tag jeres første rigtige beslutning.
     trial_cta: Start en gratis prøveperiode
     demo_title: Udforsk en personlig eksempelgruppe
-    demo_body: Prøv at stemme, oprette afstemninger og teste gruppeadministratorindstillinger
-      i din egen private kopi.
+    demo_body: Prøv at stemme, oprette afstemninger og teste gruppeadministratorindstillinger i din egen private kopi.
   demo_vote_modal:
     title: Så nemt er det faktisk at stemme.
-    signed_out_body: Du udforsker en eksempelgruppe, så denne stemme blev ikke gemt.
-      Opret en gratis konto for at starte en prøveperiode med din egen gruppe, eller
-      prøv det hele i en privat kopi af {groupName}.
-    signed_in_body: Vil du prøve det på rigtigt? Åbn din egen private kopi af {groupName},
-      hvor du kan stemme, oprette afstemninger og teste gruppeadministratorværktøjer.
+    signed_out_body: Du udforsker en eksempelgruppe, så denne stemme blev ikke gemt. Opret en gratis konto for at starte en prøveperiode med din egen gruppe, eller prøv det hele i en privat kopi af {groupName}.
+    signed_in_body: Vil du prøve det på rigtigt? Åbn din egen private kopi af {groupName}, hvor du kan stemme, oprette afstemninger og teste gruppeadministratorværktøjer.
     open_private_copy: Åbn min private kopi
     start_trial: Start en gratis prøveperiode
   dashboard_cards:
@@ -3585,3 +3580,16 @@ da:
     external_events_count: "%{count} begivenheder"
     open_external_event: Åbn begivenhedslink
     external_source: Ekstern kalender
+  mention_suggestions:
+    this_thread: Denne tråd
+    top_of_thread: Toppen af tråden
+    this_group: Denne gruppe
+    top_of_group: Toppen af gruppen
+    filter_places: Filtrer overskrifter, afstemninger, kommentarer
+    filter_headings: Filtrer overskrifter
+    headings: Overskrifter
+    polls_and_pinned: Afstemninger og fastgjorte
+    comments: Kommentarer
+    back: Tilbage
+    notify: Underret
+    link_to: Link til

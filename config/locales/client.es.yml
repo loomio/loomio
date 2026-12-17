@@ -391,6 +391,7 @@ es:
     unread: No leído
     discussion: Discusión
     user_guide: Guía del usuario
+    people: Personas
   merge_accounts:
     modal:
       title: Fusionar cuentas
@@ -3426,23 +3427,16 @@ es:
     invite_people_via_email: invitar a personas por correo
   dashboard_welcome:
     title: Te damos la bienvenida a Loomio
-    subtitle: Comienza una prueba gratuita para tu grupo o explora primero un grupo
-      de ejemplo personal.
+    subtitle: Comienza una prueba gratuita para tu grupo o explora primero un grupo de ejemplo personal.
     trial_title: Comenzar prueba gratuita
-    trial_body: Crea un espacio para tu grupo, invita a tu equipo o miembros y toma
-      tu primera decisión real.
+    trial_body: Crea un espacio para tu grupo, invita a tu equipo o miembros y toma tu primera decisión real.
     trial_cta: Comenzar prueba gratuita
     demo_title: Explorar un grupo de ejemplo personal
-    demo_body: Prueba a votar, crear encuestas y ajustar la configuración de administración
-      en tu propia copia privada.
+    demo_body: Prueba a votar, crear encuestas y ajustar la configuración de administración en tu propia copia privada.
   demo_vote_modal:
     title: Listo — votar es realmente así de fácil.
-    signed_out_body: Estás explorando un grupo de ejemplo, así que este voto no se ha
-      guardado. Crea una cuenta gratuita para iniciar una prueba con tu grupo o probarlo
-      todo en una copia privada de {groupName}.
-    signed_in_body: "¿Quieres probarlo de verdad? Abre tu propia copia privada de {groupName},
-      donde puedes votar, iniciar encuestas y probar las herramientas de administración
-      del grupo."
+    signed_out_body: Estás explorando un grupo de ejemplo, así que este voto no se ha guardado. Crea una cuenta gratuita para iniciar una prueba con tu grupo o probarlo todo en una copia privada de {groupName}.
+    signed_in_body: "¿Quieres probarlo de verdad? Abre tu propia copia privada de {groupName}, donde puedes votar, iniciar encuestas y probar las herramientas de administración del grupo."
     open_private_copy: Abrir mi copia privada
     start_trial: Comenzar prueba gratuita
   dashboard_cards:
@@ -3610,3 +3604,16 @@ es:
     external_events_count: "%{count} eventos"
     open_external_event: Abrir enlace del evento
     external_source: Calendario externo
+  mention_suggestions:
+    this_thread: Este hilo
+    top_of_thread: Inicio del hilo
+    this_group: Este grupo
+    top_of_group: Inicio del grupo
+    filter_places: Filtra encabezados, encuestas, comentarios
+    filter_headings: Filtra encabezados
+    headings: Encabezados
+    polls_and_pinned: Encuestas y fijados
+    comments: Comentarios
+    back: Atrás
+    notify: Notificar
+    link_to: Enlazar a

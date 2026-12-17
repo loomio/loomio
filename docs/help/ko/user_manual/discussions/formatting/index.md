@@ -6,7 +6,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -20,6 +20,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: d65404c0d1911331
   attach-file: 6a0ef5725d0163a6
@@ -27,7 +28,7 @@ generated:
   insert-image: b135a151201f893f
   insert-link: 234ca3a2d138b77f
   insert-emoji: add4843ff5c3cf98
-  headings: ea44445e07ec4d10
+  headings: 174a355a7e93d8a4
   bold-italicize-strikethrough: 5f75af602fd007ac
   list: a350a7432c3cf46c
   numbered-list: 4cc062e218507ad2
@@ -41,13 +42,14 @@ generated:
   add-table: 7abc90e4824e1526
   markdown: 0fa6299a690fa054
   rich-text: 59be062f9ad6e48b
+  linking-to-threads-and-groups: 8bb5fd79e5280d27
 title: 서식
 title_source: 29d4198e41d8221a
 title_generated: f0394b2e401a7ef4
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -99,6 +101,24 @@ source_file: docs/help/en/user_manual/discussions/formatting/index.md
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### 스레드, 제목 및 그룹에 링크하기
+
+편집기의 원하는 위치에 **@**를 입력하면 누구에게도 알림을 보내지 않고 다른 스레드, 스레드 내의 특정 위치 또는 그룹 페이지로 바로 연결되는 링크를 삽입할 수 있습니다.
+
+**@** 뒤에 스레드 제목이나 그룹 이름을 입력하기 시작한 다음 목록에서 선택하세요.
+
+![편집기에서 링크할 스레드와 그룹을 검색하기 위해 @를 입력하는 모습](format_at_link_list.png)
+
+두 번째 단계에서는 스레드나 그룹의 맨 위를 선택하거나, 제목, 투표, 고정된 항목 또는 댓글로 링크 대상을 좁힐 수 있습니다.
+
+![선택한 스레드 내에서 제목, 투표 또는 댓글을 선택하는 모습](format_at_link_targets.png)
+
+- 스레드나 그룹에 링크를 걸면 일반 링크가 삽입되며 알림은 전송되지 않습니다.
+- 같은 조직 내에서 볼 수 있는 스레드와 그룹만 목록에 표시됩니다. 다이렉트 스레드에서는 해당 스레드 내의 위치만 표시됩니다.
+- 링크를 걸더라도 대상 스레드나 그룹을 볼 권한이 없는 사람에게 접근 권한이 부여되지는 않습니다.
+
 <!-- translation-section: insert-emoji -->
 
 ## 이모지 삽입
@@ -111,9 +131,9 @@ source_file: docs/help/en/user_manual/discussions/formatting/index.md
 
 ## 제목
 
-**제목 1**, **제목 2**, **제목 3**을 사용해 긴 토론이나 댓글의 내용을 체계적으로 구성하세요.
+**제목 1**, **제목 2**, **제목 3**을 사용해 긴 토론, 그룹 설명 또는 댓글의 내용을 체계적으로 구성하세요.
 
-**제목 2** 또는 **제목 3**이 포함된 댓글은 스레드의 **바로 이동** 목록에 자동으로 추가됩니다.
+스레드 배경의 `H1`–`H3` 제목은 **바로 이동** 사이드바에 바로 표시되며, `H1`–`H3` 제목이 포함된 댓글은 **바로 이동**에 마일스톤 링크로 자동 추가됩니다. **@**를 입력해 스레드나 그룹 설명에 있는 제목으로 바로 링크할 수도 있습니다.
 
 ![](format_heading.png)
 

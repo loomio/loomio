@@ -1,10 +1,10 @@
 ---
 title: Formatação
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: f2a07235c1d80c55
   attach-file: 2081fe2b8aca9c69
@@ -33,7 +34,7 @@ generated:
   insert-image: f3d99473816b945e
   insert-link: 911e5dfdbcfe3faa
   insert-emoji: c3e39f0fbbaf5a4d
-  headings: da42220b03c3e562
+  headings: 386970bf4d7c0bbe
   bold-italicize-strikethrough: 288efb6c97065dd8
   list: c700ce751e6ae104
   numbered-list: eb90d471790ed673
@@ -47,6 +48,7 @@ generated:
   add-table: 60111c5a18ad9766
   markdown: 0e37c27778ccbec5
   rich-text: 2d1ee2d1bab4a61d
+  linking-to-threads-and-groups: 49d154008fe6f228
 title_source: 29d4198e41d8221a
 title_generated: '0892aea16806ed17'
 needs_review:
@@ -101,6 +103,24 @@ Verifique as permissões de compartilhamento de qualquer documento externo para 
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Criar links para conversas, títulos e grupos
+
+Digite **@** em qualquer lugar do editor para criar um link direto para outra conversa, um local específico dentro de uma conversa ou a página de um grupo sem notificar ninguém.
+
+Comece a digitar o título de uma conversa ou o nome de um grupo após **@** e selecione-o na lista.
+
+![Digitando @ para pesquisar conversas e grupos para vincular no editor](format_at_link_list.png)
+
+Uma segunda etapa permite escolher o início da conversa ou do grupo, ou direcionar o link para um título, enquete, item fixado ou comentário.
+
+![Escolhendo um título, enquete ou comentário dentro de uma conversa selecionada](format_at_link_targets.png)
+
+- Criar um link para uma conversa ou grupo insere um link padrão e não envia notificações.
+- Apenas conversas e grupos da mesma organização que você pode visualizar aparecem na lista. Em uma conversa direta, apenas locais dentro dessa conversa aparecem.
+- Criar um link não concede acesso a pessoas que ainda não podem visualizar a conversa ou o grupo de destino.
+
 <!-- translation-section: insert-emoji -->
 
 ## Inserir emoji
@@ -113,9 +133,9 @@ Selecione o ícone de rosto sorridente para escolher um emoji.
 
 ## Títulos
 
-Use **Título 1**, **Título 2** e **Título 3** para estruturar discussões ou comentários longos.
+Use **Título 1**, **Título 2** e **Título 3** para estruturar discussões longas, descrições de grupos ou comentários.
 
-Comentários que incluem um **Título 2** ou **Título 3** são adicionados automaticamente à lista **Pular para** da conversa.
+Os títulos `H1`–`H3` no contexto de uma conversa aparecem diretamente na barra lateral **Pular para**, e comentários que incluem um título `H1`–`H3` são adicionados automaticamente a **Pular para** como links de marco. Você também pode criar um link direto para qualquer título em uma conversa ou descrição de grupo digitando **@**.
 
 ![](format_heading.png)
 

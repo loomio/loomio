@@ -54,6 +54,8 @@ const i18n = createI18n({
         direct_threads: 'Direct threads'
       },
       mention_suggestions: {
+        notify: 'Notify',
+        link_to: 'Link to',
         this_thread: 'This thread',
         top_of_thread: 'Top of thread',
         this_group: 'This group',
@@ -152,7 +154,7 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
 
     try {
       const headers = wrapper.findAll('.suggestion-list__subheader').map(el => el.text());
-      expect(headers).toEqual(['People', 'Co-op', 'Operations']);
+      expect(headers).toEqual(['Notify', 'Link to']);
 
       const avatar = wrapper.find('[data-mention-handle="bob"] .user-avatar-stub');
       expect(avatar.exists()).toBe(true);
@@ -305,7 +307,7 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
     });
 
     try {
-      expect(wrapper.findAll('.suggestion-list__subheader').map(el => el.text())).toEqual(['Groups']);
+      expect(wrapper.findAll('.suggestion-list__subheader').map(el => el.text())).toEqual(['Link to']);
       await wrapper.find('[data-mention-group-key="grp1"]').trigger('click');
       await flushPromises();
 

@@ -1,16 +1,16 @@
 ---
 title: Como usar as discussões
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: c7e70483aa17b2ab
   discussion-context: c5c1f618bea18fe7
   notify-people-about-context-changes: b2334790d89af71e
-  navigation: '09e1bd8b6f775448'
+  navigation: 60d617ae44db9ab4
   notifications-and-members: 1133aa00ec6df1f9
   email-notifications-for-this-thread: 616f508e686e6b35
   invite-people: afc462e6dca01fe5
@@ -104,13 +104,13 @@ A conversa registra que você editou o contexto, e as pessoas que você notifica
 
 A seção **Pular para** na barra lateral direita ajuda você a navegar pela conversa:
 
-- **Iniciar** leva ao contexto da discussão.
+- O título da conversa no topo leva ao contexto da discussão, seguido pelos títulos `H1`–`H3` do contexto.
+- Os links de marcos levam diretamente a comentários fixados, enquetes e conclusões.
 - **Novo para você** aparece quando a conversa tem atividades não lidas.
 - **Mais recente** aparece quando há atividades mais recentes além dos itens carregados.
-- Os links de marcos levam diretamente a comentários importantes, enquetes e conclusões.
-- **Fim** leva ao item mais recente da conversa.
+- **Adicione um comentário** e **Iniciar uma votação** levam ao editor na parte inferior da conversa.
 
-Comentários com um título H2 ou H3, enquetes e propostas aparecem automaticamente como links de marcos. Selecione qualquer marco para ir diretamente até ele.
+Comentários com um título `H1`–`H3`, enquetes e propostas aparecem automaticamente como links de marcos. Selecione qualquer item em **Pular para** para ir diretamente até ele.
 
 ![](thread_timeline_1.png)
 

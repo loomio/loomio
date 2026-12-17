@@ -113,13 +113,13 @@ de:
     demo_markets:
       boards_title: Vorstände & Gremien
       boards_subtitle: Zwischen Sitzungen entscheiden und alles nachvollziehbar für den nächsten Vorstand festhalten.
-      member_orgs_title: "Vereine & Verbände"
+      member_orgs_title: Vereine & Verbände
       member_orgs_subtitle: Sportvereine, Mitgliederverbände und Zusammenschlüsse, in denen jedes Mitglied mitbestimmt.
       unions_title: Gewerkschaften
       unions_subtitle: Ortsgruppen, Tarifkommissionen und Vorstände mit Quorum und geheimen Abstimmungen.
-      parties_title: "Politische Parteien & Bewegungen"
+      parties_title: Politische Parteien & Bewegungen
       parties_subtitle: Ortsverbände, Gremien und Delegierte, die im Kampagnentempo mit klarem Protokoll entscheiden.
-      cooperatives_title: "Unternehmen & Genossenschaften"
+      cooperatives_title: Unternehmen & Genossenschaften
       housing_title: Wohnprojekte
       housing_subtitle: Cohousing, Ökodörfer, Wohnungsgenossenschaften und Eigentümergemeinschaften.
       cooperatives_subtitle: Teams, die per Rat, Konsent oder Stimme entscheiden, ohne auf Vorgesetzte zu warten.
@@ -397,6 +397,7 @@ de:
     unread: Ungelesen
     discussion: Diskussion
     user_guide: Benutzerhandbuch
+    people: Personen
   merge_accounts:
     modal:
       title: Benutzerkonten zusammenführen
@@ -2816,7 +2817,7 @@ de:
   group_survey:
     describe_other: Welcher Kategorie würdest Du Deiner Gruppe zuordnen?
     categories:
-      party: "Politische Parteien & Bewegungen"
+      party: Politische Parteien & Bewegungen
       coop: Genossenschaft
       union: Gewerkschaften
       nonprofit: Nonprofit oder NGO
@@ -2825,8 +2826,8 @@ de:
       government: Regierung/Örtliche Regierung
       other: Andere
       board: Vorstände & Ausschüsse
-      membership: "Vereine & Verbände"
-      self_managing: "Unternehmen & Genossenschaften"
+      membership: Vereine & Verbände
+      self_managing: Unternehmen & Genossenschaften
       cohousing: Wohngemeinschaften
     category_descriptions:
       board: Vorstände, Räte und Arbeitsgruppen in Nonprofits, Unternehmen oder Gemeinschaften
@@ -3425,24 +3426,16 @@ de:
     invite_people_via_email: Personen per E-Mail einladen
   dashboard_welcome:
     title: Willkommen bei Loomio
-    subtitle: Starte eine kostenlose Testversion für deine Gruppe oder erkunde zuerst
-      eine persönliche Beispielgruppe.
+    subtitle: Starte eine kostenlose Testversion für deine Gruppe oder erkunde zuerst eine persönliche Beispielgruppe.
     trial_title: Kostenlose Testversion starten
-    trial_body: Erstelle einen Bereich für deine Gruppe, lade Teammitglieder oder Mitglieder
-      ein und trefft eure erste echte Entscheidung.
+    trial_body: Erstelle einen Bereich für deine Gruppe, lade Teammitglieder oder Mitglieder ein und trefft eure erste echte Entscheidung.
     trial_cta: Kostenlose Testversion starten
     demo_title: Persönliche Beispielgruppe erkunden
-    demo_body: Probiere Abstimmungen, Umfragen und Gruppen-Admin-Einstellungen in deiner
-      eigenen privaten Kopie aus.
+    demo_body: Probiere Abstimmungen, Umfragen und Gruppen-Admin-Einstellungen in deiner eigenen privaten Kopie aus.
   demo_vote_modal:
     title: Das war’s schon — so einfach ist Abstimmen.
-    signed_out_body: Du schaust dir gerade eine Beispielgruppe an, daher wurde diese
-      Stimme nicht gespeichert. Erstelle ein kostenloses Konto, um eine Testversion
-      mit deiner Gruppe zu starten oder alles in einer privaten Kopie von {groupName}
-      auszuprobieren.
-    signed_in_body: Möchtest du es richtig ausprobieren? Öffne deine eigene private
-      Kopie von {groupName}, in der du abstimmen, Umfragen starten und Gruppen-Admin-Tools
-      testen kannst.
+    signed_out_body: Du schaust dir gerade eine Beispielgruppe an, daher wurde diese Stimme nicht gespeichert. Erstelle ein kostenloses Konto, um eine Testversion mit deiner Gruppe zu starten oder alles in einer privaten Kopie von {groupName} auszuprobieren.
+    signed_in_body: Möchtest du es richtig ausprobieren? Öffne deine eigene private Kopie von {groupName}, in der du abstimmen, Umfragen starten und Gruppen-Admin-Tools testen kannst.
     open_private_copy: Meine private Kopie öffnen
     start_trial: Kostenlose Testversion starten
   dashboard_cards:
@@ -3610,3 +3603,16 @@ de:
     external_events_count: "%{count} Termine"
     open_external_event: Termin-Link öffnen
     external_source: Externer Kalender
+  mention_suggestions:
+    this_thread: Dieser Thread
+    top_of_thread: Anfang des Threads
+    this_group: Diese Gruppe
+    top_of_group: Anfang der Gruppe
+    filter_places: Überschriften, Abstimmungen, Kommentare filtern
+    filter_headings: Überschriften filtern
+    headings: Überschriften
+    polls_and_pinned: Abstimmungen und Angepinntes
+    comments: Kommentare
+    back: Zurück
+    notify: Benachrichtigen
+    link_to: Verlinken

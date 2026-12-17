@@ -42,6 +42,8 @@ To notify everyone in the group, type **@**, start typing the group name, and se
 
 Mentioning someone does not give them access to the thread. Use **Invite people** in the thread sidebar if they are not already a thread member.
 
+You can also type **@** to link directly to a thread, heading, comment, or group without notifying anyone. See [Linking to threads, headings, and groups](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
+
 <!-- translation-section: replying-to-a-comment -->
 
 ## Replying to a comment

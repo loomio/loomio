@@ -1,15 +1,15 @@
 ---
 title: Коментарі
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -23,7 +23,7 @@ generated:
   introduction: 87182c565da2da3d
   reading-comments: 03b0833f60168fa8
   writing-a-comment: 42596e2b058e6acf
-  mentioning-people: daa39038d84f2613
+  mentioning-people: db0e173c27e5888a
   replying-to-a-comment: 5f3b4f0ea993e25e
   reactions: 7eaeb1e79dd32057
   translating-comments: bc40864836567bfe
@@ -80,6 +80,8 @@ title_generated: 36555c1f9aead291
 ![Oatmilk Cooperative вибрано для згадки групи](../notifying_people/mentioning_group_2.png)
 
 Згадка людини не надає їй доступу до теми. Скористайтеся дією **Запросити людей** на бічній панелі теми, якщо ця людина ще не є учасником теми.
+
+Ви також можете ввести **@**, щоб додати пряме посилання на тему, заголовок, коментар або групу, не надсилаючи нікому сповіщень. Див. [Посилання на теми, заголовки та групи](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

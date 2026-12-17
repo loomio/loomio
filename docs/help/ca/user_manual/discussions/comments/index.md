@@ -3,7 +3,7 @@ sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -17,7 +17,7 @@ generated:
   introduction: ec2eb118eb6638af
   reading-comments: e08f714117c530a5
   writing-a-comment: c9c9173c576bc424
-  mentioning-people: a3562aed4c68b207
+  mentioning-people: c33afc56e8ced848
   replying-to-a-comment: 0bc69bd89eff412e
   reactions: 198ce135f2a8e115
   translating-comments: dd0bad89b8a9f8f2
@@ -31,9 +31,9 @@ title: Comentaris
 title_source: 355f79f29d7d3c2d
 title_generated: d48dc3017f6d280b
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -80,6 +80,8 @@ Per notificar totes les persones del grup, escriu **@**, comença a escriure el 
 ![Oatmilk Cooperative seleccionat com a menció de grup](../notifying_people/mentioning_group_2.png)
 
 Mencionar algú no li dona accés al fil. Fes servir **Convida gent** a la barra lateral del fil si encara no n'és membre.
+
+També pots escriure **@** per enllaçar directament a un fil, un encapçalament, un comentari o un grup sense notificar ningú. Consulta [Enllaçar a fils, encapçalaments i grups](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

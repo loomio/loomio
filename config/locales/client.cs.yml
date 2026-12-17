@@ -427,6 +427,7 @@ cs:
     formatting_help:
       label: Formátování
       title: Nauč se formátovat text pomocí Markdownu
+    people: Lidé
   merge_accounts:
     email_may_belong_to_another_account: Pokud tato adresa patří jinému účtu, můžeš účty sloučit
     modal:
@@ -1518,23 +1519,16 @@ cs:
     country_disclaimer: Země se určuje podle IP adresy uživatele a není příliš přesná. Ber ji jen jako orientační údaj.
   dashboard_welcome:
     title: Vítejte v Loomio
-    subtitle: Spusťte bezplatnou zkušební verzi pro svou skupinu nebo nejprve prozkoumejte
-      osobní ukázkovou skupinu.
+    subtitle: Spusťte bezplatnou zkušební verzi pro svou skupinu nebo nejprve prozkoumejte osobní ukázkovou skupinu.
     trial_title: Spustit bezplatnou zkušební verzi
-    trial_body: Vytvořte prostor pro svou skupinu, pozvěte kolegy nebo členy a učiňte
-      první skutečné rozhodnutí.
+    trial_body: Vytvořte prostor pro svou skupinu, pozvěte kolegy nebo členy a učiňte první skutečné rozhodnutí.
     trial_cta: Spustit bezplatnou zkušební verzi
     demo_title: Prozkoumat osobní ukázkovou skupinu
-    demo_body: Vyzkoušejte hlasování, vytváření anket a nastavení správce skupiny ve
-      své vlastní soukromé kopii.
+    demo_body: Vyzkoušejte hlasování, vytváření anket a nastavení správce skupiny ve své vlastní soukromé kopii.
   demo_vote_modal:
     title: To je vše — hlasování je opravdu tak snadné.
-    signed_out_body: Prohlížíte si ukázkovou skupinu, takže tento hlas nebyl uložen.
-      Vytvořte si bezplatný účet a spusťte zkušební verzi se svou skupinou, nebo si
-      vše vyzkoušejte v soukromé kopii {groupName}.
-    signed_in_body: Chcete si to vyzkoušet doopravdy? Otevřete si vlastní soukromou
-      kopii {groupName}, kde můžete hlasovat, zakládat ankety a testovat nástroje správce
-      skupiny.
+    signed_out_body: Prohlížíte si ukázkovou skupinu, takže tento hlas nebyl uložen. Vytvořte si bezplatný účet a spusťte zkušební verzi se svou skupinou, nebo si vše vyzkoušejte v soukromé kopii {groupName}.
+    signed_in_body: Chcete si to vyzkoušet doopravdy? Otevřete si vlastní soukromou kopii {groupName}, kde můžete hlasovat, zakládat ankety a testovat nástroje správce skupiny.
     open_private_copy: Otevřít moji soukromou kopii
     start_trial: Spustit bezplatnou zkušební verzi
   dashboard_cards:
@@ -3523,3 +3517,16 @@ cs:
     external_events_count: "%{count} událostí"
     open_external_event: Otevřít odkaz události
     external_source: Externí kalendář
+  mention_suggestions:
+    this_thread: Toto vlákno
+    top_of_thread: Začátek vlákna
+    this_group: Tato skupina
+    top_of_group: Začátek skupiny
+    filter_places: Filtrovat nadpisy, ankety, komentáře
+    filter_headings: Filtrovat nadpisy
+    headings: Nadpisy
+    polls_and_pinned: Ankety a připnuté
+    comments: Komentáře
+    back: Zpět
+    notify: Upozornit
+    link_to: Odkázat na

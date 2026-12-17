@@ -1,15 +1,15 @@
 ---
 title: コメント
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -23,7 +23,7 @@ generated:
   introduction: 62b8e7f9bce33d10
   reading-comments: f9bed35c0f4822c1
   writing-a-comment: cef04be7cd7cdf15
-  mentioning-people: f0bd861f1ca4a34e
+  mentioning-people: 5eb68f4de6e826e6
   replying-to-a-comment: 7b6db41814637a39
   reactions: bf7e2aac0e1e5f46
   translating-comments: 72062fd4ac514ece
@@ -80,6 +80,8 @@ title_generated: 6b9190f59aa3a51f
 ![グループへのメンションとして選択されたOatmilk Cooperative](../notifying_people/mentioning_group_2.png)
 
 メンションしても、その人にスレッドへのアクセス権は付与されません。まだスレッドのメンバーでない場合は、スレッドのサイドバーにある**メンバーを招待する**を使用します。
+
+また、**@**を入力して、誰にも通知せずにスレッド、見出し、コメント、またはグループに直接リンクすることもできます。詳しくは[スレッド、見出し、グループへのリンク](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups)を参照してください。
 
 <!-- translation-section: replying-to-a-comment -->
 

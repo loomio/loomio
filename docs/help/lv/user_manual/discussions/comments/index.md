@@ -3,7 +3,7 @@ sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -17,7 +17,7 @@ generated:
   introduction: 4a70943a29ff07c7
   reading-comments: e94370994c859d2f
   writing-a-comment: 22220e6aaeb27e04
-  mentioning-people: efa9592f0440cac8
+  mentioning-people: 7270a753b99c0882
   replying-to-a-comment: b398074fca9c3575
   reactions: 75b9a9b870bc2ad8
   translating-comments: f4521bc434a774ed
@@ -32,8 +32,8 @@ title_source: 355f79f29d7d3c2d
 title_generated: 2e9cd16fd429dbec
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -80,6 +80,8 @@ Lai paziņotu visiem grupā, ieraksti **@**, sāc rakstīt grupas nosaukumu un i
 ![Oatmilk Cooperative izvēlēta kā grupas pieminēšana](../notifying_people/mentioning_group_2.png)
 
 Kāda pieminēšana nedod viņam piekļuvi pavedienam. Izmanto **Ielūgt cilvēkus** pavediena sānjoslā, ja viņš vēl nav pavediena dalībnieks.
+
+Vari arī ierakstīt **@**, lai izveidotu tiešu saiti uz pavedienu, virsrakstu, komentāru vai grupu, nevienam nenosūtot paziņojumu. Skati [Saišu izveide uz pavedieniem, virsrakstiem un grupām](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

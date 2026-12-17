@@ -390,6 +390,7 @@ ja:
     unread: 未読
     discussion: 議論
     user_guide: ユーザーガイド
+    people: ユーザー
   merge_accounts:
     modal:
       title: アカウントを統合する
@@ -3566,3 +3567,16 @@ ja:
     external_events_count: "%{count}件のイベント"
     open_external_event: イベントリンクを開く
     external_source: 外部カレンダー
+  mention_suggestions:
+    this_thread: このスレッド
+    top_of_thread: スレッドの先頭
+    this_group: このグループ
+    top_of_group: グループの先頭
+    filter_places: 見出し・アンケート・コメントを絞り込む
+    filter_headings: 見出しを絞り込む
+    headings: 見出し
+    polls_and_pinned: アンケートとピン留め
+    comments: コメント
+    back: 戻る
+    notify: 通知
+    link_to: リンク先

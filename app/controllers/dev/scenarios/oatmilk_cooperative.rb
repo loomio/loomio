@@ -775,6 +775,44 @@ module Dev::Scenarios::OatmilkCooperative
     redirect_to discussion_path(discussion)
   end
 
+  def setup_manual_oatmilk_at_linking
+    group, admin, main_discussion = create_manual_oatmilk_cooperative
+    main_discussion.update!(
+      description: <<~HTML,
+        <p>Several cafe customers have asked whether we can supply oat milk in returnable glass bottles.</p>
+        <h2 id="collection-schedule">Collection schedule</h2>
+        <p>Plan weekly collections across the three participating cafes.</p>
+        <h2 id="deposit-and-washing">Deposit and washing</h2>
+        <p>Confirm deposit guidance and food-safety washing records for every returned batch.</p>
+      HTML
+      description_format: 'html'
+    )
+
+    subgroup = Group.new(
+      name: 'Bottle Trial Board',
+      description: '<h2>Trial milestones</h2><p>Oversee the returnable bottle trial and report back to the cooperative.</p>',
+      description_format: 'html',
+      parent: group,
+      group_privacy: 'closed',
+      is_visible_to_parent_members: true,
+      parent_members_can_see_discussions: true,
+      creator: admin
+    )
+    GroupService.create(group: subgroup, actor: admin)
+
+    current_discussion = DiscussionService.create(
+      params: {
+        group_id: subgroup.id,
+        title: 'Cafe partner onboarding checklist',
+        description: 'Track what each cafe needs before the first returnable bottle delivery.'
+      },
+      actor: admin
+    )
+
+    sign_in admin
+    redirect_to discussion_path(current_discussion)
+  end
+
   def setup_manual_oatmilk_direct_discussions
     _group, coordinator, = create_manual_oatmilk_cooperative
     participants = User.where(email: ['samira@oatmilk.example', 'alex@oatmilk.example'])

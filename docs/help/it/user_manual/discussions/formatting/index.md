@@ -1,10 +1,10 @@
 ---
 title: Formattazione
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: bc96fe2a603e53e7
   attach-file: d879b277e29fe8af
@@ -33,7 +34,7 @@ generated:
   insert-image: 205d13e18b201225
   insert-link: 65e75fb5cb2cec31
   insert-emoji: 885b0df0644a23c1
-  headings: a8c31bba93f25473
+  headings: 8ea506cea9a1fde4
   bold-italicize-strikethrough: 577a67bc04d574b4
   list: a4aca6aa7445ee02
   numbered-list: afdfab59a21ebacf
@@ -47,6 +48,7 @@ generated:
   add-table: 47cb69622db95c13
   markdown: 8f8928dde61a5dc6
   rich-text: aefab7a658d8f16a
+  linking-to-threads-and-groups: 1dd972aff42d9818
 title_source: 29d4198e41d8221a
 title_generated: ddab7a78a28c6259
 ---
@@ -99,6 +101,24 @@ Controlla le autorizzazioni di condivisione dei documenti esterni affinché i pa
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Collegamento a conversazioni, titoli e gruppi
+
+Digita **@** in qualsiasi punto dell'editor per creare un collegamento diretto a un'altra conversazione, a un punto specifico di una conversazione o alla pagina di un gruppo senza inviare notifiche a nessuno.
+
+Inizia a digitare il titolo di una conversazione o il nome di un gruppo dopo **@**, poi selezionalo dall'elenco.
+
+![Digitazione di @ per cercare conversazioni e gruppi da collegare nell'editor](format_at_link_list.png)
+
+Un secondo passaggio ti permette di scegliere l'inizio della conversazione o del gruppo, oppure di restringere il collegamento a un titolo, un sondaggio, un elemento in evidenza o un commento.
+
+![Scelta di un titolo, un sondaggio o un commento all'interno di una conversazione selezionata](format_at_link_targets.png)
+
+- Il collegamento a una conversazione o a un gruppo inserisce un collegamento standard e non invia notifiche.
+- Nell'elenco compaiono solo le conversazioni e i gruppi della stessa organizzazione che puoi visualizzare. In una conversazione diretta compaiono solo i punti all'interno di quella conversazione.
+- Il collegamento non concede l'accesso a chi non può già visualizzare la conversazione o il gruppo di destinazione.
+
 <!-- translation-section: insert-emoji -->
 
 ## Inserisci emoji
@@ -111,9 +131,9 @@ Seleziona l'icona della faccina per scegliere un'emoji.
 
 ## Titoli
 
-Usa **Rubrica 1**, **Rubrica 2** e **Rubrica 3** per strutturare discussioni o commenti lunghi.
+Usa **Rubrica 1**, **Rubrica 2** e **Rubrica 3** per strutturare discussioni lunghe, descrizioni di gruppi o commenti.
 
-I commenti che includono una **Rubrica 2** o una **Rubrica 3** vengono aggiunti automaticamente all'elenco **Vai a** della conversazione.
+I titoli `H1`–`H3` nel contesto di una conversazione appaiono direttamente nella barra laterale **Vai a**, e i commenti che includono un titolo `H1`–`H3` vengono aggiunti automaticamente a **Vai a** come collegamenti ai traguardi. Puoi anche collegarti direttamente a qualsiasi titolo in una conversazione o nella descrizione di un gruppo digitando **@**.
 
 ![](format_heading.png)
 

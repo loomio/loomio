@@ -391,6 +391,7 @@ ro:
     unread: Necitit
     discussion: Discuţie
     user_guide: Ghid de utilizare
+    people: Persoane
   merge_accounts:
     modal:
       title: Îmbinați conturile
@@ -3390,22 +3391,16 @@ ro:
     invite_people_via_email: invita persoane prin e-mail
   dashboard_welcome:
     title: Bun venit în Loomio
-    subtitle: Începe o perioadă de probă gratuită pentru grupul tău sau explorează mai
-      întâi un grup exemplu personal.
+    subtitle: Începe o perioadă de probă gratuită pentru grupul tău sau explorează mai întâi un grup exemplu personal.
     trial_title: Începe o probă gratuită
-    trial_body: Creează un spațiu pentru grupul tău, invită membrii și luați prima decizie
-      reală.
+    trial_body: Creează un spațiu pentru grupul tău, invită membrii și luați prima decizie reală.
     trial_cta: Începe o probă gratuită
     demo_title: Explorează un grup exemplu personal
-    demo_body: Încearcă votarea, crearea de sondaje și setările de administrator al
-      grupului în propria ta copie privată.
+    demo_body: Încearcă votarea, crearea de sondaje și setările de administrator al grupului în propria ta copie privată.
   demo_vote_modal:
     title: Asta e tot — votarea chiar este atât de simplă.
-    signed_out_body: Explorezi un grup exemplu, deci acest vot nu a fost salvat. Creează
-      un cont gratuit pentru a începe o probă cu grupul tău sau pentru a încerca totul
-      într-o copie privată a {groupName}.
-    signed_in_body: Vrei să încerci pe bune? Deschide propria ta copie privată a {groupName},
-      unde poți vota, porni sondaje și testa instrumentele de administrator al grupului.
+    signed_out_body: Explorezi un grup exemplu, deci acest vot nu a fost salvat. Creează un cont gratuit pentru a începe o probă cu grupul tău sau pentru a încerca totul într-o copie privată a {groupName}.
+    signed_in_body: Vrei să încerci pe bune? Deschide propria ta copie privată a {groupName}, unde poți vota, porni sondaje și testa instrumentele de administrator al grupului.
     open_private_copy: Deschide copia mea privată
     start_trial: Începe o probă gratuită
   dashboard_cards:
@@ -3573,3 +3568,16 @@ ro:
     external_events_count: "%{count} evenimente"
     open_external_event: Deschide linkul evenimentului
     external_source: Calendar extern
+  mention_suggestions:
+    this_thread: Acest fir
+    top_of_thread: Începutul firului
+    this_group: Acest grup
+    top_of_group: Începutul grupului
+    filter_places: Filtrează titluri, sondaje, comentarii
+    filter_headings: Filtrează titluri
+    headings: Titluri
+    polls_and_pinned: Sondaje și fixate
+    comments: Comentarii
+    back: Înapoi
+    notify: Notifică
+    link_to: Link către

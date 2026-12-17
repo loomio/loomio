@@ -125,7 +125,7 @@ test('mention_member', async ({ page, manual: screenshot }) => {
 test('mention_group_search', async ({ page, manual: screenshot }) => {
   await openMentionDiscussion(page);
   await editor(commentForm(page)).pressSequentially('Packaging update for @Oat')
-  await expect(page.locator('.suggestion-list .v-list-item', { hasText: 'Oatmilk Cooperative' })).toBeAttached()
+  await expect(page.locator('.suggestion-list [data-mention-handle]', { hasText: 'Oatmilk Cooperative' })).toBeAttached()
   await screenshot.captureRegion('discussions/notifying_people/mentioning_group_1', [
     '.comment-form',
     '.suggestion-list'
@@ -135,7 +135,7 @@ test('mention_group_search', async ({ page, manual: screenshot }) => {
 test('mention_group_selected', async ({ page, manual: screenshot }) => {
   await openMentionDiscussion(page);
   await editor(commentForm(page)).pressSequentially('Packaging update for @Oat')
-  await press(page.locator('.suggestion-list .v-list-item', { hasText: 'Oatmilk Cooperative' }))
+  await press(page.locator('.suggestion-list [data-mention-handle]', { hasText: 'Oatmilk Cooperative' }))
   await expectLabel(page.locator('.comment-form'), 'Oatmilk Cooperative')
   await screenshot.captureRegion(
     'discussions/notifying_people/mentioning_group_2',

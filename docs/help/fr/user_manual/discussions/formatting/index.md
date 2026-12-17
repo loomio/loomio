@@ -1,10 +1,10 @@
 ---
 title: Mise en forme
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: 2e3de59af55e91d8
   attach-file: eaad2b15322d0a5c
@@ -33,7 +34,7 @@ generated:
   insert-image: e20d489221668143
   insert-link: 0100cd6b37d78567
   insert-emoji: 5044d577fa7be65b
-  headings: 1bb71021079b9fca
+  headings: 50cfe4a63b027505
   bold-italicize-strikethrough: b1196db1c551f62e
   list: 38b9d9216edd25a3
   numbered-list: 53ebbcad3398eea6
@@ -47,6 +48,7 @@ generated:
   add-table: 6f005ef578692c27
   markdown: 6e09067d5cbab725
   rich-text: 65bf4f35b1ff72fa
+  linking-to-threads-and-groups: 034d06db6f10d873
 title_source: 29d4198e41d8221a
 title_generated: 40d0b370bbf7ea55
 needs_review:
@@ -101,6 +103,24 @@ Vérifiez les autorisations de partage de tout document externe afin que les par
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Créer un lien vers des fils, des titres et des groupes
+
+Saisissez **@** n'importe où dans l'éditeur pour créer un lien direct vers un autre fil, un endroit précis dans un fil ou la page d'un groupe sans notifier personne.
+
+Commencez à saisir le titre d'un fil ou le nom d'un groupe après **@**, puis sélectionnez-le dans la liste.
+
+![Saisie de @ pour rechercher des fils et des groupes à lier dans l'éditeur](format_at_link_list.png)
+
+Une deuxième étape vous permet de choisir le haut du fil ou du groupe, ou de préciser le lien vers un titre, un sondage, un élément épinglé ou un commentaire.
+
+![Choix d'un titre, d'un sondage ou d'un commentaire dans un fil sélectionné](format_at_link_targets.png)
+
+- Créer un lien vers un fil ou un groupe insère un lien standard et n'envoie aucune notification.
+- Seuls les fils et les groupes de la même organisation que vous pouvez consulter apparaissent dans la liste. Dans un fil direct, seuls les emplacements de ce fil apparaissent.
+- Créer un lien ne donne pas accès aux personnes qui ne peuvent pas déjà consulter le fil ou le groupe de destination.
+
 <!-- translation-section: insert-emoji -->
 
 ## Insérer un emoji
@@ -113,9 +133,9 @@ Cliquez sur l’icône représentant un visage souriant pour choisir un emoji.
 
 ## Titres
 
-Utilisez **Titre 1**, **Titre 2** et **Titre 3** pour structurer les longues discussions ou les longs commentaires.
+Utilisez **Titre 1**, **Titre 2** et **Titre 3** pour structurer les longues discussions, les descriptions de groupe ou les commentaires.
 
-Les commentaires contenant un **Titre 2** ou un **Titre 3** sont automatiquement ajoutés à la liste **Aller à** du fil.
+Les titres `H1`–`H3` dans le contexte d'un fil apparaissent directement dans la barre latérale **Aller à**, et les commentaires contenant un titre `H1`–`H3` sont automatiquement ajoutés à **Aller à** sous forme de liens de jalon. Vous pouvez également créer un lien direct vers n'importe quel titre d'un fil ou d'une description de groupe en saisissant **@**.
 
 ![](format_heading.png)
 

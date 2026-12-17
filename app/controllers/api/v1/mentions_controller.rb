@@ -26,12 +26,12 @@ class Api::V1::MentionsController < ApplicationController
 
     org_group_ids = group ? Group.enabled.where(id: group.parent_or_self.id_and_subgroup_ids).pluck(:id) : []
 
-    mentionable_group_links(group, org_group_ids).each do |linked_group|
-      mentionables << group_link_mention(linked_group, group_id)
+    mentionable_topics(group, org_group_ids).each do |topic|
+      mentionables << topic_mention(topic, group_id)
     end
 
-    mentionable_topics(group, org_group_ids).each do |topic|
-      mentionables << topic_mention(topic)
+    mentionable_group_links(group, org_group_ids).each do |linked_group|
+      mentionables << group_link_mention(linked_group, group_id)
     end
 
     render json: mentionables, root: false
@@ -500,7 +500,7 @@ class Api::V1::MentionsController < ApplicationController
     }
   end
 
-  def topic_mention(topic)
+  def topic_mention(topic, current_group_id)
     topicable = topic.topicable
     {
       type: 'thread',
@@ -511,6 +511,7 @@ class Api::V1::MentionsController < ApplicationController
       url: topic_mention_url(topicable),
       group_id: topic.group_id,
       group_name: topic.group&.name,
+      is_current_group: topic.group_id.present? && topic.group_id == current_group_id,
       is_current: @topic.present? && topic.id == @topic.id
     }
   end

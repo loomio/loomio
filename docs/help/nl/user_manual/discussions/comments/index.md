@@ -1,15 +1,15 @@
 ---
 title: Reacties
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -23,7 +23,7 @@ generated:
   introduction: 73a6ba7ac2b6c43f
   reading-comments: 1d6255cc900a1a9e
   writing-a-comment: e7a578bfee843950
-  mentioning-people: 0fd7ca3ec068b576
+  mentioning-people: 644ca0c12600bda4
   replying-to-a-comment: cb34d554145ffe84
   reactions: e87651c24a455ea5
   translating-comments: 796879c30317e2cf
@@ -80,6 +80,8 @@ Om iedereen in de groep een melding te sturen, typ je **@**, begin je de groepsn
 ![Oatmilk Cooperative geselecteerd als groepsvermelding](../notifying_people/mentioning_group_2.png)
 
 Iemand vermelden geeft die persoon geen toegang tot de thread. Gebruik **Mensen uitnodigen** in de zijbalk van de thread als die persoon nog geen lid van de thread is.
+
+Je kunt ook **@** typen om rechtstreeks te linken naar een thread, kop, reactie of groep zonder iemand een melding te sturen. Zie [Linken naar threads, koppen en groepen](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

@@ -3,7 +3,7 @@ sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -17,7 +17,7 @@ generated:
   introduction: 7abfd905e898122f
   reading-comments: 11df76131463ed24
   writing-a-comment: e3d98916fa5d0781
-  mentioning-people: 2d3e8871616d31b9
+  mentioning-people: f41a851ced63c9e2
   replying-to-a-comment: daf76f0c5ed1edd0
   reactions: a398c566adec2b77
   translating-comments: 503f28d150ef4158
@@ -31,9 +31,9 @@ title: Komentáře
 title_source: 355f79f29d7d3c2d
 title_generated: ba7004301ba14673
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -80,6 +80,8 @@ Pokud chceš upozornit všechny ve skupině, napiš **@**, začni psát název s
 ![Oatmilk Cooperative vybraná jako zmínka o skupině](../notifying_people/mentioning_group_2.png)
 
 Zmínka o osobě jí neudělí přístup k vláknu. Pokud ještě není členem vlákna, použij **Pozvat lidi** v postranním panelu vlákna.
+
+Můžeš také napsat **@** a odkázat přímo na vlákno, nadpis, komentář nebo skupinu, aniž by to kohokoli upozornilo. Viz [Odkazování na vlákna, nadpisy a skupiny](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

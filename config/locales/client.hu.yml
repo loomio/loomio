@@ -393,6 +393,7 @@ hu:
     unread: Nem olvasott
     discussion: Beszélgetés
     user_guide: Felhasználói útmutató
+    people: Emberek
   merge_accounts:
     modal:
       title: Fiókok egyesítése
@@ -3401,23 +3402,16 @@ hu:
     invite_people_via_email: küldhetsz meghívókat e-mailben
   dashboard_welcome:
     title: Üdvözlünk a Loomióban
-    subtitle: Indíts ingyenes próbaidőszakot a csoportodnak, vagy fedezz fel előbb egy
-      saját példacsoportot.
+    subtitle: Indíts ingyenes próbaidőszakot a csoportodnak, vagy fedezz fel előbb egy saját példacsoportot.
     trial_title: Ingyenes próbaidőszak indítása
-    trial_body: Hozz létre teret a csoportodnak, hívj meg tagokat, és hozzátok meg az
-      első valódi döntést.
+    trial_body: Hozz létre teret a csoportodnak, hívj meg tagokat, és hozzátok meg az első valódi döntést.
     trial_cta: Ingyenes próbaidőszak indítása
     demo_title: Saját példacsoport felfedezése
-    demo_body: Próbáld ki a szavazást, a szavazások indítását és a csoportadmin-beállításokat
-      a saját privát másolatodban.
+    demo_body: Próbáld ki a szavazást, a szavazások indítását és a csoportadmin-beállításokat a saját privát másolatodban.
   demo_vote_modal:
     title: Ennyi az egész — a szavazás tényleg ilyen egyszerű.
-    signed_out_body: Egy példacsoportot böngészel, ezért ez a szavazat nem került mentésre.
-      Hozz létre ingyenes fiókot, hogy próbaidőszakot indíts a saját csoportoddal, vagy
-      kipróbálj mindent a(z) {groupName} privát másolatában.
-    signed_in_body: Szeretnéd élesben kipróbálni? Nyisd meg a saját privát másolatodat
-      a(z) {groupName} csoportból, ahol szavazhatsz, szavazásokat indíthatsz és tesztelheted
-      a csoportadmin-eszközöket.
+    signed_out_body: Egy példacsoportot böngészel, ezért ez a szavazat nem került mentésre. Hozz létre ingyenes fiókot, hogy próbaidőszakot indíts a saját csoportoddal, vagy kipróbálj mindent a(z) {groupName} privát másolatában.
+    signed_in_body: Szeretnéd élesben kipróbálni? Nyisd meg a saját privát másolatodat a(z) {groupName} csoportból, ahol szavazhatsz, szavazásokat indíthatsz és tesztelheted a csoportadmin-eszközöket.
     open_private_copy: Saját privát másolat megnyitása
     start_trial: Ingyenes próbaidőszak indítása
   dashboard_cards:
@@ -3585,3 +3579,16 @@ hu:
     external_events_count: "%{count} esemény"
     open_external_event: Esemény linkjének megnyitása
     external_source: Külső naptár
+  mention_suggestions:
+    this_thread: Ez a szál
+    top_of_thread: A szál eleje
+    this_group: Ez a csoport
+    top_of_group: A csoport eleje
+    filter_places: Címsorok, szavazások, hozzászólások szűrése
+    filter_headings: Címsorok szűrése
+    headings: Címsorok
+    polls_and_pinned: Szavazások és kitűzöttek
+    comments: Hozzászólások
+    back: Vissza
+    notify: Értesítés
+    link_to: Hivatkozás

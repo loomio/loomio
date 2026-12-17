@@ -427,6 +427,7 @@ lv:
     formatting_help:
       label: Formatēšana
       title: Uzzini, kā formatēt tekstu ar Markdown
+    people: Cilvēki
   merge_accounts:
     email_may_belong_to_another_account: Ja šī adrese pieder citam kontam, vari kontus apvienot
     modal:
@@ -1518,22 +1519,16 @@ lv:
     country_disclaimer: Valsts tiek noteikta pēc lietotāja IP adreses un nav īpaši precīza. Uztver to tikai kā aptuvenu norādi.
   dashboard_welcome:
     title: Laipni lūdzam Loomio
-    subtitle: Sāciet bezmaksas izmēģinājumu savai grupai vai vispirms izpētiet personīgu
-      piemēra grupu.
+    subtitle: Sāciet bezmaksas izmēģinājumu savai grupai vai vispirms izpētiet personīgu piemēra grupu.
     trial_title: Sākt bezmaksas izmēģinājumu
-    trial_body: Izveidojiet vietu savai grupai, uzaiciniet dalībniekus un pieņemiet
-      pirmo īsto lēmumu.
+    trial_body: Izveidojiet vietu savai grupai, uzaiciniet dalībniekus un pieņemiet pirmo īsto lēmumu.
     trial_cta: Sākt bezmaksas izmēģinājumu
     demo_title: Izpētīt personīgu piemēra grupu
-    demo_body: Izmēģiniet balsošanu, aptauju veidošanu un grupas administratora iestatījumus
-      savā privātajā kopijā.
+    demo_body: Izmēģiniet balsošanu, aptauju veidošanu un grupas administratora iestatījumus savā privātajā kopijā.
   demo_vote_modal:
     title: Tas arī viss — balsot tiešām ir tik vienkārši.
-    signed_out_body: Jūs apskatāt piemēra grupu, tāpēc šī balss netika saglabāta. Izveidojiet
-      bezmaksas kontu, lai sāktu izmēģinājumu ar savu grupu vai izmēģinātu visu privātā
-      {groupName} kopijā.
-    signed_in_body: Vēlaties izmēģināt pa īstam? Atveriet savu privāto {groupName} kopiju,
-      kurā varat balsot, veidot aptaujas un pārbaudīt grupas administratora rīkus.
+    signed_out_body: Jūs apskatāt piemēra grupu, tāpēc šī balss netika saglabāta. Izveidojiet bezmaksas kontu, lai sāktu izmēģinājumu ar savu grupu vai izmēģinātu visu privātā {groupName} kopijā.
+    signed_in_body: Vēlaties izmēģināt pa īstam? Atveriet savu privāto {groupName} kopiju, kurā varat balsot, veidot aptaujas un pārbaudīt grupas administratora rīkus.
     open_private_copy: Atvērt manu privāto kopiju
     start_trial: Sākt bezmaksas izmēģinājumu
   dashboard_cards:
@@ -3522,3 +3517,16 @@ lv:
     external_events_count: "%{count} pasākumi"
     open_external_event: Atvērt pasākuma saiti
     external_source: Ārējais kalendārs
+  mention_suggestions:
+    this_thread: Šis pavediens
+    top_of_thread: Pavediena sākums
+    this_group: Šī grupa
+    top_of_group: Grupas sākums
+    filter_places: Filtrēt virsrakstus, aptaujas, komentārus
+    filter_headings: Filtrēt virsrakstus
+    headings: Virsraksti
+    polls_and_pinned: Aptaujas un piespraustie
+    comments: Komentāri
+    back: Atpakaļ
+    notify: Paziņot
+    link_to: Saite uz
