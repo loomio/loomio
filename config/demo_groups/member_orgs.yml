@@ -21,64 +21,64 @@ tags:
 people:
   - key: jo
     name: Jo Callaghan
-    username: jo_bayside
-    email: jo@bayside.example
+    username: jo_allhands
+    email: jo@allhands.example
     title: Club Commodore
-    avatar: config/demo_groups/assets/avatar-06.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-jo.png
   - key: ryan
     name: Ryan Tane
-    username: ryan_bayside
-    email: ryan@bayside.example
+    username: ryan_allhands
+    email: ryan@allhands.example
     title: Treasurer & Sponsorships
-    avatar: config/demo_groups/assets/avatar-01.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-ryan.png
   - key: mei
     name: Mei-Ling Zhou
-    username: mei_bayside
-    email: mei@bayside.example
+    username: mei_allhands
+    email: mei@allhands.example
     title: Head Coach · Dinghy Fleet
-    avatar: config/demo_groups/assets/avatar-02.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-mei.png
   - key: sam
     name: Sam Patel
-    username: sam_bayside
-    email: sam@bayside.example
+    username: sam_allhands
+    email: sam@allhands.example
     title: Club Secretary
-    avatar: config/demo_groups/assets/avatar-03.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-sam.png
   - key: tessa
     name: Tessa Korhonen
-    username: tessa_bayside
-    email: tessa@bayside.example
+    username: tessa_allhands
+    email: tessa@allhands.example
     title: Safety & Boatyard Officer
-    avatar: config/demo_groups/assets/avatar-04.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-tessa.png
   - key: mateo
     name: Mateo Silva
-    username: mateo_bayside
-    email: mateo@bayside.example
+    username: mateo_allhands
+    email: mateo@allhands.example
     title: Keelboat Race Captain
-    avatar: config/demo_groups/assets/avatar-05.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-mateo.png
   - key: hannah
     name: Hannah Brooks
-    username: hannah_bayside
-    email: hannah@bayside.example
+    username: hannah_allhands
+    email: hannah@allhands.example
     title: Social Sailing & New Members
-    avatar: config/demo_groups/assets/avatar-08.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-hannah.png
   - key: devon
     name: Devon Okafor
-    username: devon_bayside
-    email: devon@bayside.example
+    username: devon_allhands
+    email: devon@allhands.example
     title: Inter-Club & Harbour Liaison
-    avatar: config/demo_groups/assets/avatar-07.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-devon.png
   - key: priya
     name: Priya Nair
-    username: priya_bayside
-    email: priya@bayside.example
+    username: priya_allhands
+    email: priya@allhands.example
     title: Youth Learn-to-Sail Lead
-    avatar: config/demo_groups/assets/avatar-10.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-priya.png
   - key: liam
     name: Liam MacLeod
-    username: liam_bayside
-    email: liam@bayside.example
+    username: liam_allhands
+    email: liam@allhands.example
     title: Rescue RIB Skipper & Race Officer
-    avatar: config/demo_groups/assets/avatar-09.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-liam.png
 
 discussions:
   - key: welcome_club_guide
@@ -101,7 +101,7 @@ discussions:
     comments:
       - key: welcome_c1
         actor: sam
-        body: "Quick reminder for new members: you don't need to be on the committee to comment or suggest ideas! Just tag `@jo_bayside` or `@sam_bayside` if you'd like help setting up a member proposal."
+        body: "Quick reminder for new members: you don't need to be on the committee to comment or suggest ideas! Just tag `@jo_allhands` or `@sam_allhands` if you'd like help setting up a member proposal."
         reactions:
           - {person: jo, emoji: "💛"}
           - {person: hannah, emoji: "🙌"}
@@ -134,7 +134,7 @@ discussions:
           - {person: jo, emoji: "👍"}
       - key: elec_c2
         actor: ryan
-        body: "@hannah_bayside Agreed! Even with the $75 tier unchanged, the $15 adjustment on standard memberships covers our berthage and insurance increase with $1,400 to spare."
+        body: "@hannah_allhands Agreed! Even with the $75 tier unchanged, the $15 adjustment on standard memberships covers our berthage and insurance increase with $1,400 to spare."
 
   - key: nationals_regatta_funding
     actor: mateo
@@ -166,7 +166,7 @@ discussions:
           - {person: mateo, emoji: "🙌"}
       - key: regatta_c2
         actor: priya
-        body: "@mateo_bayside Love seeing 8 dedicated youth/hardship travel grants built directly into the regatta budget instead of handled ad hoc!"
+        body: "@mateo_allhands Love seeing 8 dedicated youth/hardship travel grants built directly into the regatta budget instead of handled ad hoc!"
 
   - key: winter_safety_policy
     actor: tessa
@@ -194,7 +194,7 @@ discussions:
       - key: safety_c2
         actor: tessa
         reply_to: safety_c1
-        body: "@liam_bayside Super practical catch—I've updated the proposal below to allow sheltered inner-bay buddy-sailing under 12 knots for adult crews when no RIB skipper is available, while keeping the RIB mandatory for youth sessions and open-harbour racing. Does that work?"
+        body: "@liam_allhands Super practical catch—I've updated the proposal below to allow sheltered inner-bay buddy-sailing under 12 knots for adult crews when no RIB skipper is available, while keeping the RIB mandatory for youth sessions and open-harbour racing. Does that work?"
         reactions:
           - {person: liam, emoji: "🙏"}
           - {person: mei, emoji: "👏"}
@@ -223,7 +223,7 @@ polls:
     title: "Elect 3 Committee Members (Single Transferable Vote — STV)"
     details: "Rank the 5 candidates in order of preference (1st choice, 2nd choice, etc.). Three seats are open; 50% member quorum required."
     stv_seats: 3
-    stv_method: meek
+    stv_method: scottish
     stv_quota: droop
     quorum_pct: 50
     options:
@@ -332,12 +332,12 @@ poll_comments:
     poll: winter_safety_motion
     parent_vote_by: liam
     actor: tessa
-    body: "@liam_bayside Added the sheltered inner-bay calm-water (<12kt) buddy exception for adult crews to the motion—ready for another look!"
+    body: "@liam_allhands Added the sheltered inner-bay calm-water (<12kt) buddy exception for adult crews to the motion—ready for another look!"
   - key: safety_reply_liam
     poll: winter_safety_motion
     reply_to: safety_reply_tessa
     actor: liam
-    body: "@tessa_bayside Spot on—switching my vote to Agree now."
+    body: "@tessa_allhands Spot on—switching my vote to Agree now."
 
 notifications:
   - discussion: committee_election_2026
