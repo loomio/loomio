@@ -66,7 +66,7 @@ class TopicGuestAccessTest < ActiveSupport::TestCase
 
     preview = TopicService.move_access(topic: @topic, params: {group_id: @destination.id}, actor: @admin)
 
-    assert_equal 6, preview[:members_losing_access_count]
+    assert_equal 7, preview[:members_losing_access_count]
     assert preview[:can_retain_members_as_guests]
     assert_equal groups(:group).id, @topic.reload.group_id
     refute topic_readers(:reader_loud_reader).reload.guest?
@@ -174,7 +174,7 @@ class TopicGuestAccessTest < ActiveSupport::TestCase
 
   test 'direct move preview includes current guests and members who have not participated' do
     preview = TopicService.move_access(topic: @topic, params: {make_direct: true}, actor: @admin)
-    expected = %i[user member member_quiet member_normal member_loud reader_quiet reader_normal reader_loud
+    expected = %i[moderator user member member_quiet member_normal member_loud reader_quiet reader_normal reader_loud
                   guest_quiet guest_normal guest_admin_normal guest_loud member_guest_loud former_member_guest]
 
     assert_equal expected.length, preview[:members_losing_access_count]

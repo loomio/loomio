@@ -50,6 +50,7 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
       "new_coordinator" => NotificationDeliveryRouters::NewCoordinator,
       "new_delegate" => NotificationDeliveryRouters::NewDelegate,
       "new_discussion" => NotificationDeliveryRouters::DiscussionEvent,
+      "new_moderator" => NotificationDeliveryRouters::NewModerator,
       "outcome_announced" => NotificationDeliveryRouters::OutcomeEvent,
       "outcome_created" => NotificationDeliveryRouters::OutcomeEvent,
       "outcome_review_due" => NotificationDeliveryRouters::OutcomeReviewDue,
@@ -99,6 +100,7 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
       "new_coordinator" => membership,
       "new_delegate" => membership,
       "new_discussion" => discussions(:discussion),
+      "new_moderator" => membership,
       "outcome_announced" => @outcome,
       "outcome_created" => @outcome,
       "outcome_review_due" => @outcome,
@@ -377,6 +379,7 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
       "membership_resent" => [ membership, recipient, %w[email] ],
       "new_coordinator" => [ membership, recipient, %w[email in_app] ],
       "new_delegate" => [ membership, recipient, %w[email in_app] ],
+      "new_moderator" => [ membership, recipient, %w[email in_app] ],
       "user_added_to_group" => [ membership, recipient, %w[email in_app] ]
     }
 
@@ -446,7 +449,7 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
       auth_key: "auth-key"
     )
 
-    %w[membership_request_approved new_coordinator new_delegate].each do |kind|
+    %w[membership_request_approved new_coordinator new_delegate new_moderator].each do |kind|
       notification = route_notification(kind: kind, subject: membership)
       assert_equal %w[email in_app], channels_for(notification, recipient), kind
       assert_equal [ "push" ], channels_for(notification, subscription), kind

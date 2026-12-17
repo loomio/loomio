@@ -45,7 +45,7 @@ class Server0ProvisioningTest < ActionDispatch::IntegrationTest
     assert_equal false, member.fetch('pending')
     assert_equal true, rows.find { |row| row['id'] == pending.id }.fetch('pending')
     assert_equal @group.memberships.count, json.dig('meta', 'total')
-    assert_equal %w[accepted_at admin delegate group_id id pending user_email user_id user_name], member.keys.sort
+    assert_equal %w[accepted_at admin delegate group_id id moderator pending user_email user_id user_name], member.keys.sort
     assert_equal rows.pluck('id').sort, rows.pluck('id')
 
     get '/api/server0/memberships', params: { group_id: @group.id, limit: 1, offset: 1 }, headers: @headers

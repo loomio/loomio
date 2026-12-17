@@ -1,4 +1,5 @@
 class Api::V1::MembershipsController < Api::V1::RestfulController
+  rescue_from(ActionController::BadRequest) { |e| respond_with_standard_error e, 400 }
   load_resource only: [:set_volume]
   before_action :require_current_user, only: [ :notification_history, :people ]
 
