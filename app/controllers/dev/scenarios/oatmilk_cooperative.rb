@@ -665,6 +665,16 @@ module Dev::Scenarios::OatmilkCooperative
 
   def setup_manual_oatmilk_thread_navigation
     _group, coordinator, discussion = create_manual_oatmilk_cooperative
+    discussion.update!(
+      description: <<~HTML,
+        <p>Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛</p>
+        <h2>Collection schedule</h2>
+        <p>Plan weekly collections across the three participating cafes and confirm who tracks bottle return rates.</p>
+        <h2>Deposit and washing</h2>
+        <p>Confirm deposit guidance, washing capacity, and food-safety checks for every returned batch.</p>
+      HTML
+      description_format: 'html'
+    )
     commenter = User.find_by!(email: 'alex@oatmilk.example')
     12.times do |index|
       CommentService.create(
