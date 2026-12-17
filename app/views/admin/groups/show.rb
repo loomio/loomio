@@ -131,7 +131,7 @@ class Views::Admin::Groups::Show < Views::Admin::Layout
       input(id: "export-email-#{@group.id}", name: "email", type: "email", required: true, placeholder: "Recipient email")
       select(name: "export_format", aria: { label: "Export format" }) do
         option(value: "json") { "JSON" }
-        option(value: "csv") { "CSV" }
+        option(value: "csv") { "CSV (zip)" }
       end
       button(type: "submit", class: "admin-button admin-button--secondary") { "Send export" }
       p(class: "admin-inline-form__help") { "JSON is a complete Loomio archive. CSV is a readable summary of groups, memberships, discussions, comments, polls, votes and outcomes." }
