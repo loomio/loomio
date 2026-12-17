@@ -1,18 +1,18 @@
 ---
 title: Прапановы
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: ef3b8152b1cfe99c
-  choose-a-proposal-template: 9fd37e3b3073567e
+  choose-a-proposal-template: a4940e3b61fdb1ce
   other-proposal-templates: 9a9b38e1334ccdcb
   proposal-records: 25f316c0e2a0df9c
 title_source: 834cfc1ee23734e1
@@ -38,7 +38,7 @@ title_generated: b8de8f141131d27d
 | [Згода](consent/) | Ці бяспечна гэта паспрабаваць, ці ёсць абгрунтаванае пярэчанне? | Група прымае рашэнні на аснове згоды |
 | [Кансенсус](consensus/) | Якая ваша пазіцыя адносна гэтай прапановы? | Група імкнецца да агульнай згоды |
 
-![](proposal_templates_list.png)
+![Выбар шаблонаў прапаноў з варыянтамі «Праверка меркаванняў», «Парада», «Згода» і «Кансенсус»](proposal_templates_list.png)
 
 Выкарыстоўвайце шаблон, варыянты адказу ў якім адпавядаюць пытанню, на якое вам патрэбны адказ. На старонцы кожнага шаблону апісаны выпадкі яго выкарыстання, налады, форма галасавання і вынікі.
 

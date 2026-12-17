@@ -2,7 +2,7 @@
 
 # Group privacy
 
-Privacy controls who can find a group and who can read its content. On the group page, open **Settings**, select **Edit group settings**, and choose **Privacy**.
+Privacy controls who can find a group and who can read its content. On the group page, open **Settings** and choose **Privacy**.
 
 ![Group privacy settings](group_privacy_settings.png#width-90)
 
@@ -54,7 +54,7 @@ Under **How do people join?**, choose one of the following options:
 | **Request to join** | People request to join and wait for approval |
 | **Invitation only** | People need an invitation to join |
 
-When approval is required, people select **Join group**, answer the joining prompt, and submit a request. See [Inviting people](/en/user_manual/groups/inviting_people#request-to-join-group) for instructions on customizing the prompt, reviewing requests, and inviting people directly.
+When approval is required, people select **Join group**, answer the joining prompt, and submit a request. See [Members](/en/user_manual/groups/member_management#request-to-join-group) for instructions on customizing the prompt, reviewing requests, and inviting people directly.
 
 <!-- translation-section: group-directory -->
 

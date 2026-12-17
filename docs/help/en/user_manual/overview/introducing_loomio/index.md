@@ -34,6 +34,8 @@ Give people a useful and recognizable place to arrive in:
 
 Use your own photo in your profile and the organization's logo for the group. This helps people recognize who invited them and which organization an email is about.
 
+![A prepared group page with cover illustration, description, category tags, and a pinned welcome thread](/en/user_manual/groups/group_page.png)
+
 <!-- translation-section: decide-where-work-belongs -->
 
 ## Decide where work belongs
@@ -94,7 +96,7 @@ If the group is not ready to settle every rule, agree on a provisional process f
 
 ## Invite people
 
-[Invite people](/en/user_manual/groups/inviting_people) with a short personal message that explains:
+[Invite people](/en/user_manual/groups/member_management#send-invitations-via-email) with a short personal message that explains:
 
 - why the group is using Loomio;
 - what you are asking them to do first;
@@ -102,6 +104,8 @@ If the group is not ready to settle every rule, agree on a provisional process f
 - where they can get help.
 
 You can begin with a small group of people who will actively test the process, or invite the whole group when everyone needs to participate from the start. In either case, have a discussion ready for them rather than inviting people into an empty group.
+
+![Inviting people to a group with a short personal welcome message](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -118,6 +122,8 @@ Ask people to:
 
 Members do not need to create a password. They can [sign in by email](/en/user_manual/users/signing_in), and they can reply to eligible discussion emails without first navigating back to the thread.
 
+![Voting on a proposal and adding a short reason](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Use notifications deliberately
@@ -129,6 +135,8 @@ When starting a discussion, notify the people whose input is needed at that stag
 If you create a discussion and poll together only to capture a vote, avoid sending a discussion invitation immediately followed by a poll invitation. Either start the discussion without notifying people and invite them through the poll, or run a [standalone poll](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 Show members the [Catch-up and notification settings](/en/user_manual/users/email_settings), especially if they do not expect to visit Loomio every day.
+
+![Group notification settings showing Catch-up only, When notified, and All activity](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -143,5 +151,7 @@ A first process should demonstrate the complete pattern:
 5. Publish an [outcome](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) stating what was decided and what happens next.
 
 The outcome closes the loop and creates a record that members can return to later. Afterward, ask what worked, adjust the process, and choose the next recurring piece of work to run in Loomio.
+
+![A published outcome closing the loop on a proposal with a review date](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 For a facilitated sequence from discussion to decision, see [Making decisions](/guides/making-decisions/). For meeting and formal voting workflows, see [Better meetings](/guides/better-meetings/) and [AGMs and formal resolutions](/guides/agms-and-resolutions/).

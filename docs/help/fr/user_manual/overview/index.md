@@ -1,24 +1,24 @@
 ---
 title: Premiers pas
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 06c107e2d5a15773
   how-loomio-works: 6be545c9e54236d8
-  groups: 94d899f70dc7ba9e
-  discussions: 3edabda0887e9279
-  polls-and-proposals: afc527b9a7fafad3
+  groups: dde42f70168b09d5
+  discussions: f844ca5c9ddaef35
+  polls-and-proposals: 4587c2760e2f3fb7
   try-it-out: b95dfe6ca7cef9ad
   how-people-use-loomio: 2a3b7889c2351c5a
 title_source: 831d0f72d242b7d1
@@ -49,7 +49,7 @@ Loomio comporte trois éléments principaux : les groupes, les discussions et 
 
 Un groupe est un espace où une organisation, une équipe ou une communauté peut travailler ensemble. Sa page d’accueil explique l’objectif du groupe et propose des liens vers ses fils, sondages, membres, fichiers, tâches, favoris et paramètres.
 
-![](orientation_group.png)
+![En-tête, description et cartes de navigation du groupe All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Un groupe est un espace où une organisation, une équipe ou une communauté peu
 
 Les discussions regroupent les informations et les échanges sur un sujet. Les personnes peuvent partager du contexte, publier des commentaires, répondre, réagir et utiliser des sondages pour faire avancer une discussion vers une conclusion.
 
-![](orientation_discussion.png)
+![Discussion « Winter Twilight Racing and On-Water Safety Protocol » avec contexte et commentaires](orientation_discussion.png)
 
 Au fil du temps, les discussions constituent un historique consultable des informations examinées et des décisions prises par votre groupe.
 
@@ -67,7 +67,7 @@ Au fil du temps, les discussions constituent un historique consultable des infor
 
 Les sondages aident un groupe à comprendre les préférences, à recueillir des avis et à prendre des décisions. Différents modèles de sondage permettent de suivre différents processus. Une proposition invite les personnes à se prononcer sur une ligne d’action suggérée et à expliquer la raison de leur réponse.
 
-![](orientation_proposal.png)
+![Proposition « Regatta funding » affichant les détails et les options de vote Accord, Abstention et Désaccord](orientation_proposal.png)
 
 Les sondages peuvent faire partie d’une discussion ou être menés indépendamment depuis **Sondages** sur la page d’un groupe.
 

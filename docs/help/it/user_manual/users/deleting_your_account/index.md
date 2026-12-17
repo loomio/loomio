@@ -1,18 +1,18 @@
 ---
 title: Eliminare il tuo account
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 5afec518e53a924b
   what-does-delete-account-mean: 165027f8443299e4
-  to-delete-your-account-entirely: 7b634a0c6eb5d6df
+  to-delete-your-account-entirely: d048de080f31604a
 title_source: 26a117d6f45e95e8
 title_generated: e561657876a45252
 ---
@@ -44,13 +44,10 @@ Per informazioni su come Loomio gestisce i tuoi dati, consulta la nostra [inform
 
 1. Accedi a Loomio.
 2. Seleziona il tuo nome nella barra laterale per aprire **Impostazioni utente**. Se la barra laterale è chiusa, aprila con il pulsante del menu (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. In **Disattiva o elimina**, seleziona **Rimuovi account**.
 
-![](delete_user.png)
+![La pagina Impostazioni utente con Rimuovi account evidenziato sotto Disattiva o elimina](delete_user.png)
 
 4. Conferma che vuoi eliminare definitivamente il tuo account.
 
-![](permanently_delete_account.png#width-80)
+![La finestra di conferma per eliminare definitivamente un account Loomio](permanently_delete_account.png#width-80)

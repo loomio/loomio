@@ -1,26 +1,26 @@
 ---
 title: Neuvoja
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/advice/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 8dc34b3e25e4b55f
   when-to-use-advice: d98ed1affd9abbd3
-  example-choose-a-washing-supplier: d7d3c4402b975296
-  set-up-the-proposal: e93938cfa0895f27
-  vote: e076d476b50d1445
-  read-the-results: 937eff4c74abcc79
-  share-an-outcome: 1f762148d1f18b1d
+  example-choose-a-washing-supplier: c7aefa08eb787354
+  set-up-the-proposal: 4f3bdc3adc5fdbc2
+  vote: f36bc7b9a2cc5ea6
+  read-the-results: a9bffb22e03729ff
+  share-an-outcome: 505028b56f490626
 generated:
   introduction: 4e3005d38250878a
   when-to-use-advice: f1ac3ee180b7bb28
-  example-choose-a-washing-supplier: 2918462be33378cd
-  set-up-the-proposal: '082fe51100eb450c'
-  vote: 201bba39c03f0320
-  read-the-results: a105de54fad04804
-  share-an-outcome: 7d1f5dcc1c6791f0
+  example-choose-a-washing-supplier: 64fec83a7968cb7e
+  set-up-the-proposal: 5cace6f6c5e13da5
+  vote: c32fa28d49814fe1
+  read-the-results: d5e26e8fa91eadf0
+  share-an-outcome: b2ebf45c3b820081
 title_source: 305f5e5463e18d7f
 title_generated: 99221c07d0a16699
 ---
@@ -43,9 +43,9 @@ Neuvoja-ehdotuksessa ei äänestetä hyväksymisestä. Kerro, kuka tekee päät�
 
 <!-- translation-section: example-choose-a-washing-supplier -->
 
-## Esimerkki: valitse pesupalvelun toimittaja
+## Esimerkki: valitse venemekaanikko
 
-Oatmilk-osuuskunnan toiminnasta vastaavan henkilön on valittava pesupalvelun toimittaja. Hän pyytää neuvoja kapasiteetista, elintarviketurvallisuuden seurantatiedoista, vedenkäytöstä, palvelun vasteajoista ja tuesta.
+All Hands Sailing Clubin turvallisuus- ja telakkavastaavan on valittava venemekaanikko huoltamaan pelastus-RIB-veneiden perämoottorit ennen talvea. Hän pyytää neuvoja huoltoajasta, takuun kattavuudesta, varaosien saatavuudesta ja tuntihinnoista.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Oatmilk-osuuskunnan toiminnasta vastaavan henkilön on valittava pesupalvelun to
 
 Kuvaile päätös, nimeä päätöksentekijä ja lisää osallistujien tarvitsemat tiedot. Kutsu ihmisiä, joihin päätös vaikuttaa tai joilla on asiaan liittyvää tietoa. Oletusvaihtoehdoilla osallistuja voi antaa neuvoja tai pidättäytyä ottamasta kantaa.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Äänestä
 
 Osallistujat valitsevat **Neuvoja** ja esittävät konkreettisen suosituksen, riskin, kysymyksen tai asiaan liittyvän kokemuksen. He voivat pidättäytyä ottamasta kantaa, jos heillä ei ole hyödyllistä lisättävää.
 
-![](../proposal_advice_voting.png)
+![Neuvoja-äänestyslomake, jossa seuran jäseniltä kysytään venemekaanikoista pelastus-RIB-veneiden perämoottoreita varten](../proposal_advice_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Osallistujat valitsevat **Neuvoja** ja esittävät konkreettisen suosituksen, ri
 
 Kaavio näyttää, ketkä ovat vastanneet, mutta Neuvoja-ehdotuksen varsinainen sisältö on perusteluissa. Etsi rajoitteita, yhteneviä näkemyksiä ja ristiriitaisia suosituksia sen sijaan, että pitäisit yleisintä vastausta päätöksenä.
 
-![](../proposal_advice_results.png)
+![Neuvoja-ehdotuksen tulokset, joissa näkyvät seuran kippareiden, rahastonhoitajan ja päävalmentajan kirjalliset suositukset](../proposal_advice_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Jaa johtopäätös
 
 Kun ehdotus sulkeutuu, päätöksentekijä jakaa johtopäätöksen. Siinä kerrotaan, mitä hän päätti ja miten neuvot vaikuttivat päätökseen. Katso johtopäätösten käyttöohjeet sivulta [Jaa johtopäätös](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Johtopäätös, jossa nimetään valittu toimittaja ja kerrotaan, mitä neuvoja valinnassa noudatettiin](outcome.png)

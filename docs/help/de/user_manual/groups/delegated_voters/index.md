@@ -1,14 +1,14 @@
 ---
 title: Delegierte mit Stimmrecht
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: b9d13e29bc0dd061
+  introduction: 19e680a826434400
 title_source: 71bebf9802e7d67d
 title_generated: ecbaeb51974ecbce
 ---
@@ -31,8 +31,6 @@ Um eine Abstimmung oder einen Vorschlag zu erstellen, bei dem nur Delegierte abs
 
 Wenn du auswählst, wen du zur Stimmabgabe einladen möchtest, wähle **Delegierte von [Gruppenname]**.
 
-![Option „Delegierte von Oatmilk Cooperative“ im Formular zur Einladung zur Stimmabgabe](poll_invite_delegates_group.png)
+![Option „Delegierte von All Hands Sailing Club“ im Formular zur Einladung zur Stimmabgabe](poll_invite_delegates_group.png)
 
 Um alle Delegierten einer Gruppe zu sehen, öffne den Reiter **Mitglieder** und wähle im Filtermenü **Delegierte**.
-
-![Option „Delegierte“ im Mitgliederfilter](members_list_delegates.png)

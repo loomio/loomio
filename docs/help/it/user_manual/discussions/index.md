@@ -1,18 +1,18 @@
 ---
 title: Discussioni
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: fc159001e81b9317
+  introduction: 0c87319eedb19f11
   common-uses: 030d1c367ec07d1e
   boards-and-governance: d0606a81419c131b
   member-participation: b80316f0412192de
@@ -36,7 +36,7 @@ Puoi usare le discussioni per vari scopi, dagli aggiornamenti generali ai flussi
 
 Man mano che le persone commentano e votano, la conversazione documenta i passaggi principali, ai quali puoi accedere in qualsiasi momento. Per iniziare, consulta [Avvia una discussione](/en/user_manual/discussions/starting_a_discussion/) e [Usare le conversazioni](/en/user_manual/discussions/using_discussions/).
 
-![La discussione sulle bottiglie a rendere per i clienti del bar, con un commento e una proposta](discussion-example.png)
+![La discussione sulle regate serali invernali e il protocollo di sicurezza in acqua, con un commento e una proposta](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

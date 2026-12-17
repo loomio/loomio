@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: affb748000397a50
+  introduction: fa69cd6936d18f99
   common-uses: 721b8ac05a38e1bd
   boards-and-governance: 3c0969efbe38177c
   member-participation: 5f900cc36420e1f2
@@ -14,11 +14,11 @@ generated:
 title: Diskusijos
 title_source: 60157cfcfe3f31c3
 title_generated: d680d1eb1589348d
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -36,7 +36,7 @@ Diskusijas gali naudoti viskam – nuo bendrų naujienų iki struktūrizuotų da
 
 Žmonėms komentuojant ir balsuojant, gijoje kaupiamas svarbiausių etapų įrašas, prie kurio gali bet kada pereiti. Kad pradėtum, peržiūrėk [Diskusijos pradėjimas](/en/user_manual/discussions/starting_a_discussion/) ir [Gijų naudojimas](/en/user_manual/discussions/using_discussions/).
 
-![Diskusija „Grąžinami buteliai kavinės klientams“ su komentaru ir pasiūlymu](discussion-example.png)
+![Diskusija „Žiemos prieblandos lenktynės ir saugos vandenyje protokolas“ su komentaru ir pasiūlymu](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

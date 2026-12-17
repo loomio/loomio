@@ -1,39 +1,39 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
   send-the-invitations: f12fc1806394f916
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: 1c79730ef31e530e
-  invite-people-to-vote-in-a-poll: c5baa4e69fb1d5d8
-  choose-an-audience: d516ecd6d693e69d
-  check-your-recipients: a16351d1beab1808
+  invite-people-to-vote-in-a-poll: b12a013e50b94968
+  choose-an-audience: 53c9319b6db7230e
+  check-your-recipients: 9686674523eecf4b
   invite-guests-or-experts: 7e31985a432ee11a
   send-the-invitations: 901d5a64aba8d8ad
   engage-people-while-a-poll-is-running: 5f41139b394172bb
   add-voters-to-the-poll: 0bd385b43f248253
   remove-people-from-the-poll: 07b647288b2f0199
   remind-people-to-vote: 6e83bd9db8bd6afb
-  view-notification-history: 279379eb0ed5c1eb
+  view-notification-history: 470c3c13c21e5f03
   close-early: 6cc2c8c8d4c7f130
   reopen: 71f0d78d23e4ec0d
 title: 투표자 관리
 title_source: 10858faa0464257e
 title_generated: 401fbabba5aca6af
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -51,8 +51,6 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ## 투표 참여 초대
 
 **선택한 사람만**으로 투표를 시작하면 **투표자 관리** 창이 자동으로 열립니다. 투표에서 **투표자 관리**를 선택해 열 수도 있습니다.
-
-![투표 하단의 투표자 관리 버튼](proposal_after_start.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -72,15 +70,13 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-초대 대상을 선택하면 해당 사람들을 한꺼번에 초대할 수 있습니다. 예를 들어 **Oatmilk Cooperative**를 선택하면 해당 그룹의 모든 사람이 포함됩니다. 연결된 채팅방을 선택해 그곳에 초대를 게시할 수도 있습니다. 채팅방에 초대를 게시해도 채팅방 멤버가 투표자로 추가되지는 않습니다.
+초대 대상을 선택하면 해당 사람들을 한꺼번에 초대할 수 있습니다. 예를 들어 **All Hands Sailing Club**을 선택하면 해당 그룹의 모든 사람이 포함됩니다. 연결된 채팅방을 선택해 그곳에 초대를 게시할 수도 있습니다. 채팅방에 초대를 게시해도 채팅방 멤버가 투표자로 추가되지는 않습니다.
 
 <!-- translation-section: check-your-recipients -->
 
 ### 포함된 사람 확인
 
 초대 대상을 선택하면 입력란에 대상 이름과 포함된 사람 수가 표시됩니다. 초대를 보내기 전에 이 인원수를 확인하세요.
-
-![Oatmilk Cooperative가 선택되어 있고 입력란 아래에 수신자 수가 표시된 화면](proposal_invite_members.png)
 
 초대 대상 이름을 선택하면 개별 사람들의 목록으로 펼쳐집니다. 사람 옆의 **×**를 선택하면 이번 초대에서 제외할 수 있습니다. 해당 사람이 그룹에서 제외되지는 않습니다.
 
@@ -142,7 +138,7 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 
 투표의 점 세 개 메뉴(**⋯**)를 열고 **알림 기록**을 선택하면 초대받은 사람과 각 초대를 보낸 시점을 확인할 수 있습니다. 읽음 정보가 제공되는 경우 읽음 여부도 확인할 수 있습니다.
 
-![투표 초대 수신자가 표시된 알림 기록](../../discussions/notifying_people/poll_notification_example.png)
+![투표 초대 수신자가 표시된 알림 기록](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

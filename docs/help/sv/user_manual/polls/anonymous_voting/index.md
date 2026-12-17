@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: f14702d6f6db8c59
-  how-anonymous-voting-protects-voters: 9975e4decfa48865
-  while-voting-is-open: 735657fae828317e
+  how-anonymous-voting-protects-voters: f33221ffea04074d
+  while-voting-is-open: d65bad442e5d6e85
   votes-cannot-be-changed: fa8dd85251a104bd
   why-anonymous-votes-do-not-have-reasons: 3df27031552db367
   results-and-exports: 8f73f34e71a840ca
-  participation-verification: 3f1c2c885fe8bfd7
+  participation-verification: 7a9e68f6ccce271f
   reminders: efc41cbf3628e3bf
   what-coordinators-and-administrators-can-see: 7d36ff21baab0c0a
   limits-of-anonymous-voting: b8bb60e93c21ac6f
@@ -39,9 +39,9 @@ title: Anonym röstning
 title_source: 1bc4567506ad4d51
 title_generated: d8c896284595acd4
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,6 +70,8 @@ Inget gemensamt ID kopplar ihop dessa uppgifter. Inlämnade röster saknar ocks�
 
 Uppgifterna skiljs åt när rösten sparas – skyddet bygger inte bara på att namn döljs i gränssnittet.
 
+![Inställningen Anonym röstning under Fler inställningar när du skapar en omröstning](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Medan röstningen är öppen
@@ -83,6 +85,8 @@ När någon röstar:
 - skapas ingen rösthändelse, notis, e-post, kommentar eller aktivitetspost;
 - visas ingen kopia av personens val efter inlämningen; och
 - bekräftar skärmen bara att rösten har registrerats.
+
+![En öppen anonym omröstning som bekräftar att din röst har registrerats, med dolda resultat tills den stängs](anonymous_vote_recorded.png)
 
 Deltagaruppgifterna innehåller inte den exakta tidpunkten då en person röstade, och inlämnade röster sorteras inte efter tidpunkten för inlämning.
 
@@ -121,6 +125,8 @@ En anonym omröstning kan inte återöppnas efter att den har stängts.
 När en anonym omröstning har stängts kan alla som kan se resultatet se vilka som deltog. Ingen kan se detta medan röstningen är öppen.
 
 Välj **Visa röster** för att se listan. Den visar alltid vilka som var röstberättigade och visar aldrig hur eller när någon röstade. Om varje person har röstat visas bara om tillräckligt många deltog: minst omröstningens kvorum (om det har angetts), annars minst hälften av de röstberättigade väljarna, och aldrig färre än tre röster.
+
+![Deltagarlistan Visa röster i en stängd anonym omröstning som visar röstberättigade väljare utan att avslöja deras val](anonymous_view_votes.png)
 
 Gruppens medlemmar och omröstningens väljare ser också när varje person gick med i gruppen och vem som bjöd in dem. Gruppadmin ser även e-postadresser för att kunna skilja personer med samma namn åt.
 

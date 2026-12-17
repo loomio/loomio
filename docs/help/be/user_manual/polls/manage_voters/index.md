@@ -1,42 +1,40 @@
 ---
 title: Кіраванне выбаршчыкамі
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: ddb0032b126bcb27
-  invite-people-to-vote-in-a-poll: 4edee126f9e67f7b
+  invite-people-to-vote-in-a-poll: 9510bcd7dd4cbcf2
   invite-guests-or-experts: 545038b4614dd029
   engage-people-while-a-poll-is-running: af4d8eb16f8345cd
   add-voters-to-the-poll: 7a3be911cca8f509
   remove-people-from-the-poll: d37b9927732bbade
   remind-people-to-vote: defb30e6f6b7715f
-  view-notification-history: c7729f7dca191315
+  view-notification-history: fb65b99c1978b99b
   close-early: 865dd577651c5d78
   reopen: 84acd9c4591651c1
-  choose-an-audience: 4e6b8eb3af3b8c51
-  check-your-recipients: 534fd8e7e55678cb
+  choose-an-audience: 80f10b5566e7d1c4
+  check-your-recipients: ace906f3657f9f36
   send-the-invitations: cd2db1671b0d43bc
 title_source: 10858faa0464257e
 title_generated: 13cd39f6bafa8971
-needs_review:
-  choose-an-audience: use "Выбар" instead of "Выберыце" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -53,8 +51,6 @@ needs_review:
 ## Запрасіце людзей галасаваць
 
 Пасля запуску апытання з варыянтам **Толькі выбраныя людзі** аўтаматычна адкрываецца акно **Кіраванне выбаршчыкамі**. Вы таксама можаце адкрыць яго, выбраўшы **Кіраванне выбаршчыкамі** ў апытанні.
-
-![Кнопка «Кіраванне выбаршчыкамі» ўнізе апытання](proposal_after_start.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -74,15 +70,13 @@ needs_review:
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Выберыце аўдыторыю, каб запрасіць гэтых людзей разам. Напрыклад, калі выбраць **Oatmilk Cooperative**, у запрашэнне будуць уключаны ўсе ўдзельнікі гэтай групы. Вы таксама можаце выбраць падключаны чат, каб размясціць у ім запрашэнне — размяшчэнне запрашэння ў чаце не дадае яго ўдзельнікаў у якасці выбаршчыкаў.
+Абярыце аўдыторыю, каб запрасіць гэтых людзей разам. Напрыклад, калі выбраць **All Hands Sailing Club**, у запрашэнне будуць уключаны ўсе ўдзельнікі гэтай групы. Вы таксама можаце выбраць падключаны чат, каб размясціць у ім запрашэнне — размяшчэнне запрашэння ў чаце не дадае яго ўдзельнікаў у якасці выбаршчыкаў.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Праверце, хто ўключаны ў запрашэнне
 
 Пасля выбару аўдыторыі ў полі паказваюцца яе назва і колькасць уключаных людзей. Праверце гэтую колькасць перад адпраўкай запрашэння.
-
-![Выбрана Oatmilk Cooperative, пад полем паказана колькасць атрымальнікаў](proposal_invite_members.png)
 
 Націсніце на назву аўдыторыі, каб разгарнуць спіс асобных людзей. Затым вы можаце выбраць **×** побач з імем, каб выключыць чалавека з гэтага запрашэння. Гэта не выдаляе чалавека з групы.
 
@@ -144,7 +138,7 @@ needs_review:
 
 Адкрыйце меню апытання з трыма кропкамі (**⋯**) і выберыце **Гісторыя апавяшчэнняў**, каб убачыць, каго запрасілі, калі адправілі кожнае запрашэнне і ці прачыталі яго, калі такая інфармацыя даступная.
 
-![Гісторыя апавяшчэнняў з атрымальнікамі запрашэння ў апытанне](../../discussions/notifying_people/poll_notification_example.png)
+![Гісторыя апавяшчэнняў з атрымальнікамі запрашэння ў апытанне](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

@@ -1,28 +1,26 @@
 ---
 sections:
-  introduction: 988679ffd3d29834
-  export-data: '024783a0614721d2'
+  introduction: c9b0e9850c4ed11f
+  export-data: 321428e867497678
   export-group-data-as-csv: c0845f09bff828f2
   export-group-data-as-html: 659fd5e14956b00e
   export-group-data-as-json: 4c2131f4518b7469
-  print-thread-to-pdf: 1a1d0598f4277ba1
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
 generated:
-  introduction: 2d1196a8ae48d182
-  export-data: 1b52468dcd9d3709
+  introduction: f1763714de96ddb5
+  export-data: 1652d24547083c6b
   export-group-data-as-csv: ffc5fd456920c1d0
   export-group-data-as-html: 65c0976c16d7895f
   export-group-data-as-json: 507cf0ba914ae86a
-  print-thread-to-pdf: 327fef39b55d200f
   import-your-group-data-on-another-loomio-server: 2fba48b84ed4348a
 title: Duomenų eksportavimas
 title_source: 29049648f87b87f5
 title_generated: c03ec434135ec44c
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +32,7 @@ Su grupės duomenų eksportavimu gali:
 - Atsisiųsti narių duomenis, kad patikrintum grupės narystę.
 - Archyvuoti arba analizuoti savo grupės gijas, komentarus ir apklausas.
 - Atidaryti apklausos rezultatus skaičiuoklėje arba scenarijuje.
-- [Atsispausdinti arba išsaugoti gijos ar apklausos PDF failus savo įrašams.](#print-thread-to-pdf)
+- [Atsispausdinti arba išsaugoti giją kaip PDF ar Markdown](/en/user_manual/discussions/using_discussions#print) savo įrašams.
 - Perkelti savo grupę, įskaitant jos naudotojus, gijas, apklausas ir failus, į kitą „Loomio“ serverį.
 
 Šią funkciją gali naudoti, kad pereitum iš „Loomio“ prieglobos paslaugos į [savarankiškai prižiūrimą serverį](https://github.com/loomio/loomio). Jei turi savo serverį ir nori pereiti prie „Loomio“ valdomos prieglobos JAV, ES arba Australijoje, [susisiek su mumis](/contact).
@@ -47,7 +45,7 @@ Su grupės duomenų eksportavimu gali:
 
 Grupės duomenis gali eksportuoti tik grupės administratorius. Grupės puslapyje atidaryk **Nustatymai** ir pasirink **Eksportuoti grupės duomenis**.
 
-![Grupės duomenų eksportavimo veiksmas „Oatmilk Cooperative“ nustatymų puslapyje](group_export_group_data.png)
+![Grupės duomenų eksportavimo puslapis, kuriame rodomos CSV, HTML ir JSON atsisiuntimo parinktys](group_export_group_data.png)
 
 „Loomio“ paruošia eksportą fone ir el. paštu atsiunčia tau atsisiuntimo nuorodą, kai jis būna paruoštas. Nuoroda galioja vieną savaitę.
 
@@ -84,14 +82,6 @@ Naudok JSON, kad perkeltum savo grupės duomenis į savarankiškai prižiūrimą
 - Pogrupiai, laukiantys ištrynimo
 - Neuždarytos anoniminės apklausos
 - Tiesioginės gijos ir apklausos, kurios nepriklauso grupei
-
-<!-- translation-section: print-thread-to-pdf -->
-
-## Spausdinti giją į PDF
-
-Kad išsaugotum vieną giją savo įrašams, atidaryk jos veiksmų meniu ir pasirink **Spausdinti**. „Loomio“ sugeneruoja HTML puslapį su gijos komentarais, apklausomis, balsais, išvadomis ir formatavimu. Naudok naršyklės spausdinimo įrankį, kad jį atsispausdintum arba išsaugotum kaip PDF, arba nukopijuok turinį į kitą dokumentą.
-
-![Spausdinimo veiksmas grąžinamų butelių diskusijai](discussion_print_discussion.png#width-90)
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: b1a367d8e42cfbbc
-  start-the-merge: 14ad259ffc1cde79
+  start-the-merge: 53ab0c93e89d5e96
   verify-the-account-you-want-to-keep: 02d4d0b42b079f5e
   what-happens-after-the-merge: 1ab4a03a51c690d8
 title: Flet konti
 title_source: 3f284252b3814ab3
 title_generated: 54a3584a3810df70
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -42,9 +42,6 @@ Du skal have adgang til begge konti og til e-mailadressen på den konto, du vil 
 1. Log ind på **kontoen, du vil slette**.
 2. Åbn sidepanelet, og vælg dit navn for at åbne **Brugerindstillinger**.
 3. Vælg **Flet konti**.
-
-![Profilhandlingerne med Flet konti fremhævet](merge_accounts_profile.png)
-
 4. Indtast e-mailadressen på **kontoen, du vil beholde**, og vælg **Send bekræftelsesmail**. Af hensyn til privatlivet viser Loomio altid den samme bekræftelse og logger dig ud. Hvis en konto bruger den adresse, sender Loomio en bekræftelsesmail til den.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

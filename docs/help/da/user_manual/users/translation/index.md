@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 962e69f090ca0471
-  application-translation: 915b96edce0a426f
-  content-translation: 49193ff02b91cd94
-  automatic-translation: fadc871ec672da73
+  application-translation: 27604a461dd2b7c9
+  content-translation: e9efe35dc7465ec1
+  automatic-translation: d83664861e0d3d85
 generated:
   introduction: fc1b78e21ac26a24
-  application-translation: 25efeb8f265e5876
-  content-translation: b45b99c0c631e73c
-  automatic-translation: 71604bdbcae7518b
+  application-translation: 12b9eb4f25714d6f
+  content-translation: 0f4039ba8079ceb8
+  automatic-translation: '08235eed30e8c89e'
 title: Sprog og oversættelse
 title_source: 9fd7f67efecb7288
 title_generated: 3d6d22513cda174d
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/translation/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Skift sproget i Loomios brugerflade, eller oversæt diskussioner, kommentarer og
 
 Loomio registrerer din browsers foretrukne sprog. Åbn **Rediger profil**, og vælg et andet sprog der, hvis du vil skifte sprog.
 
-![Skift dit foretrukne sprog](change_language.png)
+![Rullemenuen Sprog og afkrydsningsfeltet til automatisk oversættelse af indhold på siden Rediger profil](change_language.png)
 
 <!-- translation-section: content-translation -->
 
@@ -43,7 +43,7 @@ Når nogen i din gruppe skriver en besked på et andet sprog end dit foretrukne 
 
 Den oversatte tekst erstatter den oprindelige tekst i diskussionen. Vælg **original** for at vise den oprindelige tekst igen.
 
-![En kommentar oversat fra spansk til engelsk](content_translated.png)
+![En oversat kommentar med knappen Original synlig](content_translated.png)
 
 Loomio bruger Google Translate til at oversætte indhold, når du beder om det.
 
@@ -52,5 +52,3 @@ Loomio bruger Google Translate til at oversætte indhold, når du beder om det.
 ## Automatisk oversættelse
 
 Åbn **Rediger profil**, og slå **Oversæt indhold automatisk til mit sprog** til for automatisk at oversætte diskussioner, kommentarer og forslag. Loomio oversætter indhold til det sprog, du har valgt i din profil.
-
-![Indstillingen for automatisk oversættelse af indhold på siden Rediger profil](automatic_translation.png)

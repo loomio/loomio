@@ -1,10 +1,10 @@
 ---
 title: Kyselymallit
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: 41ae9c6a8628d5a1
   who-can-manage-templates: ac0f1499dcd3fdb7
@@ -26,13 +26,13 @@ generated:
   template-title-subtitle-and-help: 3ec0fb67dd959f51
   voting-method: f9b84b65f73eceb3
   example-title-details-and-tags: ea5a7b3f71daa65b
-  response-options: 3aa1869a062fa648
+  response-options: 9bc751d7bab092d2
   duration-and-settings: 41b51cbecf6d7e8f
-  manage-the-template-list: 1e42bb70431a29bd
-  save-a-poll-as-a-template: 06f4be9e88c10c14
-  start-a-new-template: 5e58489e7152e692
-  configure-the-template: 9dc3620d6201d95e
-  edit-a-default-template: 4c63b99976fc0d15
+  manage-the-template-list: f75761fbd4a268e7
+  save-a-poll-as-a-template: df9e3363939f1985
+  start-a-new-template: 219de3fc439a9e59
+  configure-the-template: 0a6d62573252c199
+  edit-a-default-template: 89dd780c2e02da55
 title_source: 114cca246e357304
 title_generated: 22a10edb0e6d9b26
 needs_review:
@@ -61,8 +61,6 @@ Malli täyttää johdannon, esimerkkisisällön, vaihtoehdot ja asetukset valmii
 
 Jos haluat käyttää olemassa olevaa ehdotusta tai kyselyä uudelleen, avaa sen toimintovalikko ja valitse **Tallenna mallina**.
 
-![Ehdotus, jonka toimintovalikko on auki ja Tallenna mallina on korostettu](save_as_template.png)
-
 Äänestyksen päivämääriä, äänestäjiä, ääniä, tuloksia ja kyselyn johtopäätöstä ei tallenneta malliin.
 
 <!-- translation-section: start-a-new-template -->
@@ -71,7 +69,7 @@ Jos haluat käyttää olemassa olevaa ehdotusta tai kyselyä uudelleen, avaa sen
 
 Avaa malliluettelo ja valitse **Uusi malli**. Aloita esimerkistä tai tyhjästä mallista ja valitse sitten ryhmä, joka käyttää sitä.
 
-![](proposal_template_setting.png)
+![Kyselymalliluettelo, jossa Uusi malli -painike on korostettu](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -79,15 +77,13 @@ Avaa malliluettelo ja valitse **Uusi malli**. Aloita esimerkistä tai tyhjästä
 
 Jos haluat mukauttaa oletusmallia, kuten **Suostumus**, avaa sen toimintovalikko ja valitse **Muokkaa mallia**. Tämä toiminto on ryhmän ylläpitäjien käytettävissä. Tallentaminen luo ryhmällesi oman mallin ja piilottaa oletusversion ryhmän malliluettelosta.
 
-![Suostumus-oletusmalli, jonka Muokkaa mallia -toiminto on näkyvissä](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Mallin asetukset
 
 Anna mallille nimi ja alaotsikko, jotka kuvaavat, milloin sitä kannattaa käyttää. Muokkaa muita kenttiä niin, että malli on valmis uudelleenkäyttöön, ja valitse sitten **Tallenna mallipohja**. Malli näkyy tämän jälkeen, kun käyttäjät aloittavat uuden ehdotuksen tai kyselyn.
 
-[![Toimintaperiaatteiden muuttamiseen tarkoitetun suostumusprosessin koko mallilomake](poll_template_new.png)](poll_template_new.png)
+![Regatta-rahoitusesityksen kyselymallilomake, jossa näkyvät otsikko, alaotsikko, ohjeteksti ja äänestystapa](poll_template_new.png)
 
 Itsenäisissä kyselyissä **Vain ylläpitäjät voivat lisätä liitteitä** sallii uusien tiedostojen ja tekstin sekaan lisättävien kuvien lisäämisen vain ketjun ja ryhmän ylläpitäjille. Rajoitus koskee myös kyselyvastauksia ja niihin annettuja vastauksia. Olemassa olevassa ketjussa olevat kyselyt noudattavat kyseisen ketjun liiteasetusta. Mallin muuttaminen vaikuttaa vain tuleviin kyselyihin.
 
@@ -130,8 +126,6 @@ Käytä esimerkkiotsikossa ja kuvauksessa ohjaavia kysymyksiä tai ohjeita, kun 
 - **Merkitys**: mitä vaihtoehdon valitseminen viestii; ja
 - **Syykehote**: kysymys, joka näytetään, kun joku perustelee äänensä.
 
-![](poll_type_edit_option.png)
-
 Määritä vaihtoehdot niin, että osallistujat ymmärtävät niiden erot arvailematta. Merkitysten tulee vastata ryhmäsi käytössä olevia päätöksentekosääntöjä.
 
 <!-- translation-section: duration-and-settings -->
@@ -153,7 +147,7 @@ Mallin vieressä olevasta toimintovalikosta voit valita seuraavat toiminnot:
 - **Piilottaa**: piilota malli äänestyksiä aloittavilta käyttäjiltä; tai
 - **Poistaa**: poista itse luotu malli, jota ei enää tarvita.
 
-![Ryhmän malliluettelo, jossa toimintaperiaatteiden muuttamiseen tarkoitetun suostumusprosessin toimintovalikko on auki](template_manage.png)
+![Ryhmän malliluettelo, jossa Regatta-rahoitusesityksen toimintovalikko on auki](template_manage.png)
 
 Valitse **Näytä piilotetut mallit**, kun haluat tarkastella tai palauttaa piilotettuja malleja. Voit piilottaa oletusmalleja tai muokata niitä ryhmällesi sopiviksi, mutta et voi poistaa niitä.
 

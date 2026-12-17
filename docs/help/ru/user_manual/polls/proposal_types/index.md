@@ -1,12 +1,12 @@
 ---
 title: Голосования
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 7b786e0e4b0dc188
+  introduction: 9bd06e93385fd200
   simple-poll: 1b28e6fbdc38ce6e
   score-poll: 562a42ea1d1e656b
   dot-vote: deb880f2e84e6689
@@ -30,6 +30,8 @@ title_generated: 976c84f1c0e680c0
 # Опросы
 
 Опросы собирают выбранные варианты, оценки, распределения баллов, предпочтения по порядку, сведения о доступном времени или избирательные бюллетени. Выберите способ голосования в зависимости от того, что участникам нужно выразить и как вы намерены использовать результат. Используйте [предложение](/en/user_manual/polls/proposals/), когда людям нужно выразить своё отношение к утверждению или плану действий.
+
+![Вкладка «Опросы» в окне выбора шаблонов с вариантами Выбор, Оценка, Распределение, Ранжирование, Опрос времени, Событие и Выборы STV](poll_templates_list.png)
 
 | Что вы хотите сделать | Способ голосования | Как формируется результат |
 | --- | --- | --- |

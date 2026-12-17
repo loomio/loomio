@@ -1,51 +1,51 @@
 ---
 title: Muotoilu
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: dea8b16938cf22ad
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: 78fd917fc0f170d7
-  attach-file: 9c94ebb59851a54d
-  remove-attachments: a954fd7d4cba9ddb
-  insert-image: 6495e48bd27f355c
-  insert-link: db87622f8acecc11
-  insert-emoji: 4866c485b0229f2c
-  headings: dce552e6f5afca56
-  bold-italicize-strikethrough: 7a494cf7909f11e5
-  list: b7bac94063e8678c
-  numbered-list: 743d7947bee07506
-  task-list: 750b79d86877a811
-  colors: 32858c0705938663
-  align: 570154f41c619da6
-  embed-videos-and-webpages: 014c85cf98c9496b
-  quote: 01f38e19c8f041d4
-  code-block: 631b96e0c0d14d83
-  divider: f13e1c4f881d85c4
-  add-table: c41be2e659adaae1
+  introduction: cf5bbedd1b831a71
+  attach-file: 92a9e94a364d5c8f
+  remove-attachments: bbc579450b76a15c
+  insert-image: edba94186c09b563
+  insert-link: 6cbb10e4466852d4
+  insert-emoji: c230658e806c2258
+  headings: f05eb27ed8e988e1
+  bold-italicize-strikethrough: 75578918e950ff98
+  list: cc7e500bdeac97b1
+  numbered-list: e9d5e4b2f5520da1
+  task-list: 3258ae36d26b5eb5
+  colors: 12923f4537c6133c
+  align: 6b48da22dce4a642
+  embed-videos-and-webpages: 53c197764a55326f
+  quote: 4d8485bfb3dd52ab
+  code-block: 717d8938973aeb57
+  divider: 9e1ed8dc98e2e652
+  add-table: 17c672963df2fca2
   markdown: 56f8471a137f025c
   rich-text: aedb780f8e4c5140
   linking-to-threads-and-groups: ca070df8b2c37734
@@ -61,7 +61,7 @@ Muotoilupalkki näkyy tekstikentän alapuolella, kun aloitat keskustelun tai muo
 
 Näet kuvakkeen nimen viemällä hiiren osoittimen sen päälle.
 
-![](thread_format_bar.png)
+![Laajennettu muotoilutyökalupalkki muotoillun purjehduskilpailun tiedoteluonnoksen yläpuolella, jossa on otsikoita, korostus, lista, lainaus, taulukko ja liitetty PDF](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -69,15 +69,11 @@ Näet kuvakkeen nimen viemällä hiiren osoittimen sen päälle.
 
 Liitä tiedostoja laitteeltasi valitsemalla tekstikentän alapuolella oleva paperiliitinkuvake.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Poista liitteitä
 
 Poista tiedosto muokkauksen aikana valitsemalla tiedostonimen vieressä oleva **×**.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -85,7 +81,7 @@ Poista tiedosto muokkauksen aikana valitsemalla tiedostonimen vieressä oleva **
 
 Lataa kuva valitsemalla **Lisää kuva** tai liitä kuva suoraan editoriin. Kuva näkyy tekstin seassa keskustelussa, kyselyssä tai kommentissa.
 
-![](format_insert_example.png)
+![Keskustelueditorin tekstin sekaan lisätty iltahämärän purjehduskuva](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -98,8 +94,6 @@ Voit lisätä linkin mihin tahansa verkkosivuun tai verkossa olevaan asiakirjaan
 3. Liitä verkko-osoite **Lisää linkki** -kenttään ja valitse **Käytä**.
 
 Tarkista ulkoisen asiakirjan jakamisoikeudet, jotta osallistujat voivat avata sen. Jos tekstin alapuolelle ilmestyy linkin esikatselu, voit poistaa sen.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -125,8 +119,6 @@ Toisessa vaiheessa voit valita ketjun tai ryhmän yläosan tai rajata linkin ots
 
 Valitse hymiökuvake ja valitse emoji.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Otsikot
@@ -135,15 +127,11 @@ Jäsennä pitkiä keskusteluja, ryhmien kuvauksia tai kommentteja käyttämäll�
 
 Ketjun kontekstin `H1`–`H3`-otsikot näkyvät suoraan **Siirry kohtaan** -sivupalkissa, ja kommentit, joissa on `H1`–`H3`-otsikko, lisätään automaattisesti **Siirry kohtaan** -sivupalkkiin merkkipaalulinkkeinä. Voit myös linkittää suoraan mihin tahansa ketjun tai ryhmän kuvauksen otsikkoon kirjoittamalla **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Lihavointi, kursivointi ja yliviivaus
 
 Valitse teksti ja valitse lihavointi, kursivointi tai yliviivaus korostaaksesi tai yliviivataksesi sanoja.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -151,23 +139,17 @@ Valitse teksti ja valitse lihavointi, kursivointi tai yliviivaus korostaaksesi t
 
 Luo luettelomerkeillä merkittyjä kohtia **Lista**-työkalulla.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## Numeroitu luettelo
 
 Käytä **Numeroitu luettelo** -työkalua vaiheisiin tai kohtiin, joilla on tietty järjestys.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
 ## Tehtävälista
 
 Lisää valintaruutuja **Tehtävälista**-työkalulla. Osoita tehtävä ryhmän jäsenelle lisäämällä @maininta tehtävää kirjoittaessasi. Aseta sitten eräpäivä ja muistutus valitsemalla **Lisää eräpäivä**.
-
-![](format_tasks.png)
 
 Lue lisää sivulta [Osoita ja seuraa tehtäviä](/en/user_manual/discussions/tasks/).
 
@@ -177,15 +159,11 @@ Lue lisää sivulta [Osoita ja seuraa tehtäviä](/en/user_manual/discussions/ta
 
 Korosta valittua tekstiä **värit**-työkalulla.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## Tasaus
 
 Tasaa teksti vasemmalle, keskelle tai oikealle.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -196,7 +174,7 @@ Voit upottaa tuettuja videoita ja verkkosivuja kaikkialle, missä muotoilupalkki
 1. Kopioi videon tai verkkosivun osoite.
 2. Valitse **Upotettu video**, liitä osoite ja valitse **Käytä**.
 
-![](format_embed.png)
+![Upotusvalintaikkuna, johon on syötetty videon osoite muotoilupalkin yläpuolella](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -209,15 +187,11 @@ Voit upottaa tuettuja videoita ja verkkosivuja kaikkialle, missä muotoilupalkki
 
 Käytä **Lainata**-toimintoa erottaaksesi lainauksen muusta tekstistä tai kiinnittääksesi huomion keskeiseen tekstiin.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Koodilohko
 
 Käytä **Koodilohko**-toimintoa koodin tai valmiiksi muotoillun tekstin näyttämiseen.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -225,15 +199,11 @@ Käytä **Koodilohko**-toimintoa koodin tai valmiiksi muotoillun tekstin näytt�
 
 Lisää vaakaviiva osioiden väliin **Jakaja**-toiminnolla.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## Lisää taulukko
 
 Lisää taulukko ja käytä taulukon työkaluja rivien ja sarakkeiden lisäämiseen tai poistamiseen.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 

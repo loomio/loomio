@@ -2,40 +2,40 @@
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
-  share-an-outcome: 6a02aed173b368b9
+  round-by-round-details: e56f85e9e615c724
+  share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
   introduction: de4c1b6af1b144b0
   when-to-use-stv: e2ae2c8442ba1971
-  creating-an-stv-election: 8ec0d4c342c6b71f
+  creating-an-stv-election: e2df02e9fd79baee
   number-of-seats: fdaed98cc97b7f22
   counting-method: c891621ddd3d43d7
   quota-type: 6494175326eabeb8
-  how-voting-works: e0b13117d084ca3d
+  how-voting-works: ce67cf753d4d71d0
   how-counting-works: cb37d2b46d5bf173
-  understanding-results: d0b171c412597f12
+  understanding-results: 99c8022297615f36
   method-and-quota: 2ae19c8babee40aa
   elected-candidates: bb319a6669e2abe3
-  round-by-round-details: 21faccdf6a6408b1
-  share-an-outcome: 1ad9a17f29e4ed9c
+  round-by-round-details: 1a465361d5a60119
+  share-an-outcome: ae5f79b2d6e436f3
   exporting-ballots: 64b3aacda342929b
 title: Eleccions STV
 title_source: cd3e1a4cdc2456a6
 title_generated: c3c73d201cd8036a
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -64,9 +64,9 @@ Fes servir unes eleccions STV quan necessitis:
 
 Quan iniciïs una enquesta, tria **Eleccions STV** com a tipus d'enquesta i afegeix les candidatures com a opcions de l'enquesta. Pots personalitzar l'enquesta definint el **nombre de places**, el **mètode de recompte** i el **tipus de quota**.
 
-En aquest exemple, Oatmilk Cooperative elegeix tres persones per supervisar la seva prova d'envasos retornables. El formulari explica la funció, enumera cinc candidatures i fa servir STV escocès amb la quota Droop.
+En aquest exemple, All Hands Sailing Club elegeix tres membres del comitè per a mandats de dos anys. El formulari explica la funció, enumera cinc candidatures i fa servir STV escocès amb la quota Droop.
 
-![](form.png)
+![El formulari d'Eleccions STV que mostra tres places, STV escocès, la quota Droop i cinc candidatures](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ STV Meek calcula la quota sense arrodonir, com a votes ÷ (seats + 1) per a Droo
 
 ## Com funciona la votació
 
-En aquest exemple, Oatmilk Cooperative elegeix tres persones per supervisar la prova d'envasos reutilitzables. Els votants arrosseguen les candidatures per sobre de la línia i les ordenen per preferència:
+En aquest exemple, All Hands Sailing Club elegeix tres membres per al seu comitè de voluntariat. Els votants arrosseguen les candidatures per sobre de la línia i les ordenen per preferència:
 
-![](stv-vote-in-progress.png)
+![Una papereta STV amb les candidatures arrossegades per sobre de la línia en ordre de preferència](stv-vote-in-progress.png)
 
 - **Posició 1** = candidatura preferida
 - **Posició 2** = segona opció
@@ -148,9 +148,9 @@ Si dues o més candidatures tenen el nombre més baix de vots, s'elimina la que 
 
 ## Entendre els resultats
 
-Quan es tanca l'enquesta, els resultats es mostren en diverses seccions. En aquestes eleccions, Samira Patel, Alex Morgan i Morgan Price ocupen les tres places del comitè:
+Quan es tanca l'enquesta, els resultats es mostren en diverses seccions. En aquestes eleccions, Mei-Ling Zhou, Priya Nair i Mateo Silva ocupen les tres places del comitè:
 
-![](stv-results-summary.png)
+![Resum dels resultats STV que mostra l'STV escocès, la quota Droop i les tres candidatures elegides](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ De vegades, les rondes anteriors no permeten desfer un empat. Si l'empat no canv
 
 Desplega **Detalls ronda a ronda** per veure les transferències de vots i les eliminacions. Cada fila correspon a una candidatura i cada columna a una ronda del recompte. Cada nombre indica els vots que tenia la candidatura a l'inici d'aquella ronda:
 
-![](stv-results.png)
+![Taula desplegada de detalls ronda a ronda de les eleccions STV que mostra les transferències d'excedent i les rondes d'eliminació](stv-results.png)
 
 El ressaltat verd indica quan una persona candidata ha estat elegida, el vermell indica quan ha estat eliminada i el taronja indica quan ha empatat.
 
@@ -189,8 +189,6 @@ El ressaltat verd indica quan una persona candidata ha estat elegida, el vermell
 ## Comparteix una conclusió
 
 Quan es tanquin les eleccions, comparteix una conclusió. Indica els noms de les persones elegides i quan comencen a exercir el càrrec. Consulta [Comparteix una conclusió](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) per saber com funcionen les conclusions.
-
-![Una conclusió que indica els noms dels membres elegits del comitè](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

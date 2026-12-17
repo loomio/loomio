@@ -1,49 +1,28 @@
 ---
 sections:
-  introduction: 898c4f0b7d3b8a80
-  administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  introduction: fd1569e1952430f0
 generated:
-  introduction: 4745a2db52b7be0d
-  administration-facilitation-and-moderation-code-of-conduct: 870de03c7ac74f00
-  group-features: 532d6a0cd970c857
+  introduction: 298d3673581126e9
 title: Grups
 title_source: 39bbb719fa2b9d22
 title_generated: 768cb2c6b19020d9
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Grups
 
-Un grup de Loomio és un espai compartit on els membres mantenen discussions, comparteixen informació i prenen decisions conjuntament.
+Un grup de Loomio és l'espai compartit de la teva organització, comitè o equip. Reuneix tota la vostra feina en un sol lloc: discussions, propostes, enquestes, tasques, fitxers i esdeveniments.
 
-![La pàgina del grup Oatmilk Cooperative, amb la descripció i la llista de discussions](group_page.png)
+![La pàgina del grup All Hands Sailing Club, amb la descripció i la llista de discussions](group_page.png)
 
-Pots personalitzar la pàgina del teu grup amb un nom, una descripció, un logotip, una imatge de capçalera i enllaços a documents com ara les normes de funcionament. Això ajuda els membres a entendre el propòsit del grup i com participar-hi.
+Ser membre d'un grup vol dir que pots veure tot el que hi ha i participar-hi quan vulguis. No cal que et convidin a cada conversa una per una: tot el que el teu grup discuteix i decideix es troba junt a la pàgina del grup. A mesura que el teu grup creix, també pots afegir [subgrups](/en/user_manual/groups/subgroups) per a comitès o equips de treball que necessitin el seu propi espai.
 
-Per començar, [crea un grup](/en/user_manual/groups/starting_a_group), tria'n la [configuració de privadesa](/en/user_manual/groups/settings/privacy) i [convida-hi persones](/en/user_manual/groups/inviting_people).
+La majoria de les persones s'hi uneixen com a membres que poden llegir, comentar i votar. Algunes persones de confiança actuen com a **admins de grup** (que s'encarreguen de la configuració, la privadesa i els membres) o **moderadors** (que ajuden a mantenir les discussions organitzades i acollidores). Pots ajustar què pot fer cada rol en qualsevol moment a [Rols i permisos](/en/user_manual/groups/settings/permissions).
 
-Si estàs preparant un grup nou, consulta [Com presentar Loomio al teu grup](/en/user_manual/overview/introducing_loomio) per seguir una seqüència pràctica, des de triar la primera tasca fins a deixar constància d'una conclusió.
-
-<!-- translation-section: group-features -->
-
-## Funcions del grup
-
-Els admins del grup poden activar o desactivar pestanyes opcionals del grup des de **Configuració → Funcions**:
-
-- **Calendari** (desactivat per defecte): Activa el [calendari del grup](/en/user_manual/groups/calendar), les subscripcions a canals de calendari i els canals de calendari externs, i inclou el calendari del grup al tauler dels membres.
-- **Tasques** (activat per defecte): Mostra o amaga la pestanya [Tasques](/en/user_manual/discussions/tasks) del grup. Si cap dels grups d'un membre té activades les Tasques o el Calendari, aquesta pestanya també s'amaga al seu tauler.
-
-![Configuració de les funcions del grup](settings/group_features.png)
-
-<!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
-
-## Codi de conducta
-
-Un codi de conducta ajuda els membres a entendre com participar i com respon el grup davant de comportaments inadequats. Consulta la [Guia de facilitació](/guides/facilitators-guide/commencing/#culture-protocol-expectations) per obtenir orientacions sobre com establir expectatives.
+A punt per configurar un espai per al teu equip? Passa a [Començar un grup](/en/user_manual/groups/starting_a_group) per crear el teu grup, o llegeix [Com presentar Loomio al teu grup](/en/user_manual/overview/introducing_loomio) per veure consells sobre com incorporar-hi tothom.

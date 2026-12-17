@@ -1,25 +1,25 @@
 ---
 title: Trovare contenuti
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 4d0cc5b8cef98e89
-  search: d1dabc565c21c761
-  search-tips: 016e9e215edb9f15
+  search: 04413a4204101fdb
+  search-tips: 1899caed7f3f360e
   filter-discussions: 79a33a1bbc04a4bd
-  category-tags: e1c3c10b6b5852ee
+  category-tags: a453d96178d8ee01
   unread-discussions: 340a1bd31aecebe5
   polls-awaiting-your-vote: 791fdb0672bcea4f
   bookmarks: 8a24bbc79d6be1c4
@@ -37,11 +37,9 @@ Loomio offre diversi modi per trovare discussioni e decisioni nei tuoi gruppi.
 
 ## Ricerca
 
-![](search_button.png)
+Seleziona l'icona **Ricerca** nella barra dei filtri su **Tutti i gruppi**, sulla pagina di un gruppo o sulla pagina del profilo di una persona per cercare senza lasciare la pagina. Inserisci una parola o una frase — come **regatta** — per vedere i risultati evidenziati direttamente nell'elenco, e seleziona **×** (o premi Escape) per chiudere la ricerca e tornare all'elenco completo.
 
-Seleziona l'icona **Ricerca** nella barra dei filtri su **Tutti i gruppi**, sulla pagina di un gruppo o sulla pagina del profilo di una persona per cercare senza lasciare la pagina. Inserisci una parola o una frase — come **bottle** — per vedere i risultati evidenziati direttamente nell'elenco, e seleziona **×** (o premi Escape) per chiudere la ricerca e tornare all'elenco completo.
-
-![](search_strategy.png)
+![Risultati della ricerca in linea che evidenziano le corrispondenze per regatta nelle conversazioni del gruppo](search_strategy.png)
 
 La ricerca segue la pagina e i filtri che hai già aperto:
 
@@ -56,7 +54,7 @@ La ricerca da **Conversazioni** o **Attività** trova titoli delle discussioni, 
 ### Suggerimenti per la ricerca
 
 - Inizia con una o due parole specifiche del titolo o del contenuto.
-- La ricerca trova corrispondenze con l'inizio di una parola, quindi una parola parziale come **bott** può trovare **bottle**.
+- La ricerca trova corrispondenze con l'inizio di una parola, quindi una parola parziale come **regat** può trovare **regatta**.
 - La ricerca tiene conto di piccoli errori di ortografia quando una ricerca restituisce pochi risultati.
 - Combina la ricerca con i filtri **Sottogruppi**, **Dirette** o **Etichette** già presenti nella barra dei filtri, oppure usa il menu del tipo di contenuto (**Tutti i contenuti**, **Conversazioni**, **Commenti**, **Sondaggi**, **Voti**, **Conclusioni**) che appare durante la ricerca.
 - Per impostazione predefinita, i risultati sono ordinati dai **Più recenti**. Usa il menu di ordinamento in fondo ai risultati per passare a **Migliore abbinamento** o **Più vecchi**.
@@ -73,7 +71,7 @@ Nella pagina **Conversazioni** di un gruppo, puoi filtrare le conversazioni in b
 
 I tag raggruppano discussioni, sondaggi, conclusioni e commenti correlati sotto nomi scelti dal tuo gruppo, come un progetto, un team o un ambito di lavoro.
 
-![](tags.png)
+![Menu a discesa del filtro dei tag di categoria che elenca i tag di All Hands Sailing Club](tags.png)
 
 Seleziona un tag in **Conversazioni**, **Sondaggi** o **Compiti** per mostrare gli elementi con quel tag. All'interno di una discussione, seleziona un tag nella barra laterale per vedere i commenti, i sondaggi o le conclusioni corrispondenti insieme agli elementi a cui rispondono.
 

@@ -1,26 +1,26 @@
 ---
 sections:
   introduction: 46c095b75ad63f90
-  what-it-looks-like-in-chat: f317dcdbffe349dc
+  what-it-looks-like-in-chat: 78614682ad80d1ef
   generate-a-webhook-url: ededdedfffbe6bcb
-  set-up-a-chat-integration: 5a727120f9967d49
-  invite-to-poll: ffa06cde4354b243
-  automatic-notifications: 21e1f83202af63e1
+  set-up-a-chat-integration: 5ebbcc602e331061
+  invite-to-poll: 611f636522ff3123
+  automatic-notifications: f7f9d1423c621f05
 generated:
   introduction: '08e75e2a46bfb43f'
-  what-it-looks-like-in-chat: 85114613ba9ecf9d
+  what-it-looks-like-in-chat: 2d3f15f4dc17edda
   generate-a-webhook-url: fec4de083bcb21cf
-  set-up-a-chat-integration: 245a57102e56fe5c
-  invite-to-poll: b059fbaeab00c938
-  automatic-notifications: 3e029d6445b2ef39
+  set-up-a-chat-integration: 6d756c8ea7d62735
+  invite-to-poll: 43bc34ead161f957
+  automatic-notifications: b491880084d02369
 title: Vestluse integratsioonid
 title_source: 0eca19d30c6d7d3c
 title_generated: fc503af2394e54b5
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/chatbots/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Saad saata teavitusi oma jututuppa käsitsi alati, kui kutsud inimesi lõime võ
 
 ## Kuidas see vestluses välja näeb
 
-![](chatbot_in_slack.png)
+![Näide Slacki kanalisse postitatud Loomio teavitusest](chatbot_in_slack.png)
 
 <!-- translation-section: generate-a-webhook-url -->
 
@@ -57,19 +57,14 @@ Saad ühendada ka teisi teenuseid, mis võtavad vastu sissetulevaid veebihaake H
 
 <!-- translation-section: set-up-a-chat-integration -->
 
-## Seadista vestluse integratsioon
+## Seadista vestlusliidestus
 
-Vestluse integratsioonide lisamiseks või muutmiseks pead olema grupi administraator.
+Vestlusliidestuste lisamiseks või muutmiseks pead olema grupi administraator.
 
-1. Pärast oma vestlusteenuse seadistamist (vt ülal) ava Loomios oma grupi lehel **Seaded** ja vali **Vestluse integratsioonid**.
+1. Pärast oma vestlusteenuse seadistamist (vt ülal) ava Loomios oma grupi lehel **Seaded** ja vali **Vestlusliidestused**.
+2. Lisa oma teenuse jaoks uus vestlusliidestus, sisesta nimi (näiteks "All Hands Sailing Club chat") ja kleebi veebihaagi URL.
 
-   ![](loomio-group-settings.png)
-
-   ![](loomio-settings-chatbots.png)
-
-2. Lisa oma teenuse jaoks uus vestluse integratsioon, sisesta nimi (näiteks "Discord #general") ja kleebi veebihaagi URL.
-
-   ![](loomio-chatbot-form.png)
+   ![Vestlusliidestuse vorm, millel on nimi, veebihaagi URL ja automaatsete teavituste märkeruudud](loomio-chatbot-form.png)
 
 3. Vali sündmused, mida soovid automaatselt saata, või jäta need valimata, kui soovid teavitusi saata ainult käsitsi, ning salvesta. Saad neid seadeid igal ajal muuta.
 
@@ -77,20 +72,12 @@ Vestluse integratsioonide lisamiseks või muutmiseks pead olema grupi administra
 
 ### Saada teavitus käsitsi
 
-Jututoa teavitamiseks hääletusest või arutelust ava see ja vali **Kutsu** (või mõni muu teavitustoiming, näiteks **Jaga järeldust**, **Tuleta meelde hääletada** või **Hääletust muudeti**). Vali saajate loendist oma vestluse integratsioon ja saada teavitus.
+Jututoa teavitamiseks hääletusest või arutelust ava see ja vali **Kutsu** (või mõni muu teavitustoiming, näiteks **Jaga järeldust**, **Tuleta meelde hääletada** või **Hääletust muudeti**). Vali saajate loendist oma vestlusliidestus ja saada teavitus.
 
-![](invite_button_on_proposal.png)
-
-![](invite_to_vote_1.png)
-
-![](invite_to_vote_2.png)
-
-![](chatbot_in_slack.png)
+![Hääletajate haldamise aken, kus saajaks on valitud vestlusliidestus ja teavitussõnum on saatmiseks valmis](invite_to_vote_2.png)
 
 <!-- translation-section: automatic-notifications -->
 
 ### Automaatsed teavitused
 
-Teavituse saatmiseks alati, kui toimub kindel sündmus, muuda vestluse integratsiooni ja vali see sündmus.
-
-![](chatbot_enable_automatic_notifications.png)
+Teavituse saatmiseks alati, kui toimub kindel sündmus, muuda vestlusliidestust ja vali see sündmus.

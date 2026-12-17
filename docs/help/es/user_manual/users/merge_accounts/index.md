@@ -1,18 +1,18 @@
 ---
 title: Fusionar cuentas
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: fc28db6568017ca9
-  start-the-merge: bf7b08971479dee4
+  start-the-merge: 89254179ba121e68
   verify-the-account-you-want-to-keep: c89eb03801368420
   what-happens-after-the-merge: d55c1225f7627998
 title_source: 3f284252b3814ab3
@@ -42,9 +42,6 @@ Necesitas acceso a ambas cuentas y a la dirección de correo electrónico de la 
 1. Inicia sesión en la **cuenta que quieres retirar**.
 2. Abre la barra lateral y selecciona tu nombre para abrir **Configuración de usuario**.
 3. Selecciona **Fusionar cuentas**.
-
-![Las acciones del perfil con Fusionar cuentas resaltado](merge_accounts_profile.png)
-
 4. Introduce la dirección de correo electrónico de la **cuenta que quieres conservar** y selecciona **Enviar correo electrónico de verificación**. Por privacidad, Loomio siempre muestra la misma confirmación y cierra tu sesión. Si alguna cuenta usa esa dirección, Loomio envía un correo electrónico de verificación a esa dirección.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

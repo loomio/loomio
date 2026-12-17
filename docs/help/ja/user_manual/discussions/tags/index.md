@@ -1,26 +1,26 @@
 ---
 title: カテゴリタグ
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 4f278d6810001b5a
-  apply-tags: c389e1c9bb77c09a
-  create-tags: 1aa6fa11b76ee9b2
-  edit-tags: 274e3ec6d44ac193
-  edit-tag-in-thread-or-poll: aa46caeeeb4dd76f
+  introduction: 9491609637ef5016
+  apply-tags: 0fea534bb5c82158
+  create-tags: f5bb2cd5d43893e4
+  edit-tags: 33e3592f585c1d18
+  edit-tag-in-thread-or-poll: ff8e74ec5d53c29d
   template-tags: 4362f3714dade123
   tag-contributions: 5cb0d47e8234694c
   find-tagged-contributions: 34acdd6fa074987e
@@ -39,7 +39,7 @@ title_generated: b00daefb15504e88
 
 **すべてのグループ**またはグループページで、スレッド、アンケート、タスクの一覧の上にある**タグ**を選択し、タグを選ぶと、そのタグが付いた項目が表示されます。タグの一覧が長い場合は、絞り込み欄に入力して検索できます。
 
-![](tags_view.png)
+![All Hands Sailing Clubのタグと「タグを編集」が表示されたグループのタグ絞り込みメニュー](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ title_generated: b00daefb15504e88
 
 自分のディスカッション、アンケート、結論、コメントにタグを付けられます。グループ管理者、スレッド管理者、ディスカッションの背景説明を編集する権限を持つ人は、ロックされていないスレッド内のどの項目にもタグを付けられます。ダイレクトスレッドでは、すべての参加者がどの項目にもタグを付けられます。
 
-スレッドやアンケートを開始するときに、**タグ**欄を選択して、タグを1つ以上選びます。
-
-![](tags_add_new.png)
-
-文字を入力すると、一覧を絞り込めます。タグをもう一度選択するか、タグの**×**を選択すると、そのタグを外せます。
+スレッドやアンケートを開始するときに、**タグ**欄を選択して、タグを1つ以上選びます。文字を入力すると、一覧を絞り込めます。タグをもう一度選択するか、タグの**×**を選択すると、そのタグを外せます。
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ title_generated: b00daefb15504e88
 
 スレッドやアンケートを開始するときにタグを作成するには、**タグ**欄に名前を入力してEnterキーを押します。
 
-![新しいタグを作成](tags_create_new.png)
+![タグ欄にクラブのタグを追加し、新しい「Boatyard」タグを入力している画面](tags_create_new.png)
 
-![作成された新しいタグ](tags_created_new.png)
-
-「財務」「組織運営」「梱包」「カフェとの連携」など、短く分かりやすい名前を使います。
+「財務」「組織運営」「レガッタ」「クラブの艇」など、短く分かりやすい名前を使います。
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ title_generated: b00daefb15504e88
 
 グループページで**タグ**を開き、**タグを編集**を選択するか、**設定**を開いて**カテゴリタグ**を選択します。
 
-![カテゴリタグを編集](tags_edit_new.png)
+タグの横にある鉛筆アイコンを選択して名前を変更するか色を選び、**保存**を選択します。
 
-タグの横にある鉛筆アイコンを選択して編集します。
-
-![カテゴリタグを編集](tags_edit_new_pencil.png)
-
-タグ名を変更するか色を選択して、**保存**を選択します。
-
-![タグの色を編集](tags_edit_name.png)
+![タグ名と色を編集しているカテゴリタグ管理モーダル](tags_edit_name.png)
 
 タグを別のタグに統合するには、そのタグの横にある統合アイコンを選択し、残すタグを選びます。元のタグが付いているすべての項目が、選択したタグに移ります。
 
 タグを削除するには、**消去**（またはごみ箱アイコン）を選択します。組織内のすべてのディスカッション、アンケート、結論、コメントから、そのタグが削除されます。
-
-![タグを削除](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ title_generated: b00daefb15504e88
 
 タグの選択画面には、現在のグループで使われているタグ、組織内の未使用のタグ、その項目で選択されているタグが表示されます。複数のグループがある組織では、**他のグループのタグを表示**を選択すると、他のグループだけで使われているタグも表示されます。**このグループで使用されているタグを表示する**を選択すると、一覧を再び絞り込めます。
 
-![スレッドのタグを編集](tags_thread_edit.png)
+![スレッドのヘッダーで開いたインラインのタグ選択画面](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

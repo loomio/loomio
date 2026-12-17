@@ -2,29 +2,12 @@
 
 # Groups
 
-A Loomio group is a shared space where members hold discussions, share information, and make decisions together.
+A Loomio group is the shared home for your organization, committee, or team. It holds all of your work in one place: discussions, proposals, polls, tasks, files, and events.
 
-![The Oatmilk Cooperative group page, with its description and discussion list](group_page.png)
+![The All Hands Sailing Club group page, with its description and discussion list](group_page.png)
 
-You can customize your group page with a name, description, logo, cover image, and links to documents such as your terms of reference. This helps members understand the group's purpose and how to participate.
+Being a member of a group means you can see everything in it and take part whenever you are ready. You do not need to be invited to each conversation one by one; everything your group is discussing and deciding lives together on the group page. As your group grows, you can also add [subgroups](/en/user_manual/groups/subgroups) for committees or working teams that need their own space.
 
-To get started, [create a group](/en/user_manual/groups/starting_a_group), choose its [privacy settings](/en/user_manual/groups/settings/privacy), and [invite people](/en/user_manual/groups/inviting_people).
+Most people join as members who can read, comment, and vote. A few trusted people serve as **group admins** (who look after settings, privacy, and membership) or **moderators** (who help keep discussions organized and welcoming). You can adjust what each role can do anytime in [Roles and permissions](/en/user_manual/groups/settings/permissions).
 
-If you are preparing a new group, see [Introducing Loomio to your group](/en/user_manual/overview/introducing_loomio) for a practical sequence from choosing the first piece of work through to recording an outcome.
-
-<!-- translation-section: group-features -->
-
-## Group features
-
-Group admins can turn optional group tabs on or off from **Settings → Features**:
-
-- **Calendar** (off by default): Enables the [group calendar](/en/user_manual/groups/calendar), calendar feed subscriptions, and external calendar feeds, and includes the group’s calendar on members’ Dashboards.
-- **Tasks** (on by default): Shows or hides the group [Tasks](/en/user_manual/discussions/tasks) tab. If none of a member’s groups have Tasks or Calendar enabled, that tab is hidden on their Dashboard as well.
-
-![Group features settings](settings/group_features.png)
-
-<!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
-
-## Code of conduct
-
-A code of conduct helps members understand how to participate and how the group responds to inappropriate behavior. See the [Facilitator's Guide](/guides/facilitators-guide/commencing/#culture-protocol-expectations) for guidance on setting expectations.
+Ready to set up a space for your team? Move on to [Starting a group](/en/user_manual/groups/starting_a_group) to create your group, or read [Introducing Loomio to your group](/en/user_manual/overview/introducing_loomio) for tips on bringing everyone onboard.

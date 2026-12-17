@@ -1,19 +1,19 @@
 ---
 title: Закладки
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4526320029ca0268
-  save-a-bookmark: 3855beff6126a218
-  view-your-bookmarks: 36d441a4ada6425f
+  save-a-bookmark: ce63e187b8cae1a1
+  view-your-bookmarks: 23a3dde1be726288
   remove-a-bookmark: 5e66cedf4b86c3fa
 generated:
   introduction: 9fe4907640e0a507
-  save-a-bookmark: f3f8f065a669efd2
-  view-your-bookmarks: 4d7313ac37ee89c8
+  save-a-bookmark: a48430cd219a9bb1
+  view-your-bookmarks: 58068865aff77916
   remove-a-bookmark: 3effb5b92f5bbecb
 title_source: 96316f0f6404dbe1
 title_generated: 32aa6efe1bf74a9e
@@ -39,7 +39,7 @@ title_generated: 32aa6efe1bf74a9e
 
 Откройте меню действий элемента и выберите **Сохранить закладку**. Меню действий обычно обозначено тремя точками. Для обсуждения используйте меню действий рядом с заголовком обсуждения; для комментария, голоса, предложения, опроса или вывода используйте меню самого элемента.
 
-![](save_bookmark.png)
+![Открытое меню действий комментария с выделенным пунктом «Сохранить закладку»](save_bookmark.png)
 
 <!-- translation-section: view-your-bookmarks -->
 
@@ -49,7 +49,7 @@ title_generated: 32aa6efe1bf74a9e
 
 На странице «Закладки» сначала отображаются элементы, сохранённые последними. В каждой строке указаны тип элемента и его автор. Выберите строку, чтобы вернуться к элементу, сохранённому в закладках.
 
-![](bookmarks_page.png)
+![Страница «Закладки» со списком сохранённых выводов, голосов, опросов, комментариев и обсуждений с кнопками удаления](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 

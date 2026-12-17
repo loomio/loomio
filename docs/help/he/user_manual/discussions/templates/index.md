@@ -1,16 +1,16 @@
 ---
 title: תבניות דיון
-source_revision: ed9bb14d3a2615f971328eaec7270d148ac67789
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-01'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   manage-the-template-list: 9a4957687be2b34d
   share-templates-between-groups: 2bff30bad2a0eb4a
@@ -20,10 +20,10 @@ sections:
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
 generated:
   introduction: 2de8cdb647d52405
-  how-templates-are-used: c730af8c0eaa7e91
-  choose-who-is-notified-by-default: dedd35414799be81
-  template-settings: caaee04ddda34d8e
-  example-bottle-trial-review: d093b316f00f3a45
+  how-templates-are-used: 31d763828ada60e4
+  choose-who-is-notified-by-default: 6634447a5614a94a
+  template-settings: d4c863ea272b25c6
+  example-bottle-trial-review: 777e7bd0bde2ed61
   create-a-template: 68d073e03c3eb111
   manage-the-template-list: aab80a87976e6f19
   share-templates-between-groups: 2301c14112b86b2a
@@ -58,7 +58,7 @@ needs_review:
 4. העזרה בתבנית מופיעה בראש הטופס כהנחיה.
 5. ניתן לערוך את הכותרת, ההקשר, התגיות ורשימת ההזמנות, ולאחר מכן יש לבחור **התחל דיון**.
 
-![](list.png)
+![רשימת תבניות הדיון של הקבוצה המציגה את תבנית בקשת המימון לרגאטה](list.png)
 
 שינוי תבנית משפיע רק על דיונים שנפתחו לאחר השינוי. דיונים שכבר נפתחו ממנה שומרים על התוכן וההגדרות שלהם.
 
@@ -73,7 +73,7 @@ needs_review:
 
 התבניות המובנות של Loomio, כולל **תבנית ריקה**, משתמשות באפשרות **כולם בקבוצה**. אם אין צורך לשלוח התראה לכל חברי הקבוצה עם כל דיון חדש, ניתן לערוך את התבניות שבשימוש הקבוצה ולהגדיר את **הזמן** לאפשרות **אף אחד**.
 
-![](use.png)
+![טופס דיון חדש שמולא מראש מתוך תבנית בקשת המימון לרגאטה](use.png)
 
 תמיד ניתן לשנות את רשימת ההזמנות לפני פתיחת הדיון. ניתן להסיר את הקבוצה כדי שלא לשלוח התראה לאיש, או להוסיף במקומה אנשים מסוימים. הגדרה זו משפיעה רק על התראות. חברי הקבוצה עדיין יכולים למצוא ולקרוא את הדיון בקבוצה, בכל אפשרות שנבחרה.
 
@@ -85,7 +85,7 @@ needs_review:
 
 מנהלי הקבוצה יכולים לערוך תבנית דרך תפריט הפעולות שלצדה ברשימת התבניות. בטופס מופיעות ההגדרות הבאות:
 
-![](form.png)
+![טופס הגדרות תבנית הדיון עבור בקשת מימון לרגאטה](form.png)
 
 - **כותרת התבנית**: השם הקצר שמופיע ברשימת התבניות.
 - **כותרת משנה של התבנית**: שורה אחת שמסבירה מתי להשתמש בתבנית.
@@ -105,9 +105,9 @@ needs_review:
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## דוגמה: סקירת ניסוי הבקבוקים
+## דוגמה: בקשת מימון לרגאטה
 
-קואופרטיב Oatmilk סוקר את הניסוי שלו בבקבוקים להחזרה לאחר כל מחזור. התבנית שלו נקראת "סקירת ניסוי הבקבוקים" ויש לה כותרת ברירת מחדל. היא מוסיפה את התגית "ניסוי הבקבוקים". ההקשר שלה מבקש מחברי הקבוצה לקרוא את הדוח השבועי ולבחון את שיעורי ההחזרה, רישומי השטיפה, המשוב מבתי הקפה ועלויות ההובלה. היא ממליצה על בדיקת כיוון ולאחריה הסכמה.
+מועדון השיט All Hands משתמש בתבנית קבועה בכל פעם שצי מבקש מימון לרגאטה. התבנית נקראת "בקשת מימון לרגאטה" ויש לה כותרת ברירת מחדל. היא מוסיפה את התגית "רגאטה ומימון". ההקשר שלה כולל טבלת סיכום תקציב ומבקש בדיקת עתודות של הגזברות לפני ההצבעה. היא ממליצה על בדיקת כיוון ולאחריה הסכמה.
 
 התהליך מתאים לתבנית משום שהמטרה והנתונים לבחינה נשארים זהים בכל מחזור. רק הממצאים וההחלטות משתנים.
 

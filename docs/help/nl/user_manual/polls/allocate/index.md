@@ -1,30 +1,28 @@
 ---
 title: Toewijzen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: d10125de19b0e07a
   when-to-use-allocate: 31bd4a88c84bfaf2
-  example-set-priorities-for-an-annual-strategy-review: 286565336e2bb6c9
-  set-up-the-poll: 02aff5d11a69d90f
-  vote: 04f6bc5bba735513
-  read-the-results: 8f17bcf6c01cba57
-  share-an-outcome: 1a5f3ae9fea57d91
+  example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
+  set-up-the-poll: 2cb6f394ee5170b8
+  vote: 4f38bd9f706584ba
+  read-the-results: 5dba3c34d374e462
+  share-an-outcome: 3d4840a8b6bd9d2c
 generated:
   introduction: be4426542e93ca00
   when-to-use-allocate: 1d50aa591b796da4
-  example-set-priorities-for-an-annual-strategy-review: 7aad902a2705d5b2
-  set-up-the-poll: 8ce9fb38439a7081
-  vote: 46dbc1eb57035bf7
-  read-the-results: bcaac12912179c71
-  share-an-outcome: eabe5e6446f7ae85
+  example-set-priorities-for-an-annual-strategy-review: 267760110cbee8e2
+  set-up-the-poll: 9963ad6ee18fe047
+  vote: 9339a0dfdd37ed61
+  read-the-results: 5294ffe73ee1b144
+  share-an-outcome: ddee71ae70386f2b
 title_source: c927a8a7c2ce230c
 title_generated: 9c3bf5d8125beddb
-needs_review:
-  share-an-outcome: use "conclusie" instead of "resultaat" for "outcome"
 ---
 
 <!-- translation-section: introduction -->
@@ -49,17 +47,17 @@ De punten geven de relatieve prioriteit aan, geen hoeveelheid die Loomio automat
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
-## Voorbeeld: prioriteiten stellen voor een jaarlijkse strategie-evaluatie
+## Voorbeeld: het clubvlootfonds verdelen
 
-Oatmilk Cooperative plant de jaarlijkse strategie-evaluatie. De coöperatie vraagt leden welke gebieden de meeste tijd en aandacht moeten krijgen. Elk lid krijgt tien punten om over vijf gebieden te verdelen. Dit maakt de relatieve prioriteiten zichtbaar en vraagt om afwegingen.
+All Hands Sailing Club heeft een overschot van $ 12.000 om voor het seizoen 2026–27 weer in de club te investeren. Elk lid krijgt zes punten om te verdelen over vijf door leden voorgedragen prioriteiten. Dit maakt de relatieve prioriteiten zichtbaar en vraagt om afwegingen.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Stel de peiling in
 
-Beschrijf het besluit en wat de punten voorstellen. Voeg opties toe met een vergelijkbare reikwijdte en stel vervolgens **Punten per persoon** in. In dit voorbeeld krijgt elke kiezer tien punten om aan te geven hoeveel evaluatietijd elk strategisch gebied moet krijgen.
+Beschrijf het besluit en wat de punten voorstellen. Voeg opties toe met een vergelijkbare reikwijdte en stel vervolgens **Punten per persoon** in. In dit voorbeeld krijgt elke kiezer zes punten om te verdelen over vijf prioriteiten voor de clubvloot.
 
-![](form.png)
+![Het formulier van een Verdelen-peiling met vijf clubprioriteiten en zes punten per persoon](form.png)
 
 Een heel groot puntenbudget kan schijnprecisie opleveren. Kies een puntenbudget dat groot genoeg is om verschillen te laten zien, maar klein genoeg om afwegingen te vereisen. Maak duidelijk of het acceptabel is om alle punten aan één optie te geven.
 
@@ -69,9 +67,9 @@ Een heel groot puntenbudget kan schijnprecisie opleveren. Kies een puntenbudget 
 
 Deelnemers verplaatsen de schuifregelaars om hun punten te verdelen. Je hoeft niet alle punten te gebruiken.
 
-![](voting.png)
+![Zes punten verdelen over vijf opties met schuifregelaars en een reden voor de stem toevoegen](voting.png)
 
-In dit voorbeeld geeft de kiezer elk drie punten aan **Ledenparticipatie** en **Financiële duurzaamheid**, elk twee aan **Milieu-impact** en **Personeelsontwikkeling**, en geen punten aan **Producten en diensten**. Nul punten voor een optie betekent niet noodzakelijk dat die geen waarde heeft; de kiezer heeft de beperkte punten mogelijk elders gebruikt.
+In dit voorbeeld geeft de kiezer drie punten aan **Zeilbeurzen voor jeugd en middelbare scholieren**, drie punten aan **Onderhoud buitenboordmotor reddings-RIB en handmarifoons**, en geen punten aan de andere drie projecten. Nul punten voor een optie betekent niet noodzakelijk dat die geen waarde heeft; de kiezer heeft de beperkte punten mogelijk elders gebruikt.
 
 <!-- translation-section: read-the-results -->
 
@@ -84,9 +82,9 @@ In het resultaat staan de opties op volgorde van het totale aantal ontvangen pun
 - **Gemeen**: het gemiddelde onder kiezers die de optie punten hebben gegeven; en
 - **Kiezers**: hoeveel mensen de optie minstens één punt hebben gegeven.
 
-![](results.png)
+![Het resultaat van een Verdelen-peiling met het percentage punten, het totale aantal punten, het gemiddelde en het aantal kiezers per project](results.png)
 
-In dit voorbeeld krijgt **Financiële duurzaamheid** de meeste punten, gevolgd door **Personeelsontwikkeling**. Elke kiezer gaf punten aan Financiële duurzaamheid. Dit laat zien dat er brede overeenstemming is dat dit gebied evaluatietijd nodig heeft.
+In dit voorbeeld krijgt **Onderhoud buitenboordmotor reddings-RIB en handmarifoons** de meeste punten in totaal (14 punten van vier kiezers), op de voet gevolgd door **Zeilbeurzen voor jeugd en middelbare scholieren** (13 punten van vijf kiezers). Door de totalen te vergelijken met het aantal kiezers zie je zowel sterke steun voor veiligheidsonderhoud als brede steun voor jeugdbeurzen.
 
 Bekijk de puntentotalen samen met het aantal kiezers en de redenen voor hun stem om onderscheid te maken tussen breed gedragen prioriteiten en gebieden die sterke steun krijgen van minder mensen.
 
@@ -94,6 +92,4 @@ Bekijk de puntentotalen samen met het aantal kiezers en de redenen voor hun stem
 
 ## Deel een conclusie
 
-Deel een conclusie wanneer de peiling sluit. Omdat de peiling niet automatisch tijd of geld toewijst, leg je uit hoe het resultaat wordt gebruikt. Zie [Deel een conclusie](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) voor uitleg over hoe conclusies werken.
-
-![Een conclusie die vastlegt hoe de tijd voor de strategie-evaluatie wordt verdeeld](outcome.png)
+Deel een conclusie wanneer de peiling sluit. Omdat de peiling niet automatisch tijd of geld toewijst, leg je uit hoe de uitslag wordt gebruikt. Zie [Deel een conclusie](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) voor uitleg over hoe conclusies werken.

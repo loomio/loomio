@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 4526320029ca0268
-  save-a-bookmark: 3855beff6126a218
-  view-your-bookmarks: 36d441a4ada6425f
+  save-a-bookmark: ce63e187b8cae1a1
+  view-your-bookmarks: 23a3dde1be726288
   remove-a-bookmark: 5e66cedf4b86c3fa
 generated:
   introduction: 9079863e16dcf6c0
-  save-a-bookmark: 7015237ad8d9b604
-  view-your-bookmarks: bc3268618e4ac681
+  save-a-bookmark: 395606bca49a0f8f
+  view-your-bookmarks: '0872c61537ab65ea'
   remove-a-bookmark: 6718a00962ebd01e
 title: Bokmärken
 title_source: 96316f0f6404dbe1
 title_generated: 3133e2d3d90db4d4
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Du kan spara bokmärken för:
 
 Öppna åtgärdsmenyn för innehållet och välj **Spara bokmärke**. Åtgärdsmenyn visas vanligtvis som tre punkter. För en diskussion använder du åtgärdsmenyn intill diskussionens titel. För en kommentar, röst, ett förslag, en omröstning eller en slutsats använder du menyn på det innehållet.
 
-![](save_bookmark.png)
+![En öppen åtgärdsmeny för en kommentar med Spara bokmärke markerat](save_bookmark.png)
 
 <!-- translation-section: view-your-bookmarks -->
 
@@ -49,7 +49,7 @@ Du kan spara bokmärken för:
 
 Sidan Bokmärken visar det du senast sparade först. Varje rad visar typen av innehåll och vem som skapade det. Välj en rad för att återvända till innehållet du sparat ett bokmärke för.
 
-![](bookmarks_page.png)
+![Sidan Bokmärken som listar sparade slutsatser, röster, omröstningar, kommentarer och diskussioner med knappar för att ta bort](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 

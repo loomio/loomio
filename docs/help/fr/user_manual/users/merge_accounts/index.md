@@ -1,18 +1,18 @@
 ---
 title: Fusionner les comptes
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: b0825d341d5fb44d
-  start-the-merge: 31b435a319ad9e89
+  start-the-merge: a6baff049831da04
   verify-the-account-you-want-to-keep: af5a6d4d7ef290c1
   what-happens-after-the-merge: 2c62adabc5883cf7
 title_source: 3f284252b3814ab3
@@ -42,9 +42,6 @@ Vous devez avoir accès aux deux comptes et à l’adresse e-mail du compte à c
 1. Connectez-vous au **compte à supprimer**.
 2. Ouvrez la barre latérale et sélectionnez votre nom pour ouvrir les **Paramètres utilisateur**.
 3. Sélectionnez **Fusionner les comptes**.
-
-![Les actions du profil avec Fusionner les comptes en surbrillance](merge_accounts_profile.png)
-
 4. Saisissez l’adresse e-mail du **compte à conserver**, puis sélectionnez **Envoyer un e-mail de vérification**. Pour préserver la confidentialité, Loomio affiche toujours la même confirmation et vous déconnecte. Si un compte utilise cette adresse, Loomio y envoie un e-mail de vérification.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

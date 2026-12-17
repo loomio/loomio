@@ -6,14 +6,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: f4fae68f21aef868
   find-the-right-help: f193dd9d459e1dc5
@@ -21,21 +21,21 @@ generated:
   polls: 9c6e2ad33f5174bf
   start-a-proposal-or-poll: cfc5405ae5c42d46
   choose-whether-to-use-a-discussion: 46ecc0baa7f053e5
-  in-a-discussion: 291b4405beddb2be
-  without-a-discussion: 276685eb44dd63d3
+  in-a-discussion: be40b3bdd9fa4086
+  without-a-discussion: 78123d6cae02f8d0
   what-happens-next: 44b508900ed51517
   1-create-it: 6dd6fae84c3a404b
   2-voting-opens: 710ca1a64fb9755c
   3-people-vote: 257a53024966c686
   4-it-closes: '0685060d0979b1b3'
-  5-share-an-outcome: b05613c282731389
+  5-share-an-outcome: c46a565a390e6ee7
 title: Priekšlikumi un aptaujas
 title_source: d45b4ba3cb7a27cb
 title_generated: 1086d64deae9c839
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -106,7 +106,7 @@ Izveido atsevišķu aptauju, kad diskusija jau notikusi citur, piemēram, sapulc
 
 Atver diskusiju, ritini līdz atbildes laukam, izvēlies **Sākt balsošanu** un izvēlies veidni.
 
-![](process_run.png)
+![Panelis “Sākt balsošanu” diskusijā ar priekšlikumu un aptauju veidnēm](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Atver diskusiju, ritini līdz atbildes laukam, izvēlies **Sākt balsošanu** un
 
 Atver cilni **Aptaujas** grupas lapā, izvēlies **Jauna aptauja** un izvēlies veidni.
 
-![](standalone_poll.png)
+![All Hands Sailing Club cilne Aptaujas ar izceltu pogu Jauna aptauja](standalone_poll.png)
 
 Ja izveido diskusiju un aptauju vienlaikus tikai tādēļ, lai veiktu balsošanu, izvairies no divkāršas paziņošanas cilvēkiem. Sāc diskusiju, nenosūtot viņiem paziņojumu, un izmanto aptaujas ielūgumu, vai arī izveido aptauju bez diskusijas.
 
@@ -156,12 +156,8 @@ Aptauja tiek automātiski slēgta slēgšanas laikā, vai arī pavediena adminis
 
 ### 5. Kopīgo secinājumu
 
-Kad aptauja tiek slēgta, Loomio lūdz pavediena administratoriem kopīgot secinājumu.
+Kad aptauja tiek slēgta, Loomio lūdz pavediena administratoriem kopīgot secinājumu. Secinājums norāda, kas tika nolemts un kas notiks tālāk. Tas parādās virs rezultātiem, lai tas būtu pirmais, ko cilvēki izlasa. Kad to publicē, vari paziņot cilvēkiem — viņi saņems e-pastu ar rezultātiem un secinājumu.
 
-![Uzaicinājums ievadīt secinājumu pēc priekšlikuma slēgšanas](outcome_prompt.png)
+Vari arī iestatīt lauku **Pārskatīšanas datums**, lai Loomio šajā datumā atgādinātu tev pārskatīt lēmumu.
 
-Secinājums norāda, kas tika nolemts un kas notiks tālāk. Tas parādās virs rezultātiem, lai tas būtu pirmais, ko cilvēki izlasa. Kad to publicē, vari paziņot cilvēkiem — viņi saņems e-pastu ar rezultātiem un secinājumu.
-
-Vari arī iestatīt **Pārskatīšanas datumu**, lai Loomio šajā datumā atgādinātu tev pārskatīt lēmumu.
-
-![Publicēts secinājums ar pārskatīšanas datumu](outcome_published.png)
+![Publicēts secinājums par Ziemas drošības un sacīkšu protokolu ar pārskatīšanas datumu](outcome_published.png)

@@ -1,12 +1,12 @@
 ---
 title: 投票
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 5eeec76f37e4f136
+  introduction: 0f31f136cd0d3712
   simple-poll: 34fcc491a1ccb21d
   score-poll: 459f368fce8d8fa0
   dot-vote: e179a34cd3c25a5e
@@ -30,6 +30,8 @@ title_generated: 3c5a0fdbcf55aaa8
 # アンケート
 
 アンケートでは、選択、スコア、ポイントの配分、順位、参加可能な日時、選挙の投票を集めます。参加者が何を表明する必要があるか、結果をどのように使うかに応じて、投票方法を選びます。声明や行動方針への意思を確認する場合は、[提案](/en/user_manual/polls/proposals/)を使います。
+
+![選択、スコア、配分、ランク、日程調整、イベント、STV選挙が表示されたテンプレート選択画面の「アンケート」タブ](poll_templates_list.png)
 
 | 目的 | 投票方法 | 結果の集計方法 |
 | --- | --- | --- |

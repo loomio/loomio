@@ -1,30 +1,28 @@
 ---
 title: Порада
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/advice/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 8dc34b3e25e4b55f
   when-to-use-advice: d98ed1affd9abbd3
-  example-choose-a-washing-supplier: d7d3c4402b975296
-  set-up-the-proposal: e93938cfa0895f27
-  vote: e076d476b50d1445
-  read-the-results: 937eff4c74abcc79
-  share-an-outcome: 1f762148d1f18b1d
+  example-choose-a-washing-supplier: c7aefa08eb787354
+  set-up-the-proposal: 4f3bdc3adc5fdbc2
+  vote: f36bc7b9a2cc5ea6
+  read-the-results: a9bffb22e03729ff
+  share-an-outcome: 505028b56f490626
 generated:
   introduction: 5dbc71bfdf56157b
   when-to-use-advice: 6eb3d6f913f14288
-  example-choose-a-washing-supplier: eb93d07c9e187af4
-  set-up-the-proposal: dbf5a1fe0b2c8d54
-  vote: 5750a4f11693bac0
-  read-the-results: 5371f39c7c99f158
-  share-an-outcome: 3cafb6cbe43fb8d7
+  example-choose-a-washing-supplier: e3d2eb484d0ba0c5
+  set-up-the-proposal: fc26fd85d1a6f295
+  vote: b4af3e751042931f
+  read-the-results: 349618a13ea4a742
+  share-an-outcome: 1995c1b43f3d5466
 title_source: 305f5e5463e18d7f
 title_generated: 89982578a3bb5e98
-needs_review:
-  share-an-outcome: use "висновок" instead of "рішення" for "outcome"
 ---
 
 <!-- translation-section: introduction -->
@@ -45,9 +43,9 @@ needs_review:
 
 <!-- translation-section: example-choose-a-washing-supplier -->
 
-## Приклад: вибір постачальника послуг миття
+## Приклад: вибір морського механіка
 
-Керівник операційної діяльності кооперативу Oatmilk має вибрати постачальника послуг миття. Для цього керівник просить поради щодо потужностей, даних про дотримання вимог безпечності харчових продуктів, використання води, часу реагування на запити та підтримки.
+Відповідальний за безпеку та елінг яхт-клубу All Hands має вибрати морського механіка для обслуговування підвісних моторів рятувальних човнів RIB перед зимою. У пропозиції запитують поради щодо термінів виконання робіт, гарантійного покриття, наявності запчастин і погодинних тарифів.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -55,15 +53,13 @@ needs_review:
 
 Опишіть рішення, вкажіть, хто його ухвалюватиме, і додайте потрібну учасникам інформацію. Запросіть людей, яких стосується рішення або які мають відповідні знання. Стандартні варіанти дають змогу запропонувати пораду або утриматися.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Голосуйте
 
 Учасники вибирають **Порада** і надають конкретну рекомендацію, описують ризик, ставлять запитання або діляться відповідним досвідом. Вони можуть утриматися, якщо не мають корисної інформації.
 
-![](../proposal_advice_voting.png)
+![Форма голосування в пропозиції «Порада» із запитанням до учасників клубу про морських механіків для підвісних моторів рятувальних човнів RIB](../proposal_advice_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -71,12 +67,10 @@ needs_review:
 
 Діаграма показує, хто відповів, але зміст пропозиції «Порада» міститься в причинах, які учасники вказують разом зі своїми голосами. Звертайте увагу на обмеження, спільні позиції та суперечливі рекомендації, а не сприймайте найпоширенішу відповідь як рішення.
 
-![](../proposal_advice_results.png)
+![Результати пропозиції «Порада» з письмовими рекомендаціями від шкіперів клубу, скарбника та головного тренера](../proposal_advice_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Поділіться висновком
 
 Коли пропозиція закривається, відповідальна за ухвалення рішення людина ділиться висновком. У ньому зазначено, яке рішення ухвалено та як поради вплинули на нього. Про те, як працюють висновки, читайте на сторінці [Поділіться висновком](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Висновок із зазначенням обраного постачальника та порад, які було враховано](outcome.png)

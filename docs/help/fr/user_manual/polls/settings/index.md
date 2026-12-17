@@ -1,29 +1,29 @@
 ---
 title: Paramètres
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
   who-can-vote: c9cb72fec8cea6aa
@@ -31,22 +31,22 @@ sections:
 generated:
   introduction: d9b826b2e2836442
   setting-up-a-proposal-or-poll: ed8004c6ef8f091b
-  proposal-and-poll-templates: 076f5436f0ef2ba9
+  proposal-and-poll-templates: 5aec0f72cb4474d3
   add-content: 6ee567bf02350f36
-  voting-options: a01887f5e0578816
-  edit-voting-options: 8d54723efa3ff0cc
+  voting-options: e9aea39b70c7f5b9
+  edit-voting-options: '069dab155711d6ac'
   opening-time: b1b590e872d7d608
-  more-settings: 5fc8ff578be909f6
+  more-settings: 8603d652d37fb3f3
   reminder: c751f226855469bb
   anonymous-voting: b45e891100e43205
-  vote-reason: 3e6ca936fec6a968
+  vote-reason: 46bc52651740b30a
   hide-results: 4c1845ce0ff4fd99
-  managing-polls: d4841c826f9ca251
+  managing-polls: 937e9c9ae0494484
   edit-poll: 438d6b4e90130845
-  notification-history: eb53d703cf1c8e5a
+  notification-history: 7a86d878bb101040
   export-poll: 690d4069eacb6708
-  print: 706a723247f3c3b3
-  delete: 36d0c54d24c8e0d8
+  print: e390f67ae0ed6a68
+  delete: b21442c2f2a9ad12
   save-bookmark: 5ffb19128edd91dd
   save-as-template: fc2e224f60a58d37
   who-can-vote: f843e766f91ff757
@@ -70,8 +70,6 @@ Configurez le fonctionnement d’une proposition ou d’un sondage, les personne
 ### Modèles de propositions et de sondages
 
 Choisissez le modèle de proposition ou de sondage que vous souhaitez utiliser.
-
-![](proposal_templates.png)
 
 ![Le formulaire de proposition, du titre et des détails aux options de vote, à la durée, aux personnes autorisées à voter et au panneau Plus de paramètres replié](proposal_new.png)
 
@@ -98,8 +96,6 @@ Chaque modèle propose des options de vote par défaut. Selon le modèle, vous p
 - Faites glisser la poignée pour changer l’ordre des options de vote.
 - Sélectionnez **Ajouter une option** pour ajouter une option de vote lorsque le modèle permet des options personnalisées.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Modifier les options de vote
@@ -111,7 +107,7 @@ Sélectionnez l’icône de crayon à côté d’une option de vote pour la modi
 - **Signification :** Une phrase qui explique ce que signifie le choix de cette option.
 - **Question sur la raison du vote :** Une question qui invite les électeurs à expliquer leur choix.
 
-![](proposal_edit_option.png)
+![La boîte de dialogue Modifier l’option de vote affichant Nom de l’option, Icône, Signification et Question sur la raison du vote](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ Après le démarrage d’un sondage **Personnes sélectionnées uniquement**, **
 
 Ouvrez **Plus de paramètres** pour configurer les rappels, le vote anonyme, les raisons du vote, la visibilité des résultats, le [quorum](/en/user_manual/polls/quorum/), le [vote pondéré](/en/user_manual/polls/weighted_voting/) et **Afficher les options dans un ordre aléatoire** (disponible pour les sondages Choisir, Noter, Répartir et Classer afin de réduire le biais lié à l’ordre des options).
 
-![](settings_advanced.png)
+![Le panneau Plus de paramètres déplié affichant les rappels, le vote anonyme, les raisons du vote, la visibilité des résultats, le quorum et le vote pondéré](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +179,6 @@ Invitez les électeurs à expliquer pourquoi ils ont voté comme ils l’ont fai
 - **Requis :** Chaque électeur doit donner une raison.
 - **Désactivé :** Supprime le champ de raison du vote.
 
-![](vote_reason_options.png)
-
 Les paramètres conditionnels dépendent de l’icône de vote plutôt que du nom de l’option, et s’appliquent donc toujours si vous renommez Désaccord en Objection. Le modèle Consentement utilise par défaut **Nécessaire pour être en désaccord ou bloquer**, le modèle Consensus utilise par défaut **Requis en cas de veto**, et les autres modèles utilisent par défaut **Facultatif**. L’auteur du sondage peut modifier ce paramètre pour un sondage donné.
 
 **Limiter la raison à 500 caractères maximum :** Cette case est cochée par défaut pour que les raisons du vote restent concises. Décochez-la pour autoriser des raisons plus longues.
@@ -210,7 +204,7 @@ Avant l’ouverture du vote, toute personne autorisée à modifier le sondage pe
 
 Ouvrez le menu à trois points en bas à droite du sondage.
 
-![](proposal_edit.png)
+![Une carte de sondage avec son menu de gestion à trois points ouvert](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ Les administrateurs du groupe peuvent enregistrer des modèles. Les membres peuv
 
 L’**Historique des notifications** indique qui a reçu une notification et si chaque notification a été lue.
 
-![](proposal_notification_history.png)
+![La fenêtre Historique des notifications indiquant qui a reçu une notification pour un sondage et si chaque notification a été lue](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ Sélectionnez **Exporter** pour télécharger l’état et les résultats du son
 
 Ouvrez le menu à trois points du fil et sélectionnez **Imprimer** pour ouvrir une vue HTML imprimable de la discussion et de ses sondages. Vous pouvez l’imprimer ou l’enregistrer au format PDF pour la publier ou l’archiver.
 
-![](proposal_print.png#width-80)
+![Un rapport HTML imprimable d’une discussion et des résultats de ses sondages](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Supprimer
 
 Sélectionnez **Supprimer** et confirmez pour supprimer définitivement le sondage. Les sondages supprimés ne peuvent pas être restaurés. Un marqueur **Elément supprimé** reste dans le fil.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

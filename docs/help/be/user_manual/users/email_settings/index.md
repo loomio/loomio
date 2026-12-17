@@ -1,41 +1,40 @@
 ---
 title: Апавяшчэнні
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 9f278088c52881ce
   two-ways-to-begin: 7481bfb4b93f0a28
-  notifications-in-loomio: 6b5a548f1c8efced
+  notifications-in-loomio: ecc8a06beac0cb66
   catch-up: bca5686a2536a7e0
-  choose-your-catch-up-schedule: 51968d9bc7d0e03c
+  choose-your-catch-up-schedule: f058a46eca2f62c4
   mark-a-catch-up-as-read: 637a1319b6b36ddb
   group-and-thread-notification-settings: 9f4307a9ea8d693a
-  group-notification-settings: e369ce1c417fcc57
-  thread-notification-settings: e13b0f0e44490ab2
+  group-notification-settings: beac4ed9da2b3891
+  thread-notification-settings: 8ed8da0ee45533a9
   email-delivery: c16047e749b8be07
   enable-mobile-notifications-with-web-push: ce3aaa3bd58dc93c
-  turn-off-external-notifications: b25f1d6108f6611b
+  turn-off-external-notifications: f5e377a7c0af3851
 title_source: 788011833a5a0f22
 title_generated: d0c984de0944ef7c
 needs_review:
   email-delivery: use "зводка" instead of "даганянне" for "catch-up email"
-  choose-your-catch-up-schedule: use "Выбар" instead of "Выберыце" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -77,7 +76,7 @@ needs_review:
 
 Націсніце на значок званочка ў правым верхнім куце, каб адкрыць вашы апавяшчэнні ў Loomio. Лік на значку паказвае, колькі ў вас непрачытаных апавяшчэнняў.
 
-![](in_app_notifications.png)
+![Выпадальны спіс апавяшчэнняў, адкрыты са значка званочка на верхняй панэлі](in_app_notifications.png)
 
 Выберыце апавяшчэнне, каб адкрыць адпаведнае абмеркаванне або апытанне.
 
@@ -97,13 +96,11 @@ Loomio не адпраўляе зводку, калі за гэты перыяд
 
 <!-- translation-section: choose-your-catch-up-schedule -->
 
-### Абярыце расклад зводкі
+### Выбар раскладу зводкі
 
-Адкрыйце **Налады карыстальніка**, выбраўшы сваё імя на бакавой панэлі, затым выберыце **Налады апавяшчэнняў**, каб задаць, як часта вы атрымліваеце зводку.
+Адкрыйце **Налады карыстальніка**, абраўшы сваё імя на бакавой панэлі, затым абярыце **Налады апавяшчэнняў**, каб задаць, як часта вы атрымліваеце зводку.
 
 Спасылка **Адпісацца** ў лісце са зводкай дазваляе змяніць расклад або спыніць атрыманне зводак без уваходу ў сістэму. Увайдзіце ў Loomio, каб адкрыць поўную старонку **Налады апавяшчэнняў**.
-
-![Налады апавяшчэнняў у меню карыстальніка](sidebar_notification_settings.png)
 
 Для новых уліковых запісаў зададзена штодзённая зводка. Даступныя наступныя варыянты раскладу:
 
@@ -114,7 +111,7 @@ Loomio не адпраўляе зводку, калі за гэты перыяд
 
 Loomio дасылае зводку раніцай паводле часавога пояса ў вашым профілі.
 
-![Налада раскладу зводкі](digest_email_setting.png)
+![Налады апавяшчэнняў з выпадальным спісам раскладу зводкі і наладамі электроннай пошты для кожнай групы](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -141,8 +138,6 @@ Loomio дасылае зводку раніцай паводле часавог�
 1. Адкрыйце старонку групы.
 2. Адкрыйце **Налады** і абярыце **Налады апавяшчэнняў**.
 
-![Налады апавяшчэнняў на старонцы групы](group_notifications.png)
-
 Абярыце **Толькі даганянне**, **Калі апавяшчэнне** або **Уся актыўнасць**. Калі для зводкі зададзена **Ніколі**, замест **Толькі даганянне** паказваецца **Няма абнаўленняў па электроннай пошце** або **Няма push-абнаўленняў**.
 
 Націсніце **Прымяніць да ўсіх груп**, каб выкарыстоўваць аднолькавую наладу для ўсіх вашых груп.
@@ -156,8 +151,6 @@ Loomio дасылае зводку раніцай паводле часавог�
 Каб змяніць налады апавяшчэнняў для асобнай тэмы, адкрыйце элемент кіравання апавяшчэннямі ў бакавой панэлі тэмы.
 
 ![Элемент кіравання апавяшчэннямі ў тэме](thread_subscribe.png)
-
-![Налады апавяшчэнняў тэмы](thread_notifications.png)
 
 У наладах апавяшчэнняў тэмы выкарыстоўваюцца тыя ж варыянты: **Толькі даганянне**, **Калі апавяшчэнне** і **Уся актыўнасць**. Налада тэмы замяняе наладу групы для гэтай тэмы.
 
@@ -207,7 +200,3 @@ Web push таксама працуе ў браўзерах на камп'юта�
 ## Выключыце знешнія апавяшчэнні
 
 Каб спыніць лісты і push-апавяшчэнні пра актыўнасць у групах і тэмах, адкрыйце **Налады карыстальніка → Налады апавяшчэнняў**. Усталюйце для зводкі **Ніколі**, затым выберыце **Няма абнаўленняў па электроннай пошце** і **Няма push-абнаўленняў**. Апавяшчэнні і актыўнасць застаюцца даступнымі кожны раз, калі вы адкрываеце Loomio.
-
-![Усталюйце для зводкі «Ніколі»](turn_off_all_emails_1.png)
-
-![Выключыце абнаўленні для груп](turn_off_all_emails_2.png)

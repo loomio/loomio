@@ -1,18 +1,18 @@
 ---
 title: Benutzerkonten zusammenführen
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 2296d7ee3a395be8
-  start-the-merge: d739ec2d3be5da91
+  start-the-merge: 62d5d01377c10e3b
   verify-the-account-you-want-to-keep: 1f7cdd73849bfef0
   what-happens-after-the-merge: 8708d8c61388bc11
 title_source: 3f284252b3814ab3
@@ -42,9 +42,6 @@ Du brauchst Zugriff auf beide Benutzerkonten und auf die E-Mail-Adresse des Benu
 1. Melde dich bei dem **Benutzerkonto, das du aufgeben möchtest**, an.
 2. Öffne die Seitenleiste und wähle deinen Namen, um die **Benutzereinstellungen** zu öffnen.
 3. Wähle **Benutzerkonten zusammenführen**.
-
-![Die Profilaktionen mit hervorgehobenem Eintrag „Benutzerkonten zusammenführen“](merge_accounts_profile.png)
-
 4. Gib die E-Mail-Adresse des **Benutzerkontos, das du behalten möchtest**, ein und wähle **Bestätigungs-E-Mail senden**. Zum Schutz der Privatsphäre zeigt Loomio immer dieselbe Bestätigung an und meldet dich ab. Wenn ein Benutzerkonto diese Adresse verwendet, sendet Loomio eine Bestätigungs-E-Mail an diese Adresse.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

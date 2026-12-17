@@ -1,32 +1,34 @@
 ---
 title: Etiquetas de categoría
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 82caca64561e029d
-  apply-tags: 65a9e0a6bbc4d0c5
-  create-tags: 9b54fbf7c9c566ed
-  edit-tags: 4fa1a3b16514d786
-  edit-tag-in-thread-or-poll: 5e73639c22ac84ff
+  introduction: 83de9751384864a5
+  apply-tags: 307fc3b801803ffb
+  create-tags: bfd6584d260a5ef2
+  edit-tags: 1ccda79bcb23ffb0
+  edit-tag-in-thread-or-poll: 2a10fed7a9b9e28a
   template-tags: 7d9be3238e7b7aba
   tag-contributions: 97e2d7bf59e9faa0
   find-tagged-contributions: ab2eb8f8dda2cf69
   global-search: c471d7b0ea8812f2
 title_source: c86f6830bf302394
 title_generated: d4f492cef22ddd95
+needs_review:
+  edit-tags: check the interface label "**Configuración **" for "**Settings**"; check the interface label "**Etiquetas por categorías **" for "**Category tags**"
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +41,7 @@ Las etiquetas pertenecen a toda la organización. Una etiqueta creada en un grup
 
 En **Todos los grupos** o en la página de un grupo, selecciona **Etiquetas**, encima de la lista de hilos, encuestas o tareas, y elige una etiqueta para mostrar los elementos con esa etiqueta. Escribe en el campo de filtro para buscar en una lista larga.
 
-![](tags_view.png)
+![Menú de filtro de etiquetas del grupo mostrando las etiquetas de All Hands Sailing Club y Editar etiquetas](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +49,7 @@ En **Todos los grupos** o en la página de un grupo, selecciona **Etiquetas**, e
 
 Puedes etiquetar tus propias discusiones, encuestas, conclusiones y comentarios. Los admins del grupo, los admins del hilo y las personas con permiso para editar el contexto de la discusión pueden etiquetar cualquier elemento en un hilo desbloqueado. En los hilos directos, todos los participantes pueden etiquetar cualquier elemento.
 
-Al iniciar un hilo o una encuesta, selecciona el campo **Etiquetas** y elige una o varias etiquetas.
-
-![](tags_add_new.png)
-
-Empieza a escribir para filtrar la lista. Selecciona una etiqueta de nuevo, o selecciona **×** en la etiqueta, para quitarla.
+Al iniciar un hilo o una encuesta, selecciona el campo **Etiquetas** y elige una o varias etiquetas. Empieza a escribir para filtrar la lista. Selecciona una etiqueta de nuevo, o selecciona **×** en la etiqueta, para quitarla.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +63,9 @@ Quién puede crear etiquetas depende de los roles y permisos del grupo:
 
 Para crear una etiqueta al iniciar un hilo o una encuesta, escribe el nombre en el campo **Etiquetas** y pulsa Enter.
 
-![crear una etiqueta nueva](tags_create_new.png)
+![Añadiendo una etiqueta del club y escribiendo una nueva etiqueta Boatyard en el campo Etiquetas](tags_create_new.png)
 
-![etiqueta nueva creada](tags_created_new.png)
-
-Usa nombres cortos y reconocibles, como Finanzas, Gobernanza, Embalaje o Colaboraciones con cafeterías.
+Usa nombres cortos y reconocibles, como Finanzas, Gobernanza, Regatas o Flota del club.
 
 <!-- translation-section: template-tags -->
 
@@ -88,23 +84,15 @@ Cuando alguien inicia una discusión o una encuesta a partir de una plantilla, L
 
 Solo los admins del grupo principal pueden cambiar el nombre o el color de las etiquetas, fusionarlas o eliminarlas. Los cambios se aplican en toda la organización, incluidos todos los subgrupos.
 
-En la página del grupo, abre **Etiquetas** y selecciona **Editar etiquetas**, o abre **Configuración ** y selecciona **Etiquetas por categorías **.
+En la página del grupo, abre **Etiquetas** y selecciona **Editar etiquetas**, o abre **Configuración** y selecciona **Etiquetas por categorías**.
 
-![editar etiquetas de categoría](tags_edit_new.png)
+Selecciona el icono del lápiz junto a una etiqueta para cambiar su nombre o elegir un color y luego selecciona **Guardar**.
 
-Selecciona el icono del lápiz junto a una etiqueta para editarla.
-
-![editar etiquetas de categoría](tags_edit_new_pencil.png)
-
-Cambia el nombre de la etiqueta o elige un color y luego selecciona **Guardar**.
-
-![editar el color de la etiqueta](tags_edit_name.png)
+![Ventana modal para gestionar etiquetas de categoría editando el nombre y el color de una etiqueta](tags_edit_name.png)
 
 Para fusionar una etiqueta con otra, selecciona el icono de fusión junto a ella y elige la etiqueta que quieras conservar. Todos los elementos con la etiqueta anterior pasan a tener la etiqueta elegida.
 
 Para eliminar una etiqueta, selecciona **Eliminar** (o el icono de la papelera). Esto quita la etiqueta de todas las discusiones, encuestas, conclusiones y comentarios de la organización.
-
-![eliminar etiqueta](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +104,7 @@ Selecciona etiquetas para añadirlas o quitarlas. Los cambios se guardan inmedia
 
 El selector muestra las etiquetas utilizadas en el grupo actual, las etiquetas de la organización que no se utilizan y las etiquetas seleccionadas para el elemento. En una organización con varios grupos, selecciona **Muestra etiquetas de otros grupos** para incluir las etiquetas utilizadas solo en otros grupos, o **Mostrar etiquetas utilizadas en este grupo** para volver a reducir la lista.
 
-![editar etiquetas en un hilo](tags_thread_edit.png)
+![Selector de etiquetas integrado abierto en el encabezado de un hilo](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

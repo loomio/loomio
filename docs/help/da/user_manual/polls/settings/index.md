@@ -2,58 +2,58 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
   who-can-vote: c9cb72fec8cea6aa
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
   save-as-template: 2ddaebfb13ea40e4
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
 generated:
   introduction: faa764d66ac47465
   setting-up-a-proposal-or-poll: 8e5e5e1b5bf1e5a0
-  proposal-and-poll-templates: 9e9e09858117a10e
+  proposal-and-poll-templates: 4110b322cb4a9f5a
   add-content: 289a8f4c026bfb75
-  voting-options: f6f42bbc356a77d7
-  edit-voting-options: 033c55c084e6e3a9
+  voting-options: 435d362a6f4c86e6
+  edit-voting-options: 908ec725be4d050a
   opening-time: 3f3382e48268aaac
   who-can-vote: d9f15ba444d72e5f
-  more-settings: 7b51abbc2e0031e9
+  more-settings: 4af5050928cd7d5a
   reminder: 8f2807fab364cac3
   anonymous-voting: f7a995f2a78ab683
-  vote-reason: 5be83e4823b5d570
+  vote-reason: 0b5331c0b3d76d0e
   hide-results: f9e5f328d584bd41
   editing-settings-before-voting-opens: 2ff47fb9f6b76f1c
-  managing-polls: 057a28a6e2083916
+  managing-polls: 89afd59f6609d3b5
   edit-poll: f4db921fe9a9311a
   save-as-template: 2327edc85f146ecc
-  notification-history: 0aa2565816dc2fe5
+  notification-history: a900e906e224eaa1
   export-poll: 4164038ef0e58d58
-  print: 47a7ab97f74643fc
-  delete: 308718843df71276
+  print: dd002020dc4c221c
+  delete: 744a57238fa2d283
   save-bookmark: f528f7b7fe47ac8a
 title: Indstillinger
 title_source: 74a883a037bc227f
 title_generated: 9d44679e4d50d1a8
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   more-settings: use "kvorum" instead of "quorum" for "quorum"
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -72,8 +72,6 @@ Indstil, hvordan et forslag eller en afstemning fungerer, hvem der kan stemme, o
 ### Skabeloner til forslag og afstemninger
 
 Vælg den skabelon til forslag eller afstemning, du vil bruge.
-
-![](proposal_templates.png)
 
 ![Formularen til forslag med titel og detaljer, stemmemuligheder, varighed, hvem der kan stemme, og det sammenfoldede panel Flere indstillinger](proposal_new.png)
 
@@ -100,8 +98,6 @@ Hver skabelon indeholder standardmuligheder for afstemningen. Afhængigt af skab
 - Træk i håndtaget for at ændre rækkefølgen af stemmemulighederne.
 - Vælg **Tilføj valgmulighed** for at tilføje en stemmemulighed, når skabelonen tillader brugerdefinerede muligheder.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Rediger stemmemuligheder
@@ -113,7 +109,7 @@ Vælg blyantikonet ud for en stemmemulighed for at redigere den:
 - **Betydning:** En sætning, der forklarer, hvad det betyder at vælge denne mulighed.
 - **Spørgsmål til begrundelse:** Et spørgsmål, der opfordrer vælgerne til at forklare deres valg.
 
-![](proposal_edit_option.png)
+![Dialogboksen Rediger stemmemulighed med Mulighedens navn, Ikon, Betydning og Spørgsmål til begrundelse](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -145,7 +141,7 @@ Når du starter en afstemning med **Kun udvalgte personer**, åbnes **Administre
 
 Åbn **Flere indstillinger** for at konfigurere påmindelser, anonym afstemning, stemmebegrundelser, visning af resultater, [kvorum](/en/user_manual/polls/quorum/), [vægtet afstemning](/en/user_manual/polls/weighted_voting/) og **Vis muligheder i tilfældig rækkefølge** (tilgængelig i afstemninger med Valg, Score, Fordeling og Rangering for at mindske rækkefølgens indflydelse på stemmerne).
 
-![](settings_advanced.png)
+![Det udvidede panel Flere indstillinger, der viser påmindelser, anonym afstemning, stemmebegrundelser, visning af resultater, kvorum og vægtet afstemning](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -185,8 +181,6 @@ Bed vælgerne om at forklare, hvorfor de stemte, som de gjorde. De tilgængelige
 - **Påkrævet:** Alle vælgere skal give en begrundelse.
 - **Deaktiveret:** Fjerner feltet til stemmebegrundelse.
 
-![](vote_reason_options.png)
-
 De betingede indstillinger følger stemmeikonet frem for mulighedens navn, så de gælder stadig, hvis du omdøber Uenig til Indvending. Skabelonen Samtykke bruger som standard **Kræves for uenighed eller blokering**, skabelonen Konsensus bruger som standard **Påkrævet ved blokering**, og andre skabeloner bruger som standard **Valgfrit**. Afstemningens forfatter kan ændre denne indstilling for den enkelte afstemning.
 
 **Begræns begrundelsen til højst 500 tegn:** Markeret som standard for at holde stemmebegrundelser korte. Fjern markeringen for at tillade længere begrundelser.
@@ -212,7 +206,7 @@ Før afstemningen åbner, kan alle med tilladelse til at redigere afstemningen �
 
 Åbn menuen med de tre prikker nederst til højre i afstemningen.
 
-![](proposal_edit.png)
+![Et afstemningskort med administrationsmenuen med de tre prikker åben](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -234,7 +228,7 @@ Gruppeadmins kan gemme skabeloner. Medlemmer kan også gemme dem, når **Medlemm
 
 **Notifikationshistorik** viser, hvem der har modtaget en notifikation, og om hver notifikation er blevet læst.
 
-![](proposal_notification_history.png)
+![Dialogboksen Notifikationshistorik, der viser, hvem der har modtaget en notifikation om en afstemning, og om hver notifikation er blevet læst](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -248,15 +242,13 @@ Vælg **Eksport** for at downloade afstemningens status og resultater som en reg
 
 Åbn trådens menu med de tre prikker, og vælg **Print** for at åbne en HTML-visning af diskussionen og dens afstemninger, som er egnet til udskrivning. Du kan udskrive den eller gemme den som PDF til offentliggørelse eller arkivering.
 
-![](proposal_print.png#width-80)
+![En HTML-rapport egnet til udskrivning over en diskussion og dens afstemningsresultater](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Slet
 
 Vælg **Slet**, og bekræft for at fjerne afstemningen permanent. Slettede afstemninger kan ikke gendannes. Markeringen **Varen er fjernet** bliver stående i tråden.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

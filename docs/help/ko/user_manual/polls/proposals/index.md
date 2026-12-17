@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 58641d9799083233
-  choose-a-proposal-template: f8c50dfed89b72bf
+  choose-a-proposal-template: ef7676a5416028ea
   other-proposal-templates: 95fd69aa042f5df7
   proposal-records: 221e1f1e75c7d262
 title: 제안
 title_source: 834cfc1ee23734e1
 title_generated: 46ec31ac83038c42
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,7 +38,7 @@ translated:
 | [이의 없음](consent/) | 안전하게 시도할 수 있나요, 아니면 타당한 이의가 있나요? | 그룹이 이의 없는 의사결정을 사용할 때 |
 | [합의](consensus/) | 이 제안에 대한 입장은 무엇인가요? | 그룹이 공동의 합의를 구할 때 |
 
-![](proposal_templates_list.png)
+![의견 확인, 조언, 이의 없음, 합의가 표시된 제안 템플릿 선택 화면](proposal_templates_list.png)
 
 답을 얻으려는 질문에 맞는 응답 선택지가 있는 템플릿을 선택하세요. 각 템플릿 페이지에서는 사용 사례, 설정, 투표 양식, 결과를 설명합니다.
 

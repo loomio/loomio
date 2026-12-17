@@ -1,15 +1,15 @@
 ---
 title: Je groep verwijderen
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: 78d2663a00486abe
+  introduction: b459756967d21541
   group-data-is-permanently-deleted-after-90-days: a60d0e469538a1e6
 title_source: 9a0868f49f1262ea
 title_generated: 6fbf0a1fc406600d
@@ -25,11 +25,9 @@ Voordat je een groep verwijdert, [exporteer je de groepsgegevens](/en/user_manua
 
 Om een groep te verwijderen, open je **Instellingen** op de groepspagina en selecteer je **Groep verwijderen**.
 
-![Actie Groep verwijderen op de instellingenpagina van Oatmilk Cooperative](group_delete_group.png)
-
 Voer de groepshandle in om de verwijdering te bevestigen.
 
-![Bevestigingsformulier waarin de handle van Oatmilk Cooperative moet worden ingevoerd](group_delete_group_confirm.png)
+![Bevestigingsformulier waarin de handle van All Hands Sailing Club moet worden ingevoerd](group_delete_group_confirm.png)
 
 Wanneer je de verwijdering bevestigt:
 

@@ -1,18 +1,18 @@
 ---
 title: Анонимное голосование
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: c70d8eedec837471
-  how-anonymous-voting-protects-voters: 533992b2abbfac83
-  while-voting-is-open: 18babd4de4fec5b6
+  how-anonymous-voting-protects-voters: edca00518797dbaf
+  while-voting-is-open: 2de5ae73e17330a3
   votes-cannot-be-changed: b9526e6d801ce898
   why-anonymous-votes-do-not-have-reasons: a6bcdb7830ed5502
   results-and-exports: be2c530309cbb7b0
-  participation-verification: b7084c5041ee36ea
+  participation-verification: b00164b53964272c
   reminders: a6bd0a119bec8617
   what-coordinators-and-administrators-can-see: 2ca4beaec2d7b62a
   limits-of-anonymous-voting: a9ac79f1cbd1cdba
@@ -70,6 +70,8 @@ title_generated: 594e50e8ce3a747f
 
 Это разделение обеспечивается при сохранении голоса и не сводится к скрытию имён в интерфейсе.
 
+![Настройка «Анонимное голосование» в разделе «Дополнительные настройки» при создании опроса](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Пока голосование открыто
@@ -83,6 +85,8 @@ title_generated: 594e50e8ce3a747f
 - событие подачи голоса, уведомление, письмо, комментарий или запись об активности не создаются;
 - после подачи голоса копия выбранных вариантов не возвращается; и
 - на экране подтверждается только то, что голос записан.
+
+![Открытый анонимный опрос с подтверждением того, что ваш голос записан, и результатами, скрытыми до закрытия](anonymous_vote_recorded.png)
 
 Запись об участии не хранит точное время, когда человек проголосовал, а поданные голоса не упорядочиваются по времени подачи.
 
@@ -121,6 +125,8 @@ Loomio не публикует идентификаторы голосов, по
 После закрытия анонимного опроса все, кому доступны его результаты, могут увидеть, кто принял участие. Пока голосование открыто, эта информация никому не доступна.
 
 Выберите **Посмотреть голоса**, чтобы открыть список. В нём всегда указано, кто имел право голосовать, и никогда не показывается, как и когда кто-либо проголосовал. Сведения о том, проголосовал ли каждый человек, отображаются только после того, как проголосовало достаточно людей: необходимо достичь кворума опроса, если он установлен, а в противном случае — получить голоса не менее половины людей, имеющих право голосовать. В любом случае требуется не менее трёх голосов.
+
+![Список участников «Посмотреть голоса» в закрытом анонимном опросе, показывающий голосующих без раскрытия их выбора](anonymous_view_votes.png)
 
 Участники группы и голосующие в опросе также видят, когда каждый человек присоединился к группе и кто его пригласил. Администраторы группы также видят адреса электронной почты, чтобы различать людей с одинаковыми именами.
 

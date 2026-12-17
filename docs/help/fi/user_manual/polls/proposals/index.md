@@ -1,18 +1,18 @@
 ---
 title: Ehdotukset
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 7550c2ee45344399
-  choose-a-proposal-template: 0a189836514cbc87
+  choose-a-proposal-template: 5898b4220b3fa2c9
   other-proposal-templates: 0a6fa061a2455b7b
   proposal-records: 434138d15486a949
 title_source: 834cfc1ee23734e1
@@ -38,7 +38,7 @@ Tämä osio auttaa sinua valitsemaan ja käyttämään Loomion oletusarvoisia eh
 | [Suostumus](consent/) | Onko tätä turvallista kokeilla, vai onko siihen perusteltu vastaväite? | Ryhmä käyttää suostumukseen perustuvaa päätöksentekoa |
 | [Konsensus](consensus/) | Mikä on kantasi tähän ehdotukseen? | Ryhmä etsii yhteisesti hyväksyttävää ratkaisua |
 
-![](proposal_templates_list.png)
+![Ehdotusmallien valitsin, jossa näkyvät Tunnustelu, Neuvot, Suostumus ja Konsensus](proposal_templates_list.png)
 
 Valitse malli, jonka vastausvaihtoehdot sopivat kysymykseen, johon tarvitset vastauksen. Kunkin mallin sivulla kerrotaan sen käyttötarkoituksista, asetuksista, äänestyslomakkeesta ja tuloksista.
 

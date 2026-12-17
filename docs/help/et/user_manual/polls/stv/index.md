@@ -2,40 +2,40 @@
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
-  share-an-outcome: 6a02aed173b368b9
+  round-by-round-details: e56f85e9e615c724
+  share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
   introduction: c299ac047a6dfd39
   when-to-use-stv: 2c46417b2d424072
-  creating-an-stv-election: 51a2beb5947b99b9
+  creating-an-stv-election: 13db0bab9a79c035
   number-of-seats: 549be8778b3a8e46
   counting-method: 512668a4f91674d9
   quota-type: 5147e97195362ca1
-  how-voting-works: 0022e910753ec5d5
+  how-voting-works: bd8d564d381d34ad
   how-counting-works: 5a73024904d07fb4
-  understanding-results: 5113ae45d3626144
+  understanding-results: 836a282c81782849
   method-and-quota: 9e0872ae8f139980
   elected-candidates: 03d78b9a7a0850e5
-  round-by-round-details: 66897076e7dda334
-  share-an-outcome: e718bd5f4145a7c2
+  round-by-round-details: 2258a1f7d14ee513
+  share-an-outcome: 632b7a2a33ce3fac
   exporting-ballots: d6026ed8fe250fcf
 title: STV-valimised
 title_source: cd3e1a4cdc2456a6
 title_generated: 7cd722eff464c1e2
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -64,9 +64,9 @@ Kasuta STV-valimisi, kui pead:
 
 Hääletuse alustamisel vali hääletuse tüübiks **STV-valimised** ja lisa kandidaadid hääletuse valikutena. Saad hääletust kohandada, määrates **kohtade arvu**, **lugemismeetodi** ja **kvoodi tüübi**.
 
-Selles näites valib Oatmilk Cooperative kolm inimest korduskasutatava pakendi katseprojekti juhtima. Vorm selgitab rolli, loetleb viis kandidaati ning kasutab Šoti STV-d Droopi kvoodiga.
+Selles näites valib All Hands Sailing Club kolm komisjoni liiget kaheaastaseks ametiajaks. Vorm selgitab rolli, loetleb viis kandidaati ning kasutab Šoti STV-d Droopi kvoodiga.
 
-![](form.png)
+![STV-valimiste vorm, mis näitab kolme kohta, Šoti STV-d, Droopi kvooti ja viit kandidaati](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meeki STV arvutab kvoodi ümardamata kujul, Droopi puhul votes ÷ (seats + 1). S
 
 ## Kuidas hääletamine toimib
 
-Selles näites valib Oatmilk Cooperative kolm inimest korduskasutatava pakendi katseprojekti juhtima. Hääletajad lohistavad kandidaadid joone kohale ja järjestavad nad eelistusjärjekorras:
+Selles näites valib All Hands Sailing Club kolm liiget oma vabatahtlikku komisjoni. Hääletajad lohistavad kandidaadid joone kohale ja järjestavad nad eelistusjärjekorras:
 
-![](stv-vote-in-progress.png)
+![STV hääletussedel, kus kandidaadid on lohistatud joone kohale eelistusjärjekorras](stv-vote-in-progress.png)
 
 - **1. koht** = enim eelistatud kandidaat
 - **2. koht** = teine valik
@@ -148,9 +148,9 @@ Kui kahel või enamal kandidaadil on võrdselt kõige vähem hääli, langeb vä
 
 ## Tulemuste mõistmine
 
-Pärast hääletuse sulgemist kuvatakse tulemused mitmes jaotises. Selles valimises täidavad kolm komisjoni kohta Samira Patel, Alex Morgan ja Morgan Price:
+Pärast hääletuse sulgemist kuvatakse tulemused mitmes jaotises. Selles valimises täidavad kolm komisjoni kohta Mei-Ling Zhou, Priya Nair ja Mateo Silva:
 
-![](stv-results-summary.png)
+![STV tulemuste kokkuvõte, mis näitab Šoti STV-d, Droopi kvooti ja kolme valitud kandidaati](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Mõnikord ei suuda varasemad voorud viiki lahendada. Kui viik ei muuda seda, kes
 
 Laienda jaotis **Voorude üksikasjad**, et näha häälte ülekandmisi ja väljalangemisi. Iga rida on kandidaat ja iga veerg on lugemisvoor. Iga number näitab kandidaadi käes olnud hääli selle vooru alguses:
 
-![](stv-results.png)
+![Laiendatud STV voorude üksikasjade tabel, mis näitab ülejäägi ülekandmisi ja väljalangemisvoore](stv-results.png)
 
 Roheline esiletõst näitab, millal kandidaat valiti, punane näitab, millal ta välja langes, ja oranž näitab viiki.
 
@@ -189,8 +189,6 @@ Roheline esiletõst näitab, millal kandidaat valiti, punane näitab, millal ta 
 ## Jaga järeldust
 
 Kui valimised sulguvad, jaga järeldust. Nimeta valitud inimesed ja ütle, millal nende roll algab. Vaata jaotisest [Jaga järeldust](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), kuidas järeldused toimivad.
-
-![Järeldus, milles on nimetatud valitud komisjoni liikmed](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

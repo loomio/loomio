@@ -1,20 +1,20 @@
 ---
 title: Exigences de répartition des votes
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: bfd41aedbc995866
-  eligible-voters-and-votes-cast: f9e4187fafece45a
+  introduction: f75abda6751b0803
+  eligible-voters-and-votes-cast: 9c23fd9c16cef200
   different-vote-share-requirements: 05d0070011ca778f
-  detailed-example: dc9c34c7ef7ab485
+  detailed-example: 1b3c5e704bf7e5d9
 title_source: a654891ca817844e
 title_generated: '4123971380273484'
 ---
@@ -29,15 +29,11 @@ Vous pouvez combiner les exigences de répartition des votes avec un [quorum](/e
 
 Dans le formulaire de proposition, cliquez sur l’icône de modification à côté d’une option.
 
-![L’icône de modification à côté de l’option Accord](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Électeurs éligibles et votes exprimés
 
 Le pourcentage peut être calculé à partir des **Votes exprimés** ou des **Électeurs éligibles**.
-
-![Choix entre les votes exprimés et les électeurs éligibles comme base de calcul d’une exigence de répartition des votes](./eligible-vs-cast.png)
 
 **Électeurs éligibles** désigne toutes les personnes qui peuvent voter sur la proposition. **Votes exprimés** désigne uniquement les votes qui ont été soumis.
 
@@ -67,16 +63,16 @@ Vous pouvez également ajouter des exigences à un [modèle de sondage](/en/user
 
 ## Exemple détaillé
 
-La coopérative Oatmilk doit décider si elle souhaite mener un essai de bouteilles consignées pendant six semaines. Cinq personnes sont éligibles au vote.
+All Hands Sailing Club vote sur une motion statutaire visant à fixer la cotisation annuelle 2026–27 à 165 $ au tarif standard et à 75 $ au tarif étudiant et solidaire. Cinq membres du comité sont éligibles au vote.
 
-Le processus de la coopérative exige qu’au moins 75 pour cent des électeurs éligibles expriment leur accord. Jamie modifie l’option **D’accord** de la proposition, active son exigence de répartition des votes et la définit sur **Au moins 75 % des Électeurs éligibles**.
+Les statuts du club exigent qu’au moins 75 pour cent des électeurs éligibles expriment leur accord. Ryan modifie l’option **D’accord** de la proposition, active son exigence de répartition des votes et la définit sur **Au moins 75 % des Électeurs éligibles**.
 
-![L’option Accord exigeant l’accord d’au moins 75 pour cent des électeurs éligibles](./agree-vote-option.png)
+![L’option Accord exigeant l’accord d’au moins 75 pour cent des électeurs éligibles, montrant le sélecteur Électeurs éligibles et Votes exprimés](./agree-vote-option.png)
 
-Jamie définit également un quorum de 60 pour cent. Jamie et Samira votent Accord. Tous les votes soumis soutiennent la proposition, mais ils ne représentent que 40 pour cent des électeurs éligibles. Aucune des deux exigences n’est donc satisfaite.
+Ryan définit également un quorum de 60 pour cent. Ryan et Jo votent Accord. Tous les votes soumis soutiennent la proposition, mais ils ne représentent que 40 pour cent des électeurs éligibles. Aucune des deux exigences n’est donc satisfaite.
 
 ![Deux personnes sur cinq ont voté Accord et aucune des deux exigences n’est satisfaite](./first-vote-breakdown.png)
 
-Alex et Morgan votent ensuite Accord, tandis que Taylor vote Désaccord. Les cinq personnes ont voté, ce qui permet d’atteindre le quorum, et quatre électeurs éligibles sur cinq ont exprimé leur accord. Le taux d’accord de 80 pour cent dépasse l’exigence de répartition des votes de 75 pour cent. Les deux exigences affichent donc des coches vertes.
+Hannah et Tessa votent ensuite Accord, tandis que Liam vote Désaccord. Les cinq personnes ont voté, ce qui permet d’atteindre le quorum, et quatre électeurs éligibles sur cinq ont exprimé leur accord. Le taux d’accord de 80 pour cent dépasse l’exigence de répartition des votes de 75 pour cent. Les deux exigences affichent donc des coches vertes.
 
 ![Les cinq personnes ont voté et les deux exigences sont satisfaites](./final-vote-breakdown.png)

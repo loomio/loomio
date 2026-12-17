@@ -1,34 +1,34 @@
 ---
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
   time-zone: 688f390d3d9e7504
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 6ae6860ce8021dda
-  edit-profile: 1a32e8c01bd83004
-  update-your-personal-info: 242882bb733139dd
-  uploading-a-profile-photo: 1c45550b0d4e630a
+  edit-profile: 632c2caabfe41d83
+  update-your-personal-info: e15ecdd0046b1809
+  uploading-a-profile-photo: 0f8bc71061ed9cb2
   language-settings: 4cf85bf16714553b
   time-zone: e6b4d61447afb9ba
-  resetting-your-password: ce1dec8901eb51c1
+  resetting-your-password: a035f7b3a91b1166
   merge-accounts: a6f4847771092abd
   deleting-your-account: c57396bbceaac7f5
   passkeys: 9eb83b8aa2c5a08b
 title: 프로필
 title_source: 528d89ad72cba22e
 title_generated: 4a7849864c3b8d40
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,8 +43,6 @@ translated:
 
 사이드바에서 이름을 선택해 **사용자 설정**을 연 다음 **프로필 수정**을 선택하세요. 사이드바가 닫혀 있으면 메뉴 버튼(**☰**)으로 여세요.
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## 개인 정보 수정
@@ -57,15 +55,13 @@ translated:
 - **소개** — 그룹의 다른 멤버에게 자신을 소개하는 짧은 글입니다.
 - **지역** — 여러 지역에 흩어져 있거나 원격으로 활동하는 그룹에서 서로 어느 지역에 있는지 파악하는 데 도움이 됩니다.
 
-![](user_profile.png)
+![이름, 이메일 주소, 사용자 이름, 소개, 지역, 언어, 시간대 설정이 표시된 프로필 수정 양식](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## 프로필 사진 업로드
 
 Loomio 계정을 만들면 이름의 이니셜이 기본 프로필 사진으로 표시됩니다. 사진을 업로드하려면 프로필 페이지에서 프로필 사진을 선택하세요.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -84,8 +80,6 @@ Loomio는 기본적으로 브라우저의 언어를 감지합니다. 프로필 �
 ## 비밀번호 재설정
 
 비밀번호를 변경하려면 사이드바에서 이름을 선택해 **사용자 설정**을 연 다음 **비밀번호 재설정**을 선택하세요.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

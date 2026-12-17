@@ -1,10 +1,10 @@
 ---
 title: Шаблоны апытанняў
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: 417ddc60ac9340cb
   who-can-manage-templates: e746b5b423b059d3
@@ -26,13 +26,13 @@ generated:
   template-title-subtitle-and-help: 44a54c628b05e79e
   voting-method: bea03c95e6f2f0fa
   example-title-details-and-tags: 8ddae6e7092f9aa2
-  response-options: c92365926a4db3c4
+  response-options: 18891acedc4d638a
   duration-and-settings: 2ee5116a4d9dd4cc
-  manage-the-template-list: b5e8065ff0879e7d
-  save-a-poll-as-a-template: 29983c3ee32d08e3
-  start-a-new-template: 9b17dc06fffcff91
-  configure-the-template: 5aad6158d0e4345f
-  edit-a-default-template: 7b2ee8a97d3a678a
+  manage-the-template-list: 6ca46485b7a32fdf
+  save-a-poll-as-a-template: 699c610f2311edb7
+  start-a-new-template: eb9b791465c1023e
+  configure-the-template: 5ab150ae20abcd61
+  edit-a-default-template: 1e3d24a2d944ecda
 title_source: 114cca246e357304
 title_generated: 819e1c4bcf2cf380
 ---
@@ -59,8 +59,6 @@ title_generated: 819e1c4bcf2cf380
 
 Каб паўторна выкарыстаць існуючую прапанову або апытанне, адкрыйце меню дзеянняў і выберыце **Захаваць як шаблон**.
 
-![Прапанова з адкрытым меню дзеянняў і вылучаным пунктам «Захаваць як шаблон»](save_as_template.png)
-
 Даты галасавання, выбаршчыкі, галасы, вынікі і выснова апытання не захоўваюцца ў шаблоне.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ title_generated: 819e1c4bcf2cf380
 
 Адкрыйце спіс шаблонаў і націсніце **Новы шаблон**. Пачніце з прыкладу або пустога шаблону, затым выберыце групу, якая будзе яго выкарыстоўваць.
 
-![](proposal_template_setting.png)
+![Спіс шаблонаў апытанняў з вылучанай кнопкай «Новы шаблон»](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ title_generated: 819e1c4bcf2cf380
 
 Каб адаптаваць стандартны шаблон, напрыклад **Згода**, адкрыйце яго меню дзеянняў і выберыце **Рэдагаваць шаблон**. Гэта дзеянне даступнае адміністратарам групы. Пры захаванні ствараецца ўласны шаблон для вашай групы, а стандартная версія хаваецца са спіса яе шаблонаў.
 
-![Стандартны шаблон «Згода» з бачным дзеяннем «Рэдагаваць шаблон»](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Налады шаблону
 
 Задайце шаблону назву і падзагаловак, якія тлумачаць, калі яго выкарыстоўваць. Змяніце іншыя палі, каб шаблон быў гатовы да паўторнага выкарыстання, затым выберыце **Захаваць шаблон**. Пасля гэтага шаблон будзе паказвацца пры стварэнні новай прапановы або апытання.
 
-[![Поўная форма шаблону працэсу згоды на змену палітыкі](poll_template_new.png)](poll_template_new.png)
+![Форма шаблону апытання «Прапанова па фінансаванні рэгаты» з назвай, падзагалоўкам, даведачным тэкстам і спосабам галасавання](poll_template_new.png)
 
 Для асобных апытанняў налада **Толькі адміністратары могуць дадаваць укладанні** дазваляе дадаваць новыя файлы і выявы ў тэксце (у тым ліку ў адказах на апытанне і адказах на каментарыі) толькі адміністратарам тэмы і адміністратарам групы. Апытанні ў існуючай тэме выкарыстоўваюць наладу ўкладанняў гэтай тэмы. Змена шаблону ўплывае толькі на будучыя апытанні.
 
@@ -128,8 +124,6 @@ title_generated: 819e1c4bcf2cf380
 - **Значэнне**: што азначае выбар гэтага варыянта; і
 - **Запыт на прычыну**: пытанне, якое паказваецца, калі ўдзельнікі тлумачаць свой голас.
 
-![](poll_type_edit_option.png)
-
 Вызначце варыянты так, каб удзельнікі разумелі розніцу паміж імі без здагадак. Значэнні павінны адпавядаць правілам прыняцця рашэнняў, якімі ваша група сапраўды карыстаецца.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ title_generated: 819e1c4bcf2cf380
 - **Схаваць** яго ад людзей, якія пачынаюць галасаванне; або
 - **Выдаліць** уласны шаблон, які больш не патрэбны.
 
-![Спіс шаблонаў групы з адкрытым меню дзеянняў шаблону працэсу згоды на змену палітыкі](template_manage.png)
+![Спіс шаблонаў групы з адкрытым меню дзеянняў шаблону «Прапанова па фінансаванні рэгаты»](template_manage.png)
 
 Выберыце **Паказаць схаваныя шаблоны**, каб перагледзець або аднавіць схаваныя шаблоны. Вы можаце схаваць або прыстасаваць стандартныя шаблоны для вашай групы, але не можаце іх выдаліць.
 

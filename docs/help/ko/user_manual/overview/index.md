@@ -2,27 +2,27 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: aa636334b9322d42
   how-loomio-works: 9c2ce20cba63ddf5
-  groups: '085919e406667d39'
-  discussions: 71554189a62321ed
-  polls-and-proposals: 60df66c685b277c3
+  groups: f5bb6c0918e3c32a
+  discussions: 5d972e24e872d455
+  polls-and-proposals: a7fbd4cfca11d66c
   try-it-out: 57930d033a054983
   how-people-use-loomio: ab8141ff3880c654
 title: 시작하기
 title_source: 831d0f72d242b7d1
 title_generated: 8779a905898386e4
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Loomio는 그룹, 토론, 투표라는 세 가지 주요 요소로 구성됩니�
 
 그룹은 조직, 팀 또는 공동체가 함께 활동하는 공간입니다. 그룹 홈페이지에서는 그룹의 목적을 설명하고 스레드, 투표, 멤버, 파일, 할 일, 북마크, 설정으로 연결되는 링크를 제공합니다.
 
-![](orientation_group.png)
+![All Hands Sailing Club 그룹 헤더, 설명 및 탐색 카드](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Loomio는 그룹, 토론, 투표라는 세 가지 주요 요소로 구성됩니�
 
 토론은 한 주제에 관한 정보와 대화를 한곳에 모아 둡니다. 참여자는 배경을 공유하고, 댓글과 답글을 작성하고, 반응을 남기며, 투표를 통해 토론이 결론에 이르도록 할 수 있습니다.
 
-![](orientation_discussion.png)
+![배경과 댓글이 포함된 Winter Twilight Racing and On-Water Safety Protocol 토론](orientation_discussion.png)
 
 시간이 지나면서 토론은 그룹이 검토한 정보와 내린 결정을 검색할 수 있는 기록으로 쌓입니다.
 
@@ -67,7 +67,7 @@ Loomio는 그룹, 토론, 투표라는 세 가지 주요 요소로 구성됩니�
 
 투표는 그룹이 선호를 파악하고, 조언을 모으며, 결정을 내리는 데 도움이 됩니다. 다양한 투표 템플릿은 서로 다른 의사결정 절차를 지원합니다. 제안은 제시된 행동 방안에 대해 참여자가 의견을 표시하고 그 이유를 설명하도록 합니다.
 
-![](orientation_proposal.png)
+![세부 정보와 동의, 기권, 반대 투표 선택지가 표시된 Regatta funding 제안](orientation_proposal.png)
 
 투표는 토론의 일부로 진행하거나 그룹 페이지의 **투표**에서 독립적으로 진행할 수 있습니다.
 

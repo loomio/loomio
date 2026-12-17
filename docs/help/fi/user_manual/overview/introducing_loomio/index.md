@@ -1,34 +1,34 @@
 ---
 title: Loomion käyttöönotto ryhmässäsi
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 53346829ceb98e29
   choose-one-useful-starting-point: 78362575e115f189
-  prepare-the-group-before-inviting-people: 60e05a313f25d85a
+  prepare-the-group-before-inviting-people: 8dd9ae06f7d6e906
   decide-where-work-belongs: ca27dab34cac7c0b
   decide-how-your-group-decides: da895018c2cb624c
   if-your-process-is-already-established: da2f442b5fdd8188
   if-your-group-is-still-deciding: ae9747cb66603e1d
-  invite-people: 6541885f0999eea7
-  help-everyone-participate-once: d7c27b2685ae03a7
-  use-notifications-deliberately: a621866d64cb1994
-  complete-the-first-process: 98efd9549dd07abd
+  invite-people: e01b267865b01e9d
+  help-everyone-participate-once: cafe21e79216f82d
+  use-notifications-deliberately: 63bdf903b3e9b81e
+  complete-the-first-process: dcd042e22b54b0f3
 title_source: 4f1540fbaadc657b
 title_generated: 4848a10c5af41e7a
 ---
@@ -68,6 +68,8 @@ Tee ryhmästä hyödyllinen ja tunnistettava paikka, johon ihmiset voivat saapua
 - luo harjoituskeskustelu, jos jäsenet hyötyisivät kommenttien, reaktioiden ja äänestämisen kokeilemisesta ilman seurauksia.
 
 Käytä profiilissasi omaa kuvaasi ja ryhmän kuvana organisaation logoa. Näin ihmiset tunnistavat, kuka kutsui heidät ja mitä organisaatiota sähköposti koskee.
+
+![Valmisteltu ryhmäsivu, jossa on kansikuva, kuvaus, luokittelutunnisteet ja kiinnitetty tervetuloketju](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -129,7 +131,7 @@ Jos ryhmä ei ole valmis sopimaan kaikista säännöistä, sovi väliaikaisesta 
 
 ## Kutsu ihmisiä
 
-[Kutsu ihmisiä](/en/user_manual/groups/inviting_people) lyhyellä henkilökohtaisella viestillä, jossa kerrot:
+[Kutsu ihmisiä](/en/user_manual/groups/member_management#send-invitations-via-email) lyhyellä henkilökohtaisella viestillä, jossa kerrot:
 
 - miksi ryhmä käyttää Loomiota;
 - mitä pyydät heitä tekemään ensin;
@@ -137,6 +139,8 @@ Jos ryhmä ei ole valmis sopimaan kaikista säännöistä, sovi väliaikaisesta 
 - mistä he saavat apua.
 
 Voit aloittaa pienellä joukolla ihmisiä, jotka kokeilevat prosessia aktiivisesti, tai kutsua koko ryhmän, jos kaikkien pitää osallistua alusta lähtien. Valmistele kummassakin tapauksessa keskustelu heitä varten ennen kutsumista, jotta he eivät saavu tyhjään ryhmään.
+
+![Ihmisten kutsuminen ryhmään lyhyellä henkilökohtaisella tervetuloviestillä](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -153,6 +157,8 @@ Pyydä ihmisiä:
 
 Jäsenten ei tarvitse luoda salasanaa. He voivat [kirjautua sisään sähköpostitse](/en/user_manual/users/signing_in) ja vastata vastaamista tukeviin keskustelusähköposteihin palaamatta ensin ketjuun.
 
+![Äänestäminen ehdotuksesta ja lyhyen perustelun lisääminen](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Käytä ilmoituksia harkiten
@@ -164,6 +170,8 @@ Kun aloitat keskustelun, ilmoita siitä ihmisille, joiden osallistumista tarvita
 Jos luot keskustelun ja kyselyn yhdessä vain äänten keräämistä varten, vältä keskustelukutsun ja kyselykutsun lähettämistä heti peräkkäin. Aloita joko keskustelu ilmoittamatta siitä ihmisille ja kutsu heidät kyselyn kautta tai järjestä [erillinen kysely](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 Näytä jäsenille [ajan tasalla pysymisen ja ilmoitusten asetukset](/en/user_manual/users/email_settings), etenkin jos he eivät aio käydä Loomiossa päivittäin.
+
+![Ryhmän ilmoitusasetukset, joissa näkyvät vaihtoehdot Vain koosteet, Kun ilmoitetaan ja Kaikki toiminta](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -178,5 +186,7 @@ Ensimmäisen prosessin pitäisi näyttää koko toimintatapa:
 5. Julkaise [johtopäätös](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), jossa kerrot, mitä päätettiin ja mitä tapahtuu seuraavaksi.
 
 Johtopäätös vie prosessin loppuun ja luo kirjauksen, johon jäsenet voivat palata myöhemmin. Kysy sen jälkeen, mikä toimi, muokkaa prosessia ja valitse seuraava toistuva tehtävä toteutettavaksi Loomiossa.
+
+![Julkaistu johtopäätös, joka vie ehdotuksen prosessin loppuun ja sisältää tarkistuspäivän](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 Katso ohjatusti keskustelusta päätökseen etenevä prosessi oppaasta [Päätösten tekeminen](/guides/making-decisions/). Kokousten ja muodollisten äänestysten työnkulkuja käsitellään oppaissa [Paremmat kokoukset](/guides/better-meetings/) ja [Vuosikokoukset ja muodolliset päätökset](/guides/agms-and-resolutions/).

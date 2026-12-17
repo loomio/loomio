@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: adb6e1ee6b7eba00
-  choose-a-proposal-template: 32dd713a78e633f9
+  choose-a-proposal-template: c79311184b1d917f
   other-proposal-templates: 115333e4515070e9
   proposal-records: d6359e8901817689
 title: Návrhy
 title_source: 834cfc1ee23734e1
 title_generated: 251ba612bf52a94d
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,7 +38,7 @@ Tato část ti pomůže vybrat a používat výchozí šablony návrhů v Loomiu
 | [Souhlas](consent/) | Je bezpečné to vyzkoušet, nebo existuje opodstatněná námitka? | Skupina se rozhoduje na základě souhlasu |
 | [Konsenzus](consensus/) | Jaký je tvůj postoj k tomuto návrhu? | Skupina hledá společnou shodu |
 
-![](proposal_templates_list.png)
+![Výběr šablon návrhů zobrazující Průzkum postojů, Rada, Souhlas a Konsenzus](proposal_templates_list.png)
 
 Vyber šablonu, jejíž možnosti odpovědí odpovídají otázce, na kterou potřebuješ odpověď. Stránka každé šablony vysvětluje, kdy ji použít, jak ji nastavit, jak vypadá hlasovací formulář a jak se zobrazují výsledky.
 

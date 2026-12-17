@@ -1,26 +1,26 @@
 ---
 title: Gruppendatenschutz
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
   visible-to-parent-group: 96b8595d3bc6ce4b
 generated:
-  introduction: d3c715a8e25d2405
+  introduction: 37403d21ef7b5922
   open: 774c43760c9ea71d
   follow-an-open-group: ca2c159faeefface
   closed: 476dba05a5a4baa5
   secret: 25d0a4cd4354a884
-  how-people-join: 53d05ef99b1f21e9
+  how-people-join: 828f55bb7f7ca599
   group-directory: a2a04a18ff62ac2e
   visible-to-parent-group: faccdafacf3ca7b2
 title_source: 8b4497d54a7fcd97
@@ -31,7 +31,7 @@ title_generated: 49b1830c54665e12
 
 # Datenschutz der Gruppe
 
-Die Datenschutzeinstellungen bestimmen, wer eine Gruppe finden und ihre Inhalte lesen kann. Öffne auf der Gruppenseite **Einstellungen**, wähle **Gruppeneinstellungen bearbeiten** und dann **Datenschutz**.
+Die Datenschutzeinstellungen bestimmen, wer eine Gruppe finden und ihre Inhalte lesen kann. Öffne auf der Gruppenseite **Einstellungen** und wähle **Datenschutz**.
 
 ![Datenschutzeinstellungen der Gruppe](group_privacy_settings.png#width-90)
 
@@ -83,7 +83,7 @@ Wähle unter **Wie kann man teilnehmen?** eine der folgenden Optionen:
 | **Beitritt anfragen** | Personen stellen eine Beitrittsanfrage und warten auf die Genehmigung |
 | **Nur auf Einladung** | Personen benötigen eine Einladung, um beizutreten |
 
-Wenn eine Genehmigung erforderlich ist, wählen Personen **Der Gruppe beitreten**, beantworten die Beitrittsfrage und senden eine Beitrittsanfrage. Unter [Personen einladen](/en/user_manual/groups/inviting_people#request-to-join-group) findest du Anleitungen zum Anpassen der Frage, zum Prüfen von Anfragen und zum direkten Einladen von Personen.
+Wenn eine Genehmigung erforderlich ist, wählen Personen **Der Gruppe beitreten**, beantworten die Beitrittsfrage und senden eine Beitrittsanfrage. Unter [Mitglieder](/en/user_manual/groups/member_management#request-to-join-group) findest du Anleitungen zum Anpassen der Frage, zum Prüfen von Anfragen und zum direkten Einladen von Personen.
 
 <!-- translation-section: group-directory -->
 

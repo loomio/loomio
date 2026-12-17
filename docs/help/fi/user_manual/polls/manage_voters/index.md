@@ -1,37 +1,37 @@
 ---
 title: Hallitse äänestäjiä
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: 71dcb23e826f8935
-  invite-people-to-vote-in-a-poll: c0e55aa6074dfebf
+  invite-people-to-vote-in-a-poll: 2ba8c87fd42c0e71
   invite-guests-or-experts: aba122e2bbf9dc40
   engage-people-while-a-poll-is-running: 2ff05dc4463cf45e
   add-voters-to-the-poll: adb76228f3a54557
   remove-people-from-the-poll: '09aaf630adf706bf'
   remind-people-to-vote: ec61f64a9e1db38c
-  view-notification-history: ca00356e3132ec0b
+  view-notification-history: c52869bf664ac52a
   close-early: 9b093d1c42825567
   reopen: 3a3a0def40521d37
-  choose-an-audience: e0e393649a8ee8c5
-  check-your-recipients: '0866cf4e40e9b7dd'
+  choose-an-audience: d8e199bdfc4e03a5
+  check-your-recipients: d3722479bd0244ea
   send-the-invitations: 1844bdaf3ad52cea
 title_source: 10858faa0464257e
 title_generated: 731ba3b8553d08e4
@@ -52,8 +52,6 @@ Anna henkilöille oikeus äänestää ja kutsu heidät osallistumaan ehdotukseen
 
 Kun aloitat kyselyn asetuksella **Vain valitut henkilöt**, **Hallitse äänestäjiä** -ikkuna avautuu automaattisesti. Voit avata sen myös valitsemalla kyselystä **Hallitse äänestäjiä**.
 
-![Hallitse äänestäjiä -painike kyselyn alaosassa](proposal_after_start.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ### Valitse vastaanottajat
@@ -72,15 +70,13 @@ Valitse tyhjä **Etsi tai kutsu äänestäjiä** -kenttä nähdäksesi ehdotukse
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Valitse vastaanottajajoukko kutsuaksesi sen henkilöt kerralla. Esimerkiksi valitsemalla **Oatmilk Cooperative** sisällytät kutsuun kaikki kyseisen ryhmän henkilöt. Voit myös valita yhdistetyn keskustelukanavan julkaistaksesi kutsun siellä — kutsun julkaiseminen keskustelukanavalla ei lisää sen jäseniä äänestäjiksi.
+Valitse vastaanottajajoukko kutsuaksesi sen henkilöt kerralla. Esimerkiksi valitsemalla **All Hands Sailing Club** sisällytät kutsuun kaikki kyseisen ryhmän henkilöt. Voit myös valita yhdistetyn keskustelukanavan julkaistaksesi kutsun siellä — kutsun julkaiseminen keskustelukanavalla ei lisää sen jäseniä äänestäjiksi.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Tarkista, ketkä ovat mukana
 
 Kun valitset vastaanottajajoukon, kentässä näkyvät sen nimi ja mukana olevien henkilöiden määrä. Tarkista määrä ennen kutsun lähettämistä.
-
-![Oatmilk Cooperative valittuna ja vastaanottajien määrä kentän alla](proposal_invite_members.png)
 
 Valitse vastaanottajajoukon nimi nähdäksesi yksittäiset henkilöt. Voit sitten jättää henkilön pois tästä kutsusta valitsemalla hänen nimensä vierestä **×**. Tämä ei poista häntä ryhmästä.
 
@@ -142,7 +138,7 @@ Valitse kyselystä **Muistuttaa**, valitse vastaanottajat (esimerkiksi **Äänes
 
 Avaa kyselyn kolmen pisteen valikko (**⋯**) ja valitse **Ilmoitushistoria**. Näet, ketkä kutsuttiin, milloin kukin kutsu lähetettiin ja onko se luettu, jos tämä tieto on saatavilla.
 
-![Ilmoitushistoriassa näkyvät kyselykutsun vastaanottajat](../../discussions/notifying_people/poll_notification_example.png)
+![Ilmoitushistoriassa näkyvät kyselykutsun vastaanottajat](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

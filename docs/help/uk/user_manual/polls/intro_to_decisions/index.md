@@ -1,10 +1,10 @@
 ---
 title: Пропозиції та опитування
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: e7c11a62ea4bf46f
   find-the-right-help: dceb1d170938b56b
@@ -27,14 +27,14 @@ generated:
   polls: 6365d39a6748e840
   start-a-proposal-or-poll: 5c453319416b5ddd
   choose-whether-to-use-a-discussion: 0a139d5afe9f78bd
-  in-a-discussion: adb529a3386cee32
-  without-a-discussion: a80d7a0c6dd96a51
+  in-a-discussion: 675c581bb183766c
+  without-a-discussion: 00117e82a86fa95d
   what-happens-next: 821684e39d784947
   1-create-it: 9b3378f1c37cac93
   2-voting-opens: 6400fed142d3018a
   3-people-vote: 63141cd3b3a51019
   4-it-closes: 23198cc971a7352a
-  5-share-an-outcome: e0559b71fc9b8cd6
+  5-share-an-outcome: afde75237b28de86
 title_source: d45b4ba3cb7a27cb
 title_generated: 8ea097b7cb3d6a03
 ---
@@ -106,7 +106,7 @@ title_generated: 8ea097b7cb3d6a03
 
 Відкрийте обговорення, прокрутіть до області відповідей, натисніть **Розпочати голосування** й оберіть шаблон.
 
-![](process_run.png)
+![Панель «Розпочати голосування» в обговоренні з шаблонами пропозицій та опитувань](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ title_generated: 8ea097b7cb3d6a03
 
 Відкрийте вкладку **Опитування** на сторінці групи, виберіть **Нове опитування** й виберіть шаблон.
 
-![](standalone_poll.png)
+![Вкладка «Опитування» групи All Hands Sailing Club із виділеною кнопкою «Нове опитування»](standalone_poll.png)
 
 Якщо ви одночасно створюєте обговорення та опитування лише для проведення голосування, уникайте подвійного сповіщення людей. Розпочніть обговорення без сповіщень і скористайтеся запрошенням до опитування або проведіть опитування без обговорення.
 
@@ -156,12 +156,8 @@ title_generated: 8ea097b7cb3d6a03
 
 ### 5. Поділіться висновком
 
-Коли опитування закривається, Loomio просить адміністраторів теми поділитися висновком.
-
-![Запит на введення висновку після закриття пропозиції](outcome_prompt.png)
-
-Висновок пояснює, що було вирішено і що відбудеться далі. Він відображається над результатами, тому люди читають його першим. Коли ви публікуєте висновок, ви можете сповістити людей. Вони отримають електронний лист із результатами та висновком.
+Коли опитування закривається, Loomio просить адміністраторів теми поділитися висновком. Висновок пояснює, що було вирішено і що відбудеться далі. Він відображається над результатами, тому люди читають його першим. Коли ви публікуєте висновок, ви можете сповістити людей. Вони отримають електронний лист із результатами та висновком.
 
 Також ви можете вказати дату в полі **Дата перегляду**. Цього дня Loomio нагадає вам переглянути рішення.
 
-![Опублікований висновок із датою перегляду](outcome_published.png)
+![Опублікований висновок щодо Winter Safety and Racing Protocol із датою перегляду](outcome_published.png)

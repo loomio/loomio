@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: ce8f1287fded8b7a
+  introduction: a42260e590810891
   group-data-is-permanently-deleted-after-90-days: 261df1c032369bf3
 title: Ta bort din grupp
 title_source: 9a0868f49f1262ea
 title_generated: 9ccf092f9f982e1a
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,11 +25,9 @@ Innan du tar bort en grupp, [exportera gruppens data](/en/user_manual/groups/dat
 
 För att ta bort en grupp, öppna **Inställningar** på gruppsidan och välj **Ta bort grupp**.
 
-![Åtgärden Ta bort grupp på inställningssidan för Oatmilk Cooperative](group_delete_group.png)
-
 Ange gruppens identifierare för att bekräfta borttagningen.
 
-![Bekräftelseformulär som kräver identifieraren för Oatmilk Cooperative](group_delete_group_confirm.png)
+![Bekräftelseformulär som kräver identifieraren för All Hands Sailing Club](group_delete_group_confirm.png)
 
 När du bekräftar borttagningen:
 

@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
   template-tags: 3ddcc6c204aa843f
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 6e4e2e6b4758611a
-  apply-tags: 9348b7cf9901cd51
-  create-tags: d85369a627a9bc6c
+  introduction: 3c4c5d8d87482642
+  apply-tags: b9668d3f4381d1a0
+  create-tags: 3bc5ad5d0698007c
   template-tags: adcebddeff924353
-  edit-tags: ada501b81b4fe566
-  edit-tag-in-thread-or-poll: af12928105cac5c7
+  edit-tags: ec28dd6f72ea1efc
+  edit-tag-in-thread-or-poll: 42f328b946b07067
   tag-contributions: d6f5f130fa2535d4
   find-tagged-contributions: cf6e50d777844d75
   global-search: 597605116dd5f219
 title: Kategooriasildid
 title_source: c86f6830bf302394
 title_generated: a644bc8f9a21c472
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Sildid kuuluvad kogu organisatsioonile. Põhigrupis loodud silti jagatakse selle
 
 Lehel **Kõik grupid** või grupi lehel vali lõimede, hääletuste või ülesannete loendi kohal **Sildid** ja vali silt, et kuvada selle sildiga üksused. Pika loendi läbiotsimiseks kirjuta filtriväljale.
 
-![](tags_view.png)
+![Grupi siltide filtrimenüü, mis näitab All Hands Sailing Clubi silte ja valikut Muuda silte](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ Lehel **Kõik grupid** või grupi lehel vali lõimede, hääletuste või ülesan
 
 Saad sildistada oma arutelusid, hääletusi, järeldusi ja kommentaare. Grupi administraatorid, lõime administraatorid ja inimesed, kellel on õigus muuta arutelu konteksti, saavad sildistada iga üksuse lukustamata lõimes. Otselõimedes saavad kõik osalejad sildistada iga üksuse.
 
-Lõime või hääletuse alustamisel vali väli **Sildid** ja vali üks või mitu silti.
-
-![](tags_add_new.png)
-
-Loendi filtreerimiseks alusta kirjutamist. Sildi eemaldamiseks vali see uuesti või vali sildil **×**.
+Lõime või hääletuse alustamisel vali väli **Sildid** ja vali üks või mitu silti. Loendi filtreerimiseks alusta kirjutamist. Sildi eemaldamiseks vali see uuesti või vali sildil **×**.
 
 <!-- translation-section: create-tags -->
 
@@ -61,15 +57,13 @@ Kes saab silte luua, sõltub grupi rollidest ja õigustest:
 
 - **Põhigrupi administraatorid** saavad alati luua silte põhigrupi ja selle alamgruppide jaoks.
 - **Alamgrupi administraatorid** saavad luua silte oma alamgrupis sisu sildistamisel.
-- **Grupi liikmed**, kes saavad sisu sildistada, saavad samuti luua silte, kui säte **Liikmed saavad silte luua** on lubatud (vaikimisi sisse lülitatud). Kui grupi administraator selle keelab, saavad liikmed kasutada ainult olemasolevaid organisatsiooni silte ja selle grupi mallide vaikesilte.
+- **Grupi liikmed**, kes saavad sisu sildistada, saavad samuti luua silte, kui säte **Liikmed saavad luua silte** on lubatud (vaikimisi sisse lülitatud). Kui grupi administraator selle keelab, saavad liikmed kasutada ainult olemasolevaid organisatsiooni silte ja selle grupi mallide vaikesilte.
 
 Sildi loomiseks lõime või hääletuse alustamisel kirjuta selle nimi väljale **Sildid** ja vajuta Enter.
 
-![loo uus silt](tags_create_new.png)
+![Klubi sildi lisamine ja uue sildi Boatyard kirjutamine väljale Sildid](tags_create_new.png)
 
-![uus silt loodud](tags_created_new.png)
-
-Kasuta lühikesi, äratuntavaid nimesid, näiteks Rahandus, Juhtimine, Pakendamine või Kohvikupartnerlused.
+Kasuta lühikesi, äratuntavaid nimesid, näiteks Rahandus, Juhtimine, Regatid või Klubi laevastik.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Ainult põhigrupi administraatorid saavad silte ümber nimetada, nende värvi mu
 
 Grupi lehel ava **Sildid** ja vali **Muuda silte** või ava **Seaded** ja vali **Kategooriasildid**.
 
-![muuda kategooriasilte](tags_edit_new.png)
+Vali sildi kõrval olev pliiatsiikoon, et muuta selle nime või valida värv, seejärel vali **Salvesta**.
 
-Sildi muutmiseks vali selle kõrval olev pliiatsiikoon.
-
-![muuda kategooriasilte](tags_edit_new_pencil.png)
-
-Muuda sildi nime või vali värv, seejärel vali **Salvesta**.
-
-![muuda sildi värvi](tags_edit_name.png)
+![Kategooriasiltide haldamise aken, kus muudetakse sildi nime ja värvi](tags_edit_name.png)
 
 Sildi ühendamiseks teise sildiga vali selle kõrval olev ühendamise ikoon ja vali silt, mille soovid alles jätta. Kõik vana sildiga üksused liiguvad valitud sildi alla.
 
 Sildi kustutamiseks vali **Kustuta** (või prügikasti ikoon). See eemaldab sildi igalt arutelult, hääletuselt, järelduselt ja kommentaarilt kogu organisatsioonis.
-
-![kustuta silt](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Vali sildid nende lisamiseks või eemaldamiseks. Muudatused salvestatakse kohe.
 
 Valija loetleb praeguses grupis kasutatavad sildid, kasutamata organisatsiooni sildid ja üksuse valitud sildid. Mitme grupiga organisatsioonis vali **Kuva silte teistest gruppidest**, et lisada ainult teistes gruppides kasutatavad sildid, või **Kuva selles grupis kasutatavad sildid**, et loendit uuesti kitsendada.
 
-![muuda silte lõimes](tags_thread_edit.png)
+![Lõime päises avatud sildivalija](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

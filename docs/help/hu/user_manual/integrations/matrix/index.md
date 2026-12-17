@@ -1,14 +1,14 @@
 ---
 title: Matrix
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: d010ca8142aa958d
+  introduction: 850ceabeb235bc81
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
 ---
@@ -29,9 +29,7 @@ Ez az útmutató az Element klienst használja.
 
 2. A Loomio-csoportodban nyisd meg a **Beállítások** menüpontot, válaszd ki a **Csevegési integrációk** menüpontot, és adj hozzá egy **Mátrix** csevegőintegrációt.
 
-   ![A Loomio Matrix-bot menüje](loomio-add-matrix-bot.png)
-
-   ![A Loomio Matrix-bot űrlapja](loomio-matrix-bot-form.png)
+   ![A Matrix csevegőintegrációs űrlap, amelyen a név, a homeserver URL-je, a hozzáférési token és a szobaazonosító mezők láthatók](loomio-matrix-bot-form.png)
 
 3. Az Elementben nyisd meg a bot fiókjának menüjét, és válaszd ki az **Összes beállítás** menüpontot.
 

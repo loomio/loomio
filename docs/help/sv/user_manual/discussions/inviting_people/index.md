@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 6b2af4285082a4ac
-  open-invite-people: '099d1d634f2f2f61'
-  choose-an-audience: bc365be758d24b83
-  check-your-recipients: 8a2098022ca64ff0
+  open-invite-people: e8738271c18158d6
+  choose-an-audience: 55f41dc7fd7e839a
+  check-your-recipients: 0b32c533c3c5e4b1
   invite-by-name-or-email: e93c1eeed0a05ff7
   guest-access: f6b6b7a74337e01e
   send-invitations-and-notifications: e872e1f7336ccf55
@@ -20,11 +20,11 @@ generated:
 title: Bjud in deltagare
 title_source: b926eb8921d85971
 title_generated: 50c25b9d25a33d19
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,8 +38,6 @@ Bjud in personer för att uppmärksamma dem på en diskussion eller ge gäster t
 ## Öppna Bjud in deltagare
 
 Välj **Bjud in deltagare** i trådens högra sidofält för att öppna **Hantera trådmedlemmar**.
-
-![Bjud in deltagare i trådens sidofält](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Välj din grupps namn för att meddela medlemmarna om diskussionen. De har redan
 
 När du väljer en annan grupp bjuds dess medlemmar in till den här diskussionen. Personer som inte tillhör diskussionens egen grupp ansluter som gäster: de kan läsa och delta i den här tråden utan att gå med i gruppen eller se dess andra privata diskussioner.
 
-Till exempel kan undergruppen **Bottle Trial Board** bjuda in sin huvudgrupp, **Oatmilk Cooperative**, för att diskutera flasktestet. Medlemmar i kooperativet som inte ingår i styrelsen ansluter som gäster endast i den tråden.
+Till exempel kan undergruppen **Committee** bjuda in sin huvudgrupp, **All Hands Sailing Club**, för att granska vintersäkerhetsrutinerna. Klubbmedlemmar utanför kommittén ansluter som gäster endast i den tråden.
 
-![Huvudgruppen Oatmilk Cooperative vald för en inbjudan till en diskussion i Bottle Trial Board, med antalet mottagare och ett meddelande som ber alla att granska planen](thread_invite_parent_group.png)
+![Huvudgruppen All Hands Sailing Club vald för en inbjudan till en diskussion i Committee, med antalet mottagare och inbjudningsmeddelande](thread_invite_parent_group.png)
 
 ### Bjud in delegater
 
@@ -80,7 +78,7 @@ Välj ett anslutet chattrum för att skicka inbjudan via dess chattbot. Att skic
 
 När du har valt en grupp eller kanal, kontrollera antalet mottagare under fältet. Välj gruppnamnet för att visa de enskilda personerna och välj sedan **×** bredvid de personer du vill utesluta. Det tar inte bort dem från deras grupp eller tar ifrån dem tillgång som de redan har.
 
-![Huvudgruppens mottagarlista utökad så att Samira Patel och Alex Morgan visas, med en knapp för att ta bort varje person bredvid namnet](thread_invite_expand.png)
+![Huvudgruppens mottagarlista utökad till enskilda klubbmedlemmar, med en knapp för att ta bort bredvid varje namn](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

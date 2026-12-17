@@ -1,18 +1,18 @@
 ---
 title: Обсуждения
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 50e9fae175b35e38
+  introduction: e08e3d8abe640cea
   common-uses: dc9663c449bc3290
   boards-and-governance: 53b0bd25b393a246
   member-participation: 2eed79f1a1f62246
@@ -36,7 +36,7 @@ title_generated: d23e4a0352080936
 
 По мере того как люди оставляют комментарии и голосуют, в ветке формируется история ключевых этапов, к которым вы можете перейти в любое время. Для начала прочитайте разделы [Начните обсуждение](/en/user_manual/discussions/starting_a_discussion/) и [Использование веток](/en/user_manual/discussions/using_discussions/).
 
-![Обсуждение «Возвратные бутылки для посетителей кафе» с комментарием и предложением](discussion-example.png)
+![Обсуждение «Зимние вечерние гонки и протокол безопасности на воде» с комментарием и предложением](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

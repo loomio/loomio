@@ -1,25 +1,25 @@
 ---
 title: Tartalom keresése
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 61f73c522a97cf27
-  search: 97a20f1887fb9dc4
-  search-tips: e974b2d0dd8efc69
+  search: ea821c46af014f15
+  search-tips: 0ea268e421797c4a
   filter-discussions: ccc3671d4b2e44cf
-  category-tags: bb3d437b8c93a380
+  category-tags: f90add3216d508d0
   unread-discussions: e7b0d5ba64438c16
   polls-awaiting-your-vote: f15e64049994c4ee
   bookmarks: 0b74200f51acae1a
@@ -37,11 +37,9 @@ A Loomio többféle lehetőséget kínál arra, hogy megtaláld a csoportjaid be
 
 ## Keresés
 
-![](search_button.png)
+Válaszd ki a **Keresés** ikont az **Összes csoport** oldalon, bármely csoport oldalán vagy egy személy profiloldalán található szűrősávban, hogy az oldal elhagyása nélkül kereshess. Írj be egy szót vagy kifejezést — például **regatta** —, és a találatok közvetlenül a listában, kiemelve jelennek meg. Válaszd ki a **×** jelet (vagy nyomd meg az Escape billentyűt) a keresés bezárásához és a teljes listához való visszatéréshez.
 
-Válaszd ki a **Keresés** ikont az **Összes csoport** oldalon, bármely csoport oldalán vagy egy személy profiloldalán található szűrősávban, hogy az oldal elhagyása nélkül kereshess. Írj be egy szót vagy kifejezést — például **bottle** —, és a találatok közvetlenül a listában, kiemelve jelennek meg. Válaszd ki a **×** jelet (vagy nyomd meg az Escape billentyűt) a keresés bezárásához és a teljes listához való visszatéréshez.
-
-![](search_strategy.png)
+![Oldalon belüli keresési találatok, amelyek kiemelik a regatta szóra adott egyezéseket a csoport szálai között](search_strategy.png)
 
 A keresés az aktuális oldalhoz és a már kiválasztott szűrőkhöz igazodik:
 
@@ -56,7 +54,7 @@ A **Szálak** vagy a **Tevékenység** nézetben indított kereséssel megtalál
 ### Keresési tippek
 
 - Kezdj egy-két konkrét szóval a címből vagy a tartalomból.
-- A keresés a szavak elejét is felismeri, így például a **bott** szórészletre keresve a **bottle** szót is megtalálhatod.
+- A keresés a szavak elejét is felismeri, így például a **regat** szórészletre keresve a **regatta** szót is megtalálhatod.
 - Ha egy keresés kevés találatot ad, a keresés a kisebb elírásokat is kezeli.
 - Kombináld a keresést a szűrősávban már elérhető **Alcsoportok**, **Közvetlen** vagy **Címkék** szűrőkkel, vagy használd a keresés közben megjelenő tartalomtípus-menüt (**Minden tartalom**, **Szálak**, **Hozzászólások**, **Szavazások**, **Szavazatok**, **Következtetések**).
 - Alapértelmezés szerint a találatok a **Legújabb** szerinti sorrendben jelennek meg. A találatok alján található rendezési menüben válts a **Legjobb találat** vagy a **Legrégebbi** szerinti rendezésre.
@@ -73,7 +71,7 @@ Egy csoport **Szálak** oldalán zárolási állapot, olvasatlan tevékenység, 
 
 A címkék a csoportod által választott nevek alatt rendezik az összetartozó beszélgetéseket, szavazásokat, következtetéseket és hozzászólásokat, például projekt, csapat vagy munkaterület szerint.
 
-![](tags.png)
+![Kategóriacímkék szűrő legördülő menüje az All Hands Sailing Club címkéivel](tags.png)
 
 Válassz ki egy címkét a **Szálak**, **Szavazások** vagy **Feladatok** oldalon, hogy megjelenjenek az adott címkével ellátott elemek. Egy beszélgetésen belül válassz ki egy címkét az oldalsávban, hogy lásd a megfelelő hozzászólásokat, szavazásokat vagy következtetéseket azokkal az elemekkel együtt, amelyekre válaszolnak.
 

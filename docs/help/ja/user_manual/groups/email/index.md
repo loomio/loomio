@@ -1,15 +1,15 @@
 ---
 title: メールアドレス
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: a011826b12cd8d85
+  introduction: cc28d9fb01236269
   preventing-unauthorized-emails: c2bfda802efb2bd9
 title_source: f2488fd4ef4adbc6
 title_generated: dd4433300c45394f
@@ -17,7 +17,7 @@ title_generated: dd4433300c45394f
 
 <!-- translation-section: introduction -->
 
-# メールを送信してグループにスレッドを作成する
+# グループのメールアドレス
 
 Loomioの各グループには専用のメールアドレスがあります。このアドレスにメールを送信または転送すると、グループに新しいスレッドを作成できます。
 

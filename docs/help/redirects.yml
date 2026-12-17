@@ -20,8 +20,9 @@
 /user_manual/getting_started/decisions/index.html: /guides/making-decisions/
 /user_manual/polls/decisions/index.html: /guides/making-decisions/simple-decision-process/
 /user_manual/polls/starting_proposals/index.html: /en/user_manual/polls/settings
-/user_manual/groups/membership/index.html: /en/user_manual/groups/inviting_people/index.html
+/user_manual/groups/membership/index.html: /en/user_manual/groups/member_management/index.html
 /user_manual/groups/membership/management.html: /en/user_manual/groups/member_management/index.html
+/user_manual/groups/inviting_people/index.html: /en/user_manual/groups/member_management/index.html
 /user_manual/groups/membership/delegated_voters.html: /en/user_manual/groups/delegated_voters/index.html
 /user_manual/groups/thread_management/index.html: /en/user_manual/discussions/using_discussions/index.html
 /user_manual/discussions/discussion_management/index.html: /en/user_manual/discussions/using_discussions/index.html

@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 8b0f2989845abb6b
   set-members-vote-weights: 605c55bfa1ba9943
-  use-weighted-voting-in-a-poll: ca539385e6e243fa
-  results: 87a62d2818a5d84b
+  use-weighted-voting-in-a-poll: 740763bce7fa0a3c
+  results: 5d0b7d35a111dd87
 title: Vektet avstemning
 title_source: 0b971991dfcacbab
 title_generated: 9d39924dd4e7ea21
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,8 +55,6 @@ Du kan ikke bruke vektet avstemning og [anonym stemmegivning](/en/user_manual/po
 
 For å endre vekten til én velger, velg **Administrer velgere**, og velg deretter vekten ved siden av navnet. For å endre vekten til alle, velg **Angi alle stemmevekter**. Du kan kopiere hvert medlems vekt fra gruppen eller gi alle samme verdi. Velgere som ikke er gruppemedlemmer, får en vekt på `1`.
 
-![Knappen Administrer velgere i en avstemning](poll-manage-voters.png)
-
 ![Velgere i en avstemning med individuelle stemmevekter](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -74,7 +72,7 @@ For avstemninger av typen Forslag og Valg viser **Ikke stemt** antallet gjenvær
 
 Stemmevekter gjelder også for [kvorum](/en/user_manual/polls/quorum) og [krav til stemmeandel](/en/user_manual/polls/vote_share_requirements).
 
-I eksemplet nedenfor stemmer Jamie **Enig** med vekt `2`. Tre personer stemmer **Uenig**, med vektene `1`, `0` og `0`. To personer, med vektene `2` og `1`, har ikke stemt.
+I eksemplet nedenfor stemmer Mateo **Enig** med vekt `2`. Tre personer stemmer **Uenig**, med vektene `1`, `0` og `0`. To personer, med vektene `2` og `1`, har ikke stemt.
 
 Enig har én av de fire avgitte stemmene, men to tredjedeler av den avgitte stemmevekten. Halvparten av den stemmeberettigede stemmevekten har deltatt, så kvorumet på 60 prosent er ikke nådd.
 

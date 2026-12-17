@@ -1,26 +1,26 @@
 ---
 title: Ryhmän yksityisyys
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
   visible-to-parent-group: 96b8595d3bc6ce4b
 generated:
-  introduction: f6e00d81b33da3e1
+  introduction: fe180eea637ac556
   open: 696a16b990c59b09
   follow-an-open-group: a2f398bbfdf1b8a9
   closed: 975e75ed4f3d923a
   secret: 172398064e2defbb
-  how-people-join: 0bd671b32f65a376
+  how-people-join: f24c1d81159b9dd6
   group-directory: 6a1d0da49b42df77
   visible-to-parent-group: c3536b2f0d32a395
 title_source: 8b4497d54a7fcd97
@@ -31,7 +31,7 @@ title_generated: dacfe3f6616ad282
 
 # Ryhmän yksityisyys
 
-Yksityisyys määrittää, kuka voi löytää ryhmän ja lukea sen sisältöä. Avaa ryhmän sivulla **asetukset**, valitse **Muokkaa ryhmän asetuksia** ja valitse sitten **Yksityisyys**.
+Yksityisyys määrittää, kuka voi löytää ryhmän ja lukea sen sisältöä. Avaa ryhmän sivulla **asetukset** ja valitse **Yksityisyys**.
 
 ![Ryhmän yksityisyysasetukset](group_privacy_settings.png#width-90)
 
@@ -83,7 +83,7 @@ Valitse kohdassa **Miten ihmiset liittyvät?** jokin seuraavista vaihtoehdoista:
 | **Pyydä jäsenyyttä** | Ihmiset lähettävät liittymispyynnön ja odottavat hyväksyntää |
 | **Vain kutsulla** | Ihmiset tarvitsevat kutsun liittyäkseen |
 
-Kun liittyminen edellyttää hyväksyntää, valitse **Liittyä ryhmään**, vastaa ryhmän liittymiskysymykseen ja lähetä liittymispyyntö. Katso [Ihmisten kutsuminen](/en/user_manual/groups/inviting_people#request-to-join-group), jossa on ohjeet kysymyksen muokkaamiseen, pyyntöjen käsittelyyn ja ihmisten kutsumiseen suoraan.
+Kun liittyminen edellyttää hyväksyntää, valitse **Liittyä ryhmään**, vastaa ryhmän liittymiskysymykseen ja lähetä liittymispyyntö. Katso [Jäsenet](/en/user_manual/groups/member_management#request-to-join-group), jossa on ohjeet kysymyksen muokkaamiseen, pyyntöjen käsittelyyn ja ihmisten kutsumiseen suoraan.
 
 <!-- translation-section: group-directory -->
 

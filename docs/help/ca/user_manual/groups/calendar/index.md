@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: d9a67009bf19f01e
+  introduction: 16f1b029c34c2d76
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: 0b1ac033f0d7c94b
+  introduction: 3df41dfc18676a1f
   subscribe: 844739e8454051e8
   privacy-and-updates: 7a2bfd53d47420d2
   views: 86924d37db64bee8
@@ -16,11 +16,11 @@ generated:
 title: Calendari
 title_source: d5d0a30b517e3bea
 title_generated: c47191f0abc5791f
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ La pestanya **Calendari** reuneix els esdeveniments pròxims del teu grup, les d
 
 ![Calendari del grup en vista de mes](group_calendar.png)
 
-El Calendari està desactivat per defecte perquè els grups que no el necessiten mantinguin una interfície més senzilla. Els admins del grup el poden activar en qualsevol moment a **Configuració → Funcionalitats** (consulta [Funcionalitats del grup](/en/user_manual/groups#group-features)).
+El Calendari està desactivat per defecte perquè els grups que no el necessiten mantinguin una interfície més senzilla. Els admins del grup el poden activar en qualsevol moment a **Configuració → Funcionalitats**.
 
 <!-- translation-section: views -->
 

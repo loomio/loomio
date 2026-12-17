@@ -1,10 +1,10 @@
 ---
 title: Propostas e enquetes
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 0e19c4496e3b162d
   find-the-right-help: 7b9561a97afbe650
@@ -27,14 +27,14 @@ generated:
   polls: 532ae5aefbe19c11
   start-a-proposal-or-poll: 6249174107e14824
   choose-whether-to-use-a-discussion: 82b1898585e5d6ad
-  in-a-discussion: cdf8999aa5c57a20
-  without-a-discussion: 3dc21420635ceaf4
+  in-a-discussion: 6c71f1e7047c8d12
+  without-a-discussion: ac49e159e3e97c3a
   what-happens-next: 5d6dcfbe18796f63
   1-create-it: 02b90f37de129c8a
   2-voting-opens: 15b9e03d148b40ea
   3-people-vote: 9d490cad3173178d
   4-it-closes: 8f1fce022831db6e
-  5-share-an-outcome: 74825c36ec5dd149
+  5-share-an-outcome: 96c5e84b1f82a8d8
 title_source: d45b4ba3cb7a27cb
 title_generated: 841343fc302f1038
 ---
@@ -106,7 +106,7 @@ Realize uma enquete independente quando a discussão já tiver acontecido em out
 
 Abra a discussão, role até a área de resposta, selecione **Iniciar uma votação** e escolha um modelo.
 
-![](process_run.png)
+![Painel Iniciar uma votação dentro de uma discussão mostrando modelos de proposta e enquete](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Abra a discussão, role até a área de resposta, selecione **Iniciar uma votaç
 
 Abra a aba **Enquetes** na página do grupo, selecione **Nova enquete** e escolha um modelo.
 
-![](standalone_poll.png)
+![Aba Enquetes do All Hands Sailing Club destacando o botão Nova enquete](standalone_poll.png)
 
 Se você criar uma discussão e uma enquete ao mesmo tempo apenas para realizar uma votação, evite notificar as pessoas duas vezes. Inicie a discussão sem notificá-las e use o convite da enquete, ou realize a enquete sem uma discussão.
 
@@ -156,12 +156,8 @@ A enquete é encerrada automaticamente no horário de encerramento. Um admin da 
 
 ### 5. Compartilhe uma conclusão
 
-Quando a enquete é encerrada, o Loomio pede aos admins da conversa que compartilhem uma conclusão.
-
-![A solicitação para inserir uma conclusão após o encerramento de uma proposta](outcome_prompt.png)
-
-A conclusão informa o que foi decidido e o que acontecerá a seguir. Ela aparece acima dos resultados, sendo a primeira coisa que as pessoas leem. Ao publicá-la, você pode notificar as pessoas. Elas recebem um e-mail com os resultados e a conclusão.
+Quando a enquete é encerrada, o Loomio pede aos admins da conversa que compartilhem uma conclusão. A conclusão informa o que foi decidido e o que acontecerá a seguir. Ela aparece acima dos resultados, sendo a primeira coisa que as pessoas leem. Ao publicá-la, você pode notificar as pessoas. Elas recebem um e-mail com os resultados e a conclusão.
 
 Você também pode definir uma **Data de revisão**. Nessa data, o Loomio lembra você de revisar a decisão.
 
-![Uma conclusão publicada com uma data de revisão](outcome_published.png)
+![Uma conclusão publicada para o Winter Safety and Racing Protocol com uma data de revisão](outcome_published.png)

@@ -1,26 +1,26 @@
 ---
 title: Konszenzus
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: 97b69a5eb4612b3a
   when-to-use-consensus: 2a9d54fbe49e3d65
-  example-adopt-a-bottle-return-standard: 47a6343aed1afd69
-  set-up-the-proposal: db0c832bbbe4ca76
-  vote: 36c74251efbc6c47
-  read-the-results: f823779d1a2711d1
-  share-an-outcome: 5bf285284f651f08
+  example-adopt-a-bottle-return-standard: 0bb1658252f92e67
+  set-up-the-proposal: b1fd0de9a25cdd9f
+  vote: 0ef5fa534e491cc0
+  read-the-results: d26137ccf2e7e1fd
+  share-an-outcome: 53266c4990bd8f7a
 title_source: 8abe09bf65aefdb8
 title_generated: 7f64315ae26feb4c
 ---
@@ -43,9 +43,9 @@ A konszenzushoz általában beszélgetésre és a javaslat kidolgozására van s
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Példa: palack-visszaváltási szabvány elfogadása
+## Példa: klubszintű védelmi szabályzat elfogadása
 
-Az Oatmilk Cooperative kidolgozott egy szabványt, amely a betétdíjakra, a begyűjtésre, a mosásra, az élelmiszer-biztonsági nyilvántartásokra és a jelentésekre terjed ki. Mivel minden csapat használni fogja, a szövetkezet az elfogadása előtt konszenzusra törekszik.
+Az All Hands Sailing Club kidolgozott egy magatartási kódexet és ifjúságvédelmi szabályzatot, amely az edzőkre, a versenybírókra, a kormányosokra és a szülőkre terjed ki. Mivel minden tagra kötelező érvényű, a klub az elfogadása előtt konszenzusra törekszik.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Az Oatmilk Cooperative kidolgozott egy szabványt, amely a betétdíjakra, a beg
 
 Írd le teljes egészében az elfogadásra váró megállapodást, és adj meg hivatkozásokat az azt alátámasztó információkhoz. Magyarázd el az egyes válaszokat, különösen az egyet nem értés és a vétó közötti különbséget. Hagyj elegendő időt a kérdésekre és a módosításokra.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Szavazz
 
 A résztvevők kiválasztják az álláspontjuknak megfelelő választ, és elmagyarázzák a mögötte álló érdekeket vagy aggályokat. A vétó indoklásában meg kell nevezni, hogy a javaslat elfogadása miért sértene egy alapvető szükségletet vagy egy közösen elfogadott elvet.
 
-![](../proposal_consensus_voting.png)
+![Konszenzusos szavazási űrlap az All Hands magatartási kódexének és ifjúságvédelmi szabályzatának elfogadásához](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ A résztvevők kiválasztják az álláspontjuknak megfelelő választ, és elma
 
 A diagram a válaszok megoszlását mutatja. Tekints át minden egyet nem értő szavazatot és minden vétó indoklását; a konszenzus az aggályok feloldásának folyamata, nem csupán az egyetértő szavazatok megszámlálása.
 
-![](../proposal_consensus_results.png)
+![Konszenzusos eredmények, amelyek támogatást és egy független védelmi kapcsolattartót kérő konstruktív egyet nem értést mutatnak](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Ossz meg egy következtetést
 
 Amikor a javaslat lezárul, ossz meg egy következtetést. Ha a csoport megállapodásra jutott, rögzítsd a végleges megállapodást és a felelősöket. Ha nem, rögzítsd, mit fogtok módosítani, és mikor tér vissza a csoport a javaslathoz. A következtetések működéséről a [Következtetés megosztása](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) oldalon olvashatsz.
-
-![Következtetés arról, hogy nem született konszenzus, és a szabványt módosítani fogják](outcome.png)

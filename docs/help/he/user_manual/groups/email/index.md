@@ -1,15 +1,15 @@
 ---
 title: כתובת דוא״ל
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: a62b879ab0e9d891
+  introduction: 97ea1337dd8ac465
   preventing-unauthorized-emails: f7e6285a8e44707d
 title_source: f2488fd4ef4adbc6
 title_generated: 4f01adb47cbdf230
@@ -17,7 +17,7 @@ title_generated: 4f01adb47cbdf230
 
 <!-- translation-section: introduction -->
 
-# שליחת דוא״ל לפתיחת שרשור בקבוצה
+# כתובת הדוא״ל של הקבוצה
 
 לכל קבוצה ב-Loomio יש כתובת דוא״ל משלה. ניתן לשלוח או להעביר הודעת דוא״ל לכתובת זו כדי לפתוח שרשור חדש בקבוצה.
 

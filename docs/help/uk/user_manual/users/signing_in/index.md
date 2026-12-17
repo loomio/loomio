@@ -1,15 +1,15 @@
 ---
 title: Вхід
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: 577078fb64142860
   sign-in-with-a-passkey: 114c873c562fa99d
   sign-in-with-email-and-password: 6f33ee69d62b3aad
-  get-a-sign-in-code: 3d3778213f3ce158
+  get-a-sign-in-code: 474fdf48cc0e7e20
   create-an-account: 3c5050094f07ec13
   sign-in-with-google: 4c9bec9a61ffad60
   other-loomio-sites: 803ec76fbc9e14f7
@@ -60,8 +60,6 @@ title_generated: f3414839a0f1b888
 Виберіть **Надіслати мені код**, введіть свою електронну адресу та надішліть форму. Щоб захистити конфіденційність, Loomio показує однакове підтвердження незалежно від того, чи пов’язана адреса з обліковим записом.
 
 Якщо адреса пов’язана з вашим обліковим записом, Loomio надішле вам електронною поштою шестизначний код. Поверніться до форми входу, введіть код і виберіть **Увійти**. Коди діють протягом 24 годин і можуть бути використані лише один раз. Якщо лист не надходить, перевірте папку зі спамом і переконайтеся, що ви ввели адресу, пов’язану з вашим обліковим записом.
-
-![Форма Loomio для введення шестизначного коду входу](sign_in_code.png)
 
 Після входу за допомогою коду Loomio пропонує встановити або замінити пароль чи додати ключ доступу, якщо ваш браузер підтримує такі ключі. Ви можете пропустити цю пропозицію та продовжити користуватися кодами, надісланими електронною поштою.
 

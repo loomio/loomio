@@ -1,18 +1,18 @@
 ---
 title: Beszélgetések
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 75e907706b4a4da7
+  introduction: 73629a8471752085
   common-uses: 43a3bee0ad5da9b6
   boards-and-governance: 6f2ef404651a0474
   member-participation: 446cb9316b944d75
@@ -36,7 +36,7 @@ A beszélgetéseket az általános tájékoztatástól a szervezett munkafolyama
 
 Ahogy a résztvevők hozzászólnak és szavaznak, a szálban rögzülnek a mérföldkövek, amelyekhez bármikor odaugorhatsz. A kezdéshez olvasd el a [Beszélgetés indítása](/en/user_manual/discussions/starting_a_discussion/) és a [Szálak használata](/en/user_manual/discussions/using_discussions/) című útmutatókat.
 
-![A „Visszaváltható palackok a kávézó vendégeinek” beszélgetés egy hozzászólással és egy javaslattal](discussion-example.png)
+![A „Téli alkonyati versenyzés és vízi biztonsági protokoll” beszélgetés egy hozzászólással és egy javaslattal](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

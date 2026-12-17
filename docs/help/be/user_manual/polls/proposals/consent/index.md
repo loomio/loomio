@@ -1,26 +1,26 @@
 ---
 title: Згода
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consent/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4e4e6223d15fa74f
   when-to-use-consent: 32ea681182001a9a
-  example-start-a-bottle-trial: abc3b93cccfe2471
-  set-up-the-proposal: 99fe028ed43b44c2
-  vote: 496a824e20def5e2
-  read-the-results: 710fb80144e56ea9
-  share-an-outcome: 8f8b3f701dc4f516
+  example-start-a-bottle-trial: f117c2e3dc799782
+  set-up-the-proposal: 8c5aaef46c542d3f
+  vote: 01653ea4b54441a9
+  read-the-results: 939a7820431d09bc
+  share-an-outcome: 399e0479279e90fc
 generated:
   introduction: 70d29dbca02ffbc6
   when-to-use-consent: 4bdd2f4b22d84ece
-  example-start-a-bottle-trial: 6e1925d66cf5da3c
-  set-up-the-proposal: 6042b2741cbae6d4
-  vote: 9d74c7dac297fb88
-  read-the-results: '09011c39b781df7e'
-  share-an-outcome: f844797dc0a21116
+  example-start-a-bottle-trial: 66d3c97029342d70
+  set-up-the-proposal: d632945dc0bd7c32
+  vote: 7ffbcc2606312987
+  read-the-results: 5e8ee74a924f13ee
+  share-an-outcome: d233eda286ba8367
 title_source: d37e0cd00f18a366
 title_generated: 7cf278790f9c9792
 ---
@@ -43,9 +43,9 @@ title_generated: 7cf278790f9c9792
 
 <!-- translation-section: example-start-a-bottle-trial -->
 
-## Прыклад: пачаць выпрабаванне зваротных бутэлек
+## Прыклад: прыняць зімовы пратакол бяспекі
 
-Кааператыў Oatmilk прапануе ў наступным месяцы пачаць шасцітыднёвае выпрабаванне зваротных бутэлек. Выпрабаванне мае абмежаваны маштаб і прадугледжвае ацэнку, таму група пытаецца, ці бяспечна яго паспрабаваць.
+Яхт-клуб All Hands прапануе прыняць свой Зімовы пратакол бяспекі і гонак на сезон з мая па верасень. Пратакол абмежаваны па часе і прадугледжвае ацэнку пасля зімы, таму група пытаецца, ці дастаткова бяспечна яго паспрабаваць.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ title_generated: 7cf278790f9c9792
 
 Апішыце прапанаваныя дзеянні, іх межы, меры абароны і момант ацэнкі. Дакладна вызначыце значэнні варыянтаў **Згода** і **Пярэчанне** і патрабуйце ўказваць прычыну пярэчанняў, каб можна было зразумець і вырашыць праблему.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Голас
 
 Удзельнікі выбіраюць **Згода**, калі прапанову дастаткова бяспечна паспрабаваць, нават калі яны аддаюць перавагу іншаму плану. Яны выбіраюць **Пярэчанне**, калі могуць апісаць істотную рызыку або шкоду.
 
-![](../proposal_consent_voting.png)
+![Форма галасавання са згодай па прыняцці Зімовага пратакола бяспекі і гонак на 2026 год](../proposal_consent_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ title_generated: 7cf278790f9c9792
 
 Дыяграма паказвае пярэчанні, але група павінна разгледзець іх прычыны. Вырашыце абгрунтаванае пярэчанне, змяніўшы прапанову, дадаўшы меру абароны, змяніўшы яе маштаб або вырашыўшы не рэалізоўваць яе.
 
-![](../proposal_consent_results.png)
+![Вынікі галасавання са згодай, якія паказваюць пярэчанне наконт наяўнасці шкіпераў для лодак RIB і спосаб яго вырашэння](../proposal_consent_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Падзяліцеся высновай
 
 Калі прапанова закрыецца, падзяліцеся высновай. Запішыце ўзгодненыя дзеянні, як былі вырашаны пярэчанні, хто нясе адказнасць і калі група ацэніць рашэнне. Пра тое, як працуюць высновы, глядзіце на старонцы [Падзяліцеся высновай](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Выснова, у якой запісаны вырашанае пярэчанне, дата пачатку і момант ацэнкі](outcome.png)

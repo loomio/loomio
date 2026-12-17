@@ -1,40 +1,40 @@
 ---
 title: Выборы STV
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
+  round-by-round-details: e56f85e9e615c724
   exporting-ballots: 582555dd13633bf0
-  share-an-outcome: 6a02aed173b368b9
+  share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: e8f6ae841f171ffd
   when-to-use-stv: fc31962eafe45292
-  creating-an-stv-election: 360a3d498d4602d4
+  creating-an-stv-election: b59c98c19401d090
   number-of-seats: '08e46de7f0bdbe53'
   counting-method: a7b9d112b1051abf
   quota-type: 9f86891dfcc4b541
-  how-voting-works: 33583658ac6a5a3d
+  how-voting-works: a0cab3b63caeb851
   how-counting-works: ab7cb99462e99671
-  understanding-results: 6683184c536a4bc8
+  understanding-results: 0a27d17c96768296
   method-and-quota: 23be2568a08ea835
   elected-candidates: cb3a3730fc2b3b67
-  round-by-round-details: b675be421de03211
+  round-by-round-details: e5d5fbf62a075957
   exporting-ballots: b544025b70c58d00
-  share-an-outcome: b7ee25b75a3c9a7e
+  share-an-outcome: d21fa9a15dae54a7
 title_source: cd3e1a4cdc2456a6
 title_generated: a335dd8569ef7b26
 ---
@@ -64,9 +64,9 @@ title_generated: a335dd8569ef7b26
 
 При создании опроса выберите **Выборы STV** в качестве типа опроса, затем добавьте кандидатов как варианты опроса. Вы можете настроить опрос, указав **количество мест**, **способ подсчёта** и **тип квоты**.
 
-В этом примере кооператив Oatmilk избирает трёх человек для контроля за испытанием возвратной упаковки. В форме описана их роль, перечислены пять кандидатов и выбран Scottish STV с квотой Droop.
+В этом примере парусный клуб All Hands избирает трёх участников комитета на двухлетний срок. В форме описана их роль, перечислены пять кандидатов и выбран Scottish STV с квотой Droop.
 
-![](form.png)
+![Форма выборов STV с тремя местами, способом подсчёта Scottish STV, квотой Droop и пятью кандидатами](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meek STV рассчитывает квоту без округления: для
 
 ## Как проходит голосование
 
-В этом примере кооператив Oatmilk избирает трёх человек для контроля за испытанием многоразовой упаковки. Голосующие перетаскивают кандидатов выше линии и располагают их в порядке предпочтения:
+В этом примере парусный клуб All Hands избирает трёх участников в свой волонтёрский комитет. Голосующие перетаскивают кандидатов выше линии и располагают их в порядке предпочтения:
 
-![](stv-vote-in-progress.png)
+![Бюллетень выборов STV с кандидатами, перетащенными выше линии в порядке предпочтения](stv-vote-in-progress.png)
 
 - **Позиция 1** = наиболее предпочтительный кандидат
 - **Позиция 2** = второй по предпочтению кандидат
@@ -148,9 +148,9 @@ Meek STV рассчитывает квоту без округления: для
 
 ## Как читать результаты
 
-После закрытия опроса результаты отображаются в нескольких разделах. На этих выборах Самира Патель, Алекс Морган и Морган Прайс занимают три места в комитете:
+После закрытия опроса результаты отображаются в нескольких разделах. На этих выборах Мэй-Лин Чжоу, Прия Наир и Матео Сильва занимают три места в комитете:
 
-![](stv-results-summary.png)
+![Сводка результатов выборов STV со способом подсчёта Scottish STV, квотой Droop и тремя избранными кандидатами](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Meek STV рассчитывает квоту без округления: для
 
 Разверните **Подробности по каждому раунду**, чтобы увидеть передачу голосов и выбывание кандидатов. Каждая строка соответствует кандидату, а каждый столбец — раунду подсчёта. Каждое число показывает количество голосов кандидата в начале этого раунда:
 
-![](stv-results.png)
+![Развёрнутая таблица подробностей по каждому раунду выборов STV с передачей излишков и раундами выбывания](stv-results.png)
 
 Зелёным цветом отмечено, когда кандидат был избран, красным — когда выбыл, а оранжевым — когда у него было равенство голосов с другими кандидатами.
 
@@ -189,8 +189,6 @@ Meek STV рассчитывает квоту без округления: для
 ## Поделитесь выводом
 
 Когда выборы закроются, поделитесь выводом. Назовите избранных людей и укажите, когда они приступят к своим обязанностям. О том, как работают выводы, читайте в разделе [Поделитесь выводом](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Вывод с именами избранных участников комитета](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

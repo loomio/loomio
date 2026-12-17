@@ -3,7 +3,7 @@ sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -12,7 +12,7 @@ generated:
   introduction: '03915cba9be8a4d4'
   sign-in-with-a-passkey: 9c1fc871956392f4
   sign-in-with-email-and-password: 9754dac610f3dfb8
-  get-a-sign-in-code: bfc48b63320b6973
+  get-a-sign-in-code: 13866bd55650415f
   create-an-account: '081ecfd785ad6b3c'
   sign-in-with-google: 9879ac54020de43b
   other-loomio-sites: ff0dbe30de92c8e1
@@ -20,11 +20,11 @@ generated:
 title: Prisijungimas
 title_source: 824a1d703ce676bb
 title_generated: 114061a11a9dd6b7
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -60,8 +60,6 @@ Jei neturi slaptažodžio arba jo neprisimeni, vietoj to pasirink **Atsiųsti ko
 Pasirink **Atsiųsti kodą**, įvesk savo el. pašto adresą ir pateik formą. Privatumo sumetimais „Loomio“ rodo tą patį patvirtinimą, nesvarbu, ar šis adresas susietas su paskyra, ar ne.
 
 Jei adresas priklauso tavo paskyrai, „Loomio“ atsiųs el. laišką su šešiaženkliu kodu. Grįžk į prisijungimo formą, įvesk kodą ir pasirink **Prisijungti**. Kodai galioja 24 valandas ir gali būti panaudoti tik vieną kartą. Jei el. laiškas neateina, patikrink šlamšto aplanką ir įsitikink, kad įvedei savo paskyros adresą.
-
-![„Loomio“ forma šešiaženkliam prisijungimo kodui įvesti](sign_in_code.png)
 
 Prisijungus su kodu, „Loomio“ pasiūlys nustatyti arba pakeisti slaptažodį, arba pridėti prieigos raktą, jei tavo naršyklė juos palaiko. Tai gali praleisti ir toliau naudoti el. paštu siunčiamus kodus.
 

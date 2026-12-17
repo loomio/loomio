@@ -10,7 +10,7 @@ Once you sign in to a Loomio group, you can join discussions and vote in polls.
 
 Post a comment in a discussion thread to share your thoughts. Anyone who can see the thread can read your comment, reply to it, or react to it.
 
-![](comment_add.png#width-90)
+![Comment composer inside the Winter Twilight Racing discussion](comment_add.png#width-90)
 
 <!-- translation-section: reply-to-a-comment -->
 
@@ -18,7 +18,7 @@ Post a comment in a discussion thread to share your thoughts. Anyone who can see
 
 Reply directly to a comment to respond to a specific point. Loomio posts your reply in the thread and notifies the comment's author.
 
-![](comment_reply.png#width-90)
+![Inline reply form below a comment with the author mentioned](comment_reply.png#width-90)
 
 <!-- translation-section: get-someone-s-attention -->
 
@@ -26,7 +26,7 @@ Reply directly to a comment to respond to a specific point. Loomio posts your re
 
 Type **@** followed by a person's name in a comment to notify them.
 
-![](comment_mention.png#width-90)
+![Typing @ in a comment to select a club member from the mention menu](comment_mention.png#width-90)
 
 <!-- translation-section: reactions -->
 
@@ -34,7 +34,7 @@ Type **@** followed by a person's name in a comment to notify them.
 
 Add an emoji reaction to acknowledge a comment without writing a reply or sending an email notification.
 
-![](comment_reaction.png#width-90)
+![Emoji picker opened on a comment to add a reaction](comment_reaction.png#width-90)
 
 <!-- translation-section: vote -->
 
@@ -44,7 +44,7 @@ Open a poll from an email invitation, an in-app notification, **All groups**, or
 
 Loomio has several poll types. The example below shows a proposal with **Agree**, **Abstain**, and **Disagree** options.
 
-![](proposal_example.png#width-90)
+![Regatta funding proposal with Agree selected and a vote reason entered](proposal_example.png#width-90)
 
 <!-- translation-section: state-a-reason -->
 
@@ -52,19 +52,13 @@ Loomio has several poll types. The example below shows a proposal with **Agree**
 
 You can add a short **Reason** to explain your vote. This is optional unless the poll requires one.
 
-![](vote_reason.png#width-90)
-
 <!-- translation-section: change-your-vote -->
 
 ### Change your vote
 
-You can change your vote at any time before a poll closes, for example if new information comes up. (Votes in anonymous polls cannot be changed after you submit them.)
+You can change your vote at any time before a poll closes, for example if new information comes up, and update your reason to explain why. (Votes in anonymous polls cannot be changed after you submit them.)
 
-![](vote_change.png#width-90)
-
-You can also update your reason to explain why you changed your vote.
-
-![](vote_edit.png#width-90)
+![Edit vote dialog showing a changed position and updated reason](vote_edit.png#width-90)
 
 <!-- translation-section: results -->
 
@@ -72,7 +66,7 @@ You can also update your reason to explain why you changed your vote.
 
 In most polls, results update as people vote. (Some polls hide results until voting closes.)
 
-![](proposal_results.png#width-90)
+![Proposal results chart and voter reasons for the Regatta funding motion](proposal_results.png#width-90)
 
 Mixed results are common on difficult topics and do not mean the process has failed. New perspectives often help the group write a better proposal.
 
@@ -82,4 +76,4 @@ Mixed results are common on difficult topics and do not mean the process has fai
 
 When a poll closes, the author can publish an **Outcome** to record what was decided and what happens next.
 
-![](proposal_outcome.png#width-90)
+![Published outcome summarizing the approved regatta funding and next steps](proposal_outcome.png#width-90)

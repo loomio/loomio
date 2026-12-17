@@ -1,26 +1,26 @@
 ---
 title: Consensus
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: 13258de5ff774c13
   when-to-use-consensus: b1c397c648f44fa2
-  example-adopt-a-bottle-return-standard: b7d8ce96344e17c8
-  set-up-the-proposal: 89f7a3b717198527
-  vote: 586236a8bc43949b
-  read-the-results: 4b464af73f008a78
-  share-an-outcome: be9462f2d14571d3
+  example-adopt-a-bottle-return-standard: 7dbe29f881696849
+  set-up-the-proposal: d97c0637901973c1
+  vote: 19c48a987d72a532
+  read-the-results: 1f4edb0d1c516534
+  share-an-outcome: 3824cf41fbb46fe3
 title_source: 8abe09bf65aefdb8
 title_generated: 8abe09bf65aefdb8
 ---
@@ -43,9 +43,9 @@ Le consensus nécessite généralement une discussion et l’élaboration d’un
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Exemple : adopter une norme de consigne des bouteilles
+## Exemple : adopter une politique de protection du club
 
-Oatmilk Cooperative a élaboré une norme couvrant les consignes, la collecte, le lavage, les registres de sécurité alimentaire et les rapports. Comme toutes les équipes l’utiliseront, la coopérative cherche à parvenir à un consensus avant de l’adopter.
+All Hands Sailing Club a rédigé un Code de conduite et une Politique de protection des jeunes concernant les entraîneurs, les officiels de course, les skippers et les parents. Comme chaque membre y est soumis, le club cherche à parvenir à un consensus avant de l’adopter.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Oatmilk Cooperative a élaboré une norme couvrant les consignes, la collecte, l
 
 Énoncez l’intégralité de l’accord envisagé et ajoutez des liens vers les informations utiles. Expliquez chaque réponse, en particulier la distinction entre le désaccord et le blocage. Prévoyez suffisamment de temps pour les questions et les amendements.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Voter
 
 Les participants choisissent la réponse qui correspond à leur position et expliquent les intérêts ou les préoccupations qui la motivent. La raison d’un blocage doit préciser pourquoi l’adoption de la proposition porterait atteinte à un besoin fondamental ou à un principe convenu.
 
-![](../proposal_consensus_voting.png)
+![Formulaire de vote par consensus pour l’adoption du Code de conduite et de la Politique de protection des jeunes d’All Hands](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Les participants choisissent la réponse qui correspond à leur position et expl
 
 Le graphique montre la répartition des réponses. Examinez les raisons de chaque désaccord et de chaque blocage ; le consensus consiste à résoudre les préoccupations soulevées, pas seulement à compter les votes d’accord.
 
-![](../proposal_consensus_results.png)
+![Résultats du consensus montrant un soutien et un désaccord constructif demandant un référent indépendant pour la protection des jeunes](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Partager une conclusion
 
 Lorsque la proposition est clôturée, partagez une conclusion. Si le groupe est parvenu à un accord, consignez l’accord final et indiquez qui en est responsable. Sinon, consignez ce qui sera révisé et quand le groupe réexaminera la proposition. Consultez [Partager une conclusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) pour comprendre le fonctionnement des conclusions.
-
-![Une conclusion indiquant que le consensus n’a pas été atteint et que la norme sera révisée](outcome.png)

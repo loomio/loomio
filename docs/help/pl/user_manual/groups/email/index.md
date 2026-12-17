@@ -1,23 +1,23 @@
 ---
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: cab7e92b7e9fda04
+  introduction: 31bca5da3bb2299c
   preventing-unauthorized-emails: 1fa760ea1b3b4f71
 title: Adres e-mail
 title_source: f2488fd4ef4adbc6
 title_generated: 61b796e91d6a4e85
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
-# Wyślij e-mail, aby rozpocząć wątek w swojej grupie
+# Adres e-mail grupy
 
 Każda grupa w Loomio ma własny adres e-mail. Możesz wysłać lub przekazać e-mail na ten adres, aby rozpocząć nowy wątek w grupie.
 

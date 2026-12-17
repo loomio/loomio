@@ -1,51 +1,51 @@
 ---
 title: Фарматаванне
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: dea8b16938cf22ad
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: 023e763b940a6ba9
-  attach-file: d32c8794c223be7a
-  remove-attachments: c0fd630d0259dc1d
-  insert-image: 286e2ad5e34ddc8d
-  insert-link: 279fe7be407d7cd2
-  insert-emoji: 45a7e5849ae20263
-  headings: e9be2739c0bf2f49
-  bold-italicize-strikethrough: adecc29c7afc1477
-  list: c1f4b2d5cb958baf
-  numbered-list: 1bbb9152d4b94a7f
-  task-list: f2bccaba2a1a718a
-  colors: 757dd555588c19b8
-  align: 11fcbdc2a4ee125c
-  embed-videos-and-webpages: aca8f8ec0f752f4e
-  quote: 6295afd3b2cdb3fa
-  code-block: 40ff844f77cc5af1
-  divider: d589174128973c9a
-  add-table: 2469265733618ca3
+  introduction: c28b3520c0d5abe0
+  attach-file: '09b4ce9127cf9d30'
+  remove-attachments: f1c7a94e27f56f07
+  insert-image: 2d397a8b774e996b
+  insert-link: 64f48ba37246b2ac
+  insert-emoji: f9817acddd7c1cc0
+  headings: 2822bdd80d272371
+  bold-italicize-strikethrough: 25497e3299d870e0
+  list: ebd99806a6afe446
+  numbered-list: 62ae430ccfbb6d08
+  task-list: e3b77ac1b549b249
+  colors: 94ee83c7bed4fd8c
+  align: 1d33482ea16c3af3
+  embed-videos-and-webpages: 57d015867d998734
+  quote: 91c1db3a997dd5dd
+  code-block: 3f272c9a035e9a88
+  divider: 37338959bbce1482
+  add-table: f46e8f0c2821a8b8
   markdown: 1ed258483e46cdae
   rich-text: b069a576bdfd49c2
   linking-to-threads-and-groups: a9ef47efa50546da
@@ -63,7 +63,7 @@ needs_review:
 
 Навядзіце ўказальнік мышы на любы значок, каб убачыць яго назву.
 
-![](thread_format_bar.png)
+![Разгорнутая панэль фарматавання над адфарматаваным чарнавіком брыфінгу па паруснай рэгаце з загалоўкамі, вылучэннем, спісам, цытатай, табліцай і далучаным PDF-файлам](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -71,15 +71,11 @@ needs_review:
 
 Націсніце значок сашчэпкі пад тэкставым полем, каб далучыць файлы з вашай прылады.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Выдаліць укладанні
 
 Падчас рэдагавання націсніце **×** побач з назвай файла, каб выдаліць яго.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -87,7 +83,7 @@ needs_review:
 
 Выберыце **Уставіць выяву**, каб загрузіць выяву, або ўстаўце яе непасрэдна ў рэдактар. Выява з'яўляецца ў тэксце вашага абмеркавання, апытання або каментарыя.
 
-![](format_insert_example.png)
+![Убудаванае фота парусніка ў прыцемках, устаўленае ў рэдактар абмеркавання](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -100,8 +96,6 @@ needs_review:
 3. Устаўце URL у поле **Уставіць спасылку** і выберыце **Ужыць**.
 
 Праверце налады доступу да дакументаў на знешніх сэрвісах, каб удзельнікі маглі іх адкрыць. Калі пад вашым тэкстам з'яўляецца папярэдні прагляд спасылкі, вы можаце яго выдаліць.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -127,8 +121,6 @@ needs_review:
 
 Націсніце значок смайліка, каб выбраць эмодзі.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Загалоўкі
@@ -137,15 +129,11 @@ needs_review:
 
 Загалоўкі `H1`–`H3` у кантэксце тэмы адлюстроўваюцца непасрэдна на бакавой панэлі **Перайсці да**, а каментарыі, якія змяшчаюць загаловак `H1`–`H3`, аўтаматычна дадаюцца ў **Перайсці да** як ключавыя спасылкі. Вы таксама можаце ўставіць прамую спасылку на любы загаловак у тэме або апісанні групы, увёўшы **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Тоўсты шрыфт, курсіў і закрэсліванне
 
 Вылучыце тэкст і выберыце тоўсты шрыфт, курсіў або закрэсліванне, каб падкрэсліць значэнне слоў ці закрэсліць іх.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -153,23 +141,17 @@ needs_review:
 
 Выкарыстоўвайце **Спіс**, каб стварыць маркіраваны спіс.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## Нумараваны спіс
 
 Выкарыстоўвайце **Нумараваны спіс** для ўпарадкаваных крокаў або пунктаў.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
 ## Спіс задач
 
 Выкарыстоўвайце **Спіс задач**, каб дадаць палі для птушак. Падчас напісання задачы ўвядзіце @згадку, каб прызначыць задачу ўдзельнікам групы, затым выберыце **Дадаць тэрмін выканання**, каб задаць тэрмін выканання і напамін.
-
-![](format_tasks.png)
 
 Падрабязнасці глядзіце на старонцы [Прызначэнне і адсочванне задач](/en/user_manual/discussions/tasks/).
 
@@ -179,15 +161,11 @@ needs_review:
 
 Выкарыстоўвайце **Колеры**, каб вылучыць выбраны тэкст колерам фону.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## Выраўноўванне
 
 Выраўнуйце тэкст па левым краі, па цэнтры або па правым краі.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -198,7 +176,7 @@ needs_review:
 1. Скапіруйце URL відэа або вэб-старонкі.
 2. Выберыце **Убудаваць відэа**, устаўце URL і выберыце **Ужыць**.
 
-![](format_embed.png)
+![Дыялогавае акно ўбудавання з уведзеным URL відэа над панэллю фарматавання](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -211,15 +189,11 @@ needs_review:
 
 Выкарыстоўвайце **Цытата**, каб вылучыць цытату або прыцягнуць увагу да важнага тэксту.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Блок кода
 
 Выкарыстоўвайце **Блок кода**, каб паказаць код або папярэдне адфарматаваны тэкст.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -227,15 +201,11 @@ needs_review:
 
 Выкарыстоўвайце **Дзельнік**, каб уставіць гарызантальную лінію паміж раздзеламі.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## Дадаць табліцу
 
 Устаўце табліцу і выкарыстоўвайце інструменты кіравання табліцай, каб дадаваць або выдаляць радкі і слупкі.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 

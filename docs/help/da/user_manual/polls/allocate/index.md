@@ -2,27 +2,27 @@
 sections:
   introduction: d10125de19b0e07a
   when-to-use-allocate: 31bd4a88c84bfaf2
-  example-set-priorities-for-an-annual-strategy-review: 286565336e2bb6c9
-  set-up-the-poll: 02aff5d11a69d90f
-  vote: 04f6bc5bba735513
-  read-the-results: 8f17bcf6c01cba57
-  share-an-outcome: 1a5f3ae9fea57d91
+  example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
+  set-up-the-poll: 2cb6f394ee5170b8
+  vote: 4f38bd9f706584ba
+  read-the-results: 5dba3c34d374e462
+  share-an-outcome: 3d4840a8b6bd9d2c
 generated:
   introduction: 8a1ceede77a69fe8
   when-to-use-allocate: 9ae35d6d3bff01eb
-  example-set-priorities-for-an-annual-strategy-review: 5cfcbd37d127e9f5
-  set-up-the-poll: 94f1192de3d07e2c
-  vote: 74164ea85f6ef23f
-  read-the-results: 8fb5186542ec0497
-  share-an-outcome: 4d992cb1d5fab76d
+  example-set-priorities-for-an-annual-strategy-review: 5e6cf82bb620a570
+  set-up-the-poll: 434c3b757138f8d4
+  vote: 5c3370da81d19b39
+  read-the-results: 38394f195f132f69
+  share-an-outcome: e89464f35b119503
 title: Fordeling
 title_source: c927a8a7c2ce230c
 title_generated: dbefc83a0d1383c6
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,17 +47,17 @@ Pointene viser den relative prioritet, ikke et beløb eller en mængde, som Loom
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
-## Eksempel: fastlæg prioriteter for en årlig strategigennemgang
+## Eksempel: fordel klubbens flådefond
 
-Oatmilk Cooperative planlægger sin årlige strategigennemgang. Kooperativet spørger medlemmerne, hvilke områder der skal have mest tid og opmærksomhed. Hvert medlem får ti point til at fordele mellem fem områder. Det viser de relative prioriteter og kræver samtidig, at medlemmerne prioriterer noget frem for andet.
+All Hands Sailing Club har 12.000 $ i overskud til at investere tilbage i klubben til sæsonen 2026–27. Hvert medlem får seks point til at fordele mellem fem medlemsnominerede prioriteter, hvilket viser de relative prioriteter og samtidig kræver prioriteringer.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Opret afstemningen
 
-Beskriv beslutningen, og hvad pointene repræsenterer. Tilføj muligheder med nogenlunde samme omfang, og indstil derefter **Point pr person**. I dette eksempel får hver vælger ti point til at vise, hvor meget tid der skal bruges på at gennemgå hvert strategisk område.
+Beskriv beslutningen, og hvad pointene repræsenterer. Tilføj muligheder med nogenlunde samme omfang, og indstil derefter **Point pr person**. I dette eksempel får hver vælger seks point til at fordele mellem fem prioriteter for klubbens flåde.
 
-![](form.png)
+![Formularen til en Fordeling-afstemning med fem klubprioriteter og seks point pr. person](form.png)
 
 Et meget stort antal point kan give et falsk indtryk af præcision. Vælg et antal, der er stort nok til at vise forskelle, men lille nok til at kræve prioriteringer. Gør det klart, om det er acceptabelt at give alle point til én mulighed.
 
@@ -67,9 +67,9 @@ Et meget stort antal point kan give et falsk indtryk af præcision. Vælg et ant
 
 Deltagerne flytter skyderne for at fordele deres point. Du kan lade point være ubrugte.
 
-![](voting.png)
+![Fordeling af seks point mellem fem muligheder med skydere og tilføjelse af en begrundelse](voting.png)
 
-I dette eksempel giver vælgeren tre point til både **Medlemsdeltagelse** og **Økonomisk bæredygtighed**, to point til både **Miljøpåvirkning** og **Medarbejderudvikling** og ingen point til **Produkter og tjenester**. At give en mulighed nul point betyder ikke nødvendigvis, at den ikke har nogen værdi — vælgeren kan blot have brugt sine begrænsede point andre steder.
+I dette eksempel giver vælgeren tre point til **Sejladsstipendier til unge og gymnasieelever**, tre point til **Service af påhængsmotor til rednings-RIB og håndholdte VHF-radioer** og ingen til de øvrige tre projekter. At give en mulighed nul point betyder ikke nødvendigvis, at den ikke har nogen værdi — vælgeren kan blot have brugt sine begrænsede point andre steder.
 
 <!-- translation-section: read-the-results -->
 
@@ -82,9 +82,9 @@ Resultatet viser mulighederne i rækkefølge efter det samlede antal modtagne po
 - **Betyde**: gennemsnittet blandt de vælgere, der gav muligheden point; og
 - **Vælgere**: hvor mange personer der gav muligheden mindst ét point.
 
-![](results.png)
+![Resultat af en Fordeling-afstemning med procentdel af point, samlede point, gennemsnit og antal vælgere for hvert projekt](results.png)
 
-I dette eksempel får **Økonomisk bæredygtighed** flest point, efterfulgt af **Medarbejderudvikling**. Alle vælgere gav point til Økonomisk bæredygtighed, hvilket viser bred enighed om, at der skal afsættes tid til at gennemgå området.
+I dette eksempel får **Service af påhængsmotor til rednings-RIB og håndholdte VHF-radioer** flest point i alt (14 point fra fire vælgere), tæt fulgt af **Sejladsstipendier til unge og gymnasieelever** (13 point fra fem vælgere). Ved at sammenligne de samlede pointtal med antallet af vælgere ser man både stærk opbakning til sikkerhedsvedligeholdelse og bred støtte til stipendier til unge.
 
 Læs de samlede pointtal sammen med antallet af vælgere og deres begrundelser for at skelne mellem brede prioriteter og områder, som færre personer støtter stærkt.
 
@@ -93,5 +93,3 @@ Læs de samlede pointtal sammen med antallet af vælgere og deres begrundelser f
 ## Del en konklusion
 
 Del en konklusion, når afstemningen lukker. Forklar, hvordan resultatet vil blive brugt, da afstemningen ikke automatisk fordeler tid eller penge. Se [Del en konklusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for at læse om, hvordan konklusioner fungerer.
-
-![En konklusion, der fastlægger tidsfordelingen for strategigennemgangen](outcome.png)

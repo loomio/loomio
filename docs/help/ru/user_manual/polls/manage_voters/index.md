@@ -1,37 +1,37 @@
 ---
 title: Управление избирателями
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: b64ef3aae0df242e
-  invite-people-to-vote-in-a-poll: 6eb46914bf5f52f1
+  invite-people-to-vote-in-a-poll: f7752c6c19c28c81
   invite-guests-or-experts: 792aa3f49c3a0952
   engage-people-while-a-poll-is-running: '0678fc26c9d6f129'
   add-voters-to-the-poll: 45e4416e1ac89316
   remove-people-from-the-poll: 9c7b9d0258ecaf91
   remind-people-to-vote: a6b9af950f4daf14
-  view-notification-history: 88d109f99bcb8feb
+  view-notification-history: '08db9311b49092f2'
   close-early: c369dedb17c24521
   reopen: 215adf1dee7f2008
-  choose-an-audience: b6649314e06a4049
-  check-your-recipients: 77dfd8b2bdf74ccb
+  choose-an-audience: 51a7f6418bce7e5d
+  check-your-recipients: 57344be598b20d81
   send-the-invitations: 164443b09e62e29e
 title_source: 10858faa0464257e
 title_generated: e43e418ba93dc122
@@ -52,8 +52,6 @@ title_generated: e43e418ba93dc122
 
 После запуска опроса с настройкой **Только для избранных** автоматически откроется окно **Управление избирателями**. Вы также можете открыть его, выбрав **Управление избирателями** в опросе.
 
-![Кнопка «Управление избирателями» в нижней части опроса](proposal_after_start.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ### Выберите получателей
@@ -72,15 +70,13 @@ title_generated: e43e418ba93dc122
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Выберите получателей, чтобы пригласить их вместе. Например, выбор **Oatmilk Cooperative** включает всех участников этой группы. Вы также можете выбрать подключённый чат, чтобы разместить там приглашение — публикация приглашения в чате не добавляет его участников в число голосующих.
+Выберите получателей, чтобы пригласить их вместе. Например, выбор **All Hands Sailing Club** включает всех участников этой группы. Вы также можете выбрать подключённый чат, чтобы разместить там приглашение — публикация приглашения в чате не добавляет его участников в число голосующих.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Проверьте, кто включён в приглашение
 
 После выбора получателей в поле отображаются название выбранной группы получателей и количество людей. Проверьте это число перед отправкой приглашения.
-
-![Выбрана группа Oatmilk Cooperative, под полем показано количество получателей](proposal_invite_members.png)
 
 Нажмите на название группы получателей, чтобы развернуть её в список отдельных людей. Затем вы можете нажать **×** рядом с человеком, чтобы исключить его из этого приглашения. Это не удаляет его из группы.
 
@@ -142,7 +138,7 @@ title_generated: e43e418ba93dc122
 
 Откройте меню опроса с тремя точками (**⋯**) и выберите **История уведомлений**, чтобы увидеть, кого пригласили, когда отправили каждое приглашение и было ли оно прочитано, если эта информация доступна.
 
-![История уведомлений с получателями приглашения в опрос](../../discussions/notifying_people/poll_notification_example.png)
+![История уведомлений с получателями приглашения в опрос](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

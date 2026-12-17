@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: dc8571803812d9b6
   set-members-vote-weights: e9f77a9fb4733baa
-  use-weighted-voting-in-a-poll: 72cc3fc6d1d7cc5f
-  results: 8cc78a19849f89ef
+  use-weighted-voting-in-a-poll: 024a9d8490d0a176
+  results: f3f3605ef9b6e159
 title: Gewichtete Abstimmung
 title_source: 0b971991dfcacbab
 title_generated: b8d6b85d250e6095
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   introduction: use "Stimme" instead of "Abstimmung" for "vote"
 ---
@@ -57,8 +57,6 @@ Du kannst gewichtete Abstimmung und [anonyme Stimmabgabe](/en/user_manual/polls/
 
 Um das Stimmgewicht einer abstimmenden Person zu ändern, wähle **Abstimmende verwalten** und anschließend das Stimmgewicht neben ihrem Namen. Um die Stimmgewichte aller Abstimmenden zu ändern, wähle **Alle Stimmgewichte festlegen**. Du kannst das Stimmgewicht jedes Mitglieds aus der Gruppe übernehmen oder allen denselben Wert geben. Abstimmende, die keine Gruppenmitglieder sind, erhalten ein Stimmgewicht von `1`.
 
-![Die Schaltfläche Abstimmende verwalten in einer Abstimmung](poll-manage-voters.png)
-
 ![Abstimmende mit individuellen Stimmgewichten in einer Abstimmung](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -76,7 +74,7 @@ Bei Abstimmungen der Typen Vorschlag und Auswählen zeigt **Nicht abgestimmt** u
 
 Stimmgewichte gelten auch für das [Quorum](/en/user_manual/polls/quorum) und die [Anforderungen an den Stimmenanteil](/en/user_manual/polls/vote_share_requirements).
 
-Im folgenden Beispiel stimmt Jamie mit dem Stimmgewicht `2` für **Zustimmung**. Drei Personen stimmen mit den Stimmgewichten `1`, `0` und `0` für **Widerspruch**. Zwei Personen mit den Stimmgewichten `2` und `1` haben noch nicht abgestimmt.
+Im folgenden Beispiel stimmt Mateo mit dem Stimmgewicht `2` für **Zustimmung**. Drei Personen stimmen mit den Stimmgewichten `1`, `0` und `0` für **Widerspruch**. Zwei Personen mit den Stimmgewichten `2` und `1` haben noch nicht abgestimmt.
 
 Auf Zustimmung entfällt eine der vier abgegebenen Stimmen, aber zwei Drittel des abgegebenen Stimmgewichts. Die Hälfte des stimmberechtigten Stimmgewichts hat sich beteiligt, daher wurde das Quorum von 60 Prozent nicht erreicht.
 

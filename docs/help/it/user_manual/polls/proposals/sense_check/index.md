@@ -1,26 +1,26 @@
 ---
 title: Verifica delle opinioni
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/sense_check/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: f4e966c7f8b138c9
   when-to-use-sense-check: c70985229c659d2f
-  example-check-a-trial-plan: 8055cad3418b4bb7
-  set-up-the-proposal: 8106c7ab17a225e6
-  vote: 2440e2649ed1ff05
-  read-the-results: 9cac8b6f7c7de36f
-  share-an-outcome: b05f9f889a838d47
+  example-check-a-trial-plan: 523ef3bb3bf27ff7
+  set-up-the-proposal: 5a762137d82012f8
+  vote: 48d05442c6f7c886
+  read-the-results: 15a2ed12a5243eaa
+  share-an-outcome: 489fead0aba2a4bb
 generated:
   introduction: 27f9ef2eff43194e
   when-to-use-sense-check: 5717bd36692dd2f6
-  example-check-a-trial-plan: 4f2a6da6415632ec
-  set-up-the-proposal: 7748b8f0de58d79a
-  vote: f46becdc29753a55
-  read-the-results: 1af571ba41cfdc17
-  share-an-outcome: 639816b2660fb041
+  example-check-a-trial-plan: 61673d14a0be286e
+  set-up-the-proposal: 7705ef83b7b1ee2c
+  vote: 6519a2969f380e73
+  read-the-results: d01ace0d7ee771a9
+  share-an-outcome: b937e7ad26d0471d
 title_source: e9ac5b767e01ae7b
 title_generated: 37e9f206796d001d
 ---
@@ -48,9 +48,9 @@ Non considerare **Sembra buono** un'approvazione formale, a meno che il gruppo n
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Esempio: verifica un piano di sperimentazione
+## Esempio: verifica una bozza di protocollo di sicurezza
 
-Oatmilk Cooperative ha preparato una bozza per sperimentare l'uso di bottiglie a rendere. Svolge una verifica delle opinioni per capire se il calendario di raccolta, i controlli sul lavaggio e il piano di rendicontazione sono pronti per la revisione finale.
+All Hands Sailing Club ha preparato una bozza di protocollo per le regate invernali e la sicurezza in acqua. Svolge una verifica delle opinioni per capire se le regole per le barche di soccorso, i requisiti VHF e i limiti di vento sono pronti per l'approvazione formale.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -58,15 +58,13 @@ Oatmilk Cooperative ha preparato una bozza per sperimentare l'uso di bottiglie a
 
 Indica a che punto è arrivata l'idea e come verranno usati i commenti ricevuti. Mantieni i significati predefiniti delle risposte oppure modificali per adattarli al linguaggio del gruppo. Imposta un orario di chiusura che lasci abbastanza tempo per rivedere il piano.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Vota
 
 I partecipanti scelgono la risposta che rappresenta meglio il loro punto di vista attuale e spiegano cosa è pronto o cosa dovrebbe cambiare. Un motivo utile offre all'autore della proposta un elemento concreto su cui intervenire.
 
-![](../proposal_sense_check_voting.png)
+![Modulo di voto della verifica delle opinioni per la bozza del protocollo invernale di sicurezza e regate](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -74,12 +72,10 @@ I partecipanti scelgono la risposta che rappresenta meglio il loro punto di vist
 
 Il grafico mostra il numero e la proporzione dei voti per ogni risposta. Leggi i motivi oltre alla distribuzione dei voti: una preoccupazione ben fondata può richiedere attenzione anche quando la maggior parte dei partecipanti seleziona **Sembra buono**.
 
-![](../proposal_sense_check_results.png)
+![Risultati della verifica delle opinioni e motivi degli elettori che evidenziano la copertura degli skipper del gommone di soccorso](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Condividi una conclusione
 
 Quando la verifica delle opinioni si chiude, condividi una conclusione. Riassumi le modifiche che il gruppo apporterà oppure annota che l'idea è pronta per la fase decisionale successiva. Consulta [Condividi una conclusione](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) per capire come funzionano le conclusioni.
-
-![Una conclusione che indica che il piano verrà rivisto prima della revisione finale](outcome.png)

@@ -1,24 +1,24 @@
 ---
 title: Пачатак працы
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: e3306db7c52d1cdf
   how-loomio-works: 308d3e8c4a529ea0
-  groups: 28146fa41868b996
-  discussions: 327fa4185352dbfd
-  polls-and-proposals: 45d87bff56662a82
+  groups: a1555953f267f496
+  discussions: 061d073494f1ad94
+  polls-and-proposals: 0776640a315e01ca
   try-it-out: 295f81e037fb70c6
   how-people-use-loomio: cb86093eb5d2e2b7
 title_source: 831d0f72d242b7d1
@@ -49,7 +49,7 @@ Loomio мае тры асноўныя часткі: групы, абмеркав
 
 Група — гэта месца для супольнай працы арганізацыі, каманды або супольнасці. Яе галоўная старонка тлумачыць прызначэнне групы і змяшчае спасылкі на яе тэмы, апытанні, удзельнікаў групы, файлы, задачы, закладкі і налады.
 
-![](orientation_group.png)
+![Загаловак, апісанне і карткі навігацыі групы All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Loomio мае тры асноўныя часткі: групы, абмеркав
 
 Абмеркаванні аб'ядноўваюць інфармацыю і размову пра пэўную тэму ў адным месцы. Людзі могуць дзяліцца кантэкстам, пакідаць каментарыі, пісаць адказы, дадаваць рэакцыі і выкарыстоўваць апытанні, каб весці абмеркаванне да высновы.
 
-![](orientation_discussion.png)
+![Абмеркаванне «Winter Twilight Racing and On-Water Safety Protocol» з кантэкстам і каментарыямі](orientation_discussion.png)
 
 З часам абмеркаванні ствараюць даступны для пошуку запіс інфармацыі, якую разгледзела ваша група, і рашэнняў, якія яна прыняла.
 
@@ -67,7 +67,7 @@ Loomio мае тры асноўныя часткі: групы, абмеркав
 
 Апытанні дапамагаюць групе зразумець перавагі, сабраць парады і прыняць рашэнні. Розныя шаблоны апытанняў падтрымліваюць розныя працэсы. Прапанова просіць людзей выказацца наконт прапанаваных дзеянняў і патлумачыць прычыну свайго адказу.
 
-![](orientation_proposal.png)
+![Прапанова пра фінансаванне рэгаты з падрабязнасцямі і варыянтамі галасавання «Пагаджаюся», «Устрымліваюся» і «Не пагаджаюся»](orientation_proposal.png)
 
 Апытанні могуць быць часткай абмеркавання або праводзіцца асобна праз **Апытанні** на старонцы групы.
 

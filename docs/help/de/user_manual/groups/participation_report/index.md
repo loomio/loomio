@@ -1,28 +1,28 @@
 ---
 title: Teilnahmebericht
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: f7854c0341a559c6
+  introduction: 8e832513f8898a05
   what-s-in-the-report: 8eb103b6001bd79c
-  actions-per-month: d1cd4500f98f0617
-  tag-usage: 077cd1d4eb80fcac
+  actions-per-month: 3120e68326270a92
+  tag-usage: 961a45351884a590
   actions-per-user: c595751b509f46a1
   voting-record-per-user: 7c4beb28f8e70b52
-  users-per-country: a9ee2803f21e9eef
-  actions-per-country: b7f7da5f29e3562f
+  users-per-country: f45589f41893b405
+  actions-per-country: ef0ff9f99bb30e39
 title_source: ee140bf2af2bcf29
 title_generated: 287e1fa0641001b4
 ---
@@ -39,8 +39,6 @@ Jedes Gruppenmitglied kann den Bericht ansehen, sieht aber nur Ergebnisse für G
 
 Öffne auf der Gruppenseite **Einstellungen** und wähle **Teilnahmebericht**, um den Bericht zu öffnen. Wähle in einer beliebigen Tabelle des Berichts eine Spaltenüberschrift, um nach dieser Spalte zu sortieren.
 
-![Teilnahmebericht auf der Einstellungsseite der Oatmilk Cooperative](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## Was enthält der Bericht
@@ -51,7 +49,7 @@ Jedes Gruppenmitglied kann den Bericht ansehen, sieht aber nur Ergebnisse für G
 
 Dieses Diagramm zeigt, wie viele Threads, Kommentare, Abstimmungen, Stimmen und Reaktionen es in jedem ausgewählten Zeitintervall gab. So kannst du Veränderungen der Aktivität erkennen. Wähle eine Beschriftung im Diagramm, um die zugehörige Kennzahl aus- oder einzublenden.
 
-![Bedienelemente, Gesamtzahlen und Aktivitätsdiagramm des Teilnahmeberichts für die Oatmilk Cooperative](group_participation_report_graph.png)
+![Bedienelemente, Gesamtzahlen und Aktivitätsdiagramm des Teilnahmeberichts für den All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ Dieses Diagramm zeigt, wie viele Threads, Kommentare, Abstimmungen, Stimmen und 
 
 Dieses Diagramm zeigt, wie häufig Schlagwörter im ausgewählten Zeitraum verwendet wurden, beispielsweise wie viele Diskussionen ein bestimmtes Entscheidungsverfahren oder eine bestimmte Vorlage verwendet haben.
 
-![Verwendung der Schlagwörter Produktion, Café-Partnerschaften und Betriebsabläufe im Zeitverlauf](group_participation_report_tags.png)
+![Verwendung der Schlagwörter Regatta und Finanzierung, Sicherheit und Rennen sowie Vereinsflotte im Zeitverlauf](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ Aktiviere **Nur Delegierte**, um die Stimmbeteiligung der aktuell delegierten Pe
 
 Diese Tabelle zeigt anhand der aktuellen IP-Adressen, wie viele Mitglieder der ausgewählten Gruppen sich in den jeweiligen Ländern befinden.
 
-![Personen pro Land in den ausgewählten Gruppen](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Aktionen pro Land
 
 Diese Tabelle gruppiert Threads, Kommentare, Abstimmungen, Stimmen und Reaktionen nach dem Land, das für das jeweilige Mitglied erkannt wurde.
-
-![Aktionen nach Land gruppiert](group_participation_report_actions_per_country.png)

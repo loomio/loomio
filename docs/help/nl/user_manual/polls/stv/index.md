@@ -1,40 +1,40 @@
 ---
 title: STV-verkiezingen
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
+  round-by-round-details: e56f85e9e615c724
   exporting-ballots: 582555dd13633bf0
-  share-an-outcome: 6a02aed173b368b9
+  share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: a5f91450f9dd271d
   when-to-use-stv: 7b7d13ccb08d8669
-  creating-an-stv-election: f2d92d868e05bd7e
+  creating-an-stv-election: '039d9c798fd6f2a2'
   number-of-seats: d53bb370f8517134
   counting-method: 95b91f35ba21184c
   quota-type: f1565091a9bed8f3
-  how-voting-works: 8863d4a9bb015d11
+  how-voting-works: a79357dd257ace04
   how-counting-works: b8a183eaea637e71
-  understanding-results: 865f6bf72f31a40d
+  understanding-results: f392c46440ce4467
   method-and-quota: ed493e2b8b34dea7
   elected-candidates: '096ecc43996eb93b'
-  round-by-round-details: 7345b7559b885044
+  round-by-round-details: eb49005d33dd2438
   exporting-ballots: 110c9ead88cd2893
-  share-an-outcome: 15d37559d2ae21f8
+  share-an-outcome: 0cb524069a622281
 title_source: cd3e1a4cdc2456a6
 title_generated: 9791a584c9d8c54a
 needs_review:
@@ -66,9 +66,9 @@ Gebruik een STV-verkiezing wanneer je:
 
 Selecteer bij het starten van een peiling **STV-verkiezing** als peilingtype en voeg vervolgens de kandidaten toe als opties van de peiling. Je kunt de peiling aanpassen door het **aantal zetels**, de **telmethode** en het **type quotum** in te stellen.
 
-In dit voorbeeld kiest Oatmilk Cooperative drie mensen om toezicht te houden op een proef met retourneerbare verpakkingen. Het formulier beschrijft de rol, vermeldt vijf kandidaten en gebruikt Scottish STV met het Droop-quotum.
+In dit voorbeeld kiest All Hands Sailing Club drie commissieleden voor een termijn van twee jaar. Het formulier beschrijft de rol, vermeldt vijf kandidaten en gebruikt Scottish STV met het Droop-quotum.
 
-![](form.png)
+![Het formulier voor een STV-verkiezing met drie zetels, Scottish STV, Droop-quotum en vijf kandidaten](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -113,9 +113,9 @@ Meek STV berekent het quotum zonder afronding, voor Droop als votes ÷ (seats + 
 
 ## Hoe stemmen werkt
 
-In dit voorbeeld kiest Oatmilk Cooperative drie mensen om toezicht te houden op de proef met herbruikbare verpakkingen. Kiezers slepen kandidaten boven de lijn en rangschikken ze op volgorde van voorkeur:
+In dit voorbeeld kiest All Hands Sailing Club drie leden voor de vrijwilligerscommissie. Kiezers slepen kandidaten boven de lijn en rangschikken ze op volgorde van voorkeur:
 
-![](stv-vote-in-progress.png)
+![Een STV-stembiljet met kandidaten die op volgorde van voorkeur boven de lijn zijn gesleept](stv-vote-in-progress.png)
 
 - **Rangschikken 1** = kandidaat met de hoogste voorkeur
 - **Rangschikken 2** = tweede keuze
@@ -150,9 +150,9 @@ Als twee of meer kandidaten de minste stemmen hebben, valt de kandidaat af die i
 
 ## Het resultaat begrijpen
 
-Nadat de peiling is gesloten, wordt het resultaat in verschillende onderdelen weergegeven. Bij deze verkiezing nemen Samira Patel, Alex Morgan en Morgan Price de drie commissiezetels in:
+Nadat de peiling is gesloten, wordt het resultaat in verschillende onderdelen weergegeven. Bij deze verkiezing nemen Mei-Ling Zhou, Priya Nair en Mateo Silva de drie commissiezetels in:
 
-![](stv-results-summary.png)
+![Overzicht van het STV-resultaat met Scottish STV, het Droop-quotum en de drie gekozen kandidaten](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -182,7 +182,7 @@ Soms kunnen eerdere rondes een gelijke stand niet doorbreken. Als de gelijke sta
 
 Klap **Details per ronde** open om overdrachten van stemmen en afgevallen kandidaten te bekijken. Elke rij is een kandidaat en elke kolom is een telronde. Elk getal geeft het aantal stemmen aan dat de kandidaat aan het begin van die ronde had:
 
-![](stv-results.png)
+![Uitgeklapte tabel met STV-details per ronde met overdrachten van overschotten en afvalrondes](stv-results.png)
 
 De groene markering laat zien wanneer een kandidaat werd gekozen, rood wanneer de kandidaat afviel en oranje wanneer er een gelijke stand was.
 
@@ -191,8 +191,6 @@ De groene markering laat zien wanneer een kandidaat werd gekozen, rood wanneer d
 ## Een conclusie delen
 
 Deel een conclusie wanneer de verkiezing sluit. Noem de gekozen personen en geef aan wanneer hun rol begint. Zie [Een conclusie delen](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) voor uitleg over hoe conclusies werken.
-
-![Een conclusie met de namen van de gekozen commissieleden](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

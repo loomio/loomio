@@ -1,21 +1,21 @@
 ---
 title: Kerää yksityisiä hakemuksia
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: 12a3c0fb6b0b7139
   enable-private-submissions: 71a16eb3747c3640
   set-up-a-private-submission-process: e5f2676af0aacdac
-  make-a-submission: 21a0b49f31cf693d
+  make-a-submission: 79797873f16eace4
   review-submissions: 4d14d9186d359729
 title_source: e82ab76916d594f4
 title_generated: 3c920e77f6b74870
@@ -76,6 +76,8 @@ Tämän käyttöoikeuden käyttöönotto ei tee ryhmän keskusteluista julkisia.
 ## Lähetä hakemus
 
 Lähettäjä avaa alaryhmän ja valitsee **Uusi ketju**. Loomio näyttää alaryhmän keskustelumallit. Lähettäjä valitsee sopivan mallin, vastaa sen kysymyksiin ja aloittaa keskustelun.
+
+![Ei-jäsenen näkymä suljettuun Youth Scholarships -alaryhmään, jossa näkyy Uusi ketju -painike eikä muiden hakijoiden yksityisiä hakemuksia](non_member_submission_view.png)
 
 Keskustelu kuuluu alaryhmään, ja Loomio lisää lähettäjän kyseiseen ketjuun vieraaksi, ei alaryhmän jäseneksi. Hän voi osallistua omaan ketjuunsa arviointitiimin kanssa, mutta ei näe alaryhmän muita yksityisiä keskusteluja tai hakemuksia.
 

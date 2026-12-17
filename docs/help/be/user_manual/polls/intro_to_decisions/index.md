@@ -1,10 +1,10 @@
 ---
 title: Прапановы і апытанні
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: ce0381c70872b423
   find-the-right-help: 8dea7f9b653ad09d
@@ -27,14 +27,14 @@ generated:
   polls: 79d594e4a95bb7a8
   start-a-proposal-or-poll: 54a005feac135df4
   choose-whether-to-use-a-discussion: 10fe826d2ae30d9e
-  in-a-discussion: 5042e73a84edc3ec
-  without-a-discussion: 488361b070bbede9
+  in-a-discussion: 4044d8438c39f7aa
+  without-a-discussion: 59c1b9845e135f99
   what-happens-next: f6fcadd8e38db8f8
   1-create-it: 889fbfea40eec3e5
   2-voting-opens: 1347977c5fae093c
   3-people-vote: af2f9d013d6b63b7
   4-it-closes: 5def802c9e34f88e
-  5-share-an-outcome: 659adbf16ce03cb9
+  5-share-an-outcome: 2d28b981b4f3b1dd
 title_source: d45b4ba3cb7a27cb
 title_generated: a4b8b420de74cdb5
 ---
@@ -106,7 +106,7 @@ title_generated: a4b8b420de74cdb5
 
 Адкрыйце абмеркаванне, пракруціце да вобласці адказу, выберыце **Пачаць галасаванне** і выберыце шаблон.
 
-![](process_run.png)
+![Панэль «Пачаць галасаванне» ў абмеркаванні з шаблонамі прапаноў і апытанняў](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ title_generated: a4b8b420de74cdb5
 
 Адкрыйце ўкладку **Апытанні** на старонцы групы, выберыце **Новае апытанне** і выберыце шаблон.
 
-![](standalone_poll.png)
+![Укладка «Апытанні» групы All Hands Sailing Club з выдзеленай кнопкай «Новае апытанне»](standalone_poll.png)
 
 Калі вы адначасова ствараеце абмеркаванне і апытанне толькі дзеля галасавання, пазбягайце падвойнага апавяшчэння людзей. Пачніце абмеркаванне без апавяшчэння і скарыстайцеся запрашэннем у апытанне або правядзіце апытанне без абмеркавання.
 
@@ -156,12 +156,8 @@ title_generated: a4b8b420de74cdb5
 
 ### 5. Падзяліцеся высновай
 
-Калі апытанне закрываецца, Loomio просіць адміністратараў тэмы падзяліцца высновай.
-
-![Запыт увесці выснову пасля закрыцця прапановы](outcome_prompt.png)
-
-Выснова паведамляе, якое рашэнне прынята і што адбудзецца далей. Яна паказваецца над вынікамі, таму людзі чытаюць яе першай. Калі вы публікуеце выснову, вы можаце апавясціць людзей. Яны атрымаюць электронны ліст з вынікамі і высновай.
+Калі апытанне закрываецца, Loomio просіць адміністратараў тэмы падзяліцца высновай. Выснова паведамляе, якое рашэнне прынята і што адбудзецца далей. Яна паказваецца над вынікамі, таму людзі чытаюць яе першай. Калі вы публікуеце выснову, вы можаце апавясціць людзей — яны атрымаюць электронны ліст з вынікамі і высновай.
 
 Вы таксама можаце скарыстацца наладай **Дата агляду**. У гэты дзень Loomio нагадае вам перагледзець рашэнне.
 
-![Апублікаваная выснова з датай агляду](outcome_published.png)
+![Апублікаваная выснова для Winter Safety and Racing Protocol з датай агляду](outcome_published.png)

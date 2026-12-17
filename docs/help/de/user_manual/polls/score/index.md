@@ -1,26 +1,26 @@
 ---
 title: Ergebnis
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: 577d9a2a94a5d22d
   when-to-use-score: d5440b2205b3757d
-  example-score-possible-trial-locations: 9c12da9956bf1d7c
-  set-up-the-poll: 564398a21dcb25b0
-  vote: c6be97ac792f49a9
-  read-the-results: 4f8366a792af7663
-  share-an-outcome: 4c675bb310fd3c2a
+  example-score-possible-trial-locations: c10ab2cb955b8937
+  set-up-the-poll: 875a4f6dfca728ed
+  vote: a089e2fb25561baf
+  read-the-results: 1edff6ad83dc5740
+  share-an-outcome: b71e811c06f63479
 title_source: 38e5a46cbc5ad328
 title_generated: cd8e22cf7439433d
 ---
@@ -47,9 +47,9 @@ Lege fest, was der unterste und der oberste Wert der Skala bedeuten, damit alle 
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## Beispiel: mögliche Teststandorte bewerten
+## Beispiel: Regatta-Austragungsorte bewerten
 
-Oatmilk Cooperative wählt Standorte für einen Test mit Mehrwegflaschen aus. Die Mitglieder sollen vier Standorte von 0 (**ungeeignet**) bis 10 (**ideal**) bewerten und dabei die Erreichbarkeit für die Kundschaft, die Personalkapazität, die Lagerung und den Transport zur Abholung berücksichtigen.
+Der All Hands Sailing Club wählt einen Austragungsort für die Spring Inter-Club Regatta aus. Die Mitglieder sollen vier Austragungsorte von 0 (**ungeeignet**) bis 10 (**ideal**) bewerten und dabei Windschutz, Slipanlagenkapazität, Anhängerstellplätze und den Zugang für Zuschauende berücksichtigen.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Oatmilk Cooperative wählt Standorte für einen Test mit Mehrwegflaschen aus. Di
 
 Formuliere eine Frage, die gleichermaßen für jede Option gilt. Füge die zu bewertenden Optionen hinzu, lege die **Niedrigste Bewertung** und die **Höchste Bewertung** fest und erkläre die beiden Endpunkte in den Details. Du kannst eine Beschreibung zu jeder Option hinzufügen, um zu verdeutlichen, was jeweils bewertet werden soll.
 
-![](form.png)
+![Das Formular für die Bewertung mit vier Austragungsorten sowie der niedrigsten und höchsten Bewertung](form.png)
 
 Wähle eine Skala, die Teilnehmende einheitlich anwenden können. Eine Skala von 0–5 lässt sich schnell nutzen; eine Skala von 0–10 ermöglicht feinere Unterscheidungen. Verwende die kürzeste Skala, die zu deiner Frage passt. Ein größerer Wertebereich liefert nicht immer bessere Ergebnisse.
 
@@ -67,9 +67,9 @@ Du kannst anonym abstimmen lassen oder die Optionen in zufälliger Reihenfolge a
 
 ## Abstimmen
 
-Teilnehmende bewegen einen Schieberegler, um jede Option zu bewerten. In diesem Beispiel bewertet die abstimmende Person das Café am Hauptbahnhof mit 8, den Markt am Fluss mit 6, die Mensa der Universität mit 7 und die Büros am Hafen mit 5.
+Teilnehmende bewegen einen Schieberegler, um jede Option zu bewerten. In diesem Beispiel bewertet die abstimmende Person **Sheltered Inner Bay** mit 9, **Outer Harbour Course** mit 7, **East Point Marina** mit 8 und **South Cove Beach** mit 5.
 
-![](voting.png)
+![Bewertung von vier Regatta-Austragungsorten mit Schiebereglern und Hinzufügen einer Begründung zur Stimme](voting.png)
 
 Eine Begründung zur Stimme erklärt, wie die abstimmende Person die Skala angewendet hat. Das hilft der Gruppe zu erkennen, ob eine niedrige Bewertung auf inhaltlichen Bedenken oder auf fehlenden Informationen beruht.
 
@@ -83,9 +83,9 @@ Für jede Option zeigt das Ergebnis:
 - **Bedeuten**: die durchschnittliche Bewertung; und
 - **Abstimmende**: wie viele Personen die Option bewertet haben.
 
-![](results.png)
+![Ergebnis der Bewertung mit Gesamtpunktzahl, durchschnittlicher Bewertung und Anzahl der Abstimmenden für jeden Austragungsort](results.png)
 
-In diesem Beispiel hat das **Café am Hauptbahnhof** mit 7,5 den höchsten Durchschnitt. Die **Büros am Hafen** haben mit 5,25 den niedrigsten Durchschnitt, während der Markt am Fluss und die Mensa der Universität mit jeweils 7 gleichauf liegen. Vier von fünf eingeladenen Personen haben abgestimmt, also fehlt noch eine Antwort.
+In diesem Beispiel hat **Sheltered Inner Bay** mit 8,5 den höchsten Durchschnitt, gefolgt von **Outer Harbour Course** mit 7,5 und **East Point Marina** mit 7, während **South Cove Beach** mit 5,25 den niedrigsten Durchschnitt hat.
 
 Vergleiche die Durchschnittswerte nur, wenn die Optionen von einer ähnlichen Anzahl an Abstimmenden bewertet wurden. Lies die Begründungen zu den Stimmen, bevor du einen kleinen Unterschied als bedeutsam einordnest.
 
@@ -94,5 +94,3 @@ Vergleiche die Durchschnittswerte nur, wenn die Optionen von einer ähnlichen An
 ## Ein Fazit teilen
 
 Teile ein Fazit, wenn die Abstimmung beendet ist. Beschreibe, welche Handlung aus den Bewertungen folgt und wie Gleichstände aufgelöst werden. Unter [Ein Fazit teilen](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) erfährst du, wie Fazits funktionieren.
-
-![Ein Fazit, das den Standort mit der höchsten durchschnittlichen Bewertung auswählt](outcome.png)

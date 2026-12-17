@@ -3,7 +3,7 @@ sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -12,7 +12,7 @@ generated:
   introduction: 32d5b298fadacb6f
   sign-in-with-a-passkey: 777576f1c2b845c8
   sign-in-with-email-and-password: febcf69d1ce7cb0d
-  get-a-sign-in-code: f2534ec1a62653be
+  get-a-sign-in-code: b663c4937e2284a9
   create-an-account: 2fb4d22c28b957ba
   sign-in-with-google: d68b2bc1519a9e5e
   other-loomio-sites: 6f519481ea7f09c6
@@ -20,11 +20,11 @@ generated:
 title: Sisselogimine
 title_source: 824a1d703ce676bb
 title_generated: efe84e7b12daff90
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -60,8 +60,6 @@ Kui sul pole parooli või sa ei mäleta seda, vali selle asemel **Saada mulle ko
 Vali **Saada mulle kood**, sisesta oma e-posti aadress ja esita vorm. Privaatsuse huvides kuvab Loomio sama kinnituse olenemata sellest, kas aadress kuulub mõnele kontole või mitte.
 
 Kui aadress kuulub sinu kontole, saadab Loomio sulle e-postiga kuuekohalise koodi. Naase sisselogimisvormile, sisesta kood ja vali **Logi sisse**. Koodid aeguvad 24 tunni pärast ja neid saab kasutada ainult ühe korra. Kui e-kiri ei saabu, kontrolli oma rämpsposti kausta ja veendu, et sisestasid oma kontoga seotud aadressi.
-
-![Loomio vorm kuuekohalise sisselogimiskoodi sisestamiseks](sign_in_code.png)
 
 Pärast koodiga sisselogimist pakub Loomio sulle võimalust määrata või asendada parool või lisada pääsuvõti, kui sinu brauser seda toetab. Saad selle vahele jätta ja jätkata e-postiga saadetavate koodide kasutamist.
 

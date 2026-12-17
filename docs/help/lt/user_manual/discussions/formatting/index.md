@@ -1,45 +1,45 @@
 ---
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: dea8b16938cf22ad
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: 284e50787edc9e81
-  attach-file: b3d69abdf565d5a0
-  remove-attachments: '9450044140009398'
-  insert-image: f991e25a58182d5a
-  insert-link: fb131bfeb9f71b50
-  insert-emoji: 9db76370c35ced1f
-  headings: b2355d433f66d6a2
-  bold-italicize-strikethrough: '010682a23ed3b202'
-  list: b3d442d866cff2fe
-  numbered-list: 6227bb9719f3c9c1
-  task-list: bbe36fa63325b705
-  colors: 1f5332e72ac1361f
-  align: 82fabd040acfdda7
-  embed-videos-and-webpages: 1f8539286ae03452
-  quote: e64b3880b62fea54
-  code-block: b02cd32d153c24a7
-  divider: 4d18bbd0aca5c1a9
-  add-table: ac8186be2f5711ae
+  introduction: 834a37fee2358f16
+  attach-file: f7204630e36aed5f
+  remove-attachments: 1e6bc0afa1ec0492
+  insert-image: c71c1ef749179779
+  insert-link: cbd08932ce0977bf
+  insert-emoji: 4b6f987427aaa4f0
+  headings: a56a4f5b01ca6a68
+  bold-italicize-strikethrough: e01ebd4bc48bb471
+  list: 7e6c347c1d3b0924
+  numbered-list: 87f7562b5aae6268
+  task-list: 21148a38bd540146
+  colors: 7087e0e6fb0f4880
+  align: f3ff0ac73d7a4655
+  embed-videos-and-webpages: 021626d2a3bc3352
+  quote: 1fdf7e08c740ee0b
+  code-block: f6986aab25fc8f51
+  divider: efa9716ae66bd633
+  add-table: 883b94e5175c2d35
   markdown: 36a16b783a7e7504
   rich-text: b08a7cc16afc0a10
   linking-to-threads-and-groups: e2874572d5650572
@@ -48,8 +48,8 @@ title_source: 29d4198e41d8221a
 title_generated: 43747a41fd55a094
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -61,7 +61,7 @@ Formatavimo juosta rodoma po teksto lauku kaskart, kai pradedi arba redaguoji di
 
 Užvesk žymeklį ant bet kurios piktogramos, kad pamatytum jos pavadinimą.
 
-![](thread_format_bar.png)
+![Išskleista formatavimo įrankių juosta virš suformatuoto buriavimo regatos instruktažo juodraščio su antraštėmis, paryškinimu, sąrašu, citata, lentele ir prisegtu PDF failu](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -69,15 +69,11 @@ Užvesk žymeklį ant bet kurios piktogramos, kad pamatytum jos pavadinimą.
 
 Pasirink sąvaržėlės piktogramą po teksto lauku, kad prisegtum failus iš savo įrenginio.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Pašalinti priedus
 
 Redaguojant pasirink **×** šalia failo pavadinimo, kad jį pašalintum.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -85,7 +81,7 @@ Redaguojant pasirink **×** šalia failo pavadinimo, kad jį pašalintum.
 
 Pasirink **Įterpti paveikslėlį**, kad įkeltum paveikslėlį, arba įklijuok jį tiesiai į redaktorių. Paveikslėlis bus rodomas tavo diskusijoje, apklausoje arba komentare.
 
-![](format_insert_example.png)
+![Diskusijos redaktoriuje įterpta prieblandos buriavimo nuotrauka](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -98,8 +94,6 @@ Gali įterpti nuorodą į bet kurį tinklalapį ar internetinį dokumentą:
 3. Įklijuok URL adresą į lauką **Įterpti nuorodą** ir pasirink **Taikyti**.
 
 Patikrink bet kokio išorinio dokumento bendrinimo leidimus, kad dalyviai galėtų jį atidaryti. Jei po tavo tekstu atsiranda nuorodos peržiūra, gali ją pašalinti.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -125,8 +119,6 @@ Antrajame žingsnyje gali pasirinkti gijos ar grupės viršų arba susiaurinti n
 
 Pasirink šypsenėlės piktogramą, kad pasirinktum jaustuką.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Antraštės
@@ -135,15 +127,11 @@ Naudok **Antraštė 1**, **Antraštė 2** ir **Antraštė 3**, kad suskirstytum 
 
 `H1`–`H3` antraštės gijos kontekste rodomos tiesiogiai šoninėje juostoje **Pereiti į**, o komentarai, kuriuose yra `H1`–`H3` antraštė, automatiškai pridedami į **Pereiti į** kaip etapų nuorodos. Taip pat gali įterpti tiesioginę nuorodą į bet kurią gijos ar grupės aprašymo antraštę – tiesiog įvesk **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Paryškinimas, kursyvas ir perbraukimas
 
 Pažymėk tekstą ir pasirink paryškinimą, kursyvą arba perbraukimą, kad išskirtum ar perbrauktum žodžius.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -151,23 +139,17 @@ Pažymėk tekstą ir pasirink paryškinimą, kursyvą arba perbraukimą, kad iš
 
 Naudok **Sąrašas**, kad sukurtum ženklelių sąrašą.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## Numeruotas sąrašas
 
 Naudok **Numeruotas sąrašas** sunumeruotiems veiksmams ar elementams.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
 ## Užduočių sąrašas
 
 Naudok **Užduočių sąrašas**, kad pridėtum žymimuosius langelius. Rašant užduotį įvesk @paminėjimą, kad priskirtum ją grupės nariui, tada pasirink **Pridėti terminą**, kad nustatytum terminą ir priminimą.
-
-![](format_tasks.png)
 
 Daugiau informacijos rasi puslapyje [Užduočių priskyrimas ir sekimas](/en/user_manual/discussions/tasks/).
 
@@ -177,15 +159,11 @@ Daugiau informacijos rasi puslapyje [Užduočių priskyrimas ir sekimas](/en/use
 
 Naudok **Spalvos**, kad paryškintum pažymėtą tekstą.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## Lygiavimas
 
 Lygiuok tekstą kairėje, centre arba dešinėje.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -196,7 +174,7 @@ Palaikomus vaizdo įrašus ir tinklalapius gali įterpti visur, kur rodoma forma
 1. Nukopijuok vaizdo įrašo arba tinklalapio URL.
 2. Pasirink **Įterpti vaizdo įrašą**, įklijuok URL ir pasirink **Taikyti**.
 
-![](format_embed.png)
+![Įterpimo dialogo langas su įvestu vaizdo įrašo URL virš formatavimo juostos](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -209,15 +187,11 @@ Palaikomus vaizdo įrašus ir tinklalapius gali įterpti visur, kur rodoma forma
 
 Naudok **Citata**, kad išskirtum citatą arba atkreiptum dėmesį į svarbų tekstą.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Kodo blokas
 
 Naudok **Kodo blokas**, kad parodytum kodą arba iš anksto suformatuotą tekstą.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -225,15 +199,11 @@ Naudok **Kodo blokas**, kad parodytum kodą arba iš anksto suformatuotą tekst�
 
 Naudok **Skirtukas**, kad tarp skyrių įterptum horizontalią liniją.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## Pridėti lentelę
 
 Įterpk lentelę ir naudok lentelės valdiklius eilutėms bei stulpeliams pridėti arba pašalinti.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 

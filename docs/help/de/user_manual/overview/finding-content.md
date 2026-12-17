@@ -1,25 +1,25 @@
 ---
 title: Inhalte finden
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 4e633afc9317ad6a
-  search: 663c403a2489c3b3
-  search-tips: 3d2b4bc4a815281d
+  search: cd658a97381e1c8c
+  search-tips: 894a1dd8ffb14e89
   filter-discussions: 240229452f3319ca
-  category-tags: 16c35b05fd9e217e
+  category-tags: 17469be5ff016d37
   unread-discussions: 063d952d11984c92
   polls-awaiting-your-vote: 8e1f6f28d2b2eb00
   bookmarks: a201a11614eaf8a1
@@ -37,11 +37,9 @@ Loomio bietet mehrere Möglichkeiten, Diskussionen und Entscheidungen in all dei
 
 ## Suche
 
-![](search_button.png)
+Wähle das Symbol **Suchen** in der Filterleiste unter **Alle Gruppen**, auf einer Gruppenseite oder auf der Profilseite einer Person, um direkt zu suchen, ohne die Seite zu verlassen. Gib ein Wort oder eine Wortgruppe ein – etwa **regatta** –, um hervorgehobene Ergebnisse direkt in der Liste zu sehen. Wähle **×** (oder drücke Escape), um die Suche zu schließen und zur vollständigen Liste zurückzukehren.
 
-Wähle das Symbol **Suchen** in der Filterleiste unter **Alle Gruppen**, auf einer Gruppenseite oder auf der Profilseite einer Person, um direkt zu suchen, ohne die Seite zu verlassen. Gib ein Wort oder eine Wortgruppe ein – etwa **bottle** –, um hervorgehobene Ergebnisse direkt in der Liste zu sehen. Wähle **×** (oder drücke Escape), um die Suche zu schließen und zur vollständigen Liste zurückzukehren.
-
-![](search_strategy.png)
+![Inline-Suchergebnisse mit hervorgehobenen Treffern für regatta in Gruppen-Threads](search_strategy.png)
 
 Die Suche richtet sich nach der geöffneten Seite und den aktiven Filtern:
 
@@ -56,7 +54,7 @@ Die Suche unter **Threads** oder **Aktivität** findet Diskussionstitel, Kontext
 ### Tipps zur Suche
 
 - Beginne mit einem oder zwei konkreten Wörtern aus dem Titel oder Inhalt.
-- Die Suche berücksichtigt Wortanfänge, sodass ein Wortteil wie **bott** auch **bottle** finden kann.
+- Die Suche berücksichtigt Wortanfänge, sodass ein Wortteil wie **regat** auch **regatta** finden kann.
 - Wenn eine Suchanfrage nur wenige Ergebnisse liefert, gleicht die Suche kleinere Rechtschreibfehler aus.
 - Kombiniere die Suche mit den Filtern **Untergruppen**, **Direkt** oder **Schlagwörter** in der Filterleiste oder nutze das Menü für den Inhaltstyp (**Alle Inhalte**, **Threads**, **Kommentare**, **Abstimmungen**, **Abstimmungsbeiträge**, **Fazits**), das während der Suche erscheint.
 - Standardmäßig werden die Ergebnisse mit **Neueste** zuerst sortiert. Nutze das Sortiermenü unter den Ergebnissen, um zu **Bester Treffer** oder **Älteste** zu wechseln.
@@ -73,7 +71,7 @@ Auf der Seite **Threads** einer Gruppe kannst du Threads nach Sperrstatus, ungel
 
 Schlagwörter bündeln zusammengehörige Diskussionen, Abstimmungen, Fazits und Kommentare unter Bezeichnungen, die deine Gruppe wählt, etwa für ein Projekt, ein Team oder einen Arbeitsbereich.
 
-![](tags.png)
+![Filter-Dropdown für Kategorie-Schlagwörter mit den Schlagwörtern von All Hands Sailing Club](tags.png)
 
 Wähle unter **Threads**, **Abstimmungen** oder **Aufgaben** ein Schlagwort aus, um Beiträge mit diesem Schlagwort anzuzeigen. Wähle innerhalb einer Diskussion ein Schlagwort in der Seitenleiste aus, um passende Kommentare, Abstimmungen oder Fazits zusammen mit den Beiträgen anzuzeigen, auf die sie antworten.
 

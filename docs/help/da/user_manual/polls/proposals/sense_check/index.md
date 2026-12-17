@@ -2,27 +2,27 @@
 sections:
   introduction: f4e966c7f8b138c9
   when-to-use-sense-check: c70985229c659d2f
-  example-check-a-trial-plan: 8055cad3418b4bb7
-  set-up-the-proposal: 8106c7ab17a225e6
-  vote: 2440e2649ed1ff05
-  read-the-results: 9cac8b6f7c7de36f
-  share-an-outcome: b05f9f889a838d47
+  example-check-a-trial-plan: 523ef3bb3bf27ff7
+  set-up-the-proposal: 5a762137d82012f8
+  vote: 48d05442c6f7c886
+  read-the-results: 15a2ed12a5243eaa
+  share-an-outcome: 489fead0aba2a4bb
 generated:
   introduction: d9ae04d8fc5e3b9e
   when-to-use-sense-check: 8be0a98919ad2f45
-  example-check-a-trial-plan: 1a1ab2453fa1461c
-  set-up-the-proposal: d9cf11dc70c96484
-  vote: 7a438b86d9894730
-  read-the-results: 2e6a3d406f008b33
-  share-an-outcome: 5d58441c9ce89b4b
+  example-check-a-trial-plan: a6c701086b677213
+  set-up-the-proposal: d1e19fd7fd5a9bfe
+  vote: c487fb467353e2fb
+  read-the-results: 6ea3b272ddcf3934
+  share-an-outcome: 7508985d659d518d
 title: Stemningstjek
 title_source: e9ac5b767e01ae7b
 title_generated: 05c2aacf75032f7d
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/sense_check/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ Betragt ikke **Ser godt ud** som en formel godkendelse, medmindre gruppen udtryk
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Eksempel: afprøv en forsøgsplan
+## Eksempel: tjek et udkast til en sikkerhedsprotokol
 
-Oatmilk Cooperative har udarbejdet et udkast til et forsøg med returflasker. Kooperativet gennemfører et stemningstjek for at finde ud af, om tidsplanen for indsamling, kontrollen af flaskernes rengøring og planen for rapportering er klar til den endelige gennemgang.
+All Hands Sailing Club har udarbejdet et udkast til en protokol for vinterkapsejlads og sikkerhed på vandet. Klubben gennemfører et stemningstjek for at finde ud af, om reglerne for redningsbåde, VHF-kravene og vindgrænserne er klar til formel godkendelse.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -58,15 +58,13 @@ Oatmilk Cooperative har udarbejdet et udkast til et forsøg med returflasker. Ko
 
 Beskriv, hvor langt idéen er nået, og hvordan tilbagemeldingerne vil blive brugt. Behold svarenes standardbetydninger, eller rediger dem, så de passer til gruppens sprogbrug. Angiv et lukketidspunkt, der giver tilstrækkelig tid til at revidere planen.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Stem
 
 Deltagerne vælger det svar, der bedst afspejler deres nuværende holdning, og forklarer, hvad der er klar, eller hvad der bør ændres. En nyttig begrundelse giver forslagets forfatter noget konkret at handle på.
 
-![](../proposal_sense_check_voting.png)
+![Afstemningsformular til stemningstjek for udkastet til protokollen for vintersikkerhed og kapsejlads](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -74,12 +72,10 @@ Deltagerne vælger det svar, der bedst afspejler deres nuværende holdning, og f
 
 Diagrammet viser antallet og andelen af stemmer for hvert svar. Læs både begrundelserne og fordelingen: En enkelt velbegrundet bekymring kan kræve opmærksomhed, selv når de fleste deltagere vælger **Ser godt ud**.
 
-![](../proposal_sense_check_results.png)
+![Resultat af stemningstjek og vælgernes begrundelser med fokus på skipperdækning til rednings-RIB](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Del en konklusion
 
 Del en konklusion, når stemningstjekket er lukket. Opsummer de ændringer, gruppen vil foretage, eller skriv, at idéen er klar til næste trin i beslutningsprocessen. Se [Del en konklusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for at læse om, hvordan konklusioner fungerer.
-
-![En konklusion, der siger, at planen vil blive revideret før den endelige gennemgang](outcome.png)

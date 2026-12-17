@@ -3,7 +3,7 @@ sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -12,7 +12,7 @@ generated:
   introduction: e36083f3b171dc95
   sign-in-with-a-passkey: 6659cde0f4c531a3
   sign-in-with-email-and-password: a845f1a16434b937
-  get-a-sign-in-code: 64a41d8632211a31
+  get-a-sign-in-code: b5a0cf1a7916b182
   create-an-account: 6d32a3f0b94a10fe
   sign-in-with-google: 5167ad66a0b49aa1
   other-loomio-sites: 75552801febcc614
@@ -20,11 +20,11 @@ generated:
 title: Log ind
 title_source: 824a1d703ce676bb
 title_generated: 7ee8bd85146cc299
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -60,8 +60,6 @@ Hvis du ikke har en adgangskode eller ikke kan huske den, skal du vælge **Send 
 Vælg **Send mig en kode**, indtast din e-mailadresse, og indsend formularen. For at beskytte dit privatliv viser Loomio den samme bekræftelse, uanset om adressen er knyttet til en konto eller ej.
 
 Hvis adressen er knyttet til din konto, sender Loomio dig en sekscifret kode via e-mail. Gå tilbage til loginformularen, indtast koden, og vælg **Log ind**. Koder udløber efter 24 timer og kan kun bruges én gang. Hvis e-mailen ikke kommer frem, skal du tjekke din spammappe og sikre dig, at du har indtastet den e-mailadresse, der er knyttet til din konto.
-
-![Loomios formular til indtastning af en sekscifret loginkode](sign_in_code.png)
 
 Når du har logget ind med en kode, tilbyder Loomio at oprette eller ændre din adgangskode eller tilføje en adgangsnøgle, hvis din browser understøtter adgangsnøgler. Du kan springe dette over og fortsætte med at bruge koder sendt via e-mail.
 

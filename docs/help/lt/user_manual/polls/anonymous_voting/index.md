@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 4273570553ae26be
-  how-anonymous-voting-protects-voters: aab7af55c5bbf376
-  while-voting-is-open: 1b5b5f59ab090110
+  how-anonymous-voting-protects-voters: f9c6be8c62ba713e
+  while-voting-is-open: acd5c89a62f35fe8
   votes-cannot-be-changed: ef13382e9084667e
   why-anonymous-votes-do-not-have-reasons: '0964036291bf4edd'
   results-and-exports: d33ac52d1bf4d899
-  participation-verification: 747fd709821b0374
+  participation-verification: 10fe1ea2d9bc961f
   reminders: e5344614e9b52224
   what-coordinators-and-administrators-can-see: 53c9d4baf88e32f0
   limits-of-anonymous-voting: 425abf69b9c9f182
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 98df6e37cb94228b
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,6 +70,8 @@ Anoniminėje apklausoje saugomi du atskiri įrašų rinkiniai:
 
 Šis atskyrimas įvyksta išsaugant balsą – jis nesiremia vien tik vardų paslėpimu sąsajoje.
 
+![Nustatymas „Anoniminis balsavimas“ skiltyje „Daugiau nustatymų“ kuriant apklausą](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Kol vyksta balsavimas
@@ -83,6 +85,8 @@ Kai kas nors balsuoja:
 - nesukuriamas joks balsavimo įvykis, pranešimas, el. laiškas, komentaras ar veiklos įrašas;
 - pateikus balsą, pasirinkimų kopija negrąžinama; ir
 - ekrane tik patvirtinama, kad balsas užfiksuotas.
+
+![Atvira anoniminė apklausa, patvirtinanti, kad tavo balsas užfiksuotas, o rezultatai paslėpti iki uždarymo](anonymous_vote_recorded.png)
 
 Dalyvavimo įraše nesaugomas tikslus laikas, kada asmuo balsavo, o pateikti balsai nėra rikiuojami pagal pateikimo laiką.
 
@@ -121,6 +125,8 @@ Uždarytos anoniminės apklausos negalima vėl atidaryti.
 Uždarius anoniminę apklausą, kiekvienas, galintis matyti jos rezultatus, gali matyti, kas dalyvavo. Kol vyksta balsavimas, to nemato niekas.
 
 Pasirink **Peržiūrėti balsus**, kad pamatytum sąrašą. Jame visada rodoma, kas turėjo teisę balsuoti, ir niekada nerodoma, kaip ar kada kas nors balsavo. Tai, ar kiekvienas asmuo balsavo, rodoma tik tuo atveju, jei dalyvavo pakankamai žmonių: bent apklausos kvorumas (jei nustatytas), kitu atveju – bent pusė teisę turinčių balsuotojų, ir niekada ne mažiau nei trys balsai.
+
+![Dalyvavimo sąrašas „Peržiūrėti balsus“ uždarytoje anoniminėje apklausoje, rodantis teisę turinčius balsuotojus neatskleidžiant jų pasirinkimų](anonymous_view_votes.png)
 
 Grupės nariai ir apklausos balsuotojai taip pat mato, kada kiekvienas asmuo prisijungė prie grupės ir kas jį pakvietė. Grupės administratoriai taip pat mato el. pašto adresus, kad galėtų atskirti žmones tuo pačiu vardu.
 

@@ -1,18 +1,18 @@
 ---
 title: Аб'яднаць рахункі
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: e7f55ae152b54d5d
-  start-the-merge: 3e3ed9b42f437ccb
+  start-the-merge: d51fa1610f015af1
   verify-the-account-you-want-to-keep: 5f88125db97271f5
   what-happens-after-the-merge: 420afba4d0767960
 title_source: 3f284252b3814ab3
@@ -42,9 +42,6 @@ title_generated: c12614f92525e548
 1. Увайдзіце ў **рахунак, які трэба выдаліць**.
 2. Адкрыйце бакавую панэль і выберыце сваё імя, каб адкрыць **Налады карыстальніка**.
 3. Выберыце **Аб'яднаць рахункі**.
-
-![Дзеянні з профілем з вылучаным пунктам «Аб'яднаць рахункі»](merge_accounts_profile.png)
-
 4. Увядзіце адрас электроннай пошты **рахунку, які трэба захаваць**, і выберыце **Адправіць ліст з пацвярджэннем**. Дзеля прыватнасці Loomio заўсёды паказвае аднолькавае пацвярджэнне і завяршае ваш сеанс. Калі рахунак з такім адрасам існуе, Loomio адпраўляе на гэты адрас ліст з пацвярджэннем.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

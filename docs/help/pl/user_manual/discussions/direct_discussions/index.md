@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: d1ce7d764ecb03dc
+  introduction: 0074e7484fbc1caa
   contacting-someone-via-a-direct-discussion: 927ca5493d5c852d
 title: Dyskusje bezpośrednie
 title_source: ccfab058f1f7c146
 title_generated: 63fac171f8bd4df6
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ Dodaj osoby lub adresy e-mail w polu **Zaproś**, aby wybrać, kto może przegl�
 
 Dyskusje bezpośrednie obsługują te same komentarze, ankiety i narzędzia formatowania co dyskusje grupowe. Sprawdzają się w prywatnych rozmowach lub przy pracy nad wersjami roboczymi, gdy podgrupa jest zbędna.
 
-![Formularz dyskusji bezpośredniej bez wybranej grupy, z osobą Samira Patel w polu Zaproś](direct-discussion-example.png)
+![Formularz dyskusji bezpośredniej bez wybranej grupy, z osobą Ryan Tane w polu Zaproś](direct-discussion-example.png)
 
 Otwórz **Wszystkie grupy** i wybierz **Bezpośrednie** w widoku **Wątki** (lub wybierz liczbę bezpośrednich wątków na karcie **Wątki**), aby zobaczyć swoje dyskusje bezpośrednie. Następnie wybierz **Nowy wątek**, aby rozpocząć dyskusję bezpośrednią. Możesz też otworzyć **Osoby** w widoku **Wszystkie grupy** i wybrać **Bezpośredni wątek** obok imienia i nazwiska danej osoby.
 

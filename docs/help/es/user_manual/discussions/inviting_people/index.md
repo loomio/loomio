@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 8d980f1e68b016f8
-  open-invite-people: d016a42b0d817452
-  choose-an-audience: 89aae75865f21adc
-  check-your-recipients: a3921a153d915f5b
+  open-invite-people: 1a5e50be797a2208
+  choose-an-audience: 7c80b428cea99f20
+  check-your-recipients: 3360c4b291c94405
   invite-by-name-or-email: b379abac3d212bf4
   guest-access: 7b7306a90e1d4e0b
   send-invitations-and-notifications: 416f5ea04bc6fce3
@@ -21,9 +21,9 @@ title: Invitar personas
 title_source: b926eb8921d85971
 title_generated: 375e4845e20bc598
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -38,8 +38,6 @@ Invita a personas para llamar su atención sobre una discusión o dar acceso a i
 ## Abre Invitar personas
 
 Selecciona **Invitar personas** en la barra lateral derecha del hilo para abrir **Gestionar los miembros del hilo**.
-
-![Invitar personas en la barra lateral del hilo](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Selecciona el nombre de tu grupo para notificar a sus miembros sobre la discusi�
 
 Al seleccionar otro grupo, invitas a sus miembros a esta discusión. Las personas que no pertenecen al grupo de la discusión se añaden como invitadas: pueden leer y participar en este hilo sin unirse al grupo ni ver sus otras discusiones privadas.
 
-Por ejemplo, el subgrupo **Bottle Trial Board** puede invitar a su grupo principal, **Oatmilk Cooperative**, a discutir la prueba de las botellas. Los miembros de la cooperativa que no pertenecen al comité se incorporan como invitados solo a ese hilo.
+Por ejemplo, el subgrupo **Committee** puede invitar a su grupo principal, **All Hands Sailing Club**, a revisar el protocolo de seguridad invernal. Los miembros del club que no pertenecen al comité se incorporan como invitados solo a ese hilo.
 
-![El grupo principal Oatmilk Cooperative seleccionado para una invitación a una discusión de Bottle Trial Board, con el número de destinatarios y un mensaje que pide a todos que revisen el plan](thread_invite_parent_group.png)
+![El grupo principal All Hands Sailing Club seleccionado para una invitación a una discusión de Committee, con el número de destinatarios y el mensaje de invitación](thread_invite_parent_group.png)
 
 ### Invita a delegados
 
@@ -80,7 +78,7 @@ Selecciona una sala de chat conectada para publicar la invitación a través de 
 
 Después de elegir un grupo o canal, comprueba el número de destinatarios debajo del campo. Selecciona el nombre del grupo para mostrar las personas que lo componen y, después, selecciona **×** junto a cualquier persona que quieras excluir. Esto no la elimina de su grupo ni le quita el acceso que ya tiene.
 
-![Los destinatarios del grupo principal desglosados en Samira Patel y Alex Morgan, con un control para eliminar junto a cada nombre](thread_invite_expand.png)
+![Los destinatarios del grupo principal desglosados en miembros individuales del club, con un control para eliminar junto a cada nombre](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

@@ -1,23 +1,23 @@
 ---
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: 62f6f2c10f0ad1a2
+  introduction: f885af156f0dd17f
   preventing-unauthorized-emails: eca5e4056477761e
 title: E-mailová adresa
 title_source: f2488fd4ef4adbc6
 title_generated: 80d515880691eb37
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
-# Pošli e-mail a založ vlákno ve své skupině
+# E-mailová adresa skupiny
 
 Každá skupina v Loomiu má vlastní e-mailovou adresu. Na tuto adresu můžeš poslat nebo přeposlat e-mail a založit tak nové vlákno ve skupině.
 

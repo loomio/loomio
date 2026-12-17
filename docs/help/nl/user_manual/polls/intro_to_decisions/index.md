@@ -1,10 +1,10 @@
 ---
 title: Voorstellen en peilingen
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 9bb60268cce6ac50
   find-the-right-help: 7a05568733abc13d
@@ -27,14 +27,14 @@ generated:
   polls: 37d2e5ee24516fd9
   start-a-proposal-or-poll: f4f95d92b1d2fd2f
   choose-whether-to-use-a-discussion: 57d69d563484b146
-  in-a-discussion: e6fc8c4ce50f1403
-  without-a-discussion: ad5940df4c42a6ad
+  in-a-discussion: 220c7ec5c30719bf
+  without-a-discussion: 4746e265d7a491e7
   what-happens-next: 73b669d773048305
   1-create-it: '00008b55bb4ba4f6'
   2-voting-opens: 6a19bea367ce4846
   3-people-vote: f041319603b1d179
   4-it-closes: 43427f8eebb60999
-  5-share-an-outcome: b0e6115cca7ebd97
+  5-share-an-outcome: '09dde4a261724d39'
 title_source: d45b4ba3cb7a27cb
 title_generated: 95457704989e4140
 ---
@@ -106,7 +106,7 @@ Start een losse peiling wanneer de discussie al ergens anders heeft plaatsgevond
 
 Open de discussie, scrol naar het antwoordveld, selecteer **Start een stemming** en kies een sjabloon.
 
-![](process_run.png)
+![Het paneel Start een stemming binnen een discussie met voorstel- en peilingsjablonen](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Open de discussie, scrol naar het antwoordveld, selecteer **Start een stemming**
 
 Open het tabblad **Peilingen** op de groepspagina, selecteer **Nieuwe peiling** en kies een sjabloon.
 
-![](standalone_poll.png)
+![Het tabblad Peilingen van All Hands Sailing Club met de knop Nieuwe peiling gemarkeerd](standalone_poll.png)
 
 Als je tegelijk een discussie en een peiling aanmaakt alleen om mensen te laten stemmen, voorkom dan dat mensen twee meldingen krijgen. Start de discussie zonder mensen een melding te sturen en gebruik de uitnodiging voor de peiling, of start de peiling zonder discussie.
 
@@ -156,12 +156,8 @@ De peiling sluit automatisch op het sluitingstijdstip. Een thread admin kan de p
 
 ### 5. Deel een conclusie
 
-Wanneer de peiling sluit, vraagt Loomio de thread admins om een conclusie te delen.
-
-![De vraag om een conclusie in te voeren nadat een voorstel is gesloten](outcome_prompt.png)
-
-De conclusie beschrijft welk besluit is genomen en wat er daarna gebeurt. Ze verschijnt boven het resultaat, zodat mensen haar als eerste lezen. Wanneer je de conclusie publiceert, kun je mensen op de hoogte stellen. Ze ontvangen een e-mail met het resultaat en de conclusie.
+Wanneer de peiling sluit, vraagt Loomio de thread admins om een conclusie te delen. De conclusie beschrijft welk besluit is genomen en wat er daarna gebeurt. Ze verschijnt boven het resultaat, zodat mensen haar als eerste lezen. Wanneer je de conclusie publiceert, kun je mensen op de hoogte stellen. Ze ontvangen een e-mail met het resultaat en de conclusie.
 
 Je kunt ook een **Beoordelingsdatum** instellen. Op die datum herinnert Loomio je eraan om het besluit te beoordelen.
 
-![Een gepubliceerde conclusie met een beoordelingsdatum](outcome_published.png)
+![Een gepubliceerde conclusie voor het Winter Safety and Racing Protocol met een beoordelingsdatum](outcome_published.png)

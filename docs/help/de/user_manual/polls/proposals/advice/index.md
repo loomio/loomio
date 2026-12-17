@@ -1,26 +1,26 @@
 ---
 title: Beratung
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/advice/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 8dc34b3e25e4b55f
   when-to-use-advice: d98ed1affd9abbd3
-  example-choose-a-washing-supplier: d7d3c4402b975296
-  set-up-the-proposal: e93938cfa0895f27
-  vote: e076d476b50d1445
-  read-the-results: 937eff4c74abcc79
-  share-an-outcome: 1f762148d1f18b1d
+  example-choose-a-washing-supplier: c7aefa08eb787354
+  set-up-the-proposal: 4f3bdc3adc5fdbc2
+  vote: f36bc7b9a2cc5ea6
+  read-the-results: a9bffb22e03729ff
+  share-an-outcome: 505028b56f490626
 generated:
   introduction: a9b0d1c7e7ea4852
   when-to-use-advice: a615710ce70538ff
-  example-choose-a-washing-supplier: 0fe51c67426a9fc7
-  set-up-the-proposal: af0c3ea130251900
-  vote: 1533edac47e1fc4b
-  read-the-results: e0cca6487b5a4fe2
-  share-an-outcome: 1f2498f636ae750f
+  example-choose-a-washing-supplier: db28f5c6277ac190
+  set-up-the-proposal: 52f8705b9bb4a485
+  vote: 1bd2dc039cd56617
+  read-the-results: d49a3f2bfcac954c
+  share-an-outcome: 5d0371b87793b36e
 title_source: 305f5e5463e18d7f
 title_generated: f92b7f5d5139aca3
 ---
@@ -43,9 +43,9 @@ Bei Beratung geht es nicht darum, eine Entscheidung durch Stimmen zu genehmigen.
 
 <!-- translation-section: example-choose-a-washing-supplier -->
 
-## Beispiel: einen Reinigungsdienst auswählen
+## Beispiel: eine Fachkraft für Bootsmotoren auswählen
 
-Die für den Betrieb zuständige Person bei Oatmilk Cooperative muss einen Reinigungsdienst auswählen. Sie bittet um Rat zu Kapazität, Nachweisen zur Lebensmittelsicherheit, Wasserverbrauch, Reaktionszeiten und Unterstützung.
+Die für Sicherheit und Bootsplatz zuständige Person beim All Hands Sailing Club muss eine Fachkraft für Bootsmotoren auswählen, um die Außenborder der Rettungs-RIBs vor dem Winter zu warten. Sie bittet um Rat zu Bearbeitungszeiten, Garantieleistungen, Ersatzteilverfügbarkeit und Stundensätzen.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Die für den Betrieb zuständige Person bei Oatmilk Cooperative muss einen Reini
 
 Beschreibe die Entscheidung, benenne die entscheidende Person und füge die Informationen hinzu, die Teilnehmende benötigen. Lade Menschen ein, die betroffen sind oder relevantes Wissen haben. Mit den voreingestellten Optionen können Teilnehmende Rat geben oder sich enthalten.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Abstimmen
 
 Teilnehmende wählen **Beratung** aus und nennen eine konkrete Empfehlung, ein Risiko, eine Frage oder eine relevante Erfahrung. Sie können sich enthalten, wenn sie keinen hilfreichen Beitrag haben.
 
-![](../proposal_advice_voting.png)
+![Abstimmungsformular für Beratung, das Vereinsmitglieder nach Fachkräften für Bootsmotoren für die Außenborder der Rettungs-RIBs fragt](../proposal_advice_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Teilnehmende wählen **Beratung** aus und nennen eine konkrete Empfehlung, ein R
 
 Das Diagramm zeigt, wer geantwortet hat. Die inhaltlichen Beiträge zu einem Beratungsvorschlag stehen jedoch in den Begründungen. Achte auf Rahmenbedingungen, Übereinstimmungen und widersprüchliche Empfehlungen, statt die häufigste Antwort als Entscheidung zu behandeln.
 
-![](../proposal_advice_results.png)
+![Ergebnisse der Beratung mit schriftlichen Empfehlungen der Schiffsführenden des Vereins, der Kassenführung und der Trainingsleitung](../proposal_advice_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Ein Fazit teilen
 
 Wenn der Vorschlag beendet ist, teilt die entscheidende Person ein Fazit. Darin steht, was sie entschieden hat und wie der Rat die Entscheidung beeinflusst hat. Unter [Ein Fazit teilen](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) erfährst du, wie Fazits funktionieren.
-
-![Ein Fazit, das den ausgewählten Reinigungsdienst und den berücksichtigten Rat nennt](outcome.png)

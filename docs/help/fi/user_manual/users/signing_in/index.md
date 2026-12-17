@@ -1,15 +1,15 @@
 ---
 title: Kirjautuminen
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: 92ba641c336f6816
   sign-in-with-a-passkey: ec5475cd71056467
   sign-in-with-email-and-password: 4067ca61b5bba88b
-  get-a-sign-in-code: 679e68d4f4cd7676
+  get-a-sign-in-code: e1fddd97ba1fa3fe
   create-an-account: 38bbe6ce8fd43930
   sign-in-with-google: f2be9c3604c670fe
   other-loomio-sites: cf3d0d5ca9e7ae81
@@ -60,8 +60,6 @@ Jos sinulla ei ole salasanaa tai et muista sitä, valitse sen sijaan **Lähetä 
 Valitse **Lähetä minulle koodi**, syötä sähköpostiosoitteesi ja lähetä lomake. Yksityisyyden suojaamiseksi Loomio näyttää saman vahvistuksen riippumatta siitä, kuuluuko osoite jollekin tilille.
 
 Jos osoite kuuluu tilillesi, Loomio lähettää sinulle sähköpostitse kuusinumeroisen koodin. Palaa kirjautumislomakkeeseen, syötä koodi ja valitse **Kirjaudu sisään**. Koodit vanhenevat 24 tunnin kuluttua, ja niitä voi käyttää vain kerran. Jos sähköposti ei saavu, tarkista roskapostikansiosi ja varmista, että syötit tiliisi liitetyn osoitteen.
-
-![Loomion lomake kuusinumeroisen kirjautumiskoodin syöttämiseen](sign_in_code.png)
 
 Kun olet kirjautunut sisään koodilla, Loomio ehdottaa salasanan asettamista tai vaihtamista tai pääsyavaimen lisäämistä, jos selaimesi tukee pääsyavaimia. Voit ohittaa ehdotuksen ja jatkaa sähköpostitse lähetettyjen koodien käyttöä.
 

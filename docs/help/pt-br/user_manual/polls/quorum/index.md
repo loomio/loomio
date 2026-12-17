@@ -1,16 +1,16 @@
 ---
 title: Quórum
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 885a154beca10592
-  example-scenario: 2c4be2012a2bcba4
+  introduction: 1fbd8870fffa4778
+  example-scenario: 3d9a26fb11dffb60
 generated:
-  introduction: f097a054398fae54
-  example-scenario: f078ed0ff3efab0d
+  introduction: 39d7c8a61679fc2e
+  example-scenario: 0a153bb4271d7b84
 title_source: 18ed8b6c5ab90343
 title_generated: 87368b7c44ece4c1
 ---
@@ -21,7 +21,7 @@ title_generated: 87368b7c44ece4c1
 
 O quórum é a porcentagem mínima de eleitores aptos a votar que devem participar para que uma enquete seja aprovada. Use esse recurso quando seu processo de decisão exigir um nível mínimo de participação.
 
-Com a [votação ponderada](/en/user_manual/polls/weighted_voting), o quórum usa os pesos dos votos. Por exemplo, Jamie tem peso `2`, Samira tem peso `1` e Alex tem peso `1`. Se apenas Jamie votar, a participação corresponde à metade do peso total dos votos dos eleitores aptos a votar. Se Samira também votar, a participação chega a 75 por cento, atingindo um quórum de 60 por cento.
+Com a [votação ponderada](/en/user_manual/polls/weighted_voting), o quórum usa os pesos dos votos. Por exemplo, Mateo tem peso `2`, Ryan tem peso `1` e Jo tem peso `1`. Se apenas Mateo votar, a participação corresponde à metade do peso total dos votos dos eleitores aptos a votar. Se Ryan também votar, a participação chega a 75 por cento, atingindo um quórum de 60 por cento.
 
 Ao criar uma enquete, abra **Mais configurações** e informe a porcentagem exigida em **Quorum**. Deixe o campo em branco quando não houver exigência de quórum.
 
@@ -35,22 +35,14 @@ Se uma enquete for encerrada sem atingir o quórum, o Loomio mostra que o quóru
 
 ## Exemplo de cenário
 
-A Cooperativa Oatmilk está discutindo um teste de seis semanas com garrafas retornáveis e precisa aprovar o orçamento do teste.
+O All Hands Sailing Club está votando a alocação de US$ 2.800 da Reserva de Regatas do Clube para o Campeonato Costeiro Regional.
 
-Jamie seleciona **Iniciar uma votação**, escolhe um modelo de proposta e preenche o título, os detalhes, as opções, a duração e as configurações dos eleitores.
+Mateo seleciona **Iniciar uma votação**, escolhe um modelo de proposta, preenche o título, os detalhes, as opções e a duração, e limita a votação aos cinco membros do comitê responsáveis pelo financiamento das regatas. Como o clube exige 60 por cento de participação para gastos da reserva, Mateo informa **60** em **Quorum**, em **Mais configurações**, e inicia a proposta.
 
-![O título, os detalhes, as opções, a duração e as configurações dos eleitores da proposta](proposal-options.png)
-
-Jamie limita a votação às cinco pessoas responsáveis pelo orçamento do teste. Como a cooperativa exige 60 por cento de participação para decisões importantes, Jamie informa **60** em **Quorum** e inicia a proposta.
-
-Antes que alguém vote, o painel de resultados mostra que o quórum ainda não foi atingido.
-
-![Nenhum voto registrado e o quórum de 60 por cento ainda não atingido](pie-chart-0.png)
-
-Jamie concorda e Samira discorda. O gráfico é atualizado, mas a participação de dois dos cinco eleitores aptos a votar corresponde a apenas 40 por cento, então o quórum ainda não foi atingido.
+Mateo e Ryan concordam. O gráfico é atualizado, mas a participação de dois dos cinco eleitores aptos a votar corresponde a apenas 40 por cento, então o quórum ainda não foi atingido.
 
 ![Dois dos cinco votos registrados e o quórum ainda não atingido](pie-chart-40.png)
 
-Alex então concorda. Três dos cinco eleitores aptos a votar participaram, atingindo o quórum de 60 por cento. A exigência agora aparece com uma marca de seleção verde. Jamie pode encerrar a enquete antecipadamente ou aguardar os demais eleitores.
+Jo então concorda. Três dos cinco eleitores aptos a votar participaram, atingindo o quórum de 60 por cento. A exigência agora aparece com uma marca de seleção verde. Mateo pode encerrar a enquete antecipadamente ou aguardar os demais eleitores.
 
 ![Três dos cinco votos registrados e o quórum de 60 por cento atingido](pie-chart-60.png)

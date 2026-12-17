@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 4954f230783c435b
+  introduction: 8a85a1a39d61a8f3
   simple-poll: '08030d69618879cd'
   score-poll: c3e3b9bf3bfec216
   dot-vote: 42dd4932b4cd55d1
@@ -18,11 +18,11 @@ generated:
 title: Ankiety
 title_source: 996729458535904a
 title_generated: 4229f500a2f4fed1
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -30,6 +30,8 @@ translated:
 # Ankiety
 
 Ankiety zbierają wybory, oceny, przydziały punktów, rankingi, informacje o dostępności lub głosy w wyborach. Wybierz metodę głosowania w zależności od tego, co uczestnicy mają wyrazić i jak planujesz wykorzystać rezultat. Użyj [propozycji](/en/user_manual/polls/proposals/), gdy uczestnicy mają ustosunkować się do stwierdzenia lub proponowanego działania.
+
+![Karta Ankiety w oknie wyboru szablonu pokazująca opcje: Wybór, Ocena, Podział, Ranking, Wybór terminu, Wydarzenie i Wybory STV](poll_templates_list.png)
 
 | Co chcesz zrobić | Metoda | Jak ustalany jest rezultat |
 | --- | --- | --- |

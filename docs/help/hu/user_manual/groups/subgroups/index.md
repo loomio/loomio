@@ -1,34 +1,32 @@
 ---
 title: Alcsoportok
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: c656e4398a0d0fef
-  add-a-subgroup: 2dafbed21d147c02
+  introduction: 49a0477eb751de0d
+  add-a-subgroup: 611b2bae38f79aeb
   subgroup-settings: 737225cc4bebe7e8
-  privacy: d66210a7ca87eb23
+  privacy: 07ec94be54263e88
   permissions: b6dfa2fbf71913f7
-  find-subgroups: 92ec11a817df2b5a
-  invite-to-a-subgroup: 9c672e9470b07ca1
+  find-subgroups: 227cfafaa888bf28
+  invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 20d279d47f1f0b49
+  administer-a-subgroup: 3d9e2879dbac796b
   delete-a-subgroup: 4cc93cd908d342b9
-  how-people-join: 4ea34789d1a261fd
 generated:
-  introduction: 4bb8687343ab3cc4
-  add-a-subgroup: be04db95f67489d8
+  introduction: 95390c7a9180484d
+  add-a-subgroup: c43e0d9000a1b7cb
   subgroup-settings: 16d3adb394b9f23e
-  privacy: a1fc74869109bc25
+  privacy: 560cbb8108d326c8
   permissions: 76698e8be0416225
-  find-subgroups: ae34809edcf0937b
-  invite-to-a-subgroup: ec9a1adcd878e697
+  find-subgroups: d41acce3b1fe142e
+  invite-to-a-subgroup: 4b81dae652d09006
   simultaneously-invite-people-to-subgroups-and-parent-group: 0c8a1c0aeb7bc140
-  administer-a-subgroup: fedb7e6901066a4e
+  administer-a-subgroup: 8a45b0df88fa5033
   delete-a-subgroup: 1324bdab8fa5319f
-  how-people-join: 8bd71e845fc91b42
 title_source: 9f81e728f70cae3e
 title_generated: a74a4851d37bc4f2
 ---
@@ -37,11 +35,7 @@ title_generated: a74a4851d37bc4f2
 
 # Alcsoportok
 
-Az alcsoportok segítenek a szülőcsoporton belül egyes csapatok vagy témák köré szervezni a beszélgetéseket és a tagokat. Egy szervezet például a következőkhöz hozhat létre alcsoportokat:
-
-- Vezetőtestület
-- Munkacsapat vagy projektcsoport
-- Egy téma, például stratégia vagy tanulás
+Az alcsoportok saját, külön teret biztosítanak a bizottságoknak, vezetőtestületeknek vagy munkacsapatoknak egy szülőcsoporton belül. Használj **alcsoportot**, ha egy csapatnak saját taglistára vagy adatvédelmi határra van szüksége; használj [kategóriacímkéket](/en/user_manual/discussions/tags) az olyan témák rendszerezéséhez, amelyeket a csoportban mindenki láthat, vagy [kijelölt szavazókat](/en/user_manual/groups/delegated_voters), ha mindenki együtt beszélget, de csak egy részük szavaz.
 
 Az alcsoportok ugyanúgy működnek, mint a többi csoport, és a legtöbb funkciójuk és beállításuk is megegyezik. Valaki tagja lehet egy alcsoportnak, például a vezetőtestületnek, anélkül, hogy a szülőcsoportnak is tagja lenne.
 
@@ -54,13 +48,9 @@ Az alcsoportok ugyanúgy működnek, mint a többi csoport, és a legtöbb funkc
 
 Alcsoport létrehozásához nyisd meg a szülőcsoportod oldalát, válaszd ki az oldalsávban az **Új alcsoport** lehetőséget, adj meg egy nevet, válaszd ki az adatvédelmi beállítást, majd válaszd **Az alcsoport indítása** lehetőséget.
 
-![Új alcsoport gomb az Oatmilk Cooperative oldalsávjában](subgroups-sidebar.png)
+![Új alcsoport létrehozására szolgáló űrlap a Race and Safety Team számára](subgroups_new.png)
 
-![Új alcsoport létrehozására szolgáló űrlap a csomagolási munkacsoporthoz](subgroups_new.png)
-
-Ha elkészült az alcsoport, [hívj meg embereket](/en/user_manual/groups/inviting_people), hogy csatlakozzanak hozzá. Az alcsoport [profilját](/en/user_manual/groups/settings/profile), [adatvédelmi beállításait](/en/user_manual/groups/settings/privacy), valamint [szerepköreit és engedélyeit](/en/user_manual/groups/settings/permissions) az alcsoport oldalán található **Beállítások** menüpontban módosíthatod.
-
-![Csoportbeállítások szerkesztése művelet a csomagolási munkacsoportban](subgroups_edit_group_settings.png)
+Ha elkészült az alcsoport, [hívj meg embereket](/en/user_manual/groups/member_management), hogy csatlakozzanak hozzá. Az alcsoport [profilját](/en/user_manual/groups/settings/profile), [adatvédelmi beállításait](/en/user_manual/groups/settings/privacy), valamint [szerepköreit és engedélyeit](/en/user_manual/groups/settings/permissions) az alcsoport oldalán található **Beállítások** menüpontban módosíthatod.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -70,26 +60,9 @@ Ha elkészült az alcsoport, [hívj meg embereket](/en/user_manual/groups/inviti
 
 ### Adatvédelem
 
-Válaszd ki, hogy kik találhatják meg az alcsoportot és olvashatják a szálait:
+Az alcsoportok ugyanazokat az adatvédelmi és csatlakozási lehetőségeket támogatják, mint a szülőcsoportok (a teljes leírásokért lásd: [Csoport adatvédelme](/en/user_manual/groups/settings/privacy)), valamint egy kizárólag az alcsoportokra jellemző beállítást is: **Látható a szülőcsoport számára**, amelynél a szülőcsoport tagjai megtalálhatják az alcsoportot, miközben annak szálai privátak maradnak az alcsoport tagjai és a meghívott vendégek számára.
 
-| Adatvédelem | Ki találhatja meg | Ki olvashatja a szálait |
-| --- | --- | --- |
-| **Nyitott** | Bárki | Bárki |
-| **Zárt** | Bárki | Az alcsoport tagjai és a meghívott vendégek |
-| **Látható a szülőcsoport számára** | A szülőcsoport és az alcsoport tagjai | Az alcsoport tagjai és a meghívott vendégek |
-| **Titkos** | Az alcsoport meghívott tagjai | Az alcsoport tagjai és a meghívott vendégek |
-
-Az **A szülőcsoport tagjai láthatják a privát szálakat** engedély azt is lehetővé teszi, hogy a szülőcsoport tagjai csatlakozás nélkül olvassák az alcsoport szálait.
-
-Ha a szülőcsoport privát, az alcsoportoknál csak a **Látható a szülőcsoport számára** vagy a **Titkos** beállítás választható. A részletekért olvasd el [a csoportok adatvédelméről szóló útmutatót](/en/user_manual/groups/settings/privacy).
-
-<!-- translation-section: how-people-join -->
-
-### Hogyan csatlakoznak az emberek?
-
-Válaszd ki, [hogyan csatlakoznak az emberek](/en/user_manual/groups/settings/privacy#how-people-join) az alcsoport létrehozásakor vagy a **Beállítások** > **A csoportbeállítások szerkesztése** > **Adatvédelem** résznél.
-
-![Az alcsoport adatvédelmi és csatlakozási beállításai](subgroups_privacy_settings.png)
+Ha a szülőcsoport privát, az alcsoportok csak a **Látható a szülőcsoport számára** vagy a **Titkos** beállítással működhetnek. Az alcsoport adatvédelmi vagy csatlakozási szabályait bármikor módosíthatod a **Beállítások → Adatvédelem** menüpontban.
 
 <!-- translation-section: permissions -->
 
@@ -105,13 +78,13 @@ Kapcsold be **A szülőcsoport tagjai láthatják a privát szálakat** beállí
 
 Válaszd ki a szülőcsoportod nevét az oldalsávban az alcsoportjainak megtekintéséhez. A szülőcsoport **Szálak**, **Szavazások**, **Tagok**, **Fájlok**, **Feladatok** és **Könyvjelzők** oldalain az **Alcsoportok** szűrővel válthatsz a **Csak ez a csoport**, **Alcsoportjaim** és **Összes alcsoport** lehetőségek között, vagy közvetlenül egy alcsoporthoz ugorhatsz.
 
-![Az Oatmilk Cooperative alcsoportjai az oldalsávban](subgroups_find_subgroups.png)
+![Az All Hands Sailing Club alcsoportjai az oldalsávban](subgroups_find_subgroups.png)
 
 <!-- translation-section: invite-to-a-subgroup -->
 
 ## Meghívás alcsoportba
 
-Ugyanúgy [hívhatsz meg embereket egy alcsoportba](/en/user_manual/groups/inviting_people), mint egy szülőcsoportba. Ha már tagjai a szülőcsoportnak vagy egy másik alcsoportnak, amelynek te is tagja vagy, írd be a nevüket, vagy válaszd ki az adott csoportot, majd bontsd ki a csoportot az egyes emberekre, és távolítsd el azokat, akiket nem szeretnél meghívni.
+Ugyanúgy [hívhatsz meg embereket egy alcsoportba](/en/user_manual/groups/member_management), mint egy szülőcsoportba. Ha már tagjai a szülőcsoportnak vagy egy másik alcsoportnak, amelynek te is tagja vagy, írd be a nevüket, vagy válaszd ki az adott csoportot, majd bontsd ki a csoportot az egyes emberekre, és távolítsd el azokat, akiket nem szeretnél meghívni.
 
 <!-- translation-section: simultaneously-invite-people-to-subgroups-and-parent-group -->
 
@@ -127,11 +100,10 @@ Amikor a szülőcsoportod **Tagok** lapján a **Meghív** lehetőséget választ
 
 Az alcsoportoknak lehetnek saját csoportadminjaik, akik eltérhetnek a szülőcsoport adminjaitól.
 
-A szülőcsoport adminja bármelyik nem titkos alcsoporthoz csatlakozhat, és az alcsoport adminjává teheti magát. Ez a titkos alcsoportokra nem vonatkozik. A részletekért olvasd el [az alcsoportok kezeléséről szóló útmutatót](/en/user_manual/groups/member_management#managing-subgroups).
+A szülőcsoport adminja bármelyik nem titkos alcsoporthoz csatlakozhat, és az alcsoport adminjává teheti magát. Válaszd a **Csoporthoz csatlakozás** lehetőséget az alcsoport oldalán, majd nyisd meg a neved melletti műveletek menüt a **Tagok** lapon, és válaszd az **Admin** lehetőséget.
 
-![Csatlakozás a csoporthoz gomb egy zárt alcsoportban](member_join_subgroup.png)
-
-![Adminná tétel művelet a szülőcsoport egyik adminja számára](member_make_admin.png)
+>[!Note]
+>Ez nem vonatkozik a [**Titkos** alcsoportokra](#privacy).
 
 <!-- translation-section: delete-a-subgroup -->
 

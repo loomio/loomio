@@ -2,27 +2,27 @@
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: 59234d3dbda717c3
   when-to-use-consensus: e0c27e83e6ae52f1
-  example-adopt-a-bottle-return-standard: 2d29b1ceb13439b2
-  set-up-the-proposal: 7b002f67bfc1c588
-  vote: 90b8ea17d4085201
-  read-the-results: 3229f69a2697af60
-  share-an-outcome: 4f5149007a6f76ef
+  example-adopt-a-bottle-return-standard: 2e94d573e634d555
+  set-up-the-proposal: 5e8a50c64f2381fd
+  vote: 70099349bba1f376
+  read-the-results: bbe65e590911e533
+  share-an-outcome: 754e87b1a1be9f92
 title: Consens
 title_source: 8abe09bf65aefdb8
 title_generated: d445b605b35d1435
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,9 +43,9 @@ El consens sol requerir una discussió i l'elaboració de la proposta abans de v
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Exemple: adoptar una norma de retorn d'ampolles
+## Exemple: adoptar una política de protecció del club
 
-La cooperativa Oatmilk ha elaborat una norma que cobreix els dipòsits, la recollida, el rentat, els registres de seguretat alimentària i la presentació d'informes. Com que tots els equips la faran servir, la cooperativa busca el consens abans d'adoptar-la.
+El club de vela All Hands ha redactat un Codi de conducta i Política de protecció de joves que inclou entrenadors, oficials de regata, patrons, i pares i mares. Com que vincula tots els membres, el club busca el consens abans d'adoptar-lo.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ La cooperativa Oatmilk ha elaborat una norma que cobreix els dipòsits, la recol
 
 Exposa l'acord complet que es planteja i afegeix enllaços a la informació de suport. Explica cada resposta, especialment la diferència entre estar en desacord i bloquejar. Deixa prou temps per a preguntes i esmenes.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Vota
 
 Els participants trien la resposta que reflecteix la seva posició i expliquen els interessos o les preocupacions que la motiven. El motiu d'un bloqueig ha d'indicar per què adoptar la proposta vulneraria una necessitat fonamental o un principi acordat.
 
-![](../proposal_consensus_voting.png)
+![Formulari de votació per consens per adoptar el Codi de conducta i Política de protecció de joves d'All Hands](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Els participants trien la resposta que reflecteix la seva posició i expliquen e
 
 El gràfic mostra la distribució de les respostes. Revisa tots els motius de desacord i de bloqueig; el consens és un procés per resoldre preocupacions, no només per comptar els vots a favor.
 
-![](../proposal_consensus_results.png)
+![Resultats del consens que mostren suport i un desacord constructiu que demana una persona de contacte independent per a la protecció](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Comparteix una conclusió
 
 Quan es tanqui la proposta, comparteix una conclusió. Si el grup ha arribat a un acord, deixa constància de l'acord final i de qui se'n responsabilitza. Si no, indica què es revisarà i quan el grup reprendrà la proposta. Consulta [Comparteix una conclusió](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) per saber com funcionen les conclusions.
-
-![Una conclusió que indica que no s'ha arribat a un consens i que es revisarà la norma](outcome.png)

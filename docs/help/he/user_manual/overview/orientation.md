@@ -1,30 +1,30 @@
 ---
 title: סיור קצר
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
+  group-page: 827b8f02bbbb4e12
   tabs: 86954790e9ef59f7
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: d71bbbd8a059f5db
+  all-groups: 580fda3e4cc7311d
 generated:
   introduction: 0630cb9eb8337956
-  group-page: ffa4f214978f72c9
+  group-page: 8144973c0f77519d
   tabs: a62b8b32b3d9eecc
-  sidebar: '058a35547e7d39b0'
-  user-settings: fca0f24d1add33b4
-  notifications: 63fb02fe3f851240
+  sidebar: 99ce91394501b3c7
+  user-settings: d604dd306e0cc648
+  notifications: 0754b90b1f977a2a
   what-to-do-next: f0b31faa552ccb51
   mobile-navigation: 04ea8e5c875ad7f1
-  all-groups: 30b6e16364b94303
+  all-groups: 9e3b46e639c026e2
 title_source: c41a33370cd580dd
 title_generated: 5352bebcbe636bfe
 ---
@@ -41,7 +41,7 @@ title_generated: 5352bebcbe636bfe
 
 עמוד הבית של הקבוצה מתאר את הקבוצה ומקשר לפעילות שלה.
 
-![](group_example.png)
+![עמוד הבית של קבוצת All Hands Sailing Club עם כרטיסי ניווט ורשימת שרשורים](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -65,7 +65,7 @@ title_generated: 5352bebcbe636bfe
 
 כדי לראות את העבודה בכל הקבוצות שאליהן משויכים, יש לבחור ב**כל הקבוצות** בסרגל הצד. העמוד משתמש באותם כרטיסי ניווט כמו עמוד קבוצה: **שרשורים** (כולל שרשורים שלא נקראו ושרשורים ישירים), **סקרים**, **אנשים** (מדריך אנשים שניתן לחפש בו, הכולל אנשים החולקים קבוצות משותפות ומציג מי היו מחוברים לאחרונה), **קבצים**, **משימות** ו**סימניות**.
 
-![](all_groups.png)
+![לוח הבקרה של כל הקבוצות המציג שרשורים מ-All Hands Sailing Club ומתת־הקבוצות שלה](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ title_generated: 5352bebcbe636bfe
 
 כדי לפתוח את סרגל הצד, יש להשתמש בכפתור התפריט (**☰**) שבפינה השמאלית העליונה במחשב, או בסרגל הניווט התחתון בנייד.
 
-![](sidebar.png)
+![סרגל הצד השמאלי המציג את כל הקבוצות, את All Hands Sailing Club ואת תת־הקבוצות שלה](sidebar.png)
 
 בסרגל הצד ניתן לעבור בין **כל הקבוצות**, הקבוצות ותת־הקבוצות שאליהן משויכים, וליצור קבוצה או תת־קבוצה חדשה. כשסרגל הצד סגור, יש לבחור בשם הקבוצה (או ב**כל הקבוצות**) בראש העמוד כדי לעבור בין קבוצות או ליצור קבוצה חדשה. סרגל הצד כולל גם קישורים למדריך למשתמש ולתמיכה.
 
@@ -83,8 +83,6 @@ title_generated: 5352bebcbe636bfe
 
 יש לבחור בשם המופיע בסרגל הצד כדי לפתוח את **הגדרות משתמש**.
 
-![](user_settings_sidebar.png)
-
 בהגדרות המשתמש ניתן לערוך את הפרופיל, לשנות את הגדרות ההתראות, לבחור ערכת נושא (בהירה, כהה או לפי מערכת ההפעלה), לנהל את הסיסמה, את מפתחות הגישה ואת הגישה ל-API, למזג חשבונות, להתנתק, או להשבית ולמחוק את החשבון.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ title_generated: 5352bebcbe636bfe
 
 יש לבחור בסמל הפעמון שבפינה הימנית העליונה במחשב, או בסרגל הניווט התחתון בנייד, כדי לפתוח את ההתראות בתוך היישום. כאשר יש התראות שלא נקראו, מופיע סימון על הסמל.
 
-![](../users/email_settings/in_app_notifications.png)
+![תפריט נפתח של התראות בתוך היישום המציג דיון חדש, הזמנה להצבעה ואזכור](../users/email_settings/in_app_notifications.png)
 
 למידע על התראות בתוך היישום, העדפות דוא״ל והגדרות התראות לקבוצות ולדיונים, ניתן לעיין בעמוד [התראות](/en/user_manual/users/email_settings).
 

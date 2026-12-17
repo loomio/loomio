@@ -1,18 +1,18 @@
 ---
 title: Anoniem stemmen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: abf0e5bc4894efeb
-  how-anonymous-voting-protects-voters: da88cb1f0dff4836
-  while-voting-is-open: 7a99bc1a77852698
+  how-anonymous-voting-protects-voters: 30cd5b9363cec01b
+  while-voting-is-open: bd10e0784a4142cd
   votes-cannot-be-changed: 103c65b001448bca
   why-anonymous-votes-do-not-have-reasons: 06aaae08f7750ba3
   results-and-exports: f9d8880aec3794da
-  participation-verification: 0fa269306e839fa7
+  participation-verification: d0f809a02a8d4655
   reminders: 34717b18d320ebb6
   what-coordinators-and-administrators-can-see: fcf15decc17ad31f
   limits-of-anonymous-voting: 6cb2569de703f312
@@ -70,6 +70,8 @@ Er is geen gedeelde identificatiecode die deze gegevens met elkaar verbindt. Ing
 
 Deze scheiding vindt plaats wanneer de stem wordt opgeslagen en berust niet op alleen het verbergen van namen in de interface.
 
+![De instelling Anoniem stemmen onder Meer instellingen bij het aanmaken van een peiling](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Terwijl stemmen mogelijk is
@@ -83,6 +85,8 @@ Wanneer iemand stemt:
 - wordt er geen stemgebeurtenis, melding, e-mail, reactie of activiteit aangemaakt;
 - wordt er na het indienen geen kopie van de gemaakte keuzes teruggegeven; en
 - bevestigt het scherm alleen dat de stem is geregistreerd.
+
+![Een open anonieme peiling die bevestigt dat je stem is geregistreerd, met resultaten verborgen tot sluiting](anonymous_vote_recorded.png)
 
 De deelnamegegevens bevatten niet het exacte tijdstip waarop iemand heeft gestemd en ingediende stemmen worden niet op het tijdstip van indiening gesorteerd.
 
@@ -121,6 +125,8 @@ Een anonieme peiling kan na het sluiten niet worden heropend.
 Nadat een anonieme peiling is gesloten, kan iedereen die het resultaat kan zien ook zien wie heeft deelgenomen. Niemand kan dit zien zolang stemmen mogelijk is.
 
 Selecteer **Bekijk stemmen** om de lijst te zien. Deze toont altijd wie mocht stemmen en toont nooit hoe of wanneer iemand heeft gestemd. Of elke persoon heeft gestemd, wordt alleen getoond als genoeg mensen hebben deelgenomen: minstens het quorum van de peiling (als dat is ingesteld), anders minstens de helft van de stemgerechtigde kiezers, en altijd minstens drie stemmen.
+
+![De deelnamelijst Bekijk stemmen bij een gesloten anonieme peiling met stemgerechtigde kiezers zonder hun keuzes te onthullen](anonymous_view_votes.png)
 
 Groepsleden en de kiezers van de peiling zien ook wanneer elke persoon lid werd van de groep en wie die persoon heeft uitgenodigd. Groepsadmins zien ook e-mailadressen om mensen met dezelfde naam te kunnen onderscheiden.
 

@@ -1,37 +1,37 @@
 ---
 title: Gestionar a los votantes
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: 28ec353f803df4bd
-  invite-people-to-vote-in-a-poll: 106f50583a08b864
+  invite-people-to-vote-in-a-poll: 7ea3be886c11759b
   invite-guests-or-experts: 063cc835f3cba79c
   engage-people-while-a-poll-is-running: b524cdc8a75e01c8
   add-voters-to-the-poll: bf6b70de91a4d7c4
   remove-people-from-the-poll: 60676c00ca535afe
   remind-people-to-vote: 047d633620bd6abc
-  view-notification-history: 37bb209abc12973d
+  view-notification-history: c002cfc79710b50e
   close-early: ebc5ee74c335a60a
   reopen: 20d595d6750615ad
-  choose-an-audience: 613f07196d4e6d7e
-  check-your-recipients: fb67f02b64d4b40e
+  choose-an-audience: 2592a15f0a220899
+  check-your-recipients: b2730a1d4d8e6508
   send-the-invitations: 3e46a901c85e96c1
 title_source: 10858faa0464257e
 title_generated: e9c1bdb2e9300008
@@ -54,8 +54,6 @@ Usa **Gestionar a los votantes** para dar a las personas derecho a votar e invit
 
 Después de iniciar una encuesta con **Solo para personas seleccionadas**, se abre automáticamente **Gestionar a los votantes**. También puedes abrirlo seleccionando **Gestionar a los votantes** en la encuesta.
 
-![El botón Gestionar a los votantes en la parte inferior de una encuesta](proposal_after_start.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ### Elige a quién invitar
@@ -74,15 +72,13 @@ En un [hilo directo](/en/user_manual/discussions/direct_discussions), la lista o
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Selecciona un conjunto de destinatarios para invitar a esas personas juntas. Por ejemplo, al seleccionar **Oatmilk Cooperative**, se incluyen todas las personas de ese grupo. También puedes seleccionar una sala de chat conectada para publicar allí la invitación; publicar en una sala de chat no añade a sus miembros como votantes.
+Selecciona un conjunto de destinatarios para invitar a esas personas juntas. Por ejemplo, al seleccionar **All Hands Sailing Club**, se incluyen todas las personas de ese grupo. También puedes seleccionar una sala de chat conectada para publicar allí la invitación; publicar en una sala de chat no añade a sus miembros como votantes.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Comprueba quién está incluido
 
 Después de seleccionar un conjunto de destinatarios, el campo muestra su nombre y cuántas personas están incluidas. Comprueba esta cifra antes de enviar la invitación.
-
-![Oatmilk Cooperative seleccionado, con el número de destinatarios debajo del campo](proposal_invite_members.png)
 
 Selecciona el nombre del conjunto de destinatarios para desplegar la lista de personas. Después puedes seleccionar **×** junto a una persona para excluirla de esta invitación. Esto no la elimina del grupo.
 
@@ -144,7 +140,7 @@ Selecciona **Recordar ** en la encuesta, elige los destinatarios (como **Persona
 
 Abre el menú de tres puntos (**⋯**) de la encuesta y selecciona **Historial de notificaciones** para ver quién recibió una invitación, cuándo se envió cada invitación y si se leyó, cuando esa información esté disponible.
 
-![Historial de notificaciones que muestra los destinatarios de una invitación a una encuesta](../../discussions/notifying_people/poll_notification_example.png)
+![Historial de notificaciones que muestra los destinatarios de una invitación a una encuesta](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

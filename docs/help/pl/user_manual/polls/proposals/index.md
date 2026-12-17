@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 1c35c2dfa00ef9f8
-  choose-a-proposal-template: a86e2013bd3724f0
+  choose-a-proposal-template: fcada73036be0d5e
   other-proposal-templates: 72190f84286a47dd
   proposal-records: 385ac032d0333e75
 title: Propozycje
 title_source: 834cfc1ee23734e1
 title_generated: 92319f29f19ac856
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,7 +38,7 @@ Ta sekcja pomoże ci wybrać domyślne szablony propozycji Loomio i z nich korzy
 | [Zgoda](consent/) | Czy można bezpiecznie tego spróbować, czy istnieje uzasadniony sprzeciw? | Grupa podejmuje decyzje w procesie zgody |
 | [Konsensus](consensus/) | Jakie jest twoje stanowisko wobec tej propozycji? | Grupa dąży do wspólnego porozumienia |
 
-![](proposal_templates_list.png)
+![Wybór szablonów propozycji pokazujący szablony Sondowanie nastrojów, Rada, Zgoda i Konsensus](proposal_templates_list.png)
 
 Wybierz szablon, którego opcje odpowiedzi pasują do pytania, na które potrzebujesz odpowiedzi. Strona każdego szablonu opisuje jego zastosowania, konfigurację, formularz oddawania głosu i wyniki.
 

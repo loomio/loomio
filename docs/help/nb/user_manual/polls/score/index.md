@@ -2,27 +2,27 @@
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: ce7d1db7267a28df
   when-to-use-score: 7ed29b1787ce28b2
-  example-score-possible-trial-locations: 318559c3911268c3
-  set-up-the-poll: 78571efeee5991db
-  vote: b27f00ea50158e0b
-  read-the-results: 2157812b4eedd1a5
-  share-an-outcome: e4c2db8c589fc996
+  example-score-possible-trial-locations: a0f8dcaff4d0f40f
+  set-up-the-poll: be0e33af471bdaa9
+  vote: d3bdcd51996bae9a
+  read-the-results: e336f22178f976b4
+  share-an-outcome: 62a124f7ffd13646
 title: Poeng
 title_source: 38e5a46cbc5ad328
 title_generated: 27991aa297a60bf1
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,17 +47,17 @@ Definer hva den laveste og høyeste verdien på skalaen betyr, slik at alle tolk
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## Eksempel: gi poeng til mulige steder for et forsøk
+## Eksempel: gi poeng til regattasteder
 
-Oatmilk Cooperative skal velge steder for et forsøk med returflasker. Medlemmene blir bedt om å gi fire steder poeng fra 0 (**uegnet**) til 10 (**ideelt**), med tanke på tilgjengelighet for kunder, bemanningskapasitet, lagring og transport ved innsamling.
+All Hands Sailing Club skal velge et vertssted for Spring Inter-Club Regatta. Klubben ber medlemmene om å gi fire steder poeng fra 0 (**uegnet**) til 10 (**ideelt**), med tanke på ly for vinden, kapasitet ved båtrampen, tilhengerparkering og tilgang for tilskuere.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Sett opp avstemningen
 
-Still ett spørsmål som gjelder likt for alle alternativene. Legg til det som skal vurderes, angi **Minste poengsum** og **Høyeste poengsum**, og forklar skalaens endepunkter i detaljene. Du kan legge til en forklaring av hvert alternativ for å tydeliggjøre hva vurderingen skal omfatte.
+Still ett spørsmål som gjelder likt for alle alternativene. Legg til det som skal vurderes, angi **Laveste poengsum** og **Høyeste poengsum**, og forklar skalaens endepunkter i detaljene. Du kan legge til en forklaring av hvert alternativ for å tydeliggjøre hva vurderingen skal omfatte.
 
-![](form.png)
+![Skjemaet for poengavstemning som viser fire steder samt laveste og høyeste poengsum](form.png)
 
 Velg en skala deltakerne kan bruke konsekvent. En skala fra 0 til 5 er rask å bruke; en skala fra 0 til 10 gir rom for finere nyanser. Bruk den korteste skalaen som passer til spørsmålet ditt – et større spenn gir ikke alltid bedre resultat.
 
@@ -67,9 +67,9 @@ Du kan bruke anonym stemmegivning eller vise alternativene i tilfeldig rekkeføl
 
 ## Stem
 
-Deltakerne flytter en glidebryter for å gi hvert alternativ poeng. I dette eksemplet gir velgeren Central Station cafe 8 poeng, Riverside market 6 poeng, University food court 7 poeng og Harbour offices 5 poeng.
+Deltakerne flytter en glidebryter for å gi hvert alternativ poeng. I dette eksemplet gir velgeren **Sheltered Inner Bay** 9 poeng, **Outer Harbour Course** 7 poeng, **East Point Marina** 8 poeng og **South Cove Beach** 5 poeng.
 
-![](voting.png)
+![Poenggivning av fire regattasteder med glidebrytere og en stemmebegrunnelse](voting.png)
 
 En stemmebegrunnelse forklarer hvordan velgeren brukte skalaen. Det hjelper gruppen med å avgjøre om en lav poengsum skyldes en reell bekymring eller manglende informasjon.
 
@@ -83,9 +83,9 @@ For hvert alternativ viser resultatet:
 - **Gjennomsnitt**: gjennomsnittlig poengsum; og
 - **Velgere**: hvor mange som ga alternativet poeng.
 
-![](results.png)
+![Resultat av poengavstemning som viser totalt antall poeng, gjennomsnittlig poengsum og antall velgere for hvert sted](results.png)
 
-I dette eksemplet har **Central Station cafe** det høyeste gjennomsnittet på 7,5. **Harbour offices** har det laveste gjennomsnittet på 5,25, mens Riverside market og University food court ligger likt på 7. Fire av fem inviterte har stemt, så ett svar mangler fortsatt.
+I dette eksemplet har **Sheltered Inner Bay** det høyeste gjennomsnittet på 8,5, etterfulgt av **Outer Harbour Course** på 7,5 og **East Point Marina** på 7, mens **South Cove Beach** har det laveste gjennomsnittet på 5,25.
 
 Sammenlign bare gjennomsnitt når alternativene har omtrent like mange velgere. Les stemmebegrunnelsene før du legger vekt på en liten forskjell.
 
@@ -94,5 +94,3 @@ Sammenlign bare gjennomsnitt når alternativene har omtrent like mange velgere. 
 ## Del en konklusjon
 
 Del en konklusjon når avstemningen lukkes. Si hvilke handlinger som følger av poengsummene, og hvordan eventuelle poenglikheter avgjøres. Se [Del en konklusjon](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for å lese hvordan konklusjoner fungerer.
-
-![En konklusjon som velger stedet med høyest gjennomsnittlig poengsum](outcome.png)

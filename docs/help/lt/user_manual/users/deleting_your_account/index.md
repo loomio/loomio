@@ -2,19 +2,19 @@
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: ad48f3d3cb521025
   what-does-delete-account-mean: 1e0153b13cfc80fd
-  to-delete-your-account-entirely: 52e83fe20b7813e0
+  to-delete-your-account-entirely: 5e6f5f9c483ff4ed
 title: Paskyros ištrynimas
 title_source: 26a117d6f45e95e8
 title_generated: fdd6d90e0ead578a
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -44,13 +44,10 @@ Daugiau informacijos apie tai, kaip „Loomio“ tvarko tavo duomenis, rasi mūs
 
 1. Prisijunk prie Loomio.
 2. Šoninėje juostoje pasirink savo vardą, kad atidarytum skiltį **Naudotojo nustatymai**. Jei šoninė juosta uždaryta, atidaryk ją meniu mygtuku (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. Skiltyje **Išjungti arba ištrinti** pasirink **Ištrinti paskyrą**.
 
-![](delete_user.png)
+![Puslapis „Naudotojo nustatymai“, kuriame skiltyje „Išjungti arba ištrinti“ paryškinta parinktis „Ištrinti paskyrą“](delete_user.png)
 
 4. Patvirtink, kad nori visam laikui ištrinti savo paskyrą.
 
-![](permanently_delete_account.png#width-80)
+![Patvirtinimo dialogo langas, skirtas visam laikui ištrinti Loomio paskyrą](permanently_delete_account.png#width-80)

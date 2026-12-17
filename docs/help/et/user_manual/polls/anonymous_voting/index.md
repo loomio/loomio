@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 0377e063b99be85e
-  how-anonymous-voting-protects-voters: 12a3d2b3ca0c6eeb
-  while-voting-is-open: 7ce4b24dba42fae6
+  how-anonymous-voting-protects-voters: 4a2b3b320b5afd95
+  while-voting-is-open: 1db35bc0ba0d3002
   votes-cannot-be-changed: 4a0cd268957e24bb
   why-anonymous-votes-do-not-have-reasons: 373151905e1f4eed
   results-and-exports: 34865ea599d7095c
-  participation-verification: f442406c6fc8c997
+  participation-verification: b754fba1ac8ed55c
   reminders: 42a673fb0ec9711e
   what-coordinators-and-administrators-can-see: a0105b80b71d0d8f
   limits-of-anonymous-voting: 527b9fc609935d5c
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: eef0f924cd215439
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,6 +70,8 @@ Neid kirjeid ei ühenda ükski ühine ID. Esitatud häältest jäetakse välja k
 
 See eraldamine toimub hääle salvestamisel – see ei tugine pelgalt nimede peitmisele kasutajaliideses.
 
+![Seade Anonüümne hääletamine jaotises Rohkem seadeid hääletuse loomisel](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Kuni hääletamine on avatud
@@ -83,6 +85,8 @@ Kui keegi hääletab:
 - ei looda ühtegi hääletussündmust, teavitust, e-kirja, kommentaari ega tegevuskirjet;
 - pärast esitamist ei tagastata tema valikute koopiat; ja
 - ekraanil kinnitatakse ainult, et tema hääl on salvestatud.
+
+![Avatud anonüümne hääletus, mis kinnitab sinu hääle salvestamist, tulemused peidetud kuni sulgemiseni](anonymous_vote_recorded.png)
 
 Osalemiskirje ei salvesta täpset aega, millal inimene hääletas, ja esitatud hääli ei järjestata esitamise aja järgi.
 
@@ -121,6 +125,8 @@ Anonüümset hääletust ei saa pärast sulgemist uuesti avada.
 Pärast anonüümse hääletuse sulgemist näeb igaüks, kellel on õigus tulemusi näha, kes hääletusel osales. Kuni hääletamine on avatud, ei näe seda keegi.
 
 Loendi vaatamiseks vali **Vaata hääli**. See näitab alati, kellel oli õigus hääletada, ega näita kunagi, kuidas või millal keegi hääletas. Info selle kohta, kas iga inimene hääletas, kuvatakse ainult siis, kui osales piisavalt inimesi: vähemalt hääletuse kvoorumi jagu (kui see on määratud), vastasel juhul vähemalt pooled hääleõiguslikest hääletajatest, kuid mitte kunagi vähem kui kolm häält.
+
+![Suletud anonüümse hääletuse osalejate loend Vaata hääli, mis näitab hääleõiguslikke hääletajaid ilma nende valikuid avaldamata](anonymous_view_votes.png)
 
 Grupi liikmed ja hääletuse hääletajad näevad ka seda, millal iga inimene grupiga liitus ja kes ta kutsus. Grupi administraatorid näevad ka e-posti aadresse, et eristada samanimelisi inimesi.
 

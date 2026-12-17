@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 4526320029ca0268
-  save-a-bookmark: 3855beff6126a218
-  view-your-bookmarks: 36d441a4ada6425f
+  save-a-bookmark: ce63e187b8cae1a1
+  view-your-bookmarks: 23a3dde1be726288
   remove-a-bookmark: 5e66cedf4b86c3fa
 generated:
   introduction: cfd22fc93d0beeaf
-  save-a-bookmark: 52ef6f2a52a016f1
-  view-your-bookmarks: b1be76f599f082b2
+  save-a-bookmark: 2f2ebe38fd722519
+  view-your-bookmarks: d79b7714152a3bc9
   remove-a-bookmark: 525035c813e2f9ad
 title: Bokmerker
 title_source: 96316f0f6404dbe1
 title_generated: add1e3e092c87390
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Du kan bokmerke:
 
 Åpne handlingsmenyen for innholdet og velg **Lagre bokmerke**. Handlingsmenyen vises vanligvis som tre prikker. For en diskusjon bruker du handlingsmenyen ved diskusjonstittelen. For en kommentar, stemme, forslag, avstemning eller konklusjon bruker du menyen på selve innholdet.
 
-![](save_bookmark.png)
+![En åpen handlingsmeny for en kommentar med Lagre bokmerke uthevet](save_bookmark.png)
 
 <!-- translation-section: view-your-bookmarks -->
 
@@ -49,7 +49,7 @@ Du kan bokmerke:
 
 Bokmerkesiden viser det du sist lagret, øverst. Hver rad viser innholdstypen og hvem som har skrevet innholdet. Velg en rad for å gå tilbake til det bokmerkede innholdet.
 
-![](bookmarks_page.png)
+![Bokmerkesiden med en liste over lagrede konklusjoner, stemmer, avstemninger, kommentarer og diskusjoner med knapper for å fjerne dem](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 

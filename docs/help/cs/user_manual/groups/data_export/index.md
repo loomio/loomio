@@ -1,28 +1,26 @@
 ---
 sections:
-  introduction: 988679ffd3d29834
-  export-data: '024783a0614721d2'
+  introduction: c9b0e9850c4ed11f
+  export-data: 321428e867497678
   export-group-data-as-csv: c0845f09bff828f2
   export-group-data-as-html: 659fd5e14956b00e
   export-group-data-as-json: 4c2131f4518b7469
-  print-thread-to-pdf: 1a1d0598f4277ba1
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
 generated:
-  introduction: 8abde008c33984d7
-  export-data: 163c22ee1302c517
+  introduction: 8816adbeb88f3d6b
+  export-data: 89a132e6cf4fccde
   export-group-data-as-csv: 5e59a11b55d37a82
   export-group-data-as-html: a3c9e0651db9fc28
   export-group-data-as-json: 8b750de3a050ebc2
-  print-thread-to-pdf: ba90201ab95c63df
   import-your-group-data-on-another-loomio-server: 984661359f65fcd6
 title: Export dat
 title_source: 29049648f87b87f5
 title_generated: aedd32619b6969c5
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +32,7 @@ Export dat skupiny ti umožní:
 - Stáhnout údaje o členech a zkontrolovat členství ve skupině.
 - Archivovat nebo analyzovat vlákna, komentáře a ankety své skupiny.
 - Otevřít výsledky anket v tabulkovém procesoru nebo skriptu.
-- [Vytisknout vlákno nebo anketu nebo je uložit jako PDF pro vlastní záznamy.](#print-thread-to-pdf)
+- [Vytisknout vlákno nebo ho uložit jako PDF či Markdown](/en/user_manual/discussions/using_discussions#print) pro vlastní záznamy.
 - Přesunout svou skupinu včetně uživatelů, vláken, anket a souborů na jiný server Loomio.
 
 Pomocí této funkce můžeš přejít z hostované služby Loomio na [vlastní server](https://github.com/loomio/loomio). Pokud provozuješ vlastní server a chceš přejít na spravovaný hosting Loomio v USA, EU nebo Austrálii, [kontaktuj nás](/contact).
@@ -47,7 +45,7 @@ Pomocí této funkce můžeš přejít z hostované služby Loomio na [vlastní 
 
 Data skupiny může exportovat pouze správce skupiny. Na stránce skupiny otevři **Nastavení** a vyber **Exportovat data skupiny**.
 
-![Akce Exportovat data skupiny na stránce nastavení skupiny Oatmilk Cooperative](group_export_group_data.png)
+![Stránka Exportovat data skupiny s možnostmi stažení ve formátech CSV, HTML a JSON](group_export_group_data.png)
 
 Loomio připraví export na pozadí a po dokončení ti e-mailem pošle odkaz ke stažení. Odkaz platí jeden týden.
 
@@ -84,14 +82,6 @@ Export ve formátu JSON nezahrnuje:
 - Podskupiny čekající na smazání
 - Anonymní ankety, které ještě nejsou uzavřené
 - Přímá vlákna a ankety, které nepatří do skupiny
-
-<!-- translation-section: print-thread-to-pdf -->
-
-## Tisk vlákna do PDF
-
-Pokud si chceš uložit jednotlivé vlákno pro vlastní záznamy, otevři jeho nabídku akcí a vyber **Tisknout**. Loomio vytvoří stránku HTML s komentáři, anketami, hlasy, závěry a formátováním vlákna. Pomocí nástroje pro tisk v prohlížeči ji vytiskni nebo ulož jako PDF, případně zkopíruj obsah do jiného dokumentu.
-
-![Akce Tisknout u diskuse o vratných lahvích](discussion_print_discussion.png#width-90)
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

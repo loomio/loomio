@@ -1,10 +1,10 @@
 ---
 title: Proposte e votazioni
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 899d1f51d9c170a2
   find-the-right-help: 23d4d4c7b65e980e
@@ -27,14 +27,14 @@ generated:
   polls: bb7e1518a10fe043
   start-a-proposal-or-poll: e40991256f7ef875
   choose-whether-to-use-a-discussion: 77220a25ee030986
-  in-a-discussion: ecb47f70246283ff
-  without-a-discussion: 1c6ef2c9a3feb0aa
+  in-a-discussion: 7961f651393cc660
+  without-a-discussion: 991b0454eebd9da7
   what-happens-next: 22a9d90c47fc7fc0
   1-create-it: fdd3b95f0a68156d
   2-voting-opens: 734ebbdb269aec2b
   3-people-vote: '068243d7a26108ad'
   4-it-closes: 59d73b5f4fe50fd7
-  5-share-an-outcome: edff077fa2a8bf3b
+  5-share-an-outcome: c4062ab639fcd61d
 title_source: d45b4ba3cb7a27cb
 title_generated: e427868b8757c27c
 ---
@@ -106,7 +106,7 @@ Avvia un sondaggio autonomo quando la discussione si è già svolta altrove, per
 
 Apri la discussione, scorri fino all'area delle risposte, seleziona **Inizia una votazione** e scegli un modello.
 
-![](process_run.png)
+![Pannello Inizia una votazione in una discussione che mostra i modelli di proposta e sondaggio](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Apri la discussione, scorri fino all'area delle risposte, seleziona **Inizia una
 
 Apri la scheda **Sondaggi** nella pagina del gruppo, seleziona **Nuova votazione** e scegli un modello.
 
-![](standalone_poll.png)
+![Scheda Sondaggi di All Hands Sailing Club che evidenzia il pulsante Nuova votazione](standalone_poll.png)
 
 Se crei una discussione e un sondaggio contemporaneamente solo per svolgere una votazione, evita di inviare due notifiche alle persone. Avvia la discussione senza inviare notifiche e usa l'invito al sondaggio, oppure avvia il sondaggio senza una discussione.
 
@@ -156,12 +156,8 @@ Il sondaggio si chiude automaticamente all'orario di chiusura, oppure un amminis
 
 ### 5. Condividi una conclusione
 
-Quando il sondaggio si chiude, Loomio chiede agli amministratori della conversazione di condividere una conclusione.
-
-![La richiesta di inserire una conclusione dopo la chiusura di una proposta](outcome_prompt.png)
-
-La conclusione indica cosa è stato deciso e cosa succederà in seguito. Appare sopra i risultati, quindi è la prima cosa che le persone leggono. Quando la pubblichi, puoi inviare una notifica alle persone: ricevono un'email con i risultati e la conclusione.
+Quando il sondaggio si chiude, Loomio chiede agli amministratori della conversazione di condividere una conclusione. La conclusione indica cosa è stato deciso e cosa succederà in seguito. Appare sopra i risultati, quindi è la prima cosa che le persone leggono. Quando la pubblichi, puoi inviare una notifica alle persone: ricevono un'email con i risultati e la conclusione.
 
 Puoi anche impostare una **Data della recensione**, così Loomio ti ricorda di riesaminare la decisione in quella data.
 
-![Una conclusione pubblicata con una data di revisione](outcome_published.png)
+![Una conclusione pubblicata per il Winter Safety and Racing Protocol con una data di revisione](outcome_published.png)

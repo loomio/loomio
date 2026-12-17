@@ -1,28 +1,26 @@
 ---
 sections:
-  introduction: 988679ffd3d29834
-  export-data: '024783a0614721d2'
+  introduction: c9b0e9850c4ed11f
+  export-data: 321428e867497678
   export-group-data-as-csv: c0845f09bff828f2
   export-group-data-as-html: 659fd5e14956b00e
   export-group-data-as-json: 4c2131f4518b7469
-  print-thread-to-pdf: 1a1d0598f4277ba1
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
 generated:
-  introduction: cb9b5293941a236f
-  export-data: 7fc10d122293ba1d
+  introduction: f41a892cc501085c
+  export-data: 2a3b470771bdd8c2
   export-group-data-as-csv: 3514903d0fdcd587
   export-group-data-as-html: b6a15504cc304266
   export-group-data-as-json: 929e66c963a5ed35
-  print-thread-to-pdf: af4080692d4d1e4f
   import-your-group-data-on-another-loomio-server: f52d7a8d297cc080
 title: Andmete eksport
 title_source: 29049648f87b87f5
 title_generated: c958c2cedcd9d699
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +32,7 @@ Grupi andmete ekspordiga saad:
 - Laadida alla liikmete andmed grupi liikmeskonna auditeerimiseks.
 - Arhiveerida või analüüsida oma grupi lõimi, kommentaare ja hääletusi.
 - Avada hääletuste tulemused arvutustabelis või skriptis.
-- [Printida või salvestada lõime või hääletuse PDF-ina oma arhiivi jaoks.](#print-thread-to-pdf)
+- [Printida või salvestada lõime PDF-ina või Markdownina](/en/user_manual/discussions/using_discussions#print) oma arhiivi jaoks.
 - Viia oma grupi koos kasutajate, lõimede, hääletuste ja failidega üle teise Loomio serverisse.
 
 Seda funktsiooni saad kasutada Loomio majutatud teenusest [oma majutatud serverisse](https://github.com/loomio/loomio) kolimiseks. Kui haldad oma serverit ja soovid kolida Loomio hallatud majutusse USA-s, EL-is või Austraalias, [võta meiega ühendust](/contact).
@@ -47,7 +45,7 @@ Seda funktsiooni saad kasutada Loomio majutatud teenusest [oma majutatud serveri
 
 Grupi andmeid saab eksportida ainult grupi administraator. Ava grupi lehel **Seaded** ja vali **Ekspordi grupi andmed**.
 
-![Grupi andmete eksportimise tegevus Oatmilk Cooperative'i seadete lehel](group_export_group_data.png)
+![Grupi andmete ekspordi leht, millel on CSV, HTML ja JSON allalaadimisvalikud](group_export_group_data.png)
 
 Loomio valmistab ekspordi taustal ette ja saadab sulle e-postiga allalaadimislingi, kui see on valmis. Link jääb aktiivseks üheks nädalaks.
 
@@ -84,14 +82,6 @@ JSON-eksport ei sisalda:
 - Kustutamist ootavaid alamgruppe
 - Anonüümseid hääletusi, mis ei ole suletud
 - Otselõimi ja hääletusi, mis ei kuulu gruppi
-
-<!-- translation-section: print-thread-to-pdf -->
-
-## Prindi lõim PDF-ina
-
-Ühe lõime salvestamiseks oma arhiivi jaoks ava selle tegevuste menüü ja vali **Prindi**. Loomio loob HTML-lehe koos lõime kommentaaride, hääletuste, häälte, järelduste ja vormindusega. Kasuta oma brauseri printimistööriista selle printimiseks või PDF-ina salvestamiseks või kopeeri sisu mõnda teise dokumenti.
-
-![Printimise tegevus tagastatavate pudelite arutelu jaoks](discussion_print_discussion.png#width-90)
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

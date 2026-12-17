@@ -20,8 +20,6 @@ The template fills in an introduction, example content, options, and settings. R
 
 To reuse an existing proposal or poll, open its action menu and select **Save as template**.
 
-![A proposal with its action menu open and Save as template highlighted](save_as_template.png)
-
 Voting dates, voters, votes, results, and the poll's outcome are not saved in the template.
 
 <!-- translation-section: start-a-new-template -->
@@ -30,7 +28,7 @@ Voting dates, voters, votes, results, and the poll's outcome are not saved in th
 
 Open the template list and select **New template**. Start with an example or a blank template, then choose the group that will use it.
 
-![](proposal_template_setting.png)
+![The poll template list with the New template button highlighted](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -38,15 +36,13 @@ Open the template list and select **New template**. Start with an example or a b
 
 To adapt a default template such as **Consent**, open its action menu and select **Edit template**. This option is available to group admins. Saving creates a custom template for your group and hides the default version from its template list.
 
-![The Consent default template with its Edit template action visible](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Template settings
 
 Give the template a name and subtitle that describe when to use it. Adjust any other fields so the template is ready to reuse, then select **Save template**. The template will then appear when people start a new proposal or poll.
 
-[![The complete Policy change consent process template form](poll_template_new.png)](poll_template_new.png)
+![The Regatta funding motion poll template form showing title, subtitle, help text, and voting method](poll_template_new.png)
 
 For standalone polls, **Only admins can add attachments** restricts new files and inline images (including in responses and replies) to thread admins and group admins. Polls inside an existing thread follow that thread's attachment setting. Changing a template affects future polls only.
 
@@ -89,8 +85,6 @@ Methods such as Proposal and Choose let you configure response options. Select t
 - **Meaning**: what selecting the option communicates; and
 - **Reason prompt**: the question shown when someone explains their vote.
 
-![](poll_type_edit_option.png)
-
 Define options so participants can tell them apart without guessing. Meanings should match the decision rules your group actually uses.
 
 <!-- translation-section: duration-and-settings -->
@@ -112,7 +106,7 @@ Use the action menu beside a template to:
 - **Hide** it from people starting votes; or
 - **Delete** a custom template that is no longer needed.
 
-![The group's template list with the Policy change consent process action menu open](template_manage.png)
+![The group's template list with the Regatta funding motion action menu open](template_manage.png)
 
 Select **Show hidden templates** to review or restore hidden templates. You can hide or adapt default templates for your group, but you cannot delete them.
 

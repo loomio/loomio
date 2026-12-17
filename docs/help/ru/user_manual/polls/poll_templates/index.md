@@ -1,10 +1,10 @@
 ---
 title: Шаблоны голосований
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: 395ecd7e9792e503
   who-can-manage-templates: b3308589aaba9d9d
@@ -26,13 +26,13 @@ generated:
   template-title-subtitle-and-help: b79a52118a412d5e
   voting-method: 73e88598c4f52376
   example-title-details-and-tags: 111c6f62b4c7035d
-  response-options: 2a82e95590cb2c71
+  response-options: 1e3799666f0faaf0
   duration-and-settings: a84635f43d39201d
-  manage-the-template-list: aa28d0b3fc85db55
-  save-a-poll-as-a-template: d103dd3c27475c48
-  start-a-new-template: 83099c9af7664c54
-  configure-the-template: 5c4758558a968385
-  edit-a-default-template: 585a5b59e8dd6b2d
+  manage-the-template-list: ce1a6b8d38481600
+  save-a-poll-as-a-template: 17d0c07a171c4f6b
+  start-a-new-template: 234608ce324623fc
+  configure-the-template: 3b162cce625c460d
+  edit-a-default-template: 23136f1253b96ca2
 title_source: 114cca246e357304
 title_generated: 791f225f6cb4ad29
 ---
@@ -59,8 +59,6 @@ title_generated: 791f225f6cb4ad29
 
 Чтобы повторно использовать существующее предложение или опрос, откройте его меню действий и выберите **Сохранить как шаблон**.
 
-![Предложение с открытым меню действий и выделенным пунктом «Сохранить как шаблон»](save_as_template.png)
-
 Даты голосования, голосующие, голоса, результаты и вывод опроса не сохраняются в шаблоне.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ title_generated: 791f225f6cb4ad29
 
 Откройте список шаблонов и выберите **Новый шаблон**. Начните с примера или пустого шаблона, затем выберите группу, которая будет его использовать.
 
-![](proposal_template_setting.png)
+![Список шаблонов опросов с выделенной кнопкой «Новый шаблон»](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ title_generated: 791f225f6cb4ad29
 
 Чтобы адаптировать стандартный шаблон, например **Согласие**, откройте его меню действий и выберите **Редактировать шаблон**. Эта возможность доступна администраторам группы. При сохранении создаётся собственный шаблон для вашей группы, а стандартная версия скрывается из её списка шаблонов.
 
-![Стандартный шаблон «Согласие» с доступным действием «Редактировать шаблон»](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Настройки шаблона
 
 Задайте шаблону название и подзаголовок, которые объясняют, когда его использовать. Настройте остальные поля, чтобы шаблон был готов к многократному использованию, затем выберите **Сохранить шаблон**. После этого шаблон появится в списке при запуске нового предложения или опроса.
 
-[![Полная форма шаблона процесса принятия изменений в правилах на основе согласия](poll_template_new.png)](poll_template_new.png)
+![Форма шаблона опроса «Regatta funding motion» с названием, подзаголовком, текстом справки и способом голосования](poll_template_new.png)
 
 Для отдельных опросов настройка **Только администраторы могут добавлять вложения** разрешает добавлять новые файлы и изображения в текст (в том числе в ответах на опрос и ответах на комментарии) только администраторам ветки и администраторам группы. Опросы внутри существующей ветки используют настройку вложений этой ветки. Изменение шаблона влияет только на будущие опросы.
 
@@ -128,8 +124,6 @@ title_generated: 791f225f6cb4ad29
 - **Значение**: что означает выбор этого варианта; и
 - **Причина подсказки**: вопрос, который отображается, когда участник объясняет свой выбор.
 
-![](poll_type_edit_option.png)
-
 Сформулируйте варианты так, чтобы участники могли понять различия между ними без догадок. Значения должны соответствовать правилам принятия решений, которые ваша группа использует на практике.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ title_generated: 791f225f6cb4ad29
 - **Скрывать** его от людей, запускающих голосование; или
 - **Удалить** пользовательский шаблон, который больше не нужен.
 
-![Список шаблонов группы с открытым меню действий шаблона процесса принятия изменений в правилах на основе согласия](template_manage.png)
+![Список шаблонов группы с открытым меню действий для «Regatta funding motion»](template_manage.png)
 
 Выберите **Показать скрытые шаблоны**, чтобы просмотреть или восстановить скрытые шаблоны. Вы можете скрыть или адаптировать стандартные шаблоны для своей группы, но не можете удалить их.
 

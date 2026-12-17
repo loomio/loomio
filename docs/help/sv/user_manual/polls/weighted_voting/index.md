@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: b77ab2912141b84a
   set-members-vote-weights: e3bf3ea70ce0c177
-  use-weighted-voting-in-a-poll: a8458a397f29d560
-  results: 6547ab63eb3ebb33
+  use-weighted-voting-in-a-poll: 308d637be01a5992
+  results: 226df35ecedea152
 title: Viktad röstning
 title_source: 0b971991dfcacbab
 title_generated: 5403629e85828c8e
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   results: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -57,8 +57,6 @@ Du kan inte använda viktad röstning och [anonym röstning](/en/user_manual/pol
 
 För att ändra en väljares röstvikt väljer du **Hantera väljare** och sedan röstvikten bredvid väljarens namn. För att ändra allas röstvikter väljer du **Ange alla röstvikter**. Du kan kopiera varje medlems röstvikt från gruppen eller ge alla samma värde. Väljare som inte är medlemmar i gruppen får en röstvikt på `1`.
 
-![Knappen Hantera väljare i en omröstning](poll-manage-voters.png)
-
 ![Väljare i en omröstning med individuella röstvikter](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -72,11 +70,11 @@ Resultaten visar oviktade och viktade totalsummor sida vid sida:
 
 Diagrammet visar det viktade resultatet. Välj en kolumnrubrik för att visa den kolumnen i diagrammet i stället. Alla som kan se rösterna kan se varje väljares röstvikt.
 
-För omröstningar av typerna Förslag och Val visar **Röstade inte** antalet väljare som har inte röstat under **Röster** och deras sammanlagda röstvikt under **Viktade röster**. Dessa kolumner och **% av de röstberättigades röstvikt** inkluderar personer som inte har röstat i diagrammet. **% av den avgivna röstvikten** lämnar **Röstade inte** tomt och utesluter det från diagrammet.
+För omröstningar av typerna Förslag och Val visar **Röstade inte** antalet väljare som inte har röstat under **Röster** och deras sammanlagda röstvikt under **Viktade röster**. Dessa kolumner och **% av de röstberättigades röstvikt** inkluderar personer som inte har röstat i diagrammet. **% av den avgivna röstvikten** lämnar **Röstade inte** tomt och utesluter det från diagrammet.
 
 Röstvikter gäller även för [kvorum](/en/user_manual/polls/quorum) och [krav på röstandel](/en/user_manual/polls/vote_share_requirements).
 
-I exemplet nedan röstar Jamie **Håller med** med röstvikten `2`. Tre personer röstar **Håller inte med**, med röstvikterna `1`, `0` och `0`. Två personer, med röstvikterna `2` och `1`, har inte röstat.
+I exemplet nedan röstar Mateo **Håller med** med röstvikten `2`. Tre personer röstar **Håller inte med**, med röstvikterna `1`, `0` och `0`. Två personer, med röstvikterna `2` och `1`, har inte röstat.
 
 Håller med har en av de fyra avgivna rösterna, men två tredjedelar av den avgivna röstvikten. Hälften av de röstberättigades röstvikt har deltagit, så kvorum på 60 procent har inte uppnåtts.
 

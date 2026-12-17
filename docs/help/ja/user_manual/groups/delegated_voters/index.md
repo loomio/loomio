@@ -1,14 +1,14 @@
 ---
 title: 投票権を持つ代表者
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 05e740c4f6ec0ded
+  introduction: e52c9f9e048260a0
 title_source: 71bebf9802e7d67d
 title_generated: a0d738b4d42555ba
 ---
@@ -31,8 +31,6 @@ title_generated: a0d738b4d42555ba
 
 投票に招待する人を選ぶときに、**[グループ名]の代表者**を選択します。
 
-![投票への招待フォームにある「Oatmilk Cooperativeの代表者」の選択肢](poll_invite_delegates_group.png)
+![投票への招待フォームにある「All Hands Sailing Clubの代表者」の選択肢](poll_invite_delegates_group.png)
 
 グループの代表者全員を確認するには、**メンバー**タブを開き、フィルターメニューから**代表者**を選択します。
-
-![メンバーのフィルターにある「代表者」の選択肢](members_list_delegates.png)

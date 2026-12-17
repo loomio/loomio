@@ -2,19 +2,19 @@
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 0b279dc1ccd0a5ca
   what-does-delete-account-mean: 40bdcc78a944a44a
-  to-delete-your-account-entirely: 77f169c5c52fe590
+  to-delete-your-account-entirely: dc700009d879c929
 title: Eliminar el teu compte
 title_source: 26a117d6f45e95e8
 title_generated: 6b96e6c5d95775da
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -44,13 +44,10 @@ Per saber com Loomio tracta les teves dades, consulta la nostra [política de pr
 
 1. Inicia sessió a Loomio.
 2. Tria el teu nom a la barra lateral per obrir **Configuració de l'usuari**. Si la barra lateral està tancada, obre-la amb el botó del menú (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. A **Desactiva o suprimeix**, tria **Elimina el compte**.
 
-![](delete_user.png)
+![La pàgina de Configuració de l'usuari amb Elimina el compte ressaltat a Desactiva o suprimeix](delete_user.png)
 
 4. Confirma que vols eliminar permanentment el teu compte.
 
-![](permanently_delete_account.png#width-80)
+![El quadre de diàleg de confirmació per eliminar permanentment un compte de Loomio](permanently_delete_account.png#width-80)

@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: fa0aa0c2f7cef4d8
+  introduction: e99c19a3d8a97472
   contacting-someone-via-a-direct-discussion: 3be4b0b57906fb69
 title: 다이렉트 토론
 title_source: ccfab058f1f7c146
 title_generated: c75526b5bcf24356
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ translated:
 
 다이렉트 토론에서는 그룹 토론과 동일한 댓글, 투표 및 서식 도구를 사용할 수 있습니다. 하위 그룹이 필요하지 않은 비공개 대화나 초안 작성에 유용합니다.
 
-![그룹이 선택되지 않고 초대 입력란에 Samira Patel이 추가된 다이렉트 토론 양식](direct-discussion-example.png)
+![그룹이 선택되지 않고 초대 입력란에 Ryan Tane이 추가된 다이렉트 토론 양식](direct-discussion-example.png)
 
 **모든 그룹**을 열고 **스레드**에서 **다이렉트**를 선택하거나 **스레드** 카드에서 다이렉트 항목의 개수를 선택하면 다이렉트 토론을 볼 수 있습니다. 여기에서 **새 스레드**를 선택하여 다이렉트 토론을 시작하세요. **모든 그룹**에서 **사람**을 열고 이름 옆의 **다이렉트 스레드**를 선택할 수도 있습니다.
 

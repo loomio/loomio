@@ -1,24 +1,24 @@
 ---
 title: Primeiros passos
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 5983893968b754a8
   how-loomio-works: 4ad3541dac7638d0
-  groups: 9b62e5c8df925ca2
-  discussions: 8a8836e203984927
-  polls-and-proposals: fbf5b567d3bf5790
+  groups: 32a44417d4c2882f
+  discussions: ba394ed7e23b491f
+  polls-and-proposals: 689aa503849af1fc
   try-it-out: f2b03c466eaff8d0
   how-people-use-loomio: b0b04722ae885ffc
 title_source: 831d0f72d242b7d1
@@ -49,7 +49,7 @@ O Loomio tem três partes principais: grupos, discussões e enquetes.
 
 Um grupo é um espaço para uma organização, equipe ou comunidade trabalhar em conjunto. Sua página inicial explica o propósito do grupo e contém links para suas conversas, enquetes, membros, arquivos, tarefas, favoritos e configurações.
 
-![](orientation_group.png)
+![Cabeçalho, descrição e cartões de navegação do grupo All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Um grupo é um espaço para uma organização, equipe ou comunidade trabalhar em
 
 As discussões reúnem as informações e a conversa sobre um tema. As pessoas podem compartilhar contexto, comentar, responder, reagir e usar enquetes para conduzir uma discussão a uma conclusão.
 
-![](orientation_discussion.png)
+![Discussão Winter Twilight Racing and On-Water Safety Protocol com contexto e comentários](orientation_discussion.png)
 
 Com o tempo, as discussões criam um registro pesquisável das informações consideradas e das decisões tomadas pelo seu grupo.
 
@@ -67,7 +67,7 @@ Com o tempo, as discussões criam um registro pesquisável das informações con
 
 As enquetes ajudam um grupo a entender preferências, reunir sugestões e tomar decisões. Diferentes modelos de enquete apoiam diferentes processos. Uma proposta pede que as pessoas respondam a uma sugestão de ação e expliquem o motivo de sua resposta.
 
-![](orientation_proposal.png)
+![Proposta de financiamento de regata mostrando detalhes e as opções de voto Concordo, Me abstenho e Discordo](orientation_proposal.png)
 
 As enquetes podem fazer parte de uma discussão ou acontecer de forma independente em **Enquetes** na página de um grupo.
 

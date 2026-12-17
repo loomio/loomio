@@ -1,26 +1,26 @@
 ---
 title: Toestemming
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consent/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4e4e6223d15fa74f
   when-to-use-consent: 32ea681182001a9a
-  example-start-a-bottle-trial: abc3b93cccfe2471
-  set-up-the-proposal: 99fe028ed43b44c2
-  vote: 496a824e20def5e2
-  read-the-results: 710fb80144e56ea9
-  share-an-outcome: 8f8b3f701dc4f516
+  example-start-a-bottle-trial: f117c2e3dc799782
+  set-up-the-proposal: 8c5aaef46c542d3f
+  vote: 01653ea4b54441a9
+  read-the-results: 939a7820431d09bc
+  share-an-outcome: 399e0479279e90fc
 generated:
   introduction: 7da0286e887cee75
   when-to-use-consent: fa8c1f0ff13ed6e6
-  example-start-a-bottle-trial: 6c1ec2001cf6cde5
-  set-up-the-proposal: c23a929bdbfce8c8
-  vote: 37915c2c510af3ec
-  read-the-results: af3b6f6ef13f6f39
-  share-an-outcome: 12cb619576983a71
+  example-start-a-bottle-trial: fb6a947cc084570b
+  set-up-the-proposal: c711df0bd35ce1e1
+  vote: b34fac8204fb5f30
+  read-the-results: e1214ee4c78a90bc
+  share-an-outcome: 3f4571cb6ae3ba0d
 title_source: d37e0cd00f18a366
 title_generated: 56e6d8448fa58951
 ---
@@ -43,9 +43,9 @@ Consent vereist niet dat iedereen de voorkeur geeft aan het voorstel. Bepaal vó
 
 <!-- translation-section: example-start-a-bottle-trial -->
 
-## Voorbeeld: start een proef met retourflessen
+## Voorbeeld: neem het winterveiligheidsprotocol aan
 
-Oatmilk Cooperative stelt voor om volgende maand een proef van zes weken met retourflessen te starten. De proef heeft een beperkte omvang en omvat een evaluatie, dus vraagt de groep of het veilig genoeg is om dit uit te proberen.
+All Hands Sailing Club stelt voor om het Winterveiligheids- en Wedstrijdprotocol voor het seizoen mei–september aan te nemen. Het protocol is tijdgebonden en omvat een evaluatie na de winter, dus vraagt de groep of het veilig genoeg is om uit te proberen.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Oatmilk Cooperative stelt voor om volgende maand een proef van zes weken met ret
 
 Beschrijf de voorgestelde actie, de grenzen ervan, de waarborgen en het evaluatiemoment. Geef precies aan wat **Consent** en **Bezwaar** betekenen en vereis een reden bij bezwaren, zodat de zorg kan worden begrepen en aangepakt.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Stem
 
 Deelnemers selecteren **Consent** wanneer het voorstel veilig genoeg is om uit te proberen, ook als het niet hun voorkeursplan is. Ze selecteren **Bezwaar** wanneer ze een wezenlijk risico of wezenlijke schade kunnen beschrijven.
 
-![](../proposal_consent_voting.png)
+![Stemformulier voor consent bij het aannemen van het Winterveiligheids- en Wedstrijdprotocol 2026](../proposal_consent_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Deelnemers selecteren **Consent** wanneer het voorstel veilig genoeg is om uit t
 
 De grafiek maakt bezwaren zichtbaar, maar de groep moet de redenen onderzoeken. Los een geldig bezwaar op door het voorstel aan te passen, een waarborg toe te voegen, de reikwijdte te wijzigen of te besluiten niet door te gaan.
 
-![](../proposal_consent_results.png)
+![Resultaat van consent met een bezwaar over de beschikbaarheid van RIB-schippers en hoe dit kan worden opgelost](../proposal_consent_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Deel een conclusie
 
 Deel een conclusie wanneer het voorstel sluit. Leg vast welke actie is afgesproken, hoe eventuele bezwaren zijn opgelost, wie verantwoordelijk is en wanneer de groep de actie zal evalueren. Zie [Deel een conclusie](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) voor uitleg over hoe conclusies werken.
-
-![Een conclusie waarin een opgelost bezwaar, een startdatum en een evaluatiemoment zijn vastgelegd](outcome.png)

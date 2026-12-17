@@ -1,26 +1,26 @@
 ---
 sections:
   introduction: 46c095b75ad63f90
-  what-it-looks-like-in-chat: f317dcdbffe349dc
+  what-it-looks-like-in-chat: 78614682ad80d1ef
   generate-a-webhook-url: ededdedfffbe6bcb
-  set-up-a-chat-integration: 5a727120f9967d49
-  invite-to-poll: ffa06cde4354b243
-  automatic-notifications: 21e1f83202af63e1
+  set-up-a-chat-integration: 5ebbcc602e331061
+  invite-to-poll: 611f636522ff3123
+  automatic-notifications: f7f9d1423c621f05
 generated:
   introduction: f554e4711be89a12
-  what-it-looks-like-in-chat: b675775a81d9355d
+  what-it-looks-like-in-chat: b5a00876deb6782b
   generate-a-webhook-url: 84b9110e4c5e2ece
-  set-up-a-chat-integration: b76aaddc14618bdd
-  invite-to-poll: fb52233c9951c142
-  automatic-notifications: 4202ced63b251162
+  set-up-a-chat-integration: 866c495b9fdb5a41
+  invite-to-poll: e165faf56df37e6d
+  automatic-notifications: a9ca367fd8e56ebd
 title: Pokalbių integracijos
 title_source: 0eca19d30c6d7d3c
 title_generated: e8de1ece5a8d180b
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/chatbots/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Pranešimus į pokalbių kambarį gali siųsti rankiniu būdu kiekvieną kartą,
 
 ## Kaip tai atrodo pokalbiuose
 
-![](chatbot_in_slack.png)
+![„Loomio“ pranešimo, paskelbto „Slack“ kanale, pavyzdys](chatbot_in_slack.png)
 
 <!-- translation-section: generate-a-webhook-url -->
 
@@ -62,14 +62,9 @@ Taip pat gali prijungti kitas paslaugas, priimančias gaunamus žiniatinklio kab
 Norint pridėti arba redaguoti pokalbių integracijas, reikia būti grupės administratoriumi.
 
 1. Kai nustatysi savo pokalbių paslaugą (žr. aukščiau), „Loomio“ grupės puslapyje atidaryk **Nustatymai** ir pasirink **Pokalbių integracijos**.
+2. Pridėk naują pokalbių integraciją savo paslaugai, įvesk pavadinimą (pavyzdžiui, „All Hands Sailing Club“ pokalbis) ir įklijuok žiniatinklio kablio URL.
 
-   ![](loomio-group-settings.png)
-
-   ![](loomio-settings-chatbots.png)
-
-2. Pridėk naują pokalbių integraciją savo paslaugai, įvesk pavadinimą (pavyzdžiui, „Discord #general“) ir įklijuok žiniatinklio kablio URL.
-
-   ![](loomio-chatbot-form.png)
+   ![Pokalbių integracijos forma, kurioje rodomas pavadinimas, žiniatinklio kablio URL ir automatinių pranešimų žymimieji langeliai](loomio-chatbot-form.png)
 
 3. Pasirink įvykius, kuriuos nori siųsti automatiškai, arba palik juos nepažymėtus, jei pranešimus nori siųsti tik rankiniu būdu, tada išsaugok. Šiuos nustatymus gali bet kada pakeisti.
 
@@ -79,18 +74,10 @@ Norint pridėti arba redaguoti pokalbių integracijas, reikia būti grupės admi
 
 Kad praneštum savo pokalbių kambariui apie apklausą arba diskusiją, atidaryk elementą ir pasirink **Pakviesti** (arba kitą pranešimo veiksmą, pavyzdžiui, **Dalintis išvada**, **Priminti balsuoti** arba **Apklausa redaguota**). Gavėjų sąraše pasirink savo pokalbių integraciją ir išsiųsk pranešimą.
 
-![](invite_button_on_proposal.png)
-
-![](invite_to_vote_1.png)
-
-![](invite_to_vote_2.png)
-
-![](chatbot_in_slack.png)
+![Langas „Tvarkyti balsuotojus“, kuriame gavėju pasirinkta pokalbių integracija ir paruošta siųsti pranešimo žinutė](invite_to_vote_2.png)
 
 <!-- translation-section: automatic-notifications -->
 
 ### Automatiniai pranešimai
 
 Kad pranešimas būtų siunčiamas kaskart įvykus konkrečiam įvykiui, redaguok pokalbių integraciją ir pažymėk tą įvykį.
-
-![](chatbot_enable_automatic_notifications.png)

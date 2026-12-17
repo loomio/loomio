@@ -8,15 +8,11 @@ You can combine vote share requirements with a [quorum](/en/user_manual/polls/qu
 
 In the proposal form, select the edit icon beside an option.
 
-![The edit icon beside the Agree option](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Eligible voters and votes cast
 
 The percentage can be based on either **Votes cast** or **Eligible voters**.
-
-![Choosing whether a vote share requirement uses votes cast or eligible voters](./eligible-vs-cast.png)
 
 **Eligible voters** means everyone who is able to vote in the proposal. **Votes cast** means only the votes that have been submitted.
 
@@ -46,16 +42,16 @@ You can also add requirements to a [poll template](/en/user_manual/polls/poll_te
 
 ## Detailed example
 
-Oatmilk Cooperative is deciding whether to run a six-week returnable bottle trial. Five people are eligible to vote.
+All Hands Sailing Club is voting on a bylaw motion to set 2026–27 annual dues at $165 standard and $75 student and hardship. Five committee members are eligible to vote.
 
-The cooperative's process requires at least 75 percent of eligible voters to agree. Jamie edits the proposal's **Agree** option, enables its vote share requirement, and sets it to **At least 75% of Eligible voters**.
+The club's bylaws require at least 75 percent of eligible voters to agree. Ryan edits the proposal's **Agree** option, enables its vote share requirement, and sets it to **At least 75% of Eligible voters**.
 
-![The Agree option requiring at least 75 percent of eligible voters](./agree-vote-option.png)
+![The Agree option requiring at least 75 percent of eligible voters, showing the Eligible voters and Votes cast selector](./agree-vote-option.png)
 
-Jamie also sets a 60 percent quorum. Jamie and Samira vote in agreement. All submitted votes support the proposal, but they represent only 40 percent of eligible voters, so neither requirement is reached.
+Ryan also sets a 60 percent quorum. Ryan and Jo vote in agreement. All submitted votes support the proposal, but they represent only 40 percent of eligible voters, so neither requirement is reached.
 
 ![Two of five people have voted in agreement and neither requirement is reached](./first-vote-breakdown.png)
 
-Alex and Morgan then agree, while Taylor disagrees. All five people have voted, reaching the quorum, and four of five eligible voters agree. The 80 percent agreement exceeds the 75 percent vote share requirement, so both requirements show green check marks.
+Hannah and Tessa then agree, while Liam disagrees. All five people have voted, reaching the quorum, and four of five eligible voters agree. The 80 percent agreement exceeds the 75 percent vote share requirement, so both requirements show green check marks.
 
 ![All five people have voted and both requirements are reached](./final-vote-breakdown.png)

@@ -1,28 +1,28 @@
 ---
 title: プロフィール
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
   passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: c97f1dae26df431b
-  edit-profile: 258868d4912af5b6
-  update-your-personal-info: 2b3bde96d14a665f
-  uploading-a-profile-photo: d09e44701b744a3e
+  edit-profile: c4ddc718debb1492
+  update-your-personal-info: 6862e71217d21ba4
+  uploading-a-profile-photo: 8ff3c6914141f5f7
   language-settings: e50615cd85033681
-  resetting-your-password: 7d3d355ddce1b525
+  resetting-your-password: c05ad0987247a3ed
   merge-accounts: ba35b43e81b49b1f
   deleting-your-account: e552f04c14b08cd8
   time-zone: f878cf61714c10d7
@@ -43,8 +43,6 @@ title_generated: d9251b856c472b7a
 
 サイドバーで自分の名前を選択して**ユーザー設定**を開き、**プロファイル編集**を選択します。サイドバーが閉じている場合は、メニューボタン（**☰**）で開きます。
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## 個人情報の更新
@@ -57,15 +55,13 @@ title_generated: d9251b856c472b7a
 - **導入** — グループの他のメンバーに向けて、自分について数行で紹介します。
 - **位置** — メンバーが各地にいるグループやリモートで活動するグループで、所在地を伝えるのに役立ちます。
 
-![](user_profile.png)
+![氏名、Eメールアドレス、ユーザー名、導入、位置、言語、タイムゾーンの設定を表示した「プロファイル編集」フォーム](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## プロフィール写真のアップロード
 
 Loomioアカウントを作成すると、名前の頭文字がプロフィールの初期画像として表示されます。写真をアップロードするには、プロフィールページの自分の画像を選択します。
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -84,8 +80,6 @@ Loomioは標準でブラウザーの言語を検出します。プロフィー�
 ## パスワードの再設定
 
 パスワードを変更するには、サイドバーで自分の名前を選択して**ユーザー設定**を開き、**パスワードを再設定**を選択します。
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

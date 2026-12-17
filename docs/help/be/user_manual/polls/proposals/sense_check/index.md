@@ -1,26 +1,26 @@
 ---
 title: Праверка сэнсу
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/sense_check/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: f4e966c7f8b138c9
   when-to-use-sense-check: c70985229c659d2f
-  example-check-a-trial-plan: 8055cad3418b4bb7
-  set-up-the-proposal: 8106c7ab17a225e6
-  vote: 2440e2649ed1ff05
-  read-the-results: 9cac8b6f7c7de36f
-  share-an-outcome: b05f9f889a838d47
+  example-check-a-trial-plan: 523ef3bb3bf27ff7
+  set-up-the-proposal: 5a762137d82012f8
+  vote: 48d05442c6f7c886
+  read-the-results: 15a2ed12a5243eaa
+  share-an-outcome: 489fead0aba2a4bb
 generated:
   introduction: 690ff1f657cf0de4
   when-to-use-sense-check: 6c6a11fab39e76ff
-  example-check-a-trial-plan: 159658cb39bffbe8
-  set-up-the-proposal: e6493e6b6a4cc522
-  vote: 0d60212b3bf05ba9
-  read-the-results: 319de23495320080
-  share-an-outcome: 487fd031a4a9fbe7
+  example-check-a-trial-plan: 20aa2ea9e0959812
+  set-up-the-proposal: 839c6a5daffce7f0
+  vote: da74a340abdce717
+  read-the-results: 24b68a69d0f11c00
+  share-an-outcome: 8625c6c9537afbb3
 title_source: e9ac5b767e01ae7b
 title_generated: a8e62df994c554c6
 ---
@@ -48,9 +48,9 @@ title_generated: a8e62df994c554c6
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Прыклад: праверка плана выпрабавання
+## Прыклад: праверка праекта пратакола бяспекі
 
-Кааператыў Oatmilk падрыхтаваў праект выпрабавання сістэмы вяртання бутэлек. Ён праводзіць праверку меркаванняў, каб высветліць, ці гатовыя графік збору, праверкі мыцця і план справаздачнасці да канчатковага разгляду.
+Парусны клуб All Hands падрыхтаваў праект пратакола зімовых гонак і бяспекі на вадзе. Ён праводзіць праверку меркаванняў, каб высветліць, ці гатовыя правілы выратавальнага судна, патрабаванні да УКХ-сувязі і абмежаванні па ветры да афіцыйнага зацвярджэння.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -58,15 +58,13 @@ title_generated: a8e62df994c554c6
 
 Укажыце, на якім этапе знаходзіцца ідэя і як будуць выкарыстаныя водгукі. Пакіньце стандартныя значэнні адказаў або змяніце іх, каб яны адпавядалі мове групы. Задайце час закрыцця так, каб засталося дастаткова часу на дапрацоўку плана.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Галасуйце
 
 Удзельнікі выбіраюць адказ, які найлепш адлюстроўвае іх цяперашняе меркаванне, і тлумачаць, што ўжо гатова або што варта змяніць. Карысная прычына паказвае тым, хто стварае прапанову, што канкрэтна можна зрабіць.
 
-![](../proposal_sense_check_voting.png)
+![Форма галасавання праверкі меркаванняў для праекта Пратакола зімовай бяспекі і гонак](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -74,12 +72,10 @@ title_generated: a8e62df994c554c6
 
 Дыяграма паказвае колькасць і долю галасоў за кожны адказ. Чытайце прычыны разам з размеркаваннем галасоў: нават адна абгрунтаваная занепакоенасць можа патрабаваць увагі, калі большасць удзельнікаў выбірае **Выглядае добра**.
 
-![](../proposal_sense_check_results.png)
+![Вынікі праверкі меркаванняў і прычыны выбаршчыкаў з акцэнтам на дзяжурства шкіпераў выратавальных лодак RIB](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Падзяліцеся высновай
 
 Калі праверка меркаванняў закрыецца, падзяліцеся высновай. Сцісла апішыце змены, якія ўнясе група, або зафіксуйце, што ідэя гатовая да наступнага этапу прыняцця рашэння. Пра тое, як працуюць высновы, глядзіце ў раздзеле [Падзяліцеся высновай](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Выснова пра тое, што план будзе дапрацаваны перад канчатковым разглядам](outcome.png)

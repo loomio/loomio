@@ -1,32 +1,32 @@
 ---
 title: So beteiligst du dich
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/how-to-participate.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: a8163542495f8a53
-  comment: 94c20a0a9a3ba16c
-  reply-to-a-comment: '093c6ad2c2751cb8'
-  get-someone-s-attention: 23529e6d4f47ed66
-  reactions: 5f82546a69fda018
-  vote: c16fea7f171856c8
-  state-a-reason: 47f972ac0f8edc4e
-  change-your-vote: a6a6a8d327f66483
-  results: 375780d5868ee81d
-  outcome: 23a179d6780dd7c5
+  comment: 536766e67b91cf0f
+  reply-to-a-comment: c96edb2cd9e4b41b
+  get-someone-s-attention: a1557e25c7860740
+  reactions: 888e161e6e42c640
+  vote: 8669a50aa94fb83e
+  state-a-reason: e2eb2203a404b532
+  change-your-vote: e258f4f7ed7101ae
+  results: e5f808406398c680
+  outcome: 5e962cd3091be37b
 generated:
   introduction: 398ed19633625d5e
-  comment: b812dabed9e068d7
-  reply-to-a-comment: 7a96490c41c553b2
-  get-someone-s-attention: 73734726248c5c9c
-  reactions: 9099e534d87cb50d
-  vote: e7dfda1fd2973d2b
-  state-a-reason: 23ae61f3ddc61d83
-  change-your-vote: 48b05af7fcdb690b
-  results: b8b5ca20c09c86ee
-  outcome: f65e1acce2486aac
+  comment: 569d81ff6570a0b3
+  reply-to-a-comment: 3e340f0f4888799a
+  get-someone-s-attention: 6a80ddb0a65deef4
+  reactions: 663b393eddf27440
+  vote: 1da13542931b65c4
+  state-a-reason: cbd036c97df1b0ea
+  change-your-vote: e4a3ba30e54b3beb
+  results: 5b5f4e5d852845db
+  outcome: a2ebe8a8540f895c
 title_source: a7854841fbd99ee4
 title_generated: cdcf5e524629f63b
 ---
@@ -43,7 +43,7 @@ Sobald du dich in einer Loomio-Gruppe angemeldet hast, kannst du dich an Diskuss
 
 Schreibe einen Kommentar in einem Diskussions-Thread, um deine Gedanken zu teilen. Alle, die den Thread sehen können, können deinen Kommentar lesen, darauf antworten oder darauf reagieren.
 
-![](comment_add.png#width-90)
+![Eingabefeld für Kommentare in der Diskussion „Winter Twilight Racing“](comment_add.png#width-90)
 
 <!-- translation-section: reply-to-a-comment -->
 
@@ -51,7 +51,7 @@ Schreibe einen Kommentar in einem Diskussions-Thread, um deine Gedanken zu teile
 
 Antworte direkt auf einen Kommentar, um auf einen bestimmten Punkt einzugehen. Loomio veröffentlicht deine Antwort im Thread und benachrichtigt die Person, die den Kommentar geschrieben hat.
 
-![](comment_reply.png#width-90)
+![Direktes Antwortformular unter einem Kommentar mit Erwähnung der verfassenden Person](comment_reply.png#width-90)
 
 <!-- translation-section: get-someone-s-attention -->
 
@@ -59,7 +59,7 @@ Antworte direkt auf einen Kommentar, um auf einen bestimmten Punkt einzugehen. L
 
 Gib in einem Kommentar **@** gefolgt vom Namen einer Person ein, um sie zu benachrichtigen.
 
-![](comment_mention.png#width-90)
+![Eingabe von @ in einem Kommentar, um ein Clubmitglied aus dem Erwähnungsmenü auszuwählen](comment_mention.png#width-90)
 
 <!-- translation-section: reactions -->
 
@@ -67,7 +67,7 @@ Gib in einem Kommentar **@** gefolgt vom Namen einer Person ein, um sie zu benac
 
 Füge eine Emoji-Reaktion hinzu, um einen Kommentar zu würdigen, ohne eine Antwort zu schreiben oder eine E-Mail-Benachrichtigung auszulösen.
 
-![](comment_reaction.png#width-90)
+![Geöffnete Emoji-Auswahl bei einem Kommentar zum Hinzufügen einer Reaktion](comment_reaction.png#width-90)
 
 <!-- translation-section: vote -->
 
@@ -77,7 +77,7 @@ Füge eine Emoji-Reaktion hinzu, um einen Kommentar zu würdigen, ohne eine Antw
 
 Loomio bietet verschiedene Arten von Abstimmungen. Das folgende Beispiel zeigt einen Vorschlag mit den Optionen **Zustimmung**, **Enthaltung** und **Widerspruch**.
 
-![](proposal_example.png#width-90)
+![Vorschlag zur Regatta-Finanzierung mit ausgewählter Zustimmung und eingegebener Begründung](proposal_example.png#width-90)
 
 <!-- translation-section: state-a-reason -->
 
@@ -85,19 +85,13 @@ Loomio bietet verschiedene Arten von Abstimmungen. Das folgende Beispiel zeigt e
 
 Du kannst eine kurze **Begründung** hinzufügen, um deine Stimme zu erläutern. Das ist optional, sofern die Abstimmung keine Begründung verlangt.
 
-![](vote_reason.png#width-90)
-
 <!-- translation-section: change-your-vote -->
 
 ### Deine Stimme ändern
 
-Du kannst deine Stimme jederzeit ändern, bevor eine Abstimmung beendet wird, zum Beispiel wenn neue Informationen bekannt werden. (Stimmen in anonymen Abstimmungen können nach der Abgabe nicht mehr geändert werden.)
+Du kannst deine Stimme jederzeit ändern, bevor eine Abstimmung beendet wird, zum Beispiel wenn neue Informationen bekannt werden, und deine Begründung aktualisieren, um zu erklären, warum. (Stimmen in anonymen Abstimmungen können nach der Abgabe nicht mehr geändert werden.)
 
-![](vote_change.png#width-90)
-
-Du kannst auch deine Begründung aktualisieren, um zu erklären, warum du deine Stimme geändert hast.
-
-![](vote_edit.png#width-90)
+![Dialog zum Bearbeiten der Stimme mit geänderter Position und aktualisierter Begründung](vote_edit.png#width-90)
 
 <!-- translation-section: results -->
 
@@ -105,7 +99,7 @@ Du kannst auch deine Begründung aktualisieren, um zu erklären, warum du deine 
 
 Bei den meisten Abstimmungen wird das Ergebnis aktualisiert, sobald Stimmen abgegeben werden. (Bei manchen Abstimmungen bleibt das Ergebnis verborgen, bis die Abstimmung beendet ist.)
 
-![](proposal_results.png#width-90)
+![Ergebnisdiagramm des Vorschlags und Begründungen der Abstimmenden für den Antrag zur Regatta-Finanzierung](proposal_results.png#width-90)
 
 Gemischte Ergebnisse sind bei schwierigen Themen üblich und bedeuten nicht, dass der Prozess gescheitert ist. Neue Perspektiven helfen der Gruppe oft dabei, einen besseren Vorschlag zu formulieren.
 
@@ -115,4 +109,4 @@ Gemischte Ergebnisse sind bei schwierigen Themen üblich und bedeuten nicht, das
 
 Wenn eine Abstimmung beendet ist, kann die Person, die sie erstellt hat, ein **Fazit** veröffentlichen, um festzuhalten, was entschieden wurde und was als Nächstes geschieht.
 
-![](proposal_outcome.png#width-90)
+![Veröffentlichtes Fazit mit Zusammenfassung der genehmigten Regatta-Finanzierung und den nächsten Schritten](proposal_outcome.png#width-90)

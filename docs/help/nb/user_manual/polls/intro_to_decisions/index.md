@@ -6,14 +6,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 8795c2db16b2d3b3
   find-the-right-help: 34516684458f7f40
@@ -21,21 +21,21 @@ generated:
   polls: 3749e9a00f0b40fe
   start-a-proposal-or-poll: 421754bddc44a3b4
   choose-whether-to-use-a-discussion: 125e244dc62f4f30
-  in-a-discussion: 4c3af8f9095bef53
-  without-a-discussion: 8e8a9c05e744fa2e
+  in-a-discussion: 68799f59261845b9
+  without-a-discussion: 52e1e2ee398cdd47
   what-happens-next: 19ccdb5000edfcdc
   1-create-it: 012fd5fde5357679
   2-voting-opens: 4ce93e28b831bd04
   3-people-vote: 65deb3bfc2e8349c
   4-it-closes: 61483027e93892a6
-  5-share-an-outcome: c9c8d25aeedeca7e
+  5-share-an-outcome: 80a23db22169845c
 title: Forslag og avstemninger
 title_source: d45b4ba3cb7a27cb
 title_generated: 2d9c6d235f23661b
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -106,7 +106,7 @@ Start en frittstående avstemning når diskusjonen allerede har funnet sted et a
 
 Åpne diskusjonen, bla til svarfeltet, velg **Start en avstemning**, og velg en mal.
 
-![](process_run.png)
+![Panelet Start en avstemning i en diskusjon som viser maler for forslag og avstemninger](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Start en frittstående avstemning når diskusjonen allerede har funnet sted et a
 
 Åpne fanen **Avstemninger** på gruppesiden, velg **Ny avstemning**, og velg en mal.
 
-![](standalone_poll.png)
+![Fanen Avstemninger i All Hands Sailing Club der knappen Ny avstemning er uthevet](standalone_poll.png)
 
 Hvis du oppretter en diskusjon og en avstemning samtidig bare for å gjennomføre en avstemning, bør du unngå å varsle folk to ganger. Start diskusjonen uten å varsle dem og bruk invitasjonen til avstemningen, eller gjennomfør avstemningen uten en diskusjon.
 
@@ -156,12 +156,8 @@ Avstemningen lukkes automatisk ved lukketidspunktet, eller en trådadmin kan luk
 
 ### 5. Del en konklusjon
 
-Når avstemningen lukkes, ber Loomio trådens administratorer om å dele en konklusjon.
+Når avstemningen lukkes, ber Loomio trådens administratorer om å dele en konklusjon. Konklusjonen beskriver hva som ble besluttet, og hva som skjer videre. Den vises over resultatet, slik at den er det første folk leser. Når du publiserer den, kan du varsle folk. De får da en e-post med resultatet og konklusjonen.
 
-![Oppfordringen til å skrive en konklusjon etter at et forslag er lukket](outcome_prompt.png)
+Du kan også angi en **Dato for ny vurdering**, slik at Loomio minner deg på å vurdere beslutningen på nytt den dagen.
 
-Konklusjonen beskriver hva som ble besluttet, og hva som skjer videre. Den vises over resultatet, slik at den er det første folk leser. Når du publiserer den, kan du varsle folk. De får da en e-post med resultatet og konklusjonen.
-
-Du kan også angi en **Dato for gjennomgang**, slik at Loomio minner deg på å gjennomgå beslutningen den dagen.
-
-![En publisert konklusjon med en dato for gjennomgang](outcome_published.png)
+![En publisert konklusjon for Winter Safety and Racing Protocol med en dato for ny vurdering](outcome_published.png)

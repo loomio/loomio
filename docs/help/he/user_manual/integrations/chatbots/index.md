@@ -1,24 +1,24 @@
 ---
 title: אינטגרציות צ'אט
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/chatbots/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 46c095b75ad63f90
-  what-it-looks-like-in-chat: f317dcdbffe349dc
+  what-it-looks-like-in-chat: 78614682ad80d1ef
   generate-a-webhook-url: ededdedfffbe6bcb
-  set-up-a-chat-integration: 5a727120f9967d49
-  invite-to-poll: ffa06cde4354b243
-  automatic-notifications: 21e1f83202af63e1
+  set-up-a-chat-integration: 5ebbcc602e331061
+  invite-to-poll: 611f636522ff3123
+  automatic-notifications: f7f9d1423c621f05
 generated:
   introduction: 4ecbf58245e20395
-  what-it-looks-like-in-chat: fbe3d2321eabfa98
+  what-it-looks-like-in-chat: b00b5e2753cf5024
   generate-a-webhook-url: 36b2bcbbf55c4c8c
-  set-up-a-chat-integration: 21a31961a7596db1
-  invite-to-poll: b47d8978a1fca65e
-  automatic-notifications: 189039aacc77d7ae
+  set-up-a-chat-integration: 03bd1ddd4a397819
+  invite-to-poll: 9f6db6f46e5ee226
+  automatic-notifications: bd1a0e3c6d217c04
 title_source: 0eca19d30c6d7d3c
 title_generated: 4ce5660f311c6e3c
 ---
@@ -39,7 +39,7 @@ Loomio תומך ב־Slack, Discord, Microsoft Teams, Matrix ו־Mattermost.
 
 ## כך זה נראה בצ'אט
 
-![](chatbot_in_slack.png)
+![דוגמה להתראה מ־Loomio שפורסמה בתוך ערוץ Slack](chatbot_in_slack.png)
 
 <!-- translation-section: generate-a-webhook-url -->
 
@@ -62,14 +62,9 @@ Loomio תומך ב־Slack, Discord, Microsoft Teams, Matrix ו־Mattermost.
 נדרשת הרשאה של מנהל קבוצה כדי להוסיף או לערוך אינטגרציות צ'אט.
 
 1. לאחר הגדרת שירות הצ'אט (כמפורט למעלה), יש לפתוח את **הגדרות** בדף הקבוצה ב־Loomio ולבחור **אינטגרציות צ'אט**.
+2. יש להוסיף אינטגרציית צ'אט חדשה לשירות שנבחר, להזין שם (למשל "All Hands Sailing Club chat") ולהדביק את כתובת ה־Webhook.
 
-   ![](loomio-group-settings.png)
-
-   ![](loomio-settings-chatbots.png)
-
-2. יש להוסיף אינטגרציית צ'אט חדשה לשירות שנבחר, להזין שם (למשל "Discord #general") ולהדביק את כתובת ה־Webhook.
-
-   ![](loomio-chatbot-form.png)
+   ![טופס אינטגרציית הצ'אט המציג את השם, כתובת ה־Webhook ותיבות הסימון להתראות אוטומטיות](loomio-chatbot-form.png)
 
 3. יש לבחור את האירועים שעבורם יישלחו התראות אוטומטיות, או להשאיר אותם לא מסומנים אם נדרשת רק שליחה ידנית של התראות, ולאחר מכן לשמור. ניתן לשנות הגדרות אלה בכל עת.
 
@@ -79,18 +74,10 @@ Loomio תומך ב־Slack, Discord, Microsoft Teams, Matrix ו־Mattermost.
 
 כדי לשלוח לחדר הצ'אט התראה על סקר או דיון, יש לפתוח את הפריט ולבחור **הזמן** (או פעולת התראה אחרת כגון **לשתף מסקנה**, **תזכיר להצביע** או **הסקר נערך**). יש לבחור את אינטגרציית הצ'אט מרשימת הנמענים ולשלוח את ההתראה.
 
-![](invite_button_on_proposal.png)
-
-![](invite_to_vote_1.png)
-
-![](invite_to_vote_2.png)
-
-![](chatbot_in_slack.png)
+![חלון ניהול המצביעים עם אינטגרציית צ'אט שנבחרה כנמען והודעת התראה מוכנה לשליחה](invite_to_vote_2.png)
 
 <!-- translation-section: automatic-notifications -->
 
 ### התראות אוטומטיות
 
 כדי לשלוח התראה בכל פעם שמתרחש אירוע מסוים, יש לערוך את אינטגרציית הצ'אט ולבחור את האירוע הרצוי.
-
-![](chatbot_enable_automatic_notifications.png)

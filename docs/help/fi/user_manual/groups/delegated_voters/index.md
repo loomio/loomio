@@ -1,14 +1,14 @@
 ---
 title: Äänioikeutetut edustajat
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 485faaa6b72fa1f6
+  introduction: a47f7ecbf275422a
 title_source: 71bebf9802e7d67d
 title_generated: 3dc44ba45156cbe3
 ---
@@ -31,8 +31,6 @@ Jos haluat luoda kyselyn tai ehdotuksen, jossa vain edustajat voivat äänestä�
 
 Kun valitset, ketkä kutsut äänestämään, valitse **Ryhmän [group name] edustajat**.
 
-![Oatmilk Cooperative -ryhmän edustajat -vaihtoehto äänestyskutsulomakkeessa](poll_invite_delegates_group.png)
+![All Hands Sailing Club -ryhmän edustajat -vaihtoehto äänestyskutsulomakkeessa](poll_invite_delegates_group.png)
 
 Näet kaikki ryhmän edustajat avaamalla **Jäsenet**-välilehden ja valitsemalla suodatusvalikosta **Edustajat**.
-
-![Edustajat-vaihtoehto jäsenluettelon suodattimessa](members_list_delegates.png)

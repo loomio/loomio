@@ -1,40 +1,40 @@
 ---
 title: STV-vaalit
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
+  round-by-round-details: e56f85e9e615c724
   exporting-ballots: 582555dd13633bf0
-  share-an-outcome: 6a02aed173b368b9
+  share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: bc06642c6c0f3473
   when-to-use-stv: 8214e8b0ce31bf99
-  creating-an-stv-election: bb9f4fddb6f11622
+  creating-an-stv-election: 96759ec018441d9e
   number-of-seats: bdd6aab84899e0fc
   counting-method: f2ce1d1650138002
   quota-type: e63140a9d1894713
-  how-voting-works: 7ae7b6b64628887f
+  how-voting-works: 529fa0ef96589c38
   how-counting-works: 68feaac7e24776ca
-  understanding-results: 8de9cde353ad71d3
+  understanding-results: d160652bafe161b3
   method-and-quota: 67344bd4b5a1542e
   elected-candidates: b1c501489ee425e1
-  round-by-round-details: 697065e385581a07
+  round-by-round-details: ddf31a0c232d1f9d
   exporting-ballots: d226f324af38bbd6
-  share-an-outcome: 89428b23fffa8b24
+  share-an-outcome: fd8a4bd35d814934
 title_source: cd3e1a4cdc2456a6
 title_generated: 5db74b13bec93710
 ---
@@ -64,9 +64,9 @@ Käytä STV-vaaleja, kun haluat:
 
 Kun aloitat kyselyn, valitse kyselytyypiksi **STV-vaalit** ja lisää sitten ehdokkaat kyselyn vaihtoehdoiksi. Voit mukauttaa kyselyä määrittämällä **paikkojen määrän**, **laskentamenetelmän** ja **kiintiötyypin**.
 
-Tässä esimerkissä Oatmilk Cooperative valitsee kolme henkilöä valvomaan palautettavien pakkausten kokeilua. Lomakkeessa kuvataan tehtävä, luetellaan viisi ehdokasta ja käytetään skotlantilaista STV-menetelmää sekä Droopin kiintiötä.
+Tässä esimerkissä All Hands Sailing Club valitsee kolme toimikunnan jäsentä kaksivuotiskaudeksi. Lomakkeessa kuvataan tehtävä, luetellaan viisi ehdokasta ja käytetään skotlantilaista STV-menetelmää sekä Droopin kiintiötä.
 
-![](form.png)
+![STV-vaalien lomake, jossa näkyvät kolme paikkaa, skotlantilainen STV, Droopin kiintiö ja viisi ehdokasta](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meekin STV laskee kiintiön ilman pyöristystä. Droopin kiintiön kaava on vote
 
 ## Miten äänestäminen toimii
 
-Tässä esimerkissä Oatmilk Cooperative valitsee kolme henkilöä valvomaan uudelleenkäytettävien pakkausten kokeilua. Äänestäjät vetävät ehdokkaat viivan yläpuolelle ja asettavat heidät mieltymysjärjestykseen:
+Tässä esimerkissä All Hands Sailing Club valitsee kolme jäsentä vapaaehtoistoimikuntaansa. Äänestäjät vetävät ehdokkaat viivan yläpuolelle ja asettavat heidät mieltymysjärjestykseen:
 
-![](stv-vote-in-progress.png)
+![STV-äänestyslippu, jossa ehdokkaat on vedetty viivan yläpuolelle mieltymysjärjestykseen](stv-vote-in-progress.png)
 
 - **Järjestys 1** = mieluisin ehdokas
 - **Järjestys 2** = toiseksi mieluisin ehdokas
@@ -148,9 +148,9 @@ Jos kahdella tai useammalla ehdokkaalla on vähiten ääniä, heistä putoaa se,
 
 ## Tulosten tulkitseminen
 
-Kyselyn sulkeuduttua tulokset näkyvät useassa osiossa. Näissä vaaleissa Samira Patel, Alex Morgan ja Morgan Price saavat toimikunnan kolme paikkaa:
+Kyselyn sulkeuduttua tulokset näkyvät useassa osiossa. Näissä vaaleissa Mei-Ling Zhou, Priya Nair ja Mateo Silva saavat toimikunnan kolme paikkaa:
 
-![](stv-results-summary.png)
+![STV-tulosten yhteenveto, jossa näkyvät skotlantilainen STV, Droopin kiintiö ja kolme valittua ehdokasta](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Aiemmat kierrokset eivät aina ratkaise tasatilannetta. Jos tasatilanne ei vaiku
 
 Avaa **Kierros kierrokselta yksityiskohdat**, niin näet äänten siirrot ja ehdokkaiden putoamiset. Kukin rivi vastaa ehdokasta ja kukin sarake laskentakierrosta. Jokainen luku kertoo ehdokkaan äänimäärän kyseisen kierroksen alussa:
 
-![](stv-results.png)
+![Avattu STV-vaalien kierros kierrokselta -taulukko, jossa näkyvät ylijäämien siirrot ja putoamiskierrokset](stv-results.png)
 
 Vihreä korostus näyttää, milloin ehdokas tuli valituksi, punainen näyttää, milloin hän putosi, ja oranssi näyttää, milloin hän oli tasatilanteessa.
 
@@ -189,8 +189,6 @@ Vihreä korostus näyttää, milloin ehdokas tuli valituksi, punainen näyttää
 ## Jaa johtopäätös
 
 Kun vaalit suljetaan, jaa johtopäätös. Nimeä valitut henkilöt ja kerro, milloin heidän tehtävänsä alkaa. Lue johtopäätösten käytöstä kohdasta [Jaa johtopäätös](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Johtopäätös, jossa nimetään toimikuntaan valitut jäsenet](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

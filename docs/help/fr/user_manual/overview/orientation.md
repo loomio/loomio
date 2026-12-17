@@ -1,30 +1,30 @@
 ---
 title: Visite rapide
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
+  group-page: 827b8f02bbbb4e12
   tabs: 86954790e9ef59f7
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: d71bbbd8a059f5db
+  all-groups: 580fda3e4cc7311d
 generated:
   introduction: 77583c9ff4a2fac8
-  group-page: 20c5a2628e5a6112
+  group-page: 1c970a1fb8324e12
   tabs: b039559c59474b71
-  sidebar: 20a8db3f7c13cfc8
-  user-settings: 17ed26cd3e9ca089
-  notifications: 45089b5387cbf82a
+  sidebar: ba5d98ab143a237c
+  user-settings: afe28a161dd4e537
+  notifications: a4b4ae9d5d983290
   what-to-do-next: 213b0f6a819f21c8
   mobile-navigation: f26bb03484273713
-  all-groups: 2e77b8dcb1190073
+  all-groups: 49ee847846e9bfb4
 title_source: c41a33370cd580dd
 title_generated: 0d9bc00b1374a7b5
 ---
@@ -41,7 +41,7 @@ Cette page présente les principales parties de Loomio et vous indique où trouv
 
 La page d’accueil de votre groupe décrit le groupe et donne accès à ses activités.
 
-![](group_example.png)
+![Page d’accueil du groupe All Hands Sailing Club avec des cartes de navigation et la liste des fils](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -65,7 +65,7 @@ Consultez [Trouver du contenu](/en/user_manual/overview/finding-content) pour ob
 
 Sélectionnez **Tous les groupes** dans la barre latérale pour voir votre travail dans tous les groupes auxquels vous appartenez. Cette page utilise les mêmes cartes de navigation qu’une page de groupe, avec **Fils** (y compris les fils non lus et les fils directs), **Sondages**, **Personnes** (un annuaire consultable des personnes avec qui vous partagez des groupes, indiquant qui était récemment en ligne), **Fichiers**, **Tâches** et **Signets**.
 
-![](all_groups.png)
+![Tableau de bord Tous les groupes affichant les fils d’All Hands Sailing Club et de ses sous-groupes](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ Sélectionnez **Tous les groupes** dans la barre latérale pour voir votre trava
 
 Ouvrez la barre latérale avec le bouton de menu (**☰**) en haut à gauche sur ordinateur, ou dans la barre de navigation inférieure sur mobile.
 
-![](sidebar.png)
+![Barre latérale gauche listant Tous les groupes, All Hands Sailing Club et ses sous-groupes](sidebar.png)
 
 Utilisez la barre latérale pour passer de **Tous les groupes** à vos groupes et sous-groupes, et pour créer un groupe ou un sous-groupe. Lorsque la barre latérale est fermée, sélectionnez le nom du groupe (ou **Tous les groupes**) en haut de la page pour changer de groupe ou créer un groupe. La barre latérale contient également des liens vers le manuel d’utilisation et l’assistance.
 
@@ -83,8 +83,6 @@ Utilisez la barre latérale pour passer de **Tous les groupes** à vos groupes e
 
 Sélectionnez votre nom dans la barre latérale pour ouvrir les **Paramètres utilisateur**.
 
-![](user_settings_sidebar.png)
-
 Depuis les paramètres utilisateur, vous pouvez modifier votre profil, changer les paramètres de notification, choisir un thème (clair, sombre ou système), gérer votre mot de passe, vos clés d’accès et votre accès à l’API, fusionner des comptes, vous déconnecter, ou désactiver et supprimer votre compte.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ Depuis les paramètres utilisateur, vous pouvez modifier votre profil, changer l
 
 Sélectionnez l’icône en forme de cloche en haut à droite sur ordinateur, ou dans la barre de navigation inférieure sur mobile, pour ouvrir vos notifications dans l’application. Un badge apparaît lorsque vous avez des notifications non lues.
 
-![](../users/email_settings/in_app_notifications.png)
+![Menu déroulant des notifications dans l’application affichant une nouvelle discussion, une invitation à voter et une mention](../users/email_settings/in_app_notifications.png)
 
 Consultez [Notifications](/en/user_manual/users/email_settings) pour en savoir plus sur les notifications dans l’application, les préférences d’e-mail et les paramètres de notification des groupes et des discussions.
 

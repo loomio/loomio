@@ -2,39 +2,37 @@
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: ee8d32b0d735bf5a
   two-ways-to-begin: b93a088fa6f3b6b4
-  notifications-in-loomio: d90f2426f10c2bda
+  notifications-in-loomio: 8feb1debfda18e96
   catch-up: 21bf3384bd173360
-  choose-your-catch-up-schedule: c73fa7fbe58a1334
+  choose-your-catch-up-schedule: f9ae36ef30c961c1
   mark-a-catch-up-as-read: 3f463e62ae4366e3
   group-and-thread-notification-settings: 535e558d7afb0c4d
-  group-notification-settings: 518da22aec589c21
-  thread-notification-settings: 7b5a7c8b27b1364b
+  group-notification-settings: 650fec19beaef743
+  thread-notification-settings: 987d5d80b0d84bd4
   email-delivery: 67955a632a7a8f05
   enable-mobile-notifications-with-web-push: edb4ed082cb09d5a
-  turn-off-external-notifications: 88bee705e798d73f
+  turn-off-external-notifications: ef5df79c5dc650aa
 title: Powiadomienia
 title_source: 788011833a5a0f22
 title_generated: 43f19da742d75613
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-needs_review:
-  thread-notification-settings: check the interface label "**Ustawienia powiadomień wątków**" for "**Thread notification settings**"
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -76,7 +74,7 @@ Te ustawienia domyślne obowiązują, gdy dołączasz do grupy. Wątki początko
 
 Wybierz ikonę dzwonka w prawym górnym rogu, aby otworzyć powiadomienia w Loomio. Liczba na ikonie pokazuje, ile masz nieprzeczytanych powiadomień.
 
-![](in_app_notifications.png)
+![Rozwijane menu powiadomień otwarte z ikony dzwonka na górnym pasku](in_app_notifications.png)
 
 Wybierz powiadomienie, aby otworzyć powiązaną dyskusję lub ankietę.
 
@@ -102,8 +100,6 @@ Otwórz **Ustawienia użytkownika**, wybierając swoje imię na pasku bocznym, a
 
 Link **Zrezygnuj z subskrypcji** w e-mailu z podsumowaniem pozwala zmienić lub wyłączyć e-maile z podsumowaniem bez logowania. Zaloguj się do Loomio, aby otworzyć pełną stronę **Ustawienia powiadomień**.
 
-![Ustawienia powiadomień w menu użytkownika](sidebar_notification_settings.png)
-
 Nowe konta mają początkowo ustawione codzienne podsumowanie. Dostępne harmonogramy to:
 
 - **Nigdy**, aby wyłączyć podsumowanie
@@ -113,7 +109,7 @@ Nowe konta mają początkowo ustawione codzienne podsumowanie. Dostępne harmono
 
 Loomio wysyła podsumowanie rano, zgodnie ze strefą czasową w twoim profilu.
 
-![Ustawienie harmonogramu podsumowania](digest_email_setting.png)
+![Ustawienia powiadomień z listą rozwijaną harmonogramu podsumowania i ustawieniami e-mail dla poszczególnych grup](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -140,8 +136,6 @@ Aby zmienić ustawienie powiadomień dla grupy:
 1. Otwórz stronę grupy.
 2. Otwórz **Ustawienia** i wybierz **Ustawienia powiadomień**.
 
-![Ustawienia powiadomień na stronie grupy](group_notifications.png)
-
 Wybierz **Tylko do nadrobienia**, **Po powiadomieniu** lub **Cała aktywność**. Jeśli podsumowanie jest ustawione na **Nigdy**, opcja **Tylko do nadrobienia** zostaje zastąpiona przez **Brak aktualizacji e-mailem** lub **Brak aktualizacji push**.
 
 Wybierz **Zastosuj do wszystkich grup**, aby używać tego samego ustawienia we wszystkich swoich grupach.
@@ -156,12 +150,10 @@ Aby zmienić ustawienia powiadomień dla pojedynczego wątku, otwórz menu powia
 
 ![Menu powiadomień w wątku](thread_subscribe.png)
 
-![Ustawienia powiadomień wątków](thread_notifications.png)
-
 Ustawienia powiadomień wątków obejmują te same opcje: **Tylko do nadrobienia**, **Po powiadomieniu** i **Cała aktywność**. Ustawienie wątku zastępuje ustawienie grupy dla tego wątku.
 
 > [!NOTE]
-> Zmiany w **Ustawieniach powiadomień wątków** dotyczą tylko otwartego wątku. Wybierz **Zmień powiadomienia dla grupy**, aby zmienić ustawienie dziedziczone przez pozostałe wątki grupy.
+> Zmiany w sekcji **Ustawienia powiadomień wątków** dotyczą tylko otwartego wątku. Wybierz **Zmień powiadomienia dla grupy**, aby zmienić ustawienie dziedziczone przez pozostałe wątki grupy.
 
 <!-- translation-section: email-delivery -->
 
@@ -206,7 +198,3 @@ Po włączeniu powiadomień push w co najmniej jednej przeglądarce formularze p
 ## Wyłącz powiadomienia zewnętrzne
 
 Aby wyłączyć powiadomienia e-mail i push o aktywności w grupach i wątkach, otwórz **Ustawienia użytkownika → Ustawienia powiadomień**. Ustaw podsumowanie na **Nigdy**, a następnie wybierz **Brak aktualizacji e-mailem** i **Brak aktualizacji push**. Powiadomienia i aktywność pozostają dostępne po otwarciu Loomio.
-
-![Ustaw podsumowanie na Nigdy](turn_off_all_emails_1.png)
-
-![Wyłącz aktualizacje dla grup](turn_off_all_emails_2.png)

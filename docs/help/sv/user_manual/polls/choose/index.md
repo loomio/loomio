@@ -2,29 +2,30 @@
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
-  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
-  set-up-the-poll: 60f258f0eedb6323
-  vote: 958df5aed5589661
-  read-the-results: da240100a27bb2b4
-  share-an-outcome: f6afc1713b921265
+  example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
+  set-up-the-poll: 8d4447349b731701
+  vote: 396dbdb92bce1473
+  read-the-results: 7460ec3cc864d30d
+  share-an-outcome: 24ba9ecf805d20c8
 generated:
   introduction: 1b878529cc58c38f
   when-to-use-choose: 62890009cb7f3b56
-  example-set-a-planning-meeting-agenda: 54c3637e69c09557
-  set-up-the-poll: f1b1b2d3f92e0381
-  vote: f1ea617cc14eed93
-  read-the-results: 4c0f926e678306f6
-  share-an-outcome: d9fa3d3084ca8665
+  example-set-a-planning-meeting-agenda: fd47ec0843bc5a52
+  set-up-the-poll: 4ccb213fcae13ef4
+  vote: b5dc17898abdaa3d
+  read-the-results: 166865ed35dcde8d
+  share-an-outcome: c42790f2b3903f5e
 title: Val
 title_source: c7f937836f5d82d5
 title_generated: 9845196bfdd634f5
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   when-to-use-choose: use "Val" instead of "Välja" for "Choose"
+  set-up-the-poll: use "Val" instead of "Välja" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +49,9 @@ Val registrerar vilka alternativ deltagarna väljer, inte hur starka deras prefe
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Exempel: sätt dagordningen för ett planeringsmöte
+## Exempel: sätt dagordningen för kommittémötet
 
-Oatmilk Cooperative behöver bestämma vilka delar av ett försök med returflaskor som behöver mest tid på nästa planeringsmöte. I omröstningen får varje person välja upp till två ämnen. Omröstningens detaljer förklarar hur resultatet ska användas, och varje alternativ innehåller tillräckligt med information för att skilja det från de andra.
+All Hands Sailing Club behöver bestämma vilka ämnen som behöver mest tid på nästa veckas kommittémöte. I omröstningen får varje medlem välja upp till två ämnen. Omröstningens detaljer förklarar hur resultatet ska användas, och varje alternativ innehåller tillräckligt med information för att skilja det från de andra.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -58,25 +59,21 @@ Oatmilk Cooperative behöver bestämma vilka delar av ett försök med returflas
 
 Ge omröstningen en konkret fråga som rubrik. Förklara i **Detaljer** vad deltagarna ska ta hänsyn till och hur resultatet ska användas. Lägg till varje alternativ och ställ sedan in **Minimival** och **Maximalt antal valmöjligheter**.
 
-![](form.png)
+![Formuläret för omröstningstypen Val som visar rubrik, detaljer, alternativ samt minimival och maximalt antal valmöjligheter](form.png)
 
 Ställ in båda gränserna på 1 när deltagarna ska välja exakt ett alternativ. Ange ett högre maxvärde när du vill ta fram ett mindre urval. Undvik att tillåta så många val att deltagarna kan välja nästan alla alternativ, eftersom det gör resultatet mindre användbart.
 
 Välj pennikonen bredvid ett alternativ för att lägga till en definition eller en närmare förklaring. Det är till hjälp när ett kort alternativnamn kan tolkas på olika sätt.
 
-![](edit_option.png)
-
 Aktivera **Visa alternativ i slumpmässig ordning** under **Fler inställningar** för att undvika att ge det första alternativet en fördel.
-
-![](random_order.png)
 
 <!-- translation-section: vote -->
 
 ## Rösta
 
-Deltagarna väljer de alternativ de föredrar inom de angivna minimi- och maximigränserna. I det här exemplet väljer väljaren **Schema för hämtning på kaféer** och **Arbetsflöde för diskning** och lägger sedan till en anledning till sin röst som kopplar valen till försöket.
+Deltagarna väljer de alternativ de föredrar inom de angivna minimi- och maximigränserna. I det här exemplet väljer väljaren **Kalender för vinterkappsegling** och **Kriterier för ungdomsstipendium** och lägger sedan till en anledning till sin röst som förklarar varför båda behöver samsyn i kommittén.
 
-![](voting.png)
+![Röstning i en Val-omröstning med två valda dagordningspunkter och en angiven anledning till rösten](voting.png)
 
 En anledning till en röst kan förklara varför ett alternativ är viktigt och vilket arbete deltagarna förväntar sig att det ska omfatta. Om anledningarna är viktiga för beslutet, ställ in kravet på att ange en anledning till rösten innan du startar omröstningen.
 
@@ -86,14 +83,12 @@ En anledning till en röst kan förklara varför ett alternativ är viktigt och 
 
 Resultatet visar hur stor andel av alla val som varje alternativ har fått, hur många väljare som har valt det och vilka som inte har röstat. Eftersom varje person kunde välja två alternativ visar procentsatserna andelen av alla val snarare än andelen personer.
 
-![](results.png)
+![Resultat från en Val-omröstning som visar varje dagordningspunkts andel av valen och antal väljare](results.png)
 
-I det här exemplet har **Schema för hämtning på kaféer** valts tre gånger. **Arbetsflöde för diskning** och **Rapportering av returgrad** har valts två gånger vardera. Resultatet talar för att ge hämtning på kaféer mest tid på dagordningen, medan organisatören fortfarande bestämmer hur den återstående tiden ska fördelas mellan ämnena med lika många röster.
+I det här exemplet har **Kalender för vinterkappsegling** fyra val, **Kriterier för ungdomsstipendium** har tre, **Reparation av slipvinsch** har två och **Schema för fredagsgrillning** har ett. Resultatet talar för att ge kalendern för vinterkappsegling och kriterierna för ungdomsstipendium mest tid på dagordningen.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Dela en slutsats
 
 Dela en slutsats när omröstningen stängs. Berätta vad gruppen ska göra med resultatet och hur eventuella lika röstetal hanteras. Läs [Dela en slutsats](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) för att se hur slutsatser fungerar.
-
-![En slutsats som ger hämtning på kaféer mest mötestid](outcome.png)

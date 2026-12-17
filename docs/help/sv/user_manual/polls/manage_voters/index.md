@@ -1,39 +1,39 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
   send-the-invitations: f12fc1806394f916
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: 72f6c2a876eae7d2
-  invite-people-to-vote-in-a-poll: bf23ffce317007bb
-  choose-an-audience: a114f5454038b517
-  check-your-recipients: 919c4790c2d3a882
+  invite-people-to-vote-in-a-poll: 8f4e1bd65d008abc
+  choose-an-audience: 404c9e54b7cc00eb
+  check-your-recipients: e8bd5cc57515e3fe
   invite-guests-or-experts: 61e50f482be2c2ae
   send-the-invitations: 1dd74a7ae6fdcb5c
   engage-people-while-a-poll-is-running: d2fcefd04d91fa54
   add-voters-to-the-poll: 11778329ea91dcb4
   remove-people-from-the-poll: 39426ed3d8061fe8
   remind-people-to-vote: 68c7fee134cc71da
-  view-notification-history: 3354c1eebe39e412
+  view-notification-history: ad5abafcc8a4abb3
   close-early: b8868fa95c895cde
   reopen: 7f21b0023d2b675c
 title: Hantera väljare
 title_source: 10858faa0464257e
 title_generated: ff465627000824fa
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -51,8 +51,6 @@ Använd **Hantera väljare** för att ge personer rösträtt och bjuda in dem at
 ## Bjud in personer att rösta
 
 När du startar en omröstning med **Endast utvalda personer** öppnas **Hantera väljare** automatiskt. Du kan också öppna det genom att välja **Hantera väljare** i omröstningen.
-
-![Knappen Hantera väljare längst ned i en omröstning](proposal_after_start.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -72,15 +70,13 @@ I en [direkt tråd](/en/user_manual/discussions/direct_discussions) visar listan
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Välj en mottagargrupp för att bjuda in personerna tillsammans. Om du till exempel väljer **Oatmilk Cooperative** inkluderas alla i den gruppen. Du kan också välja ett anslutet chattrum för att publicera inbjudan där. Att publicera i ett chattrum lägger inte till dess medlemmar som väljare.
+Välj en mottagargrupp för att bjuda in personerna tillsammans. Om du till exempel väljer **All Hands Sailing Club** inkluderas alla i den gruppen. Du kan också välja ett anslutet chattrum för att publicera inbjudan där. Att publicera i ett chattrum lägger inte till dess medlemmar som väljare.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Kontrollera vilka som ingår
 
 När du har valt en mottagargrupp visar fältet dess namn och hur många personer som ingår. Kontrollera antalet innan du skickar inbjudan.
-
-![Oatmilk Cooperative valt, med antalet mottagare under fältet](proposal_invite_members.png)
 
 Välj mottagargruppens namn för att visa de enskilda personerna. Du kan sedan välja **×** bredvid en person för att utesluta personen från den här inbjudan. Det tar inte bort personen från gruppen.
 
@@ -142,7 +138,7 @@ Välj **Påminn** i omröstningen, välj mottagare (till exempel **De som inte h
 
 Öppna omröstningens trepunktsmeny (**⋯**) och välj **Aviseringshistorik** för att se vilka som bjöds in, när varje inbjudan skickades och om den lästes, när den informationen finns tillgänglig.
 
-![Notishistorik som visar mottagarna av en inbjudan till en omröstning](../../discussions/notifying_people/poll_notification_example.png)
+![Notishistorik som visar mottagarna av en inbjudan till en omröstning](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

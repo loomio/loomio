@@ -2,40 +2,40 @@
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
-  share-an-outcome: 6a02aed173b368b9
+  round-by-round-details: e56f85e9e615c724
+  share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
   introduction: 756df0c418deb518
   when-to-use-stv: 2db2854069aed42a
-  creating-an-stv-election: df1981ec7d3c6320
+  creating-an-stv-election: 4fae6552c5e61265
   number-of-seats: 227723c2e3141af6
   counting-method: 5f65acb64509e34a
   quota-type: 451cac36af357823
-  how-voting-works: e8c27e4e3705574d
+  how-voting-works: 0d8d561b6d606f68
   how-counting-works: 6bde98c3126dd41d
-  understanding-results: 24cff56903b2d83d
+  understanding-results: 8354b8112673cc1c
   method-and-quota: 6077fef39595b90d
   elected-candidates: e4b09fb6065131c8
-  round-by-round-details: 4da5d375507a8e26
-  share-an-outcome: 1184901e13c99a07
+  round-by-round-details: e8a38026a66718b5
+  share-an-outcome: b0fe32dc7ddb52b4
   exporting-ballots: 50039d098d6f7db4
 title: STV-valg
 title_source: cd3e1a4cdc2456a6
 title_generated: 8fcdddc1e1837ee9
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -64,9 +64,9 @@ Brug et STV-valg, når du har brug for at:
 
 Når du starter en afstemning, skal du vælge **STV-valg** som afstemningstype og derefter tilføje kandidaterne som afstemningens muligheder. Du kan tilpasse afstemningen ved at indstille **antal pladser**, **optællingsmetode** og **kvotetype**.
 
-I dette eksempel vælger Oatmilk Cooperative tre personer til at føre tilsyn med sit forsøg med returemballage. Formularen forklarer rollen, angiver fem kandidater og bruger skotsk STV med Droop-kvoten.
+I dette eksempel vælger All Hands Sailing Club tre udvalgsmedlemmer for en toårig periode. Formularen forklarer rollen, angiver fem kandidater og bruger skotsk STV med Droop-kvoten.
 
-![](form.png)
+![Formularen til STV-valg med tre pladser, skotsk STV, Droop-kvoten og fem kandidater](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meek STV beregner kvoten uden afrunding, som votes ÷ (seats + 1) for Droop. Met
 
 ## Sådan fungerer afstemningen
 
-I dette eksempel vælger Oatmilk Cooperative tre personer til at føre tilsyn med forsøget med genbrugsemballage. Vælgerne trækker kandidater op over linjen og rangerer dem i deres foretrukne rækkefølge:
+I dette eksempel vælger All Hands Sailing Club tre medlemmer til sit frivillige udvalg. Vælgerne trækker kandidater op over linjen og rangerer dem i deres foretrukne rækkefølge:
 
-![](stv-vote-in-progress.png)
+![En STV-stemmeseddel med kandidater trukket op over linjen i foretrukken rækkefølge](stv-vote-in-progress.png)
 
 - **Placering 1** = den mest foretrukne kandidat
 - **Placering 2** = andet valg
@@ -148,9 +148,9 @@ Hvis to eller flere kandidater har færrest stemmer, elimineres den, der havde f
 
 ## Forstå resultatet
 
-Når afstemningen er lukket, vises resultatet i flere afsnit. I dette valg besætter Samira Patel, Alex Morgan og Morgan Price de tre pladser i udvalget:
+Når afstemningen er lukket, vises resultatet i flere afsnit. I dette valg besætter Mei-Ling Zhou, Priya Nair og Mateo Silva de tre pladser i udvalget:
 
-![](stv-results-summary.png)
+![Oversigt over STV-resultatet med skotsk STV, Droop-kvoten og de tre valgte kandidater](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Nogle gange kan tidligere runder ikke afgøre en stemmelighed. Hvis stemmelighed
 
 Fold **Detaljer runde for runde** ud for at se overførsler af stemmer og elimineringer. Hver række er en kandidat, og hver kolonne er en optællingsrunde. Hvert tal viser de stemmer, kandidaten havde ved starten af runden:
 
-![](stv-results.png)
+![Udvidet tabel med detaljer runde for runde for STV-valg, som viser overførsler af overskud og elimineringsrunder](stv-results.png)
 
 Den grønne markering viser, hvornår en kandidat blev valgt, den røde viser, hvornår kandidaten blev elimineret, og den orange viser, hvornår kandidaten stod lige med andre.
 
@@ -189,8 +189,6 @@ Den grønne markering viser, hvornår en kandidat blev valgt, den røde viser, h
 ## Del en konklusion
 
 Del en konklusion, når valget lukker. Angiv navnene på de valgte personer, og fortæl, hvornår de tiltræder. Se [Del en konklusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for at læse om, hvordan konklusioner fungerer.
-
-![En konklusion med navnene på de valgte udvalgsmedlemmer](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

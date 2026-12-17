@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
   template-tags: 3ddcc6c204aa843f
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 2c45230d1abad639
-  apply-tags: f242e1f0bea47ce0
-  create-tags: 94031cdde0498c53
+  introduction: b0ee68fabe569a96
+  apply-tags: ae6074ae90f6180a
+  create-tags: 4d257eeb9dc3b956
   template-tags: 9f18e204ae2977b5
-  edit-tags: f8f069c763827c48
-  edit-tag-in-thread-or-poll: 75060edd66369291
+  edit-tags: 601ff7d55b47f7bf
+  edit-tag-in-thread-or-poll: 842e7ba9f9484f3a
   tag-contributions: 647b7d1f181327a7
   find-tagged-contributions: 01df6855b7e6830c
   global-search: 15dd4d0238ffe7ba
 title: Kategoriju birkas
 title_source: c86f6830bf302394
 title_generated: 433a222a6c12e99d
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Birkas pieder visai organizācijai. Pamatgrupā izveidota birka tiek kopīgota a
 
 Sadaļā **Visas grupas** vai grupas lapā virs pavedienu, aptauju vai uzdevumu saraksta izvēlies **Birkas** un atlasi birku, lai skatītu vienumus ar šo birku. Lai meklētu garā sarakstā, sāc rakstīt filtra laukā.
 
-![](tags_view.png)
+![Grupas birku filtra izvēlne ar All Hands Sailing Club birkām un pogu Rediģēt birkas](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ Sadaļā **Visas grupas** vai grupas lapā virs pavedienu, aptauju vai uzdevumu 
 
 Vari pievienot birkas savām diskusijām, aptaujām, secinājumiem un komentāriem. Grupas administratori, pavediena administratori un personas ar atļauju rediģēt diskusijas kontekstu var pievienot birkas jebkuram vienumam neaizslēgtā pavedienā. Tiešajos pavedienos birkas jebkuram vienumam var pievienot visi dalībnieki.
 
-Uzsākot pavedienu vai aptauju, izvēlies lauku **Birkas** un atlasi vienu vai vairākas birkas.
-
-![](tags_add_new.png)
-
-Sāc rakstīt, lai filtrētu sarakstu. Lai noņemtu birku, izvēlies to vēlreiz vai nospied **×** uz birkas.
+Uzsākot pavedienu vai aptauju, izvēlies lauku **Birkas** un atlasi vienu vai vairākas birkas. Sāc rakstīt, lai filtrētu sarakstu. Lai noņemtu birku, izvēlies to vēlreiz vai nospied **×** uz birkas.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ Tas, kurš var izveidot birkas, ir atkarīgs no grupas lomām un atļaujām:
 
 Lai izveidotu birku, uzsākot pavedienu vai aptauju, ieraksti tās nosaukumu laukā **Birkas** un nospied Enter.
 
-![izveidot jaunu birku](tags_create_new.png)
+![Kluba birkas pievienošana un jaunas Boatyard birkas ierakstīšana laukā Birkas](tags_create_new.png)
 
-![jauna birka izveidota](tags_created_new.png)
-
-Izmanto īsus, atpazīstamus nosaukumus, piemēram, Finanses, Pārvaldība, Iepakojums vai Sadarbība ar kafejnīcām.
+Izmanto īsus, atpazīstamus nosaukumus, piemēram, Finanses, Pārvaldība, Regates vai Kluba flote.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Tikai pamatgrupas administratori var pārdēvēt, mainīt krāsu, apvienot vai d
 
 Grupas lapā atver **Birkas** un izvēlies **Rediģēt birkas**, vai atver **Iestatījumi** un izvēlies **Kategoriju birkas**.
 
-![rediģēt kategoriju birkas](tags_edit_new.png)
+Izvēlies zīmuļa ikonu blakus birkai, lai mainītu tās nosaukumu vai izvēlētos krāsu, pēc tam nospied **Saglabāt**.
 
-Lai rediģētu birku, izvēlies zīmuļa ikonu blakus tai.
-
-![rediģēt kategoriju birkas](tags_edit_new_pencil.png)
-
-Maini birkas nosaukumu vai izvēlies krāsu, pēc tam nospied **Saglabāt**.
-
-![rediģēt birkas krāsu](tags_edit_name.png)
+![Kategoriju birku pārvaldības logs, rediģējot birkas nosaukumu un krāsu](tags_edit_name.png)
 
 Lai apvienotu birku ar citu birku, izvēlies apvienošanas ikonu blakus tai un atlasi birku, kuru paturēt. Visi vienumi ar veco birku tiks pārvietoti uz izvēlēto birku.
 
 Lai dzēstu birku, izvēlies **Dzēst** (vai atkritnes ikonu). Tas noņem birku no katras diskusijas, aptaujas, secinājuma un komentāra organizācijā.
-
-![dzēst birku](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Izvēlies birkas, lai tās pievienotu vai noņemtu. Izmaiņas tiek saglabātas u
 
 Izvēlnē ir redzamas pašreizējā grupā izmantotās birkas, neizmantotās organizācijas birkas un vienumam atlasītās birkas. Organizācijā ar vairākām grupām izvēlies **Rādīt birkas no citām grupām**, lai iekļautu birkas, kas izmantotas tikai citās grupās, vai **Rādīt šajā grupā izmantotās birkas**, lai atkal sašaurinātu sarakstu.
 
-![rediģēt birkas pavedienā](tags_thread_edit.png)
+![Iekļautā birku izvēlne, kas atvērta pavediena galvenē](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

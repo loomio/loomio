@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: 1756f4807d3259c9
+  introduction: 106de5f338ee0502
   description: b507b2497ab46d81
   cover-image-and-logo: 90892e58cd7c58da
   name: cfed39987d1f99e3
@@ -14,18 +14,18 @@ generated:
 title: Profil skupiny
 title_source: 4932e030e9b908fe
 title_generated: 4d23e9c86d0adb99
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Profil skupiny
 
-Na kartě Profil nastavíš, jak se tvoje skupina označuje a představuje. Na stránce skupiny otevři **Nastavení**, vyber **Upravit nastavení skupiny** a zvol **Profil**.
+Na stránce Profil nastavíš, jak se tvoje skupina označuje a představuje. Na stránce skupiny otevři **Nastavení** a zvol **Profil**.
 
 ![Nastavení profilu skupiny](group_profile.png)
 

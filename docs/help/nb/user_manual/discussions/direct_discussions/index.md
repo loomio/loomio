@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 4d6515f6723252bc
+  introduction: c3734ce3c5bb0ac3
   contacting-someone-via-a-direct-discussion: 07020b48ac39ed15
 title: Direkte diskusjoner
 title_source: ccfab058f1f7c146
 title_generated: 69a941a64a609970
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ Legg til personer eller e-postadresser i feltet **Inviter** for å velge hvem so
 
 Direkte diskusjoner støtter de samme kommentarene, avstemningene og formateringsverktøyene som gruppediskusjoner. De passer godt til private samtaler eller utkast når det ikke er behov for en undergruppe.
 
-![Et skjema for en direkte diskusjon uten valgt gruppe og med Samira Patel i Inviter-feltet](direct-discussion-example.png)
+![Et skjema for en direkte diskusjon uten valgt gruppe og med Ryan Tane i Inviter-feltet](direct-discussion-example.png)
 
 Åpne **Alle grupper** og velg **Direkte** under **Tråder** (eller velg antallet direktetråder på **Tråder**-kortet) for å se de direkte diskusjonene dine. Velg deretter **Ny tråd** for å starte en direkte diskusjon. Du kan også åpne **Personer** under **Alle grupper** og velge **Direktetråd** ved siden av navnet til en person.
 

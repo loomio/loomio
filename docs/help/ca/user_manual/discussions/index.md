@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: a7e91f986d2b0611
+  introduction: e21247e15e8acad3
   common-uses: 63c24a639f52c75f
   boards-and-governance: eba5654b5820854d
   member-participation: '014008f3a6cff29e'
@@ -14,11 +14,11 @@ generated:
 title: Discussions
 title_source: 60157cfcfe3f31c3
 title_generated: 60157cfcfe3f31c3
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -36,7 +36,7 @@ Pots fer servir les discussions tant per compartir novetats generals com per org
 
 A mesura que les persones comenten i voten, el fil va creant un registre de fites a les quals pots accedir en qualsevol moment. Per començar, consulta [Inicia una discussió](/en/user_manual/discussions/starting_a_discussion/) i [Ús dels fils](/en/user_manual/discussions/using_discussions/).
 
-![La discussió sobre ampolles retornables per als clients d'una cafeteria, amb un comentari i una proposta](discussion-example.png)
+![La discussió sobre les regates crepusculars d'hivern i el protocol de seguretat a l'aigua, amb un comentari i una proposta](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

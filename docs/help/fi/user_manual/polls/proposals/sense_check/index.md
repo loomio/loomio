@@ -1,26 +1,26 @@
 ---
 title: Sense check
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/sense_check/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: f4e966c7f8b138c9
   when-to-use-sense-check: c70985229c659d2f
-  example-check-a-trial-plan: 8055cad3418b4bb7
-  set-up-the-proposal: 8106c7ab17a225e6
-  vote: 2440e2649ed1ff05
-  read-the-results: 9cac8b6f7c7de36f
-  share-an-outcome: b05f9f889a838d47
+  example-check-a-trial-plan: 523ef3bb3bf27ff7
+  set-up-the-proposal: 5a762137d82012f8
+  vote: 48d05442c6f7c886
+  read-the-results: 15a2ed12a5243eaa
+  share-an-outcome: 489fead0aba2a4bb
 generated:
   introduction: 533bf18d357746ee
   when-to-use-sense-check: 322c9caae40ba932
-  example-check-a-trial-plan: b4a0ec34916b1eb5
-  set-up-the-proposal: 6533aa943612db90
-  vote: 2d32a9975761d972
-  read-the-results: 6c810d04e13efbfa
-  share-an-outcome: b6f30ff7512bcc32
+  example-check-a-trial-plan: 35aa852cb42bb94a
+  set-up-the-proposal: 4d9d95c92512c44c
+  vote: 2c6fab23fa126350
+  read-the-results: 2e6cc604143a94c2
+  share-an-outcome: b0c02c4b73336503
 title_source: e9ac5b767e01ae7b
 title_generated: e9ac5b767e01ae7b
 ---
@@ -48,9 +48,9 @@ Käytä tunnustelua, kun haluat:
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Esimerkki: tarkista kokeilusuunnitelma
+## Esimerkki: tarkista turvallisuusohjeen luonnos
 
-Oatmilk-osuuskunta on laatinut luonnoksen palautettavien pullojen kokeilusta. Se järjestää tunnustelun selvittääkseen, ovatko keräysaikataulu, pesun tarkistukset ja raportointisuunnitelma valmiita lopulliseen arviointiin.
+All Hands -purjehdusseura on laatinut luonnoksen talvikilpailujen ja vesillä liikkumisen turvallisuusohjeesta. Se järjestää tunnustelun selvittääkseen, ovatko pelastusvenesäännöt, VHF-vaatimukset ja tuulirajat valmiita viralliseen hyväksyntään.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -58,15 +58,13 @@ Oatmilk-osuuskunta on laatinut luonnoksen palautettavien pullojen kokeilusta. Se
 
 Kerro, missä vaiheessa idea on ja miten palautetta käytetään. Säilytä vastausten oletusmerkitykset tai muokkaa niitä vastaamaan ryhmän käyttämää kieltä. Aseta sulkemisaika niin, että suunnitelman muokkaamiseen jää riittävästi aikaa.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Äänestä
 
 Osallistujat valitsevat vastauksen, joka parhaiten kuvaa heidän tämänhetkistä näkemystään, ja kertovat, mikä on valmista tai mitä pitäisi muuttaa. Hyödyllinen perustelu antaa ehdotuksen laatijalle konkreettisen asian, johon tarttua.
 
-![](../proposal_sense_check_voting.png)
+![Tunnustelun äänestyslomake talven turvallisuus- ja kilpailuohjeen luonnokselle](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -74,12 +72,10 @@ Osallistujat valitsevat vastauksen, joka parhaiten kuvaa heidän tämänhetkist�
 
 Kaavio näyttää kunkin vastauksen saamien äänten määrän ja osuuden. Lue myös perustelut äänten jakauman lisäksi: yksi hyvin perusteltu huoli voi vaatia huomiota, vaikka useimmat osallistujat valitsisivat **Näyttää hyvältä**.
 
-![](../proposal_sense_check_results.png)
+![Tunnustelun tulokset ja äänestäjien perustelut, joissa korostuu pelastus-RIB-veneen kipparikattavuus](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Jaa johtopäätös
 
 Kun tunnustelu sulkeutuu, jaa johtopäätös. Tiivistä muutokset, jotka ryhmä tekee, tai kirjaa, että idea on valmis päätösprosessin seuraavaan vaiheeseen. Katso sivulta [Jaa johtopäätös](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), miten johtopäätökset toimivat.
-
-![Johtopäätös, jossa kerrotaan, että suunnitelmaa muokataan ennen lopullista arviointia](outcome.png)

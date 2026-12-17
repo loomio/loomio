@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: 42122d063faa3a3b
+  introduction: f3387c6cf4bbe8b2
   group-data-is-permanently-deleted-after-90-days: 1b7ed53e083e4e64
 title: Smazání skupiny
 title_source: 9a0868f49f1262ea
 title_generated: b041591e267ccd84
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,11 +25,9 @@ Než skupinu smažeš, [exportuj data skupiny](/en/user_manual/groups/data_expor
 
 Chceš-li skupinu smazat, otevři na stránce skupiny **Nastavení** a vyber **Smazat skupinu**.
 
-![Akce Smazat skupinu na stránce nastavení skupiny Oatmilk Cooperative](group_delete_group.png)
-
 Pro potvrzení smazání zadej identifikátor skupiny.
 
-![Potvrzovací formulář vyžadující identifikátor skupiny Oatmilk Cooperative](group_delete_group_confirm.png)
+![Potvrzovací formulář vyžadující identifikátor skupiny All Hands Sailing Club](group_delete_group_confirm.png)
 
 Po potvrzení smazání:
 

@@ -3,7 +3,7 @@ sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -12,7 +12,7 @@ generated:
   introduction: 3977233f096ad1f7
   sign-in-with-a-passkey: 17d98486c0c57b9b
   sign-in-with-email-and-password: d797139bdcc9e9c1
-  get-a-sign-in-code: '0189136b22384929'
+  get-a-sign-in-code: 31e676f975b3bc95
   create-an-account: 472b321c853bbfc1
   sign-in-with-google: ac141cdf507d3a18
   other-loomio-sites: a2b36565c4b2db6b
@@ -20,11 +20,11 @@ generated:
 title: Iniciar la sessió
 title_source: 824a1d703ce676bb
 title_generated: bc61a25bef3cea9d
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -60,8 +60,6 @@ Si no tens contrasenya o no la recordes, selecciona **Envia'm un codi**.
 Selecciona **Envia'm un codi**, introdueix la teva adreça de correu electrònic i envia el formulari. Per privacitat, Loomio mostra la mateixa confirmació tant si l'adreça pertany a un compte com si no.
 
 Si l'adreça pertany al teu compte, Loomio t'envia un codi de sis dígits per correu electrònic. Torna al formulari d'inici de sessió, introdueix el codi i selecciona **Inicia la sessió**. Els codis caduquen al cap de 24 hores i només es poden utilitzar una vegada. Si no reps el correu, comprova la carpeta de correu brossa i assegura't que has introduït l'adreça del teu compte.
-
-![El formulari de Loomio per introduir un codi d'inici de sessió de sis dígits](sign_in_code.png)
 
 Després d'iniciar la sessió amb un codi, Loomio t'ofereix establir o substituir la teva contrasenya, o afegir una clau d'accés si el navegador les admet. Pots ometre aquest pas i continuar utilitzant codis enviats per correu electrònic.
 

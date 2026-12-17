@@ -1,18 +1,18 @@
 ---
 title: プロフィール
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: 2fe3b83e6aca340b
+  introduction: 2226401ecd12c4a5
   description: 2759efce47194c46
   cover-image-and-logo: d8113deb64b65d09
   name: 92468fa96d199126
@@ -25,7 +25,7 @@ title_generated: d9251b856c472b7a
 
 # グループのプロフィール
 
-プロフィールタブでは、グループの名前や紹介内容を設定します。グループページで**設定**を開き、**グループ設定を編集する**を選択して、**プロフィール**を選択します。
+プロフィールページでは、グループの名前や紹介内容を設定します。グループページで**設定**を開き、**プロフィール**を選択します。
 
 ![グループのプロフィール設定](group_profile.png)
 

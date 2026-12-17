@@ -1,26 +1,26 @@
 ---
 sections:
   introduction: 46c095b75ad63f90
-  what-it-looks-like-in-chat: f317dcdbffe349dc
+  what-it-looks-like-in-chat: 78614682ad80d1ef
   generate-a-webhook-url: ededdedfffbe6bcb
-  set-up-a-chat-integration: 5a727120f9967d49
-  invite-to-poll: ffa06cde4354b243
-  automatic-notifications: 21e1f83202af63e1
+  set-up-a-chat-integration: 5ebbcc602e331061
+  invite-to-poll: 611f636522ff3123
+  automatic-notifications: f7f9d1423c621f05
 generated:
   introduction: 2f6c9bb66c3b1bc3
-  what-it-looks-like-in-chat: e4893bf409a56e17
+  what-it-looks-like-in-chat: c862b960c302abbf
   generate-a-webhook-url: 1d2380b4446cf234
-  set-up-a-chat-integration: f0e54f95162fae8f
-  invite-to-poll: 9d9bfc1a9deecc81
-  automatic-notifications: e9024050d11d790b
+  set-up-a-chat-integration: a3aa71b1cacaf4ca
+  invite-to-poll: 9744660debb0660b
+  automatic-notifications: f7b0072ff672ecd1
 title: Tērzēšanas integrācijas
 title_source: 0eca19d30c6d7d3c
 title_generated: 46b9874111298505
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/chatbots/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Tu vari sūtīt paziņojumus uz savu tērzētavu manuāli ikreiz, kad uzaicini c
 
 ## Kā tas izskatās tērzēšanā
 
-![](chatbot_in_slack.png)
+![Loomio paziņojuma piemērs, kas publicēts Slack kanālā](chatbot_in_slack.png)
 
 <!-- translation-section: generate-a-webhook-url -->
 
@@ -61,15 +61,10 @@ Vari arī pievienot citus pakalpojumus, kas pieņem ienākošās tīmekļa aizķ
 
 Tev jābūt grupas administratoram, lai pievienotu vai rediģētu tērzēšanas integrācijas.
 
-1. Kad esi iestatījis savu tērzēšanas pakalpojumu (skatīt iepriekš), atver **Iestatījumi** savas grupas lapā pakalpojumā Loomio un izvēlies **Tērzēšanas integrācijas**.
+1. Kad esi iestatījis savu tērzēšanas pakalpojumu (skatīt iepriekš), atver **Iestatījumi** savas grupas lapā pakalpojumā Loomio un izvēlies **Čata integrācijas**.
+2. Pievieno jaunu tērzēšanas integrāciju savam pakalpojumam, ievadi nosaukumu (piemēram, "All Hands Sailing Club chat") un ielīmē tīmekļa aizķeres URL.
 
-   ![](loomio-group-settings.png)
-
-   ![](loomio-settings-chatbots.png)
-
-2. Pievieno jaunu tērzēšanas integrāciju savam pakalpojumam, ievadi nosaukumu (piemēram, "Discord #general") un ielīmē tīmekļa aizķeres URL.
-
-   ![](loomio-chatbot-form.png)
+   ![Tērzēšanas integrācijas forma ar nosaukumu, tīmekļa aizķeres URL un automātisko paziņojumu izvēles rūtiņām](loomio-chatbot-form.png)
 
 3. Atzīmē notikumus, par kuriem vēlies sūtīt paziņojumus automātiski, vai atstāj tos neatzīmētus, ja vēlies sūtīt paziņojumus tikai manuāli, un pēc tam saglabā. Šos iestatījumus vari mainīt jebkurā laikā.
 
@@ -79,18 +74,10 @@ Tev jābūt grupas administratoram, lai pievienotu vai rediģētu tērzēšanas 
 
 Lai paziņotu savai tērzētavai par aptauju vai diskusiju, atver to un izvēlies **Uzaicināt** (vai citu paziņojuma darbību, piemēram, **Kopīgot secinājumu**, **Atgādināt balsot** vai **Aptauja rediģēta**). Izvēlies savu tērzēšanas integrāciju no saņēmēju saraksta un nosūti paziņojumu.
 
-![](invite_button_on_proposal.png)
-
-![](invite_to_vote_1.png)
-
-![](invite_to_vote_2.png)
-
-![](chatbot_in_slack.png)
+![Logs Balsotāju pārvaldība ar tērzēšanas integrāciju, kas atlasīta kā saņēmējs, un nosūtīšanai gatavu paziņojuma ziņojumu](invite_to_vote_2.png)
 
 <!-- translation-section: automatic-notifications -->
 
 ### Automātiskie paziņojumi
 
 Lai sūtītu paziņojumu ikreiz, kad notiek noteikts notikums, rediģē tērzēšanas integrāciju un atzīmē šo notikumu.
-
-![](chatbot_enable_automatic_notifications.png)

@@ -7,7 +7,7 @@ With group data export, you can:
 - Download member data to audit group membership.
 - Archive or analyze your group's threads, comments, and polls.
 - Open poll results in a spreadsheet or script.
-- [Print or save PDFs of a thread or poll for your records.](#print-thread-to-pdf)
+- [Print or save a thread as PDF or Markdown](/en/user_manual/discussions/using_discussions#print) for your records.
 - Move your group, including its users, threads, polls, and files, to another Loomio server.
 
 You can use this feature to move from Loomio's hosted service to a [self-hosted server](https://github.com/loomio/loomio). If you run your own server and want to move to Loomio's managed hosting in the USA, EU, or Australia, [contact us](/contact).
@@ -20,7 +20,7 @@ You can use this feature to move from Loomio's hosted service to a [self-hosted 
 
 Only a group admin can export group data. Open **Settings** on the group page and select **Export group data**.
 
-![Export group data action on the Oatmilk Cooperative settings page](group_export_group_data.png)
+![Export group data page showing CSV, HTML, and JSON download options](group_export_group_data.png)
 
 Loomio prepares the export in the background and emails you a download link when it is ready. The link stays active for one week.
 
@@ -57,14 +57,6 @@ The JSON export does not include:
 - Subgroups awaiting deletion
 - Anonymous polls that have not closed
 - Direct threads and polls that do not belong to the group
-
-<!-- translation-section: print-thread-to-pdf -->
-
-## Print thread to PDF
-
-To save a single thread for your records, open its actions menu and select **Print**. Loomio generates an HTML page with the thread's comments, polls, votes, outcomes, and formatting. Use your browser's print tool to print it or save it as a PDF, or copy the content into another document.
-
-![Print action for the returnable bottles discussion](discussion_print_discussion.png#width-90)
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

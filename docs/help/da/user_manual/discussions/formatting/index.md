@@ -1,45 +1,45 @@
 ---
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: dea8b16938cf22ad
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: 5cb9e7bf3436a0a0
-  attach-file: 1aae4a58b5d5bd3f
-  remove-attachments: 2dc7e98d384f1138
-  insert-image: e99c26db61950aa4
-  insert-link: 1661c18d490040f9
-  insert-emoji: 480dbe4405d76587
-  headings: b91fa3fdd84b6a0b
-  bold-italicize-strikethrough: 94e463ba5eca61cb
-  list: 6bd300129dafa2bb
-  numbered-list: 9f9325678f10d1e5
-  task-list: 652a791e866af6ae
-  colors: 8c05fb639df93484
-  align: 5991d263f8cdb13f
-  embed-videos-and-webpages: 9d3b27928d3f4d06
-  quote: 99a3b8e0e31fdfbb
-  code-block: ff415e3ebf50afff
-  divider: c5165ba8ecb1b869
-  add-table: '058945c9ef74c7be'
+  introduction: d410998e3e82fde2
+  attach-file: f9c2cd3e1e51f4ec
+  remove-attachments: 3894fbf01ed4fed2
+  insert-image: 0b3f8ed4d66629aa
+  insert-link: 23771eea953e25d8
+  insert-emoji: 5eb46d1e26ca439e
+  headings: dd9faeedb01d8bc9
+  bold-italicize-strikethrough: e701d32e9ef62e49
+  list: 232eb4b3066b3a40
+  numbered-list: 47e554e09db0ec01
+  task-list: 03571f35fb0f57d1
+  colors: ca7535c199f1bddb
+  align: 0610406accfe8fb2
+  embed-videos-and-webpages: e5723531c9af5216
+  quote: 606036bb0cb95b61
+  code-block: eed28e670721a3e8
+  divider: 11204649c9a2f96e
+  add-table: 6db5715d92608c44
   markdown: 7fe1d9f94a542517
   rich-text: 0d7f602178b4b3ec
   linking-to-threads-and-groups: 774e09e8f6a72d41
@@ -48,8 +48,8 @@ title_source: 29d4198e41d8221a
 title_generated: d2e35a950a5463df
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -61,7 +61,7 @@ Formateringslinjen vises under tekstfeltet, når du starter eller redigerer en d
 
 Hold markøren over et ikon for at se dets navn.
 
-![](thread_format_bar.png)
+![Udvidet formateringslinje over et formateret udkast til en sejlregatta-briefing med overskrifter, fremhævning, liste, citat, tabel og en vedhæftet PDF](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -69,15 +69,11 @@ Hold markøren over et ikon for at se dets navn.
 
 Vælg papirclipsikonet under tekstfeltet for at vedhæfte filer fra din enhed.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Fjern vedhæftede filer
 
 Vælg **×** ud for et filnavn, mens du redigerer, for at fjerne filen.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -85,7 +81,7 @@ Vælg **×** ud for et filnavn, mens du redigerer, for at fjerne filen.
 
 Vælg **Indsæt billede** for at uploade et billede, eller indsæt et direkte i editoren. Billedet vises i selve teksten i din diskussion, afstemning eller kommentar.
 
-![](format_insert_example.png)
+![Indlejret sejlbillede i skumringen indsat i diskussionseditoren](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -98,8 +94,6 @@ Du kan linke til enhver webside eller ethvert onlinedokument:
 3. Indsæt URL'en i **Indsæt link**, og vælg **ansøge**.
 
 Kontrollér delingstilladelserne for eksterne dokumenter, så deltagerne kan åbne dem. Hvis der vises en forhåndsvisning af et link under din tekst, kan du fjerne den.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -125,8 +119,6 @@ I et andet trin kan du vælge toppen af tråden eller gruppen eller indsnævre l
 
 Vælg smileyikonet for at vælge en emoji.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Overskrifter
@@ -135,15 +127,11 @@ Brug **Overskrift 1**, **Overskrift 2** og **Overskrift 3** til at strukturere l
 
 `H1`–`H3`-overskrifter i en tråds kontekst vises direkte i sidepanelet **Gå til**, og kommentarer, der indeholder en `H1`–`H3`-overskrift, føjes automatisk til **Gå til** som milepælslinks. Du kan også linke direkte til enhver overskrift i en tråd eller gruppebeskrivelse ved at skrive **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Fed, kursiv og gennemstregning
 
 Markér tekst, og vælg fed, kursiv eller gennemstregning for at fremhæve eller gennemstrege ord.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -151,23 +139,17 @@ Markér tekst, og vælg fed, kursiv eller gennemstregning for at fremhæve eller
 
 Brug **Liste** til at oprette punktopstillinger.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## Nummereret liste
 
 Brug **Nummereret liste** til trin eller punkter i rækkefølge.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
 ## Opgaveliste
 
 Brug **Opgaveliste** til at tilføje afkrydsningsfelter. Nævn et gruppemedlem med @, mens du skriver en opgave, for at tildele opgaven til medlemmet. Vælg derefter **Tilføj forfaldsdato** for at angive en forfaldsdato og en påmindelse.
-
-![](format_tasks.png)
 
 Se [Tildel og følg op på opgaver](/en/user_manual/discussions/tasks/) for flere oplysninger.
 
@@ -177,15 +159,11 @@ Se [Tildel og følg op på opgaver](/en/user_manual/discussions/tasks/) for fler
 
 Brug **Farver** til at fremhæve markeret tekst.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## Justering
 
 Juster teksten til venstre, i midten eller til højre.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -196,7 +174,7 @@ Du kan indlejre understøttede videoer og websider overalt, hvor formateringslin
 1. Kopiér videoens eller websidens URL.
 2. Vælg **Indlejr video**, indsæt URL'en, og vælg **ansøge**.
 
-![](format_embed.png)
+![Indlejringsdialog med en video-URL indtastet over formateringslinjen](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -209,15 +187,11 @@ Du kan indlejre understøttede videoer og websider overalt, hvor formateringslin
 
 Brug **Citere** til at fremhæve et citat eller henlede opmærksomheden på vigtig tekst.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Kodeblok
 
 Brug **Kodeblok** til at vise kode eller præformateret tekst.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -225,15 +199,11 @@ Brug **Kodeblok** til at vise kode eller præformateret tekst.
 
 Brug **Afdeler** til at indsætte en vandret linje mellem afsnit.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## Tilføj tabel
 
 Indsæt en tabel, og brug tabelværktøjerne til at tilføje eller fjerne rækker og kolonner.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 

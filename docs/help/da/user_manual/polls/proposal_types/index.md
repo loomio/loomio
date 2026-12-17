@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: fe36cfdc74964e58
+  introduction: ace7356f96377ddd
   simple-poll: 315affeb2b8aa12c
   score-poll: 56dc3792617e0d3f
   dot-vote: 6d1a861c4d8b7843
@@ -18,11 +18,11 @@ generated:
 title: Afstemninger
 title_source: 996729458535904a
 title_generated: d246fe9fb8b86dfb
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 needs_review:
   simple-poll: use "Valg" instead of "Vælge" for "Choose"
 ---
@@ -32,6 +32,8 @@ needs_review:
 # Afstemninger
 
 Afstemninger indsamler valg, scorer, pointfordelinger, rangeringer, tilgængelighed eller stemmesedler til valg. Vælg en afstemningsmetode ud fra, hvad deltagerne har brug for at udtrykke, og hvordan du vil bruge resultatet. Brug et [forslag](/en/user_manual/polls/proposals/), når deltagerne skal tage stilling til et udsagn eller en fremgangsmåde.
+
+![Fanen Afstemninger i skabelonvælgeren med Valg, Score, Fordeling, Rangering, Tidsafstemning, Begivenhed og STV-valg](poll_templates_list.png)
 
 | Hvad du vil gøre | Metode | Sådan fungerer resultatet |
 | --- | --- | --- |

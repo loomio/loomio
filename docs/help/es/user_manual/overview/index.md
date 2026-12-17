@@ -1,24 +1,24 @@
 ---
 title: Primeros pasos
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 155f0ac0e42108b6
   how-loomio-works: feb6b2d3dadadcb0
-  groups: 3f44c0fdf49b49e9
-  discussions: 07273ea3270090de
-  polls-and-proposals: 0e899ec43517e965
+  groups: '04248165f1c09b30'
+  discussions: 76e48ca11396d171
+  polls-and-proposals: eb3c6c85762d243d
   try-it-out: 1d5dd043da1313cc
   how-people-use-loomio: 504f5907a6f84337
 title_source: 831d0f72d242b7d1
@@ -49,7 +49,7 @@ Loomio tiene tres partes principales: grupos, discusiones y encuestas.
 
 Un grupo es un espacio donde una organización, un equipo o una comunidad puede trabajar en conjunto. La página de inicio explica el propósito del grupo y contiene enlaces a los hilos, encuestas, miembros, archivos, tareas, marcadores y ajustes del grupo.
 
-![](orientation_group.png)
+![Encabezado del grupo All Hands Sailing Club, descripción y tarjetas de navegación](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Un grupo es un espacio donde una organización, un equipo o una comunidad puede 
 
 Las discusiones reúnen la información y la conversación sobre un tema. Las personas pueden compartir contexto, comentar, responder, reaccionar y usar encuestas para que una discusión avance hacia una conclusión.
 
-![](orientation_discussion.png)
+![Discusión «Winter Twilight Racing and On-Water Safety Protocol» con contexto y comentarios](orientation_discussion.png)
 
 Con el tiempo, las discusiones crean un registro que permite buscar la información que tu grupo consideró y las decisiones que tomó.
 
@@ -67,7 +67,7 @@ Con el tiempo, las discusiones crean un registro que permite buscar la informaci
 
 Las encuestas ayudan a un grupo a conocer las preferencias, recopilar consejos y tomar decisiones. Las distintas plantillas de encuestas permiten seguir distintos procesos. Una propuesta pide a las personas que respondan a una línea de acción sugerida y expliquen el motivo de la respuesta.
 
-![](orientation_proposal.png)
+![Propuesta de financiación de la regata con los detalles y las opciones de votación De acuerdo, Abstención y En desacuerdo](orientation_proposal.png)
 
 Las encuestas pueden formar parte de una discusión o realizarse de forma independiente desde **Sondeos** en la página de un grupo.
 

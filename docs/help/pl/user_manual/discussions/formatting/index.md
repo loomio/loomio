@@ -1,45 +1,45 @@
 ---
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: dea8b16938cf22ad
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: d6bd67c10ea52e7c
-  attach-file: 23941080d7d81f02
-  remove-attachments: cc147b6d81f1cede
-  insert-image: '09083651c11fdddc'
-  insert-link: 2addb4b5cba4fe10
-  insert-emoji: '09cc70198ca013e0'
-  headings: b6d7cdb80be67ca7
-  bold-italicize-strikethrough: 4827fbb596f74c8b
-  list: e0a30f06a2e5629f
-  numbered-list: f9a1e2304a79b696
-  task-list: 6f57ccedc086778c
-  colors: 16b9053a90a780ee
-  align: '08c6072cc35aa966'
-  embed-videos-and-webpages: dfaaa8ae87ab6005
-  quote: 75da39dde020b6f8
-  code-block: 8847cba94c6b7515
-  divider: 892acdf1889f3a70
-  add-table: 9666bb8fb07bba0a
+  introduction: d5d16512e100fdb9
+  attach-file: 6ddef6bc5d34e456
+  remove-attachments: 7dc45f1068816411
+  insert-image: d69cabcf57f83a67
+  insert-link: 1e98fa99fd633749
+  insert-emoji: 7e3fd8b3ff046683
+  headings: d7422bf9e2dee58b
+  bold-italicize-strikethrough: 445d2a5bca6cd9b5
+  list: 7add8ef5bac523d6
+  numbered-list: 45d53e1a885fdb13
+  task-list: 46e8bd0b532db4f6
+  colors: 384136bd414ca63c
+  align: ebf958c0407a7da9
+  embed-videos-and-webpages: 9c751837a4353920
+  quote: 7ea0eadc0ba237e6
+  code-block: 0a2ce45eaca8179a
+  divider: 8c74355f9651c0d0
+  add-table: cd12706058accdc3
   markdown: 0c8a1b51bded88ab
   rich-text: 00ca28f743838730
   linking-to-threads-and-groups: 8e3eb7eaf4b7f574
@@ -48,8 +48,8 @@ title_source: 29d4198e41d8221a
 title_generated: 9418ea0dfaeb2912
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -61,7 +61,7 @@ Pasek formatowania pojawia się pod polem tekstowym, gdy rozpoczynasz lub edytuj
 
 Najedź kursorem na dowolną ikonę, aby zobaczyć jej nazwę.
 
-![](thread_format_bar.png)
+![Rozwinięty pasek narzędzi formatowania nad sformatowanym szkicem odprawy przed regatami żeglarskimi z nagłówkami, wyróżnieniem, listą, cytatem, tabelą i załączonym plikiem PDF](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -69,15 +69,11 @@ Najedź kursorem na dowolną ikonę, aby zobaczyć jej nazwę.
 
 Wybierz ikonę spinacza pod polem tekstowym, aby dołączyć pliki ze swojego urządzenia.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Usuń załączniki
 
 Podczas edycji wybierz **×** obok nazwy pliku, aby go usunąć.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -85,7 +81,7 @@ Podczas edycji wybierz **×** obok nazwy pliku, aby go usunąć.
 
 Wybierz **Wstaw obraz**, aby przesłać obraz, lub wklej go bezpośrednio do edytora. Obraz pojawi się w treści dyskusji, ankiety lub komentarza.
 
-![](format_insert_example.png)
+![Zdjęcie żeglarskie o zmierzchu wstawione w treści edytora dyskusji](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -98,8 +94,6 @@ Możesz dodać link do dowolnej strony internetowej lub dokumentu online:
 3. Wklej adres URL w polu **Wstaw link** i wybierz **Zastosuj**.
 
 Sprawdź uprawnienia udostępniania każdego zewnętrznego dokumentu, aby uczestnicy mogli go otworzyć. Jeśli pod tekstem pojawi się podgląd linku, możesz go usunąć.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -125,8 +119,6 @@ W kolejnym kroku możesz wybrać początek wątku lub grupy albo zawęzić link 
 
 Wybierz ikonę uśmiechniętej buźki, aby wybrać emoji.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Nagłówki
@@ -135,15 +127,11 @@ Użyj opcji **Nagłówek 1**, **Nagłówek 2** i **Nagłówek 3**, aby uporządk
 
 Nagłówki `H1`–`H3` w kontekście wątku pojawiają się bezpośrednio na pasku bocznym **Przejdź do**, a komentarze zawierające nagłówek `H1`–`H3` są automatycznie dodawane do sekcji **Przejdź do** jako linki do kamieni milowych. Możesz też utworzyć bezpośredni link do dowolnego nagłówka w wątku lub opisie grupy, wpisując **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Pogrubienie, kursywa i przekreślenie
 
 Zaznacz tekst i wybierz pogrubienie, kursywę lub przekreślenie, aby wyróżnić lub przekreślić słowa.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -151,23 +139,17 @@ Zaznacz tekst i wybierz pogrubienie, kursywę lub przekreślenie, aby wyróżni�
 
 Użyj opcji **Lista**, aby utworzyć listę punktowaną.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## Lista numerowana
 
 Użyj opcji **Lista numerowana**, aby przedstawić kroki lub elementy w określonej kolejności.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
 ## Lista zadań
 
 Użyj opcji **Lista zadań**, aby dodać pola wyboru. Podczas wpisywania zadania dodaj wzmiankę z użyciem @, aby przypisać je członkowi grupy, a następnie wybierz **Dodaj termin**, aby ustawić termin i przypomnienie.
-
-![](format_tasks.png)
 
 Szczegóły znajdziesz na stronie [Przypisuj i śledź zadania](/en/user_manual/discussions/tasks/).
 
@@ -177,15 +159,11 @@ Szczegóły znajdziesz na stronie [Przypisuj i śledź zadania](/en/user_manual/
 
 Użyj opcji **Zabarwienie**, aby wyróżnić zaznaczony tekst kolorem.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## Wyrównanie
 
 Wyrównaj tekst do lewej, do środka lub do prawej.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -196,7 +174,7 @@ Możesz osadzać obsługiwane filmy i strony internetowe wszędzie tam, gdzie po
 1. Skopiuj adres URL filmu lub strony internetowej.
 2. Wybierz **Wstaw wideo**, wklej adres URL i wybierz **Zastosuj**.
 
-![](format_embed.png)
+![Okno osadzania z wpisanym adresem URL filmu nad paskiem formatowania](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -209,15 +187,11 @@ Możesz osadzać obsługiwane filmy i strony internetowe wszędzie tam, gdzie po
 
 Użyj opcji **Cytat**, aby wyodrębnić cytat lub zwrócić uwagę na ważny fragment tekstu.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Blok kodu
 
 Użyj opcji **Blokada kodu**, aby wyświetlić kod lub tekst z zachowaniem formatowania.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -225,15 +199,11 @@ Użyj opcji **Blokada kodu**, aby wyświetlić kod lub tekst z zachowaniem forma
 
 Użyj opcji **Rozdzielacz**, aby wstawić poziomą linię między sekcjami.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## Dodawanie tabeli
 
 Wstaw tabelę i użyj jej narzędzi, aby dodawać lub usuwać wiersze i kolumny.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 

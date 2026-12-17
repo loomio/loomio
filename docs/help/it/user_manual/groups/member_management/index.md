@@ -1,72 +1,168 @@
 ---
-title: Gestione dei membri
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+title: Membri
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 560d611ab45e50e2
-  administering-your-group: e0c9239263131492
-  managing-subgroups: 966bb5bd7e4ca6fb
-  removing-members: 427303277a0ecb7f
-  leaving-group: 69332aeda981c679
-  set-title: eb9a52e3d6c21d43
+  introduction: c3332a7f31fd933f
+  removing-members: 94afe17a706cb773
+  leaving-group: c4c0a65af228ad0b
+  set-title: b860d251a5d7e6e8
   member-email-addresses: 0e800419a7bdacc6
+  send-invitations-via-email: 904c499356067344
+  invite-many-at-once: b16b041c438139ef
+  invite-people-to-subgroups: 6c2ac41cc7ac721d
+  share-a-link-to-your-group: 3206f1085da2d300
+  request-to-join-group: f168a33680677781
+  review-membership-requests: adb2b38a2093dabe
+  managing-invitations: b169967a7433ee8c
+  invitation-notification-history: edfe660cfce18887
+  re-send-invitations: eeaab3068492c3d1
+  cancelling-invitations: 90a59e1905eafbf6
 generated:
-  introduction: 8b6cd58b825f5da5
-  administering-your-group: dccf593c82c645d4
-  managing-subgroups: 66c2363fde81e17a
-  removing-members: 6a1c7f0f983154fd
-  leaving-group: 111ae2f67f9a379d
-  set-title: a95b964553997113
+  introduction: 42800242ae0780bd
+  removing-members: a1a2cef61dc87c9f
+  leaving-group: 156554937222eff4
+  set-title: c71554e5a1219b2d
   member-email-addresses: 1dfd13726221e7ea
-title_source: 23ac3a7fe9ee72a2
-title_generated: fef4e1fa861e8473
+  send-invitations-via-email: d650a44d08044583
+  invite-many-at-once: fe8d294d06ae5dcf
+  invite-people-to-subgroups: f5ef0066a3fe8635
+  share-a-link-to-your-group: e83e3283abbae2f1
+  request-to-join-group: dd61031a670c0586
+  review-membership-requests: 7cc9981fa0dbaaed
+  managing-invitations: 43afc750571410c8
+  invitation-notification-history: 83f346b0b6791383
+  re-send-invitations: 9f2d6ab41f156727
+  cancelling-invitations: 3ed95976da953ff0
+title_source: 1044a4c056d0d685
+title_generated: 5c5d29d2390a12bb
 ---
 
 <!-- translation-section: introduction -->
 
-# Gestione dei membri
+# Membri
 
-La scheda **Membri** nella pagina del gruppo è il luogo in cui puoi visualizzare l'elenco dei membri, filtrare e cercare le persone e gestire le impostazioni di iscrizione:
+La scheda **Membri** nella pagina del tuo gruppo è il luogo in cui puoi visualizzare e cercare nell'elenco dei membri, invitare nuove persone, esaminare le richieste di adesione e gestire l'adesione.
 
 - **[Ruoli e permessi](/en/user_manual/groups/settings/permissions):** assegna **Amministratore**, **Moderatore** o **Membro** dal menu delle azioni di una persona e confronta cosa può fare ciascun ruolo.
-- **[Invitare persone](/en/user_manual/groups/inviting_people):** invita nuovi membri tramite email o link condivisibile, invia nuovamente gli inviti in sospeso ed esamina le richieste di iscrizione.
 - **[Elettori delegati](/en/user_manual/groups/delegated_voters):** contrassegna i membri come delegati in modo che possano essere invitati come pubblico votante.
 - **[Voto ponderato](/en/user_manual/polls/weighted_voting):** usa **Modifica i pesi di voto** per impostare i pesi di voto predefiniti per i membri.
-- **Titoli, email e rimozione:** imposta i titoli dei membri, cerca per indirizzo email o rimuovi persone dal gruppo utilizzando le azioni seguenti.
 
-![Menu delle azioni per un membro nella pagina dei membri di Oatmilk Cooperative](member_management.png)
+![Menu delle azioni per un membro nella pagina dei membri di All Hands Sailing Club](member_management.png)
 
-<!-- translation-section: administering-your-group -->
+<!-- translation-section: send-invitations-via-email -->
 
-## Amministrare il tuo gruppo
+## Invia inviti tramite email
 
-Un gruppo Loomio ha tre ruoli: **amministratore del gruppo**, **moderatore** e **membro**. Consulta [Ruoli e permessi](/en/user_manual/groups/settings/permissions) per un confronto completo di ciò che può fare ciascun ruolo.
+Seleziona **Invita** nella scheda **Membri** (o nel riquadro **Membri** sulla pagina del gruppo) per inviare un'email con un collegamento di invito monouso. Il destinatario può unirsi con un account Loomio esistente o crearne uno nuovo.
 
-Gli amministratori del gruppo possono aggiungere e rimuovere membri, gestire i permessi dei membri, modificare le impostazioni di privacy del gruppo, gestire gli abbonamenti, vedere gli indirizzi email dei membri ed esportare i dati del gruppo. I moderatori possono avviare conversazioni e sondaggi e moderare qualsiasi conversazione o commento nel gruppo senza avere accesso all'amministrazione del gruppo.
+![Modulo di invito tramite email con indirizzi dei destinatari, caselle di controllo dei sottogruppi e messaggio di invito](group_invite_email.png)
 
-Chi crea un gruppo diventa amministratore del gruppo per impostazione predefinita. Ti consigliamo di avere almeno due amministratori del gruppo, in modo che ci sia sempre qualcuno in grado di gestirlo. Un gruppo può avere tutti gli amministratori del gruppo e i moderatori di cui hai bisogno.
+<!-- translation-section: invite-many-at-once -->
 
-Per cambiare il ruolo di una persona, apri il menu delle azioni accanto al suo nome nella scheda **Membri** e scegli **Membro**, **Moderatore** o **Amministratore**.
+### Invita molte persone contemporaneamente
 
-![Azione Rendi amministratore nel menu di un membro](member_make_admin.png)
+Puoi invitare fino a 100 persone alla volta inserendo o incollando indirizzi email separati da virgole o spazi.
 
-<!-- translation-section: managing-subgroups -->
+Quando inviti persone in un gruppo di un'organizzazione, puoi anche selezionare il gruppo principale o i sottogruppi correlati a cui appartieni. Espandi un gruppo selezionato in singole persone per rimuovere chiunque non desideri invitare. Le persone che sono già membri vengono escluse automaticamente.
 
-## Gestire i sottogruppi
+>[!Tip]
+>Puoi copiare una colonna di indirizzi email da Google Fogli o Microsoft Excel e incollarla direttamente nel campo di invito.
 
-Gli amministratori del gruppo principale possono iscriversi a qualsiasi sottogruppo non segreto e poi rendersi amministratori del sottogruppo.
+Quando selezioni **Invita**, Loomio invia a ciascun indirizzo un collegamento di invito univoco e monouso nella tua lingua attuale.
 
-Seleziona **Iscriviti al gruppo** nella pagina del sottogruppo.
+<!-- translation-section: invite-people-to-subgroups -->
 
-![Pulsante Iscriviti al gruppo in un sottogruppo chiuso di Oatmilk Cooperative](member_join_subgroup.png)
+### Invita persone nei sottogruppi
 
-Una volta che sei membro del sottogruppo, apri il menu delle azioni accanto al tuo nome nella scheda **Membri** e seleziona **Amministratore**.
+Quando inviti persone in un gruppo principale, puoi aggiungerle contemporaneamente a uno o più sottogruppi. Seleziona i sottogruppi a cui desideri che si uniscano quando accettano l'invito.
 
->[!Note]
->Questo non si applica ai [sottogruppi con privacy **Segreto**](/en/user_manual/groups/subgroups#permissions).
+<!-- translation-section: share-a-link-to-your-group -->
+
+## Condividi un collegamento al tuo gruppo
+
+Seleziona **Condividi** per generare un collegamento di invito riutilizzabile per una newsletter, un canale di chat, un'email o un sito web. Attiva **Includi un messaggio introduttivo** per copiare un breve messaggio insieme al collegamento.
+
+![Finestra modale del collegamento di invito condivisibile con collegamento riutilizzabile e pulsante di copia](group_invite_sharable_link.png)
+
+Per impedire alle persone di unirsi utilizzando un collegamento esistente, seleziona **Reimposta il collegamento**. Questa azione invalida il vecchio collegamento e ne crea uno nuovo.
+
+<!-- translation-section: request-to-join-group -->
+
+## Richiedi di unirti a un gruppo
+
+Le persone possono richiedere di unirsi a un gruppo Aperto o Chiuso dal relativo URL del gruppo, ad esempio `https://www.loomio.com/group-name`. I visitatori vedono i dettagli pubblici del gruppo e selezionano **Iscriviti al gruppo** per rispondere alla domanda di adesione e inviare la propria richiesta.
+
+La domanda di adesione consente ai richiedenti di presentarsi e spiegare perché desiderano unirsi.
+
+![Modulo di richiesta di adesione con un richiedente che si presenta ad All Hands Sailing Club](group_request_to_join.png)
+
+In [Privacy del gruppo](/en/user_manual/groups/settings/privacy#how-people-join), scegli **Chiedi di entrare** per richiedere la revisione delle richieste di adesione. Puoi anche personalizzare la domanda di adesione nelle impostazioni del gruppo.
+
+<!-- translation-section: review-membership-requests -->
+
+### Esamina le richieste di adesione
+
+Gli amministratori del gruppo e i membri con il permesso di aggiungere membri possono esaminare le richieste in **Richieste di adesione** nella scheda **Membri**.
+
+![Pannello delle richieste di adesione che evidenzia le azioni Approva e Rifiuta](group_review_request_to_join.png)
+
+Per ciascuna richiesta puoi:
+
+- **Approva** per aggiungere il richiedente come membro e inviargli una notifica.
+- **Ignora** per chiudere la richiesta senza inviare notifiche al richiedente né consentire un'altra richiesta.
+- **Rifiuta** per inviare una spiegazione tramite email e notifica; il richiedente potrà inviare una nuova richiesta in seguito.
+
+<!-- translation-section: managing-invitations -->
+
+## Gestione degli inviti
+
+Apri il menu dei filtri nella scheda **Membri** e seleziona **Inviti** per visualizzare gli inviti in sospeso. Usa il menu delle azioni accanto a un invito per gestirlo.
+
+![Menu delle azioni per un invito in sospeso che mostra le opzioni di cronologia di consegna, nuovo invio e revoca](group_invite_actions.png)
+
+Puoi anche rendere una persona invitata amministratore del gruppo o impostare il suo titolo (ad esempio, "Ufficiale di regata") prima che accetti.
+
+<!-- translation-section: invitation-notification-history -->
+
+### Cronologia di consegna degli inviti
+
+Se qualcuno non riceve l'email di invito, un amministratore del gruppo può verificarne lo stato di consegna. Apri il menu delle azioni accanto al suo nome nella scheda **Membri** e seleziona **Cronologia di consegna degli inviti** per vedere quando sono stati inviati gli inviti ed eventuali problemi di consegna registrati.
+
+<!-- translation-section: re-send-invitations -->
+
+### Invia di nuovo gli inviti
+
+Se qualcuno ha perso o non ha ricevuto l'email di invito, apri il menu delle azioni accanto al suo nome nella scheda **Membri** e seleziona **Invia di nuovo invito**.
+
+<!-- translation-section: cancelling-invitations -->
+
+### Revoca degli inviti
+
+Se hai inserito l'indirizzo email sbagliato o non desideri più invitare qualcuno, apri il menu delle azioni accanto al suo invito nella scheda **Membri** e seleziona **Revoca invito**.
+
+<!-- translation-section: set-title -->
+
+## Imposta titolo
+
+Il titolo di un membro indica il suo ruolo nel gruppo o l'organizzazione che rappresenta. Tu o un amministratore del gruppo potete impostare o modificare il tuo titolo selezionando **Imposta titolo** dal menu delle azioni accanto al tuo nome nella scheda **Membri**.
+
+![Finestra modale Imposta titolo che mostra il titolo del ruolo di un membro in All Hands Sailing Club](member_set_title_modal.png)
+
+Puoi avere titoli diversi in sottogruppi diversi.
+
+<!-- translation-section: member-email-addresses -->
+
+## Indirizzi email dei membri
+
+Solo gli amministratori del gruppo possono vedere gli indirizzi email dei membri.
+
+Per consultare tutti gli indirizzi email dei membri del gruppo e dei suoi sottogruppi, [esporta i dati del gruppo](/en/user_manual/groups/data_export) come file CSV e aprilo in Microsoft Excel o Fogli Google.
+
+Puoi anche cercare i membri per indirizzo email nella scheda **Membri** per trovare e gestire una persona specifica.
 
 <!-- translation-section: removing-members -->
 
@@ -75,8 +171,6 @@ Una volta che sei membro del sottogruppo, apri il menu delle azioni accanto al t
 Gli amministratori del gruppo possono rimuovere chiunque dal gruppo. I moderatori che hanno il permesso di invitare membri e approvare le richieste di iscrizione possono anche rimuovere i membri normali e annullare gli inviti in sospeso, ma solo gli amministratori del gruppo possono rimuovere altri amministratori del gruppo o moderatori.
 
 Per rimuovere una persona, apri il menu delle azioni accanto al suo nome e seleziona **Rimuovi dal gruppo**.
-
-![Azione Rimuovi dal gruppo nel menu di un membro](member_remove.png)
 
 Quando una persona viene rimossa da un gruppo:
 
@@ -93,25 +187,3 @@ Puoi aggiungere nuovamente i membri rimossi in un secondo momento. Rientrare nel
 Per lasciare un gruppo, apri **Configurazione** nella pagina del gruppo e seleziona **Lascia il gruppo**.
 
 Lasciare il gruppo ha gli stessi effetti sull'accesso al gruppo e ai sottogruppi della rimozione da parte di un amministratore del gruppo.
-
-![Azione Lascia il gruppo nella pagina di configurazione di Oatmilk Cooperative](member_leave_group.png)
-
-<!-- translation-section: set-title -->
-
-## Imposta titolo
-
-Il titolo di un membro indica il suo ruolo nel gruppo o l'organizzazione che rappresenta. Tu o un amministratore del gruppo potete impostare o modificare il tuo titolo selezionando **Imposta titolo** dal menu delle azioni accanto al tuo nome nella scheda **Membri**.
-
-![Azione Imposta titolo nel menu di un membro](member_set_title.png)
-
-Puoi avere titoli diversi in sottogruppi diversi.
-
-<!-- translation-section: member-email-addresses -->
-
-## Indirizzi email dei membri
-
-Solo gli amministratori del gruppo possono vedere gli indirizzi email dei membri.
-
-Per consultare tutti gli indirizzi email dei membri del gruppo e dei suoi sottogruppi, [esporta i dati del gruppo](/en/user_manual/groups/data_export) come file CSV e aprilo in Microsoft Excel o Fogli Google.
-
-Puoi anche cercare i membri per indirizzo email nella scheda **Membri** per trovare e gestire una persona specifica.

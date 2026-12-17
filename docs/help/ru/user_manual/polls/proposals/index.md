@@ -1,18 +1,18 @@
 ---
 title: Предложения
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 7d8613332d4fae34
-  choose-a-proposal-template: fe609f91a85a2a2e
+  choose-a-proposal-template: 7c5cc12323d83f70
   other-proposal-templates: 4b54411f7533cfc1
   proposal-records: 59e0591779a33a04
 title_source: 834cfc1ee23734e1
@@ -38,7 +38,7 @@ title_generated: 0d635ea815a2ebca
 | [Согласие](consent/) | Безопасно ли это попробовать или есть обоснованное возражение? | Группа принимает решения на основе согласия |
 | [Консенсус](consensus/) | Какова ваша позиция по этому предложению? | Группа стремится к общему согласию |
 
-![](proposal_templates_list.png)
+![Выбор шаблонов предложений: «Проверка мнений», «Совет», «Согласие» и «Консенсус»](proposal_templates_list.png)
 
 Выберите шаблон, варианты ответа которого соответствуют вашему вопросу. На странице каждого шаблона описаны случаи его использования, настройка, форма для подачи голоса и результаты.
 

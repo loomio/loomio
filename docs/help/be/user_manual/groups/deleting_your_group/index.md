@@ -1,15 +1,15 @@
 ---
 title: Выдаленне вашай групы
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: ca8a0906a7637cab
+  introduction: 2802d02a791c9a3f
   group-data-is-permanently-deleted-after-90-days: e0f84b7b2ff55d52
 title_source: 9a0868f49f1262ea
 title_generated: 2f36fe51d9213825
@@ -25,11 +25,9 @@ title_generated: 2f36fe51d9213825
 
 Каб выдаліць групу, адкрыйце **Налады** на старонцы групы і выберыце **Выдаліць групу**.
 
-![Дзеянне «Выдаліць групу» на старонцы налад Oatmilk Cooperative](group_delete_group.png)
-
 Увядзіце ідэнтыфікатар групы, каб пацвердзіць выдаленне.
 
-![Форма пацверджання, у якой трэба ўвесці ідэнтыфікатар Oatmilk Cooperative](group_delete_group_confirm.png)
+![Форма пацверджання, у якой трэба ўвесці ідэнтыфікатар All Hands Sailing Club](group_delete_group_confirm.png)
 
 Калі вы пацвердзіце выдаленне:
 

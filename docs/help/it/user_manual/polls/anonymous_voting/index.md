@@ -1,18 +1,18 @@
 ---
 title: Voto anonimo
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: f43c3ca84ef703cf
-  how-anonymous-voting-protects-voters: 513927d9d0de5e53
-  while-voting-is-open: 58ff031faba65ec6
+  how-anonymous-voting-protects-voters: a956ba32acf73612
+  while-voting-is-open: 2894716a4f824561
   votes-cannot-be-changed: f5b192b57a95c5b8
   why-anonymous-votes-do-not-have-reasons: 42552fae3e49278a
   results-and-exports: 537355be5100b957
-  participation-verification: 136638ef97d495c2
+  participation-verification: ed4025bd68f017c2
   reminders: 436d497a4b8072dc
   what-coordinators-and-administrators-can-see: 4c230fdfefbef1bb
   limits-of-anonymous-voting: a840cc3e7d335490
@@ -70,6 +70,8 @@ Nessun identificatore condiviso collega questi dati. I voti inviati non includon
 
 Questa separazione avviene quando il voto viene salvato e non si basa soltanto sul nascondere i nomi nell'interfaccia.
 
+![L'impostazione Voto anonimo in Altre impostazioni durante la creazione di un sondaggio](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Mentre il sondaggio è aperto
@@ -83,6 +85,8 @@ Quando qualcuno vota:
 - non viene creato alcun evento di voto, notifica, email, commento o voce di attività;
 - dopo l'invio non viene restituita alcuna copia delle sue scelte; e
 - lo schermo conferma soltanto che il suo voto è stato registrato.
+
+![Un sondaggio anonimo aperto che conferma che il tuo voto è stato registrato con i risultati nascosti fino alla chiusura](anonymous_vote_recorded.png)
 
 I dati di partecipazione non conservano l'ora precisa in cui una persona ha votato e i voti inviati non sono ordinati in base all'ora di invio.
 
@@ -121,6 +125,8 @@ Un sondaggio anonimo non può essere riaperto dopo la chiusura.
 Dopo la chiusura di un sondaggio anonimo, chiunque possa vedere i suoi risultati può vedere chi ha partecipato. Nessuno può vedere questa informazione mentre il sondaggio è aperto.
 
 Seleziona **Visualizza i voti** per vedere l'elenco. Mostra sempre chi aveva diritto di voto e non mostra mai come o quando ha votato una persona. L'informazione che indica se ogni persona ha votato appare soltanto se hanno partecipato abbastanza persone: almeno il quorum del sondaggio (se impostato), altrimenti almeno la metà degli elettori aventi diritto, e in ogni caso almeno tre voti.
+
+![L'elenco dei partecipanti di Visualizza i voti in un sondaggio anonimo chiuso che mostra gli elettori aventi diritto senza rivelare le loro scelte](anonymous_view_votes.png)
 
 I membri del gruppo e gli elettori del sondaggio vedono anche quando ogni persona è entrata nel gruppo e chi l'ha invitata. Gli amministratori del gruppo vedono anche gli indirizzi email, per distinguere le persone con lo stesso nome.
 

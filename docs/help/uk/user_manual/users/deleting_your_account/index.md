@@ -1,18 +1,18 @@
 ---
 title: Видалення облікового запису
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 18ecf22783997360
   what-does-delete-account-mean: 8ddf57b8b88de2b1
-  to-delete-your-account-entirely: 749fca51fb8a6538
+  to-delete-your-account-entirely: e235ba062df2b43f
 title_source: 26a117d6f45e95e8
 title_generated: eea2e977715f25ad
 ---
@@ -44,13 +44,10 @@ title_generated: eea2e977715f25ad
 
 1. Увійдіть до Loomio.
 2. Виберіть своє ім’я на бічній панелі, щоб відкрити **Налаштування користувача**. Якщо бічну панель закрито, відкрийте її кнопкою меню (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. У розділі **Деактивувати або видалити** виберіть **Видалити обліковий запис**.
 
-![](delete_user.png)
+![Сторінка «Налаштування користувача» з виділеним пунктом «Видалити обліковий запис» у розділі «Деактивувати або видалити»](delete_user.png)
 
 4. Підтвердьте, що ви хочете остаточно видалити свій обліковий запис.
 
-![](permanently_delete_account.png#width-80)
+![Діалогове вікно підтвердження остаточного видалення облікового запису Loomio](permanently_delete_account.png#width-80)

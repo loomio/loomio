@@ -6,14 +6,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 6a8f89f9adca3846
   find-the-right-help: 2e1de0485600ff7d
@@ -21,21 +21,21 @@ generated:
   polls: 00fc900a9e9a5a35
   start-a-proposal-or-poll: e36e3dca647d5edd
   choose-whether-to-use-a-discussion: dd29aa11aaf6a38d
-  in-a-discussion: b8ce77d312bc6526
-  without-a-discussion: 0355b4e175006d19
+  in-a-discussion: '049a1257bd001645'
+  without-a-discussion: 263811f3882d8e5d
   what-happens-next: 8d8007a4bc2dfb65
   1-create-it: db7c7dd74e3d84a4
   2-voting-opens: 46ab734ffe212469
   3-people-vote: '087d00e8768c925a'
   4-it-closes: 272c3f82317a2e06
-  5-share-an-outcome: c0778abbb8718d49
+  5-share-an-outcome: a28a46d96c783862
 title: Návrhy a ankety
 title_source: d45b4ba3cb7a27cb
 title_generated: 7850635851e59fdb
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -106,7 +106,7 @@ Použij samostatnou anketu, když diskuse už proběhla jinde, například na sc
 
 Otevři diskusi, přejdi do oblasti pro odpověď, vyber **Zahájit hlasování** a zvol šablonu.
 
-![](process_run.png)
+![Panel Zahájit hlasování v diskusi se šablonami návrhů a anket](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Otevři diskusi, přejdi do oblasti pro odpověď, vyber **Zahájit hlasování*
 
 Na stránce skupiny otevři kartu **Ankety**, vyber **Nová anketa** a zvol šablonu.
 
-![](standalone_poll.png)
+![Karta Ankety skupiny All Hands Sailing Club se zvýrazněným tlačítkem Nová anketa](standalone_poll.png)
 
 Pokud vytváříš diskusi a anketu současně jen kvůli hlasování, neposílej lidem oznámení dvakrát. Vytvoř diskusi bez oznámení a použij pozvánku k anketě, nebo spusť anketu bez diskuse.
 
@@ -156,12 +156,8 @@ Anketa se automaticky uzavře v nastavený čas, nebo ji může správce vlákna
 
 ### 5. Sdílej závěr
 
-Když se anketa uzavře, Loomio vyzve správce vlákna ke sdílení závěru.
+Když se anketa uzavře, Loomio vyzve správce vlákna ke sdílení závěru. Závěr uvádí, jaké rozhodnutí padlo a co bude následovat. Zobrazuje se nad výsledky, takže si ho lidé přečtou jako první. Při jeho zveřejnění můžeš lidi upozornit — dostanou e-mail s výsledky a závěrem.
 
-![Výzva k zadání závěru po uzavření návrhu](outcome_prompt.png)
+Můžeš také nastavit **Datum přehodnocení**, aby ti Loomio v daný den připomnělo, že máš rozhodnutí přehodnotit.
 
-Závěr uvádí, jaké rozhodnutí padlo a co bude následovat. Zobrazuje se nad výsledky, takže si ho lidé přečtou jako první. Při jeho zveřejnění můžeš lidi upozornit — dostanou e-mail s výsledky a závěrem.
-
-Můžeš také nastavit **Datum přezkoumání**, aby ti Loomio v daný den připomnělo, že máš rozhodnutí přezkoumat.
-
-![Zveřejněný závěr s datem přezkoumání](outcome_published.png)
+![Zveřejněný závěr pro Winter Safety and Racing Protocol s datem přehodnocení](outcome_published.png)

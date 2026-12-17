@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: fa63eabf6ee575a1
+  introduction: 200335f98b10dbad
   group-data-is-permanently-deleted-after-90-days: 0fddd6fda685ab35
 title: Slet din gruppe
 title_source: 9a0868f49f1262ea
 title_generated: b0a465ee165fb259
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,11 +25,9 @@ Før du sletter en gruppe, skal du [eksportere gruppens data](/en/user_manual/gr
 
 For at slette en gruppe skal du åbne **Indstillinger** på gruppens side og vælge **Slet gruppe**.
 
-![Handlingen Slet gruppe på Oatmilk Cooperatives indstillingsside](group_delete_group.png)
-
 Indtast gruppens identifikator for at bekræfte sletningen.
 
-![Bekræftelsesformular, der kræver Oatmilk Cooperatives gruppeidentifikator](group_delete_group_confirm.png)
+![Bekræftelsesformular, der kræver All Hands Sailing Clubs gruppeidentifikator](group_delete_group_confirm.png)
 
 Når du bekræfter sletningen:
 

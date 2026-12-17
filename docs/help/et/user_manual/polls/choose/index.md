@@ -2,27 +2,27 @@
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
-  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
-  set-up-the-poll: 60f258f0eedb6323
-  vote: 958df5aed5589661
-  read-the-results: da240100a27bb2b4
-  share-an-outcome: f6afc1713b921265
+  example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
+  set-up-the-poll: 8d4447349b731701
+  vote: 396dbdb92bce1473
+  read-the-results: 7460ec3cc864d30d
+  share-an-outcome: 24ba9ecf805d20c8
 generated:
   introduction: 9d911278efc9426c
   when-to-use-choose: 441a8ef1efee2b01
-  example-set-a-planning-meeting-agenda: df80c6490925e4fb
-  set-up-the-poll: 5cd5dd46b7eb1cab
-  vote: a922af570a1953a0
-  read-the-results: e7f24ed7cc30bd52
-  share-an-outcome: 0ddc0c3257450780
+  example-set-a-planning-meeting-agenda: 5880506e13e878d2
+  set-up-the-poll: f804c63d30921b07
+  vote: 347a89f96e3f5646
+  read-the-results: b8970e6b1aadafb2
+  share-an-outcome: 69dfcd5d81f9538d
 title: Valik
 title_source: c7f937836f5d82d5
 title_generated: 79f57ab03d15c901
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -46,35 +46,31 @@ Valik salvestab tehtud valikud, mitte eelistuste tugevuse ega järjekorra. Kasut
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Näide: planeerimiskoosoleku päevakorra koostamine
+## Näide: komitee koosoleku päevakorra koostamine
 
-Oatmilk Cooperative peab otsustama, millised tagastatavate pudelite katsetuse osad vajavad järgmisel planeerimiskoosolekul kõige rohkem aega. Hääletusel palutakse igal inimesel valida kuni kaks teemat. Üksikasjades selgitatakse, kuidas tulemust kasutatakse, ning iga valik sisaldab piisavalt teavet, et seda teistest eristada.
+All Hands Sailing Club peab otsustama, millised teemad vajavad järgmise nädala komitee koosolekul kõige rohkem aega. Hääletusel palutakse igal liikmel valida kuni kaks teemat. Üksikasjades selgitatakse, kuidas tulemust kasutatakse, ning iga valik sisaldab piisavalt teavet, et seda teistest eristada.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Hääletuse seadistamine
 
-Pane hääletuse pealkirjaks konkreetne küsimus. Jaotises **Üksikasjad** selgita, mida osalejad peaksid arvestama ja kuidas tulemust kasutatakse. Lisa kõik valikud ning määra **Minimaalne valikute arv** ja **Maksimaalne valikute arv**.
+Pane hääletuse pealkirjaks konkreetne küsimus. Jaotises **Üksikasjad** selgita, mida osalejad peaksid arvestama ja kuidas tulemust kasutatakse. Lisa kõik valikud ning määra **Vähim valikute arv** ja **Suurim valikute arv**.
 
-![](form.png)
+![Valiku hääletuse vorm, millel on pealkiri, üksikasjad, valikud ning vähim ja suurim valikute arv](form.png)
 
 Määra mõlemad piirangud väärtusele 1, kui osalejad peavad valima täpselt ühe valiku. Määra suurem maksimum, kui soovid koostada eelvaliku. Väldi nii suure valikute arvu lubamist, et osalejad saavad valida peaaegu kõik valikud, sest see muudab tulemuse vähem kasulikuks.
 
 Valiku tähenduse või lisaselgituse lisamiseks klõpsa valiku kõrval oleval pliiatsiikoonil. See aitab, kui lühikest valiku nime võib mõista mitmeti.
 
-![](edit_option.png)
-
-Jaotises **Rohkem seadeid** lülita sisse **Kuva valikud juhuslikus järjekorras**, et vältida esimesele valikule eelise andmist.
-
-![](random_order.png)
+Jaotises **Rohkem seadeid** lülita sisse **Näita valikuid juhuslikus järjekorras**, et vältida esimesele valikule eelise andmist.
 
 <!-- translation-section: vote -->
 
 ## Hääleta
 
-Osalejad valivad oma eelistatud valikud minimaalse ja maksimaalse piirangu piires. Selles näites valib hääletaja **Kohvikute kogumisgraafik** ja **Pesemise töövoog** ning lisab hääle põhjenduse, mis seob need valikud katsetusega.
+Osalejad valivad oma eelistatud valikud vähima ja suurima piirangu piires. Selles näites valib hääletaja **Talvine võistluskalender** ja **Noorte stipendiumi kriteeriumid** ning lisab hääle põhjenduse, mis selgitab, miks mõlemad vajavad komitee kooskõlastust.
 
-![](voting.png)
+![Hääletamine Valiku hääletusel, kus on valitud kaks päevakorrateemat ja lisatud hääle põhjendus](voting.png)
 
 Hääle põhjendus aitab selgitada, miks mõni valik on oluline ja millist tööd osalejad sellest ootavad. Kui põhjendused on otsuse jaoks tähtsad, määra hääle põhjenduse nõue enne hääletuse alustamist.
 
@@ -84,14 +80,12 @@ Hääle põhjendus aitab selgitada, miks mõni valik on oluline ja millist töö
 
 Tulemused näitavad, kui suure osa kõigist valikutest iga valik sai, kui palju hääletajaid selle valis ja kes ei ole hääletanud. Kuna iga inimene sai valida kaks valikut, näitavad protsendid osa kõigist tehtud valikutest, mitte inimeste osakaalu.
 
-![](results.png)
+![Valiku hääletuse tulemused, mis näitavad iga päevakorrateema valikute osakaalu ja hääletajate arvu](results.png)
 
-Selles näites sai **Kohvikute kogumisgraafik** kolm valikut. **Pesemise töövoog** ja **Tagastusmäära aruandlus** said kumbki kaks. Tulemus toetab kõige suurema osa päevakorra ajast andmist kohvikute kogumisgraafikule, samas kui korraldaja otsustab, kuidas jagada ülejäänud aeg viiki jäänud teemade vahel.
+Selles näites sai **Talvine võistluskalender** neli valikut, **Noorte stipendiumi kriteeriumid** kolm, **Slipi vintsi remont** kaks ja **Reedeõhtuse grilli graafik** ühe. Tulemus toetab kõige suurema osa päevakorra ajast andmist talvisele võistluskalendrile ja noorte stipendiumi kriteeriumidele.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Jaga järeldust
 
 Kui hääletus sulgub, jaga järeldust. Ütle, mida grupp tulemusega peale hakkab, sealhulgas kuidas lahendatakse viigid. Vaata jaotisest [Jaga järeldust](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), kuidas järeldused toimivad.
-
-![Järeldus, mis annab kohvikute kogumisgraafikule kõige rohkem koosolekuaega](outcome.png)

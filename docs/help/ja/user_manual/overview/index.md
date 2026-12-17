@@ -1,24 +1,24 @@
 ---
 title: はじめに
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 00a8c5f1d9d0f031
   how-loomio-works: cd6cd08682bb0091
-  groups: 715ff49cfac5c605
-  discussions: c426d9f792108161
-  polls-and-proposals: b1afbd3613b0a44f
+  groups: 0b2f50cd231bf76c
+  discussions: 5787abba113f221e
+  polls-and-proposals: e24f6a6508efcab0
   try-it-out: f831c4f90c870b10
   how-people-use-loomio: 3905e54f1cd66fdf
 title_source: 831d0f72d242b7d1
@@ -49,7 +49,7 @@ Loomioには、グループ、ディスカッション、アンケートとい�
 
 グループは、組織、チーム、コミュニティが協力して活動する場所です。ホームページにはグループの目的が示され、スレッド、アンケート、メンバー、ファイル、タスク、ブックマーク、設定へのリンクがあります。
 
-![](orientation_group.png)
+![All Hands Sailing Clubのグループヘッダー、説明、ナビゲーションカード](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Loomioには、グループ、ディスカッション、アンケートとい�
 
 ディスカッションは、ある話題に関する情報と会話を一か所にまとめます。背景説明の共有、コメント、返信、リアクションができ、アンケートを使ってディスカッションを結論へと進めることができます。
 
-![](orientation_discussion.png)
+![背景説明とコメントが表示された「Winter Twilight Racing and On-Water Safety Protocol」のディスカッション](orientation_discussion.png)
 
 ディスカッションを重ねることで、グループが検討した情報と行った決定が、検索できる記録として蓄積されます。
 
@@ -67,7 +67,7 @@ Loomioには、グループ、ディスカッション、アンケートとい�
 
 アンケートは、グループが参加者の希望を把握し、助言を集め、決定を行うのに役立ちます。さまざまなアンケートのテンプレートが、異なる意思決定の進め方に対応しています。提案では、示された行動方針に対して回答し、その理由を説明します。
 
-![](orientation_proposal.png)
+![詳細と「賛成」「棄権」「反対」の投票選択肢が表示されたレガッタ資金提供の提案](orientation_proposal.png)
 
 アンケートはディスカッションの一部として使うことも、グループページの**アンケート**から単独で実施することもできます。
 

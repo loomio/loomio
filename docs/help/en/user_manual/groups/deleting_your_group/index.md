@@ -8,11 +8,9 @@ Before you delete a group, [export the group data](/en/user_manual/groups/data_e
 
 To delete a group, open **Settings** on the group page and select **Delete group**.
 
-![Delete group action on the Oatmilk Cooperative settings page](group_delete_group.png)
-
 Enter the group handle to confirm deletion.
 
-![Confirmation form requiring the Oatmilk Cooperative handle](group_delete_group_confirm.png)
+![Confirmation form requiring the All Hands Sailing Club handle](group_delete_group_confirm.png)
 
 When you confirm deletion:
 

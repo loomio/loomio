@@ -2,39 +2,37 @@
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: afc61677008a6484
   two-ways-to-begin: dacc518859b2b45f
-  notifications-in-loomio: 8282400e5fd03248
+  notifications-in-loomio: bd19a46b0aff4246
   catch-up: dd04f9fe6a6b3a41
-  choose-your-catch-up-schedule: 99cae9bcfdc70998
+  choose-your-catch-up-schedule: c1333f407c291d53
   mark-a-catch-up-as-read: '097a41db6ec5f171'
   group-and-thread-notification-settings: 44418bb38e625455
-  group-notification-settings: 2b3648595e3c28bc
-  thread-notification-settings: 83e1f245310d35df
+  group-notification-settings: 4fcef511e801e7f6
+  thread-notification-settings: 753cacc8a6a9951c
   email-delivery: 96a47e6a3d3114e7
   enable-mobile-notifications-with-web-push: 222decf0a3c76a00
-  turn-off-external-notifications: caecccf3e22036f3
+  turn-off-external-notifications: e2934fb72470afa9
 title: Notifikationer
 title_source: 788011833a5a0f22
 title_generated: bb94745846bac3c3
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-needs_review:
-  choose-your-catch-up-schedule: use "Valg" instead of "Vælge" for "Choose"
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -76,7 +74,7 @@ Disse standardindstillinger gælder, når du tilmelder dig en gruppe. Tråde arv
 
 Vælg klokkeikonet øverst til højre for at åbne dine notifikationer i Loomio. Tallet på ikonet viser, hvor mange ulæste notifikationer du har.
 
-![](in_app_notifications.png)
+![Notifikationsmenuen åbnet fra klokkeikonet i øverste bjælke](in_app_notifications.png)
 
 Vælg en notifikation for at åbne den tilhørende diskussion eller afstemning.
 
@@ -98,13 +96,11 @@ Loomio sender ikke en opsummeringsmail, hvis der hverken er notifikationer, du i
 
 ### Indstil, hvor ofte du får en opsummeringsmail
 
-Åbn **Brugerindstillinger** ved at vælge dit navn i sidepanelet, og vælg derefter **Notifikationsindstillinger** for at indstille, hvor ofte du får en opsummeringsmail.
+Åbn **Brugerindstillinger** ved at klikke på dit navn i sidepanelet, og vælg derefter **Notifikationsindstillinger** for at indstille, hvor ofte du får en opsummeringsmail.
 
 Linket **Afmeld** i en opsummeringsmail lader dig ændre eller stoppe opsummeringsmails uden at logge ind. Log ind på Loomio for at åbne hele siden med **Notifikationsindstillinger**.
 
-![Notifikationsindstillinger i brugermenuen](sidebar_notification_settings.png)
-
-Nye konti starter med en daglig opsummeringsmail. Du kan vælge mellem:
+Nye konti starter med en daglig opsummeringsmail. De tilgængelige tidsplaner er:
 
 - **Aldrig** for at slå opsummeringsmailen fra
 - **Hver dag** for aktivitet fra cirka de seneste 24 timer
@@ -113,7 +109,7 @@ Nye konti starter med en daglig opsummeringsmail. Du kan vælge mellem:
 
 Loomio sender opsummeringsmailen om morgenen i den tidszone, der er angivet i din profil.
 
-![Indstilling af, hvor ofte du får en opsummeringsmail](digest_email_setting.png)
+![Notifikationsindstillinger, der viser rullemenuen for opsummeringsmail og e-mailindstillinger pr. gruppe](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -140,8 +136,6 @@ Sådan ændrer du notifikationsindstillingen for en gruppe:
 1. Åbn gruppesiden.
 2. Åbn **Indstillinger**, og vælg **Notifikationsindstillinger**.
 
-![Notifikationsindstillinger på en gruppeside](group_notifications.png)
-
 Vælg **Kun catch-up**, **Når du får besked** eller **Al aktivitet**. Hvis din opsummeringsmail er indstillet til **Aldrig**, erstattes **Kun catch-up** af **Ingen e-mailopdateringer** eller **Ingen pushopdateringer**.
 
 Vælg **Anvend på alle grupper** for at bruge samme indstilling for alle dine grupper.
@@ -155,8 +149,6 @@ Vælg **Anvend på alle grupper** for at bruge samme indstilling for alle dine g
 Åbn notifikationskontrollen i trådens sidepanel for at ændre notifikationsindstillingerne for en enkelt tråd.
 
 ![Notifikationskontrollen i en tråd](thread_subscribe.png)
-
-![Notifikationsindstillinger for tråde](thread_notifications.png)
 
 Notifikationsindstillingerne for tråde har de samme valgmuligheder: **Kun catch-up**, **Når du får besked** og **Al aktivitet**. En tråds indstilling tilsidesætter gruppens indstilling for den pågældende tråd.
 
@@ -206,7 +198,3 @@ Når push er aktiveret i mindst én browser, kan du vælge **E-mail**, **Push** 
 ## Slå eksterne notifikationer fra
 
 Åbn **Brugerindstillinger → Notifikationsindstillinger** for at stoppe e-mail- og pushnotifikationer om aktivitet i grupper og tråde. Indstil opsummeringsmailen til **Aldrig**, og vælg derefter **Ingen e-mailopdateringer** og **Ingen pushopdateringer**. Notifikationer og aktivitet er stadig tilgængelige, når du åbner Loomio.
-
-![Indstil opsummeringsmailen til Aldrig](turn_off_all_emails_1.png)
-
-![Slå opdateringer for grupper fra](turn_off_all_emails_2.png)

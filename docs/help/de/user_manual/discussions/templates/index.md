@@ -1,16 +1,16 @@
 ---
 title: Diskussionsvorlagen
-source_revision: ed9bb14d3a2615f971328eaec7270d148ac67789
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-01'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   manage-the-template-list: 9a4957687be2b34d
   share-templates-between-groups: 2bff30bad2a0eb4a
@@ -20,10 +20,10 @@ sections:
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
 generated:
   introduction: 1886093dd5128b3c
-  how-templates-are-used: 2f4cd073b70433e7
-  choose-who-is-notified-by-default: 91c68ed243760be0
-  template-settings: d01b700d29ccdf59
-  example-bottle-trial-review: 966f1df72550fe4e
+  how-templates-are-used: a9c4bc049f35b827
+  choose-who-is-notified-by-default: ed2618dbd79eacea
+  template-settings: dbeb681205b6a5f7
+  example-bottle-trial-review: cbb1c62de3ca1af8
   create-a-template: 71bdcac7fbb20017
   manage-the-template-list: d4d079feab24bbd7
   share-templates-between-groups: c82b18eb73786f39
@@ -55,7 +55,7 @@ Vorlagen eignen sich für Abläufe, die deine Gruppe wiederholt, etwa Projektbew
 4. Die Vorlagenhilfe erscheint oben im Formular als Anleitung.
 5. Das Mitglied bearbeitet Titel, Kontext, Schlagwörter und Einladungsliste und wählt dann **Diskussion starten** aus.
 
-![](list.png)
+![Liste der Diskussionsvorlagen der Gruppe mit der Vorlage „Regatta-Finanzierungsantrag“](list.png)
 
 Änderungen an einer Vorlage wirken sich nur auf Diskussionen aus, die nach der Änderung gestartet werden. Bereits damit gestartete Diskussionen behalten ihre Inhalte und Einstellungen.
 
@@ -70,7 +70,7 @@ Die Einstellung **Einladen** legt fest, wen das Formular für eine neue Diskussi
 
 Die integrierten Vorlagen von Loomio, einschließlich **Leere Vorlage**, verwenden **Jeder in der Gruppe**. Wenn deine Gruppe nicht bei jeder neuen Diskussion alle Mitglieder benachrichtigen möchte, bearbeite die verwendeten Vorlagen und setze **Einladen** auf **Keine**.
 
-![](use.png)
+![Formular für eine neue Diskussion, vorausgefüllt aus der Vorlage „Regatta-Finanzierungsantrag“](use.png)
 
 Die Person, die die Diskussion startet, kann die Einladungsliste vorher jederzeit ändern. Sie kann die Gruppe entfernen, um niemanden zu benachrichtigen, oder stattdessen bestimmte Personen hinzufügen. Diese Einstellung betrifft nur Benachrichtigungen. Gruppenmitglieder können die Diskussion weiterhin in der Gruppe finden und lesen, unabhängig davon, welche Option du wählst.
 
@@ -82,7 +82,7 @@ Die Gruppe wird nur dann zur Einladungsliste hinzugefügt, wenn die Person, die 
 
 Admins der Gruppe können eine Vorlage über das Aktionsmenü neben der Vorlage in der Vorlagenliste bearbeiten. Das Formular enthält diese Einstellungen:
 
-![](form.png)
+![Formular für die Vorlageneinstellungen für „Regatta-Finanzierungsantrag“](form.png)
 
 - **Vorlagentitel**: der kurze Name, der in der Vorlagenliste angezeigt wird.
 - **Vorlagenuntertitel**: eine Zeile, die erklärt, wann die Vorlage verwendet werden soll.
@@ -102,9 +102,9 @@ Verwende einen Standardtitel nur, wenn er dauerhaft zutreffend bleibt. Schreibe 
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Beispiel: Auswertung eines Mehrwegflaschenversuchs
+## Beispiel: Antrag auf Regattaförderung
 
-Oatmilk Cooperative wertet ihren Mehrwegflaschenversuch nach jedem Durchlauf aus. Ihre Vorlage heißt „Auswertung des Mehrwegflaschenversuchs“ und hat einen Standardtitel. Sie fügt das Schlagwort „Mehrwegflaschenversuch“ hinzu. Ihr Kontext fordert die Mitglieder auf, den Wochenbericht zu lesen und Rücklaufquoten, Reinigungsprotokolle, Rückmeldungen von Cafés und Transportkosten zu berücksichtigen. Sie empfiehlt ein Stimmungsbild, gefolgt von einem Konsentverfahren.
+Der All Hands Sailing Club verwendet immer dann eine Standardvorlage, wenn eine Flotte eine Regattaförderung beantragt. Die Vorlage heißt „Antrag auf Regattaförderung“ und hat einen Standardtitel. Sie fügt das Schlagwort „Regatta & Förderung“ hinzu. Ihr Kontext enthält eine Tabelle zur Budgetübersicht und bittet vor dem Abstimmen um eine Prüfung der Rücklagen durch die Kassenführung. Sie empfiehlt ein Stimmungsbild, gefolgt von einem Konsent.
 
 Das eignet sich als Vorlage, weil der Zweck und die Bewertungsgrundlagen in jedem Durchlauf gleich bleiben. Nur die Beobachtungen und Entscheidungen ändern sich.
 

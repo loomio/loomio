@@ -1,40 +1,40 @@
 ---
 title: STV選挙
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
+  round-by-round-details: e56f85e9e615c724
   exporting-ballots: 582555dd13633bf0
-  share-an-outcome: 6a02aed173b368b9
+  share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: 301a49c8f00f3b4c
   when-to-use-stv: 1f2b903432f465a7
-  creating-an-stv-election: b759d7554916f196
+  creating-an-stv-election: 6916983782153c50
   number-of-seats: 5d07edc03b125da5
   counting-method: a567de31faf6ff3c
   quota-type: 997c76b89ab9b477
-  how-voting-works: 5256e686bfd5529a
+  how-voting-works: 37c9ec5c375d3422
   how-counting-works: 0e52d493cc406979
-  understanding-results: 5a371e242b57e4e4
+  understanding-results: affdb4f8b61abda6
   method-and-quota: 4d882625064c24d1
   elected-candidates: b5605ebb9cbf1459
-  round-by-round-details: 3d26cb2dd0234757
+  round-by-round-details: 8ae2b0ee6cd7277b
   exporting-ballots: 0f541a4e61a9f369
-  share-an-outcome: 6248104ff3584c2b
+  share-an-outcome: 506cde5d62054738
 title_source: cd3e1a4cdc2456a6
 title_generated: 834e0eeeefc92e8e
 ---
@@ -64,9 +64,9 @@ title_generated: 834e0eeeefc92e8e
 
 アンケートを開始するときに、アンケートの種類として**STV選挙**を選び、候補者を選択肢として追加します。**議席数**、**集計方法**、**クォータの種類**を設定して、アンケートを調整できます。
 
-この例では、Oatmilk Cooperativeが、返却可能な包装の試験運用を監督する3人を選びます。フォームには役割の説明と5人の候補者が記載されており、Droopクォータを使うスコットランド式STVが設定されています。
+この例では、All Hands Sailing Clubが、任期2年の委員会メンバー3人を選びます。フォームには役割の説明と5人の候補者が記載されており、Droopクォータを使うスコットランド式STVが設定されています。
 
-![](form.png)
+![3議席、スコットランド式STV、Droopクォータ、5人の候補者が設定されたSTV選挙フォーム](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meek式STVでは、クォータを丸めずに計算します。Droopの場合�
 
 ## 投票の仕組み
 
-この例では、Oatmilk Cooperativeが、再利用可能な包装の試験運用を監督する3人を選びます。投票者は候補者を線の上にドラッグし、希望順に順位を付けます。
+この例では、All Hands Sailing Clubが、ボランティア委員会のメンバー3人を選びます。投票者は候補者を線の上にドラッグし、希望順に順位を付けます。
 
-![](stv-vote-in-progress.png)
+![候補者を希望順に線の上にドラッグしたSTVの投票画面](stv-vote-in-progress.png)
 
 - **ランク1** = 最も希望する候補者
 - **ランク2** = 第二希望の候補者
@@ -148,9 +148,9 @@ STVアンケートには、棄権の選択肢が標準では用意されてい�
 
 ## 結果の見方
 
-アンケートが締め切られると、結果が複数のセクションに表示されます。この選挙では、Samira Patel、Alex Morgan、Morgan Priceが委員会の3議席を獲得しています。
+アンケートが締め切られると、結果が複数のセクションに表示されます。この選挙では、Mei-Ling Zhou、Priya Nair、Mateo Silvaが委員会の3議席を獲得しています。
 
-![](stv-results-summary.png)
+![スコットランド式STV、Droopクォータ、当選した3人の候補者を示すSTV結果の概要](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ STVアンケートには、棄権の選択肢が標準では用意されてい�
 
 **ラウンドごとの詳細**を展開すると、票の移譲と候補者の脱落を確認できます。各行は候補者、各列は集計ラウンドを表します。各数値は、そのラウンドの開始時点で候補者が保持していた票数です。
 
-![](stv-results.png)
+![余剰票の移譲と脱落ラウンドを示す、展開されたSTVのラウンドごとの詳細表](stv-results.png)
 
 緑色の強調表示は候補者が当選したラウンド、赤色は脱落したラウンド、オレンジ色は同票になったラウンドを示します。
 
@@ -189,8 +189,6 @@ STVアンケートには、棄権の選択肢が標準では用意されてい�
 ## 結論を共有する
 
 選挙を締め切ったら、結論を共有します。当選した人の名前と、役割を開始する時期を記載します。結論の使い方については、[結論を共有する](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome)をご覧ください。
-
-![当選した委員会メンバーの名前を記載した結論](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

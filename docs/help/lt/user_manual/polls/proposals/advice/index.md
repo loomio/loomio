@@ -2,27 +2,27 @@
 sections:
   introduction: 8dc34b3e25e4b55f
   when-to-use-advice: d98ed1affd9abbd3
-  example-choose-a-washing-supplier: d7d3c4402b975296
-  set-up-the-proposal: e93938cfa0895f27
-  vote: e076d476b50d1445
-  read-the-results: 937eff4c74abcc79
-  share-an-outcome: 1f762148d1f18b1d
+  example-choose-a-washing-supplier: c7aefa08eb787354
+  set-up-the-proposal: 4f3bdc3adc5fdbc2
+  vote: f36bc7b9a2cc5ea6
+  read-the-results: a9bffb22e03729ff
+  share-an-outcome: 505028b56f490626
 generated:
   introduction: c0afcfff57550d10
   when-to-use-advice: 3acce9230fa71b13
-  example-choose-a-washing-supplier: c081259f315dc9fe
-  set-up-the-proposal: 15113131fea8b2f3
-  vote: 4ad76c72642897e9
-  read-the-results: 726bc13bedf9a515
-  share-an-outcome: 133e5ae384330642
+  example-choose-a-washing-supplier: 21693480e412afe4
+  set-up-the-proposal: a413b19a6ca5640b
+  vote: a0960a24267e76bc
+  read-the-results: 554ca17377b8aa58
+  share-an-outcome: 16158fe0a2737828
 title: Patarimas
 title_source: 305f5e5463e18d7f
 title_generated: e857f4907ab1f455
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/advice/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,9 +43,9 @@ Patarimas nėra pritarimo balsavimas. Nurodyk, kas priims sprendimą, kokie apri
 
 <!-- translation-section: example-choose-a-washing-supplier -->
 
-## Pavyzdys: plovimo paslaugų tiekėjo pasirinkimas
+## Pavyzdys: laivų mechaniko pasirinkimas
 
-„Oatmilk Cooperative“ veiklos vadovui reikia pasirinkti plovimo paslaugų tiekėją. Kviečiama pateikti patarimus dėl pajėgumų, maisto saugos įrašų, vandens naudojimo, aptarnavimo reakcijos laiko ir palaikymo.
+„All Hands Sailing Club“ saugos ir prieplaukos pareigūnui reikia pasirinkti laivų mechaniką, kuris prieš žiemą atliktų gelbėjimo RIB valčių pakabinamų variklių techninę priežiūrą. Kviečiama pateikti patarimų dėl darbų atlikimo laiko, garantinės apsaugos, dalių prieinamumo ir valandinių įkainių.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Patarimas nėra pritarimo balsavimas. Nurodyk, kas priims sprendimą, kokie apri
 
 Aprašyk sprendimą, įvardyk sprendimo priėmėją ir pateik dalyviams reikalingą informaciją. Pakviesk žmones, kuriuos šis sprendimas paliečia arba kurie turi reikiamų žinių. Numatytosios parinktys leidžia pateikti patarimą arba susilaikyti.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Balsuok
 
 Dalyviai pasirenka **Patarimas** ir pateikia konkrečią rekomendaciją, riziką, klausimą ar aktualią patirtį. Jei neturi naudingų įžvalgų, jie gali susilaikyti.
 
-![](../proposal_advice_voting.png)
+![Patarimo balsavimo forma, kurioje klubo narių klausiama apie laivų mechanikus gelbėjimo RIB valčių pakabinamiems varikliams](../proposal_advice_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Dalyviai pasirenka **Patarimas** ir pateikia konkrečią rekomendaciją, riziką
 
 Diagrama parodo, kas atsakė, tačiau Patarimo pasiūlymo esmė slypi priežastyse. Ieškok apribojimų, sutarimų ir prieštaringų rekomendacijų, o nelaikyk dažniausio atsakymo sprendimu.
 
-![](../proposal_advice_results.png)
+![Patarimo rezultatai, kuriuose matomos rašytinės klubo kapitonų, iždininko ir vyriausiojo trenerio rekomendacijos](../proposal_advice_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Pasidalyk išvada
 
 Kai pasiūlymas uždaromas, sprendimo priėmėjas pasidalija išvada. Joje nurodoma, kas buvo nuspręsta ir kaip patarimai paveikė sprendimą. Kaip veikia išvados, sužinok puslapyje [Pasidalyk išvada](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Išvada, kurioje nurodytas pasirinktas tiekėjas ir patarimai, kuriais vadovautasi](outcome.png)

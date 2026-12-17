@@ -1,47 +1,43 @@
 ---
 title: Alaryhmät
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: c656e4398a0d0fef
-  add-a-subgroup: 2dafbed21d147c02
+  introduction: 49a0477eb751de0d
+  add-a-subgroup: 611b2bae38f79aeb
   subgroup-settings: 737225cc4bebe7e8
-  privacy: d66210a7ca87eb23
+  privacy: 07ec94be54263e88
   permissions: b6dfa2fbf71913f7
-  find-subgroups: 92ec11a817df2b5a
-  invite-to-a-subgroup: 9c672e9470b07ca1
+  find-subgroups: 227cfafaa888bf28
+  invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 20d279d47f1f0b49
+  administer-a-subgroup: 3d9e2879dbac796b
   delete-a-subgroup: 4cc93cd908d342b9
-  how-people-join: 4ea34789d1a261fd
 generated:
-  introduction: d7a2ec344f84bc3b
-  add-a-subgroup: efdc73aef9e67f58
+  introduction: 9d507db8fe639bbd
+  add-a-subgroup: a7aed78a639cfeda
   subgroup-settings: eb275d9b7dad3776
-  privacy: b87fae4f876b2f34
+  privacy: 41bbcf3082f96818
   permissions: 68d8f01c0878f27e
-  find-subgroups: 917800f9af6ba1a1
-  invite-to-a-subgroup: 6ef4f5bff18dd6e2
+  find-subgroups: 8e2156c3a4fab2d5
+  invite-to-a-subgroup: 297d74a8b3f88475
   simultaneously-invite-people-to-subgroups-and-parent-group: 3a286c3256f87f73
-  administer-a-subgroup: b0f5e93fbb4cf6a1
+  administer-a-subgroup: df81057d3feaf8c4
   delete-a-subgroup: cc21cf892cbb1f16
-  how-people-join: 4b72bc403d5bb04a
 title_source: 9f81e728f70cae3e
 title_generated: 1df663e60675db34
+needs_review:
+  privacy: use "vaihtoehto" instead of "asetukset" for "option"
 ---
 
 <!-- translation-section: introduction -->
 
 # Alaryhmät
 
-Alaryhmät auttavat sinua järjestämään keskustelut ja jäsenet tiettyjen tiimien tai aiheiden ympärille pääryhmän sisällä. Organisaatio voi esimerkiksi luoda alaryhmiä seuraavia varten:
-
-- Hallitus
-- Tiimi tai projektiryhmä
-- Aihe, kuten strategia tai oppiminen
+Alaryhmät antavat toimikunnille, hallituksille tai työryhmille oman erillisen tilan pääryhmän sisällä. Käytä **alaryhmää**, kun tiimi tarvitsee oman jäsenluettelon tai yksityisyysrajan; käytä [luokkatunnisteita](/en/user_manual/discussions/tags) sellaisten aiheiden järjestämiseen, jotka kaikki ryhmässä näkevät, tai [valtuutettuja äänestäjiä](/en/user_manual/groups/delegated_voters), kun kaikki keskustelevat yhdessä mutta vain osa äänestää.
 
 Alaryhmät toimivat tavallisten ryhmien tavoin, ja niissä on useimmat samat ominaisuudet ja asetukset. Henkilö voi kuulua alaryhmään, kuten hallitukseen, kuulumatta pääryhmään.
 
@@ -54,13 +50,9 @@ Alaryhmät toimivat tavallisten ryhmien tavoin, ja niissä on useimmat samat omi
 
 Luo alaryhmä avaamalla pääryhmäsi sivu, valitsemalla sivupalkista **Uusi alaryhmä**, antamalla nimi, valitsemalla yksityisyysasetus ja valitsemalla **Aloita alaryhmä**.
 
-![Uusi alaryhmä -painike Oatmilk Cooperative -ryhmän sivupalkissa](subgroups-sidebar.png)
+![Race and Safety Team -alaryhmän luomislomake](subgroups_new.png)
 
-![Packaging Working Group -alaryhmän luomislomake](subgroups_new.png)
-
-Kun alaryhmä on valmis, [kutsu ihmisiä](/en/user_manual/groups/inviting_people) liittymään siihen. Voit muuttaa alaryhmän [profiilia](/en/user_manual/groups/settings/profile), [yksityisyyttä](/en/user_manual/groups/settings/privacy) sekä [rooleja ja käyttöoikeuksia](/en/user_manual/groups/settings/permissions) alaryhmän sivun kohdassa **asetukset**.
-
-![Muokkaa ryhmän asetuksia -toiminto Packaging Working Group -alaryhmässä](subgroups_edit_group_settings.png)
+Kun alaryhmä on valmis, [kutsu ihmisiä](/en/user_manual/groups/member_management) liittymään siihen. Voit muuttaa alaryhmän [profiilia](/en/user_manual/groups/settings/profile), [yksityisyyttä](/en/user_manual/groups/settings/privacy) sekä [rooleja ja käyttöoikeuksia](/en/user_manual/groups/settings/permissions) alaryhmän sivun kohdassa **asetukset**.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -70,26 +62,9 @@ Kun alaryhmä on valmis, [kutsu ihmisiä](/en/user_manual/groups/inviting_people
 
 ### Yksityisyys
 
-Valitse, kuka voi löytää alaryhmän ja lukea sen ketjuja:
+Alaryhmät tukevat samoja yksityisyys- ja liittymisvaihtoehtoja kuin pääryhmät (katso tarkemmat määritelmät sivulta [Ryhmän yksityisyys](/en/user_manual/groups/settings/privacy)), sekä yhtä alaryhmäkohtaista vaihtoehtoa: **Näkyy pääryhmälle**, jossa pääryhmän jäsenet voivat löytää alaryhmän, mutta sen ketjut pysyvät yksityisinä alaryhmän jäsenille ja kutsutuille vieraille.
 
-| Yksityisyys | Kuka voi löytää alaryhmän | Kuka voi lukea sen ketjuja |
-| --- | --- | --- |
-| **Avoin** | Kuka tahansa | Kuka tahansa |
-| **Suljettu** | Kuka tahansa | Alaryhmän jäsenet ja kutsutut vieraat |
-| **Näkyy pääryhmälle** | Pääryhmän jäsenet ja alaryhmän jäsenet | Alaryhmän jäsenet ja kutsutut vieraat |
-| **Salainen** | Kutsutut alaryhmän jäsenet | Alaryhmän jäsenet ja kutsutut vieraat |
-
-Myös **Pääryhmän jäsenet näkevät yksityiset ketjut** -käyttöoikeus antaa pääryhmän jäsenille mahdollisuuden lukea alaryhmän ketjuja liittymättä alaryhmään.
-
-Kun pääryhmä on yksityinen, alaryhmän yksityisyysasetus voi olla vain **Näkyy pääryhmälle** tai **Salainen**. Lue lisää [ryhmän yksityisyydestä](/en/user_manual/groups/settings/privacy).
-
-<!-- translation-section: how-people-join -->
-
-### Miten ihmiset liittyvät
-
-Valitse, [miten ihmiset liittyvät](/en/user_manual/groups/settings/privacy#how-people-join), alaryhmää luodessasi tai kohdassa **asetukset** > **Muokkaa ryhmän asetuksia** > **Yksityisyys**.
-
-![Alaryhmän yksityisyys- ja liittymisasetukset](subgroups_privacy_settings.png)
+Kun pääryhmä on yksityinen, alaryhmä voi olla vain **Näkyy pääryhmälle** tai **Salainen**. Muuta alaryhmän yksityisyys- tai liittymissääntöjä milloin tahansa kohdassa **Asetukset → Yksityisyys**.
 
 <!-- translation-section: permissions -->
 
@@ -105,13 +80,13 @@ Ota käyttöön **Pääryhmän jäsenet näkevät yksityiset ketjut** kohdassa *
 
 Valitse pääryhmäsi nimi sivupalkista nähdäksesi sen alaryhmät. Pääryhmän **Ketjut**-, **Kyselyt**-, **Jäsenet**-, **Tiedostot**-, **Tehtävät**- ja **Kirjanmerkit**-sivuilla voit valita **Alaryhmät**-suodattimesta **Vain tämä ryhmä**, **Omat alaryhmäni** tai **Kaikki alaryhmät** tai siirtyä suoraan alaryhmään.
 
-![Oatmilk Cooperative -ryhmän alaryhmät sivupalkissa](subgroups_find_subgroups.png)
+![All Hands Sailing Club -ryhmän alaryhmät sivupalkissa](subgroups_find_subgroups.png)
 
 <!-- translation-section: invite-to-a-subgroup -->
 
 ## Kutsu alaryhmään
 
-Voit [kutsua ihmisiä alaryhmään](/en/user_manual/groups/inviting_people) samalla tavalla kuin pääryhmään. Jos he kuuluvat jo pääryhmään tai toiseen alaryhmään, johon sinäkin kuulut, kirjoita heidän nimensä tai valitse kyseinen ryhmä. Avaa sitten ryhmä yksittäisten ihmisten luetteloksi ja poista ihmiset, joita et halua kutsua.
+Voit [kutsua ihmisiä alaryhmään](/en/user_manual/groups/member_management) samalla tavalla kuin pääryhmään. Jos he kuuluvat jo pääryhmään tai toiseen alaryhmään, johon sinäkin kuulut, kirjoita heidän nimensä tai valitse kyseinen ryhmä. Avaa sitten ryhmä yksittäisten ihmisten luetteloksi ja poista ihmiset, joita et halua kutsua.
 
 <!-- translation-section: simultaneously-invite-people-to-subgroups-and-parent-group -->
 
@@ -127,11 +102,10 @@ Kun valitset **Kutsu** pääryhmäsi **Jäsenet**-välilehdellä, valitse niiden
 
 Alaryhmillä voi olla omat ylläpitäjänsä, jotka voivat olla eri henkilöitä kuin pääryhmän ylläpitäjät.
 
-Pääryhmän ylläpitäjä voi liittyä mihin tahansa alaryhmään, joka ei ole salainen, ja antaa itselleen alaryhmän ylläpitäjän oikeudet. Tämä ei koske salaisia alaryhmiä. Lue lisää [alaryhmien hallinnasta](/en/user_manual/groups/member_management#managing-subgroups).
+Pääryhmän ylläpitäjä voi liittyä mihin tahansa alaryhmään, joka ei ole salainen, ja antaa itselleen alaryhmän ylläpitäjän oikeudet. Valitse alaryhmän sivulla **Liittyä ryhmään**, avaa sitten **Jäsenet**-välilehdellä nimesi vieressä oleva toimintovalikko ja valitse **Ylläpitäjä**.
 
-![Liity ryhmään -painike suljetussa alaryhmässä](member_join_subgroup.png)
-
-![Ylläpitäjän oikeuksien antaminen pääryhmän ylläpitäjälle](member_make_admin.png)
+>[!Note]
+>Tämä ei koske [**Salainen**-alaryhmiä](#privacy).
 
 <!-- translation-section: delete-a-subgroup -->
 

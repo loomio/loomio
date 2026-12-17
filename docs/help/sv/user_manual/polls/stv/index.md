@@ -2,40 +2,40 @@
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
-  share-an-outcome: 6a02aed173b368b9
+  round-by-round-details: e56f85e9e615c724
+  share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
   introduction: 91371472ee34ee83
   when-to-use-stv: 2d60ba212d3ef0e7
-  creating-an-stv-election: 9930edb66c6cf808
+  creating-an-stv-election: 47c9580183a4050d
   number-of-seats: ab503d29c1d4b0a3
   counting-method: cdaeca1fe8909926
   quota-type: 7e1a73e038f7970d
-  how-voting-works: 773b63f69696eb5f
+  how-voting-works: 4d6a23fca634d82f
   how-counting-works: e97b4fd02b6bbf32
-  understanding-results: e6fdeb3658e2a73c
+  understanding-results: d83fd1a2410af04a
   method-and-quota: 724e0e06e7b40bf4
   elected-candidates: 76e70f927d35c6f1
-  round-by-round-details: 74b20bf8b38a7670
-  share-an-outcome: ba94a543d4f2e418
+  round-by-round-details: fff210e6f1c179cc
+  share-an-outcome: ebdd0ab624120c4d
   exporting-ballots: bec691960a098ba1
 title: STV-val
 title_source: cd3e1a4cdc2456a6
 title_generated: 8b2a0e1c1c75ff16
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -64,9 +64,9 @@ Använd ett STV-val när du behöver:
 
 När du startar en omröstning väljer du **STV-val** som omröstningstyp och lägger sedan till kandidaterna som alternativ i omröstningen. Du kan anpassa omröstningen genom att ange **antal platser**, **räkningsmetod** och **kvottyp**.
 
-I det här exemplet väljer Oatmilk Cooperative tre personer som ska ansvara för ett försök med returemballage. Formuläret beskriver uppdraget, listar fem kandidater och använder skotsk STV med Droop-kvoten.
+I det här exemplet väljer All Hands Sailing Club tre kommittémedlemmar för tvååriga mandatperioder. Formuläret beskriver uppdraget, listar fem kandidater och använder skotsk STV med Droop-kvoten.
 
-![](form.png)
+![Formuläret för STV-val som visar tre platser, skotsk STV, Droop-kvoten och fem kandidater](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meek STV beräknar kvoten utan avrundning, som votes ÷ (seats + 1) för Droop. 
 
 ## Så fungerar röstningen
 
-I det här exemplet väljer Oatmilk Cooperative tre personer som ska ansvara för försöket med återanvändbara förpackningar. Väljarna drar kandidater ovanför linjen och rangordnar dem efter preferens:
+I det här exemplet väljer All Hands Sailing Club tre medlemmar till sin volontärkommitté. Väljarna drar kandidater ovanför linjen och rangordnar dem efter preferens:
 
-![](stv-vote-in-progress.png)
+![En STV-röstsedel med kandidater dragna ovanför linjen i preferensordning](stv-vote-in-progress.png)
 
 - **Placering 1** = den kandidat du helst vill ha
 - **Placering 2** = ditt andrahandsval
@@ -148,9 +148,9 @@ Om två eller fler kandidater har minst antal röster elimineras den som hade f�
 
 ## Förstå resultaten
 
-När omröstningen har stängts visas resultaten i flera avsnitt. I det här valet får Samira Patel, Alex Morgan och Morgan Price de tre platserna i kommittén:
+När omröstningen har stängts visas resultaten i flera avsnitt. I det här valet får Mei-Ling Zhou, Priya Nair och Mateo Silva de tre platserna i kommittén:
 
-![](stv-results-summary.png)
+![Sammanfattning av STV-resultat som visar skotsk STV, Droop-kvoten och de tre valda kandidaterna](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Ibland går det inte att skilja kandidater med lika röstetal åt med hjälp av 
 
 Expandera **Detaljer runda för runda** för att se röstöverföringar och elimineringar. Varje rad är en kandidat och varje kolumn är en räknerunda. Varje tal visar hur många röster kandidaten hade i början av den rundan:
 
-![](stv-results.png)
+![Expanderad tabell med detaljer runda för runda för STV som visar överskottsöverföringar och elimineringsrundor](stv-results.png)
 
 Den gröna markeringen visar när en kandidat blev vald, den röda visar när en kandidat eliminerades och den orange visar när kandidater hade lika röstetal.
 
@@ -189,8 +189,6 @@ Den gröna markeringen visar när en kandidat blev vald, den röda visar när en
 ## Dela en slutsats
 
 Dela en slutsats när valet stängs. Ange vilka som har valts och när deras uppdrag börjar. Läs [Dela en slutsats](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) för att se hur slutsatser fungerar.
-
-![En slutsats som anger vilka kommittémedlemmar som har valts](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

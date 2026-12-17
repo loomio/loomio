@@ -1,18 +1,18 @@
 ---
 title: Votação anônima
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 6f5ee8edd522bfaa
-  how-anonymous-voting-protects-voters: 47e40c2b41edac2e
-  while-voting-is-open: 388b06052f63b44e
+  how-anonymous-voting-protects-voters: 2ba8fdbbe010c008
+  while-voting-is-open: e0dc41feb627cbec
   votes-cannot-be-changed: 97fa04673984f568
   why-anonymous-votes-do-not-have-reasons: fc238d0dac7e4ec3
   results-and-exports: 026ad75a5db529d7
-  participation-verification: 399f953f61ffc542
+  participation-verification: 131204f5cc7ae58f
   reminders: 7b48bf435c4c43db
   what-coordinators-and-administrators-can-see: 0bee61e9947d9c44
   limits-of-anonymous-voting: d9e1ffad7f0c594d
@@ -70,6 +70,8 @@ Nenhum identificador compartilhado conecta esses registros. Os votos enviados ta
 
 Essa separação acontece quando o voto é salvo — ela não depende apenas de ocultar nomes na interface.
 
+![A configuração Votação anônima em Mais configurações ao criar uma enquete](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Enquanto a votação estiver aberta
@@ -83,6 +85,8 @@ Quando alguém vota:
 - nenhum evento de voto, notificação, e-mail, comentário ou registro de atividade é criado;
 - nenhuma cópia de suas escolhas é retornada após o envio; e
 - a tela confirma apenas que seu voto foi registrado.
+
+![Uma enquete anônima aberta confirmando que seu voto foi registrado, com resultados ocultos até o encerramento](anonymous_vote_recorded.png)
 
 O registro de participação não armazena o horário exato em que uma pessoa votou, e os votos enviados não são ordenados pelo horário de envio.
 
@@ -121,6 +125,8 @@ Uma enquete anônima não pode ser reaberta depois de encerrada.
 Depois que uma enquete anônima é encerrada, qualquer pessoa que possa ver seus resultados pode ver quem participou. Ninguém pode ver isso enquanto a votação estiver aberta.
 
 Selecione **Ver votos** para ver a lista. Ela sempre mostra quem estava apto a votar e nunca mostra como ou quando alguém votou. A informação de que cada pessoa votou ou não só aparece se houver participação suficiente: pelo menos o quórum da enquete (se definido) ou, caso contrário, pelo menos metade dos eleitores aptos a votar, e nunca menos de três votos.
+
+![A lista de participação de Ver votos em uma enquete anônima encerrada mostrando os eleitores aptos a votar sem revelar suas escolhas](anonymous_view_votes.png)
 
 Os membros do grupo e os eleitores da enquete também veem quando cada pessoa entrou no grupo e quem a convidou. Os admins do grupo também veem os endereços de e-mail para distinguir pessoas com o mesmo nome.
 

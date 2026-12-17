@@ -2,37 +2,37 @@
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 372ee00abb77e21e
   two-ways-to-begin: d869f1f0a269f999
-  notifications-in-loomio: 2885d6ccda2b6dc5
+  notifications-in-loomio: 48bfabf4cd64c3c8
   catch-up: beb9171c74c9a9a3
-  choose-your-catch-up-schedule: 48a5f3ea1ea05e42
+  choose-your-catch-up-schedule: 053e1f35b03e6217
   mark-a-catch-up-as-read: 426750d46523af74
   group-and-thread-notification-settings: 2e07a40796eab882
-  group-notification-settings: 5c19bdcda52efbbf
-  thread-notification-settings: c5d16c5099043aef
+  group-notification-settings: f1ec1be64ba0ef04
+  thread-notification-settings: a7c2bf1c90234ad8
   email-delivery: 5f0c3476ab343bd3
   enable-mobile-notifications-with-web-push: 052d33eedcacec8c
-  turn-off-external-notifications: f96e6492d94ab6d7
+  turn-off-external-notifications: 373ad3ebb9009a44
 title: Notificacions
 title_source: 788011833a5a0f22
 title_generated: 01dbc54042182dd9
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,7 +74,7 @@ Aquests valors per defecte s'apliquen quan t'uneixes a un grup. Al principi, els
 
 Selecciona la icona de la campana a la part superior dreta per obrir les teves notificacions a Loomio. El número de la icona indica quantes notificacions tens sense llegir.
 
-![](in_app_notifications.png)
+![El menú desplegable de notificacions obert des de la icona de la campana a la barra superior](in_app_notifications.png)
 
 Selecciona una notificació per obrir la discussió o l'enquesta relacionada.
 
@@ -100,8 +100,6 @@ Obre **Configuració de l'usuari** seleccionant el teu nom a la barra lateral i,
 
 L'enllaç **Cancel·la la subscripció** d'un correu de resum et permet canviar o deixar de rebre aquests correus sense iniciar sessió. Inicia sessió a Loomio per obrir la pàgina completa de **Preferències de notificacions**.
 
-![Preferències de notificacions al menú de l'usuari](sidebar_notification_settings.png)
-
 Els comptes nous comencen amb un correu de resum diari. Les freqüències disponibles són:
 
 - **Mai** per desactivar el correu de resum
@@ -111,7 +109,7 @@ Els comptes nous comencen amb un correu de resum diari. Les freqüències dispon
 
 Loomio envia el correu de resum al matí segons la zona horària del teu perfil.
 
-![Configuració de la freqüència del correu de resum](digest_email_setting.png)
+![Preferències de notificacions que mostren el desplegable de freqüència del correu de resum i la configuració de correu electrònic per grup](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Per canviar la configuració de notificacions d'un grup:
 1. Obre la pàgina del grup.
 2. Obre **Configuració** i selecciona **Preferències de notificacions**.
 
-![Preferències de notificacions a la pàgina d'un grup](group_notifications.png)
-
 Tria **Només per posar-se al dia**, **Quan es notifiqui** o **Tota l'activitat**. Si el correu de resum està configurat com a **Mai**, **Només per posar-se al dia** se substitueix per **No hi ha actualitzacions per correu electrònic** o **No hi ha actualitzacions push**.
 
 Selecciona **Aplica a tots els grups** per fer servir la mateixa configuració a tots els teus grups.
@@ -153,8 +149,6 @@ Selecciona **Aplica a tots els grups** per fer servir la mateixa configuració a
 Per canviar la configuració de notificacions d'un fil concret, obre el control de notificacions a la barra lateral del fil.
 
 ![El control de notificacions en un fil](thread_subscribe.png)
-
-![Configuració de notificacions de fils](thread_notifications.png)
 
 La configuració de notificacions de fils fa servir les mateixes opcions: **Només per posar-se al dia**, **Quan es notifiqui** i **Tota l'activitat**. La configuració d'un fil substitueix la del grup per a aquell fil.
 
@@ -204,7 +198,3 @@ Un cop has activat les notificacions push en almenys un navegador, els formulari
 ## Desactiva les notificacions externes
 
 Per deixar de rebre notificacions per correu electrònic i push sobre l'activitat de grups i fils, obre **Configuració de l'usuari → Preferències de notificacions**. Configura el correu de resum com a **Mai** i, després, tria **No hi ha actualitzacions per correu electrònic** i **No hi ha actualitzacions push**. Les notificacions i l'activitat continuen disponibles sempre que obres Loomio.
-
-![Configura el correu de resum com a Mai](turn_off_all_emails_1.png)
-
-![Desactiva les actualitzacions dels grups](turn_off_all_emails_2.png)

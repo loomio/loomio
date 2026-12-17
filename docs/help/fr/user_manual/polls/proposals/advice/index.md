@@ -1,26 +1,26 @@
 ---
 title: Conseil
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/advice/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 8dc34b3e25e4b55f
   when-to-use-advice: d98ed1affd9abbd3
-  example-choose-a-washing-supplier: d7d3c4402b975296
-  set-up-the-proposal: e93938cfa0895f27
-  vote: e076d476b50d1445
-  read-the-results: 937eff4c74abcc79
-  share-an-outcome: 1f762148d1f18b1d
+  example-choose-a-washing-supplier: c7aefa08eb787354
+  set-up-the-proposal: 4f3bdc3adc5fdbc2
+  vote: f36bc7b9a2cc5ea6
+  read-the-results: a9bffb22e03729ff
+  share-an-outcome: 505028b56f490626
 generated:
   introduction: 06fafa2e4f087ec0
   when-to-use-advice: 14a4155b78aece9b
-  example-choose-a-washing-supplier: b0c24700cd2be426
-  set-up-the-proposal: 3d2d7bc0aa05a991
-  vote: c22962dd2cecdd5c
-  read-the-results: a1e049e021803847
-  share-an-outcome: 738b095e2f7cec84
+  example-choose-a-washing-supplier: e6fcbfe7a99d970c
+  set-up-the-proposal: 871ddbf6b85ac105
+  vote: 3351bd4b8e76d57a
+  read-the-results: a0bcb8f74625e27c
+  share-an-outcome: deda9872028b45f9
 title_source: 305f5e5463e18d7f
 title_generated: 67021d713f09c345
 ---
@@ -43,9 +43,9 @@ Une proposition de type Conseil n’est pas un vote d’approbation. Précisez q
 
 <!-- translation-section: example-choose-a-washing-supplier -->
 
-## Exemple : choisir un prestataire de lavage
+## Exemple : choisir un mécanicien naval
 
-La personne responsable des opérations de la coopérative Oatmilk doit choisir un prestataire de lavage. Elle sollicite des conseils sur la capacité, les antécédents en matière de sécurité alimentaire, la consommation d’eau, les délais d’intervention et l’assistance.
+La personne responsable de la sécurité et du chantier naval du club de voile All Hands doit choisir un mécanicien naval pour entretenir les moteurs hors-bord des semi-rigides de sauvetage avant l’hiver. Elle sollicite des conseils sur les délais d’intervention, la couverture de garantie, la disponibilité des pièces et les tarifs horaires.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ La personne responsable des opérations de la coopérative Oatmilk doit choisir 
 
 Décrivez la décision, nommez la personne chargée de la prendre et incluez les informations dont les participants ont besoin. Invitez les personnes concernées ou disposant de connaissances pertinentes. Les options par défaut permettent de donner des conseils ou de s’abstenir.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Voter
 
 Les participants sélectionnent **Conseil** et donnent une recommandation concrète, signalent un risque, posent une question ou partagent une expérience pertinente. Ils peuvent s’abstenir lorsqu’ils n’ont aucune contribution utile à apporter.
 
-![](../proposal_advice_voting.png)
+![Formulaire de vote Conseil demandant aux membres du club leur avis sur les mécaniciens navals pour les moteurs hors-bord des semi-rigides de sauvetage](../proposal_advice_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Les participants sélectionnent **Conseil** et donnent une recommandation concr�
 
 Le graphique indique qui a répondu, mais les raisons du vote constituent le contenu essentiel d’une proposition de type Conseil. Repérez les contraintes, les points d’accord et les recommandations contradictoires plutôt que de considérer la réponse la plus fréquente comme la décision.
 
-![](../proposal_advice_results.png)
+![Résultats du sondage Conseil affichant les recommandations écrites des skippers du club, du trésorier et de l’entraîneur principal](../proposal_advice_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Partager une conclusion
 
 Lorsque la proposition est clôturée, la personne chargée de la décision partage une conclusion. Celle-ci précise la décision prise et la manière dont les conseils ont éclairé cette décision. Consultez [Partager une conclusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) pour comprendre le fonctionnement des conclusions.
-
-![Une conclusion indiquant le prestataire choisi et les conseils suivis](outcome.png)

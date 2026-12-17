@@ -1,30 +1,28 @@
 ---
 title: Консенсус
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: 53702019a026aaf1
   when-to-use-consensus: 3e1dc635e972807c
-  example-adopt-a-bottle-return-standard: e2fd14e8d59fc877
-  set-up-the-proposal: 2c6a3a4d628472e0
-  vote: 6e50b2ce58488e6d
-  read-the-results: 8d8a809aaf2139ef
-  share-an-outcome: a5f47fee1bc0acb8
+  example-adopt-a-bottle-return-standard: bd1fab4cb4629462
+  set-up-the-proposal: 66e9f08c6d5b63b9
+  vote: f463f97b3a80fd9a
+  read-the-results: bc38ee74f6d383dd
+  share-an-outcome: 8e1ba3e5b933ad18
 title_source: 8abe09bf65aefdb8
 title_generated: 04ab62fbb8467490
-needs_review:
-  vote: use "Согласен" instead of "За" for "agree"
 ---
 
 <!-- translation-section: introduction -->
@@ -45,9 +43,9 @@ needs_review:
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Пример: принять стандарт возврата бутылок
+## Пример: принять политику безопасности клуба
 
-Кооператив Oatmilk разработал стандарт, охватывающий залоговую стоимость бутылок, их сбор и мытьё, ведение записей по безопасности пищевых продуктов и отчётность. Поскольку стандарт будет использовать каждая команда, кооператив стремится достичь консенсуса перед его принятием.
+Парусный клуб All Hands разработал Кодекс поведения и Политику защиты молодёжи, которые распространяются на тренеров, судей гонок, шкиперов и родителей. Поскольку этот документ обязателен для каждого участника, клуб стремится достичь консенсуса перед его принятием.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -55,15 +53,13 @@ needs_review:
 
 Изложите рассматриваемую договорённость полностью и добавьте ссылки на материалы, которые её обосновывают. Объясните каждый вариант ответа, особенно различие между несогласием и блокированием. Отведите достаточно времени для вопросов и поправок.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Проголосуйте
 
-Участники выбирают ответ, который соответствует их позиции, и объясняют стоящие за ним интересы или опасения. Причина выбора «Блокирую» должна объяснять, почему принятие предложения нарушит основополагающую потребность или согласованный принцип.
+Участники выбирают ответ, который соответствует их позиции, и объясняют лежащие в его основе интересы или опасения. Причина выбора «Блокирую» должна объяснять, почему принятие предложения нарушит основополагающую потребность или согласованный принцип.
 
-![](../proposal_consensus_voting.png)
+![Форма голосования для достижения консенсуса по принятию Кодекса поведения и Политики защиты молодёжи клуба All Hands](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -71,12 +67,10 @@ needs_review:
 
 Диаграмма показывает соотношение ответов. Рассмотрите каждую причину выбора «Не согласен» и «Блокирую»: достижение консенсуса предполагает работу с возражениями, а не только подсчёт голосов «Согласен».
 
-![](../proposal_consensus_results.png)
+![Результаты голосования по консенсусу, показывающие поддержку и конструктивное несогласие с просьбой назначить независимое контактное лицо по вопросам безопасности](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Поделитесь выводами
 
 Когда предложение будет закрыто, опубликуйте выводы. Если группа достигла согласия, зафиксируйте окончательную договорённость и ответственных за её выполнение. В противном случае укажите, что будет пересмотрено и когда группа вернётся к предложению. Подробнее о выводах читайте в разделе [Поделитесь выводами](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Выводы о том, что консенсус не достигнут и стандарт будет пересмотрен](outcome.png)

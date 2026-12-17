@@ -2,58 +2,58 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
   who-can-vote: c9cb72fec8cea6aa
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
   save-as-template: 2ddaebfb13ea40e4
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
 generated:
   introduction: 73b32078b20d8f61
   setting-up-a-proposal-or-poll: ec0f28bb2181b179
-  proposal-and-poll-templates: 6b29b879bbfc5760
+  proposal-and-poll-templates: 986cdd7fe8abfc32
   add-content: 321d57252d4094b0
-  voting-options: b35c957cce72cc47
-  edit-voting-options: cee27785a2bf0f69
+  voting-options: 3763f1f88920aafe
+  edit-voting-options: ca5837f38b78ab4d
   opening-time: 7fe6ca9d5299b742
   who-can-vote: 46b80c3e154f258e
-  more-settings: 1eab37832f323234
+  more-settings: 3d241a114637136b
   reminder: 9b8f46928149c9ee
   anonymous-voting: 87b768ce01077ce0
-  vote-reason: b242945547935490
+  vote-reason: 9aaf08f98a59e27b
   hide-results: 492728f0d8ec521c
   editing-settings-before-voting-opens: e96301e9c2a43b63
-  managing-polls: 311893c0a58b5f4f
+  managing-polls: d9e1ca9b56e2bb90
   edit-poll: 68990f47d36706e0
   save-as-template: 5ce51486179e5049
-  notification-history: 1a0514390144634b
+  notification-history: 5cb018011a486021
   export-poll: e9acbac51d822b34
-  print: 5e7cae1888204526
-  delete: 10aba42ca0a82633
+  print: 84b719225f0ccf01
+  delete: 22d7e3f9d2cd4227
   save-bookmark: 2ef7103a3895adbd
 title: Inställningar
 title_source: 74a883a037bc227f
 title_generated: 8a545ebb6beb86ab
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   more-settings: use "kvorum" instead of "quorum" for "quorum"
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -72,8 +72,6 @@ Ställ in hur ett förslag eller en omröstning fungerar, vem som kan rösta och
 ### Mallar för förslag och omröstningar
 
 Välj den mall för förslag eller omröstning som du vill använda.
-
-![](proposal_templates.png)
 
 ![Formuläret för förslag, från titel och detaljer till röstningsalternativ, varaktighet, vem som kan rösta och den hopfällda panelen Fler inställningar](proposal_new.png)
 
@@ -100,8 +98,6 @@ Varje mall har förinställda röstningsalternativ. Beroende på mallen kan du r
 - Dra i handtaget för att ändra ordningen på röstningsalternativen.
 - Välj **Lägg till alternativ** för att lägga till ett röstningsalternativ när mallen tillåter egna alternativ.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Redigera röstningsalternativ
@@ -113,7 +109,7 @@ Välj pennikonen bredvid ett röstningsalternativ för att redigera det:
 - **Betydelse:** En mening som förklarar vad det innebär att välja alternativet.
 - **Fråga om anledning:** En fråga som uppmanar väljare att förklara sitt val.
 
-![](proposal_edit_option.png)
+![Dialogrutan Redigera röstningsalternativ som visar Alternativets namn, Ikon, Betydelse och Fråga om anledning](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -145,7 +141,7 @@ När du har startat en omröstning med **Endast utvalda personer** öppnas **Han
 
 Öppna **Fler inställningar** för att konfigurera påminnelser, anonym röstning, anledningar till röster, resultatens synlighet, [kvorum](/en/user_manual/polls/quorum/), [viktad röstning](/en/user_manual/polls/weighted_voting/) och **Visa alternativ i slumpmässig ordning** (tillgängligt för omröstningar med Val, Poäng, Fördelning och Rangordning för att minska påverkan av alternativens ordning).
 
-![](settings_advanced.png)
+![Den expanderade panelen Fler inställningar som visar påminnelser, anonym röstning, anledningar till röster, resultatens synlighet, kvorum och viktad röstning](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -185,8 +181,6 @@ Be väljarna förklara varför de röstade som de gjorde. Vilka inställningar s
 - **Obligatoriskt:** Varje väljare måste ange en anledning.
 - **Inaktiverat:** Tar bort fältet för anledning till rösten.
 
-![](vote_reason_options.png)
-
 De villkorade inställningarna följer röstningsikonen snarare än alternativets namn, så de gäller även om du byter namn på Håller inte med till Invändning. Mallen Samtycke har **Krävs för att inte godkänna eller blockera** som standard, mallen Konsensus har **Krävs vid blockering** som standard och övriga mallar har **Valfritt** som standard. Omröstningens författare kan ändra den här inställningen för en enskild omröstning.
 
 **Begränsa anledningen till högst 500 tecken:** Markerat som standard för att hålla anledningarna kortfattade. Avmarkera detta för att tillåta längre anledningar.
@@ -212,7 +206,7 @@ Innan röstningen öppnar kan alla som har behörighet att redigera omröstninge
 
 Öppna menyn med tre punkter längst ned till höger i omröstningen.
 
-![](proposal_edit.png)
+![Ett omröstningskort med hanteringsmenyn med tre punkter öppen](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -234,7 +228,7 @@ Gruppadmins kan spara mallar. Medlemmar kan också spara dem när **Medlemmar ka
 
 **Aviseringshistorik** visar vilka som har fått notiser och om varje notis har lästs.
 
-![](proposal_notification_history.png)
+![Modalen Aviseringshistorik som visar vilka som fått notiser om en omröstning och om varje notis har lästs](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -248,15 +242,13 @@ Välj **Exportera** för att ladda ned omröstningens status och resultat som en
 
 Öppna trådens meny med tre punkter och välj **Skriva ut** för att öppna en utskriftsvänlig HTML-vy av diskussionen och dess omröstningar. Du kan skriva ut den eller spara den som PDF för publicering eller arkivering.
 
-![](proposal_print.png#width-80)
+![En utskriftsvänlig HTML-rapport över en diskussion och dess omröstningsresultat](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Radera
 
 Välj **Radera** och bekräfta för att ta bort omröstningen permanent. Raderade omröstningar kan inte återställas. Markeringen **Objektet har tagits bort** finns kvar i tråden.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

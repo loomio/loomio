@@ -25,13 +25,10 @@ For details on how Loomio handles your data, see our [privacy policy](/policy/pr
 
 1. Sign in to Loomio.
 2. Select your name in the sidebar to open **User settings**. If the sidebar is closed, open it with the menu button (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. Under **Deactivate or delete**, select **Delete account**.
 
-![](delete_user.png)
+![The User settings page with Delete account highlighted under Deactivate or delete](delete_user.png)
 
 4. Confirm that you want to permanently delete your account.
 
-![](permanently_delete_account.png#width-80)
+![The confirmation dialog for permanently deleting a Loomio account](permanently_delete_account.png#width-80)

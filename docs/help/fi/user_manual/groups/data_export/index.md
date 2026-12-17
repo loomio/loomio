@@ -1,28 +1,28 @@
 ---
 title: Tietojen vienti
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 988679ffd3d29834
-  export-data: '024783a0614721d2'
+  introduction: c9b0e9850c4ed11f
+  export-data: 321428e867497678
   export-group-data-as-csv: c0845f09bff828f2
   export-group-data-as-html: 659fd5e14956b00e
   export-group-data-as-json: 4c2131f4518b7469
-  print-thread-to-pdf: 1a1d0598f4277ba1
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
 generated:
-  introduction: abd57986e9b2be9d
-  export-data: e9b4c93060667fed
+  introduction: 9a4798bce20359a7
+  export-data: 3fcc600f8d98764a
   export-group-data-as-csv: c9b3afa454491ee1
   export-group-data-as-html: a75b68b4b5117345
   export-group-data-as-json: a0e7a0a58d1314cd
-  print-thread-to-pdf: 5e59a906833be96a
   import-your-group-data-on-another-loomio-server: 10048b848153b1b8
 title_source: 29049648f87b87f5
 title_generated: b1e3420f6c63b367
+needs_review:
+  export-data: use "vaihtoehto" instead of "asetukset" for "option"
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +34,7 @@ Ryhmän tietojen vientitoiminnolla voit:
 - Ladata jäsentiedot ryhmän jäsenyyksien tarkistamista varten.
 - Arkistoida tai analysoida ryhmäsi ketjuja, kommentteja ja kyselyjä.
 - Avata kyselyjen tulokset taulukkolaskentaohjelmassa tai käsitellä niitä komentosarjalla.
-- [Tulostaa ketjun tai kyselyn tai tallentaa sen PDF-tiedostona arkistoosi.](#print-thread-to-pdf)
+- [Tulostaa ketjun tai tallentaa sen PDF- tai Markdown-muodossa](/en/user_manual/discussions/using_discussions#print) arkistoosi.
 - Siirtää ryhmäsi käyttäjineen, ketjuineen, kyselyineen ja tiedostoineen toiselle Loomio-palvelimelle.
 
 Voit käyttää tätä toimintoa siirtyäksesi Loomion ylläpitämästä palvelusta [itse ylläpitämällesi palvelimelle](https://github.com/loomio/loomio). Jos ylläpidät omaa palvelinta ja haluat siirtyä Loomion ylläpitämään palveluun Yhdysvalloissa, EU:ssa tai Australiassa, [ota meihin yhteyttä](/contact).
@@ -47,7 +47,7 @@ Voit käyttää tätä toimintoa siirtyäksesi Loomion ylläpitämästä palvelu
 
 Vain ryhmän ylläpitäjä voi viedä ryhmän tiedot. Avaa ryhmän sivulla **asetukset** ja valitse **Vie ryhmätiedot**.
 
-![Vie ryhmätiedot -toiminto Oatmilk Cooperative -ryhmän asetussivulla](group_export_group_data.png)
+![Vie ryhmätiedot -sivu, jossa näkyvät CSV-, HTML- ja JSON-latausvaihtoehdot](group_export_group_data.png)
 
 Loomio valmistelee viennin taustalla ja lähettää sinulle latauslinkin sähköpostitse, kun vienti on valmis. Linkki on käytettävissä viikon ajan.
 
@@ -84,14 +84,6 @@ JSON-vienti ei sisällä:
 - Poistamista odottavia alaryhmiä
 - Anonyymejä kyselyjä, joita ei ole suljettu
 - Suoria ketjuja ja kyselyjä, jotka eivät kuulu ryhmään
-
-<!-- translation-section: print-thread-to-pdf -->
-
-## Tulosta ketju PDF-tiedostoksi
-
-Jos haluat tallentaa yksittäisen ketjun arkistoosi, avaa sen toimintovalikko ja valitse **Tulosta**. Loomio luo HTML-sivun, joka sisältää ketjun kommentit, kyselyt, äänet, johtopäätökset ja muotoilun. Tulosta sivu tai tallenna se PDF-tiedostoksi selaimesi tulostustoiminnolla tai kopioi sisältö toiseen asiakirjaan.
-
-![Tulosta-toiminto palautettavia pulloja koskevassa keskustelussa](discussion_print_discussion.png#width-90)
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

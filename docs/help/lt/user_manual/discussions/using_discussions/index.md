@@ -1,50 +1,52 @@
 ---
 sections:
   introduction: f04bfcfd5d767c24
-  thread-anatomy: 8c8f6393917dc4e4
-  discussion-context: 82cfa27c1c3e6161
-  notify-people-about-context-changes: 89165c012a1a710e
-  navigation: d407d6a14fe4ba30
+  thread-anatomy: 4faed23bcbb87d83
+  discussion-context: 618e73dc73c11ff4
+  notify-people-about-context-changes: 4742a1773412e7ab
+  navigation: 6e0afb64268e0910
   notifications-and-members: 21bb3b5d392c31c2
-  email-notifications-for-this-thread: 3815be85f7e40239
+  email-notifications-for-this-thread: a24de41ee093fc34
   invite-people: 4759f5db4b8b6c31
-  seen-by: 881b42cd1a2fed4d
+  seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: 9e1723af3ef1c96f
-  actions: 2a239569629d46a9
-  print: b626084908f85a8c
-  markdown: f6468648c2fd6b91
-  pin-or-unpin-a-thread: 25265a99d3883d8f
-  move-a-thread: 4d7231526110d371
+  thread-settings-and-display: e61dd99c32d53f96
+  actions: 22746686ff95df3c
+  print: f6630386810b976f
+  markdown: e253021cb31612fb
+  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
+  move-a-thread: 5ba69aa1ab40356a
   lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: afd0742cbbb13eea
+  delete-a-thread: 6f5d63ebb8840a92
 generated:
   introduction: a36f3a34e69a0856
-  thread-anatomy: 032e19db932a1dbf
-  discussion-context: 61ffe13872f58369
-  notify-people-about-context-changes: 413c76e571b1b925
-  navigation: 47ce2bed4dbefc82
+  thread-anatomy: f5c8f12d3ab40bce
+  discussion-context: 30036ad62f852d01
+  notify-people-about-context-changes: 0240c7efcdbe562a
+  navigation: 9bd3943d173fb29e
   notifications-and-members: 757fbcee6ff370ce
-  email-notifications-for-this-thread: 53d2d38d853c53ca
+  email-notifications-for-this-thread: 5558c11cd4dd8e08
   invite-people: 427e85750b736d15
-  seen-by: 741cd82c64feb588
+  seen-by: 788f9d404a17fcfe
   notified: 88a55403578c05b4
-  thread-settings-and-display: 0d8e9f78efa03825
-  actions: 6906a7cb44e08193
-  print: dad672e1d73b5942
-  markdown: ffa0db4675174434
-  pin-or-unpin-a-thread: c71171742785d36d
-  move-a-thread: e4af70eb17ddc388
+  thread-settings-and-display: 0a8fed1afca57473
+  actions: 4fa43727e95ee755
+  print: 28c18853132519ef
+  markdown: 82c5850e32b04ad7
+  pin-or-unpin-a-thread: 64ee5f790013a8fc
+  move-a-thread: f34e503fcc9332d4
   lock-or-unlock-a-thread: 8630a6a731dc9952
-  delete-a-thread: 92d1128ab4e0c7d3
+  delete-a-thread: f7cc09073a049eab
 title: Gijų naudojimas
 title_source: 99e2d1eb313f35c4
 title_generated: 43c986b2db31e2be
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
+needs_review:
+  markdown: check the interface label "**Iš viso**" for "**Total**"; check the interface label "**Pritariu**" for "**Agree**"; check the interface label "**Pritariu**" for "**Agree**"
 ---
 
 <!-- translation-section: introduction -->
@@ -59,7 +61,7 @@ Diskusijos kontekstas, komentarai, apklausos ir išvados laikomi kartu vienoje g
 
 Įprasta gija atrodo taip:
 
-![](thread_navigation.png)
+![Regatos finansavimo patvirtinimo gija, kurioje matomas pavadinimas, žymos, kontekstas, biudžeto lentelė, komentarai, pasiūlymas ir dešinioji šoninė juosta](thread_navigation.png)
 
 Pagrindinės gijos dalys yra:
 
@@ -76,13 +78,9 @@ Pagrindinės gijos dalys yra:
 
 **Kontekstas** lieka gijos viršuje ir apibrėžia pokalbį arba sprendimą.
 
-![](thread_context.png)
-
 Kontekstą parašai, kai pradedi diskusiją, ir gali jį atnaujinti pieštuko piktograma (**Redaguoti**). Pokalbiui vykstant, kontekstą gali papildyti nauja pagrindine informacija, darbotvarke arba galutine išvada.
 
 Formatavimo juosta po teksto lauku leidžia formatuoti tekstą, pridėti failus, įterpti paveikslėlius ir įkelti vaizdo įrašus. Žr. [Teksto formatavimas ir failų pridėjimas](/en/user_manual/discussions/formatting/).
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -93,8 +91,6 @@ Kai redaguoji kontekstą, naudok lauką **Kas pasikeitė?**, kad apibendrintum a
 ![Diskusijos konteksto redagavimas su pakeitimų santrauka ir pranešimo gavėjais](../notifying_people/thread_editcontext.png)
 
 Gijoje įrašoma, kad redagavai kontekstą, o pasirinkti žmonės gauna tavo santrauką.
-
-![Gijos įrašas, rodantis, kad diskusijos kontekstas buvo redaguotas](../notifying_people/thread_edit_comment.png)
 
 <!-- translation-section: navigation -->
 
@@ -110,7 +106,7 @@ Dešiniosios šoninės juostos skiltis **Pereiti į** padeda judėti po giją:
 
 Komentarai su `H1`–`H3` antrašte, apklausos ir pasiūlymai automatiškai rodomi kaip svarbių etapų nuorodos. Pasirink bet kurį įrašą skiltyje **Pereiti į**, kad prie jo pereitum tiesiogiai.
 
-![](thread_timeline_1.png)
+![Dešiniosios šoninės juostos naršymo skiltis „Pereiti į“, rodanti antraštes, svarbius etapus ir neperskaitytą veiklą](thread_timeline_1.png)
 
 Kai paskelbi komentarą, apklausą, balsą arba išvadą, „Loomio“ pažymi tavo įrašą kaip perskaitytą.
 
@@ -126,8 +122,6 @@ Dešinioji šoninė juosta valdo tavo el. pašto pranešimus šiai gijai ir rodo
 
 Pasirink dabartinį pranešimų nustatymą, kad nurodytum, ar „Loomio“ turėtų siųsti el. laiškus apie visą veiklą, tik apie veiklą, kuri tiesiogiai tau praneša, ar apie jokią veiklą. Pasirinkus visą veiklą, aktyvioje gijoje gali būti siunčiama daug el. laiškų.
 
-![Diskusijos šoninėje juostoje pasirinkta „Siųsti el. laišką, kai pranešama“](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### Pakviesti žmones
@@ -140,9 +134,7 @@ Dešiniojoje šoninėje juostoje pasirink **Pakviesti žmones**, kad pakviestum 
 
 **Matė** rodo, kas ir kada atidarė giją. Naudok tai norint patikrinti, ar svarbiausi žmonės matė svarbią informaciją.
 
-![Skilties „Gijos nariai“ parinktys „Matė“ ir „Pranešta“](../notifying_people/thread_engagement.png)
-
-![Langas „Matė“ su gijos narių sąrašu](../notifying_people/thread_seenby.png)
+![Langas „Matė“, kuriame išvardyti giją perskaitę klubo nariai](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -160,13 +152,11 @@ Dešiniojoje šoninėje juostoje pasirink **Pakviesti žmones**, kad pakviestum 
 
 Gijos administratoriai ir grupės administratoriai gali pasirinkti **Gijos nustatymai**, kad valdytų atsakymų išdėstymą ir nustatytų kitas diskusijos parinktis.
 
-![](thread_display.png)
-
 ![Gijos nustatymai su išdėstymu, apklausų apribojimais, priedų leidimais ir komentaro ilgio limitu](thread_layout_options.png)
 
 ### Išdėstymas
 
-Pasirink **Chronologinis**, kad įrašai būtų rodomi paskelbimo tvarka, arba **Įdėtas**, kad atsakymai būtų grupuojami po įrašu, į kurį atsakoma. Tai pakeičia išdėstymą visiems gijos dalyviams.
+Pasirink **Chronologinė**, kad įrašai būtų rodomi paskelbimo tvarka, arba **Įdėtinė**, kad atsakymai būtų grupuojami po įrašu, į kurį atsakoma. Tai pakeičia išdėstymą visiems gijos dalyviams.
 
 <a id="allow-multiple-polls-at-the-same-time"></a>
 
@@ -192,23 +182,17 @@ Dešiniojoje šoninėje juostoje pateikiami visos gijos veiksmai. Kai kurie veik
 
 Matomi veiksmai priklauso nuo tavo leidimų. Grupės administratoriai gali valdyti gijas, o grupės nustatymai gali leisti nariams naudoti kai kuriuos valdymo veiksmus. Žr. [Grupės leidimai](/en/user_manual/groups/settings/permissions).
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### Spausdinti
 
 Pasirink **Spausdinti**, kad atidarytum spausdinimui pritaikytą gijos rodinį. Naudok naršyklės spausdinimo langą, kad išsaugotum ją kaip PDF.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 Pasirink **Markdown**, kad eksportuotum giją kaip struktūrizuotą „Markdown“. Pasirink **Kopijuoti Markdown**, kad nukopijuotum į iškarpinę, arba **Atsisiųsti Markdown**, kad išsaugotum `.md` failą posėdžių protokolams, archyvams, dokumentams ar DI įrankiams.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 Eksportas prasideda YAML antrašte, kurioje nurodytas gijos raktas, URL, grupė, datos ir žymos. Tada pateikiamas diskusijos kontekstas ir kiekvienas komentaras, apklausa, balsas ir išvada gijos tvarka. Kiekviena apklausa rodoma kaip skyrius, o komentarai, balsai ir išvados pateikiami kaip citatų blokai su autoriumi, laiko žyma, įrašo numeriu ir reakcijomis.
 
@@ -218,64 +202,58 @@ Pavyzdžiui, diskusija, kurioje yra komentaras, reakcijos, pasiūlymas, du balsa
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 Antraštėse ir etiketėse naudojama tavo pasirinkta kalba. Dalyvių turinys lieka originalo kalba.
@@ -290,8 +268,6 @@ Atidaryk trijų taškų meniu (**⋯**) šalia gijos grupės puslapyje ir pasiri
 
 Pasirink **Atsegti giją**, kad grąžintum giją į įprastą veiklos tvarką.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### Perkelti giją
@@ -303,7 +279,7 @@ Prieš perkeliant, „Loomio“ parodo, kiek žmonių prarastų prieigą. Gali p
 - **Perkeliant į kitą grupę ar pogrupį:** Norint palikti žmones kaip svečius, reikia leidimo kviesti svečius paskirties grupėje. Esami svečiai išlaiko prieigą.
 - **Konvertuojant į tiesioginę giją:** Žmonės, kurie jau dalyvavo, automatiškai išlaiko prieigą. Pasirinkus svečių parinktį, prieigą išlaiko ir kiti dabartiniai nariai bei svečiai. Tu ir gijos kūrėjas tampate gijos administratoriais.
 
-![](../discussion_management/move_thread_select.png)
+![Langas „Perkelti giją“, kuriame paskirties pasirinkiklyje rodomas „All Hands Sailing Club“ ir jo pogrupiai](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >Pradėk juodraštį kaip tiesioginę diskusiją arba privačiame pogrupyje, o kai bus paruoštas, perkelk jį į grupę.
@@ -327,5 +303,3 @@ Norint rasti užrakintą giją, grupės puslapyje atidaryk diskusijų filtrą ir
 Ištrynus giją ji pašalinama visam laikui ir šio veiksmo negalima atšaukti. Jei jos gali prireikti vėliau, verčiau ją užrakink.
 
 Pasirink **Ištrinti giją** ir patvirtink.
-
-![](../discussion_management/thread_delete.png)

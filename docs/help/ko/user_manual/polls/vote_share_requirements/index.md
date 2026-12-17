@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: f4a0aa7575c0ae77
-  eligible-voters-and-votes-cast: 48f3f98883bc12de
+  introduction: 0e355eb0c03ef900
+  eligible-voters-and-votes-cast: b40dc9365b25b8a8
   different-vote-share-requirements: 34c0cc7e71eeda5c
-  detailed-example: fb0739690bb0cf6a
+  detailed-example: edf23399be153cbd
 title: 득표율 요건
 title_source: a654891ca817844e
 title_generated: bf76eecf7222a9ec
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -29,15 +29,11 @@ translated:
 
 제안 양식에서 선택지 옆의 편집 아이콘을 선택하세요.
 
-![동의 선택지 옆의 편집 아이콘](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## 투표권이 있는 투표자와 투표한 표
 
 비율은 **투표한 표** 또는 **투표권이 있는 투표자**를 기준으로 정할 수 있습니다.
-
-![득표율 요건의 기준으로 투표한 표 또는 투표권이 있는 투표자 선택](./eligible-vs-cast.png)
 
 **투표권이 있는 투표자**는 해당 제안에 투표할 수 있는 모든 사람을 뜻합니다. **투표한 표**는 제출된 표만을 뜻합니다.
 
@@ -67,16 +63,16 @@ translated:
 
 ## 자세한 예시
 
-Oatmilk 협동조합은 6주 동안 회수형 병을 시범 운영할지 결정하고 있습니다. 투표권이 있는 사람은 다섯 명입니다.
+All Hands Sailing Club은 2026–27년 연회비를 일반 $165, 학생 및 경제적 어려움 대상 $75로 정하는 정관 개정안에 대해 투표하고 있습니다. 위원회 멤버 다섯 명에게 투표권이 있습니다.
 
-협동조합의 절차에 따르면 투표권이 있는 투표자의 최소 75%가 동의해야 합니다. Jamie는 제안의 **동의** 선택지를 편집하여 득표율 요건을 활성화하고 **투표권이 있는 투표자의 75% 이상**으로 설정합니다.
+클럽의 정관에 따르면 투표권이 있는 투표자의 최소 75%가 동의해야 합니다. Ryan은 제안의 **동의** 선택지를 편집하여 득표율 요건을 활성화하고 **투표권이 있는 투표자의 75% 이상**으로 설정합니다.
 
-![투표권이 있는 투표자의 최소 75%를 요구하는 동의 선택지](./agree-vote-option.png)
+![투표권이 있는 투표자와 투표한 표 선택기를 보여주며 투표권이 있는 투표자의 최소 75%를 요구하는 동의 선택지](./agree-vote-option.png)
 
-Jamie는 정족수도 60%로 설정합니다. Jamie와 Samira가 동의에 투표합니다. 제출된 표는 모두 제안을 지지하지만, 투표권이 있는 투표자의 40%에 불과하므로 두 요건 모두 충족되지 않습니다.
+Ryan은 정족수도 60%로 설정합니다. Ryan과 Jo가 동의에 투표합니다. 제출된 표는 모두 제안을 지지하지만, 투표권이 있는 투표자의 40%에 불과하므로 두 요건 모두 충족되지 않습니다.
 
 ![다섯 명 중 두 명이 동의에 투표했으며 두 요건 모두 충족되지 않은 상태](./first-vote-breakdown.png)
 
-이후 Alex와 Morgan은 동의에, Taylor는 반대에 투표합니다. 다섯 명 모두 투표하여 정족수를 충족했고, 투표권이 있는 다섯 명 중 네 명이 동의했습니다. 동의 비율 80%가 득표율 요건인 75%를 초과하므로 두 요건 모두에 초록색 확인 표시가 나타납니다.
+이후 Hannah와 Tessa는 동의에, Liam은 반대에 투표합니다. 다섯 명 모두 투표하여 정족수를 충족했고, 투표권이 있는 다섯 명 중 네 명이 동의했습니다. 동의 비율 80%가 득표율 요건인 75%를 초과하므로 두 요건 모두에 초록색 확인 표시가 나타납니다.
 
 ![다섯 명 모두 투표했으며 두 요건 모두 충족된 상태](./final-vote-breakdown.png)

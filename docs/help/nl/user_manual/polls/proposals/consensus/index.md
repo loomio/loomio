@@ -1,26 +1,26 @@
 ---
 title: Consensus
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: 45d577b82abc6321
   when-to-use-consensus: 77c70e4e03c611e7
-  example-adopt-a-bottle-return-standard: 32eec1dfd9b5fe10
-  set-up-the-proposal: bb0e2fe6e1024f96
-  vote: cc11c5dac6cf89e8
-  read-the-results: 45d42fba0d0b6ac5
-  share-an-outcome: 33a460e441569f09
+  example-adopt-a-bottle-return-standard: 3c70c82cd418e19f
+  set-up-the-proposal: 3fbb23b3aade3cf2
+  vote: 762fa9eaa9e87d56
+  read-the-results: 988885d558445d94
+  share-an-outcome: f4f51f38273f80a1
 title_source: 8abe09bf65aefdb8
 title_generated: 8abe09bf65aefdb8
 ---
@@ -43,9 +43,9 @@ Consensus vereist meestal discussie en het uitwerken van een voorstel voordat de
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Voorbeeld: een norm voor het inleveren van flessen vaststellen
+## Voorbeeld: een veiligheidsbeleid voor de vereniging vaststellen
 
-Oatmilk Cooperative heeft een norm ontwikkeld voor statiegeld, inzameling, reiniging, voedselveiligheidsregistratie en rapportage. Omdat elk team deze norm zal gebruiken, zoekt de coöperatie consensus voordat ze de norm vaststelt.
+All Hands Sailing Club heeft een gedragscode en beleid voor jeugdbescherming opgesteld voor coaches, wedstrijdleiders, schippers en ouders. Omdat elk lid hieraan gebonden is, zoekt de vereniging consensus voordat ze het beleid vaststelt.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Oatmilk Cooperative heeft een norm ontwikkeld voor statiegeld, inzameling, reini
 
 Beschrijf de volledige afspraak die ter overweging ligt en link naar ondersteunende informatie. Leg elk antwoord uit, vooral het verschil tussen het oneens zijn en een veto uitspreken. Geef voldoende tijd voor vragen en aanpassingen.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Stem
 
 Deelnemers kiezen het antwoord dat bij hun standpunt past en leggen de achterliggende belangen of bezwaren uit. De reden voor een veto moet duidelijk maken waarom het aannemen van het voorstel een fundamentele behoefte of een afgesproken principe zou schenden.
 
-![](../proposal_consensus_voting.png)
+![Stemformulier voor consensus over het vaststellen van de gedragscode en het beleid voor jeugdbescherming van All Hands](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Deelnemers kiezen het antwoord dat bij hun standpunt past en leggen de achterlig
 
 De grafiek toont de verdeling van de antwoorden. Bekijk elke stem voor Oneens en elke reden voor een veto; consensus is een proces om bezwaren op te lossen, niet alleen om stemmen voor Eens te tellen.
 
-![](../proposal_consensus_results.png)
+![Consensusresultaat met steun en een constructieve stem voor Oneens met het verzoek om een onafhankelijk aanspreekpunt voor veiligheid](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Deel een conclusie
 
 Deel een conclusie wanneer het voorstel sluit. Als de groep overeenstemming heeft bereikt, leg dan de definitieve afspraak vast en vermeld wie verantwoordelijk is. Leg anders vast wat wordt aangepast en wanneer de groep het voorstel opnieuw bespreekt. Bekijk [Deel een conclusie](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) voor uitleg over hoe conclusies werken.
-
-![Een conclusie waarin staat dat er geen consensus is bereikt en dat de norm wordt aangepast](outcome.png)

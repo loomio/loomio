@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: ff410442b0c41bae
-  open-invite-people: b53a27dfd4fc109f
-  choose-an-audience: d7cd2e632c67eb1f
-  check-your-recipients: 19a9b12c1a43540e
+  open-invite-people: 859def5ac9513130
+  choose-an-audience: 1cbfb76de4585b34
+  check-your-recipients: e490bb83efc667db
   invite-by-name-or-email: 64f9b47081265779
   guest-access: c77d5080078d68dc
   send-invitations-and-notifications: 0a9f9929d0f8fa00
@@ -21,9 +21,9 @@ title: Ihmisten kutsuminen
 title_source: b926eb8921d85971
 title_generated: 0f5c8e72764c2a0a
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -38,8 +38,6 @@ Kutsu ihmisiä kiinnittääksesi heidän huomionsa keskusteluun tai antaaksesi v
 ## Avaa Kutsu ihmisiä
 
 Valitse ketjun oikeasta sivupalkista **Kutsu ihmisiä**, niin **Hallitse ketjun jäseniä** avautuu.
-
-![Kutsu ihmisiä ketjun sivupalkissa](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Valitse ryhmäsi nimi ilmoittaaksesi sen jäsenille keskustelusta. Heillä on jo
 
 Kun valitset toisen ryhmän, kutsut sen jäsenet tähän keskusteluun. Kaikki, jotka eivät kuulu keskustelun omaan ryhmään, liittyvät vieraina: he voivat lukea tätä ketjua ja osallistua siihen liittymättä ryhmään tai näkemättä sen muita yksityisiä keskusteluja.
 
-Esimerkiksi **Bottle Trial Board** -alaryhmä voi kutsua pääryhmänsä **Oatmilk Cooperative** keskustelemaan pullokokeilusta. Osuuskunnan jäsenet, jotka eivät kuulu hallitukseen, liittyvät vieraina vain kyseiseen ketjuun.
+Esimerkiksi **Committee**-alaryhmä voi kutsua pääryhmänsä **All Hands Sailing Club** tarkistamaan talviturvallisuusohjeen. Kerhon jäsenet, jotka eivät kuulu toimikuntaan, liittyvät vieraina vain kyseiseen ketjuun.
 
-![Pääryhmä Oatmilk Cooperative valittuna Bottle Trial Board -alaryhmän keskustelun kutsun vastaanottajaksi sekä vastaanottajien määrä ja viesti, jossa kaikkia pyydetään tutustumaan suunnitelmaan](thread_invite_parent_group.png)
+![Pääryhmä All Hands Sailing Club valittuna Committee-keskustelun kutsun vastaanottajaksi sekä vastaanottajien määrä ja kutsuviesti](thread_invite_parent_group.png)
 
 ### Kutsu edustajat
 
@@ -80,7 +78,7 @@ Valitse yhdistetty keskustelukanava julkaistaksesi kutsun sen chatbotin kautta. 
 
 Kun olet valinnut ryhmän tai kanavan, tarkista vastaanottajien määrä kentän alapuolelta. Napsauta ryhmän nimeä nähdäksesi siihen kuuluvat henkilöt ja valitse sitten **×** niiden henkilöiden vierestä, jotka haluat jättää pois kutsusta. Tämä ei poista heitä ryhmästään tai vie heiltä nykyisiä käyttöoikeuksia.
 
-![Pääryhmän vastaanottajaluettelo avattuna: Samira Patel ja Alex Morgan sekä poistopainike kummankin nimen vieressä](thread_invite_expand.png)
+![Pääryhmän vastaanottajaluettelo avattuna yksittäisiksi kerhon jäseniksi sekä poistopainike kunkin nimen vieressä](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

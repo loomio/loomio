@@ -1,25 +1,23 @@
 ---
 title: Datenexport
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 988679ffd3d29834
-  export-data: '024783a0614721d2'
+  introduction: c9b0e9850c4ed11f
+  export-data: 321428e867497678
   export-group-data-as-csv: c0845f09bff828f2
   export-group-data-as-html: 659fd5e14956b00e
   export-group-data-as-json: 4c2131f4518b7469
-  print-thread-to-pdf: 1a1d0598f4277ba1
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
 generated:
-  introduction: a30576c8c19a7177
-  export-data: 1866f469247afea1
+  introduction: 5756acaac59ed95e
+  export-data: dacce96467b22aa9
   export-group-data-as-csv: f3704a06f78e6221
   export-group-data-as-html: fc4870f6356bc7bb
   export-group-data-as-json: f4ba9713456f39f7
-  print-thread-to-pdf: de3b58f0483d8e80
   import-your-group-data-on-another-loomio-server: 547a74152f154708
 title_source: 29049648f87b87f5
 title_generated: 9b85380b6981cdc8
@@ -34,7 +32,7 @@ Mit dem Export von Gruppendaten kannst du:
 - Mitgliederdaten herunterladen, um die Gruppenmitgliedschaften zu überprüfen.
 - Threads, Kommentare und Abstimmungen deiner Gruppe archivieren oder analysieren.
 - Ergebnisse von Abstimmungen in einer Tabellenkalkulation oder einem Skript öffnen.
-- [Threads oder Abstimmungen für deine Unterlagen drucken oder als PDF speichern.](#print-thread-to-pdf)
+- [Einen Thread drucken oder als PDF oder Markdown speichern](/en/user_manual/discussions/using_discussions#print) für deine Unterlagen.
 - Deine Gruppe einschließlich ihrer Nutzenden, Threads, Abstimmungen und Dateien auf einen anderen Loomio-Server übertragen.
 
 Du kannst diese Funktion nutzen, um von Loomios Hosting auf einen [selbst gehosteten Server](https://github.com/loomio/loomio) zu wechseln. Wenn du deinen eigenen Server betreibst und zu Loomios Hosting in den USA, der EU oder Australien wechseln möchtest, [kontaktiere uns](/contact).
@@ -47,7 +45,7 @@ Du kannst diese Funktion nutzen, um von Loomios Hosting auf einen [selbst gehost
 
 Nur ein Gruppenadmin kann Gruppendaten exportieren. Öffne **Einstellungen** auf der Gruppenseite und wähle **Gruppendaten exportieren**.
 
-![Aktion „Gruppendaten exportieren“ auf der Einstellungsseite der Oatmilk Cooperative](group_export_group_data.png)
+![Seite „Gruppendaten exportieren“ mit Download-Optionen für CSV, HTML und JSON](group_export_group_data.png)
 
 Loomio bereitet den Export im Hintergrund vor und sendet dir einen Download-Link per E-Mail, sobald er fertig ist. Der Link ist eine Woche lang gültig.
 
@@ -84,14 +82,6 @@ Der JSON-Export enthält nicht:
 - Untergruppen, deren Löschung aussteht
 - Anonyme Abstimmungen, die noch nicht beendet sind
 - Direkte Threads und Abstimmungen, die nicht zur Gruppe gehören
-
-<!-- translation-section: print-thread-to-pdf -->
-
-## Thread als PDF drucken
-
-Um einen einzelnen Thread für deine Unterlagen zu speichern, öffne sein Aktionsmenü und wähle **Drucken**. Loomio erstellt eine HTML-Seite mit den Kommentaren, Abstimmungen, Stimmen, Fazits und der Formatierung des Threads. Verwende die Druckfunktion deines Browsers, um die Seite zu drucken oder als PDF zu speichern, oder kopiere den Inhalt in ein anderes Dokument.
-
-![Aktion „Drucken“ für die Diskussion über Mehrwegflaschen](discussion_print_discussion.png#width-90)
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

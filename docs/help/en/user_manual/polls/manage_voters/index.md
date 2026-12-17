@@ -13,8 +13,6 @@ Use **Manage voters** to give people a vote and invite them to take part in a pr
 
 After you start a poll with **Selected people only**, **Manage voters** opens automatically. You can also open it by selecting **Manage voters** on the poll.
 
-![The Manage voters button at the bottom of a poll](proposal_after_start.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ### Choose an audience
@@ -33,15 +31,13 @@ In a [direct thread](/en/user_manual/discussions/direct_discussions), the list o
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Select an audience to invite those people together. For example, selecting **Oatmilk Cooperative** includes everyone in that group. You can also select a connected chat room to post the invitation there—posting to a chat room does not add its members as voters.
+Select an audience to invite those people together. For example, selecting **All Hands Sailing Club** includes everyone in that group. You can also select a connected chat room to post the invitation there—posting to a chat room does not add its members as voters.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Check who is included
 
 After you select an audience, the field shows its name and how many people are included. Check this count before sending the invitation.
-
-![Oatmilk Cooperative selected, with the recipient count shown beneath the field](proposal_invite_members.png)
 
 Select the audience name to expand it into individual people. You can then select **×** beside a person to leave them out of this invitation. This does not remove them from the group.
 
@@ -103,7 +99,7 @@ Select **Remind** on the poll, choose the recipients (such as **People who haven
 
 Open the poll's three-dot menu (**⋯**) and select **Notification history** to see who was invited, when each invitation was sent, and whether it was read when that information is available.
 
-![Notification history showing the recipients of a poll invitation](../../discussions/notifying_people/poll_notification_example.png)
+![Notification history showing the recipients of a poll invitation](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

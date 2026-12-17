@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: bafae085902d20be
+  introduction: 0f2916ba16f64a83
 title: Delegerade väljare
 title_source: 71bebf9802e7d67d
 title_generated: 4b9a30a435facc00
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,8 +31,6 @@ För att skapa en omröstning eller ett förslag som bara delegater kan rösta p
 
 När du väljer vilka som ska bjudas in att rösta, välj **Delegater för [gruppnamn]**.
 
-![Alternativet Delegater för Oatmilk Cooperative i formuläret för att bjuda in till röstning](poll_invite_delegates_group.png)
+![Alternativet Delegater för All Hands Sailing Club i formuläret för att bjuda in till röstning](poll_invite_delegates_group.png)
 
 För att se alla delegater i en grupp, öppna fliken **Medlemmar** och välj **Delegater** i filtermenyn.
-
-![Alternativet Delegater i medlemsfiltret](members_list_delegates.png)

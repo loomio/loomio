@@ -1,30 +1,28 @@
 ---
 title: Choix
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
-  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
-  set-up-the-poll: 60f258f0eedb6323
-  vote: 958df5aed5589661
-  read-the-results: da240100a27bb2b4
-  share-an-outcome: f6afc1713b921265
+  example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
+  set-up-the-poll: 8d4447349b731701
+  vote: 396dbdb92bce1473
+  read-the-results: 7460ec3cc864d30d
+  share-an-outcome: 24ba9ecf805d20c8
 generated:
   introduction: 14c47cb42ac324a5
   when-to-use-choose: a4a77bd6a856a323
-  example-set-a-planning-meeting-agenda: b31f180e639473c7
-  set-up-the-poll: b3da31505eef54d0
-  vote: 0bd8b7e457e7091a
-  read-the-results: 12780c7a03d2f67f
-  share-an-outcome: ead3cca4c308b173
+  example-set-a-planning-meeting-agenda: 56fa58dcc042c76e
+  set-up-the-poll: 334d67ae5ea7c5d9
+  vote: 3d02a283238cda77
+  read-the-results: e66f7ec8199fd2a4
+  share-an-outcome: 6bba1d26373fcd02
 title_source: c7f937836f5d82d5
 title_generated: 48fa1f2a871106e1
-needs_review:
-  share-an-outcome: use "conclusion" instead of "résultat" for "outcome"
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +46,9 @@ Choisir enregistre les sélections, sans mesurer l’intensité ni l’ordre des
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Exemple : établir l’ordre du jour d’une réunion de planification
+## Exemple : établir l’ordre du jour de la réunion du comité
 
-La coopérative Oatmilk doit décider quels aspects d’un essai de bouteilles consignées nécessitent le plus de temps lors de sa prochaine réunion de planification. Le sondage demande à chaque personne de choisir jusqu’à deux sujets. Ses détails expliquent comment le résultat sera utilisé, et chaque option contient assez d’informations pour la distinguer des autres.
+All Hands Sailing Club doit décider quels sujets nécessitent le plus de temps lors de la réunion du comité de la semaine prochaine. Le sondage demande à chaque membre de choisir jusqu’à deux sujets. Ses détails expliquent comment le résultat sera utilisé, et chaque option contient assez d’informations pour la distinguer des autres.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -58,25 +56,21 @@ La coopérative Oatmilk doit décider quels aspects d’un essai de bouteilles c
 
 Donnez au sondage une question précise comme titre. Dans **Détails**, expliquez ce que les participants doivent prendre en compte et comment le résultat sera utilisé. Ajoutez chaque option, puis définissez **Choix minimum** et **Choix maximum**.
 
-![](form.png)
+![Le formulaire du sondage Choisir affichant le titre, les détails, les options ainsi que les choix minimum et maximum](form.png)
 
 Fixez les deux limites à 1 lorsque les participants doivent choisir exactement une option. Fixez un maximum plus élevé lorsque vous souhaitez établir une présélection. Évitez d’autoriser tant de choix que les participants peuvent sélectionner presque toutes les options, car cela rend le résultat moins utile.
 
 Sélectionnez l’icône en forme de crayon à côté d’une option pour préciser son sens ou ajouter une explication. Cela est utile lorsqu’un intitulé court peut être interprété de différentes façons.
 
-![](edit_option.png)
-
 Dans **Plus de paramètres**, activez **Afficher les options dans un ordre aléatoire** pour éviter d’avantager la première option.
-
-![](random_order.png)
 
 <!-- translation-section: vote -->
 
 ## Votez
 
-Les participants sélectionnent leurs options préférées en respectant les limites minimale et maximale. Dans cet exemple, l’électeur sélectionne **Calendrier de collecte auprès des cafés** et **Organisation du lavage**, puis ajoute une raison du vote reliant ces choix à l’essai.
+Les participants sélectionnent leurs options préférées en respectant les limites minimale et maximale. Dans cet exemple, l’électeur sélectionne **Calendrier des régates d’hiver** et **Critères de la bourse jeunesse**, puis ajoute une raison du vote expliquant pourquoi ces deux sujets nécessitent un alignement du comité.
 
-![](voting.png)
+![Vote dans un sondage Choisir avec deux sujets d’ordre du jour sélectionnés et une raison du vote saisie](voting.png)
 
 Une raison du vote peut expliquer pourquoi une option compte et quelles tâches les participants s’attendent à ce qu’elle couvre. Si les raisons sont importantes pour la décision, définissez l’obligation de fournir une raison du vote avant de lancer le sondage.
 
@@ -86,14 +80,12 @@ Une raison du vote peut expliquer pourquoi une option compte et quelles tâches 
 
 Les résultats indiquent la part de l’ensemble des sélections reçue par chaque option, le nombre d’électeurs qui l’ont sélectionnée et les personnes en attente de vote. Comme chaque personne pouvait choisir deux options, les pourcentages représentent une part des sélections plutôt qu’un pourcentage de personnes.
 
-![](results.png)
+![Résultats d’un sondage Choisir affichant la part des sélections et le nombre d’électeurs pour chaque sujet de l’ordre du jour](results.png)
 
-Dans cet exemple, **Calendrier de collecte auprès des cafés** est sélectionné trois fois. **Organisation du lavage** et **Suivi du taux de retour** le sont deux fois chacun. Le résultat justifie de consacrer le plus de temps à la collecte auprès des cafés dans l’ordre du jour, tandis que l’organisateur décide encore comment répartir le temps restant entre les sujets à égalité.
+Dans cet exemple, **Calendrier des régates d’hiver** compte quatre sélections, **Critères de la bourse jeunesse** en compte trois, **Réparation du treuil de la cale de mise à l’eau** en compte deux et **Planning du barbecue du vendredi soir** en compte une. Le résultat justifie de consacrer le plus de temps de l’ordre du jour au calendrier des régates d’hiver et aux critères de la bourse jeunesse.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Partager une conclusion
 
-Lorsque le sondage est clôturé, partagez une conclusion. Indiquez ce que le groupe fera du résultat, y compris la manière de départager les options à égalité. Consultez [Partager une conclusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) pour comprendre le fonctionnement des conclusions.
-
-![Une conclusion accordant le plus de temps de réunion aux collectes dans les cafés](outcome.png)
+Lorsque le sondage est clôturé, partagez une conclusion. Indiquez ce que le groupe fera à la suite du vote, y compris la manière de départager les options à égalité. Consultez [Partager une conclusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) pour comprendre le fonctionnement des conclusions.

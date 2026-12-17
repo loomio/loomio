@@ -1,40 +1,40 @@
 ---
 title: בחירות STV
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
+  round-by-round-details: e56f85e9e615c724
   exporting-ballots: 582555dd13633bf0
-  share-an-outcome: 6a02aed173b368b9
+  share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: 1cb9a4b4de19eca1
   when-to-use-stv: 5000690c14eb9cf2
-  creating-an-stv-election: 5ffb95234e7c7029
+  creating-an-stv-election: 8124269c6d2191cb
   number-of-seats: d79cb800c98b2ff2
   counting-method: 1c927bededd90ef9
   quota-type: 03cb07310f6db880
-  how-voting-works: 4f67889451637d24
+  how-voting-works: 59d0f4924c04367a
   how-counting-works: 2325dace83511e11
-  understanding-results: 3dbf53962be08ae8
+  understanding-results: c2bd91ec4ff371f3
   method-and-quota: cb7a35cd3221a0e4
   elected-candidates: 3b11169c2b7e4530
-  round-by-round-details: ef0aa4f4795d792d
+  round-by-round-details: 58af502ff7c6ed32
   exporting-ballots: f662fc67fe578fe5
-  share-an-outcome: 8853e719891a2a39
+  share-an-outcome: e3198809771e2c86
 title_source: cd3e1a4cdc2456a6
 title_generated: 205a2c4b5a77b85a
 needs_review:
@@ -66,9 +66,9 @@ needs_review:
 
 בעת פתיחת סקר, יש לבחור **בחירות STV** כסוג הסקר, ולאחר מכן להוסיף את המועמדים כאפשרויות הסקר. ניתן להתאים את הסקר באמצעות הגדרת **מספר המושבים**, **שיטת הספירה** ו**סוג המכסה**.
 
-בדוגמה זו, קואופרטיב Oatmilk בוחר שלושה אנשים לפיקוח על הניסוי שלו באריזות הניתנות להחזרה. הטופס מסביר את התפקיד, מציג חמישה מועמדים ומשתמש ב־Scottish STV עם מכסת Droop.
+בדוגמה זו, מועדון השיט All Hands בוחר שלושה חברי ועדה לתקופת כהונה של שנתיים. הטופס מסביר את התפקיד, מציג חמישה מועמדים ומשתמש ב־Scottish STV עם מכסת Droop.
 
-![](form.png)
+![טופס בחירות STV המציג שלושה מושבים, Scottish STV, מכסת Droop וחמישה מועמדים](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -113,9 +113,9 @@ Meek STV מחשבת את המכסה ללא עיגול, לפי votes ÷ (seats + 
 
 ## איך פועלת ההצבעה
 
-בדוגמה זו, קואופרטיב Oatmilk בוחר שלושה אנשים לפיקוח על הניסוי באריזות לשימוש חוזר. המצביעים גוררים מועמדים אל מעל לקו ומדרגים אותם לפי סדר העדפה:
+בדוגמה זו, מועדון השיט All Hands בוחר שלושה חברים לוועדת המתנדבים שלו. המצביעים גוררים מועמדים אל מעל לקו ומדרגים אותם לפי סדר העדפה:
 
-![](stv-vote-in-progress.png)
+![פתק הצבעה של STV עם מועמדים שנגררו אל מעל לקו לפי סדר העדפה](stv-vote-in-progress.png)
 
 - **דירוג 1** = המועמד המועדף ביותר
 - **דירוג 2** = הבחירה השנייה
@@ -150,9 +150,9 @@ Meek STV מחשבת את המכסה ללא עיגול, לפי votes ÷ (seats + 
 
 ## הבנת התוצאות
 
-לאחר סגירת הסקר, התוצאות מוצגות בכמה חלקים. בבחירות אלה, סמירה פאטל, אלכס מורגן ומורגן פרייס ממלאים את שלושת המושבים בוועדה:
+לאחר סגירת הסקר, התוצאות מוצגות בכמה חלקים. בבחירות אלה, מיי-לינג ג'ואו, פריה נאיר ומטאו סילבה ממלאים את שלושת המושבים בוועדה:
 
-![](stv-results-summary.png)
+![סיכום תוצאות STV המציג Scottish STV, את מכסת Droop ואת שלושת המועמדים שנבחרו](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -182,7 +182,7 @@ Meek STV מחשבת את המכסה ללא עיגול, לפי votes ÷ (seats + 
 
 יש להרחיב את **פרטים סיבוב אחר סיבוב** כדי לראות העברות קולות והדחות. כל שורה מייצגת מועמד וכל עמודה מייצגת סיבוב ספירה. כל מספר מציין את מספר הקולות שהיו למועמד בתחילת אותו סיבוב:
 
-![](stv-results.png)
+![טבלת פרטים סיבוב אחר סיבוב מורחבת של STV המציגה העברות עודפים וסיבובי הדחה](stv-results.png)
 
 הסימון הירוק מציין מתי מועמד נבחר, האדום מציין מתי הודח, והכתום מציין מתי היה בשוויון.
 
@@ -191,8 +191,6 @@ Meek STV מחשבת את המכסה ללא עיגול, לפי votes ÷ (seats + 
 ## שיתוף מסקנה
 
 לאחר סגירת הבחירות, יש לשתף מסקנה. יש לציין את שמות האנשים שנבחרו ואת מועד תחילת תפקידם. להסבר על מסקנות, ראו [שיתוף מסקנה](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![מסקנה המציינת את שמות חברי הוועדה שנבחרו](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

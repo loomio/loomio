@@ -1,25 +1,23 @@
 ---
 title: Экспорт данных
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 988679ffd3d29834
-  export-data: '024783a0614721d2'
+  introduction: c9b0e9850c4ed11f
+  export-data: 321428e867497678
   export-group-data-as-csv: c0845f09bff828f2
   export-group-data-as-html: 659fd5e14956b00e
   export-group-data-as-json: 4c2131f4518b7469
-  print-thread-to-pdf: 1a1d0598f4277ba1
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
 generated:
-  introduction: 735216e9772def44
-  export-data: 74b07d553d6dae71
+  introduction: 4edfac80ab81d303
+  export-data: 0dbbbb510072a7f2
   export-group-data-as-csv: bcef9da5a0d34976
   export-group-data-as-html: 5e62e7cfb10384b9
   export-group-data-as-json: d0b104fc0f2f4efb
-  print-thread-to-pdf: b76c966a790deaaa
   import-your-group-data-on-another-loomio-server: 72dc7329721be521
 title_source: 29049648f87b87f5
 title_generated: 9b1c36752e0fd859
@@ -34,7 +32,7 @@ title_generated: 9b1c36752e0fd859
 - Скачать данные участников для проверки состава группы.
 - Архивировать или анализировать ветки, комментарии и опросы вашей группы.
 - Открыть результаты опросов в электронной таблице или обработать их с помощью скрипта.
-- [Распечатать ветку или опрос либо сохранить их в PDF для архива.](#print-thread-to-pdf)
+- [Распечатать ветку или сохранить её в PDF или Markdown](/en/user_manual/discussions/using_discussions#print) для архива.
 - Перенести группу, включая её пользователей, ветки, опросы и файлы, на другой сервер Loomio.
 
 Вы можете воспользоваться этой функцией для перехода с хостинга Loomio на [собственный сервер](https://github.com/loomio/loomio). Если вы используете собственный сервер и хотите перейти на управляемый хостинг Loomio в США, ЕС или Австралии, [свяжитесь с нами](/contact).
@@ -47,7 +45,7 @@ title_generated: 9b1c36752e0fd859
 
 Экспортировать данные группы может только администратор группы. Откройте **Настройки** на странице группы и выберите **Экспортировать данные группы**.
 
-![Команда экспорта данных группы на странице настроек Oatmilk Cooperative](group_export_group_data.png)
+![Страница экспорта данных группы с вариантами скачивания в форматах CSV, HTML и JSON](group_export_group_data.png)
 
 Loomio подготавливает экспорт в фоновом режиме и отправляет вам по электронной почте ссылку для скачивания, когда данные готовы. Ссылка действует в течение одной недели.
 
@@ -84,14 +82,6 @@ Loomio подготавливает экспорт в фоновом режим�
 - Подгруппы, ожидающие удаления
 - Анонимные опросы, которые ещё не закрыты
 - Личные ветки и опросы, которые не относятся к группе
-
-<!-- translation-section: print-thread-to-pdf -->
-
-## Печать ветки в PDF
-
-Чтобы сохранить отдельную ветку для архива, откройте её меню действий и выберите **Печать**. Loomio создаст HTML-страницу с комментариями, опросами, голосами, выводами и форматированием ветки. Используйте функцию печати в браузере, чтобы распечатать страницу или сохранить её в формате PDF, либо скопируйте содержимое в другой документ.
-
-![Команда печати для обсуждения возвратных бутылок](discussion_print_discussion.png#width-90)
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

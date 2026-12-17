@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 5a940cae73c9813e
-  start-the-merge: a501307bf567f642
+  start-the-merge: 02def1d3df96c4d0
   verify-the-account-you-want-to-keep: 46cc4c105c080cd6
   what-happens-after-the-merge: 314ef4b7f6ee17f2
 title: Ühenda kontod
 title_source: 3f284252b3814ab3
 title_generated: f9c27796947931c3
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -42,9 +42,6 @@ Sul on vaja juurdepääsu mõlemale kontole ning allesjäetava konto e-posti aad
 1. Logi sisse **suletavale kontole**.
 2. Ava külgriba ja vali oma nimi, et avada **Kasutaja seaded**.
 3. Vali **Ühenda kontod**.
-
-![Profiilitoimingud, kus on esile tõstetud Ühenda kontod](merge_accounts_profile.png)
-
 4. Sisesta **allesjäetava konto** e-posti aadress ja vali **Saada kinnituskiri**. Privaatsuse huvides näitab Loomio alati sama kinnitust ja logib sind välja. Kui mõni konto kasutab seda aadressi, saadab Loomio sellele kinnituskirja.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

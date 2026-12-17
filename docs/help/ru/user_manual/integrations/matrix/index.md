@@ -1,14 +1,14 @@
 ---
 title: Matrix
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: a73b22e8038a5cf9
+  introduction: 458af841e80e16af
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
 ---
@@ -29,9 +29,7 @@ Loomio может отправлять уведомления в комнату 
 
 2. В вашей группе Loomio откройте **Настройки**, выберите **Интеграция чата** и добавьте интеграцию с чатом **Матрица**.
 
-   ![Меню добавления бота Matrix в Loomio](loomio-add-matrix-bot.png)
-
-   ![Форма настройки бота Matrix в Loomio](loomio-matrix-bot-form.png)
+   ![Форма интеграции с чатом Matrix с полями имени, URL домашнего сервера, токена доступа и идентификатора комнаты](loomio-matrix-bot-form.png)
 
 3. В Element откройте меню учётной записи бота и выберите **Все настройки**.
 

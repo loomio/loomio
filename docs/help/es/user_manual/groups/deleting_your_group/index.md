@@ -1,18 +1,20 @@
 ---
 title: Eliminar tu grupo
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: 2a4266d4465f7a91
+  introduction: 4e3cb76409e79d08
   group-data-is-permanently-deleted-after-90-days: ae6453e71b6c8c82
 title_source: 9a0868f49f1262ea
 title_generated: 4b8bbecb323ce936
+needs_review:
+  introduction: check the interface label "**Configuración **" for "**Settings**"
 ---
 
 <!-- translation-section: introduction -->
@@ -23,13 +25,11 @@ Solo un admin del grupo puede eliminar un grupo. Eliminar un grupo retira el acc
 
 Antes de eliminar un grupo, [exporta los datos del grupo](/en/user_manual/groups/data_export) y descarga los archivos subidos que quieras conservar.
 
-Para eliminar un grupo, abre **Configuración ** en la página del grupo y selecciona **Eliminar grupo**.
-
-![Acción Eliminar grupo en la página de configuración de Oatmilk Cooperative](group_delete_group.png)
+Para eliminar un grupo, abre **Configuración** en la página del grupo y selecciona **Eliminar grupo**.
 
 Introduce el identificador del grupo para confirmar la eliminación.
 
-![Formulario de confirmación que requiere el identificador de Oatmilk Cooperative](group_delete_group_confirm.png)
+![Formulario de confirmación que requiere el identificador de All Hands Sailing Club](group_delete_group_confirm.png)
 
 Cuando confirmas la eliminación:
 

@@ -1,26 +1,26 @@
 ---
 title: Consenso
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: ce1a98a0726c43ee
   when-to-use-consensus: 63c95fecaf4cccca
-  example-adopt-a-bottle-return-standard: 8deadb9f5e532499
-  set-up-the-proposal: 8458384ff02f2ee8
-  vote: d0a0681ffaa50852
-  read-the-results: bcb5f08bff92b1bb
-  share-an-outcome: db7a16c2c2b9ca27
+  example-adopt-a-bottle-return-standard: e649b8ee06e236e0
+  set-up-the-proposal: 96dcc7eb2ba748ae
+  vote: 5e0d65afd0245f5e
+  read-the-results: a105fdd5380f51a1
+  share-an-outcome: 83a2dc47d55ddb5a
 title_source: 8abe09bf65aefdb8
 title_generated: a633645d078dc2da
 ---
@@ -43,9 +43,9 @@ Il consenso unanime richiede solitamente una discussione e lo sviluppo della pro
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Esempio: adottare uno standard per la restituzione delle bottiglie
+## Esempio: adottare una politica di tutela per il club
 
-La cooperativa Oatmilk ha sviluppato uno standard che comprende cauzioni, raccolta, lavaggio, registrazioni sulla sicurezza alimentare e rendicontazione. Poiché ogni team lo utilizzerà, la cooperativa cerca il consenso unanime prima di adottarlo.
+L'All Hands Sailing Club ha redatto un Codice di condotta e una Politica di tutela dei giovani che riguarda allenatori, ufficiali di regata, skipper e genitori. Poiché ogni membro è tenuto a rispettarla, il club cerca il consenso unanime prima di adottarla.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ La cooperativa Oatmilk ha sviluppato uno standard che comprende cauzioni, raccol
 
 Descrivi integralmente l'accordo in esame e aggiungi link alle informazioni di supporto. Spiega ogni risposta, in particolare la distinzione tra esprimere disaccordo e porre un blocco. Lascia abbastanza tempo per domande e modifiche.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Vota
 
 I partecipanti scelgono la risposta che corrisponde alla loro posizione e spiegano gli interessi o le preoccupazioni alla base. Il motivo di un blocco dovrebbe indicare perché adottare la proposta violerebbe un bisogno fondamentale o un principio concordato.
 
-![](../proposal_consensus_voting.png)
+![Modulo di voto per il consenso unanime per l'adozione del Codice di condotta e della Politica di tutela dei giovani di All Hands](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ I partecipanti scelgono la risposta che corrisponde alla loro posizione e spiega
 
 Il grafico mostra la distribuzione delle risposte. Esamina ogni disaccordo e ogni motivo di blocco; il consenso unanime è un processo per risolvere le preoccupazioni, non solo per contare i voti di accordo.
 
-![](../proposal_consensus_results.png)
+![Risultati del consenso unanime che mostrano supporto e un disaccordo costruttivo che richiede un referente indipendente per la tutela](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Condividi una conclusione
 
 Quando la proposta si chiude, condividi una conclusione. Se il gruppo ha raggiunto un accordo, registra l'accordo finale e chi ne è responsabile. Altrimenti, registra cosa verrà modificato e quando il gruppo tornerà sulla proposta. Consulta [Condividi una conclusione](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) per sapere come funzionano le conclusioni.
-
-![Una conclusione che indica che il consenso unanime non è stato raggiunto e che lo standard verrà modificato](outcome.png)

@@ -1,30 +1,28 @@
 ---
 title: Перевірка сенсу
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/sense_check/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: f4e966c7f8b138c9
   when-to-use-sense-check: c70985229c659d2f
-  example-check-a-trial-plan: 8055cad3418b4bb7
-  set-up-the-proposal: 8106c7ab17a225e6
-  vote: 2440e2649ed1ff05
-  read-the-results: 9cac8b6f7c7de36f
-  share-an-outcome: b05f9f889a838d47
+  example-check-a-trial-plan: 523ef3bb3bf27ff7
+  set-up-the-proposal: 5a762137d82012f8
+  vote: 48d05442c6f7c886
+  read-the-results: 15a2ed12a5243eaa
+  share-an-outcome: 489fead0aba2a4bb
 generated:
   introduction: 6a4c077fdeca293e
   when-to-use-sense-check: 96c617d88a60bab6
-  example-check-a-trial-plan: 9aaf96afdd98a0bd
-  set-up-the-proposal: 981790c9c59f18b2
-  vote: 2e5b9986dd94e604
-  read-the-results: 43301a1fd2f71ec4
-  share-an-outcome: cafa230f53e06909
+  example-check-a-trial-plan: f4a66b9463379601
+  set-up-the-proposal: 1c4df381204c3109
+  vote: 7cd995f058365062
+  read-the-results: 645a353b8c8ca0a7
+  share-an-outcome: ff7f1693f9d589ba
 title_source: e9ac5b767e01ae7b
 title_generated: 2c75ffcd6f36934b
-needs_review:
-  share-an-outcome: use "висновок" instead of "рішення" for "outcome"
 ---
 
 <!-- translation-section: introduction -->
@@ -50,9 +48,9 @@ needs_review:
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Приклад: перевірка плану пілотного проєкту
+## Приклад: перевірка проєкту протоколу безпеки
 
-Кооператив Oatmilk підготував план пілотного проєкту з використання зворотних пляшок. Він проводить перевірку думок, щоб з’ясувати, чи готові графік збору, перевірки миття та план звітності до остаточного розгляду.
+Яхт-клуб All Hands підготував проєкт протоколу зимових перегонів і безпеки на воді. Він проводить перевірку думок, щоб з’ясувати, чи готові правила щодо рятувальних човнів, вимоги до УКХ-зв’язку та граничні обмеження щодо вітру до офіційного затвердження.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -60,15 +58,13 @@ needs_review:
 
 Зазначте, на якому етапі перебуває ідея та як буде використано відгуки. Залиште стандартні значення відповідей або змініть їх відповідно до формулювань, які використовує група. Установіть час закриття так, щоб залишилося достатньо часу на доопрацювання плану.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Голосуйте
 
 Учасники вибирають відповідь, яка найкраще відображає їхню поточну думку, і пояснюють, що вже готове або що слід змінити. Корисна причина дає автору пропозиції конкретну основу для подальших дій.
 
-![](../proposal_sense_check_voting.png)
+![Форма голосування для перевірки думок щодо проєкту протоколу зимових перегонів і безпеки на воді](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -76,12 +72,10 @@ needs_review:
 
 Діаграма показує кількість і частку голосів за кожну відповідь. Читайте причини разом із розподілом голосів: одне обґрунтоване занепокоєння може потребувати уваги, навіть якщо більшість учасників вибирає **Виглядає добре**.
 
-![](../proposal_sense_check_results.png)
+![Результати перевірки думок і причини виборців із акцентом на наявність шкіперів рятувальних катерів RIB](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Поділіться висновком
 
 Коли перевірка думок закриється, поділіться висновком. Підсумуйте зміни, які внесе група, або зазначте, що ідея готова до наступного етапу ухвалення рішення. Докладніше про висновки читайте в розділі [Поділіться висновком](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Висновок, у якому зазначено, що план буде доопрацьовано перед остаточним розглядом](outcome.png)

@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: d9a67009bf19f01e
+  introduction: 16f1b029c34c2d76
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: f0b848d41badde66
+  introduction: 885592325bea890e
   subscribe: b0e136e5580bd4a8
   privacy-and-updates: a3da201d72048c8b
   views: 2017d07d570adb0f
@@ -16,11 +16,11 @@ generated:
 title: Kalender
 title_source: d5d0a30b517e3bea
 title_generated: 36f1504f51182fee
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Vahekaart **Kalender** koondab sinu grupi tulevased sündmused, hääletamise t�
 
 ![Grupi kalender kuuvaates](group_calendar.png)
 
-Kalender on vaikimisi välja lülitatud, et seda mittevajavatel gruppidel oleks lihtsam kasutajaliides. Grupi administraatorid saavad selle igal ajal sisse lülitada jaotises **Seaded → Funktsioonid** (vt [Grupi funktsioonid](/en/user_manual/groups#group-features)).
+Kalender on vaikimisi välja lülitatud, et seda mittevajavatel gruppidel oleks lihtsam kasutajaliides. Grupi administraatorid saavad selle igal ajal sisse lülitada jaotises **Seaded → Funktsioonid**.
 
 <!-- translation-section: views -->
 

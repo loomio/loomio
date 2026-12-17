@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 88c8e8b3d9adcca1
-  open-invite-people: 7b4cabc2f63c3265
-  choose-an-audience: 6b308bfbcc85130c
-  check-your-recipients: a9b8ea1a09badf5f
+  open-invite-people: 913fdcfc66b161f9
+  choose-an-audience: bea4714b12f24121
+  check-your-recipients: d778f3c3039fbe78
   invite-by-name-or-email: f43ef91c5301c31d
   guest-access: 923b3e0fdd992c5e
   send-invitations-and-notifications: d890d27da58f8e8a
@@ -20,11 +20,11 @@ generated:
 title: Zvaní lidí
 title_source: b926eb8921d85971
 title_generated: 41fc2cbeb413b917
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,9 +37,7 @@ Pozvi lidi, abys je upozornil na diskusi nebo hostům poskytl přístup ke konkr
 
 ## Otevři nabídku Pozvat lidi
 
-V pravém postranním panelu vlákna vyber **Pozvat lidi**. Otevře se **Správa členů vlákna**.
-
-![Pozvat lidi v postranním panelu vlákna](thread_invite_icon.png)
+V pravém postranním panelu vlákna vyber **Pozvat lidi**. Otevře se **Spravovat členy vlákna**.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -52,7 +50,7 @@ Vyber prázdné pole **Najít nebo pozvat lidi** a zobrazí se dostupné skupiny
 - propojené chatovací místnosti, například ve Slacku nebo Microsoft Teams
 - podskupiny a nadřazená skupina
 
-![Správa členů vlákna s návrhy skupiny, jejích delegátů, propojené chatovací místnosti a podskupiny](thread_invite.png)
+![Spravovat členy vlákna s návrhy skupiny, jejích delegátů, propojené chatovací místnosti a podskupiny](thread_invite.png)
 
 ### Pozvi svou skupinu
 
@@ -62,9 +60,9 @@ Vyber název své skupiny a upozorni její členy na diskusi. Přístup už maj�
 
 Výběrem jiné skupiny pozveš její členy do této diskuse. Každý, kdo nepatří do skupiny, ve které diskuse probíhá, se připojí jako host: může číst toto vlákno a zapojit se do něj, aniž by se přidal do skupiny nebo viděl její ostatní soukromé diskuse.
 
-Například podskupina **Bottle Trial Board** může pozvat svou nadřazenou skupinu **Oatmilk Cooperative** k diskusi o testování lahví. Členové družstva, kteří nejsou členy této podskupiny, se připojí jako hosté pouze k tomuto vláknu.
+Například podskupina **Committee** může pozvat svou nadřazenou skupinu **All Hands Sailing Club** k posouzení zimního bezpečnostního protokolu. Členové klubu mimo výbor se připojí jako hosté pouze k tomuto vláknu.
 
-![Nadřazená skupina Oatmilk Cooperative vybraná k pozvání do diskuse podskupiny Bottle Trial Board, s počtem příjemců a zprávou žádající všechny o posouzení plánu](thread_invite_parent_group.png)
+![Nadřazená skupina All Hands Sailing Club vybraná k pozvání do diskuse podskupiny Committee, s počtem příjemců a textem pozvánky](thread_invite_parent_group.png)
 
 ### Pozvi delegáty
 
@@ -80,7 +78,7 @@ Vyber propojenou chatovací místnost a zveřejni v ní pozvánku prostřednictv
 
 Po výběru skupiny nebo kanálu zkontroluj počet příjemců pod polem. Vyber název skupiny a rozbal její seznam na jednotlivé lidi. Potom vyber **×** vedle každého, koho chceš vynechat. Tím je neodebereš ze skupiny ani jim neodebereš přístup, který už mají.
 
-![Seznam příjemců z nadřazené skupiny rozbalený na jednotlivé lidi Samira Patel a Alex Morgan, s ovládacím prvkem pro odebrání vedle každého jména](thread_invite_expand.png)
+![Seznam příjemců z nadřazené skupiny rozbalený na jednotlivé členy klubu, s ovládacím prvkem pro odebrání vedle každého jména](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

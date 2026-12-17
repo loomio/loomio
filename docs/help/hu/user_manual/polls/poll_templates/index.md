@@ -1,10 +1,10 @@
 ---
 title: Szavazási sablonok
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: a569cb56b3ea91ad
   who-can-manage-templates: 224feac4774869e0
@@ -26,13 +26,13 @@ generated:
   template-title-subtitle-and-help: 6513075b3eba60ff
   voting-method: b1e7952e8b2f712d
   example-title-details-and-tags: c40bcf44faa3517c
-  response-options: 4cecc48318148a2e
+  response-options: b7c87e2f6e9d8a96
   duration-and-settings: 0a828fce827d11ba
-  manage-the-template-list: a8a398c7b62b897a
-  save-a-poll-as-a-template: 803aeebd4d7a065e
-  start-a-new-template: 41f96c7b3e0a6415
-  configure-the-template: 5c22832f6b269181
-  edit-a-default-template: 8572d30093938299
+  manage-the-template-list: adf11b272d172003
+  save-a-poll-as-a-template: 3e9a9846193ef885
+  start-a-new-template: 96f489891aa67208
+  configure-the-template: 279e776f37c1cfe1
+  edit-a-default-template: b7377dc84451789b
 title_source: 114cca246e357304
 title_generated: bf81c7a2bbcc8a9b
 ---
@@ -59,8 +59,6 @@ A sablon kitölti a bevezetőt, a mintatartalmat, a lehetőségeket és a beáll
 
 Egy meglévő javaslat vagy szavazás újrafelhasználásához nyisd meg a műveleti menüjét, és válaszd a **Mentés sablonként** lehetőséget.
 
-![Egy javaslat megnyitott műveleti menüvel és kiemelt Mentés sablonként lehetőséggel](save_as_template.png)
-
 A szavazás dátumai, a szavazók, a szavazatok, az eredmények és a szavazás következtetése nem kerülnek bele a sablonba.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ A szavazás dátumai, a szavazók, a szavazatok, az eredmények és a szavazás 
 
 Nyisd meg a sablonlistát, és válaszd az **Új sablon** lehetőséget. Indulj ki egy példából vagy egy üres sablonból, majd válaszd ki a csoportot, amely használni fogja.
 
-![](proposal_template_setting.png)
+![A szavazási sablonok listája a kiemelt Új sablon gombbal](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ Nyisd meg a sablonlistát, és válaszd az **Új sablon** lehetőséget. Indulj 
 
 Egy alapértelmezett sablon, például a **Beleegyezés** átalakításához nyisd meg a műveleti menüjét, és válaszd ki a **Sablon szerkesztése** lehetőséget. Ez a lehetőség a csoportadminok számára érhető el. Mentéskor egyéni sablon jön létre a csoportod számára, az alapértelmezett változat pedig rejtetté válik a csoport sablonlistájában.
 
-![A Beleegyezés alapértelmezett sablon a Sablon szerkesztése művelettel](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## A sablon beállításai
 
 Adj a sablonnak olyan nevet és alcímet, amelyek leírják, mikor érdemes használni. Módosítsd a többi mezőt is, hogy a sablon készen álljon az újrafelhasználásra, majd válaszd a **Sablon mentése** lehetőséget. A sablon ezután megjelenik, amikor valaki új javaslatot vagy szavazást indít.
 
-[![A Szabályzatmódosítás beleegyezési folyamata sablon teljes űrlapja](poll_template_new.png)](poll_template_new.png)
+![A Regatta finanszírozási indítvány szavazási sablonjának űrlapja a címmel, alcímmel, súgószöveggel és szavazási móddal](poll_template_new.png)
 
 Önálló szavazásoknál a **Csak adminok adhatnak hozzá mellékletet** beállítás csak a száladminok és a csoportadminok számára engedélyezi új fájlok és szövegbe ágyazott képek hozzáadását, a szavazatok indoklásában és a válaszokban is. A meglévő szálon belüli szavazások az adott szál mellékletekre vonatkozó beállítását követik. A sablon módosítása csak a később indított szavazásokra van hatással.
 
@@ -128,8 +124,6 @@ Az olyan szavazási módoknál, mint a Javaslat és a Kiválasztás, beállítha
 - **Jelentése**: mit fejez ki a lehetőség kiválasztása; és
 - **Indoklás kérése**: a kérdés, amely akkor jelenik meg, amikor valaki megindokolja a szavazatát.
 
-![](poll_type_edit_option.png)
-
 Úgy határozd meg a lehetőségeket, hogy a résztvevők találgatás nélkül meg tudják különböztetni őket. A jelentésük feleljen meg a csoportod által ténylegesen használt döntési szabályoknak.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ A sablon melletti műveleti menüben a következőket teheted:
 - **Elrejt**: elrejtheted a szavazást indító emberek elől; vagy
 - **Törlés**: törölheted azt az egyéni sablont, amelyre már nincs szükség.
 
-![A csoport sablonlistája a Szabályzatmódosítás beleegyezési folyamata sablon megnyitott műveleti menüjével](template_manage.png)
+![A csoport sablonlistája a Regatta finanszírozási indítvány sablon megnyitott műveleti menüjével](template_manage.png)
 
 Válaszd a **Rejtett sablonok megjelenítése** lehetőséget az elrejtett sablonok áttekintéséhez vagy visszaállításához. A csoportod alapértelmezett sablonjait elrejtheted vagy a csoporthoz igazíthatod, de nem törölheted őket.
 

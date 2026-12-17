@@ -3,22 +3,22 @@ sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: 1f16dcbfef81deb0
   enable-private-submissions: 9d408d9e92d0eb38
   set-up-a-private-submission-process: a49fe0334e7c4036
-  make-a-submission: 522699c2885426c8
+  make-a-submission: fa4d489dac71187a
   review-submissions: df59a04f39bd61a9
 title: Recull enviaments privats
 title_source: e82ab76916d594f4
 title_generated: eafe8622c9018f82
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,6 +74,8 @@ Activar aquest permís no fa públiques les discussions del grup. Una persona qu
 ## Fes un enviament
 
 La persona que fa l'enviament obre el subgrup i selecciona **Fil nou**. Loomio mostra les plantilles de discussió del subgrup. La persona tria la plantilla adequada, respon les preguntes i inicia la discussió.
+
+![Vista de no membre del subgrup tancat Youth Scholarships que mostra el botó Fil nou i cap enviament privat d'altres sol·licitants](non_member_submission_view.png)
 
 La discussió pertany al subgrup, i Loomio afegeix la persona que ha fet l'enviament com a convidada al fil, sense fer-la membre del subgrup. Pot participar en el seu propi fil amb l'equip de revisió, però no pot veure altres discussions privades ni altres enviaments del subgrup.
 

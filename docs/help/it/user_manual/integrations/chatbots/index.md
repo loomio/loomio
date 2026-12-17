@@ -1,24 +1,24 @@
 ---
 title: Integrazioni di chat
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/chatbots/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 46c095b75ad63f90
-  what-it-looks-like-in-chat: f317dcdbffe349dc
+  what-it-looks-like-in-chat: 78614682ad80d1ef
   generate-a-webhook-url: ededdedfffbe6bcb
-  set-up-a-chat-integration: 5a727120f9967d49
-  invite-to-poll: ffa06cde4354b243
-  automatic-notifications: 21e1f83202af63e1
+  set-up-a-chat-integration: 5ebbcc602e331061
+  invite-to-poll: 611f636522ff3123
+  automatic-notifications: f7f9d1423c621f05
 generated:
   introduction: 365c87bc34b4caa4
-  what-it-looks-like-in-chat: 7e3aaed598cdc9e6
+  what-it-looks-like-in-chat: e82183b5e5632263
   generate-a-webhook-url: 9b59d0929d235fa2
-  set-up-a-chat-integration: 8d34ddecf7106dfa
-  invite-to-poll: ded8cf986d97d7ae
-  automatic-notifications: 97861a887ac7d460
+  set-up-a-chat-integration: 76309432e091a8a5
+  invite-to-poll: 823b29f5a82e53ca
+  automatic-notifications: 06cd48172605c5a9
 title_source: 0eca19d30c6d7d3c
 title_generated: e4b2042ae11650a1
 ---
@@ -39,7 +39,7 @@ Puoi inviare notifiche alla tua chat manualmente ogni volta che inviti persone a
 
 ## Come appare nella chat
 
-![](chatbot_in_slack.png)
+![Esempio di una notifica di Loomio pubblicata in un canale Slack](chatbot_in_slack.png)
 
 <!-- translation-section: generate-a-webhook-url -->
 
@@ -62,14 +62,9 @@ Puoi anche collegare altri servizi che accettano webhook in ingresso con formatt
 Devi essere un amministratore del gruppo per aggiungere o modificare le integrazioni di chat.
 
 1. Dopo aver configurato il tuo servizio di chat (vedi sopra), apri **Configurazione** nella pagina del tuo gruppo in Loomio e seleziona **Integrazioni di chat**.
+2. Aggiungi una nuova integrazione di chat per il tuo servizio, inserisci un nome (per esempio "All Hands Sailing Club chat") e incolla l'URL webhook.
 
-   ![](loomio-group-settings.png)
-
-   ![](loomio-settings-chatbots.png)
-
-2. Aggiungi una nuova integrazione di chat per il tuo servizio, inserisci un nome (per esempio "Discord #general") e incolla l'URL webhook.
-
-   ![](loomio-chatbot-form.png)
+   ![Il modulo di integrazione di chat che mostra il nome, l'URL webhook e le caselle di controllo per le notifiche automatiche](loomio-chatbot-form.png)
 
 3. Seleziona gli eventi per cui vuoi inviare notifiche automatiche, oppure lasciali deselezionati se vuoi inviare notifiche solo manualmente, poi salva. Puoi modificare queste impostazioni in qualsiasi momento.
 
@@ -79,18 +74,10 @@ Devi essere un amministratore del gruppo per aggiungere o modificare le integraz
 
 Per inviare alla tua chat una notifica su un sondaggio o una discussione, apri l'elemento e seleziona **Invita** (o un'altra azione di notifica come **Condividi risultati**, **Ricorda di votare** o **Sondaggio modificato**). Seleziona la tua integrazione di chat dall'elenco dei destinatari e invia la notifica.
 
-![](invite_button_on_proposal.png)
-
-![](invite_to_vote_1.png)
-
-![](invite_to_vote_2.png)
-
-![](chatbot_in_slack.png)
+![La finestra Gestisci elettori con un'integrazione di chat selezionata come destinatario e un messaggio di notifica pronto per l'invio](invite_to_vote_2.png)
 
 <!-- translation-section: automatic-notifications -->
 
 ### Notifiche automatiche
 
 Per inviare una notifica ogni volta che si verifica un evento specifico, modifica l'integrazione di chat e seleziona quell'evento.
-
-![](chatbot_enable_automatic_notifications.png)

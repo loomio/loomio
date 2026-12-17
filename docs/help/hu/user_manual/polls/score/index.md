@@ -1,28 +1,31 @@
 ---
 title: Pontszám felmérés
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: 6b93c5505ede479c
   when-to-use-score: 2e72d18243b6db42
-  example-score-possible-trial-locations: 64d46ddd9d355641
-  set-up-the-poll: dad094f69224ea52
-  vote: 2efc96ad6b629af9
-  read-the-results: d581b67b1d375afc
-  share-an-outcome: c76ab4df311692a2
+  example-score-possible-trial-locations: 7e1d15cadbdd4cc9
+  set-up-the-poll: 48af4394644e722c
+  vote: e134d3d600227026
+  read-the-results: 9543b20d4ffcad30
+  share-an-outcome: b89750a133d2d412
 title_source: 38e5a46cbc5ad328
 title_generated: cccdb39d2307b394
+needs_review:
+  set-up-the-poll: use "Pontozás" instead of "pontszám" for "Score"
+  read-the-results: use "Pontozás" instead of "pontszám" for "Score"
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +50,9 @@ Határozd meg, mit jelent a skála alsó és felső értéke, hogy mindenki ugya
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## Példa: lehetséges próbahelyszínek pontozása
+## Példa: regattahelyszínek pontozása
 
-Az Oatmilk Cooperative helyszíneket választ egy visszaváltható palackokkal végzett próbaüzemhez. Arra kéri a tagokat, hogy pontozzanak négy helyszínt 0-tól (**alkalmatlan**) 10-ig (**ideális**), figyelembe véve a vásárlók hozzáférését, a személyzet kapacitását, a tárolást és a palackok begyűjtéséhez szükséges szállítást.
+Az All Hands Sailing Club házigazda helyszínt választ a Tavaszi Klubközi Regattához. Arra kéri a tagokat, hogy pontozzanak négy helyszínt 0-tól (**alkalmatlan**) 10-ig (**ideális**), figyelembe véve a szélvédettséget, a sólyapálya kapacitását, a csónakszállító utánfutók parkolását és a nézők hozzáférését.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +60,7 @@ Az Oatmilk Cooperative helyszíneket választ egy visszaváltható palackokkal v
 
 Fogalmazz meg egy kérdést, amely minden lehetőségre egyformán vonatkozik. Add hozzá az értékelendő elemeket, állítsd be a **Minimális pontszám** és a **Maximális pontszám** értékét, és a részletekben magyarázd el a skála végpontjainak jelentését. A lehetőségek jelentésének megadásával pontosíthatod, hogy az egyes elemek értékelése mire terjed ki.
 
-![](form.png)
+![A Pontozás szavazás űrlapja négy helyszínnel, valamint a minimális és maximális pontérték-tartománnyal](form.png)
 
 Válassz olyan skálát, amelyet a résztvevők következetesen tudnak alkalmazni. A 0–5-ös skála gyorsan használható; a 0–10-es skála finomabb különbségek kifejezését teszi lehetővé. Használd a kérdésedhez illő legrövidebb skálát — a szélesebb tartomány nem mindig ad jobb eredményeket.
 
@@ -67,9 +70,9 @@ Használhatsz névtelen szavazást, vagy megjelenítheted a lehetőségeket vél
 
 ## Szavazz
 
-A résztvevők egy csúszka mozgatásával pontoznak minden lehetőséget. Ebben a példában a szavazó a központi pályaudvar kávézójának 8, a folyóparti piacnak 6, az egyetemi ételudvarnak 7, a kikötői irodáknak pedig 5 pontot ad.
+A résztvevők egy csúszka mozgatásával pontoznak minden lehetőséget. Ebben a példában a szavazó a **Sheltered Inner Bay** helyszínre 9, az **Outer Harbour Course** helyszínre 7, az **East Point Marina** helyszínre 8, a **South Cove Beach** helyszínre pedig 5 pontot ad.
 
-![](voting.png)
+![Négy regattahelyszín pontozása csúszkákkal és szavazat indoklásának megadása](voting.png)
 
 A szavazat indoklása elmagyarázza, hogyan alkalmazta a szavazó a skálát. Ez segít a csoportnak megállapítani, hogy az alacsony pontszám érdemi aggályt vagy információhiányt tükröz-e.
 
@@ -83,9 +86,9 @@ Az eredmények minden lehetőségnél megmutatják:
 - **Átlagos**: az átlagos pontszám; és
 - **Szavazók**: hányan pontozták a lehetőséget.
 
-![](results.png)
+![A Pontozás eredményei az összpontszámmal, az átlagos pontszámmal és a szavazók számával minden helyszínnél](results.png)
 
-Ebben a példában a **központi pályaudvar kávézójának** átlaga a legmagasabb: 7,5. A **kikötői irodák** átlaga a legalacsonyabb: 5,25, míg a folyóparti piac és az egyetemi ételudvar egyaránt 7-es átlagot ért el. Az öt meghívott közül négyen szavaztak, így egy válasz még hiányzik.
+Ebben a példában a **Sheltered Inner Bay** érte el a legmagasabb, 8,5-ös átlagot, ezt követi az **Outer Harbour Course** 7,5-ös és az **East Point Marina** 7-es átlaggal, míg a **South Cove Beach** átlaga a legalacsonyabb, 5,25.
 
 Csak akkor hasonlítsd össze az átlagokat, ha a lehetőségeket hasonló számú szavazó értékelte. Olvasd el a szavazatok indoklásait, mielőtt jelentőséget tulajdonítasz egy kis különbségnek.
 
@@ -94,5 +97,3 @@ Csak akkor hasonlítsd össze az átlagokat, ha a lehetőségeket hasonló szám
 ## Oszd meg a következtetést
 
 Amikor a szavazás lezárul, oszd meg a következtetést. Írd le, milyen lépés következik a pontszámokból, és hogyan oldjátok fel az esetleges holtversenyeket. A következtetések használatáról a [Következtetés megosztása](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) oldalon olvashatsz.
-
-![A legmagasabb átlagos pontszámú helyszínt kiválasztó következtetés](outcome.png)

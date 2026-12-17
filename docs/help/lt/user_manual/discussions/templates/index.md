@@ -1,10 +1,10 @@
 ---
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
   manage-the-template-list: 9a4957687be2b34d
@@ -14,10 +14,10 @@ sections:
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 23ddbf188ae5d550
-  how-templates-are-used: dc5e9f359d401806
-  choose-who-is-notified-by-default: 108c7169fd994e9f
-  template-settings: 73a43e5f892cd1ee
-  example-bottle-trial-review: 03621ebe18d9c9fb
+  how-templates-are-used: 64fd6f1c92b4723b
+  choose-who-is-notified-by-default: 5369c4812c761b30
+  template-settings: 3834215a1ba3a589
+  example-bottle-trial-review: 504b105255c6a65f
   create-a-template: f6b1aa70a84da878
   save-an-existing-discussion-as-a-template: bb472e2dee74edce
   manage-the-template-list: f0b743de57092e17
@@ -28,11 +28,11 @@ generated:
 title: Diskusijų šablonai
 title_source: 5ac608aa42806d13
 title_generated: 12973acb4e6dc6ad
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Kiekviena nauja diskusija grupėje pradedama nuo šablono. Kai kas nors pasirenk
 4. Šablono pagalba rodoma formos viršuje kaip gairės.
 5. Narys redaguoja pavadinimą, kontekstą, žymas ir kviečiamųjų sąrašą, tada pasirenka **Pradėti diskusiją**.
 
-![](list.png)
+![Grupės diskusijų šablonų sąrašas, kuriame rodomas šablonas „Regatos finansavimo prašymas“](list.png)
 
 Šablono pakeitimas turi įtakos tik po pakeitimo pradėtoms diskusijoms. Iš jo jau pradėtos diskusijos išlaiko savo turinį ir nustatymus.
 
@@ -65,16 +65,16 @@ Kiekviena nauja diskusija grupėje pradedama nuo šablono. Kai kas nors pasirenk
 
 Nustatymas **Pakviesti** valdo, ką naujos diskusijos forma pakviečia pagal numatytuosius nustatymus. Jis turi dvi parinktis:
 
-- **Visi grupės nariai**: grupė atsiranda diskusijos formos lauke **Pakviesti**, ir pradėjus diskusiją pranešama kiekvienam nariui.
+- **Visi grupėje**: grupė atsiranda diskusijos formos lauke **Pakviesti**, ir pradėjus diskusiją pranešama kiekvienam nariui.
 - **Nėra**: laukas **Pakviesti** lieka tuščias. Niekam nepranešama, nebent autorius prideda žmonių.
 
-Integruotuose Loomio šablonuose, įskaitant **Tuščią šabloną**, naudojama parinktis **Visi grupės nariai**. Jei tavo grupė nenori, kad kiekviena nauja diskusija siųstų pranešimą visiems nariams, redaguok grupės naudojamus šablonus ir nustatyk **Pakviesti** į **Nėra**.
+Integruotuose Loomio šablonuose, įskaitant šabloną **Tuščias šablonas**, naudojama parinktis **Visi grupėje**. Jei tavo grupė nenori, kad kiekviena nauja diskusija siųstų pranešimą visiems nariams, redaguok grupės naudojamus šablonus ir nustatyk **Pakviesti** į **Nėra**.
 
-![](use.png)
+![Naujos diskusijos forma, iš anksto užpildyta pagal šabloną „Regatos finansavimo prašymas“](use.png)
 
 Autorius prieš pradėdamas diskusiją visada gali pakeisti kviečiamųjų sąrašą. Jis gali pašalinti grupę, kad niekam nebūtų pranešta, arba vietoj to pridėti konkrečius žmones. Šis nustatymas turi įtakos tik pranešimams. Grupės nariai vis tiek galės rasti ir skaityti diskusiją grupėje, kad ir kurią parinktį pasirinktum.
 
-Grupė pridedama prie kviečiamųjų sąrašo tik tada, kai autoriui leidžiama pranešti visai grupei. Administratoriai tai gali daryti visada. Nariai tai gali daryti, kai grupės leidimuose įjungtas nustatymas **Nariai gali pranešti visiems grupės nariams**.
+Grupė pridedama prie kviečiamųjų sąrašo tik tada, kai autoriui leidžiama pranešti visai grupei. Administratoriai tai gali daryti visada. Nariai tai gali daryti, kai grupės leidimuose įjungtas nustatymas **Nariai gali pranešti visiems grupėje**.
 
 <!-- translation-section: template-settings -->
 
@@ -82,7 +82,7 @@ Grupė pridedama prie kviečiamųjų sąrašo tik tada, kai autoriui leidžiama 
 
 Grupės administratoriai gali redaguoti šabloną iš veiksmų meniu šalia jo šablonų sąraše. Formoje yra šie nustatymai:
 
-![](form.png)
+![Diskusijos šablono „Regatos finansavimo prašymas“ nustatymų forma](form.png)
 
 - **Šablono pavadinimas**: trumpas pavadinimas, rodomas šablonų sąraše.
 - **Šablono paantraštė**: viena eilutė, paaiškinanti, kada naudoti šabloną.
@@ -94,17 +94,17 @@ Grupės administratoriai gali redaguoti šabloną iš veiksmų meniu šalia jo �
 - **Kontekstas**: pradinis diskusijos tekstas. Naudok antraštes, klausimus ar nuorodas, kad padėtum žmonėms parašyti tai, ko reikia.
 - **Pakviesti**: ar pagal numatytuosius nustatymus pakviesti visus grupės narius. Žr. [Pasirink, kam pranešama pagal numatytuosius nustatymus](#choose-who-is-notified-by-default).
 - **Apklausų šablonai**: šiam procesui siūlomos apklausos. Jos pateikiamos naujos diskusijos formoje. Jos taip pat rodomos pirmosios, kai kas nors diskusijoje pradeda apklausą. Jos neprasideda automatiškai.
-- **Tik viena apklausa vienu metu**: neleidžia pradėti kitos apklausos, kol dabartinė apklausa nėra uždaryta. Naujiems šablonams pagal numatytuosius nustatymus nepažymėta.
-- **Komentarų ilgio riba**: pasirenkamas didžiausias komentarų ilgis.
+- **Tik po vieną apklausą vienu metu**: neleidžia pradėti kitos apklausos, kol dabartinė apklausa nėra uždaryta. Naujiems šablonams pagal numatytuosius nustatymus nepažymėta.
+- **Komentaro ilgio riba**: pasirenkamas didžiausias komentarų ilgis.
 - **Priedus gali pridėti tik administratoriai**: apriboja naujų failų ir įterptųjų paveikslėlių pridėjimą tik gijos administratoriams ir grupės administratoriams diskusijose, pradėtose iš šio šablono.
 
 Numatytąjį pavadinimą naudok tik tada, kai jis išliks tikslus. Priešingu atveju parašyk pavyzdinį pavadinimą, kuris paragintų autorių įvardyti konkrečią peržiūrą, laikotarpį, dokumentą ar sprendimą.
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Pavyzdys: butelių bandymo peržiūra
+## Pavyzdys: regatos finansavimo prašymas
 
-Avižų pieno kooperatyvas po kiekvieno ciklo peržiūri savo grąžinamų butelių bandymą. Jo šablonas pavadintas „Butelių bandymo peržiūra“ ir turi numatytąjį pavadinimą. Jis prideda žymą „Butelių bandymas“. Jo kontekste narių prašoma perskaityti savaitinę ataskaitą ir įvertinti grąžinimo rodiklius, plovimo įrašus, kavinių atsiliepimus ir transporto išlaidas. Jame rekomenduojama nuomonių patikra, o po jos – Sutikimas.
+Buriavimo klubas „All Hands Sailing Club“ naudoja standartinį šabloną kiekvieną kartą, kai flotilė prašo finansavimo regatai. Jo šablonas pavadintas „Regatos finansavimo prašymas“ ir turi numatytąjį pavadinimą. Jis prideda žymą „Regata ir finansavimas“. Jo kontekste yra biudžeto suvestinės lentelė ir prašoma, kad prieš balsavimą iždininkas patikrintų rezervą. Jame rekomenduojama nuomonių patikra, o po jos – Sutikimas.
 
 Tai gerai veikia kaip šablonas, nes tikslas ir duomenys kiekvieną ciklą išlieka tie patys. Keičiasi tik pastebėjimai ir sprendimai.
 

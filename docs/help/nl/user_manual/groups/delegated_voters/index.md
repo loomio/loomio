@@ -1,14 +1,14 @@
 ---
 title: Afgevaardigden met stemrecht
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 6795db1a03e33bec
+  introduction: 1c920265288f38f0
 title_source: 71bebf9802e7d67d
 title_generated: 4bd298187d3f924f
 ---
@@ -31,8 +31,6 @@ Om een peiling of voorstel aan te maken waarop alleen afgevaardigden kunnen stem
 
 Selecteer **Afgevaardigden van [groepsnaam]** wanneer je kiest wie je wilt uitnodigen om te stemmen.
 
-![Optie Afgevaardigden van Oatmilk Cooperative in het formulier om mensen uit te nodigen om te stemmen](poll_invite_delegates_group.png)
+![Optie Afgevaardigden van All Hands Sailing Club in het formulier om mensen uit te nodigen om te stemmen](poll_invite_delegates_group.png)
 
 Om alle afgevaardigden in een groep te bekijken, open je het tabblad **Leden** en selecteer je **Afgevaardigden** in het filtermenu.
-
-![Optie Afgevaardigden in het ledenfilter](members_list_delegates.png)

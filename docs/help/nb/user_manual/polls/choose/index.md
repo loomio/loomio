@@ -2,27 +2,27 @@
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
-  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
-  set-up-the-poll: 60f258f0eedb6323
-  vote: 958df5aed5589661
-  read-the-results: da240100a27bb2b4
-  share-an-outcome: f6afc1713b921265
+  example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
+  set-up-the-poll: 8d4447349b731701
+  vote: 396dbdb92bce1473
+  read-the-results: 7460ec3cc864d30d
+  share-an-outcome: 24ba9ecf805d20c8
 generated:
   introduction: f7d3263214ef9e4d
   when-to-use-choose: fc7ccff360b779d2
-  example-set-a-planning-meeting-agenda: 3f2af518d8caeacb
-  set-up-the-poll: 0f3d0752c76f4711
-  vote: 5e6cbe3d33b49897
-  read-the-results: 726f593b8904d35c
-  share-an-outcome: 6406a814ff49dd45
+  example-set-a-planning-meeting-agenda: c28303bc79a5903a
+  set-up-the-poll: d3df742531f01a61
+  vote: 4e8cb416037cc80c
+  read-the-results: da9902092c70d0f6
+  share-an-outcome: 1cb8aa51f37463ed
 title: Valg
 title_source: c7f937836f5d82d5
 title_generated: d0e504e5e106b98e
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -46,9 +46,9 @@ Valg registrerer hvilke alternativer deltakerne velger, men ikke hvor sterkt de 
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Eksempel: lag en saksliste til et planleggingsmøte
+## Eksempel: lag sakslisten til komitémøtet
 
-Oatmilk Cooperative må avgjøre hvilke deler av et forsøk med returflasker som trenger mest tid på neste planleggingsmøte. Avstemningen ber hver person velge opptil to temaer. Avstemningens detaljer forklarer hvordan resultatet skal brukes, og hvert alternativ inneholder nok informasjon til å skille det fra de andre.
+All Hands Sailing Club må avgjøre hvilke temaer som trenger mest tid på neste ukes komitémøte. Avstemningen ber hvert medlem velge opptil to temaer. Avstemningens detaljer forklarer hvordan resultatet skal brukes, og hvert alternativ inneholder nok informasjon til å skille det fra de andre.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -56,25 +56,21 @@ Oatmilk Cooperative må avgjøre hvilke deler av et forsøk med returflasker som
 
 Gi avstemningen et konkret spørsmål som tittel. Forklar i **Detaljer** hva deltakerne bør vurdere, og hvordan resultatet skal brukes. Legg til hvert alternativ, og angi deretter **Minste antall valg** og **Største antall valg**.
 
-![](form.png)
+![Skjemaet for Valg-avstemning som viser tittel, detaljer, alternativer samt minste og største antall valg](form.png)
 
 Sett begge grensene til 1 når deltakerne må velge nøyaktig ett alternativ. Sett en høyere øvre grense når du ønsker en kortliste. Unngå å tillate så mange valg at deltakerne kan velge nesten alle alternativene, siden det gjør resultatet mindre nyttig.
 
 Velg blyantikonet ved siden av et alternativ for å legge til en definisjon eller en nærmere forklaring. Dette er nyttig når et kort alternativnavn kan tolkes på ulike måter.
 
-![](edit_option.png)
-
-Slå på **Vis alternativer i tilfeldig rekkefølge** under **Flere innstillinger** for å unngå å gi det første alternativet en fordel.
-
-![](random_order.png)
+Slå på **Vis alternativene i tilfeldig rekkefølge** under **Flere innstillinger** for å unngå å gi det første alternativet en fordel.
 
 <!-- translation-section: vote -->
 
 ## Stem
 
-Deltakerne velger alternativene de foretrekker, innenfor den nedre og øvre grensen. I dette eksemplet velger velgeren **Henteplan for kafeer** og **Arbeidsflyt for vask**, og legger deretter til en begrunnelse for stemmen som knytter disse valgene til forsøket.
+Deltakerne velger alternativene de foretrekker, innenfor den nedre og øvre grensen. I dette eksemplet velger velgeren **Vinterens regattakalender** og **Kriterier for ungdomsstipend**, og legger deretter til en begrunnelse for stemmen som forklarer hvorfor begge krever samordning i komiteen.
 
-![](voting.png)
+![Stemmegivning i en Valg-avstemning med to valgte sakslistetemaer og en utfylt begrunnelse for stemmen](voting.png)
 
 En begrunnelse for stemmen kan forklare hvorfor et alternativ er viktig, og hvilket arbeid deltakerne forventer at det skal omfatte. Hvis begrunnelser er viktige for beslutningen, angir du kravet om begrunnelse for stemmen før du starter avstemningen.
 
@@ -84,14 +80,12 @@ En begrunnelse for stemmen kan forklare hvorfor et alternativ er viktig, og hvil
 
 Resultatet viser hvert alternativs andel av alle valgene, hvor mange velgere som valgte det, og hvem som ikke har stemt. Siden hver person kunne velge to alternativer, viser prosentandelene andelen av valgene og ikke andelen av personene.
 
-![](results.png)
+![Resultat fra en Valg-avstemning som viser hvert sakslistetemas andel av valgene og antall velgere](results.png)
 
-I dette eksemplet er **Henteplan for kafeer** valgt tre ganger. **Arbeidsflyt for vask** og **Rapportering av returandel** er valgt to ganger hver. Resultatet støtter å sette av mest tid på sakslisten til henting fra kafeer, mens arrangøren fortsatt avgjør hvordan resten av tiden skal fordeles mellom temaene som står likt.
+I dette eksemplet er **Vinterens regattakalender** valgt fire ganger, **Kriterier for ungdomsstipend** tre ganger, **Reparasjon av slippvinsj** to ganger og **Vaktliste for fredagsgrilling** én gang. Resultatet støtter å sette av mest tid på sakslisten til vinterens regattakalender og kriterier for ungdomsstipend.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Del en konklusjon
 
 Del en konklusjon når avstemningen lukkes. Si hva gruppen skal gjøre med resultatet, inkludert hvordan eventuelle stemmelikheter avgjøres. Se [Del en konklusjon](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for å lære hvordan konklusjoner fungerer.
-
-![En konklusjon som gir henting fra kafeer mest tid på møtet](outcome.png)

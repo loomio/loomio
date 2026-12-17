@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 19be70450f987ad7
   set-members-vote-weights: 07df86f2d8a3e6f0
-  use-weighted-voting-in-a-poll: 59f3fa3ab4078209
-  results: a096ff8ee01f898d
+  use-weighted-voting-in-a-poll: a6b01bc54d2d7a56
+  results: ec9136f76d5e47b3
 title: Svērtā balsošana
 title_source: 0b971991dfcacbab
 title_generated: 02ddbf03ff0d4ed8
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -53,9 +53,7 @@ Svērtā balsošana darbojas ar šiem aptauju veidiem: [Priekšlikums](/en/user_
 
 Vienā aptaujā nevar vienlaikus izmantot svērto balsošanu un [anonīmo balsošanu](/en/user_manual/polls/anonymous_voting).
 
-Lai mainītu viena balsotāja svaru, izvēlies **Pārvaldīt balsotājus** un pēc tam izvēlies svaru blakus viņa vārdam. Lai mainītu svaru visiem, izvēlies **Iestatīt visus balsu svarus**. Vari nokopēt katra dalībnieka svaru no grupas vai piešķirt visiem vienādu vērtību. Balsotāji, kuri nav grupas dalībnieki, saņem svaru `1`.
-
-![Poga Pārvaldīt balsotājus aptaujā](poll-manage-voters.png)
+Lai mainītu viena balsotāja svaru, izvēlies **Pārvaldīt balsotājus** un pēc tam izvēlies svaru blakus viņa vārdam. Lai mainītu svaru visiem, izvēlies **Iestatīt visus balss svarus**. Vari nokopēt katra dalībnieka svaru no grupas vai piešķirt visiem vienādu vērtību. Balsotāji, kuri nav grupas dalībnieki, saņem svaru `1`.
 
 ![Balsotāji aptaujā ar individuāliem balsu svariem](poll-voter-weights.png)
 
@@ -74,7 +72,7 @@ Priekšlikuma un Izvēles aptaujās rinda **Nav balsojis** kolonnā **Balsis** r
 
 Balsu svari attiecas arī uz [kvorumu](/en/user_manual/polls/quorum) un [balsu īpatsvara prasībām](/en/user_manual/polls/vote_share_requirements).
 
-Zemāk redzamajā piemērā Džeimijs balso **Piekrītu** ar svaru `2`. Trīs cilvēki balso **Nepiekrītu** ar svariem `1`, `0` un `0`. Divi cilvēki ar svariem `2` un `1` nav balsojuši.
+Zemāk redzamajā piemērā Mateo balso **Piekrītu** ar svaru `2`. Trīs cilvēki balso **Nepiekrītu** ar svariem `1`, `0` un `0`. Divi cilvēki ar svariem `2` un `1` nav balsojuši.
 
 Variantam Piekrītu ir viena no četrām nodotajām balsīm, taču divas trešdaļas no nodotā balss svara. Piedalījusies puse no balsstiesīgā balss svara, tāpēc 60 procentu kvorums nav sasniegts.
 

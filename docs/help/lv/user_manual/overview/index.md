@@ -2,27 +2,27 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: d273e18b91b349a3
   how-loomio-works: 9ae93708c609fb82
-  groups: '0793a7e55c380870'
-  discussions: b0449a40c76cbafc
-  polls-and-proposals: eb06c52910d3a17f
+  groups: 6cd78a5f996aa59f
+  discussions: 2f6e883a0158fd19
+  polls-and-proposals: 114f56993d7919b8
   try-it-out: 626ad9dab9d7989f
   how-people-use-loomio: 6a40961a8e49bc09
 title: Darba sākšana
 title_source: 831d0f72d242b7d1
 title_generated: 8863b09f8ae1ea5b
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Loomio sastāv no trim galvenajām daļām: grupām, diskusijām un aptaujām.
 
 Grupa ir vieta, kur kopā strādā organizācija, komanda vai kopiena. Tās sākumlapa izskaidro grupas mērķi un satur saites uz pavedieniem, aptaujām, dalībniekiem, failiem, uzdevumiem, grāmatzīmēm un iestatījumiem.
 
-![](orientation_group.png)
+![All Hands Sailing Club grupas galvene, apraksts un navigācijas kartītes](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Grupa ir vieta, kur kopā strādā organizācija, komanda vai kopiena. Tās sāk
 
 Diskusijas vienuviet apkopo informāciju un sarunu par noteiktu tēmu. Cilvēki var dalīties ar kontekstu, komentēt, atbildēt, reaģēt un izmantot aptaujas, lai virzītu diskusiju uz secinājumu.
 
-![](orientation_discussion.png)
+![Diskusija “Winter Twilight Racing and On-Water Safety Protocol” ar kontekstu un komentāriem](orientation_discussion.png)
 
 Laika gaitā diskusijas izveido meklējamu arhīvu par informāciju, ko tava grupa ir izskatījusi, un lēmumiem, ko tā ir pieņēmusi.
 
@@ -67,7 +67,7 @@ Laika gaitā diskusijas izveido meklējamu arhīvu par informāciju, ko tava gru
 
 Aptaujas palīdz grupai izprast preferences, apkopot padomus un pieņemt lēmumus. Dažādas aptauju veidnes atbalsta dažādus procesus. Priekšlikums aicina cilvēkus atbildēt uz ierosināto rīcības plānu un paskaidrot savas atbildes pamatojumu.
 
-![](orientation_proposal.png)
+![Priekšlikums par regates finansējumu, kurā redzama detalizēta informācija un balsošanas varianti Piekrītu, Atturos un Nepiekrītu](orientation_proposal.png)
 
 Aptaujas var būt daļa no diskusijas vai tikt izveidotas neatkarīgi grupas lapas sadaļā **Aptaujas**.
 

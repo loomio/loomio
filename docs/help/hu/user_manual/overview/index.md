@@ -1,24 +1,24 @@
 ---
 title: Első lépések
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: e08a064602063fdb
   how-loomio-works: 8835efeec60174ca
-  groups: fda9d634071f4ca9
-  discussions: af7897d12c921718
-  polls-and-proposals: bea728a1fc807cc4
+  groups: e2a9628809bc05ae
+  discussions: b5c764f5b467821b
+  polls-and-proposals: 54f63a2198e9e7d2
   try-it-out: a53119e783fa417c
   how-people-use-loomio: 13c8710f5fc2832a
 title_source: 831d0f72d242b7d1
@@ -49,7 +49,7 @@ A Loomio három fő részből áll: csoportokból, beszélgetésekből és szava
 
 A csoport egy szervezet, csapat vagy közösség közös munkájának helye. A kezdőoldala bemutatja a csoport célját, és hivatkozásokat tartalmaz a szálaira, szavazásaira, tagjaira, fájljaira, feladataira, könyvjelzőire és beállításaira.
 
-![](orientation_group.png)
+![Az All Hands Sailing Club csoport fejléce, leírása és navigációs kártyái](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ A csoport egy szervezet, csapat vagy közösség közös munkájának helye. A k
 
 A beszélgetések egy helyen tartják a témához kapcsolódó információkat és eszmecserét. A résztvevők megadhatják a leírást, hozzászólhatnak, válaszolhatnak, reagálhatnak, és szavazásokkal vihetik előre a beszélgetést a következtetés felé.
 
-![](orientation_discussion.png)
+![A Winter Twilight Racing and On-Water Safety Protocol beszélgetés leírással és hozzászólásokkal](orientation_discussion.png)
 
 Idővel a beszélgetések kereshető nyilvántartást alkotnak a csoportod által mérlegelt információkról és meghozott döntésekről.
 
@@ -67,7 +67,7 @@ Idővel a beszélgetések kereshető nyilvántartást alkotnak a csoportod álta
 
 A szavazások segítenek a csoportnak megismerni a résztvevők preferenciáit, tanácsokat gyűjteni és döntéseket hozni. A különböző szavazási sablonok különböző folyamatokat támogatnak. A javaslat arra kéri a résztvevőket, hogy foglaljanak állást egy javasolt cselekvési tervről, és adjanak indoklást a válaszukhoz.
 
-![](orientation_proposal.png)
+![A regatta finanszírozásáról szóló javaslat a részletekkel és az Egyetértek, Tartózkodom és Nem értek egyet szavazási lehetőségekkel](orientation_proposal.png)
 
 A szavazások lehetnek egy beszélgetés részei, vagy önállóan is indíthatók a csoport oldalának **Szavazások** részéből.
 

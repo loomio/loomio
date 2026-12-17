@@ -1,30 +1,30 @@
 ---
 title: クイックツアー
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
+  group-page: 827b8f02bbbb4e12
   tabs: 86954790e9ef59f7
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: d71bbbd8a059f5db
+  all-groups: 580fda3e4cc7311d
 generated:
   introduction: d4659fdd2080dd0f
-  group-page: 1022644a712536f0
+  group-page: 4d7d968142bfb526
   tabs: fa0cf9d97f1a13d9
-  sidebar: f571cda805601cda
-  user-settings: 918f0696e8237297
-  notifications: d6b349d3a430ce44
+  sidebar: 5343ff2359b89c8b
+  user-settings: 19f81693bca7a974
+  notifications: 36841fc36447dcbd
   what-to-do-next: bd778b745000029e
   mobile-navigation: 286664927b533c70
-  all-groups: a38d377d6788c148
+  all-groups: 4fb79f65daa0db85
 title_source: c41a33370cd580dd
 title_generated: 3c52848186e9f407
 ---
@@ -41,7 +41,7 @@ title_generated: 3c52848186e9f407
 
 グループのホームページにはグループの説明があり、グループの活動へのリンクが表示されます。
 
-![](group_example.png)
+![ナビゲーションカードとスレッド一覧が表示されたAll Hands Sailing Clubのグループホームページ](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -65,7 +65,7 @@ title_generated: 3c52848186e9f407
 
 サイドバーで**すべてのグループ**を選択すると、所属するすべてのグループの活動を確認できます。グループページと同じナビゲーションカードがあり、**スレッド**（未読のスレッドやダイレクトスレッドを含みます）、**アンケート**、**ユーザー**（同じグループに所属する人を検索できる一覧で、最近オンラインだった人も確認できます）、**ファイル**、**タスク**、**ブックマーク**が表示されます。
 
-![](all_groups.png)
+![All Hands Sailing Clubとそのサブグループのスレッドが表示されたすべてのグループのダッシュボード](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ title_generated: 3c52848186e9f407
 
 デスクトップでは左上、モバイルでは下部のナビゲーションバーにあるメニューボタン（**☰**）でサイドバーを開きます。
 
-![](sidebar.png)
+![すべてのグループ、All Hands Sailing Club、およびそのサブグループが一覧表示された左側のサイドバー](sidebar.png)
 
 サイドバーでは、**すべてのグループ**、所属するグループやサブグループを切り替えたり、新しいグループやサブグループを作成したりできます。サイドバーが閉じているときは、ページ上部のグループ名（または**すべてのグループ**）を選択して、グループを切り替えたり、新しいグループを作成したりできます。サイドバーには、ユーザーマニュアルやサポートへのリンクもあります。
 
@@ -83,8 +83,6 @@ title_generated: 3c52848186e9f407
 
 サイドバーで自分の名前を選択すると、**ユーザー設定**が開きます。
 
-![](user_settings_sidebar.png)
-
 ユーザー設定では、プロフィールの編集、通知設定の変更、テーマ（ライト、ダーク、OS）の選択、パスワード・パスキー・APIアクセスの管理、アカウントの統合、サインアウト、アカウントの無効化と削除ができます。
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ title_generated: 3c52848186e9f407
 
 デスクトップでは右上、モバイルでは下部のナビゲーションバーにあるベルアイコンを選択すると、アプリ内通知が開きます。未読の通知があると、バッジが表示されます。
 
-![](../users/email_settings/in_app_notifications.png)
+![新しいディスカッション、投票への招待、メンションが表示されたアプリ内通知のドロップダウン](../users/email_settings/in_app_notifications.png)
 
 アプリ内通知、メールの受信設定、グループやディスカッションの通知設定については、[通知](/en/user_manual/users/email_settings)を参照してください。
 

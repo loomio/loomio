@@ -1,29 +1,29 @@
 ---
 title: Instellingen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
   who-can-vote: c9cb72fec8cea6aa
@@ -31,22 +31,22 @@ sections:
 generated:
   introduction: dfb71e369a03260d
   setting-up-a-proposal-or-poll: e96f5dcce20c5096
-  proposal-and-poll-templates: b794e45929445073
+  proposal-and-poll-templates: 6abfe6d1a647d680
   add-content: 8049001d726b1c6c
-  voting-options: 56cc9e1ec23c500b
-  edit-voting-options: 2848d75163a8a0ac
+  voting-options: 076d125350dee8e3
+  edit-voting-options: 0e2dbf2ae9460eb0
   opening-time: 64e384b1602a2d15
-  more-settings: '09fbd1a18ef53dbb'
+  more-settings: da88102b0717e0bc
   reminder: 5ce5806462450fae
   anonymous-voting: fd55575bfd5d64ff
-  vote-reason: 333eb6ac61ebf663
+  vote-reason: 7f55d8d329d8ccf6
   hide-results: f7a38c66f04f4768
-  managing-polls: 998a7f2f76a9372a
+  managing-polls: 4712dbd13ba391d1
   edit-poll: cd146bbe615aa2ac
-  notification-history: f7b6b6e8d1d16bb2
+  notification-history: b66607feb068c810
   export-poll: cbf65d989750d7af
-  print: e3e639105daf731b
-  delete: 5a2fa864ec9101e5
+  print: 7b047b3c3937cb97
+  delete: 64c4b5519d572a0f
   save-bookmark: 5bf0033abc261ac1
   save-as-template: d8b52ca42446a8f8
   who-can-vote: 9ab22609e62e535f
@@ -70,8 +70,6 @@ Stel in hoe een voorstel of peiling werkt, wie mag stemmen en hoe het resultaat 
 ### Sjablonen voor voorstellen en peilingen
 
 Kies het sjabloon voor een voorstel of peiling dat je wilt gebruiken.
-
-![](proposal_templates.png)
 
 ![Het voorstelformulier, van de titel en details tot de stemopties, looptijd, wie mag stemmen en het ingeklapte paneel Meer instellingen](proposal_new.png)
 
@@ -98,8 +96,6 @@ Elk sjabloon biedt standaard stemopties. Afhankelijk van het sjabloon kun je opt
 - Versleep de sleepgreep om de volgorde van stemopties te wijzigen.
 - Selecteer **Voeg optie toe** om een stemoptie toe te voegen als het sjabloon aangepaste opties toestaat.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Stemopties bewerken
@@ -111,7 +107,7 @@ Selecteer het potloodpictogram naast een stemoptie om deze te bewerken:
 - **Betekenis:** Een zin die uitlegt wat het kiezen van deze optie betekent.
 - **Vraag naar de reden:** Een vraag die kiezers aanspoort hun keuze toe te lichten.
 
-![](proposal_edit_option.png)
+![Het dialoogvenster Stemoptie bewerken met Optienaam, Pictogram, Betekenis en Vraag naar de reden](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ Nadat je een peiling met **Alleen voor geselecteerde personen.** start, opent **
 
 Open **Meer instellingen** om herinneringen, anoniem stemmen, redenen voor stemmen, de zichtbaarheid van het resultaat, [quorum](/en/user_manual/polls/quorum/), [gewogen stemmen](/en/user_manual/polls/weighted_voting/) en **Opties in willekeurige volgorde weergeven** in te stellen. Deze laatste instelling is beschikbaar bij peilingen met Kiezen, Beoordelen, Verdelen en Rangschikken om de invloed van de volgorde te beperken.
 
-![](settings_advanced.png)
+![Het uitgeklapte paneel Meer instellingen met herinneringen, anoniem stemmen, redenen voor stemmen, zichtbaarheid van het resultaat, quorum en gewogen stemmen](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +179,6 @@ Vraag kiezers toe te lichten waarom ze hebben gestemd zoals ze hebben gedaan. De
 - **Verplicht:** Elke kiezer moet een reden geven.
 - **Uitgeschakeld:** Verwijdert het veld voor de reden van de stem.
 
-![](vote_reason_options.png)
-
 De voorwaardelijke instellingen volgen het stempictogram en niet de optienaam. Ze blijven dus gelden als je Oneens hernoemt naar Bezwaar. Het sjabloon Consent gebruikt standaard **Vereist om niet akkoord te gaan of te blokkeren**, het sjabloon Consensus gebruikt standaard **Vereist bij blokkeren** en andere sjablonen gebruiken standaard **Optioneel**. De auteur van de peiling kan deze instelling voor een afzonderlijke peiling wijzigen.
 
 **Reden beperken tot maximaal 500 tekens:** Standaard aangevinkt om redenen voor stemmen beknopt te houden. Vink dit uit om langere redenen toe te staan.
@@ -210,7 +204,7 @@ Iedereen met toestemming om de peiling te bewerken, kan de details en instelling
 
 Open het menu met de drie puntjes rechtsonder in de peiling.
 
-![](proposal_edit.png)
+![Een peilingkaart met het geopende beheermenu met de drie puntjes](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ Groepsadmins kunnen sjablonen opslaan. Leden kunnen dit ook als **Leden kunnen s
 
 **Meldingsgeschiedenis** laat zien wie een melding heeft ontvangen en of elke melding is gelezen.
 
-![](proposal_notification_history.png)
+![Het venster Meldingsgeschiedenis dat laat zien wie een melding over een peiling heeft ontvangen en of elke melding is gelezen](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ Selecteer **Export** om de status en resultaten van de peiling als spreadsheetbe
 
 Open het menu met de drie puntjes van de thread en selecteer **Afdrukken** om een afdrukbare HTML-weergave van de discussie en de bijbehorende peilingen te openen. Je kunt deze afdrukken of opslaan als PDF voor publicatie of archivering.
 
-![](proposal_print.png#width-80)
+![Een afdrukbaar HTML-rapport van een discussie en de resultaten van de bijbehorende peilingen](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Verwijderen
 
 Selecteer **Delete** en bevestig om de peiling definitief te verwijderen. Verwijderde peilingen kunnen niet worden hersteld. De aanduiding **Item verwijderd** blijft in de thread staan.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

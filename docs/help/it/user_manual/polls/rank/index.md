@@ -1,26 +1,26 @@
 ---
 title: Rango
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: f319f9ec43aeafb0
   when-to-use-rank: 9ac37d557d721b84
-  example-rank-bottle-designs: b6ac410dc3c69033
-  set-up-the-poll: 0f5f7312832aeefe
-  vote: c868c95a2c4cc425
-  read-the-results: 991ae02d64143451
-  share-an-outcome: caa94a21709c788a
+  example-rank-bottle-designs: ce2a7b2182816218
+  set-up-the-poll: 90381d2360e363b2
+  vote: de4936939ff9ca87
+  read-the-results: 84bbac21b8858c96
+  share-an-outcome: 64306a069317593b
 title_source: a4130d7d2c3a137f
 title_generated: b3255287db980add
 needs_review:
@@ -49,9 +49,9 @@ Classifica usa un ordinamento basato sui punti, non la rappresentanza proporzion
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## Esempio: classificare modelli di bottiglia
+## Esempio: classificare classi di derive da addestramento
 
-Oatmilk Cooperative chiede ai membri di classificare quattro modelli di bottiglia per la sua sperimentazione con bottiglie a rendere. I partecipanti considerano la maneggevolezza, la durata, le esigenze dei clienti, lo spazio necessario e la compatibilità con le attrezzature di lavaggio.
+All Hands Sailing Club chiede agli istruttori e ai velisti di classificare quattro classi di derive per la prossima espansione della flotta. I partecipanti considerano la stabilità per i principianti, il tempo di armo, la disponibilità di pezzi di ricambio e lo spazio sulle rastrelliere in cantiere.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -59,7 +59,7 @@ Oatmilk Cooperative chiede ai membri di classificare quattro modelli di bottigli
 
 Indica cosa deciderà la classifica e aggiungi le opzioni. Imposta **Numero di scelte** per stabilire quante opzioni ogni persona può classificare. Per esempio, se gli elettori possono classificare fino a 3 opzioni, la loro prima scelta riceve 3 punti, la seconda riceve 2 punti, la terza riceve 1 punto e le opzioni non classificate ricevono 0 punti.
 
-![](form.png)
+![Il modulo del sondaggio Classifica che mostra quattro classi di derive da addestramento e il numero di scelte](form.png)
 
 Richiedi di classificare tutte le opzioni quando ti serve un ordine completo. Consenti meno scelte quando i partecipanti potrebbero non avere informazioni sufficienti per classificare tutto. Mostrare le opzioni in ordine casuale aiuta a evitare di avvantaggiare quelle elencate per prime.
 
@@ -69,9 +69,9 @@ Richiedi di classificare tutte le opzioni quando ti serve un ordine completo. Co
 
 I partecipanti trascinano le opzioni nell'ordine che preferiscono, con il numero 1 come prima scelta. Possono aggiungere un motivo del voto che spieghi la loro classifica.
 
-![](voting.png)
+![Classificare quattro classi di derive in ordine di preferenza e aggiungere un motivo del voto](voting.png)
 
-In questo esempio, l'elettore mette la **bottiglia ambrata da 500 ml** al primo posto e la **bottiglia trasparente da 500 ml** al secondo perché entrambe sono compatibili con gli spazi di stoccaggio e le attrezzature di lavaggio già presenti nel bar.
+In questo esempio, l'elettore mette **RS Feva** al primo posto e spiega come colleghi i corsi di vela per giovani e adulti con una manutenzione minima dello scafo.
 
 <!-- translation-section: read-the-results -->
 
@@ -85,9 +85,9 @@ I risultati combinano tutte le schede di voto in una classifica complessiva basa
 - **Significare**: la media dei punti per elettore; e
 - **Elettori**: quante persone l'hanno inserita nella propria classifica.
 
-![](results.png)
+![Risultati del sondaggio Classifica che mostrano l'ordine di classifica, la percentuale di punti, i punti totali, la media e il numero di elettori](results.png)
 
-In questo esempio, la **bottiglia ambrata da 500 ml** è prima in classifica, seguita dalla **bottiglia trasparente da 500 ml** e dalla **bottiglia ambrata da 750 ml**. Il gruppo può provare prima il modello al primo posto e mantenere gli altri in ordine come opzioni di riserva.
+In questo esempio, **RS Feva** è prima in classifica, seguita da **Optimist** e **ILCA / Laser**. Il club può puntare prima sulla classe al primo posto e tenere le altre in ordine come opzioni di riserva.
 
 Diverse distribuzioni dei voti possono produrre lo stesso totale di punti. Quando le opzioni hanno risultati vicini o la decisione è importante, esamina i singoli voti e i motivi dei voti.
 
@@ -96,5 +96,3 @@ Diverse distribuzioni dei voti possono produrre lo stesso totale di punti. Quand
 ## Condividi una conclusione
 
 Quando il sondaggio si chiude, condividi una conclusione. Indica quale opzione il gruppo porterà avanti e cosa succederà se non sarà realizzabile. Consulta [Condividi una conclusione](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) per sapere come funzionano le conclusioni.
-
-![Una conclusione che sceglie il modello di bottiglia al primo posto in classifica](outcome.png)

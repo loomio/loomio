@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: a187d6037ac1ae61
-  eligible-voters-and-votes-cast: 0b0928e64e4da69d
+  introduction: da418f9f585102e8
+  eligible-voters-and-votes-cast: d5403b0c374d78db
   different-vote-share-requirements: 0c87286cf44e3cbe
-  detailed-example: 7296aa26094aaa4c
+  detailed-example: 889d2c19de561161
 title: Požadavky na podíl hlasů
 title_source: a654891ca817844e
 title_generated: 56cb31e94e155413
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -29,15 +29,11 @@ Požadavky na podíl hlasů můžeš kombinovat s [kvórem](/en/user_manual/poll
 
 Ve formuláři návrhu vyber ikonu úprav vedle možnosti.
 
-![Ikona úprav vedle možnosti Souhlasím](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Oprávnění hlasující a odevzdané hlasy
 
 Procento lze počítat buď z **odevzdaných hlasů**, nebo z **oprávněných hlasujících**.
-
-![Volba, zda se požadavek na podíl hlasů počítá z odevzdaných hlasů, nebo z oprávněných hlasujících](./eligible-vs-cast.png)
 
 **Oprávnění hlasující** jsou všichni, kdo mohou o návrhu hlasovat. **Odevzdané hlasy** zahrnují pouze hlasy, které už byly odevzdány.
 
@@ -67,16 +63,16 @@ Požadavky můžeš přidat také do [šablony ankety](/en/user_manual/polls/pol
 
 ## Podrobný příklad
 
-Družstvo Oatmilk Cooperative rozhoduje, zda na šest týdnů vyzkouší používání vratných lahví. Hlasovat může pět lidí.
+Jachtařský klub All Hands Sailing Club hlasuje o návrhu na změnu stanov, který stanovuje roční členské příspěvky na rok 2026–27 na 165 USD v běžné sazbě a 75 USD pro studenty a členy ve finanční tísni. Hlasovat může pět členů výboru.
 
-Postup družstva vyžaduje souhlas alespoň 75 procent oprávněných hlasujících. Jamie upraví možnost **Souhlasím** v návrhu, zapne u ní požadavek na podíl hlasů a nastaví jej na **Alespoň 75 % oprávněných hlasujících**.
+Stanovy klubu vyžadují souhlas alespoň 75 procent oprávněných hlasujících. Ryan upraví možnost **Souhlasím** v návrhu, zapne u ní požadavek na podíl hlasů a nastaví jej na **Alespoň 75 % oprávněných hlasujících**.
 
-![Možnost Souhlasím vyžadující alespoň 75 procent oprávněných hlasujících](./agree-vote-option.png)
+![Možnost Souhlasím vyžadující alespoň 75 procent oprávněných hlasujících, s volbou mezi oprávněnými hlasujícími a odevzdanými hlasy](./agree-vote-option.png)
 
-Jamie také nastaví kvórum na 60 procent. Jamie a Samira hlasují pro možnost Souhlasím. Všechny odevzdané hlasy podporují návrh, ale představují pouze 40 procent oprávněných hlasujících, takže není splněn ani jeden požadavek.
+Ryan také nastaví kvórum na 60 procent. Ryan a Jo hlasují pro možnost Souhlasím. Všechny odevzdané hlasy podporují návrh, ale představují pouze 40 procent oprávněných hlasujících, takže není splněn ani jeden požadavek.
 
 ![Dva z pěti lidí hlasují pro možnost Souhlasím a není splněn ani jeden požadavek](./first-vote-breakdown.png)
 
-Alex a Morgan poté hlasují pro možnost Souhlasím, zatímco Taylor zvolí Nesouhlasím. Nyní už hlasovalo všech pět lidí, takže je dosaženo kvóra, a čtyři z pěti oprávněných hlasujících souhlasí. Souhlas 80 procent překračuje požadovaný podíl hlasů 75 procent, takže se u obou požadavků zobrazí zelené zaškrtnutí.
+Hannah a Tessa poté hlasují pro možnost Souhlasím, zatímco Liam zvolí Nesouhlasím. Nyní už hlasovalo všech pět lidí, takže je dosaženo kvóra, a čtyři z pěti oprávněných hlasujících souhlasí. Souhlas 80 procent překračuje požadovaný podíl hlasů 75 procent, takže se u obou požadavků zobrazí zelené zaškrtnutí.
 
 ![Všech pět lidí už hlasovalo a oba požadavky jsou splněny](./final-vote-breakdown.png)

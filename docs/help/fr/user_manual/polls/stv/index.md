@@ -1,40 +1,40 @@
 ---
 title: Élections STV
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
+  round-by-round-details: e56f85e9e615c724
   exporting-ballots: 582555dd13633bf0
-  share-an-outcome: 6a02aed173b368b9
+  share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: e6627ec3ca77987d
   when-to-use-stv: 64a78fd465a346ae
-  creating-an-stv-election: 35888bcebff0beba
+  creating-an-stv-election: bd3df0965fda3457
   number-of-seats: e8537a6fc1f0d842
   counting-method: 869065671aae17b0
   quota-type: 44bbb7cc4a74eb53
-  how-voting-works: 1299c6a889f30054
+  how-voting-works: 6d35a7f842665dc0
   how-counting-works: 7c479d213ae971b9
-  understanding-results: 655c39888745be9e
+  understanding-results: 24efb46dfde20d3e
   method-and-quota: ad11d0360bf905bf
   elected-candidates: a00f41a1bc356c17
-  round-by-round-details: 805148b929d66947
+  round-by-round-details: aef956d0a5924f98
   exporting-ballots: 6498997f3f958bd0
-  share-an-outcome: 66899b4d714a2c2f
+  share-an-outcome: 7c61d23625a7eb68
 title_source: cd3e1a4cdc2456a6
 title_generated: b63ff19253676749
 ---
@@ -64,9 +64,9 @@ Utilisez une élection STV lorsque vous souhaitez :
 
 Lorsque vous lancez un sondage, choisissez **Élection STV** comme type de sondage, puis ajoutez les candidats comme options du sondage. Vous pouvez personnaliser le sondage en définissant le **nombre de sièges**, la **méthode de dépouillement** et le **type de quota**.
 
-Dans cet exemple, Oatmilk Cooperative élit trois personnes pour superviser son essai d’emballages consignés. Le formulaire explique le rôle, présente cinq candidats et utilise le STV écossais avec le quota de Droop.
+Dans cet exemple, All Hands Sailing Club élit trois membres du comité pour des mandats de deux ans. Le formulaire explique le rôle, présente cinq candidats et utilise le STV écossais avec le quota de Droop.
 
-![](form.png)
+![Le formulaire d’élection STV affichant trois sièges, le STV écossais, le quota de Droop et cinq candidats](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ La méthode STV de Meek calcule le quota sans arrondir, selon la formule votes �
 
 ## Comment voter
 
-Dans cet exemple, Oatmilk Cooperative élit trois personnes pour superviser l’essai d’emballages réutilisables. Les électeurs font glisser les candidats au-dessus de la ligne et les classent par ordre de préférence :
+Dans cet exemple, All Hands Sailing Club élit trois membres à son comité bénévole. Les électeurs font glisser les candidats au-dessus de la ligne et les classent par ordre de préférence :
 
-![](stv-vote-in-progress.png)
+![Un bulletin de vote STV avec des candidats glissés au-dessus de la ligne par ordre de préférence](stv-vote-in-progress.png)
 
 - **Classer en position 1** = candidat préféré
 - **Classer en position 2** = deuxième choix
@@ -148,9 +148,9 @@ Si plusieurs candidats ont le plus petit nombre de votes, celui qui avait le moi
 
 ## Comprendre les résultats
 
-Après la clôture du sondage, les résultats sont affichés dans plusieurs sections. Dans cette élection, Samira Patel, Alex Morgan et Morgan Price occupent les trois sièges du comité :
+Après la clôture du sondage, les résultats sont affichés dans plusieurs sections. Dans cette élection, Mei-Ling Zhou, Priya Nair et Mateo Silva occupent les trois sièges du comité :
 
-![](stv-results-summary.png)
+![Résumé des résultats STV affichant le STV écossais, le quota de Droop et les trois candidats élus](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Les tours précédents ne permettent pas toujours de départager une égalité. 
 
 Développez **Détails tour par tour** pour consulter les transferts de votes et les éliminations. Chaque ligne correspond à un candidat et chaque colonne à un tour de dépouillement. Chaque nombre indique les votes détenus par le candidat au début de ce tour :
 
-![](stv-results.png)
+![Tableau détaillé tour par tour d’une élection STV affichant les transferts de surplus et les tours d’élimination](stv-results.png)
 
 Le surlignage vert indique le tour où un candidat a été élu, le rouge celui où il a été éliminé et l’orange celui où il était à égalité.
 
@@ -189,8 +189,6 @@ Le surlignage vert indique le tour où un candidat a été élu, le rouge celui 
 ## Partager une conclusion
 
 Lorsque l’élection est clôturée, partagez une conclusion. Nommez les personnes élues et indiquez quand leur mandat commence. Consultez [Partager une conclusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) pour comprendre le fonctionnement des conclusions.
-
-![Une conclusion nommant les membres élus du comité](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

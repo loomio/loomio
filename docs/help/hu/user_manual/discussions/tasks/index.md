@@ -1,22 +1,22 @@
 ---
 title: Feladatok
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 1c8fbf5fd4e7be46
-  add-a-task: 2e3141ad862d640d
-  name-and-assign-the-task-to-a-person: 7a3c928320e3c2a4
-  set-a-reminder: 5991fc639ca19605
-  mark-it-as-done: 793004b43676d64e
+  add-a-task: ad5fb7c61913ab14
+  name-and-assign-the-task-to-a-person: eaa82ddd51b76bcf
+  set-a-reminder: '048c35de6b05ac57'
+  mark-it-as-done: 02aab5e162f388e4
 generated:
   introduction: fd68a07ebf3643e8
-  add-a-task: e3d3f0a7637dda92
-  name-and-assign-the-task-to-a-person: 6c8f7b5b8ae60352
-  set-a-reminder: efc2426835ff8300
-  mark-it-as-done: 477fca02cfcf1ab6
+  add-a-task: 676469b9912e0487
+  name-and-assign-the-task-to-a-person: 0d2c5bded0d5db15
+  set-a-reminder: 4579f85e6fbcdaea
+  mark-it-as-done: 9b5e1922a6ad2d7e
 title_source: b3a60e61a5233d05
 title_generated: 7df70dd8cebc7674
 ---
@@ -33,19 +33,17 @@ A szálakban és hozzászólásokban feladatokkal nevezhetsz meg egy teendőt, r
 
 Szál vagy hozzászólás írásakor nyisd le a formázási eszköztárat, és kattints a **Feladatlista** gombra. Írd be a teendőt a jelölőnégyzet mellé.
 
-![](tasklist1.png)
-
 <!-- translation-section: name-and-assign-the-task-to-a-person -->
 
 ## A feladat megnevezése és hozzárendelése valakihez
 
 Használj @említést a feladatban, hogy hozzárendeld egy csoporttaghoz. Az **Adj meg egy határidőt** gomb akkor jelenik meg, amikor a feladatnak már van felelőse.
 
-![](tasklist2.png)
+![A szerkesztő eszköztára a Feladatlista gombbal kiemelve, egy hozzárendelt regattafeladattal és az Adj meg egy határidőt gombbal](tasklist2.png)
 
 Nyisd meg a **Feladatok** oldalt az **Összes csoport** nézetben, hogy lásd a csoportjaidban hozzád rendelt feladatokat, vagy nyisd meg a **Feladatok** oldalt egy csoport oldalán, hogy lásd az adott csoport feladatait. A feladatok szál vagy szavazás szerint vannak csoportosítva, és szűrheted őket állapot (**Teendő**, **Kész** vagy **Minden**), határidő (**Lejárt**, **Következő 7 nap**, **Később** vagy **Nincs határidő**), felelős (egy csoport oldalán), alcsoport vagy kategóriacímke szerint, illetve kereséssel.
 
-![](task_list.png)
+![Az áttekintés Feladatok oldala nyitott és befejezett regattafeladatokkal, valamint szűrőkkel](task_list.png)
 
 <!-- translation-section: set-a-reminder -->
 
@@ -53,12 +51,12 @@ Nyisd meg a **Feladatok** oldalt az **Összes csoport** nézetben, hogy lásd a 
 
 Kattints az **Adj meg egy határidőt** gombra, és válaszd ki a határidőt, valamint azt, hogy a Loomio mikor küldjön emlékeztetőt e-mailben a felelősnek. Ebben a párbeszédablakban a meglévő határidőt is eltávolíthatod.
 
-![](taskreminderform.png)
+![Határidő és e-mailes emlékeztető párbeszédablak egy hozzárendelt klubfeladathoz](taskreminderform.png)
 
 <!-- translation-section: mark-it-as-done -->
 
 ## Feladat megjelölése késznek
 
-![](taskdone.png)
+![Megjelenített szál leírása egy kipipált, befejezett feladattal](taskdone.png)
 
 Kattints a feladat melletti jelölőnégyzetre, hogy késznek jelöld. Ezt megteheted a szöveg szerkesztése közben, olvasás közben, ha te vagy a felelős, vagy a **Feladatok** oldalról. Kattints rá újra a feladat újranyitásához.

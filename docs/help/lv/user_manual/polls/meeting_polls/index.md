@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 8586dd16468554c8
-  time-poll: 83fe37c85a508993
-  voting: 852eefea6b16965b
-  outcome: a795be3a28cdb0d4
+  introduction: 404ec4352752e9d8
+  time-poll: 5f8f610e8120e655
+  voting: 494d64c410952c30
+  outcome: 7162d3c30d912e3e
 generated:
-  introduction: 81bf111c2817ec28
-  time-poll: f677774cc744f998
-  voting: 58e782a56b0ab632
-  outcome: 891b328a1b1f6b13
+  introduction: e0b5738355e6bc33
+  time-poll: b6db9a22dd8fb684
+  voting: e43a73225c4afb4b
+  outcome: 5ecfa63187e3a7d9
 title: Laika aptauja
 title_source: 8e2a07d7257fbc04
 title_generated: e119391a19ac889d
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,19 +25,15 @@ translated:
 
 Izmanto aptaujas veidu **Laika aptauja**, lai atrastu sanāksmes vai pasākuma laiku līdzās pārējam tavas grupas darbam Loomio. Katrs dalībnieks redz datuma un laika variantus savā laika joslā.
 
-![](meeting_polls.png)
-
 <!-- translation-section: time-poll -->
 
 ## Izveido aptauju
-
-![](timepoll_label.png)
 
 Piešķir savai laika aptaujai nosaukumu un aprakstu. Ievadi datuma un laika variantus savā laika joslā un iestati sanāksmes ilgumu.
 
 Izvēloties variantus, ņem vērā cilvēkus citās laika joslās, lai ikvienam būtu piemēroti laiki.
 
-![](timepoll_options.png)
+![Laika aptaujas iestatīšana ar sanāksmes ilgumu un datuma un laika variantiem](timepoll_options.png)
 
 <!-- translation-section: voting -->
 
@@ -45,7 +41,7 @@ Izvēloties variantus, ņem vērā cilvēkus citās laika joslās, lai ikvienam 
 
 Dalībnieki atzīmē katru laika variantu kā pieejamu, pieejamu nepieciešamības gadījumā vai nepieejamu. Viņi var arī pievienot balss pamatojumu, lai paskaidrotu savu pieejamību vai ieteiktu citus laikus. Ja neviens no variantiem neder, vari rediģēt aptauju un pievienot jaunus laikus.
 
-![](timepoll_vote.png)
+![Pieejamības atzīmēšana laika variantos laika aptaujā](timepoll_vote.png)
 
 Rezultāti tiek atjaunināti, cilvēkiem balsojot, parādot, kurš ir pieejams katrā laikā.
 
@@ -55,7 +51,7 @@ Rezultāti tiek atjaunināti, cilvēkiem balsojot, parādot, kurš ir pieejams k
 
 Kad laika aptauja tiek slēgta, izvēlies labāko laiku un kopīgo secinājumu. Skati sadaļu [Kopīgo secinājumu](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), lai uzzinātu, kā darbojas secinājumi.
 
-![](timepoll_outcome.png)
+![Laika aptaujas secinājuma veidlapa ar izvēlēto tikšanās laiku, nosaukumu, atrašanās vietu un paziņojumu](timepoll_outcome.png)
 
 - **Paziņot**: pievieno cilvēkus, kurus uzaicini uz sanāksmi vai pasākumu.
 - **Tikšanās laiks**: izvēlies laiku, kas der vislabāk. Varianti izmanto [tava profila laika joslu](/en/user_manual/users/user_profile#time-zone).
@@ -64,3 +60,5 @@ Kad laika aptauja tiek slēgta, izvēlies labāko laiku un kopīgo secinājumu. 
 - **Paziņojums**: apkopo lēmumu un iekļauj jebkādus sanāksmes norādījumus.
 
 Secinājums fiksē izvēlēto laiku, tikšanās nosaukumu, ilgumu, atrašanās vietu un paziņojumu. Lai pieprasītu dalības apstiprinājumus, secinājumā izvēlies **Izveidot pasākumu**. Tas atver atsevišķu [pasākuma aptauju](/en/user_manual/polls/events) ar jau aizpildītu izvēlēto laiku un atrašanās vietu. Pieejamības atbildes paliek laika aptaujā; dalības atbildes pieder pasākumam.
+
+![Publicēts laika aptaujas secinājums, kurā redzams izvēlētais laiks, atrašanās vieta un poga Izveidot pasākumu](timepoll_calendar.png)

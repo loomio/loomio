@@ -6,7 +6,7 @@ The **Calendar** tab brings together your group’s upcoming Events, voting dead
 
 ![Group calendar in Month view](group_calendar.png)
 
-Calendar is off by default so groups that do not need it keep a simpler interface. Group admins can turn it on at any time under **Settings → Features** (see [Group features](/en/user_manual/groups#group-features)).
+Calendar is off by default so groups that do not need it keep a simpler interface. Group admins can turn it on at any time under **Settings → Features**.
 
 <!-- translation-section: views -->
 

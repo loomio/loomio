@@ -2,35 +2,35 @@
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: b92903034b9d9c32
   choose-one-useful-starting-point: 3748160afb2a813e
-  prepare-the-group-before-inviting-people: 96e39509e66d2dd6
+  prepare-the-group-before-inviting-people: e0620dc608b545f3
   decide-where-work-belongs: 6df86a2b4a493252
   decide-how-your-group-decides: '070778db73cc773a'
   if-your-process-is-already-established: 183cc5c3749aa061
   if-your-group-is-still-deciding: a904476177854545
-  invite-people: 13b0975bf35f4eb9
-  help-everyone-participate-once: 85db10c036887463
-  use-notifications-deliberately: 211294fd37495c09
-  complete-the-first-process: 292d9f11e19c9519
+  invite-people: 368defe86982f2b7
+  help-everyone-participate-once: fef68dd535e9e58a
+  use-notifications-deliberately: c200645b92659434
+  complete-the-first-process: 98e52f9f2e2811a6
 title: Introducer Loomio i din gruppe
 title_source: 4f1540fbaadc657b
 title_generated: 3ef7abe23e74af23
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   if-your-process-is-already-established: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -70,6 +70,8 @@ Giv folk et nyttigt og genkendeligt sted at komme til:
 - opret en øvelsesdiskussion, hvis medlemmerne vil have gavn af at afprøve kommentarer, reaktioner og afstemninger uden konsekvenser.
 
 Brug et foto af dig selv på din profil og organisationens logo til gruppen. Det hjælper folk med at genkende, hvem der inviterede dem, og hvilken organisation en e-mail handler om.
+
+![En forberedt gruppeside med coverillustration, beskrivelse, kategoritags og en fastgjort velkomsttråd](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -131,7 +133,7 @@ Hvis gruppen ikke er klar til at fastlægge alle regler, så aftal en foreløbig
 
 ## Inviter folk
 
-[Inviter folk](/en/user_manual/groups/inviting_people) med en kort, personlig besked, der forklarer:
+[Inviter folk](/en/user_manual/groups/member_management#send-invitations-via-email) med en kort, personlig besked, der forklarer:
 
 - hvorfor gruppen bruger Loomio;
 - hvad du beder dem om at gøre først;
@@ -139,6 +141,8 @@ Hvis gruppen ikke er klar til at fastlægge alle regler, så aftal en foreløbig
 - hvor de kan få hjælp.
 
 Du kan begynde med en lille gruppe personer, som aktivt vil afprøve processen, eller invitere hele gruppen, når alle skal deltage fra starten. Hav i begge tilfælde en diskussion klar til dem frem for at invitere folk ind i en tom gruppe.
+
+![Invitation af folk til en gruppe med en kort, personlig velkomstbesked](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -155,6 +159,8 @@ Bed folk om at:
 
 Medlemmer behøver ikke at oprette en adgangskode. De kan [logge ind via e-mail](/en/user_manual/users/signing_in), og de kan svare på e-mails fra diskussioner, hvor e-mailsvar er muligt, uden først at gå tilbage til tråden.
 
+![At stemme om et forslag og tilføje en kort begrundelse](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Brug notifikationer bevidst
@@ -166,6 +172,8 @@ Når du starter en diskussion, skal du give de personer besked, hvis input der e
 Hvis du opretter en diskussion og en afstemning sammen alene for at indhente stemmer, skal du undgå at sende en invitation til diskussionen umiddelbart efterfulgt af en invitation til afstemningen. Start enten diskussionen uden at give folk besked, og inviter dem via afstemningen, eller gennemfør en [selvstændig afstemning](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 Vis medlemmerne [indstillingerne for overblik og notifikationer](/en/user_manual/users/email_settings), især hvis de ikke forventer at besøge Loomio hver dag.
+
+![Notifikationsindstillinger for gruppe, der viser Kun overblik, Når jeg får besked og Al aktivitet](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -180,5 +188,7 @@ Den første proces bør vise hele forløbet:
 5. Offentliggør en [konklusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), der beskriver, hvad der blev besluttet, og hvad der nu skal ske.
 
 Konklusionen afslutter forløbet og skaber dokumentation, som medlemmerne kan vende tilbage til senere. Spørg bagefter, hvad der fungerede, tilpas processen, og vælg den næste tilbagevendende arbejdsopgave, der skal gennemføres i Loomio.
+
+![En offentliggjort konklusion, der afslutter forløbet for et forslag med en gennemgangsdato](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 Se [Træf beslutninger](/guides/making-decisions/) for et faciliteret forløb fra diskussion til beslutning. Se [Bedre møder](/guides/better-meetings/) og [Generalforsamlinger og formelle beslutninger](/guides/agms-and-resolutions/) for arbejdsgange til møder og formelle afstemninger.

@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: f39ac84c28169a92
-  choose-a-proposal-template: 8ad3e2546d737bdd
+  choose-a-proposal-template: e16173cfd84268d9
   other-proposal-templates: 02a81c60c085658a
   proposal-records: 3b6bb5f9a847b59a
 title: Förslag
 title_source: 834cfc1ee23734e1
 title_generated: f20b7a314ffa5eb2
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,7 +38,7 @@ Det här avsnittet hjälper dig att välja och använda Loomios standardmallar f
 | [Samtycke](consent/) | Är detta tryggt att prova, eller finns det en välgrundad invändning? | Gruppen fattar beslut genom samtycke |
 | [Konsensus](consensus/) | Hur ställer du dig till detta förslag? | Gruppen söker gemensam enighet |
 
-![](proposal_templates_list.png)
+![Väljare för förslagsmallar som visar Stämningskoll, Råd, Samtycke och Konsensus](proposal_templates_list.png)
 
 Välj den mall vars svarsalternativ passar den fråga du behöver få svar på. Varje mallsida beskriver när mallen passar, hur du ställer in den, röstningsformuläret och resultaten.
 

@@ -1,14 +1,14 @@
 ---
 title: Matrix
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: e3b7c4642d0d93a7
+  introduction: 22eb7d33410e56f6
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
 ---
@@ -29,9 +29,7 @@ Neste guia, usamos o Element.
 
 2. No seu grupo do Loomio, abra **Configurações**, selecione **Integrações de bate-papo** e adicione uma integração de bate-papo com o **Matrix**.
 
-   ![menu do bot do Matrix no Loomio](loomio-add-matrix-bot.png)
-
-   ![formulário do bot do Matrix no Loomio](loomio-matrix-bot-form.png)
+   ![Formulário de integração de bate-papo com o Matrix mostrando os campos de nome, URL do homeserver, token de acesso e ID da sala](loomio-matrix-bot-form.png)
 
 3. No Element, abra o menu da conta do bot e selecione **Todas as configurações**.
 

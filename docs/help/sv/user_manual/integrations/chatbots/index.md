@@ -1,26 +1,26 @@
 ---
 sections:
   introduction: 46c095b75ad63f90
-  what-it-looks-like-in-chat: f317dcdbffe349dc
+  what-it-looks-like-in-chat: 78614682ad80d1ef
   generate-a-webhook-url: ededdedfffbe6bcb
-  set-up-a-chat-integration: 5a727120f9967d49
-  invite-to-poll: ffa06cde4354b243
-  automatic-notifications: 21e1f83202af63e1
+  set-up-a-chat-integration: 5ebbcc602e331061
+  invite-to-poll: 611f636522ff3123
+  automatic-notifications: f7f9d1423c621f05
 generated:
   introduction: 313054417529044c
-  what-it-looks-like-in-chat: 777b6d1ded5d2b54
+  what-it-looks-like-in-chat: cd36698a2b998c03
   generate-a-webhook-url: 2f68570569c27c63
-  set-up-a-chat-integration: 46ecbc1664f14dea
-  invite-to-poll: e39d9b54c5ea5736
-  automatic-notifications: 3ae4dd6d9bdab01a
+  set-up-a-chat-integration: 4b8f506a0e468763
+  invite-to-poll: 8388d43118316918
+  automatic-notifications: e70cacc31e049266
 title: Chattintegrationer
 title_source: 0eca19d30c6d7d3c
 title_generated: 9bc178cbe44bc4ae
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/chatbots/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Du kan skicka notiser till ditt chattrum manuellt när du bjuder in personer til
 
 ## Så ser det ut i chatten
 
-![](chatbot_in_slack.png)
+![Exempel på en Loomio-notis som publicerats i en Slack-kanal](chatbot_in_slack.png)
 
 <!-- translation-section: generate-a-webhook-url -->
 
@@ -62,14 +62,9 @@ Du kan också ansluta andra tjänster som tar emot inkommande webhooks med HTML-
 Du måste vara gruppadmin för att lägga till eller redigera chattintegrationer.
 
 1. När du har konfigurerat din chattjänst (se ovan), öppna **Inställningar** på din gruppsida i Loomio och välj **Chattintegrationer**.
+2. Lägg till en ny chattintegration för din tjänst, ange ett namn (till exempel "All Hands Sailing Club chat") och klistra in webhook-URL:en.
 
-   ![](loomio-group-settings.png)
-
-   ![](loomio-settings-chatbots.png)
-
-2. Lägg till en ny chattintegration för din tjänst, ange ett namn (till exempel "Discord #general") och klistra in webhook-URL:en.
-
-   ![](loomio-chatbot-form.png)
+   ![Formuläret för chattintegrationer som visar namn, webhook-URL och kryssrutor för automatiska notiser](loomio-chatbot-form.png)
 
 3. Välj de händelser som du vill ska skickas automatiskt, eller lämna dem omarkerade om du bara vill skicka notiser manuellt. Spara sedan. Du kan ändra dessa inställningar när som helst.
 
@@ -79,18 +74,10 @@ Du måste vara gruppadmin för att lägga till eller redigera chattintegrationer
 
 För att meddela ditt chattrum om en omröstning eller diskussion, öppna den och välj **Bjud in** (eller en annan notisåtgärd som **Dela slutsatset**, **Påminn om att rösta** eller **Omröstningen har redigerats**). Välj din chattintegration i mottagarlistan och skicka notisen.
 
-![](invite_button_on_proposal.png)
-
-![](invite_to_vote_1.png)
-
-![](invite_to_vote_2.png)
-
-![](chatbot_in_slack.png)
+![Dialogrutan Hantera väljare med en chattintegration vald som mottagare och ett notismeddelande redo att skickas](invite_to_vote_2.png)
 
 <!-- translation-section: automatic-notifications -->
 
 ### Automatiska notiser
 
 För att skicka en notis varje gång en specifik händelse inträffar, redigera chattintegrationen och välj den händelsen.
-
-![](chatbot_enable_automatic_notifications.png)

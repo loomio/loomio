@@ -1,24 +1,24 @@
 ---
 title: Aloittaminen
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: eeb1208e54aac296
   how-loomio-works: 276776a0f68d5d5f
-  groups: e5657fde4e033774
-  discussions: a90721a69961c173
-  polls-and-proposals: 9e337005adeb91cd
+  groups: d47cc07448bf21ca
+  discussions: 71115ddfba0e7fd9
+  polls-and-proposals: 514e8a7babc1693c
   try-it-out: 6d9aa09643a54803
   how-people-use-loomio: 0c22d54eeca26da8
 title_source: 831d0f72d242b7d1
@@ -49,7 +49,7 @@ Loomiossa on kolme pääosaa: ryhmät, keskustelut ja kyselyt.
 
 Ryhmä on paikka, jossa organisaatio, tiimi tai yhteisö voi työskennellä yhdessä. Sen etusivu kertoo ryhmän tarkoituksesta ja sisältää linkit sen ketjuihin, kyselyihin, jäseniin, tiedostoihin, tehtäviin, kirjanmerkkeihin ja asetuksiin.
 
-![](orientation_group.png)
+![All Hands Sailing Club -ryhmän ylätunniste, kuvaus ja navigointikortit](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Ryhmä on paikka, jossa organisaatio, tiimi tai yhteisö voi työskennellä yhde
 
 Keskustelut kokoavat aiheeseen liittyvät tiedot ja ajatustenvaihdon yhteen. Ihmiset voivat jakaa kontekstia, kirjoittaa kommentteja ja vastauksia, reagoida sekä käyttää kyselyitä viedäkseen keskustelua kohti johtopäätöstä.
 
-![](orientation_discussion.png)
+![Winter Twilight Racing and On-Water Safety Protocol -keskustelu, jossa on konteksti ja kommentteja](orientation_discussion.png)
 
 Ajan myötä keskusteluista muodostuu haettava tietue ryhmäsi käsittelemistä tiedoista ja tekemistä päätöksistä.
 
@@ -67,7 +67,7 @@ Ajan myötä keskusteluista muodostuu haettava tietue ryhmäsi käsittelemistä 
 
 Kyselyt auttavat ryhmää selvittämään mieltymyksiä, keräämään neuvoja ja tekemään päätöksiä. Erilaiset kyselymallit tukevat erilaisia prosesseja. Ehdotus pyytää ihmisiä ottamaan kantaa ehdotettuun toimintatapaan ja antamaan perustelun vastaukselleen.
 
-![](orientation_proposal.png)
+![Regatan rahoitusehdotus, jossa näkyvät tiedot sekä Samaa mieltä-, Pidättäydyn- ja Eri mieltä -äänestysvaihtoehdot](orientation_proposal.png)
 
 Kyselyt voivat olla osa keskustelua, tai niitä voi järjestää erikseen ryhmän sivun **Kyselyt**-osiossa.
 

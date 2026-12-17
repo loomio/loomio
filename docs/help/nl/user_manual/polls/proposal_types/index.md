@@ -1,12 +1,12 @@
 ---
 title: Peilingen
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: d5806fc98aef3090
+  introduction: 21e2caa8d2815ab6
   simple-poll: e162902904f00767
   score-poll: 7e53dd247890c228
   dot-vote: 97bbedd0e1b5c8fc
@@ -30,6 +30,8 @@ title_generated: 70a5a9cd525d0591
 # Peilingen
 
 Peilingen verzamelen keuzes, scores, puntenverdelingen, rangschikkingen, beschikbaarheid of stemmen voor verkiezingen. Kies de stemmethode op basis van wat deelnemers moeten kunnen aangeven en hoe je het resultaat wilt gebruiken. Gebruik een [voorstel](/en/user_manual/polls/proposals/) wanneer mensen moeten reageren op een stelling of een voorgestelde aanpak.
+
+![Het tabblad Peilingen in de sjabloonkiezer met Kiezen, Beoordelen, Verdelen, Rangschikken, Tijdpeiling, Evenement en STV-verkiezing](poll_templates_list.png)
 
 | Wat je wilt doen | Methode | Hoe het resultaat werkt |
 | --- | --- | --- |

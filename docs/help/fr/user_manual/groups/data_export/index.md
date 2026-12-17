@@ -1,25 +1,23 @@
 ---
 title: Exportation des données
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 988679ffd3d29834
-  export-data: '024783a0614721d2'
+  introduction: c9b0e9850c4ed11f
+  export-data: 321428e867497678
   export-group-data-as-csv: c0845f09bff828f2
   export-group-data-as-html: 659fd5e14956b00e
   export-group-data-as-json: 4c2131f4518b7469
-  print-thread-to-pdf: 1a1d0598f4277ba1
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
 generated:
-  introduction: 1aafc394f80052d8
-  export-data: 406ae732f6e4d716
+  introduction: e0250cdd7de14f73
+  export-data: a4fa2e5a6cd051eb
   export-group-data-as-csv: f3d6f4b47c70e451
   export-group-data-as-html: 99026634c4d6b86a
   export-group-data-as-json: 01ce8a7bdeac82c2
-  print-thread-to-pdf: f8599de97c28e855
   import-your-group-data-on-another-loomio-server: 4e51f699094f70f8
 title_source: 29049648f87b87f5
 title_generated: 0221a14f9fad8a33
@@ -34,7 +32,7 @@ L’exportation des données du groupe vous permet de :
 - Télécharger les données des membres pour vérifier la composition du groupe.
 - Archiver ou analyser les fils, les commentaires et les sondages de votre groupe.
 - Ouvrir les résultats des sondages dans un tableur ou un script.
-- [Imprimer un fil ou un sondage, ou l’enregistrer au format PDF, pour vos archives.](#print-thread-to-pdf)
+- [Imprimer ou enregistrer un fil au format PDF ou Markdown](/en/user_manual/discussions/using_discussions#print) pour vos archives.
 - Transférer votre groupe, y compris ses utilisateurs, fils, sondages et fichiers, vers un autre serveur Loomio.
 
 Vous pouvez utiliser cette fonctionnalité pour passer du service d’hébergement de Loomio à un [serveur auto-hébergé](https://github.com/loomio/loomio). Si vous gérez votre propre serveur et souhaitez passer à l’hébergement géré de Loomio aux États-Unis, dans l’Union européenne ou en Australie, [contactez-nous](/contact).
@@ -47,7 +45,7 @@ Vous pouvez utiliser cette fonctionnalité pour passer du service d’hébergeme
 
 Seul un administrateur du groupe peut exporter les données du groupe. Ouvrez **Paramètres** sur la page du groupe et sélectionnez **Exporter les données de votre groupe**.
 
-![Action d’exportation des données du groupe sur la page des paramètres d’Oatmilk Cooperative](group_export_group_data.png)
+![Page d’exportation des données du groupe affichant les options de téléchargement CSV, HTML et JSON](group_export_group_data.png)
 
 Loomio prépare l’exportation en arrière-plan et vous envoie un lien de téléchargement par e-mail lorsqu’elle est prête. Le lien reste actif pendant une semaine.
 
@@ -84,14 +82,6 @@ L’exportation JSON ne comprend pas :
 - Les sous-groupes en attente de suppression
 - Les sondages anonymes qui ne sont pas encore clôturés
 - Les fils directs et les sondages qui n’appartiennent pas au groupe
-
-<!-- translation-section: print-thread-to-pdf -->
-
-## Imprimer un fil au format PDF
-
-Pour conserver une copie d’un fil dans vos archives, ouvrez son menu des actions et sélectionnez **Imprimer**. Loomio génère une page HTML contenant les commentaires, les sondages, les votes, les conclusions et la mise en forme du fil. Utilisez l’outil d’impression de votre navigateur pour l’imprimer ou l’enregistrer au format PDF, ou copiez le contenu dans un autre document.
-
-![Action d’impression de la discussion sur les bouteilles consignées](discussion_print_discussion.png#width-90)
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

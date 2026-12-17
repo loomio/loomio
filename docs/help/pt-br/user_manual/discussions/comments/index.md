@@ -1,38 +1,38 @@
 ---
 title: Comentários
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
   introduction: '09065cd966dd759c'
-  reading-comments: 2804dad52c91aca3
-  writing-a-comment: bb5c73b74d132614
-  mentioning-people: 9bb2c97436dfdb2b
-  replying-to-a-comment: 94881aeeea2dd484
-  reactions: a8452bef7d012db9
-  translating-comments: 01aa349a9089f52d
+  reading-comments: b288b3fb2d19b2d2
+  writing-a-comment: eac8ea03d6515923
+  mentioning-people: d47074ce21ff4550
+  replying-to-a-comment: '070597566fa89200'
+  reactions: a1d930e5b4dccd60
+  translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: 32582adec1903fef
-  copy-a-comment-link: 84cd4cdaa9ab0c84
-  view-notification-history: 36aa5fdd35851ea4
-  discard-restore-or-delete-a-comment: 751207a4a9e0f998
+  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  copy-a-comment-link: c9fb6b917e5bc5ba
+  view-notification-history: '04280888177283ca'
+  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
 generated:
   introduction: 127f378d46c533b7
-  reading-comments: 9f12120f248482b0
-  writing-a-comment: 5680107016993c74
-  mentioning-people: 858bab6b4eae0354
-  replying-to-a-comment: 5dbbf1119f321983
-  reactions: 736c5c7467de8770
-  translating-comments: 1b9bf1b0a812b91e
+  reading-comments: 3ae9b525560dcde6
+  writing-a-comment: 58078cd7cfc2767e
+  mentioning-people: 91740dce95df875c
+  replying-to-a-comment: 2af50796524bf093
+  reactions: 9cae74dd1ebdb431
+  translating-comments: 943f88eea061e32f
   comment-actions: b3c280574f0a9d7b
   add-a-comment-to-jump-to: 91ae8603d97b0c96
-  edit-a-comment-and-view-changes: 58009c02454f9a6e
-  copy-a-comment-link: e7df80e1cd93dfae
-  view-notification-history: 78f56507234b49fc
-  discard-restore-or-delete-a-comment: '083dcea7fc20f915'
+  edit-a-comment-and-view-changes: 1693ff0c8c23d229
+  copy-a-comment-link: dfc4825aecd2e02c
+  view-notification-history: 3426e4845cf6d948
+  discard-restore-or-delete-a-comment: d50be6beebc1f791
 title_source: 355f79f29d7d3c2d
 title_generated: 485067ce7d940f97
 ---
@@ -51,7 +51,7 @@ As conversas abrem no contexto da discussão. Na barra lateral direita, em **Pul
 
 Os comentários não lidos têm uma etiqueta azul **novo** ao lado do horário de publicação.
 
-![](../using_discussions/thread_unread_comments.png)
+![Comentários não lidos marcados com uma etiqueta azul novo em uma conversa de clube](../using_discussions/thread_unread_comments.png)
 
 <!-- translation-section: writing-a-comment -->
 
@@ -61,23 +61,15 @@ Escreva um comentário para participar da conversa. Outros participantes podem r
 
 Selecione **Publicar comentário** para publicá-lo.
 
-![](../using_discussions/comment.png)
-
 Todas as ferramentas de [Formatar texto e anexar arquivos](/en/user_manual/discussions/formatting/) estão disponíveis ao escrever comentários.
 
 <!-- translation-section: mentioning-people -->
 
 ## Mencionar pessoas
 
-Digite **@**, comece a digitar o nome de uma pessoa e selecione essa pessoa na lista. Mencionar alguém notifica a pessoa imediatamente para pedir sua atenção ou uma resposta.
+Digite **@**, comece a digitar o nome de uma pessoa ou o nome do grupo e selecione na lista. Mencionar alguém notifica a pessoa imediatamente para pedir sua atenção ou uma resposta; mencionar o grupo notifica todas as pessoas do grupo.
 
-![Menção a Samira Patel em um comentário](../notifying_people/comment_mention.png)
-
-Para notificar todas as pessoas do grupo, digite **@**, comece a digitar o nome do grupo e selecione o grupo na lista.
-
-![Busca por Oatmilk Cooperative ao escrever uma menção ao grupo](../notifying_people/mentioning_group_1.png)
-
-![Oatmilk Cooperative selecionado como menção ao grupo](../notifying_people/mentioning_group_2.png)
+![Editor de comentário com um membro mencionado e o menu de preenchimento automático de menção ao grupo aberto](../notifying_people/comment_mention.png)
 
 Mencionar alguém não dá a essa pessoa acesso à conversa. Use **Convidar pessoas** na barra lateral da conversa se a pessoa ainda não for membro da conversa.
 
@@ -89,7 +81,7 @@ Você também pode digitar **@** para criar um link direto para uma conversa, t�
 
 Selecione **Responder** abaixo de um comentário para responder a ele. O Loomio preenche a resposta com uma @menção ao autor do comentário para que essa pessoa receba uma notificação quando você publicar. Remova a menção se não quiser notificar essa pessoa.
 
-![](../using_discussions/comment_reply.png)
+![Formulário de resposta integrado abaixo de um comentário com o autor já preenchido como menção](../using_discussions/comment_reply.png)
 
 Você também pode responder ao seu próprio comentário para adicionar uma continuação abaixo dele.
 
@@ -101,19 +93,15 @@ Se um email do Loomio informar que você pode responder por email, sua resposta 
 
 Selecione o ícone com o rosto sorridente para reagir com um emoji. As reações notificam o autor do comentário no Loomio sem enviar um email.
 
-![](../using_discussions/reaction.png)
+![Seletor de reações com emoji aberto em um comentário](../using_discussions/reaction.png)
 
 <!-- translation-section: translating-comments -->
 
 ## Traduzir comentários
 
-Quando um comentário é escrito em um idioma diferente do seu, o botão **Traduzir** aparece abaixo dele.
+Quando um comentário é escrito em um idioma diferente do seu, o botão **Traduzir** aparece abaixo dele. Selecione **Traduzir** para ler o comentário no seu idioma ou selecione **Original** para voltar ao texto original.
 
-![](../using_discussions/comment_translate.png)
-
-Selecione **Traduzir** para ler o comentário no seu idioma.
-
-![](../using_discussions/comment_translated.png)
+![Comentário traduzido com o botão Original visível](../using_discussions/comment_translated.png)
 
 <!-- translation-section: comment-actions -->
 
@@ -143,17 +131,9 @@ Você pode editar um comentário quando:
 - você o escreveu e o grupo permite que os membros editem seus próprios comentários; ou
 - você é admin do grupo e a opção **Os administradores podem editar os comentários dos membros** está ativada em [Permissões do grupo](/en/user_manual/groups/settings/permissions).
 
-Selecione **Editar** abaixo de um comentário para atualizá-lo.
+Selecione **Editar** abaixo de um comentário para atualizá-lo. Os comentários editados exibem um link **Editado** abaixo deles; selecione **Editado** para ver o histórico de revisões. Os destaques em vermelho mostram o texto removido e os destaques em verde mostram o texto adicionado. O Loomio registra quem fez cada edição e quando.
 
-![](../using_discussions/comment_edit.png)
-
-Os comentários editados exibem um link **Editado** abaixo deles.
-
-![](../using_discussions/comment_show_edits.png)
-
-Selecione **Editado** para ver o histórico de edições. Os destaques em vermelho mostram o texto removido e os destaques em verde mostram o texto adicionado. O Loomio registra quem fez cada edição e quando.
-
-![](../using_discussions/comment_edits.png)
+![Janela do histórico de revisões do comentário destacando o texto removido e adicionado](../using_discussions/comment_edits.png)
 
 <!-- translation-section: copy-a-comment-link -->
 
@@ -161,19 +141,13 @@ Selecione **Editado** para ver o histórico de edições. Os destaques em vermel
 
 Selecione **Copiar link** para copiar a URL direta do comentário e poder criar um link para ele em outro lugar.
 
-![](../using_discussions/comment_copy_link.png)
-
 <!-- translation-section: view-notification-history -->
 
 ### Ver o histórico de notificações
 
-Abra o menu de três pontos (**⋯**) ao lado de um comentário e selecione **Histórico de notificações**.
+Abra o menu de três pontos (**⋯**) ao lado de um comentário e selecione **Histórico de notificações** para ver quem recebeu uma notificação sobre o comentário, quando cada notificação foi enviada e se foi lida, quando essa informação está disponível.
 
-![Histórico de notificações no menu de ações de um comentário](../notifying_people/comment_notification_history.png)
-
-O histórico de notificações mostra quem recebeu uma notificação sobre o comentário, quando cada notificação foi enviada e se foi lida, quando essa informação está disponível.
-
-![Histórico de notificações de um comentário que menciona Samira Patel](../notifying_people/comment_notification_example.png)
+![Histórico de notificações de um comentário que menciona um membro do clube](../notifying_people/comment_notification_example.png)
 
 <!-- translation-section: discard-restore-or-delete-a-comment -->
 
@@ -181,13 +155,9 @@ O histórico de notificações mostra quem recebeu uma notificação sobre o com
 
 Descartar um comentário oculta seu conteúdo na conversa, mas deixa um marcador para que ele possa ser restaurado depois. Você pode descartar seus próprios comentários pelo menu de três pontos (**⋯**), selecionando **Descartar**. Os admins do grupo podem descartar qualquer comentário.
 
-![](../using_discussions/comment_discard.png)
-
 **Restaurar um comentário**
 
 Um comentário descartado aparece como **Item removido**. Abra o menu de três pontos (**⋯**) desse item e selecione **Restaurar** para recuperá-lo.
-
-![](../using_discussions/comment_restore.png)
 
 **Excluir um comentário**
 
@@ -195,12 +165,4 @@ Excluir um comentário remove-o permanentemente, e essa ação não pode ser des
 
 Os admins do grupo podem excluir qualquer comentário descartado. Os membros podem excluir permanentemente seus próprios comentários descartados quando **Os membros podem excluir seus próprios comentários** estiver ativado em [Permissões do grupo](/en/user_manual/groups/settings/permissions).
 
-![](../using_discussions/permissions_delete_comment.png)
-
-Abra o menu de três pontos (**⋯**) de um item com o rótulo **Item removido** e selecione **Deletar**.
-
-![](../using_discussions/comment_delete.png)
-
-Confirme a exclusão permanente na mensagem de confirmação.
-
-![](../using_discussions/comment_delete_message.png)
+Abra o menu de três pontos (**⋯**) de um item com o rótulo **Item removido**, selecione **Deletar** e confirme a exclusão permanente.

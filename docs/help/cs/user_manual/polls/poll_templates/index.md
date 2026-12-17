@@ -2,38 +2,38 @@
 sections:
   introduction: 6faf3959a24d633a
   create-a-poll-template: 0fafc6275b6c9153
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  edit-a-default-template: 6f1e7050d20ed373
-  configure-the-template: 5fdb36299dd771b8
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  edit-a-default-template: 1b5ee9581264bcc9
+  configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
+  manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
   introduction: ceeaf286003c757f
   create-a-poll-template: a5e76f7705f88034
-  save-a-poll-as-a-template: 123bcf24c4ca5a5c
-  start-a-new-template: 8cfbf920467916e9
-  edit-a-default-template: 351bd3b0ff65bfb9
-  configure-the-template: 7695705e59f67a9e
+  save-a-poll-as-a-template: 1404c99b65c2e9fa
+  start-a-new-template: 0dd40bf28a821023
+  edit-a-default-template: cd8a62840c1e00ed
+  configure-the-template: 10540b2f7520b31f
   template-title-subtitle-and-help: 7bf7964476059aaa
   voting-method: bddedee55d42f806
   example-title-details-and-tags: 15cc3397a149c8db
-  response-options: 64a3a4bee4e17e0a
+  response-options: c8f6d9fe501713cd
   duration-and-settings: d27cd315ece25442
-  manage-the-template-list: 78ccea94dedd4402
+  manage-the-template-list: 22f67518b1b5edf3
   who-can-manage-templates: 742bffff744a1f55
 title: Šablony anket
 title_source: 114cca246e357304
 title_generated: 53fa2422dfcd7b29
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -59,8 +59,6 @@ Při zahajování hlasování vyber kartu **Návrh** nebo **Anketa** a zvol šab
 
 Pokud chceš znovu použít existující návrh nebo anketu, otevři nabídku akcí a vyber **Uložit jako šablonu**.
 
-![Návrh s otevřenou nabídkou akcí a zvýrazněnou volbou Uložit jako šablonu](save_as_template.png)
-
 Termíny hlasování, hlasující, hlasy, výsledky ani závěr ankety se do šablony neukládají.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ Termíny hlasování, hlasující, hlasy, výsledky ani závěr ankety se do ša
 
 Otevři seznam šablon a vyber **Nová šablona**. Začni ukázkovou nebo prázdnou šablonou a pak vyber skupinu, která ji bude používat.
 
-![](proposal_template_setting.png)
+![Seznam šablon anket se zvýrazněným tlačítkem Nová šablona](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,17 +75,15 @@ Otevři seznam šablon a vyber **Nová šablona**. Začni ukázkovou nebo prázd
 
 Pokud chceš přizpůsobit výchozí šablonu, například **Souhlas**, otevři její nabídku akcí a vyber **Upravit šablonu**. Tato možnost je dostupná správcům skupiny. Uložením se vytvoří vlastní šablona pro tvou skupinu a výchozí verze se skryje ze seznamu jejích šablon.
 
-![Výchozí šablona Souhlas s viditelnou akcí Upravit šablonu](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Nastavení šablony
 
 Zadej název a podtitul šablony, které popisují, kdy ji použít. Uprav ostatní pole tak, aby byla šablona připravená k opakovanému použití, a pak vyber **Uložit šablonu**. Šablona se pak zobrazí při vytváření nového návrhu nebo ankety.
 
-[![Celý formulář šablony procesu souhlasu se změnou pravidel](poll_template_new.png)](poll_template_new.png)
+![Formulář šablony ankety Návrh na financování regaty s názvem, podtitulem, textem nápovědy a metodou hlasování](poll_template_new.png)
 
-U samostatných anket nastavení **Přílohy mohou přidávat pouze správci** omezuje přidávání nových souborů a obrázků vložených do textu (včetně odpovědí a reakcí) na správce vlákna a správce skupiny. Ankety v existujícím vlákně se řídí nastavením příloh daného vlákna. Změna šablony ovlivní pouze budoucí ankety.
+U samostatných anket nastavení **Přílohy mohou přidávat jen správci** omezuje přidávání nových souborů a obrázků vložených do textu (včetně odpovědí a reakcí) na správce vlákna a správce skupiny. Ankety v existujícím vlákně se řídí nastavením příloh daného vlákna. Změna šablony ovlivní pouze budoucí ankety.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -126,9 +122,7 @@ Metody jako Návrh a Výběr umožňují nastavit možnosti odpovědí. Vyber ik
 - **Název možnosti**: krátký popisek odpovědi;
 - **Ikona**: její vizuální označení;
 - **Význam**: co vyjadřuje výběr dané možnosti; a
-- **Otázka k důvodu hlasu**: otázka, která se zobrazí při vysvětlování hlasu.
-
-![](poll_type_edit_option.png)
+- **Otázka k důvodu**: otázka, která se zobrazí při vysvětlování hlasu.
 
 Definuj možnosti tak, aby je účastníci dokázali rozlišit bez dohadování. Významy mají odpovídat pravidlům rozhodování, která tvá skupina skutečně používá.
 
@@ -151,7 +145,7 @@ V nabídce akcí vedle šablony můžeš:
 - **Skrýt** ji před lidmi, kteří zahajují hlasování; nebo
 - **Smazat** vlastní šablonu, která už není potřeba.
 
-![Seznam šablon skupiny s otevřenou nabídkou akcí šablony procesu souhlasu se změnou pravidel](template_manage.png)
+![Seznam šablon skupiny s otevřenou nabídkou akcí šablony Návrh na financování regaty](template_manage.png)
 
 Vyber **Zobrazit skryté šablony**, pokud chceš skryté šablony zkontrolovat nebo obnovit. Výchozí šablony můžeš pro svou skupinu skrýt nebo přizpůsobit, ale nemůžeš je smazat.
 

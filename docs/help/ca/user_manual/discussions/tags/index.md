@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
   template-tags: 3ddcc6c204aa843f
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: dee8d585b264466f
-  apply-tags: 74674eecb4e19cd8
-  create-tags: 7adc07cc60f9f502
+  introduction: a203981ced42dcf2
+  apply-tags: 499ea3ed12208794
+  create-tags: 56ada0d6ad998559
   template-tags: 7291e39dc182115f
-  edit-tags: 8dc95aced8a8272d
-  edit-tag-in-thread-or-poll: 6d5099057e431813
+  edit-tags: 6967f985b3b020fe
+  edit-tag-in-thread-or-poll: de744851f321a682
   tag-contributions: 0de0003978d7c2a0
   find-tagged-contributions: 403c041fca4b010e
   global-search: 2a73dcce26359b5a
 title: Etiquetes de categoria
 title_source: c86f6830bf302394
 title_generated: 435611b8748f1469
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Les etiquetes pertanyen a tota l'organització. Una etiqueta creada en un grup p
 
 A **Tots els grups** o a la pàgina d'un grup, selecciona **Etiquetes** damunt de la llista de fils, enquestes o tasques i tria una etiqueta per mostrar els elements que la tenen. Escriu al camp de filtre per cercar en una llista llarga.
 
-![](tags_view.png)
+![Menú de filtre Etiquetes del grup que mostra les etiquetes d'All Hands Sailing Club i Edita les etiquetes](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ A **Tots els grups** o a la pàgina d'un grup, selecciona **Etiquetes** damunt d
 
 Pots etiquetar les teves discussions, enquestes, conclusions i comentaris. Els admins del grup, els admins del fil i les persones amb permís per editar el context de la discussió poden etiquetar qualsevol element d'un fil desbloquejat. Als fils directes, tots els participants poden etiquetar qualsevol element.
 
-Quan iniciïs un fil o una enquesta, selecciona el camp **Etiquetes** i tria una o més etiquetes.
-
-![](tags_add_new.png)
-
-Comença a escriure per filtrar la llista. Torna a seleccionar una etiqueta, o selecciona **×** a l'etiqueta, per eliminar-la.
+Quan iniciïs un fil o una enquesta, selecciona el camp **Etiquetes** i tria una o més etiquetes. Comença a escriure per filtrar la llista. Torna a seleccionar una etiqueta, o selecciona **×** a l'etiqueta, per eliminar-la.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ Qui pot crear etiquetes depèn dels rols i permisos del grup:
 
 Per crear una etiqueta quan iniciïs un fil o una enquesta, escriu-ne el nom al camp **Etiquetes** i prem Retorn.
 
-![crea una etiqueta nova](tags_create_new.png)
+![Afegint una etiqueta del club i escrivint una nova etiqueta Boatyard al camp Etiquetes](tags_create_new.png)
 
-![etiqueta nova creada](tags_created_new.png)
-
-Fes servir noms curts i fàcils de reconèixer, com ara Finances, Governança, Embalatge o Col·laboracions amb cafeteries.
+Fes servir noms curts i fàcils de reconèixer, com ara Finances, Governança, Regates o Flota del club.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Només els admins del grup principal poden canviar el nom o el color de les etiq
 
 A la pàgina del grup, obre **Etiquetes** i selecciona **Edita les etiquetes**, o obre **Configuració** i selecciona **Etiquetes de categoria**.
 
-![edita les etiquetes de categoria](tags_edit_new.png)
+Selecciona la icona del llapis al costat d'una etiqueta per canviar-ne el nom o triar un color i, a continuació, selecciona **Desa**.
 
-Selecciona la icona del llapis al costat d'una etiqueta per editar-la.
-
-![edita les etiquetes de categoria](tags_edit_new_pencil.png)
-
-Canvia el nom de l'etiqueta o tria un color i, a continuació, selecciona **Desa**.
-
-![edita el color de l'etiqueta](tags_edit_name.png)
+![Finestra modal de gestió d'etiquetes de categoria editant el nom i el color d'una etiqueta](tags_edit_name.png)
 
 Per fusionar una etiqueta amb una altra, selecciona la icona de fusió al seu costat i tria l'etiqueta que vols conservar. Tots els elements amb l'etiqueta antiga passen a tenir l'etiqueta triada.
 
 Per eliminar una etiqueta, selecciona **Elimina** (o la icona de la paperera). Això elimina l'etiqueta de totes les discussions, enquestes, conclusions i comentaris de l'organització.
-
-![elimina una etiqueta](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Selecciona etiquetes per afegir-les o eliminar-les. Els canvis es desen immediat
 
 El selector mostra les etiquetes utilitzades al grup actual, les etiquetes de l'organització que no s'hi utilitzen i les etiquetes seleccionades de l'element. En una organització amb diversos grups, selecciona **Mostra etiquetes d'altres grups** per incloure les etiquetes utilitzades només en altres grups, o **Mostra les etiquetes utilitzades en aquest grup** per tornar a reduir la llista.
 
-![edita les etiquetes d'un fil](tags_thread_edit.png)
+![Selector d'etiquetes en línia obert a la capçalera d'un fil](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

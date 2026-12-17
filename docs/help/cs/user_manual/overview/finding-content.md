@@ -1,30 +1,30 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 532428c83f69a25b
-  search: babc6354ac96ac0f
-  search-tips: 0f05c106f5a358a8
+  search: 7a44378f620c5ee7
+  search-tips: d8fd5a0c1d8efc60
   filter-discussions: 889113709202cee5
-  category-tags: 738d02dffa5f1ee1
+  category-tags: 8a39b6e6eff839eb
   unread-discussions: 8b13d3668f92d14e
   polls-awaiting-your-vote: 5f98f8c4ce9297d1
   bookmarks: 21dce54e9ac16b0c
 title: Hledání obsahu
 title_source: 11acd4c6010fc176
 title_generated: c7f961d44d86dc80
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,16 +37,14 @@ Loomio nabízí několik způsobů, jak najít diskuse a rozhodnutí napříč t
 
 ## Hledání
 
-![](search_button.png)
+Vyber ikonu **Hledat** na liště filtrů na stránce **Všechny skupiny**, na stránce kterékoli skupiny nebo na profilové stránce konkrétní osoby a hledej přímo na stránce bez jejího opuštění. Zadej slovo nebo slovní spojení — například **regata** — a zvýrazněné výsledky se zobrazí přímo v seznamu. Výběrem **×** (nebo stisknutím klávesy Escape) hledání zavřeš a vrátíš se k úplnému seznamu.
 
-Vyber ikonu **Hledat** na liště filtrů na stránce **Všechny skupiny**, na stránce kterékoli skupiny nebo na profilové stránce konkrétní osoby a hledej přímo na stránce, aniž bys ji opouštěl. Zadej slovo nebo slovní spojení — například **láhev** — a zvýrazněné výsledky se zobrazí přímo v seznamu. Výběrem **×** (nebo stisknutím klávesy Escape) hledání zavřeš a vrátíš se k úplnému seznamu.
-
-![](search_strategy.png)
+![Výsledky hledání přímo na stránce se zvýrazněnými shodami pro výraz regata napříč vlákny skupiny](search_strategy.png)
 
 Hledání se řídí aktuální stránkou a nastavenými filtry:
 
-- Na stránce **Všechny skupiny** hledání zahrnuje všechny skupiny a přímé diskuse, ke kterým máš přístup (nebo pouze **Přímá** vlákna, pokud je tento filtr aktivní).
-- Na stránce skupiny hledání zahrnuje danou skupinu a zohledňuje tvůj výběr **Podskupin**.
+- Na stránce **Všechny skupiny** hledání zahrnuje všechny skupiny a přímé diskuse, ke kterým máš přístup (nebo pouze **Přímá vlákna**, pokud je tento filtr aktivní).
+- Na stránce skupiny hledání zahrnuje danou skupinu a zohledňuje tvůj výběr ve filtru **Podskupiny**.
 - Na profilové stránce konkrétní osoby hledání zahrnuje její viditelnou aktivitu, vlákna nebo ankety a zohledňuje vybranou skupinu.
 
 Hledání na stránce **Vlákna** nebo **Aktivita** prohledává názvy diskusí, kontext, komentáře, ankety, hlasy a závěry. Hledání na stránce **Ankety** prohledává ankety.
@@ -56,10 +54,10 @@ Hledání na stránce **Vlákna** nebo **Aktivita** prohledává názvy diskusí
 ### Tipy pro hledání
 
 - Začni jedním nebo dvěma konkrétními slovy z názvu nebo obsahu.
-- Hledání porovnává začátky slov, takže část slova, například **láh**, může najít slovo **láhev**.
+- Hledání porovnává začátky slov, takže část slova, například **regat**, může najít slovo **regata**.
 - Pokud dotaz vrátí málo výsledků, hledání si poradí i s drobnými překlepy.
-- Kombinuj hledání s filtry **Podskupiny**, **Přímá** nebo **Štítky** na liště filtrů nebo použij nabídku typu obsahu (**Veškerý obsah**, **Vlákna**, **Komentáře**, **Ankety**, **Hlasy**, **Závěry**), která se zobrazí při hledání.
-- Výsledky jsou ve výchozím nastavení seřazené od **Nejnovějších**. Pomocí nabídky řazení pod výsledky přepni na **Nejlepší shodu** nebo **Nejstarší**.
+- Kombinuj hledání s filtry **Podskupiny**, **Přímá vlákna** nebo **Štítky** na liště filtrů nebo použij nabídku typu obsahu (**Veškerý obsah**, **Vlákna**, **Komentáře**, **Ankety**, **Hlasy**, **Závěry**), která se zobrazí při hledání.
+- Výsledky jsou ve výchozím nastavení seřazené podle možnosti **Nejnovější**. Pomocí nabídky řazení pod výsledky přepni na možnost **Nejlepší shoda** nebo **Nejstarší**.
 
 <!-- translation-section: filter-discussions -->
 
@@ -73,7 +71,7 @@ Na stránce **Vlákna** ve skupině můžeš filtrovat vlákna podle stavu uzam�
 
 Štítky seskupují související diskuse, ankety, závěry a komentáře pod názvy, které si zvolí tvoje skupina, například podle projektu, týmu nebo oblasti práce.
 
-![](tags.png)
+![Rozbalovací nabídka filtru štítků kategorií se seznamem štítků All Hands Sailing Club](tags.png)
 
 Na stránce **Vlákna**, **Ankety** nebo **Úkoly** vyber štítek a zobrazí se položky s tímto štítkem. V diskusi vyber štítek v postranním panelu a zobrazí se odpovídající komentáře, ankety nebo závěry spolu s položkami, na které odpovídají.
 

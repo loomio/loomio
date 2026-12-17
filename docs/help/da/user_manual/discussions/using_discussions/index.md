@@ -1,53 +1,51 @@
 ---
 sections:
   introduction: f04bfcfd5d767c24
-  thread-anatomy: 8c8f6393917dc4e4
-  discussion-context: 82cfa27c1c3e6161
-  notify-people-about-context-changes: 89165c012a1a710e
-  navigation: d407d6a14fe4ba30
+  thread-anatomy: 4faed23bcbb87d83
+  discussion-context: 618e73dc73c11ff4
+  notify-people-about-context-changes: 4742a1773412e7ab
+  navigation: 6e0afb64268e0910
   notifications-and-members: 21bb3b5d392c31c2
-  email-notifications-for-this-thread: 3815be85f7e40239
+  email-notifications-for-this-thread: a24de41ee093fc34
   invite-people: 4759f5db4b8b6c31
-  seen-by: 881b42cd1a2fed4d
+  seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: 9e1723af3ef1c96f
-  actions: 2a239569629d46a9
-  print: b626084908f85a8c
-  markdown: f6468648c2fd6b91
-  pin-or-unpin-a-thread: 25265a99d3883d8f
-  move-a-thread: 4d7231526110d371
+  thread-settings-and-display: e61dd99c32d53f96
+  actions: 22746686ff95df3c
+  print: f6630386810b976f
+  markdown: e253021cb31612fb
+  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
+  move-a-thread: 5ba69aa1ab40356a
   lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: afd0742cbbb13eea
+  delete-a-thread: 6f5d63ebb8840a92
 generated:
   introduction: cdfb494e8ab112af
-  thread-anatomy: 8c6eefa4264bc6ee
-  discussion-context: a75e0de603926b10
-  notify-people-about-context-changes: 21e5b4de2a032838
-  navigation: 8c14b1ab4cb47c5f
+  thread-anatomy: 34c58517635aed94
+  discussion-context: 2b3d92048de2126f
+  notify-people-about-context-changes: 523dff7836208b87
+  navigation: 97620effb41df1b7
   notifications-and-members: c464268077bf68bb
-  email-notifications-for-this-thread: cb22ed53f068441f
+  email-notifications-for-this-thread: b9e7cad7866e3c50
   invite-people: eab434b227576932
-  seen-by: 444683230418f487
+  seen-by: a24f29a60c7c78a1
   notified: 909b6d8f91129e22
-  thread-settings-and-display: 541bd7d975d28afa
-  actions: ba9407fc184ed246
-  print: 3077cdd00df0dd1a
-  markdown: f4d6d18657f3a363
-  pin-or-unpin-a-thread: 4111ccc3a33faf65
-  move-a-thread: 64fc8c797b92c1b0
+  thread-settings-and-display: 8d4fb3244abffe93
+  actions: 492ecb14ee1218c3
+  print: b9ba87f1e6910856
+  markdown: bfcd548680327c49
+  pin-or-unpin-a-thread: a4df3e07b8c23b47
+  move-a-thread: e643a00adc21f495
   lock-or-unlock-a-thread: 9262fa3b47e4d5d1
-  delete-a-thread: d4924176a29635ed
+  delete-a-thread: 06b9e1576ad1b19b
 title: Brug af tråde
 title_source: 99e2d1eb313f35c4
 title_generated: ed5f8eb33af21be4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 needs_review:
-  thread-settings-and-display: use "Valg" instead of "Vælge" for "Choose"
-  markdown: check the interface label "**Enig**" for "**Agree**"
-  pin-or-unpin-a-thread: use "fastgør" instead of "pin" for "pin"
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  markdown: check the interface label "**Enig**" for "**Agree**"; check the interface label "**Enig**" for "**Agree**"
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -63,7 +61,7 @@ En diskussion samler sin kontekst, kommentarer, afstemninger og konklusioner i �
 
 En typisk tråd ser sådan ud:
 
-![](thread_navigation.png)
+![Tråden Regatta Funding Approval, der viser titel, tags, kontekst, budgettabel, kommentarer, forslag og højre sidepanel](thread_navigation.png)
 
 De vigtigste dele af en tråd er:
 
@@ -80,13 +78,9 @@ De vigtigste dele af en tråd er:
 
 **Konteksten** bliver øverst i tråden og sætter rammen for samtalen eller beslutningen.
 
-![](thread_context.png)
-
 Du skriver konteksten, når du starter en diskussion, og kan opdatere den med blyantikonet (**Rediger**). Efterhånden som samtalen skrider frem, kan du opdatere konteksten med nye baggrundsoplysninger, en dagsorden eller den endelige konklusion.
 
 Formateringslinjen under tekstfeltet lader dig formatere tekst, vedhæfte filer, indsætte billeder og indlejre videoer. Se [Formatér tekst og vedhæft filer](/en/user_manual/discussions/formatting/).
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -97,8 +91,6 @@ Når du redigerer konteksten, kan du bruge **Hvad er ændret?** til at opsummere
 ![Redigering af en diskussions kontekst med en opsummering af ændringen og modtagere af notifikationer](../notifying_people/thread_editcontext.png)
 
 Tråden registrerer, at du har redigeret konteksten, og de personer, du giver besked, modtager din opsummering.
-
-![Et indlæg i en tråd, der viser, at diskussionens kontekst blev redigeret](../notifying_people/thread_edit_comment.png)
 
 <!-- translation-section: navigation -->
 
@@ -114,7 +106,7 @@ Sektionen **Gå til** i højre sidepanel hjælper dig med at navigere i en tråd
 
 Kommentarer med en `H1`–`H3`-overskrift, afstemninger og forslag vises automatisk som links til milepæle. Vælg et hvilket som helst element i **Gå til** for at gå direkte til det.
 
-![](thread_timeline_1.png)
+![Gå til-navigation i højre sidepanel, der viser overskrifter, milepæle og ulæst aktivitet](thread_timeline_1.png)
 
 Når du skriver en kommentar, opretter en afstemning, afgiver en stemme eller deler en konklusion, markerer Loomio dit eget element som læst.
 
@@ -130,8 +122,6 @@ I højre sidepanel kan du styre dine e-mailnotifikationer for tråden og se, hve
 
 Vælg din aktuelle notifikationsindstilling for at vælge, om Loomio skal sende dig e-mails om al aktivitet, kun aktivitet, hvor du specifikt får besked, eller ingen aktivitet. Hvis du vælger al aktivitet, kan du modtage mange e-mails i en aktiv tråd.
 
-![E-mail ved notifikation valgt i diskussionens sidepanel](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### Inviter folk
@@ -144,9 +134,7 @@ Vælg **Inviter folk** i højre sidepanel for at invitere personer eller give de
 
 **Set af** viser, hvem der har åbnet tråden, og hvornår. Brug det til at kontrollere, om centrale personer har set vigtige oplysninger.
 
-![Set af og Meddelt i sektionen med trådens medlemmer](../notifying_people/thread_engagement.png)
-
-![Vinduet Set af med en liste over trådens medlemmer](../notifying_people/thread_seenby.png)
+![Vinduet Set af med en liste over klubmedlemmer, der har læst tråden](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -162,9 +150,7 @@ Vælg **Inviter folk** i højre sidepanel for at invitere personer eller give de
 
 ## Trådindstillinger
 
-Trådadmins og gruppeadmins kan vælge **Trådindstillinger** for at styre, hvordan svar vises, og angive andre indstillinger for diskussionen.
-
-![](thread_display.png)
+Trådadmins og gruppeadmins kan åbne **Trådindstillinger** for at styre, hvordan svar vises, og angive andre indstillinger for diskussionen.
 
 ![Trådindstillinger med layout, afstemningsbegrænsninger, tilladelser til vedhæftninger og en længdegrænse for kommentarer](thread_layout_options.png)
 
@@ -196,23 +182,17 @@ Højre sidepanel viser handlinger for hele tråden. Nogle handlinger vises også
 
 De handlinger, du ser, afhænger af dine tilladelser. Gruppens administratorer kan administrere tråde, og gruppeindstillingerne kan give medlemmer adgang til nogle administrationshandlinger. Se [Gruppetilladelser](/en/user_manual/groups/settings/permissions).
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### Print
 
 Vælg **Print** for at åbne en printvenlig visning af tråden. Brug browserens udskriftsdialog til at gemme den som PDF.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 Vælg **Markdown** for at eksportere tråden som struktureret Markdown. Vælg **Kopiér Markdown** for at kopiere den til udklipsholderen, eller **Download Markdown** for at gemme en `.md`-fil til mødereferater, arkiver, dokumenter eller AI-værktøjer.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 Eksporten begynder med YAML-metadata, der angiver trådens nøgle, URL, gruppe, datoer og tags. Derefter følger diskussionens kontekst og alle kommentarer, afstemninger, stemmer og konklusioner i trådens rækkefølge. Hver afstemning vises som et afsnit, og kommentarer, stemmer og konklusioner vises som blokcitater med forfatter, tidsstempel, indlægsnummer og reaktioner.
 
@@ -222,64 +202,58 @@ For eksempel giver en diskussion med en kommentar, reaktioner, et forslag, to st
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 Overskrifter og etiketter vises på det sprog, du har valgt. Deltagernes indhold forbliver på originalsproget.
@@ -294,8 +268,6 @@ Fastgjorte tråde bliver øverst på gruppesiden. Grupper fastgør ofte velkomst
 
 Vælg **Frigør tråd** for at lade tråden følge den normale rækkefølge efter aktivitet igen.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### Flyt en tråd
@@ -307,7 +279,7 @@ Før flytningen viser Loomio, hvor mange personer der vil miste adgang. Du kan v
 - **Flytning til en anden gruppe eller undergruppe:** Hvis du vil beholde personer som gæster, kræver det tilladelse til at invitere gæster i destinationsgruppen. Eksisterende gæster beholder adgangen.
 - **Omdannelse til en direkte tråd:** Personer, der allerede har deltaget, beholder automatisk adgangen. Hvis du vælger at beholde gæster, beholder andre nuværende medlemmer og gæster også adgangen. Du og trådens opretter bliver trådadmins.
 
-![](../discussion_management/move_thread_select.png)
+![Dialogboksen Flyt tråd, der viser All Hands Sailing Club og dens undergrupper i destinationsvælgeren](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >Start en kladde som en direkte diskussion eller i en privat undergruppe, og flyt den til gruppen, når den er klar.
@@ -331,5 +303,3 @@ Vælg **Lås tråd** under **Handlinger**. Låste tråde fjernes fra listen over
 Hvis du sletter en tråd, fjernes den permanent, og det kan ikke fortrydes. Lås i stedet tråden, hvis du måske får brug for den senere.
 
 Vælg **Slet tråd**, og bekræft.
-
-![](../discussion_management/thread_delete.png)

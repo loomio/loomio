@@ -1,40 +1,40 @@
 ---
 title: Elezioni STV
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
+  round-by-round-details: e56f85e9e615c724
   exporting-ballots: 582555dd13633bf0
-  share-an-outcome: 6a02aed173b368b9
+  share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: 9b1be701679d01ae
   when-to-use-stv: 8bcb3123adcb1fc4
-  creating-an-stv-election: 92fece1085b5f8dc
+  creating-an-stv-election: 548b8b2c4e70f3bb
   number-of-seats: 9dd4b102a88a3ff7
   counting-method: 1e567367c1d5be0b
   quota-type: 2202377fa7f8f030
-  how-voting-works: d28268862961f6ad
+  how-voting-works: 3492c16224395868
   how-counting-works: 1b18cc74d52c618c
-  understanding-results: 63a6fd6d8033b52b
+  understanding-results: a7378d14e7e3a08b
   method-and-quota: 51433d3e7cc0a9c4
   elected-candidates: e9c91eea9fdae683
-  round-by-round-details: 501f97ebed57b7eb
+  round-by-round-details: 344b846352fe7fb8
   exporting-ballots: 73ae31297d03a5eb
-  share-an-outcome: c0801e969ee1b116
+  share-an-outcome: 811bc1d8c56787f3
 title_source: cd3e1a4cdc2456a6
 title_generated: b856531da2becf44
 ---
@@ -64,9 +64,9 @@ Usa un'elezione STV quando devi:
 
 Quando avvii un sondaggio, seleziona **Elezioni STV** come tipo di sondaggio, poi aggiungi i candidati come opzioni del sondaggio. Puoi personalizzare il sondaggio impostando il **numero di seggi**, il **metodo di conteggio** e il **tipo di quota**.
 
-In questo esempio, Oatmilk Cooperative sta eleggendo tre persone per supervisionare la sperimentazione degli imballaggi a rendere. Il modulo spiega il ruolo, elenca cinque candidati e usa Scottish STV con la quota Droop.
+In questo esempio, All Hands Sailing Club sta eleggendo tre membri del comitato per un mandato di due anni. Il modulo spiega il ruolo, elenca cinque candidati e usa Scottish STV con la quota Droop.
 
-![](form.png)
+![Il modulo Elezioni STV che mostra tre seggi, Scottish STV, la quota Droop e cinque candidati](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meek STV calcola la quota senza arrotondamenti, usando votes ÷ (seats + 1) per 
 
 ## Come si vota
 
-In questo esempio, Oatmilk Cooperative sta eleggendo tre persone per supervisionare la sperimentazione degli imballaggi riutilizzabili. Gli elettori trascinano i candidati sopra la linea e li classificano in ordine di preferenza:
+In questo esempio, All Hands Sailing Club sta eleggendo tre membri per il proprio comitato di volontari. Gli elettori trascinano i candidati sopra la linea e li classificano in ordine di preferenza:
 
-![](stv-vote-in-progress.png)
+![Una scheda STV con i candidati trascinati sopra la linea in ordine di preferenza](stv-vote-in-progress.png)
 
 - **Preferenza 1** = candidato preferito
 - **Preferenza 2** = seconda scelta
@@ -148,9 +148,9 @@ Se due o più candidati hanno il minor numero di voti, viene eliminato quello ch
 
 ## Comprendere i risultati
 
-Dopo la chiusura del sondaggio, i risultati vengono visualizzati in diverse sezioni. In questa elezione, Samira Patel, Alex Morgan e Morgan Price ottengono i tre seggi del comitato:
+Dopo la chiusura del sondaggio, i risultati vengono visualizzati in diverse sezioni. In questa elezione, Mei-Ling Zhou, Priya Nair e Mateo Silva ottengono i tre seggi del comitato:
 
-![](stv-results-summary.png)
+![Riepilogo dei risultati STV che mostra Scottish STV, la quota Droop e i tre candidati eletti](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ A volte i turni precedenti non permettono di risolvere una parità. Se la parit�
 
 Espandi **Dettagli round per round** per vedere i trasferimenti di voti e le eliminazioni. Ogni riga rappresenta un candidato e ogni colonna un turno di conteggio. Ogni numero indica i voti attribuiti al candidato all'inizio di quel turno:
 
-![](stv-results.png)
+![Tabella espansa dei dettagli turno per turno STV che mostra i trasferimenti di surplus e i turni di eliminazione](stv-results.png)
 
 L'evidenziazione verde indica quando un candidato è stato eletto, quella rossa quando è stato eliminato e quella arancione quando si è trovato a pari merito.
 
@@ -189,8 +189,6 @@ L'evidenziazione verde indica quando un candidato è stato eletto, quella rossa 
 ## Condividi una conclusione
 
 Quando le elezioni si chiudono, condividi una conclusione. Indica i nomi delle persone elette e quando inizia il loro incarico. Consulta [Condividi una conclusione](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) per sapere come funzionano le conclusioni.
-
-![Una conclusione che indica i nomi dei membri eletti del comitato](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

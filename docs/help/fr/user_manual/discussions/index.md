@@ -1,18 +1,18 @@
 ---
 title: Discussions
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: d407dbc07f6b2d54
+  introduction: eefb3a89cdcc0721
   common-uses: 5018860ac897575a
   boards-and-governance: c396a0413badcb66
   member-participation: 05df5953c289e71f
@@ -36,7 +36,7 @@ Vous pouvez utiliser les discussions pour partager des nouvelles, organiser des 
 
 À mesure que les personnes commentent et votent, le fil conserve une trace des étapes clés auxquelles vous pouvez accéder à tout moment. Pour commencer, consultez [Démarrer une discussion](/en/user_manual/discussions/starting_a_discussion/) et [Utiliser les fils](/en/user_manual/discussions/using_discussions/).
 
-![La discussion sur les bouteilles consignées pour la clientèle du café, avec un commentaire et une proposition](discussion-example.png)
+![La discussion sur les courses crépusculaires d’hiver et le protocole de sécurité sur l’eau, avec un commentaire et une proposition](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

@@ -10,7 +10,7 @@ This page introduces the main parts of Loomio and where to find your work.
 
 Your group home page describes the group and links to its work.
 
-![](group_example.png)
+![All Hands Sailing Club group home page with navigation cards and threads list](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -34,7 +34,7 @@ See [Finding content](/en/user_manual/overview/finding-content) for help with se
 
 Select **All groups** in the sidebar to see your work across every group you belong to. It uses the same navigation cards as a group page, with **Threads** (including unread and direct threads), **Polls**, **People** (a searchable directory of people you share groups with, showing who was recently online), **Files**, **Tasks**, and **Bookmarks**.
 
-![](all_groups.png)
+![All groups dashboard showing threads across All Hands Sailing Club and its subgroups](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -42,7 +42,7 @@ Select **All groups** in the sidebar to see your work across every group you bel
 
 Open the sidebar with the menu button (**☰**) at the top left on desktop, or in the bottom navigation bar on mobile.
 
-![](sidebar.png)
+![Left sidebar listing All groups, All Hands Sailing Club, and its subgroups](sidebar.png)
 
 Use the sidebar to switch between **All groups**, your groups and subgroups, and to start a new group or subgroup. When the sidebar is closed, select the group name (or **All groups**) at the top of the page to switch groups or start a new group. The sidebar also links to the user manual and support.
 
@@ -52,8 +52,6 @@ Use the sidebar to switch between **All groups**, your groups and subgroups, and
 
 Select your name in the sidebar to open **User settings**.
 
-![](user_settings_sidebar.png)
-
 From User settings, you can edit your profile, change notification settings, choose a theme (Light, Dark, or OS), manage your password, passkeys, and API access, merge accounts, sign out, or deactivate and delete your account.
 
 <!-- translation-section: notifications -->
@@ -62,7 +60,7 @@ From User settings, you can edit your profile, change notification settings, cho
 
 Select the bell icon at the top right on desktop, or in the bottom navigation bar on mobile, to open your in-app notifications. A badge shows when you have unread notifications.
 
-![](../users/email_settings/in_app_notifications.png)
+![In-app notifications dropdown showing a new discussion, vote invitation, and mention](../users/email_settings/in_app_notifications.png)
 
 See [Notifications](/en/user_manual/users/email_settings) to learn about in-app notifications, email preferences, and notification settings for groups and discussions.
 

@@ -1,10 +1,10 @@
 ---
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
   manage-the-template-list: 9a4957687be2b34d
@@ -14,10 +14,10 @@ sections:
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 445e92236285a6dc
-  how-templates-are-used: ef703ed73b588f8f
-  choose-who-is-notified-by-default: 5dd0a8e180e4b675
-  template-settings: 6851382bc27e38e3
-  example-bottle-trial-review: 9f005c9e09c63669
+  how-templates-are-used: 555915ade7afc0b1
+  choose-who-is-notified-by-default: f19b66a162abd2b7
+  template-settings: de1b91b1a2900998
+  example-bottle-trial-review: 9466934f41ee75f3
   create-a-template: ed4005a7856368de
   save-an-existing-discussion-as-a-template: e7c82d531adb5fb7
   manage-the-template-list: c94a1247888b2d81
@@ -28,11 +28,11 @@ generated:
 title: Szablony dyskusji
 title_source: 5ac608aa42806d13
 title_generated: 6a8c7e9a81ea334c
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Szablony sprawdzają się w procesach, które twoja grupa powtarza, takich jak p
 4. Pomoc dotycząca szablonu pojawia się na górze formularza jako wskazówka.
 5. Członek edytuje tytuł, kontekst, tagi i listę zaproszonych osób, a następnie wybiera **Rozpocznij dyskusję**.
 
-![](list.png)
+![Lista szablonów dyskusji grupy pokazująca szablon „Wniosek o dofinansowanie regat”](list.png)
 
 Zmiana szablonu wpływa tylko na dyskusje rozpoczęte po tej zmianie. Dyskusje rozpoczęte wcześniej na jego podstawie zachowują swoją treść i ustawienia.
 
@@ -70,7 +70,7 @@ Ustawienie **Zaproś** określa, kogo formularz nowej dyskusji domyślnie zapras
 
 Wbudowane szablony Loomio, w tym **Pusty szablon**, korzystają z opcji **Wszyscy w grupie**. Jeśli twoja grupa nie chce powiadamiać wszystkich członków o każdej nowej dyskusji, edytuj używane przez nią szablony i ustaw **Zaproś** na **Nic**.
 
-![](use.png)
+![Formularz nowej dyskusji wstępnie wypełniony na podstawie szablonu „Wniosek o dofinansowanie regat”](use.png)
 
 Osoba rozpoczynająca dyskusję może zawsze zmienić listę zaproszonych osób przed jej rozpoczęciem. Może usunąć grupę, aby nikogo nie powiadamiać, lub dodać konkretne osoby. To ustawienie wpływa tylko na powiadomienia. Członkowie grupy nadal mogą znaleźć i przeczytać dyskusję w grupie, niezależnie od wybranej opcji.
 
@@ -82,7 +82,7 @@ Grupa jest dodawana do listy zaproszonych tylko wtedy, gdy osoba rozpoczynająca
 
 Administratorzy grupy mogą edytować szablon za pomocą menu działań obok niego na liście szablonów. Formularz zawiera następujące ustawienia:
 
-![](form.png)
+![Formularz ustawień szablonu dyskusji dla szablonu „Wniosek o dofinansowanie regat”](form.png)
 
 - **Tytuł szablonu**: krótka nazwa wyświetlana na liście szablonów.
 - **Podtytuł szablonu**: jeden wiersz wyjaśniający, kiedy używać szablonu.
@@ -102,9 +102,9 @@ Używaj domyślnego tytułu tylko wtedy, gdy będzie zawsze trafny. W przeciwnym
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Przykład: przegląd pilotażu butelek zwrotnych
+## Przykład: wniosek o dofinansowanie regat
 
-Spółdzielnia Oatmilk ocenia pilotaż butelek zwrotnych po każdym cyklu. Jej szablon nosi tytuł „Przegląd pilotażu butelek zwrotnych” i ma domyślny tytuł. Dodaje tag „Pilotaż butelek zwrotnych”. Kontekst prosi członków o przeczytanie raportu tygodniowego i rozważenie wskaźników zwrotów, rejestrów mycia, opinii kawiarni oraz kosztów transportu. Zaleca sondowanie nastrojów, a następnie ankietę typu Zgoda.
+Klub żeglarski All Hands używa standardowego szablonu za każdym razem, gdy flota wnioskuje o dofinansowanie regat. Jego szablon nosi tytuł „Wniosek o dofinansowanie regat” i ma domyślny tytuł. Dodaje tag „Regaty i dofinansowanie”. Kontekst zawiera tabelę podsumowania budżetu i prosi o sprawdzenie rezerw przez skarbnika przed głosowaniem. Zaleca sondowanie nastrojów, a następnie ankietę typu Zgoda.
 
 To sprawdza się jako szablon, ponieważ cel i dane do oceny pozostają takie same w każdym cyklu. Zmieniają się tylko obserwacje i decyzje.
 

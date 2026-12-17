@@ -1,50 +1,52 @@
 ---
 sections:
   introduction: f04bfcfd5d767c24
-  thread-anatomy: 8c8f6393917dc4e4
-  discussion-context: 82cfa27c1c3e6161
-  notify-people-about-context-changes: 89165c012a1a710e
-  navigation: d407d6a14fe4ba30
+  thread-anatomy: 4faed23bcbb87d83
+  discussion-context: 618e73dc73c11ff4
+  notify-people-about-context-changes: 4742a1773412e7ab
+  navigation: 6e0afb64268e0910
   notifications-and-members: 21bb3b5d392c31c2
-  email-notifications-for-this-thread: 3815be85f7e40239
+  email-notifications-for-this-thread: a24de41ee093fc34
   invite-people: 4759f5db4b8b6c31
-  seen-by: 881b42cd1a2fed4d
+  seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: 9e1723af3ef1c96f
-  actions: 2a239569629d46a9
-  print: b626084908f85a8c
-  markdown: f6468648c2fd6b91
-  pin-or-unpin-a-thread: 25265a99d3883d8f
-  move-a-thread: 4d7231526110d371
+  thread-settings-and-display: e61dd99c32d53f96
+  actions: 22746686ff95df3c
+  print: f6630386810b976f
+  markdown: e253021cb31612fb
+  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
+  move-a-thread: 5ba69aa1ab40356a
   lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: afd0742cbbb13eea
+  delete-a-thread: 6f5d63ebb8840a92
 generated:
   introduction: 696321d63550dd85
-  thread-anatomy: e37ee239e14a76fb
-  discussion-context: 333f531302a3c2b4
-  notify-people-about-context-changes: d7de220cbd8f8364
-  navigation: 9b52bb0ba6c9fa1c
+  thread-anatomy: 376f0cad3df1283d
+  discussion-context: 6604f81ee08b6dcd
+  notify-people-about-context-changes: fae3b61f2de352ab
+  navigation: 1ee8316e6a6a43e2
   notifications-and-members: c242b47fc3fddf4d
-  email-notifications-for-this-thread: 158025b76b12a14a
+  email-notifications-for-this-thread: 57b306af68a99865
   invite-people: cbaa4844137dd611
-  seen-by: eb02481465411eb5
+  seen-by: 0c1333ec25ca9d33
   notified: 3cd957503e5f152e
-  thread-settings-and-display: 4c4ee008e002161f
-  actions: e5b3ee69c653992e
-  print: 22af11eecacc5137
-  markdown: ec08d1f09f663fd2
-  pin-or-unpin-a-thread: 9945a9d97c1d1aa4
-  move-a-thread: b02c27e742bb214e
+  thread-settings-and-display: 48fc81d7dd0c2746
+  actions: 1ad7d93c71af0ecf
+  print: 22f272349194010e
+  markdown: d30d8494604c96d1
+  pin-or-unpin-a-thread: 9df7465bc35de0a1
+  move-a-thread: c66254aaaa95bf1c
   lock-or-unlock-a-thread: e070020ef8b6b12b
-  delete-a-thread: 70c50ad84cb1dca8
+  delete-a-thread: b10cd7d9b58ebcba
 title: Korzystanie z wątków
 title_source: 99e2d1eb313f35c4
 title_generated: ca2fbfc4b19c0fe3
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
+needs_review:
+  markdown: check the interface label "**W sumie**" for "**Total**"
 ---
 
 <!-- translation-section: introduction -->
@@ -59,7 +61,7 @@ Dyskusja gromadzi kontekst, komentarze, ankiety i konkluzje w jednym wątku. Ta 
 
 Typowy wątek wygląda tak:
 
-![](thread_navigation.png)
+![Wątek zatwierdzania finansowania regat pokazujący tytuł, tagi, kontekst, tabelę budżetu, komentarze, propozycję i prawy panel boczny](thread_navigation.png)
 
 Główne części wątku to:
 
@@ -76,13 +78,9 @@ Główne części wątku to:
 
 **Kontekst** pozostaje na górze wątku i określa ramy rozmowy lub decyzji.
 
-![](thread_context.png)
-
 Piszesz kontekst podczas rozpoczynania dyskusji i możesz go aktualizować za pomocą ikony ołówka (**Edytuj**). W miarę rozwoju rozmowy możesz uzupełniać kontekst o nowe informacje, porządek obrad lub końcową konkluzję.
 
 Pasek formatowania pod polem tekstowym pozwala formatować tekst, dołączać pliki, wstawiać obrazy i osadzać filmy. Zobacz [Formatowanie tekstu i dołączanie plików](/en/user_manual/discussions/formatting/).
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -93,8 +91,6 @@ Podczas edycji kontekstu użyj pola **Co się zmieniło?**, aby podsumować zmia
 ![Edycja kontekstu dyskusji z podsumowaniem zmian i odbiorcami powiadomień](../notifying_people/thread_editcontext.png)
 
 Wątek odnotowuje edycję kontekstu, a wskazane osoby otrzymują Twoje podsumowanie.
-
-![Element wątku informujący o edycji kontekstu dyskusji](../notifying_people/thread_edit_comment.png)
 
 <!-- translation-section: navigation -->
 
@@ -110,7 +106,7 @@ Sekcja **Przejdź do** w prawym panelu bocznym ułatwia poruszanie się po wątk
 
 Komentarze z nagłówkiem `H1`–`H3`, ankiety i propozycje automatycznie pojawiają się jako odnośniki do ważnych punktów wątku. Wybierz dowolny element w sekcji **Przejdź do**, aby przejść bezpośrednio do niego.
 
-![](thread_timeline_1.png)
+![Nawigacja Przejdź do w prawym panelu bocznym pokazująca nagłówki, ważne punkty wątku i nieprzeczytaną aktywność](thread_timeline_1.png)
 
 Gdy publikujesz komentarz, ankietę, głos lub konkluzję, Loomio oznacza Twój własny element jako przeczytany.
 
@@ -126,8 +122,6 @@ Prawy panel boczny pozwala zarządzać powiadomieniami e-mail dotyczącymi wątk
 
 Wybierz bieżące ustawienie powiadomień, aby określić, czy Loomio ma wysyłać Ci e-maile o całej aktywności, tylko o aktywności, o której bezpośrednio Cię powiadomiono, czy nie wysyłać ich wcale. Wybór całej aktywności może oznaczać wiele e-maili w aktywnym wątku.
 
-![Opcja wysyłania e-maila po otrzymaniu powiadomienia wybrana w panelu bocznym dyskusji](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### Zapraszanie osób
@@ -140,9 +134,7 @@ Wybierz **Zaproś ludzi** w prawym panelu bocznym, aby zaprosić osoby lub powia
 
 **Wyświetlone przez** pokazuje, kto i kiedy otworzył wątek. Skorzystaj z tej listy, aby sprawdzić, czy kluczowe osoby zapoznały się z ważnymi informacjami.
 
-![Listy Wyświetlone przez i Powiadomiono w sekcji członków wątku](../notifying_people/thread_engagement.png)
-
-![Okno Wyświetlone przez z listą członków wątku](../notifying_people/thread_seenby.png)
+![Okno Wyświetlone przez z listą członków klubu, którzy przeczytali wątek](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -159,8 +151,6 @@ Wybierz **Zaproś ludzi** w prawym panelu bocznym, aby zaprosić osoby lub powia
 ## Ustawienia wątku
 
 Administratorzy wątku i administratorzy grupy mogą wybrać **Ustawienia wątku**, aby określić sposób rozmieszczenia odpowiedzi i ustawić inne opcje dyskusji.
-
-![](thread_display.png)
 
 ![Ustawienia wątku z układem, ograniczeniami ankiet, uprawnieniami do dodawania załączników i limitem długości komentarza](thread_layout_options.png)
 
@@ -192,23 +182,17 @@ Prawy panel boczny zawiera działania dotyczące całego wątku. Niektóre dzia�
 
 Dostępne działania zależą od Twoich uprawnień. Administratorzy grupy mogą zarządzać wątkami, a ustawienia grupy mogą zezwalać członkom na korzystanie z niektórych działań związanych z zarządzaniem. Zobacz [Uprawnienia w grupie](/en/user_manual/groups/settings/permissions).
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### Drukuj
 
 Wybierz **Drukuj**, aby otworzyć widok wątku przygotowany do druku. Użyj okna drukowania przeglądarki, aby zapisać go jako PDF.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 Wybierz **Markdown**, aby wyeksportować wątek w uporządkowanym formacie Markdown. Wybierz **Kopiuj Markdown**, aby skopiować go do schowka, lub **Pobierz Markdown**, aby zapisać plik `.md` do wykorzystania w protokołach ze spotkań, archiwach, dokumentach lub narzędziach AI.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 Eksport zaczyna się od bloku metadanych YAML zawierającego klucz wątku, adres URL, grupę, daty i tagi. Następnie zawiera kontekst dyskusji oraz wszystkie komentarze, ankiety, głosy i konkluzje w kolejności zgodnej ze strukturą wątku. Każda ankieta pojawia się jako sekcja, a komentarze, głosy i konkluzje jako bloki cytatów z informacją o autorze, dacie i godzinie, numerze elementu oraz reakcjach.
 
@@ -218,64 +202,58 @@ Na przykład dyskusja zawierająca komentarz, reakcje, propozycję, dwa głosy, 
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 Nagłówki i etykiety są w wybranym przez Ciebie języku. Treści uczestników pozostają w oryginalnym języku.
@@ -290,8 +268,6 @@ Otwórz menu z trzema kropkami (**⋯**) obok wątku na stronie grupy i wybierz 
 
 Wybierz **Odepnij wątek**, aby przywrócić umieszczanie wątku w kolejności według aktywności.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### Przenieś wątek
@@ -303,7 +279,7 @@ Przed przeniesieniem Loomio pokazuje, ile osób utraci dostęp. Możesz zachowa�
 - **Przenoszenie do innej grupy lub podgrupy:** Zachowanie dostępu tych osób jako gości wymaga uprawnienia do zapraszania gości w grupie docelowej. Dotychczasowi goście zachowują dostęp.
 - **Przekształcanie w bezpośredni wątek:** Osoby, które już uczestniczyły w wątku, automatycznie zachowują dostęp. Wybranie opcji zachowania gości pozwala zachować dostęp także pozostałym obecnym członkom i gościom. Ty i osoba, która utworzyła wątek, otrzymujecie uprawnienia administratorów wątku.
 
-![](../discussion_management/move_thread_select.png)
+![Okno Przenieś wątek pokazujące All Hands Sailing Club i jego podgrupy w wyborze miejsca docelowego](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >Rozpocznij wersję roboczą jako bezpośrednią dyskusję lub w prywatnej podgrupie, a następnie przenieś ją do grupy, gdy będzie gotowa.
@@ -327,5 +303,3 @@ Aby znaleźć zablokowany wątek, otwórz filtr dyskusji na stronie grupy i wybi
 Usunięcie wątku jest trwałe i nie można go cofnąć. Jeśli wątek może Ci się jeszcze przydać, zablokuj go.
 
 Wybierz **Usuń wątek** i potwierdź.
-
-![](../discussion_management/thread_delete.png)

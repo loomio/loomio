@@ -1,72 +1,168 @@
 ---
-title: Jäsenten hallinta
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+title: Jäsenet
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 560d611ab45e50e2
-  administering-your-group: e0c9239263131492
-  managing-subgroups: 966bb5bd7e4ca6fb
-  removing-members: 427303277a0ecb7f
-  leaving-group: 69332aeda981c679
-  set-title: eb9a52e3d6c21d43
+  introduction: c3332a7f31fd933f
+  removing-members: 94afe17a706cb773
+  leaving-group: c4c0a65af228ad0b
+  set-title: b860d251a5d7e6e8
   member-email-addresses: 0e800419a7bdacc6
+  send-invitations-via-email: 904c499356067344
+  invite-many-at-once: b16b041c438139ef
+  invite-people-to-subgroups: 6c2ac41cc7ac721d
+  share-a-link-to-your-group: 3206f1085da2d300
+  request-to-join-group: f168a33680677781
+  review-membership-requests: adb2b38a2093dabe
+  managing-invitations: b169967a7433ee8c
+  invitation-notification-history: edfe660cfce18887
+  re-send-invitations: eeaab3068492c3d1
+  cancelling-invitations: 90a59e1905eafbf6
 generated:
-  introduction: 92b10a66ce66be97
-  administering-your-group: 9793b7b16626050e
-  managing-subgroups: 1f0d08db82bbfc7b
-  removing-members: 017ccc52cef7ae8e
-  leaving-group: d31386b27d581327
-  set-title: f476eb2801bc8979
+  introduction: d50eb9e3b038ee6d
+  removing-members: '0890bf3674090a72'
+  leaving-group: 299ef3d33f2bfb9c
+  set-title: b511524b123c846a
   member-email-addresses: b68f9f8982b35b89
-title_source: 23ac3a7fe9ee72a2
-title_generated: 016c04a55abe893a
+  send-invitations-via-email: df2d04e781504ed1
+  invite-many-at-once: 6dc00bc4d5fbea97
+  invite-people-to-subgroups: a93550a77df01759
+  share-a-link-to-your-group: 0f394b461b36bf38
+  request-to-join-group: 73ab19526704997f
+  review-membership-requests: afcdb88e2d31273d
+  managing-invitations: d0a24aa163563331
+  invitation-notification-history: ea643444e8228337
+  re-send-invitations: '0835781833f97f09'
+  cancelling-invitations: bbd448388787cce6
+title_source: 1044a4c056d0d685
+title_generated: 9cf3b5d36ea0de27
 ---
 
 <!-- translation-section: introduction -->
 
-# Jäsenten hallinta
+# Jäsenet
 
-Ryhmän sivun **Jäsenet**-välilehdellä voit tarkastella jäsenluetteloa, suodattaa ja hakea henkilöitä sekä hallita jäsenyysasetuksia:
+Ryhmän sivun **Jäsenet**-välilehdellä voit tarkastella ja hakea jäsenluetteloa, kutsua uusia henkilöitä, käsitellä jäsenyyspyyntöjä ja hallita jäsenyyksiä.
 
 - **[Roolit ja käyttöoikeudet](/en/user_manual/groups/settings/permissions):** Määritä henkilölle rooliksi **Ylläpitäjä**, **Moderaattori** tai **Jäsen** hänen toimintovalikostaan ja vertaile, mitä kukin rooli voi tehdä.
-- **[Henkilöiden kutsuminen](/en/user_manual/groups/inviting_people):** Kutsu uusia jäseniä sähköpostitse tai jaettavalla linkillä, lähetä odottavat kutsut uudelleen ja tarkastele liittymispyyntöjä.
 - **[Valtuutetut äänestäjät](/en/user_manual/groups/delegated_voters):** Merkitse jäseniä edustajiksi, jotta heidät voidaan kutsua äänestämään.
 - **[Painotettu äänestys](/en/user_manual/polls/weighted_voting):** Aseta jäsenten oletusäänipainot valitsemalla **Muokkaa äänimääriä**.
-- **Otsikot, sähköpostiosoitteet ja poistaminen:** Aseta jäsenten otsikoita, hae sähköpostiosoitteen perusteella tai poista henkilöitä ryhmästä alla olevilla toiminnoilla.
 
-![Jäsenen toimintovalikko Oatmilk Cooperativen jäsensivulla](member_management.png)
+![Jäsenen toimintovalikko All Hands Sailing Clubin jäsensivulla](member_management.png)
 
-<!-- translation-section: administering-your-group -->
+<!-- translation-section: send-invitations-via-email -->
 
-## Ryhmäsi ylläpito
+## Kutsujen lähettäminen sähköpostitse
 
-Loomio-ryhmässä on kolme roolia: **ryhmän ylläpitäjä**, **moderaattori** ja **jäsen**. Katso täydellinen vertailu kunkin roolin oikeuksista sivulta [Roolit ja käyttöoikeudet](/en/user_manual/groups/settings/permissions).
+Valitse **Kutsu** **Jäsenet**-välilehdellä (tai ryhmän sivun **Jäsenet**-kortissa) lähettääksesi sähköpostin, joka sisältää kertakäyttöisen kutsulinkin. Vastaanottaja voi liittyä olemassa olevalla Loomio-tilillä tai luoda uuden tilin.
 
-Ryhmän ylläpitäjät voivat lisätä ja poistaa jäseniä, hallita jäsenten käyttöoikeuksia, muuttaa ryhmän yksityisyysasetuksia, hallita tilauksia, nähdä jäsenten sähköpostiosoitteet ja viedä ryhmän tiedot. Moderaattorit voivat aloittaa ketjuja ja kyselyitä sekä moderoida mitä tahansa ryhmän ketjua tai kommenttia ilman ryhmän ylläpito-oikeuksia.
+![Sähköpostikutsulomake, jossa on vastaanottajien osoitteet, alaryhmien valintaruudut ja kutsuviesti](group_invite_email.png)
 
-Ryhmän luonut henkilö on oletuksena ryhmän ylläpitäjä. Suosittelemme, että ryhmässä on vähintään kaksi ylläpitäjää, jotta joku voi aina hallita ryhmää. Ryhmässä voi olla niin monta ylläpitäjää ja moderaattoria kuin tarvitset.
+<!-- translation-section: invite-many-at-once -->
 
-Voit muuttaa henkilön roolia avaamalla hänen nimensä vieressä olevan toimintovalikon **Jäsenet**-välilehdellä ja valitsemalla **Jäsen**, **Moderaattori** tai **Ylläpitäjä**.
+### Kutsu useita henkilöitä kerralla
 
-![Nimeä ylläpitäjäksi -toiminto jäsenen valikossa](member_make_admin.png)
+Voit kutsua enintään 100 henkilöä kerralla kirjoittamalla tai liittämällä sähköpostiosoitteita pilkulla tai välilyönnillä erotettuina.
 
-<!-- translation-section: managing-subgroups -->
+Kun kutsut henkilöitä organisaation ryhmään, voit valita myös pääryhmän tai siihen liittyviä alaryhmiä, joihin kuulut. Laajenna valittu ryhmä yksittäisiksi henkilöiksi, jos haluat poistaa henkilöitä, joita et halua kutsua. Jo jäseninä olevat henkilöt jätetään automaattisesti pois.
 
-## Alaryhmien hallinta
+>[!Tip]
+>Voit kopioida sähköpostiosoitteiden sarakkeen Google Sheetsistä tai Microsoft Excelistä ja liittää sen suoraan kutsukenttään.
 
-Pääryhmän ylläpitäjät voivat liittyä mihin tahansa alaryhmään, joka ei ole salainen, ja nimetä sitten itsensä alaryhmän ylläpitäjiksi.
+Kun valitset **Kutsu**, Loomio lähettää kuhunkin osoitteeseen yksilöllisen kertakäyttöisen kutsulinkin nykyisellä kielelläsi.
 
-Valitse alaryhmän sivulta **Liittyä ryhmään**.
+<!-- translation-section: invite-people-to-subgroups -->
 
-![Liittyä ryhmään -painike Oatmilk Cooperativen suljetussa alaryhmässä](member_join_subgroup.png)
+### Kutsu henkilöitä alaryhmiin
 
-Kun olet alaryhmän jäsen, avaa nimesi vieressä oleva toimintovalikko alaryhmän **Jäsenet**-välilehdellä ja valitse **Ylläpitäjä**.
+Kun kutsut henkilöitä pääryhmään, voit lisätä heidät samalla yhteen tai useampaan alaryhmään. Valitse alaryhmät, joihin haluat heidän liittyvän hyväksyessään kutsun.
 
->[!Note]
->Tämä ei koske alaryhmiä, joiden asetus on [**Salainen**](/en/user_manual/groups/subgroups#permissions).
+<!-- translation-section: share-a-link-to-your-group -->
+
+## Jaa linkki ryhmääsi
+
+Valitse **Jaa** luodaksesi uudelleenkäytettävän kutsulinkin uutiskirjeeseen, keskustelukanavalle, sähköpostiin tai verkkosivustolle. Ota **Lisää esittelyviesti** käyttöön, jos haluat kopioida lyhyen viestin linkin mukana.
+
+![Jaettavan kutsulinkin ikkuna, jossa on uudelleenkäytettävä linkki ja kopiointipainike](group_invite_sharable_link.png)
+
+Jos haluat estää liittymisen nykyisellä linkillä, valitse **Palauta linkki**. Tämä mitätöi vanhan linkin ja luo uuden.
+
+<!-- translation-section: request-to-join-group -->
+
+## Ryhmään liittymisen pyytäminen
+
+Henkilöt voivat pyytää pääsyä avoimeen tai suljettuun ryhmään sen osoitteesta, esimerkiksi `https://www.loomio.com/group-name`. Vierailijat näkevät ryhmän julkiset tiedot ja valitsevat **Liittyä ryhmään** vastatakseen liittymiskysymykseen ja lähettääkseen jäsenyyspyyntönsä.
+
+Liittymiskysymyksen avulla hakijat voivat esitellä itsensä ja kertoa, miksi he haluavat liittyä.
+
+![Jäsenyyspyyntölomake, jossa hakija esittelee itsensä All Hands Sailing Clubille](group_request_to_join.png)
+
+Valitse kohdassa [Ryhmän yksityisyys](/en/user_manual/groups/settings/privacy#how-people-join) **Pyydä jäsenyyttä**, jotta jäsenyyspyynnöt vaativat tarkistuksen. Voit myös mukauttaa liittymiskysymystä ryhmän asetuksissa.
+
+<!-- translation-section: review-membership-requests -->
+
+### Jäsenyyspyyntöjen käsittely
+
+Ryhmän ylläpitäjät ja jäsenet, joilla on oikeus lisätä jäseniä, voivat tarkastella pyyntöjä **Jäsenet**-välilehden kohdassa **Jäsenyyspyynnöt**.
+
+![Jäsenyyspyyntöjen paneeli, jossa korostetaan Hyväksyä- ja Hylkää-toimintoja](group_review_request_to_join.png)
+
+Kunkin pyynnön kohdalla voit:
+
+- **Hyväksyä** lisätäksesi hakijan jäseneksi ja ilmoittaaksesi siitä hänelle.
+- **Jättää huomiotta** sulkeaksesi pyynnön ilmoittamatta hakijalle tai sallimatta uutta pyyntöä.
+- **Hylkää** lähettääksesi perustelun sähköpostitse ja ilmoituksena; hakija voi lähettää uuden pyynnön myöhemmin.
+
+<!-- translation-section: managing-invitations -->
+
+## Kutsujen hallinta
+
+Avaa suodatinvalikko **Jäsenet**-välilehdellä ja valitse **Kutsut** nähdäksesi odottavat kutsut. Hallitse kutsua sen vieressä olevasta toimintovalikosta.
+
+![Odottavan kutsun toimintovalikko, jossa näkyvät toimitushistoria-, uudelleenlähetys- ja peruutusvaihtoehdot](group_invite_actions.png)
+
+Voit myös tehdä kutsutusta henkilöstä ryhmän ylläpitäjän tai asettaa hänen otsikkonsa (esimerkiksi "Kilpailupäällikkö") ennen kuin hän hyväksyy kutsun.
+
+<!-- translation-section: invitation-notification-history -->
+
+### Kutsujen toimitushistoria
+
+Jos joku ei saa kutsusähköpostiaan, ryhmän ylläpitäjä voi tarkistaa sen toimitustilan. Avaa hänen nimensä vieressä oleva toimintovalikko **Jäsenet**-välilehdellä ja valitse **Kutsujen toimitushistoria** nähdäksesi, milloin kutsut on lähetetty, sekä mahdolliset kirjatut toimitusongelmat.
+
+<!-- translation-section: re-send-invitations -->
+
+### Kutsujen lähettäminen uudelleen
+
+Jos joku on kadottanut kutsusähköpostinsa tai se on jäänyt huomaamatta, avaa hänen nimensä vieressä oleva toimintovalikko **Jäsenet**-välilehdellä ja valitse **Lähetä kutsu uudelleen**.
+
+<!-- translation-section: cancelling-invitations -->
+
+### Kutsujen peruuttaminen
+
+Jos kirjoitit väärän sähköpostiosoitteen tai et enää halua kutsua jotakuta, avaa hänen kutsunsa vieressä oleva toimintovalikko **Jäsenet**-välilehdellä ja valitse **Peruuta kutsu**.
+
+<!-- translation-section: set-title -->
+
+## Aseta otsikko
+
+Jäsenen otsikko kertoo hänen roolinsa ryhmässä tai hänen edustamansa organisaation. Sinä tai ryhmän ylläpitäjä voitte asettaa otsikkosi tai muuttaa sitä valitsemalla **Aseta otsikko** nimesi vieressä olevasta toimintovalikosta **Jäsenet**-välilehdellä.
+
+![Aseta otsikko -ikkuna, jossa näkyy jäsenen rooliotsikko All Hands Sailing Clubissa](member_set_title_modal.png)
+
+Sinulla voi olla eri otsikko eri alaryhmissä.
+
+<!-- translation-section: member-email-addresses -->
+
+## Jäsenten sähköpostiosoitteet
+
+Vain ryhmän ylläpitäjät voivat nähdä jäsenten sähköpostiosoitteet.
+
+Voit tarkastella ryhmän ja sen alaryhmien kaikkien jäsenten sähköpostiosoitteita [viemällä ryhmän tiedot](/en/user_manual/groups/data_export) CSV-tiedostona ja avaamalla tiedoston Microsoft Excelissä tai Google Sheetsissä.
+
+Voit myös hakea jäseniä sähköpostiosoitteen perusteella **Jäsenet**-välilehdellä löytääksesi tietyn henkilön ja hallitaksesi hänen jäsenyyttään.
 
 <!-- translation-section: removing-members -->
 
@@ -75,8 +171,6 @@ Kun olet alaryhmän jäsen, avaa nimesi vieressä oleva toimintovalikko alaryhm�
 Ryhmän ylläpitäjät voivat poistaa kenet tahansa ryhmästä. Moderaattorit, joilla on lupa kutsua jäseniä ja hyväksyä liittymispyyntöjä, voivat myös poistaa tavallisia jäseniä ja peruuttaa odottavia kutsuja, mutta vain ryhmän ylläpitäjät voivat poistaa ryhmän ylläpitäjiä tai moderaattoreita.
 
 Voit poistaa jäsenen avaamalla hänen nimensä vieressä olevan toimintovalikon ja valitsemalla **Poista ryhmästä**.
-
-![Poista ryhmästä -toiminto jäsenen valikossa](member_remove.png)
 
 Kun henkilö poistetaan ryhmästä:
 
@@ -93,25 +187,3 @@ Voit lisätä poistetut jäsenet myöhemmin takaisin ryhmään. Kun he liittyvä
 Voit poistua ryhmästä avaamalla ryhmän sivulla **asetukset** ja valitsemalla **Poistu ryhmästä**.
 
 Poistuminen vaikuttaa pääsyysi ryhmään ja alaryhmiin samalla tavalla kuin ryhmän ylläpitäjän tekemä poistaminen.
-
-![Poistu ryhmästä -toiminto Oatmilk Cooperativen asetussivulla](member_leave_group.png)
-
-<!-- translation-section: set-title -->
-
-## Aseta otsikko
-
-Jäsenen otsikko kertoo hänen roolinsa ryhmässä tai hänen edustamansa organisaation. Sinä tai ryhmän ylläpitäjä voitte asettaa otsikkosi tai muuttaa sitä valitsemalla **Aseta otsikko** nimesi vieressä olevasta toimintovalikosta **Jäsenet**-välilehdellä.
-
-![Aseta otsikko -toiminto jäsenen valikossa](member_set_title.png)
-
-Sinulla voi olla eri otsikko eri alaryhmissä.
-
-<!-- translation-section: member-email-addresses -->
-
-## Jäsenten sähköpostiosoitteet
-
-Vain ryhmän ylläpitäjät voivat nähdä jäsenten sähköpostiosoitteet.
-
-Voit tarkastella ryhmän ja sen alaryhmien kaikkien jäsenten sähköpostiosoitteita [viemällä ryhmän tiedot](/en/user_manual/groups/data_export) CSV-tiedostona ja avaamalla tiedoston Microsoft Excelissä tai Google Sheetsissä.
-
-Voit myös hakea jäseniä sähköpostiosoitteen perusteella **Jäsenet**-välilehdellä löytääksesi tietyn henkilön ja hallitaksesi hänen jäsenyyttään.

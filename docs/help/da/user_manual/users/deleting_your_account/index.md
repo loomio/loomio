@@ -2,19 +2,19 @@
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 5e166531dee33ff6
   what-does-delete-account-mean: 4f8685c75d54f771
-  to-delete-your-account-entirely: afbdeb7f12f2c29a
+  to-delete-your-account-entirely: a27d898c4a59cd5a
 title: Sletning af din konto
 title_source: 26a117d6f45e95e8
 title_generated: 0cf9dfbab75282e4
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -44,13 +44,10 @@ Læs vores [privatlivspolitik](/policy/privacy/), eller [kontakt os](/contact) f
 
 1. Log ind på Loomio.
 2. Vælg dit navn i sidepanelet for at åbne **Brugerindstillinger**. Hvis sidepanelet er lukket, skal du åbne det med menuknappen (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. Vælg **Slet konto** under **Deaktiver eller slet**.
 
-![](delete_user.png)
+![Siden Brugerindstillinger med Slet konto fremhævet under Deaktiver eller slet](delete_user.png)
 
 4. Bekræft, at du vil slette din konto permanent.
 
-![](permanently_delete_account.png#width-80)
+![Bekræftelsesdialogen til permanent sletning af en Loomio-konto](permanently_delete_account.png#width-80)

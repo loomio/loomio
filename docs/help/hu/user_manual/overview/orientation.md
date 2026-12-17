@@ -1,30 +1,30 @@
 ---
 title: Gyors áttekintés
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
+  group-page: 827b8f02bbbb4e12
   tabs: 86954790e9ef59f7
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: d71bbbd8a059f5db
+  all-groups: 580fda3e4cc7311d
 generated:
   introduction: dbc5d4ac256e48ba
-  group-page: 88b5e1568f1c1744
+  group-page: 847279870e1152a4
   tabs: fccc6d9caf1e3f52
-  sidebar: f465b684620f1d2d
-  user-settings: 29815a604f96c025
-  notifications: 4999d9a28ffdc31a
+  sidebar: ccf7d16ab8f7db04
+  user-settings: cad0f034da3c9e24
+  notifications: 7aac298b6921d7dc
   what-to-do-next: c106e04cbffabed6
   mobile-navigation: 12591d28f3abcee9
-  all-groups: 0d8a2fe46e91fec5
+  all-groups: b3b96691d3284fb4
 title_source: c41a33370cd580dd
 title_generated: 4c340dbdce7d1abd
 ---
@@ -41,7 +41,7 @@ Ez az oldal bemutatja a Loomio fő részeit, és megmutatja, hol találod a munk
 
 A csoportod kezdőoldala bemutatja a csoportot, és hivatkozásokat tartalmaz a munkájához.
 
-![](group_example.png)
+![Az All Hands Sailing Club csoport kezdőoldala navigációs kártyákkal és a szálak listájával](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -65,7 +65,7 @@ A keresésről, a szűrőkről, a címkékről, a könyvjelzőkről és az olvas
 
 Válaszd ki az **Összes csoport** elemet az oldalsávban, hogy az összes csoportodban végzett munkádat egy helyen lásd. Itt ugyanazokat a navigációs kártyákat találod, mint egy csoport oldalán: **Szálak** (az olvasatlan és közvetlen szálakkal együtt), **Szavazások**, **Emberek** (azoknak az embereknek a kereshető névjegyzéke, akikkel közös csoportokhoz tartoztok, és azt is mutatja, ki volt nemrég online), **Fájlok**, **Feladatok** és **Könyvjelzők**.
 
-![](all_groups.png)
+![Az Összes csoport áttekintés, amely az All Hands Sailing Club és alcsoportjai szálait mutatja](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ Válaszd ki az **Összes csoport** elemet az oldalsávban, hogy az összes csopo
 
 Nyisd meg az oldalsávot a menügombbal (**☰**), amely asztali gépen a bal felső sarokban, mobilon pedig az alsó navigációs sávban található.
 
-![](sidebar.png)
+![Bal oldali oldalsáv az Összes csoport, az All Hands Sailing Club és alcsoportjai listájával](sidebar.png)
 
 Az oldalsávban válthatsz az **Összes csoport** nézet, a csoportjaid és az alcsoportjaid között, valamint új csoportot vagy alcsoportot indíthatsz. Ha az oldalsáv zárva van, válaszd ki a csoport nevét (vagy az **Összes csoport** elemet) az oldal tetején, hogy csoportot válts vagy új csoportot indíts. Az oldalsávból a felhasználói kézikönyvet és a támogatást is elérheted.
 
@@ -83,8 +83,6 @@ Az oldalsávban válthatsz az **Összes csoport** nézet, a csoportjaid és az a
 
 Válaszd ki a nevedet az oldalsávban a **Felhasználói beállítások** megnyitásához.
 
-![](user_settings_sidebar.png)
-
 A Felhasználói beállításokban szerkesztheted a profilodat, módosíthatod az értesítési beállításaidat, kiválaszthatod a megjelenési témát (világos, sötét vagy az operációs rendszerhez igazodó), kezelheted a jelszavadat, a hozzáférési kulcsaidat és az API-hozzáférésedet, összevonhatod a fiókjaidat, kijelentkezhetsz, illetve inaktiválhatod és törölheted a fiókodat.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ A Felhasználói beállításokban szerkesztheted a profilodat, módosíthatod a
 
 Az alkalmazáson belüli értesítéseid megnyitásához válaszd ki a harang ikont, amely asztali gépen a jobb felső sarokban, mobilon pedig az alsó navigációs sávban található. Egy jelvény jelzi, ha olvasatlan értesítéseid vannak.
 
-![](../users/email_settings/in_app_notifications.png)
+![Az alkalmazáson belüli értesítések legördülő listája egy új beszélgetéssel, szavazásra szóló meghívóval és említéssel](../users/email_settings/in_app_notifications.png)
 
 Az alkalmazáson belüli értesítésekről, az e-mail-beállításokról, valamint a csoportok és beszélgetések értesítési beállításairól az [Értesítések](/en/user_manual/users/email_settings) oldalon olvashatsz.
 

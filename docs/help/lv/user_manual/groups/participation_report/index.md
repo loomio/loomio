@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: '0882ba9c1fbb4741'
+  introduction: 2e295077887770fc
   what-s-in-the-report: 573a3fb1b6e1bc33
-  actions-per-month: a01aaa12c2949e80
-  tag-usage: 512284b50342016d
+  actions-per-month: 4aa50b66be4142ae
+  tag-usage: d9a6f5795ce076ad
   actions-per-user: '09c3ca6c8555a543'
   voting-record-per-user: 01a952e5afda1d8b
-  users-per-country: a2beb91a0bf24af7
-  actions-per-country: 43826e9315416232
+  users-per-country: f1dbb213f4f98dfe
+  actions-per-country: 392a36f81b4aea8e
 title: Dalības pārskats
 title_source: ee140bf2af2bcf29
 title_generated: 1e8091b663545d04
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,8 +39,6 @@ Pārskatu var skatīt ikviens grupas dalībnieks, taču katrs redz tikai to grup
 
 Lai atvērtu pārskatu, grupas lapā atver sadaļu **Iestatījumi** un izvēlies **Dalības pārskats**. Jebkurā pārskata tabulā izvēlies kolonnas virsrakstu, lai kārtotu pēc šīs kolonnas.
 
-![Darbība Dalības pārskats Oatmilk Cooperative iestatījumu lapā](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## Kas ir iekļauts pārskatā
@@ -51,7 +49,7 @@ Lai atvērtu pārskatu, grupas lapā atver sadaļu **Iestatījumi** un izvēlies
 
 Šajā grafikā ir redzams, cik pavedienu, komentāru, aptauju, balsu un reakciju ir bijis katrā izvēlētajā laika posmā, lai tu varētu pamanīt aktivitātes izmaiņas. Izvēlies apzīmējumu grafikā, lai paslēptu vai parādītu attiecīgo rādītāju.
 
-![Dalības pārskata vadīklas, kopsummas un aktivitātes grafiks grupai Oatmilk Cooperative](group_participation_report_graph.png)
+![Dalības pārskata vadīklas, kopsummas un aktivitātes grafiks grupai All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ Lai atvērtu pārskatu, grupas lapā atver sadaļu **Iestatījumi** un izvēlies
 
 Šajā diagrammā ir redzams, cik bieži birkas tika izmantotas izvēlētajā laika posmā, piemēram, cik diskusijās tika izmantots konkrēts lēmumu pieņemšanas process vai veidne.
 
-![Birku aktivitāte laika gaitā birkām Production, Cafe partnerships un Operations](group_participation_report_tags.png)
+![Birku aktivitāte laika gaitā birkām Regatta and Funding, Safety and Racing un Club Fleet](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ Ieslēdz **Tikai delegāti**, lai pārskatītu pašreizējo delegātu balsošana
 
 Šajā tabulā ir redzams, cik izvēlēto grupu dalībnieku atrodas katrā valstī, pamatojoties uz viņu pašreizējo IP adresi.
 
-![Lietotāji pa valstīm izvēlētajās grupās](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Darbības pa valstīm
 
 Šajā tabulā pavedieni, komentāri, aptaujas, balsis un reakcijas ir sagrupētas pēc katram dalībniekam noteiktās valsts.
-
-![Darbības, kas sagrupētas pa valstīm](group_participation_report_actions_per_country.png)

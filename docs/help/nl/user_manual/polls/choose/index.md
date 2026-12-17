@@ -1,30 +1,28 @@
 ---
 title: Kiezen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
-  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
-  set-up-the-poll: 60f258f0eedb6323
-  vote: 958df5aed5589661
-  read-the-results: da240100a27bb2b4
-  share-an-outcome: f6afc1713b921265
+  example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
+  set-up-the-poll: 8d4447349b731701
+  vote: 396dbdb92bce1473
+  read-the-results: 7460ec3cc864d30d
+  share-an-outcome: 24ba9ecf805d20c8
 generated:
   introduction: bc2efa97f28cad48
   when-to-use-choose: 660c6517fb79a915
-  example-set-a-planning-meeting-agenda: 855f5675ba8af1d4
-  set-up-the-poll: e2dbfa06760c161e
-  vote: c842f13dda6498dc
-  read-the-results: 504768155e272274
-  share-an-outcome: 24ce6abb9c47d9e2
+  example-set-a-planning-meeting-agenda: d71f6a66d65f083b
+  set-up-the-poll: 034f97dde99e9154
+  vote: eebe37d4d0a63064
+  read-the-results: 3f330d9c201814ce
+  share-an-outcome: 912403d6a37cac4a
 title_source: c7f937836f5d82d5
 title_generated: be0a7c0ad874985e
-needs_review:
-  share-an-outcome: use "conclusie" instead of "resultaat" for "outcome"
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +46,9 @@ Kiezen legt selecties vast, niet de sterkte of volgorde van voorkeuren. Gebruik 
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Voorbeeld: stel een agenda voor een planningsoverleg op
+## Voorbeeld: stel de agenda voor de commissievergadering op
 
-Oatmilk Cooperative moet bepalen welke onderdelen van een proef met retourflessen de meeste tijd nodig hebben tijdens het volgende planningsoverleg. De peiling vraagt iedereen om maximaal twee onderwerpen te kiezen. De details leggen uit hoe het resultaat wordt gebruikt, en elke optie bevat voldoende informatie om deze van de andere opties te onderscheiden.
+All Hands Sailing Club moet bepalen welke onderwerpen de meeste tijd nodig hebben tijdens de commissievergadering van volgende week. De peiling vraagt elk lid om maximaal twee onderwerpen te kiezen. De details leggen uit hoe het resultaat wordt gebruikt, en elke optie bevat voldoende informatie om deze van de andere opties te onderscheiden.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -58,25 +56,21 @@ Oatmilk Cooperative moet bepalen welke onderdelen van een proef met retourflesse
 
 Geef de peiling een concrete vraag als titel. Leg in **Details** uit waar deelnemers rekening mee moeten houden en hoe het resultaat wordt gebruikt. Voeg elke optie toe en stel vervolgens **Minimale keuzes** en **Maximale keuzes** in.
 
-![](form.png)
+![Het formulier voor een Kiezen-peiling met de titel, details, opties en de minimale en maximale keuzes](form.png)
 
 Stel beide grenzen in op 1 wanneer deelnemers precies één optie moeten kiezen. Stel een hoger maximum in als je een shortlist wilt maken. Sta niet zoveel keuzes toe dat deelnemers bijna elke optie kunnen selecteren, want dat maakt het resultaat minder bruikbaar.
 
 Selecteer het potloodpictogram naast een optie om een betekenis of verdere uitleg toe te voegen. Dit helpt wanneer een korte optienaam op verschillende manieren kan worden opgevat.
 
-![](edit_option.png)
-
 Schakel onder **Meer instellingen** de instelling **Opties in willekeurige volgorde weergeven** in om te voorkomen dat de eerste optie een voordeel krijgt.
-
-![](random_order.png)
 
 <!-- translation-section: vote -->
 
 ## Stemmen
 
-Deelnemers selecteren hun voorkeursopties binnen de ingestelde minimum- en maximumgrenzen. In dit voorbeeld selecteert de kiezer **Ophaalschema voor cafés** en **Wasproces** en geeft vervolgens een reden bij de stem die deze keuzes aan de proef koppelt.
+Deelnemers selecteren hun voorkeursopties binnen de ingestelde minimum- en maximumgrenzen. In dit voorbeeld selecteert de kiezer **Winterwedstrijdkalender** en **Criteria voor de jeugdbeurs** en voegt vervolgens een reden bij de stem toe waarin wordt uitgelegd waarom beide afstemming binnen de commissie nodig hebben.
 
-![](voting.png)
+![Stemmen in een Kiezen-peiling met twee geselecteerde agendaonderwerpen en een ingevulde reden bij de stem](voting.png)
 
 Een reden bij een stem kan duidelijk maken waarom een optie belangrijk is en welke werkzaamheden deelnemers daarbij verwachten. Als redenen belangrijk zijn voor het besluit, stel dan vóór het starten van de peiling in dat een reden bij de stem verplicht is.
 
@@ -86,14 +80,12 @@ Een reden bij een stem kan duidelijk maken waarom een optie belangrijk is en wel
 
 Het resultaat toont welk aandeel van alle selecties elke optie heeft ontvangen, hoeveel kiezers die optie hebben geselecteerd en wie nog niet heeft gestemd. Omdat iedereen twee opties kon kiezen, tonen de percentages het aandeel van de selecties en niet het percentage mensen.
 
-![](results.png)
+![Resultaat van een Kiezen-peiling met het aandeel van de selecties en het aantal kiezers per agendaonderwerp](results.png)
 
-In dit voorbeeld is **Ophaalschema voor cafés** drie keer geselecteerd. **Wasproces** en **Rapportage over het retourpercentage** zijn elk twee keer geselecteerd. Het resultaat ondersteunt de keuze om het ophalen bij cafés de meeste tijd op de agenda te geven, terwijl de organisator nog bepaalt hoe de resterende tijd wordt verdeeld tussen de onderwerpen met een gelijk aantal selecties.
+In dit voorbeeld is **Winterwedstrijdkalender** vier keer geselecteerd, **Criteria voor de jeugdbeurs** drie keer, **Reparatie van de hellinglier** twee keer en **Rooster voor de vrijdagavond-BBQ** één keer. Het resultaat ondersteunt de keuze om de winterwedstrijdkalender en de criteria voor de jeugdbeurs de meeste tijd op de agenda te geven.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Deel een conclusie
 
-Deel een conclusie wanneer de peiling sluit. Geef aan wat de groep met het resultaat gaat doen, inclusief hoe eventuele gelijke standen worden opgelost. Zie [Deel een conclusie](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) voor uitleg over hoe conclusies werken.
-
-![Een conclusie die het ophalen van flessen bij cafés de meeste vergadertijd geeft](outcome.png)
+Deel een conclusie wanneer de peiling sluit. Geef aan wat de groep met de uitslag gaat doen, inclusief hoe eventuele gelijke standen worden opgelost. Zie [Deel een conclusie](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) voor uitleg over hoe conclusies werken.

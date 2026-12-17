@@ -1,15 +1,15 @@
 ---
 title: Уваход
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: 6c5d1403fb07257e
   sign-in-with-a-passkey: a75ed78fd4931ce0
   sign-in-with-email-and-password: eb04bf89e8716fd6
-  get-a-sign-in-code: fd4d053a418511a1
+  get-a-sign-in-code: a6018745c3da1da7
   create-an-account: b4c349b7d4199238
   sign-in-with-google: 037d3530a86ca9c5
   other-loomio-sites: b547d062f38ea49e
@@ -60,8 +60,6 @@ title_generated: 5598e3d49090ed95
 Выберыце **Дашліце мне код**, увядзіце свой адрас электроннай пошты і адпраўце форму. Дзеля прыватнасці Loomio паказвае аднолькавае пацвярджэнне незалежна ад таго, ці належыць адрас уліковаму запісу.
 
 Калі адрас належыць вашаму ўліковаму запісу, Loomio дасылае вам шасцізначны код электроннай поштай. Вярніцеся да формы ўваходу, увядзіце код і выберыце **Увайсці**. Тэрмін дзеяння кодаў заканчваецца праз 24 гадзіны, і кожны код можна выкарыстаць толькі адзін раз. Калі ліст не прыходзіць, праверце папку са спамам і пераканайцеся, што вы ўвялі адрас, звязаны з вашым уліковым запісам.
-
-![Форма Loomio для ўводу шасцізначнага кода ўваходу](sign_in_code.png)
 
 Пасля ўваходу з кодам Loomio прапануе задаць або замяніць пароль ці дадаць ключ доступу, калі ваш браўзер падтрымлівае такія ключы. Вы можаце прапусціць гэта і працягваць карыстацца кодамі з электронных лістоў.
 

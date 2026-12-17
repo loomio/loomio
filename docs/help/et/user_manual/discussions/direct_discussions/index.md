@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 53934d3142ce73f4
+  introduction: 74c5eff02789446e
   contacting-someone-via-a-direct-discussion: 26743a016faec465
 title: Otsearutelud
 title_source: ccfab058f1f7c146
 title_generated: 16ef9e79a512937e
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ Lisa inimesi või e-posti aadresse väljale **Kutsu**, et valida, kes saavad aru
 
 Otsearutelud toetavad samu kommentaare, hääletusi ja vormindustööriistu nagu grupi arutelud. Need sobivad hästi privaatseteks vestlusteks või mustanditeks, kui alamgrupp pole vajalik.
 
-![Otsearutelu vorm, kus ühtegi gruppi pole valitud ja väljal Kutsu on Samira Patel](direct-discussion-example.png)
+![Otsearutelu vorm, kus ühtegi gruppi pole valitud ja väljal Kutsu on Ryan Tane](direct-discussion-example.png)
 
 Ava **Kõik grupid** ja vali vahekaardil **Lõimed** filter **Otse** (või vali kaardil **Lõimed** otsearutelude arv), et näha oma otsearutelusid. Sealt vali **Uus lõim**, et alustada otsearutelu. Saad ka avada jaotise **Inimesed** lehel **Kõik grupid** ja valida kellegi nime kõrval **Otselõim**.
 

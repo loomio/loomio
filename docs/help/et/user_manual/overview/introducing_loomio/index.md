@@ -2,35 +2,35 @@
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 52419272ea091f6f
   choose-one-useful-starting-point: 88a5c38986ab3cc8
-  prepare-the-group-before-inviting-people: 8952fe1be3502f61
+  prepare-the-group-before-inviting-people: 1f4eff21831cd17a
   decide-where-work-belongs: 29dabd39ad83fdd2
   decide-how-your-group-decides: fcd5265a1f669f07
   if-your-process-is-already-established: 1c2bce9b9d58d8a8
   if-your-group-is-still-deciding: 1e19c7e5831b16cb
-  invite-people: 5e976d5d1d971ed8
-  help-everyone-participate-once: 63afb925c9c79af3
-  use-notifications-deliberately: 4319cd33b8a1a8e1
-  complete-the-first-process: d5b17986ca43a0ad
+  invite-people: 15e03b14d433ee6f
+  help-everyone-participate-once: bd7e6bc7262c46f2
+  use-notifications-deliberately: b095e1960863cf11
+  complete-the-first-process: 49ec590de49a78d9
 title: Loomio tutvustamine oma grupile
 title_source: 4f1540fbaadc657b
 title_generated: e7f4ce5b6e8f405a
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,6 +68,8 @@ Loo inimestele kasulik ja äratuntav koht, kuhu tulla:
 - loo harjutusarutelu, kui liikmetel oleks kasu kommentaaride, reaktsioonide ja hääletamise proovimisest ilma tagajärgedeta.
 
 Kasuta oma profiilil enda fotot ja grupi juures organisatsiooni logo. See aitab inimestel ära tunda, kes neid kutsus ja millise organisatsiooni kohta e-kiri käib.
+
+![Ettevalmistatud grupi leht kaaneillustratsiooni, kirjelduse, kategooriasiltide ja kinnitatud tervituslõimega](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -129,7 +131,7 @@ Kui grupp ei ole veel valmis kõiki reegleid paika panema, leppige kokku ajutise
 
 ## Kutsu inimesi
 
-[Kutsu inimesi](/en/user_manual/groups/inviting_people) lühikese isikliku sõnumiga, mis selgitab:
+[Kutsu inimesi](/en/user_manual/groups/member_management#send-invitations-via-email) lühikese isikliku sõnumiga, mis selgitab:
 
 - miks grupp Loomiot kasutab;
 - mida sa palud neil esimesena teha;
@@ -137,6 +139,8 @@ Kui grupp ei ole veel valmis kõiki reegleid paika panema, leppige kokku ajutise
 - kust nad saavad abi.
 
 Võid alustada väikese rühma inimestega, kes protsessi aktiivselt katsetavad, või kutsuda kogu grupi, kui kõik peavad algusest peale osalema. Mõlemal juhul pane neile arutelu valmis, mitte ära kutsu inimesi tühja gruppi.
+
+![Inimeste kutsumine gruppi lühikese isikliku tervitussõnumiga](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -153,6 +157,8 @@ Palu inimestel:
 
 Liikmed ei pea parooli looma. Nad saavad [e-postiga sisse logida](/en/user_manual/users/signing_in) ning vastata sobivatele arutelu e-kirjadele ilma, et peaksid esmalt lõime tagasi minema.
 
+![Ettepanekus hääletamine ja lühikese põhjenduse lisamine](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Kasuta teavitusi läbimõeldult
@@ -164,6 +170,8 @@ Arutelu alustamisel teavita inimesi, kelle sisendit selles etapis vaja on. Kasut
 Kui lood arutelu ja hääletuse koos ainult häälte kogumiseks, väldi arutelu kutse saatmist, millele järgneb kohe hääletuse kutse. Alusta arutelu inimesi teavitamata ja kutsu nad hääletuse kaudu, või vii läbi [eraldiseisev hääletus](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 Näita liikmetele [kokkuvõtte- ja teavitusseadeid](/en/user_manual/users/email_settings), eriti kui nad ei plaani Loomiot iga päev külastada.
+
+![Grupi teavitusseaded valikutega Ainult kokkuvõte, Kui mind teavitatakse ja Kogu tegevus](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -178,5 +186,7 @@ Esimene protsess peaks näitama kogu terviklikku mustrit:
 5. Avalda [järeldus](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), mis ütleb, mida otsustati ja mis saab edasi.
 
 Järeldus tõmbab protsessile joone alla ja loob jälje, mille juurde liikmed saavad hiljem tagasi tulla. Pärast seda küsi, mis toimis, kohanda protsessi ja vali järgmine korduv tööülesanne, mida Loomios läbi viia.
+
+![Avaldatud järeldus, mis lõpetab ettepaneku koos ülevaatamiskuupäevaga](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 Juhitud teekonna kohta arutelust otsuseni vaata juhendit [Otsuste tegemine](/guides/making-decisions/). Koosolekute ja ametlike hääletuste töövoogude kohta vaata juhendeid [Paremad koosolekud](/guides/better-meetings/) ja [Üldkoosolekud ja ametlikud otsused](/guides/agms-and-resolutions/).

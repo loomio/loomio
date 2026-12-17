@@ -1,28 +1,28 @@
 ---
 title: Ваш профиль
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
   passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 3e1ff88b32d33023
-  edit-profile: ba244a40fd9417bb
-  update-your-personal-info: 875d02b61009699f
-  uploading-a-profile-photo: 2436ad3adbf6d108
+  edit-profile: 808b98751f3d16f5
+  update-your-personal-info: 39e02c5124e007e5
+  uploading-a-profile-photo: 8fdf3a669fce9a52
   language-settings: 5239a34d1e3501a7
-  resetting-your-password: f57f391fa1eb63b8
+  resetting-your-password: 061aa791db327839
   merge-accounts: c44cf5aafadb0e26
   deleting-your-account: f3743333a2c74b9d
   time-zone: 6fb5dc4616fe4358
@@ -43,8 +43,6 @@ title_generated: dfd010e16a4d6366
 
 Выберите своё имя в боковой панели, чтобы открыть **Настройки пользователя**, затем выберите **Редактировать профиль**. Если боковая панель закрыта, откройте её с помощью кнопки меню (**☰**).
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## Обновление личной информации
@@ -57,15 +55,13 @@ title_generated: dfd010e16a4d6366
 - **Введение** — несколько строк о себе для других участников вашей группы.
 - **Расположение** — полезно для удалённо работающих или распределённых групп, чтобы другие люди знали, где вы находитесь.
 
-![](user_profile.png)
+![Форма «Редактировать профиль» с настройками имени, адреса электронной почты, имени пользователя, введения, расположения, языка и часового пояса](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## Загрузка фотографии профиля
 
 При создании учётной записи Loomio изображением вашего профиля по умолчанию будут ваши инициалы. Чтобы загрузить фотографию, выберите своё изображение на странице профиля.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -84,8 +80,6 @@ title_generated: dfd010e16a4d6366
 ## Сброс пароля
 
 Чтобы изменить пароль, откройте **Настройки пользователя**, выбрав своё имя в боковой панели, затем выберите **Сбросить пароль**.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

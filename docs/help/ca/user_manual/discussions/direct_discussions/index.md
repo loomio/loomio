@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 283578e304c1f94c
+  introduction: c583b7b1418d3077
   contacting-someone-via-a-direct-discussion: c74c443ae8d0d8fc
 title: Discussions directes
 title_source: ccfab058f1f7c146
 title_generated: b13de23899586289
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ Afegeix persones o adreces electròniques al camp **Convida** per triar qui hi p
 
 Les discussions directes admeten els mateixos comentaris, enquestes i eines de format que les discussions de grup. Són útils per a converses privades o esborranys quan no cal un subgrup.
 
-![Un formulari de discussió directa sense cap grup seleccionat i amb Samira Patel al camp Convida](direct-discussion-example.png)
+![Un formulari de discussió directa sense cap grup seleccionat i amb Ryan Tane al camp Convida](direct-discussion-example.png)
 
 Obre **Tots els grups** i tria **Directes** a **Fils** (o tria el recompte de fils directes a la targeta **Fils**) per veure les teves discussions directes. Des d'allà, tria **Fil nou** per iniciar una discussió directa. També pots obrir **Persones** a **Tots els grups** i triar **Fil directe** al costat del nom d'algú.
 

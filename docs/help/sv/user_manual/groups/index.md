@@ -1,49 +1,28 @@
 ---
 sections:
-  introduction: 898c4f0b7d3b8a80
-  administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  introduction: fd1569e1952430f0
 generated:
-  introduction: a1053b38b5b9705a
-  administration-facilitation-and-moderation-code-of-conduct: 18a04e0e01d9098a
-  group-features: c69f365f65fce658
+  introduction: 68230d1b97bdd612
 title: Grupper
 title_source: 39bbb719fa2b9d22
 title_generated: 8849f7325da15892
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Grupper
 
-En Loomio-grupp är en gemensam plats där medlemmar för diskussioner, delar information och fattar beslut tillsammans.
+En Loomio-grupp är den gemensamma platsen för din organisation, kommitté eller ditt team. Den samlar allt ert arbete på ett ställe: diskussioner, förslag, omröstningar, uppgifter, filer och händelser.
 
-![Gruppsidan för The Oatmilk Cooperative med beskrivning och diskussionslista](group_page.png)
+![Gruppsidan för All Hands Sailing Club med beskrivning och diskussionslista](group_page.png)
 
-Du kan anpassa gruppsidan med namn, beskrivning, logotyp, omslagsbild och länkar till dokument, till exempel gruppens uppdragsbeskrivning. Det hjälper medlemmarna att förstå gruppens syfte och hur de kan delta.
+Som medlem i en grupp kan du se allt som finns i den och delta när du är redo. Du behöver inte bli inbjuden till varje samtal ett i taget – allt som gruppen diskuterar och beslutar om finns samlat på gruppsidan. När gruppen växer kan du också lägga till [undergrupper](/en/user_manual/groups/subgroups) för kommittéer eller arbetsgrupper som behöver ett eget utrymme.
 
-Kom igång genom att [skapa en grupp](/en/user_manual/groups/starting_a_group), välja dess [sekretessinställningar](/en/user_manual/groups/settings/privacy) och [bjuda in personer](/en/user_manual/groups/inviting_people).
+De flesta går med som medlemmar som kan läsa, kommentera och rösta. Några betrodda personer fungerar som **gruppadmins** (som tar hand om inställningar, sekretess och medlemskap) eller **moderatorer** (som hjälper till att hålla diskussioner organiserade och välkomnande). Du kan när som helst justera vad varje roll kan göra i [Roller och behörigheter](/en/user_manual/groups/settings/permissions).
 
-Om du förbereder en ny grupp, se [Introducera Loomio för din grupp](/en/user_manual/overview/introducing_loomio) för en praktisk arbetsgång från att välja den första uppgiften till att dokumentera en slutsats.
-
-<!-- translation-section: group-features -->
-
-## Gruppfunktioner
-
-Gruppadmins kan slå på eller av valfria gruppflikar under **Inställningar → Funktioner**:
-
-- **Kalender** (avstängd som standard): Aktiverar [gruppkalendern](/en/user_manual/groups/calendar), prenumerationer på kalenderflöden och externa kalenderflöden, samt inkluderar gruppens kalender på medlemmarnas översikter.
-- **Uppgifter** (påslagen som standard): Visar eller döljer gruppens flik [Uppgifter](/en/user_manual/discussions/tasks). Om ingen av en medlems grupper har Uppgifter eller Kalender aktiverat döljs den fliken även på deras översikt.
-
-![Inställningar för gruppfunktioner](settings/group_features.png)
-
-<!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
-
-## Uppförandekod
-
-En uppförandekod hjälper medlemmarna att förstå hur de kan delta och hur gruppen hanterar olämpligt beteende. Se [Handledningen för samtalsledare](/guides/facilitators-guide/commencing/#culture-protocol-expectations) för vägledning om hur du tydliggör förväntningar.
+Redo att skapa en plats för ditt team? Gå vidare till [Starta en grupp](/en/user_manual/groups/starting_a_group) för att skapa din grupp, eller läs [Introducera Loomio för din grupp](/en/user_manual/overview/introducing_loomio) för tips om hur du får med alla.

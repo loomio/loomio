@@ -1,51 +1,51 @@
 ---
 title: Formato
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: dea8b16938cf22ad
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: af03b59a4ac1cbc0
-  attach-file: 7d6256f804a150da
-  remove-attachments: 04f5f99e7ff85307
-  insert-image: 6a6302978276f263
-  insert-link: 634a21652141655a
-  insert-emoji: 6f71a9ebfec385fd
-  headings: 64552fdcecbdb0d3
-  bold-italicize-strikethrough: e303cd5058dd54c0
-  list: 55ae96bc476041fa
-  numbered-list: f73ffb26358a680f
-  task-list: b6e9b01d34e15741
-  colors: '04893ed5e46863eb'
-  align: 6ef06d1e8765e36e
-  embed-videos-and-webpages: 52f8f081093e5a5e
-  quote: 9265f0acc8d053a6
-  code-block: ae64ce587c4eb36f
-  divider: 0ff1a9b02aed97fb
-  add-table: 1f48138c7c5d850d
+  introduction: 28b1cd7ab5d03d1d
+  attach-file: faffea19e48aea85
+  remove-attachments: efddec0669e01765
+  insert-image: 27ca9974bcf1d88a
+  insert-link: acb5f08fa177eda8
+  insert-emoji: 4011b267336cb70c
+  headings: 8a76027774ef3957
+  bold-italicize-strikethrough: 4f2f0979ba74c1e3
+  list: 8286a3ec17269688
+  numbered-list: 8531b424146e097e
+  task-list: c6b6fbc58df04a2a
+  colors: f559da186e2643f8
+  align: 51841841858e3ec5
+  embed-videos-and-webpages: 4d10830b8dc398aa
+  quote: 8633eb769fa29666
+  code-block: 305680012f53294c
+  divider: e778eda83a2c24c4
+  add-table: 58c5038b37d8c08a
   markdown: f1d1a7e056168b50
   rich-text: f30cd261ad80c2d8
   linking-to-threads-and-groups: 3a24f2e0f2cb8188
@@ -61,7 +61,7 @@ La barra de formato aparece debajo del campo de texto cuando inicias o editas un
 
 Pasa el cursor sobre cualquier icono para ver su nombre.
 
-![](thread_format_bar.png)
+![Barra de formato expandida sobre un borrador con formato de una reunión informativa sobre una regata de vela con encabezados, texto resaltado, lista, cita, tabla y un PDF adjunto](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -69,15 +69,11 @@ Pasa el cursor sobre cualquier icono para ver su nombre.
 
 Selecciona el icono del clip debajo del campo de texto para adjuntar archivos de tu dispositivo.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Eliminar archivos adjuntos
 
 Mientras editas, selecciona **×** junto al nombre de un archivo para eliminarlo.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -85,7 +81,7 @@ Mientras editas, selecciona **×** junto al nombre de un archivo para eliminarlo
 
 Selecciona **Insertar imagen** para subir una imagen, o pega una directamente en el editor. La imagen aparece dentro del texto de tu discusión, encuesta o comentario.
 
-![](format_insert_example.png)
+![Foto de navegación al atardecer insertada en línea dentro del editor de discusiones](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -98,8 +94,6 @@ Puedes añadir un enlace a cualquier página web o documento en línea:
 3. Pega la URL en **Inserte un enlace** y selecciona **Enviar una solicitud**.
 
 Revisa los permisos para compartir cualquier documento externo para que los participantes puedan abrirlo. Si aparece una vista previa del enlace debajo de tu texto, puedes eliminarla.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -125,8 +119,6 @@ En un segundo paso puedes elegir la parte superior del hilo o del grupo, o limit
 
 Selecciona el icono de la cara sonriente para elegir un emoji.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Encabezados
@@ -135,15 +127,11 @@ Usa **Encabezado 1**, **Encabezado 2** y **Encabezado 3** para estructurar discu
 
 Los encabezados `H1`–`H3` en el contexto de un hilo aparecen directamente en la barra lateral **Saltar a**, y los comentarios que incluyen un encabezado `H1`–`H3` se añaden automáticamente a **Saltar a** como enlaces de hito. También puedes enlazar directamente a cualquier encabezado de un hilo o de la descripción de un grupo escribiendo **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Negrita, cursiva y tachado
 
 Selecciona el texto y elige negrita, cursiva o tachado para destacar o tachar palabras.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -151,23 +139,17 @@ Selecciona el texto y elige negrita, cursiva o tachado para destacar o tachar pa
 
 Usa **Lista** para crear listas con viñetas.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## Lista numerada
 
 Usa **Lista numerada** para pasos o elementos ordenados.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
 ## Lista de tareas
 
 Usa **Lista de tareas** para añadir casillas de verificación. Escribe una @mención mientras redactas una tarea para asignarla a un miembro del grupo y, después, selecciona **Añadir fecha de vencimiento** para establecer una fecha de vencimiento y un recordatorio.
-
-![](format_tasks.png)
 
 Consulta [Asignar y hacer un seguimiento de las tareas](/en/user_manual/discussions/tasks/) para obtener más información.
 
@@ -177,15 +159,11 @@ Consulta [Asignar y hacer un seguimiento de las tareas](/en/user_manual/discussi
 
 Usa **Colores** para resaltar el texto seleccionado.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## Alinear
 
 Alinea el texto a la izquierda, al centro o a la derecha.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -196,7 +174,7 @@ Puedes insertar vídeos y páginas web compatibles en cualquier lugar donde apar
 1. Copia la URL del vídeo o de la página web.
 2. Selecciona **Video integrado**, pega la URL y selecciona **Enviar una solicitud**.
 
-![](format_embed.png)
+![Cuadro de diálogo de inserción con la URL de un vídeo introducida encima de la barra de formato](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -209,15 +187,11 @@ Puedes insertar vídeos y páginas web compatibles en cualquier lugar donde apar
 
 Usa **Presupuesto** para separar una cita del resto del texto o llamar la atención sobre un texto clave.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Bloque de código
 
 Usa **Bloque código** para mostrar código o texto preformateado.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -225,15 +199,11 @@ Usa **Bloque código** para mostrar código o texto preformateado.
 
 Usa **Divisor** para insertar una línea horizontal entre secciones.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## Añadir una tabla
 
 Inserta una tabla y usa los controles de la tabla para añadir o eliminar filas y columnas.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 

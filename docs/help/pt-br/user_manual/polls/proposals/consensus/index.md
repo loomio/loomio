@@ -1,26 +1,26 @@
 ---
 title: Consenso
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: c3e13240229ee061
   when-to-use-consensus: e3291485b172f027
-  example-adopt-a-bottle-return-standard: 1a46eff136a0342a
-  set-up-the-proposal: 1a0a00fc4af0697b
-  vote: bd7a6588e4a1916d
-  read-the-results: 1bbd4707f09af37c
-  share-an-outcome: 2c082472cc5af133
+  example-adopt-a-bottle-return-standard: ae4ca102b94d5f0e
+  set-up-the-proposal: de47f65147c3fb49
+  vote: d2d4f2b133e946c9
+  read-the-results: 136615a26bd6d476
+  share-an-outcome: 1f930d7ed17270e0
 title_source: 8abe09bf65aefdb8
 title_generated: a633645d078dc2da
 ---
@@ -43,9 +43,9 @@ O consenso geralmente exige discussão e elaboração da proposta antes da vota�
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Exemplo: adotar um padrão de devolução de garrafas
+## Exemplo: adotar uma política de proteção do clube
 
-A Cooperativa Oatmilk desenvolveu um padrão que abrange cauções, coleta, lavagem, registros de segurança dos alimentos e relatórios. Como todas as equipes vão usá-lo, a cooperativa busca consenso antes de adotá-lo.
+O All Hands Sailing Club elaborou um Código de Conduta e uma Política de Proteção a Jovens que abrangem treinadores, oficiais de regata, capitães e pais. Como todos os membros estão sujeitos a eles, o clube busca consenso antes de adotá-los.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ A Cooperativa Oatmilk desenvolveu um padrão que abrange cauções, coleta, lava
 
 Apresente o acordo completo em consideração e inclua links para informações de apoio. Explique cada resposta, especialmente a distinção entre discordar e bloquear. Reserve tempo suficiente para perguntas e alterações.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Vote
 
 Os participantes escolhem a resposta que corresponde à sua posição e explicam os interesses ou as preocupações que a motivam. O motivo de um bloqueio deve indicar por que adotar a proposta violaria uma necessidade fundamental ou um princípio acordado.
 
-![](../proposal_consensus_voting.png)
+![Formulário de votação por consenso para adotar o Código de Conduta e a Política de Proteção a Jovens do All Hands](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Os participantes escolhem a resposta que corresponde à sua posição e explicam
 
 O gráfico mostra a distribuição das respostas. Analise todos os motivos de discordância e bloqueio; o consenso é um processo de resolução de preocupações, não apenas de contagem de votos de concordância.
 
-![](../proposal_consensus_results.png)
+![Resultados do consenso mostrando apoio e uma discordância construtiva solicitando um contato independente de proteção](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Compartilhe uma conclusão
 
 Quando a proposta for encerrada, compartilhe uma conclusão. Se o grupo chegou a um acordo, registre o acordo final e quem é responsável. Caso contrário, registre o que será revisado e quando o grupo retomará a proposta. Veja [Compartilhe uma conclusão](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) para entender como as conclusões funcionam.
-
-![Uma conclusão informando que não houve consenso e que o padrão será revisado](outcome.png)

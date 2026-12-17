@@ -4,6 +4,8 @@
 
 Polls collect selections, scores, allocations, rankings, availability, or election ballots. Choose a voting method based on what participants need to express and how you plan to use the result. Use a [Proposal](/en/user_manual/polls/proposals/) when people need to respond to a statement or course of action.
 
+![The Polls tab of the template picker showing Choose, Score, Allocate, Rank, Time poll, Event, and STV Election](poll_templates_list.png)
+
 | What you want to do | Method | How the result works |
 | --- | --- | --- |
 | Find popular options or make a shortlist | [Choose](/en/user_manual/polls/choose) (multiple choice) | Counts selections for each option |

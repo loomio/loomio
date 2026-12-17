@@ -1,34 +1,34 @@
 ---
 sections:
   introduction: a8163542495f8a53
-  comment: 94c20a0a9a3ba16c
-  reply-to-a-comment: '093c6ad2c2751cb8'
-  get-someone-s-attention: 23529e6d4f47ed66
-  reactions: 5f82546a69fda018
-  vote: c16fea7f171856c8
-  state-a-reason: 47f972ac0f8edc4e
-  change-your-vote: a6a6a8d327f66483
-  results: 375780d5868ee81d
-  outcome: 23a179d6780dd7c5
+  comment: 536766e67b91cf0f
+  reply-to-a-comment: c96edb2cd9e4b41b
+  get-someone-s-attention: a1557e25c7860740
+  reactions: 888e161e6e42c640
+  vote: 8669a50aa94fb83e
+  state-a-reason: e2eb2203a404b532
+  change-your-vote: e258f4f7ed7101ae
+  results: e5f808406398c680
+  outcome: 5e962cd3091be37b
 generated:
   introduction: e53a5b9a6dc7f197
-  comment: ad4fd6e111d87ca8
-  reply-to-a-comment: 63cc4a32bb4d5681
-  get-someone-s-attention: 2b316c1a509149ad
-  reactions: cd07d7180bdf4c09
-  vote: e5b52e53ce44c2a6
-  state-a-reason: 7c7799a4c6e9eb8a
-  change-your-vote: 5a588f937f63e25f
-  results: e639a8ded2ae28c8
-  outcome: 4fc2955d5a9b1761
+  comment: 589a8593f77693b6
+  reply-to-a-comment: 8b8986d06d36bbbd
+  get-someone-s-attention: c7c68f5a4ef7c482
+  reactions: aae9c2608488ebfe
+  vote: 87cc0a652ff0fe9f
+  state-a-reason: 35422ab8b28a0de7
+  change-your-vote: 9eaf717ee2884bd0
+  results: a1be40633f6376ba
+  outcome: cb260f9d77e969f3
 title: Slik deltar du
 title_source: a7854841fbd99ee4
 title_generated: 9bd0585d15688e16
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/how-to-participate.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Når du har logget inn i en Loomio-gruppe, kan du delta i diskusjoner og stemme 
 
 Skriv en kommentar i en diskusjonstråd for å dele tankene dine. Alle som kan se tråden, kan lese kommentaren din, svare på den eller reagere på den.
 
-![](comment_add.png#width-90)
+![Kommentarfelt i diskusjonen Winter Twilight Racing](comment_add.png#width-90)
 
 <!-- translation-section: reply-to-a-comment -->
 
@@ -51,7 +51,7 @@ Skriv en kommentar i en diskusjonstråd for å dele tankene dine. Alle som kan s
 
 Svar direkte på en kommentar for å svare på et bestemt poeng. Loomio publiserer svaret ditt i tråden og varsler den som skrev kommentaren.
 
-![](comment_reply.png#width-90)
+![Svarskjema rett under en kommentar der forfatteren er omtalt](comment_reply.png#width-90)
 
 <!-- translation-section: get-someone-s-attention -->
 
@@ -59,7 +59,7 @@ Svar direkte på en kommentar for å svare på et bestemt poeng. Loomio publiser
 
 Skriv **@** etterfulgt av navnet til en person i en kommentar for å varsle vedkommende.
 
-![](comment_mention.png#width-90)
+![Skriver @ i en kommentar for å velge et klubbmedlem fra omtalemenyen](comment_mention.png#width-90)
 
 <!-- translation-section: reactions -->
 
@@ -67,7 +67,7 @@ Skriv **@** etterfulgt av navnet til en person i en kommentar for å varsle vedk
 
 Legg til en emoji-reaksjon for å vise at du har sett en kommentar, uten å skrive et svar eller sende et e-postvarsel.
 
-![](comment_reaction.png#width-90)
+![Emojivelger åpnet på en kommentar for å legge til en reaksjon](comment_reaction.png#width-90)
 
 <!-- translation-section: vote -->
 
@@ -77,7 +77,7 @@ Legg til en emoji-reaksjon for å vise at du har sett en kommentar, uten å skri
 
 Loomio har flere avstemningstyper. Eksempelet nedenfor viser et forslag med alternativene **Enig**, **Avstår** og **Uenig**.
 
-![](proposal_example.png#width-90)
+![Forslag om finansiering av regatta med Enig valgt og en begrunnelse for stemmen fylt ut](proposal_example.png#width-90)
 
 <!-- translation-section: state-a-reason -->
 
@@ -85,19 +85,13 @@ Loomio har flere avstemningstyper. Eksempelet nedenfor viser et forslag med alte
 
 Du kan legge til en kort **Begrunnelse** for å forklare stemmen din. Dette er valgfritt med mindre avstemningen krever en begrunnelse.
 
-![](vote_reason.png#width-90)
-
 <!-- translation-section: change-your-vote -->
 
 ### Endre stemmen din
 
-Du kan endre stemmen din når som helst før en avstemning lukkes, for eksempel hvis det kommer ny informasjon. (Stemmer i anonyme avstemninger kan ikke endres etter at du har sendt dem inn.)
+Du kan endre stemmen din når som helst før en avstemning lukkes, for eksempel hvis det kommer ny informasjon, og oppdatere begrunnelsen din for å forklare hvorfor. (Stemmer i anonyme avstemninger kan ikke endres etter at du har sendt dem inn.)
 
-![](vote_change.png#width-90)
-
-Du kan også oppdatere begrunnelsen din for å forklare hvorfor du endret stemmen din.
-
-![](vote_edit.png#width-90)
+![Dialogboks for redigering av stemme som viser en endret posisjon og oppdatert begrunnelse](vote_edit.png#width-90)
 
 <!-- translation-section: results -->
 
@@ -105,7 +99,7 @@ Du kan også oppdatere begrunnelsen din for å forklare hvorfor du endret stemme
 
 I de fleste avstemninger oppdateres resultatet etter hvert som folk stemmer. (Noen avstemninger skjuler resultatet til avstemningen lukkes.)
 
-![](proposal_results.png#width-90)
+![Resultatdiagram og velgerbegrunnelser for forslaget om finansiering av regatta](proposal_results.png#width-90)
 
 Delte resultat er vanlige ved vanskelige temaer og betyr ikke at prosessen har mislyktes. Nye perspektiver hjelper ofte gruppen med å skrive et bedre forslag.
 
@@ -115,4 +109,4 @@ Delte resultat er vanlige ved vanskelige temaer og betyr ikke at prosessen har m
 
 Når en avstemning lukkes, kan den som opprettet den, publisere en **Konklusjon** for å dokumentere hva som ble bestemt, og hva som skjer videre.
 
-![](proposal_outcome.png#width-90)
+![Publisert konklusjon som oppsummerer den godkjente finansieringen av regatta og neste steg](proposal_outcome.png#width-90)

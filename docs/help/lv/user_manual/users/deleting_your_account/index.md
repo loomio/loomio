@@ -2,19 +2,19 @@
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: d0707d7b7e6934a6
   what-does-delete-account-mean: 48312cecac4279d5
-  to-delete-your-account-entirely: e6dd12c5ed547ad1
+  to-delete-your-account-entirely: bb29763dac71240c
 title: Konta dzēšana
 title_source: 26a117d6f45e95e8
 title_generated: ac9ecb3da6eb5e3b
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -44,13 +44,10 @@ Lai uzzinātu vairāk par to, kā Loomio apstrādā tavus datus, skati mūsu [pr
 
 1. Pieraksties Loomio.
 2. Sānjoslā atlasi savu vārdu, lai atvērtu sadaļu **Lietotāja iestatījumi**. Ja sānjosla ir aizvērta, atver to ar izvēlnes pogu (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. Sadaļā **Deaktivizēt vai dzēst** atlasi **Dzēst kontu**.
 
-![](delete_user.png)
+![Lapa Lietotāja iestatījumi ar izceltu opciju Dzēst kontu sadaļā Deaktivizēt vai dzēst](delete_user.png)
 
 4. Apstiprini, ka vēlies neatgriezeniski dzēst savu kontu.
 
-![](permanently_delete_account.png#width-80)
+![Apstiprinājuma logs neatgriezeniskai Loomio konta dzēšanai](permanently_delete_account.png#width-80)

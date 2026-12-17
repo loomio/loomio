@@ -1,15 +1,15 @@
 ---
 title: Прамыя дыскусіі
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 5d7c77c98106f84e
+  introduction: d2b400cb4cde0547
   contacting-someone-via-a-direct-discussion: 0a1537552aaac160
 title_source: ccfab058f1f7c146
 title_generated: 5be7bc94dfa08ff2
@@ -25,7 +25,7 @@ title_generated: 5be7bc94dfa08ff2
 
 Прамыя абмеркаванні падтрымліваюць тыя ж каментарыі, апытанні і інструменты фарматавання, што і абмеркаванні ў групах. Яны падыходзяць для прыватных размоў або чарнавікоў, калі няма патрэбы ў падгрупе.
 
-![Форма прамога абмеркавання без выбранай групы і з Самірай Патэл у полі «Запрасіць»](direct-discussion-example.png)
+![Форма прамога абмеркавання без выбранай групы і з Раянам Тэйнам у полі «Запрасіць»](direct-discussion-example.png)
 
 Адкрыйце **Усе групы** і выберыце **Прамыя** ў раздзеле **Тэмы** (або націсніце на колькасць прамых тэм на картцы **Тэмы**), каб убачыць свае прамыя абмеркаванні. Адтуль выберыце **Новая тэма**, каб пачаць прамое абмеркаванне. Вы таксама можаце адкрыць раздзел **Людзі** ва **Усіх групах** і выбраць **Прамая тэма** побач з імем патрэбнага чалавека.
 

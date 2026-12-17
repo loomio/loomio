@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 4f8038f4d8e0c6ca
+  introduction: 21cea78e7baffe50
   common-uses: 8d5d70078a420ce0
   boards-and-governance: 7a8c01eefde53c3d
   member-participation: 7b5cccb2ebd227c1
@@ -14,11 +14,11 @@ generated:
 title: Diskusijas
 title_source: 60157cfcfe3f31c3
 title_generated: 1e04ec4e532cff22
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -36,7 +36,7 @@ Diskusijas vari izmantot visam — no vispārīgiem jaunumiem līdz strukturēt�
 
 Cilvēkiem komentējot un balsojot, pavedienā veidojas būtisko posmu ieraksts, pie kura vari pāriet jebkurā laikā. Lai sāktu, skati [Diskusijas sākšana](/en/user_manual/discussions/starting_a_discussion/) un [Pavedienu izmantošana](/en/user_manual/discussions/using_discussions/).
 
-![Diskusija par atkārtoti lietojamām pudelēm kafejnīcas klientiem ar komentāru un priekšlikumu](discussion-example.png)
+![Diskusija par ziemas krēslas sacīkšu un drošības uz ūdens protokolu ar komentāru un priekšlikumu](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

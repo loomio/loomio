@@ -1,26 +1,26 @@
 ---
 title: Кансенсус
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: 6a54b08204419275
   when-to-use-consensus: 0fb1edaad3e2fc3d
-  example-adopt-a-bottle-return-standard: 9633142375c3c984
-  set-up-the-proposal: e434c98677759508
-  vote: 0326b2f5f05db32b
-  read-the-results: 0abfbc8b8ad6b8fc
-  share-an-outcome: a5523d47607f27ab
+  example-adopt-a-bottle-return-standard: 0a60ec4cb2459f00
+  set-up-the-proposal: 4f52ae097e91c1b5
+  vote: 627520a8bd49cd6a
+  read-the-results: 1ef208a2281c3577
+  share-an-outcome: 143aa6e72ce56a66
 title_source: 8abe09bf65aefdb8
 title_generated: d4cc0911c6b0e078
 ---
@@ -43,9 +43,9 @@ title_generated: d4cc0911c6b0e078
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Прыклад: прыняць стандарт вяртання бутэлек
+## Прыклад: прыняць палітыку абароны ў клубе
 
-Кааператыў Oatmilk распрацаваў стандарт, які ахоплівае закладныя плацяжы, збор, мыццё, вядзенне запісаў аб бяспецы харчовых прадуктаў і справаздачнасць. Паколькі кожная каманда будзе ім карыстацца, кааператыў імкнецца дасягнуць кансенсусу перад яго прыняццем.
+Яхт-клуб All Hands распрацаваў Кодэкс паводзін і Палітыку абароны моладзі, якія тычацца трэнераў, суддзяў гонак, шкіпераў і бацькоў. Паколькі гэтыя правілы абавязковыя для ўсіх удзельнікаў, клуб імкнецца дасягнуць кансенсусу перад іх прыняццем.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ title_generated: d4cc0911c6b0e078
 
 Выкладзіце поўны тэкст пагаднення, якое разглядаецца, і дадайце спасылкі на дапаможную інфармацыю. Растлумачце кожны варыянт адказу, асабліва розніцу паміж нязгодай і блакаваннем. Дайце дастаткова часу для пытанняў і паправак.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Галасуйце
 
 Удзельнікі выбіраюць адказ, які адпавядае іх пазіцыі, і тлумачаць інтарэсы або сумненні, на якіх яна грунтуецца. Прычына блакавання павінна тлумачыць, чаму прыняцце прапановы парушыла б асноўную патрэбу або ўзгоднены прынцып.
 
-![](../proposal_consensus_voting.png)
+![Форма галасавання па кансенсусе для прыняцця Кодэкса паводзін і Палітыкі абароны моладзі All Hands](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ title_generated: d4cc0911c6b0e078
 
 Дыяграма паказвае суадносіны адказаў. Разгледзьце кожны голас «Не пагаджаюся» і кожную прычыну блакавання; кансенсус — гэта працэс вырашэння пытанняў, якія выклікаюць сумненні, а не толькі падлік галасоў «Пагаджаюся».
 
-![](../proposal_consensus_results.png)
+![Вынікі кансенсусу, якія паказваюць падтрымку і канструктыўную нязгоду з просьбай прызначыць незалежную кантактную асобу па пытаннях абароны](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Падзяліцеся высновай
 
 Калі галасаванне па прапанове закрыецца, падзяліцеся высновай. Калі група дасягнула згоды, запішыце канчатковае пагадненне і хто адказвае за яго выкананне. У адваротным выпадку запішыце, што будзе перагледжана і калі група вернецца да прапановы. Пра тое, як працуюць высновы, чытайце на старонцы [Падзяліцеся высновай](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Выснова, у якой паведамляецца, што кансенсусу не дасягнулі і стандарт будзе перагледжаны](outcome.png)

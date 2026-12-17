@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 01e6a513336614b5
-  open-invite-people: d2341fbda5b94ffc
-  choose-an-audience: 6660f143ba5ee036
-  check-your-recipients: 0afa5c1e554ecd10
+  open-invite-people: b81942a931c37d0d
+  choose-an-audience: 175b87c23b70f7d9
+  check-your-recipients: b0745fab9db4586f
   invite-by-name-or-email: 85ce2a210126ecf8
   guest-access: 0bef83443a0942d9
   send-invitations-and-notifications: 47163f36c8477073
@@ -21,9 +21,9 @@ title: Convidar pessoas
 title_source: b926eb8921d85971
 title_generated: 78d2d476af72d5ea
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -38,8 +38,6 @@ Convide pessoas para chamar a atenção delas para uma discussão ou dar a convi
 ## Abra Convidar pessoas
 
 Selecione **Convidar pessoas** na barra lateral direita da conversa para abrir **Gerenciar membros da thread**.
-
-![Convidar pessoas na barra lateral da conversa](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Selecione o nome do seu grupo para notificar seus membros sobre a discussão. El
 
 Ao selecionar outro grupo, você convida os membros dele para esta discussão. Quem não pertence ao grupo da discussão participa como convidado: pode ler e participar desta conversa sem entrar no grupo nem ver as outras discussões privadas dele.
 
-Por exemplo, o subgrupo **Bottle Trial Board** pode convidar seu grupo principal, **Oatmilk Cooperative**, para discutir o teste das garrafas. Os membros da cooperativa que não fazem parte do conselho participam como convidados apenas nessa conversa.
+Por exemplo, o subgrupo **Committee** pode convidar seu grupo principal, **All Hands Sailing Club**, para revisar o protocolo de segurança de inverno. Os membros do clube que não fazem parte do comitê participam como convidados apenas nessa conversa.
 
-![O grupo principal Oatmilk Cooperative selecionado para um convite para uma discussão do Bottle Trial Board, com a contagem de destinatários e uma mensagem pedindo que todos revisem o plano](thread_invite_parent_group.png)
+![O grupo principal All Hands Sailing Club selecionado para um convite para uma discussão do Committee, com a contagem de destinatários e a mensagem de convite](thread_invite_parent_group.png)
 
 ### Convide delegados
 
@@ -80,7 +78,7 @@ Selecione uma sala de chat conectada para publicar o convite por meio do chatbot
 
 Após escolher um grupo ou canal, confira a contagem de destinatários abaixo do campo. Selecione o nome do grupo para expandir a lista de pessoas e selecione **×** ao lado de quem você quiser deixar de fora. Isso não remove essas pessoas do grupo nem retira o acesso que elas já têm.
 
-![O público do grupo principal expandido para mostrar Samira Patel e Alex Morgan, com um controle de remoção ao lado de cada nome](thread_invite_expand.png)
+![O público do grupo principal expandido em membros individuais do clube, com um controle de remoção ao lado de cada nome](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

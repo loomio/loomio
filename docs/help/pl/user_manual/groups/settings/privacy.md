@@ -1,37 +1,37 @@
 ---
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   visible-to-parent-group: 96b8595d3bc6ce4b
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
 generated:
-  introduction: 109940b1c853bf66
+  introduction: 497559de4d997a3b
   open: efb975c7efddca33
   follow-an-open-group: 9f72e71cfca83bbf
   closed: bc1e66eacc68ddbc
   visible-to-parent-group: a688a3f31e800d8f
   secret: 2d49ed2209051fc7
-  how-people-join: 41fa7880b2f5a9d7
+  how-people-join: 0e7308911f4b91cb
   group-directory: f67f79d53b1a3de1
 title: Prywatność grupy
 title_source: 8b4497d54a7fcd97
 title_generated: 8da460f40790ae63
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Prywatność grupy
 
-Prywatność określa, kto może znaleźć grupę i kto może czytać jej treści. Na stronie grupy otwórz **Ustawienia**, wybierz **Edytuj ustawienia grupy**, a następnie **Prywatność**.
+Prywatność określa, kto może znaleźć grupę i kto może czytać jej treści. Na stronie grupy otwórz **Ustawienia** i wybierz **Prywatność**.
 
 ![Ustawienia prywatności grupy](group_privacy_settings.png#width-90)
 
@@ -83,7 +83,7 @@ W sekcji **Kto może dołączyć?** wybierz jedną z następujących opcji:
 | **Poproś o dołączenie** | Osoby proszą o dołączenie i czekają na zatwierdzenie |
 | **Tylko na zaproszenie** | Do dołączenia potrzebne jest zaproszenie |
 
-Gdy wymagane jest zatwierdzenie, wybierz **Dołącz do grupy**, odpowiedz na pytanie dotyczące dołączenia i wyślij prośbę. W rozdziale [Zapraszanie osób](/en/user_manual/groups/inviting_people#request-to-join-group) znajdziesz instrukcje dotyczące dostosowywania pytania, rozpatrywania próśb i bezpośredniego zapraszania osób.
+Gdy wymagane jest zatwierdzenie, wybierz **Dołącz do grupy**, odpowiedz na pytanie dotyczące dołączenia i wyślij prośbę. W rozdziale [Członkowie](/en/user_manual/groups/member_management#request-to-join-group) znajdziesz instrukcje dotyczące dostosowywania pytania, rozpatrywania próśb i bezpośredniego zapraszania osób.
 
 <!-- translation-section: group-directory -->
 

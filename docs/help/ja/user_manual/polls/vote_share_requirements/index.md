@@ -1,20 +1,20 @@
 ---
 title: 投票割合の要件
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: 6de41a070ca168dd
-  eligible-voters-and-votes-cast: ce007d31ffe9b91e
+  introduction: afa7e7d85f85e090
+  eligible-voters-and-votes-cast: ec922ee73ad0a416
   different-vote-share-requirements: 6e3a68419ac802ff
-  detailed-example: aa04e010f24d9fd6
+  detailed-example: 5614fbc4b343ab18
 title_source: a654891ca817844e
 title_generated: 1ded9d960ce79938
 ---
@@ -29,15 +29,11 @@ title_generated: 1ded9d960ce79938
 
 提案のフォームで、選択肢の横にある編集アイコンを選択します。
 
-![賛成の選択肢の横にある編集アイコン](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## 投票資格のある人と投票数
 
 割合の基準には、**投票数**または**有権者**を選択できます。
-
-![投票割合の要件の基準として投票数か有権者を選択する画面](./eligible-vs-cast.png)
 
 **有権者**は、その提案に投票できるすべての人を指します。**投票数**は、提出された票のみを指します。
 
@@ -67,16 +63,16 @@ title_generated: 1ded9d960ce79938
 
 ## 詳しい例
 
-Oatmilk Cooperativeでは、回収して再利用する瓶を6週間試験的に導入するかどうかを決めようとしています。投票資格のある人は5人です。
+All Hands Sailing Clubでは、2026–27年度の年会費を一般165ドル、学生および経済的支援対象者75ドルに設定する規約改定案について投票しています。投票資格のある委員会メンバーは5人です。
 
-この協同組合の手続きでは、投票資格のある人の少なくとも75パーセントが賛成する必要があります。Jamieは提案の**賛成**の選択肢を編集し、投票割合の要件を有効にして、**有権者の75%以上**に設定します。
+このクラブの規約では、投票資格のある人の少なくとも75パーセントが賛成する必要があります。Ryanは提案の**賛成**の選択肢を編集し、投票割合の要件を有効にして、**有権者の75%以上**に設定します。
 
-![投票資格のある人の75パーセント以上を必要とする賛成の選択肢](./agree-vote-option.png)
+![投票資格のある人の75パーセント以上を必要とする賛成の選択肢と、有権者・投票数の選択欄](./agree-vote-option.png)
 
-Jamieは定足数も60パーセントに設定します。JamieとSamiraが賛成に投票します。提出された票はすべて提案に賛成していますが、投票資格のある人の40パーセントにとどまるため、どちらの要件も満たしていません。
+Ryanは定足数も60パーセントに設定します。RyanとJoが賛成に投票します。提出された票はすべて提案に賛成していますが、投票資格のある人の40パーセントにとどまるため、どちらの要件も満たしていません。
 
 ![5人中2人が賛成に投票し、どちらの要件も満たしていない状態](./first-vote-breakdown.png)
 
-その後、AlexとMorganが賛成に、Taylorが反対に投票します。5人全員が投票したため定足数を満たし、投票資格のある5人中4人が賛成しています。賛成の割合は80パーセントで、投票割合の要件である75パーセントを上回るため、両方の要件に緑色のチェックマークが表示されます。
+その後、HannahとTessaが賛成に、Liamが反対に投票します。5人全員が投票したため定足数を満たし、投票資格のある5人中4人が賛成しています。賛成の割合は80パーセントで、投票割合の要件である75パーセントを上回るため、両方の要件に緑色のチェックマークが表示されます。
 
 ![5人全員が投票し、両方の要件を満たした状態](./final-vote-breakdown.png)

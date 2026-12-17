@@ -1,15 +1,15 @@
 ---
 title: Адрас электроннай пошты
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: a82ebd57d77be391
+  introduction: 3123057ca3914c69
   preventing-unauthorized-emails: 840bf1127071d096
 title_source: f2488fd4ef4adbc6
 title_generated: 46e2f084ded96ec7
@@ -17,9 +17,9 @@ title_generated: 46e2f084ded96ec7
 
 <!-- translation-section: introduction -->
 
-# Адпраўце электронны ліст, каб пачаць тэму ў вашай групе
+# Адрас электроннай пошты групы
 
-Кожная група ў Loomio мае свой адрас электроннай пошты. вы можаце адправіць або пераслаць ліст на гэты адрас, каб пачаць новую тэму ў групе.
+Кожная група ў Loomio мае свой адрас электроннай пошты. Вы можаце адправіць або пераслаць ліст на гэты адрас, каб пачаць новую тэму ў групе.
 
 Адрас электроннай пошты групы можна знайсці ў раздзеле **Налады** на старонцы групы:
 

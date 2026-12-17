@@ -1,15 +1,15 @@
 ---
 title: Accedere
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: a68d42b9c99ab0ba
   sign-in-with-a-passkey: 03a862d2e5851443
   sign-in-with-email-and-password: 11b29372dfda525c
-  get-a-sign-in-code: 9d0ff6b68e90445b
+  get-a-sign-in-code: 3013ab1af8d1d793
   create-an-account: 5ca4f2036246ad1c
   sign-in-with-google: f01f47001d92d939
   other-loomio-sites: 3586e79878bf11b1
@@ -60,8 +60,6 @@ Se non hai una password o non la ricordi, seleziona invece **Inviami un codice**
 Seleziona **Inviami un codice**, inserisci il tuo indirizzo email e invia il modulo. Per tutelare la privacy, Loomio mostra la stessa conferma sia che l'indirizzo appartenga a un account sia che non vi appartenga.
 
 Se l'indirizzo appartiene al tuo account, Loomio ti invia via email un codice a sei cifre. Torna al modulo di accesso, inserisci il codice e seleziona **Iscriviti**. I codici scadono dopo 24 ore e possono essere usati una sola volta. Se l'email non arriva, controlla la cartella dello spam e assicurati di aver inserito l'indirizzo associato al tuo account.
-
-![Il modulo di Loomio per inserire un codice di accesso a sei cifre](sign_in_code.png)
 
 Dopo l'accesso con un codice, Loomio ti propone di impostare o sostituire la password, oppure di aggiungere una passkey se il tuo browser le supporta. Puoi ignorare la proposta e continuare a usare i codici inviati via email.
 

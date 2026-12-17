@@ -1,10 +1,10 @@
 ---
 title: Umfragevorlagen
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: 8a761f08e8962989
   who-can-manage-templates: de8db62bde2438d5
@@ -26,13 +26,13 @@ generated:
   template-title-subtitle-and-help: a4ab5501c937d468
   voting-method: ae03bf8a8c3cc448
   example-title-details-and-tags: 7054bc26fb5b2e04
-  response-options: 5d6d05ea72614134
+  response-options: 209e0cd124b7d4dd
   duration-and-settings: 3762a3842743eb5b
-  manage-the-template-list: 436a02df61ebb596
-  save-a-poll-as-a-template: 75dd4109015f8d27
-  start-a-new-template: 23fc3fbe925eba29
-  configure-the-template: 0b0c6893c5ed9bdb
-  edit-a-default-template: b27441118773ebb5
+  manage-the-template-list: 7fd6bc44424f441b
+  save-a-poll-as-a-template: fd694ff828586246
+  start-a-new-template: 28d2fe1f4d0c18a5
+  configure-the-template: e584bcba2b884386
+  edit-a-default-template: bb49e4c7c0ecc34e
 title_source: 114cca246e357304
 title_generated: 2f338bb1d4e6c8b2
 needs_review:
@@ -61,8 +61,6 @@ Die Vorlage enthält eine Einführung, Beispielinhalte, Optionen und Einstellung
 
 Um einen bestehenden Vorschlag oder eine bestehende Abstimmung wiederzuverwenden, öffne das Aktionsmenü und wähle **Als Vorlage speichern**.
 
-![Ein Vorschlag mit geöffnetem Aktionsmenü und hervorgehobener Aktion „Als Vorlage speichern“](save_as_template.png)
-
 Abstimmungstermine, Abstimmende, Stimmen, Ergebnisse und das Fazit der Abstimmung werden nicht in der Vorlage gespeichert.
 
 <!-- translation-section: start-a-new-template -->
@@ -71,7 +69,7 @@ Abstimmungstermine, Abstimmende, Stimmen, Ergebnisse und das Fazit der Abstimmun
 
 Öffne die Vorlagenliste und wähle **Neue Vorlage**. Beginne mit einem Beispiel oder einer leeren Vorlage und wähle dann die Gruppe, die sie verwenden wird.
 
-![](proposal_template_setting.png)
+![Die Liste der Abstimmungsvorlagen mit hervorgehobener Schaltfläche „Neue Vorlage“](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -79,15 +77,13 @@ Abstimmungstermine, Abstimmende, Stimmen, Ergebnisse und das Fazit der Abstimmun
 
 Um eine Standardvorlage wie **Konsent** anzupassen, öffne ihr Aktionsmenü und wähle **Vorlage bearbeiten**. Diese Option steht Gruppen-Admins zur Verfügung. Beim Speichern wird eine eigene Vorlage für deine Gruppe erstellt und die Standardversion in der Vorlagenliste der Gruppe ausgeblendet.
 
-![Die Standardvorlage Konsent mit sichtbarer Aktion Vorlage bearbeiten](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Vorlageneinstellungen
 
 Gib der Vorlage einen Namen und einen Untertitel, die beschreiben, wann sie verwendet werden sollte. Passe alle weiteren Felder so an, dass die Vorlage zur Wiederverwendung bereit ist, und wähle dann **Vorlage speichern**. Die Vorlage wird anschließend angezeigt, wenn Personen einen neuen Vorschlag oder eine neue Abstimmung starten.
 
-[![Das vollständige Vorlagenformular für das Konsentverfahren zur Änderung einer Richtlinie](poll_template_new.png)](poll_template_new.png)
+![Das Formular der Abstimmungsvorlage „Regatta funding motion“ mit Titel, Untertitel, Hilfetext und Abstimmungsart](poll_template_new.png)
 
 Bei eigenständigen Abstimmungen beschränkt **Nur Admins können Anhänge hinzufügen** das Hinzufügen neuer Dateien und eingebetteter Bilder (auch in Stellungnahmen und Antworten) auf Thread-Admins und Gruppen-Admins. Abstimmungen innerhalb eines bestehenden Threads übernehmen dessen Einstellung für Anhänge. Änderungen an einer Vorlage wirken sich nur auf zukünftige Abstimmungen aus.
 
@@ -130,8 +126,6 @@ Bei Abstimmungsarten wie Vorschlag und Auswählen kannst du Antwortoptionen konf
 - **Bedeutung**: was die Auswahl der Option ausdrückt; und
 - **Grundaufforderung**: die Frage, die angezeigt wird, wenn jemand die eigene Stimme begründet.
 
-![](poll_type_edit_option.png)
-
 Definiere Optionen so, dass Teilnehmende sie unterscheiden können, ohne raten zu müssen. Ihre Bedeutungen sollten den Entscheidungsregeln entsprechen, die deine Gruppe tatsächlich verwendet.
 
 <!-- translation-section: duration-and-settings -->
@@ -153,7 +147,7 @@ Verwende das Aktionsmenü neben einer Vorlage für folgende Aktionen:
 - **Verstecken**: sie für Personen ausblenden, die Abstimmungen starten; oder
 - **Löschen**: eine selbst erstellte Vorlage löschen, die nicht mehr benötigt wird.
 
-![Die Vorlagenliste der Gruppe mit geöffnetem Aktionsmenü für das Konsentverfahren zur Änderung einer Richtlinie](template_manage.png)
+![Die Vorlagenliste der Gruppe mit geöffnetem Aktionsmenü für „Regatta funding motion“](template_manage.png)
 
 Wähle **Ausgeblendete Vorlagen anzeigen**, um ausgeblendete Vorlagen zu prüfen oder wieder einzublenden. Du kannst Standardvorlagen für deine Gruppe ausblenden oder anpassen, aber nicht löschen.
 

@@ -2,27 +2,27 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 9575d0bcc25503e0
   how-loomio-works: ddec784062023585
-  groups: ab940f053f998010
-  discussions: 0504030daaf55b7e
-  polls-and-proposals: f1c76b6b6ed9bda0
+  groups: e237f0cfa9b9f6fe
+  discussions: f1fb572909ad2851
+  polls-and-proposals: f583956614688220
   try-it-out: 1c65d8ab23aa511f
   how-people-use-loomio: 20683c7536867e6e
 title: Darbo pradžia
 title_source: 831d0f72d242b7d1
 title_generated: 63aba950e42d43cc
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Jis padeda žmonėms aptarti temas, nagrinėti pasiūlymus ir kartu priimti spre
 
 Grupė yra vieta, kurioje organizacija, komanda ar bendruomenė gali dirbti kartu. Jos pagrindiniame puslapyje paaiškinamas grupės tikslas ir pateikiamos nuorodos į jos gijas, apklausas, narius, failus, užduotis, žymes ir nustatymus.
 
-![](orientation_group.png)
+![„All Hands Sailing Club“ grupės antraštė, aprašymas ir naršymo kortelės](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Grupė yra vieta, kurioje organizacija, komanda ar bendruomenė gali dirbti kart
 
 Diskusijos sujungia visą informaciją ir pokalbį apie vieną temą. Žmonės gali dalytis kontekstu, komentuoti, rašyti atsakymus, reaguoti ir naudoti apklausas, kad diskusija vestų prie išvados.
 
-![](orientation_discussion.png)
+![Diskusija „Winter Twilight Racing and On-Water Safety Protocol“ su kontekstu ir komentarais](orientation_discussion.png)
 
 Laikui bėgant diskusijos sukuria paieškai prieinamą įrašą apie informaciją, kurią svarstė tavo grupė, ir jos priimtus sprendimus.
 
@@ -67,7 +67,7 @@ Laikui bėgant diskusijos sukuria paieškai prieinamą įrašą apie informacij�
 
 Apklausos padeda grupei suprasti nuomones, surinkti patarimų ir priimti sprendimus. Skirtingi apklausų šablonai palaiko skirtingus procesus. Pasiūlymas kviečia žmones sureaguoti į siūlomą veiksmų eigą ir paaiškinti savo atsakymo priežastį.
 
-![](orientation_proposal.png)
+![Regatos finansavimo pasiūlymas su išsamia informacija ir balsavimo parinktimis „Pritariu“, „Susilaikau“ ir „Nepritariu“](orientation_proposal.png)
 
 Apklausos gali būti diskusijos dalis arba vykti atskirai grupės puslapio skiltyje **Apklausos**.
 

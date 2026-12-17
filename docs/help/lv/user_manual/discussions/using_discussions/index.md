@@ -1,50 +1,52 @@
 ---
 sections:
   introduction: f04bfcfd5d767c24
-  thread-anatomy: 8c8f6393917dc4e4
-  discussion-context: 82cfa27c1c3e6161
-  notify-people-about-context-changes: 89165c012a1a710e
-  navigation: d407d6a14fe4ba30
+  thread-anatomy: 4faed23bcbb87d83
+  discussion-context: 618e73dc73c11ff4
+  notify-people-about-context-changes: 4742a1773412e7ab
+  navigation: 6e0afb64268e0910
   notifications-and-members: 21bb3b5d392c31c2
-  email-notifications-for-this-thread: 3815be85f7e40239
+  email-notifications-for-this-thread: a24de41ee093fc34
   invite-people: 4759f5db4b8b6c31
-  seen-by: 881b42cd1a2fed4d
+  seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: 9e1723af3ef1c96f
-  actions: 2a239569629d46a9
-  print: b626084908f85a8c
-  markdown: f6468648c2fd6b91
-  pin-or-unpin-a-thread: 25265a99d3883d8f
-  move-a-thread: 4d7231526110d371
+  thread-settings-and-display: e61dd99c32d53f96
+  actions: 22746686ff95df3c
+  print: f6630386810b976f
+  markdown: e253021cb31612fb
+  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
+  move-a-thread: 5ba69aa1ab40356a
   lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: afd0742cbbb13eea
+  delete-a-thread: 6f5d63ebb8840a92
 generated:
   introduction: b0e8ed1236441e9b
-  thread-anatomy: 69fecc46e6190486
-  discussion-context: 6359d16cb61c1237
-  notify-people-about-context-changes: 32ffb9f77698c862
-  navigation: 68cfc4ad73d2eef0
+  thread-anatomy: 6901254f0647a80b
+  discussion-context: 71f54467ae09bfc4
+  notify-people-about-context-changes: 45d728e902252825
+  navigation: 99b921fa9f5bcef8
   notifications-and-members: b2f3ca53413822bf
-  email-notifications-for-this-thread: 41812d8072b93b97
+  email-notifications-for-this-thread: 737c7f8a3d74eed6
   invite-people: 69147c4a8261dc18
-  seen-by: 0cef9128b73c8b0d
+  seen-by: f3d4b5b2cf0411d5
   notified: e1e48fe3e7a0bc85
-  thread-settings-and-display: 8006660a21b520f5
-  actions: 70cfc8b4e5a481e3
-  print: 7418df5d65d10773
-  markdown: 0b664016c3754d3c
-  pin-or-unpin-a-thread: 0a36693258b3b02c
-  move-a-thread: 8b59b1c2686a8094
+  thread-settings-and-display: eb80068e22fa772a
+  actions: 7abaa801777abcb5
+  print: a91cfdf557bf20b4
+  markdown: 508c610c77a4ff58
+  pin-or-unpin-a-thread: c1f8765d3bec5364
+  move-a-thread: ba124f3fecb49409
   lock-or-unlock-a-thread: 24f2c04bcfde6a4c
-  delete-a-thread: b6e704d995014de7
+  delete-a-thread: 5d825df6c9f18ff6
 title: Pavedienu lietošana
 title_source: 99e2d1eb313f35c4
 title_generated: 729471c57085c0c8
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
+needs_review:
+  markdown: check the interface label "**Kopā**" for "**Total**"; check the interface label "**Piekrītu**" for "**Agree**"; check the interface label "**Piekrītu**" for "**Agree**"
 ---
 
 <!-- translation-section: introduction -->
@@ -59,7 +61,7 @@ Diskusijā vienā pavedienā tiek apvienots tās konteksts, komentāri, aptaujas
 
 Tipisks pavediens izskatās šādi:
 
-![](thread_navigation.png)
+![Regates finansējuma apstiprināšanas pavediens ar nosaukumu, birkām, kontekstu, budžeta tabulu, komentāriem, priekšlikumu un labo sānjoslu](thread_navigation.png)
 
 Galvenās pavediena daļas ir:
 
@@ -76,13 +78,9 @@ Galvenās pavediena daļas ir:
 
 **Konteksts** paliek pavediena augšdaļā un iezīmē sarunas vai lēmuma ietvaru.
 
-![](thread_context.png)
-
 Kontekstu tu uzraksti, uzsākot diskusiju, un vari to atjaunināt ar zīmuļa ikonu (**Rediģēt**). Sarunai attīstoties, vari papildināt kontekstu ar jaunu pamatinformāciju, darba kārtību vai galīgo secinājumu.
 
 Formatēšanas josla zem teksta lauka ļauj formatēt tekstu, pievienot failus, ievietot attēlus un iegult video. Skatīt [Teksta formatēšana un failu pievienošana](/en/user_manual/discussions/formatting/).
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -93,8 +91,6 @@ Kad rediģē kontekstu, izmanto lauku **Kas ir mainījies?**, lai apkopotu izmai
 ![Diskusijas konteksta rediģēšana ar izmaiņu kopsavilkumu un paziņojumu saņēmējiem](../notifying_people/thread_editcontext.png)
 
 Pavedienā tiek fiksēts, ka rediģēji kontekstu, un cilvēki, kuriem nosūtīji paziņojumu, saņem tavu kopsavilkumu.
-
-![Pavediena ieraksts, kas parāda, ka diskusijas konteksts tika rediģēts](../notifying_people/thread_edit_comment.png)
 
 <!-- translation-section: navigation -->
 
@@ -110,7 +106,7 @@ Sadaļa **Pāriet uz** labajā sānjoslā palīdz pārvietoties pavedienā:
 
 Komentāri ar `H1`–`H3` virsrakstu, aptaujas un priekšlikumi automātiski parādās kā atskaites punktu saites. Izvēlies jebkuru vienumu sadaļā **Pāriet uz**, lai pārietu tieši uz to.
 
-![](thread_timeline_1.png)
+![Navigācija Pāriet uz labajā sānjoslā ar virsrakstiem, atskaites punktiem un nelasītu aktivitāti](thread_timeline_1.png)
 
 Kad publicē komentāru, aptauju, balsi vai secinājumu, Loomio atzīmē tavu ierakstu kā izlasītu.
 
@@ -126,8 +122,6 @@ Labajā sānjoslā var pārvaldīt savus e-pasta paziņojumus par pavedienu un r
 
 Izvēlies savu pašreizējo paziņojumu iestatījumu, lai noteiktu, vai Loomio sūta tev e-pastu par visu aktivitāti, tikai par aktivitāti, kas īpaši tevi informē, vai nesūta nemaz. Izvēloties visu aktivitāti, aktīvā pavedienā var saņemt daudz e-pastu.
 
-![Diskusijas sānjoslā izvēlēta opcija Sūtīt e-pastu, kad paziņots](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### Ielūgt cilvēkus
@@ -140,9 +134,7 @@ Izvēlies **Ielūgt cilvēkus** labajā sānjoslā, lai ielūgtu cilvēkus vai n
 
 Sadaļa **Redzēja** parāda, kas un kad ir atvēris pavedienu. Izmanto to, lai pārbaudītu, vai svarīgākie cilvēki ir redzējuši būtisku informāciju.
 
-![Sadaļas Redzēja un Paziņots pavediena dalībnieku blokā](../notifying_people/thread_engagement.png)
-
-![Logs Redzēja ar pavediena dalībnieku sarakstu](../notifying_people/thread_seenby.png)
+![Logs Redzēja ar kluba dalībnieku sarakstu, kuri ir izlasījuši pavedienu](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -160,13 +152,11 @@ Sadaļa **Paziņots** atver pavediena paziņojumu vēsturi, tostarp ielūgumus, 
 
 Pavediena administratori un grupas administratori var izvēlēties **Pavediena iestatījumi**, lai kontrolētu atbilžu izkārtojumu un iestatītu citas diskusijas opcijas.
 
-![](thread_display.png)
-
 ![Pavediena iestatījumi ar izkārtojumu, aptauju ierobežojumiem, pielikumu atļaujām un komentāru garuma ierobežojumu](thread_layout_options.png)
 
 ### Izkārtojums
 
-Izvēlies **Hronoloģisks**, lai sakārtotu ierakstus to publicēšanas secībā, vai **Ligzdots**, lai grupētu atbildes zem ieraksta, uz kuru tās atbild. Tas maina izkārtojumu visiem pavediena dalībniekiem.
+Izvēlies **Hronoloģiski**, lai sakārtotu ierakstus to publicēšanas secībā, vai **Ligzdots**, lai grupētu atbildes zem ieraksta, uz kuru tās atbild. Tas maina izkārtojumu visiem pavediena dalībniekiem.
 
 <a id="allow-multiple-polls-at-the-same-time"></a>
 
@@ -192,23 +182,17 @@ Labajā sānjoslā ir uzskaitītas darbības visam pavedienam. Dažas darbības 
 
 Redzamās darbības ir atkarīgas no tavām atļaujām. Grupas administratori var pārvaldīt pavedienus, un grupas iestatījumi var ļaut dalībniekiem izmantot dažas pārvaldības darbības. Skatīt [Grupas atļaujas](/en/user_manual/groups/settings/permissions).
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### Drukāt
 
 Izvēlies **Drukāt**, lai atvērtu drukāšanai pielāgotu pavediena skatu. Izmanto pārlūkprogrammas drukāšanas dialogu, lai to saglabātu kā PDF.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 Izvēlies **Markdown**, lai eksportētu pavedienu kā strukturētu Markdown. Izvēlies **Kopēt Markdown**, lai kopētu to starpliktuvē, vai **Lejupielādēt Markdown**, lai saglabātu `.md` failu sanāksmju protokoliem, arhīviem, dokumentiem vai MI rīkiem.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 Eksports sākas ar YAML priekšdaļu, kurā norādīta pavediena atslēga, URL, grupa, datumi un birkas. Pēc tam seko diskusijas konteksts un katrs komentārs, aptauja, balss un secinājums pavediena secībā. Katra aptauja tiek attēlota kā sadaļa, bet komentāri, balsis un secinājumi — kā citāti, kas parāda autoru, laika zīmogu, vienuma numuru un reakcijas.
 
@@ -218,64 +202,58 @@ Piemēram, diskusija ar komentāru, reakcijām, priekšlikumu, divām balsīm, a
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 Virsraksti un etiķetes izmanto tavu izvēlēto valodu. Dalībnieku saturs paliek tā sākotnējā valodā.
@@ -290,8 +268,6 @@ Atver trīs punktu izvēlni (**⋯**) blakus pavedienam grupas lapā un izvēlie
 
 Izvēlies **Atspraust pavedienu**, lai atgrieztu pavedienu parastajā aktivitātes secībā.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### Pavediena pārvietošana
@@ -303,7 +279,7 @@ Pirms pārvietošanas Loomio parāda, cik cilvēku zaudētu piekļuvi. Tu vari i
 - **Pārvietošana uz citu grupu vai apakšgrupu:** Lai paturētu cilvēkus kā viesus, nepieciešama atļauja ielūgt viesus mērķa grupā. Esošie viesi saglabā piekļuvi.
 - **Pārveidošana par tiešo pavedienu:** Cilvēki, kuri jau ir piedalījušies, saglabā piekļuvi automātiski. Izvēloties viesu iespēju, piekļuvi saglabā arī citi pašreizējie dalībnieki un viesi. Tu un pavediena autors kļūstat par pavediena administratoriem.
 
-![](../discussion_management/move_thread_select.png)
+![Pavediena pārvietošanas dialogs ar All Hands Sailing Club un tā apakšgrupām mērķa izvēlnē](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >Sāc melnrakstu kā tiešo diskusiju vai privātā apakšgrupā, un pēc tam pārvieto to uz grupu, kad tas ir gatavs.
@@ -327,5 +303,3 @@ Lai atrastu aizslēgtu pavedienu, atver diskusiju filtru grupas lapā un izvēli
 Pavediena dzēšana to noņem neatgriezeniski, un šo darbību nevar atsaukt. Tā vietā aizslēdz pavedienu, ja tas tev varētu būt nepieciešams vēlāk.
 
 Izvēlies **Dzēst pavedienu** un apstiprini.
-
-![](../discussion_management/thread_delete.png)

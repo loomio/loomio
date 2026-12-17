@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 5e9e726642343de6
+  introduction: 3c7531952e306185
   contacting-someone-via-a-direct-discussion: 5ec7ebeab2460c17
 title: Tiešās diskusijas
 title_source: ccfab058f1f7c146
 title_generated: bb4834383bc80e7e
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ Pievieno cilvēkus vai e-pasta adreses laukā **Uzaicināt**, lai izvēlētos, k
 
 Tiešās diskusijas atbalsta tos pašus komentārus, aptaujas un formatēšanas rīkus kā grupas diskusijas. Tās ir piemērotas privātām sarunām vai melnrakstiem, kad apakšgrupa nav nepieciešama.
 
-![Tiešās diskusijas forma bez izvēlētas grupas un ar Samiru Patelu laukā Uzaicināt](direct-discussion-example.png)
+![Tiešās diskusijas forma bez izvēlētas grupas un ar Raienu Tani laukā Uzaicināt](direct-discussion-example.png)
 
 Atver **Visas grupas** un sadaļā **Pavedieni** izvēlies **Tiešie** (vai izvēlies tiešo pavedienu skaitu kartītē **Pavedieni**), lai redzētu savas tiešās diskusijas. Tur izvēlies **Jauns pavediens**, lai sāktu tiešo diskusiju. Vari arī atvērt **Cilvēki** sadaļā **Visas grupas** un blakus kāda cilvēka vārdam izvēlēties **Tiešais pavediens**.
 

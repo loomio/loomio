@@ -1,14 +1,14 @@
 ---
 title: Votantes delegados
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 6b0b5614c258ec74
+  introduction: b04b248c5e00010e
 title_source: 71bebf9802e7d67d
 title_generated: 29ba657b9117d7ae
 ---
@@ -31,8 +31,6 @@ Para criar uma enquete ou proposta em que apenas delegados possam votar, selecio
 
 Ao escolher quem convidar para votar, selecione **Delegados de [nome do grupo]**.
 
-![Opção Delegados de Oatmilk Cooperative no formulário de convite para votar](poll_invite_delegates_group.png)
+![Opção Delegados de All Hands Sailing Club no formulário de convite para votar](poll_invite_delegates_group.png)
 
 Para ver todos os delegados de um grupo, abra a aba **Membros** e selecione **Delegados** no menu de filtros.
-
-![Opção Delegados no filtro de membros](members_list_delegates.png)

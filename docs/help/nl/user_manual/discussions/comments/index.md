@@ -1,38 +1,38 @@
 ---
 title: Reacties
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
   introduction: '09065cd966dd759c'
-  reading-comments: 2804dad52c91aca3
-  writing-a-comment: bb5c73b74d132614
-  mentioning-people: 9bb2c97436dfdb2b
-  replying-to-a-comment: 94881aeeea2dd484
-  reactions: a8452bef7d012db9
-  translating-comments: 01aa349a9089f52d
+  reading-comments: b288b3fb2d19b2d2
+  writing-a-comment: eac8ea03d6515923
+  mentioning-people: d47074ce21ff4550
+  replying-to-a-comment: '070597566fa89200'
+  reactions: a1d930e5b4dccd60
+  translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: 32582adec1903fef
-  copy-a-comment-link: 84cd4cdaa9ab0c84
-  view-notification-history: 36aa5fdd35851ea4
-  discard-restore-or-delete-a-comment: 751207a4a9e0f998
+  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  copy-a-comment-link: c9fb6b917e5bc5ba
+  view-notification-history: '04280888177283ca'
+  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
 generated:
   introduction: 73a6ba7ac2b6c43f
-  reading-comments: 1d6255cc900a1a9e
-  writing-a-comment: e7a578bfee843950
-  mentioning-people: 644ca0c12600bda4
-  replying-to-a-comment: cb34d554145ffe84
-  reactions: e87651c24a455ea5
-  translating-comments: 796879c30317e2cf
+  reading-comments: 29c8b55714dd6545
+  writing-a-comment: a15f55d36db8d385
+  mentioning-people: a21f4a21b62490d4
+  replying-to-a-comment: 86525c39f00f2e24
+  reactions: 321dcab0860c0175
+  translating-comments: 0f2a0ab96d111a10
   comment-actions: 8a13eaba4777f761
   add-a-comment-to-jump-to: d1a71ef8caa8a2e6
-  edit-a-comment-and-view-changes: 8d4b50c8634e223e
-  copy-a-comment-link: 82f28a2247df842b
-  view-notification-history: dfcf1e0aa0738db8
-  discard-restore-or-delete-a-comment: 8cacc89e41dc0a7c
+  edit-a-comment-and-view-changes: 4f39fb4589be9962
+  copy-a-comment-link: c0a7a77fbda1d8b7
+  view-notification-history: 4eb747140b5d3aee
+  discard-restore-or-delete-a-comment: 40a58fef3dbdf803
 title_source: 355f79f29d7d3c2d
 title_generated: 2f4abc2e5018fdf4
 ---
@@ -51,7 +51,7 @@ Threads openen bij de context van de discussie. Selecteer in de rechterzijbalk o
 
 Ongelezen reacties hebben een blauw label **nieuw** naast het tijdstip waarop ze zijn geplaatst.
 
-![](../using_discussions/thread_unread_comments.png)
+![Ongelezen reacties gemarkeerd met een blauwe nieuw-badge in een clubthread](../using_discussions/thread_unread_comments.png)
 
 <!-- translation-section: writing-a-comment -->
 
@@ -61,23 +61,15 @@ Schrijf een reactie om deel te nemen aan het gesprek. Andere deelnemers kunnen a
 
 Selecteer **Reactie plaatsen** om je reactie te publiceren.
 
-![](../using_discussions/comment.png)
-
 Alle hulpmiddelen in [Tekst opmaken en bestanden bijvoegen](/en/user_manual/discussions/formatting/) zijn beschikbaar wanneer je reacties schrijft.
 
 <!-- translation-section: mentioning-people -->
 
 ## Mensen vermelden
 
-Typ **@**, begin de naam van iemand te typen en selecteer die persoon in de lijst. Door iemand te vermelden, stuur je die persoon meteen een melding om aandacht of een antwoord te vragen.
+Typ **@**, begin de naam van iemand of de groepsnaam te typen en selecteer die in de lijst. Door iemand te vermelden, stuur je die persoon meteen een melding om aandacht of een antwoord te vragen; door de groep te vermelden, stuur je iedereen in de groep een melding.
 
-![Samira Patel vermelden in een reactie](../notifying_people/comment_mention.png)
-
-Om iedereen in de groep een melding te sturen, typ je **@**, begin je de groepsnaam te typen en selecteer je de groep in de lijst.
-
-![Zoeken naar Oatmilk Cooperative bij het schrijven van een groepsvermelding](../notifying_people/mentioning_group_1.png)
-
-![Oatmilk Cooperative geselecteerd als groepsvermelding](../notifying_people/mentioning_group_2.png)
+![Reactieveld met een vermeld lid en het geopende menu voor automatisch aanvullen van groepsvermeldingen](../notifying_people/comment_mention.png)
 
 Iemand vermelden geeft die persoon geen toegang tot de thread. Gebruik **Mensen uitnodigen** in de zijbalk van de thread als die persoon nog geen lid van de thread is.
 
@@ -89,7 +81,7 @@ Je kunt ook **@** typen om rechtstreeks te linken naar een thread, kop, reactie 
 
 Selecteer **Antwoorden** onder een reactie om erop te antwoorden. Loomio vult alvast een @vermelding van de auteur van de reactie in, zodat die persoon een melding krijgt wanneer je het antwoord plaatst. Verwijder de vermelding als je die persoon geen melding wilt sturen.
 
-![](../using_discussions/comment_reply.png)
+![Inline antwoordformulier onder een reactie met de auteur alvast ingevuld als vermelding](../using_discussions/comment_reply.png)
 
 Je kunt ook op je eigen reactie antwoorden om er een vervolg onder te plaatsen.
 
@@ -101,19 +93,15 @@ Als een e-mail van Loomio aangeeft dat je per e-mail kunt antwoorden, verschijnt
 
 Selecteer het smileypictogram om met een emoji te reageren. Emoji-reacties sturen de auteur van de reactie een melding in Loomio zonder een e-mail te versturen.
 
-![](../using_discussions/reaction.png)
+![Kiesmenu voor emoji-reacties geopend bij een reactie](../using_discussions/reaction.png)
 
 <!-- translation-section: translating-comments -->
 
 ## Reacties vertalen
 
-Wanneer een reactie in een andere taal dan jouw taal is geschreven, verschijnt eronder een knop **Vertalen**.
+Wanneer een reactie in een andere taal dan jouw taal is geschreven, verschijnt eronder een knop **Vertalen**. Selecteer **Vertalen** om de reactie in jouw taal te lezen, of selecteer **Origineel** om terug te schakelen.
 
-![](../using_discussions/comment_translate.png)
-
-Selecteer **Vertalen** om de reactie in jouw taal te lezen.
-
-![](../using_discussions/comment_translated.png)
+![Vertaalde reactie met de knop Origineel zichtbaar](../using_discussions/comment_translated.png)
 
 <!-- translation-section: comment-actions -->
 
@@ -143,17 +131,9 @@ Je kunt een reactie bewerken wanneer:
 - je deze hebt geschreven en de groep leden toestaat hun eigen reacties te bewerken; of
 - je een groepsadmin bent en **Beheerders kunnen de opmerkingen van leden bewerken** is ingeschakeld in [Groepsrechten](/en/user_manual/groups/settings/permissions).
 
-Selecteer **Bewerken** onder een reactie om deze te wijzigen.
+Selecteer **Bewerken** onder een reactie om deze te wijzigen. Onder bewerkte reacties staat een link **Bewerkt**; selecteer **Bewerkt** om de bewerkingsgeschiedenis te bekijken. Verwijderde tekst is rood gemarkeerd en toegevoegde tekst is groen gemarkeerd. Loomio legt vast wie elke bewerking heeft uitgevoerd en wanneer.
 
-![](../using_discussions/comment_edit.png)
-
-Onder bewerkte reacties staat een link **Bewerkt**.
-
-![](../using_discussions/comment_show_edits.png)
-
-Selecteer **Bewerkt** om de bewerkingsgeschiedenis te bekijken. Verwijderde tekst is rood gemarkeerd en toegevoegde tekst is groen gemarkeerd. Loomio legt vast wie elke bewerking heeft uitgevoerd en wanneer.
-
-![](../using_discussions/comment_edits.png)
+![Venster met bewerkingsgeschiedenis van een reactie waarin verwijderde en toegevoegde tekst zijn gemarkeerd](../using_discussions/comment_edits.png)
 
 <!-- translation-section: copy-a-comment-link -->
 
@@ -161,19 +141,13 @@ Selecteer **Bewerkt** om de bewerkingsgeschiedenis te bekijken. Verwijderde teks
 
 Selecteer **Link kopieren** om de directe URL van de reactie te kopiëren, zodat je er elders naar kunt linken.
 
-![](../using_discussions/comment_copy_link.png)
-
 <!-- translation-section: view-notification-history -->
 
 ### Meldingsgeschiedenis bekijken
 
-Open het menu met drie puntjes (**⋯**) naast een reactie en selecteer **Meldingsgeschiedenis**.
+Open het menu met drie puntjes (**⋯**) naast een reactie en selecteer **Meldingsgeschiedenis** om te zien wie een melding over de reactie heeft gekregen, wanneer elke melding is verstuurd en, als die informatie beschikbaar is, of de melding is gelezen.
 
-![Meldingsgeschiedenis in het actiemenu van een reactie](../notifying_people/comment_notification_history.png)
-
-De meldingsgeschiedenis laat zien wie een melding over de reactie heeft gekregen, wanneer elke melding is verstuurd en, als die informatie beschikbaar is, of de melding is gelezen.
-
-![Meldingsgeschiedenis voor een reactie waarin Samira Patel wordt vermeld](../notifying_people/comment_notification_example.png)
+![Meldingsgeschiedenis voor een reactie waarin een clublid wordt vermeld](../notifying_people/comment_notification_example.png)
 
 <!-- translation-section: discard-restore-or-delete-a-comment -->
 
@@ -181,13 +155,9 @@ De meldingsgeschiedenis laat zien wie een melding over de reactie heeft gekregen
 
 Als je een reactie weggooit, wordt de inhoud verborgen in de thread. Er blijft een aanduiding staan, zodat de reactie later kan worden hersteld. Je kunt je eigen reacties weggooien door in het menu met drie puntjes (**⋯**) **Weggooien** te selecteren. Groepsadmins kunnen elke reactie weggooien.
 
-![](../using_discussions/comment_discard.png)
-
 **Een reactie herstellen**
 
 Een weggegooide reactie wordt weergegeven als **Item verwijderd**. Open het bijbehorende menu met drie puntjes (**⋯**) en selecteer **Herstellen** om de reactie terug te zetten.
-
-![](../using_discussions/comment_restore.png)
 
 **Een reactie verwijderen**
 
@@ -195,12 +165,4 @@ Als je een reactie verwijdert, wordt deze definitief verwijderd. Dit kan niet on
 
 Groepsadmins kunnen elke weggegooide reactie verwijderen. Leden kunnen hun eigen weggegooide reacties definitief verwijderen als **Leden kunnen hun eigen opmerkingen verwijderen** is ingeschakeld bij [Groepsrechten](/en/user_manual/groups/settings/permissions).
 
-![](../using_discussions/permissions_delete_comment.png)
-
-Open het menu met drie puntjes (**⋯**) bij **Item verwijderd** en selecteer **Delete**.
-
-![](../using_discussions/comment_delete.png)
-
-Bevestig in het dialoogvenster dat je de reactie definitief wilt verwijderen.
-
-![](../using_discussions/comment_delete_message.png)
+Open het menu met drie puntjes (**⋯**) bij **Item verwijderd**, selecteer **Delete** en bevestig dat je de reactie definitief wilt verwijderen.

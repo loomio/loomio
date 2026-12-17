@@ -68,7 +68,7 @@ function resetInvitationLink() {
 <template lang="pug">
 v-card.shareable-link-modal(:title="t('invitation_form.shareable_link_to_join_group')")
   template(v-slot:append)
-    help-btn.text-medium-emphasis.mr-2(path="en/user_manual/groups/inviting_people#share-a-link-to-your-group" variant="text")
+    help-btn.text-medium-emphasis.mr-2(path="en/user_manual/groups/member_management#share-a-link-to-your-group" variant="text")
     dismiss-modal-button
   v-card-text
     v-alert.mb-4(color="info" variant="tonal")

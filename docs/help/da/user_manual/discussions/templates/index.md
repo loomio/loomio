@@ -1,10 +1,10 @@
 ---
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
   manage-the-template-list: 9a4957687be2b34d
@@ -14,10 +14,10 @@ sections:
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 635ea8773a7036d5
-  how-templates-are-used: 9ccd9017b9c29ad2
-  choose-who-is-notified-by-default: 873353f855413dee
-  template-settings: b2b7bfb3c0df33c9
-  example-bottle-trial-review: 3981128fcb1fe57a
+  how-templates-are-used: cdf3d56c69689bb1
+  choose-who-is-notified-by-default: d4160c9d6d82767f
+  template-settings: edb73c3ad2ac98ef
+  example-bottle-trial-review: b65fc5e524f1231b
   create-a-template: 23bf9cb8f8f3f7c8
   save-an-existing-discussion-as-a-template: 96aceed4f62f5994
   manage-the-template-list: a5677ef3a5e2bb52
@@ -28,11 +28,11 @@ generated:
 title: Diskussionsskabeloner
 title_source: 5ac608aa42806d13
 title_generated: c9c61f5bb46344ef
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   create-a-template: use "Valg" instead of "Vælge" for "Choose"
 ---
@@ -57,7 +57,7 @@ Skabeloner egner sig til processer, som din gruppe gentager, f.eks. projektgenne
 4. Skabelonens hjælpetekst vises øverst i formularen som vejledning.
 5. Medlemmet redigerer titel, kontekst, tags og invitationsliste og vælger derefter **Start diskussion**.
 
-![](list.png)
+![Liste over gruppens diskussionsskabeloner, der viser skabelonen Anmodning om regattafinansiering](list.png)
 
 Ændringer i en skabelon påvirker kun diskussioner, der startes efter ændringen. Diskussioner, der allerede er startet fra skabelonen, beholder deres indhold og indstillinger.
 
@@ -72,7 +72,7 @@ Indstillingen **Inviter** styrer, hvem formularen til en ny diskussion som stand
 
 Loomios indbyggede skabeloner, herunder **Tom skabelon**, bruger **Alle i gruppen**. Hvis din gruppe ikke ønsker, at alle nye diskussioner skal underrette alle medlemmer, skal du redigere de skabeloner, gruppen bruger, og sætte **Inviter** til **Ingen**.
 
-![](use.png)
+![Formular til ny diskussion forudfyldt fra skabelonen Anmodning om regattafinansiering](use.png)
 
 Forfatteren kan altid ændre invitationslisten, før diskussionen startes. Forfatteren kan fjerne gruppen, så ingen underrettes, eller tilføje bestemte personer i stedet. Denne indstilling påvirker kun notifikationer. Gruppens medlemmer kan stadig finde og læse diskussionen i gruppen, uanset hvilken mulighed du vælger.
 
@@ -84,7 +84,7 @@ Gruppen føjes kun til invitationslisten, når forfatteren har tilladelse til at
 
 Gruppeadmins kan redigere en skabelon fra handlingsmenuen ved siden af den i skabelonlisten. Formularen har disse indstillinger:
 
-![](form.png)
+![Indstillingsformular for diskussionsskabelonen Anmodning om regattafinansiering](form.png)
 
 - **Skabelontitel**: Det korte navn, der vises i skabelonlisten.
 - **Skabelonens undertitel**: En linje, der forklarer, hvornår skabelonen skal bruges.
@@ -104,9 +104,9 @@ Brug kun en standardtitel, når den vil blive ved med at passe. Skriv ellers en 
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Eksempel: evaluering af flaskeforsøg
+## Eksempel: anmodning om regattafinansiering
 
-Oatmilk Cooperative evaluerer sit forsøg med returflasker efter hver runde. Skabelonen hedder "Evaluering af flaskeforsøg" og har en standardtitel. Den tilføjer tagget "Flaskeforsøg". Skabelonens kontekst beder medlemmerne om at læse den ugentlige rapport og overveje returprocenter, vaskejournaler, feedback fra caféer og transportomkostninger. Den anbefaler et stemningstjek efterfulgt af Samtykke.
+All Hands Sailing Club bruger en standardskabelon, hver gang en flåde anmoder om regattafinansiering. Skabelonen hedder "Anmodning om regattafinansiering" og har en standardtitel. Den tilføjer tagget "Regatta & finansiering". Skabelonens kontekst indeholder en budgetoversigtstabel og beder om et tjek af reserverne fra kassereren før afstemning. Den anbefaler et stemningstjek efterfulgt af Samtykke.
 
 Dette fungerer som skabelon, fordi formålet og datagrundlaget er det samme i hver runde. Kun observationerne og beslutningerne ændrer sig.
 

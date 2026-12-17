@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: eab13e6faed9246e
+  introduction: 8dd335efea7e4654
   group-data-is-permanently-deleted-after-90-days: 85f39a5b3051f82e
 title: Eliminar el teu grup
 title_source: 9a0868f49f1262ea
 title_generated: 5b18a0434c4faff3
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,11 +25,9 @@ Abans d'eliminar un grup, [exporta les dades del grup](/en/user_manual/groups/da
 
 Per eliminar un grup, obre **Configuració** a la pàgina del grup i selecciona **Elimina el grup**.
 
-![Acció per eliminar el grup a la pàgina de configuració d'Oatmilk Cooperative](group_delete_group.png)
-
 Introdueix l'identificador del grup per confirmar-ne l'eliminació.
 
-![Formulari de confirmació que demana l'identificador d'Oatmilk Cooperative](group_delete_group_confirm.png)
+![Formulari de confirmació que demana l'identificador d'All Hands Sailing Club](group_delete_group_confirm.png)
 
 Quan confirmes l'eliminació:
 

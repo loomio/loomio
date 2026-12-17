@@ -1,20 +1,20 @@
 ---
 title: Requisitos de percentual de votos
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: dc8793af079f36b5
-  eligible-voters-and-votes-cast: 1d366d905c104a1f
+  introduction: 20f476845c65dde0
+  eligible-voters-and-votes-cast: c9513a9993cb6937
   different-vote-share-requirements: 25ab431a467f86bb
-  detailed-example: 37d0fe8882aef4ab
+  detailed-example: d26fa9094f475697
 title_source: a654891ca817844e
 title_generated: 4b196ba8657cc416
 ---
@@ -29,15 +29,11 @@ Você pode combinar requisitos de percentual de votos com um [quórum](/en/user_
 
 No formulário da proposta, selecione o ícone de edição ao lado de uma opção.
 
-![O ícone de edição ao lado da opção Concordo](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Eleitores elegíveis e votos lançados
 
 O percentual pode se basear em **Votos lançados** ou **Eleitores elegíveis**.
-
-![Escolha entre votos lançados e eleitores elegíveis como base para um requisito de percentual de votos](./eligible-vs-cast.png)
 
 **Eleitores elegíveis** são todas as pessoas que podem votar na proposta. **Votos lançados** são apenas os votos que foram enviados.
 
@@ -67,16 +63,16 @@ Você também pode adicionar requisitos a um [modelo de enquete](/en/user_manual
 
 ## Exemplo detalhado
 
-A Cooperativa Oatmilk está decidindo se deve realizar um teste de seis semanas com garrafas retornáveis. Cinco pessoas podem votar.
+O All Hands Sailing Club está votando uma proposta estatutária para definir a anuidade de 2026–27 em US$ 165 na tarifa padrão e US$ 75 para estudantes e casos de dificuldade financeira. Cinco membros do comitê podem votar.
 
-O processo da cooperativa exige que pelo menos 75 por cento dos eleitores elegíveis concordem. Jamie edita a opção **Concordar** da proposta, ativa seu requisito de percentual de votos e o define como **Pelo menos 75% dos Eleitores elegíveis**.
+O estatuto do clube exige que pelo menos 75 por cento dos eleitores elegíveis concordem. Ryan edita a opção **Concordar** da proposta, ativa seu requisito de percentual de votos e o define como **Pelo menos 75% dos Eleitores elegíveis**.
 
-![A opção Concordo exigindo pelo menos 75 por cento dos eleitores elegíveis](./agree-vote-option.png)
+![A opção Concordo exigindo pelo menos 75 por cento dos eleitores elegíveis, mostrando o seletor de Eleitores elegíveis e Votos lançados](./agree-vote-option.png)
 
-Jamie também define um quórum de 60 por cento. Jamie e Samira votam em Concordo. Todos os votos enviados apoiam a proposta, mas representam apenas 40 por cento dos eleitores elegíveis, então nenhum dos requisitos é atendido.
+Ryan também define um quórum de 60 por cento. Ryan e Jo votam em Concordo. Todos os votos enviados apoiam a proposta, mas representam apenas 40 por cento dos eleitores elegíveis, então nenhum dos requisitos é atendido.
 
 ![Duas das cinco pessoas votaram em Concordo e nenhum dos requisitos é atendido](./first-vote-breakdown.png)
 
-Alex e Morgan também votam em Concordo, enquanto Taylor vota em Discordo. Todas as cinco pessoas votaram, atingindo o quórum, e quatro dos cinco eleitores elegíveis concordam. A concordância de 80 por cento supera o requisito de percentual de votos de 75 por cento, então os dois requisitos exibem marcas de verificação verdes.
+Hannah e Tessa também votam em Concordo, enquanto Liam vota em Discordo. Todas as cinco pessoas votaram, atingindo o quórum, e quatro dos cinco eleitores elegíveis concordam. A concordância de 80 por cento supera o requisito de percentual de votos de 75 por cento, então os dois requisitos exibem marcas de verificação verdes.
 
 ![Todas as cinco pessoas votaram e os dois requisitos são atendidos](./final-vote-breakdown.png)

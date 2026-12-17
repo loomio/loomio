@@ -1,51 +1,51 @@
 ---
 title: Formatação
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: dea8b16938cf22ad
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: f2a07235c1d80c55
-  attach-file: 2081fe2b8aca9c69
-  remove-attachments: 8d09ed22233c3d27
-  insert-image: f3d99473816b945e
-  insert-link: 911e5dfdbcfe3faa
-  insert-emoji: c3e39f0fbbaf5a4d
-  headings: 386970bf4d7c0bbe
-  bold-italicize-strikethrough: 288efb6c97065dd8
-  list: c700ce751e6ae104
-  numbered-list: eb90d471790ed673
-  task-list: 383f467af9cfb29d
-  colors: 2453355f6d8039f3
-  align: a93aa139703da7c8
-  embed-videos-and-webpages: 4df69978b5ad9b8d
-  quote: 6ad77e1c1f573e8f
-  code-block: d2545a54095ea87b
-  divider: 690d205aa8c6ba17
-  add-table: 60111c5a18ad9766
+  introduction: 669cdd57f1690c5b
+  attach-file: 91c97cba02848887
+  remove-attachments: 16da24559ae830af
+  insert-image: 904dc2535c6a305d
+  insert-link: 0b8295d22b8d1165
+  insert-emoji: 4be6c73cba16f49c
+  headings: a03e6d387ca13ea1
+  bold-italicize-strikethrough: 59db75b1e1009ede
+  list: c11fc786285045ae
+  numbered-list: e65a5fd599bf9d1e
+  task-list: cb45b38001df71c8
+  colors: 1bb57d6a41d6bc92
+  align: 25fd28483f2b953e
+  embed-videos-and-webpages: 3dd861340d31e499
+  quote: b64f379a2687a04b
+  code-block: 943f1aef8503164c
+  divider: 9ae233e03e3adc36
+  add-table: 036ebc4fd2a5cb54
   markdown: 0e37c27778ccbec5
   rich-text: 2d1ee2d1bab4a61d
   linking-to-threads-and-groups: 49d154008fe6f228
@@ -63,7 +63,7 @@ A barra de formatação aparece abaixo do campo de texto sempre que você inicia
 
 Passe o cursor sobre qualquer ícone para ver seu nome.
 
-![](thread_format_bar.png)
+![Barra de ferramentas de formatação expandida acima de um rascunho formatado de briefing de regata à vela com títulos, destaque, lista, citação, tabela e um PDF anexado](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -71,15 +71,11 @@ Passe o cursor sobre qualquer ícone para ver seu nome.
 
 Selecione o ícone de clipe de papel abaixo do campo de texto para anexar arquivos do seu dispositivo.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Remover anexos
 
 Durante a edição, selecione **×** ao lado do nome de um arquivo para removê-lo.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -87,7 +83,7 @@ Durante a edição, selecione **×** ao lado do nome de um arquivo para removê-
 
 Selecione **Inserir imagem** para enviar uma imagem ou cole uma diretamente no editor. A imagem aparece no corpo da sua discussão, enquete ou comentário.
 
-![](format_insert_example.png)
+![Foto de navegação ao entardecer inserida no corpo do editor de discussão](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -100,8 +96,6 @@ Você pode adicionar um link para qualquer página ou documento na internet:
 3. Cole a URL em **Inserir link** e selecione **Aplicar**.
 
 Verifique as permissões de compartilhamento de qualquer documento externo para que os participantes possam abri-lo. Se uma prévia do link aparecer abaixo do seu texto, você pode removê-la.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -127,8 +121,6 @@ Uma segunda etapa permite escolher o início da conversa ou do grupo, ou direcio
 
 Selecione o ícone de rosto sorridente para escolher um emoji.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Títulos
@@ -137,15 +129,11 @@ Use **Título 1**, **Título 2** e **Título 3** para estruturar discussões lon
 
 Os títulos `H1`–`H3` no contexto de uma conversa aparecem diretamente na barra lateral **Pular para**, e comentários que incluem um título `H1`–`H3` são adicionados automaticamente a **Pular para** como links de marco. Você também pode criar um link direto para qualquer título em uma conversa ou descrição de grupo digitando **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Negrito, itálico e tachado
 
 Selecione o texto e escolha negrito, itálico ou tachado para enfatizar ou riscar palavras.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -153,23 +141,17 @@ Selecione o texto e escolha negrito, itálico ou tachado para enfatizar ou risca
 
 Use **Lista** para criar itens com marcadores.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## Lista enumerada
 
 Use **Lista enumerada** para etapas ou itens ordenados.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
 ## Lista de tarefas
 
 Use **Lista de tarefas** para adicionar caixas de seleção. Digite uma @menção ao escrever uma tarefa para atribuí-la a um membro do grupo e selecione **Adicionar data de vencimento** para definir uma data de vencimento e um lembrete.
-
-![](format_tasks.png)
 
 Consulte [Atribuir e acompanhar tarefas](/en/user_manual/discussions/tasks/) para mais detalhes.
 
@@ -179,15 +161,11 @@ Consulte [Atribuir e acompanhar tarefas](/en/user_manual/discussions/tasks/) par
 
 Use **Cores** para destacar o texto selecionado com uma cor.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## Alinhar
 
 Alinhe o texto à esquerda, ao centro ou à direita.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -198,7 +176,7 @@ Você pode incorporar vídeos e páginas da web compatíveis em qualquer lugar o
 1. Copie a URL do vídeo ou da página da web.
 2. Selecione **Anexar video**, cole a URL e selecione **Aplicar**.
 
-![](format_embed.png)
+![Caixa de diálogo de incorporação com uma URL de vídeo inserida acima da barra de formatação](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -211,15 +189,11 @@ Você pode incorporar vídeos e páginas da web compatíveis em qualquer lugar o
 
 Use **Citação** para destacar uma citação ou chamar a atenção para um trecho importante do texto.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Bloco de código
 
 Use **Bloco de código** para exibir código ou texto pré-formatado.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -227,15 +201,11 @@ Use **Bloco de código** para exibir código ou texto pré-formatado.
 
 Use **Divisor** para inserir uma linha horizontal entre as seções.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## Adicionar tabela
 
 Insira uma tabela e use os controles da tabela para adicionar ou remover linhas e colunas.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 

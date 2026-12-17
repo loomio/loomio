@@ -1,40 +1,38 @@
 ---
 title: Сповіщення
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 23a97b373b2b9138
   two-ways-to-begin: eed0a9cb563dc47c
-  notifications-in-loomio: ac5765b4aa37e2ed
+  notifications-in-loomio: 00ed3ccf72199df4
   catch-up: 6f679b8cbf2e14fd
-  choose-your-catch-up-schedule: 523b6169a16e5878
+  choose-your-catch-up-schedule: 4ea393aa97f225b2
   mark-a-catch-up-as-read: 303a5c08a13410b4
   group-and-thread-notification-settings: 55060b44bf3f9022
-  group-notification-settings: 2e053d4cf709a42e
-  thread-notification-settings: eb16bc19d8edda14
+  group-notification-settings: bbc21886fe7e3641
+  thread-notification-settings: cb19cf87ff85908a
   email-delivery: 96645112735fc52d
   enable-mobile-notifications-with-web-push: 0f440d66aed4626d
-  turn-off-external-notifications: 7270492e7d011db4
+  turn-off-external-notifications: e27a7dd594087b4d
 title_source: 788011833a5a0f22
 title_generated: 980fc3972177c32a
-needs_review:
-  choose-your-catch-up-schedule: use "Вибір" instead of "Виберіть" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -76,7 +74,7 @@ needs_review:
 
 Натисніть значок дзвіночка у верхньому правому куті, щоб відкрити свої сповіщення в Loomio. Число на значку показує, скільки непрочитаних сповіщень ви маєте.
 
-![](in_app_notifications.png)
+![Розкривний список сповіщень, відкритий за допомогою значка дзвіночка на верхній панелі](in_app_notifications.png)
 
 Виберіть сповіщення, щоб відкрити відповідне обговорення чи опитування.
 
@@ -98,11 +96,9 @@ Loomio не надсилає дайджест, якщо за відповідн�
 
 ### Вибір розкладу дайджесту
 
-Відкрийте **Налаштування користувача**, вибравши своє ім’я на бічній панелі, потім виберіть **Налаштування сповіщень**, щоб вибрати, як часто отримувати дайджест.
+Відкрийте **Налаштування користувача**, натиснувши своє ім’я на бічній панелі, потім натисніть **Налаштування сповіщень**, щоб обрати, як часто отримувати дайджест.
 
 Посилання **Відписатися** в листі з дайджестом дає змогу змінити або припинити отримання дайджестів без входу в обліковий запис. Увійдіть у Loomio, щоб відкрити повну сторінку **Налаштування сповіщень**.
-
-![Налаштування сповіщень у меню користувача](sidebar_notification_settings.png)
 
 Для нових облікових записів установлено щоденний дайджест. Доступні такі варіанти розкладу:
 
@@ -113,7 +109,7 @@ Loomio не надсилає дайджест, якщо за відповідн�
 
 Loomio надсилає дайджест уранці за часовим поясом, указаним у вашому профілі.
 
-![Налаштування розкладу дайджесту](digest_email_setting.png)
+![Налаштування сповіщень зі спадним списком розкладу дайджесту та налаштуваннями електронної пошти для кожної групи](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -140,8 +136,6 @@ Loomio надсилає дайджест уранці за часовим поя
 1. Відкрийте сторінку групи.
 2. Відкрийте **Налаштування** та натисніть **Налаштування сповіщень**.
 
-![Налаштування сповіщень на сторінці групи](group_notifications.png)
-
 Оберіть **Тільки надолуження згаяне**, **Коли буде повідомлено** або **Вся активність**. Якщо для дайджесту встановлено **Ніколи**, замість **Тільки надолуження згаяне** відображається **Немає оновлень електронною поштою** або **Немає push-оновлень**.
 
 Натисніть **Застосувати до всіх груп**, щоб використовувати однакове налаштування для всіх ваших груп.
@@ -155,8 +149,6 @@ Loomio надсилає дайджест уранці за часовим поя
 Щоб змінити налаштування сповіщень для окремої теми, відкрийте елемент керування сповіщеннями на бічній панелі теми.
 
 ![Елемент керування сповіщеннями в темі](thread_subscribe.png)
-
-![Налаштування сповіщень про теми](thread_notifications.png)
 
 Налаштування сповіщень про теми мають ті самі варіанти: **Тільки надолуження згаяне**, **Коли буде повідомлено** та **Вся активність**. Налаштування теми замінює налаштування групи для цієї теми.
 
@@ -206,7 +198,3 @@ Web push також працює в браузерах на комп’ютер�
 ## Вимкнення зовнішніх сповіщень
 
 Щоб припинити отримання електронних листів і push-сповіщень про активність у групах і темах, відкрийте **Налаштування користувача → Налаштування сповіщень**. Установіть для дайджесту **Ніколи**, потім виберіть **Немає оновлень електронною поштою** і **Немає push-оновлень**. Сповіщення та активність залишаються доступними щоразу, коли ви відкриваєте Loomio.
-
-![Установіть для дайджесту «Ніколи»](turn_off_all_emails_1.png)
-
-![Вимкніть оновлення для груп](turn_off_all_emails_2.png)

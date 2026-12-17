@@ -1,26 +1,26 @@
 ---
 title: Rang
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: 51bcda72e2ce9f47
   when-to-use-rank: e44e2e2c1a009a53
-  example-rank-bottle-designs: 96324f1ea3deaa01
-  set-up-the-poll: 015b4b90b82c0551
-  vote: 51191c7cd438bc4f
-  read-the-results: 320ea3ee55449d96
-  share-an-outcome: af3176b7e577ae5f
+  example-rank-bottle-designs: b8997429403158be
+  set-up-the-poll: e52b8d35deb732b8
+  vote: 63530dcbc2fa6930
+  read-the-results: 01d5658665cfcba7
+  share-an-outcome: '059141e3fb1c7d57'
 title_source: a4130d7d2c3a137f
 title_generated: 7186e02bc731a8e5
 ---
@@ -47,9 +47,9 @@ Ordnen erstellt eine Rangfolge anhand von Punkten und verwendet kein Verhältnis
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## Beispiel: Flaschenentwürfe ordnen
+## Beispiel: Ausbildungs-Jollenklassen ordnen
 
-Die Oatmilk Cooperative bittet ihre Mitglieder, vier Flaschenentwürfe für einen Mehrwegflaschenversuch zu ordnen. Teilnehmende berücksichtigen Handhabung, Haltbarkeit, Kundenbedürfnisse, Lagerung und die Kompatibilität mit der Reinigungsanlage.
+Der All Hands Sailing Club bittet Coaches und Segelnde, vier Jollenklassen für die nächste Flottenerweiterung zu ordnen. Teilnehmende berücksichtigen Anfängerstabilität, Aufriggzeit, Ersatzteilverfügbarkeit und den Regalplatz auf dem Bootsgelände.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Die Oatmilk Cooperative bittet ihre Mitglieder, vier Flaschenentwürfe für eine
 
 Beschreibe, was die Rangfolge entscheiden soll, und füge die Optionen hinzu. Lege mit **Anzahl der Auswahlmöglichkeiten** fest, wie viele Optionen jede Person ordnen kann. Wenn Abstimmende beispielsweise bis zu 3 Optionen ordnen können, erhält ihre erste Wahl 3 Punkte, ihre zweite Wahl 2 Punkte und ihre dritte Wahl 1 Punkt. Nicht eingeordnete Optionen erhalten 0 Punkte.
 
-![](form.png)
+![Das Formular für eine Abstimmung vom Typ Ordnen mit vier Ausbildungs-Jollenklassen und der Anzahl der Auswahlmöglichkeiten](form.png)
 
 Verlange, dass alle Optionen eingeordnet werden, wenn du eine vollständige Rangfolge brauchst. Erlaube weniger Auswahlmöglichkeiten, wenn Teilnehmende möglicherweise nicht genug wissen, um alle Optionen einzuordnen. Eine zufällige Anzeigereihenfolge der Optionen hilft zu vermeiden, dass zuerst aufgeführte Optionen einen Vorteil erhalten.
 
@@ -67,9 +67,9 @@ Verlange, dass alle Optionen eingeordnet werden, wenn du eine vollständige Rang
 
 Teilnehmende ziehen die Optionen in ihre bevorzugte Reihenfolge, wobei Nummer 1 die erste Wahl ist. Dabei können sie eine Begründung zu ihrer Stimme hinzufügen, die ihre Rangfolge erklärt.
 
-![](voting.png)
+![Vier Jollenklassen nach Präferenz ordnen und eine Begründung zur Stimme hinzufügen](voting.png)
 
-In diesem Beispiel setzt die abstimmende Person die **500-ml-Braunglasflasche** auf den ersten und die **500-ml-Klarglasflasche** auf den zweiten Platz, weil beide zur vorhandenen Lagerung und Reinigungsanlage im Café passen.
+In diesem Beispiel setzt die abstimmende Person **RS Feva** auf den ersten Platz und erklärt, wie sich damit die Segelausbildung für Jugendliche und Erwachsene bei minimaler Rumpfwartung verbinden lässt.
 
 <!-- translation-section: read-the-results -->
 
@@ -83,9 +83,9 @@ Das Ergebnis führt alle Stimmzettel zu einer gemeinsamen Rangfolge anhand von P
 - **Bedeuten**: ihre durchschnittliche Punktzahl pro abstimmender Person; und
 - **Abstimmende**: wie viele Personen sie eingeordnet haben.
 
-![](results.png)
+![Ergebnis einer Abstimmung vom Typ Ordnen mit Rangfolge, Anteil der Punkte, Gesamtpunktzahl, Durchschnitt und Anzahl der Abstimmenden](results.png)
 
-In diesem Beispiel steht die **500-ml-Braunglasflasche** an erster Stelle, gefolgt von der **500-ml-Klarglasflasche** und der **750-ml-Braunglasflasche**. Die Gruppe kann zuerst den erstplatzierten Entwurf ausprobieren und die übrigen Entwürfe in ihrer Reihenfolge als Ersatzoptionen beibehalten.
+In diesem Beispiel steht **RS Feva** an erster Stelle, gefolgt von **Optimist** und **ILCA / Laser**. Der Verein kann zuerst die erstplatzierte Klasse weiterverfolgen und die übrigen in ihrer Reihenfolge als Ersatzoptionen beibehalten.
 
 Unterschiedliche Stimmverteilungen können dieselbe Gesamtpunktzahl ergeben. Prüfe einzelne Stimmen und die zugehörigen Begründungen, wenn Optionen nahe beieinanderliegen oder die Entscheidung wichtig ist.
 
@@ -94,5 +94,3 @@ Unterschiedliche Stimmverteilungen können dieselbe Gesamtpunktzahl ergeben. Pr�
 ## Ein Fazit teilen
 
 Teile ein Fazit, wenn die Abstimmung beendet ist. Beschreibe, welche Option die Gruppe weiterverfolgen wird und was passiert, wenn sie sich nicht umsetzen lässt. Unter [Ein Fazit teilen](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) erfährst du, wie Fazits funktionieren.
-
-![Ein Fazit, das den erstplatzierten Flaschenentwurf auswählt](outcome.png)

@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: bfa247ac41b02288
+  introduction: 209099d98c48cbe5
 title: Matrix
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -29,9 +29,7 @@ Matrix는 Loomio의 다른 채팅 연동과 달리 웹훅을 사용하지 않습
 
 2. Loomio 그룹에서 **설정**을 열고 **채팅 연동**을 선택한 다음 **Matrix** 채팅 연동을 추가하세요.
 
-   ![Loomio Matrix 봇 메뉴](loomio-add-matrix-bot.png)
-
-   ![Loomio Matrix 봇 양식](loomio-matrix-bot-form.png)
+   ![이름, 홈서버 URL, 액세스 토큰, 채팅방 ID 필드가 표시된 Matrix 채팅 연동 양식](loomio-matrix-bot-form.png)
 
 3. Element에서 봇 계정 메뉴를 열고 **모든 설정**을 선택하세요.
 

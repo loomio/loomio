@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 808620471ade77e4
-  start-the-merge: 50329092b9ddb8d5
+  start-the-merge: 6e56cc158b67a53f
   verify-the-account-you-want-to-keep: d6ec644348ef0277
   what-happens-after-the-merge: 96e355dbd69c09ab
 title: Slå samman konton
 title_source: 3f284252b3814ab3
 title_generated: 4eaa8f49e758a17c
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -42,9 +42,6 @@ Du behöver tillgång till båda kontona och till e-postadressen för kontot du 
 1. Logga in på **kontot du vill avsluta**.
 2. Öppna sidofältet och välj ditt namn för att öppna **Användarinställningar**.
 3. Välj **Slå samman konton**.
-
-![Profilåtgärderna med Slå samman konton markerat](merge_accounts_profile.png)
-
 4. Ange e-postadressen för **kontot du vill behålla** och välj **Skicka verifieringsmejl**. För att skydda din integritet visar Loomio alltid samma bekräftelse och loggar ut dig. Om ett konto använder adressen skickar Loomio ett verifieringsmejl till den.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

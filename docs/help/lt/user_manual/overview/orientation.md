@@ -1,32 +1,32 @@
 ---
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
+  group-page: 827b8f02bbbb4e12
   tabs: 86954790e9ef59f7
-  all-groups: d71bbbd8a059f5db
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  all-groups: 580fda3e4cc7311d
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
   what-to-do-next: 2946260092e30e4e
 generated:
   introduction: 263800b669e3d50b
-  group-page: 7f03dcf1a80dd68c
+  group-page: db1e41f494d00915
   tabs: 170afb86678c1a1d
-  all-groups: 56cbdc39f58d77cd
-  sidebar: 83d72529a9e02f2b
-  user-settings: 255b1bbfa57f7195
-  notifications: 5d78cb72ef529674
+  all-groups: a04a0a87b64efa4c
+  sidebar: f9f37c1eb8cb7073
+  user-settings: 792321343470bc93
+  notifications: ac232e9848371511
   mobile-navigation: 34dca168c082f179
   what-to-do-next: c8a1d07b6e27df08
 title: Trumpa apžvalga
 title_source: c41a33370cd580dd
 title_generated: d881d0bfbdb17432
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,7 +41,7 @@ translated:
 
 Grupės pagrindiniame puslapyje aprašoma grupė ir pateikiamos nuorodos į jos darbą.
 
-![](group_example.png)
+![„All Hands Sailing Club“ grupės pagrindinis puslapis su naršymo kortelėmis ir gijų sąrašu](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -63,9 +63,9 @@ Naršymo kortelėse po grupės aprašymu rodoma:
 
 ## Visos grupės
 
-Šoninėje juostoje pasirink **Visos grupės**, kad matytum savo darbą visose grupėse, kurioms priklausai. Čia naudojamos tos pačios naršymo kortelės kaip grupės puslapyje: **Gijos** (įskaitant neskaitytas ir tiesiogines gijas), **Apklausos**, **Žmonės** (paieškomas žmonių, su kuriais priklausai toms pačioms grupėms, katalogas, rodantis, kas neseniai buvo prisijungęs), **Failai**, **Užduotys** ir **Žymelės**.
+Šoninėje juostoje pasirink **Visos grupės**, kad matytum savo darbą visose grupėse, kurioms priklausai. Čia naudojamos tos pačios naršymo kortelės kaip grupės puslapyje: **Gijos** (įskaitant neskaitytas ir tiesiogines gijas), **Apklausos**, **Žmonės** (paieškomas žmonių, su kuriais priklausai toms pačioms grupėms, katalogas, rodantis, kas neseniai buvo prisijungęs), **Failai**, **Užduotys** ir **Žymės**.
 
-![](all_groups.png)
+![„Visų grupių“ suvestinė, rodanti „All Hands Sailing Club“ ir jo pogrupių gijas](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ Naršymo kortelėse po grupės aprašymu rodoma:
 
 Atidaryk šoninę juostą meniu mygtuku (**☰**) viršutiniame kairiajame kampe kompiuteryje arba apatinėje naršymo juostoje mobiliajame įrenginyje.
 
-![](sidebar.png)
+![Kairioji šoninė juosta su „Visos grupės“, „All Hands Sailing Club“ ir jo pogrupiais](sidebar.png)
 
 Naudok šoninę juostą, kad perjungtum tarp **Visos grupės**, savo grupių ir pogrupių bei sukurtum naują grupę arba pogrupį. Kai šoninė juosta uždaryta, pasirink grupės pavadinimą (arba **Visos grupės**) puslapio viršuje, kad perjungtum grupes arba sukurtum naują grupę. Šoninėje juostoje taip pat yra nuorodos į naudotojo vadovą ir pagalbą.
 
@@ -81,9 +81,7 @@ Naudok šoninę juostą, kad perjungtum tarp **Visos grupės**, savo grupių ir 
 
 ### Naudotojo nustatymai
 
-Šoninėje juostoje pasirink savo vardą, kad atidarytum **Naudotojo nustatymus**.
-
-![](user_settings_sidebar.png)
+Šoninėje juostoje pasirink savo vardą, kad atidarytum skiltį **Naudotojo nustatymai**.
 
 Naudotojo nustatymuose gali redaguoti savo profilį, keisti pranešimų nustatymus, pasirinkti temą (šviesią, tamsią arba OS), tvarkyti slaptažodį, prieigos raktus ir API prieigą, sujungti paskyras, atsijungti arba išjungti ir ištrinti savo paskyrą.
 
@@ -93,7 +91,7 @@ Naudotojo nustatymuose gali redaguoti savo profilį, keisti pranešimų nustatym
 
 Pasirink varpelio piktogramą viršutiniame dešiniajame kampe kompiuteryje arba apatinėje naršymo juostoje mobiliajame įrenginyje, kad atidarytum pranešimus programėlėje. Ženkliukas rodo, kai turi neskaitytų pranešimų.
 
-![](../users/email_settings/in_app_notifications.png)
+![Išskleidžiamas pranešimų programėlėje sąrašas, rodantis naują diskusiją, kvietimą balsuoti ir paminėjimą](../users/email_settings/in_app_notifications.png)
 
 Žr. [Pranešimai](/en/user_manual/users/email_settings), kad sužinotum apie pranešimus programėlėje, el. pašto nuostatas ir grupių bei diskusijų pranešimų nustatymus.
 

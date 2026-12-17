@@ -1,15 +1,15 @@
 ---
 title: E-Mail-Adresse
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: 84f44173c1b86194
+  introduction: 63e705302331c0d3
   preventing-unauthorized-emails: 9a7418111d0446f1
 title_source: f2488fd4ef4adbc6
 title_generated: c2f9765ad5cefe3a
@@ -17,7 +17,7 @@ title_generated: c2f9765ad5cefe3a
 
 <!-- translation-section: introduction -->
 
-# Sende eine E-Mail, um einen Thread in deiner Gruppe zu starten
+# E-Mail-Adresse der Gruppe
 
 Jede Loomio-Gruppe hat eine eigene E-Mail-Adresse. Du kannst eine E-Mail an diese Adresse senden oder weiterleiten, um einen neuen Thread in der Gruppe zu starten.
 

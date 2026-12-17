@@ -1,14 +1,14 @@
 ---
 title: スレッド間でアイテムを移動する
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1b989b7a113a9d82
+  introduction: a945a9880407ac4f
 generated:
-  introduction: 8fd5782e6381b4f8
+  introduction: a8a9372fadc4fe01
 title_source: d5f8d27c1ae21eb0
 title_generated: 2eaef5fd05f7b3dd
 ---
@@ -23,20 +23,16 @@ title_generated: 2eaef5fd05f7b3dd
 
 1. アイテムの三点メニュー（**⋯**）を開き、**アイテムの移動**を選択します。
 
-![](../using_discussions/comment_move.png)
-
 2. チェックボックスで移動するアイテムを選択し、スレッド上部のバナーにある**動く**を選択します。
 
-![](../using_discussions/comment_select.png)
-
-![](../using_discussions/move_items.png)
+![コメントが選択され、上部に移動バナーが表示された選択モードのスレッド](../using_discussions/comment_select.png)
 
 3. 移動先のグループまたはサブグループを選択し、既存のディスカッションを検索します。新しいディスカッションを作成する場合は、**新しい議論**を選択し、タイトルと背景説明を入力して、**ディスカッションを始める**を選択します。
 
-![](../using_discussions/move_items_new_thread.png)
+![移動先の検索と新しいスレッドを始める選択肢が表示されたアイテムの移動ダイアログ](../using_discussions/move_items_modal.png)
 
 選択したアイテムは、元のスレッドから移動先のスレッドに移動されます。
 
-![](../using_discussions/new_thread.png)
+![移動したトレーラーのメンテナンスに関するコメントから作成された新しいスレッド](../using_discussions/new_thread.png)
 
 元のスレッドが不要になった場合は、[ロックできます](/en/user_manual/discussions/using_discussions/#lock-or-unlock-a-thread)。今後も必要にならないと確信できる場合にのみ削除してください。

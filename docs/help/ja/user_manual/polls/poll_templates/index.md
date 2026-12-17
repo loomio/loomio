@@ -1,10 +1,10 @@
 ---
 title: 投票テンプレート
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: 340ca0b3853cd75d
   who-can-manage-templates: ca9ce236b6e42ea8
@@ -26,13 +26,13 @@ generated:
   template-title-subtitle-and-help: 54d6c9a919de49b7
   voting-method: a09300b8f89542b7
   example-title-details-and-tags: 555bddc190301689
-  response-options: 5e6f8ff63b93ab52
+  response-options: 3ee5bf511729a9dc
   duration-and-settings: dc52d815fd88dcf8
-  manage-the-template-list: 318125ec61eeefea
-  save-a-poll-as-a-template: 723208bb847716c3
-  start-a-new-template: 97787fe021e66307
-  configure-the-template: e5bfceb5a9633d54
-  edit-a-default-template: 81b5fdb907a06b19
+  manage-the-template-list: 7f00b45d34ec1c8e
+  save-a-poll-as-a-template: 75acd8acfcc3bc3c
+  start-a-new-template: 0060eedb82a00aa1
+  configure-the-template: 6ef4fe7b4e96fe9a
+  edit-a-default-template: b5026a0bf5fcf370
 title_source: 114cca246e357304
 title_generated: 9112f2db22c72b79
 ---
@@ -59,8 +59,6 @@ title_generated: 9112f2db22c72b79
 
 既存の提案やアンケートを再利用するには、その操作メニューを開き、**テンプレートとして保存**を選択します。
 
-![提案の操作メニューを開き、「テンプレートとして保存」が強調表示されている様子](save_as_template.png)
-
 投票日時、投票者、投票、結果、アンケートの結論はテンプレートに保存されません。
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ title_generated: 9112f2db22c72b79
 
 テンプレート一覧を開き、**新しいテンプレート**を選択します。サンプルまたは空のテンプレートから始め、そのテンプレートを使うグループを選びます。
 
-![](proposal_template_setting.png)
+![「新しいテンプレート」ボタンが強調表示されたアンケートテンプレート一覧](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ title_generated: 9112f2db22c72b79
 
 **同意**などの既定のテンプレートを調整するには、アクションメニューを開いて**テンプレートの編集**を選択します。この操作はグループ管理者が行えます。保存すると、グループ専用のテンプレートが作成され、既定のテンプレートはグループのテンプレート一覧で非表示になります。
 
-![テンプレートの編集アクションが表示された既定の同意テンプレート](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## テンプレートの設定
 
 テンプレートをどのようなときに使うかがわかる名前とサブタイトルを付けます。ほかの項目も再利用しやすいように調整し、**テンプレートを保存**を選択します。新しい提案やアンケートを開始するときに、そのテンプレートが表示されます。
 
-[![方針変更の同意プロセス用テンプレートのフォーム全体](poll_template_new.png)](poll_template_new.png)
+![タイトル、サブタイトル、ヘルプテキスト、投票方法が表示された「Regatta funding motion」アンケートテンプレートのフォーム](poll_template_new.png)
 
 単独のアンケートでは、**管理者のみ添付ファイルを追加できます**を有効にすると、回答や返信も含め、新しいファイルや本文中の画像を追加できるのはスレッド管理者とグループ管理者に限られます。既存のスレッド内のアンケートには、そのスレッドの添付ファイル設定が適用されます。テンプレートの変更は、今後開始するアンケートにのみ適用されます。
 
@@ -128,8 +124,6 @@ title_generated: 9112f2db22c72b79
 - **意味**: その選択肢を選ぶことで何を表明するかを示します。
 - **理由のプロンプト**: 投票の理由を説明するときに表示される質問です。
 
-![](poll_type_edit_option.png)
-
 参加者が推測せずに違いを理解できるよう、選択肢を定めます。それぞれの意味は、グループが実際に使っている決定のルールに合わせます。
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ title_generated: 9112f2db22c72b79
 - **隠れる**: 投票を開始する人に表示されないようにします。
 - **消去**: 不要になった独自のテンプレートを削除します。
 
-![グループのテンプレート一覧で、方針変更の同意プロセス用テンプレートの操作メニューを開いた様子](template_manage.png)
+![グループのテンプレート一覧で、「Regatta funding motion」の操作メニューを開いた様子](template_manage.png)
 
 **非表示のテンプレートを表示**を選択すると、非表示にしたテンプレートを確認したり、再表示したりできます。標準のテンプレートは非表示にしたり、グループに合わせて編集したりできますが、削除はできません。
 

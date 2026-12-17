@@ -1,16 +1,16 @@
 ---
 title: ディスカッションテンプレート
-source_revision: ed9bb14d3a2615f971328eaec7270d148ac67789
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-01'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   manage-the-template-list: 9a4957687be2b34d
   share-templates-between-groups: 2bff30bad2a0eb4a
@@ -20,10 +20,10 @@ sections:
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
 generated:
   introduction: f7d37afab38c639f
-  how-templates-are-used: 75b8f40cb89c7937
-  choose-who-is-notified-by-default: 1a5fb2e0e531bb5e
-  template-settings: e88219a6b1915558
-  example-bottle-trial-review: 8b485a42ce7666b5
+  how-templates-are-used: 569972786cb2c2d9
+  choose-who-is-notified-by-default: bf324398d9945b29
+  template-settings: a6384ea791a33c33
+  example-bottle-trial-review: fc5017e7800b8e24
   create-a-template: 76a5dbba70d36fd9
   manage-the-template-list: fee48b7fac8bc0f2
   share-templates-between-groups: f3f1307c3dc15432
@@ -55,7 +55,7 @@ title_generated: d90989df1a626938
 4. フォームの上部に、案内としてテンプレートのヘルプが表示されます。
 5. メンバーがタイトル、背景説明、タグ、招待リストを編集し、**ディスカッションを始める**を選択します。
 
-![](list.png)
+![レガッタ資金申請テンプレートが表示されたグループのディスカッションテンプレート一覧](list.png)
 
 テンプレートの変更は、変更後に開始するディスカッションにのみ反映されます。そのテンプレートからすでに開始したディスカッションの内容や設定は維持されます。
 
@@ -70,7 +70,7 @@ title_generated: d90989df1a626938
 
 **空のテンプレート**を含むLoomioの標準テンプレートでは、**グループの全員が**が設定されています。新しいディスカッションのたびに全メンバーに通知する必要がない場合は、グループで使用するテンプレートを編集し、**招待する**を**なし**に設定します。
 
-![](use.png)
+![レガッタ資金申請テンプレートの内容が事前入力された新しいディスカッションのフォーム](use.png)
 
 作成者は、ディスカッションを始める前にいつでも招待リストを変更できます。グループを削除して誰にも通知しないようにしたり、代わりに特定の人を追加したりできます。この設定が影響するのは通知だけです。どちらを選んでも、グループのメンバーはグループ内でディスカッションを見つけて読むことができます。
 
@@ -82,7 +82,7 @@ title_generated: d90989df1a626938
 
 グループの管理者は、テンプレート一覧で各テンプレートの横にある操作メニューから編集できます。フォームには次の設定があります。
 
-![](form.png)
+![レガッタ資金申請のディスカッションテンプレート設定フォーム](form.png)
 
 - **テンプレートのタイトル**：テンプレート一覧に表示される短い名前です。
 - **テンプレートのサブタイトル**：テンプレートを使う場面を説明する一行の文章です。
@@ -102,9 +102,9 @@ title_generated: d90989df1a626938
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## 例：瓶の試験運用の振り返り
+## 例：レガッタ資金申請
 
-Oatmilk Cooperativeでは、回収して再利用する瓶の試験運用を、各サイクルの終了後に振り返ります。テンプレートのタイトルは「瓶の試験運用の振り返り」で、デフォルトのタイトルも設定されています。「瓶の試験運用」タグが付けられます。背景説明では、メンバーに週次報告を読み、回収率、洗浄記録、カフェからの意見、輸送費を検討するよう案内しています。意向確認の後に同意のアンケートを行うことを推奨しています。
+All Hands Sailing Clubでは、フリートがレガッタの資金を申請する際に毎回標準のテンプレートを使用します。テンプレートのタイトルは「レガッタ資金申請」で、デフォルトのタイトルも設定されています。「レガッタ・資金」タグが付けられます。背景説明には予算概要の表が含まれており、投票の前に会計担当による準備金の確認を求めています。意向確認の後に同意のアンケートを行うことを推奨しています。
 
 各サイクルで目的と検討する根拠が共通しているため、テンプレートが役立ちます。変わるのは、観察した内容と決定だけです。
 

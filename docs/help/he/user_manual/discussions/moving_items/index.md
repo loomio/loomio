@@ -1,18 +1,16 @@
 ---
 title: העברת פריטים בין שרשורים
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1b989b7a113a9d82
+  introduction: a945a9880407ac4f
 generated:
-  introduction: aef2d0ae6d908a40
+  introduction: 44cf832c692fef18
 title_source: d5f8d27c1ae21eb0
 title_generated: c53e16e835d816f1
-needs_review:
-  introduction: use "בחירה" instead of "לבחור" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -23,22 +21,18 @@ needs_review:
 
 מנהלי קבוצה יכולים להעביר פריטים. גם חברים יכולים להעביר פריטים כאשר ההגדרה **חברים יכולים לנהל דיונים ותגובות** מופעלת ב[הרשאות הקבוצה](/en/user_manual/groups/settings/permissions).
 
-1. יש לפתוח את תפריט שלוש הנקודות (**⋯**) של פריט ולבחור באפשרות **העבר פריט**.
+1. יש לפתוח את תפריט שלוש הנקודות (**⋯**) של פריט וללחוץ על **העבר פריט**.
 
-![](../using_discussions/comment_move.png)
+2. יש לסמן את הפריטים להעברה באמצעות תיבות הסימון, ואז ללחוץ על **העבר** בבאנר שבראש השרשור.
 
-2. יש לסמן את הפריטים להעברה באמצעות תיבות הסימון, ואז לבחור באפשרות **העבר** בבאנר שבראש השרשור.
+![שרשור במצב בחירה עם תגובה מסומנת והבאנר העבר בראש הדף](../using_discussions/comment_select.png)
 
-![](../using_discussions/comment_select.png)
+3. לאחר בחירת קבוצת היעד או תת־קבוצת היעד, יש לחפש דיון קיים. כדי ליצור דיון חדש במקום זאת, יש ללחוץ על **דיון חדש**, להוסיף כותרת והקשר, וללחוץ על **התחל דיון**.
 
-![](../using_discussions/move_items.png)
-
-3. לאחר בחירת קבוצת היעד או תת־קבוצת היעד, יש לחפש דיון קיים. כדי ליצור דיון חדש במקום זאת, יש לבחור באפשרות **דיון חדש**, להוסיף כותרת והקשר, ולבחור באפשרות **התחל דיון**.
-
-![](../using_discussions/move_items_new_thread.png)
+![תיבת הדו־שיח להעברת פריטים המציגה חיפוש יעד ואת האפשרות להתחיל שרשור חדש](../using_discussions/move_items_modal.png)
 
 הפריטים שנבחרו מועברים מהשרשור המקורי לשרשור היעד.
 
-![](../using_discussions/new_thread.png)
+![שרשור חדש שנוצר מתגובת תחזוקת הנגרר שהועברה](../using_discussions/new_thread.png)
 
 אם אין עוד צורך בשרשור המקורי, ניתן [לנעול אותו](/en/user_manual/discussions/using_discussions/#lock-or-unlock-a-thread). יש למחוק אותו רק אם ברור שלא יהיה בו צורך שוב.

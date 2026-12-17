@@ -1,25 +1,25 @@
 ---
 title: コンテンツを探す
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 722b477e36d38916
-  search: 68bb0fe32385ea4b
-  search-tips: a60823be981b19f4
+  search: a15a71bcf48cc53d
+  search-tips: 32daf8f821cd0dda
   filter-discussions: c981c508149af45e
-  category-tags: 725f04d8a3d10d31
+  category-tags: 0e5d6e7602990a9e
   unread-discussions: d36b574f50743cd2
   polls-awaiting-your-vote: c2aa717277ec9d37
   bookmarks: e3e553ccbf81623b
@@ -37,11 +37,9 @@ Loomioでは、参加しているグループのディスカッションや決�
 
 ## 検索
 
-![](search_button.png)
+**すべてのグループ**、各グループのページ、または個人のプロフィールページのフィルターバーで**検索**アイコンを選択すると、ページを離れずに検索できます。**regatta**などの単語や語句を入力すると、リスト内に検索結果が表示され、一致する箇所が強調表示されます。**×**を選択するか、Escapeキーを押すと、検索を終了してリスト全体に戻ります。
 
-**すべてのグループ**、各グループのページ、または個人のプロフィールページのフィルターバーで**検索**アイコンを選択すると、ページを離れずに検索できます。**bottle**などの単語や語句を入力すると、リスト内に検索結果が表示され、一致する箇所が強調表示されます。**×**を選択するか、Escapeキーを押すと、検索を終了してリスト全体に戻ります。
-
-![](search_strategy.png)
+![グループのスレッド全体でregattaに一致する箇所を強調表示したインライン検索結果](search_strategy.png)
 
 検索対象は、開いているページと適用中のフィルターによって決まります。
 
@@ -56,7 +54,7 @@ Loomioでは、参加しているグループのディスカッションや決�
 ### 検索のヒント
 
 - タイトルや内容に含まれる具体的な単語を1つか2つ選んで検索します。
-- 検索は単語の先頭部分に一致するため、**bott**のような単語の一部でも**bottle**を検索できます。
+- 検索は単語の先頭部分に一致するため、**regat**のような単語の一部でも**regatta**を検索できます。
 - 検索結果が少ない場合は、軽微なスペルの誤りを補って検索します。
 - フィルターバーにある**サブグループ**、**ダイレクト**、**タグ**のフィルターを検索と組み合わせて使えます。また、検索中に表示されるコンテンツの種類のメニュー（**すべてのコンテンツ**、**スレッド**、**コメント**、**アンケート**、**投票**、**結論**）も使えます。
 - 検索結果は、初期設定では**新しい順**に並びます。検索結果の下部にある並べ替えメニューで、**ベストマッチ**または**古い順**に切り替えられます。
@@ -73,7 +71,7 @@ Loomioでは、参加しているグループのディスカッションや決�
 
 タグを使うと、プロジェクト、チーム、業務分野など、グループで選んだ名前で関連するディスカッション、アンケート、結論、コメントをまとめられます。
 
-![](tags.png)
+![All Hands Sailing Clubのタグが一覧表示されたカテゴリタグのフィルタードロップダウン](tags.png)
 
 **スレッド**、**アンケート**、**タスク**でタグを選択すると、そのタグが付いた項目が表示されます。ディスカッション内では、サイドバーでタグを選択すると、一致するコメント、アンケート、結論が、それぞれの返信先の項目とともに表示されます。
 

@@ -1,18 +1,18 @@
 ---
 title: Tilin poistaminen
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 1c0abdd06e055de7
   what-does-delete-account-mean: 5321419f5e6e57ec
-  to-delete-your-account-entirely: b011d260d45d07f1
+  to-delete-your-account-entirely: ce2549a757d2162e
 title_source: 26a117d6f45e95e8
 title_generated: 936702072992216a
 ---
@@ -44,13 +44,10 @@ Lisätietoja siitä, miten Loomio käsittelee tietojasi, löydät [tietosuojakä
 
 1. Kirjaudu Loomioon.
 2. Avaa **Käyttäjäasetukset** valitsemalla nimesi sivupalkista. Jos sivupalkki on suljettu, avaa se valikkopainikkeella (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. Valitse kohdasta **Poista käytöstä tai poista kokonaan** vaihtoehto **Poista tili**.
 
-![](delete_user.png)
+![Käyttäjäasetukset-sivu, jossa Poista tili on korostettuna kohdassa Poista käytöstä tai poista kokonaan](delete_user.png)
 
 4. Vahvista, että haluat poistaa tilisi pysyvästi.
 
-![](permanently_delete_account.png#width-80)
+![Vahvistusikkuna Loomio-tilin pysyvää poistamista varten](permanently_delete_account.png#width-80)

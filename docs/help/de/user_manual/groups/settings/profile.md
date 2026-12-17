@@ -1,18 +1,18 @@
 ---
 title: Gruppenprofil
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: 4c98a3cf6b26a49d
+  introduction: 34355f04adcb90db
   description: b97ee7b1355d6bfa
   cover-image-and-logo: e0e53e6889fd93aa
   name: 7992e002563a64e0
@@ -25,7 +25,7 @@ title_generated: 8845082fba873873
 
 # Gruppenprofil
 
-Der Tab „Profil“ legt fest, wie deine Gruppe benannt und vorgestellt wird. Öffne auf der Gruppenseite **Einstellungen**, wähle **Gruppeneinstellungen bearbeiten** und dann **Profil**.
+Die Profilseite legt fest, wie deine Gruppe benannt und vorgestellt wird. Öffne auf der Gruppenseite **Einstellungen** und wähle **Profil**.
 
 ![Einstellungen für das Gruppenprofil](group_profile.png)
 

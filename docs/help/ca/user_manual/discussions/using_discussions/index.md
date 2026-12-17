@@ -1,52 +1,52 @@
 ---
 sections:
   introduction: f04bfcfd5d767c24
-  thread-anatomy: 8c8f6393917dc4e4
-  discussion-context: 82cfa27c1c3e6161
-  notify-people-about-context-changes: 89165c012a1a710e
-  navigation: d407d6a14fe4ba30
+  thread-anatomy: 4faed23bcbb87d83
+  discussion-context: 618e73dc73c11ff4
+  notify-people-about-context-changes: 4742a1773412e7ab
+  navigation: 6e0afb64268e0910
   notifications-and-members: 21bb3b5d392c31c2
-  email-notifications-for-this-thread: 3815be85f7e40239
+  email-notifications-for-this-thread: a24de41ee093fc34
   invite-people: 4759f5db4b8b6c31
-  seen-by: 881b42cd1a2fed4d
+  seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: 9e1723af3ef1c96f
-  actions: 2a239569629d46a9
-  print: b626084908f85a8c
-  markdown: f6468648c2fd6b91
-  pin-or-unpin-a-thread: 25265a99d3883d8f
-  move-a-thread: 4d7231526110d371
+  thread-settings-and-display: e61dd99c32d53f96
+  actions: 22746686ff95df3c
+  print: f6630386810b976f
+  markdown: e253021cb31612fb
+  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
+  move-a-thread: 5ba69aa1ab40356a
   lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: afd0742cbbb13eea
+  delete-a-thread: 6f5d63ebb8840a92
 generated:
   introduction: da93ce2e344639ab
-  thread-anatomy: 91b3c3deb389db5a
-  discussion-context: c4c628123d5405b3
-  notify-people-about-context-changes: 503c2a437961aa7d
-  navigation: 6dd3937167172e5c
+  thread-anatomy: cdec411f7e1f0516
+  discussion-context: a53827489a25dc9f
+  notify-people-about-context-changes: 791ac1dc28ecc4b4
+  navigation: cf5ddb54a2bb5249
   notifications-and-members: 944047d79bf864cc
-  email-notifications-for-this-thread: 70da3da7083fc72c
+  email-notifications-for-this-thread: da890ddd5a74eb23
   invite-people: 9ab0cb1c63acc562
-  seen-by: 97238ce8865a5bac
+  seen-by: e52c948c4613a9ab
   notified: 4b1f570590fa4518
-  thread-settings-and-display: 77cfe87c6656bf3d
-  actions: '089970ee1b5cf170'
-  print: 533f101ff997363c
-  markdown: e1d2ac420066679d
-  pin-or-unpin-a-thread: f70beab93defcdfd
-  move-a-thread: 04cc87556733758f
+  thread-settings-and-display: 99ae94b10fedba52
+  actions: d7edbf16e0a3afcc
+  print: 9ed755119409df90
+  markdown: 797f2bbe34ea895f
+  pin-or-unpin-a-thread: bf974714d5f24a48
+  move-a-thread: 771e755a8626d9e1
   lock-or-unlock-a-thread: ab5e8c3bb8b5be34
-  delete-a-thread: 4b9d6ee259bd67b0
+  delete-a-thread: b8c1972ba88a35fa
 title: Ús dels fils
 title_source: 99e2d1eb313f35c4
 title_generated: ef30c710f7212e21
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
-  markdown: check the interface label "**D'acord**" for "**Agree**"
+  markdown: check the interface label "**D'acord**" for "**Agree**"; check the interface label "**D'acord**" for "**Agree**"
 ---
 
 <!-- translation-section: introduction -->
@@ -61,7 +61,7 @@ Una discussió manté el context, els comentaris, les enquestes i les conclusion
 
 Un fil típic té aquest aspecte:
 
-![](thread_navigation.png)
+![Fil «Regatta Funding Approval» que mostra el títol, les etiquetes, el context, la taula del pressupost, els comentaris, la proposta i la barra lateral dreta](thread_navigation.png)
 
 Les parts principals d'un fil són:
 
@@ -78,13 +78,9 @@ Les parts principals d'un fil són:
 
 El **context** es manté a la part superior del fil i emmarca la conversa o la decisió.
 
-![](thread_context.png)
-
 Escrius el context quan comences una discussió i el pots actualitzar amb la icona del llapis (**Edita**). A mesura que avança la conversa, pots actualitzar el context amb informació de fons nova, un ordre del dia o la conclusió final.
 
 La barra de format sota el camp de text et permet donar format al text, adjuntar fitxers, inserir imatges i incrustar vídeos. Consulta [Dona format al text i adjunta fitxers](/en/user_manual/discussions/formatting/).
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -95,8 +91,6 @@ Quan editis el context, utilitza **Què ha canviat?** per resumir l'actualitzaci
 ![Edició del context d'una discussió amb un resum dels canvis i els destinataris de la notificació](../notifying_people/thread_editcontext.png)
 
 El fil registra que has editat el context i les persones a qui ho notifiques reben el teu resum.
-
-![Un element del fil que mostra que s'ha editat el context de la discussió](../notifying_people/thread_edit_comment.png)
 
 <!-- translation-section: navigation -->
 
@@ -112,7 +106,7 @@ La secció **Salta a** de la barra lateral dreta t'ajuda a moure't pel fil:
 
 Els comentaris amb un encapçalament `H1`–`H3`, les enquestes i les propostes apareixen automàticament com a enllaços a fites. Selecciona qualsevol element a **Salta a** per anar-hi directament.
 
-![](thread_timeline_1.png)
+![Navegació «Salta a» a la barra lateral dreta que mostra encapçalaments, fites i activitat no llegida](thread_timeline_1.png)
 
 Quan publiques un comentari, una enquesta, un vot o una conclusió, Loomio marca el teu propi element com a llegit.
 
@@ -128,8 +122,6 @@ La barra lateral dreta controla les teves notificacions per correu electrònic d
 
 Selecciona la configuració de notificacions actual per triar si Loomio t'envia correus sobre tota l'activitat, només sobre l'activitat que et notifica específicament o sobre cap activitat. Triar tota l'activitat pot generar molts correus en un fil molt actiu.
 
-![L'opció de rebre correus quan reps una notificació seleccionada a la barra lateral de la discussió](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### Convida gent
@@ -142,9 +134,7 @@ Selecciona **Convida gent** a la barra lateral dreta per convidar persones o not
 
 **Vist per** mostra qui ha obert el fil i quan. Utilitza aquesta llista per comprovar si les persones clau han vist la informació important.
 
-![Vist per i Notificat a la secció de membres del fil](../notifying_people/thread_engagement.png)
-
-![Finestra Vist per amb la llista de membres del fil](../notifying_people/thread_seenby.png)
+![Finestra Vist per amb la llista de membres del club que han llegit el fil](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -161,8 +151,6 @@ Selecciona **Convida gent** a la barra lateral dreta per convidar persones o not
 ## Configuració del fil
 
 Els admins del fil i els admins del grup poden seleccionar **Configuració del fil** per controlar com s'organitzen les respostes i configurar altres opcions de la discussió.
-
-![](thread_display.png)
 
 ![Configuració del fil amb la disposició, els límits d'enquestes, els permisos per adjuntar fitxers i un límit de longitud dels comentaris](thread_layout_options.png)
 
@@ -194,23 +182,17 @@ La barra lateral dreta mostra les accions per a tot el fil. Algunes accions tamb
 
 Les accions que veus depenen dels teus permisos. Els admins del grup poden gestionar els fils, i la configuració del grup pot permetre que els membres utilitzin algunes accions de gestió. Consulta [Permisos del grup](/en/user_manual/groups/settings/permissions).
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### Imprimeix
 
 Selecciona **Imprimeix** per obrir una vista del fil preparada per imprimir. Fes servir el diàleg d'impressió del navegador per desar-la com a PDF.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 Selecciona **Markdown** per exportar el fil com a Markdown estructurat. Tria **Copiar Markdown** per copiar-lo al porta-retalls, o **Descarregar Markdown** per desar un fitxer `.md` per a actes de reunions, arxius, documents o eines d'IA.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 L'exportació comença amb una capçalera YAML que inclou la clau del fil, l'URL, el grup, les dates i les etiquetes. A continuació, inclou el context de la discussió i tots els comentaris, les enquestes, els vots i les conclusions seguint l'ordre del fil. Cada enquesta apareix com una secció, i els comentaris, els vots i les conclusions apareixen com a blocs de citació que mostren l'autor, la marca de temps, el número de l'element i les reaccions.
 
@@ -220,64 +202,58 @@ Per exemple, una discussió que conté un comentari, reaccions, una proposta, do
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 Els encapçalaments i les etiquetes fan servir l'idioma que has seleccionat. El contingut dels participants es manté en l'idioma original.
@@ -292,8 +268,6 @@ Obre el menú de tres punts (**⋯**) al costat del fil a la pàgina del grup i 
 
 Selecciona **Desfixa el fil** perquè el fil torni a l'ordre habitual segons l'activitat.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### Mou un fil
@@ -305,7 +279,7 @@ Abans de moure'l, Loomio mostra quantes persones perdrien l'accés. Pots triar q
 - **Moure a un altre grup o subgrup:** Per mantenir les persones com a convidats, cal tenir permís per convidar convidats al grup de destinació. Els convidats existents mantenen l'accés.
 - **Convertir en un fil directe:** Les persones que ja hi han participat mantenen l'accés automàticament. Si tries l'opció de convidats, la resta de membres i convidats actuals també el mantenen. Tu i la persona que va crear el fil passeu a ser admins del fil.
 
-![](../discussion_management/move_thread_select.png)
+![Diàleg Mou el fil que mostra All Hands Sailing Club i els seus subgrups al selector de destinació](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >Comença un esborrany com a discussió directa o en un subgrup privat i mou-lo al grup quan estigui a punt.
@@ -329,5 +303,3 @@ Per trobar un fil bloquejat, obre el filtre de discussions a la pàgina del grup
 Eliminar un fil l'esborra permanentment i no es pot desfer. Bloqueja'l si el pots necessitar més endavant.
 
 Selecciona **Elimina el fil** i confirma.
-
-![](../discussion_management/thread_delete.png)

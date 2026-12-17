@@ -2,40 +2,40 @@
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
-  share-an-outcome: 6a02aed173b368b9
+  round-by-round-details: e56f85e9e615c724
+  share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
   introduction: 4b6d1d876dba0294
   when-to-use-stv: 457dcb07076068ca
-  creating-an-stv-election: 0d7d06b3979d5b69
+  creating-an-stv-election: bfbebadafd87afe4
   number-of-seats: 2709b02a346fd367
   counting-method: 808874fa3fc70054
   quota-type: '0780d13b834270fa'
-  how-voting-works: 8e6155bf869ea096
+  how-voting-works: abe3074a5ad54e51
   how-counting-works: cd20baaca7a4647b
-  understanding-results: 4afba5f4dab6b8ec
+  understanding-results: 81333f23d3b52d64
   method-and-quota: 86819279aa042a11
   elected-candidates: 9f90e96701160fff
-  round-by-round-details: b5e7d683c33b27fc
-  share-an-outcome: a17aeb4af800c568
+  round-by-round-details: 6289255ef0afa5ba
+  share-an-outcome: 87e4cafd87495c3d
   exporting-ballots: 57583a00d5b2f4ef
 title: STV vēlēšanas
 title_source: cd3e1a4cdc2456a6
 title_generated: aac933a6a8929ccc
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -64,9 +64,9 @@ Izmanto STV vēlēšanas, kad tev nepieciešams:
 
 Uzsākot aptauju, kā aptaujas veidu izvēlies **STV vēlēšanas** un pēc tam pievieno kandidātus kā aptaujas variantus. Tu vari pielāgot aptauju, iestatot **vietu skaitu**, **skaitīšanas metodi** un **kvotas veidu**.
 
-Šajā piemērā Oatmilk Cooperative ievēl trīs cilvēkus, kas pārraudzīs atkārtoti lietojamā iepakojuma izmēģinājumu. Veidlapa izskaidro šo lomu, uzskaita piecus kandidātus un izmanto Skotijas STV ar Drūpa kvotu.
+Šajā piemērā All Hands Sailing Club ievēl trīs komitejas dalībniekus uz divu gadu termiņu. Veidlapa izskaidro šo lomu, uzskaita piecus kandidātus un izmanto Skotijas STV ar Drūpa kvotu.
 
-![](form.png)
+![STV vēlēšanu veidlapa, kurā redzamas trīs vietas, Skotijas STV, Drūpa kvota un pieci kandidāti](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Mīka STV aprēķina kvotu bez noapaļošanas — Drūpa kvotai kā votes ÷ (se
 
 ## Kā darbojas balsošana
 
-Šajā piemērā Oatmilk Cooperative ievēl trīs cilvēkus, kas pārraudzīs atkārtoti lietojamā iepakojuma izmēģinājumu. Balsotāji velk kandidātus virs līnijas un sarindo tos prioritāšu secībā:
+Šajā piemērā All Hands Sailing Club ievēl trīs dalībniekus savā brīvprātīgo komitejā. Balsotāji velk kandidātus virs līnijas un sarindo tos prioritāšu secībā:
 
-![](stv-vote-in-progress.png)
+![STV vēlēšanu biļetens ar kandidātiem, kas ievilkti virs līnijas prioritāšu secībā](stv-vote-in-progress.png)
 
 - **1. vieta** = visvēlamākais kandidāts
 - **2. vieta** = otrā izvēle
@@ -148,9 +148,9 @@ Ja diviem vai vairākiem kandidātiem ir vismazāk balsu, tiek izslēgts tas, ku
 
 ## Rezultātu izpratne
 
-Kad aptauja tiek slēgta, rezultāti tiek rādīti vairākās sadaļās. Šajās vēlēšanās trīs komitejas vietas iegūst Samira Patel, Alex Morgan un Morgan Price:
+Kad aptauja tiek slēgta, rezultāti tiek rādīti vairākās sadaļās. Šajās vēlēšanās trīs komitejas vietas iegūst Mei-Ling Zhou, Priya Nair un Mateo Silva:
 
-![](stv-results-summary.png)
+![STV rezultātu kopsavilkums, kurā redzama Skotijas STV metode, Drūpa kvota un trīs ievēlētie kandidāti](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -176,11 +176,11 @@ Dažkārt iepriekšējās kārtas nevar izšķirt neizšķirtu rezultātu. Ja ne
 
 <!-- translation-section: round-by-round-details -->
 
-### Detalizēti pa kārtām
+### Rezultāti pa kārtām
 
-Izvērs **Detalizēti pa kārtām**, lai redzētu balsu nodošanu un izslēgšanas. Katra rinda ir kandidāts, un katra kolonna ir skaitīšanas kārta. Katrs skaitlis ir balsis, kas kandidātam bija šīs kārtas sākumā:
+Izvērs **Rezultāti pa kārtām**, lai redzētu balsu nodošanu un izslēgšanas. Katra rinda ir kandidāts, un katra kolonna ir skaitīšanas kārta. Katrs skaitlis ir balsis, kas kandidātam bija šīs kārtas sākumā:
 
-![](stv-results.png)
+![Izvērsta STV rezultātu pa kārtām tabula, kurā redzama pārpalikuma nodošana un izslēgšanas kārtas](stv-results.png)
 
 Zaļais izcēlums parāda, kad kandidāts tika ievēlēts, sarkanais — kad viņš tika izslēgts, bet oranžais — kad bija neizšķirts.
 
@@ -189,8 +189,6 @@ Zaļais izcēlums parāda, kad kandidāts tika ievēlēts, sarkanais — kad vi�
 ## Kopīgo secinājumu
 
 Kad vēlēšanas tiek slēgtas, kopīgo secinājumu. Nosauc ievēlētos cilvēkus un norādi, kad sākas viņu pienākumu pildīšana. Skati [Kopīgo secinājumu](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), lai uzzinātu, kā darbojas secinājumi.
-
-![Secinājums, kurā nosaukti ievēlētie komitejas dalībnieki](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

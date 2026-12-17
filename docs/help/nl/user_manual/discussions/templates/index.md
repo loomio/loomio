@@ -1,16 +1,16 @@
 ---
 title: Discussiesjablonen
-source_revision: ed9bb14d3a2615f971328eaec7270d148ac67789
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-01'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   manage-the-template-list: 9a4957687be2b34d
   share-templates-between-groups: 2bff30bad2a0eb4a
@@ -20,10 +20,10 @@ sections:
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
 generated:
   introduction: 2308140934edbe9d
-  how-templates-are-used: 67913b701f6f755a
-  choose-who-is-notified-by-default: c3a8abecfdaa9063
-  template-settings: 7cd181a8c66eca83
-  example-bottle-trial-review: 8e3bc96941e704de
+  how-templates-are-used: 7fb71b98770dc3a8
+  choose-who-is-notified-by-default: 29266ab8d06341b7
+  template-settings: 25957ddc2689c79b
+  example-bottle-trial-review: 29ac2894dcf669b7
   create-a-template: 5c92f4175b4c2089
   manage-the-template-list: e11ea0b9d293553c
   share-templates-between-groups: 79de0bd17cea03f4
@@ -55,7 +55,7 @@ Sjablonen zijn geschikt voor processen die jouw groep herhaalt, zoals projecteva
 4. De sjabloonhulp verschijnt bovenaan het formulier als toelichting.
 5. Het lid past de titel, context, labels en uitnodigingslijst aan en selecteert vervolgens **Start discussie**.
 
-![](list.png)
+![Lijst met discussiesjablonen van de groep met het sjabloon Financieringsaanvraag regatta](list.png)
 
 Een wijziging aan een sjabloon heeft alleen invloed op discussies die na de wijziging worden gestart. Discussies die al met dat sjabloon zijn gestart, behouden hun inhoud en instellingen.
 
@@ -70,7 +70,7 @@ De instelling **Uitnodigen** bepaalt wie het formulier voor een nieuwe discussie
 
 De ingebouwde sjablonen van Loomio, waaronder **Lege sjabloon**, gebruiken **Iedereen in de groep**. Als jouw groep niet wil dat alle leden bij elke nieuwe discussie een melding krijgen, pas dan de sjablonen aan die jouw groep gebruikt en stel **Uitnodigen** in op **Geen**.
 
-![](use.png)
+![Formulier voor een nieuwe discussie, vooraf ingevuld vanuit het sjabloon Financieringsaanvraag regatta](use.png)
 
 De auteur kan de uitnodigingslijst altijd aanpassen voordat de discussie begint. De auteur kan de groep verwijderen zodat niemand een melding krijgt, of in plaats daarvan specifieke mensen toevoegen. Deze instelling heeft alleen invloed op meldingen. Groepsleden kunnen de discussie nog steeds in de groep vinden en lezen, ongeacht welke optie je kiest.
 
@@ -82,7 +82,7 @@ De groep wordt alleen aan de uitnodigingslijst toegevoegd als de auteur de hele 
 
 Groepsadmins kunnen een sjabloon bewerken via het actiemenu naast het sjabloon in de sjablonenlijst. Het formulier heeft deze instellingen:
 
-![](form.png)
+![Instellingenformulier voor het discussiesjabloon Financieringsaanvraag regatta](form.png)
 
 - **Sjabloontitel**: de korte naam die in de sjablonenlijst wordt getoond.
 - **Sjabloon ondertitel**: één regel die uitlegt wanneer je het sjabloon gebruikt.
@@ -102,11 +102,11 @@ Gebruik alleen een standaardtitel als die steeds blijft kloppen. Schrijf anders 
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Voorbeeld: evaluatie van een proef met retourflessen
+## Voorbeeld: financieringsaanvraag regatta
 
-Oatmilk Cooperative evalueert na elke cyclus de proef met retourflessen. Het sjabloon heet "Evaluatie retourflessenproef" en heeft een standaardtitel. Het voegt het label "Retourflessenproef" toe. De context vraagt leden om het wekelijkse verslag te lezen en te kijken naar retourpercentages, wasregistraties, feedback van cafés en transportkosten. Het stelt een gevoelscheck voor, gevolgd door consent.
+All Hands Sailing Club gebruikt een standaardsjabloon telkens wanneer een vloot financiering voor een regatta aanvraagt. Het sjabloon heet "Financieringsaanvraag regatta" en heeft een standaardtitel. Het voegt het label "Regatta & financiering" toe. De context bevat een tabel met een begrotingsoverzicht en vraagt vóór het stemmen om een reservecontrole door de penningmeester. Het stelt een gevoelscheck voor, gevolgd door consent.
 
-Dit werkt als sjabloon omdat het doel en de gegevens waarop de evaluatie is gebaseerd elke cyclus hetzelfde blijven. Alleen de waarnemingen en besluiten veranderen.
+Dit werkt als sjabloon omdat het doel en de gegevens waarop het besluit is gebaseerd elke cyclus hetzelfde blijven. Alleen de waarnemingen en besluiten veranderen.
 
 <!-- translation-section: create-a-template -->
 

@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 5399bb8963eeff73
+  introduction: 581a168e27a07c82
 title: Deleģētie balsotāji
 title_source: 71bebf9802e7d67d
 title_generated: 2a07e798dfec843b
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,8 +31,6 @@ Lai izveidotu aptauju vai priekšlikumu, par kuru var balsot tikai delegāti, ap
 
 Izvēloties, ko uzaicināt balsot, izvēlies **Grupas [grupas nosaukums] delegāti**.
 
-![Variants Grupas Oatmilk Cooperative delegāti uzaicinājuma balsot formā](poll_invite_delegates_group.png)
+![Variants Grupas All Hands Sailing Club delegāti uzaicinājuma balsot formā](poll_invite_delegates_group.png)
 
 Lai skatītu visus delegātus grupā, atver cilni **Dalībnieki** un filtra izvēlnē izvēlies **Delegāti**.
-
-![Variants Delegāti dalībnieku filtrā](members_list_delegates.png)

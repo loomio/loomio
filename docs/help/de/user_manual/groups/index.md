@@ -1,18 +1,14 @@
 ---
 title: Gruppen
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 898c4f0b7d3b8a80
-  administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  introduction: fd1569e1952430f0
 generated:
-  introduction: d2ddcc4dfb1598af
-  administration-facilitation-and-moderation-code-of-conduct: 957e2c18d5571588
-  group-features: 817ea237be80ba1a
+  introduction: 43b96368b3d37741
 title_source: 39bbb719fa2b9d22
 title_generated: 8fd276c8ccfa4de9
 ---
@@ -21,29 +17,12 @@ title_generated: 8fd276c8ccfa4de9
 
 # Gruppen
 
-Eine Loomio-Gruppe ist ein gemeinsamer Raum, in dem Mitglieder Diskussionen führen, Informationen austauschen und gemeinsam Entscheidungen treffen.
+Eine Loomio-Gruppe ist das gemeinsame Zuhause für deine Organisation, deinen Ausschuss oder dein Team. Sie vereint deine gesamte Arbeit an einem Ort: Diskussionen, Vorschläge, Abstimmungen, Aufgaben, Dateien und Termine.
 
-![Die Gruppenseite der Oatmilk Cooperative mit ihrer Beschreibung und der Liste der Diskussionen](group_page.png)
+![Die Gruppenseite des All Hands Sailing Club mit ihrer Beschreibung und der Liste der Diskussionen](group_page.png)
 
-Du kannst deine Gruppenseite mit einem Namen, einer Beschreibung, einem Logo, einem Titelbild und Links zu Dokumenten wie einer Beschreibung der Aufgaben und Zuständigkeiten anpassen. Das hilft Mitgliedern zu verstehen, welchen Zweck die Gruppe hat und wie sie teilnehmen können.
+Als Mitglied einer Gruppe kannst du alles darin sehen und teilnehmen, wann immer du bereit bist. Du musst nicht zu jedem Gespräch einzeln eingeladen werden; alles, was deine Gruppe bespricht und entscheidet, findet sich gesammelt auf der Gruppenseite. Wenn deine Gruppe wächst, kannst du auch [Untergruppen](/en/user_manual/groups/subgroups) für Ausschüsse oder Arbeitsgruppen hinzufügen, die ihren eigenen Bereich brauchen.
 
-[Erstelle zunächst eine Gruppe](/en/user_manual/groups/starting_a_group), wähle ihre [Datenschutzeinstellungen](/en/user_manual/groups/settings/privacy) und [lade Menschen ein](/en/user_manual/groups/inviting_people).
+Die meisten Menschen treten als Mitglieder bei, die lesen, kommentieren und abstimmen können. Einige vertrauenswürdige Personen übernehmen die Rolle als **Gruppen-Admins** (die sich um Einstellungen, Datenschutz und Mitgliedschaften kümmern) oder **Moderatoren** (die dabei helfen, Diskussionen übersichtlich und einladend zu halten). Du kannst jederzeit unter [Rollen und Berechtigungen](/en/user_manual/groups/settings/permissions) anpassen, was jede Rolle tun darf.
 
-Wenn du eine neue Gruppe vorbereitest, findest du unter [Loomio in deiner Gruppe einführen](/en/user_manual/overview/introducing_loomio) eine praktische Schrittfolge von der Auswahl der ersten Aufgabe bis zum Festhalten eines Fazits.
-
-<!-- translation-section: group-features -->
-
-## Gruppenfunktionen
-
-Gruppen-Admins können optionale Gruppen-Tabs unter **Einstellungen → Funktionen** ein- oder ausschalten:
-
-- **Kalender** (standardmäßig deaktiviert): Aktiviert den [Gruppenkalender](/en/user_manual/groups/calendar), Kalender-Feed-Abonnements sowie externe Kalender-Feeds und zeigt den Kalender der Gruppe in der Übersicht der Mitglieder an.
-- **Aufgaben** (standardmäßig aktiviert): Zeigt den Gruppen-Tab [Aufgaben](/en/user_manual/discussions/tasks) an oder blendet ihn aus. Wenn in keiner der Gruppen eines Mitglieds „Aufgaben“ oder „Kalender“ aktiviert ist, wird der jeweilige Tab auch in dessen Übersicht ausgeblendet.
-
-![Einstellungen für Gruppenfunktionen](settings/group_features.png)
-
-<!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
-
-## Verhaltenskodex
-
-Ein Verhaltenskodex hilft Mitgliedern zu verstehen, wie sie teilnehmen können und wie die Gruppe auf unangemessenes Verhalten reagiert. Im [Leitfaden zur Prozessbegleitung](/guides/facilitators-guide/commencing/#culture-protocol-expectations) findest du Hinweise dazu, wie du Erwartungen festlegen kannst.
+Bereit, einen Bereich für dein Team einzurichten? Lies weiter unter [Eine Gruppe starten](/en/user_manual/groups/starting_a_group), um deine Gruppe zu erstellen, oder schau dir [Loomio in deiner Gruppe einführen](/en/user_manual/overview/introducing_loomio) an, um Tipps für den gemeinsamen Einstieg zu erhalten.

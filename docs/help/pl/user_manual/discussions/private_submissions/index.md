@@ -3,22 +3,22 @@ sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: ffd70f933a61dbb8
   enable-private-submissions: 32acf9c903d4511f
   set-up-a-private-submission-process: f8c9028a1b49e042
-  make-a-submission: caee4246e37fb8dc
+  make-a-submission: 0c83e791a636966a
   review-submissions: 56ac968c1d6fee2f
 title: Zbieraj prywatne zgłoszenia
 title_source: e82ab76916d594f4
 title_generated: f263432cc0dbc44c
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,6 +74,8 @@ Włączenie tego uprawnienia nie sprawia, że dyskusje grupy stają się publicz
 ## Wyślij zgłoszenie
 
 Osoba zgłaszająca otwiera podgrupę i wybiera **Nowy wątek**. Loomio wyświetla szablony dyskusji podgrupy. Osoba zgłaszająca wybiera odpowiedni szablon, odpowiada na zawarte w nim pytania i rozpoczyna dyskusję.
+
+![Widok zamkniętej podgrupy Youth Scholarships dla osoby niebędącej członkiem, pokazujący przycisk Nowy wątek bez prywatnych zgłoszeń innych wnioskodawców](non_member_submission_view.png)
 
 Dyskusja należy do podgrupy, a Loomio dodaje osobę zgłaszającą jako gościa w tym wątku, bez nadawania jej członkostwa w podgrupie. Może ona uczestniczyć we własnym wątku wraz z zespołem oceniającym, ale nie widzi innych prywatnych dyskusji ani zgłoszeń w podgrupie.
 

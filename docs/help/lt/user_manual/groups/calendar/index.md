@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: d9a67009bf19f01e
+  introduction: 16f1b029c34c2d76
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: b4626dacc9fecf39
+  introduction: 2942aebbc4bef4e1
   subscribe: 84083d579bdd4a2d
   privacy-and-updates: 953d2ef5021b4594
   views: c770e7f846bb85ec
@@ -16,11 +16,11 @@ generated:
 title: Kalendorius
 title_source: d5d0a30b517e3bea
 title_generated: b02561ceb01772c2
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Skirtukas **Kalendorius** vienoje vietoje suburia tavo grupės būsimus renginiu
 
 ![Grupės kalendorius mėnesio rodinyje](group_calendar.png)
 
-Kalendorius pagal numatytuosius nustatymus yra išjungtas, kad grupės, kurioms jo nereikia, turėtų paprastesnę sąsają. Grupės administratoriai gali jį bet kada įjungti skiltyje **Nustatymai → Funkcijos** (žr. [Grupės funkcijos](/en/user_manual/groups#group-features)).
+Kalendorius pagal numatytuosius nustatymus yra išjungtas, kad grupės, kurioms jo nereikia, turėtų paprastesnę sąsają. Grupės administratoriai gali jį bet kada įjungti skiltyje **Nustatymai → Funkcijos**.
 
 <!-- translation-section: views -->
 

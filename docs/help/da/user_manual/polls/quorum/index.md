@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 885a154beca10592
-  example-scenario: 2c4be2012a2bcba4
+  introduction: 1fbd8870fffa4778
+  example-scenario: 3d9a26fb11dffb60
 generated:
-  introduction: dcee2760bf52f7bf
-  example-scenario: 0b11378777adee17
+  introduction: e825a3a39f596359
+  example-scenario: 3b874aa8f0e84c5d
 title: Kvorum
 title_source: 18ed8b6c5ab90343
 title_generated: 80154cb87cfa5ea2
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -23,7 +23,7 @@ needs_review:
 
 Kvorum er den mindste procentdel af de stemmeberettigede vælgere, der skal deltage, for at en afstemning kan vedtages. Brug det, når din beslutningsproces kræver en bestemt minimumsdeltagelse.
 
-Ved [vægtet afstemning](/en/user_manual/polls/weighted_voting) beregnes kvorum ud fra stemmevægte. For eksempel har Jamie stemmevægten `2`, Samira har stemmevægten `1`, og Alex har stemmevægten `1`. Hvis kun Jamie stemmer, har halvdelen af den samlede stemmeberettigede stemmevægt deltaget. Hvis Samira også stemmer, når deltagelsen op på 75 procent, hvilket opfylder et kvorum på 60 procent.
+Ved [vægtet afstemning](/en/user_manual/polls/weighted_voting) beregnes kvorum ud fra stemmevægte. For eksempel har Mateo stemmevægten `2`, Ryan har stemmevægten `1`, og Jo har stemmevægten `1`. Hvis kun Mateo stemmer, har halvdelen af den samlede stemmeberettigede stemmevægt deltaget. Hvis Ryan også stemmer, når deltagelsen op på 75 procent, hvilket opfylder et kvorum på 60 procent.
 
 Når du opretter en afstemning, skal du åbne **Flere indstillinger** og indtaste den krævede procentdel i **Kvorum**. Lad feltet være tomt, hvis der ikke kræves kvorum.
 
@@ -37,22 +37,14 @@ Hvis en afstemning lukkes uden at nå kvorum, viser Loomio, at kvorum ikke blev 
 
 ## Eksempel
 
-Oatmilk Cooperative drøfter et seks ugers forsøg med returflasker og skal godkende budgettet for forsøget.
+All Hands Sailing Club stemmer om 2.800 $ fra klubbens regattareserve til de regionale kystmesterskaber.
 
-Jamie vælger **Start en afstemning**, vælger en forslagsskabelon og udfylder titel, detaljer, muligheder, varighed og indstillinger for vælgere.
+Mateo vælger **Start en afstemning**, vælger en forslagsskabelon, udfylder titel, detaljer, muligheder og varighed og begrænser afstemningen til de fem udvalgsmedlemmer, der er ansvarlige for regattamidlerne. Da klubben kræver 60 procents deltagelse for brug af reserven, indtaster Mateo **60** i **Kvorum** under **Flere indstillinger** og starter forslaget.
 
-![Forslagets titel, detaljer, muligheder, varighed og indstillinger for vælgere](proposal-options.png)
-
-Jamie begrænser afstemningen til de fem personer, der er ansvarlige for forsøgets budget. Da kooperativet kræver 60 procents deltagelse ved væsentlige beslutninger, indtaster Jamie **60** i **Kvorum** og starter forslaget.
-
-Før nogen har stemt, viser resultatpanelet, at kvorummet ikke er nået.
-
-![Ingen afgivne stemmer, og kvorummet på 60 procent er endnu ikke nået](pie-chart-0.png)
-
-Jamie stemmer Enig, og Samira stemmer Uenig. Diagrammet opdateres, men to ud af fem stemmeberettigede vælgere giver kun 40 procents deltagelse, så kvorummet er stadig ikke nået.
+Mateo og Ryan stemmer Enig. Diagrammet opdateres, men to ud af fem stemmeberettigede vælgere giver kun 40 procents deltagelse, så kvorummet er endnu ikke nået.
 
 ![To ud af fem stemmer er afgivet, og kvorummet er endnu ikke nået](pie-chart-40.png)
 
-Derefter stemmer Alex Enig. Tre ud af fem stemmeberettigede vælgere har deltaget, så kvorummet på 60 procent er nået. Kravet vises nu med et grønt flueben. Jamie kan lukke afstemningen før tid eller vente på de resterende vælgere.
+Derefter stemmer Jo Enig. Tre ud af fem stemmeberettigede vælgere har deltaget, så kvorummet på 60 procent er nået. Kravet vises nu med et grønt flueben. Mateo kan lukke afstemningen før tid eller vente på de resterende vælgere.
 
 ![Tre ud af fem stemmer er afgivet, og kvorummet på 60 procent er nået](pie-chart-60.png)

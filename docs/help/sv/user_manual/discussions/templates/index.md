@@ -1,10 +1,10 @@
 ---
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
   manage-the-template-list: 9a4957687be2b34d
@@ -14,10 +14,10 @@ sections:
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: e0f0ad02101e9395
-  how-templates-are-used: 737fae7fe4072059
-  choose-who-is-notified-by-default: 0d3fc850265395a8
-  template-settings: 95cf64989304889a
-  example-bottle-trial-review: 54e9b4dfec8ed042
+  how-templates-are-used: de131fe04b5e24c9
+  choose-who-is-notified-by-default: 98fc3bd58840e989
+  template-settings: 39a36956034ce6d9
+  example-bottle-trial-review: 1f89a20fc8e9d8d6
   create-a-template: 53e4579d96dbd632
   save-an-existing-discussion-as-a-template: 0c70b07570aeee07
   manage-the-template-list: cd6df9324172a044
@@ -28,11 +28,11 @@ generated:
 title: Diskussionsmallar
 title_source: 5ac608aa42806d13
 title_generated: 1f1393b249121b67
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   create-a-template: use "Val" instead of "Välja" for "Choose"
 ---
@@ -57,7 +57,7 @@ Mallar passar bra för processer som din grupp upprepar, till exempel projektutv
 4. Mallens hjälptext visas överst i formuläret som vägledning.
 5. Medlemmen redigerar titel, kontext, taggar och inbjudningslista och väljer sedan **Starta diskussion**.
 
-![](list.png)
+![Lista över gruppens diskussionsmallar som visar mallen Ansökan om regattafinansiering](list.png)
 
 Ändringar i en mall påverkar bara diskussioner som startas efter ändringen. Diskussioner som redan har startats från mallen behåller sitt innehåll och sina inställningar.
 
@@ -72,7 +72,7 @@ Inställningen **Bjud in** styr vilka som bjuds in som standard i formuläret f�
 
 Loomios inbyggda mallar, inklusive **Tom mall**, använder **Alla i gruppen**. Om din grupp inte vill att varje ny diskussion ska skicka en notis till alla medlemmar, redigera mallarna som gruppen använder och ställ in **Bjud in** på **Ingen**.
 
-![](use.png)
+![Formulär för ny diskussion förifyllt från mallen Ansökan om regattafinansiering](use.png)
 
 Författaren kan alltid ändra inbjudningslistan innan diskussionen startas. Författaren kan ta bort gruppen så att ingen får en notis, eller lägga till enskilda personer i stället. Den här inställningen påverkar bara notiser. Gruppens medlemmar kan fortfarande hitta och läsa diskussionen i gruppen, oavsett vilket alternativ du väljer.
 
@@ -84,7 +84,7 @@ Gruppen läggs bara till i inbjudningslistan när författaren har behörighet a
 
 Gruppadmin kan redigera en mall via åtgärdsmenyn bredvid den i mallistan. Formuläret har följande inställningar:
 
-![](form.png)
+![Formulär för mallinställningar för Ansökan om regattafinansiering](form.png)
 
 - **Malltitel**: det korta namn som visas i mallistan.
 - **Mallens underrubrik**: en rad som förklarar när mallen ska användas.
@@ -104,9 +104,9 @@ Använd en standardtitel bara när den kommer att fortsätta stämma. Skriv anna
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Exempel: utvärdering av flaskförsök
+## Exempel: ansökan om regattafinansiering
 
-Oatmilk Cooperative utvärderar sitt försök med returflaskor efter varje omgång. Mallen heter "Utvärdering av flaskförsök" och har en standardtitel. Den lägger till taggen "Flaskförsök". Mallens kontext uppmanar medlemmarna att läsa veckorapporten och ta hänsyn till returandelar, tvättjournaler, återkoppling från kaféer och transportkostnader. Den rekommenderar en stämningskoll följd av Samtycke.
+All Hands Sailing Club använder en standardmall varje gång en flotta ansöker om regattafinansiering. Mallen heter "Ansökan om regattafinansiering" och har en standardtitel. Den lägger till taggen "Regatta och finansiering". Mallens kontext innehåller en tabell med budgetsammanfattning och ber om en reservkontroll från kassören före omröstningen. Den rekommenderar en stämningskoll följd av Samtycke.
 
 Det här fungerar som mall eftersom syftet och underlaget är desamma i varje omgång. Bara observationerna och besluten ändras.
 

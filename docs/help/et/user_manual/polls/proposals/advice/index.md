@@ -2,27 +2,27 @@
 sections:
   introduction: 8dc34b3e25e4b55f
   when-to-use-advice: d98ed1affd9abbd3
-  example-choose-a-washing-supplier: d7d3c4402b975296
-  set-up-the-proposal: e93938cfa0895f27
-  vote: e076d476b50d1445
-  read-the-results: 937eff4c74abcc79
-  share-an-outcome: 1f762148d1f18b1d
+  example-choose-a-washing-supplier: c7aefa08eb787354
+  set-up-the-proposal: 4f3bdc3adc5fdbc2
+  vote: f36bc7b9a2cc5ea6
+  read-the-results: a9bffb22e03729ff
+  share-an-outcome: 505028b56f490626
 generated:
   introduction: 71a46f04acc36eeb
   when-to-use-advice: 38467695f22084d1
-  example-choose-a-washing-supplier: 4518c6c2980c68c7
-  set-up-the-proposal: 8e3cfcbd55bdd786
-  vote: db89dbfabb15104c
-  read-the-results: f24e4217faa463f2
-  share-an-outcome: 7515e2257df52ef8
+  example-choose-a-washing-supplier: ec4c213ff03e5b77
+  set-up-the-proposal: 558503c6f2ff0550
+  vote: 682c4b230e447c5d
+  read-the-results: 3aad2e5c84aa5ca8
+  share-an-outcome: 67b9818652d4d9c8
 title: Nõuanne
 title_source: 305f5e5463e18d7f
 title_generated: c3aa3b7bcd7c5c25
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/advice/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,9 +43,9 @@ Nõuanne ei ole kinnitushääletus. Ütle, kes otsuse teeb, millised piirangud k
 
 <!-- translation-section: example-choose-a-washing-supplier -->
 
-## Näide: pesuteenuse pakkuja valimine
+## Näide: paadimehaaniku valimine
 
-Oatmilk Cooperative'i tegevusjuht peab valima pesuteenuse pakkuja. Ta küsib nõu võimekuse, toiduohutuse andmete, veekasutuse, teenuse reageerimisaja ja toe kohta.
+All Hands Sailing Clubi ohutus- ja paadikuuriülem peab valima paadimehaaniku, kes hooldaks enne talve pääste-RIB-ide päramootoreid. Ta küsib nõu tööde teostamise aja, garantiitingimuste, varuosade saadavuse ja tunnihindade kohta.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Oatmilk Cooperative'i tegevusjuht peab valima pesuteenuse pakkuja. Ta küsib nõ
 
 Kirjelda otsust, nimeta otsustaja ja lisa teave, mida osalejad vajavad. Kutsu inimesi, keda otsus mõjutab või kellel on asjakohaseid teadmisi. Vaikimisi valikud võimaldavad anda nõu või jääda erapooletuks.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Hääleta
 
 Osalejad valivad **Nõuanne** ja esitavad konkreetse soovituse, riski, küsimuse või asjakohase kogemuse. Nad võivad jääda erapooletuks, kui neil pole kasulikku sisendit.
 
-![](../proposal_advice_voting.png)
+![Nõuande hääletusvorm, milles küsitakse klubi liikmetelt pääste-RIB-ide päramootorite paadimehaanikute kohta](../proposal_advice_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Osalejad valivad **Nõuanne** ja esitavad konkreetse soovituse, riski, küsimuse
 
 Diagramm kinnitab, kes on vastanud, kuid nõuande ettepaneku sisu peitub põhjendustes. Otsi piiranguid, kokkuleppeid ja vastandlikke soovitusi, selle asemel et pidada kõige sagedasemat vastust otsuseks.
 
-![](../proposal_advice_results.png)
+![Nõuande tulemused, mis näitavad klubi kiprite, laekuri ja peatreeneri kirjalikke soovitusi](../proposal_advice_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Jaga järeldust
 
 Kui ettepanek sulgub, jagab otsustaja järeldust. See ütleb, mida ta otsustas ja kuidas nõuanded otsust mõjutasid. Vaata [Jaga järeldust](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), kuidas järeldused töötavad.
-
-![Järeldus, mis nimetab valitud tarnija ja järgitud nõuanded](outcome.png)

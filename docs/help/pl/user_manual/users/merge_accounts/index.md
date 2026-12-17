@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: dbdc0ea4a71e5978
-  start-the-merge: af754d2f6a81ec15
+  start-the-merge: afde0734d95cbdf5
   verify-the-account-you-want-to-keep: d09c6b6e893a3b7f
   what-happens-after-the-merge: 6f4a2843280da8d0
 title: Połącz konta
 title_source: 3f284252b3814ab3
 title_generated: aae98488c7a1d8d1
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -42,9 +42,6 @@ Potrzebujesz dostępu do obu kont oraz do adresu e-mail konta do zachowania.
 1. Zaloguj się na **konto do usunięcia**.
 2. Otwórz panel boczny i wybierz swoją nazwę, aby otworzyć **Ustawienia użytkownika**.
 3. Wybierz **Połącz konta**.
-
-![Opcje profilu z wyróżnioną opcją Połącz konta](merge_accounts_profile.png)
-
 4. Wpisz adres e-mail **konta do zachowania** i wybierz **Wyślij e-mail weryfikacyjny**. Aby chronić prywatność, Loomio zawsze wyświetla to samo potwierdzenie i wylogowuje cię. Jeśli istnieje konto z tym adresem, Loomio wysyła na niego e-mail weryfikacyjny.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

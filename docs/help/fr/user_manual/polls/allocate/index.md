@@ -1,26 +1,26 @@
 ---
 title: Allouer
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: d10125de19b0e07a
   when-to-use-allocate: 31bd4a88c84bfaf2
-  example-set-priorities-for-an-annual-strategy-review: 286565336e2bb6c9
-  set-up-the-poll: 02aff5d11a69d90f
-  vote: 04f6bc5bba735513
-  read-the-results: 8f17bcf6c01cba57
-  share-an-outcome: 1a5f3ae9fea57d91
+  example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
+  set-up-the-poll: 2cb6f394ee5170b8
+  vote: 4f38bd9f706584ba
+  read-the-results: 5dba3c34d374e462
+  share-an-outcome: 3d4840a8b6bd9d2c
 generated:
   introduction: 4052d39260ec0e8a
   when-to-use-allocate: ee5f3cc1b1ea8ee4
-  example-set-priorities-for-an-annual-strategy-review: 45334fb3b03f5869
-  set-up-the-poll: 538f69325916758e
-  vote: 31f3904581f4262f
-  read-the-results: 6a5185a6efe2172b
-  share-an-outcome: 468db3d2edef9cbc
+  example-set-priorities-for-an-annual-strategy-review: 74c0fc9c5e683359
+  set-up-the-poll: 5b4005cb7c706798
+  vote: 315a9e3ed171b36f
+  read-the-results: be79661bbfd27441
+  share-an-outcome: 556dd76357b81e80
 title_source: c927a8a7c2ce230c
 title_generated: 0fee5d0b0df53184
 ---
@@ -47,17 +47,17 @@ Les points indiquent une priorité relative, et non une quantité que Loomio att
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
-## Exemple : définir les priorités d’une revue stratégique annuelle
+## Exemple : répartir le fonds de la flotte du club
 
-La coopérative Oatmilk prépare sa revue stratégique annuelle. Elle demande aux membres quels domaines devraient recevoir le plus de temps et d’attention. Chaque membre reçoit dix points à répartir entre cinq domaines, ce qui fait apparaître les priorités relatives tout en imposant des arbitrages.
+Le club de voile All Hands dispose d’un excédent de 12 000 $ à réinvestir dans le club pour la saison 2026–2027. Chaque membre reçoit six points à répartir entre cinq priorités proposées par les membres, ce qui fait apparaître les priorités relatives tout en imposant des arbitrages.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Configurer le sondage
 
-Décrivez la décision et ce que représentent les points. Ajoutez des options de portée comparable, puis définissez les **Points par personne**. Dans cet exemple, chaque électeur reçoit dix points pour indiquer le temps à consacrer à chaque domaine stratégique pendant la revue.
+Décrivez la décision et ce que représentent les points. Ajoutez des options de portée comparable, puis définissez les **Points par personne**. Dans cet exemple, chaque électeur reçoit six points à répartir entre cinq priorités de la flotte du club.
 
-![](form.png)
+![Le formulaire du sondage Répartir affichant cinq priorités du club et six points par personne](form.png)
 
 Un nombre de points très élevé peut donner une fausse impression de précision. Choisissez un nombre assez élevé pour faire apparaître les différences, mais assez limité pour imposer des arbitrages. Précisez s’il est acceptable de concentrer tous les points sur une seule option.
 
@@ -67,9 +67,9 @@ Un nombre de points très élevé peut donner une fausse impression de précisio
 
 Les participants déplacent les curseurs pour répartir leurs points. Vous pouvez laisser des points inutilisés.
 
-![](voting.png)
+![Répartition de six points entre cinq options à l’aide de curseurs et ajout d’une raison du vote](voting.png)
 
-Dans cet exemple, l’électeur attribue trois points à la **Participation des membres** et trois à la **Viabilité financière**, deux à l’**Impact environnemental** et deux au **Développement du personnel**, et aucun aux **Produits et services**. Attribuer zéro point à une option ne signifie pas nécessairement qu’elle n’a aucune valeur : l’électeur a peut-être simplement utilisé ses points limités ailleurs.
+Dans cet exemple, l’électeur attribue trois points à **Bourses d’initiation à la voile pour les jeunes et les lycéens**, trois points à **Entretien du moteur hors-bord du semi-rigide de sauvetage et radios VHF portables**, et aucun aux trois autres projets. Attribuer zéro point à une option ne signifie pas nécessairement qu’elle n’a aucune valeur : l’électeur a peut-être simplement utilisé ses points limités ailleurs.
 
 <!-- translation-section: read-the-results -->
 
@@ -82,9 +82,9 @@ Les résultats classent les options selon le nombre total de points reçus. Ils 
 - **Moyenne** : la moyenne parmi les électeurs ayant attribué des points à l’option ; et
 - **Votants** : le nombre de personnes ayant attribué au moins un point à l’option.
 
-![](results.png)
+![Résultats du sondage Répartir affichant le pourcentage de points, le total des points, la moyenne et le nombre de votants pour chaque projet](results.png)
 
-Dans cet exemple, la **Viabilité financière** reçoit le plus de points, suivie du **Développement du personnel**. Chaque électeur a attribué des points à la viabilité financière, ce qui montre un large accord sur la nécessité de lui consacrer du temps pendant la revue.
+Dans cet exemple, **Entretien du moteur hors-bord du semi-rigide de sauvetage et radios VHF portables** reçoit le plus grand nombre total de points (14 points de quatre électeurs), suivi de près par **Bourses d’initiation à la voile pour les jeunes et les lycéens** (13 points de cinq électeurs). La comparaison des totaux avec le nombre d’électeurs montre à la fois un fort soutien pour l’entretien lié à la sécurité et un large appui pour les bourses destinées aux jeunes.
 
 Examinez les totaux de points avec le nombre d’électeurs et les raisons de leurs votes pour distinguer les priorités largement partagées des domaines fortement soutenus par un plus petit nombre de personnes.
 
@@ -93,5 +93,3 @@ Examinez les totaux de points avec le nombre d’électeurs et les raisons de le
 ## Partagez une conclusion
 
 Lorsque le sondage est clôturé, partagez une conclusion. Comme le sondage n’attribue pas automatiquement de temps ni d’argent, expliquez comment les résultats seront utilisés. Consultez [Partagez une conclusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) pour comprendre le fonctionnement des conclusions.
-
-![Une conclusion précisant la répartition du temps consacré à la revue stratégique](outcome.png)

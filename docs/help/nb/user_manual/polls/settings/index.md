@@ -2,56 +2,56 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
   who-can-vote: c9cb72fec8cea6aa
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
   save-as-template: 2ddaebfb13ea40e4
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
 generated:
   introduction: f8ccf5ecb48b3899
   setting-up-a-proposal-or-poll: 38134ef6a13562dc
-  proposal-and-poll-templates: fd0241facfe67e10
+  proposal-and-poll-templates: 9bda4247998680b6
   add-content: 7c9643c1b28f30bc
-  voting-options: 9a309bdacfd46b82
-  edit-voting-options: 5c7acb8d382d0fb7
+  voting-options: 90460e1e3eb043c5
+  edit-voting-options: d1179d7eaae2b421
   opening-time: 8227f50c6a1c1f14
   who-can-vote: a7ea48fc9ce2aa28
-  more-settings: 5b8d1a2df4f9ca02
+  more-settings: ccd1b096ff89261c
   reminder: 3fae416ed0b43abe
   anonymous-voting: 363c09b4e7cf4ab9
-  vote-reason: 49d29a58f176558d
+  vote-reason: d9ea6f73adc4c822
   hide-results: 93fddbd412c5d05e
   editing-settings-before-voting-opens: 43091992bda85cb6
-  managing-polls: 734e23fcf9f09395
+  managing-polls: 0b61d5126fb01119
   edit-poll: 416d69e362c16b85
   save-as-template: dd50098e84fc2598
-  notification-history: 8c0a3f3f672b9b7e
+  notification-history: bd04ae04a11cf5c3
   export-poll: f97da10a6f040bfb
-  print: 244dad85d90ebac3
-  delete: 1efcd684520c898e
+  print: 604ee918bd8b9d36
+  delete: 9001075d786f97cb
   save-bookmark: 0644dc60b33aaf06
 title: Innstillinger
 title_source: 74a883a037bc227f
 title_generated: f61135856052856a
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -70,8 +70,6 @@ Angi hvordan et forslag eller en avstemning fungerer, hvem som kan stemme, og hv
 ### Maler for forslag og avstemninger
 
 Velg malen for forslag eller avstemning som du vil bruke.
-
-![](proposal_templates.png)
 
 ![Forslagsskjemaet, fra tittel og detaljer til stemmealternativer, varighet, hvem som kan stemme, og det sammenfoldede panelet Flere innstillinger](proposal_new.png)
 
@@ -98,8 +96,6 @@ Hver mal har standard stemmealternativer. Avhengig av malen kan du redigere, fje
 - Dra i håndtaket for å endre rekkefølgen på stemmealternativene.
 - Velg **Legg til alternativ** for å legge til et stemmealternativ når malen tillater egendefinerte alternativer.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Rediger stemmealternativer
@@ -111,7 +107,7 @@ Velg blyantikonet ved siden av et stemmealternativ for å redigere det:
 - **Betydning:** En setning som forklarer hva det innebærer å velge dette alternativet.
 - **Spørsmål til begrunnelse:** Et spørsmål som oppfordrer velgerne til å forklare valget sitt.
 
-![](proposal_edit_option.png)
+![Dialogboksen Rediger stemmealternativ med Alternativnavn, Ikon, Betydning og Spørsmål til begrunnelse](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -141,9 +137,9 @@ Når du starter en avstemning med **Bare utvalgte personer**, åpnes **Administr
 
 ## Flere innstillinger
 
-Åpne **Flere innstillinger** for å konfigurere påminnelser, anonym stemmegivning, stemmebegrunnelser, resultatets synlighet, [kvorum](/en/user_manual/polls/quorum/), [vektet avstemning](/en/user_manual/polls/weighted_voting/) og **Vis alternativer i tilfeldig rekkefølge** (tilgjengelig for avstemninger med Valg, Poeng, Fordeling og Rangering for å redusere påvirkningen fra rekkefølgen).
+Åpne **Flere innstillinger** for å konfigurere påminnelser, anonym stemmegivning, stemmebegrunnelser, resultatets synlighet, [kvorum](/en/user_manual/polls/quorum/), [vektet avstemning](/en/user_manual/polls/weighted_voting/) og **Vis alternativene i tilfeldig rekkefølge** (tilgjengelig for avstemninger med Valg, Poeng, Fordeling og Rangering for å redusere påvirkningen fra rekkefølgen).
 
-![](settings_advanced.png)
+![Det utvidede panelet Flere innstillinger som viser påminnelser, anonym stemmegivning, stemmebegrunnelser, resultatets synlighet, kvorum og vektet avstemning](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -178,14 +174,12 @@ Se [Anonym stemmegivning](/en/user_manual/polls/anonymous_voting) for informasjo
 Be velgerne forklare hvorfor de stemte som de gjorde. Tilgjengelige innstillinger avhenger av malen:
 
 - **Valgfritt:** Velgerne kan velge om de vil gi en stemmebegrunnelse.
-- **Påkrevd for Uenig eller Blokkerer:** Velgerne må gi en begrunnelse når de velger et alternativ med ikonet Uenig eller Blokkerer.
-- **Påkrevd for Blokkerer:** Velgerne må gi en begrunnelse når de velger et alternativ med ikonet Blokkerer.
+- **Påkrevd ved Uenig eller Blokkerer:** Velgerne må gi en begrunnelse når de velger et alternativ med ikonet Uenig eller Blokkerer.
+- **Påkrevd ved Blokkerer:** Velgerne må gi en begrunnelse når de velger et alternativ med ikonet Blokkerer.
 - **Påkrevd:** Alle velgere må gi en begrunnelse.
 - **Deaktivert:** Fjerner feltet for stemmebegrunnelse.
 
-![](vote_reason_options.png)
-
-De betingede innstillingene følger stemmeikonet og ikke alternativnavnet, så de gjelder fortsatt hvis du endrer navnet fra Uenig til Innvending. Samtykke-malen har **Påkrevd for Uenig eller Blokkerer** som standard, konsensusmalen har **Påkrevd for Blokkerer** som standard, og andre maler har **Valgfritt** som standard. Avstemningens forfatter kan endre denne innstillingen for en enkelt avstemning.
+De betingede innstillingene følger stemmeikonet og ikke alternativnavnet, så de gjelder fortsatt hvis du endrer navnet fra Uenig til Innvending. Samtykke-malen har **Påkrevd ved Uenig eller Blokkerer** som standard, konsensusmalen har **Påkrevd ved Blokkerer** som standard, og andre maler har **Valgfritt** som standard. Avstemningens forfatter kan endre denne innstillingen for en enkelt avstemning.
 
 **Begrens begrunnelsen til maksimalt 500 tegn:** Merket av som standard for å holde stemmebegrunnelsene korte. Fjern avmerkingen for å tillate lengre begrunnelser.
 
@@ -210,7 +204,7 @@ Før avstemningen åpner, kan alle med tillatelse til å redigere avstemningen e
 
 Åpne menyen med tre prikker nederst til høyre i avstemningen.
 
-![](proposal_edit.png)
+![Et avstemningskort med administrasjonsmenyen med tre prikker åpen](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ Gruppeadminer kan lagre maler. Medlemmer kan også lagre dem når **Medlemmer ka
 
 **Varselhistorikk** viser hvem som ble varslet, og om hvert varsel er lest.
 
-![](proposal_notification_history.png)
+![Vinduet Varselhistorikk som viser hvem som ble varslet om en avstemning, og om hvert varsel er lest](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ Velg **Eksporter** for å laste ned avstemningens status og resultater som en re
 
 Åpne trådens meny med tre prikker og velg **Skriv ut** for å åpne en utskriftsvennlig HTML-visning av diskusjonen og avstemningene i den. Du kan skrive den ut eller lagre den som PDF for publisering eller arkivering.
 
-![](proposal_print.png#width-80)
+![En utskriftsvennlig HTML-rapport av en diskusjon og avstemningsresultatene i den](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Slett
 
 Velg **Slett** og bekreft for å fjerne avstemningen permanent. Slettede avstemninger kan ikke gjenopprettes. En markør med teksten **Element fjernet** blir stående i tråden.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

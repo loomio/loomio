@@ -1,26 +1,26 @@
 ---
 title: Verificação de opinião
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/sense_check/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: f4e966c7f8b138c9
   when-to-use-sense-check: c70985229c659d2f
-  example-check-a-trial-plan: 8055cad3418b4bb7
-  set-up-the-proposal: 8106c7ab17a225e6
-  vote: 2440e2649ed1ff05
-  read-the-results: 9cac8b6f7c7de36f
-  share-an-outcome: b05f9f889a838d47
+  example-check-a-trial-plan: 523ef3bb3bf27ff7
+  set-up-the-proposal: 5a762137d82012f8
+  vote: 48d05442c6f7c886
+  read-the-results: 15a2ed12a5243eaa
+  share-an-outcome: 489fead0aba2a4bb
 generated:
   introduction: 83a654e2910e1680
   when-to-use-sense-check: be6b8cdfe8fe2992
-  example-check-a-trial-plan: bf8a191afc423189
-  set-up-the-proposal: 46b75273c0584e84
-  vote: 9484212765289f49
-  read-the-results: c7dd9348b15d6107
-  share-an-outcome: d51e5b182a6bf4b3
+  example-check-a-trial-plan: d9a406262dabf586
+  set-up-the-proposal: 3f089a305416357b
+  vote: 7efe9287dc9c4b82
+  read-the-results: ae71ec0a48bd9225
+  share-an-outcome: 2011c19ff0ffa940
 title_source: e9ac5b767e01ae7b
 title_generated: 806ca3b793a88a0d
 ---
@@ -48,9 +48,9 @@ Não trate **Parece bom** como aprovação formal, a menos que o grupo tenha con
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Exemplo: avaliar um plano de teste
+## Exemplo: avaliar um rascunho de protocolo de segurança
 
-A Cooperativa Oatmilk elaborou um plano de teste com garrafas retornáveis. Ela realiza uma verificação de opinião para saber se o cronograma de coleta, as verificações de lavagem e o plano de relatórios estão prontos para a revisão final.
+O Clube de Vela All Hands elaborou um protocolo de regatas de inverno e segurança na água. Ele realiza uma verificação de opinião para saber se as regras do barco de resgate, os requisitos de rádio VHF e os limites de vento estão prontos para aprovação formal.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -58,15 +58,13 @@ A Cooperativa Oatmilk elaborou um plano de teste com garrafas retornáveis. Ela 
 
 Informe em que etapa a ideia está e como os comentários recebidos serão usados. Mantenha os significados padrão das respostas ou edite-os para adequá-los à linguagem do grupo. Defina um horário de encerramento que deixe tempo suficiente para revisar o plano.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Vote
 
 Os participantes escolhem a resposta que melhor representa sua opinião atual e explicam o que está pronto ou o que deve mudar. Um motivo útil dá ao autor da proposta algo específico sobre o qual agir.
 
-![](../proposal_sense_check_voting.png)
+![Formulário de votação da verificação de opinião para o rascunho do Protocolo de Segurança e Regatas de Inverno](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -74,12 +72,10 @@ Os participantes escolhem a resposta que melhor representa sua opinião atual e 
 
 O gráfico mostra o número e a proporção de votos para cada resposta. Leia os motivos e observe a distribuição dos votos: uma preocupação bem fundamentada pode exigir atenção mesmo quando a maioria dos participantes seleciona **Parece bom**.
 
-![](../proposal_sense_check_results.png)
+![Resultados da verificação de opinião e motivos dos eleitores destacando a cobertura de timoneiros para o bote inflável de resgate](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Compartilhe uma conclusão
 
 Quando a verificação de opinião for encerrada, compartilhe uma conclusão. Resuma as mudanças que o grupo fará ou registre que a ideia está pronta para a próxima etapa de decisão. Consulte [Compartilhe uma conclusão](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) para saber como as conclusões funcionam.
-
-![Uma conclusão informando que o plano será revisado antes da revisão final](outcome.png)

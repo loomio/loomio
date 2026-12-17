@@ -2,37 +2,37 @@
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: fe96cb77c87d755f
   two-ways-to-begin: '09b05867c870a35f'
-  notifications-in-loomio: 444ed1e9a6053124
+  notifications-in-loomio: 4601ce8f55aaa196
   catch-up: c90e645da602fc2c
-  choose-your-catch-up-schedule: be7113c40ad46cb1
+  choose-your-catch-up-schedule: 943004ef6acf2c58
   mark-a-catch-up-as-read: 2994ce8e628cdb72
   group-and-thread-notification-settings: 4736013368da9161
-  group-notification-settings: c17ed7b2a97ca29e
-  thread-notification-settings: 79f4654c60b1174b
+  group-notification-settings: 2020cbb9bd305aa9
+  thread-notification-settings: 8c6debe7c6e2de30
   email-delivery: 3b30b61521f37f35
   enable-mobile-notifications-with-web-push: a2d6db1fe55b27b6
-  turn-off-external-notifications: cb1c1f34149ef10e
+  turn-off-external-notifications: 608776e6e7b60cfc
 title: Paziņojumi
 title_source: 788011833a5a0f22
 title_generated: f56f29c32589a8c8
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,7 +74,7 @@ Lai ciešāk sekotu grupai vai pavedienam, izvēlies **Visas aktivitātes**, lai
 
 Izvēlies zvaniņa ikonu augšējā labajā stūrī, lai atvērtu savus paziņojumus Loomio. Skaitlis uz ikonas rāda, cik nelasītu paziņojumu tev ir.
 
-![](in_app_notifications.png)
+![Paziņojumu nolaižamā izvēlne, kas atvērta no zvaniņa ikonas augšējā joslā](in_app_notifications.png)
 
 Izvēlies paziņojumu, lai atvērtu saistīto diskusiju vai aptauju.
 
@@ -100,8 +100,6 @@ Atver **Lietotāja iestatījumi**, sānjoslā izvēloties savu vārdu, un pēc t
 
 Saite **Atteikties** kopsavilkuma e-pastā ļauj mainīt vai apturēt kopsavilkuma e-pastus bez pierakstīšanās. Pieraksties Loomio, lai atvērtu pilno lapu **Paziņojumu iestatījumi**.
 
-![Paziņojumu iestatījumi lietotāja izvēlnē](sidebar_notification_settings.png)
-
 Jauniem kontiem sākotnēji ir ikdienas kopsavilkums. Pieejamie grafiki ir:
 
 - **Nekad**, lai izslēgtu kopsavilkumu
@@ -111,7 +109,7 @@ Jauniem kontiem sākotnēji ir ikdienas kopsavilkums. Pieejamie grafiki ir:
 
 Loomio nosūta kopsavilkumu no rīta atbilstoši tavā profilā norādītajai laika joslai.
 
-![Kopsavilkuma grafika iestatījums](digest_email_setting.png)
+![Paziņojumu iestatījumi ar kopsavilkuma grafika nolaižamo izvēlni un e-pasta iestatījumiem katrai grupai](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Lai mainītu paziņojumu iestatījumu grupai:
 1. Atver grupas lapu.
 2. Atver **Iestatījumi** un izvēlies **Paziņojumu iestatījumi**.
 
-![Paziņojumu iestatījumi grupas lapā](group_notifications.png)
-
 Izvēlies **Tikai kopsavilkums**, **Kad saņemu paziņojumu** vai **Visas aktivitātes**. Ja tavam kopsavilkumam ir iestatīts **Nekad**, tad **Tikai kopsavilkums** tiek aizstāts ar **Bez e-pasta jaunumiem** vai **Bez pašpiegādes jaunumiem**.
 
 Izvēlies **Piemērot visām grupām**, lai izmantotu to pašu iestatījumu visām savām grupām.
@@ -153,8 +149,6 @@ Izvēlies **Piemērot visām grupām**, lai izmantotu to pašu iestatījumu vis�
 Lai mainītu paziņojumu iestatījumus atsevišķam pavedienam, atver paziņojumu vadīklu pavediena sānjoslā.
 
 ![Paziņojumu vadīkla pavedienā](thread_subscribe.png)
-
-![Pavediena paziņojumu iestatījumi](thread_notifications.png)
 
 Pavediena paziņojumu iestatījumos tiek izmantotas tās pašas izvēles: **Tikai kopsavilkums**, **Kad saņemu paziņojumu** un **Visas aktivitātes**. Pavediena iestatījums pārraksta grupas iestatījumu šim pavedienam.
 
@@ -204,7 +198,3 @@ Kad pašpiegāde ir iespējota vismaz vienā pārlūkprogrammā, grupas un paved
 ## Izslēdz ārējos paziņojumus
 
 Lai apturētu e-pasta un pašpiegādes paziņojumus par grupas un pavediena aktivitātēm, atver **Lietotāja iestatījumi → Paziņojumu iestatījumi**. Iestati kopsavilkumu uz **Nekad**, pēc tam izvēlies **Bez e-pasta jaunumiem** un **Bez pašpiegādes jaunumiem**. Paziņojumi un aktivitātes joprojām būs pieejami, kad vien atvērsi Loomio.
-
-![Iestati kopsavilkumu uz Nekad](turn_off_all_emails_1.png)
-
-![Izslēdz jaunumus grupām](turn_off_all_emails_2.png)

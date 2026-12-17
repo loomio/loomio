@@ -8,7 +8,7 @@ Tags belong to the whole organization. A tag created in a parent group is shared
 
 On **All groups** or a group page, select **Tags** above the thread, poll, or task list and choose a tag to show items with that tag. Type in the filter box to search a long list.
 
-![](tags_view.png)
+![Group Tags filter menu showing All Hands Sailing Club tags and Edit tags](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -16,11 +16,7 @@ On **All groups** or a group page, select **Tags** above the thread, poll, or ta
 
 You can tag your own discussions, polls, outcomes, and comments. Group admins, thread admins, and people with permission to edit the discussion context can tag any item in an unlocked thread. In direct threads, all participants can tag any item.
 
-When starting a thread or poll, select the **Tags** field and choose one or more tags.
-
-![](tags_add_new.png)
-
-Start typing to filter the list. Select a tag again, or select **×** on the tag, to remove it.
+When starting a thread or poll, select the **Tags** field and choose one or more tags. Start typing to filter the list. Select a tag again, or select **×** on the tag, to remove it.
 
 <!-- translation-section: create-tags -->
 
@@ -34,11 +30,9 @@ Who can create tags depends on group roles and permissions:
 
 To create a tag while starting a thread or poll, type its name in the **Tags** field and press Enter.
 
-![create new tag](tags_create_new.png)
+![Adding a club tag and typing a new Boatyard tag in the Tags field](tags_create_new.png)
 
-![new tag created](tags_created_new.png)
-
-Use short, recognizable names such as Finance, Governance, Packaging, or Cafe partnerships.
+Use short, recognizable names such as Finance, Governance, Regattas, or Club Fleet.
 
 <!-- translation-section: template-tags -->
 
@@ -59,21 +53,13 @@ Only parent-group admins can rename, recolor, merge, or delete tags. Changes app
 
 On the group page, open **Tags** and select **Edit tags**, or open **Settings** and select **Category tags**.
 
-![edit category tags](tags_edit_new.png)
+Select the pencil icon beside a tag to change its name or pick a color, then select **Save**.
 
-Select the pencil icon beside a tag to edit it.
-
-![edit category tags](tags_edit_new_pencil.png)
-
-Change the tag name or pick a color, then select **Save**.
-
-![edit tag color](tags_edit_name.png)
+![Manage category tags modal editing a tag name and color](tags_edit_name.png)
 
 To merge a tag into another tag, select the merge icon beside it and choose the tag to keep. All items with the old tag move to the chosen tag.
 
 To delete a tag, select **Delete** (or the trash icon). This removes the tag from every discussion, poll, outcome, and comment in the organization.
-
-![delete tag](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -85,7 +71,7 @@ Select tags to add or remove them. Changes save immediately.
 
 The picker lists tags used in the current group, unused organization tags, and the item's selected tags. In a multi-group organization, select **Show tags from other groups** to include tags used only in other groups, or **Show tags used in this group** to narrow the list again.
 
-![edit tags in thread](tags_thread_edit.png)
+![Inline tag picker opened on a thread header](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

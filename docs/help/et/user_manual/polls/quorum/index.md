@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 885a154beca10592
-  example-scenario: 2c4be2012a2bcba4
+  introduction: 1fbd8870fffa4778
+  example-scenario: 3d9a26fb11dffb60
 generated:
-  introduction: 2e1af74676cc8d26
-  example-scenario: '09c4f8c16f5749f9'
+  introduction: 7b1a95532071aea9
+  example-scenario: 92786951b05be173
 title: Kvoorum
 title_source: 18ed8b6c5ab90343
 title_generated: a1af1f14c07eea54
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,7 +21,7 @@ translated:
 
 Kvoorum on minimaalne protsent hääleõiguslikest hääletajatest, kes peavad hääletuse läbiminekuks osalema. Kasuta seda siis, kui sinu otsustusprotsess nõuab minimaalset osalusmäära.
 
-[Kaalutud hääletamise](/en/user_manual/polls/weighted_voting) puhul kasutab kvoorum häälte kaale. Näiteks Jamie hääle kaal on `2`, Samira kaal on `1` ja Alexi kaal on `1`. Kui hääletab ainult Jamie, on osalenud pool hääleõiguslikust häälte kaalust. Kui hääletab ka Samira, ulatub osalus 75 protsendini, mis täidab 60-protsendilise kvoorumi.
+[Kaalutud hääletamise](/en/user_manual/polls/weighted_voting) puhul kasutab kvoorum häälte kaale. Näiteks Mateo hääle kaal on `2`, Ryani kaal on `1` ja Jo kaal on `1`. Kui hääletab ainult Mateo, on osalenud pool hääleõiguslikust häälte kaalust. Kui hääletab ka Ryan, ulatub osalus 75 protsendini, mis täidab 60-protsendilise kvoorumi.
 
 Hääletuse loomisel ava **Rohkem seadeid** ja sisesta nõutav protsent väljale **Kvoorum**. Jäta väli tühjaks, kui kvoorumit ei nõuta.
 
@@ -35,22 +35,14 @@ Kui hääletus sulgub kvoorumit saavutamata, näitab Loomio, et kvoorumit ei tä
 
 ## Näidisstsenaarium
 
-Oatmilk Cooperative arutab kuuenädalast tagastatavate pudelite katset ja peab kinnitama katse eelarve.
+All Hands Sailing Club hääletab 2800 dollari eraldamise üle klubi regatireservist piirkondlike rannikumeistrivõistluste jaoks.
 
-Jamie valib **Alusta hääletust**, valib ettepaneku malli ning täidab pealkirja, üksikasjad, valikud, kestuse ja hääletajate seaded.
+Mateo valib **Alusta hääletust**, valib ettepaneku malli, täidab pealkirja, üksikasjad, valikud ja kestuse ning piirab hääletuse viie komitee liikmega, kes vastutavad regati rahastamise eest. Kuna klubi nõuab reservi kulutamiseks 60-protsendilist osalust, sisestab Mateo jaotises **Rohkem seadeid** väljale **Kvoorum** väärtuse **60** ja alustab ettepanekut.
 
-![Ettepaneku pealkiri, üksikasjad, valikud, kestus ja hääletajate seaded](proposal-options.png)
-
-Jamie piirab hääletuse viie inimesega, kes vastutavad katse eelarve eest. Kuna ühistu nõuab oluliste otsuste puhul 60-protsendilist osalust, sisestab Jamie väljale **Kvoorum** väärtuse **60** ja alustab ettepanekut.
-
-Enne kui keegi hääletab, näitab tulemuste paneel, et kvoorumit ei ole saavutatud.
-
-![Ühtegi häält ei ole antud ja 60-protsendiline kvoorum ei ole veel saavutatud](pie-chart-0.png)
-
-Jamie on nõus ja Samira on vastu. Graafik uueneb, kuid kaks viiest hääleõiguslikust hääletajast tähendab vaid 40-protsendilist osalust, seega ei ole kvoorumit veel saavutatud.
+Mateo ja Ryan on nõus. Graafik uueneb, kuid kaks viiest hääleõiguslikust hääletajast tähendab vaid 40-protsendilist osalust, seega ei ole kvoorumit veel saavutatud.
 
 ![Kaks viiest häälest on antud ja kvoorum ei ole veel saavutatud](pie-chart-40.png)
 
-Seejärel on Alex nõus. Osalenud on kolm viiest hääleõiguslikust hääletajast, millega on 60-protsendiline kvoorum saavutatud. Nõude juures kuvatakse nüüd roheline linnuke. Jamie saab hääletuse varakult sulgeda või oodata ülejäänud hääletajaid.
+Seejärel on Jo nõus. Osalenud on kolm viiest hääleõiguslikust hääletajast, millega on 60-protsendiline kvoorum saavutatud. Nõude juures kuvatakse nüüd roheline linnuke. Mateo saab hääletuse varakult sulgeda või oodata ülejäänud hääletajaid.
 
 ![Kolm viiest häälest on antud ja 60-protsendiline kvoorum on saavutatud](pie-chart-60.png)

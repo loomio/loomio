@@ -1,12 +1,12 @@
 ---
 title: סקרים
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: cb8dab11a01a985c
+  introduction: 157b51be1636a456
   simple-poll: 37ccfe09b4ed8444
   score-poll: 949306372ad44035
   dot-vote: da7e6bc717aa26a9
@@ -32,6 +32,8 @@ needs_review:
 # סקרים
 
 סקרים אוספים בחירות, ציונים, הקצאות, דירוגים, זמינות או פתקי הצבעה בבחירות. יש להתאים את שיטת ההצבעה למה שהמשתתפים צריכים להביע ולאופן שבו ייעשה שימוש בתוצאה. ניתן להשתמש ב[הצעה](/en/user_manual/polls/proposals/) כשנדרשת תגובה להצהרה או לדרך פעולה.
+
+![הלשונית סקרים בבוחר התבניות המציגה בחירה, ציון, הקצאה, דירוג, סקר זמן, אירוע ובחירות STV](poll_templates_list.png)
 
 | מה רוצים לעשות | שיטה | כיצד מתקבלת התוצאה |
 | --- | --- | --- |

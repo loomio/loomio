@@ -1,23 +1,23 @@
 ---
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: 3e48ee247add9f5e
+  introduction: 03653afd4f6a619c
   preventing-unauthorized-emails: 7c219bf7a7ac3610
 title: E-mailadresse
 title_source: f2488fd4ef4adbc6
 title_generated: 4a575ba3632d9714
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
-# Send en e-mail for at starte en tråd i din gruppe
+# Gruppens e-mailadresse
 
 Hver Loomio-gruppe har sin egen e-mailadresse. Du kan sende eller videresende en e-mail til denne adresse for at starte en ny tråd i gruppen.
 

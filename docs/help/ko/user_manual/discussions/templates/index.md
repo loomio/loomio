@@ -1,10 +1,10 @@
 ---
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
   manage-the-template-list: 9a4957687be2b34d
@@ -14,10 +14,10 @@ sections:
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 0f7b70c35a21c274
-  how-templates-are-used: 6e4eb6f7160f54b8
-  choose-who-is-notified-by-default: 66bda7831012502b
-  template-settings: 4c9a11a04982c85f
-  example-bottle-trial-review: 67eb8f53a538fe5e
+  how-templates-are-used: 858efedbc7d8fcd5
+  choose-who-is-notified-by-default: 00f6bd41035d03cf
+  template-settings: c1975c9dd77ddf41
+  example-bottle-trial-review: 3331418f366267e9
   create-a-template: 2adcbb291a9b94f1
   save-an-existing-discussion-as-a-template: 1ace6bf6a490dfd4
   manage-the-template-list: 34f2c2f60f630edb
@@ -28,11 +28,11 @@ generated:
 title: 토론 템플릿
 title_source: 5ac608aa42806d13
 title_generated: 3c5f510b96ab0888
-source_revision: 5d6c305d2dfb5c47f5a90b1c1e6658ca352d88f5
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ translated:
 4. 양식 상단에 템플릿 도움말이 안내로 표시됩니다.
 5. 멤버가 제목, 배경, 태그, 초대 목록을 수정한 다음 **토론 시작**을 선택합니다.
 
-![](list.png)
+![레가타 자금 지원 요청 템플릿이 표시된 그룹 토론 템플릿 목록](list.png)
 
 템플릿 변경은 변경 후 시작하는 토론에만 적용됩니다. 이미 해당 템플릿으로 시작한 토론은 기존 내용과 설정을 유지합니다.
 
@@ -70,7 +70,7 @@ translated:
 
 **빈 템플릿**을 포함한 Loomio의 기본 제공 템플릿은 **그룹의 모든 멤버**를 사용합니다. 새 토론을 시작할 때마다 모든 멤버에게 알리고 싶지 않다면 그룹에서 사용하는 템플릿을 수정하고 **초대**를 **없음**으로 설정하세요.
 
-![](use.png)
+![레가타 자금 지원 요청 템플릿의 내용이 미리 입력된 새 토론 양식](use.png)
 
 작성자는 토론을 시작하기 전에 언제든지 초대 목록을 변경할 수 있습니다. 그룹을 제거해 아무에게도 알리지 않거나, 특정 사람을 추가할 수 있습니다. 이 설정은 알림에만 영향을 줍니다. 어떤 선택지를 선택하든 그룹 멤버는 그룹에서 토론을 찾아 읽을 수 있습니다.
 
@@ -82,7 +82,7 @@ translated:
 
 그룹 관리자는 템플릿 목록에서 템플릿 옆의 작업 메뉴를 통해 템플릿을 수정할 수 있습니다. 양식에는 다음 설정이 있습니다.
 
-![](form.png)
+![레가타 자금 지원 요청용 토론 템플릿 설정 양식](form.png)
 
 - **템플릿 제목**: 템플릿 목록에 표시되는 짧은 이름입니다.
 - **템플릿 부제**: 템플릿을 언제 사용하는지 설명하는 한 줄입니다.
@@ -102,9 +102,9 @@ translated:
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## 예시: 회수용 병 시범 운영 검토
+## 예시: 레가타 자금 지원 요청
 
-오트밀크 협동조합은 매 운영 주기가 끝날 때마다 회수용 병 시범 운영을 검토합니다. 템플릿 제목은 "회수용 병 시범 운영 검토"이며 기본 제목이 설정되어 있습니다. "회수용 병 시범 운영" 태그를 추가합니다. 배경에서는 멤버에게 주간 보고서를 읽고 병 회수율, 세척 기록, 카페의 의견, 운송 비용을 검토하도록 안내합니다. 의견 확인 후 이의 없음 투표를 진행하도록 권장합니다.
+올 핸즈 세일링 클럽은 선단이 레가타 자금 지원을 요청할 때마다 표준 템플릿을 사용합니다. 템플릿 제목은 "레가타 자금 지원 요청"이며 기본 제목이 설정되어 있습니다. "레가타 및 자금 지원" 태그를 추가합니다. 배경에는 예산 요약 표가 포함되어 있으며, 투표 전에 회계 담당자의 예비비 확인을 요청합니다. 의견 확인 후 이의 없음 투표를 진행하도록 권장합니다.
 
 매 주기마다 목적과 검토할 근거가 같으므로 템플릿으로 사용하기에 적합합니다. 관찰 내용과 결정만 달라집니다.
 

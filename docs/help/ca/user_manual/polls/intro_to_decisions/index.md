@@ -6,14 +6,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 01c5c32e252fa44a
   find-the-right-help: dd12a19436835965
@@ -21,21 +21,21 @@ generated:
   polls: e9c6dba5a131065f
   start-a-proposal-or-poll: 3178b12c4f84aa9a
   choose-whether-to-use-a-discussion: c4adaefb95005ede
-  in-a-discussion: e5871c0c3205161b
-  without-a-discussion: 0ec0d277a371bac4
+  in-a-discussion: 385fd2862654f2ab
+  without-a-discussion: 16026675b6e9280b
   what-happens-next: 91698ec415b833ef
   1-create-it: 213477e2f130c56d
   2-voting-opens: 320eee23cad05656
   3-people-vote: 9aec83cab48fe0b8
   4-it-closes: fa0db5d08b877d9a
-  5-share-an-outcome: 1a0bde69e7f93719
+  5-share-an-outcome: 317e601a9ba7010f
 title: Propostes i enquestes
 title_source: d45b4ba3cb7a27cb
 title_generated: f5fa9cc97f101323
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -106,7 +106,7 @@ Fes una enquesta independent quan la discussió ja hagi tingut lloc en un altre 
 
 Obre la discussió, desplaça't fins a l'àrea de resposta, selecciona **Inicia una votació** i tria una plantilla.
 
-![](process_run.png)
+![Panell Inicia una votació dins d'una discussió que mostra plantilles de propostes i enquestes](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Obre la discussió, desplaça't fins a l'àrea de resposta, selecciona **Inicia 
 
 Obre la pestanya **Enquestes** a la pàgina del grup, selecciona **Nova enquesta** i tria una plantilla.
 
-![](standalone_poll.png)
+![Pestanya Enquestes d'All Hands Sailing Club amb el botó Nova enquesta destacat](standalone_poll.png)
 
 Si crees una discussió i una enquesta alhora només per fer una votació, evita notificar les persones dues vegades. Inicia la discussió sense enviar notificacions i fes servir la invitació a l'enquesta, o fes l'enquesta sense una discussió.
 
@@ -156,12 +156,8 @@ L'enquesta es tanca automàticament a l'hora de tancament, o un admin del fil la
 
 ### 5. Comparteix una conclusió
 
-Quan es tanca l'enquesta, Loomio demana als admins del fil que comparteixin una conclusió.
-
-![El missatge per introduir una conclusió després que es tanqui una proposta](outcome_prompt.png)
-
-La conclusió explica què s'ha decidit i què es farà a continuació. Apareix damunt dels resultats perquè sigui el primer que llegeixi la gent. Quan la publiques, pots enviar una notificació als participants: reben un correu electrònic amb els resultats i la conclusió.
+Quan es tanca l'enquesta, Loomio demana als admins del fil que comparteixin una conclusió. La conclusió explica què s'ha decidit i què es farà a continuació. Apareix damunt dels resultats perquè sigui el primer que llegeixi la gent. Quan la publiques, pots enviar una notificació als participants: reben un correu electrònic amb els resultats i la conclusió.
 
 També pots establir una **Data de revisió** perquè Loomio et recordi que revisis la decisió aquell dia.
 
-![Una conclusió publicada amb una data de revisió](outcome_published.png)
+![Una conclusió publicada per al protocol de seguretat i regates d'hivern amb una data de revisió](outcome_published.png)

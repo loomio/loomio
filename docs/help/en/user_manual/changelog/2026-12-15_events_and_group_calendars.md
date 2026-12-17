@@ -14,7 +14,7 @@ See [Events](/en/user_manual/polls/events).
 
 ## Group and dashboard calendars
 
-Group admins can opt in to the new [**Calendar**](/en/user_manual/groups/calendar) tab under [Settings → Features](/en/user_manual/groups#group-features) (off by default for existing groups).
+Group admins can opt in to the new [**Calendar**](/en/user_manual/groups/calendar) tab under **Settings → Features** (off by default for existing groups).
 
 ![Group calendar in Month view](/en/user_manual/groups/calendar/group_calendar.png)
 
@@ -27,6 +27,6 @@ See [Group calendar](/en/user_manual/groups/calendar).
 
 ## Dedicated group settings pages and feature toggles
 
-Group **Settings** has been reorganized into dedicated pages for [Profile](/en/user_manual/groups/settings/profile), [Privacy](/en/user_manual/groups/settings/privacy), [Permissions](/en/user_manual/groups/settings/permissions), [Features](/en/user_manual/groups#group-features), [Category tags](/en/user_manual/discussions/tags), [Chat integrations](/en/user_manual/integrations/chatbots), and [Export group data](/en/user_manual/groups/data_export). Group admins can now toggle [Calendar](/en/user_manual/groups/calendar) and [Tasks](/en/user_manual/discussions/tasks) per group under **Features**; when none of a member’s groups enable a feature, its tab is hidden from their Dashboard too.
+Group **Settings** has been reorganized into dedicated pages for [Profile](/en/user_manual/groups/settings/profile), [Privacy](/en/user_manual/groups/settings/privacy), [Permissions](/en/user_manual/groups/settings/permissions), Features, [Category tags](/en/user_manual/discussions/tags), [Chat integrations](/en/user_manual/integrations/chatbots), and [Export group data](/en/user_manual/groups/data_export). Group admins can now toggle [Calendar](/en/user_manual/groups/calendar) and [Tasks](/en/user_manual/discussions/tasks) per group under **Features**; when none of a member’s groups enable a feature, its tab is hidden from their Dashboard too.
 
 ![Group features settings with Calendar and Tasks toggles](/en/user_manual/groups/settings/group_features.png)

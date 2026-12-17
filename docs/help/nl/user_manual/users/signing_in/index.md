@@ -1,15 +1,15 @@
 ---
 title: Inloggen
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: 00ea624ae1c523d5
   sign-in-with-a-passkey: 578fb44da759a11e
   sign-in-with-email-and-password: 2fdb071a4b843d1b
-  get-a-sign-in-code: 35ee70c6deb16c2c
+  get-a-sign-in-code: fe693f4d30332b0a
   create-an-account: 47229193de9f7c01
   sign-in-with-google: 91bfc7fcf60a0864
   other-loomio-sites: 254233b2ebedbfe6
@@ -60,8 +60,6 @@ Als je geen wachtwoord hebt of het niet meer weet, selecteer dan **Stuur me een 
 Selecteer **Stuur me een code**, voer je e-mailadres in en verstuur het formulier. Om je privacy te beschermen, toont Loomio dezelfde bevestiging, ongeacht of het adres bij een account hoort.
 
 Als het adres bij je account hoort, stuurt Loomio je per e-mail een code van zes cijfers. Ga terug naar het inlogformulier, voer de code in en selecteer **Inloggen**. Codes verlopen na 24 uur en kunnen maar één keer worden gebruikt. Als de e-mail niet aankomt, controleer dan je spammap en zorg dat je het e-mailadres hebt ingevoerd dat bij je account hoort.
-
-![Het Loomio-formulier om een inlogcode van zes cijfers in te voeren](sign_in_code.png)
 
 Nadat je met een code bent ingelogd, biedt Loomio aan je wachtwoord in te stellen of te vervangen, of een passkey toe te voegen als je browser passkeys ondersteunt. Je kunt dit overslaan en codes per e-mail blijven gebruiken.
 

@@ -2,37 +2,37 @@
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 19a5381639471ae9
   two-ways-to-begin: c6eb5adce79e2367
-  notifications-in-loomio: f059687d9b4d1910
+  notifications-in-loomio: a0ae5808e2d2ac8a
   catch-up: a7f4ca31adfb9b81
-  choose-your-catch-up-schedule: 979e15917ebfb031
+  choose-your-catch-up-schedule: c7844bdcd9364a68
   mark-a-catch-up-as-read: f611eaca08c81066
   group-and-thread-notification-settings: 0c535ace021996b8
-  group-notification-settings: 9d2a34c9a042b56c
-  thread-notification-settings: d7c1c424fdfde8d1
+  group-notification-settings: 701c6fcfee851b67
+  thread-notification-settings: 0dc480600d8da0f5
   email-delivery: 8a5d1efa8aec0a99
   enable-mobile-notifications-with-web-push: c50462de0db7e922
-  turn-off-external-notifications: 3d7a989ec6630118
+  turn-off-external-notifications: 7a11eba8dbcafd61
 title: Pranešimai
 title_source: 788011833a5a0f22
 title_generated: 5552871b7c79171b
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,7 +74,7 @@ Norint atidžiau sekti grupę ar giją, pasirink **Visa veikla**, kad kiekvieną
 
 Pasirink varpelio piktogramą viršutiniame dešiniajame kampe, kad atidarytum pranešimus „Loomio“. Skaičius ant piktogramos rodo, kiek turi neperskaitytų pranešimų.
 
-![](in_app_notifications.png)
+![Pranešimų išskleidžiamasis meniu, atidarytas iš varpelio piktogramos viršutinėje juostoje](in_app_notifications.png)
 
 Pasirink pranešimą, kad atidarytum susijusią diskusiją ar apklausą.
 
@@ -100,8 +100,6 @@ Atidaryk **Naudotojo nustatymai** pasirinkus savo vardą šoninėje juostoje, ta
 
 Nuoroda **Atsisakyti prenumeratos** apžvalgos el. laiške leidžia pakeisti arba sustabdyti apžvalgos el. laiškus neprisijungiant. Prisijunk prie „Loomio“, kad atidarytum visą **Pranešimų nustatymai** puslapį.
 
-![Pranešimų nustatymai naudotojo meniu](sidebar_notification_settings.png)
-
 Naujos paskyros iš pradžių gauna kasdienę apžvalgą. Galimi grafikai:
 
 - **Niekada** — išjungti apžvalgą
@@ -111,7 +109,7 @@ Naujos paskyros iš pradžių gauna kasdienę apžvalgą. Galimi grafikai:
 
 „Loomio“ išsiunčia apžvalgą ryte pagal tavo profilyje nustatytą laiko juostą.
 
-![Apžvalgos grafiko nustatymas](digest_email_setting.png)
+![Pranešimų nustatymai, kuriuose rodomas apžvalgos grafiko išskleidžiamasis meniu ir el. pašto nustatymai pagal grupę](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Norint pakeisti grupės pranešimų nustatymą:
 1. Atidaryk grupės puslapį.
 2. Atidaryk **Nustatymai** ir pasirink **Pranešimų nustatymai**.
 
-![Pranešimų nustatymai grupės puslapyje](group_notifications.png)
-
 Pasirink **Tik apžvalga**, **Kai gaunu pranešimą** arba **Visa veikla**. Jei tavo apžvalga nustatyta kaip **Niekada**, parinktį **Tik apžvalga** pakeičia **Be el. pašto pranešimų** arba **Be tiesioginių pranešimų**.
 
 Pasirink **Taikyti visoms grupėms**, kad tą patį nustatymą pritaikytum visoms savo grupėms.
@@ -153,8 +149,6 @@ Pasirink **Taikyti visoms grupėms**, kad tą patį nustatymą pritaikytum visom
 Norint pakeisti atskiros gijos pranešimų nustatymus, atidaryk pranešimų valdiklį gijos šoninėje juostoje.
 
 ![Pranešimų valdiklis gijoje](thread_subscribe.png)
-
-![Gijos pranešimų nustatymai](thread_notifications.png)
 
 Gijos pranešimų nustatymuose naudojamos tos pačios parinktys **Tik apžvalga**, **Kai gaunu pranešimą** ir **Visa veikla**. Gijos nustatymas pakeičia grupės nustatymą tai gijai.
 
@@ -204,7 +198,3 @@ Pasirink **Tikrinti ryšį**, kad patikrintum pristatymą į kiekvieną naršykl
 ## Išjunk išorinius pranešimus
 
 Norint sustabdyti el. pašto ir tiesioginius pranešimus apie grupių ir gijų veiklą, atidaryk **Naudotojo nustatymai → Pranešimų nustatymai**. Nustatyk apžvalgą kaip **Niekada**, tada pasirink **Be el. pašto pranešimų** ir **Be tiesioginių pranešimų**. Pranešimai ir veikla išliks pasiekiami kaskart atidarius „Loomio“.
-
-![Nustatyk apžvalgą kaip Niekada](turn_off_all_emails_1.png)
-
-![Išjunk naujienas grupėms](turn_off_all_emails_2.png)

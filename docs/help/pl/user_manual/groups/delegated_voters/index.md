@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: fbec06a755ae4fe6
+  introduction: 0ca36896d489a8dd
 title: Delegowani głosujący
 title_source: 71bebf9802e7d67d
 title_generated: fbb984bebaf143eb
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,8 +31,6 @@ Aby utworzyć ankietę lub propozycję, w której mogą głosować tylko delegac
 
 Wybierając osoby do zaproszenia do oddania głosu, wybierz **Delegaci grupy [nazwa grupy]**.
 
-![Opcja Delegaci grupy Oatmilk Cooperative w formularzu zapraszania do oddania głosu](poll_invite_delegates_group.png)
+![Opcja Delegaci grupy All Hands Sailing Club w formularzu zapraszania do oddania głosu](poll_invite_delegates_group.png)
 
 Aby wyświetlić wszystkich delegatów w grupie, otwórz kartę **Członkowie** i wybierz **Delegaci** z menu filtrów.
-
-![Opcja Delegaci w filtrze listy członków](members_list_delegates.png)

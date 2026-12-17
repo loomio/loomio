@@ -1,26 +1,26 @@
 ---
 title: Mots-clés de catégorie
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: a83b00ac01956690
-  apply-tags: 2eccd45b026f9f16
-  create-tags: 56406dc5b6815707
-  edit-tags: 6937f09b966f7f34
-  edit-tag-in-thread-or-poll: 6df195c747275c2b
+  introduction: 3c06ef7f815d2821
+  apply-tags: 5cc5146d452d4ee6
+  create-tags: 19f6aecf5cdd1bfd
+  edit-tags: 8eff069a9d7ba39d
+  edit-tag-in-thread-or-poll: 7b0748b72de77546
   template-tags: 0b29a008a67c8285
   tag-contributions: 42d4126042de8392
   find-tagged-contributions: 2de84ba44859e728
@@ -39,7 +39,7 @@ Les tags appartiennent à l’ensemble de l’organisation. Un tag créé dans u
 
 Sur **Tous les groupes** ou sur la page d’un groupe, sélectionnez **Mots-clés** au-dessus de la liste des fils, des sondages ou des tâches et choisissez un tag pour afficher les éléments portant ce tag. Saisissez du texte dans le champ de filtrage pour rechercher dans une longue liste.
 
-![](tags_view.png)
+![Menu de filtrage Mots-clés du groupe affichant les tags d’All Hands Sailing Club et Modifier les mots-clés](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ Sur **Tous les groupes** ou sur la page d’un groupe, sélectionnez **Mots-clé
 
 Vous pouvez appliquer des tags à vos propres discussions, sondages, conclusions et commentaires. Les administrateurs de groupe, les administrateurs de fil et les personnes autorisées à modifier le contexte de la discussion peuvent appliquer des tags à tout élément dans un fil non verrouillé. Dans les fils directs, tous les participants peuvent appliquer des tags à tout élément.
 
-Lorsque vous créez un fil ou un sondage, sélectionnez le champ **Mots-clés** et choisissez un ou plusieurs tags.
-
-![](tags_add_new.png)
-
-Commencez à saisir du texte pour filtrer la liste. Pour retirer un tag, sélectionnez-le à nouveau ou sélectionnez **×** sur le tag.
+Lorsque vous créez un fil ou un sondage, sélectionnez le champ **Mots-clés** et choisissez un ou plusieurs tags. Commencez à saisir du texte pour filtrer la liste. Pour retirer un tag, sélectionnez-le à nouveau ou sélectionnez **×** sur le tag.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ La création de tags dépend des rôles et des autorisations dans le groupe :
 
 Pour créer un tag lors de la création d’un fil ou d’un sondage, saisissez son nom dans le champ **Mots-clés** et appuyez sur Entrée.
 
-![Créer un nouveau tag](tags_create_new.png)
+![Ajout d’un tag de club et saisie d’un nouveau tag Boatyard dans le champ Mots-clés](tags_create_new.png)
 
-![Nouveau tag créé](tags_created_new.png)
-
-Utilisez des noms courts et reconnaissables, comme Finances, Gouvernance, Emballage ou Partenariats avec des cafés.
+Utilisez des noms courts et reconnaissables, comme Finances, Gouvernance, Régates ou Flotte du club.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Seuls les administrateurs du groupe parent peuvent renommer les tags, changer le
 
 Sur la page du groupe, ouvrez **Mots-clés** et sélectionnez **Modifier les mots-clés**, ou ouvrez **Paramètres** et sélectionnez **Classement par tags**.
 
-![Modifier les tags de catégorie](tags_edit_new.png)
+Sélectionnez l’icône de crayon à côté d’un tag pour modifier son nom ou choisir une couleur, puis sélectionnez **Enregistrer**.
 
-Sélectionnez l’icône de crayon à côté d’un tag pour le modifier.
-
-![Modifier les tags de catégorie](tags_edit_new_pencil.png)
-
-Modifiez le nom du tag ou choisissez une couleur, puis sélectionnez **Enregistrer**.
-
-![Modifier la couleur du tag](tags_edit_name.png)
+![Fenêtre de gestion des tags de catégorie permettant de modifier le nom et la couleur d’un tag](tags_edit_name.png)
 
 Pour fusionner un tag avec un autre, sélectionnez l’icône de fusion à côté de ce tag et choisissez le tag à conserver. Tous les éléments portant l’ancien tag reçoivent le tag choisi à la place.
 
 Pour supprimer un tag, sélectionnez **Supprimer** (ou l’icône de corbeille). Le tag est alors retiré de toutes les discussions, de tous les sondages, de toutes les conclusions et de tous les commentaires de l’organisation.
-
-![Supprimer un tag](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Sélectionnez des tags pour les ajouter ou les retirer. Les modifications sont e
 
 Le sélecteur affiche les tags utilisés dans le groupe actuel, les tags inutilisés de l’organisation et les tags sélectionnés pour l’élément. Dans une organisation comportant plusieurs groupes, sélectionnez **Afficher les tags des autres groupes** pour inclure les tags utilisés uniquement dans d’autres groupes, ou **Afficher les étiquettes utilisées dans ce groupe** pour réduire à nouveau la liste.
 
-![Modifier les tags d’un fil](tags_thread_edit.png)
+![Sélecteur de tags intégré ouvert dans l’en-tête d’un fil](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

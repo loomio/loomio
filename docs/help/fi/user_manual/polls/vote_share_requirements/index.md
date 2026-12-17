@@ -1,20 +1,20 @@
 ---
 title: Ääniosuusvaatimukset
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: 562f6dc7e5a3b81c
-  eligible-voters-and-votes-cast: 1d5bfdaf52a810f2
+  introduction: 59fa7db70b8a8d2c
+  eligible-voters-and-votes-cast: 4b7e6bb5e34651e4
   different-vote-share-requirements: 765ca1a9e4e61f1c
-  detailed-example: c8bf82311c2e1fb4
+  detailed-example: 88ddf1a0b7697b25
 title_source: a654891ca817844e
 title_generated: 49e9c181193d6bed
 ---
@@ -29,15 +29,11 @@ Voit yhdistää ääniosuusvaatimukset [päätösvaltaisuuteen](/en/user_manual/
 
 Valitse ehdotuslomakkeessa vaihtoehdon vieressä oleva muokkauskuvake.
 
-![Muokkauskuvake Samaa mieltä -vaihtoehdon vieressä](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Äänestäjäoikeutetut ja annetut äänet
 
 Prosenttiosuus voi perustua joko **Annettuihin ääniin** tai **Äänestäjäoikeutettuihin**.
-
-![Valinta, perustuuko ääniosuusvaatimus annettuihin ääniin vai äänestäjäoikeutettuihin](./eligible-vs-cast.png)
 
 **Äänestäjäoikeutetut** tarkoittaa kaikkia, jotka voivat äänestää ehdotuksessa. **Annetut äänet** tarkoittaa vain jo annettuja ääniä.
 
@@ -67,16 +63,16 @@ Voit lisätä vaatimuksia myös [kyselymalliin](/en/user_manual/polls/poll_templ
 
 ## Yksityiskohtainen esimerkki
 
-Oatmilk-osuuskunta päättää, kokeileeko se palautettavia pulloja kuuden viikon ajan. Viidellä henkilöllä on äänestysoikeus.
+All Hands Sailing Club äänestää sääntömuutosehdotuksesta, jossa kauden 2026–27 vuosimaksuksi asetetaan 165 $ (perusmaksu) ja 75 $ (opiskelija- ja alennusmaksu). Viidellä toimikunnan jäsenellä on äänioikeus.
 
-Osuuskunnan toimintatapa edellyttää, että vähintään 75 prosenttia äänestäjäoikeutetuista on samaa mieltä. Jamie muokkaa ehdotuksen **Samaa mieltä** -vaihtoehtoa, ottaa sen ääniosuusvaatimuksen käyttöön ja asettaa sen arvoon **Vähintään 75 % äänestäjäoikeutetuista**.
+Seuran säännöt edellyttävät, että vähintään 75 prosenttia äänestäjäoikeutetuista on samaa mieltä. Ryan muokkaa ehdotuksen **Samaa mieltä** -vaihtoehtoa, ottaa sen ääniosuusvaatimuksen käyttöön ja asettaa sen arvoon **Vähintään 75 % äänestäjäoikeutetuista**.
 
-![Samaa mieltä -vaihtoehto, joka edellyttää vähintään 75 prosentin kannatusta äänestäjäoikeutetuilta](./agree-vote-option.png)
+![Samaa mieltä -vaihtoehto, joka edellyttää vähintään 75 prosentin kannatusta äänestäjäoikeutetuilta ja näyttää Äänestäjäoikeutetut- ja Annetut äänet -valitsimen](./agree-vote-option.png)
 
-Jamie asettaa myös 60 prosentin päätösvaltaisuusvaatimuksen. Jamie ja Samira äänestävät Samaa mieltä -vaihtoehtoa. Kaikki annetut äänet tukevat ehdotusta, mutta ne edustavat vain 40 prosenttia äänestäjäoikeutetuista, joten kumpikaan vaatimus ei täyty.
+Ryan asettaa myös 60 prosentin päätösvaltaisuusvaatimuksen. Ryan ja Jo äänestävät Samaa mieltä -vaihtoehtoa. Kaikki annetut äänet tukevat ehdotusta, mutta ne edustavat vain 40 prosenttia äänestäjäoikeutetuista, joten kumpikaan vaatimus ei täyty.
 
 ![Kaksi viidestä henkilöstä on äänestänyt Samaa mieltä -vaihtoehtoa, eikä kumpikaan vaatimus täyty](./first-vote-breakdown.png)
 
-Seuraavaksi Alex ja Morgan äänestävät Samaa mieltä -vaihtoehtoa ja Taylor Eri mieltä -vaihtoehtoa. Kaikki viisi henkilöä ovat äänestäneet, joten päätösvaltaisuusvaatimus täyttyy, ja neljä viidestä äänestäjäoikeutetusta on samaa mieltä. 80 prosentin kannatus ylittää 75 prosentin ääniosuusvaatimuksen, joten kummankin vaatimuksen kohdalla näkyy vihreä valintamerkki.
+Seuraavaksi Hannah ja Tessa äänestävät Samaa mieltä -vaihtoehtoa ja Liam Eri mieltä -vaihtoehtoa. Kaikki viisi henkilöä ovat äänestäneet, joten päätösvaltaisuusvaatimus täyttyy, ja neljä viidestä äänestäjäoikeutetusta on samaa mieltä. 80 prosentin kannatus ylittää 75 prosentin ääniosuusvaatimuksen, joten kummankin vaatimuksen kohdalla näkyy vihreä valintamerkki.
 
 ![Kaikki viisi henkilöä ovat äänestäneet, ja molemmat vaatimukset täyttyvät](./final-vote-breakdown.png)

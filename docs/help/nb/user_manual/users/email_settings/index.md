@@ -2,37 +2,37 @@
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: e91e3369f45f40a7
   two-ways-to-begin: 0d4a049a7867dc88
-  notifications-in-loomio: 448b025314d95074
+  notifications-in-loomio: 45bf8c8fc02c91a1
   catch-up: d99b18839cdb6ce9
-  choose-your-catch-up-schedule: ae76d863b72c29b3
+  choose-your-catch-up-schedule: f4e48d18a5357125
   mark-a-catch-up-as-read: 1d4aad321599644e
   group-and-thread-notification-settings: c05b6651ad77af8f
-  group-notification-settings: cfdfe055d9ee36c9
-  thread-notification-settings: 77248898532b0a17
+  group-notification-settings: 6c5b20c91645185c
+  thread-notification-settings: d49ae7eeb3a362f5
   email-delivery: 5fa9b8964416b6d6
   enable-mobile-notifications-with-web-push: 033e7f0cc67abf54
-  turn-off-external-notifications: a7ee8d20c6d117fb
+  turn-off-external-notifications: 720d90f0c5e08634
 title: Varsler
 title_source: 788011833a5a0f22
 title_generated: 927165dc79f4a730
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,7 +74,7 @@ Disse standardinnstillingene gjelder når du blir med i en gruppe. Tråder arver
 
 Velg bjelleikonet øverst til høyre for å åpne varslene dine i Loomio. Tallet på ikonet viser hvor mange uleste varsler du har.
 
-![](in_app_notifications.png)
+![Varselmenyen åpnet fra bjelleikonet i toppfeltet](in_app_notifications.png)
 
 Velg et varsel for å åpne den tilhørende diskusjonen eller avstemningen.
 
@@ -96,11 +96,9 @@ Loomio sender ingen oppsummerings-e-post når det ikke finnes varsler du ikke ha
 
 ### Velg hvor ofte du vil få oppsummeringen
 
-Åpne **Brukerinnstillinger** ved å velge navnet ditt i sidepanelet, og velg deretter **Varslingsinnstillinger** for å velge hvor ofte du får en oppsummerings-e-post.
+Åpne **Brukerinnstillinger** ved å velge navnet ditt i sidepanelet, og velg deretter **Varselinnstillinger** for å velge hvor ofte du får en oppsummerings-e-post.
 
-Lenken **Avslutt abonnement** i en oppsummerings-e-post lar deg endre eller stoppe oppsummerings-e-poster uten å logge inn. Logg inn i Loomio for å åpne hele siden med **Varslingsinnstillinger**.
-
-![Varslingsinnstillinger i brukermenyen](sidebar_notification_settings.png)
+Lenken **Avslutt abonnement** i en oppsummerings-e-post lar deg endre eller stoppe oppsummerings-e-poster uten å logge inn. Logg inn i Loomio for å åpne hele siden **Varselinnstillinger**.
 
 Nye kontoer starter med en daglig oppsummerings-e-post. Du kan velge mellom:
 
@@ -111,7 +109,7 @@ Nye kontoer starter med en daglig oppsummerings-e-post. Du kan velge mellom:
 
 Loomio sender oppsummerings-e-posten om morgenen i tidssonen som er angitt i profilen din.
 
-![Innstilling for hvor ofte oppsummerings-e-posten sendes](digest_email_setting.png)
+![Varselinnstillinger som viser nedtrekksmenyen for oppsummeringsplan og e-postinnstillinger per gruppe](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -131,35 +129,31 @@ Endre standardinnstillingene dine for nye grupper under **Brukerinnstillinger �
 
 <!-- translation-section: group-notification-settings -->
 
-### Varslingsinnstillinger for grupper
+### Varselinnstillinger for grupper
 
-Slik endrer du varslingsinnstillingen for en gruppe:
+Slik endrer du varselinnstillingen for en gruppe:
 
 1. Åpne gruppesiden.
-2. Åpne **Innstillinger** og velg **Varslingsinnstillinger**.
+2. Åpne **Innstillinger** og velg **Varselinnstillinger**.
 
-![Varslingsinnstillinger på en gruppeside](group_notifications.png)
-
-Velg **Bare oppsummering**, **Når du blir varslet** eller **All aktivitet**. Hvis oppsummerings-e-posten er satt til **Aldri**, erstattes **Bare oppsummering** med **Ingen e-postoppdateringer** eller **Ingen pushoppdateringer**.
+Velg **Bare oppsummering**, **Når jeg får et varsel** eller **All aktivitet**. Hvis oppsummerings-e-posten er satt til **Aldri**, erstattes **Bare oppsummering** med **Ingen e-postoppdateringer** eller **Ingen pushoppdateringer**.
 
 Velg **Bruk for alle grupper** for å bruke samme innstilling for alle gruppene dine.
 
-![Varslingsinnstillinger for grupper](group_notification_settings.png)
+![Varselinnstillinger for grupper](group_notification_settings.png)
 
 <!-- translation-section: thread-notification-settings -->
 
-### Varslingsinnstillinger for tråder
+### Varselinnstillinger for tråden
 
-Åpne varslingskontrollen i trådens sidepanel for å endre varslingsinnstillingene for en enkelt tråd.
+Åpne varselkontrollen i trådens sidepanel for å endre varselinnstillingene for en enkelt tråd.
 
-![Varslingskontrollen i en tråd](thread_subscribe.png)
+![Varselkontrollen i en tråd](thread_subscribe.png)
 
-![Varslingsinnstillinger for tråder](thread_notifications.png)
-
-Varslingsinnstillingene for tråder har de samme valgene: **Bare oppsummering**, **Når du blir varslet** og **All aktivitet**. En trådinnstilling overstyrer gruppeinnstillingen for den tråden.
+Varselinnstillinger for tråden bruker de samme valgene: **Bare oppsummering**, **Når jeg får et varsel** og **All aktivitet**. En trådinnstilling overstyrer gruppeinnstillingen for den tråden.
 
 > [!NOTE]
-> Endringer i **Varslingsinnstillinger for tråder** gjelder bare tråden du har åpen. Velg **Endre varsler for gruppen** for å endre innstillingen som gruppens andre tråder arver.
+> Endringer i **Varselinnstillinger for tråden** gjelder bare tråden du har åpen. Velg **Endre varsler for gruppen** for å endre innstillingen som gruppens andre tråder arver.
 
 <!-- translation-section: email-delivery -->
 
@@ -203,8 +197,4 @@ Når push er aktivert i minst én nettleser, kan du velge **E-post**, **Push** e
 
 ## Slå av eksterne varsler
 
-Åpne **Brukerinnstillinger → Varslingsinnstillinger** for å stoppe e-post og pushvarsler om aktivitet i grupper og tråder. Sett oppsummerings-e-posten til **Aldri**, og velg deretter **Ingen e-postoppdateringer** og **Ingen pushoppdateringer**. Varsler og aktivitet er fortsatt tilgjengelige når du åpner Loomio.
-
-![Sett oppsummerings-e-posten til Aldri](turn_off_all_emails_1.png)
-
-![Slå av oppdateringer for grupper](turn_off_all_emails_2.png)
+Åpne **Brukerinnstillinger → Varselinnstillinger** for å stoppe e-post- og pushvarsler om aktivitet i grupper og tråder. Sett oppsummerings-e-posten til **Aldri**, og velg deretter **Ingen e-postoppdateringer** og **Ingen pushoppdateringer**. Varsler og aktivitet er fortsatt tilgjengelige når du åpner Loomio.

@@ -1,12 +1,12 @@
 ---
 title: Kyselyt
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: bb0465cae5539f65
+  introduction: 924df0228c017f57
   simple-poll: 952f8e7879e9821f
   score-poll: c79a526a798d88c8
   dot-vote: 319ecff41a7d837f
@@ -30,6 +30,8 @@ title_generated: dbda99a26349e313
 # Kyselyt
 
 Kyselyillä kerätään valintoja, pisteytyksiä, pistejakoja, etusijajärjestyksiä, tietoja sopivista ajankohdista tai vaaliääniä. Valitse äänestystapa sen perusteella, mitä osallistujien tarvitsee ilmaista ja miten aiot käyttää tulosta. Käytä [ehdotusta](/en/user_manual/polls/proposals/), kun osallistujien pitää ottaa kantaa väittämään tai toimintatapaan.
+
+![Mallivalitsimen Kyselyt-välilehti, jossa näkyvät Valinta, Pisteytys, Pistejako, Järjestys, Aikakysely, Tapahtuma ja STV-vaalit](poll_templates_list.png)
 
 | Mitä haluat tehdä | Äänestystapa | Miten tulos muodostuu |
 | --- | --- | --- |

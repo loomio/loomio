@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 962e69f090ca0471
-  application-translation: 915b96edce0a426f
-  content-translation: 49193ff02b91cd94
-  automatic-translation: fadc871ec672da73
+  application-translation: 27604a461dd2b7c9
+  content-translation: e9efe35dc7465ec1
+  automatic-translation: d83664861e0d3d85
 generated:
   introduction: 47daddab14366a32
-  application-translation: 60d0a358e6a49447
-  content-translation: 0f788551cdaa6a3f
-  automatic-translation: '0811a131165c268d'
+  application-translation: cfa4a4375a43cdf5
+  content-translation: e0ddc0c966d28035
+  automatic-translation: 19009e87d93b433d
 title: Språk och översättning
 title_source: 9fd7f67efecb7288
 title_generated: d196672408910566
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/translation/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ translated:
 
 Loomio känner av vilket språk din webbläsare föredrar. För att välja ett annat språk, öppna **Redigera profil** och välj språk där.
 
-![Ändra språket du föredrar](change_language.png)
+![Rullgardinsmenyn Språk och kryssrutan för automatisk översättning av innehåll på sidan Redigera profil](change_language.png)
 
 <!-- translation-section: content-translation -->
 
@@ -43,7 +43,7 @@ När någon i din grupp skriver ett meddelande på ett annat språk än det du f
 
 Den översatta texten ersätter originaltexten i diskussionen. Välj **original** för att visa originaltexten igen.
 
-![En kommentar översatt från spanska till engelska](content_translated.png)
+![En översatt kommentar där knappen Original visas](content_translated.png)
 
 Loomio använder Google Översätt för att översätta innehåll när du begär det.
 
@@ -52,5 +52,3 @@ Loomio använder Google Översätt för att översätta innehåll när du begär
 ## Automatisk översättning
 
 För att översätta diskussioner, kommentarer och förslag automatiskt, öppna **Redigera profil** och aktivera **Översätt innehåll till mitt språk automatiskt**. Loomio översätter innehåll till det språk du har valt i din profil.
-
-![Inställningen för automatisk översättning av innehåll på sidan Redigera profil](automatic_translation.png)

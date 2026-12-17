@@ -1,28 +1,28 @@
 ---
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: 85d88cb0c866a629
-  new-discussion: 3d6125a8d4552339
+  new-discussion: e0682212ac8e268a
   group: 0b31c94d55822794
-  invite-and-notify: e4aaaaa2d808c2e5
+  invite-and-notify: d278aaec6287c4e3
   tags: c7f8e3446bf73f70
   title: 9c7a11386996c6ad
   context: 13984e7aedd624fa
 title: Rozpocznij dyskusję
 title_source: 7373febfac25054c
 title_generated: 0c926cf75c2164a0
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,9 +41,9 @@ Wybierz **Nowy wątek** na stronie swojej grupy lub dowolnej podgrupy.
 
 Loomio wyświetli [szablony dyskusji](/en/user_manual/discussions/templates/) twojej grupy. Wybierz szablon lub **Pusty szablon**, aby otworzyć formularz dyskusji.
 
-![Przycisk Nowy wątek na stronie Oatmilk Cooperative](new-discussion-button.png)
+![Przycisk Nowy wątek na stronie All Hands Sailing Club](new-discussion-button.png)
 
-![Formularz rozpoczynania dyskusji o planowaniu testu butelek zwrotnych](new-discussion-example.png)
+![Formularz rozpoczynania dyskusji o planowaniu grafiku wolontariuszy i planu bezpieczeństwa na wiosenne regaty](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -62,17 +62,9 @@ Pole **Zaproś** określa, kto otrzyma powiadomienie od razu po rozpoczęciu dys
 
 Członkowie grupy mogą zobaczyć dyskusję w swojej grupie, nawet jeśli ich nie powiadomisz. Dodanie członka grupy do pola **Zaproś** powoduje wysłanie mu powiadomienia w Loomio i e-mailem.
 
-Wybierz grupę, aby powiadomić wszystkich jej członków, lub rozwiń grupę, aby wybrać poszczególnych członków. Wybierz **×** obok imienia i nazwiska, aby pominąć tę osobę.
+Wybierz grupę, aby powiadomić wszystkich jej członków, lub rozwiń grupę, aby wybrać poszczególnych członków. Wybierz **×** obok imienia i nazwiska, aby pominąć tę osobę. Możesz też wpisać imię lub nazwisko członka, aby go wybrać, albo wpisać adres e-mail, aby zaprosić gościa. Gość może zobaczyć ten wątek i w nim uczestniczyć, ale nie ma dostępu do innych prywatnych dyskusji w grupie bez zaproszenia.
 
-![Rozwinięte pole Zaproś z listą poszczególnych odbiorców](../notifying_people/thread_notification.png)
-
-Zacznij wpisywać imię lub nazwisko członka i wybierz go z listy.
-
-![Wyszukiwanie osoby o imieniu i nazwisku Samira Patel w polu Zaproś](../notifying_people/thread_notify_user.png)
-
-Wpisz adres e-mail, aby zaprosić gościa. Gość może zobaczyć ten wątek i w nim uczestniczyć, ale nie ma dostępu do innych prywatnych dyskusji w grupie bez zaproszenia.
-
-![Dodawanie adresu e-mail gościa w polu Zaproś](../notifying_people/thread_notify_email.png)
+![Rozwinięte pole Zaproś z listą poszczególnych członków klubu podczas wpisywania adresu e-mail zewnętrznego gościa](../notifying_people/thread_notification.png)
 
 Możesz też rozpocząć dyskusję bez powiadamiania kogokolwiek. Członkowie grupy nadal mogą znaleźć ją w Loomio i zobaczyć ją w e-mailu z podsumowaniem, zależnie od swoich ustawień powiadomień.
 

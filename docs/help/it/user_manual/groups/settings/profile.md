@@ -1,18 +1,18 @@
 ---
 title: Profilo
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: bc832e5ce92331ad
+  introduction: 59e3912865a15379
   description: 576d73262517155d
   cover-image-and-logo: b8a0c0160e1f03a2
   name: 10d671512c0604b8
@@ -25,7 +25,7 @@ title_generated: 056365107c10185a
 
 # Profilo del gruppo
 
-La scheda Profilo determina come il tuo gruppo viene identificato e presentato. Nella pagina del gruppo, apri **Configurazione**, seleziona **Modifica le impostazioni del gruppo** e scegli **Profilo**.
+La pagina Profilo determina come il tuo gruppo viene identificato e presentato. Nella pagina del gruppo, apri **Configurazione** e scegli **Profilo**.
 
 ![Impostazioni del profilo del gruppo](group_profile.png)
 

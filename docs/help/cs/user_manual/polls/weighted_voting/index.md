@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 7e901ae76d30ea6d
   set-members-vote-weights: 34b49428058d247b
-  use-weighted-voting-in-a-poll: 0c4a828f53efeea6
-  results: ad252bdfef2afe4a
+  use-weighted-voting-in-a-poll: cab7e7a9d4e4f9fa
+  results: b7f16518da6ccdca
 title: Vážené hlasování
 title_source: 0b971991dfcacbab
 title_generated: e3c8d29b358800f5
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -53,9 +53,7 @@ Vážené hlasování funguje s těmito typy anket: [Návrh](/en/user_manual/pol
 
 V jedné anketě nelze současně používat vážené hlasování a [anonymní hlasování](/en/user_manual/polls/anonymous_voting).
 
-Pokud chceš změnit váhu hlasu jednoho hlasujícího, vyber **Spravovat hlasující** a pak vyber váhu vedle jeho jména. Pokud chceš změnit váhy všech hlasujících, vyber **Nastavit všechny váhy hlasů**. Můžeš zkopírovat váhu hlasu každého člena ze skupiny nebo všem přiřadit stejnou hodnotu. Hlasující, kteří nejsou členy skupiny, dostanou váhu hlasu `1`.
-
-![Tlačítko Spravovat hlasující v anketě](poll-manage-voters.png)
+Pokud chceš změnit váhu hlasu jednoho hlasujícího, vyber **Spravovat hlasující** a pak vyber váhu vedle jeho jména. Pokud chceš změnit váhy všech hlasujících, vyber **Nastavit všechny váhy hlasu**. Můžeš zkopírovat váhu hlasu každého člena ze skupiny nebo všem přiřadit stejnou hodnotu. Hlasující, kteří nejsou členy skupiny, dostanou váhu hlasu `1`.
 
 ![Hlasující v anketě s individuálními vahami hlasů](poll-voter-weights.png)
 
@@ -70,11 +68,11 @@ Výsledky zobrazují vedle sebe běžné a vážené součty:
 
 Graf zobrazuje vážený výsledek. Pokud chceš v grafu zobrazit jiný sloupec, vyber jeho záhlaví. Každý, kdo vidí hlasy, vidí i váhu hlasu každého hlasujícího.
 
-U anket typu Návrh a Výběr zobrazuje řádek **Nehlasovali** ve sloupci **Hlasy** počet zbývajících hlasujících a ve sloupci **Vážené hlasy** zbývající váhu hlasů. Tyto sloupce a sloupec **% celkové oprávněné váhy hlasů** zahrnují do grafu i lidi, kteří ještě nehlasovali. Sloupec **% odevzdané váhy hlasů** ponechává řádek **Nehlasovali** prázdný a do grafu ho nezahrnuje.
+U anket typu Návrh a Výběr zobrazuje řádek **Nehlasovali** ve sloupci **Hlasy** počet zbývajících hlasujících a ve sloupci **Vážené hlasy** zbývající váhu hlasů. Tyto sloupce a sloupec **% váhy oprávněných hlasů** zahrnují do grafu i lidi, kteří ještě nehlasovali. Sloupec **% váhy odevzdaných hlasů** ponechává řádek **Nehlasovali** prázdný a do grafu ho nezahrnuje.
 
 Váhy hlasů se uplatňují také u [kvóra](/en/user_manual/polls/quorum) a [požadavků na podíl hlasů](/en/user_manual/polls/vote_share_requirements).
 
-V příkladu níže Jamie hlasuje **Souhlasím** s váhou hlasu `2`. Tři lidé hlasují **Nesouhlasím** s vahami hlasů `1`, `0` a `0`. Dva lidé s vahami hlasů `2` a `1` ještě nehlasovali.
+V příkladu níže Mateo hlasuje **Souhlasím** s váhou hlasu `2`. Tři lidé hlasují **Nesouhlasím** s vahami hlasů `1`, `0` a `0`. Dva lidé s vahami hlasů `2` a `1` ještě nehlasovali.
 
 Možnost Souhlasím získala jeden ze čtyř odevzdaných hlasů, ale dvě třetiny odevzdané váhy hlasů. Hlasování se zúčastnila polovina celkové oprávněné váhy hlasů, takže kvóra 60 % nebylo dosaženo.
 

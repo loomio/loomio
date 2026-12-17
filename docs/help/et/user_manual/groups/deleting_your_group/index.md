@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: 193252810e580eb5
+  introduction: 72cf0ab07bc11090
   group-data-is-permanently-deleted-after-90-days: b80a19568d77d050
 title: Grupi kustutamine
 title_source: 9a0868f49f1262ea
 title_generated: bc163efd06c2bfd4
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,11 +25,9 @@ Enne grupi kustutamist [ekspordi grupi andmed](/en/user_manual/groups/data_expor
 
 Grupi kustutamiseks ava grupi lehel **Seaded** ja vali **Kustuta grupp**.
 
-![Grupi kustutamise tegevus Oatmilk Cooperative'i seadete lehel](group_delete_group.png)
-
 Kustutamise kinnitamiseks sisesta grupi tunnus.
 
-![Kinnitusvorm, mis nõuab Oatmilk Cooperative'i tunnust](group_delete_group_confirm.png)
+![Kinnitusvorm, mis nõuab All Hands Sailing Clubi tunnust](group_delete_group_confirm.png)
 
 Kui kinnitad kustutamise:
 

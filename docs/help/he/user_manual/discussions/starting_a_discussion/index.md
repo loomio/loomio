@@ -1,30 +1,28 @@
 ---
 title: פתיחת דיון
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: 6ddf04f5d699d5c0
-  new-discussion: 109d460ec853b932
+  new-discussion: 8a60652ffd4bbb2e
   group: 269171a69469ba0f
-  invite-and-notify: ab7a51dc78b71633
+  invite-and-notify: a83fd48034a20b0a
   tags: cf6a09b146d96a4b
   title: c68125c80507411c
   context: 0cb946b9c637d07d
 title_source: 7373febfac25054c
 title_generated: 29dd27187652bdc2
-needs_review:
-  new-discussion: use "בחירה" instead of "לבחור" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -39,13 +37,13 @@ needs_review:
 
 ## פתיחת דיון חדש
 
-יש לבחור באפשרות **שרשור חדש** בדף הקבוצה או בדף של כל תת־קבוצה.
+יש ללחוץ על **שרשור חדש** בדף הקבוצה או בדף של כל תת־קבוצה.
 
 Loomio מציג את [תבניות הדיון](/en/user_manual/discussions/templates/) של הקבוצה. בחירה בתבנית או באפשרות **תבנית ריקה** פותחת את טופס הדיון.
 
-![כפתור שרשור חדש בדף קואופרטיב Oatmilk](new-discussion-button.png)
+![כפתור שרשור חדש בדף של All Hands Sailing Club](new-discussion-button.png)
 
-![טופס פתיחת דיון לתכנון ניסוי בבקבוקים להחזרה](new-discussion-example.png)
+![טופס פתיחת דיון לתכנון רשימת המתנדבים ותוכנית הבטיחות של משט האביב](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -64,17 +62,9 @@ Loomio מציג את [תבניות הדיון](/en/user_manual/discussions/templ
 
 חברי הקבוצה יכולים לראות דיון בקבוצה שלהם גם ללא קבלת התראה. הוספת חבר קבוצה לשדה **הזמן** שולחת אליו התראה ב־Loomio ובמייל.
 
-יש לבחור קבוצה כדי לשלוח התראה לכל חבריה, או להרחיב את הקבוצה לבחירת חברים מסוימים. יש לבחור בסימן **×** לצד שם כדי להסיר את האדם מרשימת הנמענים להתראה.
+יש לבחור קבוצה כדי לשלוח התראה לכל חבריה, או להרחיב את הקבוצה לבחירת חברים מסוימים. יש לבחור בסימן **×** לצד שם כדי להסיר את האדם מרשימת הנמענים להתראה. ניתן גם להקליד שם של חבר קבוצה כדי לבחור בו, או להזין כתובת מייל כדי להזמין אורח. אורח יכול לראות את השרשור הזה ולהשתתף בו, אך אינו יכול לראות דיונים פרטיים אחרים בקבוצה ללא הזמנה.
 
-![השדה הזמן מורחב להצגת נמענים בודדים](../notifying_people/thread_notification.png)
-
-יש להתחיל להקליד שם של חבר קבוצה ולבחור אותו מהרשימה.
-
-![חיפוש סמירה פאטל בשדה הזמן](../notifying_people/thread_notify_user.png)
-
-יש להזין כתובת מייל כדי להזמין אורח. אורח יכול לראות את השרשור הזה ולהשתתף בו, אך אינו יכול לראות דיונים פרטיים אחרים בקבוצה ללא הזמנה.
-
-![הוספת כתובת מייל של אורח לשדה הזמן](../notifying_people/thread_notify_email.png)
+![השדה הזמן מורחב להצגת חברי מועדון בודדים בעת הקלדת כתובת מייל של אורח חיצוני](../notifying_people/thread_notification.png)
 
 ניתן גם לפתוח דיון ללא שליחת התראות. חברי הקבוצה עדיין יכולים למצוא אותו ב־Loomio, והוא עשוי להופיע במייל העדכונים שלהם, בהתאם להגדרות ההתראות שלהם.
 

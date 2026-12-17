@@ -1,16 +1,16 @@
 ---
 title: Modèles de discussion
-source_revision: ed9bb14d3a2615f971328eaec7270d148ac67789
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-01'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   manage-the-template-list: 9a4957687be2b34d
   share-templates-between-groups: 2bff30bad2a0eb4a
@@ -20,10 +20,10 @@ sections:
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
 generated:
   introduction: 187a2e572ccfb339
-  how-templates-are-used: db5b15b1e79e3885
-  choose-who-is-notified-by-default: 124aa359d558dc1b
-  template-settings: e75d66209522f1b7
-  example-bottle-trial-review: '07495be8434faba4'
+  how-templates-are-used: 92cdd83937317ab7
+  choose-who-is-notified-by-default: edad5ec6a5dd6bed
+  template-settings: 94b5dc54c28ba774
+  example-bottle-trial-review: 973a649ef17c5529
   create-a-template: 27c009c5f4013f5d
   manage-the-template-list: 5171165d289de886
   share-templates-between-groups: 159a36eedbce353a
@@ -55,7 +55,7 @@ Les modèles conviennent aux processus que votre groupe répète, comme les bila
 4. L’aide du modèle apparaît en haut du formulaire pour guider le membre.
 5. Le membre modifie le titre, le contexte, les tags et la liste des personnes invitées, puis sélectionne **Lancer une discussion**.
 
-![](list.png)
+![Liste des modèles de discussion du groupe affichant le modèle Demande de financement de régate](list.png)
 
 La modification d’un modèle ne concerne que les discussions lancées après cette modification. Les discussions déjà lancées à partir de ce modèle conservent leur contenu et leurs paramètres.
 
@@ -70,7 +70,7 @@ Le paramètre **Inviter** détermine qui le formulaire de nouvelle discussion in
 
 Les modèles intégrés à Loomio, y compris **Modèle vierge**, utilisent **Tout le monde dans le groupe**. Si votre groupe ne souhaite pas que chaque nouvelle discussion envoie une notification à tous les membres, modifiez les modèles qu’il utilise et réglez **Inviter** sur **Aucun**.
 
-![](use.png)
+![Formulaire de nouvelle discussion prérempli à partir du modèle Demande de financement de régate](use.png)
 
 L’auteur peut toujours modifier la liste des personnes invitées avant de lancer la discussion. Il peut retirer le groupe pour ne notifier personne, ou ajouter des personnes précises à la place. Ce paramètre concerne uniquement les notifications. Les membres du groupe peuvent toujours trouver et lire la discussion dans le groupe, quelle que soit l’option choisie.
 
@@ -82,7 +82,7 @@ Le groupe n’est ajouté à la liste des personnes invitées que si l’auteur 
 
 Les administrateurs du groupe peuvent modifier un modèle depuis le menu d’actions situé à côté de celui-ci dans la liste des modèles. Le formulaire comprend les paramètres suivants :
 
-![](form.png)
+![Formulaire des paramètres du modèle de discussion pour Demande de financement de régate](form.png)
 
 - **Titre du modèle** : le nom court affiché dans la liste des modèles.
 - **Sous-titre du modèle** : une ligne expliquant quand utiliser le modèle.
@@ -102,9 +102,9 @@ Utilisez un titre par défaut uniquement s’il reste pertinent pour chaque disc
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Exemple : bilan de l’essai de bouteilles consignées
+## Exemple : demande de financement de régate
 
-Oatmilk Cooperative fait le bilan de son essai de bouteilles consignées après chaque cycle. Son modèle s’intitule « Bilan de l’essai de bouteilles consignées » et comporte un titre par défaut. Il ajoute le tag « Essai de bouteilles consignées ». Son contexte demande aux membres de lire le rapport hebdomadaire et d’examiner les taux de retour, les relevés de lavage, les retours des cafés et les coûts de transport. Il recommande une prise de température suivie d’un sondage de Consentement.
+All Hands Sailing Club utilise un modèle standard chaque fois qu’une flotte demande un financement de régate. Son modèle s’intitule « Demande de financement de régate » et comporte un titre par défaut. Il ajoute le tag « Régate et financement ». Son contexte comprend un tableau récapitulatif du budget et demande une vérification des réserves par le trésorier avant le vote. Il recommande une prise de température suivie d’un sondage de Consentement.
 
 Ce processus se prête à un modèle, car l’objectif et les éléments à examiner restent les mêmes à chaque cycle. Seules les observations et les décisions changent.
 

@@ -1,26 +1,26 @@
 ---
 title: Совет
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/advice/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 8dc34b3e25e4b55f
   when-to-use-advice: d98ed1affd9abbd3
-  example-choose-a-washing-supplier: d7d3c4402b975296
-  set-up-the-proposal: e93938cfa0895f27
-  vote: e076d476b50d1445
-  read-the-results: 937eff4c74abcc79
-  share-an-outcome: 1f762148d1f18b1d
+  example-choose-a-washing-supplier: c7aefa08eb787354
+  set-up-the-proposal: 4f3bdc3adc5fdbc2
+  vote: f36bc7b9a2cc5ea6
+  read-the-results: a9bffb22e03729ff
+  share-an-outcome: 505028b56f490626
 generated:
   introduction: 202e674631bce46d
   when-to-use-advice: dbd4222f1c025684
-  example-choose-a-washing-supplier: 55f52eef4bd25c09
-  set-up-the-proposal: 33eac450f46b43ba
-  vote: be6dbca130af34b1
-  read-the-results: 87e60e597150da35
-  share-an-outcome: d5ed3e7f9a97e195
+  example-choose-a-washing-supplier: fe04cccc55213297
+  set-up-the-proposal: 566a7b816e86b3c5
+  vote: 49896826be32a086
+  read-the-results: cb826570668ce816
+  share-an-outcome: 5d6c8c24dccde89f
 title_source: 305f5e5463e18d7f
 title_generated: 92da565684465956
 ---
@@ -43,9 +43,9 @@ title_generated: 92da565684465956
 
 <!-- translation-section: example-choose-a-washing-supplier -->
 
-## Пример: выбор поставщика услуг мойки
+## Пример: выбор судового механика
 
-Руководитель операционной деятельности кооператива Oatmilk должен выбрать поставщика услуг мойки. Он запрашивает советы о производительности, соблюдении требований безопасности пищевых продуктов, расходе воды, времени реагирования на запросы и поддержке.
+Ответственный за безопасность и эллинг парусного клуба All Hands Sailing Club должен выбрать судового механика для обслуживания подвесных моторов спасательных лодок RIB перед зимой. Он запрашивает советы о сроках выполнения работ, гарантийном покрытии, наличии запчастей и почасовых ставках.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ title_generated: 92da565684465956
 
 Опишите решение, укажите, кто отвечает за его принятие, и добавьте информацию, необходимую участникам. Пригласите людей, которых затронет решение или которые обладают соответствующими знаниями. Варианты по умолчанию позволяют дать совет или воздержаться.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Проголосуйте
 
 Участники выбирают **Совет** и дают конкретную рекомендацию, указывают риск, задают вопрос или делятся опытом по теме. Они могут воздержаться, если им нечего добавить по существу.
 
-![](../proposal_advice_voting.png)
+![Форма голосования предложения типа «Совет», в которой участников клуба спрашивают о судовых механиках для подвесных моторов спасательных лодок RIB](../proposal_advice_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ title_generated: 92da565684465956
 
 Диаграмма показывает, кто ответил, но основное содержание предложения типа «Совет» находится в причинах выбора. Обратите внимание на ограничения, совпадающие мнения и противоречащие друг другу рекомендации. Самый распространённый ответ сам по себе не определяет решение.
 
-![](../proposal_advice_results.png)
+![Результаты предложения типа «Совет» с письменными рекомендациями от шкиперов клуба, казначея и главного тренера](../proposal_advice_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Опубликуйте вывод
 
 Когда предложение закрывается, ответственный за решение публикует вывод. В нём указано, какое решение принято и как на него повлияли советы. О том, как используются выводы, читайте на странице [Опубликуйте вывод](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Вывод с указанием выбранного поставщика и советов, которые были учтены](outcome.png)

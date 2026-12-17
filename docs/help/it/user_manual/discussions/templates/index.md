@@ -1,16 +1,16 @@
 ---
 title: Modelli di discussione
-source_revision: ed9bb14d3a2615f971328eaec7270d148ac67789
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-01'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   manage-the-template-list: 9a4957687be2b34d
   share-templates-between-groups: 2bff30bad2a0eb4a
@@ -20,10 +20,10 @@ sections:
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
 generated:
   introduction: 99c0d868c6f66383
-  how-templates-are-used: ce39b24829dd3e38
-  choose-who-is-notified-by-default: ff962121c0f764c6
-  template-settings: 6b5dd4ed77b29e5d
-  example-bottle-trial-review: 589d545faca4e8ef
+  how-templates-are-used: 7c19406be1d8e547
+  choose-who-is-notified-by-default: 8b15a9fa96ced887
+  template-settings: 4a377e20226e218b
+  example-bottle-trial-review: d3d45dcf8557b911
   create-a-template: 2c97964c3151dbca
   manage-the-template-list: dea7c70a5be3627b
   share-templates-between-groups: b7a681dd8e122175
@@ -55,7 +55,7 @@ I modelli sono utili per i processi che il tuo gruppo ripete, come le revisioni 
 4. Le istruzioni del modello compaiono nella parte superiore del modulo come guida.
 5. Il membro modifica il titolo, il contesto, i tag e l'elenco degli invitati, poi seleziona **Inizia la discussione**.
 
-![](list.png)
+![Elenco dei modelli di discussione del gruppo che mostra il modello Richiesta di finanziamento per la regata](list.png)
 
 La modifica di un modello riguarda solo le discussioni avviate dopo la modifica. Le discussioni già avviate da quel modello mantengono i propri contenuti e le proprie impostazioni.
 
@@ -70,7 +70,7 @@ L'impostazione **Invita** determina chi viene invitato per impostazione predefin
 
 I modelli integrati di Loomio, incluso **Modello vuoto**, usano **Tutti nel gruppo**. Se il tuo gruppo non vuole che ogni nuova discussione invii una notifica a tutti i membri, modifica i modelli che il gruppo usa e imposta **Invita** su **Nessuno**.
 
-![](use.png)
+![Modulo per la nuova discussione precompilato dal modello Richiesta di finanziamento per la regata](use.png)
 
 L'autore può sempre modificare l'elenco degli invitati prima di avviare la discussione. Può rimuovere il gruppo per non avvisare nessuno oppure aggiungere persone specifiche. Questa impostazione riguarda solo le notifiche. I membri del gruppo possono comunque trovare e leggere la discussione nel gruppo, qualunque opzione tu scelga.
 
@@ -82,7 +82,7 @@ Il gruppo viene aggiunto all'elenco degli invitati solo quando l'autore ha il pe
 
 Gli amministratori del gruppo possono modificare un modello dal menu delle azioni accanto al modello nell'elenco. Il modulo contiene queste impostazioni:
 
-![](form.png)
+![Modulo delle impostazioni del modello di discussione per Richiesta di finanziamento per la regata](form.png)
 
 - **Titolo del modello**: il nome breve mostrato nell'elenco dei modelli.
 - **Sottotitolo del modello**: una riga che spiega quando usare il modello.
@@ -102,9 +102,9 @@ Usa un titolo predefinito solo quando resterà appropriato. Altrimenti, scrivi u
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Esempio: revisione della sperimentazione delle bottiglie a rendere
+## Esempio: richiesta di finanziamento per la regata
 
-Oatmilk Cooperative esamina la propria sperimentazione delle bottiglie a rendere dopo ogni ciclo. Il suo modello si intitola "Revisione della sperimentazione delle bottiglie a rendere" e ha un titolo predefinito. Aggiunge il tag "Sperimentazione delle bottiglie a rendere". Il contesto chiede ai membri di leggere il rapporto settimanale e considerare i tassi di restituzione, i registri dei lavaggi, i riscontri dei bar e i costi di trasporto. Suggerisce una verifica delle opinioni seguita da Consenso.
+All Hands Sailing Club usa un modello standard ogni volta che una flotta richiede un finanziamento per una regata. Il modello si intitola "Richiesta di finanziamento per la regata" e ha un titolo predefinito. Aggiunge il tag "Regate e finanziamenti". Il contesto include una tabella riepilogativa del budget e richiede una verifica delle riserve da parte del tesoriere prima della votazione. Suggerisce una verifica delle opinioni seguita da Consenso.
 
 Questo funziona come modello perché lo scopo e i dati da esaminare restano gli stessi a ogni ciclo. Cambiano solo le osservazioni e le decisioni.
 

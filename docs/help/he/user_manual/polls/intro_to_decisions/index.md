@@ -1,10 +1,10 @@
 ---
 title: הצעות וסקרים
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: b302816fe97258ad
   find-the-right-help: eb70d02b90d39734
@@ -27,14 +27,14 @@ generated:
   polls: 7b9bb76028c45e33
   start-a-proposal-or-poll: 900753a7ab87d9b6
   choose-whether-to-use-a-discussion: 9ca9785b04823971
-  in-a-discussion: 8430e3d521098b9d
-  without-a-discussion: 74772c639b6ab35c
+  in-a-discussion: 23cd846828bc584b
+  without-a-discussion: 65f75e2b3483166c
   what-happens-next: f7fbf44c0b07952b
   1-create-it: 47b24347f3e5f216
   2-voting-opens: 1f15771592c03a11
   3-people-vote: 698c32c245363045
   4-it-closes: 7bab7fdafb081696
-  5-share-an-outcome: 741710df0fe5b687
+  5-share-an-outcome: ed2086420d6cd340
 title_source: d45b4ba3cb7a27cb
 title_generated: ae9ae909d9ac36c6
 needs_review:
@@ -106,9 +106,9 @@ needs_review:
 
 ### בתוך דיון
 
-יש לפתוח את הדיון, לגלול לאזור התשובות, ללחוץ על **התחל הצבעה** ולבצע בחירה של תבנית.
+יש לפתוח את הדיון, לגלול לאזור התשובות, לבחור **התחל הצבעה** ולבחור תבנית.
 
-![](process_run.png)
+![חלונית התחל הצבעה בתוך דיון המציגה תבניות של הצעות וסקרים](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -116,7 +116,7 @@ needs_review:
 
 יש לפתוח את הלשונית **סקרים** בעמוד הקבוצה, לבחור **סקר חדש** ולבחור תבנית.
 
-![](standalone_poll.png)
+![הלשונית סקרים של All Hands Sailing Club עם הדגשה על הכפתור סקר חדש](standalone_poll.png)
 
 אם יוצרים דיון וסקר בו־זמנית רק כדי לקיים הצבעה, יש להימנע משליחת שתי התראות לאותם אנשים. ניתן לפתוח את הדיון ללא שליחת התראה ולהשתמש בהזמנה לסקר, או לקיים את הסקר ללא דיון.
 
@@ -158,12 +158,8 @@ needs_review:
 
 ### 5. שיתוף מסקנה
 
-לאחר סגירת הסקר, Loomio מבקש ממנהלי השרשור לשתף מסקנה.
+לאחר סגירת הסקר, Loomio מבקש ממנהלי השרשור לשתף מסקנה. המסקנה מציינת מה הוחלט ומה יקרה בהמשך. היא מופיעה מעל התוצאות, כך שהיא הדבר הראשון שקוראים. בעת פרסום המסקנה, ניתן לשלוח הודעה לאנשים — הם מקבלים דוא״ל הכולל את התוצאות ואת המסקנה.
 
-![הבקשה להזין מסקנה לאחר סגירת הצעה](outcome_prompt.png)
+ניתן גם להגדיר **תאריך ביקורת** כדי ש־Loomio ישלח תזכורת לבחון את ההחלטה בתאריך זה.
 
-המסקנה מציינת מה הוחלט ומה יקרה בהמשך. היא מופיעה מעל התוצאות, כך שהיא הדבר הראשון שקוראים. בעת פרסום המסקנה, ניתן לשלוח הודעה לאנשים. ההודעה נשלחת בדוא״ל וכוללת את התוצאות ואת המסקנה.
-
-ניתן גם להגדיר **תאריך ביקורת**. בתאריך זה, Loomio שולח תזכורת לבחון את ההחלטה.
-
-![מסקנה שפורסמה עם תאריך ביקורת](outcome_published.png)
+![מסקנה שפורסמה עבור Winter Safety and Racing Protocol עם תאריך ביקורת](outcome_published.png)

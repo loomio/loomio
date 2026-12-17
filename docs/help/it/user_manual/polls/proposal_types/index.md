@@ -1,12 +1,12 @@
 ---
 title: Sondaggi
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: b002ceda80bf77d5
+  introduction: de8a563aad261af1
   simple-poll: cc974bb713928c12
   score-poll: a369d2e190f28ab5
   dot-vote: 5f038bd78910cc3e
@@ -30,6 +30,8 @@ title_generated: e1d0c21cbf573222
 # Sondaggi
 
 I sondaggi raccolgono scelte, punteggi, ripartizioni, classifiche, disponibilità o voti elettorali. Scegli il metodo di voto in base a ciò che i partecipanti devono esprimere e a come intendi usare il risultato. Usa una [proposta](/en/user_manual/polls/proposals/) quando le persone devono esprimersi su un'affermazione o una linea d'azione.
+
+![La scheda Sondaggi del selettore di modelli che mostra Scelta, Punteggio, Ripartizione, Classifica, Sondaggio appuntamento, Evento ed Elezione STV](poll_templates_list.png)
 
 | Cosa vuoi fare | Metodo | Come funziona il risultato |
 | --- | --- | --- |

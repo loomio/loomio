@@ -2,38 +2,38 @@
 sections:
   introduction: 6faf3959a24d633a
   create-a-poll-template: 0fafc6275b6c9153
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  edit-a-default-template: 6f1e7050d20ed373
-  configure-the-template: 5fdb36299dd771b8
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  edit-a-default-template: 1b5ee9581264bcc9
+  configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
+  manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
   introduction: a8d281b9b4640afb
   create-a-poll-template: 6626ce903142565d
-  save-a-poll-as-a-template: 2c055778a88a8ac3
-  start-a-new-template: 53c741e3eeb94601
-  edit-a-default-template: 21de44e7de0b6161
-  configure-the-template: bf4046b9f09daf8c
+  save-a-poll-as-a-template: f73a43c20f10ae75
+  start-a-new-template: 72d25e2f7c5e0651
+  edit-a-default-template: 0f2f8272f6e1e5ec
+  configure-the-template: a2552fc7cb97c709
   template-title-subtitle-and-help: 45fb44f4597d4c42
   voting-method: 49fbe47dcaecc712
   example-title-details-and-tags: 1747f81d6f49577a
-  response-options: ed14d9c148459a42
+  response-options: a4d14f927514daab
   duration-and-settings: 10b27977765b9bdb
-  manage-the-template-list: c2ace822571324b7
+  manage-the-template-list: 85b6e231702a2915
   who-can-manage-templates: b4df1aeba11e0d4b
 title: 투표 템플릿
 title_source: 114cca246e357304
 title_generated: 3b99639c25a115b0
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -59,8 +59,6 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 기존 제안이나 투표를 재사용하려면 해당 항목의 작업 메뉴를 열고 **템플릿으로 저장**을 선택하세요.
 
-![작업 메뉴가 열리고 템플릿으로 저장이 강조 표시된 제안](save_as_template.png)
-
 투표 날짜, 투표자, 표, 결과, 투표의 결론은 템플릿에 저장되지 않습니다.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 템플릿 목록을 열고 **새 템플릿**을 선택하세요. 예시 또는 빈 템플릿으로 시작한 다음, 사용할 그룹을 선택하세요.
 
-![](proposal_template_setting.png)
+![새 템플릿 버튼이 강조 표시된 투표 템플릿 목록](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 **이의 없음**과 같은 기본 템플릿을 그룹에 맞게 바꾸려면 해당 템플릿의 작업 메뉴를 열고 **템플릿 편집**을 선택하세요. 이 기능은 그룹 관리자가 사용할 수 있습니다. 저장하면 그룹의 사용자 지정 템플릿이 만들어지고, 템플릿 목록에서 기본 버전이 숨겨집니다.
 
-![템플릿 편집 작업이 표시된 이의 없음 기본 템플릿](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## 템플릿 설정
 
 언제 사용하는 템플릿인지 알 수 있도록 이름과 부제목을 지정하세요. 재사용할 수 있도록 다른 항목도 조정한 다음 **템플릿 저장**을 선택하세요. 그러면 새 제안이나 투표를 시작할 때 해당 템플릿이 표시됩니다.
 
-[![정책 변경을 위한 이의 없는 의사결정 절차 템플릿의 전체 양식](poll_template_new.png)](poll_template_new.png)
+![제목, 부제목, 도움말 텍스트, 투표 방식이 표시된 레가타 자금 지원 안건 투표 템플릿 양식](poll_template_new.png)
 
 독립형 투표에서 **관리자만 첨부 파일을 추가할 수 있습니다**를 설정하면 응답과 답글을 포함하여 스레드 관리자와 그룹 관리자만 새 파일과 본문 내 이미지를 추가할 수 있습니다. 기존 스레드 안에 있는 투표에는 해당 스레드의 첨부 파일 설정이 적용됩니다. 템플릿을 변경하면 이후에 만드는 투표에만 적용됩니다.
 
@@ -128,8 +124,6 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 - **의미**: 해당 선택지를 선택했을 때 전달되는 의미입니다.
 - **이유를 묻는 질문**: 참여자가 투표 이유를 설명할 때 표시되는 질문입니다.
 
-![](poll_type_edit_option.png)
-
 참여자가 추측하지 않고도 각 선택지의 차이를 알 수 있도록 정의하세요. 선택지의 의미는 그룹에서 실제로 사용하는 의사결정 규칙과 일치해야 합니다.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 - **숨기기**: 투표를 시작하는 사람에게 표시되지 않도록 숨깁니다.
 - **삭제**: 더 이상 필요하지 않은 사용자 지정 템플릿을 삭제합니다.
 
-![정책 변경을 위한 이의 없는 의사결정 절차의 작업 메뉴가 열린 그룹 템플릿 목록](template_manage.png)
+![레가타 자금 지원 안건의 작업 메뉴가 열린 그룹 템플릿 목록](template_manage.png)
 
 숨겨진 템플릿을 검토하거나 복원하려면 **숨긴 템플릿 보기**를 선택하세요. 기본 템플릿은 숨기거나 그룹에 맞게 수정할 수 있지만 삭제할 수는 없습니다.
 

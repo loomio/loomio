@@ -1,26 +1,26 @@
 ---
 title: Парада
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/advice/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 8dc34b3e25e4b55f
   when-to-use-advice: d98ed1affd9abbd3
-  example-choose-a-washing-supplier: d7d3c4402b975296
-  set-up-the-proposal: e93938cfa0895f27
-  vote: e076d476b50d1445
-  read-the-results: 937eff4c74abcc79
-  share-an-outcome: 1f762148d1f18b1d
+  example-choose-a-washing-supplier: c7aefa08eb787354
+  set-up-the-proposal: 4f3bdc3adc5fdbc2
+  vote: f36bc7b9a2cc5ea6
+  read-the-results: a9bffb22e03729ff
+  share-an-outcome: 505028b56f490626
 generated:
   introduction: f756a22807978a46
   when-to-use-advice: 4b54047e5a52e30a
-  example-choose-a-washing-supplier: bf911343d4ac73ea
-  set-up-the-proposal: 20e32ae2632c5d83
-  vote: 4b1215abdecd48cc
-  read-the-results: a5b31d3fa6e08628
-  share-an-outcome: 6a254ad6249b1ded
+  example-choose-a-washing-supplier: 055cc5fcd94d05d1
+  set-up-the-proposal: c5ef365f3c1770f9
+  vote: 8cca72e0e54c2c36
+  read-the-results: 1d2f63aac4366069
+  share-an-outcome: 307b9ec8467cfb37
 title_source: 305f5e5463e18d7f
 title_generated: 2804767b69915fd7
 ---
@@ -43,9 +43,9 @@ title_generated: 2804767b69915fd7
 
 <!-- translation-section: example-choose-a-washing-supplier -->
 
-## Прыклад: выбар пастаўшчыка паслуг мыцця
+## Прыклад: выбар марскога механіка
 
-У кааператыве Oatmilk тым, хто кіруе аперацыйнай дзейнасцю, трэба выбраць пастаўшчыка паслуг мыцця. Яны запрашаюць даць парады наконт магутнасцей, дакументацыі па бяспецы харчовых прадуктаў, выкарыстання вады, часу рэагавання на запыты і падтрымкі.
+У яхт-клубе All Hands тым, хто адказвае за бяспеку і верф, трэба выбраць марскога механіка для абслугоўвання падвесных матораў выратавальных лодак RIB перад зімой. Яны запрашаюць даць парады наконт тэрмінаў выканання работ, гарантыйнага пакрыцця, наяўнасці запчастак і пагадзінных ставак.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ title_generated: 2804767b69915fd7
 
 Апішыце рашэнне, укажыце, хто яго прымае, і дадайце патрэбную ўдзельнікам інфармацыю. Запрасіце людзей, якіх закранае рашэнне або якія маюць адпаведныя веды. Стандартныя варыянты дазваляюць даць параду або ўстрымацца.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Галасуйце
 
 Удзельнікі выбіраюць **Парада** і даюць канкрэтную рэкамендацыю, указваюць рызыку, задаюць пытанне або дзеляцца адпаведным досведам. Яны могуць устрымацца, калі не маюць карысных меркаванняў.
 
-![](../proposal_advice_voting.png)
+![Форма галасавання па прапанове «Парада» з пытаннем да ўдзельнікаў клуба пра марскіх механікаў для падвесных матораў выратавальных лодак RIB](../proposal_advice_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ title_generated: 2804767b69915fd7
 
 Дыяграма паказвае, хто ўжо адказаў, але змест прапановы «Парада» раскрываецца ў прычынах галасоў. Звяртайце ўвагу на абмежаванні, супадзенні меркаванняў і супярэчлівыя рэкамендацыі, а не прымайце самы распаўсюджаны адказ за рашэнне.
 
-![](../proposal_advice_results.png)
+![Вынікі прапановы «Парада» з пісьмовымі рэкамендацыямі ад шкіпераў клуба, казначэя і галоўнага трэнера](../proposal_advice_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Падзяліцеся высновай
 
 Калі прапанова закрываецца, тыя, хто прымае рашэнне, дзеляцца высновай. У ёй пазначаецца, якое рашэнне прынята і як парады паўплывалі на яго. Пра тое, як працуюць высновы, глядзіце на старонцы [Падзяліцеся высновай](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Выснова з указаннем выбранага пастаўшчыка і парад, якія былі ўлічаны](outcome.png)

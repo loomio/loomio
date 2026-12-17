@@ -1,30 +1,30 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
   send-the-invitations: f12fc1806394f916
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: d1f6c18a8b77fc29
-  invite-people-to-vote-in-a-poll: 4953137b2ef469c6
-  choose-an-audience: 062e1c2d14112466
-  check-your-recipients: 613ec58620acaa08
+  invite-people-to-vote-in-a-poll: 1bfe4806da5398ac
+  choose-an-audience: 021e90958755a532
+  check-your-recipients: bc23379b6ec7b052
   invite-guests-or-experts: ba513a0b19afa678
   send-the-invitations: ed18b69eab0a1e43
   engage-people-while-a-poll-is-running: '09e85d2bec7f584e'
   add-voters-to-the-poll: 83e1d049f20e090e
   remove-people-from-the-poll: 2be821aa1491c3dc
   remind-people-to-vote: e841f9f53050c9f3
-  view-notification-history: b45f1bd00fff8178
+  view-notification-history: 59632041fb3c00a4
   close-early: 6b41475db3872327
   reopen: bc43474b31cf3b58
 title: Tvarkyti balsuotojus
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: 74d18285729b2a27
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -51,8 +51,6 @@ Naudok **Tvarkyti balsuotojus**, kad suteiktum žmonėms balsą ir pakviestum ju
 ## Pakviesk žmones balsuoti
 
 Pradėjus apklausą su nustatymu **Tik pasirinkti žmonės**, langas **Tvarkyti balsuotojus** atsidaro automatiškai. Jį taip pat gali atidaryti apklausoje pasirinkus **Tvarkyti balsuotojus**.
-
-![Mygtukas „Tvarkyti balsuotojus“ apklausos apačioje](proposal_after_start.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -72,15 +70,13 @@ Pasirink tuščią lauką **Rasti arba pakviesti balsuotojus**, kad pamatytum pa
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Pasirink auditoriją, kad pakviestum tuos žmones kartu. Pavyzdžiui, pasirinkus **Oatmilk Cooperative**, įtraukiami visi tos grupės nariai. Taip pat gali pasirinkti prijungtą pokalbių kambarį ir paskelbti kvietimą ten — paskelbus pokalbių kambaryje, jo nariai nepridedami kaip balsuotojai.
+Pasirink auditoriją, kad pakviestum tuos žmones kartu. Pavyzdžiui, pasirinkus **All Hands Sailing Club**, įtraukiami visi tos grupės nariai. Taip pat gali pasirinkti prijungtą pokalbių kambarį ir paskelbti kvietimą ten — paskelbus pokalbių kambaryje, jo nariai nepridedami kaip balsuotojai.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Patikrink, kas įtraukta
 
 Pasirinkus auditoriją, lauke rodomas jos pavadinimas ir kiek žmonių įtraukta. Prieš siunčiant kvietimą, patikrink šį skaičių.
-
-![Pasirinkta „Oatmilk Cooperative“, po lauku rodomas gavėjų skaičius](proposal_invite_members.png)
 
 Pasirink auditorijos pavadinimą, kad išskleistum ją į atskirus žmones. Tada gali pasirinkti **×** šalia žmogaus, kad neįtrauktum jo į šį kvietimą. Tai nepašalina jo iš grupės.
 
@@ -142,7 +138,7 @@ Apklausoje pasirink **Priminti**, pasirink gavėjus (pavyzdžiui, **Žmonės, ku
 
 Atidaryk apklausos trijų taškų meniu (**⋯**) ir pasirink **Pranešimų istorija**, kad matytum, kas buvo pakviestas, kada kiekvienas kvietimas buvo išsiųstas ir ar jis buvo perskaitytas, kai ši informacija prieinama.
 
-![Pranešimų istorija, rodanti apklausos kvietimo gavėjus](../../discussions/notifying_people/poll_notification_example.png)
+![Pranešimų istorija, rodanti apklausos kvietimo gavėjus](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

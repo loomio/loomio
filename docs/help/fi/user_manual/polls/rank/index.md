@@ -1,26 +1,26 @@
 ---
 title: Sijoitus
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: bf48facfa97807e3
   when-to-use-rank: eecbd8945a27ba60
-  example-rank-bottle-designs: d2b31d5ffd42bb61
-  set-up-the-poll: 1132c87150c40494
-  vote: 511525e4b1941ce8
-  read-the-results: 2d52b0a6823b30d9
-  share-an-outcome: 820c264872e43d77
+  example-rank-bottle-designs: 99b7b22e83c8a6a8
+  set-up-the-poll: 7c19d18a3587f039
+  vote: ad8d9fa1903d019f
+  read-the-results: bc7c4ae284a6b136
+  share-an-outcome: 514220f75e88bb86
 title_source: a4130d7d2c3a137f
 title_generated: 919aa534daaab706
 ---
@@ -47,9 +47,9 @@ Järjestys perustuu pisteisiin, ei suhteelliseen edustukseen. Jos haluat valita 
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## Esimerkki: aseta pullomallit etusijajärjestykseen
+## Esimerkki: aseta harjoitusjollaluokat etusijajärjestykseen
 
-Oatmilk Cooperative pyytää jäseniä asettamaan neljä pullomallia etusijajärjestykseen palautuspullojen kokeilua varten. Osallistujat arvioivat käsiteltävyyttä, kestävyyttä, asiakkaiden tarpeita, säilytystä ja yhteensopivuutta pesulaitteiden kanssa.
+All Hands Sailing Club pyytää valmentajia ja purjehtijoita asettamaan neljä jollaluokkaa etusijajärjestykseen seuraavaa kaluston laajennusta varten. Osallistujat arvioivat vakautta aloittelijoille, rikausaikaa, varaosien saatavuutta ja telakan telinepaikkoja.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Oatmilk Cooperative pyytää jäseniä asettamaan neljä pullomallia etusijajär
 
 Kerro, mitä järjestyksen perusteella päätetään, ja lisää vaihtoehdot. Määritä **Vaihtoehtojen määrä**, jotta voit rajata, kuinka monta vaihtoehtoa kukin voi asettaa järjestykseen. Jos äänestäjät voivat esimerkiksi asettaa enintään 3 vaihtoehtoa järjestykseen, heidän ensimmäinen vaihtoehtonsa saa 3 pistettä, toinen 2 pistettä, kolmas 1 pisteen ja järjestämättä jätetyt vaihtoehdot 0 pistettä.
 
-![](form.png)
+![Järjestys-kyselyn lomake, jossa näkyy neljä harjoitusjollaluokkaa ja vaihtoehtojen määrä](form.png)
 
 Edellytä kaikkien vaihtoehtojen asettamista järjestykseen, kun tarvitset täydellisen järjestyksen. Salli pienempi määrä valintoja, jos osallistujilla ei välttämättä ole riittävästi tietoa kaikkien vaihtoehtojen järjestämiseen. Vaihtoehtojen näyttäminen satunnaisessa järjestyksessä auttaa välttämään sitä, että ensimmäisinä luetellut vaihtoehdot saavat etua.
 
@@ -67,9 +67,9 @@ Edellytä kaikkien vaihtoehtojen asettamista järjestykseen, kun tarvitset täyd
 
 Osallistujat vetävät vaihtoehdot haluamaansa etusijajärjestykseen, jossa numero 1 on ensisijainen vaihtoehto. He voivat lisätä äänelleen perustelun, jossa he selittävät valitsemansa järjestyksen.
 
-![](voting.png)
+![Neljän jollaluokan asettaminen etusijajärjestykseen ja äänen perustelun lisääminen](voting.png)
 
-Tässä esimerkissä äänestäjä asettaa **500 ml:n ruskean pullon** ensimmäiseksi ja **500 ml:n kirkkaan pullon** toiseksi, koska molemmat sopivat kahvilan nykyisiin säilytystiloihin ja pesulaitteisiin.
+Tässä esimerkissä äänestäjä asettaa vaihtoehdon **RS Feva** ensimmäiseksi ja kertoo, miten se yhdistää nuorten ja aikuisten purjehdusopetuksen vähäisellä rungon huoltotarpeella.
 
 <!-- translation-section: read-the-results -->
 
@@ -83,9 +83,9 @@ Tulokset yhdistävät kaikki äänet yhteiseksi pisteisiin perustuvaksi järjest
 - **Tarkoittaa**: sen keskimääräisen pistemäärän äänestäjää kohden; ja
 - **Äänestäjät**: kuinka moni asetti sen järjestykseen.
 
-![](results.png)
+![Järjestys-kyselyn tulokset, joissa näkyvät järjestys, prosenttiosuus pisteistä, kokonaispisteet, keskiarvo ja äänestäjien määrä](results.png)
 
-Tässä esimerkissä **500 ml:n ruskea pullo** on ensimmäisenä, ja sitä seuraavat **500 ml:n kirkas pullo** ja **750 ml:n ruskea pullo**. Ryhmä voi kokeilla ensimmäiseksi sijoittunutta mallia ensin ja säilyttää loput järjestyksessä varavaihtoehtoina.
+Tässä esimerkissä **RS Feva** on ensimmäisenä, ja sitä seuraavat **Optimist** ja **ILCA / Laser**. Seura voi edetä ensin ensimmäiseksi sijoittuneen luokan kanssa ja säilyttää loput järjestyksessä varavaihtoehtoina.
 
 Erilaiset äänet voivat tuottaa saman kokonaispistemäärän. Kun vaihtoehtojen pisteet ovat lähellä toisiaan tai päätös on tärkeä, tarkastele yksittäisiä ääniä ja niiden perusteluja.
 
@@ -94,5 +94,3 @@ Erilaiset äänet voivat tuottaa saman kokonaispistemäärän. Kun vaihtoehtojen
 ## Jaa johtopäätös
 
 Kun kysely sulkeutuu, jaa johtopäätös. Kerro, minkä vaihtoehdon ryhmä valitsee ja mitä tapahtuu, jos se ei toteudu. Lue johtopäätösten käytöstä sivulta [Jaa johtopäätös](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Johtopäätös, jossa valitaan ensimmäiseksi sijoittunut pullomalli](outcome.png)

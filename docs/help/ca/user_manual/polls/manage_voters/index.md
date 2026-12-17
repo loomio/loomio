@@ -1,39 +1,39 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
   send-the-invitations: f12fc1806394f916
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: e8f4d08583fea4f9
-  invite-people-to-vote-in-a-poll: 80d7df5f8bc2ddc3
-  choose-an-audience: 87cff2f99d8c184a
-  check-your-recipients: 378290a11d955704
+  invite-people-to-vote-in-a-poll: 9ff1184bec988658
+  choose-an-audience: 778544b084ea4287
+  check-your-recipients: bc8beebc66286b15
   invite-guests-or-experts: 84d89af2b5d9f4fc
   send-the-invitations: f33f328a03e7340a
   engage-people-while-a-poll-is-running: 8e0e98e837015533
   add-voters-to-the-poll: 6b0ac355ead26f5b
   remove-people-from-the-poll: 506c0138fc76551d
   remind-people-to-vote: 8d44d131000f06e4
-  view-notification-history: 390abfe912252d95
+  view-notification-history: 38fed0fedda3f98d
   close-early: 51bf10cc768192a5
   reopen: d7496911bb5f5ab8
 title: Gestiona els votants
 title_source: 10858faa0464257e
 title_generated: 47000dbb3e9c0bff
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -51,8 +51,6 @@ Fes servir **Gestiona els votants** per donar dret a vot a les persones i convid
 ## Convida persones a votar
 
 Quan inicies una enquesta amb **Només persones seleccionades**, **Gestiona els votants** s'obre automàticament. També ho pots obrir seleccionant **Gestiona els votants** a l'enquesta.
-
-![El botó Gestiona els votants a la part inferior d'una enquesta](proposal_after_start.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -72,15 +70,13 @@ En un [fil directe](/en/user_manual/discussions/direct_discussions), la llista o
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Selecciona un conjunt de destinataris per convidar aquestes persones alhora. Per exemple, si selecciones **Oatmilk Cooperative**, s'hi inclou tothom d'aquest grup. També pots seleccionar una sala de xat connectada per publicar-hi la invitació; publicar en una sala de xat no afegeix els seus membres com a votants.
+Selecciona un conjunt de destinataris per convidar aquestes persones alhora. Per exemple, si selecciones **All Hands Sailing Club**, s'hi inclou tothom d'aquest grup. També pots seleccionar una sala de xat connectada per publicar-hi la invitació; publicar en una sala de xat no afegeix els seus membres com a votants.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Comprova qui s'hi inclou
 
 Després de seleccionar un conjunt de destinataris, el camp en mostra el nom i el nombre de persones incloses. Comprova aquest nombre abans d'enviar la invitació.
-
-![Oatmilk Cooperative seleccionat, amb el nombre de destinataris sota el camp](proposal_invite_members.png)
 
 Selecciona el nom del conjunt de destinataris per desplegar la llista de persones. A continuació, pots seleccionar **×** al costat d'una persona per excloure-la d'aquesta invitació. Això no l'elimina del grup.
 
@@ -142,7 +138,7 @@ Selecciona **Recorda** a l'enquesta, tria els destinataris (com ara **Persones q
 
 Obre el menú de tres punts (**⋯**) de l'enquesta i selecciona **Historial de notificacions** per veure qui ha rebut una invitació, quan s'ha enviat cadascuna i si s'ha llegit, quan aquesta informació estigui disponible.
 
-![L'historial de notificacions amb els destinataris d'una invitació a una enquesta](../../discussions/notifying_people/poll_notification_example.png)
+![L'historial de notificacions amb els destinataris d'una invitació a una enquesta](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

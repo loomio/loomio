@@ -1,26 +1,26 @@
 ---
 title: Konsens
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: c8c5b65832332b87
   when-to-use-consensus: 7db29c2cc06b8580
-  example-adopt-a-bottle-return-standard: ff81bd6d577e8d34
-  set-up-the-proposal: cb8052b549757ee4
-  vote: 84bef0c506c98667
-  read-the-results: e9287f1d75617b50
-  share-an-outcome: 9cbabbe4d58db86c
+  example-adopt-a-bottle-return-standard: bd7639639a2c4f9a
+  set-up-the-proposal: 5cd79365af1710d8
+  vote: 01fdf032a3c850d8
+  read-the-results: 4ad5c8080034d0e7
+  share-an-outcome: dbaf61aee3d5c515
 title_source: 8abe09bf65aefdb8
 title_generated: f120acdf5f752fdb
 ---
@@ -43,9 +43,9 @@ Konsens erfordert in der Regel eine Diskussion und die Ausarbeitung eines Vorsch
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Beispiel: einen Standard für die Flaschenrückgabe beschließen
+## Beispiel: eine Schutzrichtlinie für den Verein beschließen
 
-Die Oatmilk Cooperative hat einen Standard entwickelt, der Pfand, Sammlung, Reinigung, Dokumentation zur Lebensmittelsicherheit und Berichterstattung umfasst. Da jedes Team ihn verwenden wird, strebt die Genossenschaft vor seiner Einführung einen Konsens an.
+Der All Hands Sailing Club hat einen Verhaltenskodex und eine Jugendschutzrichtlinie für Trainerinnen und Trainer, Wettfahrtleitungen, Schiffsführungen und Eltern entworfen. Da jedes Mitglied daran gebunden ist, strebt der Verein vor der Einführung einen Konsens an.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Die Oatmilk Cooperative hat einen Standard entwickelt, der Pfand, Sammlung, Rein
 
 Beschreibe die zur Entscheidung stehende Vereinbarung vollständig und verlinke ergänzende Informationen. Erkläre jede Antwortoption, insbesondere den Unterschied zwischen Widerspruch und Veto. Plane genügend Zeit für Fragen und Änderungen ein.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Abstimmen
 
 Teilnehmende wählen die Antwort, die ihrer Position entspricht, und erklären die dahinterstehenden Interessen oder Bedenken. Die Begründung für ein Veto sollte deutlich machen, warum die Annahme des Vorschlags ein grundlegendes Bedürfnis oder einen vereinbarten Grundsatz verletzen würde.
 
-![](../proposal_consensus_voting.png)
+![Konsens-Abstimmungsformular zur Annahme des Verhaltenskodex und der Jugendschutzrichtlinie von All Hands](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Teilnehmende wählen die Antwort, die ihrer Position entspricht, und erklären d
 
 Das Diagramm zeigt die Verteilung der Antworten. Prüfe jede Begründung für einen Widerspruch oder ein Veto; Konsens ist ein Prozess, bei dem Bedenken ausgeräumt werden, und besteht nicht nur darin, zustimmende Stimmen zu zählen.
 
-![](../proposal_consensus_results.png)
+![Konsens-Ergebnis mit Zustimmung und einem konstruktiven Widerspruch, der eine unabhängige Ansprechperson für den Jugendschutz anregt](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Ein Fazit teilen
 
 Teile ein Fazit, wenn der Vorschlag beendet ist. Wenn die Gruppe eine Einigung erzielt hat, halte die endgültige Vereinbarung und die Verantwortlichkeiten fest. Andernfalls halte fest, was überarbeitet wird und wann die Gruppe den Vorschlag erneut aufgreift. Unter [Ein Fazit teilen](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) erfährst du, wie Fazits funktionieren.
-
-![Ein Fazit, das festhält, dass kein Konsens erreicht wurde und der Standard überarbeitet wird](outcome.png)

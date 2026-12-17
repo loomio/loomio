@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: b7596534b09795e6
+  introduction: 94ef486847b671a2
   common-uses: c6cacf9879875808
   boards-and-governance: ebc40abc0806cc3d
   member-participation: dc813ee4f1b5b87a
@@ -14,11 +14,11 @@ generated:
 title: Diskusjoner
 title_source: 60157cfcfe3f31c3
 title_generated: aa400be9c0c4b63c
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -36,7 +36,7 @@ Du kan bruke diskusjoner til alt fra generelle oppdateringer til strukturerte ar
 
 Når folk kommenterer og stemmer, samles milepæler i tråden som du når som helst kan hoppe til. Se [Start en diskusjon](/en/user_manual/discussions/starting_a_discussion/) og [Bruk tråder](/en/user_manual/discussions/using_discussions/) for å komme i gang.
 
-![Diskusjonen om returflasker for kafékunder, med en kommentar og et forslag](discussion-example.png)
+![Diskusjonen om kveldsregatta om vinteren og sikkerhetsprotokoll på vannet, med en kommentar og et forslag](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

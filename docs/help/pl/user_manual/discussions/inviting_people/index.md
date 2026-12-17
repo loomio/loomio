@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: b0f506530f53f835
-  open-invite-people: b542a57282dca1e8
-  choose-an-audience: b8fe3ec0c4b99b3b
-  check-your-recipients: 910bfeb98e03c9d7
+  open-invite-people: 3cb0992c796a5fb7
+  choose-an-audience: 5a0d861431cca282
+  check-your-recipients: 47f037c8f17642fa
   invite-by-name-or-email: 9ab7d6065cb15da6
   guest-access: 6d55111c0d7a6571
   send-invitations-and-notifications: 5d43b95792294e46
@@ -20,11 +20,11 @@ generated:
 title: Zapraszanie ludzi
 title_source: b926eb8921d85971
 title_generated: cb1396106bfd859d
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,8 +38,6 @@ Zaproś ludzi, aby zwrócić ich uwagę na dyskusję lub dać gościom dostęp d
 ## Otwórz Zaproś ludzi
 
 Wybierz **Zaproś ludzi** na prawym pasku bocznym wątku, aby otworzyć **Zarządzaj członkami wątku**.
-
-![Zaproś ludzi na pasku bocznym wątku](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Wybierz nazwę swojej grupy, aby powiadomić jej członków o dyskusji. Mają ju
 
 Wybranie innej grupy zaprasza jej członków do tej dyskusji. Każdy, kto nie należy do grupy, w której znajduje się dyskusja, dołącza jako gość: może czytać ten wątek i brać w nim udział bez dołączania do grupy i bez dostępu do jej innych prywatnych dyskusji.
 
-Na przykład podgrupa **Bottle Trial Board** może zaprosić swoją grupę nadrzędną, **Oatmilk Cooperative**, do dyskusji o testach butelek. Członkowie spółdzielni spoza zarządu dołączają jako goście tylko do tego wątku.
+Na przykład podgrupa **Committee** może zaprosić swoją grupę nadrzędną, **All Hands Sailing Club**, do zapoznania się z zimowym protokołem bezpieczeństwa. Członkowie klubu spoza komitetu dołączają jako goście tylko do tego wątku.
 
-![Grupa nadrzędna Oatmilk Cooperative wybrana do zaproszenia do dyskusji Bottle Trial Board, z liczbą odbiorców i wiadomością z prośbą do wszystkich o zapoznanie się z planem](thread_invite_parent_group.png)
+![Grupa nadrzędna All Hands Sailing Club wybrana do zaproszenia do dyskusji Committee, z liczbą odbiorców i wiadomością zaproszenia](thread_invite_parent_group.png)
 
 ### Zaproś delegatów
 
@@ -80,7 +78,7 @@ Wybierz połączony kanał czatu, aby opublikować zaproszenie za pośrednictwem
 
 Po wybraniu grupy lub kanału sprawdź liczbę odbiorców pod polem. Wybierz nazwę grupy, aby rozwinąć listę poszczególnych osób, a następnie wybierz **×** obok każdej osoby, którą chcesz pominąć. Nie usuwa to tych osób z grupy ani nie odbiera im dostępu, który już mają.
 
-![Lista odbiorców z grupy nadrzędnej rozwinięta do osób Samira Patel i Alex Morgan, z przyciskiem usuwania obok każdego imienia i nazwiska](thread_invite_expand.png)
+![Lista odbiorców z grupy nadrzędnej rozwinięta do poszczególnych członków klubu, z przyciskiem usuwania obok każdego imienia i nazwiska](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

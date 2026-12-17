@@ -1,32 +1,32 @@
 ---
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
+  group-page: 827b8f02bbbb4e12
   tabs: 86954790e9ef59f7
-  all-groups: d71bbbd8a059f5db
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  all-groups: 580fda3e4cc7311d
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
   what-to-do-next: 2946260092e30e4e
 generated:
   introduction: a99f55f9942dfb27
-  group-page: 4f69e21ef35f3ee9
+  group-page: 74f198789796d9aa
   tabs: 33dc0b86a6e66c0a
-  all-groups: 40e8781d8b18d749
-  sidebar: e7efb0f2c35bd162
-  user-settings: 91b459561fc16391
-  notifications: 80e141a324cfc5cf
+  all-groups: c6b9aca7ae0d46b6
+  sidebar: f5b8354cc5b70de5
+  user-settings: 28ea9c4185549777
+  notifications: 2f243e143382de9c
   mobile-navigation: f1596ca606251b87
   what-to-do-next: 7f8fbc51075c3ed9
 title: Visita ràpida
 title_source: c41a33370cd580dd
 title_generated: ccd923474c825c0a
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,7 +41,7 @@ Aquesta pàgina presenta les parts principals de Loomio i on trobar la teva fein
 
 La pàgina d'inici del teu grup descriu el grup i enllaça amb la seva feina.
 
-![](group_example.png)
+![Pàgina d'inici del grup All Hands Sailing Club amb targetes de navegació i llista de fils](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -65,7 +65,7 @@ Consulta [Trobar contingut](/en/user_manual/overview/finding-content) per obteni
 
 Tria **Tots els grups** a la barra lateral per veure la teva feina en tots els grups als quals pertanys. Fa servir les mateixes targetes de navegació que la pàgina d'un grup, amb **Fils** (inclosos els fils no llegits i els fils directes), **Enquestes**, **Persones** (un directori amb cerca de les persones amb qui comparteixes grups, que mostra qui s'ha connectat recentment), **FItxers**, **Tasques** i **Adreces d'interès**.
 
-![](all_groups.png)
+![Tauler de Tots els grups que mostra els fils d'All Hands Sailing Club i els seus subgrups](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ Tria **Tots els grups** a la barra lateral per veure la teva feina en tots els g
 
 Obre la barra lateral amb el botó de menú (**☰**) de la part superior esquerra a l'ordinador, o de la barra de navegació inferior al mòbil.
 
-![](sidebar.png)
+![Barra lateral esquerra amb Tots els grups, All Hands Sailing Club i els seus subgrups](sidebar.png)
 
 Fes servir la barra lateral per canviar entre **Tots els grups**, els teus grups i subgrups, i per crear un grup o subgrup nou. Quan la barra lateral estigui tancada, tria el nom del grup (o **Tots els grups**) a la part superior de la pàgina per canviar de grup o crear-ne un de nou. La barra lateral també té enllaços al manual d'usuari i al suport.
 
@@ -83,8 +83,6 @@ Fes servir la barra lateral per canviar entre **Tots els grups**, els teus grups
 
 Tria el teu nom a la barra lateral per obrir **Configuració de l'usuari**.
 
-![](user_settings_sidebar.png)
-
 Des de Configuració de l'usuari, pots editar el teu perfil, canviar la configuració de notificacions, triar un tema (clar, fosc o del sistema operatiu), gestionar la teva contrasenya, les claus d'accés i l'accés a l'API, fusionar comptes, tancar la sessió o desactivar i suprimir el teu compte.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ Des de Configuració de l'usuari, pots editar el teu perfil, canviar la configur
 
 Tria la icona de la campana de la part superior dreta a l'ordinador, o de la barra de navegació inferior al mòbil, per obrir les notificacions de l'aplicació. Un indicador mostra quan tens notificacions no llegides.
 
-![](../users/email_settings/in_app_notifications.png)
+![Menú desplegable de notificacions de l'aplicació que mostra una discussió nova, una invitació a votar i una menció](../users/email_settings/in_app_notifications.png)
 
 Consulta [Notificacions](/en/user_manual/users/email_settings) per saber més sobre les notificacions de l'aplicació, les preferències de correu electrònic i la configuració de notificacions dels grups i les discussions.
 

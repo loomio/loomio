@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: d87572733e08d222
+  introduction: e46f1820858c734c
 title: Matrix
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -27,11 +27,9 @@ Atšķirībā no citām Loomio tērzēšanas integrācijām Matrix neizmanto tī
 
 1. Izveido Matrix lietotāja kontu priekš Loomio, pieraksties tajā Element lietotnē un uzaicini šo kontu uz Matrix telpu, kurā vēlies saņemt paziņojumus. Saglabā šo sesiju pierakstītu — izrakstīšanās padara piekļuves pilnvaru nederīgu.
 
-2. Savā Loomio grupā atver **Iestatījumi**, izvēlies **Tērzēšanas integrācijas** un pievieno **Matrix** tērzēšanas integrāciju.
+2. Savā Loomio grupā atver **Iestatījumi**, izvēlies **Čata integrācijas** un pievieno **Matrix** tērzēšanas integrāciju.
 
-   ![Loomio Matrix bota izvēlne](loomio-add-matrix-bot.png)
-
-   ![Loomio Matrix bota veidlapa](loomio-matrix-bot-form.png)
+   ![Matrix tērzēšanas integrācijas veidlapa ar nosaukuma, mājas servera URL, piekļuves pilnvaras un telpas ID laukiem](loomio-matrix-bot-form.png)
 
 3. Element lietotnē atver bota konta izvēlni un izvēlies **Visi iestatījumi**.
 

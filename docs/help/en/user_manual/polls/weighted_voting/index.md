@@ -34,8 +34,6 @@ You cannot use weighted voting and [anonymous voting](/en/user_manual/polls/anon
 
 To change one voter's weight, select **Manage voters**, then select the weight beside their name. To change everyone's, select **Set all vote weights**. You can copy each member's weight from the group or give everyone the same value. Voters who are not group members receive a weight of `1`.
 
-![The Manage voters button on a poll](poll-manage-voters.png)
-
 ![Voters in a poll with individual vote weights](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -53,7 +51,7 @@ For Proposal and Choose polls, **Not voted** shows the remaining voter count und
 
 Vote weights also apply to [quorum](/en/user_manual/polls/quorum) and [vote share requirements](/en/user_manual/polls/vote_share_requirements).
 
-In the example below, Jamie votes **Agree** with weight `2`. Three people vote **Disagree**, with weights `1`, `0`, and `0`. Two people, with weights `2` and `1`, have not voted.
+In the example below, Mateo votes **Agree** with weight `2`. Three people vote **Disagree**, with weights `1`, `0`, and `0`. Two people, with weights `2` and `1`, have not voted.
 
 Agree has one of the four votes cast, but two-thirds of the vote weight cast. Half the eligible vote weight has participated, so the 60 percent quorum has not been reached.
 

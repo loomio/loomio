@@ -1,26 +1,26 @@
 ---
 title: Elegir
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
-  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
-  set-up-the-poll: 60f258f0eedb6323
-  vote: 958df5aed5589661
-  read-the-results: da240100a27bb2b4
-  share-an-outcome: f6afc1713b921265
+  example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
+  set-up-the-poll: 8d4447349b731701
+  vote: 396dbdb92bce1473
+  read-the-results: 7460ec3cc864d30d
+  share-an-outcome: 24ba9ecf805d20c8
 generated:
   introduction: 9cf771d19bd6fd57
   when-to-use-choose: 3eb08fb0dc28be38
-  example-set-a-planning-meeting-agenda: bd9d0aa98c4c67e5
-  set-up-the-poll: d208f7be5fabc687
-  vote: 6cef77f410b36eb3
-  read-the-results: b945e476468e3739
-  share-an-outcome: 428b860046d01d86
+  example-set-a-planning-meeting-agenda: 37304be4a2142683
+  set-up-the-poll: 13310b0e7aee0988
+  vote: 9fd504278947eb34
+  read-the-results: 2dff5f7c7dce7651
+  share-an-outcome: 83a2940a365a2db6
 title_source: c7f937836f5d82d5
 title_generated: f213c041507fb409
 ---
@@ -46,9 +46,9 @@ Elegir registra las selecciones, no la intensidad ni el orden de las preferencia
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Ejemplo: prepara el orden del día de una reunión de planificación
+## Ejemplo: prepara el orden del día de la reunión del comité
 
-La cooperativa Oatmilk necesita decidir qué aspectos de una prueba de botellas retornables requieren más tiempo en la próxima reunión de planificación. La encuesta pide a cada persona que elija hasta dos temas. Los detalles explican cómo se usarán los resultados, y cada opción incluye información suficiente para distinguirla de las demás.
+All Hands Sailing Club necesita decidir qué temas requieren más tiempo en la reunión del comité de la próxima semana. La encuesta pide a cada miembro que elija hasta dos temas. Los detalles explican cómo se usarán los resultados, y cada opción incluye información suficiente para distinguirla de las demás.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -56,25 +56,21 @@ La cooperativa Oatmilk necesita decidir qué aspectos de una prueba de botellas 
 
 Usa una pregunta concreta como título de la encuesta. En **Detalles**, explica qué deben tener en cuenta los participantes y cómo se usarán los resultados. Añade cada opción y después establece las **Opciones mínimas** y las **Máximas opciones**.
 
-![](form.png)
+![El formulario de la encuesta Elegir que muestra el título, los detalles, las opciones y las opciones mínimas y máximas](form.png)
 
 Establece ambos límites en 1 cuando los participantes deban elegir exactamente una opción. Establece un máximo mayor cuando quieras preparar una lista reducida. Evita permitir tantas selecciones que los participantes puedan elegir casi todas las opciones, porque eso hace que los resultados sean menos útiles.
 
 Selecciona el icono del lápiz junto a una opción para añadir una definición o una explicación más detallada. Esto resulta útil cuando el nombre breve de una opción puede interpretarse de distintas maneras.
 
-![](edit_option.png)
-
 En **Más configuraciones**, activa **Mostrar opciones en orden aleatorio** para evitar dar ventaja a la primera opción.
-
-![](random_order.png)
 
 <!-- translation-section: vote -->
 
 ## Vota
 
-Los participantes seleccionan las opciones que prefieren dentro de los límites mínimo y máximo. En este ejemplo, el votante selecciona **Horario de recogida en cafeterías** y **Proceso de lavado**, y después añade un motivo del voto que relaciona esas elecciones con la prueba.
+Los participantes seleccionan las opciones que prefieren dentro de los límites mínimo y máximo. En este ejemplo, el votante selecciona **Calendario de regatas de invierno** y **Criterios de becas juveniles**, y después añade un motivo del voto que explica por qué ambos temas necesitan el acuerdo del comité.
 
-![](voting.png)
+![Votación en una encuesta Elegir con dos temas del orden del día seleccionados y un motivo del voto introducido](voting.png)
 
 Un motivo del voto puede explicar por qué una opción es importante y qué tareas esperan los participantes que abarque. Si los motivos son importantes para la decisión, configura el requisito de indicar un motivo del voto antes de iniciar la encuesta.
 
@@ -84,14 +80,12 @@ Un motivo del voto puede explicar por qué una opción es importante y qué tare
 
 Los resultados muestran la proporción del total de selecciones que recibió cada opción, cuántos votantes la seleccionaron y quién sigue sin votar. Como cada persona podía elegir dos opciones, los porcentajes muestran una proporción de las selecciones en lugar de un porcentaje de personas.
 
-![](results.png)
+![Resultados de la encuesta Elegir que muestran la proporción de selecciones y el número de votantes de cada tema del orden del día](results.png)
 
-En este ejemplo, **Horario de recogida en cafeterías** tiene tres selecciones. **Proceso de lavado** e **Informe de la tasa de devolución** tienen dos cada una. Los resultados respaldan dedicar más tiempo del orden del día a las recogidas en cafeterías, mientras que la persona organizadora sigue decidiendo cómo repartir el tiempo restante entre los temas empatados.
+En este ejemplo, **Calendario de regatas de invierno** tiene cuatro selecciones, **Criterios de becas juveniles** tiene tres, **Reparaciones del cabrestante de la rampa** tiene dos y **Turnos de la barbacoa de los viernes al atardecer** tiene una. Los resultados respaldan dedicar más tiempo del orden del día al calendario de regatas de invierno y a los criterios de becas juveniles.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Comparte una conclusión
 
 Cuando se cierre la encuesta, comparte una conclusión. Explica qué hará el grupo con los resultados, incluida la forma de resolver los empates. Consulta [Comparte una conclusión](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) para saber cómo funcionan las conclusiones.
-
-![Una conclusión que dedica más tiempo de la reunión a las recogidas en cafeterías](outcome.png)

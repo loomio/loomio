@@ -1,34 +1,34 @@
 ---
 sections:
   introduction: a8163542495f8a53
-  comment: 94c20a0a9a3ba16c
-  reply-to-a-comment: '093c6ad2c2751cb8'
-  get-someone-s-attention: 23529e6d4f47ed66
-  reactions: 5f82546a69fda018
-  vote: c16fea7f171856c8
-  state-a-reason: 47f972ac0f8edc4e
-  change-your-vote: a6a6a8d327f66483
-  results: 375780d5868ee81d
-  outcome: 23a179d6780dd7c5
+  comment: 536766e67b91cf0f
+  reply-to-a-comment: c96edb2cd9e4b41b
+  get-someone-s-attention: a1557e25c7860740
+  reactions: 888e161e6e42c640
+  vote: 8669a50aa94fb83e
+  state-a-reason: e2eb2203a404b532
+  change-your-vote: e258f4f7ed7101ae
+  results: e5f808406398c680
+  outcome: 5e962cd3091be37b
 generated:
   introduction: 4cac0366c76ad45d
-  comment: '0011404989281d4f'
-  reply-to-a-comment: 1834ff9acd4371bf
-  get-someone-s-attention: 264c9762f1abdefc
-  reactions: 47fd9f9f155bc099
-  vote: 216b1b92127d51e4
-  state-a-reason: 5f7fdff32aae7970
-  change-your-vote: 101df287ded72b13
-  results: 76982f3f0621657c
-  outcome: fed5dca5764322d8
+  comment: 9ee2aeaaa6a7fd7a
+  reply-to-a-comment: d50c43c1cc34e3a8
+  get-someone-s-attention: 670e565998922db6
+  reactions: 4e06953053e4283e
+  vote: 29a30770e279081b
+  state-a-reason: 5bb9847ff5735922
+  change-your-vote: 3965204da26d1482
+  results: 50b881a69ccb0c6c
+  outcome: e2fa5d28904cb263
 title: Kuidas osaleda
 title_source: a7854841fbd99ee4
 title_generated: 50191d889b96bf6e
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/how-to-participate.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Kui oled Loomio gruppi sisse loginud, saad liituda aruteludega ja hääletustel 
 
 Postita arutelulõime kommentaar, et oma mõtteid jagada. Kõik, kes lõime näevad, saavad sinu kommentaari lugeda, sellele vastata või sellele reageerida.
 
-![](comment_add.png#width-90)
+![Kommentaaride koostaja arutelus Winter Twilight Racing](comment_add.png#width-90)
 
 <!-- translation-section: reply-to-a-comment -->
 
@@ -51,7 +51,7 @@ Postita arutelulõime kommentaar, et oma mõtteid jagada. Kõik, kes lõime näe
 
 Vasta otse kommentaarile, et reageerida kindlale mõttele. Loomio postitab sinu vastuse lõime ja saadab kommentaari autorile teavituse.
 
-![](comment_reply.png#width-90)
+![Kommentaari all olev tekstisisene vastusevorm, kus autor on mainitud](comment_reply.png#width-90)
 
 <!-- translation-section: get-someone-s-attention -->
 
@@ -59,7 +59,7 @@ Vasta otse kommentaarile, et reageerida kindlale mõttele. Loomio postitab sinu 
 
 Kirjuta kommentaaris **@** ja selle järele inimese nimi, et talle teavitus saata.
 
-![](comment_mention.png#width-90)
+![Kommentaaris @ kirjutamine, et valida mainimismenüüst klubi liige](comment_mention.png#width-90)
 
 <!-- translation-section: reactions -->
 
@@ -67,7 +67,7 @@ Kirjuta kommentaaris **@** ja selle järele inimese nimi, et talle teavitus saat
 
 Lisa emojiga reaktsioon, et kommentaarist märku anda ilma vastust kirjutamata või e-posti teavitust saatmata.
 
-![](comment_reaction.png#width-90)
+![Kommentaaril avatud emojide valija reaktsiooni lisamiseks](comment_reaction.png#width-90)
 
 <!-- translation-section: vote -->
 
@@ -77,27 +77,21 @@ Ava hääletus e-posti kutsest, rakendusesisesest teavitusest, jaotisest **Kõik
 
 Loomios on mitut tüüpi hääletusi. Allolev näide näitab ettepanekut valikutega **Nõus**, **Erapooletu** ja **Vastu**.
 
-![](proposal_example.png#width-90)
+![Regati rahastamise ettepanek, kus on valitud Nõus ja sisestatud hääle põhjendus](proposal_example.png#width-90)
 
 <!-- translation-section: state-a-reason -->
 
 ### Lisa põhjendus
 
-Võid lisada lühikese **Põhjenduse**, et oma häält selgitada. See on valikuline, kui hääletus seda ei nõua.
-
-![](vote_reason.png#width-90)
+Võid lisada väljale **Põhjendus** lühikese selgituse oma hääle kohta. See on valikuline, kui hääletus seda ei nõua.
 
 <!-- translation-section: change-your-vote -->
 
 ### Muuda oma häält
 
-Saad oma häält igal ajal enne hääletuse sulgemist muuta, näiteks kui ilmneb uut infot. (Anonüümsete hääletuste hääli ei saa pärast esitamist muuta.)
+Saad oma häält igal ajal enne hääletuse sulgemist muuta, näiteks kui ilmneb uut infot, ja uuendada oma põhjendust, et selgitada, miks. (Anonüümsete hääletuste hääli ei saa pärast esitamist muuta.)
 
-![](vote_change.png#width-90)
-
-Saad uuendada ka oma põhjendust, et selgitada, miks häält muutsid.
-
-![](vote_edit.png#width-90)
+![Hääle muutmise dialoog, mis näitab muudetud seisukohta ja uuendatud põhjendust](vote_edit.png#width-90)
 
 <!-- translation-section: results -->
 
@@ -105,7 +99,7 @@ Saad uuendada ka oma põhjendust, et selgitada, miks häält muutsid.
 
 Enamiku hääletuste puhul uuenevad tulemused sedamööda, kuidas inimesed hääletavad. (Mõnel hääletusel on tulemused peidetud kuni hääletuse sulgemiseni.)
 
-![](proposal_results.png#width-90)
+![Ettepaneku tulemuste diagramm ja hääletajate põhjendused regati rahastamise ettepanekule](proposal_results.png#width-90)
 
 Keerulistel teemadel on vastakad tulemused tavalised ega tähenda, et protsess oleks ebaõnnestunud. Uued vaatenurgad aitavad grupil sageli parema ettepaneku koostada.
 
@@ -113,6 +107,6 @@ Keerulistel teemadel on vastakad tulemused tavalised ega tähenda, et protsess o
 
 ### Järeldus
 
-Kui hääletus sulgub, saab autor avaldada **Järelduse**, et panna kirja, mis otsustati ja mis saab edasi.
+Kui hääletus sulgub, saab autor avaldada jaotises **Järeldus** kokkuvõtte sellest, mis otsustati ja mis saab edasi.
 
-![](proposal_outcome.png#width-90)
+![Avaldatud järeldus, mis võtab kokku heaks kiidetud regati rahastamise ja järgmised sammud](proposal_outcome.png#width-90)

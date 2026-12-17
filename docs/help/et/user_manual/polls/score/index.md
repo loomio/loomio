@@ -2,27 +2,27 @@
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: 0a69ffdd43a5ea00
   when-to-use-score: 3b8c1616af338fec
-  example-score-possible-trial-locations: 80bbff6a84adfd88
-  set-up-the-poll: 988fa3d29bf2ec4e
-  vote: '05808a00f1fc05ab'
-  read-the-results: 8ac163f3d118aaa9
-  share-an-outcome: 5edf2e39afa8d54a
+  example-score-possible-trial-locations: 8eb4e76b612ec16a
+  set-up-the-poll: 237273497ee60d45
+  vote: 5ddb43d182d2a41e
+  read-the-results: 5b8e99291e520a62
+  share-an-outcome: 1b66af5a834b8832
 title: Hindamine
 title_source: 38e5a46cbc5ad328
 title_generated: d37ca7816abcf806
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ Määratle, mida skaala alumine ja ülemine ots tähendavad, et kõik tõlgendak
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## Näide: hinda võimalikke katseasukohti
+## Näide: hinda regati toimumiskohti
 
-Kaerapiima Ühistu valib asukohti korduskasutatavate pudelite katsetuseks. See palub liikmetel hinnata nelja asukohta skaalal 0 (**sobimatu**) kuni 10 (**ideaalne**), võttes arvesse klientide ligipääsu, töötajate võimekust, hoiuruumi ja kogumistransporti.
+All Handsi purjeklubi valib toimumiskohta kevadisele klubidevahelisele regatile. Klubi palub liikmetel hinnata nelja toimumiskohta skaalal 0 (**sobimatu**) kuni 10 (**ideaalne**), võttes arvesse tuulevarju, slipi mahutavust, haagiste parkimist ja pealtvaatajate ligipääsu.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Kaerapiima Ühistu valib asukohti korduskasutatavate pudelite katsetuseks. See p
 
 Sõnasta üks küsimus, mis kehtib võrdselt iga valiku kohta. Lisa hinnatavad punktid, määra **Minimaalne hinne** ja **Maksimaalne hinne** ning selgita üksikasjades skaala otspunkte. Iga punkti ulatuse täpsustamiseks saad lisada valiku tähenduse.
 
-![](form.png)
+![Hindamishääletuse vorm, millel on neli toimumiskohta ning minimaalse ja maksimaalse hinde vahemik](form.png)
 
 Vali skaala, mida osalejad saavad järjepidevalt rakendada. Skaalat 0–5 on kiire kasutada; skaala 0–10 võimaldab täpsemat eristamist. Kasuta kõige lühemat skaalat, mis sinu küsimusele sobib – laiem vahemik ei anna alati paremaid tulemusi.
 
@@ -67,9 +67,9 @@ Võid kasutada anonüümset hääletamist või kuvada valikuid juhuslikus järje
 
 ## Hääleta
 
-Osalejad liigutavad liugurit, et hinnata iga valikut. Selles näites annab hääletaja Keskjaama kohvikule hinde 8, Jõeäärsele turule 6, Ülikooli toidutänavale 7 ja Sadama kontoritele 5.
+Osalejad liigutavad liugurit, et hinnata iga valikut. Selles näites annab hääletaja valikule **Varjuline siselaht** hinde 9, valikule **Välissadama rada** 7, valikule **Idaneeme jahisadam** 8 ja valikule **Lõunalahe rand** 5.
 
-![](voting.png)
+![Nelja regati toimumiskoha hindamine liuguritega ja hääle põhjenduse lisamine](voting.png)
 
 Hääle põhjendus selgitab, kuidas hääletaja skaalat kasutas. See aitab grupil aru saada, kas madal hinne peegeldab tegelikku muret või puuduvat teavet.
 
@@ -80,12 +80,12 @@ Hääle põhjendus selgitab, kuidas hääletaja skaalat kasutas. See aitab grupi
 Iga valiku kohta näitavad tulemused:
 
 - **Punktid**: kõigi hinnete summa;
-- **Keskmine**: keskmine hinne; ja
+- **Aritmeetiline keskmine**: keskmine hinne; ja
 - **Hääletajad**: mitu inimest valikut hindas.
 
-![](results.png)
+![Hindamishääletuse tulemused, mis näitavad iga toimumiskoha punktide kogusummat, aritmeetilist keskmist ja hääletajate arvu](results.png)
 
-Selles näites on **Keskjaama kohvikul** kõrgeim keskmine hinne 7,5. **Sadama kontoritel** on madalaim keskmine hinne 5,25, samas kui Jõeäärne turg ja Ülikooli toidutänav on viigis hindega 7. Viiest kutsutud inimesest on hääletanud neli, seega on üks vastus veel puudu.
+Selles näites on valikul **Varjuline siselaht** kõrgeim keskmine hinne 8,5, millele järgnevad **Välissadama rada** hindega 7,5 ja **Idaneeme jahisadam** hindega 7, samas kui valikul **Lõunalahe rand** on madalaim keskmine hinne 5,25.
 
 Võrdle keskmisi ainult siis, kui valikutel on sarnane arv hääletajaid. Loe hääle põhjendusi enne, kui pead väikest erinevust tähenduslikuks.
 
@@ -94,5 +94,3 @@ Võrdle keskmisi ainult siis, kui valikutel on sarnane arv hääletajaid. Loe h�
 ## Jaga järeldust
 
 Kui hääletus sulgub, jaga järeldust. Ütle, milline tegevus hinnetest tuleneb ja kuidas lahendatakse võimalikud viigid. Vaata [Jaga järeldust](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), kuidas järeldused toimivad.
-
-![Järeldus, mis valib kõrgeima keskmise hindega asukoha](outcome.png)

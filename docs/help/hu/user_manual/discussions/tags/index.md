@@ -1,26 +1,26 @@
 ---
 title: Kategóriacímkék
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 83c85f332b82e9b8
-  apply-tags: 2bc1624d08755db4
-  create-tags: 50b9a48f083398a8
-  edit-tags: 9bd6c3a8b084157d
-  edit-tag-in-thread-or-poll: 4538a24aebd30e7a
+  introduction: 588b1b64cba13c2e
+  apply-tags: 4963f6ba2a2c4121
+  create-tags: 4e732da529719e79
+  edit-tags: 4af503cdd66ba0aa
+  edit-tag-in-thread-or-poll: aed4c2696b3a3108
   template-tags: 03b8ded4e583745a
   tag-contributions: f3c0a669102cf670
   find-tagged-contributions: 47483d1cf76364bc
@@ -39,7 +39,7 @@ A címkék az egész szervezethez tartoznak. A szülőcsoportban létrehozott c�
 
 Az **Összes csoport** oldalon vagy egy csoport oldalán válaszd ki a szálak, szavazások vagy feladatok listája feletti **Címkék** lehetőséget, majd válassz ki egy címkét az ezzel a címkével ellátott tartalmak megjelenítéséhez. Hosszú listában a szűrőmezőbe gépelve kereshetsz.
 
-![](tags_view.png)
+![A csoport Címkék szűrőmenüje az All Hands Sailing Club címkéivel és a Címkék szerkesztése lehetőséggel](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ Az **Összes csoport** oldalon vagy egy csoport oldalán válaszd ki a szálak, 
 
 Címkézheted a saját beszélgetéseidet, szavazásaidat, következtetéseidet és hozzászólásaidat. A csoportadminok, a száladminok és a beszélgetés leírásának szerkesztésére jogosult személyek bármelyik tartalmat címkézhetik egy nem zárolt szálban. A közvetlen szálakban minden résztvevő bármelyik tartalmat címkézheti.
 
-Amikor szálat vagy szavazást indítasz, válaszd ki a **Címkék** mezőt, és válassz ki egy vagy több címkét.
-
-![](tags_add_new.png)
-
-Kezdj el gépelni a lista szűréséhez. Egy címke eltávolításához válaszd ki újra, vagy kattints a címkén lévő **×** jelre.
+Amikor szálat vagy szavazást indítasz, válaszd ki a **Címkék** mezőt, és válassz ki egy vagy több címkét. Kezdj el gépelni a lista szűréséhez. Egy címke eltávolításához válaszd ki újra, vagy kattints a címkén lévő **×** jelre.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ A csoportban betöltött szerepek és jogosultságok határozzák meg, hogy ki h
 
 Ha szál vagy szavazás indításakor szeretnél címkét létrehozni, írd be a nevét a **Címkék** mezőbe, és nyomd meg az Enter billentyűt.
 
-![Új címke létrehozása](tags_create_new.png)
+![Egy klubcímke hozzáadása és egy új Boatyard címke begépelése a Címkék mezőbe](tags_create_new.png)
 
-![Az új címke létrejött](tags_created_new.png)
-
-Használj rövid, felismerhető neveket, például Pénzügyek, Irányítás, Csomagolás vagy Kávézói együttműködések.
+Használj rövid, felismerhető neveket, például Pénzügyek, Irányítás, Regatták vagy Klubflotta.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Csak a szülőcsoport adminjai nevezhetik át, színezhetik át, vonhatják öss
 
 A csoport oldalán nyisd meg a **Címkék** menüt, és válaszd ki a **Címkék szerkesztése** lehetőséget, vagy nyisd meg a **Beállítások** menüt, és válaszd ki a **Kategóriacímkék** lehetőséget.
 
-![Kategóriacímkék szerkesztése](tags_edit_new.png)
+Válaszd ki a címke melletti ceruzaikont a név módosításához vagy egy szín kiválasztásához, majd kattints a **Mentés** gombra.
 
-A címke szerkesztéséhez válaszd ki a mellette lévő ceruzaikont.
-
-![Kategóriacímkék szerkesztése](tags_edit_new_pencil.png)
-
-Módosítsd a címke nevét, vagy válassz egy színt, majd kattints a **Mentés** gombra.
-
-![Címke színének szerkesztése](tags_edit_name.png)
+![A kategóriacímkék kezelése ablak egy címke nevének és színének szerkesztése közben](tags_edit_name.png)
 
 Ha egy címkét egy másik címkébe szeretnél összevonni, válaszd ki a mellette lévő összevonásikont, majd válaszd ki a megtartandó címkét. A régi címkével ellátott összes tartalom a kiválasztott címkét kapja meg.
 
 Egy címke törléséhez válaszd ki a **Törlés** lehetőséget (vagy a kukaikont). Ezzel eltávolítod a címkét a szervezet összes beszélgetéséről, szavazásáról, következtetéséről és hozzászólásáról.
-
-![Címke törlése](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Válaszd ki a címkéket a hozzáadásukhoz vagy eltávolításukhoz. A rendszer
 
 A címkeválasztó az aktuális csoportban használt címkéket, a szervezet nem használt címkéit és az adott tartalomhoz kiválasztott címkéket sorolja fel. Több csoportból álló szervezetben válaszd ki a **Mutasd más csoportok címkéit** lehetőséget a csak más csoportokban használt címkék megjelenítéséhez, vagy válaszd ki **A csoportban használt címkék megjelenítése** lehetőséget a lista újbóli szűkítéséhez.
 
-![Címkék szerkesztése szálban](tags_thread_edit.png)
+![Beágyazott címkeválasztó megnyitva egy szál fejlécén](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

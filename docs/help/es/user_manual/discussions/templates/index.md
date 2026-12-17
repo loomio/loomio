@@ -1,16 +1,16 @@
 ---
 title: Plantillas de discusión
-source_revision: ed9bb14d3a2615f971328eaec7270d148ac67789
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-01'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   manage-the-template-list: 9a4957687be2b34d
   share-templates-between-groups: 2bff30bad2a0eb4a
@@ -20,10 +20,10 @@ sections:
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
 generated:
   introduction: a3b7e43580c06c4b
-  how-templates-are-used: f10451d9e9732db8
-  choose-who-is-notified-by-default: 914a15ff14c3351c
-  template-settings: 81b37efe654c049a
-  example-bottle-trial-review: 2bcaa4a905e96e16
+  how-templates-are-used: 98c985dab2cee9c4
+  choose-who-is-notified-by-default: 3aab2e2f618e2226
+  template-settings: 20abd191a3ba9a78
+  example-bottle-trial-review: a15e7dd74cef369d
   create-a-template: ad598d12bdf95deb
   manage-the-template-list: 554cbe4f4eec9968
   share-templates-between-groups: f9237707a9119bda
@@ -55,7 +55,7 @@ Las plantillas son útiles para procesos que tu grupo repite, como revisiones de
 4. La ayuda de la plantilla aparece en la parte superior del formulario como orientación.
 5. El miembro edita el título, el contexto, las etiquetas y la lista de invitaciones, y luego selecciona **Iniciar discusión**.
 
-![](list.png)
+![Lista de plantillas de discusión del grupo que muestra la plantilla Solicitud de financiación para regatas](list.png)
 
 Cambiar una plantilla solo afecta a las discusiones iniciadas después del cambio. Las discusiones ya iniciadas a partir de ella conservan su contenido y configuración.
 
@@ -70,7 +70,7 @@ La configuración **Invitar** controla a quién invita de forma predeterminada e
 
 Las plantillas incluidas en Loomio, entre ellas **Plantilla en blanco**, usan **Todos en el grupo**. Si tu grupo no quiere que cada nueva discusión notifique a todos los miembros, edita las plantillas que usa tu grupo y establece **Invitar** en **Ninguno**.
 
-![](use.png)
+![Formulario de nueva discusión rellenado previamente con la plantilla Solicitud de financiación para regatas](use.png)
 
 El autor siempre puede cambiar la lista de invitaciones antes de iniciar la discusión. Puede quitar al grupo para no notificar a nadie o añadir a personas concretas. Esta configuración solo afecta a las notificaciones. Los miembros del grupo pueden seguir encontrando y leyendo la discusión en el grupo, sea cual sea la opción que elijas.
 
@@ -82,7 +82,7 @@ El grupo solo se añade a la lista de invitaciones cuando el autor tiene permiso
 
 Los admins del grupo pueden editar una plantilla desde el menú de acciones que aparece junto a ella en la lista de plantillas. El formulario tiene estas opciones de configuración:
 
-![](form.png)
+![Formulario de configuración de plantilla de discusión para Solicitud de financiación para regatas](form.png)
 
 - **Título de la plantilla**: el nombre breve que aparece en la lista de plantillas.
 - **Subtítulo de plantilla**: una línea que explica cuándo usar la plantilla.
@@ -102,9 +102,9 @@ Usa un título predeterminado solo cuando vaya a seguir siendo adecuado. En caso
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Ejemplo: revisión de la prueba de botellas
+## Ejemplo: solicitud de financiación para regatas
 
-Oatmilk Cooperative revisa su prueba de botellas retornables después de cada ciclo. Su plantilla se titula "Revisión de la prueba de botellas" y tiene un título predeterminado. Añade la etiqueta "Prueba de botellas". Su contexto pide a los miembros que lean el informe semanal y tengan en cuenta las tasas de devolución, los registros de lavado, los comentarios de las cafeterías y los costes de transporte. Recomienda una toma de pulso seguida de Consentimiento.
+All Hands Sailing Club usa una plantilla estándar cada vez que una flota solicita financiación para una regata. Su plantilla se titula "Solicitud de financiación para regatas" y tiene un título predeterminado. Añade la etiqueta "Regatas y financiación". Su contexto incluye una tabla de resumen del presupuesto y pide una verificación de reservas por parte de la tesorería antes de votar. Recomienda una toma de pulso seguida de Consentimiento.
 
 Esto funciona como plantilla porque el propósito y la información que se analiza se mantienen en cada ciclo. Solo cambian las observaciones y las decisiones.
 

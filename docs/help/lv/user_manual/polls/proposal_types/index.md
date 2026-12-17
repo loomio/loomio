@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 1d479d9cd75e7a7c
+  introduction: c57c5f067d1748c1
   simple-poll: b0ef896b4d7a36ac
   score-poll: 87bce9bb08a39dd7
   dot-vote: cf6667763e424abd
@@ -18,11 +18,11 @@ generated:
 title: Aptaujas
 title_source: 996729458535904a
 title_generated: 1ce816f14f3fa808
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -30,6 +30,8 @@ translated:
 # Aptaujas
 
 Aptaujās tiek apkopotas izvēles, vērtējumi, punktu sadalījumi, sarindojumi, pieejamība vai vēlēšanu biļeteni. Izvēlies balsošanas metodi atkarībā no tā, ko dalībniekiem jāpauž un kā plāno izmantot rezultātu. Izmanto [priekšlikumu](/en/user_manual/polls/proposals/), kad cilvēkiem jāreaģē uz apgalvojumu vai rīcības plānu.
+
+![Veidņu atlasītāja cilne „Aptaujas“, kurā redzamas veidnes Izvēle, Vērtējums, Sadale, Sarindošana, Laika aptauja, Pasākums un STV vēlēšanas](poll_templates_list.png)
 
 | Ko vēlies izdarīt | Metode | Kā darbojas rezultāts |
 | --- | --- | --- |

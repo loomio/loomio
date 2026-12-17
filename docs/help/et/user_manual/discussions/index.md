@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 5322b4c057e0ddea
+  introduction: 925c158a285cbb03
   common-uses: 2f0cb5e32872dcfe
   boards-and-governance: 21300ec8ac9c12d1
   member-participation: 80db15b868eab905
@@ -14,11 +14,11 @@ generated:
 title: Arutelud
 title_source: 60157cfcfe3f31c3
 title_generated: c05d61ac238b6a45
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -36,7 +36,7 @@ Arutelusid saad kasutada kõigeks alates üldistest teadetest kuni struktureerit
 
 Kui inimesed kommenteerivad ja hääletavad, kogub lõim verstapostidest ülevaate, mille juurde saad igal ajal hüpata. Alustamiseks vaata [Arutelu alustamine](/en/user_manual/discussions/starting_a_discussion/) ja [Lõimede kasutamine](/en/user_manual/discussions/using_discussions/).
 
-![Arutelu „Returnable bottles for cafe customers“ koos kommentaari ja ettepanekuga](discussion-example.png)
+![Arutelu „Winter Twilight Racing and On-Water Safety Protocol“ koos kommentaari ja ettepanekuga](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

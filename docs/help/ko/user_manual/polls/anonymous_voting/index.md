@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 1b6cb7fbf82cd8d9
-  how-anonymous-voting-protects-voters: 78aea02493fdfd25
-  while-voting-is-open: f2069edb0b5a7590
+  how-anonymous-voting-protects-voters: 65baa8ac38f8d26a
+  while-voting-is-open: aad1bf7309c962b0
   votes-cannot-be-changed: 4e735f220657e877
   why-anonymous-votes-do-not-have-reasons: 4ab5dbde015fef23
   results-and-exports: 32dd10aab87ea995
-  participation-verification: 6fcc69b60baf1e90
+  participation-verification: 1a9e3484c80baa76
   reminders: eb4b0576d62ead45
   what-coordinators-and-administrators-can-see: 3ea357f846329b0b
   limits-of-anonymous-voting: 1235dc8aeb5733f8
@@ -39,9 +39,9 @@ title: 익명 투표
 title_source: 1bc4567506ad4d51
 title_generated: 3e2363e2c990f607
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,6 +70,8 @@ source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 
 이러한 분리는 표를 저장할 때 적용됩니다. 화면에서 이름을 숨기는 것에만 의존하지 않습니다.
 
+![투표를 만들 때 추가 설정에 있는 익명 투표 설정](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## 투표가 진행 중일 때
@@ -83,6 +85,8 @@ source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 - 투표 이벤트, 알림, 이메일, 댓글, 활동 기록은 생성되지 않습니다.
 - 제출 후에는 선택한 내용의 사본이 반환되지 않습니다.
 - 화면에는 표가 기록되었다는 사실만 표시됩니다.
+
+![마감 전까지 결과가 숨겨지며 표가 기록되었음을 안내하는 진행 중인 익명 투표](anonymous_vote_recorded.png)
 
 참여 기록에는 투표한 정확한 시각이 저장되지 않으며, 제출된 표는 제출 시각순으로 정렬되지 않습니다.
 
@@ -121,6 +125,8 @@ Loomio는 표의 ID, 제출 순서, 제출 시각을 공개하지 않습니다. 
 익명 투표가 마감되면 결과를 볼 수 있는 사람은 누구나 누가 참여했는지 확인할 수 있습니다. 투표가 진행 중일 때는 누구도 이를 확인할 수 없습니다.
 
 목록을 보려면 **표 보기**를 선택하세요. 목록에는 투표 자격이 있었던 사람이 항상 표시되며, 각 사람이 어떻게 투표했는지 또는 언제 투표했는지는 표시되지 않습니다. 각 사람의 투표 여부는 충분한 인원이 참여한 경우에만 표시됩니다. 정족수가 설정되어 있으면 정족수를 충족해야 하고, 그렇지 않으면 투표 자격이 있는 사람의 절반 이상이 투표해야 합니다. 어느 경우든 최소 3표가 필요합니다.
+
+![선택 내용을 공개하지 않고 투표 자격이 있는 사람을 보여 주는 마감된 익명 투표의 표 보기 참여자 목록](anonymous_view_votes.png)
 
 그룹 멤버와 해당 투표의 투표자는 각 사람이 그룹에 가입한 시점과 초대한 사람도 확인할 수 있습니다. 그룹 관리자는 이름이 같은 사람을 구별할 수 있도록 이메일 주소도 확인할 수 있습니다.
 

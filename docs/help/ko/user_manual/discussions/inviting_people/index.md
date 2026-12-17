@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: a6212ffe3725ce52
-  open-invite-people: 10de34ab12c067c8
-  choose-an-audience: f2fe33c8d8c49304
-  check-your-recipients: 15e2f0734ff787b3
+  open-invite-people: c627c27bec411d7a
+  choose-an-audience: 55eee503c89c19b3
+  check-your-recipients: fe772c9ece85e782
   invite-by-name-or-email: e8805652e4a592b2
   guest-access: de8dfe290721fcd0
   send-invitations-and-notifications: 71ee4551a7a9fd0e
@@ -21,9 +21,9 @@ title: 사람 초대
 title_source: b926eb8921d85971
 title_generated: 51ea04dad1706cb0
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -38,8 +38,6 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ## 초대 열기
 
 스레드 오른쪽 사이드바에서 **초대**를 선택하여 **스레드 멤버 관리**를 여세요.
-
-![스레드 사이드바의 초대](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 다른 그룹을 선택하면 해당 그룹의 멤버들이 이 토론에 초대됩니다. 토론이 속한 그룹의 멤버가 아닌 사람은 게스트로 참여합니다. 게스트는 그룹에 가입하거나 그룹의 다른 비공개 토론을 보지 않고도 이 스레드를 읽고 참여할 수 있습니다.
 
-예를 들어, **병 시범 운영 이사회** 하위 그룹은 상위 그룹인 **귀리 우유 협동조합**을 초대하여 병 시범 운영에 관해 토론할 수 있습니다. 이사회에 속하지 않은 협동조합 멤버들은 해당 스레드에만 게스트로 참여합니다.
+예를 들어, **위원회** 하위 그룹은 상위 그룹인 **올 핸즈 세일링 클럽**을 초대하여 겨울철 안전 수칙을 검토하도록 요청할 수 있습니다. 위원회에 속하지 않은 클럽 멤버들은 해당 스레드에만 게스트로 참여합니다.
 
-![병 시범 운영 이사회 토론의 초대 대상으로 상위 그룹인 귀리 우유 협동조합을 선택한 화면. 수신자 수와 모두에게 계획 검토를 요청하는 메시지가 표시됩니다.](thread_invite_parent_group.png)
+![위원회 토론의 초대 대상으로 상위 그룹인 올 핸즈 세일링 클럽을 선택한 화면. 수신자 수와 초대 메시지가 표시됩니다.](thread_invite_parent_group.png)
 
 ### 위임 투표자 초대하기
 
@@ -80,7 +78,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 그룹이나 채널을 선택한 후 입력란 아래의 수신자 수를 확인하세요. 그룹 이름을 선택하여 개별 사람 목록을 펼친 다음, 이번 초대에서 제외할 사람 옆의 **×**를 선택하세요. 이렇게 해도 해당 사람이 그룹에서 제외되거나 기존 접근 권한을 잃지는 않습니다.
 
-![상위 그룹의 초대 대상 목록을 펼쳐 Samira Patel과 Alex Morgan이 표시된 화면. 각 이름 옆에 제외 버튼이 있습니다.](thread_invite_expand.png)
+![상위 그룹의 초대 대상 목록을 개별 클럽 멤버로 펼친 화면. 각 이름 옆에 제외 버튼이 있습니다.](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

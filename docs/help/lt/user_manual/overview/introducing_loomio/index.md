@@ -2,35 +2,35 @@
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 5621e4e24d7f4458
   choose-one-useful-starting-point: 53f90689856558cb
-  prepare-the-group-before-inviting-people: 229276a8c1f00fc7
+  prepare-the-group-before-inviting-people: 84a55f8a5ade8282
   decide-where-work-belongs: 5e47bdaf60d20dd8
   decide-how-your-group-decides: fad18b33a9fae508
   if-your-process-is-already-established: beeff76e5a053e80
   if-your-group-is-still-deciding: a6e8929043f1a3b2
-  invite-people: 269b18377f57ddc8
-  help-everyone-participate-once: aa710c7d5cb5d0a7
-  use-notifications-deliberately: bd28be6de1d9064a
-  complete-the-first-process: d485aa65a38f28f8
+  invite-people: 97e53f3bd9f80ef5
+  help-everyone-participate-once: f0dc7caf2c37a278
+  use-notifications-deliberately: 520465fa647ea3ce
+  complete-the-first-process: e5eec71912160e5a
 title: Loomio pristatymas tavo grupei
 title_source: 4f1540fbaadc657b
 title_generated: e806ff3721786734
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,6 +68,8 @@ Sukurk žmonėms naudingą ir atpažįstamą vietą, į kurią jie atvyks:
 - sukurk bandomąją diskusiją, jei nariams būtų naudinga be pasekmių išbandyti komentarus, reakcijas ir balsavimą.
 
 Savo profilyje naudok savo nuotrauką, o grupei – organizacijos logotipą. Tai padeda žmonėms atpažinti, kas juos pakvietė ir apie kurią organizaciją yra el. laiškas.
+
+![Paruoštas grupės puslapis su viršelio iliustracija, aprašymu, kategorijų žymomis ir prisegta pasisveikinimo gija](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -129,7 +131,7 @@ Jei grupė dar nepasirengusi nustatyti visų taisyklių, susitarkite dėl laikin
 
 ## Pakviesk žmones
 
-[Pakviesk žmones](/en/user_manual/groups/inviting_people) su trumpa asmenine žinute, kurioje paaiškini:
+[Pakviesk žmones](/en/user_manual/groups/member_management#send-invitations-via-email) su trumpa asmenine žinute, kurioje paaiškini:
 
 - kodėl grupė naudoja Loomio;
 - ko prašai jų padaryti pirmiausia;
@@ -137,6 +139,8 @@ Jei grupė dar nepasirengusi nustatyti visų taisyklių, susitarkite dėl laikin
 - kur jie gali gauti pagalbos.
 
 Gali pradėti nuo nedidelės žmonių grupės, kuri aktyviai išbandys procesą, arba pakviesti visą grupę, jei visi turi dalyvauti nuo pat pradžių. Bet kuriuo atveju turėk jiems paruoštą diskusiją, užuot kviečiant žmones į tuščią grupę.
+
+![Žmonių kvietimas į grupę su trumpa asmenine pasisveikinimo žinute](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -153,6 +157,8 @@ Paprašyk žmonių:
 
 Nariams nereikia kurti slaptažodžio. Jie gali [prisijungti el. paštu](/en/user_manual/users/signing_in) ir atsakyti į tinkamus diskusijos el. laiškus pirmiausia negrįždami į giją.
 
+![Balsavimas dėl pasiūlymo ir trumpos priežasties pridėjimas](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Naudok pranešimus apgalvotai
@@ -164,6 +170,8 @@ Pradedant diskusiją, informuok tuos žmones, kurių indėlio reikia tame etape.
 Jei kartu sukuri diskusiją ir apklausą tik tam, kad surinktum balsus, venk siųsti kvietimą į diskusiją, o iškart po jo – kvietimą į apklausą. Arba pradėk diskusiją neinformuojant žmonių ir pakviesk juos per apklausą, arba surenk [atskirą apklausą](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 Parodyk nariams [Santraukų ir pranešimų nustatymus](/en/user_manual/users/email_settings), ypač jei jie nesitiki lankytis Loomio kasdien.
+
+![Grupės pranešimų nustatymai, rodantys parinktis Tik santrauka, Kai pranešama ir Visa veikla](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -178,5 +186,7 @@ Pirmasis procesas turėtų parodyti visą modelį:
 5. Paskelbk [išvadą](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), kurioje nurodyta, kas buvo nuspręsta ir kas vyks toliau.
 
 Išvada užbaigia ciklą ir sukuria įrašą, prie kurio nariai gali grįžti vėliau. Po to paklausk, kas pasiteisino, pakoreguok procesą ir pasirink kitą pasikartojantį darbą, kurį vykdysi Loomio.
+
+![Paskelbta išvada, užbaigianti pasiūlymo ciklą su peržiūros data](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 Dėl moderuojamos sekos nuo diskusijos iki sprendimo žiūrėk [Sprendimų priėmimas](/guides/making-decisions/). Dėl susitikimų ir formalaus balsavimo darbo eigų žiūrėk [Geresni susitikimai](/guides/better-meetings/) ir [Visuotiniai susirinkimai ir formalios rezoliucijos](/guides/agms-and-resolutions/).

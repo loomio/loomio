@@ -1,30 +1,30 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: ef1cc61b59c4dc32
-  search: e3e59ec56f176959
-  search-tips: c223751e9a7b32fe
+  search: b005f93bea9c10c8
+  search-tips: b161c51ba85af410
   filter-discussions: d40893fa223c000f
-  category-tags: af3768f5501a524e
+  category-tags: 69944c88039e1949
   unread-discussions: '091c4df6e5bcb624'
   polls-awaiting-your-vote: 27593a208f1619c1
   bookmarks: bb10971bcbf150e4
 title: Turinio paieška
 title_source: 11acd4c6010fc176
 title_generated: 0dc8bbe02554814f
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,11 +37,9 @@ translated:
 
 ## Paieška
 
-![](search_button.png)
+Pasirink **Ieškoti** piktogramą filtrų juostoje puslapyje **Visos grupės**, bet kuriame grupės puslapyje arba žmogaus profilio puslapyje, kad galėtum ieškoti tiesiogiai neišeinant iš puslapio. Įvesk žodį ar frazę — pavyzdžiui, **regata** — kad pamatytum paryškintus rezultatus pačiame sąraše, ir pasirink **×** (arba paspausk Escape), kad uždarytum paiešką ir grįžtum į visą sąrašą.
 
-Pasirink **Paieškos** piktogramą filtrų juostoje puslapyje **Visos grupės**, bet kuriame grupės puslapyje arba žmogaus profilio puslapyje, kad galėtum ieškoti tiesiogiai neišeinant iš puslapio. Įvesk žodį ar frazę — pavyzdžiui, **butelis** — kad pamatytum paryškintus rezultatus pačiame sąraše, ir pasirink **×** (arba paspausk Escape), kad uždarytum paiešką ir grįžtum į visą sąrašą.
-
-![](search_strategy.png)
+![Tiesioginės paieškos rezultatai, kuriuose paryškinti žodžio „regata“ atitikmenys grupės gijose](search_strategy.png)
 
 Paieška atsižvelgia į šiuo metu atidarytą puslapį ir nustatytus filtrus:
 
@@ -56,10 +54,10 @@ Ieškant skiltyje **Gijos** arba **Veikla**, randami diskusijų pavadinimai, kon
 ### Paieškos patarimai
 
 - Pradėk nuo vieno ar dviejų konkrečių žodžių iš pavadinimo arba turinio.
-- Paieška atitinka žodžio pradžią, todėl dalinis žodis, pavyzdžiui, **bute**, gali atitikti žodį **butelis**.
+- Paieška atitinka žodžio pradžią, todėl dalinis žodis, pavyzdžiui, **regat**, gali atitikti žodį **regata**.
 - Paieška atpažįsta nedideles rašybos klaidas, kai užklausa pateikia mažai rezultatų.
 - Derink paiešką su filtrų juostoje esančiais filtrais **Pogrupiai**, **Tiesioginės** arba **Žymos**, arba naudok turinio tipo meniu (**Visas turinys**, **Gijos**, **Komentarai**, **Apklausos**, **Balsai**, **Išvados**), kuris pasirodo ieškant.
-- Pagal numatytuosius nustatymus rezultatai rikiuojami pradedant nuo **Naujausi**. Naudok rikiavimo meniu rezultatų apačioje, kad perjungtum į **Geriausia atitiktis** arba **Seniausi**.
+- Pagal numatytuosius nustatymus rezultatai rikiuojami pradedant nuo **Naujausi**. Naudok rikiavimo meniu rezultatų apačioje, kad perjungtum į **Geriausias atitikmuo** arba **Seniausi**.
 
 <!-- translation-section: filter-discussions -->
 
@@ -73,7 +71,7 @@ Grupės puslapyje **Gijos** gali filtruoti gijas pagal užrakinimo būseną, nes
 
 Žymos sugrupuoja susijusias diskusijas, apklausas, išvadas ir komentarus pagal tavo grupės pasirinktus pavadinimus, pavyzdžiui, projektą, komandą ar darbo sritį.
 
-![](tags.png)
+![Kategorijų žymų filtro išskleidžiamasis sąrašas su „All Hands Sailing Club“ žymomis](tags.png)
 
 Pasirink žymą skiltyje **Gijos**, **Apklausos** arba **Užduotys**, kad pamatytum įrašus su ta žyma. Diskusijos viduje pasirink žymą šoninėje juostoje, kad pamatytum atitinkančius komentarus, apklausas ar išvadas kartu su įrašais, į kuriuos jie atsako.
 

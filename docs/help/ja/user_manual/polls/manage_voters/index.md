@@ -1,37 +1,37 @@
 ---
 title: 有権者の管理
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: b7795b7385836c84
-  invite-people-to-vote-in-a-poll: f1267ccce8b16c32
+  invite-people-to-vote-in-a-poll: 37fec487d845c48e
   invite-guests-or-experts: 4ed19aac084705c5
   engage-people-while-a-poll-is-running: b9e5c8c5c6a8247b
   add-voters-to-the-poll: 1cb76908f4c3c2f8
   remove-people-from-the-poll: 251b2c3e26d802b7
   remind-people-to-vote: f91c9aebcc00acd1
-  view-notification-history: e065424d8ad29e4a
+  view-notification-history: 363e6183adc396b5
   close-early: 701e0de243a1162e
   reopen: 76ab0000750ed570
-  choose-an-audience: eefe46ca53056617
-  check-your-recipients: 37b462bc4d37adc0
+  choose-an-audience: ae63fcc508b5ae48
+  check-your-recipients: 96cb419e2049bfd8
   send-the-invitations: e0c676d51cf8b069
 title_source: 10858faa0464257e
 title_generated: ecbb5e3fb9bc7db0
@@ -52,8 +52,6 @@ title_generated: ecbb5e3fb9bc7db0
 
 **選ばれた人のみ**でアンケートを開始すると、**有権者の管理**が自動的に開きます。アンケートで**有権者の管理**を選択して開くこともできます。
 
-![アンケートの下部にある「有権者の管理」ボタン](proposal_after_start.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ### 招待先を選択する
@@ -72,15 +70,13 @@ title_generated: ecbb5e3fb9bc7db0
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-招待先を選択すると、そこに含まれる人をまとめて招待できます。例えば、**Oatmilk Cooperative**を選択すると、そのグループの全員が含まれます。接続されたチャットルームを選択して、そこに招待を投稿することもできます。チャットルームに投稿しても、そのメンバーは投票者として追加されません。
+招待先を選択すると、そこに含まれる人をまとめて招待できます。例えば、**All Hands Sailing Club**を選択すると、そのグループの全員が含まれます。接続されたチャットルームを選択して、そこに招待を投稿することもできます。チャットルームに投稿しても、そのメンバーは投票者として追加されません。
 
 <!-- translation-section: check-your-recipients -->
 
 ### 招待に含まれる人を確認する
 
 招待先を選択すると、その名前と含まれる人数が欄に表示されます。招待を送信する前に、この人数を確認します。
-
-![Oatmilk Cooperativeが選択され、欄の下に招待先の人数が表示されている状態](proposal_invite_members.png)
 
 招待先の名前を選択すると、個々の人の一覧が展開されます。名前の横にある**×**を選択すると、その人を今回の招待から除外できます。グループから削除されることはありません。
 
@@ -142,7 +138,7 @@ title_generated: ecbb5e3fb9bc7db0
 
 アンケートの三点メニュー（**⋯**）を開き、**通知履歴**を選択すると、招待された人と各招待の送信日時を確認できます。既読情報を取得できる場合は、招待が読まれたかどうかも確認できます。
 
-![アンケートの招待先が表示された通知履歴](../../discussions/notifying_people/poll_notification_example.png)
+![アンケートの招待先が表示された通知履歴](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

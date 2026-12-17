@@ -1,30 +1,30 @@
 ---
 title: Panoramica rapida
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
+  group-page: 827b8f02bbbb4e12
   tabs: 86954790e9ef59f7
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: d71bbbd8a059f5db
+  all-groups: 580fda3e4cc7311d
 generated:
   introduction: bf8768ad16cd7f16
-  group-page: 847d547e94769517
+  group-page: 1cce4194dcf9dc22
   tabs: 3c66b0b1e1963023
-  sidebar: 4c0fe33a1cdbb70e
-  user-settings: ea02e38e2f5af070
-  notifications: 3bfc8116f9828818
+  sidebar: 52ba78d9974c28bd
+  user-settings: c71ff7237abec080
+  notifications: 9ebb8aa232981ba6
   what-to-do-next: 1f6b6022f77503a7
   mobile-navigation: 622bb294dc8e215c
-  all-groups: d5ec0a36cb1b3d04
+  all-groups: af683de94f87fa6d
 title_source: c41a33370cd580dd
 title_generated: 1567395c8aacbba6
 ---
@@ -41,7 +41,7 @@ Questa pagina presenta le parti principali di Loomio e indica dove trovare il tu
 
 La pagina iniziale del tuo gruppo descrive il gruppo e contiene i link al suo lavoro.
 
-![](group_example.png)
+![Pagina iniziale del gruppo All Hands Sailing Club con schede di navigazione ed elenco delle conversazioni](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -65,7 +65,7 @@ Consulta [Trovare contenuti](/en/user_manual/overview/finding-content) per infor
 
 Seleziona **Tutti i gruppi** nella barra laterale per vedere il tuo lavoro in tutti i gruppi di cui fai parte. Questa pagina usa le stesse schede di navigazione della pagina di un gruppo, con **Conversazioni** (comprese quelle non lette e le conversazioni dirette), **Sondaggi**, **Persone** (un elenco consultabile tramite ricerca delle persone con cui condividi dei gruppi, che mostra chi è stato online di recente), **File**, **Compiti** e **Segnalibri**.
 
-![](all_groups.png)
+![Dashboard Tutti i gruppi che mostra le conversazioni di All Hands Sailing Club e dei suoi sottogruppi](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ Seleziona **Tutti i gruppi** nella barra laterale per vedere il tuo lavoro in tu
 
 Apri la barra laterale con il pulsante del menu (**☰**) in alto a sinistra sul computer o nella barra di navigazione in basso sui dispositivi mobili.
 
-![](sidebar.png)
+![Barra laterale sinistra con Tutti i gruppi, All Hands Sailing Club e i suoi sottogruppi](sidebar.png)
 
 Usa la barra laterale per passare da **Tutti i gruppi** ai tuoi gruppi e sottogruppi e per creare un nuovo gruppo o sottogruppo. Quando la barra laterale è chiusa, seleziona il nome del gruppo (o **Tutti i gruppi**) in cima alla pagina per passare a un altro gruppo o crearne uno nuovo. La barra laterale contiene anche collegamenti al manuale utente e all'assistenza.
 
@@ -83,8 +83,6 @@ Usa la barra laterale per passare da **Tutti i gruppi** ai tuoi gruppi e sottogr
 
 Seleziona il tuo nome nella barra laterale per aprire **Impostazioni utente**.
 
-![](user_settings_sidebar.png)
-
 Da Impostazioni utente puoi modificare il tuo profilo, cambiare le impostazioni delle notifiche, scegliere un tema (Chiaro, Scuro o Sistema operativo), gestire la tua password, le passkey e l'accesso API, unire account, uscire oppure disattivare ed eliminare il tuo account.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ Da Impostazioni utente puoi modificare il tuo profilo, cambiare le impostazioni 
 
 Seleziona l'icona della campanella in alto a destra sul computer o nella barra di navigazione in basso sui dispositivi mobili per aprire le tue notifiche nell'app. Un indicatore segnala quando hai notifiche non lette.
 
-![](../users/email_settings/in_app_notifications.png)
+![Menu a discesa delle notifiche nell'app che mostra una nuova discussione, un invito a votare e una menzione](../users/email_settings/in_app_notifications.png)
 
 Consulta [Notifiche](/en/user_manual/users/email_settings) per informazioni sulle notifiche nell'app, sulle preferenze email e sulle impostazioni delle notifiche per gruppi e discussioni.
 

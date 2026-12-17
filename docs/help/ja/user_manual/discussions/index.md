@@ -1,18 +1,18 @@
 ---
 title: ディスカッション
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 8f10bec2d9458134
+  introduction: cc52774c336b3c69
   common-uses: 7d22911785b82acf
   boards-and-governance: b28c25a002d0ec78
   member-participation: 4c5171cb12b63a61
@@ -36,7 +36,7 @@ Loomioのディスカッションでは、グループで情報を共有し、�
 
 参加者がコメントや投票をすると、スレッドに重要な節目の記録が蓄積され、いつでもその箇所に移動できます。使い始めるには、[ディスカッションを始める](/en/user_manual/discussions/starting_a_discussion/)と[スレッドを使う](/en/user_manual/discussions/using_discussions/)をご覧ください。
 
-![コメントと提案がある「カフェのお客様向けの返却可能なボトル」のディスカッション](discussion-example.png)
+![コメントと提案がある「冬季トワイライトレースと水上安全プロトコル」のディスカッション](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

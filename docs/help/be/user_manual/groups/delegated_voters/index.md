@@ -1,14 +1,14 @@
 ---
 title: Выбаршчыкі-дэлегаты
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: f153f939d14ce0a8
+  introduction: 3da32d5bf8ac91e4
 title_source: 71bebf9802e7d67d
 title_generated: fd4e824898d6691d
 ---
@@ -31,8 +31,6 @@ title_generated: fd4e824898d6691d
 
 Калі выбіраеце, каго запрасіць да галасавання, выберыце **Дэлегаты групы [назва групы]**.
 
-![Варыянт «Дэлегаты кааператыва Oatmilk» у форме запрашэння да галасавання](poll_invite_delegates_group.png)
+![Варыянт «Дэлегаты All Hands Sailing Club» у форме запрашэння да галасавання](poll_invite_delegates_group.png)
 
 Каб паглядзець усіх дэлегатаў групы, адкрыйце ўкладку **Удзельнікі** і выберыце **Дэлегаты** ў меню фільтра.
-
-![Варыянт «Дэлегаты» ў фільтры ўдзельнікаў](members_list_delegates.png)

@@ -1,18 +1,18 @@
 ---
 title: Выдаленне ўліковага запісу
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 3cbe148b4ac1c657
   what-does-delete-account-mean: 9aca06f1da0fcc85
-  to-delete-your-account-entirely: 41d935a1ecb0af27
+  to-delete-your-account-entirely: 9b6846844621daa9
 title_source: 26a117d6f45e95e8
 title_generated: c6e2d1f9c808bf69
 ---
@@ -44,13 +44,10 @@ title_generated: c6e2d1f9c808bf69
 
 1. Увайдзіце ў Loomio.
 2. Выберыце сваё імя на бакавой панэлі, каб адкрыць **Налады карыстальніка**. Калі бакавая панэль згорнута, адкрыйце яе кнопкай меню (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. У раздзеле **Адключыць або выдаліць** выберыце **Выдаліць уліковы запіс**.
 
-![](delete_user.png)
+![Старонка «Налады карыстальніка» з вылучаным пунктам «Выдаліць уліковы запіс» у раздзеле «Адключыць або выдаліць»](delete_user.png)
 
 4. Пацвердзіце, што хочаце незваротна выдаліць свой уліковы запіс.
 
-![](permanently_delete_account.png#width-80)
+![Дыялогавае акно пацвярджэння незваротнага выдалення ўліковага запісу Loomio](permanently_delete_account.png#width-80)

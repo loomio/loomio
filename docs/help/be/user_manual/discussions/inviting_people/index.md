@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 1c152066af53115a
-  open-invite-people: 8cc902b8bc145aba
-  choose-an-audience: 4bf25bffcc542a53
-  check-your-recipients: e39e6629daf87022
+  open-invite-people: c8a419f8ccb80643
+  choose-an-audience: 541b73141d5ecccb
+  check-your-recipients: 24e35c87b4ddbb3e
   invite-by-name-or-email: d3921a98c0a614fe
   guest-access: ce6086820d143e78
   send-invitations-and-notifications: 3f60c4c9f30e43ee
@@ -21,11 +21,9 @@ title: Запрашэнне людзей
 title_source: b926eb8921d85971
 title_generated: 2dac44685c0fc76a
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-needs_review:
-  choose-an-audience: use "Выбар" instead of "Выберыце" for "Choose"
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -40,8 +38,6 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ## Адкрыйце «Запрасіць людзей»
 
 Выберыце **Запрасіць людзей** на правай бакавой панэлі тэмы, каб адкрыць **Кіраванне ўдзельнікамі ланцужка паведамленняў**.
-
-![Запрасіць людзей на бакавой панэлі тэмы](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -58,23 +54,23 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 ### Запрасіце вашу групу
 
-Выберыце назву вашай групы, каб паведаміць яе ўдзельнікам пра абмеркаванне. Яны ўжо маюць доступ дзякуючы ўдзелу ў групе.
+Абярыце назву вашай групы, каб паведаміць яе ўдзельнікам пра абмеркаванне. Яны ўжо маюць доступ дзякуючы ўдзелу ў групе.
 
 ### Запрасіце падгрупу або бацькоўскую групу
 
 Калі вы выбіраеце іншую групу, яе ўдзельнікі атрымліваюць запрашэнне ў гэтае абмеркаванне. Усе, хто не належыць да групы самога абмеркавання, далучаюцца як госці: яны могуць чытаць гэтую тэму і ўдзельнічаць у ёй, не далучаючыся да групы і не атрымліваючы доступу да іншых яе прыватных абмеркаванняў.
 
-Напрыклад, падгрупа **Bottle Trial Board** можа запрасіць сваю бацькоўскую групу **Oatmilk Cooperative**, каб абмеркаваць выпрабаванне бутэлек. Удзельнікі кааператыва, якія не ўваходзяць у раду, далучаюцца як госці толькі да гэтай тэмы.
+Напрыклад, падгрупа **Committee** можа запрасіць сваю бацькоўскую групу **All Hands Sailing Club**, каб азнаёміцца з зімовым пратаколам бяспекі. Удзельнікі клуба, якія не ўваходзяць у камітэт, далучаюцца як госці толькі да гэтай тэмы.
 
-![Бацькоўская група Oatmilk Cooperative выбрана для запрашэння ў абмеркаванне Bottle Trial Board; паказаны колькасць атрымальнікаў і паведамленне з просьбай да ўсіх азнаёміцца з планам](thread_invite_parent_group.png)
+![Бацькоўская група All Hands Sailing Club выбрана для запрашэння ў абмеркаванне Committee; паказаны колькасць атрымальнікаў і паведамленне з запрашэннем](thread_invite_parent_group.png)
 
 ### Запрасіце дэлегатаў
 
-Выберыце **Дэлегаты** патрэбнай групы, каб запрасіць толькі яе дэлегаваных выбаршчыкаў. Гэта дапамагае, калі вы просіце людзей, адказных за рашэнне, спачатку абмеркаваць яго.
+Абярыце **Дэлегаты** патрэбнай групы, каб запрасіць толькі яе дэлегаваных выбаршчыкаў. Гэта дапамагае, калі вы просіце людзей, адказных за рашэнне, спачатку абмеркаваць яго.
 
 ### Апублікуйце запрашэнне ў чаце
 
-Выберыце падключаны чат, каб апублікаваць у ім запрашэнне праз яго чат-бота. Публікацыя ў чаце не дае яго ўдзельнікам доступу да прыватнага абмеркавання; запрасіце гэтых людзей як гасцей, калі ім патрэбны доступ. Глядзіце [Інтэграцыі з чатамі](/en/user_manual/integrations/chatbots).
+Абярыце падключаны чат, каб апублікаваць у ім запрашэнне праз яго чат-бота. Публікацыя ў чаце не дае яго ўдзельнікам доступу да прыватнага абмеркавання; запрасіце гэтых людзей як гасцей, калі ім патрэбны доступ. Глядзіце [Інтэграцыі з чатамі](/en/user_manual/integrations/chatbots).
 
 <!-- translation-section: check-your-recipients -->
 
@@ -82,7 +78,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 Пасля выбару групы або канала праверце колькасць атрымальнікаў пад полем. Націсніце на назву групы, каб разгарнуць спіс асобных людзей, затым выберыце **×** побач з імёнамі тых, каго вы не хочаце ўключаць у запрашэнне. Гэта не выдаляе іх з групы і не пазбаўляе доступу, які яны ўжо маюць.
 
-![Аўдыторыя бацькоўскай групы разгорнута ў спіс з імёнамі Samira Patel і Alex Morgan, побач з кожным імем ёсць элемент выдалення](thread_invite_expand.png)
+![Аўдыторыя бацькоўскай групы разгорнута ў спіс асобных удзельнікаў клуба, побач з кожным імем ёсць элемент выдалення](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

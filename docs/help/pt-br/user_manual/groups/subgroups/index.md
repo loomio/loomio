@@ -1,34 +1,32 @@
 ---
 title: Subgrupos
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: c656e4398a0d0fef
-  add-a-subgroup: 2dafbed21d147c02
+  introduction: 49a0477eb751de0d
+  add-a-subgroup: 611b2bae38f79aeb
   subgroup-settings: 737225cc4bebe7e8
-  privacy: d66210a7ca87eb23
+  privacy: 07ec94be54263e88
   permissions: b6dfa2fbf71913f7
-  find-subgroups: 92ec11a817df2b5a
-  invite-to-a-subgroup: 9c672e9470b07ca1
+  find-subgroups: 227cfafaa888bf28
+  invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 20d279d47f1f0b49
+  administer-a-subgroup: 3d9e2879dbac796b
   delete-a-subgroup: 4cc93cd908d342b9
-  how-people-join: 4ea34789d1a261fd
 generated:
-  introduction: 3ae078e3e901a8b1
-  add-a-subgroup: d141a3212c68e2d1
+  introduction: '018bd5a91c6f8d66'
+  add-a-subgroup: 39f55329acaae5b7
   subgroup-settings: 8cd85ca7ab755581
-  privacy: 7dfa0da7b40bc8a0
+  privacy: 362b28fe465c8636
   permissions: b24d5289ce2031c1
-  find-subgroups: 5c0dbb68069dd7e1
-  invite-to-a-subgroup: 2be63922c96a7839
+  find-subgroups: 5755f771692d7a16
+  invite-to-a-subgroup: 943808772cb7811d
   simultaneously-invite-people-to-subgroups-and-parent-group: 373ea6168c5980f5
-  administer-a-subgroup: 52ca98178e60c9b0
+  administer-a-subgroup: a5fc3fc7454fc275
   delete-a-subgroup: 5ca9f2796a69c741
-  how-people-join: 6aadfe3ad593eaa1
 title_source: 9f81e728f70cae3e
 title_generated: d54ff4541651eb81
 ---
@@ -37,11 +35,7 @@ title_generated: d54ff4541651eb81
 
 # Subgrupos
 
-Os subgrupos ajudam você a organizar discussões e membros em torno de equipes ou temas específicos dentro de um grupo principal. Por exemplo, uma organização pode criar subgrupos para:
-
-- Um conselho de governança
-- Uma equipe de trabalho ou grupo de projeto
-- Um tema como estratégia ou aprendizagem
+Os subgrupos oferecem a comitês, conselhos ou equipes de trabalho um espaço próprio dentro de um grupo principal. Use um **subgrupo** quando uma equipe precisar de sua própria lista de membros ou limite de privacidade; use [tags de categoria](/en/user_manual/discussions/tags) para organizar temas que todos no grupo podem ver, ou [eleitores delegados](/en/user_manual/groups/delegated_voters) quando todos discutem juntos, mas apenas um subconjunto vota.
 
 Os subgrupos funcionam como os grupos comuns e têm a maioria dos mesmos recursos e configurações. Uma pessoa pode fazer parte de um subgrupo, como um conselho, sem fazer parte do grupo principal.
 
@@ -54,13 +48,9 @@ Os subgrupos funcionam como os grupos comuns e têm a maioria dos mesmos recurso
 
 Para criar um subgrupo, abra a página do seu grupo principal, selecione **Novo subgrupo** na barra lateral, digite um nome, escolha uma configuração de privacidade e selecione **Iniciar subgrupo**.
 
-![Botão Novo subgrupo na barra lateral da Cooperativa Oatmilk](subgroups-sidebar.png)
+![Formulário de novo subgrupo para a Equipe de Corrida e Segurança](subgroups_new.png)
 
-![Formulário de novo subgrupo para o Grupo de Trabalho de Embalagens](subgroups_new.png)
-
-Quando o subgrupo estiver pronto, [convide pessoas](/en/user_manual/groups/inviting_people) para entrar nele. Você pode alterar o [perfil](/en/user_manual/groups/settings/profile), a [privacidade](/en/user_manual/groups/settings/privacy) e as [funções e permissões](/en/user_manual/groups/settings/permissions) do subgrupo em **Configurações** na página do subgrupo.
-
-![Ação para editar as configurações do grupo no Grupo de Trabalho de Embalagens](subgroups_edit_group_settings.png)
+Quando o subgrupo estiver pronto, [convide pessoas](/en/user_manual/groups/member_management) para entrar nele. Você pode alterar o [perfil](/en/user_manual/groups/settings/profile), a [privacidade](/en/user_manual/groups/settings/privacy) e as [funções e permissões](/en/user_manual/groups/settings/permissions) do subgrupo em **Configurações** na página do subgrupo.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -70,26 +60,9 @@ Quando o subgrupo estiver pronto, [convide pessoas](/en/user_manual/groups/invit
 
 ### Privacidade
 
-Escolha quem pode encontrar o subgrupo e ler suas conversas:
+Os subgrupos oferecem as mesmas opções de privacidade e entrada que os grupos principais (consulte [Privacidade dos grupos](/en/user_manual/groups/settings/privacy) para definições completas), além de uma opção específica para subgrupos: **Visível para o grupo principal**, na qual os membros do grupo principal podem encontrar o subgrupo enquanto suas conversas permanecem privadas para membros do subgrupo e convidados.
 
-| Privacidade | Quem pode encontrá-lo | Quem pode ler suas conversas |
-| --- | --- | --- |
-| **Aberto** | Qualquer pessoa | Qualquer pessoa |
-| **Fechado** | Qualquer pessoa | Membros do subgrupo e convidados |
-| **Visível para o grupo principal** | Membros do grupo principal e membros do subgrupo | Membros do subgrupo e convidados |
-| **Secreto** | Membros convidados para o subgrupo | Membros do subgrupo e convidados |
-
-A permissão **Membros do grupo principal podem ver conversas privadas** também permite que membros do grupo principal leiam as conversas do subgrupo sem entrar nele.
-
-Quando o grupo principal é privado, os subgrupos só podem ser **Visíveis para o grupo principal** ou **Secretos**. Consulte [Privacidade dos grupos](/en/user_manual/groups/settings/privacy) para mais detalhes.
-
-<!-- translation-section: how-people-join -->
-
-### Como as pessoas entram
-
-Escolha [como as pessoas entram](/en/user_manual/groups/settings/privacy#how-people-join) ao criar o subgrupo ou em **Configurações** > **Editar configurações do grupo** > **Privacidade**.
-
-![Configurações de privacidade e entrada no subgrupo](subgroups_privacy_settings.png)
+Quando o grupo principal é privado, os subgrupos só podem ser **Visível para o grupo principal** ou **Secreto**. Altere a privacidade ou as regras de entrada de um subgrupo a qualquer momento em **Configurações → Privacidade**.
 
 <!-- translation-section: permissions -->
 
@@ -105,13 +78,13 @@ Ative **Membros do grupo principal podem ver conversas privadas** em **Permissõ
 
 Selecione o nome do seu grupo principal na barra lateral para ver os subgrupos dele. Nas páginas **Conversas**, **Enquetes**, **Membros**, **Arquivos**, **Tarefas** e **Favoritos** do grupo principal, use o filtro **Subgrupos** para alternar entre **Só este grupo**, **Meus subgrupos** e **Todos os subgrupos**, ou acesse diretamente um subgrupo.
 
-![Subgrupos da Cooperativa Oatmilk listados na barra lateral](subgroups_find_subgroups.png)
+![Subgrupos do Clube de Vela All Hands listados na barra lateral](subgroups_find_subgroups.png)
 
 <!-- translation-section: invite-to-a-subgroup -->
 
 ## Convidar para um subgrupo
 
-Você pode [convidar pessoas para um subgrupo](/en/user_manual/groups/inviting_people) da mesma forma que as convida para um grupo principal. Se elas já fizerem parte do grupo principal ou de outro subgrupo do qual você também faz parte, digite o nome delas ou selecione esse grupo. Depois, expanda o grupo em pessoas individuais e remova quem você não deseja convidar.
+Você pode [convidar pessoas para um subgrupo](/en/user_manual/groups/member_management) da mesma forma que as convida para um grupo principal. Se elas já fizerem parte do grupo principal ou de outro subgrupo do qual você também faz parte, digite o nome delas ou selecione esse grupo. Depois, expanda o grupo em pessoas individuais e remova quem você não deseja convidar.
 
 <!-- translation-section: simultaneously-invite-people-to-subgroups-and-parent-group -->
 
@@ -127,11 +100,10 @@ Ao selecionar **Convidar** na aba **Membros** do seu grupo principal, marque os 
 
 Os subgrupos podem ter seus próprios admins de grupo, diferentes dos admins do grupo principal.
 
-Um admin do grupo principal pode entrar em qualquer subgrupo que não seja secreto e se tornar admin desse subgrupo. Isso não se aplica a subgrupos secretos. Consulte [Gerenciar subgrupos](/en/user_manual/groups/member_management#managing-subgroups) para mais detalhes.
+Um admin do grupo principal pode entrar em qualquer subgrupo que não seja secreto e se tornar admin desse subgrupo. Selecione **Entrar no grupo** na página do subgrupo, depois abra o menu de ações ao lado do seu nome na aba **Membros** e selecione **Admin**.
 
-![Botão Entrar no grupo em um subgrupo fechado](member_join_subgroup.png)
-
-![Ação para tornar admin um admin do grupo principal](member_make_admin.png)
+>[!Note]
+>Isso não se aplica a [subgrupos com privacidade **Secreto**](#privacy).
 
 <!-- translation-section: delete-a-subgroup -->
 

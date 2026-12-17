@@ -17,7 +17,7 @@ This section helps you choose and run Loomio's default proposal templates. For a
 | [Consent](consent/) | Is this safe to try, or is there a meaningful objection? | The group uses consent decision-making |
 | [Consensus](consensus/) | What is your position on this proposal? | The group is seeking collective agreement |
 
-![](proposal_templates_list.png)
+![Proposal templates picker showing Sense check, Advice, Consent, and Consensus](proposal_templates_list.png)
 
 Choose the template whose response options match the question you need answered. Each template page explains its use cases, setup, voting form, and results.
 

@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 554aaa31dda5156e
-  open-invite-people: 18b759a8453379a1
-  choose-an-audience: fb3a2ada68ef7a0d
-  check-your-recipients: aa7af825bc638f40
+  open-invite-people: bf1beadd769233ff
+  choose-an-audience: e25d05ed23f28ef8
+  check-your-recipients: ac5b2055fce15079
   invite-by-name-or-email: 42fbbf1ffb5e7ad8
   guest-access: c36202adb0ec56da
   send-invitations-and-notifications: 6402c03811f46054
@@ -21,9 +21,9 @@ title: Inviter des personnes
 title_source: b926eb8921d85971
 title_generated: 6dcdecac01939914
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -38,8 +38,6 @@ Invitez des personnes pour attirer leur attention sur une discussion ou donner �
 ## Ouvrir Inviter des personnes
 
 Sélectionnez **Inviter des personnes** dans la barre latérale droite du fil pour ouvrir **Gérer les membres du fil de discussion**.
-
-![Inviter des personnes dans la barre latérale du fil](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Sélectionnez le nom de votre groupe pour informer ses membres de la discussion.
 
 Sélectionner un autre groupe invite ses membres à cette discussion. Toute personne qui n’appartient pas au groupe de la discussion est ajoutée en tant qu’invité : elle peut lire ce fil et y participer sans rejoindre le groupe ni accéder à ses autres discussions privées.
 
-Par exemple, le sous-groupe **Bottle Trial Board** peut inviter son groupe parent, **Oatmilk Cooperative**, à discuter de l’essai des bouteilles. Les membres de la coopérative qui ne font pas partie du conseil sont ajoutés en tant qu’invités pour ce fil uniquement.
+Par exemple, le sous-groupe **Committee** peut inviter son groupe parent, **All Hands Sailing Club**, à examiner le protocole de sécurité hivernale. Les membres du club qui ne font pas partie du comité sont ajoutés en tant qu’invités pour ce fil uniquement.
 
-![Le groupe parent Oatmilk Cooperative sélectionné pour une invitation à une discussion de Bottle Trial Board, avec le nombre de destinataires et un message demandant à chacun d’examiner le plan](thread_invite_parent_group.png)
+![Le groupe parent All Hands Sailing Club sélectionné pour une invitation à une discussion de Committee, avec le nombre de destinataires et le message d’invitation](thread_invite_parent_group.png)
 
 ### Inviter des délégués
 
@@ -80,7 +78,7 @@ Sélectionnez un salon de discussion connecté pour y publier l’invitation par
 
 Après avoir choisi un groupe ou un canal, vérifiez le nombre de destinataires sous le champ. Sélectionnez le nom du groupe pour afficher les personnes qui le composent, puis sélectionnez **×** à côté de chaque personne que vous souhaitez exclure. Cela ne les retire pas de leur groupe et ne supprime pas les accès dont elles disposent déjà.
 
-![Les destinataires du groupe parent affichés individuellement, Samira Patel et Alex Morgan, avec une commande de retrait à côté de chaque nom](thread_invite_expand.png)
+![Les destinataires du groupe parent affichés sous forme de membres individuels du club, avec une commande de retrait à côté de chaque nom](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

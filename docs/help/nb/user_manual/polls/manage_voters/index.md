@@ -1,39 +1,39 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
   send-the-invitations: f12fc1806394f916
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: 3b69051d296e65c3
-  invite-people-to-vote-in-a-poll: 35cc6cef28dbe927
-  choose-an-audience: efa3a7b4e43ccf11
-  check-your-recipients: a24a690bd55bc9c8
+  invite-people-to-vote-in-a-poll: 0dd851a2dd26cd89
+  choose-an-audience: 63902b8626f1b322
+  check-your-recipients: 526c9daace8a74ed
   invite-guests-or-experts: 25a9081fd52aca0a
   send-the-invitations: 5277c5bfa465308e
   engage-people-while-a-poll-is-running: 72c6d92c44886746
   add-voters-to-the-poll: 043e3edbba00807a
   remove-people-from-the-poll: 2860929c3695ae8f
   remind-people-to-vote: ad0a021ece1071c7
-  view-notification-history: 4c662e8fd682f0f7
+  view-notification-history: f8e8d33788f60532
   close-early: 5450e4ffd3288806
   reopen: 461dbf0bceeace64
 title: Administrer velgere
 title_source: 10858faa0464257e
 title_generated: 12413a04979f4789
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -50,9 +50,7 @@ Bruk **Administrer velgere** for å gi personer stemmerett og invitere dem til �
 
 ## Inviter personer til å stemme
 
-Når du starter en avstemning med **Kun utvalgte personer**, åpnes **Administrer velgere** automatisk. Du kan også åpne vinduet ved å velge **Administrer velgere** i avstemningen.
-
-![Knappen Administrer velgere nederst i en avstemning](proposal_after_start.png)
+Når du starter en avstemning med **Bare utvalgte personer**, åpnes **Administrer velgere** automatisk. Du kan også åpne vinduet ved å velge **Administrer velgere** i avstemningen.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -72,15 +70,13 @@ I en [direktetråd](/en/user_manual/discussions/direct_discussions) viser listen
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Velg en mottakergruppe for å invitere disse personene samlet. Hvis du for eksempel velger **Oatmilk Cooperative**, inkluderes alle i den gruppen. Du kan også velge et tilkoblet chatterom for å publisere invitasjonen der. Når du publiserer i et chatterom, blir ikke medlemmene der lagt til som velgere.
+Velg en mottakergruppe for å invitere disse personene samlet. Hvis du for eksempel velger **All Hands Sailing Club**, inkluderes alle i den gruppen. Du kan også velge et tilkoblet chatterom for å publisere invitasjonen der. Når du publiserer i et chatterom, blir ikke medlemmene der lagt til som velgere.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Kontroller hvem som er inkludert
 
 Når du har valgt en mottakergruppe, viser feltet navnet og hvor mange personer som er inkludert. Kontroller antallet før du sender invitasjonen.
-
-![Oatmilk Cooperative valgt, med antall mottakere vist under feltet](proposal_invite_members.png)
 
 Velg navnet på mottakergruppen for å vise de enkelte personene. Deretter kan du velge **×** ved siden av en person for å utelate vedkommende fra denne invitasjonen. Dette fjerner ikke personen fra gruppen.
 
@@ -142,7 +138,7 @@ Velg **Minn på** i avstemningen, velg mottakerne (for eksempel **Personer som i
 
 Åpne avstemningens meny med tre prikker (**⋯**) og velg **Varselhistorikk** for å se hvem som ble invitert, når hver invitasjon ble sendt, og om den ble lest når denne informasjonen er tilgjengelig.
 
-![Varselhistorikk som viser mottakerne av en invitasjon til en avstemning](../../discussions/notifying_people/poll_notification_example.png)
+![Varselhistorikk som viser mottakerne av en invitasjon til en avstemning](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

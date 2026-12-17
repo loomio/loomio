@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 9abf3f7f04756c33
   set-members-vote-weights: '001782d09878d8ca'
-  use-weighted-voting-in-a-poll: cc58ba7fa2cbe3cf
-  results: c446e838921cd185
+  use-weighted-voting-in-a-poll: 5cb976e299621739
+  results: f6756b7248053c5a
 title: Głosowanie ważone
 title_source: 0b971991dfcacbab
 title_generated: 1437e8c9ffd70664
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,8 +55,6 @@ Nie możesz korzystać z głosowania ważonego i [głosowania anonimowego](/en/u
 
 Aby zmienić wagę głosu jednej osoby, wybierz **Zarządzaj wyborcami**, a następnie wybierz wagę obok jej imienia i nazwiska. Aby zmienić wagi wszystkich głosujących, wybierz **Ustaw wszystkie wagi głosów**. Możesz skopiować wagę każdego członka z grupy lub nadać wszystkim tę samą wartość. Głosujący, którzy nie są członkami grupy, otrzymują wagę `1`.
 
-![Przycisk Zarządzaj wyborcami w ankiecie](poll-manage-voters.png)
-
 ![Głosujący w ankiecie z indywidualnymi wagami głosów](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -74,7 +72,7 @@ W ankietach typu Propozycja i Wybór wiersz **Nie zagłosował(a)** pokazuje lic
 
 Wagi głosów mają również zastosowanie do [kworum](/en/user_manual/polls/quorum) i [wymagań dotyczących udziału głosów](/en/user_manual/polls/vote_share_requirements).
 
-W poniższym przykładzie Jamie oddaje głos **Zgoda** z wagą `2`. Trzy osoby oddają głos **Nie zgadzam się**, z wagami `1`, `0` i `0`. Dwie osoby, z wagami `2` i `1`, jeszcze nie głosowały.
+W poniższym przykładzie Mateo oddaje głos **Zgoda** z wagą `2`. Trzy osoby oddają głos **Nie zgadzam się**, z wagami `1`, `0` i `0`. Dwie osoby, z wagami `2` i `1`, jeszcze nie głosowały.
 
 Na opcję Zgadzam się przypada jeden z czterech oddanych głosów, ale dwie trzecie sumy wag oddanych głosów. Oddane głosy stanowią połowę sumy wag głosów wszystkich uprawnionych głosujących, więc kworum wynoszące 60 procent nie zostało osiągnięte.
 

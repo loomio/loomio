@@ -1,26 +1,26 @@
 ---
 title: Конфиденциальность группы
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
   visible-to-parent-group: 96b8595d3bc6ce4b
 generated:
-  introduction: 365fdd21cc39ee1d
+  introduction: 38518fc397f5d589
   open: a94c885025786038
   follow-an-open-group: 883855371754ff6d
   closed: 1b39166bc3266881
   secret: 80a055377e48f52b
-  how-people-join: 2aa0c5dd9ce10191
+  how-people-join: 61d27862e31b5e1e
   group-directory: f4d2f46e7f1eba32
   visible-to-parent-group: eea736726154f4a0
 title_source: 8b4497d54a7fcd97
@@ -31,7 +31,7 @@ title_generated: 5240ef2e3f1aeed3
 
 # Конфиденциальность группы
 
-Настройки конфиденциальности определяют, кто может найти группу и читать её содержимое. На странице группы откройте **Настройки**, выберите **Редактировать настройки группы**, затем выберите **Конфиденциальность**.
+Настройки конфиденциальности определяют, кто может найти группу и читать её содержимое. На странице группы откройте **Настройки** и выберите **Конфиденциальность**.
 
 ![Настройки конфиденциальности группы](group_privacy_settings.png#width-90)
 
@@ -83,7 +83,7 @@ title_generated: 5240ef2e3f1aeed3
 | **Вступление по запросу** | Люди отправляют запрос на вступление и ждут одобрения |
 | **Только по приглашению** | Для вступления нужно приглашение |
 
-Если требуется одобрение, люди выбирают **Вступить в группу**, отвечают на вопрос для вступающих в группу и отправляют запрос на вступление. Инструкции по настройке вопроса, рассмотрению запросов и приглашению людей напрямую приведены на странице [Приглашение людей](/en/user_manual/groups/inviting_people#request-to-join-group).
+Если требуется одобрение, люди выбирают **Вступить в группу**, отвечают на вопрос для вступающих в группу и отправляют запрос на вступление. Инструкции по настройке вопроса, рассмотрению запросов и приглашению людей напрямую приведены на странице [Участники](/en/user_manual/groups/member_management#request-to-join-group).
 
 <!-- translation-section: group-directory -->
 

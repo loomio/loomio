@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 7f108700a770f055
+  introduction: bae115a5802fe3d7
   common-uses: 59abd4ec018ac328
   boards-and-governance: 92b214cf385660da
   member-participation: 144d4142dffbc59e
@@ -14,11 +14,11 @@ generated:
 title: Dyskusje
 title_source: 60157cfcfe3f31c3
 title_generated: 854481fc5bfcd233
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -36,7 +36,7 @@ Dyskusje możesz wykorzystywać do różnych celów: od przekazywania bieżącyc
 
 W miarę dodawania komentarzy i oddawania głosów w wątku powstaje zapis najważniejszych etapów, do których możesz przejść w dowolnym momencie. Na początek zapoznaj się z instrukcjami [Rozpocznij dyskusję](/en/user_manual/discussions/starting_a_discussion/) i [Korzystanie z wątków](/en/user_manual/discussions/using_discussions/).
 
-![Dyskusja „Butelki zwrotne dla klientów kawiarni” z komentarzem i propozycją](discussion-example.png)
+![Dyskusja „Zimowe regaty o zmierzchu i protokół bezpieczeństwa na wodzie” z komentarzem i propozycją](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

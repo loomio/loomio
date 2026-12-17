@@ -1,22 +1,16 @@
 ---
 title: Csoport indítása
-source_revision: 0b150ed0d45cdf188e78310227fe9a71a7a069b8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/starting_a_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-03'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e4a7f31457eb0382
-  group-details: 0fcf6c809c12050b
-  group-name: 2ba5592281dfcbcb
-  group-handle: 64928a4bbab65b9b
-  group-description: 48af06ef795dd9a9
+  introduction: b71584725369ee4e
+  group-details: 65377c199e63870f
 generated:
-  introduction: d65e2310a39164df
-  group-details: ce336c3095b8ff96
-  group-name: 8b701ba9c37c1017
-  group-handle: f3c834159dc2828f
-  group-description: f818b13b8f978eee
+  introduction: 54740fd966c27a35
+  group-details: a0ebb6e7811e4459
 title_source: c5a16dbe0863ecd7
 title_generated: a40889da54a4f18b
 ---
@@ -25,36 +19,16 @@ title_generated: a40889da54a4f18b
 
 # Új csoport indítása
 
-Ha még nem használod a Loomiót, ingyenes próbaidőszakkal indíthatsz csoportot a [Loomio weboldalán](https://www.loomio.com/). Az ingyenes próbaidőszak alatt a csoportod további 30 napot és egy ingyenes oktatóhívást kap a Loomio csapatának egyik tagjával, amint két másik ember csatlakozik a csoporthoz. Ha már használod a Loomiót, és szeretnél egy másik csoportot indítani, válaszd ki az **Új csoport** lehetőséget az oldalsávban, vagy ha az oldalsáv be van zárva, az oldal tetején található csoportváltó menüben.
+Ha még nem használod a Loomiót, ingyenes próbaidőszakkal indíthatsz csoportot a [Loomio weboldalán](https://www.loomio.com/). Ha már használod a Loomiót, és szeretnél egy másik csoportot indítani, válaszd ki az **Új csoport** lehetőséget az oldalsávban, vagy ha az oldalsáv be van zárva, az oldal tetején található csoportváltó menüben.
 
 A legtöbb szervezetnek csak egy szülőcsoportra van szüksége, amelyen belül annyi [alcsoport](/en/user_manual/groups/subgroups) lehet, amennyire szükség van.
-
-![](new_group.png)
 
 <!-- translation-section: group-details -->
 
 ## A csoport adatai
 
-![](new_group_start.png#width-80)
+![Új csoport indítása űrlap kitöltött névvel, fogantyúval, kategóriával és leírással](new_group_start.png#width-80)
 
-<!-- translation-section: group-name -->
+Adj meg egy rövid, egyértelmű értéket a **Csoport neve** mezőben, valamint egy rövid szöveget a **Leírás** mezőben, hogy az új tagok megismerjék a csoportot. A Loomio automatikusan kitölti a **Fogantyú** mezőt a csoportod web- és e-mail-címéhez (például `loomio.com/your-group-handle` és `your-group-handle@loomio.com`), amelyet most testreszabhatsz, vagy később is megváltoztathatsz.
 
-### A csoport neve
-
-Adj rövid, egyértelmű nevet a csoportodnak.
-
-<!-- translation-section: group-handle -->
-
-### A csoport azonosítója
-
-A Loomio automatikusan rendel egy azonosítót a csoportodhoz a neve alapján. Ez az azonosító szerepel a csoport URL-jében és e-mail-címében, például: `loomio.com/your-group-handle` és `your-group-handle@loomio.com`.
-
-Az azonosítót a beállítás során szerkesztheted, később pedig a csoport beállításaiban módosíthatod. Ha megváltoztatod, a régi azonosítót használó hivatkozások és e-mail-címek továbbra is működnek. A Loomio legfeljebb három korábbi azonosítót őriz meg; ezután a legrégebbi azonosító lejár.
-
-<!-- translation-section: group-description -->
-
-### A csoport leírása
-
-Adj meg egy rövid leírást, amely a csoport oldalának tetején jelenik meg, és tájékoztatja az új tagokat a csoportról.
-
-Válassz egy [adatvédelmi beállítást](/en/user_manual/groups/settings/privacy), majd válaszd ki az **Indíts csoportot** lehetőséget a csoport létrehozásához. Automatikusan te leszel a csoport első adminja, és ezeket az adatokat később módosíthatod a csoport beállításaiban.
+Válassz egy [adatvédelmi beállítást](/en/user_manual/groups/settings/privacy), majd válaszd ki az **Indíts csoportot** gombot a csoport létrehozásához. Automatikusan te leszel az első csoportadmin, és a nevet, a fogantyút, a leírást, a logót és a borítóképet bármikor frissítheted a [Csoportprofil](/en/user_manual/groups/settings/profile) oldalon.

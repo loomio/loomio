@@ -1,15 +1,15 @@
 ---
 title: E-mailadres
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: 4b1675f403a48f9d
+  introduction: 40736ca03de749e5
   preventing-unauthorized-emails: f0488efa24cc4f6a
 title_source: f2488fd4ef4adbc6
 title_generated: ca351133d550c4ae
@@ -17,7 +17,7 @@ title_generated: ca351133d550c4ae
 
 <!-- translation-section: introduction -->
 
-# Stuur een e-mail om een thread in je groep te starten
+# E-mailadres van de groep
 
 Elke Loomio-groep heeft een eigen e-mailadres. Je kunt een e-mail naar dit adres sturen of doorsturen om een nieuwe thread in de groep te starten.
 

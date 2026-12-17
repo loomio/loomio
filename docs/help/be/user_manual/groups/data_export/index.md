@@ -1,25 +1,23 @@
 ---
 title: Экспарт дадзеных
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 988679ffd3d29834
-  export-data: '024783a0614721d2'
+  introduction: c9b0e9850c4ed11f
+  export-data: 321428e867497678
   export-group-data-as-csv: c0845f09bff828f2
   export-group-data-as-html: 659fd5e14956b00e
   export-group-data-as-json: 4c2131f4518b7469
-  print-thread-to-pdf: 1a1d0598f4277ba1
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
 generated:
-  introduction: a75e71f64f8697d1
-  export-data: 466c3e9213cc0886
+  introduction: e36c670e231cf653
+  export-data: b4933249415c1d57
   export-group-data-as-csv: 537ae03003e3b7bf
   export-group-data-as-html: c6831d2927fbe901
   export-group-data-as-json: 69aecf81a965b49f
-  print-thread-to-pdf: 72669d27aefaccb4
   import-your-group-data-on-another-loomio-server: 8d3251dc83d53f96
 title_source: 29049648f87b87f5
 title_generated: 9fc25a543c5b2272
@@ -34,7 +32,7 @@ title_generated: 9fc25a543c5b2272
 - Спампаваць дадзеныя ўдзельнікаў групы, каб праверыць яе склад.
 - Архіваваць або аналізаваць тэмы, каментарыі і апытанні вашай групы.
 - Адкрыць вынікі апытання ў электроннай табліцы або апрацаваць іх з дапамогай скрыпта.
-- [Раздрукаваць тэму або апытанне ці захаваць іх у PDF для ўласнага архіва.](#print-thread-to-pdf)
+- [Раздрукаваць тэму або захаваць яе ў фармаце PDF ці Markdown](/en/user_manual/discussions/using_discussions#print) для ўласнага архіва.
 - Перанесці вашу групу разам з карыстальнікамі, тэмамі, апытаннямі і файламі на іншы сервер Loomio.
 
 Вы можаце скарыстацца гэтай функцыяй, каб перайсці з хостынгу Loomio на [ўласны сервер](https://github.com/loomio/loomio). Калі вы падтрымліваеце ўласны сервер і хочаце перайсці на хостынг з абслугоўваннем ад Loomio ў ЗША, ЕС або Аўстраліі, [звяжыцеся з намі](/contact).
@@ -47,7 +45,7 @@ title_generated: 9fc25a543c5b2272
 
 Экспартаваць дадзеныя групы могуць толькі адміністратары групы. Адкрыйце **Налады** на старонцы групы і выберыце **Экспартаваць дадзеныя групы**.
 
-![Дзеянне экспарту дадзеных групы на старонцы налад Oatmilk Cooperative](group_export_group_data.png)
+![Старонка экспарту дадзеных групы з варыянтамі спампоўвання ў фарматах CSV, HTML і JSON](group_export_group_data.png)
 
 Loomio рыхтуе экспарт у фонавым рэжыме і дасылае вам па электроннай пошце спасылку для спампоўвання, калі экспарт гатовы. Спасылка дзейнічае на працягу аднаго тыдня.
 
@@ -84,14 +82,6 @@ Loomio рыхтуе экспарт у фонавым рэжыме і дасыл�
 - Падгрупы, якія чакаюць выдалення
 - Ананімныя апытанні, якія яшчэ не закрытыя
 - Прамыя тэмы і апытанні, якія не належаць да групы
-
-<!-- translation-section: print-thread-to-pdf -->
-
-## Друк тэмы ў PDF
-
-Каб захаваць асобную тэму для ўласнага архіва, адкрыйце яе меню дзеянняў і выберыце **Друк**. Loomio стварае HTML-старонку з каментарыямі, апытаннямі, галасамі, высновамі і фарматаваннем тэмы. Скарыстайцеся інструментам друку ў вашым браўзеры, каб раздрукаваць яе або захаваць у PDF, ці скапіюйце змесціва ў іншы дакумент.
-
-![Дзеянне друку для абмеркавання зваротных бутэлек](discussion_print_discussion.png#width-90)
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

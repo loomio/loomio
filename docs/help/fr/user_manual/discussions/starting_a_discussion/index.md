@@ -1,23 +1,23 @@
 ---
 title: Démarrer une discussion
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: 9b7b69b29690f7bb
-  new-discussion: 8978a4e45a8e936b
+  new-discussion: b19c3160de3b930c
   group: a6441b24a64720dd
-  invite-and-notify: 8bd43f4c13502240
+  invite-and-notify: 3b995383b8729faa
   tags: 7440d278138f713a
   title: 7758fb500493236c
   context: fa99fc4ab29f3584
@@ -43,9 +43,9 @@ Sélectionnez **Nouveau fil** sur la page de votre groupe ou de n’importe quel
 
 Loomio affiche les [modèles de discussion](/en/user_manual/discussions/templates/) de votre groupe. Choisissez un modèle ou **Modèle vierge** pour ouvrir le formulaire de discussion.
 
-![Bouton Nouveau fil sur la page de la coopérative Oatmilk](new-discussion-button.png)
+![Bouton Nouveau fil sur la page du All Hands Sailing Club](new-discussion-button.png)
 
-![Formulaire de création d’une discussion pour planifier l’essai de bouteilles consignées](new-discussion-example.png)
+![Formulaire de création d’une discussion pour planifier le tableau des bénévoles et le plan de sécurité de la régate de printemps](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -64,17 +64,9 @@ Le champ **Inviter** détermine qui reçoit une notification immédiatement lors
 
 Les membres du groupe peuvent voir une discussion dans leur groupe même si vous ne les notifiez pas. Ajouter un membre du groupe au champ **Inviter** lui envoie une notification dans Loomio et par e-mail.
 
-Sélectionnez un groupe pour notifier tous ses membres, ou développez le groupe pour choisir des membres individuellement. Sélectionnez **×** à côté d’un nom pour exclure cette personne de la liste des destinataires.
+Sélectionnez un groupe pour notifier tous ses membres, ou développez le groupe pour choisir des membres individuellement. Sélectionnez **×** à côté d’un nom pour exclure cette personne de la liste des destinataires. Vous pouvez aussi saisir le nom d’un membre pour le sélectionner, ou entrer une adresse e-mail pour inviter un invité. Un invité peut voir ce fil et y participer, mais ne peut pas voir les autres discussions privées du groupe sans y être invité.
 
-![Champ Inviter développé pour afficher les destinataires individuels](../notifying_people/thread_notification.png)
-
-Commencez à saisir le nom d’un membre, puis sélectionnez-le dans la liste.
-
-![Recherche de Samira Patel dans le champ Inviter](../notifying_people/thread_notify_user.png)
-
-Saisissez une adresse e-mail pour inviter un invité. Un invité peut voir ce fil et y participer, mais ne peut pas voir les autres discussions privées du groupe sans y être invité.
-
-![Ajout de l’adresse e-mail d’un invité dans le champ Inviter](../notifying_people/thread_notify_email.png)
+![Champ Inviter développé pour afficher les membres individuels du club pendant la saisie de l’adresse e-mail d’un invité externe](../notifying_people/thread_notification.png)
 
 Vous pouvez aussi démarrer une discussion sans notifier personne. Les membres du groupe peuvent toujours la trouver dans Loomio et, selon leurs paramètres de notification, elle peut apparaître dans leur e-mail récapitulatif.
 

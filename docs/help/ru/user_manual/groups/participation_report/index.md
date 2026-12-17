@@ -1,28 +1,28 @@
 ---
 title: Отчёт об участии
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: 24bc7ba2e92b5583
+  introduction: cd6193372602cbe2
   what-s-in-the-report: 7283520d596e0800
-  actions-per-month: 158be06d6f9a09cb
-  tag-usage: b055b8197932495a
+  actions-per-month: 79ff7a66cccc3d4c
+  tag-usage: 3eced9134aa76f88
   actions-per-user: df93fbb40946c42a
   voting-record-per-user: 0314c67bc3ca28bc
-  users-per-country: ec3501e2065e62c6
-  actions-per-country: c09c3ae9a9e92ebb
+  users-per-country: a676df527887670f
+  actions-per-country: 256311f405e6b184
 title_source: ee140bf2af2bcf29
 title_generated: 14ada13bcf510dd0
 ---
@@ -39,8 +39,6 @@ title_generated: 14ada13bcf510dd0
 
 Чтобы открыть отчёт, откройте **Настройки** на странице группы и выберите **Отчет об участии**. В любой таблице отчёта выберите заголовок столбца, чтобы отсортировать данные по этому столбцу.
 
-![Пункт «Отчет об участии» на странице настроек группы Oatmilk Cooperative](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## Что входит в отчёт
@@ -51,7 +49,7 @@ title_generated: 14ada13bcf510dd0
 
 Этот график показывает количество веток, комментариев, опросов, голосов и реакций за каждый выбранный интервал времени и помогает заметить изменения активности. Выберите подпись на графике, чтобы скрыть или показать соответствующий показатель.
 
-![Элементы управления отчётом об участии, итоговые показатели и график активности группы Oatmilk Cooperative](group_participation_report_graph.png)
+![Элементы управления отчётом об участии, итоговые показатели и график активности группы All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ title_generated: 14ada13bcf510dd0
 
 Эта диаграмма показывает, как часто применялись теги за выбранный период. Например, вы можете увидеть, сколько обсуждений использовали определённый процесс принятия решений или шаблон.
 
-![Использование тегов «Производство», «Партнёрство с кафе» и «Операционная деятельность» с течением времени](group_participation_report_tags.png)
+![Использование тегов «Регата и финансирование», «Безопасность и гонки» и «Клубный флот» с течением времени](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ title_generated: 14ada13bcf510dd0
 
 Эта таблица показывает количество участников выбранных групп в каждой стране, определяемой по их текущим IP-адресам.
 
-![Пользователи выбранных групп по странам](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Действия по странам
 
 Эта таблица группирует ветки, комментарии, опросы, голоса и реакции по стране, определённой для каждого участника.
-
-![Действия, сгруппированные по странам](group_participation_report_actions_per_country.png)

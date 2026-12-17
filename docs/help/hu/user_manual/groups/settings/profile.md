@@ -1,18 +1,18 @@
 ---
 title: Csoportprofil
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: 91723773f750df9a
+  introduction: 7833f9deb9d9a026
   description: 94299b0add34d1e1
   cover-image-and-logo: 3377183aeca3399c
   name: 6b3dc5d36ca9af5d
@@ -25,7 +25,7 @@ title_generated: ffc6119576241a70
 
 # Csoportprofil
 
-A Profil lapon állíthatod be, hogyan jelenik meg és mutatkozik be a csoportod. A csoport oldalán nyisd meg a **Beállítások** menüt, válaszd ki **A csoportbeállítások szerkesztése** menüpontot, majd a **Profil** lapot.
+A Profil oldalon állíthatod be, hogyan jelenik meg és mutatkozik be a csoportod. A csoport oldalán nyisd meg a **Beállítások** menüt, és válaszd ki a **Profil** menüpontot.
 
 ![A csoportprofil beállításai](group_profile.png)
 

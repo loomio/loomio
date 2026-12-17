@@ -1,24 +1,24 @@
 ---
 title: Інтеграції чату
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/chatbots/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 46c095b75ad63f90
-  what-it-looks-like-in-chat: f317dcdbffe349dc
+  what-it-looks-like-in-chat: 78614682ad80d1ef
   generate-a-webhook-url: ededdedfffbe6bcb
-  set-up-a-chat-integration: 5a727120f9967d49
-  invite-to-poll: ffa06cde4354b243
-  automatic-notifications: 21e1f83202af63e1
+  set-up-a-chat-integration: 5ebbcc602e331061
+  invite-to-poll: 611f636522ff3123
+  automatic-notifications: f7f9d1423c621f05
 generated:
   introduction: 5ba82ecd9b785b3c
-  what-it-looks-like-in-chat: 2ffe0288cd413e96
+  what-it-looks-like-in-chat: eced20346ee99d5b
   generate-a-webhook-url: 6a371fc56779b852
-  set-up-a-chat-integration: 191c4c3240759371
-  invite-to-poll: f678f603e000bd4d
-  automatic-notifications: 2ef9dc0b92c6804f
+  set-up-a-chat-integration: 15ced7a4c44d1c8d
+  invite-to-poll: 6cba6e20047da57c
+  automatic-notifications: 365fecaabe80ee1e
 title_source: 0eca19d30c6d7d3c
 title_generated: cabbf17c354c8fd1
 ---
@@ -39,7 +39,7 @@ Loomio підтримує Slack, Discord, Microsoft Teams, Matrix і Mattermost.
 
 ## Як це виглядає в чаті
 
-![](chatbot_in_slack.png)
+![Приклад сповіщення Loomio, опублікованого в каналі Slack](chatbot_in_slack.png)
 
 <!-- translation-section: generate-a-webhook-url -->
 
@@ -62,14 +62,9 @@ Loomio підтримує Slack, Discord, Microsoft Teams, Matrix і Mattermost.
 Щоб додавати або редагувати інтеграції чату, ви повинні бути адміністратором групи.
 
 1. Після налаштування вашого сервісу чату (див. вище) відкрийте **Налаштування** на сторінці вашої групи в Loomio та виберіть **Інтеграції чату**.
+2. Додайте нову інтеграцію чату для вашого сервісу, введіть назву (наприклад, "Чат All Hands Sailing Club") і вставте URL вебхука.
 
-   ![](loomio-group-settings.png)
-
-   ![](loomio-settings-chatbots.png)
-
-2. Додайте нову інтеграцію чату для вашого сервісу, введіть назву (наприклад, "Discord #general") і вставте URL вебхука.
-
-   ![](loomio-chatbot-form.png)
+   ![Форма інтеграції чату з назвою, URL вебхука та прапорцями автоматичних сповіщень](loomio-chatbot-form.png)
 
 3. Виберіть події, про які потрібно автоматично надсилати сповіщення, або залиште їх невибраними, якщо хочете надсилати сповіщення лише вручну, а потім збережіть налаштування. Ви можете змінити ці налаштування будь-коли.
 
@@ -79,18 +74,10 @@ Loomio підтримує Slack, Discord, Microsoft Teams, Matrix і Mattermost.
 
 Щоб повідомити учасників вашого чату про опитування або обговорення, відкрийте його та виберіть **Запросити** (або іншу дію для надсилання сповіщень, наприклад **Поширити висновок**, **Нагадати проголосувати** або **Опитування відредаговано**). Виберіть вашу інтеграцію чату зі списку одержувачів і надішліть сповіщення.
 
-![](invite_button_on_proposal.png)
-
-![](invite_to_vote_1.png)
-
-![](invite_to_vote_2.png)
-
-![](chatbot_in_slack.png)
+![Модальне вікно керування виборцями, у якому інтеграцію чату вибрано як одержувача, а повідомлення зі сповіщенням готове до надсилання](invite_to_vote_2.png)
 
 <!-- translation-section: automatic-notifications -->
 
 ### Автоматичні сповіщення
 
 Щоб надсилати сповіщення щоразу, коли відбувається певна подія, відредагуйте інтеграцію чату та виберіть цю подію.
-
-![](chatbot_enable_automatic_notifications.png)

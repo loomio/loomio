@@ -1,39 +1,39 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
   send-the-invitations: f12fc1806394f916
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: 108191bbd6aee513
-  invite-people-to-vote-in-a-poll: e26db2cad25e9416
-  choose-an-audience: eee94b16907db009
-  check-your-recipients: 516b7d797d14018b
+  invite-people-to-vote-in-a-poll: 3e87fa6a44485732
+  choose-an-audience: 7dd4be9ec5d3f5e5
+  check-your-recipients: a2e657e4a8db52a3
   invite-guests-or-experts: f632908c5bfa7da7
   send-the-invitations: 20d7a66ce06fe04c
   engage-people-while-a-poll-is-running: 7d012c6a6b830cd6
   add-voters-to-the-poll: fb16fb72c73afbbf
   remove-people-from-the-poll: fb9794cd127422d3
   remind-people-to-vote: 3e3a72ca8e858f4b
-  view-notification-history: a97edcdc831c43c6
+  view-notification-history: 95288758fabace1d
   close-early: 703a493f9f9b7a7c
   reopen: 2354fa2b3a3fdb06
 title: Zarządzaj wyborcami
 title_source: 10858faa0464257e
 title_generated: 63bc353df402a9bf
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -51,8 +51,6 @@ Użyj opcji **Zarządzaj wyborcami**, aby przyznać osobom prawo głosu i zapros
 ## Zaproś osoby do głosowania
 
 Gdy rozpoczniesz ankietę z ustawieniem **Tylko wybrane osoby**, okno **Zarządzaj wyborcami** otworzy się automatycznie. Możesz je też otworzyć, wybierając **Zarządzaj wyborcami** w ankiecie.
-
-![Przycisk Zarządzaj wyborcami na dole ankiety](proposal_after_start.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -72,15 +70,13 @@ W [bezpośrednim wątku](/en/user_manual/discussions/direct_discussions) zamiast
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Wybierz odbiorców, aby zaprosić te osoby razem. Na przykład wybranie **Oatmilk Cooperative** obejmuje wszystkich członków tej grupy. Możesz też wybrać połączony pokój czatu, aby opublikować tam zaproszenie — opublikowanie zaproszenia w pokoju czatu nie dodaje jego uczestników do głosujących.
+Wybierz odbiorców, aby zaprosić te osoby razem. Na przykład wybranie **All Hands Sailing Club** obejmuje wszystkich członków tej grupy. Możesz też wybrać połączony pokój czatu, aby opublikować tam zaproszenie — opublikowanie zaproszenia w pokoju czatu nie dodaje jego uczestników do głosujących.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Sprawdź, kogo obejmuje zaproszenie
 
 Po wybraniu odbiorców pole pokazuje ich nazwę i liczbę uwzględnionych osób. Sprawdź tę liczbę przed wysłaniem zaproszenia.
-
-![Wybrana grupa Oatmilk Cooperative z liczbą odbiorców widoczną pod polem](proposal_invite_members.png)
 
 Wybierz nazwę odbiorców, aby rozwinąć listę poszczególnych osób. Następnie możesz wybrać **×** obok osoby, aby pominąć ją w tym zaproszeniu. Nie usuwa to tej osoby z grupy.
 
@@ -142,7 +138,7 @@ Wybierz **Przypomnij** w ankiecie, wybierz odbiorców (na przykład **Ci, którz
 
 Otwórz menu z trzema kropkami (**⋯**) w ankiecie i wybierz **Historia powiadomień**, aby sprawdzić, kogo zaproszono, kiedy wysłano każde zaproszenie oraz czy zostało przeczytane, jeśli ta informacja jest dostępna.
 
-![Historia powiadomień z odbiorcami zaproszenia do ankiety](../../discussions/notifying_people/poll_notification_example.png)
+![Historia powiadomień z odbiorcami zaproszenia do ankiety](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

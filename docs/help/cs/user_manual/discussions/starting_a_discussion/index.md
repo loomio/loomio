@@ -1,28 +1,28 @@
 ---
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: 07e866605e212772
-  new-discussion: 9e2cb5e7f3e75e95
+  new-discussion: 3945ad0f8bec2308
   group: b9b6e329a9628a31
-  invite-and-notify: 540d05f5a8c89028
+  invite-and-notify: 82dff34021d4c510
   tags: 9c4c033dddc589f5
   title: bb4af598d0431399
   context: 5c1048d3eb3902d8
 title: Zahájit diskusi
 title_source: 7373febfac25054c
 title_generated: 98633db2e4cf2a31
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,11 +39,11 @@ Můžeš položit jednoduchou otázku nebo sdílet podrobné podklady s odkazy a
 
 Na stránce své skupiny nebo kterékoli podskupiny vyber **Nové vlákno**.
 
-Loomio zobrazí [šablony diskusí](/en/user_manual/discussions/templates/) tvé skupiny. Vyber šablonu nebo **Prázdnou šablonu** a otevře se formulář diskuse.
+Loomio zobrazí [šablony diskusí](/en/user_manual/discussions/templates/) tvé skupiny. Vyber šablonu – nebo možnost **Prázdná šablona** – a otevře se formulář diskuse.
 
-![Tlačítko Nové vlákno na stránce Oatmilk Cooperative](new-discussion-button.png)
+![Tlačítko Nové vlákno na stránce All Hands Sailing Club](new-discussion-button.png)
 
-![Formulář pro zahájení diskuse o plánování zkušebního provozu vratných lahví](new-discussion-example.png)
+![Formulář pro zahájení diskuse o plánování rozpisu dobrovolníků a bezpečnostního plánu pro jarní regatu](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -62,17 +62,9 @@ Pole **Pozvat** určuje, kdo dostane oznámení ihned po zahájení diskuse.
 
 Členové skupiny mohou vidět diskusi ve své skupině, i když jim nepošleš oznámení. Když přidáš člena skupiny do pole **Pozvat**, dostane oznámení v Loomiu i e-mailem.
 
-Vyber skupinu, pokud chceš poslat oznámení všem jejím členům, nebo ji rozbal a vyber jednotlivé členy. Pokud chceš někoho vynechat, vyber **×** vedle jména.
+Vyber skupinu, pokud chceš poslat oznámení všem jejím členům, nebo ji rozbal a vyber jednotlivé členy. Pokud chceš někoho vynechat, vyber **×** vedle jména. Můžeš také napsat jméno člena a vybrat ho, nebo zadat e-mailovou adresu a pozvat hosta. Host může toto vlákno vidět a zapojit se do něj, ale ostatní soukromé diskuse ve skupině uvidí jen s pozvánkou.
 
-![Rozbalené pole Pozvat zobrazující jednotlivé příjemce](../notifying_people/thread_notification.png)
-
-Začni psát jméno člena a vyber ho ze seznamu.
-
-![Hledání jména Samira Patel v poli Pozvat](../notifying_people/thread_notify_user.png)
-
-Zadej e-mailovou adresu a pozvi hosta. Host může toto vlákno vidět a zapojit se do něj, ale ostatní soukromé diskuse ve skupině uvidí jen s pozvánkou.
-
-![Přidání e-mailové adresy hosta do pole Pozvat](../notifying_people/thread_notify_email.png)
+![Rozbalené pole Pozvat s jednotlivými členy klubu při psaní e-mailové adresy externího hosta](../notifying_people/thread_notification.png)
 
 Diskusi můžeš zahájit i bez odeslání oznámení. Členové skupiny ji stále mohou najít v Loomiu a podle svého nastavení oznámení ji mohou vidět také v souhrnném e-mailu.
 

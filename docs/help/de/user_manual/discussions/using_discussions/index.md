@@ -1,52 +1,52 @@
 ---
 title: Threads verwenden
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
   introduction: f04bfcfd5d767c24
-  thread-anatomy: 8c8f6393917dc4e4
-  discussion-context: 82cfa27c1c3e6161
-  notify-people-about-context-changes: 89165c012a1a710e
-  navigation: d407d6a14fe4ba30
+  thread-anatomy: 4faed23bcbb87d83
+  discussion-context: 618e73dc73c11ff4
+  notify-people-about-context-changes: 4742a1773412e7ab
+  navigation: 6e0afb64268e0910
   notifications-and-members: 21bb3b5d392c31c2
-  email-notifications-for-this-thread: 3815be85f7e40239
+  email-notifications-for-this-thread: a24de41ee093fc34
   invite-people: 4759f5db4b8b6c31
-  seen-by: 881b42cd1a2fed4d
+  seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 2a239569629d46a9
-  print: b626084908f85a8c
-  markdown: f6468648c2fd6b91
-  thread-settings-and-display: 9e1723af3ef1c96f
-  pin-or-unpin-a-thread: 25265a99d3883d8f
-  move-a-thread: 4d7231526110d371
+  actions: 22746686ff95df3c
+  print: f6630386810b976f
+  markdown: e253021cb31612fb
+  thread-settings-and-display: e61dd99c32d53f96
+  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
+  move-a-thread: 5ba69aa1ab40356a
   lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: afd0742cbbb13eea
+  delete-a-thread: 6f5d63ebb8840a92
 generated:
   introduction: cd0840604d3fc05d
-  thread-anatomy: 5302592763ea38fe
-  discussion-context: a64c3c1dffe6ed64
-  notify-people-about-context-changes: 674e02788a3136cf
-  navigation: b6900f7747d5bf3f
+  thread-anatomy: f40586a235dee676
+  discussion-context: 74962ce05913c61d
+  notify-people-about-context-changes: 752c9c0eef87b191
+  navigation: 402a23883c2fb9af
   notifications-and-members: 8d9a331d4f0d259d
-  email-notifications-for-this-thread: c395bd09a0defc7e
+  email-notifications-for-this-thread: 34e1a9dc102554b4
   invite-people: f579b659a5f98d42
-  seen-by: b2e02df8817c3018
+  seen-by: df054730824254aa
   notified: 9186210682e6fe1b
-  actions: 579f777527f324a5
-  print: 1800e670500cf5fd
-  markdown: '09843c67a286b47c'
-  thread-settings-and-display: 735882509f15fa88
-  pin-or-unpin-a-thread: 1025ed3092cd74ae
-  move-a-thread: aa98832c5198e154
+  actions: '084761fe542c599e'
+  print: 580c7e4ca786ef20
+  markdown: 4a6c0515c85282d0
+  thread-settings-and-display: 8366c4381ea5e81d
+  pin-or-unpin-a-thread: e86c1c0da7120f2b
+  move-a-thread: d17bb690e3b361f3
   lock-or-unlock-a-thread: '0962d530713bb72f'
-  delete-a-thread: 0d131c9100586d60
+  delete-a-thread: f951ba5c79ab6758
 title_source: 99e2d1eb313f35c4
 title_generated: 59731df42f979665
 needs_review:
-  markdown: check the interface label "**Enthaltung**" for "**Abstain**"
+  markdown: check the interface label "**Gesamt**" for "**Total**"
 ---
 
 <!-- translation-section: introduction -->
@@ -61,7 +61,7 @@ Eine Diskussion hält ihren Kontext, ihre Kommentare, Abstimmungen und Fazits in
 
 Ein typischer Thread sieht so aus:
 
-![](thread_navigation.png)
+![Thread zur Genehmigung der Regatta-Finanzierung mit Titel, Schlagwörtern, Kontext, Budgettabelle, Kommentaren, Vorschlag und rechter Seitenleiste](thread_navigation.png)
 
 Die wichtigsten Bestandteile eines Threads sind:
 
@@ -78,13 +78,9 @@ Die wichtigsten Bestandteile eines Threads sind:
 
 Der **Kontext** bleibt oben im Thread und setzt den Rahmen für das Gespräch oder die Entscheidung.
 
-![](thread_context.png)
-
 Du schreibst den Kontext, wenn du eine Diskussion beginnst, und kannst ihn über das Stiftsymbol (**Bearbeiten**) aktualisieren. Im Verlauf des Gesprächs kannst du den Kontext um neue Hintergrundinformationen, eine Tagesordnung oder das abschließende Fazit ergänzen.
 
 Mit der Formatierungsleiste unter dem Textfeld kannst du Text formatieren, Dateien anhängen, Bilder einfügen und Videos einbetten. Siehe [Text formatieren und Dateien anhängen](/en/user_manual/discussions/formatting/).
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -95,8 +91,6 @@ Wenn du den Kontext bearbeitest, nutze **Was hat sich geändert?**, um deine Än
 ![Bearbeitung eines Diskussionskontexts mit einer Zusammenfassung der Änderung und den zu benachrichtigenden Personen](../notifying_people/thread_editcontext.png)
 
 Der Thread hält fest, dass du den Kontext bearbeitet hast, und die Personen, die du benachrichtigst, erhalten deine Zusammenfassung.
-
-![Ein Eintrag im Thread zeigt, dass der Diskussionskontext bearbeitet wurde](../notifying_people/thread_edit_comment.png)
 
 <!-- translation-section: navigation -->
 
@@ -112,7 +106,7 @@ Der Bereich **Springen zu** in der rechten Seitenleiste hilft dir, dich durch ei
 
 Kommentare mit einer `H1`–`H3`-Überschrift, Abstimmungen und Vorschläge erscheinen automatisch als Meilenstein-Links. Wähle einen beliebigen Eintrag unter **Springen zu**, um direkt dorthin zu gelangen.
 
-![](thread_timeline_1.png)
+![Navigation „Springen zu“ in der rechten Seitenleiste mit Überschriften, Meilensteinen und ungelesenen Aktivitäten](thread_timeline_1.png)
 
 Wenn du einen Kommentar, eine Abstimmung, eine Stimme oder ein Fazit veröffentlichst, markiert Loomio deinen eigenen Eintrag als gelesen.
 
@@ -128,8 +122,6 @@ In der rechten Seitenleiste kannst du deine E-Mail-Benachrichtigungen für den T
 
 Wähle deine aktuelle Benachrichtigungseinstellung aus, um festzulegen, ob Loomio dir E-Mails zu allen Aktivitäten, nur zu Aktivitäten mit einer gezielten Benachrichtigung an dich oder zu keinen Aktivitäten sendet. Wenn du alle Aktivitäten auswählst, können in einem aktiven Thread viele E-Mails entstehen.
 
-![In der Diskussionsseitenleiste ist die Option für E-Mails bei Benachrichtigungen ausgewählt](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### Leute einladen
@@ -142,9 +134,7 @@ Wähle **Leute einladen** in der rechten Seitenleiste, um Personen einzuladen od
 
 **Angesehen von** zeigt, wer den Thread geöffnet hat und wann. Prüfe damit, ob wichtige Personen wichtige Informationen gesehen haben.
 
-![Angesehen von und benachrichtigt im Bereich der Thread-Mitglieder](../notifying_people/thread_engagement.png)
-
-![Fenster Angesehen von mit einer Liste der Thread-Mitglieder](../notifying_people/thread_seenby.png)
+![Fenster „Angesehen von“ mit einer Liste der Clubmitglieder, die den Thread gelesen haben](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -161,8 +151,6 @@ Wähle **Leute einladen** in der rechten Seitenleiste, um Personen einzuladen od
 ## Thread-Einstellungen
 
 Thread-Admins und Gruppen-Admins können **Thread-Einstellungen** auswählen, um die Anordnung von Antworten und weitere Diskussionsoptionen einzustellen.
-
-![](thread_display.png)
 
 ![Thread-Einstellungen mit Layout, Abstimmungsbegrenzungen, Berechtigungen für Anhänge und einer Begrenzung der Kommentarlänge](thread_layout_options.png)
 
@@ -194,23 +182,17 @@ Die rechte Seitenleiste enthält Aktionen für den gesamten Thread. Einige Aktio
 
 Die angezeigten Aktionen hängen von deinen Berechtigungen ab. Gruppen-Admins können Threads verwalten. Die Gruppeneinstellungen können auch Mitgliedern bestimmte Verwaltungsaktionen erlauben. Siehe [Gruppenberechtigungen](/en/user_manual/groups/settings/permissions).
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### Drucken
 
 Wähle **Drucken**, um eine druckfreundliche Ansicht des Threads zu öffnen. Nutze den Druckdialog deines Browsers, um sie als PDF zu speichern.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 Wähle **Markdown**, um den Thread als strukturiertes Markdown zu exportieren. Wähle **Markdown kopieren**, um ihn in deine Zwischenablage zu kopieren, oder **Markdown herunterladen**, um eine `.md`-Datei für Sitzungsprotokolle, Archive, Dokumente oder KI-Werkzeuge zu speichern.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 Der Export beginnt mit einem YAML-Metadatenblock, der den Thread-Schlüssel, die URL, die Gruppe, die Datumsangaben und die Schlagwörter enthält. Danach folgen der Diskussionskontext und alle Kommentare, Abstimmungen, Stimmen und Fazits in der Reihenfolge und Verschachtelung des Threads. Jede Abstimmung bildet einen Abschnitt. Kommentare, Stimmen und Fazits werden als Blockzitate dargestellt, die die verfassende Person, den Zeitstempel, die Eintragsnummer und die Reaktionen zeigen.
 
@@ -220,64 +202,58 @@ Eine Diskussion mit einem Kommentar, Reaktionen, einem Vorschlag, zwei Stimmen, 
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 Die Überschriften und Beschriftungen verwenden die von dir ausgewählte Sprache. Inhalte von Teilnehmenden bleiben in ihrer ursprünglichen Sprache.
@@ -292,8 +268,6 @@ Angeheftete Threads bleiben oben auf der Gruppenseite. Gruppen heften häufig Be
 
 Wähle **Thread lösen**, um einen Thread wieder nach Aktivität einzuordnen.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### Einen Thread verschieben
@@ -305,7 +279,7 @@ Vor dem Verschieben zeigt Loomio an, wie viele Personen ihren Zugang verlieren w
 - **Verschieben in eine andere Gruppe oder Untergruppe:** Um Personen als Gäste zu behalten, benötigst du die Berechtigung, Gäste in die Zielgruppe einzuladen. Bestehende Gäste behalten ihren Zugang.
 - **Umwandeln in einen direkten Thread:** Personen, die bereits teilgenommen haben, behalten automatisch ihren Zugang. Wenn du die Option zum Beibehalten der Gäste wählst, behalten auch die übrigen bisherigen Mitglieder und Gäste ihren Zugang. Du und die Person, die den Thread erstellt hat, werdet Thread-Admins.
 
-![](../discussion_management/move_thread_select.png)
+![Dialog „Thread verschieben“ mit All Hands Sailing Club und seinen Untergruppen in der Zielauswahl](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >Beginne einen Entwurf als direkte Diskussion oder in einer privaten Untergruppe und verschiebe ihn in die Gruppe, wenn er fertig ist.
@@ -329,5 +303,3 @@ Um einen gesperrten Thread zu finden, öffne den Diskussionsfilter auf der Grupp
 Das Löschen eines Threads entfernt ihn dauerhaft und lässt sich nicht rückgängig machen. Sperre den Thread stattdessen, wenn du ihn später möglicherweise brauchst.
 
 Wähle **Diskussion löschen** und bestätige das Löschen.
-
-![](../discussion_management/thread_delete.png)

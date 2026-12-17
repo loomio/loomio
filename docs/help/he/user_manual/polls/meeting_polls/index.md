@@ -1,20 +1,20 @@
 ---
 title: סקר זמן
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/meeting_polls/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8586dd16468554c8
-  time-poll: 83fe37c85a508993
-  voting: 852eefea6b16965b
-  outcome: a795be3a28cdb0d4
+  introduction: 404ec4352752e9d8
+  time-poll: 5f8f610e8120e655
+  voting: 494d64c410952c30
+  outcome: 7162d3c30d912e3e
 generated:
-  introduction: ee25e66b12de1da2
-  time-poll: f3b9c12c50fba3cf
-  voting: dadeaddbbfecbfb6
-  outcome: dc726462e981501d
+  introduction: 01b0b51923b95879
+  time-poll: 230691d8697050a5
+  voting: 9cc0ebc7795ae513
+  outcome: d3f82e7e4f9e54f4
 title_source: 8e2a07d7257fbc04
 title_generated: fe52860ad7a50271
 ---
@@ -25,19 +25,15 @@ title_generated: fe52860ad7a50271
 
 ניתן להשתמש ב**סקר זמן** כדי למצוא מועד לפגישה או לאירוע לצד שאר הפעילות של הקבוצה ב־Loomio. אפשרויות התאריך והשעה מוצגות לכל משתתף לפי אזור הזמן המקומי שלו.
 
-![](meeting_polls.png)
-
 <!-- translation-section: time-poll -->
 
 ## הגדרת הסקר
-
-![](timepoll_label.png)
 
 יש לתת לסקר הזמן כותרת ולהוסיף פרטים. יש להזין אפשרויות של תאריכים ושעות לפי אזור הזמן המקומי ולהגדיר את משך הפגישה.
 
 בעת בחירת האפשרויות, יש להתחשב באנשים באזורי זמן אחרים כדי שהמועדים יתאימו לכולם.
 
-![](timepoll_options.png)
+![הגדרת סקר זמן עם משך פגישה ואפשרויות של תאריכים ושעות](timepoll_options.png)
 
 <!-- translation-section: voting -->
 
@@ -45,7 +41,7 @@ title_generated: fe52860ad7a50271
 
 לכל אפשרות של מועד, המשתתפים מסמנים אם יש זמינות, אם ניתן להשתתף במידת הצורך או אם אין זמינות. ניתן גם להוסיף נימוק להצבעה כדי להסביר את הזמינות או להציע מועדים אחרים. אם אף אחת מהאפשרויות אינה מתאימה, ניתן לערוך את הסקר ולהוסיף מועדים חדשים.
 
-![](timepoll_vote.png)
+![סימון זמינות באפשרויות המועדים בסקר זמן](timepoll_vote.png)
 
 התוצאות מתעדכנות במהלך ההצבעה ומציגות את הזמינות של כל משתתף בכל מועד.
 
@@ -55,7 +51,7 @@ title_generated: fe52860ad7a50271
 
 לאחר סגירת סקר הזמן, יש לבחור את המועד המתאים ביותר ולשתף מסקנה. להסבר על מסקנות, ניתן לעיין ב[שיתוף מסקנה](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
 
-![](timepoll_outcome.png)
+![טופס המסקנה של סקר זמן עם זמן הפגישה שנבחר, שם, מיקום והצהרה](timepoll_outcome.png)
 
 - **לְהוֹדִיעַ**: יש להוסיף את האנשים שיוזמנו לפגישה או לאירוע.
 - **זמן פגישה**: יש לבחור את המועד המתאים ביותר. האפשרויות מוצגות לפי [אזור הזמן שבפרופיל](/en/user_manual/users/user_profile#time-zone).
@@ -64,3 +60,5 @@ title_generated: fe52860ad7a50271
 - **הצהרה**: יש לסכם את ההחלטה ולכלול הנחיות לפגישה לפי הצורך.
 
 המסקנה מתעדת את המועד שנבחר, שם הפגישה, משך הפגישה, המיקום וההצהרה. כדי לבקש אישורי הגעה, יש לבחור ב**יצירת אירוע** במסקנה. פעולה זו פותחת [סקר אירוע](/en/user_manual/polls/events) נפרד שבו המועד והמיקום שנבחרו כבר ממולאים. תגובות הזמינות נשארות בסקר הזמן; תגובות ההגעה שייכות לאירוע.
+
+![מסקנה שפורסמה בסקר זמן המציגה את המועד שנבחר, המיקום וכפתור יצירת אירוע](timepoll_calendar.png)

@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 4526320029ca0268
-  save-a-bookmark: 3855beff6126a218
-  view-your-bookmarks: 36d441a4ada6425f
+  save-a-bookmark: ce63e187b8cae1a1
+  view-your-bookmarks: 23a3dde1be726288
   remove-a-bookmark: 5e66cedf4b86c3fa
 generated:
   introduction: 1a7581cd612eaa6c
-  save-a-bookmark: af429bb540d018e3
-  view-your-bookmarks: 588228e3c276eaa3
+  save-a-bookmark: e60025d7c49eaa0b
+  view-your-bookmarks: ccca63b757fbdf5c
   remove-a-bookmark: 4884fc48d938015b
 title: Zakładki
 title_source: 96316f0f6404dbe1
 title_generated: ecec6cb673b9fdda
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Do zakładek możesz dodawać:
 
 Otwórz menu działań danego elementu i wybierz **Zapisz zakładkę**. Menu działań jest zwykle oznaczone trzema kropkami. W przypadku dyskusji użyj menu działań obok jej tytułu; w przypadku komentarza, głosu, propozycji, ankiety lub konkluzji użyj menu przy danym elemencie.
 
-![](save_bookmark.png)
+![Otwarte menu działań komentarza z podświetloną opcją Zapisz zakładkę](save_bookmark.png)
 
 <!-- translation-section: view-your-bookmarks -->
 
@@ -49,7 +49,7 @@ Otwórz **Zakładki** na stronie **Wszystkie grupy**, aby zobaczyć wszystkie za
 
 Na stronie zakładek ostatnio zapisane elementy znajdują się na początku listy. Każdy wiersz pokazuje rodzaj elementu i jego autora. Wybierz wiersz, aby wrócić do elementu zapisanego w zakładkach.
 
-![](bookmarks_page.png)
+![Strona Zakładki z listą zapisanych konkluzji, głosów, ankiet, komentarzy i dyskusji z przyciskami usuwania](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 

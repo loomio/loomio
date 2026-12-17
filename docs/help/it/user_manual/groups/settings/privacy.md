@@ -1,26 +1,26 @@
 ---
 title: Privacy del gruppo
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
   visible-to-parent-group: 96b8595d3bc6ce4b
 generated:
-  introduction: b3a49888bc047c47
+  introduction: d491397251add517
   open: c0aa8b6e7829f18f
   follow-an-open-group: a890d5449e36959a
   closed: d4de1d5f5366cc88
   secret: 712125a7a3035b83
-  how-people-join: e426d7542b0ec6b0
+  how-people-join: 65bce1787adabd01
   group-directory: 65060d2f3a4e3ec9
   visible-to-parent-group: a16714c7623fafa6
 title_source: 8b4497d54a7fcd97
@@ -31,7 +31,7 @@ title_generated: aee2a9f312743c44
 
 # Privacy del gruppo
 
-La privacy determina chi può trovare un gruppo e chi può leggerne i contenuti. Nella pagina del gruppo, apri **Configurazione**, seleziona **Modifica le impostazioni del gruppo** e scegli **Privacy**.
+La privacy determina chi può trovare un gruppo e chi può leggerne i contenuti. Nella pagina del gruppo, apri **Configurazione** e scegli **Privacy**.
 
 ![Impostazioni della privacy del gruppo](group_privacy_settings.png#width-90)
 
@@ -83,7 +83,7 @@ In **Come si uniscono al gruppo le persone?**, scegli una delle seguenti opzioni
 | **Chiedi di entrare** | Le persone richiedono l'iscrizione e attendono l'approvazione |
 | **Solo su invito** | Le persone hanno bisogno di un invito per iscriversi |
 
-Quando è richiesta l'approvazione, le persone selezionano **Iscriviti al gruppo**, rispondono alla domanda di iscrizione e inviano una richiesta. Consulta [Invitare persone](/en/user_manual/groups/inviting_people#request-to-join-group) per le istruzioni su come personalizzare la domanda, esaminare le richieste e invitare direttamente le persone.
+Quando è richiesta l'approvazione, le persone selezionano **Iscriviti al gruppo**, rispondono alla domanda di iscrizione e inviano una richiesta. Consulta [Membri](/en/user_manual/groups/member_management#request-to-join-group) per le istruzioni su come personalizzare la domanda, esaminare le richieste e invitare direttamente le persone.
 
 <!-- translation-section: group-directory -->
 

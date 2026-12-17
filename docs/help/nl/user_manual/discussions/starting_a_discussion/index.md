@@ -1,23 +1,23 @@
 ---
 title: Start een discussie
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: 39072aa3c5344be6
-  new-discussion: 3788ee2c75b6ba61
+  new-discussion: cb37ab74eb4461c6
   group: c88d445bf2ed45cb
-  invite-and-notify: 813a813be906b581
+  invite-and-notify: a1124c67f5f62431
   tags: 8929fdb5e1cde9fd
   title: a4f5b44d62237238
   context: 98dd5ccb427c5815
@@ -41,9 +41,9 @@ Selecteer **Nieuwe thread** op jouw groepspagina of op een subgroepspagina.
 
 Loomio toont de [discussiesjablonen](/en/user_manual/discussions/templates/) van jouw groep. Kies een sjabloon of **Lege sjabloon** om het discussieformulier te openen.
 
-![Knop Nieuwe thread op de pagina van Oatmilk Cooperative](new-discussion-button.png)
+![Knop Nieuwe thread op de pagina van All Hands Sailing Club](new-discussion-button.png)
 
-![Formulier om een discussie te starten over het plannen van een proef met statiegeldflessen](new-discussion-example.png)
+![Formulier om een discussie te starten voor het plannen van het vrijwilligersrooster en het veiligheidsplan voor de Spring Regatta](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -62,17 +62,9 @@ Het veld **Uitnodigen** bepaalt wie meteen een melding ontvangt wanneer je de di
 
 Groepsleden kunnen een discussie in hun groep zien, ook als je ze geen melding stuurt. Als je een groepslid toevoegt aan **Uitnodigen**, ontvangt dat lid een melding in Loomio en per e-mail.
 
-Selecteer een groep om iedereen in die groep een melding te sturen, of klap de groep uit om individuele leden te kiezen. Selecteer **×** naast een naam om die persoon uit de lijst met ontvangers te verwijderen.
+Selecteer een groep om iedereen in die groep een melding te sturen, of klap de groep uit om individuele leden te kiezen. Selecteer **×** naast een naam om die persoon weg te laten. Je kunt ook de naam van een lid typen om die persoon te selecteren, of een e-mailadres invoeren om een gast uit te nodigen. Een gast kan deze thread zien en eraan deelnemen, maar kan andere privédiscussies in de groep alleen zien na een uitnodiging.
 
-![Uitgeklapt veld Uitnodigen met individuele ontvangers](../notifying_people/thread_notification.png)
-
-Begin de naam van een lid te typen en selecteer dat lid in de lijst.
-
-![Zoeken naar Samira Patel in het veld Uitnodigen](../notifying_people/thread_notify_user.png)
-
-Voer een e-mailadres in om een gast uit te nodigen. Een gast kan deze thread zien en eraan deelnemen, maar kan andere privéd discussies in de groep alleen zien na een uitnodiging.
-
-![Een e-mailadres van een gast toevoegen aan het veld Uitnodigen](../notifying_people/thread_notify_email.png)
+![Uitgeklapt veld Uitnodigen met individuele clubleden terwijl het e-mailadres van een externe gast wordt getypt](../notifying_people/thread_notification.png)
 
 Je kunt ook een discussie starten zonder iemand een melding te sturen. Groepsleden kunnen de discussie nog steeds in Loomio vinden en zien deze mogelijk in hun samenvattingsmail, afhankelijk van hun meldingsinstellingen.
 

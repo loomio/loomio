@@ -14,8 +14,6 @@ Configure how a proposal or poll works, who can vote, and how results appear. Mo
 
 Choose the proposal or poll template you want to use.
 
-![](proposal_templates.png)
-
 ![The proposal form, from its title and details through voting options, duration, who can vote, and the collapsed More settings panel](proposal_new.png)
 
 <!-- translation-section: add-content -->
@@ -41,8 +39,6 @@ Each template provides default voting options. Depending on the template, you ca
 - Drag the handle to change the order of voting options.
 - Select **Add option** to add a voting option when the template allows custom options.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Edit voting options
@@ -54,7 +50,7 @@ Select the pencil icon beside a voting option to edit it:
 - **Meaning:** A sentence explaining what choosing this option means.
 - **Reason prompt:** A question prompting voters to explain their choice.
 
-![](proposal_edit_option.png)
+![The Edit voting option dialog showing Option name, Icon, Meaning, and Reason prompt](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -86,7 +82,7 @@ After you start a **Selected people only** poll, **Manage voters** opens so you 
 
 Open **More settings** to configure reminders, anonymous voting, vote reasons, result visibility, [quorum](/en/user_manual/polls/quorum/), [weighted voting](/en/user_manual/polls/weighted_voting/), and **Show options in random order** (available on Choose, Score, Allocate, and Rank polls to reduce order bias).
 
-![](settings_advanced.png)
+![The expanded More settings panel showing reminders, anonymous voting, vote reasons, result visibility, quorum, and weighted voting](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -126,8 +122,6 @@ Prompt voters to explain why they voted the way they did. Available settings dep
 - **Required:** Every voter must give a reason.
 - **Disabled:** Removes the vote-reason field.
 
-![](vote_reason_options.png)
-
 The conditional settings follow the voting icon rather than the option name, so they still apply if you rename Disagree to Objection. The Consent template defaults to **Required for disagree or block**, the Consensus template defaults to **Required for block**, and other templates default to **Optional**. The poll author can change this setting for an individual poll.
 
 **Limit reason to maximum 500 characters:** Checked by default to keep vote reasons concise. Uncheck this to allow longer reasons.
@@ -153,7 +147,7 @@ Before voting opens, anyone with permission to edit the poll can change its deta
 
 Open the three-dot menu at the bottom right of the poll.
 
-![](proposal_edit.png)
+![A poll card with its three-dot management menu open](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -175,7 +169,7 @@ Group admins can save templates. Members can also save them when **Members can c
 
 **Notification history** shows who was notified and whether each notification has been read.
 
-![](proposal_notification_history.png)
+![The Notification history modal showing who was notified about a poll and whether each notification was read](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -189,15 +183,13 @@ Select **Export** to download poll status and results as a spreadsheet (.csv) fi
 
 Open the thread's three-dot menu and select **Print** to open a printable HTML view of the discussion and its polls. You can print it or save it as a PDF for publishing or archiving.
 
-![](proposal_print.png#width-80)
+![A printable HTML report of a discussion and its poll results](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Delete
 
 Select **Delete** and confirm to permanently remove the poll. Deleted polls cannot be restored. An **Item removed** marker remains in the thread.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

@@ -1,15 +1,15 @@
 ---
 title: Directe discussies
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 56aa24c18e5f3ba9
+  introduction: cc76bff10719bd13
   contacting-someone-via-a-direct-discussion: 005212fcd97fd7d9
 title_source: ccfab058f1f7c146
 title_generated: 90913ba5a7c017ab
@@ -25,7 +25,7 @@ Voeg mensen of e-mailadressen toe aan het veld **Uitnodigen** om te bepalen wie 
 
 Directe discussies ondersteunen dezelfde reacties, peilingen en opmaakhulpmiddelen als groepsdiscussies. Ze zijn geschikt voor privégesprekken of concepten wanneer een subgroep niet nodig is.
 
-![Een formulier voor een directe discussie waarin geen groep is geselecteerd en Samira Patel in het veld Uitnodigen staat](direct-discussion-example.png)
+![Een formulier voor een directe discussie waarin geen groep is geselecteerd en Ryan Tane in het veld Uitnodigen staat](direct-discussion-example.png)
 
 Open **Alle groepen** en selecteer **Direct** bij **Threads** (of selecteer het aantal directe threads op de kaart **Threads**) om jouw directe discussies te bekijken. Selecteer daar **Nieuwe thread** om een directe discussie te starten. Je kunt ook **Mensen** openen onder **Alle groepen** en **Directe thread** naast iemands naam selecteren.
 

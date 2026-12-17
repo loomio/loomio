@@ -19,9 +19,9 @@ Choose records selections, not the strength or order of preferences. Use [Score]
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Example: set a planning-meeting agenda
+## Example: set the committee meeting agenda
 
-Oatmilk Cooperative needs to decide which parts of a returnable-bottle trial need the most time at its next planning meeting. The poll asks each person to choose up to two topics. Its details explain how the result will be used, and each option includes enough information to tell it apart from the others.
+All Hands Sailing Club needs to decide which topics need the most time at next week's committee meeting. The poll asks each member to choose up to two topics. Its details explain how the result will be used, and each option includes enough information to tell it apart from the others.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -29,25 +29,21 @@ Oatmilk Cooperative needs to decide which parts of a returnable-bottle trial nee
 
 Give the poll a specific question as its title. In **Details**, explain what participants should consider and how the result will be used. Add each option, then set **Minimum choices** and **Maximum choices**.
 
-![](form.png)
+![The Choose poll form showing the title, details, options, and minimum and maximum choices](form.png)
 
 Set both limits to 1 when participants must choose exactly one option. Set a higher maximum when you want a shortlist. Avoid allowing so many choices that participants can select nearly every option, as that makes the result less useful.
 
 Select the pencil icon beside an option to add a meaning or further explanation. This helps when a short option name could be read in different ways.
 
-![](edit_option.png)
-
 Under **More settings**, turn on **Show options in random order** to avoid giving an advantage to the first option.
-
-![](random_order.png)
 
 <!-- translation-section: vote -->
 
 ## Vote
 
-Participants select their preferred options within the minimum and maximum limits. In this example, the voter selects **Cafe collection schedule** and **Washing workflow**, then adds a vote reason connecting those choices to the trial.
+Participants select their preferred options within the minimum and maximum limits. In this example, the voter selects **Winter racing calendar** and **Youth scholarship criteria**, then adds a vote reason explaining why both need committee alignment.
 
-![](voting.png)
+![Voting in a Choose poll with two agenda topics selected and a vote reason entered](voting.png)
 
 A vote reason can explain why an option matters and what work participants expect it to cover. If reasons are important to the decision, set the vote-reason requirement before starting the poll.
 
@@ -57,14 +53,12 @@ A vote reason can explain why an option matters and what work participants expec
 
 The results show the share of all selections received by each option, how many voters selected it, and who has not voted. Because each person could choose two options, the percentages show a share of selections rather than a percentage of people.
 
-![](results.png)
+![Choose poll results showing each agenda topic's share of selections and voter count](results.png)
 
-In this example, **Cafe collection schedule** has three selections. **Washing workflow** and **Return-rate reporting** each have two. The result supports giving cafe collections the most agenda time, while the organizer still decides how to divide the remaining time between the tied topics.
+In this example, **Winter racing calendar** has four selections, **Youth scholarship criteria** has three, **Slipway winch repairs** has two, and **Friday twilight BBQ roster** has one. The result supports giving the winter racing calendar and youth scholarship criteria the most agenda time.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Share an outcome
 
 When the poll closes, share an outcome. Say what the group will do with the result, including how any ties are settled. See [Share an outcome](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for how outcomes work.
-
-![An outcome giving cafe collections the most meeting time](outcome.png)

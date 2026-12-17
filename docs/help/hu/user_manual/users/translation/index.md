@@ -1,20 +1,20 @@
 ---
 title: Nyelv és fordítás
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/translation/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 962e69f090ca0471
-  application-translation: 915b96edce0a426f
-  content-translation: 49193ff02b91cd94
-  automatic-translation: fadc871ec672da73
+  application-translation: 27604a461dd2b7c9
+  content-translation: e9efe35dc7465ec1
+  automatic-translation: d83664861e0d3d85
 generated:
   introduction: ceaf96c028d6b9a4
-  application-translation: e35a7c8c71d78404
-  content-translation: 7d1adbef99e3fe69
-  automatic-translation: 6207134f2b7a06a0
+  application-translation: 2f8841a3b74f8671
+  content-translation: ea91519f07936a46
+  automatic-translation: 0dff0ed6e4806dbd
 title_source: 9fd7f67efecb7288
 title_generated: d73de770bbc4af25
 ---
@@ -31,7 +31,7 @@ Változtasd meg a Loomio felületének nyelvét, vagy fordítsd le a beszélget�
 
 A Loomio felismeri a böngésződben előnyben részesített nyelvet. Másik nyelv választásához nyisd meg a **Profil szerkesztése** oldalt, és válaszd ki ott a nyelvet.
 
-![Az előnyben részesített nyelv módosítása](change_language.png)
+![A Nyelv legördülő lista és az automatikus tartalomfordítás jelölőnégyzete a Profil szerkesztése oldalon](change_language.png)
 
 <!-- translation-section: content-translation -->
 
@@ -43,7 +43,7 @@ Ha valaki a csoportodban az általad választott nyelvtől eltérő nyelven ír 
 
 A lefordított szöveg felváltja az eredeti szöveget a beszélgetésben. Válaszd az **eredeti** lehetőséget az eredeti szöveg újbóli megjelenítéséhez.
 
-![Egy spanyolról angolra fordított hozzászólás](content_translated.png)
+![Egy lefordított hozzászólás, amelynél látható az Eredeti gomb](content_translated.png)
 
 A Loomio a Google Fordítót használja a tartalom fordításához, amikor kéred.
 
@@ -52,5 +52,3 @@ A Loomio a Google Fordítót használja a tartalom fordításához, amikor kére
 ## Automatikus fordítás
 
 A beszélgetések, hozzászólások és javaslatok automatikus fordításához nyisd meg a **Profil szerkesztése** oldalt, és kapcsold be a **Tartalom automatikus fordítása a saját nyelvemre** lehetőséget. A Loomio a profilodban kiválasztott nyelvre fordítja a tartalmat.
-
-![Az automatikus tartalomfordítás beállítása a Profil szerkesztése oldalon](automatic_translation.png)

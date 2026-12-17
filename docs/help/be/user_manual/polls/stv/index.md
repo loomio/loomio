@@ -1,40 +1,40 @@
 ---
 title: Выбары на СТВ
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
+  round-by-round-details: e56f85e9e615c724
   exporting-ballots: 582555dd13633bf0
-  share-an-outcome: 6a02aed173b368b9
+  share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: f67ca3a3f233e285
   when-to-use-stv: 33f8819ced94b4e9
-  creating-an-stv-election: c55148c5c938ab9f
+  creating-an-stv-election: 046ae67c3e9492da
   number-of-seats: a9a1cc36579e81f0
   counting-method: f3a5261e6524e799
   quota-type: abb44757d3127895
-  how-voting-works: 50f3c08dee428cb7
+  how-voting-works: b8f36f3ce6580ffd
   how-counting-works: 3ce5f9855d7cd166
-  understanding-results: 39887cee0d5c61fa
+  understanding-results: 187f0f5b54f03f34
   method-and-quota: bbac343ea704031b
   elected-candidates: 4c62cdf130afa02d
-  round-by-round-details: 609fdf11f6167e52
+  round-by-round-details: 635447bf79b38227
   exporting-ballots: b4b8801df0c7ef83
-  share-an-outcome: 9fd5105a28f17897
+  share-an-outcome: 3a04bd8dd50ab681
 title_source: cd3e1a4cdc2456a6
 title_generated: 8646575e06e8abf3
 ---
@@ -64,9 +64,9 @@ title_generated: 8646575e06e8abf3
 
 Пры стварэнні апытання выберыце **Выбары па STV** як тып апытання, затым дадайце кандыдатуры як варыянты апытання. Вы можаце наладзіць апытанне, задаўшы **колькасць месцаў**, **метад падліку** і **тып квоты**.
 
-У гэтым прыкладзе кааператыў Oatmilk Cooperative абірае трох людзей для нагляду за выпрабаваннем зваротнай упакоўкі. Форма тлумачыць ролю, пералічвае пяць кандыдатур і выкарыстоўвае Scottish STV з квотай Droop.
+У гэтым прыкладзе All Hands Sailing Club абірае трох удзельнікаў камітэта на двухгадовы тэрмін. Форма тлумачыць ролю, пералічвае пяць кандыдатур і выкарыстоўвае Scottish STV з квотай Droop.
 
-![](form.png)
+![Форма выбараў па STV з трыма месцамі, метадам Scottish STV, квотай Droop і пяццю кандыдатурамі](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meek STV вылічвае квоту без акруглення: для Droop �
 
 ## Як адбываецца галасаванне
 
-У гэтым прыкладзе кааператыў Oatmilk Cooperative абірае трох людзей для нагляду за выпрабаваннем шматразовай упакоўкі. Выбаршчыкі перацягваюць кандыдатуры вышэй за лінію і ранжыруюць іх паводле пераваг:
+У гэтым прыкладзе All Hands Sailing Club абірае трох удзельнікаў у свой валанцёрскі камітэт. Выбаршчыкі перацягваюць кандыдатуры вышэй за лінію і ранжыруюць іх паводле пераваг:
 
-![](stv-vote-in-progress.png)
+![Бюлетэнь выбараў па STV з кандыдатурамі, перацягнутымі вышэй за лінію паводле пераваг](stv-vote-in-progress.png)
 
 - **Пазіцыя 1** = найбольш пажаданая кандыдатура
 - **Пазіцыя 2** = другі выбар
@@ -148,9 +148,9 @@ Meek STV вылічвае квоту без акруглення: для Droop �
 
 ## Як разумець вынікі
 
-Пасля закрыцця апытання вынікі паказваюцца ў некалькіх раздзелах. На гэтых выбарах тры месцы ў камітэце займаюць Samira Patel, Alex Morgan і Morgan Price:
+Пасля закрыцця апытання вынікі паказваюцца ў некалькіх раздзелах. На гэтых выбарах тры месцы ў камітэце займаюць Mei-Ling Zhou, Priya Nair і Mateo Silva:
 
-![](stv-results-summary.png)
+![Зводка вынікаў выбараў па STV з метадам Scottish STV, квотай Droop і трыма абранымі кандыдатурамі](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Meek STV вылічвае квоту без акруглення: для Droop �
 
 Разгарніце **Падрабязнасці па кожным раўндзе**, каб убачыць перадачы галасоў і выбыванні. Кожны радок адпавядае кандыдатуры, а кожны слупок — раўнду падліку. Кожны лік паказвае колькасць галасоў кандыдатуры на пачатку гэтага раўнда:
 
-![](stv-results.png)
+![Разгорнутая табліца падрабязнасцей выбараў па STV па кожным раўндзе з перадачамі лішку і раўндамі выбывання](stv-results.png)
 
 Зялёнае вылучэнне паказвае, калі кандыдатуру абралі, чырвонае — калі яна выбывае, а аранжавае — калі ўзнікае роўнасць галасоў.
 
@@ -189,8 +189,6 @@ Meek STV вылічвае квоту без акруглення: для Droop �
 ## Падзяліцеся высновай
 
 Калі выбары закрыюцца, падзяліцеся высновай. Назавіце абраных людзей і пазначце, калі яны пачынаюць выконваць свае абавязкі. Пра тое, як працуюць высновы, чытайце ў раздзеле [Падзяліцеся высновай](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Выснова з імёнамі абраных удзельнікаў камітэта](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

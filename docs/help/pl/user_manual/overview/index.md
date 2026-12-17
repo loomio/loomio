@@ -2,27 +2,27 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 23775233c671edd4
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: ab4abb1887b60aba
   how-loomio-works: 2dd1eab6cc07d17b
-  groups: 3a57cfe753a90429
-  discussions: b7d9f9b14db797d2
-  polls-and-proposals: 762b903d7b45898d
+  groups: 19d2266ff4645d9d
+  discussions: a098868af4e3fc6b
+  polls-and-proposals: 2a2da963546464b3
   try-it-out: 91f3c9d437adc8ec
   how-people-use-loomio: 99195e90733145af
 title: Pierwsze kroki
 title_source: 831d0f72d242b7d1
 title_generated: b4ac20b012d94452
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Loomio składa się z trzech głównych części: grup, dyskusji i ankiet.
 
 Grupa to miejsce, w którym organizacja, zespół lub społeczność może współpracować. Jej strona główna wyjaśnia cel grupy i zawiera odnośniki do jej wątków, ankiet, członków, plików, zadań, zakładek i ustawień.
 
-![](orientation_group.png)
+![Nagłówek, opis i karty nawigacyjne grupy All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Grupa to miejsce, w którym organizacja, zespół lub społeczność może wspó
 
 Dyskusje gromadzą w jednym miejscu informacje i rozmowy na dany temat. Można dzielić się kontekstem, dodawać komentarze, odpowiadać, reagować i korzystać z ankiet, aby doprowadzić dyskusję do konkluzji.
 
-![](orientation_discussion.png)
+![Dyskusja „Winter Twilight Racing and On-Water Safety Protocol” z kontekstem i komentarzami](orientation_discussion.png)
 
 Z czasem dyskusje tworzą zapis informacji rozważanych przez twoją grupę i podjętych przez nią decyzji, który można przeszukiwać.
 
@@ -67,7 +67,7 @@ Z czasem dyskusje tworzą zapis informacji rozważanych przez twoją grupę i po
 
 Ankiety pomagają grupie poznać preferencje, zebrać rady i podejmować decyzje. Różne szablony ankiet wspierają różne procesy. Propozycja pozwala członkom odnieść się do sugerowanego sposobu działania i wyjaśnić powód swojej odpowiedzi.
 
-![](orientation_proposal.png)
+![Propozycja finansowania regat ze szczegółami oraz opcjami głosowania Zgadzam się, Wstrzymuję się i Nie zgadzam się](orientation_proposal.png)
 
 Ankiety mogą być częścią dyskusji lub być prowadzone niezależnie w sekcji **Ankiety** na stronie grupy.
 

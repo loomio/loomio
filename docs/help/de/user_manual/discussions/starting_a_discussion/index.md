@@ -1,23 +1,23 @@
 ---
 title: Diskussion starten
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: 20381284475669b2
-  new-discussion: b366003847741cfd
+  new-discussion: 4c74371b46227b3e
   group: 8cc33d833bd30d2a
-  invite-and-notify: 86c1028678ddf540
+  invite-and-notify: 658d37748d77250e
   tags: 04fc21d4e6a243f4
   title: 2e9c2c876792b86f
   context: e9e9492e06599447
@@ -43,9 +43,9 @@ Wähle auf deiner Gruppenseite oder der Seite einer Untergruppe **Neuer Thread**
 
 Loomio zeigt die [Diskussionsvorlagen](/en/user_manual/discussions/templates/) deiner Gruppe an. Wähle eine Vorlage oder **Leere Vorlage** aus, um das Diskussionsformular zu öffnen.
 
-![Schaltfläche Neuer Thread auf der Seite der Oatmilk Cooperative](new-discussion-button.png)
+![Schaltfläche Neuer Thread auf der Seite des All Hands Sailing Club](new-discussion-button.png)
 
-![Formular zum Starten einer Diskussion zur Planung des Mehrwegflaschenversuchs](new-discussion-example.png)
+![Formular zum Starten einer Diskussion zur Planung des Freiwilligen-Einsatzplans und Sicherheitsplans für die Spring Regatta](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -64,17 +64,9 @@ Das Feld **Einladen** legt fest, wer sofort benachrichtigt wird, wenn du die Dis
 
 Gruppenmitglieder können eine Diskussion in ihrer Gruppe sehen, auch wenn du sie nicht benachrichtigst. Wenn du ein Gruppenmitglied zum Feld **Einladen** hinzufügst, erhält es eine Benachrichtigung in Loomio und per E-Mail.
 
-Wähle eine Gruppe aus, um alle Mitglieder darin zu benachrichtigen, oder klappe die Gruppe auf, um einzelne Mitglieder auszuwählen. Klicke auf **×** neben einem Namen, damit diese Person keine Benachrichtigung erhält.
+Wähle eine Gruppe aus, um alle Mitglieder darin zu benachrichtigen, oder klappe die Gruppe auf, um einzelne Mitglieder auszuwählen. Klicke auf **×** neben einem Namen, damit diese Person keine Benachrichtigung erhält. Du kannst auch den Namen eines Mitglieds eingeben, um es auszuwählen, oder eine E-Mail-Adresse eingeben, um einen Gast einzuladen. Ein Gast kann diesen Thread sehen und daran teilnehmen, aber andere private Diskussionen in der Gruppe nur sehen, wenn er dazu eingeladen wird.
 
-![Aufgeklapptes Feld Einladen mit einzelnen empfangenden Personen](../notifying_people/thread_notification.png)
-
-Beginne, den Namen eines Mitglieds einzugeben, und wähle es aus der Liste aus.
-
-![Suche nach Samira Patel im Feld Einladen](../notifying_people/thread_notify_user.png)
-
-Gib eine E-Mail-Adresse ein, um einen Gast einzuladen. Ein Gast kann diesen Thread sehen und daran teilnehmen, aber andere private Diskussionen in der Gruppe nur sehen, wenn er dazu eingeladen wird.
-
-![Hinzufügen der E-Mail-Adresse eines Gastes zum Feld Einladen](../notifying_people/thread_notify_email.png)
+![Aufgeklapptes Feld Einladen mit einzelnen Clubmitgliedern während der Eingabe der E-Mail-Adresse eines externen Gastes](../notifying_people/thread_notification.png)
 
 Du kannst eine Diskussion auch starten, ohne jemanden zu benachrichtigen. Gruppenmitglieder können sie weiterhin in Loomio finden und sehen sie je nach ihren Benachrichtigungseinstellungen möglicherweise in ihrer Zusammenfassungs-E-Mail.
 

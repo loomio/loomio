@@ -1,21 +1,21 @@
 ---
 title: Recopilar aportaciones privadas
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: 5b7041cb79df535a
   enable-private-submissions: 353f35d5cbaede74
   set-up-a-private-submission-process: d29b79748326c05f
-  make-a-submission: 3bdd0fbad5d03a32
+  make-a-submission: 5ae13f040d0ff629
   review-submissions: cdce4add6e3589b3
 title_source: e82ab76916d594f4
 title_generated: f8f5c4c7e4c2a96e
@@ -74,6 +74,8 @@ Activar este permiso no hace públicas las discusiones del grupo. Una persona qu
 ## Enviar una aportación
 
 La persona que envía la aportación abre el subgrupo y selecciona **Nuevo hilo**. Loomio muestra las plantillas de discusión del subgrupo. La persona elige la plantilla adecuada, responde a las preguntas e inicia la discusión.
+
+![Vista para no miembros del subgrupo cerrado Youth Scholarships que muestra el botón Nuevo hilo y ninguna aportación privada de otros solicitantes](non_member_submission_view.png)
 
 La discusión pertenece al subgrupo, y Loomio añade a la persona que envía la aportación como invitada a ese hilo, sin convertirla en miembro del subgrupo. Puede participar en su propio hilo con el equipo de revisión, pero no puede ver otras discusiones privadas ni otras aportaciones del subgrupo.
 

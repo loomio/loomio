@@ -1,10 +1,10 @@
 ---
 title: Peilingsjablonen
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: 271b02d506ef55a9
   who-can-manage-templates: '09e75aff055081ac'
@@ -26,13 +26,13 @@ generated:
   template-title-subtitle-and-help: c0a0f874a019a625
   voting-method: be352deb14e23467
   example-title-details-and-tags: d69b0bf54ef53d5f
-  response-options: 3d75fd782ad75a31
+  response-options: 632d664cf213461f
   duration-and-settings: '02645689cef4ed03'
-  manage-the-template-list: c15cb9a14cfb3801
-  save-a-poll-as-a-template: 3ae361db115248c8
-  start-a-new-template: b72713ccb3dc723a
-  configure-the-template: 50f2b0f7274b2ebd
-  edit-a-default-template: 3db420d6c20e1602
+  manage-the-template-list: 6ad5fa4583998407
+  save-a-poll-as-a-template: 40bae5444faef4e2
+  start-a-new-template: 89e7b3e9037fc717
+  configure-the-template: 02117c91b4283a9f
+  edit-a-default-template: b726e3a38c827927
 title_source: 114cca246e357304
 title_generated: '0990c400c548d976'
 ---
@@ -55,11 +55,9 @@ Het sjabloon vult een inleiding, voorbeeldinhoud, opties en instellingen in. Con
 
 <!-- translation-section: save-a-poll-as-a-template -->
 
-### Opslaan als sjabloon
+### Bewaren als sjabloon
 
-Om een bestaand voorstel of een bestaande peiling opnieuw te gebruiken, open je het actiemenu en selecteer je **Opslaan als sjabloon**.
-
-![Een voorstel met het actiemenu geopend en Opslaan als sjabloon gemarkeerd](save_as_template.png)
+Om een bestaand voorstel of een bestaande peiling opnieuw te gebruiken, open je het actiemenu en selecteer je **Bewaren als sjabloon**.
 
 Stemdatums, kiezers, stemmen, resultaten en de conclusie van de peiling worden niet in het sjabloon opgeslagen.
 
@@ -69,7 +67,7 @@ Stemdatums, kiezers, stemmen, resultaten en de conclusie van de peiling worden n
 
 Open de sjablonenlijst en selecteer **Nieuwe sjabloon**. Begin met een voorbeeld of een leeg sjabloon en kies vervolgens de groep die het gaat gebruiken.
 
-![](proposal_template_setting.png)
+![De lijst met peilingsjablonen met de knop Nieuwe sjabloon gemarkeerd](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,17 +75,15 @@ Open de sjablonenlijst en selecteer **Nieuwe sjabloon**. Begin met een voorbeeld
 
 Om een standaardsjabloon zoals **Consent** aan te passen, open je het actiemenu en selecteer je **Sjabloon bewerken**. Deze optie is beschikbaar voor groepsadmins. Als je opslaat, wordt een aangepast sjabloon voor jouw groep gemaakt en wordt de standaardversie verborgen in de sjablonenlijst van de groep.
 
-![Het standaardsjabloon Consent met de actie Sjabloon bewerken zichtbaar](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Sjablooninstellingen
 
 Geef het sjabloon een naam en ondertitel die beschrijven wanneer je het gebruikt. Pas andere velden aan zodat het sjabloon klaar is voor hergebruik en selecteer vervolgens **Sjabloon opslaan**. Het sjabloon verschijnt dan wanneer mensen een nieuw voorstel of een nieuwe peiling starten.
 
-[![Het volledige sjabloonformulier voor het consentproces voor beleidswijzigingen](poll_template_new.png)](poll_template_new.png)
+![Het peilingsjabloonformulier voor het financieringsvoorstel van de regatta met titel, ondertitel, hulptekst en stemmethode](poll_template_new.png)
 
-Voor op zichzelf staande peilingen zorgt **Alleen admins kunnen bijlagen toevoegen** ervoor dat alleen thread admins en group admins nieuwe bestanden en inline afbeeldingen kunnen toevoegen, ook in reacties en antwoorden. Peilingen binnen een bestaande thread volgen de bijlage-instelling van die thread. Wijzigingen aan een sjabloon gelden alleen voor toekomstige peilingen.
+Voor op zichzelf staande peilingen zorgt **Alleen admins kunnen bijlagen toevoegen** ervoor dat alleen threadadmins en groepsadmins nieuwe bestanden en inline afbeeldingen kunnen toevoegen, ook in reacties en antwoorden. Peilingen binnen een bestaande thread volgen de bijlage-instelling van die thread. Wijzigingen aan een sjabloon gelden alleen voor toekomstige peilingen.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -128,8 +124,6 @@ Met methoden zoals Voorstel en Kiezen kun je antwoordopties instellen. Selecteer
 - **Betekenis**: wat je aangeeft door de optie te selecteren; en
 - **Reden prompt**: de vraag die verschijnt wanneer iemand de eigen stem toelicht.
 
-![](poll_type_edit_option.png)
-
 Formuleer opties zodat deelnemers het verschil ertussen kunnen zien zonder te hoeven raden. De betekenissen moeten aansluiten bij de besluitvormingsregels die jouw groep daadwerkelijk gebruikt.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ Gebruik het actiemenu naast een sjabloon voor de volgende acties:
 - **Verbergen**: verberg het sjabloon voor mensen die een stemming starten; of
 - **Delete**: verwijder een zelfgemaakt sjabloon dat niet meer nodig is.
 
-![De sjablonenlijst van de groep met het actiemenu voor het consentproces voor beleidswijzigingen geopend](template_manage.png)
+![De sjablonenlijst van de groep met het actiemenu voor het financieringsvoorstel van de regatta geopend](template_manage.png)
 
 Selecteer **Verborgen sjablonen weergeven** om verborgen sjablonen te bekijken of weer beschikbaar te maken. Je kunt standaardsjablonen voor jouw groep verbergen of aanpassen, maar je kunt ze niet verwijderen.
 

@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 64511cf079f9c562
-  open-invite-people: a2750440ab82796c
-  choose-an-audience: 41e316d447cddf46
-  check-your-recipients: be8a1888b2afa917
+  open-invite-people: fdf67494c7026465
+  choose-an-audience: 4360f062086dcbbc
+  check-your-recipients: 9b938e1ce23d98f6
   invite-by-name-or-email: 71869faa9cdfc72c
   guest-access: 264920fdaa77d3bf
   send-invitations-and-notifications: 19fd858d316861d6
@@ -20,11 +20,11 @@ generated:
 title: Cilvēku ielūgšana
 title_source: b926eb8921d85971
 title_generated: 7494603b24c59e11
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,8 +38,6 @@ Ielūdz cilvēkus, lai pievērstu viņu uzmanību diskusijai vai piešķirtu vie
 ## Atver Ielūgt cilvēkus
 
 Izvēlies **Ielūgt cilvēkus** pavediena labajā sānjoslā, lai atvērtu **Pārvaldīt pavediena dalībniekus**.
-
-![Ielūgt cilvēkus pavediena sānjoslā](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Izvēlies savas grupas nosaukumu, lai paziņotu tās dalībniekiem par diskusiju
 
 Izvēloties citu grupu, tās dalībnieki tiek ielūgti šajā diskusijā. Ikviens, kurš nepieder diskusijas grupai, pievienojas kā viesis: viņš var lasīt šo pavedienu un piedalīties tajā, nepievienojoties grupai un neredzot citas tās privātās diskusijas.
 
-Piemēram, apakšgrupa **Bottle Trial Board** var ielūgt savu pamatgrupu **Oatmilk Cooperative**, lai apspriestu pudeļu izmēģinājumu. Kooperatīva dalībnieki ārpus valdes pievienojas kā viesi tikai šim pavedienam.
+Piemēram, apakšgrupa **Committee** var ielūgt savu pamatgrupu **All Hands Sailing Club**, lai pārskatītu ziemas drošības protokolu. Kluba dalībnieki ārpus komitejas pievienojas kā viesi tikai šim pavedienam.
 
-![Pamatgrupa Oatmilk Cooperative atlasīta ielūgumam uz Bottle Trial Board diskusiju ar saņēmēju skaitu un ziņojumu, kurā visi aicināti pārskatīt plānu](thread_invite_parent_group.png)
+![Pamatgrupa All Hands Sailing Club atlasīta ielūgumam uz Committee diskusiju ar saņēmēju skaitu un ielūguma ziņojumu](thread_invite_parent_group.png)
 
 ### Ielūdz delegātus
 
@@ -80,7 +78,7 @@ Izvēlies pieslēgtu tērzēšanas istabu, lai publicētu ielūgumu ar tās tēr
 
 Pēc grupas vai kanāla izvēles pārbaudi saņēmēju skaitu zem lauka. Izvēlies grupas nosaukumu, lai to izvērstu atsevišķos cilvēkos, un pēc tam izvēlies **×** blakus ikvienam, kuru vēlies izlaist. Tas neizņem viņus no grupas un neatņem piekļuvi, kas viņiem jau ir.
 
-![Pamatgrupas auditorija izvērsta par Samira Patel un Alex Morgan ar noņemšanas vadīklu blakus katram vārdam](thread_invite_expand.png)
+![Pamatgrupas auditorija izvērsta atsevišķos kluba dalībniekos ar noņemšanas vadīklu blakus katram vārdam](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

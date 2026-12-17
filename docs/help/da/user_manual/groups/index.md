@@ -1,49 +1,28 @@
 ---
 sections:
-  introduction: 898c4f0b7d3b8a80
-  administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  introduction: fd1569e1952430f0
 generated:
-  introduction: 11cf225ecb0a3c82
-  administration-facilitation-and-moderation-code-of-conduct: b66f4941775e05a6
-  group-features: 5e92ec4e1c634a1e
+  introduction: 7632761c9a06315c
 title: Grupper
 title_source: 39bbb719fa2b9d22
 title_generated: 8849f7325da15892
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Grupper
 
-En Loomio-gruppe er et fælles rum, hvor medlemmer fører diskussioner, deler information og træffer beslutninger sammen.
+En Loomio-gruppe er det fælles hjem for din organisation, dit udvalg eller dit team. Den samler alt jeres arbejde på ét sted: diskussioner, forslag, afstemninger, opgaver, filer og begivenheder.
 
-![Gruppesiden for The Oatmilk Cooperative med beskrivelse og liste over diskussioner](group_page.png)
+![Gruppesiden for All Hands Sailing Club med beskrivelse og liste over diskussioner](group_page.png)
 
-Du kan tilpasse din gruppeside med et navn, en beskrivelse, et logo, et forsidebillede og links til dokumenter som f.eks. gruppens kommissorium. Det hjælper medlemmerne med at forstå gruppens formål, og hvordan de kan deltage.
+Som medlem af en gruppe kan du se alt i den og deltage, når du er klar. Du behøver ikke at blive inviteret til hver enkelt samtale én ad gangen; alt det, din gruppe diskuterer og beslutter, er samlet på gruppesiden. Efterhånden som din gruppe vokser, kan du også tilføje [undergrupper](/en/user_manual/groups/subgroups) til udvalg eller arbejdsgrupper, der har brug for deres eget rum.
 
-Kom i gang ved at [oprette en gruppe](/en/user_manual/groups/starting_a_group), vælge dens [privatlivsindstillinger](/en/user_manual/groups/settings/privacy) og [invitere folk](/en/user_manual/groups/inviting_people).
+De fleste deltager som medlemmer, der kan læse, kommentere og stemme. Nogle få betroede personer fungerer som **gruppeadmins** (der tager sig af indstillinger, privatliv og medlemskab) eller **moderatorer** (der hjælper med at holde diskussioner organiserede og imødekommende). Du kan til enhver tid justere, hvad hver rolle kan gøre, under [Roller og tilladelser](/en/user_manual/groups/settings/permissions).
 
-Hvis du er ved at forberede en ny gruppe, kan du læse [Introducer Loomio til din gruppe](/en/user_manual/overview/introducing_loomio) for at få en praktisk fremgangsmåde fra valg af den første opgave til at skrive en konklusion.
-
-<!-- translation-section: group-features -->
-
-## Gruppefunktioner
-
-Gruppeadmins kan slå valgfrie gruppefaner til eller fra under **Indstillinger → Funktioner**:
-
-- **Kalender** (slået fra som standard): Aktiverer [gruppekalenderen](/en/user_manual/groups/calendar), abonnementer på kalenderfeeds og eksterne kalenderfeeds samt inkluderer gruppens kalender på medlemmernes oversigt.
-- **Opgaver** (slået til som standard): Viser eller skjuler gruppens fane [Opgaver](/en/user_manual/discussions/tasks). Hvis ingen af et medlems grupper har Opgaver eller Kalender aktiveret, skjules den pågældende fane også på deres oversigt.
-
-![Indstillinger for gruppefunktioner](settings/group_features.png)
-
-<!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
-
-## Adfærdskodeks
-
-Et adfærdskodeks hjælper medlemmerne med at forstå, hvordan de kan deltage, og hvordan gruppen håndterer upassende adfærd. Se [Facilitatorens guide](/guides/facilitators-guide/commencing/#culture-protocol-expectations) for vejledning i at fastlægge forventninger.
+Klar til at oprette et rum til dit team? Gå videre til [Start en gruppe](/en/user_manual/groups/starting_a_group) for at oprette din gruppe, eller læs [Introducer Loomio til din gruppe](/en/user_manual/overview/introducing_loomio) for tips til at få alle godt med.

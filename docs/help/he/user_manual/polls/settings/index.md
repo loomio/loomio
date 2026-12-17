@@ -1,29 +1,29 @@
 ---
 title: הגדרות
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
   who-can-vote: c9cb72fec8cea6aa
@@ -31,22 +31,22 @@ sections:
 generated:
   introduction: 3726f32ca1af5a9e
   setting-up-a-proposal-or-poll: e85b745ae7d14f9f
-  proposal-and-poll-templates: 3a4e07b90d342be9
+  proposal-and-poll-templates: 2697d5081a932996
   add-content: f5f0117279eab6d0
-  voting-options: 3fc2a2d3426a34c5
-  edit-voting-options: f09181a6afd7525a
+  voting-options: 9ad5d976bbf4f13a
+  edit-voting-options: 81149f53ce22d5c5
   opening-time: 0c12869dc6474215
-  more-settings: 19ba3df128650912
+  more-settings: 9f5a4ad4547d8d54
   reminder: bd635ae1b2a1d894
   anonymous-voting: 70b5ec9854b4c7a0
-  vote-reason: 4bf2be7d1df491d6
+  vote-reason: 8f292177dc6b374c
   hide-results: b8a4664474264c24
-  managing-polls: 07cbcf088b35c603
+  managing-polls: 25c3f3c59a73ba1c
   edit-poll: 1e98e5d3fd23138b
-  notification-history: 48f2b02883d16fb5
+  notification-history: 8d5299b3797a4942
   export-poll: fea7fd4c7f357299
-  print: 5091005b5fbf713d
-  delete: 1899d9a55b45e7c1
+  print: 8a750c10189df7fa
+  delete: b001f342652a89c7
   save-bookmark: 2fe2c6c8e6a652ea
   save-as-template: 67007b53028bf43c
   who-can-vote: 4f9f2f450d1d418c
@@ -70,8 +70,6 @@ title_generated: 2a929616c81f3e30
 ### תבניות להצעות ולסקרים
 
 יש לבצע בחירה בתבנית ההצעה או הסקר הרצויה.
-
-![](proposal_templates.png)
 
 ![טופס ההצעה, מהכותרת והפרטים ועד אפשרויות ההצבעה, משך ההצבעה, מי יכול להצביע והחלונית המכווצת של הגדרות נוספות](proposal_new.png)
 
@@ -98,8 +96,6 @@ title_generated: 2a929616c81f3e30
 - לשינוי סדר אפשרויות ההצבעה, יש לגרור את ידית ההזזה.
 - להוספת אפשרות הצבעה כאשר התבנית מאפשרת אפשרויות מותאמות אישית, יש לבחור **הוסף אפשרות**.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### עריכת אפשרויות הצבעה
@@ -111,7 +107,7 @@ title_generated: 2a929616c81f3e30
 - **משמעות:** משפט המסביר את משמעות הבחירה באפשרות זו.
 - **שאלה מנחה לנימוק:** שאלה המזמינה מצביעים להסביר את בחירתם.
 
-![](proposal_edit_option.png)
+![תיבת הדו־שיח עריכת אפשרות הצבעה המציגה שם האפשרות, סמל, משמעות ושאלה מנחה לנימוק](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ title_generated: 2a929616c81f3e30
 
 יש לפתוח את **הגדרות נוספות** כדי להגדיר תזכורות, הצבעה אנונימית, נימוקים להצבעה, הצגת תוצאות, [מניין](/en/user_manual/polls/quorum/), [הצבעה משוקללת](/en/user_manual/polls/weighted_voting/) ו־**הצג אפשרויות בסדר אקראי** (זמין בסקרים מסוג בחירה, ציון, הקצאה ודירוג כדי לצמצם הטיה הנובעת מסדר האפשרויות).
 
-![](settings_advanced.png)
+![החלונית המורחבת של הגדרות נוספות המציגה תזכורות, הצבעה אנונימית, נימוקים להצבעה, הצגת תוצאות, מניין והצבעה משוקללת](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +179,6 @@ title_generated: 2a929616c81f3e30
 - **נדרש:** חובה לתת נימוק בכל הצבעה.
 - **מושבת:** מסיר את שדה הנימוק להצבעה.
 
-![](vote_reason_options.png)
-
 ההגדרות המותנות נקבעות לפי סמל ההצבעה ולא לפי שם האפשרות, ולכן הן חלות גם אם משנים את השם לא מסכים/ה להתנגדות. ברירת המחדל בתבנית הסכמה היא **נדרש עבור אי הסכמה או חסימה**, בתבנית קונצנזוס היא **נדרש עבור חסימה**, ובתבניות האחרות היא **אופציונלי**. מי שיצרו את הסקר יכולים לשנות את ההגדרה לסקר מסוים.
 
 **הגבלת הנימוק ל־500 תווים לכל היותר:** האפשרות מסומנת כברירת מחדל כדי לשמור על נימוקים תמציתיים להצבעה. כדי לאפשר נימוקים ארוכים יותר, יש לבטל את הסימון.
@@ -210,7 +204,7 @@ title_generated: 2a929616c81f3e30
 
 יש לפתוח את תפריט שלוש הנקודות בפינה הימנית התחתונה של הסקר.
 
-![](proposal_edit.png)
+![כרטיס סקר עם תפריט הניהול בן שלוש הנקודות פתוח](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ title_generated: 2a929616c81f3e30
 
 **היסטוריית התראות** מציגה למי נשלחו התראות והאם כל התראה נקראה.
 
-![](proposal_notification_history.png)
+![חלון היסטוריית התראות המציג למי נשלחו התראות על סקר והאם כל התראה נקראה](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ title_generated: 2a929616c81f3e30
 
 יש לפתוח את תפריט שלוש הנקודות של השרשור ולבחור **הדפס** כדי לפתוח תצוגת HTML של הדיון והסקרים שבו המותאמת להדפסה. ניתן להדפיס אותה או לשמור אותה כקובץ PDF לצורך פרסום או שמירה בארכיון.
 
-![](proposal_print.png#width-80)
+![דוח HTML מותאם להדפסה של דיון ותוצאות הסקרים שבו](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### מחיקה
 
 כדי להסיר את הסקר לצמיתות, יש לבחור **מחיקה** ולאשר. לא ניתן לשחזר סקרים שנמחקו. בשרשור יישאר סימון **הפריט הוסר**.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

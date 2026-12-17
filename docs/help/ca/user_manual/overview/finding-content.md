@@ -1,30 +1,30 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 9373836f66f527b8
-  search: 746c5b5340bbf7cf
-  search-tips: a3dab45791164494
+  search: bed0b780fbce6319
+  search-tips: 292b9a3852c922ca
   filter-discussions: efdbc1128836db00
-  category-tags: 77f597da90fcee92
+  category-tags: 99a024483ab39e6e
   unread-discussions: d8fdb3208ed6f9ce
   polls-awaiting-your-vote: 93f165188862c615
   bookmarks: 67c5edaeb334ad47
 title: Trobar contingut
 title_source: 11acd4c6010fc176
 title_generated: 619c28d1494b0587
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,11 +37,9 @@ Loomio ofereix diverses maneres de trobar discussions i decisions als teus grups
 
 ## Cerca
 
-Selecciona la icona de **Cerca** a la barra de filtres de **Tots els grups**, de qualsevol pàgina de grup o de la pàgina de perfil d'una persona per cercar sense sortir de la pàgina. Escriu una paraula o una frase — com ara **ampolla** — per veure els resultats ressaltats directament a la llista, i selecciona **×** (o prem Escape) per tancar la cerca i tornar a la llista completa.
+Selecciona la icona de **Cerca** a la barra de filtres de **Tots els grups**, de qualsevol pàgina de grup o de la pàgina de perfil d'una persona per cercar sense sortir de la pàgina. Escriu una paraula o una frase — com ara **regata** — per veure els resultats ressaltats directament a la llista, i selecciona **×** (o prem Escape) per tancar la cerca i tornar a la llista completa.
 
-![](search_button.png)
-
-![](search_strategy.png)
+![Resultats de cerca en línia que ressalten les coincidències de regata als fils del grup](search_strategy.png)
 
 La cerca segueix la pàgina i els filtres que ja tens oberts:
 
@@ -56,7 +54,7 @@ La cerca des de **Fils** o **Activitat** troba títols de discussions, context, 
 ### Consells de cerca
 
 - Comença amb una o dues paraules concretes del títol o del contingut.
-- La cerca coincideix amb el començament d'una paraula, de manera que una paraula parcial com **amp** pot trobar **ampolla**.
+- La cerca coincideix amb el començament d'una paraula, de manera que una paraula parcial com **regat** pot trobar **regata**.
 - La cerca té en compte petits errors ortogràfics quan una consulta retorna pocs resultats.
 - Combina la cerca amb els filtres de **Subgrups**, **Directes** o **Etiquetes** que ja hi ha a la barra de filtres, o fes servir el menú de tipus de contingut (**Tot el contingut**, **Fils**, **Comentaris**, **Enquestes**, **Vots**, **Resultats**) que apareix durant la cerca.
 - Per defecte, els resultats s'ordenen amb els **Més recents** primer. Fes servir el menú d'ordenació a la part inferior dels resultats per canviar a **Millor coincidència** o **Més antics**.
@@ -73,7 +71,7 @@ A la pàgina de **Fils** d'un grup, pots filtrar els fils per estat de bloqueig,
 
 Les etiquetes agrupen discussions, enquestes, conclusions i comentaris relacionats sota noms triats pel teu grup, com ara un projecte, un equip o una àrea de treball.
 
-![](tags.png)
+![Menú desplegable del filtre d'etiquetes de categoria amb les etiquetes d'All Hands Sailing Club](tags.png)
 
 Selecciona una etiqueta a **Fils**, **Enquestes** o **Tasques** per mostrar els elements amb aquesta etiqueta. Dins d'una discussió, selecciona una etiqueta a la barra lateral per veure els comentaris, les enquestes o les conclusions que hi coincideixen, juntament amb els elements als quals responen.
 

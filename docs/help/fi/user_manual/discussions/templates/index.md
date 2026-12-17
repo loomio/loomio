@@ -1,16 +1,16 @@
 ---
 title: Keskustelumallit
-source_revision: ed9bb14d3a2615f971328eaec7270d148ac67789
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-01'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   manage-the-template-list: 9a4957687be2b34d
   share-templates-between-groups: 2bff30bad2a0eb4a
@@ -20,10 +20,10 @@ sections:
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
 generated:
   introduction: 0c48855c6c3912a5
-  how-templates-are-used: 3de0f58a904f29b9
-  choose-who-is-notified-by-default: ef2847c229cf399a
-  template-settings: b54ba4785f7ff56d
-  example-bottle-trial-review: 3c29e1e27a3f725d
+  how-templates-are-used: bd9e68cf094eb17e
+  choose-who-is-notified-by-default: 63e2704f3726fedf
+  template-settings: 9da0562cf0e8bd54
+  example-bottle-trial-review: 5a3bc601bb443716
   create-a-template: 808f176c2d832720
   manage-the-template-list: 4d0ccf20ab05a299
   share-templates-between-groups: d44cb1020d7fe668
@@ -33,8 +33,6 @@ generated:
   save-an-existing-discussion-as-a-template: 37560b38aefff719
 title_source: 5ac608aa42806d13
 title_generated: 00fbd778c84da62b
-needs_review:
-  choose-who-is-notified-by-default: use "vaihtoehto" instead of "asetus" for "option"
 ---
 
 <!-- translation-section: introduction -->
@@ -57,7 +55,7 @@ Mallit sopivat ryhmäsi toistuviin prosesseihin, kuten projektien arviointiin, n
 4. Mallin ohjeet näkyvät lomakkeen yläosassa.
 5. Jäsen muokkaa otsikkoa, kontekstia, tunnisteita ja kutsulistaa ja valitsee sitten **Aloita keskustelu**.
 
-![](list.png)
+![Ryhmän keskustelumallien luettelo, jossa näkyy Regatan rahoituspyyntö -malli](list.png)
 
 Mallin muuttaminen vaikuttaa vain muutoksen jälkeen aloitettuihin keskusteluihin. Mallista aiemmin aloitettujen keskustelujen sisältö ja asetukset säilyvät ennallaan.
 
@@ -65,16 +63,16 @@ Mallin muuttaminen vaikuttaa vain muutoksen jälkeen aloitettuihin keskusteluihi
 
 ## Valitse, kenelle ilmoitetaan oletuksena
 
-**Kutsu**-asetus määrittää, kenet uuden keskustelun lomake kutsuu oletuksena. Siinä on kaksi vaihtoehtoa:
+**Kutsu**-valinta määrittää, kenet uuden keskustelun lomake kutsuu oletuksena. Siinä on kaksi vaihtoehtoa:
 
 - **Kaikki ryhmässä**: ryhmä näkyy keskustelulomakkeen **Kutsu**-kentässä, ja jokainen jäsen saa ilmoituksen, kun keskustelu alkaa.
 - **Ei mitään**: **Kutsu**-kenttä on aluksi tyhjä. Kukaan ei saa ilmoitusta, ellei keskustelun aloittaja lisää ihmisiä.
 
-Loomion valmiissa malleissa, myös **Tyhjä malli** -mallissa, on valittuna **Kaikki ryhmässä**. Jos ryhmäsi ei halua kaikkien jäsenten saavan ilmoitusta jokaisesta uudesta keskustelusta, muokkaa ryhmäsi käyttämiä malleja ja valitse **Kutsu**-asetuksen arvoksi **Ei mitään**.
+Loomion valmiissa malleissa, myös **Tyhjä malli** -mallissa, on valittuna **Kaikki ryhmässä**. Jos ryhmäsi ei halua kaikkien jäsenten saavan ilmoitusta jokaisesta uudesta keskustelusta, muokkaa ryhmäsi käyttämiä malleja ja valitse **Kutsu**-kohdassa **Ei mitään**.
 
-![](use.png)
+![Uuden keskustelun lomake esitäytettynä Regatan rahoituspyyntö -mallista](use.png)
 
-Keskustelun aloittaja voi aina muuttaa kutsulistaa ennen keskustelun aloittamista. Hän voi poistaa ryhmän, jolloin kukaan ei saa ilmoitusta, tai lisätä sen sijaan tiettyjä ihmisiä. Tämä asetus vaikuttaa vain ilmoituksiin. Ryhmän jäsenet voivat edelleen löytää ja lukea keskustelun ryhmässä riippumatta siitä, kumman vaihtoehdon valitset.
+Keskustelun aloittaja voi aina muuttaa kutsulistaa ennen keskustelun aloittamista. Hän voi poistaa ryhmän, jolloin kukaan ei saa ilmoitusta, tai lisätä sen sijaan tiettyjä ihmisiä. Tämä valinta vaikuttaa vain ilmoituksiin. Ryhmän jäsenet voivat edelleen löytää ja lukea keskustelun ryhmässä riippumatta siitä, kumman vaihtoehdon valitset.
 
 Ryhmä lisätään kutsulistaan vain, jos keskustelun aloittajalla on oikeus ilmoittaa koko ryhmälle. Ylläpitäjät voivat aina tehdä näin. Jäsenet voivat tehdä näin, kun **Jäsenet voivat ilmoittaa kaikille ryhmän jäsenille** on käytössä ryhmän käyttöoikeuksissa.
 
@@ -84,7 +82,7 @@ Ryhmä lisätään kutsulistaan vain, jos keskustelun aloittajalla on oikeus ilm
 
 Ryhmän ylläpitäjät voivat muokata mallia malliluettelossa sen vieressä olevasta toimintovalikosta. Lomakkeessa on seuraavat asetukset:
 
-![](form.png)
+![Regatan rahoituspyyntö -keskustelumallin asetusten lomake](form.png)
 
 - **Mallipohjan otsikko**: malliluettelossa näkyvä lyhyt nimi.
 - **Mallipohjan alaotsikko**: yhden rivin kuvaus siitä, milloin mallia kannattaa käyttää.
@@ -104,9 +102,9 @@ Käytä oletusotsikkoa vain, jos se pysyy paikkansapitävänä. Muussa tapaukses
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Esimerkki: pullokokeilun arviointi
+## Esimerkki: regatan rahoituspyyntö
 
-Oatmilk Cooperative arvioi palautettavien pullojen kokeiluaan jokaisen kierroksen jälkeen. Sen mallin nimi on ”Pullokokeilun arviointi”, ja mallissa on oletusotsikko. Malli lisää tunnisteen ”Pullokokeilu”. Sen konteksti pyytää jäseniä lukemaan viikkoraportin ja tarkastelemaan palautusasteita, pesutietoja, kahviloiden palautetta ja kuljetuskustannuksia. Se suosittelee ensin tunnustelua ja sen jälkeen Suostumus-kyselyä.
+All Hands Sailing Club käyttää vakiomallia aina, kun veneluokka pyytää rahoitusta regattaan. Sen mallin nimi on ”Regatan rahoituspyyntö”, ja mallissa on oletusotsikko. Malli lisää tunnisteen ”Regatta & rahoitus”. Sen konteksti sisältää budjettiyhteenvetotaulukon ja pyytää rahastonhoitajaa tarkistamaan rahastovarannon ennen äänestämistä. Se suosittelee ensin tunnustelua ja sen jälkeen Suostumus-kyselyä.
 
 Tämä toimii mallina, koska tarkoitus ja arvioinnin pohjana oleva aineisto pysyvät samoina jokaisella kierroksella. Vain havainnot ja päätökset muuttuvat.
 

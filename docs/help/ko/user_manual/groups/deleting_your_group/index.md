@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: 3fc2b743413a6703
+  introduction: 944a4cec80a6e6a6
   group-data-is-permanently-deleted-after-90-days: b9298a6ba0c7a9f1
 title: 그룹 삭제
 title_source: 9a0868f49f1262ea
 title_generated: a718f47633a8062a
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,11 +25,9 @@ translated:
 
 그룹을 삭제하려면 그룹 페이지에서 **설정**을 열고 **그룹 삭제**를 선택하세요.
 
-![Oatmilk Cooperative 설정 페이지의 그룹 삭제 항목](group_delete_group.png)
-
 그룹 핸들을 입력하여 삭제를 확정하세요.
 
-![Oatmilk Cooperative 핸들을 입력해야 하는 확인 양식](group_delete_group_confirm.png)
+![All Hands Sailing Club 핸들을 입력해야 하는 확인 양식](group_delete_group_confirm.png)
 
 삭제를 확정하면 다음과 같이 처리됩니다.
 

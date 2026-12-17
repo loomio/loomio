@@ -1,28 +1,28 @@
 ---
 title: Справаздача аб удзеле
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: b131ae9900129d16
+  introduction: e1ed4116bf28fd49
   what-s-in-the-report: 35731091b56ed207
-  actions-per-month: 98b69f67d259f098
-  tag-usage: 889191ef15c35360
+  actions-per-month: f68cc81ebb65a270
+  tag-usage: 0fec02e93aa33299
   actions-per-user: 1906e08d3608accd
   voting-record-per-user: 23404e9af74ba165
-  users-per-country: e2b3775000bf3817
-  actions-per-country: 00d08b029011969e
+  users-per-country: 4147c7c0b36260f5
+  actions-per-country: e00f2f5089d96fbd
 title_source: ee140bf2af2bcf29
 title_generated: 0b67ec550fe691d8
 ---
@@ -33,13 +33,11 @@ title_generated: 0b67ec550fe691d8
 
 Справаздача аб удзеле паказвае актыўнасць у вашай групе Loomio і яе падгрупах.
 
-вы можаце выбраць групы для ўключэння ў справаздачу, даты пачатку і заканчэння перыяду, а таксама згрупаваць вынікі па гадах, месяцах, тыднях або днях.
+Вы можаце выбраць групы для ўключэння ў справаздачу, даты пачатку і заканчэння перыяду, а таксама згрупаваць вынікі па гадах, месяцах, тыднях або днях.
 
 Усе ўдзельнікі групы могуць праглядаць справаздачу, але кожная асоба бачыць вынікі толькі тых груп, да якіх належыць. Таму розныя ўдзельнікі могуць бачыць розныя агульныя паказчыкі.
 
 Каб адкрыць справаздачу, адкрыйце **Налады** на старонцы групы і выберыце **Справаздача аб удзеле**. У любой табліцы справаздачы выберыце загаловак слупка, каб адсартаваць даныя па гэтым слупку.
-
-![Пункт справаздачы аб удзеле на старонцы налад кааператыва Oatmilk](group_participation_report.png)
 
 <!-- translation-section: what-s-in-the-report -->
 
@@ -51,7 +49,7 @@ title_generated: 0b67ec550fe691d8
 
 Гэты графік паказвае колькасць тэм, каментарыяў, апытанняў, галасоў і рэакцый за кожны выбраны інтэрвал часу, каб вы маглі заўважыць змены ў актыўнасці. Выберыце подпіс на графіку, каб схаваць або паказаць адпаведны паказчык.
 
-![Элементы кіравання справаздачай аб удзеле, агульныя паказчыкі і графік актыўнасці кааператыва Oatmilk](group_participation_report_graph.png)
+![Элементы кіравання справаздачай аб удзеле, агульныя паказчыкі і графік актыўнасці для All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ title_generated: 0b67ec550fe691d8
 
 Гэтая дыяграма паказвае, як часта тэгі ўжываліся за выбраны перыяд часу, напрыклад, у колькіх абмеркаваннях выкарыстоўваўся пэўны працэс прыняцця рашэнняў або шаблон.
 
-![Выкарыстанне тэгаў «Вытворчасць», «Партнёрства з кавярнямі» і «Аперацыйная дзейнасць» з цягам часу](group_participation_report_tags.png)
+![Выкарыстанне тэгаў «Рэгата і фінансаванне», «Бяспека і гонкі» і «Клубны флот» з цягам часу](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ title_generated: 0b67ec550fe691d8
 
 Гэтая табліца паказвае, колькі ўдзельнікаў выбраных груп знаходзіцца ў кожнай краіне, на аснове іх бягучых IP-адрасоў.
 
-![Колькасць людзей па краінах у выбраных групах](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Дзеянні па краінах
 
 Гэтая табліца групуе тэмы, каментарыі, апытанні, галасы і рэакцыі па краінах, вызначаных для ўдзельнікаў.
-
-![Дзеянні, згрупаваныя па краінах](group_participation_report_actions_per_country.png)

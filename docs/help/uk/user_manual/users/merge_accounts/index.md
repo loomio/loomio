@@ -1,18 +1,18 @@
 ---
 title: Об’єднати облікові записи
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 539af616709b2670
-  start-the-merge: 8add49df43f99f9b
+  start-the-merge: 811e06135bfeba98
   verify-the-account-you-want-to-keep: b19225f4143dfd4a
   what-happens-after-the-merge: b286f5c3928c1081
 title_source: 3f284252b3814ab3
@@ -42,9 +42,6 @@ title_generated: 26d72b7c203b6797
 1. Увійдіть в **обліковий запис, який потрібно видалити**.
 2. Відкрийте бічну панель і виберіть своє ім’я, щоб відкрити **Налаштування користувача**.
 3. Виберіть **Об’єднати облікові записи**.
-
-![Дії з профілем із виділеним пунктом «Об’єднати облікові записи»](merge_accounts_profile.png)
-
 4. Введіть електронну адресу **облікового запису, який потрібно зберегти**, і виберіть **Надіслати електронний лист з підтвердженням**. Для захисту конфіденційності Loomio завжди показує однакове підтвердження та завершує ваш сеанс. Якщо обліковий запис із цією адресою існує, Loomio надсилає на неї лист із підтвердженням.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

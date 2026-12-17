@@ -1,28 +1,28 @@
 ---
 title: Rapport de participation
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: d7b263e030a0f138
+  introduction: 670ccb93f68f7f92
   what-s-in-the-report: 98eb1e117efe2c86
-  actions-per-month: ef6801f6c638eb8d
-  tag-usage: 5471a36da124b840
+  actions-per-month: 46ebd31396cb007e
+  tag-usage: f0d8584a3fc2db71
   actions-per-user: 6db1974484496a64
   voting-record-per-user: e63acb87b0caff64
-  users-per-country: cd976287cce09a20
-  actions-per-country: a53efd5c75f6a0ea
+  users-per-country: fdc7c217c9a5ed0a
+  actions-per-country: e2e1e2446bce49dc
 title_source: ee140bf2af2bcf29
 title_generated: 412a25e410d4f97f
 ---
@@ -39,8 +39,6 @@ Chaque membre du groupe peut consulter le rapport, mais ne voit que les résulta
 
 Pour ouvrir le rapport, ouvrez **Paramètres** sur la page du groupe et sélectionnez **Rapport de participation**. Dans chaque tableau du rapport, sélectionnez un en-tête de colonne pour trier les données selon cette colonne.
 
-![Option Rapport de participation sur la page des paramètres de la coopérative Oatmilk](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## Contenu du rapport
@@ -51,7 +49,7 @@ Pour ouvrir le rapport, ouvrez **Paramètres** sur la page du groupe et sélecti
 
 Ce graphique indique le nombre de fils, de commentaires, de sondages, de votes et de réactions pour chaque intervalle sélectionné afin de vous permettre de repérer les variations de l’activité. Sélectionnez un élément de la légende du graphique pour masquer ou afficher les données correspondantes.
 
-![Commandes, totaux et graphique d’activité du rapport de participation de la coopérative Oatmilk](group_participation_report_graph.png)
+![Commandes, totaux et graphique d’activité du rapport de participation pour All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ Ce graphique indique le nombre de fils, de commentaires, de sondages, de votes e
 
 Ce graphique indique la fréquence d’application des tags pendant la période choisie. Vous pouvez, par exemple, voir le nombre de discussions utilisant un processus de décision ou un modèle particulier.
 
-![Activité des tags Production, Partenariats avec des cafés et Opérations au fil du temps](group_participation_report_tags.png)
+![Activité des tags Régate et financement, Sécurité et course et Flotte du club au fil du temps](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ Activez **Délégués seulement** pour consulter l’historique de vote des dél
 
 Ce tableau indique le nombre de membres des groupes sélectionnés dans chaque pays, d’après leur adresse IP actuelle.
 
-![Utilisateurs par pays dans les groupes sélectionnés](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Actions par pays
 
 Ce tableau regroupe les fils, les commentaires, les sondages, les votes et les réactions selon le pays détecté pour chaque membre.
-
-![Actions regroupées par pays](group_participation_report_actions_per_country.png)

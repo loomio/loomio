@@ -1,52 +1,52 @@
 ---
 title: Témák használata
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
   introduction: f04bfcfd5d767c24
-  thread-anatomy: 8c8f6393917dc4e4
-  discussion-context: 82cfa27c1c3e6161
-  notify-people-about-context-changes: 89165c012a1a710e
-  navigation: d407d6a14fe4ba30
+  thread-anatomy: 4faed23bcbb87d83
+  discussion-context: 618e73dc73c11ff4
+  notify-people-about-context-changes: 4742a1773412e7ab
+  navigation: 6e0afb64268e0910
   notifications-and-members: 21bb3b5d392c31c2
-  email-notifications-for-this-thread: 3815be85f7e40239
+  email-notifications-for-this-thread: a24de41ee093fc34
   invite-people: 4759f5db4b8b6c31
-  seen-by: 881b42cd1a2fed4d
+  seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 2a239569629d46a9
-  print: b626084908f85a8c
-  markdown: f6468648c2fd6b91
-  thread-settings-and-display: 9e1723af3ef1c96f
-  pin-or-unpin-a-thread: 25265a99d3883d8f
-  move-a-thread: 4d7231526110d371
+  actions: 22746686ff95df3c
+  print: f6630386810b976f
+  markdown: e253021cb31612fb
+  thread-settings-and-display: e61dd99c32d53f96
+  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
+  move-a-thread: 5ba69aa1ab40356a
   lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: afd0742cbbb13eea
+  delete-a-thread: 6f5d63ebb8840a92
 generated:
   introduction: 65c10f48e586a6b0
-  thread-anatomy: 97bfc07bd3e7b69d
-  discussion-context: 615c69e333a9b482
-  notify-people-about-context-changes: 54e549ffbb995c40
-  navigation: bc1a670804b5b8e8
+  thread-anatomy: b5b30578a68b1747
+  discussion-context: dc5db056b18ea4d5
+  notify-people-about-context-changes: c1b27b7591f76591
+  navigation: 07bda4460d451296
   notifications-and-members: 540036af0ad55368
-  email-notifications-for-this-thread: df30fe28682727f6
+  email-notifications-for-this-thread: 06b867148b1d033a
   invite-people: d1ff157fc2e3d817
-  seen-by: 8a10f34d27d9656d
+  seen-by: 3945b8987c013c57
   notified: 630218072ef4b88e
-  actions: 7a5b51ae1275e100
-  print: 589a377c84ac12d8
-  markdown: 574a4a669feecebe
-  thread-settings-and-display: 80d1d4af870c3a5e
-  pin-or-unpin-a-thread: d1bd0554b98e1d04
-  move-a-thread: 6e62f10b7e8ec6a8
+  actions: 4d70d74ec1352c3d
+  print: 7b15ee1ee33ee47b
+  markdown: 2ba76fd28b230c37
+  thread-settings-and-display: 760c164db44bba9c
+  pin-or-unpin-a-thread: '087fb64bf7c6a0dd'
+  move-a-thread: f06ee0fbf47eb0c2
   lock-or-unlock-a-thread: 4792c43d944f334b
-  delete-a-thread: f8b84a81b49e6777
+  delete-a-thread: 333ff47bab6e45b2
 title_source: 99e2d1eb313f35c4
 title_generated: 34d29fa6046f953a
 needs_review:
-  markdown: check the interface label "**Egyetért**" for "**Agree**"
+  markdown: check the interface label "**Összesen**" for "**Total**"; check the interface label "**Egyetért**" for "**Agree**"; check the interface label "**Egyetért**" for "**Agree**"
 ---
 
 <!-- translation-section: introduction -->
@@ -61,7 +61,7 @@ A beszélgetés leírása, hozzászólásai, szavazásai és következtetései e
 
 Egy szál általában így néz ki:
 
-![](thread_navigation.png)
+![Regatta Funding Approval szál a címmel, címkékkel, leírással, költségvetési táblázattal, hozzászólásokkal, javaslattal és jobb oldalsávval](thread_navigation.png)
 
 A szál fő részei:
 
@@ -78,13 +78,9 @@ A szál fő részei:
 
 A **leírás** a szál tetején marad, és meghatározza a beszélgetés vagy a döntés kereteit.
 
-![](thread_context.png)
-
 A leírást a beszélgetés indításakor írod meg, és a ceruzaikonnal (**Szerkesztés**) frissítheted. A beszélgetés előrehaladtával új háttérinformációkkal, napirenddel vagy a végső következtetéssel egészítheted ki.
 
 A szövegmező alatti formázási eszköztárral formázhatod a szöveget, fájlokat csatolhatsz, képeket illeszthetsz be és videókat ágyazhatsz be. Lásd a [Szöveg formázása és fájlok csatolása](/en/user_manual/discussions/formatting/) oldalt.
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -96,8 +92,6 @@ Amikor szerkeszted a leírást, a **Mi változott?** mezőben foglald össze a m
 
 A szál rögzíti, hogy szerkesztetted a leírást, és az értesített emberek megkapják az összefoglalódat.
 
-![A szál egyik eleme jelzi, hogy a beszélgetés leírását szerkesztették](../notifying_people/thread_edit_comment.png)
-
 <!-- translation-section: navigation -->
 
 ## Navigáció
@@ -105,14 +99,14 @@ A szál rögzíti, hogy szerkesztetted a leírást, és az értesített emberek 
 A jobb oldalsáv **Ugrás ide:** része segít a szálon belüli navigációban:
 
 - A tetején található szálcím a beszélgetés leírásához visz, ezt követik a leírásban szereplő `H1`–`H3` címsorok.
-- A mérföldkövek hivatkozásai közvetlenül a rögzített hozzászólásokhoz, szavazásokhoz és következtetésekhez vezetnek.
+- A mérföldkövek hivatkozásai közvetlenül a kitűzött hozzászólásokhoz, szavazásokhoz és következtetésekhez vezetnek.
 - Az **Új számodra** akkor jelenik meg, ha a szálban olvasatlan tevékenység van.
 - A **Legutóbbi** akkor jelenik meg, ha a betöltött elemeken túl újabb tevékenység érhető el.
 - A **Hozzászólás hozzáadása** és a **Szavazás indítása** a szál alján lévő szerkesztőhöz ugrik.
 
 A `H1`–`H3` címsort tartalmazó hozzászólások, a szavazások és a javaslatok automatikusan megjelennek a mérföldkövek hivatkozásai között. Válassz ki bármelyik elemet az **Ugrás ide:** részben, hogy közvetlenül oda ugorj.
 
-![](thread_timeline_1.png)
+![Az Ugrás ide: navigáció a jobb oldalsávban címsorokkal, mérföldkövekkel és olvasatlan tevékenységgel](thread_timeline_1.png)
 
 Amikor hozzászólást, szavazást, szavazatot vagy következtetést teszel közzé, a Loomio olvasottként jelöli a saját elemedet.
 
@@ -128,8 +122,6 @@ A jobb oldalsávban kezelheted a szálhoz tartozó e-mailes értesítéseidet, �
 
 Válaszd ki az aktuális értesítési beállítást, és állítsd be, hogy a Loomio minden tevékenységről küldjön e-mailt, csak azokról, amelyekről kifejezetten téged értesítenek, vagy egyáltalán ne küldjön. Ha minden tevékenységről kérsz értesítést, egy aktív szálból sok e-mailt kaphatsz.
 
-![Az értesítéskor küldött e-mail beállítása kiválasztva a beszélgetés oldalsávjában](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### Hívj meg embereket
@@ -142,9 +134,7 @@ Válaszd ki a jobb oldalsávban a **Hívj meg embereket** lehetőséget, hogy em
 
 A **Látta** megmutatja, ki és mikor nyitotta meg a szálat. Ezzel ellenőrizheted, hogy a fontos érintettek látták-e a lényeges információkat.
 
-![A Látta és az Értesített a szál tagjainak részében](../notifying_people/thread_engagement.png)
-
-![A Látta ablak a szál tagjainak listájával](../notifying_people/thread_seenby.png)
+![A Látta ablak azoknak a klubtagoknak a listájával, akik elolvasták a szálat](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -161,8 +151,6 @@ Az **Értesített** megnyitja a szál értesítési előzményeit, köztük a me
 ## Szálbeállítások
 
 A szál adminjai és a csoport adminjai a **Szálbeállítások** lehetőséggel szabályozhatják a válaszok elrendezését és a beszélgetés egyéb beállításait.
-
-![](thread_display.png)
 
 ![Szálbeállítások az elrendezéssel, a szavazások korlátozásával, a mellékletek jogosultságaival és a hozzászólások hosszkorlátjával](thread_layout_options.png)
 
@@ -194,23 +182,17 @@ A jobb oldalsávban az egész szálra vonatkozó műveletek találhatók. Néhá
 
 A megjelenő műveletek a jogosultságaidtól függnek. A csoport adminjai kezelhetik a szálakat, és a csoport beállításai a tagoknak is engedélyezhetnek bizonyos kezelési műveleteket. Lásd a [Csoportjogosultságok](/en/user_manual/groups/settings/permissions) oldalt.
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### Nyomtatás
 
 Válaszd ki a **Nyomtatás** lehetőséget a szál nyomtatásra alkalmas nézetének megnyitásához. A böngésződ nyomtatási párbeszédablakával PDF-ként is elmentheted.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 Válaszd ki a **Markdown** lehetőséget a szál strukturált Markdown formátumban történő exportálásához. Válaszd ki a **Markdown másolása** lehetőséget a vágólapra másoláshoz, vagy a **Markdown letöltése** lehetőséget egy `.md` fájl mentéséhez, amelyet ülésjegyzőkönyvekhez, archívumokhoz, dokumentumokhoz vagy AI-eszközökhöz használhatsz.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 Az export egy YAML-metaadatblokkal kezdődik, amely felsorolja a szál kulcsát, URL-jét, csoportját, dátumait és címkéit. Ezt követi a beszélgetés leírása és minden hozzászólás, szavazás, szavazat és következtetés, a szál sorrendjét és egymásba ágyazását követve. Minden szavazás külön szakaszként jelenik meg, a hozzászólások, szavazatok és következtetések pedig idézetblokkokként, amelyek feltüntetik a szerzőt, az időbélyeget, az elem sorszámát és a reakciókat.
 
@@ -220,64 +202,58 @@ Például egy hozzászólást, reakciókat, javaslatot, két szavazatot, egy vá
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 A címsorok és feliratok a kiválasztott nyelven jelennek meg. A résztvevők által írt tartalom az eredeti nyelvén marad.
@@ -292,8 +268,6 @@ Nyisd meg a hárompontos menüt (**⋯**) a szál mellett a csoport oldalán, é
 
 Válaszd ki a **Szál kitűzésének megszüntetése** lehetőséget, hogy a szál ismét a szokásos, aktivitás szerinti sorrendben jelenjen meg.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### Szál áthelyezése
@@ -305,7 +279,7 @@ Válaszd ki a **Szál áthelyezése** lehetőséget, ha egy szálat másik csopo
 - **Áthelyezés másik csoportba vagy alcsoportba:** Ahhoz, hogy vendégként megtarthasd ezeket az embereket, jogosultnak kell lenned vendégeket meghívni a célcsoportba. A meglévő vendégek megtartják a hozzáférésüket.
 - **Közvetlen szállá alakítás:** Azok, akik már részt vettek a szálban, automatikusan megtartják a hozzáférésüket. Ha a vendégek megtartását választod, a többi jelenlegi tag és vendég is megtartja a hozzáférését. Te és a szál létrehozója a szál adminjai lesztek.
 
-![](../discussion_management/move_thread_select.png)
+![A Szál áthelyezése párbeszédablak, amely az All Hands Sailing Club csoportot és alcsoportjait mutatja a célválasztóban](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >Kezdj egy piszkozatot közvetlen beszélgetésként vagy egy privát alcsoportban, majd helyezd át a csoportba, amikor elkészült.
@@ -329,5 +303,3 @@ Egy zárolt szál megkereséséhez nyisd meg a beszélgetések szűrőjét a cso
 A szál törlése végleges, és nem vonható vissza. Ha később még szükséged lehet rá, inkább zárold.
 
 Válaszd ki a **Téma törlése** lehetőséget, és erősítsd meg a törlést.
-
-![](../discussion_management/thread_delete.png)

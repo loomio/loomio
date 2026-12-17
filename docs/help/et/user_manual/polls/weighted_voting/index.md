@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 2f86728a42519ef4
   set-members-vote-weights: 44110aacc0ba3c08
-  use-weighted-voting-in-a-poll: 82c5dbe72473d53d
-  results: 7cae81ab80c29869
+  use-weighted-voting-in-a-poll: f20b19d4ff2102b2
+  results: 2f51bc84928ef7a5
 title: Kaalutud hääletamine
 title_source: 0b971991dfcacbab
 title_generated: 63e691652570e686
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -53,9 +53,7 @@ Kaalutud hääletamine töötab järgmiste hääletusetüüpidega: [Ettepanek](/
 
 Samas hääletuses ei saa kasutada kaalutud hääletamist ja [anonüümset hääletamist](/en/user_manual/polls/anonymous_voting).
 
-Ühe hääletaja kaalu muutmiseks vali **Halda hääletajaid** ja seejärel tema nime kõrval olev kaal. Kõigi kaalu muutmiseks vali **Määra kõigile hääle kaalud**. Saad kopeerida iga liikme kaalu grupist või anda kõigile sama väärtuse. Hääletajad, kes ei ole grupi liikmed, saavad kaaluks `1`.
-
-![Nupp Halda hääletajaid hääletuses](poll-manage-voters.png)
+Ühe hääletaja kaalu muutmiseks vali **Halda hääletajaid** ja seejärel tema nime kõrval olev kaal. Kõigi kaalu muutmiseks vali **Määra kõigi hääle kaalud**. Saad kopeerida iga liikme kaalu grupist või anda kõigile sama väärtuse. Hääletajad, kes ei ole grupi liikmed, saavad kaaluks `1`.
 
 ![Hääletajad hääletuses individuaalsete hääle kaaludega](poll-voter-weights.png)
 
@@ -74,7 +72,7 @@ Ettepaneku ja Valiku hääletustes näitab **Ei ole hääletanud** ülejäänud 
 
 Hääle kaalud kehtivad ka [kvoorumi](/en/user_manual/polls/quorum) ja [häälte osakaalu nõuete](/en/user_manual/polls/vote_share_requirements) puhul.
 
-Allolevas näites hääletab Jamie **Nõus** kaaluga `2`. Kolm inimest hääletavad **Vastu** kaaludega `1`, `0` ja `0`. Kaks inimest kaaludega `2` ja `1` ei ole hääletanud.
+Allolevas näites hääletab Mateo **Nõus** kaaluga `2`. Kolm inimest hääletavad **Vastu** kaaludega `1`, `0` ja `0`. Kaks inimest kaaludega `2` ja `1` ei ole hääletanud.
 
 Valikul Nõus on üks neljast antud häälest, kuid kaks kolmandikku antud hääle kaalust. Osalenud on pool hääleõiguslikust hääle kaalust, seega ei ole 60-protsendiline kvoorum täidetud.
 

@@ -1,16 +1,16 @@
 ---
 title: Quorum
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 885a154beca10592
-  example-scenario: 2c4be2012a2bcba4
+  introduction: 1fbd8870fffa4778
+  example-scenario: 3d9a26fb11dffb60
 generated:
-  introduction: d323aabb628907e8
-  example-scenario: e7296afa45ad4d70
+  introduction: e8330f5582282a10
+  example-scenario: d720c0adcf1d3fae
 title_source: 18ed8b6c5ab90343
 title_generated: 18ed8b6c5ab90343
 ---
@@ -21,7 +21,7 @@ title_generated: 18ed8b6c5ab90343
 
 Un quorum est le pourcentage minimum d’électeurs habilités à voter qui doivent participer pour qu’un sondage soit valide. Utilisez-le lorsque votre processus de décision exige un niveau minimum de participation.
 
-Avec le [vote pondéré](/en/user_manual/polls/weighted_voting), le quorum tient compte du poids des votes. Par exemple, Jamie a un poids du vote de `2`, Samira de `1` et Alex de `1`. Si seul Jamie vote, la moitié du poids total des votes des électeurs habilités à voter est représentée. Si Samira vote également, la participation atteint 75 %, ce qui satisfait un quorum de 60 %.
+Avec le [vote pondéré](/en/user_manual/polls/weighted_voting), le quorum tient compte du poids des votes. Par exemple, Mateo a un poids du vote de `2`, Ryan de `1` et Jo de `1`. Si seul Mateo vote, la moitié du poids total des votes des électeurs habilités à voter est représentée. Si Ryan vote également, la participation atteint 75 %, ce qui satisfait un quorum de 60 %.
 
 Lors de la création d’un sondage, ouvrez **Plus de paramètres** et saisissez le pourcentage requis dans **Quorum**. Laissez le champ vide si aucun quorum n’est requis.
 
@@ -35,22 +35,14 @@ Si un sondage est clôturé sans atteindre le quorum, Loomio indique que le quor
 
 ## Exemple de scénario
 
-La coopérative Oatmilk discute d’un essai de bouteilles consignées pendant six semaines et doit approuver le budget de l’essai.
+Le club de voile All Hands vote sur l’utilisation de 2 800 $ issus de la réserve des régates du club pour les championnats côtiers régionaux.
 
-Jamie sélectionne **Lancer un vote**, choisit un modèle de proposition et renseigne le titre, les détails, les options, la durée et les paramètres des électeurs.
+Mateo sélectionne **Lancer un vote**, choisit un modèle de proposition, renseigne le titre, les détails, les options et la durée, puis limite le vote aux cinq membres du comité responsables du financement des régates. Comme le club exige une participation de 60 % pour les dépenses issues de la réserve, Mateo saisit **60** dans **Quorum** sous **Plus de paramètres** et lance la proposition.
 
-![Le titre, les détails, les options, la durée et les paramètres des électeurs de la proposition](proposal-options.png)
-
-Jamie limite le vote aux cinq personnes responsables du budget de l’essai. Comme la coopérative exige une participation de 60 % pour les décisions importantes, Jamie saisit **60** dans **Quorum** et lance la proposition.
-
-Avant que quiconque ne vote, le panneau des résultats indique que le quorum n’a pas été atteint.
-
-![Aucun vote exprimé et quorum de 60 % pas encore atteint](pie-chart-0.png)
-
-Jamie vote Accord et Samira vote Désaccord. Le graphique se met à jour, mais la participation de deux électeurs sur les cinq habilités à voter ne représente que 40 %. Le quorum n’est donc toujours pas atteint.
+Mateo et Ryan votent Accord. Le graphique se met à jour, mais deux électeurs sur les cinq habilités à voter ne représentent que 40 % de participation ; le quorum n’est donc pas encore atteint.
 
 ![Deux votes exprimés sur cinq et quorum pas encore atteint](pie-chart-40.png)
 
-Alex vote ensuite Accord. Trois des cinq électeurs habilités à voter ont participé, atteignant ainsi le quorum de 60 %. Une coche verte indique désormais que l’exigence est satisfaite. Jamie peut clôturer le sondage avant la date prévue ou attendre les électeurs restants.
+Jo vote ensuite Accord. Trois des cinq électeurs habilités à voter ont participé, atteignant ainsi le quorum de 60 %. Une coche verte indique désormais que l’exigence est satisfaite. Mateo peut clôturer le sondage avant la date prévue ou attendre les électeurs restants.
 
 ![Trois votes exprimés sur cinq et quorum de 60 % atteint](pie-chart-60.png)

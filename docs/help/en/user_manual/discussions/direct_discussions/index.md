@@ -8,7 +8,7 @@ Add people or email addresses to the **Invite** field to choose who can see and 
 
 Direct discussions support the same comments, polls, and formatting tools as group discussions. They work well for private conversations or drafts when a subgroup is unnecessary.
 
-![A direct discussion form with no group selected and Samira Patel in the Invite field](direct-discussion-example.png)
+![A direct discussion form with no group selected and Ryan Tane in the Invite field](direct-discussion-example.png)
 
 Open **All groups** and select **Direct** on **Threads** (or select the direct count on the **Threads** card) to see your direct discussions. From there, select **New thread** to start a direct discussion. You can also open **People** on **All groups** and select **Direct thread** beside someone's name.
 

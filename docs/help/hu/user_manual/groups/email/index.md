@@ -1,15 +1,15 @@
 ---
 title: E-mail-cím
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: 58b0c2d9bacda149
+  introduction: fd1957bdb871f379
   preventing-unauthorized-emails: 3e9042929d6c2a49
 title_source: f2488fd4ef4adbc6
 title_generated: '032933089746e946'
@@ -17,7 +17,7 @@ title_generated: '032933089746e946'
 
 <!-- translation-section: introduction -->
 
-# Küldj e-mailt egy szál indításához a csoportodban
+# A csoport e-mail-címe
 
 Minden Loomio-csoportnak saját e-mail-címe van. Erre a címre küldhetsz vagy továbbíthatsz e-mailt, hogy új szálat indíts a csoportban.
 

@@ -13,7 +13,7 @@ You can use discussions for anything from general updates to structured workflow
 
 As people comment and vote, the thread builds a record of milestones you can jump to at any time. To get started, see [Start a discussion](/en/user_manual/discussions/starting_a_discussion/) and [Using threads](/en/user_manual/discussions/using_discussions/).
 
-![The Returnable bottles for cafe customers discussion, with a comment and a proposal](discussion-example.png)
+![The Winter Twilight Racing and On-Water Safety Protocol discussion, with a comment and a proposal](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

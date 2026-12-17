@@ -1,25 +1,25 @@
 ---
 title: Sisällön löytäminen
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: a5c50bacd68ae46a
-  search: e36a2a8a50b7cf55
-  search-tips: d2e144976514406c
+  search: 87d640172a26c1fd
+  search-tips: 6e577cd04804f5f9
   filter-discussions: c947cc18f0218ab3
-  category-tags: 0feebaf937a5bb2e
+  category-tags: 6f86dd23e8aa1e55
   unread-discussions: 3d81890ef00c3327
   polls-awaiting-your-vote: 2c59f952148c97ba
   bookmarks: a121b7f219f55729
@@ -37,11 +37,9 @@ Loomio tarjoaa useita tapoja löytää keskusteluja ja päätöksiä kaikista ry
 
 ## Haku
 
-![](search_button.png)
+Valitse **Hae**-kuvake suodatinpalkista **Kaikki ryhmät** -sivulla, minkä tahansa ryhmän sivulla tai henkilön profiilisivulla hakeaksesi sisältöä poistumatta sivulta. Kirjoita sana tai ilmaus, kuten **regatta**, niin näet korostetut hakutulokset suoraan luettelossa. Sulje haku ja palaa koko luetteloon valitsemalla **×** tai painamalla Escape-näppäintä.
 
-Valitse **Hae**-kuvake suodatinpalkista **Kaikki ryhmät** -sivulla, minkä tahansa ryhmän sivulla tai henkilön profiilisivulla hakeaksesi sisältöä poistumatta sivulta. Kirjoita sana tai ilmaus, kuten **bottle**, niin näet korostetut hakutulokset suoraan luettelossa. Sulje haku ja palaa koko luetteloon valitsemalla **×** tai painamalla Escape-näppäintä.
-
-![](search_strategy.png)
+![Sivun sisäiset hakutulokset, joissa korostetaan osumat sanalle regatta ryhmän ketjuissa](search_strategy.png)
 
 Haku noudattaa avoinna olevaa sivua ja valitsemiasi suodattimia:
 
@@ -56,7 +54,7 @@ Haku noudattaa avoinna olevaa sivua ja valitsemiasi suodattimia:
 ### Hakuvinkkejä
 
 - Aloita yhdellä tai kahdella täsmällisellä sanalla otsikosta tai sisällöstä.
-- Haku tunnistaa sanan alun, joten sanan osa, kuten **bott**, voi löytää sanan **bottle**.
+- Haku tunnistaa sanan alun, joten sanan osa, kuten **regat**, voi löytää sanan **regatta**.
 - Haku huomioi pienet kirjoitusvirheet, jos haulla löytyy vähän tuloksia.
 - Yhdistä haku suodatinpalkin **Alaryhmät**-, **Suorat**- tai **Tunnisteet**-suodattimiin tai käytä haun aikana näkyvää sisältötyyppivalikkoa (**Kaikki sisältö**, **Ketjut**, **Kommentit**, **Kyselyt**, **Äänet**, **Johtopäätökset**).
 - Tulokset lajitellaan oletuksena **Uusimmat** ensin. Vaihda lajitteluksi **Paras ottelu** tai **Vanhimmat** tulosten alapuolella olevasta lajitteluvalikosta.
@@ -73,7 +71,7 @@ Ryhmän **Ketjut**-sivulla voit suodattaa ketjuja lukitustilan, lukemattoman toi
 
 Tunnisteet kokoavat toisiinsa liittyviä keskusteluja, kyselyjä, johtopäätöksiä ja kommentteja ryhmäsi valitsemien nimien alle. Nimi voi viitata esimerkiksi projektiin, tiimiin tai työn osa-alueeseen.
 
-![](tags.png)
+![Luokittelutunnisteiden suodatinvalikko, jossa luetellaan All Hands Sailing Club -ryhmän tunnisteet](tags.png)
 
 Valitse tunniste **Ketjut**-, **Kyselyt**- tai **Tehtävät**-sivulla nähdäksesi sillä merkityt sisällöt. Valitse keskustelun sivupalkista tunniste nähdäksesi sillä merkityt kommentit, kyselyt tai johtopäätökset sekä sisällöt, joihin ne vastaavat.
 

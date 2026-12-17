@@ -1,10 +1,10 @@
 ---
 title: Plantillas de sondeo
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: e94909e2eabd19f5
   who-can-manage-templates: 03b8ad97797ecd2b
@@ -26,13 +26,13 @@ generated:
   template-title-subtitle-and-help: fcbd55cf1d5f0295
   voting-method: 0a3b31db78df6cbb
   example-title-details-and-tags: 0652eba8176a1f5c
-  response-options: 34b7f9bc19607ee7
+  response-options: 066ef600391c8df9
   duration-and-settings: 1df02d0fcce0cb38
-  manage-the-template-list: 388c5beb9f1376f6
-  save-a-poll-as-a-template: ccce3fba3c63ecbe
-  start-a-new-template: '069a511371c97e60'
-  configure-the-template: f464d534299fff66
-  edit-a-default-template: 7f0ee08027463464
+  manage-the-template-list: 680017e1166a6026
+  save-a-poll-as-a-template: 4f23641b2b6f0a9d
+  start-a-new-template: 8d4bfe0ac68a95a3
+  configure-the-template: b476327afffa1755
+  edit-a-default-template: b119b9af8f415a63
 title_source: 114cca246e357304
 title_generated: ab9dd5c48dbfb316
 ---
@@ -59,8 +59,6 @@ La plantilla proporciona una introducción, contenido de ejemplo, opciones y aju
 
 Para reutilizar una propuesta o encuesta existente, abre su menú de acciones y selecciona **Guardar como plantilla**.
 
-![Una propuesta con el menú de acciones abierto y Guardar como plantilla resaltado](save_as_template.png)
-
 Las fechas de votación, los votantes, los votos, los resultados y la conclusión de la encuesta no se guardan en la plantilla.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ Las fechas de votación, los votantes, los votos, los resultados y la conclusió
 
 Abre la lista de plantillas y selecciona **Nueva plantilla**. Empieza con un ejemplo o una plantilla en blanco y luego elige el grupo que la usará.
 
-![](proposal_template_setting.png)
+![La lista de plantillas de encuesta con el botón Nueva plantilla resaltado](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ Abre la lista de plantillas y selecciona **Nueva plantilla**. Empieza con un eje
 
 Para adaptar una plantilla predeterminada como **Consentimiento**, abre el menú de acciones y selecciona **Editar plantilla**. Esta opción está disponible para los admins del grupo. Al guardar, se crea una plantilla personalizada para tu grupo y se oculta la versión predeterminada de la lista de plantillas del grupo.
 
-![La plantilla predeterminada Consentimiento con la acción Editar plantilla visible](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Configuración de la plantilla
 
 Dale a la plantilla un nombre y un subtítulo que describan cuándo usarla. Ajusta los demás campos para que la plantilla esté lista para reutilizarse y luego selecciona **Guardar plantilla**. La plantilla aparecerá cuando alguien inicie una nueva propuesta o encuesta.
 
-[![El formulario completo de la plantilla Proceso de consentimiento para cambios de políticas](poll_template_new.png)](poll_template_new.png)
+![El formulario de la plantilla de encuesta Moción de financiación de la regata con el título, el subtítulo, el texto de ayuda y el método de votación](poll_template_new.png)
 
 En las encuestas independientes, **Solo los admins pueden añadir archivos adjuntos** permite que únicamente los admins del hilo y los admins del grupo añadan archivos nuevos e imágenes insertadas en el texto, incluso en las respuestas y sus réplicas. Las encuestas dentro de un hilo existente siguen la configuración de archivos adjuntos de ese hilo. Los cambios en una plantilla solo afectan a las encuestas futuras.
 
@@ -128,8 +124,6 @@ Métodos como Propuesta y Elegir te permiten configurar las opciones de respuest
 - **Significado**: lo que comunica seleccionar la opción; y
 - **Mensaje de motivo**: la pregunta que aparece cuando alguien explica su voto.
 
-![](poll_type_edit_option.png)
-
 Define las opciones para que los participantes puedan distinguirlas sin tener que adivinar. Los significados deben corresponder a las reglas de decisión que tu grupo usa realmente.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ Usa el menú de acciones junto a una plantilla para:
 - **Esconder** la plantilla para que no aparezca cuando alguien inicia una votación; o
 - **Eliminar** una plantilla personalizada que ya no se necesite.
 
-![La lista de plantillas del grupo con el menú de acciones de Proceso de consentimiento para cambios de políticas abierto](template_manage.png)
+![La lista de plantillas del grupo con el menú de acciones de Moción de financiación de la regata abierto](template_manage.png)
 
 Selecciona **Mostrar plantillas ocultas** para revisar o restaurar las plantillas ocultas. Puedes ocultar o adaptar las plantillas predeterminadas para tu grupo, pero no puedes eliminarlas.
 

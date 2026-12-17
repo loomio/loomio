@@ -1,38 +1,38 @@
 ---
 title: Комментарии
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
   introduction: '09065cd966dd759c'
-  reading-comments: 2804dad52c91aca3
-  writing-a-comment: bb5c73b74d132614
-  mentioning-people: 9bb2c97436dfdb2b
-  replying-to-a-comment: 94881aeeea2dd484
-  reactions: a8452bef7d012db9
-  translating-comments: 01aa349a9089f52d
+  reading-comments: b288b3fb2d19b2d2
+  writing-a-comment: eac8ea03d6515923
+  mentioning-people: d47074ce21ff4550
+  replying-to-a-comment: '070597566fa89200'
+  reactions: a1d930e5b4dccd60
+  translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: 32582adec1903fef
-  copy-a-comment-link: 84cd4cdaa9ab0c84
-  view-notification-history: 36aa5fdd35851ea4
-  discard-restore-or-delete-a-comment: 751207a4a9e0f998
+  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  copy-a-comment-link: c9fb6b917e5bc5ba
+  view-notification-history: '04280888177283ca'
+  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
 generated:
   introduction: 89550b14a7e33354
-  reading-comments: 7f8c835ded1f4ede
-  writing-a-comment: b3e25d39e428f396
-  mentioning-people: 6dc6079d47806e2c
-  replying-to-a-comment: c34ebe89ed7ee7ff
-  reactions: 00b29e37807e7419
-  translating-comments: 23f345383f8fedaf
+  reading-comments: e6dcac38731c14fd
+  writing-a-comment: 7121305f58750025
+  mentioning-people: 0e5b8495fe94b46b
+  replying-to-a-comment: 2613b4e2916cdd8c
+  reactions: fc84468caef437c6
+  translating-comments: 25b817d6273364d9
   comment-actions: 0aac865799df6852
   add-a-comment-to-jump-to: e6d46134cec82d83
-  edit-a-comment-and-view-changes: 05ac70e940406018
-  copy-a-comment-link: 5ceb6f9e391e2f23
-  view-notification-history: 0e3d4b2a0f1785bf
-  discard-restore-or-delete-a-comment: 40ce85e1a8d41461
+  edit-a-comment-and-view-changes: 0ebfd7f2cf5cda9d
+  copy-a-comment-link: 8c1af34b10eda7cd
+  view-notification-history: 9024445086e8fa3a
+  discard-restore-or-delete-a-comment: 52446ecb6da54159
 title_source: 355f79f29d7d3c2d
 title_generated: 497d1e50001d2630
 ---
@@ -51,7 +51,7 @@ title_generated: 497d1e50001d2630
 
 У непрочитанных комментариев рядом со временем публикации есть синяя метка **новый**.
 
-![](../using_discussions/thread_unread_comments.png)
+![Непрочитанные комментарии с синей меткой «новый» в ветке клуба](../using_discussions/thread_unread_comments.png)
 
 <!-- translation-section: writing-a-comment -->
 
@@ -61,25 +61,17 @@ title_generated: 497d1e50001d2630
 
 Выберите **Опубликовать комментарий**, чтобы опубликовать его.
 
-![](../using_discussions/comment.png)
-
 При написании комментариев доступны все инструменты из раздела [Форматирование текста и прикрепление файлов](/en/user_manual/discussions/formatting/).
 
 <!-- translation-section: mentioning-people -->
 
 ## Упоминание людей
 
-Введите **@**, начните вводить имя человека и выберите его из списка. Упоминание сразу отправляет этому человеку уведомление, чтобы привлечь его внимание или попросить ответить.
+Введите **@**, начните вводить имя человека или название группы и выберите их из списка. Упоминание человека сразу отправляет ему уведомление, чтобы привлечь внимание или попросить ответить; упоминание группы уведомляет всех в группе.
 
-![Упоминание Самиры Патель в комментарии](../notifying_people/comment_mention.png)
+![Поле ввода комментария с упоминанием участника и открытым меню автодополнения для упоминания группы](../notifying_people/comment_mention.png)
 
-Чтобы уведомить всех в группе, введите **@**, начните вводить название группы и выберите её из списка.
-
-![Поиск Oatmilk Cooperative при вводе упоминания группы](../notifying_people/mentioning_group_1.png)
-
-![Oatmilk Cooperative выбран для упоминания группы](../notifying_people/mentioning_group_2.png)
-
-Упоминание человека не даёт ему доступа к ветке. Если он ещё не является участником ветки, выберите **Пригласите людей** на боковой панели ветки.
+Упоминание человека не даёт ему доступа к ветке. Если он ещё не является участником ветки, используйте **Пригласите людей** на боковой панели ветки.
 
 Вы также можете ввести **@**, чтобы напрямую сослаться на ветку, заголовок, комментарий или группу без отправки уведомлений. См. [Ссылки на ветки, заголовки и группы](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
@@ -89,7 +81,7 @@ title_generated: 497d1e50001d2630
 
 Выберите **Ответить** под комментарием, чтобы ответить на него. Loomio автоматически добавляет @упоминание автора комментария: когда вы опубликуете ответ, автор получит уведомление. Удалите упоминание, если вы не хотите отправлять ему уведомление.
 
-![](../using_discussions/comment_reply.png)
+![Встроенная форма ответа под комментарием с автоматически подставленным упоминанием автора](../using_discussions/comment_reply.png)
 
 Вы также можете ответить на собственный комментарий, чтобы разместить под ним вложенный ответ.
 
@@ -101,19 +93,15 @@ title_generated: 497d1e50001d2630
 
 Нажмите значок со смайликом, чтобы добавить реакцию в виде эмодзи. Реакции отправляют автору комментария уведомление в Loomio без отправки письма по электронной почте.
 
-![](../using_discussions/reaction.png)
+![Окно выбора реакции эмодзи, открытое для комментария](../using_discussions/reaction.png)
 
 <!-- translation-section: translating-comments -->
 
 ## Перевод комментариев
 
-Если комментарий написан на языке, отличном от вашего, под ним появляется кнопка **Перевести**.
+Если комментарий написан на языке, отличном от вашего, под ним появляется кнопка **Перевести**. Выберите **Перевести**, чтобы прочитать комментарий на вашем языке, или выберите **Оригинал**, чтобы переключиться обратно.
 
-![](../using_discussions/comment_translate.png)
-
-Выберите **Перевести**, чтобы прочитать комментарий на вашем языке.
-
-![](../using_discussions/comment_translated.png)
+![Переведённый комментарий с видимой кнопкой «Оригинал»](../using_discussions/comment_translated.png)
 
 <!-- translation-section: comment-actions -->
 
@@ -143,17 +131,9 @@ title_generated: 497d1e50001d2630
 - вы его написали и группа разрешает участникам редактировать свои комментарии; или
 - вы администратор группы и в разделе [Разрешения группы](/en/user_manual/groups/settings/permissions) включено разрешение **Администраторы могут редактировать комментарии участников.**
 
-Выберите **Редактировать** под комментарием, чтобы изменить его.
+Выберите **Редактировать** под комментарием, чтобы изменить его. Под отредактированными комментариями отображается ссылка **Изменено**; выберите **Изменено**, чтобы просмотреть историю изменений. Удалённый текст выделен красным, а добавленный — зелёным. Loomio сохраняет сведения о том, кто и когда внёс каждое изменение.
 
-![](../using_discussions/comment_edit.png)
-
-Под отредактированными комментариями отображается ссылка **Изменено**.
-
-![](../using_discussions/comment_show_edits.png)
-
-Выберите **Изменено**, чтобы просмотреть историю изменений. Удалённый текст выделен красным, а добавленный — зелёным. Loomio сохраняет сведения о том, кто и когда внёс каждое изменение.
-
-![](../using_discussions/comment_edits.png)
+![Окно истории изменений комментария с выделением удалённого и добавленного текста](../using_discussions/comment_edits.png)
 
 <!-- translation-section: copy-a-comment-link -->
 
@@ -161,19 +141,13 @@ title_generated: 497d1e50001d2630
 
 Выберите **Копировать ссылку**, чтобы скопировать прямой URL комментария и сослаться на него в другом месте.
 
-![](../using_discussions/comment_copy_link.png)
-
 <!-- translation-section: view-notification-history -->
 
 ### Просмотр истории уведомлений
 
-Откройте меню с тремя точками (**⋯**) рядом с комментарием и выберите **История уведомлений**.
+Откройте меню с тремя точками (**⋯**) рядом с комментарием и выберите **История уведомлений**, чтобы увидеть, кто получил уведомление о комментарии, когда было отправлено каждое уведомление и было ли оно прочитано, если эта информация доступна.
 
-![История уведомлений в меню действий с комментарием](../notifying_people/comment_notification_history.png)
-
-История уведомлений показывает, кто получил уведомление о комментарии, когда было отправлено каждое уведомление и было ли оно прочитано, если эта информация доступна.
-
-![История уведомлений для комментария с упоминанием Самиры Патель](../notifying_people/comment_notification_example.png)
+![История уведомлений для комментария с упоминанием участника клуба](../notifying_people/comment_notification_example.png)
 
 <!-- translation-section: discard-restore-or-delete-a-comment -->
 
@@ -181,13 +155,9 @@ title_generated: 497d1e50001d2630
 
 Если убрать комментарий, его содержимое будет скрыто в ветке, а на его месте останется отметка, позволяющая восстановить его позже. Чтобы убрать свой комментарий, откройте меню с тремя точками (**⋯**) и выберите **Отказаться**. Администраторы группы могут убрать любой комментарий.
 
-![](../using_discussions/comment_discard.png)
-
 **Восстановить комментарий**
 
 На месте убранного комментария отображается надпись **Объект удален.** Откройте его меню с тремя точками (**⋯**) и выберите **Восстановить**, чтобы восстановить комментарий.
-
-![](../using_discussions/comment_restore.png)
 
 **Удалить комментарий**
 
@@ -195,12 +165,4 @@ title_generated: 497d1e50001d2630
 
 Администраторы группы могут удалить любой убранный комментарий. Участники могут навсегда удалять свои убранные комментарии, если в [разрешениях группы](/en/user_manual/groups/settings/permissions) включено разрешение **Участники могут удалять свои комментарии**.
 
-![](../using_discussions/permissions_delete_comment.png)
-
-Откройте меню с тремя точками (**⋯**) у записи **Объект удален.** и выберите **Удалить**.
-
-![](../using_discussions/comment_delete.png)
-
-Подтвердите окончательное удаление в появившемся окне.
-
-![](../using_discussions/comment_delete_message.png)
+Откройте меню с тремя точками (**⋯**) у записи **Объект удален.**, выберите **Удалить** и подтвердите окончательное удаление.

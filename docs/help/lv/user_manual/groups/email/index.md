@@ -1,23 +1,23 @@
 ---
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: f78ef17ce540653d
+  introduction: bac6c2f36f00ad69
   preventing-unauthorized-emails: 6a9c4a052fcd5cfa
 title: E-pasta adrese
 title_source: f2488fd4ef4adbc6
 title_generated: cab21650f1e2f932
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
-# Nosūti e-pastu, lai sāktu pavedienu savā grupā
+# Grupas e-pasta adrese
 
 Katrai Loomio grupai ir sava e-pasta adrese. Tu vari nosūtīt vai pārsūtīt e-pastu uz šo adresi, lai grupā sāktu jaunu pavedienu.
 

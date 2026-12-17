@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 0cf3c8063da7c752
+  introduction: 844dc2124dea8645
 title: Delegerte velgere
 title_source: 71bebf9802e7d67d
 title_generated: ee4d70d499f07a7e
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,7 +21,7 @@ Bruk delegater når alle i en gruppe skal dele det samme diskusjonsområdet, men
 
 Bruk heller en privat undergruppe når disse medlemmene også trenger diskusjoner, filer eller en medlemsliste som andre medlemmer ikke skal se.
 
-Bare en gruppeadmin kan tildele eller fjerne delegatstatus. Åpne fanen **Medlemmer** på gruppesiden, åpne handlingsmenyen ved siden av navnet til en person, og velg **Gjør til delegat**. Velg **Fjern delegatstatus** i den samme menyen for å fjerne statusen.
+Bare en gruppeadmin kan tildele eller fjerne delegatstatus. Åpne fanen **Medlemmer** på gruppesiden, åpne handlingsmenyen ved siden av navnet til en person, og velg **Gjør til delegat**. Velg **Fjern delegatrollen** i den samme menyen for å fjerne statusen.
 
 ![Handlingen Gjør til delegat i menyen til et medlem](member_make_delegate.png)
 
@@ -31,8 +31,6 @@ For å opprette en avstemning eller et forslag som bare delegater kan stemme på
 
 Når du velger hvem du skal invitere til å stemme, velg **Delegater fra [gruppenavn]**.
 
-![Alternativet Delegater fra Oatmilk Cooperative i skjemaet for å invitere til å stemme](poll_invite_delegates_group.png)
+![Alternativet Delegater fra All Hands Sailing Club i skjemaet for å invitere til å stemme](poll_invite_delegates_group.png)
 
 For å se alle delegatene i en gruppe, åpne fanen **Medlemmer** og velg **Delegater** fra filtermenyen.
-
-![Alternativet Delegater i medlemsfilteret](members_list_delegates.png)

@@ -1,18 +1,18 @@
 ---
 title: Accounts samenvoegen
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: '08f7905606d0547d'
-  start-the-merge: 24a412fa0c3d9822
+  start-the-merge: '04498cfbb498a4c0'
   verify-the-account-you-want-to-keep: 5cb961fbda8802a5
   what-happens-after-the-merge: c2cf228f2e7bcbd9
 title_source: 3f284252b3814ab3
@@ -42,9 +42,6 @@ Je hebt toegang nodig tot beide accounts en tot het e-mailadres van het account 
 1. Log in op het **account dat je wilt opheffen**.
 2. Open de zijbalk en selecteer je naam om **Gebruikersinstellingen** te openen.
 3. Selecteer **Accounts samenvoegen**.
-
-![De profielacties met Accounts samenvoegen gemarkeerd](merge_accounts_profile.png)
-
 4. Voer het e-mailadres van het **account dat je wilt behouden** in en selecteer **Verificatie-e-mail verzenden**. Om de privacy te beschermen, toont Loomio altijd dezelfde bevestiging en logt je uit. Als een account dat adres gebruikt, stuurt Loomio een verificatie-e-mail naar dat adres.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

@@ -1,28 +1,30 @@
 ---
 title: Pisteytys
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: 491555391984bb69
   when-to-use-score: a3e6f041f0d3c782
-  example-score-possible-trial-locations: 111b53c35da0b187
-  set-up-the-poll: 3fb92d07b2693af1
-  vote: 1e78283356e7b7ae
-  read-the-results: 2993a5ef62d25651
-  share-an-outcome: 82c25677ac77a1d8
+  example-score-possible-trial-locations: c352e67178707a38
+  set-up-the-poll: 84f4821b49fd8df8
+  vote: 8484017f2ba8c52f
+  read-the-results: 12a6d69a7165454d
+  share-an-outcome: 9db5dd7b81d0a24b
 title_source: 38e5a46cbc5ad328
 title_generated: 204f0c0fae94e97b
+needs_review:
+  read-the-results: use "Pisteytys" instead of "pisteet" for "Score"
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +49,9 @@ Määrittele, mitä asteikon alin ja ylin arvo tarkoittavat, jotta kaikki tulkit
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## Esimerkki: pisteytä mahdolliset kokeilupaikat
+## Esimerkki: pisteytä regatan kilpailupaikat
 
-Oatmilk-osuuskunta valitsee paikkoja palautuspullojen kokeilua varten. Se pyytää jäseniä pisteyttämään neljä paikkaa asteikolla 0 (**sopimaton**) – 10 (**ihanteellinen**) ja ottamaan huomioon asiakkaiden pääsyn paikalle, henkilöstön resurssit, varastoinnin ja pullojen noutokuljetukset.
+All Hands Sailing Club valitsee isäntäpaikkaa kevään seurojen väliselle regatalle. Se pyytää jäseniä pisteyttämään neljä paikkaa asteikolla 0 (**sopimaton**) – 10 (**ihanteellinen**) ja ottamaan huomioon tuulensuojan, vesillelaskuluiskan kapasiteetin, traileripysäköinnin ja katsojien pääsyn paikalle.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +59,7 @@ Oatmilk-osuuskunta valitsee paikkoja palautuspullojen kokeilua varten. Se pyytä
 
 Esitä yksi kysymys, joka soveltuu samalla tavalla jokaiseen vaihtoehtoon. Lisää arvioitavat kohteet, määritä **Minimipistemäärä** ja **Maksimipistemäärä** ja selitä asteikon ääriarvot lisätiedoissa. Voit lisätä vaihtoehdolle kuvauksen täsmentääksesi, mitä kunkin kohteen arviointi kattaa.
 
-![](form.png)
+![Pisteytyskyselyn lomake, jossa näkyy neljä paikkaa sekä minimi- ja maksimipistemäärän asteikko](form.png)
 
 Valitse asteikko, jota osallistujat voivat käyttää johdonmukaisesti. Asteikko 0–5 on nopea käyttää, ja asteikko 0–10 mahdollistaa tarkemmat erot. Käytä suppeinta kysymykseesi sopivaa asteikkoa — laajempi asteikko ei aina tuota parempia tuloksia.
 
@@ -67,9 +69,9 @@ Voit käyttää anonyymiä äänestystä tai näyttää vaihtoehdot satunnaisess
 
 ## Äänestä
 
-Osallistujat pisteyttävät jokaisen vaihtoehdon liukusäätimellä. Tässä esimerkissä äänestäjä antaa päärautatieaseman kahvilalle 8 pistettä, joenrantatorille 6 pistettä, yliopiston ravintola-alueelle 7 pistettä ja sataman toimistoille 5 pistettä.
+Osallistujat pisteyttävät jokaisen vaihtoehdon liukusäätimellä. Tässä esimerkissä äänestäjä antaa vaihtoehdolle **Sheltered Inner Bay** 9 pistettä, vaihtoehdolle **Outer Harbour Course** 7 pistettä, vaihtoehdolle **East Point Marina** 8 pistettä ja vaihtoehdolle **South Cove Beach** 5 pistettä.
 
-![](voting.png)
+![Neljän regattapaikan pisteyttäminen liukusäätimillä ja äänen perustelun lisääminen](voting.png)
 
 Äänen perustelu kertoo, miten äänestäjä käytti asteikkoa. Tämä auttaa ryhmää arvioimaan, johtuuko matala pistemäärä todellisesta huolesta vai puuttuvista tiedoista.
 
@@ -83,9 +85,9 @@ Tulokset näyttävät jokaisesta vaihtoehdosta:
 - **Tarkoittaa**: keskimääräisen pistemäärän; ja
 - **Äänestäjät**: kuinka moni antoi vaihtoehdolle pistemäärän.
 
-![](results.png)
+![Pisteytys-kyselyn tulokset, joissa näkyvät kunkin paikan kokonaispistemäärä, keskiarvo ja äänestäjien määrä](results.png)
 
-Tässä esimerkissä **päärautatieaseman kahvilalla** on korkein keskiarvo, 7,5. **Sataman toimistoilla** on matalin keskiarvo, 5,25, kun taas joenrantatorin ja yliopiston ravintola-alueen keskiarvo on kummallakin 7. Neljä viidestä kutsutusta on äänestänyt, joten yksi vastaus vielä puuttuu.
+Tässä esimerkissä **Sheltered Inner Bay** saa korkeimman keskiarvon (8,5), jota seuraavat **Outer Harbour Course** (7,5) ja **East Point Marina** (7), kun taas **South Cove Beach** saa matalimman keskiarvon (5,25).
 
 Vertaa keskiarvoja vain, kun vaihtoehdoilla on suunnilleen yhtä monta äänestäjää. Lue äänten perustelut ennen kuin pidät pientä eroa merkittävänä.
 
@@ -94,5 +96,3 @@ Vertaa keskiarvoja vain, kun vaihtoehdoilla on suunnilleen yhtä monta äänest�
 ## Jaa johtopäätös
 
 Kun kysely sulkeutuu, jaa johtopäätös. Kerro, mihin toimiin pistemäärien perusteella ryhdytään ja miten mahdolliset tasatilanteet ratkaistaan. Lue johtopäätösten käytöstä kohdasta [Jaa johtopäätös](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Johtopäätös, jossa valitaan korkeimman keskimääräisen pistemäärän saanut paikka](outcome.png)

@@ -1,18 +1,18 @@
 ---
 title: Proposte
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 0b627bbe5e3fe022
-  choose-a-proposal-template: 738e61d59abd3cc3
+  choose-a-proposal-template: 62de1ee850ae8a89
   other-proposal-templates: b93837197f5e341a
   proposal-records: 81fc4c7381b56f34
 title_source: 834cfc1ee23734e1
@@ -38,7 +38,7 @@ Questa sezione ti aiuta a scegliere e usare i modelli di proposta predefiniti di
 | [Consenso](consent/) | Si può provare senza rischi, oppure c'è un'obiezione fondata? | Il gruppo prende decisioni con il metodo del consenso |
 | [Consenso unanime](consensus/) | Qual è la tua posizione su questa proposta? | Il gruppo cerca un accordo collettivo |
 
-![](proposal_templates_list.png)
+![Selettore dei modelli di proposta con Verifica delle opinioni, Consiglio, Consenso e Consenso unanime](proposal_templates_list.png)
 
 Scegli il modello le cui opzioni di risposta corrispondono alla domanda a cui vuoi dare risposta. La pagina di ogni modello spiega quando usarlo, come configurarlo, il modulo di voto e i risultati.
 

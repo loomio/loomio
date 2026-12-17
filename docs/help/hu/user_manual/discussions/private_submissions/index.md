@@ -1,21 +1,21 @@
 ---
 title: Bizalmas beadványok gyűjtése
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: b5bb957d11421ede
   enable-private-submissions: bfe2fd24209f23a2
   set-up-a-private-submission-process: bdaf0af50338ba9f
-  make-a-submission: 3b5d60e33ad20b63
+  make-a-submission: 7768d62aa75805f6
   review-submissions: a1bc122eb31f06a0
 title_source: e82ab76916d594f4
 title_generated: c40961866422e032
@@ -74,6 +74,8 @@ Ennek az engedélynek a bekapcsolása nem teszi nyilvánossá a csoport beszélg
 ## Beadvány beküldése
 
 A beküldő megnyitja az alcsoportot, és kiválasztja az **Új szál** lehetőséget. A Loomio megjeleníti az alcsoport beszélgetéssablonjait. A beküldő kiválasztja a megfelelő sablont, megválaszolja a kérdéseit, és elindítja a beszélgetést.
+
+![A Youth Scholarships zárt alcsoport nem tagok számára látható nézete az Új szál gombbal, más pályázók bizalmas beadványai nélkül](non_member_submission_view.png)
 
 A beszélgetés az alcsoporthoz tartozik, és a Loomio vendégként adja hozzá a beküldőt az adott szálhoz, nem az alcsoport tagjaként. A beküldő részt vehet a saját szálában az elbíráló csapattal együtt, de az alcsoport többi bizalmas beszélgetését vagy beadványát nem láthatja.
 

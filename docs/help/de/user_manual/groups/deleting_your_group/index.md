@@ -1,15 +1,15 @@
 ---
 title: Deine Gruppe löschen
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: f5705e80797f8a49
+  introduction: 904e420b8a95d99e
   group-data-is-permanently-deleted-after-90-days: 7476e34828b0129d
 title_source: 9a0868f49f1262ea
 title_generated: f41ff4cf693cbed0
@@ -25,11 +25,9 @@ Bevor du eine Gruppe löschst, [exportiere die Gruppendaten](/en/user_manual/gro
 
 Öffne zum Löschen einer Gruppe die **Einstellungen** auf der Gruppenseite und wähle **Gruppe löschen**.
 
-![Aktion „Gruppe löschen“ auf der Einstellungsseite der Oatmilk Cooperative](group_delete_group.png)
-
 Gib die Kennung der Gruppe ein, um die Löschung zu bestätigen.
 
-![Bestätigungsformular, das die Eingabe der Kennung der Oatmilk Cooperative erfordert](group_delete_group_confirm.png)
+![Bestätigungsformular, das die Eingabe der Kennung des All Hands Sailing Club erfordert](group_delete_group_confirm.png)
 
 Wenn du die Löschung bestätigst:
 

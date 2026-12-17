@@ -1,32 +1,32 @@
 ---
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
+  group-page: 827b8f02bbbb4e12
   tabs: 86954790e9ef59f7
-  all-groups: d71bbbd8a059f5db
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  all-groups: 580fda3e4cc7311d
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
   what-to-do-next: 2946260092e30e4e
 generated:
   introduction: cd3a5873d3273aa5
-  group-page: bf0eed8d0ff60bfd
+  group-page: 1d667b007d6428dc
   tabs: 256dabc39e1a5163
-  all-groups: 8bb179d0892ae24d
-  sidebar: 5f19ec5530210b8d
-  user-settings: efe3dc1e13fb6e3e
-  notifications: 4299570aed8bdd99
+  all-groups: 115a07709d82cd35
+  sidebar: eb5a4f2e62bbd01b
+  user-settings: 7a3a2933fa97c8ba
+  notifications: 2e716fff71c10a20
   mobile-navigation: ca6d3e197d9775ff
   what-to-do-next: 5be4de38d8f3f36a
 title: Rychlá prohlídka
 title_source: c41a33370cd580dd
 title_generated: 7227e741b0c349be
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,7 +41,7 @@ Tato stránka představuje hlavní části Loomia a ukazuje, kde najdeš svou pr
 
 Úvodní stránka tvé skupiny obsahuje popis skupiny a odkazy na její práci.
 
-![](group_example.png)
+![Úvodní stránka skupiny All Hands Sailing Club s navigačními kartami a seznamem vláken](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -65,7 +65,7 @@ Pomoc s vyhledáváním, filtry, štítky, záložkami a nepřečtenými diskuse
 
 Vyber v postranním panelu **Všechny skupiny** a zobrazí se ti práce ze všech skupin, do kterých patříš. Najdeš tu stejné navigační karty jako na stránce skupiny: **Vlákna** (včetně nepřečtených a přímých vláken), **Ankety**, **Lidé** (prohledávatelný seznam lidí, se kterými sdílíš skupiny, s informací o tom, kdo byl nedávno online), **Soubory**, **Úkoly** a **Záložky**.
 
-![](all_groups.png)
+![Přehled Všechny skupiny zobrazující vlákna napříč skupinou All Hands Sailing Club a jejími podskupinami](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ Vyber v postranním panelu **Všechny skupiny** a zobrazí se ti práce ze všec
 
 Otevři postranní panel tlačítkem nabídky (**☰**) vlevo nahoře na počítači nebo v dolní navigační liště na mobilu.
 
-![](sidebar.png)
+![Levý postranní panel s položkou Všechny skupiny, skupinou All Hands Sailing Club a jejími podskupinami](sidebar.png)
 
 Pomocí postranního panelu přepínej mezi přehledem **Všechny skupiny**, svými skupinami a podskupinami nebo vytvoř novou skupinu či podskupinu. Když je postranní panel zavřený, vyber název skupiny (nebo **Všechny skupiny**) v horní části stránky a přepni do jiné skupiny nebo vytvoř novou. V postranním panelu najdeš také odkazy na uživatelskou příručku a podporu.
 
@@ -83,8 +83,6 @@ Pomocí postranního panelu přepínej mezi přehledem **Všechny skupiny**, sv�
 
 Vyber své jméno v postranním panelu a otevři **Uživatelská nastavení**.
 
-![](user_settings_sidebar.png)
-
 V uživatelských nastaveních můžeš upravit svůj profil, změnit nastavení oznámení, vybrat motiv (světlý, tmavý nebo podle operačního systému), spravovat heslo, přístupové klíče a přístup k API, sloučit účty, odhlásit se nebo deaktivovat a smazat svůj účet.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ V uživatelských nastaveních můžeš upravit svůj profil, změnit nastavení
 
 Vyber ikonu zvonku vpravo nahoře na počítači nebo v dolní navigační liště na mobilu a otevři oznámení v aplikaci. Odznak ukazuje, že máš nepřečtená oznámení.
 
-![](../users/email_settings/in_app_notifications.png)
+![Rozbalovací nabídka oznámení v aplikaci zobrazující novou diskusi, pozvánku k hlasování a zmínku](../users/email_settings/in_app_notifications.png)
 
 Na stránce [Oznámení](/en/user_manual/users/email_settings) se dozvíš víc o oznámeních v aplikaci, e-mailových předvolbách a nastavení oznámení pro skupiny a diskuse.
 

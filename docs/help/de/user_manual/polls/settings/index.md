@@ -1,29 +1,29 @@
 ---
 title: Einstellungen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
   who-can-vote: c9cb72fec8cea6aa
@@ -31,22 +31,22 @@ sections:
 generated:
   introduction: d19c704e7908b1e7
   setting-up-a-proposal-or-poll: 5d0a4490518b7ba9
-  proposal-and-poll-templates: c7667af228a32388
+  proposal-and-poll-templates: fa81b62d286daddf
   add-content: de8fb8c5c1fb1638
-  voting-options: 3b97c71907ab4ebe
-  edit-voting-options: 187786e73df9f331
+  voting-options: 9fb73d344e5d337c
+  edit-voting-options: b77b34f766c2c87d
   opening-time: fba311e281d66c67
-  more-settings: a03be2ae1b32c182
+  more-settings: 80f8b6e443610caf
   reminder: bb9535cc27e10e22
   anonymous-voting: c7df3b32716078d9
-  vote-reason: 8f369029cb80ef35
+  vote-reason: 2fc8847d40af8709
   hide-results: 90e749fe8b1f779e
-  managing-polls: 84f389087c488b72
+  managing-polls: f3d5efad2f9c176d
   edit-poll: 24ce6e403120e5b6
-  notification-history: 513cf22429d52f3a
+  notification-history: f652d8dd79d90bd1
   export-poll: 704b091f0772c069
-  print: b28bec507c2bcd8e
-  delete: 87234a0defdf1e00
+  print: fe34fadb12265ed7
+  delete: c331184369ac733c
   save-bookmark: e5fe80c710dcb4bb
   save-as-template: ae58e0c0f69a622b
   who-can-vote: a348ad8e82761b45
@@ -70,8 +70,6 @@ Lege fest, wie ein Vorschlag oder eine Abstimmung funktioniert, wer abstimmen da
 ### Vorlagen für Vorschläge und Abstimmungen
 
 Wähle die Vorlage für den Vorschlag oder die Abstimmung aus, die du verwenden möchtest.
-
-![](proposal_templates.png)
 
 ![Das Vorschlagsformular mit Titel und Details, Abstimmungsoptionen, Dauer, der Auswahl der Abstimmenden und dem eingeklappten Bereich „Weitere Einstellungen“](proposal_new.png)
 
@@ -98,8 +96,6 @@ Jede Vorlage enthält voreingestellte Abstimmungsoptionen. Je nach Vorlage kanns
 - Ziehe den Griff, um die Reihenfolge der Abstimmungsoptionen zu ändern.
 - Wähle **Option hinzufügen**, um eine Abstimmungsoption hinzuzufügen, wenn die Vorlage eigene Optionen erlaubt.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Abstimmungsoptionen bearbeiten
@@ -111,7 +107,7 @@ Wähle das Stiftsymbol neben einer Abstimmungsoption, um sie zu bearbeiten:
 - **Bedeutung:** Ein Satz, der erklärt, was die Auswahl dieser Option bedeutet.
 - **Aufforderung zur Begründung:** Eine Frage, die Abstimmende auffordert, ihre Wahl zu erklären.
 
-![](proposal_edit_option.png)
+![Das Dialogfeld „Abstimmungsoption bearbeiten“ mit Optionsname, Symbol, Bedeutung und Aufforderung zur Begründung](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ Nachdem du eine Abstimmung mit der Einstellung **Nur für ausgewählte Personen*
 
 Öffne **Weitere Einstellungen**, um Erinnerungen, anonyme Stimmabgabe, Begründungen der Stimmen, die Sichtbarkeit des Ergebnisses, das [Quorum](/en/user_manual/polls/quorum/), die [gewichtete Abstimmung](/en/user_manual/polls/weighted_voting/) und **Optionen in zufälliger Reihenfolge anzeigen** zu konfigurieren. Letzteres ist bei Abstimmungen mit den Methoden Auswählen, Bewerten, Verteilen und Ordnen verfügbar, um den Einfluss der Reihenfolge auf die Stimmabgabe zu verringern.
 
-![](settings_advanced.png)
+![Der aufgeklappte Bereich „Weitere Einstellungen“ mit Erinnerungen, anonymer Stimmabgabe, Begründungen der Stimmen, Sichtbarkeit des Ergebnisses, Quorum und gewichteter Abstimmung](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +179,6 @@ Fordere Abstimmende auf zu erklären, warum sie so abgestimmt haben. Die verfüg
 - **Erforderlich:** Alle Abstimmenden müssen eine Begründung angeben.
 - **Deaktiviert:** Entfernt das Feld für die Begründung der Stimme.
 
-![](vote_reason_options.png)
-
 Die bedingten Einstellungen richten sich nach dem Abstimmungssymbol und nicht nach dem Namen der Option. Sie gelten auch dann, wenn du Widerspruch in Einwand umbenennst. In der Vorlage für Konsent ist standardmäßig **Erforderlich, um abzulehnen oder zu blockieren** eingestellt, in der Vorlage für Konsens **Erforderlich bei einem Veto**. Andere Vorlagen verwenden standardmäßig **Optional**. Die Person, die die Abstimmung erstellt, kann diese Einstellung für eine einzelne Abstimmung ändern.
 
 **Begründung auf höchstens 500 Zeichen begrenzen:** Standardmäßig aktiviert, damit Begründungen knapp bleiben. Entferne das Häkchen, um längere Begründungen zuzulassen.
@@ -210,7 +204,7 @@ Bevor die Stimmabgabe beginnt, können alle Personen mit der Berechtigung, die A
 
 Öffne das Drei-Punkte-Menü unten rechts in der Abstimmung.
 
-![](proposal_edit.png)
+![Eine Abstimmungskarte mit geöffnetem Drei-Punkte-Verwaltungsmenü](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ Gruppenadmins können Vorlagen speichern. Mitglieder können sie ebenfalls speic
 
 Der **Benachrichtigungsverlauf** zeigt, wer benachrichtigt wurde und ob die jeweilige Benachrichtigung gelesen wurde.
 
-![](proposal_notification_history.png)
+![Das Dialogfeld „Benachrichtigungsverlauf“, das zeigt, wer über eine Abstimmung benachrichtigt wurde und ob die jeweilige Benachrichtigung gelesen wurde](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ Wähle **Exportieren**, um den Status und das Ergebnis der Abstimmung als Tabell
 
 Öffne das Drei-Punkte-Menü des Threads und wähle **Drucken**, um eine druckbare HTML-Ansicht der Diskussion und ihrer Abstimmungen zu öffnen. Du kannst sie ausdrucken oder zur Veröffentlichung oder Archivierung als PDF speichern.
 
-![](proposal_print.png#width-80)
+![Ein druckbarer HTML-Bericht einer Diskussion und ihrer Abstimmungsergebnisse](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Löschen
 
 Wähle **Löschen** und bestätige, um die Abstimmung dauerhaft zu entfernen. Gelöschte Abstimmungen können nicht wiederhergestellt werden. Im Thread bleibt eine Markierung **Element entfernt** zurück.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

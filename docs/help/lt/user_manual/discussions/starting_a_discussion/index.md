@@ -1,28 +1,28 @@
 ---
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: 809018728c5a1a51
-  new-discussion: 431444a691101b20
+  new-discussion: bdb0258a37fc3947
   group: dc3bb144cf49234f
-  invite-and-notify: 5940add69d1314fa
+  invite-and-notify: 015fc15687a3e40e
   tags: df53653abe45ac27
   title: dd7a96077dfa5029
   context: a60b259789182478
 title: Pradėk diskusiją
 title_source: 7373febfac25054c
 title_generated: 86b37cfb85aca7bd
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,9 +41,9 @@ Savo grupės arba bet kurio pogrupio puslapyje pasirink **Nauja gija**.
 
 Loomio parodys tavo grupės [diskusijų šablonus](/en/user_manual/discussions/templates/). Pasirink šabloną – arba **Tuščias šablonas** – kad atidarytum diskusijos formą.
 
-![Mygtukas „Nauja gija“ „Oatmilk Cooperative“ puslapyje](new-discussion-button.png)
+![Mygtukas „Nauja gija“ „All Hands Sailing Club“ puslapyje](new-discussion-button.png)
 
-![Diskusijos pradėjimo forma grąžinamų butelių bandymui planuoti](new-discussion-example.png)
+![Diskusijos pradėjimo forma „Spring Regatta“ savanorių grafikui ir saugos planui planuoti](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -62,17 +62,9 @@ Laukas **Pakviesti** nustato, kam iš karto bus išsiųstas pranešimas tau prad
 
 Grupės nariai gali matyti savo grupės diskusiją net jei jiems nepraneši. Pridėjus grupės narį į lauką **Pakviesti**, jam išsiunčiamas pranešimas Loomio programoje ir el. paštu.
 
-Pasirink grupę, kad praneštum visiems jos nariams, arba išskleisk grupę ir pasirink atskirus narius. Pasirink **×** šalia vardo, kad to žmogaus neįtrauktum.
+Pasirink grupę, kad praneštum visiems jos nariams, arba išskleisk grupę ir pasirink atskirus narius. Pasirink **×** šalia vardo, kad to žmogaus neįtrauktum. Taip pat gali įvesti nario vardą, kad jį pasirinktum, arba įvesti el. pašto adresą, kad pakviestum svečią. Svečias gali matyti šią giją ir joje dalyvauti, bet negali matyti kitų privačių grupės diskusijų, jei nėra į jas pakviestas.
 
-![Išskleistas laukas „Pakviesti“, rodantis atskirus gavėjus](../notifying_people/thread_notification.png)
-
-Pradėk rašyti nario vardą ir pasirink jį iš sąrašo.
-
-![Samiros Patel paieška lauke „Pakviesti“](../notifying_people/thread_notify_user.png)
-
-Įvesk el. pašto adresą, kad pakviestum svečią. Svečias gali matyti šią giją ir joje dalyvauti, bet negali matyti kitų privačių grupės diskusijų, jei nėra į jas pakviestas.
-
-![Svečio el. pašto adreso pridėjimas į lauką „Pakviesti“](../notifying_people/thread_notify_email.png)
+![Laukas „Pakviesti“, išskleistas į atskirus klubo narius, įvedant išorinio svečio el. pašto adresą](../notifying_people/thread_notification.png)
 
 Taip pat gali pradėti diskusiją niekam nepranešant. Grupės nariai vis tiek galės ją rasti Loomio ir gali ją pamatyti savo apžvalgos el. laiške, priklausomai nuo jų pranešimų nustatymų.
 

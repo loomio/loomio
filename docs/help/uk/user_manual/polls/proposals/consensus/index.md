@@ -1,26 +1,26 @@
 ---
 title: Консенсус
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: ee64ce81fb043ff9
   when-to-use-consensus: 7cc15f7a9077155f
-  example-adopt-a-bottle-return-standard: 23915d0503f1df88
-  set-up-the-proposal: 722428ceb89e0218
-  vote: 0162b64302f79bcb
-  read-the-results: '0013882186a2a506'
-  share-an-outcome: 366410673a6a8e08
+  example-adopt-a-bottle-return-standard: 731fbb5e0445d58d
+  set-up-the-proposal: 5fa369ccdb78a54e
+  vote: 125294b37f859aca
+  read-the-results: c4381edf557fa154
+  share-an-outcome: 9e3d2ab3761780d8
 title_source: 8abe09bf65aefdb8
 title_generated: 04ab62fbb8467490
 ---
@@ -43,9 +43,9 @@ title_generated: 04ab62fbb8467490
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Приклад: ухвалення стандарту повернення пляшок
+## Приклад: ухвалення політики захисту в клубі
 
-Кооператив Oatmilk розробив стандарт, що охоплює заставні платежі, збирання, миття, ведення записів про безпечність харчових продуктів і звітність. Оскільки кожна команда використовуватиме цей стандарт, кооператив прагне досягти консенсусу перед його ухваленням.
+Вітрильний клуб All Hands розробив Кодекс поведінки та Політику захисту молоді, що охоплюють тренерів, суддів перегонів, шкіперів і батьків. Оскільки кожен учасник зобов’язаний їх дотримуватися, клуб прагне досягти консенсусу перед їх ухваленням.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ title_generated: 04ab62fbb8467490
 
 Викладіть повний текст домовленості, яку розглядаєте, і додайте посилання на допоміжну інформацію. Поясніть кожен варіант відповіді, особливо різницю між незгодою та блокуванням. Передбачте достатньо часу для запитань і внесення змін.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Голосуйте
 
 Учасники вибирають відповідь, що відповідає їхній позиції, і пояснюють інтереси або занепокоєння, на яких вона ґрунтується. Причина блокування має пояснювати, чому ухвалення пропозиції порушить основоположну потребу або узгоджений принцип.
 
-![](../proposal_consensus_voting.png)
+![Форма голосування консенсусом щодо ухвалення Кодексу поведінки та Політики захисту молоді All Hands](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ title_generated: 04ab62fbb8467490
 
 Діаграма показує співвідношення відповідей. Розгляньте кожну відповідь «Не погоджуюся» та кожну причину блокування; консенсус — це процес усунення занепокоєнь, а не лише підрахунок голосів «Погоджуюся».
 
-![](../proposal_consensus_results.png)
+![Результати консенсусу, що показують підтримку та конструктивну незгоду із запитом на незалежну контактну особу з питань захисту](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Поділіться висновком
 
 Коли пропозицію буде закрито, поділіться висновком. Якщо група досягла згоди, зафіксуйте остаточну домовленість і відповідальних за її виконання. Інакше зазначте, що буде переглянуто й коли група повернеться до пропозиції. Про те, як працюють висновки, читайте на сторінці [Поділіться висновком](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Висновок про те, що консенсусу не досягнуто і стандарт буде переглянуто](outcome.png)

@@ -1,6 +1,6 @@
 <!-- translation-section: introduction -->
 
-# Send an email to start a thread in your group
+# Group email address
 
 Each Loomio group has its own email address. You can send or forward an email to this address to start a new thread in the group.
 

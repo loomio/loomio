@@ -6,14 +6,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 49a65f10e9a37bc9
   find-the-right-help: 7539ffce07080b31
@@ -21,21 +21,21 @@ generated:
   polls: 0fb2f5dff9194e2f
   start-a-proposal-or-poll: ef7e50dca3543b12
   choose-whether-to-use-a-discussion: 0535bd6057c18ce4
-  in-a-discussion: b44dd58afdeddc23
-  without-a-discussion: a352a518c82a8d26
+  in-a-discussion: 31952e19293df447
+  without-a-discussion: e537e2e2ba9d8e29
   what-happens-next: 1ad4c343ffb70592
   1-create-it: 3f2ee8d9669914ac
   2-voting-opens: b6fb1c1b544f9f11
   3-people-vote: 43e3b548672c87fc
   4-it-closes: 9b7f8733bad7fe3b
-  5-share-an-outcome: 5e6ef56d1cfd1e13
+  5-share-an-outcome: f5e2031fc3ef43a0
 title: Propozycje i ankiety
 title_source: d45b4ba3cb7a27cb
 title_generated: 69eb55719c8ff618
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -106,7 +106,7 @@ Uruchom samodzielną ankietę, gdy dyskusja odbyła się już gdzie indziej, na 
 
 Otwórz dyskusję, przewiń do pola odpowiedzi, wybierz **Rozpocznij głosowanie** i wybierz szablon.
 
-![](process_run.png)
+![Panel Rozpocznij głosowanie wewnątrz dyskusji pokazujący szablony propozycji i ankiet](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Otwórz dyskusję, przewiń do pola odpowiedzi, wybierz **Rozpocznij głosowanie
 
 Otwórz kartę **Ankiety** na stronie grupy, wybierz **Nowe głosowanie** i wybierz szablon.
 
-![](standalone_poll.png)
+![Karta Ankiety w grupie All Hands Sailing Club z wyróżnionym przyciskiem Nowe głosowanie](standalone_poll.png)
 
 Jeśli tworzysz jednocześnie dyskusję i ankietę tylko po to, by przeprowadzić głosowanie, unikaj dwukrotnego powiadamiania ludzi. Rozpocznij dyskusję bez wysyłania powiadomień i skorzystaj z zaproszenia do ankiety albo uruchom ankietę bez dyskusji.
 
@@ -156,12 +156,8 @@ Ankieta zamyka się automatycznie o wyznaczonej porze, a administrator wątku mo
 
 ### 5. Udostępnij konkluzję
 
-Po zamknięciu ankiety Loomio prosi administratorów wątku o udostępnienie konkluzji.
-
-![Prośba o wpisanie konkluzji po zamknięciu propozycji](outcome_prompt.png)
-
-Konkluzja określa, jaką decyzję podjęto i co nastąpi dalej. Pojawia się nad wynikami, więc uczestnicy czytają ją jako pierwszą. Gdy ją opublikujesz, możesz powiadomić uczestników — otrzymają wiadomość e-mail z wynikami i konkluzją.
+Po zamknięciu ankiety Loomio prosi administratorów wątku o udostępnienie konkluzji. Konkluzja określa, jaką decyzję podjęto i co nastąpi dalej. Pojawia się nad wynikami, więc uczestnicy czytają ją jako pierwszą. Gdy ją opublikujesz, możesz powiadomić uczestników — otrzymają wiadomość e-mail z wynikami i konkluzją.
 
 Możesz też ustawić pole **Data recenzji**, aby Loomio przypomniało ci o przeglądzie decyzji w tym dniu.
 
-![Opublikowana konkluzja z datą recenzji](outcome_published.png)
+![Opublikowana konkluzja dla Winter Safety and Racing Protocol z datą recenzji](outcome_published.png)

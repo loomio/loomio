@@ -1,39 +1,39 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
   send-the-invitations: f12fc1806394f916
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: 445b7b4961a5adca
-  invite-people-to-vote-in-a-poll: b7b1428fee4edefa
-  choose-an-audience: 4837d3f6c6b86808
-  check-your-recipients: 98c91bef3d411df6
+  invite-people-to-vote-in-a-poll: cf56d5471585f6d9
+  choose-an-audience: 3b3c7ff6ef2a5160
+  check-your-recipients: ee6521085cf67d7d
   invite-guests-or-experts: 65a99cd8ad5474ba
   send-the-invitations: 4eaa64321128e3b1
   engage-people-while-a-poll-is-running: c0d3bfe1a0cd2e64
   add-voters-to-the-poll: dcfcc6a8f62e3a70
   remove-people-from-the-poll: 0adac3e418018e5a
   remind-people-to-vote: 610524e659d7a60c
-  view-notification-history: '037855f5de77f86c'
+  view-notification-history: 2f5c97311903b60d
   close-early: 11c98d8b12214099
   reopen: d17eb44b94d8c207
 title: Správa hlasujících
 title_source: 10858faa0464257e
 title_generated: 49c82896dd029188
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -50,9 +50,7 @@ Pomocí **Správy hlasujících** umožni lidem hlasovat a pozvi je k účasti v
 
 ## Pozvi lidi k hlasování
 
-Po spuštění ankety s nastavením **Pouze vybraní lidé** se automaticky otevře **Správa hlasujících**. Otevřít ji můžeš také výběrem **Správy hlasujících** u ankety.
-
-![Tlačítko Správa hlasujících ve spodní části ankety](proposal_after_start.png)
+Po spuštění ankety s nastavením **Jen vybraní lidé** se automaticky otevře okno **Spravovat hlasující**. Otevřít ho můžeš také výběrem **Spravovat hlasující** u ankety.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -68,19 +66,17 @@ Vyber prázdné pole **Najít nebo pozvat hlasující** a zobrazí se návrhy. Z
 
 V [přímém vlákně](/en/user_manual/discussions/direct_discussions) seznam místo skupiny nabízí možnost **Všichni ve vlákně**.
 
-![Okno Správa hlasujících s návrhy skupiny, jejích delegátů, chatovací místnosti a podskupiny](proposal_invite.png)
+![Okno Spravovat hlasující s návrhy skupiny, jejích delegátů, chatovací místnosti a podskupiny](proposal_invite.png)
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Vyber okruh příjemců a pozvi tyto lidi společně. Například výběrem **Oatmilk Cooperative** zahrneš všechny v této skupině. Můžeš také vybrat propojenou chatovací místnost a zveřejnit v ní pozvánku — zveřejnění v chatovací místnosti nepřidá její členy mezi hlasující.
+Vyber okruh příjemců a pozvi tyto lidi společně. Například výběrem **All Hands Sailing Club** zahrneš všechny v této skupině. Můžeš také vybrat propojenou chatovací místnost a zveřejnit v ní pozvánku — zveřejnění v chatovací místnosti nepřidá její členy mezi hlasující.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Zkontroluj, kdo je zahrnutý
 
 Po výběru okruhu příjemců se v poli zobrazí jeho název a počet zahrnutých lidí. Před odesláním pozvánky tento počet zkontroluj.
-
-![Vybraná skupina Oatmilk Cooperative s počtem příjemců pod polem](proposal_invite_members.png)
 
 Vyber název okruhu příjemců a rozbalí se seznam jednotlivých lidí. Potom můžeš výběrem **×** vedle konkrétní osoby tuto osobu z pozvánky vynechat. Ze skupiny ji tím neodebereš.
 
@@ -142,7 +138,7 @@ U ankety vyber **Připomenout**, vyber příjemce (například **Lidé, kteří 
 
 Otevři nabídku se třemi tečkami (**⋯**) u ankety a vyber **Historie oznámení**. Uvidíš, kdo dostal pozvánku, kdy byla každá pozvánka odeslána a zda byla přečtena, pokud je tato informace dostupná.
 
-![Historie oznámení zobrazující příjemce pozvánky k anketě](../../discussions/notifying_people/poll_notification_example.png)
+![Historie oznámení zobrazující příjemce pozvánky k anketě](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

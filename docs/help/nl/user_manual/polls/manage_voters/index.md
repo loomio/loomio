@@ -1,37 +1,37 @@
 ---
 title: Kiezers beheren
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: c777047a700c36f7
-  invite-people-to-vote-in-a-poll: c846c2155269e347
+  invite-people-to-vote-in-a-poll: 26dfaa085f6cdefc
   invite-guests-or-experts: 04d848b5a94de6af
   engage-people-while-a-poll-is-running: 79cb8744c9c90d7f
   add-voters-to-the-poll: 55ea7ec94313fe9e
   remove-people-from-the-poll: c5695e85a4ec593e
   remind-people-to-vote: 0c2c56f19af0a156
-  view-notification-history: 87e1350b3a89ce5e
+  view-notification-history: 13ef5bd23be750f7
   close-early: 9249378d3d2944a9
   reopen: 3e422f4bef4daa9b
-  choose-an-audience: 2fc7bef7e091eccc
-  check-your-recipients: 6dc5045822e4d912
+  choose-an-audience: 8a7060f9019262c0
+  check-your-recipients: abbde30045f6b3bb
   send-the-invitations: c57b84ebbe630dab
 title_source: 10858faa0464257e
 title_generated: 287e0109694865f8
@@ -52,8 +52,6 @@ Gebruik **Kiezers beheren** om mensen stemrecht te geven en hen uit te nodigen o
 
 Nadat je een peiling hebt gestart met **Alleen voor geselecteerde personen.**, wordt **Kiezers beheren** automatisch geopend. Je kunt het ook openen door bij de peiling **Kiezers beheren** te selecteren.
 
-![De knop Kiezers beheren onderaan een peiling](proposal_after_start.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ### Kies een doelgroep
@@ -72,15 +70,13 @@ In een [directe thread](/en/user_manual/discussions/direct_discussions) biedt de
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Selecteer een doelgroep om die mensen samen uit te nodigen. Als je bijvoorbeeld **Oatmilk Cooperative** selecteert, wordt iedereen in die groep opgenomen. Je kunt ook een gekoppelde chatruimte selecteren om de uitnodiging daar te plaatsen—als je een uitnodiging in een chatruimte plaatst, worden de leden ervan niet als kiezers toegevoegd.
+Selecteer een doelgroep om die mensen samen uit te nodigen. Als je bijvoorbeeld **All Hands Sailing Club** selecteert, wordt iedereen in die groep opgenomen. Je kunt ook een gekoppelde chatruimte selecteren om de uitnodiging daar te plaatsen—als je een uitnodiging in een chatruimte plaatst, worden de leden ervan niet als kiezers toegevoegd.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Controleer wie er is opgenomen
 
 Nadat je een doelgroep hebt geselecteerd, toont het veld de naam en het aantal mensen dat erin is opgenomen. Controleer dit aantal voordat je de uitnodiging verstuurt.
-
-![Oatmilk Cooperative geselecteerd, met het aantal ontvangers onder het veld](proposal_invite_members.png)
 
 Selecteer de naam van de doelgroep om de afzonderlijke personen weer te geven. Je kunt vervolgens **×** naast een persoon selecteren om die persoon niet in deze uitnodiging op te nemen. Hiermee verwijder je die persoon niet uit de groep.
 
@@ -142,7 +138,7 @@ Selecteer **Herinneren** bij de peiling, kies de ontvangers (zoals **Mensen die 
 
 Open het menu met drie puntjes (**⋯**) van de peiling en selecteer **Meldingsgeschiedenis** om te zien wie is uitgenodigd, wanneer elke uitnodiging is verstuurd en of deze is gelezen, als die informatie beschikbaar is.
 
-![Meldingsgeschiedenis met de ontvangers van een uitnodiging voor een peiling](../../discussions/notifying_people/poll_notification_example.png)
+![Meldingsgeschiedenis met de ontvangers van een uitnodiging voor een peiling](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

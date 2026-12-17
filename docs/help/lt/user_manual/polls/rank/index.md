@@ -2,27 +2,27 @@
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: e6456031342efee6
   when-to-use-rank: 7f0c60ec0f591a5f
-  example-rank-bottle-designs: 9deb758144e6878b
-  set-up-the-poll: 8bf0448b99b1a2d7
-  vote: d286caf3995fc1f8
-  read-the-results: 57d85f7495a5c887
-  share-an-outcome: 246a2b0369e1ad77
+  example-rank-bottle-designs: 3ebd9c134136538a
+  set-up-the-poll: dd5c35ea1477fe71
+  vote: e936638f062398b4
+  read-the-results: 0ee081d02f45bfde
+  share-an-outcome: c7ab813a4d5ba815
 title: Reitingavimas
 title_source: a4130d7d2c3a137f
 title_generated: 2ba1554e7bbf55aa
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ Reitingavimas naudoja taškais pagrįstą rikiavimą, o ne proporcinį atstovavi
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## Pavyzdys: butelių dizainų reitingavimas
+## Pavyzdys: mokomųjų švertbotų klasių reitingavimas
 
-„Oatmilk Cooperative“ prašo narių sureitinguoti keturis butelių dizainus daugkartinių butelių bandymui. Dalyviai vertina patogumą, patvarumą, klientų poreikius, laikymą ir suderinamumą su plovimo įranga.
+Buriavimo klubas „All Hands Sailing Club“ prašo trenerių ir buriuotojų sureitinguoti keturias švertbotų klases kitam laivyno plėtros etapui. Dalyviai vertina stabilumą pradedantiesiems, takelažo paruošimo laiką, atsarginių dalių prieinamumą ir vietą elingo lentynose.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Reitingavimas naudoja taškais pagrįstą rikiavimą, o ne proporcinį atstovavi
 
 Nurodyk, ką nuspręs reitingavimas, ir pridėk parinktis. Nustatyk **Pasirinkimų skaičius**, kad kontroliuotum, kiek parinkčių gali sureitinguoti kiekvienas žmogus. Pavyzdžiui, jei balsuotojai gali sureitinguoti iki 3 parinkčių, jų pirmasis pasirinkimas gauna 3 taškus, antrasis – 2 taškus, trečiasis – 1 tašką, o nereitinguotos parinktys – 0 taškų.
 
-![](form.png)
+![Reitingavimo apklausos forma su keturiomis mokomųjų švertbotų klasėmis ir pasirinkimų skaičiumi](form.png)
 
 Reikalauk sureitinguoti visas parinktis, kai reikia išsamios tvarkos. Leisk rinktis mažiau parinkčių, kai dalyviai gali nežinoti pakankamai, kad sureitinguotų viską. Parinkčių rodymas atsitiktine tvarka padeda nesuteikti pranašumo sąrašo viršuje esančioms parinktims.
 
@@ -67,9 +67,9 @@ Reikalauk sureitinguoti visas parinktis, kai reikia išsamios tvarkos. Leisk rin
 
 Dalyviai nutempia parinktis norima tvarka, kur 1 numeris yra pirmasis jų pasirinkimas. Jie gali pridėti balso priežastį, paaiškinančią savo reitingavimą.
 
-![](voting.png)
+![Keturių švertbotų klasių reitingavimas pirmenybės tvarka ir balso priežasties pridėjimas](voting.png)
 
-Šiame pavyzdyje balsuotojas į pirmąją vietą deda **500 ml gintarinį butelį**, o į antrąją – **500 ml skaidrų butelį**, nes abu telpa į esamą kavinės saugyklą ir tinka plovimo įrangai.
+Šiame pavyzdyje balsuotojas į pirmąją vietą deda **RS Feva** ir paaiškina, kaip jis sujungia jaunimo ir suaugusiųjų buriavimo mokymą su minimalia korpuso priežiūra.
 
 <!-- translation-section: read-the-results -->
 
@@ -77,15 +77,15 @@ Dalyviai nutempia parinktis norima tvarka, kur 1 numeris yra pirmasis jų pasiri
 
 Rezultatai sujungia visus balsus į bendrą taškais pagrįstą reitingą. Kiekvienai parinkčiai rodoma:
 
-- **Vieta**: jos pozicija bendruose rezultatuose;
-- **Taškų %**: jos dalis nuo visų reitingavimo taškų;
+- **Reitingavimas**: jos pozicija bendruose rezultatuose;
+- **% taškų**: jos dalis nuo visų reitingavimo taškų;
 - **Taškai**: bendras taškų skaičius iš visų balsų;
-- **Vidurkis**: vidutinis taškų skaičius vienam balsuotojui; ir
+- **Vidutinė reikšmė**: vidutinis taškų skaičius vienam balsuotojui; ir
 - **Balsuotojai**: kiek žmonių ją sureitingavo.
 
-![](results.png)
+![Reitingavimo apklausos rezultatai su reitingo tvarka, taškų procentu, bendru taškų skaičiumi, vidutine reikšme ir balsuotojų skaičiumi](results.png)
 
-Šiame pavyzdyje pirmąją vietą užima **500 ml gintarinis butelis**, po jo seka **500 ml skaidrus butelis** ir **750 ml gintarinis butelis**. Grupė gali pirmiausia išbandyti geriausią dizainą, o likusius pasilikti iš eilės kaip atsargines parinktis.
+Šiame pavyzdyje pirmąją vietą užima **RS Feva**, po jo seka **Optimist** ir **ILCA / Laser**. Klubas gali pirmiausia rinktis aukščiausiai įvertintą klasę, o likusias pasilikti iš eilės kaip atsargines parinktis.
 
 Skirtingi balsavimo būdai gali duoti tą pačią taškų sumą. Kai parinktys yra arti viena kitos arba sprendimas yra svarbus, peržiūrėk atskirus balsus ir balso priežastis.
 
@@ -94,5 +94,3 @@ Skirtingi balsavimo būdai gali duoti tą pačią taškų sumą. Kai parinktys y
 ## Pasidalink išvada
 
 Kai apklausa uždaroma, pasidalink išvada. Nurodyk, kurią parinktį grupė pasirinks ir kas nutiks, jei jos nepavyks įgyvendinti. Žiūrėk [Pasidalink išvada](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), kad sužinotum, kaip veikia išvados.
-
-![Išvada, kuria pasirenkamas aukščiausiai įvertintas butelio dizainas](outcome.png)

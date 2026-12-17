@@ -1,12 +1,12 @@
 ---
 title: Szavazások
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 1fcd8a8deaa5f28c
+  introduction: 22ee5dd28c1f0cac
   simple-poll: 507452ae38959a6f
   score-poll: f0866030f2eaeb8f
   dot-vote: 7b222392c3c7819c
@@ -30,6 +30,8 @@ title_generated: 21bb4226710ebb6f
 # Szavazások
 
 A szavazások kiválasztásokat, pontszámokat, pontelosztásokat, rangsorokat, elérhető időpontokat vagy választási szavazatokat gyűjtenek. Válaszd ki a szavazási módot aszerint, hogy mit kell kifejezniük a résztvevőknek, és hogyan szeretnéd felhasználni az eredményt. Használj [javaslatot](/en/user_manual/polls/proposals/), ha az embereknek egy állításra vagy tervezett lépésre kell reagálniuk.
+
+![A sablonválasztó Szavazások lapja, amelyen a Kiválasztás, Pontozás, Pontelosztás, Rangsorolás, Időpontszavazás, Esemény és STV-választás látható](poll_templates_list.png)
 
 | Mit szeretnél tenni? | Mód | Hogyan alakul ki az eredmény? |
 | --- | --- | --- |

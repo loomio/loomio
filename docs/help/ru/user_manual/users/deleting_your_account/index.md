@@ -1,18 +1,18 @@
 ---
 title: Удаление аккаунта
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: c4251bbe37c8e5c3
   what-does-delete-account-mean: 402f378168cfa4e0
-  to-delete-your-account-entirely: fcaf5d662fd91b59
+  to-delete-your-account-entirely: 3a041ebddc3f464f
 title_source: 26a117d6f45e95e8
 title_generated: 10d87746ac09410f
 ---
@@ -44,13 +44,10 @@ title_generated: 10d87746ac09410f
 
 1. Войдите в Loomio.
 2. Выберите ваше имя на боковой панели, чтобы открыть **Настройки пользователя**. Если боковая панель закрыта, откройте её с помощью кнопки меню (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. В разделе **Отключить или удалить** выберите **Удалить аккаунт**.
 
-![](delete_user.png)
+![Страница «Настройки пользователя» с выделенным пунктом «Удалить аккаунт» в разделе «Отключить или удалить»](delete_user.png)
 
 4. Подтвердите, что вы хотите навсегда удалить свой аккаунт.
 
-![](permanently_delete_account.png#width-80)
+![Окно подтверждения безвозвратного удаления аккаунта Loomio](permanently_delete_account.png#width-80)

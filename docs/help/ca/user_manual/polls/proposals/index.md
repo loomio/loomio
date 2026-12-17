@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: f545e2d44503e861
-  choose-a-proposal-template: 01b2419d0e2b33d0
+  choose-a-proposal-template: fe4fd099bee55252
   other-proposal-templates: 550fd29f2768f5e2
   proposal-records: 6da43f27a9489d3b
 title: Propostes
 title_source: 834cfc1ee23734e1
 title_generated: b72906a64c9a6dcb
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,7 +38,7 @@ Aquesta secció t'ajuda a triar i fer servir les plantilles de proposta predeter
 | [Consentiment](consent/) | És segur provar-ho o hi ha alguna objecció fonamentada? | El grup pren decisions per consentiment |
 | [Consens](consensus/) | Quina és la teva posició sobre aquesta proposta? | El grup busca un acord col·lectiu |
 
-![](proposal_templates_list.png)
+![Selector de plantilles de proposta que mostra Tempteig, Consell, Consentiment i Consens](proposal_templates_list.png)
 
 Tria la plantilla amb les opcions de resposta que s'ajustin a la pregunta que necessites resoldre. La pàgina de cada plantilla n'explica els casos d'ús, la configuració, el formulari de votació i els resultats.
 

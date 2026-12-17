@@ -1,26 +1,26 @@
 ---
 title: Választás
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
-  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
-  set-up-the-poll: 60f258f0eedb6323
-  vote: 958df5aed5589661
-  read-the-results: da240100a27bb2b4
-  share-an-outcome: f6afc1713b921265
+  example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
+  set-up-the-poll: 8d4447349b731701
+  vote: 396dbdb92bce1473
+  read-the-results: 7460ec3cc864d30d
+  share-an-outcome: 24ba9ecf805d20c8
 generated:
   introduction: 234f3aee0b31c625
   when-to-use-choose: 7598a12b784ccd67
-  example-set-a-planning-meeting-agenda: 1453ff1263a30eaa
-  set-up-the-poll: 8baf5285f015cd66
-  vote: edc6ed674a127f48
-  read-the-results: 36e6a0eb481f6eda
-  share-an-outcome: b17bfe8437d03002
+  example-set-a-planning-meeting-agenda: 4607fd0266af47c3
+  set-up-the-poll: ef4417a1f1e0f9fb
+  vote: 155ff7d0fccd6931
+  read-the-results: 91c645a3d2eaee1e
+  share-an-outcome: 5ac8e53e7d446a54
 title_source: c7f937836f5d82d5
 title_generated: 286ca3786012a2d5
 ---
@@ -46,9 +46,9 @@ A Kiválasztás a kiválasztott lehetőségeket rögzíti, nem a preferenciák e
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Példa: állítsd össze egy tervező megbeszélés napirendjét
+## Példa: állítsd össze a bizottsági megbeszélés napirendjét
 
-Az Oatmilk Szövetkezetnek el kell döntenie, hogy a visszaváltható palackokkal végzett próba mely részeire szánja a legtöbb időt a következő tervező megbeszélésén. A szavazásban mindenki legfeljebb két témát választhat ki. A szavazás részletei elmagyarázzák, hogyan használják fel az eredményt, és minden lehetőség elegendő információt tartalmaz ahhoz, hogy meg lehessen különböztetni a többitől.
+Az All Hands Vitorlás Klubnak el kell döntenie, hogy a jövő heti bizottsági megbeszélésen mely témákra szánja a legtöbb időt. A szavazásban minden tag legfeljebb két témát választhat ki. A szavazás részletei elmagyarázzák, hogyan használják fel az eredményt, és minden lehetőség elegendő információt tartalmaz ahhoz, hogy meg lehessen különböztetni a többitől.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -56,25 +56,21 @@ Az Oatmilk Szövetkezetnek el kell döntenie, hogy a visszaváltható palackokka
 
 Adj a szavazásnak egy konkrét kérdést címként. A **Részletek** mezőben magyarázd el, mit mérlegeljenek a résztvevők, és hogyan használjátok majd fel az eredményt. Add hozzá az egyes lehetőségeket, majd állítsd be a **Minimális választási lehetőségek** és a **Maximális választási lehetőségek** értékét.
 
-![](form.png)
+![A Kiválasztás szavazás űrlapja a címmel, a részletekkel, a lehetőségekkel, valamint a minimális és maximális választási lehetőségekkel](form.png)
 
 Állítsd mindkét korlátot 1-re, ha a résztvevőknek pontosan egy lehetőséget kell kiválasztaniuk. Állíts be magasabb maximumot, ha szűkített listát szeretnél. Ne engedj annyi választást, hogy a résztvevők szinte minden lehetőséget kiválaszthassanak, mert így az eredmény kevésbé lesz hasznos.
 
 Kattints a lehetőség melletti ceruzaikonra, hogy megadd a jelentését vagy további magyarázatot fűzz hozzá. Ez akkor segít, ha a lehetőség rövid neve többféleképpen is értelmezhető.
 
-![](edit_option.png)
-
 A **További beállítások** között kapcsold be az **Opciók megjelenítése véletlenszerű sorrendben** beállítást, hogy az első lehetőség ne kerüljön előnybe.
-
-![](random_order.png)
 
 <!-- translation-section: vote -->
 
 ## Szavazz
 
-A résztvevők a minimális és maximális korlátokon belül választják ki az általuk előnyben részesített lehetőségeket. Ebben a példában a szavazó a **Begyűjtési ütemterv a kávézóknál** és a **Mosási munkafolyamat** lehetőséget választja ki, majd a szavazatához indoklást ad, amely összekapcsolja ezeket a választásokat a próbával.
+A résztvevők a minimális és maximális korlátokon belül választják ki az általuk előnyben részesített lehetőségeket. Ebben a példában a szavazó a **Téli versenynaptár** és az **Ifjúsági ösztöndíj feltételei** lehetőséget választja ki, majd a szavazatához indoklást ad, amelyben elmagyarázza, miért szükséges mindkettőhöz a bizottság egyetértése.
 
-![](voting.png)
+![Szavazás egy Kiválasztás szavazásban két kiválasztott napirendi ponttal és megadott szavazati indoklással](voting.png)
 
 A szavazat indoklása elmagyarázhatja, miért fontos egy lehetőség, és a résztvevők szerint milyen munkát kell magában foglalnia. Ha az indoklások fontosak a döntéshez, a szavazás elindítása előtt állítsd be, hogy kötelező legyen indokolni a szavazatot.
 
@@ -84,14 +80,12 @@ A szavazat indoklása elmagyarázhatja, miért fontos egy lehetőség, és a ré
 
 Az eredmények megmutatják, hogy az egyes lehetőségekre az összes kiválasztás mekkora hányada jutott, hány szavazó választotta ki őket, és ki nem szavazott még. Mivel mindenki két lehetőséget választhatott ki, a százalékok a kiválasztások arányát mutatják, nem az emberekét.
 
-![](results.png)
+![Kiválasztás szavazás eredményei az egyes napirendi pontok kiválasztási arányával és a szavazók számával](results.png)
 
-Ebben a példában a **Begyűjtési ütemterv a kávézóknál** lehetőséget hárman választották ki. A **Mosási munkafolyamat** és a **Visszaváltási arány jelentése** lehetőséget ketten-ketten. Az eredmény alapján a kávézóknál történő begyűjtésre érdemes a legtöbb időt szánni a napirendben, a szervezőnek pedig továbbra is el kell döntenie, hogyan ossza fel a fennmaradó időt az azonos számú kiválasztást kapott témák között.
+Ebben a példában a **Téli versenynaptár** négy kiválasztást kapott, az **Ifjúsági ösztöndíj feltételei** hármat, a **Sólya csörlőjének javítása** kettőt, a **Péntek esti grillezés beosztása** pedig egyet. Az eredmény alapján a téli versenynaptárra és az ifjúsági ösztöndíj feltételeire érdemes a legtöbb időt szánni a napirendben.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Oszd meg a következtetést
 
 Amikor a szavazás lezárul, oszd meg a következtetést. Mondd el, mit fog tenni a csoport az eredmények alapján, és hogyan rendezitek az esetleges holtversenyeket. A következtetések működéséről a [Következtetés megosztása](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) oldalon olvashatsz.
-
-![Következtetés, amely a kávézóknál történő begyűjtésre szánja a legtöbb időt a megbeszélésen](outcome.png)

@@ -1,15 +1,15 @@
 ---
 title: Supprimer votre groupe
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: 360ddedb2008afdf
+  introduction: 71bfab8853c0ce57
   group-data-is-permanently-deleted-after-90-days: 0dcc62a32697b6c4
 title_source: 9a0868f49f1262ea
 title_generated: 276b9af64d1f291a
@@ -25,11 +25,9 @@ Avant de supprimer un groupe, [exportez les données du groupe](/en/user_manual/
 
 Pour supprimer un groupe, ouvrez **Paramètres** sur la page du groupe et choisissez **Supprimer le groupe**.
 
-![Action de suppression du groupe sur la page des paramètres d’Oatmilk Cooperative](group_delete_group.png)
-
 Saisissez l’identifiant du groupe pour confirmer la suppression.
 
-![Formulaire de confirmation demandant l’identifiant d’Oatmilk Cooperative](group_delete_group_confirm.png)
+![Formulaire de confirmation demandant l’identifiant d’All Hands Sailing Club](group_delete_group_confirm.png)
 
 Lorsque vous confirmez la suppression :
 

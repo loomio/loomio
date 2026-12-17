@@ -2,27 +2,27 @@
 sections:
   introduction: 4e4e6223d15fa74f
   when-to-use-consent: 32ea681182001a9a
-  example-start-a-bottle-trial: abc3b93cccfe2471
-  set-up-the-proposal: 99fe028ed43b44c2
-  vote: 496a824e20def5e2
-  read-the-results: 710fb80144e56ea9
-  share-an-outcome: 8f8b3f701dc4f516
+  example-start-a-bottle-trial: f117c2e3dc799782
+  set-up-the-proposal: 8c5aaef46c542d3f
+  vote: 01653ea4b54441a9
+  read-the-results: 939a7820431d09bc
+  share-an-outcome: 399e0479279e90fc
 generated:
   introduction: 614edd5527d3cf9b
   when-to-use-consent: 1c2eefdd003f8db8
-  example-start-a-bottle-trial: 7289d1e64593ce4c
-  set-up-the-proposal: 3426cfb5b2f664e5
-  vote: 8ee4110813c4bde4
-  read-the-results: e0397fbe0b754a31
-  share-an-outcome: 802963f7ac2bc086
+  example-start-a-bottle-trial: 1930c9fa367aac5a
+  set-up-the-proposal: ae3f1748b41b4fd2
+  vote: 431c5b6a3aec2c4e
+  read-the-results: 91e216ffb47320ba
+  share-an-outcome: d6bb39c264b5b2e3
 title: Piekrišana
 title_source: d37e0cd00f18a366
 title_generated: f7e277d977d2bb8e
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consent/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,9 +43,9 @@ Piekrišana neprasa, lai priekšlikums būtu ikviena iecienītākais variants. P
 
 <!-- translation-section: example-start-a-bottle-trial -->
 
-## Piemērs: uzsākt pudeļu izmēģinājumu
+## Piemērs: pieņemt ziemas drošības protokolu
 
-Auzu piena kooperatīvs ierosina nākamajā mēnesī uzsākt sešu nedēļu ilgu atgriežamo pudeļu izmēģinājumu. Izmēģinājuma apjoms ir ierobežots un tajā ir iekļauta pārskatīšana, tāpēc grupa jautā, vai to ir droši izmēģināt.
+Burāšanas klubs "All Hands" ierosina pieņemt Ziemas drošības un sacensību protokolu maija–septembra sezonai. Protokolam ir noteikts termiņš un pēcziemas pārskatīšana, tāpēc grupa jautā, vai to ir pietiekami droši izmēģināt.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Auzu piena kooperatīvs ierosina nākamajā mēnesī uzsākt sešu nedēļu ilgu
 
 Apraksti piedāvāto rīcību, tās ierobežojumus, drošības pasākumus un pārskatīšanas brīdi. Saglabā precīzu **Piekrišana** un **Iebildums** nozīmi un pieprasi iebildumiem pamatojumu, lai bažas varētu saprast un novērst.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Balso
 
 Dalībnieki izvēlas **Piekrišana**, ja priekšlikums ir pietiekami drošs, lai to izmēģinātu, pat ja tas nav viņu iecienītākais plāns. Viņi izvēlas **Iebildums**, ja var aprakstīt būtisku risku vai kaitējumu.
 
-![](../proposal_consent_voting.png)
+![Piekrišanas balsošanas forma 2026. gada Ziemas drošības un sacensību protokola pieņemšanai](../proposal_consent_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Dalībnieki izvēlas **Piekrišana**, ja priekšlikums ir pietiekami drošs, lai
 
 Diagramma padara iebildumus redzamus, taču grupai ir jāizskata pamatojumi. Atrisini pamatotu iebildumu, grozot priekšlikumu, pievienojot drošības pasākumu, mainot tā apjomu vai nolemjot neturpināt.
 
-![](../proposal_consent_results.png)
+![Piekrišanas rezultāti, kuros redzams iebildums par RIB laivas kapteiņa pieejamību un to, kā to atrisināt](../proposal_consent_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Kopīgo secinājumu
 
 Kad priekšlikums tiek slēgts, kopīgo secinājumu. Pieraksti saskaņoto rīcību, to, kā tika atrisināti iebildumi, kurš ir atbildīgs un kad grupa to pārskatīs. Kā darbojas secinājumi, skati sadaļā [Kopīgo secinājumu](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Secinājums, kurā pierakstīts atrisināts iebildums, sākuma datums un pārskatīšanas brīdis](outcome.png)

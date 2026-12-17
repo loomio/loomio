@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 777180e9182a1800
-  how-anonymous-voting-protects-voters: afc567dc6d8f09e3
-  while-voting-is-open: da11dcf6f1b3a68e
+  how-anonymous-voting-protects-voters: c8e8dfc889906218
+  while-voting-is-open: 51b81ca0eb9261f0
   votes-cannot-be-changed: b9f263f8ab80980b
   why-anonymous-votes-do-not-have-reasons: debca661221b57d3
   results-and-exports: 39b2bfa802a694f7
-  participation-verification: b3602965ab83ba10
+  participation-verification: de0f5e4ff46185f1
   reminders: e17e0f0c3511d637
   what-coordinators-and-administrators-can-see: 3c1a25ce8cc4aee2
   limits-of-anonymous-voting: 2bf513331e838784
@@ -39,9 +39,9 @@ title: Anonym stemmegivning
 title_source: 1bc4567506ad4d51
 title_generated: 73b217a487dfed7d
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,6 +70,8 @@ Ingen felles ID knytter disse opplysningene sammen. Avgitte stemmer inneholder h
 
 Dette skillet opprettes når stemmen lagres – det bygger ikke bare på å skjule navn i grensesnittet.
 
+![Innstillingen Anonym stemmegivning under Flere innstillinger når du oppretter en avstemning](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Mens avstemningen er åpen
@@ -83,6 +85,8 @@ Når noen stemmer:
 - opprettes det ingen stemmehendelse, varsel, e-post, kommentar eller aktivitetsoppføring;
 - returneres det ingen kopi av valgene etter innsending; og
 - bekrefter skjermen bare at stemmen ble registrert.
+
+![En åpen anonym avstemning som bekrefter at stemmen din ble registrert, med skjulte resultater til avstemningen lukkes](anonymous_vote_recorded.png)
 
 Opplysningene om deltakelse inneholder ikke det nøyaktige tidspunktet da en person stemte, og avgitte stemmer sorteres ikke etter innsendingsdato og -klokkeslett.
 
@@ -120,7 +124,9 @@ En anonym avstemning kan ikke gjenåpnes etter at den er lukket.
 
 Etter at en anonym avstemning er lukket, kan alle som kan se resultatet, se hvem som deltok. Ingen kan se dette mens avstemningen er åpen.
 
-Velg **Vis stemmer** for å se listen. Den viser alltid hvem som hadde stemmerett, og viser aldri hvordan eller når noen stemte. Om hver person har stemt, vises bare hvis nok personer har deltatt: minst avstemningens kvorum (hvis angitt), ellers minst halvparten av velgerne med stemmerett, og aldri færre enn tre stemmer.
+Velg **Se stemmer** for å se listen. Den viser alltid hvem som hadde stemmerett, og viser aldri hvordan eller når noen stemte. Om hver person har stemt, vises bare hvis nok personer har deltatt: minst avstemningens kvorum (hvis angitt), ellers minst halvparten av velgerne med stemmerett, og aldri færre enn tre stemmer.
+
+![Deltakerlisten Se stemmer i en lukket anonym avstemning som viser velgere med stemmerett uten å avsløre valgene deres](anonymous_view_votes.png)
 
 Gruppemedlemmer og avstemningens velgere ser også når hver person ble med i gruppen, og hvem som inviterte dem. Gruppeadministratorer ser også e-postadresser, slik at de kan skille mellom personer med samme navn.
 

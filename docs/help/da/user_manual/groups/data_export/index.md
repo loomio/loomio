@@ -1,28 +1,26 @@
 ---
 sections:
-  introduction: 988679ffd3d29834
-  export-data: '024783a0614721d2'
+  introduction: c9b0e9850c4ed11f
+  export-data: 321428e867497678
   export-group-data-as-csv: c0845f09bff828f2
   export-group-data-as-html: 659fd5e14956b00e
   export-group-data-as-json: 4c2131f4518b7469
-  print-thread-to-pdf: 1a1d0598f4277ba1
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
 generated:
-  introduction: 0cefc20ad1234c56
-  export-data: c5549ff312576a5a
+  introduction: 9c04666be0a8b9d7
+  export-data: d75012021a058eb6
   export-group-data-as-csv: 0c5551c17c5c8a7b
   export-group-data-as-html: 722971e942981c76
   export-group-data-as-json: 2aa7508548fad10b
-  print-thread-to-pdf: e85df2aef02d4f51
   import-your-group-data-on-another-loomio-server: dbae82ae2457e9d7
 title: Dataeksport
 title_source: 29049648f87b87f5
 title_generated: 9db6eab3357d8078
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +32,7 @@ Med eksport af gruppedata kan du:
 - Downloade medlemsdata for at gennemgå gruppens medlemskab.
 - Arkivere eller analysere din gruppes tråde, kommentarer og afstemninger.
 - Åbne afstemningsresultater i et regneark eller et script.
-- [Printe eller gemme en tråd eller afstemning som PDF til dit arkiv.](#print-thread-to-pdf)
+- [Printe eller gemme en tråd som PDF eller Markdown](/en/user_manual/discussions/using_discussions#print) til dit arkiv.
 - Flytte din gruppe, herunder dens brugere, tråde, afstemninger og filer, til en anden Loomio-server.
 
 Du kan bruge denne funktion til at flytte fra Loomios hostede tjeneste til en [server, du selv hoster](https://github.com/loomio/loomio). Hvis du driver din egen server og vil flytte til Loomios administrerede hosting i USA, EU eller Australien, kan du [kontakte os](/contact).
@@ -47,7 +45,7 @@ Du kan bruge denne funktion til at flytte fra Loomios hostede tjeneste til en [s
 
 Kun en gruppeadmin kan eksportere gruppedata. Åbn **Indstillinger** på gruppesiden, og vælg **Eksporter gruppedata**.
 
-![Handlingen Eksporter gruppedata på Oatmilk Cooperatives indstillingsside](group_export_group_data.png)
+![Siden Eksporter gruppedata med downloadmuligheder for CSV, HTML og JSON](group_export_group_data.png)
 
 Loomio forbereder eksporten i baggrunden og sender dig et downloadlink via e-mail, når den er klar. Linket er aktivt i en uge.
 
@@ -84,14 +82,6 @@ JSON-eksporten indeholder ikke:
 - Undergrupper, der afventer sletning
 - Anonyme afstemninger, der ikke er lukket
 - Direkte tråde og afstemninger, der ikke tilhører gruppen
-
-<!-- translation-section: print-thread-to-pdf -->
-
-## Print tråd til PDF
-
-Åbn trådens handlingsmenu, og vælg **Print** for at gemme en enkelt tråd til dit arkiv. Loomio genererer en HTML-side med trådens kommentarer, afstemninger, stemmer, konklusioner og formatering. Brug din browsers printfunktion til at printe siden eller gemme den som PDF, eller kopiér indholdet til et andet dokument.
-
-![Handlingen Print for diskussionen om returflasker](discussion_print_discussion.png#width-90)
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

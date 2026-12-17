@@ -2,56 +2,56 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
   who-can-vote: c9cb72fec8cea6aa
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
   save-as-template: 2ddaebfb13ea40e4
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
 generated:
   introduction: 9f2decf1c2a717cb
   setting-up-a-proposal-or-poll: 0dd791ed5557dab3
-  proposal-and-poll-templates: 8b2c01db7db3738a
+  proposal-and-poll-templates: adbeb6132167eaf1
   add-content: e53e97bb51a71e61
-  voting-options: c1cc2da76fe5ab04
-  edit-voting-options: b486db53ab326cd4
+  voting-options: 7b5c09fa1ab23f2a
+  edit-voting-options: b5332f6c7ce5904e
   opening-time: '00628a75c20ac89d'
   who-can-vote: b45d91b67878c282
-  more-settings: 7e14ff38132da1b4
+  more-settings: 7f681f2b4b02878d
   reminder: 8ccd1dca93f4f64e
   anonymous-voting: fda8c02620c0188e
-  vote-reason: '048d3efbc1576889'
+  vote-reason: 3e0a537d116a2e0c
   hide-results: cbe1b89a2a5453ad
   editing-settings-before-voting-opens: dca77667dad8f121
-  managing-polls: 2ad9f0ac4ff6d738
+  managing-polls: ae56173d2a9835c9
   edit-poll: e1e15de2ceb37337
   save-as-template: b896afe6266623f6
-  notification-history: 31a0a5d758f61da2
+  notification-history: 2736827a1ea7c0e2
   export-poll: 6b2a17f10a5efc8f
-  print: 721fb2eef88478fc
-  delete: 42e56efe40b9135d
+  print: d35bccfa0f4cb400
+  delete: f9b4a47e93fd0ab0
   save-bookmark: aefbe1b8b5a1b8a3
 title: Nustatymai
 title_source: 74a883a037bc227f
 title_generated: e3cb9a92bc7a8184
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -70,8 +70,6 @@ Sukonfigūruok, kaip veikia pasiūlymas ar apklausa, kas gali balsuoti ir kaip r
 ### Pasiūlymų ir apklausų šablonai
 
 Pasirink pasiūlymo arba apklausos šabloną, kurį nori naudoti.
-
-![](proposal_templates.png)
 
 ![Pasiūlymo forma nuo pavadinimo ir išsamios informacijos iki balsavimo parinkčių, trukmės, kas gali balsuoti ir sutraukto skydelio „Daugiau nustatymų“](proposal_new.png)
 
@@ -98,8 +96,6 @@ Kiekviename šablone pateikiamos numatytosios balsavimo parinktys. Priklausomai 
 - Vilk rankenėlę, kad pakeistum balsavimo parinkčių tvarką.
 - Pasirink **Pridėti parinktį**, kad pridėtum balsavimo parinktį, kai šablonas leidžia naudoti pasirinktines parinktis.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Balsavimo parinkčių redagavimas
@@ -111,7 +107,7 @@ Pasirink pieštuko piktogramą šalia balsavimo parinkties, kad ją redaguotum:
 - **Reikšmė:** Sakinys, paaiškinantis, ką reiškia pasirinkti šią parinktį.
 - **Priežasties raginimas:** Klausimas, raginantis balsuotojus paaiškinti savo pasirinkimą.
 
-![](proposal_edit_option.png)
+![Dialogo langas „Redaguoti balsavimo parinktį“, kuriame rodomi Parinkties pavadinimas, Piktograma, Reikšmė ir Priežasties raginimas](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ Pradėjus apklausą **Tik pasirinkti žmonės**, atsidaro **Tvarkyti balsuotojus
 
 Atidaryk **Daugiau nustatymų**, kad sukonfigūruotum priminimus, anoniminį balsavimą, balso priežastis, rezultatų matomumą, [kvorumą](/en/user_manual/polls/quorum/), [svertinį balsavimą](/en/user_manual/polls/weighted_voting/) ir **Rodyti parinktis atsitiktine tvarka** (pasiekiama Pasirinkimo, Įvertinimo, Paskirstymo ir Reitingavimo apklausose, siekiant sumažinti eiliškumo šališkumą).
 
-![](settings_advanced.png)
+![Išskleistas skydelis „Daugiau nustatymų“, kuriame rodomi priminimai, anoniminis balsavimas, balso priežastys, rezultatų matomumas, kvorumas ir svertinis balsavimas](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -178,14 +174,12 @@ Kai įjungta, Loomio saugo balsus atskirai nuo balsuotojų tapatybių. Rezultata
 Paragink balsuotojus paaiškinti, kodėl jie balsavo būtent taip. Galimi nustatymai priklauso nuo šablono:
 
 - **Neprivaloma:** Balsuotojai gali patys pasirinkti, ar nurodyti balso priežastį.
-- **Privaloma nepritariant arba blokuojant:** Balsuotojai privalo nurodyti priežastį, kai pasirenka parinktį su „Nepritariu“ arba „Blokuoju“ piktograma.
-- **Privaloma blokuojant:** Balsuotojai privalo nurodyti priežastį, kai pasirenka parinktį su „Blokuoju“ piktograma.
+- **Privaloma pasirinkus „Nepritariu“ arba „Blokuoju“:** Balsuotojai privalo nurodyti priežastį, kai pasirenka parinktį su „Nepritariu“ arba „Blokuoju“ piktograma.
+- **Privaloma pasirinkus „Blokuoju“:** Balsuotojai privalo nurodyti priežastį, kai pasirenka parinktį su „Blokuoju“ piktograma.
 - **Privaloma:** Kiekvienas balsuotojas privalo nurodyti priežastį.
 - **Išjungta:** Pašalina balso priežasties lauką.
 
-![](vote_reason_options.png)
-
-Sąlyginiai nustatymai susieti su balsavimo piktograma, o ne su parinkties pavadinimu, todėl jie tebegalioja net jei „Nepritariu“ pervadini į „Prieštaravimas“. Sutikimo šablone pagal numatytuosius nustatymus taikoma **Privaloma nepritariant arba blokuojant**, konsensuso šablone – **Privaloma blokuojant**, o kituose šablonuose – **Neprivaloma**. Apklausos autorius gali pakeisti šį nustatymą atskirai apklausai.
+Sąlyginiai nustatymai susieti su balsavimo piktograma, o ne su parinkties pavadinimu, todėl jie tebegalioja net jei „Nepritariu“ pervadini į „Prieštaravimas“. Sutikimo šablone pagal numatytuosius nustatymus taikoma **Privaloma pasirinkus „Nepritariu“ arba „Blokuoju“**, konsensuso šablone – **Privaloma pasirinkus „Blokuoju“**, o kituose šablonuose – **Neprivaloma**. Apklausos autorius gali pakeisti šį nustatymą atskirai apklausai.
 
 **Apriboti priežastį iki daugiausia 500 simbolių:** Pažymėta pagal numatytuosius nustatymus, kad balso priežastys būtų glaustos. Nuimk šį žymėjimą, kad leistum ilgesnes priežastis.
 
@@ -210,7 +204,7 @@ Prieš prasidedant balsavimui bet kas, turintis leidimą redaguoti apklausą, ga
 
 Atidaryk trijų taškų meniu apklausos apačioje dešinėje.
 
-![](proposal_edit.png)
+![Apklausos kortelė su atidarytu trijų taškų valdymo meniu](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ Grupės administratoriai gali išsaugoti šablonus. Nariai taip pat gali juos i�
 
 **Pranešimų istorija** rodo, kam buvo išsiųsti pranešimai ir ar kiekvienas pranešimas buvo perskaitytas.
 
-![](proposal_notification_history.png)
+![Pranešimų istorijos langas, kuriame rodoma, kam buvo išsiųsti pranešimai apie apklausą ir ar kiekvienas pranešimas buvo perskaitytas](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ Pasirink **Eksportuoti**, kad atsisiųstum apklausos būseną ir rezultatus kaip
 
 Atidaryk gijos trijų taškų meniu ir pasirink **Spausdinti**, kad atidarytum spausdinimui skirtą diskusijos ir jos apklausų HTML rodinį. Jį gali atsispausdinti arba išsaugoti kaip PDF failą skelbimui ar archyvavimui.
 
-![](proposal_print.png#width-80)
+![Spausdinimui skirta diskusijos ir jos apklausos rezultatų HTML ataskaita](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Ištrinti
 
 Pasirink **Ištrinti** ir patvirtink, kad visam laikui pašalintum apklausą. Ištrintų apklausų atkurti negalima. Gijoje lieka žyma **Elementas pašalintas**.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

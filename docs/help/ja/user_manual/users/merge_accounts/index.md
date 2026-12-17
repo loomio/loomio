@@ -1,18 +1,18 @@
 ---
 title: アカウントを統合する
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 35aa4f6032f59918
-  start-the-merge: 237f43ebe9dd2be6
+  start-the-merge: 10abacdf82bcbd92
   verify-the-account-you-want-to-keep: 1910476bdc6e4246
   what-happens-after-the-merge: 339f83c9f26b8fe6
 title_source: 3f284252b3814ab3
@@ -42,9 +42,6 @@ title_generated: b9d766908b3e0af7
 1. **使用を終了するアカウント**にサインインします。
 2. サイドバーを開き、自分の名前を選択して、**ユーザー設定**を開きます。
 3. **アカウントを統合する**を選択します。
-
-![「アカウントを統合する」が強調表示されたプロファイルの操作メニュー](merge_accounts_profile.png)
-
 4. **残すアカウント**のメールアドレスを入力し、**確認メールを送信する**を選択します。プライバシー保護のため、Loomioは常に同じ確認メッセージを表示し、サインアウトします。そのアドレスを使うアカウントがある場合は、そのアドレスに確認メールを送信します。
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

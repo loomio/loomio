@@ -1,39 +1,37 @@
 ---
 title: Confidentialité du groupe
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
   visible-to-parent-group: 96b8595d3bc6ce4b
 generated:
-  introduction: 0475b246dbbba635
+  introduction: 767a87f5b1de1c89
   open: 91495c3dc68c31e9
   follow-an-open-group: 1033bd50a5b416b7
   closed: 1dd308772f2889c7
   secret: c18d8b6055b653cd
-  how-people-join: 46307573b2293816
+  how-people-join: fad2cc9955f905a1
   group-directory: 7bf450758a066de4
   visible-to-parent-group: 721cc5ee30ba5582
 title_source: 8b4497d54a7fcd97
 title_generated: 6dafc8743c5051eb
-needs_review:
-  how-people-join: check the interface label "**Comment les personnes peuvent-elles rejoindre le groupe ?**" for "**How do people join?**"
 ---
 
 <!-- translation-section: introduction -->
 
 # Confidentialité du groupe
 
-La confidentialité détermine qui peut trouver un groupe et qui peut lire son contenu. Sur la page du groupe, ouvrez **Paramètres**, sélectionnez **Modifier les paramètres du groupe**, puis choisissez **Confidentialité**.
+La confidentialité détermine qui peut trouver un groupe et qui peut lire son contenu. Sur la page du groupe, ouvrez **Paramètres** et choisissez **Confidentialité**.
 
 ![Paramètres de confidentialité du groupe](group_privacy_settings.png#width-90)
 
@@ -77,7 +75,7 @@ Seules les personnes qui ont été invitées ou ajoutées peuvent voir un groupe
 
 ## Comment rejoindre un groupe
 
-Sous **Comment les personnes peuvent-elles rejoindre le groupe ?**, choisissez l’une des options suivantes :
+Sous **Comment les personnes peuvent-elles rejoindre le groupe ?**, choisissez l’une des options suivantes :
 
 | Option d’adhésion | Fonctionnement |
 | --- | --- |
@@ -85,7 +83,7 @@ Sous **Comment les personnes peuvent-elles rejoindre le groupe ?**, choisissez
 | **Demander à rejoindre** | Les personnes demandent à rejoindre le groupe et attendent une approbation |
 | **Sur invitation uniquement** | Les personnes ont besoin d’une invitation pour rejoindre le groupe |
 
-Lorsqu’une approbation est requise, les personnes sélectionnent **Rejoindre le groupe**, répondent à la question posée par le groupe et envoient une demande pour le rejoindre. Consultez [Inviter des personnes](/en/user_manual/groups/inviting_people#request-to-join-group) pour savoir comment personnaliser cette question, examiner les demandes et inviter directement des personnes.
+Lorsqu’une approbation est requise, les personnes sélectionnent **Rejoindre le groupe**, répondent à la question posée par le groupe et envoient une demande pour le rejoindre. Consultez [Membres](/en/user_manual/groups/member_management#request-to-join-group) pour savoir comment personnaliser cette question, examiner les demandes et inviter directement des personnes.
 
 <!-- translation-section: group-directory -->
 

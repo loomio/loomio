@@ -1,32 +1,32 @@
 ---
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
+  group-page: 827b8f02bbbb4e12
   tabs: 86954790e9ef59f7
-  all-groups: d71bbbd8a059f5db
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  all-groups: 580fda3e4cc7311d
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
   what-to-do-next: 2946260092e30e4e
 generated:
   introduction: 59a4acb1118cbaba
-  group-page: eb64ccabd2f99416
+  group-page: 229b445383e183fb
   tabs: b96d8e565774b490
-  all-groups: c7b2168cbb7513fa
-  sidebar: ecd7c760f94d5890
-  user-settings: '097d9dea273aaac4'
-  notifications: f34b90047b9bcde5
+  all-groups: 0b5bc0476a2da3de
+  sidebar: 492aaa0df45fc8ae
+  user-settings: ee0d1c52b6705280
+  notifications: 71dc4a268eebcd5a
   mobile-navigation: 6c6f15ab5e698660
   what-to-do-next: 3b9f537d0339dcf8
 title: Kiirtutvustus
 title_source: c41a33370cd580dd
 title_generated: 49a1a81bfdb932b7
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,7 +41,7 @@ See leht tutvustab Loomio põhiosi ja seda, kust oma töö üles leida.
 
 Sinu grupi avaleht kirjeldab gruppi ja viitab selle tööle.
 
-![](group_example.png)
+![All Hands Sailing Clubi grupi avaleht navigeerimiskaartide ja lõimede loendiga](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -65,7 +65,7 @@ Otsingu, filtrite, siltide, järjehoidjate ja lugemata arutelude kohta leiad abi
 
 Vali külgribal **Kõik grupid**, et näha oma tööd kõigis gruppides, kuhu kuulud. Seal on samad navigeerimiskaardid nagu grupi lehel: **Lõimed** (sealhulgas lugemata ja otselõimed), **Hääletused**, **Inimesed** (otsitav kataloog inimestest, kellega sul on ühiseid gruppe, koos teabega, kes oli hiljuti võrgus), **Failid**, **Ülesanded** ja **Järjehoidjad**.
 
-![](all_groups.png)
+![Kõigi gruppide töölaud, mis näitab All Hands Sailing Clubi ja selle alamgruppide lõimi](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ Vali külgribal **Kõik grupid**, et näha oma tööd kõigis gruppides, kuhu ku
 
 Ava külgriba arvutis vasakul üleval asuva menüünupuga (**☰**) või mobiilis alumisel navigeerimisribal.
 
-![](sidebar.png)
+![Vasak külgriba, kus on loetletud Kõik grupid, All Hands Sailing Club ja selle alamgrupid](sidebar.png)
 
 Kasuta külgriba, et liikuda vaate **Kõik grupid**, oma gruppide ja alamgruppide vahel ning alustada uut gruppi või alamgruppi. Kui külgriba on suletud, vali lehe ülaosas grupi nimi (või **Kõik grupid**), et gruppi vahetada või uus grupp luua. Külgribal on ka lingid kasutusjuhendile ja kasutajatoele.
 
@@ -83,8 +83,6 @@ Kasuta külgriba, et liikuda vaate **Kõik grupid**, oma gruppide ja alamgruppid
 
 Vali külgribal oma nimi, et avada **Kasutaja seaded**.
 
-![](user_settings_sidebar.png)
-
 Kasutaja seadetes saad muuta oma profiili, teavituste seadeid, valida teema (hele, tume või süsteemi oma), hallata parooli, pääsuvõtmeid ja API-juurdepääsu, ühendada kontosid, logida välja või oma konto inaktiveerida ja kustutada.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ Kasutaja seadetes saad muuta oma profiili, teavituste seadeid, valida teema (hel
 
 Vali arvutis paremal üleval või mobiilis alumisel navigeerimisribal kellaikoon, et avada rakendusesisesed teavitused. Märgis näitab, kui sul on lugemata teavitusi.
 
-![](../users/email_settings/in_app_notifications.png)
+![Rakendusesiseste teavituste rippmenüü, mis näitab uut arutelu, hääletuskutset ja mainimist](../users/email_settings/in_app_notifications.png)
 
 Rakendusesiseste teavituste, e-posti eelistuste ning gruppide ja arutelude teavituste seadete kohta leiad lisateavet lehelt [Teavitused](/en/user_manual/users/email_settings).
 

@@ -1,14 +1,14 @@
 ---
 title: Делегати з правом голосу
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: d7cb2003cd6c7a06
+  introduction: 3b6c68ab03996306
 title_source: 71bebf9802e7d67d
 title_generated: ef45c1f7df69669a
 ---
@@ -31,8 +31,6 @@ title_generated: ef45c1f7df69669a
 
 Вибираючи, кого запросити голосувати, виберіть **Делегати групи [назва групи]**.
 
-![Варіант «Делегати групи Oatmilk Cooperative» у формі запрошення голосувати](poll_invite_delegates_group.png)
+![Варіант «Делегати групи All Hands Sailing Club» у формі запрошення голосувати](poll_invite_delegates_group.png)
 
 Щоб переглянути всіх делегатів групи, відкрийте вкладку **Учасники** та виберіть **Делегати** в меню фільтра.
-
-![Варіант «Делегати» у фільтрі учасників](members_list_delegates.png)

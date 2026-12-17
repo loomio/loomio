@@ -22,7 +22,7 @@ Loomio has three main parts: groups, discussions, and polls.
 
 A group is a place for an organization, team, or community to work together. Its home page explains the group's purpose and links to its threads, polls, members, files, tasks, bookmarks, and settings.
 
-![](orientation_group.png)
+![All Hands Sailing Club group header, description, and navigation cards](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -30,7 +30,7 @@ A group is a place for an organization, team, or community to work together. Its
 
 Discussions keep the information and conversation about a topic together. People can share context, comment, reply, react, and use polls to move a discussion toward an outcome.
 
-![](orientation_discussion.png)
+![Winter Twilight Racing and On-Water Safety Protocol discussion with context and comments](orientation_discussion.png)
 
 Over time, discussions create a searchable record of the information your group considered and the decisions it made.
 
@@ -40,7 +40,7 @@ Over time, discussions create a searchable record of the information your group 
 
 Polls help a group understand preferences, gather advice, and make decisions. Different poll templates support different processes. A proposal asks people to respond to a suggested course of action and explain the reason for their response.
 
-![](orientation_proposal.png)
+![Regatta funding proposal showing details and Agree, Abstain, and Disagree voting options](orientation_proposal.png)
 
 Polls can be part of a discussion or run independently from **Polls** on a group page.
 

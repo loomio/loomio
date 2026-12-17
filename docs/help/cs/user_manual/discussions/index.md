@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 80ae7d7fbb39d219
+  introduction: '0040768442c24121'
   common-uses: fd528fa6bf099464
   boards-and-governance: cc63fa579f79640c
   member-participation: 002f75343dd89f54
@@ -14,11 +14,11 @@ generated:
 title: Diskuse
 title_source: 60157cfcfe3f31c3
 title_generated: 784410e6a6453d4e
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -36,7 +36,7 @@ Diskuse můžeš využít pro cokoli od běžných aktualit po strukturované pr
 
 Jak lidé přidávají komentáře a hlasují, ve vlákně vzniká záznam důležitých událostí, ke kterým můžeš kdykoli přejít. Začni stránkami [Zahájení diskuse](/en/user_manual/discussions/starting_a_discussion/) a [Používání vláken](/en/user_manual/discussions/using_discussions/).
 
-![Diskuse Vratné lahve pro zákazníky kavárny s komentářem a návrhem](discussion-example.png)
+![Diskuse Zimní večerní závody a bezpečnostní protokol na vodě s komentářem a návrhem](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

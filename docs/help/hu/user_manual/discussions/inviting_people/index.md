@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 9881762666c82a6a
-  open-invite-people: f12de88f2be8c86e
-  choose-an-audience: 88dbaa09ac374ef5
-  check-your-recipients: f53f0dab44ee566b
+  open-invite-people: 900e507444402ee9
+  choose-an-audience: cc05ca53ac5ef790
+  check-your-recipients: 84487501c50a5481
   invite-by-name-or-email: 0b15df2524913501
   guest-access: a696e45bc8fa0c73
   send-invitations-and-notifications: cb986b8cb54b5eea
@@ -21,9 +21,9 @@ title: Emberek meghívása
 title_source: b926eb8921d85971
 title_generated: cf71499adce945c9
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -38,8 +38,6 @@ Hívj meg embereket, hogy felhívd a figyelmüket egy beszélgetésre, vagy hozz
 ## Az emberek meghívásának megnyitása
 
 Válaszd ki a **Hívj meg embereket** lehetőséget a szál jobb oldali oldalsávjában **A téma tagjainak kezelése** megnyitásához.
-
-![Emberek meghívása a szál oldalsávjában](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Válaszd ki a csoportod nevét, hogy értesítsd a tagjait a beszélgetésről. 
 
 Ha egy másik csoportot választasz ki, meghívod annak tagjait ebbe a beszélgetésbe. Aki nem tagja a beszélgetés saját csoportjának, vendégként csatlakozik: olvashatja a szálat és részt vehet benne anélkül, hogy csatlakozna a csoporthoz, vagy látná annak más privát beszélgetéseit.
 
-Például a **Bottle Trial Board** alcsoport meghívhatja a szülőcsoportját, az **Oatmilk Cooperative** csoportot, hogy megbeszéljék a palackok kipróbálását. A szövetkezet azon tagjai, akik nem tagjai a testületnek, csak az adott szálhoz csatlakoznak vendégként.
+Például a **Committee** alcsoport meghívhatja a szülőcsoportját, az **All Hands Sailing Club** csoportot, hogy áttekintsék a téli biztonsági protokollt. A klub azon tagjai, akik nem tagjai a bizottságnak, csak az adott szálhoz csatlakoznak vendégként.
 
-![Az Oatmilk Cooperative szülőcsoport kiválasztva egy Bottle Trial Board-beszélgetés meghívójának címzettjeként, a címzettek számával és egy üzenettel, amely mindenkit a terv áttekintésére kér](thread_invite_parent_group.png)
+![Az All Hands Sailing Club szülőcsoport kiválasztva egy Committee-beszélgetés meghívójának címzettjeként, a címzettek számával és a meghívó üzenetével](thread_invite_parent_group.png)
 
 ### Hívd meg a küldötteket
 
@@ -80,7 +78,7 @@ Válassz ki egy csatlakoztatott csevegőszobát, hogy a csevegőbotján kereszt�
 
 Egy csoport vagy csatorna kiválasztása után ellenőrizd a címzettek számát a mező alatt. Kattints a csoport nevére, hogy kibontsd az egyes személyek listáját, majd válaszd ki a **×** jelet azok mellett, akiket ki szeretnél hagyni. Ezzel nem távolítod el őket a csoportjukból, és nem veszed el a meglévő hozzáférésüket.
 
-![A szülőcsoport címzetti köre Samira Patel és Alex Morgan nevére kibontva, mindkét név mellett eltávolítási lehetőséggel](thread_invite_expand.png)
+![A szülőcsoport címzetti köre az egyes klubtagokra kibontva, minden név mellett eltávolítási lehetőséggel](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

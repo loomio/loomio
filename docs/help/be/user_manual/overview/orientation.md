@@ -1,30 +1,30 @@
 ---
 title: Кароткі агляд
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
+  group-page: 827b8f02bbbb4e12
   tabs: 86954790e9ef59f7
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: d71bbbd8a059f5db
+  all-groups: 580fda3e4cc7311d
 generated:
   introduction: be3ba078fb3c10d9
-  group-page: ddb77df45649b3dc
+  group-page: 27efd5d8d9742a94
   tabs: bf629f4443dfa9e4
-  sidebar: ca5261fbba34fb9c
-  user-settings: c81d05247257aa8a
-  notifications: 10953edfde49870a
+  sidebar: ee039f24697cc642
+  user-settings: 49ddb1faf1d5a571
+  notifications: b67235dd95a97a0d
   what-to-do-next: 5d8ae9863339c557
   mobile-navigation: bc6bda03ef743ddc
-  all-groups: 372dfa32b571e275
+  all-groups: 535c1dce42917049
 title_source: c41a33370cd580dd
 title_generated: 0add22d893e0739a
 ---
@@ -41,7 +41,7 @@ title_generated: 0add22d893e0739a
 
 Галоўная старонка вашай групы апісвае групу і змяшчае спасылкі на яе працу.
 
-![](group_example.png)
+![Галоўная старонка групы All Hands Sailing Club з навігацыйнымі карткамі і спісам тэм](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -65,7 +65,7 @@ title_generated: 0add22d893e0739a
 
 Выберыце **Усе групы** на бакавой панэлі, каб убачыць сваю працу ва ўсіх групах, у якія вы ўваходзіце. Тут выкарыстоўваюцца тыя ж навігацыйныя карткі, што і на старонцы групы: **Тэмы** (у тым ліку непрачытаныя і прамыя тэмы), **Апытанні**, **Людзі** (каталог людзей, з якімі вы ўваходзіце ў агульныя групы, з пошукам і звесткамі пра тое, хто нядаўна быў у сетцы), **Файлы**, **Задачы** і **Закладкі**.
 
-![](all_groups.png)
+![Стужка «Усе групы» з тэмамі групы All Hands Sailing Club і яе падгруп](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ title_generated: 0add22d893e0739a
 
 Адкрыйце бакавую панэль кнопкай меню (**☰**) уверсе злева на камп'ютары або на ніжняй панэлі навігацыі на мабільнай прыладзе.
 
-![](sidebar.png)
+![Левая бакавая панэль са спісам «Усе групы», All Hands Sailing Club і яе падгруп](sidebar.png)
 
 Выкарыстоўвайце бакавую панэль, каб пераключацца паміж **Усе групы**, вашымі групамі і падгрупамі, а таксама ствараць новыя групы або падгрупы. Калі бакавая панэль закрытая, выберыце назву групы (або **Усе групы**) уверсе старонкі, каб пераключыцца на іншую групу або стварыць новую. На бакавой панэлі таксама ёсць спасылкі на кіраўніцтва карыстальніка і службу падтрымкі.
 
@@ -83,8 +83,6 @@ title_generated: 0add22d893e0739a
 
 Націсніце на сваё імя на бакавой панэлі, каб адкрыць **Налады карыстальніка**.
 
-![](user_settings_sidebar.png)
-
 У наладах карыстальніка вы можаце рэдагаваць ваш профіль, змяняць налады апавяшчэнняў, выбіраць тэму афармлення (светлую, цёмную або сістэмную), кіраваць вашым паролем, ключамі доступу і доступам да API, аб’ядноўваць уліковыя запісы, выходзіць з уліковага запісу або дэактываваць і выдаляць яго.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ title_generated: 0add22d893e0739a
 
 Націсніце на значок званочка ўверсе справа на камп'ютары або на ніжняй панэлі навігацыі на мабільнай прыладзе, каб адкрыць вашы апавяшчэнні ў праграме. Калі ў вас ёсць непрачытаныя апавяшчэнні, з'яўляецца індыкатар.
 
-![](../users/email_settings/in_app_notifications.png)
+![Выпадальны спіс апавяшчэнняў у праграме з новым абмеркаваннем, запрашэннем прагаласаваць і згадкай](../users/email_settings/in_app_notifications.png)
 
 У раздзеле [Апавяшчэнні](/en/user_manual/users/email_settings) вы даведаецеся пра апавяшчэнні ў праграме, налады электроннай пошты і налады апавяшчэнняў для груп і абмеркаванняў.
 

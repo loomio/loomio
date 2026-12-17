@@ -37,7 +37,7 @@ These defaults apply when you join a group. Threads inherit their group's settin
 
 Select the bell icon in the top-right to open your notifications in Loomio. The number on the icon shows how many unread notifications you have.
 
-![](in_app_notifications.png)
+![The notifications dropdown opened from the bell icon in the top bar](in_app_notifications.png)
 
 Select a notification to open the related discussion or poll.
 
@@ -63,8 +63,6 @@ Open **User settings** by selecting your name in the sidebar, then select **Noti
 
 The **Unsubscribe** link in a catch-up email lets you change or stop catch-up emails without signing in. Sign in to Loomio to open the full **Notification settings** page.
 
-![Notification settings in the user menu](sidebar_notification_settings.png)
-
 New accounts start with a daily catch-up. The available schedules are:
 
 - **Never** to turn off the catch-up
@@ -74,7 +72,7 @@ New accounts start with a daily catch-up. The available schedules are:
 
 Loomio sends the catch-up in the morning according to the time zone in your profile.
 
-![Catch-up schedule setting](digest_email_setting.png)
+![Notification settings showing the catch-up schedule dropdown and per-group email settings](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -101,8 +99,6 @@ To change the notification setting for a group:
 1. Open the group page.
 2. Open **Settings** and select **Notification settings**.
 
-![Notification settings on a group page](group_notifications.png)
-
 Choose **Catch-up only**, **When notified**, or **All activity**. If your catch-up is set to **Never**, **Catch-up only** is replaced by **No email updates** or **No push updates**.
 
 Select **Apply to all groups** to use the same setting for all of your groups.
@@ -116,8 +112,6 @@ Select **Apply to all groups** to use the same setting for all of your groups.
 To change notification settings for an individual thread, open the notification control in the thread sidebar.
 
 ![The notification control in a thread](thread_subscribe.png)
-
-![Thread notification settings](thread_notifications.png)
 
 Thread notification settings use the same **Catch-up only**, **When notified**, and **All activity** choices. A thread setting overrides the group setting for that thread.
 
@@ -167,7 +161,3 @@ Once push is enabled in at least one browser, group and thread notification form
 ## Turn off external notifications
 
 To stop email and push notifications for group and thread activity, open **User settings → Notification settings**. Set the catch-up to **Never**, then choose **No email updates** and **No push updates**. Notifications and activity remain available whenever you open Loomio.
-
-![Set the catch-up to Never](turn_off_all_emails_1.png)
-
-![Turn off updates for groups](turn_off_all_emails_2.png)

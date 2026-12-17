@@ -1,26 +1,26 @@
 ---
 title: Zustimmung
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consent/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4e4e6223d15fa74f
   when-to-use-consent: 32ea681182001a9a
-  example-start-a-bottle-trial: abc3b93cccfe2471
-  set-up-the-proposal: 99fe028ed43b44c2
-  vote: 496a824e20def5e2
-  read-the-results: 710fb80144e56ea9
-  share-an-outcome: 8f8b3f701dc4f516
+  example-start-a-bottle-trial: f117c2e3dc799782
+  set-up-the-proposal: 8c5aaef46c542d3f
+  vote: 01653ea4b54441a9
+  read-the-results: 939a7820431d09bc
+  share-an-outcome: 399e0479279e90fc
 generated:
   introduction: 756d047b6bcf0450
   when-to-use-consent: 796db1807ca6e5ac
-  example-start-a-bottle-trial: 27393e3898b951c2
-  set-up-the-proposal: dd239559f29d9e44
-  vote: 2196bb6cf81b57ac
-  read-the-results: d5fc6baa48d7d859
-  share-an-outcome: 744f7cb005e59669
+  example-start-a-bottle-trial: 455fa504b9af0da4
+  set-up-the-proposal: 2fbadca270ba5e5c
+  vote: 05c6901f221434a2
+  read-the-results: 51cc64675dc16abe
+  share-an-outcome: 7e06230249aeecfc
 title_source: d37e0cd00f18a366
 title_generated: c6aedb5180fd8789
 ---
@@ -43,9 +43,9 @@ Konsent setzt nicht voraus, dass alle den Vorschlag bevorzugen. Lege vor der Sti
 
 <!-- translation-section: example-start-a-bottle-trial -->
 
-## Beispiel: einen Versuch mit Mehrwegflaschen starten
+## Beispiel: das Wintersicherheitsprotokoll einführen
 
-Die Oatmilk Cooperative schlägt vor, im nächsten Monat einen sechswöchigen Versuch mit Mehrwegflaschen zu starten. Der Versuch ist in seinem Umfang begrenzt und sieht eine Überprüfung vor. Deshalb fragt die Gruppe, ob er sicher genug ist, um ihn auszuprobieren.
+Der All Hands Sailing Club schlägt vor, sein Winter-Sicherheits- und Regattaprotokoll für die Saison von Mai bis September einzuführen. Das Protokoll ist zeitlich begrenzt und sieht eine Überprüfung nach dem Winter vor. Deshalb fragt die Gruppe, ob es sicher genug ist, um es auszuprobieren.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Die Oatmilk Cooperative schlägt vor, im nächsten Monat einen sechswöchigen Ve
 
 Beschreibe die vorgeschlagene Maßnahme, ihre Grenzen, Schutzmaßnahmen und den Zeitpunkt der Überprüfung. Definiere **Konsent** und **Einwand** genau und verlange für Einwände eine Begründung, damit die Bedenken verstanden und bearbeitet werden können.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Abstimmen
 
 Teilnehmende wählen **Konsent**, wenn der Vorschlag sicher genug ist, um ihn auszuprobieren, auch wenn sie einen anderen Plan bevorzugen. Sie wählen **Einwand**, wenn sie ein erhebliches Risiko oder einen Schaden beschreiben können.
 
-![](../proposal_consent_voting.png)
+![Konsent-Abstimmungsformular zur Einführung des Winter-Sicherheits- und Regattaprotokolls 2026](../proposal_consent_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Teilnehmende wählen **Konsent**, wenn der Vorschlag sicher genug ist, um ihn au
 
 Das Diagramm macht Einwände sichtbar, aber die Gruppe muss die Begründungen prüfen. Räume einen berechtigten Einwand aus, indem du den Vorschlag änderst, eine Schutzmaßnahme hinzufügst, seinen Umfang anpasst oder entscheidest, ihn nicht umzusetzen.
 
-![](../proposal_consent_results.png)
+![Konsent-Ergebnis mit einem Einwand zur RIB-Skipper-Verfügbarkeit und wie dieser ausgeräumt werden kann](../proposal_consent_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Ein Fazit teilen
 
 Teile ein Fazit, wenn der Vorschlag beendet ist. Halte fest, welche Maßnahme vereinbart wurde, wie etwaige Einwände ausgeräumt wurden, wer verantwortlich ist und wann die Gruppe die Maßnahme überprüfen wird. Unter [Ein Fazit teilen](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) erfährst du, wie Fazits funktionieren.
-
-![Ein Fazit, das einen ausgeräumten Einwand, ein Startdatum und einen Zeitpunkt für die Überprüfung festhält](outcome.png)

@@ -1,21 +1,21 @@
 ---
 title: Збіраць прыватныя заяўкі
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: a089aa12907db78a
   enable-private-submissions: 6bdd8842b01b19df
   set-up-a-private-submission-process: 32865d813c538343
-  make-a-submission: e7586cc247526213
+  make-a-submission: 3a2cce4f0dc69b9b
   review-submissions: 8cb79ce49ef9b69d
 title_source: e82ab76916d594f4
 title_generated: 19a4332452c8182e
@@ -74,6 +74,8 @@ title_generated: 19a4332452c8182e
 ## Падаць заяўку
 
 Каб падаць заяўку, адкрыйце падгрупу і выберыце **Новая тэма**. Loomio пакажа шаблоны абмеркаванняў падгрупы. Выберыце адпаведны шаблон, адкажыце на яго пытанні і пачніце абмеркаванне.
+
+![Выгляд закрытай падгрупы «Youth Scholarships» для неўдзельнікаў з кнопкай «Новая тэма» і без прыватных заявак іншых заяўнікаў](non_member_submission_view.png)
 
 Абмеркаванне належыць падгрупе, а Loomio дае вам гасцявы доступ да гэтай тэмы без далучэння да ўдзельнікаў падгрупы. Вы можаце ўдзельнічаць ва ўласнай тэме разам з камандай па разглядзе заявак, але не бачыце іншых прыватных абмеркаванняў або заявак у падгрупе.
 

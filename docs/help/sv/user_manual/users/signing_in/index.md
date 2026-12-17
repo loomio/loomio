@@ -3,7 +3,7 @@ sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -12,7 +12,7 @@ generated:
   introduction: a5cb6dc54a06475d
   sign-in-with-a-passkey: aa112cbc0b4af06d
   sign-in-with-email-and-password: 765775a65b97d396
-  get-a-sign-in-code: 6b356967bdbd47a5
+  get-a-sign-in-code: a90bcf26ca752232
   create-an-account: 5fa6387dddc31a28
   sign-in-with-google: 96430846f65f0877
   other-loomio-sites: f5b277623f48cd7e
@@ -20,11 +20,11 @@ generated:
 title: Logga in
 title_source: 824a1d703ce676bb
 title_generated: 16f170b06689263d
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -60,8 +60,6 @@ Om du inte har något lösenord eller inte kommer ihåg det väljer du **Skicka 
 Välj **Skicka mig en kod**, ange din e-postadress och skicka formuläret. För att skydda din integritet visar Loomio samma bekräftelse oavsett om adressen tillhör ett konto eller inte.
 
 Om adressen tillhör ditt konto skickar Loomio en sexsiffrig kod till dig via e-post. Gå tillbaka till inloggningsformuläret, ange koden och välj **Logga in**. Koder slutar gälla efter 24 timmar och kan bara användas en gång. Om mejlet inte kommer fram kontrollerar du skräppostmappen och ser till att du angav den adress som är kopplad till ditt konto.
-
-![Loomios formulär för att ange en sexsiffrig inloggningskod](sign_in_code.png)
 
 När du har loggat in med en kod erbjuder Loomio dig att ange eller byta lösenord, eller att lägga till en lösennyckel om din webbläsare stöder det. Du kan hoppa över detta och fortsätta använda koder via e-post.
 

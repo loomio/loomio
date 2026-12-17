@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 885a154beca10592
-  example-scenario: 2c4be2012a2bcba4
+  introduction: 1fbd8870fffa4778
+  example-scenario: 3d9a26fb11dffb60
 generated:
-  introduction: b48954079fdafbcc
-  example-scenario: 85f0c1cc343bc8b4
+  introduction: dbefae9fe47931b2
+  example-scenario: fe2ae357e4daf29e
 title: Kvorum
 title_source: 18ed8b6c5ab90343
 title_generated: 80154cb87cfa5ea2
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -23,7 +23,7 @@ needs_review:
 
 Kvorum är den minsta andel röstberättigade väljare som måste delta för att en omröstning ska kunna godkännas. Använd det när din beslutsprocess kräver ett lägsta valdeltagande.
 
-Vid [viktad röstning](/en/user_manual/polls/weighted_voting) beräknas kvorum utifrån röstvikter. Jamie har till exempel röstvikten `2`, Samira har röstvikten `1` och Alex har röstvikten `1`. Om bara Jamie röstar har hälften av den röstberättigade röstvikten deltagit. Om Samira också röstar når deltagandet 75 procent, vilket uppfyller ett kvorum på 60 procent.
+Vid [viktad röstning](/en/user_manual/polls/weighted_voting) beräknas kvorum utifrån röstvikter. Mateo har till exempel röstvikten `2`, Ryan har röstvikten `1` och Jo har röstvikten `1`. Om bara Mateo röstar har hälften av den röstberättigade röstvikten deltagit. Om Ryan också röstar når deltagandet 75 procent, vilket uppfyller ett kvorum på 60 procent.
 
 När du skapar en omröstning öppnar du **Fler inställningar** och anger den procentandel som krävs i **Kvorum**. Lämna fältet tomt om inget kvorum krävs.
 
@@ -37,22 +37,14 @@ Om en omröstning stängs utan att kvorum uppnås visar Loomio att kvorum inte h
 
 ## Exempelscenario
 
-Kooperativet Oatmilk diskuterar ett sex veckor långt försök med returflaskor och behöver godkänna budgeten för försöket.
+All Hands Sailing Club röstar om 2 800 dollar från klubbens regattareserv till Regional Coastal Championships.
 
-Jamie väljer **Starta en omröstning**, väljer en förslagsmall och fyller i titel, detaljer, alternativ, varaktighet och inställningar för väljare.
+Mateo väljer **Starta en omröstning**, väljer en förslagsmall, fyller i titel, detaljer, alternativ och varaktighet samt begränsar omröstningen till de fem kommittémedlemmar som ansvarar för regattafinansiering. Eftersom klubben kräver 60 procents deltagande för utgifter från reserven anger Mateo **60** i **Kvorum** under **Fler inställningar** och startar förslaget.
 
-![Förslagets titel, detaljer, alternativ, varaktighet och inställningar för väljare](proposal-options.png)
-
-Jamie begränsar omröstningen till de fem personer som ansvarar för försökets budget. Eftersom kooperativet kräver 60 procents deltagande vid viktiga beslut anger Jamie **60** i **Kvorum** och startar förslaget.
-
-Innan någon röstar visar resultatpanelen att kvorum inte har uppnåtts.
-
-![Inga avgivna röster och kvorum på 60 procent ännu inte uppnått](pie-chart-0.png)
-
-Jamie håller med och Samira håller inte med. Diagrammet uppdateras, men två av fem röstberättigade väljare innebär bara 40 procents deltagande, så kvorum har fortfarande inte uppnåtts.
+Mateo och Ryan håller med. Diagrammet uppdateras, men två av fem röstberättigade väljare innebär bara 40 procents deltagande, så kvorum har ännu inte uppnåtts.
 
 ![Två av fem röster avgivna och kvorum ännu inte uppnått](pie-chart-40.png)
 
-Sedan röstar Alex och håller med. Tre av fem röstberättigade väljare har deltagit, vilket uppfyller kvorum på 60 procent. Kravet visas nu med en grön bock. Jamie kan stänga omröstningen i förtid eller vänta på de återstående väljarna.
+Sedan röstar Jo och håller med. Tre av fem röstberättigade väljare har deltagit, vilket uppfyller kvorum på 60 procent. Kravet visas nu med en grön bock. Mateo kan stänga omröstningen i förtid eller vänta på de återstående väljarna.
 
 ![Tre av fem röster avgivna och kvorum på 60 procent uppnått](pie-chart-60.png)

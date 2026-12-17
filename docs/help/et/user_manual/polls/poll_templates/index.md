@@ -2,38 +2,38 @@
 sections:
   introduction: 6faf3959a24d633a
   create-a-poll-template: 0fafc6275b6c9153
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  edit-a-default-template: 6f1e7050d20ed373
-  configure-the-template: 5fdb36299dd771b8
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  edit-a-default-template: 1b5ee9581264bcc9
+  configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
+  manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
   introduction: 71b5b6839a416818
   create-a-poll-template: e87ada81605def30
-  save-a-poll-as-a-template: 902ec97d96d86da4
-  start-a-new-template: f8e21abe4936f484
-  edit-a-default-template: 805af2362160b7f7
-  configure-the-template: 2496131eccf060bb
+  save-a-poll-as-a-template: 3ad126be1688a47d
+  start-a-new-template: c754e9260fd3a8ed
+  edit-a-default-template: 63c8296398a717f6
+  configure-the-template: ecb4998a54dea4c5
   template-title-subtitle-and-help: f3b629af192c7394
   voting-method: e132e3eabe725912
   example-title-details-and-tags: 251dcccdf09ad76e
-  response-options: f3e9fc74eb26529f
+  response-options: 9ec284d09238d88a
   duration-and-settings: fa23b8df63e7baa3
-  manage-the-template-list: a5d18de57f7f6974
+  manage-the-template-list: d53515f7f78ff143
   who-can-manage-templates: 6fb6a6a124851069
 title: Hääletuse mallid
 title_source: 114cca246e357304
 title_generated: 33b0b56543b76c9f
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -59,8 +59,6 @@ Mall täidab eeltäidetud sissejuhatuse, näidissisu, valikud ja sätted. Vaata 
 
 Olemasoleva ettepaneku või hääletuse korduvkasutamiseks ava selle tegevuste menüü ja vali **Salvesta mallina**.
 
-![Ettepanek avatud tegevuste menüüga, kus on esile tõstetud Salvesta mallina](save_as_template.png)
-
 Hääletamise kuupäevi, hääletajaid, hääli, tulemusi ega hääletuse järeldust malli ei salvestata.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ Hääletamise kuupäevi, hääletajaid, hääli, tulemusi ega hääletuse järel
 
 Ava mallide loend ja vali **Uus mall**. Alusta näidismallist või tühjast mallist ning vali seejärel grupp, kes seda kasutama hakkab.
 
-![](proposal_template_setting.png)
+![Hääletuse mallide loend, kus on esile tõstetud nupp Uus mall](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,17 +75,15 @@ Ava mallide loend ja vali **Uus mall**. Alusta näidismallist või tühjast mall
 
 Vaikemalli (nt **Nõusolek**) kohandamiseks ava selle tegevuste menüü ja vali **Muuda malli**. See valik on saadaval grupi administraatoritele. Salvestamisel luuakse sinu grupile kohandatud mall ja vaikemall peidetakse grupi mallide loendist.
 
-![Nõusoleku vaikemall, kus on nähtav tegevus Muuda malli](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Malli sätted
 
 Anna mallile nimi ja alapealkiri, mis kirjeldavad, millal seda kasutada. Kohanda teised väljad nii, et mall oleks korduvkasutamiseks valmis, ja vali seejärel **Salvesta mall**. Mall ilmub seejärel nähtavale, kui inimesed alustavad uut ettepanekut või hääletust.
 
-[![Täielik poliitikamuudatuse nõusolekuprotsessi malli vorm](poll_template_new.png)](poll_template_new.png)
+![Regati rahastamisettepaneku hääletuse malli vorm, millel on pealkiri, alapealkiri, juhenditekst ja hääletusviis](poll_template_new.png)
 
-Eraldiseisvate hääletuste puhul piirab säte **Ainult administraatorid saavad lisada manuseid** uute failide ja tekstisiseste piltide lisamist (sealhulgas vastustes ja kommentaarides) lõime administraatoritele ja grupi administraatoritele. Olemasolevas lõimes olevad hääletused järgivad selle lõime manuste sätet. Malli muutmine mõjutab ainult tulevasi hääletusi.
+Eraldiseisvate hääletuste puhul piirab säte **Manuseid saavad lisada ainult administraatorid** uute failide ja tekstisiseste piltide lisamist (sealhulgas vastustes ja kommentaarides) lõime administraatoritele ja grupi administraatoritele. Olemasolevas lõimes olevad hääletused järgivad selle lõime manuste sätet. Malli muutmine mõjutab ainult tulevasi hääletusi.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -128,8 +124,6 @@ Sellised hääletusviisid nagu Ettepanek ja Valik võimaldavad sul vastusevaliku
 - **Tähendus**: mida selle valiku tegemine väljendab; ja
 - **Põhjenduse küsimus**: küsimus, mida kuvatakse, kui keegi oma häält põhjendab.
 
-![](poll_type_edit_option.png)
-
 Määratle valikud nii, et osalejad saaksid neid oletamata eristada. Tähendused peaksid vastama otsustusreeglitele, mida sinu grupp tegelikult kasutab.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ Kasuta malli kõrval olevat tegevuste menüüd, et:
 - **Peida** see hääletuse alustajate eest; või
 - **Kustuta** kohandatud mall, mida enam vaja ei ole.
 
-![Grupi mallide loend, kus on avatud poliitikamuudatuse nõusolekuprotsessi tegevuste menüü](template_manage.png)
+![Grupi mallide loend, kus on avatud regati rahastamisettepaneku tegevuste menüü](template_manage.png)
 
 Vali **Kuva peidetud mallid**, et peidetud malle üle vaadata või taastada. Saad vaikemalle oma grupi jaoks peita või kohandada, kuid sa ei saa neid kustutada.
 

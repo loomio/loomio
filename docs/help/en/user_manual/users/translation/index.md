@@ -10,7 +10,7 @@ Change the language of Loomio's interface, or translate discussions, comments, a
 
 Loomio detects your browser's preferred language. To choose a different language, open **Edit profile** and select one there.
 
-![changing your preferred language](change_language.png)
+![The Language dropdown and automatic content translation checkbox on the Edit Profile page](change_language.png)
 
 <!-- translation-section: content-translation -->
 
@@ -22,7 +22,7 @@ When someone in your group writes a message in a language different from your pr
 
 The translated text replaces the original text in the discussion. Select **original** to show the original text again.
 
-![A comment translated from Spanish into English](content_translated.png)
+![A translated comment with the Original button visible](content_translated.png)
 
 Loomio uses Google Translate to translate content when you request it.
 
@@ -31,5 +31,3 @@ Loomio uses Google Translate to translate content when you request it.
 ## Automatic translation
 
 To translate discussions, comments, and proposals automatically, open **Edit profile** and turn on **Translate content to my language automatically**. Loomio translates content into the language selected in your profile.
-
-![The automatic content translation preference on the Edit Profile page](automatic_translation.png)
