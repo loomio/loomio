@@ -4,7 +4,7 @@ class PollTemplate < ApplicationRecord
   include DiscardableBy
   include HasRichText
 
-  is_rich_text on: :details
+  is_rich_text on: :details, materialize_tasks: false
 
   # Settings a template carries to the polls started from it. This single list
   # drives template files, permitted params, the serializer and the client.

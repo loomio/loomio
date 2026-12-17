@@ -2,7 +2,6 @@ import { test, expect } from '../fixtures.mjs';
 import { openPollForm } from '../helpers/polls.mjs';
 import { editor } from '../helpers/editor.mjs';
 import { box } from '../helpers/layout.mjs';
-import { commentForm } from '../helpers/threads.mjs';
 
 for (const [width, colorScheme] of [[1000, 'light'], [390, 'dark']]) {
   test(`calendar styles load on demand in the ${colorScheme} ${width}px layout`, async ({ page }, testInfo) => {
@@ -10,7 +9,7 @@ for (const [width, colorScheme] of [[1000, 'light'], [390, 'dark']]) {
     await page.emulateMedia({colorScheme});
     const calendars = [];
     page.on('request', request => {
-      if (/\/VDatePicker-[^/]+\.css/.test(request.url())) calendars.push(request.url());
+      if (/\/VDate(?:Picker|Input)-[^/]+\.css/.test(request.url())) calendars.push(request.url());
     });
 
     await page.goto('/dev/polls/test_discussion');

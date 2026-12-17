@@ -331,4 +331,41 @@ class TaskServiceTest < ActiveSupport::TestCase
     assert_equal "do the thing", task.name
     assert_equal 0, task.position
   end
+
+  test "does not materialize checklist items on poll templates, stances, or user bios, while supporting groups" do
+    checklist_md = "- [ ] Non-topical item @#{@member.username}"
+
+    poll_template = PollTemplate.create!(
+      group: @group,
+      author: @member,
+      process_name: "Checklist poll template",
+      process_subtitle: "subtitle",
+      poll_type: "proposal",
+      details_format: "md",
+      details: checklist_md
+    )
+    assert_empty poll_template.tasks
+
+    @member.update!(short_bio_format: "md", short_bio: checklist_md)
+    assert_empty @member.tasks
+
+    poll = PollService.create(
+      params: {
+        title: "Stance checklist poll",
+        poll_type: "proposal",
+        group_id: @group.id,
+        closing_at: 2.days.from_now
+      },
+      actor: @member
+    )
+    stance = poll.stances.find_by!(participant: @member)
+    stance.update!(reason_format: "md", reason: checklist_md)
+    assert_empty stance.tasks
+    assert_equal({ done: 0, total: 0 }, poll.topic.tasks_counts)
+
+    @group.update!(description_format: "md", description: checklist_md)
+    group_task = @group.tasks.sole
+    assert_nil group_task.topic_id
+    assert_equal [ @member.id ], group_task.user_ids
+  end
 end

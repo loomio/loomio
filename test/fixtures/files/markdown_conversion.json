@@ -21,7 +21,7 @@
     "name": "checked task",
     "html": "<ul data-type=\"taskList\"><li data-type=\"taskItem\" data-checked=\"true\"><p>Done</p></li></ul>",
     "markdown": "- [x] Done",
-    "server": [{"selector": "li", "text": "[x] Done"}]
+    "server": [{"selector": "li[data-type='taskItem'][data-checked='true']", "text": "Done"}]
   },
   {
     "name": "link with spaces and parentheses",

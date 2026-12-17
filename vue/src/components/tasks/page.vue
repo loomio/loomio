@@ -333,6 +333,9 @@ function editRecord(record, fallbackUrl) {
       maxWidth: 800,
       props: { comment: record.clone() }
     });
+  } else if (record.isA?.('group')) {
+    const base = record.handle ? `/${record.handle}` : `/g/${record.key}`;
+    router.push(`${base}/settings/profile`);
   } else {
     router.push(fallbackUrl);
   }

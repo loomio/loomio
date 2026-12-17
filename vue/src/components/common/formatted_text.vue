@@ -25,8 +25,14 @@ const router = useRouter();
 
 const RICH_TEXT_IMAGE_MAX_HEIGHT = 600;
 const RICH_TEXT_IMAGE_STYLE_CANDIDATE = /<img\b(?=[^>]*\bwidth\s*=)(?=[^>]*\bheight\s*=)(?![^>]*\baspect-ratio\s*:)/i;
+const TASK_RECORD_TYPES = ['group', 'discussion', 'comment', 'poll', 'outcome'];
 const htmlContent = ref(null);
 const mdContent = ref(null);
+
+function supportsInteractiveTasks(model) {
+  if (!model || typeof model.isA !== 'function') { return true; }
+  return TASK_RECORD_TYPES.some(type => model.isA(type));
+}
 
 const content = computed(() => {
   if (props.model.translationId) {
@@ -66,6 +72,7 @@ function applyImagePlaceholderStyles() {
 
 function enhanceTaskCheckboxes(root) {
   if (!root) { return; }
+  const interactive = supportsInteractiveTasks(props.model);
 
   root.querySelectorAll('li[data-type="taskItem"]').forEach(li => {
     const dismissed = li.getAttribute('data-dismissed') === 'true';
@@ -84,6 +91,7 @@ function enhanceTaskCheckboxes(root) {
       li.prepend(button);
     }
 
+    button.disabled = !interactive;
     button.setAttribute('aria-checked', dismissed ? 'mixed' : (checked ? 'true' : 'false'));
   });
 }
@@ -133,7 +141,7 @@ function onClick(e) {
     }
   }
 
-  if (target && !target.classList.contains('task-item-busy')) {
+  if (target && !target.classList.contains('task-item-busy') && supportsInteractiveTasks(props.model)) {
     e.preventDefault();
     const root = format.value === 'md' ? mdContent.value : htmlContent.value;
     const allItems = root ? [...root.querySelectorAll('li[data-type="taskItem"]')] : [];
@@ -486,7 +494,10 @@ div.lmo-markdown-wrapper(@click="onClick" @copy="onCopy")
 .lmo-markdown-wrapper ul[data-type=taskList] li[data-dismissed=true] > .lmo-task-checkbox::before {
   content: "–";
 }
-.lmo-markdown-wrapper ul[data-type=taskList] li > .lmo-task-checkbox:hover {
+.lmo-markdown-wrapper ul[data-type=taskList] li > .lmo-task-checkbox:disabled {
+  cursor: default;
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li > .lmo-task-checkbox:hover:not(:disabled) {
   border-color: rgba(var(--v-theme-primary), 0.4);
 }
 .lmo-markdown-wrapper ul[data-type=taskList] li.task-item-busy > .lmo-task-checkbox {
