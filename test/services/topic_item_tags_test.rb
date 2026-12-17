@@ -402,6 +402,29 @@ class TopicItemTagsTest < ActiveSupport::TestCase
     end
   end
 
+  test 'creating a tagged discussion and updating item tags publish live updates asynchronously' do
+    clear_enqueued_jobs
+    discussion = nil
+
+    MessageChannelService.stub(:publish_topic_models, ->(*, **) { flunk 'published synchronously in request' }) do
+      discussion = DiscussionService.create(
+        params: { title: 'Tagged nomination', group_id: @topic.group_id, tags: ['Nominations'] },
+        actor: @admin
+      )
+    end
+
+    created_item = discussion.created_topic_item
+    live_update_jobs = enqueued_jobs.select { |job| job['job_class'] == 'PublishLiveUpdateTopicItemWorker' }
+    assert_equal [[created_item.id]], live_update_jobs.map { |job| job['arguments'] }
+
+    clear_enqueued_jobs
+    MessageChannelService.stub(:publish_topic_models, ->(*, **) { flunk 'published synchronously on tag update' }) do
+      assert_enqueued_with(job: PublishLiveUpdateTopicItemWorker, args: [created_item.id]) do
+        TopicItemService.update_tags(topic_item: created_item, tags: ['Nominations', 'Board'], actor: @admin)
+      end
+    end
+  end
+
   private
 
   def tag(item, tags, actor = @author)

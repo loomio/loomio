@@ -52,7 +52,7 @@ module HasItemTags
     validate :item_tags_are_supported
     after_save :refresh_item_tags, if: -> { saved_change_to_tags? || (tags.any? && saved_change_to_topic_id?) }
     after_destroy :refresh_item_tags, if: -> { tags.any? && !destroyed_with_topic? }
-    after_save_commit :publish_item_tag_changes, if: :saved_change_to_tags?
+    after_update_commit :publish_item_tag_changes, if: :saved_change_to_tags?
     after_commit :enqueue_item_tag_index_update, on: [:create, :update, :destroy],
       if: -> { taggable? && (destroyed? || saved_change_to_tags? || (tags.any? && saved_change_to_topic_id?)) }
   end
@@ -94,7 +94,10 @@ module HasItemTags
     ReindexSearchDocumentWorker.perform_later(itemable_type, itemable_id)
   end
 
+  # Broadcast tag updates in a background job so topics with many guests never
+  # block or time out the request. Newly created taggable items already queue
+  # PublishLiveUpdateTopicItemWorker via TopicItems::Publish::LiveUpdate.
   def publish_item_tag_changes
-    MessageChannelService.publish_topic_models([self], topic: topic, group_id: topic.group_id)
+    PublishLiveUpdateTopicItemWorker.perform_later(id)
   end
 end

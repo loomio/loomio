@@ -73,16 +73,10 @@ class ReactionService
   end
   private_class_method :publish_notification
 
-  # Reactions are records, not timeline items. Publish the changed reaction
-  # directly to the same group and guest channels previously reached through a
-  # notification-only topic_item.
+  # Reactions are records, not timeline items. Queue the broadcast so topics
+  # with many guests never slow down or time out the reaction request.
   def self.publish_reaction(reaction)
-    MessageChannelService.publish_models([ reaction ], group_id: reaction.group_id) if reaction.group_id
-
-    topic = reaction.reactable.topic if reaction.reactable.respond_to?(:topic)
-    topic&.guests&.find_each do |user|
-      MessageChannelService.publish_models([ reaction ], user_id: user.id)
-    end
+    MessageChannelService.publish_topic_model(reaction)
   end
   private_class_method :publish_reaction
 end

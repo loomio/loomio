@@ -164,20 +164,34 @@ class TaskServiceTest < ActiveSupport::TestCase
     assert_includes @discussion.reload.description, "- [-] Cancel md"
   end
 
-  test "checklist updates are published to the group and current guests of group and direct topics" do
+  test "checklist updates are published asynchronously to the group and current guests of group and direct topics" do
     [topics(:discussion_topic), topics(:direct_topic)].each do |topic|
       record = topic.topicable
       record.update!(description: "<ul data-type='taskList'><li data-type='taskItem' data-checked='false'><p>Item</p></li></ul>")
-      publications = []
-      publish = lambda do |models, group_id: nil, user_id: nil|
-        publications << { models: models, group_id: group_id, user_id: user_id }
-      end
+      clear_enqueued_jobs
 
-      MessageChannelService.stub(:publish_models, publish) do
+      MessageChannelService.stub(:publish_serialized_records, ->(*, **) { flunk "published synchronously in request" }) do
         TaskService.update_done(record.tasks.sole, record.author, true)
       end
 
-      record_publications, topic_publications = publications.partition { |publication| publication[:models] == [record] }
+      queued_args = enqueued_jobs
+        .select { |job| job["job_class"] == "PublishTopicModelWorker" }
+        .map { |job| job["arguments"] }
+      assert_equal [[record.class.name, record.id], ["Topic", topic.id]], queued_args
+
+      publications_by_class = Hash.new { |hash, key| hash[key] = [] }
+      queued_args.each do |class_name, id|
+        publish = lambda do |data, group_id: nil, user_id: nil, topic_id: nil|
+          publications_by_class[class_name] << { data: data.deep_stringify_keys, group_id: group_id, user_id: user_id }
+        end
+
+        MessageChannelService.stub(:publish_serialized_records, publish) do
+          PublishTopicModelWorker.perform_now(class_name, id)
+        end
+      end
+
+      record_publications = publications_by_class.fetch(record.class.name)
+      topic_publications = publications_by_class.fetch("Topic")
       assert_equal topic.group_id ? [topic.group_id] : [], record_publications.filter_map { |publication| publication[:group_id] }
       assert_equal topic.group_id ? [topic.group_id] : [], topic_publications.filter_map { |publication| publication[:group_id] }
       guest_fixtures = %i[guest_quiet guest_normal guest_admin_normal guest_loud]
@@ -190,7 +204,8 @@ class TaskServiceTest < ActiveSupport::TestCase
       guest_ids = guest_fixtures.map { |fixture| users(fixture).id }
       assert_equal guest_ids.sort, record_publications.filter_map { |publication| publication[:user_id] }.sort
       assert_equal guest_ids.sort, topic_publications.filter_map { |publication| publication[:user_id] }.sort
-      assert topic_publications.all? { |publication| publication[:models] == [topic] }
+      assert record_publications.all? { |publication| publication[:data].fetch("discussions").map { |d| d["id"] } == [record.id] }
+      assert topic_publications.all? { |publication| publication[:data].fetch("topics").map { |t| t["id"] } == [topic.id] }
     end
   end
 
