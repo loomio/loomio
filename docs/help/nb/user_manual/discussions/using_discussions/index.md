@@ -4,7 +4,7 @@ sections:
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -23,7 +23,7 @@ generated:
   thread-anatomy: ba35af16ef0daf04
   discussion-context: 77f890507f029011
   notify-people-about-context-changes: 8769cfab89f4676b
-  navigation: 6172fd7d78ddd43c
+  navigation: 9ab41188b467d4f2
   notifications-and-members: f82da9e3c7177f9b
   email-notifications-for-this-thread: c8eed2fdc3b70fef
   invite-people: feb1c559bd382c92
@@ -41,9 +41,9 @@ title: Bruke tråder
 title_source: 99e2d1eb313f35c4
 title_generated: 0ad7ee2298464598
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -102,13 +102,13 @@ Tråden registrerer at du har redigert konteksten, og personene du varsler, mott
 
 **Hopp til** i høyre sidefelt hjelper deg å navigere i en tråd:
 
-- **Start** går til diskusjonskonteksten.
+- Trådtittelen øverst går til diskusjonskonteksten, etterfulgt av `H1`–`H3`-overskrifter fra konteksten.
+- Milepællenker går direkte til festede kommentarer, avstemninger og konklusjoner.
 - **Nytt for deg** vises når tråden har ulest aktivitet.
 - **Siste** vises når det finnes nyere aktivitet utover elementene som er lastet inn.
-- Milepællenker går direkte til viktige kommentarer, avstemninger og konklusjoner.
-- **Slutt** går til det siste elementet i tråden.
+- **Legg til en kommentar** og **Start en avstemning** går til skrivefeltet nederst i tråden.
 
-Kommentarer med en H2- eller H3-overskrift, avstemninger og forslag vises automatisk som milepællenker. Velg en milepæl for å gå til den.
+Kommentarer med en `H1`–`H3`-overskrift, avstemninger og forslag vises automatisk som milepællenker. Velg et hvilket som helst element i **Hopp til** for å gå direkte til det.
 
 ![](thread_timeline_1.png)
 

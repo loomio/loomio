@@ -391,6 +391,7 @@ he:
     unread: לא נקרא
     discussion: דִיוּן
     user_guide: מדריך למשתמש
+    people: אנשים
   merge_accounts:
     modal:
       title: מיזוג חשבונות
@@ -3610,3 +3611,16 @@ he:
     external_events_count: "%{count} אירועים"
     open_external_event: פתיחת קישור לאירוע
     external_source: יומן חיצוני
+  mention_suggestions:
+    this_thread: שרשור זה
+    top_of_thread: ראש השרשור
+    this_group: קבוצה זו
+    top_of_group: ראש הקבוצה
+    filter_places: סינון כותרות, סקרים, תגובות
+    filter_headings: סינון כותרות
+    headings: כותרות
+    polls_and_pinned: סקרים ונעוצים
+    comments: תגובות
+    back: חזרה
+    notify: שליחת התראה
+    link_to: קישור אל

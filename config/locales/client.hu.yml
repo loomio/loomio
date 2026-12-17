@@ -393,6 +393,7 @@ hu:
     unread: Nem olvasott
     discussion: Beszélgetés
     user_guide: Felhasználói útmutató
+    people: Emberek
   merge_accounts:
     modal:
       title: Fiókok egyesítése
@@ -3602,3 +3603,16 @@ hu:
     external_events_count: "%{count} esemény"
     open_external_event: Esemény linkjének megnyitása
     external_source: Külső naptár
+  mention_suggestions:
+    this_thread: Ez a szál
+    top_of_thread: A szál eleje
+    this_group: Ez a csoport
+    top_of_group: A csoport eleje
+    filter_places: Címsorok, szavazások, hozzászólások szűrése
+    filter_headings: Címsorok szűrése
+    headings: Címsorok
+    polls_and_pinned: Szavazások és kitűzöttek
+    comments: Hozzászólások
+    back: Vissza
+    notify: Értesítés
+    link_to: Hivatkozás

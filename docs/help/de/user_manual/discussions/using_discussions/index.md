@@ -1,16 +1,16 @@
 ---
 title: Threads verwenden
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: 5302592763ea38fe
   discussion-context: a64c3c1dffe6ed64
   notify-people-about-context-changes: 674e02788a3136cf
-  navigation: b393bfed65886bf0
+  navigation: b6900f7747d5bf3f
   notifications-and-members: 8d9a331d4f0d259d
   email-notifications-for-this-thread: c395bd09a0defc7e
   invite-people: f579b659a5f98d42
@@ -104,13 +104,13 @@ Der Thread hält fest, dass du den Kontext bearbeitet hast, und die Personen, di
 
 Der Bereich **Springen zu** in der rechten Seitenleiste hilft dir, dich durch einen Thread zu bewegen:
 
-- **Start** führt zum Kontext der Diskussion.
+- Der Thread-Titel ganz oben führt zum Kontext der Diskussion, gefolgt von `H1`–`H3`-Überschriften aus dem Kontext.
+- Meilenstein-Links führen direkt zu angehefteten Kommentaren, Abstimmungen und Fazits.
 - **Neu für dich** erscheint, wenn der Thread ungelesene Aktivitäten enthält.
 - **Letzte** erscheint, wenn neuere Aktivitäten als die geladenen Einträge verfügbar sind.
-- Meilenstein-Links führen direkt zu wichtigen Kommentaren, Abstimmungen und Fazits.
-- **Ende** führt zum neuesten Eintrag im Thread.
+- **Einen Kommentar hinzufügen** und **Jetzt abstimmen** führen direkt zum Eingabefeld am Ende des Threads.
 
-Kommentare mit einer H2- oder H3-Überschrift, Abstimmungen und Vorschläge erscheinen automatisch als Meilenstein-Links. Wähle einen Meilenstein, um direkt dorthin zu gelangen.
+Kommentare mit einer `H1`–`H3`-Überschrift, Abstimmungen und Vorschläge erscheinen automatisch als Meilenstein-Links. Wähle einen beliebigen Eintrag unter **Springen zu**, um direkt dorthin zu gelangen.
 
 ![](thread_timeline_1.png)
 

@@ -1,16 +1,16 @@
 ---
 title: שימוש בשרשורים
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: 53a8f320836269d3
   discussion-context: 6e5cf0716544c9ce
   notify-people-about-context-changes: 6ee1915b5ad8bd9d
-  navigation: 0e0fb46d2d3fbc0b
+  navigation: 1506d0c5c4ea33bc
   notifications-and-members: bfc2f637fc77d362
   email-notifications-for-this-thread: 878b841f34d552b4
   invite-people: ab7270eb11cb30f2
@@ -104,13 +104,13 @@ needs_review:
 
 האזור **קפיצה אל** בסרגל הצד הימני מאפשר לעבור בין חלקי השרשור:
 
-- **התחלה** מובילה להקשר הדיון.
+- כותרת השרשור בראש הרשימה מובילה להקשר הדיון, ואחריה מופיעות כותרות `H1`–`H3` מתוך ההקשר.
+- קישורים לאבני דרך מובילים ישירות לתגובות מוצמדות, לסקרים ולמסקנות.
 - **חדש לך** מופיע כשיש בשרשור פעילות שטרם נקראה.
 - **אחרונים** מופיע כשיש פעילות חדשה יותר מעבר לפריטים שנטענו.
-- קישורים לאבני דרך מובילים ישירות לתגובות חשובות, לסקרים ולמסקנות.
-- **סוֹף** מוביל לפריט האחרון בשרשור.
+- **הוסף תגובה** ו-**התחל הצבעה** מובילים לתיבת הכתיבה שבתחתית השרשור.
 
-תגובות הכוללות כותרת H2 או H3, סקרים והצעות מופיעים אוטומטית כקישורים לאבני דרך. ניתן לבחור כל אבן דרך כדי לעבור אליה.
+תגובות הכוללות כותרת `H1`–`H3`, סקרים והצעות מופיעים אוטומטית כקישורים לאבני דרך. ניתן לבחור כל פריט תחת **קפיצה אל** כדי לעבור אליו ישירות.
 
 ![](thread_timeline_1.png)
 

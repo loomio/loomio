@@ -397,6 +397,7 @@ de:
     unread: Ungelesen
     discussion: Diskussion
     user_guide: Benutzerhandbuch
+    people: Personen
   merge_accounts:
     modal:
       title: Benutzerkonten zusammenführen
@@ -3626,3 +3627,16 @@ de:
     external_events_count: "%{count} Termine"
     open_external_event: Termin-Link öffnen
     external_source: Externer Kalender
+  mention_suggestions:
+    this_thread: Dieser Thread
+    top_of_thread: Anfang des Threads
+    this_group: Diese Gruppe
+    top_of_group: Anfang der Gruppe
+    filter_places: Überschriften, Abstimmungen, Kommentare filtern
+    filter_headings: Überschriften filtern
+    headings: Überschriften
+    polls_and_pinned: Abstimmungen und Angepinntes
+    comments: Kommentare
+    back: Zurück
+    notify: Benachrichtigen
+    link_to: Verlinken

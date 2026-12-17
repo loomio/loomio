@@ -391,6 +391,7 @@ nl_NL:
     unread: Ongelezen
     discussion: Discussie
     user_guide: Gebruikershandleiding
+    people: Mensen
   merge_accounts:
     modal:
       title: Accounts samenvoegen
@@ -3618,3 +3619,16 @@ nl_NL:
     external_events_count: "%{count} evenementen"
     open_external_event: Open evenementlink
     external_source: Externe agenda
+  mention_suggestions:
+    this_thread: Deze thread
+    top_of_thread: Bovenaan thread
+    this_group: Deze groep
+    top_of_group: Bovenaan groep
+    filter_places: Filter koppen, peilingen, reacties
+    filter_headings: Filter koppen
+    headings: Koppen
+    polls_and_pinned: Peilingen en vastgezet
+    comments: Reacties
+    back: Terug
+    notify: Melding sturen
+    link_to: Link naar

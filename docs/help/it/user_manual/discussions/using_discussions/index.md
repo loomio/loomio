@@ -1,16 +1,16 @@
 ---
 title: Usare le discussioni
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: 34d801abb014d8ac
   discussion-context: f28f290de626f41e
   notify-people-about-context-changes: a869406e0f1b1c98
-  navigation: '05791ea0ec4a5cc5'
+  navigation: 67f84df48a26321a
   notifications-and-members: 79e72dfcbfb7514f
   email-notifications-for-this-thread: d6a62ee58b40b114
   invite-people: 128965ac81713f27
@@ -102,13 +102,13 @@ La conversazione registra che hai modificato il contesto e le persone a cui invi
 
 La sezione **Vai a** nella barra laterale destra ti aiuta a spostarti all'interno di una conversazione:
 
-- **Inizio** porta al contesto della discussione.
+- Il titolo della conversazione in alto porta al contesto della discussione, seguito dai titoli `H1`–`H3` del contesto.
+- I collegamenti ai punti salienti portano direttamente ai commenti fissati in alto, ai sondaggi e alle conclusioni.
 - **Nuovo per te** appare quando la conversazione contiene attività che non hai letto.
 - **Più recente** appare quando sono disponibili attività più recenti rispetto agli elementi caricati.
-- I collegamenti ai punti salienti portano direttamente a commenti importanti, sondaggi e conclusioni.
-- **Fine** porta all'ultimo elemento della conversazione.
+- **Aggiungi un commento** e **Inizia una votazione** portano all'editor in fondo alla conversazione.
 
-I commenti con un titolo H2 o H3, i sondaggi e le proposte appaiono automaticamente come collegamenti ai punti salienti. Seleziona un punto saliente per raggiungerlo direttamente.
+I commenti con un titolo `H1`–`H3`, i sondaggi e le proposte appaiono automaticamente come collegamenti ai punti salienti. Seleziona qualsiasi elemento in **Vai a** per spostarti direttamente su di esso.
 
 ![](thread_timeline_1.png)
 

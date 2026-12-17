@@ -46,6 +46,24 @@ Check the sharing permissions of any external document so participants can open 
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Linking to threads, headings, and groups
+
+Type **@** anywhere in the editor to link directly to another thread, a specific place within a thread, or a group page without notifying anyone.
+
+Start typing a thread title or group name after **@**, then select it from the list.
+
+![Typing @ to search threads and groups to link in the editor](format_at_link_list.png)
+
+A second step lets you choose the top of the thread or group, or narrow the link to a heading, poll, pinned item, or comment.
+
+![Choosing a heading, poll, or comment inside a selected thread](format_at_link_targets.png)
+
+- Linking to a thread or group inserts a standard link and does not send notifications.
+- Only threads and groups in the same organization that you can view appear in the list. On a direct thread, only places within that thread appear.
+- Linking does not grant access to people who cannot already view the destination thread or group.
+
 <!-- translation-section: insert-emoji -->
 
 ## Insert emoji
@@ -58,9 +76,9 @@ Select the smiley icon to pick an emoji.
 
 ## Headings
 
-Use **Heading 1**, **Heading 2**, and **Heading 3** to structure long discussions or comments.
+Use **Heading 1**, **Heading 2**, and **Heading 3** to structure long discussions, group descriptions, or comments.
 
-Comments that include a **Heading 2** or **Heading 3** are automatically added to the thread's **Jump to** list.
+`H1`–`H3` headings in a thread's context appear directly in the **Jump to** sidebar, and comments that include an `H1`–`H3` heading are automatically added to **Jump to** as milestone links. You can also link directly to any heading in a thread or group description by typing **@**.
 
 ![](format_heading.png)
 

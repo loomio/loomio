@@ -1,15 +1,15 @@
 ---
 title: Comentarios
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -23,7 +23,7 @@ generated:
   introduction: 075a41d19d463dbc
   reading-comments: 86d1a83afab2bbc2
   writing-a-comment: 43b15cc80292e91b
-  mentioning-people: 406a25cf4e02ef86
+  mentioning-people: a9a260327f270998
   replying-to-a-comment: c85a6ecf0fc4146a
   reactions: 99db7092e0ff2156
   translating-comments: 6233914bdb3233e2
@@ -80,6 +80,8 @@ Para notificar a todas las personas del grupo, escribe **@**, empieza a escribir
 ![Oatmilk Cooperative seleccionado como mención al grupo](../notifying_people/mentioning_group_2.png)
 
 Mencionar a alguien no le da acceso al hilo. Usa **Invitar personas** en la barra lateral del hilo si esa persona aún no es miembro del hilo.
+
+También puedes escribir **@** para enlazar directamente a un hilo, encabezado, comentario o grupo sin notificar a nadie. Consulta [Enlazar a hilos, encabezados y grupos](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

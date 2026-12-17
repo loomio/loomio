@@ -4,7 +4,7 @@ sections:
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -23,7 +23,7 @@ generated:
   thread-anatomy: 8c6eefa4264bc6ee
   discussion-context: a75e0de603926b10
   notify-people-about-context-changes: 21e5b4de2a032838
-  navigation: e46fec8ffdcd943d
+  navigation: 8c14b1ab4cb47c5f
   notifications-and-members: c464268077bf68bb
   email-notifications-for-this-thread: cb22ed53f068441f
   invite-people: eab434b227576932
@@ -41,13 +41,13 @@ title: Brug af tråde
 title_source: 99e2d1eb313f35c4
 title_generated: ed5f8eb33af21be4
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 needs_review:
   thread-settings-and-display: use "Valg" instead of "Vælge" for "Choose"
   markdown: check the interface label "**Enig**" for "**Agree**"
   pin-or-unpin-a-thread: use "fastgør" instead of "pin" for "pin"
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -106,13 +106,13 @@ Tråden registrerer, at du har redigeret konteksten, og de personer, du giver be
 
 Sektionen **Gå til** i højre sidepanel hjælper dig med at navigere i en tråd:
 
-- **Start** går til diskussionens kontekst.
+- Trådtitlen øverst går til diskussionens kontekst, efterfulgt af `H1`–`H3`-overskrifter fra konteksten.
+- Links til milepæle går direkte til fastgjorte kommentarer, afstemninger og konklusioner.
 - **Ny for dig** vises, når tråden har ulæst aktivitet.
 - **Seneste** vises, når der er nyere aktivitet ud over de indlæste elementer.
-- Links til milepæle går direkte til vigtige kommentarer, afstemninger og konklusioner.
-- **Ende** går til det seneste element i tråden.
+- **Tilføj en kommentar** og **Start en afstemning** går til skrivefeltet nederst i tråden.
 
-Kommentarer med en H2- eller H3-overskrift, afstemninger og forslag vises automatisk som links til milepæle. Vælg en milepæl for at gå til den.
+Kommentarer med en `H1`–`H3`-overskrift, afstemninger og forslag vises automatisk som links til milepæle. Vælg et hvilket som helst element i **Gå til** for at gå direkte til det.
 
 ![](thread_timeline_1.png)
 

@@ -1,15 +1,15 @@
 ---
 title: Hozzászólások
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -23,7 +23,7 @@ generated:
   introduction: 0301747d2dda9036
   reading-comments: 402c2c5346613cbc
   writing-a-comment: 2b5887cf8e875cbc
-  mentioning-people: 46b92a037627998b
+  mentioning-people: c789a384c47d645a
   replying-to-a-comment: dcde2414a92c1b8a
   reactions: b76dc1c50c8f7ee6
   translating-comments: d6fe3787c8b6639a
@@ -80,6 +80,8 @@ A csoport összes tagjának értesítéséhez írd be a **@** jelet, kezdd el be
 ![Az Oatmilk Cooperative kiválasztva csoportemlítésként](../notifying_people/mentioning_group_2.png)
 
 Az említés nem ad hozzáférést a szálhoz. Ha az illető még nem tagja a szálnak, használd a szál oldalsávjában a **Hívj meg embereket** lehetőséget.
+
+A **@** jel beírásával közvetlenül is hivatkozhatsz egy szálra, címsorra, hozzászólásra vagy csoportra anélkül, hogy bárkit értesítenél. Lásd: [Hivatkozás szálakra, címsorokra és csoportokra](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

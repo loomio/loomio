@@ -391,6 +391,7 @@ sv:
     unread: Oläst
     discussion: Diskussion
     user_guide: Användarhandbok
+    people: Personer
   merge_accounts:
     modal:
       title: Slå samman konton
@@ -3599,3 +3600,16 @@ sv:
     external_events_count: "%{count} händelser"
     open_external_event: Öppna händelselänk
     external_source: Extern kalender
+  mention_suggestions:
+    this_thread: Denna tråd
+    top_of_thread: Överst i tråden
+    this_group: Denna grupp
+    top_of_group: Överst i gruppen
+    filter_places: Filtrera rubriker, omröstningar, kommentarer
+    filter_headings: Filtrera rubriker
+    headings: Rubriker
+    polls_and_pinned: Omröstningar och fästa
+    comments: Kommentarer
+    back: Tillbaka
+    notify: Meddela
+    link_to: Länka till

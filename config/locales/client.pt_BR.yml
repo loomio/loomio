@@ -399,6 +399,7 @@ pt_BR:
     unread: Não lido
     discussion: Discussão
     user_guide: Guia do usuário
+    people: Pessoas
   merge_accounts:
     modal:
       title: Mesclar contas
@@ -3636,3 +3637,16 @@ pt_BR:
     external_events_count: "%{count} eventos"
     open_external_event: Abrir link do evento
     external_source: Calendário externo
+  mention_suggestions:
+    this_thread: Esta conversa
+    top_of_thread: Início da conversa
+    this_group: Este grupo
+    top_of_group: Início do grupo
+    filter_places: Filtrar títulos, enquetes, comentários
+    filter_headings: Filtrar títulos
+    headings: Títulos
+    polls_and_pinned: Enquetes e fixados
+    comments: Comentários
+    back: Voltar
+    notify: Notificar
+    link_to: Link para

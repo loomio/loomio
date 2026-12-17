@@ -4,7 +4,7 @@ sections:
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -23,7 +23,7 @@ generated:
   thread-anatomy: 91b3c3deb389db5a
   discussion-context: c4c628123d5405b3
   notify-people-about-context-changes: 503c2a437961aa7d
-  navigation: 81d75a3224e6a335
+  navigation: 6dd3937167172e5c
   notifications-and-members: 944047d79bf864cc
   email-notifications-for-this-thread: 70da3da7083fc72c
   invite-people: 9ab0cb1c63acc562
@@ -41,9 +41,9 @@ title: Ús dels fils
 title_source: 99e2d1eb313f35c4
 title_generated: ef30c710f7212e21
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**D'acord**" for "**Agree**"
@@ -104,13 +104,13 @@ El fil registra que has editat el context i les persones a qui ho notifiques reb
 
 La secció **Salta a** de la barra lateral dreta t'ajuda a moure't pel fil:
 
-- **Inici** et porta al context de la discussió.
+- El títol del fil a la part superior et porta al context de la discussió, seguit dels encapçalaments `H1`–`H3` del context.
+- Els enllaços a les fites et porten directament als comentaris fixats, les enquestes i les conclusions.
 - **Nou per a tu** apareix quan el fil té activitat que no has llegit.
 - **Últim** apareix quan hi ha activitat més recent més enllà dels elements carregats.
-- Els enllaços a les fites et porten directament als comentaris, les enquestes i les conclusions importants.
-- **Final** et porta a l'últim element del fil.
+- **Afegeix un comentari** i **Inicia una votació** et porten a l'editor a la part inferior del fil.
 
-Els comentaris amb un encapçalament H2 o H3, les enquestes i les propostes apareixen automàticament com a enllaços a fites. Selecciona qualsevol fita per anar-hi.
+Els comentaris amb un encapçalament `H1`–`H3`, les enquestes i les propostes apareixen automàticament com a enllaços a fites. Selecciona qualsevol element a **Salta a** per anar-hi directament.
 
 ![](thread_timeline_1.png)
 

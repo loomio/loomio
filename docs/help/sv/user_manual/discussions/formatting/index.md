@@ -6,7 +6,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -20,6 +20,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: 7d563f4e71a5af16
   attach-file: 42114fdbd4cdd809
@@ -27,7 +28,7 @@ generated:
   insert-image: 256a0f14184c8d49
   insert-link: 1eeaa1cc95807390
   insert-emoji: 31e630139c45594c
-  headings: b69df15054b7b0c1
+  headings: 20792837f6e71697
   bold-italicize-strikethrough: a695d66979cea78e
   list: e92adc0c1b474905
   numbered-list: b92f2349be72f70b
@@ -41,13 +42,14 @@ generated:
   add-table: 27e0aecc9c8faa63
   markdown: 1b574888998066ce
   rich-text: '08cd2a7e09ea115f'
+  linking-to-threads-and-groups: 7f4bb0cf963dbd2b
 title: Formatering
 title_source: 29d4198e41d8221a
 title_generated: d2e35a950a5463df
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -99,6 +101,24 @@ Kontrollera delningsbehörigheterna för externa dokument så att deltagarna kan
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Länka till trådar, rubriker och grupper
+
+Skriv **@** var som helst i redigeraren för att länka direkt till en annan tråd, en specifik plats i en tråd eller en gruppsida utan att skicka notiser till någon.
+
+Börja skriva en trådtitel eller ett gruppnamn efter **@** och välj sedan från listan.
+
+![Skriva @ för att söka efter trådar och grupper att länka till i redigeraren](format_at_link_list.png)
+
+I ett andra steg kan du välja toppen av tråden eller gruppen, eller begränsa länken till en rubrik, omröstning, nålat objekt eller kommentar.
+
+![Välja en rubrik, omröstning eller kommentar i en vald tråd](format_at_link_targets.png)
+
+- Att länka till en tråd eller grupp infogar en vanlig länk och skickar inga notiser.
+- Endast trådar och grupper i samma organisation som du kan visa visas i listan. I en direkt tråd visas bara platser inom den tråden.
+- Att länka ger inte åtkomst till personer som inte redan kan visa måltråden eller målgruppen.
+
 <!-- translation-section: insert-emoji -->
 
 ## Infoga emoji
@@ -111,9 +131,9 @@ Välj ikonen med ett leende ansikte för att välja en emoji.
 
 ## Rubriker
 
-Använd **Rubrik 1**, **Rubrik 2** och **Rubrik 3** för att strukturera långa diskussioner eller kommentarer.
+Använd **Rubrik 1**, **Rubrik 2** och **Rubrik 3** för att strukturera långa diskussioner, gruppbeskrivningar eller kommentarer.
 
-Kommentarer som innehåller en **Rubrik 2** eller **Rubrik 3** läggs automatiskt till i trådens **Hoppa till**-lista.
+`H1`–`H3`-rubriker i en tråds kontext visas direkt i sidopanelen **Hoppa till**, och kommentarer som innehåller en `H1`–`H3`-rubrik läggs automatiskt till i **Hoppa till** som milstolpslänkar. Du kan också länka direkt till valfri rubrik i en tråd eller gruppbeskrivning genom att skriva **@**.
 
 ![](format_heading.png)
 

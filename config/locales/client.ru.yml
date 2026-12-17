@@ -391,6 +391,7 @@ ru:
     unread: Непрочитано
     discussion: Обсуждение
     user_guide: Руководство пользователя
+    people: Люди
   merge_accounts:
     modal:
       title: Объединить аккаунты
@@ -3591,3 +3592,16 @@ ru:
     external_events_count: 'Событий: %{count}'
     open_external_event: Открыть ссылку на событие
     external_source: Внешний календарь
+  mention_suggestions:
+    this_thread: Эта ветка
+    top_of_thread: Начало ветки
+    this_group: Эта группа
+    top_of_group: Начало группы
+    filter_places: Фильтр заголовков, опросов, комментариев
+    filter_headings: Фильтр заголовков
+    headings: Заголовки
+    polls_and_pinned: Опросы и закреплённые
+    comments: Комментарии
+    back: Назад
+    notify: Уведомить
+    link_to: Ссылка на

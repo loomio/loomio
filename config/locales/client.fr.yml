@@ -399,6 +399,7 @@ fr:
     unread: Non lu
     discussion: Discussion
     user_guide: Guide de l'utilisateur
+    people: Personnes
   merge_accounts:
     modal:
       title: Fusionner les comptes
@@ -3636,3 +3637,16 @@ fr:
     external_events_count: "%{count} événements"
     open_external_event: Ouvrir le lien de l'événement
     external_source: Calendrier externe
+  mention_suggestions:
+    this_thread: Ce fil
+    top_of_thread: Haut du fil
+    this_group: Ce groupe
+    top_of_group: Haut du groupe
+    filter_places: Filtrer titres, sondages, commentaires
+    filter_headings: Filtrer les titres
+    headings: Titres
+    polls_and_pinned: Sondages et épinglés
+    comments: Commentaires
+    back: Retour
+    notify: Notifier
+    link_to: Lier à

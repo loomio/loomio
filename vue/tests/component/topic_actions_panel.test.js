@@ -65,8 +65,35 @@ describe('thread action panels', () => {
     expect(wrapper.find('textarea').element.value).toBe('Draft to keep');
     expect(wrapper.find('#topic-1-comment-panel').isVisible()).toBe(true);
     expect(wrapper.find('#topic-1-poll-panel').isVisible()).toBe(false);
-    expect(mocks.scroll).toHaveBeenCalledTimes(2);
-    expect(mocks.scroll).toHaveBeenLastCalledWith('#add-comment', 72);
+    expect(mocks.scroll).not.toHaveBeenCalled();
+  });
+
+  it('preserves panel height across tab switch and template selection to avoid scroll clamping', async () => {
+    mountPanel();
+    const commentPanel = wrapper.find('#topic-1-comment-panel').element;
+    Object.defineProperty(commentPanel, 'offsetHeight', {value: 220, configurable: true});
+
+    await selectTab('add-poll');
+    const pollForm = wrapper.find('.poll-common-start-form').element;
+    expect(pollForm.style.minHeight).toBe('220px');
+
+    Object.defineProperty(pollForm, 'offsetHeight', {value: 360, configurable: true});
+    const raf = vi.spyOn(window, 'requestAnimationFrame').mockImplementation(cb => {
+      cb();
+      return 1;
+    });
+    try {
+      wrapper.findComponent({name: 'PollCommonChooseTemplateWrapper'}).vm.$emit('setPoll', {id: null, title: 'Proposal'});
+      await wrapper.vm.$nextTick();
+      expect(pollForm.style.minHeight).toBe('360px');
+      expect(mocks.scroll).toHaveBeenCalledWith('#add-comment');
+    } finally {
+      raf.mockRestore();
+    }
+
+    wrapper.findComponent({name: 'PollCommonForm'}).vm.$emit('setPoll', null);
+    await wrapper.vm.$nextTick();
+    expect(pollForm.style.minHeight).toBe('220px');
   });
 
   it('retains a selected vote template when returning to its tab', async () => {
@@ -87,6 +114,20 @@ describe('thread action panels', () => {
     expect(wrapper.find('textarea').exists()).toBe(false);
     await selectTab('add-comment');
     expect(wrapper.find('textarea').isVisible()).toBe(true);
+  });
+
+  it('switches tabs from #start-vote and #add-comment hashes without clobbering on heading hashes', async () => {
+    mocks.route.hash = '#start-vote';
+    mountPanel();
+    expect(wrapper.find('#topic-1-poll-panel').isVisible()).toBe(true);
+
+    mocks.route.hash = '#overview';
+    await wrapper.vm.$nextTick();
+    expect(wrapper.find('#topic-1-poll-panel').isVisible()).toBe(true);
+
+    mocks.route.hash = '#add-comment';
+    await wrapper.vm.$nextTick();
+    expect(wrapper.find('#topic-1-comment-panel').isVisible()).toBe(true);
   });
 
   it('does not expose either form when the reader cannot comment', () => {

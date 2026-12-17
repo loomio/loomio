@@ -275,6 +275,19 @@ en:
     nobody_will_be_notified: Nobody will be notified
     one_person_will_be_notified: 1 person will be notified
     x_people_will_be_notified: "%{count} people will be notified"
+  mention_suggestions:
+    notify: Notify
+    link_to: Link to
+    this_thread: This thread
+    top_of_thread: Top of thread
+    this_group: This group
+    top_of_group: Top of group
+    filter_places: Filter headings, polls, comments
+    filter_headings: Filter headings
+    headings: Headings
+    polls_and_pinned: Polls and pinned
+    comments: Comments
+    back: Back
   common:
     commercial: Commercial
     nonprofit: Nonprofit
@@ -332,6 +345,7 @@ en:
     groups: Groups
     organization: Organization
     organizations: Organizations
+    people: People
     threads: Threads
     decisions: Decisions
     settings: Settings

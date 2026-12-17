@@ -6,7 +6,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -20,6 +20,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: d6bd67c10ea52e7c
   attach-file: 23941080d7d81f02
@@ -27,7 +28,7 @@ generated:
   insert-image: '09083651c11fdddc'
   insert-link: 2addb4b5cba4fe10
   insert-emoji: '09cc70198ca013e0'
-  headings: c84137ec47535f85
+  headings: b6d7cdb80be67ca7
   bold-italicize-strikethrough: 4827fbb596f74c8b
   list: e0a30f06a2e5629f
   numbered-list: f9a1e2304a79b696
@@ -41,13 +42,14 @@ generated:
   add-table: 9666bb8fb07bba0a
   markdown: 0c8a1b51bded88ab
   rich-text: 00ca28f743838730
+  linking-to-threads-and-groups: 8e3eb7eaf4b7f574
 title: Formatowanie
 title_source: 29d4198e41d8221a
 title_generated: 9418ea0dfaeb2912
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -99,6 +101,24 @@ Sprawdź uprawnienia udostępniania każdego zewnętrznego dokumentu, aby uczest
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Linkowanie do wątków, nagłówków i grup
+
+Wpisz **@** w dowolnym miejscu w edytorze, aby utworzyć bezpośredni link do innego wątku, konkretnego miejsca w wątku lub strony grupy bez powiadamiania kogokolwiek.
+
+Zacznij wpisywać tytuł wątku lub nazwę grupy po znaku **@**, a następnie wybierz pozycję z listy.
+
+![Wpisywanie @ w celu wyszukania wątków i grup do podlinkowania w edytorze](format_at_link_list.png)
+
+W kolejnym kroku możesz wybrać początek wątku lub grupy albo zawęzić link do nagłówka, ankiety, przypiętego elementu lub komentarza.
+
+![Wybieranie nagłówka, ankiety lub komentarza w wybranym wątku](format_at_link_targets.png)
+
+- Linkowanie do wątku lub grupy wstawia standardowy link i nie wysyła powiadomień.
+- Na liście pojawiają się tylko wątki i grupy z tej samej organizacji, do których masz dostęp. W bezpośrednim wątku pojawiają się tylko miejsca w ramach tego wątku.
+- Utworzenie linku nie nadaje dostępu osobom, które nie mogą już wyświetlać docelowego wątku ani grupy.
+
 <!-- translation-section: insert-emoji -->
 
 ## Wstaw emoji
@@ -111,9 +131,9 @@ Wybierz ikonę uśmiechniętej buźki, aby wybrać emoji.
 
 ## Nagłówki
 
-Użyj opcji **Nagłówek 1**, **Nagłówek 2** i **Nagłówek 3**, aby uporządkować długie dyskusje lub komentarze.
+Użyj opcji **Nagłówek 1**, **Nagłówek 2** i **Nagłówek 3**, aby uporządkować długie dyskusje, opisy grup lub komentarze.
 
-Komentarze zawierające **Nagłówek 2** lub **Nagłówek 3** są automatycznie dodawane do listy **Przejdź do** w wątku.
+Nagłówki `H1`–`H3` w kontekście wątku pojawiają się bezpośrednio na pasku bocznym **Przejdź do**, a komentarze zawierające nagłówek `H1`–`H3` są automatycznie dodawane do sekcji **Przejdź do** jako linki do kamieni milowych. Możesz też utworzyć bezpośredni link do dowolnego nagłówka w wątku lub opisie grupy, wpisując **@**.
 
 ![](format_heading.png)
 

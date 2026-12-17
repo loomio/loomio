@@ -4,7 +4,7 @@ sections:
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -23,7 +23,7 @@ generated:
   thread-anatomy: 2178fe00abbb77c5
   discussion-context: 8a9b94776c9b24e8
   notify-people-about-context-changes: 4ce29e4e05c4bbae
-  navigation: 1eb5231e1d61d735
+  navigation: 70b050faed6c63ba
   notifications-and-members: 50000f1262252b73
   email-notifications-for-this-thread: 737e539ec540a6ac
   invite-people: 57f81808de43fb3e
@@ -41,12 +41,12 @@ title: Använda trådar
 title_source: 99e2d1eb313f35c4
 title_generated: 566a1e9ce9df2aff
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 needs_review:
   thread-settings-and-display: use "Val" instead of "Välja" for "Choose"
   markdown: check the interface label "**Avstå**" for "**Abstain**"
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -105,13 +105,13 @@ Tråden registrerar att du redigerade kontexten, och personerna du meddelar får
 
 Avsnittet **Hoppa till** i den högra sidopanelen hjälper dig att navigera i en tråd:
 
-- **Start** går till diskussionens kontext.
+- Trådtiteln längst upp går till diskussionens kontext, följd av `H1`–`H3`-rubriker från kontexten.
+- Milstolpslänkar går direkt till fästa kommentarer, omröstningar och slutsatser.
 - **Nytt för dig** visas när tråden har oläst aktivitet.
 - **Senaste** visas när det finns nyare aktivitet utöver de inlästa inläggen.
-- Milstolpslänkar går direkt till viktiga kommentarer, omröstningar och slutsatser.
-- **Slut** går till det senaste inlägget i tråden.
+- **Lägg till en kommentar** och **Starta en omröstning** hoppar till redigeraren längst ned i tråden.
 
-Kommentarer med en H2- eller H3-rubrik, omröstningar och förslag visas automatiskt som milstolpslänkar. Välj en milstolpe för att gå till den.
+Kommentarer med en `H1`–`H3`-rubrik, omröstningar och förslag visas automatiskt som milstolpslänkar. Välj valfritt objekt i **Hoppa till** för att gå direkt till det.
 
 ![](thread_timeline_1.png)
 

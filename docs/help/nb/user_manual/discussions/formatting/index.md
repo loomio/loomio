@@ -6,7 +6,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -20,6 +20,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: a2a6ae7faba7d07a
   attach-file: d9d1fc91f1168889
@@ -27,7 +28,7 @@ generated:
   insert-image: f30e03e3ca4e1198
   insert-link: d0d2b8316793f660
   insert-emoji: c631fdcb0635d62e
-  headings: 583a55e2dd05677b
+  headings: c2cc4f74902dc412
   bold-italicize-strikethrough: 21aba84e240426e8
   list: be1f6dd3abdc1696
   numbered-list: bf38a42baa6d73f2
@@ -41,13 +42,14 @@ generated:
   add-table: 1364ef751322ed96
   markdown: 57ef4e45a1ecdd56
   rich-text: 0b3d8e9099d62dbe
+  linking-to-threads-and-groups: f4001e9c62b9de7a
 title: Formatering
 title_source: 29d4198e41d8221a
 title_generated: d2e35a950a5463df
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -99,6 +101,24 @@ Kontroller delingstillatelsene for eksterne dokumenter slik at deltakerne kan å
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Lenke til tråder, overskrifter og grupper
+
+Skriv **@** hvor som helst i redigeringsfeltet for å lenke direkte til en annen tråd, et bestemt sted i en tråd eller en gruppeside uten å varsle noen.
+
+Begynn å skrive en trådtittel eller et gruppenavn etter **@**, og velg det fra listen.
+
+![Skrive @ for å søke etter tråder og grupper å lenke til i redigeringsfeltet](format_at_link_list.png)
+
+I et nytt steg kan du velge toppen av tråden eller gruppen, eller avgrense lenken til en overskrift, en avstemning, et festet element eller en kommentar.
+
+![Velge en overskrift, en avstemning eller en kommentar i en valgt tråd](format_at_link_targets.png)
+
+- Å lenke til en tråd eller gruppe setter inn en vanlig lenke og sender ikke varsler.
+- Bare tråder og grupper i samme organisasjon som du har tilgang til å se, vises i listen. I en direktetråd vises bare steder i den tråden.
+- Lenking gir ikke tilgang til personer som ikke allerede kan se tråden eller gruppen lenken peker til.
+
 <!-- translation-section: insert-emoji -->
 
 ## Sett inn emoji
@@ -111,9 +131,9 @@ Velg smilefjesikonet for å velge en emoji.
 
 ## Overskrifter
 
-Bruk **Overskrift 1**, **Overskrift 2** og **Overskrift 3** for å strukturere lange diskusjoner eller kommentarer.
+Bruk **Overskrift 1**, **Overskrift 2** og **Overskrift 3** for å strukturere lange diskusjoner, gruppebeskrivelser eller kommentarer.
 
-Kommentarer som inneholder en **Overskrift 2** eller **Overskrift 3**, legges automatisk til i trådens **Hopp til**-liste.
+`H1`–`H3`-overskrifter i konteksten til en tråd vises direkte i **Hopp til**-sidefeltet, og kommentarer som inneholder en `H1`–`H3`-overskrift, legges automatisk til i **Hopp til** som milepælslenker. Du kan også lenke direkte til en hvilken som helst overskrift i en tråd eller gruppebeskrivelse ved å skrive **@**.
 
 ![](format_heading.png)
 

@@ -1,10 +1,10 @@
 ---
 title: Formázás
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: ee13ded7f795c958
   attach-file: 00bcfc00a86b82a0
@@ -33,7 +34,7 @@ generated:
   insert-image: b8012945ef71e0b0
   insert-link: 07dde419c61898e7
   insert-emoji: ecbe9b6e4fa62fc3
-  headings: 42cfb819ba23fd72
+  headings: d3e9248e87f464e0
   bold-italicize-strikethrough: 83e12cb58a81611c
   list: abb22b5fd85ba8aa
   numbered-list: fa33b9ad48241ada
@@ -47,6 +48,7 @@ generated:
   add-table: 8af7de732e72195c
   markdown: efcb0daf1a5f7069
   rich-text: 12a67cd9d37610e4
+  linking-to-threads-and-groups: b4c8e3a0fde811e0
 title_source: 29d4198e41d8221a
 title_generated: f69549cfa8a49f53
 ---
@@ -99,6 +101,24 @@ Ellenőrizd a külső dokumentumok megosztási jogosultságait, hogy a résztvev
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Hivatkozás szálakra, címsorokra és csoportokra
+
+Írj be egy **@** jelet bárhová a szerkesztőben, hogy közvetlenül egy másik szálra, egy szálon belüli adott helyre vagy egy csoportoldalra hivatkozz anélkül, hogy bárkinek értesítést küldenél.
+
+Kezdd el gépelni a szál címét vagy a csoport nevét a **@** jel után, majd válaszd ki a listából.
+
+![@ jel beírása szálak és csoportok kereséséhez és hivatkozásához a szerkesztőben](format_at_link_list.png)
+
+A második lépésben kiválaszthatod a szál vagy a csoport tetejét, illetve szűkítheted a hivatkozást egy címsorra, szavazásra, kitűzött elemre vagy hozzászólásra.
+
+![Címsor, szavazás vagy hozzászólás kiválasztása egy kijelölt szálon belül](format_at_link_targets.png)
+
+- Egy szálra vagy csoportra való hivatkozás egyszerű hivatkozást szúr be, és nem küld értesítéseket.
+- A listában csak ugyanazon szervezet azon szálai és csoportjai jelennek meg, amelyeket meg tudsz tekinteni. Közvetlen szálon csak az adott szálon belüli helyek jelennek meg.
+- A hivatkozás nem ad hozzáférést azoknak, akik egyébként sem láthatják a célként megadott szálat vagy csoportot.
+
 <!-- translation-section: insert-emoji -->
 
 ## Emoji beszúrása
@@ -111,9 +131,9 @@ Kattints a mosolygó arcot ábrázoló ikonra egy emoji kiválasztásához.
 
 ## Címsorok
 
-Használd a **Címsor 1**, **Címsor 2** és **Címsor 3** eszközöket a hosszú beszélgetések vagy hozzászólások tagolásához.
+Használd a **Címsor 1**, **Címsor 2** és **Címsor 3** eszközöket a hosszú beszélgetések, csoportleírások vagy hozzászólások tagolásához.
 
-A **Címsor 2** vagy **Címsor 3** szintű címsort tartalmazó hozzászólások automatikusan bekerülnek a szál **Ugrás ide:** listájába.
+A szál leírásában szereplő `H1`–`H3` címsorok közvetlenül megjelennek az **Ugrás ide:** oldalsávban, a `H1`–`H3` címsort tartalmazó hozzászólások pedig automatikusan mérföldkő-hivatkozásként kerülnek be az **Ugrás ide:** oldalsávba. A **@** jel beírásával közvetlenül is hivatkozhatsz bármelyik szálban vagy csoportleírásban szereplő címsorra.
 
 ![](format_heading.png)
 

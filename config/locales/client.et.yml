@@ -427,6 +427,7 @@ et:
     formatting_help:
       label: Vormindus
       title: Vaata, kuidas teksti Markdowniga vormindada
+    people: Inimesed
   merge_accounts:
     email_may_belong_to_another_account: Kui see aadress kuulub teisele kontole, saad kontod ühendada
     modal:
@@ -3540,3 +3541,16 @@ et:
     external_events_count: "%{count} sündmust"
     open_external_event: Ava sündmuse link
     external_source: Väline kalender
+  mention_suggestions:
+    this_thread: See lõim
+    top_of_thread: Lõime algus
+    this_group: See grupp
+    top_of_group: Grupi algus
+    filter_places: Filtreeri pealkirju, hääletusi, kommentaare
+    filter_headings: Filtreeri pealkirju
+    headings: Pealkirjad
+    polls_and_pinned: Hääletused ja kinnitatud
+    comments: Kommentaarid
+    back: Tagasi
+    notify: Teavita
+    link_to: Lingi

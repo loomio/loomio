@@ -1,15 +1,15 @@
 ---
 title: Kommentit
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -23,7 +23,7 @@ generated:
   introduction: 241009ea0cbc405b
   reading-comments: c5d55da1ed758a9e
   writing-a-comment: bf0271cbecb7364e
-  mentioning-people: d4766fe95ab150ce
+  mentioning-people: 6659af81749356c1
   replying-to-a-comment: 2248d0b679bdfda6
   reactions: c7232744ecbfac67
   translating-comments: 6dc742efbfc6c545
@@ -80,6 +80,8 @@ Jos haluat lähettää ilmoituksen kaikille ryhmässä, kirjoita **@**, ala kirj
 ![Oatmilk Cooperative valittuna ryhmämaininnaksi](../notifying_people/mentioning_group_2.png)
 
 Henkilön mainitseminen ei anna hänelle pääsyä ketjuun. Valitse ketjun sivupalkista **Kutsu ihmisiä**, jos hän ei vielä ole ketjun jäsen.
+
+Voit myös kirjoittaa **@** linkittääksesi suoraan ketjuun, otsikkoon, kommenttiin tai ryhmään ilman, että kenellekään lähetetään ilmoitusta. Katso [Linkittäminen ketjuihin, otsikoihin ja ryhmiin](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

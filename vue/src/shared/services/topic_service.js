@@ -85,7 +85,7 @@ export default new class TopicService {
         perform() {
           EventBus.$emit('show-add-comment-form');
           ScrollService.scrollTo('#add-comment');
-          document.querySelector('#add-comment').focus();
+          document.querySelector('#add-comment')?.focus();
         }
       },
 

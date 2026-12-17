@@ -268,6 +268,8 @@ Rails.application.routes.draw do
 
       resources :mentions, only: :index do
         get :count, on: :collection
+        get :thread_targets, on: :collection
+        get :group_targets, on: :collection
       end
 
       resources :profile, only: [:show, :index] do

@@ -6,7 +6,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -20,6 +20,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: 5671f7bcd171d804
   attach-file: b479519d5107b1b3
@@ -27,7 +28,7 @@ generated:
   insert-image: 073bb3b26a8e1425
   insert-link: 2c329ad5d8fbad78
   insert-emoji: dc019ec25262db23
-  headings: 172a9252a9a4c591
+  headings: d211db7a7c9e9f1e
   bold-italicize-strikethrough: 1b2edd4c40320afe
   list: ca294d33a2a0632c
   numbered-list: b345e941c5328c12
@@ -41,13 +42,14 @@ generated:
   add-table: eaeba766c47a1264
   markdown: 4da33b6c112a1bf5
   rich-text: fe284260870fd259
+  linking-to-threads-and-groups: 8bb54bd393b3b1ef
 title: Formatēšana
 title_source: 29d4198e41d8221a
 title_generated: c21dbf024a84f700
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -99,6 +101,24 @@ Pārbaudi jebkura ārējā dokumenta kopīgošanas atļaujas, lai dalībnieki to
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Saites uz pavedieniem, virsrakstiem un grupām
+
+Ieraksti **@** jebkurā redaktora vietā, lai izveidotu tiešu saiti uz citu pavedienu, noteiktu vietu pavedienā vai grupas lapu, nevienam nenosūtot paziņojumu.
+
+Pēc **@** sāc rakstīt pavediena virsrakstu vai grupas nosaukumu un pēc tam izvēlies to no saraksta.
+
+![Simbola @ ievadīšana redaktorā, lai meklētu pavedienus un grupas saites izveidei](format_at_link_list.png)
+
+Otrajā solī vari izvēlēties pavediena vai grupas sākumu vai sašaurināt saiti līdz virsrakstam, aptaujai, piespraustam vienumam vai komentāram.
+
+![Virsraksta, aptaujas vai komentāra izvēle atlasītajā pavedienā](format_at_link_targets.png)
+
+- Saites izveide uz pavedienu vai grupu ievieto parastu saiti un nesūta paziņojumus.
+- Sarakstā parādās tikai tie tās pašas organizācijas pavedieni un grupas, kurus vari skatīt. Tiešajā pavedienā parādās tikai vietas šajā pašā pavedienā.
+- Saites izveide nepiešķir piekļuvi cilvēkiem, kuri jau nevar skatīt galamērķa pavedienu vai grupu.
+
 <!-- translation-section: insert-emoji -->
 
 ## Ievietot emocijzīmi
@@ -111,9 +131,9 @@ Izvēlies smaidiņa ikonu, lai izvēlētos emocijzīmi.
 
 ## Virsraksti
 
-Izmanto **Virsraksts 1**, **Virsraksts 2** un **Virsraksts 3**, lai strukturētu garas diskusijas vai komentārus.
+Izmanto **Virsraksts 1**, **Virsraksts 2** un **Virsraksts 3**, lai strukturētu garas diskusijas, grupu aprakstus vai komentārus.
 
-Komentāri, kuros ir iekļauts **Virsraksts 2** vai **Virsraksts 3**, automātiski tiek pievienoti pavediena sarakstam **Pāriet uz**.
+`H1`–`H3` virsraksti pavediena kontekstā parādās tieši sānjoslā **Pāriet uz**, un komentāri, kuros ir iekļauts `H1`–`H3` virsraksts, automātiski tiek pievienoti sadaļai **Pāriet uz** kā pieturpunktu saites. Vari arī izveidot tiešu saiti uz jebkuru virsrakstu pavedienā vai grupas aprakstā, ierakstot **@**.
 
 ![](format_heading.png)
 

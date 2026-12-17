@@ -1,16 +1,16 @@
 ---
 title: Работа с темами
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: 964885823cac0322
   discussion-context: bcf25e1202f20bd6
   notify-people-about-context-changes: be2b5bac65f81bdc
-  navigation: cc56b95915efa390
+  navigation: 48a3da3e57b1e381
   notifications-and-members: bef4474c1e58cc4a
   email-notifications-for-this-thread: 73ad9a3bcd2cf2c7
   invite-people: e0e728776cb0a320
@@ -104,13 +104,13 @@ needs_review:
 
 Раздел **Перейти к** в правой боковой панели помогает перемещаться по ветке:
 
-- **Начать** переходит к описанию обсуждения.
+- Название ветки вверху ведёт к описанию обсуждения, за ним следуют заголовки `H1`–`H3` из описания.
+- Ссылки на важные пункты ведут прямо к закреплённым комментариям, опросам и выводам.
 - **Новое для вас** появляется, когда в ветке есть непрочитанные события.
 - **Последний** появляется, когда есть более новые события, чем те, которые уже загружены.
-- Ссылки на важные пункты ведут прямо к важным комментариям, опросам и выводам.
-- **Конец** переходит к последней записи в ветке.
+- **Добавить комментарий** и **Начать голосование** переходят к полю ввода внизу ветки.
 
-Комментарии с заголовками H2 или H3, опросы и предложения автоматически добавляются в список ссылок на важные пункты. Выберите любой пункт, чтобы перейти к нему.
+Комментарии с заголовками `H1`–`H3`, опросы и предложения автоматически добавляются в список ссылок на важные пункты. Выберите любой пункт в разделе **Перейти к**, чтобы перейти прямо к нему.
 
 ![](thread_timeline_1.png)
 

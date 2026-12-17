@@ -1,10 +1,10 @@
 ---
 title: Opmaak
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: 2b5a0dd3591f3d82
   attach-file: a76c7e2514df91b6
@@ -33,7 +34,7 @@ generated:
   insert-image: ddf84948b2e312c9
   insert-link: b419e9406980f41e
   insert-emoji: 00c6f0e6ed603913
-  headings: 4d0a3a80281547cb
+  headings: db4be5ad51abeb16
   bold-italicize-strikethrough: d37dce72ec20e5ee
   list: 621b48c6e0943f1a
   numbered-list: b681780893a2a603
@@ -47,6 +48,7 @@ generated:
   add-table: 01c8deb045dbf783
   markdown: a371c7d194ce3521
   rich-text: a2bf0ecd91dcb1fe
+  linking-to-threads-and-groups: 1d6749cd4692be8c
 title_source: 29d4198e41d8221a
 title_generated: 7d7a9ce4e4aad2d0
 ---
@@ -99,6 +101,24 @@ Controleer de instellingen voor delen van externe documenten, zodat deelnemers z
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Linken naar threads, koppen en groepen
+
+Typ **@** waar je maar wilt in de editor om direct te linken naar een andere thread, een specifieke plek binnen een thread of een groepspagina zonder iemand een melding te sturen.
+
+Begin na **@** een threadtitel of groepsnaam te typen en selecteer deze vervolgens uit de lijst.
+
+![@ typen om threads en groepen te zoeken om naar te linken in de editor](format_at_link_list.png)
+
+In een tweede stap kun je de bovenkant van de thread of groep kiezen, of de link verfijnen naar een kop, peiling, vastgezet item of reactie.
+
+![Een kop, peiling of reactie kiezen binnen een geselecteerde thread](format_at_link_targets.png)
+
+- Linken naar een thread of groep voegt een standaardlink in en verstuurt geen meldingen.
+- Alleen threads en groepen binnen dezelfde organisatie die je kunt bekijken verschijnen in de lijst. In een directe thread verschijnen alleen plekken binnen die thread.
+- Linken geeft geen toegang aan mensen die de doelthread of -groep nog niet kunnen bekijken.
+
 <!-- translation-section: insert-emoji -->
 
 ## Emoji invoegen
@@ -111,9 +131,9 @@ Selecteer het smileypictogram om een emoji te kiezen.
 
 ## Koppen
 
-Gebruik **Kop 1**, **Kop 2** en **Kop 3** om lange discussies of reacties structuur te geven.
+Gebruik **Kop 1**, **Kop 2** en **Kop 3** om lange discussies, groepsbeschrijvingen of reacties structuur te geven.
 
-Reacties met een **Kop 2** of **Kop 3** worden automatisch toegevoegd aan de lijst **Spring naar** van de thread.
+`H1`–`H3`-koppen in de context van een thread verschijnen direct in de zijbalk **Spring naar**, en reacties met een `H1`–`H3`-kop worden automatisch aan **Spring naar** toegevoegd als mijlpaallinks. Je kunt ook direct linken naar elke kop in een thread of groepsbeschrijving door **@** te typen.
 
 ![](format_heading.png)
 

@@ -3,7 +3,7 @@ sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -17,7 +17,7 @@ generated:
   introduction: 472a925d73b7a11d
   reading-comments: 63cbd543c99c400d
   writing-a-comment: bab3f93ba75543b9
-  mentioning-people: '040583043a157413'
+  mentioning-people: 27eca5b3c5bdbc64
   replying-to-a-comment: 38d5f6dbce7e8fd1
   reactions: 749a1aa6e8542cb1
   translating-comments: a55d748449ffa4ba
@@ -31,9 +31,9 @@ title: 댓글
 title_source: 355f79f29d7d3c2d
 title_generated: c9fff683ae2d5fc6
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -80,6 +80,8 @@ source_file: docs/help/en/user_manual/discussions/comments/index.md
 ![그룹 멘션으로 선택된 Oatmilk Cooperative](../notifying_people/mentioning_group_2.png)
 
 멘션해도 해당 사람에게 스레드 접근 권한이 부여되지는 않습니다. 아직 스레드 멤버가 아니라면 스레드 사이드바의 **초대**를 사용하세요.
+
+누구에게도 알림을 보내지 않고 **@**를 입력해 스레드, 제목, 댓글 또는 그룹에 직접 링크할 수도 있습니다. [스레드, 제목, 그룹에 링크하기](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups)를 참고하세요.
 
 <!-- translation-section: replying-to-a-comment -->
 

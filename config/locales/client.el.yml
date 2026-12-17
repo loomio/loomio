@@ -391,6 +391,7 @@ el:
     unread: Αδιάβαστος
     discussion: Συζήτηση
     user_guide: Οδηγός χρήστη
+    people: Άτομα
   merge_accounts:
     modal:
       title: Συγχώνευση λογαριασμών
@@ -3591,3 +3592,16 @@ el:
     external_events_count: "%{count} εκδηλώσεις"
     open_external_event: Άνοιγμα συνδέσμου εκδήλωσης
     external_source: Εξωτερικό ημερολόγιο
+  mention_suggestions:
+    this_thread: Αυτό το νήμα
+    top_of_thread: Αρχή του νήματος
+    this_group: Αυτή η ομάδα
+    top_of_group: Αρχή της ομάδας
+    filter_places: Φιλτράρετε επικεφαλίδες, δημοσκοπήσεις, σχόλια
+    filter_headings: Φιλτράρετε επικεφαλίδες
+    headings: Επικεφαλίδες
+    polls_and_pinned: Δημοσκοπήσεις και καρφιτσωμένα
+    comments: Σχόλια
+    back: Πίσω
+    notify: Ειδοποίηση
+    link_to: Σύνδεσμος προς

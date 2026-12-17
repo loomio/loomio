@@ -391,6 +391,7 @@ uk:
     unread: Непрочитане
     discussion: Обговорення
     user_guide: Посібник користувача
+    people: Люди
   merge_accounts:
     modal:
       title: Об’єднати облікові записи
@@ -3621,3 +3622,16 @@ uk:
     external_events_count: 'Подій: %{count}'
     open_external_event: Відкрити посилання на подію
     external_source: Зовнішній календар
+  mention_suggestions:
+    this_thread: Ця тема
+    top_of_thread: Початок теми
+    this_group: Ця група
+    top_of_group: Початок групи
+    filter_places: Фільтрувати заголовки, опитування, коментарі
+    filter_headings: Фільтрувати заголовки
+    headings: Заголовки
+    polls_and_pinned: Опитування та закріплені
+    comments: Коментарі
+    back: Назад
+    notify: Сповістити
+    link_to: Посилання на

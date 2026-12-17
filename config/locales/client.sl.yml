@@ -391,6 +391,7 @@ sl:
     unread: Neprebrano
     discussion: Razprava
     user_guide: Uporabniški priročnik
+    people: Ljudje
   merge_accounts:
     modal:
       title: Združite račune
@@ -3591,3 +3592,16 @@ sl:
     external_events_count: "%{count} dogodkov"
     open_external_event: Odprite povezavo dogodka
     external_source: Zunanji koledar
+  mention_suggestions:
+    this_thread: Ta nit
+    top_of_thread: Vrh niti
+    this_group: Ta skupina
+    top_of_group: Vrh skupine
+    filter_places: Filtrirajte naslove, ankete, komentarje
+    filter_headings: Filtrirajte naslove
+    headings: Naslovi
+    polls_and_pinned: Ankete in pripeto
+    comments: Komentarji
+    back: Nazaj
+    notify: Obvestite
+    link_to: Povezava do

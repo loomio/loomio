@@ -1,10 +1,10 @@
 ---
 title: Muotoilu
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: 78fd917fc0f170d7
   attach-file: 9c94ebb59851a54d
@@ -33,7 +34,7 @@ generated:
   insert-image: 6495e48bd27f355c
   insert-link: db87622f8acecc11
   insert-emoji: 4866c485b0229f2c
-  headings: 7c6f195e7b59f797
+  headings: dce552e6f5afca56
   bold-italicize-strikethrough: 7a494cf7909f11e5
   list: b7bac94063e8678c
   numbered-list: 743d7947bee07506
@@ -47,6 +48,7 @@ generated:
   add-table: c41be2e659adaae1
   markdown: 56f8471a137f025c
   rich-text: aedb780f8e4c5140
+  linking-to-threads-and-groups: ca070df8b2c37734
 title_source: 29d4198e41d8221a
 title_generated: 3b2e66c991904e49
 ---
@@ -99,6 +101,24 @@ Tarkista ulkoisen asiakirjan jakamisoikeudet, jotta osallistujat voivat avata se
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Linkittäminen ketjuihin, otsikoihin ja ryhmiin
+
+Kirjoita **@** mihin tahansa muokkaimessa linkittääksesi suoraan toiseen ketjuun, tiettyyn kohtaan ketjussa tai ryhmän sivulle lähettämättä ilmoitusta kenellekään.
+
+Aloita ketjun otsikon tai ryhmän nimen kirjoittaminen **@**-merkin jälkeen ja valitse se listalta.
+
+![@-merkin kirjoittaminen linkitettävien ketjujen ja ryhmien hakemiseksi muokkaimessa](format_at_link_list.png)
+
+Toisessa vaiheessa voit valita ketjun tai ryhmän yläosan tai rajata linkin otsikkoon, kyselyyn, kiinnitettyyn kohteeseen tai kommenttiin.
+
+![Otsikon, kyselyn tai kommentin valitseminen valitussa ketjussa](format_at_link_targets.png)
+
+- Ketjuun tai ryhmään linkittäminen lisää tavallisen linkin eikä lähetä ilmoituksia.
+- Listalla näkyvät vain saman organisaation ketjut ja ryhmät, joita voit tarkastella. Suorassa ketjussa näkyvät vain kyseisen ketjun sisäiset kohdat.
+- Linkittäminen ei anna pääsyä henkilöille, jotka eivät jo voi tarkastella kohdeketjua tai -ryhmää.
+
 <!-- translation-section: insert-emoji -->
 
 ## Lisää emoji
@@ -111,9 +131,9 @@ Valitse hymiökuvake ja valitse emoji.
 
 ## Otsikot
 
-Jäsennä pitkiä keskusteluja tai kommentteja käyttämällä tyylejä **Otsikko 1**, **Otsikko 2** ja **Otsikko 3**.
+Jäsennä pitkiä keskusteluja, ryhmien kuvauksia tai kommentteja käyttämällä tyylejä **Otsikko 1**, **Otsikko 2** ja **Otsikko 3**.
 
-Kommentit, joissa käytetään tyyliä **Otsikko 2** tai **Otsikko 3**, lisätään automaattisesti ketjun **Siirry kohtaan** -listaan.
+Ketjun kontekstin `H1`–`H3`-otsikot näkyvät suoraan **Siirry kohtaan** -sivupalkissa, ja kommentit, joissa on `H1`–`H3`-otsikko, lisätään automaattisesti **Siirry kohtaan** -sivupalkkiin merkkipaalulinkkeinä. Voit myös linkittää suoraan mihin tahansa ketjun tai ryhmän kuvauksen otsikkoon kirjoittamalla **@**.
 
 ![](format_heading.png)
 

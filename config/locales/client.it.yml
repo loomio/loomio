@@ -399,6 +399,7 @@ it:
     unread: Non letto
     discussion: Discussione
     user_guide: Guida per l'utente
+    people: Persone
   merge_accounts:
     modal:
       title: Unisci account
@@ -3619,3 +3620,16 @@ it:
     external_events_count: "%{count} eventi"
     open_external_event: Apri link dell'evento
     external_source: Calendario esterno
+  mention_suggestions:
+    this_thread: Questa conversazione
+    top_of_thread: Inizio conversazione
+    this_group: Questo gruppo
+    top_of_group: Inizio gruppo
+    filter_places: Filtra titoli, sondaggi, commenti
+    filter_headings: Filtra titoli
+    headings: Titoli
+    polls_and_pinned: Sondaggi e fissati
+    comments: Commenti
+    back: Indietro
+    notify: Notifica
+    link_to: Collega a

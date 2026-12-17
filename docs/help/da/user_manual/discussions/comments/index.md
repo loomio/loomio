@@ -3,7 +3,7 @@ sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -17,7 +17,7 @@ generated:
   introduction: d1b0cec54edefcd0
   reading-comments: c6532cced5eb3dea
   writing-a-comment: 27be185c1af30f66
-  mentioning-people: f28a2ff344ad9ac3
+  mentioning-people: 68a1150848d7a704
   replying-to-a-comment: a33d28917f6257e9
   reactions: 944e4dd932f8e783
   translating-comments: 6c326a354599d6b4
@@ -31,9 +31,9 @@ title: Kommentarer
 title_source: 355f79f29d7d3c2d
 title_generated: be79317bd85c721c
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -80,6 +80,8 @@ For at give alle i gruppen en notifikation skal du skrive **@**, begynde at skri
 ![Oatmilk Cooperative valgt som gruppeomtale](../notifying_people/mentioning_group_2.png)
 
 En omtale giver ikke personen adgang til tråden. Brug **Inviter folk** i trådens sidepanel, hvis personen ikke allerede er medlem af tråden.
+
+Du kan også skrive **@** for at linke direkte til en tråd, overskrift, kommentar eller gruppe uden at give nogen en notifikation. Se [Link til tråde, overskrifter og grupper](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

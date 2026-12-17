@@ -391,6 +391,7 @@ fi:
     unread: Lukematon
     discussion: Keskustelu
     user_guide: Käyttöopas
+    people: Ihmiset
   merge_accounts:
     modal:
       title: Yhdistä tilit
@@ -3591,3 +3592,16 @@ fi:
     external_events_count: "%{count} tapahtumaa"
     open_external_event: Avaa tapahtuman linkki
     external_source: Ulkoinen kalenteri
+  mention_suggestions:
+    this_thread: Tämä ketju
+    top_of_thread: Ketjun alku
+    this_group: Tämä ryhmä
+    top_of_group: Ryhmän alku
+    filter_places: Suodata otsikot, kyselyt, kommentit
+    filter_headings: Suodata otsikot
+    headings: Otsikot
+    polls_and_pinned: Kyselyt ja kiinnitetyt
+    comments: Kommentit
+    back: Takaisin
+    notify: Ilmoita
+    link_to: Linkitä

@@ -1,15 +1,15 @@
 ---
 title: Comentários
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -23,7 +23,7 @@ generated:
   introduction: 127f378d46c533b7
   reading-comments: 9f12120f248482b0
   writing-a-comment: 5680107016993c74
-  mentioning-people: 3928b05bb7b3a678
+  mentioning-people: 858bab6b4eae0354
   replying-to-a-comment: 5dbbf1119f321983
   reactions: 736c5c7467de8770
   translating-comments: 1b9bf1b0a812b91e
@@ -80,6 +80,8 @@ Para notificar todas as pessoas do grupo, digite **@**, comece a digitar o nome 
 ![Oatmilk Cooperative selecionado como menção ao grupo](../notifying_people/mentioning_group_2.png)
 
 Mencionar alguém não dá a essa pessoa acesso à conversa. Use **Convidar pessoas** na barra lateral da conversa se a pessoa ainda não for membro da conversa.
+
+Você também pode digitar **@** para criar um link direto para uma conversa, título, comentário ou grupo sem notificar ninguém. Veja [Criar links para conversas, títulos e grupos](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

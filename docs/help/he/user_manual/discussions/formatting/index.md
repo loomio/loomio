@@ -1,10 +1,10 @@
 ---
 title: עיצוב
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: deb4b8a77a95c044
   attach-file: a68d148880168c67
@@ -33,7 +34,7 @@ generated:
   insert-image: 1f8e3d82f54d9cbf
   insert-link: 4fecf08d498c112b
   insert-emoji: adb1ecd16b306faa
-  headings: 0cdb4972e4d75690
+  headings: 5f8107fe7274f9ac
   bold-italicize-strikethrough: 782478da3750a9e2
   list: e00bd562d0f6c651
   numbered-list: 4db0dde0da6f6399
@@ -47,6 +48,7 @@ generated:
   add-table: c581653f3d83d817
   markdown: 66b078f166b7f5c1
   rich-text: 356510c4722fc3f1
+  linking-to-threads-and-groups: a4aed2c80af8f64e
 title_source: 29d4198e41d8221a
 title_generated: fb76597681c2bb39
 ---
@@ -99,6 +101,24 @@ title_generated: fb76597681c2bb39
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### קישור לשרשורים, לכותרות ולקבוצות
+
+יש להקליד **@** בכל מקום בעורך כדי לקשר ישירות לשרשור אחר, למיקום מסוים בתוך שרשור או לעמוד של קבוצה, בלי לשלוח התראה לאף אחד.
+
+יש להתחיל להקליד כותרת של שרשור או שם של קבוצה אחרי **@**, ולאחר מכן לבחור מהרשימה.
+
+![הקלדת @ כדי לחפש שרשורים וקבוצות לקישור בעורך](format_at_link_list.png)
+
+בשלב השני ניתן לבחור את ראש השרשור או הקבוצה, או למקד את הקישור לכותרת, לסקר, לפריט נעוץ או לתגובה.
+
+![בחירת כותרת, סקר או תגובה בתוך שרשור שנבחר](format_at_link_targets.png)
+
+- קישור לשרשור או לקבוצה מוסיף קישור רגיל ואינו שולח התראות.
+- ברשימה מופיעים רק שרשורים וקבוצות באותו ארגון שניתן לצפות בהם. בשרשור ישיר מופיעים רק מיקומים בתוך אותו שרשור.
+- הקישור אינו מעניק גישה לאנשים שאינם יכולים לצפות בשרשור היעד או בקבוצת היעד מלכתחילה.
+
 <!-- translation-section: insert-emoji -->
 
 ## הוספת אימוג׳י
@@ -111,9 +131,9 @@ title_generated: fb76597681c2bb39
 
 ## כותרות
 
-יש להשתמש ב־**מכוון ל 1**, **כותרת 2** ו־**כותרת 3** כדי לארגן דיונים או תגובות ארוכים.
+יש להשתמש ב־**מכוון ל 1**, **כותרת 2** ו־**כותרת 3** כדי לארגן דיונים ארוכים, תיאורי קבוצות או תגובות.
 
-תגובות הכוללות **כותרת 2** או **כותרת 3** מתווספות אוטומטית לרשימת **קפיצה אל** של השרשור.
+כותרות `H1`–`H3` בהקשר של שרשור מופיעות ישירות בסרגל הצד **קפיצה אל**, ותגובות הכוללות כותרת `H1`–`H3` מתווספות אוטומטית אל **קפיצה אל** כקישורי אבן דרך. ניתן גם לקשר ישירות לכל כותרת בשרשור או בתיאור קבוצה באמצעות הקלדת **@**.
 
 ![](format_heading.png)
 

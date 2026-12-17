@@ -427,6 +427,7 @@ lv:
     formatting_help:
       label: Formatēšana
       title: Uzzini, kā formatēt tekstu ar Markdown
+    people: Cilvēki
   merge_accounts:
     email_may_belong_to_another_account: Ja šī adrese pieder citam kontam, vari kontus apvienot
     modal:
@@ -3540,3 +3541,16 @@ lv:
     external_events_count: "%{count} pasākumi"
     open_external_event: Atvērt pasākuma saiti
     external_source: Ārējais kalendārs
+  mention_suggestions:
+    this_thread: Šis pavediens
+    top_of_thread: Pavediena sākums
+    this_group: Šī grupa
+    top_of_group: Grupas sākums
+    filter_places: Filtrēt virsrakstus, aptaujas, komentārus
+    filter_headings: Filtrēt virsrakstus
+    headings: Virsraksti
+    polls_and_pinned: Aptaujas un piespraustie
+    comments: Komentāri
+    back: Atpakaļ
+    notify: Paziņot
+    link_to: Saite uz

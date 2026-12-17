@@ -2,6 +2,7 @@ import { marked } from 'marked';
 import { clone } from 'lodash-es';
 import parameterize from '@/shared/helpers/parameterize';
 import { safeUrl } from './safe_url.mjs';
+import { internalSpaRoute } from './internal_spa_route.mjs';
 import { markedMention } from './marked_mention.mjs';
 
 marked.use({ extensions: [markedMention] });
@@ -20,7 +21,11 @@ export var customRenderer = function(opts) {
 
   renderer.heading   = (text, level) => _super.heading(text, level, text, {slug: parameterize});
 
-  renderer.link      = (href, title, text) => _super.link(safeUrl(href), title, text).replace('<a ', '<a rel="ugc noreferrer" target="_blank" ');
+  renderer.link      = (href, title, text) => {
+    const safe = safeUrl(href);
+    const html = _super.link(safe, title, text);
+    return internalSpaRoute(safe) ? html : html.replace('<a ', '<a rel="ugc noreferrer" target="_blank" ');
+  };
   renderer.image     = (href, title, text) => _super.image(safeUrl(href), title, text);
 
   return renderer;

@@ -269,6 +269,52 @@ test.describe('mentions', () => {
     await commentForm(page).locator('.comment-form__submit-button').click();
     await expect(page.locator('.new-comment')).toContainText('@jennifergrey');
   });
+
+  test('mentioning a thread inserts a link without notifying anyone', async ({ page }) => {
+    await page.goto('/dev/setup_forkable_discussion');
+    await editor(commentForm(page)).pressSequentially('See @waking up');
+    await expect(page.locator('.suggestion-list .suggestion-list__subheader')).toContainText(['Link to']);
+    await page.locator('.suggestion-list [data-mention-thread-key]', { hasText: 'Waking Up in Reno' }).click();
+    await page.locator('.suggestion-list [data-mention-target-type="top"]').click();
+    await expect(mentionCount(page)).toHaveCount(0);
+    await commentForm(page).locator('.comment-form__submit-button').click();
+
+    const link = page.locator('.new-comment a', { hasText: 'Waking Up in Reno' });
+    await expect(link).toBeVisible();
+    await expect(link).toHaveAttribute('href', /\/d\/[^/]+\/waking-up-in-reno/);
+    await link.click();
+    await expect(heading(page)).toContainText('Waking Up in Reno');
+  });
+
+  test('mentioning a comment within the current thread inserts a deep link', async ({ page }) => {
+    await page.goto('/dev/setup_forkable_discussion');
+    await editor(commentForm(page)).pressSequentially('Refer to @what star');
+    await page.locator('.suggestion-list [data-mention-thread-key]', { hasText: 'What star sign are you?' }).click();
+    await page.locator('.suggestion-list .suggestion-list__filter').fill('off-topic');
+    await page.locator('.suggestion-list [data-mention-target-type="comment"]', { hasText: 'off-topic' }).first().click();
+    await expect(mentionCount(page)).toHaveCount(0);
+    await commentForm(page).locator('.comment-form__submit-button').click();
+
+    const link = page.locator('.new-comment').last().locator('a', { hasText: 'off-topic' });
+    await expect(link).toBeVisible();
+    await expect(link).toHaveAttribute('href', /\/d\/[^/]+\/what-star-sign-are-you\/\d+$/);
+  });
+
+  test('mentioning a thread in the Markdown editor', async ({ page }) => {
+    await page.goto('/dev/setup_forkable_discussion');
+    const input = commentForm(page).locator('.lmo-textarea textarea');
+    await page.locator('.html-editor__expand').click();
+    await page.locator('.e2e-markdown-btn').click();
+    await input.pressSequentially('See @waking up');
+    await page.locator('.suggestion-list [data-mention-thread-key]', { hasText: 'Waking Up in Reno' }).click();
+    await page.locator('.suggestion-list [data-mention-target-type="top"]').click();
+    await expect(mentionCount(page)).toHaveCount(0);
+    await commentForm(page).locator('.comment-form__submit-button').click();
+    const link = page.locator('.new-comment a', { hasText: 'Waking Up in Reno' });
+    await expect(link).toBeVisible();
+    await link.click();
+    await expect(heading(page)).toContainText('Waking Up in Reno');
+  });
 });
 
 test('mention suggestions rank prefix matches first', async ({ page }) => {

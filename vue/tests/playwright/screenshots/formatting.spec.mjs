@@ -219,3 +219,47 @@ test('thread_table', async ({ page, manual: screenshot }) => {
   await expect(input(page).locator('table')).toBeVisible();
   await spotlightButton(screenshot, 'thread_table', 'text-editor__add-table');
 });
+
+test('format_at_link_list', async ({ page, manual: screenshot }) => {
+  await page.setViewportSize({ width: 1100, height: 1400 });
+  await page.goto('/dev/setup_manual_oatmilk_at_linking');
+  await expect(input(page)).toBeVisible();
+  await input(page).pressSequentially('Review the details in @');
+  await expect(page.locator('.suggestion-list [data-mention-thread-key]', { hasText: 'Returnable bottles for cafe customers' })).toBeVisible();
+  await screenshot.captureRegion('discussions/formatting/format_at_link_list', [
+    '.actions-panel',
+    '.suggestion-list'
+  ], {
+    padding: 24,
+    width: 1100,
+    height: 1400,
+    spotlight: {
+      selector: '.suggestion-list',
+      padding: 8,
+      radius: 12
+    }
+  });
+});
+
+test('format_at_link_targets', async ({ page, manual: screenshot }) => {
+  await page.setViewportSize({ width: 1100, height: 1400 });
+  await page.goto('/dev/setup_manual_oatmilk_at_linking');
+  await expect(input(page)).toBeVisible();
+  await input(page).pressSequentially('Review the details in @returnable');
+  await page.locator('.suggestion-list [data-mention-thread-key]', { hasText: 'Returnable bottles for cafe customers' }).click();
+  await expect(page.locator('.suggestion-list [data-mention-target-type="heading"]', { hasText: 'Collection schedule' })).toBeVisible();
+  await expect(page.locator('.suggestion-list [data-mention-target-type="poll"]')).toBeVisible();
+  await screenshot.captureRegion('discussions/formatting/format_at_link_targets', [
+    '.actions-panel',
+    '.suggestion-list'
+  ], {
+    padding: 24,
+    width: 1100,
+    height: 1400,
+    spotlight: {
+      selector: '.suggestion-list',
+      padding: 8,
+      radius: 12
+    }
+  });
+});

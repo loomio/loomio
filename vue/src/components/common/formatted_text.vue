@@ -1,10 +1,14 @@
 <script setup lang="js">
-import { computed, nextTick, ref, watch } from 'vue';
+import { computed, onMounted, ref, watch } from 'vue';
+import { useRouter } from 'vue-router';
 import { merge } from 'lodash-es';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
 import Flash from '@/shared/services/flash';
 import TaskAbility from '@/shared/abilities/task_ability';
+import ScrollService from '@/shared/services/scroll_service';
+import { headingSelectorFromHash, internalSpaRoute } from '@/shared/helpers/internal_spa_route.mjs';
+import { stampHeadingAnchorIds } from '@/shared/helpers/extract_headings.mjs';
 import { useI18n } from 'vue-i18n';
 
 const props = defineProps({
@@ -19,10 +23,12 @@ const props = defineProps({
 });
 
 const { t } = useI18n();
+const router = useRouter();
 
 const RICH_TEXT_IMAGE_MAX_HEIGHT = 600;
 const RICH_TEXT_IMAGE_STYLE_CANDIDATE = /<img\b(?=[^>]*\bwidth\s*=)(?=[^>]*\bheight\s*=)(?![^>]*\baspect-ratio\s*:)/i;
 const htmlContent = ref(null);
+const mdContent = ref(null);
 
 const content = computed(() => {
   if (props.model.translationId) {
@@ -60,13 +66,38 @@ function applyImagePlaceholderStyles() {
   });
 }
 
-watch([content, format], () => {
-  if (format.value !== 'html' || !content.value?.match?.(RICH_TEXT_IMAGE_STYLE_CANDIDATE)) { return; }
+function syncRichTextDom() {
+  if (format.value === 'html') {
+    if (content.value?.match?.(RICH_TEXT_IMAGE_STYLE_CANDIDATE)) {
+      applyImagePlaceholderStyles();
+    }
+    stampHeadingAnchorIds(htmlContent.value);
+  } else if (format.value === 'md') {
+    stampHeadingAnchorIds(mdContent.value);
+  }
+}
 
-  nextTick(applyImagePlaceholderStyles);
-}, { immediate: true });
+onMounted(syncRichTextDom);
+watch([content, format], syncRichTextDom, { flush: 'post' });
 
 function onClick(e) {
+  if (!e.defaultPrevented && e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+    const link = e.target?.closest?.('a[href]');
+    if (link && !link.hasAttribute('download')) {
+      const spaRoute = internalSpaRoute(link.getAttribute('href'));
+      if (spaRoute && router) {
+        e.preventDefault();
+        if (router.currentRoute?.value?.fullPath === spaRoute && spaRoute.includes('#')) {
+          const selector = headingSelectorFromHash(spaRoute.slice(spaRoute.indexOf('#')));
+          if (selector) { ScrollService.scrollTo(selector); }
+        } else {
+          router.push(spaRoute);
+        }
+        return;
+      }
+    }
+  }
+
   const target = e.target;
   if (
     target?.getAttribute?.('data-type') === 'taskItem' &&
@@ -136,7 +167,7 @@ function onCopy(event) {
 
 <template lang="pug">
 div.lmo-markdown-wrapper(@click="onClick" @copy="onCopy")
-  div(v-if="format == 'md'" v-marked='content')
+  div(v-if="format == 'md'" ref="mdContent" v-marked='content')
   div(v-if="format == 'html'" ref="htmlContent" v-html='content')
   span(v-if="format == 'none'") Format none. Use plain-text instead.
 </template>

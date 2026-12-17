@@ -2,7 +2,50 @@ import { onMounted, reactive, unref } from 'vue';
 import { uniqBy } from 'lodash-es';
 import { VueRenderer } from '@tiptap/vue-3';
 import MentionSuggestionList from './mention_suggestion_list.vue';
-import { fetchMentionItems, mentionItemsMatching } from './composables/useMentioning';
+import { fetchMentionItems } from './composables/useMentioning';
+import {
+  isLinkableMention,
+  isValidMentionQuery,
+  mentionItemKey,
+  mentionItemsMatching
+} from '@/shared/helpers/mention_suggestions.mjs';
+
+export function insertMentionSelection({ editor, range, props }) {
+  const nodeAfter = editor.view.state.selection.$to.nodeAfter;
+  if (nodeAfter?.text?.startsWith(' ')) {
+    range.to += 1;
+  }
+
+  const content = isLinkableMention(props)
+    ? [
+        {
+          type: 'text',
+          text: props.label,
+          marks: [{ type: 'link', attrs: { href: props.url } }]
+        },
+        {
+          type: 'text',
+          text: ' '
+        }
+      ]
+    : [
+        {
+          type: 'mention',
+          attrs: {
+            id: props.id,
+            label: props.label
+          }
+        },
+        {
+          type: 'text',
+          text: ' '
+        }
+      ];
+
+  editor.chain().focus().insertContentAt(range, content).run();
+  const selection = editor.view.dom.ownerDocument.defaultView?.getSelection();
+  if (selection?.rangeCount) { selection.collapseToEnd(); }
+}
 
 export function useMentionSuggestion(model, allowMentions = true) {
   // Prefetch the server's curated results once, filter that cache immediately
@@ -14,7 +57,7 @@ export function useMentionSuggestion(model, allowMentions = true) {
   let itemsInitialPromise = null;
 
   const mergeItems = rows => {
-    const merged = uniqBy(itemsCached.concat(rows), 'handle');
+    const merged = uniqBy(itemsCached.concat(rows), mentionItemKey);
     itemsCached.splice(0, itemsCached.length, ...merged);
   };
 
@@ -41,7 +84,8 @@ export function useMentionSuggestion(model, allowMentions = true) {
 
   const listProps = props => ({
     command: props.command,
-    items: mentionItemsMatching(props.items, props.query),
+    editor: props.editor,
+    items: mentionItemsMatching(itemsCached, props.query),
     loading: props.loading,
     query: props.query
   });
@@ -51,7 +95,9 @@ export function useMentionSuggestion(model, allowMentions = true) {
       class: 'mention'
     },
     suggestion: {
-      shouldShow: () => unref(allowMentions),
+      allowSpaces: true,
+      shouldShow: ({ query }) => unref(allowMentions) && isValidMentionQuery(query),
+      command: insertMentionSelection,
       debounce: 500,
       initialItems: itemsCached,
       items: ({ query }) => query ? loadItems(query.toLowerCase()) : loadInitialItems(),

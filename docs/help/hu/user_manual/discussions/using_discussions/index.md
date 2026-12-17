@@ -1,16 +1,16 @@
 ---
 title: Témák használata
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: 97bfc07bd3e7b69d
   discussion-context: 615c69e333a9b482
   notify-people-about-context-changes: 54e549ffbb995c40
-  navigation: 7ee6c8ea3d4bcefc
+  navigation: bc1a670804b5b8e8
   notifications-and-members: 540036af0ad55368
   email-notifications-for-this-thread: df30fe28682727f6
   invite-people: d1ff157fc2e3d817
@@ -104,13 +104,13 @@ A szál rögzíti, hogy szerkesztetted a leírást, és az értesített emberek 
 
 A jobb oldalsáv **Ugrás ide:** része segít a szálon belüli navigációban:
 
-- **Indítás** a beszélgetés leírásához visz.
-- **Új számodra** akkor jelenik meg, ha a szálban olvasatlan tevékenység van.
-- **Legutóbbi** akkor jelenik meg, ha a betöltött elemeken túl újabb tevékenység érhető el.
-- A mérföldkövek hivatkozásai közvetlenül a fontos hozzászólásokhoz, szavazásokhoz és következtetésekhez vezetnek.
-- **Vége** a szál legutóbbi eleméhez visz.
+- A tetején található szálcím a beszélgetés leírásához visz, ezt követik a leírásban szereplő `H1`–`H3` címsorok.
+- A mérföldkövek hivatkozásai közvetlenül a rögzített hozzászólásokhoz, szavazásokhoz és következtetésekhez vezetnek.
+- Az **Új számodra** akkor jelenik meg, ha a szálban olvasatlan tevékenység van.
+- A **Legutóbbi** akkor jelenik meg, ha a betöltött elemeken túl újabb tevékenység érhető el.
+- A **Hozzászólás hozzáadása** és a **Szavazás indítása** a szál alján lévő szerkesztőhöz ugrik.
 
-A H2 vagy H3 szintű címsort tartalmazó hozzászólások, a szavazások és a javaslatok automatikusan megjelennek a mérföldkövek hivatkozásai között. Válassz ki egy mérföldkövet, hogy oda ugorj.
+A `H1`–`H3` címsort tartalmazó hozzászólások, a szavazások és a javaslatok automatikusan megjelennek a mérföldkövek hivatkozásai között. Válassz ki bármelyik elemet az **Ugrás ide:** részben, hogy közvetlenül oda ugorj.
 
 ![](thread_timeline_1.png)
 

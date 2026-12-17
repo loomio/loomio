@@ -1,16 +1,16 @@
 ---
 title: Utiliser les fils de discussion
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: f320bfece75476b0
   discussion-context: 9644299cd85549e6
   notify-people-about-context-changes: 34c0ef4d8e9faba4
-  navigation: 416fe7bca6a5cc41
+  navigation: 48b5e2ef0a5f0863
   notifications-and-members: 64cfc732c0c68a23
   email-notifications-for-this-thread: b773d268b1127ffb
   invite-people: 871da0caaf109ad8
@@ -104,13 +104,13 @@ Le fil indique que vous avez modifié le contexte, et les personnes que vous not
 
 La section **Aller à** de la barre latérale droite vous aide à parcourir un fil :
 
-- **Démarrer** mène au contexte de la discussion.
+- Le titre du fil en haut mène au contexte de la discussion, suivi des titres `H1`–`H3` du contexte.
+- Les liens vers les jalons mènent directement aux commentaires épinglés, aux sondages et aux conclusions.
 - **Nouveau pour vous** apparaît lorsque le fil contient des activités que vous n’avez pas lues.
 - **Dernier** apparaît lorsque des activités plus récentes existent au-delà des éléments chargés.
-- Les liens vers les jalons mènent directement aux commentaires importants, aux sondages et aux conclusions.
-- **Fin** mène au dernier élément du fil.
+- **Ajouter un commentaire** et **Lancer un vote** mènent à la zone de rédaction en bas du fil.
 
-Les commentaires contenant un titre H2 ou H3, les sondages et les propositions apparaissent automatiquement comme liens vers les jalons. Sélectionnez un jalon pour y accéder directement.
+Les commentaires contenant un titre `H1`–`H3`, les sondages et les propositions apparaissent automatiquement comme liens vers les jalons. Sélectionnez un élément dans **Aller à** pour y accéder directement.
 
 ![](thread_timeline_1.png)
 

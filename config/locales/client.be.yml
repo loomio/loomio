@@ -416,6 +416,7 @@ be:
     formatting_help:
       label: Фарматаванне
       title: Даведайцеся, як выкарыстоўваць Markdown для фарматавання тэксту
+    people: Людзі
   merge_accounts:
     modal:
       title: Аб'яднаць рахункі
@@ -3493,3 +3494,16 @@ be:
     external_events_count: 'Падзей: %{count}'
     open_external_event: Адкрыць спасылку на падзею
     external_source: Знешні каляндар
+  mention_suggestions:
+    this_thread: Гэтая тэма
+    top_of_thread: Пачатак тэмы
+    this_group: Гэтая група
+    top_of_group: Пачатак групы
+    filter_places: Фільтраваць загалоўкі, апытанні, каментарыі
+    filter_headings: Фільтраваць загалоўкі
+    headings: Загалоўкі
+    polls_and_pinned: Апытанні і замацаваныя
+    comments: Каментарыі
+    back: Назад
+    notify: Апавясціць
+    link_to: Спасылка на

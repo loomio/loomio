@@ -391,6 +391,7 @@ ca:
     unread: No llegit
     discussion: Discussió
     user_guide: Guia de l'usuari
+    people: Persones
   merge_accounts:
     modal:
       title: Combina comptes
@@ -3618,3 +3619,16 @@ ca:
     external_events_count: "%{count} esdeveniments"
     open_external_event: Obre l'enllaç de l'esdeveniment
     external_source: Calendari extern
+  mention_suggestions:
+    this_thread: Aquest fil
+    top_of_thread: Inici del fil
+    this_group: Aquest grup
+    top_of_group: Inici del grup
+    filter_places: Filtra encapçalaments, enquestes, comentaris
+    filter_headings: Filtra encapçalaments
+    headings: Encapçalaments
+    polls_and_pinned: Enquestes i fixats
+    comments: Comentaris
+    back: Enrere
+    notify: Notifica
+    link_to: Enllaça a

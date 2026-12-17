@@ -391,6 +391,7 @@ da:
     unread: Ulæst
     discussion: Diskussion
     user_guide: Brugervejledning
+    people: Personer
   merge_accounts:
     modal:
       title: Flet konti
@@ -3603,3 +3604,16 @@ da:
     external_events_count: "%{count} begivenheder"
     open_external_event: Åbn begivenhedslink
     external_source: Ekstern kalender
+  mention_suggestions:
+    this_thread: Denne tråd
+    top_of_thread: Toppen af tråden
+    this_group: Denne gruppe
+    top_of_group: Toppen af gruppen
+    filter_places: Filtrer overskrifter, afstemninger, kommentarer
+    filter_headings: Filtrer overskrifter
+    headings: Overskrifter
+    polls_and_pinned: Afstemninger og fastgjorte
+    comments: Kommentarer
+    back: Tilbage
+    notify: Underret
+    link_to: Link til

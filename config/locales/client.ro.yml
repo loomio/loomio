@@ -391,6 +391,7 @@ ro:
     unread: Necitit
     discussion: Discuţie
     user_guide: Ghid de utilizare
+    people: Persoane
   merge_accounts:
     modal:
       title: Îmbinați conturile
@@ -3591,3 +3592,16 @@ ro:
     external_events_count: "%{count} evenimente"
     open_external_event: Deschide linkul evenimentului
     external_source: Calendar extern
+  mention_suggestions:
+    this_thread: Acest fir
+    top_of_thread: Începutul firului
+    this_group: Acest grup
+    top_of_group: Începutul grupului
+    filter_places: Filtrează titluri, sondaje, comentarii
+    filter_headings: Filtrează titluri
+    headings: Titluri
+    polls_and_pinned: Sondaje și fixate
+    comments: Comentarii
+    back: Înapoi
+    notify: Notifică
+    link_to: Link către

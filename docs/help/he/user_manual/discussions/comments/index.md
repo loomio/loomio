@@ -1,15 +1,15 @@
 ---
 title: תגובות
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: 2804dad52c91aca3
   writing-a-comment: bb5c73b74d132614
-  mentioning-people: f6ab4011ec879386
+  mentioning-people: 9bb2c97436dfdb2b
   replying-to-a-comment: 94881aeeea2dd484
   reactions: a8452bef7d012db9
   translating-comments: 01aa349a9089f52d
@@ -23,7 +23,7 @@ generated:
   introduction: 1a008fa08dd0cb57
   reading-comments: 4d28c546f38f2e98
   writing-a-comment: e4fe0f9aac1b5112
-  mentioning-people: 21a5de0235e5b560
+  mentioning-people: 59db763672e2fe27
   replying-to-a-comment: 67709953880dad6e
   reactions: a3aa3ccc6a6940af
   translating-comments: fa73d29cc3637f74
@@ -80,6 +80,8 @@ title_generated: 7b2f493e410a5f4f
 ![Oatmilk Cooperative נבחרה לאזכור של קבוצה](../notifying_people/mentioning_group_2.png)
 
 אזכור של אדם אינו מעניק לו גישה לשרשור. אם האדם שהוזכר עדיין אינו חבר בשרשור, יש להשתמש ב**הזמינו אנשים** בסרגל הצד של השרשור.
+
+ניתן גם להקליד **@** כדי לקשר ישירות לשרשור, לכותרת, לתגובה או לקבוצה מבלי לשלוח התראה לאף אחד. ראו [קישור לשרשורים, לכותרות ולקבוצות](/en/user_manual/discussions/formatting#linking-to-threads-headings-and-groups).
 
 <!-- translation-section: replying-to-a-comment -->
 

@@ -1,7 +1,16 @@
 import { ref, onMounted, unref, nextTick } from 'vue';
-import { sortBy, filter, uniqBy, debounce } from 'lodash-es';
+import { uniqBy, debounce } from 'lodash-es';
 import Records from '@/shared/services/records';
 import getCaretCoordinates from 'textarea-caret';
+import {
+  extractMdMentionQuery,
+  formatMarkdownThreadLink,
+  isLinkableMention,
+  mentionItemKey,
+  mentionItemsMatching
+} from '@/shared/helpers/mention_suggestions.mjs';
+
+export { mentionItemKey, mentionItemsMatching };
 
 export function mentionNamedIdFor(model) {
   if (model.isA('comment')) {
@@ -27,28 +36,23 @@ export function mentionNamedIdFor(model) {
   return {};
 }
 
-export function mentionItemsMatching(items, query) {
-  const queryNormalized = (query || '').toLowerCase();
-  if (!queryNormalized) { return items; }
-
-  const matchingItems = filter(items, item => {
-    const name = (item.name || '').toLowerCase();
-    const handle = (item.handle || '').toLowerCase();
-    return name.startsWith(queryNormalized) ||
-           handle.startsWith(queryNormalized) ||
-           name.includes(` ${queryNormalized}`);
-  });
-
-  return sortBy(matchingItems, item => {
-    const name = (item.name || '').toLowerCase();
-    const handle = (item.handle || '').toLowerCase();
-    return name.startsWith(queryNormalized) || handle.startsWith(queryNormalized) ? 0 : 1;
-  });
-}
-
 export function fetchMentionItems(model, query) {
   return Records.remote.get('mentions', {
     ...mentionNamedIdFor(model),
+    q: query
+  });
+}
+
+export function fetchMentionThreadTargets(topicId, query = '') {
+  return Records.remote.get('mentions/thread_targets', {
+    target_topic_id: topicId,
+    q: query
+  });
+}
+
+export function fetchMentionGroupTargets(groupId, query = '') {
+  return Records.remote.get('mentions/group_targets', {
+    target_group_id: groupId,
     q: query
   });
 }
@@ -65,8 +69,8 @@ export function useCommonMentioning(model, allowMentions = true) {
     if (!unref(allowMentions)) { return; }
     if (!query.value && mentionsCache.value.length > 0) { return; }
     fetchingMentions.value = true;
-    fetchMentionItems(model.value, query.value).then(rows => {
-      mentionsCache.value = uniqBy(mentionsCache.value.concat(rows), 'handle');
+    fetchMentionItems(model.value, (query.value || '').toLowerCase()).then(rows => {
+      mentionsCache.value = uniqBy(mentionsCache.value.concat(rows), mentionItemKey);
       updateMentions();
     }).finally(() => {
       fetchingMentions.value = false;
@@ -81,6 +85,9 @@ export function useCommonMentioning(model, allowMentions = true) {
 
   const updateMentions = () => {
     mentions.value = mentionItemsMatching(mentionsCache.value, query.value);
+    if (navigatedUserIndex.value >= mentions.value.length) {
+      navigatedUserIndex.value = Math.max(0, mentions.value.length - 1);
+    }
   };
 
   return {
@@ -95,17 +102,25 @@ export function useCommonMentioning(model, allowMentions = true) {
   };
 }
 
-export function useMdMentioning(model, field, textarea, query, mentions, navigatedUserIndex, suggestionListStyles, fetchMentionable, updateMentions) {
+export function useMdMentioning(model, field, textarea, query, mentions, navigatedUserIndex, suggestionListStyles, fetchMentionable, updateMentions, onOpenThread = null) {
+  let lastSelectionStart = null;
+
   const onKeyUp = (event) => {
-    if ([38, 40, 13, 9].includes(event.keyCode)) { return; }
-    const res = textarea.value.value.slice(0, textarea.value.selectionStart).match(/@([a-z0-9_-]*)$/i);
-    if (res) {
-      query.value = res[1].toLowerCase();
+    if ([38, 40, 13, 9, 27].includes(event.keyCode)) { return; }
+    const selectionStart = textarea.value.selectionStart;
+    const extracted = extractMdMentionQuery(textarea.value.value.slice(0, selectionStart));
+    if (extracted !== null) {
+      lastSelectionStart = selectionStart;
+      if (query.value !== extracted) {
+        navigatedUserIndex.value = 0;
+      }
+      query.value = extracted;
       fetchMentionable();
       updateMentions();
       respondToKey(event);
       return updatePopup();
     } else {
+      lastSelectionStart = null;
       return query.value = null;
     }
   };
@@ -115,40 +130,81 @@ export function useMdMentioning(model, field, textarea, query, mentions, navigat
   };
 
   const respondToKey = (event) => {
+    if (event.keyCode === 27) {
+      query.value = null;
+      event.preventDefault();
+      return;
+    }
+
     if (event.keyCode === 38) {
-      navigatedUserIndex.value = ((navigatedUserIndex.value + mentions.value.length) - 1) % mentions.value.length;
+      if (mentions.value.length) {
+        navigatedUserIndex.value = ((navigatedUserIndex.value + mentions.value.length) - 1) % mentions.value.length;
+      }
       event.preventDefault();
     }
 
     // down
     if (event.keyCode === 40) {
-      navigatedUserIndex.value = (navigatedUserIndex.value + 1) % mentions.value.length;
+      if (mentions.value.length) {
+        navigatedUserIndex.value = (navigatedUserIndex.value + 1) % mentions.value.length;
+      }
       event.preventDefault();
     }
 
     // enter or tab
     if ([13, 9].includes(event.keyCode)) {
-      let user;
-      if (user = mentions.value[navigatedUserIndex.value]) {
-        selectRow(user);
-        query.value = null;
+      let item;
+      if (item = mentions.value[navigatedUserIndex.value]) {
         event.preventDefault();
+        if (isLinkableMention(item) && onOpenThread) {
+          onOpenThread(item);
+        } else {
+          selectRow(item);
+          query.value = null;
+        }
       }
     }
   };
 
-  const selectRow = (user) => {
-    const beforeText = textarea.value.value.slice(0, textarea.value.selectionStart - query.value.length);
-    const afterText = textarea.value.value.slice(textarea.value.selectionStart);
-    const caret = (beforeText + user.handle).length + 1;
-    model.value[field.value] = beforeText + user.handle + ' ' + afterText;
+  const selectRow = (item) => {
+    if (isLinkableMention(item) && !item.resolved && onOpenThread) {
+      onOpenThread(item);
+      return;
+    }
+
+    const selectionStart = lastSelectionStart ?? textarea.value.selectionStart;
+    const currentValue = textarea.value.value;
+    const activeQuery = query.value || '';
+    const afterText = currentValue.slice(selectionStart);
+    let beforeText;
+    let inserted;
+
+    if (isLinkableMention(item)) {
+      // Replace the leading "@" as well so the thread or group is inserted as a plain Markdown link.
+      beforeText = currentValue.slice(0, selectionStart - activeQuery.length - 1);
+      inserted = formatMarkdownThreadLink(item.name, item.url);
+    } else {
+      beforeText = currentValue.slice(0, selectionStart - activeQuery.length);
+      inserted = item.handle;
+    }
+
+    const caret = (beforeText + inserted).length + 1;
+    model.value[field.value] = beforeText + inserted + ' ' + afterText;
     query.value = null;
+    lastSelectionStart = null;
     // Vue writes the new value to the textarea on the next render, which moves
-    // the caret to the end. Place it after the inserted handle once that happens.
+    // the caret to the end. Place it after the inserted text once that happens.
     nextTick(() => {
       textarea.value.focus();
       textarea.value.setSelectionRange(caret, caret);
     });
+  };
+
+  const focusTextarea = () => {
+    if (!textarea.value) { return; }
+    const caret = lastSelectionStart ?? textarea.value.selectionStart;
+    textarea.value.focus();
+    textarea.value.setSelectionRange(caret, caret);
   };
 
   const updatePopup = () => {
@@ -166,6 +222,7 @@ export function useMdMentioning(model, field, textarea, query, mentions, navigat
     onKeyDown,
     respondToKey,
     selectRow,
+    focusTextarea,
     updatePopup
   };
 }

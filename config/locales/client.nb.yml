@@ -427,6 +427,7 @@ nb:
     formatting_help:
       label: Formatering
       title: Lær å bruke Markdown til å formatere teksten din
+    people: Personer
   merge_accounts:
     email_may_belong_to_another_account: Hvis denne adressen tilhører en annen konto, kan du slå sammen kontoene
     modal:
@@ -3540,3 +3541,16 @@ nb:
     external_events_count: "%{count} hendelser"
     open_external_event: Åpne hendelseslenke
     external_source: Ekstern kalender
+  mention_suggestions:
+    this_thread: Denne tråden
+    top_of_thread: Øverst i tråden
+    this_group: Denne gruppen
+    top_of_group: Øverst i gruppen
+    filter_places: Filtrer overskrifter, avstemninger, kommentarer
+    filter_headings: Filtrer overskrifter
+    headings: Overskrifter
+    polls_and_pinned: Avstemninger og festede
+    comments: Kommentarer
+    back: Tilbake
+    notify: Varsle
+    link_to: Lenk til

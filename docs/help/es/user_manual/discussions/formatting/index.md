@@ -1,10 +1,10 @@
 ---
 title: Formato
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: 7017aeac7dafc821
   attach-file: 9c366a6657d8b93b
@@ -12,7 +12,7 @@ sections:
   insert-image: 8f8608dea8221af3
   insert-link: 4eca2d6cbb23a37b
   insert-emoji: 784ff758a2d20bad
-  headings: c89df2ea57fbbd6e
+  headings: 2a1afb3d3a5f7ab8
   bold-italicize-strikethrough: 2088853c5c6da43e
   list: a440d99f305c8343
   numbered-list: cfaabe2b49698d69
@@ -26,6 +26,7 @@ sections:
   add-table: e8514328c695391f
   markdown: c8dc1dccdf3b0366
   rich-text: e22e0fa9a19cff47
+  linking-to-threads-and-groups: 3477470288b0b059
 generated:
   introduction: af03b59a4ac1cbc0
   attach-file: 7d6256f804a150da
@@ -33,7 +34,7 @@ generated:
   insert-image: 6a6302978276f263
   insert-link: 634a21652141655a
   insert-emoji: 6f71a9ebfec385fd
-  headings: 2fd5e610b7685983
+  headings: 64552fdcecbdb0d3
   bold-italicize-strikethrough: e303cd5058dd54c0
   list: 55ae96bc476041fa
   numbered-list: f73ffb26358a680f
@@ -47,6 +48,7 @@ generated:
   add-table: 1f48138c7c5d850d
   markdown: f1d1a7e056168b50
   rich-text: f30cd261ad80c2d8
+  linking-to-threads-and-groups: 3a24f2e0f2cb8188
 title_source: 29d4198e41d8221a
 title_generated: 73e1804eb968f73e
 ---
@@ -99,6 +101,24 @@ Revisa los permisos para compartir cualquier documento externo para que los part
 
 ![](format_link.png)
 
+<!-- translation-section: linking-to-threads-and-groups -->
+
+### Enlazar a hilos, encabezados y grupos
+
+Escribe **@** en cualquier lugar del editor para enlazar directamente a otro hilo, a un lugar específico dentro de un hilo o a la página de un grupo sin notificar a nadie.
+
+Empieza a escribir el título de un hilo o el nombre de un grupo después de **@** y selecciónalo de la lista.
+
+![Escribir @ para buscar hilos y grupos que enlazar en el editor](format_at_link_list.png)
+
+En un segundo paso puedes elegir la parte superior del hilo o del grupo, o limitar el enlace a un encabezado, una encuesta, un elemento fijado o un comentario.
+
+![Elegir un encabezado, una encuesta o un comentario dentro de un hilo seleccionado](format_at_link_targets.png)
+
+- Enlazar a un hilo o grupo inserta un enlace estándar y no envía notificaciones.
+- En la lista solo aparecen los hilos y grupos de la misma organización que puedes ver. En un hilo directo, solo aparecen los lugares dentro de ese hilo.
+- Enlazar no concede acceso a personas que aún no puedan ver el hilo o grupo de destino.
+
 <!-- translation-section: insert-emoji -->
 
 ## Insertar emoji
@@ -111,9 +131,9 @@ Selecciona el icono de la cara sonriente para elegir un emoji.
 
 ## Encabezados
 
-Usa **Encabezado 1**, **Encabezado 2** y **Encabezado 3** para estructurar discusiones o comentarios largos.
+Usa **Encabezado 1**, **Encabezado 2** y **Encabezado 3** para estructurar discusiones largas, descripciones de grupos o comentarios.
 
-Los comentarios que incluyen un **Encabezado 2** o un **Encabezado 3** se añaden automáticamente a la lista **Saltar a** del hilo.
+Los encabezados `H1`–`H3` en el contexto de un hilo aparecen directamente en la barra lateral **Saltar a**, y los comentarios que incluyen un encabezado `H1`–`H3` se añaden automáticamente a **Saltar a** como enlaces de hito. También puedes enlazar directamente a cualquier encabezado de un hilo o de la descripción de un grupo escribiendo **@**.
 
 ![](format_heading.png)
 

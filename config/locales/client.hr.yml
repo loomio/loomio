@@ -391,6 +391,7 @@ hr:
     unread: Nepročitano
     discussion: Rasprava
     user_guide: Vodič za korisnike
+    people: Ljudi
   merge_accounts:
     modal:
       title: Spajanje računa
@@ -3592,3 +3593,16 @@ hr:
     external_events_count: "%{count} događaja"
     open_external_event: Otvorite poveznicu događaja
     external_source: Vanjski kalendar
+  mention_suggestions:
+    this_thread: Ova nit
+    top_of_thread: Vrh niti
+    this_group: Ova grupa
+    top_of_group: Vrh grupe
+    filter_places: Filtrirajte naslove, ankete, komentare
+    filter_headings: Filtrirajte naslove
+    headings: Naslovi
+    polls_and_pinned: Ankete i prikvačeno
+    comments: Komentari
+    back: Natrag
+    notify: Obavijestite
+    link_to: Povežite s

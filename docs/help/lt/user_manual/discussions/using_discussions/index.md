@@ -4,7 +4,7 @@ sections:
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -23,7 +23,7 @@ generated:
   thread-anatomy: 032e19db932a1dbf
   discussion-context: 61ffe13872f58369
   notify-people-about-context-changes: 413c76e571b1b925
-  navigation: 006ca2fe7b17c0a5
+  navigation: 47ce2bed4dbefc82
   notifications-and-members: 757fbcee6ff370ce
   email-notifications-for-this-thread: 53d2d38d853c53ca
   invite-people: 427e85750b736d15
@@ -42,8 +42,8 @@ title_source: 99e2d1eb313f35c4
 title_generated: 43c986b2db31e2be
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-17'
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -102,13 +102,13 @@ Gijoje įrašoma, kad redagavai kontekstą, o pasirinkti žmonės gauna tavo san
 
 Dešiniosios šoninės juostos skiltis **Pereiti į** padeda judėti po giją:
 
-- **Pradžia** nukreipia į diskusijos kontekstą.
-- **Nauja tau** rodoma, kai gijoje yra neperskaitytos veiklos.
+- Viršuje esantis gijos pavadinimas nukreipia į diskusijos kontekstą, o po jo pateikiamos konteksto `H1`–`H3` antraštės.
+- Svarbių etapų nuorodos nukreipia tiesiai į prisegtus komentarus, apklausas ir išvadas.
+- **Tau nauji** rodoma, kai gijoje yra neperskaitytos veiklos.
 - **Naujausi** rodoma, kai yra naujesnės veiklos nei įkelti įrašai.
-- Svarbių etapų nuorodos nukreipia tiesiai į svarbius komentarus, apklausas ir išvadas.
-- **Pabaiga** nukreipia į naujausią gijos įrašą.
+- **Pridėti komentarą** ir **Pradėti balsavimą** nukreipia į kūrimo lauką gijos apačioje.
 
-Komentarai su H2 arba H3 antrašte, apklausos ir pasiūlymai automatiškai rodomi kaip svarbių etapų nuorodos. Pasirink bet kurį etapą, kad prie jo pereitum.
+Komentarai su `H1`–`H3` antrašte, apklausos ir pasiūlymai automatiškai rodomi kaip svarbių etapų nuorodos. Pasirink bet kurį įrašą skiltyje **Pereiti į**, kad prie jo pereitum tiesiogiai.
 
 ![](thread_timeline_1.png)
 

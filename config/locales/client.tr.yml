@@ -391,6 +391,7 @@ tr:
     unread: Okunmamış
     discussion: Tartışma
     user_guide: Kullanıcı kılavuzu
+    people: Kişiler
   merge_accounts:
     modal:
       title: Hesapları birleştir
@@ -3588,3 +3589,16 @@ tr:
     external_events_count: "%{count} etkinlik"
     open_external_event: Etkinlik bağlantısını aç
     external_source: Harici takvim
+  mention_suggestions:
+    this_thread: Bu ileti dizisi
+    top_of_thread: İleti dizisinin başı
+    this_group: Bu grup
+    top_of_group: Grubun başı
+    filter_places: Başlıkları, anketleri, yorumları filtrele
+    filter_headings: Başlıkları filtrele
+    headings: Başlıklar
+    polls_and_pinned: Anketler ve sabitlenenler
+    comments: Yorumlar
+    back: Geri
+    notify: Bildir
+    link_to: Bağlantı ver

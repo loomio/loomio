@@ -1,16 +1,16 @@
 ---
 title: スレッドの使い方
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: df6ba6e7a21f6736
   discussion-context: 166d790b7fdbd30d
   notify-people-about-context-changes: a3e21a5f3adfdd2f
-  navigation: 61cd2f7865f08475
+  navigation: 562b16dad574c44f
   notifications-and-members: a88f9b3596e05958
   email-notifications-for-this-thread: 8c89b5bfdb61217f
   invite-people: 2d41f8db28d39218
@@ -104,13 +104,13 @@ needs_review:
 
 右側のサイドバーの**ジャンプ**から、スレッド内を移動できます。
 
-- **始める**はディスカッションの背景説明に移動します。
+- 上部のスレッドタイトルはディスカッションの背景説明に移動し、その下に背景説明内の`H1`–`H3`の見出しが並びます。
+- 節目のリンクは、固定されたコメント、アンケート、結論に直接移動します。
 - **あなたにとって新しい**は、スレッドに未読のアクティビティがあるときに表示されます。
 - **最新**は、読み込まれている項目よりも新しいアクティビティがあるときに表示されます。
-- 節目のリンクは、重要なコメント、アンケート、結論に直接移動します。
-- **終わり**はスレッドの最新の項目に移動します。
+- **コメントを追加する**と**投票を開始する**は、スレッド下部の入力欄に移動します。
 
-H2またはH3の見出しを含むコメント、アンケート、提案は、節目のリンクとして自動的に表示されます。節目を選択すると、その項目に移動します。
+`H1`–`H3`の見出しを含むコメント、アンケート、提案は、節目のリンクとして自動的に表示されます。**ジャンプ**内の項目を選択すると、その項目に直接移動します。
 
 ![](thread_timeline_1.png)
 

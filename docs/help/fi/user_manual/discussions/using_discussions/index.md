@@ -1,16 +1,16 @@
 ---
 title: Keskusteluketjujen käyttö
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-17'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 8c8f6393917dc4e4
   discussion-context: 82cfa27c1c3e6161
   notify-people-about-context-changes: 89165c012a1a710e
-  navigation: e9cbf404a9e80417
+  navigation: d407d6a14fe4ba30
   notifications-and-members: 21bb3b5d392c31c2
   email-notifications-for-this-thread: 3815be85f7e40239
   invite-people: 4759f5db4b8b6c31
@@ -29,7 +29,7 @@ generated:
   thread-anatomy: 18e95a9c4b6db1ea
   discussion-context: e879f7341930033f
   notify-people-about-context-changes: f8e755524162ff09
-  navigation: a4910d1dbf2c1d1f
+  navigation: ae878d5d86bf4d92
   notifications-and-members: 18f66fe546531d54
   email-notifications-for-this-thread: 024dcb043845329b
   invite-people: f32a03c754b1649d
@@ -105,13 +105,13 @@ Ketjuun tallentuu merkintä kontekstin muokkaamisesta, ja ihmiset, joille ilmoit
 
 Oikean sivupalkin **Siirry kohtaan** -osio auttaa sinua liikkumaan ketjussa:
 
-- **Aloita** vie keskustelun kontekstiin.
+- Ylimpänä oleva ketjun otsikko vie keskustelun kontekstiin, ja sitä seuraavat kontekstin `H1`–`H3`-otsikot.
+- Tärkeiden kohtien linkit vievät suoraan kiinnitettyihin kommentteihin, kyselyihin ja johtopäätöksiin.
 - **Uusi sinulle** näkyy, kun ketjussa on lukemattomia tapahtumia.
 - **Uusin** näkyy, kun ketjussa on uudempia tapahtumia kuin parhaillaan ladatut kohdat.
-- Tärkeiden kohtien linkit vievät suoraan tärkeisiin kommentteihin, kyselyihin ja johtopäätöksiin.
-- **Loppu** vie ketjun uusimpaan kohtaan.
+- **Lisää kommentti** ja **Aloita äänestys** vievät kirjoituskenttään ketjun alaosassa.
 
-Kommentit, joissa on H2- tai H3-otsikko, sekä kyselyt ja ehdotukset näkyvät automaattisesti tärkeiden kohtien linkkeinä. Valitse haluamasi kohta siirtyäksesi siihen.
+Kommentit, joissa on `H1`–`H3`-otsikko, sekä kyselyt ja ehdotukset näkyvät automaattisesti tärkeiden kohtien linkkeinä. Valitse mikä tahansa kohta **Siirry kohtaan** -osiosta siirtyäksesi suoraan siihen.
 
 ![](thread_timeline_1.png)
 

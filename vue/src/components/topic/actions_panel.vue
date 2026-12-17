@@ -18,26 +18,75 @@ const { topic } = defineProps({
 
 const route = useRoute();
 
+function actionFromRoute(currentRoute) {
+  if (currentRoute.query?.current_action === 'add-poll' || currentRoute.hash === '#start-vote') {
+    return 'add-poll';
+  }
+  if (currentRoute.query?.current_action === 'add-comment' || currentRoute.hash === '#add-comment') {
+    return 'add-comment';
+  }
+  return null;
+}
+
 const canAddComment = computed(() => CommentAbility.canCreate(topic));
 const canStartPoll = computed(() => PollAbility.canCreate(topic));
-const forceShowCommentForm = ref(false);
-const currentAction = ref(route.query.current_action == 'add-poll' ? 'add-poll' : 'add-comment');
+const forceShowCommentForm = ref(actionFromRoute(route) === 'add-comment');
+const currentAction = ref(actionFromRoute(route) || 'add-comment');
 const newComment = ref(null);
 const poll = ref(null);
+const commentPanelRef = ref(null);
+const pollStartFormRef = ref(null);
+const pollFormMinHeight = ref(null);
 const commentFormWasOpened = ref(currentAction.value === 'add-comment');
 const pollFormWasOpened = ref(currentAction.value === 'add-poll');
+let lastCommentHeight = 0;
+let scrollFrameId = null;
 
-// Retain visited drafts, then bring the tabs into view after the selected form
-// takes its natural height. Do not reserve space from the previous form.
-watch(currentAction, action => {
+function cancelPendingScroll() {
+  if (scrollFrameId !== null) {
+    cancelAnimationFrame(scrollFrameId);
+    scrollFrameId = null;
+  }
+}
+
+function scrollPollFormIntoView(attempts = 0) {
+  scrollFrameId = null;
+  if (!poll.value || currentAction.value !== 'add-poll') { return; }
+
+  if (pollStartFormRef.value?.firstElementChild) {
+    ScrollService.scrollTo('#add-comment');
+    return;
+  }
+
+  if (attempts < 120) {
+    scrollFrameId = requestAnimationFrame(() => scrollPollFormIntoView(attempts + 1));
+  }
+}
+
+function preservePollHeight(height) {
+  const existing = parseFloat(pollFormMinHeight.value) || 0;
+  const next = Math.max(height || 0, existing);
+  if (next > 0) {
+    pollFormMinHeight.value = `${next}px`;
+  }
+}
+
+// Retain visited drafts without collapsing panel height (which would clamp
+// window.scrollY upward) while async vote components or templates load.
+watch(currentAction, (action, prevAction) => {
+  if (action === 'add-poll' && prevAction === 'add-comment' && commentPanelRef.value) {
+    const height = commentPanelRef.value.offsetHeight;
+    if (height > 0) {
+      lastCommentHeight = height;
+      preservePollHeight(height);
+    }
+  }
   if (action === 'add-comment') commentFormWasOpened.value = true;
   if (action === 'add-poll') pollFormWasOpened.value = true;
 }, {flush: 'sync'});
 
-async function selectAction(action) {
+function selectAction(action) {
   currentAction.value = action;
-  await nextTick();
-  ScrollService.scrollTo('#add-comment', 72);
 }
 
 const resetComment = () => {
@@ -50,8 +99,24 @@ const resetComment = () => {
   });
 };
 
-const setPoll = (p) => { poll.value = p; };
+const setPoll = (p) => {
+  cancelPendingScroll();
+  if (p && pollStartFormRef.value) {
+    preservePollHeight(pollStartFormRef.value.offsetHeight);
+  } else if (!p) {
+    pollFormMinHeight.value = lastCommentHeight > 0 ? `${lastCommentHeight}px` : null;
+  }
+  poll.value = p;
+  if (p) {
+    nextTick(() => {
+      scrollFrameId = requestAnimationFrame(() => scrollPollFormIntoView());
+    });
+  }
+};
 const resetPoll = () => {
+  cancelPendingScroll();
+  lastCommentHeight = 0;
+  pollFormMinHeight.value = null;
   poll.value = null;
   currentAction.value = 'add-comment';
 };
@@ -69,8 +134,11 @@ const showAddCommentForm = computed(() => {
   return true;
 });
 
-watch(() => route.query.current_action, (val) => {
-  currentAction.value = val == 'add-poll' ? 'add-poll' : 'add-comment';
+watch(() => [route.query?.current_action, route.hash], () => {
+  const nextAction = actionFromRoute(route);
+  if (!nextAction) { return; }
+  if (nextAction === 'add-comment') { forceShowCommentForm.value = true; }
+  currentAction.value = nextAction;
 });
 
 watch(() => topic.id, () => {
@@ -86,6 +154,7 @@ EventBus.$on('show-add-comment-form', () => { forceShowCommentForm.value = true;
 EventBus.$on('show-add-poll-form', () => { currentAction.value = 'add-poll'; });
 
 onUnmounted(() => {
+  cancelPendingScroll();
   EventBus.$off('show-add-comment-form');
   EventBus.$off('show-add-poll-form');
 });
@@ -110,13 +179,13 @@ section.actions-panel#add-comment(:key="topic.id" :class="{'mt-2 px-2 px-sm-4': 
         v-tab.activity-panel__add-poll(value='add-poll' :id="`topic-${topic.id}-poll-tab`" :aria-controls="`topic-${topic.id}-poll-panel`")
           span(v-t="'discussion_context.start_a_vote'")
       .actions-panel__forms
-        section(v-if="commentFormWasOpened" v-show="currentAction === 'add-comment'" role="tabpanel" :id="`topic-${topic.id}-comment-panel`" :aria-labelledby="`topic-${topic.id}-comment-tab`")
+        section(ref="commentPanelRef" v-if="commentFormWasOpened" v-show="currentAction === 'add-comment'" role="tabpanel" :id="`topic-${topic.id}-comment-panel`" :aria-labelledby="`topic-${topic.id}-comment-tab`")
           .add-comment-panel
             comment-form(
               :comment="newComment"
               @comment-submitted="resetComment")
         section(v-if="pollFormWasOpened" v-show="currentAction === 'add-poll'" role="tabpanel" :id="`topic-${topic.id}-poll-panel`" :aria-labelledby="`topic-${topic.id}-poll-tab`")
-          .poll-common-start-form
+          .poll-common-start-form(ref="pollStartFormRef" :style="pollFormMinHeight ? { minHeight: pollFormMinHeight } : null")
             poll-common-form(
               v-if="poll"
               :poll="poll"
@@ -151,5 +220,9 @@ section.actions-panel#add-comment(:key="topic.id" :class="{'mt-2 px-2 px-sm-4': 
 
 .add-comment-panel__join-actions button {
   width: 100%;
+}
+
+.actions-panel__forms {
+  overflow-anchor: none;
 }
 </style>
