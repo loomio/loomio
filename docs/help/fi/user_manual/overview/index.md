@@ -1,6 +1,6 @@
 ---
 title: Aloittaminen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: eeb1208e54aac296
   how-loomio-works: 276776a0f68d5d5f
-  groups: d47cc07448bf21ca
+  groups: 91ae08b4c6528fb5
   discussions: 71115ddfba0e7fd9
   polls-and-proposals: 514e8a7babc1693c
   try-it-out: 6d9aa09643a54803
@@ -47,7 +47,7 @@ Loomiossa on kolme pääosaa: ryhmät, keskustelut ja kyselyt.
 
 ### Ryhmät
 
-Ryhmä on paikka, jossa organisaatio, tiimi tai yhteisö voi työskennellä yhdessä. Sen etusivu kertoo ryhmän tarkoituksesta ja sisältää linkit sen ketjuihin, kyselyihin, jäseniin, tiedostoihin, tehtäviin, kirjanmerkkeihin ja asetuksiin.
+Ryhmä on paikka, jossa organisaatio, tiimi tai yhteisö voi työskennellä yhdessä. Sen etusivu kertoo ryhmän tarkoituksesta ja sisältää linkit sen ketjuihin, kyselyihin, jäseniin, tiedostoihin, tarkistuslistoihin, kirjanmerkkeihin ja asetuksiin.
 
 ![All Hands Sailing Club -ryhmän ylätunniste, kuvaus ja navigointikortit](orientation_group.png)
 

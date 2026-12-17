@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 9fd793fd5a1aca98
+  introduction: acc74587203a6549
 title: Grupid
 title_source: 39bbb719fa2b9d22
 title_generated: e3cf90836c9ca140
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,7 +17,7 @@ translated:
 
 # Grupid
 
-Loomio grupp on sinu organisatsiooni, komitee või meeskonna ühine kodu. See koondab kogu töö ühte kohta: arutelud, ettepanekud, hääletused, ülesanded, failid ja sündmused.
+Loomio grupp on sinu organisatsiooni, komitee või meeskonna ühine kodu. See koondab kogu töö ühte kohta: arutelud, ettepanekud, hääletused, kontrollnimekirjad, failid ja sündmused.
 
 ![All Hands Sailing Clubi grupi leht koos kirjelduse ja arutelude loendiga](group_page.png)
 

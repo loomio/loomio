@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: ab4abb1887b60aba
   how-loomio-works: 2dd1eab6cc07d17b
-  groups: 19d2266ff4645d9d
+  groups: dcee6af002ebe234
   discussions: a098868af4e3fc6b
   polls-and-proposals: 2a2da963546464b3
   try-it-out: 91f3c9d437adc8ec
@@ -18,7 +18,7 @@ generated:
 title: Pierwsze kroki
 title_source: 831d0f72d242b7d1
 title_generated: b4ac20b012d94452
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -47,7 +47,7 @@ Loomio składa się z trzech głównych części: grup, dyskusji i ankiet.
 
 ### Grupy
 
-Grupa to miejsce, w którym organizacja, zespół lub społeczność może współpracować. Jej strona główna wyjaśnia cel grupy i zawiera odnośniki do jej wątków, ankiet, członków, plików, zadań, zakładek i ustawień.
+Grupa to miejsce, w którym organizacja, zespół lub społeczność może współpracować. Jej strona główna wyjaśnia cel grupy i zawiera odnośniki do jej wątków, ankiet, członków, plików, list kontrolnych, zakładek i ustawień.
 
 ![Nagłówek, opis i karty nawigacyjne grupy All Hands Sailing Club](orientation_group.png)
 

@@ -1,6 +1,6 @@
 ---
 title: Formattazione
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -24,7 +24,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: c54b18c773ca5bc6
   list: f052ee47f9f5be27
   numbered-list: 2c58b93571781195
-  task-list: cd57f307330bee23
+  task-list: 8d22e589760b92af
   colors: 1e1a2bca52916ff1
   align: 2dd18db2f6755a76
   embed-videos-and-webpages: 6fadefd8d4d780c3
@@ -46,7 +46,7 @@ generated:
   code-block: 8df6506819f175eb
   divider: a3d46f13618df32b
   add-table: a1808bc23e4771aa
-  markdown: 8f8928dde61a5dc6
+  markdown: 71f80d8da19687aa
   rich-text: aefab7a658d8f16a
   linking-to-threads-and-groups: 1dd972aff42d9818
 title_source: 29d4198e41d8221a
@@ -147,11 +147,11 @@ Usa **Elenco numerato** per passaggi o elementi ordinati.
 
 <!-- translation-section: task-list -->
 
-## Lista di compiti
+## Checklist
 
-Usa **Lista di compiti** per aggiungere caselle di spunta. Inserisci una @menzione mentre scrivi un compito per assegnarlo a un membro del gruppo, poi seleziona **Aggiungi scadenza** per impostare una data di scadenza e un promemoria.
+Usa **Checklist** per aggiungere caselle di spunta. Digita una @menzione all'interno di un elemento della checklist per assegnarlo a un membro del gruppo.
 
-Consulta [Assegna e monitora i compiti](/en/user_manual/discussions/tasks/) per maggiori dettagli.
+Consulta [Checklist](/en/user_manual/discussions/tasks) per maggiori dettagli.
 
 <!-- translation-section: colors -->
 
@@ -211,9 +211,9 @@ Inserisci una tabella e usa i relativi controlli per aggiungere o rimuovere righ
 
 Seleziona **Modifica riduzione** per scrivere in Markdown.
 
-La conversione in Markdown conserva titoli, testo in grassetto e corsivo, elenchi, tabelle semplici, compiti spuntati, immagini, collegamenti e @menzioni. Video, audio e contenuti incorporati diventano collegamenti.
+La conversione in Markdown conserva titoli, testo in grassetto e corsivo, elenchi, tabelle semplici, checklist (`- [ ]`, `- [x]` e `- [-]`), immagini, collegamenti e @menzioni. Video, audio e contenuti incorporati diventano collegamenti.
 
-I colori del testo, le evidenziazioni, le sottolineature, l'allineamento e le disposizioni personalizzate delle tabelle potrebbero andare persi. Le date di scadenza e i promemoria dei compiti vengono rimossi; il ritorno al testo formattato crea nuovi compiti con lo stesso testo e lo stesso stato di spunta.
+I colori del testo, le evidenziazioni, le sottolineature, l'allineamento e le disposizioni personalizzate delle tabelle potrebbero andare persi.
 
 <!-- translation-section: rich-text -->
 

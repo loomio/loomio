@@ -1,20 +1,20 @@
 ---
 sections:
-  introduction: 1c8fbf5fd4e7be46
-  add-a-task: ad5fb7c61913ab14
-  name-and-assign-the-task-to-a-person: eaa82ddd51b76bcf
-  set-a-reminder: '048c35de6b05ac57'
-  mark-it-as-done: 02aab5e162f388e4
+  introduction: 1ebb4ca7303b08b6
+  add-a-checklist: f115b641c3808867
+  checklists-views: 1e818eb79103c275
+  working-with-items: d74545d03e449a0c
+  intended-limits: e493e96ae1ac227d
 generated:
-  introduction: 935d22763a26eed4
-  add-a-task: f6e9e46884733fab
-  name-and-assign-the-task-to-a-person: 25f1ac95206ed7f8
-  set-a-reminder: 8045f4d7b978a04e
-  mark-it-as-done: 4c6c2ddf34c43792
-title: Užduotys
-title_source: b3a60e61a5233d05
-title_generated: 3e575e4dd4bdfccc
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  introduction: 6ff832269c09430c
+  add-a-checklist: '01989b06cf307e80'
+  checklists-views: 44b1137e62c74516
+  working-with-items: 4d41f9aee0748982
+  intended-limits: 4e0aec703317e89d
+title: Kontroliniai sąrašai
+title_source: 4d03ed9d62c879a9
+title_generated: 47208e56afa3ad20
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -23,40 +23,71 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Priskirk ir sek užduotis
+# Kontroliniai sąrašai
 
-Naudok užduotis gijose ir komentaruose, kad įvardytum veiksmą, priskirtum jį kam nors, nustatytum terminą ir sektum, ar jis atliktas.
+Kontroliniai sąrašai leidžia pridėti interaktyvius žymimuosius langelius diskusijose, komentaruose, apklausose ir išvadose, o tada peržiūrėti nebaigtus punktus visoje grupėje arba priskirtus tau.
 
-<!-- translation-section: add-a-task -->
+Kontroliniai sąrašai gyvena tavo įrašuose, o ne atskiroje užduočių tvarkyklėje. Jų stiprybė – laikyti sutartus tolesnius veiksmus šalia konteksto, kuriame jie buvo nuspręsti, pavyzdžiui, susitikimų protokoluose, apklausos išvados kituose žingsniuose, renginių pasiruošimo sąrašuose arba fiksuojant, kas pasisiūlė atlikti veiksmą.
 
-## Pridėk užduotį
+<!-- translation-section: add-a-checklist -->
 
-Kai rašai giją ar komentarą, išskleisk formatavimo įrankių juostą ir spustelėk **Užduočių sąrašas**. Šalia žymimojo langelio įrašyk veiksmą.
+## Pridėk kontrolinį sąrašą
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+Kai rašai diskusiją, apklausą, išvadą ar komentarą, išskleisk formatavimo įrankių juostą ir pasirink **Kontrolinis sąrašas**, tada šalia kiekvieno žymimojo langelio įrašyk punktą.
 
-## Įvardyk užduotį ir priskirk ją žmogui
+Jei rašai Markdown formatu, kontrolinius sąrašus gali kurti tiesiogiai su standartine žymimųjų langelių sintakse:
 
-Užduotyje naudok @paminėjimą, kad priskirtum ją grupės nariui. Kai užduotis turi atsakingą asmenį, pasirodo mygtukas **Pridėti terminą**.
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-![Redaktoriaus įrankių juosta, kurioje paryškintas mygtukas Užduočių sąrašas su priskirta regatos užduotimi ir mygtuku Pridėti terminą](tasklist2.png)
+Paminėk grupės narį su **@** kontrolinio sąrašo punkte, kad priskirtum jį tam asmeniui. Paminėtas asmuo kaip įprasta gauna pranešimą, o punktas atsiranda jo asmeniniame **Kontroliniai sąrašai** rodinyje.
 
-Atidaryk **Užduotys** skiltyje **Visos grupės**, kad matytum tau priskirtas užduotis visose savo grupėse, arba atidaryk **Užduotys** grupės puslapyje, kad peržiūrėtum tos grupės užduotis. Užduotys grupuojamos pagal giją arba apklausą, ir jas gali filtruoti pagal būseną (**Atlikti**, **Atlikta** arba **Visos**), terminą (**Vėluoja**, **Kitos 7 dienos**, **Vėliau** arba **Be termino**), atsakingą asmenį (grupės puslapyje), pogrupį, kategorijos žymą arba paiešką.
+![Redaktoriaus įrankių juosta, kurioje paryškintas Kontrolinis sąrašas su priskirtu regatos kontrolinio sąrašo punktu](tasklist2.png)
 
-![Suvestinės puslapis Užduotys, kuriame rodomos atviros ir atliktos regatos užduotys su filtrais](task_list.png)
+<!-- translation-section: checklists-views -->
 
-<!-- translation-section: set-a-reminder -->
+## Kontrolinių sąrašų rodiniai
 
-## Nustatyk priminimą
+Loomio surenka kontrolinių sąrašų punktus iš neužrakintų gijų į du rodinius, sugrupuotus pagal giją, apklausą ar komentarą, kuriam jie priklauso:
 
-Spustelėk **Pridėti terminą**, kad pasirinktum terminą ir kada Loomio turėtų išsiųsti priminimą el. paštu atsakingam asmeniui. Šiame dialogo lange taip pat gali pašalinti esamą terminą.
+- **Visos grupės → Kontroliniai sąrašai** rodo kontrolinių sąrašų punktus visose tavo grupėse, kuriuose yra tavo **@paminėjimas**.
+- **Grupės puslapis → Kontroliniai sąrašai** rodo kontrolinių sąrašų punktus visoje grupėje (ir pasirinktinai pogrupiuose) su filtrais pagal būseną (**Atlikti**, **Atlikta**, **Atmesta** arba **Visi**), asmenį, pogrupį, kategorijos žymą ir paiešką.
 
-![Termino ir priminimo el. paštu dialogo langas priskirtai klubo užduočiai](taskreminderform.png)
+Kiekvienas punktas turi tiesioginę nuorodą į pradinį įrašą, kad galėtum perskaityti aplinkinį kontekstą. Kai gija užrakinama, jos kontrolinių sąrašų punktai automatiškai pašalinami iš aktyvių Kontrolinių sąrašų rodinių, bet lieka nepakitę pačioje gijoje.
 
-<!-- translation-section: mark-it-as-done -->
+Grupės administratoriai gali įjungti arba išjungti Kontrolinių sąrašų skirtuką skiltyje **Nustatymai → Funkcijos**.
 
-## Pažymėk kaip atliktą
+![Suvestinės Kontrolinių sąrašų puslapis, kuriame rodomi nebaigti ir atlikti regatos punktai su filtrais](task_list.png)
 
-![Atvaizduotas gijos kontekstas, kuriame pažymėta atlikta užduotis](taskdone.png)
+<!-- translation-section: working-with-items -->
 
-Spustelėk žymimąjį langelį šalia užduoties, kad pažymėtum ją kaip atliktą. Tai gali padaryti kai redaguoji tekstą, kai jį skaitai (jei užduotis priskirta tau) arba puslapyje **Užduotys**. Spustelėk dar kartą, kad vėl atidarytum užduotį.
+## Punktų atlikimas, atmetimas ir redagavimas
+
+![Atvaizduotas gijos kontekstas, kuriame rodomas pažymėtas atliktas kontrolinio sąrašo punktas](taskdone.png)
+
+Kontrolinio sąrašo punktai turi tris būsenas, ir visos jos saugomos tiesiogiai įrašo turinyje:
+
+- **Nebaigtas (`[ ]`):** rodomas skiltyje **Atlikti** ir įskaičiuojamas į nebaigtų punktų ženklelį.
+- **Atlikta (`[x]`):** pažymėk žymimąjį langelį šalia punkto redaguojant, skaitant įrašą arba **Kontroliniai sąrašai** rodinyje. Pažymėk jį dar kartą, kad vėl atidarytum punktą.
+- **Atmesta (`[-]`):** **Kontroliniai sąrašai** rodinyje pasirink **Atmesti** prie nebaigto punkto, kai jis nebėra reikalingas. Punktas lieka matomas įraše kaip perbrauktas, užuot ištrynus susitikimo užrašus, ir nebėra skaičiuojamas kaip nebaigtas. Pasirink **Atkurti** **Kontroliniai sąrašai** rodinyje (arba pasirink jo atmestą langelį įraše), kad vėl jį atidarytum.
+
+### Teisės ir istorija
+
+- **Pažymėjimas arba atmetimas:** Kiekvienas, kas gali redaguoti įrašą — arba bet kuris tame kontrolinio sąrašo punkte **@paminėtas** asmuo — gali pažymėti jį kaip atliktą, vėl atidaryti arba atmesti. Tai reiškia, kad asmuo, kuriam punktas priskirtas kito nario komentare, gali jį atlikti arba atmesti neturėdamas teisės redaguoti to komentaro.
+- **Redagavimas arba ištrynimas:** **Kontroliniai sąrašai** rodinyje pasirink **Redaguoti** kortelėje, kad pakeistum arba ištrintum kontrolinio sąrašo punktus pradinėje diskusijoje, apklausoje ar komentare. Mygtukas **Redaguoti** rodomas tik tada, kai turi teisę redaguoti tą įrašą.
+- **Pakeitimų istorija:** Kadangi kontrolinio sąrašo būsenos saugomos įrašo turinyje, punkto pažymėjimas, atmetimas, redagavimas ar ištrynimas įrašomas įrašo pakeitimų istorijoje.
+
+Kontroliniai sąrašai taip pat perkeliami į el. pašto pranešimus (`☐`, `☑`, `⊘`), pokalbių integracijas ir Markdown eksportus.
+
+<!-- translation-section: intended-limits -->
+
+## Numatyti apribojimai
+
+Kontroliniai sąrašai yra sąmoningai paprasti, kad Loomio išliktų sutelktas į diskusijas ir sprendimų priėmimą, o ne taptų projektų valdymo sistema.
+
+- Nėra terminų, automatinių priminimo el. laiškų, prioritetų, priklausomybių, Kanban lentų ar pasikartojančių užduočių darbo eigų.
+- Kontroliniai sąrašai geriausiai tinka trumpiems konkrečių tolesnių veiksmų sąrašams, susietiems su gija ar sprendimu.
+- Jei tavo komandai reikia projektų ar sprintų sekimo, laikyk sprendimą ir aukšto lygio išvadą Loomio ir pridėk nuorodą į specializuotą projektų valdymo įrankį. Žr. [Integracijos](/en/user_manual/integrations), kad sužinotum, kaip Loomio dera su kitais įrankiais.

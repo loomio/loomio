@@ -1,6 +1,6 @@
 ---
 title: עיצוב
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -24,7 +24,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: 52fcb3fd905f37cb
   list: 60ec8dba44c9d026
   numbered-list: 16412f17b37fddb7
-  task-list: 694041e794fd97d6
+  task-list: 553a55e661fa4b82
   colors: d9d3ddaaed8246e3
   align: 39383874c82a707a
   embed-videos-and-webpages: 1d6e7dfae1dfd84a
@@ -46,7 +46,7 @@ generated:
   code-block: 0e366e7fb57e2f4d
   divider: b6b3b4ee4707a207
   add-table: 15472003810d6b23
-  markdown: 66b078f166b7f5c1
+  markdown: 06bdf3fe3b1fca65
   rich-text: 356510c4722fc3f1
   linking-to-threads-and-groups: a4aed2c80af8f64e
 title_source: 29d4198e41d8221a
@@ -147,11 +147,11 @@ title_generated: fb76597681c2bb39
 
 <!-- translation-section: task-list -->
 
-## רשימת מטלות
+## רשימת משימות
 
-יש להשתמש ב־**רשימת מטלות** כדי להוסיף תיבות סימון. בעת כתיבת משימה, יש להקליד אזכור באמצעות @ כדי להקצות אותה לחבר קבוצה, ולאחר מכן לבחור **הוסף תאריך יעד** כדי לקבוע תאריך יעד ותזכורת.
+יש להשתמש ב־**רשימת משימות** כדי להוסיף תיבות סימון. ניתן להקליד אזכור באמצעות @ בתוך פריט ברשימת משימות כדי להקצות אותו לחבר קבוצה.
 
-לפרטים, ניתן לעיין בדף [הקצאת משימות ומעקב אחריהן](/en/user_manual/discussions/tasks/).
+לפרטים, ניתן לעיין בדף [רשימות משימות](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -211,9 +211,9 @@ title_generated: fb76597681c2bb39
 
 כדי לכתוב ב-Markdown, יש לבחור **ערוך Markdown**.
 
-המרה ל-Markdown שומרת על כותרות, טקסט מודגש ונטוי, רשימות, טבלאות בסיסיות, משימות שסומנו כבוצעו, תמונות, קישורים ואזכורים באמצעות @. סרטונים, קטעי שמע ותוכן מוטמע הופכים לקישורים.
+המרה ל-Markdown שומרת על כותרות, טקסט מודגש ונטוי, רשימות, טבלאות בסיסיות, רשימות משימות (`- [ ]`, `- [x]` ו-`- [-]`), תמונות, קישורים ואזכורים באמצעות @. סרטונים, קטעי שמע ותוכן מוטמע הופכים לקישורים.
 
-צבעי טקסט, הדגשות בצבע, קווים תחתונים, יישור ופריסות מותאמות אישית של טבלאות עלולים להיאבד. תאריכי יעד ותזכורות של משימות מוסרים; מעבר חזרה לטקסט עשיר יוצר משימות חדשות עם אותו טקסט ואותו מצב סימון.
+צבעי טקסט, הדגשות בצבע, קווים תחתונים, יישור ופריסות מותאמות אישית של טבלאות עלולים להיאבד.
 
 <!-- translation-section: rich-text -->
 

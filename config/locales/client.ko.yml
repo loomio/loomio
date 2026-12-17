@@ -25,35 +25,21 @@ ko:
     please_accept_the_terms: 약관에 동의하세요
     intro: 간단합니다 — 양식을 작성하고 무료 체험을 시작하세요
   tasks:
-    tasks: 할 일
-    your_tasks: 내 할 일
-    permission_denied: 이 할 일을 수정할 권한이 없습니다
-    due_date: 마감일
-    send_reminder: 알림 보내기 (미완료 시)
-    no_reminder: 알림 없음
-    on_due_date: 마감일 당일
-    1_day_before: 1일 전
-    2_day_before: 2일 전
-    3_day_before: 3일 전
-    7_day_before: 7일 전
-    task_placeholder: 할 일을 입력하고 {'@'}멘션으로 담당자를 지정하세요
-    add_due_date: 마감일 추가
-    task_updated_done: 할 일을 완료로 표시했습니다
-    task_updated_not_done: 할 일을 미완료로 표시했습니다
-    no_tasks_assigned: 배정된 할 일이 없습니다
     status_todo: 미완료
     status_done: 완료
-    due_any: 모든 마감일
-    due_overdue: 기한 지남
-    due_next_7_days: 앞으로 7일
-    due_later: 그 이후
-    due_none: 마감일 없음
     assigned_anyone: 모든 담당자
     assigned_me: 내게 배정됨
     search_members: 멤버 검색
-    search_tasks: 할 일 검색
-    no_open_tasks: 미완료 할 일이 없습니다.
-    no_matching_tasks: 필터에 맞는 할 일이 없습니다.
+    tasks: 체크리스트
+    your_tasks: 내 체크리스트
+    permission_denied: 이 체크리스트 항목을 수정할 권한이 없습니다
+    task_placeholder: 체크리스트 항목을 추가하고 필요하면 {'@'}멘션하세요
+    status_dismissed: 무시됨
+    search_tasks: 체크리스트 검색
+    no_open_tasks: 미완료 체크리스트 항목이 없습니다
+    no_matching_tasks: 필터와 일치하는 체크리스트 항목이 없습니다
+    no_tasks_assigned: 내게 배정된 체크리스트 항목이 없습니다
+    progress_label: "{total}개 중 {done}개 완료"
   tips:
     get_started_here: 간단한 4단계로 Loomio를 경험해 보세요
     youve_completed_all_the_steps: "\U0001F389 모든 단계를 완료했습니다"
@@ -424,6 +410,7 @@ ko:
       zoom: 확대
       align: 정렬
       customize: 맞춤 설정
+      dismiss: 무시
     formatting_help:
       label: 서식
       title: Markdown으로 글 서식을 지정하는 방법을 알아보세요
@@ -1284,7 +1271,6 @@ ko:
     bullet_list: 목록
     number_list: 번호 목록
     check_list: 체크리스트
-    task_list: 할 일 목록
     reset: 초기화
     text_color: 글자색
     background_color: 배경색
@@ -1305,6 +1291,7 @@ ko:
     edit_markdown: 마크다운 편집
     markdown_confirm: 위지윅 내용을 마크다운으로 바꾸면 일부 서식이 사라질 수 있습니다.
     upload_failed: 업로드 실패
+    task_list: 체크리스트
   action_dock:
     translate_poll: 투표 번역
     edit_stance: 입장 변경
@@ -1556,6 +1543,10 @@ ko:
       leave_group: 그룹 탈퇴
       deactivate_group: 그룹 비활성화
       subscription_status: 구독 상태
+      export_data_as_xlsx: 전체 그룹 데이터 XLSX로 내보내기
+      export_data_as_csv_zip: 전체 그룹 데이터 CSV(zip)로 내보내기
+      export_members_as_csv: 멤버 CSV로 내보내기
+      export_polls_as_csv: 투표 CSV로 내보내기
     volume:
       loud: 활동이 있을 때마다 이메일을 보냅니다.
       loud_aria_description: 이 그룹의 알림이 모든 활동으로 설정되어 있습니다. 활동이 있을 때마다 이메일을 보냅니다.
@@ -1744,6 +1735,17 @@ ko:
     as_csv: 스프레드시트에서 열기
     as_html: 브라우저에서 열기
     as_json: 개인 서버에서 이 그룹 운영
+    members_csv: 스프레드시트에서 그룹 멤버 확인
+    members_csv_description: 멤버 이름, 이메일, 역할, 직책, 대리인 상태, 투표 가중치가 담긴 CSV 파일 하나를 이메일로 보냅니다
+    polls_csv: 스프레드시트에서 투표 및 결정 검토
+    polls_csv_description: 투표, 참여 수, 설정, 결론, 링크가 정리된 CSV 파일 하나를 이메일로 보냅니다
+    as_xlsx: 스프레드시트 통합 문서 하나로 전체 그룹 데이터 열기
+    as_xlsx_description: 테이블별 탭(그룹, 멤버십, 토론, 댓글, 투표, 입장, 결론)으로 구성된 XLSX 통합 문서(.xlsx) 하나를 이메일로 보냅니다
+    as_csv_zip: 개별 CSV 파일로 전체 그룹 데이터 열기
+    as_csv_zip_description: 스프레드시트 셀 길이 제한 없이 테이블별 CSV 파일이 담긴 zip 파일을 이메일로 보냅니다
+    as_html_description: 그룹의 토론과 투표를 읽기 쉽게 정리한 HTML 아카이브를 이메일로 보냅니다
+    as_json_description: 그룹을 다른 Loomio 서버로 이전하기 위한 JSON 백업을 이메일로 보냅니다
+    manual_link_suffix: 사용자 매뉴얼의 데이터 내보내기 안내
   description_card:
     title: 그룹 설명
     placeholder: 그룹 관리자는 여기에 그룹의 목적을 적어 모두가 모인 이유를 알릴 수 있습니다.
@@ -2386,6 +2388,8 @@ ko:
     too_long: 너무 깁니다
     edit_warning: 작은 수정이나 오타 수정에만 편집을 권장합니다. 크게 바꾸려면 이 %{pollType} 투표를 마감하고 새로 시작하세요.
     no_voting: 토론 전용, 투표 불가
+    export_xlsx: 결과 내보내기 (XLSX)
+    export_csv: 결과 내보내기 (CSV)
   poll_option_form:
     name_gte_score_percent: "%{name}에 행사된 표의 %{percent}% 이상이 필요합니다"
     name_gte_voter_percent: "%{name}에 투표 자격이 있는 투표자의 %{percent}% 이상이 필요합니다"
@@ -3389,13 +3393,13 @@ ko:
     people: 사람
     recently_online: 최근 접속
     recently_online_count: 최근 접속 {count}명
-    your_tasks: 내 할 일
     tasks_todo_count: 미완료 {count}개
     bookmarks_saved_count: 저장됨 {count}개
     search_people: 사람 검색
     direct_thread: 다이렉트 스레드
     view_profile: 프로필 보기
     no_people_found: 검색된 사람이 없습니다
+    your_tasks: 내 체크리스트
   group_settings_panel:
     subtitle: 그룹 옵션
     group_administration: 그룹 관리
@@ -3419,9 +3423,9 @@ ko:
     privacy_description: 그룹을 볼 수 있는 사람과 가입 방식을 설정합니다
     permissions_description: 이 그룹에서 멤버와 관리자가 할 수 있는 작업을 선택합니다
     features: 기능
-    features_description: 캘린더, 할 일 같은 선택 그룹 기능을 켜거나 끕니다
     calendar_feature_description: 그룹 캘린더와 외부 캘린더 피드를 표시합니다
-    tasks_feature_description: 실행 항목을 관리하는 그룹 할 일 탭을 표시합니다
+    features_description: 캘린더, 체크리스트 같은 선택적 그룹 기능을 켜거나 끕니다
+    tasks_feature_description: 체크리스트 항목을 추적할 수 있도록 그룹 체크리스트 탭을 표시합니다
   pagination:
     page_of: 전체 {total}페이지 중 {page}페이지
     previous_page: 이전 페이지

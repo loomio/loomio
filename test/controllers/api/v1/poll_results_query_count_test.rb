@@ -50,13 +50,13 @@ class Api::V1::PollResultsQueryCountTest < ActionController::TestCase
 
     assert_equal 2, calculate_results_queries(small)
     assert_equal 2, calculate_results_queries(large)
-    assert_equal 27, show_queries(small)
-    assert_equal 27, show_queries(large)
+    assert_equal 28, show_queries(small)
+    assert_equal 28, show_queries(large)
   end
 
   test "unweighted poll index does not grow with the number of polls" do
-    assert_equal 32, index_queries(polls_count: 1)
-    assert_equal 32, index_queries(polls_count: 4)
+    assert_equal 33, index_queries(polls_count: 1)
+    assert_equal 33, index_queries(polls_count: 4)
   end
 
   test "weighted poll results cost a bounded constant more than unweighted results" do

@@ -2,7 +2,7 @@
 
 # Groups
 
-A Loomio group is the shared home for your organization, committee, or team. It holds all of your work in one place: discussions, proposals, polls, tasks, files, and events.
+A Loomio group is the shared home for your organization, committee, or team. It holds all of your work in one place: discussions, proposals, polls, checklists, files, and events.
 
 ![The All Hands Sailing Club group page, with its description and discussion list](group_page.png)
 

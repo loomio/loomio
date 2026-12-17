@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: aa636334b9322d42
   how-loomio-works: 9c2ce20cba63ddf5
-  groups: f5bb6c0918e3c32a
+  groups: ad8063caa6bb599f
   discussions: 5d972e24e872d455
   polls-and-proposals: a7fbd4cfca11d66c
   try-it-out: 57930d033a054983
@@ -18,7 +18,7 @@ generated:
 title: 시작하기
 title_source: 831d0f72d242b7d1
 title_generated: 8779a905898386e4
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -47,7 +47,7 @@ Loomio는 그룹, 토론, 투표라는 세 가지 주요 요소로 구성됩니�
 
 ### 그룹
 
-그룹은 조직, 팀 또는 공동체가 함께 활동하는 공간입니다. 그룹 홈페이지에서는 그룹의 목적을 설명하고 스레드, 투표, 멤버, 파일, 할 일, 북마크, 설정으로 연결되는 링크를 제공합니다.
+그룹은 조직, 팀 또는 공동체가 함께 활동하는 공간입니다. 그룹 홈페이지에서는 그룹의 목적을 설명하고 스레드, 투표, 멤버, 파일, 체크리스트, 북마크, 설정으로 연결되는 링크를 제공합니다.
 
 ![All Hands Sailing Club 그룹 헤더, 설명 및 탐색 카드](orientation_group.png)
 

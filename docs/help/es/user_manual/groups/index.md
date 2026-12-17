@@ -1,14 +1,14 @@
 ---
 title: Grupos
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: b8437ba3cc96bfc0
+  introduction: 330c602b9c223a8e
 title_source: 39bbb719fa2b9d22
 title_generated: 053f0755eeb3d882
 ---
@@ -17,7 +17,7 @@ title_generated: 053f0755eeb3d882
 
 # Grupos
 
-Un grupo de Loomio es el espacio compartido para tu organización, comité o equipo. Reúne todo tu trabajo en un solo lugar: discusiones, propuestas, encuestas, tareas, archivos y eventos.
+Un grupo de Loomio es el espacio compartido para tu organización, comité o equipo. Reúne todo tu trabajo en un solo lugar: discusiones, propuestas, encuestas, listas de tareas, archivos y eventos.
 
 ![La página del grupo All Hands Sailing Club, con su descripción y lista de discusiones](group_page.png)
 

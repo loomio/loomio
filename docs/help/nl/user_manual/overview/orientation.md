@@ -1,6 +1,6 @@
 ---
 title: Snel overzicht
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: 2bb02e1206d5ce89
   group-page: 8ff6ff6ef4de108b
-  tabs: 6f63a42d3cea9735
+  tabs: cf03135b139daf9a
   sidebar: eed45d7dd6ca864b
   user-settings: 885459716b996070
   notifications: 5701ebde679f769a
@@ -53,7 +53,7 @@ De navigatiekaarten onder de groepsbeschrijving tonen:
 - **Peilingen**: Open en gesloten peilingen in de groep, waaronder peilingen die op jouw stem wachten.
 - **Leden**: De mensen die tot de groep behoren, met een snelkoppeling om nieuwe leden uit te nodigen.
 - **Bestanden**: Bestanden die op verschillende plekken in de groep zijn toegevoegd aan discussies, reacties, voorstellen en peilingen, zodat je een document kunt vinden zonder te hoeven onthouden waar het is gedeeld.
-- **Taken**: Open en voltooide taken in de groep, met filters voor status, vervaldatum, toegewezen persoon en labels.
+- **Checklists**: Open, voltooide en genegeerde checklistitems in ontgrendelde threads in de hele groep, met filters voor status, toegewezen persoon en labels.
 - **Bladwijzers**: Discussies, reacties, peilingen, stemmen en conclusies waarvoor je in de groep een bladwijzer hebt gemaakt.
 - **Instellingen**: Groepsbeheer, lidmaatschapsopties, meldingsinstellingen, integraties en gegevensexport.
 

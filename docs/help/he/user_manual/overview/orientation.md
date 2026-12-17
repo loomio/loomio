@@ -1,6 +1,6 @@
 ---
 title: סיור קצר
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: 0630cb9eb8337956
   group-page: 8144973c0f77519d
-  tabs: a62b8b32b3d9eecc
+  tabs: 4015d95f5292e25c
   sidebar: 99ce91394501b3c7
   user-settings: d604dd306e0cc648
   notifications: 0754b90b1f977a2a
@@ -53,7 +53,7 @@ title_generated: 5352bebcbe636bfe
 - **סקרים**: סקרים פתוחים וסגורים בקבוצה, כולל סקרים הממתינים להצבעה.
 - **חברים**: האנשים השייכים לקבוצה, עם קיצור דרך להזמנת חברים חדשים.
 - **קבצים**: קבצים שצורפו לדיונים, לתגובות, להצעות ולסקרים ברחבי הקבוצה, כך שניתן למצוא מסמך בלי לזכור היכן שותף.
-- **משימות**: משימות פתוחות ומשימות שהושלמו בקבוצה, עם מסננים לפי מצב, תאריך יעד, אחראים ותגיות.
+- **רשימות משימות**: פריטי רשימת משימות פתוחים, שהושלמו ושנדחו בשרשורים שאינם נעולים ברחבי הקבוצה, עם מסננים לפי מצב, אחראים ותגיות.
 - **סימניות**: דיונים, תגובות, סקרים, הצבעות ומסקנות שנשמרו בסימניות בקבוצה.
 - **הגדרות**: ניהול הקבוצה, אפשרויות חברות, הגדרות התראות, שילובים וייצוא נתונים.
 

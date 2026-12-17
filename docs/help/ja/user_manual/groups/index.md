@@ -1,14 +1,14 @@
 ---
 title: グループ
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 16a91b6c4fae4141
+  introduction: b3a5c52d1f5aabfc
 title_source: 39bbb719fa2b9d22
 title_generated: 22e44df705a2e22a
 ---
@@ -17,7 +17,7 @@ title_generated: 22e44df705a2e22a
 
 # グループ
 
-Loomioのグループは、組織、委員会、またはチームのための共有の拠点です。ディスカッション、提案、アンケート、タスク、ファイル、イベントなど、すべての活動を一か所にまとめられます。
+Loomioのグループは、組織、委員会、またはチームのための共有の拠点です。ディスカッション、提案、アンケート、チェックリスト、ファイル、イベントなど、すべての活動を一か所にまとめられます。
 
 ![説明とディスカッション一覧が表示されたAll Hands Sailing Clubのグループページ](group_page.png)
 

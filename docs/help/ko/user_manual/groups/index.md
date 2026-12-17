@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 863aa0b59b87e5ec
+  introduction: 58e8e21b9234ee32
 title: 그룹
 title_source: 39bbb719fa2b9d22
 title_generated: 5d908dddbd3ade6c
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,7 +17,7 @@ translated:
 
 # 그룹
 
-Loomio 그룹은 조직, 위원회 또는 팀이 함께 사용하는 공동 공간입니다. 토론, 제안, 투표, 할 일, 파일, 이벤트 등 모든 업무를 한곳에 모아 둡니다.
+Loomio 그룹은 조직, 위원회 또는 팀이 함께 사용하는 공동 공간입니다. 토론, 제안, 투표, 체크리스트, 파일, 이벤트 등 모든 업무를 한곳에 모아 둡니다.
 
 ![그룹 설명과 토론 목록이 있는 All Hands Sailing Club 그룹 페이지](group_page.png)
 

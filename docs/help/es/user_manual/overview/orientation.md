@@ -1,6 +1,6 @@
 ---
 title: Visita rápida
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: c0420cf8c0e603ff
   group-page: 56335fd982f26b5a
-  tabs: f84183def6497a4d
+  tabs: 45ea74853a93bf5e
   sidebar: b30c327ce99108fd
   user-settings: daa09e8002d06453
   notifications: 5d5a78a419c467d0
@@ -27,6 +27,8 @@ generated:
   all-groups: e7df8fac4765e68e
 title_source: c41a33370cd580dd
 title_generated: fee22aa81fb97856
+needs_review:
+  tabs: check the interface label "**Configuración **" for "**Settings**"
 ---
 
 <!-- translation-section: introduction -->
@@ -53,9 +55,9 @@ Las tarjetas de navegación debajo de la descripción del grupo muestran:
 - **Sondeos**: Las encuestas abiertas y cerradas del grupo, incluidas las que esperan tu voto.
 - **Integrantes**: Las personas que pertenecen al grupo, con un acceso directo para invitar a nuevos miembros.
 - **Archivos**: Los archivos adjuntos a discusiones, comentarios, propuestas y encuestas de todo el grupo, para que puedas encontrar un documento sin recordar dónde se compartió.
-- **Tareas**: Las tareas pendientes y completadas del grupo, con filtros por estado, fecha de vencimiento, persona asignada y etiquetas.
+- **Listas de tareas**: Los elementos de listas de tareas abiertos, completados y descartados en los hilos desbloqueados de todo el grupo, con filtros por estado, persona asignada y etiquetas.
 - **Marcadores**: Las discusiones, los comentarios, las encuestas, los votos y las conclusiones que has guardado como marcadores en el grupo.
-- **Configuración **: La administración del grupo, las opciones de membresía, la configuración de notificaciones, las integraciones y la exportación de datos.
+- **Configuración**: La administración del grupo, las opciones de membresía, la configuración de notificaciones, las integraciones y la exportación de datos.
 
 Consulta [Buscar contenido](/en/user_manual/overview/finding-content) para obtener ayuda con las búsquedas, los filtros, las etiquetas, los marcadores y las discusiones sin leer.
 

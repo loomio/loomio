@@ -10,7 +10,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -18,7 +18,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -32,7 +32,7 @@ generated:
   bold-italicize-strikethrough: 9cadf8a7f934b4fd
   list: f23ef62ca47e5f8f
   numbered-list: cab2088666e647f5
-  task-list: 106aa72fa3a36979
+  task-list: 9507118e62f41442
   colors: ee7b57e1eacf81ea
   align: 49b7610d91f21bd5
   embed-videos-and-webpages: 77fa1e3be29415e8
@@ -40,7 +40,7 @@ generated:
   code-block: 8a2fdd166ee69ab8
   divider: c9f40d1daa4896cf
   add-table: 393d4e5dd6bd9955
-  markdown: 1b574888998066ce
+  markdown: '09153443635fd14a'
   rich-text: '08cd2a7e09ea115f'
   linking-to-threads-and-groups: 7f4bb0cf963dbd2b
 title: Formatering
@@ -49,7 +49,7 @@ title_generated: d2e35a950a5463df
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -147,11 +147,11 @@ Använd **Numrerad lista** för steg eller punkter i en bestämd ordning.
 
 <!-- translation-section: task-list -->
 
-## Uppgiftslista
+## Checklista
 
-Använd **Uppgiftslista** för att lägga till kryssrutor. Skriv ett @omnämnande när du skriver en uppgift för att tilldela den till en gruppmedlem. Välj sedan **Lägg till förfallodatum** för att ange ett förfallodatum och en påminnelse.
+Använd **Checklista** för att lägga till kryssrutor. Skriv ett @omnämnande i en punkt i checklistan för att tilldela den till en gruppmedlem.
 
-Se [Tilldela och följ upp uppgifter](/en/user_manual/discussions/tasks/) för mer information.
+Se [Checklistor](/en/user_manual/discussions/tasks) för mer information.
 
 <!-- translation-section: colors -->
 
@@ -211,9 +211,9 @@ Infoga en tabell och använd tabellverktygen för att lägga till eller ta bort 
 
 Välj **Redigera Markdown** för att skriva i Markdown.
 
-Vid konvertering till Markdown bevaras rubriker, fet och kursiv text, listor, enkla tabeller, avbockade uppgifter, bilder, länkar och @omnämnanden. Videor, ljud och inbäddat innehåll blir länkar.
+Vid konvertering till Markdown bevaras rubriker, fet och kursiv text, listor, enkla tabeller, checklistor (`- [ ]`, `- [x]` och `- [-]`), bilder, länkar och @omnämnanden. Videor, ljud och inbäddat innehåll blir länkar.
 
-Textfärger, färgmarkeringar, understrykningar, justering och anpassade tabellayouter kan gå förlorade. Uppgifternas förfallodatum och påminnelser tas bort. Om du byter tillbaka till formaterad text skapas nya uppgifter med samma text och samma avbockningsstatus.
+Textfärger, färgmarkeringar, understrykningar, justering och anpassade tabellayouter kan gå förlorade.
 
 <!-- translation-section: rich-text -->
 

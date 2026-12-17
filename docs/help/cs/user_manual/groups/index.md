@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
   introduction: 6be5766b46aa5da3
 title: Skupiny
 title_source: 39bbb719fa2b9d22
 title_generated: 8f4dd108d0c8045d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low

@@ -259,8 +259,20 @@ export default new class PollService {
       },
 
 
+      export_poll_xlsx: {
+        name: 'poll_common.export_xlsx',
+        icon: 'mdi-file-excel-outline',
+        menu: true,
+        canPerform() {
+          return PollAbility.canExport(poll);
+        },
+        perform() {
+          return hardReload(LmoUrlService.poll(poll, {export: 1}, {action: 'export', ext: 'xlsx', absolute: true}));
+        }
+      },
+
       export_poll: {
-        name: 'common.action.export',
+        name: 'poll_common.export_csv',
         icon: 'mdi-database-arrow-right-outline',
         menu: true,
         canPerform() {

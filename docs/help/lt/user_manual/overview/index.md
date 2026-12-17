@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 9575d0bcc25503e0
   how-loomio-works: ddec784062023585
-  groups: e237f0cfa9b9f6fe
+  groups: 27ec368ab0ba5c07
   discussions: f1fb572909ad2851
   polls-and-proposals: f583956614688220
   try-it-out: 1c65d8ab23aa511f
@@ -18,7 +18,7 @@ generated:
 title: Darbo pradžia
 title_source: 831d0f72d242b7d1
 title_generated: 63aba950e42d43cc
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -47,7 +47,7 @@ Jis padeda žmonėms aptarti temas, nagrinėti pasiūlymus ir kartu priimti spre
 
 ### Grupės
 
-Grupė yra vieta, kurioje organizacija, komanda ar bendruomenė gali dirbti kartu. Jos pagrindiniame puslapyje paaiškinamas grupės tikslas ir pateikiamos nuorodos į jos gijas, apklausas, narius, failus, užduotis, žymes ir nustatymus.
+Grupė yra vieta, kurioje organizacija, komanda ar bendruomenė gali dirbti kartu. Jos pagrindiniame puslapyje paaiškinamas grupės tikslas ir pateikiamos nuorodos į jos gijas, apklausas, narius, failus, kontrolinius sąrašus, žymes ir nustatymus.
 
 ![„All Hands Sailing Club“ grupės antraštė, aprašymas ir naršymo kortelės](orientation_group.png)
 

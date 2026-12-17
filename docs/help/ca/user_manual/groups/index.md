@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 298d3673581126e9
+  introduction: df383c1f552206d3
 title: Grups
 title_source: 39bbb719fa2b9d22
 title_generated: 768cb2c6b19020d9
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,7 +17,7 @@ translated:
 
 # Grups
 
-Un grup de Loomio és l'espai compartit de la teva organització, comitè o equip. Reuneix tota la vostra feina en un sol lloc: discussions, propostes, enquestes, tasques, fitxers i esdeveniments.
+Un grup de Loomio és l'espai compartit de la teva organització, comitè o equip. Reuneix tota la vostra feina en un sol lloc: discussions, propostes, enquestes, llistes de tasques, fitxers i esdeveniments.
 
 ![La pàgina del grup All Hands Sailing Club, amb la descripció i la llista de discussions](group_page.png)
 

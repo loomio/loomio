@@ -27,35 +27,21 @@ sl:
     newsletter_intro: Bi radi slišali o novih funkcijah, intervjujih s strankami, študijah primerov in napovedih ekipe Loomio?
     intro: Ta korak je preprost — izpolnite obrazec in začnite brezplačno preskusno obdobje
   tasks:
-    tasks: Naloge
-    your_tasks: Vaše naloge
-    permission_denied: Nimate dovoljenja za posodobitev tega opravila
-    due_date: Datum zapadlosti
-    send_reminder: Pošlji opomnik (če ni opravljen)
-    no_reminder: Brez opomina
-    on_due_date: Na datum zapadlosti
-    1_day_before: 1 dan prej
-    2_day_before: 2 dni prej
-    3_day_before: 3 dni prej
-    7_day_before: 7 dni prej
-    add_due_date: Dodajte rok
-    task_updated_done: Naloga je označena kot opravljena!
-    task_updated_not_done: Opravilo označeno kot nedokončano
-    no_tasks_assigned: Dodeljena vam ni nobena naloga
-    task_placeholder: Vnesite opravilo in {'@'}omenite nekoga, ki mu ga želite dodeliti
     status_todo: Za opraviti
     status_done: Opravljeno
-    due_any: Kateri koli rok
-    due_overdue: Zamujeno
-    due_next_7_days: Naslednjih 7 dni
-    due_later: Pozneje
-    due_none: Brez roka
     assigned_anyone: Kdor koli
     assigned_me: Dodeljeno meni
     search_members: Poiščite člane
-    search_tasks: Poiščite opravila
-    no_open_tasks: Nimate odprtih opravil.
-    no_matching_tasks: Nobeno opravilo ne ustreza vašim filtrom.
+    tasks: Kontrolni seznami
+    your_tasks: Vaši kontrolni seznami
+    permission_denied: Nimate dovoljenja za posodobitev te točke kontrolnega seznama
+    task_placeholder: Dodajte točko kontrolnega seznama in po potrebi {'@'}omenite koga
+    status_dismissed: Opuščeno
+    search_tasks: Poiščite kontrolne sezname
+    no_open_tasks: Nimate odprtih točk kontrolnih seznamov
+    no_matching_tasks: Nobena točka kontrolnega seznama ne ustreza vašim filtrom
+    no_tasks_assigned: Nobena točka kontrolnega seznama vam ni dodeljena
+    progress_label: "{done} od {total} opravljenih"
   templates:
     template_gallery: Galerija predlog
     title_template: Predloga %{title}
@@ -378,6 +364,7 @@ sl:
       export_json: Izvozi JSON
       import_json: Uvozi JSON
       save_as_template: Shranite kot predlogo
+      dismiss: Opustite
     formatting_help:
       label: Oblikovanje
       title: Naučite se uporabljati Markdown za oblikovanje besedila
@@ -1258,7 +1245,6 @@ sl:
     bullet_list: Seznam
     number_list: Oštevilčen seznam
     check_list: Kontrolni seznam
-    task_list: Seznam opravil
     reset: Ponastaviti
     text_color: Barva besedila
     background_color: Barva ozadja
@@ -1280,6 +1266,7 @@ sl:
     upload_failed: Nalaganje ni uspelo
     confirm_discard: Ali ste prepričani, da želite zavreči svoje spremembe?
     discard_draft: Zavrzi osnutek
+    task_list: Kontrolni seznam
   cover_photo_form:
     heading: Nova naslovna fotografija
     upload_link: Naloži novo naslovno fotografijo
@@ -1401,6 +1388,10 @@ sl:
       leave_group: Zapusti skupino
       deactivate_group: Deaktiviraj skupino
       subscription_status: Stanje naročnine
+      export_data_as_xlsx: Izvoz vseh podatkov skupine kot XLSX
+      export_data_as_csv_zip: Izvoz vseh podatkov skupine kot CSV (zip)
+      export_members_as_csv: Izvoz članov kot CSV
+      export_polls_as_csv: Izvoz anket kot CSV
     volume:
       loud: Pošlji email ob vsaki aktivnosti.
       loud_aria_description: Vaša glasnost obvestil za to skupino je nastavljena na Glasno. Ob vsaki dejavnosti boste prejeli e-poštno sporočilo.
@@ -1434,6 +1425,17 @@ sl:
     as_csv: Odprite ga v preglednici
     as_html: Odprite ga v brskalniku
     as_json: Gostim to skupino na svojem strežniku
+    members_csv: Preglejte člane skupine v preglednici
+    members_csv_description: Po e-pošti pošlje eno datoteko CSV z imeni članov, e-poštnimi naslovi, vlogami, nazivi, statusom delegata in težami glasov
+    polls_csv: Preglejte ankete in odločitve v preglednici
+    polls_csv_description: Po e-pošti pošlje eno datoteko CSV s seznamom anket, številom udeležencev, nastavitvami, sklepi in povezavami
+    as_xlsx: Odprite vse podatke skupine v enem delovnem zvezku preglednice
+    as_xlsx_description: Po e-pošti pošlje en delovni zvezek XLSX (.xlsx) z enim zavihkom za vsako tabelo (skupine, članstva, razprave, komentarji, ankete, stališča in sklepi)
+    as_csv_zip: Odprite vse podatke skupine kot ločene datoteke CSV
+    as_csv_zip_description: Po e-pošti pošlje datoteko zip z eno datoteko CSV za vsako tabelo brez omejitev dolžine celic v preglednici
+    as_html_description: Po e-pošti pošlje berljiv arhiv HTML razprav in anket vaše skupine
+    as_json_description: Po e-pošti pošlje varnostno kopijo JSON za selitev vaše skupine na drug strežnik Loomio
+    manual_link_suffix: o izvozu vaših podatkov v uporabniškem priročniku
   description_card:
     title: Opis skupine
     placeholder: Skrbniki skupine lahko uporabijo to področje za opis namena skupine, tako da vsi vedo, zakaj so tukaj.
@@ -2231,6 +2233,8 @@ sl:
     pct_of_vote_weight_cast: "% teže oddanih glasov"
     pct_of_assigned_vote_weight: "% dodeljene teže glasov"
     reuse_voting_options_and_settings: S predlogami lahko vsi v vaši skupini znova uporabijo možnosti glasovanja, pojasnila in nastavitve. Pred shranjevanjem preglejte vzorčno vsebino, nato pa ob ustvarjanju nove ankete izberite predlogo
+    export_xlsx: Izvoz rezultatov (XLSX)
+    export_csv: Izvoz rezultatov (CSV)
   poll_common_attachment_form:
     label: Priloge
   poll_common_add_option:
@@ -3435,13 +3439,13 @@ sl:
     people: Ljudje
     recently_online: Nedavno na spletu
     recently_online_count: 'Nedavno na spletu: {count}'
-    your_tasks: Vaša opravila
     tasks_todo_count: 'Za opraviti: {count}'
     bookmarks_saved_count: 'Shranjeno: {count}'
     search_people: Poiščite ljudi
     direct_thread: Neposredna nit
     view_profile: Oglejte si profil
     no_people_found: Ni najdenih ljudi
+    your_tasks: Vaši kontrolni seznami
   group_settings_panel:
     subtitle: Možnosti skupine
     group_administration: Upravljanje skupine
@@ -3464,10 +3468,10 @@ sl:
     profile_description: Posodobite ime skupine, oznako, opis, logotip in naslovno sliko
     privacy_description: Določite, kdo vidi skupino in kako se ljudje pridružijo
     features: Funkcije
-    features_description: Vklopite ali izklopite izbirne funkcije skupine, kot sta Koledar in Opravila
     calendar_feature_description: Prikažite koledar skupine in zunanje koledarske vire
-    tasks_feature_description: Prikažite zavihek opravil skupine za sledenje zadolžitvam
     permissions_description: Izbira, kaj lahko člani in skrbniki počnejo v tej skupini
+    features_description: Vklopite ali izklopite izbirne funkcije skupine, kot sta Koledar in Kontrolni seznami
+    tasks_feature_description: Prikažite zavihek kontrolnih seznamov skupine za sledenje točkam kontrolnih seznamov
   pagination:
     page_of: Stran {page} od {total}
     previous_page: Prejšnja stran

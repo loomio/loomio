@@ -1,6 +1,6 @@
 ---
 title: Formato
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -24,7 +24,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: 4f2f0979ba74c1e3
   list: 8286a3ec17269688
   numbered-list: 8531b424146e097e
-  task-list: c6b6fbc58df04a2a
+  task-list: 18495c8b8f373e0a
   colors: f559da186e2643f8
   align: 51841841858e3ec5
   embed-videos-and-webpages: 4d10830b8dc398aa
@@ -46,7 +46,7 @@ generated:
   code-block: 305680012f53294c
   divider: e778eda83a2c24c4
   add-table: 58c5038b37d8c08a
-  markdown: f1d1a7e056168b50
+  markdown: 06e0e52246c07af8
   rich-text: f30cd261ad80c2d8
   linking-to-threads-and-groups: 3a24f2e0f2cb8188
 title_source: 29d4198e41d8221a
@@ -149,9 +149,9 @@ Usa **Lista numerada** para pasos o elementos ordenados.
 
 ## Lista de tareas
 
-Usa **Lista de tareas** para añadir casillas de verificación. Escribe una @mención mientras redactas una tarea para asignarla a un miembro del grupo y, después, selecciona **Añadir fecha de vencimiento** para establecer una fecha de vencimiento y un recordatorio.
+Usa **Lista de tareas** para añadir casillas de verificación. Escribe una @mención dentro de un elemento de la lista de tareas para asignarlo a un miembro del grupo.
 
-Consulta [Asignar y hacer un seguimiento de las tareas](/en/user_manual/discussions/tasks/) para obtener más información.
+Consulta [Listas de tareas](/en/user_manual/discussions/tasks) para obtener más información.
 
 <!-- translation-section: colors -->
 
@@ -211,9 +211,9 @@ Inserta una tabla y usa los controles de la tabla para añadir o eliminar filas 
 
 Selecciona **Editar el descuento** para escribir en Markdown.
 
-La conversión a Markdown conserva los encabezados, el texto en negrita y cursiva, las listas, las tablas básicas, las tareas marcadas como completadas, las imágenes, los enlaces y las @menciones. Los vídeos, el audio y el contenido integrado se convierten en enlaces.
+La conversión a Markdown conserva los encabezados, el texto en negrita y cursiva, las listas, las tablas básicas, las listas de tareas (`- [ ]`, `- [x]` y `- [-]`), las imágenes, los enlaces y las @menciones. Los vídeos, el audio y el contenido integrado se convierten en enlaces.
 
-Pueden perderse los colores del texto, el resaltado, el subrayado, la alineación y la disposición personalizada de las tablas. Se eliminan las fechas de vencimiento y los recordatorios de las tareas; al volver al texto enriquecido, se crean nuevas tareas con el mismo texto y el mismo estado de completado.
+Pueden perderse los colores del texto, el resaltado, el subrayado, la alineación y la disposición personalizada de las tablas.
 
 <!-- translation-section: rich-text -->
 

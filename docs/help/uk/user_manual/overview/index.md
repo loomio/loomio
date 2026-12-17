@@ -1,6 +1,6 @@
 ---
 title: Початок роботи
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: b0c0afe9353dcc90
   how-loomio-works: 892f451d861cba11
-  groups: ff161aedf4334fc8
+  groups: 195aa643a4497163
   discussions: 295bdbbfe1efdc24
   polls-and-proposals: 796414c5d7bae87d
   try-it-out: 85f12fb9118a0567
@@ -47,7 +47,7 @@ Loomio має три основні складові: групи, обговор
 
 ### Групи
 
-Група — це місце для спільної роботи організації, команди або спільноти. Її головна сторінка пояснює мету групи та містить посилання на її теми, опитування, учасників, файли, завдання, закладки та налаштування.
+Група — це місце для спільної роботи організації, команди або спільноти. Її головна сторінка пояснює мету групи та містить посилання на її теми, опитування, учасників, файли, чеклісти, закладки та налаштування.
 
 ![Заголовок, опис та картки навігації групи All Hands Sailing Club](orientation_group.png)
 

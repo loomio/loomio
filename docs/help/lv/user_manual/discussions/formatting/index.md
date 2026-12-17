@@ -10,7 +10,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -18,7 +18,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -32,7 +32,7 @@ generated:
   bold-italicize-strikethrough: 9f78d59141fea1cf
   list: 5cab2d7198b82f23
   numbered-list: 58741d364ac7d55c
-  task-list: 9cfaa718b866062b
+  task-list: 487dec358124ed93
   colors: 8beb858c7705ac2e
   align: 1169f5217e280e91
   embed-videos-and-webpages: 70ba9b4b0a4f983b
@@ -40,7 +40,7 @@ generated:
   code-block: 8e37b8e14c2f1899
   divider: a3fc137e6210f25f
   add-table: 1f16187c8ea6899d
-  markdown: 4da33b6c112a1bf5
+  markdown: e54984508bb9d142
   rich-text: fe284260870fd259
   linking-to-threads-and-groups: 8bb54bd393b3b1ef
 title: Formatēšana
@@ -49,7 +49,7 @@ title_generated: c21dbf024a84f700
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -147,11 +147,11 @@ Izmanto **Numurēts saraksts** sakārtotiem soļiem vai vienumiem.
 
 <!-- translation-section: task-list -->
 
-## Uzdevumu saraksts
+## Kontrolsaraksts
 
-Izmanto **Uzdevumu saraksts**, lai pievienotu izvēles rūtiņas. Rakstot uzdevumu, ieraksti @pieminēšanu, lai to piešķirtu grupas dalībniekam, un pēc tam izvēlies **Pievienot termiņu**, lai iestatītu termiņu un atgādinājumu.
+Izmanto **Kontrolsaraksts**, lai pievienotu izvēles rūtiņas. Ieraksti @pieminēšanu kontrolsaraksta vienumā, lai to piešķirtu grupas dalībniekam.
 
-Plašāku informāciju skati sadaļā [Uzdevumu piešķiršana un izsekošana](/en/user_manual/discussions/tasks/).
+Plašāku informāciju skati sadaļā [Kontrolsaraksti](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -211,9 +211,9 @@ Ievieto tabulu un izmanto tabulas vadīklas, lai pievienotu vai noņemtu rindas 
 
 Izvēlies **Rediģēt Markdown**, lai rakstītu Markdown formātā.
 
-Pārveidojot uz Markdown, tiek saglabāti virsraksti, treknraksts un slīpraksts, saraksti, pamata tabulas, atzīmētie uzdevumi, attēli, saites un @pieminēšanas. Video, audio un iegultais saturs kļūst par saitēm.
+Pārveidojot uz Markdown, tiek saglabāti virsraksti, treknraksts un slīpraksts, saraksti, pamata tabulas, kontrolsaraksti (`- [ ]`, `- [x]` un `- [-]`), attēli, saites un @pieminēšanas. Video, audio un iegultais saturs kļūst par saitēm.
 
-Teksta krāsas, izcēlumi, pasvītrojums, līdzināšana un pielāgoti tabulu izkārtojumi var zust. Uzdevumu termiņi un atgādinājumi tiek noņemti; pārslēdzoties atpakaļ uz formatētu tekstu, tiek izveidoti jauni uzdevumi ar tādu pašu tekstu un atzīmēšanas stāvokli.
+Teksta krāsas, izcēlumi, pasvītrojums, līdzināšana un pielāgoti tabulu izkārtojumi var zust.
 
 <!-- translation-section: rich-text -->
 

@@ -1,6 +1,6 @@
 ---
 title: Első lépések
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: e08a064602063fdb
   how-loomio-works: 8835efeec60174ca
-  groups: e2a9628809bc05ae
+  groups: b3746d592496c9bd
   discussions: b5c764f5b467821b
   polls-and-proposals: 54f63a2198e9e7d2
   try-it-out: a53119e783fa417c
@@ -47,7 +47,7 @@ A Loomio három fő részből áll: csoportokból, beszélgetésekből és szava
 
 ### Csoportok
 
-A csoport egy szervezet, csapat vagy közösség közös munkájának helye. A kezdőoldala bemutatja a csoport célját, és hivatkozásokat tartalmaz a szálaira, szavazásaira, tagjaira, fájljaira, feladataira, könyvjelzőire és beállításaira.
+A csoport egy szervezet, csapat vagy közösség közös munkájának helye. A kezdőoldala bemutatja a csoport célját, és hivatkozásokat tartalmaz a szálaira, szavazásaira, tagjaira, fájljaira, ellenőrzőlistáira, könyvjelzőire és beállításaira.
 
 ![Az All Hands Sailing Club csoport fejléce, leírása és navigációs kártyái](orientation_group.png)
 

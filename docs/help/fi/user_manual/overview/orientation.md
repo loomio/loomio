@@ -1,6 +1,6 @@
 ---
 title: Pikakierros
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: 358f6ecdaa26bd11
   group-page: e14892f5eaa80fd9
-  tabs: f149baa2b301d43a
+  tabs: 23b335bd5bfefee1
   sidebar: 9cc87c3d1fa79cc9
   user-settings: 51e0a190d7c14efa
   notifications: 943a5e4bf5859ae5
@@ -55,7 +55,7 @@ Ryhmän kuvauksen alla olevista navigointikorteista löydät:
 - **Kyselyt**: Ryhmän avoimet ja suljetut kyselyt, myös ääntäsi odottavat kyselyt.
 - **Jäsenet**: Ryhmään kuuluvat ihmiset sekä pikavalinnan uusien jäsenten kutsumiseen.
 - **Tiedostot**: Ryhmän keskusteluihin, kommentteihin, ehdotuksiin ja kyselyihin liitetyt tiedostot, joten löydät asiakirjan muistamatta, missä se jaettiin.
-- **Tehtävät**: Ryhmän avoimet ja valmiit tehtävät sekä suodattimet tilan, määräpäivän, vastuuhenkilön ja tunnisteiden mukaan.
+- **Tarkistuslistat**: Ryhmän lukitsemattomien ketjujen avoimet, valmiit ja hylätyt tarkistuslistan kohdat sekä suodattimet tilan, vastuuhenkilön ja tunnisteiden mukaan.
 - **Kirjanmerkit**: Ryhmän keskustelut, kommentit, kyselyt, äänet ja johtopäätökset, jotka olet lisännyt kirjanmerkkeihin.
 - **asetukset**: Ryhmän hallinnan, jäsenyyden vaihtoehdot, ilmoitusasetukset, integraatiot ja tietojen viennin.
 

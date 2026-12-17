@@ -26,35 +26,21 @@ zh_CN:
     please_accept_the_terms: 请接受条款
     intro: 这一步很简单 — 填写此表即可开始免费试用
   tasks:
-    tasks: 任务
-    your_tasks: 您的任务
-    permission_denied: 您没有权限更新此任务
-    due_date: 到期日
-    send_reminder: 发送提醒（如果尚未发送）
-    no_reminder: 没有提醒
-    on_due_date: 到期日
-    1_day_before: 1天前
-    2_day_before: 2天前
-    3_day_before: 3天前
-    7_day_before: 7天前
-    task_placeholder: 输入任务并使用“@”提及某人来分配任务。
-    add_due_date: 添加截止日期
-    task_updated_done: 任务已完成！
-    task_updated_not_done: 任务标记为未完成
-    no_tasks_assigned: 您没有被分配任何任务。
     status_todo: 待办
     status_done: 已完成
-    due_any: 不限到期日
-    due_overdue: 已逾期
-    due_next_7_days: 未来7天
-    due_later: 更晚
-    due_none: 无到期日
     assigned_anyone: 任何人
     assigned_me: 分配给我
     search_members: 搜索成员
-    search_tasks: 搜索任务
-    no_open_tasks: 您没有待办任务。
-    no_matching_tasks: 没有符合筛选条件的任务。
+    tasks: 清单
+    your_tasks: 您的清单
+    permission_denied: 您无权更新此清单项
+    task_placeholder: 添加清单项，需要时可{'@'}提及他人
+    status_dismissed: 已忽略
+    search_tasks: 搜索清单
+    no_open_tasks: 您没有未完成的清单项
+    no_matching_tasks: 没有符合筛选条件的清单项
+    no_tasks_assigned: 没有分配给您的清单项
+    progress_label: 已完成 {done}/{total}
   tips:
     get_started_here: 只需 4 个简单步骤即可体验 Loomio
     youve_completed_all_the_steps: "\U0001F389 您已完成所有步骤！"
@@ -404,6 +390,7 @@ zh_CN:
       export_json: 导出 JSON
       import_json: 导入 JSON
       save_as_template: 保存为模板
+      dismiss: 忽略
     formatting_help:
       label: 格式化
       title: 学习如何使用 Markdown 格式化文本
@@ -1303,7 +1290,6 @@ zh_CN:
     bullet_list: 列表
     number_list: 编号列表
     check_list: 检查清单
-    task_list: 任务清单
     reset: 重置
     text_color: 文本颜色
     background_color: 背景颜色
@@ -1323,6 +1309,7 @@ zh_CN:
     edit_markdown: 编辑 Markdown
     markdown_confirm: 将所见即所得内容转换为 Markdown 时，部分格式可能会丢失。
     upload_failed: 上传失败
+    task_list: 清单
   cover_photo_form:
     heading: 新封面照片
     upload_link: 上传新的封面照片
@@ -1488,6 +1475,10 @@ zh_CN:
       leave_group: 离开群组
       deactivate_group: 停用群组
       subscription_status: 订阅状态
+      export_data_as_xlsx: 将所有群组数据导出为 XLSX
+      export_data_as_csv_zip: 将所有群组数据导出为 CSV（zip）
+      export_members_as_csv: 将成员导出为 CSV
+      export_polls_as_csv: 将投票导出为 CSV
     volume:
       loud: 如有活动，将发送电子邮件。
       loud_aria_description: 您已将此群组的通知音量设置为“大”。群组有活动时，您将收到电子邮件通知。
@@ -1515,6 +1506,17 @@ zh_CN:
     as_csv: 在电子表格中打开它
     as_html: 在浏览器中打开
     as_json: 这个群组托管在我自己的服务器上
+    members_csv: 在电子表格中核查群组成员
+    members_csv_description: 通过电子邮件发送单个 CSV 文件，包含成员姓名、电子邮箱、角色、头衔、代理状态和投票权重
+    polls_csv: 在电子表格中查看投票和决定
+    polls_csv_description: 通过电子邮件发送单个 CSV 文件，列出投票、参与人数、设置、结论和链接
+    as_xlsx: 在单个电子表格工作簿中打开所有群组数据
+    as_xlsx_description: 通过电子邮件发送单个 XLSX 工作簿（.xlsx），每个数据表对应一个工作表（群组、成员资格、讨论、评论、投票、立场和结论）
+    as_csv_zip: 以独立的 CSV 文件打开所有群组数据
+    as_csv_zip_description: 通过电子邮件发送一个 zip 压缩包，每个数据表对应一个 CSV 文件，无电子表格单元格长度限制
+    as_html_description: 通过电子邮件发送您群组讨论和投票的可读 HTML 存档
+    as_json_description: 通过电子邮件发送 JSON 备份，用于将您的群组迁移到另一台 Loomio 服务器
+    manual_link_suffix: 关于导出您的数据（详见用户手册）
   description_card:
     title: 组描述
     placeholder: 群组管理员可以使用此区域描述群组的目的，以便每个人都知道他们为什么在这里。
@@ -2346,6 +2348,8 @@ zh_CN:
     pct_of_vote_weight_cast: 占已投投票权重的 %
     pct_of_assigned_vote_weight: 占已分配投票权重的 %
     reuse_voting_options_and_settings: 模板让群组中的任何人都能复用投票选项、说明和设置。保存前请检查示例内容，然后在发起新投票时选择该模板
+    export_xlsx: 导出结果（XLSX）
+    export_csv: 导出结果（CSV）
   poll_common_attachment_form:
     label: 附件
   poll_common_add_option:
@@ -3359,13 +3363,13 @@ zh_CN:
     people: 人员
     recently_online: 最近在线
     recently_online_count: "{count} 人最近在线"
-    your_tasks: 您的任务
     tasks_todo_count: "{count} 项待办"
     bookmarks_saved_count: "{count} 项已收藏"
     search_people: 搜索人员
     direct_thread: 私人帖子
     view_profile: 查看个人资料
     no_people_found: 未找到相关人员
+    your_tasks: 您的清单
   group_settings_panel:
     subtitle: 群组选项
     group_administration: 群组管理
@@ -3389,9 +3393,9 @@ zh_CN:
     privacy_description: 控制谁可以查看群组以及如何加入
     permissions_description: 选择成员和管理员在此群组中的权限
     features: 功能
-    features_description: 开启或关闭日历和任务等可选群组功能
     calendar_feature_description: 显示群组日历和外部日历订阅
-    tasks_feature_description: 显示用于跟踪待办事项的群组任务标签页
+    features_description: 开启或关闭日历、清单等可选群组功能
+    tasks_feature_description: 显示群组清单标签页以跟踪清单项
   pagination:
     page_of: 第 {page} 页，共 {total} 页
     previous_page: 上一页

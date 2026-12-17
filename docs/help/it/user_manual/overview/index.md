@@ -1,6 +1,6 @@
 ---
 title: Per iniziare
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: d770754b76b54744
   how-loomio-works: 533bdb675cc06a38
-  groups: 7ce376bac669ed15
+  groups: 5edf0cfd4c256086
   discussions: 71f77cb8f2c378dc
   polls-and-proposals: b92e704f5ba63a60
   try-it-out: 1231e560d2d91400
@@ -47,7 +47,7 @@ Loomio ha tre parti principali: gruppi, discussioni e sondaggi.
 
 ### Gruppi
 
-Un gruppo è uno spazio in cui un'organizzazione, un team o una comunità possono lavorare insieme. La sua pagina iniziale spiega lo scopo del gruppo e contiene collegamenti alle sue conversazioni, ai sondaggi, ai membri, ai file, ai compiti, ai segnalibri e alle impostazioni.
+Un gruppo è uno spazio in cui un'organizzazione, un team o una comunità possono lavorare insieme. La sua pagina iniziale spiega lo scopo del gruppo e contiene collegamenti alle sue conversazioni, ai sondaggi, ai membri, ai file, alle checklist, ai segnalibri e alle impostazioni.
 
 ![Intestazione, descrizione e schede di navigazione del gruppo All Hands Sailing Club](orientation_group.png)
 

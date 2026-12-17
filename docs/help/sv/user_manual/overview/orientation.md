@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: 580fda3e4cc7311d
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: de56f07700524b02
   group-page: c3c1c7dba61e961f
-  tabs: e103286bb4677e80
+  tabs: b12e259f3d53c01b
   all-groups: e2d70e101b3cc074
   sidebar: b027226ade401453
   user-settings: bf89e3eb30d93c76
@@ -22,7 +22,7 @@ generated:
 title: Snabbtur
 title_source: c41a33370cd580dd
 title_generated: 7f1084279dc48407
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -53,7 +53,7 @@ Navigeringskorten under gruppbeskrivningen visar:
 - **Omröstningar**: Öppna och stängda omröstningar i gruppen, inklusive de som väntar på din röst.
 - **Medlemmar**: Personerna som tillhör gruppen, med en genväg för att bjuda in nya medlemmar.
 - **Filer**: Filer som bifogats till diskussioner, kommentarer, förslag och omröstningar i hela gruppen, så att du kan hitta ett dokument utan att komma ihåg var det delades.
-- **Uppgifter**: Öppna och slutförda uppgifter i gruppen, med filter för status, förfallodatum, tilldelad person och taggar.
+- **Checklistor**: Öppna, slutförda och avvisade checklistepunkter i olåsta trådar i hela gruppen, med filter för status, tilldelad person och taggar.
 - **Bokmärken**: Diskussioner, kommentarer, omröstningar, röster och slutsatser som du har bokmärkt i gruppen.
 - **Inställningar**: Gruppadministration, medlemskapsalternativ, notisinställningar, integrationer och dataexport.
 

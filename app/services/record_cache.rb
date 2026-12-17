@@ -605,6 +605,7 @@ class RecordCache
     topic_ids = collection.map(&:id)
     add_anonymous_poll_flags(topic_ids)
     add_active_polls_counts(topic_ids)
+    add_tasks_counts(topic_ids)
   end
 
   def add_anonymous_poll_flags(topic_ids)
@@ -623,6 +624,24 @@ class RecordCache
 
     counts = Poll.active.where(topic_id: ids).group(:topic_id).count
     scope[:active_polls_counts_by_topic_id].merge!(ids.index_with { |id| counts.fetch(id, 0) })
+  end
+
+  def add_tasks_counts(topic_ids)
+    scope[:tasks_counts_by_topic_id] ||= {}
+    ids = topic_ids.compact.uniq - scope[:tasks_counts_by_topic_id].keys
+    return if ids.empty?
+
+    rows = Task.where(topic_id: ids, discarded_at: nil, dismissed_at: nil)
+               .group(:topic_id)
+               .pluck(
+                 :topic_id,
+                 Arel.sql("COUNT(*) FILTER (WHERE done_at IS NOT NULL)"),
+                 Arel.sql("COUNT(*)")
+               )
+    counts = rows.each_with_object({}) do |(topic_id, done_count, total_count), hash|
+      hash[topic_id] = { done: done_count.to_i, total: total_count.to_i }
+    end
+    scope[:tasks_counts_by_topic_id].merge!(ids.index_with { |id| counts.fetch(id, { done: 0, total: 0 }) })
   end
 
   def add_discussions(collection)

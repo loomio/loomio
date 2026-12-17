@@ -1,6 +1,6 @@
 ---
 title: Formatierung
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -24,7 +24,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: bec5a0095d65f565
   list: d256f9d3784ba919
   numbered-list: '0881126467a05f83'
-  task-list: 877bd97d6a8e5028
+  task-list: cf2aeb097db4fc5d
   colors: 4736ad1f9f0b0a16
   align: e91763d58ce2f123
   embed-videos-and-webpages: 0714ccadc4487739
@@ -46,7 +46,7 @@ generated:
   code-block: 130086a47f0dacda
   divider: c9761b4c7d8591d8
   add-table: faa4bc0d7648220c
-  markdown: 814720475ee27fcc
+  markdown: bd323efa29f07c58
   rich-text: 021b1fae1a3e91a0
   linking-to-threads-and-groups: 8ce2bed69f425582
 title_source: 29d4198e41d8221a
@@ -149,11 +149,11 @@ Nutze **Nummerierte Aufzählung** für geordnete Schritte oder Einträge.
 
 <!-- translation-section: task-list -->
 
-## Aufgabenliste
+## Checkliste
 
-Nutze **Aufgabenliste**, um Kontrollkästchen hinzuzufügen. Gib beim Schreiben einer Aufgabe eine @Erwähnung ein, um sie einem Gruppenmitglied zuzuweisen. Wähle anschließend **Fälligkeitsdatum hinzufügen**, um ein Fälligkeitsdatum und eine Erinnerung festzulegen.
+Nutze **Checkliste**, um Kontrollkästchen hinzuzufügen. Gib in einem Eintrag der Checkliste eine @Erwähnung ein, um ihn einem Gruppenmitglied zuzuweisen.
 
-Weitere Informationen findest du unter [Aufgaben zuweisen und verfolgen](/en/user_manual/discussions/tasks/).
+Weitere Informationen findest du unter [Checklisten](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -213,9 +213,9 @@ Füge eine Tabelle ein und verwende die Tabellenwerkzeuge, um Zeilen und Spalten
 
 Wähle **Markdown bearbeiten**, um in Markdown zu schreiben.
 
-Bei der Umwandlung in Markdown bleiben Überschriften, fett und kursiv formatierter Text, Listen, einfache Tabellen, abgehakte Aufgaben, Bilder, Links und @Erwähnungen erhalten. Videos, Audio und eingebettete Inhalte werden zu Links.
+Bei der Umwandlung in Markdown bleiben Überschriften, fett und kursiv formatierter Text, Listen, einfache Tabellen, Checklisten (`- [ ]`, `- [x]` und `- [-]`), Bilder, Links und @Erwähnungen erhalten. Videos, Audio und eingebettete Inhalte werden zu Links.
 
-Textfarben, Hervorhebungen, Unterstreichungen, Ausrichtung und benutzerdefinierte Tabellenlayouts können verloren gehen. Fälligkeitstermine und Erinnerungen für Aufgaben werden entfernt; beim Wechsel zurück zu formatiertem Text werden neue Aufgaben mit demselben Text erstellt, die wie zuvor abgehakt oder nicht abgehakt sind.
+Textfarben, Hervorhebungen, Unterstreichungen, Ausrichtung und benutzerdefinierte Tabellenlayouts können verloren gehen.
 
 <!-- translation-section: rich-text -->
 

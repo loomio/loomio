@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 9436d52fb1abfdb7
   how-loomio-works: d558bf08d1b16cb1
-  groups: 5e6d97d45853d0f6
+  groups: 865614a6daa1b800
   discussions: 90ec9f73e494cf40
   polls-and-proposals: e8ac23bb5eb5a95b
   try-it-out: e1f36adc40baa830
@@ -18,7 +18,7 @@ generated:
 title: Primers passos
 title_source: 831d0f72d242b7d1
 title_generated: abff06cb9b010543
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -47,7 +47,7 @@ Loomio té tres parts principals: grups, discussions i enquestes.
 
 ### Grups
 
-Un grup és un espai on una organització, un equip o una comunitat poden treballar conjuntament. La seva pàgina d'inici explica la finalitat del grup i inclou enllaços als seus fils, enquestes, membres, fitxers, tasques, marcadors i configuració.
+Un grup és un espai on una organització, un equip o una comunitat poden treballar conjuntament. La seva pàgina d'inici explica la finalitat del grup i inclou enllaços als seus fils, enquestes, membres, fitxers, llistes de comprovació, marcadors i configuració.
 
 ![Capçalera, descripció i targetes de navegació del grup All Hands Sailing Club](orientation_group.png)
 

@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: f7271066b6f85627
   how-loomio-works: 2a5ecdf9eb4d74e0
-  groups: 2476f8cb38d91ba7
+  groups: 3329be1126481d7d
   discussions: 43b0404482f5dcae
   polls-and-proposals: 1cb289c3edae2e3b
   try-it-out: 870cc9d9ff69dabc
@@ -18,7 +18,7 @@ generated:
 title: Kom i gang
 title_source: 831d0f72d242b7d1
 title_generated: 4009e6c27056ce38
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -47,7 +47,7 @@ Loomio har tre hoveddeler: grupper, diskusjoner og avstemninger.
 
 ### Grupper
 
-En gruppe er et sted der en organisasjon, et team eller et fellesskap kan samarbeide. Gruppens startside forklarer formålet med gruppen og har lenker til tråder, avstemninger, medlemmer, filer, oppgaver, bokmerker og innstillinger.
+En gruppe er et sted der en organisasjon, et team eller et fellesskap kan samarbeide. Gruppens startside forklarer formålet med gruppen og har lenker til tråder, avstemninger, medlemmer, filer, sjekklister, bokmerker og innstillinger.
 
 ![Topptekst, beskrivelse og navigasjonskort for gruppen All Hands Sailing Club](orientation_group.png)
 

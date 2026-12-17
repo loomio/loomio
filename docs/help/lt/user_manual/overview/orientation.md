@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: 580fda3e4cc7311d
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: 263800b669e3d50b
   group-page: db1e41f494d00915
-  tabs: 170afb86678c1a1d
+  tabs: 3b290b62cab83a52
   all-groups: a04a0a87b64efa4c
   sidebar: f9f37c1eb8cb7073
   user-settings: 792321343470bc93
@@ -22,7 +22,7 @@ generated:
 title: Trumpa apžvalga
 title_source: c41a33370cd580dd
 title_generated: d881d0bfbdb17432
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -53,11 +53,11 @@ Naršymo kortelėse po grupės aprašymu rodoma:
 - **Apklausos**: atviros ir uždarytos grupės apklausos, įskaitant laukiančias tavo balso.
 - **Nariai**: žmonės, priklausantys grupei, su sparčiąja nuoroda pakviesti naujus narius.
 - **Failai**: failai, pridėti prie diskusijų, komentarų, pasiūlymų ir apklausų visoje grupėje, kad dokumentą būtų galima rasti neprisimenant, kur juo buvo pasidalinta.
-- **Užduotys**: atviros ir užbaigtos grupės užduotys su būsenos, termino, vykdytojo ir žymų filtrais.
-- **Žymelės**: diskusijos, komentarai, apklausos, balsai ir išvados, kurias grupėje pasižymėjai žymelėmis.
+- **Kontroliniai sąrašai**: atviri, užbaigti ir atmesti kontrolinių sąrašų punktai neužrakintose gijose visoje grupėje su būsenos, vykdytojo ir žymų filtrais.
+- **Žymės**: diskusijos, komentarai, apklausos, balsai ir išvados, kurias grupėje pasižymėjai žymėmis.
 - **Nustatymai**: grupės administravimas, narystės parinktys, pranešimų nustatymai, integracijos ir duomenų eksportavimas.
 
-Žr. [Turinio paieška](/en/user_manual/overview/finding-content), jei reikia pagalbos dėl paieškos, filtrų, žymų, žymelių ir neskaitytų diskusijų.
+Žr. [Turinio paieška](/en/user_manual/overview/finding-content), jei reikia pagalbos dėl paieškos, filtrų, žymų, žymių ir neskaitytų diskusijų.
 
 <!-- translation-section: all-groups -->
 

@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: a8481a548f65dcb9
   how-loomio-works: d8b14c869d61c41c
-  groups: 57c1f4e5b1641415
+  groups: 101c379801f16cab
   discussions: a1243e919950db0b
   polls-and-proposals: 42b534dae960c936
   try-it-out: 5c93b3182dee1414
@@ -18,7 +18,7 @@ generated:
 title: Začínáme
 title_source: 831d0f72d242b7d1
 title_generated: 46fc2ce06261a5a7
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -47,7 +47,7 @@ Loomio má tři hlavní části: skupiny, diskuse a ankety.
 
 ### Skupiny
 
-Skupina je prostor pro spolupráci organizace, týmu nebo komunity. Její úvodní stránka vysvětluje účel skupiny a odkazuje na její vlákna, ankety, členy, soubory, úkoly, záložky a nastavení.
+Skupina je prostor pro spolupráci organizace, týmu nebo komunity. Její úvodní stránka vysvětluje účel skupiny a odkazuje na její vlákna, ankety, členy, soubory, seznamy úkolů, záložky a nastavení.
 
 ![Záhlaví, popis a navigační karty skupiny All Hands Sailing Club](orientation_group.png)
 

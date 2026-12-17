@@ -1,20 +1,20 @@
 ---
 sections:
-  introduction: 1c8fbf5fd4e7be46
-  add-a-task: ad5fb7c61913ab14
-  name-and-assign-the-task-to-a-person: eaa82ddd51b76bcf
-  set-a-reminder: '048c35de6b05ac57'
-  mark-it-as-done: 02aab5e162f388e4
+  introduction: 1ebb4ca7303b08b6
+  add-a-checklist: f115b641c3808867
+  checklists-views: 1e818eb79103c275
+  working-with-items: d74545d03e449a0c
+  intended-limits: e493e96ae1ac227d
 generated:
-  introduction: 414c657a4d0e8916
-  add-a-task: d1906bc678e09884
-  name-and-assign-the-task-to-a-person: 4045e8f61ef732b7
-  set-a-reminder: 26f1c7ae2545bc96
-  mark-it-as-done: '095601ddc9309c9a'
-title: Úkoly
-title_source: b3a60e61a5233d05
-title_generated: b9bcb8b8976f0f7b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  introduction: 82732fab3ec759b1
+  add-a-checklist: a0e9a7d432c9c9e7
+  checklists-views: afc95fe974de2d6c
+  working-with-items: 350d73534b748367
+  intended-limits: 6f3fc00f414e09c0
+title: Seznamy úkolů
+title_source: 4d03ed9d62c879a9
+title_generated: 0efc133eb2ec4304
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -23,40 +23,71 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Přiřazuj a sleduj úkoly
+# Seznamy úkolů
 
-Pomocí úkolů ve vláknech a komentářích můžeš pojmenovat činnost, někomu ji přiřadit, nastavit termín a sledovat její splnění.
+Seznamy úkolů ti umožňují přidávat interaktivní zaškrtávací políčka do diskusí, komentářů, anket a závěrů a poté zobrazovat otevřené položky napříč skupinou nebo položky přiřazené tobě.
 
-<!-- translation-section: add-a-task -->
+Seznamy úkolů jsou součástí tvých příspěvků, nikoli samostatného správce úkolů. Nejlépe fungují tehdy, když chceš mít dohodnuté další kroky hned vedle kontextu, ve kterém se o nich rozhodlo — například zápisy ze schůzek, další kroky v závěru ankety, seznamy na přípravu akce nebo záznam o tom, kdo se přihlásil k určité činnosti.
 
-## Přidej úkol
+<!-- translation-section: add-a-checklist -->
 
-Při psaní vlákna nebo komentáře rozbal panel nástrojů pro formátování a klikni na **Seznam úkolů**. Vedle zaškrtávacího políčka napiš, co je potřeba udělat.
+## Přidání seznamu úkolů
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+Při psaní diskuse, ankety, závěru nebo komentáře rozbal lištu formátování, vyber **Zaškrtávací seznam** a napiš jednotlivé položky vedle jejich zaškrtávacích políček.
 
-## Pojmenuj úkol a přiřaď ho konkrétní osobě
+Pokud píšeš v Markdownu, můžeš seznamy úkolů vytvářet přímo pomocí standardní syntaxe zaškrtávacích políček:
 
-Pomocí @zmínky v úkolu ho přiřaď členovi skupiny. Jakmile je úkol někomu přiřazen, zobrazí se tlačítko **Přidat termín**.
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-![Panel nástrojů editoru se zvýrazněným tlačítkem Seznam úkolů, přiřazeným úkolem pro regatu a tlačítkem Přidat termín](tasklist2.png)
+Zmínkou člena skupiny pomocí **@** uvnitř položky seznamu úkolů mu danou položku přiřadíš. Zmínka mu odešle běžné oznámení a přidá položku do jeho osobního zobrazení **Seznamy úkolů**.
 
-Otevři **Úkoly** na stránce **Všechny skupiny** a zobraz si úkoly přiřazené tobě napříč skupinami, nebo otevři **Úkoly** na stránce skupiny a zobraz si úkoly v dané skupině. Úkoly jsou seskupené podle vlákna nebo ankety a můžeš je filtrovat podle stavu (**K vyřízení**, **Hotovo** nebo **Vše**), termínu (**Po termínu**, **Příštích 7 dní**, **Později** nebo **Bez termínu**), přiřazené osoby (na stránce skupiny), podskupiny či štítku kategorie nebo je vyhledávat.
+![Lišta editoru se zvýrazněným tlačítkem Zaškrtávací seznam a přiřazenou položkou seznamu úkolů pro regatu](tasklist2.png)
 
-![Stránka Úkoly na přehledu zobrazující otevřené a dokončené úkoly pro regatu s filtry](task_list.png)
+<!-- translation-section: checklists-views -->
 
-<!-- translation-section: set-a-reminder -->
+## Zobrazení seznamů úkolů
 
-## Nastav připomenutí
+Loomio shromažďuje položky seznamů úkolů z odemčených vláken do dvou zobrazení, seskupených podle vlákna, ankety nebo komentáře, ke kterému patří:
 
-Klikni na **Přidat termín** a vyber termín a čas, kdy má Loomio poslat e-mailové připomenutí osobě, které je úkol přiřazen. V tomto dialogu můžeš také odebrat stávající termín.
+- **Všechny skupiny → Seznamy úkolů** zobrazuje položky seznamů úkolů napříč tvými skupinami, ve kterých máš **@zmínku**.
+- **Stránka skupiny → Seznamy úkolů** zobrazuje položky seznamů úkolů napříč skupinou (a volitelně podskupinami) s filtry podle stavu (**K vyřízení**, **Hotovo**, **Zavrhnuto** nebo **Vše**), osoby, podskupiny, štítku kategorie a vyhledávání.
 
-![Dialog pro nastavení termínu a e-mailového připomenutí u přiřazeného klubového úkolu](taskreminderform.png)
+Každá položka odkazuje přímo zpět na zdrojový příspěvek, takže si můžeš přečíst okolní kontext. Když se vlákno zamkne, jeho položky seznamů úkolů z aktivních zobrazení Seznamy úkolů automaticky zmizí, zatímco ve vlákně zůstanou nedotčené.
 
-<!-- translation-section: mark-it-as-done -->
+Správci skupiny mohou kartu Seznamy úkolů zapnout nebo vypnout v **Nastavení → Funkce**.
 
-## Označ úkol jako hotový
+![Stránka Seznamy úkolů v přehledu zobrazující otevřené a dokončené položky pro regatu s filtry](task_list.png)
 
-![Zobrazený kontext vlákna se zaškrtnutým dokončeným úkolem](taskdone.png)
+<!-- translation-section: working-with-items -->
 
-Kliknutím na zaškrtávací políčko vedle úkolu ho označ jako hotový. Můžeš to udělat při úpravě textu, při jeho čtení, pokud je úkol přiřazen tobě, nebo na stránce **Úkoly**. Dalším kliknutím úkol znovu otevřeš.
+## Dokončování, zavrhování a úprava položek
+
+![Vykreslený kontext vlákna zobrazující zaškrtnutou dokončenou položku seznamu úkolů](taskdone.png)
+
+Položky seznamů úkolů mají tři stavy, přičemž všechny jsou uložené přímo v obsahu příspěvku:
+
+- **Otevřená (`[ ]`):** zobrazuje se v sekci **K vyřízení** a započítává se do počtu otevřených položek na odznaku.
+- **Hotovo (`[x]`):** vyber zaškrtávací políčko vedle položky během úprav, při čtení příspěvku nebo ze zobrazení **Seznamy úkolů**. Opětovným výběrem položku znovu otevřeš.
+- **Zavrhnuto (`[-]`):** když položka už není potřeba, vyber u otevřené položky v zobrazení **Seznamy úkolů** možnost **Zavrhnout**. Položka zůstane v příspěvku viditelná jako přeškrtnutá, místo aby se smazaly poznámky ze schůzky, a už se nepočítá mezi otevřené. Pro její znovuotevření vyber **Obnovit** v zobrazení **Seznamy úkolů** (nebo vyber její zavrhnuté políčko přímo v příspěvku).
+
+### Oprávnění a historie
+
+- **Zaškrtávání nebo zavrhování:** Kdokoli, kdo může příspěvek upravovat — nebo kdokoli s **@zmínkou** v dané položce seznamu úkolů — ji může označit jako hotovou, znovu otevřít nebo zavrhnout. To znamená, že osoba s přiřazenou položkou v komentáři jiného člena ji může dokončit nebo zavrhnout bez nutnosti mít oprávnění upravovat daný komentář.
+- **Úprava nebo smazání:** V zobrazení **Seznamy úkolů** vyber na kartě **Upravit**, čímž upravíš nebo smažeš položky seznamu úkolů ve zdrojové diskusi, anketě nebo komentáři. Tlačítko **Upravit** se zobrazí pouze tehdy, když máš oprávnění daný příspěvek upravovat.
+- **Historie revizí:** Protože stavy seznamů úkolů jsou uložené přímo v obsahu příspěvku, každé zaškrtnutí, zavrhnutí, úprava nebo smazání položky se zaznamená do historie revizí příspěvku.
+
+Seznamy úkolů se také přenášejí do e-mailových oznámení (`☐`, `☑`, `⊘`), chatových integrací a exportů do Markdownu.
+
+<!-- translation-section: intended-limits -->
+
+## Záměrná omezení
+
+Seznamy úkolů jsou záměrně jednoduché, aby Loomio zůstalo zaměřené na diskuse a rozhodování a nestalo se systémem pro řízení projektů.
+
+- Neobsahují termíny splnění, automatické e-mailové připomínky, priority, závislosti, Kanban nástěnky ani opakující se pracovní postupy úkolů.
+- Seznamy úkolů nejlépe fungují pro krátké seznamy konkrétních dalších kroků navázaných na vlákno nebo rozhodnutí.
+- Pokud tvůj tým potřebuje sledování projektů nebo sprintů, ponech rozhodnutí a celkový závěr v Loomiu a přidej odkaz na svůj specializovaný nástroj pro řízení projektů. Podívej se na [Integrace](/en/user_manual/integrations), jak Loomio zapadá vedle dalších nástrojů.

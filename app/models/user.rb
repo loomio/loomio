@@ -6,7 +6,7 @@ class User < ApplicationRecord
   include HasRichText
   include LocalesHelper
 
-  is_rich_text on: :short_bio
+  is_rich_text on: :short_bio, materialize_tasks: false
 
   extend HasTokens
   extend HasDefaults

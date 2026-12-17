@@ -330,7 +330,7 @@ class Api::V1::DiscussionTemplatesControllerTest < ActionController::TestCase
       process_name: "Original",
       process_subtitle: "subtitle"
     )
-    description = "<li data-uid='123' data-type='taskItem' data-checked='false' data-author-id='#{@admin.id}'>do the thing</li>"
+    description = "<li data-type='taskItem' data-checked='false'>do the thing</li>"
 
     sign_in @admin
     put :update, params: {

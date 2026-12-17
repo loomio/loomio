@@ -1,6 +1,6 @@
 ---
 title: Formázás
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -24,7 +24,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: 998826f745cfe2cd
   list: 3c58f4ffd9a57ac1
   numbered-list: a628ac8a89ff8843
-  task-list: 5a1229ac690874bf
+  task-list: d077fb9a089743d4
   colors: 810eaa40eab727a4
   align: 539ca4840533c102
   embed-videos-and-webpages: 75139dde055ca301
@@ -46,7 +46,7 @@ generated:
   code-block: d5b2ec500174346b
   divider: 87c3d18e01cd8010
   add-table: dd6f0e4ce885df80
-  markdown: efcb0daf1a5f7069
+  markdown: 7773f0f19574a2ed
   rich-text: 12a67cd9d37610e4
   linking-to-threads-and-groups: b4c8e3a0fde811e0
 title_source: 29d4198e41d8221a
@@ -147,11 +147,11 @@ Használd a **Számozott lista** eszközt a sorrendbe rendezett lépésekhez vag
 
 <!-- translation-section: task-list -->
 
-## Feladatlista
+## Ellenőrzőlista
 
-A **Feladatlista** eszközzel jelölőnégyzeteket adhatsz a szöveghez. A feladat írásakor írj be egy @említést, hogy hozzárendeld a feladatot a csoport egyik tagjához, majd válaszd az **Adj meg egy határidőt** lehetőséget a határidő és az emlékeztető beállításához.
+Az **Ellenőrzőlista** eszközzel jelölőnégyzeteket adhatsz a szöveghez. Írj be egy @említést egy ellenőrzőlista-elembe, hogy hozzárendeld a csoport egyik tagjához.
 
-A részleteket a [Feladatok kiosztása és követése](/en/user_manual/discussions/tasks/) oldalon találod.
+A részleteket az [Ellenőrzőlisták](/en/user_manual/discussions/tasks) oldalon találod.
 
 <!-- translation-section: colors -->
 
@@ -211,9 +211,9 @@ Szúrj be egy táblázatot, majd a táblázat vezérlőivel adj hozzá vagy táv
 
 Ha Markdownban szeretnél írni, válaszd a **Markdown szerkesztése** lehetőséget.
 
-A Markdownra alakítás megőrzi a címsorokat, a félkövér és dőlt szöveget, a listákat, az egyszerű táblázatokat, a kipipált feladatokat, a képeket, a hivatkozásokat és az @említéseket. A videók, a hanganyagok és a beágyazott tartalmak hivatkozásokká alakulnak.
+A Markdownra alakítás megőrzi a címsorokat, a félkövér és dőlt szöveget, a listákat, az egyszerű táblázatokat, az ellenőrzőlistákat (`- [ ]`, `- [x]` és `- [-]`), a képeket, a hivatkozásokat és az @említéseket. A videók, a hanganyagok és a beágyazott tartalmak hivatkozásokká alakulnak.
 
-A szövegszínek, a kiemelések, az aláhúzás, az igazítás és a táblázatok egyéni elrendezése elveszhet. A feladatok határideje és az emlékeztetők törlődnek; a formázott szövegre való visszaváltás új feladatokat hoz létre ugyanazzal a szöveggel és kipipálási állapottal.
+A szövegszínek, a kiemelések, az aláhúzás, az igazítás és a táblázatok egyéni elrendezése elveszhet.
 
 <!-- translation-section: rich-text -->
 

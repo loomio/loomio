@@ -27,35 +27,21 @@ pl:
     newsletter_intro: Chcesz usłyszeć o nowych funkcjach, wywiadach z klientami, studiach przypadków i ogłoszeniach zespołu Loomio?
     intro: To proste — wypełnij formularz, aby rozpocząć bezpłatny okres próbny
   tasks:
-    tasks: Zadania
-    your_tasks: Twoje zadania
-    permission_denied: " Nie masz uprawnień, aby zaktualizować to zadanie"
-    due_date: Termin
-    send_reminder: Wyślij przypomnienie (jeśli nie zostało zrobione)
-    no_reminder: Brak przypomnienia
-    on_due_date: W terminie
-    1_day_before: 1 dzień przed
-    2_day_before: 2 dni przed
-    3_day_before: 3 dni przed
-    7_day_before: 7 dni przed
-    add_due_date: Dodaj termin
-    task_updated_done: Zadanie oznaczone jako wykonane!
-    task_updated_not_done: Zadanie oznaczone jako niewykonane
-    no_tasks_assigned: Nie ma przypisanych Ci zadań
-    task_placeholder: Wprowadź zadanie i {'@'}wspomnij kogoś, komu chcesz je przypisać
     status_todo: Do zrobienia
     status_done: Wykonane
-    due_any: Dowolny termin
-    due_overdue: Po terminie
-    due_next_7_days: Najbliższe 7 dni
-    due_later: Później
-    due_none: Bez terminu
     assigned_anyone: Każdy
     assigned_me: Przypisane do mnie
     search_members: Szukaj członków
-    search_tasks: Szukaj zadań
-    no_open_tasks: Nie masz zadań do zrobienia.
-    no_matching_tasks: Żadne zadania nie pasują do filtrów.
+    tasks: Listy kontrolne
+    your_tasks: Twoje listy kontrolne
+    permission_denied: Nie masz uprawnień do aktualizacji tego elementu listy kontrolnej
+    task_placeholder: Dodaj element listy kontrolnej i {'@'}wspomnij o kimś w razie potrzeby
+    status_dismissed: Odrzucone
+    search_tasks: Szukaj list kontrolnych
+    no_open_tasks: Nie masz otwartych elementów list kontrolnych
+    no_matching_tasks: Brak elementów list kontrolnych pasujących do filtrów
+    no_tasks_assigned: Brak elementów list kontrolnych przypisanych do Ciebie
+    progress_label: Wykonano {done} z {total}
   templates:
     template_gallery: Galeria szablonów
     title_template: Szablon %{title}
@@ -378,6 +364,7 @@ pl:
       export_json: Eksportuj json
       import_json: Importuj json
       save_as_template: Zapisz jako szablon
+      dismiss: Odrzuć
     formatting_help:
       label: Formatowanie
       title: Naucz się używać Markdown, by sformatować swój tekst
@@ -1264,7 +1251,6 @@ pl:
     bullet_list: Lista
     number_list: Lista numerowana
     check_list: Lista kontrolna
-    task_list: Lista zadań
     reset: Resetuj
     text_color: Kolor tekstu
     background_color: Kolor tła
@@ -1286,6 +1272,7 @@ pl:
     upload_failed: Przesyłanie nie powiodło się
     confirm_discard: Czy na pewno chcesz odrzucić zmiany?
     discard_draft: Odrzuć wersję roboczą
+    task_list: Lista kontrolna
   cover_photo_form:
     heading: Nowe zdjęcie w tle
     upload_link: Prześlij nowe zdjęcie w tle
@@ -1407,6 +1394,10 @@ pl:
       leave_group: Opuść grupę
       deactivate_group: Dezaktywuj grupę
       subscription_status: Status subskrypcji
+      export_data_as_xlsx: Eksportuj wszystkie dane grupy jako XLSX
+      export_data_as_csv_zip: Eksportuj wszystkie dane grupy jako CSV (zip)
+      export_members_as_csv: Eksportuj członków jako CSV
+      export_polls_as_csv: Eksportuj ankiety jako CSV
     volume:
       loud: Wyślij wiadomość e-mail jeśli pojawi się aktywność.
       loud_aria_description: Poziom powiadomień dla tej grupy jest ustawiony na Głośny. Będziesz otrzymywać wiadomości w przypadku każdej aktywności.
@@ -1440,6 +1431,17 @@ pl:
     as_csv: Otwórz w arkuszu kalkulacyjnym
     as_html: Otwórz w przeglądarce
     as_json: Hostuj tę grupę na moim własnym serwerze
+    members_csv: Sprawdź członków grupy w arkuszu kalkulacyjnym
+    members_csv_description: Wysyła e-mailem jeden plik CSV z nazwami członków, adresami e-mail, rolami, tytułami, statusem delegata i wagami głosów
+    polls_csv: Przejrzyj ankiety i decyzje w arkuszu kalkulacyjnym
+    polls_csv_description: Wysyła e-mailem jeden plik CSV z listą ankiet, liczbą uczestników, ustawieniami, konkluzjami i linkami
+    as_xlsx: Otwórz wszystkie dane grupy w jednym skoroszycie
+    as_xlsx_description: Wysyła e-mailem jeden skoroszyt XLSX (.xlsx) z osobną kartą dla każdej tabeli (grupy, członkostwa, dyskusje, komentarze, ankiety, stanowiska i konkluzje)
+    as_csv_zip: Otwórz wszystkie dane grupy jako osobne pliki CSV
+    as_csv_zip_description: Wysyła e-mailem plik zip z jednym plikiem CSV na tabelę, bez limitów długości komórek arkusza
+    as_html_description: Wysyła e-mailem czytelne archiwum HTML z dyskusjami i ankietami twojej grupy
+    as_json_description: Wysyła e-mailem kopię zapasową JSON do przeniesienia grupy na inny serwer Loomio
+    manual_link_suffix: o eksportowaniu danych w podręczniku użytkownika
   description_card:
     title: Opis grupy
     placeholder: Administratorzy grupy mogą użyć tego obszaru do opisania celu grupy, aby każdy wiedział, po co tu jest.
@@ -2254,6 +2256,8 @@ pl:
     pct_of_vote_weight_cast: "% wagi oddanych głosów"
     pct_of_assigned_vote_weight: "% przydzielonej wagi głosów"
     reuse_voting_options_and_settings: Szablony pozwalają każdej osobie w twojej grupie ponownie użyć opcji ankiety, objaśnień i ustawień. Sprawdź przykładową treść przed zapisaniem, a potem wybierz szablon przy tworzeniu nowej ankiety
+    export_xlsx: Eksportuj wyniki (XLSX)
+    export_csv: Eksportuj wyniki (CSV)
   poll_common_attachment_form:
     label: Załączniki
   poll_common_add_option:
@@ -3462,13 +3466,13 @@ pl:
     people: Osoby
     recently_online: Ostatnio online
     recently_online_count: "{count} ostatnio online"
-    your_tasks: Twoje zadania
     tasks_todo_count: "{count} do zrobienia"
     bookmarks_saved_count: "{count} zapisanych"
     search_people: Szukaj osób
     direct_thread: Bezpośredni wątek
     view_profile: Zobacz profil
     no_people_found: Nie znaleziono osób
+    your_tasks: Twoje listy kontrolne
   group_settings_panel:
     subtitle: Opcje grupy
     group_administration: Zarządzanie grupą
@@ -3492,9 +3496,9 @@ pl:
     privacy_description: Określ, kto widzi grupę i jak można do niej dołączyć
     permissions_description: Wybierz, co członkowie i administratorzy mogą robić w tej grupie
     features: Funkcje
-    features_description: Włącz lub wyłącz opcjonalne funkcje grupy, takie jak Kalendarz i Zadania
     calendar_feature_description: Pokaż kalendarz grupy i zewnętrzne kanały kalendarza
-    tasks_feature_description: Pokaż zakładkę zadań grupy do śledzenia działań
+    features_description: Włącz lub wyłącz opcjonalne funkcje grupy, takie jak Kalendarz i Listy kontrolne
+    tasks_feature_description: Pokaż kartę list kontrolnych grupy do śledzenia ich elementów
   pagination:
     page_of: Strona {page} z {total}
     previous_page: Poprzednia strona

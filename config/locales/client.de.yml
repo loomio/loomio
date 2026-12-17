@@ -27,35 +27,21 @@ de:
     newsletter_intro: Möchtest du über neue Funktionen, Kundeninterviews, Fallstudien und Ankündigungen des Loomio-Teams informiert werden?
     intro: Das geht ganz einfach — fülle dieses Formular aus, um deine kostenlose Testversion zu starten
   tasks:
-    tasks: Aufgaben
-    your_tasks: Deine Aufgaben
-    permission_denied: Du bist nicht berechtigt, diese Aufgabe zu aktualisieren
-    due_date: Fälligkeitstag
-    send_reminder: Erinnerung senden (falls nicht erledigt)
-    no_reminder: Keine Erinnerug
-    on_due_date: Am Fälligkeitsdatum
-    1_day_before: 1 Tag vorher
-    2_day_before: 2 Tage vorher
-    3_day_before: 3 Tage vorher
-    7_day_before: 7 Tage vorher
-    add_due_date: Fälligkeitsdatum hinzufügen
-    task_updated_done: Aufgabe als erledigt markiert!
-    task_updated_not_done: Aufgabe als nicht erledigt markiert
-    no_tasks_assigned: Dir sind keine Aufgaben zugewiesen
-    task_placeholder: Gib eine Aufgabe ein und {'@'}erwähne jemanden, der sie zuweisen soll
     status_todo: Zu erledigen
     status_done: Erledigt
-    due_any: Beliebiges Fälligkeitsdatum
-    due_overdue: Überfällig
-    due_next_7_days: Nächste 7 Tage
-    due_later: Später
-    due_none: Kein Fälligkeitsdatum
     assigned_anyone: Alle
     assigned_me: Mir zugewiesen
     search_members: Mitglieder suchen
-    search_tasks: Aufgaben suchen
-    no_open_tasks: Du hast keine offenen Aufgaben.
-    no_matching_tasks: Keine Aufgaben passen zu deinen Filtern.
+    tasks: Checklisten
+    your_tasks: Deine Checklisten
+    permission_denied: Du hast keine Berechtigung, diesen Checklistenpunkt zu aktualisieren
+    task_placeholder: Füge einen Checklistenpunkt hinzu und {'@'}erwähne bei Bedarf jemanden
+    status_dismissed: Verworfen
+    search_tasks: Checklisten suchen
+    no_open_tasks: Du hast keine offenen Checklistenpunkte
+    no_matching_tasks: Keine Checklistenpunkte entsprechen deinen Filtern
+    no_tasks_assigned: Dir sind keine Checklistenpunkte zugewiesen
+    progress_label: "{done} von {total} erledigt"
   templates:
     template_gallery: Vorlagengalerie
     title_template: "%{title}-Vorlage"
@@ -384,6 +370,7 @@ de:
       export_json: JSON exportieren
       import_json: JSON importieren
       save_as_template: Als Vorlage speichern
+      dismiss: Verwerfen
     formatting_help:
       label: Markdown-Formatierung
       title: Mehr über die Textformatierung mit Markdown lernen
@@ -1270,7 +1257,6 @@ de:
     bullet_list: Aufzählung
     number_list: Nummerierte Aufzählung
     check_list: Checkliste
-    task_list: Aufgabenliste
     reset: Zurücksetzen
     text_color: Textfarbe
     background_color: Hintergrundfarbe
@@ -1292,6 +1278,7 @@ de:
     upload_failed: Hochladen fehlgeschlagen
     confirm_discard: Möchtest du deine Änderungen wirklich verwerfen?
     discard_draft: Entwurf verwerfen
+    task_list: Checkliste
   cover_photo_form:
     heading: Neues Titelfoto
     upload_link: Neues Titelfoto hochladen
@@ -1413,6 +1400,10 @@ de:
       leave_group: Gruppe verlassen
       deactivate_group: Gruppe deaktivieren
       subscription_status: Status der Einladungen
+      export_data_as_xlsx: Alle Gruppendaten als XLSX exportieren
+      export_data_as_csv_zip: Alle Gruppendaten als CSV (ZIP) exportieren
+      export_members_as_csv: Mitglieder als CSV exportieren
+      export_polls_as_csv: Abstimmungen als CSV exportieren
     volume:
       loud: E-Mail senden, sobald Aktuelles existiert.
       loud_aria_description: Deine Benachrichtigungseinstellungen für diese Gruppe steht auf "Laut". Du wirst per E-Mail benachrichtigt, sobald etwas in der Gruppe geschieht.
@@ -1446,6 +1437,17 @@ de:
     as_csv: In einer Tabellenkalkulation öffnen
     as_html: In einem Browser öffnen
     as_json: Diese Gruppe auf meinem eigen Server hosten
+    members_csv: Gruppenmitglieder in einer Tabelle prüfen
+    members_csv_description: Sendet per E-Mail eine einzelne CSV-Datei mit Namen, E-Mail-Adressen, Rollen, Titeln, Delegiertenstatus und Stimmgewichten der Mitglieder
+    polls_csv: Abstimmungen und Entscheidungen in einer Tabelle prüfen
+    polls_csv_description: Sendet per E-Mail eine einzelne CSV-Datei mit Abstimmungen, Beteiligungszahlen, Einstellungen, Fazits und Links
+    as_xlsx: Alle Gruppendaten in einer einzelnen Arbeitsmappe öffnen
+    as_xlsx_description: Sendet per E-Mail eine einzelne XLSX-Arbeitsmappe (.xlsx) mit einem Tabellenblatt pro Tabelle (Gruppen, Mitgliedschaften, Diskussionen, Kommentare, Abstimmungen, Positionen und Fazits)
+    as_csv_zip: Alle Gruppendaten als einzelne CSV-Dateien öffnen
+    as_csv_zip_description: Sendet per E-Mail eine ZIP-Datei mit einer CSV-Datei pro Tabelle ohne Zeichenbegrenzung für Tabellenzellen
+    as_html_description: Sendet per E-Mail ein lesbares HTML-Archiv der Diskussionen und Abstimmungen deiner Gruppe
+    as_json_description: Sendet per E-Mail ein JSON-Backup für den Umzug deiner Gruppe auf einen anderen Loomio-Server
+    manual_link_suffix: über den Datenexport im Handbuch
   description_card:
     title: Gruppenbeschreibung
     placeholder: 'Als Gruppen Admin kannst du hier den Zielsetzung der Gruppe beschreiben and deine  Mitglieder mitteilen. '
@@ -2262,6 +2264,8 @@ de:
     pct_of_vote_weight_cast: "% des abgegebenen Stimmgewichts"
     pct_of_assigned_vote_weight: "% des zugewiesenen Stimmgewichts"
     reuse_voting_options_and_settings: Mit Vorlagen können alle in deiner Gruppe Optionen, Erklärungen und Einstellungen wiederverwenden. Prüfe die Beispielinhalte vor dem Speichern und wähle dann die Vorlage, wenn du eine neue Abstimmung startest
+    export_xlsx: Ergebnis exportieren (XLSX)
+    export_csv: Ergebnis exportieren (CSV)
   poll_common_attachment_form:
     label: Arbeitsmaterialien
   poll_common_add_option:
@@ -3470,13 +3474,13 @@ de:
     people: Personen
     recently_online: Kürzlich online
     recently_online_count: "{count} kürzlich online"
-    your_tasks: Deine Aufgaben
     tasks_todo_count: "{count} zu erledigen"
     bookmarks_saved_count: "{count} gespeichert"
     search_people: Personen suchen
     direct_thread: Direkter Thread
     view_profile: Profil ansehen
     no_people_found: Keine Personen gefunden
+    your_tasks: Deine Checklisten
   group_settings_panel:
     subtitle: Gruppenoptionen
     group_administration: Gruppenverwaltung
@@ -3500,9 +3504,9 @@ de:
     privacy_description: Lege fest, wer die Gruppe sehen kann und wie Personen beitreten
     permissions_description: Wähle, was Mitglieder und Admins in dieser Gruppe tun können
     features: Funktionen
-    features_description: Schalte optionale Gruppenfunktionen wie Kalender und Aufgaben ein oder aus
     calendar_feature_description: Gruppenkalender und externe Kalender-Feeds anzeigen
-    tasks_feature_description: Tab für Gruppenaufgaben anzeigen, um offene Punkte zu verfolgen
+    features_description: Schalte optionale Gruppenfunktionen wie Kalender und Checklisten ein oder aus
+    tasks_feature_description: Zeige den Checklisten-Tab der Gruppe, um Checklistenpunkte zu verfolgen
   pagination:
     page_of: Seite {page} von {total}
     previous_page: Vorherige Seite

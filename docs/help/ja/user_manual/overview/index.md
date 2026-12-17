@@ -1,6 +1,6 @@
 ---
 title: はじめに
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 00a8c5f1d9d0f031
   how-loomio-works: cd6cd08682bb0091
-  groups: 0b2f50cd231bf76c
+  groups: ab5b09a6a58d0432
   discussions: 5787abba113f221e
   polls-and-proposals: e24f6a6508efcab0
   try-it-out: f831c4f90c870b10
@@ -47,7 +47,7 @@ Loomioには、グループ、ディスカッション、アンケートとい�
 
 ### グループ
 
-グループは、組織、チーム、コミュニティが協力して活動する場所です。ホームページにはグループの目的が示され、スレッド、アンケート、メンバー、ファイル、タスク、ブックマーク、設定へのリンクがあります。
+グループは、組織、チーム、コミュニティが協力して活動する場所です。ホームページにはグループの目的が示され、スレッド、アンケート、メンバー、ファイル、チェックリスト、ブックマーク、設定へのリンクがあります。
 
 ![All Hands Sailing Clubのグループヘッダー、説明、ナビゲーションカード](orientation_group.png)
 

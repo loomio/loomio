@@ -1,5 +1,6 @@
 <script lang="js">
 import { eventHeadline, eventTitle, eventPollType } from '@/shared/helpers/helptext';
+import { recordChecklistProgress } from '@/shared/helpers/checklist_progress.mjs';
 import LmoUrlService  from '@/shared/services/lmo_url_service';
 import ItemTags from '@/components/tags/item_tags.vue';
 import { useI18n } from 'vue-i18n';
@@ -42,6 +43,10 @@ export default {
 
     link() {
       return LmoUrlService.topic_item(this.topic_item);
+    },
+
+    checklistProgress() {
+      return recordChecklistProgress(this.itemable);
     }
   }
 };
@@ -59,6 +64,14 @@ h3.topic-item__headline.topic-item__title.text-body-medium.pb-1(tabindex="-1")
       mid-dot.text-medium-emphasis
       router-link.actor-link(:to='link')
         time-ago.text-medium-emphasis(:date='datetime')
+      template(v-if="checklistProgress.total > 0")
+        mid-dot.text-medium-emphasis
+        span.topic-item__tasks-progress.text-caption.text-medium-emphasis(
+          :class="{ 'topic-item__tasks-progress--complete': checklistProgress.done === checklistProgress.total }"
+          :title="t('tasks.progress_label', { done: checklistProgress.done, total: checklistProgress.total })"
+        )
+          common-icon.mr-1(name="mdi-checkbox-marked-outline" size="14" color="currentColor")
+          | {{ checklistProgress.done }}/{{ checklistProgress.total }}
       v-badge(v-if="unread" variant="tonal" color="info" inline location="right" :content="$t('thread_item.new')")
     item-tags.ml-auto(:topic-item="topic_item")
 
@@ -73,5 +86,13 @@ h3.topic-item__headline.topic-item__title.text-body-medium.pb-1(tabindex="-1")
 }
 .topic-item__headline .actor-link:hover {
   text-decoration: underline;
+}
+.topic-item__tasks-progress {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+.topic-item__tasks-progress--complete {
+  color: rgb(var(--v-theme-success)) !important;
 }
 </style>

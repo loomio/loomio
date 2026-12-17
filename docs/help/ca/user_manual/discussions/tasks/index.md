@@ -1,20 +1,20 @@
 ---
 sections:
-  introduction: 1c8fbf5fd4e7be46
-  add-a-task: ad5fb7c61913ab14
-  name-and-assign-the-task-to-a-person: eaa82ddd51b76bcf
-  set-a-reminder: '048c35de6b05ac57'
-  mark-it-as-done: 02aab5e162f388e4
+  introduction: 1ebb4ca7303b08b6
+  add-a-checklist: f115b641c3808867
+  checklists-views: 1e818eb79103c275
+  working-with-items: d74545d03e449a0c
+  intended-limits: e493e96ae1ac227d
 generated:
-  introduction: 2d5b22fcfa667bf7
-  add-a-task: 30785ed853df810b
-  name-and-assign-the-task-to-a-person: 68eb58ee36fbe963
-  set-a-reminder: 4955890f313d9453
-  mark-it-as-done: 1b8d63d8db314b9f
-title: Tasques
-title_source: b3a60e61a5233d05
-title_generated: 5f391215a85a7d2f
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  introduction: e311c833f836a057
+  add-a-checklist: 9354d70886bd5bce
+  checklists-views: 6103031f87dbbb8c
+  working-with-items: 38e96a6f3f2ba9a8
+  intended-limits: ceb201d72fc905a6
+title: Llistes de comprovació
+title_source: 4d03ed9d62c879a9
+title_generated: 25b25f20b0400508
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -23,40 +23,71 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Assigna tasques i fes-ne el seguiment
+# Llistes de comprovació
 
-Fes servir les tasques als fils i als comentaris per indicar una acció, assignar-la a algú, establir una data de venciment i fer el seguiment de si s'ha completat.
+Les llistes de comprovació et permeten afegir caselles de selecció interactives dins de discussions, comentaris, enquestes i conclusions, i després veure els elements oberts d'un grup o els que tens assignats.
 
-<!-- translation-section: add-a-task -->
+Les llistes de comprovació viuen dins de les teves publicacions en lloc d'estar en un gestor de tasques separat. El seu punt fort és mantenir els seguiments acordats al costat del context on es van decidir, com ara actes de reunions, passos següents a la conclusió d'una enquesta, llistes de preparació d'esdeveniments o el registre de qui s'ha ofert voluntari per a una acció.
 
-## Afegeix una tasca
+<!-- translation-section: add-a-checklist -->
 
-Mentre escrius un fil o un comentari, desplega la barra d'eines de format i fes clic a **Llista de tasques**. Escriu l'acció al costat de la casella de selecció.
+## Afegeix una llista de comprovació
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+Mentre escrius una discussió, una enquesta, una conclusió o un comentari, desplega la barra d'eines de format i selecciona **Llista de comprovació**; després escriu cada element al costat de la seva casella.
 
-## Posa un nom a la tasca i assigna-la a una persona
+Si escrius en Markdown, pots crear llistes de comprovació directament amb la sintaxi estàndard de caselles:
 
-Fes servir una @menció a la tasca per assignar-la a un membre del grup. El botó **Afegeix una data de venciment** apareix quan la tasca té una persona assignada.
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-![Barra d'eines de l'editor destacant Llista de tasques amb una tasca de regata assignada i el botó Afegeix una data de venciment](tasklist2.png)
+Menciona un membre del grup amb **@** dins d'un element de la llista de comprovació per assignar-l'hi. Mencionar algú li envia una notificació com sempre i afegeix l'element a la seva vista personal de **Llistes de comprovació**.
 
-Obre **Tasques** a **Tots els grups** per veure les tasques que tens assignades en tots els teus grups, o obre **Tasques** a la pàgina d'un grup per veure les tasques d'aquell grup. Les tasques s'agrupen per fil o enquesta, i les pots filtrar per estat (**Per fer**, **Fetes** o **Totes**), data de venciment (**Vençudes**, **Pròxims 7 dies**, **Més endavant** o **Sense data de venciment**), persona assignada (a la pàgina d'un grup), subgrup, etiqueta de categoria o cerca.
+![Barra d'eines de l'editor destacant Llista de comprovació amb un element assignat d'una llista de regata](tasklist2.png)
 
-![Pàgina Tasques del tauler mostrant tasques de regata obertes i completades amb filtres](task_list.png)
+<!-- translation-section: checklists-views -->
 
-<!-- translation-section: set-a-reminder -->
+## Vistes de llistes de comprovació
 
-## Estableix un recordatori
+Loomio recull els elements de les llistes de comprovació dels fils desbloquejats en dues vistes, agrupats pel fil, l'enquesta o el comentari al qual pertanyen:
 
-Fes clic a **Afegeix una data de venciment** per triar una data de venciment i quan vols que Loomio enviï un recordatori per correu electrònic a la persona assignada. També pots eliminar una data de venciment existent des d'aquest quadre de diàleg.
+- **Tots els grups → Llistes de comprovació** mostra els elements de llistes de comprovació de tots els teus grups on estàs **@mencionat**.
+- **Pàgina del grup → Llistes de comprovació** mostra els elements de llistes de comprovació de tot el grup (i opcionalment dels subgrups), amb filtres per estat (**Per fer**, **Fetes**, **Descartades** o **Tots**), persona, subgrup, etiqueta de categoria i cerca.
 
-![Quadre de diàleg de data de venciment i recordatori per correu electrònic per a una tasca assignada del club](taskreminderform.png)
+Cada element enllaça directament a la publicació original perquè puguis llegir el context que l'envolta. Quan un fil es bloqueja, els elements de les seves llistes de comprovació surten automàticament de les vistes actives de Llistes de comprovació mentre romanen intactes al fil.
 
-<!-- translation-section: mark-it-as-done -->
+Els admins del grup poden activar o desactivar la pestanya Llistes de comprovació a **Configuració → Funcionalitats**.
 
-## Marca-la com a feta
+![Pàgina de Llistes de comprovació del tauler que mostra elements oberts i completats d'una regata amb filtres](task_list.png)
 
-![Context del fil renderitzat mostrant una tasca completada marcada com a feta](taskdone.png)
+<!-- translation-section: working-with-items -->
 
-Fes clic a la casella de selecció al costat d'una tasca per marcar-la com a feta. Ho pots fer mentre edites el text, mentre el llegeixes si ets la persona assignada, o des de la pàgina **Tasques**. Torna-hi a fer clic per reobrir la tasca.
+## Completar, descartar i editar elements
+
+![Context renderitzat d'un fil que mostra un element completat d'una llista de comprovació marcat](taskdone.png)
+
+Els elements d'una llista de comprovació tenen tres estats, tots desats directament al contingut de la publicació:
+
+- **Obert (`[ ]`):** apareix a **Per fer** i compta per a la insígnia d'elements oberts.
+- **Fet (`[x]`):** selecciona la casella al costat d'un element mentre edites, mentre llegeixes la publicació o des de la vista **Llistes de comprovació**. Torna-la a seleccionar per reobrir l'element.
+- **Descartat (`[-]`):** selecciona **Descarta** en un element obert a la vista **Llistes de comprovació** quan ja no calgui. L'element continua visible a la publicació ratllat en lloc d'esborrar les notes de la reunió, i deixa de comptar com a obert. Selecciona **Restaurar** a la vista **Llistes de comprovació** (o selecciona la seva casella descartada a la publicació) per reobrir-lo.
+
+### Permisos i historial
+
+- **Marcar o descartar:** Qualsevol persona que pugui editar la publicació —o qualsevol persona **@mencionada** en aquell element de la llista de comprovació— pot marcar-lo com a fet, reobrir-lo o descartar-lo. Això vol dir que algú a qui li han assignat un element al comentari d'un altre membre pot completar-lo o descartar-lo sense necessitar permís per editar aquell comentari.
+- **Editar o eliminar:** A la vista **Llistes de comprovació**, selecciona **Edita** en una targeta per modificar o eliminar elements de la llista de comprovació a la discussió, l'enquesta o el comentari original. El botó **Edita** només apareix quan tens permís per editar aquella publicació.
+- **Historial de revisions:** Com que els estats de la llista de comprovació viuen al contingut de la publicació, marcar, descartar, editar o eliminar un element queda registrat a l'historial de revisions de la publicació.
+
+Les llistes de comprovació també es transfereixen a les notificacions per correu electrònic (`☐`, `☑`, `⊘`), les integracions de xat i les exportacions en Markdown.
+
+<!-- translation-section: intended-limits -->
+
+## Límits previstos
+
+Les llistes de comprovació són deliberadament lleugeres perquè Loomio continuï centrat en la discussió i la presa de decisions en lloc de convertir-se en un sistema de gestió de projectes.
+
+- No hi ha dates de venciment, correus electrònics de recordatori automàtics, prioritats, dependències, taulers Kanban ni fluxos de tasques recurrents.
+- Les llistes de comprovació funcionen millor per a llistes curtes de seguiments concrets vinculats a un fil o una decisió.
+- Si el teu equip necessita fer seguiment de projectes o esprints, mantén la decisió i la conclusió general a Loomio i enllaça a la teva eina dedicada de gestió de projectes. Consulta [Integracions](/en/user_manual/integrations) per veure com encaixa Loomio amb altres eines.

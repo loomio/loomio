@@ -1,6 +1,6 @@
 ---
 title: Gyors áttekintés
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: dbc5d4ac256e48ba
   group-page: 847279870e1152a4
-  tabs: fccc6d9caf1e3f52
+  tabs: 825f700e19cceb05
   sidebar: ccf7d16ab8f7db04
   user-settings: cad0f034da3c9e24
   notifications: 7aac298b6921d7dc
@@ -53,7 +53,7 @@ A csoport leírása alatti navigációs kártyákon a következőket találod:
 - **Szavazások**: A csoport nyitott és lezárt szavazásai, köztük a szavazatodra váró szavazások.
 - **Tagok**: A csoporthoz tartozó emberek, valamint egy gomb új tagok meghívásához.
 - **Fájlok**: A csoport beszélgetéseihez, hozzászólásaihoz, javaslataihoz és szavazásaihoz csatolt fájlok, így akkor is megtalálhatsz egy dokumentumot, ha nem emlékszel, hol osztották meg.
-- **Feladatok**: A csoport nyitott és befejezett feladatai, állapot, határidő, felelős és címkék szerinti szűrőkkel.
+- **Ellenőrzőlisták**: Nyitott, befejezett és elvetett ellenőrzőlista-elemek a csoport nem zárolt szálaiban, állapot, felelős és címkék szerinti szűrőkkel.
 - **Könyvjelzők**: A csoportban könyvjelzővel megjelölt beszélgetéseid, hozzászólásaid, szavazásaid, szavazataid és következtetéseid.
 - **Beállítások**: A csoport kezelése, tagsági lehetőségek, értesítési beállítások, integrációk és adatexportálás.
 

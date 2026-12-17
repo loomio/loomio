@@ -1,6 +1,6 @@
 ---
 title: Начало работы
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 4252682d3dd3f4fe
   how-loomio-works: 024160c76b130fa9
-  groups: 42081fab60f05487
+  groups: a42425a5f1064e06
   discussions: 7f0400d348911216
   polls-and-proposals: ce383a3192064c57
   try-it-out: f49d817c348576ca
@@ -47,7 +47,7 @@ Loomio — инструмент для обсуждений и принятия 
 
 ### Группы
 
-Группа — это пространство для совместной работы организации, команды или сообщества. На её главной странице описана цель группы и размещены ссылки на её ветки, опросы, участников, файлы, задачи, закладки и настройки.
+Группа — это пространство для совместной работы организации, команды или сообщества. На её главной странице описана цель группы и размещены ссылки на её ветки, опросы, участников, файлы, чек-листы, закладки и настройки.
 
 ![Заголовок, описание и карточки навигации группы All Hands Sailing Club](orientation_group.png)
 

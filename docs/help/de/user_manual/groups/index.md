@@ -1,14 +1,14 @@
 ---
 title: Gruppen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 43b96368b3d37741
+  introduction: f5e06ca03ee158c9
 title_source: 39bbb719fa2b9d22
 title_generated: 8fd276c8ccfa4de9
 ---
@@ -17,7 +17,7 @@ title_generated: 8fd276c8ccfa4de9
 
 # Gruppen
 
-Eine Loomio-Gruppe ist das gemeinsame Zuhause für deine Organisation, deinen Ausschuss oder dein Team. Sie vereint deine gesamte Arbeit an einem Ort: Diskussionen, Vorschläge, Abstimmungen, Aufgaben, Dateien und Termine.
+Eine Loomio-Gruppe ist das gemeinsame Zuhause für deine Organisation, deinen Ausschuss oder dein Team. Sie vereint deine gesamte Arbeit an einem Ort: Diskussionen, Vorschläge, Abstimmungen, Checklisten, Dateien und Termine.
 
 ![Die Gruppenseite des All Hands Sailing Club mit ihrer Beschreibung und der Liste der Diskussionen](group_page.png)
 

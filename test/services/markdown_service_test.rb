@@ -65,13 +65,13 @@ class MarkdownServiceTest < ActiveSupport::TestCase
     assert_equal ['images/example.png'], fragment.css('img').map { |image| image['src'] }
   end
 
-  test "rich text media attributes and task dates cannot become markup" do
+  test "rich text media attributes cannot become markup" do
     payload = "'>&lt;img src=x onerror=alert(1)&gt;"
     html = <<~HTML
       <video src="https://video.test/#{payload}" poster="https://image.test/#{payload}"></video>
       <audio src="https://audio.test/#{payload}"></audio>
       <iframe src="https://invalid.test/#{payload}"></iframe>
-      <li data-type="taskItem" data-due-on="2026-08-27#{payload}">Task</li>
+      <li data-type="taskItem" data-checked="false">Task #{payload}</li>
     HTML
 
     rendered = MarkdownService.render_rich_text(html, 'html')
@@ -81,7 +81,6 @@ class MarkdownServiceTest < ActiveSupport::TestCase
     assert_equal 1, fragment.css('img').length
     assert_equal 3, fragment.css('a').length
     assert_includes fragment.text, '<img src=x onerror=alert(1)>'
-    assert_includes fragment.at_css('.email-tag').text, '<img src=x onerror=alert(1)>'
   end
 
   test "rich text media keeps links thumbnails and labels" do

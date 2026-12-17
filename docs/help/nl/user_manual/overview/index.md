@@ -1,6 +1,6 @@
 ---
 title: Aan de slag
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: ce2e70ad020bae80
   how-loomio-works: 6285228aba199186
-  groups: a98314a6033107c7
+  groups: 8fc360fbcf21dc4f
   discussions: 779ea58300673e45
   polls-and-proposals: a1060a65f34514e1
   try-it-out: 0d87ae04de8f9e3d
@@ -47,7 +47,7 @@ Loomio heeft drie hoofdonderdelen: groepen, discussies en peilingen.
 
 ### Groepen
 
-Een groep is een plek waar een organisatie, team of gemeenschap samenwerkt. De startpagina legt het doel van de groep uit en bevat links naar de threads, peilingen, leden, bestanden, taken, bladwijzers en instellingen van de groep.
+Een groep is een plek waar een organisatie, team of gemeenschap samenwerkt. De startpagina legt het doel van de groep uit en bevat links naar de threads, peilingen, leden, bestanden, checklists, bladwijzers en instellingen van de groep.
 
 ![Koptekst, beschrijving en navigatiekaarten van de groep All Hands Sailing Club](orientation_group.png)
 

@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: d273e18b91b349a3
   how-loomio-works: 9ae93708c609fb82
-  groups: 6cd78a5f996aa59f
+  groups: cbe2cf5d8ec0fcba
   discussions: 2f6e883a0158fd19
   polls-and-proposals: 114f56993d7919b8
   try-it-out: 626ad9dab9d7989f
@@ -18,7 +18,7 @@ generated:
 title: Darba sākšana
 title_source: 831d0f72d242b7d1
 title_generated: 8863b09f8ae1ea5b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -47,7 +47,7 @@ Loomio sastāv no trim galvenajām daļām: grupām, diskusijām un aptaujām.
 
 ### Grupas
 
-Grupa ir vieta, kur kopā strādā organizācija, komanda vai kopiena. Tās sākumlapa izskaidro grupas mērķi un satur saites uz pavedieniem, aptaujām, dalībniekiem, failiem, uzdevumiem, grāmatzīmēm un iestatījumiem.
+Grupa ir vieta, kur kopā strādā organizācija, komanda vai kopiena. Tās sākumlapa izskaidro grupas mērķi un satur saites uz pavedieniem, aptaujām, dalībniekiem, failiem, kontrolsarakstiem, grāmatzīmēm un iestatījumiem.
 
 ![All Hands Sailing Club grupas galvene, apraksts un navigācijas kartītes](orientation_group.png)
 

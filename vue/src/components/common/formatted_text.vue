@@ -9,7 +9,6 @@ import TaskAbility from '@/shared/abilities/task_ability';
 import ScrollService from '@/shared/services/scroll_service';
 import { headingSelectorFromHash, internalSpaRoute } from '@/shared/helpers/internal_spa_route.mjs';
 import { stampHeadingAnchorIds } from '@/shared/helpers/extract_headings.mjs';
-import { useI18n } from 'vue-i18n';
 
 const props = defineProps({
   model: {
@@ -22,13 +21,18 @@ const props = defineProps({
   }
 });
 
-const { t } = useI18n();
 const router = useRouter();
 
 const RICH_TEXT_IMAGE_MAX_HEIGHT = 600;
 const RICH_TEXT_IMAGE_STYLE_CANDIDATE = /<img\b(?=[^>]*\bwidth\s*=)(?=[^>]*\bheight\s*=)(?![^>]*\baspect-ratio\s*:)/i;
+const TASK_RECORD_TYPES = ['group', 'discussion', 'comment', 'poll', 'outcome'];
 const htmlContent = ref(null);
 const mdContent = ref(null);
+
+function supportsInteractiveTasks(model) {
+  if (!model || typeof model.isA !== 'function') { return true; }
+  return TASK_RECORD_TYPES.some(type => model.isA(type));
+}
 
 const content = computed(() => {
   if (props.model.translationId) {
@@ -66,14 +70,42 @@ function applyImagePlaceholderStyles() {
   });
 }
 
+function enhanceTaskCheckboxes(root) {
+  if (!root) { return; }
+  const interactive = supportsInteractiveTasks(props.model);
+
+  root.querySelectorAll('li[data-type="taskItem"]').forEach(li => {
+    const dismissed = li.getAttribute('data-dismissed') === 'true';
+    const checked = !dismissed && li.getAttribute('data-checked') === 'true';
+    li.classList.add('lmo-task-item--interactive');
+
+    let button = li.firstElementChild?.classList?.contains('lmo-task-checkbox')
+      ? li.firstElementChild
+      : null;
+
+    if (!button) {
+      button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'lmo-task-checkbox';
+      button.setAttribute('role', 'checkbox');
+      li.prepend(button);
+    }
+
+    button.disabled = !interactive;
+    button.setAttribute('aria-checked', dismissed ? 'mixed' : (checked ? 'true' : 'false'));
+  });
+}
+
 function syncRichTextDom() {
   if (format.value === 'html') {
     if (content.value?.match?.(RICH_TEXT_IMAGE_STYLE_CANDIDATE)) {
       applyImagePlaceholderStyles();
     }
     stampHeadingAnchorIds(htmlContent.value);
+    enhanceTaskCheckboxes(htmlContent.value);
   } else if (format.value === 'md') {
     stampHeadingAnchorIds(mdContent.value);
+    enhanceTaskCheckboxes(mdContent.value);
   }
 }
 
@@ -98,39 +130,64 @@ function onClick(e) {
     }
   }
 
-  const target = e.target;
-  if (
-    target?.getAttribute?.('data-type') === 'taskItem' &&
-    e.offsetX < target.offsetLeft &&
-    !target.classList.contains('task-item-busy')
-  ) {
-    // Matches TaskService: a task's author is its data-author-id, or the
-    // record's author, and mentions name a user by username or id.
+  const checkbox = e.target?.closest?.('.lmo-task-checkbox');
+  let target = checkbox?.closest?.('li[data-type="taskItem"]') || null;
+  if (!target && e.target?.getAttribute?.('data-type') === 'taskItem') {
+    const rect = e.target.getBoundingClientRect();
+    const isRtl = window.getComputedStyle(e.target).direction === 'rtl';
+    const clickX = isRtl ? rect.right - e.clientX : e.clientX - rect.left;
+    if (clickX >= 0 && clickX <= 28) {
+      target = e.target;
+    }
+  }
+
+  if (target && !target.classList.contains('task-item-busy') && supportsInteractiveTasks(props.model)) {
+    e.preventDefault();
+    const root = format.value === 'md' ? mdContent.value : htmlContent.value;
+    const allItems = root ? [...root.querySelectorAll('li[data-type="taskItem"]')] : [];
+    const position = allItems.indexOf(target);
+    if (position < 0) { return; }
+
+    // Exclude nested child checklist items when checking mentions on this item.
+    const itemClone = target.cloneNode(true);
+    itemClone.querySelectorAll('ul[data-type="taskList"]').forEach(el => el.remove());
     const user = Session.user();
-    const mentionIds = [...target.querySelectorAll('span[data-mention-id]')].map(el => el.getAttribute('data-mention-id'));
+    const mentionIds = [...itemClone.querySelectorAll('span[data-mention-id]')].map(el => el.getAttribute('data-mention-id'));
     const task = {
-      authorId: Number(target.getAttribute('data-author-id')) || props.model.authorId,
       mentioned: mentionIds.includes(user.username) || mentionIds.includes(String(user.id))
     };
 
     if (TaskAbility.canUpdate(props.model, task)) {
       target.classList.add('task-item-busy');
-      const uid = target.getAttribute('data-uid');
-      const checked = target.getAttribute('data-checked') === 'true';
+      const button = target.firstElementChild?.classList?.contains('lmo-task-checkbox')
+        ? target.firstElementChild
+        : null;
+      if (button) {
+        button.disabled = true;
+        button.setAttribute('aria-busy', 'true');
+      }
+      const dismissed = target.getAttribute('data-dismissed') === 'true';
+      const checked = !dismissed && target.getAttribute('data-checked') === 'true';
+      const nextChecked = dismissed ? false : !checked;
       const params = merge(props.model.namedId(), {
-        uid,
-        done: (!checked && 'true') || 'false'
+        position,
+        done: (nextChecked && 'true') || 'false'
       });
-      Records.remote.post('tasks/update_done', params).finally(() => {
-        if (!checked) {
-          Flash.success('tasks.task_updated_done');
-        } else {
-          Flash.success('tasks.task_updated_not_done');
+      Records.remote.post('tasks/update_done', params).then(() => {
+        target.removeAttribute('data-dismissed');
+        target.setAttribute('data-checked', nextChecked ? 'true' : 'false');
+        if (button) {
+          button.setAttribute('aria-checked', nextChecked ? 'true' : 'false');
         }
+      }).catch(() => {}).finally(() => {
         target.classList.remove('task-item-busy');
+        if (button) {
+          button.disabled = false;
+          button.removeAttribute('aria-busy');
+        }
       });
     } else {
-      alert(t('tasks.permission_denied'));
+      Flash.error('tasks.permission_denied');
     }
   }
 }
@@ -351,17 +408,12 @@ div.lmo-markdown-wrapper(@click="onClick" @copy="onCopy")
 .lmo-markdown-wrapper ul[data-type=taskList] li p {
   margin: 0;
 }
-.lmo-markdown-wrapper ul[data-type=taskList] li[data-due-on]:not([data-due-on=""])::after {
-  font-size: 10px;
-  color: #fff;
-  content: " 📅 " attr(data-due-on) "";
-  border-radius: 8px;
-  background-color: rgb(var(--v-theme-primary));
-  margin-left: 8px;
-  padding: 2px 8px;
-  height: 16px;
-  display: flex;
-  align-items: center;
+.lmo-markdown-wrapper ul[data-type=taskList] li[data-checked=true] > p,
+.lmo-markdown-wrapper ul[data-type=taskList] li[data-checked=true] > div > p,
+.lmo-markdown-wrapper ul[data-type=taskList] li[data-dismissed=true] > p,
+.lmo-markdown-wrapper ul[data-type=taskList] li[data-dismissed=true] > div > p {
+  text-decoration: line-through;
+  opacity: 0.7;
 }
 .lmo-markdown-wrapper ul[data-type=taskList] li::before {
   content: "";
@@ -395,6 +447,80 @@ div.lmo-markdown-wrapper(@click="onClick" @copy="onCopy")
 .lmo-markdown-wrapper ul[data-type=taskList] li.task-item-busy::before {
   background-color: rgba(var(--v-theme-primary), 0.4);
   border-color: rgba(var(--v-theme-primary), 0.4);
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li.lmo-task-item--interactive::before {
+  display: none;
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li > .lmo-task-checkbox {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1rem;
+  height: 1rem;
+  min-width: 15px;
+  padding: 0;
+  margin-right: 8px;
+  border-radius: 30%;
+  border-style: solid;
+  border-width: 0.1rem;
+  border-color: rgba(var(--v-theme-on-surface), 0.2);
+  background-color: transparent;
+  color: white;
+  font-size: 0.75rem;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li > .lmo-task-checkbox::after {
+  content: "";
+  position: absolute;
+  inset: -8px -6px -8px 0;
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li[data-checked=true] > .lmo-task-checkbox {
+  background-color: rgb(var(--v-theme-primary));
+  border-color: rgb(var(--v-theme-primary));
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li[data-checked=true] > .lmo-task-checkbox::before {
+  content: "✓";
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li[data-dismissed=true] > .lmo-task-checkbox {
+  background-color: rgba(var(--v-theme-on-surface), 0.16);
+  border-color: rgba(var(--v-theme-on-surface), 0.3);
+  color: rgba(var(--v-theme-on-surface), 0.7);
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li[data-dismissed=true] > .lmo-task-checkbox::before {
+  content: "–";
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li > .lmo-task-checkbox:disabled {
+  cursor: default;
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li > .lmo-task-checkbox:hover:not(:disabled) {
+  border-color: rgba(var(--v-theme-primary), 0.4);
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li.task-item-busy > .lmo-task-checkbox {
+  background-color: transparent;
+  border-radius: 50%;
+  border-width: 0.125rem;
+  border-color: rgba(var(--v-theme-primary), 0.25);
+  border-top-color: rgb(var(--v-theme-primary));
+  cursor: progress;
+  animation: lmo-task-spin 0.65s linear infinite;
+}
+.lmo-markdown-wrapper ul[data-type=taskList] li.task-item-busy > .lmo-task-checkbox::before {
+  content: none;
+}
+@keyframes lmo-task-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (pointer: coarse) {
+  .lmo-markdown-wrapper ul[data-type=taskList] li {
+    padding: 3px 0;
+  }
 }
 .lmo-markdown-wrapper ol {
   list-style: decimal;

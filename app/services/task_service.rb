@@ -1,129 +1,260 @@
 class TaskService
-  def self.send_task_reminders(time = Time.now.utc.at_beginning_of_hour)
-    Task.not_done.where(remind_at: time).each do |task|
-      task.users.each do |user|
-        TaskMailer.task_due_reminder(user, task).deliver_later
-      end
-    end
-  end
+  MARKDOWN_TASK_PATTERN = /^([ \t]*[-+*][ \t]+\[)([ xX\-~])(\][ \t]+)(.+)$/
+  MARKDOWN_FENCE_PATTERN = /^[ \t]*(?:```|~~~)/
+  MARKDOWN_MENTION_PATTERN = /(?:^|[^\p{L}\p{N}_])@([a-z0-9_]+(?:-[a-z0-9_]+)*)/i
 
   def self.update_done(task, actor, done)
-
-    task.done_at = (done && Time.now) || nil
-    task.doer = (done && actor) || nil
-
-    record = task.record
-
-    doc = Nokogiri::HTML::DocumentFragment.parse(record.body)
-    doc.css("li[data-uid='#{task.uid}']").each do |li|
-      li['data-checked'] = done ? 'true' : 'false'
-    end
-
-    record.body = doc.to_html
-
-    record.save!
-    task.save!
-
-    if record.group_id
-      MessageChannelService.publish_models([record], group_id: record.group.id)
-    end
-
-    if record.respond_to?(:topic) && record.topic
-      record.topic.guests.find_each do |user|
-        MessageChannelService.publish_models([record], user_id: user.id)
-      end
-    end
+    update_state(task, actor, done ? :done : :open)
   end
 
-  def self.rewrite_uids(text)
-    node = Nokogiri::HTML::fragment(text)
-    uids = []
+  def self.dismiss(task, actor)
+    update_state(task, actor, :dismissed)
+  end
 
+  def self.update_state(task, _actor, state)
+    record = task.record
+    field = rich_text_field_for(record)
+    format = format_for(record, field)
 
-    node.search('li[data-type="taskItem"]').each do |el|
-      if uids.include?(el['data-uid'].to_i)
-        el['data-uid'] = (rand() * 100000000).to_i
-      end
-      uids.push el['data-uid'].to_i
+    ActiveRecord::Base.transaction do
+      updated_content = update_content_item_state(record[field].to_s, format: format, position: task.position, state: state)
+      record[field] = updated_content
+      record.save!
+      task.reload
     end
 
-    node.to_html
+    publish_record(record)
+    task
   end
 
   def self.parse_and_update(model, field)
-    update_model(model, parse_tasks(model[field], model.author))
+    format = format_for(model, field)
+    content = model[field].to_s
+    has_items = format == 'md' ? content.match?(MARKDOWN_TASK_PATTERN) : content.include?('taskItem')
+
+    unless has_items
+      model.tasks.destroy_all if model.tasks.exists?
+      return
+    end
+
+    update_model(model, parse_tasks(content, format))
   end
 
-  def self.parse_tasks(rich_text, author)
-    Nokogiri::HTML::fragment(rich_text).search('li[data-type="taskItem"]').map do |el|
-      identifiers = Nokogiri::HTML::fragment(el).
-                    search("span[data-mention-id]").map do |el|
-                      el['data-mention-id']
-                    end
-      usernames = identifiers.filter { |id_or_username| id_or_username.to_i.to_s != id_or_username }
-      user_ids =  identifiers.filter { |id_or_username| id_or_username.to_i.to_s == id_or_username }
+  def self.parse_tasks(content, format = 'html')
+    return parse_markdown_tasks(content) if format.to_s == 'md'
 
-      remind = (el['data-remind'].present? ? el['data-remind'].to_i : nil)
-      due_on = el['data-due-on'].to_s.to_date
-      remind_at = (due_on && remind) ? ("#{el['data-due-on']} 06:00".in_time_zone(author.time_zone) - remind.day) : nil
-      {
-        uid: el['data-uid'].to_i,
-        name: el.text,
-        user_ids: user_ids,
-        usernames: usernames,
-        due_on: el['data-due-on'].to_s.to_date,
-        remind: remind,
-        remind_at: remind_at,
-        done: el['data-checked'] == 'true',
-        author_id: (el['data-author-id'] && el['data-author-id'].to_i) || author.id
-      }
-    end
+    parse_html_tasks(content)
   end
 
   def self.update_model(model, tasks_data)
-    uids = tasks_data.map {|t| t[:uid] }
-    existing_uids = model.tasks.pluck(:uid)
-    new_uids = uids - existing_uids
-    removed_uids = existing_uids - uids
+    existing_by_position = model.tasks.index_by(&:position)
+    keep_positions = tasks_data.map { |t| t[:position] }
 
-    # delete tasks which are not mentioned by uid
-    # TODO maybe notify people if a task is deleted. or mark it as discarded
-    model.tasks.where(uid: removed_uids).destroy_all
+    removed_positions = existing_by_position.keys - keep_positions
+    model.tasks.where(position: removed_positions).destroy_all if removed_positions.any?
 
-    # update existing tasks
-    model.tasks.where(uid: existing_uids).each do |task|
-      data = tasks_data.find { |t| t[:uid] == task.uid }
+    topic_id = resolve_topic_id(model)
+    discarded_at = resolve_discarded_at(model)
 
-      mentioned_users = model.members.where('users.id in (:ids) or users.username in (:names)',
-                                            ids: data[:user_ids],
-                                            names: data[:usernames])
-      new_users = mentioned_users.where('users.id not in (?)',  task.users.pluck(:id))
-      removed_users = task.users.where('users.id not in (?)', mentioned_users.pluck(:id))
+    tasks_data.each do |data|
+      mentioned_users = resolve_mentioned_users(model, data)
+      existing = existing_by_position[data[:position]]
+      dismissed = Boolean(data[:dismissed])
+      done = !dismissed && Boolean(data[:done])
 
-      task.update!(name: data[:name],
-                   due_on: data[:due_on],
-                   users: mentioned_users,
-                   remind: data[:remind],
-                   remind_at: data[:remind_at],
-                   done_at: data[:done] ? (task.done_at || Time.now) : nil,
-                   author: model.members.find_by('users.id': data[:author_id]) || model.author)
-    end
-
-    # create tasks which dont yet exist
-    tasks_data.filter{|t| new_uids.include?(t[:uid]) }.each do |data|
-      users = model.members.where('users.id in (:ids) or users.username in (:names)',
-                                  ids: data[:user_ids],
-                                  names: data[:usernames])
-      model.tasks.create(
-        uid: data[:uid],
-        name: data[:name],
-        due_on: data[:due_on],
-        remind: data[:remind],
-        remind_at: data[:remind_at],
-        users: users,
-        done_at: (data[:done] ? Time.now : nil),
-        author: model.members.find_by('users.id': data[:author_id]) || model.author
-      )
+      if existing
+        existing.update!(
+          name: data[:name],
+          topic_id: topic_id,
+          discarded_at: discarded_at,
+          users: mentioned_users,
+          done_at: done ? (existing.done_at || Time.current) : nil,
+          dismissed_at: dismissed ? (existing.dismissed_at || Time.current) : nil
+        )
+      else
+        model.tasks.create!(
+          position: data[:position],
+          name: data[:name],
+          topic_id: topic_id,
+          discarded_at: discarded_at,
+          users: mentioned_users,
+          done_at: done ? Time.current : nil,
+          dismissed_at: dismissed ? Time.current : nil
+        )
+      end
     end
   end
+
+  def self.Boolean(val)
+    ActiveModel::Type::Boolean.new.cast(val) == true
+  end
+  private_class_method :Boolean
+
+  def self.rich_text_field_for(record)
+    record.class.rich_text_fields.first
+  end
+  private_class_method :rich_text_field_for
+
+  def self.format_for(record, field)
+    format_method = :"#{field}_format"
+    record.respond_to?(format_method) ? record.public_send(format_method).to_s : 'html'
+  end
+  private_class_method :format_for
+
+  def self.parse_html_tasks(rich_text)
+    return [] unless rich_text.to_s.include?('taskItem')
+
+    Nokogiri::HTML::fragment(rich_text).search('li[data-type="taskItem"]').each_with_index.map do |el, position|
+      item = el.dup
+      item.search('ul[data-type="taskList"]').remove
+      identifiers = item.search('span[data-mention-id]').filter_map { |node| node['data-mention-id'] }
+      usernames = identifiers.select { |id| id.to_i.to_s != id }
+      user_ids = identifiers.select { |id| id.to_i.to_s == id }
+      dismissed = el['data-dismissed'] == 'true'
+      {
+        position: position,
+        name: item.text.strip,
+        user_ids: user_ids,
+        usernames: usernames,
+        done: !dismissed && el['data-checked'] == 'true',
+        dismissed: dismissed
+      }
+    end
+  end
+  private_class_method :parse_html_tasks
+
+  def self.parse_markdown_tasks(markdown)
+    tasks = []
+    position = 0
+    in_fence = false
+
+    String(markdown).each_line do |line|
+      if line.match?(MARKDOWN_FENCE_PATTERN)
+        in_fence = !in_fence
+        next
+      end
+      next if in_fence
+
+      match = line.match(MARKDOWN_TASK_PATTERN)
+      next unless match
+
+      marker = match[2]
+      dismissed = marker == '-' || marker == '~'
+      done = !dismissed && marker.downcase == 'x'
+      text = match[4].strip
+      usernames = text.scan(MARKDOWN_MENTION_PATTERN).flatten.map(&:downcase).uniq
+      tasks << {
+        position: position,
+        name: text,
+        user_ids: [],
+        usernames: usernames,
+        done: done,
+        dismissed: dismissed
+      }
+      position += 1
+    end
+
+    tasks
+  end
+  private_class_method :parse_markdown_tasks
+
+  def self.update_content_item_state(content, format:, position:, state:)
+    if format == 'md'
+      update_markdown_item_state(content, position: position, state: state)
+    else
+      doc = Nokogiri::HTML::DocumentFragment.parse(content)
+      item = doc.css('li[data-type="taskItem"]')[position]
+      if item
+        case state
+        when :done
+          item['data-checked'] = 'true'
+          item.remove_attribute('data-dismissed')
+        when :dismissed
+          item['data-checked'] = 'false'
+          item['data-dismissed'] = 'true'
+        else
+          item['data-checked'] = 'false'
+          item.remove_attribute('data-dismissed')
+        end
+      end
+      doc.to_html
+    end
+  end
+  private_class_method :update_content_item_state
+
+  def self.update_markdown_item_state(markdown, position:, state:)
+    current = 0
+    in_fence = false
+    marker = case state
+             when :done then 'x'
+             when :dismissed then '-'
+             else ' '
+             end
+
+    String(markdown).each_line.map do |line|
+      if line.match?(MARKDOWN_FENCE_PATTERN)
+        in_fence = !in_fence
+        next line
+      end
+      next line if in_fence
+
+      match = line.match(MARKDOWN_TASK_PATTERN)
+      next line unless match
+
+      if current == position
+        current += 1
+        "#{match[1]}#{marker}#{match[3]}#{match[4]}#{line.end_with?("\n") ? "\n" : ''}"
+      else
+        current += 1
+        line
+      end
+    end.join
+  end
+  private_class_method :update_markdown_item_state
+
+  def self.resolve_mentioned_users(model, data)
+    return [] if data[:user_ids].empty? && data[:usernames].empty?
+
+    model.members.where(
+      'users.id in (:ids) or users.username in (:names)',
+      ids: data[:user_ids],
+      names: data[:usernames]
+    )
+  end
+  private_class_method :resolve_mentioned_users
+
+  def self.resolve_topic_id(model)
+    if model.respond_to?(:topic_id)
+      model.topic_id
+    elsif model.respond_to?(:topic)
+      model.topic&.id
+    end
+  end
+  private_class_method :resolve_topic_id
+
+  def self.resolve_discarded_at(model)
+    if model.respond_to?(:discarded_at)
+      model.discarded_at
+    elsif model.is_a?(Outcome)
+      model.poll&.discarded_at
+    end
+  end
+  private_class_method :resolve_discarded_at
+
+  def self.publish_record(record)
+    topic = record.respond_to?(:topic) ? record.topic : nil
+
+    if record.group_id
+      MessageChannelService.publish_models([record], group_id: record.group.id)
+      MessageChannelService.publish_models([topic], group_id: record.group.id) if topic
+    end
+
+    if topic
+      topic.guests.find_each do |user|
+        MessageChannelService.publish_models([record], user_id: user.id)
+        MessageChannelService.publish_models([topic], user_id: user.id)
+      end
+    end
+  end
+  private_class_method :publish_record
 end

@@ -51,7 +51,7 @@ class PollsControllerTest < ActionController::TestCase
     assert_response :forbidden
     assert_not_includes response.body, @poll.title
 
-    %i[html csv blt].each do |format|
+    %i[html csv xlsx blt].each do |format|
       get :export, params: {key: @poll.key}, format: format
       assert_response :redirect
       assert_not_includes response.body, @poll.title
@@ -72,6 +72,14 @@ class PollsControllerTest < ActionController::TestCase
     assert_includes response.body, @poll.title
   end
 
+  test "displays xlsx export" do
+    sign_in @user
+    get :export, params: { key: @poll.key }, format: :xlsx
+    assert_response 200
+    assert_equal XlsxExport::MIME_TYPE, response.media_type
+    assert_includes response.headers["Content-Disposition"], ".xlsx"
+  end
+
   test 'until-vote HTML and CSV exports include votes before the reader votes' do
     @poll.update!(hide_results: 'until_vote')
     voter = @poll.stances.latest.find_by!(participant_id: @user.id)
@@ -88,9 +96,11 @@ class PollsControllerTest < ActionController::TestCase
     end
 
     @poll.update!(hide_results: 'until_closed')
-    get :export, params: {key: @poll.key}, format: :csv
-    assert_response :redirect
-    refute_includes response.body, 'Export before voting marker'
+    [:csv, :xlsx].each do |format|
+      get :export, params: {key: @poll.key}, format: format
+      assert_response :redirect
+      refute_includes response.body, 'Export before voting marker'
+    end
   end
 
   test "unsubscribe token does not authorize a private poll export" do

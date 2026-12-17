@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 65c90b92027adaa4
   how-loomio-works: 9cff971bf82a77d1
-  groups: d4cb7a8cf653c449
+  groups: aca720efcc434d6a
   discussions: eebb9554198a64c4
   polls-and-proposals: 0de74001257009ac
   try-it-out: c35609627eac82ba
@@ -18,7 +18,7 @@ generated:
 title: Kom igång
 title_source: 831d0f72d242b7d1
 title_generated: '09d42dba98465e09'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -47,7 +47,7 @@ Loomio har tre huvuddelar: grupper, diskussioner och omröstningar.
 
 ### Grupper
 
-En grupp är en plats där en organisation, ett team eller en gemenskap kan arbeta tillsammans. Gruppens startsida beskriver gruppens syfte och länkar till dess trådar, omröstningar, medlemmar, filer, uppgifter, bokmärken och inställningar.
+En grupp är en plats där en organisation, ett team eller en gemenskap kan arbeta tillsammans. Gruppens startsida beskriver gruppens syfte och länkar till dess trådar, omröstningar, medlemmar, filer, checklistor, bokmärken och inställningar.
 
 ![Grupphuvud, beskrivning och navigeringskort för All Hands Sailing Club](orientation_group.png)
 

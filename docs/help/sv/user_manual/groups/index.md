@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 68230d1b97bdd612
+  introduction: 0e458572b4b31ef9
 title: Grupper
 title_source: 39bbb719fa2b9d22
 title_generated: 8849f7325da15892
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,7 +17,7 @@ translated:
 
 # Grupper
 
-En Loomio-grupp är den gemensamma platsen för din organisation, kommitté eller ditt team. Den samlar allt ert arbete på ett ställe: diskussioner, förslag, omröstningar, uppgifter, filer och händelser.
+En Loomio-grupp är den gemensamma platsen för din organisation, kommitté eller ditt team. Den samlar allt ert arbete på ett ställe: diskussioner, förslag, omröstningar, checklistor, filer och händelser.
 
 ![Gruppsidan för All Hands Sailing Club med beskrivning och diskussionslista](group_page.png)
 

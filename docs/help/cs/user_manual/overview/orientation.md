@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: 580fda3e4cc7311d
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: cd3a5873d3273aa5
   group-page: 1d667b007d6428dc
-  tabs: 256dabc39e1a5163
+  tabs: 9c8f36684b9c2f3a
   all-groups: 115a07709d82cd35
   sidebar: eb5a4f2e62bbd01b
   user-settings: 7a3a2933fa97c8ba
@@ -22,7 +22,7 @@ generated:
 title: Rychlá prohlídka
 title_source: c41a33370cd580dd
 title_generated: 7227e741b0c349be
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -53,7 +53,7 @@ Navigační karty pod popisem skupiny zobrazují:
 - **Ankety**: Otevřené a uzavřené ankety ve skupině, včetně těch, které čekají na tvůj hlas.
 - **Členové**: Lidi, kteří patří do skupiny, a zkratku pro pozvání nových členů.
 - **Soubory**: Soubory připojené k diskusím, komentářům, návrhům a anketám v celé skupině, takže dokument najdeš, i když si nepamatuješ, kde byl sdílen.
-- **Úkoly**: Otevřené a dokončené úkoly ve skupině s filtry podle stavu, termínu, přiřazené osoby a štítků.
+- **Seznamy úkolů**: Otevřené, dokončené a zamítnuté položky seznamů úkolů v odemčených vláknech v celé skupině s filtry podle stavu, přiřazené osoby a štítků.
 - **Záložky**: Diskuse, komentáře, ankety, hlasy a závěry, které máš ve skupině uložené v záložkách.
 - **Nastavení**: Správu skupiny, možnosti členství, nastavení oznámení, integrace a export dat.
 

@@ -1,6 +1,6 @@
 ---
 title: Opmaak
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -24,7 +24,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: 8b4131bdea0dda4d
   list: a4eb81c51153cdd5
   numbered-list: 21c47c19efe3ddc8
-  task-list: cf59f21ca4c62061
+  task-list: f817029c9c414e83
   colors: 9abecbe0532e5a3f
   align: 7e0a8e42e12728d0
   embed-videos-and-webpages: 0ed568cbe0fb853d
@@ -46,7 +46,7 @@ generated:
   code-block: 6ad7b9ea7c4a7fb2
   divider: 80484f8c1b2b6f85
   add-table: 41ead17d1c7239e4
-  markdown: a371c7d194ce3521
+  markdown: f6012bbc22c9ed8e
   rich-text: a2bf0ecd91dcb1fe
   linking-to-threads-and-groups: 1d6749cd4692be8c
 title_source: 29d4198e41d8221a
@@ -147,11 +147,11 @@ Gebruik **Genummerde lijst** voor stappen of items in een vaste volgorde.
 
 <!-- translation-section: task-list -->
 
-## Takenlijst
+## Checklist
 
-Gebruik **Takenlijst** om selectievakjes toe te voegen. Typ een @vermelding terwijl je een taak schrijft om deze aan een groepslid toe te wijzen. Selecteer vervolgens **Voeg vervaldatum toe** om een vervaldatum en herinnering in te stellen.
+Gebruik **Checklist** om selectievakjes toe te voegen. Typ een @vermelding in een checklistitem om dit aan een groepslid toe te wijzen.
 
-Zie [Taken toewijzen en volgen](/en/user_manual/discussions/tasks/) voor meer informatie.
+Zie [Checklists](/en/user_manual/discussions/tasks) voor meer informatie.
 
 <!-- translation-section: colors -->
 
@@ -211,9 +211,9 @@ Voeg een tabel in en gebruik de tabelknoppen om rijen en kolommen toe te voegen 
 
 Selecteer **Markdown bewerken** om in Markdown te schrijven.
 
-Bij het omzetten naar Markdown blijven koppen, vetgedrukte en cursieve tekst, lijsten, eenvoudige tabellen, afgevinkte taken, afbeeldingen, links en @vermeldingen behouden. Video's, audio en ingesloten inhoud worden links.
+Bij het omzetten naar Markdown blijven koppen, vetgedrukte en cursieve tekst, lijsten, eenvoudige tabellen, checklists (`- [ ]`, `- [x]` en `- [-]`), afbeeldingen, links en @vermeldingen behouden. Video's, audio en ingesloten inhoud worden links.
 
-Tekstkleuren, markeringen, onderstreping, uitlijning en aangepaste tabelopmaak kunnen verloren gaan. Vervaldatums en herinneringen van taken worden verwijderd; bij het terugschakelen naar opgemaakte tekst worden nieuwe taken aangemaakt met dezelfde tekst en afvinkstatus.
+Tekstkleuren, markeringen, onderstreping, uitlijning en aangepaste tabelopmaak kunnen verloren gaan.
 
 <!-- translation-section: rich-text -->
 

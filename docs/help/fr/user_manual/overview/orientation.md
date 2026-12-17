@@ -1,6 +1,6 @@
 ---
 title: Visite rapide
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: 77583c9ff4a2fac8
   group-page: 1c970a1fb8324e12
-  tabs: b039559c59474b71
+  tabs: dbc1f3e73bfa47a6
   sidebar: ba5d98ab143a237c
   user-settings: afe28a161dd4e537
   notifications: a4b4ae9d5d983290
@@ -53,7 +53,7 @@ Les cartes de navigation sous la description du groupe affichent les éléments 
 - **Sondages** : Les sondages ouverts et clôturés du groupe, y compris ceux qui attendent votre vote.
 - **Membres** : Les personnes qui appartiennent au groupe, avec un raccourci pour inviter de nouveaux membres.
 - **Fichiers** : Les fichiers joints aux discussions, aux commentaires, aux propositions et aux sondages dans l’ensemble du groupe, pour vous permettre de retrouver un document sans vous souvenir de l’endroit où il a été partagé.
-- **Tâches** : Les tâches ouvertes et terminées du groupe, avec des filtres par statut, date d’échéance, personne assignée et tags.
+- **Listes de tâches** : Les éléments de liste de tâches ouverts, terminés et ignorés dans les fils déverrouillés de l’ensemble du groupe, avec des filtres par statut, personne assignée et tags.
 - **Signets** : Les discussions, commentaires, sondages, votes et conclusions que vous avez ajoutés à vos signets dans le groupe.
 - **Paramètres** : L’administration du groupe, les options d’adhésion, les paramètres de notification, les intégrations et l’exportation des données.
 

@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: 580fda3e4cc7311d
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: a99f55f9942dfb27
   group-page: 74f198789796d9aa
-  tabs: 33dc0b86a6e66c0a
+  tabs: 71e756ffcb72a36a
   all-groups: c6b9aca7ae0d46b6
   sidebar: f5b8354cc5b70de5
   user-settings: 28ea9c4185549777
@@ -22,7 +22,7 @@ generated:
 title: Visita ràpida
 title_source: c41a33370cd580dd
 title_generated: ccd923474c825c0a
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -53,7 +53,7 @@ Les targetes de navegació sota la descripció del grup mostren:
 - **Enquestes**: Les enquestes obertes i tancades del grup, incloses les que esperen el teu vot.
 - **Membres**: Les persones que pertanyen al grup, amb una drecera per convidar membres nous.
 - **FItxers**: Els fitxers adjunts a discussions, comentaris, propostes i enquestes de tot el grup, perquè puguis trobar un document sense haver de recordar on es va compartir.
-- **Tasques**: Les tasques obertes i completades del grup, amb filtres per estat, data de venciment, persona assignada i etiquetes.
+- **Llistes de comprovació**: Els elements de llista de comprovació oberts, completats i descartats en fils desbloquejats de tot el grup, amb filtres per estat, persona assignada i etiquetes.
 - **Adreces d'interès**: Les discussions, els comentaris, les enquestes, els vots i les conclusions que has desat com a adreces d'interès al grup.
 - **Configuració**: L'administració del grup, les opcions de pertinença, la configuració de notificacions, les integracions i l'exportació de dades.
 

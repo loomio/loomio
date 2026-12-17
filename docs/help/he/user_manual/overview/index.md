@@ -1,6 +1,6 @@
 ---
 title: מתחילים
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 89425758038d8d03
   how-loomio-works: 0d3c9d7fd639c845
-  groups: c2bc47f8ef79132f
+  groups: baabe2685b6a590a
   discussions: 3523f83908327f14
   polls-and-proposals: 19f976c5c22ff661
   try-it-out: be7803f028264719
@@ -47,7 +47,7 @@ Loomio הוא כלי לדיון ולקבלת החלטות עבור ארגוני�
 
 ### קבוצות
 
-קבוצה היא מקום שבו ארגון, צוות או קהילה יכולים לעבוד יחד. דף הבית שלה מסביר את מטרת הקבוצה ומקשר לשרשורים, לסקרים, לחברים, לקבצים, למשימות, לסימניות ולהגדרות שלה.
+קבוצה היא מקום שבו ארגון, צוות או קהילה יכולים לעבוד יחד. דף הבית שלה מסביר את מטרת הקבוצה ומקשר לשרשורים, לסקרים, לחברים, לקבצים, לרשימות משימות, לסימניות ולהגדרות שלה.
 
 ![כותרת הקבוצה All Hands Sailing Club, תיאור וכרטיסי ניווט](orientation_group.png)
 

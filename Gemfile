@@ -24,6 +24,7 @@ gem 'friendly_id', '~> 5.7.0'
 gem 'faraday', '~> 2.15'
 gem 'faraday-follow_redirects', '~> 0.5'
 gem 'csv'
+gem 'rubyzip', '~> 3.4', require: false
 gem 'browser', '~> 6.2.0'
 gem "aws-sdk-s3", require: false
 gem "aws-sdk-sesv2", require: false
@@ -92,3 +93,4 @@ group :production do
   gem 'rack-timeout'
   gem 'thruster'
 end
+

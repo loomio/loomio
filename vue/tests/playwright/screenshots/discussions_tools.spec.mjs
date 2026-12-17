@@ -197,8 +197,9 @@ async function fillAssignedTask(page) {
   await page.locator('.suggestion-list [data-mention-handle="liam_allhands"]').click();
   await input.selectText();
   await form.locator('.text-editor__task-list').click();
-  await expect(form.locator('.task-item-text + .v-chip')).toBeVisible();
-  await page.evaluate(() => { window.getSelection().removeAllRanges(); document.activeElement.blur(); });
+  await expect(form.locator('.task-item-text span[data-mention-id]')).toBeVisible();
+  await page.mouse.click(5, 5);
+  await page.evaluate(() => { window.getSelection().removeAllRanges(); document.activeElement?.blur(); });
 }
 
 test('tasks_editor_assigned', async ({ page, manual: screenshot }) => {
@@ -216,19 +217,10 @@ test('tasks_dashboard_list', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_tasks?view=list');
   await page.goto('/dashboard/tasks');
   await expect(page.locator('.dashboard-page')).toContainText(content.tasks.items[1].text);
-  await screenshot.captureElement('discussions/tasks/task_list', '.dashboard-page', {
+  await screenshot.captureRegion('discussions/tasks/task_list', ['.dashboard-page h1', '.tasks-page__list'], {
     spotlight: spotlight('.dashboard-cards__tasks', 10, 12),
+    padding: 24,
     width: 1280,
-    height: 1200
-  });
-});
-
-test('tasks_reminder_modal', async ({ page, manual: screenshot }) => {
-  await fillAssignedTask(page);
-  await commentForm(page).locator('.task-item-text + .v-chip').click();
-  await expect(page.locator('.v-dialog .v-card')).toBeVisible();
-  await screenshot.captureElement('discussions/tasks/taskreminderform', '.v-dialog .v-card', {
-    width: 1100,
     height: 1200
   });
 });

@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: 580fda3e4cc7311d
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: f860d4d7fd476085
   group-page: d6652621daaeb20d
-  tabs: 0f919efe54d791df
+  tabs: 8dda72dfa10cc284
   all-groups: '038970f07b1f9de4'
   sidebar: 1742edf86190c229
   user-settings: 0672fc29c3bb4873
@@ -22,7 +22,7 @@ generated:
 title: Ātrais pārskats
 title_source: c41a33370cd580dd
 title_generated: c9d98d6a7fa412eb
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -53,7 +53,7 @@ Navigācijas kartītes zem grupas apraksta rāda:
 - **Aptaujas**: atvērtās un slēgtās aptaujas grupā, tostarp tās, kurās tiek gaidīta tava balss.
 - **Dalībnieki**: cilvēki, kuri pieder grupai, ar īsceļu jaunu dalībnieku uzaicināšanai.
 - **Faili**: faili, kas pievienoti diskusijām, komentāriem, priekšlikumiem un aptaujām visā grupā, lai tu varētu atrast dokumentu, neatceroties, kur tas tika kopīgots.
-- **Uzdevumi**: atvērtie un pabeigtie uzdevumi grupā ar filtriem pēc statusa, termiņa, atbildīgā un birkām.
+- **Kontrolsaraksti**: atvērtie, pabeigtie un noraidītie kontrolsarakstu vienumi neaizslēgtos pavedienos visā grupā ar filtriem pēc statusa, atbildīgā un birkām.
 - **Grāmatzīmes**: diskusijas, komentāri, aptaujas, balsis un secinājumi, ko esi pievienojis grāmatzīmēm grupā.
 - **Iestatījumi**: grupas administrēšana, dalības opcijas, paziņojumu iestatījumi, integrācijas un datu eksports.
 

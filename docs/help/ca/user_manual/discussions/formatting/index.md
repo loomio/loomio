@@ -10,7 +10,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -18,7 +18,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -32,7 +32,7 @@ generated:
   bold-italicize-strikethrough: 45572f114a2d2e61
   list: c3912051e0d6a46e
   numbered-list: f5a7e72f50c993c3
-  task-list: bf07fc754ffae9b6
+  task-list: ab72191413c7edfe
   colors: 5cce9332296b8a4e
   align: 27ab727e8d19d784
   embed-videos-and-webpages: b4d8e3520421072b
@@ -40,7 +40,7 @@ generated:
   code-block: d3f864a0d3423313
   divider: 2fa39f0841c2f52f
   add-table: 81edcec70ad30476
-  markdown: cbca781075429729
+  markdown: f24924d3f1dba70c
   rich-text: 5e8490770536614a
   linking-to-threads-and-groups: b8f1e92d5f279d0c
 title: Format
@@ -49,7 +49,7 @@ title_generated: 2f343666aaa88c44
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 needs_review:
   code-block: use "Bloqueig" instead of "Bloc" for "block"
@@ -149,11 +149,11 @@ Fes servir **Llista numerada** per a passos o elements ordenats.
 
 <!-- translation-section: task-list -->
 
-## Llista de tasques
+## Llista de verificació
 
-Fes servir **Llista de tasques** per afegir caselles de selecció. Escriu una @menció mentre redactes una tasca per assignar-la a un membre del grup i, després, tria **Afegeix una data de venciment** per establir una data de venciment i un recordatori.
+Fes servir **Llista de verificació** per afegir caselles de selecció. Escriu una @menció dins d'un element de la llista de verificació per assignar-lo a un membre del grup.
 
-Consulta [Assigna tasques i fes-ne el seguiment](/en/user_manual/discussions/tasks/) per a més informació.
+Consulta [Llistes de verificació](/en/user_manual/discussions/tasks) per a més detalls.
 
 <!-- translation-section: colors -->
 
@@ -213,9 +213,9 @@ Insereix una taula i fes servir els controls de la taula per afegir o eliminar f
 
 Tria **Edita Markdown** per escriure en Markdown.
 
-La conversió a Markdown conserva els encapçalaments, el text en negreta i cursiva, les llistes, les taules bàsiques, les tasques marcades, les imatges, els enllaços i les @mencions. Els vídeos, l'àudio i el contingut incrustat es converteixen en enllaços.
+La conversió a Markdown conserva els encapçalaments, el text en negreta i cursiva, les llistes, les taules bàsiques, les llistes de verificació (`- [ ]`, `- [x]` i `- [-]`), les imatges, els enllaços i les @mencions. Els vídeos, l'àudio i el contingut incrustat es converteixen en enllaços.
 
-Es poden perdre els colors del text, els ressaltats, el subratllat, l'alineació i els dissenys personalitzats de les taules. S'eliminen les dates de venciment i els recordatoris de les tasques; en tornar al text enriquit, es creen tasques noves amb el mateix text i el mateix estat de marcatge.
+Es poden perdre els colors del text, els ressaltats, el subratllat, l'alineació i els dissenys personalitzats de les taules.
 
 <!-- translation-section: rich-text -->
 

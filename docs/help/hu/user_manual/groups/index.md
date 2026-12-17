@@ -1,14 +1,14 @@
 ---
 title: Csoportok
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 8e9a72dd0415c554
+  introduction: 433869f15e817789
 title_source: 39bbb719fa2b9d22
 title_generated: af564256c41cc70b
 ---
@@ -17,7 +17,7 @@ title_generated: af564256c41cc70b
 
 # Csoportok
 
-A Loomio-csoport a szervezeted, bizottságod vagy csapatod közös otthona. Egy helyen tárolja minden munkátokat: a beszélgetéseket, javaslatokat, szavazásokat, feladatokat, fájlokat és eseményeket.
+A Loomio-csoport a szervezeted, bizottságod vagy csapatod közös otthona. Egy helyen tárolja minden munkátokat: a beszélgetéseket, javaslatokat, szavazásokat, ellenőrzőlistákat, fájlokat és eseményeket.
 
 ![Az All Hands Sailing Club csoportoldala a leírással és a beszélgetések listájával](group_page.png)
 

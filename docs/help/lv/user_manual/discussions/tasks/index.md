@@ -1,20 +1,20 @@
 ---
 sections:
-  introduction: 1c8fbf5fd4e7be46
-  add-a-task: ad5fb7c61913ab14
-  name-and-assign-the-task-to-a-person: eaa82ddd51b76bcf
-  set-a-reminder: '048c35de6b05ac57'
-  mark-it-as-done: 02aab5e162f388e4
+  introduction: 1ebb4ca7303b08b6
+  add-a-checklist: f115b641c3808867
+  checklists-views: 1e818eb79103c275
+  working-with-items: d74545d03e449a0c
+  intended-limits: e493e96ae1ac227d
 generated:
-  introduction: d910c564630c12e1
-  add-a-task: 8330acf6beb1b32d
-  name-and-assign-the-task-to-a-person: f2492ce5b05fb4cc
-  set-a-reminder: b32af89fb936368e
-  mark-it-as-done: 1a89529d109d3d04
-title: Uzdevumi
-title_source: b3a60e61a5233d05
-title_generated: 29cc094bd13ff3c3
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  introduction: 490f55509159dd7e
+  add-a-checklist: f8ec90882683ff8d
+  checklists-views: 20935955d254502b
+  working-with-items: 33c4660ae769ac43
+  intended-limits: d481b8e4df02ed87
+title: Kontrolsaraksti
+title_source: 4d03ed9d62c879a9
+title_generated: ab7edff699785836
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -23,40 +23,71 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Piešķir un izseko uzdevumus
+# Kontrolsaraksti
 
-Izmanto uzdevumus pavedienos un komentāros, lai nosauktu darbību, piešķirtu to kādam, iestatītu termiņu un izsekotu, vai tā ir izpildīta.
+Kontrolsaraksti ļauj pievienot interaktīvas izvēles rūtiņas diskusijās, komentāros, aptaujās un secinājumos, un pēc tam skatīt atvērtos vienumus visā grupā vai sev piešķirtos vienumus.
 
-<!-- translation-section: add-a-task -->
+Kontrolsaraksti atrodas tavos ierakstos, nevis atsevišķā uzdevumu pārvaldniekā. To galvenā priekšrocība ir saskaņoto nākamo soļu glabāšana tieši blakus kontekstam, kurā par tiem tika lemts — piemēram, sanāksmju protokolos, nākamajos soļos aptaujas secinājumā, pasākumu sagatavošanas sarakstos vai pierakstot, kurš pieteicies kādai darbībai.
 
-## Pievieno uzdevumu
+<!-- translation-section: add-a-checklist -->
 
-Rakstot pavedienu vai komentāru, izvērs formatēšanas rīkjoslu un noklikšķini uz **Uzdevumu saraksts**. Ieraksti darbību blakus izvēles rūtiņai.
+## Kontrolsaraksta pievienošana
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+Rakstot diskusiju, aptauju, secinājumu vai komentāru, izvērs formatēšanas rīkjoslu un izvēlies **Kontrolsaraksts**, pēc tam blakus katrai izvēles rūtiņai ieraksti attiecīgo vienumu.
 
-## Nosauc un piešķir uzdevumu personai
+Ja raksti Markdown formātā, vari izveidot kontrolsarakstus tieši, izmantojot standarta izvēles rūtiņu sintaksi:
 
-Izmanto @pieminēšanu uzdevumā, lai piešķirtu to grupas dalībniekam. Kad uzdevumam ir izpildītājs, parādās poga **Pievienot termiņu**.
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-![Redaktora rīkjosla ar iezīmētu pogu Uzdevumu saraksts, piešķirtu regates uzdevumu un pogu Pievienot termiņu](tasklist2.png)
+Piemini grupas dalībnieku ar **@** kontrolsaraksta vienumā, lai to viņam piešķirtu. Kāda pieminēšana nosūta viņam paziņojumu kā parasti un pievieno vienumu viņa personīgajam skatam **Kontrolsaraksti**.
 
-Atver **Uzdevumi** sadaļā **Visas grupas**, lai redzētu tev piešķirtos uzdevumus visās tavās grupās, vai atver **Uzdevumi** grupas lapā, lai skatītu uzdevumus šajā grupā. Uzdevumi ir sagrupēti pēc pavediena vai aptaujas, un tu vari tos filtrēt pēc statusa (**Darāms**, **Izpildīts** vai **Visi**), termiņa (**Nokavēts**, **Nākamās 7 dienas**, **Vēlāk** vai **Bez termiņa**), izpildītāja (grupas lapā), apakšgrupas, kategorijas birkas vai meklēšanas.
+![Redaktora rīkjosla, kurā izcelts Kontrolsaraksts ar piešķirtu regates kontrolsaraksta vienumu](tasklist2.png)
 
-![Pārskata lapa Uzdevumi ar atvērtiem un izpildītiem regates uzdevumiem un filtriem](task_list.png)
+<!-- translation-section: checklists-views -->
 
-<!-- translation-section: set-a-reminder -->
+## Kontrolsarakstu skati
 
-## Iestati atgādinājumu
+Loomio apkopo kontrolsarakstu vienumus no neaizslēgtiem pavedieniem divos skatos, grupējot tos pēc pavediena, aptaujas vai komentāra, kuram tie pieder:
 
-Noklikšķini uz **Pievienot termiņu**, lai izvēlētos termiņu un laiku, kad Loomio nosūtīs izpildītājam atgādinājumu e-pastā. Šajā dialoglodziņā vari arī noņemt esošo termiņu.
+- **Visas grupas → Kontrolsaraksti** parāda kontrolsarakstu vienumus visās tavās grupās, kuros tu esi **@pieminēts**.
+- **Grupas lapa → Kontrolsaraksti** parāda kontrolsarakstu vienumus visā grupā (un pēc izvēles apakšgrupās) ar filtriem pēc statusa (**Darāms**, **Izpildīts**, **Noraidīts** vai **Visi**), personas, apakšgrupas, kategorijas birkas un meklēšanas.
 
-![Termiņa un e-pasta atgādinājuma dialoglodziņš piešķirtam kluba uzdevumam](taskreminderform.png)
+Katrs vienums ved tieši atpakaļ uz avota ierakstu, lai tu varētu izlasīt apkārtējo kontekstu. Kad pavediens tiek aizslēgts, tā kontrolsaraksta vienumi automātiski pazūd no aktīvajiem Kontrolsarakstu skatiem, taču paliek neskarti pašā pavedienā.
 
-<!-- translation-section: mark-it-as-done -->
+Grupas administratori var ieslēgt vai izslēgt cilni Kontrolsaraksti sadaļā **Iestatījumi → Funkcijas**.
 
-## Atzīmē kā izpildītu
+![Pārskata Kontrolsarakstu lapa, kurā redzami atvērti un izpildīti regates vienumi ar filtriem](task_list.png)
 
-![Attēlots pavediena konteksts ar atzīmētu izpildītu uzdevumu](taskdone.png)
+<!-- translation-section: working-with-items -->
 
-Noklikšķini uz izvēles rūtiņas blakus uzdevumam, lai atzīmētu to kā izpildītu. To vari izdarīt, rediģējot tekstu, lasot to (ja esi izpildītājs) vai lapā **Uzdevumi**. Noklikšķini uz tās vēlreiz, lai atvērtu uzdevumu no jauna.
+## Vienumu izpildīšana, noraidīšana un rediģēšana
+
+![Attēlots pavediena konteksts, kurā redzams atzīmēts izpildīts kontrolsaraksta vienums](taskdone.png)
+
+Kontrolsaraksta vienumiem ir trīs stāvokļi, un tie visi tiek glabāti tieši ieraksta saturā:
+
+- **Atvērts (`[ ]`):** parādās sadaļā **Darāms** un tiek ieskaitīts atvērto vienumu skaitītājā.
+- **Izpildīts (`[x]`):** atzīmē izvēles rūtiņu blakus vienumam rediģēšanas laikā, lasot ierakstu vai skatā **Kontrolsaraksti**. Atzīmē to vēlreiz, lai atvērtu vienumu no jauna.
+- **Noraidīts (`[-]`):** izvēlies **Noraidīt** atvērtam vienumam skatā **Kontrolsaraksti**, kad vienums vairs nav nepieciešams. Vienums paliek redzams ierakstā pārsvītrots, nevis izdzēš sanāksmes piezīmes, un vairs netiek skaitīts kā atvērts. Izvēlies **Atjaunot** skatā **Kontrolsaraksti** (vai noklikšķini uz tā noraidītās rūtiņas ierakstā), lai to atvērtu no jauna.
+
+### Atļaujas un vēsture
+
+- **Atzīmēšana vai noraidīšana:** Ikviens, kurš var rediģēt ierakstu — vai ikviens, kurš ir **@pieminēts** attiecīgajā kontrolsaraksta vienumā — var to atzīmēt kā izpildītu, atvērt no jauna vai noraidīt. Tas nozīmē, ka persona, kurai piešķirts vienums cita dalībnieka komentārā, var to izpildīt vai noraidīt bez atļaujas rediģēt šo komentāru.
+- **Rediģēšana vai dzēšana:** Skatā **Kontrolsaraksti** izvēlies **Rediģēt** uz kartītes, lai mainītu vai dzēstu kontrolsaraksta vienumus avota diskusijā, aptaujā vai komentārā. Poga **Rediģēt** parādās tikai tad, ja tev ir atļauja rediģēt šo ierakstu.
+- **Labojumu vēsture:** Tā kā kontrolsaraksta stāvokļi glabājas ieraksta saturā, vienuma atzīmēšana, noraidīšana, rediģēšana vai dzēšana tiek fiksēta ieraksta labojumu vēsturē.
+
+Kontrolsaraksti tiek pārnesti arī uz e-pasta paziņojumiem (`☐`, `☑`, `⊘`), tērzēšanas integrācijām un Markdown eksportiem.
+
+<!-- translation-section: intended-limits -->
+
+## Paredzētie ierobežojumi
+
+Kontrolsaraksti ir apzināti vienkārši, lai Loomio saglabātu fokusu uz diskusijām un lēmumu pieņemšanu, nevis kļūtu par projektu pārvaldības sistēmu.
+
+- Nav izpildes termiņu, automatizētu atgādinājuma e-pastu, prioritāšu, atkarību, Kanban tāfeļu vai atkārtotu uzdevumu darbplūsmu.
+- Kontrolsaraksti vislabāk darbojas īsiem konkrētu nākamo soļu sarakstiem, kas saistīti ar pavedienu vai lēmumu.
+- Ja tavai komandai nepieciešama projektu vai sprintu izsekošana, saglabā lēmumu un vispārējo secinājumu Loomio un pievieno saiti uz savu specializēto projektu pārvaldības rīku. Skati [Integrācijas](/en/user_manual/integrations), lai uzzinātu, kā Loomio darbojas kopā ar citiem rīkiem.

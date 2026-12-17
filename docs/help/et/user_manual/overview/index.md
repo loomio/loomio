@@ -2,7 +2,7 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: 23775233c671edd4
+  groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 4cd991a7a5a9d369
   how-loomio-works: f504be36c890a8e1
-  groups: cebea9bbc0941d4b
+  groups: 48ac225464ed93aa
   discussions: 1183c67532f97d5a
   polls-and-proposals: e4eb829209a656dc
   try-it-out: ca1836d8c191fc8b
@@ -18,7 +18,7 @@ generated:
 title: Alustamine
 title_source: 831d0f72d242b7d1
 title_generated: e209a2ef7ff4704d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -47,7 +47,7 @@ Loomiol on kolm põhiosa: grupid, arutelud ja hääletused.
 
 ### Grupid
 
-Grupp on koht, kus organisatsioon, meeskond või kogukond saab koos töötada. Selle avaleht selgitab grupi eesmärki ja viitab selle lõimedele, hääletustele, liikmetele, failidele, ülesannetele, järjehoidjatele ja sätetele.
+Grupp on koht, kus organisatsioon, meeskond või kogukond saab koos töötada. Selle avaleht selgitab grupi eesmärki ja viitab selle lõimedele, hääletustele, liikmetele, failidele, kontrollnimekirjadele, järjehoidjatele ja sätetele.
 
 ![Grupi All Hands Sailing Club päis, kirjeldus ja navigeerimiskaardid](orientation_group.png)
 

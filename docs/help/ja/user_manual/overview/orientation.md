@@ -1,6 +1,6 @@
 ---
 title: クイックツアー
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
@@ -18,7 +18,7 @@ sections:
 generated:
   introduction: d4659fdd2080dd0f
   group-page: 4d7d968142bfb526
-  tabs: fa0cf9d97f1a13d9
+  tabs: 131870ce2cda8a89
   sidebar: 5343ff2359b89c8b
   user-settings: 19f81693bca7a974
   notifications: 36841fc36447dcbd
@@ -53,7 +53,7 @@ title_generated: 3c52848186e9f407
 - **アンケート**: グループ内の受付中および締め切り済みのアンケートです。投票待ちのアンケートも含まれます。
 - **メンバー**: グループに所属する人々です。新しいメンバーを招待するショートカットもあります。
 - **ファイル**: グループ全体のディスカッション、コメント、提案、アンケートに添付されたファイルです。共有された場所を覚えていなくても文書を見つけられます。
-- **タスク**: グループ内の未完了および完了済みのタスクです。ステータス、期限、担当者、タグで絞り込めます。
+- **チェックリスト**: グループ全体のロックされていないスレッド内にある未完了、完了済み、却下済みのチェックリスト項目です。ステータス、担当者、タグで絞り込めます。
 - **ブックマーク**: グループ内でブックマークしたディスカッション、コメント、アンケート、投票、結論です。
 - **設定**: グループの管理、メンバーシップの設定、通知設定、外部サービスとの連携、データのエクスポートです。
 

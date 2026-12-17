@@ -22,7 +22,7 @@ The navigation cards under the group description show:
 - **Polls**: Open and closed polls in the group, including any awaiting your vote.
 - **Members**: The people who belong to the group, with a shortcut to invite new members.
 - **Files**: Files attached to discussions, comments, proposals, and polls across the group, so you can find a document without remembering where it was shared.
-- **Tasks**: Open and completed tasks in the group, with filters for status, due date, assignee, and tags.
+- **Checklists**: Open, completed, and dismissed checklist items in unlocked threads across the group, with filters for status, assignee, and tags.
 - **Bookmarks**: Discussions, comments, polls, votes, and outcomes you have bookmarked in the group.
 - **Settings**: Group administration, membership options, notification settings, integrations, and data export.
 

@@ -10,7 +10,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -18,7 +18,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -32,7 +32,7 @@ generated:
   bold-italicize-strikethrough: 445d2a5bca6cd9b5
   list: 7add8ef5bac523d6
   numbered-list: 45d53e1a885fdb13
-  task-list: 46e8bd0b532db4f6
+  task-list: 14a367000620a2d9
   colors: 384136bd414ca63c
   align: ebf958c0407a7da9
   embed-videos-and-webpages: 9c751837a4353920
@@ -40,7 +40,7 @@ generated:
   code-block: 0a2ce45eaca8179a
   divider: 8c74355f9651c0d0
   add-table: cd12706058accdc3
-  markdown: 0c8a1b51bded88ab
+  markdown: 7c089391f44e6f5f
   rich-text: 00ca28f743838730
   linking-to-threads-and-groups: 8e3eb7eaf4b7f574
 title: Formatowanie
@@ -49,7 +49,7 @@ title_generated: 9418ea0dfaeb2912
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -147,11 +147,11 @@ Użyj opcji **Lista numerowana**, aby przedstawić kroki lub elementy w określo
 
 <!-- translation-section: task-list -->
 
-## Lista zadań
+## Lista kontrolna
 
-Użyj opcji **Lista zadań**, aby dodać pola wyboru. Podczas wpisywania zadania dodaj wzmiankę z użyciem @, aby przypisać je członkowi grupy, a następnie wybierz **Dodaj termin**, aby ustawić termin i przypomnienie.
+Użyj opcji **Lista kontrolna**, aby dodać pola wyboru. Wpisz @wzmiankę w elemencie listy kontrolnej, aby przypisać go członkowi grupy.
 
-Szczegóły znajdziesz na stronie [Przypisuj i śledź zadania](/en/user_manual/discussions/tasks/).
+Szczegóły znajdziesz na stronie [Listy kontrolne](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -211,9 +211,9 @@ Wstaw tabelę i użyj jej narzędzi, aby dodawać lub usuwać wiersze i kolumny.
 
 Wybierz **Edytuj Markdown**, aby pisać w Markdown.
 
-Konwersja do Markdown zachowuje nagłówki, pogrubienie i kursywę, listy, proste tabele, zaznaczone zadania, obrazy, linki i @wzmianki. Filmy, nagrania dźwiękowe i osadzone treści stają się linkami.
+Konwersja do Markdown zachowuje nagłówki, pogrubienie i kursywę, listy, proste tabele, listy kontrolne (`- [ ]`, `- [x]` i `- [-]`), obrazy, linki i @wzmianki. Filmy, nagrania dźwiękowe i osadzone treści stają się linkami.
 
-Kolory tekstu, wyróżnienia, podkreślenia, wyrównanie i niestandardowe układy tabel mogą zostać utracone. Terminy zadań i przypomnienia są usuwane; powrót do tekstu sformatowanego tworzy nowe zadania z tym samym tekstem i stanem zaznaczenia.
+Kolory tekstu, wyróżnienia, podkreślenia, wyrównanie i niestandardowe układy tabel mogą zostać utracone.
 
 <!-- translation-section: rich-text -->
 

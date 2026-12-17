@@ -27,35 +27,21 @@ pt_BR:
     newsletter_intro: Gostaria de saber sobre novos recursos, entrevistas com clientes, estudos de caso e anúncios da equipe da Loomio?
     intro: Esta parte é fácil — preencha este formulário para começar sua avaliação gratuita
   tasks:
-    tasks: Tarefas
-    your_tasks: Suas tarefas
-    permission_denied: Você não tem permissão para atualizar esta tarefa
-    due_date: Data de vencimento
-    send_reminder: Enviar lembrete (se não tiver feito)
-    no_reminder: Sem lembrete
-    on_due_date: Na data de vencimento
-    1_day_before: 1 dia antes
-    2_day_before: 2 dias antes
-    3_day_before: 3 dias antes
-    7_day_before: 7 dias antes
-    add_due_date: Adicionar data de vencimento
-    task_updated_done: Tarefa marcada como concluída!
-    task_updated_not_done: Tarefa marcada como não concluída
-    no_tasks_assigned: Não há tarefas atribuídas a você
-    task_placeholder: Insira uma tarefa e {'@'}mencione alguém para atribuí-la
     status_todo: A fazer
     status_done: Concluídas
-    due_any: Qualquer data de vencimento
-    due_overdue: Atrasadas
-    due_next_7_days: Próximos 7 dias
-    due_later: Mais tarde
-    due_none: Sem data de vencimento
     assigned_anyone: Qualquer pessoa
     assigned_me: Atribuídas a mim
     search_members: Buscar membros
-    search_tasks: Buscar tarefas
-    no_open_tasks: Você não tem tarefas em aberto.
-    no_matching_tasks: Nenhuma tarefa corresponde aos seus filtros.
+    tasks: Checklists
+    your_tasks: Seus checklists
+    permission_denied: Você não tem permissão para atualizar este item de checklist
+    task_placeholder: Adicione um item de checklist e {'@'}mencione alguém, se necessário
+    status_dismissed: Dispensadas
+    search_tasks: Buscar checklists
+    no_open_tasks: Você não tem itens de checklist em aberto
+    no_matching_tasks: Nenhum item de checklist corresponde aos seus filtros
+    no_tasks_assigned: Não há itens de checklist atribuídos a você
+    progress_label: "{done} de {total} concluídos"
   templates:
     template_gallery: Galeria de modelos
     title_template: "%{title} Modelo"
@@ -386,6 +372,7 @@ pt_BR:
       export_json: Exportar JSON
       import_json: Importar JSON
       save_as_template: Salvar como modelo
+      dismiss: Dispensar
     formatting_help:
       label: Formatação
       title: Aprenda como usar Markdown para formatar seu texto
@@ -1272,7 +1259,6 @@ pt_BR:
     bullet_list: Lista
     number_list: Lista enumerada
     check_list: Checklist
-    task_list: Lista de tarefas
     reset: Reiniciar
     text_color: Cor do texto
     background_color: Cor de fundo
@@ -1294,6 +1280,7 @@ pt_BR:
     upload_failed: Envio falhou
     confirm_discard: Tem certeza de que deseja descartar suas alterações?
     discard_draft: Descartar rascunho
+    task_list: Checklist
   cover_photo_form:
     heading: Nova foto da capa
     upload_link: Carregar nova foto da capa
@@ -1426,6 +1413,10 @@ pt_BR:
       leave_group: Sair do grupo
       deactivate_group: Desativar grupo
       subscription_status: Status de inscrição
+      export_data_as_xlsx: Exportar todos os dados do grupo como XLSX
+      export_data_as_csv_zip: Exportar todos os dados do grupo como CSV (zip)
+      export_members_as_csv: Exportar membros como CSV
+      export_polls_as_csv: Exportar enquetes como CSV
     volume:
       loud: Enviar e-mail sempre que houver atividade.
       loud_aria_description: O seu volume de notificação para este grupo está definido como Alto. Você receberá um e-mail sempre que houver atividade.
@@ -1459,6 +1450,17 @@ pt_BR:
     as_csv: Abrir em uma planilha
     as_html: Abrir em um navegador
     as_json: Hospedar esse grupo no meu próprio servidor
+    members_csv: Auditar membros do grupo em uma planilha
+    members_csv_description: Envia por e-mail um único CSV com nomes, e-mails, funções, cargos, status de representante e pesos de voto dos membros
+    polls_csv: Revisar enquetes e decisões em uma planilha
+    polls_csv_description: Envia por e-mail um único CSV com enquetes, contagens de participação, configurações, conclusões e links
+    as_xlsx: Abrir todos os dados do grupo em um único arquivo de planilha
+    as_xlsx_description: Envia por e-mail um único arquivo XLSX (.xlsx) com uma aba por tabela (grupos, associações, discussões, comentários, enquetes, posições e conclusões)
+    as_csv_zip: Abrir todos os dados do grupo como arquivos CSV separados
+    as_csv_zip_description: Envia por e-mail um arquivo zip com um CSV por tabela, sem limite de tamanho de célula
+    as_html_description: Envia por e-mail um arquivo HTML legível com as discussões e enquetes do seu grupo
+    as_json_description: Envia por e-mail um backup em JSON para mover seu grupo para outro servidor Loomio
+    manual_link_suffix: sobre como exportar seus dados no manual do usuário
   description_card:
     title: Descrição do grupo
     placeholder: Administradores do grupo podem usar essa area para descrever o propósito do grupo, para que todos saibam porque estão aqui.
@@ -2275,6 +2277,8 @@ pt_BR:
     pct_of_vote_weight_cast: "% do peso dos votos emitidos"
     pct_of_assigned_vote_weight: "% do peso atribuído aos votos"
     reuse_voting_options_and_settings: Os modelos permitem que qualquer pessoa do seu grupo reutilize opções de voto, explicações e configurações. Revise o conteúdo de exemplo antes de salvar e escolha o modelo ao iniciar uma nova enquete
+    export_xlsx: Exportar resultados (XLSX)
+    export_csv: Exportar resultados (CSV)
   poll_common_attachment_form:
     label: Anexos
   poll_common_add_option:
@@ -3480,13 +3484,13 @@ pt_BR:
     people: Pessoas
     recently_online: Online recentemente
     recently_online_count: "{count} online recentemente"
-    your_tasks: Suas tarefas
     tasks_todo_count: "{count} a fazer"
     bookmarks_saved_count: "{count} salvos"
     search_people: Buscar pessoas
     direct_thread: Conversa direta
     view_profile: Ver perfil
     no_people_found: Nenhuma pessoa encontrada
+    your_tasks: Seus checklists
   group_settings_panel:
     subtitle: Opções do grupo
     group_administration: Administração do grupo
@@ -3510,9 +3514,9 @@ pt_BR:
     privacy_description: Controle quem pode ver o grupo e como as pessoas entram
     permissions_description: Escolha o que membros e admins podem fazer neste grupo
     features: Recursos
-    features_description: Ative ou desative recursos opcionais do grupo, como Calendário e Tarefas
     calendar_feature_description: Mostrar o calendário do grupo e feeds de calendário externos
-    tasks_feature_description: Mostrar a aba de tarefas do grupo para acompanhar ações
+    features_description: Ative ou desative recursos opcionais do grupo, como Calendário e Checklists
+    tasks_feature_description: Mostrar a aba de checklists do grupo para acompanhar itens de checklist
   pagination:
     page_of: Página {page} de {total}
     previous_page: Página anterior

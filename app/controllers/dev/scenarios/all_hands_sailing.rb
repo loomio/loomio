@@ -536,13 +536,11 @@ module Dev::Scenarios::AllHandsSailing
   def setup_manual_all_hands_tasks
     ctx = create_all_hands_club
     discussion = ctx[:discussions].fetch("nationals_regatta_funding")
-    due_on = 2.weeks.from_now.to_date.iso8601
     items_html = manual_content.dig("tasks", "items").each_with_index.map do |item, idx|
-      assignee = ctx[:people].fetch(item.fetch("assignee"))
+      assignee = params[:view] == "list" ? ctx[:jo] : ctx[:people].fetch(item.fetch("assignee"))
       checked = item.fetch("done") ? "true" : "false"
-      due_attr = item.fetch("done") ? "" : %( data-due-on="#{due_on}" data-remind="1")
       <<~LI.strip
-        <li data-uid="9100#{idx + 1}" data-type="taskItem" data-checked="#{checked}" data-author-id="#{ctx[:jo].id}"#{due_attr}>
+        <li data-uid="9100#{idx + 1}" data-type="taskItem" data-checked="#{checked}" data-author-id="#{ctx[:jo].id}">
           <p>#{ERB::Util.html_escape(item.fetch('text'))} <span class="mention" data-mention-id="#{assignee.username}">@#{ERB::Util.html_escape(assignee.name)}</span></p>
         </li>
       LI

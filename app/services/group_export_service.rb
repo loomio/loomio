@@ -20,6 +20,7 @@ class GroupExportService
     'topics' => %w[anonymous_polls_count closed_polls_count members_count],
     'polls' => %w[voters_count undecided_voters_count none_of_the_above_count stance_counts],
     'tags' => %w[taggings_count],
+    'tasks' => %w[author_id doer_id due_on remind remind_at uid],
     'users' => %w[bounces_count complaints_count]
   }.freeze
 
@@ -103,6 +104,7 @@ class GroupExportService
     topics: {
       discussions: %w[topic_id],
       polls: %w[topic_id],
+      tasks: %w[topic_id],
       topic_items: %w[topic_id],
       topic_readers: %w[topic_id]
     },
@@ -180,7 +182,6 @@ class GroupExportService
       reactions: %w[user_id],
       stances: %w[participant_id inviter_id],
       subscriptions: %w[owner_id],
-      tasks: %w[doer_id author_id],
       tasks_users: %w[user_id],
       versions: %w[whodunnit]
     }

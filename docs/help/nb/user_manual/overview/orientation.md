@@ -2,7 +2,7 @@
 sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
-  tabs: 86954790e9ef59f7
+  tabs: 3e202c9986a049e9
   all-groups: 580fda3e4cc7311d
   sidebar: 97c851c192c54755
   user-settings: 1c5fb03d2055db07
@@ -12,7 +12,7 @@ sections:
 generated:
   introduction: a4711ef338a04871
   group-page: 8829ed7d369c1412
-  tabs: 2a73b165443ee3ce
+  tabs: abccd71ed2818588
   all-groups: 807425b8fb2ce87f
   sidebar: 8707e3bb00ac7987
   user-settings: 22481cb0de5704fc
@@ -22,7 +22,7 @@ generated:
 title: Rask omvisning
 title_source: c41a33370cd580dd
 title_generated: 1b1a019720ae9d70
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -53,7 +53,7 @@ Navigasjonskortene under gruppebeskrivelsen viser:
 - **Avstemninger**: Åpne og lukkede avstemninger i gruppen, inkludert avstemninger som venter på stemmen din.
 - **Medlemmer**: Personene som tilhører gruppen, med en snarvei for å invitere nye medlemmer.
 - **Filer**: Filer som er lagt ved diskusjoner, kommentarer, forslag og avstemninger i hele gruppen, slik at du kan finne et dokument uten å huske hvor det ble delt.
-- **Oppgaver**: Åpne og fullførte oppgaver i gruppen, med filtre for status, frist, ansvarlig og tagger.
+- **Sjekklister**: Åpne, fullførte og avviste sjekklistepunkter i ulåste tråder i hele gruppen, med filtre for status, ansvarlig og tagger.
 - **Bokmerker**: Diskusjoner, kommentarer, avstemninger, stemmer og konklusjoner du har bokmerket i gruppen.
 - **Innstillinger**: Gruppeadministrasjon, medlemskapsalternativer, varslingsinnstillinger, integrasjoner og dataeksport.
 

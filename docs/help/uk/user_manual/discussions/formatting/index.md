@@ -1,6 +1,6 @@
 ---
 title: Форматування
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   bold-italicize-strikethrough: '09833672182b293d'
   list: f64275103c0dfe79
   numbered-list: 74898ce8bc77ccd2
-  task-list: dea8b16938cf22ad
+  task-list: 85c5b2e7452f362f
   colors: d0fb064747dde73e
   align: 6ff049609edffa07
   embed-videos-and-webpages: 07e9a0f937a35fb0
@@ -24,7 +24,7 @@ sections:
   code-block: 98e76f784f7b8732
   divider: a39a2dc2acb457bb
   add-table: eca21e99598c852c
-  markdown: c8dc1dccdf3b0366
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
@@ -38,7 +38,7 @@ generated:
   bold-italicize-strikethrough: 1a1e52f54bfcad92
   list: 41e722e1eadb13bf
   numbered-list: 801b69802c41dd24
-  task-list: d3873fa0721b1788
+  task-list: cb3af6d339894eca
   colors: d91cb381ea35021e
   align: c466995aa3e4814e
   embed-videos-and-webpages: 18857f04ce26a04b
@@ -46,7 +46,7 @@ generated:
   code-block: 1ac1ec8a4e0edd21
   divider: ef9eca9c9d9d5170
   add-table: 63d92f91c9b58889
-  markdown: 6b5ec44e4e0e254f
+  markdown: de06e3570bfbe0f5
   rich-text: d4a178ed2dccdcdd
   linking-to-threads-and-groups: fe1e8c27e418345c
 title_source: 29d4198e41d8221a
@@ -149,11 +149,11 @@ needs_review:
 
 <!-- translation-section: task-list -->
 
-## Список завдань
+## Чеклист
 
-Використовуйте **Список завдань**, щоб додати прапорці. Під час написання завдання додайте @згадку, щоб призначити його учаснику групи, а потім виберіть **Додати термін виконання**, щоб установити термін виконання та нагадування.
+Використовуйте **Чеклист**, щоб додати прапорці. Введіть @згадку в пункті чеклиста, щоб призначити його учаснику групи.
 
-Докладніше читайте на сторінці [Призначення та відстеження завдань](/en/user_manual/discussions/tasks/).
+Докладніше читайте на сторінці [Чеклисти](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -213,9 +213,9 @@ needs_review:
 
 Виберіть **Редагувати Markdown**, щоб писати в Markdown.
 
-Під час перетворення на Markdown зберігаються заголовки, жирний і курсивний текст, списки, прості таблиці, позначені як виконані завдання, зображення, посилання та @згадки. Відео, аудіо та вбудований вміст перетворюються на посилання.
+Під час перетворення на Markdown зберігаються заголовки, жирний і курсивний текст, списки, прості таблиці, чеклисти (`- [ ]`, `- [x]` і `- [-]`), зображення, посилання та @згадки. Відео, аудіо та вбудований вміст перетворюються на посилання.
 
-Кольори тексту, виділення кольором, підкреслення, вирівнювання та нестандартне оформлення таблиць можуть втратитися. Терміни виконання завдань і нагадування видаляються; під час повернення до форматованого тексту створюються нові завдання з тим самим текстом і станом виконання.
+Кольори тексту, виділення кольором, підкреслення, вирівнювання та нестандартне оформлення таблиць можуть втратитися.
 
 <!-- translation-section: rich-text -->
 

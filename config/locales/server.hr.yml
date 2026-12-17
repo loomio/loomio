@@ -152,7 +152,7 @@ hr:
       body: Stavka koju ste tražili nije pronađena. To se može dogoditi ako je rasprava ili anketa izbrisana.
     new_account_trial_group_limit: Novi računi su ograničeni na jednu grupu. Obratite se podršci ako vam ih treba više.
     direct_thread_anonymous_poll: Nit koja sadrži anonimnu anketu ne može se pretvoriti u izravnu nit
-    invitation_rate_limit_reached_contact_support: "Dosegnuto je ograničenje pozivnica. Obratite se podršci."
+    invitation_rate_limit_reached_contact_support: Dosegnuto je ograničenje pozivnica. Obratite se podršci.
     subscription_thread_limit_reached: Ova je organizacija dosegla ograničenje broja niti. Molimo vas da nadogradite kako biste nastavili koristiti Loomio.
     attachments_admin_only: Samo admini niti i admini grupe mogu dodavati privitke ovoj niti
   group:
@@ -417,14 +417,6 @@ hr:
     reset_email_timeframe: Može proći do 5 minuta dok e-poruka ne stigne. Ako se ne pojavi, svakako provjerite mapu neželjene pošte.
     length_restriction: Lozinke moraju imati najmanje 8 znakova.
     forbidden_passwords: Uobičajene lozinke kao što je "lozinka" zabranjene su radi zaštite vašeg računa.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Podsjetnik na zadatak: %{name}'
-      greeting: 'Bok %{name}, sljedeći zadatak je rok %{due}:'
-      view_task: Pogledaj na %{site_name}
-      update_or_comment: Ako ste već izvršili ovaj zadatak, označite ga. Ako nije dovršen, podijelite ažuriranje napretka.
-      due_today: danas
-      due_in_count_days: za %{count} dana
   group_mailer:
     resend: 'PODSJETNIK: %{member} čeka da se pridružite %{group_name}'
     destroy_warning:
@@ -439,13 +431,13 @@ hr:
       trial_expired_warning: Vaša probna verzija Loomio grupe "%{group}" istekla je prije %{expired_days} dana.
       trial_catch_up_warning: Prije nekog vremena za grupu „%{group}” pokrenuto je probno razdoblje na Loomiju. Čistimo podatke iz starih probnih razdoblja i označili smo grupu za brisanje.
       subscription_canceled: Pretplata za grupu „%{group}” je otkazana. Grupu smo označili za brisanje i trenutačno nije dostupna.
-      restore_or_export_before_deletion: "Odmah odgovorite na ovu poruku ako želite da ponovno omogućimo pristup ili izvezemo kopiju podataka vaše grupe. Vaša će se grupa trajno izbrisati za %{days} dana."
-      unavailable_subject: "Vaša grupa na Loomiju nije dostupna"
+      restore_or_export_before_deletion: Odmah odgovorite na ovu poruku ako želite da ponovno omogućimo pristup ili izvezemo kopiju podataka vaše grupe. Vaša će se grupa trajno izbrisati za %{days} dana.
+      unavailable_subject: Vaša grupa na Loomiju nije dostupna
       requested_unavailable: "%{requestor} je učinio vašu grupu „%{group}” na Loomiju nedostupnom."
-      trial_expired_unavailable: "Probno razdoblje za grupu „%{group}” na Loomiju isteklo je prije %{expired_days} dana. Grupa nije dostupna."
-      trial_catch_up_unavailable: "Prije nekog vremena pokrenuto je probno razdoblje za „%{group}”. Sređujemo stare probne grupe i ta grupa više nije dostupna."
-      subscription_canceled_unavailable: "Pretplata za „%{group}” je otkazana. Grupa nije dostupna."
-      restore_or_export: "Podaci vaše grupe ne brišu se automatski trajno. Odgovorite na ovu poruku ako želite da vratimo pristup ili izvezemo kopiju podataka vaše grupe."
+      trial_expired_unavailable: Probno razdoblje za grupu „%{group}” na Loomiju isteklo je prije %{expired_days} dana. Grupa nije dostupna.
+      trial_catch_up_unavailable: Prije nekog vremena pokrenuto je probno razdoblje za „%{group}”. Sređujemo stare probne grupe i ta grupa više nije dostupna.
+      subscription_canceled_unavailable: Pretplata za „%{group}” je otkazana. Grupa nije dostupna.
+      restore_or_export: Podaci vaše grupe ne brišu se automatski trajno. Odgovorite na ovu poruku ako želite da vratimo pristup ili izvezemo kopiju podataka vaše grupe.
       trial_expired_process: Vaša grupa nije dostupna dok je označena za brisanje. Ako i dalje želite mjesto gdje će vaša grupa raspravljati i donositi odluke, nije prekasno za ponovno pokretanje. Odmah odgovorite na ovu poruku ako želite zatražiti produljenje probnog razdoblja, prijeći na plaćenu pretplatu ili trebate više vremena za izvoz podataka. Vaša će se grupa trajno izbrisati za %{grace_days} dana.
       trial_expired: Vaša Loomio grupa "%{group}" je na istekloj probnoj verziji najmanje 60 dana. Bit će trajno izbrisana nakon %{days} dana.
       usage_heading: 'Sažetak podataka grupe:'

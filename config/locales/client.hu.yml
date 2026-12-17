@@ -27,35 +27,21 @@ hu:
     newsletter_intro: Szeretne hallani az új funkciókról, ügyfélinterjúkról, esettanulmányokról és a Loomio csapatának bejelentéseiről?
     intro: Ez könnyű — töltsd ki az űrlapot az ingyenes próbaidőszak elindításához
   tasks:
-    tasks: Feladatok
-    your_tasks: Feladataid
-    permission_denied: Nincs jogosultságod a feladat felülírásához
-    due_date: Esedékesség
-    send_reminder: Értesítés küldése (ha nincs kész)
-    no_reminder: Nincs értesítés
-    on_due_date: A határidő napján
-    1_day_before: 1 nappal a határidő előtt
-    2_day_before: 2 nappal a határidő előtt
-    3_day_before: 3 nappal a határidő előtt
-    7_day_before: 7 nappal a határidő előtt
-    add_due_date: Adj meg egy határidőt
-    task_updated_done: A feladat elvégezve!
-    task_updated_not_done: A feladat nincs elvégezve!
-    no_tasks_assigned: Nincs számodra kiosztott feladat!
-    task_placeholder: Írj be egy feladatot, és {'@'}említs meg valakit, akit hozzárendelhetsz hozzá
     status_todo: Teendő
     status_done: Kész
-    due_any: Bármely határidő
-    due_overdue: Lejárt
-    due_next_7_days: Következő 7 nap
-    due_later: Később
-    due_none: Nincs határidő
     assigned_anyone: Bárki
     assigned_me: Nekem kiosztva
     search_members: Tagok keresése
-    search_tasks: Feladatok keresése
-    no_open_tasks: Nincs nyitott feladatod.
-    no_matching_tasks: Nincs a szűrőknek megfelelő feladat.
+    tasks: Ellenőrzőlisták
+    your_tasks: Ellenőrzőlistáid
+    permission_denied: Nincs jogosultságod ennek az ellenőrzőlista-elemnek a frissítéséhez
+    task_placeholder: Adj hozzá egy ellenőrzőlista-elemet, és szükség esetén {'@'}említs meg valakit
+    status_dismissed: Elvetve
+    search_tasks: Ellenőrzőlisták keresése
+    no_open_tasks: Nincsenek nyitott ellenőrzőlista-elemeid
+    no_matching_tasks: Nincs a szűrőknek megfelelő ellenőrzőlista-elem
+    no_tasks_assigned: Nincsenek neked kiosztott ellenőrzőlista-elemek
+    progress_label: "{done} / {total} kész"
   templates:
     template_gallery: Sablongaléria
     title_template: "%{title} Sablon"
@@ -380,6 +366,7 @@ hu:
       export_json: JSON exportálása
       import_json: JSON importálása
       save_as_template: Mentés sablonként
+      dismiss: Elvetés
     formatting_help:
       label: Formázás
       title: Így használhatod a Markdown-t a szöveg formázására
@@ -1264,7 +1251,6 @@ hu:
     bullet_list: Lista
     number_list: Számozott lista
     check_list: Ellenőrzőlista
-    task_list: Feladatlista
     reset: Visszaállítás
     text_color: Szöveg szín
     background_color: Háttérszín
@@ -1286,6 +1272,7 @@ hu:
     upload_failed: Feltöltés sikertelen
     confirm_discard: Biztosan elveti a módosításokat?
     discard_draft: Piszkozat elvetése
+    task_list: Ellenőrzőlista
   cover_photo_form:
     heading: Új borítókép
     upload_link: Tölts fel új borítófotót
@@ -1407,6 +1394,10 @@ hu:
       leave_group: Kilépés a csoportból
       deactivate_group: Csoport deaktiválása
       subscription_status: Előfizetés állapota
+      export_data_as_xlsx: Összes csoportadat exportálása XLSX-ként
+      export_data_as_csv_zip: Összes csoportadat exportálása CSV-ként (zip)
+      export_members_as_csv: Tagok exportálása CSV-ként
+      export_polls_as_csv: Szavazások exportálása CSV-ként
     volume:
       loud: Kapjak e-mailt a történésekről
       loud_aria_description: A csoport értesítési hangereje Hangosra van állítva. Akkor kap e-mailt, ha van tevékenység.
@@ -1440,6 +1431,17 @@ hu:
     as_csv: Nyissa meg egy táblázatban
     as_html: Nyissa meg egy böngészőben
     as_json: A csoport házigazdája a saját szerveremen
+    members_csv: Ellenőrizd a csoporttagokat táblázatban
+    members_csv_description: E-mailben küld egy CSV-fájlt a tagok nevével, e-mail-címével, szerepkörével, titulusával, megbízotti státuszával és szavazati súlyával
+    polls_csv: Tekintsd át a szavazásokat és döntéseket táblázatban
+    polls_csv_description: E-mailben küld egy CSV-fájlt a szavazásokkal, részvételi adatokkal, beállításokkal, következtetésekkel és linkekkel
+    as_xlsx: Nyisd meg az összes csoportadatot egy munkafüzetben
+    as_xlsx_description: E-mailben küld egy XLSX-munkafüzetet (.xlsx), táblánként egy munkalappal (csoportok, tagságok, beszélgetések, hozzászólások, szavazások, álláspontok és következtetések)
+    as_csv_zip: Nyisd meg az összes csoportadatot külön CSV-fájlokban
+    as_csv_zip_description: E-mailben küld egy zip-fájlt táblánként egy CSV-vel, a táblázatkezelők cellahossz-korlátai nélkül
+    as_html_description: E-mailben küld egy olvasható HTML-archívumot a csoportod beszélgetéseiről és szavazásairól
+    as_json_description: E-mailben küld egy JSON biztonsági mentést a csoportod másik Loomio-szerverre költöztetéséhez
+    manual_link_suffix: az adataid exportálásáról a felhasználói kézikönyvben
   description_card:
     title: A csoport leírása
     placeholder: A csoport adminisztrátorai ezt a területet használhatják a csoport céljának leírására, így mindenki tudja, miért van itt.
@@ -2242,6 +2244,8 @@ hu:
     pct_of_vote_weight_cast: a leadott szavazati súly %-a
     pct_of_assigned_vote_weight: a kiosztott szavazati súly %-a
     reuse_voting_options_and_settings: A sablonokkal a csoportod bármely tagja újra felhasználhatja a szavazási lehetőségeket, magyarázatokat és beállításokat. Mentés előtt nézd át a példatartalmat, majd új szavazás indításakor válaszd ki a sablont
+    export_xlsx: Eredmények exportálása (XLSX)
+    export_csv: Eredmények exportálása (CSV)
   poll_common_attachment_form:
     label: Mellékletek
   poll_common_add_option:
@@ -3446,13 +3450,13 @@ hu:
     people: Emberek
     recently_online: Nemrég aktív
     recently_online_count: "{count} nemrég aktív"
-    your_tasks: Feladataid
     tasks_todo_count: "{count} teendő"
     bookmarks_saved_count: "{count} mentett"
     search_people: Emberek keresése
     direct_thread: Közvetlen szál
     view_profile: Profil megtekintése
     no_people_found: Nincs találat
+    your_tasks: Ellenőrzőlistáid
   group_settings_panel:
     subtitle: Csoportbeállítások
     group_administration: Csoportkezelés
@@ -3476,9 +3480,9 @@ hu:
     privacy_description: Állítsd be, ki láthatja a csoportot és hogyan csatlakozhatnak
     permissions_description: Válaszd ki, mit tehetnek a tagok és az adminok ebben a csoportban
     features: Funkciók
-    features_description: Kapcsold be vagy ki az opcionális csoportfunkciókat, például a Naptárt és a Feladatokat
     calendar_feature_description: Csoportnaptár és külső naptárhírcsatornák megjelenítése
-    tasks_feature_description: Csoportfeladatok lap megjelenítése a teendők követéséhez
+    features_description: Kapcsold be vagy ki a csoport opcionális funkcióit, például a Naptárat és az Ellenőrzőlistákat
+    tasks_feature_description: A csoport ellenőrzőlisták lapjának megjelenítése az ellenőrzőlista-elemek követéséhez
   pagination:
     page_of: "{page}. oldal / {total}"
     previous_page: Előző oldal

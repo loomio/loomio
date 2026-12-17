@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 95228daab10909d6
+  introduction: bb50a8ea2ac4e47b
 title: Grupas
 title_source: 39bbb719fa2b9d22
 title_generated: 332d4703b30179d3
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,7 +17,7 @@ translated:
 
 # Grupas
 
-Loomio grupa ir kopīga mājvieta tavai organizācijai, komitejai vai komandai. Tajā viss darbs glabājas vienuviet: diskusijas, priekšlikumi, aptaujas, uzdevumi, faili un pasākumi.
+Loomio grupa ir kopīga mājvieta tavai organizācijai, komitejai vai komandai. Tajā viss darbs glabājas vienuviet: diskusijas, priekšlikumi, aptaujas, kontrolsaraksti, faili un pasākumi.
 
 ![All Hands Sailing Club grupas lapa ar tās aprakstu un diskusiju sarakstu](group_page.png)
 

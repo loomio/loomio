@@ -1,14 +1,14 @@
 ---
 title: Группы
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: e6db499790c7bcf1
+  introduction: ad5d28af15b0d46d
 title_source: 39bbb719fa2b9d22
 title_generated: cd8c587351082be4
 ---
@@ -17,7 +17,7 @@ title_generated: cd8c587351082be4
 
 # Группы
 
-Группа в Loomio — это общее пространство для вашей организации, комитета или команды. Здесь собрана вся ваша работа: обсуждения, предложения, опросы, задачи, файлы и события.
+Группа в Loomio — это общее пространство для вашей организации, комитета или команды. Здесь собрана вся ваша работа: обсуждения, предложения, опросы, чек-листы, файлы и события.
 
 ![Страница группы All Hands Sailing Club с описанием и списком обсуждений](group_page.png)
 

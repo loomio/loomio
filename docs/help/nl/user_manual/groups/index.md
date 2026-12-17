@@ -1,14 +1,14 @@
 ---
 title: Groepen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: fd1569e1952430f0
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: e500ab6211bc7bb4
+  introduction: 5127843d37376022
 title_source: 39bbb719fa2b9d22
 title_generated: 954618df1bbc3db1
 ---
@@ -17,7 +17,7 @@ title_generated: 954618df1bbc3db1
 
 # Groepen
 
-Een Loomio-groep is de gedeelde thuisbasis voor jouw organisatie, commissie of team. Al je werk staat op één plek: discussies, voorstellen, peilingen, taken, bestanden en evenementen.
+Een Loomio-groep is de gedeelde thuisbasis voor jouw organisatie, commissie of team. Al je werk staat op één plek: discussies, voorstellen, peilingen, checklists, bestanden en evenementen.
 
 ![De groepspagina van All Hands Sailing Club, met de beschrijving en de lijst met discussies](group_page.png)
 

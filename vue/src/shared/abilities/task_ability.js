@@ -7,14 +7,13 @@ import PollAbility from '@/shared/abilities/poll_ability';
 import StanceAbility from '@/shared/abilities/stance_ability';
 
 // Mirrors the server's Ability::Task :update, which decides who can tick a
-// task in a record's text. test/contracts/task_ability_contract_test.rb checks
-// it. `task` describes the task item: its author and whether it mentions the
-// current user.
+// checklist item in a record's text. test/contracts/task_ability_contract_test.rb
+// checks it. `task` describes whether the item mentions the current user.
 export default {
   canUpdate(record, task) {
     if (!record) { return false; }
     if (!record.isA('user') && !record.group().isEnabled()) { return false; }
-    return task.authorId === Session.user().id || task.mentioned || this.canUpdateRecord(record);
+    return record.authorId === Session.user().id || Boolean(task?.mentioned) || this.canUpdateRecord(record);
   },
 
   canUpdateRecord(record) {

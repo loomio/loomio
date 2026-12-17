@@ -290,7 +290,18 @@ class Poll < ApplicationRecord
 
   after_save :record_poll_option_names_change
   after_save :update_poll_counts, if: -> { saved_changes.keys.intersect?(%w[id topic_id]) }
+  after_save :sync_outcome_tasks_metadata, if: -> { saved_changes.keys.intersect?(%w[topic_id discarded_at]) }
   after_destroy :update_poll_counts
+
+  def sync_outcome_tasks_metadata
+    outcome_ids = outcomes.pluck(:id)
+    return if outcome_ids.empty?
+
+    Task.where(record_type: 'Outcome', record_id: outcome_ids).update_all(
+      topic_id: topic_id,
+      discarded_at: discarded_at
+    )
+  end
   around_create :with_topics_write_lock_for_counts, prepend: true
   around_update :with_topics_write_lock_for_counts, if: -> { changes.keys.intersect?(TOPIC_WRITE_LOCK_ATTRIBUTES) }, prepend: true
   around_destroy :with_topics_write_lock_for_counts, prepend: true
