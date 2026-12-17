@@ -1,7 +1,8 @@
-# Delivery routing is safe to enqueue from inside the notification transaction
-# and safe to retry after a partial worker failure.
+# Solid Queue shares the primary PostgreSQL database, so enqueuing inside the
+# notification transaction commits the notification and its routing job together
+# with no post-commit crash window. Routing is idempotent on retries.
 class RouteNotificationDeliveriesWorker < ApplicationJob
-  self.enqueue_after_transaction_commit = true
+  self.enqueue_after_transaction_commit = false
 
   retry_on StandardError, wait: :polynomially_longer, attempts: 5
 

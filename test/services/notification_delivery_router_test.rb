@@ -1288,6 +1288,30 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
     assert_not_nil @poll.reload.closed_at
   end
 
+  test "discarded discussion subjects are skipped during queued routing" do
+    discussion = DiscussionService.create(
+      params: { title: "Discarded nomination", group_id: groups(:group).id },
+      actor: @author
+    )
+    item = discussion.created_topic_item
+    notification = Notification.create!(
+      kind: "new_discussion",
+      subject: item,
+      actor: @author,
+      recipient_user_ids: [users(:user).id]
+    )
+    discussion.discard!
+    notification.reload
+
+    assert_not NotificationDeliveryRouter.routable?(notification)
+    assert_empty NotificationDeliveryRouter.for(notification).route!
+    assert_empty notification.notification_deliveries
+  end
+
+  test "routing jobs enqueue inside the notification transaction to avoid post-commit stranding" do
+    assert_equal false, RouteNotificationDeliveriesWorker.enqueue_after_transaction_commit
+  end
+
   private
 
   def route_notification(kind:, subject:, actor: @author, recipient_user_ids: [],
