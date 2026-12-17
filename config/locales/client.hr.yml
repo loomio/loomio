@@ -1390,6 +1390,10 @@ hr:
       leave_group: Napusti grupu
       deactivate_group: Deaktiviraj grupu
       subscription_status: Status pretplate
+      export_data_as_xlsx: Izvezite sve podatke grupe kao XLSX
+      export_data_as_csv_zip: Izvezite sve podatke grupe kao CSV (zip)
+      export_members_as_csv: Izvezite članove kao CSV
+      export_polls_as_csv: Izvezite ankete kao CSV
     volume:
       loud: Pošalji e-poštu kad god ima aktivnosti.
       loud_aria_description: Vaša glasnoća obavijesti za ovu grupu postavljena je na Glasno. Dobit ćete e-poruku kad god bude aktivnosti.
@@ -1423,6 +1427,17 @@ hr:
     as_csv: Otvorite ga u proračunskoj tablici
     as_html: Otvorite ga u pregledniku
     as_json: Domaćin ove grupe na vlastitom poslužitelju
+    members_csv: Pregledajte članove grupe u proračunskoj tablici
+    members_csv_description: Šalje e-mailom jedan CSV s imenima članova, e-mail adresama, ulogama, titulama, statusom delegata i težinama glasova
+    polls_csv: Pregledajte ankete i odluke u proračunskoj tablici
+    polls_csv_description: Šalje e-mailom jedan CSV s popisom anketa, brojem sudionika, postavkama, zaključcima i poveznicama
+    as_xlsx: Otvorite sve podatke grupe u jednoj radnoj knjizi
+    as_xlsx_description: Šalje e-mailom jednu XLSX radnu knjigu (.xlsx) s jednom karticom po tablici (grupe, članstva, rasprave, komentari, ankete, stavovi i zaključci)
+    as_csv_zip: Otvorite sve podatke grupe kao zasebne CSV datoteke
+    as_csv_zip_description: Šalje e-mailom zip datoteku s jednim CSV-om po tablici bez ograničenja duljine ćelija
+    as_html_description: Šalje e-mailom čitljivu HTML arhivu rasprava i anketa vaše grupe
+    as_json_description: Šalje e-mailom JSON sigurnosnu kopiju za premještanje vaše grupe na drugi Loomio poslužitelj
+    manual_link_suffix: o izvozu vaših podataka u korisničkom priručniku
   description_card:
     title: Opis grupe
     placeholder: Administratori grupe mogu koristiti ovo područje za opis svrhe grupe, tako da svi znaju zašto su ovdje.
@@ -2222,6 +2237,8 @@ hr:
     pct_of_vote_weight_cast: "% težine danih glasova"
     pct_of_assigned_vote_weight: "% dodijeljene težine glasova"
     reuse_voting_options_and_settings: Predlošci svima u vašoj grupi omogućuju ponovnu upotrebu opcija za glasanje, objašnjenja i postavki. Pregledajte ogledni sadržaj prije spremanja, a zatim odaberite predložak pri pokretanju nove ankete
+    export_xlsx: Izvezite rezultate (XLSX)
+    export_csv: Izvezite rezultate (CSV)
   poll_common_attachment_form:
     label: Prilozi
   poll_common_add_option:

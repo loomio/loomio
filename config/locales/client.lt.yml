@@ -1716,6 +1716,10 @@ lt:
       leave_group: Išeiti iš grupės
       deactivate_group: Deaktyvuoti grupę
       subscription_status: Prenumeratos būsena
+      export_data_as_xlsx: Eksportuoti visus grupės duomenis XLSX formatu
+      export_data_as_csv_zip: Eksportuoti visus grupės duomenis CSV formatu (zip)
+      export_members_as_csv: Eksportuoti narius CSV formatu
+      export_polls_as_csv: Eksportuoti apklausas CSV formatu
     volume:
       loud: Siųsti el. laišką apie bet kokią veiklą.
       loud_aria_description: Šios grupės pranešimų garsumas nustatytas kaip „Garsus“. El. laiškus gausi apie bet kokią veiklą.
@@ -1739,6 +1743,17 @@ lt:
     as_csv: Atidaryti skaičiuoklėje
     as_html: Atidaryti naršyklėje
     as_json: Talpinti šią grupę savo serveryje
+    members_csv: Patikrinti grupės narius skaičiuoklėje
+    members_csv_description: Atsiunčia el. paštu vieną CSV failą su narių vardais, el. pašto adresais, vaidmenimis, pareigomis, delegato būsena ir balso svoriais
+    polls_csv: Peržiūrėti apklausas ir sprendimus skaičiuoklėje
+    polls_csv_description: Atsiunčia el. paštu vieną CSV failą su apklausomis, dalyvių skaičiumi, nustatymais, išvadomis ir nuorodomis
+    as_xlsx: Atidaryti visus grupės duomenis vienoje skaičiuoklės darbaknygėje
+    as_xlsx_description: Atsiunčia el. paštu vieną XLSX darbaknygę (.xlsx), kur kiekvienai lentelei skirta atskira kortelė (grupės, narystės, diskusijos, komentarai, apklausos, pozicijos ir išvados)
+    as_csv_zip: Atidaryti visus grupės duomenis kaip atskirus CSV failus
+    as_csv_zip_description: Atsiunčia el. paštu zip failą su atskiru CSV failu kiekvienai lentelei be skaičiuoklės langelio ilgio apribojimų
+    as_html_description: Atsiunčia el. paštu skaitomą tavo grupės diskusijų ir apklausų HTML archyvą
+    as_json_description: Atsiunčia el. paštu JSON atsarginę kopiją tavo grupei perkelti į kitą Loomio serverį
+    manual_link_suffix: apie savo duomenų eksportavimą naudotojo vadove
   description_card:
     title: Grupės aprašymas
     placeholder: Grupės administratoriai čia gali aprašyti grupės tikslą, kad visi žinotų, kodėl jie čia.
@@ -2610,6 +2625,8 @@ lt:
     too_long: Per ilga
     edit_warning: Redaguoti rekomenduojama tik dėl nedidelių pakeitimų ar rašybos klaidų taisymo. Dėl esminių pakeitimų uždaryk šį %{pollType} ir pradėk naują.
     no_voting: Tik diskusijai, balsavimas išjungtas
+    export_xlsx: Eksportuoti rezultatus (XLSX)
+    export_csv: Eksportuoti rezultatus (CSV)
   poll_common_attachment_form:
     label: Priedai
   poll_common_add_option:

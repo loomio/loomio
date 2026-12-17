@@ -1716,6 +1716,10 @@ cs:
       leave_group: Opustit skupinu
       deactivate_group: Deaktivovat skupinu
       subscription_status: Stav předplatného
+      export_data_as_xlsx: Exportovat všechna data skupiny jako XLSX
+      export_data_as_csv_zip: Exportovat všechna data skupiny jako CSV (zip)
+      export_members_as_csv: Exportovat členy jako CSV
+      export_polls_as_csv: Exportovat ankety jako CSV
     volume:
       loud: Posílat e-mail při každé aktivitě.
       loud_aria_description: Oznámení pro tuto skupinu máš nastavená na Vše. Při každé aktivitě dostaneš e-mail.
@@ -1739,6 +1743,17 @@ cs:
     as_csv: Otevřít v tabulkovém editoru
     as_html: Otevřít v prohlížeči
     as_json: Hostovat tuto skupinu na vlastním serveru
+    members_csv: Zkontrolovat členy skupiny v tabulce
+    members_csv_description: Pošle e-mailem jeden soubor CSV se jmény členů, e-maily, rolemi, funkcemi, stavem delegáta a vahami hlasů
+    polls_csv: Projít ankety a rozhodnutí v tabulce
+    polls_csv_description: Pošle e-mailem jeden soubor CSV s přehledem anket, počty účastníků, nastaveními, závěry a odkazy
+    as_xlsx: Otevřít všechna data skupiny v jednom tabulkovém sešitu
+    as_xlsx_description: Pošle e-mailem jeden sešit XLSX (.xlsx) s jedním listem pro každou tabulku (skupiny, členství, diskuse, komentáře, ankety, postoje a závěry)
+    as_csv_zip: Otevřít všechna data skupiny jako samostatné soubory CSV
+    as_csv_zip_description: Pošle e-mailem soubor zip s jedním CSV pro každou tabulku bez omezení délky buněk v tabulkovém editoru
+    as_html_description: Pošle e-mailem čitelný HTML archiv diskusí a anket tvé skupiny
+    as_json_description: Pošle e-mailem zálohu ve formátu JSON pro přesun tvé skupiny na jiný server Loomio
+    manual_link_suffix: o exportu dat v uživatelské příručce
   description_card:
     title: Popis skupiny
     placeholder: Správci skupiny tu mohou popsat její účel, aby všichni věděli, proč tu jsou.
@@ -2610,6 +2625,8 @@ cs:
     too_long: Příliš dlouhé
     edit_warning: Úpravy doporučujeme jen pro drobné změny nebo opravy překlepů. Pro větší změny uzavři %{pollType} a zahaj nové hlasování.
     no_voting: Jen pro diskusi, hlasování vypnuto
+    export_xlsx: Exportovat výsledky (XLSX)
+    export_csv: Exportovat výsledky (CSV)
   poll_common_attachment_form:
     label: Přílohy
   poll_common_add_option:

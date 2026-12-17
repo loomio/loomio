@@ -1,4 +1,5 @@
 require "test_helper"
+require "zip"
 
 class GroupExportWorkerTest < ActiveSupport::TestCase
   setup do
@@ -14,10 +15,47 @@ class GroupExportWorkerTest < ActiveSupport::TestCase
     assert_equal [ @recipient_email ], ActionMailer::Base.deliveries.last.to
   end
 
-  test "CSV export of a discarded group is sent to the selected email" do
+  test "CSV export of a discarded group is sent to the selected email as a zip archive" do
     GroupExportCsvWorker.perform_now(@group.id, @requestor.id, @recipient_email)
 
     assert_equal [ @recipient_email ], ActionMailer::Base.deliveries.last.to
+    blob = ActiveStorage::Blob.order(:id).last
+    assert_equal 'application/zip', blob.content_type
+    assert blob.filename.to_s.end_with?('.zip')
+  end
+
+  test "CSV and HTML exports exclude secret subgroups the group admin does not belong to" do
+    group = groups(:group)
+    requestor = users(:member_normal)
+    group.add_admin!(requestor)
+    secret_subgroup = Group.create!(name: "Secret Ops Subgroup", parent: group, group_privacy: "secret")
+
+    GroupExportCsvWorker.perform_now(group.id, requestor.id)
+    csv_blob = ActiveStorage::Blob.order(:id).last
+    assert_equal 'application/zip', csv_blob.content_type
+    groups_csv = nil
+    Zip::InputStream.open(StringIO.new(csv_blob.download)) do |io|
+      while (entry = io.get_next_entry)
+        groups_csv = io.read if entry.name == "groups.csv"
+      end
+    end
+    assert_not_includes groups_csv, secret_subgroup.name
+
+    GroupExportHtmlWorker.perform_now(group.id, requestor.id)
+    html_blob = ActiveStorage::Blob.order(:id).last
+    assert_not_includes html_blob.download, secret_subgroup.name
+
+    GroupExportXlsxWorker.perform_now(group.id, requestor.id)
+    xlsx_blob = ActiveStorage::Blob.order(:id).last
+    assert_equal XlsxExport::MIME_TYPE, xlsx_blob.content_type
+    assert xlsx_blob.filename.to_s.end_with?(".xlsx")
+    all_xml = +""
+    Zip::InputStream.open(StringIO.new(xlsx_blob.download)) do |io|
+      while (entry = io.get_next_entry)
+        all_xml << io.read.force_encoding("UTF-8")
+      end
+    end
+    assert_not_includes all_xml, secret_subgroup.name
   end
 
   test "JSON export includes the coordinator's groups when the job runs" do
@@ -31,7 +69,7 @@ class GroupExportWorkerTest < ActiveSupport::TestCase
     assert_includes ActiveStorage::Blob.order(:id).last.download, group.description
   end
 
-  { "JSON" => GroupExportWorker, "CSV" => GroupExportCsvWorker }.each do |format, worker|
+  { "JSON" => GroupExportWorker, "CSV" => GroupExportCsvWorker, "XLSX" => GroupExportXlsxWorker }.each do |format, worker|
     test "#{format} export is not generated after coordinator access is revoked" do
       group = groups(:group)
       requestor = users(:member_normal)
@@ -60,6 +98,34 @@ class GroupExportWorkerTest < ActiveSupport::TestCase
         worker.perform_now(group.id, requestor.id, @recipient_email)
       end
     end
+  end
+
+  test "CSV members and polls exports upload single CSV files and email links" do
+    group = groups(:group)
+    requestor = users(:member_normal)
+    group.add_admin!(requestor)
+    group.membership_for(requestor).update!(title: "Secretary", delegate: true, weight: 2)
+    poll = PollService.create(params: {
+      title: "Annual review",
+      poll_type: "proposal",
+      group_id: group.id,
+      closing_at: 2.days.from_now,
+      poll_option_names: %w[agree disagree]
+    }, actor: requestor)
+
+    GroupExportCsvWorker.perform_now(group.id, requestor.id, nil, "members")
+    members_blob = ActiveStorage::Blob.order(:id).last
+    assert_equal "text/csv", members_blob.content_type
+    assert members_blob.filename.to_s.end_with?(".csv")
+    assert_includes members_blob.download, "Vote weight"
+    assert_includes members_blob.download, "Secretary"
+
+    GroupExportCsvWorker.perform_now(group.id, requestor.id, nil, "polls")
+    polls_blob = ActiveStorage::Blob.order(:id).last
+    assert_equal "text/csv", polls_blob.content_type
+    assert polls_blob.filename.to_s.end_with?(".csv")
+    assert_includes polls_blob.download, "Outcome statement"
+    assert_includes polls_blob.download, poll.title
   end
 
   test "HTML export renders a downloadable file and emails its link" do

@@ -1398,6 +1398,10 @@ da:
       leave_group: Forlad gruppe
       deactivate_group: Deaktiver gruppe
       subscription_status: Abonnementsstatus
+      export_data_as_xlsx: Eksporter alle gruppedata som XLSX
+      export_data_as_csv_zip: Eksporter alle gruppedata som CSV (zip)
+      export_members_as_csv: Eksporter medlemmer som CSV
+      export_polls_as_csv: Eksporter afstemninger som CSV
     volume:
       loud: Email ved enhver aktivitet.
       loud_aria_description: Din notifikations volume er sat til høj. Du vil modtage email ved enhver aktivitet i denne gruppe.
@@ -1431,6 +1435,17 @@ da:
     as_csv: Åbn det i et regneark
     as_html: Åbn den i en browser
     as_json: Vær vært for denne gruppe på min egen server
+    members_csv: Gennemgå gruppemedlemmer i et regneark
+    members_csv_description: Sender en samlet CSV via e-mail med medlemsnavne, e-mails, roller, titler, delegeringsstatus og stemmevægte
+    polls_csv: Gennemgå afstemninger og beslutninger i et regneark
+    polls_csv_description: Sender en samlet CSV via e-mail med afstemninger, deltagertal, indstillinger, konklusioner og links
+    as_xlsx: Åbn alle gruppedata i én regnearksfil
+    as_xlsx_description: Sender en samlet XLSX-fil (.xlsx) via e-mail med én fane pr. tabel (grupper, medlemskaber, diskussioner, kommentarer, afstemninger, holdninger og konklusioner)
+    as_csv_zip: Åbn alle gruppedata som separate CSV-filer
+    as_csv_zip_description: Sender en zip-fil via e-mail med én CSV pr. tabel uden grænser for cellelængde i regneark
+    as_html_description: Sender et læsbart HTML-arkiv via e-mail over din gruppes diskussioner og afstemninger
+    as_json_description: Sender en JSON-sikkerhedskopi via e-mail til at flytte din gruppe til en anden Loomio-server
+    manual_link_suffix: om at eksportere dine data i brugervejledningen
   description_card:
     title: Gruppe beskrivelse
     placeholder: Gruppeadministratorer kan bruge dette område til at beskrive gruppens formål, så alle ved hvorfor de er her.
@@ -2230,6 +2245,8 @@ da:
     pct_of_vote_weight_cast: "% af afgivet stemmevægt"
     pct_of_assigned_vote_weight: "% af tildelt stemmevægt"
     reuse_voting_options_and_settings: Med skabeloner kan alle i din gruppe genbruge stemmemuligheder, forklaringer og indstillinger. Gennemgå eksempelindholdet, før du gemmer, og vælg så skabelonen, når du starter en ny afstemning
+    export_xlsx: Eksporter resultater (XLSX)
+    export_csv: Eksporter resultater (CSV)
   poll_common_attachment_form:
     label: Vedhæftede filer
   poll_common_add_option:

@@ -4,8 +4,9 @@ class GroupExportHtmlWorker < ApplicationJob
     requestor = User.find_by(id: requestor_id)
     return unless group && requestor&.can?(:export, group)
 
+    group_ids = GroupService.export_group_ids(group: group, actor: requestor)
     html = ApplicationController.renderer.render(
-      Views::Groups::Export.new(exporter: GroupExporter.new(group)), layout: false
+      Views::Groups::Export.new(exporter: GroupExporter.new(group, group_ids: group_ids)), layout: false
     )
     filename = "#{group.full_name} HTML export #{DateTime.now.iso8601}".parameterize + ".html"
     blob = ActiveStorage::Blob.create_and_upload!(

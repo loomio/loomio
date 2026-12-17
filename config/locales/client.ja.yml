@@ -1387,6 +1387,10 @@ ja:
       leave_group: グループを離れます
       deactivate_group: グループを非アクティブ化する
       subscription_status: 購読ステータス
+      export_data_as_xlsx: すべてのグループデータをXLSXとしてエクスポート
+      export_data_as_csv_zip: すべてのグループデータをCSV (zip) としてエクスポート
+      export_members_as_csv: メンバーをCSVとしてエクスポート
+      export_polls_as_csv: アンケートをCSVとしてエクスポート
     volume:
       loud: アクティビティがあるたびにメールを送信します。
       loud_aria_description: このグループの通知音量は大音量に設定されています。アクティビティがあるたびにメールで通知されます。
@@ -1420,6 +1424,17 @@ ja:
     as_csv: スプレッドシートで開く
     as_html: ブラウザで開きます
     as_json: このグループを自分のサーバーでホストする
+    members_csv: スプレッドシートでグループメンバーを確認する
+    members_csv_description: メンバーの名前、メールアドレス、役割、肩書き、代理設定、票の重みをまとめたCSVファイルをメールで送信します
+    polls_csv: スプレッドシートでアンケートと決定を確認する
+    polls_csv_description: アンケート、参加数、設定、結論、リンクを一覧にしたCSVファイルをメールで送信します
+    as_xlsx: すべてのグループデータを1つのスプレッドシートブックで開く
+    as_xlsx_description: テーブルごとにタブを分けたXLSXブック (.xlsx) をメールで送信します（グループ、メンバーシップ、ディスカッション、コメント、アンケート、回答、結論）
+    as_csv_zip: すべてのグループデータを個別のCSVファイルで開く
+    as_csv_zip_description: スプレッドシートのセル文字数制限なしで、テーブルごとにCSVをまとめたzipファイルをメールで送信します
+    as_html_description: グループのディスカッションとアンケートを閲覧しやすいHTMLアーカイブにしてメールで送信します
+    as_json_description: グループを別のLoomioサーバーに移行するためのJSONバックアップをメールで送信します
+    manual_link_suffix: データのエクスポートについて（ユーザーマニュアル）
   description_card:
     title: グループの説明
     placeholder: グループ管理者はこの領域を使用してグループの目的を説明できるため、誰もが自分がここにいる理由を理解できます。
@@ -2217,6 +2232,8 @@ ja:
     pct_of_vote_weight_cast: 投票済みの票の重みに対する%
     pct_of_assigned_vote_weight: 割り当てられた票の重みに対する%
     reuse_voting_options_and_settings: テンプレートを使うと、グループの誰でも投票の選択肢や説明、設定を再利用できます。保存前にサンプルの内容を確認し、新しいアンケートを始めるときにテンプレートを選びます
+    export_xlsx: 結果をエクスポート (XLSX)
+    export_csv: 結果をエクスポート (CSV)
   poll_common_attachment_form:
     label: 添付ファイル
   poll_common_add_option:

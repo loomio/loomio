@@ -1394,6 +1394,10 @@ pl:
       leave_group: Opuść grupę
       deactivate_group: Dezaktywuj grupę
       subscription_status: Status subskrypcji
+      export_data_as_xlsx: Eksportuj wszystkie dane grupy jako XLSX
+      export_data_as_csv_zip: Eksportuj wszystkie dane grupy jako CSV (zip)
+      export_members_as_csv: Eksportuj członków jako CSV
+      export_polls_as_csv: Eksportuj ankiety jako CSV
     volume:
       loud: Wyślij wiadomość e-mail jeśli pojawi się aktywność.
       loud_aria_description: Poziom powiadomień dla tej grupy jest ustawiony na Głośny. Będziesz otrzymywać wiadomości w przypadku każdej aktywności.
@@ -1427,6 +1431,17 @@ pl:
     as_csv: Otwórz w arkuszu kalkulacyjnym
     as_html: Otwórz w przeglądarce
     as_json: Hostuj tę grupę na moim własnym serwerze
+    members_csv: Sprawdź członków grupy w arkuszu kalkulacyjnym
+    members_csv_description: Wysyła e-mailem jeden plik CSV z nazwami członków, adresami e-mail, rolami, tytułami, statusem delegata i wagami głosów
+    polls_csv: Przejrzyj ankiety i decyzje w arkuszu kalkulacyjnym
+    polls_csv_description: Wysyła e-mailem jeden plik CSV z listą ankiet, liczbą uczestników, ustawieniami, konkluzjami i linkami
+    as_xlsx: Otwórz wszystkie dane grupy w jednym skoroszycie
+    as_xlsx_description: Wysyła e-mailem jeden skoroszyt XLSX (.xlsx) z osobną kartą dla każdej tabeli (grupy, członkostwa, dyskusje, komentarze, ankiety, stanowiska i konkluzje)
+    as_csv_zip: Otwórz wszystkie dane grupy jako osobne pliki CSV
+    as_csv_zip_description: Wysyła e-mailem plik zip z jednym plikiem CSV na tabelę, bez limitów długości komórek arkusza
+    as_html_description: Wysyła e-mailem czytelne archiwum HTML z dyskusjami i ankietami twojej grupy
+    as_json_description: Wysyła e-mailem kopię zapasową JSON do przeniesienia grupy na inny serwer Loomio
+    manual_link_suffix: o eksportowaniu danych w podręczniku użytkownika
   description_card:
     title: Opis grupy
     placeholder: Administratorzy grupy mogą użyć tego obszaru do opisania celu grupy, aby każdy wiedział, po co tu jest.
@@ -2241,6 +2256,8 @@ pl:
     pct_of_vote_weight_cast: "% wagi oddanych głosów"
     pct_of_assigned_vote_weight: "% przydzielonej wagi głosów"
     reuse_voting_options_and_settings: Szablony pozwalają każdej osobie w twojej grupie ponownie użyć opcji ankiety, objaśnień i ustawień. Sprawdź przykładową treść przed zapisaniem, a potem wybierz szablon przy tworzeniu nowej ankiety
+    export_xlsx: Eksportuj wyniki (XLSX)
+    export_csv: Eksportuj wyniki (CSV)
   poll_common_attachment_form:
     label: Załączniki
   poll_common_add_option:

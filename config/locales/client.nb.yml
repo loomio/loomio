@@ -1716,6 +1716,10 @@ nb:
       leave_group: Forlat gruppen
       deactivate_group: Deaktiver gruppen
       subscription_status: Abonnementsstatus
+      export_data_as_xlsx: Eksporter alle gruppedata som XLSX
+      export_data_as_csv_zip: Eksporter alle gruppedata som CSV (zip)
+      export_members_as_csv: Eksporter medlemmer som CSV
+      export_polls_as_csv: Eksporter avstemninger som CSV
     volume:
       loud: Send e-post ved all aktivitet.
       loud_aria_description: Varselnivået ditt for denne gruppen er satt til Høyt. Du får e-post ved all aktivitet.
@@ -1739,6 +1743,17 @@ nb:
     as_csv: Åpne dem i et regneark
     as_html: Åpne dem i en nettleser
     as_json: Drifte gruppen på min egen server
+    members_csv: Gå gjennom gruppemedlemmer i et regneark
+    members_csv_description: Sender én CSV-fil på e-post med medlemsnavn, e-postadresser, roller, titler, delegatstatus og stemmevekter
+    polls_csv: Gå gjennom avstemninger og beslutninger i et regneark
+    polls_csv_description: Sender én CSV-fil på e-post med avstemninger, deltakertall, innstillinger, konklusjoner og lenker
+    as_xlsx: Åpne alle gruppedata i én regnearkbok
+    as_xlsx_description: Sender én XLSX-arbeidsbok (.xlsx) på e-post med én fane per tabell (grupper, medlemskap, diskusjoner, kommentarer, avstemninger, stemmer og konklusjoner)
+    as_csv_zip: Åpne alle gruppedata som separate CSV-filer
+    as_csv_zip_description: Sender en zip-fil på e-post med én CSV-fil per tabell, uten begrensning på cellelengde i regneark
+    as_html_description: Sender et lesbart HTML-arkiv på e-post med gruppens diskusjoner og avstemninger
+    as_json_description: Sender en JSON-sikkerhetskopi på e-post for å flytte gruppen din til en annen Loomio-server
+    manual_link_suffix: om eksport av dataene dine i brukerhåndboken
   description_card:
     title: Gruppebeskrivelse
     placeholder: Gruppeadminer kan beskrive gruppens formål her, så alle vet hvorfor de er her.
@@ -2610,6 +2625,8 @@ nb:
     too_long: For lang
     edit_warning: Redigering anbefales bare for små endringer eller retting av skrivefeil. Ved større endringer bør du lukke denne %{pollType} og starte en ny.
     no_voting: Kun for diskusjon, stemmegivning er deaktivert
+    export_xlsx: Eksporter resultat (XLSX)
+    export_csv: Eksporter resultat (CSV)
   poll_common_attachment_form:
     label: Vedlegg
   poll_common_add_option:

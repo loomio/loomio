@@ -1394,6 +1394,10 @@ zh_TW:
       leave_group: 離開群組
       deactivate_group: 停用群組
       subscription_status: 訂閱狀態
+      export_data_as_xlsx: 匯出所有群組資料為 XLSX
+      export_data_as_csv_zip: 匯出所有群組資料為 CSV (zip)
+      export_members_as_csv: 匯出成員為 CSV
+      export_polls_as_csv: 匯出投票為 CSV
     volume:
       loud: 只要有活動就立刻寄發電子郵件。
       loud_aria_description: 您在此群組的通知音量設定為大聲。只要一有動態，您就會收到電子郵件。
@@ -1428,6 +1432,17 @@ zh_TW:
     as_csv: 在試算表中開啟它
     as_html: 在瀏覽器中開啟它
     as_json: 將此群組在我自己的伺服器上託管
+    members_csv: 在試算表中核對群組成員
+    members_csv_description: 以電子郵件寄送單一 CSV 檔案，包含成員姓名、電子郵件、角色、職稱、代表狀態和投票權重
+    polls_csv: 在試算表中檢視投票與決定
+    polls_csv_description: 以電子郵件寄送單一 CSV 檔案，列出投票、參與人數、設定、結論和連結
+    as_xlsx: 在單一試算表活頁簿中開啟所有群組資料
+    as_xlsx_description: 以電子郵件寄送單一 XLSX 活頁簿 (.xlsx)，每個資料表各佔一個分頁（群組、成員資格、討論、評論、投票、立場和結論）
+    as_csv_zip: 以獨立的 CSV 檔案開啟所有群組資料
+    as_csv_zip_description: 以電子郵件寄送 zip 壓縮檔，每個資料表各有一個 CSV 檔案，不受試算表儲存格長度限制
+    as_html_description: 以電子郵件寄送可閱讀的 HTML 封存檔，包含群組的討論和投票
+    as_json_description: 以電子郵件寄送 JSON 備份檔，方便將群組移至其他 Loomio 伺服器
+    manual_link_suffix: 使用者手冊中有關匯出資料的說明
   description_card:
     title: 群組描述
     placeholder: 群組管理員可以使用此區域來描述群組的用途，這樣可以讓所有人知道他們為什麼會在這裡。
@@ -2244,6 +2259,8 @@ zh_TW:
     pct_of_vote_weight_cast: 占已投票權重的 %
     pct_of_assigned_vote_weight: 占已分配投票權重的 %
     reuse_voting_options_and_settings: 範本讓群組中的任何人都能重複使用投票選項、說明和設定。儲存前先檢查範例內容，之後發起新投票時即可選用此範本
+    export_xlsx: 匯出結果 (XLSX)
+    export_csv: 匯出結果 (CSV)
   poll_common_attachment_form:
     label: 附件
   poll_common_add_option:

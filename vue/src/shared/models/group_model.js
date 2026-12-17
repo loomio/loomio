@@ -272,6 +272,18 @@ export default class GroupModel extends BaseModel {
     return Records.groups.remote.postMember(this.id, 'export_csv');
   }
 
+  exportXLSX() {
+    return Records.groups.remote.postMember(this.id, 'export_xlsx');
+  }
+
+  exportMembersCSV() {
+    return Records.groups.remote.postMember(this.id, 'export_members_csv');
+  }
+
+  exportPollsCSV() {
+    return Records.groups.remote.postMember(this.id, 'export_polls_csv');
+  }
+
   exportHTML() {
     return Records.groups.remote.postMember(this.id, 'export_html');
   }

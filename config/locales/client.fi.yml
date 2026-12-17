@@ -1388,6 +1388,10 @@ fi:
       leave_group: Jätä ryhmä
       deactivate_group: Poista ryhmä käytöstä
       subscription_status: Tilauksen tila
+      export_data_as_xlsx: Vie kaikki ryhmätiedot XLSX-muodossa
+      export_data_as_csv_zip: Vie kaikki ryhmätiedot CSV-muodossa (zip)
+      export_members_as_csv: Vie jäsenet CSV-muodossa
+      export_polls_as_csv: Vie kyselyt CSV-muodossa
     volume:
       loud: Sähköpostia aina kun on toimintaa.
       loud_aria_description: Tämän ryhmän ilmoitusten äänenvoimakkuus on Kova. Saat sähköpostin aina, kun toimintaa on.
@@ -1421,6 +1425,17 @@ fi:
     as_csv: Avaa se laskentataulukossa
     as_html: Avaa se selaimessa
     as_json: Isännöi tätä ryhmää omalla palvelimellani
+    members_csv: Tarkista ryhmän jäsenet laskentataulukossa
+    members_csv_description: Lähettää sähköpostitse yhden CSV-tiedoston, jossa on jäsenten nimet, sähköpostit, roolit, tittelit, edustajan tila ja äänipainot
+    polls_csv: Tarkastele kyselyitä ja päätöksiä laskentataulukossa
+    polls_csv_description: Lähettää sähköpostitse yhden CSV-tiedoston, jossa on kyselyt, osallistujamäärät, asetukset, johtopäätökset ja linkit
+    as_xlsx: Avaa kaikki ryhmätiedot yhdessä työkirjassa
+    as_xlsx_description: Lähettää sähköpostitse yhden XLSX-työkirjan (.xlsx), jossa on oma välilehti kullekin taululle (ryhmät, jäsenyydet, keskustelut, kommentit, kyselyt, kannat ja johtopäätökset)
+    as_csv_zip: Avaa kaikki ryhmätiedot erillisinä CSV-tiedostoina
+    as_csv_zip_description: Lähettää sähköpostitse zip-tiedoston, jossa on yksi CSV-tiedosto taulua kohti ilman solujen pituusrajoituksia
+    as_html_description: Lähettää sähköpostitse luettavan HTML-arkiston ryhmäsi keskusteluista ja kyselyistä
+    as_json_description: Lähettää sähköpostitse JSON-varmuuskopion ryhmäsi siirtämiseksi toiselle Loomio-palvelimelle
+    manual_link_suffix: tietojesi viennistä käyttöoppaasta
   description_card:
     title: Ryhmän kuvaus
     placeholder: Ryhmän ylläpitäjät voivat käyttää tätä aluetta kuvaamaan ryhmän tarkoitusta, jotta kaikki tietävät miksi he ovat täällä.
@@ -2218,6 +2233,8 @@ fi:
     pct_of_vote_weight_cast: "% annettujen äänten äänipainosta"
     pct_of_assigned_vote_weight: "% jaetusta äänipainosta"
     reuse_voting_options_and_settings: Mallien avulla kuka tahansa ryhmässäsi voi käyttää samoja äänestysvaihtoehtoja, selityksiä ja asetuksia. Tarkista esimerkkisisältö ennen tallentamista ja valitse sitten malli, kun aloitat uuden kyselyn
+    export_xlsx: Vie tulokset (XLSX)
+    export_csv: Vie tulokset (CSV)
   poll_common_attachment_form:
     label: Liitteet
   poll_common_add_option:

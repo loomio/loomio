@@ -211,6 +211,9 @@ Rails.application.routes.draw do
           get :subgroups
           post :export
           post :export_csv
+          post :export_xlsx
+          post :export_members_csv
+          post :export_polls_csv
           post :export_html
           post :onboarding
           post 'upload_photo/:kind', action: :upload_photo

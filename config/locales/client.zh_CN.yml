@@ -1475,6 +1475,10 @@ zh_CN:
       leave_group: 离开群组
       deactivate_group: 停用群组
       subscription_status: 订阅状态
+      export_data_as_xlsx: 将所有群组数据导出为 XLSX
+      export_data_as_csv_zip: 将所有群组数据导出为 CSV（zip）
+      export_members_as_csv: 将成员导出为 CSV
+      export_polls_as_csv: 将投票导出为 CSV
     volume:
       loud: 如有活动，将发送电子邮件。
       loud_aria_description: 您已将此群组的通知音量设置为“大”。群组有活动时，您将收到电子邮件通知。
@@ -1502,6 +1506,17 @@ zh_CN:
     as_csv: 在电子表格中打开它
     as_html: 在浏览器中打开
     as_json: 这个群组托管在我自己的服务器上
+    members_csv: 在电子表格中核查群组成员
+    members_csv_description: 通过电子邮件发送单个 CSV 文件，包含成员姓名、电子邮箱、角色、头衔、代理状态和投票权重
+    polls_csv: 在电子表格中查看投票和决定
+    polls_csv_description: 通过电子邮件发送单个 CSV 文件，列出投票、参与人数、设置、结论和链接
+    as_xlsx: 在单个电子表格工作簿中打开所有群组数据
+    as_xlsx_description: 通过电子邮件发送单个 XLSX 工作簿（.xlsx），每个数据表对应一个工作表（群组、成员资格、讨论、评论、投票、立场和结论）
+    as_csv_zip: 以独立的 CSV 文件打开所有群组数据
+    as_csv_zip_description: 通过电子邮件发送一个 zip 压缩包，每个数据表对应一个 CSV 文件，无电子表格单元格长度限制
+    as_html_description: 通过电子邮件发送您群组讨论和投票的可读 HTML 存档
+    as_json_description: 通过电子邮件发送 JSON 备份，用于将您的群组迁移到另一台 Loomio 服务器
+    manual_link_suffix: 关于导出您的数据（详见用户手册）
   description_card:
     title: 组描述
     placeholder: 群组管理员可以使用此区域描述群组的目的，以便每个人都知道他们为什么在这里。
@@ -2333,6 +2348,8 @@ zh_CN:
     pct_of_vote_weight_cast: 占已投投票权重的 %
     pct_of_assigned_vote_weight: 占已分配投票权重的 %
     reuse_voting_options_and_settings: 模板让群组中的任何人都能复用投票选项、说明和设置。保存前请检查示例内容，然后在发起新投票时选择该模板
+    export_xlsx: 导出结果（XLSX）
+    export_csv: 导出结果（CSV）
   poll_common_attachment_form:
     label: 附件
   poll_common_add_option:

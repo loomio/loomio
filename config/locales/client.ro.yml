@@ -1388,6 +1388,10 @@ ro:
       leave_group: Paraseste grupul
       deactivate_group: Dezactivați grupul
       subscription_status: Starea abonamentului
+      export_data_as_xlsx: Exportă toate datele grupului ca XLSX
+      export_data_as_csv_zip: Exportă toate datele grupului ca CSV (zip)
+      export_members_as_csv: Exportă membrii ca CSV
+      export_polls_as_csv: Exportă sondajele ca CSV
     volume:
       loud: Trimite email ori de cate ori exista activitate.
       loud_aria_description: Volumul notificărilor pentru acest grup este setat la Tare. Veți primi un e-mail ori de câte ori există activitate.
@@ -1421,6 +1425,17 @@ ro:
     as_csv: Deschideți-l într-o foaie de calcul
     as_html: Deschideți-l într-un browser
     as_json: Găzduiește acest grup pe propriul meu server
+    members_csv: Verifică membrii grupului într-o foaie de calcul
+    members_csv_description: Trimite pe e-mail un singur CSV cu numele membrilor, adresele de e-mail, rolurile, titlurile, statutul de delegat și ponderile voturilor
+    polls_csv: Analizează sondajele și deciziile într-o foaie de calcul
+    polls_csv_description: Trimite pe e-mail un singur CSV cu sondajele, numărul de participanți, setările, concluziile și linkurile
+    as_xlsx: Deschide toate datele grupului într-un singur registru de calcul
+    as_xlsx_description: Trimite pe e-mail un singur registru XLSX (.xlsx) cu câte o filă per tabel (grupuri, apartenențe, discuții, comentarii, sondaje, poziții și concluzii)
+    as_csv_zip: Deschide toate datele grupului ca fișiere CSV separate
+    as_csv_zip_description: Trimite pe e-mail un fișier zip cu câte un CSV per tabel, fără limitele de lungime ale celulelor din foile de calcul
+    as_html_description: Trimite pe e-mail o arhivă HTML ușor de citit cu discuțiile și sondajele grupului tău
+    as_json_description: Trimite pe e-mail o copie de rezervă JSON pentru mutarea grupului tău pe alt server Loomio
+    manual_link_suffix: despre exportarea datelor tale în manualul de utilizare
   description_card:
     title: Descrierea Grupului
     placeholder: Administratorii grupului pot folosi această zonă pentru a descrie scopul grupului, astfel încât toată lumea să știe de ce sunt aici.
@@ -2218,6 +2233,8 @@ ro:
     pct_of_vote_weight_cast: "% din ponderea voturilor exprimate"
     pct_of_assigned_vote_weight: "% din ponderea alocată a voturilor"
     reuse_voting_options_and_settings: Șabloanele permit oricui din grupul tău să refolosească opțiunile de vot, explicațiile și setările. Verifică conținutul de exemplu înainte de a salva, apoi alege șablonul când începi un sondaj nou
+    export_xlsx: Exportă rezultatele (XLSX)
+    export_csv: Exportă rezultatele (CSV)
   poll_common_attachment_form:
     label: Atașamente
   poll_common_add_option:

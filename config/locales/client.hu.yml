@@ -1394,6 +1394,10 @@ hu:
       leave_group: Kilépés a csoportból
       deactivate_group: Csoport deaktiválása
       subscription_status: Előfizetés állapota
+      export_data_as_xlsx: Összes csoportadat exportálása XLSX-ként
+      export_data_as_csv_zip: Összes csoportadat exportálása CSV-ként (zip)
+      export_members_as_csv: Tagok exportálása CSV-ként
+      export_polls_as_csv: Szavazások exportálása CSV-ként
     volume:
       loud: Kapjak e-mailt a történésekről
       loud_aria_description: A csoport értesítési hangereje Hangosra van állítva. Akkor kap e-mailt, ha van tevékenység.
@@ -1427,6 +1431,17 @@ hu:
     as_csv: Nyissa meg egy táblázatban
     as_html: Nyissa meg egy böngészőben
     as_json: A csoport házigazdája a saját szerveremen
+    members_csv: Ellenőrizd a csoporttagokat táblázatban
+    members_csv_description: E-mailben küld egy CSV-fájlt a tagok nevével, e-mail-címével, szerepkörével, titulusával, megbízotti státuszával és szavazati súlyával
+    polls_csv: Tekintsd át a szavazásokat és döntéseket táblázatban
+    polls_csv_description: E-mailben küld egy CSV-fájlt a szavazásokkal, részvételi adatokkal, beállításokkal, következtetésekkel és linkekkel
+    as_xlsx: Nyisd meg az összes csoportadatot egy munkafüzetben
+    as_xlsx_description: E-mailben küld egy XLSX-munkafüzetet (.xlsx), táblánként egy munkalappal (csoportok, tagságok, beszélgetések, hozzászólások, szavazások, álláspontok és következtetések)
+    as_csv_zip: Nyisd meg az összes csoportadatot külön CSV-fájlokban
+    as_csv_zip_description: E-mailben küld egy zip-fájlt táblánként egy CSV-vel, a táblázatkezelők cellahossz-korlátai nélkül
+    as_html_description: E-mailben küld egy olvasható HTML-archívumot a csoportod beszélgetéseiről és szavazásairól
+    as_json_description: E-mailben küld egy JSON biztonsági mentést a csoportod másik Loomio-szerverre költöztetéséhez
+    manual_link_suffix: az adataid exportálásáról a felhasználói kézikönyvben
   description_card:
     title: A csoport leírása
     placeholder: A csoport adminisztrátorai ezt a területet használhatják a csoport céljának leírására, így mindenki tudja, miért van itt.
@@ -2229,6 +2244,8 @@ hu:
     pct_of_vote_weight_cast: a leadott szavazati súly %-a
     pct_of_assigned_vote_weight: a kiosztott szavazati súly %-a
     reuse_voting_options_and_settings: A sablonokkal a csoportod bármely tagja újra felhasználhatja a szavazási lehetőségeket, magyarázatokat és beállításokat. Mentés előtt nézd át a példatartalmat, majd új szavazás indításakor válaszd ki a sablont
+    export_xlsx: Eredmények exportálása (XLSX)
+    export_csv: Eredmények exportálása (CSV)
   poll_common_attachment_form:
     label: Mellékletek
   poll_common_add_option:

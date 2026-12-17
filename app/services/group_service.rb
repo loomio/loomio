@@ -273,7 +273,9 @@ module GroupService
     GroupExportWorker.perform_later(group.id, actor.id)
   end
 
-  def self.export_group_ids(group:, actor:)
+  def self.export_group_ids(group:, actor:, recipient_email: nil)
+    return group.all_groups.pluck(:id) if recipient_email
+
     group_ids = actor.groups.where(id: group.all_groups).pluck(:id)
 
     if group.is_parent? && group.admins.exists?(actor.id)

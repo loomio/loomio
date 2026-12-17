@@ -1392,6 +1392,10 @@ he:
       leave_group: עזוב את הקבוצה
       deactivate_group: הפוך קבוצה ללא פעילה
       subscription_status: מצב המנוי
+      export_data_as_xlsx: ייצוא כל נתוני הקבוצה כ-XLSX
+      export_data_as_csv_zip: ייצוא כל נתוני הקבוצה כ-CSV (zip)
+      export_members_as_csv: ייצוא חברים כ-CSV
+      export_polls_as_csv: ייצוא סקרים כ-CSV
     volume:
       loud: שלח מייל כשיש פעילות.
       loud_aria_description: עוצמת ההתראות שלך לקבוצה מוגדרת לרועש. מייל יישלח לך כשיש פעילות כלשהי בה.
@@ -1425,6 +1429,17 @@ he:
     as_csv: פתח אותו בגיליון אלקטרוני
     as_html: פתח אותו בדפדפן
     as_json: ארח את הקבוצה הזו בשרת שלי
+    members_csv: בדיקת חברי הקבוצה בגיליון אלקטרוני
+    members_csv_description: שליחת קובץ CSV יחיד בדוא״ל עם שמות חברים, כתובות דוא״ל, תפקידים, תארים, סטטוס נציג ומשקלי הצבעה
+    polls_csv: סקירת סקרים והחלטות בגיליון אלקטרוני
+    polls_csv_description: שליחת קובץ CSV יחיד בדוא״ל הכולל סקרים, נתוני השתתפות, הגדרות, מסקנות וקישורים
+    as_xlsx: פתיחת כל נתוני הקבוצה בחוברת עבודה אחת בגיליון אלקטרוני
+    as_xlsx_description: שליחת חוברת עבודה אחת בפורמט XLSX (.xlsx) בדוא״ל עם לשונית לכל טבלה (קבוצות, חברויות, דיונים, תגובות, סקרים, עמדות ומסקנות)
+    as_csv_zip: פתיחת כל נתוני הקבוצה כקובצי CSV נפרדים
+    as_csv_zip_description: שליחת קובץ zip בדוא״ל המכיל קובץ CSV לכל טבלה ללא מגבלות אורך תא בגיליון אלקטרוני
+    as_html_description: שליחת ארכיון HTML קריא בדוא״ל של הדיונים והסקרים בקבוצה
+    as_json_description: שליחת גיבוי JSON בדוא״ל להעברת הקבוצה לשרת Loomio אחר
+    manual_link_suffix: על ייצוא הנתונים במדריך למשתמש
   description_card:
     title: תאור הקבוצה
     placeholder: מנהלי קבוצות יכולים להשתמש באזור זה כדי לתאר את מטרת הקבוצה, כך שכולם יודעים למה הם כאן.
@@ -2237,6 +2252,8 @@ he:
     pct_of_vote_weight_cast: "% ממשקל ההצבעה שמומש"
     pct_of_assigned_vote_weight: "% ממשקל ההצבעה שהוקצה"
     reuse_voting_options_and_settings: תבניות מאפשרות לכל מי שבקבוצה להשתמש שוב באפשרויות ההצבעה, בהסברים ובהגדרות. יש לבדוק את התוכן לדוגמה לפני השמירה, ואז לבחור בתבנית כשפותחים סקר חדש
+    export_xlsx: ייצוא תוצאות (XLSX)
+    export_csv: ייצוא תוצאות (CSV)
   poll_common_attachment_form:
     label: קבצים מצורפים
   poll_common_add_option:

@@ -1716,6 +1716,10 @@ et:
       leave_group: Lahku grupist
       deactivate_group: Deaktiveeri grupp
       subscription_status: Tellimuse olek
+      export_data_as_xlsx: Ekspordi kõik grupi andmed XLSX-ina
+      export_data_as_csv_zip: Ekspordi kõik grupi andmed CSV-na (zip)
+      export_members_as_csv: Ekspordi liikmed CSV-na
+      export_polls_as_csv: Ekspordi hääletused CSV-na
     volume:
       loud: Saada e-kiri iga tegevuse kohta.
       loud_aria_description: Selle grupi teavituste tase on Vali. Saad e-kirja iga tegevuse kohta.
@@ -1739,6 +1743,17 @@ et:
     as_csv: Ava tabelarvutusprogrammis
     as_html: Ava brauseris
     as_json: Majuta seda gruppi oma serveris
+    members_csv: Kontrolli grupi liikmeid tabelis
+    members_csv_description: Saadab e-postiga ühe CSV-faili liikmete nimede, e-posti aadresside, rollide, ametinimetuste, volituse oleku ja hääle kaaludega
+    polls_csv: Vaata hääletusi ja otsuseid tabelis
+    polls_csv_description: Saadab e-postiga ühe CSV-faili hääletuste, osalejate arvude, seadete, järelduste ja linkidega
+    as_xlsx: Ava kõik grupi andmed ühes töövihikus
+    as_xlsx_description: Saadab e-postiga ühe XLSX-töövihiku (.xlsx), kus igal tabelil on oma leht (grupid, liikmesused, arutelud, kommentaarid, hääletused, seisukohad ja järeldused)
+    as_csv_zip: Ava kõik grupi andmed eraldi CSV-failidena
+    as_csv_zip_description: Saadab e-postiga zip-faili, kus iga tabel on eraldi CSV-failina ilma tabeli lahtri pikkuse piiranguta
+    as_html_description: Saadab e-postiga loetava HTML-arhiivi sinu grupi aruteludest ja hääletustest
+    as_json_description: Saadab e-postiga JSON-varukoopia sinu grupi kolimiseks teise Loomio serverisse
+    manual_link_suffix: oma andmete eksportimise kohta kasutusjuhendist
   description_card:
     title: Grupi kirjeldus
     placeholder: Grupi administraatorid saavad siin kirjeldada grupi eesmärki, et kõik teaksid, miks nad siin on.
@@ -2610,6 +2625,8 @@ et:
     too_long: Liiga pikk
     edit_warning: Muutmine on soovitatav ainult väikeste paranduste või kirjavigade parandamiseks. Suuremate muudatuste jaoks sulge see %{pollType} ja alusta uus.
     no_voting: Ainult aruteluks, hääletamine on keelatud
+    export_xlsx: Ekspordi tulemused (XLSX)
+    export_csv: Ekspordi tulemused (CSV)
   poll_common_attachment_form:
     label: Manused
   poll_common_add_option:

@@ -1394,6 +1394,10 @@ ca:
       leave_group: Abandona el grup
       deactivate_group: Desactiva el grup
       subscription_status: Estat de la subscipció
+      export_data_as_xlsx: Exporta totes les dades del grup com a XLSX
+      export_data_as_csv_zip: Exporta totes les dades del grup com a CSV (zip)
+      export_members_as_csv: Exporta els membres com a CSV
+      export_polls_as_csv: Exporta les enquestes com a CSV
     volume:
       loud: Envia un correu electrònic sempre que hi hagi activitat
       loud_aria_description: 'Heu configurat les notificacions d''aquest grup en volum alt. Rebreu correus electrònics sempre que que hi hagi activitat. '
@@ -1427,6 +1431,17 @@ ca:
     as_csv: Obre en un full de càlcul
     as_html: Obre en un navegador
     as_json: Hostatgeu aquest grup al vostre servidor
+    members_csv: Audita els membres del grup en un full de càlcul
+    members_csv_description: Envia per correu un sol CSV amb noms, correus, rols, càrrecs, estat de delegació i pesos del vot dels membres
+    polls_csv: Revisa les enquestes i decisions en un full de càlcul
+    polls_csv_description: Envia per correu un sol CSV amb les enquestes, recomptes de participació, configuració, conclusions i enllaços
+    as_xlsx: Obre totes les dades del grup en un sol llibre de càlcul
+    as_xlsx_description: Envia per correu un sol llibre XLSX (.xlsx) amb una pestanya per taula (grups, membresies, discussions, comentaris, enquestes, posicions i conclusions)
+    as_csv_zip: Obre totes les dades del grup com a fitxers CSV separats
+    as_csv_zip_description: Envia per correu un fitxer zip amb un CSV per taula, sense límits de longitud de cel·la
+    as_html_description: Envia per correu un arxiu HTML llegible de les discussions i enquestes del teu grup
+    as_json_description: Envia per correu una còpia de seguretat en JSON per traslladar el teu grup a un altre servidor de Loomio
+    manual_link_suffix: sobre com exportar les teves dades al manual d'usuari
   description_card:
     title: Descripció del grup
     placeholder: Els admins del grup poden utilitzar aquest camp per descriure el propòsit del grup, per informar-ne els membres.
@@ -2241,6 +2256,8 @@ ca:
     pct_of_vote_weight_cast: "% del pes del vot emès"
     pct_of_assigned_vote_weight: "% del pes del vot assignat"
     reuse_voting_options_and_settings: Les plantilles permeten a tothom del teu grup reutilitzar opcions de vot, explicacions i configuració. Revisa el contingut d'exemple abans de desar i tria la plantilla quan iniciïs una enquesta nova
+    export_xlsx: Exporta els resultats (XLSX)
+    export_csv: Exporta els resultats (CSV)
   poll_common_attachment_form:
     label: Adjunts
   poll_common_add_option:

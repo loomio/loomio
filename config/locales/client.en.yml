@@ -1737,6 +1737,10 @@ en:
       export_data: Export group data
       export_data_as_json: Export group data as JSON
       export_data_as_csv: Export group data as CSV
+      export_data_as_xlsx: Export all group data as XLSX
+      export_data_as_csv_zip: Export all group data as CSV (zip)
+      export_members_as_csv: Export members as CSV
+      export_polls_as_csv: Export polls as CSV
       export_data_as_html: Export group data as HTML
       manage_members: Manage Members
       add_subgroup: Add Subgroup
@@ -1765,9 +1769,20 @@ en:
       aria_label: 'Group privacy: %{privacy}'
   export_data_modal:
     title: How do you want to use your data?
+    members_csv: Audit group members in a spreadsheet
+    members_csv_description: Emails a single CSV with member names, emails, roles, titles, delegate status, and vote weights
+    polls_csv: Review polls and decisions in a spreadsheet
+    polls_csv_description: Emails a single CSV listing polls, participation counts, settings, outcomes, and links
     as_csv: Open it in a spreadsheet
+    as_xlsx: Open all group data in a single spreadsheet workbook
+    as_xlsx_description: Emails a single XLSX workbook (.xlsx) with one tab per table (groups, memberships, discussions, comments, polls, stances, and outcomes)
+    as_csv_zip: Open all group data as separate CSV files
+    as_csv_zip_description: Emails a zip file containing one CSV per table with no spreadsheet cell-length limits
     as_html: Open it in a browser
+    as_html_description: Emails a readable HTML archive of your group's discussions and polls
     as_json: Host this group on my own server
+    as_json_description: Emails a JSON backup for moving your group to another Loomio server
+    manual_link_suffix: about exporting your data in the user manual
   description_card:
     title: Group description
     placeholder: Group admins can use this area to describe the group’s purpose, so everyone knows why they are here.
@@ -2546,6 +2561,8 @@ en:
     custom_process: Custom process
     custom_poll: Custom poll
     delete_poll: Delete poll
+    export_xlsx: Export results (XLSX)
+    export_csv: Export results (CSV)
     export_blt: Export ballots (BLT)
     select_count_options: Select %{count} options
     select_minimum_to_maximum_options: Select %{minimum} to %{maximum} options
