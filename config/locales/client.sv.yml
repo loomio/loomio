@@ -1409,6 +1409,10 @@ sv:
       leave_group: Lämna gruppen
       deactivate_group: Inaktivera grupp
       subscription_status: Prenumerationsstatus
+      export_data_as_xlsx: Exportera all gruppdata som XLSX
+      export_data_as_csv_zip: Exportera all gruppdata som CSV (zip)
+      export_members_as_csv: Exportera medlemmar som CSV
+      export_polls_as_csv: Exportera omröstningar som CSV
     volume:
       loud: Mejla när det är aktivitet.
       loud_aria_description: Din aviseringsvolym för den här gruppen är inställd på Högt. Du kommer att få e-post när det är aktivitet.
@@ -1442,6 +1446,17 @@ sv:
     as_csv: Öppna den i ett kalkylblad
     as_html: Öppna den i en webbläsare
     as_json: Värd denna grupp på min egen server
+    members_csv: Granska gruppmedlemmar i ett kalkylblad
+    members_csv_description: Mejlar en CSV-fil med medlemmars namn, e-postadresser, roller, titlar, delegatstatus och röstvikter
+    polls_csv: Granska omröstningar och beslut i ett kalkylblad
+    polls_csv_description: Mejlar en CSV-fil med omröstningar, antal deltagare, inställningar, slutsatser och länkar
+    as_xlsx: Öppna all gruppdata i en kalkylbok
+    as_xlsx_description: Mejlar en XLSX-kalkylbok (.xlsx) med en flik per tabell (grupper, medlemskap, diskussioner, kommentarer, omröstningar, ställningstaganden och slutsatser)
+    as_csv_zip: Öppna all gruppdata som separata CSV-filer
+    as_csv_zip_description: Mejlar en zip-fil med en CSV-fil per tabell utan gränser för cellängd i kalkylblad
+    as_html_description: Mejlar ett läsbart HTML-arkiv över din grupps diskussioner och omröstningar
+    as_json_description: Mejlar en JSON-säkerhetskopia för att flytta din grupp till en annan Loomio-server
+    manual_link_suffix: om att exportera din data i användarhandboken
   description_card:
     title: Gruppbeskrivning
     placeholder: Gruppadministratörer kan använda det här området för att beskriva gruppens syfte, så att alla vet varför de är här.
@@ -2239,6 +2254,8 @@ sv:
     pct_of_vote_weight_cast: "% av den avgivna röstvikten"
     pct_of_assigned_vote_weight: "% av den tilldelade röstvikten"
     reuse_voting_options_and_settings: Mallar låter alla i din grupp återanvända röstningsalternativ, förklaringar och inställningar. Granska exempelinnehållet innan du sparar och välj sedan mallen när du startar en ny omröstning
+    export_xlsx: Exportera resultat (XLSX)
+    export_csv: Exportera resultat (CSV)
   poll_common_attachment_form:
     label: Bilagor
   poll_common_add_option:

@@ -1729,6 +1729,10 @@ lv:
       leave_group: Pamest grupu
       deactivate_group: Deaktivizēt grupu
       subscription_status: Abonementa statuss
+      export_data_as_xlsx: Eksportēt visus grupas datus XLSX formātā
+      export_data_as_csv_zip: Eksportēt visus grupas datus CSV (zip) formātā
+      export_members_as_csv: Eksportēt dalībniekus CSV formātā
+      export_polls_as_csv: Eksportēt aptaujas CSV formātā
     volume:
       loud: Sūtīt e-pastu par jebkuru aktivitāti.
       loud_aria_description: Tavu paziņojumu skaļums šai grupai ir iestatīts uz Skaļš. Tu saņemsi e-pastu par jebkuru aktivitāti.
@@ -1752,6 +1756,17 @@ lv:
     as_csv: Atvērt izklājlapā
     as_html: Atvērt pārlūkprogrammā
     as_json: Viesot šo grupu savā serverī
+    members_csv: Pārskatīt grupas dalībniekus izklājlapā
+    members_csv_description: Nosūta e-pastā vienu CSV failu ar dalībnieku vārdiem, e-pastiem, lomām, amatiem, delegāta statusu un balss svaru
+    polls_csv: Pārskatīt aptaujas un lēmumus izklājlapā
+    polls_csv_description: Nosūta e-pastā vienu CSV failu ar aptaujām, dalībnieku skaitu, iestatījumiem, secinājumiem un saitēm
+    as_xlsx: Atvērt visus grupas datus vienā izklājlapas darbgrāmatā
+    as_xlsx_description: Nosūta e-pastā vienu XLSX darbgrāmatu (.xlsx) ar atsevišķu cilni katrai tabulai (grupas, dalība, diskusijas, komentāri, aptaujas, nostājas un secinājumi)
+    as_csv_zip: Atvērt visus grupas datus kā atsevišķus CSV failus
+    as_csv_zip_description: Nosūta e-pastā zip failu ar vienu CSV katrai tabulai bez izklājlapas šūnas garuma ierobežojuma
+    as_html_description: Nosūta e-pastā salasāmu HTML arhīvu ar tavas grupas diskusijām un aptaujām
+    as_json_description: Nosūta e-pastā JSON dublējumu tavas grupas pārcelšanai uz citu Loomio serveri
+    manual_link_suffix: par savu datu eksportēšanu lietotāja rokasgrāmatā
   description_card:
     title: Grupas apraksts
     placeholder: Grupas administratori šeit var aprakstīt grupas mērķi, lai visi zinātu, kāpēc viņi te ir.
@@ -2623,6 +2638,8 @@ lv:
     too_long: Pārāk garš
     edit_warning: Rediģēšana ir ieteicama tikai nelielām izmaiņām vai pareizrakstības kļūdu labošanai. Būtiskām izmaiņām slēdz šo %{pollType} un sāc jaunu.
     no_voting: Tikai diskusijai, balsošana atspējota
+    export_xlsx: Eksportēt rezultātus (XLSX)
+    export_csv: Eksportēt rezultātus (CSV)
   poll_common_attachment_form:
     label: Pielikumi
   poll_common_add_option:

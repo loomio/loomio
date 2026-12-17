@@ -1401,6 +1401,10 @@ tr:
       leave_group: Gruptan ayrıl
       deactivate_group: Grubu devre dışı bırak
       subscription_status: Abonelik durumu
+      export_data_as_xlsx: Tüm grup verilerini XLSX olarak dışa aktar
+      export_data_as_csv_zip: Tüm grup verilerini CSV (zip) olarak dışa aktar
+      export_members_as_csv: Üyeleri CSV olarak dışa aktar
+      export_polls_as_csv: Anketleri CSV olarak dışa aktar
     volume:
       loud: Herhangi bir etkinlik olduğunda e-posta gönder.
       loud_aria_description: Bu grup için bildirim ses düzeyiniz Yüksek Ses'e ayarlandı. Her ne zaman bir faaliyet olursa size e-posta gönderilecektir.
@@ -1434,6 +1438,17 @@ tr:
     as_csv: Bir e-tabloda açın
     as_html: Bir tarayıcıda açın
     as_json: Bu grubu kendi sunucumda barındır
+    members_csv: Grup üyelerini bir e-tabloda inceleyin
+    members_csv_description: Üye adları, e-postaları, rolleri, unvanları, delege durumu ve oy ağırlıklarını içeren tek bir CSV dosyasını e-posta ile gönderir
+    polls_csv: Anketleri ve kararları bir e-tabloda inceleyin
+    polls_csv_description: Anketleri, katılım sayılarını, ayarları, vargıları ve bağlantıları listeleyen tek bir CSV dosyasını e-posta ile gönderir
+    as_xlsx: Tüm grup verilerini tek bir e-tablo çalışma kitabında açın
+    as_xlsx_description: Her tablo için bir sekme içeren tek bir XLSX çalışma kitabını (.xlsx) e-posta ile gönderir (gruplar, üyelikler, tartışmalar, yorumlar, anketler, tutumlar ve vargılar)
+    as_csv_zip: Tüm grup verilerini ayrı CSV dosyaları olarak açın
+    as_csv_zip_description: E-tablo hücre uzunluğu sınırı olmadan her tablo için bir CSV içeren bir zip dosyasını e-posta ile gönderir
+    as_html_description: Grubunuzun tartışmalarının ve anketlerinin okunabilir bir HTML arşivini e-posta ile gönderir
+    as_json_description: Grubunuzu başka bir Loomio sunucusuna taşımak için bir JSON yedeğini e-posta ile gönderir
+    manual_link_suffix: kullanım kılavuzunda verilerinizi dışa aktarma hakkında
   description_card:
     title: Grup açıklaması
     placeholder: Grup yöneticileri bu alanı grubun amacını açıklamak için kullanabilir, böylece herkes neden burada olduklarını bilir.
@@ -2231,6 +2246,8 @@ tr:
     pct_of_vote_weight_cast: Verilen oyların ağırlığının yüzdesi
     pct_of_assigned_vote_weight: Atanan oy ağırlığının yüzdesi
     reuse_voting_options_and_settings: Şablonlar, grubunuzdaki herkesin oy seçeneklerini, açıklamaları ve ayarları yeniden kullanmasını sağlar. Kaydetmeden önce örnek içeriği gözden geçirin, ardından yeni bir anket başlatırken şablonu seçin
+    export_xlsx: Sonuçları dışa aktar (XLSX)
+    export_csv: Sonuçları dışa aktar (CSV)
   poll_common_attachment_form:
     label: Ekler
   poll_common_add_option:

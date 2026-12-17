@@ -137,7 +137,7 @@ class GroupExporter
   end
 
   def xlsx_file_name
-    "#{@group.full_name} Excel export #{DateTime.now.iso8601}".parameterize + ".xlsx"
+    "#{@group.full_name} XLSX export #{DateTime.now.iso8601}".parameterize + ".xlsx"
   end
 
   private

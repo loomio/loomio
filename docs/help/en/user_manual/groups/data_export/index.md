@@ -1,14 +1,15 @@
-<!-- seo-description: Export Loomio group members, polls, full CSV archives, HTML archives, JSON backups, and individual poll results. -->
 <!-- translation-section: introduction -->
 
 # Group data backup or export
+
+<!-- seo-description: Export Loomio group members, polls, full XLSX and CSV archives, HTML archives, JSON backups, and individual poll results. -->
 
 With group data export, you can:
 
 - Audit your group's member roster, roles, titles, delegate status, and vote weights in a spreadsheet.
 - Export a decision register of all polls and outcomes across your group and subgroups.
-- Archive or analyze your group's threads, comments, polls, and votes as separate CSV tables or an HTML archive.
-- Export results from an individual poll as CSV or BLT.
+- Archive or analyze your group's threads, comments, polls, and votes as an XLSX workbook, separate CSV tables, or an HTML archive.
+- Export results from an individual poll as XLSX, CSV, or BLT.
 - [Print or save PDFs of a thread or poll for your records.](#print-thread-to-pdf)
 - Move your group, including its users, threads, polls, and files, to another Loomio server.
 
@@ -30,7 +31,7 @@ Loomio prepares group exports in the background and emails you a download link w
 | --- | --- | --- |
 | **Members (CSV)** | Single `.csv` file | Auditing members, roles, titles, delegates, and vote weights before a vote or AGM |
 | **Polls (CSV)** | Single `.csv` file | Reviewing a decision register of polls, participation counts, settings, and outcomes |
-| **All group data (Excel)** | Single `.xlsx` workbook (7 tabs) | Opening all group tables in Excel, Google Sheets, Numbers, or LibreOffice without unzipping |
+| **All group data (XLSX)** | Single `.xlsx` workbook (7 tabs) | Opening all group tables in LibreOffice, Google Sheets, Numbers, or Excel without unzipping |
 | **All group data (CSV zip)** | `.zip` of one `.csv` per table | Analyzing full group history in scripts or spreadsheets with no cell-length limit |
 | **HTML** | Single `.html` file | Saving a readable browser archive of your group's discussions and polls |
 | **JSON** | Single `.json` file | Moving your group to a self-hosted Loomio server or taking a complete backup |
@@ -72,11 +73,11 @@ If a poll hides results until voting closes and is still open, `Outcome statemen
 
 <!-- translation-section: export-group-data-as-xlsx -->
 
-### Export all group data as Excel (.xlsx)
+### Export all group data as XLSX
 
-Select **Export all group data as Excel (.xlsx)** to generate a single spreadsheet workbook in the background. When it is ready, Loomio emails you a download link valid for one week.
+Select **Export all group data as XLSX** to generate a single `.xlsx` spreadsheet workbook in the background. When it is ready, Loomio emails you a download link valid for one week.
 
-The workbook contains seven tabs (`Groups`, `Memberships`, `Discussions`, `Comments`, `Polls`, `Stances`, and `Outcomes`) with the same columns as the CSV zip export, frozen bold header rows, and text cells written safely so user text is never evaluated as a formula. Because Excel limits individual cells to 32,767 characters, very long posts are truncated in `.xlsx`; use the CSV zip or JSON export when you need full untruncated text.
+The workbook contains seven tabs (`Groups`, `Memberships`, `Discussions`, `Comments`, `Polls`, `Stances`, and `Outcomes`) with the same columns as the CSV zip export, frozen bold header rows, and text cells written safely so user text is never evaluated as a formula. Because the XLSX format limits individual cells to 32,767 characters, very long posts are truncated in `.xlsx`; use the CSV zip or JSON export when you need full untruncated text.
 
 <!-- translation-section: export-group-data-as-csv -->
 
@@ -92,7 +93,7 @@ Select **Export all group data as CSV (zip)** to prepare a background export. Wh
 - `stances.csv` — individual votes (`ID`, `Poll ID`, `Participant ID`, `Author name`, `Weight`, `Reason`, `Latest`, `Cast at`, `Created at`, `Updated at`)
 - `outcomes.csv` — recorded poll outcomes (`ID`, `Poll ID`, `Author ID`, `Statement`, `Created at`, `Updated at`)
 
-`Topic ID` links rows that belong to the same thread across `discussions.csv`, `polls.csv`, and `comments.csv`. Because each table is in its own CSV file with a single header row, you can open any file directly in Excel, Google Sheets, Numbers, or a data script and sort or filter it without manual cleanup.
+`Topic ID` links rows that belong to the same thread across `discussions.csv`, `polls.csv`, and `comments.csv`. Because each table is in its own CSV file with a single header row, you can open any file directly in LibreOffice, Google Sheets, Numbers, Excel, or a data script and sort or filter it without manual cleanup.
 
 <!-- translation-section: export-group-data-as-html -->
 
@@ -119,12 +120,12 @@ The JSON export includes:
 
 ### What group exports exclude
 
-To protect member privacy and voting integrity, group exports (CSV, HTML, and JSON) do not include:
+To protect member privacy and voting integrity, group exports (CSV, XLSX, HTML, and JSON) do not include:
 
 - Secret subgroups you do not belong to, including their membership and content
 - Subgroups or records that have been deleted or are awaiting deletion
 - Anonymous polls that have not closed
-- Votes or outcomes from open polls configured to hide results until voting is closed (in CSV and HTML exports)
+- Votes or outcomes from open polls configured to hide results until voting is closed (in CSV, XLSX, and HTML exports)
 - Redacted vote reasons
 - Direct threads and polls that do not belong to the group
 
@@ -132,9 +133,9 @@ To protect member privacy and voting integrity, group exports (CSV, HTML, and JS
 
 ## Export an individual poll
 
-To export detailed results and every vote for a single poll, open the poll's actions menu (`...`) and select **Export results (Excel)** or **Export results (CSV)**. Anyone who can view the poll can export it once its results are available; polls set to hide results until voting is closed can only be exported after closing.
+To export detailed results and every vote for a single poll, open the poll's actions menu (`...`) and select **Export results (XLSX)** or **Export results (CSV)**. Anyone who can view the poll can export it once its results are available; polls set to hide results until voting is closed can only be exported after closing.
 
-**Export results (Excel)** downloads a single `.xlsx` workbook immediately with three clean tabs:
+**Export results (XLSX)** downloads a single `.xlsx` workbook immediately with three clean tabs:
 
 - `Poll` — key-value summary of poll metadata, participation counts, group and thread context, outcome, and URL
 - `Options` — each option's rank, vote count, unweighted score, weighted score, percentages, and average

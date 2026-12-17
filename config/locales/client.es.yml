@@ -1414,6 +1414,10 @@ es:
       leave_group: 'Abandonar el grupo '
       deactivate_group: 'Desactivar el grupo '
       subscription_status: 'Estado de la subscripción  '
+      export_data_as_xlsx: Exportar todos los datos del grupo como XLSX
+      export_data_as_csv_zip: Exportar todos los datos del grupo como CSV (zip)
+      export_members_as_csv: Exportar miembros como CSV
+      export_polls_as_csv: Exportar encuestas como CSV
     volume:
       loud: Enviar correo electrónico siempre que haya actividad.
       loud_aria_description: El volumen de notificaciones para este grupo está establecido como Alto. Se te enviará un correo electrónico siempre que haya actividad.
@@ -1447,6 +1451,17 @@ es:
     as_csv: Abrir en una hoja de cálculo
     as_html: Abrir en el navegador
     as_json: Presentar este grupo en mi propio servidor
+    members_csv: Auditar los miembros del grupo en una hoja de cálculo
+    members_csv_description: Envía por correo un solo CSV con nombres de miembros, correos, roles, títulos, estado de delegación y pesos del voto
+    polls_csv: Revisar encuestas y decisiones en una hoja de cálculo
+    polls_csv_description: Envía por correo un solo CSV con las encuestas, recuentos de participación, configuración, conclusiones y enlaces
+    as_xlsx: Abrir todos los datos del grupo en un solo libro de hoja de cálculo
+    as_xlsx_description: Envía por correo un solo libro XLSX (.xlsx) con una pestaña por tabla (grupos, membresías, discusiones, comentarios, encuestas, posturas y conclusiones)
+    as_csv_zip: Abrir todos los datos del grupo como archivos CSV separados
+    as_csv_zip_description: Envía por correo un archivo zip con un CSV por tabla, sin límites de longitud de celda
+    as_html_description: Envía por correo un archivo HTML legible de las discusiones y encuestas de tu grupo
+    as_json_description: Envía por correo una copia de seguridad en JSON para mover tu grupo a otro servidor de Loomio
+    manual_link_suffix: sobre cómo exportar tus datos en el manual de usuario
   description_card:
     title: 'Descripción del Grupo '
     placeholder: Los administradores de grupo pueden usar este area para describir el propósito del grupo, con lo que todo el mundo sabe porqué están ahí.
@@ -2265,6 +2280,8 @@ es:
     pct_of_vote_weight_cast: "% del peso del voto emitido"
     pct_of_assigned_vote_weight: "% del peso del voto asignado"
     reuse_voting_options_and_settings: Las plantillas permiten a cualquiera de tu grupo reutilizar opciones de voto, explicaciones y ajustes. Revisa el contenido de ejemplo antes de guardar y elige la plantilla al crear una nueva encuesta
+    export_xlsx: Exportar resultados (XLSX)
+    export_csv: Exportar resultados (CSV)
   poll_common_attachment_form:
     label: Adjuntos
   poll_common_add_option:

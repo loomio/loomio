@@ -1556,6 +1556,10 @@ ko:
       leave_group: 그룹 탈퇴
       deactivate_group: 그룹 비활성화
       subscription_status: 구독 상태
+      export_data_as_xlsx: 전체 그룹 데이터 XLSX로 내보내기
+      export_data_as_csv_zip: 전체 그룹 데이터 CSV(zip)로 내보내기
+      export_members_as_csv: 멤버 CSV로 내보내기
+      export_polls_as_csv: 투표 CSV로 내보내기
     volume:
       loud: 활동이 있을 때마다 이메일을 보냅니다.
       loud_aria_description: 이 그룹의 알림이 모든 활동으로 설정되어 있습니다. 활동이 있을 때마다 이메일을 보냅니다.
@@ -1744,6 +1748,17 @@ ko:
     as_csv: 스프레드시트에서 열기
     as_html: 브라우저에서 열기
     as_json: 개인 서버에서 이 그룹 운영
+    members_csv: 스프레드시트에서 그룹 멤버 확인
+    members_csv_description: 멤버 이름, 이메일, 역할, 직책, 대리인 상태, 투표 가중치가 담긴 CSV 파일 하나를 이메일로 보냅니다
+    polls_csv: 스프레드시트에서 투표 및 결정 검토
+    polls_csv_description: 투표, 참여 수, 설정, 결론, 링크가 정리된 CSV 파일 하나를 이메일로 보냅니다
+    as_xlsx: 스프레드시트 통합 문서 하나로 전체 그룹 데이터 열기
+    as_xlsx_description: 테이블별 탭(그룹, 멤버십, 토론, 댓글, 투표, 입장, 결론)으로 구성된 XLSX 통합 문서(.xlsx) 하나를 이메일로 보냅니다
+    as_csv_zip: 개별 CSV 파일로 전체 그룹 데이터 열기
+    as_csv_zip_description: 스프레드시트 셀 길이 제한 없이 테이블별 CSV 파일이 담긴 zip 파일을 이메일로 보냅니다
+    as_html_description: 그룹의 토론과 투표를 읽기 쉽게 정리한 HTML 아카이브를 이메일로 보냅니다
+    as_json_description: 그룹을 다른 Loomio 서버로 이전하기 위한 JSON 백업을 이메일로 보냅니다
+    manual_link_suffix: 사용자 매뉴얼의 데이터 내보내기 안내
   description_card:
     title: 그룹 설명
     placeholder: 그룹 관리자는 여기에 그룹의 목적을 적어 모두가 모인 이유를 알릴 수 있습니다.
@@ -2386,6 +2401,8 @@ ko:
     too_long: 너무 깁니다
     edit_warning: 작은 수정이나 오타 수정에만 편집을 권장합니다. 크게 바꾸려면 이 %{pollType} 투표를 마감하고 새로 시작하세요.
     no_voting: 토론 전용, 투표 불가
+    export_xlsx: 결과 내보내기 (XLSX)
+    export_csv: 결과 내보내기 (CSV)
   poll_option_form:
     name_gte_score_percent: "%{name}에 행사된 표의 %{percent}% 이상이 필요합니다"
     name_gte_voter_percent: "%{name}에 투표 자격이 있는 투표자의 %{percent}% 이상이 필요합니다"

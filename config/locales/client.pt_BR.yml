@@ -1426,6 +1426,10 @@ pt_BR:
       leave_group: Sair do grupo
       deactivate_group: Desativar grupo
       subscription_status: Status de inscrição
+      export_data_as_xlsx: Exportar todos os dados do grupo como XLSX
+      export_data_as_csv_zip: Exportar todos os dados do grupo como CSV (zip)
+      export_members_as_csv: Exportar membros como CSV
+      export_polls_as_csv: Exportar enquetes como CSV
     volume:
       loud: Enviar e-mail sempre que houver atividade.
       loud_aria_description: O seu volume de notificação para este grupo está definido como Alto. Você receberá um e-mail sempre que houver atividade.
@@ -1459,6 +1463,17 @@ pt_BR:
     as_csv: Abrir em uma planilha
     as_html: Abrir em um navegador
     as_json: Hospedar esse grupo no meu próprio servidor
+    members_csv: Auditar membros do grupo em uma planilha
+    members_csv_description: Envia por e-mail um único CSV com nomes, e-mails, funções, cargos, status de representante e pesos de voto dos membros
+    polls_csv: Revisar enquetes e decisões em uma planilha
+    polls_csv_description: Envia por e-mail um único CSV com enquetes, contagens de participação, configurações, conclusões e links
+    as_xlsx: Abrir todos os dados do grupo em um único arquivo de planilha
+    as_xlsx_description: Envia por e-mail um único arquivo XLSX (.xlsx) com uma aba por tabela (grupos, associações, discussões, comentários, enquetes, posições e conclusões)
+    as_csv_zip: Abrir todos os dados do grupo como arquivos CSV separados
+    as_csv_zip_description: Envia por e-mail um arquivo zip com um CSV por tabela, sem limite de tamanho de célula
+    as_html_description: Envia por e-mail um arquivo HTML legível com as discussões e enquetes do seu grupo
+    as_json_description: Envia por e-mail um backup em JSON para mover seu grupo para outro servidor Loomio
+    manual_link_suffix: sobre como exportar seus dados no manual do usuário
   description_card:
     title: Descrição do grupo
     placeholder: Administradores do grupo podem usar essa area para descrever o propósito do grupo, para que todos saibam porque estão aqui.
@@ -2275,6 +2290,8 @@ pt_BR:
     pct_of_vote_weight_cast: "% do peso dos votos emitidos"
     pct_of_assigned_vote_weight: "% do peso atribuído aos votos"
     reuse_voting_options_and_settings: Os modelos permitem que qualquer pessoa do seu grupo reutilize opções de voto, explicações e configurações. Revise o conteúdo de exemplo antes de salvar e escolha o modelo ao iniciar uma nova enquete
+    export_xlsx: Exportar resultados (XLSX)
+    export_csv: Exportar resultados (CSV)
   poll_common_attachment_form:
     label: Anexos
   poll_common_add_option:
