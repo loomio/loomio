@@ -41,6 +41,7 @@ pt_BR:
     no_open_tasks: Você não tem itens de checklist em aberto
     no_matching_tasks: Nenhum item de checklist corresponde aos seus filtros
     no_tasks_assigned: Não há itens de checklist atribuídos a você
+    progress_label: "{done} de {total} concluídos"
   templates:
     template_gallery: Galeria de modelos
     title_template: "%{title} Modelo"

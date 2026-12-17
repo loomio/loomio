@@ -41,6 +41,7 @@ fr:
     no_open_tasks: Vous n’avez aucun élément de liste en cours
     no_matching_tasks: Aucun élément ne correspond à vos filtres
     no_tasks_assigned: Aucun élément ne vous est attribué
+    progress_label: "{done} sur {total} terminés"
   templates:
     template_gallery: Galerie de modèles
     title_template: "%{title} Modèle"

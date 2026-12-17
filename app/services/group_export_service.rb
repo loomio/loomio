@@ -104,6 +104,7 @@ class GroupExportService
     topics: {
       discussions: %w[topic_id],
       polls: %w[topic_id],
+      tasks: %w[topic_id],
       topic_items: %w[topic_id],
       topic_readers: %w[topic_id]
     },

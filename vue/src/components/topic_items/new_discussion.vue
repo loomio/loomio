@@ -1,9 +1,11 @@
 <script setup lang="js">
 import DiscussionService  from '@/shared/services/discussion_service';
+import { recordChecklistProgress } from '@/shared/helpers/checklist_progress.mjs';
 import { pickBy } from 'lodash-es';
 import Session from '@/shared/services/session';
 import LmoUrlService from '@/shared/services/lmo_url_service';
 import { computed, onMounted, ref } from 'vue';
+import { useI18n } from 'vue-i18n';
 
 const props = defineProps({
   topic_item: Object,
@@ -12,10 +14,12 @@ const props = defineProps({
   focused: Boolean
 });
 
+const { t } = useI18n();
 const actions = ref([]);
 
 const discussion = computed(() => props.itemable);
 const topic = computed(() => props.itemable.topic());
+const checklistProgress = computed(() => recordChecklistProgress(discussion.value));
 const author = computed(() => discussion.value.author());
 const authorName = computed(() => discussion.value.authorName());
 const dockActions = computed(() => pickBy(actions.value, v => v.dock));
@@ -53,6 +57,14 @@ onMounted(() => {
     mid-dot
     router-link.text-medium-emphasis.text-decoration-none(:to='urlFor(discussion)')
       time-ago(:date='discussion.createdAt')
+    template(v-if="checklistProgress.total > 0")
+      mid-dot
+      span.context-panel__tasks-progress.text-caption.text-medium-emphasis(
+        :class="{ 'context-panel__tasks-progress--complete': checklistProgress.done === checklistProgress.total }"
+        :title="t('tasks.progress_label', { done: checklistProgress.done, total: checklistProgress.total })"
+      )
+        common-icon.mr-1(name="mdi-checkbox-marked-outline" size="14" color="currentColor")
+        | {{ checklistProgress.done }}/{{ checklistProgress.total }}
 
   template(v-if="!collapsed")
     formatted-text.context-panel__description(:model="discussion" field="description")
@@ -81,5 +93,15 @@ a {
 
 .context-panel__description > p:last-of-type {
   margin-bottom: 24px;
+}
+
+.context-panel__tasks-progress {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+
+.context-panel__tasks-progress--complete {
+  color: rgb(var(--v-theme-success)) !important;
 }
 </style>

@@ -41,6 +41,7 @@ fi:
     no_open_tasks: Sinulla ei ole avoimia tarkistuslistan kohtia
     no_matching_tasks: Yksikään tarkistuslistan kohta ei vastaa suodattimia
     no_tasks_assigned: Sinulle ei ole osoitettu tarkistuslistan kohtia
+    progress_label: "{done} / {total} tehty"
   templates:
     template_gallery: Malli galleria
     title_template: "%{title} Malli"

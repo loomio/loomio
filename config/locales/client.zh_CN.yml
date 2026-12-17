@@ -40,6 +40,7 @@ zh_CN:
     no_open_tasks: 您没有未完成的清单项
     no_matching_tasks: 没有符合筛选条件的清单项
     no_tasks_assigned: 没有分配给您的清单项
+    progress_label: 已完成 {done}/{total}
   tips:
     get_started_here: 只需 4 个简单步骤即可体验 Loomio
     youve_completed_all_the_steps: "\U0001F389 您已完成所有步骤！"

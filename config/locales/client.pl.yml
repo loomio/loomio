@@ -41,6 +41,7 @@ pl:
     no_open_tasks: Nie masz otwartych elementów list kontrolnych
     no_matching_tasks: Brak elementów list kontrolnych pasujących do filtrów
     no_tasks_assigned: Brak elementów list kontrolnych przypisanych do Ciebie
+    progress_label: Wykonano {done} z {total}
   templates:
     template_gallery: Galeria szablonów
     title_template: Szablon %{title}

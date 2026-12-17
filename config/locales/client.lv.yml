@@ -39,6 +39,7 @@ lv:
     no_open_tasks: Tev nav neviena atvērta kontrolsaraksta vienuma
     no_matching_tasks: Neviens kontrolsaraksta vienums neatbilst taviem filtriem
     no_tasks_assigned: Tev nav piešķirts neviens kontrolsaraksta vienums
+    progress_label: "{done} no {total} izpildīti"
   tips:
     get_started_here: Iepazīsti Loomio 4 vienkāršos soļos
     youve_completed_all_the_steps: "\U0001F389 Visi soļi ir izpildīti!"

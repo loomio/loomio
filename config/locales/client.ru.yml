@@ -41,6 +41,7 @@ ru:
     no_open_tasks: У вас нет открытых пунктов чек-листа
     no_matching_tasks: Нет пунктов чек-листа, соответствующих фильтрам
     no_tasks_assigned: Нет пунктов чек-листа, назначенных вам
+    progress_label: Выполнено {done} из {total}
   templates:
     template_gallery: Галерея шаблонов
     title_template: "%{title} Шаблон"

@@ -41,6 +41,7 @@ sv:
     no_open_tasks: Du har inga öppna checklistepunkter
     no_matching_tasks: Inga checklistepunkter matchar dina filter
     no_tasks_assigned: Det finns inga checklistepunkter tilldelade dig
+    progress_label: "{done} av {total} klara"
   templates:
     template_gallery: Mallgalleri
     title_template: "%{title} mall"

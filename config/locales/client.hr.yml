@@ -41,6 +41,7 @@ hr:
     no_open_tasks: Nemate otvorenih stavki kontrolne liste
     no_matching_tasks: Nijedna stavka kontrolne liste ne odgovara vašim filtrima
     no_tasks_assigned: Nijedna stavka kontrolne liste nije vam dodijeljena
+    progress_label: "{done} od {total} obavljeno"
   templates:
     template_gallery: Galerija predložaka
     title_template: Predložak %{title}

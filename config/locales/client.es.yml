@@ -41,6 +41,7 @@ es:
     no_open_tasks: No tienes elementos pendientes en tus listas
     no_matching_tasks: Ningún elemento coincide con tus filtros
     no_tasks_assigned: No tienes elementos asignados
+    progress_label: "{done} de {total} completados"
   templates:
     template_gallery: Galería de plantillas
     title_template: "%{title} Plantilla"

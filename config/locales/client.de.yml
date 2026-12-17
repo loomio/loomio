@@ -41,6 +41,7 @@ de:
     no_open_tasks: Du hast keine offenen Checklistenpunkte
     no_matching_tasks: Keine Checklistenpunkte entsprechen deinen Filtern
     no_tasks_assigned: Dir sind keine Checklistenpunkte zugewiesen
+    progress_label: "{done} von {total} erledigt"
   templates:
     template_gallery: Vorlagengalerie
     title_template: "%{title}-Vorlage"

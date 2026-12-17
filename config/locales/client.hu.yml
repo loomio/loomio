@@ -41,6 +41,7 @@ hu:
     no_open_tasks: Nincsenek nyitott ellenőrzőlista-elemeid
     no_matching_tasks: Nincs a szűrőknek megfelelő ellenőrzőlista-elem
     no_tasks_assigned: Nincsenek neked kiosztott ellenőrzőlista-elemek
+    progress_label: "{done} / {total} kész"
   templates:
     template_gallery: Sablongaléria
     title_template: "%{title} Sablon"

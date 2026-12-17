@@ -41,6 +41,7 @@ tr:
     no_open_tasks: Açık kontrol listesi öğeniz yok
     no_matching_tasks: Filtrelerinizle eşleşen kontrol listesi öğesi yok
     no_tasks_assigned: Size atanmış kontrol listesi öğesi yok
+    progress_label: "{done} / {total} tamamlandı"
   templates:
     template_gallery: Şablon galerisi
     title_template: "%{title} Şablonu"

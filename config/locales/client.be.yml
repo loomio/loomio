@@ -39,6 +39,7 @@ be:
     no_open_tasks: У вас няма адкрытых пунктаў чэкліста
     no_matching_tasks: Няма пунктаў чэкліста, якія адпавядаюць вашым фільтрам
     no_tasks_assigned: Вам не прызначана ніводнага пункта чэкліста
+    progress_label: "{done} з {total} выканана"
   tips:
     get_started_here: Адчуйце Loomio за 4 простыя крокі
     youve_completed_all_the_steps: "\U0001F389 Вы выканалі ўсе крокі!"

@@ -41,6 +41,7 @@ da:
     no_open_tasks: Du har ingen åbne tjeklistepunkter
     no_matching_tasks: Ingen tjeklistepunkter matcher dine filtre
     no_tasks_assigned: Der er ingen tjeklistepunkter tildelt dig
+    progress_label: "{done} af {total} udført"
   templates:
     template_gallery: Skabelongalleri
     title_template: "%{title} skabelon"

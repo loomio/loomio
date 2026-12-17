@@ -2,6 +2,7 @@ class Task < ApplicationRecord
   include Discard::Model
 
   belongs_to :record, polymorphic: true
+  belongs_to :topic, optional: true
 
   scope :not_done, -> { where(done_at: nil) }
   scope :active, -> { where(dismissed_at: nil) }

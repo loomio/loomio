@@ -35,6 +35,13 @@ class MoveCommentsWorker < ApplicationJob
 
       all_topic_items.update_all(topic_id: target_topic_id, sequence_id: nil)
 
+      moved_comment_ids = all_comments.pluck(:id)
+      moved_poll_ids = all_polls.pluck(:id)
+      moved_outcome_ids = moved_poll_ids.any? ? Outcome.where(poll_id: moved_poll_ids).pluck(:id) : []
+      Task.where(record_type: 'Comment', record_id: moved_comment_ids).update_all(topic_id: target_topic_id) if moved_comment_ids.any?
+      Task.where(record_type: 'Poll', record_id: moved_poll_ids).update_all(topic_id: target_topic_id) if moved_poll_ids.any?
+      Task.where(record_type: 'Outcome', record_id: moved_outcome_ids).update_all(topic_id: target_topic_id) if moved_outcome_ids.any?
+
       TopicService.repair(target_topic_id)
       TagService.refresh_topic_tags!([source_topic_id, target_topic_id])
       source_was_discarded = source_topic.topicable_type == 'Poll' &&

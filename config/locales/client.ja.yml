@@ -40,6 +40,7 @@ ja:
     no_open_tasks: 未完了のチェックリスト項目はありません
     no_matching_tasks: 条件に一致するチェックリスト項目はありません
     no_tasks_assigned: 担当のチェックリスト項目はありません
+    progress_label: "{total}件中{done}件完了"
   templates:
     template_gallery: テンプレートギャラリー
     title_template: "%{title} テンプレート"

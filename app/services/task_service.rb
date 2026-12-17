@@ -53,6 +53,9 @@ class TaskService
     removed_positions = existing_by_position.keys - keep_positions
     model.tasks.where(position: removed_positions).destroy_all if removed_positions.any?
 
+    topic_id = resolve_topic_id(model)
+    discarded_at = resolve_discarded_at(model)
+
     tasks_data.each do |data|
       mentioned_users = resolve_mentioned_users(model, data)
       existing = existing_by_position[data[:position]]
@@ -62,6 +65,8 @@ class TaskService
       if existing
         existing.update!(
           name: data[:name],
+          topic_id: topic_id,
+          discarded_at: discarded_at,
           users: mentioned_users,
           done_at: done ? (existing.done_at || Time.current) : nil,
           dismissed_at: dismissed ? (existing.dismissed_at || Time.current) : nil
@@ -70,6 +75,8 @@ class TaskService
         model.tasks.create!(
           position: data[:position],
           name: data[:name],
+          topic_id: topic_id,
+          discarded_at: discarded_at,
           users: mentioned_users,
           done_at: done ? Time.current : nil,
           dismissed_at: dismissed ? Time.current : nil
@@ -216,14 +223,36 @@ class TaskService
   end
   private_class_method :resolve_mentioned_users
 
+  def self.resolve_topic_id(model)
+    if model.respond_to?(:topic_id)
+      model.topic_id
+    elsif model.respond_to?(:topic)
+      model.topic&.id
+    end
+  end
+  private_class_method :resolve_topic_id
+
+  def self.resolve_discarded_at(model)
+    if model.respond_to?(:discarded_at)
+      model.discarded_at
+    elsif model.is_a?(Outcome)
+      model.poll&.discarded_at
+    end
+  end
+  private_class_method :resolve_discarded_at
+
   def self.publish_record(record)
+    topic = record.respond_to?(:topic) ? record.topic : nil
+
     if record.group_id
       MessageChannelService.publish_models([record], group_id: record.group.id)
+      MessageChannelService.publish_models([topic], group_id: record.group.id) if topic
     end
 
-    if record.respond_to?(:topic) && record.topic
-      record.topic.guests.find_each do |user|
+    if topic
+      topic.guests.find_each do |user|
         MessageChannelService.publish_models([record], user_id: user.id)
+        MessageChannelService.publish_models([topic], user_id: user.id)
       end
     end
   end

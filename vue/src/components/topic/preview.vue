@@ -54,6 +54,14 @@ v-list-item.topic-preview.topic-preview__link(:to='urlFor(topic)')
     span.topic-preview__items-count(v-t="{path: 'thread_preview.items_count', args: {count: topic.itemsCount}}")
     space
     span.topic-preview__unread-count(v-if='topic.hasUnreadActivity()' v-t="{path: 'thread_preview.unread_count', args: {count: topic.unreadItemsCount()}}")
+    template(v-if="topic.tasksTotalCount > 0")
+      mid-dot
+      span.topic-preview__tasks-progress(
+        :class="{ 'topic-preview__tasks-progress--complete': topic.tasksDoneCount === topic.tasksTotalCount }"
+        :title="$t('tasks.progress_label', { done: topic.tasksDoneCount, total: topic.tasksTotalCount })"
+      )
+        common-icon.mr-1(name="mdi-checkbox-marked-outline" size="14" color="currentColor")
+        | {{ topic.tasksDoneCount }}/{{ topic.tasksTotalCount }}
     mid-dot
     template(v-if="isPoll")
       poll-common-closing-at(:poll="topicable" approximate)
@@ -98,5 +106,15 @@ v-list-item.topic-preview.topic-preview__link(:to='urlFor(topic)')
   font-size: 14px;
   line-height: 24px;
   text-align: center;
+}
+
+.topic-preview__tasks-progress {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+
+.topic-preview__tasks-progress--complete {
+  color: rgb(var(--v-theme-success));
 }
 </style>

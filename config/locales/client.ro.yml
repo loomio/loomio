@@ -41,6 +41,7 @@ ro:
     no_open_tasks: Nu ai niciun element deschis în listele de verificare
     no_matching_tasks: Niciun element din listele de verificare nu corespunde filtrelor tale
     no_tasks_assigned: Nu există elemente din listele de verificare atribuite ție
+    progress_label: "{done} din {total} finalizate"
   templates:
     template_gallery: Galerie de șabloane
     title_template: Șablon %{title}

@@ -177,7 +177,9 @@ class TaskServiceTest < ActiveSupport::TestCase
         TaskService.update_done(record.tasks.sole, record.author, true)
       end
 
-      assert_equal topic.group_id ? [topic.group_id] : [], publications.filter_map { |publication| publication[:group_id] }
+      record_publications, topic_publications = publications.partition { |publication| publication[:models] == [record] }
+      assert_equal topic.group_id ? [topic.group_id] : [], record_publications.filter_map { |publication| publication[:group_id] }
+      assert_equal topic.group_id ? [topic.group_id] : [], topic_publications.filter_map { |publication| publication[:group_id] }
       guest_fixtures = %i[guest_quiet guest_normal guest_admin_normal guest_loud]
       if topic.group_id
         membership = memberships(:former_member_guest_membership)
@@ -186,8 +188,9 @@ class TaskServiceTest < ActiveSupport::TestCase
         guest_fixtures << :former_member_guest
       end
       guest_ids = guest_fixtures.map { |fixture| users(fixture).id }
-      assert_equal guest_ids.sort, publications.filter_map { |publication| publication[:user_id] }.sort
-      assert publications.all? { |publication| publication[:models] == [record] }
+      assert_equal guest_ids.sort, record_publications.filter_map { |publication| publication[:user_id] }.sort
+      assert_equal guest_ids.sort, topic_publications.filter_map { |publication| publication[:user_id] }.sort
+      assert topic_publications.all? { |publication| publication[:models] == [topic] }
     end
   end
 
@@ -208,6 +211,100 @@ class TaskServiceTest < ActiveSupport::TestCase
     assert discussion.persisted?
     assert discussion.topic.persisted?
     assert_equal 1, discussion.tasks.count
+    assert_equal discussion.topic.id, discussion.tasks.sole.topic_id
+  end
+
+  test "preloads and serializes topic checklist progress across discussion, comments, polls, and outcomes excluding dismissed and discarded items" do
+    topic = @discussion.topic
+    @discussion.update!(
+      description_format: 'html',
+      description: <<~HTML
+        <ul data-type="taskList">
+          <li data-type="taskItem" data-checked="true"><p>Discussion done</p></li>
+          <li data-type="taskItem" data-checked="false" data-dismissed="true"><p>Discussion dismissed</p></li>
+        </ul>
+      HTML
+    )
+
+    comment = CommentService.create(
+      comment: Comment.new(
+        parent: @discussion,
+        body_format: 'md',
+        body: "- [ ] Comment open\n- [x] Comment done"
+      ),
+      actor: @member
+    )
+
+    discarded_comment = CommentService.create(
+      comment: Comment.new(
+        parent: @discussion,
+        body_format: 'md',
+        body: "- [ ] Should not count"
+      ),
+      actor: @member
+    )
+    CommentService.discard(comment: discarded_comment, actor: @member)
+
+    poll = PollService.create(
+      params: {
+        title: "Checklist poll",
+        poll_type: "proposal",
+        details_format: "md",
+        details: "- [ ] Poll open",
+        topic_id: topic.id,
+        closing_at: 2.days.from_now
+      },
+      actor: @member
+    )
+    outcome = Outcome.create!(
+      poll: poll,
+      author: @member,
+      statement_format: "md",
+      statement: "- [x] Outcome done\n- [-] Outcome dismissed"
+    )
+
+    assert_equal topic.id, comment.tasks.first.topic_id
+    assert_equal topic.id, poll.tasks.sole.topic_id
+    assert_equal topic.id, outcome.tasks.first.topic_id
+    assert_not_nil discarded_comment.tasks.sole.discarded_at
+
+    # Done: Discussion done, Comment done, Outcome done (3)
+    # Active total: 3 done + Comment open + Poll open (5); 2 dismissed + 1 discarded excluded
+    assert_equal({ done: 3, total: 5 }, topic.tasks_counts)
+
+    cache = RecordCache.for_collection([topic], @member.id, [])
+    serialized = TopicSerializer.new(topic, scope: { cache: cache, current_user_id: @member.id }).as_json[:topic]
+    assert_equal 3, serialized[:tasks_done_count]
+    assert_equal 5, serialized[:tasks_total_count]
+
+    CommentService.undiscard(comment: discarded_comment, actor: @member)
+    assert_nil discarded_comment.tasks.sole.discarded_at
+    assert_equal({ done: 3, total: 6 }, topic.tasks_counts)
+  end
+
+  test "moving a comment updates its checklist items topic_id" do
+    topic = @discussion.topic
+    target_discussion = DiscussionService.create(
+      params: {
+        title: "Target thread",
+        description: "<p>Target</p>",
+        description_format: "html",
+        group_id: @group.id,
+        private: true
+      },
+      actor: @member
+    )
+    comment = CommentService.create(
+      comment: Comment.new(parent: @discussion, body_format: "md", body: "- [x] Move me"),
+      actor: @member
+    )
+    assert_equal topic.id, comment.tasks.sole.topic_id
+
+    MoveCommentsWorker.new.perform([comment.created_topic_item.id], topic.id, target_discussion.topic.id, @member.id)
+
+    assert_equal target_discussion.topic.id, comment.tasks.sole.reload.topic_id
+    assert_equal({ done: 0, total: 0 }, topic.tasks_counts)
+    assert_equal({ done: 1, total: 1 }, target_discussion.topic.tasks_counts)
   end
 
   test "materializes template checklist items only after creating a discussion" do

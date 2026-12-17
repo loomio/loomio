@@ -41,6 +41,7 @@ uk:
     no_open_tasks: У вас немає відкритих пунктів чекліста
     no_matching_tasks: Жоден пункт чекліста не відповідає вашим фільтрам
     no_tasks_assigned: Вам не призначено жодного пункту чекліста
+    progress_label: "{done} з {total} виконано"
   templates:
     template_gallery: Галерея шаблонів
     title_template: Шаблон %{title}

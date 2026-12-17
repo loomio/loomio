@@ -41,6 +41,7 @@ he:
     no_open_tasks: אין פריטים פתוחים ברשימות המשימות
     no_matching_tasks: אין פריטים התואמים למסננים
     no_tasks_assigned: אין פריטים שהוקצו לך
+    progress_label: "{done} מתוך {total} הושלמו"
   templates:
     template_gallery: גלריית תבניות
     title_template: תבנית %{title}

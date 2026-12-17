@@ -267,16 +267,33 @@ const filteredTasks = computed(() => {
   });
 });
 
+const progressByRecord = computed(() => {
+  const counts = new Map();
+  for (const task of allTasks.value) {
+    const key = `${task.recordType}:${task.recordId}`;
+    const entry = counts.get(key) || { done: 0, total: 0 };
+    if (!task.dismissedAt) {
+      entry.total += 1;
+      if (task.doneAt) { entry.done += 1; }
+    }
+    counts.set(key, entry);
+  }
+  return counts;
+});
+
 const groupedEntries = computed(() => {
   const grouped = groupBy(filteredTasks.value, task => `${task.recordType}:${task.recordId}`);
   return Object.entries(grouped).map(([key, tasks]) => {
     const record = tasks[0].record();
+    const progress = progressByRecord.value.get(key) || { done: 0, total: 0 };
     return {
       key,
       record,
       title: taskRecordTitle(record),
       url: taskUrlFor(record),
       group: groupForRecord(record),
+      doneCount: progress.done,
+      totalCount: progress.total,
       tasks
     };
   });
@@ -431,20 +448,28 @@ component(:is="embedded ? 'div' : 'v-main'")
         :key="entry.key"
         variant="flat"
       )
-        .d-flex.align-start.justify-space-between.px-5.pt-4.pb-2
+        .d-flex.align-start.justify-space-between.ga-2.px-5.pt-4.pb-2
           div
             .text-caption.text-medium-emphasis.mb-1(v-if="(!group || subgroupsFilter) && entry.group && entry.group.name") {{ entry.group.name }}
             router-link.text-title-medium.text-high-emphasis.text-decoration-none.underline-on-hover(:to="entry.url") {{ entry.title }}
-          v-btn.tasks-page__edit-source(
-            v-if="canEditRecord(entry.record)"
-            icon
-            size="small"
-            variant="text"
-            :title="t('common.action.edit')"
-            :aria-label="t('common.action.edit')"
-            @click="editRecord(entry.record, entry.url)"
-          )
-            common-icon(name="mdi-pencil" size="small")
+          .d-flex.align-center.ga-1.flex-shrink-0
+            span.tasks-page__card-progress.text-caption.text-medium-emphasis(
+              v-if="entry.totalCount > 0"
+              :class="{ 'tasks-page__card-progress--complete': entry.doneCount === entry.totalCount }"
+              :title="t('tasks.progress_label', { done: entry.doneCount, total: entry.totalCount })"
+            )
+              common-icon.mr-1(name="mdi-checkbox-marked-outline" size="14" color="currentColor")
+              | {{ entry.doneCount }}/{{ entry.totalCount }}
+            v-btn.tasks-page__edit-source(
+              v-if="canEditRecord(entry.record)"
+              icon
+              size="small"
+              variant="text"
+              :title="t('common.action.edit')"
+              :aria-label="t('common.action.edit')"
+              @click="editRecord(entry.record, entry.url)"
+            )
+              common-icon(name="mdi-pencil" size="small")
         v-list.px-2.pb-2(density="comfortable")
           v-list-item.tasks-page__item(
             v-for="task in entry.tasks"
@@ -497,6 +522,16 @@ component(:is="embedded ? 'div' : 'v-main'")
 </template>
 
 <style>
+.tasks-page__card-progress {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 6px;
+}
+
+.tasks-page__card-progress--complete {
+  color: rgb(var(--v-theme-success)) !important;
+}
+
 .tasks-page__dismissed-icon {
   display: inline-flex;
   align-items: center;

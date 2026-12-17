@@ -41,6 +41,7 @@ nl_NL:
     no_open_tasks: Je hebt geen openstaande checklist-items
     no_matching_tasks: Geen checklist-items komen overeen met je filters
     no_tasks_assigned: Er zijn geen checklist-items aan jou toegewezen
+    progress_label: "{done} van {total} voltooid"
   templates:
     template_gallery: Sjabloongalerij
     title_template: "%{title} sjabloon"

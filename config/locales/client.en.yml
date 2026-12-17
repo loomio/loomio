@@ -39,6 +39,7 @@ en:
     no_open_tasks: You don't have any open checklist items
     no_matching_tasks: No checklist items match your filters
     no_tasks_assigned: There are no checklist items assigned to you
+    progress_label: "{done} of {total} complete"
   tips:
     get_started_here: Experience Loomio in 4 easy steps
     youve_completed_all_the_steps: "\U0001F389 You've completed all the steps!"

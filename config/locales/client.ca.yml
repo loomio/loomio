@@ -41,6 +41,7 @@ ca:
     no_open_tasks: No tens cap element de llista obert
     no_matching_tasks: Cap element de llista coincideix amb els teus filtres
     no_tasks_assigned: No tens cap element de llista assignat
+    progress_label: "{done} de {total} completats"
   templates:
     template_gallery: Galeria de plantilles
     title_template: Plantilla %{title}

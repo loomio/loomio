@@ -39,6 +39,7 @@ cs:
     no_open_tasks: Nemáš žádné otevřené položky seznamu
     no_matching_tasks: Tvým filtrům neodpovídají žádné položky seznamu
     no_tasks_assigned: Nemáš přiřazené žádné položky seznamu
+    progress_label: "{done} z {total} hotovo"
   tips:
     get_started_here: Poznej Loomio ve 4 snadných krocích
     youve_completed_all_the_steps: "\U0001F389 Všechny kroky máš hotové!"

@@ -41,6 +41,7 @@ el:
     no_open_tasks: Δεν έχετε ανοιχτά στοιχεία λίστας ελέγχου
     no_matching_tasks: Κανένα στοιχείο λίστας ελέγχου δεν ταιριάζει με τα φίλτρα σας
     no_tasks_assigned: Δεν υπάρχουν στοιχεία λίστας ελέγχου που να σας έχουν ανατεθεί
+    progress_label: "{done} από {total} ολοκληρωμένα"
   templates:
     template_gallery: Γκαλερί προτύπων
     title_template: Πρότυπο %{title}

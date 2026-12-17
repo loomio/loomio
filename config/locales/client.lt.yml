@@ -39,6 +39,7 @@ lt:
     no_open_tasks: Neturi atvirų kontrolinio sąrašo punktų
     no_matching_tasks: Nėra filtrus atitinkančių kontrolinio sąrašo punktų
     no_tasks_assigned: Tau nepriskirta jokių kontrolinio sąrašo punktų
+    progress_label: "{done} iš {total} atlikta"
   tips:
     get_started_here: Išbandyk Loomio per 4 paprastus žingsnius
     youve_completed_all_the_steps: "\U0001F389 Atlikai visus žingsnius!"
