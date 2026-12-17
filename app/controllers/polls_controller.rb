@@ -32,6 +32,7 @@ class PollsController < ApplicationController
         )
       end
       format.csv { send_data @exporter.to_csv, filename: @exporter.file_name }
+      format.xlsx { send_data @exporter.to_xlsx, filename: @exporter.xlsx_file_name, type: XlsxExport::MIME_TYPE }
       format.blt { send_data @exporter.to_blt, filename: @exporter.blt_file_name }
     end
   end

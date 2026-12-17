@@ -418,23 +418,29 @@ class PagesPhlexTest < ActiveSupport::TestCase
       poll_option_names: %w[agree disagree]
     )
 
-    rows = CSV.parse(GroupExporter.new(@group).to_csv)
-    discussions_header = rows[rows.index { |row| row.first&.start_with?("Discussions") } + 1]
-    comments_header = rows[rows.index { |row| row.first&.start_with?("Comments") } + 1]
-    polls_header = rows[rows.index { |row| row.first&.start_with?("Polls") } + 1]
-    discussion_row = rows.find { |row| row.include?("Pages Test Discussion") }
-    comment_row = rows.find { |row| row.include?("Exported comment") }
-    poll_row = rows.find { |row| row.include?("Exported poll") }
+    exporter = GroupExporter.new(@group)
+    discussions_rows = CSV.parse(exporter.table_to_csv(:discussions), headers: true)
+    comments_rows = CSV.parse(exporter.table_to_csv(:comments), headers: true)
+    polls_rows = CSV.parse(exporter.table_to_csv(:polls), headers: true)
+    discussion_row = discussions_rows.find { |row| row["Title"] == "Pages Test Discussion" }
+    comment_row = comments_rows.find { |row| row["Body"] == "Exported comment" }
+    poll_row = polls_rows.find { |row| row["Title"] == "Exported poll" }
 
-    assert_includes discussions_header, "Topic"
-    refute_includes discussions_header, "Group"
-    assert_equal @discussion.topic_id.to_s, discussion_row[discussions_header.index("Topic")]
-    assert_includes comments_header, "Topic"
-    refute_includes comments_header, "Discussion"
-    assert_equal @discussion.topic_id.to_s, comment_row[comments_header.index("Topic")]
-    assert_includes polls_header, "Topic"
-    refute_includes polls_header, "Group"
-    assert_equal @discussion.topic_id.to_s, poll_row[polls_header.index("Topic")]
+    assert_includes discussions_rows.headers, "Topic ID"
+    assert_includes discussions_rows.headers, "Group ID"
+    assert_includes discussions_rows.headers, "Group name"
+    assert_equal @discussion.topic_id.to_s, discussion_row["Topic ID"]
+    assert_equal @group.id.to_s, discussion_row["Group ID"]
+    assert_equal @group.full_name, discussion_row["Group name"]
+    assert_includes comments_rows.headers, "Topic ID"
+    refute_includes comments_rows.headers, "Discussion ID"
+    assert_equal @discussion.topic_id.to_s, comment_row["Topic ID"]
+    assert_includes polls_rows.headers, "Topic ID"
+    assert_includes polls_rows.headers, "Group ID"
+    assert_includes polls_rows.headers, "Group name"
+    assert_equal @discussion.topic_id.to_s, poll_row["Topic ID"]
+    assert_equal @group.id.to_s, poll_row["Group ID"]
+    assert_equal @group.full_name, poll_row["Group name"]
   end
 
   # ── PollExport ──────────────────────────────────────────────────

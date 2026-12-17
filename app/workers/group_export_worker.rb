@@ -5,11 +5,7 @@ class GroupExportWorker < ApplicationJob
     return unless group && requestor
     return unless GroupService.export_permitted?(group: group, actor: requestor, recipient_email: recipient_email)
 
-    group_ids = if recipient_email
-      group.all_groups.pluck(:id)
-    else
-      GroupService.export_group_ids(group: group, actor: requestor)
-    end
+    group_ids = GroupService.export_group_ids(group: group, actor: requestor, recipient_email: recipient_email)
     filename = GroupExportService.export(Group.where(id: group_ids), group.name)
     blob = ActiveStorage::Blob.create_and_upload!(
       io: File.open(filename, 'r'),

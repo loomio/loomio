@@ -14,7 +14,7 @@ class Views::Groups::ExportTable < Views::Application::Component
       table do
         thead do
           @fields.each do |field|
-            th { plain @exporter.field_names.fetch(field) { field }.humanize }
+            th { plain @exporter.header_for(field) }
           end
         end
         tbody do

@@ -1,5 +1,6 @@
 require 'test_helper'
 require 'csv'
+require 'zip'
 
 class PollExporterTest < ActiveSupport::TestCase
   setup do
@@ -124,6 +125,65 @@ class PollExporterTest < ActiveSupport::TestCase
 
     assert_nil vote_row[headers.index('member_title')]
     assert_equal 'false', vote_row[headers.index('delegate')]
+  end
+
+  test "to_csv includes cast_at and none_of_the_above and omits redacted reasons" do
+    poll = PollService.create(params: {
+      title: 'Option poll', poll_type: 'poll', group_id: @group.id,
+      poll_option_names: %w[Alpha Beta], closing_at: 1.day.from_now,
+      show_none_of_the_above: true
+    }, actor: @admin)
+    voter = users(:user)
+    @group.add_member!(voter)
+    PollService.group_members_added(@group.id)
+
+    cast_stance = poll.stances.latest.find_by!(participant: @admin)
+    cast_stance.update!(none_of_the_above: true, cast_at: Time.current, reason: "Hidden text", redacted_at: Time.current)
+    uncast_stance = poll.stances.latest.find_by!(participant: voter)
+    uncast_stance.update!(cast_at: nil, none_of_the_above: false)
+
+    rows = CSV.parse(PollExporter.new(poll.reload).to_csv)
+    votes_index = rows.index(['votes'])
+    headers = rows[votes_index + 1]
+    vote_rows = rows[(votes_index + 2)..]
+
+    cast_row = vote_rows.find { |row| row[headers.index('voter_id')] == @admin.id.to_s }
+    uncast_row = vote_rows.find { |row| row[headers.index('voter_id')] == voter.id.to_s }
+
+    assert_not_nil cast_row[headers.index('cast_at')]
+    assert_equal 'true', cast_row[headers.index('none_of_the_above')]
+    assert_nil cast_row[headers.index('reason')]
+    assert_nil uncast_row[headers.index('cast_at')]
+    assert_equal 'false', uncast_row[headers.index('none_of_the_above')]
+  end
+
+  test "to_xlsx builds Poll, Options, and Votes worksheets without formula evaluation" do
+    stance = @poll.stances.latest.first
+    stance.update!(reason: "=HYPERLINK(\"https://evil.example\")")
+
+    xlsx_bytes = PollExporter.new(@poll.reload).to_xlsx
+    xml_entries = {}
+    Zip::InputStream.open(StringIO.new(xlsx_bytes)) do |io|
+      while (entry = io.get_next_entry)
+        xml_entries[entry.name] = io.read.force_encoding("UTF-8")
+      end
+    end
+
+    xml_entries.each do |name, xml|
+      doc = Nokogiri::XML(xml, &:strict)
+      assert_empty doc.errors, "Invalid XML in #{name}"
+    end
+
+    workbook_xml = xml_entries.fetch("xl/workbook.xml")
+    %w[Poll Options Votes].each do |sheet_name|
+      assert_includes workbook_xml, "name=\"#{sheet_name}\""
+    end
+
+    sheet_xmls = xml_entries.select { |name, _| name.start_with?("xl/worksheets/sheet") }.values.join
+    assert_includes sheet_xmls, "Board Election"
+    assert_includes sheet_xmls, "none_of_the_above"
+    assert_includes sheet_xmls, "cast_at"
+    assert_not_includes sheet_xmls, "<f>"
   end
 
   test "blt_file_name includes poll details" do
