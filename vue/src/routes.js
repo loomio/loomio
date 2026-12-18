@@ -1,4 +1,5 @@
 import DashboardPage from './components/dashboard/page';
+import DirectPage from './components/direct/page.vue';
 import GroupPage from './components/group/page.vue';
 import TopicPage from './components/topic/page';
 
@@ -102,7 +103,15 @@ const router = createRouter({
         { path: 'calendar', component: GroupCalendarPanel, props: { dashboard: true } },
         { path: 'tasks', component: TasksPage, props: { embedded: true } },
         { path: 'bookmarks', component: BookmarksPage, props: { embedded: true } },
-        { path: 'direct_discussions', component: TopicsPage, props: { embedded: true } }
+        { path: 'direct_discussions', redirect: '/direct' }
+      ]
+    },
+    {
+      path: '/direct',
+      component: DirectPage,
+      children: [
+        { path: '', component: GroupThreadsPanel, props: { direct: true } },
+        { path: 'polls', component: GroupPollsPanel, props: { direct: true } }
       ]
     },
     {path: '/notifications', component: NotificationsPage},

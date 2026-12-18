@@ -519,7 +519,10 @@ Rails.application.routes.draw do
 
   get 'try'                                => 'application#index', as: :start_trial
   get 'dashboard'                          => 'application#index', as: :dashboard
+  get 'dashboard/direct_discussions'       => redirect('/direct')
   get 'dashboard/:filter'                  => 'application#index'
+  get 'direct'                             => 'application#index', as: :direct_discussions
+  get 'direct/:section'                    => 'application#index', constraints: { section: /polls/ }
   get 'inbox'                              => redirect { |_params, request|
     query = Rack::Utils.parse_nested_query(request.query_string).merge('unread' => '1')
     "/dashboard?#{query.to_query}"
@@ -555,7 +558,6 @@ Rails.application.routes.draw do
   get 'g/new'                              => 'application#index', as: :new_group
   get 'd/new'                              => 'application#index', as: :new_discussion
   get 'p/new(/:type)'                      => 'application#index', as: :new_poll
-  get 'dashboard/direct_discussions'       => 'application#index', as: :direct_discussions
   get 'tasks'                              => 'application#index', as: :tasks
   get 'bookmarks'                          => 'application#index', as: :bookmarks
   get 'notifications'                      => 'application#index', as: :notifications

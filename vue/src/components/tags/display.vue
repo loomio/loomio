@@ -30,7 +30,7 @@ const tagObjects = computed(() => {
       id: i,
       name,
       color: (byName.value[name] || {}).color,
-      to: tagRoute ? tagRoute(name) : groupKey.value ? '/g/'+groupKey.value+'/tags/'+encodeURIComponent(name) : null
+      to: tagRoute ? tagRoute(name) : groupKey.value ? '/g/'+groupKey.value+'/tags/'+encodeURIComponent(name) : '/direct?tag='+encodeURIComponent(name)
     };
   }).sort((a, b) => a.name.localeCompare(b.name));
 });

@@ -1,6 +1,7 @@
 <script setup lang="js">
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue';
-import { useRoute } from 'vue-router';
+import { useRoute, useRouter } from 'vue-router';
+import { useI18n } from 'vue-i18n';
 import { compact } from 'lodash-es';
 
 import Records       from '@/shared/services/records';
@@ -11,14 +12,17 @@ import DiscussionTemplateService from '@/shared/services/discussion_template_ser
 import { useCurrentUserGroups } from '@/composables/useCurrentUserGroups';
 
 const route = useRoute();
+const router = useRouter();
+const { t } = useI18n();
 const { loadGroups } = useCurrentUserGroups();
 
 // Data
 const templates = ref([]);
-const directTemplates = ref([]);
+const directLoaded = ref(false);
 const returnTo = Session.returnTo();
 const isSorting = ref(false);
 const showHidden = ref(false);
+const showHiddenDirect = ref(false);
 const hiddenAlert = ref(Session.user().hasExperienced('dismissDiscussionTemplatesAlert'));
 
 const dismissAlert = () => {
@@ -60,16 +64,48 @@ const breadcrumbs = computed(() => {
 });
 
 
-const queryDirect = () => {
-  const all = Records.discussionTemplates.collection.chain().find({ hiddenAt: null, discardedAt: null }).simplesort('position').data();
-  const blank = all.filter(t => t.key === 'blank');
-  const rest = all.filter(t => t.key !== 'blank');
-  directTemplates.value = [...blank, ...rest];
-};
+const directNewRoute = computed(() => (
+  returnTo ? { path: '/d/new', query: { return_to: returnTo } } : '/d/new'
+));
+
+const directTemplateRecords = computed(() => {
+  const userGroupIds = new Set(Session.user().groupIds());
+  return Records.discussionTemplates.collection.chain()
+    .find({ discardedAt: null })
+    .where(template => template.defaultToDirectDiscussion && userGroupIds.has(template.groupId))
+    .simplesort('position')
+    .data();
+});
+
+const directTemplates = computed(() => {
+  const blank = Records.discussionTemplates.collection.chain()
+    .find({ key: 'blank', discardedAt: null })
+    .where(template => !template.groupId)
+    .data();
+  const visibleDirect = directTemplateRecords.value.filter(template => !template.hiddenAt);
+  return [...blank, ...visibleDirect];
+});
+
+const hiddenDirectTemplates = computed(() => (
+  directTemplateRecords.value.filter(template => template.hiddenAt && template.group().adminsInclude(Session.user()))
+));
+
+const hasCustomDirectTemplates = computed(() => (
+  directTemplateRecords.value.some(template => !template.hiddenAt || template.group().adminsInclude(Session.user()))
+));
+
+const canManageDirectTemplate = (template) => (
+  Boolean(template.id && template.groupId && template.group().adminsInclude(Session.user()))
+);
+
+const directTemplateActions = (template) => DiscussionTemplateService.actions(template, template.group());
 
 const visibleTemplates = computed(() => {
   if (!group.value) { return []; }
-  return Records.discussionTemplates.collection.chain().find({ groupId: groupId.value, hiddenAt: null, discardedAt: null }).simplesort('position').data();
+  return Records.discussionTemplates.collection.chain()
+    .find({ groupId: groupId.value, hiddenAt: null, discardedAt: null })
+    .simplesort('position')
+    .data();
 });
 
 // templates is reordered locally by the sortable list, so it stays a ref.
@@ -77,7 +113,10 @@ watch(visibleTemplates, (value) => { templates.value = value; }, { immediate: tr
 
 const hiddenTemplates = computed(() => {
   if (!group.value) { return []; }
-  return Records.discussionTemplates.collection.chain().find({ groupId: groupId.value, hiddenAt: { $ne: null }, discardedAt: null }).simplesort('position').data();
+  return Records.discussionTemplates.collection.chain()
+    .find({ groupId: groupId.value, hiddenAt: { $ne: null }, discardedAt: null })
+    .simplesort('position')
+    .data();
 });
 
 const hasHiddenTemplates = computed(() => hiddenTemplates.value.length > 0);
@@ -123,8 +162,15 @@ onMounted(() => {
       });
     });
   } else {
-    Records.discussionTemplates.fetch({ params: { per: 50 } }).then(() => {
-      queryDirect();
+    Promise.all([
+      groupsLoaded,
+      Records.discussionTemplates.fetch({ params: { per: 50 } })
+    ]).then(() => {
+      if (!hasCustomDirectTemplates.value) {
+        router.replace(directNewRoute.value);
+        return;
+      }
+      directLoaded.value = true;
     });
   }
 });
@@ -143,23 +189,47 @@ watch(() => route.query.group_id, () => {
 .discussion-templates-page
   v-main
     v-container.max-width-800.px-0.px-sm-3
-      //- Direct discussion templates: shown when no group_id
+      //- Direct thread templates: shown when no group_id and custom direct templates exist
       template(v-if="!groupId")
-        v-card
+        loading(v-if="!directLoaded")
+        v-card(v-else)
           template(v-slot:title)
-            span(v-intersect="{handler: titleVisible}") {{ $t('discussion_template.start_a_direct_discussion') }}
+            span(v-intersect="{handler: titleVisible}") {{ t('discussion_template.start_a_direct_thread') }}
           v-alert.mx-4(type="info" variant="tonal")
-            span(v-t="'discussion_form.direct_discussion_hint'")
+            span {{ t('discussion_form.direct_thread_hint') }}
           v-list(lines="three")
             v-list-item.discussion-templates--direct-discussion(
               v-for="template in directTemplates"
               :key="template.id || template.key"
-              :to="'/d/new?' + (template.id ? 'template_id='+template.id : 'template_key='+template.key) + '&return_to='+returnTo"
+              :to="template.id ? '/d/new?template_id=' + template.id + '&return_to=' + returnTo : directNewRoute"
             )
               v-list-item-title {{template.processName || template.title}}
               v-list-item-subtitle
                 div {{template.processSubtitle}}
                 div(v-if="template.group() && template.group().name") {{template.group().name}}
+              template(v-slot:append v-if="canManageDirectTemplate(template)")
+                action-menu(:actions="directTemplateActions(template)" size="small" icon :name="t('action_dock.more_actions')")
+
+            .d-flex.justify-center.my-2(v-if="hiddenDirectTemplates.length && !showHiddenDirect")
+              v-btn.text-medium-emphasis(variant="text" size="small" @click="showHiddenDirect = true")
+                span {{ t('discussion_template.show_hidden_templates') }}
+
+            template(v-if="hiddenDirectTemplates.length && showHiddenDirect")
+              v-list-subheader {{ t('discussion_template.hidden_templates') }}
+              v-list-item.discussion-templates--direct-discussion(
+                v-for="template in hiddenDirectTemplates"
+                :key="template.id"
+                :to="'/d/new?template_id=' + template.id + '&return_to=' + returnTo"
+              )
+                v-list-item-title {{template.processName || template.title}}
+                v-list-item-subtitle
+                  div {{template.processSubtitle}}
+                  div(v-if="template.group() && template.group().name") {{template.group().name}}
+                template(v-slot:append)
+                  action-menu(:actions="directTemplateActions(template)" size="small" icon :name="t('action_dock.more_actions')")
+              .d-flex.justify-center.my-2
+                v-btn.text-medium-emphasis(variant="text" size="small" @click="showHiddenDirect = false")
+                  span {{ t('discussion_template.show_fewer') }}
 
       //- Template list: shown when group_id is present
       template(v-if="groupId")

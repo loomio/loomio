@@ -48,6 +48,10 @@ class PollQuery
     if params[:group_key].present? && (group = Group.find_by(key: params[:group_key]))
       group_ids = (params[:subgroups] == "none") ? [group.id] : group.id_and_subgroup_ids
       chain = chain.joins(:topic).where("topics.group_id": group_ids)
+    elsif params[:direct].present?
+      chain = chain.joins(:topic).where(topics: { group_id: nil })
+    elsif params[:exclude_direct].present?
+      chain = chain.joins(:topic).where.not(topics: { group_id: nil })
     end
 
     if discussion = Discussion.find_by(key: params[:discussion_key]) || Discussion.find_by(id: params[:discussion_id])

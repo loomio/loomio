@@ -1059,6 +1059,7 @@ en:
     start_a_new_discussion: Start a new discussion
     start_discussion: Start a discussion
     start_a_direct_discussion: Start a direct discussion
+    start_a_direct_thread: Start a direct thread
     discussion_template_saved: Discussion template saved
     these_are_public_templates: 'These templates are available for you to copy or modify to suit your group'
     browse_public_templates_hint: 'Create a new discussion template from blank, or use an example as a starting point.'
@@ -1105,6 +1106,7 @@ en:
     none_invite_only_discussion: None (invite-only discussion)
     none_direct_discussion: None (direct discussion)
     direct_discussion_hint: A direct discussion is only visible to the specific people you invite. It will not appear in any group's discussion list — you can find it on your Direct discussions page.
+    direct_thread_hint: Only visible to you and the people you invite. It will not appear in any group.
     new_discussion_template: New discussion template
     edit_discussion_template: Edit discussion template
     blank: New
@@ -1118,6 +1120,7 @@ en:
     change_log_label: What's changed?
     invite: Invite
     start_discussion: Start discussion
+    start_direct_thread: Start direct thread
     discussion_updated: Discussion updated
     discussion_created: Discussion created
     discussion_started: Discussion started
@@ -1126,9 +1129,11 @@ en:
       updated: Discussion updated
       forked: Discussion forked
     new_discussion_title: Start a discussion
+    new_direct_thread_title: Start a direct thread
     moving_items_title: Move items to another discussion
     edit_discussion_title: Edit discussion
     edit_discussion_context: Edit discussion context
+    edit_direct_thread: Edit direct thread
     group_label: Group
     group_placeholder: Select a group
     title_label: Title
@@ -2698,6 +2703,7 @@ en:
     lets_start_a_discussion: Let's start a discussion. Click "New discussion" to continue.
     new_discussion: New discussion
     new_thread: New thread
+    new_direct_thread: New direct thread
   members_panel:
     edit_vote_weights: Edit vote weights
     vote_weights_are_defaults: These default vote weights apply to new votes. Changes here do not affect vote weights already issued.
@@ -2739,6 +2745,7 @@ en:
     accepted: Members
   polls_panel:
     new_poll: New poll
+    new_direct_poll: New direct poll
     any_type: All types
     any_status: Any status
     all: All

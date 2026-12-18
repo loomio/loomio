@@ -52,21 +52,20 @@ function go(path) {
 }
 
 const unreadCounts = computed(() => {
-  const counts = { total: 0, direct: 0 };
+  const counts = { total: 0 };
   const recentCutoff = unreadCutoffDate();
   Records.topics.collection
     .chain()
-    .find({ discardedAt: null, lastActivityAt: { $gt: recentCutoff } })
+    .find({ groupId: { $ne: null }, discardedAt: null, lastActivityAt: { $gt: recentCutoff } })
     .where(topic => topic.isUnread())
     .data()
-    .forEach(topic => {
+    .forEach(() => {
       counts.total += 1;
-      if (!topic.groupId) { counts.direct += 1; }
     });
   return counts;
 });
 
-const pendingPollsCount = computed(() => findPendingPolls().length);
+const pendingPollsCount = computed(() => findPendingPolls().filter(poll => poll.groupId).length);
 const openPollsCount = computed(() => {
   const fromGroups = Session.user().groups().reduce((sum, g) => sum + (g.activePollsCount || 0), 0);
   return Math.max(fromGroups, pendingPollsCount.value);
@@ -132,12 +131,6 @@ function isCollapsed(section) {
                   href="/dashboard?unread=1"
                   @click.prevent.stop="go('/dashboard?unread=1')"
                 ) {{ t('dashboard_cards.unread_count', { count: unreadCounts.total }, unreadCounts.total) }}
-                template(v-if="unreadCounts.direct > 0")
-                  span.mx-1 ·
-                  a.dashboard-cards__direct-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
-                    href="/dashboard?direct=1&unread=1"
-                    @click.prevent.stop="go('/dashboard?direct=1&unread=1')"
-                  ) {{ t('dashboard_cards.direct_count', { count: unreadCounts.direct }, unreadCounts.direct) }}
 
     v-tooltip(location="bottom" :text="t('group_page.polls')" :disabled="!isCollapsed('polls')")
       template(#activator="{ props }")

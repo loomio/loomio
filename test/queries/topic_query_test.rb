@@ -370,4 +370,23 @@ class TopicQueryTest < ActiveSupport::TestCase
       assert_not TopicQuery.visible_to(user: viewer).exists?(reader.topic_id), "#{role} full"
     end
   end
+
+  test "exclude_direct and only_direct separate direct topics from group topics" do
+    direct = DiscussionService.create(
+      params: { title: "Private direct", description: "Secret", description_format: "md" },
+      actor: @user
+    )
+
+    all_topics = TopicQuery.relevant_to(user: @user)
+    assert_includes all_topics, @discussion.topic
+    assert_includes all_topics, direct.topic
+
+    group_only = TopicQuery.relevant_to(user: @user, exclude_direct: true)
+    assert_includes group_only, @discussion.topic
+    refute_includes group_only, direct.topic
+
+    direct_only = TopicQuery.relevant_to(user: @user, only_direct: true)
+    assert_includes direct_only, direct.topic
+    refute_includes direct_only, @discussion.topic
+  end
 end

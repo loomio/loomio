@@ -4,17 +4,19 @@
 
 A direct discussion is a private thread for specific people. It does not belong to a group, and invited people do not need to belong to any Loomio group.
 
-Add people or email addresses to the **Invite** field to choose who can see and participate.
+Select **Direct** in the sidebar (or from the group switcher at the top of the page when the sidebar is closed) to see your direct threads and direct polls. Direct threads and polls stay separate from **All groups** and have their own unread and vote counts.
+
+From **Direct**, select **New direct thread** to start a private conversation. If any of your groups have templates configured for direct threads, Loomio lets you choose between a blank thread and those templates; otherwise it opens the direct thread form straight away. You can also open **People** on **All groups** and select **Direct thread** beside someone's name.
+
+The direct thread form places **Invite** at the top and omits the group selector so private messages cannot be posted to a group by mistake. Add people or email addresses to **Invite** to choose who can see and participate. You can still apply [tags](/en/user_manual/discussions/tags) and filter direct threads by tag.
 
 Direct discussions support the same comments, polls, and formatting tools as group discussions. They work well for private conversations or drafts when a subgroup is unnecessary.
 
-![A direct discussion form with no group selected and Ryan Tane in the Invite field](direct-discussion-example.png)
+![A direct thread form with Ryan Tane in the Invite field and no group selector](direct-discussion-example.png)
 
-Open **All groups** and select **Direct** on **Threads** (or select the direct count on the **Threads** card) to see your direct discussions. From there, select **New thread** to start a direct discussion. You can also open **People** on **All groups** and select **Direct thread** beside someone's name.
+To start a standalone direct poll, open **Polls** under **Direct** and select **New direct poll**. A direct poll is visible only to the people you invite. After creating it, use [Manage voters](/en/user_manual/polls/manage_voters) to invite people or email addresses.
 
-A direct poll is visible only to the people you invite. After creating it, use [Manage voters](/en/user_manual/polls/manage_voters) to invite people or email addresses.
-
-![The Direct filter on All groups showing direct discussions](direct-discussion-sidebar.png)
+![Direct in the sidebar showing direct threads](direct-discussion-sidebar.png)
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 

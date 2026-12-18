@@ -585,7 +585,7 @@ module Dev::Scenarios::AllHandsSailing
     case params[:view]
     when "thread" then redirect_to discussion_path(discussion)
     when "dashboard" then redirect_to "/dashboard"
-    else redirect_to "/dashboard/direct_discussions"
+    else redirect_to "/direct"
     end
   end
 

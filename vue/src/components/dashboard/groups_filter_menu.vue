@@ -8,8 +8,9 @@ import Session from '@/shared/services/session';
 import GroupAbility from '@/shared/abilities/group_ability';
 import { sidebarOpen } from '@/shared/services/sidebar_state';
 
-const { currentGroup } = defineProps({
-  currentGroup: { type: Object, default: null }
+const { currentGroup, isDirect = false } = defineProps({
+  currentGroup: { type: Object, default: null },
+  isDirect: { type: Boolean, default: false }
 });
 const { t } = useI18n();
 const route = useRoute();
@@ -22,7 +23,7 @@ const groups = computed(() => {
   if (typeof Session.user !== 'function' || !Session.user()) { return []; }
   return sortBy(Session.user().groups(), g => (g.fullName || g.name || '').toLowerCase());
 });
-const interactive = computed(() => !sidebarOpen.value && groups.value.length > 0);
+const interactive = computed(() => !sidebarOpen.value && (groups.value.length > 0 || Session.isSignedIn()));
 const canStartGroups = computed(() =>
   typeof GroupAbility.canCreate === 'function' && GroupAbility.canCreate()
 );
@@ -60,6 +61,11 @@ const dashboardRoute = computed(() => ({
   query: carriedQuery()
 }));
 
+const directRoute = computed(() => ({
+  path: currentSection.value === 'polls' ? '/direct/polls' : '/direct',
+  query: carriedQuery()
+}));
+
 function groupRoute(group) {
   const base = group.handle ? `/${group.handle}` : `/g/${group.key}`;
   const path = currentSection.value ? `${base}/${currentSection.value}` : base;
@@ -91,12 +97,17 @@ v-menu(v-if="interactive" v-model="open" :close-on-content-click="false")
       )
     v-list(density="compact" max-height="60vh")
       template(v-if="groups.length !== 1")
-        v-list-item.groups-filter-menu__all(slim :to="dashboardRoute" :active="!currentGroup" @click="open = false")
+        v-list-item.groups-filter-menu__all(slim :to="dashboardRoute" :active="!currentGroup && !isDirect" @click="open = false")
           template(v-slot:prepend)
             v-avatar(:size="22" color="transparent")
               common-icon(name="mdi-account-group" :size="18")
           v-list-item-title {{ t('dashboard_cards.all_groups') }}
-        v-divider.my-1
+      v-list-item.groups-filter-menu__direct(slim :to="directRoute" :active="isDirect" @click="open = false")
+        template(v-slot:prepend)
+          v-avatar(:size="22" color="transparent")
+            common-icon(name="mdi-email-outline" :size="18")
+        v-list-item-title {{ t('dashboard_cards.direct') }}
+      v-divider.my-1(v-if="filteredGroups.length > 0")
       v-list-item.groups-filter-menu__group(
         v-for="group in filteredGroups"
         :key="group.id"

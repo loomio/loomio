@@ -1,6 +1,6 @@
 <script setup>
 import { computed, onMounted, ref, watch } from 'vue';
-import { useRoute } from 'vue-router';
+import { useRoute, useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import EventBus from '@/shared/services/event_bus';
 import Records from '@/shared/services/records';
@@ -9,7 +9,21 @@ import GroupsFilterMenu from '@/components/dashboard/groups_filter_menu.vue';
 import DashboardWelcome from '@/components/dashboard/welcome.vue';
 
 const route = useRoute();
+const router = useRouter();
 const { t } = useI18n();
+
+watch(
+  () => [route.path, route.query.direct, route.query.t],
+  ([path, direct, tParam]) => {
+    if ((path === '/dashboard' || path === '/dashboard/') && (direct || tParam === 'direct')) {
+      const nextQuery = { ...route.query };
+      delete nextQuery.direct;
+      if (nextQuery.t === 'direct') { delete nextQuery.t; }
+      router.replace({ path: '/direct', query: nextQuery });
+    }
+  },
+  { immediate: true }
+);
 
 const hasNoGroups = computed(() => Session.isSignedIn() && Session.user().groups().length === 0);
 const isDefaultThreadsRoute = computed(() => (
@@ -17,7 +31,7 @@ const isDefaultThreadsRoute = computed(() => (
   !route.query.t && !route.query.direct && !route.query.unread && !route.query.q && !route.query.tag
 ));
 const hasCachedGuestTopics = computed(() => (
-  Records.topics.collection.find({ discardedAt: null, readerGuest: true }).length > 0
+  Records.topics.collection.find({ groupId: { $ne: null }, discardedAt: null, readerGuest: true }).length > 0
 ));
 
 const checkedServerTopics = ref(false);
@@ -43,7 +57,7 @@ watch(
       return;
     }
     checkedServerTopics.value = false;
-    Records.remote.get('topics', { offset: 0, limit: 25, filter: 'unlocked' })
+    Records.remote.get('topics', { offset: 0, limit: 25, filter: 'unlocked', exclude_direct: 1 })
       .then(data => {
         if (reqId !== topicCheckId) { return; }
         const total = data?.meta?.total ?? (data?.topics?.length || 0);

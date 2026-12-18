@@ -13,6 +13,7 @@ class TopicQuery
                       tags: [],
                       or_subgroups: true,
                       only_direct: false,
+                      exclude_direct: false,
                       only_unread: false,
                       topic_id: nil,
                       topic_ids: nil)
@@ -23,6 +24,7 @@ class TopicQuery
       tags: tags,
       or_subgroups: or_subgroups,
       only_direct: only_direct,
+      exclude_direct: exclude_direct,
       only_unread: only_unread,
       public_group_ids: nil,
       topic_id: topic_id,
@@ -37,8 +39,9 @@ class TopicQuery
                        tags: [],
                        or_subgroups: true,
                        only_direct: false,
+                       exclude_direct: false,
                        only_unread: false)
-    visible_scope(chain: chain, user: user, group_ids: group_ids, tags: tags, or_subgroups: or_subgroups, only_direct: only_direct, only_unread: only_unread, public_group_ids: public_group_ids.presence || group_ids)
+    visible_scope(chain: chain, user: user, group_ids: group_ids, tags: tags, or_subgroups: or_subgroups, only_direct: only_direct, exclude_direct: exclude_direct, only_unread: only_unread, public_group_ids: public_group_ids.presence || group_ids)
   end
 
   def self.visible_scope(chain:,
@@ -47,6 +50,7 @@ class TopicQuery
                          tags:,
                          or_subgroups:,
                          only_direct:,
+                         exclude_direct: false,
                          only_unread:,
                          public_group_ids:,
                          topic_id: nil,
@@ -125,6 +129,7 @@ class TopicQuery
       arm = arm.where(id: topic_ids) unless topic_ids.nil?
       arm = arm.where("topics.group_id IN (?)", group_ids) if group_ids.any?
       arm = arm.where("topics.group_id IS NULL")            if only_direct
+      arm = arm.where("topics.group_id IS NOT NULL")        if exclude_direct
       arm = arm.where("topics.tags @> ARRAY[?]::varchar[]", tags) if tags.any?
       if only_unread
         arm = arm
