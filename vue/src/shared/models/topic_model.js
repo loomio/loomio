@@ -44,6 +44,7 @@ export default class TopicModel extends BaseModel {
       recipientChatbotIds: [],
       recipientEmails: [],
       tags: [],
+      recentParticipantIds: [],
       hasTaggedReplies: false,
       selectedTopicItemIds: [],
       discardedAt: null,
@@ -78,6 +79,12 @@ export default class TopicModel extends BaseModel {
   }
 
   author() { return this.topicable().author(); }
+
+  recentParticipants() {
+    return (this.recentParticipantIds || [])
+      .map(id => Records.users.find(id))
+      .filter(Boolean);
+  }
 
   hasUnreadActivity() {
     return this.isUnread() && (this.unreadItemsCount() > 0);

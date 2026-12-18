@@ -37,6 +37,7 @@ class TopicSerializer < ApplicationSerializer
   has_one :discussion, serializer: DiscussionSerializer, root: :discussions
   has_one :poll, serializer: PollSerializer, root: :polls
   has_one :group, serializer: GroupSerializer, root: :groups
+  has_many :recent_participants, serializer: UserSerializer, root: :users, key: :recent_participant_ids
 
   def discussion
     cache_fetch(:discussions_by_id, object.topicable_id) { object.topicable }
@@ -60,6 +61,16 @@ class TopicSerializer < ApplicationSerializer
 
   def include_group?
     include_type?('group') && object.group_id.present?
+  end
+
+  def recent_participants
+    ids = cache_fetch(:recent_participant_ids_by_topic_id, object.id) || []
+    users_by_id = scope[:cache]&.scope&.fetch(:users_by_id, {}) || {}
+    ids.filter_map { |id| users_by_id[id] }
+  end
+
+  def include_recent_participants?
+    include_type?('user') && scope[:cache]&.scope&.key?(:recent_participant_ids_by_topic_id)
   end
 
   def replies_count

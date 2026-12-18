@@ -564,6 +564,48 @@ class RecordCacheTest < ActiveSupport::TestCase
     refute cache.scope.key?(:vote_weight_eligible_by_poll_id)
   end
 
+  test 'topic loader preloads recent participants ordered by latest non-stance activity' do
+    admin = users(:admin)
+    member = users(:member)
+    user = users(:user)
+    group = groups(:group)
+    group.add_member!(member) unless group.members_include?(member)
+    group.add_member!(user) unless group.members_include?(user)
+
+    discussion = DiscussionService.create(
+      params: { title: 'Recent participants test', group_id: group.id, description: 'Hello' },
+      actor: admin
+    )
+    topic = discussion.topic
+    CommentService.create(comment: Comment.new(body: 'First reply', parent: discussion), actor: member)
+    CommentService.create(comment: Comment.new(body: 'Second reply', parent: discussion), actor: user)
+    CommentService.create(comment: Comment.new(body: 'Admin follow-up', parent: discussion), actor: admin)
+
+    # Create an anonymous poll + stance with a reason to verify Stance items are excluded
+    anon_voter = User.create!(name: 'Secret Voter', email: 'secret-voter@example.com', email_verified: true)
+    group.add_member!(anon_voter)
+    anon_poll = PollService.create(
+      params: {
+        title: 'Secret vote', poll_type: 'proposal', anonymous: true, topic_id: topic.id,
+        poll_option_names: %w[agree disagree], closing_at: 2.days.from_now, notify_on_open: false
+      },
+      actor: admin
+    )
+    StanceService.create(
+      stance: Stance.new(poll: anon_poll, reason: 'Anonymous reason', stance_choices_attributes: [{ poll_option_id: anon_poll.poll_options.first.id, score: 1 }]),
+      actor: anon_voter
+    )
+
+    cache = RecordCache.for_collection([topic.reload], admin.id)
+    participant_ids = cache.scope[:recent_participant_ids_by_topic_id][topic.id]
+
+    assert_equal [admin.id, user.id, member.id], participant_ids
+    refute_includes participant_ids, anon_voter.id
+
+    serialized = TopicSerializer.new(topic, scope: { current_user_id: admin.id, cache: cache }).as_json
+    assert_equal [admin.id, user.id, member.id], serialized[:topic][:recent_participant_ids]
+  end
+
   private
 
   def build_weighted_cache_poll(voters: true)

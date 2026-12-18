@@ -291,7 +291,7 @@ watch(() => route.params.key, initGroup);
     v-alert.my-4(v-if="showAdminWarning" color="info" type="info" variant="tonal")
       span {{ t('memberships_page.only_one_admin') }}
 
-    .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
+    .d-flex.align-center.flex-wrap.ga-2.pb-3
       subgroups-filter-menu(:group="group" :selected="subgroupsFilter" @select="selectSubgroups")
       v-menu
         template(v-slot:activator="{ props }")
