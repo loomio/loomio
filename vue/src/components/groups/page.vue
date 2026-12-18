@@ -5,7 +5,8 @@ import { useI18n } from 'vue-i18n';
 import EventBus from '@/shared/services/event_bus';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
-import GroupsFilterMenu from '@/components/dashboard/groups_filter_menu.vue';
+import GroupsFilterMenu from '@/components/common/groups_filter_menu.vue';
+import GroupsCards from '@/components/groups/cards.vue';
 
 const route = useRoute();
 const router = useRouter();
@@ -106,7 +107,7 @@ v-main
       .my-4
         groups-filter-menu
           h1.text-headline-large(tabindex="-1" v-intersect="{handler: titleVisible}") {{ t('dashboard_cards.all_groups') }}
-      dashboard-cards
+      groups-cards
 
       .dashboard-page__panel
         router-view

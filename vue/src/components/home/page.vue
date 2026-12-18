@@ -4,7 +4,7 @@ import { useRouter } from 'vue-router';
 import EventBus from '@/shared/services/event_bus';
 import Session from '@/shared/services/session';
 import { useCurrentUserGroups } from '@/composables/useCurrentUserGroups';
-import DashboardWelcome from '@/components/dashboard/welcome.vue';
+import HomeWelcome from '@/components/home/welcome.vue';
 
 const router = useRouter();
 const { loadGroups } = useCurrentUserGroups();
@@ -49,5 +49,5 @@ onBeforeUnmount(() => {
 v-main
   v-container.home-page.max-width-1024.px-2.px-sm-4
     loading(v-if="checking")
-    dashboard-welcome(v-else)
+    home-welcome(v-else)
 </template>

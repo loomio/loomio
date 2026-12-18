@@ -24,8 +24,8 @@ vi.mock('@/shared/services/session', () => ({
 vi.mock('@/composables/useCurrentUserGroups', () => ({
   useCurrentUserGroups: () => ({ loadGroups: (...args) => mocks.loadGroups(...args) })
 }));
-vi.mock('@/components/dashboard/welcome.vue', () => ({
-  default: { name: 'DashboardWelcome', template: '<div class="dashboard-welcome" />' }
+vi.mock('@/components/home/welcome.vue', () => ({
+  default: { name: 'HomeWelcome', template: '<div class="dashboard-welcome" />' }
 }));
 
 import HomePage from '@/components/home/page.vue';
@@ -49,7 +49,7 @@ describe('home page', () => {
           VMain: { template: '<main><slot /></main>' },
           VContainer: { template: '<div><slot /></div>' },
           Loading: { template: '<div class="loading" />' },
-          DashboardWelcome: false
+          HomeWelcome: false
         }
       }
     });

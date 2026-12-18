@@ -51,7 +51,7 @@ vi.mock('@/composables/useCalendarSummary', () => ({
 }));
 
 import GroupCards from '@/components/group/cards.vue';
-import DashboardCards from '@/components/dashboard/cards.vue';
+import GroupsCards from '@/components/groups/cards.vue';
 
 const stubs = {
   VTooltip: { template: '<div><slot name="activator" :props="{}" /></div>' },
@@ -83,7 +83,7 @@ describe('group and dashboard calendar/tasks feature toggles', () => {
     mocks.groups = [
       { id: 1, activePollsCount: 0, calendarEnabled: false, tasksEnabled: false }
     ];
-    const wrapper = mount(DashboardCards, { global: { stubs } });
+    const wrapper = mount(GroupsCards, { global: { stubs } });
     expect(wrapper.find('.dashboard-cards__calendar').exists()).toBe(false);
     expect(wrapper.find('.dashboard-cards__tasks').exists()).toBe(false);
     expect(mocks.loadTasks).not.toHaveBeenCalled();
@@ -95,7 +95,7 @@ describe('group and dashboard calendar/tasks feature toggles', () => {
       { id: 1, activePollsCount: 0, calendarEnabled: false, tasksEnabled: false },
       { id: 2, activePollsCount: 0, calendarEnabled: true, tasksEnabled: true }
     ];
-    const wrapper = mount(DashboardCards, { global: { stubs } });
+    const wrapper = mount(GroupsCards, { global: { stubs } });
     expect(wrapper.find('.dashboard-cards__calendar').exists()).toBe(true);
     expect(wrapper.find('.dashboard-cards__tasks').exists()).toBe(true);
     expect(mocks.loadTasks).toHaveBeenCalledTimes(1);

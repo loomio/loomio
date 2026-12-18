@@ -19,7 +19,7 @@ vi.mock('@/shared/abilities/group_ability', () => ({default: {canUpdate: () => t
 vi.mock('@/shared/abilities/poll_ability', () => ({default: {canCreateInGroup: () => true}}));
 vi.mock('@/shared/services/flash', () => ({default: {serverError: vi.fn()}}));
 
-import GroupCalendar from '@/components/group/calendar_panel.vue';
+import CalendarPanel from '@/components/panels/calendar_panel.vue';
 
 describe('group calendar', () => {
   beforeEach(() => {
@@ -38,7 +38,7 @@ describe('group calendar', () => {
   });
 
   it('converts timed entries to the member timezone for the calendar UI', async () => {
-    const wrapper = shallowMount(GroupCalendar, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
+    const wrapper = shallowMount(CalendarPanel, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
     await flushPromises();
     expect(mocks.get).toHaveBeenCalledWith('groups/12/calendar', expect.objectContaining({start: expect.any(String), end: expect.any(String)}));
     const event = wrapper.find('.group-calendar-month__event');
@@ -53,7 +53,7 @@ describe('group calendar', () => {
 
   it('does not fetch calendar details for a reader without group membership', async () => {
     mocks.membersInclude.mockReturnValue(false);
-    const wrapper = shallowMount(GroupCalendar, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
+    const wrapper = shallowMount(CalendarPanel, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
     await flushPromises();
     expect(mocks.get).not.toHaveBeenCalled();
     expect(wrapper.find('.group-calendar-month').exists()).toBe(false);
@@ -61,7 +61,7 @@ describe('group calendar', () => {
   });
 
   it('fetches cross-group calendar entries in dashboard mode without requiring a group', async () => {
-    const wrapper = shallowMount(GroupCalendar, {props: {dashboard: true}});
+    const wrapper = shallowMount(CalendarPanel, {props: {scope: 'all_groups'}});
     await flushPromises();
     expect(mocks.findOrFetch).not.toHaveBeenCalled();
     expect(mocks.get).toHaveBeenCalledWith('groups/calendar', expect.objectContaining({start: expect.any(String), end: expect.any(String)}));
@@ -73,7 +73,7 @@ describe('group calendar', () => {
   it('opens a details dialog instead of navigating when clicking an external calendar event', async () => {
     mocks.get.mockResolvedValue({entries: [{id: 'ext-1', name: 'Board sync', kind: 'external', calendar_name: 'Board schedule',
       color: 'purple', location: 'Room B', start: '2026-10-30T00:00:00Z', end: '2026-10-30T01:00:00Z', timed: true}]});
-    const wrapper = shallowMount(GroupCalendar, {global: {stubs: {VCard: {template: '<div><slot /></div>'}, VDialog: {template: '<div><slot /></div>'}}}});
+    const wrapper = shallowMount(CalendarPanel, {global: {stubs: {VCard: {template: '<div><slot /></div>'}, VDialog: {template: '<div><slot /></div>'}}}});
     await flushPromises();
     const event = wrapper.find('.group-calendar-month__event');
     expect(event.attributes('style')).toContain('background-color: rgb(126, 87, 194)');
@@ -88,7 +88,7 @@ describe('group calendar', () => {
     mocks.get.mockResolvedValue({entries: [{id: 'poll-1', name: 'Move loomio.com to Hetzner in Germany', kind: 'closed_poll',
       group_name: 'Our Group', start: '2026-10-22T00:00:00Z', end: '2026-10-26T00:00:00Z', timed: true,
       url: 'https://www.loomio.com/p/hetzner'}]});
-    const wrapper = shallowMount(GroupCalendar, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
+    const wrapper = shallowMount(CalendarPanel, {global: {stubs: {VCard: {template: '<div><slot /></div>'}}}});
     await flushPromises();
     const segments = wrapper.findAll('.group-calendar-month__event');
     expect(segments).toHaveLength(2);
@@ -105,7 +105,7 @@ describe('group calendar', () => {
   });
 
   it('renders all 12 months in year view and marks days with events', async () => {
-    const wrapper = shallowMount(GroupCalendar, {global: {stubs: {
+    const wrapper = shallowMount(CalendarPanel, {global: {stubs: {
       VCard: {template: '<div><slot /></div>'},
       VTooltip: {template: '<div><slot name="activator" :props="{}" /></div>'}
     }}});

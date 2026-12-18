@@ -36,14 +36,14 @@ vi.mock('@/shared/services/records', () => ({
     }
   }
 }));
-vi.mock('@/components/dashboard/groups_filter_menu.vue', () => ({
+vi.mock('@/components/common/groups_filter_menu.vue', () => ({
   default: { name: 'GroupsFilterMenu', template: '<div><slot /></div>' }
 }));
-vi.mock('@/components/dashboard/welcome.vue', () => ({
-  default: { name: 'DashboardWelcome', template: '<div class="dashboard-welcome" />' }
+vi.mock('@/components/groups/cards.vue', () => ({
+  default: { name: 'GroupsCards', template: '<div class="dashboard-cards" />' }
 }));
 
-import DashboardPage from '@/components/dashboard/page.vue';
+import GroupsPage from '@/components/groups/page.vue';
 
 describe('dashboard welcome gating', () => {
   let wrapper;
@@ -60,16 +60,15 @@ describe('dashboard welcome gating', () => {
   afterEach(() => wrapper?.unmount());
 
   async function mountPage() {
-    wrapper = shallowMount(DashboardPage, {
+    wrapper = shallowMount(GroupsPage, {
       global: {
         directives: { intersect: () => {} },
         stubs: {
           VMain: { template: '<main><slot /></main>' },
           VContainer: { template: '<div><slot /></div>' },
-          DashboardCards: { template: '<div class="dashboard-cards" />' },
+          GroupsCards: false,
           RouterView: { template: '<div class="router-view" />' },
           Loading: { template: '<div class="loading" />' },
-          DashboardWelcome: false,
           GroupsFilterMenu: false
         }
       }
@@ -98,7 +97,7 @@ describe('dashboard welcome gating', () => {
     await mountPage();
 
     expect(mocks.remoteGet).not.toHaveBeenCalled();
-    expect(wrapper.find('.dashboard-welcome').exists()).toBe(false);
+    expect(mocks.replace).not.toHaveBeenCalled();
     expect(wrapper.find('.dashboard-page__panel').exists()).toBe(true);
   });
 
@@ -106,7 +105,7 @@ describe('dashboard welcome gating', () => {
     mocks.remoteGet.mockResolvedValue({ topics: [{ id: 9 }], meta: { total: 1 } });
     await mountPage();
 
-    expect(wrapper.find('.dashboard-welcome').exists()).toBe(false);
+    expect(mocks.replace).not.toHaveBeenCalled();
     expect(wrapper.find('.dashboard-page__panel').exists()).toBe(true);
   });
 
@@ -115,7 +114,7 @@ describe('dashboard welcome gating', () => {
     await mountPage();
 
     expect(mocks.remoteGet).not.toHaveBeenCalled();
-    expect(wrapper.find('.dashboard-welcome').exists()).toBe(false);
+    expect(mocks.replace).not.toHaveBeenCalled();
     expect(wrapper.find('.dashboard-page__panel').exists()).toBe(true);
   });
 
@@ -124,7 +123,7 @@ describe('dashboard welcome gating', () => {
     await mountPage();
 
     expect(mocks.remoteGet).not.toHaveBeenCalled();
-    expect(wrapper.find('.dashboard-welcome').exists()).toBe(false);
+    expect(mocks.replace).not.toHaveBeenCalled();
     expect(wrapper.find('.dashboard-page__panel').exists()).toBe(true);
 
     mocks.route.query = { unread: '1' };

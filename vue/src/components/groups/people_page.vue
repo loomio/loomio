@@ -8,6 +8,7 @@ import LmoUrlService from '@/shared/services/lmo_url_service';
 import Records from '@/shared/services/records';
 import UserModel from '@/shared/models/user_model';
 import { usePeopleSummary } from '@/composables/usePeopleSummary';
+import GroupsCards from '@/components/groups/cards.vue';
 
 const { embedded } = defineProps({
   embedded: { type: Boolean, default: false }
@@ -78,7 +79,7 @@ component(:is="embedded ? 'div' : 'v-main'")
   component(:is="embedded ? 'div' : 'v-container'" :class="embedded ? 'dashboard-people-page pt-2' : 'dashboard-people-page max-width-1024 px-2 px-sm-4'")
     template(v-if="!embedded")
       h1.text-headline-large.my-4(tabindex="-1" v-intersect="{handler: titleVisible}") {{ t('dashboard_page.dashboard') }}
-      dashboard-cards
+      groups-cards
 
     .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
       v-text-field.dashboard-people-page__search.flex-grow-1(

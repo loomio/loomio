@@ -14,6 +14,7 @@ import { taskRecordTitle } from '@/shared/helpers/task_record_title.mjs';
 import { useTasks } from '@/composables/useTasks';
 import TagsFilterMenu from '@/components/tags/filter_menu.vue';
 import SubgroupsFilterMenu from '@/components/group/subgroups_filter_menu.vue';
+import GroupsCards from '@/components/groups/cards.vue';
 
 const { embedded } = defineProps({
   embedded: { type: Boolean, default: false }
@@ -369,7 +370,7 @@ component(:is="embedded ? 'div' : 'v-main'")
   component(:is="embedded ? 'div' : 'v-container'" :class="embedded ? 'tasks-page pt-2' : 'dashboard-page max-width-1024 px-2 px-sm-4'")
     template(v-if="!embedded")
       h1.text-headline-large.my-4(tabindex="-1") {{ t('dashboard_cards.all_groups') }}
-      dashboard-cards
+      groups-cards
 
     .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-3
       subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="subgroupsFilter = $event")

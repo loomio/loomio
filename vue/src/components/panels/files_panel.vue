@@ -16,16 +16,22 @@ import SubgroupsFilterMenu from '@/components/group/subgroups_filter_menu.vue';
 import ListPagination from '@/components/common/list_pagination.vue';
 import { useFilesSummary } from '@/composables/useFilesSummary';
 
-const { dashboard } = defineProps({
-  dashboard: { type: Boolean, default: false }
+const { scope = 'group' } = defineProps({
+  scope: {
+    type: String,
+    default: 'group',
+    validator: value => ['group', 'all_groups'].includes(value)
+  }
 });
+
+const isAllGroups = computed(() => scope === 'all_groups');
 
 const route = useRoute();
 const router = useRouter();
 const { t } = useI18n();
 const { setFilesCount } = useFilesSummary();
 
-const group = computed(() => (dashboard ? null : Records.groups.fuzzyFind(route.params.key)));
+const group = computed(() => (isAllGroups.value ? null : Records.groups.fuzzyFind(route.params.key)));
 const searchQuery = ref(route.query.q || '');
 
 const subgroupsFilter = computed(() => {
