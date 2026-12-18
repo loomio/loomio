@@ -794,12 +794,7 @@ class PollService
   end
 
   def self.publish_topic_if_active(poll)
-    topic = poll.topic
-    scope = {exclude_types: ['group']}
-    MessageChannelService.publish_models([topic], group_id: topic.group_id, scope: scope) if topic.group_id
-    topic.guests.find_each do |user|
-      MessageChannelService.publish_models([topic], user_id: user.id, scope: scope)
-    end
+    MessageChannelService.publish_topic_model(poll.topic, exclude_types: ['group'])
   end
 
   def self.announce_poll_opened(poll)

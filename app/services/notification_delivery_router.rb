@@ -38,6 +38,19 @@ class NotificationDeliveryRouter
     class_for(notification.kind).new(notification)
   end
 
+  def self.routable?(notification)
+    return false if notification.deliveries_generated_at?
+    return false unless notification.subject
+    return false unless NotificationService.group_enabled?(notification.subject)
+
+    model = notification.subject_model
+    return false if model.nil?
+    return false if model.respond_to?(:discarded?) && model.discarded?
+    return false if notification.subject.is_a?(TopicItem) && notification.subject.topic&.discarded_at.present?
+
+    true
+  end
+
   def initialize(notification)
     @notification = notification
     @subject_model = notification.subject_model
@@ -52,8 +65,7 @@ class NotificationDeliveryRouter
   end
 
   def route!
-    return [] if notification.deliveries_generated_at?
-    return [] unless NotificationService.group_enabled?(notification.subject)
+    return [] unless self.class.routable?(notification)
 
     recipients = recipients_by_channel.transform_values(&:to_a)
     recipients["email"] = email_recipients_deliverable(recipients.fetch("email", []))
@@ -63,7 +75,7 @@ class NotificationDeliveryRouter
 
     Notification.transaction do
       notification.lock!
-      return [] if notification.deliveries_generated_at?
+      return [] unless self.class.routable?(notification)
 
       # The subject may have changed while routing waited for the notification
       # lock (for example, a reaction's emoji). Snapshot the committed version.

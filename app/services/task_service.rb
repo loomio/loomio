@@ -244,16 +244,11 @@ class TaskService
   def self.publish_record(record)
     topic = record.respond_to?(:topic) ? record.topic : nil
 
-    if record.group_id
-      MessageChannelService.publish_models([record], group_id: record.group.id)
-      MessageChannelService.publish_models([topic], group_id: record.group.id) if topic
-    end
-
     if topic
-      topic.guests.find_each do |user|
-        MessageChannelService.publish_models([record], user_id: user.id)
-        MessageChannelService.publish_models([topic], user_id: user.id)
-      end
+      MessageChannelService.publish_topic_model(record)
+      MessageChannelService.publish_topic_model(topic)
+    elsif record.group_id
+      MessageChannelService.publish_models([record], group_id: record.group_id)
     end
   end
   private_class_method :publish_record

@@ -48,22 +48,29 @@ class ReactionServiceTest < ActiveSupport::TestCase
     end
   end
 
-  test "publishes the reaction directly without creating an topic_item" do
-    publications = []
-
-    MessageChannelService.stub(:publish_models, ->(models, **options) { publications << [ models, options ] }) do
+  test "publishes the reaction asynchronously without creating a topic_item" do
+    MessageChannelService.stub(:publish_serialized_records, ->(*, **) { flunk "published synchronously in request" }) do
       assert_no_difference -> { TopicItem.where(kind: "reaction_created").count } do
-        assert_equal @reaction, ReactionService.update(
-          reaction: @reaction,
-          params: { reaction: "😃" },
-          actor: @user
-        )
+        assert_enqueued_with(job: PublishTopicModelWorker) do
+          assert_equal @reaction, ReactionService.update(
+            reaction: @reaction,
+            params: { reaction: "😃" },
+            actor: @user
+          )
+        end
       end
     end
 
-    assert publications.any? { |models, options| models == [ @reaction ] && options[:group_id] == @group.id }
-    recipient_ids = publications.filter_map { |models, options| options[:user_id] if models == [@reaction] }
+    publications = []
+    publish = ->(data, group_id: nil, user_id: nil, topic_id: nil) { publications << { data: data, group_id: group_id, user_id: user_id } }
+    MessageChannelService.stub(:publish_serialized_records, publish) do
+      PublishTopicModelWorker.perform_now("Reaction", @reaction.id)
+    end
+
+    assert publications.any? { |pub| pub[:group_id] == @group.id }
+    recipient_ids = publications.filter_map { |pub| pub[:user_id] }
     assert_equal users(:guest_quiet, :guest_normal, :guest_admin_normal, :guest_loud, :former_member_guest).map(&:id).sort, recipient_ids.sort
+    assert publications.all? { |pub| pub[:data].deep_stringify_keys.fetch("reactions").map { |r| r["id"] } == [@reaction.id] }
   end
 
   test "rolls back reaction creation when notification creation fails" do
@@ -217,10 +224,12 @@ class ReactionServiceTest < ActiveSupport::TestCase
     publications = []
 
     MessageChannelService.stub(:publish_models, ->(*args, **options) { publications << [ args, options ] }) do
-      assert_raises RuntimeError do
-        ReactionService.stub(:publish_notification, ->(*) { flunk "published a rolled back notification" }) do
-          NotificationDelivery.stub(:_update_record, ->(*) { raise "delivery refresh failed" }) do
-            ReactionService.update(reaction: reaction, params: { reaction: "👍" }, actor: @admin)
+      assert_no_enqueued_jobs(only: PublishTopicModelWorker) do
+        assert_raises RuntimeError do
+          ReactionService.stub(:publish_notification, ->(*) { flunk "published a rolled back notification" }) do
+            NotificationDelivery.stub(:_update_record, ->(*) { raise "delivery refresh failed" }) do
+              ReactionService.update(reaction: reaction, params: { reaction: "👍" }, actor: @admin)
+            end
           end
         end
       end
@@ -249,9 +258,11 @@ class ReactionServiceTest < ActiveSupport::TestCase
     publications = []
 
     MessageChannelService.stub(:publish_models, ->(*args, **options) { publications << [ args, options ] }) do
-      Reaction.transaction(requires_new: true) do
-        ReactionService.update(reaction: reaction, params: { reaction: "👍" }, actor: @admin)
-        raise ActiveRecord::Rollback
+      assert_no_enqueued_jobs(only: PublishTopicModelWorker) do
+        Reaction.transaction(requires_new: true) do
+          ReactionService.update(reaction: reaction, params: { reaction: "👍" }, actor: @admin)
+          raise ActiveRecord::Rollback
+        end
       end
     end
 
@@ -264,18 +275,23 @@ class ReactionServiceTest < ActiveSupport::TestCase
     comment = Comment.create!(parent: topics(:direct_topic).topicable, author: users(:guest_normal), body: "direct comment")
     reaction, notification = create_notified_reaction(reactable: comment, actor: users(:guest_loud))
 
-    publications = []
-    MessageChannelService.stub(:publish_models, ->(models, **options) { publications << [models, options] }) do
-      assert_no_difference [ -> { Notification.count }, -> { NotificationDelivery.count } ] do
+    assert_no_difference [ -> { Notification.count }, -> { NotificationDelivery.count } ] do
+      assert_enqueued_with(job: PublishTopicModelWorker, args: ["Reaction", reaction.id, { exclude_types: [] }]) do
         ReactionService.update(reaction: reaction, params: { reaction: "👍" }, actor: users(:guest_loud))
       end
     end
 
+    publications = []
+    publish = ->(data, group_id: nil, user_id: nil, topic_id: nil) { publications << { data: data, group_id: group_id, user_id: user_id } }
+    MessageChannelService.stub(:publish_serialized_records, publish) do
+      PublishTopicModelWorker.perform_now("Reaction", reaction.id)
+    end
+
     assert_equal "👍", notification.reload.translation_values["reaction"]
     assert_empty notification.notification_deliveries
-    reaction_publications = publications.select { |models, _options| models == [reaction] }
+    assert publications.none? { |pub| pub[:group_id] }
     assert_equal users(:guest_quiet, :guest_normal, :guest_admin_normal, :guest_loud).map(&:id).sort,
-                 reaction_publications.map { |_models, options| options.fetch(:user_id) }.sort
+                 publications.map { |pub| pub.fetch(:user_id) }.sort
   end
 
   test "revoked members cannot update an existing reaction notification" do

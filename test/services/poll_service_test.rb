@@ -341,19 +341,27 @@ class PollServiceTest < ActiveSupport::TestCase
     refute Notification.about(poll).exists?(kind: "poll_announced")
   end
 
-  test "publish_topic_if_active excludes group records from topic broadcasts" do
+  test "publish_topic_if_active queues topic broadcast excluding group records" do
     poll = create_poll
-    calls = []
+    publications = []
 
-    MessageChannelService.stub(:publish_models, ->(models, **options) { calls << [models, options] }) do
-      PollService.publish_topic_if_active(poll)
+    MessageChannelService.stub(:publish_serialized_records, ->(*, **) { flunk "published synchronously in request" }) do
+      assert_enqueued_with(job: PublishTopicModelWorker, args: ["Topic", poll.topic_id, { exclude_types: ["group"] }]) do
+        PollService.publish_topic_if_active(poll)
+      end
+    end
+
+    publish = ->(data, group_id: nil, user_id: nil, topic_id: nil) { publications << { data: data, group_id: group_id, user_id: user_id } }
+    MessageChannelService.stub(:publish_serialized_records, publish) do
+      PublishTopicModelWorker.perform_now("Topic", poll.topic_id, exclude_types: ["group"])
     end
 
     cache = RecordCache.for_collection([poll.topic], nil, ['group'])
 
-    assert_not_empty calls
-    assert calls.all? { |models, _options| models == [poll.topic] }
-    assert calls.all? { |_models, options| options[:scope] == {exclude_types: ['group']} }
+    assert_not_empty publications
+    assert publications.any? { |pub| pub[:group_id] == poll.group_id }
+    assert publications.all? { |pub| pub[:data].deep_stringify_keys.key?("topics") }
+    assert publications.none? { |pub| pub[:data].deep_stringify_keys.key?("groups") }
     assert_nil cache.scope[:groups_by_id]
     assert_nil cache.scope[:subscriptions_by_group_id]
   end
