@@ -136,8 +136,8 @@ class RecordCountRepairServiceTest < ActiveSupport::TestCase
     user = users(:user)
     user.update_column(:memberships_count, 999)
     connection = ActiveRecord::Base.connection
-    update = connection.method(:exec_update)
-    connection.stub(:exec_update, ->(*args) { update.call(*args); raise ActiveRecord::QueryCanceled, 'repair timed out' }) do
+    update = connection.method(:update)
+    connection.stub(:update, ->(*args) { update.call(*args); raise ActiveRecord::QueryCanceled, 'repair timed out' }) do
       stats = RecordCountRepairService.run(tables: ['users'], pause_seconds: 0).fetch('users')
       assert_equal stats[:checked], stats[:deferred]
       assert_equal 0, stats[:updated]

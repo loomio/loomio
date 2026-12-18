@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 class Api::V1::SubscriptionsController < ApplicationController
-  skip_before_action :verify_authenticity_token, only: :approve_email_invitations
+  skip_forgery_protection only: :approve_email_invitations
   before_action :verify_crm_token, only: :approve_email_invitations
 
   def approve_email_invitations

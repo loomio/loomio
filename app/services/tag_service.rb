@@ -245,16 +245,16 @@ class TagService
     end
     return if updates.empty?
 
-    bind = ActiveRecord::Relation::QueryAttribute.new('updates', updates.to_json, ActiveRecord::Type::String.new)
-    Tag.connection.exec_update(<<~SQL, 'Update tag usage', [bind])
+    sql = Arel.sql(<<~SQL, updates.to_json)
       UPDATE tags
       SET used_group_ids = ARRAY(
         SELECT value::integer
         FROM jsonb_array_elements_text(updates.used_group_ids) AS values(value)
       )
-      FROM jsonb_to_recordset($1::jsonb) AS updates(id integer, used_group_ids jsonb)
+      FROM jsonb_to_recordset(?::jsonb) AS updates(id integer, used_group_ids jsonb)
       WHERE tags.id = updates.id
     SQL
+    Tag.connection.update(sql, 'Update tag usage')
   end
 
   # Merge existing tags within the same group that only differ by whitespace

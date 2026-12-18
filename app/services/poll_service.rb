@@ -307,6 +307,8 @@ class PollService
 
   def self.create_stances(poll:, actor:, user_ids: [], emails: [], audience: nil, include_actor: false, bypass_inviter: false)
     poll.with_topic_lock do
+      next Stance.none if poll.anonymous?
+
       existing_voter_ids = Stance.latest.where(poll_id: poll.id).pluck(:participant_id)
 
       users = if bypass_inviter
@@ -332,19 +334,22 @@ class PollService
       users_new = users.where.not(id: reinvited_user_ids).to_a
       weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(users_new.map(&:id)) : {}
 
-      new_stances = users_new.map do |user|
-        Stance.new(
-          participant: user,
-          poll: poll,
-          inviter: actor,
+      now = Time.zone.now
+      rows = users_new.map do |user|
+        {
+          participant_id: user.id,
+          poll_id: poll.id,
+          inviter_id: actor&.id,
+          token: Stance.generate_unique_secure_token,
           weight: weights_by_user_id.fetch(user.id, 1),
           latest: true,
           reason_format: user.default_format,
-          created_at: Time.zone.now
-        )
+          created_at: now,
+          updated_at: now
+        }
       end
 
-      Stance.import(new_stances, on_duplicate_key_ignore: true)
+      Stance.insert_all(rows) if rows.any?
 
       # New stances are already latest, and reinvitations retain their revision
       # flags. Resetting every response here locks unrelated votes and can

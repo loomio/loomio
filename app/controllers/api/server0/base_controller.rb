@@ -1,5 +1,5 @@
 class Api::Server0::BaseController < Api::V1::SnorlaxBase
-  skip_before_action :verify_authenticity_token
+  skip_forgery_protection
   prepend_before_action :authenticate_api_key!
 
   rescue_from(ServerMembershipService::InvalidParameters) { |error| respond_with_standard_error(error, 400) }

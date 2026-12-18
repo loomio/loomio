@@ -2,7 +2,7 @@ module Api::User0::AuthenticatesApiKey
   extend ActiveSupport::Concern
 
   included do
-    skip_before_action :verify_authenticity_token
+    skip_forgery_protection
     prepend_before_action :authenticate_api_key!
   end
 
