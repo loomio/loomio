@@ -175,7 +175,8 @@ class TaskService
 
   def self.rewrite_legacy_due_dates!(today: Date.current)
     TASK_TARGETS.each do |model_class, field|
-      model_class.where("#{field} LIKE ?", "%data-due-on=%").find_each do |record|
+      column = model_class.arel_table[field]
+      model_class.where(column.matches("%data-due-on=%", nil, true)).find_each do |record|
         next if record.respond_to?(:discarded?) && record.discarded?
         next unless reminders_enabled?(record)
 
@@ -230,10 +231,11 @@ class TaskService
 
     TASK_TARGETS.each do |model_class, field|
       format_col = :"#{field}_format"
+      column = model_class.arel_table[field]
       ids = Task.where(record_type: model_class.name).distinct.pluck(:record_id)
-      ids |= model_class.where("#{field} LIKE ?", "%taskItem%").pluck(:id)
+      ids |= model_class.where(column.matches("%taskItem%", nil, true)).pluck(:id)
       if model_class.column_names.include?(format_col.to_s)
-        ids |= model_class.where(format_col => "md").where("#{field} ~ ?", MARKDOWN_TASK_SQL_PATTERN).pluck(:id)
+        ids |= model_class.where(format_col => "md").where(column.matches_regexp(MARKDOWN_TASK_SQL_PATTERN)).pluck(:id)
       end
       next if ids.empty?
 
