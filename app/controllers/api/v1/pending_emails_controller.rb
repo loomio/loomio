@@ -8,7 +8,13 @@ class Api::V1::PendingEmailsController < Api::V1::RestfulController
   def aliases
     raise CanCan::AccessDenied unless current_user.adminable_group_ids.include?(params[:group_id].to_i)
     aliases = MemberEmailAlias.where(group_id: params[:group_id])
-    render json: aliases, scope: default_scope, each_serializer: MemberEmailAliasSerializer, root: :aliases, meta: meta.merge({root: :aliases, total: collection_count})
+    render json: ActiveModel::ArraySerializer.new(
+      aliases,
+      scope: default_scope,
+      each_serializer: MemberEmailAliasSerializer,
+      root: :aliases,
+      meta: meta.merge(root: :aliases, total: collection_count)
+    ).as_json
   end
 
   def destroy_alias

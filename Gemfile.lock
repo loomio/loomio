@@ -1,12 +1,4 @@
 GIT
-  remote: https://github.com/loomio/active_model_serializers.git
-  revision: d8bb60a57dba0b3dfc5c13588b5816e352eeaa9a
-  branch: fix-frozen-string-literal-ruby3
-  specs:
-    active_model_serializers (0.8.4)
-      activemodel (>= 3.0)
-
-GIT
   remote: https://github.com/rails/rails.git
   revision: 5a161379f577ac92afe15306802734c3cc1868c9
   branch: main
@@ -737,7 +729,6 @@ DEPENDENCIES
   actionpack-action_caching
   actionpack-cloudflare
   actionpack-page_caching
-  active_model_serializers (~> 0.8.1)!
   activerecord-import (= 3.0.1)
   activestorage-hotcell-client
   aws-sdk-s3

@@ -6,7 +6,7 @@ class Webhook::Markdown::TopicItemSerializer < ActiveModel::Serializer
              :username
 
   def icon_url
-    (root_url(host: ENV['CANONICAL_HOST']).chomp('/') + (object.group.self_or_parent_logo_url(128) || ''))
+    (Rails.application.routes.url_helpers.root_url(host: ENV['CANONICAL_HOST']).chomp('/') + (object.group.self_or_parent_logo_url(128) || ''))
   end
 
   def attachments

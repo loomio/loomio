@@ -27,7 +27,12 @@ class Api::V1::AttachmentsController < Api::V1::RestfulController
     serializer = "#{record.class.to_s}Serializer".constantize
     root = record.class.to_s.pluralize.underscore
     self.collection = [record]
-    render json: resources_to_serialize, scope: default_scope, each_serializer: serializer, root: root
+    render json: ActiveModel::ArraySerializer.new(
+      resources_to_serialize,
+      scope: default_scope,
+      each_serializer: serializer,
+      root: root
+    ).as_json
   end
 
   def serializer_root
