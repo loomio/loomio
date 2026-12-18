@@ -1007,6 +1007,10 @@ es:
     recommended_poll_templates: Plantillas de encuesta recomendadas
     edit_discussion_context: Editar el contexto de la discusión
     tags_field_moved: Las etiquetas se han movido. Haz clic en el icono de etiqueta que se encuentra en la esquina superior derecha de la página del hilo, a la derecha del título de la discusión.
+    direct_thread_hint: Solo visible para ti y las personas que invites. No aparecerá en ningún grupo.
+    start_direct_thread: Iniciar hilo directo
+    new_direct_thread_title: Inicia un hilo directo
+    edit_direct_thread: Editar hilo directo
   announcement:
     send_discussion: Manda hilo
     send_group: Invita a gente a %{name}
@@ -2307,6 +2311,7 @@ es:
     no_threads_found_that_match_your_query_or_filters: No se encontraron hilos que coincidan con su consulta o filtros.
     no_threads_found_that_match_your_filters: No se encontraron hilos que coincidan con sus filtros.
     new_thread: Nuevo hilo
+    new_direct_thread: Nuevo hilo directo
   members_panel:
     bot: Bot
     no_results: No se han encontrado miembros
@@ -2355,6 +2360,7 @@ es:
     closed: 'Cerrado '
     need_vote: Se necesita votar
     no_polls: No se encontraron encuestas
+    new_direct_poll: Nueva encuesta directa
   group_files_panel:
     no_files: No se encontraron archivos
     filename: Nombre de archivo
@@ -3211,6 +3217,7 @@ es:
     these_are_templates: Éstas son las plantillas de discusión en tu grupo.
     start_a_new_discussion: Iniciar una nueva discusión
     browse_example_make_a_copy_hint: "<b>Haz clic en el icono de copiar</b> para crear una nueva plantilla de debate, utilizando el ejemplo como punto de partida."
+    start_a_direct_thread: Iniciar un hilo directo
   context_panel:
     thread_status:
       pinned: Esta discusión se ha fijado. Permanecerá en la parte superior de la lista de discusiones del grupo para todos los usuarios.

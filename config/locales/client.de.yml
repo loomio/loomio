@@ -1013,6 +1013,10 @@ de:
     recommended_poll_templates: Empfohlene Umfragevorlagen
     edit_discussion_context: Diskussionskontext bearbeiten
     tags_field_moved: Die Schlagwörter wurden verschoben. Klicken Sie auf das Schlagwortsymbol oben rechts auf der Threadseite, rechts neben dem Diskussionstitel.
+    direct_thread_hint: Nur für dich und die Personen sichtbar, die du einlädst. Erscheint in keiner Gruppe.
+    start_direct_thread: Direkten Thread starten
+    new_direct_thread_title: Direkten Thread starten
+    edit_direct_thread: Direkten Thread bearbeiten
   announcement:
     send_discussion: Diskussion teilen
     send_group: Personen zu %{name} einladen
@@ -2304,6 +2308,7 @@ de:
     no_threads_found_that_match_your_query_or_filters: Es wurden keine Threads gefunden, die Ihrer Suchanfrage oder Ihren Filtern entsprechen.
     no_threads_found_that_match_your_filters: Es wurden keine Threads gefunden, die Ihren Filtern entsprechen.
     new_thread: Neuer Thread
+    new_direct_thread: Neuer direkter Thread
   members_panel:
     bot: Bot
     no_results: Keine Mitglieder gefunden
@@ -2352,6 +2357,7 @@ de:
     closed: Geschlossen
     need_vote: Stimme ausstehend
     no_polls: 'Keine Umfragen gefunden '
+    new_direct_poll: Neue direkte Abstimmung
   group_files_panel:
     no_files: 'Keine Dateien gefunden '
     filename: Dateiname
@@ -3210,6 +3216,7 @@ de:
     these_are_templates: Dies sind die Diskussionsvorlagen in deiner Gruppe.
     start_a_new_discussion: Neue Diskussion starten
     browse_example_make_a_copy_hint: "<b>Klicke auf das Kopiersymbol</b>, um eine neue Diskussionsvorlage zu erstellen und das Beispiel als Ausgangspunkt zu verwenden"
+    start_a_direct_thread: Direkten Thread starten
   context_panel:
     thread_status:
       pinned: Diese Diskussion wurde angepinnt. Sie bleibt für alle Benutzer ganz oben in der Diskussionsliste der Gruppe.

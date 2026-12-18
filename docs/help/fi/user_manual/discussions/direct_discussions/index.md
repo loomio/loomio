@@ -1,15 +1,15 @@
 ---
 title: Suorat keskustelut
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: e78bf42d8c8f4cb6
+  introduction: 8fa6e622c5e07bf0
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 23a5ee7dcae06ae5
+  introduction: dd27d492a3cfdac2
   contacting-someone-via-a-direct-discussion: 159f3038047f762d
 title_source: ccfab058f1f7c146
 title_generated: be5bd9cd1da45f5b
@@ -21,17 +21,19 @@ title_generated: be5bd9cd1da45f5b
 
 Suora keskustelu on yksityinen ketju tiettyjen ihmisten kesken. Se ei kuulu mihinkään ryhmään, eikä kutsuttujen ihmisten tarvitse kuulua mihinkään Loomio-ryhmään.
 
-Valitse, kuka voi nähdä keskustelun ja osallistua siihen, lisäämällä ihmisiä tai sähköpostiosoitteita **Kutsu**-kenttään.
+Valitse sivupalkista **Suorat** (tai sivun yläreunan ryhmänvalitsimesta, kun sivupalkki on suljettu), niin näet suorat ketjusi ja suorat kyselysi. Suorat ketjut ja kyselyt pysyvät erillään **Kaikki ryhmät** -näkymästä, ja niillä on omat lukemattomien ja äänien laskurinsa.
 
-Suorissa keskusteluissa voit käyttää samoja kommentteja, kyselyjä ja muotoilutyökaluja kuin ryhmän keskusteluissa. Ne sopivat yksityisiin keskusteluihin tai luonnoksiin, kun alaryhmää ei tarvita.
+Aloita yksityinen keskustelu valitsemalla **Suorat**-näkymässä **Uusi suora ketju**. Jos jossakin ryhmässäsi on määritetty malleja suoria ketjuja varten, Loomio antaa sinun valita tyhjän ketjun ja kyseisten mallien välillä; muuten se avaa suoran ketjun lomakkeen suoraan. Voit myös avata **Kaikki ryhmät** -näkymässä **Ihmiset** ja valita henkilön nimen vierestä **Suora ketju**.
 
-![Suoran keskustelun lomake, jossa ryhmää ei ole valittu ja Kutsu-kentässä on Ryan Tane](direct-discussion-example.png)
+Suoran ketjun lomakkeessa **Kutsu**-kenttä on ylimpänä eikä ryhmänvalitsinta ole, jotta yksityisiä viestejä ei voi julkaista ryhmään vahingossa. Valitse, kuka voi nähdä ketjun ja osallistua siihen, lisäämällä ihmisiä tai sähköpostiosoitteita **Kutsu**-kenttään. Voit silti lisätä [tunnisteita](/en/user_manual/discussions/tags) ja suodattaa suoria ketjuja tunnisteen mukaan.
 
-Avaa **Kaikki ryhmät** ja valitse **Ketjut**-näkymässä **Suorat** (tai valitse suorien ketjujen lukumäärä **Ketjut**-kortista), niin näet suorat keskustelusi. Aloita suora keskustelu valitsemalla **Uusi ketju**. Voit myös avata **Kaikki ryhmät** -näkymässä **Ihmiset** ja valita henkilön nimen vierestä **Suora ketju**.
+Suorissa keskusteluissa voit käyttää samoja kommentteja, kyselyjä ja muotoilutyökaluja kuin ryhmän keskusteluissa. Ne sopivat hyvin yksityisiin keskusteluihin tai luonnoksiin, kun alaryhmää ei tarvita.
 
-Suora kysely näkyy vain kutsumillesi ihmisille. Kun olet luonut kyselyn, kutsu ihmisiä tai sähköpostiosoitteita [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters) -toiminnolla.
+![Suoran ketjun lomake, jossa Kutsu-kentässä on Ryan Tane eikä ryhmänvalitsinta ole](direct-discussion-example.png)
 
-![Kaikki ryhmät -näkymän Suorat-suodatin, joka näyttää suorat keskustelut](direct-discussion-sidebar.png)
+Aloita itsenäinen suora kysely avaamalla **Kyselyt** kohdassa **Suorat** ja valitsemalla **Uusi suora kysely**. Suora kysely näkyy vain kutsumillesi ihmisille. Kun olet luonut kyselyn, kutsu ihmisiä tai sähköpostiosoitteita [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters) -toiminnolla.
+
+![Sivupalkin Suorat-näkymä, joka näyttää suorat ketjut](direct-discussion-sidebar.png)
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 

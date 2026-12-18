@@ -1,6 +1,6 @@
 ---
 title: Iniciar una discusión
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 03c7279aa3bb4c8b
   new-discussion: 7164fb2ebb13d0f5
-  group: d32bd12581e698e4
+  group: 14beee04685b652e
   invite-and-notify: 6df3b60a8c9f4a10
   tags: e7f5653e5d6d794c
   title: 38f932464eb8b212
@@ -49,10 +49,10 @@ Loomio muestra las [plantillas de discusión](/en/user_manual/discussions/templa
 
 ### Grupo
 
-Comprueba que esté seleccionado el grupo o subgrupo adecuado. Cualquier persona de ese grupo puede ver la discusión. También puedes iniciar la discusión en otro grupo o como una [discusión directa](/en/user_manual/discussions/direct_discussions/) sin grupo.
+Comprueba que esté seleccionado el grupo o subgrupo adecuado. Cualquier persona de ese grupo puede ver la discusión. También puedes cambiar a otro grupo al que pertenezcas.
 
 >[!Tip]
->Si aún no quieres compartir una discusión con tu grupo, iníciala como una discusión directa. Puedes moverla a tu grupo más adelante.
+>Si aún no quieres compartir una discusión con tu grupo, inicia una [discusión directa](/en/user_manual/discussions/direct_discussions/) privada desde **Directos** en la barra lateral. Puedes moverla a tu grupo más adelante.
 
 <!-- translation-section: invite-and-notify -->
 

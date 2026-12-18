@@ -1004,6 +1004,10 @@ ja:
     recommended_poll_templates: 推奨される投票テンプレート
     edit_discussion_context: ディスカッションのコンテキストを編集する
     tags_field_moved: タグの位置が変わりました。スレッドページの右上、ディスカッションタイトルの右側にあるタグアイコンをクリックしてください。
+    direct_thread_hint: 自分と招待した人にのみ表示されます。どのグループにも表示されません。
+    start_direct_thread: ダイレクトスレッドを開始
+    new_direct_thread_title: ダイレクトスレッドを開始
+    edit_direct_thread: ダイレクトスレッドを編集
   announcement:
     send_discussion: スレッドの送信
     send_group: 他の人を %{name} に招待します
@@ -2272,6 +2276,7 @@ ja:
     no_threads_found_that_match_your_query_or_filters: 検索条件やフィルターに一致するスレッドは見つかりませんでした。
     no_threads_found_that_match_your_filters: フィルターに一致するスレッドは見つかりませんでした
     new_thread: 新しいスレッド
+    new_direct_thread: 新しいダイレクトスレッド
   members_panel:
     bot: ボット
     no_results: メンバーが見つかりませんでした
@@ -2320,6 +2325,7 @@ ja:
     closed: 議論終了
     need_vote: 投票が必要です
     no_polls: 投票が見つかりませんでした
+    new_direct_poll: 新しいダイレクトアンケート
   group_files_panel:
     no_files: ファイルが見つかりません
     filename: ファイル名
@@ -3174,6 +3180,7 @@ ja:
     these_are_templates: これらはグループ内のディスカッション テンプレートです。
     start_a_new_discussion: 新しいディスカッションを開始する
     browse_example_make_a_copy_hint: "<b>コピーアイコンをクリックすると</b>、例を参考に新しいディスカッションテンプレートを作成できます。"
+    start_a_direct_thread: ダイレクトスレッドを開始
   context_panel:
     thread_status:
       pinned: このディスカッションはピン留めされました。グループのディスカッションリストの一番上に、全ユーザーに表示されます。

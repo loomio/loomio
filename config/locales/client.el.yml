@@ -1005,6 +1005,10 @@ el:
     recommended_poll_templates: Προτεινόμενα πρότυπα δημοσκοπήσεων
     edit_discussion_context: Επεξεργασία περιβάλλοντος συζήτησης
     tags_field_moved: Οι ετικέτες έχουν μετακινηθεί. Κάντε κλικ στο εικονίδιο ετικέτας στην επάνω δεξιά γωνία της σελίδας του νήματος, στα δεξιά του τίτλου της συζήτησης.
+    direct_thread_hint: Ορατό μόνο σε εσάς και στα άτομα που προσκαλείτε. Δεν θα εμφανίζεται σε καμία ομάδα.
+    start_direct_thread: Ξεκινήστε άμεσο νήμα
+    new_direct_thread_title: Ξεκινήστε ένα άμεσο νήμα
+    edit_direct_thread: Επεξεργασία άμεσου νήματος
   announcement:
     send_discussion: Αποστολή νήματος
     send_group: Προσκαλέστε άτομα στο %{name}
@@ -2273,6 +2277,7 @@ el:
     no_threads_found_that_match_your_query_or_filters: Δεν βρέθηκαν θέματα που να ταιριάζουν με το ερώτημά σας ή τα φίλτρα σας
     no_threads_found_that_match_your_filters: Δεν βρέθηκαν θέματα που να ταιριάζουν με τα φίλτρα σας
     new_thread: Νέο νήμα
+    new_direct_thread: Νέο άμεσο νήμα
   members_panel:
     bot: Bot
     no_results: Δεν βρέθηκαν μέλη
@@ -2321,6 +2326,7 @@ el:
     closed: Έκλεισε
     need_vote: Χρειάζεται ψήφος
     no_polls: Δεν βρέθηκαν δημοσκοπήσεις
+    new_direct_poll: Νέα άμεση δημοσκόπηση
   group_files_panel:
     no_files: Δεν βρέθηκαν αρχεία
     filename: Ονομα αρχείου
@@ -3175,6 +3181,7 @@ el:
     these_are_templates: Αυτά είναι τα πρότυπα συζήτησης στην ομάδα σας.
     start_a_new_discussion: Έναρξη νέας συζήτησης
     browse_example_make_a_copy_hint: "<b>Κάντε κλικ στο εικονίδιο αντιγραφής</b> για να δημιουργήσετε ένα νέο πρότυπο συζήτησης, χρησιμοποιώντας το παράδειγμα ως σημείο εκκίνησης."
+    start_a_direct_thread: Ξεκινήστε ένα άμεσο νήμα
   context_panel:
     thread_status:
       pinned: Αυτή η συζήτηση έχει καρφιτσωθεί. Θα παραμείνει στην κορυφή της λίστας συζητήσεων της ομάδας για όλους τους χρήστες.

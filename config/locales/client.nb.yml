@@ -1072,6 +1072,7 @@ nb:
     start_direct_discussion_from_blank: Start en direkte diskusjon fra en tom mal
     default_to_direct_discussion: Sett gruppefeltet for diskusjoner til "Ingen (direkte diskusjon)" som standard
     default_to_direct_discussion_helptext: Bruk dette hvis du vil at folk skal starte direkte diskusjoner fra denne malen.
+    start_a_direct_thread: Start en direktetråd
   discussion_form:
     none_invite_only_discussion: Ingen (diskusjon kun for inviterte)
     none_direct_discussion: Ingen (direkte diskusjon)
@@ -1114,6 +1115,10 @@ nb:
     privacy_organisation: Tråden blir synlig for medlemmer av %{parent} og %{group}.
     fork_notice: En ny tråd opprettes med %{count} elementer fra %{title}
     notify_group: Varsle gruppen
+    direct_thread_hint: Bare synlig for deg og de du inviterer. Den vises ikke i noen gruppe.
+    start_direct_thread: Start direktetråd
+    new_direct_thread_title: Start en direktetråd
+    edit_direct_thread: Rediger direktetråd
   announcement:
     send_discussion: Send tråd
     send_group: Inviter folk til %{name}
@@ -2664,6 +2669,7 @@ nb:
     lets_start_a_discussion: La oss starte en diskusjon. Klikk på "Ny diskusjon" for å fortsette.
     new_discussion: Ny diskusjon
     new_thread: Ny tråd
+    new_direct_thread: Ny direktetråd
   members_panel:
     edit_vote_weights: Rediger stemmevekter
     vote_weights_are_defaults: Disse standardvektene gjelder for nye stemmer. Endringer her påvirker ikke stemmevekter som allerede er tildelt.
@@ -2712,6 +2718,7 @@ nb:
     closed: Lukkede
     need_vote: Trenger din stemme
     no_polls: Ingen avstemninger funnet
+    new_direct_poll: Ny direkte avstemning
   group_files_panel:
     no_files: Ingen filer funnet
     filename: Filnavn

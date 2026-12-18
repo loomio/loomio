@@ -1,15 +1,15 @@
 ---
 title: Közvetlen beszélgetések
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: e78bf42d8c8f4cb6
+  introduction: 8fa6e622c5e07bf0
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 1e75f679cbb3b8d3
+  introduction: 39fd9bb0dfe86dd1
   contacting-someone-via-a-direct-discussion: 0b05b5df4f1cef94
 title_source: ccfab058f1f7c146
 title_generated: fc6f5a73d24b3be3
@@ -21,17 +21,19 @@ title_generated: fc6f5a73d24b3be3
 
 A közvetlen beszélgetés egy meghatározott kör számára elérhető privát szál. Nem tartozik csoporthoz, és a meghívottaknak egyetlen Loomio-csoporthoz sem kell tartozniuk.
 
-Adj hozzá embereket vagy e-mail-címeket a **Meghív** mezőhöz annak meghatározásához, hogy ki láthatja a szálat és ki vehet részt benne.
+Válaszd ki a **Közvetlen** lehetőséget az oldalsávban (vagy az oldal tetején található csoportváltóban, ha az oldalsáv be van zárva) a közvetlen szálaid és közvetlen szavazásaid megtekintéséhez. A közvetlen szálak és szavazások elkülönülnek az **Összes csoport** nézettől, és saját olvasatlan- és szavazatszámlálóval rendelkeznek.
+
+A **Közvetlen** nézetben válaszd ki az **Új közvetlen szál** lehetőséget privát beszélgetés indításához. Ha bármelyik csoportodban vannak közvetlen szálakhoz beállított sablonok, a Loomio lehetővé teszi, hogy válassz egy üres szál és ezek a sablonok között; ellenkező esetben azonnal megnyitja a közvetlen szál űrlapját. Az **Összes csoport** nézetben az **Emberek** részt is megnyithatod, majd valakinek a neve mellett kiválaszthatod a **Közvetlen szál** lehetőséget.
+
+A közvetlen szál űrlapján a **Meghív** mező felül található, és nincs rajta csoportválasztó, így a privát üzeneteket nem lehet véletlenül csoportba küldeni. Adj hozzá embereket vagy e-mail-címeket a **Meghív** mezőhöz annak meghatározásához, hogy ki láthatja a szálat és ki vehet részt benne. Továbbra is használhatsz [címkéket](/en/user_manual/discussions/tags), és címke szerint szűrheted a közvetlen szálakat.
 
 A közvetlen beszélgetésekben ugyanazok a hozzászólások, szavazások és formázási eszközök használhatók, mint a csoportos beszélgetésekben. Jól használhatók privát beszélgetésekhez vagy vázlatokhoz, ha nincs szükség alcsoportra.
 
-![Közvetlen beszélgetés űrlapja kiválasztott csoport nélkül, Ryan Tane-nel a Meghív mezőben](direct-discussion-example.png)
+![Közvetlen szál űrlapja Ryan Tane-nel a Meghív mezőben, csoportválasztó nélkül](direct-discussion-example.png)
 
-Nyisd meg az **Összes csoport** nézetet, és a **Szálak** részen válaszd ki a **Közvetlen** szűrőt (vagy a **Szálak** kártyán válaszd ki a közvetlen szálak számát) a közvetlen beszélgetéseid megtekintéséhez. Innen válaszd ki az **Új szál** lehetőséget közvetlen beszélgetés indításához. Az **Összes csoport** nézetben az **Emberek** részt is megnyithatod, majd valakinek a neve mellett kiválaszthatod a **Közvetlen szál** lehetőséget.
+Önálló közvetlen szavazás indításához nyisd meg a **Szavazások** részt a **Közvetlen** nézetben, majd válaszd ki az **Új közvetlen szavazás** lehetőséget. A közvetlen szavazást csak azok láthatják, akiket meghívsz. A létrehozása után a [Szavazók kezelése](/en/user_manual/polls/manage_voters) lehetőséggel hívhatsz meg embereket vagy e-mail-címeket.
 
-A közvetlen szavazást csak azok láthatják, akiket meghívsz. A létrehozása után a [Szavazók kezelése](/en/user_manual/polls/manage_voters) lehetőséggel hívhatsz meg embereket vagy e-mail-címeket.
-
-![A Közvetlen szűrő az Összes csoport nézetben, a közvetlen beszélgetések listájával](direct-discussion-sidebar.png)
+![A Közvetlen nézet az oldalsávban, a közvetlen szálak listájával](direct-discussion-sidebar.png)
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 

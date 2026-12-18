@@ -3,8 +3,8 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  all-groups: 580fda3e4cc7311d
-  sidebar: 97c851c192c54755
+  all-groups: 1008ac0506fcdd1d
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
@@ -13,8 +13,8 @@ generated:
   introduction: 263800b669e3d50b
   group-page: db1e41f494d00915
   tabs: 3b290b62cab83a52
-  all-groups: a04a0a87b64efa4c
-  sidebar: f9f37c1eb8cb7073
+  all-groups: ef461cf1be578673
+  sidebar: d61a5f58605b3bb2
   user-settings: 792321343470bc93
   notifications: ac232e9848371511
   mobile-navigation: 34dca168c082f179
@@ -22,7 +22,7 @@ generated:
 title: Trumpa apžvalga
 title_source: c41a33370cd580dd
 title_generated: d881d0bfbdb17432
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -63,7 +63,7 @@ Naršymo kortelėse po grupės aprašymu rodoma:
 
 ## Visos grupės
 
-Šoninėje juostoje pasirink **Visos grupės**, kad matytum savo darbą visose grupėse, kurioms priklausai. Čia naudojamos tos pačios naršymo kortelės kaip grupės puslapyje: **Gijos** (įskaitant neskaitytas ir tiesiogines gijas), **Apklausos**, **Žmonės** (paieškomas žmonių, su kuriais priklausai toms pačioms grupėms, katalogas, rodantis, kas neseniai buvo prisijungęs), **Failai**, **Užduotys** ir **Žymės**.
+Šoninėje juostoje pasirink **Visos grupės**, kad matytum savo darbą visose grupėse, kurioms priklausai. Čia naudojamos tos pačios naršymo kortelės kaip grupės puslapyje: **Gijos**, **Apklausos**, **Žmonės** (paieškomas žmonių, su kuriais priklausai toms pačioms grupėms, katalogas, rodantis, kas neseniai buvo prisijungęs), **Failai**, **Užduotys** ir **Žymės**. Privačios [tiesioginės gijos](/en/user_manual/discussions/direct_discussions) ir tiesioginės apklausos yra atskirai šoninės juostos skiltyje **Tiesioginės**.
 
 ![„Visų grupių“ suvestinė, rodanti „All Hands Sailing Club“ ir jo pogrupių gijas](all_groups.png)
 
@@ -75,7 +75,7 @@ Atidaryk šoninę juostą meniu mygtuku (**☰**) viršutiniame kairiajame kampe
 
 ![Kairioji šoninė juosta su „Visos grupės“, „All Hands Sailing Club“ ir jo pogrupiais](sidebar.png)
 
-Naudok šoninę juostą, kad perjungtum tarp **Visos grupės**, savo grupių ir pogrupių bei sukurtum naują grupę arba pogrupį. Kai šoninė juosta uždaryta, pasirink grupės pavadinimą (arba **Visos grupės**) puslapio viršuje, kad perjungtum grupes arba sukurtum naują grupę. Šoninėje juostoje taip pat yra nuorodos į naudotojo vadovą ir pagalbą.
+Naudok šoninę juostą, kad perjungtum tarp **Visos grupės**, **Tiesioginės**, savo grupių ir pogrupių arba sukurtum naują grupę ar pogrupį. Kai šoninė juosta uždaryta, pasirink grupės pavadinimą (arba **Visos grupės** / **Tiesioginės**) puslapio viršuje, kad perjungtum erdves arba sukurtum naują grupę. Šoninėje juostoje taip pat yra nuorodos į naudotojo vadovą ir pagalbą.
 
 <!-- translation-section: user-settings -->
 

@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: d732652aa055d9a2
-  search-tips: 4ee584b355c69c25
-  filter-discussions: d68e5cb2864afa2c
+  search: c5f6bc08172cae59
+  search-tips: fd1452a31fa1b9e7
+  filter-discussions: 4c65bed5027fa32d
   category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 603fc0d7a1173eab
-  search: d36a90dc09f98d1f
-  search-tips: 361663f6be9ad2a6
-  filter-discussions: 8c5a58c376cb103c
+  search: '08636925915663b2'
+  search-tips: 7c55c524485a31b2
+  filter-discussions: 76dcfeae191d3fb4
   category-tags: a84f3fd0bf2e49a3
   unread-discussions: 682e1310d3519de5
   polls-awaiting-your-vote: 113057fda1d1b71d
@@ -20,7 +20,7 @@ generated:
 title: Find indhold
 title_source: 11acd4c6010fc176
 title_generated: 5d25c905b1fb463b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -37,13 +37,14 @@ Loomio giver dig flere måder at finde diskussioner og beslutninger på tværs a
 
 ## Søg
 
-Vælg ikonet **Søg** i filterlinjen på **Alle grupper**, på en gruppeside eller på en persons profilside for at søge direkte på siden uden at forlade den. Skriv et ord eller en frase — for eksempel **regatta** — for at se fremhævede resultater direkte i listen, og vælg **×** (eller tryk på Escape) for at lukke søgningen og vende tilbage til hele listen.
+Vælg ikonet **Søg** i filterlinjen på **Alle grupper**, **Direkte**, en gruppeside eller en persons profilside for at søge direkte på siden uden at forlade den. Skriv et ord eller en frase — for eksempel **regatta** — for at se fremhævede resultater direkte i listen, og vælg **×** (eller tryk på Escape) for at lukke søgningen og vende tilbage til hele listen.
 
 ![Søgeresultater direkte på siden, der fremhæver match for regatta på tværs af gruppetråde](search_strategy.png)
 
 Søgningen følger den side og de filtre, du allerede har åbne:
 
-- På **Alle grupper** omfatter søgningen alle grupper og direkte diskussioner, du har adgang til (eller kun **Direkte** tråde, når det filter er aktivt).
+- På **Alle grupper** omfatter søgningen alle grupper, du har adgang til.
+- På **Direkte** omfatter søgningen dine direkte tråde og direkte afstemninger.
 - På en gruppeside omfatter søgningen den pågældende gruppe og følger dit valg under **Undergrupper**.
 - På en persons profilside omfatter søgningen personens synlige aktivitet, tråde eller afstemninger og følger den valgte gruppe.
 
@@ -56,14 +57,14 @@ Søgning fra **Tråde** eller **Aktivitet** finder diskussionstitler, kontekst, 
 - Start med et eller to specifikke ord fra titlen eller indholdet.
 - Søgningen matcher begyndelsen af et ord, så en del af et ord som **regat** kan matche **regatta**.
 - Søgningen håndterer mindre stavefejl, når en søgning giver få resultater.
-- Kombiner søgningen med filtrene **Undergrupper**, **Direkte** eller **Tags**, der allerede findes i filterlinjen, eller brug menuen for indholdstype (**Alt indhold**, **Tråde**, **Kommentarer**, **Afstemninger**, **Stemmer**, **Konklusioner**), som vises under søgningen.
+- Kombiner søgningen med filtrene **Undergrupper** eller **Tags**, der allerede findes i filterlinjen, eller brug menuen for indholdstype (**Alt indhold**, **Tråde**, **Kommentarer**, **Afstemninger**, **Stemmer**, **Konklusioner**), som vises under søgningen.
 - Resultaterne sorteres som standard med **Nyeste** først. Brug sorteringsmenuen nederst i resultaterne til at skifte til **Bedste match** eller **Ældste**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Filtrer diskussioner
 
-På en gruppes side **Tråde** kan du filtrere tråde efter låsestatus, ulæst aktivitet, kategoritag eller undergruppe (vælg **Kun denne gruppe**, **Mine undergrupper** eller **Alle undergrupper**). På **Alle grupper** kan du også filtrere efter **Ulæst**, **Direkte** og kategoritag eller bruge **Søg** til at indsnævre listen.
+På en gruppes side **Tråde** kan du filtrere tråde efter låsestatus, ulæst aktivitet, kategoritag eller undergruppe (vælg **Kun denne gruppe**, **Mine undergrupper** eller **Alle undergrupper**). På **Alle grupper** og **Direkte** kan du filtrere efter låsestatus, **Ulæst** og kategoritag eller bruge **Søg** til at indsnævre listen.
 
 <!-- translation-section: category-tags -->
 

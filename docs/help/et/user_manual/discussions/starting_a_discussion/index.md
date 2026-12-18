@@ -2,7 +2,7 @@
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: cca659f74ff9709d
   new-discussion: ab12691550fa56a9
-  group: 220cf82069ac678d
+  group: 7c87068f54336876
   invite-and-notify: 87ce01f6a00286c4
   tags: 19f5f1c8774c7688
   title: c614b97c448112e1
@@ -18,7 +18,7 @@ generated:
 title: Alusta arutelu
 title_source: 7373febfac25054c
 title_generated: d0dbb9fe8b9f3e8a
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,10 +49,10 @@ Loomio näitab sinu grupi [arutelumalle](/en/user_manual/discussions/templates/)
 
 ### Grupp
 
-Kontrolli, et valitud oleks õige grupp või alamgrupp. Kõik selle grupi liikmed näevad arutelu. Võid alustada arutelu ka mõnes teises grupis või [otsearuteluna](/en/user_manual/discussions/direct_discussions/) ilma grupita.
+Kontrolli, et valitud oleks õige grupp või alamgrupp. Kõik selle grupi liikmed näevad arutelu. Võid valida ka mõne teise grupi, kuhu sa kuulud.
 
 >[!Tip]
->Kui sa ei ole veel valmis arutelu oma grupiga jagama, alusta seda otsearuteluna. Saad selle hiljem oma gruppi teisaldada.
+>Kui sa ei ole veel valmis arutelu oma grupiga jagama, alusta privaatset [otsearutelu](/en/user_manual/discussions/direct_discussions/) külgriba jaotisest **Otselõimed**. Saad selle hiljem oma gruppi teisaldada.
 
 <!-- translation-section: invite-and-notify -->
 

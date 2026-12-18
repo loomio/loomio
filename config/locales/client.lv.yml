@@ -1072,6 +1072,7 @@ lv:
     start_direct_discussion_from_blank: Sākt tiešo diskusiju no tukšas veidnes
     default_to_direct_discussion: Pēc noklusējuma iestatīt diskusijas grupas lauku uz "Nav (tiešā diskusija)"
     default_to_direct_discussion_helptext: Izmanto šo, ja vēlies, lai ar šo veidni tiktu sāktas tiešās diskusijas.
+    start_a_direct_thread: Sākt tiešo pavedienu
   discussion_form:
     none_invite_only_discussion: Nav (diskusija tikai uzaicinātajiem)
     none_direct_discussion: Nav (tiešā diskusija)
@@ -1114,6 +1115,10 @@ lv:
     privacy_organisation: Pavediens būs redzams %{parent} un %{group} dalībniekiem.
     fork_notice: Tiks izveidots jauns pavediens ar %{count} vienumiem no %{title}
     notify_group: Paziņot grupai
+    direct_thread_hint: Redzams tikai tev un uzaicinātajiem cilvēkiem. Tas neparādīsies nevienā grupā.
+    start_direct_thread: Sākt tiešo pavedienu
+    new_direct_thread_title: Sākt tiešo pavedienu
+    edit_direct_thread: Rediģēt tiešo pavedienu
   announcement:
     send_discussion: Nosūtīt pavedienu
     send_group: Ielūgt cilvēkus uz %{name}
@@ -2664,6 +2669,7 @@ lv:
     lets_start_a_discussion: Sāksim diskusiju. Noklikšķini uz "Jauna diskusija", lai turpinātu.
     new_discussion: Jauna diskusija
     new_thread: Jauns pavediens
+    new_direct_thread: Jauns tiešais pavediens
   members_panel:
     edit_vote_weights: Rediģēt balsu svarus
     vote_weights_are_defaults: Šie noklusējuma balsu svari attiecas uz jaunām balsīm. Izmaiņas šeit neietekmē jau piešķirtos balsu svarus.
@@ -2712,6 +2718,7 @@ lv:
     closed: Slēgtas
     need_vote: Jābalso
     no_polls: Aptaujas nav atrastas
+    new_direct_poll: Jauna tiešā aptauja
   group_files_panel:
     no_files: Faili nav atrasti
     filename: Faila nosaukums

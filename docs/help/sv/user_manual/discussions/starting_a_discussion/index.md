@@ -2,7 +2,7 @@
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: c17f89a8e2e5caa5
   new-discussion: 2028bc73793b2852
-  group: d7198e4c9cd3569a
+  group: 2c26785318011e61
   invite-and-notify: 8f0b647b05d824d9
   tags: 11f2e890777345c2
   title: b50b976d8fb186c6
@@ -18,7 +18,7 @@ generated:
 title: Starta en diskussion
 title_source: 7373febfac25054c
 title_generated: c93b7828323ee1f7
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,10 +49,10 @@ Loomio visar din grupps [diskussionsmallar](/en/user_manual/discussions/template
 
 ### Grupp
 
-Kontrollera att rätt grupp eller undergrupp är vald. Alla i den gruppen kan se diskussionen. Du kan också starta diskussionen i en annan grupp eller som en [direkt diskussion](/en/user_manual/discussions/direct_discussions/) utan någon grupp.
+Kontrollera att rätt grupp eller undergrupp är vald. Alla i den gruppen kan se diskussionen. Du kan också byta till en annan grupp som du tillhör.
 
 >[!Tip]
->Om du inte är redo att dela en diskussion med din grupp kan du starta den som en direkt diskussion. Du kan flytta den till din grupp senare.
+>Om du inte är redo att dela en diskussion med din grupp kan du starta en privat [direkt diskussion](/en/user_manual/discussions/direct_discussions/) från **Direkt** i sidofältet. Du kan flytta den till din grupp senare.
 
 <!-- translation-section: invite-and-notify -->
 

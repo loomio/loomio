@@ -2,7 +2,7 @@
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 07e866605e212772
   new-discussion: 3945ad0f8bec2308
-  group: b9b6e329a9628a31
+  group: a0abcbd17e43931f
   invite-and-notify: 82dff34021d4c510
   tags: 9c4c033dddc589f5
   title: bb4af598d0431399
@@ -18,7 +18,7 @@ generated:
 title: Zahájit diskusi
 title_source: 7373febfac25054c
 title_generated: 98633db2e4cf2a31
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,10 +49,10 @@ Loomio zobrazí [šablony diskusí](/en/user_manual/discussions/templates/) tvé
 
 ### Skupina
 
-Zkontroluj, že je vybraná správná skupina nebo podskupina. Diskusi uvidí všichni v této skupině. Diskusi můžeš zahájit také v jiné skupině nebo jako [přímou diskusi](/en/user_manual/discussions/direct_discussions/) bez skupiny.
+Zkontroluj, že je vybraná správná skupina nebo podskupina. Diskusi uvidí všichni v této skupině. Můžeš také přepnout na jinou skupinu, do které patříš.
 
 >[!Tip]
->Pokud diskusi zatím nechceš sdílet se svou skupinou, zahaj ji jako přímou diskusi. Později ji můžeš přesunout do své skupiny.
+>Pokud diskusi zatím nechceš sdílet se svou skupinou, zahaj soukromou [přímou diskusi](/en/user_manual/discussions/direct_discussions/) z **Přímých vláken** v postranním panelu. Později ji můžeš přesunout do své skupiny.
 
 <!-- translation-section: invite-and-notify -->
 

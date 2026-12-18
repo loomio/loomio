@@ -3,8 +3,8 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  all-groups: 580fda3e4cc7311d
-  sidebar: 97c851c192c54755
+  all-groups: 1008ac0506fcdd1d
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
@@ -13,8 +13,8 @@ generated:
   introduction: a99f55f9942dfb27
   group-page: 74f198789796d9aa
   tabs: 71e756ffcb72a36a
-  all-groups: c6b9aca7ae0d46b6
-  sidebar: f5b8354cc5b70de5
+  all-groups: b13fe464a01a714b
+  sidebar: 51a9294717f85f5c
   user-settings: 28ea9c4185549777
   notifications: 2f243e143382de9c
   mobile-navigation: f1596ca606251b87
@@ -22,7 +22,7 @@ generated:
 title: Visita ràpida
 title_source: c41a33370cd580dd
 title_generated: ccd923474c825c0a
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -63,7 +63,7 @@ Consulta [Trobar contingut](/en/user_manual/overview/finding-content) per obteni
 
 ## Tots els grups
 
-Tria **Tots els grups** a la barra lateral per veure la teva feina en tots els grups als quals pertanys. Fa servir les mateixes targetes de navegació que la pàgina d'un grup, amb **Fils** (inclosos els fils no llegits i els fils directes), **Enquestes**, **Persones** (un directori amb cerca de les persones amb qui comparteixes grups, que mostra qui s'ha connectat recentment), **FItxers**, **Tasques** i **Adreces d'interès**.
+Tria **Tots els grups** a la barra lateral per veure la teva feina en tots els grups als quals pertanys. Fa servir les mateixes targetes de navegació que la pàgina d'un grup, amb **Fils**, **Enquestes**, **Persones** (un directori amb cerca de les persones amb qui comparteixes grups, que mostra qui s'ha connectat recentment), **FItxers**, **Tasques** i **Adreces d'interès**. Els [fils directes](/en/user_manual/discussions/direct_discussions) privats i les enquestes directes es troben per separat a **Directes** a la barra lateral.
 
 ![Tauler de Tots els grups que mostra els fils d'All Hands Sailing Club i els seus subgrups](all_groups.png)
 
@@ -75,7 +75,7 @@ Obre la barra lateral amb el botó de menú (**☰**) de la part superior esquer
 
 ![Barra lateral esquerra amb Tots els grups, All Hands Sailing Club i els seus subgrups](sidebar.png)
 
-Fes servir la barra lateral per canviar entre **Tots els grups**, els teus grups i subgrups, i per crear un grup o subgrup nou. Quan la barra lateral estigui tancada, tria el nom del grup (o **Tots els grups**) a la part superior de la pàgina per canviar de grup o crear-ne un de nou. La barra lateral també té enllaços al manual d'usuari i al suport.
+Fes servir la barra lateral per canviar entre **Tots els grups**, **Directes** i els teus grups i subgrups, o per crear un grup o subgrup nou. Quan la barra lateral estigui tancada, tria el nom del grup (o **Tots els grups** / **Directes**) a la part superior de la pàgina per canviar d'espai o crear un grup nou. La barra lateral també té enllaços al manual d'usuari i al suport.
 
 <!-- translation-section: user-settings -->
 

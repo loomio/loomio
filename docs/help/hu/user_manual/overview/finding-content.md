@@ -1,24 +1,24 @@
 ---
 title: Tartalom keresése
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: d732652aa055d9a2
-  search-tips: 4ee584b355c69c25
-  filter-discussions: d68e5cb2864afa2c
+  search: c5f6bc08172cae59
+  search-tips: fd1452a31fa1b9e7
+  filter-discussions: 4c65bed5027fa32d
   category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 61f73c522a97cf27
-  search: ea821c46af014f15
-  search-tips: 0ea268e421797c4a
-  filter-discussions: ccc3671d4b2e44cf
+  search: c56163f4f2dd9143
+  search-tips: 7000f190e07c1ca0
+  filter-discussions: 75d63cfebdcdb917
   category-tags: f90add3216d508d0
   unread-discussions: e7b0d5ba64438c16
   polls-awaiting-your-vote: f15e64049994c4ee
@@ -37,13 +37,14 @@ A Loomio többféle lehetőséget kínál arra, hogy megtaláld a csoportjaid be
 
 ## Keresés
 
-Válaszd ki a **Keresés** ikont az **Összes csoport** oldalon, bármely csoport oldalán vagy egy személy profiloldalán található szűrősávban, hogy az oldal elhagyása nélkül kereshess. Írj be egy szót vagy kifejezést — például **regatta** —, és a találatok közvetlenül a listában, kiemelve jelennek meg. Válaszd ki a **×** jelet (vagy nyomd meg az Escape billentyűt) a keresés bezárásához és a teljes listához való visszatéréshez.
+Válaszd ki a **Keresés** ikont az **Összes csoport** oldalon, a **Közvetlen** oldalon, bármely csoport oldalán vagy egy személy profiloldalán található szűrősávban, hogy az oldal elhagyása nélkül kereshess. Írj be egy szót vagy kifejezést — például **regatta** —, és a találatok közvetlenül a listában, kiemelve jelennek meg. Válaszd ki a **×** jelet (vagy nyomd meg az Escape billentyűt) a keresés bezárásához és a teljes listához való visszatéréshez.
 
 ![Oldalon belüli keresési találatok, amelyek kiemelik a regatta szóra adott egyezéseket a csoport szálai között](search_strategy.png)
 
 A keresés az aktuális oldalhoz és a már kiválasztott szűrőkhöz igazodik:
 
-- Az **Összes csoport** oldalon a keresés minden olyan csoportra és közvetlen beszélgetésre kiterjed, amelyhez hozzáférsz (vagy csak a **Közvetlen** szálakra, ha ez a szűrő aktív).
+- Az **Összes csoport** oldalon a keresés minden olyan csoportra kiterjed, amelyhez hozzáférsz.
+- A **Közvetlen** oldalon a keresés a közvetlen szálaidra és a közvetlen szavazásaidra terjed ki.
 - Egy csoport oldalán a keresés az adott csoportra terjed ki, és figyelembe veszi az **Alcsoportok** szűrőben kiválasztott beállítást.
 - Egy személy profiloldalán a keresés az illető látható tevékenységére, szálaira vagy szavazásaira terjed ki, és figyelembe veszi a kiválasztott csoportot.
 
@@ -56,14 +57,14 @@ A **Szálak** vagy a **Tevékenység** nézetben indított kereséssel megtalál
 - Kezdj egy-két konkrét szóval a címből vagy a tartalomból.
 - A keresés a szavak elejét is felismeri, így például a **regat** szórészletre keresve a **regatta** szót is megtalálhatod.
 - Ha egy keresés kevés találatot ad, a keresés a kisebb elírásokat is kezeli.
-- Kombináld a keresést a szűrősávban már elérhető **Alcsoportok**, **Közvetlen** vagy **Címkék** szűrőkkel, vagy használd a keresés közben megjelenő tartalomtípus-menüt (**Minden tartalom**, **Szálak**, **Hozzászólások**, **Szavazások**, **Szavazatok**, **Következtetések**).
+- Kombináld a keresést a szűrősávban már elérhető **Alcsoportok** vagy **Címkék** szűrőkkel, vagy használd a keresés közben megjelenő tartalomtípus-menüt (**Minden tartalom**, **Szálak**, **Hozzászólások**, **Szavazások**, **Szavazatok**, **Következtetések**).
 - Alapértelmezés szerint a találatok a **Legújabb** szerinti sorrendben jelennek meg. A találatok alján található rendezési menüben válts a **Legjobb találat** vagy a **Legrégebbi** szerinti rendezésre.
 
 <!-- translation-section: filter-discussions -->
 
 ## Beszélgetések szűrése
 
-Egy csoport **Szálak** oldalán zárolási állapot, olvasatlan tevékenység, kategóriacímke vagy alcsoport szerint szűrheted a szálakat (a **Csak ez a csoport**, **Az alcsoportjaim** vagy **Összes alcsoport** lehetőséget választva). Az **Összes csoport** oldalon az **Olvasatlan**, a **Közvetlen** és a kategóriacímke szerinti szűrést is használhatod, vagy a **Keresés** segítségével szűkítheted a listát.
+Egy csoport **Szálak** oldalán zárolási állapot, olvasatlan tevékenység, kategóriacímke vagy alcsoport szerint szűrheted a szálakat (a **Csak ez a csoport**, **Az alcsoportjaim** vagy **Összes alcsoport** lehetőséget választva). Az **Összes csoport** és a **Közvetlen** oldalon zárolási állapot, **Olvasatlan** és kategóriacímke szerint szűrhetsz, vagy a **Keresés** segítségével szűkítheted a listát.
 
 <!-- translation-section: category-tags -->
 

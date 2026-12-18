@@ -1,6 +1,6 @@
 ---
 title: Начать обсуждение
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 8e6870217555ce7e
   new-discussion: 6427034a8e71dac3
-  group: 3534c974aef424fc
+  group: a0a513e01ad41211
   invite-and-notify: 0b2ad15ec95fc9d3
   tags: 3ba77e8baee46173
   title: 721fa447e08a331b
@@ -49,10 +49,10 @@ Loomio покажет [шаблоны обсуждений](/en/user_manual/disc
 
 ### Группа
 
-Проверьте, что выбрана нужная группа или подгруппа. Все участники этой группы могут видеть обсуждение. Вы также можете начать обсуждение в другой группе или создать [прямое обсуждение](/en/user_manual/discussions/direct_discussions/) без группы.
+Проверьте, что выбрана нужная группа или подгруппа. Все участники этой группы могут видеть обсуждение. Вы также можете переключиться на другую группу, в которой состоите.
 
 >[!Tip]
->Если вы пока не готовы показать обсуждение вашей группе, создайте прямое обсуждение. Позже вы сможете перенести его в вашу группу.
+>Если вы пока не готовы показать обсуждение вашей группе, начните приватное [прямое обсуждение](/en/user_manual/discussions/direct_discussions/) в разделе **Личные** на боковой панели. Позже вы сможете перенести его в вашу группу.
 
 <!-- translation-section: invite-and-notify -->
 

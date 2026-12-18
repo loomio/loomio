@@ -1,6 +1,6 @@
 ---
 title: Pikakierros
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,22 +9,22 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  sidebar: 97c851c192c54755
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: 580fda3e4cc7311d
+  all-groups: 1008ac0506fcdd1d
 generated:
   introduction: 358f6ecdaa26bd11
   group-page: e14892f5eaa80fd9
   tabs: 23b335bd5bfefee1
-  sidebar: 9cc87c3d1fa79cc9
+  sidebar: b7c77dbda7c88d4d
   user-settings: 51e0a190d7c14efa
   notifications: 943a5e4bf5859ae5
   what-to-do-next: '0652697dff629d8d'
   mobile-navigation: 57256992eca6b576
-  all-groups: 037e4e28f4ba1e2f
+  all-groups: 4b6d8dc3813d6452
 title_source: c41a33370cd580dd
 title_generated: fa2ae81ceb5a86cf
 needs_review:
@@ -65,7 +65,7 @@ Katso [Sisällön löytäminen](/en/user_manual/overview/finding-content), jos t
 
 ## Kaikki ryhmät
 
-Valitse sivupalkista **Kaikki ryhmät**, niin näet työsi kaikissa ryhmissä, joihin kuulut. Näkymässä on samat navigointikortit kuin ryhmän sivulla: **Ketjut** (myös lukemattomat ja suorat ketjut), **Kyselyt**, **Ihmiset** (hakemisto ihmisistä, joiden kanssa kuulut samoihin ryhmiin; voit hakea ihmisiä ja nähdä, ketkä olivat äskettäin paikalla), **Tiedostot**, **Tehtävät** ja **Kirjanmerkit**.
+Valitse sivupalkista **Kaikki ryhmät**, niin näet työsi kaikissa ryhmissä, joihin kuulut. Näkymässä on samat navigointikortit kuin ryhmän sivulla: **Ketjut**, **Kyselyt**, **Ihmiset** (hakemisto ihmisistä, joiden kanssa kuulut samoihin ryhmiin; voit hakea ihmisiä ja nähdä, ketkä olivat äskettäin paikalla), **Tiedostot**, **Tehtävät** ja **Kirjanmerkit**. Yksityiset [suorat ketjut](/en/user_manual/discussions/direct_discussions) ja suorat kyselyt löytyvät erikseen sivupalkin **Suorat**-kohdasta.
 
 ![Kaikki ryhmät -yleiskatsaus, jossa näkyvät All Hands Sailing Clubin ja sen alaryhmien ketjut](all_groups.png)
 
@@ -77,7 +77,7 @@ Avaa sivupalkki valikkopainikkeella (**☰**), joka on tietokoneella vasemmassa 
 
 ![Vasen sivupalkki, jossa näkyvät Kaikki ryhmät, All Hands Sailing Club ja sen alaryhmät](sidebar.png)
 
-Sivupalkista voit siirtyä **Kaikki ryhmät** -näkymän, ryhmiesi ja alaryhmiesi välillä sekä luoda uuden ryhmän tai alaryhmän. Kun sivupalkki on suljettu, valitse sivun yläreunasta ryhmän nimi tai **Kaikki ryhmät**, niin voit vaihtaa ryhmää tai luoda uuden ryhmän. Sivupalkissa on myös linkit käyttöoppaaseen ja tukeen.
+Sivupalkista voit siirtyä **Kaikki ryhmät**- ja **Suorat**-näkymien, ryhmiesi ja alaryhmiesi välillä tai luoda uuden ryhmän tai alaryhmän. Kun sivupalkki on suljettu, valitse sivun yläreunasta ryhmän nimi (tai **Kaikki ryhmät** / **Suorat**), niin voit vaihtaa näkymää tai luoda uuden ryhmän. Sivupalkissa on myös linkit käyttöoppaaseen ja tukeen.
 
 <!-- translation-section: user-settings -->
 

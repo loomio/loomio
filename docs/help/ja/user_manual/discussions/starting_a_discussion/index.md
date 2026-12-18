@@ -1,6 +1,6 @@
 ---
 title: 議論を始める
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: b0894de4cb3a9ec7
   new-discussion: ec0f6e6a2bcac4aa
-  group: 5f06a00e1480596a
+  group: a8a03dcee2863c12
   invite-and-notify: 77eee97bad36b8ba
   tags: 73ccbe5ef9c45b43
   title: '08f86dc2b1aeeb21'
@@ -51,10 +51,10 @@ Loomioでディスカッションを始める手順は、メールを送る手�
 
 ### グループ
 
-適切なグループまたはサブグループが選択されているか確認します。そのグループの全メンバーがディスカッションを閲覧できます。別のグループで始めたり、グループに属さない[ダイレクトディスカッション](/en/user_manual/discussions/direct_discussions/)として始めたりすることもできます。
+適切なグループまたはサブグループが選択されているか確認します。そのグループの全メンバーがディスカッションを閲覧できます。所属している別のグループに切り替えることもできます。
 
 >[!Tip]
->まだグループにディスカッションを共有する準備ができていない場合は、ダイレクトディスカッションとして始めます。後からグループに移動できます。
+>まだグループにディスカッションを共有する準備ができていない場合は、サイドバーの**ダイレクト**から非公開の[ダイレクトディスカッション](/en/user_manual/discussions/direct_discussions/)を始めます。後からグループに移動できます。
 
 <!-- translation-section: invite-and-notify -->
 

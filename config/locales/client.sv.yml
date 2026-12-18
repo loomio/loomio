@@ -1005,6 +1005,10 @@ sv:
     recommended_poll_templates: Rekommenderade omröstningsmallar
     edit_discussion_context: Redigera diskussionskontext
     tags_field_moved: Taggarna har flyttats. Klicka på taggikonen i det övre högra hörnet av trådsidan, till höger om diskussionsrubriken.
+    direct_thread_hint: Syns bara för dig och dem du bjuder in. Den visas inte i någon grupp.
+    start_direct_thread: Starta direkt tråd
+    new_direct_thread_title: Starta en direkt tråd
+    edit_direct_thread: Redigera direkt tråd
   announcement:
     send_discussion: Skicka tråd
     send_group: Bjud in personer till %{name}
@@ -2281,6 +2285,7 @@ sv:
     no_threads_found_that_match_your_query_or_filters: Inga trådar hittades som matchar din sökfråga eller dina filter
     no_threads_found_that_match_your_filters: Inga trådar hittades som matchar dina filter
     new_thread: Ny tråd
+    new_direct_thread: Ny direkt tråd
   members_panel:
     bot: Bot
     no_results: Inga medlemmar hittades
@@ -2329,6 +2334,7 @@ sv:
     closed: Stängd
     need_vote: Behöver rösta
     no_polls: Inga omröstningar hittades
+    new_direct_poll: Ny direkt omröstning
   group_files_panel:
     no_files: Inga filer funna
     filename: Filnamn
@@ -3183,6 +3189,7 @@ sv:
     these_are_templates: Det här är diskussionsmallarna i er grupp.
     start_a_new_discussion: Starta en ny diskussion
     browse_example_make_a_copy_hint: "<b>Klicka på kopieringsikonen</b> för att skapa en ny diskussionsmall med exemplet som utgångspunkt."
+    start_a_direct_thread: Starta en direkt tråd
   context_panel:
     thread_status:
       pinned: Den här diskussionen har fästs. Den kommer att finnas kvar högst upp i gruppens diskussionslista för alla användare.

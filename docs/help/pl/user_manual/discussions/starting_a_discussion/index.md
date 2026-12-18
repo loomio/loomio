@@ -2,7 +2,7 @@
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 85d88cb0c866a629
   new-discussion: e0682212ac8e268a
-  group: 0b31c94d55822794
+  group: 1d092c6bed2898c2
   invite-and-notify: d278aaec6287c4e3
   tags: c7f8e3446bf73f70
   title: 9c7a11386996c6ad
@@ -18,7 +18,7 @@ generated:
 title: Rozpocznij dyskusję
 title_source: 7373febfac25054c
 title_generated: 0c926cf75c2164a0
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,10 +49,10 @@ Loomio wyświetli [szablony dyskusji](/en/user_manual/discussions/templates/) tw
 
 ### Grupa
 
-Sprawdź, czy wybrana jest właściwa grupa lub podgrupa. Każdy członek tej grupy może zobaczyć dyskusję. Możesz też rozpocząć dyskusję w innej grupie lub jako [dyskusję bezpośrednią](/en/user_manual/discussions/direct_discussions/) bez przypisania do grupy.
+Sprawdź, czy wybrana jest właściwa grupa lub podgrupa. Każdy członek tej grupy może zobaczyć dyskusję. Możesz też przełączyć się na inną grupę, do której należysz.
 
 >[!Tip]
->Jeśli nie chcesz jeszcze udostępniać dyskusji swojej grupie, rozpocznij ją jako dyskusję bezpośrednią. Później możesz przenieść ją do swojej grupy.
+>Jeśli nie chcesz jeszcze udostępniać dyskusji swojej grupie, rozpocznij prywatną [dyskusję bezpośrednią](/en/user_manual/discussions/direct_discussions/) w sekcji **Bezpośrednie** na pasku bocznym. Później możesz przenieść ją do swojej grupy.
 
 <!-- translation-section: invite-and-notify -->
 

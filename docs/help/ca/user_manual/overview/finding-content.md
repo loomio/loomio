@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: d732652aa055d9a2
-  search-tips: 4ee584b355c69c25
-  filter-discussions: d68e5cb2864afa2c
+  search: c5f6bc08172cae59
+  search-tips: fd1452a31fa1b9e7
+  filter-discussions: 4c65bed5027fa32d
   category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 9373836f66f527b8
-  search: bed0b780fbce6319
-  search-tips: 292b9a3852c922ca
-  filter-discussions: efdbc1128836db00
+  search: 898497ba50798ae4
+  search-tips: aac2601dc6adef8e
+  filter-discussions: 78792b0b8d6d9898
   category-tags: 99a024483ab39e6e
   unread-discussions: d8fdb3208ed6f9ce
   polls-awaiting-your-vote: 93f165188862c615
@@ -20,7 +20,7 @@ generated:
 title: Trobar contingut
 title_source: 11acd4c6010fc176
 title_generated: 619c28d1494b0587
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -37,13 +37,14 @@ Loomio ofereix diverses maneres de trobar discussions i decisions als teus grups
 
 ## Cerca
 
-Selecciona la icona de **Cerca** a la barra de filtres de **Tots els grups**, de qualsevol pàgina de grup o de la pàgina de perfil d'una persona per cercar sense sortir de la pàgina. Escriu una paraula o una frase — com ara **regata** — per veure els resultats ressaltats directament a la llista, i selecciona **×** (o prem Escape) per tancar la cerca i tornar a la llista completa.
+Selecciona la icona de **Cerca** a la barra de filtres de **Tots els grups**, **Directes**, qualsevol pàgina de grup o la pàgina de perfil d'una persona per cercar sense sortir de la pàgina. Escriu una paraula o una frase — com ara **regata** — per veure els resultats ressaltats directament a la llista, i selecciona **×** (o prem Escape) per tancar la cerca i tornar a la llista completa.
 
 ![Resultats de cerca en línia que ressalten les coincidències de regata als fils del grup](search_strategy.png)
 
 La cerca segueix la pàgina i els filtres que ja tens oberts:
 
-- A **Tots els grups**, la cerca inclou tots els grups i les discussions directes als quals tens accés (o només els fils **Directes** quan aquest filtre està actiu).
+- A **Tots els grups**, la cerca inclou tots els grups als quals tens accés.
+- A **Directes**, la cerca inclou els teus fils directes i enquestes directes.
 - A la pàgina d'un grup, la cerca inclou aquest grup i respecta la teva selecció de **Subgrups**.
 - A la pàgina de perfil d'una persona, la cerca inclou l'activitat, els fils o les enquestes visibles d'aquesta persona i respecta el grup seleccionat.
 
@@ -56,14 +57,14 @@ La cerca des de **Fils** o **Activitat** troba títols de discussions, context, 
 - Comença amb una o dues paraules concretes del títol o del contingut.
 - La cerca coincideix amb el començament d'una paraula, de manera que una paraula parcial com **regat** pot trobar **regata**.
 - La cerca té en compte petits errors ortogràfics quan una consulta retorna pocs resultats.
-- Combina la cerca amb els filtres de **Subgrups**, **Directes** o **Etiquetes** que ja hi ha a la barra de filtres, o fes servir el menú de tipus de contingut (**Tot el contingut**, **Fils**, **Comentaris**, **Enquestes**, **Vots**, **Resultats**) que apareix durant la cerca.
+- Combina la cerca amb els filtres de **Subgrups** o **Etiquetes** que ja hi ha a la barra de filtres, o fes servir el menú de tipus de contingut (**Tot el contingut**, **Fils**, **Comentaris**, **Enquestes**, **Vots**, **Resultats**) que apareix durant la cerca.
 - Per defecte, els resultats s'ordenen amb els **Més recents** primer. Fes servir el menú d'ordenació a la part inferior dels resultats per canviar a **Millor coincidència** o **Més antics**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Filtrar discussions
 
-A la pàgina de **Fils** d'un grup, pots filtrar els fils per estat de bloqueig, activitat no llegida, etiqueta de categoria o subgrup (triant **Només aquest grup**, **Els meus subgrups** o **Tots els subgrups**). A **Tots els grups**, també pots filtrar per **No llegit**, **Directes** i etiqueta de categoria, o fer servir **Cerca** per reduir la llista.
+A la pàgina de **Fils** d'un grup, pots filtrar els fils per estat de bloqueig, activitat no llegida, etiqueta de categoria o subgrup (triant **Només aquest grup**, **Els meus subgrups** o **Tots els subgrups**). A **Tots els grups** i a **Directes**, pots filtrar per estat de bloqueig, **No llegit** i etiqueta de categoria, o fer servir **Cerca** per reduir la llista.
 
 <!-- translation-section: category-tags -->
 

@@ -1005,6 +1005,10 @@ da:
     recommended_poll_templates: Anbefalede skabeloner til afstemninger
     edit_discussion_context: Rediger diskussionskontekst
     tags_field_moved: Tags er flyttet. Klik på tag-ikonet i øverste højre hjørne af trådsiden, til højre for diskussionstitlen.
+    direct_thread_hint: Kun synlig for dig og dem, du inviterer. Den vises ikke i nogen gruppe.
+    start_direct_thread: Start direkte tråd
+    new_direct_thread_title: Start en direkte tråd
+    edit_direct_thread: Rediger direkte tråd
   announcement:
     send_discussion: Send tråd
     send_group: Inviter folk til %{name}
@@ -2285,6 +2289,7 @@ da:
     no_threads_found_that_match_your_query_or_filters: Der blev ikke fundet nogen tråde, der matcher din forespørgsel eller dine filtre
     no_threads_found_that_match_your_filters: Der blev ikke fundet nogen tråde, der matcher dine filtre
     new_thread: Ny tråd
+    new_direct_thread: Ny direkte tråd
   members_panel:
     bot: Bot
     no_results: Ingen medlemmer fundet
@@ -2333,6 +2338,7 @@ da:
     closed: Lukket
     need_vote: Skal stemme
     no_polls: Ingen meningsmålinger fundet
+    new_direct_poll: Ny direkte afstemning
   group_files_panel:
     no_files: Ingen filer fundet
     filename: Filnavn
@@ -3187,6 +3193,7 @@ da:
     these_are_templates: Dette er diskussionsskabelonerne i jeres gruppe.
     start_a_new_discussion: Start en ny diskussion
     browse_example_make_a_copy_hint: "<b>Klik på kopieringsikonet</b> for at oprette en ny diskussionsskabelon med eksemplet som udgangspunkt."
+    start_a_direct_thread: Start en direkte tråd
   context_panel:
     thread_status:
       pinned: Denne diskussion er blevet fastgjort. Den vil forblive øverst på gruppens liste over diskussioner for alle brugere.

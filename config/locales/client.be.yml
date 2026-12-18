@@ -1018,6 +1018,7 @@ be:
     start_direct_discussion_from_blank: Пачаць прамую дыскусію з пустога шаблону
     default_to_direct_discussion: Поле дыскусійнай групы па змаўчанні — «Няма (непасрэднае абмеркаванне)»
     default_to_direct_discussion_helptext: Выкарыстоўвайце гэта, калі хочаце, каб людзі пачыналі непасрэдныя абмеркаванні з гэтага шаблону.
+    start_a_direct_thread: Пачаць прамую тэму
   discussion_form:
     none_invite_only_discussion: Няма (абмеркаванне толькі па запрашэннях)
     none_direct_discussion: Няма (прамое абмеркаванне)
@@ -1060,6 +1061,10 @@ be:
     privacy_organisation: Тэма будзе бачная ўдзельнікам %{parent} і ўдзельнікам %{group}.
     fork_notice: Будзе створана новая тэма з %{count} элементамі ад %{title}
     notify_group: Паведаміць групу
+    direct_thread_hint: Бачна толькі вам і людзям, якіх вы запросіце. Яна не з'явіцца ні ў адной групе.
+    start_direct_thread: Пачаць прамую тэму
+    new_direct_thread_title: Пачаць прамую тэму
+    edit_direct_thread: Рэдагаваць прамую тэму
   announcement:
     send_discussion: Адправіць тэму
     send_group: Запрасіць людзей у %{name}
@@ -2407,6 +2412,7 @@ be:
     lets_start_a_discussion: Давайце пачнем абмеркаванне. Націсніце «Новае абмеркаванне», каб працягнуць.
     new_discussion: Новая дыскусія
     new_thread: Новая тэма
+    new_direct_thread: Новая прамая тэма
   members_panel:
     email_rejected: Электронны ліст адхілены
     email_rejected_meaning: Электронны ліст, адпраўлены на гэты адрас, быў адхілены або пазначаны як спам. Больш электронныя лісты на гэты адрас адпраўляцца не будуць.
@@ -2455,6 +2461,7 @@ be:
     closed: Закрыта
     need_vote: Патрэбны голас
     no_polls: Апытанняў не знойдзена
+    new_direct_poll: Новае прамое апытанне
   group_files_panel:
     no_files: Файлы не знойдзены
     filename: Імя файла

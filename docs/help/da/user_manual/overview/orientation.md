@@ -3,8 +3,8 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  all-groups: 580fda3e4cc7311d
-  sidebar: 97c851c192c54755
+  all-groups: 1008ac0506fcdd1d
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
@@ -13,8 +13,8 @@ generated:
   introduction: 1c6d6f10a5229a06
   group-page: b4f93f376c16819b
   tabs: 6b12be6ab1a9f1d0
-  all-groups: 915cf2a53c68678e
-  sidebar: 0c852de6ef3d81cb
+  all-groups: 7ade1a7884520bb0
+  sidebar: 746e4959b4c0cd60
   user-settings: 837a5d2ac9c336ec
   notifications: 88c05c3e20dc9115
   mobile-navigation: 18197c115b94db10
@@ -22,7 +22,7 @@ generated:
 title: Hurtig rundvisning
 title_source: c41a33370cd580dd
 title_generated: aa867125ba8211c1
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -63,7 +63,7 @@ Se [Find indhold](/en/user_manual/overview/finding-content) for hjælp til søgn
 
 ## Alle grupper
 
-Vælg **Alle grupper** i sidepanelet for at se dit arbejde på tværs af alle de grupper, du tilhører. Her bruges de samme navigationskort som på en gruppeside med **Tråde** (herunder ulæste og direkte tråde), **Afstemninger**, **Personer** (en søgbar oversigt over personer, du deler grupper med, som viser, hvem der for nylig var online), **Filer**, **Opgaver** og **Bogmærker**.
+Vælg **Alle grupper** i sidepanelet for at se dit arbejde på tværs af alle de grupper, du tilhører. Her bruges de samme navigationskort som på en gruppeside med **Tråde**, **Afstemninger**, **Personer** (en søgbar oversigt over personer, du deler grupper med, som viser, hvem der for nylig var online), **Filer**, **Opgaver** og **Bogmærker**. Private [direkte tråde](/en/user_manual/discussions/direct_discussions) og direkte afstemninger ligger separat under **Direkte** i sidepanelet.
 
 ![Oversigten Alle grupper, der viser tråde på tværs af All Hands Sailing Club og dens undergrupper](all_groups.png)
 
@@ -75,7 +75,7 @@ Vælg **Alle grupper** i sidepanelet for at se dit arbejde på tværs af alle de
 
 ![Venstre sidepanel med Alle grupper, All Hands Sailing Club og dens undergrupper](sidebar.png)
 
-Brug sidepanelet til at skifte mellem **Alle grupper**, dine grupper og undergrupper og til at starte en ny gruppe eller undergruppe. Når sidepanelet er lukket, skal du vælge gruppens navn (eller **Alle grupper**) øverst på siden for at skifte gruppe eller starte en ny gruppe. Sidepanelet linker også til brugervejledningen og support.
+Brug sidepanelet til at skifte mellem **Alle grupper**, **Direkte** samt dine grupper og undergrupper, eller til at starte en ny gruppe eller undergruppe. Når sidepanelet er lukket, skal du vælge gruppens navn (eller **Alle grupper** / **Direkte**) øverst på siden for at skifte område eller starte en ny gruppe. Sidepanelet linker også til brugervejledningen og support.
 
 <!-- translation-section: user-settings -->
 

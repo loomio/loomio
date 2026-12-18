@@ -2,7 +2,7 @@
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 5e4a138a338087bd
   new-discussion: 5c1110eeb7633922
-  group: de335e64543bcdd3
+  group: e114940301a10fe9
   invite-and-notify: 37fac00a39303fae
   tags: 63a6572aa886406e
   title: 0173ef8699169e91
@@ -18,7 +18,7 @@ generated:
 title: Start en diskusjon
 title_source: 7373febfac25054c
 title_generated: ca44da240fad3d3b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,10 +49,10 @@ Loomio viser gruppens [diskusjonsmaler](/en/user_manual/discussions/templates/).
 
 ### Gruppe
 
-Sjekk at riktig gruppe eller undergruppe er valgt. Alle i gruppen kan se diskusjonen. Du kan også starte diskusjonen i en annen gruppe eller som en [direkte diskusjon](/en/user_manual/discussions/direct_discussions/) uten en gruppe.
+Sjekk at riktig gruppe eller undergruppe er valgt. Alle i gruppen kan se diskusjonen. Du kan også bytte til en annen gruppe du tilhører.
 
 >[!Tip]
->Hvis du ikke er klar til å dele en diskusjon med gruppen din, kan du starte den som en direkte diskusjon. Du kan flytte den til gruppen senere.
+>Hvis du ikke er klar til å dele en diskusjon med gruppen din, start en privat [direkte diskusjon](/en/user_manual/discussions/direct_discussions/) fra **Direkte** i sidefeltet. Du kan flytte den til gruppen senere.
 
 <!-- translation-section: invite-and-notify -->
 

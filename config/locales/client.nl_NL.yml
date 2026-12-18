@@ -1007,6 +1007,10 @@ nl_NL:
     recommended_poll_templates: Aanbevolen enquêtesjablonen
     edit_discussion_context: Discussiecontext bewerken
     tags_field_moved: De tags zijn verplaatst. Klik op het tag-icoon in de rechterbovenhoek van de discussiepagina, rechts van de titel van de discussie.
+    direct_thread_hint: Alleen zichtbaar voor jou en de mensen die je uitnodigt. Deze verschijnt niet in een groep.
+    start_direct_thread: Start directe thread
+    new_direct_thread_title: Start een directe thread
+    edit_direct_thread: Directe thread bewerken
   announcement:
     send_discussion: Thread verzenden
     send_group: Nodig mensen uit voor %{name}
@@ -2296,6 +2300,7 @@ nl_NL:
     no_threads_found_that_match_your_query_or_filters: Er zijn geen threads gevonden die overeenkomen met uw zoekopdracht of filters.
     no_threads_found_that_match_your_filters: Er zijn geen threads gevonden die overeenkomen met uw filters.
     new_thread: Nieuwe thread
+    new_direct_thread: Nieuwe directe thread
   members_panel:
     bot: Bot
     no_results: Geen leden gevonden
@@ -2344,6 +2349,7 @@ nl_NL:
     closed: Gesloten
     need_vote: Stem nodig
     no_polls: Geen peilingen gevonden
+    new_direct_poll: Nieuwe directe peiling
   group_files_panel:
     no_files: Geen bestanden gevonden
     filename: Bestandsnaam
@@ -3202,6 +3208,7 @@ nl_NL:
     these_are_templates: Dit zijn de discussiesjablonen in jullie groep.
     start_a_new_discussion: Start een nieuwe discussie
     browse_example_make_a_copy_hint: "<b>Klik op het kopieerpictogram</b> om een nieuw discussiesjabloon te maken, waarbij je het voorbeeld als uitgangspunt gebruikt"
+    start_a_direct_thread: Start een directe thread
   context_panel:
     thread_status:
       pinned: Deze discussie is vastgezet en blijft bovenaan de discussielijst van de groep staan voor alle gebruikers.

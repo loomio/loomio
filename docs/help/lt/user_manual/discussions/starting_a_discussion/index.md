@@ -2,7 +2,7 @@
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: 809018728c5a1a51
   new-discussion: bdb0258a37fc3947
-  group: dc3bb144cf49234f
+  group: 85cf1e17fe392413
   invite-and-notify: 015fc15687a3e40e
   tags: df53653abe45ac27
   title: dd7a96077dfa5029
@@ -18,7 +18,7 @@ generated:
 title: Pradėk diskusiją
 title_source: 7373febfac25054c
 title_generated: 86b37cfb85aca7bd
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,10 +49,10 @@ Loomio parodys tavo grupės [diskusijų šablonus](/en/user_manual/discussions/t
 
 ### Grupė
 
-Patikrink, ar pasirinkta tinkama grupė arba pogrupis. Diskusiją matys visi tos grupės nariai. Taip pat gali pradėti diskusiją kitoje grupėje arba kaip [tiesioginę diskusiją](/en/user_manual/discussions/direct_discussions/) be grupės.
+Patikrink, ar pasirinkta tinkama grupė arba pogrupis. Diskusiją matys visi tos grupės nariai. Taip pat gali persijungti į kitą grupę, kuriai priklausai.
 
 >[!Tip]
->Jei dar nenori dalytis diskusija su savo grupe, pradėk ją kaip tiesioginę diskusiją. Vėliau galėsi ją perkelti į savo grupę.
+>Jei dar nenori dalytis diskusija su savo grupe, pradėk privačią [tiesioginę diskusiją](/en/user_manual/discussions/direct_discussions/) skiltyje **Tiesioginės** šoninėje juostoje. Vėliau galėsi ją perkelti į savo grupę.
 
 <!-- translation-section: invite-and-notify -->
 
