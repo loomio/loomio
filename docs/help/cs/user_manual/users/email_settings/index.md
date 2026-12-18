@@ -2,37 +2,37 @@
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: b8b1a266fdfbdb78
   two-ways-to-begin: 89bf5428f62e604e
-  notifications-in-loomio: a282f4571ded9626
+  notifications-in-loomio: c2ab60bb675fb30f
   catch-up: d467c3cfd38b8f72
-  choose-your-catch-up-schedule: b605414976c89abd
+  choose-your-catch-up-schedule: 6bf8970deed0f3c0
   mark-a-catch-up-as-read: 14cf000662a4d77d
   group-and-thread-notification-settings: 474fb0adf00351eb
-  group-notification-settings: 90c4f69707d05624
-  thread-notification-settings: b0ae6c6a0cadbe03
+  group-notification-settings: 00bc1b9df62946a6
+  thread-notification-settings: d5e98c9c0ca88e3b
   email-delivery: 885f10910ee75915
   enable-mobile-notifications-with-web-push: 757d741635c9546e
-  turn-off-external-notifications: 6f2d7863b0cc84b1
+  turn-off-external-notifications: ef6fea893164a71d
 title: Oznámení
 title_source: 788011833a5a0f22
 title_generated: 2d9cf3a7ff953dba
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,7 +74,7 @@ Tato výchozí nastavení se použijí při vstupu do skupiny. Vlákna zpočátk
 
 Kliknutím na ikonu zvonku vpravo nahoře otevři svá oznámení v Loomiu. Číslo na ikoně ukazuje počet nepřečtených oznámení.
 
-![](in_app_notifications.png)
+![Rozbalovací nabídka oznámení otevřená z ikony zvonku v horní liště](in_app_notifications.png)
 
 Kliknutím na oznámení otevři související diskusi nebo anketu.
 
@@ -100,18 +100,16 @@ Kliknutím na své jméno v postranním panelu otevři **Uživatelská nastaven�
 
 Odkaz **Zrušit odběr** v souhrnném e-mailu umožňuje změnit nebo vypnout souhrnné e-maily bez přihlášení. Pro otevření celé stránky **Nastavení oznámení** se přihlas do Loomia.
 
-![Nastavení oznámení v uživatelské nabídce](sidebar_notification_settings.png)
-
 Nové účty mají nastavený denní souhrnný e-mail. Dostupné možnosti jsou:
 
 - **Nikdy** pro vypnutí souhrnného e-mailu
 - **Každý den** pro aktivitu přibližně za posledních 24 hodin
-- **Každý druhý den** pro aktivitu přibližně za poslední dva dny
+- **Obden** pro aktivitu přibližně za poslední dva dny
 - konkrétní den v týdnu pro týdenní souhrnný e-mail doručovaný v tento den
 
 Loomio posílá souhrnný e-mail ráno podle časového pásma ve tvém profilu.
 
-![Nastavení četnosti souhrnného e-mailu](digest_email_setting.png)
+![Nastavení oznámení s rozbalovací nabídkou četnosti souhrnného e-mailu a nastavením e-mailů pro jednotlivé skupiny](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Pokud chceš změnit nastavení oznámení pro skupinu:
 1. Otevři stránku skupiny.
 2. Otevři **Nastavení** a vyber **Nastavení oznámení**.
 
-![Nastavení oznámení na stránce skupiny](group_notifications.png)
-
 Vyber **Jen přehled**, **Při oznámení** nebo **Veškerá aktivita**. Pokud máš souhrnný e-mail nastavený na **Nikdy**, možnost **Jen přehled** se nahradí možností **Žádné novinky e-mailem** nebo **Žádné push novinky**.
 
 Vyber **Použít pro všechny skupiny**, pokud chceš stejné nastavení použít pro všechny své skupiny.
@@ -153,8 +149,6 @@ Vyber **Použít pro všechny skupiny**, pokud chceš stejné nastavení použí
 Pokud chceš změnit nastavení oznámení pro jednotlivé vlákno, otevři ovládání oznámení v postranním panelu vlákna.
 
 ![Ovládání oznámení ve vlákně](thread_subscribe.png)
-
-![Nastavení oznámení vlákna](thread_notifications.png)
 
 Nastavení oznámení vlákna nabízí stejné možnosti **Jen přehled**, **Při oznámení** a **Veškerá aktivita**. Nastavení vlákna má pro dané vlákno přednost před nastavením skupiny.
 
@@ -204,7 +198,3 @@ Jakmile jsou push oznámení zapnutá alespoň v jednom prohlížeči, můžeš 
 ## Vypni externí oznámení
 
 Pokud chceš zastavit e-mailová a push oznámení o aktivitě ve skupinách a vláknech, otevři **Uživatelská nastavení → Nastavení oznámení**. Nastav souhrnný e-mail na **Nikdy** a poté vyber **Žádné novinky e-mailem** a **Žádné push novinky**. Oznámení a aktivita zůstávají dostupné, kdykoli otevřeš Loomio.
-
-![Nastavení souhrnného e-mailu na Nikdy](turn_off_all_emails_1.png)
-
-![Vypnutí novinek pro skupiny](turn_off_all_emails_2.png)

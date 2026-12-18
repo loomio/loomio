@@ -1,36 +1,36 @@
 ---
 title: Notifiche
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 9c5e01f80be37027
   two-ways-to-begin: c55808205c31692c
-  notifications-in-loomio: b5de4feeed2abe12
+  notifications-in-loomio: 322b9b8f287da4de
   catch-up: e1ec1274eccc9fcc
-  choose-your-catch-up-schedule: 2dbb830b20c9f6d2
+  choose-your-catch-up-schedule: 37eadecab59c301d
   mark-a-catch-up-as-read: 3fb62dcd2dfcf410
   group-and-thread-notification-settings: 003e9281f1506f0a
-  group-notification-settings: baa7fdca44272ab9
-  thread-notification-settings: 8fe8afe1ba2e6116
+  group-notification-settings: 60b309c9810749ac
+  thread-notification-settings: e2f024df0cbb338b
   email-delivery: 6e3957e9974014f8
   enable-mobile-notifications-with-web-push: 9103a41eebe8cbb5
-  turn-off-external-notifications: 65f5c532ce9c8caf
+  turn-off-external-notifications: 804eddaa9f786aa2
 title_source: 788011833a5a0f22
 title_generated: b49faefbb7aa6700
 needs_review:
@@ -76,7 +76,7 @@ Queste impostazioni predefinite si applicano quando entri in un gruppo. Le conve
 
 Seleziona l'icona della campanella in alto a destra per aprire le tue notifiche su Loomio. Il numero sull'icona indica quante notifiche non lette hai.
 
-![](in_app_notifications.png)
+![Il menu a discesa delle notifiche aperto dall'icona della campanella nella barra superiore](in_app_notifications.png)
 
 Seleziona una notifica per aprire la discussione o il sondaggio corrispondente.
 
@@ -102,8 +102,6 @@ Apri **Impostazioni utente** selezionando il tuo nome nella barra laterale, poi 
 
 Il link **Discriviti** in un'email di riepilogo ti permette di modificare o interrompere le email di riepilogo senza accedere al tuo account. Accedi a Loomio per aprire la pagina completa **Impostazioni notifiche**.
 
-![Impostazioni notifiche nel menu utente](sidebar_notification_settings.png)
-
 I nuovi account iniziano con un'email di riepilogo giornaliera. Le frequenze disponibili sono:
 
 - **Mai** per disattivare l'email di riepilogo
@@ -113,7 +111,7 @@ I nuovi account iniziano con un'email di riepilogo giornaliera. Le frequenze dis
 
 Loomio invia l'email di riepilogo al mattino secondo il fuso orario del tuo profilo.
 
-![Impostazione della frequenza dell'email di riepilogo](digest_email_setting.png)
+![Impostazioni notifiche con il menu a discesa della frequenza dell'email di riepilogo e le impostazioni email per singolo gruppo](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -140,8 +138,6 @@ Per modificare l'impostazione delle notifiche di un gruppo:
 1. Apri la pagina del gruppo.
 2. Apri **Configurazione** e seleziona **Impostazioni notifiche**.
 
-![Impostazioni delle notifiche nella pagina di un gruppo](group_notifications.png)
-
 Scegli **Solo recupero**, **Quando viene notificato** o **Tutte le attività**. Se la frequenza dell'email di riepilogo è impostata su **Mai**, **Solo recupero** viene sostituito da **Nessun aggiornamento via email** o **Nessun aggiornamento push**.
 
 Seleziona **Applica a tutti i gruppi** per usare la stessa impostazione per tutti i tuoi gruppi.
@@ -155,8 +151,6 @@ Seleziona **Applica a tutti i gruppi** per usare la stessa impostazione per tutt
 Per modificare le impostazioni delle notifiche di una singola conversazione, apri il controllo delle notifiche nella barra laterale della conversazione.
 
 ![Il controllo delle notifiche in una conversazione](thread_subscribe.png)
-
-![Impostazioni delle notifiche della conversazione](thread_notifications.png)
 
 Le impostazioni delle notifiche della conversazione offrono le stesse opzioni: **Solo recupero**, **Quando viene notificato** e **Tutte le attività**. Un'impostazione della conversazione sostituisce quella del gruppo per quella conversazione.
 
@@ -206,7 +200,3 @@ Una volta attivate le notifiche push in almeno un browser, i moduli delle notifi
 ## Disattiva le notifiche esterne
 
 Per interrompere le notifiche email e push relative alle attività di gruppi e conversazioni, apri **Impostazioni utente → Impostazioni notifiche**. Imposta la frequenza dell'email di riepilogo su **Mai**, poi scegli **Nessun aggiornamento via email** e **Nessun aggiornamento push**. Le notifiche e le attività restano disponibili ogni volta che apri Loomio.
-
-![Imposta la frequenza dell'email di riepilogo su Mai](turn_off_all_emails_1.png)
-
-![Disattiva gli aggiornamenti dei gruppi](turn_off_all_emails_2.png)

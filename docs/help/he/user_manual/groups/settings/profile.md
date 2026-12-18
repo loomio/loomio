@@ -1,18 +1,18 @@
 ---
 title: פרופיל קבוצה
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: c3e40320d9109407
+  introduction: 4d4e8d9f2fd452c7
   description: d473ab169e8a5855
   cover-image-and-logo: 6ac65e228d2d1c75
   name: '08f52657e8bf43c5'
@@ -25,7 +25,7 @@ title_generated: '08480d84ccd73752'
 
 # פרופיל הקבוצה
 
-לשונית הפרופיל קובעת כיצד הקבוצה מזוהה ומוצגת. בדף הקבוצה, יש לפתוח את **הגדרות**, לבחור **ערוך הגדרות קבוצה**, ואז לבחור **פרופיל**.
+דף הפרופיל קובע כיצד הקבוצה מזוהה ומוצגת. בדף הקבוצה, יש לפתוח את **הגדרות** ולבחור **פרופיל**.
 
 ![הגדרות פרופיל הקבוצה](group_profile.png)
 

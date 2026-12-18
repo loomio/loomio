@@ -1,26 +1,26 @@
 ---
 title: Kiosztás
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: d10125de19b0e07a
   when-to-use-allocate: 31bd4a88c84bfaf2
-  example-set-priorities-for-an-annual-strategy-review: 286565336e2bb6c9
-  set-up-the-poll: 02aff5d11a69d90f
-  vote: 04f6bc5bba735513
-  read-the-results: 8f17bcf6c01cba57
-  share-an-outcome: 1a5f3ae9fea57d91
+  example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
+  set-up-the-poll: 2cb6f394ee5170b8
+  vote: 4f38bd9f706584ba
+  read-the-results: 5dba3c34d374e462
+  share-an-outcome: 3d4840a8b6bd9d2c
 generated:
   introduction: 82b00e0634a2fbf6
   when-to-use-allocate: b7093047f65879ba
-  example-set-priorities-for-an-annual-strategy-review: 73e73b49c266b9be
-  set-up-the-poll: 50e8652035da2729
-  vote: 8e2ad51392f93991
-  read-the-results: 43391485bfa29ad6
-  share-an-outcome: 3f573835b8dc371e
+  example-set-priorities-for-an-annual-strategy-review: de436c21fd6e92cc
+  set-up-the-poll: c53373004e49f9d3
+  vote: 7d6f4f37975fbadf
+  read-the-results: 302c942f70f08d91
+  share-an-outcome: 763a06d438c27249
 title_source: c927a8a7c2ce230c
 title_generated: fec68008a71193ba
 ---
@@ -47,17 +47,17 @@ A pontok a relatív prioritást mutatják, nem olyan mennyiséget, amelyet a Loo
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
-## Példa: határozd meg az éves stratégiai felülvizsgálat prioritásait
+## Példa: a klub flottaalapjának elosztása
 
-Az Oatmilk Cooperative az éves stratégiai felülvizsgálatát tervezi. Megkérdezi a tagokat, hogy mely területekre jusson a legtöbb idő és figyelem. Minden tag tíz pontot kap, amelyet öt terület között oszthat el, így megmutathatja a relatív prioritásokat, miközben kompromisszumokat kell kötnie.
+Az All Hands Sailing Club 12 000 dollár többletforrással rendelkezik, amelyet a 2026–27-es szezonra a klubba fektet vissza. Minden tag hat pontot kap, amelyet öt, a tagok által javasolt prioritás között oszthat el, így megmutathatja a relatív prioritásokat, miközben kompromisszumokat kell kötnie.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Állítsd be a szavazást
 
-Írd le a döntést és azt, hogy mit jelentenek a pontok. Adj hozzá hasonló léptékű lehetőségeket, majd állítsd be a **Pontok személyenként** értékét. Ebben a példában minden szavazó tíz pontot kap, hogy megmutassa, mennyi felülvizsgálati idő jusson az egyes stratégiai területekre.
+Írd le a döntést és azt, hogy mit jelentenek a pontok. Adj hozzá hasonló léptékű lehetőségeket, majd állítsd be a **Pontok személyenként** értékét. Ebben a példában minden szavazó hat pontot kap, amelyet a klub flottájának öt prioritása között oszthat el.
 
-![](form.png)
+![A Pontelosztás szavazási űrlapja, amely öt klubprioritást és személyenként hat pontot mutat](form.png)
 
 A túl nagy pontkeret a pontosság hamis látszatát keltheti. Válassz elég nagy pontkeretet ahhoz, hogy megmutassa a különbségeket, de elég kicsit ahhoz, hogy kompromisszumokra késztessen. Tedd egyértelművé, hogy elfogadható-e az összes pontot egyetlen lehetőségre adni.
 
@@ -67,9 +67,9 @@ A túl nagy pontkeret a pontosság hamis látszatát keltheti. Válassz elég na
 
 A résztvevők a csúszkák mozgatásával osztják el a pontjaikat. Nem kell minden pontot felhasználnod.
 
-![](voting.png)
+![Hat pont elosztása öt lehetőség között csúszkákkal, valamint indoklás hozzáadása a szavazathoz](voting.png)
 
-Ebben a példában a szavazó három-három pontot ad a **Tagok részvétele** és a **Pénzügyi fenntarthatóság** lehetőségnek, kettőt-kettőt a **Környezeti hatás** és a **Munkatársak fejlesztése** lehetőségnek, a **Termékek és szolgáltatások** lehetőségnek pedig egyet sem. Ha egy lehetőség nulla pontot kap, az nem feltétlenül jelenti azt, hogy értéktelen — lehet, hogy a szavazó egyszerűen máshol használta fel a korlátozott pontkeretét.
+Ebben a példában a szavazó három pontot ad az **Ifjúsági és középiskolai vitorlázó-ösztöndíjak** lehetőségnek, három pontot a **Mentő-RIB külmotor-szerviz és kézi VHF-rádiók** lehetőségnek, a másik három projektnek pedig egyet sem. Ha egy lehetőség nulla pontot kap, az nem feltétlenül jelenti azt, hogy értéktelen — lehet, hogy a szavazó egyszerűen máshol használta fel a korlátozott pontkeretét.
 
 <!-- translation-section: read-the-results -->
 
@@ -82,9 +82,9 @@ Az eredmények a kapott pontok összege szerint rendezik a lehetőségeket. Emel
 - **Átlagos**: az átlag azon szavazók körében, akik pontot adtak a lehetőségnek; és
 - **Szavazók**: hány ember adott legalább egy pontot a lehetőségnek.
 
-![](results.png)
+![A Pontelosztás szavazás eredményei, amelyek projektenként mutatják a pontok százalékát, az összes pontot, az átlagot és a szavazók számát](results.png)
 
-Ebben a példában a **Pénzügyi fenntarthatóság** kapja a legtöbb pontot, ezt követi a **Munkatársak fejlesztése**. Minden szavazó adott pontot a pénzügyi fenntarthatóságra, ami széles körű egyetértést mutat abban, hogy időt kell szánni a felülvizsgálatára.
+Ebben a példában a **Mentő-RIB külmotor-szerviz és kézi VHF-rádiók** kapja a legtöbb pontot (14 pont négy szavazótól), ezt szorosan követi az **Ifjúsági és középiskolai vitorlázó-ösztöndíjak** (13 pont öt szavazótól). A pontösszegek és a szavazók számának összehasonlítása egyszerre mutatja a biztonsági karbantartás erős támogatottságát és az ifjúsági ösztöndíjak széles körű támogatását.
 
 A pontösszegeket a szavazók számával és a szavazatukhoz adott indoklásaikkal együtt értelmezd, hogy megkülönböztesd a széles körben fontosnak tartott területeket azoktól, amelyeket kevesebben támogatnak erősen.
 
@@ -93,5 +93,3 @@ A pontösszegeket a szavazók számával és a szavazatukhoz adott indoklásaikk
 ## Oszd meg a következtetést
 
 Amikor a szavazás lezárul, oszd meg a következtetést. Mivel a szavazás nem oszt el automatikusan időt vagy pénzt, magyarázd el, hogyan használjátok fel az eredményt. A következtetések működéséről a [Következtetés megosztása](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) oldalon olvashatsz.
-
-![A stratégiai felülvizsgálatra szánt idő elosztását meghatározó következtetés](outcome.png)

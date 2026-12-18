@@ -1,23 +1,23 @@
 ---
 title: Beszélgetés indítása
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: a63d97ce0769d612
-  new-discussion: 66befc01eb6b2d3a
+  new-discussion: 5290007b96489f3e
   group: 661132c76015862d
-  invite-and-notify: 335218d7274cef33
+  invite-and-notify: 29da3abdf146937a
   tags: 9effa3e99d4e1969
   title: 49d656f0c67ef961
   context: a7cc668e0f3a6b57
@@ -41,9 +41,9 @@ Válaszd ki az **Új szál** lehetőséget a csoportod vagy bármelyik alcsoport
 
 A Loomio megjeleníti a csoportod [beszélgetéssablonjait](/en/user_manual/discussions/templates/). Válassz egy sablont vagy az **Üres sablon** lehetőséget a beszélgetés űrlapjának megnyitásához.
 
-![Az Új szál gomb az Oatmilk Cooperative oldalán](new-discussion-button.png)
+![Az Új szál gomb az All Hands Sailing Club oldalán](new-discussion-button.png)
 
-![Beszélgetésindító űrlap a visszaváltható palackok próbaidőszakának megtervezéséhez](new-discussion-example.png)
+![Beszélgetésindító űrlap a Spring Regatta önkéntes beosztásának és biztonsági tervének megtervezéséhez](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -62,17 +62,9 @@ A **Meghív** mező határozza meg, hogy ki kap azonnal értesítést, amikor el
 
 A csoport tagjai akkor is láthatják a csoportjukban indított beszélgetést, ha nem értesíted őket. Ha hozzáadsz egy csoporttagot a **Meghív** mezőhöz, értesítést kap a Loomióban és e-mailben.
 
-Válaszd ki a csoportot, ha minden tagját értesíteni szeretnéd, vagy nyisd le a csoportot az egyes tagok kiválasztásához. Kattints a név melletti **×** jelre, ha az adott személyt ki szeretnéd hagyni az értesítés címzettjei közül.
+Válaszd ki a csoportot, ha minden tagját értesíteni szeretnéd, vagy nyisd le a csoportot az egyes tagok kiválasztásához. Kattints a név melletti **×** jelre, ha az adott személyt ki szeretnéd hagyni az értesítés címzettjei közül. Egy tag nevét beírva is kiválaszthatod őt, vagy megadhatsz egy e-mail-címet vendég meghívásához. A vendég láthatja ezt a szálat, és részt vehet benne, de a csoport többi privát beszélgetését csak akkor láthatja, ha azokba is meghívják.
 
-![A Meghív mező lenyitva, az egyes címzettekkel](../notifying_people/thread_notification.png)
-
-Kezdd el beírni egy tag nevét, majd válaszd ki a listából.
-
-![Samira Patel keresése a Meghív mezőben](../notifying_people/thread_notify_user.png)
-
-Vendég meghívásához adj meg egy e-mail-címet. A vendég láthatja ezt a szálat, és részt vehet benne, de a csoport többi privát beszélgetését csak akkor láthatja, ha azokba is meghívják.
-
-![Vendég e-mail-címének hozzáadása a Meghív mezőhöz](../notifying_people/thread_notify_email.png)
+![A Meghív mező lenyitva az egyes klubtagokra, miközben egy külső vendég e-mail-címét írják be](../notifying_people/thread_notification.png)
 
 Úgy is elindíthatsz egy beszélgetést, hogy senkit sem értesítesz. A csoport tagjai így is megtalálhatják a Loomióban, és az értesítési beállításaiktól függően az összefoglaló e-mailjükben is megjelenhet.
 

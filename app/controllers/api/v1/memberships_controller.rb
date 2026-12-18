@@ -30,7 +30,12 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
   end
 
   def destroy_response
-    render json: Array(resource.group), each_serializer: GroupSerializer, root: :groups, scope: {}
+    render json: ActiveModel::ArraySerializer.new(
+      Array(resource.group),
+      each_serializer: GroupSerializer,
+      root: :groups,
+      scope: {}
+    ).as_json
   end
 
   # move to profile controller later

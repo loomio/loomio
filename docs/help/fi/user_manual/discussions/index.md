@@ -1,18 +1,18 @@
 ---
 title: Keskustelut
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: cde3b4220c7e7f55
+  introduction: 835ea706ac47445f
   common-uses: 37c6c6d15d716abe
   boards-and-governance: 3ac092f1555b8494
   member-participation: a01d1d285da4167b
@@ -36,7 +36,7 @@ Voit käyttää keskusteluja yleisistä tilannepäivityksistä jäsenneltyihin t
 
 Kun ihmiset kommentoivat ja äänestävät, ketjuun kertyy tallenne tärkeistä vaiheista, joihin voit siirtyä milloin tahansa. Pääset alkuun ohjeilla [Aloita keskustelu](/en/user_manual/discussions/starting_a_discussion/) ja [Ketjujen käyttäminen](/en/user_manual/discussions/using_discussions/).
 
-![Keskustelu palautettavista pulloista kahvilan asiakkaille sekä kommentti ja ehdotus](discussion-example.png)
+![Winter Twilight Racing and On-Water Safety Protocol -keskustelu, jossa on kommentti ja ehdotus](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

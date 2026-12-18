@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 7bf11248e66e7f4b
-  choose-a-proposal-template: 92bc30215f74bc94
+  choose-a-proposal-template: 7dc04d043490141b
   other-proposal-templates: d9fe409e871d42e9
   proposal-records: '083232acc5181fb3'
 title: Forslag
 title_source: 834cfc1ee23734e1
 title_generated: 4835d9a0247e818a
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,7 +38,7 @@ Denne delen hjelper deg med å velge og bruke Loomios standardmaler for forslag.
 | [Samtykke](consent/) | Er dette trygt å prøve, eller finnes det en begrunnet innvending? | Gruppen tar beslutninger gjennom samtykke |
 | [Konsensus](consensus/) | Hva er ditt standpunkt til dette forslaget? | Gruppen søker felles enighet |
 
-![](proposal_templates_list.png)
+![Velger for forslagsmaler som viser Stemningssjekk, Råd, Samtykke og Konsensus](proposal_templates_list.png)
 
 Velg malen med svaralternativer som passer til spørsmålet du trenger svar på. Hver malside forklarer bruksområder, oppsett, stemmeskjema og resultat.
 

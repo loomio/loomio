@@ -452,14 +452,6 @@ fr:
     reset_email_timeframe: Un courriel peut prendre jusqu’à 5 minutes pour arriver. S’il n’apparaît pas, vérifiez votre dossier de spams.
     length_restriction: Les mots de passe doivent comporter au moins avoir 8 caractères.
     forbidden_passwords: Les mots de passe communs tels que "motdepasse" (password) sont interdits afin de garder votre compte sécurisé.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Rappel de tâche: %{name}'
-      greeting: 'Salut %{name}, la tâche suivante est due %{due}:'
-      view_task: Voir sur %{site_name}
-      update_or_comment: Si vous avez déjà terminé cette tâche, cochez-la. Si elle n’est pas complète, partagez une mise à jour de l’avancement.
-      due_today: aujourd’hui
-      due_in_count_days: dans %{count} jours
   group_mailer:
     resend: 'RAPPEL : %{member} attend que vous rejoigniez %{group_name}'
     destroy_warning:

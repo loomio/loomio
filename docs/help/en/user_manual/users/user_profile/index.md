@@ -10,8 +10,6 @@ Your profile helps people recognize you in Loomio. Add a photo, introduction, an
 
 Select your name in the sidebar to open **User settings**, then select **Edit profile**. If the sidebar is closed, open it with the menu button (**☰**).
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## Update your personal info
@@ -24,15 +22,13 @@ You can update any of these fields on your profile page:
 - **Introduction** — a few lines to tell others in your group about yourself.
 - **Location** — helpful for remote or distributed groups so people know where you are based.
 
-![](user_profile.png)
+![The Edit Profile form showing name, email address, username, introduction, location, language, and time zone settings](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## Uploading a profile photo
 
 When you create a Loomio account, your initials appear as your default profile picture. To upload a photo, select your picture on the profile page.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -51,8 +47,6 @@ Time poll options use the time zone saved in your profile. Enable **Autodetect t
 ## Resetting your password
 
 To change your password, open **User settings** by selecting your name in the sidebar, then select **Reset Password**.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

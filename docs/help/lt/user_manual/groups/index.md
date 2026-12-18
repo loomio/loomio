@@ -1,49 +1,28 @@
 ---
 sections:
-  introduction: 898c4f0b7d3b8a80
-  administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: d592b0694ea8aeac
-  administration-facilitation-and-moderation-code-of-conduct: 16d1e7728c593be8
-  group-features: 81b53bdc6f18d1dc
+  introduction: f37c3bca282aecd5
 title: Grupės
 title_source: 39bbb719fa2b9d22
 title_generated: 12f6248e52931439
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Grupės
 
-„Loomio“ grupė yra bendra erdvė, kurioje nariai rengia diskusijas, dalijasi informacija ir kartu priima sprendimus.
+„Loomio“ grupė yra bendri tavo organizacijos, komiteto ar komandos namai. Joje vienoje vietoje laikomas visas jūsų darbas: diskusijos, pasiūlymai, apklausos, kontroliniai sąrašai, failai ir renginiai.
 
-![„Oatmilk Cooperative“ grupės puslapis su jos aprašymu ir diskusijų sąrašu](group_page.png)
+![„All Hands Sailing Club“ grupės puslapis su jos aprašymu ir diskusijų sąrašu](group_page.png)
 
-Gali pritaikyti savo grupės puslapį – pridėti pavadinimą, aprašymą, logotipą, viršelio paveikslėlį ir nuorodas į dokumentus, pavyzdžiui, veiklos nuostatus. Tai padeda nariams suprasti grupės tikslą ir tai, kaip dalyvauti.
+Narystė grupėje reiškia, kad gali matyti viską, kas joje vyksta, ir įsitraukti tau patogiu metu. Tavęs nereikia atskirai kviesti į kiekvieną pokalbį – viskas, ką tavo grupė aptaria ir sprendžia, yra vienoje vietoje grupės puslapyje. Grupei augant, taip pat gali pridėti [pogrupius](/en/user_manual/groups/subgroups) komitetams ar darbo komandoms, kurioms reikia atskiros erdvės.
 
-Kad pradėtum, [sukurk grupę](/en/user_manual/groups/starting_a_group), pasirink jos [privatumo nustatymus](/en/user_manual/groups/settings/privacy) ir [pakviesk žmones](/en/user_manual/groups/inviting_people).
+Dauguma žmonių prisijungia kaip nariai, kurie gali skaityti, komentuoti ir balsuoti. Keli patikimi žmonės atlieka **grupės administratorių** (jie prižiūri nustatymus, privatumą ir narystę) arba **moderatorių** (jie padeda palaikyti tvarkingas ir draugiškas diskusijas) vaidmenis. Bet kada gali pakeisti, ką kiekvienas vaidmuo gali daryti, skiltyje [Vaidmenys ir leidimai](/en/user_manual/groups/settings/permissions).
 
-Jei ruoši naują grupę, žr. [„Loomio“ pristatymas tavo grupei](/en/user_manual/overview/introducing_loomio), kur pateikta praktinė veiksmų seka nuo pirmosios užduoties pasirinkimo iki išvados užfiksavimo.
-
-<!-- translation-section: group-features -->
-
-## Grupės funkcijos
-
-Grupės administratoriai gali įjungti arba išjungti pasirenkamas grupės korteles skiltyje **Nustatymai → Funkcijos**:
-
-- **Kalendorius** (pagal numatytuosius nustatymus išjungta): įjungia [grupės kalendorių](/en/user_manual/groups/calendar), kalendoriaus srautų prenumeratas ir išorinius kalendoriaus srautus bei įtraukia grupės kalendorių į narių suvestines.
-- **Užduotys** (pagal numatytuosius nustatymus įjungta): rodo arba slepia grupės kortelę [Užduotys](/en/user_manual/discussions/tasks). Jei nė vienoje iš nario grupių nėra įjungtos Užduotys arba Kalendorius, ta kortelė slepiama ir jo suvestinėje.
-
-![Grupės funkcijų nustatymai](settings/group_features.png)
-
-<!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
-
-## Elgesio kodeksas
-
-Elgesio kodeksas padeda nariams suprasti, kaip dalyvauti ir kaip grupė reaguoja į netinkamą elgesį. Patarimų, kaip nustatyti lūkesčius, rasi [Fasilitatoriaus vadove](/guides/facilitators-guide/commencing/#culture-protocol-expectations).
+Nori sukurti erdvę savo komandai? Pereik prie [Grupės kūrimas](/en/user_manual/groups/starting_a_group), kad sukurtum savo grupę, arba perskaityk [„Loomio“ pristatymas tavo grupei](/en/user_manual/overview/introducing_loomio), kur rasi patarimų, kaip įtraukti visus.

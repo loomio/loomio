@@ -1,21 +1,21 @@
 ---
 title: Збирайте приватні заявки
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: '0845d2aae5e9de91'
   enable-private-submissions: 4689d0538a1b5fa3
   set-up-a-private-submission-process: 4a861fc703d9edeb
-  make-a-submission: b63df57efbe7bcbb
+  make-a-submission: c6f1986bbf9c2f62
   review-submissions: f295639e1dca7dbd
 title_source: e82ab76916d594f4
 title_generated: dfe68b20c11449ae
@@ -74,6 +74,8 @@ title_generated: dfe68b20c11449ae
 ## Подайте заявку
 
 Заявник відкриває підгрупу й вибирає **Нова тема**. Loomio показує шаблони обговорень підгрупи. Заявник вибирає відповідний шаблон, відповідає на його запитання та розпочинає обговорення.
+
+![Вигляд закритої підгрупи Youth Scholarships для неучасника, де показано кнопку Нова тема без приватних заявок інших заявників](non_member_submission_view.png)
 
 Обговорення належить підгрупі, а Loomio додає заявника до цієї теми як гостя, а не як учасника підгрупи. Заявник може брати участь у власній темі разом із командою розгляду заявок, але не може бачити інші приватні обговорення чи заявки в підгрупі.
 

@@ -1,40 +1,40 @@
 ---
 title: STV-választások
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
+  round-by-round-details: e56f85e9e615c724
   exporting-ballots: 582555dd13633bf0
-  share-an-outcome: 6a02aed173b368b9
+  share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: f506f60e0a9beacb
   when-to-use-stv: de2a208d7e50fc4c
-  creating-an-stv-election: 2e4396fffe52151f
+  creating-an-stv-election: 98a59f39733ca69f
   number-of-seats: 1806d30629f8ba7a
   counting-method: 90fe8e383deadd8d
   quota-type: 302f1e8e2655f571
-  how-voting-works: 46cb3485caa1eedc
+  how-voting-works: 3d43e21b93650e6f
   how-counting-works: 4bbc4737e6f9a8fa
-  understanding-results: 9b42c12afd404f68
+  understanding-results: cc10281f8773dd02
   method-and-quota: 8d225149d164a03e
   elected-candidates: 567d0cf0f90e79ad
-  round-by-round-details: 577de8c35e762e8e
+  round-by-round-details: 52a2ce369d1e0d95
   exporting-ballots: aeed7970ab0bc490
-  share-an-outcome: 710f776206e6db13
+  share-an-outcome: a0be500fa1eda6ac
 title_source: cd3e1a4cdc2456a6
 title_generated: 67607ab7fbcfa361
 ---
@@ -64,9 +64,9 @@ Használj STV-választást, ha:
 
 Szavazás indításakor válaszd ki az **STV választás** típust, majd add hozzá a jelölteket a szavazás lehetőségeiként. A szavazást a **helyek számának**, a **számlálási módszernek** és a **kvóta típusának** beállításával szabhatod testre.
 
-Ebben a példában az Oatmilk Cooperative három embert választ a visszaváltható csomagolás próbaüzemének felügyeletére. Az űrlap ismerteti a feladatkört, felsorol öt jelöltet, és skót STV-t használ Droop-kvótával.
+Ebben a példában az All Hands Sailing Club három bizottsági tagot választ kétéves megbízatásra. Az űrlap ismerteti a feladatkört, felsorol öt jelöltet, és skót STV-t használ Droop-kvótával.
 
-![](form.png)
+![Az STV választás űrlapja három hellyel, skót STV-vel, Droop-kvótával és öt jelölttel](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ A Meek STV kerekítés nélkül számítja ki a kvótát; a Droop-kvóta esetéb
 
 ## Hogyan működik a szavazás?
 
-Ebben a példában az Oatmilk Cooperative három embert választ az újrahasználható csomagolás próbaüzemének felügyeletére. A szavazók a vonal fölé húzzák a jelölteket, és a preferenciáik szerint rangsorolják őket:
+Ebben a példában az All Hands Sailing Club három tagot választ az önkéntes bizottságába. A szavazók a vonal fölé húzzák a jelölteket, és a preferenciáik szerint rangsorolják őket:
 
-![](stv-vote-in-progress.png)
+![STV-szavazólap, amelyen a jelöltek preferencia szerinti sorrendben vannak a vonal fölé húzva](stv-vote-in-progress.png)
 
 - **1. hely** = a leginkább támogatott jelölt
 - **2. hely** = a másodiknak választott jelölt
@@ -148,9 +148,9 @@ Ha két vagy több jelöltnek van a legkevesebb szavazata, az esik ki, akinek a 
 
 ## Az eredmények értelmezése
 
-A szavazás lezárása után az eredmények több részben jelennek meg. Ezen a választáson Samira Patel, Alex Morgan és Morgan Price tölti be a három bizottsági helyet:
+A szavazás lezárása után az eredmények több részben jelennek meg. Ezen a választáson Mei-Ling Zhou, Priya Nair és Mateo Silva tölti be a három bizottsági helyet:
 
-![](stv-results-summary.png)
+![Az STV-eredmények összefoglalása, amely a skót STV-t, a Droop-kvótát és a három megválasztott jelöltet mutatja](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Előfordul, hogy a korábbi körök alapján sem lehet feloldani a holtversenyt.
 
 Nyisd le a **Körről körre részletek** részt a szavazatátruházások és a kiesések megtekintéséhez. Minden sor egy jelöltet, minden oszlop egy számlálási kört jelöl. A számok azt mutatják, hogy az adott kör elején hány szavazata volt a jelöltnek:
 
-![](stv-results.png)
+![Az STV körről körre részletek kibontott táblázata, amely a többletátruházásokat és a kiesési köröket mutatja](stv-results.png)
 
 A zöld kiemelés a jelölt megválasztását, a piros a kiesését, a narancssárga pedig a holtversenyét jelzi.
 
@@ -189,8 +189,6 @@ A zöld kiemelés a jelölt megválasztását, a piros a kiesését, a narancss�
 ## Következtetés megosztása
 
 Amikor a választás lezárul, ossz meg egy következtetést. Nevezd meg a megválasztott személyeket, és írd le, mikor kezdődik a megbízatásuk. A következtetések működéséről a [Következtetés megosztása](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) oldalon olvashatsz.
-
-![A megválasztott bizottsági tagokat megnevező következtetés](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

@@ -1,28 +1,28 @@
 ---
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: dad44c745117fe2d
-  new-discussion: 150a33a6c80bce6d
+  new-discussion: ea858a5fb26a027e
   group: 3f42db8f2adf6a09
-  invite-and-notify: b225dae30abfaad3
+  invite-and-notify: c9a8625c4f0707c0
   tags: c09caf6f21cf154f
   title: 0c5db7455bafd9c1
   context: e23545c98de975a8
 title: 토론 시작
 title_source: 7373febfac25054c
 title_generated: cb3e738667b3bb46
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,9 +41,9 @@ Loomio에서 토론을 시작하는 것은 이메일을 보내는 것과 비슷�
 
 Loomio에 그룹의 [토론 템플릿](/en/user_manual/discussions/templates/)이 표시됩니다. 템플릿이나 **빈 템플릿**을 선택하면 토론 양식이 열립니다.
 
-![Oatmilk Cooperative 페이지의 새 스레드 버튼](new-discussion-button.png)
+![All Hands Sailing Club 페이지의 새 스레드 버튼](new-discussion-button.png)
 
-![반납용 병 시범 운영을 계획하는 토론 시작 양식](new-discussion-example.png)
+![Spring Regatta 자원봉사자 명단과 안전 계획을 수립하는 토론 시작 양식](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -62,17 +62,9 @@ Loomio에 그룹의 [토론 템플릿](/en/user_manual/discussions/templates/)�
 
 그룹 멤버는 알림을 받지 않아도 그룹의 토론을 볼 수 있습니다. **초대**에 그룹 멤버를 추가하면 해당 멤버에게 Loomio 내 알림과 이메일 알림이 전송됩니다.
 
-그룹의 모든 멤버에게 알림을 보내려면 그룹을 선택하세요. 개별 멤버를 선택하려면 그룹을 펼치세요. 알림 대상에서 제외하려면 이름 옆의 **×**를 선택하세요.
+그룹의 모든 멤버에게 알림을 보내려면 그룹을 선택하세요. 개별 멤버를 선택하려면 그룹을 펼치세요. 알림 대상에서 제외하려면 이름 옆의 **×**를 선택하세요. 멤버의 이름을 입력해 선택하거나, 이메일 주소를 입력해 게스트를 초대할 수도 있습니다. 게스트는 이 스레드를 보고 참여할 수 있지만, 초대받지 않으면 그룹의 다른 비공개 토론을 볼 수 없습니다.
 
-![개별 수신자가 표시되도록 펼친 초대 필드](../notifying_people/thread_notification.png)
-
-멤버의 이름을 입력한 다음 목록에서 선택하세요.
-
-![초대 필드에서 Samira Patel 검색](../notifying_people/thread_notify_user.png)
-
-게스트를 초대하려면 이메일 주소를 입력하세요. 게스트는 이 스레드를 보고 참여할 수 있지만, 초대받지 않으면 그룹의 다른 비공개 토론을 볼 수 없습니다.
-
-![초대 필드에 게스트 이메일 주소 추가](../notifying_people/thread_notify_email.png)
+![개별 클럽 멤버가 표시되도록 펼친 초대 필드에서 외부 게스트 이메일 주소를 입력하는 모습](../notifying_people/thread_notification.png)
 
 아무에게도 알림을 보내지 않고 토론을 시작할 수도 있습니다. 그룹 멤버는 Loomio에서 토론을 찾을 수 있으며, 알림 설정에 따라 활동 요약 이메일에서도 볼 수 있습니다.
 

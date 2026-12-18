@@ -1,15 +1,15 @@
 ---
 title: Прямі обговорення
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 331eb1f34d1b747d
+  introduction: 6866d69448095819
   contacting-someone-via-a-direct-discussion: e01597f1f16db950
 title_source: ccfab058f1f7c146
 title_generated: 2bae5ae546572b6e
@@ -25,7 +25,7 @@ title_generated: 2bae5ae546572b6e
 
 Прямі обговорення підтримують ті самі коментарі, опитування та інструменти форматування, що й обговорення в групах. Вони підходять для приватних розмов або чернеток, коли створювати підгрупу немає потреби.
 
-![Форма прямого обговорення без вибраної групи та із Самірою Патель у полі «Запросити»](direct-discussion-example.png)
+![Форма прямого обговорення без вибраної групи та з Раяном Тейном у полі «Запросити»](direct-discussion-example.png)
 
 Відкрийте **Усі групи** та виберіть **Прямі** в розділі **Теми** (або виберіть кількість прямих тем на картці **Теми**), щоб переглянути ваші прямі обговорення. Звідти виберіть **Нова тема**, щоб розпочати пряме обговорення. Ви також можете відкрити **Люди** в розділі **Усі групи** та вибрати **Пряма тема** поруч з іменем людини.
 

@@ -1,15 +1,15 @@
 ---
 title: Se connecter
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: 9b11be29fc220ee1
   sign-in-with-a-passkey: 9640a5a7ae14267f
   sign-in-with-email-and-password: 80cc61bdaa6d7113
-  get-a-sign-in-code: 18737012d60eae7d
+  get-a-sign-in-code: 82646ff3b6e591dd
   create-an-account: 623b824964a0e7bf
   sign-in-with-google: 711e6ca9c7fccc81
   other-loomio-sites: 8fe471b17bf86c33
@@ -60,8 +60,6 @@ Si vous n’avez pas de mot de passe ou si vous l’avez oublié, sélectionnez 
 Sélectionnez **Envoyer-moi un code**, saisissez votre adresse e-mail et envoyez le formulaire. Pour préserver la confidentialité des comptes, Loomio affiche la même confirmation, que l’adresse corresponde ou non à un compte.
 
 Si l’adresse correspond à votre compte, Loomio vous envoie un code à six chiffres par e-mail. Revenez au formulaire de connexion, saisissez le code et sélectionnez **Se connecter**. Les codes expirent après 24 heures et ne peuvent être utilisés qu’une seule fois. Si le message n’arrive pas, consultez votre dossier de courriers indésirables et vérifiez que vous avez saisi l’adresse associée à votre compte.
-
-![Le formulaire Loomio permettant de saisir un code de connexion à six chiffres](sign_in_code.png)
 
 Après une connexion avec un code, Loomio vous propose de définir ou de remplacer votre mot de passe, ou d’ajouter une clé d’accès si votre navigateur les prend en charge. Vous pouvez ignorer cette proposition et continuer à utiliser les codes envoyés par e-mail.
 

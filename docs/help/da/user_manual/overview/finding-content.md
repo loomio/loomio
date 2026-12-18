@@ -1,30 +1,30 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 603fc0d7a1173eab
-  search: a144e699d1999e43
-  search-tips: 3ec587cbe9db7bee
+  search: d36a90dc09f98d1f
+  search-tips: 361663f6be9ad2a6
   filter-discussions: 8c5a58c376cb103c
-  category-tags: f03fd93b113a559d
+  category-tags: a84f3fd0bf2e49a3
   unread-discussions: 682e1310d3519de5
   polls-awaiting-your-vote: 113057fda1d1b71d
   bookmarks: 5869ce28c8145c87
 title: Find indhold
 title_source: 11acd4c6010fc176
 title_generated: 5d25c905b1fb463b
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,11 +37,9 @@ Loomio giver dig flere måder at finde diskussioner og beslutninger på tværs a
 
 ## Søg
 
-![](search_button.png)
+Vælg ikonet **Søg** i filterlinjen på **Alle grupper**, på en gruppeside eller på en persons profilside for at søge direkte på siden uden at forlade den. Skriv et ord eller en frase — for eksempel **regatta** — for at se fremhævede resultater direkte i listen, og vælg **×** (eller tryk på Escape) for at lukke søgningen og vende tilbage til hele listen.
 
-Vælg ikonet **Søg** i filterlinjen på **Alle grupper**, på en gruppeside eller på en persons profilside for at søge direkte på siden uden at forlade den. Skriv et ord eller en frase — for eksempel **flaske** — for at se fremhævede resultater direkte i listen, og vælg **×** (eller tryk på Escape) for at lukke søgningen og vende tilbage til hele listen.
-
-![](search_strategy.png)
+![Søgeresultater direkte på siden, der fremhæver match for regatta på tværs af gruppetråde](search_strategy.png)
 
 Søgningen følger den side og de filtre, du allerede har åbne:
 
@@ -56,7 +54,7 @@ Søgning fra **Tråde** eller **Aktivitet** finder diskussionstitler, kontekst, 
 ### Søgetips
 
 - Start med et eller to specifikke ord fra titlen eller indholdet.
-- Søgningen matcher begyndelsen af et ord, så en del af et ord som **flas** kan matche **flaske**.
+- Søgningen matcher begyndelsen af et ord, så en del af et ord som **regat** kan matche **regatta**.
 - Søgningen håndterer mindre stavefejl, når en søgning giver få resultater.
 - Kombiner søgningen med filtrene **Undergrupper**, **Direkte** eller **Tags**, der allerede findes i filterlinjen, eller brug menuen for indholdstype (**Alt indhold**, **Tråde**, **Kommentarer**, **Afstemninger**, **Stemmer**, **Konklusioner**), som vises under søgningen.
 - Resultaterne sorteres som standard med **Nyeste** først. Brug sorteringsmenuen nederst i resultaterne til at skifte til **Bedste match** eller **Ældste**.
@@ -73,7 +71,7 @@ På en gruppes side **Tråde** kan du filtrere tråde efter låsestatus, ulæst 
 
 Tags samler relaterede diskussioner, afstemninger, konklusioner og kommentarer under navne, som din gruppe vælger, for eksempel et projekt, et team eller et arbejdsområde.
 
-![](tags.png)
+![Rullemenu med kategoritags, der viser tags for All Hands Sailing Club](tags.png)
 
 Vælg et tag på **Tråde**, **Afstemninger** eller **Opgaver** for at vise elementer med det tag. Vælg et tag i sidepanelet inde i en diskussion for at se matchende kommentarer, afstemninger eller konklusioner sammen med de elementer, de svarer på.
 

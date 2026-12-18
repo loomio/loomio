@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
   template-tags: 3ddcc6c204aa843f
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 0f010196c44a3b9d
-  apply-tags: e2106e1b1ce0133a
-  create-tags: 981cc28b1744e0e3
+  introduction: a72076d8394b7863
+  apply-tags: 2a695c12889ed8d5
+  create-tags: 1b0cccee41d5185e
   template-tags: '096af33ec02d914d'
-  edit-tags: 05fab017a22c48da
-  edit-tag-in-thread-or-poll: 69a8264f0230dc94
+  edit-tags: b3ad1907552bc8bd
+  edit-tag-in-thread-or-poll: 05a343eaa4b98781
   tag-contributions: 833069724c4bdb18
   find-tagged-contributions: aae68efec1787588
   global-search: 6aadcf4870c0b6a7
 title: 분류 태그
 title_source: c86f6830bf302394
 title_generated: 3796507790b8738d
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ translated:
 
 **모든 그룹** 또는 그룹 페이지에서 스레드, 투표, 할 일 목록 위의 **태그**를 선택하고 태그를 고르면 해당 태그가 적용된 항목이 표시됩니다. 목록이 길면 필터 입력란에 입력하여 검색하세요.
 
-![](tags_view.png)
+![All Hands Sailing Club 태그와 태그 편집이 표시된 그룹 태그 필터 메뉴](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ translated:
 
 직접 작성한 토론, 투표, 결론, 댓글에 태그를 적용할 수 있습니다. 그룹 관리자, 스레드 관리자, 토론 배경을 편집할 권한이 있는 사람은 잠기지 않은 스레드의 모든 항목에 태그를 적용할 수 있습니다. 다이렉트 스레드에서는 모든 참여자가 모든 항목에 태그를 적용할 수 있습니다.
 
-스레드나 투표를 시작할 때 **태그** 입력란을 선택하고 태그를 하나 이상 선택하세요.
-
-![](tags_add_new.png)
-
-글자를 입력하면 목록을 필터링할 수 있습니다. 태그를 제거하려면 해당 태그를 다시 선택하거나 태그의 **×**를 선택하세요.
+스레드나 투표를 시작할 때 **태그** 입력란을 선택하고 태그를 하나 이상 선택하세요. 글자를 입력하면 목록을 필터링할 수 있습니다. 태그를 제거하려면 해당 태그를 다시 선택하거나 태그의 **×**를 선택하세요.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ translated:
 
 스레드나 투표를 시작하면서 태그를 만들려면 **태그** 입력란에 이름을 입력하고 Enter를 누르세요.
 
-![새 태그 만들기](tags_create_new.png)
+![태그 입력란에 클럽 태그를 추가하고 새 Boatyard 태그를 입력하는 화면](tags_create_new.png)
 
-![새로 만든 태그](tags_created_new.png)
-
-재무, 운영, 포장, 카페 협력처럼 알아보기 쉬운 짧은 이름을 사용하세요.
+재무, 운영, 요트 대회, 클럽 선단처럼 알아보기 쉬운 짧은 이름을 사용하세요.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ translated:
 
 그룹 페이지에서 **태그**를 열고 **태그 편집**을 선택하거나, **설정**을 열고 **분류 태그**를 선택하세요.
 
-![분류 태그 편집](tags_edit_new.png)
+태그 옆의 연필 아이콘을 선택하여 이름을 변경하거나 색상을 선택한 다음 **저장**을 선택하세요.
 
-태그를 편집하려면 태그 옆의 연필 아이콘을 선택하세요.
-
-![분류 태그 편집](tags_edit_new_pencil.png)
-
-태그 이름을 변경하거나 색상을 선택한 다음 **저장**을 선택하세요.
-
-![태그 색상 편집](tags_edit_name.png)
+![태그 이름과 색상을 편집하는 분류 태그 관리 모달](tags_edit_name.png)
 
 태그를 다른 태그로 병합하려면 해당 태그 옆의 병합 아이콘을 선택하고 유지할 태그를 선택하세요. 기존 태그가 적용된 모든 항목이 선택한 태그로 옮겨집니다.
 
 태그를 삭제하려면 **삭제** 또는 휴지통 아이콘을 선택하세요. 조직의 모든 토론, 투표, 결론, 댓글에서 해당 태그가 제거됩니다.
-
-![태그 삭제](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ translated:
 
 태그 선택 창에는 현재 그룹에서 사용하는 태그, 사용하지 않는 조직 태그, 해당 항목에 선택된 태그가 표시됩니다. 여러 그룹이 있는 조직에서는 **다른 그룹의 태그 보기**를 선택하여 다른 그룹에서만 사용하는 태그를 포함하거나, **이 그룹에서 사용하는 태그 보기**를 선택하여 목록을 다시 좁히세요.
 
-![스레드의 태그 편집](tags_thread_edit.png)
+![스레드 헤더에 열린 인라인 태그 선택 창](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

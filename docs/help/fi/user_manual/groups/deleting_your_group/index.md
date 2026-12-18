@@ -1,15 +1,15 @@
 ---
 title: Ryhmän poistaminen
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: 180c06000a62d3a9
+  introduction: 95f80b0cef5945c6
   group-data-is-permanently-deleted-after-90-days: 92f0e4e59d5cf0ce
 title_source: 9a0868f49f1262ea
 title_generated: cb896766b9865ab0
@@ -25,11 +25,9 @@ Ennen kuin poistat ryhmän, [vie ryhmän tiedot](/en/user_manual/groups/data_exp
 
 Poista ryhmä avaamalla ryhmän sivulla **asetukset** ja valitsemalla **Poista ryhmä**.
 
-![Poista ryhmä -toiminto Oatmilk Cooperativen asetussivulla](group_delete_group.png)
-
 Vahvista poistaminen kirjoittamalla ryhmän tunnus.
 
-![Vahvistuslomake, joka edellyttää Oatmilk Cooperativen tunnusta](group_delete_group_confirm.png)
+![Vahvistuslomake, joka edellyttää All Hands Sailing Clubin tunnusta](group_delete_group_confirm.png)
 
 Kun vahvistat poistamisen:
 

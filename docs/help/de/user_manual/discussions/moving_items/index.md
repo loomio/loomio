@@ -1,14 +1,14 @@
 ---
 title: Einträge zwischen Diskussionen verschieben
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1b989b7a113a9d82
+  introduction: a945a9880407ac4f
 generated:
-  introduction: ca94c3d69cc03763
+  introduction: 92b51871e6f9c9d3
 title_source: d5f8d27c1ae21eb0
 title_generated: 63e5973abb8997e6
 ---
@@ -23,20 +23,16 @@ Gruppenadmins können Einträge verschieben. Mitglieder können ebenfalls Eintr�
 
 1. Öffne das Drei-Punkte-Menü (**⋯**) eines Eintrags und wähle **Eintrag bewegen**.
 
-![](../using_discussions/comment_move.png)
-
 2. Wähle über die Kontrollkästchen die Einträge aus, die du verschieben möchtest, und wähle dann im Banner oben im Thread **Verschieben**.
 
-![](../using_discussions/comment_select.png)
-
-![](../using_discussions/move_items.png)
+![Thread im Auswahlmodus mit einem ausgewählten Kommentar und dem Banner „Verschieben“ oben](../using_discussions/comment_select.png)
 
 3. Wähle die Zielgruppe oder Zieluntergruppe aus und suche dann nach einer bestehenden Diskussion. Um stattdessen eine neue Diskussion zu erstellen, wähle **Neue Diskussion**, füge einen Titel und Kontext hinzu und wähle **Diskussion starten**.
 
-![](../using_discussions/move_items_new_thread.png)
+![Dialog „Einträge verschieben“ mit Zielsuche und der Option, einen neuen Thread zu starten](../using_discussions/move_items_modal.png)
 
 Die ausgewählten Einträge werden aus dem ursprünglichen Thread in den Zielthread verschoben.
 
-![](../using_discussions/new_thread.png)
+![Neuer Thread, der aus dem verschobenen Kommentar zur Anhängerwartung erstellt wurde](../using_discussions/new_thread.png)
 
 Wenn der ursprüngliche Thread nicht mehr benötigt wird, kannst du ihn [sperren](/en/user_manual/discussions/using_discussions/#lock-or-unlock-a-thread). Lösche ihn nur, wenn du sicher bist, dass du ihn nicht mehr brauchst.

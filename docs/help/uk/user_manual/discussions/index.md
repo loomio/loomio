@@ -1,18 +1,18 @@
 ---
 title: Обговорення
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 86ffb9a47e3ea619
+  introduction: 5320bace9ad9e9e6
   common-uses: 5924890605a024b9
   boards-and-governance: 382bbfb65af6a8db
   member-participation: 8a92846db28578bd
@@ -36,7 +36,7 @@ title_generated: 3c7b0ceae687a1c0
 
 Коли люди коментують і голосують, у темі формується запис ключових етапів, до яких ви можете перейти будь-коли. Щоб почати, перегляньте розділи [Розпочати обговорення](/en/user_manual/discussions/starting_a_discussion/) і [Використання тем](/en/user_manual/discussions/using_discussions/).
 
-![Обговорення «Поворотні пляшки для клієнтів кафе» з коментарем і пропозицією](discussion-example.png)
+![Обговорення «Зимові сутінкові перегони та протокол безпеки на воді» з коментарем і пропозицією](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

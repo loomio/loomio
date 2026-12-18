@@ -131,6 +131,24 @@ class Api::V1::GroupsController < Api::V1::RestfulController
     render json: { success: :ok }
   end
 
+  def export_xlsx
+    group = load_and_authorize(:group, :export)
+    GroupExportXlsxWorker.perform_later(group.id, current_user.id)
+    render json: { success: :ok }
+  end
+
+  def export_members_csv
+    group = load_and_authorize(:group, :export)
+    GroupExportCsvWorker.perform_later(group.id, current_user.id, nil, "members")
+    render json: { success: :ok }
+  end
+
+  def export_polls_csv
+    group = load_and_authorize(:group, :export)
+    GroupExportCsvWorker.perform_later(group.id, current_user.id, nil, "polls")
+    render json: { success: :ok }
+  end
+
   def export_html
     group = load_and_authorize(:group, :export)
     GroupExportHtmlWorker.perform_later(group.id, current_user.id)

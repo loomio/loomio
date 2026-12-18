@@ -1,18 +1,18 @@
 ---
 title: Javaslatok
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 473040427f30e681
-  choose-a-proposal-template: 14bd1d71a0e89c66
+  choose-a-proposal-template: ce56493f1e104d7a
   other-proposal-templates: fd3913f76e61bc18
   proposal-records: 11649a2b552ef9c4
 title_source: 834cfc1ee23734e1
@@ -38,7 +38,7 @@ Ez a rész segít kiválasztani és használni a Loomio alapértelmezett javasla
 | [Beleegyezés](consent/) | Biztonságosan kipróbálható, vagy van érdemi kifogás? | A csoport beleegyezésen alapuló döntéshozatalt használ |
 | [Konszenzus](consensus/) | Mi az álláspontod erről a javaslatról? | A csoport közös egyetértésre törekszik |
 
-![](proposal_templates_list.png)
+![Javaslatsablon-választó a Hangulatfelmérés, a Tanács, a Beleegyezés és a Konszenzus sablonnal](proposal_templates_list.png)
 
 Válaszd ki azt a sablont, amelynek válaszlehetőségei illenek a megválaszolandó kérdéshez. Minden sablon oldala bemutatja, mikor érdemes használni, hogyan állíthatod be, milyen a szavazati űrlapja, és hogyan jelennek meg az eredmények.
 

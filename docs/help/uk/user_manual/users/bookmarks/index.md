@@ -1,19 +1,19 @@
 ---
 title: Закладки
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4526320029ca0268
-  save-a-bookmark: 3855beff6126a218
-  view-your-bookmarks: 36d441a4ada6425f
+  save-a-bookmark: ce63e187b8cae1a1
+  view-your-bookmarks: 23a3dde1be726288
   remove-a-bookmark: 5e66cedf4b86c3fa
 generated:
   introduction: 7ab604591c7be4e0
-  save-a-bookmark: b1f5556d3bf24897
-  view-your-bookmarks: 88c67b9bc3341cf7
+  save-a-bookmark: 312c559ea2add638
+  view-your-bookmarks: 3710253a10b8db00
   remove-a-bookmark: 19ac38a73da4d64a
 title_source: 96316f0f6404dbe1
 title_generated: 32aa6efe1bf74a9e
@@ -39,7 +39,7 @@ title_generated: 32aa6efe1bf74a9e
 
 Відкрийте меню дій елемента та виберіть **Зберегти закладку**. Меню дій зазвичай позначене трьома крапками. Для обговорення скористайтеся меню дій біля його заголовка; для коментаря, голосу, пропозиції, опитування чи висновку скористайтеся меню на відповідному елементі.
 
-![](save_bookmark.png)
+![Відкрите меню дій коментаря з виділеним пунктом «Зберегти закладку»](save_bookmark.png)
 
 <!-- translation-section: view-your-bookmarks -->
 
@@ -49,7 +49,7 @@ title_generated: 32aa6efe1bf74a9e
 
 На сторінці «Закладки» першими відображаються елементи, які ви зберегли останніми. У кожному рядку вказано тип елемента та його автора. Виберіть рядок, щоб повернутися до елемента, доданого до закладок.
 
-![](bookmarks_page.png)
+![Сторінка «Закладки» зі списком збережених висновків, голосів, опитувань, коментарів та обговорень із кнопками видалення](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 

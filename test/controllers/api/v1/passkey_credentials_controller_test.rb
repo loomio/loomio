@@ -77,7 +77,7 @@ class Api::V1::PasskeyCredentialsControllerTest < ActionController::TestCase
     sign_in @user
 
     with_forgery_protection do
-      assert_raises(ActionController::InvalidAuthenticityToken) do
+      assert_raises(ActionController::InvalidCrossOriginRequest) do
         post :create, params: { public_key_credential: {} }, format: :json
       end
     end
@@ -90,7 +90,7 @@ class Api::V1::PasskeyCredentialsControllerTest < ActionController::TestCase
     @request.headers['Origin'] = 'null'
 
     with_forgery_protection do
-      assert_raises(ActionController::InvalidAuthenticityToken) do
+      assert_raises(ActionController::InvalidCrossOriginRequest) do
         post :create, params: { public_key_credential: {} }, format: :json
       end
     end

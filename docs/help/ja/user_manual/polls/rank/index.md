@@ -1,26 +1,26 @@
 ---
 title: ランク
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: 16840fa933c3cddd
   when-to-use-rank: 8f0fc894016c3f21
-  example-rank-bottle-designs: f05ce8e8004328a6
-  set-up-the-poll: 175304eb3c285ca8
-  vote: 90b4265d29bd22f8
-  read-the-results: 10a49ef0ae1a163d
-  share-an-outcome: addf793842900923
+  example-rank-bottle-designs: a71fc5ec29a3ae08
+  set-up-the-poll: 0f84787f82e41b80
+  vote: 9b87b0757fae8a8d
+  read-the-results: d745ee85ae9e7be1
+  share-an-outcome: 82951d2ff5786efa
 title_source: a4130d7d2c3a137f
 title_generated: 6843c4068dd41a9c
 ---
@@ -47,9 +47,9 @@ title_generated: 6843c4068dd41a9c
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## 例：ボトルのデザインに順位を付ける
+## 例：練習用ディンギーのクラスに順位を付ける
 
-Oatmilk Cooperativeは、回収して再利用するボトルの試験導入に向けて、4種類のボトルのデザインに順位を付けるようメンバーに依頼します。参加者は、扱いやすさ、耐久性、顧客のニーズ、保管、洗浄設備との適合性を検討します。
+All Hands Sailing Clubは、次の艇数拡大に向けて、4つのディンギーのクラスに順位を付けるようコーチとセーラーに依頼します。参加者は、初心者にとっての安定性、艤装にかかる時間、予備部品の入手しやすさ、艇庫のラックスペースを検討します。
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Oatmilk Cooperativeは、回収して再利用するボトルの試験導入に�
 
 順位付けによって何を決めるのかを示し、選択肢を追加します。**選択肢の数**を設定して、各参加者が順位を付けられる選択肢の数を指定します。例えば、投票者が最大3つの選択肢に順位を付けられる場合、第一希望には3ポイント、第二希望には2ポイント、第三希望には1ポイントが付与され、順位を付けなかった選択肢は0ポイントになります。
 
-![](form.png)
+![4つの練習用ディンギーのクラスと選択肢の数が表示されたランクアンケートのフォーム](form.png)
 
 すべての選択肢の順位が必要な場合は、すべてに順位を付けることを必須にします。参加者がすべてに順位を付けるための情報を十分に持っていない可能性がある場合は、少ない数の選択肢でも投票できるようにします。選択肢をランダムな順序で表示すると、先に表示される選択肢が有利になるのを防ぐのに役立ちます。
 
@@ -67,9 +67,9 @@ Oatmilk Cooperativeは、回収して再利用するボトルの試験導入に�
 
 参加者は選択肢をドラッグして希望する順に並べます。1番が第一希望です。順位付けを説明する投票の理由も追加できます。
 
-![](voting.png)
+![4つのディンギーのクラスを希望順に並べ替え、投票の理由を追加している画面](voting.png)
 
-この例では、投票者は**500 mlの茶色いボトル**を1位、**500 mlの透明なボトル**を2位にしています。どちらもカフェの既存の保管場所と洗浄設備に適しているためです。
+この例では、投票者は**RS Feva**を1位にし、最小限の船体メンテナンスで子どもから大人までのセーリング入門を橋渡しできる点を説明しています。
 
 <!-- translation-section: read-the-results -->
 
@@ -83,9 +83,9 @@ Oatmilk Cooperativeは、回収して再利用するボトルの試験導入に�
 - **平均**：投票者1人当たりの平均ポイントです。
 - **有権者**：その選択肢に順位を付けた人数です。
 
-![](results.png)
+![順位、ポイントの割合、合計ポイント、平均、投票者数が表示されたランクアンケートの結果](results.png)
 
-この例では、**500 mlの茶色いボトル**が1位で、**500 mlの透明なボトル**、**750 mlの茶色いボトル**が続きます。グループは1位のデザインを最初に試し、残りを順位順に代替の選択肢として残しておけます。
+この例では、**RS Feva**が1位で、**Optimist**、**ILCA / Laser**が続きます。クラブは1位のクラスを最初に検討し、残りを順位順に代替の選択肢として残しておけます。
 
 投票の傾向が異なっていても、ポイントの合計が同じになることがあります。選択肢のポイントが僅差の場合や、重要な決定を行う場合は、個々の投票内容と投票の理由を確認します。
 
@@ -94,5 +94,3 @@ Oatmilk Cooperativeは、回収して再利用するボトルの試験導入に�
 ## 結論を共有する
 
 アンケートが締め切られたら、結論を共有します。グループがどの選択肢を採用するのか、実現できなかった場合はどうするのかを示します。結論の仕組みについては、[結論を共有する](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome)を参照してください。
-
-![1位のボトルのデザインを採用する結論](outcome.png)

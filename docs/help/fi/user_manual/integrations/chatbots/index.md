@@ -1,24 +1,24 @@
 ---
 title: Chat-integraatiot
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/chatbots/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 46c095b75ad63f90
-  what-it-looks-like-in-chat: f317dcdbffe349dc
+  what-it-looks-like-in-chat: 78614682ad80d1ef
   generate-a-webhook-url: ededdedfffbe6bcb
-  set-up-a-chat-integration: 5a727120f9967d49
-  invite-to-poll: ffa06cde4354b243
-  automatic-notifications: 21e1f83202af63e1
+  set-up-a-chat-integration: 5ebbcc602e331061
+  invite-to-poll: 611f636522ff3123
+  automatic-notifications: f7f9d1423c621f05
 generated:
   introduction: 02f6dc825d340e35
-  what-it-looks-like-in-chat: 34004d3b6c5fa6fa
+  what-it-looks-like-in-chat: 0aa65de4a4d2696e
   generate-a-webhook-url: 501f3ba1dfaf32a4
-  set-up-a-chat-integration: eaf1817c3b690ed5
-  invite-to-poll: 278e527485b789d5
-  automatic-notifications: c86a21b2d9d9df4a
+  set-up-a-chat-integration: d6fcc08ef0033732
+  invite-to-poll: 688b413e10e0d19b
+  automatic-notifications: 50864860f0ac02f2
 title_source: 0eca19d30c6d7d3c
 title_generated: 28857b17fdd84c01
 ---
@@ -39,7 +39,7 @@ Voit lähettää ilmoituksia chat-huoneeseesi manuaalisesti aina, kun kutsut ihm
 
 ## Miltä ilmoitus näyttää chatissa
 
-![](chatbot_in_slack.png)
+![Esimerkki Slack-kanavalle lähetetystä Loomio-ilmoituksesta](chatbot_in_slack.png)
 
 <!-- translation-section: generate-a-webhook-url -->
 
@@ -62,14 +62,9 @@ Voit yhdistää myös muita palveluja, jotka hyväksyvät saapuvia webhook-kutsu
 Sinun on oltava ryhmän ylläpitäjä, jotta voit lisätä tai muokata chat-integraatioita.
 
 1. Kun olet määrittänyt chat-palvelusi (katso yllä), avaa ryhmäsi sivulla Loomiossa **asetukset** ja valitse **Chat-integraatiot**.
+2. Lisää palvelullesi uusi chat-integraatio, syötä nimi (esimerkiksi "All Hands Sailing Club -chat") ja liitä webhook-URL.
 
-   ![](loomio-group-settings.png)
-
-   ![](loomio-settings-chatbots.png)
-
-2. Lisää palvelullesi uusi chat-integraatio, syötä nimi (esimerkiksi "Discord #general") ja liitä webhook-URL.
-
-   ![](loomio-chatbot-form.png)
+   ![Chat-integraatiolomake, jossa näkyvät nimi, webhook-URL ja automaattisten ilmoitusten valintaruudut](loomio-chatbot-form.png)
 
 3. Valitse tapahtumat, joista haluat lähettää ilmoituksia automaattisesti, tai jätä ne valitsematta, jos haluat lähettää ilmoituksia vain manuaalisesti. Tallenna sitten asetukset. Voit muuttaa näitä asetuksia milloin tahansa.
 
@@ -79,18 +74,10 @@ Sinun on oltava ryhmän ylläpitäjä, jotta voit lisätä tai muokata chat-inte
 
 Jos haluat ilmoittaa chat-huoneeseesi kyselystä tai keskustelusta, avaa kyseinen kysely tai keskustelu ja valitse **Kutsu** (tai jokin muu ilmoitustoiminto, kuten **Jaa johtopäätös**, **Muistuta äänestämään** tai **Kyselyä muokattu**). Valitse chat-integraatiosi vastaanottajaluettelosta ja lähetä ilmoitus.
 
-![](invite_button_on_proposal.png)
-
-![](invite_to_vote_1.png)
-
-![](invite_to_vote_2.png)
-
-![](chatbot_in_slack.png)
+![Hallitse äänestäjiä -ikkuna, jossa chat-integraatio on valittu vastaanottajaksi ja ilmoitusviesti on valmis lähetettäväksi](invite_to_vote_2.png)
 
 <!-- translation-section: automatic-notifications -->
 
 ### Automaattiset ilmoitukset
 
 Jos haluat lähettää ilmoituksen aina, kun tietty tapahtuma toteutuu, muokkaa chat-integraatiota ja valitse kyseinen tapahtuma.
-
-![](chatbot_enable_automatic_notifications.png)

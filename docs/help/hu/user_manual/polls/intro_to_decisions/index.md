@@ -1,10 +1,10 @@
 ---
 title: Javaslatok és szavazások
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 7e98ee48f235ca26
   find-the-right-help: 90c2f6fb19e96ada
@@ -27,14 +27,14 @@ generated:
   polls: 98039b00e7e9bd34
   start-a-proposal-or-poll: '0968465bb756317c'
   choose-whether-to-use-a-discussion: d4b1899a91734f9c
-  in-a-discussion: 962b0afe5b031e63
-  without-a-discussion: 713d9bf4a85eee12
+  in-a-discussion: ff9dac4f38fa5a85
+  without-a-discussion: 66bb5be23f66bc65
   what-happens-next: 6f9853d1ebd6c0cb
   1-create-it: f3e8a61816e977ec
   2-voting-opens: a8960e49d4634159
   3-people-vote: aa6f6cbdc6c18f34
   4-it-closes: de1e70dac49e283e
-  5-share-an-outcome: 855ea851321438c4
+  5-share-an-outcome: 201759b80ac22d7d
 title_source: d45b4ba3cb7a27cb
 title_generated: b90b8b4620a81657
 ---
@@ -106,7 +106,7 @@ Indíts önálló szavazást, ha a beszélgetés már máshol, például egy tal
 
 Nyisd meg a beszélgetést, görgess a válaszok területéhez, válaszd ki a **Szavazás indítása** lehetőséget, majd válassz egy sablont.
 
-![](process_run.png)
+![Szavazás indítása panel egy beszélgetésen belül, amely a javaslat- és szavazássablonokat mutatja](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Nyisd meg a beszélgetést, görgess a válaszok területéhez, válaszd ki a **
 
 Nyisd meg a **Szavazások** lapot a csoport oldalán, válaszd ki az **Új szavazás** lehetőséget, majd válassz egy sablont.
 
-![](standalone_poll.png)
+![Az All Hands Sailing Club Szavazások lapja, amelyen az Új szavazás gomb ki van emelve](standalone_poll.png)
 
 Ha egyszerre hozol létre beszélgetést és szavazást pusztán a szavazatok gyűjtéséhez, kerüld a kétszeri értesítést. Indítsd a beszélgetést értesítés nélkül, és használd a szavazás meghívóját, vagy indítsd a szavazást beszélgetés nélkül.
 
@@ -156,12 +156,8 @@ A szavazás automatikusan lezárul a lezárási időpontban, vagy a szál adminj
 
 ### 5. Oszd meg a következtetést
 
-Amikor a szavazás lezárul, a Loomio megkéri a szál adminjait, hogy osszák meg a következtetést.
-
-![Felhívás a következtetés megadására a javaslat lezárása után](outcome_prompt.png)
-
-A következtetés leírja, milyen döntés született, és mi történik ezután. Az eredmények felett jelenik meg, így az emberek ezt olvassák el először. Amikor közzéteszed, értesítheted az embereket. E-mailt kapnak az eredményekkel és a következtetéssel.
+Amikor a szavazás lezárul, a Loomio megkéri a szál adminjait, hogy osszák meg a következtetést. A következtetés leírja, milyen döntés született, és mi történik ezután. Az eredmények felett jelenik meg, így az emberek ezt olvassák el először. Amikor közzéteszed, értesítheted az embereket. E-mailt kapnak az eredményekkel és a következtetéssel.
 
 Az **Ellenőrzési dátum** beállításával megadhatod, mikor szeretnéd felülvizsgálni a döntést. Ezen a napon a Loomio emlékeztet a döntés felülvizsgálatára.
 
-![Közzétett következtetés ellenőrzési dátummal](outcome_published.png)
+![Közzétett következtetés a Winter Safety and Racing Protocol számára ellenőrzési dátummal](outcome_published.png)

@@ -25,35 +25,23 @@ nb:
     please_enter_a_valid_email_address: Skriv inn en gyldig e-postadresse
     please_accept_the_terms: Godta vilkårene
   tasks:
-    tasks: Oppgaver
-    your_tasks: Dine oppgaver
-    permission_denied: Du har ikke tilgang til å oppdatere denne oppgaven
-    due_date: Frist
-    send_reminder: Send påminnelse (hvis ikke fullført)
-    no_reminder: Ingen påminnelse
-    on_due_date: På fristen
-    1_day_before: 1 dag før
-    2_day_before: 2 dager før
-    3_day_before: 3 dager før
-    7_day_before: 7 dager før
-    task_placeholder: Skriv en oppgave og {'@'}omtal noen for å tildele den
-    add_due_date: Legg til frist
-    task_updated_done: Oppgaven er merket som fullført
-    task_updated_not_done: Oppgaven er merket som ufullført
     status_todo: Å gjøre
     status_done: Fullført
-    due_any: Alle frister
-    due_overdue: Forfalt
-    due_next_7_days: Neste 7 dager
-    due_later: Senere
-    due_none: Ingen frist
     assigned_anyone: Hvem som helst
     assigned_me: Tildelt meg
     search_members: Søk etter medlemmer
-    search_tasks: Søk etter oppgaver
-    no_open_tasks: Du har ingen åpne oppgaver.
-    no_matching_tasks: Ingen oppgaver passer filtrene dine.
-    no_tasks_assigned: Ingen oppgaver er tildelt deg
+    tasks: Sjekklister
+    your_tasks: Dine sjekklister
+    permission_denied: Du har ikke tillatelse til å oppdatere dette sjekklistepunktet
+    status_dismissed: Avvist
+    search_tasks: Søk i sjekklister
+    no_open_tasks: Du har ingen åpne sjekklistepunkter
+    no_matching_tasks: Ingen sjekklistepunkter samsvarer med filtrene dine
+    no_tasks_assigned: Ingen sjekklistepunkter er tildelt deg
+    progress_label: "{done} av {total} fullført"
+    task_placeholder: Legg til et punkt ({'@'}omtale for å tildele, ÅÅÅÅ-MM-DD for påminnelse)
+    set_reminder: Sett påminnelse
+    reminder_date_tooltip: En påminnelse vil bli sendt på denne datoen til alle som er tildelt
   tips:
     get_started_here: Opplev Loomio i 4 enkle trinn
     youve_completed_all_the_steps: "\U0001F389 Du har fullført alle trinnene"
@@ -425,6 +413,7 @@ nb:
       align: Juster
       customize: Tilpass
       undo: Angre
+      dismiss: Avvis
     formatting_help:
       label: Formatering
       title: Lær å bruke Markdown til å formatere teksten din
@@ -940,6 +929,7 @@ nb:
       group_mentioned: "%{actor} omtalte gruppen i: %{title}"
       user_reminded: "%{actor} minner deg på å stemme i: %{title}"
       new_moderator: "%{actor} gjorde deg til moderator for %{title}"
+      task_due: 'Sjekklistepåminnelse: %{title}'
     with_title:
       unknown_sender: Se gjennom e-post fra en ukjent avsender
       comment_replied_to: "%{actor} svarte deg i: %{title}"
@@ -982,6 +972,7 @@ nb:
       group_mentioned: "%{actor} omtalte gruppen i: %{title}"
       user_reminded: "%{actor} minner deg på å stemme i: %{title}"
       new_moderator: "%{actor} gjorde deg til moderator for %{title}"
+      task_due: 'Sjekklistepunkt forfaller i: %{title}'
     without_title:
       unknown_sender: Se gjennom e-post fra ukjent avsender
       discussion_announced: "%{actor} inviterte deg til en diskusjon"
@@ -1021,6 +1012,7 @@ nb:
       user_mentioned: "%{actor} omtalte deg"
       group_mentioned: "%{actor} omtalte gruppen"
       user_reminded: "%{actor} minner deg på å stemme"
+      task_due: Sjekklistepunkt forfaller
     hints:
       poll_closing_soon: Nå passer det å stemme, ombestemme deg eller oppfordre andre til å delta.
       poll_closing_soon_author: Du kan minne folk på å stemme eller forlenge fristen.
@@ -1370,7 +1362,6 @@ nb:
     bullet_list: Liste
     number_list: Nummerert liste
     check_list: Sjekkliste
-    task_list: Oppgaveliste
     reset: Tilbakestill
     text_color: Tekstfarge
     background_color: Bakgrunnsfarge
@@ -1390,6 +1381,7 @@ nb:
     edit_markdown: Rediger Markdown
     markdown_confirm: Noe formatering kan gå tapt når wysiwyg-innhold konverteres til markdown.
     upload_failed: Opplastingen mislyktes
+    task_list: Sjekkliste
   bookmarks:
     bookmarks: Bokmerker
     saved: Bokmerke lagret
@@ -1554,13 +1546,13 @@ nb:
     people: Personer
     recently_online: Nylig pålogget
     recently_online_count: "{count} nylig pålogget"
-    your_tasks: Dine oppgaver
     tasks_todo_count: "{count} å gjøre"
     bookmarks_saved_count: "{count} lagret"
     search_people: Søk etter personer
     direct_thread: Direktetråd
     view_profile: Vis profil
     no_people_found: Fant ingen personer
+    your_tasks: Dine sjekklister
   group_cards:
     this_group_only: Bare denne gruppen
     my_subgroups: Mine undergrupper
@@ -1614,9 +1606,9 @@ nb:
     privacy_description: Styr hvem som kan se gruppen og hvordan folk blir med
     permissions_description: Velg hva medlemmer og admins kan gjøre i denne gruppen
     features: Funksjoner
-    features_description: Slå valgfrie gruppefunksjoner som Kalender og Oppgaver av eller på
     calendar_feature_description: Vis gruppekalenderen og eksterne kalenderstrømmer
-    tasks_feature_description: Vis gruppens oppgavefane for å følge opp oppgaver
+    features_description: Slå valgfrie gruppefunksjoner som Kalender og Sjekklister av eller på
+    tasks_feature_description: Vis fanen for gruppesjekklister for å følge opp sjekklistepunkter
   user_settings_page:
     profile_and_preferences: Profil og innstillinger
     security_and_accounts: Sikkerhet og kontoer
@@ -1730,6 +1722,10 @@ nb:
       leave_group: Forlat gruppen
       deactivate_group: Deaktiver gruppen
       subscription_status: Abonnementsstatus
+      export_data_as_xlsx: Eksporter alle gruppedata som XLSX
+      export_data_as_csv_zip: Eksporter alle gruppedata som CSV (zip)
+      export_members_as_csv: Eksporter medlemmer som CSV
+      export_polls_as_csv: Eksporter avstemninger som CSV
     volume:
       loud: Send e-post ved all aktivitet.
       loud_aria_description: Varselnivået ditt for denne gruppen er satt til Høyt. Du får e-post ved all aktivitet.
@@ -1753,6 +1749,17 @@ nb:
     as_csv: Åpne dem i et regneark
     as_html: Åpne dem i en nettleser
     as_json: Drifte gruppen på min egen server
+    members_csv: Gå gjennom gruppemedlemmer i et regneark
+    members_csv_description: Sender én CSV-fil på e-post med medlemsnavn, e-postadresser, roller, titler, delegatstatus og stemmevekter
+    polls_csv: Gå gjennom avstemninger og beslutninger i et regneark
+    polls_csv_description: Sender én CSV-fil på e-post med avstemninger, deltakertall, innstillinger, konklusjoner og lenker
+    as_xlsx: Åpne alle gruppedata i én regnearkbok
+    as_xlsx_description: Sender én XLSX-arbeidsbok (.xlsx) på e-post med én fane per tabell (grupper, medlemskap, diskusjoner, kommentarer, avstemninger, stemmer og konklusjoner)
+    as_csv_zip: Åpne alle gruppedata som separate CSV-filer
+    as_csv_zip_description: Sender en zip-fil på e-post med én CSV-fil per tabell, uten begrensning på cellelengde i regneark
+    as_html_description: Sender et lesbart HTML-arkiv på e-post med gruppens diskusjoner og avstemninger
+    as_json_description: Sender en JSON-sikkerhetskopi på e-post for å flytte gruppen din til en annen Loomio-server
+    manual_link_suffix: om eksport av dataene dine i brukerhåndboken
   description_card:
     title: Gruppebeskrivelse
     placeholder: Gruppeadminer kan beskrive gruppens formål her, så alle vet hvorfor de er her.
@@ -2626,6 +2633,8 @@ nb:
     too_long: For lang
     edit_warning: Redigering anbefales bare for små endringer eller retting av skrivefeil. Ved større endringer bør du lukke denne %{pollType} og starte en ny.
     no_voting: Kun for diskusjon, stemmegivning er deaktivert
+    export_xlsx: Eksporter resultat (XLSX)
+    export_csv: Eksporter resultat (CSV)
   poll_common_attachment_form:
     label: Vedlegg
   poll_common_add_option:

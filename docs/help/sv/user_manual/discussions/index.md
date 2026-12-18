@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 749de21255d62136
+  introduction: 10435baba6095521
   common-uses: '09a2f38c9bf25fa4'
   boards-and-governance: 1fe343b66f740eab
   member-participation: 8a3f0ed9f1597da0
@@ -14,11 +14,11 @@ generated:
 title: Diskussioner
 title_source: 60157cfcfe3f31c3
 title_generated: 2283ec4f422802cc
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -36,7 +36,7 @@ Du kan använda diskussioner för allt från allmänna uppdateringar till strukt
 
 När deltagarna kommenterar och röstar samlas milstolpar i tråden som du kan hoppa till när som helst. Kom igång genom att läsa [Starta en diskussion](/en/user_manual/discussions/starting_a_discussion/) och [Använda trådar](/en/user_manual/discussions/using_discussions/).
 
-![Diskussionen Returflaskor för kafékunder, med en kommentar och ett förslag](discussion-example.png)
+![Diskussionen Vinterkappsegling i skymningen och säkerhetsprotokoll på vattnet, med en kommentar och ett förslag](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

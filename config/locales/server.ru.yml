@@ -437,14 +437,6 @@ ru:
     reset_email_timeframe: Письмо может идти до 5 минут. Если вы его не видите, не забудьте посмотреть в папке со спамом.
     length_restriction: Пароль должен быть не короче 8 символов.
     forbidden_passwords: Типовые пароли вроде "password" запрещены, так как небезопасны.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Напоминание о задаче: %{name}'
-      greeting: 'Привет, %{name}, срок выполнения следующей задачи %{due}:'
-      view_task: Посмотреть на %{site_name}
-      update_or_comment: Если вы уже выполнили это задание, отметьте его галочкой. Если он не завершен, поделитесь информацией о ходе работы.
-      due_today: сегодня
-      due_in_count_days: через %{count} дней
   group_mailer:
     resend: 'НАПОМИНАЕМ: %{member} ждет, когда вы вступите в %{group_name}'
     destroy_warning:

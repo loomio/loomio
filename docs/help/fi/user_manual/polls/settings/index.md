@@ -1,29 +1,29 @@
 ---
 title: Asetukset
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
   who-can-vote: c9cb72fec8cea6aa
@@ -31,30 +31,28 @@ sections:
 generated:
   introduction: 40a56c2363ccd2fd
   setting-up-a-proposal-or-poll: e63f3d4fd70d0824
-  proposal-and-poll-templates: 73a219971272c23b
+  proposal-and-poll-templates: a63b9ed5da03ca2f
   add-content: dcb13bca5f8e9b1d
-  voting-options: fd4e4d090e1c4570
-  edit-voting-options: a188e3cea92a71c8
+  voting-options: f573f9fd8501a46b
+  edit-voting-options: 8084584611613f3c
   opening-time: 4b0f5d264fd54090
-  more-settings: c974a66652d65818
+  more-settings: 640f3bb7480618e4
   reminder: 2cdbf6c2fbe3c73d
   anonymous-voting: 4a03003598003318
-  vote-reason: 589637a1ed5a8c2a
+  vote-reason: 8b88869c37aec3e4
   hide-results: dab89aac4845a89d
-  managing-polls: 736846c8c0a7c63a
+  managing-polls: cdbb0564d79755bb
   edit-poll: 255183fe4fffac9b
-  notification-history: 678a71b017d1ba31
+  notification-history: b53d3467d725bda5
   export-poll: ab6467c087018c13
-  print: 00dffe6682421fff
-  delete: 6dc3452ff74016b4
+  print: 39508057cef9c5ac
+  delete: 40b3b6e1b06df1f9
   save-bookmark: a8a3baefd1aba243
   save-as-template: 01e65d30084f242c
   who-can-vote: da15a8e563c6216a
   editing-settings-before-voting-opens: 4c6519696dc3dc8d
 title_source: 74a883a037bc227f
 title_generated: 8af481aba70ae8df
-needs_review:
-  vote-reason: use "vaihtoehto" instead of "asetukset" for "option"
 ---
 
 <!-- translation-section: introduction -->
@@ -72,8 +70,6 @@ Määritä, miten ehdotus tai kysely toimii, ketkä voivat äänestää ja miten
 ### Ehdotus- ja kyselymallit
 
 Valitse ehdotus- tai kyselymalli, jota haluat käyttää.
-
-![](proposal_templates.png)
 
 ![Ehdotuslomake otsikosta ja tiedoista äänestysvaihtoehtoihin, kestoon, äänestysoikeuteen ja supistettuun Lisää asetuksia -paneeliin](proposal_new.png)
 
@@ -100,8 +96,6 @@ Jokaisessa mallissa on oletusarvoiset äänestysvaihtoehdot. Mallista riippuen v
 - Muuta äänestysvaihtoehtojen järjestystä vetämällä siirtokahvasta.
 - Valitse **Lisää vaihtoehto** lisätäksesi äänestysvaihtoehdon, kun malli sallii omat vaihtoehdot.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Muokkaa äänestysvaihtoehtoja
@@ -113,7 +107,7 @@ Valitse äänestysvaihtoehdon vieressä oleva kynäkuvake muokataksesi vaihtoeht
 - **Merkitys:** Lause, joka selittää, mitä tämän vaihtoehdon valitseminen tarkoittaa.
 - **Perustelukysymys:** Kysymys, joka kannustaa äänestäjiä perustelemaan valintansa.
 
-![](proposal_edit_option.png)
+![Muokkaa äänestysvaihtoehtoa -valintaikkuna, jossa näkyvät Vaihtoehdon nimi, Kuvake, Merkitys ja Perustelukysymys](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -145,7 +139,7 @@ Kun aloitat kyselyn, jonka asetuksena on **Vain valitut henkilöt**, **Hallitse 
 
 Avaa **Lisää asetuksia** määrittääksesi muistutukset, anonyymin äänestyksen, äänten perustelut, tulosten näkyvyyden, [päätösvaltaisuuden](/en/user_manual/polls/quorum/), [painotetun äänestyksen](/en/user_manual/polls/weighted_voting/) ja asetuksen **Näytä vaihtoehdot satunnaisessa järjestyksessä** (käytettävissä Valinta-, Pisteytys-, Pistejako- ja Järjestys-kyselyissä vähentämään vaihtoehtojen järjestyksen vaikutusta ääniin).
 
-![](settings_advanced.png)
+![Laajennettu Lisää asetuksia -paneeli, jossa näkyvät muistutukset, anonyymi äänestys, äänten perustelut, tulosten näkyvyys, päätösvaltaisuus ja painotettu äänestys](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -177,7 +171,7 @@ Katso sivulta [Anonyymi äänestys](/en/user_manual/polls/anonymous_voting), mit
 
 ### Äänen perustelu
 
-Pyydä äänestäjiä perustelemaan, miksi he äänestivät valitsemallaan tavalla. Käytettävissä olevat asetukset riippuvat mallista:
+Pyydä äänestäjiä perustelemaan, miksi he äänestivät valitsemallaan tavalla. Käytettävissä olevat vaihtoehdot riippuvat mallista:
 
 - **Valinnainen:** Äänestäjät voivat valita, antavatko he äänelleen perustelun.
 - **Pakollinen eri mieltä olemisen tai estämisen yhteydessä:** Äänestäjien on annettava perustelu, kun he valitsevat vaihtoehdon, jossa on Eri mieltä- tai Veto-kuvake.
@@ -185,9 +179,7 @@ Pyydä äänestäjiä perustelemaan, miksi he äänestivät valitsemallaan taval
 - **Pakollinen:** Jokaisen äänestäjän on annettava perustelu.
 - **Poissa käytöstä:** Poistaa äänen perustelukentän.
 
-![](vote_reason_options.png)
-
-Ehdolliset asetukset määräytyvät äänestyskuvakkeen, eivät vaihtoehdon nimen, mukaan, joten ne pätevät edelleen, vaikka muuttaisit Eri mieltä -vaihtoehdon nimeksi Vastaväite. Suostumus-mallin oletusasetus on **Pakollinen eri mieltä olemisen tai estämisen yhteydessä**, Konsensus-mallin oletusasetus on **Pakollinen estettäessä** ja muiden mallien oletusasetus on **Valinnainen**. Kyselyn laatija voi muuttaa tätä asetusta yksittäisessä kyselyssä.
+Ehdolliset valinnat määräytyvät äänestyskuvakkeen, eivät vaihtoehdon nimen, mukaan, joten ne pätevät edelleen, vaikka muuttaisit Eri mieltä -vaihtoehdon nimeksi Vastaväite. Suostumus-mallin oletusvalinta on **Pakollinen eri mieltä olemisen tai estämisen yhteydessä**, Konsensus-mallin oletusvalinta on **Pakollinen estettäessä** ja muiden mallien oletusvalinta on **Valinnainen**. Kyselyn laatija voi muuttaa tätä valintaa yksittäisessä kyselyssä.
 
 **Rajoita perustelu enintään 500 merkkiin:** Oletusarvoisesti valittuna, jotta äänten perustelut pysyvät tiiviinä. Poista valinta, jos haluat sallia pidemmät perustelut.
 
@@ -212,7 +204,7 @@ Ennen äänestyksen alkamista kuka tahansa, jolla on oikeus muokata kyselyä, vo
 
 Avaa kyselyn oikeassa alakulmassa oleva kolmen pisteen valikko.
 
-![](proposal_edit.png)
+![Kyselykortti, jonka kolmen pisteen hallintavalikko on avoinna](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -234,7 +226,7 @@ Ryhmän ylläpitäjät voivat tallentaa malleja. Myös jäsenet voivat tallentaa
 
 **Ilmoitushistoria** näyttää, kenelle ilmoituksia on lähetetty ja onko kukin ilmoitus luettu.
 
-![](proposal_notification_history.png)
+![Ilmoitushistoria-ikkuna, jossa näkyy, kenelle kyselystä on lähetetty ilmoitus ja onko kukin ilmoitus luettu](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -248,15 +240,13 @@ Valitse **Viedä**, kun haluat ladata kyselyn tilan ja tulokset taulukkotiedosto
 
 Avaa ketjun kolmen pisteen valikko ja valitse **Tulosta**, niin keskustelusta ja sen kyselyistä avautuu tulostettava HTML-näkymä. Voit tulostaa sen tai tallentaa sen PDF-tiedostona julkaisemista tai arkistointia varten.
 
-![](proposal_print.png#width-80)
+![Tulostettava HTML-raportti keskustelusta ja sen kyselyn tuloksista](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Poista
 
 Valitse **Poistaa** ja vahvista, että haluat poistaa kyselyn pysyvästi. Poistettuja kyselyjä ei voi palauttaa. Ketjuun jää **Kohde poistettu** -merkintä.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

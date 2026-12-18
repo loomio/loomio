@@ -25,35 +25,23 @@ lv:
     please_enter_a_valid_email_address: Lūdzu, ievadi derīgu e-pasta adresi
     please_accept_the_terms: Lūdzu, piekrīti noteikumiem
   tasks:
-    tasks: Uzdevumi
-    your_tasks: Tavi uzdevumi
-    permission_denied: Tev nav tiesību atjaunināt šo uzdevumu
-    due_date: Termiņš
-    send_reminder: Sūtīt atgādinājumu (ja nav izpildīts)
-    no_reminder: Bez atgādinājuma
-    on_due_date: Termiņa dienā
-    1_day_before: 1 dienu iepriekš
-    2_day_before: 2 dienas iepriekš
-    3_day_before: 3 dienas iepriekš
-    7_day_before: 7 dienas iepriekš
-    task_placeholder: Ievadi uzdevumu un {'@'}piemini kādu, lai to piešķirtu
-    add_due_date: Pievienot termiņu
-    task_updated_done: Uzdevums atzīmēts kā izpildīts!
-    task_updated_not_done: Uzdevums atzīmēts kā nepabeigts
     status_todo: Darāms
     status_done: Izpildīts
-    due_any: Jebkurš termiņš
-    due_overdue: Nokavēts
-    due_next_7_days: Nākamās 7 dienas
-    due_later: Vēlāk
-    due_none: Bez termiņa
     assigned_anyone: Jebkurš
     assigned_me: Piešķirti man
     search_members: Meklēt dalībniekus
-    search_tasks: Meklēt uzdevumus
-    no_open_tasks: Tev nav neviena atvērta uzdevuma.
-    no_matching_tasks: Neviens uzdevums neatbilst taviem filtriem.
-    no_tasks_assigned: Tev nav piešķirts neviens uzdevums
+    tasks: Kontrolsaraksti
+    your_tasks: Tavi kontrolsaraksti
+    permission_denied: Tev nav atļaujas atjaunināt šo kontrolsaraksta vienumu
+    status_dismissed: Noraidīts
+    search_tasks: Meklēt kontrolsarakstos
+    no_open_tasks: Tev nav neviena atvērta kontrolsaraksta vienuma
+    no_matching_tasks: Neviens kontrolsaraksta vienums neatbilst taviem filtriem
+    no_tasks_assigned: Tev nav piešķirts neviens kontrolsaraksta vienums
+    progress_label: "{done} no {total} izpildīti"
+    task_placeholder: Pievienot vienumu ({'@'}piemini, lai piešķirtu, GGGG-MM-DD atgādinājumam)
+    set_reminder: Iestatīt atgādinājumu
+    reminder_date_tooltip: Šajā datumā visiem piešķirtajiem dalībniekiem tiks nosūtīts atgādinājums
   tips:
     get_started_here: Iepazīsti Loomio 4 vienkāršos soļos
     youve_completed_all_the_steps: "\U0001F389 Visi soļi ir izpildīti!"
@@ -425,6 +413,7 @@ lv:
       align: Līdzināt
       customize: Pielāgot
       undo: Atsaukt
+      dismiss: Noraidīt
     formatting_help:
       label: Formatēšana
       title: Uzzini, kā formatēt tekstu ar Markdown
@@ -940,6 +929,7 @@ lv:
       group_mentioned: "%{actor} pieminēja grupu: %{title}"
       user_reminded: "%{actor} atgādina tev balsot: %{title}"
       new_moderator: "%{actor} iecēla tevi par %{title} moderatoru"
+      task_due: 'Kontrolsaraksta atgādinājums: %{title}'
     with_title:
       unknown_sender: Lūdzu, pārbaudi e-pastu no neatpazīta sūtītāja
       comment_replied_to: "%{actor} atbildēja tev: %{title}"
@@ -982,6 +972,7 @@ lv:
       group_mentioned: "%{actor} pieminēja grupu: %{title}"
       user_reminded: "%{actor} atgādina nobalsot: %{title}"
       new_moderator: "%{actor} iecēla tevi par %{title} moderatoru"
+      task_due: 'Pienācis kontrolsaraksta vienuma termiņš: %{title}'
     without_title:
       unknown_sender: Pārskati e-pastu no neatpazīta sūtītāja
       discussion_announced: "%{actor} uzaicināja tevi uz diskusiju"
@@ -1021,6 +1012,7 @@ lv:
       user_mentioned: "%{actor} tevi pieminēja"
       group_mentioned: "%{actor} pieminēja grupu"
       user_reminded: "%{actor} atgādina nobalsot"
+      task_due: Pienācis kontrolsaraksta vienuma termiņš
     hints:
       poll_closing_soon: Tagad ir īstais brīdis nobalsot, mainīt savu izvēli vai mudināt citus piedalīties.
       poll_closing_soon_author: Vari atgādināt citiem nobalsot vai pagarināt termiņu.
@@ -1370,7 +1362,6 @@ lv:
     bullet_list: Saraksts
     number_list: Numurēts saraksts
     check_list: Kontrolsaraksts
-    task_list: Uzdevumu saraksts
     reset: Atiestatīt
     text_color: Teksta krāsa
     background_color: Fona krāsa
@@ -1390,6 +1381,7 @@ lv:
     edit_markdown: Rediģēt Markdown
     markdown_confirm: Pārveidojot wysiwyg saturu uz markdown, daļa formatējuma var pazust.
     upload_failed: Augšupielāde neizdevās
+    task_list: Kontrolsaraksts
   bookmarks:
     bookmarks: Grāmatzīmes
     saved: Grāmatzīme saglabāta
@@ -1554,13 +1546,13 @@ lv:
     people: Cilvēki
     recently_online: Nesen tiešsaistē
     recently_online_count: "{count} nesen tiešsaistē"
-    your_tasks: Tavi uzdevumi
     tasks_todo_count: "{count} veicami"
     bookmarks_saved_count: "{count} saglabāti"
     search_people: Meklēt cilvēkus
     direct_thread: Tiešais pavediens
     view_profile: Skatīt profilu
     no_people_found: Cilvēki nav atrasti
+    your_tasks: Tavi kontrolsaraksti
   group_cards:
     this_group_only: Tikai šī grupa
     my_subgroups: Manas apakšgrupas
@@ -1614,9 +1606,9 @@ lv:
     privacy_description: Nosaki, kas var redzēt grupu un kā cilvēki pievienojas
     permissions_description: Izvēlies, ko dalībnieki un administratori var darīt šajā grupā
     features: Funkcijas
-    features_description: Ieslēdz vai izslēdz papildu grupas funkcijas, piemēram, Kalendāru un Uzdevumus
     calendar_feature_description: Rādi grupas kalendāru un ārējo kalendāru plūsmas
-    tasks_feature_description: Rādi grupas uzdevumu cilni darāmo darbu pārskatīšanai
+    features_description: Ieslēdz vai izslēdz izvēles grupas funkcijas, piemēram, Kalendāru un Kontrolsarakstus
+    tasks_feature_description: Rādīt grupas kontrolsarakstu cilni kontrolsaraksta vienumu izsekošanai
   user_settings_page:
     profile_and_preferences: Profils un iestatījumi
     security_and_accounts: Drošība un konti
@@ -1730,6 +1722,10 @@ lv:
       leave_group: Pamest grupu
       deactivate_group: Deaktivizēt grupu
       subscription_status: Abonementa statuss
+      export_data_as_xlsx: Eksportēt visus grupas datus XLSX formātā
+      export_data_as_csv_zip: Eksportēt visus grupas datus CSV (zip) formātā
+      export_members_as_csv: Eksportēt dalībniekus CSV formātā
+      export_polls_as_csv: Eksportēt aptaujas CSV formātā
     volume:
       loud: Sūtīt e-pastu par jebkuru aktivitāti.
       loud_aria_description: Tavu paziņojumu skaļums šai grupai ir iestatīts uz Skaļš. Tu saņemsi e-pastu par jebkuru aktivitāti.
@@ -1753,6 +1749,17 @@ lv:
     as_csv: Atvērt izklājlapā
     as_html: Atvērt pārlūkprogrammā
     as_json: Viesot šo grupu savā serverī
+    members_csv: Pārskatīt grupas dalībniekus izklājlapā
+    members_csv_description: Nosūta e-pastā vienu CSV failu ar dalībnieku vārdiem, e-pastiem, lomām, amatiem, delegāta statusu un balss svaru
+    polls_csv: Pārskatīt aptaujas un lēmumus izklājlapā
+    polls_csv_description: Nosūta e-pastā vienu CSV failu ar aptaujām, dalībnieku skaitu, iestatījumiem, secinājumiem un saitēm
+    as_xlsx: Atvērt visus grupas datus vienā izklājlapas darbgrāmatā
+    as_xlsx_description: Nosūta e-pastā vienu XLSX darbgrāmatu (.xlsx) ar atsevišķu cilni katrai tabulai (grupas, dalība, diskusijas, komentāri, aptaujas, nostājas un secinājumi)
+    as_csv_zip: Atvērt visus grupas datus kā atsevišķus CSV failus
+    as_csv_zip_description: Nosūta e-pastā zip failu ar vienu CSV katrai tabulai bez izklājlapas šūnas garuma ierobežojuma
+    as_html_description: Nosūta e-pastā salasāmu HTML arhīvu ar tavas grupas diskusijām un aptaujām
+    as_json_description: Nosūta e-pastā JSON dublējumu tavas grupas pārcelšanai uz citu Loomio serveri
+    manual_link_suffix: par savu datu eksportēšanu lietotāja rokasgrāmatā
   description_card:
     title: Grupas apraksts
     placeholder: Grupas administratori šeit var aprakstīt grupas mērķi, lai visi zinātu, kāpēc viņi te ir.
@@ -2626,6 +2633,8 @@ lv:
     too_long: Pārāk garš
     edit_warning: Rediģēšana ir ieteicama tikai nelielām izmaiņām vai pareizrakstības kļūdu labošanai. Būtiskām izmaiņām slēdz šo %{pollType} un sāc jaunu.
     no_voting: Tikai diskusijai, balsošana atspējota
+    export_xlsx: Eksportēt rezultātus (XLSX)
+    export_csv: Eksportēt rezultātus (CSV)
   poll_common_attachment_form:
     label: Pielikumi
   poll_common_add_option:

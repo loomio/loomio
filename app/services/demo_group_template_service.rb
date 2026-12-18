@@ -2,6 +2,7 @@ class DemoGroupTemplateService
   require "digest"
   TEMPLATE_KEY_PATTERN = /\A[a-z0-9_-]+\z/
   TEMPLATE_ROOT = Rails.root.join("config", "demo_groups")
+  RENDER_VERSION = "html-v3"
   POLL_CONFIGURATION_KEYS = %w[
     agree_target
     anonymous
@@ -29,6 +30,7 @@ class DemoGroupTemplateService
   def self.template_digest(template_key)
     path = TEMPLATE_ROOT.join("#{template_key}.yml")
     digest = Digest::SHA256.file(path)
+    digest.update(RENDER_VERSION)
     yaml = YAML.safe_load_file(path)
     %w[cover_photo logo].each do |key|
       asset = yaml[key].presence && Rails.root.join(yaml[key])
@@ -166,6 +168,9 @@ class DemoGroupTemplateService
       group.subscription.update!(owner: user)
       MembershipService.add_member(group: group, user: user)
       group.add_admin!(user)
+      # Provision voting stances synchronously so the recipient can vote on
+      # open polls right away instead of waiting for the background queue.
+      PollService.group_members_added(group.id)
       notifications = create_notifications!(load_template.fetch("notifications"), people, discussions, polls)
 
       Result.new(group: group, discussions: discussions, polls: polls, notifications: notifications)
@@ -178,13 +183,17 @@ class DemoGroupTemplateService
     template = load_template
     people = create_people!(template.fetch("people"))
     facilitator = people.fetch(template.fetch("facilitator"))
-    group = create_group!(template, actor: recipient || facilitator, queued: recipient.nil? && !public_showcase)
+    group = create_group!(template, actor: recipient || facilitator, people: people, queued: recipient.nil? && !public_showcase)
     add_people!(group, people, template.fetch("people"), facilitator)
     group.add_admin!(recipient) if recipient
     create_tags!(group, template.fetch("tags", []))
 
-    discussions = create_discussions!(template.fetch("discussions"), group, people)
-    comments = template.fetch("comments", [])
+    discussion_definitions = template.fetch("discussions")
+    discussions = create_discussions!(discussion_definitions, group, people)
+    nested_comments = discussion_definitions.flat_map do |definition|
+      Array(definition["comments"]).map { |comment| comment.merge("discussion" => definition.fetch("key")) }
+    end
+    comments = nested_comments + template.fetch("comments", [])
     comments_by_key = {}
     create_comments!(comments.reject { |definition| definition["deferred"] }, discussions, people, comments_by_key)
     polls = create_polls!(template.fetch("polls"), group, people, discussions)
@@ -225,15 +234,18 @@ class DemoGroupTemplateService
         new_person.detected_locale = "en"
         new_person.experiences = { hideOnboarding: true }
       end
+      if person.email.end_with?(".example") && person.name != attributes.fetch("name")
+        person.update!(name: attributes.fetch("name"))
+      end
       attach_person_avatar!(person, attributes["avatar"]) if attributes["avatar"].present?
       [ attributes.fetch("key"), person ]
     end
   end
 
   def attach_person_avatar!(person, relative_path)
-    return if person.uploaded_avatar.attached?
-
     path = template_asset_path(relative_path)
+    return if person.uploaded_avatar.attached? && person.uploaded_avatar.filename.to_s == path.basename.to_s
+
     person.uploaded_avatar.attach(io: StringIO.new(path.binread), filename: path.basename.to_s)
     person.update!(avatar_kind: "uploaded")
   end
@@ -253,11 +265,11 @@ class DemoGroupTemplateService
     end
   end
 
-  def create_group!(template, actor:, queued:)
+  def create_group!(template, actor:, people:, queued:)
     group = Group.new(
       name: template.fetch("name"),
-      description: template.fetch("description"),
-      description_format: "md",
+      description: render_html(template.fetch("description"), people: people),
+      description_format: "html",
       group_privacy: public_showcase ? "open" : template.fetch("group_privacy"),
       membership_granted_upon: template.fetch("membership_granted_upon"),
       discussion_privacy_options: public_showcase ? "public_only" : "private_only",
@@ -368,7 +380,9 @@ class DemoGroupTemplateService
 
   def create_discussions!(definitions, group, people)
     definitions.to_h do |definition|
-      description, image_blobs = prepare_inline_images(definition.fetch("description"))
+      raw_description, image_blobs = prepare_inline_images(definition.fetch("description"))
+      raw_format = definition.fetch("description_format", "md")
+      description = render_html(raw_description, format: raw_format, people: people)
       discussion = DiscussionService.create(
         params: {
           group_id: group.id,
@@ -378,7 +392,7 @@ class DemoGroupTemplateService
           polls_one_at_a_time: false,
           title: definition.fetch("title"),
           description: description,
-          description_format: definition.fetch("description_format", "md")
+          description_format: "html"
         },
         actor: people.fetch(definition.fetch("actor"))
       )
@@ -397,11 +411,11 @@ class DemoGroupTemplateService
       else
         discussions.fetch(definition.fetch("discussion"))
       end
-      body, image_blobs = prepare_inline_images(definition.fetch("body"))
+      raw_body, image_blobs = prepare_inline_images(definition.fetch("body"))
       comment = Comment.new(
         parent: parent,
-        body: body,
-        body_format: "md"
+        body: render_html(raw_body, people: people),
+        body_format: "html"
       )
       CommentService.create(comment: comment, actor: people.fetch(definition.fetch("actor")))
       raise ActiveRecord::RecordInvalid, comment unless comment.persisted?
@@ -464,8 +478,8 @@ class DemoGroupTemplateService
           topic_id: discussion.topic_id,
           poll_type: definition.fetch("poll_type"),
           title: definition.fetch("title"),
-          details: definition.fetch("details"),
-          details_format: "md",
+          details: render_html(definition.fetch("details"), people: people),
+          details_format: "html",
           poll_option_names: poll_option_names(definition),
           closing_at: definition.fetch("closing_in_days").days.from_now,
           notify_on_open: false
@@ -507,11 +521,19 @@ class DemoGroupTemplateService
       else
         poll.stances.latest.find_by!(participant: people.fetch(definition.fetch("parent_vote_by")))
       end
-      comment = Comment.new(parent: parent, body: definition.fetch("body"), body_format: "md")
+      comment = Comment.new(
+        parent: parent,
+        body: render_html(definition.fetch("body"), people: people),
+        body_format: "html"
+      )
       CommentService.create(comment: comment, actor: people.fetch(definition.fetch("actor")))
       raise ActiveRecord::RecordInvalid, comment unless comment.persisted?
       comments[definition.fetch("key")] = comment
     end
+  end
+
+  def render_html(content, people:, format: "md")
+    MarkdownService.render_html_with_mentions(content, users: people.values, format: format)
   end
 
   # Seed a visible change of mind only after the objection has replies. The
@@ -521,11 +543,13 @@ class DemoGroupTemplateService
     definitions.each do |definition|
       poll = polls.fetch(definition.fetch("key"))
       if definition["revised_details"] || definition["revised_title"]
+        revised_details = definition["revised_details"] ? render_html(definition.fetch("revised_details"), people: people) : poll.details
         PollService.update(
           poll: poll,
           params: {
             title: definition.fetch("revised_title", poll.title),
-            details: definition.fetch("revised_details", poll.details)
+            details: revised_details,
+            details_format: "html"
           },
           actor: people.fetch(definition.fetch("actor"))
         )
@@ -546,7 +570,7 @@ class DemoGroupTemplateService
     definitions.each do |definition|
       next unless definition.fetch("closed", false)
 
-      close_poll!(polls.fetch(definition.fetch("key")), people.fetch(definition.fetch("actor")), definition)
+      close_poll!(polls.fetch(definition.fetch("key")), people.fetch(definition.fetch("actor")), definition, people)
     end
   end
 
@@ -565,12 +589,16 @@ class DemoGroupTemplateService
     poll.poll_options.zip(scores).to_h { |option, score| [ option.name, score ] }
   end
 
-  def close_poll!(poll, actor, definition)
+  def close_poll!(poll, actor, definition, people)
     PollService.close(poll: poll, actor: actor)
     return unless definition["outcome"]
 
     OutcomeService.create(
-      outcome: Outcome.new(poll: poll, statement: definition.fetch("outcome"), statement_format: "md"),
+      outcome: Outcome.new(
+        poll: poll,
+        statement: render_html(definition.fetch("outcome"), people: people),
+        statement_format: "html"
+      ),
       actor: actor
     )
   end

@@ -1,36 +1,36 @@
 ---
 title: Benachrichtigungen
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 806ccb05edf500ed
   two-ways-to-begin: ab4bede7065085f7
-  notifications-in-loomio: 887b621bd609e3bf
+  notifications-in-loomio: 80cb002d67df679f
   catch-up: 8dcc609f33255a96
-  choose-your-catch-up-schedule: ab21093999278070
+  choose-your-catch-up-schedule: fa966cfcd928f0e1
   mark-a-catch-up-as-read: fd00663a21a92b65
   group-and-thread-notification-settings: bce147758258fc3c
-  group-notification-settings: c78b229a7cf7c9f0
-  thread-notification-settings: b7cf35fec8b8b435
+  group-notification-settings: '0808bdab353d88c1'
+  thread-notification-settings: 8c71ad5d9429742c
   email-delivery: 3414a6c9d57e721d
   enable-mobile-notifications-with-web-push: c5e9a22fcd4c8072
-  turn-off-external-notifications: 7e5648729cbf3859
+  turn-off-external-notifications: '07948cd4e8ff8743'
 title_source: 788011833a5a0f22
 title_generated: f7205df4f1e2d6bc
 needs_review:
@@ -76,7 +76,7 @@ Diese Standardeinstellungen gelten, wenn du einer Gruppe beitrittst. Threads üb
 
 Wähle das Glockensymbol oben rechts, um deine Benachrichtigungen in Loomio zu öffnen. Die Zahl auf dem Symbol zeigt an, wie viele ungelesene Benachrichtigungen du hast.
 
-![](in_app_notifications.png)
+![Das über das Glockensymbol in der oberen Leiste geöffnete Benachrichtigungsmenü](in_app_notifications.png)
 
 Wähle eine Benachrichtigung aus, um die zugehörige Diskussion oder Abstimmung zu öffnen.
 
@@ -102,8 +102,6 @@ Loomio sendet keine Zusammenfassung, wenn es im betreffenden Zeitraum keine noch
 
 Über den Link **Benachrichtigungen deaktivieren** in einer Zusammenfassungs-E-Mail kannst du Zusammenfassungs-E-Mails ändern oder abstellen, ohne dich anzumelden. Melde dich bei Loomio an, um die vollständige Seite **Benachrichtigungseinstellungen** zu öffnen.
 
-![Benachrichtigungseinstellungen im Benutzermenü](sidebar_notification_settings.png)
-
 Neue Konten beginnen mit einer täglichen Zusammenfassung. Folgende Zeitpläne stehen zur Auswahl:
 
 - **Niemals**, um die Zusammenfassung abzuschalten
@@ -113,7 +111,7 @@ Neue Konten beginnen mit einer täglichen Zusammenfassung. Folgende Zeitpläne s
 
 Loomio sendet die Zusammenfassung morgens entsprechend der Zeitzone in deinem Profil.
 
-![Einstellung des Zeitplans für die Zusammenfassung](digest_email_setting.png)
+![Benachrichtigungseinstellungen mit dem Auswahlmenü für den Zeitplan der Zusammenfassung und den E-Mail-Einstellungen pro Gruppe](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -140,8 +138,6 @@ So änderst du die Benachrichtigungseinstellung für eine Gruppe:
 1. Öffne die Gruppenseite.
 2. Öffne **Einstellungen** und wähle **Benachrichtigungseinstellungen**.
 
-![Benachrichtigungseinstellungen auf einer Gruppenseite](group_notifications.png)
-
 Wähle **Nur zum Aufholen**, **Bei Benachrichtigung** oder **Alle Aktivitäten**. Wenn deine Zusammenfassung auf **Niemals** eingestellt ist, wird **Nur zum Aufholen** durch **Keine E-Mail-Updates** oder **Keine Push-Updates** ersetzt.
 
 Wähle **Auf alle Gruppen anwenden**, um dieselbe Einstellung für alle deine Gruppen zu verwenden.
@@ -155,8 +151,6 @@ Wähle **Auf alle Gruppen anwenden**, um dieselbe Einstellung für alle deine Gr
 Um die Benachrichtigungseinstellungen für einen einzelnen Thread zu ändern, öffne die Benachrichtigungssteuerung in der Seitenleiste des Threads.
 
 ![Die Benachrichtigungssteuerung in einem Thread](thread_subscribe.png)
-
-![Thread-Benachrichtigungseinstellungen](thread_notifications.png)
 
 In den Thread-Benachrichtigungseinstellungen stehen ebenfalls **Nur zum Aufholen**, **Bei Benachrichtigung** und **Alle Aktivitäten** zur Auswahl. Eine Thread-Einstellung hat für diesen Thread Vorrang vor der Gruppeneinstellung.
 
@@ -206,7 +200,3 @@ Sobald Push in mindestens einem Browser aktiviert ist, kannst du in den Benachri
 ## Deaktiviere externe Benachrichtigungen
 
 Um E-Mail- und Push-Benachrichtigungen zu Aktivitäten in Gruppen und Threads abzustellen, öffne **Benutzereinstellungen → Benachrichtigungseinstellungen**. Stelle die Zusammenfassung auf **Niemals** und wähle dann **Keine E-Mail-Updates** sowie **Keine Push-Updates**. Benachrichtigungen und Aktivitäten bleiben verfügbar, wenn du Loomio öffnest.
-
-![Stelle die Zusammenfassung auf Niemals](turn_off_all_emails_1.png)
-
-![Deaktiviere Aktualisierungen für Gruppen](turn_off_all_emails_2.png)

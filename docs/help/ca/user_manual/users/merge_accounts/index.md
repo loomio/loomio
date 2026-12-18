@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 87aaf416222c3113
-  start-the-merge: 8b0b0953a1516a02
+  start-the-merge: 15e7fcf4967107eb
   verify-the-account-you-want-to-keep: dec47d76fdddf8a3
   what-happens-after-the-merge: 27d53610e35e0b57
 title: Combina comptes
 title_source: 3f284252b3814ab3
 title_generated: 87fd0c9a049311d4
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -42,9 +42,6 @@ Necessites accés a tots dos comptes i a l'adreça electrònica del compte que v
 1. Inicia sessió al **compte que vols eliminar**.
 2. Obre la barra lateral i selecciona el teu nom per obrir **Configuració de l'usuari**.
 3. Selecciona **Combina comptes**.
-
-![Les accions del perfil amb Combina comptes ressaltat](merge_accounts_profile.png)
-
 4. Introdueix l'adreça electrònica del **compte que vols conservar** i selecciona **Enviar correu electrònic de verificació**. Per protegir la privadesa, Loomio sempre mostra la mateixa confirmació i tanca la teva sessió. Si hi ha un compte que fa servir aquesta adreça, Loomio hi envia un correu electrònic de verificació.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

@@ -1,20 +1,20 @@
 ---
 title: Vereisten voor het stemmenaandeel
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: 2a70cc3cf9b26b50
-  eligible-voters-and-votes-cast: 83acd1aa2098540d
+  introduction: 37559e4d6503d09b
+  eligible-voters-and-votes-cast: 6c4d9a611a2ab3ef
   different-vote-share-requirements: 0b6f77b7ad289995
-  detailed-example: 0fb7101cb612e110
+  detailed-example: aff5618a7b1f3581
 title_source: a654891ca817844e
 title_generated: 5730833b95912bf9
 ---
@@ -29,15 +29,11 @@ Je kunt vereisten voor het stemmenaandeel combineren met een [quorum](/en/user_m
 
 Selecteer in het voorstelformulier het bewerkingspictogram naast een optie.
 
-![Het bewerkingspictogram naast de optie Eens](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Kiesgerechtigde kiezers en uitgebrachte stemmen
 
 Het percentage kan worden gebaseerd op **Uitgebrachte stemmen** of **Kiesgerechtigde kiezers**.
-
-![Kiezen of een vereist stemmenaandeel wordt gebaseerd op uitgebrachte stemmen of kiesgerechtigde kiezers](./eligible-vs-cast.png)
 
 **Kiesgerechtigde kiezers** zijn alle mensen die over het voorstel mogen stemmen. **Uitgebrachte stemmen** zijn alleen de stemmen die zijn ingediend.
 
@@ -67,16 +63,16 @@ Je kunt ook vereisten toevoegen aan een [peilingssjabloon](/en/user_manual/polls
 
 ## Uitgewerkt voorbeeld
 
-Oatmilk Cooperative besluit of de coöperatie een proef van zes weken met herbruikbare retourflessen zal uitvoeren. Vijf mensen mogen stemmen.
+All Hands Sailing Club stemt over een voorstel tot statutenwijziging om de jaarlijkse contributie voor 2026–27 vast te stellen op $165 standaard en $75 voor studenten en bij financiële moeilijkheden. Vijf commissieleden mogen stemmen.
 
-Het besluitvormingsproces van de coöperatie vereist dat minstens 75 procent van de kiesgerechtigde kiezers het eens is. Jamie bewerkt de optie **Eens** van het voorstel, schakelt het vereiste stemmenaandeel in en stelt dit in op **Minstens 75% van de kiesgerechtigde kiezers**.
+De statuten van de club vereisen dat minstens 75 procent van de kiesgerechtigde kiezers het eens is. Ryan bewerkt de optie **Eens** van het voorstel, schakelt het vereiste stemmenaandeel in en stelt dit in op **Minstens 75% van de kiesgerechtigde kiezers**.
 
-![De optie Eens waarvoor minstens 75 procent van de kiesgerechtigde kiezers vereist is](./agree-vote-option.png)
+![De optie Eens waarvoor minstens 75 procent van de kiesgerechtigde kiezers vereist is, met de keuzelijst voor Kiesgerechtigde kiezers en Uitgebrachte stemmen](./agree-vote-option.png)
 
-Jamie stelt ook een quorum van 60 procent in. Jamie en Samira stemmen op Eens. Alle ingediende stemmen steunen het voorstel, maar vertegenwoordigen slechts 40 procent van de kiesgerechtigde kiezers. Aan geen van beide vereisten is dus voldaan.
+Ryan stelt ook een quorum van 60 procent in. Ryan en Jo stemmen op Eens. Alle ingediende stemmen steunen het voorstel, maar vertegenwoordigen slechts 40 procent van de kiesgerechtigde kiezers. Aan geen van beide vereisten is dus voldaan.
 
 ![Twee van de vijf mensen hebben op Eens gestemd en aan geen van beide vereisten is voldaan](./first-vote-breakdown.png)
 
-Daarna stemmen Alex en Morgan op Eens, terwijl Taylor op Oneens stemt. Alle vijf mensen hebben gestemd, waardoor het quorum is bereikt, en vier van de vijf kiesgerechtigde kiezers zijn het eens. De instemming van 80 procent ligt boven het vereiste stemmenaandeel van 75 procent, dus bij beide vereisten verschijnt een groen vinkje.
+Daarna stemmen Hannah en Tessa op Eens, terwijl Liam op Oneens stemt. Alle vijf mensen hebben gestemd, waardoor het quorum is bereikt, en vier van de vijf kiesgerechtigde kiezers zijn het eens. De instemming van 80 procent ligt boven het vereiste stemmenaandeel van 75 procent, dus bij beide vereisten verschijnt een groen vinkje.
 
 ![Alle vijf mensen hebben gestemd en aan beide vereisten is voldaan](./final-vote-breakdown.png)

@@ -1,47 +1,45 @@
 ---
 title: Kategorie-Schlagwörter
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 7e74f26c3f19aec9
-  apply-tags: 433ab0d633df7822
-  create-tags: d711151d47a91ba2
-  edit-tags: 32e4f2cc2c9e263f
-  edit-tag-in-thread-or-poll: 172454a058117368
+  introduction: def2a1f202d20f76
+  apply-tags: 716f316e029cc151
+  create-tags: 9e41bd8d656d5916
+  edit-tags: '09ff6c562f08c75e'
+  edit-tag-in-thread-or-poll: 8aec1cae319665d8
   template-tags: a8e7353e0af19161
   tag-contributions: d64969a9c6ff26fe
   find-tagged-contributions: 055fe2fc5626f80d
   global-search: 9d2e1aa60211e6af
 title_source: c86f6830bf302394
 title_generated: 9241f7889e480c49
-needs_review:
-  introduction: use "Thread" instead of "Thema" for "thread"
 ---
 
 <!-- translation-section: introduction -->
 
 # Kategorie-Schlagwörter
 
-Kategorie-Schlagwörter helfen dir, Diskussionen, Abstimmungen, Fazits und Kommentare zu einem Thema oder Arbeitsbereich zu finden.
+Kategorie-Schlagwörter helfen dir, Diskussionen, Abstimmungen, Fazits und Kommentare zu einem Sachgebiet oder Arbeitsbereich zu finden.
 
 Schlagwörter gehören zur gesamten Organisation. Ein Schlagwort, das in einer Hauptgruppe erstellt wird, steht auch ihren Untergruppen zur Verfügung. So kannst du zusammengehörige Arbeit über Gruppengrenzen hinweg verfolgen. Loomio listet Schlagwörter alphabetisch auf und zeigt neben jedem Namen einen farbigen Punkt an.
 
 Wähle unter **Alle Gruppen** oder auf einer Gruppenseite oberhalb der Liste mit Threads, Abstimmungen oder Aufgaben **Schlagwörter** und dann ein Schlagwort aus, um Einträge mit diesem Schlagwort anzuzeigen. Gib Text in das Filterfeld ein, um eine lange Liste zu durchsuchen.
 
-![](tags_view.png)
+![Filtermenü „Schlagwörter“ der Gruppe mit Schlagwörtern des All Hands Sailing Club und „Schlagwörter bearbeiten“](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -49,11 +47,7 @@ Wähle unter **Alle Gruppen** oder auf einer Gruppenseite oberhalb der Liste mit
 
 Du kannst deine eigenen Diskussionen, Abstimmungen, Fazits und Kommentare mit Schlagwörtern versehen. Gruppen-Admins, Thread-Admins und Personen mit der Berechtigung, den Kontext der Diskussion zu bearbeiten, können jeden Beitrag in einem nicht gesperrten Thread mit Schlagwörtern versehen. In direkten Threads können alle Teilnehmenden jeden Beitrag mit Schlagwörtern versehen.
 
-Wenn du einen Thread oder eine Abstimmung startest, wähle das Feld **Schlagwörter** und ein oder mehrere Schlagwörter aus.
-
-![](tags_add_new.png)
-
-Beginne zu tippen, um die Liste zu filtern. Wähle ein Schlagwort erneut aus oder klicke auf **×** auf dem Schlagwort, um es zu entfernen.
+Wenn du einen Thread oder eine Abstimmung startest, wähle das Feld **Schlagwörter** und ein oder mehrere Schlagwörter aus. Beginne zu tippen, um die Liste zu filtern. Wähle ein Schlagwort erneut aus oder klicke auf **×** auf dem Schlagwort, um es zu entfernen.
 
 <!-- translation-section: create-tags -->
 
@@ -67,11 +61,9 @@ Wer Schlagwörter erstellen kann, hängt von den Rollen und Berechtigungen in de
 
 Um beim Starten eines Threads oder einer Abstimmung ein Schlagwort zu erstellen, gib seinen Namen in das Feld **Schlagwörter** ein und drücke die Eingabetaste.
 
-![Neues Schlagwort erstellen](tags_create_new.png)
+![Hinzufügen eines Club-Schlagworts und Eingabe eines neuen Schlagworts „Boatyard“ im Feld „Schlagwörter“](tags_create_new.png)
 
-![Neues Schlagwort erstellt](tags_created_new.png)
-
-Verwende kurze, wiedererkennbare Namen wie Finanzen, Organisationsführung, Verpackung oder Café-Partnerschaften.
+Verwende kurze, wiedererkennbare Namen wie Finanzen, Organisationsführung, Regatten oder Clubflotte.
 
 <!-- translation-section: template-tags -->
 
@@ -92,21 +84,13 @@ Nur Admins der Hauptgruppe können Schlagwörter umbenennen, ihre Farbe ändern,
 
 Öffne auf der Gruppenseite **Schlagwörter** und wähle **Schlagwörter bearbeiten**, oder öffne **Einstellungen** und wähle **Schlagwörter für Kategorien**.
 
-![Kategorie-Schlagwörter bearbeiten](tags_edit_new.png)
+Wähle das Stiftsymbol neben einem Schlagwort aus, um seinen Namen zu ändern oder eine Farbe auszuwählen, und klicke dann auf **Speichern**.
 
-Wähle das Stiftsymbol neben einem Schlagwort aus, um es zu bearbeiten.
-
-![Kategorie-Schlagwörter bearbeiten](tags_edit_new_pencil.png)
-
-Ändere den Schlagwortnamen oder wähle eine Farbe aus und klicke dann auf **Speichern**.
-
-![Schlagwortfarbe bearbeiten](tags_edit_name.png)
+![Dialog „Kategorie-Schlagwörter verwalten“ beim Bearbeiten von Name und Farbe eines Schlagworts](tags_edit_name.png)
 
 Um ein Schlagwort mit einem anderen zusammenzuführen, wähle das Symbol zum Zusammenführen daneben und dann das Schlagwort aus, das erhalten bleiben soll. Alle Beiträge mit dem alten Schlagwort erhalten das ausgewählte Schlagwort.
 
 Um ein Schlagwort zu löschen, wähle **Löschen** (oder das Papierkorbsymbol). Dadurch wird das Schlagwort aus jeder Diskussion, Abstimmung, jedem Fazit und jedem Kommentar in der Organisation entfernt.
-
-![Schlagwort löschen](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -118,7 +102,7 @@ Wähle Schlagwörter aus, um sie hinzuzufügen oder zu entfernen. Änderungen we
 
 Die Auswahl listet Schlagwörter auf, die in der aktuellen Gruppe verwendet werden, ungenutzte Schlagwörter der Organisation und die für den Beitrag ausgewählten Schlagwörter. Wähle in einer Organisation mit mehreren Gruppen **Schlagwörter anderer Gruppen anzeigen**, um Schlagwörter einzubeziehen, die nur in anderen Gruppen verwendet werden, oder **In dieser Gruppe verwendete Tags anzeigen**, um die Liste wieder einzugrenzen.
 
-![Schlagwörter im Thread bearbeiten](tags_thread_edit.png)
+![Geöffnete Inline-Schlagwortauswahl in der Kopfzeile eines Threads](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

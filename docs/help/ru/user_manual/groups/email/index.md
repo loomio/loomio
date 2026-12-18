@@ -1,15 +1,15 @@
 ---
 title: Адрес электронной почты
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: 824a8b4c3cc894c5
+  introduction: 53514276a8e411a2
   preventing-unauthorized-emails: c172a8686a2ba743
 title_source: f2488fd4ef4adbc6
 title_generated: 76025432993de115
@@ -17,7 +17,7 @@ title_generated: 76025432993de115
 
 <!-- translation-section: introduction -->
 
-# Отправьте письмо, чтобы создать ветку в вашей группе
+# Адрес электронной почты группы
 
 У каждой группы в Loomio есть свой адрес электронной почты. На этот адрес вы можете отправить или переслать письмо, чтобы создать новую ветку в группе.
 

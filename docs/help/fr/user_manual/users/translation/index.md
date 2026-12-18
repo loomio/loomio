@@ -1,20 +1,20 @@
 ---
 title: Langue et traduction
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/translation/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 962e69f090ca0471
-  application-translation: 915b96edce0a426f
-  content-translation: 49193ff02b91cd94
-  automatic-translation: fadc871ec672da73
+  application-translation: 27604a461dd2b7c9
+  content-translation: e9efe35dc7465ec1
+  automatic-translation: d83664861e0d3d85
 generated:
   introduction: 743bb2d4b09be75a
-  application-translation: 60c8095dcf2571c6
-  content-translation: 400f6c39edea70c4
-  automatic-translation: b26e6a21c9dc50b0
+  application-translation: dfb799da1725fde0
+  content-translation: e8535a08b7213cdc
+  automatic-translation: b6ef299ac9c843fd
 title_source: 9fd7f67efecb7288
 title_generated: d6600ed9cd486a64
 ---
@@ -31,7 +31,7 @@ Changez la langue de l’interface de Loomio ou traduisez les discussions, les c
 
 Loomio détecte la langue préférée de votre navigateur. Pour choisir une autre langue, ouvrez **Modifier mon profil** et sélectionnez la langue souhaitée.
 
-![Modification de votre langue préférée](change_language.png)
+![La liste déroulante Langue et la case à cocher de traduction automatique du contenu sur la page Modifier mon profil](change_language.png)
 
 <!-- translation-section: content-translation -->
 
@@ -43,7 +43,7 @@ Lorsqu’une personne de votre groupe écrit un message dans une langue différe
 
 Le texte traduit remplace le texte original dans la discussion. Sélectionnez **original** pour afficher à nouveau le texte original.
 
-![Un commentaire traduit de l’espagnol vers l’anglais](content_translated.png)
+![Un commentaire traduit avec le bouton Original visible](content_translated.png)
 
 Loomio utilise Google Traduction pour traduire le contenu à votre demande.
 
@@ -52,5 +52,3 @@ Loomio utilise Google Traduction pour traduire le contenu à votre demande.
 ## Traduction automatique
 
 Pour traduire automatiquement les discussions, les commentaires et les propositions, ouvrez **Modifier mon profil** et activez **Traduire automatiquement le contenu dans ma langue**. Loomio traduit le contenu dans la langue sélectionnée dans votre profil.
-
-![Le réglage de traduction automatique du contenu sur la page Modifier mon profil](automatic_translation.png)

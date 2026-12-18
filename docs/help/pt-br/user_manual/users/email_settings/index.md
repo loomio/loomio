@@ -1,36 +1,36 @@
 ---
 title: Notificações
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: f762a144da7620ce
   two-ways-to-begin: 50298b99ff384d9c
-  notifications-in-loomio: 9ebd8d71a976a1c3
+  notifications-in-loomio: e652683dffd5204e
   catch-up: f7f2887334c5639b
-  choose-your-catch-up-schedule: 87c511333c56c643
+  choose-your-catch-up-schedule: e12f2b4e3ba70bed
   mark-a-catch-up-as-read: c15fff34b53f501a
   group-and-thread-notification-settings: 7637f6d48cdfb039
-  group-notification-settings: bc983660d5c99ff4
-  thread-notification-settings: c3c0082c8babd14b
+  group-notification-settings: d3dc5ba79be44f7a
+  thread-notification-settings: dda7dfba9c8686dd
   email-delivery: b2af1eacbc3b8375
   enable-mobile-notifications-with-web-push: 775c83db996931eb
-  turn-off-external-notifications: 3f72abda497e7c99
+  turn-off-external-notifications: 851d08af37dddd25
 title_source: 788011833a5a0f22
 title_generated: 6b8e9ecbc2ba3ad6
 ---
@@ -74,7 +74,7 @@ Essas configurações padrão se aplicam quando você entra em um grupo. Inicial
 
 Selecione o ícone de sino no canto superior direito para abrir suas notificações no Loomio. O número no ícone mostra quantas notificações não lidas você tem.
 
-![](in_app_notifications.png)
+![O menu suspenso de notificações aberto pelo ícone de sino na barra superior](in_app_notifications.png)
 
 Selecione uma notificação para abrir a discussão ou enquete relacionada.
 
@@ -100,8 +100,6 @@ Abra **Configurações do usuário** selecionando seu nome na barra lateral e de
 
 O link **Cancelar assinatura** em um e-mail de resumo permite que você altere ou interrompa os e-mails de resumo sem entrar na sua conta. Entre no Loomio para abrir a página completa de **Configurações de notificação**.
 
-![Configurações de notificação no menu de usuário](sidebar_notification_settings.png)
-
 Novas contas começam com um e-mail de resumo diário. As frequências disponíveis são:
 
 - **Nunca** para desativar o e-mail de resumo
@@ -111,7 +109,7 @@ Novas contas começam com um e-mail de resumo diário. As frequências disponív
 
 O Loomio envia o e-mail de resumo pela manhã, de acordo com o fuso horário do seu perfil.
 
-![Configuração da frequência do e-mail de resumo](digest_email_setting.png)
+![Configurações de notificação mostrando o menu suspenso de frequência do e-mail de resumo e as configurações de e-mail por grupo](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Para alterar a configuração de notificação de um grupo:
 1. Abra a página do grupo.
 2. Abra **Configurações** e selecione **Configurações de notificação**.
 
-![Configurações de notificação na página de um grupo](group_notifications.png)
-
 Escolha **Apenas para assistir posteriormente**, **Quando notificado** ou **Todas as atividades**. Se seu e-mail de resumo estiver configurado como **Nunca**, **Apenas para assistir posteriormente** será substituído por **Sem atualizações por e-mail** ou **Sem atualizações push**.
 
 Selecione **Aplicar a todos os grupos** para usar a mesma configuração em todos os seus grupos.
@@ -154,12 +150,10 @@ Para alterar as configurações de notificação de uma conversa específica, ab
 
 ![O controle de notificações em uma conversa](thread_subscribe.png)
 
-![Configurações de notificação da conversa](thread_notifications.png)
-
 As configurações de notificação da conversa usam as mesmas opções: **Apenas para assistir posteriormente**, **Quando notificado** e **Todas as atividades**. A configuração de uma conversa substitui a configuração do grupo para essa conversa.
 
 > [!NOTE]
-> As alterações em **Configurações de notificação de tópicos** se aplicam apenas à conversa que você está com ela aberta. Selecione **Mudar as notificações para o grupo** para alterar a configuração herdada pelas outras conversas do grupo.
+> As alterações em **Configurações de notificação de tópicos** se aplicam apenas à conversa que você tem aberta. Selecione **Mudar as notificações para o grupo** para alterar a configuração herdada pelas outras conversas do grupo.
 
 <!-- translation-section: email-delivery -->
 
@@ -204,7 +198,3 @@ Depois que as notificações push estiverem ativadas em pelo menos um navegador,
 ## Desative as notificações externas
 
 Para parar de receber notificações por e-mail e push sobre atividades de grupos e conversas, abra **Configurações do usuário → Configurações de notificação**. Configure o e-mail de resumo como **Nunca** e depois escolha **Sem atualizações por e-mail** e **Sem atualizações push**. As notificações e atividades continuam disponíveis sempre que você abre o Loomio.
-
-![Configure o e-mail de resumo como Nunca](turn_off_all_emails_1.png)
-
-![Desative as atualizações dos grupos](turn_off_all_emails_2.png)

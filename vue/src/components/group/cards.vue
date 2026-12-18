@@ -104,7 +104,7 @@ function groupIdForTask(task) {
 
 const incompleteTasksCount = computed(() => {
   if (!isSignedIn.value || !Records.tasks?.find || taskIds.value.length === 0) { return 0; }
-  return Records.tasks.find(taskIds.value).filter(task => !task.doneAt && groupIdForTask(task) === group.id).length;
+  return Records.tasks.find(taskIds.value).filter(task => !task.doneAt && !task.dismissedAt && groupIdForTask(task) === group.id).length;
 });
 
 const bookmarksCount = computed(() => {

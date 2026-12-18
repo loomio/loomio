@@ -27,35 +27,23 @@ hr:
     newsletter_intro: Želite li čuti o novim značajkama, intervjuima s kupcima, studijama slučaja i najavama Loomio tima?
     intro: Ovaj je dio jednostavan — ispunite obrazac i započnite besplatno probno razdoblje
   tasks:
-    tasks: Zadaci
-    your_tasks: Vaši zadaci
-    permission_denied: Nemate dopuštenje za ažuriranje ovog zadatka
-    due_date: Datum dospijeća
-    send_reminder: Pošalji podsjetnik (ako nije učinjeno)
-    no_reminder: Nema podsjetnika
-    on_due_date: Na datum dospijeća
-    1_day_before: 1 dan prije
-    2_day_before: 2 dana prije
-    3_day_before: 3 dana prije
-    7_day_before: 7 dana prije
-    add_due_date: Dodajte rok
-    task_updated_done: Zadatak je označen kao obavljen!
-    task_updated_not_done: Zadatak označen kao neizvršen
-    no_tasks_assigned: Nema zadataka koji su vam dodijeljeni
-    task_placeholder: Unesite zadatak i {'@'}spomenite nekoga da ga dodijeli
     status_todo: Za obaviti
     status_done: Obavljeno
-    due_any: Bilo koji rok
-    due_overdue: Rok je prošao
-    due_next_7_days: Sljedećih 7 dana
-    due_later: Kasnije
-    due_none: Bez roka
     assigned_anyone: Bilo tko
     assigned_me: Dodijeljeno meni
     search_members: Pretražite članove
-    search_tasks: Pretražite zadatke
-    no_open_tasks: Nemate otvorenih zadataka.
-    no_matching_tasks: Nema zadataka koji odgovaraju vašim filtrima.
+    tasks: Kontrolne liste
+    your_tasks: Vaše kontrolne liste
+    permission_denied: Nemate dopuštenje za ažuriranje ove stavke kontrolne liste
+    status_dismissed: Odbačeno
+    search_tasks: Pretražite kontrolne liste
+    no_open_tasks: Nemate otvorenih stavki kontrolne liste
+    no_matching_tasks: Nijedna stavka kontrolne liste ne odgovara vašim filtrima
+    no_tasks_assigned: Nijedna stavka kontrolne liste nije vam dodijeljena
+    progress_label: "{done} od {total} obavljeno"
+    task_placeholder: Dodajte stavku ({'@'}spomenite za dodjelu, GGGG-MM-DD za podsjetnik)
+    set_reminder: Postavite podsjetnik
+    reminder_date_tooltip: Na ovaj datum bit će poslan podsjetnik svima kojima je zadatak dodijeljen
   templates:
     template_gallery: Galerija predložaka
     title_template: Predložak %{title}
@@ -379,6 +367,7 @@ hr:
       import_json: Uvoz JSON-a
       save_as_template: Spremite kao predložak
       undo: Poništite
+      dismiss: Odbacite
     formatting_help:
       label: Oblikovanje
       title: Naučite kako koristiti Markdown za oblikovanje teksta
@@ -873,6 +862,7 @@ hr:
       thread_locked: "%{actor} je zaključao temu: %{title}"
       membership_request_declined: Vaš zahtjev za pridruživanje %{title} je odbijen
       new_moderator: "%{actor} vas je postavio za moderatora %{title}"
+      task_due: 'Rok za stavku popisa zadataka u: %{title}'
     without_title:
       unknown_sender: Pregledajte e-poštu neprepoznatog pošiljatelja
       group_announced: "%{actor} vas je pozvao u grupu"
@@ -912,6 +902,7 @@ hr:
       outcome_updated: "%{actor} je ažurirao/la ishod"
       thread_locked: "%{actor} je zaključao/la nit"
       membership_request_declined: Vaš zahtjev za pridruživanje %{title} je odbijen
+      task_due: Rok za stavku popisa zadataka
     hints:
       poll_closing_soon: Sada je dobro vrijeme da glasate, promijenite mišljenje ili potaknete druge da sudjeluju.
       poll_closing_soon_author: Možete podsjetiti ljude da glasaju ili produžiti rok.
@@ -958,6 +949,7 @@ hr:
       thread_locked: "%{actor} je zaključao temu: %{title}"
       membership_request_declined: Vaš zahtjev za pridruživanje %{title} je odbijen
       new_moderator: "%{actor} vas je postavio za moderatora %{title}"
+      task_due: 'Podsjetnik za popis zadataka: %{title}'
   discussion_fork_actions:
     move: Potez
     moved: Dirljivi komentari, ovo bi moglo potrajati
@@ -1261,7 +1253,6 @@ hr:
     bullet_list: Popis
     number_list: Numerirani popis
     check_list: Spisak
-    task_list: Lista zadataka
     reset: Resetiraj
     text_color: Boja teksta
     background_color: Boja pozadine
@@ -1283,6 +1274,7 @@ hr:
     upload_failed: Prijenos nije uspio
     confirm_discard: Jeste li sigurni da želite odbaciti svoje promjene?
     discard_draft: Odbaci nacrt
+    task_list: Kontrolna lista
   cover_photo_form:
     heading: Nova naslovna fotografija
     upload_link: Prenesi novu naslovnu fotografiju
@@ -1404,6 +1396,10 @@ hr:
       leave_group: Napusti grupu
       deactivate_group: Deaktiviraj grupu
       subscription_status: Status pretplate
+      export_data_as_xlsx: Izvezite sve podatke grupe kao XLSX
+      export_data_as_csv_zip: Izvezite sve podatke grupe kao CSV (zip)
+      export_members_as_csv: Izvezite članove kao CSV
+      export_polls_as_csv: Izvezite ankete kao CSV
     volume:
       loud: Pošalji e-poštu kad god ima aktivnosti.
       loud_aria_description: Vaša glasnoća obavijesti za ovu grupu postavljena je na Glasno. Dobit ćete e-poruku kad god bude aktivnosti.
@@ -1437,6 +1433,17 @@ hr:
     as_csv: Otvorite ga u proračunskoj tablici
     as_html: Otvorite ga u pregledniku
     as_json: Domaćin ove grupe na vlastitom poslužitelju
+    members_csv: Pregledajte članove grupe u proračunskoj tablici
+    members_csv_description: Šalje e-mailom jedan CSV s imenima članova, e-mail adresama, ulogama, titulama, statusom delegata i težinama glasova
+    polls_csv: Pregledajte ankete i odluke u proračunskoj tablici
+    polls_csv_description: Šalje e-mailom jedan CSV s popisom anketa, brojem sudionika, postavkama, zaključcima i poveznicama
+    as_xlsx: Otvorite sve podatke grupe u jednoj radnoj knjizi
+    as_xlsx_description: Šalje e-mailom jednu XLSX radnu knjigu (.xlsx) s jednom karticom po tablici (grupe, članstva, rasprave, komentari, ankete, stavovi i zaključci)
+    as_csv_zip: Otvorite sve podatke grupe kao zasebne CSV datoteke
+    as_csv_zip_description: Šalje e-mailom zip datoteku s jednim CSV-om po tablici bez ograničenja duljine ćelija
+    as_html_description: Šalje e-mailom čitljivu HTML arhivu rasprava i anketa vaše grupe
+    as_json_description: Šalje e-mailom JSON sigurnosnu kopiju za premještanje vaše grupe na drugi Loomio poslužitelj
+    manual_link_suffix: o izvozu vaših podataka u korisničkom priručniku
   description_card:
     title: Opis grupe
     placeholder: Administratori grupe mogu koristiti ovo područje za opis svrhe grupe, tako da svi znaju zašto su ovdje.
@@ -2238,6 +2245,8 @@ hr:
     pct_of_vote_weight_cast: "% težine danih glasova"
     pct_of_assigned_vote_weight: "% dodijeljene težine glasova"
     reuse_voting_options_and_settings: Predlošci svima u vašoj grupi omogućuju ponovnu upotrebu opcija za glasanje, objašnjenja i postavki. Pregledajte ogledni sadržaj prije spremanja, a zatim odaberite predložak pri pokretanju nove ankete
+    export_xlsx: Izvezite rezultate (XLSX)
+    export_csv: Izvezite rezultate (CSV)
   poll_common_attachment_form:
     label: Prilozi
   poll_common_add_option:
@@ -3439,13 +3448,13 @@ hr:
     people: Osobe
     recently_online: Nedavno na mreži
     recently_online_count: "{count} nedavno na mreži"
-    your_tasks: Vaši zadaci
     tasks_todo_count: "{count} za obaviti"
     bookmarks_saved_count: "{count} spremljenih"
     search_people: Pretražite osobe
     direct_thread: Izravna nit
     view_profile: Pogledajte profil
     no_people_found: Nema pronađenih osoba
+    your_tasks: Vaše kontrolne liste
   group_settings_panel:
     subtitle: Opcije grupe
     group_administration: Upravljanje grupom
@@ -3468,10 +3477,10 @@ hr:
     profile_description: Ažurirajte naziv grupe, korisničko ime, opis, logotip i naslovnu sliku
     privacy_description: Odredite tko može vidjeti grupu i kako se ljudi pridružuju
     features: Značajke
-    features_description: Uključite ili isključite dodatne značajke grupe poput Kalendara i Zadataka
     calendar_feature_description: Prikažite kalendar grupe i vanjske kalendarske izvore
-    tasks_feature_description: Prikažite karticu zadataka grupe za praćenje zaduženja
     permissions_description: Odabir onoga što članovi i admini mogu raditi u ovoj grupi
+    features_description: Uključite ili isključite neobavezne značajke grupe kao što su Kalendar i Kontrolne liste
+    tasks_feature_description: Prikažite karticu kontrolnih lista grupe za praćenje stavki
   pagination:
     page_of: Stranica {page} od {total}
     previous_page: Prethodna stranica

@@ -2,27 +2,27 @@
 sections:
   introduction: 4e4e6223d15fa74f
   when-to-use-consent: 32ea681182001a9a
-  example-start-a-bottle-trial: abc3b93cccfe2471
-  set-up-the-proposal: 99fe028ed43b44c2
-  vote: 496a824e20def5e2
-  read-the-results: 710fb80144e56ea9
-  share-an-outcome: 8f8b3f701dc4f516
+  example-start-a-bottle-trial: f117c2e3dc799782
+  set-up-the-proposal: 8c5aaef46c542d3f
+  vote: 01653ea4b54441a9
+  read-the-results: 939a7820431d09bc
+  share-an-outcome: 399e0479279e90fc
 generated:
   introduction: f454d6f1ab25a710
   when-to-use-consent: 482534e10680f249
-  example-start-a-bottle-trial: 31dda66197dbbbbc
-  set-up-the-proposal: d132e46bd6f25ed9
-  vote: eb7df837c1b68e2b
-  read-the-results: 508a0bf312c23b73
-  share-an-outcome: 2da773aef3fbe46f
+  example-start-a-bottle-trial: dcf39258636bbe74
+  set-up-the-proposal: 1f9be7aa9e64589e
+  vote: 374c8eb811a8fa0c
+  read-the-results: 5fce31982efe2c52
+  share-an-outcome: caeab883638f97a8
 title: 이의 없음
 title_source: d37e0cd00f18a366
 title_generated: e39d62da386f15df
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consent/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,9 +43,9 @@ translated:
 
 <!-- translation-section: example-start-a-bottle-trial -->
 
-## 예시: 회수용 병 시범 운영 시작
+## 예시: 겨울철 안전 수칙 채택
 
-Oatmilk Cooperative는 다음 달부터 6주간 회수용 병을 시범 운영하자고 제안합니다. 시범 운영은 범위가 제한되어 있고 검토 과정도 포함하므로, 그룹은 안전하게 시도할 수 있는지 묻습니다.
+All Hands Sailing Club은 5월~9월 시즌 동안 겨울철 안전 및 레이싱 수칙을 채택하자고 제안합니다. 이 수칙은 기간이 정해져 있고 겨울 이후 검토 과정도 포함하므로, 그룹은 시도하기에 충분히 안전한지 묻습니다.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Oatmilk Cooperative는 다음 달부터 6주간 회수용 병을 시범 운영�
 
 제안하는 행동, 적용 범위와 한계, 안전장치, 검토 시점을 설명하세요. **이의 없음**과 **이의**의 의미를 명확히 하고, 우려를 이해하고 해결할 수 있도록 이의를 제기할 때 이유를 반드시 작성하게 하세요.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## 투표
 
 참여자는 가장 선호하는 계획이 아니더라도 제안을 시도하기에 충분히 안전하다고 판단하면 **이의 없음**을 선택합니다. 중대한 위험이나 피해를 설명할 수 있다면 **이의**를 선택합니다.
 
-![](../proposal_consent_voting.png)
+![2026 겨울철 안전 및 레이싱 수칙 채택을 위한 이의 없음 투표 양식](../proposal_consent_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Oatmilk Cooperative는 다음 달부터 6주간 회수용 병을 시범 운영�
 
 차트에서 이의를 확인할 수 있지만, 그룹은 그 이유를 검토해야 합니다. 제안을 수정하거나, 안전장치를 추가하거나, 적용 범위를 변경하거나, 진행하지 않기로 결정하여 타당한 이의를 해결하세요.
 
-![](../proposal_consent_results.png)
+![RIB 선장 가용성에 대한 이의와 해결 방법을 보여주는 이의 없음 투표 결과](../proposal_consent_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## 결론 공유
 
 제안이 마감되면 결론을 공유하세요. 합의한 행동, 제기된 이의를 해결한 방법, 담당자, 그룹의 검토 시점을 기록하세요. 결론 기능을 사용하는 방법은 [결론 공유](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome)를 참고하세요.
-
-![해결된 이의, 시작일, 검토 시점을 기록한 결론](outcome.png)

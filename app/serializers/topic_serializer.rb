@@ -11,6 +11,8 @@ class TopicSerializer < ApplicationSerializer
              :comment_length_max,
              :attachments_admin_only,
              :active_polls_count,
+             :tasks_done_count,
+             :tasks_total_count,
              :last_activity_at,
              :discarded_at,
              :locked_at,
@@ -83,6 +85,18 @@ class TopicSerializer < ApplicationSerializer
 
   def active_polls_count
     cache_fetch(:active_polls_counts_by_topic_id, object.id) { object.active_polls_count }
+  end
+
+  def tasks_done_count
+    tasks_counts[:done]
+  end
+
+  def tasks_total_count
+    tasks_counts[:total]
+  end
+
+  def tasks_counts
+    @tasks_counts ||= cache_fetch(:tasks_counts_by_topic_id, object.id) { object.tasks_counts }
   end
 
   def ranges

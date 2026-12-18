@@ -1,30 +1,30 @@
 ---
 title: Pikakierros
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  group-page: 827b8f02bbbb4e12
+  tabs: 3e202c9986a049e9
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: d71bbbd8a059f5db
+  all-groups: 580fda3e4cc7311d
 generated:
   introduction: 358f6ecdaa26bd11
-  group-page: af71cff080730232
-  tabs: f149baa2b301d43a
-  sidebar: 6243c78d9bf94c5f
-  user-settings: 90ba06328c40bd3f
-  notifications: 7f6ffc5cad3341cf
+  group-page: e14892f5eaa80fd9
+  tabs: 23b335bd5bfefee1
+  sidebar: 9cc87c3d1fa79cc9
+  user-settings: 51e0a190d7c14efa
+  notifications: 943a5e4bf5859ae5
   what-to-do-next: '0652697dff629d8d'
   mobile-navigation: 57256992eca6b576
-  all-groups: abc5d0efefce3c31
+  all-groups: 037e4e28f4ba1e2f
 title_source: c41a33370cd580dd
 title_generated: fa2ae81ceb5a86cf
 needs_review:
@@ -43,7 +43,7 @@ Tämä sivu esittelee Loomion tärkeimmät osat ja kertoo, mistä löydät oman 
 
 Ryhmäsi etusivu kuvaa ryhmää ja sisältää linkit sen toimintaan.
 
-![](group_example.png)
+![All Hands Sailing Club -ryhmän etusivu, jossa näkyvät navigointikortit ja ketjuluettelo](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -55,7 +55,7 @@ Ryhmän kuvauksen alla olevista navigointikorteista löydät:
 - **Kyselyt**: Ryhmän avoimet ja suljetut kyselyt, myös ääntäsi odottavat kyselyt.
 - **Jäsenet**: Ryhmään kuuluvat ihmiset sekä pikavalinnan uusien jäsenten kutsumiseen.
 - **Tiedostot**: Ryhmän keskusteluihin, kommentteihin, ehdotuksiin ja kyselyihin liitetyt tiedostot, joten löydät asiakirjan muistamatta, missä se jaettiin.
-- **Tehtävät**: Ryhmän avoimet ja valmiit tehtävät sekä suodattimet tilan, määräpäivän, vastuuhenkilön ja tunnisteiden mukaan.
+- **Tarkistuslistat**: Ryhmän lukitsemattomien ketjujen avoimet, valmiit ja hylätyt tarkistuslistan kohdat sekä suodattimet tilan, vastuuhenkilön ja tunnisteiden mukaan.
 - **Kirjanmerkit**: Ryhmän keskustelut, kommentit, kyselyt, äänet ja johtopäätökset, jotka olet lisännyt kirjanmerkkeihin.
 - **asetukset**: Ryhmän hallinnan, jäsenyyden vaihtoehdot, ilmoitusasetukset, integraatiot ja tietojen viennin.
 
@@ -67,7 +67,7 @@ Katso [Sisällön löytäminen](/en/user_manual/overview/finding-content), jos t
 
 Valitse sivupalkista **Kaikki ryhmät**, niin näet työsi kaikissa ryhmissä, joihin kuulut. Näkymässä on samat navigointikortit kuin ryhmän sivulla: **Ketjut** (myös lukemattomat ja suorat ketjut), **Kyselyt**, **Ihmiset** (hakemisto ihmisistä, joiden kanssa kuulut samoihin ryhmiin; voit hakea ihmisiä ja nähdä, ketkä olivat äskettäin paikalla), **Tiedostot**, **Tehtävät** ja **Kirjanmerkit**.
 
-![](all_groups.png)
+![Kaikki ryhmät -yleiskatsaus, jossa näkyvät All Hands Sailing Clubin ja sen alaryhmien ketjut](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -75,7 +75,7 @@ Valitse sivupalkista **Kaikki ryhmät**, niin näet työsi kaikissa ryhmissä, j
 
 Avaa sivupalkki valikkopainikkeella (**☰**), joka on tietokoneella vasemmassa yläkulmassa ja mobiililaitteella alareunan navigointipalkissa.
 
-![](sidebar.png)
+![Vasen sivupalkki, jossa näkyvät Kaikki ryhmät, All Hands Sailing Club ja sen alaryhmät](sidebar.png)
 
 Sivupalkista voit siirtyä **Kaikki ryhmät** -näkymän, ryhmiesi ja alaryhmiesi välillä sekä luoda uuden ryhmän tai alaryhmän. Kun sivupalkki on suljettu, valitse sivun yläreunasta ryhmän nimi tai **Kaikki ryhmät**, niin voit vaihtaa ryhmää tai luoda uuden ryhmän. Sivupalkissa on myös linkit käyttöoppaaseen ja tukeen.
 
@@ -85,8 +85,6 @@ Sivupalkista voit siirtyä **Kaikki ryhmät** -näkymän, ryhmiesi ja alaryhmies
 
 Avaa **Käyttäjäasetukset** valitsemalla nimesi sivupalkista.
 
-![](user_settings_sidebar.png)
-
 Käyttäjäasetuksissa voit muokata profiiliasi, muuttaa ilmoitusasetuksia, valita teeman (vaalea, tumma tai käyttöjärjestelmän mukainen), hallita salasanaasi, pääsyavaimia ja API-käyttöoikeuksia, yhdistää tilejä, kirjautua ulos tai poistaa tilisi käytöstä ja poistaa sen kokonaan.
 
 <!-- translation-section: notifications -->
@@ -95,7 +93,7 @@ Käyttäjäasetuksissa voit muokata profiiliasi, muuttaa ilmoitusasetuksia, vali
 
 Avaa sovelluksen sisäiset ilmoituksesi valitsemalla kellokuvake, joka on tietokoneella oikeassa yläkulmassa ja mobiililaitteella alareunan navigointipalkissa. Kuvakkeessa näkyy merkki, kun sinulla on lukemattomia ilmoituksia.
 
-![](../users/email_settings/in_app_notifications.png)
+![Sovelluksen sisäisten ilmoitusten pudotusvalikko, jossa näkyvät uusi keskustelu, kutsu äänestämään ja maininta](../users/email_settings/in_app_notifications.png)
 
 Lue [Ilmoitukset](/en/user_manual/users/email_settings), niin saat tietoa sovelluksen sisäisistä ilmoituksista, sähköpostiasetuksista sekä ryhmien ja keskustelujen ilmoitusasetuksista.
 

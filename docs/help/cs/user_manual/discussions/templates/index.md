@@ -1,10 +1,10 @@
 ---
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
   manage-the-template-list: 9a4957687be2b34d
@@ -14,10 +14,10 @@ sections:
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 439e100dedec6fbc
-  how-templates-are-used: 5738667a1e892425
-  choose-who-is-notified-by-default: 82a2149a3a0540a6
-  template-settings: 4732d7bde2e2c667
-  example-bottle-trial-review: 98f3e09e6df5155c
+  how-templates-are-used: 483ed5260c8bddfd
+  choose-who-is-notified-by-default: '0671399df4f9b544'
+  template-settings: b163776c22edd46f
+  example-bottle-trial-review: abea59bc91f3b0b5
   create-a-template: c26652d08960012f
   save-an-existing-discussion-as-a-template: 073f4a526fbf9fa0
   manage-the-template-list: 5a7505bb5aecf66d
@@ -28,11 +28,11 @@ generated:
 title: Šablony diskusí
 title_source: 5ac608aa42806d13
 title_generated: 6c52b72322d7f352
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -50,12 +50,12 @@ Každá nová diskuse ve skupině vychází ze šablony. Po výběru **Zahájit 
 ## Jak se šablony používají
 
 1. Člen na stránce skupiny vybere **Zahájit diskusi**.
-2. Loomio zobrazí seznam viditelných šablon skupiny. U každé se zobrazuje název a podnázev.
+2. Loomio zobrazí seznam viditelných šablon skupiny. U každé se zobrazuje název a podtitul.
 3. Člen vybere šablonu. Loomio otevře formulář nové diskuse s údaji vyplněnými podle šablony.
-4. V horní části formuláře se zobrazí nápověda šablony s pokyny.
+4. V horní části formuláře se zobrazí nápověda k šabloně s pokyny.
 5. Člen upraví název, kontext, štítky a seznam pozvaných a poté vybere **Zahájit diskusi**.
 
-![](list.png)
+![Seznam šablon diskusí skupiny se šablonou Žádost o financování regaty](list.png)
 
 Změna šablony ovlivní pouze diskuse zahájené po této změně. Diskuse, které už ze šablony vznikly, si ponechají svůj obsah i nastavení.
 
@@ -68,13 +68,13 @@ Nastavení **Pozvat** určuje, koho formulář nové diskuse ve výchozím nasta
 - **Všichni ve skupině**: skupina se zobrazí v poli **Pozvat** ve formuláři diskuse a při zahájení diskuse dostane každý člen oznámení.
 - **Žádné**: pole **Pozvat** je zpočátku prázdné. Nikdo nedostane oznámení, pokud autor nepřidá konkrétní lidi.
 
-Vestavěné šablony Loomia včetně **Prázdné šablony** používají možnost **Všichni ve skupině**. Pokud tvá skupina nechce, aby každá nová diskuse upozorňovala všechny členy, uprav používané šablony a nastav **Pozvat** na **Žádné**.
+Vestavěné šablony Loomia, včetně šablony **Prázdná šablona**, používají možnost **Všichni ve skupině**. Pokud tvá skupina nechce, aby každá nová diskuse upozorňovala všechny členy, uprav používané šablony a nastav **Pozvat** na **Žádné**.
 
-![](use.png)
+![Formulář nové diskuse předvyplněný ze šablony Žádost o financování regaty](use.png)
 
 Autor může seznam pozvaných před zahájením diskuse vždy změnit. Může odebrat skupinu, aby nikdo nedostal oznámení, nebo místo ní přidat konkrétní lidi. Toto nastavení ovlivňuje pouze oznámení. Členové skupiny mohou diskusi ve skupině stále najít a číst bez ohledu na to, kterou možnost zvolíš.
 
-Skupina se do seznamu pozvaných přidá pouze tehdy, když má autor oprávnění upozornit celou skupinu. Správci skupiny to mohou udělat vždy. Členové to mohou udělat, pokud je v oprávněních skupiny zapnutá možnost **Členové mohou upozornit všechny ve skupině**.
+Skupina se do seznamu pozvaných přidá pouze tehdy, když má autor oprávnění upozornit celou skupinu. Správci to mohou udělat vždy. Členové to mohou udělat, pokud je v oprávněních skupiny zapnutá možnost **Členové mohou upozornit všechny ve skupině**.
 
 <!-- translation-section: template-settings -->
 
@@ -82,11 +82,11 @@ Skupina se do seznamu pozvaných přidá pouze tehdy, když má autor oprávněn
 
 Správci skupiny mohou šablonu upravit pomocí nabídky akcí vedle ní v seznamu šablon. Formulář obsahuje tato nastavení:
 
-![](form.png)
+![Formulář nastavení šablony diskuse pro Žádost o financování regaty](form.png)
 
 - **Název šablony**: krátký název zobrazený v seznamu šablon.
-- **Podnázev šablony**: jeden řádek vysvětlující, kdy šablonu použít.
-- **Nápověda šablony**: pokyny zobrazené v horní části formuláře nové diskuse. Vysvětli v nich postup a přidej odkazy na zdroje. Nejsou součástí diskuse.
+- **Podtitul šablony**: jeden řádek vysvětlující, kdy šablonu použít.
+- **Nápověda k šabloně**: pokyny zobrazené v horní části formuláře nové diskuse. Vysvětli v nich postup a přidej odkazy na zdroje. Nejsou součástí diskuse.
 - **Skupina**: určuje, zda šablona zahájí diskusi ve skupině, nebo přímou diskusi. Přímou diskusi vidí pouze lidé, kteří do ní byli pozváni.
 - **Výchozí název**: název předvyplněný pro každou novou diskusi. Autor ho může upravit.
 - **Ukázkový název**: příklad zobrazený v prázdném poli pro název. Použij ho, pokud by se výchozí název nehodil pro každou diskusi.
@@ -94,17 +94,17 @@ Správci skupiny mohou šablonu upravit pomocí nabídky akcí vedle ní v sezna
 - **Kontext**: úvodní text diskuse. Pomocí nadpisů, otázek nebo odkazů naznač, co mají lidé napsat.
 - **Pozvat**: určuje, zda ve výchozím nastavení pozvat všechny ve skupině. Viz [Vyber, kdo ve výchozím nastavení dostane oznámení](#choose-who-is-notified-by-default).
 - **Šablony anket**: ankety doporučené pro tento postup. Jsou uvedené ve formuláři nové diskuse. Zobrazí se také jako první, když někdo v diskusi zahajuje anketu. Nespouštějí se automaticky.
-- **Pouze jedna anketa současně**: zabrání zahájení další ankety, dokud se aktuální anketa neuzavře. U nových šablon je tato možnost ve výchozím nastavení vypnutá.
-- **Limit délky komentářů**: volitelná maximální délka komentářů.
-- **Pouze správci mohou přidávat přílohy**: v diskusích zahájených z této šablony mohou nové soubory a obrázky vložené do textu přidávat pouze správci vlákna a správci skupiny.
+- **Jen jedna anketa současně**: zabrání zahájení další ankety, dokud se aktuální anketa neuzavře. U nových šablon je tato možnost ve výchozím nastavení vypnutá.
+- **Limit délky komentáře**: volitelná maximální délka komentářů.
+- **Přílohy mohou přidávat jen správci**: v diskusích zahájených z této šablony mohou nové soubory a obrázky vložené do textu přidávat pouze správci vlákna a správci skupiny.
 
 Výchozí název použij pouze tehdy, pokud bude stále výstižný. Jinak napiš ukázkový název, který autora vybídne k pojmenování konkrétního hodnocení, období, dokumentu nebo rozhodnutí.
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Příklad: vyhodnocení zkušebního provozu vratných lahví
+## Příklad: žádost o financování regaty
 
-Družstvo Oatmilk Cooperative po každém cyklu vyhodnocuje zkušební provoz vratných lahví. Jeho šablona se jmenuje „Vyhodnocení zkušebního provozu lahví“ a obsahuje výchozí název. Přidává štítek „Zkušební provoz lahví“. Kontext žádá členy, aby si přečetli týdenní zprávu a zvážili míru vracení lahví, záznamy o mytí, zpětnou vazbu z kaváren a náklady na dopravu. Doporučuje průzkum postojů a po něm Souhlas.
+Jachtařský klub All Hands Sailing Club používá standardní šablonu vždy, když některá flotila žádá o financování regaty. Šablona se jmenuje „Žádost o financování regaty“ a obsahuje výchozí název. Přidává štítek „Regata a financování“. Její kontext obsahuje souhrnnou tabulku rozpočtu a před hlasováním žádá o kontrolu rezerv pokladníkem. Doporučuje průzkum postojů a po něm Souhlas.
 
 Tento postup se hodí jako šablona, protože účel a podklady zůstávají v každém cyklu stejné. Mění se pouze zjištění a rozhodnutí.
 

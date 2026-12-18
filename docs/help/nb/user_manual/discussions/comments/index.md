@@ -1,39 +1,39 @@
 ---
 sections:
   introduction: '09065cd966dd759c'
-  reading-comments: 2804dad52c91aca3
-  writing-a-comment: bb5c73b74d132614
-  mentioning-people: 9bb2c97436dfdb2b
-  replying-to-a-comment: 94881aeeea2dd484
-  reactions: a8452bef7d012db9
-  translating-comments: 01aa349a9089f52d
+  reading-comments: b288b3fb2d19b2d2
+  writing-a-comment: eac8ea03d6515923
+  mentioning-people: d47074ce21ff4550
+  replying-to-a-comment: '070597566fa89200'
+  reactions: a1d930e5b4dccd60
+  translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: 32582adec1903fef
-  copy-a-comment-link: 84cd4cdaa9ab0c84
-  view-notification-history: 36aa5fdd35851ea4
-  discard-restore-or-delete-a-comment: 751207a4a9e0f998
+  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  copy-a-comment-link: c9fb6b917e5bc5ba
+  view-notification-history: '04280888177283ca'
+  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
 generated:
   introduction: 0be3aeb815c9ac4c
-  reading-comments: 7dac3f84e8ad8b58
-  writing-a-comment: 6fc3fd09837fcb4d
-  mentioning-people: e59004ad56692e24
-  replying-to-a-comment: ad5c68c3871b3b91
-  reactions: 3a907d37e1e4c9c6
-  translating-comments: 45f8c2ec967493f8
+  reading-comments: 59fdf36bca3be9bb
+  writing-a-comment: a56397c405bbe275
+  mentioning-people: 8a87bb73a273e39b
+  replying-to-a-comment: d6157e00883d1dd9
+  reactions: b751d83d6fdd6885
+  translating-comments: 0b0ff5e9f2e80bbf
   comment-actions: 2be1dde092580a66
   add-a-comment-to-jump-to: b8d9d19ee6a5f3e2
-  edit-a-comment-and-view-changes: acddcd01cd96df53
-  copy-a-comment-link: 17c31cbecb2bbab3
-  view-notification-history: 790b7d8c0503a383
-  discard-restore-or-delete-a-comment: 4099c8205a98aa1f
+  edit-a-comment-and-view-changes: 5903204d662d8799
+  copy-a-comment-link: 3bf1e7625d260631
+  view-notification-history: a80113879f99d914
+  discard-restore-or-delete-a-comment: 0cbea92231932fe6
 title: Kommentarer
 title_source: 355f79f29d7d3c2d
 title_generated: be79317bd85c721c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -51,7 +51,7 @@ Tråder åpnes ved diskusjonens kontekst. I sidepanelet til høyre under **Hopp 
 
 Uleste kommentarer har en blå etikett med teksten **ny** ved siden av tidspunktet de ble publisert.
 
-![](../using_discussions/thread_unread_comments.png)
+![Uleste kommentarer merket med en blå ny-etikett i en klubbtråd](../using_discussions/thread_unread_comments.png)
 
 <!-- translation-section: writing-a-comment -->
 
@@ -61,23 +61,15 @@ Skriv en kommentar for å delta i samtalen. Andre deltakere kan svare, reagere e
 
 Velg **Publiser kommentar** for å publisere den.
 
-![](../using_discussions/comment.png)
-
 Alle verktøyene i [Formater tekst og legg ved filer](/en/user_manual/discussions/formatting/) er tilgjengelige når du skriver kommentarer.
 
 <!-- translation-section: mentioning-people -->
 
 ## Omtale personer
 
-Skriv **@**, begynn å skrive navnet til en person, og velg personen fra listen. Når du omtaler noen, får de et varsel med en gang, slik at du kan be om oppmerksomheten deres eller et svar.
+Skriv **@**, begynn å skrive navnet til en person eller gruppenavnet, og velg fra listen. Når du omtaler noen, får de et varsel med en gang for å be om oppmerksomheten deres eller et svar; når du omtaler gruppen, varsles alle i gruppen.
 
-![Omtale av Samira Patel i en kommentar](../notifying_people/comment_mention.png)
-
-For å varsle alle i gruppen skriver du **@**, begynner å skrive gruppenavnet og velger gruppen fra listen.
-
-![Søk etter Oatmilk Cooperative mens en gruppeomtale skrives](../notifying_people/mentioning_group_1.png)
-
-![Oatmilk Cooperative valgt som gruppeomtale](../notifying_people/mentioning_group_2.png)
+![Kommentarfelt med et omtalt medlem og autofullføringsmenyen for gruppeomtale åpen](../notifying_people/comment_mention.png)
 
 Å omtale noen gir dem ikke tilgang til tråden. Bruk **Inviter folk** i trådens sidepanel hvis de ikke allerede er medlem av tråden.
 
@@ -89,7 +81,7 @@ Du kan også skrive **@** for å lenke direkte til en tråd, overskrift, komment
 
 Velg **Svar** under en kommentar for å svare på den. Loomio fyller inn en @omtale av personen som skrev kommentaren, slik at vedkommende får et varsel når du publiserer svaret. Fjern omtalen hvis du ikke vil varsle personen.
 
-![](../using_discussions/comment_reply.png)
+![Svarskjema direkte under en kommentar med forfatteren forhåndsutfylt som en omtale](../using_discussions/comment_reply.png)
 
 Du kan også svare på din egen kommentar for å legge til en oppfølging under den.
 
@@ -101,19 +93,15 @@ Hvis en e-post fra Loomio sier at du kan svare via e-post, vises e-postsvaret di
 
 Velg smilefjesikonet for å reagere med en emoji. Reaksjoner varsler personen som skrev kommentaren, i Loomio uten å sende en e-post.
 
-![](../using_discussions/reaction.png)
+![Emoji-velger for reaksjoner åpnet på en kommentar](../using_discussions/reaction.png)
 
 <!-- translation-section: translating-comments -->
 
 ## Oversette kommentarer
 
-Når en kommentar er skrevet på et annet språk enn ditt, vises knappen **Oversett** under den.
+Når en kommentar er skrevet på et annet språk enn ditt, vises knappen **Oversett** under den. Velg **Oversett** for å lese kommentaren på ditt språk, eller velg **Original** for å bytte tilbake.
 
-![](../using_discussions/comment_translate.png)
-
-Velg **Oversett** for å lese kommentaren på ditt språk.
-
-![](../using_discussions/comment_translated.png)
+![Oversatt kommentar med Original-knappen synlig](../using_discussions/comment_translated.png)
 
 <!-- translation-section: comment-actions -->
 
@@ -141,19 +129,11 @@ Velg **Fjern fra tidslinjen** for å fjerne elementet fra **Hopp til**.
 Du kan redigere en kommentar når:
 
 - du skrev den og gruppen tillater at medlemmer redigerer egne kommentarer; eller
-- du er gruppeadmin og **Adminer kan redigere medlemmenes kommentarer** er aktivert i [Gruppetillatelser](/en/user_manual/groups/settings/permissions).
+- du er gruppeadmin og **Gruppeadminer kan redigere medlemmenes kommentarer** er aktivert i [Gruppetillatelser](/en/user_manual/groups/settings/permissions).
 
-Velg **Rediger** under en kommentar for å oppdatere den.
+Velg **Rediger** under en kommentar for å oppdatere den. Redigerte kommentarer har en **Redigert**-lenke under seg; velg **Redigert** for å se redigeringshistorikken. Røde markeringer viser fjernet tekst, og grønne markeringer viser tekst som er lagt til. Loomio registrerer hvem som gjorde hver endring, og når.
 
-![](../using_discussions/comment_edit.png)
-
-Redigerte kommentarer har en **Redigert**-lenke under seg.
-
-![](../using_discussions/comment_show_edits.png)
-
-Velg **Redigert** for å se redigeringshistorikken. Røde markeringer viser fjernet tekst, og grønne markeringer viser tekst som er lagt til. Loomio registrerer hvem som gjorde hver endring, og når.
-
-![](../using_discussions/comment_edits.png)
+![Dialogboks for redigeringshistorikk til en kommentar som markerer fjernet og lagt til tekst](../using_discussions/comment_edits.png)
 
 <!-- translation-section: copy-a-comment-link -->
 
@@ -161,46 +141,28 @@ Velg **Redigert** for å se redigeringshistorikken. Røde markeringer viser fjer
 
 Velg **Kopier lenke** for å kopiere kommentarens direkte nettadresse, slik at du kan lenke til den andre steder.
 
-![](../using_discussions/comment_copy_link.png)
-
 <!-- translation-section: view-notification-history -->
 
-### Se varslingshistorikk
+### Se varselhistorikk
 
-Åpne menyen med tre prikker (**⋯**) ved siden av en kommentar, og velg **Varslingshistorikk**.
+Åpne menyen med tre prikker (**⋯**) ved siden av en kommentar, og velg **Varselhistorikk** for å se hvem som ble varslet om kommentaren, når hvert varsel ble sendt, og om det ble lest når denne informasjonen er tilgjengelig.
 
-![Varslingshistorikk i handlingsmenyen for en kommentar](../notifying_people/comment_notification_history.png)
-
-Varslingshistorikken viser hvem som ble varslet om kommentaren, når hvert varsel ble sendt, og om det ble lest når denne informasjonen er tilgjengelig.
-
-![Varslingshistorikk for en kommentar som omtaler Samira Patel](../notifying_people/comment_notification_example.png)
+![Varselhistorikk for en kommentar som omtaler et klubbmedlem](../notifying_people/comment_notification_example.png)
 
 <!-- translation-section: discard-restore-or-delete-a-comment -->
 
-### Fjern, gjenopprett eller slett en kommentar
+### Forkast, gjenopprett eller slett en kommentar
 
-Når du fjerner en kommentar, skjules innholdet fra tråden, men en plassholder blir stående slik at kommentaren kan gjenopprettes senere. Du kan fjerne dine egne kommentarer fra menyen med tre prikker (**⋯**) ved å velge **Fjern**. Gruppeadminer kan fjerne alle kommentarer.
-
-![](../using_discussions/comment_discard.png)
+Når du forkaster en kommentar, skjules innholdet fra tråden, men en plassholder blir stående slik at kommentaren kan gjenopprettes senere. Du kan forkaste dine egne kommentarer fra menyen med tre prikker (**⋯**) ved å velge **Forkast**. Gruppeadminer kan forkaste alle kommentarer.
 
 **Gjenopprett en kommentar**
 
-En fjernet kommentar vises som **Element fjernet**. Åpne menyen med tre prikker (**⋯**) og velg **Gjenopprett** for å hente den tilbake.
-
-![](../using_discussions/comment_restore.png)
+En forkastet kommentar vises som **Element fjernet**. Åpne menyen med tre prikker (**⋯**) og velg **Gjenopprett** for å hente den tilbake.
 
 **Slett en kommentar**
 
 Når du sletter en kommentar, fjernes den permanent. Dette kan ikke angres.
 
-Gruppeadminer kan slette alle fjernede kommentarer. Medlemmer kan slette sine egne fjernede kommentarer permanent når **Medlemmer kan slette sine egne kommentarer** er aktivert under [Gruppetillatelser](/en/user_manual/groups/settings/permissions).
+Gruppeadminer kan slette alle forkastede kommentarer. Medlemmer kan slette sine egne forkastede kommentarer permanent når **Medlemmer kan slette egne kommentarer** er aktivert under [Gruppetillatelser](/en/user_manual/groups/settings/permissions).
 
-![](../using_discussions/permissions_delete_comment.png)
-
-Åpne menyen med tre prikker (**⋯**) på en oppføring merket **Element fjernet**, og velg **Slett**.
-
-![](../using_discussions/comment_delete.png)
-
-Bekreft den permanente slettingen i dialogboksen.
-
-![](../using_discussions/comment_delete_message.png)
+Åpne menyen med tre prikker (**⋯**) på en oppføring merket **Element fjernet**, velg **Slett**, og bekreft den permanente slettingen.

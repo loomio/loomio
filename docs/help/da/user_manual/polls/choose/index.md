@@ -2,29 +2,30 @@
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
-  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
-  set-up-the-poll: 60f258f0eedb6323
-  vote: 958df5aed5589661
-  read-the-results: da240100a27bb2b4
-  share-an-outcome: f6afc1713b921265
+  example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
+  set-up-the-poll: 8d4447349b731701
+  vote: 396dbdb92bce1473
+  read-the-results: 7460ec3cc864d30d
+  share-an-outcome: 24ba9ecf805d20c8
 generated:
   introduction: 33de3256f4b4fabe
   when-to-use-choose: a0df085c0f30e7bf
-  example-set-a-planning-meeting-agenda: fc39242ef1f594c2
-  set-up-the-poll: 17906a57873c5b82
-  vote: 19f0ddf6c8d028e0
-  read-the-results: 1dd2f4b20fb2104c
-  share-an-outcome: 802c476a0fec2a75
+  example-set-a-planning-meeting-agenda: 7f031912fe6ad8d4
+  set-up-the-poll: c62c2508dd9c43da
+  vote: c5ae73c9e10d71f5
+  read-the-results: 9319a530e40a5049
+  share-an-outcome: a7c64be05f370bda
 title: Valg
 title_source: c7f937836f5d82d5
 title_generated: d0e504e5e106b98e
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   when-to-use-choose: use "Valg" instead of "Vælge" for "Choose"
+  set-up-the-poll: use "Valg" instead of "Vælge" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +49,9 @@ Valg registrerer de valgte muligheder, ikke præferencernes styrke eller rækkef
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Eksempel: Lav en dagsorden til et planlægningsmøde
+## Eksempel: Lav en dagsorden til udvalgsmødet
 
-Oatmilk Cooperative skal beslutte, hvilke dele af et forsøg med returflasker der kræver mest tid på det næste planlægningsmøde. Afstemningen beder hver person om at vælge op til to emner. Beskrivelsen forklarer, hvordan resultatet vil blive brugt, og hver mulighed indeholder nok information til, at den kan skelnes fra de andre.
+All Hands Sailing Club skal beslutte, hvilke emner der kræver mest tid på næste uges udvalgsmøde. Afstemningen beder hvert medlem om at vælge op til to emner. Beskrivelsen forklarer, hvordan resultatet vil blive brugt, og hver mulighed indeholder nok information til, at den kan skelnes fra de andre.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -58,25 +59,21 @@ Oatmilk Cooperative skal beslutte, hvilke dele af et forsøg med returflasker de
 
 Giv afstemningen et konkret spørgsmål som titel. Forklar under **Detaljer**, hvad deltagerne skal overveje, og hvordan resultatet vil blive brugt. Tilføj hver mulighed, og indstil derefter **Minimumsvalg** og **Maksimale valgmuligheder**.
 
-![](form.png)
+![Formularen til en Valg-afstemning med titel, detaljer, muligheder samt minimumsvalg og maksimale valgmuligheder](form.png)
 
 Sæt begge grænser til 1, når deltagerne skal vælge præcis én mulighed. Sæt en højere øvre grænse, når du vil lave en kortliste. Undgå at tillade så mange valg, at deltagerne kan vælge næsten alle mulighederne, da det gør resultatet mindre nyttigt.
 
 Vælg blyantikonet ved siden af en mulighed for at tilføje en definition eller en uddybende forklaring. Det hjælper, når et kort navn på en mulighed kan forstås på flere måder.
 
-![](edit_option.png)
-
 Slå **Vis muligheder i tilfældig rækkefølge** til under **Flere indstillinger** for at undgå at give den første mulighed en fordel.
-
-![](random_order.png)
 
 <!-- translation-section: vote -->
 
 ## Stem
 
-Deltagerne vælger deres foretrukne muligheder inden for de fastsatte nedre og øvre grænser. I dette eksempel vælger vælgeren **Tidsplan for afhentning på caféer** og **Arbejdsgang for vask** og tilføjer derefter en begrundelse for sin stemme, der knytter valgene til forsøget.
+Deltagerne vælger deres foretrukne muligheder inden for de fastsatte nedre og øvre grænser. I dette eksempel vælger vælgeren **Vinterkapsejladskalender** og **Kriterier for ungdomsstipendier** og tilføjer derefter en begrundelse for sin stemme, der forklarer, hvorfor begge kræver enighed i udvalget.
 
-![](voting.png)
+![Afstemning i en Valg-afstemning med to valgte dagsordensemner og en indtastet begrundelse for stemmen](voting.png)
 
 En begrundelse for en stemme kan forklare, hvorfor en mulighed er vigtig, og hvilket arbejde deltagerne forventer, at den omfatter. Hvis begrundelser er vigtige for beslutningen, skal du indstille kravet om begrundelse for stemmen, før du starter afstemningen.
 
@@ -86,14 +83,12 @@ En begrundelse for en stemme kan forklare, hvorfor en mulighed er vigtig, og hvi
 
 Resultatet viser, hvilken andel af alle valg hver mulighed har fået, hvor mange vælgere der har valgt den, og hvem der ikke har stemt. Da hver person kunne vælge to muligheder, viser procenterne en andel af valgene frem for en andel af personerne.
 
-![](results.png)
+![Resultat af en Valg-afstemning med hvert dagsordensemnes andel af valg og antal vælgere](results.png)
 
-I dette eksempel er **Tidsplan for afhentning på caféer** valgt tre gange. **Arbejdsgang for vask** og **Rapportering om returprocent** er hver valgt to gange. Resultatet taler for at give afhentning på caféer mest tid på dagsordenen, mens arrangøren stadig beslutter, hvordan den resterende tid skal fordeles mellem emnerne med lige mange stemmer.
+I dette eksempel er **Vinterkapsejladskalender** valgt fire gange, **Kriterier for ungdomsstipendier** tre gange, **Reparation af beddingsspil** to gange og **Vagtplan for fredagsgrill i skumringen** én gang. Resultatet taler for at give vinterkapsejladskalenderen og kriterierne for ungdomsstipendier mest tid på dagsordenen.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Del en konklusion
 
 Del en konklusion, når afstemningen lukker. Fortæl, hvad gruppen vil gøre med resultatet, herunder hvordan eventuel stemmelighed håndteres. Se [Del en konklusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for at læse, hvordan konklusioner fungerer.
-
-![En konklusion, der giver afhentning på caféer mest tid på mødet](outcome.png)

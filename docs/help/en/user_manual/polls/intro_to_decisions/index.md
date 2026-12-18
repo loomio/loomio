@@ -65,7 +65,7 @@ Run a standalone poll when the discussion has already happened elsewhere, such a
 
 Open the discussion, scroll to the reply area, select **Start a vote**, and choose a template.
 
-![](process_run.png)
+![Start a vote panel inside a discussion showing proposal and poll templates](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -73,7 +73,7 @@ Open the discussion, scroll to the reply area, select **Start a vote**, and choo
 
 Open the **Polls** tab on the group page, select **New poll**, and choose a template.
 
-![](standalone_poll.png)
+![All Hands Sailing Club Polls tab highlighting the New poll button](standalone_poll.png)
 
 If you create a discussion and a poll at the same time just to run a vote, avoid notifying people twice. Start the discussion without notifying them and use the poll invitation, or run the poll without a discussion.
 
@@ -115,12 +115,8 @@ The poll closes automatically at the closing time, or a thread admin can close i
 
 ### 5. Share an outcome
 
-When the poll closes, Loomio asks thread admins to share an outcome.
-
-![The prompt to enter an outcome after a proposal closes](outcome_prompt.png)
-
-The outcome states what was decided and what happens next. It appears above the results so it is the first thing people read. When you publish it, you can notify people—they receive an email with the results and the outcome.
+When the poll closes, Loomio asks thread admins to share an outcome. The outcome states what was decided and what happens next. It appears above the results so it is the first thing people read. When you publish it, you can notify people—they receive an email with the results and the outcome.
 
 You can also set a **Review date** so Loomio reminds you to review the decision on that date.
 
-![A published outcome with a review date](outcome_published.png)
+![A published outcome for the Winter Safety and Racing Protocol with a review date](outcome_published.png)

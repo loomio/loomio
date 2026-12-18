@@ -18,7 +18,7 @@ You can bookmark:
 
 Open the action menu for the item and select **Save bookmark**. The action menu is usually shown as three dots. For a discussion, use the action menu near the discussion title; for a comment, vote, proposal, poll, or outcome, use the menu on that item.
 
-![](save_bookmark.png)
+![A comment action menu open with Save bookmark highlighted](save_bookmark.png)
 
 <!-- translation-section: view-your-bookmarks -->
 
@@ -28,7 +28,7 @@ Open **Bookmarks** on **All groups** to see everything you have saved across you
 
 The Bookmarks page lists your most recently saved items first. Each row shows the kind of item and its author. Select a row to return to the bookmarked item.
 
-![](bookmarks_page.png)
+![The Bookmarks page listing saved outcomes, votes, polls, comments, and discussions with remove buttons](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 

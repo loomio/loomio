@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (ja — 日本語)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: ja
+base:
+  group:
+    name: オールハンズ・セーリングクラブ
+    description: |
+      **オールハンズ・セーリングクラブ**のサンプルグループへようこそ。当選したボランティア委員会によって運営されている、メンバー210名のコミュニティ向けディンギー・キールボート・セーリング教室クラブです。
+
+      メンバー運営のクラブが、雑多なグループチャットから承認手続きを移行して毎月の委員会会議を戦略的な話し合いに集中させている様子や、透明性の高い**STV委員会選挙**、会計担当の確認を経たレガッタ予算の承認、メンバー全員でクラブ艇団資金を配分する仕組みをご覧ください。
+
+      *ウェリントンのドラゴンボートクラブである[Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/)の取り組みに着想を得ています。同クラブのボランティア委員会は日常の決定をLoomioへ移行し、月例会議を水上活動に集中できるようにしました。*
+  tags:
+    start_here: はじめに
+    elections_dues: 選挙・会費
+    regatta_funding: レガッタ・予算
+    safety_racing: 安全・レース
+    club_fleet: クラブ艇団
+  people:
+    jo:
+      title: クラブ会長（コモドア）
+    ryan:
+      title: 会計・スポンサー担当
+    mei:
+      title: ヘッドコーチ・ディンギー艇団
+    sam:
+      title: クラブ書記
+    tessa:
+      title: 安全・艇庫担当
+    mateo:
+      title: キールボートレース主将
+    hannah:
+      title: 交流セーリング・新規メンバー担当
+    devon:
+      title: クラブ間・港湾連絡担当
+    priya:
+      title: ユース・セーリング教室リーダー
+    liam:
+      title: レスキューRIB艇長・レース運営委員
+  discussions:
+    welcome_club_guide:
+      title: オールハンズ・セーリングクラブへようこそ — みんなで決定を進める方法
+      description: |
+        **オールハンズ・セーリングクラブ**へようこそ。ユースのOptimistおよびLaser艇団、水曜トワイライトのキールボート、週末のセーリング教室にわたり、210名のセーラーが集うクラブです。
+
+        毎月の委員会会議で定例承認を消化するのではなく、**戦略とメンバー体験**に集中できるよう、クラブ運営の場をWhatsAppやメールのスレッドからLoomioへ移行しました。
+
+        ### メンバーの参加方法
+        - **選挙・会費：** 毎年の委員会の議席は単記移譲式投票（STV）で選出され、すべての艇団の意見が公平に反映されます。
+        - **レガッタ・予算承認：** 資金申請には、投票前に分かりやすい予算PDFと会計担当による積立金チェックが添付されます。
+        - **安全・レースプロトコル：** レース運営委員、コーチ、レスキューRIB艇長が非同期で海上ルールを練り上げてから確定します。
+        - **年次クラブ艇団資金：** 会費納入済みの全メンバーに6ポイントのドット投票権が付与され、クラブ余剰金の優先使途を一緒に決めます。
+
+        *ヒント：* 通知メールには受信トレイから直接返信できるほか、スマートフォンからリンクを開いて数秒で投票できます。
+      tags:
+      - はじめに
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 新規メンバーの皆さまへのお知らせです。コメントやアイデアの提案に委員である必要はありません！メンバー提案の作成でサポートが必要な場合は、`@jo_allhands` または `@sam_allhands` をメンションしてください。
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: 2026年 年次委員会選挙（STV）および年会費
+      description: |
+        年次メンバー投票の時期になりました。会費納入済みの全メンバーは、以下の2項目に投票できます。
+
+        ### 1. 委員3名の選出（単記移譲式投票 — STV）
+        任期2年の委員会3議席に対し、5名のメンバーが立候補しています。希望順（1＝最優先）に候補者をランク付けしてください。STVにより、ディンギー、キールボート、交流、ユースの各艇団からバランスよく代表が当選します。
+
+        - **Mei-Ling Zhou** — ディンギー・ヘッドコーチ。指導体制の整備と冬季レースの安全対策に注力。
+        - **Devon Okafor** — 港湾連絡担当。相互係留と共有スロープの利用環境整備に注力。
+        - **Priya Nair** — ユース担当リーダー。学校向けセーリング体験日とユース奨学金に注力。
+        - **Mateo Silva** — キールボート主将。レガッタ運営の手配と艇庫の整備に注力。
+        - **Hannah Brooks** — 交流セーリング担当。初心者の歓迎と金曜トワイライトBBQに注力。
+
+        ### 2. 2026–27年度 年会費の設定
+        マリーナ係留費および海上保険料が8%上昇したため、委員会は標準年会費を**$150から$165**へ改定し、**$75の学生・割引・経済的配慮区分**は据え置くことを提案します。
+      tags:
+      - 選挙・会費
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: "$75の割引区分を据え置いてくれて本当に嬉しいです。今シーズン入会できたのはこの区分のおかげだと話してくれた大学生セーラーが何人もいました。"
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands 賛成です！$75区分を据え置いても、標準会員の$15の改定で係留費と保険料の上昇分をまかない、さらに$1,400の余裕が残ります。"
+    nationals_regatta_funding:
+      title: レガッタ予算承認：2026年 地域沿岸選手権（$5,000）
+      description: |
+        クラブからディンギー14艇とキールボート4クルー（計46名のセーラー）が**2026年 地域沿岸選手権**への出場権を獲得しました。
+
+        メールでスプレッドシートをやり取りする代わりに、費用の全内訳と会計担当の積立金チェックを1ページのPDFとして上に添付しています。
+
+        ### 概要（USD）
+        | 項目 | 費用 |
+        | :--- | ---: |
+        | レガッタ参加費（ディンギー14艇＋キールボート4艇） | $1,900 |
+        | 複数艇トレーラー輸送・スロープクレーン使用料 | $1,450 |
+        | コーチ・レスキューRIB燃料費＋レースマーク | $450 |
+        | ユース・経済的配慮セーラー遠征費補助（8 × $150） | $1,200 |
+        | **合計** | **$5,000** |
+        | *確定済みスポンサーシップ控除（ハーバーフロント船具店）* | *-$2,200* |
+        | **クラブ・レガッタ積立金からの純申請額** | **$2,800** |
+      tags:
+      - レガッタ・予算
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 会計確認が完了しました。ハーバーフロント船具店からの$2,200のスポンサーシップはすでに入金済みのため、$2,800を取り崩してもレガッタ積立金には**$8,600**が残り、緊急レスキュー艇・係留設備の最低基準である$8,000を十分に上回ります。
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands ユース・経済的配慮向けの遠征費補助8枠が、場当たり的な対応ではなくレガッタ予算に直接組み込まれていて素晴らしいですね！"
+    winter_safety_policy:
+      title: 冬季トワイライトレースおよび海上安全プロトコル（5月〜9月）
+      description: |
+        日照時間が短くなり港内の水温も下がってきたため、レース運営委員とレスキューRIB艇長が**冬季安全・レースプロトコル**（5月〜9月）の最終調整を行っています。
+
+        ![夕暮れ時に帆走するオールハンズ・クラブのヨット](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### 冬季ルールの提案
+        1. 3艇以上のディンギーが出艇するすべてのクラブレースおよび練習セッションで、**レスキューRIBを海上に配置**する。
+        2. 16:30以降に出艇するすべての艇に対し、**ライフジャケット（PFD）着用とVHFチャンネル77の常時受信**を義務付ける。
+        3. スロープを出る前に、**陸上出艇記録簿への署名**（艇名、乗員数、帰港予定時刻）を行う。
+        4. **風速上限：** 継続的な突風が22ノットを超えた場合、自動的に内湾コースへ切り替える。
+
+        内容を確認のうえ、以下から投票してください。5月1日までに最終プロトコルを確定します。
+      tags:
+      - 安全・レース
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: レスキューRIB艇長の一人として4項目すべてに賛成ですが、**1点だけ懸念があります**。6月・7月は資格を持つRIB艇長が3名しかいないため、土曜朝の3艇ディンギー練習の*すべて*にRIBを必須にすると、体調不良者が出た際に直前中止になりかねません。風速12ノット未満の穏やかな内湾であれば、経験豊富な成人セーラー同士のバディセーリングを認めることはできますか？
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands とても現実的なご指摘ありがとうございます。RIB艇長が不在の場合、風速12ノット未満の内湾での成人クルーによるバディセーリングを許可するよう下の提案を更新しました。一方で、ユースの練習と外港レースでは引き続きRIBを必須としています。こちらでいかがでしょうか？"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: メンバー投票：クラブ艇団・シーズン資金 $12,000 の配分
+      description: |
+        夏季レガッタの好調な資金調達と今年度の堅調な黒字により、2026–27シーズンに向けてクラブへ再投資できる**$12,000 USD**の予算が確保できました。
+
+        メンバーから推薦された5つのプロジェクトが安全基準と予算基準を満たしています。下の**ドット投票**で、最も重視する優先事項に**6ポイント**を配分してください。上位2項目がこの春に全額助成されます。
+      tags:
+      - クラブ艇団
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: 隣接するハーバークラブから、共有艇庫ラックを更新するならスロープウインチとスロープ補修の費用を折半したいと申し出がありました。この選択肢なら予算をさらに有効活用できます。
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: 委員3名の選出（単記移譲式投票 — STV）
+      details: 5名の候補者を希望順（第1希望、第2希望など）にランク付けしてください。議席は3つ、メンバー定足数は50%です。
+      options:
+      - Mei-Ling Zhou（ディンギー指導）
+      - Devon Okafor（港湾・係留）
+      - Priya Nair（ユース・セーリング教室）
+      - Mateo Silva（キールボート・運営手配）
+      - Hannah Brooks（交流・新規メンバー担当）
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou（ディンギー指導）: 1
+          Priya Nair（ユース・セーリング教室）: 2
+          Hannah Brooks（交流・新規メンバー担当）: 3
+          Devon Okafor（港湾・係留）: 4
+        reason: コーチング、ユース育成、新規メンバーの受け入れのバランスが優れています。
+      - person: ryan
+        choice:
+          Mateo Silva（キールボート・運営手配）: 1
+          Devon Okafor（港湾・係留）: 2
+          Mei-Ling Zhou（ディンギー指導）: 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou（ディンギー指導）: 1
+          Mateo Silva（キールボート・運営手配）: 2
+          Devon Okafor（港湾・係留）: 3
+        reason: 今年は艇庫管理とコーチングの連携が最優先事項です。
+      - person: sam
+        choice:
+          Priya Nair（ユース・セーリング教室）: 1
+          Hannah Brooks（交流・新規メンバー担当）: 2
+          Mei-Ling Zhou（ディンギー指導）: 3
+      - person: liam
+        choice:
+          Mateo Silva（キールボート・運営手配）: 1
+          Mei-Ling Zhou（ディンギー指導）: 2
+          Devon Okafor（港湾・係留）: 3
+      - person: hannah
+        choice:
+          Hannah Brooks（交流・新規メンバー担当）: 1
+          Priya Nair（ユース・セーリング教室）: 2
+          Devon Okafor（港湾・係留）: 3
+      - person: devon
+        choice:
+          Devon Okafor（港湾・係留）: 1
+          Priya Nair（ユース・セーリング教室）: 2
+          Hannah Brooks（交流・新規メンバー担当）: 3
+      - person: priya
+        choice:
+          Priya Nair（ユース・セーリング教室）: 1
+          Mei-Ling Zhou（ディンギー指導）: 2
+          Hannah Brooks（交流・新規メンバー担当）: 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou（ディンギー指導）: 1
+          Devon Okafor（港湾・係留）: 2
+          Priya Nair（ユース・セーリング教室）: 3
+    annual_dues_2026:
+      title: 議案：2026–27年度の年会費を一般 $165／学生・減免 $75 に改定する
+      details: マリーナの係留費および海上保険料の値上がりに対応するため、一般年会費を $150 から $165 に改定します。学生・割引・経済的配慮区分（$75）は据え置きとします。
+      votes:
+      - person: ryan
+        choice: agree
+        reason: 積立金を取り崩さずに運営予算の収支を保てます。
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: "$75 の区分を維持することで、誰もがセーリングを続けやすくなります。"
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 議案：地域選手権に向けてクラブレガッタ積立金から $2,800 を承認する（スポンサー協賛 $2,200 を併用）
+      details: レガッタ総予算 $5,000（Harbourfront Chandlery 社の協賛金 $2,200 確定分＋クラブレガッタ積立金から $2,800）を承認します。ユース・経済的配慮向けの遠征補助金 $150 × 8名分を含みます（添付PDFを参照）。
+      votes:
+      - person: mateo
+        choice: agree
+        reason: 金曜日の締切前に早期割引のエントリー費を確保できます。
+      - person: ryan
+        choice: agree
+        reason: 積立金は $8,600 残り、下限の $8,000 を上回ります。
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: ユースのディンギー選手たちは冬の間ずっと熱心に練習してきました。
+      - person: priya
+        choice: agree
+        reason: 8名分の遠征補助金を含めていただきありがとうございます！
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 議案：2026年 冬季安全・レース規定を採択する
+      details: 4項目の冬季規定を採択します：ディンギー3艇以上のセッションすべてに救助RIBを配置、16:30以降のPFD着用およびVHF 77チャンネル携行の義務化、署名付き出艇届の記録、風速22ノット超での内湾退避。
+      revised_details: RIBスキッパーからの意見を反映して更新：2026年 冬季安全規定を採択します。ユースセッションおよび外洋レースでは救助RIBを必須とし（RIBスキッパーが不在の場合、風速12ノット未満の穏やかな内湾に限り成人クルー同士のバディ出艇を許可）、PFD着用およびVHF 77チャンネル携行の義務化、署名付き出艇届の記録、風速22ノット超での内湾退避を実施します。
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: RIBスキッパーが2名しかいない日でも成人クルーが9時の練習を中止せずに済むよう、穏やかな内湾でのバディ出艇の例外規定が必要です。
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: 穏やかな内湾での例外条項が追加されて解決しました。喜んで賛成します！
+    equipment_dot_vote:
+      title: クラブ艇・シーズン基金 $12,000 の配分
+      details: メンバーから推薦された以下の5つの優先項目に、持ち点6ポイントを配分してください。上位2項目がこの春の予算対象となります。
+      options:
+      - クラブ用 Optimist 練習用ディンギーおよびセイルセット2艇分の新調
+      - 屋根付き艇庫ラックおよびスロープ用ウインチの改修（隣接クラブと費用折半）
+      - ユース・高校生向けセーリング入門奨学金
+      - 救助RIB船外機の整備および携帯型VHF無線機
+      - クラブハウスデッキの日よけおよびレガッタスタートライン用フラッグ
+      votes:
+      - person: jo
+        choice:
+          ユース・高校生向けセーリング入門奨学金: 3
+          救助RIB船外機の整備および携帯型VHF無線機: 3
+        reason: 安全装備を最優先にしつつ、ユース育成にも力を入れたいです。
+      - person: ryan
+        choice:
+          屋根付き艇庫ラックおよびスロープ用ウインチの改修（隣接クラブと費用折半）: 4
+          救助RIB船外機の整備および携帯型VHF無線機: 2
+      - person: mei
+        choice:
+          クラブ用 Optimist 練習用ディンギーおよびセイルセット2艇分の新調: 4
+          ユース・高校生向けセーリング入門奨学金: 2
+        reason: 新しいクラブ艇があれば、初心者もすぐに海に出られます。
+      - person: tessa
+        choice:
+          救助RIB船外機の整備および携帯型VHF無線機: 4
+          屋根付き艇庫ラックおよびスロープ用ウインチの改修（隣接クラブと費用折半）: 2
+      - person: devon
+        choice:
+          屋根付き艇庫ラックおよびスロープ用ウインチの改修（隣接クラブと費用折半）: 5
+          ユース・高校生向けセーリング入門奨学金: 1
+        reason: 費用を折半できれば予算を2倍有効活用できます。
+      - person: priya
+        choice:
+          ユース・高校生向けセーリング入門奨学金: 4
+          クラブ用 Optimist 練習用ディンギーおよびセイルセット2艇分の新調: 2
+      - person: hannah
+        choice:
+          クラブハウスデッキの日よけおよびレガッタスタートライン用フラッグ: 3
+          ユース・高校生向けセーリング入門奨学金: 3
+      - person: mateo
+        choice:
+          クラブ用 Optimist 練習用ディンギーおよびセイルセット2艇分の新調: 3
+          クラブハウスデッキの日よけおよびレガッタスタートライン用フラッグ: 3
+      - person: liam
+        choice:
+          救助RIB船外機の整備および携帯型VHF無線機: 5
+          屋根付き艇庫ラックおよびスロープ用ウインチの改修（隣接クラブと費用折半）: 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands 成人クルー向けの穏やかな内湾（12ノット未満）でのバディ出艇の例外規定を議案に追加しました。改めてご確認いただけますでしょうか。"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands ばっちりです。投票を賛成に変更します。"
+group:
+  name: オールハンズ・セーリングクラブ
+  manual_description: |
+    当選したボランティア委員会によって運営されている、メンバー210名のコミュニティ向けディンギー・キールボート・セーリング教室クラブです。
+
+    Loomioを**委員会選挙**、**レガッタ予算**、**海上安全プロトコル**、**年次クラブ艇団の優先事項**の決定に活用しています。レースシリーズに参加する前に、[クラブ規約・安全ハンドブック](https://example.com/all-hands-handbook)をお読みください。
+profile:
+  jo_introduction: オールハンズ・セーリングクラブの会長（コモドア）。ディンギーレーサー、レース運営委員、週末のハーバークルージング愛好家です。
+  jo_location: ウェリントン・ハーバー
+extra_tags:
+  boatyard: 艇庫
+  clubhouse_social: クラブハウス・交流
+subgroups:
+  committee:
+    name: 委員会
+    description: クラブの運営、予算、年次方針を調整する、当選したボランティア委員会です。
+  race_safety:
+    name: レース・安全チーム
+    description: レーススケジュールと海上安全を管理する、レース運営委員、コーチ、レスキューRIB艇長のチームです。
+  youth_scholarships:
+    name: ユース奨学金
+    description: ユース向けセーリング教室の参加枠やレガッタ遠征費補助の非公開申請を提出できます。申請内容は奨学金選考委員のみが閲覧できます。
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Harbourfront Chandlery 社の協賛金 $2,200 とあわせて、クラブレガッタ積立金から $2,800 の支出が承認されました。Ryan が金曜日までに早期割引エントリー費とユース遠征補助金8名分の手続きを行います。
+      review_in_days: 90
+    winter_safety_motion:
+      statement: 2026年 冬季安全・レース規定（5月〜9月）が採択されました。成人クルー向けの12ノット未満・穏やかな内湾でのバディ出艇の例外規定を含みます。冬の終わりに Tessa と Liam がインシデント記録とRIB配置状況を見直します。
+      review_in_days: 150
+    committee_stv_election:
+      statement: スコットランド方式STV（ドループ・クォータ）により、Mei-Ling Zhou、Priya Nair、Mateo Silva の3名が2026–28年クラブ委員会メンバーに当選しました。2年間の任期は5月1日に始まります。
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou（ディンギー指導）: 1
+      Devon Okafor（港湾・係留）: 2
+      Mateo Silva（キールボート・運営手配）: 3
+      Priya Nair（ユース・セーリング教室）: 4
+    reason: 優れたコーチングの指導力と、全フリートにわたる実践的な艇庫運営の継続性を評価します。
+  thread_navigation_description: |
+    <p>日照時間が短くなり港内の水温も下がってきたため、レース運営役員と救助RIBスキッパーが<strong>冬季安全・レース規定</strong>（5月〜9月）の最終調整を進めています。</p>
+    <h2>救助艇の配置体制</h2>
+    <p>ユースセッション、外洋レース、および穏やかな天候時の成人向け内湾練習における救助RIBスキッパーの配置を確認します。</p>
+    <h2>装備および風速制限</h2>
+    <p>PFDの着用、16:30以降のVHF 77チャンネルの常時受信、署名付き出艇届の記録、および風速22ノット超での自動的な内湾退避を義務付けます。</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: 救助RIB 2号艇の無線点検が完了しました。予備のVHF携帯機も艇庫で充電済みです。
+  - actor: mei
+    body: ユースの Optimist 選手は5月中旬から終了時刻を30分早め、日没前に帰着できるようにします。
+  - actor: mateo
+    body: キールボートのスキッパー一同、マリーナを出港する前に乗員人数を出艇届に記入することで合意しました。
+  - actor: hannah
+    body: 冬季のPFDおよびVHFチェックリストを新規メンバー向け案内パックに追加します。
+  - actor: devon
+    body: 隣接するハーバークラブも、水曜夕方はVHF 77チャンネルをワッチしてくれることになりました。
+  - actor: priya
+    body: 保護者から、風速22ノットの上限は風を避けられる内湾にも適用されるのか質問がありました。最終版で明記できますでしょうか。
+  - actor: tessa
+    body: 良いご指摘ありがとうございます、@priya_allhands。ユースの練習は内湾であっても風速18ノットを超えたら中断します。
+  - actor: ryan
+    body: 予備の保温ドライバッグとストロボライトは今四半期の安全予算で賄えます。
+  comment_edit:
+    actor: tessa
+    before: スキッパーズブリーフィングは09:30から艇庫ロフトで開始します。艇の登録番号をお持ちください。
+    after: スキッパーズブリーフィングは10:15から艇庫ロフトで開始します。艇の登録番号と、77チャンネルに合わせた動作するVHF携帯機をお持ちください。
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands 土曜日のトワイライトブリーフィング前に、救助RIBスキッパーの当番表をご確認いただけますか。"
+  - actor: ryan
+    body: 更新したレガッタ積立金の数値とユース遠征補助金の明細をPDFに追加しました。
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands 最終投票を開始する前に、更新した内湾条項をご確認いただけますでしょうか。"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 港長通知：内湾ブイの一時移設について
+    body: 来週の浚渫工事に伴い、港湾局が内湾マーク4番を北へ80メートル移動します。水曜トワイライトのコース表を更新したほうがよいでしょうか。
+manual_polls:
+  sense_check:
+    title: 冬季安全・レース規定の草案は、委員会の承認に進める準備ができていますか？
+    details: |
+      <p>5月〜9月の安全規定について正式な投票を開始する前に、スキッパー、コーチ、レース運営役員の皆さまへ簡単な意向確認を行います。</p>
+      <p>救助RIBのルール、VHF 77チャンネルの義務化、出艇届の署名、風速22ノットの上限をご確認のうえ、さらに調整が必要な点をお知らせください。</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: 余計な事務手続きを増やさず、どのフリートでも守れる明確で実践的なルールです。
+    - person: liam
+      icon: abstain
+      reason: ほぼ良いですが、RIBスキッパーが不足している際に経験豊富な成人クルーが穏やかな内湾で出艇できる例外規定を加えるべきです。
+    - person: mei
+      icon: agree
+      reason: ユースのディンギーフリートと冬季コーチングの時間帯にもよく合っています。
+  advice:
+    title: レスキューRIB船外機の整備を依頼するマリン整備業者の選定
+    details: |
+      <p>安全・ボートヤード担当として、5月1日までに2艇のレスキューRIB船外機の年次整備を予約する必要があります。ハーバー・マリンとイーストサイド・アウトボードのどちらを選ぶか決める前に、アドバイスを募集しています。</p>
+      <p>両社の<strong>作業期間</strong>、<strong>保証内容</strong>、<strong>部品の入手性</strong>について、経験があればぜひ共有してください。</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: ハーバー・マリンは昨冬にRIB 1を48時間で仕上げてくれ、予備のインペラーも在庫しています。
+    - person: ryan
+      icon: agree
+      reason: イーストサイド・アウトボードの方が$180安いですが、ハーバー・マリンには12か月間の業務用部品保証が付いています。
+    - person: mei
+      icon: agree
+      reason: 土曜日のユースセッションが中止にならないよう、作業の早さが最も重要です。
+  consent:
+    title: 2026年冬季安全・レース規定（5月〜9月）の採択
+    details: |
+      <p>5月〜9月の4項目の冬季安全規定を採択します：ディンギー3艇以上の出艇時はレスキューRIBを水上に待機、16:30以降はPFD着用とVHFチャンネル77を使用、署名入りの陸上記録簿、22ノット以上での内湾コースへの切り替え。</p>
+      <p>この規定は1シーズン適用し、9月に見直します。試すのに十分な安全性がありますか？</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: 日没前にレースオフィサーが判断するための明確な基準になります。
+    - person: mei
+      icon: agree
+      reason: ユースのディンギー練習セッションもしっかりカバーされています。
+    - person: liam
+      icon: disagree
+      reason: 異議：6月・7月は免許を持つRIB操縦者が3名しかいません。練習が中止にならないよう、経験豊富な大人クルーには12ノット未満の穏やかな内湾でのバディセイルを認めてほしいです。
+    - person: jo
+      icon: agree
+      reason: Liamの提案した穏やかな水面での大人向け例外を追加すれば賛成です。
+  consensus:
+    title: オールハンズ行動規範およびユース保護方針の採択
+    details: |
+      <p>この憲章は、すべてのクラブ活動および遠征レガッタにおいて、コーチ、レースオフィサー、スキッパー、保護者、ボランティアに共通の基準を定めるものです。</p>
+      <p>すべてのメンバーがこの約束に従うことになるため、クラブハンドブックに掲載する前にコンセンサスを求めています。</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: ユースセーラーとボランティアコーチの双方を守る明確な基準です。
+    - person: priya
+      icon: agree
+      reason: 国内ヨット連盟のユース保護ガイドラインにも合致しています。
+    - person: sam
+      icon: disagree
+      reason: 保護者が中立的な立場の人に相談できるよう、コーチ陣とは独立した保護担当の連絡先を明記してください。
+    - person: hannah
+      icon: agree
+      reason: Samが提案した独立した連絡先を追加するなら賛成です。
+  choose:
+    title: 来週の委員会ミーティングで最も時間を割くべき2つの議題はどれですか？
+    details: |
+      <p>火曜日の委員会ミーティングには45分間の自由討議時間があります。非同期での承認ではなく、その場でのディスカッションが必要な議題を<strong>最大2つ</strong>選択してください。</p>
+      <p>得票の多い順に議題を並べ、事前資料を割り当てます。</p>
+    options:
+    - name: 冬季レースカレンダー
+      meaning: レースオフィサーの担当体制と予備の内湾日程を確認
+    - name: ユース奨学金基準
+      meaning: 応募ガイドラインと遠征費補助の上限を見直し
+    - name: スリップウェイ・ウインチの修理
+      meaning: 共用ボートヤード用ホイストの見積もりを比較
+    - name: 金曜トワイライトBBQ当番表
+      meaning: 春季のボランティア調理シフトを調整
+    votes:
+    - person: jo
+      choices:
+      - 冬季レースカレンダー
+      - ユース奨学金基準
+      reason: どちらも5月1日までに委員会での合意が必要です。
+    - person: ryan
+      choices:
+      - スリップウェイ・ウインチの修理
+      - ユース奨学金基準
+      reason: ウインチの見積もり期限が来週に迫っており、奨学金は予算に影響します。
+    - person: tessa
+      choices:
+      - 冬季レースカレンダー
+      - スリップウェイ・ウインチの修理
+      reason: 安全当番表とスリップウェイ工事はどちらも業者の日程次第です。
+    - person: priya
+      choices:
+      - ユース奨学金基準
+      - 冬季レースカレンダー
+      reason: 新学期が始まる前に、各家庭へ奨学金の日程を伝える必要があります。
+    - person: hannah
+      choices:
+      - 金曜トワイライトBBQ当番表
+      - 冬季レースカレンダー
+      reason: 新しいメンバーはトワイライトの日程を楽しみにしています。
+  score:
+    title: 春季クラブ対抗レガッタの候補会場をスコア付け
+    details: "<p>風除け、出艇スロープの収容力、複数艇トレーラーの駐車スペース、観戦のしやすさに基づき、各会場を<strong>0（不適）</strong>から<strong>10（最適）</strong>でスコア付けしてください。</p>\n"
+    options:
+    - name: 穏やかな内湾
+      meaning: 波の穏やかな水面、広いクラブのスリップウェイ、観戦しやすい環境
+    - name: 外港コース
+      meaning: キールボート向きの安定した風、RIBの移動距離は長め
+    - name: イーストポイント・マリーナ
+      meaning: トレーラー駐車スペースは十分、ディンギー艤装用の芝生は狭め
+    - name: サウスコーブ・ビーチ
+      meaning: ビーチ出艇のみ、南からのうねりの影響を受けやすい
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: 内湾はユースのディンギーにも遠征トレーラーにも最も安全に出艇できます。
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: 外港はキールボートに最高の風ですが、内湾なら全フリートに対応できます。
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: レスキューRIBの到着時間が短いため、春の突風時は内湾の方がはるかに安全です。
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: ユースのOptimistフリートには風除けと艤装用の芝生スペースが必要です。
+  rank:
+    title: 次回のフリート拡充に向けた練習用ディンギー艇種のランク付け
+    details: "<p>初心者の安定性、艤装時間、予備部品の入手性、ボートヤードのラック収容スペースを考慮し、クラブの練習用フリートとして希望する順にこれら4つのディンギー艇種をランク付けしてください。</p>\n"
+    options:
+    - name: RS Feva
+      meaning: 2人乗り、丈夫な回転成形ハル、ティーンから大人まで最適
+    - name: ILCA / Laser
+      meaning: 1人乗りオリンピック艇種、部品が入手しやすくクラブレースも盛ん
+    - name: Optimist
+      meaning: 8〜13歳に最適、既存のユース用ラックにきれいに収まる
+    - name: '420'
+      meaning: 高性能な2人乗り練習艇。リギング（艤装）はやや複雑
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: RS Fevaはユースから大人の初心者まで幅広く対応でき、船体のメンテナンスも最小限で済みます。
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: 現在、9〜12歳からの需要が最も高くなっています。
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: 2人乗り艇なら、新しいメンバーも初日からバディと一緒にセーリングできます。
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: 頑丈な船体とシンプルなリギングで、ボートヤードでの修理費用を抑えられます。
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: 冬の風の中でも出艇やレスキューがしやすいです。
+  allocate_meanings:
+    クラブ用 Optimist 練習用ディンギーおよびセイルセット2艇分の新調: 週末の初心者講習向けに老朽化した船体2艇を更新
+    屋根付き艇庫ラックおよびスロープ用ウインチの改修（隣接クラブと費用折半）: クラブの負担額が実質2倍になる共同設備投資
+    ユース・高校生向けセーリング入門奨学金: 地域の学生16名分の学期受講枠を支援
+    救助RIB船外機の整備および携帯型VHF無線機: 安全監視艇のエンジン整備と防水VHF無線機4台の追加
+    クラブハウスデッキの日よけおよびレガッタスタートライン用フラッグ: ブリーフィング用の日よけ設備と新しいレースオフィサー用フラッグ
+  time_poll:
+    title: プレシーズン・レースオフィサー＆RIBスキッパー説明会の日程調整
+    details: 冬季コースシート、VHF通信手順、レスキューRIBの点検内容を確認するため、参加可能な90分枠を選択してください。
+    meeting_name: プレシーズン・レースオフィサー＆RIBスキッパー説明会
+    meeting_location: オールハンズ・クラブハウス — ボートシェッド・ロフト
+    vote_reason: 木曜の夜が最も希望者が多ければ、ボートヤードのシフトを交代できます。
+    outcome_statement: プレシーズン・レースオフィサー＆RIBスキッパー説明会はボートシェッド・ロフトで開催します。VHF無線機と現在のスキッパー記録簿をご持参ください。
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: 金曜の締切前にレガッタの早割エントリー費を確定できます。
+    - person: ryan
+      icon: agree
+      reason: レガッタ積立金に$8,600が残るため、下限の$8,000を十分に上回ります。
+    - person: jo
+      icon: agree
+      reason: 競技エントリーと8名分のユース遠征助成金のバランスが非常に良いです。
+  weighted_voting:
+    title: 冬季スリップウェイおよび係留バースの配分を承認
+    details: "<p>クラブのキールボート・シンジケートとディンギー・フリート間で、冬季陸上保管用船台とスイング係留の配分を行います。キールボート・シンジケート代表は重み2、ディンギー・フリート代表は重み1、ユース／ソーシャルオブザーバーは重み0とします。</p>"
+    weights:
+      mateo:
+        title: キールボート・シンジケート代表
+        weight: 2
+      jo:
+        title: クラブ・コモドア（キールボート）
+        weight: 2
+      ryan:
+        title: 会計・ディンギー・フリート
+        weight: 1
+      mei:
+        title: ヘッドコーチ・ディンギー・フリート
+        weight: 1
+      priya:
+        title: ユースオブザーバー
+        weight: 0
+      hannah:
+        title: ソーシャルオブザーバー
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: 積立金を取り崩さずに、マリーナ係留料と保険料の8%値上げを賄えます。
+    - person: jo
+      icon: agree
+      reason: 2026–27シーズンの運営費の収支バランスを保てます。
+    - person: hannah
+      icon: agree
+      reason: "$75の学生・経済支援枠を維持することで、誰もがセーリングを続けやすくなります。"
+    - person: liam
+      icon: disagree
+      reason: "$15の値上げは2シーズンに分けて段階的に行う方が望ましいです。"
+    - person: tessa
+      icon: agree
+      reason: ボートヤードの維持管理費の上昇を考えると妥当な調整です。
+calendar:
+  events:
+    committee_meeting:
+      title: 月例運営委員会
+      location: オールハンズ・クラブハウス ＆ https://meet.example.com/all-hands-committee
+      details: |
+        <p>地域選手権の予算見直し、冬季トワイライトレースの安全体制の確認、ボートヤード整備の優先順位を話し合う月例ボランティア運営委員会です。</p>
+        <p><mark>ボートシェッド・ロフトの設営のため、出欠をご回答ください。</mark> オンライン参加のメンバーは上記のリンクから参加できます。</p>
+        <table><thead><tr><th>議題</th><th>担当</th></tr></thead><tbody><tr><td>地域選手権の予算</td><td>Mateo Silva</td></tr><tr><td>冬季安全プロトコル</td><td>Tessa Korhonen</td></tr><tr><td>クラブ艇整備基金の結果</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: ボートシェッド・ロフトから議長を務めます。
+      - person: ryan
+        icon: agree
+        reason: 印刷したレガッタ積立金の概要を持参します。
+      - person: tessa
+        icon: agree
+        reason: 参加します。冬季RIB当番表を持参します。
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: キールボートの陸揚げが長引いた場合はオンラインで参加します。
+      - person: liam
+        icon: disagree
+        reason: 沿岸回航のため不在です。
+    twilight_race:
+      title: 冬季トワイライトレース 第1戦
+      location: オールハンズ・スリップウェイ ＆ インナーハーバー
+      details: "<p>冬季トワイライトシリーズの開幕戦です。スキッパーズ・ブリーフィングは16:45、予告信号は17:15、使用無線はVHFチャンネル77です。</p>"
+    working_bee:
+      title: プレシーズン・ボートヤード艤装＆共同作業日
+      location: オールハンズ・ボートヤード ＆ スリップウェイ
+      details: "<p>Optimistのリギング点検、スリップウェイ斜路の高圧洗浄、レスキューRIBのライフジャケットおよびVHF無線機の点検を行います。昼食にBBQを用意しています。</p>"
+    open_day:
+      title: ユース初心者セーリング体験オープンデー
+      location: オールハンズ・ディンギービーチ
+      details: "<p>コーチ陣が案内する、地域の高校生とそのご家族向けの無料30分体験セーリングです。</p>"
+    agm:
+      title: 2026年 年次総会
+      location: オールハンズ・クラブハウス — メインホール
+      details: "<p>年次クラブ活動報告、スコットランド方式STVによる運営委員選挙の結果発表、および2026–27年度会費の確認を行います。</p>"
+    subgroup_rib_check:
+      title: レスキューRIB安全装備＆船外機点検
+      location: ボートヤード・ベイ2
+      details: "<p>レース・安全チームのスキッパーを対象とした、冬前の船外機試運転、キルコード点検、および防水VHFチャンネル77のテストを行います。</p>"
+  outcome_review:
+    title: 船舶保険の更新を承認
+    details: "<p>2026–27シーズンのクラブ艇船体保険、賠償責任保険、および救助用RIBの船舶保険を更新します。</p>"
+    statement: ハーバー保険会社にて船舶保険を更新しました。冬季レース開始前に、救助用RIBの評価額と免責金額を見直します。
+  external_calendar:
+    name: ハーバー潮汐・レース日程
+    events:
+    - uid: summer-cup
+      name: ハーバー・サマーカップ
+      location: 外港
+    - uid: autumn-regatta
+      name: 秋季クラブ対抗レガッタ
+      location: 静穏内湾
+    - uid: winter-series
+      name: 地域冬季ディンギーシリーズ
+      location: ハーバー・セーリングセンター
+    - uid: spring-opening
+      name: 春季シーズン開幕デー
+      location: オールハンズ・スリップウェイ
+    - uid: tide-1
+      name: 春季大潮・水路レース
+      location: 港湾入口
+      description: 地域ハーバー公式戦 — オールハンズのキールボートは09:30スタートです。
+    - uid: tide-2
+      name: クラブ対抗トワイライト・パシュート
+      location: 内港
+      description: 近隣のハーバークラブと合同で開催する水曜夕方のパシュートレースです。
+    - uid: coastal-champs
+      name: 2026年地域沿岸選手権
+      location: ポートベイ・ヨットハーバー
+      description: ディンギーおよびキールボートフリートを対象とした2日間の地域選手権です。
+templates:
+  discussion_template:
+    name: レガッタ資金申請
+    description: フリートのレガッタ予算および積立金申請用の標準テンプレート
+    default_title: レガッタ資金申請：[イベント名]
+    help: 1ページの予算PDFを添付し、投票を開始する前に会計担当へ積立金残高の確認を依頼してください。
+    tag: レガッタ・予算
+    body: |
+      <p><strong>イベント・フリート概要</strong><br>参加艇、乗員数、申込締切日を記載してください。</p>
+      <p><strong>予算内訳</strong><br>参加費、トレーラー輸送費、コーチ艇・RIBの燃料費、ユース遠征補助、確定済みのスポンサーシップを含めてください。</p>
+      <p><strong>会計確認</strong><br>クラブ・レガッタ積立金からの純支出後も、緊急時の最低残高$8,000を上回ることを確認してください。</p>
+  poll_template:
+    name: レガッタ資金決議案
+    subtitle: 定足数50%および会計担当の承認をもってクラブ積立金の支出を承認
+    help: "$1,000を超えるレガッタ予算にはこの決議案を使用してください。投票を開始する前に、予算概要PDFをスレッドに添付してください。"
+    example_title: 決議案：クラブ・レガッタ積立金から$[金額]の支出を承認
+    example_details: |
+      <p><strong>純積立金申請額</strong><br>総予算、確定済みのスポンサーシップ、およびレガッタ積立金からの純支出額を記載してください。</p>
+      <p><strong>会計担当による積立金確認</strong><br>残高が救助艇・係留施設用の最低基準額$8,000を上回ることを確認してください。</p>
+    tag: レガッタ・予算
+    options:
+    - name: 賛成
+      icon: agree
+      meaning: 予算案どおりレガッタ資金を承認する
+      prompt: 会計担当への条件や申し送り事項はありますか？
+    - name: 棄権
+      icon: abstain
+      meaning: 中立、または利益相反のため判断を控える
+      prompt: 棄権する理由をお知らせください。
+    - name: 反対
+      icon: disagree
+      meaning: 現行案での資金支出を承認しない
+      prompt: どのような予算変更があれば懸念が解消されますか？
+formatting_showcase:
+  title: 春季レガッタ安全・コースブリーフィング
+  body_html: |
+    <h2>コースと安全の概要</h2>
+    <p>土曜日のレガッタに出艇する<strong>クラブ艇18隻すべて</strong>は、出艇簿に署名し、<em>VHFチャンネル77</em>を聴取する必要があります。<mark>風速22ノットを超えた場合は内湾コースへ変更されます。</mark></p>
+    <ul><li>救助用RIB 1はユースOptimistコースを担当</li><li>救助用RIB 2は外側のキールボートマークを担当</li></ul>
+    <blockquote><p>ライフジャケットの点検と乗員数の署名が完了していないディンギーは出艇できません。</p></blockquote>
+    <table><thead><tr><th>フリート</th><th>ブリーフィング</th><th>第1スタート</th></tr></thead><tbody><tr><td>ユースOptimist</td><td>09:00</td><td>09:45</td></tr><tr><td>キールボート</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: 多艇用トレーラーのスリップウェイクレーン予約を確認
+    assignee: mateo
+    done: true
+  - text: 救助用RIB 2のライフジャケットとVHF無線機を点検
+    assignee: liam
+    done: false
+  - text: ユースレガッタ遠征補助を支給
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: ハーバーフロント・チャンドラリーのスポンサー請求書
+  existing_body: "<p>Ryanさん、ハーバーフロント・チャンドラリーからレガッタのスポンサーシップ$2,200が確定しました。クラブ資金スレッドを更新する前に、GST領収書の記載内容を確認していただけますか？</p>"
+move_items:
+  side_comment: トレーラー輸送の話題のついでに一点共有します。2軸ボートトレーラーのブレーキケーブルは、来月の沿岸遠征前に交換が必要です。
+  new_thread_title: 多艇用トレーラーのブレーキ・ヒッチ修理
+  new_thread_body: "<p>2軸トレーラーのブレーキケーブル交換と車検点検を個別に管理するため、地域選手権の資金スレッドから移動しました。</p>"
+translation_example:
+  translated_body: キールボートキャプテンとして、土曜日のレガッタに向けてクラブ艇4隻の準備が整っており、多艇用トレーラーを共用できることを確認しました。
+chatbots:
+  webhook_name: オールハンズ・セーリングクラブ チャット
+  matrix_name: 'オールハンズ Matrix #clubhouse'
+  invite_message: レガッタ予算の投票が開始されました。添付の予算PDFを確認のうえ、金曜日までに投票をお願いします。
+playwright_inputs:
+  search_query: クラブ
+  at_link_prefix: 予算の詳細はこちらを確認してください @
+  at_link_query: レガッタ
+  comment_draft: 予備のVHF無線機を持参し、土曜日までに救助用RIBの燃料も確認できます。
+  comment_reply_draft: ありがとうございます。静穏海域の例外規定をブリーフィング資料に追加しておきます。
+  comment_mention_prefix: '安全ブリーフィングの時間をご確認いただけますか？ '
+  group_mention_prefix: '冬季安全プロトコルの最新情報： '
+  new_group_name: ハーバー・セーリング連盟
+  new_group_description: 湾内のクラブ間レガッタ、共用係留施設、安全訓練を調整します。
+  new_subgroup_name: レース・安全チーム
+  new_subgroup_description: レース日程と海上安全を管理するレースオフィサー、コーチ、救助RIB艇長のチームです。
+  join_request_intro: イーストマリーナでキールボートのクルーをしています。水曜日のトワイライトレースに参加し、レース委員会のお手伝いもしたいと考えています。
+  parent_group_invite_message: 5月1日の施行に向けて冬季レース安全プロトコルを確定する前に、クラブメンバー全員にご確認いただきたく存じます。
+  guest_invite_message: 土曜日のレースコースを確定する前に、湾内交通に関するご意見をいただけますと幸いです。
+  poll_reminder_message: 冬季安全プロトコルを確定できるよう、金曜日までに投票をお願いいたします。
+  set_title_value: 安全・艇庫担当
+  new_thread_title: 春季レガッタのボランティア当番表と安全計画
+  new_thread_body: "<p>来月の春季レガッタに向けて、レースオフィサー、救助RIB艇長、スロープでの出艇補助担当を確認しましょう。</p><p>ご希望の午前または午後のシフトを下のコメントでお知らせください。</p>"
+  context_edit_summary: 風速12ノット未満の静穏な内湾における成人クルー向けバディ特例を追加しました。
+  task_draft_1: スロープのクレーン予約を確認する
+  task_draft_2: 救助RIB 2号艇のライフジャケットを点検する
+  new_tag_name: 艇庫
+  vote_reason_draft: 早期割引エントリー費を確保でき、ユース向け遠征費助成8名分を保証できます。
+  vote_change_reason: 更新された静穏内湾条項で懸念が解消されました。喜んで賛成します！
+  event_form_title: シーズン前 艇庫リギング・整備作業会
+  event_form_location: オールハンズ艇庫・スロープ
+  event_form_details: 冬季レースに向けて、Optimistのリギング点検、スロープの高圧洗浄、携帯型VHF無線機すべての動作確認を行います。
+  direct_form_title: ハーバーフロント・チャンドラリー スポンサー請求書
+  direct_form_body: クラブのレガッタのスレッドを更新する前に、$2,200のスポンサーシップに関するGST領収書の詳細をご確認いただけますか？

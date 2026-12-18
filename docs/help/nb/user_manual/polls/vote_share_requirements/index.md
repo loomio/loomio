@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: 38eacc2f3eb9c400
-  eligible-voters-and-votes-cast: c2bf4ee1c1fc1621
+  introduction: 2d559557ccb54d1d
+  eligible-voters-and-votes-cast: '8830019128190926'
   different-vote-share-requirements: a52994949f148c6b
-  detailed-example: 6723e67dbc71bc59
+  detailed-example: a4f46bad29c9712a
 title: Krav til stemmeandel
 title_source: a654891ca817844e
 title_generated: 778ab67ce1681a57
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -29,15 +29,11 @@ Du kan kombinere krav til stemmeandel med et [kvorum](/en/user_manual/polls/quor
 
 Velg redigeringsikonet ved siden av et alternativ i forslagsskjemaet.
 
-![Redigeringsikonet ved siden av alternativet Enig](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Stemmeberettigede velgere og avgitte stemmer
 
 Prosentandelen kan beregnes ut fra enten **Avgitte stemmer** eller **Stemmeberettigede velgere**.
-
-![Valg av om et krav til stemmeandel beregnes ut fra avgitte stemmer eller stemmeberettigede velgere](./eligible-vs-cast.png)
 
 **Stemmeberettigede velgere** betyr alle som kan stemme på forslaget. **Avgitte stemmer** betyr bare stemmene som er sendt inn.
 
@@ -67,16 +63,16 @@ Du kan også legge til krav i en [avstemningsmal](/en/user_manual/polls/poll_tem
 
 ## Detaljert eksempel
 
-Oatmilk Cooperative skal avgjøre om de skal prøve ut returflasker i seks uker. Fem personer har stemmerett.
+All Hands Sailing Club stemmer over et vedtektsforslag om å sette årskontingenten for 2026–27 til $165 ordinært og $75 for studenter og ved økonomiske vansker. Fem komitémedlemmer har stemmerett.
 
-Samvirkets prosess krever at minst 75 prosent av de stemmeberettigede velgerne er enige. Jamie redigerer alternativet **Enig** i forslaget, aktiverer kravet til stemmeandel og setter det til **Minst 75 % av stemmeberettigede velgere**.
+Klubbens vedtekter krever at minst 75 prosent av de stemmeberettigede velgerne er enige. Ryan redigerer alternativet **Enig** i forslaget, aktiverer kravet til stemmeandel og setter det til **Minst 75 % av stemmeberettigede velgere**.
 
-![Alternativet Enig med krav om minst 75 prosent av de stemmeberettigede velgerne](./agree-vote-option.png)
+![Alternativet Enig med krav om minst 75 prosent av de stemmeberettigede velgerne, som viser valget mellom Stemmeberettigede velgere og Avgitte stemmer](./agree-vote-option.png)
 
-Jamie setter også et kvorum på 60 prosent. Jamie og Samira stemmer Enig. Alle avgitte stemmer støtter forslaget, men de utgjør bare 40 prosent av de stemmeberettigede velgerne, så ingen av kravene er oppfylt.
+Ryan setter også et kvorum på 60 prosent. Ryan og Jo stemmer Enig. Alle avgitte stemmer støtter forslaget, men de utgjør bare 40 prosent av de stemmeberettigede velgerne, så ingen av kravene er oppfylt.
 
 ![To av fem personer har stemt Enig, og ingen av kravene er oppfylt](./first-vote-breakdown.png)
 
-Alex og Morgan stemmer deretter Enig, mens Taylor stemmer Uenig. Alle fem har stemt, slik at kvorumet er nådd, og fire av fem stemmeberettigede velgere er enige. Enigheten på 80 prosent overstiger kravet til stemmeandel på 75 prosent, så begge kravene vises med grønne hakemerker.
+Hannah og Tessa stemmer deretter Enig, mens Liam stemmer Uenig. Alle fem har stemt, slik at kvorumet er nådd, og fire av fem stemmeberettigede velgere er enige. Enigheten på 80 prosent overstiger kravet til stemmeandel på 75 prosent, så begge kravene vises med grønne hakemerker.
 
 ![Alle fem har stemt, og begge kravene er oppfylt](./final-vote-breakdown.png)

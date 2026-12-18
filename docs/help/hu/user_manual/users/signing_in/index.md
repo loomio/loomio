@@ -1,15 +1,15 @@
 ---
 title: Bejelentkezés
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: 00dfc1e5311345aa
   sign-in-with-a-passkey: 58639a1195d316ab
   sign-in-with-email-and-password: dbba5a6c64a9174b
-  get-a-sign-in-code: 55a465d4c50aa378
+  get-a-sign-in-code: 8f26038cee62fa16
   create-an-account: 1f5e3f04df0a0a7a
   sign-in-with-google: b7504b104c42c931
   other-loomio-sites: 6a954c057d93988b
@@ -60,8 +60,6 @@ Ha nincs jelszavad, vagy nem emlékszel rá, válaszd inkább a **Küldj nekem e
 Válaszd ki a **Küldj nekem egy kódot** lehetőséget, add meg az e-mail-címedet, és küldd el az űrlapot. A fiókadatok védelme érdekében a Loomio ugyanazt a visszaigazolást jeleníti meg attól függetlenül, hogy a cím tartozik-e fiókhoz.
 
 Ha a cím a fiókodhoz tartozik, a Loomio e-mailben küld egy hatjegyű kódot. Térj vissza a bejelentkezési űrlaphoz, add meg a kódot, és válaszd ki a **Bejelentkezés** lehetőséget. A kódok 24 óra után lejárnak, és csak egyszer használhatók fel. Ha az e-mail nem érkezik meg, ellenőrizd a levélszemét mappát, és győződj meg róla, hogy a fiókodhoz tartozó címet adtad meg.
-
-![A Loomio űrlapja a hatjegyű bejelentkezési kód megadásához](sign_in_code.png)
 
 A kóddal történő bejelentkezés után a Loomio felajánlja, hogy beállíthatod vagy lecserélheted a jelszavadat, illetve hozzáadhatsz egy hozzáférési kulcsot, ha a böngésződ támogatja ezt. Kihagyhatod ezt a lépést, és továbbra is használhatod az e-mailben kapott kódokat.
 

@@ -1,14 +1,14 @@
 ---
 title: Matrix
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: f74940de3ba4a07e
+  introduction: c3106011ee0ebfff
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
 ---
@@ -29,9 +29,7 @@ Loomio можа адпраўляць апавяшчэнні ў пакой Matrix
 
 2. У вашай групе Loomio адкрыйце **Налады**, выберыце **Інтэграцыі з чатам** і дадайце інтэграцыю з чатам **Матрыца**.
 
-   ![Меню бота Matrix у Loomio](loomio-add-matrix-bot.png)
-
-   ![Форма бота Matrix у Loomio](loomio-matrix-bot-form.png)
+   ![Форма інтэграцыі з чатам Matrix, якая паказвае палі назвы, URL хатняга сервера, маркера доступу і ідэнтыфікатара пакоя](loomio-matrix-bot-form.png)
 
 3. У Element адкрыйце меню ўліковага запісу бота і выберыце **Усе налады**.
 

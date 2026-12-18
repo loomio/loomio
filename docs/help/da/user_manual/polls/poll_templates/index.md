@@ -2,38 +2,38 @@
 sections:
   introduction: 6faf3959a24d633a
   create-a-poll-template: 0fafc6275b6c9153
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  edit-a-default-template: 6f1e7050d20ed373
-  configure-the-template: 5fdb36299dd771b8
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  edit-a-default-template: 1b5ee9581264bcc9
+  configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
+  manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
   introduction: 9ac8f78de355830a
   create-a-poll-template: a607c5c28fd01152
-  save-a-poll-as-a-template: 005f26fdf73f804c
-  start-a-new-template: 52430cc8c8af3570
-  edit-a-default-template: f276fa92f2149a63
-  configure-the-template: 48b91e6e7ff95495
+  save-a-poll-as-a-template: ba76220874c16702
+  start-a-new-template: 76fcc4438aaa087c
+  edit-a-default-template: ecdead75564d90b3
+  configure-the-template: 5a0434e2d47d7e4a
   template-title-subtitle-and-help: cbe2a92d08e6c3dc
   voting-method: 2b86ae818b005926
   example-title-details-and-tags: 13cf504714baf1a5
-  response-options: 70432332f7a86188
+  response-options: 508ba4957f2a5ffb
   duration-and-settings: 244efaa2f509f9e8
-  manage-the-template-list: e92121648311fdbd
+  manage-the-template-list: a425a69c57966b01
   who-can-manage-templates: c13b795093d134d9
 title: Afstemningsskabeloner
 title_source: 114cca246e357304
 title_generated: f5378f565b00696f
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -59,8 +59,6 @@ Skabelonen udfylder en introduktion, eksempelindhold, muligheder og indstillinge
 
 Åbn handlingsmenuen for et eksisterende forslag eller en eksisterende afstemning, og vælg **Gem som skabelon** for at genbruge indholdet.
 
-![Et forslag med handlingsmenuen åben og Gem som skabelon fremhævet](save_as_template.png)
-
 Afstemningsdatoer, vælgere, stemmer, resultater og afstemningens konklusion gemmes ikke i skabelonen.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ Afstemningsdatoer, vælgere, stemmer, resultater og afstemningens konklusion gem
 
 Åbn skabelonlisten, og vælg **Ny skabelon**. Start med et eksempel eller en tom skabelon, og vælg derefter den gruppe, der skal bruge den.
 
-![](proposal_template_setting.png)
+![Afstemningsskabelonlisten med knappen Ny skabelon fremhævet](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ Afstemningsdatoer, vælgere, stemmer, resultater og afstemningens konklusion gem
 
 Åbn handlingsmenuen for en standardskabelon som **Samtykke**, og vælg **Rediger skabelon** for at tilpasse den. Denne mulighed er tilgængelig for gruppeadmins. Når du gemmer, oprettes en tilpasset skabelon til din gruppe, og standardversionen skjules på gruppens skabelonliste.
 
-![Standardskabelonen Samtykke med handlingen Rediger skabelon synlig](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Skabelonindstillinger
 
 Giv skabelonen et navn og en undertitel, der beskriver, hvornår den skal bruges. Tilpas de øvrige felter, så skabelonen er klar til genbrug, og vælg derefter **Gem skabelon**. Skabelonen vises derefter, når nogen starter et nyt forslag eller en ny afstemning.
 
-[![Hele skabelonformularen til samtykkeprocessen Ændring af politik](poll_template_new.png)](poll_template_new.png)
+![Afstemningsskabelonformularen for Regatta-finansieringsforslaget med titel, undertitel, hjælpetekst og afstemningsmetode](poll_template_new.png)
 
 For selvstændige afstemninger betyder **Kun admins kan vedhæfte filer**, at kun trådadmins og gruppeadmins kan tilføje nye filer og billeder i teksten, også i svar og svar på kommentarer. Afstemninger i en eksisterende tråd følger trådens indstilling for vedhæftede filer. Ændringer af en skabelon påvirker kun fremtidige afstemninger.
 
@@ -128,8 +124,6 @@ Metoder som Forslag og Valg lader dig indstille svarmuligheder. Vælg blyantsiko
 - **Betyder**: hvad valget af muligheden udtrykker; og
 - **Årsagsprompt**: det spørgsmål, der vises, når nogen begrunder deres stemme.
 
-![](poll_type_edit_option.png)
-
 Definer mulighederne, så deltagerne kan skelne dem fra hinanden uden at gætte. Betydningerne skal svare til de beslutningsregler, din gruppe faktisk bruger.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ Brug handlingsmenuen ud for en skabelon til at:
 - **Skjule** den for personer, der starter afstemninger; eller
 - **Slet** en tilpasset skabelon, der ikke længere er brug for.
 
-![Gruppens skabelonliste med handlingsmenuen for samtykkeprocessen Ændring af politik åben](template_manage.png)
+![Gruppens skabelonliste med handlingsmenuen for Regatta-finansieringsforslaget åben](template_manage.png)
 
 Vælg **Vis skjulte skabeloner** for at gennemgå eller gendanne skjulte skabeloner. Du kan skjule eller tilpasse standardskabeloner til din gruppe, men du kan ikke slette dem.
 

@@ -1,15 +1,15 @@
 ---
 title: サインイン
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: 01047122c4562c0c
   sign-in-with-a-passkey: 1606cfaeb8452c9a
   sign-in-with-email-and-password: 9ef39d0bd2c1bacc
-  get-a-sign-in-code: 14de243efdd07d92
+  get-a-sign-in-code: 32789c72e4c4bc5a
   create-an-account: a5c1491409c9ee87
   sign-in-with-google: 465dfeb2a0f62899
   other-loomio-sites: fe8bfff00ce94744
@@ -60,8 +60,6 @@ Loomio.comでは、パスキー、メールアドレスとパスワード、メ�
 **私にコードを送ってください**を選択し、メールアドレスを入力してフォームを送信します。プライバシーを保護するため、入力したアドレスがアカウントに登録されているかどうかにかかわらず、Loomioは同じ確認メッセージを表示します。
 
 入力したアドレスがアカウントに登録されている場合、Loomioは6桁のコードをメールで送信します。サインインフォームに戻り、コードを入力して**サインイン**を選択します。コードは24時間後に有効期限が切れ、1回だけ使用できます。メールが届かない場合は迷惑メールフォルダーを確認し、アカウントに登録されているアドレスを入力したか確認してください。
-
-![6桁のサインインコードを入力するLoomioのフォーム](sign_in_code.png)
 
 コードでサインインした後に、Loomioがパスワードの設定または変更を案内します。ブラウザーがパスキーに対応している場合は、パスキーの追加も案内します。この案内をスキップして、引き続きメールで届くコードを使用することもできます。
 

@@ -1,25 +1,25 @@
 ---
 title: Trouver du contenu
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 24018a02e26e9ec5
-  search: 74ddbc47f0e29309
-  search-tips: 44219064ba83d954
+  search: 4cd64373c3784701
+  search-tips: 3f1a3fa60e04d2b8
   filter-discussions: '057408ad9c4ef328'
-  category-tags: 9d80886e8699a9fa
+  category-tags: 481a99baf5f55f9d
   unread-discussions: 4d269ce9b82bf879
   polls-awaiting-your-vote: 82fda456b50e7c47
   bookmarks: 8f6bd2b1722e16f6
@@ -37,11 +37,9 @@ Loomio propose plusieurs façons de trouver des discussions et des décisions da
 
 ## Recherche
 
-![](search_button.png)
+Sélectionnez l’icône **Rechercher** dans la barre de filtres sur **Tous les groupes**, sur la page d’un groupe ou sur la page de profil d’une personne pour effectuer une recherche sans quitter la page. Saisissez un mot ou une expression, comme **regatta**, pour voir les résultats surlignés directement dans la liste, puis sélectionnez **×** (ou appuyez sur Échap) pour quitter la recherche et revenir à la liste complète.
 
-Sélectionnez l’icône **Rechercher** dans la barre de filtres sur **Tous les groupes**, sur la page d’un groupe ou sur la page de profil d’une personne pour effectuer une recherche sans quitter la page. Saisissez un mot ou une expression, comme **bottle**, pour voir les résultats surlignés directement dans la liste, puis sélectionnez **×** (ou appuyez sur Échap) pour quitter la recherche et revenir à la liste complète.
-
-![](search_strategy.png)
+![Résultats de recherche en ligne surlignant les correspondances pour regatta dans les fils du groupe](search_strategy.png)
 
 La recherche tient compte de la page et des filtres déjà sélectionnés :
 
@@ -56,7 +54,7 @@ La recherche depuis **Fils** ou **Activité** permet de trouver les titres des d
 ### Conseils de recherche
 
 - Commencez par un ou deux mots précis du titre ou du contenu.
-- La recherche reconnaît le début d’un mot : un mot partiel comme **bott** peut donc trouver **bottle**.
+- La recherche reconnaît le début d’un mot : un mot partiel comme **regat** peut donc trouver **regatta**.
 - La recherche tient compte des petites fautes d’orthographe lorsqu’une requête donne peu de résultats.
 - Combinez la recherche avec les filtres **Sous-groupes**, **Directs** ou **Étiquettes** déjà présents dans la barre de filtres, ou utilisez le menu de type de contenu (**Tout le contenu**, **Fils**, **Commentaires**, **Sondages**, **Votes**, **Conclusions**) qui apparaît pendant la recherche.
 - Les résultats sont triés par défaut en affichant **Les plus récents** en premier. Utilisez le menu de tri en bas des résultats pour choisir **Meilleure correspondance** ou **Les plus anciens**.
@@ -73,7 +71,7 @@ Sur la page **Fils** d’un groupe, vous pouvez filtrer les fils selon leur éta
 
 Les tags regroupent les discussions, les sondages, les conclusions et les commentaires liés sous des noms choisis par votre groupe, comme un projet, une équipe ou un domaine d’activité.
 
-![](tags.png)
+![Menu déroulant du filtre des tags de catégorie affichant les tags de All Hands Sailing Club](tags.png)
 
 Sélectionnez un tag sur **Fils**, **Sondages** ou **Tâches** pour afficher les éléments portant ce tag. Dans une discussion, sélectionnez un tag dans la barre latérale pour voir les commentaires, les sondages ou les conclusions correspondants, ainsi que les éléments auxquels ils répondent.
 

@@ -3,22 +3,22 @@ sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: c132729091fabc96
   enable-private-submissions: 49d64d8c0382e40e
   set-up-a-private-submission-process: ab1020cef2cba144
-  make-a-submission: '0835b152b27a1031'
+  make-a-submission: 47ed625006a9b24a
   review-submissions: 79db32cf68c8181a
 title: Rinkti privačius pateikimus
 title_source: e82ab76916d594f4
 title_generated: 622a81c88797e85e
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,6 +74,8 @@ Turi būti grupės arba pogrupio, kuriame nori rinkti pateikimus, grupės admini
 ## Atlikti pateikimą
 
 Pateikėjas atidaro pogrupį ir pasirenka **Nauja gija**. Loomio parodo pogrupio diskusijų šablonus. Pateikėjas pasirenka tinkamą šabloną, atsako į jo klausimus ir pradeda diskusiją.
+
+![Ne nario vaizdas uždarame pogrupyje „Youth Scholarships“, kuriame matomas mygtukas „Nauja gija“ ir nėra jokių kitų pareiškėjų privačių pateikimų](non_member_submission_view.png)
 
 Diskusija priklauso pogrupiui, o Loomio prideda pateikėją kaip svečią toje gijoje – ne kaip pogrupio narį. Jis gali dalyvauti savo gijoje kartu su peržiūros komanda, bet nemato kitų privačių diskusijų ar pateikimų pogrupyje.
 

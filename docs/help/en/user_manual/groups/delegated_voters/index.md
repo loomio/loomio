@@ -16,8 +16,6 @@ To create a poll or proposal that only delegates can vote on, select **Selected 
 
 When choosing who to invite to vote, select **Delegates of [group name]**.
 
-![Delegates of Oatmilk Cooperative option in the invite-to-vote form](poll_invite_delegates_group.png)
+![Delegates of All Hands Sailing Club option in the invite-to-vote form](poll_invite_delegates_group.png)
 
 To view all delegates in a group, open the **Members** tab and select **Delegates** from the filter menu.
-
-![Delegates option in the members filter](members_list_delegates.png)

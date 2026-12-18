@@ -2,27 +2,27 @@
 sections:
   introduction: 4e4e6223d15fa74f
   when-to-use-consent: 32ea681182001a9a
-  example-start-a-bottle-trial: abc3b93cccfe2471
-  set-up-the-proposal: 99fe028ed43b44c2
-  vote: 496a824e20def5e2
-  read-the-results: 710fb80144e56ea9
-  share-an-outcome: 8f8b3f701dc4f516
+  example-start-a-bottle-trial: f117c2e3dc799782
+  set-up-the-proposal: 8c5aaef46c542d3f
+  vote: 01653ea4b54441a9
+  read-the-results: 939a7820431d09bc
+  share-an-outcome: 399e0479279e90fc
 generated:
   introduction: 46aefab7993d17f6
   when-to-use-consent: f29d6445ce242af5
-  example-start-a-bottle-trial: eff977c1b8d7a572
-  set-up-the-proposal: c3582a6028caa1bc
-  vote: 6b15b5e75714c5f3
-  read-the-results: 6e0f2e7ddcda3577
-  share-an-outcome: d2af76b8c0130072
+  example-start-a-bottle-trial: 1314ea56996908d7
+  set-up-the-proposal: 34977e7cc6e98827
+  vote: cbda91c1fb28710a
+  read-the-results: a151e2fcbf416459
+  share-an-outcome: 34db2bd99f87578a
 title: Samtykke
 title_source: d37e0cd00f18a366
 title_generated: 2d08d20114b23dfd
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consent/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,9 +43,9 @@ Samtykke kræver ikke, at alle foretrækker forslaget. Definer, hvad der tæller
 
 <!-- translation-section: example-start-a-bottle-trial -->
 
-## Eksempel: Start et forsøg med returflasker
+## Eksempel: Indfør vintersikkerhedsprotokollen
 
-Oatmilk Cooperative foreslår at starte et seks ugers forsøg med returflasker næste måned. Forsøget har et begrænset omfang og omfatter en evaluering, så gruppen spørger, om det er forsvarligt at afprøve.
+All Hands Sailing Club foreslår at indføre sin vintersikkerheds- og kapsejladsprotokol for sæsonen maj–september. Protokollen er tidsbegrænset og omfatter en evaluering efter vinteren, så gruppen spørger, om den er forsvarlig nok at afprøve.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Oatmilk Cooperative foreslår at starte et seks ugers forsøg med returflasker n
 
 Beskriv den foreslåede handling, dens afgrænsning, sikkerhedsforanstaltninger og tidspunktet for evaluering. Definer præcist, hvad **Samtykke** og **Indvending** betyder, og kræv en begrundelse for indvendinger, så bekymringen kan forstås og håndteres.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Stem
 
 Deltagerne vælger **Samtykke**, når forslaget er forsvarligt nok at afprøve, selv om det ikke er den plan, de foretrækker. De vælger **Indvending**, når de kan beskrive en væsentlig risiko eller skade.
 
-![](../proposal_consent_voting.png)
+![Stemmeformular til samtykke for indførelse af vintersikkerheds- og kapsejladsprotokollen for 2026](../proposal_consent_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Deltagerne vælger **Samtykke**, når forslaget er forsvarligt nok at afprøve, 
 
 Diagrammet gør indvendinger synlige, men gruppen skal undersøge begrundelserne. Løs en gyldig indvending ved at ændre forslaget, tilføje en sikkerhedsforanstaltning, ændre dets omfang eller beslutte ikke at gå videre.
 
-![](../proposal_consent_results.png)
+![Resultat af samtykkeafstemning, der viser en indvending om tilgængeligheden af RIB-skippere, og hvordan den kan løses](../proposal_consent_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Del en konklusion
 
 Del en konklusion, når forslaget er lukket. Beskriv den aftalte handling, hvordan eventuelle indvendinger blev løst, hvem der er ansvarlig, og hvornår gruppen vil evaluere handlingen. Se [Del en konklusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for at læse om, hvordan konklusioner fungerer.
-
-![En konklusion, der beskriver en løst indvending, en startdato og et tidspunkt for evaluering](outcome.png)

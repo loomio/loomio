@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: fc4c20a76aeac3fb
   set-members-vote-weights: f8f5788c57d411b2
-  use-weighted-voting-in-a-poll: f5a7c0757d522b22
-  results: 13fdbe0439088810
+  use-weighted-voting-in-a-poll: 80b9215d5b9e8593
+  results: 8869a2fceacf8424
 title: Painotettu äänestys
 title_source: 0b971991dfcacbab
 title_generated: 6c6d53a110e6e406
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   results: use "Pisteytys" instead of "pisteet" for "Score"
 ---
@@ -57,8 +57,6 @@ Et voi käyttää painotettua äänestystä ja [anonyymiä äänestystä](/en/us
 
 Jos haluat muuttaa yhden äänestäjän äänipainoa, valitse **Hallitse äänestäjiä** ja valitse sitten hänen nimensä vieressä oleva äänipaino. Jos haluat muuttaa kaikkien äänipainoja, valitse **Aseta kaikki äänipainotukset**. Voit kopioida kunkin jäsenen äänipainon ryhmästä tai antaa kaikille saman arvon. Äänestäjät, jotka eivät ole ryhmän jäseniä, saavat äänipainon `1`.
 
-![Kyselyn Hallitse äänestäjiä -painike](poll-manage-voters.png)
-
 ![Kyselyn äänestäjät ja heidän yksilölliset äänipainonsa](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -76,7 +74,7 @@ Ehdotus- ja Valinta-kyselyissä **Ei äänestänyt** näyttää vielä äänest�
 
 Äänipainot koskevat myös [päätösvaltaisuutta](/en/user_manual/polls/quorum) ja [ääniosuusvaatimuksia](/en/user_manual/polls/vote_share_requirements).
 
-Alla olevassa esimerkissä Jamie äänestää **Samaa mieltä** äänipainolla `2`. Kolme henkilöä äänestää **Eri mieltä** äänipainoilla `1`, `0` ja `0`. Kaksi henkilöä, joiden äänipainot ovat `2` ja `1`, ei ole äänestänyt.
+Alla olevassa esimerkissä Mateo äänestää **Samaa mieltä** äänipainolla `2`. Kolme henkilöä äänestää **Eri mieltä** äänipainoilla `1`, `0` ja `0`. Kaksi henkilöä, joiden äänipainot ovat `2` ja `1`, ei ole äänestänyt.
 
 Samaa mieltä -vaihtoehto on saanut yhden neljästä annetusta äänestä, mutta kaksi kolmasosaa annettujen äänten äänipainosta. Puolet äänioikeutettujen äänipainosta on osallistunut, joten 60 prosentin päätösvaltaisuusrajaa ei ole saavutettu.
 

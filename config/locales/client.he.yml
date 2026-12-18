@@ -27,35 +27,23 @@ he:
     newsletter_intro: האם תרצו לשמוע על תכונות חדשות, ראיונות עם לקוחות, מקרי בוחן והכרזות מצוות Loomio?
     intro: זה החלק הקל — יש למלא את הטופס כדי להתחיל ניסיון חינם
   tasks:
-    tasks: משימות
-    your_tasks: המשימות שלך
-    permission_denied: אין לך הרשאה לעדכן משימה זו
-    due_date: תאריך להגשה
-    send_reminder: שלח תזכורת (אם לא נעשה)
-    no_reminder: אין תזכורת
-    on_due_date: בתאריך יעד
-    1_day_before: יום אחד לפני
-    2_day_before: יומיים לפני
-    3_day_before: 3 ימים לפני
-    7_day_before: 7 ימים לפני
-    add_due_date: הוסף תאריך יעד
-    task_updated_done: המשימה סומנה כבוצעה!
-    task_updated_not_done: המשימה סומנה כלא בוצעה
-    no_tasks_assigned: לא הוקצו לך משימות
-    task_placeholder: הזן משימה ו-{'@'}אזכור מישהו להקצות אותה
     status_todo: לביצוע
     status_done: בוצע
-    due_any: כל תאריך יעד
-    due_overdue: באיחור
-    due_next_7_days: ב־7 הימים הקרובים
-    due_later: בהמשך
-    due_none: ללא תאריך יעד
     assigned_anyone: כולם
     assigned_me: הוקצו לי
     search_members: חיפוש חברים
-    search_tasks: חיפוש משימות
-    no_open_tasks: אין לך משימות פתוחות.
-    no_matching_tasks: אין משימות שתואמות למסננים שלך.
+    tasks: רשימות משימות
+    your_tasks: רשימות המשימות שלך
+    permission_denied: אין הרשאה לעדכן פריט זה ברשימת המשימות
+    status_dismissed: נדחה
+    search_tasks: חיפוש רשימות משימות
+    no_open_tasks: אין פריטים פתוחים ברשימות המשימות
+    no_matching_tasks: אין פריטים התואמים למסננים
+    no_tasks_assigned: אין פריטים שהוקצו לך
+    progress_label: "{done} מתוך {total} הושלמו"
+    task_placeholder: הוספת פריט ({'@'}אזכור להקצאה, YYYY-MM-DD לתזכורת)
+    set_reminder: הגדרת תזכורת
+    reminder_date_tooltip: תזכורת תישלח בתאריך זה לכל מי שהוקצה
   templates:
     template_gallery: גלריית תבניות
     title_template: תבנית %{title}
@@ -379,6 +367,7 @@ he:
       import_json: ייבוא json
       save_as_template: שמירה כתבנית
       undo: ביטול פעולה
+      dismiss: דחייה
     formatting_help:
       label: פורמט
       title: למד איך להשתמש בMarkdown כדי לסגנן את הטקסט שלך
@@ -873,6 +862,7 @@ he:
       thread_locked: "%{actor} נעל את השרשור: %{title}"
       membership_request_declined: בקשתך להצטרף ל- %{title} נדחתה
       new_moderator: "%{actor} הפך אותך למודרטור של %{title}"
+      task_due: 'הגיע מועד פריט ברשימת משימות ב: %{title}'
     without_title:
       unknown_sender: אנא עיין באימייל משולח לא מזוהה
       group_announced: "%{actor} הזמין אותך לקבוצה"
@@ -912,6 +902,7 @@ he:
       outcome_updated: "%{actor} עדכן את התוצאה"
       thread_locked: "%{actor} נעל את השרשור"
       membership_request_declined: בקשתך להצטרף ל- %{title} נדחתה
+      task_due: הגיע מועד פריט ברשימת משימות
     hints:
       poll_closing_soon: עכשיו זה זמן טוב להצביע, לשנות את דעתך או לעודד אחרים להשתתף.
       poll_closing_soon_author: אולי תרצה להזכיר לאנשים להצביע או להאריך את המועד.
@@ -958,6 +949,7 @@ he:
       thread_locked: "%{actor} נעל את השרשור: %{title}"
       membership_request_declined: בקשתך להצטרף ל- %{title} נדחתה
       new_moderator: "%{actor} הפך אותך למודרטור של %{title}"
+      task_due: 'תזכורת לרשימת משימות: %{title}'
   discussion_fork_actions:
     move: העבר
     moved: הערות מרגשות, זה עשוי לקחת רגע
@@ -1263,7 +1255,6 @@ he:
     bullet_list: רשימה
     number_list: רשימה ממוספרת
     check_list: צ'ק ליסט
-    task_list: רשימת מטלות
     reset: אִתחוּל
     text_color: צבע טקסט
     background_color: צבע רקע
@@ -1285,6 +1276,7 @@ he:
     upload_failed: העלאה נכשלה
     confirm_discard: האם אתה בטוח שברצונך למחוק את השינויים שלך?
     discard_draft: בטל את הטיוטה
+    task_list: רשימת משימות
   cover_photo_form:
     heading: תמונת קאבר חדשה
     upload_link: העלה תמונת קאבר חדשה
@@ -1406,6 +1398,10 @@ he:
       leave_group: עזוב את הקבוצה
       deactivate_group: הפוך קבוצה ללא פעילה
       subscription_status: מצב המנוי
+      export_data_as_xlsx: ייצוא כל נתוני הקבוצה כ-XLSX
+      export_data_as_csv_zip: ייצוא כל נתוני הקבוצה כ-CSV (zip)
+      export_members_as_csv: ייצוא חברים כ-CSV
+      export_polls_as_csv: ייצוא סקרים כ-CSV
     volume:
       loud: שלח מייל כשיש פעילות.
       loud_aria_description: עוצמת ההתראות שלך לקבוצה מוגדרת לרועש. מייל יישלח לך כשיש פעילות כלשהי בה.
@@ -1439,6 +1435,17 @@ he:
     as_csv: פתח אותו בגיליון אלקטרוני
     as_html: פתח אותו בדפדפן
     as_json: ארח את הקבוצה הזו בשרת שלי
+    members_csv: בדיקת חברי הקבוצה בגיליון אלקטרוני
+    members_csv_description: שליחת קובץ CSV יחיד בדוא״ל עם שמות חברים, כתובות דוא״ל, תפקידים, תארים, סטטוס נציג ומשקלי הצבעה
+    polls_csv: סקירת סקרים והחלטות בגיליון אלקטרוני
+    polls_csv_description: שליחת קובץ CSV יחיד בדוא״ל הכולל סקרים, נתוני השתתפות, הגדרות, מסקנות וקישורים
+    as_xlsx: פתיחת כל נתוני הקבוצה בחוברת עבודה אחת בגיליון אלקטרוני
+    as_xlsx_description: שליחת חוברת עבודה אחת בפורמט XLSX (.xlsx) בדוא״ל עם לשונית לכל טבלה (קבוצות, חברויות, דיונים, תגובות, סקרים, עמדות ומסקנות)
+    as_csv_zip: פתיחת כל נתוני הקבוצה כקובצי CSV נפרדים
+    as_csv_zip_description: שליחת קובץ zip בדוא״ל המכיל קובץ CSV לכל טבלה ללא מגבלות אורך תא בגיליון אלקטרוני
+    as_html_description: שליחת ארכיון HTML קריא בדוא״ל של הדיונים והסקרים בקבוצה
+    as_json_description: שליחת גיבוי JSON בדוא״ל להעברת הקבוצה לשרת Loomio אחר
+    manual_link_suffix: על ייצוא הנתונים במדריך למשתמש
   description_card:
     title: תאור הקבוצה
     placeholder: מנהלי קבוצות יכולים להשתמש באזור זה כדי לתאר את מטרת הקבוצה, כך שכולם יודעים למה הם כאן.
@@ -2253,6 +2260,8 @@ he:
     pct_of_vote_weight_cast: "% ממשקל ההצבעה שמומש"
     pct_of_assigned_vote_weight: "% ממשקל ההצבעה שהוקצה"
     reuse_voting_options_and_settings: תבניות מאפשרות לכל מי שבקבוצה להשתמש שוב באפשרויות ההצבעה, בהסברים ובהגדרות. יש לבדוק את התוכן לדוגמה לפני השמירה, ואז לבחור בתבנית כשפותחים סקר חדש
+    export_xlsx: ייצוא תוצאות (XLSX)
+    export_csv: ייצוא תוצאות (CSV)
   poll_common_attachment_form:
     label: קבצים מצורפים
   poll_common_add_option:
@@ -3457,13 +3466,13 @@ he:
     people: אנשים
     recently_online: התחברו לאחרונה
     recently_online_count: "{count} התחברו לאחרונה"
-    your_tasks: המשימות שלך
     tasks_todo_count: "{count} לביצוע"
     bookmarks_saved_count: "{count} נשמרו"
     search_people: חיפוש אנשים
     direct_thread: שרשור ישיר
     view_profile: הצגת פרופיל
     no_people_found: לא נמצאו אנשים
+    your_tasks: רשימות המשימות שלך
   group_settings_panel:
     subtitle: אפשרויות הקבוצה
     group_administration: ניהול הקבוצה
@@ -3487,9 +3496,9 @@ he:
     privacy_description: שליטה במי יכול לראות את הקבוצה ואיך מצטרפים
     permissions_description: בחירה מה חברים ומנהלים יכולים לעשות בקבוצה זו
     features: תכונות
-    features_description: הפעלה או השבתה של תכונות קבוצה אופציונליות כמו לוח שנה ומשימות
     calendar_feature_description: הצגת לוח השנה של הקבוצה והזנות לוח שנה חיצוניות
-    tasks_feature_description: הצגת לשונית משימות הקבוצה למעקב אחר פעולות לביצוע
+    features_description: הפעלה או כיבוי של תכונות קבוצה אופציונליות כמו לוח שנה ורשימות משימות
+    tasks_feature_description: הצגת לשונית רשימות המשימות של הקבוצה למעקב אחר פריטים
   pagination:
     page_of: עמוד {page} מתוך {total}
     previous_page: העמוד הקודם

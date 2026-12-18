@@ -454,14 +454,6 @@ de:
     reset_email_timeframe: Es wird bis zu 5 Minuten dauern, bis die E-Mail ankommt. Bitte prüfe gegebenenfalls auch deinen Spam-Ordner.
     length_restriction: Passwörter müssen mindestens 8 Zeichen enthalten.
     forbidden_passwords: Um Dein Konto sicher zu gestalten, sind einfache Passwörter, wie "passwort" und ähnliches verboten.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Aufgabenerinnerung: %{name}'
-      greeting: 'Hallo %{name}, die folgende Aufgabe %{due} ist fällig:'
-      view_task: Ansehen auf %{site_name}
-      update_or_comment: Wenn du diese Aufgabe bereits erledigt hast, kreuze sie bitte an. Wenn es nicht vollständig ist, teile bitte ein Fortschritts-Update mit.
-      due_today: heute
-      due_in_count_days: in %{count} Tagen
   group_mailer:
     resend: 'ERINNERUNG: %{member} wartet darauf, dass du %{group_name} beitrittst'
     destroy_warning:

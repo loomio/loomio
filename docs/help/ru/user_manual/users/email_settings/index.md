@@ -1,36 +1,36 @@
 ---
 title: Уведомления
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 9c218418ab9f4877
   two-ways-to-begin: 6b8dc62c3a066cad
-  notifications-in-loomio: 24e7f348dd827a8d
+  notifications-in-loomio: fd712f7b99f41b41
   catch-up: fb3b4637c48fd331
-  choose-your-catch-up-schedule: 5f8b7782da0bf645
+  choose-your-catch-up-schedule: 9d920684a18a96ab
   mark-a-catch-up-as-read: 66ff4c3c764518ec
   group-and-thread-notification-settings: 5e95d414ee455160
-  group-notification-settings: 6fec8cb16e703c90
-  thread-notification-settings: 40111dfafe66533c
+  group-notification-settings: 357b6c042ad5c2cb
+  thread-notification-settings: de104412d604e910
   email-delivery: 62b4cd76860c9628
   enable-mobile-notifications-with-web-push: 6ff8ed923a521009
-  turn-off-external-notifications: b699eb7809302f7d
+  turn-off-external-notifications: 1fb378d0633aaa57
 title_source: 788011833a5a0f22
 title_generated: d4baf8f6b17322ce
 ---
@@ -74,7 +74,7 @@ title_generated: d4baf8f6b17322ce
 
 Нажмите на значок колокольчика в правом верхнем углу, чтобы открыть свои уведомления в Loomio. Число на значке показывает, сколько у вас непрочитанных уведомлений.
 
-![](in_app_notifications.png)
+![Раскрывающийся список уведомлений, открытый с помощью значка колокольчика на верхней панели](in_app_notifications.png)
 
 Выберите уведомление, чтобы открыть соответствующее обсуждение или опрос.
 
@@ -100,8 +100,6 @@ Loomio не отправляет письмо со сводкой, если за
 
 Ссылка **Отписаться** в письме со сводкой позволяет изменить расписание или отключить письма со сводкой без входа в систему. Войдите в Loomio, чтобы открыть полную страницу **Настройки уведомлений**.
 
-![Настройки уведомлений в меню пользователя](sidebar_notification_settings.png)
-
 Для новых учётных записей по умолчанию включено ежедневное письмо со сводкой. Доступны следующие варианты расписания:
 
 - **Никогда** — отключить письма со сводкой
@@ -111,7 +109,7 @@ Loomio не отправляет письмо со сводкой, если за
 
 Loomio отправляет письмо со сводкой утром по часовому поясу, указанному в вашем профиле.
 
-![Настройка расписания писем со сводкой](digest_email_setting.png)
+![Настройки уведомлений с раскрывающимся списком расписания писем со сводкой и настройками электронной почты для отдельных групп](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Loomio отправляет письмо со сводкой утром по ч�
 1. Откройте страницу группы.
 2. Откройте **Настройки** и выберите **Настройки уведомлений**.
 
-![Настройки уведомлений на странице группы](group_notifications.png)
-
 Выберите **Только для просмотра пропущенных материалов.**, **При получении уведомления** или **Вся активность**. Если для письма со сводкой выбрано **Никогда**, вместо **Только для просмотра пропущенных материалов.** отображается **Нет обновлений по электронной почте.** или **Нет push-уведомлений об обновлениях**.
 
 Выберите **Применить ко всем группам**, чтобы использовать одну настройку для всех ваших групп.
@@ -153,8 +149,6 @@ Loomio отправляет письмо со сводкой утром по ч�
 Чтобы изменить настройки уведомлений для отдельной ветки, откройте элемент управления уведомлениями на боковой панели ветки.
 
 ![Элемент управления уведомлениями в ветке](thread_subscribe.png)
-
-![Настройки уведомлений для ветки](thread_notifications.png)
 
 В настройках уведомлений для ветки доступны те же варианты: **Только для просмотра пропущенных материалов.**, **При получении уведомления** и **Вся активность**. Настройка ветки заменяет настройку группы для этой ветки.
 
@@ -204,7 +198,3 @@ Web push также работает в поддерживаемых брауз�
 ## Отключите внешние уведомления
 
 Чтобы перестать получать письма и push-уведомления об активности в группах и ветках, откройте **Настройки пользователя → Настройки уведомлений**. Установите для письма со сводкой **Никогда**, затем выберите **Нет обновлений по электронной почте.** и **Нет push-уведомлений об обновлениях**. Уведомления и активность останутся доступны, когда вы откроете Loomio.
-
-![Установите для письма со сводкой значение «Никогда»](turn_off_all_emails_1.png)
-
-![Отключите обновления для групп](turn_off_all_emails_2.png)

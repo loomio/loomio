@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 16977f9bd761517a
   set-members-vote-weights: 3cf52eb56e817b15
-  use-weighted-voting-in-a-poll: 3184b26c0ac4e5a3
-  results: 723e48a147ff32bc
+  use-weighted-voting-in-a-poll: 5deb752fe9ab1209
+  results: 9262ee666a72499b
 title: Votação ponderada
 title_source: 0b971991dfcacbab
 title_generated: 217338839311fe74
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,8 +55,6 @@ Você não pode usar votação ponderada e [votação anônima](/en/user_manual/
 
 Para alterar o peso do voto de um eleitor, selecione **Gerenciar eleitores** e depois selecione o peso ao lado do nome dele. Para alterar o peso de todos, selecione **Defina todos os pesos de voto**. Você pode copiar do grupo o peso do voto de cada membro ou atribuir o mesmo valor a todos. Os eleitores que não são membros do grupo recebem um peso de `1`.
 
-![O botão Gerenciar eleitores em uma enquete](poll-manage-voters.png)
-
 ![Eleitores em uma enquete com pesos de voto individuais](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -74,7 +72,7 @@ Nas enquetes dos tipos Proposta e Escolher, **Não votou** mostra o número de e
 
 Os pesos de voto também se aplicam ao [quórum](/en/user_manual/polls/quorum) e aos [requisitos de proporção de votos](/en/user_manual/polls/vote_share_requirements).
 
-No exemplo abaixo, Jamie vota **Concordar** com peso `2`. Três pessoas votam **Discordo**, com pesos `1`, `0` e `0`. Duas pessoas, com pesos `2` e `1`, ainda não votaram.
+No exemplo abaixo, Mateo vota **Concordar** com peso `2`. Três pessoas votam **Discordo**, com pesos `1`, `0` e `0`. Duas pessoas, com pesos `2` e `1`, ainda não votaram.
 
 Concordo tem um dos quatro votos emitidos, mas dois terços do peso dos votos emitidos. Metade do peso dos votos elegíveis participou, portanto o quórum de 60 por cento não foi atingido.
 

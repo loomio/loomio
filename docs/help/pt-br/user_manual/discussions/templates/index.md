@@ -1,16 +1,16 @@
 ---
 title: Modelos de discussão
-source_revision: ed9bb14d3a2615f971328eaec7270d148ac67789
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-01'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   manage-the-template-list: 9a4957687be2b34d
   share-templates-between-groups: 2bff30bad2a0eb4a
@@ -20,10 +20,10 @@ sections:
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
 generated:
   introduction: e825802bcd936f98
-  how-templates-are-used: '055373488d5af188'
-  choose-who-is-notified-by-default: c02e91360e1545c6
-  template-settings: 3b29d31879066af0
-  example-bottle-trial-review: 688608fa0862fd8b
+  how-templates-are-used: 955bb69a36fca66b
+  choose-who-is-notified-by-default: 33ecbf3a0a89be44
+  template-settings: 241862884bd65321
+  example-bottle-trial-review: 1dc88b400912d308
   create-a-template: 88d7f3326812d313
   manage-the-template-list: 725d150f0e537276
   share-templates-between-groups: 7ca58085cbc6e17c
@@ -55,7 +55,7 @@ Os modelos funcionam bem para processos que seu grupo repete, como revisões de 
 4. A ajuda do modelo aparece no topo do formulário como orientação.
 5. O membro edita o título, contexto, tags e lista de convidados e, em seguida, seleciona **Iniciar discussão**.
 
-![](list.png)
+![Lista de modelos de discussão do grupo mostrando o modelo de solicitação de financiamento para regata](list.png)
 
 Alterar um modelo afeta apenas as discussões iniciadas após a alteração. As discussões já iniciadas a partir dele mantêm seu conteúdo e suas configurações.
 
@@ -70,7 +70,7 @@ A configuração **Convidar** controla quem o formulário de nova discussão con
 
 Os modelos incluídos no Loomio, inclusive o **Modelo em branco**, usam **Todos no grupo**. Se seu grupo não quiser que toda nova discussão notifique todos os membros, edite os modelos que seu grupo usa e defina **Convidar** como **Nenhum**.
 
-![](use.png)
+![Formulário de nova discussão preenchido com os dados do modelo de solicitação de financiamento para regata](use.png)
 
 O autor sempre pode alterar a lista de convidados antes de iniciar a discussão. Ele pode remover o grupo para não notificar ninguém ou adicionar pessoas específicas. Essa configuração afeta apenas as notificações. Os membros do grupo ainda podem encontrar e ler a discussão no grupo, independentemente da opção que você escolher.
 
@@ -82,7 +82,7 @@ O grupo só é adicionado à lista de convidados quando o autor tem permissão p
 
 Os admins do grupo podem editar um modelo pelo menu de ações ao lado dele na lista de modelos. O formulário tem estas configurações:
 
-![](form.png)
+![Formulário de configurações do modelo de discussão para solicitação de financiamento para regata](form.png)
 
 - **Título do modelo**: o nome curto mostrado na lista de modelos.
 - **Modelo de legenda**: uma linha explicando quando usar o modelo.
@@ -94,17 +94,17 @@ Os admins do grupo podem editar um modelo pelo menu de ações ao lado dele na l
 - **Contexto**: o texto inicial da discussão. Use títulos, perguntas ou links para orientar o que as pessoas escrevem.
 - **Convidar**: define se todos no grupo são convidados por padrão. Veja [Escolha quem recebe notificações por padrão](#choose-who-is-notified-by-default).
 - **Modelos de enquete**: enquetes sugeridas para esse processo. Elas são listadas no formulário de nova discussão. Também aparecem primeiro quando alguém inicia uma enquete na discussão. Elas não começam automaticamente.
-- **Apenas uma enquete por vez**: impede que outra enquete seja iniciada até que a enquete atual seja encerrada. Essa opção fica desmarcada por padrão em novos modelos.
+- **Só uma enquete por vez**: impede que outra enquete seja iniciada até que a enquete atual seja encerrada. Essa opção fica desmarcada por padrão em novos modelos.
 - **Limite de comprimento do comentário**: um limite máximo opcional para o comprimento dos comentários.
-- **Apenas admins podem adicionar anexos**: restringe a adição de novos arquivos e imagens no corpo do texto aos admins da conversa e aos admins do grupo nas discussões iniciadas a partir deste modelo.
+- **Só admins podem adicionar anexos**: restringe a adição de novos arquivos e imagens no corpo do texto aos admins da conversa e aos admins do grupo nas discussões iniciadas a partir deste modelo.
 
 Use um título padrão apenas quando ele continuar sendo adequado. Caso contrário, escreva um título de exemplo que incentive o autor a identificar a revisão, o período, o documento ou a decisão em questão.
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Exemplo: avaliação do teste de garrafas
+## Exemplo: solicitação de financiamento para regata
 
-A Oatmilk Cooperative avalia seu teste de garrafas retornáveis após cada ciclo. Seu modelo se chama "Avaliação do teste de garrafas" e tem um título padrão. Ele adiciona a tag "Teste de garrafas". Seu contexto pede aos membros que leiam o relatório semanal e considerem as taxas de devolução, os registros de lavagem, os comentários das cafeterias e os custos de transporte. Ele recomenda uma verificação de opinião seguida de Consentimento.
+O All Hands Sailing Club usa um modelo padrão sempre que uma frota solicita financiamento para regata. Seu modelo se chama "Solicitação de financiamento para regata" e tem um título padrão. Ele adiciona a tag "Regata e Financiamento". Seu contexto inclui uma tabela de resumo do orçamento e pede uma verificação de reserva da Tesouraria antes da votação. Ele recomenda uma verificação de opinião seguida de Consentimento.
 
 Isso funciona como modelo porque o objetivo e as evidências permanecem os mesmos em cada ciclo. Apenas as observações e decisões mudam.
 

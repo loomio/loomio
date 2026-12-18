@@ -1,15 +1,15 @@
 ---
 title: Entrar
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: 1bdc9325cf6f569f
   sign-in-with-a-passkey: 4283f9d5b5ad5bf9
   sign-in-with-email-and-password: 81e579fde4965658
-  get-a-sign-in-code: 9e4d4da89e99e10c
+  get-a-sign-in-code: 0b36cf4dc9084246
   create-an-account: 68698119d0bd0e92
   sign-in-with-google: f27b5fd425716bb0
   other-loomio-sites: d13f4bce7c7b710e
@@ -60,8 +60,6 @@ Se você não tem uma senha ou não se lembra dela, selecione **Envie-me um cód
 Selecione **Envie-me um código**, digite seu endereço de e-mail e envie o formulário. Para proteger sua privacidade, o Loomio mostra a mesma confirmação independentemente de o endereço pertencer a uma conta.
 
 Se o endereço pertencer à sua conta, o Loomio enviará por e-mail um código de seis dígitos. Volte ao formulário de acesso, digite o código e selecione **Entrar**. Os códigos expiram após 24 horas e só podem ser usados uma vez. Se o e-mail não chegar, verifique sua pasta de spam e confira se você digitou o endereço associado à sua conta.
-
-![O formulário do Loomio para inserir um código de acesso de seis dígitos](sign_in_code.png)
 
 Depois que você entra com um código, o Loomio oferece a opção de definir ou substituir sua senha ou adicionar uma chave de acesso, se seu navegador oferecer suporte a esse recurso. Você pode pular essa etapa e continuar usando códigos enviados por e-mail.
 

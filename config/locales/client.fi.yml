@@ -27,35 +27,23 @@ fi:
     newsletter_intro: Haluatko kuulla Loomio-tiimin uusista ominaisuuksista, asiakashaastatteluista, tapaustutkimuksista ja tiedotteista?
     intro: Tämä on helppoa — täytä lomake ja aloita ilmainen kokeilu
   tasks:
-    tasks: Tehtävät
-    your_tasks: Sinun tehtäväsi
-    permission_denied: Sinulla ei ole lupaa päivittää tätä tehtävää
-    due_date: Eräpäivä
-    send_reminder: Lähetä muistutus (jos sitä ei ole tehty)
-    no_reminder: Ei muistutusta
-    on_due_date: Eräpäivänä
-    1_day_before: 1 päivää ennen
-    2_day_before: 2 päivää ennen
-    3_day_before: 3 päivää ennen
-    7_day_before: 7 päivää ennen
-    add_due_date: Lisää eräpäivä
-    task_updated_done: Tehtävä merkitty suoritetuksi!
-    task_updated_not_done: Tehtävä merkitty tekemättä
-    no_tasks_assigned: Sinulle ei ole määrätty tehtäviä
-    task_placeholder: Syötä tehtävä ja {'@'}mainitse joku, jolle haluat sen antaa
     status_todo: Tekemättä
     status_done: Tehty
-    due_any: Mikä tahansa eräpäivä
-    due_overdue: Myöhässä
-    due_next_7_days: Seuraavat 7 päivää
-    due_later: Myöhemmin
-    due_none: Ei eräpäivää
     assigned_anyone: Kuka tahansa
     assigned_me: Minulle osoitetut
     search_members: Etsi jäseniä
-    search_tasks: Etsi tehtäviä
-    no_open_tasks: Sinulla ei ole avoimia tehtäviä.
-    no_matching_tasks: Mikään tehtävä ei vastaa suodattimiasi.
+    tasks: Tarkistuslistat
+    your_tasks: Omat tarkistuslistat
+    permission_denied: Sinulla ei ole oikeutta päivittää tätä tarkistuslistan kohtaa
+    status_dismissed: Ohitettu
+    search_tasks: Hae tarkistuslistoista
+    no_open_tasks: Sinulla ei ole avoimia tarkistuslistan kohtia
+    no_matching_tasks: Yksikään tarkistuslistan kohta ei vastaa suodattimia
+    no_tasks_assigned: Sinulle ei ole osoitettu tarkistuslistan kohtia
+    progress_label: "{done} / {total} tehty"
+    task_placeholder: Lisää kohta ({'@'}mainitse osoittaaksesi, VVVV-KK-PP muistutusta varten)
+    set_reminder: Aseta muistutus
+    reminder_date_tooltip: Tänä päivänä lähetetään muistutus kaikille nimetyille henkilöille
   templates:
     template_gallery: Malli galleria
     title_template: "%{title} Malli"
@@ -379,6 +367,7 @@ fi:
       import_json: Tuo JSON-tiedosto
       save_as_template: Tallenna mallina
       undo: Kumoa
+      dismiss: Ohita
     formatting_help:
       label: Muotoilu
       title: Opi käyttämään Markdownia tekstin muotoiluun
@@ -873,6 +862,7 @@ fi:
       thread_locked: "%{actor} lukitsi ketjun: %{title}"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
       new_moderator: "%{actor} teki sinusta ryhmän %{title} moderaattorin"
+      task_due: 'Tarkistuslistan kohta erääntyy: %{title}'
     without_title:
       unknown_sender: Tarkista tuntemattoman lähettäjän sähköposti
       group_announced: "%{actor} kutsui sinut ryhmään"
@@ -912,6 +902,7 @@ fi:
       outcome_updated: "%{actor} päivitti lopputuloksen"
       thread_locked: "%{actor} lukitsi ketjun"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
+      task_due: Tarkistuslistan kohta erääntyy
     hints:
       poll_closing_soon: Nyt on hyvä aika äänestää, muuttaa mieltäsi tai kannustaa muita osallistumaan.
       poll_closing_soon_author: Haluat ehkä muistuttaa ihmisiä äänestämään tai pidentää määräaikaa.
@@ -958,6 +949,7 @@ fi:
       thread_locked: "%{actor} lukitsi ketjun: %{title}"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
       new_moderator: "%{actor} teki sinusta ryhmän %{title} moderaattorin"
+      task_due: 'Tarkistuslistan muistutus: %{title}'
   discussion_fork_actions:
     move: Liikkua
     moved: Siirretään kommentteja, tämä voi kestää hetken
@@ -1259,7 +1251,6 @@ fi:
     bullet_list: Lista
     number_list: Numeroitu luettelo
     check_list: Tarkistuslista
-    task_list: Tehtävälista
     reset: Nollaa
     text_color: Tekstin väri
     background_color: Taustaväri
@@ -1281,6 +1272,7 @@ fi:
     upload_failed: Lataus epäonnistui
     confirm_discard: Haluatko varmasti hylätä tekemäsi muutokset?
     discard_draft: Hylkää luonnos
+    task_list: Tarkistuslista
   cover_photo_form:
     heading: Uusi kansikuva
     upload_link: Lataa uusi kansikuva
@@ -1402,6 +1394,10 @@ fi:
       leave_group: Jätä ryhmä
       deactivate_group: Poista ryhmä käytöstä
       subscription_status: Tilauksen tila
+      export_data_as_xlsx: Vie kaikki ryhmätiedot XLSX-muodossa
+      export_data_as_csv_zip: Vie kaikki ryhmätiedot CSV-muodossa (zip)
+      export_members_as_csv: Vie jäsenet CSV-muodossa
+      export_polls_as_csv: Vie kyselyt CSV-muodossa
     volume:
       loud: Sähköpostia aina kun on toimintaa.
       loud_aria_description: Tämän ryhmän ilmoitusten äänenvoimakkuus on Kova. Saat sähköpostin aina, kun toimintaa on.
@@ -1435,6 +1431,17 @@ fi:
     as_csv: Avaa se laskentataulukossa
     as_html: Avaa se selaimessa
     as_json: Isännöi tätä ryhmää omalla palvelimellani
+    members_csv: Tarkista ryhmän jäsenet laskentataulukossa
+    members_csv_description: Lähettää sähköpostitse yhden CSV-tiedoston, jossa on jäsenten nimet, sähköpostit, roolit, tittelit, edustajan tila ja äänipainot
+    polls_csv: Tarkastele kyselyitä ja päätöksiä laskentataulukossa
+    polls_csv_description: Lähettää sähköpostitse yhden CSV-tiedoston, jossa on kyselyt, osallistujamäärät, asetukset, johtopäätökset ja linkit
+    as_xlsx: Avaa kaikki ryhmätiedot yhdessä työkirjassa
+    as_xlsx_description: Lähettää sähköpostitse yhden XLSX-työkirjan (.xlsx), jossa on oma välilehti kullekin taululle (ryhmät, jäsenyydet, keskustelut, kommentit, kyselyt, kannat ja johtopäätökset)
+    as_csv_zip: Avaa kaikki ryhmätiedot erillisinä CSV-tiedostoina
+    as_csv_zip_description: Lähettää sähköpostitse zip-tiedoston, jossa on yksi CSV-tiedosto taulua kohti ilman solujen pituusrajoituksia
+    as_html_description: Lähettää sähköpostitse luettavan HTML-arkiston ryhmäsi keskusteluista ja kyselyistä
+    as_json_description: Lähettää sähköpostitse JSON-varmuuskopion ryhmäsi siirtämiseksi toiselle Loomio-palvelimelle
+    manual_link_suffix: tietojesi viennistä käyttöoppaasta
   description_card:
     title: Ryhmän kuvaus
     placeholder: Ryhmän ylläpitäjät voivat käyttää tätä aluetta kuvaamaan ryhmän tarkoitusta, jotta kaikki tietävät miksi he ovat täällä.
@@ -2234,6 +2241,8 @@ fi:
     pct_of_vote_weight_cast: "% annettujen äänten äänipainosta"
     pct_of_assigned_vote_weight: "% jaetusta äänipainosta"
     reuse_voting_options_and_settings: Mallien avulla kuka tahansa ryhmässäsi voi käyttää samoja äänestysvaihtoehtoja, selityksiä ja asetuksia. Tarkista esimerkkisisältö ennen tallentamista ja valitse sitten malli, kun aloitat uuden kyselyn
+    export_xlsx: Vie tulokset (XLSX)
+    export_csv: Vie tulokset (CSV)
   poll_common_attachment_form:
     label: Liitteet
   poll_common_add_option:
@@ -3438,13 +3447,13 @@ fi:
     people: Ihmiset
     recently_online: Äskettäin paikalla
     recently_online_count: "{count} äskettäin paikalla"
-    your_tasks: Sinun tehtäväsi
     tasks_todo_count: "{count} tekemättä"
     bookmarks_saved_count: "{count} tallennettu"
     search_people: Etsi ihmisiä
     direct_thread: Suora ketju
     view_profile: Näytä profiili
     no_people_found: Ihmisiä ei löytynyt
+    your_tasks: Omat tarkistuslistat
   group_settings_panel:
     group_administration: Ryhmän hallinta
     your_membership: Jäsenyytesi
@@ -3468,9 +3477,9 @@ fi:
     privacy_description: Hallitse, kuka näkee ryhmän ja miten siihen liitytään
     permissions_description: Valitse, mitä jäsenet ja ylläpitäjät voivat tehdä tässä ryhmässä
     features: Ominaisuudet
-    features_description: Ota käyttöön tai poista käytöstä valinnaisia ryhmäominaisuuksia, kuten Kalenteri ja Tehtävät
     calendar_feature_description: Näytä ryhmän kalenteri ja ulkoiset kalenterisyötteet
-    tasks_feature_description: Näytä ryhmän tehtävät-välilehti tehtävien seuraamiseen
+    features_description: Ota käyttöön tai poista käytöstä valinnaisia ryhmän ominaisuuksia, kuten Kalenteri ja Tarkistuslistat
+    tasks_feature_description: Näytä ryhmän Tarkistuslistat-välilehti tarkistuslistan kohtien seurantaan
   pagination:
     page_of: Sivu {page}/{total}
     previous_page: Edellinen sivu

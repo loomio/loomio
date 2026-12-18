@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 4d2034489a1f39a2
   set-members-vote-weights: 4f2d5c59e716ade5
-  use-weighted-voting-in-a-poll: 3349bd04a1ba249c
-  results: 04cc0694c411a191
+  use-weighted-voting-in-a-poll: b8a121e506e25d14
+  results: e574c693cd328f4e
 title: Súlyozott szavazás
 title_source: 0b971991dfcacbab
 title_generated: 0d7fde4370c0d725
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,8 +55,6 @@ Ugyanabban a szavazásban nem használhatsz súlyozott szavazást és [névtelen
 
 Egy szavazó szavazati súlyának módosításához válaszd ki a **Szavazók kezelése** lehetőséget, majd a neve melletti szavazati súlyt. Ha mindenkiét módosítani szeretnéd, válaszd ki **Az összes szavazati súly beállítása** lehetőséget. Átmásolhatod minden tag szavazati súlyát a csoportból, vagy mindenkinek ugyanazt az értéket adhatod meg. Azok a szavazók, akik nem tagjai a csoportnak, `1` szavazati súlyt kapnak.
 
-![A Szavazók kezelése gomb egy szavazásban](poll-manage-voters.png)
-
 ![Egy szavazás szavazói egyéni szavazati súlyokkal](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -74,7 +72,7 @@ A Javaslat és a Kiválasztás típusú szavazásoknál a **Nem szavazott** sor 
 
 A szavazati súlyok a [határozatképességre](/en/user_manual/polls/quorum) és a [szavazati arányra vonatkozó követelményekre](/en/user_manual/polls/vote_share_requirements) is érvényesek.
 
-Az alábbi példában Jamie az **Egyetért** lehetőségre szavaz `2` szavazati súllyal. Hárman a **Nem ért egyet** lehetőségre szavaznak, `1`, `0` és `0` szavazati súllyal. Két ember, akiknek a szavazati súlya `2` és `1`, még nem szavazott.
+Az alábbi példában Mateo az **Egyetért** lehetőségre szavaz `2` szavazati súllyal. Hárman a **Nem ért egyet** lehetőségre szavaznak, `1`, `0` és `0` szavazati súllyal. Két ember, akiknek a szavazati súlya `2` és `1`, még nem szavazott.
 
 Az Egyetértek lehetőség a négy leadott szavazatból egyet kapott, de a leadott szavazati súly kétharmadát teszi ki. A jogosultak szavazati súlyának felét adták le, így a 60 százalékos határozatképességi küszöböt nem érték el.
 

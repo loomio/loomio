@@ -3,7 +3,7 @@ sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -12,7 +12,7 @@ generated:
   introduction: a33ce8a2a108274c
   sign-in-with-a-passkey: 6c256b5df53617b2
   sign-in-with-email-and-password: 679ff4491620a833
-  get-a-sign-in-code: 8f43a403efe83b9a
+  get-a-sign-in-code: 620e7764d56cece7
   create-an-account: e15418537ab91057
   sign-in-with-google: c24b3878ae2c68c4
   other-loomio-sites: 847ccc77439bc6de
@@ -20,11 +20,11 @@ generated:
 title: 로그인
 title_source: 824a1d703ce676bb
 title_generated: 6d253673db906e71
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -60,8 +60,6 @@ Loomio.com에서는 패스키, 이메일 주소와 비밀번호, 이메일로 �
 **코드 받기**를 선택하고 이메일 주소를 입력한 다음 양식을 제출하세요. 개인정보 보호를 위해 Loomio는 해당 주소로 등록된 계정이 있는지와 관계없이 동일한 확인 메시지를 표시합니다.
 
 입력한 주소가 계정에 등록된 주소이면 Loomio에서 이메일로 6자리 코드를 보냅니다. 로그인 양식으로 돌아가 코드를 입력한 다음 **로그인**을 선택하세요. 코드는 24시간 후에 만료되며 한 번만 사용할 수 있습니다. 이메일이 도착하지 않으면 스팸 폴더를 확인하고, 계정에 등록된 이메일 주소를 입력했는지 확인하세요.
-
-![6자리 로그인 코드를 입력하는 Loomio 양식](sign_in_code.png)
 
 코드로 로그인한 후 Loomio에서 비밀번호 설정 또는 변경을 제안하며, 브라우저가 패스키를 지원하면 패스키 추가도 제안합니다. 이 단계를 건너뛰고 이메일 코드를 계속 사용할 수 있습니다.
 

@@ -3,22 +3,22 @@ sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: 87645f958119206a
   enable-private-submissions: 3fe8a8ed2079cb22
   set-up-a-private-submission-process: 5e9bf74e5eff87dd
-  make-a-submission: 8ea1aa50fc2b4093
+  make-a-submission: f8050ef55df916e9
   review-submissions: 3d40c03ca0574c6f
 title: Kogu privaatseid esildisi
 title_source: e82ab76916d594f4
 title_generated: ad540749dd943ed1
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,6 +74,8 @@ Selle õiguse lubamine ei tee grupi arutelusid avalikuks. Mitteliige saab alusta
 ## Tee esildis
 
 Esitaja avab alamgrupi ja valib **Uus lõim**. Loomio kuvab alamgrupi arutelu mallid. Esitaja valib sobiva malli, vastab selle küsimustele ja alustab arutelu.
+
+![Mitteliikme vaade suletud alamgrupist Youth Scholarships, kus on näha nupp Uus lõim ja puuduvad teiste taotlejate privaatsed esildised](non_member_submission_view.png)
 
 Arutelu kuulub alamgruppi ja Loomio lisab esitaja selle lõime külaliseks, mitte alamgrupi liikmeks. Ta saab oma lõimes läbivaatamistiimiga osaleda, kuid ei näe teisi privaatseid arutelusid ega esildisi alamgrupis.
 

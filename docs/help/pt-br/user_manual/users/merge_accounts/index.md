@@ -1,18 +1,18 @@
 ---
 title: Mesclar contas
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 28a86d23225725b9
-  start-the-merge: 57da835703dc85e6
+  start-the-merge: 3741e42076c7a374
   verify-the-account-you-want-to-keep: 9edcb57156b8bcc4
   what-happens-after-the-merge: dc8422d5d0e36f16
 title_source: 3f284252b3814ab3
@@ -42,9 +42,6 @@ Você precisa ter acesso às duas contas e ao endereço de e-mail da conta a man
 1. Entre na **conta a desativar**.
 2. Abra a barra lateral e selecione seu nome para abrir **Configurações do usuário**.
 3. Selecione **Mesclar contas**.
-
-![As ações do perfil com Mesclar contas em destaque](merge_accounts_profile.png)
-
 4. Informe o endereço de e-mail da **conta a manter** e selecione **Enviar e-mail de verificação**. Por motivos de privacidade, o Loomio sempre mostra a mesma confirmação e encerra sua sessão. Se houver uma conta com esse endereço, o Loomio enviará um e-mail de verificação para ele.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

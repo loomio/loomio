@@ -758,14 +758,6 @@ nb:
     reset_email_timeframe: Det kan ta opptil 5 minutter før e-posten kommer. Sjekk søppelpostmappen hvis den ikke dukker opp.
     length_restriction: Passord må være minst 8 tegn lange.
     forbidden_passwords: Vanlige passord som «password» er ikke tillatt for å holde kontoen din trygg.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Oppgavepåminnelse: %{name}'
-      greeting: 'Hei %{name}, fristen for denne oppgaven er %{due}:'
-      view_task: Se på %{site_name}
-      update_or_comment: Hvis du allerede har fullført oppgaven, kryss den av. Hvis den ikke er ferdig, del en oppdatering om fremdriften.
-      due_today: i dag
-      due_in_count_days: om %{count} dager
   group_mailer:
     resend: 'PÅMINNELSE: %{member} venter på at du blir med i %{group_name}'
     destroy_warning:

@@ -2,38 +2,38 @@
 sections:
   introduction: 6faf3959a24d633a
   create-a-poll-template: 0fafc6275b6c9153
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  edit-a-default-template: 6f1e7050d20ed373
-  configure-the-template: 5fdb36299dd771b8
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  edit-a-default-template: 1b5ee9581264bcc9
+  configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
+  manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
   introduction: 82ed6ab03d465a4f
   create-a-poll-template: 324c50b406ece29b
-  save-a-poll-as-a-template: 210fa4a722ea250a
-  start-a-new-template: 807e81da61988144
-  edit-a-default-template: ed92180edfc27e16
-  configure-the-template: 915eeca234e180d2
+  save-a-poll-as-a-template: fcf1d1eedfd1b945
+  start-a-new-template: 000cdae6ed18d43d
+  edit-a-default-template: bc11831cbd45f18f
+  configure-the-template: 4b8800afc215fdee
   template-title-subtitle-and-help: be75a1a0fbeec46a
   voting-method: 0d0db2afb4a53d3d
   example-title-details-and-tags: 1141b94f40ac8413
-  response-options: 9abc6225804f64de
+  response-options: 2b2c02dc5c72ba27
   duration-and-settings: c3f75142f99efbc4
-  manage-the-template-list: f2126181483987de
+  manage-the-template-list: '0673809856fcddb2'
   who-can-manage-templates: 609e93f22ec97b06
 title: Aptauju veidnes
 title_source: 114cca246e357304
 title_generated: 1d19fd2fc589bb4e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -59,8 +59,6 @@ Veidne aizpilda ievadu, piemēra saturu, variantus un iestatījumus. Pirms balso
 
 Lai atkārtoti izmantotu esošu priekšlikumu vai aptauju, atver tā darbību izvēlni un izvēlies **Saglabāt kā veidni**.
 
-![Priekšlikums ar atvērtu darbību izvēlni un izceltu opciju Saglabāt kā veidni](save_as_template.png)
-
 Balsošanas datumi, balsotāji, balsis, rezultāti un aptaujas secinājums veidnē netiek saglabāti.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ Balsošanas datumi, balsotāji, balsis, rezultāti un aptaujas secinājums veidn
 
 Atver veidņu sarakstu un izvēlies **Jauna veidne**. Sāc ar piemēru vai tukšu veidni, pēc tam izvēlies grupu, kas to izmantos.
 
-![](proposal_template_setting.png)
+![Aptauju veidņu saraksts ar izceltu pogu Jauna veidne](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ Atver veidņu sarakstu un izvēlies **Jauna veidne**. Sāc ar piemēru vai tukš
 
 Lai pielāgotu noklusējuma veidni, piemēram, **Piekrišana**, atver tās darbību izvēlni un izvēlies **Rediģēt veidni**. Šī opcija ir pieejama grupas administratoriem. Saglabājot tiek izveidota pielāgota veidne tavai grupai, un noklusējuma versija tiek paslēpta no grupas veidņu saraksta.
 
-![Noklusējuma veidne Piekrišana ar redzamu darbību Rediģēt veidni](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Veidnes iestatījumi
 
 Piešķir veidnei nosaukumu un apakšvirsrakstu, kas apraksta, kad to izmantot. Pielāgo visus pārējos laukus, lai veidne būtu gatava atkārtotai izmantošanai, pēc tam izvēlies **Saglabāt veidni**. Veidne tad parādīsies, kad cilvēki sāks jaunu priekšlikumu vai aptauju.
 
-[![Pilna politikas maiņas piekrišanas procesa veidnes forma](poll_template_new.png)](poll_template_new.png)
+![Regates finansēšanas priekšlikuma aptaujas veidnes forma ar nosaukumu, apakšvirsrakstu, palīdzības tekstu un balsošanas metodi](poll_template_new.png)
 
 Atsevišķām aptaujām iestatījums **Tikai administratori var pievienot pielikumus** ierobežo jaunu failu un iekļauto attēlu pievienošanu (tostarp atbildēs un komentāros) tikai pavediena administratoriem un grupas administratoriem. Aptaujas esošā pavedienā ievēro šī pavediena pielikumu iestatījumu. Veidnes maiņa ietekmē tikai turpmākās aptaujas.
 
@@ -128,8 +124,6 @@ Tādas metodes kā Priekšlikums un Izvēle ļauj konfigurēt atbilžu variantus
 - **Nozīme**: ko pauž šī varianta izvēle; un
 - **Pamatojuma jautājums**: jautājums, kas tiek parādīts, kad kāds paskaidro savu balsi.
 
-![](poll_type_edit_option.png)
-
 Definē variantus tā, lai dalībnieki tos varētu atšķirt bez minēšanas. Nozīmēm jāatbilst lēmumu pieņemšanas noteikumiem, ko tava grupa patiesībā izmanto.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ Izmanto darbību izvēlni blakus veidnei, lai:
 - **Paslēpt** to no cilvēkiem, kuri sāk balsošanu; vai
 - **Dzēst** pielāgotu veidni, kas vairs nav nepieciešama.
 
-![Grupas veidņu saraksts ar atvērtu politikas maiņas piekrišanas procesa darbību izvēlni](template_manage.png)
+![Grupas veidņu saraksts ar atvērtu Regates finansēšanas priekšlikuma darbību izvēlni](template_manage.png)
 
 Izvēlies **Rādīt slēptās veidnes**, lai pārskatītu vai atjaunotu paslēptās veidnes. Tu vari paslēpt vai pielāgot noklusējuma veidnes savai grupai, bet tās nevar dzēst.
 

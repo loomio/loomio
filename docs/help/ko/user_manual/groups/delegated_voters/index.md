@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 336d7fd4bb59ec5b
+  introduction: 41bf097e20065247
 title: 대표자 투표자
 title_source: 71bebf9802e7d67d
 title_generated: b23f6f03a112f0a0
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,8 +31,6 @@ translated:
 
 투표에 초대할 사람을 고를 때 **[group name]의 대의원**을 선택하세요.
 
-![투표 초대 양식의 Oatmilk Cooperative 대의원 선택지](poll_invite_delegates_group.png)
+![투표 초대 양식의 All Hands Sailing Club 대의원 선택지](poll_invite_delegates_group.png)
 
 그룹의 모든 대의원을 확인하려면 **멤버** 탭을 열고 필터 메뉴에서 **대의원**을 선택하세요.
-
-![멤버 필터의 대의원 선택지](members_list_delegates.png)

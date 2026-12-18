@@ -1,19 +1,19 @@
 ---
 title: Könyvjelzők
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4526320029ca0268
-  save-a-bookmark: 3855beff6126a218
-  view-your-bookmarks: 36d441a4ada6425f
+  save-a-bookmark: ce63e187b8cae1a1
+  view-your-bookmarks: 23a3dde1be726288
   remove-a-bookmark: 5e66cedf4b86c3fa
 generated:
   introduction: 06ea4efc215e493d
-  save-a-bookmark: e7e1fd6e3a5e3f93
-  view-your-bookmarks: 62558ff1cfb1b187
+  save-a-bookmark: 72722a4131955002
+  view-your-bookmarks: f55202ba36ef2267
   remove-a-bookmark: ccba684819a9e122
 title_source: 96316f0f6404dbe1
 title_generated: acb74aba308f4dad
@@ -39,7 +39,7 @@ A következőket mentheted könyvjelzőként:
 
 Nyisd meg az elem műveleti menüjét, és válaszd ki a **Könyvjelző mentése** lehetőséget. A műveleti menüt általában három pont jelöli. Beszélgetés esetén használd a beszélgetés címe melletti műveleti menüt; hozzászólás, szavazat, javaslat, szavazás vagy következtetés esetén használd az adott elem menüjét.
 
-![](save_bookmark.png)
+![Egy hozzászólás megnyitott műveleti menüje, amelyben a Könyvjelző mentése lehetőség ki van emelve](save_bookmark.png)
 
 <!-- translation-section: view-your-bookmarks -->
 
@@ -49,7 +49,7 @@ Nyisd meg a **Könyvjelzők** lehetőséget az **Összes csoport** oldalon, hogy
 
 A Könyvjelzők oldal a legutóbb mentett elemeket sorolja fel először. Minden sorban látható az elem típusa és szerzője. Válassz ki egy sort, hogy visszatérj a könyvjelzőként mentett elemhez.
 
-![](bookmarks_page.png)
+![A Könyvjelzők oldal, amely a mentett következtetéseket, szavazatokat, szavazásokat, hozzászólásokat és beszélgetéseket sorolja fel eltávolítás gombokkal](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 

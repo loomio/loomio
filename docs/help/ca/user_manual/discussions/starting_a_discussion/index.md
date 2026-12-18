@@ -1,28 +1,28 @@
 ---
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: d07481c1c6233911
-  new-discussion: 763b911cb0afd704
+  new-discussion: 6e2002c9d62624e5
   group: 893cb3cd24cf0a8b
-  invite-and-notify: 1508573b5aa1de35
+  invite-and-notify: 509266d46f3cef6d
   tags: 98cc891e894bf2ab
   title: a67ca633f6beab52
   context: 553c66b336c4eef9
 title: Inicia una discussió
 title_source: 7373febfac25054c
 title_generated: b2763a63af11a336
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   context: use "conclusió" instead of "resultat" for "outcome"
 ---
@@ -43,9 +43,9 @@ Selecciona **Fil nou** a la pàgina del teu grup o de qualsevol subgrup.
 
 Loomio mostra les [plantilles de discussió](/en/user_manual/discussions/templates/) del teu grup. Tria una plantilla o **Plantilla en blanc** per obrir el formulari de discussió.
 
-![Botó Fil nou a la pàgina d'Oatmilk Cooperative](new-discussion-button.png)
+![Botó Fil nou a la pàgina d'All Hands Sailing Club](new-discussion-button.png)
 
-![Formulari per iniciar una discussió per planificar la prova d'ampolles retornables](new-discussion-example.png)
+![Formulari per iniciar una discussió per planificar el torn de voluntariat i el pla de seguretat de la regata de primavera](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -64,17 +64,9 @@ El camp **Convida** determina qui rep una notificació immediatament quan inicie
 
 Els membres del grup poden veure una discussió del seu grup encara que no els enviïs cap notificació. Si afegeixes un membre del grup a **Convida**, rebrà una notificació a Loomio i per correu electrònic.
 
-Selecciona un grup per notificar tots els seus membres, o desplega el grup per triar membres concrets. Selecciona **×** al costat d'un nom per excloure aquella persona.
+Selecciona un grup per notificar tots els seus membres, o desplega el grup per triar membres concrets. Selecciona **×** al costat d'un nom per excloure aquella persona. També pots escriure el nom d'un membre per seleccionar-lo, o introduir una adreça de correu electrònic per convidar un convidat. Un convidat pot veure aquest fil i participar-hi, però no pot veure altres discussions privades del grup si no hi és convidat.
 
-![Camp Convida desplegat per mostrar els destinataris individuals](../notifying_people/thread_notification.png)
-
-Comença a escriure el nom d'un membre i selecciona'l a la llista.
-
-![Cerca de Samira Patel al camp Convida](../notifying_people/thread_notify_user.png)
-
-Introdueix una adreça de correu electrònic per convidar un convidat. Un convidat pot veure aquest fil i participar-hi, però no pot veure altres discussions privades del grup si no hi és convidat.
-
-![Addició de l'adreça de correu electrònic d'un convidat al camp Convida](../notifying_people/thread_notify_email.png)
+![Camp Convida desplegat en membres individuals del club mentre s'escriu l'adreça de correu electrònic d'un convidat extern](../notifying_people/thread_notification.png)
 
 També pots iniciar una discussió sense notificar ningú. Els membres del grup la poden trobar igualment a Loomio i pot aparèixer al seu correu de resum, segons la seva configuració de notificacions.
 

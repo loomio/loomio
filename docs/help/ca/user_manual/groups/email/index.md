@@ -1,23 +1,23 @@
 ---
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: 2532634e298eb771
+  introduction: ea91e3237bd839ab
   preventing-unauthorized-emails: 54a10609eb3e9aed
 title: Adreça electrònica
 title_source: f2488fd4ef4adbc6
 title_generated: 65bf492b9c8cb463
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
-# Envia un correu electrònic per iniciar un fil al teu grup
+# Adreça electrònica del grup
 
 Cada grup de Loomio té la seva pròpia adreça electrònica. Pots enviar o reenviar un correu electrònic a aquesta adreça per iniciar un fil nou al grup.
 

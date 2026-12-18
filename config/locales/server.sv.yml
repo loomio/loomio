@@ -426,14 +426,6 @@ sv:
     reset_email_timeframe: Det kan ta upp till 5 minuter innan mejlet kommer fram. Om det inte dyker upp, var noga med att kontrollera din skräppostmapp.
     length_restriction: Lösenord måste vara minst 8 tecken långa.
     forbidden_passwords: Vanliga lösenord som "lösenord" är förbjudna för att skydda ditt konto.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Uppgiftspåminnelse: %{name}'
-      greeting: 'Hej %{name}, följande uppgift ska betalas %{due}:'
-      view_task: Visa på %{site_name}
-      update_or_comment: Om du redan har slutfört den här uppgiften, markera den. Om det inte är komplett, vänligen dela en förloppsuppdatering.
-      due_today: i dag
-      due_in_count_days: om %{count} dagar
   group_mailer:
     resend: 'PÅMINNELSE: %{member} väntar på att du ska gå med i %{group_name}'
     destroy_warning:

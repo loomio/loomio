@@ -437,14 +437,6 @@ it:
     reset_email_timeframe: L'arrivo dell'e-mail potrebbe richiedere fino a 5 minuti. Se non viene visualizzato, assicurati di controllare la cartella della posta indesiderata.
     length_restriction: Le password devono essere lunghe almeno 8 caratteri.
     forbidden_passwords: Le password banali come "password" sono vietate per tenere al sicuro il tuo account.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Promemoria attività: %{name}'
-      greeting: 'Salve %{name}, il seguente compito è dovuto %{due}:'
-      view_task: Visualizza su %{site_name}
-      update_or_comment: Se hai già completato questa attività, spuntala. Se non è completo, condividi un aggiornamento sui progressi.
-      due_today: oggi
-      due_in_count_days: tra %{count} giorni
   group_mailer:
     resend: 'PROMEMORIA: %{member} sta aspettando che tu entri a far parte di %{group_name}'
     destroy_warning:

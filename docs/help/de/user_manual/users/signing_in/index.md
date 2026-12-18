@@ -1,15 +1,15 @@
 ---
 title: Einloggen
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: 07bdd35193d74f02
   sign-in-with-a-passkey: d43c87239df725cf
   sign-in-with-email-and-password: c61fcaf037faebc6
-  get-a-sign-in-code: 9b5fef8f71d1e709
+  get-a-sign-in-code: cc451be3ec066d57
   create-an-account: 6de7e6aab0df92c8
   sign-in-with-google: a62ce8bb378f4f31
   other-loomio-sites: ed159254452f778c
@@ -60,8 +60,6 @@ Wenn du kein Passwort hast oder dich nicht daran erinnern kannst, wähle stattde
 Wähle **Schick mir einen Code**, gib deine E-Mail-Adresse ein und sende das Formular ab. Zum Schutz deiner Privatsphäre zeigt Loomio dieselbe Bestätigung an, unabhängig davon, ob die Adresse zu einem Benutzerkonto gehört.
 
 Wenn die Adresse zu deinem Benutzerkonto gehört, sendet Loomio dir einen sechsstelligen Code per E-Mail. Kehre zum Anmeldeformular zurück, gib den Code ein und wähle **einloggen**. Codes laufen nach 24 Stunden ab und können nur einmal verwendet werden. Wenn die E-Mail nicht ankommt, prüfe deinen Spamordner und stelle sicher, dass du die E-Mail-Adresse deines Benutzerkontos eingegeben hast.
-
-![Das Loomio-Formular zur Eingabe eines sechsstelligen Anmeldecodes](sign_in_code.png)
 
 Nach dem Einloggen mit einem Code bietet Loomio dir an, dein Passwort festzulegen oder zu ersetzen oder einen Passkey hinzuzufügen, wenn dein Browser Passkeys unterstützt. Du kannst dies überspringen und weiterhin per E-Mail gesendete Codes verwenden.
 

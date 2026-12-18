@@ -1,26 +1,26 @@
 ---
 title: פרטיות הקבוצה
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
   visible-to-parent-group: 96b8595d3bc6ce4b
 generated:
-  introduction: 5f975ea7c50f2756
+  introduction: abb0128c91aa3ce7
   open: 9bb8317adb49c905
   follow-an-open-group: 97e5d4adc05304d7
   closed: e91ec6a8464d9ecc
   secret: f06cb2c926abfd70
-  how-people-join: eacaa5dca7c018d1
+  how-people-join: b74cbfd983f52ce2
   group-directory: 38a2405a23ceb063
   visible-to-parent-group: bdc99e8bb3511128
 title_source: 8b4497d54a7fcd97
@@ -31,7 +31,7 @@ title_generated: 5fad2ecff48a3a55
 
 # פרטיות הקבוצה
 
-הגדרות הפרטיות קובעות מי יכול למצוא קבוצה ומי יכול לקרוא את התוכן שלה. בעמוד הקבוצה, יש לפתוח את **הגדרות**, לבחור באפשרות **ערוך הגדרות קבוצה**, ואז לבחור באפשרות **פרטיות**.
+הגדרות הפרטיות קובעות מי יכול למצוא קבוצה ומי יכול לקרוא את התוכן שלה. בעמוד הקבוצה, יש לפתוח את **הגדרות** ולבחור באפשרות **פרטיות**.
 
 ![הגדרות פרטיות הקבוצה](group_privacy_settings.png#width-90)
 
@@ -83,7 +83,7 @@ title_generated: 5fad2ecff48a3a55
 | **לבקש להצטרף** | יש להגיש בקשת הצטרפות ולהמתין לאישור |
 | **בהזמנה בלבד** | נדרשת הזמנה כדי להצטרף |
 
-כאשר נדרש אישור, יש לבחור **הצטרפו לקבוצה**, לענות על שאלת ההצטרפות ולשלוח בקשת הצטרפות. הוראות להתאמה אישית של השאלה, לבדיקת בקשות ולהזמנת אנשים ישירות מופיעות בעמוד [הזמנת אנשים](/en/user_manual/groups/inviting_people#request-to-join-group).
+כאשר נדרש אישור, יש לבחור **הצטרפו לקבוצה**, לענות על שאלת ההצטרפות ולשלוח בקשת הצטרפות. הוראות להתאמה אישית של השאלה, לבדיקת בקשות ולהזמנת אנשים ישירות מופיעות בעמוד [חברים](/en/user_manual/groups/member_management#request-to-join-group).
 
 <!-- translation-section: group-directory -->
 

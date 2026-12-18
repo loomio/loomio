@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 4ce987d4f1922ea5
-  open-invite-people: eff5606004982dfc
-  choose-an-audience: 8983ec9971198277
-  check-your-recipients: 1e71db1e10a286a1
+  open-invite-people: ff03a7c45614c141
+  choose-an-audience: b527bcccf4f4783e
+  check-your-recipients: ea47bd9a8c92d7cb
   invite-by-name-or-email: adda56ff9e582799
   guest-access: 78def9d0ac7f97b5
   send-invitations-and-notifications: 977d0ea2b9f9b074
@@ -20,11 +20,11 @@ generated:
 title: Inviter folk
 title_source: b926eb8921d85971
 title_generated: d55cb0963b54977e
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,8 +38,6 @@ Inviter folk for at gøre dem opmærksomme på en diskussion eller give gæster 
 ## Åbn Inviter folk
 
 Vælg **Inviter folk** i trådens højre sidepanel for at åbne **Administrer trådmedlemmer**.
-
-![Inviter folk i trådens sidepanel](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Vælg din gruppes navn for at underrette dens medlemmer om diskussionen. De har 
 
 Når du vælger en anden gruppe, inviterer du dens medlemmer til denne diskussion. Alle, der ikke tilhører diskussionens egen gruppe, deltager som gæster: De kan læse og deltage i denne tråd uden at blive medlem af gruppen eller se dens andre private diskussioner.
 
-For eksempel kan undergruppen **Bottle Trial Board** invitere sin hovedgruppe, **Oatmilk Cooperative**, til at diskutere flaskeforsøget. Andelsselskabets medlemmer uden for bestyrelsen deltager som gæster kun i den pågældende tråd.
+For eksempel kan undergruppen **Committee** invitere sin hovedgruppe, **All Hands Sailing Club**, til at gennemgå vintersikkerhedsprotokollen. Klubmedlemmer uden for udvalget deltager som gæster kun i den pågældende tråd.
 
-![Hovedgruppen Oatmilk Cooperative valgt til en invitation til en diskussion i Bottle Trial Board med antallet af modtagere og en besked, der beder alle om at gennemgå planen](thread_invite_parent_group.png)
+![Hovedgruppen All Hands Sailing Club valgt til en invitation til en diskussion i Committee med antallet af modtagere og invitationsbeskeden](thread_invite_parent_group.png)
 
 ### Inviter delegerede
 
@@ -80,7 +78,7 @@ Vælg et tilknyttet chatrum for at sende invitationen via dets chatbot. Når du 
 
 Når du har valgt en gruppe eller kanal, skal du kontrollere antallet af modtagere under feltet. Vælg gruppens navn for at vise de enkelte personer, og vælg derefter **×** ud for dem, du vil udelade. Det fjerner dem ikke fra deres gruppe eller fratager dem adgang, de allerede har.
 
-![Hovedgruppens modtagerliste udvidet til at vise Samira Patel og Alex Morgan med en knap til at fjerne hver person](thread_invite_expand.png)
+![Hovedgruppens modtagerliste udvidet til at vise enkelte klubmedlemmer med en knap til at fjerne hver person](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

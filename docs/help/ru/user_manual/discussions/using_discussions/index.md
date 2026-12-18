@@ -1,52 +1,52 @@
 ---
 title: Работа с темами
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
   introduction: f04bfcfd5d767c24
-  thread-anatomy: 8c8f6393917dc4e4
-  discussion-context: 82cfa27c1c3e6161
-  notify-people-about-context-changes: 89165c012a1a710e
-  navigation: d407d6a14fe4ba30
+  thread-anatomy: 4faed23bcbb87d83
+  discussion-context: 618e73dc73c11ff4
+  notify-people-about-context-changes: 4742a1773412e7ab
+  navigation: 6e0afb64268e0910
   notifications-and-members: 21bb3b5d392c31c2
-  email-notifications-for-this-thread: 3815be85f7e40239
+  email-notifications-for-this-thread: a24de41ee093fc34
   invite-people: 4759f5db4b8b6c31
-  seen-by: 881b42cd1a2fed4d
+  seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 2a239569629d46a9
-  print: b626084908f85a8c
-  markdown: f6468648c2fd6b91
-  thread-settings-and-display: 9e1723af3ef1c96f
-  pin-or-unpin-a-thread: 25265a99d3883d8f
-  move-a-thread: 4d7231526110d371
+  actions: 22746686ff95df3c
+  print: f6630386810b976f
+  markdown: e253021cb31612fb
+  thread-settings-and-display: e61dd99c32d53f96
+  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
+  move-a-thread: 5ba69aa1ab40356a
   lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: afd0742cbbb13eea
+  delete-a-thread: 6f5d63ebb8840a92
 generated:
   introduction: 6dc903cdb2e49162
-  thread-anatomy: 964885823cac0322
-  discussion-context: bcf25e1202f20bd6
-  notify-people-about-context-changes: be2b5bac65f81bdc
-  navigation: 48a3da3e57b1e381
+  thread-anatomy: a10ff5b4d32892ed
+  discussion-context: 2a371ed1c8708823
+  notify-people-about-context-changes: 3023b2df5335fc71
+  navigation: b8e3a28738da1af6
   notifications-and-members: bef4474c1e58cc4a
-  email-notifications-for-this-thread: 73ad9a3bcd2cf2c7
+  email-notifications-for-this-thread: 264464a4aaebb0c6
   invite-people: e0e728776cb0a320
-  seen-by: 66c9358ce7e81041
+  seen-by: a134ffe1023fdefd
   notified: be7f9dfab49780a2
-  actions: cab5a2a722700968
-  print: 9471f6c03298b957
-  markdown: 981ccfd9636a593d
-  thread-settings-and-display: a5d4c58784223d72
-  pin-or-unpin-a-thread: 12098353ccb31144
-  move-a-thread: 6077fa3672f48a46
+  actions: 135986632f1b6f3b
+  print: b50142c15af14a99
+  markdown: 4f741117cd392d1f
+  thread-settings-and-display: 7dde2b7f4d8f4032
+  pin-or-unpin-a-thread: 27ab477a8e68371a
+  move-a-thread: 67c4cc2e077cbd01
   lock-or-unlock-a-thread: 74d6ea9d58e93b4d
-  delete-a-thread: 9e14b895ff25b9cd
+  delete-a-thread: 402e61a08e60ff6c
 title_source: 99e2d1eb313f35c4
 title_generated: a4735aad0164704e
 needs_review:
-  markdown: check the interface label "**Согласен**" for "**Agree**"
+  markdown: check the interface label "**Всего**" for "**Total**"; check the interface label "**Согласен**" for "**Agree**"; check the interface label "**Согласен**" for "**Agree**"
 ---
 
 <!-- translation-section: introduction -->
@@ -61,7 +61,7 @@ needs_review:
 
 Обычно ветка выглядит так:
 
-![](thread_navigation.png)
+![Ветка «Regatta Funding Approval» с заголовком, тегами, описанием, таблицей бюджета, комментариями, предложением и правой боковой панелью](thread_navigation.png)
 
 Основные части ветки:
 
@@ -78,13 +78,9 @@ needs_review:
 
 **Описание** остаётся в верхней части ветки и объясняет тему обсуждения или решения.
 
-![](thread_context.png)
-
 Вы пишете описание при создании обсуждения и можете обновить его с помощью значка карандаша (**Редактировать**). По мере развития обсуждения вы можете добавлять в описание новые сведения, повестку или окончательный вывод.
 
 Панель форматирования под текстовым полем позволяет форматировать текст, прикреплять файлы, вставлять изображения и встраивать видео. См. [Форматирование текста и прикрепление файлов](/en/user_manual/discussions/formatting/).
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -95,8 +91,6 @@ needs_review:
 ![Редактирование описания обсуждения с кратким описанием изменений и получателями уведомления](../notifying_people/thread_editcontext.png)
 
 В ветке отображается запись о том, что вы отредактировали описание, а люди, которых вы уведомите, получат ваше краткое описание изменений.
-
-![Запись в ветке об изменении описания обсуждения](../notifying_people/thread_edit_comment.png)
 
 <!-- translation-section: navigation -->
 
@@ -112,7 +106,7 @@ needs_review:
 
 Комментарии с заголовками `H1`–`H3`, опросы и предложения автоматически добавляются в список ссылок на важные пункты. Выберите любой пункт в разделе **Перейти к**, чтобы перейти прямо к нему.
 
-![](thread_timeline_1.png)
+![Навигация «Перейти к» в правой боковой панели с заголовками, важными пунктами и непрочитанными событиями](thread_timeline_1.png)
 
 Когда вы добавляете комментарий, опрос, голос или вывод, Loomio отмечает вашу запись как прочитанную.
 
@@ -128,8 +122,6 @@ needs_review:
 
 Выберите текущую настройку уведомлений, чтобы указать, должен ли Loomio отправлять вам письма обо всех событиях, только о событиях, о которых вас специально уведомляют, или не отправлять письма. В активной ветке уведомления обо всех событиях могут привести к большому количеству писем.
 
-![В боковой панели обсуждения выбрана отправка писем при уведомлении](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### Приглашение людей
@@ -142,9 +134,7 @@ needs_review:
 
 **Виденный** показывает, кто открыл ветку и когда. Используйте этот список, чтобы проверить, увидели ли важную информацию те, кому нужно с ней ознакомиться.
 
-![Виденный и Уведомлено в разделе участников ветки](../notifying_people/thread_engagement.png)
-
-![Окно Виденный со списком участников ветки](../notifying_people/thread_seenby.png)
+![Окно «Виденный» со списком участников клуба, прочитавших ветку](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -161,8 +151,6 @@ needs_review:
 ## Настройки ветки
 
 Администраторы ветки и администраторы группы могут выбрать **Настройки темы**, чтобы изменить расположение ответов и настроить другие возможности обсуждения.
-
-![](thread_display.png)
 
 ![Настройки ветки: расположение ответов, ограничения опросов, разрешения на добавление вложений и ограничение длины комментария](thread_layout_options.png)
 
@@ -194,23 +182,17 @@ needs_review:
 
 Список действий зависит от ваших прав доступа. Администраторы группы могут управлять ветками, а настройки группы могут разрешать участникам выполнять некоторые действия по управлению. См. [Права доступа в группе](/en/user_manual/groups/settings/permissions).
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### Печать
 
 Выберите **Печать**, чтобы открыть версию ветки для печати. Используйте диалог печати вашего браузера, чтобы сохранить её в формате PDF.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 Выберите **Markdown**, чтобы экспортировать ветку в виде структурированного документа Markdown. Выберите **Скопировать Markdown**, чтобы скопировать его в буфер обмена, или **Скачать Markdown**, чтобы сохранить файл `.md` для протоколов встреч, архивов, документов или инструментов ИИ.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 Экспорт начинается с блока метаданных YAML, содержащего ключ ветки, URL, группу, даты и теги. Далее идут описание обсуждения и все комментарии, опросы, голоса и выводы с сохранением порядка и вложенности записей в ветке. Каждый опрос представлен отдельным разделом, а комментарии, голоса и выводы оформлены как цитаты с указанием автора, времени публикации, номера записи и реакций.
 
@@ -220,64 +202,58 @@ Loomio соблюдает правила видимости ветки. Скры
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 Заголовки и подписи отображаются на выбранном вами языке. Текст участников остаётся на языке оригинала.
@@ -292,8 +268,6 @@ Supply returnable glass bottles to three cafe customers for six weeks, with one 
 
 Выберите **Открепить тему**, чтобы вернуть ветку в обычный порядок, определяемый активностью.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### Перемещение ветки
@@ -305,7 +279,7 @@ Supply returnable glass bottles to three cafe customers for six weeks, with one 
 - **Перемещение в другую группу или подгруппу:** чтобы сохранить людей в качестве гостей, требуется разрешение приглашать гостей в группу назначения. Существующие гости сохраняют доступ.
 - **Преобразование в личную ветку:** люди, которые уже участвовали в ней, автоматически сохраняют доступ. Если вы выберете сохранение гостей, остальные текущие участники и гости также сохранят доступ. Вы и создатель ветки станете администраторами ветки.
 
-![](../discussion_management/move_thread_select.png)
+![Диалог перемещения ветки со списком «All Hands Sailing Club» и его подгрупп в выборе назначения](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >Начните черновик как личное обсуждение или в закрытой подгруппе, а когда он будет готов, переместите его в группу.
@@ -329,5 +303,3 @@ Supply returnable glass bottles to three cafe customers for six weeks, with one 
 Удаление ветки окончательно и не может быть отменено. Если ветка может понадобиться вам позже, заблокируйте её.
 
 Выберите **Удалить тему** и подтвердите удаление.
-
-![](../discussion_management/thread_delete.png)

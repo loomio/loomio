@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 7a523c68cb7ac315
+  introduction: 98622d82a6fcd0bd
 title: Delegerede vælgere
 title_source: 71bebf9802e7d67d
 title_generated: f132f06db9ac302e
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,8 +31,6 @@ For at oprette en afstemning eller et forslag, som kun delegerede kan stemme om,
 
 Når du vælger, hvem du vil invitere til at stemme, skal du vælge **Delegerede fra [gruppenavn]**.
 
-![Valgmuligheden Delegerede fra Oatmilk Cooperative i formularen til invitation til at stemme](poll_invite_delegates_group.png)
+![Valgmuligheden Delegerede fra All Hands Sailing Club i formularen til invitation til at stemme](poll_invite_delegates_group.png)
 
 For at se alle delegerede i en gruppe skal du åbne fanen **Medlemmer** og vælge **Delegerede** i filtermenuen.
-
-![Valgmuligheden Delegerede i medlemsfilteret](members_list_delegates.png)

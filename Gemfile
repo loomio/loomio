@@ -10,7 +10,6 @@ gem 'pg'
 gem 'phlex-rails'
 gem 'bcrypt'
 gem 'pwned'
-gem 'active_model_serializers', '~> 0.8.1', github: 'loomio/active_model_serializers', branch: 'fix-frozen-string-literal-ruby3'
 gem 'actionpack-action_caching'
 gem 'actionpack-page_caching'
 gem 'cancancan'
@@ -24,6 +23,7 @@ gem 'friendly_id', '~> 5.7.0'
 gem 'faraday', '~> 2.15'
 gem 'faraday-follow_redirects', '~> 0.5'
 gem 'csv'
+gem 'rubyzip', '~> 3.4', require: false
 gem 'browser', '~> 6.2.0'
 gem "aws-sdk-s3", require: false
 gem "aws-sdk-sesv2", require: false
@@ -41,7 +41,6 @@ gem 'uuidtools'
 gem 'maxminddb'
 gem "cld"
 gem 'premailer-rails'
-gem 'activerecord-import', '3.0.1'
 gem 'discriminator', '~> 0.1.1'
 gem 'icalendar'
 gem 'rack-attack'
@@ -92,3 +91,4 @@ group :production do
   gem 'rack-timeout'
   gem 'thruster'
 end
+

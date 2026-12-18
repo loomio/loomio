@@ -1,34 +1,34 @@
 ---
 title: Як прадставіць Loomio вашай групе
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 1ce55027fda46034
   choose-one-useful-starting-point: b213a903dbbe7c40
-  prepare-the-group-before-inviting-people: 3cae715c9d20aec3
+  prepare-the-group-before-inviting-people: 582a5d5fcdf736ec
   decide-where-work-belongs: 4b60b2932eb956bd
   decide-how-your-group-decides: 8ba85bced0a53b38
   if-your-process-is-already-established: f1798883b64fe1c3
   if-your-group-is-still-deciding: ba2f4555d151218e
-  invite-people: d59b249ec2c219f0
-  help-everyone-participate-once: 0430da57c7ddcb02
-  use-notifications-deliberately: 0f4cff5a0170d691
-  complete-the-first-process: 670ffd035875626f
+  invite-people: babc2b6618baaf48
+  help-everyone-participate-once: 1a350a36171d2532
+  use-notifications-deliberately: 452cc11b2d252416
+  complete-the-first-process: d68d03abf9146646
 title_source: 4f1540fbaadc657b
 title_generated: 95ee6cb667cd9395
 needs_review:
@@ -71,6 +71,8 @@ needs_review:
 - стварыце трэніровачнае абмеркаванне, калі ўдзельнікам будзе карысна паспрабаваць каментарыі, рэакцыі і галасаванне без наступстваў.
 
 Выкарыстоўвайце ўласнае фота ў сваім профілі, а лагатып арганізацыі — для групы. Гэта дапамагае людзям пазнаць, ад каго прыйшло запрашэнне і якой арганізацыі датычыцца электронны ліст.
+
+![Падрыхтаваная старонка групы з ілюстрацыяй вокладкі, апісаннем, тэгамі катэгорый і замацаванай прывітальнай тэмай](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -132,7 +134,7 @@ Loomio не патрабуе ад усіх груп выкарыстоўваць
 
 ## Запрасіце людзей
 
-[Запрасіце людзей](/en/user_manual/groups/inviting_people) кароткім асабістым паведамленнем, у якім растлумачце:
+[Запрасіце людзей](/en/user_manual/groups/member_management#send-invitations-via-email) кароткім асабістым паведамленнем, у якім растлумачце:
 
 - чаму група карыстаецца Loomio;
 - што вы просіце іх зрабіць спачатку;
@@ -140,6 +142,8 @@ Loomio не патрабуе ад усіх груп выкарыстоўваць
 - дзе яны могуць атрымаць дапамогу.
 
 Вы можаце пачаць з невялікай групы людзей, якія будуць актыўна выпрабоўваць працэс, або запрасіць усю групу, калі ўдзел усіх патрэбны з самага пачатку. У любым выпадку падрыхтуйце для іх абмеркаванне перад запрашэннем у групу.
+
+![Запрашэнне людзей у групу з кароткім асабістым прывітальным паведамленнем](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -156,6 +160,8 @@ Loomio не патрабуе ад усіх груп выкарыстоўваць
 
 Удзельнікам не трэба ствараць пароль. Яны могуць [увайсці праз электронную пошту](/en/user_manual/users/signing_in), а таксама адказваць на лісты з абмеркаванняў, якія падтрымліваюць такі адказ, без папярэдняга вяртання ў тэму.
 
+![Галасаванне па прапанове і даданне кароткай прычыны](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Выкарыстоўвайце апавяшчэнні абдумана
@@ -167,6 +173,8 @@ Loomio не патрабуе ад усіх груп выкарыстоўваць
 Калі вы ствараеце абмеркаванне разам з апытаннем толькі для збору галасоў, не адпраўляйце запрашэнне да абмеркавання адразу перад запрашэннем да апытання. Пачніце абмеркаванне без апавяшчэння людзей і запрасіце іх праз апытанне або правядзіце [асобнае апытанне](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 Пакажыце ўдзельнікам [налады агляду навін і апавяшчэнняў](/en/user_manual/users/email_settings), асабліва калі яны не плануюць наведваць Loomio штодня.
+
+![Налады апавяшчэнняў групы з варыянтамі «Толькі агляд навін», «Пры апавяшчэнні» і «Уся актыўнасць»](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -181,5 +189,7 @@ Loomio не патрабуе ад усіх груп выкарыстоўваць
 5. Апублікуйце [выснову](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), у якой пазначце, што вырашана і што будзе далей.
 
 Выснова завяршае працэс і стварае запіс, да якога ўдзельнікі групы могуць вярнуцца пазней. Пасля гэтага спытайце, што спрацавала, скарэктуйце працэс і вызначце наступную рэгулярную задачу для працы ў Loomio.
+
+![Апублікаваная выснова, якая завяршае працэс па прапанове з датай перагляду](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 Каб даведацца пра паслядоўнасць крокаў ад абмеркавання да рашэння з дапамогай фасілітацыі, глядзіце [Прыняцце рашэнняў](/guides/making-decisions/). Пра працэсы правядзення сустрэч і фармальнага галасавання глядзіце [Лепшыя сустрэчы](/guides/better-meetings/) і [Штогадовыя агульныя сходы і фармальныя рашэнні](/guides/agms-and-resolutions/).

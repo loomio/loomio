@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: dfca795758191d8b
+  introduction: e835d0bf813ecfb6
   description: 0a5862a6ad1dbe66
   cover-image-and-logo: cd0a8e73142ada0f
   name: a97937b6b2bd3fbc
@@ -14,18 +14,18 @@ generated:
 title: Gruppprofil
 title_source: 4932e030e9b908fe
 title_generated: baaab57e600b0d03
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Grupprofil
 
-Profilfliken styr hur din grupp identifieras och presenteras. Öppna **Inställningar** på gruppsidan, välj **Redigera gruppinställningar** och välj **Profil**.
+Profilsidan styr hur din grupp identifieras och presenteras. Öppna **Inställningar** på gruppsidan och välj **Profil**.
 
 ![Inställningar för grupprofil](group_profile.png)
 

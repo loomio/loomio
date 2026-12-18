@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: 349a5ad5df573858
+  introduction: 5cd2acf40b5f5bf5
   description: 1160a0a8b8c4d7d5
   cover-image-and-logo: 11143da4b8f95e9a
   name: b5e4f6874910a6db
@@ -14,18 +14,18 @@ generated:
 title: Perfil del grup
 title_source: 4932e030e9b908fe
 title_generated: 5ec573305f4f4a22
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Perfil del grup
 
-La pestanya de perfil controla com s'identifica i es presenta el teu grup. A la pàgina del grup, obre **Configuració**, selecciona **Edita la configuració del grup** i tria **Perfil**.
+La pàgina de perfil controla com s'identifica i es presenta el teu grup. A la pàgina del grup, obre **Configuració** i tria **Perfil**.
 
 ![Configuració del perfil del grup](group_profile.png)
 

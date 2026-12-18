@@ -1,18 +1,14 @@
 ---
 title: Gruppi
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 898c4f0b7d3b8a80
-  administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: c8e84eea53faf01b
-  administration-facilitation-and-moderation-code-of-conduct: 3c1c89f6f7f539ff
-  group-features: 2c6fd10d79abc4d4
+  introduction: 3378092b7f48a6ec
 title_source: 39bbb719fa2b9d22
 title_generated: 14d4b57af43b19a6
 ---
@@ -21,29 +17,12 @@ title_generated: 14d4b57af43b19a6
 
 # Gruppi
 
-Un gruppo Loomio è uno spazio condiviso in cui i membri discutono, condividono informazioni e prendono decisioni insieme.
+Un gruppo Loomio è lo spazio condiviso per la tua organizzazione, il tuo comitato o il tuo team. Raccoglie tutto il tuo lavoro in un unico posto: discussioni, proposte, sondaggi, checklist, file ed eventi.
 
-![La pagina del gruppo Oatmilk Cooperative, con la descrizione e l'elenco delle discussioni](group_page.png)
+![La pagina del gruppo All Hands Sailing Club, con la descrizione e l'elenco delle discussioni](group_page.png)
 
-Puoi personalizzare la pagina del tuo gruppo con un nome, una descrizione, un logo, un'immagine di copertina e link a documenti come il mandato del gruppo. Questo aiuta i membri a capire lo scopo del gruppo e come partecipare.
+Essere membro di un gruppo significa poter vedere tutto ciò che contiene e partecipare quando sei pronto. Non devi essere invitato a ogni conversazione una per una: tutto ciò di cui il tuo gruppo discute e decide si trova insieme nella pagina del gruppo. Man mano che il tuo gruppo cresce, puoi anche aggiungere [sottogruppi](/en/user_manual/groups/subgroups) per comitati o gruppi di lavoro che hanno bisogno di un proprio spazio.
 
-Per iniziare, [crea un gruppo](/en/user_manual/groups/starting_a_group), scegli le sue [impostazioni di privacy](/en/user_manual/groups/settings/privacy) e [invita persone](/en/user_manual/groups/inviting_people).
+La maggior parte delle persone partecipa come membro, potendo leggere, commentare e votare. Alcune persone di fiducia svolgono il ruolo di **amministratori del gruppo** (che si occupano di impostazioni, privacy e iscrizioni) o **moderatori** (che aiutano a mantenere le discussioni organizzate e accoglienti). Puoi modificare ciò che ciascun ruolo può fare in qualsiasi momento in [Ruoli e permessi](/en/user_manual/groups/settings/permissions).
 
-Se stai preparando un nuovo gruppo, consulta [Presentare Loomio al tuo gruppo](/en/user_manual/overview/introducing_loomio) per una sequenza pratica di passaggi, dalla scelta della prima attività alla registrazione di una conclusione.
-
-<!-- translation-section: group-features -->
-
-## Funzionalità del gruppo
-
-Gli amministratori del gruppo possono attivare o disattivare le schede opzionali del gruppo da **Impostazioni → Funzionalità**:
-
-- **Calendario** (disattivato per impostazione predefinita): attiva il [calendario del gruppo](/en/user_manual/groups/calendar), le iscrizioni ai feed del calendario e i feed di calendari esterni, e include il calendario del gruppo nella Dashboard dei membri.
-- **Compiti** (attivato per impostazione predefinita): mostra o nasconde la scheda [Compiti](/en/user_manual/discussions/tasks) del gruppo. Se nessuno dei gruppi di un membro ha Compiti o Calendario attivati, quella scheda è nascosta anche nella sua Dashboard.
-
-![Impostazioni delle funzionalità del gruppo](settings/group_features.png)
-
-<!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
-
-## Codice di condotta
-
-Un codice di condotta aiuta i membri a capire come partecipare e come il gruppo risponde ai comportamenti inappropriati. Consulta la [Guida alla facilitazione](/guides/facilitators-guide/commencing/#culture-protocol-expectations) per indicazioni su come definire le aspettative.
+Pronto a configurare uno spazio per il tuo team? Passa a [Creare un gruppo](/en/user_manual/groups/starting_a_group) per creare il tuo gruppo, oppure leggi [Presentare Loomio al tuo gruppo](/en/user_manual/overview/introducing_loomio) per consigli su come coinvolgere tutti.

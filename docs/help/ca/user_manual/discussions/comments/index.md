@@ -1,39 +1,39 @@
 ---
 sections:
   introduction: '09065cd966dd759c'
-  reading-comments: 2804dad52c91aca3
-  writing-a-comment: bb5c73b74d132614
-  mentioning-people: 9bb2c97436dfdb2b
-  replying-to-a-comment: 94881aeeea2dd484
-  reactions: a8452bef7d012db9
-  translating-comments: 01aa349a9089f52d
+  reading-comments: b288b3fb2d19b2d2
+  writing-a-comment: eac8ea03d6515923
+  mentioning-people: d47074ce21ff4550
+  replying-to-a-comment: '070597566fa89200'
+  reactions: a1d930e5b4dccd60
+  translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: 32582adec1903fef
-  copy-a-comment-link: 84cd4cdaa9ab0c84
-  view-notification-history: 36aa5fdd35851ea4
-  discard-restore-or-delete-a-comment: 751207a4a9e0f998
+  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  copy-a-comment-link: c9fb6b917e5bc5ba
+  view-notification-history: '04280888177283ca'
+  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
 generated:
   introduction: ec2eb118eb6638af
-  reading-comments: e08f714117c530a5
-  writing-a-comment: c9c9173c576bc424
-  mentioning-people: c33afc56e8ced848
-  replying-to-a-comment: 0bc69bd89eff412e
-  reactions: 198ce135f2a8e115
-  translating-comments: dd0bad89b8a9f8f2
+  reading-comments: '08c595c108b24864'
+  writing-a-comment: c4c4407d505a45a7
+  mentioning-people: c8e71ae32abbb072
+  replying-to-a-comment: 2ad4f37cb34debfe
+  reactions: e4aef30c653fe5ee
+  translating-comments: '09a5bf82db90e09d'
   comment-actions: '090dae6c7a8cfc47'
   add-a-comment-to-jump-to: 7726ad2e88339f15
-  edit-a-comment-and-view-changes: 58f9422ab147bff4
-  copy-a-comment-link: 19c6cfbf6a7f9a08
-  view-notification-history: dc7b9c07710427e4
-  discard-restore-or-delete-a-comment: '058ca0ba4b46a30f'
+  edit-a-comment-and-view-changes: f532400089f99a62
+  copy-a-comment-link: f8b47af0ee527a51
+  view-notification-history: e2a1a7e15f315132
+  discard-restore-or-delete-a-comment: a7d001d1e47b6955
 title: Comentaris
 title_source: 355f79f29d7d3c2d
 title_generated: d48dc3017f6d280b
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -51,7 +51,7 @@ Els fils s'obren al context de la discussió. A la barra lateral dreta, a **Salt
 
 Els comentaris que encara no has llegit mostren una etiqueta blava **nou** al costat de l'hora de publicació.
 
-![](../using_discussions/thread_unread_comments.png)
+![Comentaris no llegits marcats amb una etiqueta blava de nou en un fil d'un club](../using_discussions/thread_unread_comments.png)
 
 <!-- translation-section: writing-a-comment -->
 
@@ -61,23 +61,15 @@ Escriu un comentari per participar en la conversa. Els altres participants poden
 
 Tria **Publica el comentari** per publicar-lo.
 
-![](../using_discussions/comment.png)
-
 Totes les eines de [Dona format al text i adjunta fitxers](/en/user_manual/discussions/formatting/) estan disponibles quan escrius comentaris.
 
 <!-- translation-section: mentioning-people -->
 
 ## Mencionar persones
 
-Escriu **@**, comença a escriure el nom d'una persona i tria-la de la llista. Quan menciones algú, rep una notificació immediata per demanar-li que hi presti atenció o que respongui.
+Escriu **@**, comença a escriure el nom d'una persona o el nom del grup i tria'ls de la llista. Quan menciones algú, rep una notificació immediata per demanar-li que hi presti atenció o que respongui; mencionar el grup notifica tothom que en forma part.
 
-![Menció de Samira Patel en un comentari](../notifying_people/comment_mention.png)
-
-Per notificar totes les persones del grup, escriu **@**, comença a escriure el nom del grup i tria'l de la llista.
-
-![Cerca d'Oatmilk Cooperative mentre s'escriu una menció de grup](../notifying_people/mentioning_group_1.png)
-
-![Oatmilk Cooperative seleccionat com a menció de grup](../notifying_people/mentioning_group_2.png)
+![Editor de comentaris amb un membre mencionat i el menú d'autocompleció de menció del grup obert](../notifying_people/comment_mention.png)
 
 Mencionar algú no li dona accés al fil. Fes servir **Convida gent** a la barra lateral del fil si encara no n'és membre.
 
@@ -89,7 +81,7 @@ També pots escriure **@** per enllaçar directament a un fil, un encapçalament
 
 Tria **Respon** a sota d'un comentari per respondre-hi. Loomio hi afegeix automàticament una @menció de l'autor del comentari perquè rebi una notificació quan publiquis la resposta. Elimina la menció si no vols notificar-li.
 
-![](../using_discussions/comment_reply.png)
+![Formulari de resposta integrat a sota d'un comentari amb l'autor preomplert com a menció](../using_discussions/comment_reply.png)
 
 També pots respondre al teu propi comentari per afegir-hi una continuació a sota.
 
@@ -101,19 +93,15 @@ Si un correu de Loomio indica que pots respondre per correu electrònic, la resp
 
 Tria la icona de la cara somrient per reaccionar amb un emoji. Les reaccions notifiquen l'autor del comentari a Loomio sense enviar-li cap correu electrònic.
 
-![](../using_discussions/reaction.png)
+![Selector de reaccions d'emoji obert en un comentari](../using_discussions/reaction.png)
 
 <!-- translation-section: translating-comments -->
 
 ## Traduir comentaris
 
-Quan un comentari està escrit en una llengua diferent de la teva, apareix el botó **Tradueix** a sota.
+Quan un comentari està escrit en una llengua diferent de la teva, apareix un botó **Tradueix** a sota. Tria **Tradueix** per llegir el comentari en la teva llengua, o tria **Original** per tornar-lo a veure en l'original.
 
-![](../using_discussions/comment_translate.png)
-
-Tria **Tradueix** per llegir el comentari en la teva llengua.
-
-![](../using_discussions/comment_translated.png)
+![Comentari traduït amb el botó Original visible](../using_discussions/comment_translated.png)
 
 <!-- translation-section: comment-actions -->
 
@@ -143,17 +131,9 @@ Pots editar un comentari quan:
 - l'has escrit tu i el grup permet que els membres editin els seus propis comentaris; o
 - ets admin del grup i l'opció **Els administradors poden editar els comentaris dels membres** està activada a [Permisos del grup](/en/user_manual/groups/settings/permissions).
 
-Tria **Edita** a sota d'un comentari per actualitzar-lo.
+Tria **Edita** a sota d'un comentari per actualitzar-lo. Els comentaris editats mostren un enllaç **Editat** a sota; tria **Editat** per veure l'historial de revisions. El text eliminat es ressalta en vermell i el text afegit, en verd. Loomio registra qui ha fet cada canvi i quan.
 
-![](../using_discussions/comment_edit.png)
-
-Els comentaris editats mostren un enllaç **Editat** a sota.
-
-![](../using_discussions/comment_show_edits.png)
-
-Tria **Editat** per veure l'historial de canvis. El text eliminat es ressalta en vermell i el text afegit, en verd. Loomio registra qui ha fet cada canvi i quan.
-
-![](../using_discussions/comment_edits.png)
+![Finestra de l'historial de revisions d'un comentari que ressalta el text eliminat i afegit](../using_discussions/comment_edits.png)
 
 <!-- translation-section: copy-a-comment-link -->
 
@@ -161,19 +141,13 @@ Tria **Editat** per veure l'historial de canvis. El text eliminat es ressalta en
 
 Tria **Copia l'enllaç** per copiar l'URL directe del comentari i poder-hi enllaçar des d'un altre lloc.
 
-![](../using_discussions/comment_copy_link.png)
-
 <!-- translation-section: view-notification-history -->
 
 ### Veure l'historial de notificacions
 
-Obre el menú de tres punts (**⋯**) al costat d'un comentari i tria **Historial de notificacions**.
+Obre el menú de tres punts (**⋯**) al costat d'un comentari i tria **Historial de notificacions** per veure qui ha rebut una notificació sobre el comentari, quan s'ha enviat cada notificació i si s'ha llegit, quan aquesta informació està disponible.
 
-![Historial de notificacions al menú d'accions d'un comentari](../notifying_people/comment_notification_history.png)
-
-L'historial de notificacions mostra qui ha rebut una notificació sobre el comentari, quan s'ha enviat cada notificació i si s'ha llegit, quan aquesta informació està disponible.
-
-![Historial de notificacions d'un comentari que menciona Samira Patel](../notifying_people/comment_notification_example.png)
+![Historial de notificacions d'un comentari que menciona un membre del club](../notifying_people/comment_notification_example.png)
 
 <!-- translation-section: discard-restore-or-delete-a-comment -->
 
@@ -181,13 +155,9 @@ L'historial de notificacions mostra qui ha rebut una notificació sobre el comen
 
 Descartar un comentari n'amaga el contingut del fil i deixa un marcador perquè es pugui restaurar més endavant. Pots descartar els teus propis comentaris des del menú de tres punts (**⋯**) seleccionant **Descartar**. Els admins del grup poden descartar qualsevol comentari.
 
-![](../using_discussions/comment_discard.png)
-
 **Restaura un comentari**
 
 Un comentari descartat apareix com a **Element eliminat**. Obre el seu menú de tres punts (**⋯**) i tria **Restaurar** per recuperar-lo.
-
-![](../using_discussions/comment_restore.png)
 
 **Elimina un comentari**
 
@@ -195,12 +165,4 @@ Eliminar un comentari l'esborra permanentment i no es pot desfer.
 
 Els admins del grup poden eliminar qualsevol comentari descartat. Els membres poden eliminar permanentment els seus propis comentaris descartats quan l'opció **Els membres poden eliminar els seus propis comentaris** està activada als [Permisos del grup](/en/user_manual/groups/settings/permissions).
 
-![](../using_discussions/permissions_delete_comment.png)
-
-Obre el menú de tres punts (**⋯**) d'una entrada marcada com a **Element eliminat** i tria **Elimina**.
-
-![](../using_discussions/comment_delete.png)
-
-Confirma l'eliminació permanent al diàleg de confirmació.
-
-![](../using_discussions/comment_delete_message.png)
+Obre el menú de tres punts (**⋯**) d'una entrada marcada com a **Element eliminat**, tria **Elimina** i confirma l'eliminació permanent.

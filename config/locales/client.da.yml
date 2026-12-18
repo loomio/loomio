@@ -27,35 +27,23 @@ da:
     newsletter_intro: Vil du gerne høre om nye funktioner, kundeinterviews, casestudier og annonceringer fra Loomio-teamet?
     intro: Det er nemt — udfyld formularen for at starte din gratis prøveperiode
   tasks:
-    tasks: Opgaver
-    your_tasks: Dine opgaver
-    permission_denied: Du har ikke tilladelse til at opdatere denne opgave
-    due_date: Afleveringsdato
-    send_reminder: Send påmindelse (hvis ikke gjort)
-    no_reminder: Ingen påmindelse
-    on_due_date: På forfaldsdato
-    1_day_before: 1 dag før
-    2_day_before: 2 dage før
-    3_day_before: 3 dage før
-    7_day_before: 7 dage før
-    add_due_date: Tilføj forfaldsdato
-    task_updated_done: Opgave markeret som udført!
-    task_updated_not_done: Opgave markeret som ikke udført
-    no_tasks_assigned: Der er ingen opgaver tildelt dig
-    task_placeholder: Indtast en opgave og {'@'}nævn en person, der skal tildele den
     status_todo: Skal gøres
     status_done: Udført
-    due_any: Alle forfaldsdatoer
-    due_overdue: Overskredet
-    due_next_7_days: Næste 7 dage
-    due_later: Senere
-    due_none: Ingen forfaldsdato
     assigned_anyone: Alle
     assigned_me: Tildelt mig
     search_members: Søg efter medlemmer
-    search_tasks: Søg efter opgaver
-    no_open_tasks: Du har ingen åbne opgaver.
-    no_matching_tasks: Ingen opgaver matcher dine filtre.
+    tasks: Tjeklister
+    your_tasks: Dine tjeklister
+    permission_denied: Du har ikke tilladelse til at opdatere dette tjeklistepunkt
+    status_dismissed: Afvist
+    search_tasks: Søg i tjeklister
+    no_open_tasks: Du har ingen åbne tjeklistepunkter
+    no_matching_tasks: Ingen tjeklistepunkter matcher dine filtre
+    no_tasks_assigned: Der er ingen tjeklistepunkter tildelt dig
+    progress_label: "{done} af {total} udført"
+    task_placeholder: Tilføj et punkt ({'@'}nævn for at tildele, ÅÅÅÅ-MM-DD for påmindelse)
+    set_reminder: Indstil påmindelse
+    reminder_date_tooltip: En påmindelse vil blive sendt på denne dato til alle tildelte
   templates:
     template_gallery: Skabelongalleri
     title_template: "%{title} skabelon"
@@ -379,6 +367,7 @@ da:
       import_json: Importér json
       save_as_template: Gem som skabelon
       undo: Fortryd
+      dismiss: Afvis
     formatting_help:
       label: Formatering
       title: Lær, hvordan du bruger Markdown til at formatere din tekst
@@ -873,6 +862,7 @@ da:
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
       new_moderator: "%{actor} har gjort dig til moderator af %{title}"
+      task_due: 'Tjeklistepunkt forfalder i: %{title}'
     without_title:
       unknown_sender: Gennemgå venligst e-mail fra ukendt afsender
       group_announced: "%{actor} inviterede dig til en gruppe"
@@ -912,6 +902,7 @@ da:
       outcome_updated: "%{actor} opdaterede resultatet"
       thread_locked: "%{actor} låste tråden"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
+      task_due: Tjeklistepunkt forfalder
     hints:
       poll_closing_soon: Nu er det et godt tidspunkt at stemme, ændre mening eller opfordre andre til at deltage.
       poll_closing_soon_author: Du vil måske gerne minde folk om at stemme eller forlænge fristen.
@@ -958,6 +949,7 @@ da:
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
       new_moderator: "%{actor} har gjort dig til moderator af %{title}"
+      task_due: 'Tjeklistepåmindelse: %{title}'
   discussion_fork_actions:
     move: Flyt
     moved: Bevægende kommentarer, det kan tage et øjeblik
@@ -1261,7 +1253,6 @@ da:
     bullet_list: Liste
     number_list: Nummereret liste
     check_list: Tjekliste
-    task_list: Opgaveliste
     reset: Nulstil
     text_color: Tekstfarve
     background_color: Baggrundsfarve
@@ -1283,6 +1274,7 @@ da:
     upload_failed: Upload fejlede
     confirm_discard: Er du sikker på, at du vil kassere dine ændringer?
     discard_draft: Kassér kladde
+    task_list: Tjekliste
   cover_photo_form:
     heading: Nyt forsidefoto
     upload_link: Upload er nyt forsidefoto
@@ -1412,6 +1404,10 @@ da:
       leave_group: Forlad gruppe
       deactivate_group: Deaktiver gruppe
       subscription_status: Abonnementsstatus
+      export_data_as_xlsx: Eksporter alle gruppedata som XLSX
+      export_data_as_csv_zip: Eksporter alle gruppedata som CSV (zip)
+      export_members_as_csv: Eksporter medlemmer som CSV
+      export_polls_as_csv: Eksporter afstemninger som CSV
     volume:
       loud: Email ved enhver aktivitet.
       loud_aria_description: Din notifikations volume er sat til høj. Du vil modtage email ved enhver aktivitet i denne gruppe.
@@ -1445,6 +1441,17 @@ da:
     as_csv: Åbn det i et regneark
     as_html: Åbn den i en browser
     as_json: Vær vært for denne gruppe på min egen server
+    members_csv: Gennemgå gruppemedlemmer i et regneark
+    members_csv_description: Sender en samlet CSV via e-mail med medlemsnavne, e-mails, roller, titler, delegeringsstatus og stemmevægte
+    polls_csv: Gennemgå afstemninger og beslutninger i et regneark
+    polls_csv_description: Sender en samlet CSV via e-mail med afstemninger, deltagertal, indstillinger, konklusioner og links
+    as_xlsx: Åbn alle gruppedata i én regnearksfil
+    as_xlsx_description: Sender en samlet XLSX-fil (.xlsx) via e-mail med én fane pr. tabel (grupper, medlemskaber, diskussioner, kommentarer, afstemninger, holdninger og konklusioner)
+    as_csv_zip: Åbn alle gruppedata som separate CSV-filer
+    as_csv_zip_description: Sender en zip-fil via e-mail med én CSV pr. tabel uden grænser for cellelængde i regneark
+    as_html_description: Sender et læsbart HTML-arkiv via e-mail over din gruppes diskussioner og afstemninger
+    as_json_description: Sender en JSON-sikkerhedskopi via e-mail til at flytte din gruppe til en anden Loomio-server
+    manual_link_suffix: om at eksportere dine data i brugervejledningen
   description_card:
     title: Gruppe beskrivelse
     placeholder: Gruppeadministratorer kan bruge dette område til at beskrive gruppens formål, så alle ved hvorfor de er her.
@@ -2246,6 +2253,8 @@ da:
     pct_of_vote_weight_cast: "% af afgivet stemmevægt"
     pct_of_assigned_vote_weight: "% af tildelt stemmevægt"
     reuse_voting_options_and_settings: Med skabeloner kan alle i din gruppe genbruge stemmemuligheder, forklaringer og indstillinger. Gennemgå eksempelindholdet, før du gemmer, og vælg så skabelonen, når du starter en ny afstemning
+    export_xlsx: Eksporter resultater (XLSX)
+    export_csv: Eksporter resultater (CSV)
   poll_common_attachment_form:
     label: Vedhæftede filer
   poll_common_add_option:
@@ -3450,13 +3459,13 @@ da:
     people: Personer
     recently_online: Online for nylig
     recently_online_count: "{count} online for nylig"
-    your_tasks: Dine opgaver
     tasks_todo_count: "{count} skal gøres"
     bookmarks_saved_count: "{count} gemte"
     search_people: Søg efter personer
     direct_thread: Direkte tråd
     view_profile: Se profil
     no_people_found: Ingen personer fundet
+    your_tasks: Dine tjeklister
   group_settings_panel:
     subtitle: Gruppeindstillinger
     group_administration: Gruppeadministration
@@ -3480,9 +3489,9 @@ da:
     privacy_description: Styr, hvem der kan se gruppen, og hvordan folk bliver medlemmer
     permissions_description: Vælg, hvad medlemmer og admins kan gøre i denne gruppe
     features: Funktioner
-    features_description: Slå valgfrie gruppefunktioner som Kalender og Opgaver til eller fra
     calendar_feature_description: Vis gruppekalenderen og eksterne kalenderfeeds
-    tasks_feature_description: Vis gruppens opgavefane til at holde styr på opgaver
+    features_description: Slå valgfrie gruppefunktioner som Kalender og Tjeklister til eller fra
+    tasks_feature_description: Vis gruppens tjeklistefane til at følge tjeklistepunkter
   pagination:
     page_of: Side {page} af {total}
     previous_page: Forrige side

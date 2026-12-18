@@ -9,7 +9,7 @@ group_privacy: closed
 membership_granted_upon: invitation
 cover_photo: config/demo_groups/assets/housing-cover.png
 logo: config/demo_groups/assets/housing-logo.jpg
-facilitator: elena
+facilitator: jo
 
 tags:
   - Start here
@@ -19,70 +19,70 @@ tags:
   - Council reports
 
 people:
-  - key: elena
-    name: Elena Alvarez
-    username: elena_glenwood
-    email: elena@glenwoodlofts.example
+  - key: jo
+    name: Jo Callaghan
+    username: jo_glenwood
+    email: jo@glenwoodlofts.example
     title: Board President · Unit 6A
-    avatar: vue/tests/playwright/assets/avatars/alex-morgan.png
-  - key: david
-    name: David Chen
-    username: david_glenwood
-    email: david@glenwoodlofts.example
+    avatar: config/demo_groups/assets/all-hands-avatar-jo.png
+  - key: ryan
+    name: Ryan Tane
+    username: ryan_glenwood
+    email: ryan@glenwoodlofts.example
     title: Treasurer · Unit 3B
-    avatar: vue/tests/playwright/assets/avatars/jamie-chen.png
+    avatar: config/demo_groups/assets/all-hands-avatar-ryan.png
   - key: priya
     name: Priya Nair
     username: priya_glenwood
     email: priya@glenwoodlofts.example
     title: Secretary · Unit 4B
-    avatar: vue/tests/playwright/assets/avatars/samira-patel.png
-  - key: marcus
-    name: Marcus Reid
-    username: marcus_glenwood
-    email: marcus@glenwoodlofts.example
+    avatar: config/demo_groups/assets/all-hands-avatar-priya.png
+  - key: devon
+    name: Devon Okafor
+    username: devon_glenwood
+    email: devon@glenwoodlofts.example
     title: Council Member · Unit 2A
-    avatar: config/demo_groups/assets/avatar-01.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-devon.png
   - key: hannah
     name: Hannah Brooks
     username: hannah_glenwood
     email: hannah@glenwoodlofts.example
     title: Owner · Unit 3C
-    avatar: config/demo_groups/assets/avatar-03.jpg
-  - key: kenji
-    name: Kenji Sato
-    username: kenji_glenwood
-    email: kenji@glenwoodlofts.example
+    avatar: config/demo_groups/assets/all-hands-avatar-hannah.png
+  - key: sam
+    name: Sam Patel
+    username: sam_glenwood
+    email: sam@glenwoodlofts.example
     title: Owner · Unit 5A
-    avatar: config/demo_groups/assets/avatar-04.jpg
-  - key: sofia
-    name: Sofia Rossi
-    username: sofia_glenwood
-    email: sofia@glenwoodlofts.example
+    avatar: config/demo_groups/assets/all-hands-avatar-sam.png
+  - key: tessa
+    name: Tessa Korhonen
+    username: tessa_glenwood
+    email: tessa@glenwoodlofts.example
     title: Owner · Unit 1A
-    avatar: config/demo_groups/assets/avatar-05.jpg
-  - key: owen
-    name: Owen Walsh
-    username: owen_glenwood
-    email: owen@glenwoodlofts.example
+    avatar: config/demo_groups/assets/all-hands-avatar-tessa.png
+  - key: liam
+    name: Liam MacLeod
+    username: liam_glenwood
+    email: liam@glenwoodlofts.example
     title: Owner · Unit 4A
-    avatar: config/demo_groups/assets/avatar-06.jpg
-  - key: rachel
-    name: Rachel Kim
-    username: rachel_glenwood
-    email: rachel@glenwoodlofts.example
+    avatar: config/demo_groups/assets/all-hands-avatar-liam.png
+  - key: mei
+    name: Mei-Ling Zhou
+    username: mei_glenwood
+    email: mei@glenwoodlofts.example
     title: Owner · Unit 2C
-    avatar: config/demo_groups/assets/avatar-07.jpg
-  - key: tariq
-    name: Tariq Hassan
-    username: tariq_glenwood
-    email: tariq@glenwoodlofts.example
+    avatar: config/demo_groups/assets/all-hands-avatar-mei.png
+  - key: mateo
+    name: Mateo Silva
+    username: mateo_glenwood
+    email: mateo@glenwoodlofts.example
     title: Property Manager (External)
-    avatar: config/demo_groups/assets/avatar-08.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-mateo.png
 
 discussions:
   - key: start_here
-    actor: elena
+    actor: jo
     title: "Start here: Explore this HOA & Strata example group"
     tags: [Start here]
     description: |
@@ -102,7 +102,7 @@ discussions:
       3. **Bring in all owners** once the Board is comfortable—less tech-savvy owners can reply directly by email and click vote buttons right from their inbox.
 
   - key: annual_general_meeting
-    actor: elena
+    actor: jo
     title: Notice of AGM and Voting — Annual General Meeting
     tags: [AGM]
     files:
@@ -124,14 +124,14 @@ discussions:
       </ul>
 
   - key: courtyard_lighting_quote
-    actor: david
+    actor: ryan
     title: Approve quote for courtyard lighting & exterior touch-up
     tags: [Board motions, Maintenance]
     files:
       - config/demo_groups/assets/BrightPath-LED-Courtyard-Quote-2026.pdf
     description_format: html
     description: |
-      <p>Three courtyard pathway fixtures have failed and the west stairwell needs repainting before winter. @tariq_glenwood and I collected three quotes from licensed contractors so the Board can approve one between monthly meetings (BrightPath's itemized PDF quote is attached below).</p>
+      <p>Three courtyard pathway fixtures have failed and the west stairwell needs repainting before winter. @mateo_glenwood and I collected three quotes from licensed contractors so the Board can approve one between monthly meetings (BrightPath's itemized PDF quote is attached below).</p>
       <p><img src="demo-asset:config/demo_groups/assets/housing-courtyard-lighting.jpg" alt="Loomhouse Lofts brick courtyard walkway and overhead pathway lighting"></p>
       <table><thead><tr><th>Contractor</th><th>Scope</th><th>Quote</th><th>Availability</th></tr></thead><tbody>
       <tr><td><strong>BrightPath Electrical &amp; Paint</strong></td><td>Replace 6 LED fixtures + west stairwell repaint (2-yr warranty)</td><td>$6,450</td><td>Next week</td></tr>
@@ -141,7 +141,7 @@ discussions:
       <p>Funds are available in this year's <strong>Common Area Maintenance</strong> budget ($8,500 remaining). Once approved, @priya_glenwood will record the outcome in the monthly Board minutes.</p>
 
   - key: guest_parking_policy
-    actor: elena
+    actor: jo
     title: "Proposal: Update visitor parking & EV charger policy"
     tags: [Board motions]
     description: |
@@ -161,69 +161,69 @@ discussions:
       ### Completed this quarter
       - **Roof & gutter inspection:** Cleared west-wing downpipes and resealed two flashing joints ($1,150 from routine maintenance).
       - **Elevator service contract:** Renewed on a flat 2-year rate with a 4-hour emergency callout SLA.
-      - **Reserve study check-in:** @david_glenwood confirmed our 10-year reserve fund is 94% funded against schedule.
+      - **Reserve study check-in:** @ryan_glenwood confirmed our 10-year reserve fund is 94% funded against schedule.
 
       Use the Dot Vote below to show where you'd like the Council to focus quotes for next year.
 
 comments:
   - discussion: annual_general_meeting
     key: agm_reserve_q
-    actor: kenji
-    body: "@david_glenwood Thanks for attaching the full budget breakdown. Quick question on the +3% reserve contribution: does that keep us on track for the 2028 elevator modernization without needing a special levy?"
+    actor: sam
+    body: "@ryan_glenwood Thanks for attaching the full budget breakdown. Quick question on the +3% reserve contribution: does that keep us on track for the 2028 elevator modernization without needing a special levy?"
   - discussion: annual_general_meeting
-    actor: david
+    actor: ryan
     reply_to: agm_reserve_q
-    body: "@kenji_glenwood Yes—based on last year's reserve study, adding $1,000/yr now keeps our reserve balance ~$14,000 above the projected 2028 elevator cost, avoiding a special assessment."
+    body: "@sam_glenwood Yes—based on last year's reserve study, adding $1,000/yr now keeps our reserve balance ~$14,000 above the projected 2028 elevator cost, avoiding a special assessment."
     reactions:
-      - {person: kenji, emoji: "👍"}
+      - {person: sam, emoji: "👍"}
       - {person: hannah, emoji: "🙌"}
-      - {person: elena, emoji: "👍"}
+      - {person: jo, emoji: "👍"}
 
   - discussion: courtyard_lighting_quote
     key: lighting_q
     actor: priya
-    body: "@david_glenwood Thanks for lining up all three quotes. Does BrightPath's quote include disposing of the old fittings and matching the warm-white light temperature?"
+    body: "@ryan_glenwood Thanks for lining up all three quotes. Does BrightPath's quote include disposing of the old fittings and matching the warm-white light temperature?"
   - discussion: courtyard_lighting_quote
-    actor: david
+    actor: ryan
     reply_to: lighting_q
     body: "@priya_glenwood Yes—disposal is included (line 4 in the attached PDF) and they confirmed 2700K warm-white shielded LEDs so there's no glare into ground-floor bedrooms."
     reactions:
       - {person: priya, emoji: "👍"}
-      - {person: sofia, emoji: "❤️"}
+      - {person: tessa, emoji: "❤️"}
   - discussion: courtyard_lighting_quote
-    actor: tariq
+    actor: mateo
     body: "I've worked with BrightPath on two other buildings this year—their crew is tidy, insured, and they keep the courtyard walkway open during install."
     reactions:
-      - {person: elena, emoji: "👍"}
-      - {person: marcus, emoji: "👍"}
+      - {person: jo, emoji: "👍"}
+      - {person: devon, emoji: "👍"}
 
   - discussion: guest_parking_policy
-    actor: david
+    actor: ryan
     body: "The 48-hour visitor pass limit makes sense, and charging $0.25/kWh at the EV bays covers our common-area electricity bill cleanly without subsidizing charging from general levies."
   - discussion: guest_parking_policy
     key: accessibility_question
-    actor: sofia
-    body: "@elena_glenwood One watch-out: Unit 1A has a visiting nurse three mornings a week. Can we exempt Bay 1 (closest to the lift) for medical/carer visits without needing to register a pass every single time?"
+    actor: tessa
+    body: "@jo_glenwood One watch-out: Unit 1A has a visiting nurse three mornings a week. Can we exempt Bay 1 (closest to the lift) for medical/carer visits without needing to register a pass every single time?"
   - discussion: guest_parking_policy
-    actor: elena
+    actor: jo
     reply_to: accessibility_question
-    body: "@sofia_glenwood Great catch—thank you for flagging that. I'll update the proposal to reserve Bay 1 as a priority carer/accessibility visitor bay with a standing pass issued by @priya_glenwood."
+    body: "@tessa_glenwood Great catch—thank you for flagging that. I'll update the proposal to reserve Bay 1 as a priority carer/accessibility visitor bay with a standing pass issued by @priya_glenwood."
     reactions:
-      - {person: sofia, emoji: "❤️"}
+      - {person: tessa, emoji: "❤️"}
       - {person: priya, emoji: "👍"}
-      - {person: rachel, emoji: "💡"}
+      - {person: mei, emoji: "💡"}
 
   - discussion: council_report_priorities
     actor: hannah
     body: "Really appreciate these quarterly updates @priya_glenwood—much easier to follow than waiting for the AGM once a year."
     reactions:
       - {person: priya, emoji: "❤️"}
-      - {person: owen, emoji: "👍"}
+      - {person: liam, emoji: "👍"}
 
 polls:
   - key: next_board_meeting
     discussion: start_here
-    actor: elena
+    actor: jo
     poll_type: meeting
     title: "When works for our next monthly Board & Owners Q&A?"
     details: "Pick all times that work for you. Loomio adjusts automatically for each person's time zone."
@@ -235,16 +235,16 @@ polls:
       - {day_offset: 4, hour: 18}
       - {day_offset: 5, hour: 10}
     votes:
-      - {person: elena, scores: [2, 2, 1, 0], reason: "Tuesday or Wednesday evening works best for me."}
-      - {person: david, scores: [2, 1, 2, 1]}
+      - {person: jo, scores: [2, 2, 1, 0], reason: "Tuesday or Wednesday evening works best for me."}
+      - {person: ryan, scores: [2, 1, 2, 1]}
       - {person: priya, scores: [1, 2, 2, 2], reason: "Wednesday or Thursday evening preferred."}
-      - {person: marcus, scores: [2, 2, 0, 2], reason: "Can't make Thursday evening."}
+      - {person: devon, scores: [2, 2, 0, 2], reason: "Can't make Thursday evening."}
       - {person: hannah, scores: [2, 2, 1, 2], reason: "Weekday evenings or Saturday morning both work."}
-      - {person: kenji, scores: [1, 2, 2, 0], reason: "Wednesday or Thursday after 6pm works."}
-      - {person: sofia, scores: [2, 2, 2, 1], reason: "Any weekday evening is good for me."}
-      - {person: owen, scores: [0, 2, 2, 2], reason: "Tuesday is tough; Wednesday onward is clear."}
-      - {person: rachel, scores: [2, 2, 1, 1], reason: "Tuesday or Wednesday evening preferred."}
-      - {person: tariq, scores: [2, 2, 2, 0], reason: "Available any weekday evening; unavailable Saturday."}
+      - {person: sam, scores: [1, 2, 2, 0], reason: "Wednesday or Thursday after 6pm works."}
+      - {person: tessa, scores: [2, 2, 2, 1], reason: "Any weekday evening is good for me."}
+      - {person: liam, scores: [0, 2, 2, 2], reason: "Tuesday is tough; Wednesday onward is clear."}
+      - {person: mei, scores: [2, 2, 1, 1], reason: "Tuesday or Wednesday evening preferred."}
+      - {person: mateo, scores: [2, 2, 2, 0], reason: "Available any weekday evening; unavailable Saturday."}
 
   - key: agm_minutes
     discussion: annual_general_meeting
@@ -265,17 +265,17 @@ polls:
       - Total Votes Cast: 7 (Quorum reached: 70%)
       - Agree: 6 · Abstain: 1 · Disagree: 0
     votes:
-      - {person: elena, choice: agree, reason: "Accurate record of last year's meeting."}
-      - {person: david, choice: agree}
+      - {person: jo, choice: agree, reason: "Accurate record of last year's meeting."}
+      - {person: ryan, choice: agree}
       - {person: priya, choice: agree}
-      - {person: marcus, choice: agree}
+      - {person: devon, choice: agree}
       - {person: hannah, choice: agree}
-      - {person: kenji, choice: agree, reason: "All motions recorded accurately."}
-      - {person: owen, choice: abstain, reason: "Moved in after last year's AGM, so abstaining on the minutes."}
+      - {person: sam, choice: agree, reason: "All motions recorded accurately."}
+      - {person: liam, choice: abstain, reason: "Moved in after last year's AGM, so abstaining on the minutes."}
 
   - key: agm_accounts
     discussion: annual_general_meeting
-    actor: david
+    actor: ryan
     poll_type: proposal
     title: "2. Consideration of Statement of Accounts"
     details: |
@@ -292,17 +292,17 @@ polls:
       - Total Votes Cast: 7 (Quorum reached: 70%)
       - Agree: 7 · Abstain: 0 · Disagree: 0
     votes:
-      - {person: david, choice: agree, reason: "Reconciled against bank statements and audit review."}
-      - {person: elena, choice: agree}
+      - {person: ryan, choice: agree, reason: "Reconciled against bank statements and audit review."}
+      - {person: jo, choice: agree}
       - {person: priya, choice: agree}
-      - {person: marcus, choice: agree}
+      - {person: devon, choice: agree}
       - {person: hannah, choice: agree, reason: "Thanks for the clear breakdown."}
-      - {person: kenji, choice: agree}
-      - {person: sofia, choice: agree}
+      - {person: sam, choice: agree}
+      - {person: tessa, choice: agree}
 
   - key: agm_insurance
     discussion: annual_general_meeting
-    actor: elena
+    actor: jo
     poll_type: proposal
     title: "3. Building Insurance Renewal"
     details: |
@@ -319,16 +319,16 @@ polls:
       - Total Votes Cast: 6 (Quorum reached: 60%)
       - Agree: 6 · Abstain: 0 · Disagree: 0
     votes:
-      - {person: elena, choice: agree, reason: "Best coverage-to-premium ratio across 3 broker quotes."}
-      - {person: david, choice: agree, reason: "Within the 2026 insurance budget line."}
+      - {person: jo, choice: agree, reason: "Best coverage-to-premium ratio across 3 broker quotes."}
+      - {person: ryan, choice: agree, reason: "Within the 2026 insurance budget line."}
       - {person: priya, choice: agree}
-      - {person: marcus, choice: agree, reason: "Full replacement value verified."}
-      - {person: rachel, choice: agree}
-      - {person: owen, choice: agree}
+      - {person: devon, choice: agree, reason: "Full replacement value verified."}
+      - {person: mei, choice: agree}
+      - {person: liam, choice: agree}
 
   - key: agm_council_size
     discussion: annual_general_meeting
-    actor: elena
+    actor: jo
     poll_type: proposal
     title: "4. Number of Council of Owners Positions"
     details: |
@@ -345,12 +345,12 @@ polls:
       - Total Votes Cast: 6 (Quorum reached: 60%)
       - Agree: 6 · Abstain: 0 · Disagree: 0
     votes:
-      - {person: elena, choice: agree, reason: "Five seats keeps workload manageable across officers."}
-      - {person: david, choice: agree}
+      - {person: jo, choice: agree, reason: "Five seats keeps workload manageable across officers."}
+      - {person: ryan, choice: agree}
       - {person: priya, choice: agree}
-      - {person: marcus, choice: agree, reason: "Good balance for a 32-unit building."}
+      - {person: devon, choice: agree, reason: "Good balance for a 32-unit building."}
       - {person: hannah, choice: agree}
-      - {person: kenji, choice: agree}
+      - {person: sam, choice: agree}
 
   - key: agm_council_nominations
     discussion: annual_general_meeting
@@ -360,22 +360,22 @@ polls:
     details: "Select up to 5 nominees for the 2026–2027 Council of Owners. Final nominations will also be taken at the live AGM."
     choice_count_max: 5
     options:
-      - "Elena Alvarez (Unit 6A — Incumbent President)"
-      - "David Chen (Unit 3B — Incumbent Treasurer)"
+      - "Jo Callaghan (Unit 6A — Incumbent President)"
+      - "Ryan Tane (Unit 3B — Incumbent Treasurer)"
       - "Priya Nair (Unit 4B — Incumbent Secretary)"
-      - "Marcus Reid (Unit 2A — Maintenance Liaison)"
+      - "Devon Okafor (Unit 2A — Maintenance Liaison)"
       - "Hannah Brooks (Unit 3C — New Nominee)"
-      - "Kenji Sato (Unit 5A — New Nominee)"
+      - "Sam Patel (Unit 5A — New Nominee)"
     closing_in_days: 7
     votes:
-      - {person: elena, choice: {"Elena Alvarez (Unit 6A — Incumbent President)": 1, "David Chen (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Marcus Reid (Unit 2A — Maintenance Liaison)": 1, "Hannah Brooks (Unit 3C — New Nominee)": 1}, reason: "Excited to welcome Hannah onto the Council."}
-      - {person: david, choice: {"Elena Alvarez (Unit 6A — Incumbent President)": 1, "David Chen (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Marcus Reid (Unit 2A — Maintenance Liaison)": 1, "Kenji Sato (Unit 5A — New Nominee)": 1}, reason: "Strong mix of continuity and fresh perspective."}
-      - {person: priya, choice: {"Elena Alvarez (Unit 6A — Incumbent President)": 1, "David Chen (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Hannah Brooks (Unit 3C — New Nominee)": 1, "Kenji Sato (Unit 5A — New Nominee)": 1}}
-      - {person: sofia, choice: {"Elena Alvarez (Unit 6A — Incumbent President)": 1, "David Chen (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Marcus Reid (Unit 2A — Maintenance Liaison)": 1, "Hannah Brooks (Unit 3C — New Nominee)": 1}}
+      - {person: jo, choice: {"Jo Callaghan (Unit 6A — Incumbent President)": 1, "Ryan Tane (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Devon Okafor (Unit 2A — Maintenance Liaison)": 1, "Hannah Brooks (Unit 3C — New Nominee)": 1}, reason: "Excited to welcome Hannah onto the Council."}
+      - {person: ryan, choice: {"Jo Callaghan (Unit 6A — Incumbent President)": 1, "Ryan Tane (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Devon Okafor (Unit 2A — Maintenance Liaison)": 1, "Sam Patel (Unit 5A — New Nominee)": 1}, reason: "Strong mix of continuity and fresh perspective."}
+      - {person: priya, choice: {"Jo Callaghan (Unit 6A — Incumbent President)": 1, "Ryan Tane (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Hannah Brooks (Unit 3C — New Nominee)": 1, "Sam Patel (Unit 5A — New Nominee)": 1}}
+      - {person: tessa, choice: {"Jo Callaghan (Unit 6A — Incumbent President)": 1, "Ryan Tane (Unit 3B — Incumbent Treasurer)": 1, "Priya Nair (Unit 4B — Incumbent Secretary)": 1, "Devon Okafor (Unit 2A — Maintenance Liaison)": 1, "Hannah Brooks (Unit 3C — New Nominee)": 1}}
 
   - key: agm_admin_budget
     discussion: annual_general_meeting
-    actor: david
+    actor: ryan
     poll_type: proposal
     title: "6. Budget of Estimated Expenditure — Administrative Fund"
     details: |
@@ -387,14 +387,14 @@ polls:
     hide_results: until_closed
     closing_in_days: 7
     votes:
-      - {person: david, choice: agree, reason: "Covers 3.6% insurance renewal increase and routine courtyard upkeep."}
-      - {person: elena, choice: agree, reason: "Sensible, transparent operating budget."}
+      - {person: ryan, choice: agree, reason: "Covers 3.6% insurance renewal increase and routine courtyard upkeep."}
+      - {person: jo, choice: agree, reason: "Sensible, transparent operating budget."}
       - {person: priya, choice: agree}
-      - {person: kenji, choice: agree}
+      - {person: sam, choice: agree}
 
   - key: agm_admin_levies
     discussion: annual_general_meeting
-    actor: david
+    actor: ryan
     poll_type: proposal
     title: "7. Determination of Levies — Administrative Fund"
     details: |
@@ -405,14 +405,14 @@ polls:
     quorum_pct: 50
     closing_in_days: 7
     votes:
-      - {person: david, choice: agree, reason: "Matches the adopted operating budget."}
-      - {person: elena, choice: agree}
+      - {person: ryan, choice: agree, reason: "Matches the adopted operating budget."}
+      - {person: jo, choice: agree}
       - {person: hannah, choice: agree, reason: "Averages +$14/month per unit—very reasonable."}
-      - {person: marcus, choice: agree}
+      - {person: devon, choice: agree}
 
   - key: agm_reserve_levies
     discussion: annual_general_meeting
-    actor: david
+    actor: ryan
     poll_type: proposal
     title: "8. Determination of Levies — Reserve Fund (+3%)"
     details: |
@@ -423,14 +423,14 @@ polls:
     quorum_pct: 50
     closing_in_days: 7
     votes:
-      - {person: david, choice: agree, reason: "Keeps us ahead of the 2028 elevator modernization without a special levy."}
-      - {person: kenji, choice: agree, reason: "Much prefer steady reserve funding over surprise assessments."}
-      - {person: elena, choice: agree}
-      - {person: rachel, choice: agree, reason: "Smart long-term planning."}
+      - {person: ryan, choice: agree, reason: "Keeps us ahead of the 2028 elevator modernization without a special levy."}
+      - {person: sam, choice: agree, reason: "Much prefer steady reserve funding over surprise assessments."}
+      - {person: jo, choice: agree}
+      - {person: mei, choice: agree, reason: "Smart long-term planning."}
 
   - key: approve_lighting_quote
     discussion: courtyard_lighting_quote
-    actor: david
+    actor: ryan
     poll_type: proposal
     title: "Motion: Approve BrightPath Electrical & Paint quote ($6,450)"
     details: "Approve $6,450 from the Common Area Maintenance budget for BrightPath to replace 6 LED courtyard fixtures and repaint the west stairwell (see attached PDF quote)."
@@ -438,15 +438,15 @@ polls:
     quorum_pct: 50
     closing_in_days: 4
     votes:
-      - {person: david, choice: agree, reason: "Best combined price, 2-year warranty, and available next week."}
-      - {person: elena, choice: agree, reason: "Let's get this done before winter."}
+      - {person: ryan, choice: agree, reason: "Best combined price, 2-year warranty, and available next week."}
+      - {person: jo, choice: agree, reason: "Let's get this done before winter."}
       - {person: priya, choice: agree, reason: "Warm-white 2700K fixtures and old-fitting disposal confirmed."}
-      - {person: marcus, choice: agree, reason: "BrightPath's warranty beats the other two quotes."}
-      - {person: sofia, choice: agree, reason: "Thank you for making sure the lights are shielded!"}
+      - {person: devon, choice: agree, reason: "BrightPath's warranty beats the other two quotes."}
+      - {person: tessa, choice: agree, reason: "Thank you for making sure the lights are shielded!"}
 
   - key: parking_policy_vote
     discussion: guest_parking_policy
-    actor: elena
+    actor: jo
     poll_type: proposal
     title: "Adopt updated Visitor Parking & EV Charger Policy"
     details: "Visitor bays 1–4 are limited to 48-hour passes for guests and tradespeople; EV bays 5–6 are metered at $0.25/kWh with a 4-hour daytime cap."
@@ -454,12 +454,12 @@ polls:
     options: [agree, abstain, disagree]
     closing_in_days: 5
     votes:
-      - {person: elena, choice: agree, reason: "Keeps visitor bays available for actual guests and covers EV power costs."}
-      - {person: david, choice: agree, reason: "Metering at $0.25/kWh is fair to non-EV owners."}
-      - {person: sofia, choice: disagree, reason: "Bay 1 needs an exemption for visiting nurses and carers without having to register a 48-hour pass every visit."}
-      - {person: rachel, choice: agree, reason: "Much needed—tradespeople couldn't park last week."}
+      - {person: jo, choice: agree, reason: "Keeps visitor bays available for actual guests and covers EV power costs."}
+      - {person: ryan, choice: agree, reason: "Metering at $0.25/kWh is fair to non-EV owners."}
+      - {person: tessa, choice: disagree, reason: "Bay 1 needs an exemption for visiting nurses and carers without having to register a 48-hour pass every visit."}
+      - {person: mei, choice: agree, reason: "Much needed—tradespeople couldn't park last week."}
     vote_changes:
-      - {person: sofia, choice: agree, reason: "Standing carer pass for Bay 1 solves my concern completely—thank you @elena_glenwood!"}
+      - {person: tessa, choice: agree, reason: "Standing carer pass for Bay 1 solves my concern completely—thank you Jo!"}
 
   - key: building_priorities_dot_vote
     discussion: council_report_priorities
@@ -475,31 +475,31 @@ polls:
       - "Solar panels for common-area electricity"
     closing_in_days: 10
     votes:
-      - {person: elena, choice: {"Lobby intercom upgrade (smartphone entry)": 3, "Solar panels for common-area electricity": 3}, reason: "Both reduce ongoing costs and package theft."}
-      - {person: david, choice: {"Solar panels for common-area electricity": 4, "Lobby intercom upgrade (smartphone entry)": 2}, reason: "Solar pays back in ~4.5 years on common-area power."}
+      - {person: jo, choice: {"Lobby intercom upgrade (smartphone entry)": 3, "Solar panels for common-area electricity": 3}, reason: "Both reduce ongoing costs and package theft."}
+      - {person: ryan, choice: {"Solar panels for common-area electricity": 4, "Lobby intercom upgrade (smartphone entry)": 2}, reason: "Solar pays back in ~4.5 years on common-area power."}
       - {person: priya, choice: {"Secure basement bicycle storage & e-bike rack": 3, "Courtyard native planting & seating refresh": 3}, reason: "Bikes are currently overflowing in the stairwell."}
-      - {person: marcus, choice: {"Secure basement bicycle storage & e-bike rack": 4, "Solar panels for common-area electricity": 2}, reason: "We need safe e-bike racks."}
+      - {person: devon, choice: {"Secure basement bicycle storage & e-bike rack": 4, "Solar panels for common-area electricity": 2}, reason: "We need safe e-bike racks."}
       - {person: hannah, choice: {"Courtyard native planting & seating refresh": 4, "Lobby intercom upgrade (smartphone entry)": 2}, reason: "The courtyard is our shared front yard."}
-      - {person: kenji, choice: {"Solar panels for common-area electricity": 3, "Lobby intercom upgrade (smartphone entry)": 3}, reason: "Intercom upgrade is long overdue."}
+      - {person: sam, choice: {"Solar panels for common-area electricity": 3, "Lobby intercom upgrade (smartphone entry)": 3}, reason: "Intercom upgrade is long overdue."}
 
 poll_comments:
   - key: parking_amendment_reply
     poll: parking_policy_vote
-    parent_vote_by: sofia
-    actor: elena
-    body: "@sofia_glenwood Updated the proposal wording to reserve Bay 1 as a priority carer/accessibility bay with a standing pass. Does that resolve your concern?"
+    parent_vote_by: tessa
+    actor: jo
+    body: "@tessa_glenwood Updated the proposal wording to reserve Bay 1 as a priority carer/accessibility bay with a standing pass. Does that resolve your concern?"
   - key: parking_confirm_reply
     poll: parking_policy_vote
     reply_to: parking_amendment_reply
-    actor: sofia
-    body: "@elena_glenwood Yes, that's perfect—updating my vote to Agree now."
+    actor: tessa
+    body: "@jo_glenwood Yes, that's perfect—updating my vote to Agree now."
 
 notifications:
   - discussion: annual_general_meeting
-    actor: elena
+    actor: jo
     kind: new_discussion
   - poll: approve_lighting_quote
-    actor: david
+    actor: ryan
     kind: poll_reminder
   - poll: building_priorities_dot_vote
     actor: priya

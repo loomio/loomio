@@ -1,36 +1,36 @@
 ---
 title: Meldingen
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 5de01035ee400e9b
   two-ways-to-begin: e38ae226fddb8132
-  notifications-in-loomio: 7b3115a73391c1bd
+  notifications-in-loomio: 289ee72f2e675528
   catch-up: faa38ec0864b9716
-  choose-your-catch-up-schedule: a2141cc94933ff09
+  choose-your-catch-up-schedule: ecc323a684a4844f
   mark-a-catch-up-as-read: 722aec8213ff8343
   group-and-thread-notification-settings: 7b23a3ee90b26398
-  group-notification-settings: 842763032486eeb8
-  thread-notification-settings: d6f5ae132d60f1fa
+  group-notification-settings: c1bdd21772be5ac1
+  thread-notification-settings: c413557e4b7f2cfd
   email-delivery: 824ecddcb703d344
   enable-mobile-notifications-with-web-push: 0cf73e757e13b3ff
-  turn-off-external-notifications: 8c2c0e5f9f1abf12
+  turn-off-external-notifications: 9980c1683fca9102
 title_source: 788011833a5a0f22
 title_generated: a761d4ca3766cfd7
 ---
@@ -74,7 +74,7 @@ Deze standaardinstellingen gelden wanneer je lid wordt van een groep. Threads ne
 
 Selecteer het belpictogram rechtsboven om je meldingen in Loomio te openen. Het getal op het pictogram geeft aan hoeveel ongelezen meldingen je hebt.
 
-![](in_app_notifications.png)
+![Het meldingenmenu geopend via het belpictogram in de bovenste balk](in_app_notifications.png)
 
 Selecteer een melding om de bijbehorende discussie of peiling te openen.
 
@@ -100,8 +100,6 @@ Open **Gebruikersinstellingen** door je naam in de zijbalk te selecteren en sele
 
 Via de link **Uitschrijven** in een samenvattingsmail kun je samenvattingsmails aanpassen of stopzetten zonder in te loggen. Log in op Loomio om de volledige pagina **Melding instellingen** te openen.
 
-![Meldingsinstellingen in het gebruikersmenu](sidebar_notification_settings.png)
-
 Nieuwe accounts beginnen met een dagelijkse samenvattingsmail. Je kunt kiezen uit:
 
 - **Nooit** om de samenvattingsmail uit te schakelen
@@ -111,7 +109,7 @@ Nieuwe accounts beginnen met een dagelijkse samenvattingsmail. Je kunt kiezen ui
 
 Loomio verstuurt de samenvattingsmail 's ochtends volgens de tijdzone in je profiel.
 
-![Instelling voor het verzendschema van de samenvattingsmail](digest_email_setting.png)
+![Meldingsinstellingen met het keuzemenu voor het verzendschema van de samenvattingsmail en e-mailinstellingen per groep](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Zo wijzig je de meldingsinstelling voor een groep:
 1. Open de groepspagina.
 2. Open **Instellingen** en selecteer **Melding instellingen**.
 
-![Meldingsinstellingen op een groepspagina](group_notifications.png)
-
 Kies **Alleen inhalen**, **Wanneer je een melding krijgt** of **Alle activiteiten**. Als je samenvattingsmail is ingesteld op **Nooit**, wordt **Alleen inhalen** vervangen door **Geen e-mailupdates** of **Geen push-updates**.
 
 Selecteer **Toepassen op alle groepen** om dezelfde instelling voor al je groepen te gebruiken.
@@ -153,8 +149,6 @@ Selecteer **Toepassen op alle groepen** om dezelfde instelling voor al je groepe
 Open de meldingsinstellingen in de zijbalk van een thread om de instellingen voor die afzonderlijke thread te wijzigen.
 
 ![De bediening voor meldingen in een thread](thread_subscribe.png)
-
-![Meldingsinstellingen voor threads](thread_notifications.png)
 
 De meldingsinstellingen voor threads bieden dezelfde keuzes: **Alleen inhalen**, **Wanneer je een melding krijgt** en **Alle activiteiten**. Een instelling voor een thread vervangt de groepsinstelling voor die thread.
 
@@ -204,7 +198,3 @@ Zodra push in ten minste één browser is ingeschakeld, kun je in de meldingsfor
 ## Schakel externe meldingen uit
 
 Open **Gebruikersinstellingen → Melding instellingen** om e-mail- en pushmeldingen over activiteit in groepen en threads te stoppen. Stel de samenvattingsmail in op **Nooit** en kies vervolgens **Geen e-mailupdates** en **Geen push-updates**. Meldingen en activiteit blijven beschikbaar wanneer je Loomio opent.
-
-![Stel de samenvattingsmail in op Nooit](turn_off_all_emails_1.png)
-
-![Schakel updates voor groepen uit](turn_off_all_emails_2.png)

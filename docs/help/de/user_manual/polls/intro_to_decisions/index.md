@@ -1,10 +1,10 @@
 ---
 title: Vorschläge und Umfragen
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 0c37c35bf6ee9ca8
   find-the-right-help: 513e91eade2811b1
@@ -27,14 +27,14 @@ generated:
   polls: 854ea55dcc25d285
   start-a-proposal-or-poll: 37ba841d9df62ed8
   choose-whether-to-use-a-discussion: 2ce230d967414070
-  in-a-discussion: 4029e2480243b39f
-  without-a-discussion: f6581dd6272f664e
+  in-a-discussion: fcf38b4025abd6e0
+  without-a-discussion: 9527eb02f4717a81
   what-happens-next: f5f4c3be874ef3d1
   1-create-it: 071ae177fa0a21dd
   2-voting-opens: f03fa2c7e1bfaf8f
   3-people-vote: 3beb5e2356c31326
   4-it-closes: 38da220497b127a6
-  5-share-an-outcome: 678dc40e27b740f6
+  5-share-an-outcome: 517b97775f6337f3
 title_source: d45b4ba3cb7a27cb
 title_generated: 06a783699efefdc4
 needs_review:
@@ -109,7 +109,7 @@ Starte eine eigenständige Abstimmung, wenn die Diskussion bereits an anderer St
 
 Öffne die Diskussion, scrolle zum Antwortbereich, wähle **Jetzt abstimmen** und wähle eine Vorlage.
 
-![](process_run.png)
+![Bereich „Jetzt abstimmen“ in einer Diskussion mit Vorlagen für Vorschläge und Abstimmungen](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -117,7 +117,7 @@ Starte eine eigenständige Abstimmung, wenn die Diskussion bereits an anderer St
 
 Öffne den Tab **Abstimmungen** auf der Gruppenseite, wähle **Neue Abstimmung** und wähle eine Vorlage.
 
-![](standalone_poll.png)
+![Tab „Abstimmungen“ des All Hands Sailing Club mit hervorgehobener Schaltfläche „Neue Abstimmung“](standalone_poll.png)
 
 Wenn du gleichzeitig eine Diskussion und eine Abstimmung erstellst, nur damit Menschen ihre Stimme abgeben können, vermeide doppelte Benachrichtigungen. Starte die Diskussion ohne Benachrichtigung und nutze die Einladung zur Abstimmung, oder führe die Abstimmung ohne Diskussion durch.
 
@@ -159,12 +159,8 @@ Die Abstimmung wird automatisch zum festgelegten Endzeitpunkt beendet. Ein Threa
 
 ### 5. Teile ein Fazit
 
-Wenn die Abstimmung beendet ist, bittet Loomio die Thread-Admins, ein Fazit zu teilen.
-
-![Die Aufforderung, nach dem Ende eines Vorschlags ein Fazit einzugeben](outcome_prompt.png)
-
-Das Fazit beschreibt, was entschieden wurde und was als Nächstes geschieht. Es erscheint über dem Ergebnis und ist damit das Erste, was die Teilnehmenden lesen. Wenn du es veröffentlichst, kannst du die Teilnehmenden benachrichtigen. Sie erhalten eine E-Mail mit dem Ergebnis und dem Fazit.
+Wenn die Abstimmung beendet ist, bittet Loomio die Thread-Admins, ein Fazit zu teilen. Das Fazit beschreibt, was entschieden wurde und was als Nächstes geschieht. Es erscheint über dem Ergebnis und ist damit das Erste, was die Teilnehmenden lesen. Wenn du es veröffentlichst, kannst du die Teilnehmenden benachrichtigen. Sie erhalten eine E-Mail mit dem Ergebnis und dem Fazit.
 
 Du kannst auch ein **Prüfungsdatum** festlegen. An diesem Tag erinnert dich Loomio daran, die Entscheidung zu überprüfen.
 
-![Ein veröffentlichtes Fazit mit einem Prüfungsdatum](outcome_published.png)
+![Ein veröffentlichtes Fazit für das Winter Safety and Racing Protocol mit einem Prüfungsdatum](outcome_published.png)

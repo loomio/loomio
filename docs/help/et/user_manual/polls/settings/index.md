@@ -2,56 +2,56 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
   who-can-vote: c9cb72fec8cea6aa
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
   save-as-template: 2ddaebfb13ea40e4
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
 generated:
   introduction: 0cdc9e453444ccfb
   setting-up-a-proposal-or-poll: 6d1e1356bdde702f
-  proposal-and-poll-templates: 445ff425e494e5e6
+  proposal-and-poll-templates: 5c8e19f329fab2b9
   add-content: d5c143f5f12aae31
-  voting-options: e256e733f82760c5
-  edit-voting-options: 6cd43c17e435fd20
+  voting-options: fe953a03bf4186a2
+  edit-voting-options: 5f11d3d4d4554a9e
   opening-time: c6ad21b417f6d0c4
   who-can-vote: 2c0470567cc4e14e
-  more-settings: 5640638961c4f05c
+  more-settings: 5a039f189ba87f89
   reminder: dde7fe49d31b68ac
   anonymous-voting: 1ce10c6f8620e520
-  vote-reason: f02c35e657772ab2
+  vote-reason: 027c1bb6760c9fc3
   hide-results: 10630087bb7f3fb4
   editing-settings-before-voting-opens: 97a323cc2e8a8379
-  managing-polls: c0009a9008503552
+  managing-polls: 3dda0cb1d0cf5ff2
   edit-poll: d9a88de571214f07
   save-as-template: 13ec96f1065aeba5
-  notification-history: f2655d17651338f2
+  notification-history: 1ed2574334acf08e
   export-poll: 1de3fde8c9394aa7
-  print: 975a2e3f6ffcb34b
-  delete: fa742ac291247719
+  print: 78d5427c2e4eda00
+  delete: ec6f6bd96c21e840
   save-bookmark: dd2ccfc9affffd34
 title: Seaded
 title_source: 74a883a037bc227f
 title_generated: 2c87d10e4889a9bb
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -70,8 +70,6 @@ Seadista, kuidas ettepanek või hääletus toimib, kes saab hääletada ja kuida
 ### Ettepaneku ja hääletuse mallid
 
 Vali ettepaneku või hääletuse mall, mida soovid kasutada.
-
-![](proposal_templates.png)
 
 ![Ettepaneku vorm alates pealkirjast ja üksikasjadest kuni hääletusvalikute, kestuse, hääletamisõiguse ja kokkupandud paneelini Rohkem seadeid](proposal_new.png)
 
@@ -98,8 +96,6 @@ Iga mall pakub vaikimisi hääletusvalikuid. Olenevalt mallist saad valikuid muu
 - Lohista pidet, et muuta hääletusvalikute järjekorda.
 - Vali **Lisa valik**, et lisada uus hääletusvalik, kui mall lubab kohandatud valikuid.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Hääletusvalikute muutmine
@@ -111,7 +107,7 @@ Vali hääletusvaliku kõrval olev pliiatsiikoon, et seda muuta:
 - **Tähendus:** Lause, mis selgitab, mida selle valiku tegemine tähendab.
 - **Põhjenduse küsimus:** Küsimus, mis suunab hääletajaid oma valikut selgitama.
 
-![](proposal_edit_option.png)
+![Hääletusvaliku muutmise dialoog, kus on näha väljad Valiku nimi, Ikoon, Tähendus ja Põhjenduse küsimus](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -141,9 +137,9 @@ Pärast **Ainult valitud inimesed** hääletuse alustamist avaneb **Halda hääl
 
 ## Rohkem seadeid
 
-Ava **Rohkem seadeid**, et seadistada meeldetuletusi, anonüümset hääletamist, hääle põhjendusi, tulemuste nähtavust, [kvoorumit](/en/user_manual/polls/quorum/), [kaalutud hääletamist](/en/user_manual/polls/weighted_voting/) ja valikut **Kuva valikud juhuslikus järjekorras** (saadaval Valik-, Hindamine-, Jagamine- ja Järjestamine-hääletustel, et vähendada järjekorrast tulenevat kallutatust).
+Ava **Rohkem seadeid**, et seadistada meeldetuletusi, anonüümset hääletamist, hääle põhjendusi, tulemuste nähtavust, [kvoorumit](/en/user_manual/polls/quorum/), [kaalutud hääletamist](/en/user_manual/polls/weighted_voting/) ja valikut **Näita valikuid juhuslikus järjekorras** (saadaval Valik-, Hindamine-, Jagamine- ja Järjestamine-hääletustel, et vähendada järjekorrast tulenevat kallutatust).
 
-![](settings_advanced.png)
+![Laiendatud paneel Rohkem seadeid, kus on näha meeldetuletused, anonüümne hääletamine, hääle põhjendused, tulemuste nähtavus, kvoorum ja kaalutud hääletamine](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -178,14 +174,12 @@ Vaata [Anonüümne hääletamine](/en/user_manual/polls/anonymous_voting), kuida
 Suuna hääletajaid selgitama, miks nad just nii hääletasid. Saadaolevad seaded sõltuvad mallist:
 
 - **Valikuline:** Hääletajad saavad ise valida, kas lisada hääle põhjendus.
-- **Nõutav vastu või blokeerin puhul:** Hääletajad peavad lisama põhjenduse, kui nad valivad Vastu või Blokeerin ikooniga valiku.
-- **Nõutav blokeerin puhul:** Hääletajad peavad lisama põhjenduse, kui nad valivad Blokeerin ikooniga valiku.
+- **Kohustuslik „Vastu“ või „Blokeerin“ korral:** Hääletajad peavad lisama põhjenduse, kui nad valivad Vastu või Blokeerin ikooniga valiku.
+- **Kohustuslik „Blokeerin“ korral:** Hääletajad peavad lisama põhjenduse, kui nad valivad Blokeerin ikooniga valiku.
 - **Nõutav:** Iga hääletaja peab lisama põhjenduse.
 - **Keelatud:** Eemaldab hääle põhjenduse välja.
 
-![](vote_reason_options.png)
-
-Tingimuslikud seaded järgivad hääletusikooni, mitte valiku nime, seega kehtivad need ka siis, kui nimetad valiku Vastu ümber Vastuväiteks. Nõusoleku mall kasutab vaikimisi seadet **Nõutav vastu või blokeerin puhul**, konsensuse mall kasutab vaikimisi seadet **Nõutav blokeerin puhul** ning teised mallid kasutavad vaikimisi seadet **Valikuline**. Hääletuse autor saab seda seadet konkreetse hääletuse jaoks muuta.
+Tingimuslikud seaded järgivad hääletusikooni, mitte valiku nime, seega kehtivad need ka siis, kui nimetad valiku Vastu ümber Vastuväiteks. Nõusoleku mall kasutab vaikimisi seadet **Kohustuslik „Vastu“ või „Blokeerin“ korral**, konsensuse mall kasutab vaikimisi seadet **Kohustuslik „Blokeerin“ korral** ning teised mallid kasutavad vaikimisi seadet **Valikuline**. Hääletuse autor saab seda seadet konkreetse hääletuse jaoks muuta.
 
 **Piira põhjendus maksimaalselt 500 tähemärgiga:** Vaikimisi märgitud, et hoida hääle põhjendused lühikesed. Eemalda märge, et lubada pikemaid põhjendusi.
 
@@ -210,7 +204,7 @@ Enne hääletuse avamist saab igaüks, kellel on õigus hääletust muuta, muuta
 
 Ava kolme punktiga menüü hääletuse all paremas nurgas.
 
-![](proposal_edit.png)
+![Hääletuse kaart avatud kolme punktiga haldusmenüüga](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ Grupi administraatorid saavad malle salvestada. Liikmed saavad neid samuti salve
 
 **Teavituste ajalugu** näitab, keda teavitati ja kas iga teavitus on loetud.
 
-![](proposal_notification_history.png)
+![Teavituste ajaloo aken, mis näitab, keda hääletusest teavitati ja kas iga teavitus on loetud](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ Vali **Ekspordi**, et laadida hääletuse olek ja tulemused alla arvutustabeli (
 
 Ava lõime kolme punktiga menüü ja vali **Prindi**, et avada arutelu ja selle hääletuste prinditav HTML-vaade. Saad selle printida või salvestada PDF-ina avaldamiseks või arhiveerimiseks.
 
-![](proposal_print.png#width-80)
+![Prinditav HTML-aruanne arutelust ja selle hääletustulemustest](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Kustuta
 
 Vali **Kustuta** ja kinnita, et hääletus jäädavalt eemaldada. Kustutatud hääletusi ei saa taastada. Lõime jääb märge **Üksus eemaldatud**.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

@@ -1,28 +1,28 @@
 ---
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: 3f29bcafce2b8937
-  new-discussion: 7977aa855ed30746
+  new-discussion: 43ef889412db5902
   group: 42ebf45ee0385555
-  invite-and-notify: 13295baffd94855b
+  invite-and-notify: 5a28cf7ba77b0f15
   tags: 4e71f357d8106d65
   title: e004729f99b47526
   context: f7515566af446c1a
 title: Sākt diskusiju
 title_source: 7373febfac25054c
 title_generated: 3a3feb3cf24d9028
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,9 +41,9 @@ Savas grupas vai jebkuras apakšgrupas lapā izvēlies **Jauns pavediens**.
 
 Loomio parāda tavas grupas [diskusiju veidnes](/en/user_manual/discussions/templates/). Izvēlies veidni — vai **Tukša veidne** —, lai atvērtu diskusijas veidlapu.
 
-![Poga Jauns pavediens lapā Oatmilk Cooperative](new-discussion-button.png)
+![Poga Jauns pavediens lapā All Hands Sailing Club](new-discussion-button.png)
 
-![Diskusijas sākšanas veidlapa atkārtoti lietojamo pudeļu izmēģinājuma plānošanai](new-discussion-example.png)
+![Diskusijas sākšanas veidlapa Pavasara regates brīvprātīgo grafika un drošības plāna plānošanai](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -62,17 +62,9 @@ Lauks **Uzaicināt** nosaka, kuri saņems tūlītēju paziņojumu, kad sāksi di
 
 Grupas dalībnieki var redzēt diskusiju savā grupā pat tad, ja viņiem par to nepaziņo. Pievienojot grupas dalībnieku laukam **Uzaicināt**, viņam tiek nosūtīts paziņojums lietotnē Loomio un pa e-pastu.
 
-Izvēlies grupu, lai paziņotu visiem tajā esošajiem, vai izvērs grupu, lai izvēlētos atsevišķus dalībniekus. Izvēlies **×** blakus vārdam, lai šo personu neiekļautu.
+Izvēlies grupu, lai paziņotu visiem tajā esošajiem, vai izvērs grupu, lai izvēlētos atsevišķus dalībniekus. Izvēlies **×** blakus vārdam, lai šo personu neiekļautu. Vari arī ierakstīt dalībnieka vārdu, lai viņu izvēlētos, vai ievadīt e-pasta adresi, lai uzaicinātu viesi. Viesis var redzēt šo pavedienu un piedalīties tajā, taču nevar redzēt citas privātās diskusijas grupā, ja vien nav uz tām uzaicināts.
 
-![Izvērsts lauks Uzaicināt ar atsevišķiem saņēmējiem](../notifying_people/thread_notification.png)
-
-Sāc rakstīt dalībnieka vārdu un izvēlies viņu no saraksta.
-
-![Samira Patel meklēšana laukā Uzaicināt](../notifying_people/thread_notify_user.png)
-
-Ievadi e-pasta adresi, lai uzaicinātu viesi. Viesis var redzēt šo pavedienu un piedalīties tajā, taču nevar redzēt citas privātās diskusijas grupā, ja vien nav uz tām uzaicināts.
-
-![Viesa e-pasta adreses pievienošana laukā Uzaicināt](../notifying_people/thread_notify_email.png)
+![Lauks Uzaicināt izvērsts atsevišķos kluba dalībniekos, rakstot ārēja viesa e-pasta adresi](../notifying_people/thread_notification.png)
 
 Diskusiju vari sākt arī nevienam nepaziņojot. Grupas dalībnieki to joprojām varēs atrast lietotnē Loomio un, atkarībā no saviem paziņojumu iestatījumiem, var redzēt to savā kopsavilkuma e-pastā.
 

@@ -1,12 +1,12 @@
 ---
 title: Umfragen
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: f49c8276125d92df
+  introduction: 01ce1d4334df97d1
   simple-poll: 2c263ff6ae99289c
   score-poll: 2afb6daaf976e8c4
   dot-vote: bc94c3693bb3921c
@@ -30,6 +30,8 @@ title_generated: 3ea4c61ff06a1a9f
 # Abstimmungen
 
 Abstimmungen erfassen ausgewählte Optionen, Bewertungen, Punkteverteilungen, Rangfolgen, Verfügbarkeiten oder Wahlstimmen. Wähle die Abstimmungsart danach aus, was die Teilnehmenden ausdrücken müssen und wie du das Resultat verwenden möchtest. Verwende einen [Vorschlag](/en/user_manual/polls/proposals/), wenn Menschen zu einer Aussage oder einem geplanten Vorgehen Stellung nehmen sollen.
+
+![Der Tab „Abstimmungen“ in der Vorlagenauswahl mit Auswählen, Bewerten, Verteilen, Ordnen, Terminfindung, Veranstaltung und STV-Wahl](poll_templates_list.png)
 
 | Was du tun möchtest | Abstimmungsart | Wie die Auswertung funktioniert |
 | --- | --- | --- |

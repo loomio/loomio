@@ -1,15 +1,15 @@
 ---
 title: Endereço de e-mail
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: 6b587aa3247ed665
+  introduction: 56017e14427fb600
   preventing-unauthorized-emails: 2f345f4404d7abeb
 title_source: f2488fd4ef4adbc6
 title_generated: 32c13b636f1f855f
@@ -17,7 +17,7 @@ title_generated: 32c13b636f1f855f
 
 <!-- translation-section: introduction -->
 
-# Envie um e-mail para iniciar uma conversa no seu grupo
+# Endereço de e-mail do grupo
 
 Cada grupo no Loomio tem seu próprio endereço de e-mail. Você pode enviar ou encaminhar um e-mail para esse endereço para iniciar uma nova conversa no grupo.
 

@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: 0b2a8625d336f7b4
+  introduction: a69f4c658f50bc03
 title: Matrix
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -29,9 +29,7 @@ Aquesta guia fa servir el client Element.
 
 2. Al teu grup de Loomio, obre **Configuració**, tria **Integracions de xat** i afegeix una integració de xat de **Matriu**.
 
-   ![Menú del bot de Matrix a Loomio](loomio-add-matrix-bot.png)
-
-   ![Formulari del bot de Matrix a Loomio](loomio-matrix-bot-form.png)
+   ![El formulari de la integració de xat de Matrix que mostra els camps de nom, URL del servidor principal, fitxa d'accés i ID de la sala](loomio-matrix-bot-form.png)
 
 3. A Element, obre el menú del compte del bot i tria **Totes les configuracions**.
 

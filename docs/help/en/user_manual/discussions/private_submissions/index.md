@@ -52,6 +52,8 @@ Enabling this permission does not make the group's discussions public. A non-mem
 
 The submitter opens the subgroup and selects **New thread**. Loomio shows the subgroup's discussion templates. The submitter chooses the right template, answers its questions, and starts the discussion.
 
+![Non-member view of the Youth Scholarships closed subgroup showing the New thread button and no private submissions from other applicants](non_member_submission_view.png)
+
 The discussion belongs to the subgroup, and Loomio adds the submitter as a guest on that thread—not as a subgroup member. They can participate in their own thread with the review team, but cannot see other private discussions or submissions in the subgroup.
 
 <!-- translation-section: review-submissions -->

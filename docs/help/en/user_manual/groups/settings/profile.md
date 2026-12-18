@@ -2,7 +2,7 @@
 
 # Group profile
 
-The profile tab controls how your group is identified and introduced. On the group page, open **Settings**, select **Edit group settings**, and choose **Profile**.
+The profile page controls how your group is identified and introduced. On the group page, open **Settings** and choose **Profile**.
 
 ![Group profile settings](group_profile.png)
 

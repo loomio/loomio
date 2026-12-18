@@ -3,22 +3,22 @@ sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: b80f2b32b2fa3f01
   enable-private-submissions: 81b1d7f64e3009e2
   set-up-a-private-submission-process: 6697628d198673c4
-  make-a-submission: a0011120346d498e
+  make-a-submission: fea0b22836bf8f59
   review-submissions: fe36779ac679f740
 title: Samla in privata ärenden
 title_source: e82ab76916d594f4
 title_generated: 3186fa1d84013962
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,6 +74,8 @@ Att aktivera den här behörigheten gör inte gruppens diskussioner offentliga. 
 ## Skicka in ett ärende
 
 Den som vill skicka in ett ärende öppnar undergruppen och väljer **Ny tråd**. Loomio visar undergruppens diskussionsmallar. Personen väljer rätt mall, besvarar frågorna och startar diskussionen.
+
+![Vy för icke-medlemmar i den stängda undergruppen Youth Scholarships, med knappen Ny tråd och utan privata ärenden från andra sökande](non_member_submission_view.png)
 
 Diskussionen tillhör undergruppen, och Loomio lägger till den som skickat in ärendet som gäst i tråden, inte som medlem i undergruppen. Personen kan delta i sin egen tråd tillsammans med granskningsgruppen, men kan inte se andra privata diskussioner eller ärenden i undergruppen.
 

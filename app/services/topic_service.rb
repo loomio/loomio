@@ -601,12 +601,15 @@ class TopicService
           if reader
             to_update_ids << topic_id
           else
-            to_insert << TopicReader.new(
+            to_insert << {
               user_id: actor.id,
               topic_id: topic_id,
+              token: TopicReader.generate_unique_secure_token,
               volume_email: new_email,
-              volume_push: new_push
-            )
+              volume_push: new_push,
+              created_at: now,
+              updated_at: now
+            }
           end
         end
 
@@ -621,9 +624,10 @@ class TopicService
           update_cols = [:updated_at]
           update_cols << :volume_email if entry[:volume_email]
           update_cols << :volume_push if entry[:volume_push]
-          TopicReader.import(
+          TopicReader.upsert_all(
             to_insert,
-            on_duplicate_key_update: { conflict_target: [:topic_id, :user_id], columns: update_cols }
+            unique_by: [:topic_id, :user_id],
+            update_only: update_cols
           )
         end
       end
@@ -697,13 +701,16 @@ class TopicService
         else
           defaults_by_topic_id ||= reader_volume_defaults(chunk_ids, actor)
           email, push = defaults_by_topic_id.fetch(topic_id)
-          to_insert << TopicReader.new(
+          to_insert << {
             user_id: actor.id,
             topic_id: topic_id,
+            token: TopicReader.generate_unique_secure_token,
             volume_email: email,
             volume_push: push,
-            dismissed_at: now
-          )
+            dismissed_at: now,
+            created_at: now,
+            updated_at: now
+          }
         end
       end
 
@@ -712,9 +719,10 @@ class TopicService
       end
 
       if to_insert.any?
-        TopicReader.import(
+        TopicReader.upsert_all(
           to_insert,
-          on_duplicate_key_update: { conflict_target: [:topic_id, :user_id], columns: [:dismissed_at, :updated_at] }
+          unique_by: [:topic_id, :user_id],
+          update_only: [:dismissed_at, :updated_at]
         )
       end
     end
@@ -985,12 +993,14 @@ class TopicService
   def self.repair_topic(topic, topicable)
     # ensure topicable.created_topic_item exists
     unless topicable.created_topic_item
-      TopicItem.import [TopicItem.new(kind: topicable.created_topic_item_kind.to_s,
-                              user_id: topicable.author_id,
-                              topic_id: topic.id,
-                              itemable_id: topicable.id,
-                              itemable_type: topicable.class.name,
-                              created_at: topicable.created_at)]
+      TopicItem.insert!(
+        kind: topicable.created_topic_item_kind.to_s,
+        user_id: topicable.author_id,
+        topic_id: topic.id,
+        itemable_id: topicable.id,
+        itemable_type: topicable.class.name,
+        created_at: topicable.created_at
+      )
       topicable.reload
     end
 
@@ -1154,21 +1164,24 @@ class TopicService
       where(topic_id: topic.id, user_id: users.map(&:id)).
       where("revoked_at is not null").update_all(revoked_at: nil, revoker_id: nil)
 
-    new_topic_readers = users.map do |user|
+    rows = users.map do |user|
       email, push = volume_by_user_id.fetch(
         user.id,
         [ user.volume_email_default, user.volume_push_default ]
       )
-      TopicReader.new(user: user,
-                      topic: topic,
-                      inviter: actor,
-                      guest: !volume_by_user_id.key?(user.id),
-                      admin: false,
-                      volume_email: email,
-                      volume_push: push)
+      {
+        user_id: user.id,
+        topic_id: topic.id,
+        inviter_id: actor&.id,
+        token: TopicReader.generate_unique_secure_token,
+        guest: !volume_by_user_id.key?(user.id),
+        admin: false,
+        volume_email: email,
+        volume_push: push
+      }
     end
 
-    TopicReader.import(new_topic_readers, on_duplicate_key_ignore: true)
+    TopicReader.insert_all(rows) if rows.any?
 
     users
   end

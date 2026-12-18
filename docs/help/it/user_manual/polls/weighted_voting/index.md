@@ -2,23 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 3e93dcac18860419
   set-members-vote-weights: 222fa7b354fd7f17
-  use-weighted-voting-in-a-poll: 9cc9f9005c5efa9a
-  results: 39bd55b243a08583
+  use-weighted-voting-in-a-poll: 38a91e1fa7840a02
+  results: 40031f032cc9bed4
 title: Voto ponderato
 title_source: 0b971991dfcacbab
 title_generated: bf17af91b8f4e433
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-needs_review:
-  use-weighted-voting-in-a-poll: use "Ripartizione" instead of "Assegnare" for "Allocate"
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,9 +53,7 @@ Il voto ponderato funziona con questi tipi di sondaggio: [Proposta](/en/user_man
 
 Non puoi usare il voto ponderato e il [voto anonimo](/en/user_manual/polls/anonymous_voting) nello stesso sondaggio.
 
-Per modificare il peso del voto di un elettore, seleziona **Gestisci gli elettori**, poi seleziona il peso del voto accanto al suo nome. Per modificare quello di tutti gli elettori, seleziona **Imposta tutti i pesi di voto**. Puoi copiare dal gruppo il peso del voto di ciascun membro oppure assegnare a tutti lo stesso valore. Gli elettori che non sono membri del gruppo ricevono un peso del voto di `1`.
-
-![Il pulsante Gestisci gli elettori in un sondaggio](poll-manage-voters.png)
+Per modificare il peso del voto di un elettore, seleziona **Gestisci gli elettori**, poi seleziona il peso del voto accanto al suo nome. Per modificare quello di tutti gli elettori, seleziona **Imposta tutti i pesi di voto**. Puoi copiare dal gruppo il peso del voto di ciascun membro oppure dare a tutti lo stesso valore. Gli elettori che non sono membri del gruppo ricevono un peso del voto di `1`.
 
 ![Elettori in un sondaggio con pesi di voto individuali](poll-voter-weights.png)
 
@@ -76,7 +72,7 @@ Nei sondaggi Proposta e Scelta, **Non ha votato** mostra il numero di elettori c
 
 I pesi di voto si applicano anche al [quorum](/en/user_manual/polls/quorum) e ai [requisiti sulla quota di voti](/en/user_manual/polls/vote_share_requirements).
 
-Nell'esempio qui sotto, Jamie vota **Accordo** con peso `2`. Tre persone votano **Disaccordo**, con pesi `1`, `0` e `0`. Due persone, con pesi `2` e `1`, non hanno votato.
+Nell'esempio qui sotto, Mateo vota **Accordo** con peso `2`. Tre persone votano **Disaccordo**, con pesi `1`, `0` e `0`. Due persone, con pesi `2` e `1`, non hanno votato.
 
 Accordo ha uno dei quattro voti espressi, ma due terzi del peso dei voti espressi. Ha partecipato metà del peso dei voti aventi diritto, quindi il quorum del 60 percento non è stato raggiunto.
 

@@ -1,23 +1,23 @@
 ---
 title: Iniciar una discusión
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: 03c7279aa3bb4c8b
-  new-discussion: 7666266901cf5b98
+  new-discussion: 7164fb2ebb13d0f5
   group: d32bd12581e698e4
-  invite-and-notify: fc3cf4333c28b485
+  invite-and-notify: 6df3b60a8c9f4a10
   tags: e7f5653e5d6d794c
   title: 38f932464eb8b212
   context: 1281c8229f4d1276
@@ -41,9 +41,9 @@ Selecciona **Nuevo hilo** en la página de tu grupo o de cualquier subgrupo.
 
 Loomio muestra las [plantillas de discusión](/en/user_manual/discussions/templates/) de tu grupo. Elige una plantilla o **Plantilla en blanco** para abrir el formulario de discusión.
 
-![Botón Nuevo hilo en la página de Oatmilk Cooperative](new-discussion-button.png)
+![Botón Nuevo hilo en la página de All Hands Sailing Club](new-discussion-button.png)
 
-![Formulario para iniciar una discusión sobre la planificación de la prueba de botellas retornables](new-discussion-example.png)
+![Formulario para iniciar una discusión sobre la planificación de la lista de voluntarios y el plan de seguridad de la Spring Regatta](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -62,17 +62,9 @@ El campo **Invitar** controla quién recibe una notificación de inmediato cuand
 
 Los miembros del grupo pueden ver una discusión del grupo aunque no les envíes una notificación. Al añadir a un miembro del grupo al campo **Invitar**, recibirá una notificación en Loomio y por correo electrónico.
 
-Selecciona un grupo para notificar a todas las personas que pertenecen a él, o despliega el grupo para elegir miembros individualmente. Selecciona **×** junto a un nombre para excluir a esa persona.
+Selecciona un grupo para notificar a todas las personas que pertenecen a él, o despliega el grupo para elegir miembros individualmente. Selecciona **×** junto a un nombre para excluir a esa persona. También puedes escribir el nombre de un miembro para seleccionarlo o introducir una dirección de correo electrónico para invitar a una persona invitada. Una persona invitada puede ver este hilo y participar en él, pero no puede ver otras discusiones privadas del grupo a menos que reciba una invitación.
 
-![Campo Invitar desplegado para mostrar destinatarios individuales](../notifying_people/thread_notification.png)
-
-Empieza a escribir el nombre de un miembro y selecciónalo en la lista.
-
-![Búsqueda de Samira Patel en el campo Invitar](../notifying_people/thread_notify_user.png)
-
-Introduce una dirección de correo electrónico para invitar a una persona invitada. Esta persona puede ver este hilo y participar en él, pero no puede ver otras discusiones privadas del grupo a menos que reciba una invitación a ellas.
-
-![Añadir la dirección de correo electrónico de una persona invitada al campo Invitar](../notifying_people/thread_notify_email.png)
+![Campo Invitar desplegado en miembros individuales del club mientras se escribe la dirección de correo electrónico de una persona invitada externa](../notifying_people/thread_notification.png)
 
 También puedes iniciar una discusión sin notificar a nadie. Los miembros del grupo podrán encontrarla en Loomio y, según la configuración de notificaciones que tengan, podrán verla en el correo de resumen.
 

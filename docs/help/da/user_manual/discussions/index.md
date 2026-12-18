@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: c8fe94f72cc1a81d
+  introduction: 204f8be89c7e3be8
   common-uses: 5e7454826e8cfc54
   boards-and-governance: 19d6349984af9db7
   member-participation: 5ada43010da415ba
@@ -14,11 +14,11 @@ generated:
 title: Diskussioner
 title_source: 60157cfcfe3f31c3
 title_generated: 2283ec4f422802cc
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -36,7 +36,7 @@ Du kan bruge diskussioner til alt fra generelle opdateringer til strukturerede a
 
 Efterhånden som deltagerne kommenterer og stemmer, opbygges der i tråden en historik over milepæle, som du til enhver tid kan springe til. Kom i gang med [Start en diskussion](/en/user_manual/discussions/starting_a_discussion/) og [Brug tråde](/en/user_manual/discussions/using_discussions/).
 
-![Diskussionen Returflasker til cafékunder med en kommentar og et forslag](discussion-example.png)
+![Diskussionen Vinterkapsejlads i skumringen og sikkerhedsprotokol på vandet med en kommentar og et forslag](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

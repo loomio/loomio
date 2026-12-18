@@ -9,7 +9,7 @@ group_privacy: closed
 membership_granted_upon: invitation
 cover_photo: config/demo_groups/assets/parties-cover.png
 logo: config/demo_groups/assets/member-orgs-logo.jpg
-facilitator: elena
+facilitator: jo
 
 tags:
   - Start here
@@ -19,70 +19,70 @@ tags:
   - Candidates & Wards
 
 people:
-  - key: elena
-    name: Elena Morales
-    username: elena_olp
-    email: elena@openloop-demo.example
+  - key: jo
+    name: Jo Callaghan
+    username: jo_olp
+    email: jo@openloop-demo.example
     title: Chapter Co-Chair
-    avatar: config/demo_groups/assets/avatar-06.jpg
-  - key: marcus
-    name: Marcus Reid
-    username: marcus_olp
-    email: marcus@openloop-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-jo.png
+  - key: mateo
+    name: Mateo Silva
+    username: mateo_olp
+    email: mateo@openloop-demo.example
     title: National Delegate
-    avatar: config/demo_groups/assets/avatar-01.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-mateo.png
   - key: priya
-    name: Priya Subramanian
+    name: Priya Nair
     username: priya_olp
     email: priya@openloop-demo.example
     title: Policy & Platform Lead
-    avatar: config/demo_groups/assets/avatar-02.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-priya.png
   - key: sam
-    name: Sam Al-Mansoor
+    name: Sam Patel
     username: sam_olp
     email: sam@openloop-demo.example
     title: Campaign & Comms Officer
-    avatar: config/demo_groups/assets/avatar-03.jpg
-  - key: margaret
-    name: Margaret Hughes
-    username: margaret_olp
-    email: margaret@openloop-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-sam.png
+  - key: hannah
+    name: Hannah Brooks
+    username: hannah_olp
+    email: hannah@openloop-demo.example
     title: Ward 4 Coordinator
-    avatar: config/demo_groups/assets/avatar-04.jpg
-  - key: devon
-    name: Devon Mensah
-    username: devon_olp
-    email: devon@openloop-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-hannah.png
+  - key: ryan
+    name: Ryan Tane
+    username: ryan_olp
+    email: ryan@openloop-demo.example
     title: Chapter Treasurer
-    avatar: config/demo_groups/assets/avatar-05.jpg
-  - key: chloe
-    name: Chloe Nguyen
-    username: chloe_olp
-    email: chloe@openloop-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-ryan.png
+  - key: mei
+    name: Mei-Ling Zhou
+    username: mei_olp
+    email: mei@openloop-demo.example
     title: Youth & Canvassing Lead
-    avatar: config/demo_groups/assets/avatar-08.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-mei.png
   - key: liam
-    name: Liam O'Connor
+    name: Liam MacLeod
     username: liam_olp
     email: liam@openloop-demo.example
     title: Election Agent & Compliance
-    avatar: config/demo_groups/assets/avatar-07.jpg
-  - key: sofia
-    name: Sofia Rossi
-    username: sofia_olp
-    email: sofia@openloop-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-liam.png
+  - key: tessa
+    name: Tessa Korhonen
+    username: tessa_olp
+    email: tessa@openloop-demo.example
     title: Ward 2 Coordinator
-    avatar: config/demo_groups/assets/avatar-10.jpg
-  - key: kenji
-    name: Kenji Sato
-    username: kenji_olp
-    email: kenji@openloop-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-tessa.png
+  - key: devon
+    name: Devon Okafor
+    username: devon_olp
+    email: devon@openloop-demo.example
     title: Systems & Membership Officer
-    avatar: config/demo_groups/assets/avatar-09.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-devon.png
 
 discussions:
   - key: welcome_party_guide
-    actor: elena
+    actor: jo
     title: "Welcome to Open Loop Party — How our chapter makes decisions"
     pinned: true
     tags: [Start here]
@@ -99,11 +99,11 @@ discussions:
       *Tip:* Drop a Loomio poll link in Signal or WhatsApp when a fast vote opens so everyone gets alerted without burying the record in chat.
     comments:
       - key: welcome_p1
-        actor: marcus
+        actor: mateo
         body: "As a first-year National Delegate, being able to search last year's conference threads and see *why* our chapter voted the way it did saved me hours of guesswork."
         reactions:
-          - {person: elena, emoji: "💛"}
-          - {person: margaret, emoji: "🙌"}
+          - {person: jo, emoji: "💛"}
+          - {person: hannah, emoji: "🙌"}
           - {person: priya, emoji: "👍"}
 
   - key: rapid_transit_statement
@@ -120,16 +120,16 @@ discussions:
       Remember our rule: if either proposal does not reach online consensus by **Thursday 18:00**, it automatically goes onto Tuesday's Coordinating Council agenda for live discussion.
     comments:
       - key: stmt_c1
-        actor: margaret
+        actor: hannah
         body: "Route 22 is the only evening bus serving the hospital and Ward 4—we should definitely co-sponsor Saturday's rally."
         reactions:
           - {person: sam, emoji: "👍"}
-          - {person: chloe, emoji: "🙌"}
+          - {person: mei, emoji: "🙌"}
       - key: stmt_c2
         actor: liam
         body: "Rally co-sponsorship looks clean. On the press release, I'm blocking online consensus only because our chapter hasn't formally adopted a congestion-charge policy yet—let's either swap that line for general transit funding or hash it out at Tuesday's Council meeting."
         reactions:
-          - {person: elena, emoji: "👀"}
+          - {person: jo, emoji: "👀"}
           - {person: priya, emoji: "👍"}
 
   - key: campaign_platform_leaflets
@@ -144,19 +144,19 @@ discussions:
       The full **2026 Platform Brief** (with policy costings and ward survey data) is attached above. Rank the 5 shortlisted demands below—the top three will headline our print run of 15,000 flyers.
     comments:
       - key: leaf_c1
-        actor: chloe
+        actor: mei
         body: "At last weekend's Ward 2 and Ward 4 stalls, frequent evening buses and tenant rent stabilization came up on almost every single doorstep."
         reactions:
-          - {person: sofia, emoji: "👍"}
+          - {person: tessa, emoji: "👍"}
           - {person: priya, emoji: "💡"}
       - key: leaf_c2
-        actor: devon
+        actor: ryan
         body: "Print budget confirmed: $1,150 for 15,000 union-printed recycled flyers, already approved in our Q2 campaign budget."
         reactions:
           - {person: liam, emoji: "👏"}
 
   - key: national_conference_docket
-    actor: marcus
+    actor: mateo
     title: "National Conference November 2026: Delegate Guidance Docket"
     tags: [National Conference]
     description: |
@@ -168,11 +168,11 @@ discussions:
       4. **Pre-Conference Candidate & Delegate Huddle:** Pick a Zoom time for our chapter briefing.
     comments:
       - key: conf_c1
-        actor: kenji
+        actor: devon
         body: "Strong yes on Resolution 4—moving national executive elections to STV matches how our local chapters already elect committees."
         reactions:
-          - {person: marcus, emoji: "👍"}
-          - {person: elena, emoji: "🙌"}
+          - {person: mateo, emoji: "👍"}
+          - {person: jo, emoji: "🙌"}
 
 polls:
   - key: cc_rally_endorsement
@@ -186,11 +186,11 @@ polls:
     closing_in_days: 2
     votes:
       - {person: sam, choice: consent, reason: "Coalition partners ready to share the graphic today."}
-      - {person: elena, choice: consent}
-      - {person: margaret, choice: consent, reason: "Vital for Ward 4 hospital workers."}
-      - {person: chloe, choice: consent, reason: "Youth team already has 12 volunteers signed up."}
+      - {person: jo, choice: consent}
+      - {person: hannah, choice: consent, reason: "Vital for Ward 4 hospital workers."}
+      - {person: mei, choice: consent, reason: "Youth team already has 12 volunteers signed up."}
       - {person: liam, choice: consent, reason: "Compliance and imprint details checked."}
-      - {person: devon, choice: consent}
+      - {person: ryan, choice: consent}
       - {person: priya, choice: consent}
     closed: true
     outcome: "Online Coordinating Council consensus achieved (7 of 10 voting, 0 blocks — 51% quorum met). Co-sponsorship confirmed with Riders for Transit Coalition."
@@ -206,11 +206,11 @@ polls:
     closing_in_days: 2
     votes:
       - {person: sam, choice: consent}
-      - {person: chloe, choice: consent}
+      - {person: mei, choice: consent}
       - {person: priya, choice: abstain, reason: "I support congestion pricing personally, though Liam's point about chapter mandate is fair."}
       - {person: liam, choice: block, reason: "Our chapter hasn't formally voted on congestion pricing yet—let's discuss at Tuesday's Council meeting or publish a shorter statement without that clause."}
-      - {person: devon, choice: abstain}
-      - {person: elena, choice: abstain, reason: "Agree with Liam—let's put this on Tuesday's Council agenda."}
+      - {person: ryan, choice: abstain}
+      - {person: jo, choice: abstain, reason: "Agree with Liam—let's put this on Tuesday's Council agenda."}
     closed: true
     outcome: "Online consensus was not reached (1 block raising a policy-mandate concern). Per chapter bylaws, this item has been placed on Tuesday's Coordinating Council meeting agenda—and Sam will issue a short rally notice without the congestion-charge line in the meantime."
 
@@ -229,16 +229,16 @@ polls:
     closing_in_days: 7
     votes:
       - {person: priya, choice: {"Fare-free frequent evening & weekend buses": 1, "Stronger tenant protections & rent stabilization": 2, "Community-owned solar & clean-heat grants": 3, "Expand Ranked Choice Voting to city council elections": 4}}
-      - {person: chloe, choice: {"Stronger tenant protections & rent stabilization": 1, "Fare-free frequent evening & weekend buses": 2, "Community-owned solar & clean-heat grants": 3}, reason: "Top two issues we heard on every doorstep."}
-      - {person: margaret, choice: {"Fare-free frequent evening & weekend buses": 1, "Zero-waste curbside composting across all wards": 2, "Stronger tenant protections & rent stabilization": 3}}
-      - {person: sofia, choice: {"Stronger tenant protections & rent stabilization": 1, "Fare-free frequent evening & weekend buses": 2, "Expand Ranked Choice Voting to city council elections": 3}}
-      - {person: devon, choice: {"Fare-free frequent evening & weekend buses": 1, "Community-owned solar & clean-heat grants": 2, "Stronger tenant protections & rent stabilization": 3}}
-      - {person: kenji, choice: {"Expand Ranked Choice Voting to city council elections": 1, "Fare-free frequent evening & weekend buses": 2, "Community-owned solar & clean-heat grants": 3}}
-      - {person: elena, choice: {"Fare-free frequent evening & weekend buses": 1, "Stronger tenant protections & rent stabilization": 2, "Community-owned solar & clean-heat grants": 3}}
+      - {person: mei, choice: {"Stronger tenant protections & rent stabilization": 1, "Fare-free frequent evening & weekend buses": 2, "Community-owned solar & clean-heat grants": 3}, reason: "Top two issues we heard on every doorstep."}
+      - {person: hannah, choice: {"Fare-free frequent evening & weekend buses": 1, "Zero-waste curbside composting across all wards": 2, "Stronger tenant protections & rent stabilization": 3}}
+      - {person: tessa, choice: {"Stronger tenant protections & rent stabilization": 1, "Fare-free frequent evening & weekend buses": 2, "Expand Ranked Choice Voting to city council elections": 3}}
+      - {person: ryan, choice: {"Fare-free frequent evening & weekend buses": 1, "Community-owned solar & clean-heat grants": 2, "Stronger tenant protections & rent stabilization": 3}}
+      - {person: devon, choice: {"Expand Ranked Choice Voting to city council elections": 1, "Fare-free frequent evening & weekend buses": 2, "Community-owned solar & clean-heat grants": 3}}
+      - {person: jo, choice: {"Fare-free frequent evening & weekend buses": 1, "Stronger tenant protections & rent stabilization": 2, "Community-owned solar & clean-heat grants": 3}}
 
   - key: conf_motion_p26_14
     discussion: national_conference_docket
-    actor: marcus
+    actor: mateo
     poll_type: proposal
     title: "Delegate Guidance: Resolution 4 (STV for National Executive Elections)"
     details: "How should our chapter's two delegates vote on Constitutional Amendment Resolution 4 at November's National Conference?"
@@ -246,45 +246,45 @@ polls:
     options: [agree, abstain, disagree, block]
     closing_in_days: 8
     votes:
-      - {person: marcus, choice: agree, reason: "Proportional representation keeps smaller regional chapters heard."}
-      - {person: kenji, choice: agree}
-      - {person: elena, choice: agree}
+      - {person: mateo, choice: agree, reason: "Proportional representation keeps smaller regional chapters heard."}
+      - {person: devon, choice: agree}
+      - {person: jo, choice: agree}
       - {person: priya, choice: agree}
-      - {person: margaret, choice: agree, reason: "Worked smoothly in our local chapter elections."}
-      - {person: sofia, choice: agree}
+      - {person: hannah, choice: agree, reason: "Worked smoothly in our local chapter elections."}
+      - {person: tessa, choice: agree}
 
   - key: conf_motion_p26_21
     discussion: national_conference_docket
-    actor: marcus
+    actor: mateo
     poll_type: proposal
     title: "Delegate Guidance: Resolution 7 (Municipal Public Broadband Plank)"
     details: "Should our delegates support adding Municipal Public Broadband & Open-Source Civic Infrastructure to the 2026 National Platform?"
     options: [agree, abstain, disagree, block]
     closing_in_days: 8
     votes:
-      - {person: kenji, choice: agree, reason: "Great alignment with open-source digital sovereignty."}
+      - {person: devon, choice: agree, reason: "Great alignment with open-source digital sovereignty."}
       - {person: priya, choice: agree}
-      - {person: devon, choice: agree, reason: "Strong local economic case for underserved wards."}
-      - {person: chloe, choice: agree}
+      - {person: ryan, choice: agree, reason: "Strong local economic case for underserved wards."}
+      - {person: mei, choice: agree}
       - {person: liam, choice: abstain, reason: "No objection, just want to check municipal bonding cost estimates before we campaign on it locally."}
 
   - key: conf_strategic_plan_sense_check
     discussion: national_conference_docket
-    actor: marcus
+    actor: mateo
     poll_type: proposal
     title: "Sense check: Draft 2026–2030 National Strategic Plan"
     details: "Early temperature check before formal conference amendments open next month. Use your vote reason to flag anything our chapter should propose amending."
     options: [agree, unsure, disagree]
     closing_in_days: 6
     votes:
-      - {person: elena, choice: agree, reason: "Strong focus on local ward organizing."}
-      - {person: margaret, choice: unsure, reason: "Needs clearer funding support for rural and suburban chapters, not just metro centres."}
+      - {person: jo, choice: agree, reason: "Strong focus on local ward organizing."}
+      - {person: hannah, choice: unsure, reason: "Needs clearer funding support for rural and suburban chapters, not just metro centres."}
       - {person: sam, choice: agree}
-      - {person: sofia, choice: unsure, reason: "Seconding Margaret's point on chapter grants."}
+      - {person: tessa, choice: unsure, reason: "Seconding Hannah's point on chapter grants."}
 
   - key: pre_conference_huddle_time
     discussion: national_conference_docket
-    actor: elena
+    actor: jo
     poll_type: meeting
     title: "Schedule Pre-Conference Chapter & Delegate Briefing (Zoom)"
     details: "Pick all times you can join a 60-minute Zoom briefing to finalize delegate instructions."
@@ -295,12 +295,12 @@ polls:
       - {day_offset: 6, hour: 10}
     closing_in_days: 5
     votes:
-      - {person: elena, scores: [2, 2, 2]}
-      - {person: marcus, scores: [1, 2, 2]}
+      - {person: jo, scores: [2, 2, 2]}
+      - {person: mateo, scores: [1, 2, 2]}
       - {person: priya, scores: [2, 2, 0]}
-      - {person: margaret, scores: [0, 2, 2]}
-      - {person: chloe, scores: [1, 2, 1]}
-      - {person: kenji, scores: [2, 2, 2]}
+      - {person: hannah, scores: [0, 2, 2]}
+      - {person: mei, scores: [1, 2, 1]}
+      - {person: devon, scores: [2, 2, 2]}
 
 notifications:
   - discussion: campaign_platform_leaflets
@@ -310,5 +310,5 @@ notifications:
     actor: priya
     kind: poll_reminder
   - poll: conf_motion_p26_14
-    actor: marcus
+    actor: mateo
     kind: poll_reminder

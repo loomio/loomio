@@ -1,28 +1,28 @@
 ---
 title: Seu perfil
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
   passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 44ed81f8c238adbd
-  edit-profile: 7483a0fa38214c63
-  update-your-personal-info: cbf16bdce6bbd3a2
-  uploading-a-profile-photo: 4652173ac47496e6
+  edit-profile: af87ea56d7e13088
+  update-your-personal-info: dbd9c7cea0a9018e
+  uploading-a-profile-photo: 4922a9e9825c6e4f
   language-settings: e7ddaf8f950c365a
-  resetting-your-password: 477e214fcfd65008
+  resetting-your-password: c1f119434804bb25
   merge-accounts: f6bab6c36180cca9
   deleting-your-account: d05d8d05aecb9f26
   time-zone: 8f004764afbdc65e
@@ -43,8 +43,6 @@ Seu perfil ajuda as pessoas a reconhecer você no Loomio. Adicione uma foto, uma
 
 Selecione seu nome na barra lateral para abrir **Configurações do usuário** e selecione **Editar perfil**. Se a barra lateral estiver fechada, abra-a usando o botão de menu (**☰**).
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## Atualizar suas informações pessoais
@@ -57,15 +55,13 @@ Você pode atualizar qualquer um destes campos na sua página de perfil:
 - **Apresentação** — algumas linhas para contar às outras pessoas do seu grupo um pouco sobre você.
 - **Localização** — útil para grupos remotos ou distribuídos, para que as pessoas saibam onde você está.
 
-![](user_profile.png)
+![O formulário Editar perfil mostrando as configurações de nome, endereço de e-mail, nome de usuário, apresentação, localização, idioma e fuso horário](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## Enviar uma foto de perfil
 
 Quando você cria uma conta no Loomio, suas iniciais aparecem como sua imagem de perfil padrão. Para enviar uma foto, selecione sua imagem na página de perfil.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -84,8 +80,6 @@ As opções de enquetes de horário usam o fuso horário salvo no seu perfil. At
 ## Redefinir sua senha
 
 Para alterar sua senha, abra **Configurações do usuário** selecionando seu nome na barra lateral e selecione **Redefinir senha**.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 2cdfaf641f3fc152
+  introduction: ff1c71911b6a017a
 title: Votants delegats
 title_source: 71bebf9802e7d67d
 title_generated: aa45ab02633c6e4c
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,8 +31,6 @@ Per crear una enquesta o proposta en què només puguin votar els delegats, tria
 
 Quan triïs qui vols convidar a votar, tria **Delegats de [nom del grup]**.
 
-![Opció Delegats d'Oatmilk Cooperative al formulari d'invitació a votar](poll_invite_delegates_group.png)
+![Opció Delegats d'All Hands Sailing Club al formulari d'invitació a votar](poll_invite_delegates_group.png)
 
 Per veure tots els delegats d'un grup, obre la pestanya **Membres** i tria **Delegats** al menú de filtres.
-
-![Opció Delegats al filtre de membres](members_list_delegates.png)

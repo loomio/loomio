@@ -1,34 +1,34 @@
 ---
 title: היכרות הקבוצה עם Loomio
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 4f5ef742e2207ac7
   choose-one-useful-starting-point: b5ee8972e560079e
-  prepare-the-group-before-inviting-people: 60a5a5cca428c85e
+  prepare-the-group-before-inviting-people: 604f81a3e33bebc3
   decide-where-work-belongs: 3724e5be41d91030
   decide-how-your-group-decides: 11987e06136fcee0
   if-your-process-is-already-established: 6282e0fdd8f6cdc8
   if-your-group-is-still-deciding: 02e230e504508dad
-  invite-people: b38eb428d93db79d
-  help-everyone-participate-once: 89543d6e02856d92
-  use-notifications-deliberately: 474ef60865a97aa1
-  complete-the-first-process: 4f5ef63f3737c452
+  invite-people: 7b29ae9f2bfd47f5
+  help-everyone-participate-once: a8768fa69735b977
+  use-notifications-deliberately: 7a7d9f8bce00a4a2
+  complete-the-first-process: bf7da79ddca3436e
 title_source: 4f1540fbaadc657b
 title_generated: 2b344b77854b30b3
 needs_review:
@@ -70,6 +70,8 @@ needs_review:
 - ליצור דיון לתרגול אם התנסות בתגובות, בתגובות אימוג׳י ובהצבעה ללא השלכות תועיל לחברים.
 
 יש להשתמש בתמונה אישית בפרופיל ובלוגו של הארגון עבור הקבוצה. כך קל יותר לזהות ממי הגיעה ההזמנה ולאיזה ארגון הודעת הדוא״ל מתייחסת.
+
+![דף קבוצה מוכן עם איור נושא, תיאור, תגיות קטגוריה ושרשור קבלת פנים מוצמד](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -131,7 +133,7 @@ Loomio אינו מחייב את כל הקבוצות, או את כל ההחלטו
 
 ## הזמנת אנשים
 
-יש [להזמין אנשים](/en/user_manual/groups/inviting_people) באמצעות הודעה אישית קצרה שמסבירה:
+יש [להזמין אנשים](/en/user_manual/groups/member_management#send-invitations-via-email) באמצעות הודעה אישית קצרה שמסבירה:
 
 - מדוע הקבוצה משתמשת ב-Loomio;
 - מה מבקשים מהם לעשות תחילה;
@@ -139,6 +141,8 @@ Loomio אינו מחייב את כל הקבוצות, או את כל ההחלטו
 - היכן ניתן לקבל עזרה.
 
 ניתן להתחיל בקבוצה קטנה של אנשים שיבדקו את התהליך באופן פעיל, או להזמין את כל הקבוצה כשנדרשת השתתפות של כולם מההתחלה. בכל מקרה, יש להכין עבורם דיון מראש במקום להזמין אנשים לקבוצה ריקה.
+
+![הזמנת אנשים לקבוצה עם הודעת קבלת פנים אישית קצרה](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -155,6 +159,8 @@ Loomio אינו מחייב את כל הקבוצות, או את כל ההחלטו
 
 אין צורך שחברים ייצרו סיסמה. ניתן [להיכנס באמצעות דוא״ל](/en/user_manual/users/signing_in), וכן להשיב להודעות דוא״ל של דיונים שבהן האפשרות זמינה, בלי לחזור קודם לשרשור.
 
+![הצבעה בהצעה והוספת נימוק קצר](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## שימוש מכוון בהתראות
@@ -166,6 +172,8 @@ Loomio אינו מחייב את כל הקבוצות, או את כל ההחלטו
 אם יוצרים דיון וסקר יחד רק כדי לערוך הצבעה, יש להימנע משליחת הזמנה לדיון ומיד אחריה הזמנה לסקר. ניתן לפתוח את הדיון ללא שליחת התראות ולהזמין אנשים דרך הסקר, או לערוך [סקר עצמאי](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 יש להציג לחברים את [הגדרות ההתעדכנות וההתראות](/en/user_manual/users/email_settings), במיוחד אם אין בכוונתם לבקר ב-Loomio מדי יום.
+
+![הגדרות ההתראות של הקבוצה המציגות עדכון תקופתי בלבד, בעת קבלת התראה וכל הפעילות](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -180,5 +188,7 @@ Loomio אינו מחייב את כל הקבוצות, או את כל ההחלטו
 5. לפרסם [מסקנה](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) שמבהירה מה הוחלט ומה יקרה בהמשך.
 
 המסקנה משלימה את התהליך ויוצרת תיעוד שחברי הקבוצה יכולים לחזור אליו בהמשך. לאחר מכן, יש לברר מה עבד, להתאים את התהליך ולבחור את המשימה המחזורית הבאה שתתבצע ב-Loomio.
+
+![מסקנה שפורסמה המשלימה את התהליך בהצעה עם תאריך לסקירה מחדש](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 לתהליך מונחה מדיון ועד החלטה, ניתן לעיין ב[קבלת החלטות](/guides/making-decisions/). לתהליכי עבודה של פגישות והצבעות רשמיות, ניתן לעיין ב[פגישות טובות יותר](/guides/better-meetings/) וב[אספות כלליות שנתיות והחלטות רשמיות](/guides/agms-and-resolutions/).

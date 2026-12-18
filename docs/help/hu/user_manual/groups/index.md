@@ -1,18 +1,14 @@
 ---
 title: Csoportok
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 898c4f0b7d3b8a80
-  administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 82a99b0f9df6bd23
-  administration-facilitation-and-moderation-code-of-conduct: 3c0317994debc17d
-  group-features: fd55b7ad916a08a3
+  introduction: 433869f15e817789
 title_source: 39bbb719fa2b9d22
 title_generated: af564256c41cc70b
 ---
@@ -21,29 +17,12 @@ title_generated: af564256c41cc70b
 
 # Csoportok
 
-A Loomio-csoport közös tér, ahol a tagok beszélgetéseket folytatnak, információkat osztanak meg és közösen hoznak döntéseket.
+A Loomio-csoport a szervezeted, bizottságod vagy csapatod közös otthona. Egy helyen tárolja minden munkátokat: a beszélgetéseket, javaslatokat, szavazásokat, ellenőrzőlistákat, fájlokat és eseményeket.
 
-![Az Oatmilk Cooperative csoportoldala a leírással és a beszélgetések listájával](group_page.png)
+![Az All Hands Sailing Club csoportoldala a leírással és a beszélgetések listájával](group_page.png)
 
-A csoportod oldalát névvel, leírással, logóval, borítóképpel és dokumentumokra, például a működési szabályzatra mutató hivatkozásokkal szabhatod testre. Ez segít a tagoknak megérteni a csoport célját és azt, hogyan vehetnek részt a munkájában.
+Egy csoport tagjaként mindent láthatsz benne, és bármikor bekapcsolódhatsz, amikor készen állsz rá. Nem kell egyesével meghívni téged minden egyes beszélgetésbe; minden, amit a csoportod megbeszél és eldönt, egy helyen van a csoportoldalon. Ahogy a csoportod növekszik, [alcsoportokat](/en/user_manual/groups/subgroups) is hozzáadhatsz azoknak a bizottságoknak vagy munkacsoportoknak, amelyeknek saját térre van szükségük.
 
-Kezdésként [hozz létre egy csoportot](/en/user_manual/groups/starting_a_group), válaszd ki az [adatvédelmi beállításait](/en/user_manual/groups/settings/privacy), és [hívj meg embereket](/en/user_manual/groups/inviting_people).
+A legtöbben tagként csatlakoznak, akik olvashatnak, hozzászólhatnak és szavazhatnak. Néhány megbízható személy **csoportadminként** (akik a beállításokért, az adatvédelemért és a tagságért felelnek) vagy **moderátorként** (akik segítenek rendezetten és barátságosan tartani a beszélgetéseket) tevékenykedik. A [Szerepkörök és jogosultságok](/en/user_manual/groups/settings/permissions) oldalon bármikor módosíthatod, hogy az egyes szerepkörök mire jogosultak.
 
-Ha új csoportot készítesz elő, olvasd el [A Loomio bevezetése a csoportodban](/en/user_manual/overview/introducing_loomio) című útmutatót. Ez gyakorlati lépéseken vezet végig az első feladat kiválasztásától a következtetés rögzítéséig.
-
-<!-- translation-section: group-features -->
-
-## Csoportfunkciók
-
-A csoportadminok a **Beállítások → Funkciók** menüpontban kapcsolhatják be vagy ki az opcionális csoportfüleket:
-
-- **Naptár** (alapértelmezetten kikapcsolva): Engedélyezi a [csoportnaptárat](/en/user_manual/groups/calendar), a naptárcsatornákra való feliratkozást és a külső naptárcsatornákat, valamint megjeleníti a csoport naptárát a tagok Áttekintés oldalán.
-- **Feladatok** (alapértelmezetten bekapcsolva): Megjeleníti vagy elrejti a csoport [Feladatok](/en/user_manual/discussions/tasks) fülét. Ha egy tag egyik csoportjában sincs engedélyezve a Feladatok vagy a Naptár, az adott fül az Áttekintés oldalán is rejtve marad.
-
-![Csoportfunkciók beállításai](settings/group_features.png)
-
-<!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
-
-## Magatartási kódex
-
-A magatartási kódex segít a tagoknak megérteni, hogyan vehetnek részt a csoport munkájában, és hogyan reagál a csoport a nem megfelelő viselkedésre. Az elvárások meghatározásához olvasd el a [Facilitátori útmutatót](/guides/facilitators-guide/commencing/#culture-protocol-expectations).
+Készen állsz egy saját tér létrehozására a csapatodnak? Lépj tovább a [Csoport indítása](/en/user_manual/groups/starting_a_group) oldalra a csoportod létrehozásához, vagy olvasd el [A Loomio bevezetése a csoportodban](/en/user_manual/overview/introducing_loomio) című útmutatót, amelyben tippeket találsz ahhoz, hogyan vond be a többieket.

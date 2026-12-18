@@ -1,18 +1,18 @@
 ---
 title: מחיקת החשבון
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: b1681f7ae7e57c62
   what-does-delete-account-mean: 735d9e217815626b
-  to-delete-your-account-entirely: 1df0664e3b2c3d90
+  to-delete-your-account-entirely: 14b16ae355195804
 title_source: 26a117d6f45e95e8
 title_generated: d55614d774b47429
 ---
@@ -44,13 +44,10 @@ title_generated: d55614d774b47429
 
 1. יש להתחבר ל-Loomio.
 2. יש לבחור את השם בסרגל הצד כדי לפתוח את **הגדרות משתמש**. אם סרגל הצד סגור, יש לפתוח אותו באמצעות כפתור התפריט (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. תחת **השבתה או מחיקה**, יש לבחור **מחק חשבון**.
 
-![](delete_user.png)
+![עמוד הגדרות משתמש שבו האפשרות מחק חשבון מודגשת תחת השבתה או מחיקה](delete_user.png)
 
 4. יש לאשר את מחיקת החשבון לצמיתות.
 
-![](permanently_delete_account.png#width-80)
+![חלונית האישור למחיקת חשבון Loomio לצמיתות](permanently_delete_account.png#width-80)

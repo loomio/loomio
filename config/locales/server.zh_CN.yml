@@ -694,14 +694,6 @@ zh_CN:
     reset_email_timeframe: 邮件可能需要最多 5 分钟才能送达。如果未收到，请务必检查您的垃圾邮件文件夹。
     length_restriction: 密码长度必须至少为 8 个字符。
     forbidden_passwords: 为了保障您的账户安全，禁止使用“password”等常见密码。
-  task_mailer:
-    task_due_reminder:
-      subject: 任务提醒：%{name}
-      greeting: 您好 %{name}，以下任务的截止日期为 %{due}：
-      view_task: 在 %{site_name} 上查看
-      update_or_comment: 如果您已完成此任务，请勾选。如果尚未完成，请分享进度更新。
-      due_today: 今天
-      due_in_count_days: 用 %{count} 天
   group_mailer:
     resend: 提醒：%{member} 正在等待您加入 %{group_name}
     destroy_warning:

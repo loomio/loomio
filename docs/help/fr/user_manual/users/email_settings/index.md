@@ -1,36 +1,36 @@
 ---
 title: Notifications
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 1b0c13a5f0b4659a
   two-ways-to-begin: 6abeccb1e1ba2568
-  notifications-in-loomio: 5891ed6dd875fe83
+  notifications-in-loomio: '08f8676e2afe45f7'
   catch-up: add7d3b31bd1b053
-  choose-your-catch-up-schedule: 4c080819ef178802
+  choose-your-catch-up-schedule: bf9a8f0045a06be4
   mark-a-catch-up-as-read: 0d503d99a3202fab
   group-and-thread-notification-settings: 109f773f4e3be3bc
-  group-notification-settings: 0ebecfb12dde9f8d
-  thread-notification-settings: cbd5408e602fd09b
+  group-notification-settings: 8dffb70161e444ec
+  thread-notification-settings: b4512d0cfac45c69
   email-delivery: bed10a800ca9256d
   enable-mobile-notifications-with-web-push: 3e0f8317baa54a0c
-  turn-off-external-notifications: 54250fdebe2b06bd
+  turn-off-external-notifications: 7cafc698de463ff7
 title_source: 788011833a5a0f22
 title_generated: 788011833a5a0f22
 needs_review:
@@ -76,7 +76,7 @@ Ces paramètres par défaut s’appliquent lorsque vous rejoignez un groupe. Les
 
 Sélectionnez l’icône en forme de cloche, en haut à droite, pour ouvrir vos notifications dans Loomio. Le nombre sur l’icône indique combien de notifications vous n’avez pas encore lues.
 
-![](in_app_notifications.png)
+![Le menu déroulant des notifications ouvert depuis l’icône en forme de cloche dans la barre supérieure](in_app_notifications.png)
 
 Sélectionnez une notification pour ouvrir la discussion ou le sondage correspondant.
 
@@ -102,8 +102,6 @@ Ouvrez **Paramètres utilisateur** en sélectionnant votre nom dans la barre lat
 
 Le lien **Se désinscrire** dans un e-mail récapitulatif vous permet de modifier ou d’arrêter les e-mails récapitulatifs sans vous connecter. Connectez-vous à Loomio pour ouvrir la page complète **Paramètres de notification**.
 
-![Paramètres de notification dans le menu utilisateur](sidebar_notification_settings.png)
-
 Les nouveaux comptes commencent avec un e-mail récapitulatif quotidien. Les fréquences disponibles sont :
 
 - **Jamais** pour désactiver l’e-mail récapitulatif
@@ -113,7 +111,7 @@ Les nouveaux comptes commencent avec un e-mail récapitulatif quotidien. Les fr�
 
 Loomio envoie l’e-mail récapitulatif le matin, selon le fuseau horaire défini dans votre profil.
 
-![Réglage de la fréquence de l’e-mail récapitulatif](digest_email_setting.png)
+![Paramètres de notification affichant le menu déroulant de fréquence de l’e-mail récapitulatif et les paramètres d’e-mail par groupe](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -140,8 +138,6 @@ Pour modifier le paramètre de notification d’un groupe :
 1. Ouvrez la page du groupe.
 2. Ouvrez **Paramètres** et sélectionnez **Paramètres de notification**.
 
-![Paramètres de notification sur la page d’un groupe](group_notifications.png)
-
 Choisissez **Rattrapage uniquement**, **Lors d'une notification** ou **Toute activité**. Si la fréquence de votre e-mail récapitulatif est réglée sur **Jamais**, **Rattrapage uniquement** est remplacé par **Aucune mise à jour par e-mail** ou **Aucune mise à jour push**.
 
 Sélectionnez **Appliquer à tous les groupes** pour utiliser le même paramètre pour tous vos groupes.
@@ -155,8 +151,6 @@ Sélectionnez **Appliquer à tous les groupes** pour utiliser le même paramètr
 Pour modifier les paramètres de notification d’un fil particulier, ouvrez la commande de notification dans la barre latérale du fil.
 
 ![La commande de notification dans un fil](thread_subscribe.png)
-
-![Paramètres de notification d’un fil](thread_notifications.png)
 
 Les paramètres de notification d’un fil proposent les mêmes choix : **Rattrapage uniquement**, **Lors d'une notification** et **Toute activité**. Le paramètre du fil remplace celui du groupe pour ce fil.
 
@@ -206,7 +200,3 @@ Une fois les notifications push activées dans au moins un navigateur, les formu
 ## Désactivez les notifications externes
 
 Pour arrêter les e-mails et les notifications push concernant l’activité des groupes et des fils, ouvrez **Paramètres utilisateur → Paramètres de notification**. Réglez la fréquence de l’e-mail récapitulatif sur **Jamais**, puis choisissez **Aucune mise à jour par e-mail** et **Aucune mise à jour push**. Les notifications et l’activité restent disponibles chaque fois que vous ouvrez Loomio.
-
-![Régler la fréquence de l’e-mail récapitulatif sur Jamais](turn_off_all_emails_1.png)
-
-![Désactiver les mises à jour des groupes](turn_off_all_emails_2.png)

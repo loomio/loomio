@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
   template-tags: 3ddcc6c204aa843f
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: ab7cb01472e1a7e0
-  apply-tags: ebd13091ffedd849
-  create-tags: cf5c70854440ffe6
+  introduction: 130ba5ed773d98f4
+  apply-tags: a312a0ab3d98661a
+  create-tags: cd58c74f491f9490
   template-tags: 5d8fd9a846d46bba
-  edit-tags: feb8566ff8a19cc8
-  edit-tag-in-thread-or-poll: 4a4457ad1e8ffb4b
+  edit-tags: a82d8e2437e40abb
+  edit-tag-in-thread-or-poll: f8fa08c6b4010a29
   tag-contributions: 161c3a69fb309982
   find-tagged-contributions: f37e4b71f3ec750a
   global-search: a6d39289d46b9518
 title: Štítky kategorií
 title_source: c86f6830bf302394
 title_generated: 78c99ac1127af386
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ translated:
 
 Na stránce **Všechny skupiny** nebo na stránce skupiny vyber **Štítky** nad seznamem vláken, anket nebo úkolů a zvol štítek pro zobrazení položek s tímto štítkem. V dlouhém seznamu můžeš hledat zadáním textu do pole filtru.
 
-![](tags_view.png)
+![Nabídka filtru Štítky ve skupině se štítky All Hands Sailing Club a možností Upravit štítky](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ Na stránce **Všechny skupiny** nebo na stránce skupiny vyber **Štítky** nad
 
 Štítky můžeš přidávat ke svým diskusím, anketám, závěrům a komentářům. Správci skupiny, správci vlákna a lidé s oprávněním upravovat kontext diskuse mohou přidávat štítky k libovolné položce v neuzamčeném vlákně. V přímých vláknech mohou všichni účastníci přidávat štítky k libovolné položce.
 
-Při vytváření vlákna nebo ankety vyber pole **Štítky** a zvol jeden nebo více štítků.
-
-![](tags_add_new.png)
-
-Začni psát a seznam se vyfiltruje. Štítek odebereš jeho opětovným výběrem nebo výběrem **×** na štítku.
+Při vytváření vlákna nebo ankety vyber pole **Štítky** a zvol jeden nebo více štítků. Začni psát a seznam se vyfiltruje. Štítek odebereš jeho opětovným výběrem nebo výběrem **×** na štítku.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ Možnost vytvářet štítky závisí na rolích a oprávněních ve skupině:
 
 Nový štítek při vytváření vlákna nebo ankety vytvoříš zadáním jeho názvu do pole **Štítky** a stisknutím klávesy Enter.
 
-![Vytvoření nového štítku](tags_create_new.png)
+![Přidání klubového štítku a zadání nového štítku Loděnice do pole Štítky](tags_create_new.png)
 
-![Nově vytvořený štítek](tags_created_new.png)
-
-Používej krátké, snadno rozpoznatelné názvy, například Finance, Správa organizace, Balení nebo Partnerství s kavárnami.
+Používej krátké, snadno rozpoznatelné názvy, například Finance, Správa organizace, Regaty nebo Klubová flotila.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Pouze správci nadřazené skupiny mohou štítky přejmenovávat, měnit jejich
 
 Na stránce skupiny otevři **Štítky** a vyber **Upravit štítky**, nebo otevři **Nastavení** a vyber **Štítky kategorií**.
 
-![Úprava štítků kategorií](tags_edit_new.png)
+Vyber ikonu tužky vedle štítku, změň jeho název nebo vyber barvu a pak vyber **Uložit**.
 
-Štítek upravíš výběrem ikony tužky vedle něj.
-
-![Úprava štítků kategorií](tags_edit_new_pencil.png)
-
-Změň název štítku nebo vyber barvu a pak vyber **Uložit**.
-
-![Úprava barvy štítku](tags_edit_name.png)
+![Okno správy štítků kategorií při úpravě názvu a barvy štítku](tags_edit_name.png)
 
 Pokud chceš štítek sloučit s jiným, vyber vedle něj ikonu sloučení a zvol štítek, který se má zachovat. Všechny položky s původním štítkem přejdou pod zvolený štítek.
 
 Štítek smažeš výběrem **Smazat** (nebo ikony koše). Tím se štítek odebere ze všech diskusí, anket, závěrů a komentářů v organizaci.
-
-![Smazání štítku](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Výběrem štítky přidávej nebo odebírej. Změny se ukládají okamžitě.
 
 Výběrový seznam obsahuje štítky používané v aktuální skupině, nepoužívané štítky organizace a štítky vybrané u dané položky. V organizaci s více skupinami vyber **Zobrazit štítky z jiných skupin**, aby se zobrazily i štítky používané pouze v jiných skupinách, nebo **Zobrazit štítky používané v této skupině**, aby se seznam znovu zúžil.
 
-![Úprava štítků ve vlákně](tags_thread_edit.png)
+![Výběr štítků otevřený přímo v záhlaví vlákna](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

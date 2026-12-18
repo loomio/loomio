@@ -1,18 +1,18 @@
 ---
 title: 提案
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 4c35f6b1446ca971
-  choose-a-proposal-template: d95ad3f567060adc
+  choose-a-proposal-template: fa8d0687b9422012
   other-proposal-templates: 63f2c1db927b8334
   proposal-records: 4601760863cf185d
 title_source: 834cfc1ee23734e1
@@ -38,7 +38,7 @@ title_generated: 46adc4971354814e
 | [同意](consent/) | 安全に試せますか、それとも解決すべき異議がありますか？ | グループが同意による意思決定を行うとき |
 | [コンセンサス](consensus/) | この提案に対してどのような立場ですか？ | グループ全体で合意を目指すとき |
 
-![](proposal_templates_list.png)
+![意向確認、助言、同意、コンセンサスが表示された提案テンプレートの選択画面](proposal_templates_list.png)
 
 確認したい質問に回答の選択肢が合うテンプレートを選んでください。各テンプレートのページでは、用途、設定、投票フォーム、結果について説明しています。
 

@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: f8eae34bb2ef15c8
+  introduction: f84b18f12e504c37
 title: Matrix
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -29,9 +29,7 @@ Skirtingai nei kitos Loomio pokalbių integracijos, Matrix nenaudoja žiniatinkl
 
 2. Savo Loomio grupėje atidaryk **Nustatymai**, pasirink **Pokalbių integracijos** ir pridėk **Matrix** pokalbių integraciją.
 
-   ![Loomio Matrix boto meniu](loomio-add-matrix-bot.png)
-
-   ![Loomio Matrix boto forma](loomio-matrix-bot-form.png)
+   ![Matrix pokalbių integracijos forma, kurioje rodomi pavadinimo, pagrindinio serverio URL, prieigos rakto ir kambario ID laukai](loomio-matrix-bot-form.png)
 
 3. Programoje Element atidaryk boto paskyros meniu ir pasirink **Visi nustatymai**.
 
@@ -41,7 +39,7 @@ Skirtingai nei kitos Loomio pokalbių integracijos, Matrix nenaudoja žiniatinkl
 
    ![Matrix nustatymai](matrix-settings.png)
 
-5. Nukopijuok **Prieigos raktą** ir įklijuok jį į Loomio formą.
+5. Nukopijuok reikšmę **Prieigos raktas** ir įklijuok ją į Loomio formą.
 
    ![Matrix prieigos raktas](matrix-access-token.png)
 

@@ -1,30 +1,30 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 7c48388ffeb66399
-  search: f3f1f2c51570d373
-  search-tips: 95a8790dbca25c89
+  search: c11772b3fbb8ecb3
+  search-tips: 18ef1ece64b49b6b
   filter-discussions: 213296f1fc086827
-  category-tags: ae6ca10424fcf973
+  category-tags: '092ce52747e9d1fd'
   unread-discussions: f94595faff761a88
   polls-awaiting-your-vote: 10f13eea0f5b3c7e
   bookmarks: a53f1cda72331c15
 title: Hitta innehåll
 title_source: 11acd4c6010fc176
 title_generated: 0b9fe96ec502f63c
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,11 +37,9 @@ Loomio har flera sätt att hitta diskussioner och beslut i dina grupper.
 
 ## Sök
 
-![](search_button.png)
+Välj ikonen **Sök** i filterfältet på **Alla grupper**, på en gruppsida eller på en persons profilsida för att söka direkt på sidan. Skriv ett ord eller en fras — till exempel **regatta** — för att se markerade sökresultat direkt i listan, och välj **×** (eller tryck på Escape) för att stänga sökningen och återgå till hela listan.
 
-Välj ikonen **Sök** i filterfältet på **Alla grupper**, på en gruppsida eller på en persons profilsida för att söka direkt på sidan. Skriv ett ord eller en fras — till exempel **flaska** — för att se markerade sökresultat direkt i listan, och välj **×** (eller tryck på Escape) för att stänga sökningen och återgå till hela listan.
-
-![](search_strategy.png)
+![Sökresultat direkt på sidan med markerade träffar för regatta i gruppens trådar](search_strategy.png)
 
 Sökningen utgår från sidan och de filter du redan har öppna:
 
@@ -56,7 +54,7 @@ När du söker från **Trådar** eller **Aktivitet** hittar du diskussionstitlar
 ### Söktips
 
 - Börja med ett eller två specifika ord från titeln eller innehållet.
-- Sökningen matchar början av ett ord, så en del av ett ord, som **flas**, kan matcha **flaska**.
+- Sökningen matchar början av ett ord, så en del av ett ord, som **regat**, kan matcha **regatta**.
 - Sökningen hanterar mindre stavfel när en sökning ger få resultat.
 - Kombinera sökningen med filtren **Undergrupper**, **Direkt** eller **Taggar** som redan finns i filterfältet, eller använd menyn för innehållstyp (**Allt innehåll**, **Trådar**, **Kommentarer**, **Omröstningar**, **Röster**, **Slutsatser**) som visas när du söker.
 - Resultaten sorteras med **Nyaste** först som standard. Använd sorteringsmenyn längst ner bland resultaten för att byta till **Bästa matchningen** eller **Äldst**.
@@ -73,7 +71,7 @@ På gruppens sida **Trådar** kan du filtrera trådar efter låsstatus, oläst a
 
 Taggar samlar relaterade diskussioner, omröstningar, slutsatser och kommentarer under namn som din grupp väljer, till exempel ett projekt, ett team eller ett arbetsområde.
 
-![](tags.png)
+![Rullgardinsmeny för kategoritaggar som visar taggar för All Hands Sailing Club](tags.png)
 
 Välj en tagg på **Trådar**, **Omröstningar** eller **Uppgifter** för att visa objekt med den taggen. Välj en tagg i sidofältet inne i en diskussion för att se matchande kommentarer, omröstningar eller slutsatser tillsammans med de objekt de svarar på.
 

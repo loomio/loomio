@@ -1,18 +1,18 @@
 ---
 title: Абмеркаванні
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: f6c541c19bb136e9
+  introduction: 3b76e1741a10fa52
   common-uses: 64ed5e24c7814edc
   boards-and-governance: 48d40647364d5f59
   member-participation: b60262d307a95c01
@@ -36,7 +36,7 @@ title_generated: ed0eb0fae22cf3a2
 
 Калі людзі пакідаюць каментарыі і галасуюць, у тэме фарміруецца запіс ключавых этапаў, да якіх вы можаце перайсці ў любы час. Каб пачаць, прачытайце [Пачніце абмеркаванне](/en/user_manual/discussions/starting_a_discussion/) і [Выкарыстанне тэм](/en/user_manual/discussions/using_discussions/).
 
-![Абмеркаванне «Зваротныя бутэлькі для наведвальнікаў кавярні» з каментарыем і прапановай](discussion-example.png)
+![Абмеркаванне «Зімовыя вечаровыя гонкі і пратакол бяспекі на вадзе» з каментарыем і прапановай](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

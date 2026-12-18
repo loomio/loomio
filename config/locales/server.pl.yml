@@ -453,14 +453,6 @@ pl:
     reset_email_timeframe: Dostarczenie wiadomości e-mail może potrwać do 5 minut. Jeśli się nie pojawi, sprawdź folder Spam.
     length_restriction: Hasła muszą mieć co najmniej 8 znaków.
     forbidden_passwords: Typowe hasła, takie jak „hasło”, są zabronione w celu zapewnienia bezpieczeństwa konta.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Przypomnienie o zadaniu: %{name}'
-      greeting: 'Cześć %{name}, termin wykonania następującego zadania %{due}:'
-      view_task: Zobacz na %{site_name}
-      update_or_comment: Jeśli wykonałeś już to zadanie, zaznacz je. Jeśli nie jest kompletna, udostępnij aktualizację postępu.
-      due_today: Dzisiaj
-      due_in_count_days: za %{count} dni
   group_mailer:
     resend: 'PRZYPOMNIENIE: %{member} czeka, aż dołączysz do %{group_name}'
     destroy_warning:

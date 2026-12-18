@@ -1,30 +1,30 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 89f9a36f69462ada
-  search: 37f635973c45146d
-  search-tips: d7e64a4982aa68be
+  search: 560c601ecf538317
+  search-tips: ff43b31610547d54
   filter-discussions: 4fa0baf0cca7966d
-  category-tags: e3dd718190410972
+  category-tags: e79b35c0f4ef20f1
   unread-discussions: f0b7a2c307fb99f0
   polls-awaiting-your-vote: 5d774bad4b55acd8
   bookmarks: 2a266cca7fbb65cd
 title: 콘텐츠 찾기
 title_source: 11acd4c6010fc176
 title_generated: 2fa17fe4c43ff96a
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,11 +37,9 @@ Loomio는 여러 그룹의 토론과 결정을 찾을 수 있는 다양한 방�
 
 ## 검색
 
-![](search_button.png)
+**모든 그룹**, 각 그룹 페이지 또는 개인 프로필 페이지의 필터 모음에서 **검색** 아이콘을 선택하면 페이지를 벗어나지 않고 검색할 수 있습니다. **regatta**와 같은 단어나 구문을 입력하면 목록에서 일치하는 부분이 강조 표시됩니다. **×**를 선택하거나 Escape 키를 누르면 검색을 닫고 전체 목록으로 돌아갑니다.
 
-**모든 그룹**, 각 그룹 페이지 또는 개인 프로필 페이지의 필터 모음에서 **검색** 아이콘을 선택하면 페이지를 벗어나지 않고 검색할 수 있습니다. **bottle**과 같은 단어나 구문을 입력하면 목록에서 일치하는 부분이 강조 표시됩니다. **×**를 선택하거나 Escape 키를 누르면 검색을 닫고 전체 목록으로 돌아갑니다.
-
-![](search_strategy.png)
+![그룹 스레드 전체에서 regatta와 일치하는 항목을 강조 표시한 인라인 검색 결과](search_strategy.png)
 
 검색에는 현재 열려 있는 페이지와 필터가 적용됩니다.
 
@@ -56,7 +54,7 @@ Loomio는 여러 그룹의 토론과 결정을 찾을 수 있는 다양한 방�
 ### 검색 팁
 
 - 제목이나 내용에서 구체적인 단어 한두 개로 시작하세요.
-- 검색은 단어의 시작 부분과 일치하는 항목을 찾으므로 **bott**처럼 단어의 일부만 입력해도 **bottle**을 찾을 수 있습니다.
+- 검색은 단어의 시작 부분과 일치하는 항목을 찾으므로 **regat**처럼 단어의 일부만 입력해도 **regatta**를 찾을 수 있습니다.
 - 검색 결과가 적으면 사소한 철자 오류를 보정합니다.
 - 필터 모음에 있는 **하위 그룹**, **다이렉트** 또는 **태그** 필터를 검색과 함께 사용하거나, 검색 중에 나타나는 콘텐츠 유형 메뉴(**모든 콘텐츠**, **스레드**, **댓글**, **투표**, **표**, **결론**)를 사용하세요.
 - 결과는 기본적으로 **최신순**으로 정렬됩니다. 결과 하단의 정렬 메뉴에서 **관련도순** 또는 **오래된순**으로 변경하세요.
@@ -73,7 +71,7 @@ Loomio는 여러 그룹의 토론과 결정을 찾을 수 있는 다양한 방�
 
 태그는 프로젝트, 팀, 업무 분야처럼 그룹에서 정한 이름으로 관련 토론, 투표, 결론, 댓글을 묶습니다.
 
-![](tags.png)
+![All Hands Sailing Club 태그 목록이 표시된 카테고리 태그 필터 드롭다운](tags.png)
 
 **스레드**, **투표**, **할 일**에서 태그를 선택하면 해당 태그가 지정된 항목이 표시됩니다. 토론 안에서는 사이드바의 태그를 선택해 해당 태그가 지정된 댓글, 투표, 결론과 각 항목이 답글로 달린 원래 항목을 함께 확인하세요.
 

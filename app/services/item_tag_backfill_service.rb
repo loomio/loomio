@@ -56,16 +56,16 @@ class ItemTagBackfillService
       { id: id, tags: TagService.clean_tag_names(assignments.flat_map(&:last)),
         has_tagged_replies: assignments.any? { |row| row[1] && row[1] > 0 } }
     end
-    bind = ActiveRecord::Relation::QueryAttribute.new('summaries', summaries.to_json, ActiveRecord::Type::String.new)
-    connection.exec_update(<<~SQL, 'Backfill topic tag summaries', [bind])
+    sql = Arel.sql(<<~SQL, summaries.to_json)
       WITH desired AS (
         SELECT id, ARRAY(SELECT jsonb_array_elements_text(tags))::varchar[] AS tags, has_tagged_replies
-        FROM jsonb_to_recordset($1::jsonb) AS records(id bigint, tags jsonb, has_tagged_replies boolean)
+        FROM jsonb_to_recordset(?::jsonb) AS records(id bigint, tags jsonb, has_tagged_replies boolean)
       )
       UPDATE topics SET tags = desired.tags, has_tagged_replies = desired.has_tagged_replies
       FROM desired WHERE topics.id = desired.id
         AND ROW(topics.tags, topics.has_tagged_replies) IS DISTINCT FROM ROW(desired.tags, desired.has_tagged_replies)
     SQL
+    connection.update(sql, 'Backfill topic tag summaries')
   end
 
   # Preserve searchable text and timestamps. Use the same kept-contribution
@@ -77,7 +77,7 @@ class ItemTagBackfillService
       .where(TopicItem.arel_table[:itemable_type].eq(documents[:searchable_type]))
       .where(TopicItem.arel_table[:itemable_id].eq(documents[:searchable_id]))
       .select(:tags).order(:id).limit(1).to_sql
-    connection.exec_update(<<~SQL, 'Backfill search document tags')
+    connection.update(<<~SQL, 'Backfill search document tags')
       WITH desired AS MATERIALIZED (
         SELECT id, COALESCE((#{assignment}), ARRAY[]::varchar[]) AS tags
         FROM pg_search_documents WHERE id IN (#{ids.join(',')})

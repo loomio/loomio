@@ -1,14 +1,14 @@
 ---
 title: בעלי זכות הצבעה כנציגים
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: e9c02dcfda0661e3
+  introduction: ee2e0e3f9880df1a
 title_source: 71bebf9802e7d67d
 title_generated: 61b4bf024e41ccf8
 ---
@@ -31,8 +31,6 @@ title_generated: 61b4bf024e41ccf8
 
 בעת בחירת האנשים שיוזמנו להצביע, יש לבחור **נציגים של [שם הקבוצה]**.
 
-![האפשרות נציגים של קואופרטיב חלב שיבולת שועל בטופס ההזמנה להצבעה](poll_invite_delegates_group.png)
+![האפשרות נציגים של מועדון השייט All Hands בטופס ההזמנה להצבעה](poll_invite_delegates_group.png)
 
 כדי להציג את כל הנציגים בקבוצה, יש לפתוח את הלשונית **חברים** ולבחור **נציגים** מתפריט הסינון.
-
-![האפשרות נציגים במסנן החברים](members_list_delegates.png)

@@ -1,52 +1,52 @@
 ---
 sections:
   introduction: f04bfcfd5d767c24
-  thread-anatomy: 8c8f6393917dc4e4
-  discussion-context: 82cfa27c1c3e6161
-  notify-people-about-context-changes: 89165c012a1a710e
-  navigation: d407d6a14fe4ba30
+  thread-anatomy: 4faed23bcbb87d83
+  discussion-context: 618e73dc73c11ff4
+  notify-people-about-context-changes: 4742a1773412e7ab
+  navigation: 6e0afb64268e0910
   notifications-and-members: 21bb3b5d392c31c2
-  email-notifications-for-this-thread: 3815be85f7e40239
+  email-notifications-for-this-thread: a24de41ee093fc34
   invite-people: 4759f5db4b8b6c31
-  seen-by: 881b42cd1a2fed4d
+  seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: 9e1723af3ef1c96f
-  actions: 2a239569629d46a9
-  print: b626084908f85a8c
-  markdown: f6468648c2fd6b91
-  pin-or-unpin-a-thread: 25265a99d3883d8f
-  move-a-thread: 4d7231526110d371
+  thread-settings-and-display: e61dd99c32d53f96
+  actions: 22746686ff95df3c
+  print: f6630386810b976f
+  markdown: e253021cb31612fb
+  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
+  move-a-thread: 5ba69aa1ab40356a
   lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: afd0742cbbb13eea
+  delete-a-thread: 6f5d63ebb8840a92
 generated:
   introduction: 055fe3552c6366bf
-  thread-anatomy: 3bd0caa4a05092de
-  discussion-context: 8fa7acfafef13f5a
-  notify-people-about-context-changes: b85658d66fef86e2
-  navigation: 779b0664d65c68c2
+  thread-anatomy: d3be70ac10072aef
+  discussion-context: 7a1ff18dde6ceecb
+  notify-people-about-context-changes: 7324c3b72209a099
+  navigation: be865d3256221cc7
   notifications-and-members: 3dde6822299bd33f
-  email-notifications-for-this-thread: 2c67e6e11a5b4f35
+  email-notifications-for-this-thread: ab96c3b813007bb0
   invite-people: b24eebad3d055fb3
-  seen-by: b0a410a29b3798f9
+  seen-by: 630c32c98cd7a2a7
   notified: 576e3d2669a5ab33
-  thread-settings-and-display: 69fe04a1370a682a
-  actions: d897922402cc1efe
-  print: 840e9d1741cfd7ba
-  markdown: 54f6b0e05d2fddd1
-  pin-or-unpin-a-thread: 3e1a707b89f6c0bb
-  move-a-thread: 50967e62a67c1477
+  thread-settings-and-display: '08728b35c5ff5140'
+  actions: fe039605af0cd6a3
+  print: ca58d88604ffc93f
+  markdown: 7f6225f4effe789b
+  pin-or-unpin-a-thread: b42a46e952c75203
+  move-a-thread: 39ea0310fadfb45d
   lock-or-unlock-a-thread: 0e00eee9cce89954
-  delete-a-thread: b1cd4b448ae64329
+  delete-a-thread: 7728121c81b9d589
 title: 스레드 사용하기
 title_source: 99e2d1eb313f35c4
 title_generated: f9f56e0b6f80016d
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
-  markdown: check the interface label "**동의**" for "**Agree**"; check the interface label "**기권**" for "**Abstain**"
+  markdown: check the interface label "**합계**" for "**Total**"; check the interface label "**동의**" for "**Agree**"; check the interface label "**동의**" for "**Agree**"
 ---
 
 <!-- translation-section: introduction -->
@@ -61,7 +61,7 @@ needs_review:
 
 일반적인 스레드는 다음과 같습니다.
 
-![](thread_navigation.png)
+![제목, 태그, 배경, 예산 표, 댓글, 제안, 오른쪽 사이드바가 표시된 레가타 자금 승인 스레드](thread_navigation.png)
 
 스레드의 주요 구성 요소는 다음과 같습니다.
 
@@ -78,13 +78,9 @@ needs_review:
 
 **배경**은 스레드 맨 위에 있으며 대화나 결정의 주제와 목적을 설명합니다.
 
-![](thread_context.png)
-
 토론을 시작할 때 배경을 작성하며, 연필 아이콘(**수정**)을 눌러 내용을 업데이트할 수 있습니다. 대화가 진행되면 새로운 배경 정보, 의제 또는 최종 결론을 배경에 추가할 수 있습니다.
 
 텍스트 입력란 아래의 서식 도구 모음에서 텍스트 서식을 지정하고, 파일을 첨부하고, 이미지를 삽입하고, 동영상을 삽입할 수 있습니다. [텍스트 서식 지정 및 파일 첨부](/en/user_manual/discussions/formatting/)를 참고하세요.
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -95,8 +91,6 @@ needs_review:
 ![변경 사항 요약과 알림 수신자를 지정하며 토론 배경 수정](../notifying_people/thread_editcontext.png)
 
 스레드에는 배경을 수정했다는 사실이 기록되며, 알림을 받을 사람에게 요약 내용이 전달됩니다.
-
-![토론 배경이 수정되었음을 보여 주는 스레드 항목](../notifying_people/thread_edit_comment.png)
 
 <!-- translation-section: navigation -->
 
@@ -112,7 +106,7 @@ needs_review:
 
 `H1`–`H3` 제목이 포함된 댓글, 투표, 제안은 주요 항목 링크에 자동으로 추가됩니다. **바로 이동**에서 원하는 항목을 선택하면 해당 위치로 바로 이동합니다.
 
-![](thread_timeline_1.png)
+![제목, 주요 항목, 읽지 않은 활동이 표시된 오른쪽 사이드바의 바로 이동 탐색](thread_timeline_1.png)
 
 댓글, 투표, 표 또는 결론을 게시하면 Loomio는 직접 게시한 항목을 읽음으로 표시합니다.
 
@@ -128,8 +122,6 @@ needs_review:
 
 현재 알림 설정을 선택하면 Loomio에서 모든 활동에 대한 이메일을 받을지, 직접 알림을 받는 활동에 대해서만 이메일을 받을지, 이메일을 받지 않을지 선택할 수 있습니다. 모든 활동을 선택하면 활동이 많은 스레드에서는 이메일이 많이 올 수 있습니다.
 
-![토론 사이드바에서 알림을 받을 때 이메일 수신이 선택된 상태](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### 초대
@@ -142,9 +134,7 @@ needs_review:
 
 **읽은 사람**에는 누가 언제 스레드를 열었는지 표시됩니다. 주요 참여자가 중요한 정보를 읽었는지 확인하는 데 사용하세요.
 
-![스레드 멤버 영역의 읽은 사람과 알림 전송됨](../notifying_people/thread_engagement.png)
-
-![스레드 멤버를 나열하는 읽은 사람 창](../notifying_people/thread_seenby.png)
+![스레드를 읽은 클럽 멤버를 나열하는 읽은 사람 창](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -161,8 +151,6 @@ needs_review:
 ## 스레드 설정
 
 스레드 관리자와 그룹 관리자는 **스레드 설정**을 선택해 답글 배치 방식을 변경하고 다른 토론 설정을 조정할 수 있습니다.
-
-![](thread_display.png)
 
 ![배치 방식, 투표 제한, 첨부 권한, 댓글 길이 제한이 있는 스레드 설정](thread_layout_options.png)
 
@@ -194,23 +182,17 @@ needs_review:
 
 표시되는 작업은 권한에 따라 다릅니다. 그룹 관리자는 스레드를 관리할 수 있으며, 그룹 설정에 따라 멤버도 일부 관리 작업을 수행할 수 있습니다. [그룹 권한](/en/user_manual/groups/settings/permissions)을 참고하세요.
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### 인쇄
 
 **인쇄**를 선택하면 인쇄에 적합한 스레드 화면이 열립니다. 브라우저의 인쇄 대화상자에서 PDF로 저장하세요.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 **Markdown**을 선택하면 스레드를 구조화된 Markdown으로 내보낼 수 있습니다. **마크다운 복사**를 선택하면 클립보드에 복사하고, **Markdown 다운로드**를 선택하면 회의록, 기록 보관, 문서 또는 AI 도구에 사용할 `.md` 파일로 저장합니다.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 내보낸 문서는 스레드 키, URL, 그룹, 날짜, 태그가 포함된 YAML 머리말로 시작합니다. 이어서 토론 배경과 모든 댓글, 투표, 개별 표, 결론이 스레드의 순서와 계층 구조에 따라 포함됩니다. 각 투표는 하나의 섹션으로 표시되며, 댓글, 개별 표, 결론은 작성자, 작성 시각, 항목 번호, 반응이 표시된 인용문으로 나타납니다.
 
@@ -220,64 +202,58 @@ Loomio는 스레드의 공개 범위 규칙을 따릅니다. 숨겨진 결과와
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 제목과 레이블에는 선택한 언어가 사용됩니다. 참여자가 작성한 내용은 원래 언어로 유지됩니다.
@@ -292,8 +268,6 @@ Supply returnable glass bottles to three cafe customers for six weeks, with one 
 
 **스레드 고정 해제**를 선택하면 스레드가 일반적인 활동 순서로 돌아갑니다.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### 스레드 이동
@@ -305,7 +279,7 @@ Supply returnable glass bottles to three cafe customers for six weeks, with one 
 - **다른 그룹이나 하위 그룹으로 이동:** 사람들을 게스트로 유지하려면 대상 그룹에서 게스트를 초대할 권한이 필요합니다. 기존 게스트의 접근 권한은 유지됩니다.
 - **다이렉트 스레드로 전환:** 이미 참여한 사람의 접근 권한은 자동으로 유지됩니다. 게스트 유지 선택지를 선택하면 현재 다른 멤버와 게스트의 접근 권한도 유지됩니다. 이동하는 사람과 스레드 작성자는 스레드 관리자가 됩니다.
 
-![](../discussion_management/move_thread_select.png)
+![이동 대상 선택기에 All Hands Sailing Club과 하위 그룹이 표시된 스레드 이동 대화상자](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >다이렉트 토론이나 비공개 하위 그룹에서 초안을 시작하고, 준비가 되면 그룹으로 이동하세요.
@@ -329,5 +303,3 @@ Supply returnable glass bottles to three cafe customers for six weeks, with one 
 스레드를 삭제하면 영구적으로 제거되며 되돌릴 수 없습니다. 나중에 필요할 수 있다면 스레드를 잠그세요.
 
 **스레드 삭제**를 선택하고 삭제를 확인하세요.
-
-![](../discussion_management/thread_delete.png)

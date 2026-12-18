@@ -32,8 +32,6 @@ Select **Send me a code**, enter your email address, and submit the form. For pr
 
 If the address belongs to your account, Loomio emails you a six-digit code. Return to the sign-in form, enter the code, and select **Sign in**. Codes expire after 24 hours and can only be used once. If the email does not arrive, check your spam folder and make sure you entered the address on your account.
 
-![The Loomio form for entering a six-digit sign-in code](sign_in_code.png)
-
 After signing in with a code, Loomio offers to set or replace your password, or to add a passkey if your browser supports them. You can skip this and continue using emailed codes.
 
 <!-- translation-section: create-an-account -->

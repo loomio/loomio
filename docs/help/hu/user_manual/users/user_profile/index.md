@@ -1,28 +1,28 @@
 ---
 title: A profilod
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
   passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 47f4e3a3a1dad64b
-  edit-profile: 7bd6f5430f82f756
-  update-your-personal-info: 5c962cb7cca2d304
-  uploading-a-profile-photo: 4c4dc60ae87d2623
+  edit-profile: 14798ade542e799a
+  update-your-personal-info: 32c40bc15240a345
+  uploading-a-profile-photo: '08e8bfea62719346'
   language-settings: dfb00e79cc940a37
-  resetting-your-password: 9129a014f2a15621
+  resetting-your-password: 532233f05b89472b
   merge-accounts: 88472d3fde96b727
   deleting-your-account: d6de50d2f0efad46
   time-zone: bd578df908dc128e
@@ -43,8 +43,6 @@ A profilod segít másoknak felismerni téged a Loomióban. Adj hozzá egy fény
 
 Az oldalsávban a nevedet kiválasztva nyisd meg a **Felhasználói beállítások** menüt, majd válaszd ki a **Profil szerkesztése** lehetőséget. Ha az oldalsáv nincs nyitva, nyisd meg a menügombbal (**☰**).
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## Személyes adataid frissítése
@@ -57,15 +55,13 @@ A profiloldaladon az alábbi mezők bármelyikét módosíthatod:
 - **Bevezetés** — néhány sor, amelyben mesélhetsz magadról a csoportod többi tagjának.
 - **Helyszín** — különböző helyeken vagy távolról működő csoportokban segít másoknak megtudni, hol vagy.
 
-![](user_profile.png)
+![A Profil szerkesztése űrlap a név, e-mail cím, felhasználónév, bevezetés, helyszín, nyelv és időzóna beállításaival](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## Profilkép feltöltése
 
 Amikor létrehozod a Loomio-fiókodat, alapértelmezés szerint a neved kezdőbetűi jelennek meg profilképként. Fénykép feltöltéséhez válaszd ki a képedet a profiloldaladon.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -84,8 +80,6 @@ Az időpontszavazás lehetőségei a profilodban mentett időzónát használjá
 ## Jelszavad visszaállítása
 
 A jelszavad módosításához az oldalsávban a nevedet kiválasztva nyisd meg a **Felhasználói beállítások** menüt, majd válaszd ki a **Jelszó visszaállítása** lehetőséget.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

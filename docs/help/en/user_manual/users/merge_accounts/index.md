@@ -21,9 +21,6 @@ You need access to both accounts and to the email address of the account to keep
 1. Sign in to the **account to retire**.
 2. Open the sidebar and select your name to open **User settings**.
 3. Select **Merge accounts**.
-
-![The profile actions with Merge accounts highlighted](merge_accounts_profile.png)
-
 4. Enter the email address of the **account to keep** and select **Send verification email**. For privacy, Loomio always shows the same confirmation and signs you out. If an account uses that address, Loomio sends it a verification email.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

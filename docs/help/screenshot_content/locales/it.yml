@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (it — Italiano)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: it
+base:
+  group:
+    name: Circolo Velico Tutti in Coperta
+    description: |
+      Ti diamo il benvenuto nel gruppo di esempio **Circolo Velico Tutti in Coperta**, un circolo comunitario di 210 membri dedicato a derive, barche a chiglia e scuola vela, gestito da un comitato di volontari eletto.
+
+      Scopri come un circolo gestito dai membri sposta le approvazioni fuori dalle chat di gruppo caotiche così che le riunioni mensili del comitato restino strategiche, organizza **elezioni del comitato con sistema STV** trasparenti, approva i budget delle regate con la chiara verifica del Tesoriere e invita i membri a ripartire insieme i fondi per la flotta del circolo.
+
+      *Ispirato dai nostri amici di [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), un club di dragon boat di Wellington il cui comitato di volontari ha spostato le decisioni quotidiane su Loomio per mantenere le riunioni mensili concentrate sull'attività in acqua.*
+  tags:
+    start_here: Inizia da qui
+    elections_dues: Elezioni e quote
+    regatta_funding: Regate e fondi
+    safety_racing: Sicurezza e regate
+    club_fleet: Flotta del circolo
+  people:
+    jo:
+      title: Commodoro del circolo
+    ryan:
+      title: Tesoriere e sponsorizzazioni
+    mei:
+      title: Allenatrice capo · Flotta derive
+    sam:
+      title: Segretario del circolo
+    tessa:
+      title: Responsabile sicurezza e cantiere
+    mateo:
+      title: Capitano regate barche a chiglia
+    hannah:
+      title: Vela sociale e nuovi membri
+    devon:
+      title: Referente intercircolo e porto
+    priya:
+      title: Responsabile scuola vela giovanile
+    liam:
+      title: Skipper gommone di soccorso e ufficiale di regata
+  discussions:
+    welcome_club_guide:
+      title: Benvenuto al Circolo Velico Tutti in Coperta — Come prendiamo decisioni insieme
+      description: |
+        Ti diamo il benvenuto al **Circolo Velico Tutti in Coperta**, casa di 210 velisti tra la nostra flotta giovanile Optimist e Laser, le regate serali del mercoledì su barche a chiglia e le sessioni di scuola vela del fine settimana.
+
+        Abbiamo spostato qui la governance del circolo da WhatsApp e dalle conversazioni via email così che le nostre riunioni mensili del comitato possano concentrarsi su **strategia ed esperienza dei membri**, anziché smaltire approvazioni di routine.
+
+        ### Come partecipano i membri
+        - **Elezioni e quote:** I seggi annuali del comitato sono assegnati con il Voto Singolo Trasferibile (STV) affinché ogni flotta sia rappresentata equamente.
+        - **Approvazioni di regate e budget:** Le richieste di finanziamento includono un PDF di budget chiaro e la verifica delle riserve del Tesoriere prima del voto.
+        - **Protocolli di sicurezza e regate:** Ufficiali di regata, allenatori e skipper dei gommoni di soccorso definiscono le regole in acqua in modo asincrono prima di confermarle.
+        - **Fondo annuale per la flotta del circolo:** Ogni membro in regola con la quota riceve 6 punti per il voto a punti per aiutare a decidere le priorità dell'avanzo di bilancio.
+
+        *Suggerimento:* Puoi rispondere a qualsiasi email di notifica direttamente dalla tua posta in arrivo, oppure aprire il link per votare in pochi secondi dal telefono.
+      tags:
+      - Inizia da qui
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Piccolo promemoria per i nuovi membri: non serve far parte del comitato per commentare o suggerire idee! Menziona `@jo_allhands` o `@sam_allhands` se vuoi aiuto per preparare una proposta dei membri.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Elezione annuale del comitato 2026 (STV) e quote associative
+      description: |
+        È il momento della nostra votazione annuale! Tutti i membri in regola con la quota possono votare sui due punti qui sotto:
+
+        ### 1. Elezione di 3 membri del comitato (Voto Singolo Trasferibile — STV)
+        Cinque membri si sono candidati per tre seggi biennali vacanti nel comitato. Ordina i candidati per preferenza (1 = prima scelta). Il sistema STV garantisce una rappresentanza equilibrata tra le flotte derive, barche a chiglia, vela sociale e giovanile.
+
+        - **Mei-Ling Zhou** — Allenatrice capo derive; focus sui percorsi di allenamento e sulla sicurezza nelle regate invernali.
+        - **Devon Okafor** — Referente porto; focus sugli ormeggi reciproci e sull'accesso condiviso allo scivolo.
+        - **Priya Nair** — Responsabile giovanile; focus sulle giornate di scuola vela con le scuole e sulle borse di studio giovanili.
+        - **Mateo Silva** — Capitano barche a chiglia; focus sulla logistica delle regate e sulla manutenzione del cantiere.
+        - **Hannah Brooks** — Responsabile vela sociale; focus sull'accoglienza dei principianti e sui barbecue del venerdì sera.
+
+        ### 2. Definizione delle quote associative annuali 2026–27
+        Con l'aumento dell'8% dei costi di ormeggio in marina e assicurazione nautica, il comitato propone di adeguare la quota annuale standard da **$150 a $165**, mantenendo invariata la nostra fascia **Studenti / Ridotta / Agevolata da $75**.
+      tags:
+      - Elezioni e quote
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: 'Sono felicissima che manteniamo invariata la fascia ridotta da $75: diversi velisti universitari mi hanno detto che è proprio ciò che ha reso possibile iscriversi a Tutti in Coperta questa stagione.'
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands D'accordo! Anche lasciando invariata la fascia da $75, l'adeguamento di $15 sulle quote standard copre l'aumento di ormeggi e assicurazione con $1,400 di margine."
+    nationals_regatta_funding:
+      title: 'Approvazione fondi regata: Campionati Costieri Regionali 2026 ($5,000)'
+      description: |
+        Quattordici derive del circolo e quattro equipaggi di barche a chiglia (46 velisti in totale) si sono qualificati per i **Campionati Costieri Regionali 2026**.
+
+        Anziché scambiarci fogli di calcolo avanti e indietro via email, il dettaglio completo dei costi e la verifica delle riserve del Tesoriere sono allegati qui sopra in un PDF di una pagina.
+
+        ### Riepilogo (USD)
+        | Voce | Costo |
+        | :--- | ---: |
+        | Quote di iscrizione alla regata (14 derive + 4 barche a chiglia) | $1,900 |
+        | Trasporto su carrello multibarche e gru allo scivolo | $1,450 |
+        | Carburante allenatore e gommone di soccorso + boe di regata | $450 |
+        | Contributi di viaggio per giovani e velisti con agevolazione (8 × $150) | $1,200 |
+        | **Totale** | **$5,000** |
+        | *Meno sponsorizzazione confermata Harbourfront Chandlery* | *-$2,200* |
+        | **Richiesta netta dal Fondo Riserva Regate del circolo** | **$2,800** |
+      tags:
+      - Regate e fondi
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Verifica del Tesoriere completata: la sponsorizzazione da $2,200 di Harbourfront Chandlery è già sul nostro conto, quindi prelevare $2,800 lascia **$8,600** nel Fondo Riserva Regate, ben al di sopra della nostra soglia di emergenza di $8,000 per gommone di soccorso e ormeggi.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Fantastico vedere 8 contributi di viaggio dedicati a giovani e agevolati inseriti direttamente nel budget della regata invece di gestirli caso per caso!"
+    winter_safety_policy:
+      title: Regate serali invernali e protocollo di sicurezza in acqua (maggio–settembre)
+      description: |
+        Con le giornate che si accorciano e la temperatura dell'acqua del porto che scende, i nostri ufficiali di regata e gli skipper dei gommoni di soccorso stanno finalizzando il **Protocollo invernale di sicurezza e regate** (maggio–settembre).
+
+        ![Barca a vela del circolo Tutti in Coperta in navigazione al tramonto](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Regole invernali proposte
+        1. **Gommone di soccorso in acqua** per ogni regata o allenamento del circolo con 3 o più derive in acqua.
+        2. **Giubbotti salvagente e radio VHF funzionante sul canale 77** obbligatori per tutte le barche che escono dopo le 16:30.
+        3. **Registro di uscita a terra firmato** (nome della barca, numero di membri dell'equipaggio, rientro previsto) prima di lasciare lo scivolo.
+        4. **Limite di vento:** Passaggio automatico al percorso nella baia interna se le raffiche sostenute superano i 22 nodi.
+
+        Esamina la proposta e vota qui sotto: confermeremo il protocollo definitivo prima del 1° maggio.
+      tags:
+      - Sicurezza e regate
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Come skipper di gommone di soccorso, appoggio tutti e quattro i punti — **un solo dubbio però**: a giugno/luglio abbiamo solo 3 skipper patentati, quindi richiedere un gommone per *ogni* allenamento del sabato mattina con 3 derive potrebbe costringerci a cancellazioni dell''ultimo minuto se qualcuno sta male. Potremmo consentire ai velisti adulti esperti di fare uscite in coppia nella baia interna riparata quando il vento è sotto i 12 nodi?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Osservazione super pratica: ho aggiornato la proposta qui sotto per consentire le uscite in coppia nella baia interna riparata sotto i 12 nodi agli equipaggi adulti quando non è disponibile uno skipper di gommone, mantenendo il gommone obbligatorio per le sessioni giovanili e le regate in porto aperto. Così funziona?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Voto dei membri: Ripartizione del fondo flotta e stagione del circolo da $12,000'
+      description: |
+        Grazie all'ottima raccolta fondi delle regate estive e a un buon avanzo di bilancio quest'anno, abbiamo **$12,000 USD** da reinvestire nel circolo per la stagione 2026–27.
+
+        Cinque progetti proposti dai membri soddisfano i nostri criteri di sicurezza e budget. Usa il **Voto a punti** qui sotto per distribuire i tuoi **6 punti** tra le priorità che ritieni più importanti: i primi due progetti saranno finanziati integralmente questa primavera.
+      tags:
+      - Flotta del circolo
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Il circolo vicino nel porto si è offerto di dividere 50/50 la manutenzione del verricello e della rampa dello scivolo se aggiorniamo le rastrelliere condivise del cantiere, quindi quell'opzione fa rendere ancora di più il nostro budget.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Elezione di 3 membri del comitato (Voto Singolo Trasferibile — STV)
+      details: Ordina i 5 candidati per preferenza (1ª scelta, 2ª scelta, ecc.). Tre seggi sono vacanti; è richiesto un quorum del 50% dei membri.
+      options:
+      - Mei-Ling Zhou (Allenamento derive)
+      - Devon Okafor (Porto e ormeggi)
+      - Priya Nair (Scuola vela giovanile)
+      - Mateo Silva (Barche a chiglia e logistica)
+      - Hannah Brooks (Eventi sociali e nuovi membri)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Allenamento derive): 1
+          Priya Nair (Scuola vela giovanile): 2
+          Hannah Brooks (Eventi sociali e nuovi membri): 3
+          Devon Okafor (Porto e ormeggi): 4
+        reason: Ottimo equilibrio tra allenamento, crescita giovanile e accoglienza dei nuovi membri.
+      - person: ryan
+        choice:
+          Mateo Silva (Barche a chiglia e logistica): 1
+          Devon Okafor (Porto e ormeggi): 2
+          Mei-Ling Zhou (Allenamento derive): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Allenamento derive): 1
+          Mateo Silva (Barche a chiglia e logistica): 2
+          Devon Okafor (Porto e ormeggi): 3
+        reason: Il coordinamento del cantiere e degli allenamenti sono le priorità principali di quest'anno.
+      - person: sam
+        choice:
+          Priya Nair (Scuola vela giovanile): 1
+          Hannah Brooks (Eventi sociali e nuovi membri): 2
+          Mei-Ling Zhou (Allenamento derive): 3
+      - person: liam
+        choice:
+          Mateo Silva (Barche a chiglia e logistica): 1
+          Mei-Ling Zhou (Allenamento derive): 2
+          Devon Okafor (Porto e ormeggi): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Eventi sociali e nuovi membri): 1
+          Priya Nair (Scuola vela giovanile): 2
+          Devon Okafor (Porto e ormeggi): 3
+      - person: devon
+        choice:
+          Devon Okafor (Porto e ormeggi): 1
+          Priya Nair (Scuola vela giovanile): 2
+          Hannah Brooks (Eventi sociali e nuovi membri): 3
+      - person: priya
+        choice:
+          Priya Nair (Scuola vela giovanile): 1
+          Mei-Ling Zhou (Allenamento derive): 2
+          Hannah Brooks (Eventi sociali e nuovi membri): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Allenamento derive): 1
+          Devon Okafor (Porto e ormeggi): 2
+          Priya Nair (Scuola vela giovanile): 3
+    annual_dues_2026:
+      title: 'Mozione: Fissare le quote associative annuali 2026–27 a $165 standard / $75 studenti e agevolata'
+      details: Adeguare la quota associativa annuale standard da $150 a $165 per coprire gli aumenti dell'ormeggio in porto e dell'assicurazione nautica, mantenendo invariata la fascia da $75 per studenti, agevolazioni e difficoltà economiche.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Mantiene in pareggio il nostro bilancio operativo senza intaccare le riserve.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: Tutelare la fascia da $75 mantiene la vela accessibile a tutti.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Mozione: Approvare $2,800 dal Fondo Riserva Regate del Club per i Campionati Regionali (con $2,200 di sponsorizzazione)'
+      details: Approvare il budget totale della regata di $5,000 ($2,200 di sponsorizzazione confermata da Harbourfront Chandlery + $2,800 dal Fondo Riserva Regate del Club), inclusi 8 contributi di trasferta da $150 per giovani e membri in difficoltà economica (vedi PDF allegato).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Blocca le quote di iscrizione anticipate prima della scadenza di venerdì.
+      - person: ryan
+        choice: agree
+        reason: Lascia $8,600 in riserva, al di sopra della nostra soglia minima di $8,000.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: I nostri giovani velisti di derive si sono allenati duramente per tutto l'inverno.
+      - person: priya
+        choice: agree
+        reason: Grazie per aver incluso gli 8 contributi di trasferta!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Mozione: Adottare il Protocollo invernale di sicurezza e regata 2026'
+      details: 'Adottare il protocollo invernale in 4 punti: gommone di assistenza per tutte le sessioni con 3 o più derive, giubbotti salvagente e VHF canale 77 obbligatori dopo le 16:30, registro di uscita a terra firmato e ripiego nella baia interna oltre i 22 nodi.'
+      revised_details: 'Aggiornato dopo il feedback degli skipper dei gommoni di assistenza: Adottare il Protocollo invernale di sicurezza 2026: gommone di assistenza obbligatorio per le sessioni giovanili e le regate in porto aperto (navigazione in coppia nella baia interna riparata consentita agli equipaggi adulti sotto i 12 nodi quando non è disponibile uno skipper di assistenza), giubbotti salvagente e VHF canale 77 obbligatori, registro di uscita a terra firmato e ripiego oltre i 22 nodi.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Serve l'eccezione per la navigazione in coppia con acqua calma nella baia interna riparata, così gli equipaggi adulti non devono annullare gli allenamenti delle 9:00 quando in città ci sono solo 2 skipper per i gommoni di assistenza.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: 'La clausola aggiornata per la baia interna con acqua calma risolve il problema: felice di dare il mio supporto!'
+    equipment_dot_vote:
+      title: Ripartizione del fondo di $12,000 per la flotta e la stagione del club
+      details: Distribuisci i tuoi 6 punti tra le cinque priorità proposte dai membri qui sotto. Le prime due priorità saranno finanziate questa primavera.
+      options:
+      - 2 nuove derive Optimist da allenamento per il club con set di vele
+      - Rastrelliera coperta in cantiere e potenziamento del verricello dello scivolo (spesa divisa al 50/50 con il circolo vicino)
+      - Borse di studio per corsi di vela per giovani e studenti delle superiori
+      - Revisione del motore fuoribordo del gommone di assistenza e radio VHF portatili
+      - Tenda da sole per la terrazza della sede e bandiere per la linea di partenza delle regate
+      votes:
+      - person: jo
+        choice:
+          Borse di studio per corsi di vela per giovani e studenti delle superiori: 3
+          Revisione del motore fuoribordo del gommone di assistenza e radio VHF portatili: 3
+        reason: Prima le dotazioni di sicurezza, oltre a far crescere il nostro vivaio giovanile.
+      - person: ryan
+        choice:
+          Rastrelliera coperta in cantiere e potenziamento del verricello dello scivolo (spesa divisa al 50/50 con il circolo vicino): 4
+          Revisione del motore fuoribordo del gommone di assistenza e radio VHF portatili: 2
+      - person: mei
+        choice:
+          2 nuove derive Optimist da allenamento per il club con set di vele: 4
+          Borse di studio per corsi di vela per giovani e studenti delle superiori: 2
+        reason: Nuove derive del club aiutano i principianti a scendere subito in acqua.
+      - person: tessa
+        choice:
+          Revisione del motore fuoribordo del gommone di assistenza e radio VHF portatili: 4
+          Rastrelliera coperta in cantiere e potenziamento del verricello dello scivolo (spesa divisa al 50/50 con il circolo vicino): 2
+      - person: devon
+        choice:
+          Rastrelliera coperta in cantiere e potenziamento del verricello dello scivolo (spesa divisa al 50/50 con il circolo vicino): 5
+          Borse di studio per corsi di vela per giovani e studenti delle superiori: 1
+        reason: Dividere i costi al 50/50 raddoppia il valore del nostro investimento.
+      - person: priya
+        choice:
+          Borse di studio per corsi di vela per giovani e studenti delle superiori: 4
+          2 nuove derive Optimist da allenamento per il club con set di vele: 2
+      - person: hannah
+        choice:
+          Tenda da sole per la terrazza della sede e bandiere per la linea di partenza delle regate: 3
+          Borse di studio per corsi di vela per giovani e studenti delle superiori: 3
+      - person: mateo
+        choice:
+          2 nuove derive Optimist da allenamento per il club con set di vele: 3
+          Tenda da sole per la terrazza della sede e bandiere per la linea di partenza delle regate: 3
+      - person: liam
+        choice:
+          Revisione del motore fuoribordo del gommone di assistenza e radio VHF portatili: 5
+          Rastrelliera coperta in cantiere e potenziamento del verricello dello scivolo (spesa divisa al 50/50 con il circolo vicino): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Ho aggiunto alla mozione l'eccezione per la navigazione in coppia degli equipaggi adulti nella baia interna riparata con acqua calma (<12 nodi): pronta per un'altra occhiata!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Perfetto: cambio subito il mio voto in Accordo."
+group:
+  name: Circolo Velico Tutti in Coperta
+  manual_description: |
+    Un circolo velico comunitario di 210 membri dedicato a derive, barche a chiglia e scuola vela, gestito da un comitato di volontari eletto.
+
+    Usiamo Loomio per le **elezioni del comitato**, i **budget delle regate**, i **protocolli di sicurezza in acqua** e le **priorità annuali della flotta del circolo**. Leggi il nostro [Statuto del circolo e manuale di sicurezza](https://example.com/all-hands-handbook) prima di partecipare a una serie di regate.
+profile:
+  jo_introduction: Commodoro del Circolo Velico Tutti in Coperta. Regatante su derive, ufficiale di regata e crocierista nel porto nel fine settimana.
+  jo_location: Porto di Wellington
+extra_tags:
+  boatyard: Cantiere
+  clubhouse_social: Sede e vita sociale
+subgroups:
+  committee:
+    name: Comitato
+    description: Comitato di volontari eletto che gestisce la governance del circolo, i budget e le politiche annuali.
+  race_safety:
+    name: Squadra regate e sicurezza
+    description: Ufficiali di regata, allenatori e skipper dei gommoni di soccorso che gestiscono i calendari delle regate e la sicurezza in acqua.
+  youth_scholarships:
+    name: Borse di studio giovanili
+    description: Invia una domanda privata per posti alla scuola vela giovanile o contributi di viaggio per le regate. Solo la commissione per le borse di studio può leggere la tua richiesta.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Approvati $2,800 dal Fondo Riserva Regate del Club insieme ai $2,200 di sponsorizzazione di Harbourfront Chandlery. Ryan sbloccherà le quote di iscrizione anticipate e gli 8 contributi di trasferta giovanili entro venerdì.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Adottato il Protocollo invernale di sicurezza e regata 2026 (maggio–settembre), inclusa l'eccezione per la navigazione in coppia nella baia interna riparata sotto i 12 nodi per gli equipaggi adulti. Tessa e Liam esamineranno i registri degli incidenti e la copertura dei gommoni di assistenza alla fine dell'inverno.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair e Mateo Silva sono eletti nel Comitato del Club 2026–28 tramite STV scozzese (quota di Droop). Il loro mandato biennale inizia il 1° maggio.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Allenamento derive): 1
+      Devon Okafor (Porto e ormeggi): 2
+      Mateo Silva (Barche a chiglia e logistica): 3
+      Priya Nair (Scuola vela giovanile): 4
+    reason: Forte guida negli allenamenti e continuità pratica in cantiere per tutte le flotte.
+  thread_navigation_description: |
+    <p>Con le giornate che si accorciano e la temperatura dell'acqua del porto in calo, i nostri ufficiali di regata e gli skipper dei gommoni di assistenza stanno finalizzando il <strong>Protocollo invernale di sicurezza e regata</strong> (maggio–settembre).</p>
+    <h2>Copertura dei gommoni di assistenza</h2>
+    <p>Confermare la copertura degli skipper dei gommoni di assistenza per le sessioni giovanili, le regate in porto aperto e gli allenamenti per adulti nella baia interna con acqua calma.</p>
+    <h2>Dotazioni e limiti di vento</h2>
+    <p>Richiedere giubbotti salvagente, VHF funzionante sul canale 77 dopo le 16:30, registri di uscita a terra firmati e ripiego automatico nella baia interna sopra i 22 nodi.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Il gommone di assistenza 2 ha superato il controllo radio; i VHF portatili di riserva sono carichi nella rimessa barche.
+  - actor: mei
+    body: I giovani velisti sugli Optimist finiranno 30 minuti prima da metà maggio, così da rientrare prima del tramonto.
+  - actor: mateo
+    body: Gli skipper delle barche a chiglia hanno concordato di annotare il numero di persone a bordo sul registro a terra prima di lasciare il porto.
+  - actor: hannah
+    body: Aggiungerò la checklist invernale per giubbotti salvagente e VHF al pacchetto di benvenuto per i nuovi membri.
+  - actor: devon
+    body: Il circolo vicino ha confermato che monitorerà il canale VHF 77 anche il mercoledì sera.
+  - actor: priya
+    body: 'I genitori hanno chiesto se il limite dei 22 nodi si applica anche alla baia interna riparata: possiamo chiarirlo nel testo finale?'
+  - actor: tessa
+    body: 'Ottima osservazione @priya_allhands: gli allenamenti giovanili si fermeranno sopra i 18 nodi anche nella baia interna.'
+  - actor: ryan
+    body: Sacche stagne termiche di riserva e luci stroboscopiche sono coperte dal budget sicurezza di questo trimestre.
+  comment_edit:
+    actor: tessa
+    before: Il briefing degli skipper inizia alle 09:30 nel soppalco della rimessa barche. Porta il numero di registrazione della tua barca.
+    after: Il briefing degli skipper inizia alle 10:15 nel soppalco della rimessa barche. Porta il numero di registrazione della tua barca e un VHF portatile funzionante sintonizzato sul canale 77.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Puoi confermare i turni degli skipper dei gommoni di assistenza prima del briefing serale di sabato?"
+  - actor: ryan
+    body: Ho aggiunto al PDF le cifre aggiornate del Fondo Riserva Regate e il dettaglio dei contributi di trasferta giovanili.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Puoi rivedere la clausola aggiornata sulla baia interna prima di aprire il voto finale?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Avviso della Capitaneria di Porto: spostamento temporaneo di una boa nella baia interna'
+    body: 'L''autorità portuale sposterà la boa #4 della baia interna di 80 metri a nord per lavori di dragaggio la prossima settimana. Dobbiamo aggiornare il foglio percorso della regata serale del mercoledì?'
+manual_polls:
+  sense_check:
+    title: La bozza del Protocollo invernale di sicurezza e regata è pronta per l'approvazione del comitato?
+    details: |
+      <p>Prima di aprire un voto formale sulle regole di sicurezza maggio–settembre, vogliamo fare una rapida verifica delle opinioni tra skipper, allenatori e ufficiali di regata.</p>
+      <p>Controlla le regole sui gommoni di assistenza, l'obbligo del canale VHF 77, la firma del registro di uscita a terra e il limite di vento di 22 nodi. Facci sapere cosa va ancora perfezionato.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Regole chiare e pratiche che ogni flotta può seguire senza burocrazia aggiuntiva.
+    - person: liam
+      icon: abstain
+      reason: Quasi pronta, ma dovremmo aggiungere un'eccezione per la baia interna riparata con acqua calma per gli equipaggi adulti esperti quando mancano skipper per i gommoni di assistenza.
+    - person: mei
+      icon: agree
+      reason: Funziona bene per la flotta giovanile di derive e per gli orari degli allenamenti invernali.
+  advice:
+    title: Scegliere un meccanico nautico per la manutenzione dei fuoribordo dei nostri gommoni di salvataggio
+    details: |
+      <p>Come Responsabile Sicurezza e Cantiere, devo prenotare la manutenzione annuale per entrambi i fuoribordo dei gommoni di salvataggio prima del 1° maggio. Chiedo un parere prima di scegliere tra Harbour Marine ed Eastside Outboards.</p>
+      <p>Condividi pure eventuali esperienze su <strong>tempi di consegna</strong>, <strong>copertura della garanzia</strong> e <strong>disponibilità dei ricambi</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine ha consegnato il Gommone 1 in 48 ore lo scorso inverno e ha le giranti di ricambio in magazzino.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards costa $180 in meno, ma Harbour Marine include una garanzia commerciale di 12 mesi sui ricambi.
+    - person: mei
+      icon: agree
+      reason: La rapidità di consegna è la cosa più importante per non dover annullare le sessioni giovanili del sabato.
+  consent:
+    title: Adottare il Protocollo invernale di sicurezza e regata 2026 (maggio–settembre)
+    details: |
+      <p>Adottare il protocollo invernale di sicurezza in quattro punti per maggio–settembre: gommone di salvataggio in acqua con 3 o più derive, giubbotti salvagente e canale VHF 77 dopo le 16:30, registro di uscita firmato a terra e ripiego nella baia interna sopra i 22 nodi.</p>
+      <p>Il protocollo si applica per una stagione invernale e verrà riesaminato a settembre. È abbastanza sicuro da provarlo?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Fornisce agli ufficiali di regata soglie chiare prima che cali la luce.
+    - person: mei
+      icon: agree
+      reason: Copre bene le nostre sessioni di allenamento giovanili su deriva.
+    - person: liam
+      icon: disagree
+      reason: 'Obiezione: a giugno/luglio abbiamo solo 3 conduttori di gommone abilitati. Consentiamo agli equipaggi adulti esperti di uscire in coppia nella baia interna riparata sotto i 12 nodi per non annullare le esercitazioni.'
+    - person: jo
+      icon: agree
+      reason: Favorevole una volta aggiunta l'eccezione di Liam per gli adulti in acque calme.
+  consensus:
+    title: Adottare il Codice di condotta e la Politica di tutela dei minori di All Hands
+    details: |
+      <p>Questa carta stabilisce standard condivisi per allenatori, ufficiali di regata, skipper, genitori e volontari in tutte le attività del circolo e nelle regate in trasferta.</p>
+      <p>Poiché ogni membro è tenuto a rispettare questi impegni, cerchiamo il consenso unanime prima di pubblicarla nel Manuale del circolo.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Aspettative chiare che tutelano sia i giovani velisti sia gli allenatori volontari.
+    - person: priya
+      icon: agree
+      reason: In linea con le linee guida nazionali della federazione vela sulla tutela dei minori.
+    - person: sam
+      icon: disagree
+      reason: Indichiamo un referente indipendente per la tutela dei minori esterno allo staff tecnico, così le famiglie hanno una persona neutrale a cui rivolgersi.
+    - person: hannah
+      icon: agree
+      reason: Favorevole con l'aggiunta di Sam di un referente indipendente.
+  choose:
+    title: Quali due argomenti richiedono più tempo alla riunione del Comitato della prossima settimana?
+    details: |
+      <p>Abbiamo 45 minuti di tempo libero in agenda alla riunione del comitato di martedì. Scegli fino a <strong>due argomenti</strong> che richiedono una discussione dal vivo invece di un'approvazione asincrona.</p>
+      <p>Ordineremo l'agenda in base alle scelte più votate e assegneremo i materiali di lettura in anticipo.</p>
+    options:
+    - name: Calendario delle regate invernali
+      meaning: Confermare la copertura degli ufficiali di regata e le date di riserva nella baia interna
+    - name: Criteri per le borse di studio giovanili
+      meaning: Rivedere le linee guida per le domande e i massimali dei contributi di trasferta
+    - name: Riparazioni dell'argano dello scivolo
+      meaning: Confrontare i preventivi per il paranco condiviso del cantiere
+    - name: Turni del barbecue serale del venerdì
+      meaning: Coordinare i turni dei volontari in cucina per la primavera
+    votes:
+    - person: jo
+      choices:
+      - Calendario delle regate invernali
+      - Criteri per le borse di studio giovanili
+      reason: Entrambi richiedono l'allineamento del comitato prima del 1° maggio.
+    - person: ryan
+      choices:
+      - Riparazioni dell'argano dello scivolo
+      - Criteri per le borse di studio giovanili
+      reason: I preventivi per l'argano scadono la prossima settimana e le borse di studio incidono sul bilancio.
+    - person: tessa
+      choices:
+      - Calendario delle regate invernali
+      - Riparazioni dell'argano dello scivolo
+      reason: I turni di sicurezza e i lavori allo scivolo dipendono entrambi dai tempi dei fornitori.
+    - person: priya
+      choices:
+      - Criteri per le borse di studio giovanili
+      - Calendario delle regate invernali
+      reason: Le famiglie hanno bisogno delle date per le borse di studio prima dell'inizio del trimestre scolastico.
+    - person: hannah
+      choices:
+      - Turni del barbecue serale del venerdì
+      - Calendario delle regate invernali
+      reason: I nuovi membri fanno affidamento sul calendario delle uscite serali.
+  score:
+    title: Assegna un punteggio alle sedi candidate per la Regata intercircolo di primavera
+    details: "<p>Assegna un punteggio a ciascuna sede da <strong>0 (non adatta)</strong> a <strong>10 (ideale)</strong> in base al riparo dal vento, alla capacità dello scivolo di varo, al parcheggio per più carrelli e all'accesso per gli spettatori.</p>\n"
+    options:
+    - name: Baia interna riparata
+      meaning: Acque protette, ampio scivolo del circolo, facile visibilità per gli spettatori
+    - name: Campo di regata del porto esterno
+      meaning: Brezza più pulita per i cabinati, trasferimento più lungo per i gommoni
+    - name: Marina di East Point
+      meaning: Buon parcheggio per i carrelli, prato limitato per armare le derive
+    - name: Spiaggia di South Cove
+      meaning: Solo varo da spiaggia, esposta alla mareggiata da sud
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: La Baia interna offre il varo più sicuro sia per le derive giovanili sia per i carrelli ospiti.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Il Porto esterno ha il vento migliore per i cabinati, anche se la Baia interna funziona per tutte le flotte.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Tempi di intervento più brevi del gommone di salvataggio rendono la Baia interna molto più sicura con le raffiche primaverili.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: La flotta giovanile Optimist ha bisogno di riparo e di spazio sul prato per armare le barche.
+  rank:
+    title: Classifica le classi di derive scuola per la prossima espansione della flotta
+    details: "<p>Ordina in classifica queste quattro classi di derive in base alle tue preferenze per la nostra flotta scuola, considerando la stabilità per i principianti, il tempo di armo, la disponibilità dei ricambi e lo spazio sulle rastrelliere del cantiere.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: In doppio, scafo resistente in polietilene rotostampato, ottima per ragazzi e adulti
+    - name: ILCA / Laser
+      meaning: Singolo classe olimpica, ricambi facili da trovare, attività agonistica attiva nel circolo
+    - name: Optimist
+      meaning: Ideale per età 8–13 anni, si impila facilmente sulle rastrelliere giovanili esistenti
+    - name: '420'
+      meaning: Barca scuola in doppio ad alte prestazioni, attrezzatura più complessa
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: L'RS Feva unisce i corsi di vela per ragazzi e adulti con una manutenzione minima dello scafo.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Al momento la richiesta più forte viene dalla fascia 9–12 anni.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Le barche in doppio aiutano i nuovi membri a uscire in mare in coppia fin dal primo giorno.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Scafi resistenti e attrezzatura semplice mantengono basse le riparazioni in cantiere.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Facile da varare e recuperare con la brezza invernale.
+  allocate_meanings:
+    2 nuove derive Optimist da allenamento per il club con set di vele: Sostituire due scafi scuola datati per i corsi del fine settimana
+    Rastrelliera coperta in cantiere e potenziamento del verricello dello scivolo (spesa divisa al 50/50 con il circolo vicino): Miglioramento condiviso che raddoppia il contributo del nostro circolo
+    Borse di studio per corsi di vela per giovani e studenti delle superiori: Finanziare 16 posti trimestrali per gli studenti locali
+    Revisione del motore fuoribordo del gommone di assistenza e radio VHF portatili: Revisionare i motori dei gommoni di sicurezza e aggiungere 4 VHF impermeabili
+    Tenda da sole per la terrazza della sede e bandiere per la linea di partenza delle regate: Tenda parasole per i briefing e nuove bandiere per il comitato di regata
+  time_poll:
+    title: Programma il briefing pre-stagionale per ufficiali di regata e skipper dei gommoni
+    details: Seleziona le fasce orarie da 90 minuti che ti vanno bene, così possiamo rivedere i percorsi invernali, le procedure VHF e i controlli dei gommoni di salvataggio.
+    meeting_name: Briefing pre-stagionale per ufficiali di regata e skipper dei gommoni
+    meeting_location: Clubhouse Tutti in Coperta — Soppalco del Rimessaggio
+    vote_reason: Posso scambiare il mio turno in cantiere se il giovedì sera risulta la fascia più votata.
+    outcome_statement: Terremo il briefing pre-stagionale per ufficiali di regata e skipper dei gommoni nel Soppalco del Rimessaggio. Porta il tuo VHF portatile e il registro skipper aggiornato.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Blocca le quote di iscrizione anticipate alla regata prima della scadenza di venerdì.
+    - person: ryan
+      icon: agree
+      reason: Lascia $8,600 nella Riserva Regate, ben al di sopra della nostra soglia minima di $8,000.
+    - person: jo
+      icon: agree
+      reason: Ottimo equilibrio tra iscrizioni agonistiche e 8 borse di viaggio per i giovani.
+  weighted_voting:
+    title: Approva la ripartizione invernale di scivolo e posti barca
+    details: "<p>Ripartizione degli invasi a terra e degli ormeggi alla boa per l'inverno tra i consorzi di barche a chiglia e le flotte derive del circolo. I consorzi completi di barche a chiglia hanno peso 2, i rappresentanti delle flotte derive hanno peso 1 e gli osservatori giovani/sociali hanno peso 0.</p>"
+    weights:
+      mateo:
+        title: Rappresentante Consorzio Barche a Chiglia
+        weight: 2
+      jo:
+        title: Commodoro del Circolo (Barche a Chiglia)
+        weight: 2
+      ryan:
+        title: Tesoriere · Flotta Derive
+        weight: 1
+      mei:
+        title: Capo Allenatore · Flotta Derive
+        weight: 1
+      priya:
+        title: Osservatrice Giovani
+        weight: 0
+      hannah:
+        title: Osservatrice Attività Sociali
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Copre l'aumento dell'8% di ormeggi e assicurazione senza intaccare le riserve.
+    - person: jo
+      icon: agree
+      reason: Mantiene in equilibrio i costi operativi per la stagione 2026–27.
+    - person: hannah
+      icon: agree
+      reason: Proteggere la fascia da $75 per studenti e agevolazioni mantiene la vela accessibile.
+    - person: liam
+      icon: disagree
+      reason: Preferirei diluire l'aumento di $15 su due stagioni.
+    - person: tessa
+      icon: agree
+      reason: Adeguamento ragionevole visto l'aumento dei costi di manutenzione del cantiere.
+calendar:
+  events:
+    committee_meeting:
+      title: Riunione mensile del comitato
+      location: Clubhouse Tutti in Coperta e https://meet.example.com/all-hands-committee
+      details: |
+        <p>Riunione mensile del comitato dei volontari per rivedere il budget dei Campionati Regionali, confermare la copertura di sicurezza delle regate crepuscolari invernali e verificare le priorità di manutenzione del cantiere.</p>
+        <p><mark>Conferma la tua presenza così possiamo preparare il Soppalco del Rimessaggio.</mark> I membri da remoto possono collegarsi tramite il link sopra.</p>
+        <table><thead><tr><th>Punto all'ordine del giorno</th><th>Responsabile</th></tr></thead><tbody><tr><td>Finanziamento Campionati Regionali</td><td>Mateo Silva</td></tr><tr><td>Protocollo di sicurezza invernale</td><td>Tessa Korhonen</td></tr><tr><td>Risultati del Fondo Flotta del Circolo</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Presiedo dal Soppalco del Rimessaggio.
+      - person: ryan
+        icon: agree
+        reason: Porto il riepilogo stampato della Riserva Regate.
+      - person: tessa
+        icon: agree
+        reason: Confermato — porterò il calendario dei turni invernali dei gommoni.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Mi collego online se l'alaggio della barca a chiglia va per le lunghe.
+      - person: liam
+        icon: disagree
+        reason: Fuori per un trasferimento costiero.
+    twilight_race:
+      title: Regata crepuscolare invernale n. 1
+      location: Scivolo Tutti in Coperta e Porto Interno
+      details: "<p>Regata di apertura della serie crepuscolare invernale. Briefing skipper alle 16:45, segnale di avviso alle 17:15, canale VHF 77.</p>"
+    working_bee:
+      title: Armo in cantiere e giornata di lavoro pre-stagionale
+      location: Cantiere e Scivolo Tutti in Coperta
+      details: "<p>Controllo dell'attrezzatura degli Optimist, lavaggio ad alta pressione dello scivolo e ispezione dei giubbotti di salvataggio e dei VHF portatili dei gommoni di sicurezza. Pranzo al barbecue offerto.</p>"
+    open_day:
+      title: Open Day di vela per giovani
+      location: Spiaggia Derive Tutti in Coperta
+      details: "<p>Uscite di prova gratuite di 30 minuti per studenti delle scuole superiori locali e famiglie, curate dal nostro team di allenatori.</p>"
+    agm:
+      title: Assemblea Generale Annuale 2026
+      location: Clubhouse Tutti in Coperta — Sala Principale
+      details: "<p>Relazione annuale del circolo, risultati delle elezioni del comitato con sistema STV scozzese e conferma delle quote associative 2026–27.</p>"
+    subgroup_rib_check:
+      title: Controllo sicurezza e fuoribordo dei gommoni di salvataggio
+      location: Postazione 2 del Cantiere
+      details: "<p>Avviamento pre-invernale del fuoribordo, controllo dello stacco di sicurezza e test del VHF impermeabile sul canale 77 per gli skipper del Team Regate e Sicurezza.</p>"
+  outcome_review:
+    title: Approvare il rinnovo dell'assicurazione nautica
+    details: "<p>Rinnovare l'assicurazione nautica del circolo per scafi, responsabilità civile e gommone di assistenza per la stagione 2026–27.</p>"
+    statement: Assicurazione nautica rinnovata con Harbour Underwriters. Rivedere la valutazione e la franchigia del gommone di assistenza prima dell'inizio delle regate invernali.
+  external_calendar:
+    name: Maree del porto e calendario regate
+    events:
+    - uid: summer-cup
+      name: Coppa d'Estate del Porto
+      location: Porto Esterno
+    - uid: autumn-regatta
+      name: Regata Intercircolo d'Autunno
+      location: Baia Interna Riparata
+    - uid: winter-series
+      name: Serie Invernale Regionale Derive
+      location: Centro Velico del Porto
+    - uid: spring-opening
+      name: Giornata di Apertura della Stagione Primaverile
+      location: Scivolo All Hands
+    - uid: tide-1
+      name: Regata di Alta Marea e Canale di Primavera
+      location: Imboccatura del Porto
+      description: Appuntamento regionale nel porto — partenza dei cabinati All Hands alle 09:30.
+    - uid: tide-2
+      name: Regata a Inseguimento Serale Intercircolo
+      location: Porto Interno
+      description: Regata a inseguimento serale del mercoledì insieme ai circoli vicini del porto.
+    - uid: coastal-champs
+      name: Campionati Regionali Costieri 2026
+      location: Darsena Port Bay
+      description: Campionato regionale di due giorni per le flotte di derive e cabinati.
+templates:
+  discussion_template:
+    name: Richiesta fondi per regata
+    description: Modello standard per budget di regata della flotta e richieste al fondo di riserva
+    default_title: 'Richiesta fondi per regata: [Nome evento]'
+    help: Allega un PDF di 1 pagina con il budget e chiedi al Tesoriere di confermare il saldo del fondo di riserva prima di aprire il voto.
+    tag: Regate e fondi
+    body: |
+      <p><strong>Riepilogo evento e flotta</strong><br>Elenca le barche partecipanti, il numero di velisti e le scadenze di iscrizione.</p>
+      <p><strong>Dettaglio del budget</strong><br>Includi quote di iscrizione, trasporto carrelli, carburante per allenatore/gommone, contributi trasferta giovanili e sponsorizzazioni confermate.</p>
+      <p><strong>Verifica del Tesoriere</strong><br>Conferma che il prelievo netto dal Fondo Regate del Circolo mantenga il saldo sopra la soglia di emergenza di $8,000.</p>
+  poll_template:
+    name: Mozione fondi per regata
+    subtitle: Approva la spesa dal fondo di riserva del circolo con quorum del 50% e visto del Tesoriere
+    help: Usa questa mozione per budget di regata superiori a $1,000. Allega il PDF di riepilogo del budget alla conversazione prima di aprire il voto.
+    example_title: 'Mozione: Approvare $[importo] dal Fondo Regate del Circolo'
+    example_details: |
+      <p><strong>Richiesta netta dal fondo di riserva</strong><br>Indica il budget totale, le sponsorizzazioni confermate e il prelievo netto dal Fondo Regate.</p>
+      <p><strong>Verifica del Tesoriere sul fondo di riserva</strong><br>Conferma che il saldo residuo resti sopra la soglia di $8,000 per gommone di assistenza e ormeggi.</p>
+    tag: Regate e fondi
+    options:
+    - name: Accordo
+      icon: agree
+      meaning: Approva il finanziamento della regata come da budget
+      prompt: Hai condizioni o note per il Tesoriere?
+    - name: Astensione
+      icon: abstain
+      meaning: Neutrale o ti fai da parte per un conflitto di interessi
+      prompt: Perché scegli Astensione?
+    - name: Disaccordo
+      icon: disagree
+      meaning: Non approvi questo finanziamento così com'è proposto
+      prompt: Quale modifica al budget risolverebbe il tuo dubbio?
+formatting_showcase:
+  title: Briefing sicurezza e percorso Regata di Primavera
+  body_html: |
+    <h2>Riepilogo percorso e sicurezza</h2>
+    <p>Tutte le <strong>18 barche del circolo</strong> in partenza per la regata di sabato devono firmare il foglio di uscita a terra e restare in ascolto sul <em>canale VHF 77</em>. <mark>Sopra i 22 nodi si applica il percorso di riserva nella baia interna.</mark></p>
+    <ul><li>Il Gommone di assistenza 1 copre il percorso Optimist giovanile</li><li>Il Gommone di assistenza 2 copre la boa esterna dei cabinati</li></ul>
+    <blockquote><p>Nessuna deriva esce in acqua senza giubbotto salvagente controllato e conteggio dell'equipaggio firmato.</p></blockquote>
+    <table><thead><tr><th>Flotta</th><th>Briefing</th><th>Prima partenza</th></tr></thead><tbody><tr><td>Optimist giovanile</td><td>09:00</td><td>09:45</td></tr><tr><td>Cabinati</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Confermare la prenotazione della gru allo scivolo per il carrello multibarche
+    assignee: mateo
+    done: true
+  - text: Controllare giubbotti salvagente e radio VHF portatili sul Gommone di assistenza 2
+    assignee: liam
+    done: false
+  - text: Erogare i contributi trasferta per la regata giovanile
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Fattura sponsorizzazione Harbourfront Chandlery
+  existing_body: "<p>Ciao Ryan — Harbourfront Chandlery ha confermato la sponsorizzazione da $2,200 per la regata. Potresti controllare i dati fiscali della loro ricevuta prima che aggiorni la conversazione sui fondi del circolo?</p>"
+move_items:
+  side_comment: 'Nota veloce a margine mentre parliamo di trasporto carrelli: il cavo del freno del carrello biasse va sostituito prima della trasferta costiera del mese prossimo.'
+  new_thread_title: Riparazione freni e gancio del carrello multibarche
+  new_thread_body: "<p>Spostato dalla conversazione sui fondi per i Campionati Regionali così possiamo seguire separatamente il cavo del freno del carrello biasse e la revisione.</p>"
+translation_example:
+  translated_body: Come responsabile dei cabinati, posso confermare che quattro barche del circolo sono pronte per la regata di sabato e che possiamo condividere il carrello multibarche.
+chatbots:
+  webhook_name: Chat Circolo Velico Tutti in Coperta
+  matrix_name: 'Matrix Tutti in Coperta #clubhouse'
+  invite_message: 'Il voto sui fondi per la regata è ora aperto: esamina il PDF del budget allegato e invia il tuo voto entro venerdì.'
+playwright_inputs:
+  search_query: circolo
+  at_link_prefix: Controlla i dettagli del budget in @
+  at_link_query: regata
+  comment_draft: Posso portare radio VHF di scorta e controllare il carburante del gommone di assistenza prima di sabato.
+  comment_reply_draft: Grazie — aggiungerò l'eccezione per acqua calma alle note del briefing.
+  comment_mention_prefix: 'Puoi confermare l''orario del briefing sulla sicurezza, '
+  group_mention_prefix: 'Aggiornamento sulla sicurezza invernale per '
+  new_group_name: Alleanza Velica del Porto
+  new_group_description: Coordinamento di regate intercircolo, ormeggi condivisi e formazione sulla sicurezza in tutto il porto.
+  new_subgroup_name: Team Regate e Sicurezza
+  new_subgroup_description: Ufficiali di regata, istruttori e skipper dei gommoni di assistenza che gestiscono il calendario delle regate e la sicurezza in acqua.
+  join_request_intro: Faccio parte dell'equipaggio di una barca a chiglia al marina est e vorrei partecipare alle regate serali del mercoledì e dare una mano nel comitato di regata.
+  parent_group_invite_message: Il Comitato vorrebbe che tutti i membri del circolo esaminassero il protocollo di sicurezza per le regate invernali prima di approvarlo definitivamente per il 1° maggio.
+  guest_invite_message: Apprezzeremmo il tuo parere sul traffico portuale prima di definire il percorso della regata di sabato.
+  poll_reminder_message: Per favore, esprimi il tuo voto entro venerdì così possiamo confermare il protocollo di sicurezza invernale.
+  set_title_value: Responsabile Sicurezza e Cantiere
+  new_thread_title: Turni volontari e piano di sicurezza della Regata di Primavera
+  new_thread_body: "<p>Confermiamo ufficiali di regata, skipper dei gommoni di assistenza e volontari allo scivolo per la Regata di Primavera del mese prossimo.</p><p>Aggiungi il tuo turno preferito (mattina o pomeriggio) in un commento qui sotto.</p>"
+  context_edit_summary: Aggiunta l'eccezione per uscite in coppia in baia interna con acqua calma per equipaggi adulti sotto i 12 nodi.
+  task_draft_1: Confermare la prenotazione della gru allo scivolo
+  task_draft_2: Controllare i giubbotti di salvataggio sul Gommone di Assistenza 2
+  new_tag_name: Cantiere
+  vote_reason_draft: Blocca le quote di iscrizione agevolate e garantisce 8 contributi di trasferta per i giovani.
+  vote_change_reason: La clausola aggiornata per la baia interna con acqua calma risolve il problema — felice di sostenere la proposta!
+  event_form_title: Armo pre-stagione e giornata di lavoro in cantiere
+  event_form_location: Cantiere e Scivolo Tutti in Coperta
+  event_form_details: Controllare l'armo degli Optimist, lavare con l'idropulitrice la rampa dello scivolo e testare tutte le radio VHF portatili prima delle regate invernali.
+  direct_form_title: Fattura sponsorizzazione Nautica del Porto
+  direct_form_body: Puoi controllare i dettagli della ricevuta fiscale per la sponsorizzazione da $2,200 prima che aggiorni la conversazione sulla regata del circolo?

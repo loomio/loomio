@@ -1,38 +1,38 @@
 ---
 title: Kommentit
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
   introduction: '09065cd966dd759c'
-  reading-comments: 2804dad52c91aca3
-  writing-a-comment: bb5c73b74d132614
-  mentioning-people: 9bb2c97436dfdb2b
-  replying-to-a-comment: 94881aeeea2dd484
-  reactions: a8452bef7d012db9
-  translating-comments: 01aa349a9089f52d
+  reading-comments: b288b3fb2d19b2d2
+  writing-a-comment: eac8ea03d6515923
+  mentioning-people: d47074ce21ff4550
+  replying-to-a-comment: '070597566fa89200'
+  reactions: a1d930e5b4dccd60
+  translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: 32582adec1903fef
-  copy-a-comment-link: 84cd4cdaa9ab0c84
-  view-notification-history: 36aa5fdd35851ea4
-  discard-restore-or-delete-a-comment: 751207a4a9e0f998
+  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  copy-a-comment-link: c9fb6b917e5bc5ba
+  view-notification-history: '04280888177283ca'
+  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
 generated:
   introduction: 241009ea0cbc405b
-  reading-comments: c5d55da1ed758a9e
-  writing-a-comment: bf0271cbecb7364e
-  mentioning-people: 6659af81749356c1
-  replying-to-a-comment: 2248d0b679bdfda6
-  reactions: c7232744ecbfac67
-  translating-comments: 6dc742efbfc6c545
+  reading-comments: 3c9242f71db2b744
+  writing-a-comment: e521327f4f4a50e1
+  mentioning-people: c50af31af25d765f
+  replying-to-a-comment: 7ee9a68b646382b6
+  reactions: f6c7e116e0ba9bf4
+  translating-comments: '028446b90e414bb8'
   comment-actions: 54ff803eb7380d17
   add-a-comment-to-jump-to: 32c799e9189389ea
-  edit-a-comment-and-view-changes: 2ef221e1e95f10fa
-  copy-a-comment-link: 9688d2acca62a894
-  view-notification-history: c116d9719221a0da
-  discard-restore-or-delete-a-comment: 7df00b2f82e3c4f5
+  edit-a-comment-and-view-changes: 79ddc13315dd279a
+  copy-a-comment-link: 14bffc971f11f8cf
+  view-notification-history: 1815e124783b0748
+  discard-restore-or-delete-a-comment: 2b3ca943723a8a5d
 title_source: 355f79f29d7d3c2d
 title_generated: 860c8bc41f354032
 ---
@@ -51,7 +51,7 @@ Ketjut avautuvat keskustelun kontekstin kohdalta. Valitse oikean sivupalkin **Si
 
 Lukemattomien kommenttien julkaisuajan vieressä on sininen **uusi**-merkintä.
 
-![](../using_discussions/thread_unread_comments.png)
+![Lukemattomat kommentit merkitty sinisellä uusi-merkinnällä kerhon ketjussa](../using_discussions/thread_unread_comments.png)
 
 <!-- translation-section: writing-a-comment -->
 
@@ -61,23 +61,15 @@ Osallistu keskusteluun kirjoittamalla kommentti. Muut osallistujat voivat vastat
 
 Julkaise kommentti valitsemalla **Lähetä kommentti**.
 
-![](../using_discussions/comment.png)
-
 Kaikki [Tekstin muotoilu ja tiedostojen liittäminen](/en/user_manual/discussions/formatting/) -sivun työkalut ovat käytettävissä kommentteja kirjoittaessasi.
 
 <!-- translation-section: mentioning-people -->
 
 ## Ihmisten mainitseminen
 
-Kirjoita **@**, ala kirjoittaa henkilön nimeä ja valitse hänet luettelosta. Maininta lähettää hänelle ilmoituksen heti. Sen avulla voit pyytää häntä kiinnittämään huomiota asiaan tai vastaamaan.
+Kirjoita **@**, ala kirjoittaa henkilön tai ryhmän nimeä ja valitse se luettelosta. Henkilön mainitseminen lähettää hänelle ilmoituksen heti, jotta voit pyytää hänen huomiotaan tai vastaustaan; ryhmän mainitseminen lähettää ilmoituksen kaikille ryhmän jäsenille.
 
-![Samira Patelin mainitseminen kommentissa](../notifying_people/comment_mention.png)
-
-Jos haluat lähettää ilmoituksen kaikille ryhmässä, kirjoita **@**, ala kirjoittaa ryhmän nimeä ja valitse ryhmä luettelosta.
-
-![Oatmilk Cooperative -ryhmän etsiminen ryhmämainintaa kirjoitettaessa](../notifying_people/mentioning_group_1.png)
-
-![Oatmilk Cooperative valittuna ryhmämaininnaksi](../notifying_people/mentioning_group_2.png)
+![Kommentin kirjoituskenttä, jossa on mainittu jäsen ja ryhmämaininnan automaattisen täydennyksen valikko on auki](../notifying_people/comment_mention.png)
 
 Henkilön mainitseminen ei anna hänelle pääsyä ketjuun. Valitse ketjun sivupalkista **Kutsu ihmisiä**, jos hän ei vielä ole ketjun jäsen.
 
@@ -89,7 +81,7 @@ Voit myös kirjoittaa **@** linkittääksesi suoraan ketjuun, otsikkoon, komment
 
 Vastaa kommenttiin valitsemalla sen alta **Vastaa**. Loomio lisää vastaukseen valmiiksi kommentin kirjoittajan @maininnan, jotta hän saa ilmoituksen, kun julkaiset vastauksen. Poista maininta, jos et halua lähettää hänelle ilmoitusta.
 
-![](../using_discussions/comment_reply.png)
+![Vastauslomake kommentin alla, jossa kirjoittaja on täytetty valmiiksi mainintana](../using_discussions/comment_reply.png)
 
 Voit myös vastata omaan kommenttiisi, jolloin jatkokommentti näkyy sen alla.
 
@@ -101,19 +93,15 @@ Jos Loomion sähköpostiviestissä kerrotaan, että voit vastata sähköpostitse
 
 Reagoi emojilla valitsemalla hymiökuvake. Reaktiot lähettävät kommentin kirjoittajalle ilmoituksen Loomiossa ilman sähköpostia.
 
-![](../using_discussions/reaction.png)
+![Emojireaktioiden valitsin avattuna kommentissa](../using_discussions/reaction.png)
 
 <!-- translation-section: translating-comments -->
 
 ## Kommenttien kääntäminen
 
-Kun kommentti on kirjoitettu eri kielellä kuin omasi, sen alle ilmestyy **Käännä**-painike.
+Kun kommentti on kirjoitettu eri kielellä kuin omasi, sen alle ilmestyy **Käännä**-painike. Lue kommentti omalla kielelläsi valitsemalla **Käännä** tai palaa alkuperäiseen valitsemalla **Alkuperäinen**.
 
-![](../using_discussions/comment_translate.png)
-
-Lue kommentti omalla kielelläsi valitsemalla **Käännä**.
-
-![](../using_discussions/comment_translated.png)
+![Käännetty kommentti, jossa Alkuperäinen-painike on näkyvissä](../using_discussions/comment_translated.png)
 
 <!-- translation-section: comment-actions -->
 
@@ -143,17 +131,9 @@ Voit muokata kommenttia, kun:
 - kirjoitit sen itse ja ryhmä sallii jäsenten muokata omia kommenttejaan; tai
 - olet ryhmän ylläpitäjä ja **Järjestelmänvalvojat voivat muokata jäsenten kommentteja** on käytössä [Ryhmän oikeudet](/en/user_manual/groups/settings/permissions) -asetuksissa.
 
-Muokkaa kommenttia valitsemalla sen alta **Muokkaa**.
+Muokkaa kommenttia valitsemalla sen alta **Muokkaa**. Muokattujen kommenttien alla näkyy **Muokattu**-linkki; katso versiohistoria valitsemalla **Muokattu**. Poistettu teksti on korostettu punaisella ja lisätty teksti vihreällä. Loomio tallentaa, kuka teki kunkin muokkauksen ja milloin.
 
-![](../using_discussions/comment_edit.png)
-
-Muokatun kommentin alla näkyy **Muokattu**-linkki.
-
-![](../using_discussions/comment_show_edits.png)
-
-Katso muokkaushistoria valitsemalla **Muokattu**. Poistettu teksti on korostettu punaisella ja lisätty teksti vihreällä. Loomio tallentaa, kuka teki kunkin muokkauksen ja milloin.
-
-![](../using_discussions/comment_edits.png)
+![Kommentin versiohistorian ikkuna, jossa poistettu ja lisätty teksti on korostettu](../using_discussions/comment_edits.png)
 
 <!-- translation-section: copy-a-comment-link -->
 
@@ -161,19 +141,13 @@ Katso muokkaushistoria valitsemalla **Muokattu**. Poistettu teksti on korostettu
 
 Kopioi kommentin suora URL-osoite valitsemalla **Kopioi linkki**, jotta voit linkittää kommenttiin muualta.
 
-![](../using_discussions/comment_copy_link.png)
-
 <!-- translation-section: view-notification-history -->
 
 ### Ilmoitushistorian katsominen
 
-Avaa kommentin vieressä oleva kolmen pisteen valikko (**⋯**) ja valitse **Ilmoitushistoria**.
+Avaa kommentin vieressä oleva kolmen pisteen valikko (**⋯**) ja valitse **Ilmoitushistoria**, niin näet, kenelle kommentista lähetettiin ilmoitus, milloin kukin ilmoitus lähetettiin ja onko se luettu, jos tämä tieto on saatavilla.
 
-![Ilmoitushistoria kommentin toimintovalikossa](../notifying_people/comment_notification_history.png)
-
-Ilmoitushistoria näyttää, kenelle kommentista lähetettiin ilmoitus ja milloin kukin ilmoitus lähetettiin. Se näyttää myös, onko ilmoitus luettu, jos tämä tieto on saatavilla.
-
-![Ilmoitushistoria kommentista, jossa mainitaan Samira Patel](../notifying_people/comment_notification_example.png)
+![Ilmoitushistoria kommentista, jossa mainitaan kerhon jäsen](../notifying_people/comment_notification_example.png)
 
 <!-- translation-section: discard-restore-or-delete-a-comment -->
 
@@ -181,13 +155,9 @@ Ilmoitushistoria näyttää, kenelle kommentista lähetettiin ilmoitus ja milloi
 
 Kommentin hävittäminen piilottaa sen sisällön ketjusta mutta jättää sen kohdalle merkinnän, jotta kommentin voi palauttaa myöhemmin. Voit hävittää omia kommenttejasi avaamalla kolmen pisteen valikon (**⋯**) ja valitsemalla **Hävitä**. Ryhmän ylläpitäjät voivat hävittää minkä tahansa kommentin.
 
-![](../using_discussions/comment_discard.png)
-
 **Palauta kommentti**
 
 Hävitetyn kommentin kohdalla näkyy merkintä **Kohde poistettu**. Avaa sen kolmen pisteen valikko (**⋯**) ja valitse **Palauttaa** palauttaaksesi kommentin.
-
-![](../using_discussions/comment_restore.png)
 
 **Poista kommentti**
 
@@ -195,12 +165,4 @@ Kommentin poistaminen poistaa sen pysyvästi, eikä poistamista voi kumota.
 
 Ryhmän ylläpitäjät voivat poistaa minkä tahansa hävitetyn kommentin. Jäsenet voivat poistaa omat hävitetyt kommenttinsa pysyvästi, kun **Jäsenet voivat poistaa omia kommenttejaan** on käytössä [ryhmän käyttöoikeuksissa](/en/user_manual/groups/settings/permissions).
 
-![](../using_discussions/permissions_delete_comment.png)
-
-Avaa **Kohde poistettu** -merkinnän kolmen pisteen valikko (**⋯**) ja valitse **Poistaa**.
-
-![](../using_discussions/comment_delete.png)
-
-Vahvista pysyvä poistaminen vahvistusikkunassa.
-
-![](../using_discussions/comment_delete_message.png)
+Avaa **Kohde poistettu** -merkinnän kolmen pisteen valikko (**⋯**), valitse **Poistaa** ja vahvista pysyvä poistaminen.

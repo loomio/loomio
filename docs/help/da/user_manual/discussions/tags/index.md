@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
   template-tags: 3ddcc6c204aa843f
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 3a471d0d9d1c7607
-  apply-tags: 4ed5855d6661fd60
-  create-tags: a65dd2c7087b5810
+  introduction: 8bad124c598ca975
+  apply-tags: 415a4abb6f88ad67
+  create-tags: 2a70f72a1b731786
   template-tags: 6d737bca03ef08b3
-  edit-tags: 78c57684b88ee68d
-  edit-tag-in-thread-or-poll: f1f1d98176e7cf83
+  edit-tags: 9bad7408f4a62a5f
+  edit-tag-in-thread-or-poll: bf862cd297ba5ccc
   tag-contributions: 0f4d21323437c34a
   find-tagged-contributions: b6d6d56647f6d76b
   global-search: a69a18eb60b1d393
 title: Kategori tags
 title_source: c86f6830bf302394
 title_generated: 84692c834c74333c
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Tags tilhører hele organisationen. Et tag oprettet i en hovedgruppe deles med d
 
 På **Alle grupper** eller en gruppeside skal du vælge **Tags** over listen med tråde, afstemninger eller opgaver og vælge et tag for at vise elementer med det tag. Skriv i filterfeltet for at søge i en lang liste.
 
-![](tags_view.png)
+![Gruppens filtermenu Tags, der viser tags for All Hands Sailing Club og Rediger tags](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ På **Alle grupper** eller en gruppeside skal du vælge **Tags** over listen med
 
 Du kan tilføje tags til dine egne diskussioner, afstemninger, konklusioner og kommentarer. Gruppeadmins, trådadmins og personer med tilladelse til at redigere diskussionens kontekst kan tilføje tags til alle elementer i en ulåst tråd. I direkte tråde kan alle deltagere tilføje tags til alle elementer.
 
-Når du starter en tråd eller afstemning, skal du vælge feltet **Tags** og vælge et eller flere tags.
-
-![](tags_add_new.png)
-
-Begynd at skrive for at filtrere listen. Vælg et tag igen, eller vælg **×** på tagget for at fjerne det.
+Når du starter en tråd eller afstemning, skal du vælge feltet **Tags** og vælge et eller flere tags. Begynd at skrive for at filtrere listen. Vælg et tag igen, eller vælg **×** på tagget for at fjerne det.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ Hvem der kan oprette tags, afhænger af roller og tilladelser i gruppen:
 
 For at oprette et tag, mens du starter en tråd eller afstemning, skal du skrive navnet i feltet **Tags** og trykke på Enter.
 
-![opret nyt tag](tags_create_new.png)
+![Tilføjelse af et klubtag og indtastning af et nyt Boatyard-tag i feltet Tags](tags_create_new.png)
 
-![nyt tag oprettet](tags_created_new.png)
-
-Brug korte, genkendelige navne som Økonomi, Ledelse, Emballage eller Cafésamarbejder.
+Brug korte, genkendelige navne som Økonomi, Ledelse, Regattaer eller Klubflåde.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Kun hovedgruppens admins kan omdøbe tags, ændre deres farve, flette dem eller 
 
 Åbn **Tags** på gruppesiden, og vælg **Rediger tags**, eller åbn **Indstillinger**, og vælg **Kategori tags**.
 
-![rediger kategori tags](tags_edit_new.png)
+Vælg blyantikonet ved siden af et tag for at ændre dets navn eller vælge en farve, og vælg derefter **Gem**.
 
-Vælg blyantikonet ved siden af et tag for at redigere det.
-
-![rediger kategori tags](tags_edit_new_pencil.png)
-
-Skift taggets navn, eller vælg en farve, og vælg derefter **Gem**.
-
-![rediger taggets farve](tags_edit_name.png)
+![Dialogboksen til administration af kategori tags under redigering af et tags navn og farve](tags_edit_name.png)
 
 For at flette et tag ind i et andet skal du vælge fletteikonet ved siden af det og vælge det tag, du vil beholde. Alle elementer med det gamle tag flyttes til det valgte tag.
 
 For at slette et tag skal du vælge **Slet** (eller papirkurvsikonet). Det fjerner tagget fra alle diskussioner, afstemninger, konklusioner og kommentarer i organisationen.
-
-![slet tag](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Vælg tags for at tilføje eller fjerne dem. Ændringer gemmes med det samme.
 
 Tagvælgeren viser tags, der bruges i den aktuelle gruppe, ubrugte tags i organisationen og elementets valgte tags. I en organisation med flere grupper skal du vælge **Vis tags fra andre grupper** for at medtage tags, der kun bruges i andre grupper, eller **Vis tags brugt i denne gruppe** for at begrænse listen igen.
 
-![rediger tags i en tråd](tags_thread_edit.png)
+![Indlejret tagvælger åbnet i en tråds overskrift](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

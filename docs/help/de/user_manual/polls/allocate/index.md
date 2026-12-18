@@ -1,26 +1,26 @@
 ---
 title: Punkte verteilen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: d10125de19b0e07a
   when-to-use-allocate: 31bd4a88c84bfaf2
-  example-set-priorities-for-an-annual-strategy-review: 286565336e2bb6c9
-  set-up-the-poll: 02aff5d11a69d90f
-  vote: 04f6bc5bba735513
-  read-the-results: 8f17bcf6c01cba57
-  share-an-outcome: 1a5f3ae9fea57d91
+  example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
+  set-up-the-poll: 2cb6f394ee5170b8
+  vote: 4f38bd9f706584ba
+  read-the-results: 5dba3c34d374e462
+  share-an-outcome: 3d4840a8b6bd9d2c
 generated:
   introduction: c72ebf374ac16e50
   when-to-use-allocate: 0c9d14850f0566e1
-  example-set-priorities-for-an-annual-strategy-review: bf81fa1ae9c1882c
-  set-up-the-poll: 0c20552c4c6d0140
-  vote: e534f3fa93c9a95a
-  read-the-results: 6bebdd99f1e1a177
-  share-an-outcome: 7e99244532a8752f
+  example-set-priorities-for-an-annual-strategy-review: 55946f1e00769d3a
+  set-up-the-poll: ea7eedfa72bcbd2f
+  vote: 149733e58a54eba8
+  read-the-results: 4359bd2aa59ff462
+  share-an-outcome: d7f5d78357847b86
 title_source: c927a8a7c2ce230c
 title_generated: 42b7ab2170081617
 ---
@@ -47,17 +47,17 @@ Die Punkte zeigen relative Prioritäten, keine Menge, die Loomio automatisch zut
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
-## Beispiel: Prioritäten für eine jährliche Strategieüberprüfung festlegen
+## Beispiel: Den Vereinsflottenfonds verteilen
 
-Die Oatmilk Cooperative plant ihre jährliche Strategieüberprüfung. Sie fragt ihre Mitglieder, welche Bereiche die meiste Zeit und Aufmerksamkeit erhalten sollen. Jedes Mitglied erhält zehn Punkte, die es auf fünf Bereiche verteilen kann. So werden relative Prioritäten sichtbar, während zugleich Abwägungen nötig sind.
+Der All Hands Sailing Club verfügt über 12.000 $ Überschuss, die für die Saison 2026–27 wieder in den Verein investiert werden sollen. Jedes Mitglied erhält sechs Punkte, die es auf fünf von Mitgliedern vorgeschlagene Prioritäten verteilen kann. So werden relative Prioritäten sichtbar, während zugleich Abwägungen nötig sind.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Richte die Abstimmung ein
 
-Beschreibe die Entscheidung und was die Punkte darstellen. Füge Optionen mit vergleichbarem Umfang hinzu und lege dann **Punkte pro Person** fest. In diesem Beispiel erhält jede abstimmende Person zehn Punkte, um zu zeigen, wie viel Zeit für die Überprüfung jedes strategischen Bereichs vorgesehen werden soll.
+Beschreibe die Entscheidung und was die Punkte darstellen. Füge Optionen mit vergleichbarem Umfang hinzu und lege dann **Punkte pro Person** fest. In diesem Beispiel erhält jede abstimmende Person sechs Punkte, die sie auf fünf Prioritäten der Vereinsflotte verteilen kann.
 
-![](form.png)
+![Das Formular der Abstimmung „Punkte verteilen“ mit fünf Vereinsprioritäten und sechs Punkten pro Person](form.png)
 
 Ein sehr großes Punktebudget kann eine falsche Genauigkeit vermitteln. Wähle ein Budget, das groß genug ist, um Unterschiede sichtbar zu machen, aber klein genug, um Abwägungen zu erfordern. Stelle klar, ob alle Punkte auf eine einzige Option verteilt werden dürfen.
 
@@ -67,9 +67,9 @@ Ein sehr großes Punktebudget kann eine falsche Genauigkeit vermitteln. Wähle e
 
 Die Teilnehmenden bewegen die Schieberegler, um ihre Punkte zu verteilen. Du kannst Punkte übrig lassen.
 
-![](voting.png)
+![Verteilen von sechs Punkten auf fünf Optionen mit Schiebereglern und Hinzufügen einer Begründung](voting.png)
 
-In diesem Beispiel gibt die abstimmende Person jeweils drei Punkte für **Mitgliederbeteiligung** und **Finanzielle Nachhaltigkeit**, jeweils zwei für **Umweltauswirkungen** und **Personalentwicklung** und keine für **Produkte und Dienstleistungen**. Einer Option null Punkte zu geben, bedeutet nicht unbedingt, dass sie keinen Wert hat. Die abstimmende Person hat ihre begrenzten Punkte möglicherweise einfach anderswo eingesetzt.
+In diesem Beispiel gibt die abstimmende Person drei Punkte für **Segelkurs-Stipendien für Kinder und Jugendliche**, drei Punkte für **Wartung des Außenbordmotors für das Rettungs-RIB & UKW-Handfunkgeräte** und keine Punkte für die anderen drei Projekte. Einer Option null Punkte zu geben, bedeutet nicht unbedingt, dass sie keinen Wert hat. Die abstimmende Person hat ihre begrenzten Punkte möglicherweise einfach anderswo eingesetzt.
 
 <!-- translation-section: read-the-results -->
 
@@ -82,9 +82,9 @@ Im Ergebnis werden die Optionen nach der Gesamtzahl der erhaltenen Punkte geordn
 - **Bedeuten**: der Durchschnitt unter den Abstimmenden, die der Option Punkte gegeben haben; und
 - **Abstimmende**: wie viele Personen der Option mindestens einen Punkt gegeben haben.
 
-![](results.png)
+![Ergebnis der Abstimmung „Punkte verteilen“ mit prozentualem Anteil der Punkte, Gesamtpunktzahl, Durchschnitt und Anzahl der Abstimmenden pro Projekt](results.png)
 
-In diesem Beispiel erhält **Finanzielle Nachhaltigkeit** die meisten Punkte, gefolgt von **Personalentwicklung**. Alle Abstimmenden haben Finanzielle Nachhaltigkeit mit Punkten bedacht. Das zeigt eine breite Übereinstimmung darin, dass dieser Bereich Zeit für die Überprüfung benötigt.
+In diesem Beispiel erhält **Wartung des Außenbordmotors für das Rettungs-RIB & UKW-Handfunkgeräte** die meisten Punkte insgesamt (14 Punkte von vier Abstimmenden), dicht gefolgt von **Segelkurs-Stipendien für Kinder und Jugendliche** (13 Punkte von fünf Abstimmenden). Der Vergleich der Gesamtpunktzahlen mit der Anzahl der Abstimmenden zeigt sowohl starke Unterstützung für die Sicherheitswartung als auch breiten Rückhalt für die Jugendstipendien.
 
 Betrachte die Gesamtpunktzahlen zusammen mit der Anzahl der Abstimmenden und ihren Begründungen, um breit getragene Prioritäten von Bereichen zu unterscheiden, die von weniger Personen stark unterstützt werden.
 
@@ -92,6 +92,4 @@ Betrachte die Gesamtpunktzahlen zusammen mit der Anzahl der Abstimmenden und ihr
 
 ## Teile ein Fazit
 
-Wenn die Abstimmung beendet ist, teile ein Fazit. Da die Abstimmung weder Zeit noch Geld automatisch zuweist, erkläre, wie die Abstimmungsergebnisse verwendet werden. Unter [Ein Fazit teilen](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) erfährst du, wie Fazits funktionieren.
-
-![Ein Fazit, das festlegt, wie die Zeit für die Strategieüberprüfung aufgeteilt wird](outcome.png)
+Wenn die Abstimmung beendet ist, teile ein Fazit. Da die Abstimmung weder Zeit noch Geld automatisch zuweist, erkläre, wie die Auswertung verwendet wird. Unter [Ein Fazit teilen](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) erfährst du, wie Fazits funktionieren.

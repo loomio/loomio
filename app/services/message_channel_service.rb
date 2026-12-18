@@ -2,24 +2,27 @@ class MessageChannelService
   # Publish a changed topic model to group members and direct-topic guests.
   # This replaces operational TopicItem rows whose only purpose was to carry the
   # model through the realtime channel.
-  def self.publish_topic_model(model)
-    PublishTopicModelWorker.perform_later(model.class.name, model.id)
+  def self.publish_topic_model(model, exclude_types: [])
+    PublishTopicModelWorker.perform_later(model.class.name, model.id, exclude_types: Array(exclude_types))
   end
 
   # Guests are not subscribed to the group channel, so each receives the update
-  # on their user channel. Everyone gets the same shared serialization, built
-  # once: serializing per guest made publishing cost grow with the guest count.
-  def self.publish_topic_models(models, topic:, group_id:)
-    data = serialize_shared_models(models)
+  # on their user channel. Materialize the shared serialization once so guest
+  # broadcasts do not re-run ActiveModel::Serializer for every guest.
+  def self.publish_topic_models(models, topic:, group_id:, exclude_types: [])
+    return if models.blank?
+
+    data = serialize_shared_models(models, exclude_types: exclude_types)
     publish_serialized_records(data, group_id: group_id) if group_id
     topic.guests.pluck(:id).each do |user_id|
       publish_serialized_records(data, user_id: user_id)
     end
   end
 
-  def self.serialize_shared_models(models)
-    cache = RecordCache.for_collection(models, nil, [])
-    serialize_models(models, scope: { cache: cache, current_user_id: nil })
+  def self.serialize_shared_models(models, exclude_types: [])
+    exclude_types = Array(exclude_types)
+    cache = RecordCache.for_collection(models, nil, exclude_types)
+    serialize_models(models, scope: { cache: cache, current_user_id: nil, exclude_types: exclude_types })&.as_json
   end
 
   def self.publish_models(models, serializer: nil, scope: {}, root: nil, group_id: nil, user_id: nil, topic_id: nil)

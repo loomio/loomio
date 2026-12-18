@@ -14,9 +14,9 @@ Select **New thread** on your group page or any subgroup page.
 
 Loomio shows your group's [discussion templates](/en/user_manual/discussions/templates/). Choose a template—or **Blank template**—to open the discussion form.
 
-![New thread button on the Oatmilk Cooperative page](new-discussion-button.png)
+![New thread button on the All Hands Sailing Club page](new-discussion-button.png)
 
-![Start a discussion form for planning the returnable bottle trial](new-discussion-example.png)
+![Start a discussion form for planning the Spring Regatta volunteer roster and safety plan](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -35,17 +35,9 @@ The **Invite** field controls who is notified immediately when you start the dis
 
 Group members can see a discussion in their group even if you do not notify them. Adding a group member to **Invite** sends them a notification in Loomio and by email.
 
-Select a group to notify everyone in it, or expand the group to choose individual members. Select **×** beside a name to leave that person out.
+Select a group to notify everyone in it, or expand the group to choose individual members. Select **×** beside a name to leave that person out. You can also type a member's name to select them, or enter an email address to invite a guest. A guest can see and participate in this thread, but cannot see other private discussions in the group unless invited.
 
-![Invite field expanded to show individual recipients](../notifying_people/thread_notification.png)
-
-Start typing a member's name and select them from the list.
-
-![Searching for Samira Patel in the Invite field](../notifying_people/thread_notify_user.png)
-
-Enter an email address to invite a guest. A guest can see and participate in this thread, but cannot see other private discussions in the group unless invited.
-
-![Adding a guest email address to the Invite field](../notifying_people/thread_notify_email.png)
+![Invite field expanded into individual club members while typing an external guest email address](../notifying_people/thread_notification.png)
 
 You can also start a discussion without notifying anyone. Group members can still find it in Loomio and may see it in their catch-up email, depending on their notification settings.
 

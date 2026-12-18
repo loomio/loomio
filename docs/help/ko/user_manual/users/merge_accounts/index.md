@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: a635093fe507085c
-  start-the-merge: db08077177a2e32a
+  start-the-merge: c9a29c781f051500
   verify-the-account-you-want-to-keep: e77feb4c213545d2
   what-happens-after-the-merge: 1a3b8fd88fabfd3d
 title: 계정 통합
 title_source: 3f284252b3814ab3
 title_generated: d148988e86c0a259
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -42,9 +42,6 @@ translated:
 1. **사용을 중단할 계정**으로 로그인하세요.
 2. 사이드바를 열고 이름을 선택하여 **사용자 설정**을 여세요.
 3. **계정 통합**을 선택하세요.
-
-![계정 통합이 강조 표시된 프로필 작업 메뉴](merge_accounts_profile.png)
-
 4. **유지할 계정**의 이메일 주소를 입력하고 **인증 이메일 보내기**를 선택하세요. 개인정보 보호를 위해 Loomio는 항상 동일한 확인 메시지를 표시하고 로그아웃합니다. 해당 주소를 사용하는 계정이 있으면 Loomio가 그 주소로 인증 이메일을 보냅니다.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

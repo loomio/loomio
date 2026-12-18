@@ -2,40 +2,40 @@
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
-  share-an-outcome: 6a02aed173b368b9
+  round-by-round-details: e56f85e9e615c724
+  share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
   introduction: 85bcf8268b227342
   when-to-use-stv: 285e04454d3e72c1
-  creating-an-stv-election: a48e7a346240358f
+  creating-an-stv-election: 36d93c1c8a183a83
   number-of-seats: fb422306a13dd119
   counting-method: 1dda63a6a1d24921
   quota-type: cb2f2b11322c2ae0
-  how-voting-works: 9d829c50e8f5bad2
+  how-voting-works: 4f4d1562a9754c2a
   how-counting-works: 847d41dd01572b9d
-  understanding-results: a40b1cf548e68e6c
+  understanding-results: 3f66357acb8f2a44
   method-and-quota: b91e00cf6e436934
   elected-candidates: f9adabcdc035d1f5
-  round-by-round-details: b567f21f0a4e1564
-  share-an-outcome: 053c56bf6580e0ec
+  round-by-round-details: 6e3be16ae30af27d
+  share-an-outcome: 24f9e6b1d73be84f
   exporting-ballots: 9473ec840b7c57d4
 title: STV rinkimai
 title_source: cd3e1a4cdc2456a6
 title_generated: 121cc043e3151fbb
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -64,9 +64,9 @@ Naudok STV rinkimus, kai reikia:
 
 Kurdamas apklausą kaip apklausos tipą pasirink **STV rinkimai**, tada pridėk kandidatus kaip apklausos parinktis. Apklausą gali pritaikyti nustatydamas **vietų skaičių**, **skaičiavimo metodą** ir **kvotos tipą**.
 
-Šiame pavyzdyje „Oatmilk Cooperative“ renka tris žmones daugkartinės pakuotės bandymui prižiūrėti. Formoje paaiškinamas vaidmuo, išvardijami penki kandidatai ir naudojamas Škotijos STV su Droop kvota.
+Šiame pavyzdyje „All Hands Sailing Club“ renka tris komiteto narius dvejų metų kadencijai. Formoje paaiškinamas vaidmuo, išvardijami penki kandidatai ir naudojamas Škotijos STV su Droop kvota.
 
-![](form.png)
+![STV rinkimų forma, kurioje rodomos trys vietos, Škotijos STV, Droop kvota ir penki kandidatai](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meek STV apskaičiuoja kvotą neapvalindamas, kaip votes ÷ (seats + 1) Droop at
 
 ## Kaip veikia balsavimas
 
-Šiame pavyzdyje „Oatmilk Cooperative“ renka tris žmones daugkartinės pakuotės bandymui prižiūrėti. Balsuotojai nuvelka kandidatus virš linijos ir sureitinguoja juos pirmumo tvarka:
+Šiame pavyzdyje „All Hands Sailing Club“ renka tris narius į savo savanorių komitetą. Balsuotojai nuvelka kandidatus virš linijos ir sureitinguoja juos pirmumo tvarka:
 
-![](stv-vote-in-progress.png)
+![STV biuletenis su kandidatais, nuvilktais virš linijos pirmumo tvarka](stv-vote-in-progress.png)
 
 - **1 vieta** = labiausiai pageidaujamas kandidatas
 - **2 vieta** = antrasis pasirinkimas
@@ -148,9 +148,9 @@ Jei du ar daugiau kandidatų turi mažiausiai balsų, pašalinamas tas, kuris tu
 
 ## Rezultatų supratimas
 
-Uždarius apklausą, rezultatai pateikiami keliose skiltyse. Šiuose rinkimuose Samira Patel, Alex Morgan ir Morgan Price užima tris komiteto vietas:
+Uždarius apklausą, rezultatai pateikiami keliose skiltyse. Šiuose rinkimuose Mei-Ling Zhou, Priya Nair ir Mateo Silva užima tris komiteto vietas:
 
-![](stv-results-summary.png)
+![STV rezultatų suvestinė, kurioje rodomas Škotijos STV, Droop kvota ir trys išrinkti kandidatai](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -176,11 +176,11 @@ Kartais ankstesni turai negali išspręsti lygiųjų. Jei lygiosios nekeičia to
 
 <!-- translation-section: round-by-round-details -->
 
-### Išsami informacija pagal turus
+### Išsamūs turų duomenys
 
-Išskleisk **Išsami informacija pagal turus**, kad pamatytum balsų perkėlimus ir pašalinimus. Kiekviena eilutė yra kandidatas, o kiekvienas stulpelis – skaičiavimo turas. Kiekvienas skaičius yra balsai, kuriuos kandidatas turėjo to turo pradžioje:
+Išskleisk **Išsamūs turų duomenys**, kad pamatytum balsų perkėlimus ir pašalinimus. Kiekviena eilutė yra kandidatas, o kiekvienas stulpelis – skaičiavimo turas. Kiekvienas skaičius yra balsai, kuriuos kandidatas turėjo to turo pradžioje:
 
-![](stv-results.png)
+![Išskleista išsamių STV turų duomenų lentelė, kurioje rodomi pertekliaus perkėlimai ir pašalinimo turai](stv-results.png)
 
 Žalia spalva rodo, kada kandidatas buvo išrinktas, raudona – kada buvo pašalintas, o oranžinė – kada surinko po lygiai.
 
@@ -189,8 +189,6 @@ Išskleisk **Išsami informacija pagal turus**, kad pamatytum balsų perkėlimus
 ## Pasidalyk išvada
 
 Kai rinkimai bus uždaryti, pasidalyk išvada. Įvardyk išrinktus žmones ir nurodyk, kada prasideda jų pareigos. Daugiau apie tai, kaip veikia išvados, skaityk skyriuje [Pasidalyk išvada](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Išvada, kurioje įvardyti išrinkti komiteto nariai](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

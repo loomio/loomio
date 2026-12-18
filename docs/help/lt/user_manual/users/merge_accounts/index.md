@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: bdf56e200458bb23
-  start-the-merge: 1304c0b43193d6ed
+  start-the-merge: 9c5386fc2d105767
   verify-the-account-you-want-to-keep: c0e686ecfa614b1f
   what-happens-after-the-merge: ad566dbb9006b332
 title: Sujungti paskyras
 title_source: 3f284252b3814ab3
 title_generated: 8098d06a8f493104
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -42,9 +42,6 @@ Tau reikės prieigos prie abiejų paskyrų ir prie išsaugomos paskyros el. paš
 1. Prisijunk prie **paskyros, kurios atsisakai**.
 2. Atidaryk šoninę juostą ir pasirink savo vardą, kad atidarytum skiltį **Naudotojo nustatymai**.
 3. Pasirink **Sujungti paskyras**.
-
-![Profilio veiksmai su paryškintu punktu „Sujungti paskyras“](merge_accounts_profile.png)
-
 4. Įvesk **paskyros, kurią nori pasilikti**, el. pašto adresą ir pasirink **Siųsti patvirtinimo laišką**. Privatumo sumetimais Loomio visada parodo tą patį patvirtinimą ir tave atjungia. Jei šiuo adresu yra registruota paskyra, Loomio išsiunčia į ją patvirtinimo laišką.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

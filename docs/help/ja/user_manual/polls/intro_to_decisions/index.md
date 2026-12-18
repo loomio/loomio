@@ -1,10 +1,10 @@
 ---
 title: 提案と投票
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 9e423a22b4cace2e
   find-the-right-help: 8a752c002e450a8f
@@ -27,14 +27,14 @@ generated:
   polls: a2c28fa2bcf2cecc
   start-a-proposal-or-poll: 2aaa4ed0e64eff8d
   choose-whether-to-use-a-discussion: f8b4fc92b70f69a9
-  in-a-discussion: da1527048db72e31
-  without-a-discussion: 111be578a2bca4fe
+  in-a-discussion: f84077a7ed372e89
+  without-a-discussion: 3e7e2d0a6388f5f9
   what-happens-next: 67c7568e768f713d
   1-create-it: 1804d0d646b44791
   2-voting-opens: 1689f17afbb2ff71
   3-people-vote: 5c4a06ccf3db8e6a
   4-it-closes: 3fd8d481e5a447c5
-  5-share-an-outcome: 9c5b2200dc4e3758
+  5-share-an-outcome: 44c52718470dc145
 title_source: d45b4ba3cb7a27cb
 title_generated: be4107aa6d3ae949
 ---
@@ -106,7 +106,7 @@ title_generated: be4107aa6d3ae949
 
 ディスカッションを開き、返信欄までスクロールして、**投票を開始する**を選択し、テンプレートを選びます。
 
-![](process_run.png)
+![提案とアンケートのテンプレートが表示されたディスカッション内の「投票を開始する」パネル](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ title_generated: be4107aa6d3ae949
 
 グループページの**アンケート**タブを開き、**新しい投票**を選択して、テンプレートを選びます。
 
-![](standalone_poll.png)
+![「新しい投票」ボタンが強調表示されたAll Hands Sailing Clubの「アンケート」タブ](standalone_poll.png)
 
 投票を行うためだけにディスカッションとアンケートを同時に作成する場合は、通知が二重にならないようにします。通知せずにディスカッションを開始してアンケートの招待を使うか、ディスカッションなしでアンケートを実施します。
 
@@ -156,12 +156,8 @@ title_generated: be4107aa6d3ae949
 
 ### 5. 結論を共有する
 
-アンケートが締め切られると、Loomioはスレッド管理者に結論の共有を促します。
-
-![提案の締め切り後に結論の入力を促す画面](outcome_prompt.png)
-
-結論には、何が決定されたかと、次に何をするかを記載します。結果の上に表示されるため、最初に読まれる内容になります。結論を公開する際に、参加者に通知できます。参加者には、結果と結論を記載したメールが届きます。
+アンケートが締め切られると、Loomioはスレッド管理者に結論の共有を促します。結論には、何が決定されたかと、次に何をするかを記載します。結果の上に表示されるため、最初に読まれる内容になります。結論を公開する際に、参加者に通知できます。参加者には、結果と結論を記載したメールが届きます。
 
 **レビュー日**も設定できます。その日に、Loomioが決定を見直すよう通知します。
 
-![レビュー日が設定された公開済みの結論](outcome_published.png)
+![レビュー日が設定されたWinter Safety and Racing Protocolの公開済みの結論](outcome_published.png)

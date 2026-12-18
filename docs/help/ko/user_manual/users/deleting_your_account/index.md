@@ -2,19 +2,19 @@
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 021c175470e9fbe3
   what-does-delete-account-mean: f3d78a00381d7430
-  to-delete-your-account-entirely: 4b3772d86650ad0c
+  to-delete-your-account-entirely: e281a1f1fbab98ee
 title: 계정 삭제
 title_source: 26a117d6f45e95e8
 title_generated: '07051913f67d3a7e'
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -44,13 +44,10 @@ Loomio의 데이터 처리 방식에 관한 자세한 내용은 [개인정보 �
 
 1. Loomio에 로그인하세요.
 2. 사이드바에서 이름을 선택하여 **사용자 설정**을 여세요. 사이드바가 닫혀 있으면 메뉴 버튼(**☰**)으로 여세요.
-
-![](profile_edit.png#width-50)
-
 3. **비활성화 또는 삭제**에서 **계정 삭제**를 선택하세요.
 
-![](delete_user.png)
+![비활성화 또는 삭제 아래의 계정 삭제가 강조 표시된 사용자 설정 페이지](delete_user.png)
 
 4. 계정을 영구적으로 삭제할지 확인하세요.
 
-![](permanently_delete_account.png#width-80)
+![Loomio 계정을 영구적으로 삭제하기 위한 확인 대화 상자](permanently_delete_account.png#width-80)

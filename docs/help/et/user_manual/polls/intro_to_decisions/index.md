@@ -6,14 +6,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: a567f429c47f1b3d
   find-the-right-help: b94252ed6b3e0dd6
@@ -21,21 +21,21 @@ generated:
   polls: d17625095911f45c
   start-a-proposal-or-poll: 0d3f8d368bd8f9f9
   choose-whether-to-use-a-discussion: bfa102421267cd5a
-  in-a-discussion: 18d295995589f96a
-  without-a-discussion: a73e46b9b28cc4b2
+  in-a-discussion: 3d77a98b9aad87d0
+  without-a-discussion: ab899a5e4f877116
   what-happens-next: 16d793d3016ae44f
   1-create-it: ef74661a423e32ff
   2-voting-opens: 8d0f2adebf8414f9
   3-people-vote: e97bb4c78e1e26a9
   4-it-closes: '0432974f4e749f86'
-  5-share-an-outcome: 770ededcd754afd5
+  5-share-an-outcome: eb9dcd40242c32f4
 title: Ettepanekud ja hääletused
 title_source: d45b4ba3cb7a27cb
 title_generated: 55f3db90a2155f01
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -106,7 +106,7 @@ Käivita eraldiseisev hääletus, kui arutelu on juba toimunud mujal, näiteks k
 
 Ava arutelu, keri vastuse alani, vali **Alusta hääletust** ja vali mall.
 
-![](process_run.png)
+![Paneel Alusta hääletust arutelu sees, kus on näha ettepanekute ja hääletuste mallid](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Ava arutelu, keri vastuse alani, vali **Alusta hääletust** ja vali mall.
 
 Ava grupi lehel vahekaart **Hääletused**, vali **Uus hääletus** ja vali mall.
 
-![](standalone_poll.png)
+![All Hands Sailing Clubi vahekaart Hääletused, kus on esile tõstetud nupp Uus hääletus](standalone_poll.png)
 
 Kui lood arutelu ja hääletuse samal ajal ainult hääletamise läbiviimiseks, väldi inimeste kahekordset teavitamist. Alusta arutelu neid teavitamata ja kasuta hääletuse kutset või käivita hääletus ilma aruteluta.
 
@@ -156,12 +156,8 @@ Hääletus sulgub määratud sulgemisajal automaatselt või lõime administraato
 
 ### 5. Jaga järeldust
 
-Kui hääletus sulgub, palub Loomio lõime administraatoritel jagada järeldust.
+Kui hääletus sulgub, palub Loomio lõime administraatoritel jagada järeldust. Järelduses on kirjas, mida otsustati ja mis saab edasi. See kuvatakse tulemuste kohal, nii et inimesed loevad seda esimesena. Selle avaldamisel saad inimesi teavitada – nad saavad e-kirja tulemuste ja järeldusega.
 
-![Teade järelduse sisestamiseks pärast ettepaneku sulgumist](outcome_prompt.png)
+Saad määrata ka välja **Ülevaatamise kuupäev**, et Loomio tuletaks sulle sel kuupäeval meelde otsus üle vaadata.
 
-Järelduses on kirjas, mida otsustati ja mis saab edasi. See kuvatakse tulemuste kohal, nii et inimesed loevad seda esimesena. Selle avaldamisel saad inimesi teavitada – nad saavad e-kirja tulemuste ja järeldusega.
-
-Saad määrata ka **ülevaatamise kuupäeva**, et Loomio tuletaks sulle sel kuupäeval meelde otsus üle vaadata.
-
-![Avaldatud järeldus koos ülevaatamise kuupäevaga](outcome_published.png)
+![Avaldatud järeldus talvise ohutus- ja võistlusprotokolli kohta koos ülevaatamise kuupäevaga](outcome_published.png)

@@ -1,26 +1,26 @@
 ---
 title: Проверка мнений
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/sense_check/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: f4e966c7f8b138c9
   when-to-use-sense-check: c70985229c659d2f
-  example-check-a-trial-plan: 8055cad3418b4bb7
-  set-up-the-proposal: 8106c7ab17a225e6
-  vote: 2440e2649ed1ff05
-  read-the-results: 9cac8b6f7c7de36f
-  share-an-outcome: b05f9f889a838d47
+  example-check-a-trial-plan: 523ef3bb3bf27ff7
+  set-up-the-proposal: 5a762137d82012f8
+  vote: 48d05442c6f7c886
+  read-the-results: 15a2ed12a5243eaa
+  share-an-outcome: 489fead0aba2a4bb
 generated:
   introduction: e3d27232e49e9160
   when-to-use-sense-check: 97e8ee57113308ef
-  example-check-a-trial-plan: 169422098d049afe
-  set-up-the-proposal: 3f487b5124001311
-  vote: 228cc7f0b5b7ade5
-  read-the-results: c9afde816807308d
-  share-an-outcome: '045249dc04d4e3d1'
+  example-check-a-trial-plan: adf75487cc4729fe
+  set-up-the-proposal: d10df09a5087ed19
+  vote: b12b9afacefc4149
+  read-the-results: 8ba184d53e0f83bb
+  share-an-outcome: 30520ad473533d87
 title_source: e9ac5b767e01ae7b
 title_generated: 5610eacf77406a8b
 ---
@@ -48,9 +48,9 @@ title_generated: 5610eacf77406a8b
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Пример: проверка плана пробного запуска
+## Пример: проверка черновика протокола безопасности
 
-Кооператив Oatmilk подготовил план пробного использования возвратных бутылок. Он проводит проверку мнений, чтобы выяснить, готовы ли график сбора, проверки качества мытья и план отчётности к окончательному рассмотрению.
+Парусный клуб All Hands подготовил черновик протокола зимних гонок и безопасности на воде. Он проводит проверку мнений, чтобы выяснить, готовы ли правила использования спасательных лодок, требования к УКВ-связи и ограничения по ветру к официальному утверждению.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -58,15 +58,13 @@ title_generated: 5610eacf77406a8b
 
 Укажите, на каком этапе находится идея и как будут использованы отзывы. Сохраните значения ответов по умолчанию или измените их в соответствии с формулировками, принятыми в группе. Установите время закрытия так, чтобы осталось достаточно времени для доработки плана.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Голосуйте
 
 Участники выбирают ответ, который лучше всего отражает их текущее мнение, и объясняют, что уже готово или что следует изменить. Полезная причина выбора даёт автору предложения конкретную основу для дальнейших действий.
 
-![](../proposal_sense_check_voting.png)
+![Форма голосования проверки мнений по черновику протокола зимних гонок и безопасности на воде](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -74,12 +72,10 @@ title_generated: 5610eacf77406a8b
 
 Диаграмма показывает количество и долю голосов за каждый ответ. Изучите не только распределение голосов, но и причины выбора: одно обоснованное опасение может требовать внимания, даже если большинство участников выбирает **Выглядит хорошо.**.
 
-![](../proposal_sense_check_results.png)
+![Результаты проверки мнений и причины выбора голосующих с акцентом на наличие шкиперов для спасательных лодок РИБ](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Поделитесь выводами
 
 Когда проверка мнений закроется, поделитесь выводами. Кратко опишите изменения, которые внесёт группа, или зафиксируйте, что идея готова к следующему этапу принятия решения. О том, как используются выводы, читайте в разделе [Поделитесь выводами](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Вывод о том, что план будет доработан перед окончательным рассмотрением](outcome.png)

@@ -1,26 +1,26 @@
 ---
 title: Rangsorolás
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: 89f94bbf5b123b61
   when-to-use-rank: 6b8fbabeb581d8b5
-  example-rank-bottle-designs: 17454bc16d1ea4c1
-  set-up-the-poll: da6912beb2885aea
-  vote: 288de6c3e06bb0b6
-  read-the-results: fd642006af1042a8
-  share-an-outcome: 9ae70e343e31ad63
+  example-rank-bottle-designs: dc711d1133097e7f
+  set-up-the-poll: 20f43ae66e52f041
+  vote: cdfa8e05b6bb69bc
+  read-the-results: 68417734a66deaaf
+  share-an-outcome: f8203e244e5a17c0
 title_source: a4130d7d2c3a137f
 title_generated: 98d255cecd22db1c
 ---
@@ -47,9 +47,9 @@ A Rangsorolás pontok alapján állítja fel a sorrendet, nem arányos képvisel
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## Példa: palacktervek rangsorolása
+## Példa: oktató jolle-osztályok rangsorolása
 
-Az Oatmilk Cooperative arra kéri a tagokat, hogy rangsoroljanak négy palacktervet a visszaváltható palackok próbaüzeméhez. A résztvevők figyelembe veszik a kezelhetőséget, a tartósságot, a vásárlói igényeket, a tárolást és a mosóberendezéssel való kompatibilitást.
+Az All Hands Sailing Club arra kéri az edzőket és a vitorlázókat, hogy rangsoroljanak négy jolle-osztályt a következő flottabővítéshez. A résztvevők figyelembe veszik a kezdők számára fontos stabilitást, a felszerelési időt, a pótalkatrészek elérhetőségét és a csónakház tárolókapacitását.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Az Oatmilk Cooperative arra kéri a tagokat, hogy rangsoroljanak négy palackter
 
 Fogalmazd meg, miről dönt a rangsorolás, és add hozzá a lehetőségeket. A **Választási lehetőségek száma** beállítással szabályozd, hogy egy személy hány lehetőséget rangsorolhat. Ha például a szavazók legfeljebb 3 lehetőséget rangsorolhatnak, az első helyre sorolt lehetőségük 3 pontot kap, a második 2 pontot, a harmadik 1 pontot, a nem rangsorolt lehetőségek pedig 0 pontot kapnak.
 
-![](form.png)
+![A Rangsorolás szavazás űrlapja négy oktató jolle-osztállyal és a választási lehetőségek számával](form.png)
 
 Tedd kötelezővé az összes lehetőség rangsorolását, ha teljes sorrendre van szükséged. Engedélyezz kevesebb választást, ha a résztvevők esetleg nem rendelkeznek elegendő információval ahhoz, hogy mindent rangsoroljanak. A lehetőségek véletlenszerű sorrendben való megjelenítése segít elkerülni, hogy a lista elején szereplő lehetőségek előnyhöz jussanak.
 
@@ -67,9 +67,9 @@ Tedd kötelezővé az összes lehetőség rangsorolását, ha teljes sorrendre v
 
 A résztvevők húzással rendezik a lehetőségeket a kívánt sorrendbe, ahol az 1-es szám jelöli az első helyre sorolt lehetőséget. A szavazatukhoz indoklást is hozzáadhatnak, amelyben elmagyarázzák a rangsorolásukat.
 
-![](voting.png)
+![Négy jolle-osztály sorrendbe rendezése preferencia szerint és szavazati indoklás hozzáadása](voting.png)
 
-Ebben a példában a szavazó az **500 ml-es borostyánszínű palackot** teszi az első helyre, az **500 ml-es átlátszó palackot** pedig a másodikra, mert mindkettő megfelel a kávézó meglévő tárolási lehetőségeinek és mosóberendezésének.
+Ebben a példában a szavazó az **RS Feva** osztályt teszi az első helyre, és elmagyarázza, hogyan hidalja át az ifjúsági és a felnőtt vitorlás oktatást minimális hajótest-karbantartás mellett.
 
 <!-- translation-section: read-the-results -->
 
@@ -83,9 +83,9 @@ Az eredmények az összes szavazatot egy összesített, pontokon alapuló rangso
 - **Átlagos**: a szavazónként kapott pontok átlaga; és
 - **Szavazók**: hányan rangsorolták.
 
-![](results.png)
+![A Rangsorolás szavazás eredményei a rangsorral, a pontok százalékával, az összpontszámmal, az átlaggal és a szavazók számával](results.png)
 
-Ebben a példában az **500 ml-es borostyánszínű palack** áll az első helyen, ezt követi az **500 ml-es átlátszó palack** és a **750 ml-es borostyánszínű palack**. A csoport először az első helyre sorolt tervet próbálhatja ki, a többit pedig a sorrendjük megtartásával tartalék lehetőségként kezelheti.
+Ebben a példában az **RS Feva** áll az első helyen, ezt követi az **Optimist** és az **ILCA / Laser**. A klub először az első helyre sorolt osztályt választhatja, a többit pedig a sorrendjük megtartásával tartalék lehetőségként kezelheti.
 
 Eltérő szavazatok is eredményezhetnek azonos pontösszeget. Ha a lehetőségek pontszámai közel vannak egymáshoz, vagy fontos a döntés, nézd át az egyes szavazatokat és a hozzájuk tartozó indoklásokat.
 
@@ -94,5 +94,3 @@ Eltérő szavazatok is eredményezhetnek azonos pontösszeget. Ha a lehetősége
 ## Oszd meg a következtetést
 
 Amikor a szavazás lezárul, oszd meg a következtetést. Mondd el, melyik lehetőséget valósítja meg a csoport, és mi történik, ha ez meghiúsul. A következtetések használatáról a [Következtetés megosztása](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) oldalon olvashatsz.
-
-![Az első helyre rangsorolt palacktervet kiválasztó következtetés](outcome.png)

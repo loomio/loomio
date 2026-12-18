@@ -2,40 +2,40 @@
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
-  share-an-outcome: 6a02aed173b368b9
+  round-by-round-details: e56f85e9e615c724
+  share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
   introduction: 8b1ae02ff84e555b
   when-to-use-stv: 4f1c0e1659e9494a
-  creating-an-stv-election: e1a11f0b39e343fb
+  creating-an-stv-election: b7352e185f85216c
   number-of-seats: 881fb1f79cb3262e
   counting-method: 04d73f24153c8d92
   quota-type: 52e1939d99623730
-  how-voting-works: 66f724ea3802536e
+  how-voting-works: 1c6cf12b4819a32b
   how-counting-works: 71252353113013d4
-  understanding-results: b1abafd582249cfa
+  understanding-results: 98daecd853bac9cb
   method-and-quota: baf2ede8c3a73362
   elected-candidates: 368d9e45ac062c37
-  round-by-round-details: 842639afe02e8a8b
-  share-an-outcome: b81c1c7fa708fbfe
+  round-by-round-details: 6b9af3de9f68e650
+  share-an-outcome: fb158d1462b0da40
   exporting-ballots: ea0f93179f5acf83
 title: 단기이양식 선거
 title_source: cd3e1a4cdc2456a6
 title_generated: 2ae8a42d74c65803
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -64,9 +64,9 @@ source_file: docs/help/en/user_manual/polls/stv/index.md
 
 투표를 시작할 때 투표 유형으로 **단기이양식 선거**를 선택한 다음 후보를 투표 선택지로 추가하세요. **의석 수**, **개표 방식**, **당선 기준표 유형**을 설정하여 투표를 조정할 수 있습니다.
 
-이 예시에서 Oatmilk 협동조합은 회수형 포장 시범 사업을 감독할 세 사람을 선출합니다. 양식에는 역할 설명과 후보 다섯 명이 표시되며, Droop 당선 기준표를 적용한 스코틀랜드식 STV를 사용합니다.
+이 예시에서 All Hands 세일링 클럽은 2년 임기의 위원회 멤버 세 명을 선출합니다. 양식에는 역할 설명과 후보 다섯 명이 표시되며, Droop 당선 기준표를 적용한 스코틀랜드식 STV를 사용합니다.
 
-![](form.png)
+![의석 세 개, 스코틀랜드식 STV, Droop 당선 기준표, 후보 다섯 명이 표시된 단기이양식 선거 양식](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meek STV는 반올림하지 않고 당선 기준표를 계산하며, Droop의 �
 
 ## 투표 방법
 
-이 예시에서 Oatmilk 협동조합은 재사용 포장 시범 사업을 감독할 세 사람을 선출합니다. 투표자는 후보를 선 위로 끌어다 놓고 선호하는 순서대로 순위를 정합니다.
+이 예시에서 All Hands 세일링 클럽은 자원봉사 위원회에 참여할 멤버 세 명을 선출합니다. 투표자는 후보를 선 위로 끌어다 놓고 선호하는 순서대로 순위를 정합니다.
 
-![](stv-vote-in-progress.png)
+![후보들을 선호하는 순서대로 선 위로 끌어다 놓은 단기이양식 투표용지](stv-vote-in-progress.png)
 
 - **1순위** = 가장 선호하는 후보
 - **2순위** = 두 번째로 선호하는 후보
@@ -148,9 +148,9 @@ Meek STV는 반올림하지 않고 당선 기준표를 계산하며, Droop의 �
 
 ## 결과 이해하기
 
-투표가 마감되면 결과가 여러 영역에 표시됩니다. 이 선거에서는 사미라 파텔, 알렉스 모건, 모건 프라이스가 위원회 의석 세 개를 차지합니다.
+투표가 마감되면 결과가 여러 영역에 표시됩니다. 이 선거에서는 메이링 저우, 프리야 나이르, 마테오 실바가 위원회 의석 세 개를 차지합니다.
 
-![](stv-results-summary.png)
+![스코틀랜드식 STV, Droop 당선 기준표, 당선된 후보 세 명이 표시된 단기이양식 선거 결과 요약](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Meek STV는 반올림하지 않고 당선 기준표를 계산하며, Droop의 �
 
 **라운드별 세부 정보**를 펼쳐 표 이양과 탈락 내역을 확인하세요. 각 행은 후보를, 각 열은 개표 라운드를 나타냅니다. 각 숫자는 해당 라운드가 시작될 때 후보가 보유한 표의 수입니다.
 
-![](stv-results.png)
+![잉여표 이양과 탈락 라운드가 표시된 펼쳐진 단기이양식 선거 라운드별 세부 정보 표](stv-results.png)
 
 초록색 강조 표시는 후보가 당선된 시점, 빨간색은 탈락한 시점, 주황색은 동률이 된 시점을 나타냅니다.
 
@@ -189,8 +189,6 @@ Meek STV는 반올림하지 않고 당선 기준표를 계산하며, Droop의 �
 ## 결론 공유
 
 선거가 마감되면 결론을 공유하세요. 당선된 사람들의 이름과 임기 시작일을 명시하세요. 결론에 관한 자세한 내용은 [결론 공유](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome)를 참고하세요.
-
-![당선된 위원회 멤버들의 이름을 명시한 결론](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

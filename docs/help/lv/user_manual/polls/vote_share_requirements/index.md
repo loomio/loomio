@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: 9e1805f63a2bc988
-  eligible-voters-and-votes-cast: 996185414a805e2b
+  introduction: 63423307d9ad1eab
+  eligible-voters-and-votes-cast: 3596517e8a93af5f
   different-vote-share-requirements: 92d8f1b7544ceebf
-  detailed-example: f7d8d59eb4961fbe
+  detailed-example: 7ddc37405b08731a
 title: Balsu īpatsvara prasības
 title_source: a654891ca817844e
 title_generated: b3e7c9d94d593c1d
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -29,15 +29,11 @@ Vari apvienot balsu īpatsvara prasības ar [kvorumu](/en/user_manual/polls/quor
 
 Priekšlikuma formā atlasi rediģēšanas ikonu blakus variantam.
 
-![Rediģēšanas ikona blakus variantam Piekrītu](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Balsstiesīgie balsotāji un nodotās balsis
 
 Procentu var aprēķināt, balstoties uz **Nodotajām balsīm** vai **Balsstiesīgajiem balsotājiem**.
-
-![Izvēle, vai balsu īpatsvara prasība izmanto nodotās balsis vai balsstiesīgos balsotājus](./eligible-vs-cast.png)
 
 **Balsstiesīgie balsotāji** ir visi, kuri var balsot priekšlikumā. **Nodotās balsis** ir tikai tās balsis, kas ir iesniegtas.
 
@@ -67,16 +63,16 @@ Prasības vari pievienot arī [aptaujas veidnei](/en/user_manual/polls/poll_temp
 
 ## Detalizēts piemērs
 
-Oatmilk Cooperative lemj, vai rīkot sešu nedēļu izmēģinājumu ar atgriežamām pudelēm. Balsot var pieci cilvēki.
+All Hands Sailing Club balso par statūtu priekšlikumu noteikt 2026.–27. gada biedru naudu 165 $ apmērā standarta dalībniekiem un 75 $ apmērā studentiem un grūtībās nonākušajiem. Balsot var pieci komitejas dalībnieki.
 
-Kooperatīva process prasa, lai piekristu vismaz 75 procenti balsstiesīgo balsotāju. Džeimijs rediģē priekšlikuma variantu **Piekrītu**, ieslēdz tā balsu īpatsvara prasību un iestata to uz **Vismaz 75% no Balsstiesīgajiem balsotājiem**.
+Kluba statūti prasa, lai piekristu vismaz 75 procenti balsstiesīgo balsotāju. Raiens rediģē priekšlikuma variantu **Piekrītu**, ieslēdz tā balsu īpatsvara prasību un iestata to uz **Vismaz 75% no Balsstiesīgajiem balsotājiem**.
 
-![Variants Piekrītu ar prasību vismaz 75 procenti no balsstiesīgajiem balsotājiem](./agree-vote-option.png)
+![Variants Piekrītu ar prasību vismaz 75 procenti no balsstiesīgajiem balsotājiem, kur redzams Balsstiesīgo balsotāju un Nodoto balsu atlasītājs](./agree-vote-option.png)
 
-Džeimijs iestata arī 60 procentu kvorumu. Džeimijs un Samira balso par piekrišanu. Visas iesniegtās balsis atbalsta priekšlikumu, taču tās veido tikai 40 procentus no balsstiesīgajiem balsotājiem, tāpēc neviena no prasībām nav sasniegta.
+Raiens iestata arī 60 procentu kvorumu. Raiens un Džo balso par piekrišanu. Visas iesniegtās balsis atbalsta priekšlikumu, taču tās veido tikai 40 procentus no balsstiesīgajiem balsotājiem, tāpēc neviena no prasībām nav sasniegta.
 
 ![Divi no pieciem cilvēkiem ir balsojuši par piekrišanu, un neviena no prasībām nav sasniegta](./first-vote-breakdown.png)
 
-Pēc tam piekrīt arī Alekss un Morgans, bet Teilore nepiekrīt. Visi pieci cilvēki ir nobalsojuši, sasniedzot kvorumu, un četri no pieciem balsstiesīgajiem balsotājiem piekrīt. 80 procentu piekrišana pārsniedz 75 procentu balsu īpatsvara prasību, tāpēc abām prasībām redzamas zaļas atzīmes.
+Pēc tam piekrīt arī Hanna un Tesa, bet Liams nepiekrīt. Visi pieci cilvēki ir nobalsojuši, sasniedzot kvorumu, un četri no pieciem balsstiesīgajiem balsotājiem piekrīt. 80 procentu piekrišana pārsniedz 75 procentu balsu īpatsvara prasību, tāpēc abām prasībām redzamas zaļas atzīmes.
 
 ![Visi pieci cilvēki ir nobalsojuši, un abas prasības ir sasniegtas](./final-vote-breakdown.png)

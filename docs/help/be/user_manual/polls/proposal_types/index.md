@@ -1,12 +1,12 @@
 ---
 title: Апытанні
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: c113ce081c712599
+  introduction: 0f8c545b17c9df61
   simple-poll: 9cb62b13ed91a1a3
   score-poll: 15a469e268d2a25e
   dot-vote: 55eca73bb2aa1e8c
@@ -30,6 +30,8 @@ title_generated: 3c497ef1a443acb5
 # Апытанні
 
 Апытанні збіраюць выбраныя варыянты, ацэнкі, размеркаванні балаў, ранжыраванні, звесткі пра даступны час або выбарчыя бюлетэні. Абярыце спосаб галасавання ў залежнасці ад таго, што ўдзельнікам трэба выказаць і як вы плануеце выкарыстаць вынік. Выкарыстоўвайце [прапанову](/en/user_manual/polls/proposals/), калі людзям трэба выказаць сваё стаўленне да сцвярджэння або плана дзеянняў.
+
+![Укладка «Апытанні» ў акне выбару шаблону з варыянтамі «Выбар», «Ацэнка», «Размеркаванне», «Ранжыраванне», «Апытанне пра час», «Падзея» і «Выбары па STV»](poll_templates_list.png)
 
 | Што вы хочаце зрабіць | Спосаб | Як вызначаецца вынік |
 | --- | --- | --- |

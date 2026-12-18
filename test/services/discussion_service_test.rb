@@ -217,7 +217,7 @@ class DiscussionServiceTest < ActiveSupport::TestCase
     discussion = discussions(:discussion)
     discussion.topic.update!(allow_comments: true, newest_first: false, comment_length_max: 0)
     topic_item_was_yielded = false
-    assert_enqueued_with(job: PublishTopicModelWorker, args: ['Discussion', discussion.id]) do
+    assert_enqueued_with(job: PublishTopicModelWorker, args: ['Discussion', discussion.id, { exclude_types: [] }]) do
       DiscussionService.update(
         discussion: discussion,
         actor: @user,

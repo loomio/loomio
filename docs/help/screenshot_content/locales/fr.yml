@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (fr — Français)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: fr
+base:
+  group:
+    name: Club nautique All Hands
+    description: |
+      Bienvenue dans le groupe d’exemple **Club nautique All Hands** — un club communautaire de 210 membres dédié au dériveur, au quillard et à l’école de voile, géré par un comité bénévole élu.
+
+      Découvrez comment un club géré par ses membres sort les validations des discussions de groupe bruyantes afin que les réunions mensuelles du comité restent stratégiques, organise des **élections du comité par vote unique transférable (STV)** transparentes, approuve les budgets de régate avec un visa clair du trésorier et invite les membres à répartir ensemble les fonds de la flotte du club.
+
+      *Inspiré par nos amis de [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), un club de bateau-dragon de Wellington dont le comité bénévole a transféré les décisions courantes sur Loomio afin que leurs réunions mensuelles restent centrées sur la pratique nautique.*
+  tags:
+    start_here: Commencer ici
+    elections_dues: Élections et cotisations
+    regatta_funding: Régates et financement
+    safety_racing: Sécurité et régates
+    club_fleet: Flotte du club
+  people:
+    jo:
+      title: Commodore du club
+    ryan:
+      title: Trésorier et partenariats
+    mei:
+      title: Entraîneuse principale · Flotte de dériveurs
+    sam:
+      title: Secrétaire du club
+    tessa:
+      title: Responsable sécurité et chantier naval
+    mateo:
+      title: Capitaine de régate · Quillards
+    hannah:
+      title: Navigation conviviale et nouveaux membres
+    devon:
+      title: Liaison inter-clubs et port
+    priya:
+      title: Responsable école de voile jeunes
+    liam:
+      title: Pilote de semi-rigide de sécurité et comité de course
+  discussions:
+    welcome_club_guide:
+      title: Bienvenue au Club nautique All Hands — Comment nous prenons nos décisions ensemble
+      description: |
+        Bienvenue au **Club nautique All Hands**, qui rassemble 210 navigateurs répartis entre notre flotte jeunes Optimist et Laser, nos régates crépusculaires en quillard du mercredi et nos séances d’école de voile du week-end.
+
+        Nous avons transféré la gouvernance du club ici depuis WhatsApp et les fils d’e-mails afin que nos réunions mensuelles du comité puissent se concentrer sur la **stratégie et l’expérience des membres** plutôt que de cocher des validations de routine.
+
+        ### Comment les membres participent
+        - **Élections et cotisations :** Les sièges annuels du comité sont pourvus par vote unique transférable (STV) afin que chaque flotte soit équitablement représentée.
+        - **Validation des régates et budgets :** Les demandes de financement incluent un PDF budgétaire clair et une vérification des réserves par le trésorier avant le vote.
+        - **Protocoles de sécurité et de régate :** Les officiers de course, entraîneurs et pilotes de semi-rigide de sécurité élaborent les règles sur l’eau de manière asynchrone avant de les entériner.
+        - **Fonds annuel de la flotte du club :** Chaque membre à jour de sa cotisation dispose de 6 points de vote à points pour aider à prioriser l’affectation de l’excédent du club.
+
+        *Astuce :* Vous pouvez répondre à n’importe quel e-mail de notification directement depuis votre boîte de réception, ou cliquer pour voter en quelques secondes depuis votre téléphone.
+      tags:
+      - Commencer ici
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Petit rappel pour les nouveaux membres : vous n’avez pas besoin de faire partie du comité pour commenter ou proposer des idées ! Mentionnez simplement `@jo_allhands` ou `@sam_allhands` si vous souhaitez de l’aide pour lancer une proposition de membre.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Élection annuelle du comité 2026 (STV) et cotisations des membres
+      description: |
+        C’est l’heure de notre scrutin annuel des membres ! Tous les membres à jour de leur cotisation peuvent voter sur les deux points ci-dessous :
+
+        ### 1. Élire 3 membres du comité (vote unique transférable — STV)
+        Cinq membres ont été proposés pour trois sièges ouverts au comité pour un mandat de 2 ans. Classez les candidats par ordre de préférence (1 = choix le plus élevé). Le STV garantit une représentation équilibrée entre nos flottes dériveur, quillard, loisir et jeunes.
+
+        - **Mei-Ling Zhou** — Entraîneuse principale dériveurs ; priorité aux parcours d’entraînement et à la sécurité des régates d’hiver.
+        - **Devon Okafor** — Liaison portuaire ; priorité aux mouillages réciproques et à l’accès partagé à la cale de mise à l’eau.
+        - **Priya Nair** — Responsable jeunes ; priorité aux journées d’initiation scolaire et aux bourses jeunes.
+        - **Mateo Silva** — Capitaine quillards ; priorité à la logistique des régates et à l’entretien du chantier naval.
+        - **Hannah Brooks** — Responsable navigation conviviale ; priorité à l’accueil des débutants et aux barbecues crépusculaires du vendredi.
+
+        ### 2. Fixer les cotisations annuelles 2026–27
+        Avec une hausse de 8 % des places de port et de l’assurance maritime, le comité propose d’ajuster la cotisation annuelle standard de **$150 à $165**, tout en maintenant inchangé notre tarif **Étudiant / Tarif réduit / Solidarité à $75**.
+      tags:
+      - Élections et cotisations
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Tellement contente que nous gardions le tarif réduit à $75 inchangé — plusieurs navigateurs universitaires m’ont dit que c’est ce qui leur a permis de rejoindre All Hands cette saison.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Tout à fait d’accord ! Même avec le tarif à $75 inchangé, l’ajustement de $15 sur les cotisations standard couvre la hausse des places de port et de l’assurance, avec $1,400 de marge."
+    nationals_regatta_funding:
+      title: 'Approbation du financement de régate : Championnats côtiers régionaux 2026 ($5,000)'
+      description: |
+        Quatorze dériveurs du club et quatre équipages de quillards (46 navigateurs au total) se sont qualifiés pour les **Championnats côtiers régionaux 2026**.
+
+        Plutôt que d’échanger des tableurs par e-mail, le détail complet des coûts et la vérification des réserves par le trésorier sont joints ci-dessus dans un PDF d’une page.
+
+        ### Récapitulatif (USD)
+        | Poste | Coût |
+        | :--- | ---: |
+        | Frais d’inscription à la régate (14 dériveurs + 4 quillards) | $1,900 |
+        | Transport sur remorque multi-bateaux et frais de grutage sur cale | $1,450 |
+        | Carburant des semi-rigides d’entraînement et de sécurité + bouées de parcours | $450 |
+        | Bourses de déplacement jeunes et solidarité (8 × $150) | $1,200 |
+        | **Total** | **$5,000** |
+        | *Moins le partenariat confirmé de Harbourfront Chandlery* | *-$2,200* |
+        | **Demande nette sur la réserve régate du club** | **$2,800** |
+      tags:
+      - Régates et financement
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Vérification du trésorier effectuée : le partenariat de $2,200 de Harbourfront Chandlery est déjà sur notre compte, donc prélever $2,800 laisse **$8,600** dans la réserve régate — confortablement au-dessus de notre plancher d’urgence de $8,000 pour le bateau de sécurité et les mouillages.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Super de voir 8 bourses de déplacement jeunes/solidarité intégrées directement au budget de la régate plutôt que gérées au cas par cas !"
+    winter_safety_policy:
+      title: Régates crépusculaires d’hiver et protocole de sécurité sur l’eau (mai–septembre)
+      description: |
+        Avec les jours qui raccourcissent et la température de l’eau qui baisse dans la rade, nos officiers de course et pilotes de semi-rigide de sécurité finalisent le **Protocole de sécurité et de régate d’hiver** (mai–septembre).
+
+        ![Voilier du club All Hands naviguant au crépuscule](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Règles d’hiver proposées
+        1. **Semi-rigide de sécurité sur l’eau** pour toute régate ou séance d’entraînement du club dès 3 dériveurs mis à l’eau.
+        2. **Gilets de sauvetage et VHF fonctionnelle sur le canal 77** obligatoires pour tous les bateaux partant après 16 h 30.
+        3. **Registre de sortie signé à terre** (nom du bateau, nombre d’équipiers, heure de retour prévue) avant de quitter la cale.
+        4. **Seuil de vent :** Bascule automatique sur le parcours de la baie intérieure si les rafales soutenues dépassent 22 nœuds.
+
+        Veuillez examiner et voter ci-dessous — nous validerons le protocole définitif avant le 1er mai.
+      tags:
+      - Sécurité et régates
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'En tant que l’un des pilotes de semi-rigide de sécurité, je soutiens les quatre points — **une petite inquiétude toutefois** : en juin/juillet, nous n’avons que 3 pilotes de semi-rigide titulaires du permis, donc exiger un semi-rigide pour *chaque* entraînement du samedi matin à 3 dériveurs risque d’entraîner des annulations de dernière minute si quelqu’un est malade. Pourrions-nous autoriser les navigateurs adultes expérimentés à faire une sortie en binôme dans la baie intérieure abritée lorsque le vent est inférieur à 12 nœuds ?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Remarque très pertinente — j’ai mis à jour la proposition ci-dessous pour autoriser la navigation en binôme dans la baie intérieure abritée sous 12 nœuds pour les équipages adultes lorsqu’aucun pilote de semi-rigide n’est disponible, tout en maintenant le semi-rigide obligatoire pour les séances jeunes et les régates en rade ouverte. Est-ce que cela vous convient ?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Vote des membres : Répartir le fonds flotte et saison du club de $12,000'
+      description: |
+        Grâce à d’excellentes collectes lors des régates d’été et à un bel excédent cette année, nous disposons de **$12,000 USD** à réinvestir dans le club pour la saison 2026–27.
+
+        Cinq projets proposés par les membres répondent à nos critères de sécurité et de budget. Utilisez le **vote à points** ci-dessous pour répartir vos **6 points** sur les priorités qui comptent le plus pour vous — les deux projets arrivés en tête seront financés intégralement ce printemps.
+      tags:
+      - Flotte du club
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Notre club voisin de la rade a proposé de partager 50/50 l’entretien du treuil et de la rampe de mise à l’eau si nous modernisons les racks partagés du chantier naval — cette option optimise donc encore davantage notre budget.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Élire 3 membres du comité (vote unique transférable — STV)
+      details: Classez les 5 candidats par ordre de préférence (1er choix, 2e choix, etc.). Trois sièges sont à pourvoir ; un quorum de 50 % des membres est requis.
+      options:
+      - Mei-Ling Zhou (Entraînement dériveurs)
+      - Devon Okafor (Port et mouillages)
+      - Priya Nair (École de voile jeunes)
+      - Mateo Silva (Quillards et logistique)
+      - Hannah Brooks (Vie sociale et nouveaux membres)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Entraînement dériveurs): 1
+          Priya Nair (École de voile jeunes): 2
+          Hannah Brooks (Vie sociale et nouveaux membres): 3
+          Devon Okafor (Port et mouillages): 4
+        reason: Bon équilibre entre l’encadrement, le développement des jeunes et l’accueil des nouveaux membres.
+      - person: ryan
+        choice:
+          Mateo Silva (Quillards et logistique): 1
+          Devon Okafor (Port et mouillages): 2
+          Mei-Ling Zhou (Entraînement dériveurs): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Entraînement dériveurs): 1
+          Mateo Silva (Quillards et logistique): 2
+          Devon Okafor (Port et mouillages): 3
+        reason: La coordination du chantier naval et de l’encadrement sont les grandes priorités cette année.
+      - person: sam
+        choice:
+          Priya Nair (École de voile jeunes): 1
+          Hannah Brooks (Vie sociale et nouveaux membres): 2
+          Mei-Ling Zhou (Entraînement dériveurs): 3
+      - person: liam
+        choice:
+          Mateo Silva (Quillards et logistique): 1
+          Mei-Ling Zhou (Entraînement dériveurs): 2
+          Devon Okafor (Port et mouillages): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Vie sociale et nouveaux membres): 1
+          Priya Nair (École de voile jeunes): 2
+          Devon Okafor (Port et mouillages): 3
+      - person: devon
+        choice:
+          Devon Okafor (Port et mouillages): 1
+          Priya Nair (École de voile jeunes): 2
+          Hannah Brooks (Vie sociale et nouveaux membres): 3
+      - person: priya
+        choice:
+          Priya Nair (École de voile jeunes): 1
+          Mei-Ling Zhou (Entraînement dériveurs): 2
+          Hannah Brooks (Vie sociale et nouveaux membres): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Entraînement dériveurs): 1
+          Devon Okafor (Port et mouillages): 2
+          Priya Nair (École de voile jeunes): 3
+    annual_dues_2026:
+      title: 'Motion : fixer la cotisation annuelle 2026–27 à $165 (tarif standard) / $75 (étudiants et tarif solidaire)'
+      details: Faire passer la cotisation annuelle standard de $150 à $165 pour couvrir la hausse des frais de mouillage et d’assurance maritime, tout en maintenant inchangé le tarif réduit de $75 pour les étudiants et les situations difficiles.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Cela permet d’équilibrer notre budget de fonctionnement sans toucher aux réserves.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: Préserver le tarif à $75 permet de garder la voile accessible.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Motion : approuver $2,800 issus de la réserve régate du club pour les championnats régionaux (avec $2,200 de parrainage)'
+      details: Approuver un budget total de régate de $5,000 ($2,200 de parrainage confirmé par Harbourfront Chandlery + $2,800 issus de la réserve régate du club), incluant 8 bourses de déplacement de $150 pour les jeunes et les situations difficiles (voir le PDF joint).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Cela garantit les frais d’inscription anticipés avant la date limite de vendredi.
+      - person: ryan
+        choice: agree
+        reason: Il reste $8,600 en réserve, soit au-dessus de notre plancher de $8,000.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Nos jeunes navigateurs en dériveur se sont entraînés dur tout l’hiver.
+      - person: priya
+        choice: agree
+        reason: Merci d’avoir inclus les 8 bourses de déplacement !
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Motion : adopter le protocole hivernal de sécurité et de régate 2026'
+      details: 'Adopter le protocole hivernal en 4 points : semi-rigide de sécurité pour toute sortie de 3 dériveurs ou plus, gilets de sauvetage et VHF canal 77 obligatoires après 16 h 30, registre de sortie signé à terre et repli dans la baie abritée au-delà de 22 nœuds.'
+      revised_details: 'Mis à jour suite aux retours des pilotes de semi-rigide : adopter le protocole hivernal de sécurité 2026 — semi-rigide de sécurité obligatoire pour les séances jeunes et les régates en rade ouverte (navigation en binôme autorisée dans la baie abritée pour les équipages adultes sous 12 nœuds lorsqu’aucun pilote de semi-rigide n’est disponible), gilets de sauvetage et VHF canal 77 obligatoires, registre de sortie signé à terre et repli au-delà de 22 nœuds.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Il faut l’exception de navigation en binôme par temps calme dans la baie abritée afin que les équipages adultes n’annulent pas leurs entraînements de 9 h quand seuls 2 pilotes de semi-rigide sont en ville.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: La clause mise à jour sur la baie abritée par temps calme règle le problème — ravi de la soutenir !
+    equipment_dot_vote:
+      title: Répartir notre fonds flotte et saison du club de $12,000
+      details: Répartissez vos 6 points entre les cinq priorités proposées par les membres ci-dessous. Les deux priorités arrivées en tête seront financées ce printemps.
+      options:
+      - 2 nouveaux dériveurs d’entraînement Optimist et jeux de voiles pour le club
+      - Râtelier couvert au chantier naval et amélioration du treuil de cale (partage 50/50 avec le club voisin)
+      - Bourses d’initiation à la voile pour les jeunes et les lycéens
+      - Révision du moteur hors-bord du semi-rigide de sécurité et radios VHF portables
+      - Auvent pour la terrasse du club-house et pavillons de ligne de départ de régate
+      votes:
+      - person: jo
+        choice:
+          Bourses d’initiation à la voile pour les jeunes et les lycéens: 3
+          Révision du moteur hors-bord du semi-rigide de sécurité et radios VHF portables: 3
+        reason: L’équipement de sécurité d’abord, tout en développant notre filière jeunes.
+      - person: ryan
+        choice:
+          Râtelier couvert au chantier naval et amélioration du treuil de cale (partage 50/50 avec le club voisin): 4
+          Révision du moteur hors-bord du semi-rigide de sécurité et radios VHF portables: 2
+      - person: mei
+        choice:
+          2 nouveaux dériveurs d’entraînement Optimist et jeux de voiles pour le club: 4
+          Bourses d’initiation à la voile pour les jeunes et les lycéens: 2
+        reason: De nouveaux dériveurs permettent aux débutants de naviguer immédiatement.
+      - person: tessa
+        choice:
+          Révision du moteur hors-bord du semi-rigide de sécurité et radios VHF portables: 4
+          Râtelier couvert au chantier naval et amélioration du treuil de cale (partage 50/50 avec le club voisin): 2
+      - person: devon
+        choice:
+          Râtelier couvert au chantier naval et amélioration du treuil de cale (partage 50/50 avec le club voisin): 5
+          Bourses d’initiation à la voile pour les jeunes et les lycéens: 1
+        reason: Le partage des coûts à 50/50 double notre budget.
+      - person: priya
+        choice:
+          Bourses d’initiation à la voile pour les jeunes et les lycéens: 4
+          2 nouveaux dériveurs d’entraînement Optimist et jeux de voiles pour le club: 2
+      - person: hannah
+        choice:
+          Auvent pour la terrasse du club-house et pavillons de ligne de départ de régate: 3
+          Bourses d’initiation à la voile pour les jeunes et les lycéens: 3
+      - person: mateo
+        choice:
+          2 nouveaux dériveurs d’entraînement Optimist et jeux de voiles pour le club: 3
+          Auvent pour la terrasse du club-house et pavillons de ligne de départ de régate: 3
+      - person: liam
+        choice:
+          Révision du moteur hors-bord du semi-rigide de sécurité et radios VHF portables: 5
+          Râtelier couvert au chantier naval et amélioration du treuil de cale (partage 50/50 avec le club voisin): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands J’ai ajouté à la motion l’exception de navigation en binôme par temps calme (< 12 nœuds) dans la baie abritée pour les équipages adultes — prêt pour une nouvelle lecture !"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Parfait — je passe mon vote sur Accord dès maintenant."
+group:
+  name: Club nautique All Hands
+  manual_description: |
+    Un club communautaire de 210 membres dédié au dériveur, au quillard et à l’école de voile, géré par un comité bénévole élu.
+
+    Nous utilisons Loomio pour les **élections du comité**, les **budgets de régate**, les **protocoles de sécurité sur l’eau** et les **priorités annuelles de la flotte du club**. Lisez nos [Statuts du club et manuel de sécurité](https://example.com/all-hands-handbook) avant de rejoindre une série de régates.
+profile:
+  jo_introduction: Commodore du Club nautique All Hands. Régatière en dériveur, officielle de course et navigatrice de croisière le week-end dans la rade.
+  jo_location: Rade de Wellington
+extra_tags:
+  boatyard: Chantier naval
+  clubhouse_social: Club-house et vie sociale
+subgroups:
+  committee:
+    name: Comité
+    description: Comité bénévole élu coordonnant la gouvernance du club, les budgets et les politiques annuelles.
+  race_safety:
+    name: Équipe course et sécurité
+    description: Officiers de course, entraîneurs et pilotes de semi-rigide de sécurité gérant le calendrier des régates et la sécurité sur l’eau.
+  youth_scholarships:
+    name: Bourses jeunes
+    description: Déposez une candidature privée pour des places à l’école de voile jeunes ou des bourses de déplacement en régate. Seul le jury des bourses peut lire votre dossier.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Approbation de $2,800 issus de la réserve régate du club, en complément du parrainage de $2,200 de Harbourfront Chandlery. Ryan débloquera les frais d’inscription anticipés et les 8 bourses de déplacement jeunes d’ici vendredi.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Adoption du protocole hivernal de sécurité et de régate 2026 (mai–septembre), incluant l’exception de navigation en binôme dans la baie abritée sous 12 nœuds pour les équipages adultes. Tessa et Liam examineront les registres d’incidents et la couverture en semi-rigide à la fin de l’hiver.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair et Mateo Silva sont élus au comité du club 2026–28 au scrutin écossais STV (quota de Droop). Leur mandat de deux ans débute le 1er mai.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Entraînement dériveurs): 1
+      Devon Okafor (Port et mouillages): 2
+      Mateo Silva (Quillards et logistique): 3
+      Priya Nair (École de voile jeunes): 4
+    reason: Un encadrement solide et une continuité concrète au chantier naval pour toutes les flottes.
+  thread_navigation_description: |
+    <p>Avec le raccourcissement des journées et la baisse de la température de l’eau dans la rade, nos comités de course et nos pilotes de semi-rigide de sécurité finalisent le <strong>protocole hivernal de sécurité et de régate</strong> (mai–septembre).</p>
+    <h2>Couverture des bateaux de sécurité</h2>
+    <p>Confirmer la disponibilité des pilotes de semi-rigide pour les séances jeunes, les régates en rade ouverte et les entraînements adultes en baie abritée par temps calme.</p>
+    <h2>Équipement et limites de vent</h2>
+    <p>Exiger le port du gilet de sauvetage, une VHF fonctionnelle sur le canal 77 après 16 h 30, un registre de sortie signé à terre et un repli automatique dans la baie abritée au-delà de 22 nœuds.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Le semi-rigide de sécurité 2 a réussi son test radio ; les VHF portables de rechange sont chargées dans le hangar à bateaux.
+  - actor: mei
+    body: Les jeunes en Optimist termineront 30 minutes plus tôt à partir de la mi-mai afin d’être rentrés avant le crépuscule.
+  - actor: mateo
+    body: Les skippers de quillards ont convenu de noter le nombre d’équipiers sur le registre à terre avant de quitter la marina.
+  - actor: hannah
+    body: J’ajouterai la liste de vérification hivernale des gilets et VHF au dossier d’accueil des nouveaux membres.
+  - actor: devon
+    body: Le club voisin de la rade a confirmé qu’il assurera aussi la veille sur le canal VHF 77 le mercredi soir.
+  - actor: priya
+    body: Des parents ont demandé si la limite de 22 nœuds s’applique aussi à la baie abritée — peut-on le préciser dans le texte final ?
+  - actor: tessa
+    body: Bien vu @priya_allhands — les entraînements jeunes seront interrompus au-delà de 18 nœuds, même dans la baie abritée.
+  - actor: ryan
+    body: Les sacs étanches thermiques et les feux à éclats de rechange sont couverts par le budget sécurité de ce trimestre.
+  comment_edit:
+    actor: tessa
+    before: Le briefing des skippers commence à 9 h 30 dans la mezzanine du hangar à bateaux. Veuillez apporter le numéro d’immatriculation de votre bateau.
+    after: Le briefing des skippers commence à 10 h 15 dans la mezzanine du hangar à bateaux. Veuillez apporter le numéro d’immatriculation de votre bateau et une VHF portable fonctionnelle réglée sur le canal 77.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Pourriez-vous confirmer le planning des pilotes de semi-rigide avant le briefing de la régate du crépuscule de samedi ?"
+  - actor: ryan
+    body: J’ai ajouté au PDF les chiffres actualisés de la réserve régate et le détail des bourses de déplacement jeunes.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Pourriez-vous relire la clause mise à jour sur la baie abritée avant que nous ouvrions le vote final ?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Avis de la capitainerie : déplacement temporaire d’une bouée dans la baie abritée'
+    body: L’autorité portuaire déplace la marque n° 4 de la baie abritée de 80 mètres vers le nord pour des travaux de dragage la semaine prochaine. Devons-nous mettre à jour la fiche de parcours du mercredi soir ?
+manual_polls:
+  sense_check:
+    title: Le projet de protocole hivernal de sécurité et de régate est-il prêt pour validation par le comité ?
+    details: |
+      <p>Avant d’ouvrir un vote formel sur les règles de sécurité de mai à septembre, nous souhaitons faire une rapide prise de température auprès des skippers, des entraîneurs et des comités de course.</p>
+      <p>Passez en revue les règles relatives aux semi-rigides de sécurité, l’obligation de veille sur le canal VHF 77, la signature du registre à terre et la limite de vent à 22 nœuds. Dites-nous ce qui doit encore être affiné.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Des règles claires et pratiques que chaque flotte peut appliquer sans paperasse supplémentaire.
+    - person: liam
+      icon: abstain
+      reason: Presque prêt, mais nous devrions ajouter une exception par temps calme dans la baie abritée pour les équipages adultes expérimentés lorsque les pilotes de semi-rigide manquent.
+    - person: mei
+      icon: agree
+      reason: Convient très bien à la flotte de dériveurs jeunes et aux horaires d’encadrement hivernaux.
+  advice:
+    title: Choisir un mécanicien marin pour l’entretien des moteurs hors-bord de nos semi-rigides de sécurité
+    details: |
+      <p>En tant que responsable Sécurité &amp; Chantier naval, je dois réserver l’entretien annuel des moteurs hors-bord de nos deux semi-rigides de sécurité avant le 1er mai. Je sollicite vos avis avant de choisir entre Harbour Marine et Eastside Outboards.</p>
+      <p>Merci de partager toute expérience concernant leurs <strong>délais d’intervention</strong>, leur <strong>garantie</strong> et la <strong>disponibilité des pièces</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine a remis en état le semi-rigide 1 en 48 heures l’hiver dernier et dispose de turbines de rechange en stock.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards coûte $180 de moins, mais Harbour Marine inclut une garantie professionnelle de 12 mois sur les pièces.
+    - person: mei
+      icon: agree
+      reason: La rapidité d’intervention est ce qui compte le plus afin que les séances jeunes du samedi ne soient pas annulées.
+  consent:
+    title: Adopter le protocole hivernal de sécurité et de régate 2026 (mai–septembre)
+    details: |
+      <p>Adopter le protocole hivernal de sécurité en quatre points pour la période mai–septembre : semi-rigide de sécurité sur l’eau dès 3 dériveurs ou plus, gilets de sauvetage et canal VHF 77 après 16 h 30, registre de sortie signé à terre et repli en baie intérieure à partir de 22 nœuds.</p>
+      <p>Ce protocole s’applique pour une saison d’hiver et sera révisé en septembre. Est-il suffisamment sûr pour être essayé ?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Donne aux comités de course des seuils clairs avant la baisse de luminosité.
+    - person: mei
+      icon: agree
+      reason: Couvre bien nos séances d’entraînement jeunes en dériveur.
+    - person: liam
+      icon: disagree
+      reason: 'Objection : en juin/juillet, nous n’avons que 3 pilotes de semi-rigide titulaires du permis. Autorisons les équipages adultes expérimentés à naviguer en binôme dans la baie intérieure abritée sous 12 nœuds afin que les entraînements ne soient pas annulés.'
+    - person: jo
+      icon: agree
+      reason: Favorable une fois ajoutée l’exception proposée par Liam pour les adultes par temps calme.
+  consensus:
+    title: Adopter le code de conduite et la politique de protection des jeunes de All Hands
+    details: |
+      <p>Cette charte définit des standards communs pour les entraîneurs, comités de course, skippers, parents et bénévoles dans toutes les activités du club et lors des régates à l’extérieur.</p>
+      <p>Comme chaque membre est tenu par ces engagements, nous recherchons le consensus avant de la publier dans le manuel du club.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Des attentes claires qui protègent à la fois les jeunes navigateurs et les entraîneurs bénévoles.
+    - person: priya
+      icon: agree
+      reason: Conforme aux directives nationales de voile en matière de protection des jeunes.
+    - person: sam
+      icon: disagree
+      reason: Merci de désigner un référent indépendant pour la protection des jeunes en dehors de l’équipe d’encadrement, afin que les familles disposent d’une personne neutre à contacter.
+    - person: hannah
+      icon: agree
+      reason: Favorable avec l’ajout par Sam d’un référent indépendant.
+  choose:
+    title: Quels sont les deux sujets qui nécessitent le plus de temps lors de la réunion du comité de la semaine prochaine ?
+    details: |
+      <p>Nous disposons de 45 minutes d’ordre du jour ouvert lors de la réunion du comité de mardi. Choisissez jusqu’à <strong>deux sujets</strong> qui nécessitent une discussion en direct plutôt qu’une approbation asynchrone.</p>
+      <p>Nous classerons l’ordre du jour selon les sujets les plus choisis et attribuerons des lectures préparatoires à l’avance.</p>
+    options:
+    - name: Calendrier des régates d’hiver
+      meaning: Confirmer la disponibilité des comités de course et les dates de repli en baie intérieure
+    - name: Critères des bourses jeunes
+      meaning: Revoir les modalités de candidature et les plafonds des aides au déplacement
+    - name: Réparations du treuil de la cale
+      meaning: Comparer les devis pour le palan partagé du chantier naval
+    - name: Planning du barbecue du vendredi soir
+      meaning: Organiser les tours de cuisine bénévoles pour le printemps
+    votes:
+    - person: jo
+      choices:
+      - Calendrier des régates d’hiver
+      - Critères des bourses jeunes
+      reason: Les deux sujets nécessitent un accord du comité avant le 1er mai.
+    - person: ryan
+      choices:
+      - Réparations du treuil de la cale
+      - Critères des bourses jeunes
+      reason: Les devis du treuil expirent la semaine prochaine et les bourses ont un impact sur le budget.
+    - person: tessa
+      choices:
+      - Calendrier des régates d’hiver
+      - Réparations du treuil de la cale
+      reason: Le planning de sécurité et les travaux de la cale dépendent tous deux du calendrier des prestataires.
+    - person: priya
+      choices:
+      - Critères des bourses jeunes
+      - Calendrier des régates d’hiver
+      reason: Les familles ont besoin des dates des bourses avant la rentrée scolaire.
+    - person: hannah
+      choices:
+      - Planning du barbecue du vendredi soir
+      - Calendrier des régates d’hiver
+      reason: Les nouveaux membres comptent sur le calendrier des sorties du vendredi soir.
+  score:
+    title: Noter les sites candidats pour la régate interclubs de printemps
+    details: "<p>Notez chaque site de <strong>0 (inadapté)</strong> à <strong>10 (idéal)</strong> selon l’abri du vent, la capacité de la cale de mise à l’eau, le stationnement des remorques multi-bateaux et l’accès pour les spectateurs.</p>\n"
+    options:
+    - name: Baie intérieure abritée
+      meaning: Plan d’eau protégé, large cale du club, bonne visibilité pour les spectateurs
+    - name: Parcours du port extérieur
+      meaning: Vent plus régulier pour les quillards, trajet plus long pour le semi-rigide
+    - name: Marina d’East Point
+      meaning: Bon stationnement pour les remorques, pelouse de gréement limitée pour les dériveurs
+    - name: Plage de South Cove
+      meaning: Mise à l’eau depuis la plage uniquement, exposée à la houle de sud
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: La baie intérieure offre la mise à l’eau la plus sûre à la fois pour les dériveurs jeunes et les remorques des visiteurs.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Le port extérieur offre le meilleur vent pour les quillards, mais la baie intérieure convient à toutes les flottes.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Les délais d’intervention plus courts du semi-rigide de sécurité rendent la baie intérieure beaucoup plus sûre dans les rafales de printemps.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: La flotte jeune d’Optimist a besoin d’un plan d’eau abrité et d’une pelouse pour gréer.
+  rank:
+    title: Classer les séries de dériveurs d’entraînement pour notre prochaine extension de flotte
+    details: "<p>Classez ces quatre séries de dériveurs par ordre de préférence pour la flotte d’entraînement du club, en tenant compte de la stabilité pour les débutants, du temps de gréement, de la disponibilité des pièces détachées et de la place sur les racks du chantier.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Double, coque rotomoulée robuste, idéal pour les ados et les adultes
+    - name: ILCA / Laser
+      meaning: Solitaire olympique, pièces faciles à trouver, régates de club actives
+    - name: Optimist
+      meaning: Idéal pour les 8–13 ans, s’empile facilement sur les racks jeunes existants
+    - name: '420'
+      meaning: Dériveur d'entraînement performant en double, gréement plus complexe
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Le RS Feva fait le lien entre l'apprentissage de la voile pour les jeunes et les adultes avec un entretien minimal de la coque.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: La plus forte demande vient actuellement des 9–12 ans.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Les bateaux en double aident les nouveaux membres à naviguer en binôme dès le premier jour.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Des coques robustes et un gréement simple limitent les réparations au chantier.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Facile à mettre à l'eau et à sécuriser dans la brise hivernale.
+  allocate_meanings:
+    2 nouveaux dériveurs d’entraînement Optimist et jeux de voiles pour le club: Remplacer deux coques d'initiation vieillissantes pour les cours du week-end
+    Râtelier couvert au chantier naval et amélioration du treuil de cale (partage 50/50 avec le club voisin): Amélioration cofinancée qui double la contribution du club
+    Bourses d’initiation à la voile pour les jeunes et les lycéens: Financer 16 places trimestrielles pour les élèves locaux
+    Révision du moteur hors-bord du semi-rigide de sécurité et radios VHF portables: Réviser les moteurs des bateaux de sécurité et ajouter 4 VHF étanches
+    Auvent pour la terrasse du club-house et pavillons de ligne de départ de régate: Abri météo pour les briefings et nouveaux pavillons de comité de course
+  time_poll:
+    title: Planifier le briefing de pré-saison des comités de course et pilotes de semi-rigides
+    details: Sélectionnez les créneaux de 90 minutes qui vous conviennent afin de passer en revue les parcours d'hiver, les procédures VHF et les vérifications des semi-rigides de sécurité.
+    meeting_name: Briefing de pré-saison des comités de course et pilotes de semi-rigides
+    meeting_location: Club-house Tous sur le pont — Mezzanine du hangar à bateaux
+    vote_reason: Je peux échanger ma permanence au chantier si le jeudi soir est le créneau le plus populaire.
+    outcome_statement: Nous tiendrons le briefing de pré-saison des comités de course et pilotes de semi-rigides à la mezzanine du hangar à bateaux. Merci d'apporter votre VHF portable et votre carnet de chef de bord à jour.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Garantit les tarifs préférentiels d'inscription à la régate avant la date limite de vendredi.
+    - person: ryan
+      icon: agree
+      reason: Laisse $8,600 dans la réserve Régates — confortablement au-dessus de notre plancher de $8,000.
+    - person: jo
+      icon: agree
+      reason: Bon équilibre entre les inscriptions en compétition et 8 bourses de déplacement pour les jeunes.
+  weighted_voting:
+    title: Approuver l'attribution des places de cale et de mouillage d'hiver
+    details: "<p>Répartir les bers de terre-plein d'hiver et les mouillages sur corps-mort entre les copropriétés de quillards et les flottes de dériveurs du club. Les copropriétés de quillards à part entière disposent d'un poids de 2, les représentants des flottes de dériveurs d'un poids de 1, et les observateurs jeunes et vie sociale d'un poids de 0.</p>"
+    weights:
+      mateo:
+        title: Représentant des copropriétés de quillards
+        weight: 2
+      jo:
+        title: Commodore du club (Quillards)
+        weight: 2
+      ryan:
+        title: Trésorier · Flotte dériveurs
+        weight: 1
+      mei:
+        title: Entraîneuse principale · Flotte dériveurs
+        weight: 1
+      priya:
+        title: Observatrice jeunes
+        weight: 0
+      hannah:
+        title: Observatrice vie sociale
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Couvre la hausse de 8 % des places de port et d'assurance sans toucher aux réserves.
+    - person: jo
+      icon: agree
+      reason: Maintient l'équilibre des frais de fonctionnement pour la saison 2026–27.
+    - person: hannah
+      icon: agree
+      reason: Préserver le tarif étudiant et solidaire à $75 garde la voile accessible.
+    - person: liam
+      icon: disagree
+      reason: Je préférerais étaler la hausse de $15 sur deux saisons.
+    - person: tessa
+      icon: agree
+      reason: Ajustement raisonnable compte tenu de la hausse des coûts d'entretien du chantier.
+calendar:
+  events:
+    committee_meeting:
+      title: Réunion mensuelle du comité
+      location: Club-house Tous sur le pont & https://meet.example.com/all-hands-committee
+      details: |
+        <p>Réunion mensuelle du comité bénévole pour examiner le budget des championnats régionaux, confirmer la couverture de sécurité des régates crépusculaires d'hiver et vérifier les priorités d'entretien du chantier.</p>
+        <p><mark>Merci de confirmer votre présence afin que nous puissions préparer la mezzanine du hangar à bateaux.</mark> Les membres à distance peuvent se connecter via le lien ci-dessus.</p>
+        <table><thead><tr><th>Point à l'ordre du jour</th><th>Responsable</th></tr></thead><tbody><tr><td>Financement des championnats régionaux</td><td>Mateo Silva</td></tr><tr><td>Protocole de sécurité d'hiver</td><td>Tessa Korhonen</td></tr><tr><td>Résultats du Fonds de flotte du club</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: J'assurerai la présidence depuis la mezzanine du hangar à bateaux.
+      - person: ryan
+        icon: agree
+        reason: J'apporterai le récapitulatif imprimé de la réserve Régates.
+      - person: tessa
+        icon: agree
+        reason: Confirmé — j'apporterai le planning d'hiver des semi-rigides.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Je me connecterai en ligne si la mise au sec des quillards prend du retard.
+      - person: liam
+        icon: disagree
+        reason: Absent pour un convoyage côtier.
+    twilight_race:
+      title: Régate crépusculaire d'hiver n° 1
+      location: Cale de Tous sur le pont et port intérieur
+      details: "<p>Première régate de la série crépusculaire d'hiver. Briefing des chefs de bord à 16 h 45, signal d'avertissement à 17 h 15, canal VHF 77.</p>"
+    working_bee:
+      title: Journée d'entraide et gréement de pré-saison au chantier
+      location: Chantier et cale de Tous sur le pont
+      details: "<p>Vérification du gréement des Optimist, nettoyage au nettoyeur haute pression de la rampe de mise à l'eau et contrôle des gilets de sauvetage et VHF portables des semi-rigides de sécurité. Déjeuner barbecue offert.</p>"
+    open_day:
+      title: Journée portes ouvertes voile jeunes
+      location: Plage dériveurs Tous sur le pont
+      details: "<p>Sorties découverte gratuites de 30 minutes pour les lycéens locaux et les familles, encadrées par notre équipe d'entraîneurs.</p>"
+    agm:
+      title: Assemblée générale annuelle 2026
+      location: Club-house Tous sur le pont — Grande salle
+      details: "<p>Rapport annuel du club, résultats de l'élection du comité au scrutin STV écossais et confirmation des cotisations 2026–27.</p>"
+    subgroup_rib_check:
+      title: Contrôle sécurité et hors-bord des semi-rigides de sauvetage
+      location: Travée 2 du chantier
+      details: "<p>Essai du moteur hors-bord avant l'hiver, vérification du coupe-circuit et test du canal VHF 77 étanche pour les skippers de l'équipe Course &amp; Sécurité.</p>"
+  outcome_review:
+    title: Approuver le renouvellement de l'assurance maritime
+    details: "<p>Renouveler l'assurance maritime du club (coque, responsabilité civile et semi-rigide de sauvetage) pour la saison 2026–27.</p>"
+    statement: Assurance maritime renouvelée auprès de Harbour Underwriters. Réexaminer la valeur assurée et la franchise du semi-rigide de sauvetage avant le début des régates d'hiver.
+  external_calendar:
+    name: Marées du port et calendrier des régates
+    events:
+    - uid: summer-cup
+      name: Coupe d'été du port
+      location: Avant-port
+    - uid: autumn-regatta
+      name: Régate interclubs d'automne
+      location: Baie intérieure abritée
+    - uid: winter-series
+      name: Série hivernale régionale de dériveurs
+      location: Centre de voile du port
+    - uid: spring-opening
+      name: Journée d'ouverture de la saison de printemps
+      location: Cale de mise à l'eau d'All Hands
+    - uid: tide-1
+      name: Grande marée de printemps et course du chenal
+      location: Entrée du port
+      description: Épreuve régionale du port — départ des quillards d'All Hands à 09:30.
+    - uid: tide-2
+      name: Poursuite crépusculaire interclubs
+      location: Port intérieur
+      description: Course-poursuite crépusculaire commune du mercredi avec les clubs voisins du port.
+    - uid: coastal-champs
+      name: Championnats côtiers régionaux 2026
+      location: Bassin de plaisance de Port Bay
+      description: Championnat régional de deux jours pour les flottes de dériveurs et de quillards.
+templates:
+  discussion_template:
+    name: Demande de financement de régate
+    description: Modèle standard pour les budgets de régate de flotte et les demandes sur la réserve
+    default_title: 'Demande de financement de régate : [Nom de l''événement]'
+    help: Joignez un budget PDF d'une page et demandez au trésorier de confirmer le solde de la réserve avant d'ouvrir le vote.
+    tag: Régates et financement
+    body: |
+      <p><strong>Résumé de l'événement &amp; de la flotte</strong><br>Indiquez les bateaux participants, le nombre de régatiers et les dates limites d'inscription.</p>
+      <p><strong>Détail du budget</strong><br>Incluez les frais d'inscription, le transport des remorques, le carburant entraîneur/semi-rigide, les bourses de déplacement jeunes et les parrainages confirmés.</p>
+      <p><strong>Vérification du trésorier</strong><br>Confirmez que le prélèvement net sur la réserve régate du club reste au-dessus de notre seuil d'urgence de $8,000.</p>
+  poll_template:
+    name: Motion de financement de régate
+    subtitle: Approuver une dépense sur la réserve du club avec un quorum de 50 % et l'accord du trésorier
+    help: Utilisez cette motion pour les budgets de régate supérieurs à $1,000. Joignez le résumé budgétaire en PDF au fil avant d'ouvrir le vote.
+    example_title: 'Motion : approuver $[montant] sur la réserve régate du club'
+    example_details: |
+      <p><strong>Demande nette sur la réserve</strong><br>Indiquez le budget total, les parrainages confirmés et le prélèvement net sur la réserve régate.</p>
+      <p><strong>Vérification de la réserve par le trésorier</strong><br>Confirmez que le solde restant demeure au-dessus du seuil de $8,000 pour le bateau de sauvetage &amp; les mouillages.</p>
+    tag: Régates et financement
+    options:
+    - name: Accord
+      icon: agree
+      meaning: Approuver le financement de la régate tel que budgété
+      prompt: Avez-vous des conditions ou des remarques pour le trésorier ?
+    - name: Abstention
+      icon: abstain
+      meaning: Position neutre ou retrait en raison d'un conflit d'intérêts
+      prompt: Pourquoi vous abstenez-vous ?
+    - name: Désaccord
+      icon: disagree
+      meaning: Ne pas approuver ce financement tel qu'il est proposé actuellement
+      prompt: Quelle modification budgétaire répondrait à votre préoccupation ?
+formatting_showcase:
+  title: Briefing sécurité & parcours de la régate de printemps
+  body_html: |
+    <h2>Résumé du parcours et de la sécurité</h2>
+    <p>Tous les <strong>18 bateaux du club</strong> prenant le départ de la régate de samedi doivent signer la feuille d'émargement à terre et assurer la veille sur le <em>canal VHF 77</em>. <mark>Le parcours de repli en baie intérieure s'applique au-delà de 22 nœuds.</mark></p>
+    <ul><li>Le semi-rigide de sauvetage 1 couvre le parcours Optimist jeunes</li><li>Le semi-rigide de sauvetage 2 couvre la bouée extérieure des quillards</li></ul>
+    <blockquote><p>Aucun dériveur ne met à l'eau sans gilet de sauvetage vérifié et effectif d'équipage signé.</p></blockquote>
+    <table><thead><tr><th>Flotte</th><th>Briefing</th><th>Premier départ</th></tr></thead><tbody><tr><td>Optimist jeunes</td><td>09:00</td><td>09:45</td></tr><tr><td>Quillards</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Confirmer la réservation de la grue de mise à l'eau pour la remorque multibateaux
+    assignee: mateo
+    done: true
+  - text: Inspecter les gilets de sauvetage et les combinés VHF sur le semi-rigide de sauvetage 2
+    assignee: liam
+    done: false
+  - text: Débloquer les bourses de déplacement jeunes pour la régate
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Facture de parrainage d'Accastillage du Port
+  existing_body: "<p>Bonjour Ryan — Accastillage du Port a confirmé le parrainage de $2,200 pour la régate. Pourriez-vous vérifier les mentions de leur reçu de TPS avant que je mette à jour le fil de financement du club ?</p>"
+move_items:
+  side_comment: 'Petite parenthèse pendant qu''on parle du transport des remorques : le câble de frein de la remorque à bateaux double essieu doit être remplacé avant le déplacement côtier du mois prochain.'
+  new_thread_title: Réparation des freins et de l'attelage de la remorque multibateaux
+  new_thread_body: "<p>Déplacé depuis le fil de financement des championnats régionaux afin de suivre séparément le câble de frein et le contrôle technique de la remorque double essieu.</p>"
+translation_example:
+  translated_body: En tant que capitaine des quillards, je confirme que quatre bateaux du club sont prêts pour la régate de samedi et que nous pouvons partager la remorque multibateaux.
+chatbots:
+  webhook_name: Chat du Club nautique All Hands
+  matrix_name: 'Matrix All Hands #clubhouse'
+  invite_message: Le vote sur le financement de la régate est maintenant ouvert — veuillez consulter le PDF du budget ci-joint et voter avant vendredi.
+playwright_inputs:
+  search_query: régate
+  at_link_prefix: Consultez le détail du budget dans @
+  at_link_query: régate
+  comment_draft: Je peux apporter des radios VHF de secours et vérifier le carburant du semi-rigide de sauvetage avant samedi.
+  comment_reply_draft: Merci — j'ajouterai l'exception par mer calme aux notes du briefing.
+  comment_mention_prefix: 'Pourriez-vous confirmer l’heure du briefing de sécurité, '
+  group_mention_prefix: 'Point sur la sécurité hivernale pour '
+  new_group_name: Alliance nautique du port
+  new_group_description: Coordination des régates interclubs, des mouillages partagés et des formations à la sécurité dans tout le port.
+  new_subgroup_name: Équipe course et sécurité
+  new_subgroup_description: Officiers de course, entraîneurs et skippers de semi-rigide de sécurité gérant le calendrier des courses et la sécurité sur l’eau.
+  join_request_intro: Je suis équipier sur un quillard à la marina est et j’aimerais participer aux régates crépusculaires du mercredi et aider au comité de course.
+  parent_group_invite_message: Le Comité souhaite que tous les membres du club examinent le protocole de sécurité des régates d’hiver avant que nous le validions pour le 1er mai.
+  guest_invite_message: Nous aimerions avoir votre avis sur le trafic portuaire avant de finaliser le parcours de la course de samedi.
+  poll_reminder_message: Veuillez voter avant vendredi afin que nous puissions valider le protocole de sécurité hivernale.
+  set_title_value: Responsable sécurité et chantier naval
+  new_thread_title: Planning des bénévoles et plan de sécurité de la régate de printemps
+  new_thread_body: "<p>Confirmons les officiers de course, les skippers de semi-rigide de sécurité et les aides à la mise à l’eau sur la cale pour la régate de printemps du mois prochain.</p><p>Indiquez votre créneau préféré (matin ou après-midi) dans un commentaire ci-dessous.</p>"
+  context_edit_summary: Ajout d’une exception en binôme en eaux calmes dans la baie intérieure pour les équipages adultes sous 12 nœuds.
+  task_draft_1: Confirmer la réservation de la grue de la cale
+  task_draft_2: Inspecter les gilets de sauvetage sur le semi-rigide de sécurité 2
+  new_tag_name: Chantier naval
+  vote_reason_draft: Garantit les tarifs d’inscription anticipés et 8 bourses de déplacement pour les jeunes.
+  vote_change_reason: La clause mise à jour pour les eaux calmes de la baie intérieure règle le problème — ravi de soutenir !
+  event_form_title: Gréement de pré-saison et journée d’entretien au chantier naval
+  event_form_location: Chantier naval et cale All Hands
+  event_form_details: Vérifier le gréement des Optimist, nettoyer la rampe de la cale au nettoyeur haute pression et tester toutes les radios VHF portables avant les régates d’hiver.
+  direct_form_title: Facture de parrainage de l’accastillage Harbourfront
+  direct_form_body: Pourriez-vous vérifier les détails du reçu de TPS sur le parrainage de $2,200 avant que je mette à jour le fil de la régate du club ?

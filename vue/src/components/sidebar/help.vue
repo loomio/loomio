@@ -92,7 +92,7 @@ const startDemo = (template) => {
   cloningTemplate.value = template;
   PlausibleService.trackEvent('start_demo', { props: { template } });
   Flash.wait('templates.generating_demo');
-  Records.post({path: 'demos/clone', data: { template }}).then(data => {
+  Records.post({ path: 'demos/clone', params: { template } }).then(data => {
     demoDialogOpen.value = false;
     Flash.success('templates.demo_created');
     router.push(urlFor(Records.groups.find(data.groups[0].id)));

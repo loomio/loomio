@@ -2,40 +2,40 @@
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
-  share-an-outcome: 6a02aed173b368b9
+  round-by-round-details: e56f85e9e615c724
+  share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
   introduction: c6cc1c72a4c9a811
   when-to-use-stv: b33bfa4105670126
-  creating-an-stv-election: 83492860db2a5d0e
+  creating-an-stv-election: d35c37df4a726d84
   number-of-seats: e4049b9145f40746
   counting-method: c421da40618d0ff7
   quota-type: ef123eb7c9e7eec9
-  how-voting-works: 66495848b4612e2c
+  how-voting-works: c30bff299373fc02
   how-counting-works: 01e46ff281dfb327
-  understanding-results: 8adf1741d429ae2b
+  understanding-results: 36c009744ceb2beb
   method-and-quota: 4307d83ae6d7de85
   elected-candidates: d6ecf26ec87f94e8
-  round-by-round-details: 5ac3b847cfb4f30e
-  share-an-outcome: 7473413cfe718f0c
+  round-by-round-details: b355f6ce778fd283
+  share-an-outcome: d5b63c92bb18c897
   exporting-ballots: f19f8d60a2068701
 title: Wybory STV
 title_source: cd3e1a4cdc2456a6
 title_generated: effa13479d4af3fe
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -64,9 +64,9 @@ Użyj wyborów STV, gdy chcesz:
 
 Tworząc ankietę, wybierz **Wybory STV** jako jej typ, a następnie dodaj kandydatów jako opcje ankiety. Możesz dostosować ankietę, ustawiając **liczbę miejsc**, **metodę liczenia głosów** i **typ kwoty**.
 
-W tym przykładzie spółdzielnia Oatmilk Cooperative wybiera trzy osoby do nadzorowania pilotażowego programu opakowań zwrotnych. Formularz opisuje tę rolę, wymienia pięcioro kandydatów i wykorzystuje szkockie STV z kwotą Droopa.
+W tym przykładzie All Hands Sailing Club wybiera troje członków komitetu na dwuletnią kadencję. Formularz opisuje tę rolę, wymienia pięcioro kandydatów i wykorzystuje szkockie STV z kwotą Droopa.
 
-![](form.png)
+![Formularz wyborów STV pokazujący trzy miejsca, szkockie STV, kwotę Droopa i pięcioro kandydatów](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ STV Meeka oblicza kwotę bez zaokrąglania — dla kwoty Droopa jest to votes ÷
 
 ## Jak działa głosowanie
 
-W tym przykładzie spółdzielnia Oatmilk Cooperative wybiera trzy osoby do nadzorowania pilotażowego programu opakowań wielokrotnego użytku. Głosujący przeciągają kandydatów nad linię i ustawiają ich w kolejności preferencji:
+W tym przykładzie All Hands Sailing Club wybiera troje członków do swojego komitetu wolontariuszy. Głosujący przeciągają kandydatów nad linię i ustawiają ich w kolejności preferencji:
 
-![](stv-vote-in-progress.png)
+![Karta do głosowania STV z kandydatami przeciągniętymi nad linię w kolejności preferencji](stv-vote-in-progress.png)
 
 - **Pozycja 1** = najbardziej preferowany kandydat
 - **Pozycja 2** = drugi wybór
@@ -148,9 +148,9 @@ Jeśli co najmniej dwoje kandydatów ma najmniejszą liczbę głosów, wyelimino
 
 ## Jak rozumieć wyniki
 
-Po zamknięciu ankiety wyniki są wyświetlane w kilku sekcjach. W tych wyborach trzy miejsca w komisji zajmują Samira Patel, Alex Morgan i Morgan Price:
+Po zamknięciu ankiety wyniki są wyświetlane w kilku sekcjach. W tych wyborach trzy miejsca w komitecie zajmują Mei-Ling Zhou, Priya Nair i Mateo Silva:
 
-![](stv-results-summary.png)
+![Podsumowanie wyników STV pokazujące szkockie STV, kwotę Droopa i troje wybranych kandydatów](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Czasami wcześniejsze rundy nie pozwalają rozstrzygnąć remisu. Jeśli remis n
 
 Rozwiń **Szczegóły rundy po rundzie**, aby zobaczyć przenoszenie głosów i eliminacje. Każdy wiersz odpowiada jednemu kandydatowi, a każda kolumna — jednej rundzie liczenia. Każda liczba oznacza liczbę głosów danego kandydata na początku tej rundy:
 
-![](stv-results.png)
+![Rozwinięta tabela szczegółów rundy po rundzie STV pokazująca przeniesienia nadwyżki i rundy eliminacji](stv-results.png)
 
 Zielone wyróżnienie pokazuje moment wybrania danej osoby, czerwone — jej wyeliminowania, a pomarańczowe — remisu.
 
@@ -189,8 +189,6 @@ Zielone wyróżnienie pokazuje moment wybrania danej osoby, czerwone — jej wye
 ## Udostępnij konkluzję
 
 Po zamknięciu wyborów udostępnij konkluzję. Wymień wybrane osoby i podaj, kiedy rozpoczyna się ich kadencja. Więcej o konkluzjach znajdziesz w sekcji [Udostępnij konkluzję](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Konkluzja wymieniająca wybranych członków komisji](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

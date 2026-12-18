@@ -14,7 +14,7 @@ You can send notifications to your chatroom manually whenever you invite people 
 
 ## What it looks like in chat
 
-![](chatbot_in_slack.png)
+![Example of a Loomio notification posted inside a Slack channel](chatbot_in_slack.png)
 
 <!-- translation-section: generate-a-webhook-url -->
 
@@ -37,14 +37,9 @@ You can also connect other services that accept incoming webhooks with HTML or M
 You must be a group admin to add or edit chat integrations.
 
 1. After setting up your chat service (see above), open **Settings** on your group page in Loomio and select **Chat integrations**.
+2. Add a new chat integration for your service, enter a name (such as "All Hands Sailing Club chat"), and paste the webhook URL.
 
-   ![](loomio-group-settings.png)
-
-   ![](loomio-settings-chatbots.png)
-
-2. Add a new chat integration for your service, enter a name (such as "Discord #general"), and paste the webhook URL.
-
-   ![](loomio-chatbot-form.png)
+   ![The chat integration form showing the name, webhook URL, and automatic notification checkboxes](loomio-chatbot-form.png)
 
 3. Select any events you want sent automatically, or leave them unselected if you only want to send notifications manually, then save. You can change these settings at any time.
 
@@ -54,18 +49,10 @@ You must be a group admin to add or edit chat integrations.
 
 To notify your chatroom about a poll or discussion, open the item and select **Invite** (or another notification action such as **Share outcome**, **Remind to vote**, or **Poll edited**). Select your chat integration from the recipient list and send the notification.
 
-![](invite_button_on_proposal.png)
-
-![](invite_to_vote_1.png)
-
-![](invite_to_vote_2.png)
-
-![](chatbot_in_slack.png)
+![The Manage voters modal with a chat integration selected as a recipient and a notification message ready to send](invite_to_vote_2.png)
 
 <!-- translation-section: automatic-notifications -->
 
 ### Automatic notifications
 
 To send a notification whenever a specific event happens, edit the chat integration and select that event.
-
-![](chatbot_enable_automatic_notifications.png)

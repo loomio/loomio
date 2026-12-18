@@ -1,24 +1,23 @@
 ---
 title: Пропозиції
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 9d1ff44c6b730a37
-  choose-a-proposal-template: 94d98d303ba3c693
+  choose-a-proposal-template: cbab8f823ab5be60
   other-proposal-templates: e8f89285207d6ea8
   proposal-records: '0873568827cbac99'
 title_source: 834cfc1ee23734e1
 title_generated: '028a8f6b40062e00'
 needs_review:
-  choose-a-proposal-template: use "Вибір" instead of "Виберіть" for "Choose"
   proposal-records: use "висновок" instead of "рішення" for "outcome"
 ---
 
@@ -41,9 +40,9 @@ needs_review:
 | [Згода](consent/) | Чи безпечно це спробувати, чи є обґрунтоване заперечення? | Група ухвалює рішення за принципом згоди |
 | [Консенсус](consensus/) | Яка ваша позиція щодо цієї пропозиції? | Група прагне досягти спільної згоди |
 
-![](proposal_templates_list.png)
+![Вибір шаблонів пропозицій із шаблонами «Перевірка думок», «Порада», «Згода» та «Консенсус»](proposal_templates_list.png)
 
-Виберіть шаблон, варіанти відповідей якого відповідають запитанню, на яке вам потрібна відповідь. На сторінці кожного шаблону пояснено, коли його використовувати, як його налаштувати, як виглядає форма голосування та як відображаються результати.
+Оберіть шаблон, варіанти відповідей якого відповідають запитанню, на яке вам потрібна відповідь. На сторінці кожного шаблону пояснено, коли його використовувати, як його налаштувати, як виглядає форма голосування та як відображаються результати.
 
 <!-- translation-section: other-proposal-templates -->
 

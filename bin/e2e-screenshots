@@ -22,4 +22,12 @@ export VAPID_PUBLIC_KEY="${VAPID_PUBLIC_KEY:-screenshot-public-key}"
 export VAPID_PRIVATE_KEY="${VAPID_PRIVATE_KEY:-screenshot-private-key}"
 export VAPID_SUBJECT="${VAPID_SUBJECT:-mailto:screenshots@example.com}"
 
-exec "$ROOT/bin/e2e" --config playwright.screenshots.config.mjs "$@"
+CONTENT_TMP=""
+if [ -z "${DOCS_SCREENSHOT_CONTENT:-}" ]; then
+  CONTENT_TMP="$(mktemp -t docs-screenshot-content.XXXXXX.json)"
+  bundle exec ruby "$ROOT/docs/help/screenshot_content.rb" "${DOCS_SCREENSHOT_LOCALE:-en}" > "$CONTENT_TMP"
+  export DOCS_SCREENSHOT_CONTENT="$CONTENT_TMP"
+  trap 'rm -f "$CONTENT_TMP"' EXIT
+fi
+
+"$ROOT/bin/e2e" --config playwright.screenshots.config.mjs "$@"

@@ -10,7 +10,7 @@ A discussion keeps its context, comments, polls, and outcomes together in one th
 
 A typical thread looks like this:
 
-![](thread_navigation.png)
+![Regatta Funding Approval thread showing title, tags, context, budget table, comments, proposal, and right sidebar](thread_navigation.png)
 
 The main parts of a thread are:
 
@@ -27,13 +27,9 @@ The main parts of a thread are:
 
 The **context** stays at the top of the thread and frames the conversation or decision.
 
-![](thread_context.png)
-
 You write the context when starting a discussion and can update it with the pencil icon (**Edit**). As the conversation progresses, you can update the context with new background information, an agenda, or the final outcome.
 
 The formatting bar below the text field lets you format text, attach files, insert images, and embed videos. See [Format text and attach files](/en/user_manual/discussions/formatting/).
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -44,8 +40,6 @@ When you edit the context, use **What's changed?** to summarize your update and 
 ![Editing a discussion context with a change summary and notification recipients](../notifying_people/thread_editcontext.png)
 
 The thread records that you edited the context, and the people you notify receive your summary.
-
-![A thread item showing that the discussion context was edited](../notifying_people/thread_edit_comment.png)
 
 <!-- translation-section: navigation -->
 
@@ -61,7 +55,7 @@ The **Jump to** section in the right sidebar helps you move through a thread:
 
 Comments with an `H1`–`H3` heading, polls, and proposals appear as milestone links automatically. Select any item in **Jump to** to move directly to it.
 
-![](thread_timeline_1.png)
+![Jump to navigation in the right sidebar showing headings, milestones, and unread activity](thread_timeline_1.png)
 
 When you post a comment, poll, vote, or outcome, Loomio marks your own item as read.
 
@@ -77,8 +71,6 @@ The right sidebar controls your email notifications for the thread and shows who
 
 Select your current notification setting to choose whether Loomio emails you about all activity, only activity that specifically notifies you, or no activity. Choosing all activity can generate many emails in a busy thread.
 
-![Email when notified selected in the discussion sidebar](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### Invite people
@@ -91,9 +83,7 @@ Select **Invite people** in the right sidebar to invite people or notify them ab
 
 **Seen by** shows who has opened the thread and when. Use it to check whether key people have seen important information.
 
-![Seen by and Notified in the Thread members section](../notifying_people/thread_engagement.png)
-
-![Seen by window listing thread members](../notifying_people/thread_seenby.png)
+![Seen by window listing club members who have read the thread](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -110,8 +100,6 @@ Select **Invite people** in the right sidebar to invite people or notify them ab
 ## Thread settings
 
 Thread admins and group admins can select **Thread settings** to control how replies are arranged and set other discussion options.
-
-![](thread_display.png)
 
 ![Thread settings with layout, poll limits, attachment permissions, and a comment length limit](thread_layout_options.png)
 
@@ -143,23 +131,17 @@ The right sidebar lists actions for the whole thread. Some actions also appear i
 
 The actions you see depend on your permissions. Group admins can manage threads, and group settings may allow members to use some management actions. See [Group permissions](/en/user_manual/groups/settings/permissions).
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### Print
 
 Select **Print** to open a print-friendly view of the thread. Use your browser's print dialog to save it as a PDF.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 Select **Markdown** to export the thread as structured Markdown. Choose **Copy Markdown** to copy it to your clipboard, or **Download Markdown** to save a `.md` file for meeting minutes, archives, documents, or AI tools.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 The export starts with YAML front matter listing the thread key, URL, group, dates, and tags. It then includes the discussion context and every comment, poll, vote, and outcome in threaded order. Each poll appears as a section, and comments, votes, and outcomes appear as block quotes showing the author, timestamp, item number, and reactions.
 
@@ -169,64 +151,58 @@ For example, a discussion containing a comment, reactions, a proposal, two votes
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 Headings and labels use your selected language. Participant content stays in its original language.
@@ -241,8 +217,6 @@ Open the three-dot menu (**⋯**) beside the thread on the group page and select
 
 Select **Unpin thread** to return a thread to normal activity order.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### Move a thread
@@ -254,7 +228,7 @@ Before moving, Loomio shows how many people would lose access. You can choose to
 - **Moving to another group or subgroup:** Keeping people as guests requires permission to invite guests in the destination group. Existing guests keep access.
 - **Converting to a direct thread:** People who have already participated keep access automatically. Choosing the guest option keeps other current members and guests too. You and the thread creator become thread admins.
 
-![](../discussion_management/move_thread_select.png)
+![Move thread dialog showing All Hands Sailing Club and its subgroups in the destination picker](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >Start a draft as a direct discussion or in a private subgroup, then move it to the group when it is ready.
@@ -278,5 +252,3 @@ To find a locked thread, open the discussion filter on the group page and select
 Deleting a thread removes it permanently and cannot be undone. Lock the thread instead if you might need it later.
 
 Select **Delete thread** and confirm.
-
-![](../discussion_management/thread_delete.png)

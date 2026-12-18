@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 15231f4c665c0b2c
   set-members-vote-weights: c5748483f3524277
-  use-weighted-voting-in-a-poll: 747d418a48197d91
-  results: 627424f2ea3ec693
+  use-weighted-voting-in-a-poll: 6852abd0d631d099
+  results: 163d44fdfbac351d
 title: Svertinis balsavimas
 title_source: 0b971991dfcacbab
 title_generated: b0bab86206ea101e
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,8 +55,6 @@ Toje pačioje apklausoje negalima naudoti svertinio balsavimo ir [anoniminio bal
 
 Norint pakeisti vieno balsuotojo svorį, pasirink **Tvarkyti balsuotojus**, tada pasirink svorį šalia jo vardo. Norint pakeisti visų svorius, pasirink **Nustatyti visus balsų svorius**. Gali nukopijuoti kiekvieno nario svorį iš grupės arba visiems suteikti tą pačią reikšmę. Balsuotojai, kurie nėra grupės nariai, gauna `1` svorį.
 
-![Mygtukas „Tvarkyti balsuotojus“ apklausoje](poll-manage-voters.png)
-
 ![Apklausos balsuotojai su individualiais balsų svoriais](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -74,7 +72,7 @@ Pasiūlymo ir Pasirinkimo apklausose **Nebalsavo** rodo likusį balsuotojų skai
 
 Balsų svoriai taip pat taikomi [kvorumui](/en/user_manual/polls/quorum) ir [balsų dalies reikalavimams](/en/user_manual/polls/vote_share_requirements).
 
-Žemiau pateiktame pavyzdyje Jamie balsuoja **Pritariu** su `2` svoriu. Trys žmonės balsuoja **Nepritariu** su `1`, `0` ir `0` svoriais. Du žmonės, kurių svoriai `2` ir `1`, nebalsavo.
+Žemiau pateiktame pavyzdyje Mateo balsuoja **Pritariu** su `2` svoriu. Trys žmonės balsuoja **Nepritariu** su `1`, `0` ir `0` svoriais. Du žmonės, kurių svoriai `2` ir `1`, nebalsavo.
 
 „Pritariu“ gavo vieną iš keturių atiduotų balsų, bet du trečdalius atiduoto balso svorio. Dalyvavo pusė galimo balso svorio, todėl 60 procentų kvorumas nebuvo pasiektas.
 

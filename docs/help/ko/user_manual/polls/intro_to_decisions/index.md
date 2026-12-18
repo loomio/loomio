@@ -6,14 +6,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 73042dbdee0df1b2
   find-the-right-help: f0038364ce4faa03
@@ -21,21 +21,21 @@ generated:
   polls: bdbb6bc59af00378
   start-a-proposal-or-poll: b941a6a583bb91c8
   choose-whether-to-use-a-discussion: 2a29ab0de662684d
-  in-a-discussion: a1cae28214ecd2a5
-  without-a-discussion: 1c7a786b1bbb34f9
+  in-a-discussion: 983ae5eb9e9d325c
+  without-a-discussion: 69b72b278b53d496
   what-happens-next: 24ef452e16153b88
   1-create-it: '0780ad3c05e4417a'
   2-voting-opens: 6fecfd176cbd3a0b
   3-people-vote: e55cde6a2815ba2a
   4-it-closes: bdc9c95f4db18e6b
-  5-share-an-outcome: 0f33214bab646828
+  5-share-an-outcome: 05d5285c3942cbf6
 title: 제안과 투표
 title_source: d45b4ba3cb7a27cb
 title_generated: '085703a43c5772ed'
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -106,7 +106,7 @@ source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 
 토론을 열고 답글 영역으로 스크롤한 다음 **투표 시작**을 선택하고 템플릿을 고르세요.
 
-![](process_run.png)
+![제안과 투표 템플릿을 보여주는 토론 내 투표 시작 패널](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 
 그룹 페이지에서 **투표** 탭을 열고 **새 투표**를 선택한 다음 템플릿을 고르세요.
 
-![](standalone_poll.png)
+![새 투표 버튼이 강조 표시된 All Hands Sailing Club의 투표 탭](standalone_poll.png)
 
 투표를 진행하기 위해 토론과 투표를 동시에 만드는 경우, 알림이 두 번 전송되지 않도록 하세요. 알림을 보내지 않고 토론을 시작한 뒤 투표 초대를 사용하거나, 토론 없이 투표를 진행하세요.
 
@@ -156,12 +156,8 @@ source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 
 ### 5. 결론 공유
 
-투표가 마감되면 Loomio는 스레드 관리자에게 결론을 공유하도록 요청합니다.
-
-![제안이 마감된 후 결론 입력을 요청하는 안내](outcome_prompt.png)
-
-결론에는 결정된 사항과 다음에 진행할 내용을 명시합니다. 결론은 결과 위에 표시되므로 사람들이 가장 먼저 읽게 됩니다. 결론을 게시할 때 사람들에게 알림을 보낼 수 있습니다. 알림을 받는 사람들에게는 결과와 결론이 담긴 이메일이 전송됩니다.
+투표가 마감되면 Loomio는 스레드 관리자에게 결론을 공유하도록 요청합니다. 결론에는 결정된 사항과 다음에 진행할 내용을 명시합니다. 결론은 결과 위에 표시되므로 사람들이 가장 먼저 읽게 됩니다. 결론을 게시할 때 사람들에게 알림을 보낼 수 있습니다. 알림을 받는 사람들에게는 결과와 결론이 담긴 이메일이 전송됩니다.
 
 **검토일**도 설정할 수 있습니다. 해당 날짜에 Loomio가 결정을 검토하도록 알림을 보냅니다.
 
-![검토일이 설정된 게시된 결론](outcome_published.png)
+![검토일이 설정된 Winter Safety and Racing Protocol의 게시된 결론](outcome_published.png)

@@ -187,14 +187,13 @@ class TrialInvitationLimitTest < ActiveSupport::TestCase
     end
   end
 
-  test 'rolling back an invitation releases its IP slots and queues no deliveries' do
-    assert_no_difference [ 'TrialInvitationRecipient.count', 'Notification.count' ] do
-      assert_no_enqueued_jobs only: RouteNotificationDeliveriesWorker do
-        Notification.transaction do
-          notify(@actor, @ids.first(10))
-          raise ActiveRecord::Rollback
-        end
+  test 'rolling back an invitation releases its IP slots and produces no deliveries' do
+    assert_no_difference [ 'TrialInvitationRecipient.count', 'Notification.count', 'NotificationDelivery.count' ] do
+      Notification.transaction do
+        notify(@actor, @ids.first(10))
+        raise ActiveRecord::Rollback
       end
+      perform_enqueued_jobs(only: RouteNotificationDeliveriesWorker)
     end
     notify(@other, @ids.slice(10, 10))
   end

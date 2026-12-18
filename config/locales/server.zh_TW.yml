@@ -456,14 +456,6 @@ zh_TW:
     reset_email_timeframe: 這將會花費 5 分鐘的時間將電子郵件寄到。如果沒有出現，請務必檢查您的垃圾信資料夾。
     length_restriction: 密碼應至少 8 個字元長。
     forbidden_passwords: 常見的密碼，像是「password」將會被拒絕以保護您的帳號安全。
-  task_mailer:
-    task_due_reminder:
-      subject: 工作提醒：%{name}
-      greeting: 嗨 %{name}，以下的工作於 %{due} 到期：
-      view_task: 在 %{site_name} 上檢視
-      update_or_comment: 如果您已完成此工作，請勾選它。若其不完整，請分享進度更新。
-      due_today: 今天
-      due_in_count_days: "%{count} 天內"
   group_mailer:
     resend: 提醒：%{member} 正等候您加入 %{group_name}
     destroy_warning:

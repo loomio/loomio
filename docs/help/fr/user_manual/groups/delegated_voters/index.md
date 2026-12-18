@@ -1,14 +1,14 @@
 ---
 title: Membres délégués au vote
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 61c8d340a5bb5c96
+  introduction: 31bd83e879cf3c1f
 title_source: 71bebf9802e7d67d
 title_generated: 318a12845c98f263
 ---
@@ -31,8 +31,6 @@ Pour créer un sondage ou une proposition où seuls les délégués peuvent vote
 
 Lorsque vous choisissez les personnes à inviter à voter, sélectionnez **Délégués de [nom du groupe]**.
 
-![Option Délégués de Oatmilk Cooperative dans le formulaire d’invitation à voter](poll_invite_delegates_group.png)
+![Option Délégués de All Hands Sailing Club dans le formulaire d’invitation à voter](poll_invite_delegates_group.png)
 
 Pour consulter la liste de tous les délégués d’un groupe, ouvrez l’onglet **Membres** et sélectionnez **Délégués** dans le menu de filtrage.
-
-![Option Délégués dans le filtre des membres](members_list_delegates.png)

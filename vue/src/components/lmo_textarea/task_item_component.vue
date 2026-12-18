@@ -1,115 +1,138 @@
 <script lang="js">
 import { NodeViewWrapper, nodeViewProps, NodeViewContent } from '@tiptap/vue-3';
-import { format, utcToZonedTime } from 'date-fns-tz';
-import { defineAsyncComponent } from 'vue';
+import CommonIcon from '@/components/common/icon.vue';
 
-export default
-{
+export default {
   components: {
     NodeViewWrapper,
     NodeViewContent,
-    // Task text needs no calendar until its due-date dialog opens.
-    TaskDatePicker: defineAsyncComponent(() => import('vuetify/components/VDatePicker').then(module => module.VDatePicker))
+    CommonIcon,
   },
 
   props: nodeViewProps,
 
-  data() {
-    return {
-      modalOpen: false,
-      date: null,
-      remind: 0,
-      checked: this.node.attrs.checked,
-      reminders: [
-        {title: this.$t('tasks.no_reminder'), value: null},
-        {title: this.$t('tasks.on_due_date'), value: 0},
-        {title: this.$t('tasks.1_day_before'), value: 1},
-        {title: this.$t('tasks.2_day_before'), value: 2},
-        {title: this.$t('tasks.3_day_before'), value: 3},
-        {title: this.$t('tasks.7_day_before'), value: 7}
-      ],
-      mentioned: []
-    };
-  },
-
   methods: {
-    findMentioned(node) {},
-      // console.log node.toString()
-      // if node.content
-      //   if isArray(node.content)
-      //     node.content.forEach (n) =>
-      //       @findMentioned(n)
-      //   else
-      //     @findMentioned(node.content)
-      //
-      // if node.type == 'mention'
-      //   @menitoned << node.attrs.id
-
     onCheckboxChange(val) {
-      this.checked = !this.checked;
-      this.updateAttributes({ checked: this.checked });
+      if (!this.editor?.isEditable) { return; }
+      this.updateAttributes({ checked: Boolean(val), dismissed: false });
     },
-
-    openModal() {
-      this.findMentioned(this.node);
-      this.date = this.node.attrs.dueOn ? new Date(this.node.attrs.dueOn) : new Date();
-      this.remind = this.date ? (parseInt(this.node.attrs.remind) || null) : 0;
-      this.modalOpen = true;
+    reopen() {
+      if (!this.editor?.isEditable) { return; }
+      this.updateAttributes({ checked: false, dismissed: false });
     },
-
-    saveAndClose() {
-      this.updateAttributes({dueOn: format(this.date, "yyyy-MM-dd"), remind: this.remind});
-      this.modalOpen = false;
+    openInsertDate(event) {
+      if (!this.editor?.isEditable) { return; }
+      const itemPos = typeof this.getPos === 'function' ? this.getPos() : null;
+      const firstChild = this.node?.firstChild;
+      const insertPos = (Number.isInteger(itemPos) && firstChild) ? itemPos + firstChild.nodeSize : null;
+      this.editor.storage?.isoDatePicker?.openInsertAt?.(insertPos, event.currentTarget);
     },
-
-    clearAndClose() {
-      this.updateAttributes({dueOn: null, remind: null});
-      this.modalOpen = false;
-    }
   },
 
   computed: {
-    isEmpty() { return this.node.toString() === "taskItem(paragraph)"; },
-    hasMention() { return this.node.toString().includes('mention'); }
-  }
+    checked() { return !this.dismissed && Boolean(this.node.attrs.checked); },
+    dismissed() { return Boolean(this.node.attrs.dismissed); },
+    isEmpty() { return this.node.toString() === 'taskItem(paragraph)'; },
+    hasMention() {
+      let found = false;
+      this.node.firstChild?.descendants?.(child => {
+        if (child.type?.name === 'mention') { found = true; }
+        return !found;
+      });
+      return found || this.node.toString().includes('mention');
+    },
+    hasReminderDate() {
+      const text = this.node.firstChild?.textContent || '';
+      return /\b\d{4}-\d{2}-\d{2}\b/.test(text);
+    },
+    showReminderButton() {
+      return Boolean(this.editor?.isEditable && !this.checked && !this.dismissed && this.hasMention);
+    },
+  },
 };
-
 </script>
 
 <template lang="pug">
 node-view-wrapper(as="li")
-  v-checkbox-btn(contenteditable="false" color="accent" :ripple="false" type="checkbox" :value="checked" @click="onCheckboxChange")
-  node-view-content(as="span" :class="{'task-item-text': true, 'task-item-is-empty': isEmpty}" :data-placeholder="$t('tasks.task_placeholder')")
-  v-chip.task-item__due-date.ml-2(v-if="hasMention" contenteditable="false" color="primary" size="x-small" @click="openModal")
-    | 📅
-    span.ml-1(v-if="node.attrs.dueOn") {{node.attrs.dueOn}}
-    span.ml-1(v-else v-t="'tasks.add_due_date'")
-  v-dialog(contenteditable="false" ref="dialog" v-model="modalOpen" persistent width="340px")
-    v-card(:title="$t('tasks.due_date')")
-      template(v-slot:append)
-        v-btn(icon variant="flat" @click="modalOpen = false")
-          common-icon(name="mdi-close")
-      task-date-picker.task-item__date-picker(v-model="date" hide-header scrollable :show-current="false" :min="(new Date())")
-      v-card-text
-        v-select(v-model="remind" :label="$t('tasks.send_reminder')" :items="reminders")
-      v-card-actions
-        v-btn(variant="text" color="primary" @click="clearAndClose")
-          span(v-t="'common.action.remove'")
-        v-spacer
-        v-btn.task-item__save-date(variant="elevated" color="primary" @click="saveAndClose" :disabled="!date")
-          span(v-t="'common.action.ok'")
+  v-btn.task-item__dismissed-btn(
+    v-if="dismissed"
+    contenteditable="false"
+    icon
+    variant="text"
+    size="small"
+    :ripple="false"
+    :title="$t('common.action.restore')"
+    :aria-label="$t('common.action.restore')"
+    @mousedown.prevent.stop
+    @touchstart.stop
+    @click.stop="reopen"
+  )
+    common-icon(name="mdi-minus-box-outline")
+  v-checkbox-btn.task-item__checkbox(
+    v-else
+    contenteditable="false"
+    color="accent"
+    :ripple="false"
+    :model-value="checked"
+    @update:model-value="onCheckboxChange"
+    @mousedown.prevent.stop
+    @touchstart.stop
+    @click.stop
+  )
+  node-view-content(as="span" :class="{'task-item-text': true, 'task-item-is-empty': isEmpty, 'task-item-is-dismissed': dismissed}" :data-placeholder="$t('tasks.task_placeholder')")
+  v-btn.task-item__add-date.text-none.ml-2(
+    v-if="showReminderButton"
+    contenteditable="false"
+    :icon="hasReminderDate"
+    variant="tonal"
+    color="anchor"
+    size="small"
+    :rounded="hasReminderDate ? undefined : 'pill'"
+    density="comfortable"
+    :ripple="false"
+    :title="$t('tasks.set_reminder')"
+    :aria-label="$t('tasks.set_reminder')"
+    @mousedown.prevent.stop
+    @touchstart.stop
+    @click.stop="openInsertDate"
+  )
+    common-icon(name="mdi-calendar" size="small" :class="{ 'mr-1': !hasReminderDate }")
+    span(v-if="!hasReminderDate") {{ $t('tasks.set_reminder') }}
 </template>
 
 <style>
+.task-item__checkbox,
+.task-item__dismissed-btn,
+.task-item__add-date {
+  touch-action: manipulation;
+}
+
+.task-item__add-date {
+  font-size: 0.875rem;
+  letter-spacing: normal;
+  opacity: 0.92;
+  transition: opacity 0.15s ease;
+}
+
+.task-item__add-date:hover,
+.task-item__add-date:focus-visible {
+  opacity: 1;
+}
+
+.task-item-text.task-item-is-dismissed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
 .task-item-text.task-item-is-empty::before {
   content: attr(data-placeholder);
   float: left;
-  color: #ced4da;
+  color: rgba(0, 0, 0, 0.38);
   pointer-events: none;
   height: 0;
 }
 
 .v-theme--dark .task-item-text.task-item-is-empty::before {
-  color: rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.38);
 }
 </style>

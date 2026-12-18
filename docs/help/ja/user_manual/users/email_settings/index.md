@@ -1,36 +1,36 @@
 ---
 title: 通知
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 0fdbc6d7e6100ad2
   two-ways-to-begin: f4dd9f1ad0719125
-  notifications-in-loomio: 37e41cd8456f3d27
+  notifications-in-loomio: 91cc6273953470e8
   catch-up: 96ed2fa605108d3b
-  choose-your-catch-up-schedule: 0ccb674d65e33bda
+  choose-your-catch-up-schedule: 7c99854cb0ed1984
   mark-a-catch-up-as-read: ef14b56bd3152114
   group-and-thread-notification-settings: 3f46b0a0e7c044f3
-  group-notification-settings: 9f6026460139b658
-  thread-notification-settings: 8210fcb4c08aaa7f
+  group-notification-settings: 3a532850e8a7a531
+  thread-notification-settings: 4082049ae1e7c97e
   email-delivery: cb3f117c10aad947
   enable-mobile-notifications-with-web-push: bc2d16643421f88d
-  turn-off-external-notifications: c46b0c24da7a267d
+  turn-off-external-notifications: 4588f896f74685f2
 title_source: 788011833a5a0f22
 title_generated: 4b6ded8a7f181397
 ---
@@ -74,7 +74,7 @@ Loomioの更新をすべてまとめて受け取りたい場合は、1日1回の
 
 右上のベルのアイコンを選択すると、Loomio内の通知が開きます。アイコンの数字は、未読の通知の件数を示します。
 
-![](in_app_notifications.png)
+![トップバーのベルのアイコンから開いた通知のドロップダウン](in_app_notifications.png)
 
 通知を選択すると、関連するディスカッションやアンケートが開きます。
 
@@ -100,8 +100,6 @@ Loomioの更新をすべてまとめて受け取りたい場合は、1日1回の
 
 まとめメールの**購読を解除する**リンクから、サインインせずにまとめメールの配信を変更したり停止したりできます。すべての設定を含む**通知設定**ページを開くには、Loomioにサインインしてください。
 
-![ユーザーメニューの通知設定](sidebar_notification_settings.png)
-
 新しいアカウントでは、まとめメールは毎日配信されます。次のスケジュールを選べます。
 
 - **一度もない**：まとめメールの配信を停止します
@@ -111,7 +109,7 @@ Loomioの更新をすべてまとめて受け取りたい場合は、1日1回の
 
 Loomioは、プロフィールに設定されたタイムゾーンに合わせて、朝にまとめメールを送信します。
 
-![まとめメールの配信スケジュール設定](digest_email_setting.png)
+![まとめメールの配信スケジュールを選ぶドロップダウンとグループごとのメール設定が表示された通知設定](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Loomioは、プロフィールに設定されたタイムゾーンに合わせ�
 1. グループのページを開きます。
 2. **設定**を開き、**通知設定**を選択します。
 
-![グループのページにある通知設定](group_notifications.png)
-
 **見逃し配信のみ**、**通知を受けた場合**、**すべてのアクティビティ**のいずれかを選びます。まとめメールを**一度もない**に設定している場合、**見逃し配信のみ**の代わりに**メールによる更新はありません**または**プッシュアップデートなし**が表示されます。
 
 所属するすべてのグループに同じ設定を使うには、**すべてのグループに適用**を選択します。
@@ -153,8 +149,6 @@ Loomioは、プロフィールに設定されたタイムゾーンに合わせ�
 個別のスレッドの通知設定を変更するには、スレッドのサイドバーにある通知の設定を開きます。
 
 ![スレッド内の通知の設定](thread_subscribe.png)
-
-![スレッド通知設定](thread_notifications.png)
 
 スレッドの通知設定でも、**見逃し配信のみ**、**通知を受けた場合**、**すべてのアクティビティ**を選べます。そのスレッドでは、グループの設定よりもスレッドの設定が優先されます。
 
@@ -204,7 +198,3 @@ iPhoneやiPadでは、次の手順で操作します。
 ## 外部への通知を停止する
 
 グループやスレッドのアクティビティについてメールとプッシュ通知を停止するには、**ユーザー設定 → 通知設定**を開きます。まとめメールを**一度もない**に設定し、**メールによる更新はありません**と**プッシュアップデートなし**を選びます。通知とアクティビティは、引き続きLoomioを開いて確認できます。
-
-![まとめメールを「一度もない」に設定する](turn_off_all_emails_1.png)
-
-![グループの更新通知を停止する](turn_off_all_emails_2.png)

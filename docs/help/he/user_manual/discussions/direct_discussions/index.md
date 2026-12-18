@@ -1,15 +1,15 @@
 ---
 title: דיונים ישירים
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 275d65f6b956cd76
+  introduction: f5bcc9f57898c7fa
   contacting-someone-via-a-direct-discussion: 317982f14eda5ea0
 title_source: ccfab058f1f7c146
 title_generated: 93032cfe633f8b3e
@@ -25,7 +25,7 @@ title_generated: 93032cfe633f8b3e
 
 דיונים ישירים תומכים באותן תגובות, סקרים וכלי עיצוב כמו דיונים בקבוצה. הם מתאימים לשיחות פרטיות או לטיוטות כשאין צורך בתת־קבוצה.
 
-![טופס דיון ישיר ללא קבוצה נבחרת, עם סמירה פאטל בשדה הזמן](direct-discussion-example.png)
+![טופס דיון ישיר ללא קבוצה נבחרת, עם ריאן טאנה בשדה הזמן](direct-discussion-example.png)
 
 כדי לראות את הדיונים הישירים, יש לפתוח את **כל הקבוצות** ולבחור **ישירים** תחת **שרשורים** (או לבחור במספר השרשורים הישירים בכרטיס **שרשורים**). משם, יש לבחור **שרשור חדש** כדי להתחיל דיון ישיר. ניתן גם לפתוח את **אנשים** תחת **כל הקבוצות** ולבחור **שרשור ישיר** לצד שם של אדם.
 

@@ -6,14 +6,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 128eb7a32c77cf3c
   find-the-right-help: 1491d7cc35eb97c9
@@ -21,24 +21,24 @@ generated:
   polls: 249ceaf5639ec658
   start-a-proposal-or-poll: a9cd32911d01109c
   choose-whether-to-use-a-discussion: ab00ba39d4bc4495
-  in-a-discussion: 5cc7bc4df462671b
-  without-a-discussion: e565af463f33b457
+  in-a-discussion: ef3dcd98d43be8ea
+  without-a-discussion: dc073c9dff628746
   what-happens-next: b3a1b3f069c950c6
   1-create-it: 07a639f813f404f8
   2-voting-opens: 7b0e6d6ff3e642e9
   3-people-vote: e6d6473316bd7d90
   4-it-closes: da46cdc66bb556b1
-  5-share-an-outcome: 1fbcdfa5b8b7fb70
+  5-share-an-outcome: 13cfcb6a97b27efc
 title: Forslag og afstemninger
 title_source: d45b4ba3cb7a27cb
 title_generated: e44316304dd255e9
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   find-the-right-help: use "Valg" instead of "Vælge" for "Choose"
   polls: use "Valg" instead of "Vælge" for "Choose"
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -109,7 +109,7 @@ Start en selvstændig afstemning, når diskussionen allerede har fundet sted et 
 
 Åbn diskussionen, rul ned til svarfeltet, vælg **Start en afstemning**, og vælg en skabelon.
 
-![](process_run.png)
+![Panelet Start en afstemning i en diskussion med skabeloner til forslag og afstemninger](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -117,7 +117,7 @@ Start en selvstændig afstemning, når diskussionen allerede har fundet sted et 
 
 Åbn fanen **Afstemninger** på gruppesiden, vælg **Ny afstemning**, og vælg en skabelon.
 
-![](standalone_poll.png)
+![Fanen Afstemninger i All Hands Sailing Club med knappen Ny afstemning fremhævet](standalone_poll.png)
 
 Hvis du opretter en diskussion og en afstemning samtidig blot for at gennemføre en afstemning, så undgå at give folk besked to gange. Start diskussionen uden at give dem besked, og brug invitationen til afstemningen, eller gennemfør afstemningen uden en diskussion.
 
@@ -159,12 +159,8 @@ Afstemningen lukkes automatisk på lukketidspunktet, eller en trådadmin kan luk
 
 ### 5. Del en konklusion
 
-Når afstemningen lukkes, beder Loomio trådens administratorer om at dele en konklusion.
-
-![Opfordringen til at indtaste en konklusion, når et forslag er lukket](outcome_prompt.png)
-
-Konklusionen beskriver, hvad der blev besluttet, og hvad der skal ske nu. Den vises over resultaterne, så den er det første, folk læser. Når du offentliggør den, kan du give folk besked – de modtager en e-mail med resultaterne og konklusionen.
+Når afstemningen lukkes, beder Loomio trådens administratorer om at dele en konklusion. Konklusionen beskriver, hvad der blev besluttet, og hvad der skal ske nu. Den vises over resultaterne, så den er det første, folk læser. Når du offentliggør den, kan du give folk besked – de modtager en e-mail med resultaterne og konklusionen.
 
 Du kan også angive en **Anmeldelsesdato**, så Loomio minder dig om at gennemgå beslutningen på den dato.
 
-![En offentliggjort konklusion med en dato for gennemgang](outcome_published.png)
+![En offentliggjort konklusion for Winter Safety and Racing Protocol med en dato for gennemgang](outcome_published.png)

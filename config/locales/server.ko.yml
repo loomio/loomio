@@ -758,14 +758,6 @@ ko:
     reset_email_timeframe: 이메일이 도착하기까지 최대 5분이 걸릴 수 있습니다. 도착하지 않으면 스팸함도 확인하세요.
     length_restriction: 비밀번호는 8자 이상이어야 합니다.
     forbidden_passwords: 계정 보호를 위해 “password”처럼 흔한 비밀번호는 사용할 수 없습니다.
-  task_mailer:
-    task_due_reminder:
-      subject: '할 일 알림: %{name}'
-      greeting: '안녕하세요, %{name}. 다음 할 일의 마감은 %{due}입니다:'
-      view_task: "%{site_name}에서 보기"
-      update_or_comment: 이미 마친 할 일이라면 완료로 표시하세요. 아직 마치지 않았다면 진행 상황을 공유하세요.
-      due_today: 오늘
-      due_in_count_days: "%{count}일 후"
   group_mailer:
     resend: '알림: %{member}이(가) %{group_name} 가입을 기다리고 있습니다'
     destroy_warning:

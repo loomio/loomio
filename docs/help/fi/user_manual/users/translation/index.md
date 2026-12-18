@@ -1,20 +1,20 @@
 ---
 title: Kieli ja kääntäminen
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/translation/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 962e69f090ca0471
-  application-translation: 915b96edce0a426f
-  content-translation: 49193ff02b91cd94
-  automatic-translation: fadc871ec672da73
+  application-translation: 27604a461dd2b7c9
+  content-translation: e9efe35dc7465ec1
+  automatic-translation: d83664861e0d3d85
 generated:
   introduction: 51f35eb613f34dc9
-  application-translation: 931606002f8891d6
-  content-translation: 8f039694ef9e8795
-  automatic-translation: 19f1d6bff8434ba5
+  application-translation: 2221ff1d87b54095
+  content-translation: d62f4ab9bac3f727
+  automatic-translation: f64cc2cf45532853
 title_source: 9fd7f67efecb7288
 title_generated: 1bcd9882ee0c6109
 ---
@@ -31,7 +31,7 @@ Vaihda Loomion käyttöliittymän kieli tai käännä keskustelut, kommentit ja 
 
 Loomio tunnistaa selaimesi ensisijaisen kielen. Jos haluat käyttää muuta kieltä, avaa **Muokkaa profiilia** ja valitse haluamasi kieli.
 
-![Haluamasi kielen vaihtaminen](change_language.png)
+![Kieli-pudotusvalikko ja automaattisen sisällön kääntämisen valintaruutu Muokkaa profiilia -sivulla](change_language.png)
 
 <!-- translation-section: content-translation -->
 
@@ -43,7 +43,7 @@ Kun joku ryhmässäsi kirjoittaa viestin muulla kuin haluamallasi kielellä, vie
 
 Käännetty teksti korvaa alkuperäisen tekstin keskustelussa. Valitse **alkuperäinen**, niin alkuperäinen teksti tulee taas näkyviin.
 
-![Espanjasta englanniksi käännetty kommentti](content_translated.png)
+![Käännetty kommentti, jossa Alkuperäinen-painike on näkyvissä](content_translated.png)
 
 Loomio käyttää Google Kääntäjää sisällön kääntämiseen, kun pyydät käännöstä.
 
@@ -52,5 +52,3 @@ Loomio käyttää Google Kääntäjää sisällön kääntämiseen, kun pyydät 
 ## Automaattinen kääntäminen
 
 Jos haluat kääntää keskustelut, kommentit ja ehdotukset automaattisesti, avaa **Muokkaa profiilia** ja ota käyttöön **Käännä sisältö kielelleni automaattisesti**. Loomio kääntää sisällön profiilissasi valitulle kielelle.
-
-![Automaattisen sisällön kääntämisen asetus Muokkaa profiilia -sivulla](automatic_translation.png)

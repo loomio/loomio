@@ -1,15 +1,15 @@
 ---
 title: Adresse e-mail
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: bd3e453aa2f7f702
+  introduction: 957e1b3f39df37a3
   preventing-unauthorized-emails: d04817852f623353
 title_source: f2488fd4ef4adbc6
 title_generated: 8f9a920a57efeddf
@@ -17,7 +17,7 @@ title_generated: 8f9a920a57efeddf
 
 <!-- translation-section: introduction -->
 
-# Envoyez un e-mail pour créer un fil dans votre groupe
+# Adresse e-mail du groupe
 
 Chaque groupe Loomio dispose de sa propre adresse e-mail. Vous pouvez envoyer ou transférer un e-mail à cette adresse pour créer un nouveau fil dans le groupe.
 

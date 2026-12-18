@@ -1,29 +1,29 @@
 ---
 title: Налады
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
   who-can-vote: c9cb72fec8cea6aa
@@ -31,22 +31,22 @@ sections:
 generated:
   introduction: 7e293d053d1430a1
   setting-up-a-proposal-or-poll: c0f01f87d2f01d76
-  proposal-and-poll-templates: 4c2c1cc28b8d6908
+  proposal-and-poll-templates: 23470908a2309ace
   add-content: 8f52161f27ca93c5
-  voting-options: 54f2b8410fe772a8
-  edit-voting-options: 7ac74e0f75c32da8
+  voting-options: 9b1c4efe6f47c8b9
+  edit-voting-options: 27011cac5754fb3b
   opening-time: a99bcfa74d1c670c
-  more-settings: 5c7c8053e196f8e7
+  more-settings: 851a909c373018b8
   reminder: 8404023723096ae7
   anonymous-voting: f3df0f7211cf142e
-  vote-reason: 76c1d1e2dd103966
+  vote-reason: 8e694c62118708d2
   hide-results: e0fc90075eff46db
-  managing-polls: fe0da49986045f8c
+  managing-polls: f1c21cebe379ff2e
   edit-poll: 63d33703ccd54933
-  notification-history: 358c0f3560447eb5
+  notification-history: 651f687e16682bc6
   export-poll: c0f54435bf7c4e62
-  print: 7f451fa17ac8ebbd
-  delete: 85de2e9655ded6b2
+  print: 0d8329f47fd86dd0
+  delete: baed9e7ac66b5bba
   save-bookmark: 81568cdb6758727e
   save-as-template: edd0257969f5d9df
   who-can-vote: 12d5a54fcfc1acf6
@@ -70,8 +70,6 @@ title_generated: b1b3d8b8aa661af6
 ### Шаблоны прапаноў і апытанняў
 
 Абярыце шаблон прапановы або апытання, які хочаце выкарыстоўваць.
-
-![](proposal_templates.png)
 
 ![Форма прапановы: назва і падрабязнасці, варыянты галасавання, працягласць, налада таго, хто можа галасаваць, і згорнутая панэль «Больш налад»](proposal_new.png)
 
@@ -98,8 +96,6 @@ title_generated: b1b3d8b8aa661af6
 - Перацягніце маркер, каб змяніць парадак варыянтаў галасавання.
 - Выберыце **Дадаць опцыю**, каб дадаць варыянт галасавання, калі шаблон дазваляе ўласныя варыянты.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Рэдагаванне варыянтаў галасавання
@@ -111,7 +107,7 @@ title_generated: b1b3d8b8aa661af6
 - **Значэнне:** Сказ, які тлумачыць, што азначае выбар гэтага варыянта.
 - **Пытанне пра прычыну:** Пытанне, якое прапануе выбаршчыкам растлумачыць свой выбар.
 
-![](proposal_edit_option.png)
+![Дыялогавае акно рэдагавання варыянта галасавання з палямі «Назва варыянта», «Значок», «Значэнне» і «Пытанне пра прычыну»](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ title_generated: b1b3d8b8aa661af6
 
 Адкрыйце **Больш налад**, каб наладзіць напаміны, ананімнае галасаванне, прычыны галасоў, бачнасць вынікаў, [кворум](/en/user_manual/polls/quorum/), [узважанае галасаванне](/en/user_manual/polls/weighted_voting/) і **Паказаць параметры ў выпадковым парадку** (даступна ў апытаннях з метадамі «Выбар», «Ацэнка», «Размеркаванне» і «Ранжыраванне», каб зменшыць уплыў парадку варыянтаў на выбар).
 
-![](settings_advanced.png)
+![Разгорнутая панэль «Больш налад» з напамінамі, ананімным галасаваннем, прычынамі галасоў, бачнасцю вынікаў, кворумам і ўзважаным галасаваннем](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +179,6 @@ title_generated: b1b3d8b8aa661af6
 - **Абавязкова:** Усе выбаршчыкі павінны ўказаць прычыну.
 - **Адключана:** Прыбірае поле прычыны голасу.
 
-![](vote_reason_options.png)
-
 Умоўныя налады залежаць ад значка галасавання, а не ад назвы варыянта, таму яны працягваюць дзейнічаць, калі вы перайменуеце «Не пагаджаюся» ў «Пярэчанне». У шаблоне «Згода» па змаўчанні выбрана **Абавязкова для нязгоды або блакіроўкі**, у шаблоне «Кансенсус» — **Патрабуецца для блока**, а ў іншых шаблонах — **Дадаткова**. Тыя, хто стварае апытанне, могуць змяніць гэтую наладу для асобнага апытання.
 
 **Абмежаваць прычыну 500 сімваламі:** Пазнака ўсталявана па змаўчанні, каб прычыны галасоў былі сціслымі. Зніміце яе, каб дазволіць даўжэйшыя прычыны.
@@ -210,7 +204,7 @@ title_generated: b1b3d8b8aa661af6
 
 Адкрыйце меню з трыма кропкамі ў правым ніжнім куце апытання.
 
-![](proposal_edit.png)
+![Картка апытання з адкрытым меню кіравання з трыма кропкамі](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ title_generated: b1b3d8b8aa661af6
 
 **Гісторыя апавяшчэнняў** паказвае, хто атрымаў апавяшчэнні і ці прачытана кожнае з іх.
 
-![](proposal_notification_history.png)
+![Акно «Гісторыя апавяшчэнняў», якое паказвае, хто атрымаў апавяшчэнні пра апытанне і ці прачытана кожнае з іх](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ title_generated: b1b3d8b8aa661af6
 
 Адкрыйце меню з трыма кропкамі ў тэме і выберыце **Друк**, каб адкрыць HTML-старонку абмеркавання і яго апытанняў для друку. Вы можаце надрукаваць яе або захаваць як PDF для публікацыі або захавання ў архіве.
 
-![](proposal_print.png#width-80)
+![HTML-справаздача абмеркавання і вынікаў яго апытанняў для друку](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Выдаліць
 
 Выберыце **Выдаліць** і пацвердзіце дзеянне, каб назаўсёды выдаліць апытанне. Выдаленыя апытанні нельга аднавіць. У тэме застаецца пазнака **Элемент выдалены**.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

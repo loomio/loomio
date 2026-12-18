@@ -1,22 +1,16 @@
 ---
 title: Een groep starten
-source_revision: 0b150ed0d45cdf188e78310227fe9a71a7a069b8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/starting_a_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-03'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e4a7f31457eb0382
-  group-details: 0fcf6c809c12050b
-  group-name: 2ba5592281dfcbcb
-  group-handle: 64928a4bbab65b9b
-  group-description: 48af06ef795dd9a9
+  introduction: b71584725369ee4e
+  group-details: 65377c199e63870f
 generated:
-  introduction: 0d1cc11c2e5b4b87
-  group-details: e6c384328a7f7fbf
-  group-name: b05481e44c2681c5
-  group-handle: 8d8795e06b19888f
-  group-description: 48955f74242dfeb4
+  introduction: 4c7ac21f8bb06bd1
+  group-details: 24bcec5a6e436ca9
 title_source: c5a16dbe0863ecd7
 title_generated: 0d5fac820457fc1a
 ---
@@ -25,36 +19,16 @@ title_generated: 0d5fac820457fc1a
 
 # Een nieuwe groep starten
 
-Als je nieuw bent bij Loomio, kun je een groep starten met een gratis proefperiode via de [Loomio-website](https://www.loomio.com/). Tijdens een gratis proefperiode krijgt jouw groep 30 extra dagen en een gratis trainingsgesprek met een lid van het Loomio-team zodra twee andere mensen lid worden van de groep. Als je Loomio al gebruikt en nog een groep wilt starten, selecteer je **Nieuwe groep** in de zijbalk, of in het groepswisselmenu bovenaan de pagina als de zijbalk gesloten is.
+Als je nieuw bent bij Loomio, kun je een groep starten met een gratis proefperiode via de [Loomio-website](https://www.loomio.com/). Als je Loomio al gebruikt en nog een groep wilt starten, selecteer je **Nieuwe groep** in de zijbalk, of in het groepswisselmenu bovenaan de pagina als de zijbalk gesloten is.
 
 De meeste organisaties hebben maar één hoofdgroep nodig, met daarin zoveel [subgroepen](/en/user_manual/groups/subgroups) als nodig zijn.
-
-![](new_group.png)
 
 <!-- translation-section: group-details -->
 
 ## Groepsgegevens
 
-![](new_group_start.png#width-80)
+![Formulier voor het starten van een nieuwe groep met ingevulde naam, gebruikersnaam, categorie en beschrijving](new_group_start.png#width-80)
 
-<!-- translation-section: group-name -->
+Voer een korte, duidelijke **Groepsnaam** en een beknopte **Beschrijving** in om nieuwe leden context te geven. Loomio vult automatisch een **Gebruikersnaam** in voor het web- en e-mailadres van jouw groep (zoals `loomio.com/your-group-handle` en `your-group-handle@loomio.com`), die je nu kunt aanpassen of later kunt wijzigen.
 
-### Groepsnaam
-
-Voer een korte, duidelijke naam in voor je groep.
-
-<!-- translation-section: group-handle -->
-
-### Groepshandle
-
-Loomio wijst automatisch een handle toe op basis van je groepsnaam. De handle wordt gebruikt in de URL en het e-mailadres van de groep, zoals `loomio.com/your-group-handle` en `your-group-handle@loomio.com`.
-
-Je kunt de handle tijdens het instellen aanpassen of later wijzigen in de groepsinstellingen. Als je de handle wijzigt, blijven links en e-mailadressen die de oude handle gebruiken werken. Loomio bewaart maximaal drie oude handles; daarna vervalt de oudste handle.
-
-<!-- translation-section: group-description -->
-
-### Groepsbeschrijving
-
-Voeg een korte beschrijving toe die bovenaan de groepspagina verschijnt en nieuwe leden context geeft.
-
-Kies een [privacyinstelling](/en/user_manual/groups/settings/privacy) en selecteer **Start groep** om de groep aan te maken. Je wordt automatisch de eerste groepsadmin en kunt deze gegevens later bijwerken in de groepsinstellingen.
+Kies een [privacy-instelling](/en/user_manual/groups/settings/privacy) en selecteer **Start groep** om de groep aan te maken. Je wordt automatisch de eerste groepsadmin en je kunt de naam, gebruikersnaam, beschrijving, het logo en de omslagafbeelding op elk moment bijwerken onder [Groepsprofiel](/en/user_manual/groups/settings/profile).

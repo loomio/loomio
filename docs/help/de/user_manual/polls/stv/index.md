@@ -1,44 +1,42 @@
 ---
 title: STV-Wahlen
-source_revision: cd27428bae8ec9057b7ab52ce2c41ac44f5b5b9e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
+  round-by-round-details: e56f85e9e615c724
   exporting-ballots: 582555dd13633bf0
-  share-an-outcome: 6a02aed173b368b9
+  share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: 1796d4cc53987dc6
   when-to-use-stv: 25b6b97630f4c71f
-  creating-an-stv-election: 4514bca6a7efa547
+  creating-an-stv-election: 763aeb811a31baa3
   number-of-seats: 8a0edc4390ad4ad8
   counting-method: 93e9aa71254df7f2
   quota-type: 40cade293e4f407e
-  how-voting-works: b8506e19537955c4
+  how-voting-works: 45f9d167db625f95
   how-counting-works: 2276fea0469e04ce
-  understanding-results: 2704a3492756e0ae
+  understanding-results: 32edb2da76c0e85b
   method-and-quota: 5fd11096fe63313e
   elected-candidates: 1f60b374dbc6d9bd
-  round-by-round-details: f6ede0a3c0b682a0
+  round-by-round-details: 06e99ac5e0657ee4
   exporting-ballots: 422a14ecb67f3754
-  share-an-outcome: 2965e0166adfb19e
+  share-an-outcome: b4028ac7f52dae31
 title_source: cd3e1a4cdc2456a6
 title_generated: d3db61f29b5753db
-needs_review:
-  how-voting-works: use "Enthaltung" instead of "Verzichten" for "abstain"
 ---
 
 <!-- translation-section: introduction -->
@@ -66,9 +64,9 @@ Verwende eine STV-Wahl, wenn du:
 
 Wähle beim Starten einer Abstimmung **STV-Wahl** als Abstimmungstyp und füge die Kandidierenden als Optionen hinzu. Du kannst die Abstimmung anpassen, indem du die **Anzahl der Sitze**, die **Auszählungsmethode** und den **Quotentyp** festlegst.
 
-In diesem Beispiel wählt Oatmilk Cooperative drei Personen, die ihren Versuch mit Mehrwegverpackungen betreuen sollen. Das Formular beschreibt die Aufgabe, listet fünf Kandidierende auf und verwendet Scottish STV mit der Droop-Quote.
+In diesem Beispiel wählt All Hands Sailing Club drei Ausschussmitglieder für eine zweijährige Amtszeit. Das Formular beschreibt die Aufgabe, listet fünf Kandidierende auf und verwendet Scottish STV mit der Droop-Quote.
 
-![](form.png)
+![Das Formular für die STV-Wahl mit drei Sitzen, Scottish STV, Droop-Quote und fünf Kandidierenden](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -113,9 +111,9 @@ Meek STV berechnet die Quote ohne Rundung, bei Droop als votes ÷ (seats + 1). D
 
 ## So funktioniert die Stimmabgabe
 
-In diesem Beispiel wählt Oatmilk Cooperative drei Personen, die den Versuch mit Mehrwegverpackungen betreuen sollen. Abstimmende ziehen die Kandidierenden über die Linie und ordnen sie nach ihrer Präferenz:
+In diesem Beispiel wählt All Hands Sailing Club drei Mitglieder in seinen ehrenamtlichen Ausschuss. Abstimmende ziehen die Kandidierenden über die Linie und ordnen sie nach ihrer Präferenz:
 
-![](stv-vote-in-progress.png)
+![Ein STV-Stimmzettel mit Kandidierenden, die nach Präferenz über die Linie gezogen wurden](stv-vote-in-progress.png)
 
 - **Ordnen 1** = bevorzugte kandidierende Person
 - **Ordnen 2** = zweite Wahl
@@ -123,7 +121,7 @@ In diesem Beispiel wählt Oatmilk Cooperative drei Personen, die den Versuch mit
 
 Abstimmende müssen mindestens eine kandidierende Person einordnen, aber nicht alle. Die Anzahl der Kandidierenden, die eine abstimmende Person einordnen kann, ist nicht durch die Anzahl der Sitze begrenzt: Auch bei einer Wahl mit nur einem zu vergebenden Sitz können Abstimmende weitere Präferenzen bis hin zu allen Kandidierenden angeben. Nicht eingeordnete Kandidierende erhalten keinen Anteil der Stimme dieser abstimmenden Person.
 
-STV-Abstimmungen haben keine integrierte Option zur Enthaltung. Mitglieder, die sich enthalten möchten, können einfach auf die Stimmabgabe verzichten. Vermeide es, „Enthaltung“ als Kandidatenoption hinzuzufügen, es sei denn, du musst Enthaltungen auf dem Stimmzettel erfassen. Loomio zählt diese Option wie jede kandidierende Person: Stimmzettel, auf denen sie eingeordnet ist, zählen bei der Berechnung der Quote mit. Wenn genügend Abstimmende sie an erster Stelle einordnen, kann sie länger als andere Optionen im Rennen bleiben oder diese besiegen.
+STV-Abstimmungen haben keine integrierte Option zur Enthaltung. Mitglieder, die sich enthalten möchten, können einfach nicht abstimmen. Vermeide es, „Enthaltung“ als Kandidatenoption hinzuzufügen, es sei denn, du musst Enthaltungen auf dem Stimmzettel erfassen. Loomio zählt diese Option wie jede kandidierende Person: Stimmzettel, auf denen sie eingeordnet ist, zählen bei der Berechnung der Quote mit. Wenn genügend Abstimmende sie an erster Stelle einordnen, kann sie länger als andere Optionen im Rennen bleiben oder diese besiegen.
 
 <!-- translation-section: how-counting-works -->
 
@@ -150,9 +148,9 @@ Wenn zwei oder mehr Kandidierende die wenigsten Stimmen haben, scheidet die Pers
 
 ## Das Ergebnis verstehen
 
-Nachdem die Abstimmung beendet ist, wird das Ergebnis in mehreren Abschnitten angezeigt. Bei dieser Wahl besetzen Samira Patel, Alex Morgan und Morgan Price die drei Ausschusssitze:
+Nachdem die Abstimmung beendet ist, wird das Ergebnis in mehreren Abschnitten angezeigt. Bei dieser Wahl besetzen Mei-Ling Zhou, Priya Nair und Mateo Silva die drei Ausschusssitze:
 
-![](stv-results-summary.png)
+![Zusammenfassung des STV-Ergebnisses mit Scottish STV, der Droop-Quote und den drei gewählten Kandidierenden](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -182,7 +180,7 @@ Manchmal lässt sich ein Gleichstand auch anhand früherer Runden nicht auflöse
 
 Klappe **Details zu jeder Runde** auf, um Stimmenübertragungen und das Ausscheiden von Kandidierenden zu sehen. Jede Zeile steht für eine kandidierende Person und jede Spalte für eine Auszählungsrunde. Jede Zahl gibt die Stimmen an, die die Person zu Beginn dieser Runde hatte:
 
-![](stv-results.png)
+![Aufgeklappte Tabelle mit Details zu jeder Runde einer STV-Wahl mit Überschussübertragungen und Ausscheidungsrunden](stv-results.png)
 
 Die grüne Markierung zeigt, wann eine kandidierende Person gewählt wurde, die rote, wann sie ausgeschieden ist, und die orange, wann ein Gleichstand vorlag.
 
@@ -191,8 +189,6 @@ Die grüne Markierung zeigt, wann eine kandidierende Person gewählt wurde, die 
 ## Ein Fazit teilen
 
 Teile ein Fazit, wenn die Wahl beendet ist. Nenne die gewählten Personen und gib an, wann ihre Amtszeit beginnt. Unter [Ein Fazit teilen](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) erfährst du, wie Fazits funktionieren.
-
-![Ein Fazit, das die gewählten Ausschussmitglieder nennt](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

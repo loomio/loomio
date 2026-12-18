@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 273f8437a46b9b5b
+  introduction: 1736152451704cbc
 title: Delegeeritud hääletajad
 title_source: 71bebf9802e7d67d
 title_generated: e9966ea9ff7c8c38
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,8 +31,6 @@ Sellise hääletuse või ettepaneku loomiseks, kus saavad hääletada ainult del
 
 Hääletama kutsutavate inimeste valimisel vali **Grupi [grupi nimi] delegaadid**.
 
-![Valik Grupi Oatmilk Cooperative delegaadid hääletama kutsumise vormis](poll_invite_delegates_group.png)
+![Valik Grupi All Hands Sailing Club delegaadid hääletama kutsumise vormis](poll_invite_delegates_group.png)
 
 Kõigi grupi delegaatide vaatamiseks ava vahekaart **Liikmed** ja vali filtri menüüst **Delegaadid**.
-
-![Valik Delegaadid liikmete filtris](members_list_delegates.png)

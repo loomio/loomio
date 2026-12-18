@@ -426,14 +426,6 @@ tr:
     reset_email_timeframe: E-postanın ulaşması 5 dakikaya kadar sürebilir. Eğer e-posta ulaşmazsa, spam klasörünüzü kontrol ettiğinizden emin olun.
     length_restriction: Şifreler en az 8 karakter uzunluğunda olmalıdır.
     forbidden_passwords: ' "12345" gibi yaygın şifreler hesabınızın güvenliği için yasaklanmıştır.'
-  task_mailer:
-    task_due_reminder:
-      subject: 'Görev hatırlatıcısı: %{name}'
-      greeting: 'Merhaba %{name}, aşağıdaki görevin teslim tarihi %{due}:'
-      view_task: "%{site_name} sitesinde görüntüle"
-      update_or_comment: Bu görevi zaten tamamladıysanız lütfen işaretleyin. Tamamlanmadıysa lütfen bir ilerleme güncellemesi paylaşın.
-      due_today: Bugün
-      due_in_count_days: "%{count} gün içinde"
   group_mailer:
     resend: 'HATIRLATMA: %{member}, %{group_name} grubuna katılmanızı bekliyor'
     destroy_warning:

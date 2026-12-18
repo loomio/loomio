@@ -1,37 +1,37 @@
 ---
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   visible-to-parent-group: 96b8595d3bc6ce4b
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
 generated:
-  introduction: 11e2cc19afbadd4b
+  introduction: 9cc7c16003337115
   open: 6f8b83c11dfa0c87
   follow-an-open-group: 2039fa8a5b89972c
   closed: 655af081df739942
   visible-to-parent-group: 7cecc4389767e49d
   secret: d4d4016f1a800c06
-  how-people-join: e3993eb88952514b
+  how-people-join: b17f49593dbbf794
   group-directory: 5569e75bff113e35
 title: Gruppepersonvern
 title_source: 8b4497d54a7fcd97
 title_generated: 98c4abfffa3d2aec
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Gruppens personvern
 
-Personverninnstillingene styrer hvem som kan finne en gruppe, og hvem som kan lese innholdet. Åpne **Innstillinger** på gruppesiden, velg **Rediger gruppeinnstillinger**, og velg **Personvern**.
+Personverninnstillingene styrer hvem som kan finne en gruppe, og hvem som kan lese innholdet. Åpne **Innstillinger** på gruppesiden og velg **Personvern**.
 
 ![Gruppens personverninnstillinger](group_privacy_settings.png#width-90)
 
@@ -75,15 +75,15 @@ Bare personer som er invitert eller lagt til, kan se en hemmelig gruppe og innho
 
 ## Hvordan bli medlem
 
-Velg ett av følgende alternativer under **Hvordan blir folk medlem?**:
+Velg ett av følgende alternativer under **Hvordan blir folk med?**:
 
 | Alternativ for innmelding | Slik fungerer det |
 | --- | --- |
-| **Bli medlem uten godkjenning** | Folk kan melde seg inn selv |
-| **Be om å bli medlem** | Folk ber om å bli medlem og venter på godkjenning |
-| **Kun med invitasjon** | Folk trenger en invitasjon for å bli medlem |
+| **Bli med uten godkjenning** | Folk kan melde seg inn selv |
+| **Be om å bli med** | Folk ber om å bli med og venter på godkjenning |
+| **Kun med invitasjon** | Folk trenger en invitasjon for å bli med |
 
-Når godkjenning kreves, velger du **Bli med i gruppen**, svarer på innmeldingsspørsmålet og sender inn en forespørsel. Se [Inviter personer](/en/user_manual/groups/inviting_people#request-to-join-group) for veiledning om hvordan du tilpasser spørsmålet, behandler forespørsler og inviterer personer direkte.
+Når godkjenning kreves, velger folk **Bli med i gruppen**, svarer på innmeldingsspørsmålet og sender inn en forespørsel. Se [Medlemmer](/en/user_manual/groups/member_management#request-to-join-group) for veiledning om hvordan du tilpasser spørsmålet, behandler forespørsler og inviterer personer direkte.
 
 <!-- translation-section: group-directory -->
 

@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 885a154beca10592
-  example-scenario: 2c4be2012a2bcba4
+  introduction: 1fbd8870fffa4778
+  example-scenario: 3d9a26fb11dffb60
 generated:
-  introduction: 372092265a0cef6d
-  example-scenario: 584f50e6bbd0bb54
+  introduction: bfb0d5d68aa17af5
+  example-scenario: 782bec02e7cc6358
 title: Kvorumas
 title_source: 18ed8b6c5ab90343
 title_generated: 5f90df87c117af3b
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,7 +21,7 @@ translated:
 
 Kvorumas yra minimali teisę balsuoti turinčių balsuotojų procentinė dalis, kuri turi dalyvauti, kad apklausa būtų priimta. Naudok jį, kai tavo sprendimų priėmimo procesui reikia minimalaus aktyvumo lygio.
 
-Taikant [svertinį balsavimą](/en/user_manual/polls/weighted_voting), kvorumui naudojamas balso svoris. Pavyzdžiui, Jamie svoris yra `2`, Samira svoris yra `1`, o Alex svoris yra `1`. Jei balsuoja tik Jamie, dalyvavo pusė viso leistino balso svorio. Jei balsuoja ir Samira, dalyvavimas pasiekia 75 procentus ir atitinka 60 procentų kvorumą.
+Taikant [svertinį balsavimą](/en/user_manual/polls/weighted_voting), kvorumui naudojamas balso svoris. Pavyzdžiui, Mateo svoris yra `2`, Ryan svoris yra `1`, o Jo svoris yra `1`. Jei balsuoja tik Mateo, dalyvavo pusė viso leistino balso svorio. Jei balsuoja ir Ryan, dalyvavimas pasiekia 75 procentus ir atitinka 60 procentų kvorumą.
 
 Kuriant apklausą, atverk **Daugiau nustatymų** ir laukelyje **Kvorumas** įvesk reikiamą procentą. Palik laukelį tuščią, kai kvorumas nereikalingas.
 
@@ -35,22 +35,14 @@ Jei apklausa uždaroma nepasiekus kvorumo, „Loomio“ parodo, kad kvorumas neb
 
 ## Pavyzdinis scenarijus
 
-„Oatmilk Cooperative“ diskutuoja apie šešių savaičių grąžinamų butelių bandymą ir turi patvirtinti bandymo biudžetą.
+„All Hands Sailing Club“ balsuoja dėl 2 800 $ skyrimo iš klubo regatos rezervo regioniniam pakrantės čempionatui.
 
-Jamie pasirenka **Pradėti balsavimą**, pasirenka pasiūlymo šabloną ir užpildo pavadinimą, išsamią informaciją, parinktis, trukmę bei balsuotojų nustatymus.
+Mateo pasirenka **Pradėti balsavimą**, pasirenka pasiūlymo šabloną, užpildo pavadinimą, išsamią informaciją, parinktis ir trukmę bei apriboja balsavimą iki penkių komiteto narių, atsakingų už regatos finansavimą. Kadangi klubas reikalauja 60 procentų dalyvavimo rezervo lėšų naudojimui, Mateo skiltyje **Daugiau nustatymų** laukelyje **Kvorumas** įveda **60** ir pradeda pasiūlymą.
 
-![Pasiūlymo pavadinimas, išsami informacija, parinktys, trukmė ir balsuotojų nustatymai](proposal-options.png)
-
-Jamie apriboja balsavimą iki penkių žmonių, atsakingų už bandymo biudžetą. Kadangi kooperatyvas reikalauja 60 procentų dalyvavimo priimant svarbius sprendimus, Jamie laukelyje **Kvorumas** įveda **60** ir pradeda pasiūlymą.
-
-Prieš kam nors balsuojant, rezultatų skydelyje rodoma, kad kvorumas nepasiektas.
-
-![Balsų dar neatiduota ir 60 procentų kvorumas dar nepasiektas](pie-chart-0.png)
-
-Jamie pritaria, o Samira nepritaria. Diagrama atsinaujina, tačiau du iš penkių teisę balsuoti turinčių balsuotojų sudaro tik 40 procentų dalyvavimo, todėl kvorumas vis dar nepasiektas.
+Mateo ir Ryan pritaria. Diagrama atsinaujina, tačiau du iš penkių teisę balsuoti turinčių balsuotojų sudaro tik 40 procentų dalyvavimo, todėl kvorumas dar nepasiektas.
 
 ![Atiduoti du iš penkių balsų ir kvorumas dar nepasiektas](pie-chart-40.png)
 
-Tada Alex pritaria. Dalyvavo trys iš penkių teisę balsuoti turinčių balsuotojų, taip pasiekiant 60 procentų kvorumą. Prie reikalavimo dabar rodoma žalia varnelė. Jamie gali uždaryti apklausą anksčiau arba palaukti likusių balsuotojų.
+Tada Jo pritaria. Dalyvavo trys iš penkių teisę balsuoti turinčių balsuotojų, taip pasiekiant 60 procentų kvorumą. Prie reikalavimo dabar rodoma žalia varnelė. Mateo gali uždaryti apklausą anksčiau arba palaukti likusių balsuotojų.
 
 ![Atiduoti trys iš penkių balsų ir 60 procentų kvorumas pasiektas](pie-chart-60.png)

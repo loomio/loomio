@@ -1,28 +1,28 @@
 ---
 title: Je profiel
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
   passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: a35b4a423bbdfe39
-  edit-profile: efbab4ba86629964
-  update-your-personal-info: 119a47537fde6240
-  uploading-a-profile-photo: 6a33c21891bc0dfa
+  edit-profile: 9b1e903b992e3de9
+  update-your-personal-info: 71c4d4026f72235f
+  uploading-a-profile-photo: f54486afa061768c
   language-settings: b0b6571d190ae10b
-  resetting-your-password: 8212bacecfab9477
+  resetting-your-password: bfc7d9baa7c93c55
   merge-accounts: c9e6d5b192f8df14
   deleting-your-account: 013d3acdf265a78f
   time-zone: 3f38e7bf81da8afb
@@ -43,8 +43,6 @@ Je profiel helpt mensen je te herkennen in Loomio. Voeg een foto, een introducti
 
 Selecteer je naam in de zijbalk om **Gebruikersinstellingen** te openen en selecteer vervolgens **Profiel bewerken**. Als de zijbalk gesloten is, open je deze met de menuknop (**☰**).
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## Je persoonlijke gegevens bijwerken
@@ -57,15 +55,13 @@ Je kunt deze velden op je profielpagina bijwerken:
 - **Introductie** — een paar regels om anderen in je groep iets over jezelf te vertellen.
 - **Locatie** — handig voor groepen waarvan de leden op verschillende locaties of op afstand werken, zodat mensen weten waar je bent gevestigd.
 
-![](user_profile.png)
+![Het formulier Profiel bewerken met instellingen voor naam, e-mailadres, gebruikersnaam, introductie, locatie, taal en tijdzone](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## Een profielfoto uploaden
 
 Wanneer je een Loomio-account aanmaakt, worden je initialen standaard als profielafbeelding gebruikt. Selecteer je afbeelding op de profielpagina om een foto te uploaden.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -84,8 +80,6 @@ Opties in tijdpeilingen gebruiken de tijdzone die in jouw profiel is opgeslagen.
 ## Je wachtwoord opnieuw instellen
 
 Open **Gebruikersinstellingen** door je naam in de zijbalk te selecteren en selecteer vervolgens **Wachtwoord opnieuw instellen** om je wachtwoord te wijzigen.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

@@ -1,26 +1,26 @@
 ---
 title: Comprobar la opinión del grupo
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/sense_check/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: f4e966c7f8b138c9
   when-to-use-sense-check: c70985229c659d2f
-  example-check-a-trial-plan: 8055cad3418b4bb7
-  set-up-the-proposal: 8106c7ab17a225e6
-  vote: 2440e2649ed1ff05
-  read-the-results: 9cac8b6f7c7de36f
-  share-an-outcome: b05f9f889a838d47
+  example-check-a-trial-plan: 523ef3bb3bf27ff7
+  set-up-the-proposal: 5a762137d82012f8
+  vote: 48d05442c6f7c886
+  read-the-results: 15a2ed12a5243eaa
+  share-an-outcome: 489fead0aba2a4bb
 generated:
   introduction: 5428201bbd17093c
   when-to-use-sense-check: 9c81c544bf22ea48
-  example-check-a-trial-plan: 9f54118b01026feb
-  set-up-the-proposal: ec06eca05ad45ffe
-  vote: ad227d3f127d6563
-  read-the-results: 3a9c52a9502d4ee2
-  share-an-outcome: 515316400981335b
+  example-check-a-trial-plan: 13f6c1ff3a0412e2
+  set-up-the-proposal: eaee0231e3b97f88
+  vote: 13382d5c56db4a69
+  read-the-results: b350f9418b3af92c
+  share-an-outcome: a6acf6697d122ba9
 title_source: e9ac5b767e01ae7b
 title_generated: 88c68622228b5ce6
 ---
@@ -48,9 +48,9 @@ No interpretes **Se ve bien** como una aprobación formal a menos que el grupo l
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Ejemplo: evaluar un plan de prueba
+## Ejemplo: evaluar un borrador de protocolo de seguridad
 
-La cooperativa Oatmilk ha elaborado un borrador de un plan de prueba con botellas retornables. Realiza una toma de pulso para saber si el calendario de recogida, los controles de lavado y el plan de informes están listos para la revisión final.
+El club de vela All Hands ha redactado un borrador de protocolo de regatas de invierno y seguridad en el agua. Realiza una toma de pulso para saber si las normas de las embarcaciones de rescate, los requisitos de VHF y los límites de viento están listos para su aprobación formal.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -58,15 +58,13 @@ La cooperativa Oatmilk ha elaborado un borrador de un plan de prueba con botella
 
 Indica en qué etapa se encuentra la idea y qué se hará con los comentarios. Mantén el significado predeterminado de las respuestas o edítalo para adaptarlo al lenguaje del grupo. Establece una hora de cierre que deje tiempo suficiente para revisar el plan.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Vota
 
 Los participantes eligen la respuesta que mejor representa lo que piensan en ese momento y explican qué está listo o qué debería cambiar. Un motivo útil ofrece a quien creó la propuesta algo concreto sobre lo que actuar.
 
-![](../proposal_sense_check_voting.png)
+![Formulario de votación de la toma de pulso para el borrador del protocolo de seguridad y regatas de invierno](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -74,12 +72,10 @@ Los participantes eligen la respuesta que mejor representa lo que piensan en ese
 
 El gráfico muestra el número y la proporción de votos para cada respuesta. Lee los motivos además de la distribución: una inquietud bien fundamentada puede requerir atención incluso cuando la mayoría de los participantes selecciona **Se ve bien**.
 
-![](../proposal_sense_check_results.png)
+![Resultados de la toma de pulso y motivos de los votantes que destacan la cobertura de patrones de embarcaciones semirrígidas de rescate](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Comparte una conclusión
 
 Cuando se cierre la toma de pulso, comparte una conclusión. Resume los cambios que hará el grupo o deja constancia de que la idea está lista para la siguiente etapa de decisión. Consulta [Comparte una conclusión](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) para saber cómo funcionan las conclusiones.
-
-![Una conclusión que indica que el plan se revisará antes de la revisión final](outcome.png)

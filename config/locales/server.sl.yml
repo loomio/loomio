@@ -426,14 +426,6 @@ sl:
     reset_email_timeframe: Lahko traja do 5 minut, da e-poštno sporočilo prispe. Če se ne prikaže, preverite mapo z vsiljeno pošto.
     length_restriction: Gesla morajo biti dolga vsaj 8 znakov.
     forbidden_passwords: Običajna gesla, kot je »geslo«, so zaradi varnosti vašega računa prepovedana.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Opomnik opravila: %{name}'
-      greeting: 'Pozdravljeni %{name}, naslednja naloga je pred %{due}:'
-      view_task: Ogled na %{site_name}
-      update_or_comment: Če ste to nalogo že opravili, jo odkljukajte. Če ni dokončan, delite posodobitev napredka.
-      due_today: danes
-      due_in_count_days: čez %{count} dni
   group_mailer:
     resend: 'OPOMNIK: %{member} čaka, da se pridružiš %{group_name}'
     destroy_warning:

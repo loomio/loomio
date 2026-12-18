@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
   template-tags: 3ddcc6c204aa843f
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 062b70a06e251320
-  apply-tags: 75b4657f7f800a16
-  create-tags: ccba62945f84d06f
+  introduction: 0bd4b1bc05c07818
+  apply-tags: c387381f7be50cde
+  create-tags: 5fe97e3583dd0c3e
   template-tags: eaca3c395d1c4602
-  edit-tags: 602db36e3e745201
-  edit-tag-in-thread-or-poll: b26d154616ab2925
+  edit-tags: cc79e6301595b08e
+  edit-tag-in-thread-or-poll: a41f265ccc005dd6
   tag-contributions: 5f4e44a3ebc6ce97
   find-tagged-contributions: 9abdf7264ae679e0
   global-search: b7a1cb8aef0b4cf2
 title: Kategorijų žymos
 title_source: c86f6830bf302394
 title_generated: b85d15f4f3f06a1b
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Kategorijų žymos padeda rasti diskusijas, apklausas, išvadas ir komentarus ta
 
 Puslapyje **Visos grupės** arba grupės puslapyje pasirink **Žymos** virš gijų, apklausų ar užduočių sąrašo ir pasirink žymą, kad būtų rodomi elementai su ta žyma. Įvesk tekstą į filtro lauką, kad ieškotum ilgame sąraše.
 
-![](tags_view.png)
+![Grupės žymų filtro meniu, rodantis „All Hands Sailing Club“ žymas ir „Redaguoti žymas“](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ Puslapyje **Visos grupės** arba grupės puslapyje pasirink **Žymos** virš gij
 
 Gali žymėti savo diskusijas, apklausas, išvadas ir komentarus. Grupių administratoriai, gijų administratoriai ir asmenys, turintys leidimą redaguoti diskusijos kontekstą, gali žymėti bet kurį elementą neužrakintoje gijoje. Tiesioginėse gijose bet kurį elementą gali žymėti visi dalyviai.
 
-Pradedant giją ar apklausą, pasirink lauką **Žymos** ir pasirink vieną ar kelias žymas.
-
-![](tags_add_new.png)
-
-Pradėk rašyti, kad filtruotum sąrašą. Norint pašalinti žymą, pasirink ją dar kartą arba paspausk **×** ant žymos.
+Pradedant giją ar apklausą, pasirink lauką **Žymos** ir pasirink vieną ar kelias žymas. Pradėk rašyti, kad filtruotum sąrašą. Norint pašalinti žymą, pasirink ją dar kartą arba paspausk **×** ant žymos.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ Kas gali kurti žymas, priklauso nuo grupės vaidmenų ir leidimų:
 
 Norint sukurti žymą pradedant giją ar apklausą, įvesk jos pavadinimą lauke **Žymos** ir paspausk „Enter“.
 
-![sukurti naują žymą](tags_create_new.png)
+![Pridedama klubo žyma ir lauke „Žymos“ įvedama nauja žyma „Boatyard“](tags_create_new.png)
 
-![nauja žyma sukurta](tags_created_new.png)
-
-Naudok trumpus, lengvai atpažįstamus pavadinimus, pavyzdžiui, Finansai, Valdymas, Pakavimas arba Partnerystė su kavinėmis.
+Naudok trumpus, lengvai atpažįstamus pavadinimus, pavyzdžiui, Finansai, Valdymas, Regatos arba Klubo laivynas.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Tik pagrindinės grupės administratoriai gali pervadinti, pakeisti spalvą, suj
 
 Grupės puslapyje atidaryk **Žymos** ir pasirink **Redaguoti žymas**, arba atidaryk **Nustatymai** ir pasirink **Kategorijų žymos**.
 
-![redaguoti kategorijų žymas](tags_edit_new.png)
+Pasirink pieštuko piktogramą šalia žymos, kad pakeistum jos pavadinimą arba pasirinktum spalvą, tada pasirink **Išsaugoti**.
 
-Pasirink pieštuko piktogramą šalia žymos, kad ją redaguotum.
-
-![redaguoti kategorijų žymas](tags_edit_new_pencil.png)
-
-Pakeisk žymos pavadinimą arba pasirink spalvą, tada pasirink **Išsaugoti**.
-
-![redaguoti žymos spalvą](tags_edit_name.png)
+![Kategorijų žymų tvarkymo langas, kuriame redaguojamas žymos pavadinimas ir spalva](tags_edit_name.png)
 
 Norint sujungti žymą su kita žyma, pasirink sujungimo piktogramą šalia jos ir pasirink žymą, kurią nori palikti. Visi elementai su sena žyma perkeliami prie pasirinktos žymos.
 
 Norint ištrinti žymą, pasirink **Ištrinti** (arba šiukšliadėžės piktogramą). Taip žyma pašalinama iš kiekvienos diskusijos, apklausos, išvados ir komentaro organizacijoje.
-
-![ištrinti žymą](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Pasirink žymas, kad jas pridėtum arba pašalintum. Pakeitimai išsaugomi iš k
 
 Pasirinkiklyje rodomos šioje grupėje naudojamos žymos, nenaudojamos organizacijos žymos ir pasirinktos elemento žymos. Kelių grupių organizacijoje pasirink **Rodyti žymas iš kitų grupių**, kad įtrauktum tik kitose grupėse naudojamas žymas, arba **Rodyti šioje grupėje naudojamas žymas**, kad vėl susiaurintum sąrašą.
 
-![redaguoti žymas gijoje](tags_thread_edit.png)
+![Gijos antraštėje atidarytas žymų pasirinkiklis](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

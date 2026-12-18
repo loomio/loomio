@@ -1,26 +1,26 @@
 ---
 title: Encuesta de puntuación
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: 8f0c377c79424f9d
   when-to-use-score: 5bf1fe33b1c5a855
-  example-score-possible-trial-locations: 8dedaa7c2bc64662
-  set-up-the-poll: e126dede90dc405d
-  vote: ea3c8445c3a209df
-  read-the-results: 2dc7685430a34dae
-  share-an-outcome: 682f712cafc1dd7d
+  example-score-possible-trial-locations: f8302b368a93f17b
+  set-up-the-poll: 30fa1da883c36384
+  vote: 5584c04aad5f81ce
+  read-the-results: b9bd3ddc3e6fd78d
+  share-an-outcome: db72fd2cddb8fdd5
 title_source: 38e5a46cbc5ad328
 title_generated: 15bc5583496aa329
 ---
@@ -47,9 +47,9 @@ Define qué significan los extremos inferior y superior de la escala para que to
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## Ejemplo: puntuar posibles ubicaciones para una prueba
+## Ejemplo: puntuar sedes para una regata
 
-La cooperativa Oatmilk está eligiendo ubicaciones para una prueba de botellas retornables. Pide a los miembros que puntúen cuatro ubicaciones de 0 (**inadecuada**) a 10 (**ideal**), teniendo en cuenta el acceso de los clientes, la capacidad del personal, el almacenamiento y el transporte para la recogida.
+El All Hands Sailing Club está eligiendo una sede anfitriona para la Regata Interclubes de Primavera. Pide a los miembros que puntúen cuatro sedes de 0 (**inadecuada**) a 10 (**ideal**), teniendo en cuenta el resguardo del viento, la capacidad de la rampa de botadura, el aparcamiento para remolques y el acceso para espectadores.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ La cooperativa Oatmilk está eligiendo ubicaciones para una prueba de botellas r
 
 Plantea una pregunta que se aplique por igual a todas las opciones. Añade los elementos que se van a evaluar, establece el **Mínimo Marcador** y el **Máximo marcador**, y explica los extremos de la escala en los detalles. Puedes añadir un significado a cada opción para aclarar el alcance de cada elemento.
 
-![](form.png)
+![El formulario de la encuesta de puntuación que muestra cuatro sedes y el rango de puntuación mínima y máxima](form.png)
 
 Elige una escala que los participantes puedan aplicar de forma coherente. Una escala de 0–5 es rápida de usar; una escala de 0–10 permite distinciones más precisas. Usa la escala más corta que se ajuste a tu pregunta: un intervalo más amplio no siempre ofrece mejores resultados.
 
@@ -67,11 +67,11 @@ Puedes usar la votación anónima o mostrar las opciones en orden aleatorio para
 
 ## Vota
 
-Los participantes mueven un control deslizante para puntuar cada opción. En este ejemplo, el votante da 8 puntos a la cafetería de la Estación Central, 6 al mercado de la Ribera, 7 a la zona de restauración de la Universidad y 5 a las oficinas del Puerto.
+Los participantes mueven un control deslizante para puntuar cada opción. En este ejemplo, el votante da 9 puntos a **Sheltered Inner Bay**, 7 a **Outer Harbour Course**, 8 a **East Point Marina** y 5 a **South Cove Beach**.
 
-![](voting.png)
+![Puntuando cuatro sedes para una regata con controles deslizantes y añadiendo un motivo del voto](voting.png)
 
-El motivo del voto explica cómo usó el votante la escala. Esto ayuda al grupo a determinar si una puntuación baja refleja una preocupación de fondo o falta de información.
+El motivo del voto explica cómo usó el votante la escala. Esto ayuda al grupo a determinar si una puntuación baja refleja una preocupación real o falta de información.
 
 <!-- translation-section: read-the-results -->
 
@@ -83,9 +83,9 @@ Para cada opción, los resultados muestran:
 - **Principal**: la puntuación media; y
 - **Votantes**: cuántas personas puntuaron la opción.
 
-![](results.png)
+![Resultados de la encuesta de puntuación que muestran los puntos totales, la puntuación media y el número de votantes de cada sede](results.png)
 
-En este ejemplo, la **cafetería de la Estación Central** tiene la media más alta, con 7,5. Las **oficinas del Puerto** tienen la media más baja, con 5,25, mientras que el mercado de la Ribera y la zona de restauración de la Universidad empatan con 7. Han votado cuatro de las cinco personas invitadas, por lo que aún falta una respuesta.
+En este ejemplo, **Sheltered Inner Bay** tiene la media más alta, con 8,5, seguida de **Outer Harbour Course** con 7,5 y **East Point Marina** con 7, mientras que **South Cove Beach** tiene la media más baja, con 5,25.
 
 Compara las medias solo cuando las opciones tengan un número similar de votantes. Lee los motivos de los votos antes de considerar significativa una pequeña diferencia.
 
@@ -94,5 +94,3 @@ Compara las medias solo cuando las opciones tengan un número similar de votante
 ## Comparte una conclusión
 
 Cuando se cierre la encuesta, comparte una conclusión. Indica qué acción se tomará a partir de las puntuaciones y cómo se resolverán los empates. Consulta [Comparte una conclusión](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) para saber cómo funcionan las conclusiones.
-
-![Una conclusión que elige la ubicación con la puntuación media más alta](outcome.png)

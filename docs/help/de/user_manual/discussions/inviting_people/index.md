@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 9423de0e5b325812
-  open-invite-people: 9c328f65168a1c49
-  choose-an-audience: 8798d820cb1d254a
-  check-your-recipients: c3508bffa1e4b285
+  open-invite-people: cda7cd3cbd2e053b
+  choose-an-audience: 8d976ef8c0be4b1f
+  check-your-recipients: e855a73dc92b8a95
   invite-by-name-or-email: 8e5404794bdc8564
   guest-access: 4e0b761102eebfdc
   send-invitations-and-notifications: 2aaa8a791273ddec
@@ -21,9 +21,9 @@ title: Leute einladen
 title_source: b926eb8921d85971
 title_generated: 3e0831d8f76bf916
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -38,8 +38,6 @@ Lade Leute ein, um sie auf eine Diskussion aufmerksam zu machen oder Gästen Zug
 ## Leute einladen öffnen
 
 Wähle **Leute einladen** in der rechten Seitenleiste des Threads, um **Thread-Mitglieder verwalten** zu öffnen.
-
-![Leute einladen in der Seitenleiste des Threads](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Wähle den Namen deiner Gruppe, um ihre Mitglieder über die Diskussion zu benac
 
 Wenn du eine andere Gruppe auswählst, lädst du deren Mitglieder zu dieser Diskussion ein. Personen, die nicht zur Gruppe der Diskussion gehören, werden als Gäste hinzugefügt: Sie können diesen Thread lesen und daran teilnehmen, ohne der Gruppe beizutreten oder ihre anderen privaten Diskussionen zu sehen.
 
-Zum Beispiel kann die Untergruppe **Bottle Trial Board** ihre Hauptgruppe **Oatmilk Cooperative** einladen, um den Flaschentest zu besprechen. Mitglieder der Genossenschaft, die nicht dem Gremium angehören, nehmen nur an diesem Thread als Gäste teil.
+Zum Beispiel kann die Untergruppe **Committee** ihre Hauptgruppe **All Hands Sailing Club** einladen, um das Sicherheitsprotokoll für den Winter zu prüfen. Clubmitglieder, die nicht dem Komitee angehören, nehmen nur an diesem Thread als Gäste teil.
 
-![Die Hauptgruppe Oatmilk Cooperative ist für eine Einladung zu einer Diskussion von Bottle Trial Board ausgewählt, mit der Anzahl der Empfangenden und einer Nachricht, die alle bittet, den Plan zu prüfen](thread_invite_parent_group.png)
+![Die Hauptgruppe All Hands Sailing Club ist für eine Einladung zu einer Diskussion von Committee ausgewählt, mit der Anzahl der Empfangenden und einer Einladungsnachricht](thread_invite_parent_group.png)
 
 ### Delegierte einladen
 
@@ -80,7 +78,7 @@ Wähle einen verbundenen Chatraum, um die Einladung dort über dessen Chatbot zu
 
 Prüfe nach der Auswahl einer Gruppe oder eines Kanals die Anzahl der Empfangenden unter dem Feld. Wähle den Gruppennamen, um die einzelnen Personen anzuzeigen, und anschließend das **×** neben den Personen, die du von dieser Einladung ausschließen möchtest. Dadurch werden sie weder aus ihrer Gruppe entfernt noch verlieren sie ihren bestehenden Zugang.
 
-![Der Personenkreis der Hauptgruppe ist in Samira Patel und Alex Morgan aufgeschlüsselt, mit einer Schaltfläche zum Entfernen neben jedem Namen](thread_invite_expand.png)
+![Der Personenkreis der Hauptgruppe ist in einzelne Clubmitglieder aufgeschlüsselt, mit einer Schaltfläche zum Entfernen neben jedem Namen](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

@@ -1,14 +1,14 @@
 ---
 title: Delegati con diritto di voto
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: e783b0cbdcdd4668
+  introduction: cd0cbe48687ab37a
 generated:
-  introduction: 4acd1d4746c22362
+  introduction: 7ecf8281424b50e4
 title_source: 71bebf9802e7d67d
 title_generated: d7fe219b55c6c09c
 ---
@@ -31,8 +31,6 @@ Per creare un sondaggio o una proposta in cui possono votare solo i delegati, se
 
 Quando scegli chi invitare a votare, seleziona **Delegati di [nome del gruppo]**.
 
-![Opzione Delegati di Oatmilk Cooperative nel modulo di invito al voto](poll_invite_delegates_group.png)
+![Opzione Delegati di All Hands Sailing Club nel modulo di invito al voto](poll_invite_delegates_group.png)
 
 Per vedere tutti i delegati di un gruppo, apri la scheda **Membri** e seleziona **Delegati** dal menu dei filtri.
-
-![Opzione Delegati nel filtro dei membri](members_list_delegates.png)

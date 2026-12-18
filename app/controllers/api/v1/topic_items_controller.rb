@@ -25,7 +25,7 @@ class Api::V1::TopicItemsController < Api::V1::RestfulController
   def position_keys
     load_and_authorize_topic
     keys = TopicItem.where(topic_id: @topic.id).pluck(:position_key).sort
-    render json: keys, root: 'position_keys'
+    render json: { position_keys: keys }
   end
 
   def timeline
@@ -36,7 +36,7 @@ class Api::V1::TopicItemsController < Api::V1::RestfulController
                  .map do |_id, position_key, sequence_id, created_at, user_id, depth|
       [position_key, sequence_id, created_at, user_id, depth]
     end
-    render json: data.to_json, root: 'timeline'
+    render json: data.to_json
   end
 
   def comment

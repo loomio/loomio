@@ -3,7 +3,7 @@ sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -12,7 +12,7 @@ generated:
   introduction: aa10b6f0916f8bb7
   sign-in-with-a-passkey: 3fbeabdd3770e6a2
   sign-in-with-email-and-password: 8f132f825726aa24
-  get-a-sign-in-code: 170029bc4df20733
+  get-a-sign-in-code: 8ca116eb95da56d5
   create-an-account: 362ebeab28117c59
   sign-in-with-google: '0628e54702bfba69'
   other-loomio-sites: 1ed5b59291710644
@@ -20,11 +20,11 @@ generated:
 title: Logge inn
 title_source: 824a1d703ce676bb
 title_generated: 92de0db42f5885f0
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -60,8 +60,6 @@ Hvis du ikke har et passord eller ikke husker det, velger du **Send meg en kode*
 Velg **Send meg en kode**, skriv inn e-postadressen din og send inn skjemaet. Av personvernhensyn viser Loomio den samme bekreftelsen uansett om adressen tilhører en konto eller ikke.
 
 Hvis adressen tilhører kontoen din, sender Loomio deg en sekssifret kode på e-post. Gå tilbake til innloggingsskjemaet, skriv inn koden og velg **Logg inn**. Koder utløper etter 24 timer og kan bare brukes én gang. Hvis e-posten ikke kommer, sjekk søppelpostmappen og kontroller at du skrev inn e-postadressen som er knyttet til kontoen din.
-
-![Loomios skjema for å skrive inn en sekssifret innloggingskode](sign_in_code.png)
 
 Etter at du har logget inn med en kode, tilbyr Loomio deg å opprette eller endre passordet ditt, eller legge til en tilgangsnøkkel hvis nettleseren din støtter det. Du kan hoppe over dette og fortsette å bruke koder sendt på e-post.
 

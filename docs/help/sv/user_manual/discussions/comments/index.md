@@ -1,39 +1,39 @@
 ---
 sections:
   introduction: '09065cd966dd759c'
-  reading-comments: 2804dad52c91aca3
-  writing-a-comment: bb5c73b74d132614
-  mentioning-people: 9bb2c97436dfdb2b
-  replying-to-a-comment: 94881aeeea2dd484
-  reactions: a8452bef7d012db9
-  translating-comments: 01aa349a9089f52d
+  reading-comments: b288b3fb2d19b2d2
+  writing-a-comment: eac8ea03d6515923
+  mentioning-people: d47074ce21ff4550
+  replying-to-a-comment: '070597566fa89200'
+  reactions: a1d930e5b4dccd60
+  translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: 32582adec1903fef
-  copy-a-comment-link: 84cd4cdaa9ab0c84
-  view-notification-history: 36aa5fdd35851ea4
-  discard-restore-or-delete-a-comment: 751207a4a9e0f998
+  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  copy-a-comment-link: c9fb6b917e5bc5ba
+  view-notification-history: '04280888177283ca'
+  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
 generated:
   introduction: ff3a249226cb3b87
-  reading-comments: 4411d869f6dd945f
-  writing-a-comment: f6e3bb4216263ba5
-  mentioning-people: c918c164b67d53f8
-  replying-to-a-comment: be3350e9bf01f2b0
-  reactions: b19f474e708f5a5e
-  translating-comments: 7f9368d62271b43e
+  reading-comments: 8bda104250234f10
+  writing-a-comment: f2d43bc61e7a5573
+  mentioning-people: 6da797951cf819fd
+  replying-to-a-comment: a32a7ba1b154fdf0
+  reactions: c883c76e7aaa3c43
+  translating-comments: 6ef1273dd95bac6c
   comment-actions: 7c00cb902f03eac5
   add-a-comment-to-jump-to: 57eff097c531c7bb
-  edit-a-comment-and-view-changes: 7c81cec148c37b5b
-  copy-a-comment-link: '0247483a655116de'
-  view-notification-history: 03a40bf565aa7c49
-  discard-restore-or-delete-a-comment: 4b5ad91d8da0db7b
+  edit-a-comment-and-view-changes: 203386dedc31c8b1
+  copy-a-comment-link: ba6027592a3c9740
+  view-notification-history: 072e8cb5a78c0f9f
+  discard-restore-or-delete-a-comment: 18c562fcbf8fc0e5
 title: Kommentarer
 title_source: 355f79f29d7d3c2d
 title_generated: be79317bd85c721c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -51,7 +51,7 @@ Trådar öppnas vid diskussionens kontext. Välj **Nytt för dig** under **Hoppa
 
 Olästa kommentarer har en blå etikett med texten **ny** bredvid publiceringstiden.
 
-![](../using_discussions/thread_unread_comments.png)
+![Olästa kommentarer markerade med en blå ny-etikett i en klubbtråd](../using_discussions/thread_unread_comments.png)
 
 <!-- translation-section: writing-a-comment -->
 
@@ -61,23 +61,15 @@ Skriv en kommentar för att delta i samtalet. Andra deltagare kan svara, reagera
 
 Välj **Publicera kommentar** för att publicera den.
 
-![](../using_discussions/comment.png)
-
 Alla verktyg i [Formatera text och bifoga filer](/en/user_manual/discussions/formatting/) är tillgängliga när du skriver kommentarer.
 
 <!-- translation-section: mentioning-people -->
 
 ## Nämna personer
 
-Skriv **@**, börja skriva en persons namn och välj personen i listan. När du nämner någon får personen genast en notis som uppmärksammar personen på kommentaren eller ber om ett svar.
+Skriv **@**, börja skriva en persons namn eller gruppens namn och välj i listan. När du nämner någon får personen genast en notis som uppmärksammar personen på kommentaren eller ber om ett svar. När du nämner gruppen får alla i gruppen en notis.
 
-![Samira Patel nämns i en kommentar](../notifying_people/comment_mention.png)
-
-För att skicka en notis till alla i gruppen skriver du **@**, börjar skriva gruppens namn och väljer gruppen i listan.
-
-![Sökning efter Oatmilk Cooperative vid ett omnämnande av gruppen](../notifying_people/mentioning_group_1.png)
-
-![Oatmilk Cooperative valt som gruppomnämnande](../notifying_people/mentioning_group_2.png)
+![Kommentarsfält med en nämnd medlem och menyn för automatisk komplettering av gruppomnämnanden öppen](../notifying_people/comment_mention.png)
 
 Att nämna någon ger inte personen tillgång till tråden. Använd **Bjud in deltagare** i trådens sidofält om personen inte redan är medlem i tråden.
 
@@ -89,7 +81,7 @@ Du kan också skriva **@** för att länka direkt till en tråd, rubrik, komment
 
 Välj **Svara** under en kommentar för att svara på den. Loomio fyller i ett @omnämnande av kommentarens författare så att personen får en notis när du publicerar svaret. Ta bort omnämnandet om du inte vill skicka en notis till personen.
 
-![](../using_discussions/comment_reply.png)
+![Svarsformulär direkt under en kommentar med författaren förifylld som ett omnämnande](../using_discussions/comment_reply.png)
 
 Du kan också svara på din egen kommentar för att lägga till en uppföljning under den.
 
@@ -101,19 +93,15 @@ Om ett mejl från Loomio anger att du kan svara via mejl visas ditt mejlsvar i t
 
 Välj smileyikonen för att reagera med en emoji. Reaktioner ger kommentarens författare en notis i Loomio utan att skicka ett mejl.
 
-![](../using_discussions/reaction.png)
+![Väljare för emojireaktioner öppen på en kommentar](../using_discussions/reaction.png)
 
 <!-- translation-section: translating-comments -->
 
 ## Översätta kommentarer
 
-När en kommentar är skriven på ett annat språk än ditt visas knappen **Översätt** under den.
+När en kommentar är skriven på ett annat språk än ditt visas knappen **Översätt** under den. Välj **Översätt** för att läsa kommentaren på ditt språk, eller välj **Original** för att växla tillbaka.
 
-![](../using_discussions/comment_translate.png)
-
-Välj **Översätt** för att läsa kommentaren på ditt språk.
-
-![](../using_discussions/comment_translated.png)
+![Översatt kommentar med knappen Original synlig](../using_discussions/comment_translated.png)
 
 <!-- translation-section: comment-actions -->
 
@@ -143,17 +131,9 @@ Du kan redigera en kommentar när:
 - du har skrivit den och gruppen tillåter medlemmar att redigera sina egna kommentarer; eller
 - du är gruppadmin och **Administratörer kan redigera medlemmars kommentarer** är aktiverat i [Gruppbehörigheter](/en/user_manual/groups/settings/permissions).
 
-Välj **Redigera** under en kommentar för att ändra den.
+Välj **Redigera** under en kommentar för att uppdatera den. Under redigerade kommentarer visas länken **Redigerad**; välj **Redigerad** för att visa redigeringshistoriken. Röda markeringar visar borttagen text och gröna markeringar visar tillagd text. Loomio registrerar vem som gjorde varje ändring och när.
 
-![](../using_discussions/comment_edit.png)
-
-Under redigerade kommentarer visas länken **Redigerad**.
-
-![](../using_discussions/comment_show_edits.png)
-
-Välj **Redigerad** för att visa redigeringshistoriken. Röda markeringar visar borttagen text och gröna markeringar visar tillagd text. Loomio registrerar vem som gjorde varje ändring och när.
-
-![](../using_discussions/comment_edits.png)
+![Dialogruta för kommentarens redigeringshistorik med borttagen och tillagd text markerad](../using_discussions/comment_edits.png)
 
 <!-- translation-section: copy-a-comment-link -->
 
@@ -161,19 +141,13 @@ Välj **Redigerad** för att visa redigeringshistoriken. Röda markeringar visar
 
 Välj **Kopiera länk** för att kopiera kommentarens direkta URL så att du kan länka till den på andra ställen.
 
-![](../using_discussions/comment_copy_link.png)
-
 <!-- translation-section: view-notification-history -->
 
 ### Visa notishistorik
 
-Öppna trepunktsmenyn (**⋯**) bredvid en kommentar och välj **Aviseringshistorik**.
+Öppna trepunktsmenyn (**⋯**) bredvid en kommentar och välj **Aviseringshistorik** för att se vem som fick en notis om kommentaren, när varje notis skickades och om den lästes, när den informationen finns tillgänglig.
 
-![Notishistorik i en kommentars åtgärdsmeny](../notifying_people/comment_notification_history.png)
-
-Notishistoriken visar vem som fick en notis om kommentaren, när varje notis skickades och om den lästes, när den informationen finns tillgänglig.
-
-![Notishistorik för en kommentar som nämner Samira Patel](../notifying_people/comment_notification_example.png)
+![Notishistorik för en kommentar som nämner en klubbmedlem](../notifying_people/comment_notification_example.png)
 
 <!-- translation-section: discard-restore-or-delete-a-comment -->
 
@@ -181,13 +155,9 @@ Notishistoriken visar vem som fick en notis om kommentaren, när varje notis ski
 
 När du kasserar en kommentar döljs innehållet i tråden, men en platshållare finns kvar så att kommentaren kan återställas senare. Du kan kassera dina egna kommentarer via trepunktsmenyn (**⋯**) genom att välja **Kassera**. Gruppadministratörer kan kassera alla kommentarer.
 
-![](../using_discussions/comment_discard.png)
-
 **Återställ en kommentar**
 
 En kasserad kommentar visas som **Objektet har tagits bort**. Öppna trepunktsmenyn (**⋯**) och välj **Återställ** för att återställa kommentaren.
-
-![](../using_discussions/comment_restore.png)
 
 **Radera en kommentar**
 
@@ -195,12 +165,4 @@ När du raderar en kommentar tas den bort permanent. Det går inte att ångra.
 
 Gruppadministratörer kan radera alla kasserade kommentarer. Medlemmar kan radera sina egna kasserade kommentarer permanent när **Medlemmar kan ta bort sina egna kommentarer** är aktiverat i [Gruppbehörigheter](/en/user_manual/groups/settings/permissions).
 
-![](../using_discussions/permissions_delete_comment.png)
-
-Öppna trepunktsmenyn (**⋯**) på en post som visar **Objektet har tagits bort** och välj **Radera**.
-
-![](../using_discussions/comment_delete.png)
-
-Bekräfta den permanenta raderingen i dialogrutan.
-
-![](../using_discussions/comment_delete_message.png)
+Öppna trepunktsmenyn (**⋯**) på en post som visar **Objektet har tagits bort**, välj **Radera** och bekräfta den permanenta raderingen.

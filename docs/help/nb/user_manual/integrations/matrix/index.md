@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: 7f0b317c9e6fb034
+  introduction: 14c4af17a41ef597
 title: Matrix
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -29,9 +29,7 @@ Denne veiledningen bruker Element-klienten.
 
 2. Åpne **Innstillinger** i Loomio-gruppen din, velg **Chatintegrasjoner**, og legg til en **Matrix**-chatintegrasjon.
 
-   ![Meny for Loomios Matrix-bot](loomio-add-matrix-bot.png)
-
-   ![Skjema for Loomios Matrix-bot](loomio-matrix-bot-form.png)
+   ![Skjemaet for Matrix-chatintegrasjon som viser feltene for navn, hjemmeserver-URL, tilgangstoken og rom-ID](loomio-matrix-bot-form.png)
 
 3. Åpne menyen for botkontoen i Element og velg **Alle innstillinger**.
 

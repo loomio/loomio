@@ -1,64 +1,95 @@
 ---
 sections:
-  introduction: 1c8fbf5fd4e7be46
-  add-a-task: 2e3141ad862d640d
-  name-and-assign-the-task-to-a-person: 7a3c928320e3c2a4
-  set-a-reminder: 5991fc639ca19605
-  mark-it-as-done: 793004b43676d64e
+  introduction: 1ebb4ca7303b08b6
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
+  working-with-items: d74545d03e449a0c
+  intended-limits: 2957594922ce7fe1
 generated:
-  introduction: d7f569f6e5d72a30
-  add-a-task: 40e1724b749b0d1c
-  name-and-assign-the-task-to-a-person: d456cc901eb71d45
-  set-a-reminder: d53331f9083130bb
-  mark-it-as-done: 83975851af684bde
-title: Oppgaver
-title_source: b3a60e61a5233d05
-title_generated: df96164514275b63
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  introduction: 92c1edfe590c26ff
+  add-a-checklist: 208bea268909bc91
+  checklists-views: 776a2a931d5215bb
+  working-with-items: aa59ee8d7d491ba8
+  intended-limits: 1f71f6f9fbf7ac5f
+title: Sjekklister
+title_source: 4d03ed9d62c879a9
+title_generated: 3c26a3ea2e4d3ff2
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
-# Tildel og følg opp oppgaver
+# Sjekklister
 
-Bruk oppgaver i tråder og kommentarer til å beskrive en handling, tildele den til noen, sette en frist og følge med på om den er fullført.
+Med sjekklister kan du legge til interaktive avkrysningsbokser i diskusjoner, kommentarer, avstemninger og konklusjoner, og deretter se åpne punkter på tvers av en gruppe eller som er tildelt deg.
 
-<!-- translation-section: add-a-task -->
+Sjekklister ligger inne i innleggene dine i stedet for i en egen oppgavebehandler. De passer best til å holde avtalte oppfølgingspunkter samlet med konteksten der de ble besluttet – som møtereferater, neste steg i en konklusjon fra en avstemning, forberedelseslister til arrangementer eller oversikt over hvem som har meldt seg frivillig til en oppgave.
 
-## Legg til en oppgave
+<!-- translation-section: add-a-checklist -->
 
-Utvid formateringsverktøylinjen mens du skriver en tråd eller kommentar, og klikk på **Oppgaveliste**. Skriv handlingen ved siden av avkrysningsboksen.
+## Legg til en sjekkliste
 
-![](tasklist1.png)
+Når du skriver en diskusjon, avstemning, konklusjon eller kommentar, åpner du formateringsverktøylinjen og velger **Sjekkliste**, og skriver deretter hvert punkt ved siden av avkrysningsboksen.
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+Hvis du skriver i Markdown, kan du opprette sjekklister direkte med standard syntaks for avkrysningsbokser:
 
-## Beskriv og tildel oppgaven til en person
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-Bruk en @omtale i oppgaven for å tildele den til et gruppemedlem. Knappen **Legg til frist** vises når oppgaven er tildelt noen.
+Omtal et gruppemedlem med **@** inne i et sjekklistepunkt for å tildele det til dem. Å omtale noen varsler dem som vanlig og legger punktet til i deres personlige **Sjekklister**-visning.
 
-![](tasklist2.png)
+Ta med én eller flere datoer i formatet `YYYY-MM-DD` (for eksempel `2026-12-18`, eller både en påminnelsesdato og en forfallsdato) i et tildelt sjekklistepunkt for å planlegge et varsel kl. 07.00 på hver dato i den tildelte brukerens tidssone, men bare hvis punktet ikke er merket som fullført eller avvist. Varsler følger brukerens varslingsinnstillinger for tråd, gruppe og konto, datoer skrevet i andre formater (som `Dec 18`) planlegger ikke påminnelser, og grupper som har slått av Sjekklister ignorerer datopåminnelser.
 
-Åpne **Oppgaver** under **Alle grupper** for å se oppgaver som er tildelt deg på tvers av gruppene dine, eller åpne **Oppgaver** på en gruppeside for å se oppgaver i den gruppen. Oppgavene er gruppert etter tråd eller avstemning, og du kan filtrere dem etter status (**Å gjøre**, **Fullført** eller **Alle**), frist (**Forfalt**, **Neste 7 dager**, **Senere** eller **Ingen frist**), ansvarlig person (på en gruppeside), undergruppe, kategoritagg eller søk.
+![Redigeringsverktøylinje som fremhever Sjekkliste med et tildelt sjekklistepunkt for regatta](tasklist2.png)
 
-![](task_list.png)
+<!-- translation-section: checklists-views -->
 
-<!-- translation-section: set-a-reminder -->
+## Sjekklistevisninger
 
-## Angi en påminnelse
+Loomio samler sjekklistepunkter fra ulåste tråder i to visninger, gruppert etter tråden, avstemningen eller kommentaren de tilhører:
 
-Klikk på **Legg til frist** for å velge en frist og når Loomio skal sende en påminnelse på e-post til personen som har fått oppgaven. Du kan også fjerne en eksisterende frist i denne dialogboksen.
+- **Alle grupper → Sjekklister** viser sjekklistepunkter på tvers av gruppene dine der du er **@omtalt**.
+- **Gruppeside → Sjekklister** viser sjekklistepunkter på tvers av gruppen (og eventuelt undergrupper), med filtre for status (**Å gjøre**, **Fullført**, **Avvist** eller **Alle**), person, undergruppe, kategoritagg og søk.
 
-![](taskreminderform.png)
+Hvert punkt lenker direkte tilbake til kildeinnlegget slik at du kan lese konteksten rundt. Tråder og innlegg med sjekklister viser også en kompakt fullføringsteller (for eksempel **2/5**) på trådforhåndsvisninger, punktoverskrifter og Sjekklister-kort, som teller åpne og fullførte punkter, men utelater avviste. Når en tråd låses, forsvinner sjekklistepunktene automatisk fra aktive Sjekklister-visninger, men forblir intakte i tråden.
 
-<!-- translation-section: mark-it-as-done -->
+Gruppeadminer kan slå Sjekklister-fanen av eller på i **Innstillinger → Funksjoner**.
 
-## Merk oppgaven som fullført
+![Oversiktens Sjekklister-side som viser åpne og fullførte regattapunkter med filtre](task_list.png)
 
-![](taskdone.png)
+<!-- translation-section: working-with-items -->
 
-Klikk på avkrysningsboksen ved siden av en oppgave for å merke den som fullført. Du kan gjøre dette mens du redigerer teksten, mens du leser den hvis oppgaven er tildelt deg, eller fra siden **Oppgaver**. Klikk på boksen igjen for å gjenåpne oppgaven.
+## Fullføre, avvise og redigere punkter
+
+![Vist trådkontekst som viser et fullført sjekklistepunkt som er krysset av](taskdone.png)
+
+Sjekklistepunkter har tre tilstander, som alle lagres direkte i innleggets innhold:
+
+- **Åpen (`[ ]`):** vises under **Å gjøre** og teller med i merket for åpne punkter.
+- **Fullført (`[x]`):** velg avkrysningsboksen ved siden av et punkt mens du redigerer, mens du leser innlegget, eller fra **Sjekklister**-visningen. Velg den igjen for å gjenåpne punktet.
+- **Avvist (`[-]`):** velg **Avvis** på et åpent punkt i **Sjekklister**-visningen når et punkt ikke lenger er nødvendig. Punktet forblir synlig i innlegget som gjennomstreket i stedet for å slette møtenotater, og teller ikke lenger som åpent. Velg **Gjenopprett** i **Sjekklister**-visningen (eller velg den avviste boksen i innlegget) for å gjenåpne det.
+
+### Tillatelser og historikk
+
+- **Krysse av eller avvise:** Alle som kan redigere innlegget – eller alle som er **@omtalt** i det sjekklistepunktet – kan merke det som fullført, gjenåpne det eller avvise det. Det betyr at noen som er tildelt et punkt i et annet medlems kommentar kan fullføre eller avvise det uten å ha tillatelse til å redigere den kommentaren.
+- **Redigere eller slette:** I **Sjekklister**-visningen velger du **Rediger** på et kort for å endre eller slette sjekklistepunkter i kildediskusjonen, avstemningen eller kommentaren. **Rediger**-knappen vises bare når du har tillatelse til å redigere det innlegget.
+- **Revisjonshistorikk:** Fordi tilstandene til sjekklisten ligger i innleggets innhold, blir avkryssing, avvisning, redigering eller sletting av et punkt registrert i innleggets revisjonshistorikk.
+
+Sjekklister følger også med til e-postvarsler (`☐`, `☑`, `⊘`), chatintegrasjoner og Markdown-eksporter.
+
+<!-- translation-section: intended-limits -->
+
+## Tiltenkte begrensninger
+
+Sjekklister er med hensikt laget enkle slik at Loomio forblir fokusert på diskusjon og beslutningstaking i stedet for å bli et prosjektstyringssystem.
+
+- Det finnes ingen datovelgere, egendefinerte påminnelsesplaner, prioriteringer, avhengigheter, Kanban-tavler eller gjentakende oppgaveflyter.
+- Sjekklister fungerer best for korte lister med konkrete oppfølgingspunkter knyttet til en tråd eller beslutning.
+- Hvis teamet ditt trenger prosjekt- eller sprintsporing, behold beslutningen og den overordnede konklusjonen i Loomio og lenk til det dedikerte prosjektstyringsverktøyet ditt. Se [Integrasjoner](/en/user_manual/integrations) for hvordan Loomio fungerer sammen med andre verktøy.

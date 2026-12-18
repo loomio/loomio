@@ -2,27 +2,27 @@
 sections:
   introduction: d10125de19b0e07a
   when-to-use-allocate: 31bd4a88c84bfaf2
-  example-set-priorities-for-an-annual-strategy-review: 286565336e2bb6c9
-  set-up-the-poll: 02aff5d11a69d90f
-  vote: 04f6bc5bba735513
-  read-the-results: 8f17bcf6c01cba57
-  share-an-outcome: 1a5f3ae9fea57d91
+  example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
+  set-up-the-poll: 2cb6f394ee5170b8
+  vote: 4f38bd9f706584ba
+  read-the-results: 5dba3c34d374e462
+  share-an-outcome: 3d4840a8b6bd9d2c
 generated:
   introduction: 5df1c93d45487525
   when-to-use-allocate: 14f77968c75f3060
-  example-set-priorities-for-an-annual-strategy-review: 5516b00a05e0076d
-  set-up-the-poll: 3ff56cb574fafed5
-  vote: c5413a66fed38e87
-  read-the-results: 54187e606d69356e
-  share-an-outcome: 4daa8302a01a8dd0
+  example-set-priorities-for-an-annual-strategy-review: d4a391bc6d126b25
+  set-up-the-poll: 04adc59691f327ce
+  vote: b8891872a034ed23
+  read-the-results: 387dcfa7f6b4d2a6
+  share-an-outcome: 9292ff0093ffffe4
 title: Podział
 title_source: c927a8a7c2ce230c
 title_generated: 22f2f83869649a4b
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   when-to-use-allocate: use "Podział" instead of "Przeznaczyć" for "Allocate"
 ---
@@ -49,17 +49,17 @@ Punkty pokazują względne priorytety, a nie ilość zasobów, którą Loomio pr
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
-## Przykład: ustal priorytety corocznego przeglądu strategii
+## Przykład: podział funduszu floty klubowej
 
-Spółdzielnia Oatmilk planuje coroczny przegląd strategii. Pyta członków, którym obszarom należy poświęcić najwięcej czasu i uwagi. Każdy członek otrzymuje dziesięć punktów do rozdzielenia między pięć obszarów. Pozwala to pokazać względne priorytety, a jednocześnie wymaga kompromisów.
+Klub Żeglarski All Hands ma 12 000 USD nadwyżki środków, które chce zainwestować w klub na sezon 2026–27. Każdy członek otrzymuje sześć punktów do rozdzielenia między pięć priorytetów zgłoszonych przez członków. Pozwala to pokazać względne priorytety, a jednocześnie wymaga kompromisów.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Skonfiguruj ankietę
 
-Opisz decyzję i wyjaśnij, co oznaczają punkty. Dodaj opcje o podobnym zakresie, a następnie ustaw **Punktów na osobę**. W tym przykładzie każdy głosujący otrzymuje dziesięć punktów, aby wskazać, ile czasu podczas przeglądu należy poświęcić każdemu obszarowi strategicznemu.
+Opisz decyzję i wyjaśnij, co oznaczają punkty. Dodaj opcje o podobnym zakresie, a następnie ustaw **Punktów na osobę**. W tym przykładzie każdy głosujący otrzymuje sześć punktów do rozdzielenia między pięć priorytetów floty klubowej.
 
-![](form.png)
+![Formularz ankiety Podział przedstawiający pięć priorytetów klubowych i sześć punktów na osobę](form.png)
 
 Bardzo duża pula punktów może stwarzać pozory precyzji. Wybierz pulę wystarczająco dużą, by pokazać różnice, ale na tyle małą, by wymagała kompromisów. Wyraźnie określ, czy można przyznać wszystkie punkty jednej opcji.
 
@@ -69,9 +69,9 @@ Bardzo duża pula punktów może stwarzać pozory precyzji. Wybierz pulę wystar
 
 Uczestnicy przesuwają suwaki, aby rozdzielić punkty. Możesz pozostawić część punktów niewykorzystaną.
 
-![](voting.png)
+![Rozdzielanie sześciu punktów między pięć opcji za pomocą suwaków oraz dodawanie powodu głosu](voting.png)
 
-W tym przykładzie osoba głosująca przyznaje po trzy punkty opcjom **Udział członków** i **Stabilność finansowa**, po dwa opcjom **Wpływ na środowisko** i **Rozwój pracowników**, a opcji **Produkty i usługi** nie przyznaje żadnego punktu. Przyznanie opcji zera punktów nie musi oznaczać, że nie ma ona wartości — ograniczona pula punktów mogła po prostu zostać wykorzystana na inne opcje.
+W tym przykładzie osoba głosująca przyznaje trzy punkty opcji **Stypendia żeglarskie dla młodzieży i uczniów szkół średnich**, trzy punkty opcji **Serwis silnika zaburtowego łodzi ratunkowej RIB i ręczne radiotelefony VHF**, a pozostałym trzem projektom nie przyznaje żadnego punktu. Przyznanie opcji zera punktów nie musi oznaczać, że nie ma ona wartości — ograniczona pula punktów mogła po prostu zostać wykorzystana na inne opcje.
 
 <!-- translation-section: read-the-results -->
 
@@ -84,9 +84,9 @@ Wyniki porządkują opcje według łącznej liczby otrzymanych punktów. Pokazuj
 - **Mieć na myśli**: średnią wśród głosujących, którzy przyznali danej opcji punkty; oraz
 - **Głosujący**: liczbę osób, które przyznały danej opcji co najmniej jeden punkt.
 
-![](results.png)
+![Wyniki ankiety Podział przedstawiające procent punktów, łączną liczbę punktów, średnią i liczbę głosujących dla każdego projektu](results.png)
 
-W tym przykładzie **Stabilność finansowa** otrzymuje najwięcej punktów, a na drugim miejscu jest **Rozwój pracowników**. Wszyscy głosujący przyznają punkty Stabilności finansowej, co pokazuje powszechną zgodę, że należy poświęcić jej czas podczas przeglądu.
+W tym przykładzie najwięcej punktów łącznie otrzymuje **Serwis silnika zaburtowego łodzi ratunkowej RIB i ręczne radiotelefony VHF** (14 punktów od czterech głosujących), a tuż za nim znajdują się **Stypendia żeglarskie dla młodzieży i uczniów szkół średnich** (13 punktów od pięciu głosujących). Porównanie sum punktów z liczbą głosujących pokazuje zarówno silne poparcie dla konserwacji sprzętu ratunkowego, jak i szerokie wsparcie dla stypendiów młodzieżowych.
 
 Analizuj sumy punktów razem z liczbą głosujących i powodami podanymi przy ich głosach, aby odróżnić priorytety ważne dla wielu osób od obszarów mocno wspieranych przez mniejszą liczbę osób.
 
@@ -95,5 +95,3 @@ Analizuj sumy punktów razem z liczbą głosujących i powodami podanymi przy ic
 ## Udostępnij konkluzję
 
 Po zamknięciu ankiety udostępnij konkluzję. Ponieważ ankieta nie przydziela automatycznie czasu ani pieniędzy, wyjaśnij, jak zostaną wykorzystane wyniki głosowania. Więcej o konkluzjach znajdziesz w sekcji [Udostępnij konkluzję](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Konkluzja określająca podział czasu podczas przeglądu strategii](outcome.png)

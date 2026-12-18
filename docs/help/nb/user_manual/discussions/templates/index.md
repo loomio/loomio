@@ -1,10 +1,10 @@
 ---
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
   manage-the-template-list: 9a4957687be2b34d
@@ -14,10 +14,10 @@ sections:
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 71cc0ad2b820e7aa
-  how-templates-are-used: 9c5b4ac44863a0c0
-  choose-who-is-notified-by-default: e40abd10ca3f0537
-  template-settings: c8bab03ddac81a3b
-  example-bottle-trial-review: a62243f738736e0e
+  how-templates-are-used: d833ba3b95619b72
+  choose-who-is-notified-by-default: ac27e3464d802607
+  template-settings: fc8a84d61e8cbc8f
+  example-bottle-trial-review: cb5ec904c5f48057
   create-a-template: 5be95215aa594edf
   save-an-existing-discussion-as-a-template: 5215262cab071434
   manage-the-template-list: 0ff4a9da0ae22a75
@@ -28,11 +28,11 @@ generated:
 title: Diskusjonsmaler
 title_source: 5ac608aa42806d13
 title_generated: f00894d287f36c4e
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Maler passer godt til prosesser gruppen din gjentar, som prosjektgjennomganger, 
 4. Malens hjelpetekst vises øverst i skjemaet som veiledning.
 5. Medlemmet redigerer tittel, kontekst, tagger og invitasjonsliste og velger deretter **Start diskusjon**.
 
-![](list.png)
+![Liste over gruppens diskusjonsmaler som viser malen Søknad om regattastøtte](list.png)
 
 Endringer i en mal påvirker bare diskusjoner som startes etter endringen. Diskusjoner som allerede er startet fra malen, beholder innholdet og innstillingene sine.
 
@@ -70,7 +70,7 @@ Innstillingen **Inviter** styrer hvem skjemaet for en ny diskusjon inviterer som
 
 Loomios innebygde maler, inkludert **Tom mal**, bruker **Alle i gruppen**. Hvis gruppen din ikke ønsker at hver ny diskusjon skal varsle alle medlemmene, rediger malene gruppen bruker og sett **Inviter** til **Ingen**.
 
-![](use.png)
+![Skjema for ny diskusjon forhåndsutfylt fra malen Søknad om regattastøtte](use.png)
 
 Forfatteren kan alltid endre invitasjonslisten før diskusjonen startes. Forfatteren kan fjerne gruppen slik at ingen varsles, eller legge til bestemte personer i stedet. Denne innstillingen påvirker bare varsler. Gruppemedlemmene kan fortsatt finne og lese diskusjonen i gruppen, uansett hvilket alternativ du velger.
 
@@ -82,11 +82,11 @@ Gruppen legges bare til i invitasjonslisten når forfatteren har tillatelse til 
 
 Gruppeadministratorer kan redigere en mal fra handlingsmenyen ved siden av den i mallisten. Skjemaet har disse innstillingene:
 
-![](form.png)
+![Skjema for malinnstillinger for Søknad om regattastøtte](form.png)
 
-- **Maltittel**: Det korte navnet som vises i mallisten.
-- **Malundertittel**: Én linje som forklarer når malen skal brukes.
-- **Hjelpetekst for malen**: Instruksjoner som vises øverst i skjemaet for en ny diskusjon. Bruk hjelpeteksten til å forklare prosessen og lenke til ressurser. Den er ikke en del av diskusjonen.
+- **Malens tittel**: Det korte navnet som vises i mallisten.
+- **Malens undertittel**: Én linje som forklarer når malen skal brukes.
+- **Hjelp til malen**: Instruksjoner som vises øverst i skjemaet for en ny diskusjon. Bruk hjelpeteksten til å forklare prosessen og lenke til ressurser. Den er ikke en del av diskusjonen.
 - **Gruppe**: Om malen starter en diskusjon i gruppen eller en direkte diskusjon. En direkte diskusjon er bare synlig for dem som er invitert til den.
 - **Standardtittel**: En tittel som fylles inn for hver ny diskusjon. Forfatteren kan redigere den.
 - **Eksempeltittel**: Et eksempel som vises i et tomt tittelfelt. Bruk dette når en standardtittel ikke passer til alle diskusjoner.
@@ -95,16 +95,16 @@ Gruppeadministratorer kan redigere en mal fra handlingsmenyen ved siden av den i
 - **Inviter**: Om alle i gruppen skal inviteres som standard. Se [Velg hvem som varsles som standard](#choose-who-is-notified-by-default).
 - **Avstemningsmaler**: Avstemninger som foreslås for denne prosessen. De vises i skjemaet for en ny diskusjon. De vises også først når noen starter en avstemning i diskusjonen. De starter ikke automatisk.
 - **Bare én avstemning om gangen**: Hindre at en ny avstemning startes før den gjeldende avstemningen er lukket. Ikke avkrysset som standard for nye maler.
-- **Lengdegrense for kommentarer**: En valgfri maksimal lengde for kommentarer.
+- **Maksimal kommentarlengde**: En valgfri maksimal lengde for kommentarer.
 - **Bare administratorer kan legge til vedlegg**: Begrens hvem som kan legge til nye filer og bilder i teksten, til trådadministratorer og gruppeadministratorer i diskusjoner som startes fra denne malen.
 
 Bruk bare en standardtittel når den vil fortsette å være dekkende. Skriv ellers en eksempeltittel som oppfordrer forfatteren til å navngi den konkrete gjennomgangen, perioden, dokumentet eller beslutningen.
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Eksempel: gjennomgang av flaskeforsøk
+## Eksempel: søknad om regattastøtte
 
-Oatmilk Cooperative går gjennom forsøket sitt med returflasker etter hver runde. Malen heter "Gjennomgang av flaskeforsøk" og har en standardtittel. Den legger til taggen "Flaskeforsøk". Konteksten ber medlemmene lese ukesrapporten og vurdere returandeler, vaskelogger, tilbakemeldinger fra kafeer og transportkostnader. Den anbefaler en stemningssjekk etterfulgt av Samtykke.
+All Hands Sailing Club bruker en standardmal hver gang en flåte søker om regattastøtte. Malen heter "Søknad om regattastøtte" og har en standardtittel. Den legger til taggen "Regatta og finansiering". Konteksten inneholder en budsjettoversiktstabell og ber om at kassereren sjekker reservene før avstemningen. Den anbefaler en stemningssjekk etterfulgt av Samtykke.
 
 Dette fungerer som en mal fordi formålet og vurderingsgrunnlaget er det samme i hver runde. Bare observasjonene og beslutningene endrer seg.
 

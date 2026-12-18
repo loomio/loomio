@@ -2,56 +2,56 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
   who-can-vote: c9cb72fec8cea6aa
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
   save-as-template: 2ddaebfb13ea40e4
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
 generated:
   introduction: a891117c5550b862
   setting-up-a-proposal-or-poll: bbd5fdef9cff44f1
-  proposal-and-poll-templates: 7b3af8acf0af1560
+  proposal-and-poll-templates: 0236eef59b3e4084
   add-content: 7817f8e05b088f55
-  voting-options: d8375ca0a1071389
-  edit-voting-options: e47ac56c0d3ba0e8
+  voting-options: bc07439e3b6e0808
+  edit-voting-options: 385b12bfb42eca45
   opening-time: 9b32dc4d813a6a59
   who-can-vote: f50e5805aa99db5a
-  more-settings: fc8d44afb19adf70
+  more-settings: 9df3c1847e320c11
   reminder: a64bee04336946f9
   anonymous-voting: 2cd66a71ab578c21
-  vote-reason: a72817478fa10745
+  vote-reason: 580f26cb60dd00a2
   hide-results: b269a3733d38acec
   editing-settings-before-voting-opens: d92f49da362b93eb
-  managing-polls: b315a8b369acc25c
+  managing-polls: 96404daaf1ec770a
   edit-poll: '08bc955ccfb63d9d'
   save-as-template: 1e778c0caa04745e
-  notification-history: 03e57d02b28252a1
+  notification-history: 3d7304b4724bcd23
   export-poll: 7322981be94c4b41
-  print: 7ea1a09f17c310cd
-  delete: 2aadec0bead25977
+  print: 15435963a95eab86
+  delete: a5f81f5f11ab388d
   save-bookmark: 9bfa12719fd899a2
 title: Configuració
 title_source: 74a883a037bc227f
 title_generated: 32797c3505790a86
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -70,8 +70,6 @@ Configura com funciona una proposta o una enquesta, qui pot votar i com es mostr
 ### Plantilles de propostes i enquestes
 
 Tria la plantilla de proposta o d'enquesta que vols fer servir.
-
-![](proposal_templates.png)
 
 ![El formulari de proposta, des del títol i els detalls fins a les opcions de vot, la durada, qui pot votar i el panell Més configuracions plegat](proposal_new.png)
 
@@ -98,8 +96,6 @@ Cada plantilla ofereix opcions de vot predeterminades. Segons la plantilla, pots
 - Arrossega l'agafador per canviar l'ordre de les opcions de vot.
 - Selecciona **Afegeix una opció** per afegir una opció de vot quan la plantilla permeti opcions personalitzades.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Editar les opcions de vot
@@ -111,7 +107,7 @@ Selecciona la icona del llapis al costat d'una opció de vot per editar-la:
 - **Significat:** Una frase que explica què significa triar aquesta opció.
 - **Pregunta sobre el motiu:** Una pregunta que demana als votants que expliquin la seva tria.
 
-![](proposal_edit_option.png)
+![El quadre de diàleg Edita l'opció de vot que mostra Nom de l'opció, Icona, Significat i Pregunta sobre el motiu](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ Després d'iniciar una enquesta amb **Només persones seleccionades**, s'obre **
 
 Obre **Més configuracions** per configurar els recordatoris, la votació anònima, els motius dels vots, la visibilitat dels resultats, el [quòrum](/en/user_manual/polls/quorum/), el [vot ponderat](/en/user_manual/polls/weighted_voting/) i **Mostra les opcions en ordre aleatori** (disponible a les enquestes Tria, Puntua, Reparteix i Ordena per reduir el biaix causat per l'ordre).
 
-![](settings_advanced.png)
+![El panell Més configuracions desplegat que mostra els recordatoris, la votació anònima, els motius dels vots, la visibilitat dels resultats, el quòrum i el vot ponderat](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +179,6 @@ Demana als votants que expliquin per què han votat com ho han fet. Les configur
 - **Obligatori:** Cada votant ha de donar un motiu.
 - **Desactivat:** Elimina el camp del motiu del vot.
 
-![](vote_reason_options.png)
-
 Les configuracions condicionals es basen en la icona de vot i no en el nom de l'opció, de manera que continuen aplicant-se si canvies el nom En desacord per Objecció. La plantilla Consentiment té **Obligatori per a desacord o bloqueig** com a valor predeterminat, la plantilla Consens té **Obligatori per bloqueig**, i les altres plantilles tenen **Opcional**. L'autor de l'enquesta pot canviar aquesta configuració per a una enquesta concreta.
 
 **Limita el motiu a un màxim de 500 caràcters:** Aquesta opció està marcada per defecte per mantenir concisos els motius dels vots. Desmarca-la per permetre motius més llargs.
@@ -210,7 +204,7 @@ Abans que s'obri la votació, qualsevol persona amb permís per editar l'enquest
 
 Obre el menú de tres punts a la part inferior dreta de l'enquesta.
 
-![](proposal_edit.png)
+![Una targeta d'enquesta amb el menú de gestió de tres punts obert](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ Els admins del grup poden desar plantilles. Els membres també en poden desar qu
 
 L'**Historial de notificacions** mostra qui ha rebut una notificació i si s'ha llegit cadascuna.
 
-![](proposal_notification_history.png)
+![La finestra modal Historial de notificacions que mostra qui ha rebut una notificació sobre una enquesta i si s'ha llegit cadascuna](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ Tria **Exporta** per descarregar l'estat i els resultats de l'enquesta en un fit
 
 Obre el menú de tres punts del fil i tria **Imprimeix** per obrir una vista HTML imprimible de la discussió i les seves enquestes. La pots imprimir o desar com a PDF per publicar-la o arxivar-la.
 
-![](proposal_print.png#width-80)
+![Un informe HTML imprimible d'una discussió i dels resultats de les seves enquestes](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Elimina
 
 Tria **Elimina** i confirma per eliminar l'enquesta permanentment. Les enquestes eliminades no es poden recuperar. Al fil hi queda un marcador d'**Element eliminat**.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

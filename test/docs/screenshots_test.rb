@@ -8,9 +8,9 @@ class DocsScreenshotsTest < Minitest::Test
   end
 
   def test_catalog_resolves_composed_names_and_excludes_unapproved_assets
-    assert_equal "bookmarks.spec.mjs", recipe.fetch("spec")
+    assert_equal "users_profile.spec.mjs", recipe.fetch("spec")
     assert_equal "save_bookmark", recipe.fetch("testcase")
-    assert Docs::Screenshots.images.key?("user_manual/discussions/examples/document_approval.png")
+    assert Docs::Screenshots.images.key?("user_manual/polls/proposals/proposal_sense_check_voting.png")
     refute Docs::Screenshots.images.key?("guides/facilitators_guide/collaboration-process.png")
     assert Docs::Screenshots.catalog.all? { |entry| Docs::Screenshots::ROOT.join("docs/help/en", entry.fetch("image")).file? }
   end
@@ -74,7 +74,7 @@ class DocsScreenshotsTest < Minitest::Test
   end
 
   def test_local_publishing_uploads_only_selected_images_and_the_language_manifest
-    with_local_publisher do |directory, remote, log|
+    with_local_publisher do |directory, remote|
       output, status = Open3.capture2(RbConfig.ruby, Docs::Screenshots::ROOT.join("bin/docs-screenshots").to_s,
         "fr", recipe.fetch("image"), "--publish", "--output", directory)
       assert status.success?, output
@@ -82,7 +82,7 @@ class DocsScreenshotsTest < Minitest::Test
       refute_includes output, "Building Vue"
       key = "fr/#{recipe.fetch('image')}"
       assert_equal "selected PNG", File.binread(File.join(remote, key))
-      assert_equal [key, "fr/.generation.json"], File.readlines(log, chomp: true)
+      refute File.exist?(File.join(remote, "de/#{recipe.fetch('image')}"))
       manifest = JSON.parse(File.read(File.join(remote, "fr/.generation.json")))
       assert_equal [key], manifest.keys
       assert_equal({"generated_at" => "2026-10-02T00:00:00Z"}, manifest.fetch(key))
@@ -90,41 +90,29 @@ class DocsScreenshotsTest < Minitest::Test
   end
 
   def test_failed_local_upload_keeps_the_previous_hosted_manifest
-    with_local_publisher do |directory, remote, log|
-      ENV["FAIL_IMAGE_UPLOAD"] = "1"
+    with_local_publisher do |directory, remote|
       manifest_path = File.join(remote, "fr/.generation.json")
       FileUtils.mkdir_p(File.dirname(manifest_path))
       File.write(manifest_path, "previous manifest")
-      refute Docs::Screenshots.publish("fr", [recipe], directory)
+      File.unlink(File.join(directory, "fr/#{recipe.fetch('image')}"))
+      published = nil
+      _out, err = capture_subprocess_io do
+        published = Docs::Screenshots.publish("fr", [recipe], directory)
+      end
+      refute published
+      assert_includes err, recipe.fetch("image")
       assert_equal "previous manifest", File.read(manifest_path)
-      assert_equal ["fr/#{recipe.fetch('image')}"], File.readlines(log, chomp: true)
     end
   end
 
   private
 
   def with_local_publisher
-    variables = %w[PATH PUBLISH_REMOTE PUBLISH_LOG FAIL_IMAGE_UPLOAD]
-    previous = ENV.to_h.slice(*variables)
+    previous = ENV["DOCS_SCREENSHOTS_RSYNC_TARGET"]
     Dir.mktmpdir do |directory|
-      bin = File.join(directory, "bin")
       remote = File.join(directory, "remote")
-      log = File.join(directory, "uploads.log")
-      FileUtils.mkdir_p(bin)
-      File.write(File.join(bin, "cf"), <<~BASH)
-        #!/usr/bin/env bash
-        set -euo pipefail
-        [ "${12}" = "--mode" ] && [ "${13}" = "development" ]
-        printf '%s\\n' "$4" >> "$PUBLISH_LOG"
-        if [ -n "${FAIL_IMAGE_UPLOAD+x}" ] && [[ "$4" == *.png ]]; then exit 73; fi
-        mkdir -p "$PUBLISH_REMOTE/$(dirname "$4")"
-        cp "$8" "$PUBLISH_REMOTE/$4"
-      BASH
-      FileUtils.chmod(0o755, File.join(bin, "cf"))
-      ENV["PATH"] = "#{bin}:#{ENV.fetch('PATH')}"
-      ENV["PUBLISH_REMOTE"] = remote
-      ENV["PUBLISH_LOG"] = log
-      ENV.delete("FAIL_IMAGE_UPLOAD")
+      FileUtils.mkdir_p(remote)
+      ENV["DOCS_SCREENSHOTS_RSYNC_TARGET"] = "#{remote}/"
       key = "fr/#{recipe.fetch('image')}"
       image = File.join(directory, key)
       FileUtils.mkdir_p(File.dirname(image))
@@ -133,9 +121,9 @@ class DocsScreenshotsTest < Minitest::Test
         key => {"generated_at" => "2026-10-02T00:00:00Z", "inputs" => "legacy"},
         "de/#{recipe.fetch('image')}" => {"generated_at" => "2026-10-01T00:00:00Z"}
       }))
-      yield directory, remote, log
+      yield directory, remote
     end
   ensure
-    variables.each { |name| previous.key?(name) ? ENV[name] = previous.fetch(name) : ENV.delete(name) }
+    previous ? ENV["DOCS_SCREENSHOTS_RSYNC_TARGET"] = previous : ENV.delete("DOCS_SCREENSHOTS_RSYNC_TARGET")
   end
 end

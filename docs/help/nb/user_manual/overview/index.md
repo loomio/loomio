@@ -2,27 +2,27 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 804277040fede051
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: f7271066b6f85627
   how-loomio-works: 2a5ecdf9eb4d74e0
-  groups: '099438bc2ab8069a'
-  discussions: 448f61f7dbb28240
-  polls-and-proposals: e89cae5a6ff4a667
+  groups: 3329be1126481d7d
+  discussions: 43b0404482f5dcae
+  polls-and-proposals: 1cb289c3edae2e3b
   try-it-out: 870cc9d9ff69dabc
   how-people-use-loomio: fea6061bc4fc05fc
 title: Kom i gang
 title_source: 831d0f72d242b7d1
 title_generated: 4009e6c27056ce38
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ Loomio har tre hoveddeler: grupper, diskusjoner og avstemninger.
 
 ### Grupper
 
-En gruppe er et sted der en organisasjon, et team eller et fellesskap kan samarbeide. Gruppens startside forklarer formålet med gruppen og har lenker til tråder, avstemninger, medlemmer, filer, oppgaver, bokmerker og innstillinger.
+En gruppe er et sted der en organisasjon, et team eller et fellesskap kan samarbeide. Gruppens startside forklarer formålet med gruppen og har lenker til tråder, avstemninger, medlemmer, filer, sjekklister, bokmerker og innstillinger.
 
-![](orientation_group.png)
+![Topptekst, beskrivelse og navigasjonskort for gruppen All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ En gruppe er et sted der en organisasjon, et team eller et fellesskap kan samarb
 
 Diskusjoner samler informasjonen og samtalen om et tema på ett sted. Folk kan dele kontekst, skrive kommentarer, svare, reagere og bruke avstemninger for å føre en diskusjon frem mot en konklusjon.
 
-![](orientation_discussion.png)
+![Diskusjonen Winter Twilight Racing and On-Water Safety Protocol med kontekst og kommentarer](orientation_discussion.png)
 
 Over tid skaper diskusjonene en søkbar oversikt over informasjonen gruppen din har vurdert, og beslutningene den har tatt.
 
@@ -67,7 +67,7 @@ Over tid skaper diskusjonene en søkbar oversikt over informasjonen gruppen din 
 
 Avstemninger hjelper en gruppe med å forstå preferanser, samle inn råd og ta beslutninger. Ulike avstemningsmaler støtter ulike prosesser. Et forslag ber folk ta stilling til en foreslått handling og begrunne svaret sitt.
 
-![](orientation_proposal.png)
+![Forslag om finansiering av regatta med detaljer og stemmealternativene Enig, Avstår og Uenig](orientation_proposal.png)
 
 Avstemninger kan være en del av en diskusjon eller gjennomføres uavhengig via **Avstemninger** på en gruppeside.
 

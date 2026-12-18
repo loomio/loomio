@@ -27,35 +27,23 @@ ro:
     newsletter_intro: Ai vrea să afli despre noile funcții, interviuri cu clienții, studii de caz și anunțuri de la echipa Loomio?
     intro: Partea asta e simplă — completează formularul pentru a începe perioada de probă gratuită
   tasks:
-    tasks: Sarcini
-    your_tasks: Sarcinile tale
-    permission_denied: Nu aveți permisiunea de a actualiza această sarcină
-    due_date: Data scadenței
-    send_reminder: Trimiteți memento (dacă nu ați făcut)
-    no_reminder: Nici un memento
-    on_due_date: La data scadentă
-    1_day_before: cu 1 zi inainte
-    2_day_before: cu 2 zile inainte
-    3_day_before: cu 3 zile inainte
-    7_day_before: cu 7 zile inainte
-    add_due_date: Adăugați data scadentă
-    task_updated_done: Sarcina marcată ca finalizată!
-    task_updated_not_done: Sarcina marcată ca neterminată
-    no_tasks_assigned: Nu vă sunt atribuite sarcini
-    task_placeholder: Introduceți o sarcină și {'@'}menționați pe cineva căruia să i-o atribuiți
     status_todo: De făcut
     status_done: Finalizate
-    due_any: Orice dată scadentă
-    due_overdue: Întârziate
-    due_next_7_days: Următoarele 7 zile
-    due_later: Mai târziu
-    due_none: Fără dată scadentă
     assigned_anyone: Oricine
     assigned_me: Atribuite mie
     search_members: Caută membri
-    search_tasks: Caută sarcini
-    no_open_tasks: Nu ai sarcini deschise.
-    no_matching_tasks: Nicio sarcină nu corespunde filtrelor tale.
+    tasks: Liste de verificare
+    your_tasks: Listele tale de verificare
+    permission_denied: Nu ai permisiunea să actualizezi acest element din lista de verificare
+    status_dismissed: Ignorate
+    search_tasks: Caută liste de verificare
+    no_open_tasks: Nu ai niciun element deschis în listele de verificare
+    no_matching_tasks: Niciun element din listele de verificare nu corespunde filtrelor tale
+    no_tasks_assigned: Nu există elemente din listele de verificare atribuite ție
+    progress_label: "{done} din {total} finalizate"
+    task_placeholder: Adaugă un element ({'@'}mențiune pentru atribuire, AAAA-LL-ZZ pentru memento)
+    set_reminder: Setează memento
+    reminder_date_tooltip: Un memento va fi trimis la această dată tuturor persoanelor asignate
   templates:
     template_gallery: Galerie de șabloane
     title_template: Șablon %{title}
@@ -379,6 +367,7 @@ ro:
       import_json: Importați json
       save_as_template: Salvează ca șablon
       undo: Anulează
+      dismiss: Ignoră
     formatting_help:
       label: Formatare
       title: Invață să folosești Markdown pentru a formata textul
@@ -873,6 +862,7 @@ ro:
       thread_locked: "%{actor} a blocat firul de discuție: %{title}"
       membership_request_declined: Cererea ta de a te alătura la %{title} a fost respinsă
       new_moderator: "%{actor} te-a făcut moderator în %{title}"
+      task_due: 'Element din lista de verificare scadent în: %{title}'
     without_title:
       unknown_sender: Vă rugăm să examinați e-mailul de la expeditor nerecunoscut
       group_announced: "%{actor} te-a invitat într-un grup"
@@ -912,6 +902,7 @@ ro:
       outcome_updated: "%{actor} a actualizat rezultatul"
       thread_locked: "%{actor} a blocat firul de discuție"
       membership_request_declined: Cererea ta de a te alătura la %{title} a fost respinsă
+      task_due: Element din lista de verificare scadent
     hints:
       poll_closing_soon: Acum este un moment bun să votezi, să te răzgândești sau să încurajezi pe alții să participe.
       poll_closing_soon_author: Poate doriți să reamintiți oamenilor să voteze sau să prelungiți termenul.
@@ -958,6 +949,7 @@ ro:
       thread_locked: "%{actor} a blocat firul de discuție: %{title}"
       membership_request_declined: Cererea ta de a te alătura la %{title} a fost respinsă
       new_moderator: "%{actor} te-a făcut moderator în %{title}"
+      task_due: 'Memento listă de verificare: %{title}'
   discussion_fork_actions:
     move: Mișcare
     moved: Comentarii în mișcare, acest lucru ar putea dura un moment
@@ -1259,7 +1251,6 @@ ro:
     bullet_list: Listă
     number_list: Lista numerotata
     check_list: Lista de verificare
-    task_list: Lista de sarcini
     reset: Resetează
     text_color: Culoarea textului
     background_color: Culoare de fundal
@@ -1281,6 +1272,7 @@ ro:
     upload_failed: Încărcare eșuată
     confirm_discard: Sigur doriți să renunțați la modificările dvs.?
     discard_draft: Aruncați schița
+    task_list: Listă de verificare
   cover_photo_form:
     heading: Poza noua de fundal
     upload_link: Uploadeaza o noua poza de fundal
@@ -1402,6 +1394,10 @@ ro:
       leave_group: Paraseste grupul
       deactivate_group: Dezactivați grupul
       subscription_status: Starea abonamentului
+      export_data_as_xlsx: Exportă toate datele grupului ca XLSX
+      export_data_as_csv_zip: Exportă toate datele grupului ca CSV (zip)
+      export_members_as_csv: Exportă membrii ca CSV
+      export_polls_as_csv: Exportă sondajele ca CSV
     volume:
       loud: Trimite email ori de cate ori exista activitate.
       loud_aria_description: Volumul notificărilor pentru acest grup este setat la Tare. Veți primi un e-mail ori de câte ori există activitate.
@@ -1435,6 +1431,17 @@ ro:
     as_csv: Deschideți-l într-o foaie de calcul
     as_html: Deschideți-l într-un browser
     as_json: Găzduiește acest grup pe propriul meu server
+    members_csv: Verifică membrii grupului într-o foaie de calcul
+    members_csv_description: Trimite pe e-mail un singur CSV cu numele membrilor, adresele de e-mail, rolurile, titlurile, statutul de delegat și ponderile voturilor
+    polls_csv: Analizează sondajele și deciziile într-o foaie de calcul
+    polls_csv_description: Trimite pe e-mail un singur CSV cu sondajele, numărul de participanți, setările, concluziile și linkurile
+    as_xlsx: Deschide toate datele grupului într-un singur registru de calcul
+    as_xlsx_description: Trimite pe e-mail un singur registru XLSX (.xlsx) cu câte o filă per tabel (grupuri, apartenențe, discuții, comentarii, sondaje, poziții și concluzii)
+    as_csv_zip: Deschide toate datele grupului ca fișiere CSV separate
+    as_csv_zip_description: Trimite pe e-mail un fișier zip cu câte un CSV per tabel, fără limitele de lungime ale celulelor din foile de calcul
+    as_html_description: Trimite pe e-mail o arhivă HTML ușor de citit cu discuțiile și sondajele grupului tău
+    as_json_description: Trimite pe e-mail o copie de rezervă JSON pentru mutarea grupului tău pe alt server Loomio
+    manual_link_suffix: despre exportarea datelor tale în manualul de utilizare
   description_card:
     title: Descrierea Grupului
     placeholder: Administratorii grupului pot folosi această zonă pentru a descrie scopul grupului, astfel încât toată lumea să știe de ce sunt aici.
@@ -2234,6 +2241,8 @@ ro:
     pct_of_vote_weight_cast: "% din ponderea voturilor exprimate"
     pct_of_assigned_vote_weight: "% din ponderea alocată a voturilor"
     reuse_voting_options_and_settings: Șabloanele permit oricui din grupul tău să refolosească opțiunile de vot, explicațiile și setările. Verifică conținutul de exemplu înainte de a salva, apoi alege șablonul când începi un sondaj nou
+    export_xlsx: Exportă rezultatele (XLSX)
+    export_csv: Exportă rezultatele (CSV)
   poll_common_attachment_form:
     label: Atașamente
   poll_common_add_option:
@@ -3438,13 +3447,13 @@ ro:
     people: Persoane
     recently_online: Online recent
     recently_online_count: "{count} online recent"
-    your_tasks: Sarcinile tale
     tasks_todo_count: "{count} de făcut"
     bookmarks_saved_count: "{count} salvate"
     search_people: Caută persoane
     direct_thread: Fir direct
     view_profile: Vezi profilul
     no_people_found: Nicio persoană găsită
+    your_tasks: Listele tale de verificare
   group_settings_panel:
     subtitle: Opțiunile grupului
     group_administration: Administrarea grupului
@@ -3468,9 +3477,9 @@ ro:
     privacy_description: Controlează cine poate vedea grupul și cum se alătură oamenii
     permissions_description: Alege ce pot face membrii și adminii în acest grup
     features: Funcții
-    features_description: Activează sau dezactivează funcțiile opționale ale grupului, precum Calendar și Sarcini
     calendar_feature_description: Afișează calendarul grupului și fluxurile de calendar externe
-    tasks_feature_description: Afișează fila de sarcini a grupului pentru urmărirea acțiunilor
+    features_description: Activează sau dezactivează funcțiile opționale ale grupului, precum Calendar și Liste de verificare
+    tasks_feature_description: Afișează fila de liste de verificare a grupului pentru urmărirea elementelor
   pagination:
     page_of: Pagina {page} din {total}
     previous_page: Pagina anterioară

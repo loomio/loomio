@@ -1,15 +1,15 @@
 ---
 title: Csoportod törlése
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: 24a320d4edc38de6
+  introduction: 66f909c6f802ee12
   group-data-is-permanently-deleted-after-90-days: 63038a1e6af8ce50
 title_source: 9a0868f49f1262ea
 title_generated: 4e608398015d0580
@@ -25,11 +25,9 @@ Mielőtt törölsz egy csoportot, [exportáld a csoport adatait](/en/user_manual
 
 A csoport törléséhez nyisd meg a **Beállítások** menüpontot a csoport oldalán, és válaszd ki a **Csoport törlése** lehetőséget.
 
-![Csoport törlése művelet az Oatmilk Cooperative beállítási oldalán](group_delete_group.png)
-
 A törlés megerősítéséhez add meg a csoport azonosítóját.
 
-![Megerősítő űrlap, amely az Oatmilk Cooperative azonosítóját kéri](group_delete_group_confirm.png)
+![Megerősítő űrlap, amely az All Hands Sailing Club azonosítóját kéri](group_delete_group_confirm.png)
 
 Amikor megerősíted a törlést:
 

@@ -1,20 +1,20 @@
 ---
 title: Szavazati arányra vonatkozó követelmények
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: 75f9e5a4501b9e8a
-  eligible-voters-and-votes-cast: bb5af7a091f5ea83
+  introduction: 3b2e52b67498843d
+  eligible-voters-and-votes-cast: 7fd86cb7a5d5dc8f
   different-vote-share-requirements: 696b6e98d920bca3
-  detailed-example: dfc557d866498f28
+  detailed-example: b43da3e11cde793a
 title_source: a654891ca817844e
 title_generated: 899d1458530748ec
 ---
@@ -29,15 +29,11 @@ A szavazati arányra vonatkozó követelményeket [határozatképességi küszö
 
 A javaslat űrlapján válaszd ki az egyik lehetőség melletti szerkesztés ikont.
 
-![A szerkesztés ikon az Egyetértek lehetőség mellett](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Jogosult szavazók és leadott szavazatok
 
 A százalék alapja a **Leadott szavazatok** vagy a **Jogosult szavazók** száma lehet.
-
-![Annak kiválasztása, hogy a szavazati arányra vonatkozó követelmény alapja a leadott szavazatok vagy a jogosult szavazók száma legyen](./eligible-vs-cast.png)
 
 A **Jogosult szavazók** közé mindenki beletartozik, aki szavazhat a javaslatról. A **Leadott szavazatok** csak a már beküldött szavazatokat jelentik.
 
@@ -67,16 +63,16 @@ Egy [szavazási sablonhoz](/en/user_manual/polls/poll_templates/) is hozzáadhat
 
 ## Részletes példa
 
-Az Oatmilk Cooperative arról dönt, hogy hat héten át kipróbálja-e a visszaváltható palackok használatát. Öt ember jogosult szavazni.
+Az All Hands Sailing Club egy alapszabály-módosító indítványról szavaz, amely a 2026–27-es éves tagdíjat 165 dollárban (normál) és 75 dollárban (diák- és szociális kedvezményes) állapítja meg. Öt bizottsági tag jogosult szavazni.
 
-A szövetkezet döntési folyamata a jogosult szavazók legalább 75 százalékának egyetértését követeli meg. Jamie szerkeszti a javaslat **Egyetért** lehetőségét, bekapcsolja a szavazati arányra vonatkozó követelményt, és **A Jogosult szavazók legalább 75%-a** értékre állítja.
+A klub alapszabálya a jogosult szavazók legalább 75 százalékának egyetértését követeli meg. Ryan szerkeszti a javaslat **Egyetért** lehetőségét, bekapcsolja a szavazati arányra vonatkozó követelményt, és **A Jogosult szavazók legalább 75%-a** értékre állítja.
 
-![Az Egyetértek lehetőség, amelyhez a jogosult szavazók legalább 75 százalékának támogatása szükséges](./agree-vote-option.png)
+![Az Egyetértek lehetőség, amelyhez a jogosult szavazók legalább 75 százalékának támogatása szükséges, a Jogosult szavazók és a Leadott szavazatok választójával](./agree-vote-option.png)
 
-Jamie 60 százalékos határozatképességi küszöböt is beállít. Jamie és Samira egyetértő szavazatot ad le. Minden beküldött szavazat támogatja a javaslatot, de ezek a jogosult szavazók mindössze 40 százalékát képviselik, így egyik követelmény sem teljesül.
+Ryan 60 százalékos határozatképességi küszöböt is beállít. Ryan és Jo egyetértő szavazatot ad le. Minden beküldött szavazat támogatja a javaslatot, de ezek a jogosult szavazók mindössze 40 százalékát képviselik, így egyik követelmény sem teljesül.
 
 ![Öt emberből ketten adtak le egyetértő szavazatot, és egyik követelmény sem teljesült](./first-vote-breakdown.png)
 
-Ezután Alex és Morgan egyetértő, Taylor pedig ellenző szavazatot ad le. Mind az öt ember szavazott, így teljesült a határozatképességi követelmény, és az öt jogosult szavazóból négy egyetért. A 80 százalékos egyetértési arány meghaladja az előírt 75 százalékos szavazati arányt, ezért mindkét követelmény mellett zöld pipa jelenik meg.
+Ezután Hannah és Tessa egyetért, Liam pedig nem ért egyet. Mind az öt ember szavazott, így teljesült a határozatképességi követelmény, és az öt jogosult szavazóból négy egyetért. A 80 százalékos egyetértési arány meghaladja az előírt 75 százalékos szavazati arányt, ezért mindkét követelmény mellett zöld pipa jelenik meg.
 
 ![Mind az öt ember szavazott, és mindkét követelmény teljesült](./final-vote-breakdown.png)

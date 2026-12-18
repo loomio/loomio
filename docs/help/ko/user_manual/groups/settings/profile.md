@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: e3ee54b7a4ea612a
+  introduction: f2be04902b96b582
   description: 114d58e4fd63726e
   cover-image-and-logo: dc790f13111ad737
   name: 17ceee0b2a7551b6
@@ -14,18 +14,18 @@ generated:
 title: 그룹 프로필
 title_source: 4932e030e9b908fe
 title_generated: e493dcb0d43f3e76
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # 그룹 프로필
 
-프로필 탭에서는 그룹을 식별하고 소개하는 정보를 설정합니다. 그룹 페이지에서 **설정**을 열고 **그룹 설정 수정**을 선택한 다음 **프로필**을 선택하세요.
+프로필 페이지에서는 그룹을 식별하고 소개하는 정보를 설정합니다. 그룹 페이지에서 **설정**을 열고 **프로필**을 선택하세요.
 
 ![그룹 프로필 설정](group_profile.png)
 

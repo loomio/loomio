@@ -2,27 +2,27 @@
 sections:
   introduction: 8dc34b3e25e4b55f
   when-to-use-advice: d98ed1affd9abbd3
-  example-choose-a-washing-supplier: d7d3c4402b975296
-  set-up-the-proposal: e93938cfa0895f27
-  vote: e076d476b50d1445
-  read-the-results: 937eff4c74abcc79
-  share-an-outcome: 1f762148d1f18b1d
+  example-choose-a-washing-supplier: c7aefa08eb787354
+  set-up-the-proposal: 4f3bdc3adc5fdbc2
+  vote: f36bc7b9a2cc5ea6
+  read-the-results: a9bffb22e03729ff
+  share-an-outcome: 505028b56f490626
 generated:
   introduction: 6ef83dacb58b73f7
   when-to-use-advice: 612e048209fbe645
-  example-choose-a-washing-supplier: 2096de2defcedbfd
-  set-up-the-proposal: 22b378485ce2ddff
-  vote: b526593b37e3578e
-  read-the-results: e67b6fbf16f4563f
-  share-an-outcome: aa860f4b16b36175
+  example-choose-a-washing-supplier: 89b1ffd666bd9ba3
+  set-up-the-proposal: 3d23d38a1f9529a9
+  vote: da0508b150b22243
+  read-the-results: f597957bfa766fb4
+  share-an-outcome: 661893b1387cbe65
 title: Råd
 title_source: 305f5e5463e18d7f
 title_generated: efa39ff66ecef6cd
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/advice/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,9 +43,9 @@ Råd er ikke en afstemning om godkendelse. Angiv, hvem der skal træffe beslutni
 
 <!-- translation-section: example-choose-a-washing-supplier -->
 
-## Eksempel: vælg en leverandør til vask
+## Eksempel: vælg en bådmekaniker
 
-Den driftsansvarlige i Oatmilk Cooperative skal vælge en leverandør til vask. Vedkommende beder om råd om kapacitet, dokumentation for fødevaresikkerhed, vandforbrug, svartider ved servicehenvendelser og support.
+Den sikkerheds- og bådværftsansvarlige i All Hands Sailing Club skal vælge en bådmekaniker til at servicere påhængsmotorerne på rednings-RIB'erne før vinteren. Vedkommende beder om råd om ekspeditionstid, garantidækning, tilgængelighed af reservedele og timepriser.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Den driftsansvarlige i Oatmilk Cooperative skal vælge en leverandør til vask. 
 
 Beskriv beslutningen, angiv beslutningstageren, og medtag de oplysninger, deltagerne har brug for. Inviter personer, der bliver berørt eller har relevant viden. Standardmulighederne giver deltagerne mulighed for at give råd eller undlade at stemme.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Stem
 
 Deltagerne vælger **Råd** og giver en konkret anbefaling, beskriver en risiko, stiller et spørgsmål eller deler en relevant erfaring. De kan undlade at stemme, når de ikke har nyttige input.
 
-![](../proposal_advice_voting.png)
+![Afstemningsformular for Råd, der spørger klubmedlemmerne om bådmekanikere til påhængsmotorerne på rednings-RIB'erne](../proposal_advice_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Deltagerne vælger **Råd** og giver en konkret anbefaling, beskriver en risiko,
 
 Diagrammet viser, hvem der har svaret, men begrundelserne indeholder det væsentlige i et forslag af typen Råd. Se efter begrænsninger, enighed og modstridende anbefalinger frem for at betragte det mest almindelige svar som beslutningen.
 
-![](../proposal_advice_results.png)
+![Resultater for Råd, der viser skriftlige anbefalinger fra klubbens skippere, kasserer og cheftræner](../proposal_advice_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Del en konklusion
 
 Når forslaget er lukket, deler beslutningstageren en konklusion. Den angiver, hvad vedkommende har besluttet, og hvordan rådene har bidraget til beslutningen. Se [Del en konklusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for at læse om, hvordan konklusioner fungerer.
-
-![En konklusion, der angiver den valgte leverandør og de råd, der blev fulgt](outcome.png)

@@ -25,35 +25,23 @@ be:
     please_accept_the_terms: Калі ласка, прыміце ўмовы
     intro: Тут усё проста — запоўніце форму, каб пачаць бясплатны пробны перыяд
   tasks:
-    tasks: Задачы
-    your_tasks: Вашы задачы
-    permission_denied: У вас няма дазволу на абнаўленне гэтай задачы
-    due_date: Дзве даты
-    send_reminder: Адправіць напамін (калі не зроблена)
-    no_reminder: Няма напаміну
-    on_due_date: У тэрмін
-    1_day_before: 1 дзень таму
-    2_day_before: 2 дні таму
-    3_day_before: 3 дні таму
-    7_day_before: 7 дзён таму
-    task_placeholder: Увядзіце задачу і {'@'}згадайце каго-небудзь, каб прызначыць яе
-    add_due_date: Дадаць тэрмін выканання
-    task_updated_done: Задача пазначана як выкананая!
-    task_updated_not_done: Задача пазначана як няскончаная
-    no_tasks_assigned: Вам не даручана ніякіх задач
     status_todo: Да выканання
     status_done: Выканана
-    due_any: Любы тэрмін
-    due_overdue: Пратэрмінаваныя
-    due_next_7_days: Наступныя 7 дзён
-    due_later: Пазней
-    due_none: Без тэрміну
     assigned_anyone: Каму заўгодна
     assigned_me: Прызначаныя мне
     search_members: Пошук удзельнікаў
-    search_tasks: Пошук задач
-    no_open_tasks: У вас няма невыкананых задач.
-    no_matching_tasks: Няма задач паводле вашых фільтраў.
+    tasks: Чэклісты
+    your_tasks: Вашы чэклісты
+    permission_denied: У вас няма правоў на абнаўленне гэтага пункта чэкліста
+    status_dismissed: Адхілена
+    search_tasks: Пошук чэклістоў
+    no_open_tasks: У вас няма адкрытых пунктаў чэкліста
+    no_matching_tasks: Няма пунктаў чэкліста, якія адпавядаюць вашым фільтрам
+    no_tasks_assigned: Вам не прызначана ніводнага пункта чэкліста
+    progress_label: "{done} з {total} выканана"
+    task_placeholder: Дадайце пункт ({'@'}згадка, каб прызначыць, ГГГГ-ММ-ДД для напаміну)
+    set_reminder: Усталяваць напамін
+    reminder_date_tooltip: Напамін будзе адпраўлены ў гэтую дату ўсім прызначаным удзельнікам
   tips:
     get_started_here: Адчуйце Loomio за 4 простыя крокі
     youve_completed_all_the_steps: "\U0001F389 Вы выканалі ўсе крокі!"
@@ -414,6 +402,7 @@ be:
       customize: Наладзіць
       save_as_template: Захаваць як шаблон
       undo: Адмяніць
+      dismiss: Адхіліць
     formatting_help:
       label: Фарматаванне
       title: Даведайцеся, як выкарыстоўваць Markdown для фарматавання тэксту
@@ -886,6 +875,7 @@ be:
       user_reminded: "%{actor} нагадвае вам прагаласаваць за: %{title}"
       membership_request_declined: Ваш запыт на далучэнне да %{title} быў адхілены
       new_moderator: "%{actor} прызначае вас мадэратарам %{title}"
+      task_due: 'Напамін па кантрольным спісе: %{title}'
     with_title:
       unknown_sender: Калі ласка, праглядзіце ліст ад невядомага адпраўніка
       comment_replied_to: "%{actor} адказаў вам у: %{title}"
@@ -928,6 +918,7 @@ be:
       user_reminded: "%{actor} нагадвае вам прагаласаваць за: %{title}"
       membership_request_declined: Ваш запыт на далучэнне да %{title} быў адхілены
       new_moderator: "%{actor} прызначае вас мадэратарам %{title}"
+      task_due: 'Тэрмін пункта кантрольнага спіса ў: %{title}'
     without_title:
       unknown_sender: Калі ласка, праглядзіце ліст ад невядомага адпраўніка
       discussion_announced: "%{actor} запрасіў вас да дыскусіі"
@@ -967,6 +958,7 @@ be:
       group_mentioned: "%{actor} згадаў групу"
       user_reminded: "%{actor} нагадвае вам прагаласаваць"
       membership_request_declined: Ваш запыт на далучэнне да %{title} быў адхілены
+      task_due: Тэрмін пункта кантрольнага спіса
     hints:
       poll_closing_soon: Зараз самы час прагаласаваць, змяніць сваё меркаванне або заахвоціць іншых да ўдзелу.
       poll_closing_soon_author: Магчыма, вы захочаце нагадаць людзям прагаласаваць або падоўжыць тэрмін.
@@ -1314,7 +1306,6 @@ be:
     bullet_list: Спіс
     number_list: Нумараваны спіс
     check_list: Кантрольны спіс
-    task_list: Спіс задач
     reset: Скінуць
     text_color: Колер тэксту
     background_color: Колер фону
@@ -1334,6 +1325,7 @@ be:
     edit_markdown: Рэдагаваць Markdown
     markdown_confirm: Пры пераўтварэнні WYSIWYG-зместу ў Markdown можа быць страчана некаторае фарматаванне.
     upload_failed: Памылка загрузкі
+    task_list: Чэкліст
   bookmarks:
     bookmarks: Закладкі
     saved: Закладка захавана
@@ -1516,6 +1508,10 @@ be:
       leave_group: Пакінуць групу
       deactivate_group: Дэактываваць групу
       subscription_status: Стан падпіскі
+      export_data_as_xlsx: Экспартаваць усе даныя групы ў фармаце XLSX
+      export_data_as_csv_zip: Экспартаваць усе даныя групы ў фармаце CSV (zip)
+      export_members_as_csv: Экспартаваць удзельнікаў у фармаце CSV
+      export_polls_as_csv: Экспартаваць апытанні ў фармаце CSV
     volume:
       loud: Адпраўляць электронны ліст пры кожнай актыўнасці.
       loud_aria_description: Гучнасць апавяшчэнняў для гэтай групы ўсталявана на «Гучна». Вы будзеце атрымліваць электронныя лісты кожны раз, калі будзе актыўнасць.
@@ -1539,6 +1535,17 @@ be:
     as_csv: Адкрыйце яго ў электроннай табліцы
     as_html: Адкрыйце яго ў браўзеры
     as_json: Размясціць гэтую групу на сваім уласным серверы
+    members_csv: Праверыць удзельнікаў групы ў электроннай табліцы
+    members_csv_description: Дасылае на пошту адзін файл CSV з імёнамі, электроннымі адрасамі, ролямі, пасадамі, статусам дэлегавання і вагамі галасоў удзельнікаў
+    polls_csv: Прагледзець апытанні і рашэнні ў электроннай табліцы
+    polls_csv_description: Дасылае на пошту адзін файл CSV са спісам апытанняў, колькасцю ўдзельнікаў, наладамі, высновамі і спасылкамі
+    as_xlsx: Адкрыць усе даныя групы ў адной кнізе электроннай табліцы
+    as_xlsx_description: Дасылае на пошту адзін файл XLSX (.xlsx) з асобнай укладкай для кожнай табліцы (групы, удзел, абмеркаванні, каментарыі, апытанні, пазіцыі і высновы)
+    as_csv_zip: Адкрыць усе даныя групы як асобныя файлы CSV
+    as_csv_zip_description: Дасылае на пошту zip-архіў з адным файлам CSV на табліцу без абмежаванняў на даўжыню ячэек
+    as_html_description: Дасылае на пошту зручны для чытання HTML-архіў абмеркаванняў і апытанняў вашай групы
+    as_json_description: Дасылае на пошту рэзервовую копію JSON для пераносу вашай групы на іншы сервер Loomio
+    manual_link_suffix: пра экспарт вашых даных у кіраўніцтве карыстальніка
   description_card:
     title: Апісанне групы
     placeholder: Адміністратары групы могуць выкарыстоўваць гэтую вобласць, каб апісаць мэту групы, каб усе ведалі, чаму яны тут.
@@ -2369,6 +2376,8 @@ be:
     pct_of_vote_weight_cast: "% скарыстанай вагі голасу"
     pct_of_assigned_vote_weight: "% прызначанай вагі голасу"
     reuse_voting_options_and_settings: Шаблоны дазваляюць усім у вашай групе паўторна выкарыстоўваць варыянты галасавання, тлумачэнні і налады. Праверце змесціва прыкладу перад захаваннем, затым выберыце шаблон пры стварэнні новага апытання
+    export_xlsx: Экспартаваць вынікі (XLSX)
+    export_csv: Экспартаваць вынікі (CSV)
   poll_common_attachment_form:
     label: Укладанні
   poll_common_add_option:
@@ -3340,13 +3349,13 @@ be:
     people: Людзі
     recently_online: Нядаўна ў сетцы
     recently_online_count: "{count} нядаўна ў сетцы"
-    your_tasks: Вашы задачы
     tasks_todo_count: "{count} да выканання"
     bookmarks_saved_count: "{count} захаваных"
     search_people: Пошук людзей
     direct_thread: Прамая тэма
     view_profile: Праглядзець профіль
     no_people_found: Нікога не знойдзена
+    your_tasks: Вашы чэклісты
   group_settings_panel:
     subtitle: Налады групы
     group_administration: Кіраванне групай
@@ -3369,10 +3378,10 @@ be:
     profile_description: Абнавіце назву групы, кароткае імя, апісанне, лагатып і вокладку
     privacy_description: Наладзьце, хто бачыць групу і як да яе далучаюцца
     features: Функцыі
-    features_description: Уключыце або адключыце дадатковыя функцыі групы, такія як Каляндар і Задачы
     calendar_feature_description: Паказваць каляндар групы і знешнія стужкі календара
-    tasks_feature_description: Паказваць укладку задач групы для адсочвання дзеянняў
     permissions_description: Выбар таго, што могуць рабіць удзельнікі і адміністратары ў гэтай групе
+    features_description: Уключыце або выключыце дадатковыя функцыі групы, такія як Каляндар і Чэклісты
+    tasks_feature_description: Паказваць укладку чэклістоў групы для адсочвання пунктаў чэкліста
   pagination:
     page_of: Старонка {page} з {total}
     previous_page: Папярэдняя старонка

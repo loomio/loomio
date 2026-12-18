@@ -2,27 +2,27 @@
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: 9261d2fb9c5abb2b
   when-to-use-score: b4b7c999acf7569c
-  example-score-possible-trial-locations: 47bcaac3b536c965
-  set-up-the-poll: 3bdb2b2b77a0be78
-  vote: b299bd36775a17b8
-  read-the-results: 63d90869af2ea501
-  share-an-outcome: 0e55241adee487e9
+  example-score-possible-trial-locations: 9d4e02003686f1e8
+  set-up-the-poll: 814801cf006795f0
+  vote: f13dff100980d6b8
+  read-the-results: 4e332955cc97e5be
+  share-an-outcome: 3be728c0850e5790
 title: Ocena
 title_source: 38e5a46cbc5ad328
 title_generated: 12247474c50c3bf5
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ Określ, co oznaczają dolna i górna granica skali, aby wszyscy tak samo interp
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## Przykład: oceń możliwe lokalizacje programu pilotażowego
+## Przykład: oceń miejsca regat
 
-Spółdzielnia Oatmilk wybiera lokalizacje do programu pilotażowego butelek zwrotnych. Prosi członków o ocenę czterech lokalizacji w skali od 0 (**nieodpowiednia**) do 10 (**idealna**), z uwzględnieniem dostępności dla klientów, możliwości personelu, miejsca do przechowywania i transportu przy odbiorze butelek.
+All Hands Sailing Club wybiera miejsce rozegrania wiosennych regat międzyklubowych. Prosi członków o ocenę czterech miejsc w skali od 0 (**nieodpowiednie**) do 10 (**idealne**), biorąc pod uwagę osłonę przed wiatrem, przepustowość slipu, parking dla przyczep i dostęp dla widzów.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Spółdzielnia Oatmilk wybiera lokalizacje do programu pilotażowego butelek zwr
 
 Sformułuj jedno pytanie, które odnosi się w równym stopniu do każdej opcji. Dodaj elementy do oceny, ustaw wartości w polach **Minimalna ocena** i **Maksymalna ocena** oraz wyjaśnij znaczenie krańców skali w szczegółach. Możesz dodać objaśnienie opcji, aby doprecyzować zakres każdego elementu.
 
-![](form.png)
+![Formularz ankiety typu Ocena z czterema miejscami oraz zakresem minimalnej i maksymalnej oceny](form.png)
 
 Wybierz skalę, którą uczestnicy mogą stosować w spójny sposób. Skala 0–5 pozwala szybko wystawić ocenę, a skala 0–10 umożliwia dokładniejsze rozróżnienia. Użyj najkrótszej skali pasującej do twojego pytania — szerszy zakres nie zawsze daje lepsze wyniki.
 
@@ -67,9 +67,9 @@ Możesz włączyć anonimowe głosowanie lub wyświetlać opcje w losowej kolejn
 
 ## Głosuj
 
-Uczestnicy przesuwają suwak, aby ocenić każdą opcję. W tym przykładzie osoba głosująca przyznaje kawiarni Central Station 8 punktów, targowi Riverside 6, strefie gastronomicznej na uniwersytecie 7, a biurom Harbour 5.
+Uczestnicy przesuwają suwak, aby ocenić każdą opcję. W tym przykładzie osoba głosująca przyznaje opcji **Sheltered Inner Bay** 9 punktów, **Outer Harbour Course** 7, **East Point Marina** 8, a **South Cove Beach** 5.
 
-![](voting.png)
+![Ocenianie czterech miejsc regat za pomocą suwaków i dodawanie powodu do głosu](voting.png)
 
 Powód dołączony do głosu wyjaśnia sposób zastosowania skali przez osobę głosującą. Pomaga to grupie ustalić, czy niska ocena wynika z rzeczywistych obaw, czy z braku informacji.
 
@@ -83,9 +83,9 @@ Wyniki każdej opcji obejmują:
 - **Mieć na myśli**: średnią ocenę; oraz
 - **Głosujący**: liczbę osób, które oceniły opcję.
 
-![](results.png)
+![Wyniki ankiety typu Ocena pokazujące sumę punktów, średnią ocenę i liczbę głosujących dla każdego miejsca](results.png)
 
-W tym przykładzie **kawiarnia Central Station** ma najwyższą średnią: 7,5. **Biura Harbour** mają najniższą średnią: 5,25, a targ Riverside i strefa gastronomiczna na uniwersytecie mają po 7. Cztery z pięciu zaproszonych osób oddały głos, więc nadal brakuje jednej odpowiedzi.
+W tym przykładzie **Sheltered Inner Bay** ma najwyższą średnią: 8,5, następnie **Outer Harbour Course** ma 7,5, a **East Point Marina** ma 7, natomiast **South Cove Beach** ma najniższą średnią: 5,25.
 
 Porównuj średnie tylko wtedy, gdy opcje mają podobną liczbę głosujących. Przeczytaj powody dołączone do głosów, zanim uznasz niewielką różnicę za istotną.
 
@@ -94,5 +94,3 @@ Porównuj średnie tylko wtedy, gdy opcje mają podobną liczbę głosujących. 
 ## Udostępnij konkluzję
 
 Gdy ankieta zostanie zamknięta, udostępnij konkluzję. Napisz, jakie działania wynikają z ocen i jak rozstrzygane są remisy. Informacje o tym, jak działają konkluzje, znajdziesz w sekcji [Udostępnij konkluzję](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Konkluzja wskazująca lokalizację z najwyższą średnią oceną](outcome.png)

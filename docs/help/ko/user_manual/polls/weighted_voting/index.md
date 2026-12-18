@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 12bc0992e435812e
   set-members-vote-weights: 8107a1ded72998ce
-  use-weighted-voting-in-a-poll: 957d9ab6b721cb05
-  results: 62bdc9dfdf4d41af
+  use-weighted-voting-in-a-poll: 6672947dcc75afaf
+  results: 89878f9962ef3056
 title: 가중 투표
 title_source: 0b971991dfcacbab
 title_generated: 2f10f1e6de83dcd5
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,8 +55,6 @@ translated:
 
 한 투표자의 가중치를 변경하려면 **투표자 관리**를 선택한 다음 이름 옆의 가중치를 선택하세요. 모든 투표자의 가중치를 변경하려면 **전체 투표 가중치 설정**을 선택하세요. 그룹에서 각 멤버의 가중치를 복사하거나 모두에게 같은 값을 부여할 수 있습니다. 그룹 멤버가 아닌 투표자에게는 가중치 `1`이 부여됩니다.
 
-![투표의 투표자 관리 버튼](poll-manage-voters.png)
-
 ![개별 투표 가중치가 설정된 투표자](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -74,7 +72,7 @@ translated:
 
 투표 가중치는 [정족수](/en/user_manual/polls/quorum)와 [득표율 요건](/en/user_manual/polls/vote_share_requirements)에도 적용됩니다.
 
-아래 예시에서 Jamie는 가중치 `2`로 **동의**에 투표합니다. 세 명은 각각 가중치 `1`, `0`, `0`으로 **반대**에 투표합니다. 가중치가 각각 `2`와 `1`인 두 명은 아직 투표하지 않았습니다.
+아래 예시에서 Mateo는 가중치 `2`로 **동의**에 투표합니다. 세 명은 각각 가중치 `1`, `0`, `0`으로 **반대**에 투표합니다. 가중치가 각각 `2`와 `1`인 두 명은 아직 투표하지 않았습니다.
 
 동의는 행사된 네 표 중 한 표를 얻었지만, 행사된 투표 가중치의 3분의 2를 차지합니다. 투표 가능한 총 투표 가중치의 절반이 행사되었으므로 정족수 60%에는 도달하지 못했습니다.
 

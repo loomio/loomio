@@ -421,14 +421,6 @@ ja:
     reset_email_timeframe: メールが届くまでに最大 5 分ほどかかる場合があります。表示されない場合は、必ず迷惑メールフォルダーを確認してください。
     length_restriction: パスワードは 8 文字以上である必要があります。
     forbidden_passwords: アカウントを安全に保つために、「password」などの一般的なパスワードは禁止されています。
-  task_mailer:
-    task_due_reminder:
-      subject: 'タスクリマインダー: %{name}'
-      greeting: 'こんにちは %{name}。次のタスクの期限は %{due} です:'
-      view_task: "%{site_name} で表示"
-      update_or_comment: このタスクをすでに完了している場合は、チェックを入れてください。完了していない場合は、進捗状況を共有してください。
-      due_today: 今日
-      due_in_count_days: "%{count} 日後"
   group_mailer:
     resend: 'リマインダー: %{member} はあなたが %{group_name} に参加するのを待っています'
     destroy_warning:

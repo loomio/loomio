@@ -1,29 +1,29 @@
 ---
 title: Налаштування
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
   who-can-vote: c9cb72fec8cea6aa
@@ -31,22 +31,22 @@ sections:
 generated:
   introduction: 4205c6f72a26a8d1
   setting-up-a-proposal-or-poll: e0f9bc6b7d0321c9
-  proposal-and-poll-templates: 663d49c340c494a5
+  proposal-and-poll-templates: d4431c99e30a7c49
   add-content: b6fd365619382150
-  voting-options: 14c25da0f1ec446e
-  edit-voting-options: 7f3e30edc0da983e
+  voting-options: 435dc0d345019a4e
+  edit-voting-options: 601bd787827836ab
   opening-time: 3e48053ab28de411
-  more-settings: c43bbce871e44488
+  more-settings: f03316bfe8888df0
   reminder: 9a40809b11126eb1
   anonymous-voting: d726fa66eb49c364
-  vote-reason: 28fa1e64666f4b22
+  vote-reason: 38e47d2ad30db0eb
   hide-results: 797a37926d1afe96
-  managing-polls: 1d2af0afe90f5343
+  managing-polls: 38f4f6a82e7e7fd3
   edit-poll: 1cd998d22212ceee
-  notification-history: 4d82f5089947cb5a
+  notification-history: 4023d6d0edc3a6a7
   export-poll: 72ac96fd56556056
-  print: d00411eca18fb411
-  delete: '097ed379f3e9e2ab'
+  print: 8fb5e05ef07a34c1
+  delete: dbb76ec7add683e7
   save-bookmark: 6ca59c40fe994ea6
   save-as-template: b5d8ebb769224e82
   who-can-vote: e898072fe0f9a177
@@ -70,8 +70,6 @@ title_generated: 16e671aa4e14998b
 ### Шаблони пропозицій та опитувань
 
 Оберіть шаблон пропозиції або опитування, який ви хочете використати.
-
-![](proposal_templates.png)
 
 ![Форма пропозиції: назва й подробиці, варіанти голосування, тривалість, хто може голосувати та згорнута панель «Більше налаштувань»](proposal_new.png)
 
@@ -98,8 +96,6 @@ title_generated: 16e671aa4e14998b
 - Перетягніть маркер, щоб змінити порядок варіантів голосування.
 - Виберіть **Додати варіант відповіді**, щоб додати варіант голосування, якщо шаблон дозволяє власні варіанти.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Редагування варіантів голосування
@@ -111,7 +107,7 @@ title_generated: 16e671aa4e14998b
 - **Значення:** Речення, яке пояснює, що означає вибір цього варіанта.
 - **Підказка для причини:** Запитання, яке спонукає виборців пояснити свій вибір.
 
-![](proposal_edit_option.png)
+![Діалогове вікно редагування варіанта голосування з полями «Назва варіанта», «Значок», «Значення» та «Підказка для причини»](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ title_generated: 16e671aa4e14998b
 
 Відкрийте **Більше налаштувань**, щоб налаштувати нагадування, анонімне голосування, причини голосів, видимість результатів, [кворум](/en/user_manual/polls/quorum/), [зважене голосування](/en/user_manual/polls/weighted_voting/) та **Показати параметри у випадковому порядку** (доступно для опитувань із методами «Вибір», «Оцінка», «Розподіл» і «Ранжування», щоб зменшити вплив порядку варіантів на вибір).
 
-![](settings_advanced.png)
+![Розгорнута панель «Більше налаштувань», на якій показано нагадування, анонімне голосування, причини голосів, видимість результатів, кворум і зважене голосування](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +179,6 @@ title_generated: 16e671aa4e14998b
 - **Обов'язково:** Кожен виборець має вказати причину.
 - **Вимкнено:** Прибирає поле причини голосу.
 
-![](vote_reason_options.png)
-
 Умовні налаштування залежать від значка голосування, а не від назви варіанта, тому вони діють і тоді, коли ви перейменовуєте «Не погоджуюся» на «Заперечення». У шаблоні «Згода» за замовчуванням установлено **Обов'язково для незгоди або блокування**, у шаблоні «Консенсус» — **Обов'язково для блокування**, а в інших шаблонах — **Необов'язково**. Автор опитування може змінити це налаштування для окремого опитування.
 
 **Обмежити причину до 500 символів:** Позначку встановлено за замовчуванням, щоб причини голосів були стислими. Зніміть позначку, щоб дозволити довші причини.
@@ -210,7 +204,7 @@ title_generated: 16e671aa4e14998b
 
 Відкрийте меню з трьома крапками в нижньому правому куті опитування.
 
-![](proposal_edit.png)
+![Картка опитування з відкритим меню керування з трьома крапками](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ title_generated: 16e671aa4e14998b
 
 **Історія сповіщень** показує, хто отримав сповіщення та чи прочитано кожне з них.
 
-![](proposal_notification_history.png)
+![Модальне вікно «Історія сповіщень», яке показує, хто отримав сповіщення про опитування та чи прочитано кожне з них](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ title_generated: 16e671aa4e14998b
 
 Відкрийте меню з трьома крапками в темі та виберіть **Друкувати**, щоб відкрити HTML-подання обговорення та його опитувань для друку. Його можна роздрукувати або зберегти як PDF для публікації чи архівування.
 
-![](proposal_print.png#width-80)
+![HTML-звіт обговорення та результатів його опитування для друку](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Видалити
 
 Виберіть **Видалити** та підтвердьте дію, щоб назавжди видалити опитування. Видалені опитування неможливо відновити. У темі залишається позначка **Елемент видалено**.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

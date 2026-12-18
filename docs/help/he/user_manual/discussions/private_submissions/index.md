@@ -1,21 +1,21 @@
 ---
 title: איסוף הגשות פרטיות
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: '083d63048f9a72f4'
   enable-private-submissions: fd2f77c029682254
   set-up-a-private-submission-process: 5c4cc18fa22dc025
-  make-a-submission: 1efcfee347fd4058
+  make-a-submission: 6e0e7ab5dd3f2591
   review-submissions: cd54e860bcaf4283
 title_source: e82ab76916d594f4
 title_generated: 76cd9047ba407cb7
@@ -74,6 +74,8 @@ title_generated: 76cd9047ba407cb7
 ## ביצוע הגשה
 
 כדי להגיש, יש לפתוח את תת־הקבוצה ולבחור **שרשור חדש**. Loomio מציג את תבניות הדיון של תת־הקבוצה. יש לבחור את התבנית המתאימה, לענות על השאלות שבה ולפתוח את הדיון.
+
+![תצוגה של מי שאינם חברים בתת־הקבוצה הסגורה Youth Scholarships, המציגה את כפתור שרשור חדש וללא הגשות פרטיות ממועמדים אחרים](non_member_submission_view.png)
 
 הדיון שייך לתת־הקבוצה, ו־Loomio מוסיף את החשבון שממנו בוצעה ההגשה כאורח בשרשור, ללא חברות בתת־הקבוצה. ניתן להשתתף בשרשור ההגשה עם צוות הבדיקה, אך אין גישה לדיונים פרטיים אחרים או להגשות אחרות בתת־הקבוצה.
 

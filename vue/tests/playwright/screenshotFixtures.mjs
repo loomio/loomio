@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import { test as e2eTest, expect } from './fixtures.mjs';
 import { manualScreenshot } from './helpers/manualScreenshot.mjs';
@@ -7,6 +8,22 @@ const appLocale = process.env.DOCS_SCREENSHOT_APP_LOCALE;
 const labels = process.env.DOCS_SCREENSHOT_LABELS ? require(process.env.DOCS_SCREENSHOT_LABELS) : null;
 const catalog = Boolean(globalThis.__manualScreenshotCatalog);
 
+function makeContentStub() {
+  let stub;
+  stub = new Proxy(function() { return stub; }, {
+    get(_target, property) {
+      if (property === 'then') return undefined;
+      if (property === Symbol.toPrimitive) return () => '';
+      return stub;
+    }
+  });
+  return stub;
+}
+
+export const content = process.env.DOCS_SCREENSHOT_CONTENT
+  ? JSON.parse(fs.readFileSync(process.env.DOCS_SCREENSHOT_CONTENT, 'utf8'))
+  : (catalog ? makeContentStub() : null);
+
 // docs/help/screenshot_catalog.mjs imports the screenshot specs with a
 // catalog collector installed, then runs each test body against stubs to learn
 // which images it captures without opening a browser.
@@ -15,6 +32,7 @@ const catalogTest = catalog && Object.assign((title, run) => globalThis.__manual
   describe: (title, body) => body(),
   beforeEach() {},
   afterEach() {},
+  use() {},
 });
 
 export const test = catalogTest || e2eTest.extend({

@@ -1,10 +1,10 @@
 ---
 title: Modelos de enquetes
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: aa4e418a0e4f4fdf
   who-can-manage-templates: 156bfa0d0c5d84ed
@@ -26,13 +26,13 @@ generated:
   template-title-subtitle-and-help: 89cb319a83033fa1
   voting-method: e8a0b0484c8155a7
   example-title-details-and-tags: 4af49d802094a864
-  response-options: a558dcbf4e02580c
+  response-options: 9135d4a377a5d190
   duration-and-settings: b5e8e04013c64882
-  manage-the-template-list: eced87f1121ecad2
-  save-a-poll-as-a-template: a76addad156cf71e
-  start-a-new-template: 60083397d1c24ee5
-  configure-the-template: 915347799f5023e8
-  edit-a-default-template: d93b133341414a74
+  manage-the-template-list: f86688e5e5ce33bb
+  save-a-poll-as-a-template: b36818285e5cfca1
+  start-a-new-template: 2be4d6c7a7adfac3
+  configure-the-template: 7d05a8391644e340
+  edit-a-default-template: 8b4afdcda0fc4d8f
 title_source: 114cca246e357304
 title_generated: 38127cb43d236492
 ---
@@ -59,8 +59,6 @@ O modelo preenche uma introdução, conteúdo de exemplo, opções e configuraç
 
 Para reutilizar uma proposta ou enquete existente, abra seu menu de ações e selecione **Salvar como modelo**.
 
-![Uma proposta com o menu de ações aberto e Salvar como modelo em destaque](save_as_template.png)
-
 As datas de votação, os eleitores, os votos, os resultados e a conclusão da enquete não são salvos no modelo.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ As datas de votação, os eleitores, os votos, os resultados e a conclusão da e
 
 Abra a lista de modelos e selecione **Novo modelo**. Comece com um exemplo ou um modelo em branco e escolha o grupo que vai usá-lo.
 
-![](proposal_template_setting.png)
+![A lista de modelos de enquete com o botão Novo modelo em destaque](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ Abra a lista de modelos e selecione **Novo modelo**. Comece com um exemplo ou um
 
 Para adaptar um modelo padrão como **Consentimento**, abra o menu de ações dele e selecione **Editar modelo**. Essa opção está disponível para admins do grupo. Ao salvar, você cria um modelo personalizado para seu grupo e oculta a versão padrão da lista de modelos dele.
 
-![O modelo padrão Consentimento com a ação Editar modelo visível](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Configurações do modelo
 
 Dê ao modelo um nome e um subtítulo que descrevam quando usá-lo. Ajuste os outros campos para que o modelo esteja pronto para reutilização e selecione **Salvar modelo**. O modelo aparecerá quando as pessoas iniciarem uma nova proposta ou enquete.
 
-[![O formulário completo do modelo de processo de consentimento para alteração de política](poll_template_new.png)](poll_template_new.png)
+![O formulário do modelo de enquete da moção de financiamento da Regata mostrando título, subtítulo, texto de ajuda e método de votação](poll_template_new.png)
 
 Para enquetes independentes, **Só admins podem adicionar anexos** restringe a adição de novos arquivos e imagens no corpo do texto (inclusive em respostas à enquete e a comentários) aos admins da conversa e aos admins do grupo. Enquetes dentro de uma conversa existente seguem a configuração de anexos dessa conversa. Alterar um modelo afeta apenas enquetes futuras.
 
@@ -128,8 +124,6 @@ Métodos como Proposta e Escolher permitem configurar opções de resposta. Sele
 - **Significado**: o que a seleção da opção comunica; e
 - **Motivo do prompt**: a pergunta exibida quando alguém explica seu voto.
 
-![](poll_type_edit_option.png)
-
 Defina as opções para que os participantes possam distinguir umas das outras sem precisar adivinhar. Os significados devem corresponder às regras de decisão que seu grupo usa.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ Use o menu de ações ao lado de um modelo para:
 - **Esconder** o modelo das pessoas que iniciam votações; ou
 - **Deletar** um modelo personalizado que não é mais necessário.
 
-![A lista de modelos do grupo com o menu de ações do processo de consentimento para alteração de política aberto](template_manage.png)
+![A lista de modelos do grupo com o menu de ações da moção de financiamento da Regata aberto](template_manage.png)
 
 Selecione **Mostrar modelos ocultos** para revisar ou restaurar modelos ocultos. Você pode ocultar ou adaptar modelos padrão para seu grupo, mas não pode deletá-los.
 

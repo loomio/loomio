@@ -6,14 +6,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 37bddc477d7f1716
   find-the-right-help: 671b2710e30581a1
@@ -21,21 +21,21 @@ generated:
   polls: 9a86f183acedbea3
   start-a-proposal-or-poll: 13389f6669df6e0f
   choose-whether-to-use-a-discussion: 3122585fe339e67d
-  in-a-discussion: fd203995db38a599
-  without-a-discussion: '08e70b54881c2d43'
+  in-a-discussion: 90a6ffe01dc6e0fc
+  without-a-discussion: 4bc179b6174d5fc6
   what-happens-next: 7c04aaf741a69dc7
   1-create-it: 4b521d7cf7c387e6
   2-voting-opens: 2271afc78e5dbbbb
   3-people-vote: a726a4940e4c7511
   4-it-closes: 764d9797fb4af77b
-  5-share-an-outcome: 84a584ea439af3f7
+  5-share-an-outcome: 42d0638d123658e5
 title: Pasiūlymai ir apklausos
 title_source: d45b4ba3cb7a27cb
 title_generated: 51855314adef8725
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -106,7 +106,7 @@ Paleisk atskirą apklausą, kai diskusija jau įvyko kitur, pavyzdžiui, susitik
 
 Atidaryk diskusiją, slink iki atsakymo srities, pasirink **Pradėti balsavimą** ir pasirink šabloną.
 
-![](process_run.png)
+![Skydelis „Pradėti balsavimą“ diskusijoje, kuriame rodomi pasiūlymų ir apklausų šablonai](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Atidaryk diskusiją, slink iki atsakymo srities, pasirink **Pradėti balsavimą*
 
 Grupės puslapyje atidaryk skirtuką **Apklausos**, pasirink **Nauja apklausa** ir pasirink šabloną.
 
-![](standalone_poll.png)
+![„All Hands Sailing Club“ skirtukas „Apklausos“, kuriame paryškintas mygtukas „Nauja apklausa“](standalone_poll.png)
 
 Jei kuri diskusiją ir apklausą vienu metu vien tam, kad surengtum balsavimą, venk pranešti žmonėms du kartus. Pradėk diskusiją nepranešant jiems ir naudok apklausos kvietimą arba paleisk apklausą be diskusijos.
 
@@ -156,12 +156,8 @@ Apklausa uždaroma automatiškai pasibaigus jos laikui, arba gijos administrator
 
 ### 5. Pasidalyk išvada
 
-Kai apklausa uždaroma, „Loomio“ paprašo gijos administratorių pasidalyti išvada.
+Kai apklausa uždaroma, „Loomio“ paprašo gijos administratorių pasidalyti išvada. Išvadoje nurodoma, kas buvo nuspręsta ir kas vyks toliau. Ji rodoma virš rezultatų, kad žmonės ją perskaitytų pirmiausia. Kai ją paskelbi, gali pranešti žmonėms – jie gaus el. laišką su rezultatais ir išvada.
 
-![Raginimas įvesti išvadą uždarius pasiūlymą](outcome_prompt.png)
+Taip pat gali nustatyti lauką **Peržiūros data**, kad „Loomio“ tą dieną primintų peržiūrėti sprendimą.
 
-Išvadoje nurodoma, kas buvo nuspręsta ir kas vyks toliau. Ji rodoma virš rezultatų, kad žmonės ją perskaitytų pirmiausia. Kai ją paskelbi, gali pranešti žmonėms – jie gaus el. laišką su rezultatais ir išvada.
-
-Taip pat gali nustatyti **Peržiūros datą**, kad „Loomio“ tą dieną primintų peržiūrėti sprendimą.
-
-![Paskelbta išvada su peržiūros data](outcome_published.png)
+![Paskelbta Žiemos saugos ir lenktynių protokolo išvada su peržiūros data](outcome_published.png)

@@ -1,18 +1,18 @@
 ---
 title: Профіль групи
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: 2e7940922e478d65
+  introduction: ee5e7f717bbfbab5
   description: 2d0e101321991410
   cover-image-and-logo: 151c1aeb9b26a156
   name: 0abefb4bf982bbfb
@@ -25,7 +25,7 @@ title_generated: f8fc44fdbe45ac09
 
 # Профіль групи
 
-Вкладка профілю визначає, як ваша група називається та представляється. На сторінці групи відкрийте **Налаштування**, виберіть **Редагувати налаштування групи**, а потім виберіть **Профіль**.
+Сторінка профілю визначає, як ваша група називається та представляється. На сторінці групи відкрийте **Налаштування** та виберіть **Профіль**.
 
 ![Налаштування профілю групи](group_profile.png)
 

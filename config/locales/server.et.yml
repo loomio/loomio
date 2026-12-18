@@ -758,14 +758,6 @@ et:
     reset_email_timeframe: E-kirja saabumine võib võtta kuni 5 minutit. Kui seda ei tule, kontrolli kindlasti oma rämpsposti kausta.
     length_restriction: Parool peab olema vähemalt 8 tähemärki pikk.
     forbidden_passwords: Levinud paroolid, nagu „password“, on sinu konto turvalisuse huvides keelatud.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Ülesande meeldetuletus: %{name}'
-      greeting: 'Tere, %{name}, järgmise ülesande tähtaeg on %{due}:'
-      view_task: Vaata saidil %{site_name}
-      update_or_comment: Kui oled selle ülesande juba täitnud, märgi see tehtuks. Kui see pole veel valmis, jaga palun seisu kohta infot.
-      due_today: täna
-      due_in_count_days: "%{count} päeva pärast"
   group_mailer:
     resend: 'MEELDETULETUS: %{member} ootab sind grupiga %{group_name} liituma'
     destroy_warning:

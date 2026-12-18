@@ -1,26 +1,26 @@
 ---
 title: アドバイス
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/advice/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 8dc34b3e25e4b55f
   when-to-use-advice: d98ed1affd9abbd3
-  example-choose-a-washing-supplier: d7d3c4402b975296
-  set-up-the-proposal: e93938cfa0895f27
-  vote: e076d476b50d1445
-  read-the-results: 937eff4c74abcc79
-  share-an-outcome: 1f762148d1f18b1d
+  example-choose-a-washing-supplier: c7aefa08eb787354
+  set-up-the-proposal: 4f3bdc3adc5fdbc2
+  vote: f36bc7b9a2cc5ea6
+  read-the-results: a9bffb22e03729ff
+  share-an-outcome: 505028b56f490626
 generated:
   introduction: 4f085360e884b646
   when-to-use-advice: 8bce736e8f48da5b
-  example-choose-a-washing-supplier: 96a239f969af38cf
-  set-up-the-proposal: 43ea148c509c72e9
-  vote: 8a6b73db41c7b07e
-  read-the-results: 6c88449ce7612a9e
-  share-an-outcome: c3cae4b0e21997b5
+  example-choose-a-washing-supplier: f091928e1824457d
+  set-up-the-proposal: e7a732142963c30e
+  vote: d54bf08234c5b77c
+  read-the-results: e5c70129b9190e00
+  share-an-outcome: 8d01be85f9c97738
 title_source: 305f5e5463e18d7f
 title_generated: a3dcdd1bb13c176a
 ---
@@ -43,9 +43,9 @@ title_generated: a3dcdd1bb13c176a
 
 <!-- translation-section: example-choose-a-washing-supplier -->
 
-## 例：洗浄業者を選ぶ
+## 例：船舶整備士を選ぶ
 
-Oatmilk Cooperativeの業務責任者は、洗浄業者を選定する必要があります。処理能力、食品安全に関する実績、水の使用量、サービスの対応時間、サポートについてアドバイスを求めます。
+All Hands Sailing Clubの安全・艇庫担当者は、冬前に救助用RIBの船外機を整備する船舶整備士を選定する必要があります。作業期間、保証内容、部品の入手性、時間単価についてアドバイスを求めます。
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Oatmilk Cooperativeの業務責任者は、洗浄業者を選定する必要が�
 
 決定する内容を説明し、決定を行う人を明記して、参加者に必要な情報を記載します。影響を受ける人や関連する知識を持つ人を招待します。既定の選択肢では、アドバイスを提供するか、棄権するかを選べます。
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## 投票する
 
 参加者は**アドバイス**を選択し、具体的な推奨事項、リスク、質問、関連する経験を記載します。役立つ意見がない場合は棄権できます。
 
-![](../proposal_advice_voting.png)
+![救助用RIBの船外機を担当する船舶整備士についてクラブメンバーに意見を求めるアドバイス投票フォーム](../proposal_advice_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Oatmilk Cooperativeの業務責任者は、洗浄業者を選定する必要が�
 
 グラフでは誰が回答したかを確認できますが、アドバイス提案の実質的な内容は投票の理由にあります。最も多い回答をそのまま決定とするのではなく、制約、意見が一致している点、相反する推奨事項を確認します。
 
-![](../proposal_advice_results.png)
+![クラブのスキッパー、会計担当、ヘッドコーチからの推奨事項が記載されたアドバイスの結果](../proposal_advice_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## 結論を共有する
 
 提案が締め切られたら、決定を行う人が結論を共有します。結論には、何を決定したか、アドバイスを決定にどのように活かしたかを記載します。結論の仕組みについては、[結論を共有する](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome)を参照してください。
-
-![選定した業者と、採用したアドバイスを記載した結論](outcome.png)

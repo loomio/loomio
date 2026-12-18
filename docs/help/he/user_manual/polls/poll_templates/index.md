@@ -1,10 +1,10 @@
 ---
 title: תבניות סקר
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: '095709ff555ee445'
   who-can-manage-templates: bbbcabd18f41454d
@@ -26,18 +26,17 @@ generated:
   template-title-subtitle-and-help: 24119aba5f92c5a0
   voting-method: '0699b397b9001692'
   example-title-details-and-tags: c5c66ec400734669
-  response-options: e90cea3956c5a6f8
+  response-options: db297eacc8c85324
   duration-and-settings: 2b05abf5c4024a90
-  manage-the-template-list: 8c0cc3f24c1d87c4
-  save-a-poll-as-a-template: e68b0609d97f146d
-  start-a-new-template: b49f326b289fd1f8
-  configure-the-template: 5cf9157fd3106017
-  edit-a-default-template: eaaca9858cab6535
+  manage-the-template-list: fa6fb5681da699e2
+  save-a-poll-as-a-template: b529135f465aac8d
+  start-a-new-template: dbcbe43e16014346
+  configure-the-template: ac6d5ac825909d03
+  edit-a-default-template: e353fb1714144b9b
 title_source: 114cca246e357304
 title_generated: 9e12dfd46f55c441
 needs_review:
   voting-method: use "בחירה" instead of "לבחור" for "Choose"
-  response-options: use "בחירה" instead of "לבחור" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -62,8 +61,6 @@ needs_review:
 
 כדי להשתמש שוב בהצעה או בסקר קיימים, יש לפתוח את תפריט הפעולות ולבחור **שמירה כתבנית**.
 
-![הצעה עם תפריט פעולות פתוח והאפשרות שמירה כתבנית מודגשת](save_as_template.png)
-
 מועדי ההצבעה, המצביעים, ההצבעות, התוצאות ומסקנת הסקר אינם נשמרים בתבנית.
 
 <!-- translation-section: start-a-new-template -->
@@ -72,7 +69,7 @@ needs_review:
 
 יש לפתוח את רשימת התבניות ולבחור **תבנית חדשה**. ניתן להתחיל מדוגמה או מתבנית ריקה, ולאחר מכן לבחור את הקבוצה שתשתמש בה.
 
-![](proposal_template_setting.png)
+![רשימת תבניות הסקר עם הכפתור תבנית חדשה מודגש](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -80,15 +77,13 @@ needs_review:
 
 כדי להתאים תבנית ברירת מחדל כגון **הַסכָּמָה**, יש לפתוח את תפריט הפעולות שלה ולבחור ב־**ערוך תבנית**. אפשרות זו זמינה למנהלי קבוצה. השמירה יוצרת תבנית מותאמת לקבוצה ומסתירה את גרסת ברירת המחדל מרשימת התבניות שלה.
 
-![תבנית ברירת המחדל הסכמה עם הפעולה ערוך תבנית גלויה](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## הגדרות התבנית
 
 יש לתת לתבנית שם וכותרת משנה המתארים מתי להשתמש בה. יש להתאים את שאר השדות לשימוש חוזר בתבנית, ולאחר מכן לבחור ב־**שמור תבנית**. התבנית תופיע בעת פתיחת הצעה או סקר חדשים.
 
-[![הטופס המלא של תבנית תהליך הסכמה לשינוי מדיניות](poll_template_new.png)](poll_template_new.png)
+![טופס תבנית הסקר להצעת המימון לרגאטה המציג כותרת, כותרת משנה, טקסט עזרה ושיטת הצבעה](poll_template_new.png)
 
 בסקרים עצמאיים, ההגדרה **רק מנהלים יכולים להוסיף קבצים מצורפים** מאפשרת רק למנהלי השרשור ולמנהלי הקבוצה להוסיף קבצים חדשים ותמונות בגוף התוכן (גם בתגובות להצבעה ובתגובות אחרות). בסקרים בתוך שרשור קיים חלה הגדרת הקבצים המצורפים של אותו שרשור. שינוי תבנית משפיע רק על סקרים עתידיים.
 
@@ -124,14 +119,12 @@ needs_review:
 
 ### אפשרויות תגובה
 
-שיטות כגון הצעה ובחירה מאפשרות להגדיר אפשרויות תגובה. יש לבחור בסמל העיפרון שלצד אפשרות כדי לערוך:
+שיטות כגון הצעה ובחירה מאפשרות להגדיר אפשרויות תגובה. יש ללחוץ על סמל העיפרון שלצד אפשרות כדי לערוך:
 
 - **שם האופציה**: התווית הקצרה של התגובה;
 - **סמל**: הסימן החזותי שלה;
 - **מַשְׁמָעוּת**: מה מבטאת הבחירה באפשרות; וכן
 - **הנחיית סיבה**: השאלה המוצגת בעת מתן נימוק להצבעה.
-
-![](poll_type_edit_option.png)
 
 יש להגדיר את האפשרויות כך שניתן יהיה להבחין ביניהן ללא ניחוש. המשמעויות צריכות להתאים לכללי קבלת ההחלטות הנהוגים בקבוצה בפועל.
 
@@ -154,7 +147,7 @@ needs_review:
 - לבחור ב־**להתחבא** להסתרתה בעת פתיחת הצבעות; או
 - לבחור ב־**מחיקה** להסרת תבנית מותאמת אישית שכבר אין בה צורך.
 
-![רשימת התבניות של הקבוצה עם תפריט הפעולות של תהליך הסכמה לשינוי מדיניות פתוח](template_manage.png)
+![רשימת התבניות של הקבוצה עם תפריט הפעולות של הצעת המימון לרגאטה פתוח](template_manage.png)
 
 יש לבחור ב־**הצג תבניות מוסתרות** כדי לבדוק תבניות מוסתרות או להחזיר אותן לרשימה. ניתן להסתיר תבניות ברירת מחדל או להתאים אותן לקבוצה, אך לא למחוק אותן.
 

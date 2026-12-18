@@ -1,37 +1,37 @@
 ---
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   visible-to-parent-group: 96b8595d3bc6ce4b
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
 generated:
-  introduction: 681302f35e427767
+  introduction: e1de6ce0317b0ded
   open: 67f37483f5f8dbaf
   follow-an-open-group: 0d8cff020f71e58a
   closed: 74f06f2c31d4e47d
   visible-to-parent-group: 0b035b229a30b0c9
   secret: e6bdf73418c09bb1
-  how-people-join: b900629966abe410
+  how-people-join: 5015782ed8a0510d
   group-directory: d723cab800291ea5
 title: 그룹 공개 범위
 title_source: 8b4497d54a7fcd97
 title_generated: ce4521ca53475f4b
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # 그룹 공개 범위
 
-공개 범위는 누가 그룹을 찾고 콘텐츠를 읽을 수 있는지 결정합니다. 그룹 페이지에서 **설정**을 열고 **그룹 설정 수정**을 선택한 다음 **공개 범위**를 선택하세요.
+공개 범위는 누가 그룹을 찾고 콘텐츠를 읽을 수 있는지 결정합니다. 그룹 페이지에서 **설정**을 열고 **공개 범위**를 선택하세요.
 
 ![그룹 공개 범위 설정](group_privacy_settings.png#width-90)
 
@@ -83,7 +83,7 @@ translated:
 | **가입 요청** | 가입을 요청하고 승인을 기다립니다 |
 | **초대로만 가입** | 가입하려면 초대가 필요합니다 |
 
-승인이 필요한 경우 **그룹 가입**을 선택하고 가입 질문에 답한 다음 요청을 제출합니다. 가입 질문 설정, 요청 검토, 직접 초대 방법은 [사람 초대하기](/en/user_manual/groups/inviting_people#request-to-join-group)를 참조하세요.
+승인이 필요한 경우 **그룹 가입**을 선택하고 가입 질문에 답한 다음 요청을 제출합니다. 가입 질문 설정, 요청 검토, 직접 초대 방법은 [멤버](/en/user_manual/groups/member_management#request-to-join-group)를 참조하세요.
 
 <!-- translation-section: group-directory -->
 

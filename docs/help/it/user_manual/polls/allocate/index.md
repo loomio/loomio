@@ -1,30 +1,28 @@
 ---
 title: Assegnare
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: d10125de19b0e07a
   when-to-use-allocate: 31bd4a88c84bfaf2
-  example-set-priorities-for-an-annual-strategy-review: 286565336e2bb6c9
-  set-up-the-poll: 02aff5d11a69d90f
-  vote: 04f6bc5bba735513
-  read-the-results: 8f17bcf6c01cba57
-  share-an-outcome: 1a5f3ae9fea57d91
+  example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
+  set-up-the-poll: 2cb6f394ee5170b8
+  vote: 4f38bd9f706584ba
+  read-the-results: 5dba3c34d374e462
+  share-an-outcome: 3d4840a8b6bd9d2c
 generated:
   introduction: 6a45d7b72434cc47
   when-to-use-allocate: 69fb4fdfb305acba
-  example-set-priorities-for-an-annual-strategy-review: 87eb4e76b06bb50a
-  set-up-the-poll: 6d9d361644e9e769
-  vote: 237ef11906e27cfa
-  read-the-results: f620a66fe9dac673
-  share-an-outcome: 942f078889355096
+  example-set-priorities-for-an-annual-strategy-review: a9b773003c481b94
+  set-up-the-poll: a794198ea6e1a513
+  vote: 178de5239b3b27a8
+  read-the-results: 7c0184cd3a143d3b
+  share-an-outcome: eddd33814378da29
 title_source: c927a8a7c2ce230c
 title_generated: 856e5f404a844fb3
-needs_review:
-  share-an-outcome: use "conclusione" instead of "risultato" for "outcome"
 ---
 
 <!-- translation-section: introduction -->
@@ -49,17 +47,17 @@ I punti mostrano una priorità relativa, non una quantità che Loomio assegnerà
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
-## Esempio: stabilire le priorità per una revisione annuale della strategia
+## Esempio: ripartire il fondo della flotta del club
 
-La cooperativa Oatmilk sta pianificando la revisione annuale della propria strategia. Chiede ai membri quali aree dovrebbero ricevere più tempo e attenzione. Ogni membro riceve dieci punti da distribuire tra cinque aree, mostrando le priorità relative e richiedendo al tempo stesso dei compromessi.
+L'All Hands Sailing Club dispone di 12.000 $ di fondi in eccedenza da reinvestire nel club per la stagione 2026–27. Ogni membro riceve sei punti da distribuire tra cinque priorità proposte dai membri, mostrando le priorità relative e richiedendo al tempo stesso dei compromessi.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Configura il sondaggio
 
-Descrivi la decisione e ciò che rappresentano i punti. Aggiungi opzioni di portata simile, poi imposta **Punti per persona**. In questo esempio, ogni elettore riceve dieci punti per indicare quanto tempo dedicare a ciascuna area strategica durante la revisione.
+Descrivi la decisione e ciò che rappresentano i punti. Aggiungi opzioni di portata simile, poi imposta **Punti per persona**. In questo esempio, ogni elettore riceve sei punti da distribuire tra cinque priorità della flotta del club.
 
-![](form.png)
+![Il modulo del sondaggio di Ripartizione che mostra cinque priorità del club e sei punti per persona](form.png)
 
 Un numero molto elevato di punti può creare una falsa precisione. Scegli un numero abbastanza grande da mostrare le differenze, ma abbastanza piccolo da richiedere dei compromessi. Chiarisci se è accettabile concentrare tutti i punti su una sola opzione.
 
@@ -69,9 +67,9 @@ Un numero molto elevato di punti può creare una falsa precisione. Scegli un num
 
 I partecipanti spostano i cursori per distribuire i propri punti. Puoi lasciare dei punti inutilizzati.
 
-![](voting.png)
+![Distribuzione di sei punti tra cinque opzioni tramite i cursori e aggiunta di un motivo del voto](voting.png)
 
-In questo esempio, l'elettore assegna tre punti alla **Partecipazione dei membri** e tre alla **Sostenibilità finanziaria**, due all'**Impatto ambientale** e due allo **Sviluppo del personale**, e nessuno a **Prodotti e servizi**. Assegnare zero punti a un'opzione non significa necessariamente che non abbia valore: l'elettore potrebbe semplicemente aver usato altrove i punti limitati a sua disposizione.
+In questo esempio, l'elettore assegna tre punti a **Borse di studio di vela per giovani e studenti delle superiori**, tre punti a **Manutenzione del motore fuoribordo del gommone di soccorso e radio VHF portatili**, e nessuno agli altri tre progetti. Assegnare zero punti a un'opzione non significa necessariamente che non abbia valore: l'elettore potrebbe semplicemente aver usato altrove i punti limitati a sua disposizione.
 
 <!-- translation-section: read-the-results -->
 
@@ -84,9 +82,9 @@ I risultati ordinano le opzioni in base al totale dei punti ricevuti. Mostrano a
 - **Significare**: la media tra gli elettori che hanno assegnato punti all'opzione; e
 - **Elettori**: quante persone hanno assegnato almeno un punto all'opzione.
 
-![](results.png)
+![Risultati del sondaggio di Ripartizione che mostrano percentuale di punti, punti totali, media ed elettori per ciascun progetto](results.png)
 
-In questo esempio, la **Sostenibilità finanziaria** riceve più punti, seguita dallo **Sviluppo del personale**. Ogni elettore ha assegnato punti alla sostenibilità finanziaria, mostrando un ampio accordo sulla necessità di dedicarle tempo durante la revisione.
+In questo esempio, **Manutenzione del motore fuoribordo del gommone di soccorso e radio VHF portatili** riceve il maggior numero di punti totali (14 punti da quattro elettori), seguita da vicino da **Borse di studio di vela per giovani e studenti delle superiori** (13 punti da cinque elettori). Confrontare i totali con il numero di elettori mostra sia un forte sostegno alla manutenzione della sicurezza sia un ampio supporto alle borse di studio per i giovani.
 
 Leggi i totali dei punti insieme al numero di elettori e ai motivi dei loro voti per distinguere le priorità condivise da molti dalle aree fortemente sostenute da un numero minore di persone.
 
@@ -94,6 +92,4 @@ Leggi i totali dei punti insieme al numero di elettori e ai motivi dei loro voti
 
 ## Condividi una conclusione
 
-Quando il sondaggio si chiude, condividi una conclusione. Poiché il sondaggio non assegna tempo o denaro automaticamente, spiega come verrà utilizzato il risultato. Consulta [Condividi una conclusione](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) per sapere come funzionano le conclusioni.
-
-![Una conclusione che stabilisce come suddividere il tempo durante la revisione della strategia](outcome.png)
+Quando il sondaggio si chiude, condividi una conclusione. Poiché il sondaggio non assegna tempo o denaro automaticamente, spiega come verrà utilizzato l'esito. Consulta [Condividi una conclusione](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) per sapere come funzionano le conclusioni.

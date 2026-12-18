@@ -18,8 +18,8 @@ class CreateSpamRulesTest < ActiveSupport::TestCase
     ENV['SPAM_REGEX'] = 'changed-after-import'
     assert_equal 'edited', connection.select_value('SELECT pattern FROM spam_rule_migration_test.spam_rules')
     migration.down
-    assert_nil connection.select_value("SELECT to_regclass('spam_rule_migration_test.spam_rules')")
-    assert_nil connection.select_value("SELECT to_regclass('spam_rule_migration_test.spam_rule_hits')")
+    assert_nil connection.select_value("SELECT to_regclass('spam_rule_migration_test.spam_rules')::text")
+    assert_nil connection.select_value("SELECT to_regclass('spam_rule_migration_test.spam_rule_hits')::text")
   ensure
     original.nil? ? ENV.delete('SPAM_REGEX') : ENV['SPAM_REGEX'] = original
     if connection

@@ -1,52 +1,52 @@
 ---
 title: Formattazione
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: 85c5b2e7452f362f
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: bc96fe2a603e53e7
-  attach-file: d879b277e29fe8af
-  remove-attachments: daf5fb1043be33cc
-  insert-image: 205d13e18b201225
-  insert-link: 65e75fb5cb2cec31
-  insert-emoji: 885b0df0644a23c1
-  headings: 8ea506cea9a1fde4
-  bold-italicize-strikethrough: 577a67bc04d574b4
-  list: a4aca6aa7445ee02
-  numbered-list: afdfab59a21ebacf
-  task-list: 3d974b494bdf67ba
-  colors: ce9bff7615667c72
-  align: ed2c96bb9370c471
-  embed-videos-and-webpages: b0c6fe7b5b9d7b5e
-  quote: 3b4d56eec7d5e045
-  code-block: dc05eef48d4695ff
-  divider: 689236d4e85fe135
-  add-table: 47cb69622db95c13
-  markdown: 8f8928dde61a5dc6
+  introduction: 33da7fc552441924
+  attach-file: 3bde36fac2d82b17
+  remove-attachments: bc3c197a74c8f2c8
+  insert-image: 5e99dd7c2f5bfee2
+  insert-link: e3dbc1ebf49eec36
+  insert-emoji: 5f5afaf113f205ef
+  headings: 847aa06661f88b27
+  bold-italicize-strikethrough: c54b18c773ca5bc6
+  list: f052ee47f9f5be27
+  numbered-list: 2c58b93571781195
+  task-list: 8d22e589760b92af
+  colors: 1e1a2bca52916ff1
+  align: 2dd18db2f6755a76
+  embed-videos-and-webpages: 6fadefd8d4d780c3
+  quote: 659c4ea5e7dc3eee
+  code-block: 8df6506819f175eb
+  divider: a3d46f13618df32b
+  add-table: a1808bc23e4771aa
+  markdown: 71f80d8da19687aa
   rich-text: aefab7a658d8f16a
   linking-to-threads-and-groups: 1dd972aff42d9818
 title_source: 29d4198e41d8221a
@@ -61,7 +61,7 @@ La barra di formattazione appare sotto il campo di testo quando avvii o modifich
 
 Passa il puntatore del mouse su un'icona per vederne il nome.
 
-![](thread_format_bar.png)
+![Barra degli strumenti di formattazione espansa sopra una bozza formattata di briefing per una regata velica con titoli, evidenziazione, elenco, citazione, tabella e un PDF allegato](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -69,15 +69,11 @@ Passa il puntatore del mouse su un'icona per vederne il nome.
 
 Seleziona l'icona della graffetta sotto il campo di testo per allegare file dal tuo dispositivo.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Rimuovi allegati
 
 Durante la modifica, seleziona **×** accanto al nome di un file per rimuoverlo.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -85,7 +81,7 @@ Durante la modifica, seleziona **×** accanto al nome di un file per rimuoverlo.
 
 Seleziona **Inserire un'immagine** per caricare un'immagine, oppure incollane una direttamente nell'editor. L'immagine appare nel testo della discussione, del sondaggio o del commento.
 
-![](format_insert_example.png)
+![Foto in linea di una barca a vela al crepuscolo inserita nell'editor della discussione](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -98,8 +94,6 @@ Puoi aggiungere un collegamento a qualsiasi pagina web o documento online:
 3. Incolla l'URL in **Inserisci collegamento** e seleziona **Applica**.
 
 Controlla le autorizzazioni di condivisione dei documenti esterni affinché i partecipanti possano aprirli. Se sotto il testo appare un'anteprima del collegamento, puoi rimuoverla.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -125,8 +119,6 @@ Un secondo passaggio ti permette di scegliere l'inizio della conversazione o del
 
 Seleziona l'icona della faccina per scegliere un'emoji.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Titoli
@@ -135,15 +127,11 @@ Usa **Rubrica 1**, **Rubrica 2** e **Rubrica 3** per strutturare discussioni lun
 
 I titoli `H1`–`H3` nel contesto di una conversazione appaiono direttamente nella barra laterale **Vai a**, e i commenti che includono un titolo `H1`–`H3` vengono aggiunti automaticamente a **Vai a** come collegamenti ai traguardi. Puoi anche collegarti direttamente a qualsiasi titolo in una conversazione o nella descrizione di un gruppo digitando **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Grassetto, corsivo e barrato
 
 Seleziona il testo e scegli grassetto, corsivo o barrato per mettere in risalto o barrare le parole.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -151,25 +139,19 @@ Seleziona il testo e scegli grassetto, corsivo o barrato per mettere in risalto 
 
 Usa **Elenco** per creare un elenco puntato.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## Elenco numerato
 
 Usa **Elenco numerato** per passaggi o elementi ordinati.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
-## Lista di compiti
+## Checklist
 
-Usa **Lista di compiti** per aggiungere caselle di spunta. Inserisci una @menzione mentre scrivi un compito per assegnarlo a un membro del gruppo, poi seleziona **Aggiungi scadenza** per impostare una data di scadenza e un promemoria.
+Usa **Checklist** per aggiungere caselle di spunta. Digita una @menzione all'interno di un elemento della checklist per assegnarlo a un membro del gruppo.
 
-![](format_tasks.png)
-
-Consulta [Assegna e monitora i compiti](/en/user_manual/discussions/tasks/) per maggiori dettagli.
+Consulta [Checklist](/en/user_manual/discussions/tasks) per maggiori dettagli.
 
 <!-- translation-section: colors -->
 
@@ -177,15 +159,11 @@ Consulta [Assegna e monitora i compiti](/en/user_manual/discussions/tasks/) per 
 
 Usa **Colori** per evidenziare il testo selezionato.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## Allineamento
 
 Allinea il testo a sinistra, al centro o a destra.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -196,7 +174,7 @@ Puoi incorporare video e pagine web supportati ovunque sia presente la barra di 
 1. Copia l'URL del video o della pagina web.
 2. Seleziona **Incorporare video**, incolla l'URL e seleziona **Applica**.
 
-![](format_embed.png)
+![Finestra di incorporamento con un URL di un video inserito sopra la barra di formattazione](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -209,15 +187,11 @@ Puoi incorporare video e pagine web supportati ovunque sia presente la barra di 
 
 Usa **Citazione** per separare una citazione dal resto del testo o attirare l'attenzione su un passaggio importante.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Blocco di codice
 
 Usa **Blocca codice** per mostrare codice o testo preformattato.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -225,15 +199,11 @@ Usa **Blocca codice** per mostrare codice o testo preformattato.
 
 Usa **Divisore** per inserire una linea orizzontale tra le sezioni.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## Aggiungere una tabella
 
 Inserisci una tabella e usa i relativi controlli per aggiungere o rimuovere righe e colonne.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 
@@ -241,9 +211,9 @@ Inserisci una tabella e usa i relativi controlli per aggiungere o rimuovere righ
 
 Seleziona **Modifica riduzione** per scrivere in Markdown.
 
-La conversione in Markdown conserva titoli, testo in grassetto e corsivo, elenchi, tabelle semplici, compiti spuntati, immagini, collegamenti e @menzioni. Video, audio e contenuti incorporati diventano collegamenti.
+La conversione in Markdown conserva titoli, testo in grassetto e corsivo, elenchi, tabelle semplici, checklist (`- [ ]`, `- [x]` e `- [-]`), immagini, collegamenti e @menzioni. Video, audio e contenuti incorporati diventano collegamenti.
 
-I colori del testo, le evidenziazioni, le sottolineature, l'allineamento e le disposizioni personalizzate delle tabelle potrebbero andare persi. Le date di scadenza e i promemoria dei compiti vengono rimossi; il ritorno al testo formattato crea nuovi compiti con lo stesso testo e lo stesso stato di spunta.
+I colori del testo, le evidenziazioni, le sottolineature, l'allineamento e le disposizioni personalizzate delle tabelle potrebbero andare persi.
 
 <!-- translation-section: rich-text -->
 

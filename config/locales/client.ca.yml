@@ -27,35 +27,23 @@ ca:
     newsletter_intro: T'agradaria saber sobre noves funcions, entrevistes amb clients, casos d'estudi i anuncis de l'equip de Loomio?
     intro: Aquesta part és fàcil — omple aquest formulari per començar la teva prova gratuïta
   tasks:
-    tasks: Tasques
-    your_tasks: Les teves tasques
-    permission_denied: No teniu permís per actualitzar aquesta tasca
-    due_date: Data de venciment
-    send_reminder: Envia un recordatori (si no s'ha fet)
-    no_reminder: Cap recordatori
-    on_due_date: En data de venciment
-    1_day_before: 1 dia abans
-    2_day_before: 2 dies abans
-    3_day_before: 3 dies abans
-    7_day_before: 7 dies abans
-    add_due_date: Afegeix una data de venciment
-    task_updated_done: Tasca marcada com a feta!
-    task_updated_not_done: Tasca marcada com a no feta
-    no_tasks_assigned: No hi ha cap tasca assignada
-    task_placeholder: Introdueix una tasca i {'@'}menciona algú per assignar-li-la
     status_todo: Per fer
     status_done: Fetes
-    due_any: Qualsevol data de venciment
-    due_overdue: Vençudes
-    due_next_7_days: Pròxims 7 dies
-    due_later: Més endavant
-    due_none: Sense data de venciment
     assigned_anyone: Qualsevol
     assigned_me: Assignades a mi
     search_members: Cerca membres
-    search_tasks: Cerca tasques
-    no_open_tasks: No tens cap tasca pendent.
-    no_matching_tasks: Cap tasca coincideix amb els teus filtres.
+    tasks: Llistes de comprovació
+    your_tasks: Les teves llistes de comprovació
+    permission_denied: No tens permís per actualitzar aquest element de la llista
+    status_dismissed: Descartades
+    search_tasks: Cerca llistes de comprovació
+    no_open_tasks: No tens cap element de llista obert
+    no_matching_tasks: Cap element de llista coincideix amb els teus filtres
+    no_tasks_assigned: No tens cap element de llista assignat
+    progress_label: "{done} de {total} completats"
+    task_placeholder: Afegeix un element ({'@'}menció per assignar, AAAA-MM-DD per a un recordatori)
+    set_reminder: Defineix un recordatori
+    reminder_date_tooltip: "S'enviarà un recordatori en aquesta data a totes les persones assignades"
   templates:
     template_gallery: Galeria de plantilles
     title_template: Plantilla %{title}
@@ -379,6 +367,7 @@ ca:
       import_json: Importa json
       save_as_template: Desa com a plantilla
       undo: Desfés
+      dismiss: Descarta
     formatting_help:
       label: Formatació
       title: Aprèn a escriure el text en format Markdown
@@ -875,6 +864,7 @@ ca:
       thread_locked: "%{actor} ha bloquejat el fil: %{title}"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
       new_moderator: "%{actor} t'ha fet moderador de %{title}"
+      task_due: 'Element de la llista pendent a: %{title}'
     without_title:
       unknown_sender: Reviseu el correu electrònic d'un remitent no reconegut
       group_announced: "%{actor} t'ha convidat a un grup"
@@ -914,6 +904,7 @@ ca:
       outcome_updated: "%{actor} ha actualitzat la conclusió"
       thread_locked: "%{actor} ha bloquejat el fil"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
+      task_due: Element de la llista pendent
     hints:
       poll_closing_soon: Ara és un bon moment per votar, canviar d'opinió o animar els altres a participar.
       poll_closing_soon_author: És possible que vulgueu recordar a la gent que voten o allargar el termini.
@@ -960,6 +951,7 @@ ca:
       thread_locked: "%{actor} ha bloquejat el fil: %{title}"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
       new_moderator: "%{actor} t'ha fet moderador de %{title}"
+      task_due: 'Recordatori de llista de tasques: %{title}'
   discussion_fork_actions:
     move: Mou
     moved: S'estan movent els comentaris, aquesta acció podria tardar uns minuts
@@ -1265,7 +1257,6 @@ ca:
     bullet_list: Llista
     number_list: Llista numerada
     check_list: Llista de verificació
-    task_list: Llista de tasques
     reset: Reinicia
     text_color: Color de la lletra
     background_color: Color del fons
@@ -1287,6 +1278,7 @@ ca:
     upload_failed: No s'ha pogut pujar
     confirm_discard: Esteu segur que voleu descartar els vostres canvis?
     discard_draft: Descartar l'esborrany
+    task_list: Llista de comprovació
   cover_photo_form:
     heading: Nova foto de portada
     upload_link: Penja una foto de portada nova
@@ -1408,6 +1400,10 @@ ca:
       leave_group: Abandona el grup
       deactivate_group: Desactiva el grup
       subscription_status: Estat de la subscipció
+      export_data_as_xlsx: Exporta totes les dades del grup com a XLSX
+      export_data_as_csv_zip: Exporta totes les dades del grup com a CSV (zip)
+      export_members_as_csv: Exporta els membres com a CSV
+      export_polls_as_csv: Exporta les enquestes com a CSV
     volume:
       loud: Envia un correu electrònic sempre que hi hagi activitat
       loud_aria_description: 'Heu configurat les notificacions d''aquest grup en volum alt. Rebreu correus electrònics sempre que que hi hagi activitat. '
@@ -1441,6 +1437,17 @@ ca:
     as_csv: Obre en un full de càlcul
     as_html: Obre en un navegador
     as_json: Hostatgeu aquest grup al vostre servidor
+    members_csv: Audita els membres del grup en un full de càlcul
+    members_csv_description: Envia per correu un sol CSV amb noms, correus, rols, càrrecs, estat de delegació i pesos del vot dels membres
+    polls_csv: Revisa les enquestes i decisions en un full de càlcul
+    polls_csv_description: Envia per correu un sol CSV amb les enquestes, recomptes de participació, configuració, conclusions i enllaços
+    as_xlsx: Obre totes les dades del grup en un sol llibre de càlcul
+    as_xlsx_description: Envia per correu un sol llibre XLSX (.xlsx) amb una pestanya per taula (grups, membresies, discussions, comentaris, enquestes, posicions i conclusions)
+    as_csv_zip: Obre totes les dades del grup com a fitxers CSV separats
+    as_csv_zip_description: Envia per correu un fitxer zip amb un CSV per taula, sense límits de longitud de cel·la
+    as_html_description: Envia per correu un arxiu HTML llegible de les discussions i enquestes del teu grup
+    as_json_description: Envia per correu una còpia de seguretat en JSON per traslladar el teu grup a un altre servidor de Loomio
+    manual_link_suffix: sobre com exportar les teves dades al manual d'usuari
   description_card:
     title: Descripció del grup
     placeholder: Els admins del grup poden utilitzar aquest camp per descriure el propòsit del grup, per informar-ne els membres.
@@ -2257,6 +2264,8 @@ ca:
     pct_of_vote_weight_cast: "% del pes del vot emès"
     pct_of_assigned_vote_weight: "% del pes del vot assignat"
     reuse_voting_options_and_settings: Les plantilles permeten a tothom del teu grup reutilitzar opcions de vot, explicacions i configuració. Revisa el contingut d'exemple abans de desar i tria la plantilla quan iniciïs una enquesta nova
+    export_xlsx: Exporta els resultats (XLSX)
+    export_csv: Exporta els resultats (CSV)
   poll_common_attachment_form:
     label: Adjunts
   poll_common_add_option:
@@ -3465,13 +3474,13 @@ ca:
     people: Persones
     recently_online: En línia fa poc
     recently_online_count: "{count} en línia fa poc"
-    your_tasks: Les teves tasques
     tasks_todo_count: "{count} per fer"
     bookmarks_saved_count: "{count} desats"
     search_people: Cerca persones
     direct_thread: Fil directe
     view_profile: Mostra el perfil
     no_people_found: No s'ha trobat ningú
+    your_tasks: Les teves llistes de comprovació
   group_settings_panel:
     subtitle: Opcions del grup
     group_administration: Administració del grup
@@ -3495,9 +3504,9 @@ ca:
     privacy_description: Controla qui pot veure el grup i com s'hi uneix la gent
     permissions_description: Tria què poden fer els membres i els admins en aquest grup
     features: Funcions
-    features_description: Activa o desactiva funcions opcionals del grup com Calendari i Tasques
     calendar_feature_description: Mostra el calendari del grup i els canals de calendari externs
-    tasks_feature_description: Mostra la pestanya de tasques del grup per fer el seguiment de les accions
+    features_description: Activa o desactiva funcions opcionals del grup com el Calendari i les Llistes de comprovació
+    tasks_feature_description: Mostra la pestanya de llistes de comprovació del grup per fer seguiment dels elements
   pagination:
     page_of: Pàgina {page} de {total}
     previous_page: Pàgina anterior

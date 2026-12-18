@@ -2,37 +2,37 @@
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: b0f7a3620a8a6cd4
   two-ways-to-begin: eae2eada1dac9eb8
-  notifications-in-loomio: 4176f45d74a68038
+  notifications-in-loomio: 7ad3b4aac2a77bdd
   catch-up: c186a670320f100f
-  choose-your-catch-up-schedule: a1c4c9907597a41b
+  choose-your-catch-up-schedule: 20e9e0192da5680f
   mark-a-catch-up-as-read: 3dce5db0813bc1ac
   group-and-thread-notification-settings: abffb8d8427eb18a
-  group-notification-settings: fc38bd625488d706
-  thread-notification-settings: eb8c543044cda1bc
+  group-notification-settings: 2471a99e44bbce37
+  thread-notification-settings: f6306fa7b3f6fb09
   email-delivery: 26303e32648b4a77
   enable-mobile-notifications-with-web-push: 5d334e8c75f843aa
-  turn-off-external-notifications: 57a515fa9377ed9a
+  turn-off-external-notifications: aa99842b0aa9336e
 title: 알림
 title_source: 788011833a5a0f22
 title_generated: 12ddd6ca69068faa
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,7 +74,7 @@ Loomio의 모든 소식을 한꺼번에 받고 싶다면 하루에 한 번 받�
 
 오른쪽 위의 종 아이콘을 선택해 Loomio에서 알림을 여세요. 아이콘의 숫자는 읽지 않은 알림 수를 나타냅니다.
 
-![](in_app_notifications.png)
+![상단 바의 종 아이콘에서 열린 알림 드롭다운](in_app_notifications.png)
 
 알림을 선택하면 관련 토론이나 투표가 열립니다.
 
@@ -100,8 +100,6 @@ Loomio의 모든 소식을 한꺼번에 받고 싶다면 하루에 한 번 받�
 
 활동 요약 이메일의 **구독 취소** 링크를 이용하면 로그인하지 않고도 활동 요약 이메일의 주기를 바꾸거나 수신을 중단할 수 있습니다. 전체 **알림 설정** 페이지를 열려면 Loomio에 로그인하세요.
 
-![사용자 메뉴의 알림 설정](sidebar_notification_settings.png)
-
 새 계정은 활동 요약을 매일 받도록 설정됩니다. 선택할 수 있는 주기는 다음과 같습니다.
 
 - **받지 않음**: 활동 요약 수신 중단
@@ -111,7 +109,7 @@ Loomio의 모든 소식을 한꺼번에 받고 싶다면 하루에 한 번 받�
 
 Loomio는 프로필에 설정된 시간대를 기준으로 아침에 활동 요약을 보냅니다.
 
-![활동 요약 주기 설정](digest_email_setting.png)
+![활동 요약 주기 드롭다운과 그룹별 이메일 설정이 표시된 알림 설정](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Loomio는 프로필에 설정된 시간대를 기준으로 아침에 활동 요�
 1. 그룹 페이지를 여세요.
 2. **설정**을 열고 **알림 설정**을 선택하세요.
 
-![그룹 페이지의 알림 설정](group_notifications.png)
-
 **활동 요약만**, **알림이 올 때**, **모든 활동** 중에서 선택하세요. 활동 요약을 **받지 않음**으로 설정한 경우 **활동 요약만** 대신 **이메일 알림 없음** 또는 **푸시 알림 없음**이 표시됩니다.
 
 모든 그룹에 같은 설정을 사용하려면 **모든 그룹에 적용**을 선택하세요.
@@ -153,8 +149,6 @@ Loomio는 프로필에 설정된 시간대를 기준으로 아침에 활동 요�
 개별 스레드의 알림 설정을 변경하려면 스레드 사이드바에서 알림 설정을 여세요.
 
 ![스레드의 알림 설정](thread_subscribe.png)
-
-![스레드 알림 설정](thread_notifications.png)
 
 스레드 알림 설정에서도 **활동 요약만**, **알림이 올 때**, **모든 활동** 중에서 선택할 수 있습니다. 해당 스레드에는 그룹 설정보다 스레드 설정이 우선 적용됩니다.
 
@@ -204,7 +198,3 @@ iPhone이나 iPad에서는 다음 단계를 따르세요.
 ## 외부 알림 끄기
 
 그룹 및 스레드 활동에 대한 이메일과 푸시 알림을 중단하려면 **사용자 설정 → 알림 설정**을 여세요. 활동 요약을 **받지 않음**으로 설정한 다음 **이메일 알림 없음**과 **푸시 알림 없음**을 선택하세요. Loomio를 열면 언제든지 알림과 활동을 계속 확인할 수 있습니다.
-
-![활동 요약을 받지 않음으로 설정](turn_off_all_emails_1.png)
-
-![그룹 소식 알림 끄기](turn_off_all_emails_2.png)

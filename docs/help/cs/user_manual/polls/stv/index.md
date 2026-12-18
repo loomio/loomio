@@ -2,40 +2,40 @@
 sections:
   introduction: 17b273381bad13de
   when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 2d475191d922803f
+  creating-an-stv-election: 235e7fd301c47d3e
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
-  how-voting-works: a7c4734c1c1fc12c
+  how-voting-works: fe80f797ed3a81cb
   how-counting-works: 794084f981b2cf3f
-  understanding-results: 8442813a9c097112
+  understanding-results: 1bc25e0f669fdaf0
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
-  round-by-round-details: c0ccc83e51dcaa1a
-  share-an-outcome: 6a02aed173b368b9
+  round-by-round-details: e56f85e9e615c724
+  share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
   introduction: fccd5d60d02ca853
   when-to-use-stv: 5dbe4ac4276ff9c7
-  creating-an-stv-election: 0d41249808bab513
+  creating-an-stv-election: 6d2b7956eb6bfdcc
   number-of-seats: 17d446713197e944
   counting-method: 8ba4f6f891cffa11
   quota-type: 5dc8661df2af3e49
-  how-voting-works: a29b7109fb1dac64
+  how-voting-works: 958007da0ac8b3de
   how-counting-works: 1928a198dd1e68ef
-  understanding-results: 9d289588cfd7c3f0
+  understanding-results: 070b3a5901444836
   method-and-quota: 6867c4581198656c
   elected-candidates: a11ed93bdd1828df
-  round-by-round-details: ebd508f302e65af3
-  share-an-outcome: fa5448c72fe460f1
+  round-by-round-details: b779afe6df64284d
+  share-an-outcome: '019b8953f28fece9'
   exporting-ballots: 1191fd0d360f5b4a
 title: Volby STV
 title_source: cd3e1a4cdc2456a6
 title_generated: 7cffd944f4d875de
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -64,9 +64,9 @@ Volby STV použij, když potřebuješ:
 
 Při zakládání ankety vyber jako typ ankety **Volby STV** a poté přidej kandidáty jako možnosti ankety. Anketu si můžeš přizpůsobit nastavením **počtu míst**, **metody sčítání** a **typu kvóty**.
 
-V tomto příkladu volí družstvo Oatmilk Cooperative tři osoby, které budou dohlížet na zkušební provoz vratných obalů. Formulář vysvětluje náplň role, uvádí pět kandidátů a používá skotskou metodu STV s Droopovou kvótou.
+V tomto příkladu volí klub All Hands Sailing Club tři členy výboru na dvouleté funkční období. Formulář vysvětluje náplň role, uvádí pět kandidátů a používá skotskou metodu STV s Droopovou kvótou.
 
-![](form.png)
+![Formulář pro volby STV zobrazující tři místa, skotskou metodu STV, Droopovu kvótu a pět kandidátů](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -111,9 +111,9 @@ Meekova metoda STV počítá kvótu bez zaokrouhlení, u Droopovy kvóty jako po
 
 ## Jak funguje hlasování
 
-V tomto příkladu volí družstvo Oatmilk Cooperative tři osoby, které budou dohlížet na zkušební provoz opakovaně použitelných obalů. Hlasující přetáhnou kandidáty nad čáru a seřadí je podle svých preferencí:
+V tomto příkladu volí klub All Hands Sailing Club tři členy do svého dobrovolnického výboru. Hlasující přetáhnou kandidáty nad čáru a seřadí je podle svých preferencí:
 
-![](stv-vote-in-progress.png)
+![Hlasovací lístek pro volby STV s kandidáty přetaženými nad čáru v pořadí preferencí](stv-vote-in-progress.png)
 
 - **Pořadí 1** = nejvíce preferovaný kandidát
 - **Pořadí 2** = druhá volba
@@ -148,9 +148,9 @@ Pokud má nejmenší počet hlasů více kandidátů, je vyřazen ten, který m�
 
 ## Jak rozumět výsledkům
 
-Po uzavření ankety se výsledky zobrazí v několika částech. V těchto volbách obsadí tři místa ve výboru Samira Patel, Alex Morgan a Morgan Price:
+Po uzavření ankety se výsledky zobrazí v několika částech. V těchto volbách obsadí tři místa ve výboru Mei-Ling Zhou, Priya Nair a Mateo Silva:
 
-![](stv-results-summary.png)
+![Přehled výsledků voleb STV zobrazující skotskou metodu STV, Droopovu kvótu a tři zvolené kandidáty](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -180,7 +180,7 @@ Někdy nelze shodu hlasů rozhodnout ani podle předchozích kol. Pokud shoda ne
 
 Rozbal **Podrobnosti jednotlivých kol** a zobraz si přenosy hlasů a vyřazení. Každý řádek představuje kandidáta a každý sloupec jedno kolo sčítání. Každé číslo udává počet hlasů, které kandidát měl na začátku daného kola:
 
-![](stv-results.png)
+![Rozbalená tabulka podrobností jednotlivých kol voleb STV zobrazující přenosy přebytků a vyřazovací kola](stv-results.png)
 
 Zelené zvýraznění ukazuje, kdy byl kandidát zvolen, červené ukazuje vyřazení a oranžové shodu hlasů.
 
@@ -189,8 +189,6 @@ Zelené zvýraznění ukazuje, kdy byl kandidát zvolen, červené ukazuje vyřa
 ## Sdílej závěr
 
 Po uzavření voleb sdílej závěr. Uveď jména zvolených osob a kdy začíná jejich funkční období. Jak závěry fungují, se dozvíš v části [Sdílej závěr](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Závěr se jmény zvolených členů výboru](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

@@ -1,18 +1,18 @@
 ---
 title: Fiókok egyesítése
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: f1e646495849e519
-  start-the-merge: fa94be8d055eb66f
+  start-the-merge: 024c1b610690fbb8
   verify-the-account-you-want-to-keep: c360272613b1c677
   what-happens-after-the-merge: 453d8571d1e0ef6e
 title_source: 3f284252b3814ab3
@@ -42,9 +42,6 @@ Mindkét fiókhoz és a megtartandó fiók e-mail-címéhez is hozzá kell férn
 1. Jelentkezz be a **megszüntetendő fiókba**.
 2. Nyisd meg az oldalsávot, és válaszd ki a nevedet a **Felhasználói beállítások** megnyitásához.
 3. Válaszd ki a **Fiókok egyesítése** lehetőséget.
-
-![A profil műveletei a Fiókok egyesítése lehetőség kiemelésével](merge_accounts_profile.png)
-
 4. Add meg a **megtartandó fiók** e-mail-címét, majd válaszd ki az **Ellenőrző e-mail küldése** lehetőséget. Az adatvédelem érdekében a Loomio mindig ugyanazt a visszaigazolást jeleníti meg, és kijelentkeztet. Ha valamelyik fiók ezt a címet használja, a Loomio elküldi rá az ellenőrző e-mailt.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

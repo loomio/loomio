@@ -1,34 +1,34 @@
 ---
 title: グループにLoomioを導入する
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 1745e7ca1c53efbf
   choose-one-useful-starting-point: cbe6ea952f91c0cf
-  prepare-the-group-before-inviting-people: 67773c02a1c21700
+  prepare-the-group-before-inviting-people: c68a6780b02c7e54
   decide-where-work-belongs: f0d7dd366b0d5ce1
   decide-how-your-group-decides: 749d01579290336b
   if-your-process-is-already-established: 3e43b2874880e431
   if-your-group-is-still-deciding: 1cfadf98d841ddc8
-  invite-people: 60f4eab62e048a82
-  help-everyone-participate-once: cadbfaebf692d83b
-  use-notifications-deliberately: efbd197d2b0373af
-  complete-the-first-process: 41babc6861ea0bd1
+  invite-people: 4e836f4b9e8a52a7
+  help-everyone-participate-once: e429267e22ad406c
+  use-notifications-deliberately: 8d3470aa5d358db3
+  complete-the-first-process: 8342ee5744e79479
 title_source: 4f1540fbaadc657b
 title_generated: 567392fdc8eed545
 ---
@@ -68,6 +68,8 @@ title_generated: 567392fdc8eed545
 - コメント、リアクション、投票を実際の決定に影響させずに試すことがメンバーの役に立つ場合は、練習用のディスカッションを作成します。
 
 プロフィールには自身の写真を、グループには組織のロゴを使います。これにより、誰からの招待なのか、メールがどの組織に関するものなのかを認識しやすくなります。
+
+![カバーイラスト、説明、分類用のタグ、固定された歓迎用スレッドが設定されたグループページ](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -129,7 +131,7 @@ Loomioでは、すべてのグループや決定に同じ手順を使う必要�
 
 ## 人を招待する
 
-次の内容を説明する短い個別のメッセージを添えて、[人を招待します](/en/user_manual/groups/inviting_people)。
+次の内容を説明する短い個別のメッセージを添えて、[人を招待します](/en/user_manual/groups/member_management#send-invitations-via-email)。
 
 - グループがLoomioを使う理由。
 - 最初に取り組んでほしいこと。
@@ -137,6 +139,8 @@ Loomioでは、すべてのグループや決定に同じ手順を使う必要�
 - どこで支援を受けられるか。
 
 手順を積極的に試す少人数から始めることも、最初から全員の参加が必要な場合にグループ全体を招待することもできます。どちらの場合も、空のグループに招待するのではなく、参加できるディスカッションを用意しておきます。
+
+![短い個別の歓迎メッセージを添えてグループに人を招待する画面](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -153,6 +157,8 @@ Loomioでは、すべてのグループや決定に同じ手順を使う必要�
 
 メンバーはパスワードを作成する必要がありません。[メールでサインイン](/en/user_manual/users/signing_in)できます。また、メールでの返信に対応しているディスカッションでは、スレッドを開き直さずにメールへ返信できます。
 
+![提案に投票し、短い理由を添えている画面](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## 目的に合わせて通知を使う
@@ -164,6 +170,8 @@ Loomioでは、すべてのグループや決定に同じ手順を使う必要�
 投票を集めるためだけにディスカッションとアンケートを一緒に作成する場合は、ディスカッションへの招待の直後にアンケートへの招待を送ることを避けます。通知せずにディスカッションを始めてアンケートから招待するか、[単独のアンケート](/en/user_manual/polls/intro_to_decisions#without-a-discussion)を実施します。
 
 メンバーに[未読の確認と通知の設定](/en/user_manual/users/email_settings)を案内します。特に、毎日Loomioを開く予定がない場合に役立ちます。
+
+![「未読の確認のみ」「通知時のみ」「すべてのアクティビティ」が表示されたグループの通知設定](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -178,5 +186,7 @@ Loomioでは、すべてのグループや決定に同じ手順を使う必要�
 5. 何が決まり、次に何をするのかを示す[結論](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome)を公開します。
 
 結論を示すことで一連の手順が完了し、メンバーが後から確認できる記録が残ります。その後、うまくいった点を尋ね、手順を調整して、次にLoomioで行う定期的な取り組みを選びます。
+
+![見直し日が設定され、提案の一連の手順を完了する公開された結論](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 ディスカッションから決定までの進行方法については、[意思決定](/guides/making-decisions/)を参照してください。会議や正式な投票の手順については、[よりよい会議](/guides/better-meetings/)と[年次総会と正式な決議](/guides/agms-and-resolutions/)を参照してください。

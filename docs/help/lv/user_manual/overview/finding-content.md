@@ -1,30 +1,30 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 2aa61222b49dbfa3
-  search: 91e261110ab6e594
-  search-tips: c6bef41e6ce4c592
+  search: 99b2d73426227ed5
+  search-tips: 313165181901d4e0
   filter-discussions: 1a4764387f292ba5
-  category-tags: 4d13e97f0a8ba872
+  category-tags: 8c7e103aaa1abdcc
   unread-discussions: d6ff4066f3d1ba2d
   polls-awaiting-your-vote: 8de9c5be711501bc
   bookmarks: 47fdfa87d425556b
 title: Satura atrašana
 title_source: 11acd4c6010fc176
 title_generated: de2439e3949a3d8d
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,11 +37,9 @@ Loomio piedāvā vairākus veidus, kā atrast diskusijas un lēmumus tavās grup
 
 ## Meklēšana
 
-![](search_button.png)
+Izvēlies ikonu **Meklēt** filtru joslā sadaļā **Visas grupas**, jebkuras grupas lapā vai personas profila lapā, lai meklētu uzreiz, nepametot lapu. Ieraksti vārdu vai frāzi — piemēram, **regate** —, lai sarakstā uzreiz redzētu izceltos rezultātus, un izvēlies **×** (vai nospied Escape), lai aizvērtu meklēšanu un atgrieztos pilnajā sarakstā.
 
-Izvēlies ikonu **Meklēt** filtru joslā sadaļā **Visas grupas**, jebkuras grupas lapā vai personas profila lapā, lai meklētu uzreiz, nepametot lapu. Ieraksti vārdu vai frāzi — piemēram, **pudele** —, lai sarakstā uzreiz redzētu izceltos rezultātus, un izvēlies **×** (vai nospied Escape), lai aizvērtu meklēšanu un atgrieztos pilnajā sarakstā.
-
-![](search_strategy.png)
+![Iekļautās meklēšanas rezultāti, kuros grupas pavedienos izceltas atbilstības vārdam regate](search_strategy.png)
 
 Meklēšana ņem vērā jau atvērto lapu un filtrus:
 
@@ -56,7 +54,7 @@ Meklējot sadaļā **Pavedieni** vai **Aktivitāte**, tiek atrasti diskusiju nos
 ### Meklēšanas padomi
 
 - Sāc ar vienu vai diviem konkrētiem vārdiem no nosaukuma vai satura.
-- Meklēšana atrod vārda sākumu, tāpēc daļējs vārds, piemēram, **pud**, var atrast vārdu **pudele**.
+- Meklēšana atrod vārda sākumu, tāpēc daļējs vārds, piemēram, **regat**, var atrast vārdu **regate**.
 - Meklēšana tiek galā ar nelielām pareizrakstības kļūdām, ja vaicājums atgriež maz rezultātu.
 - Apvieno meklēšanu ar filtriem **Apakšgrupas**, **Tiešie** vai **Birkas**, kas jau ir filtru joslā, vai izmanto satura veida izvēlni (**Viss saturs**, **Pavedieni**, **Komentāri**, **Aptaujas**, **Balsis**, **Secinājumi**), kas parādās meklēšanas laikā.
 - Pēc noklusējuma rezultāti tiek kārtoti, vispirms rādot **Jaunākie**. Izmanto kārtošanas izvēlni rezultātu apakšā, lai pārslēgtos uz **Labākā atbilstība** vai **Vecākie**.
@@ -73,7 +71,7 @@ Grupas lapā **Pavedieni** vari filtrēt pavedienus pēc bloķēšanas statusa, 
 
 Birkas grupē saistītas diskusijas, aptaujas, secinājumus un komentārus zem tavas grupas izvēlētiem nosaukumiem, piemēram, projekta, komandas vai darba jomas.
 
-![](tags.png)
+![Kategoriju birku filtra nolaižamais saraksts ar All Hands Sailing Club birkām](tags.png)
 
 Izvēlies birku sadaļā **Pavedieni**, **Aptaujas** vai **Uzdevumi**, lai redzētu vienumus ar šo birku. Diskusijā izvēlies birku sānjoslā, lai redzētu atbilstošos komentārus, aptaujas vai secinājumus kopā ar vienumiem, uz kuriem tie atbild.
 

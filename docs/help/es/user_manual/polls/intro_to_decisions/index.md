@@ -1,10 +1,10 @@
 ---
 title: Propuestas y sondeos
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 9cab586e878ed071
   find-the-right-help: c95e79227dbc5d01
@@ -27,14 +27,14 @@ generated:
   polls: 9739208cf5c628e4
   start-a-proposal-or-poll: d771346fa476332a
   choose-whether-to-use-a-discussion: cabdb10bbc402b1f
-  in-a-discussion: 4ce457c5fb48b365
-  without-a-discussion: 962a48b306c7040d
+  in-a-discussion: c583086a58f3571e
+  without-a-discussion: 2f008c09261f69bd
   what-happens-next: 8ba87a8ee3026e1f
   1-create-it: db3e1df57db0bf99
   2-voting-opens: 9d4661e3def17dea
   3-people-vote: aeb9ed32c256c0b0
   4-it-closes: '0003594393c001e8'
-  5-share-an-outcome: f8835547cd86ce92
+  5-share-an-outcome: 8a47f826044044af
 title_source: d45b4ba3cb7a27cb
 title_generated: 4d74778611cbdcd4
 ---
@@ -106,7 +106,7 @@ Inicia una encuesta independiente cuando la discusión ya haya tenido lugar en o
 
 Abre la discusión, desplázate hasta el área de respuestas, selecciona **Iniciar una votación** y elige una plantilla.
 
-![](process_run.png)
+![Panel de Iniciar una votación dentro de una discusión que muestra plantillas de propuestas y encuestas](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Abre la discusión, desplázate hasta el área de respuestas, selecciona **Inici
 
 Abre la pestaña **Sondeos** en la página del grupo, selecciona **Nuevo sondeo** y elige una plantilla.
 
-![](standalone_poll.png)
+![Pestaña Sondeos de All Hands Sailing Club destacando el botón Nuevo sondeo](standalone_poll.png)
 
 Si creas una discusión y una encuesta al mismo tiempo solo para realizar una votación, evita notificar a las personas dos veces. Inicia la discusión sin notificarles y usa la invitación a la encuesta, o inicia la encuesta sin una discusión.
 
@@ -156,12 +156,8 @@ La encuesta se cierra automáticamente a la hora de cierre, o un admin del hilo 
 
 ### 5. Comparte una conclusión
 
-Cuando se cierra la encuesta, Loomio pide a los admins del hilo que compartan una conclusión.
-
-![El aviso para introducir una conclusión después de que se cierre una propuesta](outcome_prompt.png)
-
-La conclusión indica qué se decidió y qué ocurrirá después. Aparece encima de los resultados, así que es lo primero que la gente lee. Cuando la publicas, puedes notificar a las personas. Reciben un correo electrónico con los resultados y la conclusión.
+Cuando se cierra la encuesta, Loomio pide a los admins del hilo que compartan una conclusión. La conclusión indica qué se decidió y qué ocurrirá después. Aparece encima de los resultados, así que es lo primero que la gente lee. Cuando la publicas, puedes notificar a las personas. Reciben un correo electrónico con los resultados y la conclusión.
 
 También puedes fijar una fecha con **Revisar fecha**. En esa fecha, Loomio te recuerda que revises la decisión.
 
-![Una conclusión publicada con una fecha de revisión](outcome_published.png)
+![Una conclusión publicada para el Winter Safety and Racing Protocol con una fecha de revisión](outcome_published.png)

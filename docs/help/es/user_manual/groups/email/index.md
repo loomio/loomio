@@ -1,27 +1,29 @@
 ---
 title: Dirección de correo electrónico
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: 8da932b13dad23f2
+  introduction: 2b8f069dd226c8e3
   preventing-unauthorized-emails: 07e114cd0911f70a
 title_source: f2488fd4ef4adbc6
 title_generated: 8bd6a0c76042ef57
+needs_review:
+  introduction: check the interface label "**Configuración **" for "**Settings**"
 ---
 
 <!-- translation-section: introduction -->
 
-# Envía un correo electrónico para iniciar un hilo en tu grupo
+# Dirección de correo electrónico del grupo
 
 Cada grupo de Loomio tiene su propia dirección de correo electrónico. Puedes enviar o reenviar un correo a esta dirección para iniciar un nuevo hilo en el grupo.
 
-Puedes encontrar la dirección de correo electrónico del grupo en **Configuración ** en la página del grupo:
+Puedes encontrar la dirección de correo electrónico del grupo en **Configuración** en la página del grupo:
 
 ![Ubicación de la dirección de correo electrónico en Configuración en la página del grupo](email_email_button.png)
 

@@ -1,10 +1,10 @@
 ---
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
   manage-the-template-list: 9a4957687be2b34d
@@ -14,10 +14,10 @@ sections:
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: b6c1eac9c9127ecb
-  how-templates-are-used: b23d20b88cd68894
-  choose-who-is-notified-by-default: cad30c6a4050aa21
-  template-settings: ae8bac614e8dd750
-  example-bottle-trial-review: a2e958345e6d929c
+  how-templates-are-used: 9bc3a90b9ae0072a
+  choose-who-is-notified-by-default: 647ca58409be326f
+  template-settings: 314ff4d7f14e1ba4
+  example-bottle-trial-review: fab15f590c0cc4d3
   create-a-template: 4ae93d67c0765dcb
   save-an-existing-discussion-as-a-template: e5fa56854f75bf38
   manage-the-template-list: aa5236dfca207b6c
@@ -28,11 +28,11 @@ generated:
 title: Plantilles de discussió
 title_source: 5ac608aa42806d13
 title_generated: bd4cd53a93086206
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Les plantilles van bé per als processos que el teu grup repeteix, com ara revis
 4. L'ajuda de la plantilla apareix a la part superior del formulari com a orientació.
 5. El membre edita el títol, el context, les etiquetes i la llista de persones convidades, i després tria **Inicia la discussió**.
 
-![](list.png)
+![Llista de plantilles de discussió del grup que mostra la plantilla Sol·licitud de finançament de regata](list.png)
 
 Canviar una plantilla només afecta les discussions iniciades després del canvi. Les discussions que ja s'han iniciat a partir de la plantilla conserven el contingut i la configuració.
 
@@ -70,7 +70,7 @@ La configuració **Convida** controla a qui convida per defecte el formulari de 
 
 Les plantilles integrades de Loomio, inclosa **Plantilla en blanc**, fan servir **Tothom del grup**. Si el teu grup no vol que cada discussió nova notifiqui a tots els membres, edita les plantilles que fa servir el grup i estableix **Convida** a **Cap**.
 
-![](use.png)
+![Formulari de discussió nova emplenat prèviament a partir de la plantilla Sol·licitud de finançament de regata](use.png)
 
 L'autor sempre pot canviar la llista de persones convidades abans d'iniciar la discussió. Pot treure'n el grup per no notificar a ningú, o afegir-hi persones concretes. Aquesta configuració només afecta les notificacions. Els membres del grup poden trobar i llegir la discussió al grup sigui quina sigui l'opció que triïs.
 
@@ -82,7 +82,7 @@ El grup només s'afegeix a la llista de persones convidades quan l'autor té per
 
 Els admins del grup poden editar una plantilla des del menú d'accions que hi ha al costat, a la llista de plantilles. El formulari té aquestes opcions de configuració:
 
-![](form.png)
+![Formulari de configuració de la plantilla de discussió per a Sol·licitud de finançament de regata](form.png)
 
 - **Títol de la plantilla**: el nom breu que es mostra a la llista de plantilles.
 - **Subtítol de plantilla**: una línia que explica quan cal fer servir la plantilla.
@@ -102,9 +102,9 @@ Fes servir un títol per defecte només quan hagi de continuar sent precís. Si 
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Exemple: revisió de la prova d'ampolles
+## Exemple: sol·licitud de finançament de regata
 
-Oatmilk Cooperative revisa la seva prova d'ampolles retornables després de cada cicle. La seva plantilla es diu "Revisió de la prova d'ampolles" i té un títol per defecte. Afegeix l'etiqueta "Prova d'ampolles". El context demana als membres que llegeixin l'informe setmanal i tinguin en compte les taxes de retorn, els registres de rentatge, els comentaris de les cafeteries i els costos de transport. Recomana un tempteig seguit d'un Consentiment.
+All Hands Sailing Club fa servir una plantilla estàndard cada vegada que una flota sol·licita finançament per a una regata. La seva plantilla es diu "Sol·licitud de finançament de regata" i té un títol per defecte. Afegeix l'etiqueta "Regates i finançament". El context inclou una taula de resum pressupostari i demana una comprovació de reserves per part de la tresoreria abans de votar. Recomana un tempteig seguit d'un Consentiment.
 
 Això funciona com a plantilla perquè la finalitat i les dades es mantenen iguals a cada cicle. Només canvien les observacions i les decisions.
 

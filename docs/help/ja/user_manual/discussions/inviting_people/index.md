@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: c191191d674f8982
-  open-invite-people: 9a6274e2067b420f
-  choose-an-audience: c1c96ba07fbc4d79
-  check-your-recipients: 16a40ef41fac3ef5
+  open-invite-people: c6d9c6718c117e86
+  choose-an-audience: a77d30089625ea9f
+  check-your-recipients: 2137b31cfe9b6b52
   invite-by-name-or-email: d4e59ce8857c92eb
   guest-access: 3c8f09aee45408df
   send-invitations-and-notifications: edd20a6f9c771d47
@@ -21,9 +21,9 @@ title: メンバーの招待
 title_source: b926eb8921d85971
 title_generated: de2ef3d27ecab0cd
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -38,8 +38,6 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ## メンバーを招待する画面を開く
 
 スレッドの右側のサイドバーで**メンバーを招待する**を選択すると、**スレッドメンバーを管理する**画面が開きます。
-
-![スレッドのサイドバーにある「メンバーを招待する」](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 別のグループを選択すると、そのメンバーをこのディスカッションに招待できます。ディスカッションが属するグループのメンバーではない人は、ゲストとして参加します。グループに参加したり、そのグループのほかの非公開ディスカッションを閲覧したりすることなく、このスレッドを閲覧して参加できます。
 
-例えば、サブグループの**Bottle Trial Board**は、親グループの**Oatmilk Cooperative**を招待して、ボトルの試験について話し合うことができます。委員会に所属していない協同組合のメンバーは、そのスレッドに限りゲストとして参加します。
+例えば、サブグループの**Committee**は、親グループの**All Hands Sailing Club**を招待して、冬季の安全手順を確認してもらうことができます。委員会に所属していないクラブのメンバーは、そのスレッドに限りゲストとして参加します。
 
-![Bottle Trial Boardのディスカッションへの招待先として親グループのOatmilk Cooperativeを選択し、送信先の人数と全員に計画の確認を依頼するメッセージが表示された画面](thread_invite_parent_group.png)
+![Committeeのディスカッションへの招待先として親グループのAll Hands Sailing Clubを選択し、送信先の人数と招待メッセージが表示された画面](thread_invite_parent_group.png)
 
 ### 代理投票者を招待する
 
@@ -80,7 +78,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 グループやチャンネルを選択したら、入力欄の下にある送信先の人数を確認します。グループ名を選択して個人の一覧を展開し、今回の招待から除外したい人の横にある**×**を選択します。この操作でグループから削除されたり、すでに持っているアクセス権が失われたりすることはありません。
 
-![親グループの招待先を展開するとSamira PatelとAlex Morganが表示され、それぞれの名前の横に削除ボタンがある画面](thread_invite_expand.png)
+![親グループの招待先をクラブの個人メンバーに展開し、それぞれの名前の横に削除ボタンがある画面](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

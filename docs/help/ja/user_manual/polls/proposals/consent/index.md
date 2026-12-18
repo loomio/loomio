@@ -1,26 +1,26 @@
 ---
 title: 同意
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consent/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4e4e6223d15fa74f
   when-to-use-consent: 32ea681182001a9a
-  example-start-a-bottle-trial: abc3b93cccfe2471
-  set-up-the-proposal: 99fe028ed43b44c2
-  vote: 496a824e20def5e2
-  read-the-results: 710fb80144e56ea9
-  share-an-outcome: 8f8b3f701dc4f516
+  example-start-a-bottle-trial: f117c2e3dc799782
+  set-up-the-proposal: 8c5aaef46c542d3f
+  vote: 01653ea4b54441a9
+  read-the-results: 939a7820431d09bc
+  share-an-outcome: 399e0479279e90fc
 generated:
   introduction: 383ff74a8085f29d
   when-to-use-consent: 6b8e61a43a989d98
-  example-start-a-bottle-trial: e14127c6eaca93f3
-  set-up-the-proposal: 243343273e4ce02d
-  vote: 3ce7493644b630cd
-  read-the-results: 9a42cf29c0be64e4
-  share-an-outcome: de7150845cf55efc
+  example-start-a-bottle-trial: 06aeadefa855fbdd
+  set-up-the-proposal: f3bf478b9345f7ae
+  vote: 6b2ca4897c231f6e
+  read-the-results: 8e729ed0a8c0bac0
+  share-an-outcome: f227539c0e2b8852
 title_source: d37e0cd00f18a366
 title_generated: 905819e2e3a059a0
 ---
@@ -43,9 +43,9 @@ title_generated: 905819e2e3a059a0
 
 <!-- translation-section: example-start-a-bottle-trial -->
 
-## 例：回収・再利用できるボトルの試験導入を始める
+## 例：冬季安全プロトコルを導入する
 
-Oatmilk Cooperativeは、来月から6週間、回収・再利用できるボトルを試験導入することを提案しています。試験導入は範囲を限定し、見直しも予定しているため、グループは安全に試せるかどうかを確認します。
+All Hands Sailing Clubは、5月から9月のシーズンに向けて冬季安全・レースプロトコルを導入することを提案しています。このプロトコルは期間が限定されており、冬季終了後の見直しも含まれているため、グループは試すうえで十分に安全かどうかを確認します。
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Oatmilk Cooperativeは、来月から6週間、回収・再利用できるボト
 
 提案する行動、その範囲や制限、安全対策、見直しの時点を説明してください。**同意**と**異議**の意味を明確にし、懸念を理解して対処できるように、異議には理由を必須にしてください。
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## 投票する
 
 参加者は、提案が自分の最も望む計画ではなくても、試すうえで十分に安全だと考える場合は**同意**を選択します。重大なリスクや害を具体的に説明できる場合は**異議**を選択します。
 
-![](../proposal_consent_voting.png)
+![2026年冬季安全・レースプロトコルの導入に関する同意の投票フォーム](../proposal_consent_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Oatmilk Cooperativeは、来月から6週間、回収・再利用できるボト
 
 グラフで異議の有無を確認できますが、グループはその理由を検討する必要があります。有効な異議には、提案の修正、安全対策の追加、範囲の変更、または実行しないという決定によって対処してください。
 
-![](../proposal_consent_results.png)
+![RIBスキッパーの確保に関する異議とその解決方法を示す同意の結果](../proposal_consent_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## 結論を共有する
 
 提案を締め切ったら、結論を共有してください。合意した行動、異議をどのように解決したか、担当者、グループで見直す時期を記録してください。結論の仕組みについては、[結論を共有する](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome)を参照してください。
-
-![異議の解決内容、開始日、見直しの時点を記録した結論](outcome.png)

@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 457409a334f5ee67
+  introduction: d339c5c11336f2b2
   contacting-someone-via-a-direct-discussion: 8334ea8c9144432e
 title: Přímé diskuse
 title_source: ccfab058f1f7c146
 title_generated: 5c24ddcb21fe23ef
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ Do pole **Pozvat** přidej lidi nebo e-mailové adresy a urči tak, kdo může v
 
 Přímé diskuse podporují stejné komentáře, ankety a nástroje pro formátování jako skupinové diskuse. Hodí se pro soukromé rozhovory nebo koncepty, když není potřeba podskupina.
 
-![Formulář přímé diskuse bez vybrané skupiny a se Samirou Patel v poli Pozvat](direct-discussion-example.png)
+![Formulář přímé diskuse bez vybrané skupiny a s Ryanem Tanem v poli Pozvat](direct-discussion-example.png)
 
 Otevři **Všechny skupiny** a v části **Vlákna** vyber **Přímé** (nebo vyber počet přímých vláken na kartě **Vlákna**). Zobrazí se tvoje přímé diskuse. Odtud vyber **Nové vlákno** a zahaj přímou diskusi. Můžeš také ve **Všech skupinách** otevřít **Lidé** a vedle něčího jména vybrat **Přímé vlákno**.
 

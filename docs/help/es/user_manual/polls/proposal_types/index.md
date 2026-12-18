@@ -1,12 +1,12 @@
 ---
 title: Sondeos
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 39b9d52950c9b199
+  introduction: b384a571c2258610
   simple-poll: 2303cd18531e4339
   score-poll: 5de95832da0518de
   dot-vote: 3b9b76b9e4efc2f1
@@ -30,6 +30,8 @@ title_generated: 6eed20f0398371bb
 # Encuestas
 
 Las encuestas recogen selecciones, puntuaciones, repartos de puntos, órdenes de preferencia, disponibilidad o votos electorales. Elige el método de votación según lo que los participantes necesiten expresar y cómo quieras utilizar el resultado. Utiliza una [propuesta](/en/user_manual/polls/proposals/) cuando las personas necesiten responder a una declaración o a un curso de acción.
+
+![La pestaña Encuestas del selector de plantillas que muestra Elegir, Puntuar, Repartir, Ordenar, Encuesta de horario, Evento y Elección STV](poll_templates_list.png)
 
 | Qué quieres hacer | Método | Cómo funciona el resultado |
 | --- | --- | --- |

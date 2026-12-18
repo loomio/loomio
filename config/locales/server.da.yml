@@ -432,14 +432,6 @@ da:
     reset_email_timeframe: Vent venligst i op til 5 minutter på at emailen kommer. Hvis den ikke kommer, så kontroller din spam folder.
     length_restriction: Adgangskode skal være mindst 8 tegn.
     forbidden_passwords: Almindelige adgangskoder så som "password" er forbudt for at sikre dun konto.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Opgavepåmindelse: %{name}'
-      greeting: 'Hej %{name}, følgende opgave skal betales %{due}:'
-      view_task: Vis på %{site_name}
-      update_or_comment: Hvis du allerede har fuldført denne opgave, skal du sætte kryds ved den. Hvis det ikke er komplet, bedes du dele en statusopdatering.
-      due_today: i dag
-      due_in_count_days: om %{count} dage
   group_mailer:
     resend: 'PÅMINDELSE: %{member} venter på, at du bliver medlem af %{group_name}'
     destroy_warning:

@@ -1,23 +1,23 @@
 ---
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: ccac864ed34f7cf0
+  introduction: 2d76e1913ffbbb14
   preventing-unauthorized-emails: b49c136bf9b5cf6c
 title: E-posti aadress
 title_source: f2488fd4ef4adbc6
 title_generated: bf2dd48f56ee7bd3
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
-# Saada e-kiri, et alustada oma grupis uut lõime
+# Grupi e-posti aadress
 
 Igal Loomio grupil on oma e-posti aadress. Saad sellele aadressile e-kirja saata või edastada, et alustada grupis uut lõime.
 

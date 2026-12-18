@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 4bc04ec0509e3387
   set-members-vote-weights: 5709a540b351900f
-  use-weighted-voting-in-a-poll: 570f5ee0809a6d1d
-  results: 2d600904452d2e3d
+  use-weighted-voting-in-a-poll: 8cb50d7913cbb0f6
+  results: 838a096b04697f10
 title: Взвешенное голосование
 title_source: 0b971991dfcacbab
 title_generated: 31d4244de3485bc4
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,8 +55,6 @@ translated:
 
 Чтобы изменить вес голоса одного голосующего, выберите **Управление избирателями**, затем выберите вес голоса рядом с его именем. Чтобы изменить вес голосов всех голосующих, выберите **Установить все веса голосов**. Вы можете скопировать вес голоса каждого участника из группы или установить одинаковое значение для всех. Голосующие, которые не являются участниками группы, получают вес голоса `1`.
 
-![Кнопка «Управление избирателями» в опросе](poll-manage-voters.png)
-
 ![Голосующие в опросе с индивидуальными весами голосов](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -74,7 +72,7 @@ translated:
 
 Вес голосов также учитывается при расчёте [кворума](/en/user_manual/polls/quorum) и [требуемой доли голосов](/en/user_manual/polls/vote_share_requirements).
 
-В примере ниже Джейми голосует **Согласен** с весом голоса `2`. Три человека голосуют **Не согласен** с весами голосов `1`, `0` и `0`. Два человека с весами голосов `2` и `1` ещё не проголосовали.
+В примере ниже Матео голосует **Согласен** с весом голоса `2`. Три человека голосуют **Не согласен** с весами голосов `1`, `0` и `0`. Два человека с весами голосов `2` и `1` ещё не проголосовали.
 
 Вариант «Согласен» получил один из четырёх поданных голосов, но две трети суммарного веса поданных голосов. Проголосовали люди, на которых приходится половина общего веса голосов имеющих право голосовать, поэтому кворум в 60 процентов не достигнут.
 

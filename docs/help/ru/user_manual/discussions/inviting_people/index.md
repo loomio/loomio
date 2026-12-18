@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: bfe9f60da7a6977a
-  open-invite-people: 7f4b1442e9d56968
-  choose-an-audience: 5dd0f549d03def2b
-  check-your-recipients: 48723608168476d1
+  open-invite-people: 38e5224dee847478
+  choose-an-audience: ffe25bdd88197b31
+  check-your-recipients: 6f019de774d5d7ac
   invite-by-name-or-email: d30b020e0d971acd
   guest-access: 11d74b26fe5dce3f
   send-invitations-and-notifications: 2bb666f471f96777
@@ -21,9 +21,9 @@ title: Приглашение людей
 title_source: b926eb8921d85971
 title_generated: 74f19aba73e43553
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -38,8 +38,6 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ## Откройте приглашение людей
 
 Выберите **Пригласите людей** на правой боковой панели ветки, чтобы открыть **Управление участниками потока**.
-
-![Приглашение людей на боковой панели ветки](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 При выборе другой группы её участники получают приглашение в это обсуждение. Все, кто не состоит в группе, к которой относится обсуждение, добавляются как гости: они могут читать эту ветку и участвовать в ней, не вступая в группу и не получая доступа к другим её закрытым обсуждениям.
 
-Например, подгруппа **Bottle Trial Board** может пригласить свою родительскую группу **Oatmilk Cooperative** для обсуждения испытания бутылок. Участники кооператива, не входящие в совет, присоединяются как гости только к этой ветке.
+Например, подгруппа **Committee** может пригласить свою родительскую группу **All Hands Sailing Club**, чтобы ознакомиться с зимним протоколом безопасности. Участники клуба, не входящие в комитет, присоединяются как гости только к этой ветке.
 
-![Родительская группа Oatmilk Cooperative выбрана для приглашения в обсуждение Bottle Trial Board; показаны количество получателей и сообщение с просьбой ко всем ознакомиться с планом](thread_invite_parent_group.png)
+![Родительская группа All Hands Sailing Club выбрана для приглашения в обсуждение Committee; показаны количество получателей и текст приглашения](thread_invite_parent_group.png)
 
 ### Пригласите делегатов
 
@@ -80,7 +78,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 После выбора группы или канала проверьте количество получателей под полем. Нажмите на название группы, чтобы развернуть список отдельных людей, затем нажмите **×** рядом с каждым, кого вы не хотите включать в это приглашение. Это не удаляет их из группы и не лишает уже имеющегося доступа.
 
-![Список получателей из родительской группы развёрнут: Samira Patel и Alex Morgan, рядом с каждым именем есть кнопка удаления](thread_invite_expand.png)
+![Список получателей из родительской группы развёрнут в список отдельных участников клуба, рядом с каждым именем есть кнопка удаления](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

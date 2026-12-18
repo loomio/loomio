@@ -1,39 +1,38 @@
 ---
 title: Loomio in deiner Gruppe einführen
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 1fcf736398927e75
   choose-one-useful-starting-point: 848e42f932530e0b
-  prepare-the-group-before-inviting-people: 445b2dbf3d6efa14
+  prepare-the-group-before-inviting-people: f2e413b23b095649
   decide-where-work-belongs: 96494ff016af40b1
   decide-how-your-group-decides: 67afb4110d8ed910
   if-your-process-is-already-established: 19b0370629ba73e6
   if-your-group-is-still-deciding: 1d3257c834ee4943
-  invite-people: 6882b9ba0b3dce7b
-  help-everyone-participate-once: d908535d4e3d9bf0
-  use-notifications-deliberately: c196af615961ca10
-  complete-the-first-process: f3f1ce6ac98dc9ec
+  invite-people: c506c70f81e93c35
+  help-everyone-participate-once: 58c122f5cde2f75d
+  use-notifications-deliberately: 2c4d41519a2aa9e1
+  complete-the-first-process: 0f6ae5c280aaf13a
 title_source: 4f1540fbaadc657b
 title_generated: 57bbd8a2cabe6f1e
 needs_review:
   if-your-process-is-already-established: use "Konsent" instead of "Zustimmung" for "consent"
-  use-notifications-deliberately: use "Stimme" instead of "Abstimmung" for "vote"
 ---
 
 <!-- translation-section: introduction -->
@@ -71,6 +70,8 @@ Sorge dafür, dass Menschen einen nützlichen Ort vorfinden, an dem sie sich zur
 - erstelle eine Übungsdiskussion, wenn es Mitgliedern hilft, Kommentare, Reaktionen und das Abstimmen ohne Folgen auszuprobieren.
 
 Verwende dein eigenes Foto in deinem Profil und das Logo der Organisation für die Gruppe. So erkennen Menschen leichter, wer sie eingeladen hat und um welche Organisation es in einer E-Mail geht.
+
+![Eine vorbereitete Gruppenseite mit Titelillustration, Beschreibung, Kategorie-Schlagwörtern und einem angepinnten Begrüßungs-Thread](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -132,7 +133,7 @@ Wenn die Gruppe noch nicht bereit ist, alle Regeln festzulegen, vereinbare ein v
 
 ## Lade Menschen ein
 
-[Lade Menschen ein](/en/user_manual/groups/inviting_people), mit einer kurzen persönlichen Nachricht, die erklärt:
+[Lade Menschen ein](/en/user_manual/groups/member_management#send-invitations-via-email), mit einer kurzen persönlichen Nachricht, die erklärt:
 
 - warum die Gruppe Loomio nutzt;
 - was sie als Erstes tun sollen;
@@ -140,6 +141,8 @@ Wenn die Gruppe noch nicht bereit ist, alle Regeln festzulegen, vereinbare ein v
 - wo sie Hilfe bekommen können.
 
 Du kannst mit einer kleinen Gruppe von Menschen beginnen, die das Verfahren aktiv ausprobieren, oder die ganze Gruppe einladen, wenn alle von Anfang an teilnehmen müssen. Bereite in beiden Fällen eine Diskussion vor, statt Menschen in eine leere Gruppe einzuladen.
+
+![Menschen mit einer kurzen persönlichen Begrüßungsnachricht in eine Gruppe einladen](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -156,6 +159,8 @@ Bitte die Menschen:
 
 Mitglieder müssen kein Passwort erstellen. Sie können sich [per E-Mail anmelden](/en/user_manual/users/signing_in) und auf Diskussions-E-Mails antworten, die diese Funktion unterstützen, ohne zuerst zum Thread zurückzukehren.
 
+![Über einen Vorschlag abstimmen und eine kurze Begründung hinzufügen](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Nutze Benachrichtigungen gezielt
@@ -167,6 +172,8 @@ Wenn du eine Diskussion startest, benachrichtige die Menschen, deren Beiträge i
 Wenn du eine Diskussion und eine Abstimmung zusammen erstellst, nur um Stimmen zu erfassen, vermeide es, eine Einladung zur Diskussion und unmittelbar danach eine Einladung zur Abstimmung zu senden. Starte entweder die Diskussion ohne Benachrichtigung und lade die Menschen über die Abstimmung ein, oder führe eine [eigenständige Abstimmung](/en/user_manual/polls/intro_to_decisions#without-a-discussion) durch.
 
 Zeige den Mitgliedern die [Einstellungen für Zusammenfassungen und Benachrichtigungen](/en/user_manual/users/email_settings), besonders wenn sie Loomio voraussichtlich nicht jeden Tag besuchen.
+
+![Gruppen-Benachrichtigungseinstellungen mit Nur Zusammenfassungen, Bei Benachrichtigung und Alle Aktivitäten](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -181,5 +188,7 @@ Ein erster Prozess sollte den vollständigen Ablauf zeigen:
 5. Veröffentliche ein [Fazit](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), das festhält, was entschieden wurde und was als Nächstes passiert.
 
 Das Fazit schließt den Prozess ab und dokumentiert die Entscheidung, sodass Mitglieder später darauf zurückgreifen können. Frage anschließend, was funktioniert hat, passe das Verfahren an und wähle die nächste wiederkehrende Aufgabe, die du in Loomio bearbeiten möchtest.
+
+![Ein veröffentlichtes Fazit, das einen Vorschlag mit einem Überprüfungsdatum abschließt](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 Einen moderierten Ablauf von der Diskussion bis zur Entscheidung findest du unter [Entscheidungen treffen](/guides/making-decisions/). Abläufe für Treffen und formelle Abstimmungen findest du unter [Bessere Treffen](/guides/better-meetings/) und [Jahreshauptversammlungen und formelle Beschlüsse](/guides/agms-and-resolutions/).

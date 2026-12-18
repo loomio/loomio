@@ -1,10 +1,10 @@
 ---
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
   manage-the-template-list: 9a4957687be2b34d
@@ -14,10 +14,10 @@ sections:
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 5f9739cdeb0d681b
-  how-templates-are-used: f2bb0cdd3bf44fa1
-  choose-who-is-notified-by-default: cb1e124986d00ed2
-  template-settings: 4004759ce216c2a8
-  example-bottle-trial-review: 01d2d2d1815e3cf5
+  how-templates-are-used: ed2c5e8f33188fe5
+  choose-who-is-notified-by-default: c18c48871eb80a87
+  template-settings: 0fade795c0e90bd9
+  example-bottle-trial-review: 82ec1c4a8e8e4acb
   create-a-template: 554212d0887aac44
   save-an-existing-discussion-as-a-template: e99ab551de3073fa
   manage-the-template-list: e2fa267787ffa4d5
@@ -28,11 +28,11 @@ generated:
 title: Diskusiju veidnes
 title_source: 5ac608aa42806d13
 title_generated: f33b959bd0e39b7e
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Veidnes labi noder procesiem, kurus tava grupa atkārto, piemēram, projektu pā
 4. Veidlapas augšpusē kā vadlīnijas parādās veidnes palīdzības teksts.
 5. Dalībnieks rediģē nosaukumu, kontekstu, birkas un uzaicināto sarakstu, tad izvēlas **Sākt diskusiju**.
 
-![](list.png)
+![Grupas diskusiju veidņu saraksts, kurā redzama regates finansējuma pieprasījuma veidne](list.png)
 
 Veidnes mainīšana ietekmē tikai tās diskusijas, kas tiek sāktas pēc izmaiņām. Diskusijas, kas no tās jau ir sāktas, saglabā savu saturu un iestatījumus.
 
@@ -70,7 +70,7 @@ Iestatījums **Uzaicināt** nosaka, ko jaunas diskusijas veidlapa uzaicina pēc 
 
 Loomio iebūvētajās veidnēs, tostarp **Tukša veidne**, tiek izmantots variants **Visi grupā**. Ja tava grupa nevēlas, lai katra jauna diskusija nosūtītu paziņojumu visiem dalībniekiem, rediģē grupas izmantotās veidnes un iestati **Uzaicināt** uz **Nav**.
 
-![](use.png)
+![Jaunas diskusijas veidlapa, kas iepriekš aizpildīta no regates finansējuma pieprasījuma veidnes](use.png)
 
 Autors vienmēr var mainīt uzaicināto sarakstu pirms diskusijas sākšanas. Viņš var noņemt grupu, lai nevienam nepaziņotu, vai tā vietā pievienot konkrētus cilvēkus. Šis iestatījums ietekmē tikai paziņojumus. Grupas dalībnieki joprojām var atrast un lasīt diskusiju grupā neatkarīgi no izvēlētā varianta.
 
@@ -82,7 +82,7 @@ Grupa tiek pievienota uzaicināto sarakstam tikai tad, ja autoram ir atļauts pa
 
 Grupas administratori var rediģēt veidni, izmantojot darbību izvēlni blakus tai veidņu sarakstā. Veidlapā ir šādi iestatījumi:
 
-![](form.png)
+![Diskusijas veidnes iestatījumu veidlapa regates finansējuma pieprasījumam](form.png)
 
 - **Veidnes nosaukums**: īss nosaukums, kas tiek rādīts veidņu sarakstā.
 - **Veidnes apakšvirsraksts**: viena rinda, kas paskaidro, kad izmantot šo veidni.
@@ -102,9 +102,9 @@ Izmanto noklusējuma nosaukumu tikai tad, ja tas vienmēr būs precīzs. Pretēj
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Piemērs: pudeļu izmēģinājuma pārskats
+## Piemērs: regates finansējuma pieprasījums
 
-Oatmilk Cooperative pēc katra cikla pārskata savu atkārtoti lietojamo pudeļu izmēģinājumu. Tā veidnes nosaukums ir "Pudeļu izmēģinājuma pārskats", un tai ir noklusējuma nosaukums. Tā pievieno birku "Pudeļu izmēģinājums". Tās konteksts aicina dalībniekus izlasīt iknedēļas pārskatu un izvērtēt atgriešanas rādītājus, mazgāšanas ierakstus, kafejnīcu atsauksmes un transporta izmaksas. Tā iesaka noskaņojuma pārbaudi, kam seko Piekrišana.
+All Hands Sailing Club izmanto standarta veidni ikreiz, kad flote pieprasa regates finansējumu. Tā veidnes nosaukums ir "Regates finansējuma pieprasījums", un tai ir noklusējuma nosaukums. Tā pievieno birku "Regate un finansējums". Tās kontekstā ir iekļauta budžeta kopsavilkuma tabula un lūgums kasierim pirms balsošanas pārbaudīt rezerves. Tā iesaka noskaņojuma pārbaudi, kam seko Piekrišana.
 
 Tas labi darbojas kā veidne, jo mērķis un pierādījumi katrā ciklā paliek nemainīgi. Mainās tikai novērojumi un lēmumi.
 

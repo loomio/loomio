@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 4526320029ca0268
-  save-a-bookmark: 3855beff6126a218
-  view-your-bookmarks: 36d441a4ada6425f
+  save-a-bookmark: ce63e187b8cae1a1
+  view-your-bookmarks: 23a3dde1be726288
   remove-a-bookmark: 5e66cedf4b86c3fa
 generated:
   introduction: a55f67defd0b1791
-  save-a-bookmark: 790775847e858d23
-  view-your-bookmarks: 41903eadf837bee5
+  save-a-bookmark: 73745f5965940af1
+  view-your-bookmarks: 987fd2aa7015fb63
   remove-a-bookmark: f8032d8a145d3340
 title: Adreces d'interès
 title_source: 96316f0f6404dbe1
 title_generated: 49fe7b282fe51288
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Pots desar com a adreces d'interès:
 
 Obre el menú d'accions de l'element i tria **Desa el marcador**. El menú d'accions se sol mostrar amb tres punts. Per a una discussió, fes servir el menú d'accions que hi ha a prop del títol de la discussió; per a un comentari, vot, proposta, enquesta o conclusió, fes servir el menú del mateix element.
 
-![](save_bookmark.png)
+![El menú d'accions d'un comentari obert amb l'opció Desa el marcador ressaltada](save_bookmark.png)
 
 <!-- translation-section: view-your-bookmarks -->
 
@@ -49,7 +49,7 @@ Obre **Adreces d'interès** a **Tots els grups** per veure tot el que has desat 
 
 La pàgina d'adreces d'interès mostra primer els elements que has desat més recentment. Cada fila mostra el tipus d'element i qui n'és l'autor. Tria una fila per tornar a l'element desat.
 
-![](bookmarks_page.png)
+![La pàgina d'Adreces d'interès amb la llista de conclusions, vots, enquestes, comentaris i discussions desats amb botons per eliminar-los](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 

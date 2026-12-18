@@ -1,18 +1,18 @@
 ---
 title: Discussões
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 1fdebd00e450c60c
+  introduction: b1bb4849f2b54eba
   common-uses: afaf62390accfc45
   boards-and-governance: 8ed416b95d415c9a
   member-participation: 50262168e11a77dc
@@ -36,7 +36,7 @@ Você pode usar discussões para compartilhar atualizações gerais, organizar f
 
 À medida que as pessoas comentam e votam, a conversa reúne um registro dos principais marcos, que você pode acessar a qualquer momento. Para começar, consulte [Inicie uma discussão](/en/user_manual/discussions/starting_a_discussion/) e [Como usar conversas](/en/user_manual/discussions/using_discussions/).
 
-![A discussão sobre garrafas retornáveis para clientes do café, com um comentário e uma proposta](discussion-example.png)
+![A discussão sobre Regatas Crepusculares de Inverno e Protocolo de Segurança na Água, com um comentário e uma proposta](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

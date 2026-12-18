@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 70aefd9b32c32102
+  introduction: 951a6064eea935f2
   simple-poll: c3aca0e929d7f5c7
   score-poll: 8c3d8b6eba4b0ceb
   dot-vote: b7f0e9a874addf6f
@@ -18,11 +18,11 @@ generated:
 title: 투표
 title_source: 996729458535904a
 title_generated: eb8dc84bf3cfa371
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -30,6 +30,8 @@ translated:
 # 투표
 
 투표는 선택, 점수, 점수 배분, 선호 순위, 참석 가능한 시간 또는 선거의 표를 수집합니다. 참여자가 무엇을 표현해야 하는지와 결과를 어떻게 활용할지에 따라 투표 방식을 선택하세요. 특정 문장이나 행동 방침에 대한 의견을 받아야 할 때는 [제안](/en/user_manual/polls/proposals/)을 사용하세요.
+
+![선택, 점수, 배분, 순위, 일정 투표, 이벤트, 단기이양식 선거가 표시된 템플릿 선택기의 투표 탭](poll_templates_list.png)
 
 | 하려는 일 | 방식 | 결과 집계 방식 |
 | --- | --- | --- |

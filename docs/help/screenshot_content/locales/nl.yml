@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (nl — Nederlands)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: nl
+base:
+  group:
+    name: Zeilvereniging Alle Hens
+    description: |
+      Welkom bij de voorbeeldgroep **Zeilvereniging Alle Hens** — een verenigingsclub met 210 leden voor zwaardboten, kielboten en zeilles, geleid door een gekozen vrijwilligersbestuur.
+
+      Ontdek hoe een door leden gerunde vereniging goedkeuringen uit drukke groepschats haalt zodat maandelijkse bestuursvergaderingen strategisch blijven, transparante **STV-bestuursverkiezingen** organiseert, wedstrijdbudgetten goedkeurt met duidelijke controle van de penningmeester en leden uitnodigt om samen het vlootfonds te verdelen.
+
+      *Geïnspireerd door onze vrienden bij [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), een drakenbootclub in Wellington waarvan het vrijwilligersbestuur dagelijkse besluiten naar Loomio verplaatste zodat hun maandelijkse vergaderingen gericht blijven op het water.*
+  tags:
+    start_here: Begin hier
+    elections_dues: Verkiezingen & contributie
+    regatta_funding: Wedstrijden & financiering
+    safety_racing: Veiligheid & wedstrijden
+    club_fleet: Verenigingsvloot
+  people:
+    jo:
+      title: Voorzitter
+    ryan:
+      title: Penningmeester & sponsoring
+    mei:
+      title: Hoofdtrainer · Zwaardbootvloot
+    sam:
+      title: Secretaris
+    tessa:
+      title: Veiligheids- & havencommissaris
+    mateo:
+      title: Wedstrijdleider kielboten
+    hannah:
+      title: Recreatiezeilen & nieuwe leden
+    devon:
+      title: Contactpersoon verenigingen & haven
+    priya:
+      title: Coördinator jeugdzeilles
+    liam:
+      title: Schipper reddings-RIB & wedstrijdleider
+  discussions:
+    welcome_club_guide:
+      title: Welkom bij Zeilvereniging Alle Hens — Zo nemen we samen besluiten
+      description: |
+        Welkom bij **Zeilvereniging Alle Hens** — de thuishaven voor 210 zeilers in onze jeugdvloot met Optimist & Laser, woensdagavondwedstrijden voor kielboten en zeillessen in het weekend.
+
+        We hebben het verenigingsbestuur hierheen verplaatst vanuit WhatsApp en e-mailthreads, zodat onze maandelijkse bestuursvergaderingen kunnen draaien om **strategie en ledenervaring** in plaats van routinematige goedkeuringen af te vinken.
+
+        ### Hoe leden meedoen
+        - **Verkiezingen & contributie:** Jaarlijkse bestuurszetels worden gekozen via Single Transferable Vote (STV), zodat elke vloot eerlijk vertegenwoordigd is.
+        - **Goedkeuring van wedstrijden & budgetten:** Financieringsaanvragen bevatten een duidelijke begroting in pdf en een reservecontrole door de penningmeester voordat er wordt gestemd.
+        - **Veiligheids- & wedstrijdprotocollen:** Wedstrijdleiders, trainers en schippers van reddings-RIB's werken asynchroon aan regels op het water voordat we ze vastleggen.
+        - **Jaarlijks vlootfonds:** Elk betalend lid krijgt 6 punten voor de puntenverdeling om mee te bepalen waar het verenigingsoverschot naartoe gaat.
+
+        *Tip:* Je kunt rechtstreeks vanuit je inbox antwoorden op elke meldingsmail, of doorklikken om binnen enkele seconden op je telefoon te stemmen.
+      tags:
+      - Begin hier
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Korte herinnering voor nieuwe leden: je hoeft niet in het bestuur te zitten om te reageren of ideeën voor te stellen! Tag gewoon `@jo_allhands` of `@sam_allhands` als je hulp wilt bij het opzetten van een ledenvoorstel.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Jaarlijkse bestuursverkiezing 2026 (STV) & lidmaatschapscontributie
+      description: |
+        Het is tijd voor onze jaarlijkse ledenverkiezing! Alle betalende leden mogen stemmen over de twee onderstaande punten:
+
+        ### 1. Kies 3 bestuursleden (Single Transferable Vote — STV)
+        Vijf leden zijn genomineerd voor drie openstaande bestuurszetels voor 2 jaar. Rangschik de kandidaten op volgorde van voorkeur (1 = hoogste). STV zorgt voor een evenwichtige vertegenwoordiging van onze zwaardboot-, kielboot-, recreatie- en jeugdvloot.
+
+        - **Mei-Ling Zhou** — Hoofdtrainer zwaardboten; focus op trainerstrajecten en veiligheid bij winterwedstrijden.
+        - **Devon Okafor** — Contactpersoon haven; focus op wederkerige ligplaatsen en gedeelde toegang tot de helling.
+        - **Priya Nair** — Coördinator jeugd; focus op zeildagen voor scholen en jeugdbeurzen.
+        - **Mateo Silva** — Wedstrijdleider kielboten; focus op wedstrijdlogistiek en onderhoud van de botenloods.
+        - **Hannah Brooks** — Coördinator recreatiezeilen; focus op het verwelkomen van beginners en vrijdagavond-BBQ's.
+
+        ### 2. Vaststellen jaarlijkse contributie 2026–27
+        Nu ligplaatskosten en bootverzekeringen met 8% stijgen, stelt het bestuur voor om de standaard jaarcontributie aan te passen van **$150 naar $165**, terwijl het **tarief van $75 voor studenten / korting / laag inkomen** ongewijzigd blijft.
+      tags:
+      - Verkiezingen & contributie
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Wat fijn dat we het kortingstarief van $75 ongewijzigd laten — verschillende studentzeilers vertelden me dat ze daardoor dit seizoen lid konden worden van Alle Hens.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Eens! Zelfs met het ongewijzigde tarief van $75 dekt de aanpassing van $15 op standaardlidmaatschappen onze stijging van ligplaats- en verzekeringskosten met $1,400 over."
+    nationals_regatta_funding:
+      title: 'Goedkeuring wedstrijdfinanciering: Regionale Kustkampioenschappen 2026 ($5,000)'
+      description: |
+        Veertien verenigingszwaardboten en vier kielbootbemanningen (46 zeilers in totaal) hebben zich gekwalificeerd voor de **Regionale Kustkampioenschappen 2026**.
+
+        In plaats van spreadsheets heen en weer te mailen, zijn de volledige kostenverdeling en de reservecontrole van de penningmeester hierboven als pdf van 1 pagina bijgevoegd.
+
+        ### Overzicht (USD)
+        | Post | Kosten |
+        | :--- | ---: |
+        | Inschrijfgeld wedstrijden (14 zwaardboten + 4 kielboten) | $1,900 |
+        | Trailervervoer meerdere boten & kraankosten helling | $1,450 |
+        | Brandstof trainers- & reddings-RIB + wedstrijdboeien | $450 |
+        | Reiskostenvergoedingen jeugd & laag inkomen (8 × $150) | $1,200 |
+        | **Totaal** | **$5,000** |
+        | *Minus bevestigde sponsoring Harbourfront Chandlery* | *-$2,200* |
+        | **Netto aanvraag uit Wedstrijdreserve** | **$2,800** |
+      tags:
+      - Wedstrijden & financiering
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Controle penningmeester afgerond: de sponsoring van $2,200 door Harbourfront Chandlery staat al op onze rekening, dus na opname van $2,800 blijft er **$8,600** over in de Wedstrijdreserve — ruim boven onze ondergrens van $8,000 voor noodgevallen bij reddingsboten en ligplaatsen.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Geweldig om te zien dat 8 gerichte reiskostenvergoedingen voor jeugd en zeilers met een laag inkomen direct in het wedstrijdbudget zijn opgenomen in plaats van ad hoc geregeld!"
+    winter_safety_policy:
+      title: Winteravondwedstrijden & veiligheidsprotocol op het water (mei–september)
+      description: |
+        Nu de dagen korter worden en de watertemperatuur in de haven daalt, ronden onze wedstrijdleiders en schippers van reddings-RIB's het **Winterprotocol veiligheid & wedstrijden** (mei–september) af.
+
+        ![Verenigingsjacht van Alle Hens zeilend in de schemering](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Voorgestelde winterregels
+        1. **Reddings-RIB op het water** bij elke verenigingswedstrijd of training waarbij 3 of meer zwaardboten het water op gaan.
+        2. **Zwemvesten & werkend VHF-kanaal 77** verplicht voor alle boten die na 16:30 vertrekken.
+        3. **Ingevuld wallogboek** (bootnaam, aantal bemanningsleden, verwachte terugkomst) voordat je de helling verlaat.
+        4. **Windlimiet:** Automatische uitwijk naar de binnenbaai als aanhoudende windstoten boven de 22 knopen uitkomen.
+
+        Bekijk het voorstel en breng hieronder je stem uit — we leggen het definitieve protocol vóór 1 mei vast.
+      tags:
+      - Veiligheid & wedstrijden
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Als een van de schippers van de reddings-RIB sta ik achter alle vier de punten — **één punt van zorg echter**: in juni/juli hebben we maar 3 gecertificeerde RIB-schippers, dus een RIB verplichten voor *elke* zaterdagochtendtraining met 3 zwaardboten kan tot last-minute afgelastingen leiden als iemand ziek is. Kunnen we ervaren volwassen zeilers toestaan om samen te zeilen in de beschutte binnenbaai wanneer de wind onder de 12 knopen blijft?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Superpraktisch punt — ik heb het voorstel hieronder aangepast zodat volwassen bemanningen bij minder dan 12 knopen samen mogen zeilen in de beschutte binnenbaai als er geen RIB-schipper beschikbaar is, terwijl de RIB verplicht blijft voor jeugdtrainingen en wedstrijden op de open haven. Werkt dat zo?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Ledenpeiling: Verdeel $12,000 voor het vloot- & seizoensfonds'
+      description: |
+        Dankzij sterke fondsenwerving bij de zomerwedstrijden en een gezond overschot dit jaar hebben we **$12,000 USD** om terug te investeren in de vereniging voor het seizoen 2026–27.
+
+        Vijf door leden aangedragen projecten voldeden aan onze veiligheids- en budgetcriteria. Gebruik de **puntenverdeling** hieronder om je **6 punten** te verdelen over de prioriteiten die voor jou het belangrijkst zijn — de twee hoogst scorende opties worden dit voorjaar volledig gefinancierd.
+      tags:
+      - Verenigingsvloot
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Onze naburige havenvereniging heeft aangeboden om het onderhoud aan de hellinglier en de helling 50/50 te delen als we de gezamenlijke rekken in de botenloods vernieuwen — met die optie halen we dus nog meer uit ons budget.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Kies 3 bestuursleden (Single Transferable Vote — STV)
+      details: Rangschik de 5 kandidaten op volgorde van voorkeur (1e keuze, 2e keuze, enz.). Er zijn drie zetels beschikbaar; een quorum van 50% van de leden is vereist.
+      options:
+      - Mei-Ling Zhou (Training zwaardboten)
+      - Devon Okafor (Haven & ligplaatsen)
+      - Priya Nair (Jeugdzeilles)
+      - Mateo Silva (Kielboten & logistiek)
+      - Hannah Brooks (Sociale activiteiten & nieuwe leden)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Training zwaardboten): 1
+          Priya Nair (Jeugdzeilles): 2
+          Hannah Brooks (Sociale activiteiten & nieuwe leden): 3
+          Devon Okafor (Haven & ligplaatsen): 4
+        reason: Sterke balans tussen training, jeugdgroei en het welkom heten van nieuwe leden.
+      - person: ryan
+        choice:
+          Mateo Silva (Kielboten & logistiek): 1
+          Devon Okafor (Haven & ligplaatsen): 2
+          Mei-Ling Zhou (Training zwaardboten): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Training zwaardboten): 1
+          Mateo Silva (Kielboten & logistiek): 2
+          Devon Okafor (Haven & ligplaatsen): 3
+        reason: Coördinatie van de botenstalling en training zijn dit jaar topprioriteiten.
+      - person: sam
+        choice:
+          Priya Nair (Jeugdzeilles): 1
+          Hannah Brooks (Sociale activiteiten & nieuwe leden): 2
+          Mei-Ling Zhou (Training zwaardboten): 3
+      - person: liam
+        choice:
+          Mateo Silva (Kielboten & logistiek): 1
+          Mei-Ling Zhou (Training zwaardboten): 2
+          Devon Okafor (Haven & ligplaatsen): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Sociale activiteiten & nieuwe leden): 1
+          Priya Nair (Jeugdzeilles): 2
+          Devon Okafor (Haven & ligplaatsen): 3
+      - person: devon
+        choice:
+          Devon Okafor (Haven & ligplaatsen): 1
+          Priya Nair (Jeugdzeilles): 2
+          Hannah Brooks (Sociale activiteiten & nieuwe leden): 3
+      - person: priya
+        choice:
+          Priya Nair (Jeugdzeilles): 1
+          Mei-Ling Zhou (Training zwaardboten): 2
+          Hannah Brooks (Sociale activiteiten & nieuwe leden): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Training zwaardboten): 1
+          Devon Okafor (Haven & ligplaatsen): 2
+          Priya Nair (Jeugdzeilles): 3
+    annual_dues_2026:
+      title: 'Motie: Jaarlijkse contributie 2026–27 vaststellen op $165 standaard / $75 studenten & minimumtarief'
+      details: Verhoog het standaard jaarlidmaatschap van $150 naar $165 om de stijgende ligplaatskosten en bootverzekeringen te dekken, terwijl het tarief van $75 voor studenten, kortingsgerechtigden en minima ongewijzigd blijft.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Houdt onze exploitatiebegroting in evenwicht zonder de reserves aan te spreken.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: Door het tarief van $75 te behouden blijft zeilen toegankelijk.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Motie: $2,800 uit de Clubregattareserve goedkeuren voor de Regionale Kampioenschappen (met $2,200 sponsoring)'
+      details: Keur een totaal regattabudget van $5,000 goed ($2,200 bevestigde sponsoring van Harbourfront Chandlery + $2,800 uit de Clubregattareserve), inclusief 8 × $150 reiskostenbeurzen voor jeugd en minima (zie bijgevoegde pdf).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Zet de vroegboekkorting voor de inschrijving vast vóór de deadline van vrijdag.
+      - person: ryan
+        choice: agree
+        reason: Laat $8,600 in reserve over — ruim boven onze ondergrens van $8,000.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Onze jeugdzeilers in de zwaardboten hebben de hele winter hard getraind.
+      - person: priya
+        choice: agree
+        reason: Bedankt voor het opnemen van de 8 reiskostenbeurzen!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Motie: Winterveiligheids- & Wedstrijdprotocol 2026 aannemen'
+      details: 'Neem het 4-punten winterprotocol aan: reddings-RIB bij alle sessies met 3+ zwaardboten, verplichte zwemvesten en marifoonkanaal VHF 77 na 16:30 uur, getekend walregistratieboek en uitwijk naar de binnenbaai bij 22 knopen.'
+      revised_details: 'Bijgewerkt na feedback van RIB-schippers: Neem het Winterveiligheidsprotocol 2026 aan — reddings-RIB verplicht bij jeugdsessies en wedstrijden op open water (buddy-zeilen op beschut binnenwater toegestaan voor volwassen bemanningen onder 12 knopen wanneer er geen RIB-schipper beschikbaar is), verplichte zwemvesten en VHF-kanaal 77, getekend walregistratieboek en uitwijk bij 22 knopen.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: De uitzondering voor buddy-zeilen op kalm, beschut binnenwater is nodig zodat volwassen bemanningen de training van 9:00 uur niet hoeven af te zeggen als er maar 2 RIB-schippers beschikbaar zijn.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: De bijgewerkte binnenbaai-clausule bij rustig water lost het op — ik steun het graag!
+    equipment_dot_vote:
+      title: Verdeel ons Clubvloot- & Seizoensfonds van $12,000
+      details: Verdeel je 6 punten over de vijf door leden voorgedragen prioriteiten hieronder. De twee hoogst scorende prioriteiten worden dit voorjaar gefinancierd.
+      options:
+      - 2 nieuwe club-Optimist trainingsboten & zeilsets
+      - Overdekt botenrek op de werf & upgrade van de hellinglier (50/50 gedeeld met de buurclub)
+      - Zeillesbeurzen voor jeugd en middelbare scholieren
+      - Onderhoud buitenboordmotor reddings-RIB & handmarifoons (VHF)
+      - Zonnescherm voor het clubhuisterras & startlijnvlaggen voor regatta's
+      votes:
+      - person: jo
+        choice:
+          Zeillesbeurzen voor jeugd en middelbare scholieren: 3
+          Onderhoud buitenboordmotor reddings-RIB & handmarifoons (VHF): 3
+        reason: Veiligheidsuitrusting eerst, en daarnaast onze jeugdaanwas laten groeien.
+      - person: ryan
+        choice:
+          Overdekt botenrek op de werf & upgrade van de hellinglier (50/50 gedeeld met de buurclub): 4
+          Onderhoud buitenboordmotor reddings-RIB & handmarifoons (VHF): 2
+      - person: mei
+        choice:
+          2 nieuwe club-Optimist trainingsboten & zeilsets: 4
+          Zeillesbeurzen voor jeugd en middelbare scholieren: 2
+        reason: Nieuwe clubboten helpen beginners om direct het water op te gaan.
+      - person: tessa
+        choice:
+          Onderhoud buitenboordmotor reddings-RIB & handmarifoons (VHF): 4
+          Overdekt botenrek op de werf & upgrade van de hellinglier (50/50 gedeeld met de buurclub): 2
+      - person: devon
+        choice:
+          Overdekt botenrek op de werf & upgrade van de hellinglier (50/50 gedeeld met de buurclub): 5
+          Zeillesbeurzen voor jeugd en middelbare scholieren: 1
+        reason: Een 50/50 kostenverdeling verdubbelt ons budget.
+      - person: priya
+        choice:
+          Zeillesbeurzen voor jeugd en middelbare scholieren: 4
+          2 nieuwe club-Optimist trainingsboten & zeilsets: 2
+      - person: hannah
+        choice:
+          Zonnescherm voor het clubhuisterras & startlijnvlaggen voor regatta's: 3
+          Zeillesbeurzen voor jeugd en middelbare scholieren: 3
+      - person: mateo
+        choice:
+          2 nieuwe club-Optimist trainingsboten & zeilsets: 3
+          Zonnescherm voor het clubhuisterras & startlijnvlaggen voor regatta's: 3
+      - person: liam
+        choice:
+          Onderhoud buitenboordmotor reddings-RIB & handmarifoons (VHF): 5
+          Overdekt botenrek op de werf & upgrade van de hellinglier (50/50 gedeeld met de buurclub): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands De uitzondering voor buddy-zeilen op kalm, beschut binnenwater (<12 knopen) voor volwassen bemanningen is aan de motie toegevoegd — klaar voor een nieuwe blik!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Precies goed — ik zet mijn stem nu om naar Eens."
+group:
+  name: Zeilvereniging Alle Hens
+  manual_description: |
+    Een verenigingsclub met 210 leden voor zwaardboten, kielboten en zeilles, geleid door een gekozen vrijwilligersbestuur.
+
+    We gebruiken Loomio voor **bestuursverkiezingen**, **wedstrijdbudgetten**, **veiligheidsprotocollen op het water** en **jaarlijkse prioriteiten voor de verenigingsvloot**. Lees ons [Verenigingsstatuut & Veiligheidshandboek](https://example.com/all-hands-handbook) voordat je meedoet aan een wedstrijdserie.
+profile:
+  jo_introduction: Voorzitter bij Zeilvereniging Alle Hens. Zwaardbootzeiler, wedstrijdleider en weekendzeiler op de haven.
+  jo_location: Wellington Harbour
+extra_tags:
+  boatyard: Botenloods
+  clubhouse_social: Clubhuis & activiteiten
+subgroups:
+  committee:
+    name: Bestuur
+    description: Gekozen vrijwilligersbestuur dat het verenigingsbeleid, de budgetten en de jaarlijkse richtlijnen coördineert.
+  race_safety:
+    name: Wedstrijd- & veiligheidsteam
+    description: Wedstrijdleiders, trainers en schippers van reddings-RIB's die wedstrijdschema's en veiligheid op het water beheren.
+  youth_scholarships:
+    name: Jeugdbeurzen
+    description: Dien een vertrouwelijke aanvraag in voor plaatsen bij jeugdzeilles of reiskostenvergoedingen voor wedstrijden. Alleen de beurzencommissie kan je inzending lezen.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: "$2,800 goedgekeurd uit de Clubregattareserve naast de $2,200 sponsoring van Harbourfront Chandlery. Ryan maakt de vroegboek-inschrijfgelden en de 8 jeugdreiskostenbeurzen uiterlijk vrijdag vrij."
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Het Winterveiligheids- & Wedstrijdprotocol 2026 (mei–september) is aangenomen, inclusief de uitzondering voor buddy-zeilen op beschut binnenwater onder 12 knopen voor volwassen bemanningen. Tessa en Liam evalueren aan het eind van de winter de incidentenlogboeken en de RIB-bezetting.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair en Mateo Silva zijn via Schotse STV (Droop-quotum) gekozen in het Clubbestuur 2026–28. Hun termijn van twee jaar begint op 1 mei.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Training zwaardboten): 1
+      Devon Okafor (Haven & ligplaatsen): 2
+      Mateo Silva (Kielboten & logistiek): 3
+      Priya Nair (Jeugdzeilles): 4
+    reason: Sterke leiding in de trainingen en praktische continuïteit op de botenwerf voor alle vloten.
+  thread_navigation_description: |
+    <p>Nu de dagen korter worden en de watertemperatuur in de haven daalt, leggen onze wedstrijdleiders en reddings-RIB-schippers de laatste hand aan het <strong>Winterveiligheids- &amp; Wedstrijdprotocol</strong> (mei–september).</p>
+    <h2>Bezetting reddingsboot</h2>
+    <p>Bevestig de inzet van reddings-RIB-schippers voor jeugdsessies, wedstrijden op open water en oefeningen voor volwassenen op kalm binnenwater.</p>
+    <h2>Uitrusting en windlimieten</h2>
+    <p>Verplicht zwemvesten, werkend VHF-kanaal 77 na 16:30 uur, getekende walregistratieboeken en een automatische uitwijk naar de binnenbaai boven 22 knopen.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Reddings-RIB 2 heeft de radiocheck doorstaan; reserve-VHF-handmarifoons liggen opgeladen in de botenloods.
+  - actor: mei
+    body: Jeugdzeilers in de Optimist stoppen vanaf half mei 30 minuten eerder zodat we voor de schemering van het water zijn.
+  - actor: mateo
+    body: Kielbootschippers zijn akkoord om het aantal bemanningsleden op het walregistratieboek in te vullen vóór vertrek uit de jachthaven.
+  - actor: hannah
+    body: Ik voeg de winterchecklist voor zwemvesten en VHF toe aan het welkomstpakket voor nieuwe leden.
+  - actor: devon
+    body: De naburige havenclub heeft bevestigd dat zij op woensdagavond ook VHF-kanaal 77 uitluisteren.
+  - actor: priya
+    body: Ouders vroegen of de grens van 22 knopen ook geldt voor de beschutte binnenbaai — kunnen we dat verduidelijken in de definitieve tekst?
+  - actor: tessa
+    body: Scherp opgemerkt @priya_allhands — jeugdtrainingen worden boven 18 knopen stilgelegd, ook in de binnenbaai.
+  - actor: ryan
+    body: Reserve thermische drybags en flitslampjes vallen binnen het veiligheidsbudget van dit kwartaal.
+  comment_edit:
+    actor: tessa
+    before: De schippersbriefing begint om 09:30 uur op de zolder van de botenloods. Neem je bootregistratienummer mee.
+    after: De schippersbriefing begint om 10:15 uur op de zolder van de botenloods. Neem je bootregistratienummer en een werkende VHF-handmarifoon afgestemd op kanaal 77 mee.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Kun je het rooster voor de reddings-RIB-schippers bevestigen vóór de avondbriefing van zaterdag?"
+  - actor: ryan
+    body: Ik heb de bijgewerkte cijfers van de Regattareserve en de verdeling van de jeugdreiskostenbeurzen aan de pdf toegevoegd.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Kun je de bijgewerkte binnenbaai-clausule nakijken voordat we de definitieve stemronde openen?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Bericht van de havenmeester: tijdelijke verplaatsing boei binnenbaai'
+    body: 'Het havenbedrijf verplaatst boei #4 in de binnenbaai volgende week 80 meter naar het noorden voor baggerwerkzaamheden. Moeten we de baankaart voor de woensdagavondwedstrijd aanpassen?'
+manual_polls:
+  sense_check:
+    title: Is het concept Winterveiligheids- & Wedstrijdprotocol klaar voor goedkeuring door het bestuur?
+    details: |
+      <p>Voordat we een formele stemronde openen over de veiligheidsregels voor mei–september, willen we een snelle gevoelscheck bij schippers, trainers en wedstrijdleiders.</p>
+      <p>Bekijk de regels voor de reddings-RIB, de verplichting voor VHF-kanaal 77, het aftekenen op het walregistratieboek en de windgrens van 22 knopen. Laat ons weten wat er nog werk nodig heeft.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Duidelijke, praktische regels die elke vloot zonder extra papierwerk kan volgen.
+    - person: liam
+      icon: abstain
+      reason: Bijna goed, maar we zouden een uitzondering moeten toevoegen voor ervaren volwassen bemanningen op kalm, beschut binnenwater wanneer er weinig RIB-schippers zijn.
+    - person: mei
+      icon: agree
+      reason: Werkt goed voor de jeugdzwaardbotenvloot en de wintertrainingstijden.
+  advice:
+    title: Kies een scheepsmonteur voor het onderhoud van de buitenboordmotoren van onze reddings-RIB's
+    details: |
+      <p>Als Veiligheids- &amp; Jachtwerfcoördinator moet ik vóór 1 mei het jaarlijkse onderhoud voor beide buitenboordmotoren van onze reddings-RIB's inplannen. Ik vraag om advies voordat ik kies tussen Harbour Marine en Eastside Outboards.</p>
+      <p>Deel gerust je ervaringen met hun <strong>doorlooptijd</strong>, <strong>garantiedekking</strong> en <strong>beschikbaarheid van onderdelen</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine had RIB 1 afgelopen winter binnen 48 uur klaar en heeft reserve-impellers op voorraad.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards is $180 goedkoper, maar Harbour Marine biedt 12 maanden commerciële garantie op onderdelen.
+    - person: mei
+      icon: agree
+      reason: Een snelle doorlooptijd is het belangrijkst, zodat de jeugdtrainingen op zaterdag niet hoeven te worden afgelast.
+  consent:
+    title: Winterveiligheids- & wedstrijdprotocol 2026 vaststellen (mei–september)
+    details: |
+      <p>Stel het vierpunten-winterveiligheidsprotocol voor mei–september vast: reddings-RIB op het water bij 3+ zwaardboten, zwemvesten en marifoonkanaal VHF 77 na 16:30 uur, ondertekend walboek en uitwijken naar de binnenbaai vanaf 22 knopen.</p>
+      <p>Het protocol geldt voor één winterseizoen en wordt in september geëvalueerd. Is het veilig genoeg om uit te proberen?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Geeft wedstrijdleiders duidelijke drempelwaarden voordat het donker wordt.
+    - person: mei
+      icon: agree
+      reason: Sluit goed aan bij onze jeugdtrainingen met zwaardboten.
+    - person: liam
+      icon: disagree
+      reason: 'Bezwaar: in juni/juli hebben we maar 3 bevoegde RIB-schippers. Sta ervaren volwassen bemanningen toe om bij minder dan 12 knopen samen te zeilen in de beschutte binnenbaai, zodat oefeningen niet worden afgelast.'
+    - person: jo
+      icon: agree
+      reason: Akkoord zodra we de uitzondering van Liam voor volwassenen bij rustig water toevoegen.
+  consensus:
+    title: De All Hands Gedragscode & het Jeugdbeschermingsbeleid vaststellen
+    details: |
+      <p>Dit handvest legt gedeelde normen vast voor coaches, wedstrijdleiders, schippers, ouders en vrijwilligers bij alle clubactiviteiten en uitwedstrijden.</p>
+      <p>Omdat elk lid aan deze afspraken gebonden is, streven we naar consensus voordat we het in het clubhandboek publiceren.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Duidelijke verwachtingen die zowel jeugdzeilers als vrijwillige coaches beschermen.
+    - person: priya
+      icon: agree
+      reason: Sluit aan bij de landelijke richtlijnen voor jeugdbescherming in de zeilsport.
+    - person: sam
+      icon: disagree
+      reason: Benoem alsjeblieft een onafhankelijke vertrouwenspersoon buiten het coachteam, zodat gezinnen een neutraal aanspreekpunt hebben.
+    - person: hannah
+      icon: agree
+      reason: Voorstander met de toevoeging van Sam van een onafhankelijk aanspreekpunt.
+  choose:
+    title: Welke twee onderwerpen hebben de meeste tijd nodig tijdens de bestuursvergadering van volgende week?
+    details: |
+      <p>We hebben 45 minuten vrije agendatijd tijdens de bestuursvergadering van dinsdag. Kies maximaal <strong>twee onderwerpen</strong> die een live discussie nodig hebben in plaats van asynchrone goedkeuring.</p>
+      <p>We ordenen de agenda op basis van de meest gekozen onderwerpen en sturen de leesstukken vooraf rond.</p>
+    options:
+    - name: Winterwedstrijdkalender
+      meaning: Bezetting van wedstrijdleiders en reservedata voor de binnenbaai bevestigen
+    - name: Criteria voor jeugdbeurzen
+      meaning: Aanvraagrichtlijnen en maxima voor reiskostenvergoedingen herzien
+    - name: Reparatie van de hellinglier
+      meaning: Offertes vergelijken voor de gedeelde werflier
+    - name: Rooster voor de vrijdagavond-BBQ
+      meaning: Vrijwilligersdiensten in de kombuis voor het voorjaar coördineren
+    votes:
+    - person: jo
+      choices:
+      - Winterwedstrijdkalender
+      - Criteria voor jeugdbeurzen
+      reason: Beide vragen om afstemming in het bestuur vóór 1 mei.
+    - person: ryan
+      choices:
+      - Reparatie van de hellinglier
+      - Criteria voor jeugdbeurzen
+      reason: De offertes voor de lier verlopen volgende week en de beurzen hebben invloed op het budget.
+    - person: tessa
+      choices:
+      - Winterwedstrijdkalender
+      - Reparatie van de hellinglier
+      reason: Het veiligheidsrooster en de werkzaamheden aan de helling zijn beide afhankelijk van de planning van de aannemer.
+    - person: priya
+      choices:
+      - Criteria voor jeugdbeurzen
+      - Winterwedstrijdkalender
+      reason: Gezinnen hebben de data voor de beurzen nodig voordat het schoolkwartaal begint.
+    - person: hannah
+      choices:
+      - Rooster voor de vrijdagavond-BBQ
+      - Winterwedstrijdkalender
+      reason: Nieuwe leden rekenen op het avondzeilrooster.
+  score:
+    title: Beoordeel mogelijke locaties voor de Voorjaars-Interclubregatta
+    details: "<p>Beoordeel elke locatie van <strong>0 (ongeschikt)</strong> tot <strong>10 (ideaal)</strong> op basis van windbeschutting, capaciteit van de trailerhelling, parkeerruimte voor meerdere boottrailers en toegankelijkheid voor toeschouwers.</p>\n"
+    options:
+    - name: Beschutte Binnenbaai
+      meaning: Beschut water, brede clubhelling, goed zicht voor toeschouwers
+    - name: Buitenhavenbaan
+      meaning: Stabielere wind voor kielboten, langere aanvaartijd voor RIB's
+    - name: Jachthaven Oostpunt
+      meaning: Goede trailerparking, beperkt optuigveld voor zwaardboten
+    - name: Zuidbaai Strand
+      meaning: Alleen te water laten vanaf het strand, blootgesteld aan zuidelijke deining
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: De Binnenbaai biedt de veiligste tewaterlating voor zowel jeugdzwaardboten als bezoekende trailers.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: De Buitenhaven heeft de beste wind voor kielboten, al werkt de Binnenbaai voor alle klassen.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Kortere aanvaartijden voor de reddings-RIB's maken de Binnenbaai veel veiliger bij voorjaarsbuien.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: De jeugdvlooot van de Optimist heeft beschutting en ruimte op het optuigveld nodig.
+  rank:
+    title: Rangschik de trainingsklassen voor zwaardboten voor onze volgende vlootuitbreiding
+    details: "<p>Rangschik deze vier zwaardbootklassen op volgorde van voorkeur voor onze trainingsvloot, rekening houdend met stabiliteit voor beginners, optuigtijd, beschikbaarheid van reserveonderdelen en rekruimte op de werf.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Tweemansboot, duurzame rotatiegegoten romp, geweldig voor tieners en volwassenen
+    - name: ILCA / Laser
+      meaning: Eenmans Olympische klasse, makkelijk verkrijgbare onderdelen, actieve clubwedstrijden
+    - name: Optimist
+      meaning: Ideaal voor 8–13 jaar, past netjes op de bestaande jeugdrekken
+    - name: '420'
+      meaning: Snelle tweepersoons trainingsboot, complexere tuigage
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: De RS Feva slaat een brug tussen zeillessen voor jeugd en volwassenen met minimaal romponderhoud.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: De grootste vraag komt op dit moment van kinderen van 9–12 jaar.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Tweepersoonsboten helpen nieuwe leden om vanaf dag één samen met een maatje te zeilen.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Duurzame rompen en eenvoudige tuigage houden reparaties op de werf laag.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Makkelijk te water te laten en te bergen bij winterse wind.
+  allocate_meanings:
+    2 nieuwe club-Optimist trainingsboten & zeilsets: Twee verouderde beginnersrompen vervangen voor zeillessen in het weekend
+    Overdekt botenrek op de werf & upgrade van de hellinglier (50/50 gedeeld met de buurclub): Gezamenlijke investering die onze clubbijdrage verdubbelt
+    Zeillesbeurzen voor jeugd en middelbare scholieren: 16 lesplaatsen per kwartaal financieren voor lokale scholieren
+    Onderhoud buitenboordmotor reddings-RIB & handmarifoons (VHF): Motoren van reddingsboten reviseren en 4 waterdichte VHF-marifoons toevoegen
+    Zonnescherm voor het clubhuisterras & startlijnvlaggen voor regatta's: Schaduwdoek voor briefings en nieuwe vlaggen voor wedstrijdleiders
+  time_poll:
+    title: Plan de voorseizoensbriefing voor wedstrijdleiders en RIB-schippers
+    details: Selecteer de tijdvakken van 90 minuten die voor jou uitkomen, zodat we de winterbaanbladen, VHF-procedures en controles van de reddings-RIB's kunnen doornemen.
+    meeting_name: Voorseizoensbriefing wedstrijdleiders en RIB-schippers
+    meeting_location: All Hands Clubhuis — Zolder van de botenloods
+    vote_reason: Ik kan mijn werfdienst ruilen als donderdagavond het populairste tijdstip is.
+    outcome_statement: We houden de voorseizoensbriefing voor wedstrijdleiders en RIB-schippers op de zolder van de botenloods. Neem je VHF-handmarifoon en huidige schipperslogboek mee.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Legt de vroegboektarieven voor de regatta vast vóór de deadline van vrijdag.
+    - person: ryan
+      icon: agree
+      reason: Laat $8,600 over in de Regattareserve — ruim boven onze ondergrens van $8,000.
+    - person: jo
+      icon: agree
+      reason: Mooie balans tussen wedstrijdinschrijvingen en 8 reisbeurzen voor de jeugd.
+  weighted_voting:
+    title: Verdeling van winterhelling- en ligplaatsen goedkeuren
+    details: "<p>Verdeel de winterbokken op de wal en de boeiligplaatsen over de kielbootsyndicaten en zwaardbootvloten van de club. Volledige kielbootsyndicaten hebben gewicht 2, vertegenwoordigers van de zwaardbootvloot gewicht 1, en jeugd-/sociale waarnemers gewicht 0.</p>"
+    weights:
+      mateo:
+        title: Vertegenwoordiger kielbootsyndicaat
+        weight: 2
+      jo:
+        title: Clubvoorzitter (Kielboten)
+        weight: 2
+      ryan:
+        title: Penningmeester · Zwaardbootvloot
+        weight: 1
+      mei:
+        title: Hoofdcoach · Zwaardbootvloot
+        weight: 1
+      priya:
+        title: Jeugdwaarnemer
+        weight: 0
+      hannah:
+        title: Sociaal waarnemer
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Dekt onze stijging van 8% voor liggelden en verzekeringen zonder de reserves aan te spreken.
+    - person: jo
+      icon: agree
+      reason: Houdt de exploitatiekosten in balans voor het seizoen 2026–27.
+    - person: hannah
+      icon: agree
+      reason: Door het tarief van $75 voor studenten en minima te behouden, blijft zeilen toegankelijk.
+    - person: liam
+      icon: disagree
+      reason: Ik zou de verhoging van $15 liever over twee seizoenen spreiden.
+    - person: tessa
+      icon: agree
+      reason: Redelijke aanpassing gezien de stijgende onderhoudskosten op de werf.
+calendar:
+  events:
+    committee_meeting:
+      title: Maandelijkse bestuursvergadering
+      location: All Hands Clubhuis & https://meet.example.com/all-hands-committee
+      details: |
+        <p>Maandelijkse vergadering van het vrijwilligersbestuur om het budget voor de Regionale Kampioenschappen te bespreken, de veiligheidsbezetting voor de winteravondwedstrijden te bevestigen en de onderhoudsprioriteiten op de werf te bekijken.</p>
+        <p><mark>Bevestig je aanwezigheid zodat we de zolder van de botenloods kunnen inrichten.</mark> Leden op afstand kunnen deelnemen via de bovenstaande link.</p>
+        <table><thead><tr><th>Agendapunt</th><th>Verantwoordelijke</th></tr></thead><tbody><tr><td>Financiering Regionale Kampioenschappen</td><td>Mateo Silva</td></tr><tr><td>Veiligheidsprotocol winter</td><td>Tessa Korhonen</td></tr><tr><td>Resultaat Clubvlootfonds</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Ik zit de vergadering voor vanaf de zolder van de botenloods.
+      - person: ryan
+        icon: agree
+        reason: Ik neem het geprinte overzicht van de Regattareserve mee.
+      - person: tessa
+        icon: agree
+        reason: Bevestigd — ik neem het winterrooster voor de RIB's mee.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Ik sluit online aan als het uit het water halen van de kielboten uitloopt.
+      - person: liam
+        icon: disagree
+        reason: Onderweg voor een kustovertocht.
+    twilight_race:
+      title: 'Winteravondwedstrijd #1'
+      location: All Hands Helling & Binnenhaven
+      details: "<p>Openingswedstrijd van de winteravondserie. Schippersbriefing om 16:45, waarschuwingssignaal om 17:15, VHF-kanaal 77.</p>"
+    working_bee:
+      title: Voorseizoens klusdag & optuigen op de werf
+      location: All Hands Werf & Helling
+      details: "<p>Tuigage van de Optimisten controleren, de helling schoonspuiten met de hogedrukreiniger en reddingsvesten en VHF-handmarifoons van de reddings-RIB inspecteren. BBQ-lunch is verzorgd.</p>"
+    open_day:
+      title: Open dag Jeugdzeillessen
+      location: All Hands Zwaardbootstrand
+      details: "<p>Gratis proefzeilen van 30 minuten voor lokale middelbare scholieren en gezinnen, begeleid door ons coachteam.</p>"
+    agm:
+      title: Algemene Ledenvergadering 2026
+      location: All Hands Clubhuis — Grote Zaal
+      details: "<p>Jaarverslag van de club, resultaat van de Schotse STV-bestuursverkiezing en bevestiging van de contributie voor 2026–27.</p>"
+    subgroup_rib_check:
+      title: Veiligheids- en buitenboordmotorcontrole reddings-RIB
+      location: Werf vak 2
+      details: "<p>Proefdraaien van de buitenboordmotoren voor de winter, controle van het dodemanskoord en test van de waterdichte VHF-kanaal 77-marifoons voor schippers van het Wedstrijd- &amp; Veiligheidsteam.</p>"
+  outcome_review:
+    title: Verlenging watersportverzekering goedkeuren
+    details: "<p>Verlenging van de cascoverzekering, aansprakelijkheidsverzekering en reddings-RIB-verzekering van de club voor het seizoen 2026–27.</p>"
+    statement: Watersportverzekering verlengd bij Harbour Underwriters. Beoordeel de taxatiewaarde en het eigen risico van de reddings-RIB voordat de winterwedstrijden beginnen.
+  external_calendar:
+    name: Havengetijden & Wedstrijdkalender
+    events:
+    - uid: summer-cup
+      name: Zomerbeker van de Haven
+      location: Buitenhaven
+    - uid: autumn-regatta
+      name: Interclub Herfstregatta
+      location: Beschutte Binnenbaai
+    - uid: winter-series
+      name: Regionale Winterserie Zwaardboten
+      location: Zeilcentrum de Haven
+    - uid: spring-opening
+      name: Openingsdag Voorjaarsseizoen
+      location: All Hands Trailerhelling
+    - uid: tide-1
+      name: Voorjaars-Hoogwater & Geulrace
+      location: Haveningang
+      description: Regionale havenwedstrijd — All Hands kielboten starten om 09:30.
+    - uid: tide-2
+      name: Interclub Avond-achtervolgingsrace
+      location: Binnenhaven
+      description: Gezamenlijke woensdagavond-achtervolgingsrace met naburige havenclubs.
+    - uid: coastal-champs
+      name: Regionale Kustkampioenschappen 2026
+      location: Jachthaven Port Bay
+      description: Tweedaags regionaal kampioenschap voor zwaardboot- en kielbootvloten.
+templates:
+  discussion_template:
+    name: Aanvraag regattafinanciering
+    description: Standaardsjabloon voor vloot-regattabudgetten en reserveaanvragen
+    default_title: 'Aanvraag regattafinanciering: [Naam evenement]'
+    help: Voeg een budget-pdf van 1 pagina toe en vraag de penningmeester om de reservesaldi te bevestigen voordat je het stemmen opent.
+    tag: Wedstrijden & financiering
+    body: |
+      <p><strong>Overzicht evenement &amp; vloot</strong><br>Vermeld deelnemende boten, aantallen zeilers en uiterste inschrijfdata.</p>
+      <p><strong>Begrotingsspecificatie</strong><br>Vermeld inschrijfgelden, trailertransport, brandstof voor coach-/reddings-RIB, reistoelagen voor de jeugd en bevestigde sponsoring.</p>
+      <p><strong>Controle penningmeester</strong><br>Bevestig dat de netto opname uit de Club-regattareserve boven onze noodgrens van $8,000 blijft.</p>
+  poll_template:
+    name: Voorstel regattafinanciering
+    subtitle: Keur uitgaven uit de clubreserve goed met 50% quorum en akkoord van de penningmeester
+    help: Gebruik dit voorstel voor regattabudgetten boven $1,000. Voeg de pdf met het budgetoverzicht toe aan de thread voordat je het stemmen opent.
+    example_title: 'Voorstel: Keur $[bedrag] uit de Club-regattareserve goed'
+    example_details: |
+      <p><strong>Netto reserveaanvraag</strong><br>Vermeld het totale budget, bevestigde sponsoring en de netto opname uit de Regattareserve.</p>
+      <p><strong>Reservecontrole penningmeester</strong><br>Bevestig dat het resterende saldo boven de ondergrens van $8,000 voor reddingsboten en ligplaatsen blijft.</p>
+    tag: Wedstrijden & financiering
+    options:
+    - name: Eens
+      icon: agree
+      meaning: Keur de regattafinanciering zoals begroot goed
+      prompt: Heb je voorwaarden of opmerkingen voor de penningmeester?
+    - name: Onthouding
+      icon: abstain
+      meaning: Neutraal of je onthoudt je vanwege een belangenconflict
+      prompt: Waarom onthoud je je van stemmen?
+    - name: Oneens
+      icon: disagree
+      meaning: Keur deze financiering in de huidige vorm niet goed
+      prompt: Welke aanpassing in het budget zou je bezwaar wegnemen?
+formatting_showcase:
+  title: Veiligheids- & baanbriefing Voorjaarsregatta
+  body_html: |
+    <h2>Overzicht baan en veiligheid</h2>
+    <p>Alle <strong>18 clubboten</strong> die zaterdag uitvaren voor de regatta moeten de walregistratie tekenen en <em>VHF-kanaal 77</em> uitluisteren. <mark>Boven 22 knopen geldt de uitwijkbaan in de binnenbaai.</mark></p>
+    <ul><li>Reddings-RIB 1 dekt de baan van de jeugd-Optimist</li><li>Reddings-RIB 2 dekt de buitenste kielbootboei</li></ul>
+    <blockquote><p>Geen enkele zwaardboot vaart uit zonder gecontroleerd zwemvest en getekende bemanningslijst.</p></blockquote>
+    <table><thead><tr><th>Vloot</th><th>Briefing</th><th>Eerste start</th></tr></thead><tbody><tr><td>Jeugd Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Kielboten</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Bevestig reservering van de hellingkraan voor de meerboottrailer
+    assignee: mateo
+    done: true
+  - text: Controleer reddingsvesten en VHF-handmarifoons op Reddings-RIB 2
+    assignee: liam
+    done: false
+  - text: Keer reistoelagen voor de jeugdregatta uit
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Sponsorfactuur Harbourfront Watersportwinkel
+  existing_body: "<p>Hoi Ryan — Harbourfront Watersportwinkel heeft de regattasponsoring van $2,200 bevestigd. Kun je hun btw-gegevens op het betalingsbewijs controleren voordat ik de thread voor clubfinanciering bijwerk?</p>"
+move_items:
+  side_comment: 'Korte zijnoot nu we het toch over trailertransport hebben: de remkabel van de dubbelassige boottrailer moet worden vervangen vóór de kusttocht van volgende maand.'
+  new_thread_title: Reparatie rem & koppeling meerboottrailer
+  new_thread_body: "<p>Verplaatst vanuit de financieringsthread voor de Regionale Kampioenschappen zodat we de remkabel en keuring van de dubbelassige trailer apart kunnen volgen.</p>"
+translation_example:
+  translated_body: Als vlootkapitein van de kielboten kan ik bevestigen dat vier clubboten klaar zijn voor de regatta van zaterdag en dat we de meerboottrailer kunnen delen.
+chatbots:
+  webhook_name: Zeilvereniging Alle Hens-chat
+  matrix_name: 'Alle Hens Matrix #clubhuis'
+  invite_message: De peiling over wedstrijdfinanciering is nu open — bekijk de bijgevoegde begroting in pdf en breng uiterlijk vrijdag je stem uit.
+playwright_inputs:
+  search_query: wedstrijd
+  at_link_prefix: Bekijk de budgetdetails in @
+  at_link_query: wedstrijd
+  comment_draft: Ik kan reserve-VHF-marifoons meenemen en de brandstof van de reddings-RIB voor zaterdag controleren.
+  comment_reply_draft: Bedankt — ik voeg de uitzondering voor rustig water toe aan de briefingnotities.
+  comment_mention_prefix: 'Kun je de tijd van de veiligheidsbriefing bevestigen, '
+  group_mention_prefix: 'Update winterveiligheid voor '
+  new_group_name: Haven Zeilalliantie
+  new_group_description: Het organiseren van gezamenlijke wedstrijden tussen verenigingen, gedeelde ligplaatsen en veiligheidstrainingen in de haven.
+  new_subgroup_name: Wedstrijd- & Veiligheidsteam
+  new_subgroup_description: Wedstrijdleiders, trainers en reddings-RIB-schippers die de wedstrijdschema's en veiligheid op het water beheren.
+  join_request_intro: Ik vaar mee op een kielboot in de oostelijke jachthaven en wil graag meedoen aan de woensdagavondwedstrijden en helpen in de wedstrijdcommissie.
+  parent_group_invite_message: Het bestuur vraagt alle leden om het veiligheidsprotocol voor de winterwedstrijden te bekijken voordat we het op 1 mei vastleggen.
+  guest_invite_message: We waarderen je feedback over het havenverkeer voordat we de wedstrijdbaan voor zaterdag definitief vaststellen.
+  poll_reminder_message: Breng je stem vóór vrijdag uit zodat we het veiligheidsprotocol voor de winter kunnen vastleggen.
+  set_title_value: Beheerder Veiligheid & Botenloods
+  new_thread_title: Vrijwilligersrooster & veiligheidsplan Voorjaarsregatta
+  new_thread_body: "<p>Laten we de wedstrijdleiders, reddings-RIB-schippers en hellinghelpers voor de Voorjaarsregatta van volgende maand bevestigen.</p><p>Geef je voorkeur voor de ochtend- of middagdienst door in een reactie hieronder.</p>"
+  context_edit_summary: Uitzondering toegevoegd voor volwassen bemanningen die in tweetallen varen op rustig water in de binnenbaai onder 12 knopen.
+  task_draft_1: Boeking van de hellingkraan bevestigen
+  task_draft_2: Reddingsvesten op Reddings-RIB 2 controleren
+  new_tag_name: Botenloods
+  vote_reason_draft: Legt het vroegboektarief vast en garandeert 8 reiskostenvergoedingen voor de jeugd.
+  vote_change_reason: De aangepaste clausule voor rustig water in de binnenbaai lost het op — ik steun dit graag!
+  event_form_title: Optuig- & Klusdag Botenloods voor het seizoen
+  event_form_location: Botenloods & Helling Alle Hens
+  event_form_details: Controleer de tuigage van de Optimist-boten, spuit de hellingbaan schoon met de hogedrukreiniger en test alle draagbare VHF-marifoons vóór de winterwedstrijden.
+  direct_form_title: Sponsorfactuur Watersportwinkel Aan de Haven
+  direct_form_body: Kun je de btw-gegevens op de bon van de $2,200-sponsoring controleren voordat ik de wedstrijdthread van de vereniging bijwerk?

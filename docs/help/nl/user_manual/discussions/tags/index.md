@@ -1,26 +1,26 @@
 ---
 title: Categorielabels
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 10786ea3061ed28a
-  apply-tags: 3745238da4446528
-  create-tags: 7e101283209f8c5d
-  edit-tags: 3d24b1e02322e53a
-  edit-tag-in-thread-or-poll: fc7c5fb7246ca704
+  introduction: d1bf446bfde43e9b
+  apply-tags: 597b923b810a16e7
+  create-tags: 0a43e190abd04098
+  edit-tags: 7a6e57d056126d42
+  edit-tag-in-thread-or-poll: '098f63a5e608e960'
   template-tags: 0afd14cbf08de5cb
   tag-contributions: b38d0589256b7658
   find-tagged-contributions: 6c3f8313eca45183
@@ -39,7 +39,7 @@ Labels horen bij de hele organisatie. Een label dat in een hoofdgroep wordt aang
 
 Selecteer op **Alle groepen** of een groepspagina **Labels** boven de lijst met threads, peilingen of taken en kies een label om items met dat label te tonen. Typ in het filterveld om in een lange lijst te zoeken.
 
-![](tags_view.png)
+![Filtermenu Labels van een groep met labels van All Hands Sailing Club en Labels bewerken](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ Selecteer op **Alle groepen** of een groepspagina **Labels** boven de lijst met 
 
 Je kunt je eigen discussies, peilingen, conclusies en reacties van labels voorzien. Groepsadmins, threadadmins en mensen met toestemming om de context van de discussie te bewerken, kunnen elk item in een ontgrendelde thread van labels voorzien. In directe threads kunnen alle deelnemers elk item van labels voorzien.
 
-Selecteer bij het starten van een thread of peiling het veld **Labels** en kies een of meer labels.
-
-![](tags_add_new.png)
-
-Begin te typen om de lijst te filteren. Selecteer een label opnieuw, of selecteer **×** op het label, om het te verwijderen.
+Selecteer bij het starten van een thread of peiling het veld **Labels** en kies een of meer labels. Begin te typen om de lijst te filteren. Selecteer een label opnieuw, of selecteer **×** op het label, om het te verwijderen.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ Wie labels kan aanmaken, hangt af van groepsrollen en machtigingen:
 
 Om bij het starten van een thread of peiling een label aan te maken, typ je de naam in het veld **Labels** en druk je op Enter.
 
-![nieuw label aanmaken](tags_create_new.png)
+![Een clublabel toevoegen en een nieuw label Boatyard typen in het veld Labels](tags_create_new.png)
 
-![nieuw label aangemaakt](tags_created_new.png)
-
-Gebruik korte, herkenbare namen zoals Financiën, Bestuur, Verpakkingen of Samenwerking met cafés.
+Gebruik korte, herkenbare namen zoals Financiën, Bestuur, Regatta's of Clubvloot.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Alleen admins van de hoofdgroep kunnen labels hernoemen, een andere kleur geven,
 
 Open **Labels** op de groepspagina en selecteer **Labels bewerken**, of open **Instellingen** en selecteer **Categorie labels**.
 
-![categorielabels bewerken](tags_edit_new.png)
+Selecteer het potloodpictogram naast een label om de naam te wijzigen of een kleur te kiezen, en selecteer **Bewaren**.
 
-Selecteer het potloodpictogram naast een label om het te bewerken.
-
-![categorielabels bewerken](tags_edit_new_pencil.png)
-
-Wijzig de labelnaam of kies een kleur en selecteer **Bewaren**.
-
-![labelkleur bewerken](tags_edit_name.png)
+![Venster Categorielabels beheren waarin een labelnaam en kleur worden bewerkt](tags_edit_name.png)
 
 Om een label met een ander label samen te voegen, selecteer je het samenvoegpictogram ernaast en kies je het label dat je wilt behouden. Alle items met het oude label krijgen het gekozen label.
 
 Selecteer **Delete** (of het prullenbakpictogram) om een label te verwijderen. Hiermee verwijder je het label uit elke discussie, peiling, conclusie en reactie in de organisatie.
-
-![label verwijderen](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Selecteer labels om ze toe te voegen of te verwijderen. Wijzigingen worden direc
 
 De keuzelijst toont labels die in de huidige groep worden gebruikt, ongebruikte organisatielabels en de geselecteerde labels van het item. Selecteer in een organisatie met meerdere groepen **Toon labels uit andere groepen** om labels op te nemen die alleen in andere groepen worden gebruikt, of **Toon tags die in deze groep worden gebruikt** om de lijst weer te beperken.
 
-![labels in een thread bewerken](tags_thread_edit.png)
+![Inline labelkiezer geopend in de koptekst van een thread](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

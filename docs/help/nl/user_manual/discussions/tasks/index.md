@@ -1,64 +1,95 @@
 ---
-title: Taken
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+title: Checklists
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1c8fbf5fd4e7be46
-  add-a-task: 2e3141ad862d640d
-  name-and-assign-the-task-to-a-person: 7a3c928320e3c2a4
-  set-a-reminder: 5991fc639ca19605
-  mark-it-as-done: 793004b43676d64e
+  introduction: 1ebb4ca7303b08b6
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
+  working-with-items: d74545d03e449a0c
+  intended-limits: 2957594922ce7fe1
 generated:
-  introduction: f109aa700cb2c20f
-  add-a-task: f928c214dba1ff86
-  name-and-assign-the-task-to-a-person: 789a677a2688963d
-  set-a-reminder: 8f3e89b4ecc82e79
-  mark-it-as-done: 30dd80cb6b37ebcb
-title_source: b3a60e61a5233d05
-title_generated: c76e6790bc5b4018
+  introduction: 6f5946ad48176a35
+  add-a-checklist: b0fca7d5515482fc
+  checklists-views: ff3b4ffad531e945
+  working-with-items: 8a47269e035c25a0
+  intended-limits: 715ada6cbf244504
+title_source: 4d03ed9d62c879a9
+title_generated: 4d03ed9d62c879a9
 ---
 
 <!-- translation-section: introduction -->
 
-# Taken toewijzen en bijhouden
+# Checklists
 
-Gebruik taken in threads en reacties om een actie te beschrijven, deze aan iemand toe te wijzen, een vervaldatum in te stellen en bij te houden of de taak is voltooid.
+Met checklists kun je interactieve aankruisvakjes toevoegen aan discussies, reacties, peilingen en conclusies, en vervolgens openstaande items bekijken binnen een groep of items die aan jou zijn toegewezen.
 
-<!-- translation-section: add-a-task -->
+Checklists staan in je berichten in plaats van in een aparte taakbeheerder. Ze zijn vooral geschikt om afgesproken vervolgstappen direct bij de context te houden waarin ze zijn besloten — zoals vergadernotulen, vervolgstappen in de conclusie van een peiling, lijsten voor evenementvoorbereiding of het vastleggen wie zich vrijwillig heeft aangemeld voor een actie.
 
-## Voeg een taak toe
+<!-- translation-section: add-a-checklist -->
 
-Klap tijdens het schrijven van een thread of reactie de opmaakwerkbalk uit en klik op **Takenlijst**. Typ de actie naast het selectievakje.
+## Een checklist toevoegen
 
-![](tasklist1.png)
+Klap tijdens het schrijven van een discussie, peiling, conclusie of reactie de opmaakwerkbalk uit, selecteer **Checklist** en typ vervolgens elk item naast het bijbehorende aankruisvakje.
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+Als je in Markdown schrijft, kun je checklists direct maken met standaard aankruisvakjessyntaxis:
 
-## Beschrijf de taak en wijs deze aan iemand toe
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-Gebruik een @vermelding in de taak om deze aan een lid van de groep toe te wijzen. Zodra de taak aan iemand is toegewezen, verschijnt de knop **Voeg vervaldatum toe**.
+Vermeld een groepslid met **@** in een checklistitem om het aan diegene toe te wijzen. Wanneer je iemand vermeldt, ontvangt die persoon zoals gebruikelijk een melding en wordt het item toegevoegd aan diens persoonlijke weergave **Checklists**.
 
-![](tasklist2.png)
+Voeg een of meer datums in de indeling `YYYY-MM-DD` (bijvoorbeeld `2026-12-18`, of zowel een herinneringsdatum als een vervaldatum) toe aan een toegewezen checklistitem om om 07:00 uur op elke datum in de tijdzone van de toegewezen gebruiker een melding in te plannen, maar alleen als het item niet als voltooid of afgewezen is gemarkeerd. Meldingen volgen de meldingsvoorkeuren van de gebruiker voor de thread, de groep en het account, datums in andere indelingen (zoals `Dec 18`) plannen geen herinneringen in, en groepen waarin Checklists is uitgeschakeld negeren datumherinneringen.
 
-Open **Taken** bij **Alle groepen** om taken te bekijken die in jouw groepen aan je zijn toegewezen, of open **Taken** op een groepspagina om taken in die groep te bekijken. Taken zijn gegroepeerd per thread of peiling. Je kunt ze filteren op status (**Te doen**, **Voltooid** of **Alle**), vervaldatum (**Te laat**, **Komende 7 dagen**, **Later** of **Geen deadline**), toegewezen persoon (op een groepspagina), subgroep of categorielabel, of zoeken.
+![Opmaakwerkbalk met Checklist gemarkeerd en een toegewezen checklistitem voor een regatta](tasklist2.png)
 
-![](task_list.png)
+<!-- translation-section: checklists-views -->
 
-<!-- translation-section: set-a-reminder -->
+## Weergaven voor Checklists
 
-## Stel een herinnering in
+Loomio verzamelt checklistitems uit ontgrendelde threads in twee weergaven, gegroepeerd op de thread, peiling of reactie waartoe ze behoren:
 
-Klik op **Voeg vervaldatum toe** om een vervaldatum te kiezen en in te stellen wanneer Loomio een herinnering per e-mail moet sturen naar de persoon aan wie de taak is toegewezen. Je kunt in dit dialoogvenster ook een bestaande vervaldatum verwijderen.
+- **Alle groepen → Checklists** toont checklistitems uit al je groepen waarin je bent **@vermeld**.
+- **Groepspagina → Checklists** toont checklistitems uit de groep (en optioneel subgroepen), met filters voor status (**Te doen**, **Voltooid**, **Afgewezen** of **Alle**), persoon, subgroep, categorielabel en zoeken.
 
-![](taskreminderform.png)
+Elk item linkt direct terug naar het oorspronkelijke bericht, zodat je de omliggende context kunt lezen. Threads en berichten met checklists tonen ook een compacte voltooiingsteller (zoals **2/5**) op threadvoorbeelden, kopteksten van items en Checklists-kaarten, waarbij openstaande en voltooide items worden meegeteld en afgewezen items buiten beschouwing blijven. Wanneer een thread wordt vergrendeld, verdwijnen de bijbehorende checklistitems automatisch uit de actieve Checklists-weergaven, terwijl ze in de thread behouden blijven.
 
-<!-- translation-section: mark-it-as-done -->
+Groepsadmins kunnen het tabblad Checklists in- of uitschakelen via **Instellingen → Functies**.
 
-## Markeer de taak als voltooid
+![Dashboardpagina Checklists met openstaande en voltooide regatta-items en filters](task_list.png)
 
-![](taskdone.png)
+<!-- translation-section: working-with-items -->
 
-Klik op het selectievakje naast een taak om deze als voltooid te markeren. Je kunt dit doen terwijl je de tekst bewerkt, terwijl je de tekst leest als de taak aan je is toegewezen, of via de pagina **Taken**. Klik nogmaals op het selectievakje om de taak te heropenen.
+## Items voltooien, afwijzen en bewerken
+
+![Weergegeven threadcontext met een voltooid en afgevinkt checklistitem](taskdone.png)
+
+Checklistitems hebben drie statussen, die allemaal direct in de inhoud van het bericht worden opgeslagen:
+
+- **Open (`[ ]`):** verschijnt onder **Te doen** en telt mee voor de teller van openstaande items.
+- **Voltooid (`[x]`):** selecteer het aankruisvakje naast een item tijdens het bewerken, tijdens het lezen van het bericht of vanuit de weergave **Checklists**. Selecteer het opnieuw om het item te heropenen.
+- **Afgewezen (`[-]`):** selecteer **Afwijzen** bij een openstaand item in de weergave **Checklists** wanneer een item niet meer nodig is. Het item blijft doorgestreept zichtbaar in het bericht in plaats van vergadernotulen te wissen, en telt niet langer mee als openstaand. Selecteer **Herstellen** in de weergave **Checklists** (of selecteer het afgewezen vakje in het bericht) om het te heropenen.
+
+### Rechten en geschiedenis
+
+- **Afvinken of afwijzen:** Iedereen die het bericht kan bewerken — of iedereen die is **@vermeld** in dat checklistitem — kan het als voltooid markeren, heropenen of afwijzen. Dit betekent dat iemand die een item toegewezen krijgt in de reactie van een ander lid, dit kan voltooien of afwijzen zonder rechten nodig te hebben om die reactie te bewerken.
+- **Bewerken of verwijderen:** Selecteer in de weergave **Checklists** de optie **Bewerken** op een kaart om checklistitems in de oorspronkelijke discussie, peiling of reactie aan te passen of te verwijderen. De knop **Bewerken** verschijnt alleen wanneer je rechten hebt om dat bericht te bewerken.
+- **Revisiegeschiedenis:** Omdat de statussen van checklists in de inhoud van het bericht worden opgeslagen, wordt het afvinken, afwijzen, bewerken of verwijderen van een item vastgelegd in de revisiegeschiedenis van het bericht.
+
+Checklists worden ook meegenomen in e-mailmeldingen (`☐`, `☑`, `⊘`), chatintegraties en Markdown-exports.
+
+<!-- translation-section: intended-limits -->
+
+## Beoogde grenzen
+
+Checklists zijn bewust lichtgewicht gehouden, zodat Loomio gericht blijft op discussie en besluitvorming in plaats van een projectmanagementsysteem te worden.
+
+- Er zijn geen datumkiezers, aangepaste herinneringsschema's, prioriteiten, afhankelijkheden, Kanban-borden of terugkerende taakworkflows.
+- Checklists werken het best voor korte lijsten met concrete vervolgstappen die gekoppeld zijn aan een thread of besluit.
+- Als je team project- of sprinttracking nodig heeft, houd het besluit en de conclusie op hoofdlijnen dan in Loomio en link naar je eigen projectmanagementtool. Zie [Integraties](/en/user_manual/integrations) om te zien hoe Loomio samenwerkt met andere tools.

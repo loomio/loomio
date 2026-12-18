@@ -1,52 +1,52 @@
 ---
 title: Форматування
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: 85c5b2e7452f362f
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: 623e14e5e321b56c
-  attach-file: 637bc3438ffdb5c1
-  remove-attachments: 15ceb9de4326ba58
-  insert-image: ce9b24dd8a6ad641
-  insert-link: 75cb243fb6c1be6c
-  insert-emoji: 4b0d04bd334af6ba
-  headings: b5d3235d3e93234e
-  bold-italicize-strikethrough: f9bdc2c8892ee1dc
-  list: 585ce52965ba8499
-  numbered-list: dcc1a5c82cce57c0
-  task-list: 421f6404f0309cc1
-  colors: 65fd48170279ad49
-  align: ae96434953c768c2
-  embed-videos-and-webpages: 99a704656061518a
-  quote: dc2aab7fcb9182f6
-  code-block: 6eda574ac0ede89a
-  divider: 569c71155f2c7bad
-  add-table: 4e01235a42bd4b7f
-  markdown: 6b5ec44e4e0e254f
+  introduction: d6478ddc0b42c25b
+  attach-file: fa0968467476ca1d
+  remove-attachments: 53d5420859f8440d
+  insert-image: '04584c7c1b4afeb0'
+  insert-link: 65a38b338d043b84
+  insert-emoji: 50afeb8ec0fcdc18
+  headings: c21820f9d6564bcd
+  bold-italicize-strikethrough: 1a1e52f54bfcad92
+  list: 41e722e1eadb13bf
+  numbered-list: 801b69802c41dd24
+  task-list: cb3af6d339894eca
+  colors: d91cb381ea35021e
+  align: c466995aa3e4814e
+  embed-videos-and-webpages: 18857f04ce26a04b
+  quote: 4382c531cc24e2f1
+  code-block: 1ac1ec8a4e0edd21
+  divider: ef9eca9c9d9d5170
+  add-table: 63d92f91c9b58889
+  markdown: de06e3570bfbe0f5
   rich-text: d4a178ed2dccdcdd
   linking-to-threads-and-groups: fe1e8c27e418345c
 title_source: 29d4198e41d8221a
@@ -63,7 +63,7 @@ needs_review:
 
 Наведіть вказівник на будь-який значок, щоб побачити його назву.
 
-![](thread_format_bar.png)
+![Розгорнута панель форматування над чернеткою брифінгу вітрильної регати із заголовками, виділенням кольором, списком, цитатою, таблицею та прикріпленим PDF-файлом](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -71,15 +71,11 @@ needs_review:
 
 Натисніть значок скріпки під текстовим полем, щоб прикріпити файли з вашого пристрою.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Видалення вкладень
 
 Під час редагування натисніть **×** поруч із назвою файлу, щоб видалити його.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -87,7 +83,7 @@ needs_review:
 
 Виберіть **Вставити зображення**, щоб завантажити зображення, або вставте його безпосередньо в редактор. Зображення відображається в тексті вашого обговорення, опитування або коментаря.
 
-![](format_insert_example.png)
+![Фотографія вітрильника в сутінках, вставлена в текст у редакторі обговорення](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -100,8 +96,6 @@ needs_review:
 3. Вставте URL-адресу в поле **Додайте посилання** та виберіть **Застосувати**.
 
 Перевірте налаштування доступу до зовнішнього документа, щоб учасники могли його відкрити. Якщо під текстом з’явиться попередній перегляд посилання, ви можете його видалити.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -127,8 +121,6 @@ needs_review:
 
 Натисніть значок зі смайликом, щоб вибрати емодзі.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Заголовки
@@ -137,15 +129,11 @@ needs_review:
 
 Заголовки `H1`–`H3` у контексті теми відображаються безпосередньо на бічній панелі **Перейти до**, а коментарі, що містять заголовок `H1`–`H3`, автоматично додаються до **Перейти до** як посилання на ключові етапи. Ви також можете додати пряме посилання на будь-який заголовок у темі або описі групи, ввівши **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Жирний, курсив, закреслення
 
 Виділіть текст і виберіть жирний шрифт, курсив або закреслення, щоб підкреслити значення слів або закреслити їх.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -153,25 +141,19 @@ needs_review:
 
 Використовуйте **Список**, щоб створити маркований список.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## Нумерований список
 
 Використовуйте **Нумерований список** для впорядкованих кроків або пунктів.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
-## Список завдань
+## Чеклист
 
-Використовуйте **Список завдань**, щоб додати прапорці. Під час написання завдання додайте @згадку, щоб призначити його учаснику групи, а потім виберіть **Додати термін виконання**, щоб установити термін виконання та нагадування.
+Використовуйте **Чеклист**, щоб додати прапорці. Введіть @згадку в пункті чеклиста, щоб призначити його учаснику групи.
 
-![](format_tasks.png)
-
-Докладніше читайте на сторінці [Призначення та відстеження завдань](/en/user_manual/discussions/tasks/).
+Докладніше читайте на сторінці [Чеклисти](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -179,15 +161,11 @@ needs_review:
 
 Використовуйте **Кольори**, щоб виділити вибраний текст кольором.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## Вирівнювання
 
 Вирівняйте текст ліворуч, по центру або праворуч.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -198,7 +176,7 @@ needs_review:
 1. Скопіюйте URL-адресу відео або вебсторінки.
 2. Виберіть **Додати відео**, вставте URL-адресу та виберіть **Застосувати**.
 
-![](format_embed.png)
+![Діалогове вікно вбудовування з введеною URL-адресою відео над панеллю форматування](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -211,15 +189,11 @@ needs_review:
 
 Використовуйте **Цитата**, щоб відокремити цитату або привернути увагу до важливого тексту.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Фрагмент коду
 
 Використовуйте **Блок коду**, щоб відобразити код або попередньо відформатований текст.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -227,15 +201,11 @@ needs_review:
 
 Використовуйте **Дільник**, щоб вставити горизонтальну лінію між розділами.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## Додавання таблиці
 
 Вставте таблицю та використовуйте інструменти керування таблицею, щоб додавати або видаляти рядки й стовпці.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 
@@ -243,9 +213,9 @@ needs_review:
 
 Виберіть **Редагувати Markdown**, щоб писати в Markdown.
 
-Під час перетворення на Markdown зберігаються заголовки, жирний і курсивний текст, списки, прості таблиці, позначені як виконані завдання, зображення, посилання та @згадки. Відео, аудіо та вбудований вміст перетворюються на посилання.
+Під час перетворення на Markdown зберігаються заголовки, жирний і курсивний текст, списки, прості таблиці, чеклисти (`- [ ]`, `- [x]` і `- [-]`), зображення, посилання та @згадки. Відео, аудіо та вбудований вміст перетворюються на посилання.
 
-Кольори тексту, виділення кольором, підкреслення, вирівнювання та нестандартне оформлення таблиць можуть втратитися. Терміни виконання завдань і нагадування видаляються; під час повернення до форматованого тексту створюються нові завдання з тим самим текстом і станом виконання.
+Кольори тексту, виділення кольором, підкреслення, вирівнювання та нестандартне оформлення таблиць можуть втратитися.
 
 <!-- translation-section: rich-text -->
 

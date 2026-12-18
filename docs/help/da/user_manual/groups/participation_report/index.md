@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: f8e425d4c4d94392
+  introduction: b1bca51b16c45bda
   what-s-in-the-report: 6d73ff131a124e97
-  actions-per-month: cb00c72e010c990c
-  tag-usage: 481fd59c6bbd56f0
+  actions-per-month: abe45bc46e820af2
+  tag-usage: 7d77d57990168503
   actions-per-user: ef59bba35b750a0f
   voting-record-per-user: 2e217f64ca443633
-  users-per-country: 2ef9dffc5c708d2a
-  actions-per-country: f928d7fff2dec95e
+  users-per-country: 7b014128a9f5585f
+  actions-per-country: e11d0caa0b881a96
 title: Deltagelsesrapport
 title_source: ee140bf2af2bcf29
 title_generated: 61f7ad927eeb1c70
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,8 +39,6 @@ Alle gruppemedlemmer kan se rapporten, men hver person ser kun resultater for de
 
 Åbn **Indstillinger** på gruppesiden, og vælg **Deltagelsesrapport** for at åbne rapporten. Vælg en kolonneoverskrift i en af rapportens tabeller for at sortere efter den kolonne.
 
-![Deltagelsesrapport på siden med indstillinger for Oatmilk Cooperative](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## Rapportens indhold
@@ -51,7 +49,7 @@ Alle gruppemedlemmer kan se rapporten, men hver person ser kun resultater for de
 
 Denne graf viser antallet af tråde, kommentarer, afstemninger, stemmer og reaktioner i hvert valgt tidsinterval, så du kan se ændringer i aktiviteten. Vælg en etiket på grafen for at skjule eller vise den pågældende måling.
 
-![Deltagelsesrapportens indstillinger, samlede tal og aktivitetsgraf for Oatmilk Cooperative](group_participation_report_graph.png)
+![Deltagelsesrapportens indstillinger, samlede tal og aktivitetsgraf for All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ Denne graf viser antallet af tråde, kommentarer, afstemninger, stemmer og reakt
 
 Dette diagram viser, hvor ofte tags blev anvendt i den valgte periode, for eksempel hvor mange diskussioner der brugte en bestemt beslutningsproces eller skabelon.
 
-![Tagaktivitet over tid for Produktion, Cafésamarbejder og Drift](group_participation_report_tags.png)
+![Tagaktivitet over tid for Regatta og finansiering, Sikkerhed og kapsejlads samt Klubflåde](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ Slå **Kun delegerede** til for at se nuværende delegeredes stemmehistorik. CSV
 
 Denne tabel viser, hvor mange medlemmer af de valgte grupper der befinder sig i hvert land, baseret på deres aktuelle IP-adresse.
 
-![Brugere pr. land i de valgte grupper](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Handlinger pr. land
 
 Denne tabel grupperer tråde, kommentarer, afstemninger, stemmer og reaktioner efter det land, der er registreret for hvert medlem.
-
-![Handlinger grupperet efter land](group_participation_report_actions_per_country.png)

@@ -1,23 +1,23 @@
 ---
 title: Avvia una discussione
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: 679c5efb3455813a
-  new-discussion: 72fe131f1970da8a
+  new-discussion: 0e6f563635f7f078
   group: 5fa9aeb537312d9f
-  invite-and-notify: d69220e59370fbe7
+  invite-and-notify: e21349b4ba764106
   tags: d232020f0192ccff
   title: 74c76e7f70f77515
   context: b67c7396d5203dfc
@@ -43,9 +43,9 @@ Seleziona **Nuova conversazione** nella pagina del tuo gruppo o di qualsiasi sot
 
 Loomio mostra i [modelli di discussione](/en/user_manual/discussions/templates/) del tuo gruppo. Scegli un modello, oppure **Modello vuoto**, per aprire il modulo della discussione.
 
-![Pulsante Nuova conversazione nella pagina di Oatmilk Cooperative](new-discussion-button.png)
+![Pulsante Nuova conversazione nella pagina di All Hands Sailing Club](new-discussion-button.png)
 
-![Modulo per avviare una discussione sulla pianificazione della sperimentazione delle bottiglie a rendere](new-discussion-example.png)
+![Modulo per avviare una discussione per pianificare i turni dei volontari e il piano di sicurezza della Spring Regatta](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -64,17 +64,9 @@ Il campo **Invita** determina chi riceve subito una notifica quando avvii la dis
 
 I membri del gruppo possono vedere una discussione nel loro gruppo anche se non invii loro una notifica. Aggiungere un membro del gruppo al campo **Invita** gli invia una notifica su Loomio e via email.
 
-Seleziona un gruppo per inviare una notifica a tutti i suoi membri, oppure espandi il gruppo per scegliere singoli membri. Seleziona **×** accanto a un nome per escludere quella persona dall'invio della notifica.
+Seleziona un gruppo per inviare una notifica a tutti i suoi membri, oppure espandi il gruppo per scegliere singoli membri. Seleziona **×** accanto a un nome per escludere quella persona. Puoi anche digitare il nome di un membro per selezionarlo, oppure inserire un indirizzo email per invitare un ospite. Un ospite può vedere questa conversazione e parteciparvi, ma non può vedere altre discussioni private nel gruppo a meno che non riceva un invito.
 
-![Campo Invita espanso per mostrare i singoli destinatari](../notifying_people/thread_notification.png)
-
-Inizia a digitare il nome di un membro e selezionalo dall'elenco.
-
-![Ricerca di Samira Patel nel campo Invita](../notifying_people/thread_notify_user.png)
-
-Inserisci un indirizzo email per invitare un ospite. Un ospite può vedere questa conversazione e parteciparvi, ma non può vedere altre discussioni private nel gruppo a meno che non riceva un invito.
-
-![Aggiunta dell'indirizzo email di un ospite al campo Invita](../notifying_people/thread_notify_email.png)
+![Campo Invita espanso nei singoli membri del club mentre viene digitato l'indirizzo email di un ospite esterno](../notifying_people/thread_notification.png)
 
 Puoi anche avviare una discussione senza inviare notifiche a nessuno. I membri del gruppo possono comunque trovarla su Loomio e potrebbero vederla nella loro email di riepilogo, a seconda delle impostazioni delle notifiche.
 

@@ -156,7 +156,7 @@ class MembershipService
     return unless user && group
 
     titles = user.experiences.fetch('titles', {})
-    titles[group.id] = membership.title
+    titles[group.id.to_s] = membership.title
     user.experiences['titles'] = titles
 
     delegates = user.experiences.fetch('delegates', {})

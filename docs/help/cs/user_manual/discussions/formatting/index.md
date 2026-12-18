@@ -1,46 +1,46 @@
 ---
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: 85c5b2e7452f362f
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: d28f6386e8f95642
-  attach-file: e4e9f105f40d9ba9
-  remove-attachments: 72b5f784b3deab33
-  insert-image: b4b1cf65e2fe5c25
-  insert-link: 68b4a1b288a39bbb
-  insert-emoji: 73ae27eeb737960a
-  headings: 6b970d6543e27b94
-  bold-italicize-strikethrough: e97fe3ae24c82ac4
-  list: ed84658f76c988b1
-  numbered-list: d76bb5d12b872c57
-  task-list: e1fb2e2fcbfa0404
-  colors: d1300a4486e772e4
-  align: 8b6d14fc54f631f1
-  embed-videos-and-webpages: 96d9c62a08ad7b56
-  quote: 854d1fed0cb0e555
-  code-block: 61c4ee8853a12017
-  divider: cf28e14946f50c6e
-  add-table: ab7aadcdcc526294
-  markdown: a69d4c5b096e7cd5
+  introduction: 232ead89ddea38e7
+  attach-file: 408d7b1aa0de1069
+  remove-attachments: 56b7e97728497053
+  insert-image: 9f98f7d25813413d
+  insert-link: 8a7b1f10859bc655
+  insert-emoji: 8354789cdfff5bb3
+  headings: 7bcea85c33132849
+  bold-italicize-strikethrough: 21de50a3db7972b0
+  list: 3df2dbf92008a490
+  numbered-list: 40eea2e17665d5e4
+  task-list: c986cbf8d0844d77
+  colors: 1c0681f7e5c761dc
+  align: c97a7447134f6054
+  embed-videos-and-webpages: dedb9bc67d359350
+  quote: a55acf4ef5d7e4f7
+  code-block: 9fa36e14a0d18f1c
+  divider: 3585db20ff74c9cd
+  add-table: acca2f038ec1f97b
+  markdown: 22b890c8b49d59dd
   rich-text: 141d0efef8eb28bc
   linking-to-threads-and-groups: d46b2324e8a26e46
 title: Formátování
@@ -48,8 +48,8 @@ title_source: 29d4198e41d8221a
 title_generated: f5fc58e991d5153b
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -61,7 +61,7 @@ Panel formátování se zobrazí pod textovým polem, kdykoli zahájíš nebo up
 
 Najeď ukazatelem na libovolnou ikonu a zobrazí se její název.
 
-![](thread_format_bar.png)
+![Rozbalený panel formátování nad naformátovaným konceptem informačního přehledu jachtařské regaty s nadpisy, zvýrazněním, seznamem, citací, tabulkou a přiloženým PDF](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -69,15 +69,11 @@ Najeď ukazatelem na libovolnou ikonu a zobrazí se její název.
 
 Vyber ikonu kancelářské sponky pod textovým polem a přilož soubory ze svého zařízení.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Odebrat přílohy
 
 Při úpravách vyber **×** vedle názvu souboru a odeber ho.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -85,7 +81,7 @@ Při úpravách vyber **×** vedle názvu souboru a odeber ho.
 
 Vyber **Vložit obrázek** a nahraj obrázek, nebo ho vlož přímo do editoru ze schránky. Obrázek se zobrazí přímo v textu diskuse, ankety nebo komentáře.
 
-![](format_insert_example.png)
+![Vložená fotografie plachtění za soumraku přímo v editoru diskuse](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -98,8 +94,6 @@ Můžeš odkázat na libovolnou webovou stránku nebo online dokument:
 3. Vlož URL do pole **Vložit odkaz** a vyber **Použít**.
 
 Zkontroluj oprávnění ke sdílení externích dokumentů, aby je účastníci mohli otevřít. Pokud se pod textem zobrazí náhled odkazu, můžeš ho odebrat.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -125,8 +119,6 @@ V druhém kroku si můžeš vybrat začátek vlákna nebo skupiny, nebo odkaz up
 
 Vyber ikonu smajlíka a zvol emoji.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Nadpisy
@@ -135,23 +127,17 @@ Použij **Nadpis 1**, **Nadpis 2** a **Nadpis 3** ke strukturování dlouhých d
 
 Nadpisy `H1`–`H3` v kontextu vlákna se zobrazují přímo v postranním panelu **Přejít na** a komentáře obsahující nadpis `H1`–`H3` se do **Přejít na** automaticky přidávají jako odkazy na milníky. Na libovolný nadpis ve vlákně nebo v popisu skupiny můžeš také přímo odkázat napsáním **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Tučné písmo, kurzíva a přeškrtnutí
 
-Označ text a vyber tučné písmo, kurzívu nebo přeškrtnutí, abys slova zdůraznil či zdůraznila nebo je přeškrtl či přeškrtla.
-
-![](format_bold.png)
+Označ text a vyber tučné písmo, kurzívu nebo přeškrtnutí pro zdůraznění nebo přeškrtnutí slov.
 
 <!-- translation-section: list -->
 
 ## Seznam
 
-Pomocí **Seznamu** vytvoř seznam s odrážkami.
-
-![](thread_bullets.png)
+Použij **Seznam** k vytvoření seznamu s odrážkami.
 
 <!-- translation-section: numbered-list -->
 
@@ -159,33 +145,25 @@ Pomocí **Seznamu** vytvoř seznam s odrážkami.
 
 Použij **Číslovaný seznam** pro kroky nebo položky, u kterých záleží na pořadí.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
-## Seznam úkolů
+## Zaškrtávací seznam
 
-Pomocí **Seznamu úkolů** přidej zaškrtávací políčka. Při psaní úkolu zadej @zmínku a přiřaď ho členovi skupiny. Potom vyber **Přidat termín** a nastav termín a připomenutí.
+Použij **Zaškrtávací seznam** k přidání zaškrtávacích políček. Zadej @zmínku do položky zaškrtávacího seznamu a přiřaď ji členovi skupiny.
 
-![](format_tasks.png)
-
-Podrobnosti najdeš v části [Přiřazování a sledování úkolů](/en/user_manual/discussions/tasks/).
+Podrobnosti najdeš v části [Zaškrtávací seznamy](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
 ## Barvy
 
-Pomocí **Barev** zvýrazni vybraný text.
-
-![](thread_colors.png)
+Použij **Barvy** ke zvýraznění vybraného textu.
 
 <!-- translation-section: align -->
 
 ## Zarovnání
 
 Zarovnej text doleva, na střed nebo doprava.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -196,7 +174,7 @@ Podporovaná videa a webové stránky můžeš vložit všude, kde se zobrazuje 
 1. Zkopíruj URL videa nebo webové stránky.
 2. Vyber **Vložit video**, vlož URL a vyber **Použít**.
 
-![](format_embed.png)
+![Dialog pro vložení se zadanou URL adresou videa nad panelem formátování](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -209,23 +187,17 @@ Podporovaná videa a webové stránky můžeš vložit všude, kde se zobrazuje 
 
 Pomocí **Citace** odděl citovaný text nebo upozorni na důležitou část textu.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Blok kódu
 
-Pomocí **Bloku kódu** zobraz kód nebo předformátovaný text.
-
-![](thread_codeblock.png)
+Použij **Blok kódu** k zobrazení kódu nebo předformátovaného textu.
 
 <!-- translation-section: divider -->
 
 ## Oddělovač
 
-Pomocí **Oddělovače** vlož mezi části vodorovnou čáru.
-
-![](thread_line.png)
+Použij **Oddělovač** k vložení vodorovné čáry mezi části.
 
 <!-- translation-section: add-table -->
 
@@ -233,17 +205,15 @@ Pomocí **Oddělovače** vlož mezi části vodorovnou čáru.
 
 Vlož tabulku a pomocí jejích ovládacích prvků přidej nebo odeber řádky a sloupce.
 
-![](thread_table.png)
-
 <!-- translation-section: markdown -->
 
 ## Markdown
 
 Vyber **Upravit Markdown**, pokud chceš psát v Markdownu.
 
-Převod do Markdownu zachová nadpisy, tučný text a kurzívu, seznamy, základní tabulky, zaškrtnuté úkoly, obrázky, odkazy a @zmínky. Videa, zvukové nahrávky a vložený obsah se převedou na odkazy.
+Převod do Markdownu zachová nadpisy, tučný text a kurzívu, seznamy, základní tabulky, zaškrtávací seznamy (`- [ ]`, `- [x]` a `- [-]`), obrázky, odkazy a @zmínky. Videa, zvukové nahrávky a vložený obsah se převedou na odkazy.
 
-Barvy textu, zvýraznění, podtržení, zarovnání a vlastní rozvržení tabulek se mohou ztratit. Termíny úkolů a připomenutí se odstraní; přepnutím zpět na formátovaný text vzniknou nové úkoly se stejným textem a stavem zaškrtnutí.
+Barvy textu, zvýraznění, podtržení, zarovnání a vlastní rozvržení tabulek se mohou ztratit.
 
 <!-- translation-section: rich-text -->
 

@@ -1,21 +1,21 @@
 ---
 title: Сбор конфиденциальных заявок
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: 773c27aa1a1de87d
   enable-private-submissions: 8dafb75b5600d1b7
   set-up-a-private-submission-process: f61e3a6efbb87c87
-  make-a-submission: ca2266d4f4f466a5
+  make-a-submission: '008e09e45dc52a08'
   review-submissions: e95946e30233b7c9
 title_source: e82ab76916d594f4
 title_generated: 2f338075107f371c
@@ -74,6 +74,8 @@ title_generated: 2f338075107f371c
 ## Подача заявки
 
 Автор заявки открывает подгруппу и выбирает **Новая ветка**. Loomio показывает шаблоны обсуждений подгруппы. Автор заявки выбирает подходящий шаблон, отвечает на вопросы и начинает обсуждение.
+
+![Вид закрытой подгруппы Youth Scholarships для пользователя, не являющегося её участником: показана кнопка «Новая ветка», а конфиденциальные заявки других заявителей не видны](non_member_submission_view.png)
 
 Обсуждение принадлежит подгруппе, а Loomio добавляет автора заявки в эту ветку в качестве гостя, а не участника подгруппы. Автор заявки может участвовать в своей ветке вместе с командой, рассматривающей заявки, но не может видеть другие конфиденциальные обсуждения или заявки в подгруппе.
 

@@ -1,14 +1,14 @@
 ---
 title: Matrix
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: c7a5a5c3e682cef3
+  introduction: 984d06e41bae7e8d
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
 ---
@@ -29,9 +29,7 @@ Loomio може надсилати сповіщення до кімнати Matr
 
 2. У вашій групі Loomio відкрийте **Налаштування**, виберіть **Інтеграції чату** та додайте інтеграцію з чатом **Матриця**.
 
-   ![меню додавання бота Matrix у Loomio](loomio-add-matrix-bot.png)
-
-   ![форма налаштування бота Matrix у Loomio](loomio-matrix-bot-form.png)
+   ![Форма інтеграції чату Matrix із полями назви, URL-адреси домашнього сервера, маркера доступу та ідентифікатора кімнати](loomio-matrix-bot-form.png)
 
 3. В Element відкрийте меню облікового запису бота й виберіть **Усі налаштування**.
 

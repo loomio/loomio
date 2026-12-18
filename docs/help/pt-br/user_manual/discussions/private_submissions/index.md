@@ -1,21 +1,21 @@
 ---
 title: Receber envios privados
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: '059c8cfb4c8f15ea'
   enable-private-submissions: fb8f6edadee5b364
   set-up-a-private-submission-process: 1e231cfdaeb7d3df
-  make-a-submission: d452b97a0f778c5a
+  make-a-submission: 3605017fc528d5cb
   review-submissions: e0dca33100b4c96d
 title_source: e82ab76916d594f4
 title_generated: 88dd08426aa0fb1d
@@ -74,6 +74,8 @@ Ativar esta permissão não torna públicas as discussões do grupo. Quem não �
 ## Fazer um envio
 
 A pessoa que faz o envio abre o subgrupo e seleciona **Nova conversa**. O Loomio mostra os modelos de discussão do subgrupo. A pessoa escolhe o modelo adequado, responde às perguntas e inicia a discussão.
+
+![Visualização de quem não é membro do subgrupo fechado Youth Scholarships mostrando o botão Nova conversa e nenhum envio privado de outros candidatos](non_member_submission_view.png)
 
 A discussão pertence ao subgrupo, e o Loomio adiciona a pessoa que fez o envio como convidada nessa conversa, sem torná-la membro do subgrupo. Ela pode participar de sua própria conversa com a equipe de avaliação, mas não pode ver outras discussões privadas ou envios no subgrupo.
 

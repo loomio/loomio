@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 8edb327b230c3324
-  start-the-merge: e0e5340dd1b91f21
+  start-the-merge: 63f18c8f417c5714
   verify-the-account-you-want-to-keep: 447610415f6c9860
   what-happens-after-the-merge: eeac8e03c0389d65
 title: Slå sammen kontoer
 title_source: 3f284252b3814ab3
 title_generated: e426f0085c10275b
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -42,9 +42,6 @@ Du trenger tilgang til begge kontoene og til e-postadressen til kontoen du vil b
 1. Logg inn på **kontoen du vil avslutte**.
 2. Åpne sidepanelet og velg navnet ditt for å åpne **Brukerinnstillinger**.
 3. Velg **Slå sammen kontoer**.
-
-![Profilhandlingene med Slå sammen kontoer fremhevet](merge_accounts_profile.png)
-
 4. Skriv inn e-postadressen til **kontoen du vil beholde**, og velg **Send bekreftelsesepost**. Av hensyn til personvernet viser Loomio alltid den samme bekreftelsen og logger deg ut. Hvis en konto bruker denne adressen, sender Loomio en bekreftelsesepost til den.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

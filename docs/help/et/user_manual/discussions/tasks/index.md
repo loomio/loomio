@@ -1,64 +1,95 @@
 ---
 sections:
-  introduction: 1c8fbf5fd4e7be46
-  add-a-task: 2e3141ad862d640d
-  name-and-assign-the-task-to-a-person: 7a3c928320e3c2a4
-  set-a-reminder: 5991fc639ca19605
-  mark-it-as-done: 793004b43676d64e
+  introduction: 1ebb4ca7303b08b6
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
+  working-with-items: d74545d03e449a0c
+  intended-limits: 2957594922ce7fe1
 generated:
-  introduction: ec75e7340cb21b18
-  add-a-task: 15db7134dcb84367
-  name-and-assign-the-task-to-a-person: c8f0682fb35ba61d
-  set-a-reminder: ef1fd4a409b9d295
-  mark-it-as-done: df7ba52e9e01e877
-title: Ülesanded
-title_source: b3a60e61a5233d05
-title_generated: 78da9b95d5ef30af
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  introduction: b3ea07f64e435a21
+  add-a-checklist: 9bd77669b247f375
+  checklists-views: c5c03fa95ae53a6d
+  working-with-items: 68f4722b83423e0d
+  intended-limits: 67d72501331066b5
+title: Kontrollnimekirjad
+title_source: 4d03ed9d62c879a9
+title_generated: 96c9c3806cd281ad
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
-# Ülesannete määramine ja jälgimine
+# Kontrollnimekirjad
 
-Kasuta lõimedes ja kommentaarides ülesandeid, et nimetada tegevus, määrata see kellelegi, lisada tähtaeg ja jälgida, kas see on tehtud.
+Kontrollnimekirjad võimaldavad sul lisada aruteludesse, kommentaaridesse, hääletustesse ja järeldustesse interaktiivseid märkeruute ning vaadata seejärel avatud punkte kogu grupi lõikes või sulle määratuna.
 
-<!-- translation-section: add-a-task -->
+Kontrollnimekirjad asuvad sinu postituste sees, mitte eraldi ülesannete halduris. Nende suurim väärtus on kokku lepitud järeltegevuste hoidmine selle konteksti kõrval, kus need otsustati — näiteks koosoleku protokollid, järgmised sammud hääletuse järelduses, ürituste ettevalmistusnimekirjad või märkmed selle kohta, kes mõne tegevuse enda peale võttis.
 
-## Ülesande lisamine
+<!-- translation-section: add-a-checklist -->
 
-Lõime või kommentaari kirjutamise ajal ava vormindamise tööriistariba ja klõpsa **Ülesannete loend**. Kirjuta tegevus märkeruudu kõrvale.
+## Kontrollnimekirja lisamine
 
-![](tasklist1.png)
+Arutelu, hääletust, järeldust või kommentaari kirjutades ava vormindustööriistariba ja vali **Kontrollnimekiri**, seejärel kirjuta iga punkt selle märkeruudu kõrvale.
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+Kui kirjutad Markdownis, saad luua kontrollnimekirju otse tavalise märkeruudu süntaksiga:
 
-## Ülesande nimetamine ja isikule määramine
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-Kasuta ülesandes @-mainimist, et määrata see grupi liikmele. Kui ülesandel on täitja, ilmub nupp **Lisa tähtaeg**.
+Maini kontrollnimekirja punktis grupi liiget märgiga **@**, et punkt talle määrata. Kellegi mainimine saadab talle tavapärase teavituse ja lisab punkti tema isiklikku vaatesse **Kontrollnimekirjad**.
 
-![](tasklist2.png)
+Lisa määratud kontrollnimekirja punkti üks või mitu kuupäeva vormingus `YYYY-MM-DD` (näiteks `2026-12-18` või nii meeldetuletuse kuupäev kui ka tähtaeg), et ajastada igaks kuupäevaks kell 7.00 määratud kasutaja ajavööndis teavitus, kui punkt ei ole märgitud tehtuks ega kõrvale jäetuks. Teavitused järgivad kasutaja lõime, grupi ja konto teavituseelistusi; muus vormingus kirjutatud kuupäevad (näiteks `Dec 18`) ei ajasta meeldetuletusi ning grupid, kus Kontrollnimekirjad on välja lülitatud, eiravad kuupäevapõhiseid meeldetuletusi.
 
-Ava **Ülesanded** lehel **Kõik grupid**, et näha kõigis oma gruppides sulle määratud ülesandeid, või ava **Ülesanded** grupi lehel, et vaadata selle grupi ülesandeid. Ülesanded on rühmitatud lõime või hääletuse järgi ning saad neid filtreerida oleku (**Teha**, **Tehtud** või **Kõik**), tähtaja (**Tähtaeg möödas**, **Järgmised 7 päeva**, **Hiljem** või **Tähtajata**), täitja (grupi lehel), alamgrupi, kategooria sildi või otsingu järgi.
+![Redaktori tööriistariba, kus on esile tõstetud Kontrollnimekiri koos määratud regati kontrollnimekirja punktiga](tasklist2.png)
 
-![](task_list.png)
+<!-- translation-section: checklists-views -->
 
-<!-- translation-section: set-a-reminder -->
+## Kontrollnimekirjade vaated
 
-## Meeldetuletuse määramine
+Loomio koondab lukustamata lõimede kontrollnimekirja punktid kahte vaatesse, rühmitatuna lõime, hääletuse või kommentaari järgi, kuhu need kuuluvad:
 
-Klõpsa **Lisa tähtaeg**, et valida tähtaeg ja aeg, millal Loomio peaks täitjale e-postiga meeldetuletuse saatma. Selles dialoogis saad ka olemasoleva tähtaja eemaldada.
+- **Kõik grupid → Kontrollnimekirjad** näitab sinu gruppide kontrollnimekirja punkte, kus sind on **@mainitud**.
+- **Grupi leht → Kontrollnimekirjad** näitab kontrollnimekirja punkte kogu grupis (ja soovi korral alamgruppides), koos filtritega oleku (**Teha**, **Tehtud**, **Kõrvale jäetud** või **Kõik**), inimese, alamgrupi, kategooria sildi ja otsingu jaoks.
 
-![](taskreminderform.png)
+Iga punkt viib otse tagasi algse postituse juurde, et saaksid lugeda ümbritsevat konteksti. Kontrollnimekirjadega lõimed ja postitused kuvavad lõime eelvaadetes, punktide päistes ja Kontrollnimekirjade kaartidel ka kompaktset täitmise loendurit (näiteks **2/5**), mis loeb kokku avatud ja tehtud punktid, jättes kõrvale jäetud punktid välja. Kui lõim lukustatakse, kaovad selle kontrollnimekirja punktid automaatselt aktiivsetest kontrollnimekirjade vaadetest, kuid jäävad lõimes alles.
 
-<!-- translation-section: mark-it-as-done -->
+Grupi administraatorid saavad vahekaardi Kontrollnimekirjad sisse või välja lülitada jaotises **Seaded → Funktsioonid**.
 
-## Tehtuks märkimine
+![Töölaua Kontrollnimekirjade leht, mis näitab avatud ja tehtud regati punkte koos filtritega](task_list.png)
 
-![](taskdone.png)
+<!-- translation-section: working-with-items -->
 
-Klõpsa ülesande kõrval olevat märkeruutu, et märkida see tehtuks. Saad seda teha teksti muutmise ajal, lugemise ajal, kui oled täitja, või lehel **Ülesanded**. Ülesande uuesti avamiseks klõpsa seda uuesti.
+## Punktide märkimine tehtuks, kõrvale jätmine ja muutmine
+
+![Kuvatud lõime kontekst, mis näitab tehtuks märgitud kontrollnimekirja punkti](taskdone.png)
+
+Kontrollnimekirja punktidel on kolm olekut, mis kõik salvestatakse otse postituse sisusse:
+
+- **Avatud (`[ ]`):** kuvatakse jaotises **Teha** ja arvestatakse avatud punktide loenduris.
+- **Tehtud (`[x]`):** märgi punkti kõrval olev märkeruut postitust muutes, seda lugedes või vaates **Kontrollnimekirjad**. Vali see uuesti, et punkt uuesti avada.
+- **Kõrvale jäetud (`[-]`):** vali vaates **Kontrollnimekirjad** avatud punkti juures **Jäta kõrvale**, kui punkti pole enam vaja. Punkt jääb postituses läbikriipsutatuna nähtavaks, et koosoleku märkmed ei kaoks, ega lähe enam arvesse avatud punktina. Vali vaates **Kontrollnimekirjad** **Taasta** (või vali postituses selle kõrvale jäetud kast), et punkt uuesti avada.
+
+### Õigused ja ajalugu
+
+- **Tehtuks märkimine või kõrvale jätmine:** igaüks, kes saab postitust muuta — või kes on selles kontrollnimekirja punktis **@mainitud** — saab selle tehtuks märkida, uuesti avada või kõrvale jätta. See tähendab, et inimene, kellele on punkt määratud teise liikme kommentaaris, saab selle tehtuks märkida või kõrvale jätta ilma selle kommentaari muutmisõiguseta.
+- **Muutmine või kustutamine:** vali vaates **Kontrollnimekirjad** kaardil **Muuda**, et muuta või kustutada kontrollnimekirja punkte algses arutelus, hääletuses või kommentaaris. Nupp **Muuda** kuvatakse ainult siis, kui sul on õigus seda postitust muuta.
+- **Muudatuste ajalugu:** kuna kontrollnimekirja olekud asuvad postituse sisus, salvestatakse punkti tehtuks märkimine, kõrvale jätmine, muutmine või kustutamine postituse muudatuste ajalukku.
+
+Kontrollnimekirjad kanduvad edasi ka e-posti teavitustesse (`☐`, `☑`, `⊘`), vestlusintegratsioonidesse ja Markdown-eksportidesse.
+
+<!-- translation-section: intended-limits -->
+
+## Kavandatud piirangud
+
+Kontrollnimekirjad on taotluslikult lihtsad, et Loomio keskenduks arutelule ja otsustamisele ega muutuks projektijuhtimissüsteemiks.
+
+- Puuduvad kuupäevavalijad, kohandatud meeldetuletuste ajakavad, prioriteedid, sõltuvused, Kanbani tahvlid ja korduvate ülesannete töövood.
+- Kontrollnimekirjad sobivad kõige paremini lühikeste konkreetsete järeltegevuste loendite jaoks, mis on seotud mõne lõime või otsusega.
+- Kui sinu meeskond vajab projektide või sprintide jälgimist, hoia otsus ja üldine järeldus Loomios ning lisa link oma eraldiseisvale projektijuhtimistööriistale. Vaata jaotist [Integratsioonid](/en/user_manual/integrations), et näha, kuidas Loomio teiste tööriistadega koos töötab.

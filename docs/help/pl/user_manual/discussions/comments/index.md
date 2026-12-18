@@ -1,39 +1,39 @@
 ---
 sections:
   introduction: '09065cd966dd759c'
-  reading-comments: 2804dad52c91aca3
-  writing-a-comment: bb5c73b74d132614
-  mentioning-people: 9bb2c97436dfdb2b
-  replying-to-a-comment: 94881aeeea2dd484
-  reactions: a8452bef7d012db9
-  translating-comments: 01aa349a9089f52d
+  reading-comments: b288b3fb2d19b2d2
+  writing-a-comment: eac8ea03d6515923
+  mentioning-people: d47074ce21ff4550
+  replying-to-a-comment: '070597566fa89200'
+  reactions: a1d930e5b4dccd60
+  translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: 32582adec1903fef
-  copy-a-comment-link: 84cd4cdaa9ab0c84
-  view-notification-history: 36aa5fdd35851ea4
-  discard-restore-or-delete-a-comment: 751207a4a9e0f998
+  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  copy-a-comment-link: c9fb6b917e5bc5ba
+  view-notification-history: '04280888177283ca'
+  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
 generated:
   introduction: f7c4e6599091807c
-  reading-comments: 3fa91cf370bf30d9
-  writing-a-comment: 262b1ada9239b051
-  mentioning-people: 627afd6796a46b7d
-  replying-to-a-comment: 8e36da25068c9344
-  reactions: cacde1dd7cbbac31
-  translating-comments: 37ff175bb8b3f76d
+  reading-comments: a39e28f0f7c029c1
+  writing-a-comment: 07a09b847dd1429b
+  mentioning-people: 5130f91ddf079074
+  replying-to-a-comment: 31df73f93c91a5e3
+  reactions: 4ada272a278cb2cb
+  translating-comments: 202293a866af80c3
   comment-actions: a7f6b2611c484561
   add-a-comment-to-jump-to: df8d36c3af7e5233
-  edit-a-comment-and-view-changes: 4f91f6316d7d592d
-  copy-a-comment-link: d59ac49bdf4c7c6c
-  view-notification-history: 2319d8711c4671ad
-  discard-restore-or-delete-a-comment: 906d9b60709f49c3
+  edit-a-comment-and-view-changes: 4a475ce9983df074
+  copy-a-comment-link: a6557f5cac241698
+  view-notification-history: a740d583a6a82961
+  discard-restore-or-delete-a-comment: 37488c03120db855
 title: Komentarze
 title_source: 355f79f29d7d3c2d
 title_generated: fe6f8513226bdb82
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -51,7 +51,7 @@ Wątki otwierają się na kontekście dyskusji. Na prawym pasku bocznym w sekcji
 
 Nieprzeczytane komentarze mają niebieską etykietę **nowy** obok czasu publikacji.
 
-![](../using_discussions/thread_unread_comments.png)
+![Nieprzeczytane komentarze oznaczone niebieską etykietą nowy w wątku klubu](../using_discussions/thread_unread_comments.png)
 
 <!-- translation-section: writing-a-comment -->
 
@@ -61,23 +61,15 @@ Napisz komentarz, aby dołączyć do rozmowy. Inni uczestnicy mogą odpowiadać,
 
 Wybierz **Opublikuj komentarz**, aby go opublikować.
 
-![](../using_discussions/comment.png)
-
 Podczas pisania komentarzy możesz korzystać ze wszystkich narzędzi opisanych w sekcji [Formatowanie tekstu i załączanie plików](/en/user_manual/discussions/formatting/).
 
 <!-- translation-section: mentioning-people -->
 
 ## Wspominanie o osobach
 
-Wpisz **@**, zacznij wpisywać imię osoby i wybierz ją z listy. Wzmianka natychmiast wysyła tej osobie powiadomienie, aby zwrócić jej uwagę lub poprosić o odpowiedź.
+Wpisz **@**, zacznij wpisywać imię i nazwisko osoby lub nazwę grupy, a następnie wybierz je z listy. Wzmianka o osobie natychmiast wysyła jej powiadomienie, aby zwrócić jej uwagę lub poprosić o odpowiedź; wzmianka o grupie powiadamia wszystkich członków grupy.
 
-![Wzmianka o Samirze Patel w komentarzu](../notifying_people/comment_mention.png)
-
-Aby powiadomić wszystkich członków grupy, wpisz **@**, zacznij wpisywać nazwę grupy i wybierz ją z listy.
-
-![Wyszukiwanie Oatmilk Cooperative podczas wpisywania wzmianki o grupie](../notifying_people/mentioning_group_1.png)
-
-![Oatmilk Cooperative wybrane jako wzmianka o grupie](../notifying_people/mentioning_group_2.png)
+![Edytor komentarza ze wzmianką o członku i otwartym menu autouzupełniania wzmianki o grupie](../notifying_people/comment_mention.png)
 
 Wzmianka o osobie nie daje jej dostępu do wątku. Użyj opcji **Zaproś ludzi** na pasku bocznym wątku, jeśli ta osoba nie jest jeszcze członkiem wątku.
 
@@ -89,7 +81,7 @@ Możesz też wpisać **@**, aby dodać bezpośredni link do wątku, nagłówka, 
 
 Wybierz **Odpowiedz** pod komentarzem, aby na niego odpowiedzieć. Loomio automatycznie dodaje @wzmiankę o autorze komentarza, aby otrzymał powiadomienie po opublikowaniu odpowiedzi. Usuń wzmiankę, jeśli nie chcesz wysyłać tej osobie powiadomienia.
 
-![](../using_discussions/comment_reply.png)
+![Formularz odpowiedzi pod komentarzem z automatycznie wpisaną wzmianką o autorze](../using_discussions/comment_reply.png)
 
 Możesz też odpowiedzieć na własny komentarz, aby umieścić pod nim dalszą wypowiedź.
 
@@ -101,19 +93,15 @@ Jeśli wiadomość e-mail od Loomio informuje, że możesz odpowiedzieć e-maile
 
 Wybierz ikonę uśmiechniętej buźki, aby dodać reakcję emoji. Reakcje powiadamiają autora komentarza w Loomio bez wysyłania e-maila.
 
-![](../using_discussions/reaction.png)
+![Menu wyboru reakcji emoji otwarte przy komentarzu](../using_discussions/reaction.png)
 
 <!-- translation-section: translating-comments -->
 
 ## Tłumaczenie komentarzy
 
-Gdy komentarz jest napisany w innym języku niż Twój, pojawia się pod nim przycisk **Tłumacz**.
+Gdy komentarz jest napisany w innym języku niż Twój, pojawia się pod nim przycisk **Tłumacz**. Wybierz **Tłumacz**, aby przeczytać komentarz w swoim języku, lub wybierz **Oryginał**, aby wrócić do wersji oryginalnej.
 
-![](../using_discussions/comment_translate.png)
-
-Wybierz **Tłumacz**, aby przeczytać komentarz w swoim języku.
-
-![](../using_discussions/comment_translated.png)
+![Przetłumaczony komentarz z widocznym przyciskiem Oryginał](../using_discussions/comment_translated.png)
 
 <!-- translation-section: comment-actions -->
 
@@ -143,17 +131,9 @@ Możesz edytować komentarz, gdy:
 - jest to Twój komentarz, a grupa pozwala członkom edytować własne komentarze; lub
 - jesteś administratorem grupy, a opcja **Administratorzy mogą edytować komentarze członków** jest włączona w [Uprawnieniach grupy](/en/user_manual/groups/settings/permissions).
 
-Wybierz **Edytuj** pod komentarzem, aby go zmienić.
+Wybierz **Edytuj** pod komentarzem, aby go zmienić. Pod edytowanymi komentarzami pojawia się link **Edytowane**; wybierz **Edytowane**, aby zobaczyć historię zmian. Czerwone wyróżnienia pokazują usunięty tekst, a zielone — dodany tekst. Loomio zapisuje, kto i kiedy wprowadził każdą zmianę.
 
-![](../using_discussions/comment_edit.png)
-
-Pod edytowanymi komentarzami pojawia się link **Edytowane**.
-
-![](../using_discussions/comment_show_edits.png)
-
-Wybierz **Edytowane**, aby zobaczyć historię zmian. Czerwone wyróżnienia pokazują usunięty tekst, a zielone — dodany tekst. Loomio zapisuje, kto i kiedy wprowadził każdą zmianę.
-
-![](../using_discussions/comment_edits.png)
+![Okno historii zmian komentarza z wyróżnionym usuniętym i dodanym tekstem](../using_discussions/comment_edits.png)
 
 <!-- translation-section: copy-a-comment-link -->
 
@@ -161,19 +141,13 @@ Wybierz **Edytowane**, aby zobaczyć historię zmian. Czerwone wyróżnienia pok
 
 Wybierz **Skopiuj link**, aby skopiować bezpośredni adres URL komentarza i móc umieścić link do niego w innym miejscu.
 
-![](../using_discussions/comment_copy_link.png)
-
 <!-- translation-section: view-notification-history -->
 
 ### Przeglądanie historii powiadomień
 
-Otwórz menu z trzema kropkami (**⋯**) obok komentarza i wybierz **Historia powiadomień**.
+Otwórz menu z trzema kropkami (**⋯**) obok komentarza i wybierz **Historia powiadomień**, aby zobaczyć, kto otrzymał powiadomienie o komentarzu, kiedy wysłano każde powiadomienie oraz czy zostało przeczytane, jeśli ta informacja jest dostępna.
 
-![Historia powiadomień w menu działań dotyczących komentarza](../notifying_people/comment_notification_history.png)
-
-Historia powiadomień pokazuje, kto otrzymał powiadomienie o komentarzu, kiedy wysłano każde powiadomienie oraz czy zostało przeczytane, jeśli ta informacja jest dostępna.
-
-![Historia powiadomień dla komentarza ze wzmianką o Samirze Patel](../notifying_people/comment_notification_example.png)
+![Historia powiadomień dla komentarza ze wzmianką o członku klubu](../notifying_people/comment_notification_example.png)
 
 <!-- translation-section: discard-restore-or-delete-a-comment -->
 
@@ -181,13 +155,9 @@ Historia powiadomień pokazuje, kto otrzymał powiadomienie o komentarzu, kiedy 
 
 Odrzucenie komentarza ukrywa jego treść w wątku, pozostawiając znacznik, który umożliwia późniejsze przywrócenie komentarza. Możesz odrzucać własne komentarze, wybierając **Wyrzucać** z menu z trzema kropkami (**⋯**). Administratorzy grupy mogą odrzucić dowolny komentarz.
 
-![](../using_discussions/comment_discard.png)
-
 **Przywróć komentarz**
 
 Odrzucony komentarz jest wyświetlany jako **Pozycja usunięta**. Otwórz jego menu z trzema kropkami (**⋯**) i wybierz **Przywrócić**, aby go przywrócić.
-
-![](../using_discussions/comment_restore.png)
 
 **Usuń komentarz**
 
@@ -195,12 +165,4 @@ Usunięcie komentarza jest trwałe i nie można go cofnąć.
 
 Administratorzy grupy mogą usunąć dowolny odrzucony komentarz. Członkowie mogą trwale usuwać własne odrzucone komentarze, gdy opcja **Członkowie mogą usuwać własne komentarze** jest włączona w [Uprawnieniach grupy](/en/user_manual/groups/settings/permissions).
 
-![](../using_discussions/permissions_delete_comment.png)
-
-Otwórz menu z trzema kropkami (**⋯**) przy wpisie **Pozycja usunięta** i wybierz **Usuń**.
-
-![](../using_discussions/comment_delete.png)
-
-Potwierdź trwałe usunięcie w wyświetlonym oknie.
-
-![](../using_discussions/comment_delete_message.png)
+Otwórz menu z trzema kropkami (**⋯**) przy wpisie **Pozycja usunięta**, wybierz **Usuń** i potwierdź trwałe usunięcie.

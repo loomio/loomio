@@ -1,26 +1,26 @@
 ---
 title: Classificação
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: 4c8483bb1647e3f5
   when-to-use-rank: 3d9aa05deac1c577
-  example-rank-bottle-designs: f9ac01c9dd680f2b
-  set-up-the-poll: 524f12f03ec64f06
-  vote: c046e0a51cacdbf0
-  read-the-results: a7f0f2370ff89aba
-  share-an-outcome: 04f5b0fe0e8a7852
+  example-rank-bottle-designs: e43ddab3293cec6e
+  set-up-the-poll: 233020bbc50e3f70
+  vote: bf24417b9f756f5c
+  read-the-results: 65b9027eb024d7cd
+  share-an-outcome: 9f81a3f03ef7a5ee
 title_source: a4130d7d2c3a137f
 title_generated: 434739f82aa03b4b
 ---
@@ -47,9 +47,9 @@ Classificar usa uma ordenação baseada em pontos, não uma representação prop
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## Exemplo: classificar modelos de garrafas
+## Exemplo: classificar classes de veleiros de treinamento
 
-A Oatmilk Cooperative pede aos membros que classifiquem quatro modelos de garrafas para seu teste com garrafas retornáveis. Os participantes consideram o manuseio, a durabilidade, as necessidades dos clientes, o armazenamento e a compatibilidade com o equipamento de lavagem.
+O All Hands Sailing Club pede aos treinadores e velejadores que classifiquem quatro classes de veleiros para a próxima expansão de sua frota. Os participantes consideram a estabilidade para iniciantes, o tempo de montagem, a disponibilidade de peças de reposição e o espaço nos suportes do estaleiro.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ A Oatmilk Cooperative pede aos membros que classifiquem quatro modelos de garraf
 
 Explique o que a classificação vai decidir e adicione as opções. Defina o **Número de escolhas** para controlar quantas opções cada pessoa pode classificar. Por exemplo, se os eleitores puderem classificar até 3 opções, a primeira escolha recebe 3 pontos, a segunda recebe 2 pontos, a terceira recebe 1 ponto, e as opções não classificadas recebem 0 pontos.
 
-![](form.png)
+![O formulário da enquete de Classificação mostrando quatro classes de veleiros de treinamento e o número de escolhas](form.png)
 
 Exija a classificação de todas as opções quando você precisar de uma ordenação completa. Permita menos escolhas quando os participantes talvez não tenham informações suficientes para classificar tudo. Exibir as opções em ordem aleatória ajuda a evitar que as opções listadas primeiro tenham uma vantagem.
 
@@ -67,9 +67,9 @@ Exija a classificação de todas as opções quando você precisar de uma ordena
 
 Os participantes arrastam as opções para colocá-las em sua ordem de preferência, com o número 1 como primeira escolha. Eles podem adicionar um motivo ao voto explicando sua classificação.
 
-![](voting.png)
+![Classificando quatro classes de veleiros em ordem de preferência e adicionando um motivo ao voto](voting.png)
 
-Neste exemplo, o eleitor coloca a **garrafa âmbar de 500 ml** em primeiro lugar e a **garrafa transparente de 500 ml** em segundo, porque ambas são compatíveis com o espaço de armazenamento e o equipamento de lavagem existentes no café.
+Neste exemplo, o eleitor classifica **RS Feva** em primeiro lugar e explica como ele atende tanto jovens quanto adultos que estão aprendendo a velejar com manutenção mínima do casco.
 
 <!-- translation-section: read-the-results -->
 
@@ -83,9 +83,9 @@ Os resultados combinam todos os votos em uma classificação geral baseada em po
 - **Significar**: sua média de pontos por eleitor; e
 - **Eleitores**: quantas pessoas a classificaram.
 
-![](results.png)
+![Resultados da enquete de Classificação mostrando a ordem de classificação, porcentagem de pontos, total de pontos, média e número de eleitores](results.png)
 
-Neste exemplo, a **garrafa âmbar de 500 ml** fica em primeiro lugar, seguida pela **garrafa transparente de 500 ml** e pela **garrafa âmbar de 750 ml**. O grupo pode experimentar primeiro o modelo mais bem classificado e manter os demais em ordem como opções alternativas.
+Neste exemplo, **RS Feva** fica em primeiro lugar, seguido por **Optimist** e **ILCA / Laser**. O clube pode buscar primeiro a classe mais bem classificada e manter as demais em ordem como opções alternativas.
 
 Diferentes padrões de votação podem produzir o mesmo total de pontos. Quando as opções tiverem pontuações próximas ou a decisão for importante, analise os votos individuais e seus motivos.
 
@@ -94,5 +94,3 @@ Diferentes padrões de votação podem produzir o mesmo total de pontos. Quando 
 ## Compartilhe uma conclusão
 
 Quando a enquete for encerrada, compartilhe uma conclusão. Diga qual opção o grupo vai seguir e o que acontecerá se ela não der certo. Veja [Compartilhe uma conclusão](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) para entender como as conclusões funcionam.
-
-![Uma conclusão que escolhe o modelo de garrafa mais bem classificado](outcome.png)

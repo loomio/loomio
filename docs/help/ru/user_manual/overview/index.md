@@ -1,24 +1,24 @@
 ---
 title: Начало работы
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 804277040fede051
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 4252682d3dd3f4fe
   how-loomio-works: 024160c76b130fa9
-  groups: 2c928b8c7f01ecb3
-  discussions: c7715abe26ec8215
-  polls-and-proposals: 0feb218c37a9ab65
+  groups: a42425a5f1064e06
+  discussions: 7f0400d348911216
+  polls-and-proposals: ce383a3192064c57
   try-it-out: f49d817c348576ca
   how-people-use-loomio: 8e5f16e516113eec
 title_source: 831d0f72d242b7d1
@@ -47,9 +47,9 @@ Loomio — инструмент для обсуждений и принятия 
 
 ### Группы
 
-Группа — это пространство для совместной работы организации, команды или сообщества. На её главной странице описана цель группы и размещены ссылки на её ветки, опросы, участников, файлы, задачи, закладки и настройки.
+Группа — это пространство для совместной работы организации, команды или сообщества. На её главной странице описана цель группы и размещены ссылки на её ветки, опросы, участников, файлы, чек-листы, закладки и настройки.
 
-![](orientation_group.png)
+![Заголовок, описание и карточки навигации группы All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Loomio — инструмент для обсуждений и принятия 
 
 Обсуждения объединяют информацию и общение по теме в одном месте. Люди могут дополнять описание, оставлять комментарии, отвечать, добавлять реакции и использовать опросы, чтобы прийти к выводам по обсуждению.
 
-![](orientation_discussion.png)
+![Обсуждение «Winter Twilight Racing and On-Water Safety Protocol» с описанием и комментариями](orientation_discussion.png)
 
 Со временем обсуждения формируют доступную для поиска историю рассмотренной информации и решений, принятых вашей группой.
 
@@ -67,7 +67,7 @@ Loomio — инструмент для обсуждений и принятия 
 
 Опросы помогают группе понять предпочтения, собрать рекомендации и принять решения. Разные шаблоны опросов поддерживают разные процессы. Предложение позволяет людям выразить своё отношение к предлагаемому плану действий и объяснить причину выбора.
 
-![](orientation_proposal.png)
+![Предложение о финансировании регаты с подробностями и вариантами голосования «Согласен», «Воздерживаюсь» и «Не согласен»](orientation_proposal.png)
 
 Опросы могут быть частью обсуждения или проводиться отдельно в разделе **Опросы** на странице группы.
 

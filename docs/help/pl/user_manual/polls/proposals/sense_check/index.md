@@ -2,27 +2,27 @@
 sections:
   introduction: f4e966c7f8b138c9
   when-to-use-sense-check: c70985229c659d2f
-  example-check-a-trial-plan: 8055cad3418b4bb7
-  set-up-the-proposal: 8106c7ab17a225e6
-  vote: 2440e2649ed1ff05
-  read-the-results: 9cac8b6f7c7de36f
-  share-an-outcome: b05f9f889a838d47
+  example-check-a-trial-plan: 523ef3bb3bf27ff7
+  set-up-the-proposal: 5a762137d82012f8
+  vote: 48d05442c6f7c886
+  read-the-results: 15a2ed12a5243eaa
+  share-an-outcome: 489fead0aba2a4bb
 generated:
   introduction: 246522569003c613
   when-to-use-sense-check: c509190312a002bd
-  example-check-a-trial-plan: 19be39f00a592854
-  set-up-the-proposal: 17e20e03c5b5e253
-  vote: 3c7369410bb7ace6
-  read-the-results: 2e1fac04101a4035
-  share-an-outcome: d787a1a9192c16ba
+  example-check-a-trial-plan: c4a77093f0c63bb5
+  set-up-the-proposal: b61fe28065572fe7
+  vote: 8a6344ec64adad34
+  read-the-results: 2e92c0ece525c724
+  share-an-outcome: e042637ab1f8a519
 title: Sondowanie nastrojów
 title_source: e9ac5b767e01ae7b
 title_generated: 35798fadd75c45d2
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/sense_check/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ Nie traktuj odpowiedzi **Wygląda dobrze** jako formalnego zatwierdzenia, chyba 
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Przykład: sprawdź plan pilotażu
+## Przykład: sprawdź projekt protokołu bezpieczeństwa
 
-Spółdzielnia Oatmilk opracowała plan pilotażu butelek zwrotnych. Przeprowadza sondowanie nastrojów, aby sprawdzić, czy harmonogram odbioru, kontrole mycia i plan raportowania są gotowe do ostatecznego przeglądu.
+Klub Żeglarski All Hands opracował projekt zimowego protokołu regatowego i bezpieczeństwa na wodzie. Przeprowadza sondowanie nastrojów, aby sprawdzić, czy zasady dotyczące łodzi ratunkowej, wymagania VHF i limity wiatru są gotowe do formalnego zatwierdzenia.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -58,15 +58,13 @@ Spółdzielnia Oatmilk opracowała plan pilotażu butelek zwrotnych. Przeprowadz
 
 Określ, na jakim etapie jest pomysł i jak zostaną wykorzystane zebrane opinie. Zachowaj domyślne znaczenia odpowiedzi lub edytuj je, aby dopasować je do języka grupy. Ustaw termin zamknięcia tak, aby zostało wystarczająco dużo czasu na dopracowanie planu.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Głosuj
 
 Uczestnicy wybierają odpowiedź, która najlepiej oddaje ich obecne stanowisko, i wyjaśniają, co jest gotowe, a co wymaga zmian. Przydatny powód daje osobie tworzącej propozycję konkretną wskazówkę do działania.
 
-![](../proposal_sense_check_voting.png)
+![Formularz głosowania w sondowaniu nastrojów dla projektu Zimowego protokołu bezpieczeństwa i regat](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -74,12 +72,10 @@ Uczestnicy wybierają odpowiedź, która najlepiej oddaje ich obecne stanowisko,
 
 Wykres pokazuje liczbę i udział procentowy głosów na każdą odpowiedź. Zapoznaj się zarówno z powodami, jak i z rozkładem głosów: jedna dobrze uzasadniona obawa może wymagać uwagi, nawet gdy większość uczestników wybiera **Wygląda dobrze**.
 
-![](../proposal_sense_check_results.png)
+![Wyniki sondowania nastrojów i powody głosujących zwracające uwagę na obsadę sterników łodzi ratunkowej RIB](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Udostępnij konkluzję
 
 Po zamknięciu sondowania nastrojów udostępnij konkluzję. Podsumuj zmiany, które wprowadzi grupa, lub odnotuj, że pomysł jest gotowy do kolejnego etapu podejmowania decyzji. Więcej o konkluzjach znajdziesz na stronie [Udostępnij konkluzję](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Konkluzja informująca, że plan zostanie dopracowany przed ostatecznym przeglądem](outcome.png)

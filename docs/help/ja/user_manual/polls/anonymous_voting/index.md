@@ -1,18 +1,18 @@
 ---
 title: 匿名投票
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: c3fc10128329bf45
-  how-anonymous-voting-protects-voters: be1b674aea1a8396
-  while-voting-is-open: 531ef27743664e75
+  how-anonymous-voting-protects-voters: 142acc23074bb45a
+  while-voting-is-open: a79819a39fe60d70
   votes-cannot-be-changed: 231a780179405c4d
   why-anonymous-votes-do-not-have-reasons: d624c1128f7b83f9
   results-and-exports: '096efcd7adb1b6d7'
-  participation-verification: ec7879d6307b3ca6
+  participation-verification: d5e08a0f542dfb28
   reminders: ea39ed16fd1324d2
   what-coordinators-and-administrators-can-see: 9d0279678c8ac9de
   limits-of-anonymous-voting: be4ba7641345786d
@@ -70,6 +70,8 @@ title_generated: 55edffe99178b192
 
 この分離は、投票を保存する時点で行われます。画面上で氏名を隠すことだけに依存するものではありません。
 
+![アンケート作成時の「詳細設定」にある「匿名投票」の設定](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## 投票受付中
@@ -83,6 +85,8 @@ title_generated: 55edffe99178b192
 - 投票イベント、通知、メール、コメント、アクティビティの記録は作成されません。
 - 送信後に選択内容のコピーが返されることはありません。
 - 画面には、投票が記録されたことだけが表示されます。
+
+![投票が記録されたことと、締め切りまで結果が非表示であることを示す受付中の匿名アンケート](anonymous_vote_recorded.png)
 
 参加記録には、その人が投票した正確な時刻は保存されません。送信された投票は、送信時刻順には並べられません。
 
@@ -121,6 +125,8 @@ Loomioは、投票のID、送信順序、送信時刻を公開しません。ア
 匿名アンケートが締め切られた後は、結果を閲覧できる人なら誰でも、誰が参加したかを確認できます。投票受付中は、誰もこの情報を確認できません。
 
 **投票を見る**を選択すると、一覧が表示されます。投票資格があった人は常に表示されます。誰がどのように投票したか、いつ投票したかは、一覧には表示されません。各人が投票したかどうかは、十分な人数が投票した場合にのみ表示されます。必要な票数は、定足数が設定されている場合はその定足数以上、設定されていない場合は投票資格がある人の半数以上です。いずれの場合も、最低3票が必要です。
+
+![締め切り済みの匿名アンケートで、選択内容を明かさずに投票資格がある人を表示する「投票を見る」の参加一覧](anonymous_view_votes.png)
 
 グループのメンバーとアンケートの投票者は、各人がグループに参加した時期と、誰が招待したかも確認できます。グループ管理者は、同姓同名の人を区別できるように、メールアドレスも確認できます。
 

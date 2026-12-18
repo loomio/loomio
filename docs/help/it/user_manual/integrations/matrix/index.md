@@ -1,14 +1,14 @@
 ---
 title: Matrix
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: 359f146cfb19d73d
+  introduction: a1d0db293b216107
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
 ---
@@ -29,9 +29,7 @@ Questa guida usa il client Element.
 
 2. Nel tuo gruppo Loomio, apri **Configurazione**, seleziona **Integrazioni di chat** e aggiungi un'integrazione di chat **Matrix**.
 
-   ![Menu del bot Matrix di Loomio](loomio-add-matrix-bot.png)
-
-   ![Modulo del bot Matrix di Loomio](loomio-matrix-bot-form.png)
+   ![Il modulo di integrazione di chat Matrix con i campi nome, URL dell'homeserver, token di accesso e ID della stanza](loomio-matrix-bot-form.png)
 
 3. In Element, apri il menu dell'account del bot e seleziona **Tutte le impostazioni**.
 

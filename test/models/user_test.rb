@@ -333,9 +333,8 @@ class UserTest < ActiveSupport::TestCase
 
   # Secret token
   test "ensures new users have secret_token" do
-    User.import [User.new(name: "User", email: "secrettoken_#{SecureRandom.hex(4)}@example.com", password: "sssYZ123")]
-    imported = User.find_by(name: "User")
-    assert imported.secret_token.present?
+    user = User.new(name: "User", email: "secrettoken_#{SecureRandom.hex(4)}@example.com", password: "sssYZ123")
+    assert user.secret_token.present?
   end
 
   test "generates a token for a new user" do

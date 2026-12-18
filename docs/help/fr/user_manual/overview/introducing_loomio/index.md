@@ -1,34 +1,34 @@
 ---
 title: Présenter Loomio à votre groupe
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 33fd0cbe09b27b49
   choose-one-useful-starting-point: 26630d1e60834bd2
-  prepare-the-group-before-inviting-people: 6d7fb72450e9d296
+  prepare-the-group-before-inviting-people: 3c65ce0a6a94a9fc
   decide-where-work-belongs: 41969094a5e9f485
   decide-how-your-group-decides: a16eea4428919f32
   if-your-process-is-already-established: 8e9ad1175932e43e
   if-your-group-is-still-deciding: 32e91759e01d79bc
-  invite-people: 4e8c279113568985
-  help-everyone-participate-once: 85c5d3acb8a91ddd
-  use-notifications-deliberately: 9e708bc0070fedb3
-  complete-the-first-process: cae825f231b29be8
+  invite-people: 89256e5deba67083
+  help-everyone-participate-once: 80c4512a60e2dbca
+  use-notifications-deliberately: aba824bd2dd96dd8
+  complete-the-first-process: fa27e6cc10b9c851
 title_source: 4f1540fbaadc657b
 title_generated: 9c007fab049af4bc
 ---
@@ -68,6 +68,8 @@ Préparez un espace utile où les personnes trouveront leurs repères :
 - créez une discussion d’essai si les membres ont besoin de tester les commentaires, les réactions et le vote sans conséquences.
 
 Utilisez votre propre photo dans votre profil et le logo de l’organisation pour le groupe. Cela aide les personnes à reconnaître qui les a invitées et quelle organisation est concernée par un e-mail.
+
+![Page de groupe préparée avec une illustration de couverture, une description, des tags de catégorie et un fil d’accueil épinglé](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -129,7 +131,7 @@ Si le groupe n’est pas prêt à définir toutes les règles, convenez d’un p
 
 ## Invitez les personnes
 
-[Invitez les personnes](/en/user_manual/groups/inviting_people) avec un court message personnel qui explique :
+[Invitez les personnes](/en/user_manual/groups/member_management#send-invitations-via-email) avec un court message personnel qui explique :
 
 - pourquoi le groupe utilise Loomio ;
 - ce que vous leur demandez de faire en premier ;
@@ -137,6 +139,8 @@ Si le groupe n’est pas prêt à définir toutes les règles, convenez d’un p
 - où elles peuvent obtenir de l’aide.
 
 Vous pouvez commencer avec un petit groupe de personnes qui testeront activement le processus, ou inviter tout le groupe si chacun doit participer dès le début. Dans les deux cas, préparez une discussion avant leur arrivée pour qu’elles ne rejoignent pas un groupe vide.
+
+![Invitation de personnes à rejoindre un groupe avec un court message d’accueil personnel](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -153,6 +157,8 @@ Demandez aux personnes de :
 
 Les membres n’ont pas besoin de créer un mot de passe. Ils peuvent [se connecter par e-mail](/en/user_manual/users/signing_in) et répondre aux e-mails de discussion qui permettent les réponses sans devoir revenir au fil de discussion.
 
+![Vote sur une proposition avec ajout d’une courte raison](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Utilisez les notifications de manière réfléchie
@@ -164,6 +170,8 @@ Lorsque vous lancez une discussion, notifiez les personnes dont l’avis est né
 Si vous créez une discussion et un sondage ensemble uniquement pour recueillir un vote, évitez d’envoyer une invitation à la discussion immédiatement suivie d’une invitation au sondage. Lancez la discussion sans notifier les personnes, puis invitez-les par le sondage, ou lancez un [sondage autonome](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 Montrez aux membres les [paramètres de rattrapage et de notification](/en/user_manual/users/email_settings), en particulier s’ils ne prévoient pas de consulter Loomio chaque jour.
+
+![Paramètres de notification du groupe affichant Rattrapage uniquement, Lorsqu’on me notifie et Toute l’activité](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -178,5 +186,7 @@ Un premier processus doit montrer l’ensemble des étapes :
 5. Publiez une [conclusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) qui précise ce qui a été décidé et les prochaines étapes.
 
 La conclusion termine le processus et crée une trace que les membres pourront consulter plus tard. Ensuite, demandez ce qui a bien fonctionné, ajustez le processus et choisissez la prochaine activité récurrente à mener dans Loomio.
+
+![Conclusion publiée terminant le processus d’une proposition avec une date de révision](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 Pour un parcours accompagné de la discussion à la décision, consultez [Prendre des décisions](/guides/making-decisions/). Pour les processus de réunion et de vote formel, consultez [Améliorer les réunions](/guides/better-meetings/) et [Assemblées générales annuelles et résolutions formelles](/guides/agms-and-resolutions/).

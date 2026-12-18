@@ -3,7 +3,7 @@ sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -12,7 +12,7 @@ generated:
   introduction: 5bd3f6f8ec20cf17
   sign-in-with-a-passkey: ec37407339a9895d
   sign-in-with-email-and-password: 30797a0ff9c5fc5c
-  get-a-sign-in-code: 847817086e815794
+  get-a-sign-in-code: 1b840decdc939001
   create-an-account: d743a795bab3c73f
   sign-in-with-google: 54761e492d88f63d
   other-loomio-sites: 60fc4573bc5354a8
@@ -20,11 +20,11 @@ generated:
 title: Přihlašování
 title_source: 824a1d703ce676bb
 title_generated: 35f76e6822ca56d0
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -60,8 +60,6 @@ Pokud nemáš heslo nebo si ho nepamatuješ, vyber místo toho **Poslat mi kód*
 Vyber **Poslat mi kód**, zadej svou e-mailovou adresu a odešli formulář. Kvůli ochraně soukromí zobrazuje Loomio stejné potvrzení bez ohledu na to, zda adresa patří k nějakému účtu.
 
 Pokud adresa patří k tvému účtu, Loomio ti e-mailem pošle šestimístný kód. Vrať se k přihlašovacímu formuláři, zadej kód a vyber **Přihlásit se**. Kódy platí 24 hodin a lze je použít jen jednou. Pokud e-mail nepřijde, zkontroluj složku se spamem a ověř, že zadaná adresa odpovídá adrese u tvého účtu.
-
-![Formulář Loomia pro zadání šestimístného přihlašovacího kódu](sign_in_code.png)
 
 Po přihlášení kódem ti Loomio nabídne nastavení nebo změnu hesla, případně přidání přístupového klíče, pokud je tvůj prohlížeč podporuje. Tento krok můžeš přeskočit a dál používat kódy zasílané e-mailem.
 

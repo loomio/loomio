@@ -453,14 +453,6 @@ nl_NL:
     reset_email_timeframe: Het kan tot 5 minuten duren voordat de e-mail binnenkomt. Als het niet in je postvak in verschijnt, controleer dan voor de zekerheid even je spammap.
     length_restriction: Wachtwoorden moeten minimaal 8 tekens lang zijn.
     forbidden_passwords: Veelvoorkomende wachtwoorden als "wachtwoord" zijn niet toegestaan om je account veilig te houden.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Taakherinnering: %{name}'
-      greeting: 'Hallo %{name}, de volgende taak moet %{due} zijn:'
-      view_task: Bekijk op %{site_name}
-      update_or_comment: Als je deze taak al hebt voltooid, vink deze dan af. Als het niet compleet is, deel dan een voortgangsupdate.
-      due_today: Vandaag
-      due_in_count_days: over %{count} dagen
   group_mailer:
     resend: 'HERINNERING: %{member} wacht op jou om mee te doen met %{group_name}'
     destroy_warning:

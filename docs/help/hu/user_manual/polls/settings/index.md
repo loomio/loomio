@@ -1,29 +1,29 @@
 ---
 title: Beállítások
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
   who-can-vote: c9cb72fec8cea6aa
@@ -31,22 +31,22 @@ sections:
 generated:
   introduction: 0500dc0b6d46d663
   setting-up-a-proposal-or-poll: 156be3b6b9961477
-  proposal-and-poll-templates: 83ecb4274136ecb8
+  proposal-and-poll-templates: 47d5067cc702521a
   add-content: 5ba38e93c0aef620
-  voting-options: ad20303733a12642
-  edit-voting-options: 2970ce9e6be9785a
+  voting-options: 8aabbdbfc0a71bbb
+  edit-voting-options: 5d1217e26d63fea0
   opening-time: d4c3d4191d304b8e
-  more-settings: 27c9d20850841b0f
+  more-settings: f7701a6ecbc7658a
   reminder: b418e1b07c808ef9
   anonymous-voting: 034b2bb4c46e97de
-  vote-reason: '0209c8bc0bc2f3d0'
+  vote-reason: 62c05b4b2ec643e3
   hide-results: 34f32ddfb756bef9
-  managing-polls: 8810d3ffe4b09bf2
+  managing-polls: 3040d19fec593438
   edit-poll: 821c5728ccf16c69
-  notification-history: dbfad733f9e1a396
+  notification-history: b25c1a644c5fa95d
   export-poll: aa7e69b5423bd76c
-  print: e3c9218e42caa76d
-  delete: 182a4e09d2a5ef5c
+  print: ad5113c6a8b3308f
+  delete: 507c0aaa2836f3e7
   save-bookmark: accae8fb3809ff17
   save-as-template: 13e0bb860b114c59
   who-can-vote: 06eb08d3a8425c30
@@ -70,8 +70,6 @@ title_generated: 109d0914682650db
 ### Javaslat- és szavazássablonok
 
 Válaszd ki a használni kívánt javaslat- vagy szavazássablont.
-
-![](proposal_templates.png)
 
 ![A javaslat űrlapja a címtől és a részletektől a szavazási lehetőségeken, az időtartamon és a szavazásra jogosultak körén át az összecsukott További beállítások panelig](proposal_new.png)
 
@@ -98,8 +96,6 @@ Minden sablon alapértelmezett szavazási lehetőségeket tartalmaz. A sablontó
 - Húzd a fogantyút a szavazási lehetőségek sorrendjének módosításához.
 - Válaszd a **Lehetőség hozzáadása** gombot új szavazási lehetőség hozzáadásához, ha a sablon engedi az egyéni lehetőségeket.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Szavazási lehetőségek szerkesztése
@@ -111,7 +107,7 @@ Kattints a szavazási lehetőség melletti ceruza ikonra a szerkesztéséhez:
 - **Jelentés:** Egy mondat, amely elmagyarázza, mit jelent ennek a lehetőségnek a kiválasztása.
 - **Indoklást segítő kérdés:** Egy kérdés, amely arra kéri a szavazókat, hogy magyarázzák el a választásukat.
 
-![](proposal_edit_option.png)
+![A Szavazási lehetőség szerkesztése párbeszédablak a Lehetőség neve, Ikon, Jelentés és Indoklást segítő kérdés mezőkkel](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ Miután elindítasz egy **Csak kiválasztott személyek** beállítású szavaz�
 
 Nyisd meg a **További beállítások** panelt az emlékeztetők, a névtelen szavazás, a szavazatok indoklása, az eredmények láthatósága, a [határozatképesség](/en/user_manual/polls/quorum/), a [súlyozott szavazás](/en/user_manual/polls/weighted_voting/) és az **Opciók megjelenítése véletlenszerű sorrendben** beállításához (ez utóbbi a Kiválasztás, Pontozás, Pontelosztás és Rangsorolás típusú szavazásoknál érhető el, hogy csökkentse a sorrend befolyását).
 
-![](settings_advanced.png)
+![A kibontott További beállítások panel az emlékeztetőkkel, a névtelen szavazással, a szavazatok indoklásával, az eredmények láthatóságával, a határozatképességgel és a súlyozott szavazással](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +179,6 @@ Kérd meg a szavazókat, hogy magyarázzák el, miért szavaztak úgy, ahogy. Az
 - **Kötelező:** Minden szavazónak indoklást kell adnia.
 - **Letiltva:** Eltávolítja a szavazat indoklására szolgáló mezőt.
 
-![](vote_reason_options.png)
-
 A feltételes beállítások a szavazási ikonhoz igazodnak, nem a lehetőség nevéhez, így akkor is érvényesek, ha a Nem értek egyet lehetőséget Kifogásra nevezed át. A Beleegyezés sablon alapértelmezett beállítása a **Kötelező a nemetmondáshoz vagy a blokkoláshoz**, a Konszenzus sabloné a **Kötelező a blokkoláshoz**, a többi sabloné pedig a **Választható**. A szavazás szerzője az egyes szavazásoknál módosíthatja ezt a beállítást.
 
 **Az indoklás korlátozása legfeljebb 500 karakterre:** Alapértelmezés szerint be van jelölve, hogy a szavazatok indoklásai tömörek maradjanak. Vedd ki a jelölést, ha hosszabb indoklásokat szeretnél engedélyezni.
@@ -210,7 +204,7 @@ Akik jogosultak a szavazás szerkesztésére, a szavazás megnyílása előtt m�
 
 Nyisd meg a szavazás jobb alsó sarkában található hárompontos menüt.
 
-![](proposal_edit.png)
+![Egy szavazáskártya nyitott hárompontos kezelési menüvel](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ A csoportadminok menthetnek sablonokat. A tagok is menthetnek sablonokat, ha a c
 
 Az **Értesítési előzmények** megmutatja, ki kapott értesítést, és hogy az egyes értesítéseket elolvasták-e.
 
-![](proposal_notification_history.png)
+![Az Értesítési előzmények ablak, amely megmutatja, ki kapott értesítést egy szavazásról, és hogy az egyes értesítéseket elolvasták-e](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ Válaszd ki a **Letölt** menüpontot a szavazás állapotának és eredményein
 
 Nyisd meg a szál hárompontos menüjét, és válaszd ki a **Nyomtatás** menüpontot a beszélgetés és a hozzá tartozó szavazások nyomtatható HTML-nézetének megnyitásához. Kinyomtathatod, vagy PDF-ként mentheted közzétételhez vagy archiváláshoz.
 
-![](proposal_print.png#width-80)
+![Egy beszélgetés és a szavazási eredményei nyomtatható HTML-jelentése](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Törlés
 
 Válaszd ki a **Törlés** menüpontot, és erősítsd meg a szavazás végleges törlését. A törölt szavazások nem állíthatók vissza. Egy **Elem törölve** jelölés marad a szálban.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

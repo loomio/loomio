@@ -1,47 +1,41 @@
 ---
 sections:
-  introduction: c656e4398a0d0fef
-  add-a-subgroup: 2dafbed21d147c02
+  introduction: 49a0477eb751de0d
+  add-a-subgroup: 611b2bae38f79aeb
   subgroup-settings: 737225cc4bebe7e8
-  privacy: d66210a7ca87eb23
-  how-people-join: 4ea34789d1a261fd
+  privacy: 07ec94be54263e88
   permissions: b6dfa2fbf71913f7
-  find-subgroups: 92ec11a817df2b5a
-  invite-to-a-subgroup: 9c672e9470b07ca1
+  find-subgroups: 227cfafaa888bf28
+  invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 20d279d47f1f0b49
+  administer-a-subgroup: 3d9e2879dbac796b
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
-  introduction: bce7ff166e7377f9
-  add-a-subgroup: d6d7e2bd3f29d4a2
+  introduction: 1a42fa06fa123802
+  add-a-subgroup: e35cdecc36cee598
   subgroup-settings: 39cb094bbd8c25af
-  privacy: 651d842a3a72039a
-  how-people-join: dbcd1c91d2f90341
+  privacy: 1482e1ff2533c824
   permissions: 1c6531058c55fc24
-  find-subgroups: 2430f1bc416e0014
-  invite-to-a-subgroup: 551c98fc6cc7788f
+  find-subgroups: 996eb33b3610ca0a
+  invite-to-a-subgroup: e96a9fb26a986efa
   simultaneously-invite-people-to-subgroups-and-parent-group: 95907875603f41fa
-  administer-a-subgroup: 0636ece588cebdfb
+  administer-a-subgroup: 63128ff867f94d42
   delete-a-subgroup: fbfd92f57ac65fe2
 title: Alamgrupid
 title_source: 9f81e728f70cae3e
 title_generated: 368ed794570bbaaf
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Alamgrupid
 
-Alamgrupid aitavad sul põhigrupi sees arutelusid ja liikmeid kindlate meeskondade või teemade ümber korrastada. Näiteks võib organisatsioon luua alamgrupid järgmiste jaoks:
-
-- Juhatus
-- Töörühm või projektigrupp
-- Mõni teema, näiteks strateegia või õppimine
+Alamgrupid annavad komiteedele, juhatustele või töörühmadele põhigrupi sees omaette ruumi. Kasuta **alamgruppi**, kui meeskond vajab oma liikmete nimekirja või privaatsuspiiri; kasuta [kategooriasilte](/en/user_manual/discussions/tags), et korrastada teemasid, mida kõik grupis näevad, või [delegeeritud hääletajaid](/en/user_manual/groups/delegated_voters), kui kõik arutavad koos, kuid hääletab ainult osa liikmetest.
 
 Alamgrupid töötavad nagu tavalised grupid ning neil on enamik samu funktsioone ja seadeid. Inimene võib kuuluda alamgruppi, näiteks juhatusse, ilma et ta kuuluks põhigruppi.
 
@@ -54,13 +48,9 @@ Alamgrupid töötavad nagu tavalised grupid ning neil on enamik samu funktsioone
 
 Alamgrupi loomiseks ava oma põhigrupi leht, vali külgribal **Uus alamgrupp**, sisesta nimi, vali privaatsusseade ja vali **Loo alamgrupp**.
 
-![Nupp Uus alamgrupp Oatmilk Cooperative'i külgribal](subgroups-sidebar.png)
+![Uue alamgrupi vorm võistlus- ja ohutusmeeskonna jaoks](subgroups_new.png)
 
-![Uue alamgrupi vorm pakendamise töörühma jaoks](subgroups_new.png)
-
-Kui alamgrupp on valmis, [kutsu inimesi](/en/user_manual/groups/inviting_people) sellega liituma. Alamgrupi [profiili](/en/user_manual/groups/settings/profile), [privaatsust](/en/user_manual/groups/settings/privacy) ning [rolle ja õigusi](/en/user_manual/groups/settings/permissions) saad muuta alamgrupi lehel jaotises **Seaded**.
-
-![Grupi seadete muutmise tegevus pakendamise töörühmas](subgroups_edit_group_settings.png)
+Kui alamgrupp on valmis, [kutsu inimesi](/en/user_manual/groups/member_management) sellega liituma. Alamgrupi [profiili](/en/user_manual/groups/settings/profile), [privaatsust](/en/user_manual/groups/settings/privacy) ning [rolle ja õigusi](/en/user_manual/groups/settings/permissions) saad muuta alamgrupi lehel jaotises **Seaded**.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -70,26 +60,9 @@ Kui alamgrupp on valmis, [kutsu inimesi](/en/user_manual/groups/inviting_people)
 
 ### Privaatsus
 
-Vali, kes saab alamgrupi üles leida ja selle lõimi lugeda:
+Alamgrupid toetavad samu privaatsus- ja liitumisvalikuid nagu põhigrupid (täielikke kirjeldusi vaata lehelt [Grupi privaatsus](/en/user_manual/groups/settings/privacy)), lisaks üht alamgrupile omast valikut: **Nähtav põhigrupile**, mille puhul põhigrupi liikmed leiavad alamgrupi üles, kuid selle lõimed jäävad privaatseks alamgrupi liikmetele ja kutsutud külalistele.
 
-| Privaatsus | Kes selle leiab | Kes saab selle lõimi lugeda |
-| --- | --- | --- |
-| **Avatud** | Kõik | Kõik |
-| **Suletud** | Kõik | Alamgrupi liikmed ja kutsutud külalised |
-| **Nähtav põhigrupile** | Põhigrupi liikmed ja alamgrupi liikmed | Alamgrupi liikmed ja kutsutud külalised |
-| **Salajane** | Kutsutud alamgrupi liikmed | Alamgrupi liikmed ja kutsutud külalised |
-
-Õigus **Põhigrupi liikmed näevad privaatseid lõimi** võimaldab põhigrupi liikmetel lugeda ka alamgrupi lõimi ilma sellega liitumata.
-
-Kui põhigrupp on privaatne, saavad alamgrupid olla ainult **Nähtav põhigrupile** või **Salajane**. Üksikasju vaata lehelt [Grupi privaatsus](/en/user_manual/groups/settings/privacy).
-
-<!-- translation-section: how-people-join -->
-
-### Kuidas inimesed liituvad
-
-Vali [kuidas inimesed liituvad](/en/user_manual/groups/settings/privacy#how-people-join) alamgrupi loomisel või jaotises **Seaded** > **Muuda grupi seadeid** > **Privaatsus**.
-
-![Alamgrupi privaatsuse ja liitumise seaded](subgroups_privacy_settings.png)
+Kui põhigrupp on privaatne, saavad alamgrupid olla ainult **Nähtav põhigrupile** või **Salajane**. Alamgrupi privaatsus- või liitumisreegleid saad igal ajal muuta jaotises **Seaded → Privaatsus**.
 
 <!-- translation-section: permissions -->
 
@@ -105,13 +78,13 @@ Lülita jaotises **Õigused** sisse **Põhigrupi liikmed näevad privaatseid lõ
 
 Vali külgribal oma põhigrupi nimi, et näha selle alamgruppe. Põhigrupi lehtedel **Lõimed**, **Hääletused**, **Liikmed**, **Failid**, **Ülesanded** ja **Järjehoidjad** kasuta filtrit **Alamgrupid**, et lülituda valikute **Ainult see grupp**, **Minu alamgrupid** ja **Kõik alamgrupid** vahel või liikuda otse alamgruppi.
 
-![Oatmilk Cooperative'i alamgrupid külgribal](subgroups_find_subgroups.png)
+![All Hands Sailing Clubi alamgrupid külgribal](subgroups_find_subgroups.png)
 
 <!-- translation-section: invite-to-a-subgroup -->
 
 ## Alamgruppi kutsumine
 
-Saad [kutsuda inimesi alamgruppi](/en/user_manual/groups/inviting_people) samamoodi nagu põhigruppi. Kui nad kuuluvad juba põhigruppi või mõnda teise alamgruppi, kus sa oled, sisesta nende nimi või vali see grupp, seejärel laienda see üksikuteks inimesteks ja eemalda kõik, keda sa ei soovi kutsuda.
+Saad [kutsuda inimesi alamgruppi](/en/user_manual/groups/member_management) samamoodi nagu põhigruppi. Kui nad kuuluvad juba põhigruppi või mõnda teise alamgruppi, kus sa oled, sisesta nende nimi või vali see grupp, seejärel laienda see üksikuteks inimesteks ja eemalda kõik, keda sa ei soovi kutsuda.
 
 <!-- translation-section: simultaneously-invite-people-to-subgroups-and-parent-group -->
 
@@ -127,11 +100,10 @@ Kui valid põhigrupi vahekaardil **Liikmed** nupu **Kutsu**, märgi ära kõik a
 
 Alamgruppidel võivad olla oma grupi administraatorid, kes ei ole põhigrupi administraatorid.
 
-Põhigrupi administraator saab liituda iga mittesalajase alamgrupiga ja määrata end alamgrupi administraatoriks. See ei kehti salajaste alamgruppide kohta. Üksikasju vaata lehelt [Alamgruppide haldamine](/en/user_manual/groups/member_management#managing-subgroups).
+Põhigrupi administraator saab liituda iga mittesalajase alamgrupiga ja määrata end alamgrupi administraatoriks. Vali alamgrupi lehel **Liitu grupiga**, seejärel ava selle vahekaardil **Liikmed** oma nime kõrval olev tegevuste menüü ja vali **Administraator**.
 
-![Nupp Liitu grupiga suletud alamgrupis](member_join_subgroup.png)
-
-![Tegevus Määra administraatoriks põhigrupi administraatorile](member_make_admin.png)
+>[!Note]
+>See ei kehti [privaatsusseadega **Salajane** alamgruppide](#privacy) kohta.
 
 <!-- translation-section: delete-a-subgroup -->
 

@@ -1,21 +1,21 @@
 ---
 title: Recueillir des contributions privées
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: 96cdacba0e5379e6
   enable-private-submissions: 1ab33dc1c6710bd4
   set-up-a-private-submission-process: 2185b80b02592e83
-  make-a-submission: 0c339128b0b170db
+  make-a-submission: 304d30468c306ff2
   review-submissions: f6d7dd2573cc5148
 title_source: e82ab76916d594f4
 title_generated: 0774715462c60afb
@@ -74,6 +74,8 @@ L’activation de cette permission ne rend pas les discussions du groupe publiqu
 ## Soumettre une contribution
 
 La personne qui souhaite soumettre une contribution ouvre le sous-groupe et sélectionne **Nouveau fil**. Loomio affiche les modèles de discussion du sous-groupe. La personne choisit le modèle approprié, répond aux questions et lance la discussion.
+
+![Vue d’un non-membre du sous-groupe fermé Youth Scholarships affichant le bouton Nouveau fil et aucune contribution privée d’autres candidats](non_member_submission_view.png)
 
 La discussion appartient au sous-groupe, et Loomio ajoute la personne qui l’a lancée en tant qu’invitée à ce fil, sans qu’elle devienne membre du sous-groupe. Elle peut participer à son propre fil avec l’équipe chargée de l’examen, mais ne peut pas voir les autres discussions ou contributions privées du sous-groupe.
 

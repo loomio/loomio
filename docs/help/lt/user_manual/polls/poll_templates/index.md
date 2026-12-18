@@ -2,38 +2,38 @@
 sections:
   introduction: 6faf3959a24d633a
   create-a-poll-template: 0fafc6275b6c9153
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  edit-a-default-template: 6f1e7050d20ed373
-  configure-the-template: 5fdb36299dd771b8
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  edit-a-default-template: 1b5ee9581264bcc9
+  configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
+  manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
   introduction: 333e9373dca1ad63
   create-a-poll-template: 1b5cbbd607a38c0c
-  save-a-poll-as-a-template: cfb0a6048027006a
-  start-a-new-template: 98a98ebd19fb259d
-  edit-a-default-template: 2d2a6c9749243b56
-  configure-the-template: 8f54b29e18fa1eaf
+  save-a-poll-as-a-template: c12dc3337fdf7372
+  start-a-new-template: 4e534a332e031e6d
+  edit-a-default-template: 745649dfa470c1db
+  configure-the-template: 7351c4ac4facdbba
   template-title-subtitle-and-help: 4c03f012077d8afc
   voting-method: 5e699b98c5b47c88
   example-title-details-and-tags: aa8e477371a630b5
-  response-options: eb26028140c9bd68
+  response-options: c992e2ebb29cff6c
   duration-and-settings: 3be14878e57b7858
-  manage-the-template-list: 48225c35e79850ee
+  manage-the-template-list: ae55436ea558d15f
   who-can-manage-templates: 486a7a736dbf142f
 title: Apklausų šablonai
 title_source: 114cca246e357304
 title_generated: cdd11f53cf087033
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -59,8 +59,6 @@ Pradedant balsavimą, pasirink skirtuką **Pasiūlymas** arba **Apklausa** ir pa
 
 Norint pakartotinai panaudoti esamą pasiūlymą ar apklausą, atidaryk jos veiksmų meniu ir pasirink **Išsaugoti kaip šabloną**.
 
-![Pasiūlymas su atidarytu veiksmų meniu ir paryškinta parinktimi Išsaugoti kaip šabloną](save_as_template.png)
-
 Balsavimo datos, balsuotojai, balsai, rezultatai ir apklausos išvada šablone neišsaugomi.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ Balsavimo datos, balsuotojai, balsai, rezultatai ir apklausos išvada šablone n
 
 Atidaryk šablonų sąrašą ir pasirink **Naujas šablonas**. Pradėk nuo pavyzdžio arba tuščio šablono, tada pasirink grupę, kuri jį naudos.
 
-![](proposal_template_setting.png)
+![Apklausų šablonų sąrašas su paryškintu mygtuku Naujas šablonas](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ Atidaryk šablonų sąrašą ir pasirink **Naujas šablonas**. Pradėk nuo pavyz
 
 Norint pritaikyti numatytąjį šabloną, pavyzdžiui, **Sutikimas**, atidaryk jo veiksmų meniu ir pasirink **Redaguoti šabloną**. Ši parinktis prieinama grupės administratoriams. Išsaugojus sukuriamas pasirinktinis šablonas tavo grupei, o numatytoji versija paslepiama jos šablonų sąraše.
 
-![Numatytasis šablonas Sutikimas su matomu veiksmu Redaguoti šabloną](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Šablono nustatymai
 
 Suteik šablonui pavadinimą ir paantraštę, apibūdinančius, kada jį naudoti. Pritaikyk kitus laukus, kad šablonas būtų paruoštas pakartotiniam naudojimui, tada pasirink **Išsaugoti šabloną**. Tada šablonas bus rodomas žmonėms pradedant naują pasiūlymą ar apklausą.
 
-[![Visa Politikos keitimo sutikimo proceso šablono forma](poll_template_new.png)](poll_template_new.png)
+![Regatos finansavimo siūlymo apklausos šablono forma, kurioje matomas pavadinimas, paantraštė, pagalbos tekstas ir balsavimo būdas](poll_template_new.png)
 
 Atskirose apklausose nustatymas **Priedus gali pridėti tik administratoriai** apriboja naujų failų ir įterptųjų paveikslėlių (įskaitant atsakymuose) pridėjimą tik gijos ir grupės administratoriams. Apklausos esamoje gijoje laikosi tos gijos priedų nustatymo. Šablono pakeitimas turi įtakos tik būsimoms apklausoms.
 
@@ -128,8 +124,6 @@ Tokie būdai kaip Pasiūlymas ir Pasirinkimas leidžia konfigūruoti atsakymo pa
 - **Reikšmė**: ką reiškia šios parinkties pasirinkimas; ir
 - **Priežasties raginimas**: klausimas, rodomas paaiškinant savo balsą.
 
-![](poll_type_edit_option.png)
-
 Apibrėžk parinktis taip, kad dalyviai galėtų jas atskirti nespėliodami. Reikšmės turi atitikti sprendimų priėmimo taisykles, kurias iš tikrųjų naudoja tavo grupė.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ Naudok veiksmų meniu šalia šablono, kad galėtum:
 - **Slėpti** jį nuo balsavimus pradedančių žmonių; arba
 - **Ištrinti** nebereikalingą pasirinktinį šabloną.
 
-![Grupės šablonų sąrašas su atidarytu Politikos keitimo sutikimo proceso veiksmų meniu](template_manage.png)
+![Grupės šablonų sąrašas su atidarytu Regatos finansavimo siūlymo veiksmų meniu](template_manage.png)
 
 Pasirink **Rodyti paslėptus šablonus**, kad peržiūrėtum arba atkurtum paslėptus šablonus. Numatytuosius šablonus gali paslėpti arba pritaikyti savo grupei, bet negali jų ištrinti.
 

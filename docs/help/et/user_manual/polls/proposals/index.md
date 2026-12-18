@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: c27e7b5638d8ddd3
-  choose-a-proposal-template: 7c5a2e9e21458613
+  choose-a-proposal-template: ce8db536458b35ca
   other-proposal-templates: 7afb58ba5f5394e4
   proposal-records: cdf88f28f9c84716
 title: Ettepanekud
 title_source: 834cfc1ee23734e1
 title_generated: 984618b909a5747f
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,7 +38,7 @@ See jaotis aitab sul valida ja kasutada Loomio vaikimisi ettepanekumalle. Täiel
 | [Nõusolek](consent/) | Kas seda on turvaline proovida või on sellele sisuline vastuväide? | Grupp kasutab nõusolekupõhist otsustamist |
 | [Konsensus](consensus/) | Milline on sinu seisukoht selle ettepaneku suhtes? | Grupp püüab saavutada ühist kokkulepet |
 
-![](proposal_templates_list.png)
+![Ettepaneku mallide valija, mis näitab malle Meelsuskontroll, Nõuanne, Nõusolek ja Konsensus](proposal_templates_list.png)
 
 Vali mall, mille vastusevalikud vastavad küsimusele, millele vajad vastust. Iga malli leht selgitab selle kasutusjuhte, seadistamist, hääletusvormi ja tulemusi.
 

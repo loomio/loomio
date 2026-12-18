@@ -18,7 +18,7 @@ Templates work well for processes your group repeats, such as project reviews, a
 4. The template's help appears at the top of the form as guidance.
 5. The member edits the title, context, tags, and invite list, then selects **Start discussion**.
 
-![](list.png)
+![Group discussion templates list showing the Regatta funding request template](list.png)
 
 Changing a template affects only discussions started after the change. Discussions already started from it keep their content and settings.
 
@@ -33,7 +33,7 @@ The **Invite** setting controls who the new discussion form invites by default. 
 
 Loomio's built-in templates, including **Blank template**, use **Everyone in the group**. If your group does not want every new discussion to notify all members, edit the templates your group uses and set **Invite** to **None**.
 
-![](use.png)
+![New discussion form pre-filled from the Regatta funding request template](use.png)
 
 The author can always change the invite list before starting the discussion. They can remove the group to notify nobody, or add specific people instead. This setting only affects notifications. Group members can still find and read the discussion in the group, whichever option you choose.
 
@@ -45,7 +45,7 @@ The group is added to the invite list only when the author is allowed to notify 
 
 Group admins can edit a template from the action menu beside it in the template list. The form has these settings:
 
-![](form.png)
+![Discussion template settings form for Regatta funding request](form.png)
 
 - **Template title**: the short name shown in the template list.
 - **Template subtitle**: one line explaining when to use the template.
@@ -65,9 +65,9 @@ Use a default title only when it will stay accurate. Otherwise, write an example
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Example: bottle trial review
+## Example: regatta funding request
 
-Oatmilk Cooperative reviews its returnable-bottle trial after each cycle. Its template is titled "Bottle trial review" and has a default title. It adds the "Bottle trial" tag. Its context asks members to read the weekly report and consider return rates, washing records, cafe feedback, and transport costs. It recommends a Sense check followed by Consent.
+All Hands Sailing Club uses a standard template whenever a fleet requests regatta funding. Its template is titled "Regatta funding request" and has a default title. It adds the "Regatta & Funding" tag. Its context includes a budget summary table and asks for a Treasurer reserve check before voting. It recommends a Sense check followed by Consent.
 
 This works as a template because the purpose and evidence stay the same each cycle. Only the observations and decisions change.
 

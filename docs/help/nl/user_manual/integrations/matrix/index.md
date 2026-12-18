@@ -1,14 +1,14 @@
 ---
 title: Matrix
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: 9951fd5bf7a4ada1
+  introduction: 073bda868062d7b8
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
 ---
@@ -29,9 +29,7 @@ Deze handleiding gebruikt de Element-client.
 
 2. Open in jouw Loomio-groep **Instellingen**, selecteer **Chatintegraties** en voeg een **Matrix**-chatintegratie toe.
 
-   ![Menu voor de Loomio Matrix-bot](loomio-add-matrix-bot.png)
-
-   ![Formulier voor de Loomio Matrix-bot](loomio-matrix-bot-form.png)
+   ![Het formulier voor de Matrix-chatintegratie met de velden voor naam, homeserver-URL, toegangstoken en chatruimte-ID](loomio-matrix-bot-form.png)
 
 3. Open in Element het menu van het botaccount en selecteer **Alle instellingen**.
 

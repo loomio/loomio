@@ -1,64 +1,95 @@
 ---
-title: Compiti
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+title: Checklist
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1c8fbf5fd4e7be46
-  add-a-task: 2e3141ad862d640d
-  name-and-assign-the-task-to-a-person: 7a3c928320e3c2a4
-  set-a-reminder: 5991fc639ca19605
-  mark-it-as-done: 793004b43676d64e
+  introduction: 1ebb4ca7303b08b6
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
+  working-with-items: d74545d03e449a0c
+  intended-limits: 2957594922ce7fe1
 generated:
-  introduction: 23f022bc69bf3b97
-  add-a-task: e497dad20b787caf
-  name-and-assign-the-task-to-a-person: 5aba08faadd2f927
-  set-a-reminder: 11586f86a8a24bab
-  mark-it-as-done: 77bb2afd77b27cc1
-title_source: b3a60e61a5233d05
-title_generated: '08f1667629806c39'
+  introduction: 10848bcfe0af5884
+  add-a-checklist: 3ab6d598a88a0a26
+  checklists-views: 48b7bde0246a2716
+  working-with-items: 9472ff405d3a17fc
+  intended-limits: 12c3347fbb73b705
+title_source: 4d03ed9d62c879a9
+title_generated: 7346030400bf2031
 ---
 
 <!-- translation-section: introduction -->
 
-# Assegna e monitora i compiti
+# Checklist
 
-Usa i compiti nelle conversazioni e nei commenti per indicare un'azione, assegnarla a qualcuno, impostare una scadenza e verificare se è stata completata.
+Le checklist ti permettono di aggiungere caselle di controllo interattive all'interno di discussioni, commenti, sondaggi e conclusioni, per poi visualizzare le voci aperte in un gruppo o assegnate a te.
 
-<!-- translation-section: add-a-task -->
+Le checklist vivono all'interno dei tuoi post anziché in un gestore di compiti separato. Il loro punto di forza è mantenere le azioni concordate accanto al contesto in cui sono state decise, come verbali di riunione, prossimi passi nella conclusione di un sondaggio, elenchi per la preparazione di un evento o l'indicazione di chi si è offerto volontario per un'azione.
 
-## Aggiungi un compito
+<!-- translation-section: add-a-checklist -->
 
-Mentre scrivi una conversazione o un commento, espandi la barra degli strumenti di formattazione e fai clic su **Lista di compiti**. Scrivi l'azione accanto alla casella di controllo.
+## Aggiungere una checklist
 
-![](tasklist1.png)
+Mentre scrivi una discussione, un sondaggio, una conclusione o un commento, espandi la barra degli strumenti di formattazione e seleziona **Checklist**, quindi digita ogni voce accanto alla relativa casella di controllo.
 
-<!-- translation-section: name-and-assign-the-task-to-a-person -->
+Se scrivi in Markdown, puoi creare checklist direttamente usando la sintassi standard delle caselle di controllo:
 
-## Indica il compito e assegnalo a una persona
+```markdown
+- [ ] Open item
+- [x] Completed item
+- [-] Dismissed item
+```
 
-Usa una @menzione nel compito per assegnarlo a un membro del gruppo. Il pulsante **Aggiungi scadenza** appare quando il compito è assegnato a qualcuno.
+Menziona un membro del gruppo con **@** all'interno di una voce della checklist per assegnargliela. Menzionare qualcuno gli invia una notifica come di consueto e aggiunge la voce alla sua vista personale **Checklist**.
 
-![](tasklist2.png)
+Includi una o più date nel formato `YYYY-MM-DD` (ad esempio, `2026-12-18`, oppure sia una data di promemoria sia una data di scadenza) in una voce della checklist assegnata per programmare una notifica alle 7:00 di ciascuna data nel fuso orario dell'utente assegnato, solo se la voce non è contrassegnata come completata o ignorata. Le notifiche seguono le preferenze di notifica della conversazione, del gruppo e dell'account dell'utente; le date scritte in altri formati (come `Dec 18`) non programmano promemoria e i gruppi in cui le Checklist sono disattivate ignorano i promemoria per le date.
 
-Apri **Compiti** in **Tutti i gruppi** per vedere i compiti assegnati a te nei tuoi gruppi, oppure apri **Compiti** nella pagina di un gruppo per vedere i compiti di quel gruppo. I compiti sono raggruppati per conversazione o sondaggio e puoi filtrarli per stato (**Da fare**, **Eseguiti** o **Tutto**), scadenza (**Scaduti**, **Prossimi 7 giorni**, **Più avanti** o **Senza scadenza**), assegnatario (nella pagina di un gruppo), sottogruppo, tag di categoria o ricerca.
+![Barra degli strumenti dell'editor che evidenzia Checklist con una voce della checklist della regata assegnata](tasklist2.png)
 
-![](task_list.png)
+<!-- translation-section: checklists-views -->
 
-<!-- translation-section: set-a-reminder -->
+## Viste delle checklist
 
-## Imposta un promemoria
+Loomio raccoglie le voci delle checklist dalle conversazioni sbloccate in due viste, raggruppate per la conversazione, il sondaggio o il commento a cui appartengono:
 
-Fai clic su **Aggiungi scadenza** per scegliere una scadenza e quando Loomio deve inviare un promemoria via email alla persona a cui è assegnato il compito. Da questa finestra puoi anche rimuovere una scadenza esistente.
+- **Tutti i gruppi → Checklist** mostra le voci delle checklist nei tuoi gruppi in cui sei stato **@menzionato**.
+- **Pagina del gruppo → Checklist** mostra le voci delle checklist in tutto il gruppo (e facoltativamente nei sottogruppi), con filtri per stato (**Da fare**, **Eseguiti**, **Ignorati** o **Tutte**), persona, sottogruppo, tag di categoria e ricerca.
 
-![](taskreminderform.png)
+Ogni voce rimanda direttamente al post di origine così puoi leggere il contesto circostante. Le conversazioni e i post con checklist mostrano anche un contatore compatto di completamento (come **2/5**) nelle anteprime delle conversazioni, nelle intestazioni delle voci e nelle schede Checklist, contando le voci aperte e completate ed escludendo quelle ignorate. Quando una conversazione viene bloccata, le voci della sua checklist scompaiono automaticamente dalle viste attive delle Checklist pur rimanendo intatte nella conversazione.
 
-<!-- translation-section: mark-it-as-done -->
+Gli amministratori del gruppo possono attivare o disattivare la scheda Checklist in **Impostazioni → Funzionalità**.
 
-## Segna il compito come completato
+![Pagina Checklist della dashboard che mostra voci aperte e completate della regata con i filtri](task_list.png)
 
-![](taskdone.png)
+<!-- translation-section: working-with-items -->
 
-Fai clic sulla casella di controllo accanto a un compito per segnarlo come completato. Puoi farlo mentre modifichi il testo, mentre lo leggi se il compito è assegnato a te, oppure dalla pagina **Compiti**. Fai di nuovo clic sulla casella per riaprire il compito.
+## Completare, ignorare e modificare le voci
+
+![Contesto della conversazione visualizzato che mostra una voce completata della checklist contrassegnata](taskdone.png)
+
+Le voci delle checklist hanno tre stati, tutti salvati direttamente nel contenuto del post:
+
+- **Aperta (`[ ]`):** appare sotto **Da fare** e contribuisce al conteggio del badge delle voci aperte.
+- **Fatto (`[x]`):** seleziona la casella di controllo accanto a una voce durante la modifica, durante la lettura del post o dalla vista **Checklist**. Selezionala di nuovo per riaprire la voce.
+- **Ignorati (`[-]`):** seleziona **Ignora** su una voce aperta nella vista **Checklist** quando una voce non è più necessaria. La voce rimane visibile nel post come barrata invece di cancellare gli appunti della riunione e non conta più come aperta. Seleziona **Ripristina** nella vista **Checklist** (oppure seleziona la sua casella ignorata nel post) per riaprirla.
+
+### Permessi e cronologia
+
+- **Contrassegnare o ignorare:** chiunque possa modificare il post — o chiunque sia **@menzionato** in quella voce della checklist — può contrassegnarla come completata, riaprirla o ignorarla. Ciò significa che una persona a cui è stata assegnata una voce nel commento di un altro membro può completarla o ignorarla senza aver bisogno del permesso di modificare quel commento.
+- **Modificare o eliminare:** nella vista **Checklist**, seleziona **Modifica** su una scheda per modificare o eliminare le voci della checklist nella discussione, nel sondaggio o nel commento di origine. Il pulsante **Modifica** appare solo quando hai il permesso di modificare quel post.
+- **Cronologia delle revisioni:** poiché gli stati delle checklist risiedono nel contenuto del post, contrassegnare, ignorare, modificare o eliminare una voce viene registrato nella cronologia delle revisioni del post.
+
+Le checklist vengono riportate anche nelle notifiche email (`☐`, `☑`, `⊘`), nelle integrazioni di chat e nelle esportazioni Markdown.
+
+<!-- translation-section: intended-limits -->
+
+## Limiti intenzionali
+
+Le checklist sono intenzionalmente leggere affinché Loomio rimanga concentrato sulla discussione e sul processo decisionale, invece di diventare un sistema di gestione dei progetti.
+
+- Non ci sono selettori di data, pianificazioni personalizzate dei promemoria, priorità, dipendenze, bacheche Kanban o flussi di lavoro per compiti ricorrenti.
+- Le checklist funzionano al meglio per brevi elenchi di azioni concrete legate a una conversazione o a una decisione.
+- Se il tuo team ha bisogno di monitorare progetti o sprint, mantieni la decisione e la conclusione ad alto livello in Loomio e inserisci un link al tuo strumento dedicato di gestione dei progetti. Vedi [Integrazioni](/en/user_manual/integrations) per scoprire come Loomio si integra con altri strumenti.

@@ -1,18 +1,18 @@
 ---
 title: דיונים
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 3a4c1b2f305d670a
+  introduction: 79a9a2bda56b189d
   common-uses: b9233fd83b318f0b
   boards-and-governance: b81ffd168600b865
   member-participation: 54ff7fd8c1e98a11
@@ -36,7 +36,7 @@ title_generated: 6e141552b0600ac3
 
 ככל שמתפרסמות תגובות והצבעות, נבנה בשרשור תיעוד של אבני דרך שניתן לעבור אליהן בכל עת. כדי להתחיל, ניתן לעיין ב[פתיחת דיון](/en/user_manual/discussions/starting_a_discussion/) וב[שימוש בשרשורים](/en/user_manual/discussions/using_discussions/).
 
-![הדיון על בקבוקים להחזרה ללקוחות בית הקפה, עם תגובה והצעה](discussion-example.png)
+![הדיון על מרוצי בין הערביים בחורף ופרוטוקול הבטיחות במים, עם תגובה והצעה](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

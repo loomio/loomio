@@ -1,37 +1,37 @@
 ---
 title: Szavazók kezelése
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: ec35e6e9f4579e9a
-  invite-people-to-vote-in-a-poll: b92ddd0abc8218a3
+  invite-people-to-vote-in-a-poll: 2fe56b0a0eb30c5b
   invite-guests-or-experts: '053807ad6efb2899'
   engage-people-while-a-poll-is-running: 0e96138790e25658
   add-voters-to-the-poll: 86cbf0392afc8445
   remove-people-from-the-poll: 99031bc8968afc76
   remind-people-to-vote: 197ee5be3b2202ce
-  view-notification-history: f494da2afc410f43
+  view-notification-history: '0691e614080e52ce'
   close-early: b6b92deedf3693ee
   reopen: 076ea1a20a92eed8
-  choose-an-audience: 3b6a559dca2036b2
-  check-your-recipients: 4841e647c9e622c8
+  choose-an-audience: c87a13a4af32e1f4
+  check-your-recipients: 81f4118617eb6b0c
   send-the-invitations: 56561d4102fb3626
 title_source: 10858faa0464257e
 title_generated: 12376556fe21b2f2
@@ -52,8 +52,6 @@ A **Szavazók kezelése** funkcióval szavazati jogot adhatsz embereknek, és me
 
 Miután elindítasz egy szavazást a **Csak kiválasztott személyek** beállítással, automatikusan megnyílik a **Szavazók kezelése** ablak. A szavazásnál a **Szavazók kezelése** lehetőséget választva is megnyithatod.
 
-![A Szavazók kezelése gomb egy szavazás alján](proposal_after_start.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ### Válaszd ki a címzetteket
@@ -72,15 +70,13 @@ Egy [közvetlen szálban](/en/user_manual/discussions/direct_discussions) a list
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Válassz ki egy címzetti kört, hogy egyszerre hívd meg az oda tartozó embereket. Az **Oatmilk Cooperative** kiválasztásával például az adott csoport minden tagja bekerül a címzettek közé. Egy csatlakoztatott csevegőszobát is kiválaszthatsz, hogy ott tedd közzé a meghívót — a csevegőszobában való közzététel nem adja hozzá annak tagjait szavazóként.
+Válassz ki egy címzetti kört, hogy egyszerre hívd meg az oda tartozó embereket. Az **All Hands Sailing Club** kiválasztásával például az adott csoport minden tagja bekerül a címzettek közé. Egy csatlakoztatott csevegőszobát is kiválaszthatsz, hogy ott tedd közzé a meghívót — a csevegőszobában való közzététel nem adja hozzá annak tagjait szavazóként.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Ellenőrizd, kik szerepelnek a címzettek között
 
 Miután kiválasztasz egy címzetti kört, a mező megjeleníti a nevét és az oda tartozó emberek számát. Ellenőrizd ezt a számot a meghívó elküldése előtt.
-
-![Az Oatmilk Cooperative kiválasztva, a címzettek száma a mező alatt látható](proposal_invite_members.png)
 
 Kattints a címzetti kör nevére az egyes emberek listájának kibontásához. Ezután a név melletti **×** kiválasztásával kihagyhatod az illetőt ebből a meghívóból. Ezzel nem távolítod el a csoportból.
 
@@ -142,7 +138,7 @@ Válaszd az **Emlékeztet** lehetőséget a szavazásnál, válaszd ki a címzet
 
 Nyisd meg a szavazás hárompontos menüjét (**⋯**), és válaszd az **Értesítési előzmények** lehetőséget. Itt láthatod, kit hívtak meg, mikor küldték el az egyes meghívókat, és elolvasták-e őket, ha ez az információ rendelkezésre áll.
 
-![Értesítési előzmények egy szavazási meghívó címzettjeivel](../../discussions/notifying_people/poll_notification_example.png)
+![Értesítési előzmények egy szavazási meghívó címzettjeivel](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

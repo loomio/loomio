@@ -20,6 +20,7 @@ class GroupExportService
     'topics' => %w[anonymous_polls_count closed_polls_count members_count],
     'polls' => %w[voters_count undecided_voters_count none_of_the_above_count stance_counts],
     'tags' => %w[taggings_count],
+    'tasks' => %w[author_id doer_id due_on remind remind_at uid],
     'users' => %w[bounces_count complaints_count]
   }.freeze
 
@@ -103,6 +104,7 @@ class GroupExportService
     topics: {
       discussions: %w[topic_id],
       polls: %w[topic_id],
+      tasks: %w[topic_id],
       topic_items: %w[topic_id],
       topic_readers: %w[topic_id]
     },
@@ -180,7 +182,6 @@ class GroupExportService
       reactions: %w[user_id],
       stances: %w[participant_id inviter_id],
       subscriptions: %w[owner_id],
-      tasks: %w[doer_id author_id],
       tasks_users: %w[user_id],
       versions: %w[whodunnit]
     }
@@ -441,7 +442,7 @@ class GroupExportService
             translate_notification_payload!(attrs, migrate_ids) if table == 'notifications'
             record = klass.new(attrs)
             prepare_record_for_import!(record, table, data['record'], klass, reset_keys)
-            klass.import([record], validate: false)
+            insert_imported_record!(klass, record)
           end
         end
 
@@ -665,6 +666,17 @@ class GroupExportService
     if table == 'groups'
       record.handle = GroupService.suggest_handle(name: record.handle, parent_handle: nil)
     end
+  end
+
+  def self.insert_imported_record!(klass, record)
+    pk = klass.primary_key
+    writable_columns = klass.columns.reject(&:virtual?).map(&:name)
+    attributes = record.attributes.slice(*writable_columns)
+    attributes.delete(pk) if pk && attributes[pk].nil?
+    klass.all_timestamp_attributes_in_model.each do |column|
+      attributes.delete(column) if attributes[column].nil?
+    end
+    klass.insert!(attributes, returning: [])
   end
 
   def self.download_attachment(record_data, new_id)

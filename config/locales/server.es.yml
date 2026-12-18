@@ -446,14 +446,6 @@ es:
     reset_email_timeframe: Puedes tardar hasta 5 minutos para que llegue el correo electrónico. si no lo recibes asegúrate de mirar en tu carpeta de correo no deseado.
     length_restriction: La contraseña debe tener al menos 8 caracteres.
     forbidden_passwords: Contraseñas comunes como "contraseña' están prohibidas para mantener tu cuenta segura.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Recordatorio de tarea: %{name}'
-      greeting: 'Hola %{name}, la siguiente tarea debe realizarse %{due}:'
-      view_task: Ver en %{site_name}
-      update_or_comment: Si ya has completado esta tarea, haz clic. Si no está completa, comparte una actualización de progreso.
-      due_today: hoy
-      due_in_count_days: "%{count} días"
   group_mailer:
     resend: 'RECORDATORIO: %{member} está esperando que te unas %{group_name}'
     destroy_warning:

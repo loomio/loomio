@@ -1,26 +1,26 @@
 ---
 title: תגיות קטגוריה
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 5d25152170153634
-  apply-tags: 49e879c19598814f
-  create-tags: 44525df7fa376cad
-  edit-tags: bea4236bc396883b
-  edit-tag-in-thread-or-poll: d823c5d6db90bcff
+  introduction: effbeb1d4d3e3dbc
+  apply-tags: deb97ac735b81cc1
+  create-tags: df07605d879b202a
+  edit-tags: 804f50dc35109bfd
+  edit-tag-in-thread-or-poll: a5a7061ba0acf435
   template-tags: 19c49e3711b03226
   tag-contributions: eb71043534cb4c20
   find-tagged-contributions: 265d983be2e52734
@@ -39,7 +39,7 @@ title_generated: ba4a4c7ac3257538
 
 בעמוד **כל הקבוצות** או בעמוד קבוצה, יש לבחור **תגיות** מעל רשימת השרשורים, הסקרים או המשימות ולבחור תגית כדי להציג פריטים עם אותה תגית. ניתן להקליד בשדה הסינון כדי לחפש ברשימה ארוכה.
 
-![](tags_view.png)
+![תפריט סינון התגיות של הקבוצה המציג את תגיות All Hands Sailing Club ואת האפשרות עריכת תגיות](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ title_generated: ba4a4c7ac3257538
 
 ניתן לתייג דיונים, סקרים, מסקנות ותגובות שנוצרו באמצעות החשבון האישי. מנהלי קבוצות, מנהלי שרשורים ובעלי הרשאה לערוך את הקשר הדיון יכולים לתייג כל פריט בשרשור שאינו נעול. בשרשורים ישירים, כל המשתתפים יכולים לתייג כל פריט.
 
-בעת יצירת שרשור או סקר, יש לבחור בשדה **תגיות** ולבחור תגית אחת או יותר.
-
-![](tags_add_new.png)
-
-ניתן להתחיל להקליד כדי לסנן את הרשימה. כדי להסיר תגית, יש לבחור בה שוב או לבחור בסמל **×** שעל התגית.
+בעת יצירת שרשור או סקר, יש לבחור בשדה **תגיות** ולבחור תגית אחת או יותר. ניתן להתחיל להקליד כדי לסנן את הרשימה. כדי להסיר תגית, יש לבחור בה שוב או לבחור בסמל **×** שעל התגית.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ title_generated: ba4a4c7ac3257538
 
 כדי ליצור תגית בעת יצירת שרשור או סקר, יש להקליד את שמה בשדה **תגיות** וללחוץ על Enter.
 
-![יצירת תגית חדשה](tags_create_new.png)
+![הוספת תגית מועדון והקלדת תגית Boatyard חדשה בשדה תגיות](tags_create_new.png)
 
-![תגית חדשה נוצרה](tags_created_new.png)
-
-יש להשתמש בשמות קצרים ומוכרים, כגון כספים, ממשל, אריזה או שותפויות עם בתי קפה.
+יש להשתמש בשמות קצרים ומוכרים, כגון כספים, ממשל, תחרויות שיט או צי המועדון.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ title_generated: ba4a4c7ac3257538
 
 בעמוד הקבוצה, יש לפתוח את **תגיות** ולבחור באפשרות **עריכת תגיות**, או לפתוח את **הגדרות** ולבחור באפשרות **תגי קטגוריה**.
 
-![עריכת תגיות קטגוריה](tags_edit_new.png)
+יש לבחור בסמל העיפרון שליד תגית כדי לשנות את שמה או לבחור צבע, ואז לבחור **שמירה**.
 
-כדי לערוך תגית, יש לבחור בסמל העיפרון שלידה.
-
-![עריכת תגיות קטגוריה](tags_edit_new_pencil.png)
-
-יש לשנות את שם התגית או לבחור צבע, ואז לבחור **שמירה**.
-
-![עריכת צבע תגית](tags_edit_name.png)
+![חלונית ניהול תגיות הקטגוריה בעת עריכת שם וצבע של תגית](tags_edit_name.png)
 
 כדי למזג תגית עם תגית אחרת, יש לבחור בסמל המיזוג שלידה ולבחור את התגית שתישאר. כל הפריטים עם התגית הישנה עוברים לתגית שנבחרה.
 
 כדי למחוק תגית, יש לבחור **מחיקה** (או את סמל פח האשפה). פעולה זו מסירה את התגית מכל דיון, סקר, מסקנה ותגובה בארגון.
-
-![מחיקת תגית](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ title_generated: ba4a4c7ac3257538
 
 חלונית הבחירה מציגה תגיות המשמשות בקבוצה הנוכחית, תגיות של הארגון שאינן בשימוש ותגיות שנבחרו לפריט התוכן. בארגון עם כמה קבוצות, יש לבחור **הצגת תגיות מקבוצות אחרות** כדי לכלול תגיות שמשמשות רק בקבוצות אחרות, או **הצג תגיות ששימשו בקבוצה זו** כדי לצמצם שוב את הרשימה.
 
-![עריכת תגיות בשרשור](tags_thread_edit.png)
+![בורר התגיות המוטמע פתוח בכותרת של שרשור](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

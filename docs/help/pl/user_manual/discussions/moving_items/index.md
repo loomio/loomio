@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 1b989b7a113a9d82
+  introduction: a945a9880407ac4f
 generated:
-  introduction: 123ffbf589971896
+  introduction: 1d2b00a906d83940
 title: Przenoszenie elementów między wątkami
 title_source: d5f8d27c1ae21eb0
 title_generated: 8ad850b0c3c0c25e
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -23,20 +23,16 @@ Administratorzy grupy mogą przenosić elementy. Członkowie również mogą prz
 
 1. Otwórz menu z trzema kropkami (**⋯**) przy elemencie i wybierz **Przenieś element**.
 
-![](../using_discussions/comment_move.png)
-
 2. Zaznacz pola wyboru przy elementach, które chcesz przenieść, a następnie wybierz **Przenieś** na pasku u góry wątku.
 
-![](../using_discussions/comment_select.png)
-
-![](../using_discussions/move_items.png)
+![Wątek w trybie wyboru z zaznaczonym komentarzem i paskiem Przenieś u góry](../using_discussions/comment_select.png)
 
 3. Wybierz docelową grupę lub podgrupę, a następnie wyszukaj istniejącą dyskusję. Aby zamiast tego utworzyć nową dyskusję, wybierz **Nowa dyskusja**, dodaj tytuł i kontekst, a następnie wybierz **Rozpocznij dyskusję**.
 
-![](../using_discussions/move_items_new_thread.png)
+![Okno dialogowe przenoszenia elementów z wyszukiwaniem miejsca docelowego i opcją rozpoczęcia nowego wątku](../using_discussions/move_items_modal.png)
 
 Wybrane elementy zostaną przeniesione z pierwotnego wątku do wątku docelowego.
 
-![](../using_discussions/new_thread.png)
+![Nowy wątek utworzony z przeniesionego komentarza dotyczącego konserwacji przyczepy](../using_discussions/new_thread.png)
 
 Jeśli pierwotny wątek nie jest już potrzebny, możesz go [zablokować](/en/user_manual/discussions/using_discussions/#lock-or-unlock-a-thread). Usuń go tylko wtedy, gdy masz pewność, że nie będzie już potrzebny.

@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 254136c79634055f
-  open-invite-people: cc754baec7003e44
-  choose-an-audience: 38af37e9981c02fd
-  check-your-recipients: 7ee38e65c25c59b8
+  open-invite-people: 7cf06bb27b0b193e
+  choose-an-audience: 1c512f5549bc62e7
+  check-your-recipients: 18cbfb1feb799791
   invite-by-name-or-email: 4e03ee6244e02250
   guest-access: 86875b8207ecf0e4
   send-invitations-and-notifications: 81f3388accba3f38
@@ -20,11 +20,11 @@ generated:
 title: Inimeste kutsumine
 title_source: b926eb8921d85971
 title_generated: bef923b0bdfba4b0
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,9 +37,7 @@ Kutsu inimesi, et juhtida nende tähelepanu arutelule või anda külalistele lig
 
 ## Ava inimeste kutsumine
 
-Vali lõime paremas külgribal **Kutsu inimesi**, et avada **Halda lõime liikmeid**.
-
-![Kutsu inimesi lõime külgribal](thread_invite_icon.png)
+Vali lõime paremal külgribal **Kutsu inimesi**, et avada **Halda lõime liikmeid**.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Vali oma grupi nimi, et teavitada selle liikmeid arutelust. Neil on grupi liikme
 
 Teise grupi valimine kutsub selle liikmed sellesse arutellu. Kõik, kes ei kuulu arutelu enda gruppi, liituvad külalisena: nad saavad seda lõime lugeda ja selles osaleda ilma grupiga liitumata või selle teisi privaatseid arutelusid nägemata.
 
-Näiteks saab alamgrupp **Bottle Trial Board** kutsuda oma põhigrupi **Oatmilk Cooperative** pudelikatsetust arutama. Ühistu liikmed, kes ei kuulu juhatusse, liituvad külalistena ainult selle lõime jaoks.
+Näiteks saab alamgrupp **Committee** kutsuda oma põhigrupi **All Hands Sailing Club** talvist ohutusprotokolli üle vaatama. Klubi liikmed, kes ei kuulu komiteesse, liituvad külalistena ainult selle lõime jaoks.
 
-![Põhigrupp Oatmilk Cooperative valitud kutseks Bottle Trial Boardi arutellu koos adressaatide arvu ja sõnumiga, mis palub kõigil plaani üle vaadata](thread_invite_parent_group.png)
+![Põhigrupp All Hands Sailing Club valitud kutseks Committee arutellu koos adressaatide arvu ja kutsesõnumiga](thread_invite_parent_group.png)
 
 ### Kutsu delegaadid
 
@@ -80,7 +78,7 @@ Vali ühendatud vestlusruum, et postitada kutse selle vestlusroboti kaudu. Vestl
 
 Pärast grupi või kanali valimist kontrolli välja all olevat adressaatide arvu. Klõpsa grupi nimel, et avada see üksikute inimestena, ja vali **×** igaühe kõrval, keda soovid välja jätta. See ei eemalda neid nende grupist ega võta ära neil juba olevat ligipääsu.
 
-![Põhigrupi adressaadid lahti klõpsatud kujul Samira Pateli ja Alex Morganina koos eemaldamisnupuga iga nime kõrval](thread_invite_expand.png)
+![Põhigrupi adressaadid lahti klõpsatud üksikuteks klubi liikmeteks koos eemaldamisnupuga iga nime kõrval](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

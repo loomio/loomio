@@ -2,27 +2,27 @@
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: eff236b4e1a82d63
   when-to-use-rank: 65a7646e3593f0f9
-  example-rank-bottle-designs: 154154df21d073ac
-  set-up-the-poll: 1de8e63c4926482f
-  vote: 46904f242fbc4b05
-  read-the-results: 17b390483e359196
-  share-an-outcome: b17f85b78a56dd53
+  example-rank-bottle-designs: 39521ff57d3be333
+  set-up-the-poll: e872708c3f324f6f
+  vote: 2c766161bc1a69d4
+  read-the-results: 6d2c9a56f3f132dc
+  share-an-outcome: 0fba28749314861a
 title: Seřazení
 title_source: a4130d7d2c3a137f
 title_generated: b5a50b0bd33b9d2d
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,17 +47,17 @@ Seřazení určuje pořadí podle bodů, nejde o poměrné zastoupení. Pokud ch
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## Příklad: seřazení návrhů lahví
+## Příklad: seřazení tříd tréninkových plachetnic
 
-Družstvo Oatmilk žádá členy, aby seřadili čtyři návrhy lahví pro zkušební provoz s vratnými lahvemi. Účastníci zvažují manipulaci, odolnost, potřeby zákazníků, skladování a kompatibilitu s mycím zařízením.
+Jachtařský klub All Hands žádá trenéry a jachtaře, aby seřadili čtyři třídy malých plachetnic pro nadcházející rozšíření flotily. Účastníci zvažují stabilitu pro začátečníky, dobu nastrojení, dostupnost náhradních dílů a místo ve stojanech v loděnici.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Nastav anketu
 
-Uveď, o čem seřazení rozhodne, a přidej možnosti. Nastavením **Počtu voleb** urči, kolik možností může každý člověk seřadit. Pokud například hlasující mohou seřadit až 3 možnosti, jejich první volba získá 3 body, druhá 2 body, třetí 1 bod a nezařazené možnosti získají 0 bodů.
+Uveď, o čem seřazení rozhodne, a přidej možnosti. Nastav **Počet možností** a urči, kolik možností může každý člověk seřadit. Pokud například hlasující mohou seřadit až 3 možnosti, jejich první volba získá 3 body, druhá 2 body, třetí 1 bod a nezařazené možnosti získají 0 bodů.
 
-![](form.png)
+![Formulář ankety Seřazení zobrazující čtyři třídy cvičných plachetnic a počet možností](form.png)
 
 Pokud potřebuješ úplné pořadí, vyžaduj seřazení všech možností. Povol méně voleb, pokud účastníci nemusí mít dost informací k seřazení všech možností. Zobrazení možností v náhodném pořadí pomáhá předejít zvýhodnění možností uvedených na začátku.
 
@@ -67,9 +67,9 @@ Pokud potřebuješ úplné pořadí, vyžaduj seřazení všech možností. Povo
 
 Účastníci přetažením seřadí možnosti podle svých preferencí, přičemž číslo 1 označuje jejich první volbu. Mohou přidat důvod hlasu, ve kterém své pořadí vysvětlí.
 
-![](voting.png)
+![Seřazení čtyř tříd malých plachetnic podle preferencí a přidání důvodu hlasu](voting.png)
 
-V tomto příkladu hlasující řadí **500ml láhev z hnědého skla** na první místo a **500ml láhev z čirého skla** na druhé, protože obě vyhovují stávajícím skladovacím prostorům a mycímu zařízení kavárny.
+V tomto příkladu hlasující řadí na první místo **RS Feva** a vysvětluje, jak spojuje výuku jachtingu pro mládež i dospělé s minimální údržbou trupu.
 
 <!-- translation-section: read-the-results -->
 
@@ -77,15 +77,15 @@ V tomto příkladu hlasující řadí **500ml láhev z hnědého skla** na prvn�
 
 Výsledky spojují všechny odevzdané hlasy do celkového pořadí podle bodů. U každé možnosti uvádějí:
 
-- **Pořadí**: její pozici v celkovém pořadí;
+- **Seřazení**: její pozici v celkovém pořadí;
 - **% bodů**: její podíl ze všech přidělených bodů;
 - **Body**: celkový počet bodů ze všech odevzdaných hlasů;
 - **Průměr**: průměrný počet bodů na hlasujícího; a
 - **Hlasující**: kolik lidí ji zařadilo do svého pořadí.
 
-![](results.png)
+![Výsledky ankety typu Seřazení zobrazující pořadí, procento bodů, celkový počet bodů, průměr a počet hlasujících](results.png)
 
-V tomto příkladu je na prvním místě **500ml láhev z hnědého skla**, za ní následují **500ml láhev z čirého skla** a **750ml láhev z hnědého skla**. Skupina může nejprve vyzkoušet návrh na prvním místě a ostatní si ponechat v daném pořadí jako záložní možnosti.
+V tomto příkladu je na prvním místě **RS Feva**, za ní následují **Optimist** a **ILCA / Laser**. Klub se může nejprve zaměřit na třídu na prvním místě a ostatní si ponechat v daném pořadí jako záložní možnosti.
 
 Různé způsoby hlasování mohou vést ke stejnému součtu bodů. Pokud mají možnosti podobný počet bodů nebo je rozhodnutí důležité, prohlédni si jednotlivé hlasy a jejich důvody.
 
@@ -94,5 +94,3 @@ Různé způsoby hlasování mohou vést ke stejnému součtu bodů. Pokud mají
 ## Sdílej závěr
 
 Po uzavření ankety sdílej závěr. Uveď, kterou možnost skupina zvolí a co se stane, pokud ji nebude možné uskutečnit. Další informace o závěrech najdeš v části [Sdílej závěr](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Závěr, který vybírá návrh lahve na prvním místě](outcome.png)

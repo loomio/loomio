@@ -1,15 +1,15 @@
 ---
 title: Адреса електронної пошти
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: ee91c14d97992365
+  introduction: 1e7b8a3f548b2aab
   preventing-unauthorized-emails: cd17e5a96a9081cf
 title_source: f2488fd4ef4adbc6
 title_generated: ef603565033e32ac
@@ -17,9 +17,9 @@ title_generated: ef603565033e32ac
 
 <!-- translation-section: introduction -->
 
-# Надішліть електронний лист, щоб створити тему у вашій групі
+# Адреса електронної пошти групи
 
-Кожна група в Loomio має власну адресу електронної пошти. ви можете надіслати або переслати лист на цю адресу, щоб створити нову тему в групі.
+Кожна група в Loomio має власну адресу електронної пошти. Ви можете надіслати або переслати лист на цю адресу, щоб створити нову тему в групі.
 
 Адресу електронної пошти групи можна знайти в розділі **Налаштування** на сторінці групи:
 

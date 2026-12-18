@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
   template-tags: 3ddcc6c204aa843f
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 2ceaba8af1caa10e
-  apply-tags: 4993bbc247dcd221
-  create-tags: b68d1860ef372c40
+  introduction: 18a11bd1eba0d2c8
+  apply-tags: 5036aa3b9eeb95db
+  create-tags: 74457d5c51ddb83d
   template-tags: 84fba01b373f8f8b
-  edit-tags: 55be7e7cffe9a340
-  edit-tag-in-thread-or-poll: 1c4095b4e6a1f566
+  edit-tags: 1261e310df7cfb40
+  edit-tag-in-thread-or-poll: 367ef7df98b50f11
   tag-contributions: 5fee5ff94d8f71aa
   find-tagged-contributions: def9c93db6e10e0d
   global-search: 5ae0c263df9ad602
 title: Kategoritagger
 title_source: c86f6830bf302394
 title_generated: c5f94381ff2d2ed5
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Tagger tilhører hele organisasjonen. En tagg som opprettes i en hovedgruppe, de
 
 På **Alle grupper** eller en gruppeside velger du **Tagger** over listen over tråder, avstemninger eller oppgaver og velger en tagg for å vise elementer med den taggen. Skriv i filterfeltet for å søke i en lang liste.
 
-![](tags_view.png)
+![Filtermenyen Tagger for gruppen, som viser tagger for All Hands Sailing Club og Rediger tagger](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ På **Alle grupper** eller en gruppeside velger du **Tagger** over listen over t
 
 Du kan legge til tagger på dine egne diskusjoner, avstemninger, konklusjoner og kommentarer. Gruppeadminer, trådadminer og personer med tillatelse til å redigere diskusjonens kontekst kan legge til tagger på alle elementer i en ulåst tråd. I direktetråder kan alle deltakere legge til tagger på alle elementer.
 
-Når du starter en tråd eller avstemning, velger du feltet **Tagger** og én eller flere tagger.
-
-![](tags_add_new.png)
-
-Begynn å skrive for å filtrere listen. Velg en tagg på nytt, eller velg **×** på taggen, for å fjerne den.
+Når du starter en tråd eller avstemning, velger du feltet **Tagger** og én eller flere tagger. Begynn å skrive for å filtrere listen. Velg en tagg på nytt, eller velg **×** på taggen, for å fjerne den.
 
 <!-- translation-section: create-tags -->
 
@@ -61,15 +57,13 @@ Hvem som kan opprette tagger, avhenger av roller og tillatelser i gruppen:
 
 - **Adminer i hovedgruppen** kan alltid opprette tagger for hovedgruppen og undergruppene.
 - **Adminer i undergrupper** kan opprette tagger når de legger til tagger på innhold i undergruppen sin.
-- **Gruppemedlemmer** som kan legge til tagger på innhold, kan også opprette tagger når **Medlemmer kan opprette tagger** er aktivert (aktivert som standard). Hvis en gruppeadmin deaktiverer dette, kan medlemmer bare bruke eksisterende tagger i organisasjonen og standardtagger fra maler i den gruppen.
+- **Gruppemedlemmer** som kan legge til tagger på innhold, kan også opprette tagger når **Medlemmer kan lage tagger** er aktivert (aktivert som standard). Hvis en gruppeadmin deaktiverer dette, kan medlemmer bare bruke eksisterende tagger i organisasjonen og standardtagger fra maler i den gruppen.
 
 For å opprette en tagg når du starter en tråd eller avstemning, skriver du navnet i feltet **Tagger** og trykker på Enter.
 
-![opprett ny tagg](tags_create_new.png)
+![Legger til en klubbtagg og skriver inn en ny Boatyard-tagg i feltet Tagger](tags_create_new.png)
 
-![ny tagg opprettet](tags_created_new.png)
-
-Bruk korte, gjenkjennelige navn som Økonomi, Styring, Emballasje eller Kafésamarbeid.
+Bruk korte, gjenkjennelige navn som Økonomi, Styring, Regattaer eller Klubbflåte.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Bare adminer i hovedgruppen kan endre navn og farge på, slå sammen eller slett
 
 På gruppesiden åpner du **Tagger** og velger **Rediger tagger**, eller åpner **Innstillinger** og velger **Kategoritagger**.
 
-![rediger kategoritagger](tags_edit_new.png)
+Velg blyantikonet ved siden av en tagg for å endre navnet eller velge en farge, og velg deretter **Lagre**.
 
-Velg blyantikonet ved siden av en tagg for å redigere den.
-
-![rediger kategoritagger](tags_edit_new_pencil.png)
-
-Endre taggnavnet eller velg en farge, og velg deretter **Lagre**.
-
-![rediger taggfarge](tags_edit_name.png)
+![Modalvinduet Administrer kategoritagger der navn og farge på en tagg redigeres](tags_edit_name.png)
 
 For å slå sammen en tagg med en annen velger du sammenslåingsikonet ved siden av den og velger taggen du vil beholde. Alle elementer med den gamle taggen flyttes til den valgte taggen.
 
 For å slette en tagg velger du **Slett** (eller papirkurvikonet). Dette fjerner taggen fra alle diskusjoner, avstemninger, konklusjoner og kommentarer i organisasjonen.
-
-![slett tagg](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Velg tagger for å legge dem til eller fjerne dem. Endringene lagres umiddelbart
 
 Taggvelgeren viser tagger som brukes i den gjeldende gruppen, ubrukte tagger i organisasjonen og elementets valgte tagger. I en organisasjon med flere grupper velger du **Vis tagger fra andre grupper** for å inkludere tagger som bare brukes i andre grupper, eller **Vis tagger brukt i denne gruppen** for å begrense listen igjen.
 
-![rediger tagger i tråd](tags_thread_edit.png)
+![Innebygd taggvelger åpnet i et trådhode](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

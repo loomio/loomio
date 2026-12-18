@@ -1,26 +1,26 @@
 ---
 title: Vérification de l’idée
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/sense_check/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: f4e966c7f8b138c9
   when-to-use-sense-check: c70985229c659d2f
-  example-check-a-trial-plan: 8055cad3418b4bb7
-  set-up-the-proposal: 8106c7ab17a225e6
-  vote: 2440e2649ed1ff05
-  read-the-results: 9cac8b6f7c7de36f
-  share-an-outcome: b05f9f889a838d47
+  example-check-a-trial-plan: 523ef3bb3bf27ff7
+  set-up-the-proposal: 5a762137d82012f8
+  vote: 48d05442c6f7c886
+  read-the-results: 15a2ed12a5243eaa
+  share-an-outcome: 489fead0aba2a4bb
 generated:
   introduction: d8d2b1ef4ff747ad
   when-to-use-sense-check: b4cb706d5e3fc41a
-  example-check-a-trial-plan: c807eef3b422a1fc
-  set-up-the-proposal: 2433c203ce223381
-  vote: e7f42c660b1d4662
-  read-the-results: 5ed9f5611cd005df
-  share-an-outcome: 8ded318e3a6589a5
+  example-check-a-trial-plan: 8844b33a0da83450
+  set-up-the-proposal: 578c43b20f6496fd
+  vote: 8e0ab91d5d9410ba
+  read-the-results: 005021fb3bd9d213
+  share-an-outcome: 271e4deea5c1f742
 title_source: e9ac5b767e01ae7b
 title_generated: e589c23349974d71
 ---
@@ -48,9 +48,9 @@ Ne considérez pas **Ça a l'air bien** comme une approbation formelle, sauf si 
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Exemple : vérifier un plan d’essai
+## Exemple : vérifier un projet de protocole de sécurité
 
-La coopérative Oatmilk a préparé un projet d’essai de bouteilles consignées. Elle organise une prise de température pour savoir si le calendrier de collecte, les contrôles de lavage et le plan de suivi sont prêts pour un examen final.
+All Hands Sailing Club a rédigé un projet de protocole de sécurité sur l’eau et de régate d’hiver. Il lance une prise de température pour savoir si les règles relatives au bateau de secours, les exigences VHF et les seuils de vent sont prêts pour une validation formelle.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -58,15 +58,13 @@ La coopérative Oatmilk a préparé un projet d’essai de bouteilles consignée
 
 Indiquez à quel stade se trouve l’idée et comment les retours seront utilisés. Conservez le sens des réponses par défaut ou modifiez-les pour les adapter au vocabulaire du groupe. Fixez une heure de clôture qui laisse suffisamment de temps pour revoir le plan.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Voter
 
 Les participants choisissent la réponse qui représente le mieux leur avis actuel et expliquent ce qui est prêt ou ce qui devrait changer. Une raison utile donne à l’auteur de la proposition un point concret sur lequel agir.
 
-![](../proposal_sense_check_voting.png)
+![Formulaire de vote de la prise de température pour le projet de protocole de sécurité et de régate d’hiver](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -74,12 +72,10 @@ Les participants choisissent la réponse qui représente le mieux leur avis actu
 
 Le graphique indique le nombre et la proportion de votes pour chaque réponse. Lisez les raisons en plus de la répartition des votes : une seule préoccupation bien fondée peut mériter votre attention, même si la plupart des participants choisissent **Ça a l'air bien**.
 
-![](../proposal_sense_check_results.png)
+![Résultats de la prise de température et raisons des électeurs soulignant la couverture des skippers du semi-rigide de secours](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Partager une conclusion
 
 Lorsque la prise de température est clôturée, partagez une conclusion. Résumez les changements que le groupe apportera ou indiquez que l’idée est prête pour la prochaine étape de décision. Consultez [Partager une conclusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) pour comprendre le fonctionnement des conclusions.
-
-![Une conclusion indiquant que le plan sera révisé avant l’examen final](outcome.png)

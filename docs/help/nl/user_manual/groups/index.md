@@ -1,18 +1,14 @@
 ---
 title: Groepen
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 898c4f0b7d3b8a80
-  administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 82e4999048c1beda
-  administration-facilitation-and-moderation-code-of-conduct: 5883cf55667a7ae1
-  group-features: f78966a07d584e2c
+  introduction: 5127843d37376022
 title_source: 39bbb719fa2b9d22
 title_generated: 954618df1bbc3db1
 ---
@@ -21,29 +17,12 @@ title_generated: 954618df1bbc3db1
 
 # Groepen
 
-Een Loomio-groep is een gedeelde ruimte waar leden discussies voeren, informatie delen en samen besluiten nemen.
+Een Loomio-groep is de gedeelde thuisbasis voor jouw organisatie, commissie of team. Al je werk staat op één plek: discussies, voorstellen, peilingen, checklists, bestanden en evenementen.
 
-![De groepspagina van The Oatmilk Cooperative, met de beschrijving en de lijst met discussies](group_page.png)
+![De groepspagina van All Hands Sailing Club, met de beschrijving en de lijst met discussies](group_page.png)
 
-Je kunt jouw groepspagina aanpassen met een naam, beschrijving, logo, omslagafbeelding en links naar documenten, zoals een omschrijving van taken en bevoegdheden. Dit helpt leden te begrijpen wat het doel van de groep is en hoe ze kunnen deelnemen.
+Als lid van een groep kun je alles zien wat erin staat en deelnemen wanneer je daar klaar voor bent. Je hoeft niet voor elk gesprek afzonderlijk te worden uitgenodigd; alles wat jouw groep bespreekt en besluit staat samen op de groepspagina. Naarmate je groep groeit, kun je ook [subgroepen](/en/user_manual/groups/subgroups) toevoegen voor commissies of werkgroepen die een eigen ruimte nodig hebben.
 
-Om te beginnen, [maak een groep aan](/en/user_manual/groups/starting_a_group), kies de [privacyinstellingen](/en/user_manual/groups/settings/privacy) en [nodig mensen uit](/en/user_manual/groups/inviting_people).
+De meeste mensen worden lid en kunnen lezen, reageren en stemmen. Een paar vertrouwde mensen zijn **groepsadmins** (die zorgen voor instellingen, privacy en lidmaatschap) of **moderators** (die helpen om discussies overzichtelijk en gastvrij te houden). Je kunt op elk moment aanpassen wat elke rol mag doen in [Rollen en rechten](/en/user_manual/groups/settings/permissions).
 
-Als je een nieuwe groep voorbereidt, vind je in [Loomio introduceren in jouw groep](/en/user_manual/overview/introducing_loomio) een praktische volgorde van stappen, van het kiezen van de eerste taak tot het vastleggen van een conclusie.
-
-<!-- translation-section: group-features -->
-
-## Groepsfuncties
-
-Groepsadmins kunnen optionele groepstabbladen in- of uitschakelen via **Instellingen → Functies**:
-
-- **Agenda** (standaard uitgeschakeld): Schakelt de [groepsagenda](/en/user_manual/groups/calendar), abonnementen op agendafeeds en externe agendafeeds in, en toont de agenda van de groep op het dashboard van leden.
-- **Taken** (standaard ingeschakeld): Toont of verbergt het groepstabblad [Taken](/en/user_manual/discussions/tasks). Als geen van de groepen van een lid Taken of Agenda heeft ingeschakeld, wordt dat tabblad ook op hun dashboard verborgen.
-
-![Instellingen voor groepsfuncties](settings/group_features.png)
-
-<!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
-
-## Gedragscode
-
-Een gedragscode helpt leden te begrijpen hoe ze kunnen deelnemen en hoe de groep reageert op ongepast gedrag. Raadpleeg de [Handleiding voor procesbegeleiders](/guides/facilitators-guide/commencing/#culture-protocol-expectations) voor advies over het vastleggen van verwachtingen.
+Klaar om een ruimte voor jouw team op te zetten? Ga verder naar [Een groep starten](/en/user_manual/groups/starting_a_group) om je groep aan te maken, of lees [Loomio introduceren in jouw groep](/en/user_manual/overview/introducing_loomio) voor tips om iedereen aan boord te krijgen.

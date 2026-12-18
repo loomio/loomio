@@ -21,9 +21,9 @@ Do not treat **Looks good** as formal approval unless the group has explicitly a
 
 <!-- translation-section: example-check-a-trial-plan -->
 
-## Example: check a trial plan
+## Example: check a draft safety protocol
 
-Oatmilk Cooperative has drafted a returnable-bottle trial. It runs a Sense check to learn whether the collection schedule, washing checks, and reporting plan are ready for final review.
+All Hands Sailing Club has drafted a winter racing and on-water safety protocol. It runs a Sense check to learn whether the rescue-boat rules, VHF requirements, and wind cutoffs are ready for formal sign-off.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -31,15 +31,13 @@ Oatmilk Cooperative has drafted a returnable-bottle trial. It runs a Sense check
 
 State what stage the idea has reached and what will happen with the feedback. Keep the default response meanings or edit them to match the group's language. Set a closing time that leaves enough time to revise the plan.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Vote
 
 Participants choose the response that best represents their current view and explain what is ready or what should change. A useful reason gives the proposal author something specific to act on.
 
-![](../proposal_sense_check_voting.png)
+![Sense check voting form for the draft Winter Safety and Racing Protocol](../proposal_sense_check_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -47,12 +45,10 @@ Participants choose the response that best represents their current view and exp
 
 The chart shows the number and proportion of votes for each response. Read the reasons as well as the distribution: one well-founded concern may require attention even when most participants select **Looks good**.
 
-![](../proposal_sense_check_results.png)
+![Sense check results and voter reasons highlighting rescue-RIB skipper coverage](../proposal_sense_check_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Share an outcome
 
 When the Sense check closes, share an outcome. Summarize the changes the group will make, or record that the idea is ready for the next decision stage. See [Share an outcome](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for how outcomes work.
-
-![An outcome saying the plan will be revised before final review](outcome.png)

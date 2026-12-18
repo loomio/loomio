@@ -2,27 +2,27 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 804277040fede051
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 4cd991a7a5a9d369
   how-loomio-works: f504be36c890a8e1
-  groups: 86a1c21cf28e2995
-  discussions: '0908d9743d4c5530'
-  polls-and-proposals: 89652ce3ab87aff4
+  groups: 48ac225464ed93aa
+  discussions: 1183c67532f97d5a
+  polls-and-proposals: e4eb829209a656dc
   try-it-out: ca1836d8c191fc8b
   how-people-use-loomio: 3341fc3d2466a0f2
 title: Alustamine
 title_source: 831d0f72d242b7d1
 title_generated: e209a2ef7ff4704d
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ Loomiol on kolm põhiosa: grupid, arutelud ja hääletused.
 
 ### Grupid
 
-Grupp on koht, kus organisatsioon, meeskond või kogukond saab koos töötada. Selle avaleht selgitab grupi eesmärki ja viitab selle lõimedele, hääletustele, liikmetele, failidele, ülesannetele, järjehoidjatele ja sätetele.
+Grupp on koht, kus organisatsioon, meeskond või kogukond saab koos töötada. Selle avaleht selgitab grupi eesmärki ja viitab selle lõimedele, hääletustele, liikmetele, failidele, kontrollnimekirjadele, järjehoidjatele ja sätetele.
 
-![](orientation_group.png)
+![Grupi All Hands Sailing Club päis, kirjeldus ja navigeerimiskaardid](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Grupp on koht, kus organisatsioon, meeskond või kogukond saab koos töötada. S
 
 Arutelud hoiavad ühe teema kohta käiva teabe ja vestluse koos. Inimesed saavad jagada konteksti, kommenteerida, vastata, reageerida ja kasutada hääletusi, et viia arutelu järelduseni.
 
-![](orientation_discussion.png)
+![Arutelu „Winter Twilight Racing and On-Water Safety Protocol“ koos konteksti ja kommentaaridega](orientation_discussion.png)
 
 Aja jooksul loovad arutelud otsitava ülevaate teabest, mida sinu grupp kaalus, ja otsustest, mille see tegi.
 
@@ -67,7 +67,7 @@ Aja jooksul loovad arutelud otsitava ülevaate teabest, mida sinu grupp kaalus, 
 
 Hääletused aitavad grupil mõista eelistusi, koguda nõuandeid ja teha otsuseid. Erinevad hääletuse mallid toetavad erinevaid protsesse. Ettepanek palub inimestel vastata väljapakutud tegevuskavale ja selgitada oma vastuse põhjendust.
 
-![](orientation_proposal.png)
+![Regati rahastamise ettepanek, millel on näha üksikasjad ning hääletusvalikud Nõus, Erapooletu ja Vastu](orientation_proposal.png)
 
 Hääletused võivad olla arutelu osa või toimuda iseseisvalt grupi lehe jaotisest **Hääletused**.
 

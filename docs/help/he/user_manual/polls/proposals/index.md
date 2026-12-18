@@ -1,24 +1,22 @@
 ---
 title: הצעות
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 8fa4df2d32db8fc3
-  choose-a-proposal-template: 2dd5cb6e623e8c52
+  choose-a-proposal-template: afde9d3c46bc2647
   other-proposal-templates: 85358a7332b9e4f1
   proposal-records: ddc5d25803ab0225
 title_source: 834cfc1ee23734e1
 title_generated: 627113bd3adb7ae9
-needs_review:
-  choose-a-proposal-template: use "בחירה" instead of "לבחור" for "Choose"; use "קונצנזוס" instead of "הסכמה" for "consensus"
 ---
 
 <!-- translation-section: introduction -->
@@ -40,9 +38,9 @@ needs_review:
 | [הסכמה](consent/) | האם בטוח לנסות זאת, או שיש התנגדות מהותית? | כשהקבוצה מקבלת החלטות בתהליך הסכמה |
 | [קונצנזוס](consensus/) | מה העמדה ביחס להצעה זו? | כשהקבוצה מבקשת להגיע להסכמה משותפת |
 
-![](proposal_templates_list.png)
+![בורר תבניות הצעה המציג בדיקת כיוון, עצות, הסכמה וקונצנזוס](proposal_templates_list.png)
 
-יש לבחור בתבנית שאפשרויות התגובה שלה תואמות לשאלה שעליה נדרשת תשובה. בכל עמוד תבנית מוסברים מקרי השימוש, ההגדרות, טופס ההצבעה והתוצאות.
+יש לבצע בחירה בתבנית שאפשרויות התגובה שלה תואמות לשאלה שעליה נדרשת תשובה. בכל עמוד תבנית מוסברים מקרי השימוש, ההגדרות, טופס ההצבעה והתוצאות.
 
 <!-- translation-section: other-proposal-templates -->
 

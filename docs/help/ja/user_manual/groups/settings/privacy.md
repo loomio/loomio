@@ -1,26 +1,26 @@
 ---
 title: グループのプライバシー
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
   visible-to-parent-group: 96b8595d3bc6ce4b
 generated:
-  introduction: fe63bdbda3e52adc
+  introduction: 1e6e1223ca7f9c5a
   open: 4c1f3b7e0ff7428f
   follow-an-open-group: '018c5de4f0355ca7'
   closed: 3f452c3ffa61487e
   secret: 3ec56d716cf14c86
-  how-people-join: 97f5ca8108f7f956
+  how-people-join: e80287c12b679cb8
   group-directory: b2c22fd01043e42f
   visible-to-parent-group: c180db8e7ca4693f
 title_source: 8b4497d54a7fcd97
@@ -31,7 +31,7 @@ title_generated: a6b025f09f180c95
 
 # グループのプライバシー
 
-プライバシー設定では、グループを見つけられる人と、その内容を閲覧できる人を管理します。グループページで**設定**を開き、**グループ設定を編集する**を選択して、**プライバシー**を選択します。
+プライバシー設定では、グループを見つけられる人と、その内容を閲覧できる人を管理します。グループページで**設定**を開き、**プライバシー**を選択します。
 
 ![グループのプライバシー設定](group_privacy_settings.png#width-90)
 
@@ -83,7 +83,7 @@ title_generated: a6b025f09f180c95
 | **参加を申請します** | 参加を申請し、承認を待ちます |
 | **招待のみです** | 参加には招待が必要です |
 
-承認が必要な場合は、**グループに参加する**を選択し、参加時の質問に回答して、参加申請を送信します。質問の設定、申請の確認、人を直接招待する方法については、[人を招待する](/en/user_manual/groups/inviting_people#request-to-join-group)を参照してください。
+承認が必要な場合は、**グループに参加する**を選択し、参加時の質問に回答して、参加申請を送信します。質問の設定、申請の確認、人を直接招待する方法については、[メンバー](/en/user_manual/groups/member_management#request-to-join-group)を参照してください。
 
 <!-- translation-section: group-directory -->
 

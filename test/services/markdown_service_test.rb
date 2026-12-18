@@ -65,13 +65,13 @@ class MarkdownServiceTest < ActiveSupport::TestCase
     assert_equal ['images/example.png'], fragment.css('img').map { |image| image['src'] }
   end
 
-  test "rich text media attributes and task dates cannot become markup" do
+  test "rich text media attributes cannot become markup" do
     payload = "'>&lt;img src=x onerror=alert(1)&gt;"
     html = <<~HTML
       <video src="https://video.test/#{payload}" poster="https://image.test/#{payload}"></video>
       <audio src="https://audio.test/#{payload}"></audio>
       <iframe src="https://invalid.test/#{payload}"></iframe>
-      <li data-type="taskItem" data-due-on="2026-08-27#{payload}">Task</li>
+      <li data-type="taskItem" data-checked="false">Task #{payload}</li>
     HTML
 
     rendered = MarkdownService.render_rich_text(html, 'html')
@@ -81,7 +81,6 @@ class MarkdownServiceTest < ActiveSupport::TestCase
     assert_equal 1, fragment.css('img').length
     assert_equal 3, fragment.css('a').length
     assert_includes fragment.text, '<img src=x onerror=alert(1)>'
-    assert_includes fragment.at_css('.email-tag').text, '<img src=x onerror=alert(1)>'
   end
 
   test "rich text media keeps links thumbnails and labels" do
@@ -143,5 +142,41 @@ class MarkdownServiceTest < ActiveSupport::TestCase
       assert_equal url, fragment.at_css('a').text
     end
     assert_not_requested :any, /vimeo|loom\.com|youtube|example\.test/
+  end
+
+  test "render_html_with_mentions replaces plain and backticked handles while preserving emails and code" do
+    user_class = Data.define(:username, :name)
+    liam = user_class.new(username: "liam_allhands", name: "Liam MacLeod")
+    jo = user_class.new(username: "jo_allhands", name: "Jo Callaghan")
+
+    markdown = <<~MD
+      @liam_allhands Added the (<12kt) exception—ping `@jo_allhands` or email jo@allhands.example, and keep `AI-assisted` code.
+    MD
+
+    html = MarkdownService.render_html_with_mentions(markdown, users: [liam, jo])
+    fragment = Nokogiri::HTML5::DocumentFragment.parse(html)
+
+    mentions = fragment.css('span[data-mention-id]')
+    assert_equal %w[liam_allhands jo_allhands], mentions.map { |el| el['data-mention-id'] }
+    assert_equal ["@Liam MacLeod", "@Jo Callaghan"], mentions.map(&:text)
+    assert_equal ["AI-assisted"], fragment.css('code').map(&:text)
+    assert_includes fragment.text, "(<12kt)"
+    assert_includes fragment.text, "jo@allhands.example"
+    refute_includes fragment.text, "@liam_allhands"
+    refute_includes fragment.text, "@jo_allhands"
+  end
+
+  test "render_html_with_mentions replaces handles inside existing html without breaking markup" do
+    user_class = Data.define(:username, :name)
+    mateo = user_class.new(username: "mateo_glenwood", name: "Mateo Silva")
+    priya = user_class.new(username: "priya_glenwood", name: "Priya Nair")
+
+    source = "<p>@mateo_glenwood and I collected quotes. Once approved, @priya_glenwood will file them.</p>"
+    html = MarkdownService.render_html_with_mentions(source, users: [mateo, priya], format: "html")
+    fragment = Nokogiri::HTML5::DocumentFragment.parse(html)
+
+    mentions = fragment.css('span[data-mention-id]')
+    assert_equal %w[mateo_glenwood priya_glenwood], mentions.map { |el| el['data-mention-id'] }
+    assert_equal ["@Mateo Silva", "@Priya Nair"], mentions.map(&:text)
   end
 end

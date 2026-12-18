@@ -1,28 +1,28 @@
 ---
 title: Oma profiili
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
   passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 571eb96f30d65f8b
-  edit-profile: e89fd13179ad2b1f
-  update-your-personal-info: 21bc7eaaa9e20d24
-  uploading-a-profile-photo: 76893ab85a17250e
+  edit-profile: 1db156178d47a287
+  update-your-personal-info: d2a7579e339a90ee
+  uploading-a-profile-photo: d6101ea2fec1f07a
   language-settings: '09e1c5602d904939'
-  resetting-your-password: aab22972d51d8eb8
+  resetting-your-password: 88f35d6578c852da
   merge-accounts: a247bd523920f164
   deleting-your-account: f91e850ac53372a9
   time-zone: 28b812a2c8a1776a
@@ -45,8 +45,6 @@ Profiilisi auttaa muita tunnistamaan sinut Loomiossa. Lisää kuva, esittely ja 
 
 Avaa **Käyttäjäasetukset** valitsemalla nimesi sivupalkista ja valitse sitten **Muokkaa profiilia**. Jos sivupalkki on suljettu, avaa se valikkopainikkeella (**☰**).
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## Päivitä henkilötietosi
@@ -59,15 +57,13 @@ Voit päivittää seuraavia kenttiä profiilisivullasi:
 - **Johdanto** — muutama rivi, joilla kerrot itsestäsi ryhmäsi muille jäsenille.
 - **Sijainti** — hyödyllinen etänä tai eri paikoissa toimiville ryhmille, jotta muut tietävät, missä olet.
 
-![](user_profile.png)
+![Muokkaa profiilia -lomake, jossa näkyvät nimi-, sähköpostiosoite-, käyttäjätunnus-, johdanto-, sijainti-, kieli- ja aikavyöhykeasetukset](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## Profiilikuvan lisääminen
 
 Kun luot Loomio-tilin, profiilisi oletuskuvana näkyvät nimikirjaimesi. Lisää profiilikuva valitsemalla kuvasi profiilisivulla.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -86,8 +82,6 @@ Aikakyselyn vaihtoehdot käyttävät profiiliisi tallennettua aikavyöhykettä. 
 ## Salasanan vaihtaminen
 
 Vaihda salasanasi avaamalla **Käyttäjäasetukset** valitsemalla nimesi sivupalkista ja valitse sitten **Vaihda salasana**.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

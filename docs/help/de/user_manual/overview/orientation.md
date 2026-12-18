@@ -1,30 +1,30 @@
 ---
 title: Kurzer Rundgang
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  group-page: 827b8f02bbbb4e12
+  tabs: 3e202c9986a049e9
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: d71bbbd8a059f5db
+  all-groups: 580fda3e4cc7311d
 generated:
   introduction: b7289601c5ba4dc7
-  group-page: a28445e2be052c68
-  tabs: 6765a52f8f27db98
-  sidebar: 66e08fc21fd1ef68
-  user-settings: 2469346f3aad148b
-  notifications: d9b2b36d8caf5b89
+  group-page: 3dba7d7c7c322326
+  tabs: 975c145a532f0e7b
+  sidebar: 8fb9b666e6ec3e0b
+  user-settings: e4db0621a5ffbecb
+  notifications: a86971a2e16083f5
   what-to-do-next: 75df598e43c0f218
   mobile-navigation: a2c78f2a8e913e3e
-  all-groups: 037f22e3de88f26a
+  all-groups: d022b7c8aa1ca369
 title_source: c41a33370cd580dd
 title_generated: 60a9792e09ce832a
 ---
@@ -41,7 +41,7 @@ Diese Seite stellt die wichtigsten Bereiche von Loomio vor und zeigt dir, wo du 
 
 Die Startseite deiner Gruppe beschreibt die Gruppe und verlinkt auf ihre Arbeit.
 
-![](group_example.png)
+![Startseite der Gruppe All Hands Sailing Club mit Navigationskarten und Thread-Liste](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -53,7 +53,7 @@ Die Navigationskarten unter der Gruppenbeschreibung zeigen:
 - **Abstimmungen**: Offene und beendete Abstimmungen in der Gruppe, einschließlich derer, bei denen deine Stimme noch aussteht.
 - **Mitglieder**: Die Personen, die zur Gruppe gehören, mit einer Verknüpfung zum Einladen neuer Mitglieder.
 - **Dokumente**: Dateien, die in Diskussionen, Kommentaren, Vorschlägen und Abstimmungen innerhalb der Gruppe angehängt wurden. So kannst du ein Dokument finden, ohne dich daran erinnern zu müssen, wo es geteilt wurde.
-- **Aufgaben**: Offene und erledigte Aufgaben in der Gruppe, mit Filtern für Status, Fälligkeitsdatum, zugewiesene Person und Schlagwörter.
+- **Checklisten**: Offene, erledigte und verworfene Checklistenpunkte in nicht gesperrten Threads der Gruppe, mit Filtern für Status, zugewiesene Person und Schlagwörter.
 - **Lesezeichen**: Diskussionen, Kommentare, Abstimmungen, Stimmen und Fazits, die du in der Gruppe mit einem Lesezeichen versehen hast.
 - **Einstellungen**: Gruppenverwaltung, Mitgliedschaftsoptionen, Benachrichtigungseinstellungen, Integrationen und Datenexport.
 
@@ -65,7 +65,7 @@ Unter [Inhalte finden](/en/user_manual/overview/finding-content) findest du Hilf
 
 Wähle **Alle Gruppen** in der Seitenleiste, um deine Arbeit in allen Gruppen zu sehen, denen du angehörst. Dort findest du dieselben Navigationskarten wie auf einer Gruppenseite: **Threads** (einschließlich ungelesener und direkter Threads), **Abstimmungen**, **Personen** (ein durchsuchbares Verzeichnis der Personen, mit denen du Gruppen teilst und das zeigt, wer kürzlich online war), **Dokumente**, **Aufgaben** und **Lesezeichen**.
 
-![](all_groups.png)
+![Übersicht „Alle Gruppen“ mit Threads aus dem All Hands Sailing Club und seinen Untergruppen](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ Wähle **Alle Gruppen** in der Seitenleiste, um deine Arbeit in allen Gruppen zu
 
 Öffne die Seitenleiste mit der Menüschaltfläche (**☰**) auf dem Desktop oben links oder auf Mobilgeräten in der unteren Navigationsleiste.
 
-![](sidebar.png)
+![Linke Seitenleiste mit „Alle Gruppen“, All Hands Sailing Club und seinen Untergruppen](sidebar.png)
 
 Über die Seitenleiste kannst du zwischen **Alle Gruppen**, deinen Gruppen und Untergruppen wechseln und eine neue Gruppe oder Untergruppe starten. Wenn die Seitenleiste geschlossen ist, wähle den Gruppennamen (oder **Alle Gruppen**) oben auf der Seite, um die Gruppe zu wechseln oder eine neue Gruppe zu starten. In der Seitenleiste findest du auch Links zum Benutzerhandbuch und zum Support.
 
@@ -83,8 +83,6 @@ Wähle **Alle Gruppen** in der Seitenleiste, um deine Arbeit in allen Gruppen zu
 
 Wähle deinen Namen in der Seitenleiste aus, um die **Benutzereinstellungen** zu öffnen.
 
-![](user_settings_sidebar.png)
-
 Über die Benutzereinstellungen kannst du dein Profil bearbeiten, Benachrichtigungseinstellungen ändern, ein Design auswählen (Hell, Dunkel oder Betriebssystem), dein Passwort, deine Passkeys und deinen API-Zugriff verwalten, Konten zusammenführen, dich abmelden oder dein Konto deaktivieren und löschen.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ Wähle deinen Namen in der Seitenleiste aus, um die **Benutzereinstellungen** zu
 
 Wähle das Glockensymbol auf dem Desktop oben rechts oder auf Mobilgeräten in der unteren Navigationsleiste aus, um deine Benachrichtigungen in der App zu öffnen. Eine Markierung zeigt an, wenn du ungelesene Benachrichtigungen hast.
 
-![](../users/email_settings/in_app_notifications.png)
+![Dropdown-Menü für Benachrichtigungen in der App mit einer neuen Diskussion, einer Einladung zur Abgabe einer Stimme und einer Erwähnung](../users/email_settings/in_app_notifications.png)
 
 Unter [Benachrichtigungen](/en/user_manual/users/email_settings) erfährst du mehr über Benachrichtigungen in der App, E-Mail-Einstellungen und Benachrichtigungseinstellungen für Gruppen und Diskussionen.
 

@@ -1,28 +1,28 @@
 ---
 title: Звіт про участь
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: 5ac2bf91d0a5563b
+  introduction: cf719c72ae3efa84
   what-s-in-the-report: 657ab66289abd2cd
-  actions-per-month: 1f5a06381bf3436b
-  tag-usage: bdc2dcafc5579585
+  actions-per-month: bd30c012174f6659
+  tag-usage: 8790c23cc7d2dfd8
   actions-per-user: 3070ddb791e856aa
   voting-record-per-user: 1ee2d0bec50393f0
-  users-per-country: 7fb5c35279314de5
-  actions-per-country: 54bad1e8ce2de9e5
+  users-per-country: 581275d0e08ba130
+  actions-per-country: 4ad71427fa6736e9
 title_source: ee140bf2af2bcf29
 title_generated: 3e07e7686a9c28d3
 ---
@@ -33,13 +33,11 @@ title_generated: 3e07e7686a9c28d3
 
 Звіт про участь показує активність у вашій групі Loomio та її підгрупах.
 
-ви можете вибрати, які групи включити, встановити початкову й кінцеву дати та згрупувати результати за роками, місяцями, тижнями або днями.
+Ви можете вибрати, які групи включити, встановити початкову й кінцеву дати та згрупувати результати за роками, місяцями, тижнями або днями.
 
 Кожен учасник групи може переглядати звіт, але бачить результати лише для груп, до яких належить. Тому різні учасники можуть бачити різні підсумки.
 
 Щоб відкрити звіт, відкрийте **Налаштування** на сторінці групи та виберіть **Звіт про участь**. У будь-якій таблиці звіту виберіть заголовок стовпця, щоб відсортувати таблицю за цим стовпцем.
-
-![Пункт звіту про участь на сторінці налаштувань Oatmilk Cooperative](group_participation_report.png)
 
 <!-- translation-section: what-s-in-the-report -->
 
@@ -51,7 +49,7 @@ title_generated: 3e07e7686a9c28d3
 
 Цей графік показує кількість тем, коментарів, опитувань, голосів і реакцій за кожен вибраний часовий інтервал, щоб ви могли помітити зміни активності. Виберіть позначення на графіку, щоб приховати або показати відповідний показник.
 
-![Елементи керування звітом про участь, підсумки та графік активності для Oatmilk Cooperative](group_participation_report_graph.png)
+![Елементи керування звітом про участь, підсумки та графік активності для All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ title_generated: 3e07e7686a9c28d3
 
 Ця діаграма показує, як часто застосовувалися теги протягом вибраного періоду, наприклад скільки обговорень використовували певний процес ухвалення рішень або шаблон.
 
-![Активність за тегами «Виробництво», «Партнерства з кафе» та «Операційна діяльність» у часі](group_participation_report_tags.png)
+![Активність за тегами «Регата і фінансування», «Безпека і перегони» та «Клубний флот» у часі](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ title_generated: 3e07e7686a9c28d3
 
 Ця таблиця показує кількість учасників вибраних груп у кожній країні, визначеній за їхньою поточною IP-адресою.
 
-![Користувачі за країнами у вибраних групах](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Дії за країнами
 
 Ця таблиця групує теми, коментарі, опитування, голоси та реакції за країною, визначеною для кожного учасника.
-
-![Дії, згруповані за країнами](group_participation_report_actions_per_country.png)

@@ -1,18 +1,18 @@
 ---
 title: Propositions
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 7d357ef6964ef241
-  choose-a-proposal-template: 5771b6ace491b166
+  choose-a-proposal-template: 0dc90f6078966142
   other-proposal-templates: f6856f6dcfed7485
   proposal-records: 8d44d0067047039f
 title_source: 834cfc1ee23734e1
@@ -38,7 +38,7 @@ Cette section vous aide à choisir et à utiliser les modèles de proposition pa
 | [Consentement](consent/) | Peut-on essayer sans risque, ou existe-t-il une objection fondée ? | Le groupe prend ses décisions par consentement |
 | [Consensus](consensus/) | Quelle est votre position sur cette proposition ? | Le groupe recherche un accord collectif |
 
-![](proposal_templates_list.png)
+![Sélecteur de modèles de proposition affichant Prise de température, Conseil, Consentement et Consensus](proposal_templates_list.png)
 
 Choisissez le modèle dont les options de réponse correspondent à la question que vous souhaitez poser. La page de chaque modèle explique ses cas d’utilisation, sa configuration, son formulaire de vote et ses résultats.
 

@@ -17,9 +17,10 @@ abilityContract('task_abilities', {
   facts.recordUpdate = testCase.record_update;
   return {
     record: {
+      authorId: testCase.record_author_id,
       isA: kind => kind === testCase.kind,
       group: () => ({isEnabled: () => testCase.group_enabled})
     },
-    task: {authorId: testCase.task.author_id, mentioned: testCase.task.mentioned}
+    task: {mentioned: testCase.task.mentioned}
   };
 });

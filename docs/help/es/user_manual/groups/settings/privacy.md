@@ -1,37 +1,39 @@
 ---
 title: Privacidad del grupo
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
   visible-to-parent-group: 96b8595d3bc6ce4b
 generated:
-  introduction: bd1d48ca649a8181
+  introduction: f882ba629e6a56a0
   open: c89105cf3c1e0ff2
   follow-an-open-group: 04dafff4ef572f91
   closed: 92ff0ee8c27a96bb
   secret: a4e653de88a5f78d
-  how-people-join: 4798857fe63f7a19
+  how-people-join: 603c80fa92afb492
   group-directory: 75f0c126c5b58811
   visible-to-parent-group: 3f9ceb87d2306478
 title_source: 8b4497d54a7fcd97
 title_generated: 93a1adcce36fff2f
+needs_review:
+  introduction: check the interface label "**Configuración **" for "**Settings**"
 ---
 
 <!-- translation-section: introduction -->
 
 # Privacidad del grupo
 
-La privacidad controla quién puede encontrar un grupo y quién puede leer su contenido. En la página del grupo, abre **Configuración **, selecciona **Editar la configuración del grupo** y elige **Privacidad**.
+La privacidad controla quién puede encontrar un grupo y quién puede leer su contenido. En la página del grupo, abre **Configuración** y elige **Privacidad**.
 
 ![Configuración de privacidad del grupo](group_privacy_settings.png#width-90)
 
@@ -83,7 +85,7 @@ En **¿Cómo se unen las personas a este grupo?**, elige una de las siguientes o
 | **Solicitar unirse** | Las personas solicitan unirse y esperan la aprobación |
 | **Solo por invitación** | Las personas necesitan una invitación para unirse |
 
-Cuando se requiere aprobación, las personas seleccionan **Unirse al grupo**, responden a la pregunta del grupo para unirse y envían una solicitud. Consulta [Invitar a personas](/en/user_manual/groups/inviting_people#request-to-join-group) para saber cómo personalizar la pregunta, revisar las solicitudes e invitar a personas directamente.
+Cuando se requiere aprobación, las personas seleccionan **Unirse al grupo**, responden a la pregunta del grupo para unirse y envían una solicitud. Consulta [Miembros](/en/user_manual/groups/member_management#request-to-join-group) para saber cómo personalizar la pregunta, revisar las solicitudes e invitar a personas directamente.
 
 <!-- translation-section: group-directory -->
 

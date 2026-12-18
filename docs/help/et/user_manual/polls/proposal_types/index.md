@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 168f94c5dd3e04ea
+  introduction: 177ab5694be20879
   simple-poll: c651626fb30a9a08
   score-poll: 6530a9aca78e963f
   dot-vote: 9a25dfb1f08ff7c8
@@ -18,11 +18,11 @@ generated:
 title: Hääletused
 title_source: 996729458535904a
 title_generated: 8a98e813bd8b4d81
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -30,6 +30,8 @@ translated:
 # Hääletused
 
 Hääletused koguvad valikuid, hindeid, punktijaotusi, järjestusi, saadavust või valimissedeleid. Vali hääletusviis selle järgi, mida osalejad peavad väljendama ja kuidas kavatsed tulemust kasutada. Kasuta [ettepanekut](/en/user_manual/polls/proposals/), kui inimesed peavad vastama väitele või tegevussuunale.
+
+![Mallivalija vahekaart Hääletused, millel on kuvatud Valik, Hindamine, Jagamine, Järjestamine, Ajahääletus, Sündmus ja STV-valimised](poll_templates_list.png)
 
 | Mida soovid teha | Hääletusviis | Kuidas tulemus toimib |
 | --- | --- | --- |

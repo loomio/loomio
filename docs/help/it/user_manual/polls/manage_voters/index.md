@@ -1,37 +1,37 @@
 ---
 title: Gestisci gli elettori
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: 2246b1dffee143a1
-  invite-people-to-vote-in-a-poll: df63400967eeea1f
+  invite-people-to-vote-in-a-poll: 532ce27fbcddc56e
   invite-guests-or-experts: 480f3e1f1d8b37b0
   engage-people-while-a-poll-is-running: a756d6afc5095bd7
   add-voters-to-the-poll: e328bca0ef4a2307
   remove-people-from-the-poll: fb595fdcf94d6727
   remind-people-to-vote: 9fddecf10b5c778a
-  view-notification-history: 7a59b9b0d6642fd6
+  view-notification-history: 26ef70d1ce3ab958
   close-early: aebe094ccc27a73f
   reopen: 86e7684e11835b57
-  choose-an-audience: 6de5beff3d5c63c5
-  check-your-recipients: 3325e4a4af1ce15a
+  choose-an-audience: 8fbb7ba6d4bb3659
+  check-your-recipients: 0662cce29b56b599
   send-the-invitations: e0a69ed361d3bb81
 title_source: 10858faa0464257e
 title_generated: 7d4b9a38d73d8e7a
@@ -52,8 +52,6 @@ Usa **Gestisci gli elettori** per dare alle persone il diritto di voto e invitar
 
 Dopo aver avviato un sondaggio con **Solo persone selezionate**, si apre automaticamente la finestra **Gestisci gli elettori**. Puoi aprirla anche selezionando **Gestisci gli elettori** nel sondaggio.
 
-![Il pulsante Gestisci gli elettori in fondo a un sondaggio](proposal_after_start.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ### Scegli i destinatari
@@ -72,15 +70,13 @@ In una [conversazione diretta](/en/user_manual/discussions/direct_discussions), 
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Seleziona un insieme di destinatari per invitare quelle persone insieme. Ad esempio, selezionando **Oatmilk Cooperative** includi tutte le persone di quel gruppo. Puoi anche selezionare una chat collegata per pubblicare lì l'invito: pubblicare un invito in una chat non aggiunge i suoi membri come elettori.
+Seleziona un insieme di destinatari per invitare quelle persone insieme. Ad esempio, selezionando **All Hands Sailing Club** includi tutte le persone di quel gruppo. Puoi anche selezionare una chat collegata per pubblicare lì l'invito: pubblicare un invito in una chat non aggiunge i suoi membri come elettori.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Controlla chi è incluso
 
 Dopo aver selezionato un insieme di destinatari, il campo ne mostra il nome e il numero di persone incluse. Controlla questo numero prima di inviare l'invito.
-
-![Oatmilk Cooperative selezionata, con il numero di destinatari mostrato sotto il campo](proposal_invite_members.png)
 
 Seleziona il nome dei destinatari per visualizzare le singole persone. Puoi quindi selezionare **×** accanto a una persona per escluderla da questo invito. Questo non la rimuove dal gruppo.
 
@@ -142,7 +138,7 @@ Seleziona **Ricorda** nel sondaggio, scegli i destinatari (ad esempio **Persone 
 
 Apri il menu con i tre puntini (**⋯**) del sondaggio e seleziona **Cronologia delle notifiche** per vedere chi è stato invitato, quando è stato inviato ciascun invito e se è stato letto, quando questa informazione è disponibile.
 
-![Cronologia delle notifiche con i destinatari di un invito a un sondaggio](../../discussions/notifying_people/poll_notification_example.png)
+![Cronologia delle notifiche con i destinatari di un invito a un sondaggio](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

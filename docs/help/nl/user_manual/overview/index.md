@@ -1,24 +1,24 @@
 ---
 title: Aan de slag
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 804277040fede051
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: ce2e70ad020bae80
   how-loomio-works: 6285228aba199186
-  groups: 2e5ccd39f66a7bbe
-  discussions: f6bcba7d6b90ed44
-  polls-and-proposals: 15601e9c62ae84ba
+  groups: 8fc360fbcf21dc4f
+  discussions: 779ea58300673e45
+  polls-and-proposals: a1060a65f34514e1
   try-it-out: 0d87ae04de8f9e3d
   how-people-use-loomio: 7e5e102327518eab
 title_source: 831d0f72d242b7d1
@@ -47,9 +47,9 @@ Loomio heeft drie hoofdonderdelen: groepen, discussies en peilingen.
 
 ### Groepen
 
-Een groep is een plek waar een organisatie, team of gemeenschap samenwerkt. De startpagina legt het doel van de groep uit en bevat links naar de threads, peilingen, leden, bestanden, taken, bladwijzers en instellingen van de groep.
+Een groep is een plek waar een organisatie, team of gemeenschap samenwerkt. De startpagina legt het doel van de groep uit en bevat links naar de threads, peilingen, leden, bestanden, checklists, bladwijzers en instellingen van de groep.
 
-![](orientation_group.png)
+![Koptekst, beschrijving en navigatiekaarten van de groep All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Een groep is een plek waar een organisatie, team of gemeenschap samenwerkt. De s
 
 Discussies houden informatie en gesprekken over een onderwerp bij elkaar. Mensen kunnen context delen, reacties plaatsen, antwoorden, reageren met emoji's en peilingen gebruiken om een discussie naar een conclusie te brengen.
 
-![](orientation_discussion.png)
+![Discussie Winter Twilight Racing and On-Water Safety Protocol met context en reacties](orientation_discussion.png)
 
 Na verloop van tijd vormen discussies een doorzoekbaar overzicht van de informatie die jouw groep heeft overwogen en de besluiten die jouw groep heeft genomen.
 
@@ -67,7 +67,7 @@ Na verloop van tijd vormen discussies een doorzoekbaar overzicht van de informat
 
 Peilingen helpen een groep om voorkeuren te begrijpen, advies te verzamelen en besluiten te nemen. Verschillende peilingsjablonen ondersteunen verschillende processen. Een voorstel vraagt mensen om te reageren op een voorgestelde aanpak en de reden voor hun antwoord toe te lichten.
 
-![](orientation_proposal.png)
+![Voorstel voor regattafinanciering met details en de stemopties Eens, Onthouding en Oneens](orientation_proposal.png)
 
 Peilingen kunnen deel uitmaken van een discussie of zelfstandig worden gestart via **Peilingen** op een groepspagina.
 

@@ -1,34 +1,34 @@
 ---
 title: Loomio introduceren in je groep
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 75e3b59af43a807c
   choose-one-useful-starting-point: 03f2801f8dee0f23
-  prepare-the-group-before-inviting-people: 9f67de7d1537c79b
+  prepare-the-group-before-inviting-people: f2043f919b831830
   decide-where-work-belongs: ab970d84acc22e45
   decide-how-your-group-decides: f0d7e05f1c0f33b5
   if-your-process-is-already-established: 2f2abb4ef4160f1a
   if-your-group-is-still-deciding: 748399ab4df3ca46
-  invite-people: 9155b22f2b4eaccf
-  help-everyone-participate-once: f9521fdead6b18e2
-  use-notifications-deliberately: b82b746e85ad689c
-  complete-the-first-process: 54b1c05c12b500bf
+  invite-people: 7e8e4ca99fafab76
+  help-everyone-participate-once: a343d55117b8011e
+  use-notifications-deliberately: 7692ed045486baaa
+  complete-the-first-process: b79d2ba267c21d6b
 title_source: 4f1540fbaadc657b
 title_generated: 300099ed6c52365d
 ---
@@ -68,6 +68,8 @@ Zorg dat mensen terechtkomen op een nuttige en herkenbare plek:
 - maak een oefendiscussie aan als het leden helpt om reacties, emoji-reacties en stemmen zonder gevolgen uit te proberen.
 
 Gebruik een foto van jezelf in je profiel en het logo van de organisatie voor de groep. Zo herkennen mensen wie hen heeft uitgenodigd en over welke organisatie een e-mail gaat.
+
+![Een voorbereide groepspagina met omslagillustratie, beschrijving, categorielabels en een vastgezette welkomstthread](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -129,7 +131,7 @@ Als de groep nog niet klaar is om alle regels vast te leggen, spreek dan een voo
 
 ## Nodig mensen uit
 
-[Nodig mensen uit](/en/user_manual/groups/inviting_people) met een kort persoonlijk bericht waarin je uitlegt:
+[Nodig mensen uit](/en/user_manual/groups/member_management#send-invitations-via-email) met een kort persoonlijk bericht waarin je uitlegt:
 
 - waarom de groep Loomio gebruikt;
 - wat je hen vraagt als eerste te doen;
@@ -137,6 +139,8 @@ Als de groep nog niet klaar is om alle regels vast te leggen, spreek dan een voo
 - waar ze hulp kunnen krijgen.
 
 Je kunt beginnen met een kleine groep mensen die het proces actief gaan testen, of de hele groep uitnodigen als iedereen vanaf het begin moet deelnemen. Zorg in beide gevallen dat er een discussie voor hen klaarstaat voordat je hen uitnodigt.
+
+![Mensen uitnodigen voor een groep met een kort persoonlijk welkomstbericht](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -153,6 +157,8 @@ Vraag mensen om:
 
 Leden hoeven geen wachtwoord aan te maken. Ze kunnen [inloggen via e-mail](/en/user_manual/users/signing_in) en kunnen antwoorden op discussie-e-mails die dit ondersteunen, zonder eerst terug te gaan naar de thread.
 
+![Stemmen op een voorstel en een korte reden toevoegen](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Gebruik meldingen bewust
@@ -164,6 +170,8 @@ Stuur bij het starten van een discussie een melding naar de mensen van wie op da
 Als je een discussie en peiling samen aanmaakt alleen om stemmen vast te leggen, stuur dan niet direct na een uitnodiging voor de discussie ook een uitnodiging voor de peiling. Start de discussie zonder mensen een melding te sturen en nodig hen via de peiling uit, of start een [zelfstandige peiling](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 Laat leden de [instellingen voor bijpraten en meldingen](/en/user_manual/users/email_settings) zien, vooral als ze niet verwachten Loomio elke dag te bezoeken.
+
+![Meldingsinstellingen van een groep met Alleen bijpraten, Wanneer gemeld en Alle activiteit](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -178,5 +186,7 @@ Een eerste proces moet de volledige werkwijze laten zien:
 5. Publiceer een [conclusie](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) waarin staat wat er is besloten en wat er daarna gebeurt.
 
 De conclusie rondt het proces af en legt het besluit vast, zodat leden het later kunnen terugvinden. Vraag daarna wat goed werkte, pas het proces aan en kies de volgende terugkerende activiteit om in Loomio uit te voeren.
+
+![Een gepubliceerde conclusie die een voorstel afrondt met een evaluatiedatum](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 Bekijk [Besluiten nemen](/guides/making-decisions/) voor een begeleid proces van discussie tot besluit. Bekijk [Betere vergaderingen](/guides/better-meetings/) en [Algemene ledenvergaderingen en formele besluiten](/guides/agms-and-resolutions/) voor werkwijzen voor vergaderingen en formele stemprocedures.

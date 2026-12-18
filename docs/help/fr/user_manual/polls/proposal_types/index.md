@@ -1,12 +1,12 @@
 ---
 title: Sondages
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 9b6a18a926821b7b
+  introduction: 2705ddf3f67fe1cf
   simple-poll: d0094126f25ead05
   score-poll: 54d9d28a604ca48c
   dot-vote: e709e2e3451cef52
@@ -30,6 +30,8 @@ title_generated: bbe617b2a20fb27b
 # Sondages
 
 Les sondages recueillent des sélections, des notes, des répartitions de points, des classements, des disponibilités ou des bulletins de vote. Choisissez une méthode de vote en fonction de ce que les participants doivent exprimer et de la manière dont vous comptez utiliser le résultat. Utilisez une [proposition](/en/user_manual/polls/proposals/) lorsque les personnes doivent se prononcer sur un énoncé ou une action envisagée.
+
+![L'onglet Sondages du sélecteur de modèles affichant Choisir, Noter, Répartir, Classer, Sondage horaire, Événement et Élection STV](poll_templates_list.png)
 
 | Ce que vous souhaitez faire | Méthode | Fonctionnement du résultat |
 | --- | --- | --- |

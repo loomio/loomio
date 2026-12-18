@@ -316,6 +316,8 @@ class PollService
 
   def self.create_stances(poll:, actor:, user_ids: [], emails: [], audience: nil, include_actor: false, bypass_inviter: false)
     poll.with_topic_lock do
+      next Stance.none if poll.anonymous?
+
       existing_voter_ids = Stance.latest.where(poll_id: poll.id).pluck(:participant_id)
 
       users = if bypass_inviter
@@ -341,19 +343,22 @@ class PollService
       users_new = users.where.not(id: reinvited_user_ids).to_a
       weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(users_new.map(&:id)) : {}
 
-      new_stances = users_new.map do |user|
-        Stance.new(
-          participant: user,
-          poll: poll,
-          inviter: actor,
+      now = Time.zone.now
+      rows = users_new.map do |user|
+        {
+          participant_id: user.id,
+          poll_id: poll.id,
+          inviter_id: actor&.id,
+          token: Stance.generate_unique_secure_token,
           weight: weights_by_user_id.fetch(user.id, 1),
           latest: true,
           reason_format: user.default_format,
-          created_at: Time.zone.now
-        )
+          created_at: now,
+          updated_at: now
+        }
       end
 
-      Stance.import(new_stances, on_duplicate_key_ignore: true)
+      Stance.insert_all(rows) if rows.any?
 
       # New stances are already latest, and reinvitations retain their revision
       # flags. Resetting every response here locks unrelated votes and can
@@ -803,12 +808,7 @@ class PollService
   end
 
   def self.publish_topic_if_active(poll)
-    topic = poll.topic
-    scope = {exclude_types: ['group']}
-    MessageChannelService.publish_models([topic], group_id: topic.group_id, scope: scope) if topic.group_id
-    topic.guests.find_each do |user|
-      MessageChannelService.publish_models([topic], user_id: user.id, scope: scope)
-    end
+    MessageChannelService.publish_topic_model(poll.topic, exclude_types: ['group'])
   end
 
   def self.announce_poll_opened(poll)

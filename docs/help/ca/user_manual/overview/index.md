@@ -2,27 +2,27 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 804277040fede051
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 9436d52fb1abfdb7
   how-loomio-works: d558bf08d1b16cb1
-  groups: 25952e51784503fe
-  discussions: baccc52cae85643c
-  polls-and-proposals: b06da954681690dd
+  groups: 865614a6daa1b800
+  discussions: 90ec9f73e494cf40
+  polls-and-proposals: e8ac23bb5eb5a95b
   try-it-out: e1f36adc40baa830
   how-people-use-loomio: a2fcdf2b1e71bb93
 title: Primers passos
 title_source: 831d0f72d242b7d1
 title_generated: abff06cb9b010543
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ Loomio té tres parts principals: grups, discussions i enquestes.
 
 ### Grups
 
-Un grup és un espai on una organització, un equip o una comunitat poden treballar conjuntament. La seva pàgina d'inici explica la finalitat del grup i inclou enllaços als seus fils, enquestes, membres, fitxers, tasques, marcadors i configuració.
+Un grup és un espai on una organització, un equip o una comunitat poden treballar conjuntament. La seva pàgina d'inici explica la finalitat del grup i inclou enllaços als seus fils, enquestes, membres, fitxers, llistes de comprovació, marcadors i configuració.
 
-![](orientation_group.png)
+![Capçalera, descripció i targetes de navegació del grup All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Un grup és un espai on una organització, un equip o una comunitat poden trebal
 
 Les discussions mantenen juntes la informació i la conversa sobre un tema. Les persones poden compartir context, fer comentaris, respondre, reaccionar i utilitzar enquestes per fer avançar una discussió cap a una conclusió.
 
-![](orientation_discussion.png)
+![Discussió «Winter Twilight Racing and On-Water Safety Protocol» amb context i comentaris](orientation_discussion.png)
 
 Amb el temps, les discussions creen un registre consultable de la informació que el teu grup ha tingut en compte i de les decisions que ha pres.
 
@@ -67,7 +67,7 @@ Amb el temps, les discussions creen un registre consultable de la informació qu
 
 Les enquestes ajuden un grup a conèixer les preferències, recollir consells i prendre decisions. Les diferents plantilles d'enquesta permeten seguir processos diferents. Una proposta demana a les persones que responguin a una línia d'actuació suggerida i expliquin el motiu de la seva resposta.
 
-![](orientation_proposal.png)
+![Proposta de finançament de la regata que mostra els detalls i les opcions de votació D'acord, Abstenció i En desacord](orientation_proposal.png)
 
 Les enquestes poden formar part d'una discussió o funcionar de manera independent des d'**Enquestes** a la pàgina d'un grup.
 

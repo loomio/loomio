@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: ea5894f340d8f167
+  introduction: c70c81d15e84d60a
 title: Matrix
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -29,9 +29,7 @@ W tym przewodniku używamy klienta Element.
 
 2. W swojej grupie Loomio otwórz **Ustawienia**, wybierz **Integracje czatów** i dodaj integrację czatu **Matryca**.
 
-   ![Menu bota Matrix w Loomio](loomio-add-matrix-bot.png)
-
-   ![Formularz bota Matrix w Loomio](loomio-matrix-bot-form.png)
+   ![Formularz integracji czatu Matrix z polami nazwy, adresu URL serwera domowego, tokenu dostępu i identyfikatora pokoju](loomio-matrix-bot-form.png)
 
 3. W Element otwórz menu konta bota i wybierz **Wszystkie ustawienia**.
 

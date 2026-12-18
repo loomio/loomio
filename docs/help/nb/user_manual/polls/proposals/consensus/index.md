@@ -2,27 +2,27 @@
 sections:
   introduction: b0f7994cb303023c
   when-to-use-consensus: fc7f6180345f73a3
-  example-adopt-a-bottle-return-standard: 9b0915ee6f41fa54
-  set-up-the-proposal: b35a641ec031a40b
-  vote: f7dbea12e2d6261a
-  read-the-results: e60abb3a43a86d6e
-  share-an-outcome: a7febe19484c20b3
+  example-adopt-a-bottle-return-standard: 33aa07d905e0dc23
+  set-up-the-proposal: 37e5180987d25814
+  vote: 86ed71293c23303d
+  read-the-results: 2979e050e5e2d721
+  share-an-outcome: 1e71c0c5e22c8d8e
 generated:
   introduction: ff5943a4c192ca49
   when-to-use-consensus: c5a20f1d8fe8f953
-  example-adopt-a-bottle-return-standard: 0c826e6da91ea46b
-  set-up-the-proposal: 80c3a357d9b2f57a
-  vote: a2b5c52a6f00ddeb
-  read-the-results: 3b88bd42e4df793e
-  share-an-outcome: 076d26fffdf3bd2c
+  example-adopt-a-bottle-return-standard: 2c5476acf8d70f5f
+  set-up-the-proposal: b5076f35481e75e9
+  vote: 671e9fc72614f5e7
+  read-the-results: c72e97f04268ca4c
+  share-an-outcome: 20349122d991d391
 title: Konsensus
 title_source: 8abe09bf65aefdb8
 title_generated: '09e6a5abb4573a2d'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consensus/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,9 +43,9 @@ Konsensus krever vanligvis diskusjon og utvikling av forslaget før avstemningen
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Eksempel: vedta en standard for retur av flasker
+## Eksempel: vedta retningslinjer for trygghet i en klubb
 
-Oatmilk Cooperative har utviklet en standard som omfatter pant, innsamling, vask, dokumentasjon av mattrygghet og rapportering. Fordi alle teamene skal bruke den, søker kooperativet konsensus før standarden vedtas.
+All Hands Sailing Club har utarbeidet etiske retningslinjer og retningslinjer for barne- og ungdomstrygghet som gjelder for trenere, regattaledere, skippere og foreldre. Fordi hvert medlem er bundet av dem, søker klubben konsensus før de vedtas.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ Oatmilk Cooperative har utviklet en standard som omfatter pant, innsamling, vask
 
 Beskriv hele avtalen som vurderes, og lenk til relevant bakgrunnsinformasjon. Forklar hvert svaralternativ, særlig forskjellen mellom å være uenig og å blokkere. Sett av nok tid til spørsmål og endringer.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Stem
 
 Deltakerne velger svaret som passer med standpunktet deres, og forklarer interessene eller bekymringene bak det. En begrunnelse for å blokkere bør forklare hvorfor det å vedta forslaget ville bryte med et grunnleggende behov eller et prinsipp gruppen er enig om.
 
-![](../proposal_consensus_voting.png)
+![Avstemningsskjema for konsensus om å vedta All Hands sine etiske retningslinjer og retningslinjer for barne- og ungdomstrygghet](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ Deltakerne velger svaret som passer med standpunktet deres, og forklarer interes
 
 Diagrammet viser fordelingen av svarene. Gå gjennom alle begrunnelser for å være uenig eller blokkere. Konsensus er en prosess for å finne løsninger på bekymringer, ikke bare for å telle stemmer for forslaget.
 
-![](../proposal_consensus_results.png)
+![Resultater for konsensus som viser støtte og en konstruktiv uenighet som ber om en uavhengig kontaktperson for trygghet](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Del en konklusjon
 
 Del en konklusjon når forslaget lukkes. Hvis gruppen ble enig, skriv ned den endelige avtalen og hvem som har ansvaret. Ellers skriver du ned hva som skal revideres, og når gruppen skal ta opp forslaget igjen. Se [Del en konklusjon](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for å lære hvordan konklusjoner fungerer.
-
-![En konklusjon som sier at konsensus ikke ble oppnådd, og at standarden skal revideres](outcome.png)

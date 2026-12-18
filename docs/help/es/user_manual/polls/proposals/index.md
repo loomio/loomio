@@ -1,18 +1,18 @@
 ---
 title: Propuestas
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: a53eabc832de4230
-  choose-a-proposal-template: beb2a42ab7b6b042
+  choose-a-proposal-template: e6a7fa5a8ca29747
   other-proposal-templates: 7c54d1b378d66cec
   proposal-records: 1e45ef1d42aa169c
 title_source: 834cfc1ee23734e1
@@ -38,7 +38,7 @@ Esta sección te ayuda a elegir y usar las plantillas de propuestas predetermina
 | [Consentimiento](consent/) | ¿Es seguro probar esto o hay alguna objeción relevante? | El grupo toma decisiones por consentimiento |
 | [Consenso](consensus/) | ¿Cuál es tu postura sobre esta propuesta? | El grupo busca un acuerdo colectivo |
 
-![](proposal_templates_list.png)
+![Selector de plantillas de propuesta que muestra Toma de pulso, Consejo, Consentimiento y Consenso](proposal_templates_list.png)
 
 Elige la plantilla cuyas opciones de respuesta se ajusten a la pregunta que necesitas resolver. La página de cada plantilla explica sus casos de uso, configuración, formulario de votación y resultados.
 

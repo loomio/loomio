@@ -1,18 +1,14 @@
 ---
 title: Ryhmät
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 898c4f0b7d3b8a80
-  administration-facilitation-and-moderation-code-of-conduct: 37704795790a0fab
-  group-features: e60e78f86e48e357
+  introduction: 81573cc7436bafc3
 generated:
-  introduction: 8272510cb552b491
-  administration-facilitation-and-moderation-code-of-conduct: '08ce2603019cea14'
-  group-features: c86b392e83193f4c
+  introduction: eb35ec252911c5e4
 title_source: 39bbb719fa2b9d22
 title_generated: 7c07beca688f5e39
 ---
@@ -21,29 +17,12 @@ title_generated: 7c07beca688f5e39
 
 # Ryhmät
 
-Loomio-ryhmä on yhteinen tila, jossa jäsenet käyvät keskusteluja, jakavat tietoa ja tekevät päätöksiä yhdessä.
+Loomio-ryhmä on yhteinen koti organisaatiollesi, toimikunnallesi tai tiimillesi. Se kokoaa kaiken työnne yhteen paikkaan: keskustelut, ehdotukset, kyselyt, tarkistuslistat, tiedostot ja tapahtumat.
 
-![Oatmilk Cooperative -ryhmän sivu, jolla näkyvät ryhmän kuvaus ja keskusteluluettelo](group_page.png)
+![All Hands Sailing Club -ryhmän sivu, jolla näkyvät ryhmän kuvaus ja keskusteluluettelo](group_page.png)
 
-Voit muokata ryhmäsi sivua lisäämällä nimen, kuvauksen, logon, kansikuvan ja linkkejä asiakirjoihin, kuten ryhmän toimintaohjeisiin. Tämä auttaa jäseniä ymmärtämään ryhmän tarkoituksen ja sen, miten he voivat osallistua.
+Ryhmän jäsenenä näet kaiken ryhmässä olevan ja voit osallistua aina, kun olet valmis. Sinua ei tarvitse kutsua jokaiseen keskusteluun erikseen, vaan kaikki ryhmäsi keskustelut ja päätökset löytyvät yhdessä ryhmän sivulta. Ryhmäsi kasvaessa voit myös lisätä [alaryhmiä](/en/user_manual/groups/subgroups) toimikunnille tai työryhmille, jotka tarvitsevat oman tilan.
 
-Aloita [luomalla ryhmä](/en/user_manual/groups/starting_a_group), valitse sen [yksityisyysasetukset](/en/user_manual/groups/settings/privacy) ja [kutsu ihmisiä mukaan](/en/user_manual/groups/inviting_people).
+Useimmat liittyvät mukaan jäseninä, jotka voivat lukea, kommentoida ja äänestää. Muutama luotettu henkilö toimii **ryhmän ylläpitäjinä** (jotka huolehtivat asetuksista, yksityisyydestä ja jäsenyyksistä) tai **moderaattoreina** (jotka auttavat pitämään keskustelut järjestyksessä ja kutsuvina). Voit muokata kunkin roolin oikeuksia milloin tahansa kohdassa [Roolit ja oikeudet](/en/user_manual/groups/settings/permissions).
 
-Jos valmistelet uutta ryhmää, katso [Loomion käyttöönotto ryhmässäsi](/en/user_manual/overview/introducing_loomio). Siinä kuvataan käytännön vaiheet ensimmäisen tehtävän valinnasta johtopäätöksen kirjaamiseen.
-
-<!-- translation-section: group-features -->
-
-## Ryhmän ominaisuudet
-
-Ryhmän ylläpitäjät voivat ottaa valinnaisia ryhmän välilehtiä käyttöön tai poistaa ne käytöstä kohdasta **Asetukset → Ominaisuudet**:
-
-- **Kalenteri** (oletusarvoisesti pois käytöstä): Ottaa käyttöön [ryhmän kalenterin](/en/user_manual/groups/calendar), kalenterisyötteiden tilaukset ja ulkoiset kalenterisyötteet sekä sisällyttää ryhmän kalenterin jäsenten yleiskatsaukseen.
-- **Tehtävät** (oletusarvoisesti käytössä): Näyttää tai piilottaa ryhmän [Tehtävät](/en/user_manual/discussions/tasks)-välilehden. Jos yhdessäkään jäsenen ryhmässä ei ole Tehtävät- tai Kalenteri-ominaisuutta käytössä, kyseinen välilehti piilotetaan myös hänen yleiskatsauksestaan.
-
-![Ryhmän ominaisuuksien asetukset](settings/group_features.png)
-
-<!-- translation-section: administration-facilitation-and-moderation-code-of-conduct -->
-
-## Käyttäytymissäännöt
-
-Käyttäytymissäännöt auttavat jäseniä ymmärtämään, miten he voivat osallistua ja miten ryhmä puuttuu epäasialliseen käyttäytymiseen. Katso [fasilitaattorin oppaasta](/guides/facilitators-guide/commencing/#culture-protocol-expectations) ohjeita yhteisten odotusten määrittelyyn.
+Oletko valmis luomaan tilan tiimillesi? Siirry kohtaan [Ryhmän perustaminen](/en/user_manual/groups/starting_a_group) luodaksesi ryhmäsi tai lue [Loomion käyttöönotto ryhmässäsi](/en/user_manual/overview/introducing_loomio), josta löydät vinkkejä kaikkien mukaan saamiseen.

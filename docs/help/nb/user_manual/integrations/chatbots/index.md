@@ -1,26 +1,26 @@
 ---
 sections:
   introduction: 46c095b75ad63f90
-  what-it-looks-like-in-chat: f317dcdbffe349dc
+  what-it-looks-like-in-chat: 78614682ad80d1ef
   generate-a-webhook-url: ededdedfffbe6bcb
-  set-up-a-chat-integration: 5a727120f9967d49
-  invite-to-poll: ffa06cde4354b243
-  automatic-notifications: 21e1f83202af63e1
+  set-up-a-chat-integration: 5ebbcc602e331061
+  invite-to-poll: 611f636522ff3123
+  automatic-notifications: f7f9d1423c621f05
 generated:
   introduction: 6ba5ff2b5c8a06de
-  what-it-looks-like-in-chat: 199987ed14cd5cf6
+  what-it-looks-like-in-chat: 0eebf30320b8e721
   generate-a-webhook-url: 9c3757835ceda99f
-  set-up-a-chat-integration: a6436a15356eb690
-  invite-to-poll: 2be97865f75331f9
-  automatic-notifications: d2de9cf81c704f51
+  set-up-a-chat-integration: e5e7b6e77155c1dc
+  invite-to-poll: 9cb07f53ec2e3c5d
+  automatic-notifications: 9f362d82d5dab56e
 title: Chatintegrasjoner
 title_source: 0eca19d30c6d7d3c
 title_generated: 63c1d1d94563530b
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/chatbots/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Du kan sende varsler til chatterommet ditt manuelt når du inviterer folk til en
 
 ## Slik ser det ut i chatten
 
-![](chatbot_in_slack.png)
+![Eksempel på et Loomio-varsel publisert i en Slack-kanal](chatbot_in_slack.png)
 
 <!-- translation-section: generate-a-webhook-url -->
 
@@ -62,14 +62,9 @@ Du kan også koble til andre tjenester som tar imot innkommende webhooks med HTM
 Du må være gruppeadmin for å legge til eller redigere chatintegrasjoner.
 
 1. Når du har satt opp chattjenesten din (se ovenfor), åpne **Innstillinger** på gruppesiden din i Loomio og velg **Chatintegrasjoner**.
+2. Legg til en ny chatintegrasjon for tjenesten din, skriv inn et navn (for eksempel "All Hands Sailing Club chat"), og lim inn webhook-URL-en.
 
-   ![](loomio-group-settings.png)
-
-   ![](loomio-settings-chatbots.png)
-
-2. Legg til en ny chatintegrasjon for tjenesten din, skriv inn et navn (for eksempel "Discord #general"), og lim inn webhook-URL-en.
-
-   ![](loomio-chatbot-form.png)
+   ![Skjemaet for chatintegrasjon som viser navn, webhook-URL og avkrysningsbokser for automatiske varsler](loomio-chatbot-form.png)
 
 3. Velg hendelsene du vil sende varsler om automatisk, eller la dem være uvalgt hvis du bare vil sende varsler manuelt. Lagre deretter. Du kan endre disse innstillingene når som helst.
 
@@ -77,20 +72,12 @@ Du må være gruppeadmin for å legge til eller redigere chatintegrasjoner.
 
 ### Send et varsel manuelt
 
-For å varsle chatterommet ditt om en avstemning eller diskusjon, åpne avstemningen eller diskusjonen og velg **Inviter** (eller en annen varslingshandling, som **Del konklusjon**, **Minn om å stemme** eller **Avstemning redigert**). Velg chatintegrasjonen din fra mottakerlisten og send varselet.
+For å varsle chatterommet ditt om en avstemning eller diskusjon, åpne avstemningen eller diskusjonen og velg **Inviter** (eller en annen varslingshandling, som **Del konklusjon**, **Minn på å stemme** eller **Avstemning redigert**). Velg chatintegrasjonen din fra mottakerlisten og send varselet.
 
-![](invite_button_on_proposal.png)
-
-![](invite_to_vote_1.png)
-
-![](invite_to_vote_2.png)
-
-![](chatbot_in_slack.png)
+![Dialogboksen for å administrere velgere med en chatintegrasjon valgt som mottaker og en varslingsmelding klar til å sendes](invite_to_vote_2.png)
 
 <!-- translation-section: automatic-notifications -->
 
 ### Automatiske varsler
 
 For å sende et varsel hver gang en bestemt hendelse skjer, rediger chatintegrasjonen og velg hendelsen.
-
-![](chatbot_enable_automatic_notifications.png)

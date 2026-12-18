@@ -1,26 +1,26 @@
 ---
 title: Classer
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: 486dd5ba58df4852
   when-to-use-rank: 264dcb4f11dde71e
-  example-rank-bottle-designs: dd2a76d88ec32edd
-  set-up-the-poll: 789b87229c7909cf
-  vote: 8ff1452d046fccbd
-  read-the-results: 61f2cb2418df2291
-  share-an-outcome: a1d4c602fe52d103
+  example-rank-bottle-designs: 65e6902307874c77
+  set-up-the-poll: 3942bc8f488ec203
+  vote: 617758bcfac2a8d3
+  read-the-results: 37cded46aa6c7479
+  share-an-outcome: 835d154402b4ce19
 title_source: a4130d7d2c3a137f
 title_generated: '08878e1e10d07b7b'
 ---
@@ -47,9 +47,9 @@ Classer établit un classement fondé sur les points, sans représentation propo
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## Exemple : classer des modèles de bouteilles
+## Exemple : classer des classes de dériveurs d’entraînement
 
-La coopérative Oatmilk demande à ses membres de classer quatre modèles de bouteilles pour son essai de bouteilles consignées. Les participants prennent en compte la manipulation, la durabilité, les besoins de la clientèle, le stockage et la compatibilité avec le matériel de lavage.
+All Hands Sailing Club demande aux entraîneurs et aux navigateurs de classer quatre classes de dériveurs pour la prochaine extension de sa flotte. Les participants prennent en compte la stabilité pour les débutants, le temps de gréement, la disponibilité des pièces détachées et l’espace disponible sur les racks du chantier naval.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ La coopérative Oatmilk demande à ses membres de classer quatre modèles de bou
 
 Précisez ce que le classement permettra de décider et ajoutez les options. Réglez le **Nombre de choix** pour définir combien d’options chaque personne peut classer. Par exemple, si les électeurs peuvent classer jusqu’à 3 options, leur premier choix reçoit 3 points, leur deuxième choix reçoit 2 points, leur troisième choix reçoit 1 point, et les options non classées reçoivent 0 point.
 
-![](form.png)
+![Le formulaire du sondage Classer affichant quatre classes de dériveurs d’entraînement et le nombre de choix](form.png)
 
 Exigez que toutes les options soient classées lorsque vous avez besoin d’un classement complet. Autorisez un nombre de choix plus faible lorsque les participants ne disposent pas forcément des informations nécessaires pour tout classer. Présenter les options dans un ordre aléatoire permet d’éviter de donner un avantage aux options affichées en premier.
 
@@ -67,9 +67,9 @@ Exigez que toutes les options soient classées lorsque vous avez besoin d’un c
 
 Les participants font glisser les options pour les placer dans leur ordre de préférence, le numéro 1 correspondant au premier choix. Ils peuvent ajouter une raison du vote expliquant leur classement.
 
-![](voting.png)
+![Classement de quatre classes de dériveurs par ordre de préférence et ajout d’une raison du vote](voting.png)
 
-Dans cet exemple, l’électeur place la **bouteille ambrée de 500 ml** en premier et la **bouteille transparente de 500 ml** en deuxième, car toutes deux sont compatibles avec les espaces de stockage et le matériel de lavage existants du café.
+Dans cet exemple, l’électeur classe **RS Feva** en premier et explique comment il permet de faire le lien entre l’apprentissage de la voile pour les jeunes et pour les adultes avec un entretien minimal de la coque.
 
 <!-- translation-section: read-the-results -->
 
@@ -83,9 +83,9 @@ Les résultats regroupent tous les bulletins de vote dans un classement global f
 - **Moyenne** : sa moyenne de points par électeur ; et
 - **Votants** : le nombre de personnes qui l’ont classée.
 
-![](results.png)
+![Résultats du sondage Classer indiquant l’ordre du classement, le pourcentage de points, le total des points, la moyenne et le nombre de votants](results.png)
 
-Dans cet exemple, la **bouteille ambrée de 500 ml** arrive en tête, suivie de la **bouteille transparente de 500 ml** et de la **bouteille ambrée de 750 ml**. Le groupe peut d’abord essayer le modèle arrivé en tête et conserver les autres comme options de repli dans l’ordre du classement.
+Dans cet exemple, **RS Feva** arrive en tête, suivi de **Optimist** et de **ILCA / Laser**. Le club peut d’abord s’orienter vers la classe arrivée en tête et conserver les autres comme options de repli dans l’ordre du classement.
 
 Des répartitions différentes des préférences peuvent produire le même total de points. Lorsque les options obtiennent des scores proches ou que la décision est importante, examinez les votes individuels et les raisons des votes.
 
@@ -94,5 +94,3 @@ Des répartitions différentes des préférences peuvent produire le même total
 ## Partager une conclusion
 
 Lorsque le sondage est clôturé, partagez une conclusion. Indiquez quelle option le groupe retiendra et ce qui se passera si elle ne peut pas être mise en œuvre. Consultez [Partager une conclusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) pour comprendre le fonctionnement des conclusions.
-
-![Une conclusion retenant le modèle de bouteille classé en tête](outcome.png)

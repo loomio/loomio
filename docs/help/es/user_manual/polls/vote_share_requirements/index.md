@@ -1,20 +1,20 @@
 ---
 title: Requisitos de porcentaje de votos
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: 20698c50090a5a00
-  eligible-voters-and-votes-cast: bac1da14b8198cc8
+  introduction: 3f959ebbb4e9ae6d
+  eligible-voters-and-votes-cast: fd0bf8b6b433d34b
   different-vote-share-requirements: ce6cd68f7bc22fa4
-  detailed-example: ed5131dc3c78f307
+  detailed-example: d39d0faef046dd4d
 title_source: a654891ca817844e
 title_generated: 6c881bd77d508e47
 ---
@@ -29,15 +29,11 @@ Puedes combinar los requisitos de porcentaje de votos con un [quórum](/en/user_
 
 En el formulario de la propuesta, selecciona el icono de edición junto a una opción.
 
-![El icono de edición junto a la opción De acuerdo](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Votantes elegibles y votos emitidos
 
 El porcentaje puede basarse en los **Votos emitidos** o en los **votantes elegibles**.
-
-![Elección entre votos emitidos y votantes elegibles como base de un requisito de porcentaje de votos](./eligible-vs-cast.png)
 
 **votantes elegibles** se refiere a todas las personas que pueden votar en la propuesta. **Votos emitidos** se refiere únicamente a los votos que se han enviado.
 
@@ -67,16 +63,16 @@ También puedes añadir requisitos a una [plantilla de encuesta](/en/user_manual
 
 ## Ejemplo detallado
 
-La cooperativa Oatmilk está decidiendo si realizar una prueba de seis semanas con botellas retornables. Cinco personas pueden votar.
+All Hands Sailing Club está votando una moción estatutaria para fijar las cuotas anuales de 2026–27 en $165 para la tarifa estándar y $75 para estudiantes y tarifa reducida. Cinco miembros del comité pueden votar.
 
-El proceso de la cooperativa requiere que al menos el 75 por ciento de los votantes elegibles esté de acuerdo. Jamie edita la opción **De acuerdo** de la propuesta, activa el requisito de porcentaje de votos y lo establece en **Al menos el 75% de los votantes elegibles**.
+Los estatutos del club requieren que al menos el 75 por ciento de los votantes elegibles esté de acuerdo. Ryan edita la opción **De acuerdo** de la propuesta, activa el requisito de porcentaje de votos y lo establece en **Al menos el 75% de los votantes elegibles**.
 
-![La opción De acuerdo requiere al menos el 75 por ciento de los votantes elegibles](./agree-vote-option.png)
+![La opción De acuerdo requiere al menos el 75 por ciento de los votantes elegibles y muestra el selector de votantes elegibles y votos emitidos](./agree-vote-option.png)
 
-Jamie también establece un quórum del 60 por ciento. Jamie y Samira votan De acuerdo. Todos los votos enviados apoyan la propuesta, pero representan solo el 40 por ciento de los votantes elegibles, por lo que no se cumple ninguno de los dos requisitos.
+Ryan también establece un quórum del 60 por ciento. Ryan y Jo votan De acuerdo. Todos los votos enviados apoyan la propuesta, pero representan solo el 40 por ciento de los votantes elegibles, por lo que no se cumple ninguno de los dos requisitos.
 
 ![Dos de las cinco personas han votado De acuerdo y no se ha cumplido ninguno de los dos requisitos](./first-vote-breakdown.png)
 
-Después, Alex y Morgan votan De acuerdo, mientras que Taylor vota En desacuerdo. Las cinco personas han votado, con lo que se alcanza el quórum, y cuatro de los cinco votantes elegibles están de acuerdo. El 80 por ciento de acuerdo supera el requisito de porcentaje de votos del 75 por ciento, por lo que ambos requisitos muestran marcas de verificación verdes.
+Después, Hannah y Tessa votan De acuerdo, mientras que Liam vota En desacuerdo. Las cinco personas han votado, con lo que se alcanza el quórum, y cuatro de los cinco votantes elegibles están de acuerdo. El 80 por ciento de acuerdo supera el requisito de porcentaje de votos del 75 por ciento, por lo que ambos requisitos muestran marcas de verificación verdes.
 
 ![Las cinco personas han votado y se han cumplido ambos requisitos](./final-vote-breakdown.png)

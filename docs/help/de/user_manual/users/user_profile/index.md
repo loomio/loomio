@@ -1,28 +1,28 @@
 ---
 title: Dein Profil
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
   passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 161b14830a7ba831
-  edit-profile: b3090c56900f60f2
-  update-your-personal-info: eb88ef8540df7f67
-  uploading-a-profile-photo: 814d5ffa2d85d0cf
+  edit-profile: 78f1cfbfd3bf1978
+  update-your-personal-info: 445109d4f639a7ec
+  uploading-a-profile-photo: 2ccdac7d113344a4
   language-settings: c33669a3a0ad3ce8
-  resetting-your-password: 974f452308724359
+  resetting-your-password: e0227e04d5431f21
   merge-accounts: 2c4c9aafb36102bc
   deleting-your-account: 7ece730fe8505e76
   time-zone: 7973fc8c6b0c4728
@@ -43,8 +43,6 @@ An deinem Profil erkennen dich andere Personen in Loomio. Füge ein Foto, eine k
 
 Wähle deinen Namen in der Seitenleiste aus, um die **Benutzereinstellungen** zu öffnen, und wähle dann **Profil bearbeiten**. Wenn die Seitenleiste geschlossen ist, öffne sie mit der Menüschaltfläche (**☰**).
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## Deine persönlichen Angaben aktualisieren
@@ -57,15 +55,13 @@ Du kannst die folgenden Felder auf deiner Profilseite aktualisieren:
 - **Über mich** — ein paar Zeilen, um anderen in deiner Gruppe etwas über dich zu erzählen.
 - **Ort** — hilfreich für Gruppen, deren Mitglieder an verschiedenen Orten oder aus der Ferne zusammenarbeiten, damit andere wissen, wo du dich befindest.
 
-![](user_profile.png)
+![Das Formular „Profil bearbeiten“ mit Einstellungen für Name, E-Mail-Adresse, Benutzername, Über mich, Ort, Sprache und Zeitzone](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## Ein Profilfoto hochladen
 
 Wenn du ein Loomio-Konto erstellst, werden deine Initialen als Standardbild für dein Profil verwendet. Wähle dein Bild auf der Profilseite aus, um ein Foto hochzuladen.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -84,8 +80,6 @@ Die Optionen einer Terminfindung verwenden die in deinem Profil gespeicherte Zei
 ## Dein Passwort zurücksetzen
 
 Um dein Passwort zu ändern, wähle deinen Namen in der Seitenleiste aus, um die **Benutzereinstellungen** zu öffnen, und wähle dann **Passwort zurücksetzen**.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

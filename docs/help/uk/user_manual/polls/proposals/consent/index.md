@@ -1,30 +1,28 @@
 ---
 title: Згода
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consent/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4e4e6223d15fa74f
   when-to-use-consent: 32ea681182001a9a
-  example-start-a-bottle-trial: abc3b93cccfe2471
-  set-up-the-proposal: 99fe028ed43b44c2
-  vote: 496a824e20def5e2
-  read-the-results: 710fb80144e56ea9
-  share-an-outcome: 8f8b3f701dc4f516
+  example-start-a-bottle-trial: f117c2e3dc799782
+  set-up-the-proposal: 8c5aaef46c542d3f
+  vote: 01653ea4b54441a9
+  read-the-results: 939a7820431d09bc
+  share-an-outcome: 399e0479279e90fc
 generated:
   introduction: 81f647864bbc08ec
   when-to-use-consent: 9ad3f0dcde3f368c
-  example-start-a-bottle-trial: 823c8ea7733ba151
-  set-up-the-proposal: f5e0463c64400c69
-  vote: 615a163d91a70cd0
-  read-the-results: 9cdac2727343ef6f
-  share-an-outcome: 2472c225a72f9012
+  example-start-a-bottle-trial: 8d6659fac7aeb769
+  set-up-the-proposal: 42396a481a620bc1
+  vote: 112d85423d36a9be
+  read-the-results: 12ffb2557fc87201
+  share-an-outcome: f38bc9b90cd1de04
 title_source: d37e0cd00f18a366
 title_generated: 7cf278790f9c9792
-needs_review:
-  share-an-outcome: use "Погоджуюся" instead of "За" for "agree"
 ---
 
 <!-- translation-section: introduction -->
@@ -45,9 +43,9 @@ needs_review:
 
 <!-- translation-section: example-start-a-bottle-trial -->
 
-## Приклад: розпочати випробування зворотних пляшок
+## Приклад: ухвалити зимовий протокол безпеки
 
-Кооператив Oatmilk пропонує наступного місяця розпочати шеститижневе випробування зворотних пляшок. Випробування має обмежений масштаб і передбачає перегляд, тому група запитує, чи безпечно його спробувати.
+Вітрильний клуб All Hands пропонує ухвалити Зимовий протокол безпеки та перегонів на сезон травень–вересень. Протокол обмежений у часі й передбачає перегляд після зими, тому група запитує, чи достатньо безпечно його спробувати.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -55,15 +53,13 @@ needs_review:
 
 Опишіть запропоновані дії, їхні межі, запобіжні заходи та момент перегляду. Чітко визначте значення варіантів **Згода** та **Заперечення** й вимагайте вказувати причину заперечення, щоб його можна було зрозуміти та вирішити.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Голосуйте
 
 Учасники вибирають **Згода**, коли пропозицію достатньо безпечно спробувати, навіть якщо вони віддають перевагу іншому плану. Вони вибирають **Заперечення**, коли можуть описати суттєвий ризик або шкоду.
 
-![](../proposal_consent_voting.png)
+![Форма голосування за принципом згоди щодо ухвалення Зимового протоколу безпеки та перегонів 2026 року](../proposal_consent_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -71,12 +67,10 @@ needs_review:
 
 Діаграма показує заперечення, але група має розглянути їхні причини. Вирішіть обґрунтоване заперечення, змінивши пропозицію, додавши запобіжний захід, змінивши її масштаб або вирішивши не реалізовувати її.
 
-![](../proposal_consent_results.png)
+![Результати голосування за принципом згоди із запереченням щодо наявності шкіпера RIB та способом його вирішення](../proposal_consent_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Поділіться висновком
 
 Коли пропозицію буде закрито, поділіться висновком. Запишіть узгоджені дії, як було врегульовано заперечення, хто відповідає за виконання та коли група перегляне ці дії. Докладніше про висновки читайте в розділі [Поділіться висновком](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Висновок із записом про врегульоване заперечення, дату початку та термін перегляду](outcome.png)

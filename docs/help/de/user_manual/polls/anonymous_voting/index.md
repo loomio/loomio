@@ -1,18 +1,18 @@
 ---
 title: Anonyme Abstimmung
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: e64e1170824224fc
-  how-anonymous-voting-protects-voters: 35b08d64454f1a98
-  while-voting-is-open: c0e81d6103dc0619
+  how-anonymous-voting-protects-voters: 843c7d2a1ff40c20
+  while-voting-is-open: 261e14c3349cc8ab
   votes-cannot-be-changed: bdc6a2381af7a784
   why-anonymous-votes-do-not-have-reasons: 88915d03a526c74e
   results-and-exports: 6177b414e4f65245
-  participation-verification: c40bb1fa8582fb28
+  participation-verification: 1d679d9c208f85c2
   reminders: 229b2f29a527df20
   what-coordinators-and-administrators-can-see: f081886e3d48c939
   limits-of-anonymous-voting: 865440939c18a07f
@@ -70,6 +70,8 @@ Keine gemeinsame Kennung verbindet diese Datensätze. Bei abgegebenen Stimmen we
 
 Diese Trennung erfolgt beim Speichern der Stimme. Sie beruht nicht allein darauf, Namen in der Benutzeroberfläche auszublenden.
 
+![Die Einstellung „Anonyme Abstimmung“ unter „Weitere Einstellungen“ beim Erstellen einer Abstimmung](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Solange die Abstimmung offen ist
@@ -83,6 +85,8 @@ Wenn eine Person abstimmt:
 - werden kein Ereignis zur Stimmabgabe, keine Benachrichtigung, keine E-Mail, kein Kommentar und kein Aktivitätseintrag erstellt;
 - wird nach der Stimmabgabe keine Kopie ihrer Auswahl zurückgegeben; und
 - bestätigt die Benutzeroberfläche nur, dass ihre Stimme erfasst wurde.
+
+![Eine offene anonyme Abstimmung, die bestätigt, dass deine Stimme erfasst wurde, wobei die Ergebnisse bis zum Ende ausgeblendet bleiben](anonymous_vote_recorded.png)
 
 Der Teilnahmedatensatz speichert keinen genauen Zeitpunkt der Stimmabgabe, und abgegebene Stimmen werden nicht nach dem Zeitpunkt der Stimmabgabe sortiert.
 
@@ -121,6 +125,8 @@ Eine anonyme Abstimmung kann nach ihrem Ende nicht wieder geöffnet werden.
 Nachdem eine anonyme Abstimmung beendet wurde, können alle, die ihr Ergebnis sehen können, auch sehen, wer teilgenommen hat. Solange die Abstimmung offen ist, kann dies niemand sehen.
 
 Wähle **Stimmen ansehen**, um die Liste zu sehen. Sie zeigt immer, wer stimmberechtigt war, und nie, wie oder wann jemand abgestimmt hat. Ob die einzelnen Personen abgestimmt haben, zeigt sie nur, wenn genügend Personen teilgenommen haben: Das Quorum der Abstimmung muss erreicht sein, falls eines festgelegt wurde. Andernfalls muss mindestens die Hälfte der Stimmberechtigten abgestimmt haben. In jedem Fall sind mindestens drei Stimmen erforderlich.
+
+![Die Teilnahmeliste unter „Stimmen ansehen“ bei einer beendeten anonymen Abstimmung, die die Stimmberechtigten zeigt, ohne ihre Auswahl offenzulegen](anonymous_view_votes.png)
 
 Mitglieder der Gruppe und die Abstimmenden sehen außerdem, wann die einzelnen Personen der Gruppe beigetreten sind und wer sie eingeladen hat. Gruppenadmins sehen auch die E-Mail-Adressen, um Personen mit demselben Namen unterscheiden zu können.
 

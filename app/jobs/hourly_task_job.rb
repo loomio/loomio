@@ -6,7 +6,6 @@ class HourlyTaskJob < ApplicationJob
     ThrottleService.reset!('hour')
     EventBus.broadcast('loomio_hourly_tick', hour)
     PublishClosingSoonWorker.perform_later
-    SendTaskRemindersWorker.perform_later
     RetryPendingEmailsWorker.perform_later
     LoginToken.where("created_at <= ?", LoginToken::EXPIRATION.minutes.ago).delete_all
     Session.purge_revoked!
@@ -17,6 +16,7 @@ class HourlyTaskJob < ApplicationJob
     GeoLocationWorker.perform_later
 
     SendDigestEmailWorker.perform_later
+    SendChecklistRemindersWorker.perform_later
     EnsureDemoQueueWorker.perform_later
     PurgeService.destroy_discarded_groups
     PurgeService.destroy_discarded_subgroups

@@ -1,46 +1,46 @@
 ---
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: 85c5b2e7452f362f
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: a2a6ae7faba7d07a
-  attach-file: d9d1fc91f1168889
-  remove-attachments: 72e9c379d556cdab
-  insert-image: f30e03e3ca4e1198
-  insert-link: d0d2b8316793f660
-  insert-emoji: c631fdcb0635d62e
-  headings: c2cc4f74902dc412
-  bold-italicize-strikethrough: 21aba84e240426e8
-  list: be1f6dd3abdc1696
-  numbered-list: bf38a42baa6d73f2
-  task-list: b42aa57d8736aa34
-  colors: 1c6e6df0dc502827
-  align: 53037c0261138724
-  embed-videos-and-webpages: 91ce46452e8a589d
-  quote: 1fcf3ce894d8e09e
-  code-block: ee5fe2e81d13dcaa
-  divider: d65e6a52562aac53
-  add-table: 1364ef751322ed96
-  markdown: 57ef4e45a1ecdd56
+  introduction: f31927a2e79dbb15
+  attach-file: 5c5c2358918636a8
+  remove-attachments: 5936d2966545110c
+  insert-image: 861f792a11ff9952
+  insert-link: dbe9ba38f1e5a2cc
+  insert-emoji: 33c08f478b144e27
+  headings: 8b9fe3fdb73b095b
+  bold-italicize-strikethrough: 1c58ed253f1b99ca
+  list: ad5d54f691e5f356
+  numbered-list: fec46a321a797a3d
+  task-list: 917ea9f0482252fc
+  colors: 69b972c8ecfcc2fc
+  align: 46eabb09e2f2e0dd
+  embed-videos-and-webpages: fe055eb7f8883a90
+  quote: 95837350a86513eb
+  code-block: 1b6ebd270e95fe62
+  divider: 6f79f29946510131
+  add-table: 1abcc410c9f51520
+  markdown: ba99e7df4b91d683
   rich-text: 0b3d8e9099d62dbe
   linking-to-threads-and-groups: f4001e9c62b9de7a
 title: Formatering
@@ -48,8 +48,8 @@ title_source: 29d4198e41d8221a
 title_generated: d2e35a950a5463df
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+  'on': '2026-12-18'
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 ---
 
@@ -61,7 +61,7 @@ Formateringslinjen vises under tekstfeltet når du starter eller redigerer en di
 
 Hold musepekeren over et ikon for å se navnet på det.
 
-![](thread_format_bar.png)
+![Utvidet formateringslinje over et formatert utkast til en seilregattabriefing med overskrifter, utheving, liste, sitat, tabell og en vedlagt PDF](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -69,15 +69,11 @@ Hold musepekeren over et ikon for å se navnet på det.
 
 Velg bindersikonet under tekstfeltet for å legge ved filer fra enheten din.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### Fjern vedlegg
 
 Når du redigerer, velger du **×** ved siden av et filnavn for å fjerne filen.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -85,7 +81,7 @@ Når du redigerer, velger du **×** ved siden av et filnavn for å fjerne filen.
 
 Velg **Sett inn bilde** for å laste opp et bilde, eller lim inn et bilde direkte i redigeringsfeltet. Bildet vises i teksten i diskusjonen, avstemningen eller kommentaren din.
 
-![](format_insert_example.png)
+![Bilde av seiling i skumringen satt inn i redigeringsfeltet for diskusjonen](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -98,8 +94,6 @@ Du kan lenke til en hvilken som helst nettside eller et dokument på nettet:
 3. Lim inn nettadressen i **Sett inn lenke** og velg **Bruk**.
 
 Kontroller delingstillatelsene for eksterne dokumenter slik at deltakerne kan åpne dem. Hvis en forhåndsvisning av lenken vises under teksten din, kan du fjerne den.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -125,8 +119,6 @@ I et nytt steg kan du velge toppen av tråden eller gruppen, eller avgrense lenk
 
 Velg smilefjesikonet for å velge en emoji.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## Overskrifter
@@ -135,15 +127,11 @@ Bruk **Overskrift 1**, **Overskrift 2** og **Overskrift 3** for å strukturere l
 
 `H1`–`H3`-overskrifter i konteksten til en tråd vises direkte i **Hopp til**-sidefeltet, og kommentarer som inneholder en `H1`–`H3`-overskrift, legges automatisk til i **Hopp til** som milepælslenker. Du kan også lenke direkte til en hvilken som helst overskrift i en tråd eller gruppebeskrivelse ved å skrive **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## Fet, kursiv og gjennomstreking
 
 Marker tekst og velg fet, kursiv eller gjennomstreking for å fremheve eller stryke gjennom ord.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -151,25 +139,19 @@ Marker tekst og velg fet, kursiv eller gjennomstreking for å fremheve eller str
 
 Bruk **Liste** for å lage en punktliste.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## Nummerert liste
 
 Bruk **Nummerert liste** for trinn eller punkter i rekkefølge.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
-## Oppgaveliste
+## Sjekkliste
 
-Bruk **Oppgaveliste** for å legge til avkrysningsbokser. Skriv en @omtale mens du skriver en oppgave for å tilordne den til et gruppemedlem. Velg deretter **Legg til frist** for å angi en frist og en påminnelse.
+Bruk **Sjekkliste** for å legge til avkrysningsbokser. Skriv en @omtale i et punkt i sjekklisten for å tilordne det til et gruppemedlem.
 
-![](format_tasks.png)
-
-Se [Tilordne og følg opp oppgaver](/en/user_manual/discussions/tasks/) for mer informasjon.
+Se [Sjekklister](/en/user_manual/discussions/tasks) for mer informasjon.
 
 <!-- translation-section: colors -->
 
@@ -177,15 +159,11 @@ Se [Tilordne og følg opp oppgaver](/en/user_manual/discussions/tasks/) for mer 
 
 Bruk **Farger** for å fremheve markert tekst.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## Justering
 
 Juster teksten til venstre, i midten eller til høyre.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -196,7 +174,7 @@ Du kan bygge inn støttede videoer og nettsider overalt der formateringslinjen v
 1. Kopier URL-en til videoen eller nettsiden.
 2. Velg **Bygg inn video**, lim inn URL-en og velg **Bruk**.
 
-![](format_embed.png)
+![Dialogboks for innebygging med en video-URL skrevet inn over formateringslinjen](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -209,15 +187,11 @@ Du kan bygge inn støttede videoer og nettsider overalt der formateringslinjen v
 
 Bruk **Sitat** for å skille ut et sitat eller rette oppmerksomheten mot viktig tekst.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## Kodeblokk
 
 Bruk **Kodeblokk** for å vise kode eller forhåndsformatert tekst.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -225,15 +199,11 @@ Bruk **Kodeblokk** for å vise kode eller forhåndsformatert tekst.
 
 Bruk **Skillelinje** for å sette inn en vannrett linje mellom seksjoner.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## Legg til tabell
 
 Sett inn en tabell og bruk tabellkontrollene til å legge til eller fjerne rader og kolonner.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 
@@ -241,9 +211,9 @@ Sett inn en tabell og bruk tabellkontrollene til å legge til eller fjerne rader
 
 Velg **Rediger Markdown** for å skrive i Markdown.
 
-Konvertering til Markdown bevarer overskrifter, fet og kursiv tekst, lister, enkle tabeller, avkryssede oppgaver, bilder, lenker og @omtaler. Videoer, lyd og innebygd innhold blir til lenker.
+Konvertering til Markdown bevarer overskrifter, fet og kursiv tekst, lister, enkle tabeller, sjekklister (`- [ ]`, `- [x]` og `- [-]`), bilder, lenker og @omtaler. Videoer, lyd og innebygd innhold blir til lenker.
 
-Tekstfarger, utheving, understreking, justering og egendefinerte tabelloppsett kan gå tapt. Oppgavefrister og påminnelser fjernes. Hvis du bytter tilbake til rik tekst, opprettes nye oppgaver med samme tekst og avkryssingsstatus.
+Tekstfarger, utheving, understreking, justering og egendefinerte tabelloppsett kan gå tapt.
 
 <!-- translation-section: rich-text -->
 

@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
   template-tags: 3ddcc6c204aa843f
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: ae532e5550dae4f6
-  apply-tags: 6be1d55d2e408311
-  create-tags: e1a19696ff20e02c
+  introduction: a37191c709c986a8
+  apply-tags: 21cd9f58f8792ddb
+  create-tags: 52fb97a3c77d8d96
   template-tags: 14b224e79bbe6274
-  edit-tags: c7b40ea43ae85a62
-  edit-tag-in-thread-or-poll: b1c74c246037bbd9
+  edit-tags: b99fd2a23196a810
+  edit-tag-in-thread-or-poll: 8ae1f5b81acef1f4
   tag-contributions: a6d4161410692c75
   find-tagged-contributions: 0c470b487d0e2acb
   global-search: cc5db53ae1feaff0
 title: Tagi kategorii
 title_source: c86f6830bf302394
 title_generated: 8123165d2aab11a5
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Tagi należą do całej organizacji. Tag utworzony w grupie nadrzędnej jest wsp
 
 Na stronie **Wszystkie grupy** lub na stronie grupy wybierz **Tagi** nad listą wątków, ankiet lub zadań, a następnie wybierz tag, aby wyświetlić elementy z tym tagiem. Wpisz tekst w polu filtrowania, aby przeszukać długą listę.
 
-![](tags_view.png)
+![Menu filtrowania tagów grupy pokazujące tagi All Hands Sailing Club i opcję Edytuj tagi](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ Na stronie **Wszystkie grupy** lub na stronie grupy wybierz **Tagi** nad listą 
 
 Możesz dodawać tagi do własnych dyskusji, ankiet, konkluzji i komentarzy. Administratorzy grupy, administratorzy wątku i osoby z uprawnieniami do edycji kontekstu dyskusji mogą dodawać tagi do dowolnego elementu w niezablokowanym wątku. W bezpośrednich wątkach wszyscy uczestnicy mogą dodawać tagi do dowolnego elementu.
 
-Podczas tworzenia wątku lub ankiety wybierz pole **Tagi** i wybierz co najmniej jeden tag.
-
-![](tags_add_new.png)
-
-Zacznij pisać, aby przefiltrować listę. Aby usunąć tag, wybierz go ponownie lub wybierz **×** na tagu.
+Podczas tworzenia wątku lub ankiety wybierz pole **Tagi** i wybierz co najmniej jeden tag. Zacznij pisać, aby przefiltrować listę. Aby usunąć tag, wybierz go ponownie lub wybierz **×** na tagu.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ Możliwość tworzenia tagów zależy od ról i uprawnień w grupie:
 
 Aby utworzyć tag podczas tworzenia wątku lub ankiety, wpisz jego nazwę w polu **Tagi** i naciśnij Enter.
 
-![Utwórz nowy tag](tags_create_new.png)
+![Dodawanie tagu klubowego i wpisywanie nowego tagu Boatyard w polu Tagi](tags_create_new.png)
 
-![Nowy tag został utworzony](tags_created_new.png)
-
-Używaj krótkich, rozpoznawalnych nazw, takich jak Finanse, Zarządzanie, Opakowania lub Współpraca z kawiarniami.
+Używaj krótkich, rozpoznawalnych nazw, takich jak Finanse, Zarządzanie, Regaty lub Flota klubowa.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Tylko administratorzy grupy nadrzędnej mogą zmieniać nazwy i kolory tagów, �
 
 Na stronie grupy otwórz **Tagi** i wybierz **Edytuj tagi** lub otwórz **Ustawienia** i wybierz **Tagi kategorii**.
 
-![Edytuj tagi kategorii](tags_edit_new.png)
+Wybierz ikonę ołówka obok tagu, aby zmienić jego nazwę lub wybrać kolor, a następnie wybierz **Zapisz**.
 
-Wybierz ikonę ołówka obok tagu, aby go edytować.
-
-![Edytuj tagi kategorii](tags_edit_new_pencil.png)
-
-Zmień nazwę tagu lub wybierz kolor, a następnie wybierz **Zapisz**.
-
-![Edytuj kolor tagu](tags_edit_name.png)
+![Okno zarządzania tagami kategorii podczas edycji nazwy i koloru tagu](tags_edit_name.png)
 
 Aby połączyć tag z innym tagiem, wybierz ikonę łączenia obok niego i wybierz tag, który chcesz zachować. Wszystkie elementy ze starym tagiem otrzymają wybrany tag.
 
 Aby usunąć tag, wybierz **Usuń** (lub ikonę kosza). Spowoduje to usunięcie tagu z każdej dyskusji, ankiety, konkluzji i każdego komentarza w organizacji.
-
-![Usuń tag](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Wybierz tagi, aby je dodać lub usunąć. Zmiany zapisują się od razu.
 
 Lista wyboru zawiera tagi używane w bieżącej grupie, nieużywane tagi organizacji oraz tagi wybrane dla danego elementu. W organizacji z wieloma grupami wybierz **Pokaż tagi z innych grup**, aby uwzględnić tagi używane tylko w innych grupach, lub **Pokaż tagi używane w tej grupie**, aby ponownie zawęzić listę.
 
-![Edytuj tagi w wątku](tags_thread_edit.png)
+![Wbudowany selektor tagów otwarty w nagłówku wątku](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

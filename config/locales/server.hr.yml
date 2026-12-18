@@ -426,14 +426,6 @@ hr:
     reset_email_timeframe: Može proći do 5 minuta dok e-poruka ne stigne. Ako se ne pojavi, svakako provjerite mapu neželjene pošte.
     length_restriction: Lozinke moraju imati najmanje 8 znakova.
     forbidden_passwords: Uobičajene lozinke kao što je "lozinka" zabranjene su radi zaštite vašeg računa.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Podsjetnik na zadatak: %{name}'
-      greeting: 'Bok %{name}, sljedeći zadatak je rok %{due}:'
-      view_task: Pogledaj na %{site_name}
-      update_or_comment: Ako ste već izvršili ovaj zadatak, označite ga. Ako nije dovršen, podijelite ažuriranje napretka.
-      due_today: danas
-      due_in_count_days: za %{count} dana
   group_mailer:
     resend: 'PODSJETNIK: %{member} čeka da se pridružite %{group_name}'
     destroy_warning:

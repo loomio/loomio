@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (ko — 한국어)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: ko
+base:
+  group:
+    name: 올핸즈 세일링 클럽
+    description: |
+      **올핸즈 세일링 클럽** 예시 그룹에 오신 것을 환영합니다. 선출된 자원봉사 위원회가 운영하는 210명 규모의 커뮤니티 딩기·킬보트 및 세일링 입문 클럽입니다.
+
+      멤버들이 운영하는 클럽이 복잡한 단체 채팅방에서 승인 절차를 옮겨 월간 위원회 회의를 전략적인 논의에 집중하고, 투명한 **STV 위원회 선거**를 진행하며, 재무 담당자의 명확한 확인을 거쳐 레가타 예산을 승인하고, 멤버들과 함께 클럽 선단 기금을 배분하는 방법을 살펴보세요.
+
+      *매달 열리는 회의를 수상 활동에 집중할 수 있도록 일상적인 결정을 Loomio로 옮긴 웰링턴 드래곤 보트 클럽 [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/)의 사례에서 영감을 받았습니다.*
+  tags:
+    start_here: 여기서 시작
+    elections_dues: 선거 및 회비
+    regatta_funding: 레가타 및 기금
+    safety_racing: 안전 및 레이싱
+    club_fleet: 클럽 선단
+  people:
+    jo:
+      title: 클럽 회장
+    ryan:
+      title: 재무 및 후원 담당
+    mei:
+      title: 수석 코치 · 딩기 선단
+    sam:
+      title: 클럽 총무
+    tessa:
+      title: 안전 및 보트야드 담당
+    mateo:
+      title: 킬보트 레이스 주장
+    hannah:
+      title: 소셜 세일링 및 신규 멤버 담당
+    devon:
+      title: 클럽 간 교류 및 항만 연락 담당
+    priya:
+      title: 청소년 세일링 입문 담당
+    liam:
+      title: 구조용 RIB 선장 및 레이스 운영위원
+  discussions:
+    welcome_club_guide:
+      title: 올핸즈 세일링 클럽에 오신 것을 환영합니다 — 함께 결정하는 방법
+      description: |
+        **올핸즈 세일링 클럽**에 오신 것을 환영합니다. 청소년 Optimist 및 Laser 선단, 수요일 황혼 킬보트 레이스, 주말 세일링 입문 강습을 아우르는 210명의 세일러들이 함께하는 공간입니다.
+
+        월간 위원회 회의에서 일상적인 승인 안건을 처리하는 대신 **전략과 멤버 경험**에 집중할 수 있도록, WhatsApp과 이메일 스레드에서 진행하던 클럽 운영을 이곳으로 옮겼습니다.
+
+        ### 멤버 참여 방법
+        - **선거 및 회비:** 모든 선단이 공정하게 대표될 수 있도록 연간 위원회 의석은 단기이양식 투표제(STV)로 선출합니다.
+        - **레가타 및 예산 승인:** 기금 요청 시 투표 전에 명확한 예산 PDF와 재무 담당자의 적립금 확인 내역을 포함합니다.
+        - **안전 및 레이싱 수칙:** 레이스 운영위원, 코치, 구조용 RIB 선장이 비동기적으로 수상 규칙을 다듬은 뒤 최종 확정합니다.
+        - **연간 클럽 선단 기금:** 회비를 납부한 모든 멤버에게 6점의 점 배분 투표 포인트가 주어지며, 클럽 잉여금의 우선순위를 함께 정합니다.
+
+        *팁:* 받은 편지함에서 알림 이메일에 바로 답글을 남기거나, 휴대폰에서 몇 초 만에 클릭해 투표할 수 있습니다.
+      tags:
+      - 여기서 시작
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 신규 멤버분들을 위한 간단한 안내입니다. 위원회 소속이 아니어도 자유롭게 댓글을 남기거나 아이디어를 제안할 수 있습니다! 멤버 제안을 올리는 데 도움이 필요하시면 `@jo_allhands`나 `@sam_allhands`를 태그해 주세요.
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: 2026년 연간 위원회 선거(STV) 및 연회비 결정
+      description: |
+        연간 멤버 투표 기간입니다! 회비를 납부한 모든 멤버는 아래 두 가지 안건에 투표할 수 있습니다.
+
+        ### 1. 위원회 멤버 3명 선출 (단기이양식 투표제 — STV)
+        임기 2년의 위원회 의석 3자리에 5명의 멤버가 후보로 추천되었습니다. 선호하는 순서대로 후보의 순위를 매겨 주세요(1 = 최우선). STV 방식은 딩기, 킬보트, 소셜, 청소년 선단 전반에 걸쳐 균형 잡힌 대표성을 보장합니다.
+
+        - **Mei-Ling Zhou** — 딩기 수석 코치. 코칭 체계 구축과 동계 레이싱 안전에 중점을 둡니다.
+        - **Devon Okafor** — 항만 연락 담당. 상호 계류 협정과 공용 슬립웨이 이용에 중점을 둡니다.
+        - **Priya Nair** — 청소년 담당. 학교 세일링 입문 체험의 날과 청소년 장학금에 중점을 둡니다.
+        - **Mateo Silva** — 킬보트 주장. 레가타 물류 지원과 보트야드 유지보수에 중점을 둡니다.
+        - **Hannah Brooks** — 소셜 세일링 담당. 입문자 환대와 금요일 황혼 바비큐 행사에 중점을 둡니다.
+
+        ### 2. 2026–27년 연회비 책정
+        마리나 계류비와 해상 보험료가 8% 인상됨에 따라, 위원회는 일반 연회비를 **$150에서 $165로** 조정하되 **$75 학생 / 우대 / 경제적 지원 등급**은 동결할 것을 제안합니다.
+      tags:
+      - 선거 및 회비
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: "$75 우대 등급을 그대로 유지하게 되어 정말 다행입니다. 대학생 세일러 몇 분이 그 덕분에 이번 시즌에 올핸즈에 가입할 수 있었다고 하더라고요."
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands 동의합니다! $75 등급을 유지하더라도 일반 멤버십을 $15 조정하면 계류비와 보험료 인상분을 충당하고도 $1,400의 여유가 생깁니다."
+    nationals_regatta_funding:
+      title: '레가타 기금 승인: 2026 지역 연안 선수권 대회 ($5,000)'
+      description: |
+        클럽 소속 딩기 14척과 킬보트 4팀(총 46명의 세일러)이 **2026 지역 연안 선수권 대회** 출전 자격을 얻었습니다.
+
+        이메일로 스프레드시트를 여러 번 주고받는 대신, 전체 비용 내역과 재무 담당자의 적립금 확인서를 위 1페이지 PDF로 첨부했습니다.
+
+        ### 요약 (USD)
+        | 항목 | 비용 |
+        | :--- | ---: |
+        | 레가타 참가비 (딩기 14척 + 킬보트 4척) | $1,900 |
+        | 다중 보트 트레일러 운송 및 슬립웨이 크레인 비용 | $1,450 |
+        | 코치 및 구조용 RIB 연료비 + 레이스 부표 | $450 |
+        | 청소년 및 경제적 지원 대상 세일러 원정 지원금 (8 × $150) | $1,200 |
+        | **합계** | **$5,000** |
+        | *확정된 하버프런트 선용품점 후원금 차감* | *-$2,200* |
+        | **클럽 레가타 적립금 순 요청액** | **$2,800** |
+      tags:
+      - 레가타 및 기금
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 재무 확인 완료했습니다. 하버프런트 선용품점 후원금 $2,200가 이미 계좌에 입금되어 있어, $2,800를 인출해도 레가타 적립금에 **$8,600**가 남습니다. 비상 구조선 및 계류장 최소 유지 기준인 $8,000를 안전하게 웃도는 수준입니다.
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands 청소년 및 경제적 지원 대상 원정 지원금 8건을 임시방편으로 처리하지 않고 레가타 예산에 정식으로 반영한 점이 정말 좋습니다!"
+    winter_safety_policy:
+      title: 동계 황혼 레이싱 및 수상 안전 수칙 (5월~9월)
+      description: |
+        낮이 짧아지고 항만 수온이 내려감에 따라, 레이스 운영위원과 구조용 RIB 선장들이 **동계 안전 및 레이싱 수칙**(5월~9월)을 최종 정리하고 있습니다.
+
+        ![해 질 녘 항해 중인 올핸즈 클럽 요트](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### 동계 수칙 제안
+        1. 딩기 3척 이상이 출항하는 모든 클럽 레이스 및 훈련 세션에 **구조용 RIB 수상 대기**.
+        2. 16:30 이후 출항하는 모든 보트는 **구명조끼(PFD) 착용 및 정상 작동하는 VHF 채널 77 무전기** 휴대 필수.
+        3. 슬립웨이를 떠나기 전 **서명된 출항 일지**(보트명, 승선 인원, 예상 귀항 시간) 작성.
+        4. **풍속 제한:** 지속 돌풍이 22노트를 초과하면 자동으로 내만 코스로 전환.
+
+        아래 내용을 검토하시고 투표해 주세요. 5월 1일 전에 최종 수칙을 확정할 예정입니다.
+      tags:
+      - 안전 및 레이싱
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 구조용 RIB 선장 중 한 명으로서 네 가지 항목 모두 찬성합니다. **다만 한 가지 우려되는 점이 있습니다.** 6~7월에는 자격을 갖춘 RIB 선장이 3명뿐이라, 딩기 3척짜리 토요일 오전 훈련마다 *무조건* RIB를 배치하도록 하면 누군가 아플 때 막판에 훈련이 취소될 수 있습니다. 풍속이 12노트 미만일 때는 숙련된 성인 세일러들이 잔잔한 내만에서 버디 세일링을 할 수 있도록 허용하면 어떨까요?
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands 정말 실용적인 지적입니다. RIB 선장이 없을 때 풍속 12노트 미만 조건에서 성인 팀이 잔잔한 내만에서 버디 세일링을 할 수 있도록 아래 제안을 수정했습니다. 청소년 세션과 외항 레이싱에서는 RIB 배치를 계속 의무로 유지합니다. 이렇게 하면 괜찮을까요?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: '멤버 투표: 클럽 선단 및 시즌 기금 $12,000 배분'
+      description: |
+        올여름 레가타 모금 성과와 건전한 잉여금 덕분에, 2026–27 시즌을 위해 클럽에 재투자할 **$12,000 USD**가 마련되었습니다.
+
+        멤버들이 추천한 프로젝트 중 다섯 건이 안전 및 예산 기준을 충족했습니다. 아래 **점 배분 투표**를 사용해 가장 중요하다고 생각하는 우선순위에 **6점**을 나누어 투표해 주세요. 상위 두 개 항목은 올봄에 전액 지원됩니다.
+      tags:
+      - 클럽 선단
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: 이웃 항만 클럽에서 우리가 공용 보트야드 거치대를 업그레이드하면 슬립웨이 윈치와 경사로 유지보수 비용을 50:50으로 나누자고 제안했습니다. 이 선택지를 고르면 예산을 훨씬 더 효율적으로 쓸 수 있습니다.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: 위원회 멤버 3명 선출 (단기이양식 투표제 — STV)
+      details: 5명의 후보를 선호하는 순서대로 순위를 매겨 주세요(1순위, 2순위 등). 공석은 3석이며, 멤버 정족수 50%가 필요합니다.
+      options:
+      - Mei-Ling Zhou (딩기 코칭)
+      - Devon Okafor (항만 및 계류)
+      - Priya Nair (청소년 세일링 입문)
+      - Mateo Silva (킬보트 및 물류)
+      - Hannah Brooks (사교 및 신규 멤버)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (딩기 코칭): 1
+          Priya Nair (청소년 세일링 입문): 2
+          Hannah Brooks (사교 및 신규 멤버): 3
+          Devon Okafor (항만 및 계류): 4
+        reason: 코칭, 유소년 육성, 신규 멤버 환영이 균형 있게 잘 어우러져 있습니다.
+      - person: ryan
+        choice:
+          Mateo Silva (킬보트 및 물류): 1
+          Devon Okafor (항만 및 계류): 2
+          Mei-Ling Zhou (딩기 코칭): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (딩기 코칭): 1
+          Mateo Silva (킬보트 및 물류): 2
+          Devon Okafor (항만 및 계류): 3
+        reason: 올해는 보트야드 관리와 코칭 조율이 최우선 과제입니다.
+      - person: sam
+        choice:
+          Priya Nair (청소년 세일링 입문): 1
+          Hannah Brooks (사교 및 신규 멤버): 2
+          Mei-Ling Zhou (딩기 코칭): 3
+      - person: liam
+        choice:
+          Mateo Silva (킬보트 및 물류): 1
+          Mei-Ling Zhou (딩기 코칭): 2
+          Devon Okafor (항만 및 계류): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (사교 및 신규 멤버): 1
+          Priya Nair (청소년 세일링 입문): 2
+          Devon Okafor (항만 및 계류): 3
+      - person: devon
+        choice:
+          Devon Okafor (항만 및 계류): 1
+          Priya Nair (청소년 세일링 입문): 2
+          Hannah Brooks (사교 및 신규 멤버): 3
+      - person: priya
+        choice:
+          Priya Nair (청소년 세일링 입문): 1
+          Mei-Ling Zhou (딩기 코칭): 2
+          Hannah Brooks (사교 및 신규 멤버): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (딩기 코칭): 1
+          Devon Okafor (항만 및 계류): 2
+          Priya Nair (청소년 세일링 입문): 3
+    annual_dues_2026:
+      title: '안건: 2026–27 연회비 일반 $165 / 학생 및 감면 대상 $75로 책정'
+      details: 마리나 계류비와 해상 보험료 인상을 충당하기 위해 일반 연회비를 $150에서 $165로 조정하고, 학생/우대/감면 대상 요금($75)은 현행대로 유지합니다.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: 적립금을 건드리지 않고도 운영 예산의 균형을 맞출 수 있습니다.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: "$75 요금을 유지해야 누구나 부담 없이 세일링을 즐길 수 있습니다."
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: '안건: 지역 선수권 대회를 위해 클럽 레가타 적립금에서 $2,800 승인(후원금 $2,200 별도)'
+      details: 총 $5,000의 레가타 예산(Harbourfront Chandlery 확정 후원금 $2,200 + 클럽 레가타 적립금 $2,800)을 승인하며, 여기에는 유소년/감면 대상 여비 지원금 8명 × $150가 포함됩니다(첨부 PDF 참조).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: 금요일 마감 전에 얼리버드 참가비를 확정할 수 있습니다.
+      - person: ryan
+        choice: agree
+        reason: 적립금이 $8,600 남아 최소 기준선인 $8,000을 웃돕니다.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: 유소년 딩기 선수들이 겨울 내내 열심히 훈련했습니다.
+      - person: priya
+        choice: agree
+        reason: 여비 지원금 8명분을 포함해 주셔서 감사합니다!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: '안건: 2026 동계 안전 및 레이싱 수칙 채택'
+      details: '4가지 동계 수칙을 채택합니다: 딩기 3척 이상 세션 시 구조용 RIB 필수 배치, 16:30 이후 구명조끼(PFD) 착용 및 VHF 채널 77 사용 의무화, 육상 출항 일지 서명, 풍속 22노트 초과 시 내만 전환.'
+      revised_details: 'RIB 선장 피드백 반영 수정안: 2026 동계 안전 수칙을 채택합니다. 유소년 세션과 외항 레이싱 시 구조용 RIB 필수 배치(단, RIB 선장이 없을 때 풍속 12노트 미만이면 잔잔한 내만에서 성인 크루 간 짝 세일링 허용), 구명조끼(PFD) 및 VHF 채널 77 의무화, 육상 출항 일지 서명, 22노트 초과 시 내만 전환.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: RIB 선장이 2명뿐일 때 성인 크루의 오전 9시 훈련이 취소되지 않도록, 잔잔한 내만에서의 짝 세일링 예외 조항이 필요합니다.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: 수정된 잔잔한 내만 예외 조항으로 문제가 해결되어 기꺼이 지지합니다!
+    equipment_dot_vote:
+      title: "$12,000 클럽 선단 및 시즌 기금 배분"
+      details: 멤버들이 추천한 아래 5개 우선 과제에 6점을 배분해 주세요. 상위 2개 과제에 올봄 예산을 지원합니다.
+      options:
+      - 클럽 교육용 신규 Optimist 딩기 2척 및 세일 세트
+      - 지붕 있는 보트야드 거치대 및 슬립웨이 윈치 업그레이드(인근 클럽과 50/50 공동 부담)
+      - 유소년 및 고등학생 세일링 입문 장학금
+      - 구조용 RIB 선외기 정비 및 휴대용 VHF 무전기
+      - 클럽하우스 데크 어닝 및 레가타 스타트라인 깃발
+      votes:
+      - person: jo
+        choice:
+          유소년 및 고등학생 세일링 입문 장학금: 3
+          구조용 RIB 선외기 정비 및 휴대용 VHF 무전기: 3
+        reason: 안전 장비가 최우선이고, 유소년 육성 기반도 함께 키워야 합니다.
+      - person: ryan
+        choice:
+          지붕 있는 보트야드 거치대 및 슬립웨이 윈치 업그레이드(인근 클럽과 50/50 공동 부담): 4
+          구조용 RIB 선외기 정비 및 휴대용 VHF 무전기: 2
+      - person: mei
+        choice:
+          클럽 교육용 신규 Optimist 딩기 2척 및 세일 세트: 4
+          유소년 및 고등학생 세일링 입문 장학금: 2
+        reason: 새 클럽 딩기가 있으면 초보자들이 바로 물에 나갈 수 있습니다.
+      - person: tessa
+        choice:
+          구조용 RIB 선외기 정비 및 휴대용 VHF 무전기: 4
+          지붕 있는 보트야드 거치대 및 슬립웨이 윈치 업그레이드(인근 클럽과 50/50 공동 부담): 2
+      - person: devon
+        choice:
+          지붕 있는 보트야드 거치대 및 슬립웨이 윈치 업그레이드(인근 클럽과 50/50 공동 부담): 5
+          유소년 및 고등학생 세일링 입문 장학금: 1
+        reason: 50/50 비용 분담으로 예산 효과를 두 배로 높일 수 있습니다.
+      - person: priya
+        choice:
+          유소년 및 고등학생 세일링 입문 장학금: 4
+          클럽 교육용 신규 Optimist 딩기 2척 및 세일 세트: 2
+      - person: hannah
+        choice:
+          클럽하우스 데크 어닝 및 레가타 스타트라인 깃발: 3
+          유소년 및 고등학생 세일링 입문 장학금: 3
+      - person: mateo
+        choice:
+          클럽 교육용 신규 Optimist 딩기 2척 및 세일 세트: 3
+          클럽하우스 데크 어닝 및 레가타 스타트라인 깃발: 3
+      - person: liam
+        choice:
+          구조용 RIB 선외기 정비 및 휴대용 VHF 무전기: 5
+          지붕 있는 보트야드 거치대 및 슬립웨이 윈치 업그레이드(인근 클럽과 50/50 공동 부담): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands 성인 크루를 위한 잔잔한 내만(12노트 미만) 짝 세일링 예외 조항을 안건에 추가했습니다. 다시 한번 확인해 주세요!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands 딱 좋습니다. 지금 동의로 표를 바꾸겠습니다."
+group:
+  name: 올핸즈 세일링 클럽
+  manual_description: |
+    선출된 자원봉사 위원회가 운영하는 210명 규모의 커뮤니티 딩기·킬보트 및 세일링 입문 클럽입니다.
+
+    저희는 **위원회 선거**, **레가타 예산**, **수상 안전 수칙**, **연간 클럽 선단 우선순위**를 정하기 위해 Loomio를 사용합니다. 레이스 시리즈에 참가하기 전에 [클럽 정관 및 안전 핸드북](https://example.com/all-hands-handbook)을 읽어 주세요.
+profile:
+  jo_introduction: 올핸즈 세일링 클럽 회장. 딩기 레이서이자 레이스 운영위원이며, 주말에는 항만 크루징을 즐깁니다.
+  jo_location: 웰링턴 하버
+extra_tags:
+  boatyard: 보트야드
+  clubhouse_social: 클럽하우스 및 친목
+subgroups:
+  committee:
+    name: 위원회
+    description: 클럽 운영, 예산, 연간 정책을 조율하는 선출된 자원봉사 위원회입니다.
+  race_safety:
+    name: 레이스 및 안전 팀
+    description: 레이싱 일정과 수상 안전을 관리하는 레이스 운영위원, 코치, 구조용 RIB 선장 팀입니다.
+  youth_scholarships:
+    name: 청소년 장학금
+    description: 청소년 세일링 입문 과정 자리나 레가타 원정 지원금을 비공개로 신청할 수 있습니다. 장학 심사위원단만 신청 내용을 열람할 수 있습니다.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Harbourfront Chandlery 후원금 $2,200와 함께 클럽 레가타 적립금에서 $2,800 지출이 승인되었습니다. Ryan이 금요일까지 얼리버드 참가비와 유소년 여비 지원금 8명분을 집행할 예정입니다.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: 성인 크루의 12노트 미만 잔잔한 내만 짝 세일링 예외 조항을 포함해 2026 동계 안전 및 레이싱 수칙(5월~9월)이 채택되었습니다. Tessa와 Liam이 겨울 종료 시점에 사고 일지와 RIB 지원 현황을 검토할 예정입니다.
+      review_in_days: 150
+    committee_stv_election:
+      statement: 스코틀랜드식 STV(Droop 당선 기준표)를 통해 Mei-Ling Zhou, Priya Nair, Mateo Silva가 2026–28 클럽 위원회 위원으로 당선되었습니다. 2년 임기는 5월 1일부터 시작됩니다.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (딩기 코칭): 1
+      Devon Okafor (항만 및 계류): 2
+      Mateo Silva (킬보트 및 물류): 3
+      Priya Nair (청소년 세일링 입문): 4
+    reason: 탄탄한 코칭 리더십과 모든 선단을 아우르는 실용적인 보트야드 운영 연속성을 갖추고 있습니다.
+  thread_navigation_description: |
+    <p>낮이 짧아지고 항만 수온이 내려감에 따라, 레이스 운영진과 구조용 RIB 선장들이 <strong>동계 안전 및 레이싱 수칙</strong>(5월~9월)을 최종 정리하고 있습니다.</p>
+    <h2>구조정 지원</h2>
+    <p>유소년 세션, 외항 레이싱, 잔잔한 수면에서의 성인 내만 훈련에 대한 구조용 RIB 선장 배치를 확정합니다.</p>
+    <h2>장비 및 풍속 제한</h2>
+    <p>구명조끼(PFD) 착용, 16:30 이후 정상 작동하는 VHF 채널 77 사용, 육상 출항 일지 서명, 풍속 22노트 초과 시 자동 내만 전환을 의무화합니다.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: 구조용 RIB 2호 무전 점검을 마쳤고, 예비 VHF 휴대용 무전기도 보트 창고에서 충전 완료했습니다.
+  - actor: mei
+    body: 유소년 Optimist 선수들은 5월 중순부터 해 질 녘 전에 철수할 수 있도록 30분 일찍 훈련을 마칩니다.
+  - actor: mateo
+    body: 킬보트 선장들도 마리나 출항 전에 육상 출항 일지에 크루 인원수를 기록하기로 합의했습니다.
+  - actor: hannah
+    body: 신규 멤버 환영 안내서에 동계 구명조끼(PFD) 및 VHF 체크리스트를 추가하겠습니다.
+  - actor: devon
+    body: 인근 항만 클럽에서도 수요일 저녁에 VHF 채널 77을 함께 청취하겠다고 확인해 주었습니다.
+  - actor: priya
+    body: 학부모님들이 22노트 제한이 잔잔한 내만에도 적용되는지 문의하셨는데, 최종 문안에 명확히 적어 줄 수 있을까요?
+  - actor: tessa
+    body: 좋은 지적입니다 @priya_allhands — 유소년 훈련은 내만에서도 풍속 18노트를 넘으면 중단합니다.
+  - actor: ryan
+    body: 예비 보온 드라이백과 스트로브 라이트는 이번 분기 안전 예산으로 처리됩니다.
+  comment_edit:
+    actor: tessa
+    before: 선장 브리핑은 보트 창고 다락방에서 09:30에 시작합니다. 보트 등록 번호를 지참해 주세요.
+    after: 선장 브리핑은 보트 창고 다락방에서 10:15에 시작합니다. 보트 등록 번호와 채널 77에 맞춘 정상 작동 VHF 휴대용 무전기를 지참해 주세요.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands 토요일 저녁 브리핑 전에 구조용 RIB 선장 당번표를 확인해 주실 수 있나요?"
+  - actor: ryan
+    body: 최신 레가타 적립금 현황과 유소년 여비 지원금 내역을 PDF에 추가했습니다.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands 최종 투표를 열기 전에 수정된 내만 조항을 검토해 주실 수 있나요?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: '항만청 공지: 내만 부표 임시 이설'
+    body: 다음 주 준설 작업으로 항만 당국이 내만 4번 마크를 북쪽으로 80미터 이동합니다. 수요일 저녁 코스 안내표를 수정해야 할까요?
+manual_polls:
+  sense_check:
+    title: 동계 안전 및 레이싱 수칙 초안이 위원회 최종 승인 단계로 넘어갈 준비가 되었나요?
+    details: |
+      <p>5월~9월 안전 수칙에 대한 공식 투표를 열기 전에 선장, 코치, 레이스 운영진의 의견을 빠르게 확인하고자 합니다.</p>
+      <p>구조용 RIB 규정, VHF 채널 77 의무화, 육상 출항 일지 서명, 22노트 풍속 제한을 검토해 보시고 보완이 필요한 부분을 알려 주세요.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: 추가 서류 작업 없이 모든 선단이 따를 수 있는 명확하고 실용적인 규정입니다.
+    - person: liam
+      icon: abstain
+      reason: 거의 다 되었지만, RIB 선장이 부족할 때 숙련된 성인 크루를 위한 잔잔한 내만 예외 조항을 추가해야 합니다.
+    - person: mei
+      icon: agree
+      reason: 유소년 딩기 선단과 동계 코칭 일정에도 잘 맞습니다.
+  advice:
+    title: 구조용 RIB 선외기 정비를 맡길 해양 정비업체 선택
+    details: |
+      <p>안전 및 보트야드 담당자로서 5월 1일 전까지 구조용 RIB 선외기 2대의 연간 정비를 예약해야 합니다. 하버 마린과 이스트사이드 아웃보드 중 선택하기 전에 의견을 구합니다.</p>
+      <p>두 업체의 <strong>작업 소요 시간</strong>, <strong>보증 범위</strong>, <strong>부품 수급</strong>에 대한 경험이 있다면 공유해 주세요.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: 하버 마린은 지난겨울 RIB 1호기 정비를 48시간 만에 마쳤고 예비 임펠러 재고도 보유하고 있습니다.
+    - person: ryan
+      icon: agree
+      reason: 이스트사이드 아웃보드가 $180 더 저렴하지만, 하버 마린은 12개월 상업용 부품 보증을 포함합니다.
+    - person: mei
+      icon: agree
+      reason: 청소년 토요 세션이 취소되지 않도록 빠른 작업 소요 시간이 가장 중요합니다.
+  consent:
+    title: 2026년 동계 안전 및 레이싱 수칙 채택(5월~9월)
+    details: |
+      <p>5월~9월에 적용할 4가지 동계 안전 수칙을 채택합니다: 딩기 3척 이상 출항 시 구조용 RIB 해상 대기, 16:30 이후 구명조끼 착용 및 VHF 채널 77 사용, 육상 출항 일지 서명, 풍속 22노트 이상 시 내만 대체 운항.</p>
+      <p>이 수칙은 이번 겨울 시즌 동안 적용되며 9월에 검토할 예정입니다. 시도해 보기에 충분히 안전한가요?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: 일몰 전에 레이스 오피서에게 명확한 기준을 제공합니다.
+    - person: mei
+      icon: agree
+      reason: 청소년 딩기 훈련 세션을 잘 포괄합니다.
+    - person: liam
+      icon: disagree
+      reason: '이의: 6~7월에는 면허를 보유한 RIB 스키퍼가 3명뿐입니다. 훈련이 취소되지 않도록 풍속 12노트 미만에서는 숙련된 성인 크루가 보호된 내만에서 짝지어 세일링할 수 있게 허용해 주세요.'
+    - person: jo
+      icon: agree
+      reason: Liam이 제안한 잔잔한 수역의 성인 예외 조항을 추가한다면 찬성합니다.
+  consensus:
+    title: 올핸즈 행동 강령 및 청소년 보호 정책 채택
+    details: |
+      <p>이 헌장은 모든 클럽 활동과 원정 레가타에서 코치, 레이스 오피서, 스키퍼, 학부모, 자원봉사자가 지켜야 할 공통 기준을 정합니다.</p>
+      <p>모든 멤버가 이 약속을 따라야 하므로, 클럽 핸드북에 게시하기 전에 합의를 구하고자 합니다.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: 청소년 세일러와 자원봉사 코치 모두를 보호하는 명확한 기준입니다.
+    - person: priya
+      icon: agree
+      reason: 전국 요트 연맹의 청소년 보호 지침에 부합합니다.
+    - person: sam
+      icon: disagree
+      reason: 가족들이 중립적인 담당자에게 연락할 수 있도록 코칭 팀 외부의 독립적인 청소년 보호 담당자를 지정해 주세요.
+    - person: hannah
+      icon: agree
+      reason: Sam이 제안한 독립 담당자 추가에 동의하며 찬성합니다.
+  choose:
+    title: 다음 주 운영위원회 회의에서 가장 많은 시간이 필요한 안건 두 가지는 무엇인가요?
+    details: |
+      <p>화요일 운영위원회 회의에 45분의 자유 안건 시간이 있습니다. 비동기 승인보다 실시간 토론이 필요한 <strong>안건 두 가지</strong>까지 선택해 주세요.</p>
+      <p>가장 많이 선택된 순서대로 안건을 배치하고 사전에 읽을 자료를 배정하겠습니다.</p>
+    options:
+    - name: 동계 레이싱 일정
+      meaning: 레이스 오피서 배치 및 내만 예비 일정 확정
+    - name: 청소년 장학금 기준
+      meaning: 신청 지침 및 원정 지원금 상한 검토
+    - name: 슬립웨이 윈치 수리
+      meaning: 공용 보트야드 호이스트 견적 비교
+    - name: 금요 트와일라잇 바비큐 당번표
+      meaning: 봄 시즌 주방 자원봉사 교대 일정 조율
+    votes:
+    - person: jo
+      choices:
+      - 동계 레이싱 일정
+      - 청소년 장학금 기준
+      reason: 두 안건 모두 5월 1일 전까지 운영위원회의 의견 조율이 필요합니다.
+    - person: ryan
+      choices:
+      - 슬립웨이 윈치 수리
+      - 청소년 장학금 기준
+      reason: 윈치 견적이 다음 주에 만료되고 장학금은 예산에 영향을 줍니다.
+    - person: tessa
+      choices:
+      - 동계 레이싱 일정
+      - 슬립웨이 윈치 수리
+      reason: 안전 당번표와 슬립웨이 작업 모두 시공업체 일정에 달려 있습니다.
+    - person: priya
+      choices:
+      - 청소년 장학금 기준
+      - 동계 레이싱 일정
+      reason: 학기 시작 전에 가족들이 장학금 일정을 알아야 합니다.
+    - person: hannah
+      choices:
+      - 금요 트와일라잇 바비큐 당번표
+      - 동계 레이싱 일정
+      reason: 신규 멤버들이 트와일라잇 일정에 의존하고 있습니다.
+  score:
+    title: 봄 클럽 대항 레가타 후보 장소 점수 매기기
+    details: "<p>방풍 여건, 진수 램프 수용력, 다수 보트 트레일러 주차 공간, 관람객 접근성을 기준으로 각 장소에 <strong>0점(부적합)</strong>부터 <strong>10점(이상적)</strong>까지 점수를 매겨 주세요.</p>\n"
+    options:
+    - name: 보호된 내만
+      meaning: 잔잔한 수역, 넓은 클럽 슬립웨이, 편리한 관람 환경
+    - name: 외항 코스
+      meaning: 킬보트에 적합한 깔끔한 바람, 긴 RIB 이동 거리
+    - name: 이스트 포인트 마리나
+      meaning: 넉넉한 트레일러 주차 공간, 협소한 딩기 의장 잔디밭
+    - name: 사우스 코브 해변
+      meaning: 해변 진수만 가능, 남풍 너울에 노출됨
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: 내만이 청소년 딩기와 방문 트레일러 모두에게 가장 안전한 진수 환경을 제공합니다.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: 외항이 킬보트 바람은 가장 좋지만, 내만은 모든 선종에 적합합니다.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: 구조용 RIB 출동 시간이 더 짧아 봄철 돌풍 상황에서 내만이 훨씬 안전합니다.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: 청소년 Optimist 선단은 방풍 수역과 의장용 잔디 공간이 필요합니다.
+  rank:
+    title: 다음 선단 확충을 위한 훈련용 딩기 클래스 순위 매기기
+    details: "<p>초보자 안정성, 의장 소요 시간, 예비 부품 수급, 보트야드 거치 공간을 고려하여 클럽 훈련 선단에 도입할 4개 딩기 클래스의 선호 순위를 매겨 주세요.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: 2인승, 튼튼한 회전성형 선체, 청소년과 성인 모두에게 적합
+    - name: ILCA / Laser
+      meaning: 1인승 올림픽 클래스, 부품 수급 용이, 활발한 클럽 레이싱
+    - name: Optimist
+      meaning: 8~13세에 이상적, 기존 청소년 거치대에 깔끔하게 적재 가능
+    - name: '420'
+      meaning: 고성능 2인승 훈련정, 리깅 복잡도가 높음
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: RS Feva는 선체 유지보수가 적어 청소년과 성인 세일링 입문 과정 모두에 적합합니다.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: 현재 9~12세 연령대의 수요가 가장 높습니다.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: 2인승 보트는 신규 멤버가 첫날부터 짝과 함께 세일링하는 데 도움이 됩니다.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: 선체가 튼튼하고 리깅이 단순해 보트야드 수리 비용을 낮출 수 있습니다.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: 겨울 바람에서도 진수와 구조가 쉽습니다.
+  allocate_meanings:
+    클럽 교육용 신규 Optimist 딩기 2척 및 세일 세트: 주말 세일링 입문용 노후 초급 선체 2척 교체
+    지붕 있는 보트야드 거치대 및 슬립웨이 윈치 업그레이드(인근 클럽과 50/50 공동 부담): 클럽 부담금을 두 배로 늘려 주는 공동 자본 개선 사업
+    유소년 및 고등학생 세일링 입문 장학금: 지역 학생 16명 학기 수강료 지원
+    구조용 RIB 선외기 정비 및 휴대용 VHF 무전기: 안전 보트 엔진 정비 및 방수 VHF 무전기 4대 추가
+    클럽하우스 데크 어닝 및 레가타 스타트라인 깃발: 브리핑용 그늘막 및 새 레이스 오피서 깃발
+  time_poll:
+    title: 프리시즌 레이스 오피서 및 RIB 스키퍼 브리핑 일정 정하기
+    details: 겨울 코스 시트, VHF 절차, 구조용 RIB 점검 사항을 함께 확인할 수 있도록 가능한 90분 시간대를 선택해 주세요.
+    meeting_name: 프리시즌 레이스 오피서 및 RIB 스키퍼 브리핑
+    meeting_location: 올 핸즈 클럽하우스 — 보트셰드 로프트
+    vote_reason: 목요일 저녁이 가장 인기가 많다면 보트야드 근무 교대를 바꿀 수 있습니다.
+    outcome_statement: 프리시즌 레이스 오피서 및 RIB 스키퍼 브리핑은 보트셰드 로프트에서 진행합니다. VHF 휴대용 무전기와 현재 스키퍼 기록부를 지참해 주세요.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: 금요일 마감 전에 얼리버드 레가타 참가비를 확정할 수 있습니다.
+    - person: ryan
+      icon: agree
+      reason: 레가타 예비비에 $8,600가 남아 최소 기준인 $8,000을 안전하게 웃돕니다.
+    - person: jo
+      icon: agree
+      reason: 대회 참가와 청소년 원정 지원금 8건의 균형이 아주 좋습니다.
+  weighted_voting:
+    title: 겨울 슬립웨이 및 계류장 선석 배분 승인
+    details: "<p>클럽 킬보트 신디케이트와 딩기 선단에 겨울 육상 거치대와 스윙 계류장을 배분합니다. 정식 킬보트 신디케이트는 가중치 2, 딩기 선단 대표는 가중치 1, 청소년/소셜 참관인은 가중치 0을 가집니다.</p>"
+    weights:
+      mateo:
+        title: 킬보트 신디케이트 대표
+        weight: 2
+      jo:
+        title: 클럽 회장 (킬보트)
+        weight: 2
+      ryan:
+        title: 회계 · 딩기 선단
+        weight: 1
+      mei:
+        title: 수석 코치 · 딩기 선단
+        weight: 1
+      priya:
+        title: 청소년 참관인
+        weight: 0
+      hannah:
+        title: 소셜 참관인
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: 예비비를 쓰지 않고도 마리나 정박료와 보험료 8% 인상분을 충당할 수 있습니다.
+    - person: jo
+      icon: agree
+      reason: 2026~27 시즌 운영 비용의 균형을 유지합니다.
+    - person: hannah
+      icon: agree
+      reason: "$75 학생 및 감면 등급을 유지하면 누구나 부담 없이 세일링에 참여할 수 있습니다."
+    - person: liam
+      icon: disagree
+      reason: "$15 인상분을 두 시즌에 걸쳐 단계적으로 적용하면 좋겠습니다."
+    - person: tessa
+      icon: agree
+      reason: 보트야드 유지보수 비용 상승을 고려하면 합리적인 조정입니다.
+calendar:
+  events:
+    committee_meeting:
+      title: 월례 위원회 회의
+      location: 올 핸즈 클럽하우스 & https://meet.example.com/all-hands-committee
+      details: |
+        <p>지역 선수권 대회 예산을 검토하고 겨울 트와일라잇 안전 지원을 확정하며 보트야드 유지보수 우선순위를 확인하는 월례 자원봉사 위원회 회의입니다.</p>
+        <p><mark>보트셰드 로프트를 준비할 수 있도록 참석 여부를 확인해 주세요.</mark> 원격 멤버는 위 링크로 참여할 수 있습니다.</p>
+        <table><thead><tr><th>안건</th><th>담당자</th></tr></thead><tbody><tr><td>지역 선수권 대회 예산 지원</td><td>Mateo Silva</td></tr><tr><td>겨울 안전 수칙</td><td>Tessa Korhonen</td></tr><tr><td>클럽 선단 기금 결과</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: 보트셰드 로프트에서 회의를 진행합니다.
+      - person: ryan
+        icon: agree
+        reason: 레가타 예비비 요약본을 출력해 가져가겠습니다.
+      - person: tessa
+        icon: agree
+        reason: 참석 확정 — 겨울 RIB 당번표를 가져가겠습니다.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: 킬보트 인양 작업이 늦어지면 온라인으로 참여하겠습니다.
+      - person: liam
+        icon: disagree
+        reason: 연안 회항 일정으로 불참합니다.
+    twilight_race:
+      title: '겨울 트와일라잇 레이스 #1'
+      location: 올 핸즈 슬립웨이 및 내항
+      details: "<p>겨울 트와일라잇 시리즈 개막전입니다. 스키퍼 브리핑 16:45, 경고 신호 17:15, VHF 채널 77입니다.</p>"
+    working_bee:
+      title: 프리시즌 보트야드 리깅 및 정비 작업
+      location: 올 핸즈 보트야드 및 슬립웨이
+      details: "<p>Optimist 리깅 점검, 슬립웨이 경사로 고압 세척, 구조용 RIB 구명조끼 및 VHF 무전기 점검을 진행합니다. 점심으로 바비큐가 제공됩니다.</p>"
+    open_day:
+      title: 청소년 세일링 입문 오픈 데이
+      location: 올 핸즈 딩기 비치
+      details: "<p>코칭 팀이 진행하는 지역 고등학생과 가족 대상 무료 30분 체험 세일링입니다.</p>"
+    agm:
+      title: 2026 연례 총회
+      location: 올 핸즈 클럽하우스 — 메인 홀
+      details: "<p>연간 클럽 보고, 스코틀랜드식 STV 위원회 선거 결과, 2026~27 시즌 회비 확정을 다룹니다.</p>"
+    subgroup_rib_check:
+      title: 구조용 RIB 안전 및 선외기 점검
+      location: 보트야드 베이 2
+      details: "<p>레이스 및 안전팀 선장들을 위한 동계 대비 선외기 시동 점검, 킬 코드 확인, 방수 VHF 채널 77 테스트입니다.</p>"
+  outcome_review:
+    title: 해상 보험 갱신 승인
+    details: "<p>2026–27 시즌 클럽 선체 보험, 공공 배상 책임 보험 및 구조용 RIB 해상 보험을 갱신합니다.</p>"
+    statement: 하버 언더라이터스(Harbour Underwriters)와 해상 보험을 갱신했습니다. 동계 레이스 시작 전에 구조용 RIB 평가액과 자기부담금을 검토하세요.
+  external_calendar:
+    name: 항구 조수 및 레이싱 일정
+    events:
+    - uid: summer-cup
+      name: 하버 서머 컵
+      location: 외항
+    - uid: autumn-regatta
+      name: 가을 클럽 대항 레가타
+      location: 내만 보호 수역
+    - uid: winter-series
+      name: 지역 동계 딩기 시리즈
+      location: 하버 세일링 센터
+    - uid: spring-opening
+      name: 봄 시즌 개막일
+      location: 올 핸즈 슬립웨이
+    - uid: tide-1
+      name: 봄 만조 및 수로 레이스
+      location: 항구 입구
+      description: 지역 항구 공식 경기 — 올 핸즈 킬보트는 09:30에 출발합니다.
+    - uid: tide-2
+      name: 클럽 대항 황혼 추격전
+      location: 내항
+      description: 인근 항구 클럽들과 함께하는 수요일 합동 황혼 추격전입니다.
+    - uid: coastal-champs
+      name: 2026 지역 연안 선수권 대회
+      location: 포트 베이 요트 계류장
+      description: 딩기와 킬보트 함대가 참가하는 이틀간의 지역 선수권 대회입니다.
+templates:
+  discussion_template:
+    name: 레가타 자금 지원 요청
+    description: 함대 레가타 예산 및 적립금 요청을 위한 표준 템플릿
+    default_title: '레가타 자금 지원 요청: [대회명]'
+    help: 투표를 시작하기 전에 1페이지 분량의 예산 PDF를 첨부하고 재무 담당자에게 적립금 잔액 확인을 요청하세요.
+    tag: 레가타 및 기금
+    body: |
+      <p><strong>대회 및 함대 요약</strong><br>참가 보트, 세일러 인원, 등록 마감일을 기재하세요.</p>
+      <p><strong>예산 내역</strong><br>참가비, 트레일러 운송비, 코치/RIB 연료비, 청소년 여비 지원금, 확정된 후원금을 포함하세요.</p>
+      <p><strong>재무 담당자 확인</strong><br>클럽 레가타 적립금에서 순 인출 후에도 비상 하한선인 $8,000 이상이 유지되는지 확인하세요.</p>
+  poll_template:
+    name: 레가타 자금 지원 발의안
+    subtitle: 정족수 50% 및 재무 담당자 승인을 통한 클럽 적립금 지출 승인
+    help: "$1,000를 초과하는 레가타 예산에 이 발의안을 사용하세요. 투표를 시작하기 전에 스레드에 예산 요약 PDF를 첨부하세요."
+    example_title: '발의안: 클럽 레가타 적립금에서 $[금액] 승인'
+    example_details: |
+      <p><strong>순 적립금 요청액</strong><br>총예산, 확정된 후원금, 레가타 적립금에서의 순 인출액을 명시하세요.</p>
+      <p><strong>재무 담당자 적립금 확인</strong><br>남은 잔액이 구조정 및 계류장 비상 하한선인 $8,000 이상으로 유지되는지 확인하세요.</p>
+    tag: 레가타 및 기금
+    options:
+    - name: 동의
+      icon: agree
+      meaning: 예산안대로 레가타 자금 지원을 승인합니다
+      prompt: 재무 담당자에게 전달할 조건이나 참고 사항이 있나요?
+    - name: 기권
+      icon: abstain
+      meaning: 중립을 지키거나 이해 충돌로 인해 투표에서 물러납니다
+      prompt: 기권하는 이유가 무엇인가요?
+    - name: 반대
+      icon: disagree
+      meaning: 현재 제안된 대로 이 자금 지원을 승인하지 않습니다
+      prompt: 어떤 예산 조정이 있으면 우려가 해소될까요?
+formatting_showcase:
+  title: 봄 레가타 안전 및 코스 브리핑
+  body_html: |
+    <h2>코스 및 안전 요약</h2>
+    <p>토요일 레가타에 출항하는 모든 <strong>클럽 보트 18척</strong>은 육상 출항 명부에 서명하고 <em>VHF 채널 77</em>을 청취해야 합니다. <mark>풍속 22노트 초과 시 내만 대체 코스가 적용됩니다.</mark></p>
+    <ul><li>구조용 RIB 1호는 청소년 Optimist 코스를 담당합니다</li><li>구조용 RIB 2호는 외곽 킬보트 마크를 담당합니다</li></ul>
+    <blockquote><p>점검된 구명조끼(PFD)와 서명된 승선 인원 확인 없이는 어떤 딩기도 출항할 수 없습니다.</p></blockquote>
+    <table><thead><tr><th>함대</th><th>브리핑</th><th>첫 출발</th></tr></thead><tbody><tr><td>청소년 Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>킬보트</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: 다중 보트 트레일러용 슬립웨이 크레인 예약 확인
+    assignee: mateo
+    done: true
+  - text: 구조용 RIB 2호의 구명조끼 및 VHF 무전기 점검
+    assignee: liam
+    done: false
+  - text: 청소년 레가타 여비 지원금 지급
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: 하버프론트 챈들러리 후원 청구서
+  existing_body: "<p>안녕하세요, Ryan — 하버프론트 챈들러리에서 $2,200 레가타 후원을 확정했습니다. 제가 클럽 자금 지원 스레드를 업데이트하기 전에 GST 영수증 세부 정보를 확인해 주실 수 있나요?</p>"
+move_items:
+  side_comment: 트레일러 운송 이야기가 나온 김에 짧게 말씀드리면, 다음 달 연안 원정 전에 복축 보트 트레일러 브레이크 케이블을 교체해야 합니다.
+  new_thread_title: 다중 보트 트레일러 브레이크 및 히치 수리
+  new_thread_body: "<p>복축 트레일러 브레이크 케이블과 정기 검사 진행 상황을 별도로 추적하기 위해 지역 선수권 대회 자금 지원 스레드에서 옮겼습니다.</p>"
+translation_example:
+  translated_body: 킬보트 주장으로서 토요일 레가타에 클럽 보트 4척이 준비되었으며 다중 보트 트레일러를 함께 사용할 수 있음을 확인해 드립니다.
+chatbots:
+  webhook_name: 올핸즈 세일링 클럽 채팅
+  matrix_name: '올핸즈 Matrix #clubhouse'
+  invite_message: 레가타 기금 투표가 시작되었습니다. 첨부된 예산 PDF를 검토하시고 금요일까지 투표해 주세요.
+playwright_inputs:
+  search_query: 기금
+  at_link_prefix: '예산 세부 내역을 확인하세요: @'
+  at_link_query: 레가타
+  comment_draft: 토요일 전에 예비 VHF 무전기를 챙겨 가고 구조용 RIB 연료를 확인하겠습니다.
+  comment_reply_draft: 감사합니다 — 브리핑 노트에 잔잔한 수역 예외 조항을 추가하겠습니다.
+  comment_mention_prefix: '안전 브리핑 시간을 확인해 주실 수 있나요, '
+  group_mention_prefix: '동계 안전 수칙 업데이트 대상: '
+  new_group_name: 하버 세일링 연합
+  new_group_description: 항만 전역의 클럽 간 레가타, 공용 계류장 및 안전 교육을 조율합니다.
+  new_subgroup_name: 레이스 및 안전 팀
+  new_subgroup_description: 레이스 일정과 수상 안전을 관리하는 레이스 운영위원, 코치 및 구조 RIB 선장 팀입니다.
+  join_request_intro: 동쪽 마리나의 킬보트 크루로 활동 중이며, 수요일 황혼 레이싱에 참여하고 레이스 위원회 활동도 돕고 싶습니다.
+  parent_group_invite_message: 위원회에서 5월 1일 확정 전에 모든 클럽 멤버가 동계 레이싱 안전 수칙을 검토해 주시기를 부탁드립니다.
+  guest_invite_message: 토요일 레이스 코스를 최종 확정하기 전에 항만 통항에 관한 의견을 주시면 감사하겠습니다.
+  poll_reminder_message: 동계 안전 수칙을 확정할 수 있도록 금요일 전까지 투표해 주세요.
+  set_title_value: 안전 및 보트야드 담당자
+  new_thread_title: 봄 레가타 자원봉사자 명단 및 안전 계획
+  new_thread_body: "<p>다음 달 봄 레가타의 레이스 운영위원, 구조 RIB 선장, 슬립웨이 진수 도우미를 확정해 봅시다.</p><p>아래 댓글에 희망하시는 오전 또는 오후 교대 시간을 남겨 주세요.</p>"
+  context_edit_summary: 풍속 12노트 미만의 잔잔한 내만에서 성인 크루의 버디 예외 조항을 추가했습니다.
+  task_draft_1: 슬립웨이 크레인 예약 확인
+  task_draft_2: 구조 RIB 2 구명조끼 점검
+  new_tag_name: 보트야드
+  vote_reason_draft: 얼리버드 참가비를 확정하고 유소년 원정 지원금 8건을 보장할 수 있습니다.
+  vote_change_reason: 수정된 잔잔한 내만 조항으로 문제가 해결되었습니다 — 기꺼이 찬성합니다!
+  event_form_title: 시즌 전 보트야드 의장 및 합동 정비
+  event_form_location: 올핸즈 보트야드 및 슬립웨이
+  event_form_details: 동계 레이싱 전에 Optimist 의장을 점검하고, 슬립웨이 경사로를 고압 세척하며, 모든 휴대용 VHF 무전기를 테스트합니다.
+  direct_form_title: 하버프런트 선구점 후원 청구서
+  direct_form_body: 클럽 레가타 스레드를 업데이트하기 전에 $2,200 후원금의 GST 영수증 세부 내역을 확인해 주실 수 있나요?

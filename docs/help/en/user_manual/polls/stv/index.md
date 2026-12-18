@@ -23,9 +23,9 @@ Use an STV Election when you need to:
 
 When starting a poll, select **STV Election** as the poll type, then add the candidates as the poll options. You can customize the poll by setting the **number of seats**, the **counting method**, and the **quota type**.
 
-In this example, Oatmilk Cooperative is electing three people to oversee its returnable packaging trial. The form explains the role, lists five candidates, and uses Scottish STV with the Droop quota.
+In this example, All Hands Sailing Club is electing three committee members for two-year terms. The form explains the role, lists five candidates, and uses Scottish STV with the Droop quota.
 
-![](form.png)
+![The STV Election form showing three seats, Scottish STV, Droop quota, and five candidates](form.png)
 
 <!-- translation-section: number-of-seats -->
 
@@ -70,9 +70,9 @@ Meek STV calculates the quota without rounding, as votes ÷ (seats + 1) for Droo
 
 ## How voting works
 
-In this example, Oatmilk Cooperative is electing three people to oversee the reusable packaging trial. Voters drag candidates above the line and rank them in order of preference:
+In this example, All Hands Sailing Club is electing three members to its volunteer committee. Voters drag candidates above the line and rank them in order of preference:
 
-![](stv-vote-in-progress.png)
+![An STV ballot with candidates dragged above the line in order of preference](stv-vote-in-progress.png)
 
 - **Rank 1** = most preferred candidate
 - **Rank 2** = second choice
@@ -107,9 +107,9 @@ If two or more candidates have the fewest votes, the one with fewer votes at the
 
 ## Understanding results
 
-After the poll closes, results are displayed in several sections. In this election, Samira Patel, Alex Morgan, and Morgan Price fill the three committee seats:
+After the poll closes, results are displayed in several sections. In this election, Mei-Ling Zhou, Priya Nair, and Mateo Silva fill the three committee seats:
 
-![](stv-results-summary.png)
+![STV results summary showing Scottish STV, the Droop quota, and the three elected candidates](stv-results-summary.png)
 
 <!-- translation-section: method-and-quota -->
 
@@ -139,7 +139,7 @@ Sometimes earlier rounds cannot break a tie. If the tie does not change who is e
 
 Expand **Round-by-round details** to see vote transfers and eliminations. Each row is a candidate and each column is a counting round. Each number is the votes the candidate held at the start of that round:
 
-![](stv-results.png)
+![Expanded STV round-by-round details table showing surplus transfers and elimination rounds](stv-results.png)
 
 The green highlight shows when a candidate was elected, red shows when they were eliminated, and orange shows when they tied.
 
@@ -148,8 +148,6 @@ The green highlight shows when a candidate was elected, red shows when they were
 ## Share an outcome
 
 When the election closes, share an outcome. Name the people elected and say when their role starts. See [Share an outcome](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for how outcomes work.
-
-![An outcome naming the elected committee members](outcome.png)
 
 <!-- translation-section: exporting-ballots -->
 

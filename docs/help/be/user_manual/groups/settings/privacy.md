@@ -1,26 +1,26 @@
 ---
 title: Канфідэнцыяльнасць групы
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
   visible-to-parent-group: 96b8595d3bc6ce4b
 generated:
-  introduction: ecbc5754f5013d2b
+  introduction: ce1f29386e2feee1
   open: 06e71be52b8a546a
   follow-an-open-group: f2a0fe6e8351f64d
   closed: 8173c12f9b365610
   secret: 76f18e7f84143807
-  how-people-join: 6d6da32a12e4c974
+  how-people-join: 858210df95f13a98
   group-directory: b02f9c3a0822f98e
   visible-to-parent-group: 4bebd74ea31c89ef
 title_source: 8b4497d54a7fcd97
@@ -31,7 +31,7 @@ title_generated: f6e470f0dc958a56
 
 # Канфідэнцыяльнасць групы
 
-Налады канфідэнцыяльнасці вызначаюць, хто можа знайсці групу і хто можа чытаць яе змесціва. На старонцы групы адкрыйце **Налады**, выберыце **Рэдагаваць налады групы**, затым выберыце **Канфідэнцыяльнасць**.
+Налады канфідэнцыяльнасці вызначаюць, хто можа знайсці групу і хто можа чытаць яе змесціва. На старонцы групы адкрыйце **Налады** і выберыце **Канфідэнцыяльнасць**.
 
 ![Налады канфідэнцыяльнасці групы](group_privacy_settings.png#width-90)
 
@@ -83,7 +83,7 @@ title_generated: f6e470f0dc958a56
 | **Запыт на далучэнне** | Людзі падаюць запыт на далучэнне і чакаюць ухвалення |
 | **Толькі па запрашэнні** | Для далучэння людзям патрэбнае запрашэнне |
 
-Калі патрабуецца ўхваленне, людзі выбіраюць **Далучыцца да групы**, адказваюць на пытанне групы для далучэння і адпраўляюць запыт на далучэнне. Інструкцыі па наладжванні пытання, разглядзе запытаў і непасрэдным запрашэнні людзей глядзіце ў раздзеле [Запрашэнне людзей](/en/user_manual/groups/inviting_people#request-to-join-group).
+Калі патрабуецца ўхваленне, людзі выбіраюць **Далучыцца да групы**, адказваюць на пытанне групы для далучэння і адпраўляюць запыт на далучэнне. Інструкцыі па наладжванні пытання, разглядзе запытаў і непасрэдным запрашэнні людзей глядзіце ў раздзеле [Удзельнікі](/en/user_manual/groups/member_management#request-to-join-group).
 
 <!-- translation-section: group-directory -->
 

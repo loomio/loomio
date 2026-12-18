@@ -452,14 +452,6 @@ pt_BR:
     reset_email_timeframe: Poderá demorar até 5 minutos para o e-mail chegar. Se não aparecer, certifique-se de verificar sua pasta de spam.
     length_restriction: Senhas devem ter pelo menos 8 caracteres.
     forbidden_passwords: Senhas comuns como, por exemplo, “senha” são proibidas para manter a sua conta segura.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Lembrete de tarefa: %{name}'
-      greeting: 'Oi %{name}, a seguinte tarefa é devido %{due}:'
-      view_task: Ver em %{site_name}
-      update_or_comment: Se você já concluiu esta tarefa, marque-a. Se não estiver completo, compartilhe uma atualização de progresso.
-      due_today: hoje
-      due_in_count_days: em %{count} dias
   group_mailer:
     resend: 'LEMBRETE: %{member} está esperando você participar de %{group_name}'
     destroy_warning:

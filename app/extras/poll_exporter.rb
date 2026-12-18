@@ -3,12 +3,18 @@ require 'csv'
 class PollExporter
   include Routing
 
+  OPTION_KEYS = %w[id poll_id name name_format rank unweighted_score score score_percent max_score_percent voter_percent average vote_count color].freeze
+
   def initialize(poll)
     @poll = poll
   end
 
   def file_name
     "poll-#{@poll.id}-#{@poll.key}-#{@poll.title.parameterize}.csv"
+  end
+
+  def xlsx_file_name
+    "poll-#{@poll.id}-#{@poll.key}-#{@poll.title.parameterize}.xlsx"
   end
 
   def blt_file_name
@@ -71,33 +77,67 @@ class PollExporter
       csv << meta_table.keys
       csv << meta_table.values
       csv << ['poll_options']
-      results = PollService.calculate_results(@poll, @poll.poll_options)
-      keys = %w[id poll_id name name_format rank unweighted_score score score_percent max_score_percent voter_percent average vote_count color]
-      csv << keys
-      results.each { |r| csv << r.slice(*keys).values }
+      csv << OPTION_KEYS
+      option_rows.each { |row| csv << row }
       csv << ['votes']
-      memberships_by_user_id = Membership.active.where(group_id: @poll.group_id, user_id: @poll.stances.latest.select(:participant_id)).index_by(&:user_id)
-      csv << ['id', 'poll_id', 'voter_id', 'voter_name', 'member_title', 'delegate', 'vote_weight', 'created_at', 'updated_at', 'reason', 'reason_format'] + @poll.poll_option_names
-      @poll.stances.latest.each do |stance|
-        membership = memberships_by_user_id[stance.participant_id]
-        line = [
-          stance.id,
-          stance.poll_id,
-          stance.participant_id,
-          stance.author_name,
-          membership&.title,
-          membership&.delegate,
-          @poll.anonymous? ? nil : VoteWeight.format(stance.weight),
-          @poll.anonymous? ? nil : stance.created_at&.iso8601,
-          @poll.anonymous? ? nil : stance.updated_at&.iso8601,
-          stance.reason,
-          stance.reason_format]
+      csv << vote_headers
+      vote_rows.each { |row| csv << row }
+    end
+  end
 
-        @poll.poll_options.each do |poll_option|
-          line.push(stance.option_scores[poll_option.id.to_s] || nil)
-        end
-        csv << line
+  # Package a single poll as a 3-sheet Excel workbook (Poll, Options, Votes)
+  # so each section has its own clean header row for sorting and filtering.
+  def to_xlsx
+    XlsxExport.build(
+      "Poll" => {
+        headers: %w[Field Value],
+        rows: meta_table.map { |key, value| [key.to_s, value] }
+      },
+      "Options" => {
+        headers: OPTION_KEYS,
+        rows: option_rows
+      },
+      "Votes" => {
+        headers: vote_headers,
+        rows: vote_rows
+      }
+    )
+  end
+
+  private
+
+  def option_rows
+    PollService.calculate_results(@poll, @poll.poll_options).map { |r| r.slice(*OPTION_KEYS).values }
+  end
+
+  def vote_headers
+    ['id', 'poll_id', 'voter_id', 'voter_name', 'member_title', 'delegate', 'vote_weight', 'created_at', 'updated_at', 'cast_at', 'none_of_the_above', 'reason', 'reason_format'] + @poll.poll_option_names
+  end
+
+  def vote_rows
+    memberships_by_user_id = Membership.active.where(group_id: @poll.group_id, user_id: @poll.stances.latest.select(:participant_id)).index_by(&:user_id)
+    @poll.stances.latest.map do |stance|
+      membership = memberships_by_user_id[stance.participant_id]
+      line = [
+        stance.id,
+        stance.poll_id,
+        stance.participant_id,
+        stance.author_name,
+        membership&.title,
+        membership&.delegate,
+        @poll.anonymous? ? nil : VoteWeight.format(stance.weight),
+        @poll.anonymous? ? nil : stance.created_at&.iso8601,
+        @poll.anonymous? ? nil : stance.updated_at&.iso8601,
+        @poll.anonymous? ? nil : stance.cast_at&.iso8601,
+        stance.none_of_the_above,
+        stance.redacted_at ? nil : stance.reason,
+        stance.reason_format
+      ]
+
+      @poll.poll_options.each do |poll_option|
+        line.push(stance.option_scores[poll_option.id.to_s] || nil)
       end
+      line
     end
   end
 end

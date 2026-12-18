@@ -1,42 +1,40 @@
 ---
 title: ניהול מצביעים
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: 390fc66afa1d6497
-  invite-people-to-vote-in-a-poll: 0e155f11766c164e
+  invite-people-to-vote-in-a-poll: 7130dd2d918c9fc6
   invite-guests-or-experts: b8176a49110bfe43
   engage-people-while-a-poll-is-running: d9116c09792e9370
   add-voters-to-the-poll: 2e88d91c8793c874
   remove-people-from-the-poll: 2ee51dc193fcbf7c
   remind-people-to-vote: cb16d6069cd76349
-  view-notification-history: 78a28832746673d0
+  view-notification-history: 5217d8c87d89871a
   close-early: f846c80be29018d5
   reopen: f213aacd66cb8790
-  choose-an-audience: e8a7fe365711990e
-  check-your-recipients: 1d46a9c63c756cb4
+  choose-an-audience: b396a60ecc5c5fba
+  check-your-recipients: 61cd73796a993220
   send-the-invitations: 10163b55127c97c3
 title_source: 10858faa0464257e
 title_generated: 3fda8c8a6dd319a8
-needs_review:
-  choose-an-audience: use "בחירה" instead of "לבחור" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -54,13 +52,11 @@ needs_review:
 
 לאחר פתיחת סקר עם האפשרות **אנשים נבחרים בלבד**, חלון **ניהול מצביעים** נפתח אוטומטית. ניתן לפתוח אותו גם באמצעות בחירה ב**ניהול מצביעים** בסקר.
 
-![כפתור ניהול מצביעים בתחתית סקר](proposal_after_start.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ### בחירה בקהל
 
-יש לבחור בשדה הריק **מצא או הזמן מצביעים** כדי לראות הצעות. הן מופיעות בסדר הבא:
+יש ללחוץ על השדה הריק **מצא או הזמן מצביעים** כדי לראות הצעות. הן מופיעות בסדר הבא:
 
 - הקבוצה
 - **נציגי** הקבוצה, אם יש בקבוצה [מצביעים מייצגים](/en/user_manual/groups/delegated_voters)
@@ -74,15 +70,13 @@ needs_review:
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-יש לבחור קהל כדי להזמין את כל האנשים שבו יחד. לדוגמה, בחירה ב־**Oatmilk Cooperative** כוללת את כל האנשים בקבוצה זו. ניתן גם לבחור חדר צ׳אט מחובר כדי לפרסם בו את ההזמנה—פרסום בחדר צ׳אט אינו מוסיף את חבריו כמצביעים.
+בחירה בקהל מזמינה את כל האנשים שבו יחד. לדוגמה, בחירה ב־**All Hands Sailing Club** כוללת את כל האנשים בקבוצה זו. ניתן גם לסמן חדר צ׳אט מחובר כדי לפרסם בו את ההזמנה—פרסום בחדר צ׳אט אינו מוסיף את חבריו כמצביעים.
 
 <!-- translation-section: check-your-recipients -->
 
 ### בדיקת רשימת הנמענים
 
 לאחר בחירת קהל, השדה מציג את שמו ואת מספר האנשים הכלולים בו. יש לבדוק את המספר הזה לפני שליחת ההזמנה.
-
-![קואופרטיב חלב שיבולת שועל נבחר, ומספר הנמענים מוצג מתחת לשדה](proposal_invite_members.png)
 
 יש לבחור בשם הקהל כדי להרחיב אותו לרשימת אנשים. לאחר מכן ניתן לבחור בסימן **×** לצד שם כדי להסיר את האדם מההזמנה הזו. פעולה זו אינה מסירה אותו מהקבוצה.
 
@@ -144,7 +138,7 @@ needs_review:
 
 יש לפתוח את תפריט שלוש הנקודות (**⋯**) של הסקר ולבחור **היסטוריית התראות** כדי לראות מי הוזמנו, מתי נשלחה כל הזמנה והאם נקראה, כאשר המידע הזה זמין.
 
-![היסטוריית התראות המציגה את נמעני ההזמנה לסקר](../../discussions/notifying_people/poll_notification_example.png)
+![היסטוריית התראות המציגה את נמעני ההזמנה לסקר](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

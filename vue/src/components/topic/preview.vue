@@ -129,6 +129,14 @@ v-list-item.topic-preview.topic-preview__link(
     span.topic-preview__group-name(v-if="showGroupName") {{ topic.group().name }}
     span.topic-preview__dot(v-if="showGroupName" aria-hidden="true") ·
     span.topic-preview__items-count {{ t('thread_preview.items_count', { count: topic.itemsCount }, topic.itemsCount) }}
+    span.topic-preview__tasks-progress(
+      v-if="topic.tasksTotalCount > 0"
+      :class="{ 'topic-preview__tasks-progress--complete': topic.tasksDoneCount === topic.tasksTotalCount }"
+      :title="t('tasks.progress_label', { done: topic.tasksDoneCount, total: topic.tasksTotalCount })"
+    )
+      span.topic-preview__dot(aria-hidden="true") ·
+      common-icon(name="mdi-checkbox-marked-outline" size="14" color="currentColor")
+      span {{ topic.tasksDoneCount }}/{{ topic.tasksTotalCount }}
     span.topic-preview__status-pill(
       v-if="topic.activePollsCount > 0 && !isPoll"
       :title="t('thread_preview.active_polls', { count: topic.activePollsCount }, topic.activePollsCount)"
@@ -335,5 +343,15 @@ v-list-item.topic-preview.topic-preview__link(
     flex-basis: 100%;
     margin-top: 2px;
   }
+}
+
+.topic-preview__tasks-progress {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+
+.topic-preview__tasks-progress--complete {
+  color: rgb(var(--v-theme-success));
 }
 </style>

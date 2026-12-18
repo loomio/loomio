@@ -1,30 +1,30 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
   send-the-invitations: f12fc1806394f916
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: 5cfb3a8b933cf54e
-  invite-people-to-vote-in-a-poll: 20e6e429921070b9
-  choose-an-audience: fd50f72a2bfbe9c9
-  check-your-recipients: a927f40b55d9d668
+  invite-people-to-vote-in-a-poll: 442ca267e1fed11a
+  choose-an-audience: e4e016d63b24fc81
+  check-your-recipients: 60750e1c32195f7a
   invite-guests-or-experts: a7a4306380ef35bd
   send-the-invitations: cf4f2a7414fb2276
   engage-people-while-a-poll-is-running: ba129ad130f4a49e
   add-voters-to-the-poll: 0cd9f776357ce21f
   remove-people-from-the-poll: caa94431ecb2a655
   remind-people-to-vote: 6e84b32f9c2bffae
-  view-notification-history: 6d8d921b5a2dda00
+  view-notification-history: de12a5b8850f782a
   close-early: e6d88049f1b115dd
   reopen: 69e87217947ee1d4
 title: Pārvaldīt balsotājus
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: e935253d861cab4f
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -50,15 +50,13 @@ Izmanto **Pārvaldīt balsotājus**, lai piešķirtu cilvēkiem balsi un ielūgt
 
 ## Ielūdz cilvēkus balsot
 
-Kad sāc aptauju ar iestatījumu **Tikai atlasītie cilvēki**, **Pārvaldīt balsotājus** atveras automātiski. To var atvērt arī, aptaujā izvēloties **Pārvaldīt balsotājus**.
-
-![Poga Pārvaldīt balsotājus aptaujas apakšā](proposal_after_start.png)
+Kad sāc aptauju ar iestatījumu **Tikai izvēlētie cilvēki**, **Pārvaldīt balsotājus** atveras automātiski. To var atvērt arī, aptaujā izvēloties **Pārvaldīt balsotājus**.
 
 <!-- translation-section: choose-an-audience -->
 
 ### Izvēlies auditoriju
 
-Izvēlies tukšo lauku **Atrast vai ielūgt balsotājus**, lai redzētu ieteikumus. Tie parādās šādā secībā:
+Izvēlies tukšo lauku **Atrast vai uzaicināt balsotājus**, lai redzētu ieteikumus. Tie parādās šādā secībā:
 
 - tava grupa
 - tavas grupas **Delegāti**, ja grupai ir [deleģētie balsotāji](/en/user_manual/groups/delegated_voters)
@@ -72,15 +70,13 @@ Izvēlies tukšo lauku **Atrast vai ielūgt balsotājus**, lai redzētu ieteikum
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Izvēlies auditoriju, lai ielūgtu šos cilvēkus kopā. Piemēram, izvēloties **Oatmilk Cooperative**, tiek iekļauti visi šīs grupas dalībnieki. Vari arī izvēlēties piesaistītu tērzēšanas istabu, lai publicētu ielūgumu tajā — publicēšana tērzēšanas istabā nepievieno tās dalībniekus kā balsotājus.
+Izvēlies auditoriju, lai ielūgtu šos cilvēkus kopā. Piemēram, izvēloties **All Hands Sailing Club**, tiek iekļauti visi šīs grupas dalībnieki. Vari arī izvēlēties piesaistītu tērzēšanas istabu, lai publicētu ielūgumu tajā — publicēšana tērzēšanas istabā nepievieno tās dalībniekus kā balsotājus.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Pārbaudi, kas ir iekļauti
 
 Kad izvēlies auditoriju, laukā parādās tās nosaukums un iekļauto cilvēku skaits. Pirms ielūguma nosūtīšanas pārbaudi šo skaitu.
-
-![Izvēlēta grupa Oatmilk Cooperative ar saņēmēju skaitu zem lauka](proposal_invite_members.png)
 
 Izvēlies auditorijas nosaukumu, lai to izvērstu atsevišķos cilvēkos. Pēc tam vari izvēlēties **×** pie cilvēka vārda, lai neiekļautu viņu šajā ielūgumā. Tas neizņem viņu no grupas.
 
@@ -142,7 +138,7 @@ Aptaujā izvēlies **Atgādināt**, atlasi saņēmējus (piemēram, **Cilvēki, 
 
 Atver aptaujas trīs punktu izvēlni (**⋯**) un izvēlies **Paziņojumu vēsture**, lai redzētu, kas tika ielūgts, kad katrs ielūgums tika nosūtīts un vai tas tika izlasīts, ja šī informācija ir pieejama.
 
-![Paziņojumu vēsture, kurā redzami aptaujas ielūguma saņēmēji](../../discussions/notifying_people/poll_notification_example.png)
+![Paziņojumu vēsture, kurā redzami aptaujas ielūguma saņēmēji](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

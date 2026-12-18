@@ -2,27 +2,27 @@
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: d14fac033bec19cf
   when-to-use-rank: 5f54ef4a6dff5e4c
-  example-rank-bottle-designs: 8082e24cfc706359
-  set-up-the-poll: ede43ba16c506996
-  vote: b103f4dba4083fb4
-  read-the-results: 238e351facffbf9b
-  share-an-outcome: 7e53ebf05c1914a1
+  example-rank-bottle-designs: 0a025ae146baaa35
+  set-up-the-poll: 8df3b22530b282d8
+  vote: 1aaa902fb8230020
+  read-the-results: 260ec2811f57f5b9
+  share-an-outcome: 52cf159512d7f7ac
 title: 순위
 title_source: a4130d7d2c3a137f
 title_generated: 8f363885a3ff887a
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ translated:
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## 예시: 병 디자인의 순위 정하기
+## 예시: 교육용 딩기 클래스 순위 정하기
 
-Oatmilk Cooperative는 회수용 병 시범 운영을 위해 멤버들에게 네 가지 병 디자인의 순위를 정해 달라고 요청합니다. 참여자는 취급 편의성, 내구성, 고객 요구, 보관, 세척 장비와의 호환성을 고려합니다.
+All Hands Sailing Club은 다음 선단 확장을 위해 코치와 세일러들에게 네 가지 딩기 클래스의 순위를 정해 달라고 요청합니다. 참여자는 초보자 안정성, 리깅 시간, 예비 부품 확보 가능성, 보트야드 거치대 공간을 고려합니다.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Oatmilk Cooperative는 회수용 병 시범 운영을 위해 멤버들에게 네
 
 순위를 통해 무엇을 결정할지 명시하고 선택지를 추가하세요. **선택지 수**를 설정해 각 사람이 순위를 매길 수 있는 선택지의 수를 정하세요. 예를 들어, 투표자가 최대 3개의 선택지에 순위를 매길 수 있다면 첫 번째 선택지는 3점, 두 번째 선택지는 2점, 세 번째 선택지는 1점을 받고, 순위가 매겨지지 않은 선택지는 0점을 받습니다.
 
-![](form.png)
+![네 가지 교육용 딩기 클래스와 선택지 수를 보여 주는 순위 투표 양식](form.png)
 
 전체 선택지의 순서가 필요하면 모든 선택지에 순위를 매기도록 설정하세요. 참여자가 모든 선택지에 순위를 매길 만큼 충분한 정보를 갖고 있지 않을 수 있다면 더 적은 수의 선택지를 고를 수 있도록 허용하세요. 선택지를 무작위 순서로 표시하면 먼저 나열된 선택지가 유리해지는 것을 방지하는 데 도움이 됩니다.
 
@@ -67,9 +67,9 @@ Oatmilk Cooperative는 회수용 병 시범 운영을 위해 멤버들에게 네
 
 참여자는 선택지를 끌어서 선호하는 순서로 배치하며, 1번이 첫 번째 선택지가 됩니다. 순위를 정한 이유를 투표 이유로 추가할 수 있습니다.
 
-![](voting.png)
+![네 가지 딩기 클래스를 선호 순서대로 배치하고 투표 이유를 추가하는 화면](voting.png)
 
-이 예시에서 투표자는 **500 ml 갈색 병**을 1순위로, **500 ml 투명 병**을 2순위로 배치합니다. 두 병 모두 카페의 기존 보관 공간과 세척 장비에 맞기 때문입니다.
+이 예시에서 투표자는 **RS Feva**를 1순위로 배치하고, 최소한의 선체 관리만으로 청소년과 성인 대상 세일링 입문 과정을 모두 아우를 수 있다는 점을 설명합니다.
 
 <!-- translation-section: read-the-results -->
 
@@ -83,9 +83,9 @@ Oatmilk Cooperative는 회수용 병 시범 운영을 위해 멤버들에게 네
 - **평균**: 투표자 한 명당 평균 점수; 그리고
 - **투표자**: 해당 선택지에 순위를 매긴 사람 수.
 
-![](results.png)
+![순위, 총점 대비 %, 점수, 평균, 투표자 수를 보여 주는 순위 투표 결과](results.png)
 
-이 예시에서는 **500 ml 갈색 병**이 1위이며, **500 ml 투명 병**과 **750 ml 갈색 병**이 그 뒤를 잇습니다. 그룹은 가장 높은 순위의 디자인을 먼저 시도하고, 나머지는 순서대로 예비 선택지로 유지할 수 있습니다.
+이 예시에서는 **RS Feva**가 1위이며, **Optimist**와 **ILCA / Laser**가 그 뒤를 잇습니다. 클럽은 가장 높은 순위의 클래스를 먼저 추진하고, 나머지는 순서대로 예비 선택지로 유지할 수 있습니다.
 
 서로 다른 투표 양상이 같은 총점으로 나타날 수 있습니다. 선택지 간 점수 차이가 작거나 결정이 중요하다면 개별 표와 투표 이유를 검토하세요.
 
@@ -94,5 +94,3 @@ Oatmilk Cooperative는 회수용 병 시범 운영을 위해 멤버들에게 네
 ## 결론 공유
 
 투표가 마감되면 결론을 공유하세요. 그룹이 어떤 선택지를 추진할지, 그리고 그 선택지를 추진할 수 없게 되면 어떻게 할지 설명하세요. 결론 기능의 사용 방법은 [결론 공유](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome)를 참고하세요.
-
-![가장 높은 순위의 병 디자인을 선택하는 결론](outcome.png)

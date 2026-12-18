@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 626236fc02a2e544
-  how-anonymous-voting-protects-voters: 2348d3b0c1e07c42
-  while-voting-is-open: 42bee90354a17945
+  how-anonymous-voting-protects-voters: ed30afb8d7933d87
+  while-voting-is-open: d331b5e37ca5cbb6
   votes-cannot-be-changed: bdeea3c029c9ec69
   why-anonymous-votes-do-not-have-reasons: 3a82fe7ab4b01223
   results-and-exports: ca574d2fac9a33b1
-  participation-verification: b9491ac4b617ded4
+  participation-verification: b5112c7360c87915
   reminders: 255c083053887ab8
   what-coordinators-and-administrators-can-see: 5bff22ff8b8a727f
   limits-of-anonymous-voting: 21f3eff9df261b0d
@@ -39,9 +39,9 @@ title: Anonymní hlasování
 title_source: 1bc4567506ad4d51
 title_generated: e275d144949dd51a
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,6 +70,8 @@ Tyto záznamy nespojuje žádný společný identifikátor. Odevzdané hlasy neo
 
 K tomuto oddělení dochází při uložení hlasu — ochrana nespočívá jen ve skrytí jmen v rozhraní.
 
+![Nastavení Anonymní hlasování v sekci Další nastavení při vytváření ankety](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Dokud je hlasování otevřené
@@ -83,6 +85,8 @@ Když někdo hlasuje:
 - nevytvoří se žádná událost hlasování, oznámení, e-mail, komentář ani záznam aktivity;
 - po odevzdání se nevrací žádná kopie vybraných možností; a
 - na obrazovce se pouze potvrdí zaznamenání hlasu.
+
+![Otevřená anonymní anketa potvrzující zaznamenání tvého hlasu se skrytými výsledky až do uzavření](anonymous_vote_recorded.png)
 
 Záznam o účasti neuchovává přesný čas hlasování dané osoby a odevzdané hlasy nejsou seřazené podle času odevzdání.
 
@@ -121,6 +125,8 @@ Anonymní anketu nelze po uzavření znovu otevřít.
 Po uzavření anonymní ankety může každý, kdo má přístup k jejím výsledkům, vidět, kdo se zúčastnil. Dokud je hlasování otevřené, nikdo tuto informaci nevidí.
 
 Seznam zobrazíš výběrem možnosti **Zobrazit hlasy**. Vždy ukazuje, kdo měl právo hlasovat, a nikdy neukazuje, jak nebo kdy kdo hlasoval. Informace o tom, zda jednotlivé osoby hlasovaly, se zobrazí jen při dostatečné účasti: musí být dosaženo alespoň kvóra ankety (pokud je nastavené), jinak musí hlasovat alespoň polovina oprávněných hlasujících, a vždy musí být odevzdány alespoň tři hlasy.
+
+![Seznam účasti Zobrazit hlasy v uzavřené anonymní anketě zobrazující oprávněné hlasující bez odhalení jejich voleb](anonymous_view_votes.png)
 
 Členové skupiny a hlasující v anketě také vidí, kdy se jednotlivé osoby připojily ke skupině a kdo je pozval. Správci skupiny navíc vidí e-mailové adresy, aby mohli rozlišit lidi se stejným jménem.
 

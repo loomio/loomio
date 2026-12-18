@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 37c0afe6f2bf8e21
-  how-anonymous-voting-protects-voters: 193f23bf9b31da11
-  while-voting-is-open: a6d12ae0461a1dfd
+  how-anonymous-voting-protects-voters: 440147a81d585126
+  while-voting-is-open: 6d759063304d0138
   votes-cannot-be-changed: 7064ebfdad495cf7
   why-anonymous-votes-do-not-have-reasons: e26baf34422e9b4d
   results-and-exports: 4c8d4f285d89af3f
-  participation-verification: b5c2639a9229dab8
+  participation-verification: bf071d6654df2284
   reminders: dffdf63f4ebbcf89
   what-coordinators-and-administrators-can-see: 38589278b49d7220
   limits-of-anonymous-voting: 2cf9ed0ac45e9333
@@ -39,9 +39,9 @@ title: Anonimowe głosowanie
 title_source: 1bc4567506ad4d51
 title_generated: 0da2ad9f7eabb7a4
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,6 +70,8 @@ Anonimowa ankieta przechowuje dwa oddzielne zbiory danych:
 
 To rozdzielenie następuje podczas zapisywania głosu — nie polega jedynie na ukrywaniu imion i nazwisk w interfejsie.
 
+![Ustawienie Anonimowe głosowanie w sekcji Więcej ustawień podczas tworzenia ankiety](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Gdy głosowanie trwa
@@ -83,6 +85,8 @@ Gdy ktoś oddaje głos:
 - nie powstaje żadne zdarzenie oddania głosu, powiadomienie, e-mail, komentarz ani wpis w aktywności;
 - po oddaniu głosu nie jest zwracana kopia dokonanych wyborów; oraz
 - ekran potwierdza jedynie zapisanie głosu.
+
+![Otwarta anonimowa ankieta z potwierdzeniem zapisania głosu i wynikami ukrytymi do zamknięcia](anonymous_vote_recorded.png)
 
 Dane o uczestnictwie nie zawierają dokładnego czasu oddania głosu przez daną osobę, a oddane głosy nie są uporządkowane według czasu oddania.
 
@@ -121,6 +125,8 @@ Po zamknięciu anonimowej ankiety nie można wznowić w niej głosowania.
 Po zamknięciu anonimowej ankiety każdy, kto widzi jej wyniki, może sprawdzić, kto wziął udział. Nikt nie widzi tych informacji, gdy głosowanie trwa.
 
 Wybierz **Zobacz głosy**, aby wyświetlić listę. Zawsze pokazuje ona, kto był uprawniony do głosowania, i nigdy nie pokazuje, jak ani kiedy ktokolwiek oddał głos. Informacja o tym, czy dana osoba oddała głos, pojawia się tylko wtedy, gdy udział wzięła wystarczająca liczba osób: osiągnięto kworum ankiety (jeśli je ustawiono), a w przeciwnym razie głos oddała co najmniej połowa uprawnionych głosujących, przy czym zawsze wymagane są co najmniej trzy głosy.
+
+![Lista uczestników „Zobacz głosy” w zamkniętej anonimowej ankiecie pokazująca uprawnionych głosujących bez ujawniania ich wyborów](anonymous_view_votes.png)
 
 Członkowie grupy i głosujący w ankiecie widzą też, kiedy każda osoba dołączyła do grupy i kto ją zaprosił. Administratorzy grupy widzą również adresy e-mail, aby odróżnić osoby o tym samym imieniu i nazwisku.
 

@@ -2,35 +2,35 @@
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 2f8f335fcb0dc907
   choose-one-useful-starting-point: 375419e1a7483ed3
-  prepare-the-group-before-inviting-people: 83c7c5cd00b59259
+  prepare-the-group-before-inviting-people: 3e94f29df5f8ff08
   decide-where-work-belongs: a0409ac49d6b74f2
   decide-how-your-group-decides: c730671af24d5c09
   if-your-process-is-already-established: b8a5cf4fd597ab13
   if-your-group-is-still-deciding: a57724f31773947d
-  invite-people: 9ec008cb45987f41
-  help-everyone-participate-once: 39f96982c0b9306b
-  use-notifications-deliberately: bf2a1b496a73523d
-  complete-the-first-process: ee5af685eb819259
+  invite-people: e6b4278e575ee1ad
+  help-everyone-participate-once: f237853a919857bb
+  use-notifications-deliberately: 379deca04610fcaa
+  complete-the-first-process: 4a6cb502313ba887
 title: Iepazīstini savu grupu ar Loomio
 title_source: 4f1540fbaadc657b
 title_generated: b4bf74360080ecd9
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,6 +68,8 @@ Izveido cilvēkiem noderīgu un atpazīstamu vidi, kurā ienākt:
 - izveido izmēģinājuma diskusiju, ja dalībniekiem būtu noderīgi bez sekām izmēģināt komentārus, reakcijas un balsošanu.
 
 Izmanto savu fotogrāfiju savā profilā un organizācijas logotipu grupai. Tas palīdz cilvēkiem atpazīt, kas viņus uzaicināja un par kuru organizāciju ir e-pasta vēstule.
+
+![Sagatavota grupas lapa ar vāka ilustrāciju, aprakstu, kategoriju birkām un piespraustu sveiciena pavedienu](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -129,7 +131,7 @@ Ja grupa vēl nav gatava noteikt visus noteikumus, vienojieties par pagaidu proc
 
 ## Uzaicini cilvēkus
 
-[Uzaicini cilvēkus](/en/user_manual/groups/inviting_people) ar īsu personisku ziņu, kurā paskaidro:
+[Uzaicini cilvēkus](/en/user_manual/groups/member_management#send-invitations-via-email) ar īsu personisku ziņu, kurā paskaidro:
 
 - kāpēc grupa izmanto Loomio;
 - ko tu lūdz viņiem izdarīt vispirms;
@@ -137,6 +139,8 @@ Ja grupa vēl nav gatava noteikt visus noteikumus, vienojieties par pagaidu proc
 - kur viņi var saņemt palīdzību.
 
 Vari sākt ar nelielu cilvēku grupu, kas aktīvi izmēģinās procesu, vai uzaicināt visu grupu, ja visiem jāpiedalās jau no paša sākuma. Jebkurā gadījumā sagatavo viņiem diskusiju, nevis aicini cilvēkus tukšā grupā.
+
+![Cilvēku uzaicināšana grupā ar īsu personisku sveiciena ziņu](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -153,6 +157,8 @@ Lūdz cilvēkiem:
 
 Dalībniekiem nav jāizveido parole. Viņi var [pierakstīties ar e-pastu](/en/user_manual/users/signing_in) un atbildēt uz atbilstošām diskusijas e-pasta vēstulēm, vispirms neatgriežoties pavedienā.
 
+![Balsošana priekšlikumā un īsa pamatojuma pievienošana](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Izmanto paziņojumus apzināti
@@ -164,6 +170,8 @@ Sākot diskusiju, paziņo tiem cilvēkiem, kuru viedoklis šajā posmā ir nepie
 Ja izveido diskusiju un aptauju kopā tikai tādēļ, lai savāktu balsis, izvairies no diskusijas ielūguma nosūtīšanas tūlīt pirms aptaujas ielūguma. Vai nu sāc diskusiju bez paziņošanas cilvēkiem un uzaicini viņus ar aptauju, vai arī izmanto [atsevišķu aptauju](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 Parādi dalībniekiem [kopsavilkuma un paziņojumu iestatījumus](/en/user_manual/users/email_settings), īpaši tad, ja viņi neplāno apmeklēt Loomio katru dienu.
+
+![Grupas paziņojumu iestatījumi ar opcijām Tikai kopsavilkums, Kad saņemts paziņojums un Visa aktivitāte](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -178,5 +186,7 @@ Pirmajam procesam jāparāda pilns cikls:
 5. Publicē [secinājumu](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), kurā norādīts, kas tika nolemts un kas notiks tālāk.
 
 Secinājums noslēdz ciklu un izveido pierakstu, pie kura dalībnieki var atgriezties vēlāk. Pēc tam pajautā, kas darbojās labi, pielāgo procesu un izvēlies nākamo atkārtojamo darbu, ko veikt Loomio.
+
+![Publicēts secinājums, kas noslēdz priekšlikuma ciklu ar pārskatīšanas datumu](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 Lai uzzinātu par vadītu ceļu no diskusijas līdz lēmumam, skati [Lēmumu pieņemšana](/guides/making-decisions/). Par sanāksmju un formālas balsošanas darbplūsmām skati [Labākas sanāksmes](/guides/better-meetings/) un [Kopsapulces un formālie lēmumi](/guides/agms-and-resolutions/).

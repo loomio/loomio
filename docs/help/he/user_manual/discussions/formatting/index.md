@@ -1,52 +1,52 @@
 ---
 title: עיצוב
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/discussions/formatting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: 7017aeac7dafc821
-  attach-file: 9c366a6657d8b93b
-  remove-attachments: 8320474edaf36328
-  insert-image: 8f8608dea8221af3
-  insert-link: 4eca2d6cbb23a37b
-  insert-emoji: 784ff758a2d20bad
-  headings: 2a1afb3d3a5f7ab8
-  bold-italicize-strikethrough: 2088853c5c6da43e
-  list: a440d99f305c8343
-  numbered-list: cfaabe2b49698d69
-  task-list: 79744683dd74f04a
-  colors: ee012d29d5f51c38
-  align: 133f773bd3f4126c
-  embed-videos-and-webpages: ad3a5e0752c3522b
-  quote: a2f99b96774be463
-  code-block: b7d155fbf02fecdc
-  divider: fccd21475ed4930a
-  add-table: e8514328c695391f
-  markdown: c8dc1dccdf3b0366
+  introduction: 748737531c891d1d
+  attach-file: f312362b0081e403
+  remove-attachments: acd3adbff239b7db
+  insert-image: c5a9f1ddd0e58081
+  insert-link: 846ebabea216f78f
+  insert-emoji: 96bb877223909000
+  headings: be35bc1578534b58
+  bold-italicize-strikethrough: '09833672182b293d'
+  list: f64275103c0dfe79
+  numbered-list: 74898ce8bc77ccd2
+  task-list: 85c5b2e7452f362f
+  colors: d0fb064747dde73e
+  align: 6ff049609edffa07
+  embed-videos-and-webpages: 07e9a0f937a35fb0
+  quote: fc038c0a9a1e138c
+  code-block: 98e76f784f7b8732
+  divider: a39a2dc2acb457bb
+  add-table: eca21e99598c852c
+  markdown: 354f6d5e4d26404a
   rich-text: e22e0fa9a19cff47
   linking-to-threads-and-groups: 3477470288b0b059
 generated:
-  introduction: deb4b8a77a95c044
-  attach-file: a68d148880168c67
-  remove-attachments: 453c9ca3212a7a53
-  insert-image: 1f8e3d82f54d9cbf
-  insert-link: 4fecf08d498c112b
-  insert-emoji: adb1ecd16b306faa
-  headings: 5f8107fe7274f9ac
-  bold-italicize-strikethrough: 782478da3750a9e2
-  list: e00bd562d0f6c651
-  numbered-list: 4db0dde0da6f6399
-  task-list: 47f16676d02b8f6e
-  colors: 6c5c4dc4a26a7150
-  align: 65ac0d88d3ea069b
-  embed-videos-and-webpages: bd6c74288f5ab47a
-  quote: d3c1cc9cbdcf5b7f
-  code-block: f54035f3378326b5
-  divider: 204124ebfbded89a
-  add-table: c581653f3d83d817
-  markdown: 66b078f166b7f5c1
+  introduction: 2067723ed8bd9e61
+  attach-file: 8d28d1be670639e7
+  remove-attachments: 737ba5f1bf392deb
+  insert-image: 750e2a7a850d977d
+  insert-link: 60749a650d423f08
+  insert-emoji: 26648763859f436e
+  headings: 727c590e1ed8329d
+  bold-italicize-strikethrough: 52fcb3fd905f37cb
+  list: 60ec8dba44c9d026
+  numbered-list: 16412f17b37fddb7
+  task-list: 553a55e661fa4b82
+  colors: d9d3ddaaed8246e3
+  align: 39383874c82a707a
+  embed-videos-and-webpages: 1d6e7dfae1dfd84a
+  quote: bcea6c3c4c0a981f
+  code-block: 0e366e7fb57e2f4d
+  divider: b6b3b4ee4707a207
+  add-table: 15472003810d6b23
+  markdown: 06bdf3fe3b1fca65
   rich-text: 356510c4722fc3f1
   linking-to-threads-and-groups: a4aed2c80af8f64e
 title_source: 29d4198e41d8221a
@@ -61,7 +61,7 @@ title_generated: fb76597681c2bb39
 
 כדי לראות את שם הכלי, יש להעביר את סמן העכבר מעל הסמל שלו.
 
-![](thread_format_bar.png)
+![סרגל עיצוב מורחב מעל טיוטת תדרוך מעוצבת למשט מפרשיות הכוללת כותרות, הדגשה, רשימה, ציטוט, טבלה וקובץ PDF מצורף](thread_format_bar.png)
 
 <!-- translation-section: attach-file -->
 
@@ -69,15 +69,11 @@ title_generated: fb76597681c2bb39
 
 כדי לצרף קבצים מהמכשיר, יש לבחור בסמל מהדק הנייר שמתחת לשדה הטקסט.
 
-![](format_attach.png)
-
 <!-- translation-section: remove-attachments -->
 
 ### הסרת קבצים מצורפים
 
 בעת העריכה, יש לבחור ב־**×** שלצד שם הקובץ כדי להסיר אותו.
-
-![](thread_file_remove.png)
 
 <!-- translation-section: insert-image -->
 
@@ -85,7 +81,7 @@ title_generated: fb76597681c2bb39
 
 יש לבחור **הוסף תמונה** כדי להעלות תמונה, או להדביק תמונה ישירות בעורך. התמונה מוצגת בתוך תוכן הדיון, הסקר או התגובה.
 
-![](format_insert_example.png)
+![תמונת שיט בין ערביים המשולבת בתוך עורך הדיון](format_insert_example.png)
 
 <!-- translation-section: insert-link -->
 
@@ -98,8 +94,6 @@ title_generated: fb76597681c2bb39
 3. יש להדביק את הכתובת בשדה **הכנס לינק** ולבחור **החל**.
 
 יש לבדוק את הרשאות השיתוף של כל מסמך חיצוני כדי שהמשתתפים יוכלו לפתוח אותו. אם מופיעה תצוגה מקדימה של קישור מתחת לטקסט, ניתן להסיר אותה.
-
-![](format_link.png)
 
 <!-- translation-section: linking-to-threads-and-groups -->
 
@@ -125,8 +119,6 @@ title_generated: fb76597681c2bb39
 
 יש לבחור בסמל הסמיילי כדי לבחור אימוג׳י.
 
-![](thread_insert_emoji.png)
-
 <!-- translation-section: headings -->
 
 ## כותרות
@@ -135,15 +127,11 @@ title_generated: fb76597681c2bb39
 
 כותרות `H1`–`H3` בהקשר של שרשור מופיעות ישירות בסרגל הצד **קפיצה אל**, ותגובות הכוללות כותרת `H1`–`H3` מתווספות אוטומטית אל **קפיצה אל** כקישורי אבן דרך. ניתן גם לקשר ישירות לכל כותרת בשרשור או בתיאור קבוצה באמצעות הקלדת **@**.
 
-![](format_heading.png)
-
 <!-- translation-section: bold-italicize-strikethrough -->
 
 ## הדגשה, כתב נטוי וקו חוצה
 
 יש לבחור טקסט ולבחור בהדגשה, בכתב נטוי או בקו חוצה כדי להדגיש מילים או להעביר דרכן קו.
-
-![](format_bold.png)
 
 <!-- translation-section: list -->
 
@@ -151,25 +139,19 @@ title_generated: fb76597681c2bb39
 
 יש להשתמש ב־**רשימה** כדי ליצור רשימת תבליטים.
 
-![](thread_bullets.png)
-
 <!-- translation-section: numbered-list -->
 
 ## רשימה ממוספרת
 
 יש להשתמש ב־**רשימה ממוספרת** עבור שלבים או פריטים לפי סדר.
 
-![](format_numbers.png)
-
 <!-- translation-section: task-list -->
 
-## רשימת מטלות
+## רשימת משימות
 
-יש להשתמש ב־**רשימת מטלות** כדי להוסיף תיבות סימון. בעת כתיבת משימה, יש להקליד אזכור באמצעות @ כדי להקצות אותה לחבר קבוצה, ולאחר מכן לבחור **הוסף תאריך יעד** כדי לקבוע תאריך יעד ותזכורת.
+יש להשתמש ב־**רשימת משימות** כדי להוסיף תיבות סימון. ניתן להקליד אזכור באמצעות @ בתוך פריט ברשימת משימות כדי להקצות אותו לחבר קבוצה.
 
-![](format_tasks.png)
-
-לפרטים, ניתן לעיין בדף [הקצאת משימות ומעקב אחריהן](/en/user_manual/discussions/tasks/).
+לפרטים, ניתן לעיין בדף [רשימות משימות](/en/user_manual/discussions/tasks).
 
 <!-- translation-section: colors -->
 
@@ -177,15 +159,11 @@ title_generated: fb76597681c2bb39
 
 יש להשתמש ב־**צבעים** כדי להוסיף צבע הדגשה לטקסט שנבחר.
 
-![](thread_colors.png)
-
 <!-- translation-section: align -->
 
 ## יישור
 
 ניתן ליישר את הטקסט לשמאל, למרכז או לימין.
-
-![](thread_align.png)
 
 <!-- translation-section: embed-videos-and-webpages -->
 
@@ -196,7 +174,7 @@ title_generated: fb76597681c2bb39
 1. יש להעתיק את כתובת הסרטון או דף האינטרנט.
 2. יש לבחור **הטמע וידאו**, להדביק את הכתובת ולבחור **החל**.
 
-![](format_embed.png)
+![תיבת ההטמעה עם כתובת סרטון שהוזנה מעל סרגל העיצוב](format_embed.png)
 
 <iframe width="100%" height="380px" src="https://www.youtube-nocookie.com/embed/AJnjTd9u4zg" frameborder="0" allowfullscreen></iframe>
 
@@ -209,15 +187,11 @@ title_generated: fb76597681c2bb39
 
 ניתן להשתמש ב**ציטוט** כדי להפריד ציטוט משאר הטקסט או להפנות את תשומת הלב לטקסט מרכזי.
 
-![](thread_quote.png)
-
 <!-- translation-section: code-block -->
 
 ## בלוק קוד
 
 ניתן להשתמש ב**בלוק קוד** להצגת קוד או טקסט שעוצב מראש.
-
-![](thread_codeblock.png)
 
 <!-- translation-section: divider -->
 
@@ -225,15 +199,11 @@ title_generated: fb76597681c2bb39
 
 ניתן להשתמש ב**מחיצה** כדי להוסיף קו אופקי בין חלקים.
 
-![](thread_line.png)
-
 <!-- translation-section: add-table -->
 
 ## הוספת טבלה
 
 ניתן להוסיף טבלה ולהשתמש בכלי הטבלה כדי להוסיף או להסיר שורות ועמודות.
-
-![](thread_table.png)
 
 <!-- translation-section: markdown -->
 
@@ -241,9 +211,9 @@ title_generated: fb76597681c2bb39
 
 כדי לכתוב ב-Markdown, יש לבחור **ערוך Markdown**.
 
-המרה ל-Markdown שומרת על כותרות, טקסט מודגש ונטוי, רשימות, טבלאות בסיסיות, משימות שסומנו כבוצעו, תמונות, קישורים ואזכורים באמצעות @. סרטונים, קטעי שמע ותוכן מוטמע הופכים לקישורים.
+המרה ל-Markdown שומרת על כותרות, טקסט מודגש ונטוי, רשימות, טבלאות בסיסיות, רשימות משימות (`- [ ]`, `- [x]` ו-`- [-]`), תמונות, קישורים ואזכורים באמצעות @. סרטונים, קטעי שמע ותוכן מוטמע הופכים לקישורים.
 
-צבעי טקסט, הדגשות בצבע, קווים תחתונים, יישור ופריסות מותאמות אישית של טבלאות עלולים להיאבד. תאריכי יעד ותזכורות של משימות מוסרים; מעבר חזרה לטקסט עשיר יוצר משימות חדשות עם אותו טקסט ואותו מצב סימון.
+צבעי טקסט, הדגשות בצבע, קווים תחתונים, יישור ופריסות מותאמות אישית של טבלאות עלולים להיאבד.
 
 <!-- translation-section: rich-text -->
 

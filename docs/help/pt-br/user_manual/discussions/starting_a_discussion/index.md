@@ -1,23 +1,23 @@
 ---
 title: Iniciar uma discussão
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: c2a73b2d9a8aca71
-  new-discussion: a0d0a9f6669aa9f9
+  new-discussion: a3174966cc0125fb
   group: 6e8e0870ff579791
-  invite-and-notify: 530f411ad74c89b2
+  invite-and-notify: bc3be51a07052ffe
   tags: f5775e8b1ee1af57
   title: ef99d19548bcffde
   context: 2702ee0e148e92fd
@@ -41,9 +41,9 @@ Selecione **Nova conversa** na página do seu grupo ou de qualquer subgrupo.
 
 O Loomio mostra os [modelos de discussão](/en/user_manual/discussions/templates/) do seu grupo. Escolha um modelo ou **Modelo em branco** para abrir o formulário de discussão.
 
-![Botão Nova conversa na página da Oatmilk Cooperative](new-discussion-button.png)
+![Botão Nova conversa na página do All Hands Sailing Club](new-discussion-button.png)
 
-![Formulário para iniciar uma discussão sobre o planejamento do teste de garrafas retornáveis](new-discussion-example.png)
+![Formulário para iniciar uma discussão sobre o planejamento da escala de voluntários e do plano de segurança da Spring Regatta](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -62,17 +62,9 @@ O campo **Convidar** controla quem recebe uma notificação imediatamente quando
 
 Os membros do grupo podem ver uma discussão no grupo mesmo que você não os notifique. Adicionar um membro do grupo ao campo **Convidar** envia a ele uma notificação no Loomio e por e-mail.
 
-Selecione um grupo para notificar todas as pessoas nele ou expanda o grupo para escolher membros individualmente. Selecione **×** ao lado de um nome para deixar essa pessoa de fora.
+Selecione um grupo para notificar todas as pessoas nele ou expanda o grupo para escolher membros individualmente. Selecione **×** ao lado de um nome para deixar essa pessoa de fora. Você também pode digitar o nome de um membro para selecioná-lo ou inserir um endereço de e-mail para convidar uma pessoa como convidado. Um convidado pode ver e participar desta conversa, mas não pode ver outras discussões privadas do grupo, a menos que seja convidado.
 
-![Campo Convidar expandido para mostrar os destinatários individuais](../notifying_people/thread_notification.png)
-
-Comece a digitar o nome de um membro e selecione-o na lista.
-
-![Busca por Samira Patel no campo Convidar](../notifying_people/thread_notify_user.png)
-
-Digite um endereço de e-mail para convidar uma pessoa como convidado. Um convidado pode ver e participar desta conversa, mas não pode ver outras discussões privadas do grupo, a menos que seja convidado.
-
-![Adição do endereço de e-mail de um convidado ao campo Convidar](../notifying_people/thread_notify_email.png)
+![Campo Convidar expandido em membros individuais do clube enquanto se digita o endereço de e-mail de um convidado externo](../notifying_people/thread_notification.png)
 
 Você também pode iniciar uma discussão sem notificar ninguém. Os membros do grupo ainda podem encontrá-la no Loomio e podem vê-la no e-mail de resumo, dependendo das suas configurações de notificação.
 

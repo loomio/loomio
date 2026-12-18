@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (lv — Latviešu)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: lv
+base:
+  group:
+    name: Burāšanas klubs „Visi uz klāja“
+    description: |
+      Laipni lūdzam piemēra grupā **Burāšanas klubs „Visi uz klāja“** — kopienas burāšanas klubā ar 210 dalībniekiem švertlaivām, ķīļjahtām un burāšanas apmācībai, ko vada ievēlēta brīvprātīgo komiteja.
+
+      Izpēti, kā dalībnieku vadīts klubs pārceļ apstiprinājumus prom no trokšņainām grupu čata sarakstēm, lai ikmēneša komitejas sanāksmes paliktu stratēģiskas, rīko pārredzamas **STV komitejas vēlēšanas**, apstiprina regašu budžetus ar skaidru kasiera pārbaudi un aicina dalībniekus kopīgi sadalīt kluba flotes līdzekļus.
+
+      *Iedvesmojies no mūsu draugiem [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/) — Velingtonas pūķu laivu kluba, kura brīvprātīgo komiteja pārcēla ikdienas lēmumus uz Loomio, lai ikmēneša sanāksmes varētu veltīt tam, kas notiek uz ūdens.*
+  tags:
+    start_here: Sāc šeit
+    elections_dues: Vēlēšanas un biedra nauda
+    regatta_funding: Regates un finansējums
+    safety_racing: Drošība un sacensības
+    club_fleet: Kluba flote
+  people:
+    jo:
+      title: Kluba komodors
+    ryan:
+      title: Kasieris un sponsorēšana
+    mei:
+      title: Galvenā trenere · Švertlaivu flote
+    sam:
+      title: Kluba sekretārs
+    tessa:
+      title: Drošības un laivu novietnes pārzine
+    mateo:
+      title: Ķīļjahtu sacensību kapteinis
+    hannah:
+      title: Draudzības burāšana un jaunie dalībnieki
+    devon:
+      title: Starpklubu un ostas koordinators
+    priya:
+      title: Jauniešu burāšanas apmācības vadītāja
+    liam:
+      title: Glābšanas RIB laivas kapteinis un sacensību tiesnesis
+  discussions:
+    welcome_club_guide:
+      title: Laipni lūdzam burāšanas klubā „Visi uz klāja“ — Kā mēs kopīgi pieņemam lēmumus
+      description: |
+        Laipni lūdzam **Burāšanas klubā „Visi uz klāja“** — mājās 210 burātājiem mūsu jauniešu Optimist un Laser flotē, trešdienas krēslas ķīļjahtu sacensībās un nedēļas nogales burāšanas apmācībās.
+
+        Mēs pārcēlām kluba pārvaldību uz šejieni no WhatsApp un e-pasta pavedieniem, lai mūsu ikmēneša komitejas sanāksmēs varētu koncentrēties uz **stratēģiju un dalībnieku pieredzi**, nevis rutīnas apstiprinājumiem.
+
+        ### Kā dalībnieki piedalās
+        - **Vēlēšanas un biedra nauda:** Ikgadējās komitejas vietas tiek ievēlētas ar vienas nododamās balss sistēmu (STV), lai katra flote būtu taisnīgi pārstāvēta.
+        - **Regašu un budžeta apstiprinājumi:** Finansējuma pieprasījumiem pirms balsošanas tiek pievienots skaidrs budžeta PDF un kasiera rezervju pārbaude.
+        - **Drošības un sacensību protokoli:** Sacensību tiesneši, treneri un glābšanas RIB laivu kapteiņi asinhroni izstrādā noteikumus uz ūdens, pirms tos apstiprinām.
+        - **Ikgadējais kluba flotes fonds:** Katrs dalībnieks ar nomaksātu biedra naudu saņem 6 punktu sadales punktus, lai palīdzētu noteikt prioritātes kluba pārpalikuma ieguldīšanai.
+
+        *Padoms:* Tu vari atbildēt uz jebkuru paziņojuma e-pastu tieši no savas iesūtnes vai atvērt saiti un nobalsot dažu sekunžu laikā telefonā.
+      tags:
+      - Sāc šeit
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Ātrs atgādinājums jaunajiem dalībniekiem: tev nav jābūt komitejā, lai pievienotu komentāru vai ieteiktu idejas! Vienkārši piemini `@jo_allhands` vai `@sam_allhands`, ja vēlies palīdzību dalībnieka priekšlikuma izveidē.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: 2026. gada ikgadējās komitejas vēlēšanas (STV) un biedra nauda
+      description: |
+        Ir pienācis laiks mūsu ikgadējam dalībnieku balsojumam! Visi dalībnieki ar nomaksātu biedra naudu var balsot par abiem zemāk esošajiem jautājumiem:
+
+        ### 1. Ievēlēt 3 komitejas locekļus (vienas nododamās balss sistēma — STV)
+        Pieci dalībnieki ir izvirzīti trim brīvām komitejas vietām uz 2 gadiem. Sarindo kandidātus priekšrokas secībā (1 = augstākā). STV nodrošina līdzsvarotu pārstāvniecību mūsu švertlaivu, ķīļjahtu, draudzības burāšanas un jauniešu flotēs.
+
+        - **Mei-Ling Zhou** — Galvenā švertlaivu trenere; fokuss uz apmācību programmām un ziemas sacensību drošību.
+        - **Devon Okafor** — Ostas koordinators; fokuss uz savstarpējām pietauvošanās vietām un koplietošanas slipa pieejamību.
+        - **Priya Nair** — Jauniešu vadītāja; fokuss uz skolu burāšanas dienām un jauniešu stipendijām.
+        - **Mateo Silva** — Ķīļjahtu kapteinis; fokuss uz regašu loģistiku un laivu novietnes uzturēšanu.
+        - **Hannah Brooks** — Draudzības burāšanas vadītāja; fokuss uz iesācēju uzņemšanu un piektdienas krēslas grila vakariem.
+
+        ### 2. Noteikt 2026.–2027. gada biedra naudu
+        Tā kā jahtu ostas stāvvietu un jūras apdrošināšanas izmaksas pieaugušas par 8%, komiteja ierosina mainīt standarta gada biedra naudu no **$150 uz $165**, vienlaikus saglabājot nemainīgu **$75 studentu / atlaižu / atbalsta līmeni**.
+      tags:
+      - Vēlēšanas un biedra nauda
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Tik priecīga, ka saglabājam $75 atlaižu līmeni nemainīgu — vairāki universitātes burātāji man teica, ka tieši tas ļāva viņiem šosezon pievienoties „Visi uz klāja“.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Piekrītu! Pat saglabājot $75 līmeni nemainīgu, $15 pieaugums standarta biedra naudai sedz mūsu stāvvietu un apdrošināšanas sadārdzinājumu ar $1,400 rezervi."
+    nationals_regatta_funding:
+      title: 'Regates finansējuma apstiprinājums: 2026. gada Reģionālais piekrastes čempionāts ($5,000)'
+      description: |
+        Četrpadsmit kluba švertlaivas un četras ķīļjahtu komandas (kopā 46 burātāji) ir kvalificējušās **2026. gada Reģionālajam piekrastes čempionātam**.
+
+        Tā vietā, lai sūtītu izklājlapas turp un atpakaļ e-pastā, pilns izmaksu sadalījums un kasiera rezervju pārbaude ir pievienota kā 1 lappuses PDF augstāk.
+
+        ### Kopsavilkums (USD)
+        | Pozīcija | Izmaksas |
+        | :--- | ---: |
+        | Regates dalības maksas (14 švertlaivas + 4 ķīļjahtas) | $1,900 |
+        | Daudzlaivu piekabes transportēšana un slipa celtņa izmaksas | $1,450 |
+        | Treneru un glābšanas RIB laivas degviela + distances bojas | $450 |
+        | Jauniešu un atbalsta burātāju ceļa granti (8 × $150) | $1,200 |
+        | **Kopā** | **$5,000** |
+        | *Mīnus apstiprinātais Harbourfront Chandlery sponsorējums* | *-$2,200* |
+        | **Neto pieprasījums no Kluba regašu rezerves** | **$2,800** |
+      tags:
+      - Regates un finansējums
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Kasiera pārbaude pabeigta: $2,200 Harbourfront Chandlery sponsorējums jau ir mūsu kontā, tāpēc, izņemot $2,800, Regašu rezervē paliek **$8,600** — droši virs mūsu $8,000 ārkārtas glābšanas laivas un pietauvošanās vietu minimuma.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Lieliski redzēt 8 atsevišķus jauniešu/atbalsta ceļa grantus, kas tieši iekļauti regates budžetā, nevis risināti pēdējā brīdī!"
+    winter_safety_policy:
+      title: Ziemas krēslas sacensību un drošības protokols uz ūdens (maijs–septembris)
+      description: |
+        Dienasgaismai sarūkot un ostas ūdens temperatūrai pazeminoties, mūsu sacensību tiesneši un glābšanas RIB laivu kapteiņi noslēdz darbu pie **Ziemas drošības un sacensību protokola** (maijs–septembris).
+
+        ![Kluba „Visi uz klāja“ jahta burā krēslā](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Ierosinātie ziemas noteikumi
+        1. **Glābšanas RIB laiva uz ūdens** katrās kluba sacensībās vai treniņā, kurā ūdenī dodas 3 vai vairāk švertlaivas.
+        2. **Glābšanas vestes un darbojošs VHF 77. kanāls** ir obligāti visām laivām, kas dodas ūdenī pēc 16:30.
+        3. **Parakstīts krasta žurnāls** (laivas nosaukums, komandas skaits, plānotais atgriešanās laiks) pirms slipa atstāšanas.
+        4. **Vēja ierobežojums:** Automātiska pāreja uz iekšējā līča distanci, ja ilgstošas brāzmas pārsniedz 22 mezglus.
+
+        Lūdzu, pārskati un nobalso zemāk — galīgo protokolu apstiprināsim pirms 1. maija.
+      tags:
+      - Drošība un sacensības
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Kā viens no glābšanas RIB laivu kapteiņiem es atbalstu visus četrus punktus — **tomēr viena baža**: jūnijā/jūlijā mums ir tikai 3 licencēti RIB kapteiņi, tāpēc prasība pēc RIB laivas *katram* 3 švertlaivu sestdienas rīta treniņam varētu radīt pēdējā brīža atcelšanas, ja kāds saslimst. Vai varētu ļaut pieredzējušiem pieaugušajiem burātājiem burāt pāros aizsargātajā iekšējā līcī, kad vējš ir zem 12 mezgliem?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Ļoti praktisks ieteikums — atjaunināju priekšlikumu zemāk, lai pieaugušo komandām ļautu burāt pāros aizsargātajā iekšējā līcī zem 12 mezgliem, kad nav pieejams RIB kapteinis, vienlaikus saglabājot RIB obligātu jauniešu treniņiem un atklātās ostas sacensībām. Vai tas der?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Dalībnieku balsojums: $12,000 kluba flotes un sezonas fonda sadale'
+      description: |
+        Pateicoties veiksmīgai vasaras regates līdzekļu vākšanai un stabilam pārpalikumam šogad, mums ir **$12,000 USD**, ko ieguldīt atpakaļ klubā 2026.–2027. gada sezonai.
+
+        Pieci dalībnieku izvirzīti projekti atbilda mūsu drošības un budžeta kritērijiem. Izmanto **punktu sadali** zemāk, lai sadalītu savus **6 punktus** starp prioritātēm, kas tev šķiet vissvarīgākās — divi populārākie varianti šopavasar tiks finansēti pilnā apmērā.
+      tags:
+      - Kluba flote
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Mūsu kaimiņu ostas klubs piedāvāja dalīt slipa vinčas un rampas uzturēšanas izmaksas 50/50, ja uzlabosim koplietošanas laivu novietnes statīvus — tādējādi šis variants ļauj mūsu budžetu izmantot vēl efektīvāk.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Ievēlēt 3 komitejas locekļus (vienas nododamās balss sistēma — STV)
+      details: Sarindo 5 kandidātus priekšrokas secībā (1. izvēle, 2. izvēle utt.). Pieejamas trīs vietas; nepieciešams 50% dalībnieku kvorums.
+      options:
+      - Mei-Ling Zhou (Švertlaivu treniņi)
+      - Devon Okafor (Osta un pietauvošanās)
+      - Priya Nair (Jauniešu burāšanas apmācība)
+      - Mateo Silva (Ķīļjahtas un loģistika)
+      - Hannah Brooks (Sabiedriskie pasākumi un jaunie dalībnieki)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Švertlaivu treniņi): 1
+          Priya Nair (Jauniešu burāšanas apmācība): 2
+          Hannah Brooks (Sabiedriskie pasākumi un jaunie dalībnieki): 3
+          Devon Okafor (Osta un pietauvošanās): 4
+        reason: Lielisks līdzsvars starp trenēšanu, jauniešu piesaisti un jauno dalībnieku uzņemšanu.
+      - person: ryan
+        choice:
+          Mateo Silva (Ķīļjahtas un loģistika): 1
+          Devon Okafor (Osta un pietauvošanās): 2
+          Mei-Ling Zhou (Švertlaivu treniņi): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Švertlaivu treniņi): 1
+          Mateo Silva (Ķīļjahtas un loģistika): 2
+          Devon Okafor (Osta un pietauvošanās): 3
+        reason: Laivu piestātnes un treniņu koordinēšana šogad ir galvenās prioritātes.
+      - person: sam
+        choice:
+          Priya Nair (Jauniešu burāšanas apmācība): 1
+          Hannah Brooks (Sabiedriskie pasākumi un jaunie dalībnieki): 2
+          Mei-Ling Zhou (Švertlaivu treniņi): 3
+      - person: liam
+        choice:
+          Mateo Silva (Ķīļjahtas un loģistika): 1
+          Mei-Ling Zhou (Švertlaivu treniņi): 2
+          Devon Okafor (Osta un pietauvošanās): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Sabiedriskie pasākumi un jaunie dalībnieki): 1
+          Priya Nair (Jauniešu burāšanas apmācība): 2
+          Devon Okafor (Osta un pietauvošanās): 3
+      - person: devon
+        choice:
+          Devon Okafor (Osta un pietauvošanās): 1
+          Priya Nair (Jauniešu burāšanas apmācība): 2
+          Hannah Brooks (Sabiedriskie pasākumi un jaunie dalībnieki): 3
+      - person: priya
+        choice:
+          Priya Nair (Jauniešu burāšanas apmācība): 1
+          Mei-Ling Zhou (Švertlaivu treniņi): 2
+          Hannah Brooks (Sabiedriskie pasākumi un jaunie dalībnieki): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Švertlaivu treniņi): 1
+          Devon Okafor (Osta un pietauvošanās): 2
+          Priya Nair (Jauniešu burāšanas apmācība): 3
+    annual_dues_2026:
+      title: 'Priekšlikums: noteikt 2026.–2027. gada dalības maksu $165 standarta / $75 studentiem un atvieglojumu grupām'
+      details: Palielināt standarta gada dalības maksu no $150 līdz $165, lai segtu jahtu piestātnes un jūras apdrošināšanas izmaksu kāpumu, saglabājot $75 likmi studentiem un atvieglojumu grupām nemainīgu.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Tas uztur mūsu ikdienas budžetu līdzsvarā, neaiztiekot rezerves.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: "$75 likmes saglabāšana nodrošina, ka burāšana paliek pieejama."
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Priekšlikums: apstiprināt $2,800 no Kluba regates rezerves reģionālajam čempionātam (kopā ar $2,200 sponsorējumu)'
+      details: Apstiprināt $5,000 kopējo regates budžetu ($2,200 apstiprināts Harbourfront Chandlery sponsorējums + $2,800 no Kluba regates rezerves), tostarp 8 × $150 ceļa grantus jauniešiem un atvieglojumu grupām (sk. pievienoto PDF).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Nodrošina agrās pieteikšanās dalības maksu pirms piektdienas termiņa.
+      - person: ryan
+        choice: agree
+        reason: Rezervē paliek $8,600 — virs mūsu $8,000 minimuma.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Mūsu jauniešu švertlaivu burātāji visu ziemu ir cītīgi trenējušies.
+      - person: priya
+        choice: agree
+        reason: Paldies, ka iekļāvāt 8 ceļa grantus!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Priekšlikums: pieņemt 2026. gada Ziemas drošības un sacensību protokolu'
+      details: 'Pieņemt 4 punktu ziemas protokolu: glābšanas RIB laiva visiem treniņiem ar 3 vai vairāk švertlaivām, obligātas glābšanas vestes un VHF 77. kanāls pēc plkst. 16:30, parakstīts krasta žurnāls un pāreja uz iekšējo līci virs 22 mezgliem.'
+      revised_details: 'Atjaunināts pēc RIB kapteiņu atsauksmēm: pieņemt 2026. gada Ziemas drošības protokolu — glābšanas RIB laiva ir obligāta jauniešu treniņiem un sacensībām atklātajā ostā (pieaugušo ekipāžām atļauta pāru burāšana aizsargātajā iekšējā līcī zem 12 mezgliem, ja RIB kapteinis nav pieejams), obligātas glābšanas vestes un VHF 77. kanāls, parakstīts krasta žurnāls un pāreja uz iekšējo līci virs 22 mezgliem.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Nepieciešams izņēmums mierīgam ūdenim aizsargātajā iekšējā līcī, lai pieaugušo ekipāžām nebūtu jāatceļ plkst. 9:00 treniņi, kad pilsētā ir tikai 2 RIB kapteiņi.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: Atjauninātais punkts par mierīgu ūdeni iekšējā līcī to atrisina — labprāt atbalstu!
+    equipment_dot_vote:
+      title: Sadali mūsu $12,000 Kluba flotes un sezonas fondu
+      details: Sadali savus 6 punktus starp piecām zemāk esošajām dalībnieku izvirzītajām prioritātēm. Divas populārākās prioritātes tiks finansētas šopavasar.
+      options:
+      - 2 jaunas kluba Optimist mācību švertlaivas un buru komplekti
+      - Pārsegts laivu statīvs un slipa vinčas uzlabošana (50/50 izmaksu dalīšana ar kaimiņu klubu)
+      - Jauniešu un vidusskolēnu burāšanas apmācības stipendijas
+      - Glābšanas RIB piekaramā motora apkope un pārnēsājamās VHF rācijas
+      - Kluba ēkas terases nojume un regates starta līnijas karogi
+      votes:
+      - person: jo
+        choice:
+          Jauniešu un vidusskolēnu burāšanas apmācības stipendijas: 3
+          Glābšanas RIB piekaramā motora apkope un pārnēsājamās VHF rācijas: 3
+        reason: Drošības aprīkojums pirmajā vietā, kā arī jauniešu piesaistes attīstīšana.
+      - person: ryan
+        choice:
+          Pārsegts laivu statīvs un slipa vinčas uzlabošana (50/50 izmaksu dalīšana ar kaimiņu klubu): 4
+          Glābšanas RIB piekaramā motora apkope un pārnēsājamās VHF rācijas: 2
+      - person: mei
+        choice:
+          2 jaunas kluba Optimist mācību švertlaivas un buru komplekti: 4
+          Jauniešu un vidusskolēnu burāšanas apmācības stipendijas: 2
+        reason: Jaunas kluba švertlaivas palīdz iesācējiem uzreiz tikt uz ūdens.
+      - person: tessa
+        choice:
+          Glābšanas RIB piekaramā motora apkope un pārnēsājamās VHF rācijas: 4
+          Pārsegts laivu statīvs un slipa vinčas uzlabošana (50/50 izmaksu dalīšana ar kaimiņu klubu): 2
+      - person: devon
+        choice:
+          Pārsegts laivu statīvs un slipa vinčas uzlabošana (50/50 izmaksu dalīšana ar kaimiņu klubu): 5
+          Jauniešu un vidusskolēnu burāšanas apmācības stipendijas: 1
+        reason: 50/50 izmaksu dalīšana divkāršo mūsu ieguldījumu.
+      - person: priya
+        choice:
+          Jauniešu un vidusskolēnu burāšanas apmācības stipendijas: 4
+          2 jaunas kluba Optimist mācību švertlaivas un buru komplekti: 2
+      - person: hannah
+        choice:
+          Kluba ēkas terases nojume un regates starta līnijas karogi: 3
+          Jauniešu un vidusskolēnu burāšanas apmācības stipendijas: 3
+      - person: mateo
+        choice:
+          2 jaunas kluba Optimist mācību švertlaivas un buru komplekti: 3
+          Kluba ēkas terases nojume un regates starta līnijas karogi: 3
+      - person: liam
+        choice:
+          Glābšanas RIB piekaramā motora apkope un pārnēsājamās VHF rācijas: 5
+          Pārsegts laivu statīvs un slipa vinčas uzlabošana (50/50 izmaksu dalīšana ar kaimiņu klubu): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Pievienoju priekšlikumam izņēmumu pieaugušo ekipāžu pāru burāšanai mierīgā ūdenī (<12 mezgli) aizsargātajā iekšējā līcī — vari apskatīt vēlreiz!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Tieši laikā — tūlīt mainu savu balsi uz Piekrītu."
+group:
+  name: Burāšanas klubs „Visi uz klāja“
+  manual_description: |
+    Kopienas burāšanas klubs ar 210 dalībniekiem švertlaivām, ķīļjahtām un burāšanas apmācībai, ko vada ievēlēta brīvprātīgo komiteja.
+
+    Mēs izmantojam Loomio **komitejas vēlēšanām**, **regašu budžetiem**, **drošības protokoliem uz ūdens** un **ikgadējām kluba flotes prioritātēm**. Pirms pievienošanās sacensību seriālam izlasi mūsu [Kluba statūtus un drošības rokasgrāmatu](https://example.com/all-hands-handbook).
+profile:
+  jo_introduction: Burāšanas kluba „Visi uz klāja“ komodors. Švertlaivu sacensību dalībnieks, sacensību tiesnesis un nedēļas nogales ostas burātājs.
+  jo_location: Velingtonas osta
+extra_tags:
+  boatyard: Laivu novietne
+  clubhouse_social: Kluba māja un pasākumi
+subgroups:
+  committee:
+    name: Komiteja
+    description: Ievēlēta brīvprātīgo komiteja, kas pārvalda kluba darbību, budžetus un ikgadējos noteikumus.
+  race_safety:
+    name: Sacensību un drošības komanda
+    description: Sacensību tiesneši, treneri un glābšanas RIB laivu kapteiņi, kas pārvalda sacensību grafikus un drošību uz ūdens.
+  youth_scholarships:
+    name: Jauniešu stipendijas
+    description: Iesniedz privātu pieteikumu jauniešu burāšanas apmācības vietām vai regašu ceļa izdevumu grantiem. Tavu pieteikumu var lasīt tikai stipendiju komisija.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Apstiprināti $2,800 no Kluba regates rezerves kopā ar $2,200 Harbourfront Chandlery sponsorējumu. Ryan līdz piektdienai izmaksās agrās pieteikšanās dalības maksas un 8 jauniešu ceļa grantus.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Pieņemts 2026. gada Ziemas drošības un sacensību protokols (maijs–septembris), ieskaitot izņēmumu pieaugušo ekipāžu pāru burāšanai aizsargātajā iekšējā līcī pie <12 mezgliem. Tessa un Liam ziemas beigās pārskatīs incidentu žurnālus un RIB dežūru nodrošinājumu.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair un Mateo Silva ir ievēlēti 2026.–2028. gada Kluba komitejā pēc Skotijas STV metodes (Drūpa kvota). Viņu divu gadu pilnvaru termiņš sākas 1. maijā.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Švertlaivu treniņi): 1
+      Devon Okafor (Osta un pietauvošanās): 2
+      Mateo Silva (Ķīļjahtas un loģistika): 3
+      Priya Nair (Jauniešu burāšanas apmācība): 4
+    reason: Spēcīga treneru vadība un praktiska laivu piestātnes darba nepārtrauktība visās flotēs.
+  thread_navigation_description: |
+    <p>Dienas gaismai sarūkot un ūdens temperatūrai ostā pazeminoties, mūsu sacensību tiesneši un glābšanas RIB kapteiņi pabeidz darbu pie <strong>Ziemas drošības un sacensību protokola</strong> (maijs–septembris).</p>
+    <h2>Glābšanas laivas nodrošinājums</h2>
+    <p>Apstiprināt glābšanas RIB kapteiņu dežūras jauniešu treniņiem, sacensībām atklātajā ostā un pieaugušo treniņiem mierīgā ūdenī iekšējā līcī.</p>
+    <h2>Aprīkojums un vēja ierobežojumi</h2>
+    <p>Noteikt obligātas glābšanas vestes, strādājošu VHF 77. kanālu pēc plkst. 16:30, parakstītu krasta žurnālu un automātisku pāreju uz iekšējo līci virs 22 mezgliem.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Glābšanas RIB 2 izturēja radio pārbaudi; rezerves VHF rācijas ir uzlādētas laivu šķūnī.
+  - actor: mei
+    body: Jauniešu Optimist burātāji no maija vidus beigs 30 minūtes agrāk, lai nokļūtu krastā pirms krēslas.
+  - actor: mateo
+    body: Ķīļjahtu kapteiņi vienojās pirms iziešanas no piestātnes ierakstīt ekipāžas dalībnieku skaitu krasta žurnālā.
+  - actor: hannah
+    body: Es pievienošu ziemas glābšanas vestu un VHF kontrolsarakstu jauno dalībnieku sagaidīšanas materiāliem.
+  - actor: devon
+    body: Kaimiņu ostas klubs apstiprināja, ka trešdienu vakaros arī uzraudzīs VHF 77. kanālu.
+  - actor: priya
+    body: Vecāki jautāja, vai 22 mezglu ierobežojums attiecas arī uz aizsargāto iekšējo līci — vai varam to precizēt gala tekstā?
+  - actor: tessa
+    body: Labs jautājums, @priya_allhands — jauniešu treniņi tiks apturēti virs 18 mezgliem pat iekšējā līcī.
+  - actor: ryan
+    body: Rezerves termo ūdensnecaurlaidīgie maisi un signāllukturīši tiek segti no šī ceturkšņa drošības budžeta.
+  comment_edit:
+    actor: tessa
+    before: Kapteiņu sapulce sākas plkst. 09:30 laivu šķūņa bēniņos. Lūdzu, paņem līdzi laivas reģistrācijas numuru.
+    after: Kapteiņu sapulce sākas plkst. 10:15 laivu šķūņa bēniņos. Lūdzu, paņem līdzi laivas reģistrācijas numuru un strādājošu VHF rāciju, kas noregulēta uz 77. kanālu.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Vai vari apstiprināt glābšanas RIB kapteiņu grafiku pirms sestdienas krēslas sapulces?"
+  - actor: ryan
+    body: Pievienoju PDF failam atjauninātos Regates rezerves skaitļus un jauniešu ceļa grantu sadalījumu.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Vai vari pārskatīt atjaunināto iekšējā līča punktu, pirms atveram gala balsojumu?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Ostas kapteiņa paziņojums: pagaidu iekšējā līča bojas pārvietošana'
+    body: Ostas pārvalde nākamnedēļ bagarēšanas dēļ pārvieto iekšējā līča 4. boju par 80 metriem uz ziemeļiem. Vai mums vajadzētu atjaunināt trešdienas krēslas distances shēmu?
+manual_polls:
+  sense_check:
+    title: Vai Ziemas drošības un sacensību protokola melnraksts ir gatavs komitejas apstiprināšanai?
+    details: |
+      <p>Pirms atveram oficiālu balsojumu par maija–septembra drošības noteikumiem, vēlamies veikt ātru noskaņojuma pārbaudi starp kapteiņiem, treneriem un sacensību tiesnešiem.</p>
+      <p>Pārskati glābšanas RIB noteikumus, VHF 77. kanāla prasību, reģistrēšanos krasta žurnālā un 22 mezglu vēja ierobežojumu. Dod ziņu, kas vēl jāpilnveido.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Skaidri, praktiski noteikumi, kurus katra flote var ievērot bez liekas birokrātijas.
+    - person: liam
+      icon: abstain
+      reason: Gandrīz gatavs, bet vajadzētu pievienot izņēmumu pieredzējušām pieaugušo ekipāžām mierīgā ūdenī aizsargātajā iekšējā līcī, kad trūkst RIB kapteiņu.
+    - person: mei
+      icon: agree
+      reason: Labi der jauniešu švertlaivu flotei un ziemas treniņu grafikam.
+  advice:
+    title: Izvēlies kuģu mehāniķi mūsu glābšanas RIB laivu piekarināmo dzinēju apkopei
+    details: |
+      <p>Kā drošības un laivu novietnes atbildīgajam man līdz 1. maijam jāpiesaka ikgadējā apkope abiem glābšanas RIB laivu piekarināmajiem dzinējiem. Pirms izvēlos starp Harbour Marine un Eastside Outboards, aicinu dalīties ar padomu.</p>
+      <p>Lūdzu, padalies ar pieredzi par viņu <strong>izpildes laiku</strong>, <strong>garantijas segumu</strong> un <strong>rezerves daļu pieejamību</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine pagājušajā ziemā saremontēja RIB 1 48 stundu laikā, un viņiem noliktavā ir rezerves lāpstiņriteņi.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards ir par $180 lētāks, taču Harbour Marine iekļauj 12 mēnešu komerciālo rezerves daļu garantiju.
+    - person: mei
+      icon: agree
+      reason: Ātra izpilde ir vissvarīgākā, lai nenāktos atcelt jauniešu sestdienas nodarbības.
+  consent:
+    title: Pieņemt 2026. gada ziemas drošības un sacensību protokolu (maijs–septembris)
+    details: |
+      <p>Pieņemt četru punktu ziemas drošības protokolu laikam no maija līdz septembrim: glābšanas RIB laiva uz ūdens, ja brauc 3+ švertlaivas, glābšanas vestes un VHF 77. kanāls pēc plkst. 16:30, parakstīts krasta žurnāls un pāreja uz iekšējo līci pie 22 mezglu vēja.</p>
+      <p>Protokols attiecas uz vienu ziemas sezonu un tiks pārskatīts septembrī. Vai tas ir pietiekami drošs, lai izmēģinātu?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Dod sacensību tiesnešiem skaidrus sliekšņus pirms krēslas iestāšanās.
+    - person: mei
+      icon: agree
+      reason: Labi nosedz mūsu jauniešu švertlaivu treniņu nodarbības.
+    - person: liam
+      icon: disagree
+      reason: 'Iebildums: jūnijā un jūlijā mums ir tikai 3 licencēti RIB kapteiņi. Ļausim pieredzējušām pieaugušo komandām kopā burāt aizsargātajā iekšējā līcī vējā līdz 12 mezgliem, lai treniņi nebūtu jāatceļ.'
+    - person: jo
+      icon: agree
+      reason: Atbalstu, tiklīdz pievienosim Liama izņēmumu pieaugušajiem mierīgos ūdeņos.
+  consensus:
+    title: Pieņemt All Hands rīcības kodeksu un jauniešu drošības politiku
+    details: |
+      <p>Šī harta nosaka kopīgus standartus treneriem, sacensību tiesnešiem, kapteiņiem, vecākiem un brīvprātīgajiem visās kluba aktivitātēs un izbraukuma regatēs.</p>
+      <p>Tā kā šīs saistības attiecas uz katru dalībnieku, mēs meklējam konsensu pirms dokumenta publicēšanas kluba rokasgrāmatā.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Skaidri noteikumi, kas pasargā gan jaunos burātājus, gan brīvprātīgos trenerus.
+    - person: priya
+      icon: agree
+      reason: Atbilst nacionālajām burāšanas drošības vadlīnijām.
+    - person: sam
+      icon: disagree
+      reason: Lūdzu, norādiet neatkarīgu drošības kontaktpersonu ārpus treneru komandas, lai ģimenēm būtu neitrāls cilvēks, pie kā vērsties.
+    - person: hannah
+      icon: agree
+      reason: Atbalstu ar Sema ierosināto neatkarīgo kontaktpersonu.
+  choose:
+    title: Kurām divām tēmām nākamās nedēļas komitejas sanāksmē vajag visvairāk laika?
+    details: |
+      <p>Otrdienas komitejas sanāksmē mums ir 45 minūtes brīva darba kārtības laika. Izvēlies līdz <strong>divām tēmām</strong>, kurām nepieciešama diskusija klātienē, nevis asinhrona apstiprināšana.</p>
+      <p>Mēs sakārtosim darba kārtību pēc populārākajām izvēlēm un iepriekš nosūtīsim sagatavošanās materiālus.</p>
+    options:
+    - name: Ziemas sacensību kalendārs
+      meaning: Apstiprināt sacensību tiesnešu dežūras un rezerves datumus iekšējā līcī
+    - name: Jauniešu stipendiju kritēriji
+      meaning: Pārskatīt pieteikšanās vadlīnijas un ceļa izdevumu grantu griestus
+    - name: Elings un vinčas remonts
+      meaning: Salīdzināt piedāvājumus koplietošanas laivu novietnes pacēlājam
+    - name: Piektdienas vakara grila dežūru grafiks
+      meaning: Saskaņot brīvprātīgo virtuves maiņas pavasarim
+    votes:
+    - person: jo
+      choices:
+      - Ziemas sacensību kalendārs
+      - Jauniešu stipendiju kritēriji
+      reason: Abām tēmām līdz 1. maijam vajadzīga komitejas vienošanās.
+    - person: ryan
+      choices:
+      - Elings un vinčas remonts
+      - Jauniešu stipendiju kritēriji
+      reason: Vinčas piedāvājumiem nākamnedēļ beidzas termiņš, un stipendijas ietekmē budžetu.
+    - person: tessa
+      choices:
+      - Ziemas sacensību kalendārs
+      - Elings un vinčas remonts
+      reason: Gan drošības grafiks, gan elinga darbi ir atkarīgi no darbuzņēmēja termiņiem.
+    - person: priya
+      choices:
+      - Jauniešu stipendiju kritēriji
+      - Ziemas sacensību kalendārs
+      reason: Ģimenēm stipendiju datumi vajadzīgi pirms mācību semestra sākuma.
+    - person: hannah
+      choices:
+      - Piektdienas vakara grila dežūru grafiks
+      - Ziemas sacensību kalendārs
+      reason: Jaunie dalībnieki paļaujas uz piektdienas vakara grafiku.
+  score:
+    title: Novērtē kandidātu norises vietas pavasara starpklubu regatei
+    details: "<p>Novērtē katru vietu no <strong>0 (nepiemērota)</strong> līdz <strong>10 (ideāla)</strong>, ņemot vērā aizvēju, slipa ietilpību, vairāku laivu piekabju stāvvietas un piekļuvi skatītājiem.</p>\n"
+    options:
+    - name: Aizsargātais iekšējais līcis
+      meaning: Aizsargāti ūdeņi, plats kluba slips, ērta skatīšanās skatītājiem
+    - name: Ārējās ostas distance
+      meaning: Tīrāks vējš ķīļjahtām, garāks ceļš RIB laivai
+    - name: East Point jahtu osta
+      meaning: Labas piekabju stāvvietas, ierobežots zāliens švertlaivu apbruņošanai
+    - name: South Cove pludmale
+      meaning: Nolaišana tikai no pludmales, atklāta dienvidu viļņiem
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: Iekšējais līcis nodrošina drošāko nolaišanu ūdenī gan jauniešu švertlaivām, gan viesu piekabēm.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Ārējā ostā ir labākais vējš ķīļjahtām, lai gan iekšējais līcis der visām flotēm.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Īsāks glābšanas RIB laivas reaģēšanas laiks padara iekšējo līci daudz drošāku pavasara brāzmās.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: Jauniešu Optimist flotei vajadzīgs aizvējš un vieta zālienā laivu sagatavošanai.
+  rank:
+    title: Sarindo treniņu švertlaivu klases mūsu nākamajam flotes papildinājumam
+    details: "<p>Sarindo šīs četras švertlaivu klases vēlamajā secībā mūsu kluba treniņu flotei, ņemot vērā stabilitāti iesācējiem, sagatavošanas laiku, rezerves daļu pieejamību un vietu laivu novietnes statīvos.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Divvietīga, izturīgs rotācijas liešanas korpuss, lieliska pusaudžiem un pieaugušajiem
+    - name: ILCA / Laser
+      meaning: Vienvietīga olimpiskā klase, viegli pieejamas rezerves daļas, aktīvas kluba sacensības
+    - name: Optimist
+      meaning: Ideāla 8–13 gadu vecumam, glīti sakraujama esošajos jauniešu statīvos
+    - name: '420'
+      meaning: Augstas veiktspējas divvietīga mācību laiva, sarežģītāka takelāža
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: RS Feva apvieno jauniešu un pieaugušo burāšanas apmācību ar minimālu korpusa apkopi.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Vislielākais pieprasījums pašlaik ir no 9–12 gadus veciem bērniem.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Divvietīgas laivas palīdz jaunajiem dalībniekiem burāt pārī jau no pirmās dienas.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Izturīgi korpusi un vienkārša takelāža samazina remontdarbu apjomu laivu pagalmā.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Viegli nolaist ūdenī un glābt ziemas brīzē.
+  allocate_meanings:
+    2 jaunas kluba Optimist mācību švertlaivas un buru komplekti: Nomainīt divus novecojušus iesācēju laivu korpusus nedēļas nogales burāšanas apmācībām
+    Pārsegts laivu statīvs un slipa vinčas uzlabošana (50/50 izmaksu dalīšana ar kaimiņu klubu): Kopīgs kapitālieguldījums, kas dubulto mūsu kluba ieguldījumu
+    Jauniešu un vidusskolēnu burāšanas apmācības stipendijas: Finansēt 16 semestra vietas vietējiem skolēniem
+    Glābšanas RIB piekaramā motora apkope un pārnēsājamās VHF rācijas: Veikt drošības laivu dzinēju kapitālo remontu un iegādāties 4 ūdensizturīgas VHF rācijas
+    Kluba ēkas terases nojume un regates starta līnijas karogi: Nojume instruktāžām un jauni sacensību tiesnešu karogi
+  time_poll:
+    title: Ieplāno pirmssezonas sacensību tiesnešu un RIB kapteiņu instruktāžu
+    details: Izvēlies sev piemērotos 90 minūšu laikus, lai varam izskatīt ziemas distanču shēmas, VHF procedūras un glābšanas RIB pārbaudes.
+    meeting_name: Pirmssezonas sacensību tiesnešu un RIB kapteiņu instruktāža
+    meeting_location: Kluba «All Hands» nams — Laivu šķūņa bēniņi
+    vote_reason: Varu samainīt savu maiņu laivu pagalmā, ja ceturtdienas vakars ir populārākais laiks.
+    outcome_statement: Pirmssezonas sacensību tiesnešu un RIB kapteiņu instruktāža notiks Laivu šķūņa bēniņos. Lūdzu, paņem līdzi savu VHF rāciju un aktuālo kapteiņa žurnālu.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Nodrošina agrās reģistrācijas dalības maksu regatei pirms piektdienas termiņa.
+    - person: ryan
+      icon: agree
+      reason: Regates rezervē paliek $8,600 — droši virs mūsu $8,000 sliekšņa.
+    - person: jo
+      icon: agree
+      reason: Lielisks līdzsvars starp sacensību dalības maksām un 8 jauniešu ceļa stipendijām.
+  weighted_voting:
+    title: Apstiprināt ziemas slipa un pietauvošanās vietu sadali
+    details: "<p>Sadalīt ziemas krasta statīvus un boju pietauvošanās vietas starp kluba ķīļjahtu sindikātiem un švertlaivu flotēm. Pilniem ķīļjahtu sindikātiem ir balsu svars 2, švertlaivu flošu pārstāvjiem ir svars 1, bet jauniešu un sociālajiem novērotājiem ir svars 0.</p>"
+    weights:
+      mateo:
+        title: Ķīļjahtu sindikāta pārstāvis
+        weight: 2
+      jo:
+        title: Kluba komodors (ķīļjahtas)
+        weight: 2
+      ryan:
+        title: Kasieris · Švertlaivu flote
+        weight: 1
+      mei:
+        title: Galvenā trenere · Švertlaivu flote
+        weight: 1
+      priya:
+        title: Jauniešu novērotāja
+        weight: 0
+      hannah:
+        title: Sociālā novērotāja
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Sedz mūsu 8% piestātnes maksas un apdrošināšanas pieaugumu, neaizskarot rezerves.
+    - person: jo
+      icon: agree
+      reason: Saglabā līdzsvarotas darbības izmaksas 2026.–2027. gada sezonai.
+    - person: hannah
+      icon: agree
+      reason: Saglabājot $75 studentu un atbalsta tarifu, burāšana paliek pieejama.
+    - person: liam
+      icon: disagree
+      reason: Es dotu priekšroku $15 pieauguma pakāpeniskai ieviešanai divās sezonās.
+    - person: tessa
+      icon: agree
+      reason: Saprātīga korekcija, ņemot vērā pieaugošās laivu pagalma uzturēšanas izmaksas.
+calendar:
+  events:
+    committee_meeting:
+      title: Ikmēneša komitejas sanāksme
+      location: Kluba «All Hands» nams un https://meet.example.com/all-hands-committee
+      details: |
+        <p>Ikmēneša brīvprātīgo komitejas sanāksme, lai pārskatītu Reģionālā čempionāta budžetu, apstiprinātu ziemas krēslas sacensību drošības nodrošinājumu un pārbaudītu laivu pagalma uzturēšanas prioritātes.</p>
+        <p><mark>Lūdzu, apstiprini savu dalību, lai varam sagatavot Laivu šķūņa bēniņus.</mark> Attālinātie dalībnieki var pievienoties, izmantojot iepriekš norādīto saiti.</p>
+        <table><thead><tr><th>Darba kārtības punkts</th><th>Atbildīgais</th></tr></thead><tbody><tr><td>Reģionālā čempionāta finansējums</td><td>Mateo Silva</td></tr><tr><td>Ziemas drošības protokols</td><td>Tessa Korhonen</td></tr><tr><td>Kluba flotes fonda rezultāti</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Vadu sanāksmi no Laivu šķūņa bēniņiem.
+      - person: ryan
+        icon: agree
+        reason: Atvedīšu izdrukātu Regates rezerves kopsavilkumu.
+      - person: tessa
+        icon: agree
+        reason: Apstiprinu — paņemšu līdzi ziemas RIB dežūru grafiku.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Pievienošos tiešsaistē, ja ķīļjahtas izcelšana ieilgs.
+      - person: liam
+        icon: disagree
+        reason: Esmu prom piekrastes pārgājienā.
+    twilight_race:
+      title: Ziemas krēslas sacensības Nr. 1
+      location: "«All Hands» slips un iekšējā osta"
+      details: "<p>Ziemas krēslas sērijas atklāšanas sacensības. Kapteiņu instruktāža plkst. 16:45, brīdinājuma signāls plkst. 17:15, VHF 77. kanāls.</p>"
+    working_bee:
+      title: Pirmssezonas laivu pagalma takelēšanas talka
+      location: "«All Hands» laivu pagalms un slips"
+      details: "<p>Pārbaudīsim Optimist takelāžu, ar augstspiediena mazgātāju notīrīsim slipa rampu un pārbaudīsim glābšanas RIB glābšanas vestes un VHF rācijas. Nodrošinātas grila pusdienas.</p>"
+    open_day:
+      title: Jauniešu burāšanas apmācības atvērto durvju diena
+      location: "«All Hands» švertlaivu pludmale"
+      details: "<p>Bezmaksas 30 minūšu izmēģinājuma izbraucieni vietējiem vidusskolēniem un ģimenēm mūsu treneru komandas vadībā.</p>"
+    agm:
+      title: 2026. gada kopsapulce
+      location: Kluba «All Hands» nams — Lielā zāle
+      details: "<p>Kluba gada pārskats, Skotijas STV komitejas vēlēšanu rezultāti un 2026.–2027. gada biedra naudas apstiprināšana.</p>"
+    subgroup_rib_check:
+      title: Glābšanas RIB drošības un piekarināmā dzinēja pārbaude
+      location: Laivu pagalma 2. sekcija
+      details: "<p>Pirmsziemas piekarināmā dzinēja pārbaude, avārijas slēdža auklas pārbaude un ūdensizturīgo VHF 77. kanāla rāciju tests Sacensību un drošības komandas kapteiņiem.</p>"
+  outcome_review:
+    title: Apstiprināt jūras apdrošināšanas atjaunošanu
+    details: "<p>Atjaunot kluba laivu korpusu, civiltiesiskās atbildības un glābšanas RIB laivas jūras apdrošināšanu 2026.–2027. gada sezonai.</p>"
+    statement: Jūras apdrošināšana atjaunota pie Harbour Underwriters. Pārskatīt glābšanas RIB laivas novērtējumu un pašrisku pirms ziemas sacensību sākuma.
+  external_calendar:
+    name: Ostas paisuma un sacensību kalendārs
+    events:
+    - uid: summer-cup
+      name: Ostas vasaras kauss
+      location: Ārējā osta
+    - uid: autumn-regatta
+      name: Rudens starpklubu regate
+      location: Aizsargātais iekšējais līcis
+    - uid: winter-series
+      name: Reģionālā ziemas švertlaivu sērija
+      location: Ostas burāšanas centrs
+    - uid: spring-opening
+      name: Pavasara sezonas atklāšanas diena
+      location: All Hands slips
+    - uid: tide-1
+      name: Pavasara paisuma un kanāla sacensības
+      location: Ostas ieeja
+      description: Reģionālās ostas sacensības — All Hands ķīļjahtas startē plkst. 09:30.
+    - uid: tide-2
+      name: Starpklubu krēslas iedzīšanas sacensības
+      location: Iekšējā osta
+      description: Kopīgas trešdienas krēslas iedzīšanas sacensības ar kaimiņu ostas klubiem.
+    - uid: coastal-champs
+      name: 2026. gada reģionālais piekrastes čempionāts
+      location: Port Bay jahtu osta
+      description: Divu dienu reģionālais čempionāts švertlaivu un ķīļjahtu flotēm.
+templates:
+  discussion_template:
+    name: Regates finansējuma pieprasījums
+    description: Standarta veidne flotes regašu budžetiem un rezervju pieprasījumiem
+    default_title: 'Regates finansējuma pieprasījums: [Pasākuma nosaukums]'
+    help: Pievieno 1 lappuses budžeta PDF failu un lūdz kasierim apstiprināt rezervju atlikumus pirms balsošanas atvēršanas.
+    tag: Regates un finansējums
+    body: |
+      <p><strong>Pasākuma un flotes kopsavilkums</strong><br>Norādi dalībnieku laivas, burātāju skaitu un reģistrācijas termiņus.</p>
+      <p><strong>Budžeta sadalījums</strong><br>Iekļauj dalības maksas, piekabes transportēšanu, trenera/RIB degvielu, jauniešu ceļa grantus un apstiprinātos sponsorus.</p>
+      <p><strong>Kasiera pārbaude</strong><br>Apstiprini, ka neto izlietojums no Kluba regates rezerves saglabā mūsu $8,000 ārkārtas minimumu.</p>
+  poll_template:
+    name: Regates finansējuma priekšlikums
+    subtitle: Apstiprināt kluba rezervju tēriņus ar 50% kvorumu un kasiera saskaņojumu
+    help: Izmanto šo priekšlikumu regates budžetiem virs $1,000. Pirms balsošanas atvēršanas pievieno pavedienam budžeta kopsavilkuma PDF.
+    example_title: 'Priekšlikums: apstiprināt $[summa] no Kluba regates rezerves'
+    example_details: |
+      <p><strong>Neto rezerves pieprasījums</strong><br>Norādi kopējo budžetu, apstiprinātos sponsorus un neto izlietojumu no Regates rezerves.</p>
+      <p><strong>Kasiera rezerves pārbaude</strong><br>Apstiprini, ka atlikums saglabājas virs $8,000 glābšanas laivas un pietauvošanās minimuma.</p>
+    tag: Regates un finansējums
+    options:
+    - name: Piekrītu
+      icon: agree
+      meaning: Apstiprinu regates finansējumu saskaņā ar budžetu
+      prompt: Vai ir kādi nosacījumi vai piezīmes kasierim?
+    - name: Atturos
+      icon: abstain
+      meaning: Esmu neitrāls vai atturos interešu konflikta dēļ
+      prompt: Kāpēc tu atturies?
+    - name: Nepiekrītu
+      icon: disagree
+      meaning: Neapstiprinu šo finansējumu pašreizējā redakcijā
+      prompt: Kādas izmaiņas budžetā kliedētu tavas bažas?
+formatting_showcase:
+  title: Pavasara regates drošības un distances instruktāža
+  body_html: |
+    <h2>Distances un drošības kopsavilkums</h2>
+    <p>Visām <strong>18 kluba laivām</strong>, kas dodas ūdenī sestdienas regatē, jāparakstās krasta sarakstā un jāuzrauga <em>VHF 77. kanāls</em>. <mark>Rezerves distance iekšējā līcī tiek piemērota virs 22 mezgliem.</mark></p>
+    <ul><li>Glābšanas RIB 1 pieskata jauniešu Optimist distanci</li><li>Glābšanas RIB 2 pieskata ārējo ķīļjahtu boju</li></ul>
+    <blockquote><p>Neviena švertlaiva nedodas ūdenī bez pārbaudītas glābšanas vestes un parakstīta apkalpes saraksta.</p></blockquote>
+    <table><thead><tr><th>Flote</th><th>Instruktāža</th><th>Pirmais starts</th></tr></thead><tbody><tr><td>Jauniešu Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Ķīļjahtas</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Apstiprināt slipa celtņa rezervāciju vairāku laivu piekabei
+    assignee: mateo
+    done: true
+  - text: Pārbaudīt glābšanas vestes un VHF rācijas uz Glābšanas RIB 2
+    assignee: liam
+    done: false
+  - text: Izmaksāt jauniešu regates ceļa grantus
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Harbourfront Chandlery sponsorēšanas rēķins
+  existing_body: "<p>Čau, Ryan — Harbourfront Chandlery apstiprināja $2,200 regates sponsorēšanu. Vai vari pārbaudīt viņu GST kvīts datus, pirms atjauninu kluba finansējuma pavedienu?</p>"
+move_items:
+  side_comment: 'Īsa piebilde, kamēr runājam par piekabes transportēšanu: pirms nākamā mēneša piekrastes brauciena divasu laivu piekabei jānomaina bremžu trose.'
+  new_thread_title: Vairāku laivu piekabes bremžu un sakabes remonts
+  new_thread_body: "<p>Pārvietots no Reģionālā čempionāta finansējuma pavediena, lai varam atsevišķi sekot līdzi divasu piekabes bremžu trosei un tehniskajai apskatei.</p>"
+translation_example:
+  translated_body: Kā ķīļjahtu kapteinis varu apstiprināt, ka četras kluba laivas ir gatavas sestdienas regatei un mēs varam dalīties ar vairāku laivu piekabi.
+chatbots:
+  webhook_name: Burāšanas kluba „Visi uz klāja“ čats
+  matrix_name: 'Visi uz klāja Matrix #clubhouse'
+  invite_message: Balsojums par regates finansējumu ir atvērts — lūdzu, pārskati pievienoto budžeta PDF un nobalso līdz piektdienai.
+playwright_inputs:
+  search_query: klub
+  at_link_prefix: 'Pārskati budžeta detaļas šeit: @'
+  at_link_query: regates
+  comment_draft: Varu paņemt līdzi rezerves VHF rācijas un pirms sestdienas pārbaudīt glābšanas RIB degvielu.
+  comment_reply_draft: Paldies — pievienošu mierīga ūdens izņēmumu instruktāžas piezīmēm.
+  comment_mention_prefix: 'Vai vari apstiprināt drošības instruktāžas laiku, '
+  group_mention_prefix: 'Ziemas drošības jaunumi grupai '
+  new_group_name: Ostas burāšanas alianse
+  new_group_description: Starpklubu regašu, koplietošanas pietauvošanās vietu un drošības apmācību organizēšana visā ostā.
+  new_subgroup_name: Sacensību un drošības komanda
+  new_subgroup_description: Sacensību tiesneši, treneri un glābšanas RIB laivu vadītāji, kas pārvalda sacensību grafikus un drošību uz ūdens.
+  join_request_intro: Es burāju ķīļjahtas komandā austrumu jahtklubā un vēlos pievienoties trešdienas krēslas sacensībām, kā arī palīdzēt sacensību komitejā.
+  parent_group_invite_message: Komiteja lūdz visus kluba dalībniekus pārskatīt ziemas sacensību drošības protokolu, pirms to apstiprinām 1. maijā.
+  guest_invite_message: Mēs novērtētu tavu atsauksmi par ostas satiksmi, pirms apstiprinām sestdienas sacensību distanci.
+  poll_reminder_message: Lūdzu, nodod savu balsi līdz piektdienai, lai varam apstiprināt ziemas drošības protokolu.
+  set_title_value: Drošības un laivu bāzes atbildīgais
+  new_thread_title: Pavasara regates brīvprātīgo grafiks un drošības plāns
+  new_thread_body: "<p>Apstiprināsim sacensību tiesnešus, glābšanas RIB laivu vadītājus un slipa palīgus nākamā mēneša Pavasara regatei.</p><p>Pievieno sev vēlamo rīta vai pēcpusdienas maiņu komentārā zemāk.</p>"
+  context_edit_summary: Pievienots mierīga ūdens iekšējā līča pārinieku izņēmums pieaugušo komandām līdz 12 mezgliem.
+  task_draft_1: Apstiprināt slipa celtņa rezervāciju
+  task_draft_2: Pārbaudīt glābšanas vestes uz glābšanas RIB 2
+  new_tag_name: Laivu bāze
+  vote_reason_draft: Nodrošina agrās reģistrācijas dalības maksu un garantē 8 jauniešu ceļošanas stipendijas.
+  vote_change_reason: Atjauninātais mierīga ūdens iekšējā līča punkts to atrisina — ar prieku atbalstu!
+  event_form_title: Pirmssezonas laivu bāzes takelāžas un talkas diena
+  event_form_location: "„Visi uz klāja“ laivu bāze un slips"
+  event_form_details: Pārbaudīt Optimist takelāžu, ar augstspiediena mazgātāju nomazgāt slipa rampu un pārbaudīt visas portatīvās VHF rācijas pirms ziemas sacensībām.
+  direct_form_title: "„Harbourfront Chandlery“ sponsorēšanas rēķins"
+  direct_form_body: Vai vari pārbaudīt PVN kvīts datus par $2,200 sponsorēšanu, pirms es atjauninu kluba regates pavedienu?

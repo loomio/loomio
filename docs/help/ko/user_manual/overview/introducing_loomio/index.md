@@ -2,35 +2,35 @@
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: 1e3b479194839d81
   choose-one-useful-starting-point: ac5cb0fde04133c1
-  prepare-the-group-before-inviting-people: 18734b27728ea472
+  prepare-the-group-before-inviting-people: 645031ab8ec89ef5
   decide-where-work-belongs: c5788962551460a9
   decide-how-your-group-decides: bf2808922e67a706
   if-your-process-is-already-established: 8e00d8039ba10eec
   if-your-group-is-still-deciding: e45e953b7d9dca62
-  invite-people: d6f9f3eb0a4ad7b1
-  help-everyone-participate-once: cb672fdb7d9675e0
-  use-notifications-deliberately: 92dbf70a8fef2c36
-  complete-the-first-process: a5e229d174391fc9
+  invite-people: 4571d08e4058f944
+  help-everyone-participate-once: ffe6520f4dc5bdea
+  use-notifications-deliberately: bb5c29b7e6296255
+  complete-the-first-process: aae87e8068293ef1
 title: 그룹에 Loomio 도입하기
 title_source: 4f1540fbaadc657b
 title_generated: c40c226ab60c6a96
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,6 +68,8 @@ translated:
 - 멤버들이 실제 결정에 영향을 주지 않고 댓글, 반응, 투표를 연습하는 것이 도움이 된다면 연습용 토론을 만드세요.
 
 프로필에는 본인 사진을, 그룹에는 조직의 로고를 사용하세요. 이렇게 하면 누가 초대했는지, 이메일이 어느 조직에 관한 것인지 쉽게 알아볼 수 있습니다.
+
+![표지 일러스트, 설명, 분류 태그, 고정된 환영 스레드가 준비된 그룹 페이지](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -129,7 +131,7 @@ Loomio에서는 모든 그룹이나 모든 결정에 같은 과정을 적용할 
 
 ## 사람들 초대하기
 
-다음 내용을 담은 짧은 개인 메시지로 [사람들을 초대하세요](/en/user_manual/groups/inviting_people).
+다음 내용을 담은 짧은 개인 메시지로 [사람들을 초대하세요](/en/user_manual/groups/member_management#send-invitations-via-email).
 
 - 그룹이 Loomio를 사용하는 이유;
 - 처음에 무엇을 해 달라고 요청하는지;
@@ -137,6 +139,8 @@ Loomio에서는 모든 그룹이나 모든 결정에 같은 과정을 적용할 
 - 어디에서 도움을 받을 수 있는지.
 
 과정을 적극적으로 시험해 볼 소수의 사람들과 시작할 수 있고, 처음부터 모두의 참여가 필요하다면 그룹 전체를 초대할 수도 있습니다. 어느 경우든 빈 그룹에 사람들을 초대하기보다는 참여할 토론을 미리 준비하세요.
+
+![짧은 개인 환영 메시지로 그룹에 사람들을 초대하는 화면](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -153,6 +157,8 @@ Loomio에서는 모든 그룹이나 모든 결정에 같은 과정을 적용할 
 
 멤버는 비밀번호를 만들 필요가 없습니다. [이메일로 로그인](/en/user_manual/users/signing_in)할 수 있으며, 이메일 답글이 지원되는 토론에서는 스레드로 돌아가지 않고도 이메일에 바로 답글을 보낼 수 있습니다.
 
+![제안에 투표하고 짧은 이유를 추가하는 화면](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## 필요에 맞게 알림 사용하기
@@ -164,6 +170,8 @@ Loomio에서는 모든 그룹이나 모든 결정에 같은 과정을 적용할 
 투표 응답만 받으려고 토론과 투표를 함께 만드는 경우, 토론 초대를 보낸 직후 투표 초대를 연달아 보내지 마세요. 알림 없이 토론을 시작한 뒤 투표를 통해 초대하거나, [독립형 투표](/en/user_manual/polls/intro_to_decisions#without-a-discussion)를 진행하세요.
 
 멤버들에게 [새 소식 확인 및 알림 설정](/en/user_manual/users/email_settings)을 안내하세요. 특히 매일 Loomio를 방문할 계획이 없는 멤버들에게 유용합니다.
+
+![새 소식만 받기, 알림이 있을 때, 모든 활동 옵션이 표시된 그룹 알림 설정](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -178,5 +186,7 @@ Loomio에서는 모든 그룹이나 모든 결정에 같은 과정을 적용할 
 5. 무엇이 결정되었고 다음에 무엇을 할지 밝히는 [결론](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome)을 게시하세요.
 
 결론은 과정을 마무리하고 멤버들이 나중에 다시 확인할 수 있는 기록을 남깁니다. 이후에는 무엇이 잘되었는지 묻고, 과정을 조정한 뒤, Loomio에서 다음으로 진행할 반복 업무를 선택하세요.
+
+![검토 날짜가 포함된 제안의 과정을 마무리하며 게시된 결론](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 토론부터 결정까지 진행을 돕는 단계별 과정은 [의사결정하기](/guides/making-decisions/)를 참고하세요. 회의와 공식 투표의 진행 절차는 [더 나은 회의](/guides/better-meetings/)와 [정기 총회와 공식 결의](/guides/agms-and-resolutions/)를 참고하세요.

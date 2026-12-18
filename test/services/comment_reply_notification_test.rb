@@ -31,7 +31,7 @@ class CommentReplyNotificationTest < ActiveSupport::TestCase
     assert_equal comment.created_topic_item, notification.subject
     assert_equal [ @parent_author.id ], notification.recipient_user_ids
     assert_equal %w[email in_app], notification.notification_deliveries.order(:channel).pluck(:channel)
-    assert_includes ActionMailer::Base.deliveries.last.to, @parent_author.email
+    assert_includes ActionMailer::Base.deliveries.flat_map(&:to), @parent_author.email
   end
 
   test "replaying the source topic_item does not repeat reply delivery" do
@@ -69,7 +69,7 @@ class CommentReplyNotificationTest < ActiveSupport::TestCase
         assert_equal %w[email in_app], notification.notification_deliveries.order(:channel).pluck(:channel)
         delivery = notification.notification_deliveries.find_by!(channel: "email")
         assert_predicate delivery, :delivered_at?
-        assert_equal [@parent_author.email], ActionMailer::Base.deliveries.last.to
+        assert_equal 1, ActionMailer::Base.deliveries.count { |mail| mail.to == [ @parent_author.email ] }
         assert_not Notification.about(comment).exists?(kind: "comment_replied_to")
       end
     end

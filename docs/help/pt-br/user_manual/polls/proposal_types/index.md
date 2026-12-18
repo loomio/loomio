@@ -1,12 +1,12 @@
 ---
 title: Enquetes
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -14,7 +14,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: 1d9bca9b7e675726
+  introduction: 87691bae402c9a8e
   simple-poll: 962b649d89824c89
   score-poll: 79b2f1c6a893921c
   dot-vote: 818353f0579b172a
@@ -30,6 +30,8 @@ title_generated: 7a15afaf1bd7bdbf
 # Enquetes
 
 As enquetes coletam seleções, pontuações, distribuições de pontos, classificações, disponibilidade ou votos em eleições. Escolha um método de votação com base no que os participantes precisam expressar e em como você pretende usar o resultado. Use uma [Proposta](/en/user_manual/polls/proposals/) quando as pessoas precisarem responder a uma declaração ou a um curso de ação.
+
+![A aba Enquetes do seletor de modelos mostrando Escolher, Pontuar, Distribuir, Classificar, Enquete de horário, Evento e Eleição STV](poll_templates_list.png)
 
 | O que você quer fazer | Método | Como funciona o resultado |
 | --- | --- | --- |

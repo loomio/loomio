@@ -1,29 +1,29 @@
 ---
 title: 設定
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
   who-can-vote: c9cb72fec8cea6aa
@@ -31,30 +31,28 @@ sections:
 generated:
   introduction: 25c8c188e85958e3
   setting-up-a-proposal-or-poll: 16beec14d33069d9
-  proposal-and-poll-templates: f638cffd6680b5cd
+  proposal-and-poll-templates: ece762a1f1feb43e
   add-content: 9bbddf9d095bd776
-  voting-options: a6280c7ae7185339
-  edit-voting-options: 6eede05ed0a2ef9f
+  voting-options: d75fd8eead8fc8ba
+  edit-voting-options: 845c2237c9913517
   opening-time: 432f1cc695d836ef
-  more-settings: cb78e189d55e48a0
+  more-settings: bb1a57e886bb3a89
   reminder: 0fc575f0a8c6f901
   anonymous-voting: 0ee0749ac46bea11
-  vote-reason: f25479ba0da0a023
+  vote-reason: 92190ff941215bd7
   hide-results: 657e46b90cd387b2
-  managing-polls: 98a208666a4101b9
+  managing-polls: 8767e98c53478185
   edit-poll: e80319d4d38255bf
-  notification-history: 9608d471484a177d
+  notification-history: 1874967ba62414ad
   export-poll: 202ae6457f1f89fe
-  print: f6dbc1a1ebe1fdde
-  delete: a85873702b322a5c
+  print: abb24807ce795439
+  delete: 84175db053aa7d74
   save-bookmark: 4b1df16fd063bb65
   save-as-template: fd1bc747c1df3d0c
   who-can-vote: 968ea927d0063422
   editing-settings-before-voting-opens: 87a274ae9b068ac6
 title_source: 74a883a037bc227f
 title_generated: 0d8619aae051ae34
-needs_review:
-  vote-reason: use "選択肢" instead of "オプション" for "option"
 ---
 
 <!-- translation-section: introduction -->
@@ -72,8 +70,6 @@ needs_review:
 ### 提案とアンケートのテンプレート
 
 使用する提案やアンケートのテンプレートを選択します。
-
-![](proposal_templates.png)
 
 ![タイトルと詳細、投票の選択肢、投票期間、投票できる人、折りたたまれた「その他の設定」パネルを含む提案フォーム](proposal_new.png)
 
@@ -100,8 +96,6 @@ needs_review:
 - ハンドルをドラッグして、投票の選択肢の順序を変更します。
 - テンプレートで独自の選択肢を追加できる場合は、**選択肢を追加**を選択して投票の選択肢を追加します。
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### 投票の選択肢の編集
@@ -113,7 +107,7 @@ needs_review:
 - **意味:** この選択肢を選ぶことの意味を説明する文です。
 - **理由を尋ねる質問:** 投票者に選んだ理由の説明を促す質問です。
 
-![](proposal_edit_option.png)
+![選択肢の名前、アイコン、意味、理由を尋ねる質問を表示する投票の選択肢の編集ダイアログ](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -145,7 +139,7 @@ needs_review:
 
 **その他の設定**を開くと、リマインダー、匿名投票、投票の理由、結果の表示、[定足数](/en/user_manual/polls/quorum/)、[加重投票](/en/user_manual/polls/weighted_voting/)、**選択肢をランダムな順序で表示する**を設定できます。選択肢のランダム表示は、選択、スコア、配分、ランクのアンケートで利用でき、表示順による偏りを減らします。
 
-![](settings_advanced.png)
+![リマインダー、匿名投票、投票の理由、結果の表示、定足数、加重投票を表示する展開された「その他の設定」パネル](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -179,15 +173,13 @@ needs_review:
 
 投票者に、選んだ理由を説明するよう促します。利用できる設定はテンプレートによって異なります。
 
-- **オプション:** 投票の理由を記入するかどうかを投票者が選べます。
+- **任意:** 投票の理由を記入するかどうかを投票者が選べます。
 - **反対またはブロックするには必須:** 反対またはブロックのアイコンを使用する選択肢を選んだ場合、理由の記入が必要です。
 - **ブロックに必要:** ブロックのアイコンを使用する選択肢を選んだ場合、理由の記入が必要です。
 - **必須:** すべての投票者に理由の記入が必要です。
 - **無効:** 投票の理由の入力欄が表示されません。
 
-![](vote_reason_options.png)
-
-条件付きの設定は、選択肢の名前ではなく投票アイコンに基づいて適用されるため、「反対」の名前を「異議」に変更しても適用されます。同意テンプレートの初期設定は**反対またはブロックするには必須**で、コンセンサステンプレートの初期設定は**ブロックに必要**です。その他のテンプレートの初期設定は**オプション**です。アンケートの作成者は、アンケートごとにこの設定を変更できます。
+条件付きの設定は、選択肢の名前ではなく投票アイコンに基づいて適用されるため、「反対」の名前を「異議」に変更しても適用されます。同意テンプレートの初期設定は**反対またはブロックするには必須**で、コンセンサステンプレートの初期設定は**ブロックに必要**です。その他のテンプレートの初期設定は**任意**です。アンケートの作成者は、アンケートごとにこの設定を変更できます。
 
 **理由を最大500文字に制限する:** 投票の理由を簡潔にするため、初期設定ではチェックが入っています。長い理由を記入できるようにするには、チェックを外します。
 
@@ -212,7 +204,7 @@ needs_review:
 
 アンケートの右下にある三点メニューを開きます。
 
-![](proposal_edit.png)
+![三点管理メニューが開いた状態のアンケートカード](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -234,7 +226,7 @@ needs_review:
 
 **通知履歴**には、通知を受けた人と、各通知が既読になっているかどうかが表示されます。
 
-![](proposal_notification_history.png)
+![アンケートについて誰に通知されたか、および各通知が既読かどうかを表示する通知履歴モーダル](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -248,15 +240,13 @@ needs_review:
 
 スレッドの三点メニューを開き、**印刷する**を選択すると、ディスカッションとそのアンケートを印刷用のHTML形式で表示できます。印刷したり、公開や保存のためにPDFとして保存したりできます。
 
-![](proposal_print.png#width-80)
+![ディスカッションとアンケート結果の印刷用HTMLレポート](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### 削除
 
 **消去**を選択して確認すると、アンケートが完全に削除されます。削除したアンケートは復元できません。スレッドには**アイテムが削除されました**という表示が残ります。
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

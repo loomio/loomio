@@ -1,23 +1,23 @@
 ---
 title: 議論を始める
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: b0894de4cb3a9ec7
-  new-discussion: 8b68fff63fcf2b3d
+  new-discussion: ec0f6e6a2bcac4aa
   group: 5f06a00e1480596a
-  invite-and-notify: 1ec0d63a4231440c
+  invite-and-notify: 77eee97bad36b8ba
   tags: 73ccbe5ef9c45b43
   title: '08f86dc2b1aeeb21'
   context: 96011db7842d573a
@@ -43,9 +43,9 @@ Loomioでディスカッションを始める手順は、メールを送る手�
 
 グループの[ディスカッションのテンプレート](/en/user_manual/discussions/templates/)が表示されます。テンプレートまたは**空のテンプレート**を選択すると、ディスカッションの入力フォームが開きます。
 
-![Oatmilk Cooperativeのページにある「新しいスレッド」ボタン](new-discussion-button.png)
+![All Hands Sailing Clubのページにある「新しいスレッド」ボタン](new-discussion-button.png)
 
-![リターナブル瓶の試験導入を計画するディスカッションの開始フォーム](new-discussion-example.png)
+![Spring Regattaのボランティア当番表と安全計画を立案するディスカッションの開始フォーム](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -64,17 +64,9 @@ Loomioでディスカッションを始める手順は、メールを送る手�
 
 グループのメンバーは、通知を受け取らなくてもグループ内のディスカッションを閲覧できます。**招待する**欄にグループのメンバーを追加すると、そのメンバーにLoomio内の通知とメール通知が届きます。
 
-グループ全員に通知するにはグループを選択します。個別のメンバーを選ぶには、グループを展開します。名前の横にある**×**を選択すると、その人を通知先から外せます。
+グループ全員に通知するにはグループを選択します。個別のメンバーを選ぶには、グループを展開します。名前の横にある**×**を選択すると、その人を通知先から外せます。メンバーの名前を入力して選択したり、メールアドレスを入力してゲストを招待したりすることもできます。ゲストはこのスレッドを閲覧し、参加できますが、招待されない限り、グループ内の他の非公開ディスカッションは閲覧できません。
 
-![個別の通知先を表示するために展開した「招待する」欄](../notifying_people/thread_notification.png)
-
-メンバーの名前を入力し、一覧から選択します。
-
-![「招待する」欄でSamira Patelを検索する様子](../notifying_people/thread_notify_user.png)
-
-ゲストを招待するには、メールアドレスを入力します。ゲストはこのスレッドを閲覧し、参加できますが、招待されない限り、グループ内の他の非公開ディスカッションは閲覧できません。
-
-![「招待する」欄にゲストのメールアドレスを追加する様子](../notifying_people/thread_notify_email.png)
+![外部ゲストのメールアドレスを入力しながら、個別のクラブメンバーに展開した「招待する」欄](../notifying_people/thread_notification.png)
 
 誰にも通知せずにディスカッションを始めることもできます。その場合も、グループのメンバーはLoomio内でディスカッションを見つけられます。通知設定によっては、まとめメールにも表示されます。
 

@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 2360bedda7a339d3
-  open-invite-people: 12c6c64d4e18b9f3
-  choose-an-audience: 73b5746ef8129fc0
-  check-your-recipients: 2a52f234bfd37c1c
+  open-invite-people: 020b914685d05a21
+  choose-an-audience: 2e4dfa198a922e02
+  check-your-recipients: daec1de4ffeb0006
   invite-by-name-or-email: 5ed908613aabc2a8
   guest-access: d011430bec7b0ead
   send-invitations-and-notifications: ff2a15024eb79e44
@@ -21,11 +21,11 @@ title: הזמנת אנשים
 title_source: b926eb8921d85971
 title_generated: 1a6369a35ea0bd09
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   choose-an-audience: use "בחירה" instead of "לבחור" for "Choose"
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -40,8 +40,6 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ## פתיחת הזמינו אנשים
 
 יש לבחור **הזמינו אנשים** בסרגל הצד הימני של השרשור כדי לפתוח את **ניהול חברי שרשור**.
-
-![הזמינו אנשים בסרגל הצד של השרשור](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -64,9 +62,9 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 בחירה בקבוצה אחרת מזמינה את חבריה לדיון הזה. כל מי שאינם חברים בקבוצה שהדיון שייך אליה מצטרפים כאורחים: ניתן לקרוא ולהשתתף בשרשור הזה בלי להצטרף לקבוצה או לראות את הדיונים הפרטיים האחרים שלה.
 
-לדוגמה, תת־הקבוצה **ועדת ניסוי הבקבוקים** יכולה להזמין את קבוצת האם שלה, **קואופרטיב חלב שיבולת שועל**, לדיון בניסוי הבקבוקים. חברי הקואופרטיב שאינם חברים בוועדה מצטרפים כאורחים לשרשור הזה בלבד.
+לדוגמה, תת־הקבוצה **הוועדה** יכולה להזמין את קבוצת האם שלה, **מועדון השייט All Hands**, לעיין בפרוטוקול הבטיחות לחורף. חברי המועדון שאינם חברים בוועדה מצטרפים כאורחים לשרשור הזה בלבד.
 
-![קבוצת האם קואופרטיב חלב שיבולת שועל נבחרה להזמנה לדיון של ועדת ניסוי הבקבוקים, עם מספר הנמענים והודעה המבקשת מכולם לעיין בתוכנית](thread_invite_parent_group.png)
+![קבוצת האם מועדון השייט All Hands נבחרה להזמנה לדיון של הוועדה, עם מספר הנמענים והודעת ההזמנה](thread_invite_parent_group.png)
 
 ### הזמנת נציגים
 
@@ -82,7 +80,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 לאחר בחירת קבוצה או ערוץ, יש לבדוק את מספר הנמענים מתחת לשדה. יש לבחור בשם הקבוצה כדי להרחיב אותו לרשימת אנשים, ואז לבחור בסימן **×** לצד כל מי שרוצים להשמיט מההזמנה הזאת. פעולה זו אינה מסירה אותם מהקבוצה ואינה מבטלת גישה שכבר יש להם.
 
-![קהל קבוצת האם מורחב לרשימה הכוללת את סמירה פאטל ואלכס מורגן, עם לחצן הסרה לצד כל שם](thread_invite_expand.png)
+![קהל קבוצת האם מורחב לחברי מועדון בודדים, עם לחצן הסרה לצד כל שם](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

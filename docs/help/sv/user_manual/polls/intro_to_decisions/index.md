@@ -6,14 +6,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 484933b1d318659a
   find-the-right-help: 377d4f0109a25b80
@@ -21,24 +21,24 @@ generated:
   polls: 0f12a3a24165b1ce
   start-a-proposal-or-poll: 1e13e1554fc5473f
   choose-whether-to-use-a-discussion: ac8f13e1f404269d
-  in-a-discussion: '07999ac730075eeb'
-  without-a-discussion: b9e2646cc9d28e75
+  in-a-discussion: a17c859cfe867d91
+  without-a-discussion: 7f685bb0ed117aa4
   what-happens-next: bf41bd9000bf9be1
   1-create-it: b48ce9d8b3b6f772
   2-voting-opens: cf4d735b204662e9
   3-people-vote: 1a4b9fbc1c40fc09
   4-it-closes: b29617b168186c03
-  5-share-an-outcome: 5bb753b441e67b9a
+  5-share-an-outcome: da10c12061ca3cae
 title: Förslag och omröstningar
 title_source: d45b4ba3cb7a27cb
 title_generated: 18de3da2eb8edd2a
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   find-the-right-help: use "Val" instead of "Välja" for "Choose"
   polls: use "Val" instead of "Välja" for "Choose"
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -109,7 +109,7 @@ Starta en fristående omröstning när diskussionen redan har ägt rum någon an
 
 Öppna diskussionen, bläddra till svarsfältet, välj **Starta en omröstning** och välj en mall.
 
-![](process_run.png)
+![Panelen Starta en omröstning i en diskussion som visar förslags- och omröstningsmallar](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -117,7 +117,7 @@ Starta en fristående omröstning när diskussionen redan har ägt rum någon an
 
 Öppna fliken **Omröstningar** på gruppsidan, välj **Ny omröstning** och välj en mall.
 
-![](standalone_poll.png)
+![Fliken Omröstningar för All Hands Sailing Club med knappen Ny omröstning markerad](standalone_poll.png)
 
 Om du skapar en diskussion och en omröstning samtidigt bara för att genomföra en omröstning, undvik att skicka aviseringar till deltagarna två gånger. Starta diskussionen utan att avisera dem och använd inbjudan till omröstningen, eller genomför omröstningen utan en diskussion.
 
@@ -159,12 +159,8 @@ Omröstningen stängs automatiskt vid stängningstiden, eller så kan en trådad
 
 ### 5. Dela en slutsats
 
-När omröstningen stängs ber Loomio trådens administratörer att dela en slutsats.
-
-![Uppmaningen att ange en slutsats efter att ett förslag har stängts](outcome_prompt.png)
-
-Slutsatsen anger vad som beslutades och vad som händer härnäst. Den visas ovanför resultaten så att den är det första deltagarna läser. När du publicerar den kan du meddela deltagarna – de får ett mejl med resultaten och slutsatsen.
+När omröstningen stängs ber Loomio trådens administratörer att dela en slutsats. Slutsatsen anger vad som beslutades och vad som händer härnäst. Den visas ovanför resultaten så att den är det första deltagarna läser. När du publicerar den kan du meddela deltagarna – de får ett mejl med resultaten och slutsatsen.
 
 Du kan också ange ett **Gransknings datum** så att Loomio påminner dig om att granska beslutet det datumet.
 
-![En publicerad slutsats med ett granskningsdatum](outcome_published.png)
+![En publicerad slutsats för Winter Safety and Racing Protocol med ett granskningsdatum](outcome_published.png)

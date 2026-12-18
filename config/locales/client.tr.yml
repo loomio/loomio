@@ -27,35 +27,23 @@ tr:
     newsletter_intro: Loomio ekibinin yeni özellikleri, müşteri röportajları, vaka çalışmaları ve duyuruları hakkında bilgi edinmek ister misiniz?
     intro: Bu kısım kolay — ücretsiz denemenizi başlatmak için bu formu doldurun
   tasks:
-    tasks: Görevler
-    your_tasks: Görevleriniz
-    permission_denied: Bu görevi güncelleme izniniz yok
-    due_date: Bitiş tarihi
-    send_reminder: Hatırlatıcı gönder (yapılmadıysa)
-    no_reminder: Hatırlatma yok
-    on_due_date: Vade tarihinde
-    1_day_before: 1 gün önce
-    2_day_before: 2 gün önce
-    3_day_before: 3 gün önce
-    7_day_before: 7 gün önce
-    add_due_date: Son tarih ekle
-    task_updated_done: Görev tamamlandı olarak işaretlendi!
-    task_updated_not_done: Görev yapılmadı olarak işaretlendi
-    no_tasks_assigned: Size atanan herhangi bir görev yok
-    task_placeholder: Bir görev girin ve {'@'} atamak için birinden bahsedin
     status_todo: Yapılacak
     status_done: Tamamlandı
-    due_any: Herhangi bir bitiş tarihi
-    due_overdue: Süresi geçti
-    due_next_7_days: Önümüzdeki 7 gün
-    due_later: Daha sonra
-    due_none: Bitiş tarihi yok
     assigned_anyone: Herkes
     assigned_me: Bana atanan
     search_members: Üye ara
-    search_tasks: Görev ara
-    no_open_tasks: Açık göreviniz yok.
-    no_matching_tasks: Filtrelerinize uyan görev yok.
+    tasks: Kontrol listeleri
+    your_tasks: Kontrol listeleriniz
+    permission_denied: Bu kontrol listesi öğesini güncelleme izniniz yok
+    status_dismissed: Yoksayıldı
+    search_tasks: Kontrol listesi ara
+    no_open_tasks: Açık kontrol listesi öğeniz yok
+    no_matching_tasks: Filtrelerinizle eşleşen kontrol listesi öğesi yok
+    no_tasks_assigned: Size atanmış kontrol listesi öğesi yok
+    progress_label: "{done} / {total} tamamlandı"
+    task_placeholder: Öğe ekle (atamak için {'@'}bahsedin, hatırlatma için YYYY-AA-GG)
+    set_reminder: Hatırlatma ayarla
+    reminder_date_tooltip: Bu tarihte atanan herkese bir hatırlatma gönderilecek
   templates:
     template_gallery: Şablon galerisi
     title_template: "%{title} Şablonu"
@@ -379,6 +367,7 @@ tr:
       import_json: JSON'u içe aktar
       save_as_template: Şablon olarak kaydet
       undo: Geri al
+      dismiss: Yoksay
     formatting_help:
       label: Biçimlendirme
       title: Metninizi biçimlendirmek için Markdown'u nasıl kullanacağınızı öğrenin
@@ -873,6 +862,7 @@ tr:
       thread_locked: "%{actor} şu konuyu kilitledi: %{title}"
       membership_request_declined: "%{title}'a katılma isteğiniz reddedildi"
       new_moderator: "%{actor} sizi %{title} moderatörü yaptı"
+      task_due: 'Kontrol listesi öğesinin zamanı geldi: %{title}'
     without_title:
       unknown_sender: Lütfen tanınmayan gönderenden gelen e-postayı inceleyin
       group_announced: "%{actor} sizi bir gruba davet etti"
@@ -912,6 +902,7 @@ tr:
       outcome_updated: "%{actor} sonucu güncelledi"
       thread_locked: "%{actor} konuyu kilitledi"
       membership_request_declined: "%{title}'a katılma isteğiniz reddedildi"
+      task_due: Kontrol listesi öğesinin zamanı geldi
     hints:
       poll_closing_soon: Şimdi oy vermek, fikrinizi değiştirmek veya başkalarını katılmaya teşvik etmek için iyi bir zaman.
       poll_closing_soon_author: İnsanlara oy vermelerini hatırlatmak veya son tarihi uzatmak isteyebilirsiniz.
@@ -958,6 +949,7 @@ tr:
       thread_locked: "%{actor} şu konuyu kilitledi: %{title}"
       membership_request_declined: "%{title}'a katılma isteğiniz reddedildi"
       new_moderator: "%{actor} sizi %{title} moderatörü yaptı"
+      task_due: 'Kontrol listesi hatırlatması: %{title}'
   discussion_fork_actions:
     move: Taşı
     moved: Yorumlar taşınıyor, bu işlem biraz zaman alabilir
@@ -1259,7 +1251,6 @@ tr:
     bullet_list: Liste
     number_list: Numaralı liste
     check_list: Kontrol listesi
-    task_list: Görev listesi
     reset: Sıfırla
     text_color: Metin rengi
     background_color: Arka plan rengi
@@ -1281,6 +1272,7 @@ tr:
     upload_failed: Yükleme başarısız
     confirm_discard: Değişikliklerinizi silmek istediğinizden emin misiniz?
     discard_draft: Taslağı sil
+    task_list: Kontrol listesi
   cover_photo_form:
     heading: Yeni kapak fotoğrafı
     upload_link: Yeni kapak fotoğrafı yükle
@@ -1402,6 +1394,10 @@ tr:
       leave_group: Gruptan ayrıl
       deactivate_group: Grubu devre dışı bırak
       subscription_status: Abonelik durumu
+      export_data_as_xlsx: Tüm grup verilerini XLSX olarak dışa aktar
+      export_data_as_csv_zip: Tüm grup verilerini CSV (zip) olarak dışa aktar
+      export_members_as_csv: Üyeleri CSV olarak dışa aktar
+      export_polls_as_csv: Anketleri CSV olarak dışa aktar
     volume:
       loud: Herhangi bir etkinlik olduğunda e-posta gönder.
       loud_aria_description: Bu grup için bildirim ses düzeyiniz Yüksek Ses'e ayarlandı. Her ne zaman bir faaliyet olursa size e-posta gönderilecektir.
@@ -1435,6 +1431,17 @@ tr:
     as_csv: Bir e-tabloda açın
     as_html: Bir tarayıcıda açın
     as_json: Bu grubu kendi sunucumda barındır
+    members_csv: Grup üyelerini bir e-tabloda inceleyin
+    members_csv_description: Üye adları, e-postaları, rolleri, unvanları, delege durumu ve oy ağırlıklarını içeren tek bir CSV dosyasını e-posta ile gönderir
+    polls_csv: Anketleri ve kararları bir e-tabloda inceleyin
+    polls_csv_description: Anketleri, katılım sayılarını, ayarları, vargıları ve bağlantıları listeleyen tek bir CSV dosyasını e-posta ile gönderir
+    as_xlsx: Tüm grup verilerini tek bir e-tablo çalışma kitabında açın
+    as_xlsx_description: Her tablo için bir sekme içeren tek bir XLSX çalışma kitabını (.xlsx) e-posta ile gönderir (gruplar, üyelikler, tartışmalar, yorumlar, anketler, tutumlar ve vargılar)
+    as_csv_zip: Tüm grup verilerini ayrı CSV dosyaları olarak açın
+    as_csv_zip_description: E-tablo hücre uzunluğu sınırı olmadan her tablo için bir CSV içeren bir zip dosyasını e-posta ile gönderir
+    as_html_description: Grubunuzun tartışmalarının ve anketlerinin okunabilir bir HTML arşivini e-posta ile gönderir
+    as_json_description: Grubunuzu başka bir Loomio sunucusuna taşımak için bir JSON yedeğini e-posta ile gönderir
+    manual_link_suffix: kullanım kılavuzunda verilerinizi dışa aktarma hakkında
   description_card:
     title: Grup açıklaması
     placeholder: Grup yöneticileri bu alanı grubun amacını açıklamak için kullanabilir, böylece herkes neden burada olduklarını bilir.
@@ -2234,6 +2241,8 @@ tr:
     pct_of_vote_weight_cast: Verilen oyların ağırlığının yüzdesi
     pct_of_assigned_vote_weight: Atanan oy ağırlığının yüzdesi
     reuse_voting_options_and_settings: Şablonlar, grubunuzdaki herkesin oy seçeneklerini, açıklamaları ve ayarları yeniden kullanmasını sağlar. Kaydetmeden önce örnek içeriği gözden geçirin, ardından yeni bir anket başlatırken şablonu seçin
+    export_xlsx: Sonuçları dışa aktar (XLSX)
+    export_csv: Sonuçları dışa aktar (CSV)
   poll_common_attachment_form:
     label: Ekler
   poll_common_add_option:
@@ -3435,13 +3444,13 @@ tr:
     people: Kişiler
     recently_online: Yakın zamanda çevrimiçi
     recently_online_count: "{count} yakın zamanda çevrimiçi"
-    your_tasks: Görevleriniz
     tasks_todo_count: "{count} yapılacak"
     bookmarks_saved_count: "{count} kaydedilmiş"
     search_people: Kişi ara
     direct_thread: Doğrudan ileti dizisi
     view_profile: Profili görüntüle
     no_people_found: Kimse bulunamadı
+    your_tasks: Kontrol listeleriniz
   group_settings_panel:
     subtitle: Grup seçenekleri
     group_administration: Grup yönetimi
@@ -3465,9 +3474,9 @@ tr:
     privacy_description: Grubu kimlerin görebileceğini ve nasıl katılabileceğini belirleyin
     permissions_description: Bu grupta üyelerin ve yöneticilerin neler yapabileceğini seçin
     features: Özellikler
-    features_description: Takvim ve Görevler gibi isteğe bağlı grup özelliklerini açın veya kapatın
     calendar_feature_description: Grup takvimini ve harici takvim akışlarını gösterin
-    tasks_feature_description: Yapılacakları takip etmek için grup görevleri sekmesini gösterin
+    features_description: Takvim ve Kontrol listeleri gibi isteğe bağlı grup özelliklerini açın veya kapatın
+    tasks_feature_description: Kontrol listesi öğelerini takip etmek için grup kontrol listeleri sekmesini gösterin
   pagination:
     page_of: Sayfa {page} / {total}
     previous_page: Önceki sayfa

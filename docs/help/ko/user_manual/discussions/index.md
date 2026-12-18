@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: bf14898005195710
+  introduction: 7afae1e06b1dcd68
   common-uses: 83c72667c1c6d896
   boards-and-governance: f75c686f86519f81
   member-participation: 1b4634221164c92c
@@ -14,11 +14,11 @@ generated:
 title: 토론
 title_source: 60157cfcfe3f31c3
 title_generated: 3d53da771fe0954d
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -36,7 +36,7 @@ Loomio 토론에서는 그룹이 정보를 공유하고, 주제에 관해 이야
 
 참여자가 댓글을 작성하고 투표하면 스레드에 주요 진행 사항이 기록되며, 언제든 해당 기록으로 바로 이동할 수 있습니다. 시작하려면 [토론 시작](/en/user_manual/discussions/starting_a_discussion/)과 [스레드 사용](/en/user_manual/discussions/using_discussions/)을 참고하세요.
 
-![댓글과 제안이 포함된 카페 고객을 위한 회수용 병 토론](discussion-example.png)
+![댓글과 제안이 포함된 겨울 황혼 레이싱 및 수상 안전 수칙 토론](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

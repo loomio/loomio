@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: feddef738da4567d
-  results: ab86e178359702a0
+  use-weighted-voting-in-a-poll: ead4657773630c75
+  results: 17754f60b69c1c35
 generated:
   introduction: 05c6976a2059a073
   set-members-vote-weights: 9b5065b02a503136
-  use-weighted-voting-in-a-poll: 588bfc85678aa7b7
-  results: bdc6665f1d799905
+  use-weighted-voting-in-a-poll: 949422dc554b9873
+  results: 24682fb8452e7452
 title: Vote pondéré
 title_source: 0b971991dfcacbab
 title_generated: 2f371212e65b0c61
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,8 +55,6 @@ Vous ne pouvez pas utiliser le vote pondéré et le [vote anonyme](/en/user_manu
 
 Pour modifier le poids du vote d’un électeur, sélectionnez **Gérer les électeurs**, puis sélectionnez le poids du vote à côté de son nom. Pour modifier celui de tous les électeurs, sélectionnez **Définir tous les poids de vote**. Vous pouvez copier le poids du vote de chaque membre depuis le groupe ou attribuer la même valeur à tout le monde. Les électeurs qui ne sont pas membres du groupe reçoivent un poids du vote de `1`.
 
-![Le bouton Gérer les électeurs dans un sondage](poll-manage-voters.png)
-
 ![Électeurs d’un sondage avec des poids des votes individuels](poll-voter-weights.png)
 
 <!-- translation-section: results -->
@@ -74,7 +72,7 @@ Pour les sondages Proposition et Choisir, la ligne **N’a pas voté** affiche l
 
 Les poids des votes s’appliquent également au [quorum](/en/user_manual/polls/quorum) et aux [exigences de part des votes](/en/user_manual/polls/vote_share_requirements).
 
-Dans l’exemple ci-dessous, Jamie vote **D’accord** avec un poids du vote de `2`. Trois personnes votent **Désaccord**, avec des poids des votes de `1`, `0` et `0`. Deux personnes, dont les poids des votes sont de `2` et `1`, n’ont pas voté.
+Dans l’exemple ci-dessous, Mateo vote **D’accord** avec un poids du vote de `2`. Trois personnes votent **Désaccord**, avec des poids des votes de `1`, `0` et `0`. Deux personnes, dont les poids des votes sont de `2` et `1`, n’ont pas voté.
 
 L’option Accord recueille un des quatre votes exprimés, mais deux tiers du poids des votes exprimés. La moitié du poids des votes admissibles a participé au vote : le quorum de 60 pour cent n’a donc pas été atteint.
 

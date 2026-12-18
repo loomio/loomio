@@ -25,35 +25,23 @@ cs:
     please_enter_a_valid_email_address: Zadej platnou e-mailovou adresu
     please_accept_the_terms: Přijmi podmínky
   tasks:
-    tasks: Úkoly
-    your_tasks: Tvé úkoly
-    permission_denied: Nemáš oprávnění upravit tento úkol
-    due_date: Termín
-    send_reminder: Poslat připomenutí (pokud není hotovo)
-    no_reminder: Bez připomenutí
-    on_due_date: V den termínu
-    1_day_before: 1 den předem
-    2_day_before: 2 dny předem
-    3_day_before: 3 dny předem
-    7_day_before: 7 dní předem
-    task_placeholder: Zadej úkol a přiřaď ho někomu zmínkou s {'@'}
-    add_due_date: Přidat termín
-    task_updated_done: Úkol označen jako hotový
-    task_updated_not_done: Úkol označen jako nedokončený
     status_todo: K vyřízení
     status_done: Hotovo
-    due_any: Libovolný termín
-    due_overdue: Po termínu
-    due_next_7_days: Příštích 7 dní
-    due_later: Později
-    due_none: Bez termínu
     assigned_anyone: Kdokoli
     assigned_me: Přiřazené mně
     search_members: Hledat členy
-    search_tasks: Hledat úkoly
-    no_open_tasks: Nemáš žádné otevřené úkoly.
-    no_matching_tasks: Žádné úkoly neodpovídají tvým filtrům.
-    no_tasks_assigned: Nemáš přiřazené žádné úkoly
+    tasks: Seznamy úkolů
+    your_tasks: Tvé seznamy úkolů
+    permission_denied: Nemáš oprávnění upravovat tuto položku seznamu
+    status_dismissed: Zavrhnuto
+    search_tasks: Hledat seznamy úkolů
+    no_open_tasks: Nemáš žádné otevřené položky seznamu
+    no_matching_tasks: Tvým filtrům neodpovídají žádné položky seznamu
+    no_tasks_assigned: Nemáš přiřazené žádné položky seznamu
+    progress_label: "{done} z {total} hotovo"
+    task_placeholder: Přidat položku ({'@'}zmínka pro přiřazení, RRRR-MM-DD pro připomínku)
+    set_reminder: Nastavit připomínku
+    reminder_date_tooltip: V tento den bude všem přiřazeným osobám odeslána připomínka
   tips:
     get_started_here: Poznej Loomio ve 4 snadných krocích
     youve_completed_all_the_steps: "\U0001F389 Všechny kroky máš hotové!"
@@ -425,6 +413,7 @@ cs:
       align: Zarovnat
       customize: Přizpůsobit
       undo: Vrátit
+      dismiss: Zavrhnout
     formatting_help:
       label: Formátování
       title: Nauč se formátovat text pomocí Markdownu
@@ -940,6 +929,7 @@ cs:
       group_mentioned: "%{actor} zmiňuje skupinu v: %{title}"
       user_reminded: "%{actor} ti připomíná hlasování v: %{title}"
       new_moderator: "%{actor} ti uděluje roli moderátora v %{title}"
+      task_due: 'Připomínka kontrolního seznamu: %{title}'
     with_title:
       unknown_sender: Zkontroluj prosím e-mail od neznámého odesílatele
       comment_replied_to: "%{actor} ti odpovídá v: %{title}"
@@ -982,6 +972,7 @@ cs:
       group_mentioned: "%{actor} zmiňuje skupinu v: %{title}"
       user_reminded: "%{actor} ti připomíná hlasování v: %{title}"
       new_moderator: "%{actor} ti uděluje roli moderátora v %{title}"
+      task_due: 'Termín položky kontrolního seznamu v: %{title}'
     without_title:
       unknown_sender: Zkontroluj prosím e-mail od neznámého odesílatele
       discussion_announced: "%{actor} tě zve do diskuse"
@@ -1021,6 +1012,7 @@ cs:
       user_mentioned: "%{actor} tě zmiňuje"
       group_mentioned: "%{actor} zmiňuje skupinu"
       user_reminded: "%{actor} ti připomíná hlasování"
+      task_due: Termín položky kontrolního seznamu
     hints:
       poll_closing_soon: Teď je vhodná chvíle hlasovat, změnit názor nebo povzbudit ostatní k účasti.
       poll_closing_soon_author: Můžeš ostatním připomenout hlasování nebo prodloužit lhůtu.
@@ -1370,7 +1362,6 @@ cs:
     bullet_list: Seznam
     number_list: Číslovaný seznam
     check_list: Zaškrtávací seznam
-    task_list: Seznam úkolů
     reset: Obnovit
     text_color: Barva textu
     background_color: Barva pozadí
@@ -1390,6 +1381,7 @@ cs:
     edit_markdown: Upravit Markdown
     markdown_confirm: Při převodu obsahu z wysiwyg do markdownu se může část formátování ztratit.
     upload_failed: Nahrávání se nezdařilo
+    task_list: Seznam úkolů
   bookmarks:
     bookmarks: Záložky
     saved: Záložka uložena
@@ -1554,13 +1546,13 @@ cs:
     people: Lidé
     recently_online: Nedávno online
     recently_online_count: "{count} nedávno online"
-    your_tasks: Tvé úkoly
     tasks_todo_count: "{count} k vyřízení"
     bookmarks_saved_count: "{count} uložených"
     search_people: Hledat lidi
     direct_thread: Přímé vlákno
     view_profile: Zobrazit profil
     no_people_found: Nikdo nenalezen
+    your_tasks: Tvé seznamy úkolů
   group_cards:
     this_group_only: Jen tato skupina
     my_subgroups: Moje podskupiny
@@ -1614,9 +1606,9 @@ cs:
     privacy_description: Urči, kdo skupinu uvidí a jak se lidé mohou připojit
     permissions_description: Vyber, co mohou v této skupině dělat členové a správci
     features: Funkce
-    features_description: Zapni nebo vypni volitelné funkce skupiny, jako je Kalendář a Úkoly
     calendar_feature_description: Zobraz skupinový kalendář a externí kalendářové zdroje
-    tasks_feature_description: Zobraz záložku úkolů pro sledování bodů k vyřízení
+    features_description: Zapni nebo vypni volitelné funkce skupiny, jako je Kalendář a Seznamy úkolů
+    tasks_feature_description: Zobrazit kartu seznamů úkolů skupiny pro sledování položek
   user_settings_page:
     profile_and_preferences: Profil a předvolby
     security_and_accounts: Zabezpečení a účty
@@ -1730,6 +1722,10 @@ cs:
       leave_group: Opustit skupinu
       deactivate_group: Deaktivovat skupinu
       subscription_status: Stav předplatného
+      export_data_as_xlsx: Exportovat všechna data skupiny jako XLSX
+      export_data_as_csv_zip: Exportovat všechna data skupiny jako CSV (zip)
+      export_members_as_csv: Exportovat členy jako CSV
+      export_polls_as_csv: Exportovat ankety jako CSV
     volume:
       loud: Posílat e-mail při každé aktivitě.
       loud_aria_description: Oznámení pro tuto skupinu máš nastavená na Vše. Při každé aktivitě dostaneš e-mail.
@@ -1753,6 +1749,17 @@ cs:
     as_csv: Otevřít v tabulkovém editoru
     as_html: Otevřít v prohlížeči
     as_json: Hostovat tuto skupinu na vlastním serveru
+    members_csv: Zkontrolovat členy skupiny v tabulce
+    members_csv_description: Pošle e-mailem jeden soubor CSV se jmény členů, e-maily, rolemi, funkcemi, stavem delegáta a vahami hlasů
+    polls_csv: Projít ankety a rozhodnutí v tabulce
+    polls_csv_description: Pošle e-mailem jeden soubor CSV s přehledem anket, počty účastníků, nastaveními, závěry a odkazy
+    as_xlsx: Otevřít všechna data skupiny v jednom tabulkovém sešitu
+    as_xlsx_description: Pošle e-mailem jeden sešit XLSX (.xlsx) s jedním listem pro každou tabulku (skupiny, členství, diskuse, komentáře, ankety, postoje a závěry)
+    as_csv_zip: Otevřít všechna data skupiny jako samostatné soubory CSV
+    as_csv_zip_description: Pošle e-mailem soubor zip s jedním CSV pro každou tabulku bez omezení délky buněk v tabulkovém editoru
+    as_html_description: Pošle e-mailem čitelný HTML archiv diskusí a anket tvé skupiny
+    as_json_description: Pošle e-mailem zálohu ve formátu JSON pro přesun tvé skupiny na jiný server Loomio
+    manual_link_suffix: o exportu dat v uživatelské příručce
   description_card:
     title: Popis skupiny
     placeholder: Správci skupiny tu mohou popsat její účel, aby všichni věděli, proč tu jsou.
@@ -2626,6 +2633,8 @@ cs:
     too_long: Příliš dlouhé
     edit_warning: Úpravy doporučujeme jen pro drobné změny nebo opravy překlepů. Pro větší změny uzavři %{pollType} a zahaj nové hlasování.
     no_voting: Jen pro diskusi, hlasování vypnuto
+    export_xlsx: Exportovat výsledky (XLSX)
+    export_csv: Exportovat výsledky (CSV)
   poll_common_attachment_form:
     label: Přílohy
   poll_common_add_option:

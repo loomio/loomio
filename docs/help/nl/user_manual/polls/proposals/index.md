@@ -1,18 +1,18 @@
 ---
 title: Voorstellen
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 887a7f504b2f2b2e
-  choose-a-proposal-template: ab09e454c765506b
+  choose-a-proposal-template: be011b038a18e5c2
   other-proposal-templates: d02ab29738d5f3d5
   proposal-records: 563f68f54fa39d2f
 title_source: 834cfc1ee23734e1
@@ -38,7 +38,7 @@ Dit onderdeel helpt je de standaardsjablonen voor voorstellen in Loomio te kieze
 | [Consent](consent/) | Kunnen we dit veilig proberen, of is er een zwaarwegend bezwaar? | De groep besluiten neemt op basis van consent |
 | [Consensus](consensus/) | Wat is jouw standpunt over dit voorstel? | De groep naar gezamenlijke instemming zoekt |
 
-![](proposal_templates_list.png)
+![Keuzemenu voor voorstelsjablonen met Gevoelscheck, Advies, Consent en Consensus](proposal_templates_list.png)
 
 Kies het sjabloon waarvan de antwoordopties passen bij de vraag die je beantwoord wilt hebben. Elke sjabloonpagina legt uit wanneer je het kunt gebruiken, hoe je het instelt en hoe het stemformulier en het resultaat werken.
 

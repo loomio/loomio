@@ -2,27 +2,27 @@
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: 6acb55d0f4baea6e
   when-to-use-score: 0ef9106360ad7904
-  example-score-possible-trial-locations: d6bcd3f3903adf8f
-  set-up-the-poll: 446898954538a836
-  vote: a05289872f8d9c9e
-  read-the-results: 9584d88c5daebbbf
-  share-an-outcome: ff842adb647bdd48
+  example-score-possible-trial-locations: 025e93ad4a0d1bec
+  set-up-the-poll: 341ad3917dceb610
+  vote: dc54fa3e705805c2
+  read-the-results: 1c418274e53a824c
+  share-an-outcome: e63a0c0b7cf21e8e
 title: Puntua
 title_source: 38e5a46cbc5ad328
 title_generated: c4d23a4d1ee37cb4
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ Defineix què signifiquen el valor mínim i el màxim de l’escala perquè toth
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## Exemple: puntua possibles ubicacions per a una prova pilot
+## Exemple: puntua seus per a una regata
 
-Oatmilk Cooperative està triant ubicacions per a una prova pilot d’ampolles retornables. Demana als membres que puntuïn quatre ubicacions del 0 (**inadequada**) al 10 (**ideal**), tenint en compte l’accés dels clients, la capacitat del personal, l’emmagatzematge i el transport per a la recollida.
+All Hands Sailing Club està triant una seu amfitriona per a la Spring Inter-Club Regatta. Demana als membres que puntuïn quatre seus del 0 (**inadequada**) al 10 (**ideal**), tenint en compte la protecció contra el vent, la capacitat de la rampa de botadura, l’aparcament per a remolcs i l’accés per al públic.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Oatmilk Cooperative està triant ubicacions per a una prova pilot d’ampolles r
 
 Planteja una pregunta que s’apliqui de la mateixa manera a totes les opcions. Afegeix els elements que cal avaluar, estableix la **Puntuació mínima** i la **Puntuació màxima**, i explica els extrems de l’escala als detalls. Pots afegir una explicació del significat de cada opció per aclarir l’abast de cada element.
 
-![](form.png)
+![El formulari de l’enquesta de puntuació que mostra quatre seus i l’interval de puntuació mínima i màxima](form.png)
 
 Tria una escala que els participants puguin aplicar de manera coherent. Una escala de 0–5 és ràpida de fer servir; una escala de 0–10 permet fer distincions més precises. Fes servir l’escala més curta que s’ajusti a la teva pregunta: un interval més ampli no sempre dona millors resultats.
 
@@ -67,9 +67,9 @@ Pots fer servir la votació anònima o mostrar les opcions en ordre aleatori per
 
 ## Vota
 
-Els participants mouen un control lliscant per puntuar cada opció. En aquest exemple, el votant dona un 8 a la cafeteria de l’estació central, un 6 al mercat de la riba, un 7 a la zona de restauració de la universitat i un 5 a les oficines del port.
+Els participants mouen un control lliscant per puntuar cada opció. En aquest exemple, el votant dona un 9 a **Sheltered Inner Bay**, un 7 a **Outer Harbour Course**, un 8 a **East Point Marina** i un 5 a **South Cove Beach**.
 
-![](voting.png)
+![Puntuant quatre seus de regata amb controls lliscants i afegint un motiu del vot](voting.png)
 
 El motiu del vot explica com el votant ha fet servir l’escala. Això ajuda el grup a distingir si una puntuació baixa reflecteix una preocupació real o una manca d’informació.
 
@@ -83,9 +83,9 @@ Per a cada opció, els resultats mostren:
 - **Significar**: la puntuació mitjana; i
 - **Votants**: quantes persones han puntuat l’opció.
 
-![](results.png)
+![Resultats de l’enquesta de puntuació que mostren la puntuació total, la puntuació mitjana i el nombre de votants de cada seu](results.png)
 
-En aquest exemple, la **cafeteria de l’estació central** té la mitjana més alta, de 7,5. Les **oficines del port** tenen la mitjana més baixa, de 5,25, mentre que el mercat de la riba i la zona de restauració de la universitat empaten amb un 7. Quatre de les cinc persones convidades han votat, de manera que encara falta una resposta.
+En aquest exemple, **Sheltered Inner Bay** té la mitjana més alta, de 8,5, seguida de **Outer Harbour Course** amb 7,5 i **East Point Marina** amb 7, mentre que **South Cove Beach** té la mitjana més baixa, de 5,25.
 
 Compara les mitjanes només quan les opcions tinguin un nombre semblant de votants. Llegeix els motius dels vots abans de considerar significativa una diferència petita.
 
@@ -94,5 +94,3 @@ Compara les mitjanes només quan les opcions tinguin un nombre semblant de votan
 ## Comparteix una conclusió
 
 Quan es tanqui l’enquesta, comparteix una conclusió. Explica quina acció es prendrà a partir de les puntuacions i com es resolen els possibles empats. Consulta [Comparteix una conclusió](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) per saber com funcionen les conclusions.
-
-![Una conclusió que tria la ubicació amb la puntuació mitjana més alta](outcome.png)

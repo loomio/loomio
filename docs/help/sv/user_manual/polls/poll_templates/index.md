@@ -2,38 +2,38 @@
 sections:
   introduction: 6faf3959a24d633a
   create-a-poll-template: 0fafc6275b6c9153
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  edit-a-default-template: 6f1e7050d20ed373
-  configure-the-template: 5fdb36299dd771b8
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  edit-a-default-template: 1b5ee9581264bcc9
+  configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
+  manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
   introduction: 1ad35017129150de
   create-a-poll-template: 0f45a7ad047a2629
-  save-a-poll-as-a-template: 62bdb73153283393
-  start-a-new-template: 5fd1d1eaa79265a4
-  edit-a-default-template: 2c02574edbeb10fa
-  configure-the-template: c2f2e531aeaed89f
+  save-a-poll-as-a-template: 21984df152c35d30
+  start-a-new-template: d244c94e7d5412ea
+  edit-a-default-template: 31ab2487b01f799b
+  configure-the-template: d2289e2fc2da2dd1
   template-title-subtitle-and-help: 81d9f92e9c3d2111
   voting-method: c107bbee95a5a73f
   example-title-details-and-tags: 11df059e8583597d
-  response-options: 2ce2a199db985e1a
+  response-options: 6ed4863f36fe86b0
   duration-and-settings: a493966389dc2f6a
-  manage-the-template-list: a72bbc2ca1334a43
+  manage-the-template-list: e13999bd19011f62
   who-can-manage-templates: 12ac8de6d7c31643
 title: Omröstningsmallar
 title_source: 114cca246e357304
 title_generated: 31e8655901d220f4
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -59,8 +59,6 @@ Mallen fyller i en introduktion, exempelinnehåll, alternativ och inställningar
 
 För att återanvända ett befintligt förslag eller en befintlig omröstning öppnar du dess åtgärdsmeny och väljer **Spara som mall**.
 
-![Ett förslag med åtgärdsmenyn öppen och Spara som mall markerat](save_as_template.png)
-
 Omröstningsdatum, väljare, röster, resultat och omröstningens slutsats sparas inte i mallen.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ Omröstningsdatum, väljare, röster, resultat och omröstningens slutsats spara
 
 Öppna mallistan och välj **Ny mall**. Börja med ett exempel eller en tom mall och välj sedan gruppen som ska använda den.
 
-![](proposal_template_setting.png)
+![Listan över omröstningsmallar med knappen Ny mall markerad](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ Omröstningsdatum, väljare, röster, resultat och omröstningens slutsats spara
 
 För att anpassa en standardmall som **Samtycke** öppnar du dess åtgärdsmeny och väljer **Redigera mall**. Det här alternativet är tillgängligt för gruppadmin. När du sparar skapas en anpassad mall för din grupp och standardversionen döljs i gruppens mallista.
 
-![Standardmallen Samtycke med åtgärden Redigera mall synlig](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Mallinställningar
 
 Ge mallen ett namn och en underrubrik som beskriver när den ska användas. Anpassa övriga fält så att mallen är redo att återanvändas och välj sedan **Spara mall**. Mallen visas då när någon startar ett nytt förslag eller en ny omröstning.
 
-[![Hela mallformuläret för samtyckesprocessen Ändring av policy](poll_template_new.png)](poll_template_new.png)
+![Formuläret för omröstningsmallen Regatta funding motion med titel, underrubrik, hjälptext och röstningsmetod](poll_template_new.png)
 
 För fristående omröstningar innebär **Bara admin kan lägga till bilagor** att endast trådadmin och gruppadmin kan lägga till nya filer och infogade bilder, även i röstsvar och svar. Omröstningar i en befintlig tråd följer trådens inställning för bilagor. Ändringar i en mall påverkar bara framtida omröstningar.
 
@@ -128,8 +124,6 @@ Metoder som Förslag och Val låter dig ställa in svarsalternativ. Välj pennik
 - **Menande**: vad valet av alternativet uttrycker; och
 - **Orsaksfråga**: frågan som visas när någon förklarar sin röst.
 
-![](poll_type_edit_option.png)
-
 Definiera alternativen så att deltagarna kan skilja dem åt utan att gissa. Betydelserna ska stämma överens med de beslutsregler som din grupp faktiskt använder.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ Använd åtgärdsmenyn bredvid en mall för att:
 - **Dölj** den för personer som startar omröstningar; eller
 - **Radera** en anpassad mall som inte längre behövs.
 
-![Gruppens mallista med åtgärdsmenyn öppen för samtyckesprocessen Ändring av policy](template_manage.png)
+![Gruppens mallista med åtgärdsmenyn öppen för Regatta funding motion](template_manage.png)
 
 Välj **Visa dolda mallar** för att granska eller återställa dolda mallar. Du kan dölja eller anpassa standardmallar för din grupp, men du kan inte radera dem.
 

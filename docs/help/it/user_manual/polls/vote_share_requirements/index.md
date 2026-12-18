@@ -1,20 +1,20 @@
 ---
 title: Requisiti di quota di voto
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: fdb098d04b7a9689
-  eligible-voters-and-votes-cast: d17997a6a8c510a0
+  introduction: faf4b0923d9fd93a
+  eligible-voters-and-votes-cast: 0454eed32bdc193b
   different-vote-share-requirements: cb76971b875f9388
-  detailed-example: 1822463b9116abc6
+  detailed-example: 8ef22f18704da712
 title_source: a654891ca817844e
 title_generated: d852e35efaa49f9a
 ---
@@ -29,15 +29,11 @@ Puoi combinare i requisiti di quota di voto con un [quorum](/en/user_manual/poll
 
 Nel modulo della proposta, seleziona l'icona di modifica accanto a un'opzione.
 
-![L'icona di modifica accanto all'opzione Accordo](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Elettori aventi diritto e voti espressi
 
 La percentuale può essere calcolata sui **Voti espressi** o sugli **Elettori aventi diritto**.
-
-![Scelta tra voti espressi ed elettori aventi diritto come base per un requisito di quota di voto](./eligible-vs-cast.png)
 
 **Elettori aventi diritto** indica tutte le persone che possono votare sulla proposta. **Voti espressi** indica solo i voti che sono stati inviati.
 
@@ -67,16 +63,16 @@ Puoi anche aggiungere requisiti a un [modello di sondaggio](/en/user_manual/poll
 
 ## Esempio dettagliato
 
-La cooperativa Oatmilk sta decidendo se avviare una sperimentazione di sei settimane con bottiglie a rendere. Cinque persone hanno diritto di voto.
+All Hands Sailing Club sta votando una mozione statutaria per fissare la quota associativa annuale 2026–27 a 165 $ (tariffa standard) e 75 $ (studenti e tariffa agevolata). Cinque membri del comitato hanno diritto di voto.
 
-Il processo della cooperativa richiede che almeno il 75 percento degli elettori aventi diritto esprima accordo. Jamie modifica l'opzione **Favorevole** della proposta, attiva il relativo requisito di quota di voto e lo imposta su **Almeno il 75% degli Elettori aventi diritto**.
+Lo statuto del club richiede che almeno il 75 percento degli elettori aventi diritto esprima accordo. Ryan modifica l'opzione **Favorevole** della proposta, attiva il relativo requisito di quota di voto e lo imposta su **Almeno il 75% degli Elettori aventi diritto**.
 
-![L'opzione Accordo con un requisito di almeno il 75 percento degli elettori aventi diritto](./agree-vote-option.png)
+![L'opzione Accordo con un requisito di almeno il 75 percento degli elettori aventi diritto, con il selettore tra Elettori aventi diritto e Voti espressi](./agree-vote-option.png)
 
-Jamie imposta anche un quorum del 60 percento. Jamie e Samira votano Accordo. Tutti i voti inviati sostengono la proposta, ma rappresentano solo il 40 percento degli elettori aventi diritto, quindi nessuno dei due requisiti è soddisfatto.
+Ryan imposta anche un quorum del 60 percento. Ryan e Jo votano Accordo. Tutti i voti inviati sostengono la proposta, ma rappresentano solo il 40 percento degli elettori aventi diritto, quindi nessuno dei due requisiti è soddisfatto.
 
 ![Due persone su cinque hanno votato Accordo e nessuno dei due requisiti è soddisfatto](./first-vote-breakdown.png)
 
-Alex e Morgan votano poi Accordo, mentre Taylor vota Disaccordo. Tutte e cinque le persone hanno votato, raggiungendo il quorum, e quattro elettori aventi diritto su cinque hanno espresso accordo. L'accordo dell'80 percento supera il requisito di quota di voto del 75 percento, quindi entrambi i requisiti mostrano un segno di spunta verde.
+Hannah e Tessa votano poi Accordo, mentre Liam vota Disaccordo. Tutte e cinque le persone hanno votato, raggiungendo il quorum, e quattro elettori aventi diritto su cinque hanno espresso accordo. L'accordo dell'80 percento supera il requisito di quota di voto del 75 percento, quindi entrambi i requisiti mostrano un segno di spunta verde.
 
 ![Tutte e cinque le persone hanno votato ed entrambi i requisiti sono soddisfatti](./final-vote-breakdown.png)

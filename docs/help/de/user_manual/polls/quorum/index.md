@@ -1,16 +1,16 @@
 ---
 title: Quorum
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 885a154beca10592
-  example-scenario: 2c4be2012a2bcba4
+  introduction: 1fbd8870fffa4778
+  example-scenario: 3d9a26fb11dffb60
 generated:
-  introduction: e503073f27c13e5c
-  example-scenario: cc0defbb0decd280
+  introduction: 29de4ca9b9bec3f5
+  example-scenario: 7b5d2c46d35ffdbc
 title_source: 18ed8b6c5ab90343
 title_generated: 18ed8b6c5ab90343
 ---
@@ -21,7 +21,7 @@ title_generated: 18ed8b6c5ab90343
 
 Ein Quorum ist der Mindestprozentsatz der stimmberechtigten Abstimmenden, die teilnehmen müssen, damit eine Abstimmung gültig ist. Nutze es, wenn dein Entscheidungsverfahren eine Mindestbeteiligung erfordert.
 
-Bei einer [gewichteten Abstimmung](/en/user_manual/polls/weighted_voting) berücksichtigt das Quorum die Stimmgewichte. Zum Beispiel hat Jamie das Stimmgewicht `2`, Samira das Stimmgewicht `1` und Alex das Stimmgewicht `1`. Wenn nur Jamie abstimmt, ist die Hälfte des stimmberechtigten Stimmgewichts vertreten. Wenn auch Samira abstimmt, erreicht die Beteiligung 75 Prozent und erfüllt damit ein Quorum von 60 Prozent.
+Bei einer [gewichteten Abstimmung](/en/user_manual/polls/weighted_voting) berücksichtigt das Quorum die Stimmgewichte. Zum Beispiel hat Mateo das Stimmgewicht `2`, Ryan das Stimmgewicht `1` und Jo das Stimmgewicht `1`. Wenn nur Mateo abstimmt, ist die Hälfte des stimmberechtigten Stimmgewichts vertreten. Wenn auch Ryan abstimmt, erreicht die Beteiligung 75 Prozent und erfüllt damit ein Quorum von 60 Prozent.
 
 Öffne beim Erstellen einer Abstimmung **Weitere Einstellungen** und gib unter **Quorum** den erforderlichen Prozentsatz ein. Lass das Feld leer, wenn kein Quorum erforderlich ist.
 
@@ -35,22 +35,14 @@ Wenn eine Abstimmung endet, ohne das Quorum zu erreichen, zeigt Loomio an, dass 
 
 ## Beispielszenario
 
-Die Oatmilk Cooperative diskutiert einen sechswöchigen Test mit Mehrwegflaschen und muss das Budget für den Test genehmigen.
+Der All Hands Sailing Club stimmt über 2.800 $ aus der Club-Regatta-Rücklage für die Regional Coastal Championships ab.
 
-Jamie wählt **Jetzt abstimmen**, wählt eine Vorschlagsvorlage aus und füllt Titel, Details, Optionen, Dauer und Einstellungen für Abstimmende aus.
+Mateo wählt **Jetzt abstimmen**, wählt eine Vorschlagsvorlage aus, füllt Titel, Details, Optionen und Dauer aus und beschränkt die Stimmabgabe auf die fünf Ausschussmitglieder, die für die Regatta-Finanzierung zuständig sind. Da der Club für Ausgaben aus der Rücklage eine Beteiligung von 60 Prozent verlangt, trägt Mateo unter **Weitere Einstellungen** bei **Quorum** den Wert **60** ein und startet den Vorschlag.
 
-![Titel, Details, Optionen, Dauer und Einstellungen für Abstimmende des Vorschlags](proposal-options.png)
-
-Jamie beschränkt die Stimmabgabe auf die fünf Personen, die für das Budget des Tests verantwortlich sind. Da die Genossenschaft für wichtige Entscheidungen eine Beteiligung von 60 Prozent verlangt, trägt Jamie unter **Quorum** den Wert **60** ein und startet den Vorschlag.
-
-Bevor jemand abstimmt, zeigt die Ergebnisanzeige, dass das Quorum noch nicht erreicht ist.
-
-![Noch keine Stimmen abgegeben und das Quorum von 60 Prozent noch nicht erreicht](pie-chart-0.png)
-
-Jamie stimmt zu und Samira widerspricht. Das Diagramm wird aktualisiert, aber zwei von fünf stimmberechtigten Abstimmenden entsprechen nur einer Beteiligung von 40 Prozent. Das Quorum ist daher noch nicht erreicht.
+Mateo und Ryan stimmen zu. Das Diagramm wird aktualisiert, aber zwei von fünf stimmberechtigten Abstimmenden entsprechen nur einer Beteiligung von 40 Prozent. Das Quorum ist daher noch nicht erreicht.
 
 ![Zwei von fünf Stimmen abgegeben und das Quorum noch nicht erreicht](pie-chart-40.png)
 
-Alex stimmt ebenfalls zu. Drei von fünf stimmberechtigten Abstimmenden haben teilgenommen. Damit ist das Quorum von 60 Prozent erreicht. Die Anforderung wird nun mit einem grünen Häkchen angezeigt. Jamie kann die Abstimmung vorzeitig beenden oder auf die übrigen Abstimmenden warten.
+Jo stimmt anschließend zu. Drei von fünf stimmberechtigten Abstimmenden haben teilgenommen. Damit ist das Quorum von 60 Prozent erreicht. Die Anforderung wird nun mit einem grünen Häkchen angezeigt. Mateo kann die Abstimmung vorzeitig beenden oder auf die übrigen Abstimmenden warten.
 
 ![Drei von fünf Stimmen abgegeben und das Quorum von 60 Prozent erreicht](pie-chart-60.png)

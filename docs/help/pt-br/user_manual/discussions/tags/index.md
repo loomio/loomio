@@ -1,26 +1,26 @@
 ---
 title: Tags de categoria
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 0b467964702ed2e8
-  apply-tags: 1e78c439f57bfcb0
-  create-tags: fa79bd5cb647d506
-  edit-tags: f72245cad3e240cb
-  edit-tag-in-thread-or-poll: 4893f3b614fe93a9
+  introduction: 47f519c084e65969
+  apply-tags: c15b3561260c0745
+  create-tags: e4fe6e1416299eb3
+  edit-tags: aa43a388cbc910b0
+  edit-tag-in-thread-or-poll: 7fd99b9c8861b696
   template-tags: ee496375e1c3a263
   tag-contributions: bdfd4a5853fb37cb
   find-tagged-contributions: f1b54c149c4c6489
@@ -41,7 +41,7 @@ As tags pertencem a toda a organização. Uma tag criada em um grupo principal �
 
 Em **Todos os grupos** ou na página de um grupo, selecione **Tags** acima da lista de conversas, enquetes ou tarefas e escolha uma tag para mostrar itens com essa tag. Digite no campo de filtro para pesquisar em uma lista longa.
 
-![](tags_view.png)
+![Menu de filtro Tags do grupo mostrando as tags do All Hands Sailing Club e Editar tags](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -49,11 +49,7 @@ Em **Todos os grupos** ou na página de um grupo, selecione **Tags** acima da li
 
 Você pode aplicar tags às suas próprias discussões, enquetes, conclusões e comentários. Admins de grupo, admins de conversa e pessoas com permissão para editar o contexto da discussão podem aplicar tags a qualquer item em uma conversa desbloqueada. Em conversas diretas, todos os participantes podem aplicar tags a qualquer item.
 
-Ao iniciar uma conversa ou enquete, selecione o campo **Tags** e escolha uma ou mais tags.
-
-![](tags_add_new.png)
-
-Comece a digitar para filtrar a lista. Selecione uma tag novamente ou selecione **×** na tag para removê-la.
+Ao iniciar uma conversa ou enquete, selecione o campo **Tags** e escolha uma ou mais tags. Comece a digitar para filtrar a lista. Selecione uma tag novamente ou selecione **×** na tag para removê-la.
 
 <!-- translation-section: create-tags -->
 
@@ -67,11 +63,9 @@ Quem pode criar tags depende das funções e permissões no grupo:
 
 Para criar uma tag ao iniciar uma conversa ou enquete, digite seu nome no campo **Tags** e pressione Enter.
 
-![criar nova tag](tags_create_new.png)
+![Adicionando uma tag do clube e digitando uma nova tag Boatyard no campo Tags](tags_create_new.png)
 
-![nova tag criada](tags_created_new.png)
-
-Use nomes curtos e reconhecíveis, como Finanças, Governança, Embalagens ou Parcerias com cafeterias.
+Use nomes curtos e reconhecíveis, como Finanças, Governança, Regatas ou Frota do clube.
 
 <!-- translation-section: template-tags -->
 
@@ -92,21 +86,13 @@ Somente admins do grupo principal podem renomear, alterar as cores, mesclar ou d
 
 Na página do grupo, abra **Tags** e selecione **Editar tags**, ou abra **Configurações** e selecione **Categorização por tags**.
 
-![editar tags de categoria](tags_edit_new.png)
+Selecione o ícone de lápis ao lado de uma tag para alterar o nome ou escolher uma cor e selecione **Salvar**.
 
-Selecione o ícone de lápis ao lado de uma tag para editá-la.
-
-![editar tags de categoria](tags_edit_new_pencil.png)
-
-Altere o nome da tag ou escolha uma cor e selecione **Salvar**.
-
-![editar cor da tag](tags_edit_name.png)
+![Modal de gerenciamento de tags de categoria editando o nome e a cor de uma tag](tags_edit_name.png)
 
 Para mesclar uma tag com outra, selecione o ícone de mesclagem ao lado dela e escolha a tag que deseja manter. Todos os itens com a tag antiga passam a usar a tag escolhida.
 
 Para deletar uma tag, selecione **Deletar** (ou o ícone de lixeira). Isso remove a tag de todas as discussões, enquetes, conclusões e comentários da organização.
-
-![deletar tag](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -118,7 +104,7 @@ Selecione tags para adicioná-las ou removê-las. As alterações são salvas im
 
 O seletor lista as tags usadas no grupo atual, as tags da organização que não estão em uso e as tags selecionadas para o item. Em uma organização com vários grupos, selecione **Mostre tags de outros grupos** para incluir tags usadas apenas em outros grupos ou **Mostrar etiquetas usadas neste grupo** para restringir a lista novamente.
 
-![editar tags na conversa](tags_thread_edit.png)
+![Seletor de tags embutido aberto no cabeçalho de uma conversa](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

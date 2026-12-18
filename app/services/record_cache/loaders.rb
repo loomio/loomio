@@ -170,7 +170,6 @@ module RecordCache::Loaders
 
   class Task < RecordCache::Loader
     def load
-      cache.user_ids.concat(records.filter_map(&:author_id))
       ActiveRecord::Associations::Preloader.new(
         records: records, associations: [:record, :tasks_users]
       ).call

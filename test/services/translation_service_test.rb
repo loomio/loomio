@@ -246,4 +246,11 @@ class TranslationServiceTest < ActiveSupport::TestCase
 
     assert_equal "LOOMIO_VERTEXAI_LOCATION must be set when using Vertex AI credentials", error.message
   end
+
+  test "maps Norwegian Bokmal (nb) and Nynorsk (nn) to Google Translate code no" do
+    assert_equal "no", TranslationService.locale_for_google("nb")
+    assert_equal "no", TranslationService.locale_for_google("nb-NO")
+    assert_equal "no", TranslationService.locale_for_google("nn")
+    assert TranslationService.supported_locale?("nb")
+  end
 end

@@ -1,38 +1,38 @@
 ---
 title: Каментарыі
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
   introduction: '09065cd966dd759c'
-  reading-comments: 2804dad52c91aca3
-  writing-a-comment: bb5c73b74d132614
-  mentioning-people: 9bb2c97436dfdb2b
-  replying-to-a-comment: 94881aeeea2dd484
-  reactions: a8452bef7d012db9
-  translating-comments: 01aa349a9089f52d
+  reading-comments: b288b3fb2d19b2d2
+  writing-a-comment: eac8ea03d6515923
+  mentioning-people: d47074ce21ff4550
+  replying-to-a-comment: '070597566fa89200'
+  reactions: a1d930e5b4dccd60
+  translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: 32582adec1903fef
-  copy-a-comment-link: 84cd4cdaa9ab0c84
-  view-notification-history: 36aa5fdd35851ea4
-  discard-restore-or-delete-a-comment: 751207a4a9e0f998
+  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  copy-a-comment-link: c9fb6b917e5bc5ba
+  view-notification-history: '04280888177283ca'
+  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
 generated:
   introduction: eb096c279497c189
-  reading-comments: 961d58fe79d0a18a
-  writing-a-comment: 6326e52c1029533a
-  mentioning-people: 8d79b113337a3322
-  replying-to-a-comment: 58ac500b7507130e
-  reactions: '09e45e681d06cf0b'
-  translating-comments: 2393ca7aaf466a9e
+  reading-comments: 4a69fe6ef3e84a06
+  writing-a-comment: 0ef655f869a8bebf
+  mentioning-people: dc5a2c00701acba2
+  replying-to-a-comment: 636cce7020e595b0
+  reactions: ad3e5d3bd3794739
+  translating-comments: fdff0ff42f02c261
   comment-actions: 499556f95102efea
   add-a-comment-to-jump-to: 71315479dda230f9
-  edit-a-comment-and-view-changes: 9be2008b06328214
-  copy-a-comment-link: 0e25e8ba8460c847
-  view-notification-history: 20724624b0a5d3e2
-  discard-restore-or-delete-a-comment: 4d750e8d8bda0f48
+  edit-a-comment-and-view-changes: 1750868ad0ee3d0e
+  copy-a-comment-link: 45b8549fd4d1de8a
+  view-notification-history: 36ad6afeb36b24a7
+  discard-restore-or-delete-a-comment: e891287ecca89ab0
 title_source: 355f79f29d7d3c2d
 title_generated: 679e02dd9f48539b
 ---
@@ -51,7 +51,7 @@ title_generated: 679e02dd9f48539b
 
 Непрачытаныя каментарыі маюць сінюю пазнаку **новы** побач з часам публікацыі.
 
-![](../using_discussions/thread_unread_comments.png)
+![Непрачытаныя каментарыі з сіняй пазнакай «новы» ў тэме клуба](../using_discussions/thread_unread_comments.png)
 
 <!-- translation-section: writing-a-comment -->
 
@@ -61,23 +61,15 @@ title_generated: 679e02dd9f48539b
 
 Выберыце **Апублікаваць каментарый**, каб апублікаваць яго.
 
-![](../using_discussions/comment.png)
-
 Пры напісанні каментарыяў даступныя ўсе інструменты з раздзела [Фарматаванне тэксту і далучэнне файлаў](/en/user_manual/discussions/formatting/).
 
 <!-- translation-section: mentioning-people -->
 
 ## Згадванне людзей
 
-Увядзіце **@**, пачніце ўводзіць імя чалавека і выберыце патрэбнага чалавека са спіса. Згадка адразу дасылае апавяшчэнне гэтаму чалавеку, каб прыцягнуць увагу або папрасіць адказаць.
+Увядзіце **@**, пачніце ўводзіць імя чалавека або назву групы і выберыце патрэбны варыянт са спіса. Згадка адразу дасылае апавяшчэнне гэтаму чалавеку, каб прыцягнуць увагу або папрасіць адказаць; згадка групы апавяшчае ўсіх у групе.
 
-![Згадка Саміры Патэл у каментарыі](../notifying_people/comment_mention.png)
-
-Каб апавясціць усіх у групе, увядзіце **@**, пачніце ўводзіць назву групы і выберыце яе са спіса.
-
-![Пошук Oatmilk Cooperative пры згадванні групы](../notifying_people/mentioning_group_1.png)
-
-![Oatmilk Cooperative выбрана для згадкі групы](../notifying_people/mentioning_group_2.png)
+![Поле напісання каментарыя са згадкай удзельніка і адкрытым меню аўтазапаўнення для згадкі групы](../notifying_people/comment_mention.png)
 
 Згадка чалавека не дае доступу да тэмы. Выкарыстайце **Запрасіць людзей** на бакавой панэлі тэмы, калі згаданыя людзі яшчэ не ўдзельнічаюць у тэме.
 
@@ -89,7 +81,7 @@ title_generated: 679e02dd9f48539b
 
 Выберыце **Адказаць** пад каментарыем, каб адказаць на яго. Loomio аўтаматычна дадае ў адказ @згадку тых, хто напісалі каментарый, каб апавясціць іх, калі вы апублікуеце адказ. Выдаліце згадку, калі не хочаце дасылаць ім апавяшчэнне.
 
-![](../using_discussions/comment_reply.png)
+![Убудаваная форма адказу пад каментарыем з аўтаматычна дададзенай згадкай аўтарства](../using_discussions/comment_reply.png)
 
 Вы таксама можаце адказаць на ўласны каментарый, каб размясціць дапаўненне пад ім.
 
@@ -101,19 +93,15 @@ title_generated: 679e02dd9f48539b
 
 Выберыце значок са смайлікам, каб пакінуць рэакцыю з дапамогай эмодзі. Рэакцыі апавяшчаюць тых, хто напісалі каментарый, у Loomio без адпраўкі электроннага ліста.
 
-![](../using_discussions/reaction.png)
+![Адкрытае меню выбару рэакцыі эмодзі на каментарый](../using_discussions/reaction.png)
 
 <!-- translation-section: translating-comments -->
 
 ## Пераклад каментарыяў
 
-Калі каментарый напісаны на мове, адрознай ад вашай, пад ім з'яўляецца кнопка **Перакласці**.
+Калі каментарый напісаны на мове, адрознай ад вашай, пад ім з'яўляецца кнопка **Перакласці**. Выберыце **Перакласці**, каб прачытаць каментарый на вашай мове, або выберыце **Арыгінал**, каб вярнуцца назад.
 
-![](../using_discussions/comment_translate.png)
-
-Выберыце **Перакласці**, каб прачытаць каментарый на вашай мове.
-
-![](../using_discussions/comment_translated.png)
+![Перакладзены каментарый з бачнай кнопкай «Арыгінал»](../using_discussions/comment_translated.png)
 
 <!-- translation-section: comment-actions -->
 
@@ -143,17 +131,9 @@ title_generated: 679e02dd9f48539b
 - вы напісалі яго і група дазваляе ўдзельнікам рэдагаваць свае каментарыі; або
 - вы маеце правы адміністратара групы і ў раздзеле [Дазволы групы](/en/user_manual/groups/settings/permissions) уключана налада **Адміністратары могуць рэдагаваць каментарыі ўдзельнікаў**.
 
-Выберыце **Рэдагаваць** пад каментарыем, каб змяніць яго.
+Выберыце **Рэдагаваць** пад каментарыем, каб змяніць яго. Пад адрэдагаванымі каментарыямі паказваецца спасылка **Рэдагавана**; выберыце **Рэдагавана**, каб праглядзець гісторыю змен. Выдалены тэкст вылучаецца чырвоным, а дададзены — зялёным. Loomio захоўвае звесткі пра тое, кім і калі ўнесена кожная змена.
 
-![](../using_discussions/comment_edit.png)
-
-Пад адрэдагаванымі каментарыямі паказваецца спасылка **Рэдагавана**.
-
-![](../using_discussions/comment_show_edits.png)
-
-Выберыце **Рэдагавана**, каб праглядзець гісторыю змен. Выдалены тэкст вылучаецца чырвоным, а дададзены — зялёным. Loomio захоўвае звесткі пра тое, кім і калі ўнесена кожная змена.
-
-![](../using_discussions/comment_edits.png)
+![Акно гісторыі змен каментарыя з вылучаным выдаленым і дададзеным тэкстам](../using_discussions/comment_edits.png)
 
 <!-- translation-section: copy-a-comment-link -->
 
@@ -161,33 +141,23 @@ title_generated: 679e02dd9f48539b
 
 Выберыце **Скапіяваць спасылку**, каб скапіяваць прамы URL каментарыя і спаслацца на яго ў іншым месцы.
 
-![](../using_discussions/comment_copy_link.png)
-
 <!-- translation-section: view-notification-history -->
 
 ### Прагляд гісторыі апавяшчэнняў
 
-Адкрыйце меню з трыма кропкамі (**⋯**) побач з каментарыем і выберыце **Гісторыя апавяшчэнняў**.
+Адкрыйце меню з трыма кропкамі (**⋯**) побач з каментарыем і выберыце **Гісторыя апавяшчэнняў**, каб убачыць, каго апавясцілі пра каментарый, калі даслалі кожнае апавяшчэнне і ці прачытана яно, калі такая інфармацыя даступная.
 
-![Гісторыя апавяшчэнняў у меню дзеянняў з каментарыем](../notifying_people/comment_notification_history.png)
-
-Гісторыя апавяшчэнняў паказвае, каго апавясцілі пра каментарый, калі даслалі кожнае апавяшчэнне і ці прачытана яно, калі такая інфармацыя даступная.
-
-![Гісторыя апавяшчэнняў для каментарыя са згадкай Саміры Патэл](../notifying_people/comment_notification_example.png)
+![Гісторыя апавяшчэнняў для каментарыя са згадкай удзельніка клуба](../notifying_people/comment_notification_example.png)
 
 <!-- translation-section: discard-restore-or-delete-a-comment -->
 
 ### Адкінуць, аднавіць або выдаліць каментарый
 
-Калі адкінуць каментарый, яго змесціва хаваецца з тэмы, але на яго месцы застаецца пазнака, каб пазней яго можна было аднавіць. вы можаце адкінуць свае каментарыі праз меню з трыма кропкамі (**⋯**), выбраўшы **Адкінуць**. Адміністратары групы могуць адкінуць любы каментарый.
-
-![](../using_discussions/comment_discard.png)
+Калі адкінуць каментарый, яго змесціва хаваецца з тэмы, але на яго месцы застаецца пазнака, каб пазней яго можна было аднавіць. Вы можаце адкінуць свае каментарыі праз меню з трыма кропкамі (**⋯**), выбраўшы **Адкінуць**. Адміністратары групы могуць адкінуць любы каментарый.
 
 **Аднавіць каментарый**
 
 На месцы адкінутага каментарыя паказваецца пазнака **Элемент выдалены**. Адкрыйце яго меню з трыма кропкамі (**⋯**) і выберыце **Аднавіць**, каб вярнуць каментарый.
-
-![](../using_discussions/comment_restore.png)
 
 **Выдаліць каментарый**
 
@@ -195,12 +165,4 @@ title_generated: 679e02dd9f48539b
 
 Адміністратары групы могуць выдаліць любы адкінуты каментарый. Удзельнікі могуць назаўсёды выдаляць свае адкінутыя каментарыі, калі ў [дазволах групы](/en/user_manual/groups/settings/permissions) уключана налада **Удзельнікі могуць выдаляць свае ўласныя каментарыі**.
 
-![](../using_discussions/permissions_delete_comment.png)
-
-Адкрыйце меню з трыма кропкамі (**⋯**) у запісе **Элемент выдалены** і выберыце **Выдаліць**.
-
-![](../using_discussions/comment_delete.png)
-
-Пацвердзіце выдаленне назаўсёды ў акне запыту.
-
-![](../using_discussions/comment_delete_message.png)
+Адкрыйце меню з трыма кропкамі (**⋯**) у запісе **Элемент выдалены**, выберыце **Выдаліць** і пацвердзіце выдаленне назаўсёды.

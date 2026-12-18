@@ -14,9 +14,7 @@ This guide uses the Element client.
 
 2. In your Loomio group, open **Settings**, select **Chat integrations**, and add a **Matrix** chat integration.
 
-   ![loomio matrix bot menu](loomio-add-matrix-bot.png)
-
-   ![loomio matrix bot form](loomio-matrix-bot-form.png)
+   ![The Matrix chat integration form showing the name, homeserver URL, access token, and room ID fields](loomio-matrix-bot-form.png)
 
 3. In Element, open the bot account menu and select **All settings**.
 

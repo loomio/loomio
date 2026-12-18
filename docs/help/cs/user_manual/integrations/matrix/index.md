@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: 36cf30c85149a8c5
+  introduction: beee3aae5c91d5f5
 title: Matrix
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -27,11 +27,9 @@ Tento návod používá klienta Element.
 
 1. Vytvoř pro Loomio uživatelský účet v Matrixu, přihlas se k němu v Elementu a pozvi tento účet do místnosti v Matrixu, kde se mají zobrazovat oznámení. Tuto relaci ponech přihlášenou — odhlášení zneplatní přístupový token.
 
-2. Ve své skupině v Loomiu otevři **Nastavení**, vyber **Integrace s chatem** a přidej integraci s chatem **Matrix**.
+2. Ve své skupině v Loomiu otevři **Nastavení**, vyber **Propojení s chatem** a přidej propojení s chatem **Matrix**.
 
-   ![Nabídka bota Matrixu v Loomiu](loomio-add-matrix-bot.png)
-
-   ![Formulář bota Matrixu v Loomiu](loomio-matrix-bot-form.png)
+   ![Formulář propojení s chatem Matrix s poli pro název, adresu URL domovského serveru, přístupový token a ID místnosti](loomio-matrix-bot-form.png)
 
 3. V Elementu otevři nabídku účtu bota a vyber **Všechna nastavení**.
 

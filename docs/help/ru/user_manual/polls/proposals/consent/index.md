@@ -1,26 +1,26 @@
 ---
 title: Согласие
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/consent/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4e4e6223d15fa74f
   when-to-use-consent: 32ea681182001a9a
-  example-start-a-bottle-trial: abc3b93cccfe2471
-  set-up-the-proposal: 99fe028ed43b44c2
-  vote: 496a824e20def5e2
-  read-the-results: 710fb80144e56ea9
-  share-an-outcome: 8f8b3f701dc4f516
+  example-start-a-bottle-trial: f117c2e3dc799782
+  set-up-the-proposal: 8c5aaef46c542d3f
+  vote: 01653ea4b54441a9
+  read-the-results: 939a7820431d09bc
+  share-an-outcome: 399e0479279e90fc
 generated:
   introduction: 8a479d4b5d3061ad
   when-to-use-consent: 4069d9315dd7a5f0
-  example-start-a-bottle-trial: f3ad7e71042a7e72
-  set-up-the-proposal: d531c4f768db6f2f
-  vote: 6473e5968e29f0ef
-  read-the-results: 0baba05dd96bc7c2
-  share-an-outcome: 8cd7212e13b99f32
+  example-start-a-bottle-trial: 5ebcc8a0097f1a7f
+  set-up-the-proposal: 853a425ac2eb704c
+  vote: '07562278e93d5b39'
+  read-the-results: 479eb643c912c9fa
+  share-an-outcome: 880576cc0e1c814c
 title_source: d37e0cd00f18a366
 title_generated: 205f97be66e6a1df
 ---
@@ -43,9 +43,9 @@ title_generated: 205f97be66e6a1df
 
 <!-- translation-section: example-start-a-bottle-trial -->
 
-## Пример: пробное использование возвратных бутылок
+## Пример: принятие зимнего протокола безопасности
 
-Кооператив Oatmilk предлагает в следующем месяце начать шестинедельное пробное использование возвратных бутылок. Масштаб эксперимента ограничен, а после него предусмотрена оценка, поэтому группа выясняет, безопасно ли его попробовать.
+Парусный клуб All Hands предлагает принять «Зимний протокол безопасности и проведения гонок» на сезон с мая по сентябрь. Протокол ограничен по времени и предусматривает пересмотр после зимы, поэтому группа выясняет, достаточно ли безопасно его попробовать.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -53,15 +53,13 @@ title_generated: 205f97be66e6a1df
 
 Опишите предложенное действие, его ограничения, меры защиты и момент пересмотра. Чётко определите значения вариантов **Согласие** и **Возражение** и сделайте указание причины для возражений обязательным, чтобы опасение можно было понять и устранить.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Проголосуйте
 
 Участники выбирают **Согласие**, когда предложение достаточно безопасно, чтобы его попробовать, даже если они предпочитают другой план. Они выбирают **Возражение**, когда могут описать существенный риск или вред.
 
-![](../proposal_consent_voting.png)
+![Форма голосования с согласием по принятию Зимнего протокола безопасности и проведения гонок 2026 года](../proposal_consent_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -69,12 +67,10 @@ title_generated: 205f97be66e6a1df
 
 Диаграмма показывает возражения, но группе необходимо изучить их причины. Разрешите обоснованное возражение: внесите поправки в предложение, добавьте меру защиты, измените масштаб действий или решите отказаться от их выполнения.
 
-![](../proposal_consent_results.png)
+![Результаты голосования с согласием, показывающие возражение о доступности шкипера лодки RIB и способ его разрешения](../proposal_consent_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Поделитесь выводами
 
 Когда предложение будет закрыто, поделитесь выводами. Запишите согласованные действия, как были разрешены возражения, кто несёт ответственность и когда группа пересмотрит решение. Подробнее о выводах см. в разделе [Поделитесь выводами](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome).
-
-![Выводы с описанием разрешённого возражения, датой начала и сроком пересмотра](outcome.png)

@@ -1,26 +1,34 @@
 ---
 title: Adatok exportálása
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 988679ffd3d29834
-  export-data: '024783a0614721d2'
-  export-group-data-as-csv: c0845f09bff828f2
-  export-group-data-as-html: 659fd5e14956b00e
-  export-group-data-as-json: 4c2131f4518b7469
-  print-thread-to-pdf: 1a1d0598f4277ba1
+  introduction: 994b7a3a487231a6
+  export-data: 7e81f4bf0050bfbf
+  export-group-data-as-csv: 4a803b2e44f0007b
+  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
+  export-members-as-csv: b1e513c5000db570
+  export-polls-as-csv: 2932610806bf37f7
+  export-group-data-as-xlsx: '092b5c47c4f66482'
+  what-group-exports-exclude: d63c9e2cd2a4d129
+  export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 0ef47ce6fec748b5
-  export-data: 5d8d83c6c45b3d1c
-  export-group-data-as-csv: 22b142a5e977fb3f
-  export-group-data-as-html: 6f960159abc4ffdf
-  export-group-data-as-json: 8580585467a34b22
-  print-thread-to-pdf: 60eff96097bbe7e7
+  introduction: 53bfe8380017a92f
+  export-data: a26123a32ba47f48
+  export-group-data-as-csv: a92b9e4cf674d697
+  export-group-data-as-html: 125ef7928485ec33
+  export-group-data-as-json: 91030ec41bc47c1e
   import-your-group-data-on-another-loomio-server: 80e5fcd8e05ed2d0
+  export-members-as-csv: 275c324193dc857e
+  export-polls-as-csv: a44cf845974affca
+  export-group-data-as-xlsx: 0bbc2504a6739167
+  what-group-exports-exclude: a38c2531cf6a5fa3
+  export-individual-poll: e7972883db827b77
 title_source: 29049648f87b87f5
 title_generated: 5469a70f111d4c58
 ---
@@ -29,45 +37,110 @@ title_generated: 5469a70f111d4c58
 
 # Csoportadatok biztonsági mentése vagy exportálása
 
+<!-- seo-description: Loomio-csoportok tagjainak, szavazásainak, teljes XLSX- és CSV-archívumainak, HTML-archívumainak, JSON-biztonsági mentéseinek és egyedi szavazási eredményeinek exportálása. -->
+
 A csoportadatok exportálásával a következőket teheted:
 
-- Letöltheted a tagok adatait a csoport tagságának ellenőrzéséhez.
-- Archiválhatod vagy elemezheted a csoportod szálait, hozzászólásait és szavazásait.
-- Megnyithatod a szavazások eredményeit táblázatkezelőben vagy szkriptben.
-- [Kinyomtathatsz vagy PDF-ként menthetsz egy szálat vagy szavazást a nyilvántartásodhoz.](#print-thread-to-pdf)
+- Ellenőrizheted a csoportod taglistáját, szerepköreit, tisztségeit, küldötti státuszait és szavazati súlyait egy táblázatkezelőben.
+- Exportálhatsz egy döntési nyilvántartást a csoportod és alcsoportjaid összes szavazásáról és következtetéséről.
+- Archiválhatod vagy elemezheted a csoportod szálait, hozzászólásait, szavazásait és szavazatait XLSX-munkafüzetként, különálló CSV-táblákként vagy HTML-archívumként.
+- Exportálhatod egy-egy szavazás eredményeit XLSX-, CSV- vagy BLT-formátumban.
+- [Kinyomtathatsz vagy PDF vagy Markdown formátumban menthetsz egy szálat](/en/user_manual/discussions/using_discussions#print) a nyilvántartásodhoz.
 - Átköltöztetheted a csoportodat a felhasználóival, szálaival, szavazásaival és fájljaival együtt egy másik Loomio-szerverre.
 
 Ezzel a funkcióval a Loomio tárhelyszolgáltatásáról [saját üzemeltetésű szerverre](https://github.com/loomio/loomio) költözhetsz. Ha saját szervert üzemeltetsz, és a Loomio felügyelt tárhelyszolgáltatására szeretnél költözni az USA-ban, az EU-ban vagy Ausztráliában, [lépj kapcsolatba velünk](/contact).
 
-[Lépj kapcsolatba velünk](/contact), ha egy csoportot a loomio.com-ról valamelyik regionális szolgáltatásra szeretnél áthelyezni: Európában a loomio.eu-ra, Ausztráliában és Új-Zélandon pedig a loomio.nz-re.
+[Lépj kapcsolatba velünk](/contact), ha egy csoportot a loomio.com-ról valamelyik regionális szolgáltatásra szeretnél áthelyezni (Európában a loomio.eu-ra, Ausztráliában és Új-Zélandon pedig a loomio.nz-re).
 
 <!-- translation-section: export-data -->
 
-## Adatok exportálása
+## Csoportadatok exportálása
 
 Csak a csoport adminja exportálhatja a csoport adatait. Nyisd meg a **Beállítások** oldalt a csoport oldalán, és válaszd ki a **Csoport adatok letöltése** lehetőséget.
 
-![Csoport adatok letöltése művelet az Oatmilk Cooperative beállítási oldalán](group_export_group_data.png)
+![A Csoport adatok letöltése oldal a CSV, XLSX, HTML és JSON letöltési lehetőségekkel](group_export_group_data.png)
 
-A Loomio a háttérben elkészíti az exportot, és amikor elkészült, e-mailben elküldi neked a letöltési linket. A link egy hétig érhető el.
+A Loomio a háttérben elkészíti a csoportexportokat, és amikor a fájl elkészült, e-mailben elküldi neked a letöltési linket. A linkek egy hétig aktívak.
+
+| Formátum | Kimenet | Mire a legjobb |
+| --- | --- | --- |
+| **Tagok (CSV)** | Egyetlen `.csv` fájl | A tagok, szerepkörök, tisztségek, küldöttek és szavazati súlyok ellenőrzésére szavazás vagy közgyűlés előtt |
+| **Szavazások (CSV)** | Egyetlen `.csv` fájl | A szavazások, részvételi adatok, beállítások és következtetések döntési nyilvántartásának áttekintésére |
+| **Összes csoportadat (XLSX)** | Egyetlen `.xlsx` munkafüzet (7 munkalap) | Az összes csoporttábla megnyitására LibreOffice-ban, Google Táblázatokban, Numbersban vagy Excelben kicsomagolás nélkül |
+| **Összes csoportadat (CSV zip)** | Táblánként egy `.csv` fájlt tartalmazó `.zip` | A teljes csoporttörténet elemzésére szkriptekben vagy táblázatkezelőkben cellahossz-korlát nélkül |
+| **HTML** | Egyetlen `.html` fájl | A csoportod beszélgetéseinek és szavazásainak olvasható, böngészőben megnyitható archívumként való mentésére |
+| **JSON** | Egyetlen `.json` fájl | A csoportod áthelyezésére saját üzemeltetésű Loomio-szerverre vagy teljes biztonsági mentés készítésére |
+
+<!-- translation-section: export-members-as-csv -->
+
+### Tagok exportálása CSV-ként
+
+Válaszd ki a **Tagok exportálása CSV-ként** lehetőséget egyetlen `.csv` fájl létrehozásához, amely felsorolja a csoport és a bevont alcsoportok minden aktív tagságát, csoportonként egy tagsorral. Amikor elkészült, a Loomio e-mailben elküld neked egy egy hétig érvényes letöltési linket.
+
+A fájlban szereplő oszlopok:
+
+- `Group ID` és `Group name`
+- `User ID`, `User name` és `User email`
+- `Admin` és `Moderator`
+- `Title`
+- `Delegate`
+- `Vote weight`
+- `Created at` és `Accepted at`
+
+Ez akkor hasznos, ha választásra vagy [súlyozott szavazásra](/en/user_manual/polls/weighted_voting) készülsz, és a szavazás megnyitása előtt táblázatkezelőben szeretnéd ellenőrizni mindenki küldötti státuszát, szerepkörét és szavazati súlyát.
+
+<!-- translation-section: export-polls-as-csv -->
+
+### Szavazások exportálása CSV-ként
+
+Válaszd ki a **Szavazások exportálása CSV-ként** lehetőséget egyetlen `.csv` döntési nyilvántartás létrehozásához, amely lefedi a csoport és a bevont alcsoportok összes exportálható szavazását. Amikor elkészült, a Loomio e-mailben elküld neked egy egy hétig érvényes letöltési linket.
+
+A fájlban szereplő oszlopok:
+
+- `ID`, `Key`, `Group ID`, `Group name` és `Topic ID`
+- `Title`, `Poll type`, `Author ID` és `Author name`
+- `Opened at`, `Closing at` és `Closed at`
+- `Vote count cast` és `Vote count eligible`
+- `Weighted voting`, `Anonymous` és `Hide results`
+- `Outcome statement` és `Poll URL`
+
+Ha egy szavazás elrejti az eredményeket a szavazás lezárásáig, és még nyitva van, az `Outcome statement` oszlop üres marad a szavazás lezárásáig. A nyitott névtelen szavazások a lezárásukig kimaradnak az exportból.
+
+<!-- translation-section: export-group-data-as-xlsx -->
+
+### Összes csoportadat exportálása XLSX-ként
+
+Válaszd ki az **Összes csoportadat exportálása XLSX-ként** lehetőséget, hogy a háttérben létrejöjjön egyetlen `.xlsx` munkafüzet. Amikor elkészült, a Loomio e-mailben elküld neked egy egy hétig érvényes letöltési linket.
+
+A munkafüzet hét munkalapot tartalmaz (`Groups`, `Memberships`, `Discussions`, `Comments`, `Polls`, `Stances` és `Outcomes`), ugyanazokkal az oszlopokkal, mint a CSV zip export, rögzített félkövér fejlécsorokkal, és biztonságosan írt szöveges cellákkal, hogy a felhasználói szöveg soha ne értékelődjön ki képletként. Mivel az XLSX formátum az egyes cellákat 32 767 karakterre korlátozza, a nagyon hosszú bejegyzések csonkolódnak az `.xlsx` fájlban; használd a CSV zip vagy a JSON exportot, ha a teljes, csonkolatlan szövegre van szükséged.
 
 <!-- translation-section: export-group-data-as-csv -->
 
-### Csoportadatok exportálása CSV-ként
+### Összes csoportadat exportálása CSV-ként (zip)
 
-Használd a CSV-formátumot a csoport adatainak, köztük a tagok adatainak és tevékenységének áttekintéséhez egy táblázatkezelőben, például Microsoft Excelben vagy Google Táblázatokban.
+Válaszd ki az **Összes csoportadat exportálása CSV-ként (zip)** lehetőséget a háttérben futó export előkészítéséhez. Amikor elkészült, a Loomio e-mailben elküld neked egy egy hétig érvényes linket egy `.zip` archívum letöltéséhez, amely minden táblához egy külön `.csv` fájlt tartalmaz:
+
+- `groups.csv` — a csoport és a bevont alcsoportok (`ID`, `Key`, `Name`, `Description`, `Created at`)
+- `memberships.csv` — aktív tagságok a bevont csoportokban, ugyanazokkal az oszlopokkal, mint a **Tagok exportálása CSV-ként** esetében
+- `discussions.csv` — megőrzött beszélgetési szálak (`ID`, `Group ID`, `Group name`, `Topic ID`, `Author ID`, `Author name`, `Title`, `Description`, `Created at`); az önálló szavazások nem itt, hanem a `polls.csv` fájlban szerepelnek
+- `comments.csv` — megőrzött hozzászólások (`ID`, `Group ID`, `Topic ID`, `Author ID`, `Author name`, `Title`, `Body`, `Created at`)
+- `polls.csv` — exportálható szavazások (`ID`, `Key`, `Group ID`, `Group name`, `Topic ID`, `Author ID`, `Author name`, `Title`, `Details`, `Poll type`, `Weighted voting`, `Anonymous`, `Hide results`, `Vote count cast`, `Vote count eligible`, `Opened at`, `Closing at`, `Closed at`, `Created at`)
+- `stances.csv` — egyedi szavazatok (`ID`, `Poll ID`, `Participant ID`, `Author name`, `Weight`, `Reason`, `Latest`, `Cast at`, `Created at`, `Updated at`)
+- `outcomes.csv` — rögzített szavazási következtetések (`ID`, `Poll ID`, `Author ID`, `Statement`, `Created at`, `Updated at`)
+
+A `Topic ID` köti össze az azonos szálhoz tartozó sorokat a `discussions.csv`, a `polls.csv` és a `comments.csv` fájlok között. Mivel minden tábla saját CSV-fájlban van egyetlen fejlécsorral, bármelyik fájlt közvetlenül megnyithatod LibreOffice-ban, Google Táblázatokban, Numbersban, Excelben vagy egy adatelemző szkriptben, és kézi tisztítás nélkül rendezheted vagy szűrheted.
 
 <!-- translation-section: export-group-data-as-html -->
 
 ### Csoportadatok exportálása HTML-ként
 
-Használd a HTML-formátumot a csoportod beszélgetéseinek és szavazásainak olvasható másolatként való mentéséhez, archiválás céljából.
+Válaszd ki az **Exportálja a csoportadatokat HTML-ként** lehetőséget, hogy a háttérben létrejöjjön egyetlen olvasható HTML-archívum. Amikor elkészült, a Loomio e-mailben elküld neked egy egy hétig érvényes letöltési linket. A fájlt bármelyik webböngészőben megnyithatod offline is.
 
 <!-- translation-section: export-group-data-as-json -->
 
 ### Csoportadatok exportálása JSON-ként
 
-Használd a JSON-formátumot a csoportod adatainak áthelyezéséhez egy saját üzemeltetésű Loomio-szerverre.
+Használd a JSON-formátumot teljes biztonsági mentés készítéséhez vagy a csoportod adatainak áthelyezéséhez egy saját üzemeltetésű Loomio-szerverre. A Loomio a háttérben elkészíti az exportot, és e-mailben elküld neked egy egy hétig érvényes letöltési linket.
 
 A JSON-export a következőket tartalmazza:
 
@@ -75,23 +148,37 @@ A JSON-export a következőket tartalmazza:
 - Az exportban szereplő csoportok szálait, hozzászólásait, reakcióit, címkéit, sablonjait, értesítéseit és kapcsolódó rekordjait
 - A szavazásokat, lehetőségeket, szavazatokat és következtetéseket; a névtelen szavazások csak a lezárásuk után kerülnek bele
 - Azokat az alcsoportokat, amelyeknek tagja vagy
-- A nyílt, zárt és a szülőcsoport számára látható alcsoportokat, ha a szülőcsoportjukat annak adminjaként exportálod, akkor is, ha nem vagy tagja ezeknek azalcsoportoknak
+- A nyílt, zárt és a szülőcsoport számára látható alcsoportokat, ha a szülőcsoportjukat annak adminjaként exportálod, akkor is, ha nem vagy tagja ezeknek az alcsoportoknak
 - Az exportban szereplő tartalomhoz csatolt fájlokra és képekre mutató hivatkozásokat
 
-A JSON-export nem tartalmazza a következőket:
+<!-- translation-section: what-group-exports-exclude -->
+
+### Mit nem tartalmaznak a csoportexportok
+
+A tagok adatvédelmének és a szavazás integritásának védelme érdekében a csoportexportok (CSV, XLSX, HTML és JSON) nem tartalmazzák a következőket:
 
 - Azokat a titkos alcsoportokat, amelyeknek nem vagy tagja, beleértve a tagságukat és a tartalmukat
-- A törlésre váró alcsoportokat
+- A törölt vagy törlésre váró alcsoportokat és rekordokat
 - A még le nem zárt névtelen szavazásokat
+- Az olyan nyitott szavazások szavazatait és következtetéseit, amelyeknél be van állítva az eredmények elrejtése a szavazás lezárásáig (CSV-, XLSX- és HTML-exportokban)
+- A kitakart szavazati indoklásokat
 - A csoporthoz nem tartozó közvetlen szálakat és szavazásokat
 
-<!-- translation-section: print-thread-to-pdf -->
+<!-- translation-section: export-individual-poll -->
 
-## Szál nyomtatása PDF-be
+## Egyedi szavazás exportálása
 
-Ha meg szeretnél őrizni egy szálat, nyisd meg a műveleti menüjét, és válaszd ki a **Nyomtatás** lehetőséget. A Loomio létrehoz egy HTML-oldalt a szál hozzászólásaival, szavazásaival, szavazataival, következtetéseivel és formázásával. A böngésződ nyomtatási eszközével nyomtasd ki vagy mentsd PDF-ként, vagy másold át a tartalmát egy másik dokumentumba.
+Egyetlen szavazás részletes eredményeinek és minden egyes szavazatának exportálásához nyisd meg a szavazás műveletek menüjét (`...`), és válaszd ki az **Eredmények exportálása (XLSX)** vagy az **Eredmények exportálása (CSV)** lehetőséget. Bárki exportálhatja a szavazást, aki megtekintheti, amint az eredményei elérhetők; azok a szavazások, amelyek a szavazás lezárásáig elrejtik az eredményeket, csak a lezárás után exportálhatók.
 
-![Nyomtatás művelet a visszaváltható palackokról szóló beszélgetésnél](discussion_print_discussion.png#width-90)
+Az **Eredmények exportálása (XLSX)** azonnal letölt egyetlen `.xlsx` munkafüzetet három áttekinthető munkalappal:
+
+- `Poll` — kulcs-érték összefoglaló a szavazás metaadatairól, részvételi számairól, csoport- és szálleírásáról, következtetéséről és URL-jéről
+- `Options` — az egyes lehetőségek helyezése, szavazatszáma, súlyozatlan pontszáma, súlyozott pontszáma, százalékos arányai és átlaga
+- `Votes` — minden szavazóhoz egy sor a `voter_id`, `voter_name`, `member_title`, `delegate`, `vote_weight`, `created_at`, `updated_at`, `cast_at`, `none_of_the_above`, `reason`, `reason_format` oszlopokkal, valamint szavazási lehetőségenként egy-egy oszloppal (a `cast_at` üres azoknál, akiket meghívtak szavazni, de még nem adtak le szavazatot; a névtelen szavazásoknál az azonosításra alkalmas időbélyegek és szavazati súlyok kimaradnak)
+
+Az **Eredmények exportálása (CSV)** ugyanezt a három szakaszt (`poll`, `poll_options`, `votes`) tölti le egyetlen `.csv` fájlban.
+
+Egyetlen átruházható szavazat (STV) típusú választásoknál az **Export szavazólapok (BLT)** lehetőséget is kiválaszthatod a szavazás műveletek menüjéből, amellyel OpenSTV `.blt` formátumban töltheted le a szavazólap-mintákat független ellenőrzéshez.
 
 <!-- translation-section: import-your-group-data-on-another-loomio-server -->
 

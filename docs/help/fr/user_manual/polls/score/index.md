@@ -1,26 +1,26 @@
 ---
 title: Sondage pondéré
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: ac9d713c6e4e282b
   when-to-use-score: b030d6a9cf9e7be7
-  example-score-possible-trial-locations: b3c16fa1a073e51c
-  set-up-the-poll: 28bd8f2d8582b86f
-  vote: cb50a6ed7534194b
-  read-the-results: 5984a9463e914e76
-  share-an-outcome: ef96c0784966f921
+  example-score-possible-trial-locations: d304472847e119de
+  set-up-the-poll: c86ae01a3ab8e3d1
+  vote: c681fd49d71320d8
+  read-the-results: 7c7b93a555ffcb5c
+  share-an-outcome: e106a0e2a5bd83ff
 title_source: 38e5a46cbc5ad328
 title_generated: 1bdde296e82fb8bd
 ---
@@ -47,9 +47,9 @@ Définissez ce que signifient les deux extrémités de l’échelle pour que tou
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## Exemple : noter des lieux possibles pour un essai
+## Exemple : noter des sites de régate
 
-La coopérative Oatmilk choisit des lieux pour un essai de bouteilles consignées. Elle demande aux membres de noter quatre lieux de 0 (**inadapté**) à 10 (**idéal**), en tenant compte de l’accès pour les clients, de la capacité du personnel, du stockage et du transport pour la collecte.
+All Hands Sailing Club choisit un site d’accueil pour la régate interclubs de printemps. Il demande aux membres de noter quatre sites de 0 (**inadapté**) à 10 (**idéal**), en tenant compte de l’abri contre le vent, de la capacité de la cale de mise à l’eau, du stationnement des remorques et de l’accès pour les spectateurs.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ La coopérative Oatmilk choisit des lieux pour un essai de bouteilles consignée
 
 Formulez une question qui s’applique de la même manière à chaque option. Ajoutez les éléments à évaluer, définissez le **Score minimum** et le **Score maximum**, puis expliquez les deux extrémités de l’échelle dans les détails. Vous pouvez ajouter une description à chaque option pour préciser ce que couvre l’élément.
 
-![](form.png)
+![Le formulaire du sondage de notation affichant quatre sites ainsi que la plage de score minimum et maximum](form.png)
 
 Choisissez une échelle que les participants peuvent appliquer de manière cohérente. Une échelle de 0 à 5 est rapide à utiliser ; une échelle de 0 à 10 permet des distinctions plus fines. Utilisez l’échelle la plus courte qui convient à votre question : une plage plus large ne donne pas toujours de meilleurs résultats.
 
@@ -67,9 +67,9 @@ Vous pouvez utiliser le vote anonyme ou afficher les options dans un ordre aléa
 
 ## Voter
 
-Les participants déplacent un curseur pour noter chaque option. Dans cet exemple, l’électeur attribue 8 au café de la gare centrale, 6 au marché Riverside, 7 à l’espace de restauration de l’université et 5 aux bureaux du port.
+Les participants déplacent un curseur pour noter chaque option. Dans cet exemple, l’électeur attribue 9 à **Sheltered Inner Bay**, 7 à **Outer Harbour Course**, 8 à **East Point Marina** et 5 à **South Cove Beach**.
 
-![](voting.png)
+![Notation de quatre sites de régate à l’aide de curseurs et ajout d’une raison du vote](voting.png)
 
 La raison du vote explique comment l’électeur a utilisé l’échelle. Cela aide le groupe à déterminer si une note basse reflète une réelle préoccupation ou un manque d’informations.
 
@@ -83,9 +83,9 @@ Pour chaque option, les résultats indiquent :
 - **Moyenne** : la note moyenne ; et
 - **Votants** : le nombre de personnes ayant noté l’option.
 
-![](results.png)
+![Résultats du sondage de notation affichant le total des points, la note moyenne et le nombre de votants pour chaque site](results.png)
 
-Dans cet exemple, le **café de la gare centrale** a la moyenne la plus élevée, à 7,5. Les **bureaux du port** ont la moyenne la plus basse, à 5,25, tandis que le marché Riverside et l’espace de restauration de l’université sont à égalité, à 7. Quatre des cinq personnes invitées ont voté : il manque donc encore une réponse.
+Dans cet exemple, **Sheltered Inner Bay** a la moyenne la plus élevée, à 8,5, suivi de **Outer Harbour Course** à 7,5 et de **East Point Marina** à 7, tandis que **South Cove Beach** a la moyenne la plus basse, à 5,25.
 
 Comparez les moyennes uniquement lorsque les options ont un nombre similaire de votants. Lisez les raisons des votes avant de considérer qu’une petite différence est significative.
 
@@ -94,5 +94,3 @@ Comparez les moyennes uniquement lorsque les options ont un nombre similaire de 
 ## Partager une conclusion
 
 Lorsque le sondage est clôturé, partagez une conclusion. Indiquez quelle action découle des notes et comment les éventuelles égalités sont départagées. Consultez [Partager une conclusion](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) pour comprendre le fonctionnement des conclusions.
-
-![Une conclusion qui retient le lieu ayant la note moyenne la plus élevée](outcome.png)

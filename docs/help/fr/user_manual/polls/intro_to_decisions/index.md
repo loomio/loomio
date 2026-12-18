@@ -1,10 +1,10 @@
 ---
 title: Propositions et sondages
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 3c677d3d3da46165
   find-the-right-help: 469b6689dacb0ef9
@@ -27,14 +27,14 @@ generated:
   polls: aaa4daa92aa85724
   start-a-proposal-or-poll: 18e0fc338b53cb3a
   choose-whether-to-use-a-discussion: 542bbb79d75fa5f8
-  in-a-discussion: 75813486f311e3fe
-  without-a-discussion: fd7f30f345996d62
+  in-a-discussion: 032413d9848f7cf0
+  without-a-discussion: 5860f51c5a3f648c
   what-happens-next: d47b4a89a6f66aa8
   1-create-it: d9a4de4a83aec885
   2-voting-opens: 42eed4d6c45aacf0
   3-people-vote: 4c8834d3c5f00306
   4-it-closes: 1a7665450855c403
-  5-share-an-outcome: f5c438387fdb944f
+  5-share-an-outcome: 962ce0b7b7c7b733
 title_source: d45b4ba3cb7a27cb
 title_generated: 177d8f0aa41e5dc7
 ---
@@ -106,7 +106,7 @@ Lancez un sondage autonome lorsque la discussion a déjà eu lieu ailleurs, par 
 
 Ouvrez la discussion, faites défiler la page jusqu’à la zone de réponse, sélectionnez **Lancer un vote**, puis choisissez un modèle.
 
-![](process_run.png)
+![Panneau Lancer un vote dans une discussion affichant des modèles de proposition et de sondage](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ Ouvrez la discussion, faites défiler la page jusqu’à la zone de réponse, s�
 
 Ouvrez l’onglet **Sondages** sur la page du groupe, sélectionnez **Nouveau sondage**, puis choisissez un modèle.
 
-![](standalone_poll.png)
+![Onglet Sondages d’All Hands Sailing Club mettant en évidence le bouton Nouveau sondage](standalone_poll.png)
 
 Si vous créez une discussion et un sondage en même temps uniquement pour organiser un vote, évitez de notifier les personnes deux fois. Lancez la discussion sans les notifier et utilisez l’invitation au sondage, ou lancez le sondage sans discussion.
 
@@ -156,12 +156,8 @@ Le sondage est clôturé automatiquement à l’heure de clôture. Un administra
 
 ### 5. Partagez une conclusion
 
-Lorsque le sondage est clôturé, Loomio demande aux administrateurs du fil de partager une conclusion.
-
-![L’invitation à saisir une conclusion après la clôture d’une proposition](outcome_prompt.png)
-
-La conclusion indique ce qui a été décidé et ce qui se passera ensuite. Elle apparaît au-dessus des résultats et constitue donc la première information que les personnes lisent. Lorsque vous la publiez, vous pouvez leur envoyer une notification. Elles reçoivent un e-mail contenant les résultats et la conclusion.
+Lorsque le sondage est clôturé, Loomio demande aux administrateurs du fil de partager une conclusion. La conclusion indique ce qui a été décidé et ce qui se passera ensuite. Elle apparaît au-dessus des résultats et constitue donc la première information que les personnes lisent. Lorsque vous la publiez, vous pouvez leur envoyer une notification. Elles reçoivent un e-mail contenant les résultats et la conclusion.
 
 Vous pouvez également définir une **Date de révision** pour que Loomio vous rappelle de réexaminer la décision à cette date.
 
-![Une conclusion publiée avec une date de révision](outcome_published.png)
+![Une conclusion publiée pour le Winter Safety and Racing Protocol avec une date de révision](outcome_published.png)

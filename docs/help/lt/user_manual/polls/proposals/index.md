@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 8b64e4cdac0b1467
-  choose-a-proposal-template: 65433238c0545ec8
+  choose-a-proposal-template: 24d269768ace4be7
   other-proposal-templates: e73270fd4d9b872b
   proposal-records: 9a0bb8dd75fc7572
 title: Pasiūlymai
 title_source: 834cfc1ee23734e1
 title_generated: 1bdada89a8c47c87
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,7 +38,7 @@ Pasiūlymas kviečia žmones atsakyti į teiginį arba siūlomą veiksmų planą
 | [Sutikimas](consent/) | Ar saugu tai išbandyti, ar yra pagrįstas prieštaravimas? | Grupė taiko sutikimu pagrįstą sprendimų priėmimą |
 | [Konsensusas](consensus/) | Kokia tavo pozicija dėl šio pasiūlymo? | Grupė siekia bendro sutarimo |
 
-![](proposal_templates_list.png)
+![Pasiūlymų šablonų pasirinkimas, kuriame rodomi „Nuomonių patikra“, „Patarimas“, „Sutikimas“ ir „Konsensusas“](proposal_templates_list.png)
 
 Pasirink šabloną, kurio atsakymų parinktys atitinka klausimą, į kurį reikia atsakyti. Kiekvieno šablono puslapyje paaiškinti jo naudojimo atvejai, nustatymas, balsavimo forma ir rezultatai.
 

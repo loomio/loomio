@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: dedcb648762a225d
-  how-anonymous-voting-protects-voters: e1db1f09017ba596
-  while-voting-is-open: '090ed295675f0aec'
+  how-anonymous-voting-protects-voters: b1c6464269d08d72
+  while-voting-is-open: '083f672b85924634'
   votes-cannot-be-changed: d4258ac9f8509976
   why-anonymous-votes-do-not-have-reasons: 3ceeac34fd84a951
   results-and-exports: e6d895c527ed033b
-  participation-verification: 570ba1326903a164
+  participation-verification: 777768cdccb675c2
   reminders: 2d8b4b1402c147f3
   what-coordinators-and-administrators-can-see: 90cd8fe5b2c3dbb1
   limits-of-anonymous-voting: e9be7a0f2387ea6b
@@ -39,9 +39,9 @@ title: Votació anònima
 title_source: 1bc4567506ad4d51
 title_generated: ac3dc0f2ad0a3a56
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,6 +70,8 @@ Cap identificador compartit connecta aquests registres. Els vots emesos tampoc n
 
 Aquesta separació es fa quan es desa el vot; no es basa simplement a amagar els noms a la interfície.
 
+![La configuració Votació anònima a Més configuracions en crear una enquesta](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Mentre la votació és oberta
@@ -83,6 +85,8 @@ Quan algú vota:
 - no es crea cap esdeveniment de vot, notificació, correu electrònic, comentari ni entrada d'activitat;
 - no es retorna cap còpia de les opcions que ha triat després d'emetre el vot; i
 - la pantalla només confirma que el seu vot s'ha registrat.
+
+![Una enquesta anònima oberta que confirma que el teu vot s'ha registrat amb els resultats ocults fins que es tanqui](anonymous_vote_recorded.png)
 
 El registre de participació no desa l'hora exacta en què ha votat una persona, i els vots emesos no s'ordenen per l'hora d'emissió.
 
@@ -121,6 +125,8 @@ Una enquesta anònima no es pot reobrir un cop tancada.
 Un cop es tanca una enquesta anònima, qualsevol persona que pugui veure'n els resultats pot veure qui hi ha participat. Ningú no pot veure aquesta informació mentre la votació és oberta.
 
 Tria **Veure vots** per veure la llista. Sempre mostra qui tenia dret a votar i mai no mostra com ni quan ha votat ningú. Només es mostra si cada persona ha votat quan hi ha participat prou gent: com a mínim el quòrum de l'enquesta (si s'ha establert) o, si no, almenys la meitat dels votants amb dret a vot, i mai menys de tres vots.
+
+![La llista de participació de Veure vots en una enquesta anònima tancada que mostra els votants amb dret a vot sense revelar les seves opcions](anonymous_view_votes.png)
 
 Els membres del grup i els votants de l'enquesta també veuen quan es va unir cada persona al grup i qui la va convidar. Els admins del grup també veuen les adreces electròniques per distingir les persones que tenen el mateix nom.
 

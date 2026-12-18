@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: c14e7baa3e300418
-  choose-a-proposal-template: 85675f869cd42ed4
+  choose-a-proposal-template: 693a47747e67858f
   other-proposal-templates: '0139a71680db2165'
   proposal-records: adbaf417f3dbebf9
 title: Forslag
 title_source: 834cfc1ee23734e1
 title_generated: 4835d9a0247e818a
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,7 +38,7 @@ Dette afsnit hjælper dig med at vælge og bruge Loomios standardskabeloner til 
 | [Samtykke](consent/) | Er det forsvarligt at prøve dette, eller er der en væsentlig indvending? | Gruppen træffer beslutninger ved samtykke |
 | [Konsensus](consensus/) | Hvad mener du om dette forslag? | Gruppen søger fælles enighed |
 
-![](proposal_templates_list.png)
+![Vælger for forslagsskabeloner, der viser Stemningstjek, Rådgivning, Samtykke og Konsensus](proposal_templates_list.png)
 
 Vælg den skabelon, hvis svarmuligheder passer til det spørgsmål, du har brug for at få besvaret. Hver skabelonside forklarer, hvornår skabelonen kan bruges, hvordan du sætter den op, hvordan stemmeformularen fungerer, og hvordan resultaterne vises.
 

@@ -1,32 +1,32 @@
 ---
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
-  all-groups: d71bbbd8a059f5db
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  group-page: 827b8f02bbbb4e12
+  tabs: 3e202c9986a049e9
+  all-groups: 580fda3e4cc7311d
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
   what-to-do-next: 2946260092e30e4e
 generated:
   introduction: de56f07700524b02
-  group-page: 48ae2457e5f25b34
-  tabs: e103286bb4677e80
-  all-groups: aa9f6bdbc94a5f1d
-  sidebar: aab275a46a3691ea
-  user-settings: 64916ac851c144f7
-  notifications: 19b9d67d8062a019
+  group-page: c3c1c7dba61e961f
+  tabs: b12e259f3d53c01b
+  all-groups: e2d70e101b3cc074
+  sidebar: b027226ade401453
+  user-settings: bf89e3eb30d93c76
+  notifications: 76bb0916ad04962c
   mobile-navigation: b793833e0f963420
   what-to-do-next: 78872c213a2fe894
 title: Snabbtur
 title_source: c41a33370cd580dd
 title_generated: 7f1084279dc48407
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,7 +41,7 @@ Den här sidan presenterar de viktigaste delarna av Loomio och var du hittar dit
 
 Gruppens startsida beskriver gruppen och länkar till dess arbete.
 
-![](group_example.png)
+![Startsida för gruppen All Hands Sailing Club med navigeringskort och trådlista](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -53,7 +53,7 @@ Navigeringskorten under gruppbeskrivningen visar:
 - **Omröstningar**: Öppna och stängda omröstningar i gruppen, inklusive de som väntar på din röst.
 - **Medlemmar**: Personerna som tillhör gruppen, med en genväg för att bjuda in nya medlemmar.
 - **Filer**: Filer som bifogats till diskussioner, kommentarer, förslag och omröstningar i hela gruppen, så att du kan hitta ett dokument utan att komma ihåg var det delades.
-- **Uppgifter**: Öppna och slutförda uppgifter i gruppen, med filter för status, förfallodatum, tilldelad person och taggar.
+- **Checklistor**: Öppna, slutförda och avvisade checklistepunkter i olåsta trådar i hela gruppen, med filter för status, tilldelad person och taggar.
 - **Bokmärken**: Diskussioner, kommentarer, omröstningar, röster och slutsatser som du har bokmärkt i gruppen.
 - **Inställningar**: Gruppadministration, medlemskapsalternativ, notisinställningar, integrationer och dataexport.
 
@@ -65,7 +65,7 @@ Se [Hitta innehåll](/en/user_manual/overview/finding-content) för hjälp med s
 
 Välj **Alla grupper** i sidofältet för att se ditt arbete i alla grupper du tillhör. Här finns samma navigeringskort som på en gruppsida: **Trådar** (inklusive olästa trådar och direkta trådar), **Omröstningar**, **Personer** (en sökbar lista över personer du delar grupper med, där du ser vilka som nyligen var online), **Filer**, **Uppgifter** och **Bokmärken**.
 
-![](all_groups.png)
+![Översikten Alla grupper som visar trådar i All Hands Sailing Club och dess undergrupper](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ Välj **Alla grupper** i sidofältet för att se ditt arbete i alla grupper du t
 
 Öppna sidofältet med menyknappen (**☰**) längst upp till vänster på datorn eller i det nedre navigeringsfältet på mobilen.
 
-![](sidebar.png)
+![Vänster sidofält med Alla grupper, All Hands Sailing Club och dess undergrupper](sidebar.png)
 
 Använd sidofältet för att växla mellan **Alla grupper**, dina grupper och undergrupper och för att starta en ny grupp eller undergrupp. När sidofältet är stängt väljer du gruppnamnet (eller **Alla grupper**) högst upp på sidan för att byta grupp eller starta en ny grupp. Sidofältet länkar också till användarhandboken och supporten.
 
@@ -83,8 +83,6 @@ Använd sidofältet för att växla mellan **Alla grupper**, dina grupper och un
 
 Välj ditt namn i sidofältet för att öppna **Användarinställningar**.
 
-![](user_settings_sidebar.png)
-
 I Användarinställningar kan du redigera din profil, ändra notisinställningar, välja ett tema (ljust, mörkt eller operativsystemets), hantera ditt lösenord, dina inloggningsnycklar och din API-åtkomst, slå ihop konton, logga ut eller inaktivera och radera ditt konto.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ I Användarinställningar kan du redigera din profil, ändra notisinställningar
 
 Välj klockikonen längst upp till höger på datorn eller i det nedre navigeringsfältet på mobilen för att öppna dina notiser i appen. En markering visar när du har olästa notiser.
 
-![](../users/email_settings/in_app_notifications.png)
+![Rullgardinsmeny för notiser i appen som visar en ny diskussion, en inbjudan att rösta och ett omnämnande](../users/email_settings/in_app_notifications.png)
 
 Se [Notiser](/en/user_manual/users/email_settings) för att läsa om notiser i appen, e-postinställningar och notisinställningar för grupper och diskussioner.
 

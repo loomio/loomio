@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: 742ad6eb4f8b1d37
+  introduction: 7981bfbe917c3e93
   what-s-in-the-report: a553b0f4c95f0968
-  actions-per-month: ec30351f50e2672d
-  tag-usage: cf72c36931f61b27
+  actions-per-month: 85673ce890b6f748
+  tag-usage: c9f2781a1fed164a
   actions-per-user: a5b513fa6034516d
   voting-record-per-user: 9e56f8d516ce38ec
-  users-per-country: b3e86e600f68b249
-  actions-per-country: 8d1335d181405fa2
+  users-per-country: dc643fd08089f10e
+  actions-per-country: a180cfdeaac30721
 title: 참여 보고서
 title_source: ee140bf2af2bcf29
 title_generated: e4082227753fba26
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,8 +39,6 @@ translated:
 
 보고서를 열려면 그룹 페이지에서 **설정**을 열고 **참여 보고서**를 선택하세요. 보고서의 모든 표에서 열 제목을 선택하면 해당 열을 기준으로 정렬할 수 있습니다.
 
-![Oatmilk Cooperative 설정 페이지의 참여 보고서 항목](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## 보고서 내용
@@ -51,7 +49,7 @@ translated:
 
 이 그래프는 선택한 각 시간 간격에 생성된 스레드, 댓글, 투표의 수와 행사된 표, 남긴 반응의 수를 보여주어 활동의 변화를 파악할 수 있습니다. 그래프에서 레이블을 선택하면 해당 지표를 숨기거나 표시할 수 있습니다.
 
-![Oatmilk Cooperative의 참여 보고서 설정, 합계 및 활동 그래프](group_participation_report_graph.png)
+![All Hands Sailing Club의 참여 보고서 설정, 합계 및 활동 그래프](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ translated:
 
 이 차트는 선택한 기간 동안 태그가 얼마나 자주 적용되었는지 보여줍니다. 예를 들어 특정 결정 절차나 템플릿을 사용한 토론의 수를 확인할 수 있습니다.
 
-![생산, 카페 협력 및 운영 태그의 시간에 따른 사용 현황](group_participation_report_tags.png)
+![레가타 및 자금 조달, 안전 및 레이싱, 클럽 선단 태그의 시간에 따른 사용 현황](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ translated:
 
 이 표는 현재 IP 주소를 기준으로 선택한 그룹의 멤버가 각 국가에 몇 명 있는지 보여줍니다.
 
-![선택한 그룹의 국가별 사용자 수](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### 국가별 활동
 
 이 표는 각 멤버의 위치로 감지된 국가를 기준으로 스레드, 댓글, 투표, 표, 반응을 집계합니다.
-
-![국가별로 집계한 활동](group_participation_report_actions_per_country.png)

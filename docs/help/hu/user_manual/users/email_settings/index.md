@@ -1,36 +1,36 @@
 ---
 title: Értesítések
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: a01ab8ee54eaa94c
   two-ways-to-begin: f10dd3dc6984f179
-  notifications-in-loomio: 14aa19b951c8ef62
+  notifications-in-loomio: 6b4a6a62cb5d291e
   catch-up: 158f1e5922a27e08
-  choose-your-catch-up-schedule: c0462330e4464f5f
+  choose-your-catch-up-schedule: 3e66c507fc1940aa
   mark-a-catch-up-as-read: caa28c9d0dc621b1
   group-and-thread-notification-settings: 45417220cbd33ca3
-  group-notification-settings: 3b0a6b925e0bd707
-  thread-notification-settings: '03590c1636ceb631'
+  group-notification-settings: 14dff54091b976e4
+  thread-notification-settings: d05dd6aa5948ea96
   email-delivery: 84c0e3e2ca975a68
   enable-mobile-notifications-with-web-push: 01dcdae733c0bfb6
-  turn-off-external-notifications: 61ba306c5a34e734
+  turn-off-external-notifications: 74fbc38d6b747d0c
 title_source: 788011833a5a0f22
 title_generated: 2340c02960336938
 ---
@@ -74,7 +74,7 @@ Ezek az alapbeállítások érvényesülnek, amikor csatlakozol egy csoporthoz. 
 
 Kattints a jobb felső sarokban található harangikonra az értesítéseid megnyitásához a Loomióban. Az ikonon látható szám jelzi, hány olvasatlan értesítésed van.
 
-![](in_app_notifications.png)
+![A felső sávban található harangikonról megnyitott értesítések legördülő menüje](in_app_notifications.png)
 
 Válassz ki egy értesítést a kapcsolódó beszélgetés vagy szavazás megnyitásához.
 
@@ -100,8 +100,6 @@ Az oldalsávban válaszd ki a nevedet a **Felhasználói beállítások** megnyi
 
 Az összefoglaló e-mailben található **Leiratkozás** hivatkozással bejelentkezés nélkül módosíthatod vagy leállíthatod az összefoglaló e-maileket. A teljes **Értesítési beállítások** oldal megnyitásához jelentkezz be a Loomióba.
 
-![Értesítési beállítások a felhasználói menüben](sidebar_notification_settings.png)
-
 Az új fiókok naponta kapnak összefoglaló e-mailt. Az alábbi gyakoriságok közül választhatsz:
 
 - **Soha** az összefoglaló e-mail kikapcsolásához
@@ -111,7 +109,7 @@ Az új fiókok naponta kapnak összefoglaló e-mailt. Az alábbi gyakoriságok k
 
 A Loomio reggel küldi az összefoglaló e-mailt, a profilodban megadott időzóna szerint.
 
-![Az összefoglaló e-mail gyakoriságának beállítása](digest_email_setting.png)
+![Értesítési beállítások az összefoglaló e-mail gyakoriságának legördülő menüjével és a csoportonkénti e-mail-beállításokkal](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Egy csoport értesítési beállításának módosításához:
 1. Nyisd meg a csoport oldalát.
 2. Nyisd meg a **Beállítások** menüt, és válaszd ki az **Értesítési beállítások** lehetőséget.
 
-![Értesítési beállítások a csoport oldalán](group_notifications.png)
-
 Válaszd a **Csak felzárkózás**, az **Értesítéskor** vagy a **Minden tevékenység** lehetőséget. Ha az összefoglaló e-mail gyakorisága **Soha**, a **Csak felzárkózás** helyett a **Nincsenek e-mail értesítések** vagy a **Nincsenek push frissítések** lehetőség jelenik meg.
 
 Válaszd az **Alkalmazás minden csoportra** lehetőséget, ha minden csoportodban ugyanazt a beállítást szeretnéd használni.
@@ -153,8 +149,6 @@ Válaszd az **Alkalmazás minden csoportra** lehetőséget, ha minden csoportodb
 Egy adott szál értesítési beállításainak módosításához nyisd meg az értesítések vezérlőjét a szál oldalsávjában.
 
 ![Az értesítések vezérlője egy szálban](thread_subscribe.png)
-
-![Szál értesítési beállításai](thread_notifications.png)
 
 A szál értesítési beállításainál ugyanúgy a **Csak felzárkózás**, az **Értesítéskor** és a **Minden tevékenység** lehetőségek közül választhatsz. A szál beállítása felülírja a csoport beállítását az adott szálra.
 
@@ -204,7 +198,3 @@ Miután legalább egy böngészőben engedélyezted a push értesítéseket, a c
 ## Kapcsold ki a külső értesítéseket
 
 A csoportok és szálak tevékenységeiről szóló e-mailek és push értesítések leállításához nyisd meg a **Felhasználói beállítások → Értesítési beállítások** oldalt. Állítsd az összefoglaló e-mail gyakoriságát **Soha** értékre, majd válaszd a **Nincsenek e-mail értesítések** és a **Nincsenek push frissítések** lehetőségeket. Az értesítések és tevékenységek továbbra is elérhetők, amikor megnyitod a Loomiót.
-
-![Az összefoglaló e-mail gyakoriságának beállítása Soha értékre](turn_off_all_emails_1.png)
-
-![A csoportok frissítéseinek kikapcsolása](turn_off_all_emails_2.png)

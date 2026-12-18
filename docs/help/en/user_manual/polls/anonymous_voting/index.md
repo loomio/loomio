@@ -23,6 +23,8 @@ No shared ID connects these records. Submitted votes also omit submission times,
 
 This separation happens when the vote is saved—it does not rely on merely hiding names in the interface.
 
+![The Anonymous voting setting in More settings when creating a poll](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## While voting is open
@@ -36,6 +38,8 @@ When someone votes:
 - no vote event, notification, email, comment, or activity entry is created;
 - no copy of their choices is returned after submission; and
 - the screen confirms only that their vote was recorded.
+
+![An open anonymous poll confirming that your vote was recorded with results hidden until closing](anonymous_vote_recorded.png)
 
 The participation record does not store the exact time a person voted, and submitted votes are not ordered by submission time.
 
@@ -74,6 +78,8 @@ An anonymous poll cannot be reopened after it closes.
 After an anonymous poll closes, anyone who can see its results can see who took part. No one can see this while voting is open.
 
 Select **View votes** to see the list. It always shows who was eligible to vote, and never shows how or when anyone voted. Whether each person voted appears only if enough people took part: at least the poll's quorum (if set), otherwise at least half of eligible voters, and never fewer than three votes.
+
+![The View votes participation list on a closed anonymous poll showing eligible voters without revealing their choices](anonymous_view_votes.png)
 
 Group members and the poll's voters also see when each person joined the group and who invited them. Group admins also see email addresses, to tell apart people with the same name.
 

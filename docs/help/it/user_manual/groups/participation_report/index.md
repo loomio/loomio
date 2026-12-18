@@ -1,28 +1,28 @@
 ---
 title: Rapporto sulla partecipazione
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: b063461b2e0091c0
+  introduction: b2b170722c8cb2a6
   what-s-in-the-report: aca3abcdcc2f7688
-  actions-per-month: fbdb9024f0e10fc0
-  tag-usage: 5bdc9e48998822c6
+  actions-per-month: fe5f45471c11b7ab
+  tag-usage: 40bbabef1de3c4ad
   actions-per-user: 485c511c187427b0
   voting-record-per-user: cdc3a7eb11024df6
-  users-per-country: b0d3fa073acf0f2b
-  actions-per-country: 67e8810c4f6a09d2
+  users-per-country: b3d3c29933bfcefb
+  actions-per-country: 74f5082b815b78af
 title_source: ee140bf2af2bcf29
 title_generated: 98b3b01240ac4531
 ---
@@ -39,8 +39,6 @@ Ogni membro del gruppo può consultare il rapporto, ma ciascuno vede solo i risu
 
 Per aprire il rapporto, apri **Configurazione** nella pagina del gruppo e seleziona **Rapporto di partecipazione**. In qualsiasi tabella del rapporto, seleziona l'intestazione di una colonna per ordinare i dati in base a quella colonna.
 
-![Voce Rapporto di partecipazione nella pagina di configurazione di Oatmilk Cooperative](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## Cosa contiene il rapporto
@@ -51,7 +49,7 @@ Per aprire il rapporto, apri **Configurazione** nella pagina del gruppo e selezi
 
 Questo grafico mostra il numero di conversazioni, commenti, sondaggi, voti e reazioni per ciascun intervallo di tempo selezionato, così puoi individuare le variazioni nelle attività. Seleziona una voce nella legenda del grafico per nascondere o mostrare la metrica corrispondente.
 
-![Controlli, totali e grafico delle attività del rapporto di partecipazione di Oatmilk Cooperative](group_participation_report_graph.png)
+![Controlli, totali e grafico delle attività del rapporto di partecipazione di All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ Questo grafico mostra il numero di conversazioni, commenti, sondaggi, voti e rea
 
 Questo grafico mostra con quale frequenza sono stati applicati i tag nel periodo selezionato, ad esempio quante discussioni hanno utilizzato un determinato processo decisionale o modello.
 
-![Attività dei tag nel tempo per Produzione, Collaborazioni con caffetterie e Operazioni](group_participation_report_tags.png)
+![Attività dei tag nel tempo per Regate e finanziamenti, Sicurezza e gare e Flotta del club](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ Attiva **Solo delegati** per consultare il registro dei voti dei delegati attual
 
 Questa tabella mostra quanti membri dei gruppi selezionati si trovano in ciascun paese, in base al loro indirizzo IP attuale.
 
-![Utenti per paese nei gruppi selezionati](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Azioni per paese
 
 Questa tabella raggruppa conversazioni, commenti, sondaggi, voti e reazioni in base al paese rilevato per ciascun membro.
-
-![Azioni raggruppate per paese](group_participation_report_actions_per_country.png)

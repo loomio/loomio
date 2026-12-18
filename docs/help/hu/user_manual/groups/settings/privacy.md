@@ -1,26 +1,26 @@
 ---
 title: Csoport adatvédelme
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: cdfbf70ebf9b92ae
+  introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
   follow-an-open-group: 60cdf646e26f4b4e
   closed: fe4da2f032768bca
   secret: dda930893dfc59cc
-  how-people-join: aca325fb6b4d6056
+  how-people-join: ea6820d7c949251e
   group-directory: a9a41ea389fb10ba
   visible-to-parent-group: 96b8595d3bc6ce4b
 generated:
-  introduction: 007b5b05bc6433f7
+  introduction: 12398325e6b3ba2d
   open: daff33e7d00f4fa5
   follow-an-open-group: a753fd8a37fa8252
   closed: f152334a5ced467a
   secret: f5b03dc9759ad3bf
-  how-people-join: 7ead3106ffc4e786
+  how-people-join: a614447f0442023d
   group-directory: f49d5685cf2bb3eb
   visible-to-parent-group: c306b4bac9127b0f
 title_source: 8b4497d54a7fcd97
@@ -31,7 +31,7 @@ title_generated: d40af6560297b51f
 
 # A csoport adatvédelme
 
-Az adatvédelmi beállítások határozzák meg, ki találhatja meg a csoportot, és ki olvashatja a tartalmát. A csoport oldalán nyisd meg a **Beállítások** menüt, válaszd ki **A csoportbeállítások szerkesztése** menüpontot, majd az **Adatvédelem** lehetőséget.
+Az adatvédelmi beállítások határozzák meg, ki találhatja meg a csoportot, és ki olvashatja a tartalmát. A csoport oldalán nyisd meg a **Beállítások** menüt, és válaszd az **Adatvédelem** lehetőséget.
 
 ![A csoport adatvédelmi beállításai](group_privacy_settings.png#width-90)
 
@@ -83,7 +83,7 @@ A **Hogyan csatlakoznak az emberek?** alatt válaszd ki az alábbi csatlakozási
 | **Csatlakozás kérése** | Az emberek csatlakozási kérelmet küldenek, és megvárják a jóváhagyást |
 | **Csak meghívóval** | A csatlakozáshoz meghívó szükséges |
 
-Ha jóváhagyás szükséges, a csatlakozni kívánók kiválasztják a **Csoporthoz csatlakozás** lehetőséget, válaszolnak a csoport csatlakozási kérdésére, és elküldik a csatlakozási kérelmet. A kérdés beállításáról, a kérelmek áttekintéséről és az emberek közvetlen meghívásáról az [Emberek meghívása](/en/user_manual/groups/inviting_people#request-to-join-group) oldalon olvashatsz.
+Ha jóváhagyás szükséges, a csatlakozni kívánók kiválasztják a **Csoporthoz csatlakozás** lehetőséget, válaszolnak a csoport csatlakozási kérdésére, és elküldik a csatlakozási kérelmet. A kérdés beállításáról, a kérelmek áttekintéséről és az emberek közvetlen meghívásáról a [Tagok](/en/user_manual/groups/member_management#request-to-join-group) oldalon olvashatsz.
 
 <!-- translation-section: group-directory -->
 

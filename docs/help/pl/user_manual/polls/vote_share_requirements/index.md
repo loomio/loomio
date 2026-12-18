@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: a1bb7f79c16bdbe9
-  eligible-voters-and-votes-cast: 42125e6966567ace
+  introduction: 3bfc53466228dee6
+  eligible-voters-and-votes-cast: ab82e2b541e3c9ad
   different-vote-share-requirements: '089a89ad0b0b6d86'
-  detailed-example: 7a47f84d61ea864c
+  detailed-example: c8f7824757067654
 title: Wymagania dotyczące udziału głosów
 title_source: a654891ca817844e
 title_generated: 21ceb94db06b2a1c
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -29,15 +29,11 @@ Możesz połączyć wymagania dotyczące udziału głosów z [kworum](/en/user_m
 
 W formularzu propozycji wybierz ikonę edycji obok opcji.
 
-![Ikona edycji obok opcji Zgadzam się](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Uprawnieni głosujący i oddane głosy
 
 Podstawą obliczania odsetka mogą być **Oddane głosy** lub **Uprawnieni wyborcy**.
-
-![Wybór oddanych głosów lub uprawnionych głosujących jako podstawy wymaganego udziału głosów](./eligible-vs-cast.png)
 
 **Uprawnieni wyborcy** to wszystkie osoby, które mogą głosować nad propozycją. **Oddane głosy** to wyłącznie głosy, które zostały przesłane.
 
@@ -67,16 +63,16 @@ Możesz też dodać wymagania do [szablonu ankiety](/en/user_manual/polls/poll_t
 
 ## Szczegółowy przykład
 
-Spółdzielnia Oatmilk decyduje, czy przeprowadzić sześciotygodniową próbę korzystania z butelek zwrotnych. Pięć osób jest uprawnionych do głosowania.
+All Hands Sailing Club głosuje nad wnioskiem statutowym dotyczącym ustalenia rocznych składek na lata 2026–27 w wysokości 165 $ (stawka standardowa) oraz 75 $ (stawka studencka i ulgowa). Pięciu członków komitetu jest uprawnionych do głosowania.
 
-Proces przyjęty w spółdzielni wymaga poparcia co najmniej 75 procent uprawnionych głosujących. Jamie edytuje opcję **Zgoda** w propozycji, włącza wymaganie dotyczące udziału głosów i ustawia je na **Co najmniej 75% uprawnionych wyborców**.
+Statut klubu wymaga poparcia co najmniej 75 procent uprawnionych głosujących. Ryan edytuje opcję **Zgoda** w propozycji, włącza wymaganie dotyczące udziału głosów i ustawia je na **Co najmniej 75% uprawnionych wyborców**.
 
-![Opcja Zgadzam się wymagająca poparcia co najmniej 75 procent uprawnionych głosujących](./agree-vote-option.png)
+![Opcja Zgadzam się wymagająca poparcia co najmniej 75 procent uprawnionych głosujących, z widocznym przełącznikiem Uprawnieni wyborcy i Oddane głosy](./agree-vote-option.png)
 
-Jamie ustawia też kworum na 60 procent. Jamie i Samira oddają głosy „Zgadzam się”. Wszystkie przesłane głosy popierają propozycję, ale stanowią tylko 40 procent głosów uprawnionych głosujących, więc żadne z wymagań nie jest spełnione.
+Ryan ustawia też kworum na 60 procent. Ryan i Jo oddają głosy „Zgadzam się”. Wszystkie przesłane głosy popierają propozycję, ale stanowią tylko 40 procent głosów uprawnionych głosujących, więc żadne z wymagań nie jest spełnione.
 
 ![Dwie z pięciu osób oddały głosy Zgadzam się i żadne z wymagań nie jest spełnione](./first-vote-breakdown.png)
 
-Następnie Alex i Morgan wybierają „Zgadzam się”, a Taylor wybiera „Nie zgadzam się”. Wszystkie pięć osób oddaje głos, dzięki czemu kworum zostaje osiągnięte, a cztery z pięciu uprawnionych osób popierają propozycję. Poparcie na poziomie 80 procent przekracza wymagany udział głosów wynoszący 75 procent, więc przy obu wymaganiach pojawiają się zielone znaczniki wyboru.
+Następnie Hannah i Tessa wybierają „Zgadzam się”, a Liam wybiera „Nie zgadzam się”. Wszystkie pięć osób oddaje głos, dzięki czemu kworum zostaje osiągnięte, a cztery z pięciu uprawnionych osób popierają propozycję. Poparcie na poziomie 80 procent przekracza wymagany udział głosów wynoszący 75 procent, więc przy obu wymaganiach pojawiają się zielone znaczniki wyboru.
 
 ![Wszystkie pięć osób oddało głos i oba wymagania są spełnione](./final-vote-breakdown.png)

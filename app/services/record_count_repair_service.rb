@@ -111,7 +111,7 @@ class RecordCountRepairService
           connection.exec_query("#{counts} SELECT COUNT(*) FROM #{table}, counts WHERE #{comparison}").rows.first.first
         else
           assignments = columns.map { |column| "#{column} = counts.#{column}" }.join(', ')
-          connection.exec_update("#{counts} UPDATE #{table} SET #{assignments} FROM counts WHERE #{comparison}")
+          connection.update("#{counts} UPDATE #{table} SET #{assignments} FROM counts WHERE #{comparison}")
         end
       end
       { drifted: changed, updated: @dry_run ? 0 : changed, deferred: ids.size - locked_ids.size }

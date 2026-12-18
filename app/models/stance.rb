@@ -60,7 +60,7 @@ class Stance < ApplicationRecord
   is_mentionable  on: :reason
   include HasRichText
 
-  is_rich_text on: :reason
+  is_rich_text on: :reason, materialize_tasks: false
 
   belongs_to :poll, required: true
   belongs_to :inviter, class_name: 'User'

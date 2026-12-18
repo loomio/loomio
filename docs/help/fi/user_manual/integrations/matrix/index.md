@@ -1,14 +1,14 @@
 ---
 title: Matrix
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: 97bba1ba8be583a4
+  introduction: 49db776c0d2b631c
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
 ---
@@ -29,9 +29,7 @@ Tässä ohjeessa käytetään Element-sovellusta.
 
 2. Avaa Loomio-ryhmäsi **asetukset**, valitse **Chat-integraatiot** ja lisää **Matriisi**-chat-integraatio.
 
-   ![Loomion Matrix-botin valikko](loomio-add-matrix-bot.png)
-
-   ![Loomion Matrix-botin lomake](loomio-matrix-bot-form.png)
+   ![Matrix-chat-integraatiolomake, jossa näkyvät nimi-, kotipalvelimen URL-, käyttöoikeustunnus- ja huonetunnistekentät](loomio-matrix-bot-form.png)
 
 3. Avaa Elementissä botin tilivalikko ja valitse **Kaikki asetukset**.
 

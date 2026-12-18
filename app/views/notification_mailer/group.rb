@@ -7,11 +7,11 @@ class Views::NotificationMailer::Group < Views::NotificationMailer::Layout
     @recipient = recipient
     @event_key = event_key
     @group = topic_item.itemable
-    @membership = @group.all_memberships.find_by!(user_id: recipient.id)
+    @membership = @group.all_memberships.find_by(user_id: recipient.id)
   end
 
   def view_template
-    url = membership_url(@membership)
+    url = (@event_key == "task_due" || @membership.nil?) ? group_url(@group) : membership_url(@membership)
 
     render Views::NotificationMailer::Common::Notification.new(
       topic_item: @topic_item,
@@ -31,15 +31,24 @@ class Views::NotificationMailer::Group < Views::NotificationMailer::Layout
       )
     end
 
-    div(class: "email-actions") do
-      render Views::NotificationMailer::Common::Button.new(
-        url: url,
-        text: t(:"email.to_join_group.accept_invitation")
-      )
-    end
+    if @event_key == "task_due"
+      div(class: "email-actions") do
+        render Views::NotificationMailer::Common::Button.new(
+          url: url,
+          text: t(:"email.view_group")
+        )
+      end
+    else
+      div(class: "email-actions") do
+        render Views::NotificationMailer::Common::Button.new(
+          url: url,
+          text: t(:"email.to_join_group.accept_invitation")
+        )
+      end
 
-    unless @recipient.email_verified
-      p { plain t(:"email.to_join_group.accepting_is_important") }
+      unless @recipient.email_verified
+        p { plain t(:"email.to_join_group.accepting_is_important") }
+      end
     end
 
     div(class: "email-branding") do

@@ -10,8 +10,6 @@ Every group member can view the report, but each person only sees results for gr
 
 To open the report, open **Settings** on the group page and select **Participation report**. In any table in the report, select a column heading to sort by that column.
 
-![Participation report action on the Oatmilk Cooperative settings page](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## What's in the report
@@ -22,7 +20,7 @@ To open the report, open **Settings** on the group page and select **Participati
 
 This graph shows how many threads, comments, polls, votes, and reactions happened during each selected time interval so you can spot changes in activity. Select a label on the graph to hide or show that metric.
 
-![Participation report controls, totals, and activity graph for Oatmilk Cooperative](group_participation_report_graph.png)
+![Participation report controls, totals, and activity graph for All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -30,7 +28,7 @@ This graph shows how many threads, comments, polls, votes, and reactions happene
 
 This chart shows how often tags were applied during the selected time frame, such as how many discussions used a particular decision process or template.
 
-![Tag activity over time for Production, Cafe partnerships, and Operations](group_participation_report_tags.png)
+![Tag activity over time for Regatta and Funding, Safety and Racing, and Club Fleet](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -58,12 +56,8 @@ Turn on **Delegates only** to review the voting record of current delegates. The
 
 This table shows how many members of the selected groups are in each country, based on their current IP address.
 
-![Users per country in the selected groups](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Actions per country
 
 This table groups threads, comments, polls, votes, and reactions by the country detected for each member.
-
-![Actions grouped by country](group_participation_report_actions_per_country.png)

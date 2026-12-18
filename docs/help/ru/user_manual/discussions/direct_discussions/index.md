@@ -1,15 +1,15 @@
 ---
 title: Прямые обсуждения
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 158778351e107ebb
+  introduction: cc50449319b85954
   contacting-someone-via-a-direct-discussion: 58cb533124aad496
 title_source: ccfab058f1f7c146
 title_generated: 3b2714e95324aa62
@@ -25,7 +25,7 @@ title_generated: 3b2714e95324aa62
 
 В личных обсуждениях доступны те же комментарии, опросы и инструменты форматирования, что и в обсуждениях группы. Они подходят для личных разговоров или черновиков, когда подгруппа не нужна.
 
-![Форма личного обсуждения без выбранной группы, с Самирой Патель в поле «Приглашать»](direct-discussion-example.png)
+![Форма личного обсуждения без выбранной группы, с Райаном Тейном в поле «Приглашать»](direct-discussion-example.png)
 
 Откройте **Все группы** и выберите **Личные** в разделе **Ветки** (или нажмите на количество личных веток на карточке **Ветки**), чтобы увидеть ваши личные обсуждения. Затем выберите **Новая ветка**, чтобы начать личное обсуждение. Вы также можете открыть **Люди** в разделе **Все группы** и выбрать **Личная ветка** рядом с именем человека.
 

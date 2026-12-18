@@ -1,38 +1,38 @@
 ---
 title: Коментарі
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
   introduction: '09065cd966dd759c'
-  reading-comments: 2804dad52c91aca3
-  writing-a-comment: bb5c73b74d132614
-  mentioning-people: 9bb2c97436dfdb2b
-  replying-to-a-comment: 94881aeeea2dd484
-  reactions: a8452bef7d012db9
-  translating-comments: 01aa349a9089f52d
+  reading-comments: b288b3fb2d19b2d2
+  writing-a-comment: eac8ea03d6515923
+  mentioning-people: d47074ce21ff4550
+  replying-to-a-comment: '070597566fa89200'
+  reactions: a1d930e5b4dccd60
+  translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: 32582adec1903fef
-  copy-a-comment-link: 84cd4cdaa9ab0c84
-  view-notification-history: 36aa5fdd35851ea4
-  discard-restore-or-delete-a-comment: 751207a4a9e0f998
+  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  copy-a-comment-link: c9fb6b917e5bc5ba
+  view-notification-history: '04280888177283ca'
+  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
 generated:
   introduction: 87182c565da2da3d
-  reading-comments: 03b0833f60168fa8
-  writing-a-comment: 42596e2b058e6acf
-  mentioning-people: db0e173c27e5888a
-  replying-to-a-comment: 5f3b4f0ea993e25e
-  reactions: 7eaeb1e79dd32057
-  translating-comments: bc40864836567bfe
+  reading-comments: 4fb8cc4014e662d8
+  writing-a-comment: f60b842880396770
+  mentioning-people: '082e04167edb1d65'
+  replying-to-a-comment: 164b502935c5f4ca
+  reactions: 53e2479bf9000cbc
+  translating-comments: 8c2ee4679163f8a9
   comment-actions: f06fd7edec0c3098
   add-a-comment-to-jump-to: c7f6a82d37b72ca1
-  edit-a-comment-and-view-changes: 96fbc22cf1dacb2a
-  copy-a-comment-link: 82c737ff6108260f
-  view-notification-history: 44570d6f12725d8c
-  discard-restore-or-delete-a-comment: 98163c1bf6f91569
+  edit-a-comment-and-view-changes: f00ad0c75a6074ed
+  copy-a-comment-link: 27698a3c85a2b581
+  view-notification-history: b123c17f873baa70
+  discard-restore-or-delete-a-comment: ec343d1830e5c7a9
 title_source: 355f79f29d7d3c2d
 title_generated: 36555c1f9aead291
 ---
@@ -51,7 +51,7 @@ title_generated: 36555c1f9aead291
 
 Непрочитані коментарі мають синю позначку **новий** біля часу публікації.
 
-![](../using_discussions/thread_unread_comments.png)
+![Непрочитані коментарі, позначені синім значком «новий» у темі клубу](../using_discussions/thread_unread_comments.png)
 
 <!-- translation-section: writing-a-comment -->
 
@@ -61,23 +61,15 @@ title_generated: 36555c1f9aead291
 
 Виберіть **Опублікувати коментар**, щоб опублікувати його.
 
-![](../using_discussions/comment.png)
-
 Під час написання коментарів доступні всі інструменти з розділу [Форматування тексту та прикріплення файлів](/en/user_manual/discussions/formatting/).
 
 <!-- translation-section: mentioning-people -->
 
 ## Згадування людей
 
-Введіть **@**, почніть вводити ім’я людини та виберіть її зі списку. Згадка одразу надсилає цій людині сповіщення, щоб привернути її увагу або попросити відповісти.
+Введіть **@**, почніть вводити ім’я людини або назву групи та виберіть їх зі списку. Згадка людини одразу надсилає їй сповіщення, щоб привернути її увагу або попросити відповісти; згадка групи сповіщає всіх у групі.
 
-![Згадка Саміри Патель у коментарі](../notifying_people/comment_mention.png)
-
-Щоб сповістити всіх у групі, введіть **@**, почніть вводити назву групи та виберіть її зі списку.
-
-![Пошук Oatmilk Cooperative під час написання згадки групи](../notifying_people/mentioning_group_1.png)
-
-![Oatmilk Cooperative вибрано для згадки групи](../notifying_people/mentioning_group_2.png)
+![Форма написання коментаря зі згадкою учасника та відкритим меню автодоповнення для згадки групи](../notifying_people/comment_mention.png)
 
 Згадка людини не надає їй доступу до теми. Скористайтеся дією **Запросити людей** на бічній панелі теми, якщо ця людина ще не є учасником теми.
 
@@ -89,7 +81,7 @@ title_generated: 36555c1f9aead291
 
 Виберіть **Відповісти** під коментарем, щоб відповісти на нього. Loomio автоматично додає @згадку автора коментаря, щоб він отримав сповіщення, коли ви опублікуєте відповідь. Видаліть згадку, якщо ви не хочете надсилати йому сповіщення.
 
-![](../using_discussions/comment_reply.png)
+![Вбудована форма відповіді під коментарем із попередньо заповненою згадкою автора](../using_discussions/comment_reply.png)
 
 Ви також можете відповісти на власний коментар, щоб доповнення з’явилося під ним як вкладений коментар.
 
@@ -101,19 +93,15 @@ title_generated: 36555c1f9aead291
 
 Виберіть значок зі смайликом, щоб додати реакцію за допомогою емодзі. Реакції надсилають автору коментаря сповіщення в Loomio без надсилання електронного листа.
 
-![](../using_discussions/reaction.png)
+![Відкрите меню вибору реакцій емодзі для коментаря](../using_discussions/reaction.png)
 
 <!-- translation-section: translating-comments -->
 
 ## Переклад коментарів
 
-Коли коментар написано іншою мовою, ніж ваша, під ним з’являється кнопка **Перекласти**.
+Коли коментар написано іншою мовою, ніж ваша, під ним з’являється кнопка **Перекласти**. Виберіть **Перекласти**, щоб прочитати коментар вашою мовою, або виберіть **Оригінал**, щоб повернутися назад.
 
-![](../using_discussions/comment_translate.png)
-
-Виберіть **Перекласти**, щоб прочитати коментар вашою мовою.
-
-![](../using_discussions/comment_translated.png)
+![Перекладений коментар із видимою кнопкою «Оригінал»](../using_discussions/comment_translated.png)
 
 <!-- translation-section: comment-actions -->
 
@@ -143,17 +131,9 @@ title_generated: 36555c1f9aead291
 - ви написали його й група дозволяє учасникам редагувати власні коментарі; або
 - ви є адміністратором групи й у розділі [Дозволи групи](/en/user_manual/groups/settings/permissions) увімкнено **Адміністратори можуть редагувати коментарі учасників**.
 
-Виберіть **Редагувати** під коментарем, щоб оновити його.
+Виберіть **Редагувати** під коментарем, щоб оновити його. Під відредагованими коментарями відображається посилання **Відредаговано**; виберіть **Відредаговано**, щоб переглянути історію змін. Червоним виділено видалений текст, а зеленим — доданий. Loomio зберігає відомості про те, хто й коли вніс кожну зміну.
 
-![](../using_discussions/comment_edit.png)
-
-Під відредагованими коментарями відображається посилання **Відредаговано**.
-
-![](../using_discussions/comment_show_edits.png)
-
-Виберіть **Відредаговано**, щоб переглянути історію змін. Червоним виділено видалений текст, а зеленим — доданий. Loomio зберігає відомості про те, хто й коли вніс кожну зміну.
-
-![](../using_discussions/comment_edits.png)
+![Модальне вікно історії змін коментаря з виділенням видаленого та доданого тексту](../using_discussions/comment_edits.png)
 
 <!-- translation-section: copy-a-comment-link -->
 
@@ -161,19 +141,13 @@ title_generated: 36555c1f9aead291
 
 Виберіть **Копіювати посилання**, щоб скопіювати пряму URL-адресу коментаря й послатися на нього в іншому місці.
 
-![](../using_discussions/comment_copy_link.png)
-
 <!-- translation-section: view-notification-history -->
 
 ### Перегляд історії сповіщень
 
-Відкрийте меню з трьома крапками (**⋯**) біля коментаря та виберіть **Історія сповіщень**.
+Відкрийте меню з трьома крапками (**⋯**) біля коментаря та виберіть **Історія сповіщень**, щоб побачити, кого сповістили про коментар, коли було надіслано кожне сповіщення та чи було його прочитано, якщо ця інформація доступна.
 
-![Історія сповіщень у меню дій із коментарем](../notifying_people/comment_notification_history.png)
-
-Історія сповіщень показує, кого сповістили про коментар, коли було надіслано кожне сповіщення та чи було його прочитано, якщо ця інформація доступна.
-
-![Історія сповіщень для коментаря зі згадкою Саміри Патель](../notifying_people/comment_notification_example.png)
+![Історія сповіщень для коментаря зі згадкою учасника клубу](../notifying_people/comment_notification_example.png)
 
 <!-- translation-section: discard-restore-or-delete-a-comment -->
 
@@ -181,13 +155,9 @@ title_generated: 36555c1f9aead291
 
 Відхилення коментаря приховує його вміст у темі, залишаючи позначку, щоб його можна було відновити пізніше. Щоб відхилити власний коментар, відкрийте меню з трьома крапками (**⋯**) та виберіть **Відмовитись**. Адміністратори групи можуть відхиляти будь-який коментар.
 
-![](../using_discussions/comment_discard.png)
-
 **Відновлення коментаря**
 
 На місці відхиленого коментаря відображається позначка **Елемент видалено**. Відкрийте її меню з трьома крапками (**⋯**) та виберіть **Відновити**, щоб повернути коментар.
-
-![](../using_discussions/comment_restore.png)
 
 **Видалення коментаря**
 
@@ -195,12 +165,4 @@ title_generated: 36555c1f9aead291
 
 Адміністратори групи можуть видаляти будь-який відхилений коментар. Учасники групи можуть назавжди видаляти власні відхилені коментарі, якщо в [Дозволах групи](/en/user_manual/groups/settings/permissions) увімкнено **Учасники можуть видаляти власні коментарі**.
 
-![](../using_discussions/permissions_delete_comment.png)
-
-Відкрийте меню з трьома крапками (**⋯**) біля запису **Елемент видалено** та виберіть **Видалити**.
-
-![](../using_discussions/comment_delete.png)
-
-Підтвердьте остаточне видалення у вікні запиту.
-
-![](../using_discussions/comment_delete_message.png)
+Відкрийте меню з трьома крапками (**⋯**) біля запису **Елемент видалено**, виберіть **Видалити** та підтвердьте остаточне видалення.

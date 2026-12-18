@@ -1,29 +1,29 @@
 ---
 title: Configuración
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
   who-can-vote: c9cb72fec8cea6aa
@@ -31,28 +31,30 @@ sections:
 generated:
   introduction: badc90bcad849410
   setting-up-a-proposal-or-poll: bb36970da131d96f
-  proposal-and-poll-templates: 6f31bea03b2a5e37
+  proposal-and-poll-templates: fbbfe0dbc7d8e55a
   add-content: b4ce56571a152c20
-  voting-options: 3693e451ecf24d8c
-  edit-voting-options: 72a657bcf3e2fb95
+  voting-options: ec79e77b77b69122
+  edit-voting-options: c3b0d84a32b3e093
   opening-time: e3ef23b60eb9ac68
-  more-settings: e359bf9e05d5d272
+  more-settings: ac306169226707c3
   reminder: d7dbbd46c44a7c3f
   anonymous-voting: 9c3726403e3c457e
-  vote-reason: 512cf33f0a745037
+  vote-reason: 041b3ebfe08ffb26
   hide-results: 7b8c310824687b06
-  managing-polls: 3711abc9c32d6f77
+  managing-polls: b73099efa721cd7c
   edit-poll: 73cd4906ae869921
-  notification-history: ffdba555bbd69a46
+  notification-history: 3bfb70d0ef92e61a
   export-poll: 9f08faf1ee1fceb9
-  print: b57376f9fd398520
-  delete: 06f396595aee5577
+  print: c29b1e0b3e3de1ee
+  delete: aa74be2430967472
   save-bookmark: defb9dd0afe73146
   save-as-template: d5d5dfb5712f7fd3
   who-can-vote: 88e82996c26f7942
   editing-settings-before-voting-opens: 4b46d16d74cd1540
 title_source: 74a883a037bc227f
 title_generated: bb507137e3631379
+needs_review:
+  print: check the interface label "**Imprimir **" for "**Print**"
 ---
 
 <!-- translation-section: introduction -->
@@ -70,8 +72,6 @@ Configura cómo funciona una propuesta o encuesta, quién puede votar y cómo ap
 ### Plantillas de propuestas y encuestas
 
 Elige la plantilla de propuesta o encuesta que quieras usar.
-
-![](proposal_templates.png)
 
 ![El formulario de propuesta, desde el título y los detalles hasta las opciones de votación, la duración, quién puede votar y el panel Más configuraciones contraído](proposal_new.png)
 
@@ -98,8 +98,6 @@ Cada plantilla ofrece opciones de votación predeterminadas. Según la plantilla
 - Arrastra el control de arrastre para cambiar el orden de las opciones de votación.
 - Selecciona **Agregar opción** para agregar una opción de votación cuando la plantilla permita opciones personalizadas.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Editar opciones de votación
@@ -111,7 +109,7 @@ Selecciona el icono del lápiz junto a una opción de votación para editarla:
 - **Significado:** Una frase que explique qué significa elegir esta opción.
 - **Pregunta para el motivo:** Una pregunta que invite a los votantes a explicar lo que han elegido.
 
-![](proposal_edit_option.png)
+![El cuadro de diálogo Editar opción de votación que muestra Nombre de la opción, Icono, Significado y Pregunta para el motivo](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +141,7 @@ Después de iniciar una encuesta con la opción **Solo para personas seleccionad
 
 Abre **Más configuraciones** para configurar los recordatorios, la votación anónima, los motivos de los votos, la visibilidad de los resultados, el [quórum](/en/user_manual/polls/quorum/), la [votación ponderada](/en/user_manual/polls/weighted_voting/) y **Mostrar opciones en orden aleatorio** (disponible en las encuestas de Elegir, Puntuar, Repartir y Ordenar para reducir el sesgo causado por el orden).
 
-![](settings_advanced.png)
+![El panel Más configuraciones expandido que muestra los recordatorios, la votación anónima, los motivos de los votos, la visibilidad de los resultados, el quórum y la votación ponderada](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +181,6 @@ Pide a los votantes que expliquen por qué han votado como lo han hecho. Los aju
 - **Requerido:** Cada votante debe dar un motivo.
 - **Desactivado:** Elimina el campo del motivo del voto.
 
-![](vote_reason_options.png)
-
 Los ajustes condicionales dependen del icono de votación, no del nombre de la opción, por lo que siguen aplicándose si cambias el nombre de En desacuerdo a Objeción. La plantilla de Consentimiento usa **Requerido para estar en desacuerdo o bloquear** de forma predeterminada, la plantilla de Consenso usa **Requerido para bloquear** y las demás plantillas usan **Opcional**. El autor de la encuesta puede cambiar este ajuste para una encuesta concreta.
 
 **Limitar el motivo a un máximo de 500 caracteres:** Esta opción está marcada de forma predeterminada para mantener concisos los motivos de los votos. Desmárcala para permitir motivos más largos.
@@ -210,7 +206,7 @@ Antes de que se abra la votación, cualquier persona con permiso para editar la 
 
 Abre el menú de tres puntos en la parte inferior derecha de la encuesta.
 
-![](proposal_edit.png)
+![Una tarjeta de encuesta con su menú de gestión de tres puntos abierto](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +228,7 @@ Los admins del grupo pueden guardar plantillas. Los miembros también pueden gua
 
 El **Historial de notificaciones** muestra quién recibió una notificación y si cada notificación se ha leído.
 
-![](proposal_notification_history.png)
+![La ventana modal del Historial de notificaciones que muestra quién recibió una notificación sobre una encuesta y si cada notificación se ha leído](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -244,17 +240,15 @@ Selecciona **Exportar** para descargar el estado y los resultados de la encuesta
 
 ### Imprimir
 
-Abre el menú de tres puntos del hilo y selecciona **Imprimir ** para abrir una vista HTML de la discusión y sus encuestas que puedas imprimir. Puedes imprimirla o guardarla como PDF para publicarla o archivarla.
+Abre el menú de tres puntos del hilo y selecciona **Imprimir** para abrir una vista HTML imprimible de la discusión y sus encuestas. Puedes imprimirla o guardarla como PDF para publicarla o archivarla.
 
-![](proposal_print.png#width-80)
+![Un informe HTML imprimible de una discusión y los resultados de su encuesta](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Eliminar
 
 Selecciona **Eliminar** y confirma para eliminar permanentemente la encuesta. Las encuestas eliminadas no se pueden restaurar. Queda un marcador de **Elemento eliminado** en el hilo.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

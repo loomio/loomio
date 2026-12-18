@@ -2,27 +2,27 @@
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: 378ebc414b1b169d
   when-to-use-score: 30aa02dd2f87c964
-  example-score-possible-trial-locations: d8b3aa4a03baabad
-  set-up-the-poll: 956fb7a1418c95f4
-  vote: 6d817e24e8faa9a2
-  read-the-results: 319ad2da0c574381
-  share-an-outcome: fe702887e162a29f
+  example-score-possible-trial-locations: ffb2937a0946f300
+  set-up-the-poll: 1a0f17de819cc39c
+  vote: 072c33bf891bf1cf
+  read-the-results: 62b370fa71fb77cd
+  share-an-outcome: 4814a6e3c2f92966
 title: 점수
 title_source: 38e5a46cbc5ad328
 title_generated: 276516218c1cd127
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ translated:
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## 예시: 시범 운영 후보 장소에 점수 매기기
+## 예시: 레가타 개최지에 점수 매기기
 
-오트밀크 협동조합은 회수형 병 시범 운영을 위한 장소를 선정하고 있습니다. 멤버들에게 고객 접근성, 직원의 업무 여력, 보관 공간, 회수 운송을 고려하여 네 장소에 0점(**부적합**)부터 10점(**이상적**)까지 점수를 매기도록 요청합니다.
+올 핸즈 세일링 클럽은 봄 클럽 대항 레가타의 개최지를 선정하고 있습니다. 멤버들에게 바람막이 여건, 진수대 수용량, 트레일러 주차 공간, 관람객 접근성을 고려하여 네 개최지에 0점(**부적합**)부터 10점(**이상적**)까지 점수를 매기도록 요청합니다.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ translated:
 
 모든 선택지에 똑같이 적용되는 질문 하나를 제시하세요. 평가할 항목을 추가하고 **최저 점수**와 **최고 점수**를 설정한 다음, 상세 설명에 양 끝 점수의 의미를 설명하세요. 선택지의 의미를 추가하여 각 항목의 범위를 명확히 할 수 있습니다.
 
-![](form.png)
+![네 개최지와 최저 및 최고 점수 범위가 표시된 점수 투표 양식](form.png)
 
 참여자가 일관되게 적용할 수 있는 척도를 선택하세요. 0–5점 척도는 빠르게 사용할 수 있고, 0–10점 척도는 더 세밀하게 구분할 수 있습니다. 질문에 적합한 범위에서 가장 간단한 척도를 사용하세요. 범위가 넓다고 항상 더 나은 결과를 얻는 것은 아닙니다.
 
@@ -67,9 +67,9 @@ translated:
 
 ## 투표하기
 
-참여자는 슬라이더를 움직여 모든 선택지에 점수를 매깁니다. 이 예시에서 투표자는 중앙역 카페에 8점, 강변 시장에 6점, 대학교 푸드코트에 7점, 항구 사무실에 5점을 매깁니다.
+참여자는 슬라이더를 움직여 모든 선택지에 점수를 매깁니다. 이 예시에서 투표자는 **셸터드 이너 베이**에 9점, **아우터 하버 코스**에 7점, **이스트 포인트 마리나**에 8점, **사우스 코브 비치**에 5점을 매깁니다.
 
-![](voting.png)
+![슬라이더로 네 레가타 개최지에 점수를 매기고 투표 이유를 추가하는 화면](voting.png)
 
 투표 이유에는 투표자가 척도를 어떻게 적용했는지 설명합니다. 이를 통해 그룹은 낮은 점수가 실질적인 우려 때문인지, 정보 부족 때문인지 구분할 수 있습니다.
 
@@ -83,9 +83,9 @@ translated:
 - **평균**: 점수의 평균
 - **투표자**: 해당 선택지에 점수를 매긴 사람 수
 
-![](results.png)
+![각 개최지의 총점, 평균 점수, 투표자 수가 표시된 점수 투표 결과](results.png)
 
-이 예시에서는 **중앙역 카페**의 평균이 7.5점으로 가장 높습니다. **항구 사무실**의 평균은 5.25점으로 가장 낮고, 강변 시장과 대학교 푸드코트는 7점으로 동점입니다. 초대받은 다섯 명 중 네 명이 투표했으므로, 한 명은 아직 응답하지 않았습니다.
+이 예시에서는 **셸터드 이너 베이**의 평균이 8.5점으로 가장 높고, **아우터 하버 코스**가 7.5점, **이스트 포인트 마리나**가 7점으로 뒤를 이으며, **사우스 코브 비치**의 평균은 5.25점으로 가장 낮습니다.
 
 선택지별 투표자 수가 비슷할 때만 평균을 비교하세요. 작은 차이를 의미 있는 차이로 판단하기 전에 투표 이유를 읽어 보세요.
 
@@ -94,5 +94,3 @@ translated:
 ## 결론 공유
 
 투표가 마감되면 결론을 공유하세요. 점수에 따라 어떤 조치를 취할지, 동점은 어떻게 처리할지 설명하세요. 결론에 관한 자세한 내용은 [결론 공유](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome)를 참고하세요.
-
-![평균 점수가 가장 높은 장소를 선택한 결론](outcome.png)

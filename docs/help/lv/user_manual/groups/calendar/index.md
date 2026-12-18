@@ -1,13 +1,13 @@
 ---
 sections:
-  introduction: d9a67009bf19f01e
+  introduction: 16f1b029c34c2d76
   subscribe: 99fdec315afe95c0
   privacy-and-updates: 50c85f8702c6be2e
   views: 77d7b2f225208407
   dashboard-calendar: 5e0beeda3e15a79f
   external-calendars: 1979845bfc76490a
 generated:
-  introduction: ef93dab24587f343
+  introduction: bbe73f7ed28deb4b
   subscribe: 1015f79e2722041b
   privacy-and-updates: ea3d338bc93abc50
   views: 38bd3d4d977f2603
@@ -16,11 +16,11 @@ generated:
 title: Kalendārs
 title_source: d5d0a30b517e3bea
 title_generated: 4dc89f4531e68002
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/calendar/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Cilne **Kalendārs** apvieno tavas grupas gaidāmos pasākumus, balsošanas term
 
 ![Grupas kalendārs mēneša skatā](group_calendar.png)
 
-Kalendārs pēc noklusējuma ir izslēgts, lai grupām, kurām tas nav nepieciešams, saglabātos vienkāršāks interfeiss. Grupas administratori to var jebkurā laikā ieslēgt sadaļā **Iestatījumi → Funkcijas** (skat. [Grupas funkcijas](/en/user_manual/groups#group-features)).
+Kalendārs pēc noklusējuma ir izslēgts, lai grupām, kurām tas nav nepieciešams, saglabātos vienkāršāks interfeiss. Grupas administratori to var jebkurā laikā ieslēgt sadaļā **Iestatījumi → Funkcijas**.
 
 <!-- translation-section: views -->
 

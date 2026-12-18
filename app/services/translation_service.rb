@@ -84,10 +84,18 @@ class TranslationService
     end.uniq
   end
 
+  GOOGLE_LOCALE_ALIASES = {
+    "nb" => "no",
+    "nn" => "no"
+  }.freeze
+
   def self.locale_for_google(locale)
     locale = locale.to_s.downcase.gsub("_", "-")
+    return GOOGLE_LOCALE_ALIASES[locale] if GOOGLE_LOCALE_ALIASES.key?(locale)
     return locale if GOOGLE_LOCALES.include?(locale)
-    locale.split("-")[0]
+
+    base = locale.split("-")[0]
+    GOOGLE_LOCALE_ALIASES.fetch(base, base)
   end
 
   def self.supported_locale?(locale)

@@ -1,32 +1,34 @@
 ---
 title: Visita rápida
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  group-page: 827b8f02bbbb4e12
+  tabs: 3e202c9986a049e9
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: d71bbbd8a059f5db
+  all-groups: 580fda3e4cc7311d
 generated:
   introduction: c0420cf8c0e603ff
-  group-page: 8903b12072f7d048
-  tabs: f84183def6497a4d
-  sidebar: 84ac6998e252e9b3
-  user-settings: dfedf00cc0ad427c
-  notifications: c923184a96ef129d
+  group-page: 56335fd982f26b5a
+  tabs: 45ea74853a93bf5e
+  sidebar: b30c327ce99108fd
+  user-settings: daa09e8002d06453
+  notifications: 5d5a78a419c467d0
   what-to-do-next: 3552ba2afa5b40d9
   mobile-navigation: 96dba644e3190206
-  all-groups: 8d450ac9b0881900
+  all-groups: e7df8fac4765e68e
 title_source: c41a33370cd580dd
 title_generated: fee22aa81fb97856
+needs_review:
+  tabs: check the interface label "**Configuración **" for "**Settings**"
 ---
 
 <!-- translation-section: introduction -->
@@ -41,7 +43,7 @@ Esta página presenta las partes principales de Loomio y dónde encontrar tu tra
 
 La página de inicio de tu grupo describe el grupo y ofrece enlaces a su trabajo.
 
-![](group_example.png)
+![Página de inicio del grupo All Hands Sailing Club con tarjetas de navegación y lista de hilos](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -53,9 +55,9 @@ Las tarjetas de navegación debajo de la descripción del grupo muestran:
 - **Sondeos**: Las encuestas abiertas y cerradas del grupo, incluidas las que esperan tu voto.
 - **Integrantes**: Las personas que pertenecen al grupo, con un acceso directo para invitar a nuevos miembros.
 - **Archivos**: Los archivos adjuntos a discusiones, comentarios, propuestas y encuestas de todo el grupo, para que puedas encontrar un documento sin recordar dónde se compartió.
-- **Tareas**: Las tareas pendientes y completadas del grupo, con filtros por estado, fecha de vencimiento, persona asignada y etiquetas.
+- **Listas de tareas**: Los elementos de listas de tareas abiertos, completados y descartados en los hilos desbloqueados de todo el grupo, con filtros por estado, persona asignada y etiquetas.
 - **Marcadores**: Las discusiones, los comentarios, las encuestas, los votos y las conclusiones que has guardado como marcadores en el grupo.
-- **Configuración **: La administración del grupo, las opciones de membresía, la configuración de notificaciones, las integraciones y la exportación de datos.
+- **Configuración**: La administración del grupo, las opciones de membresía, la configuración de notificaciones, las integraciones y la exportación de datos.
 
 Consulta [Buscar contenido](/en/user_manual/overview/finding-content) para obtener ayuda con las búsquedas, los filtros, las etiquetas, los marcadores y las discusiones sin leer.
 
@@ -65,7 +67,7 @@ Consulta [Buscar contenido](/en/user_manual/overview/finding-content) para obten
 
 Selecciona **Todos los grupos** en la barra lateral para ver tu trabajo en todos los grupos a los que perteneces. Esta página utiliza las mismas tarjetas de navegación que la página de un grupo, con **Hilos** (incluidos los hilos sin leer y los hilos directos), **Sondeos**, **Personas** (un directorio con buscador de las personas con las que compartes grupos, que muestra quién ha estado en línea recientemente), **Archivos**, **Tareas** y **Marcadores**.
 
-![](all_groups.png)
+![Panel de Todos los grupos que muestra los hilos de All Hands Sailing Club y sus subgrupos](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +75,7 @@ Selecciona **Todos los grupos** en la barra lateral para ver tu trabajo en todos
 
 Abre la barra lateral con el botón de menú (**☰**) de la esquina superior izquierda en ordenador o de la barra de navegación inferior en móvil.
 
-![](sidebar.png)
+![Barra lateral izquierda con Todos los grupos, All Hands Sailing Club y sus subgrupos](sidebar.png)
 
 Usa la barra lateral para cambiar entre **Todos los grupos**, tus grupos y subgrupos, y para crear un grupo o subgrupo. Cuando la barra lateral esté cerrada, selecciona el nombre del grupo (o **Todos los grupos**) en la parte superior de la página para cambiar de grupo o crear uno nuevo. La barra lateral también contiene enlaces al manual de usuario y al soporte.
 
@@ -83,8 +85,6 @@ Usa la barra lateral para cambiar entre **Todos los grupos**, tus grupos y subgr
 
 Selecciona tu nombre en la barra lateral para abrir **Configuración de usuario**.
 
-![](user_settings_sidebar.png)
-
 Desde Configuración de usuario, puedes editar tu perfil, cambiar la configuración de las notificaciones, elegir un tema (Claro, Oscuro o Sistema operativo), gestionar tu contraseña, tus claves de acceso y el acceso a la API, fusionar cuentas, cerrar sesión o desactivar y eliminar tu cuenta.
 
 <!-- translation-section: notifications -->
@@ -93,7 +93,7 @@ Desde Configuración de usuario, puedes editar tu perfil, cambiar la configuraci
 
 Selecciona el icono de la campana en la esquina superior derecha en ordenador o en la barra de navegación inferior en móvil para abrir tus notificaciones dentro de la aplicación. Un indicador muestra cuándo tienes notificaciones sin leer.
 
-![](../users/email_settings/in_app_notifications.png)
+![Menú desplegable de notificaciones dentro de la aplicación que muestra una nueva discusión, una invitación a votar y una mención](../users/email_settings/in_app_notifications.png)
 
 Consulta [Notificaciones](/en/user_manual/users/email_settings) para conocer las notificaciones dentro de la aplicación, las preferencias de correo electrónico y la configuración de las notificaciones de grupos y discusiones.
 

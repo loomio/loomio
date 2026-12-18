@@ -1,19 +1,19 @@
 ---
 title: Закладкі
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4526320029ca0268
-  save-a-bookmark: 3855beff6126a218
-  view-your-bookmarks: 36d441a4ada6425f
+  save-a-bookmark: ce63e187b8cae1a1
+  view-your-bookmarks: 23a3dde1be726288
   remove-a-bookmark: 5e66cedf4b86c3fa
 generated:
   introduction: a280581144b3ac19
-  save-a-bookmark: 1c10088811f88f5c
-  view-your-bookmarks: '077379a83da86adf'
+  save-a-bookmark: 6406f46ee7d475fe
+  view-your-bookmarks: edb16de4b9e33fb4
   remove-a-bookmark: e97f3439a4fd57e7
 title_source: 96316f0f6404dbe1
 title_generated: 9ca3f43265498c75
@@ -39,7 +39,7 @@ title_generated: 9ca3f43265498c75
 
 Адкрыйце меню дзеянняў элемента і выберыце **Захаваць закладку**. Меню дзеянняў звычайна пазначана трыма кропкамі. Для абмеркавання скарыстайцеся меню дзеянняў побач з яго назвай; для каментарыя, голасу, прапановы, апытання або высновы скарыстайцеся меню на адпаведным элеменце.
 
-![](save_bookmark.png)
+![Адкрытае меню дзеянняў каментарыя з вылучаным пунктам «Захаваць закладку»](save_bookmark.png)
 
 <!-- translation-section: view-your-bookmarks -->
 
@@ -49,7 +49,7 @@ title_generated: 9ca3f43265498c75
 
 На старонцы «Закладкі» першымі паказваюцца элементы, якія вы захавалі апошнімі. У кожным радку паказаны тып элемента і звесткі пра аўтарства. Выберыце радок, каб вярнуцца да элемента, захаванага ў закладках.
 
-![](bookmarks_page.png)
+![Старонка «Закладкі» са спісам захаваных высноў, галасоў, апытанняў, каментарыяў і абмеркаванняў з кнопкамі выдалення](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 

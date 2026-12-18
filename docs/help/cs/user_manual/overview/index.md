@@ -2,27 +2,27 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 804277040fede051
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: a8481a548f65dcb9
   how-loomio-works: d8b14c869d61c41c
-  groups: c6ba549930f95b29
-  discussions: 745c35bc3bb9c9b4
-  polls-and-proposals: 0f2d7b121d5fcfbe
+  groups: 101c379801f16cab
+  discussions: a1243e919950db0b
+  polls-and-proposals: 42b534dae960c936
   try-it-out: 5c93b3182dee1414
   how-people-use-loomio: 2bca13e68dfea895
 title: Začínáme
 title_source: 831d0f72d242b7d1
 title_generated: 46fc2ce06261a5a7
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ Loomio má tři hlavní části: skupiny, diskuse a ankety.
 
 ### Skupiny
 
-Skupina je prostor pro spolupráci organizace, týmu nebo komunity. Její úvodní stránka vysvětluje účel skupiny a odkazuje na její vlákna, ankety, členy, soubory, úkoly, záložky a nastavení.
+Skupina je prostor pro spolupráci organizace, týmu nebo komunity. Její úvodní stránka vysvětluje účel skupiny a odkazuje na její vlákna, ankety, členy, soubory, seznamy úkolů, záložky a nastavení.
 
-![](orientation_group.png)
+![Záhlaví, popis a navigační karty skupiny All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Skupina je prostor pro spolupráci organizace, týmu nebo komunity. Její úvodn
 
 Diskuse uchovávají informace i rozhovor o daném tématu na jednom místě. Lidé mohou sdílet kontext, přidávat komentáře, odpovídat, reagovat a pomocí anket směřovat diskusi k závěru.
 
-![](orientation_discussion.png)
+![Diskuse Winter Twilight Racing and On-Water Safety Protocol s kontextem a komentáři](orientation_discussion.png)
 
 Postupem času diskuse vytvářejí prohledávatelný záznam informací, které tvoje skupina zvažovala, a rozhodnutí, která přijala.
 
@@ -67,7 +67,7 @@ Postupem času diskuse vytvářejí prohledávatelný záznam informací, které
 
 Ankety pomáhají skupině zjistit preference, získat rady a přijímat rozhodnutí. Různé šablony anket podporují různé postupy. Návrh vyzývá lidi, aby se vyjádřili k navrhovanému postupu a vysvětlili důvod své odpovědi.
 
-![](orientation_proposal.png)
+![Návrh financování regaty zobrazující podrobnosti a možnosti hlasování Souhlasím, Zdržuji se a Nesouhlasím](orientation_proposal.png)
 
 Ankety mohou být součástí diskuse nebo probíhat samostatně v části **Ankety** na stránce skupiny.
 

@@ -1,18 +1,18 @@
 ---
 title: Vorschläge
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: a880d649a5a743cb
-  choose-a-proposal-template: dba811d1fb0c84f4
+  choose-a-proposal-template: a7991f1eeb330b6b
   other-proposal-templates: 3a51538765b0dab4
   proposal-records: dad69725bfbf4615
 title_source: 834cfc1ee23734e1
@@ -38,7 +38,7 @@ Dieser Abschnitt hilft dir, Loomios Standardvorlagen für Vorschläge auszuwähl
 | [Konsent](consent/) | Kann das ohne Bedenken ausprobiert werden, oder gibt es einen begründeten Einwand? | Die Gruppe Entscheidungen im Konsentverfahren trifft |
 | [Konsens](consensus/) | Wie stehst du zu diesem Vorschlag? | Die Gruppe eine gemeinsame Einigung anstrebt |
 
-![](proposal_templates_list.png)
+![Auswahl der Vorschlagsvorlagen mit Stimmungsbild, Rat, Konsent und Konsens](proposal_templates_list.png)
 
 Wähle die Vorlage, deren Antwortoptionen zu der Frage passen, die du klären möchtest. Jede Vorlagenseite erklärt die Einsatzmöglichkeiten, die Einrichtung, das Abstimmungsformular und das Ergebnis.
 

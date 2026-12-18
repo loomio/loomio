@@ -2,27 +2,27 @@
 sections:
   introduction: c487eb4a8a26eb82
   when-to-use-rank: 7869742bbeba98da
-  example-rank-bottle-designs: 8c36f1564dcba66e
-  set-up-the-poll: 1cf773421fdb4183
-  vote: 5bf5352c85322610
-  read-the-results: 8d5e49429cb260b1
-  share-an-outcome: ba930ebf7ca22f0d
+  example-rank-bottle-designs: d1982feef0f1fa98
+  set-up-the-poll: 4d91b61b6203c9e7
+  vote: e4675cedc5434506
+  read-the-results: ee3a295d37d3452c
+  share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: 869edd4bfd7b9799
   when-to-use-rank: 653fb2e448762e48
-  example-rank-bottle-designs: 72ed56f6672a11fc
-  set-up-the-poll: d7e8af2fe5c478e0
-  vote: 92428e901e862a54
-  read-the-results: 80be55d3c559ab1d
-  share-an-outcome: 65a71d04fbb0517b
+  example-rank-bottle-designs: a96a211807a23696
+  set-up-the-poll: 86ad286039941990
+  vote: 91e5da3622994e66
+  read-the-results: 6e9d8654a6842b13
+  share-an-outcome: cf5a78ece1d0f18b
 title: Ordena
 title_source: a4130d7d2c3a137f
 title_generated: 3aeff87d5456bcbb
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ Ordena utilitza una ordenació basada en punts, no la representació proporciona
 
 <!-- translation-section: example-rank-bottle-designs -->
 
-## Exemple: ordena dissenys d'ampolles
+## Exemple: ordena classes de vela lleugera d'entrenament
 
-Oatmilk Cooperative demana als membres que ordenin quatre dissenys d'ampolles per a la seva prova d'ampolles retornables. Els participants tenen en compte la facilitat de manipulació, la durabilitat, les necessitats dels clients, l'emmagatzematge i la compatibilitat amb l'equip de rentatge.
+All Hands Sailing Club demana als entrenadors i navegants que ordenin quatre classes de vela lleugera per a la seva pròxima ampliació de flota. Els participants tenen en compte l'estabilitat per a principiants, el temps d'aparellament, la disponibilitat de recanvis i l'espai als bastidors de la varada.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -57,7 +57,7 @@ Oatmilk Cooperative demana als membres que ordenin quatre dissenys d'ampolles pe
 
 Indica què es decidirà amb l'ordenació i afegeix les opcions. Configura **Nombre d'opcions** per determinar quantes opcions pot ordenar cada persona. Per exemple, si els votants poden ordenar fins a 3 opcions, la seva primera opció rep 3 punts, la segona rep 2 punts, la tercera rep 1 punt i les opcions que no han ordenat reben 0 punts.
 
-![](form.png)
+![El formulari de l'enquesta Ordena que mostra quatre classes de vela lleugera d'entrenament i el nombre d'opcions](form.png)
 
 Exigeix que s'ordenin totes les opcions quan necessitis un ordre complet. Permet triar menys opcions quan els participants potser no tinguin prou informació per ordenar-les totes. Mostrar les opcions en un ordre aleatori ajuda a evitar que les primeres de la llista tinguin avantatge.
 
@@ -67,9 +67,9 @@ Exigeix que s'ordenin totes les opcions quan necessitis un ordre complet. Permet
 
 Els participants arrosseguen les opcions per posar-les en el seu ordre de preferència, amb el número 1 com a primera opció. Poden afegir un motiu del vot per explicar la seva ordenació.
 
-![](voting.png)
+![Ordenació de quatre classes de vela lleugera per ordre de preferència i addició d'un motiu del vot](voting.png)
 
-En aquest exemple, el votant posa l'**ampolla de vidre ambre de 500 ml** en primer lloc i l'**ampolla de vidre transparent de 500 ml** en segon lloc perquè totes dues s'adapten a l'espai d'emmagatzematge i a l'equip de rentatge existents de la cafeteria.
+En aquest exemple, el votant posa **RS Feva** en primer lloc i explica com connecta l'aprenentatge de vela per a joves i adults amb un manteniment mínim del buc.
 
 <!-- translation-section: read-the-results -->
 
@@ -83,9 +83,9 @@ Els resultats combinen tots els vots en una ordenació global basada en punts. P
 - **Significar**: la seva mitjana de punts per votant; i
 - **Votants**: quantes persones l'han inclòs en la seva ordenació.
 
-![](results.png)
+![Resultats de l'enquesta Ordena que mostren l'ordre de classificació, el percentatge de punts, el total de punts, la mitjana i el nombre de votants](results.png)
 
-En aquest exemple, l'**ampolla de vidre ambre de 500 ml** queda en primer lloc, seguida de l'**ampolla de vidre transparent de 500 ml** i de l'**ampolla de vidre ambre de 750 ml**. El grup pot provar primer el disseny més ben classificat i mantenir la resta en ordre com a opcions de reserva.
+En aquest exemple, **RS Feva** queda en primer lloc, seguida d'**Optimist** i **ILCA / Laser**. El club pot tirar endavant primer la classe més ben classificada i mantenir la resta en ordre com a opcions de reserva.
 
 Diferents patrons de votació poden donar el mateix total de punts. Quan les opcions tinguin puntuacions properes o la decisió sigui important, revisa els vots individuals i els motius dels vots.
 
@@ -94,5 +94,3 @@ Diferents patrons de votació poden donar el mateix total de punts. Quan les opc
 ## Comparteix una conclusió
 
 Quan es tanqui l'enquesta, comparteix una conclusió. Indica quina opció tirarà endavant el grup i què passarà si no funciona. Consulta [Comparteix una conclusió](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) per saber com funcionen les conclusions.
-
-![Una conclusió que tria el disseny d'ampolla més ben classificat](outcome.png)

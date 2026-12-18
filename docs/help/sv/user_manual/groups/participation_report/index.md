@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: 403b54d1c9d4693c
+  introduction: 87109ee22addfd72
   what-s-in-the-report: eaaec7b2479ee61d
-  actions-per-month: d22fb36baac448a6
-  tag-usage: '048b81214e9a2615'
+  actions-per-month: 72ba15a044dec9fd
+  tag-usage: 140b669a90153dbd
   actions-per-user: db19d2362a9e2e7d
   voting-record-per-user: b35cad9b4a4f784d
-  users-per-country: 84dbf3b0667a2603
-  actions-per-country: 75f4e2f8793f1e36
+  users-per-country: 74b1fc0abce32a85
+  actions-per-country: 99971aa4ee61dcef
 title: Deltagande rapport
 title_source: ee140bf2af2bcf29
 title_generated: f5a6da0bcd8b4bb2
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,8 +39,6 @@ Alla gruppmedlemmar kan visa rapporten, men varje person ser bara resultat för 
 
 Öppna **Inställningar** på gruppsidan och välj **Deltagande rapport** för att öppna rapporten. Välj en kolumnrubrik i valfri tabell i rapporten för att sortera efter den kolumnen.
 
-![Alternativet Deltagande rapport på inställningssidan för Oatmilk Cooperative](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## Vad ingår i rapporten?
@@ -51,7 +49,7 @@ Alla gruppmedlemmar kan visa rapporten, men varje person ser bara resultat för 
 
 Diagrammet visar antalet trådar, kommentarer, omröstningar, röster och reaktioner under varje valt tidsintervall så att du kan upptäcka förändringar i aktiviteten. Välj en etikett i diagrammet för att dölja eller visa det måttet.
 
-![Reglage, totalsummor och aktivitetsdiagram i deltaganderapporten för Oatmilk Cooperative](group_participation_report_graph.png)
+![Reglage, totalsummor och aktivitetsdiagram i deltaganderapporten för All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ Diagrammet visar antalet trådar, kommentarer, omröstningar, röster och reakti
 
 Diagrammet visar hur ofta taggar användes under den valda tidsperioden, till exempel hur många diskussioner som använde en viss beslutsprocess eller mall.
 
-![Taggaktivitet över tid för Produktion, Cafésamarbeten och Verksamhet](group_participation_report_tags.png)
+![Taggaktivitet över tid för Regatta och finansiering, Säkerhet och kappsegling samt Klubbflotta](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ Aktivera **Endast ombud** för att granska röstningshistoriken för personer so
 
 Tabellen visar hur många medlemmar i de valda grupperna som finns i varje land, baserat på deras nuvarande IP-adress.
 
-![Användare per land i de valda grupperna](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Åtgärder per land
 
 Tabellen grupperar trådar, kommentarer, omröstningar, röster och reaktioner efter det land som identifierats för varje medlem.
-
-![Åtgärder grupperade efter land](group_participation_report_actions_per_country.png)

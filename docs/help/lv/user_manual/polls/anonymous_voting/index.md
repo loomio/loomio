@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: cb351331a86ae3a2
-  how-anonymous-voting-protects-voters: 2198705be94d6d75
-  while-voting-is-open: 4d5c47e1bdad0510
+  how-anonymous-voting-protects-voters: a4b9a171467eec36
+  while-voting-is-open: 63f7f461ce1f4d20
   votes-cannot-be-changed: 4f134b865b8d7d35
   why-anonymous-votes-do-not-have-reasons: bcc026dec5061a9c
   results-and-exports: 8f0eb9a133f9982c
-  participation-verification: 588913bc41c1f19c
+  participation-verification: 9af4a04b559f9ddc
   reminders: 2206ae88f1e92a44
   what-coordinators-and-administrators-can-see: e6c343aeaec6de49
   limits-of-anonymous-voting: 97ea495face69799
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 44bea24035977dda
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,6 +70,8 @@ Anonīmā aptaujā tiek uzturētas divas atsevišķas ierakstu kopas:
 
 Šī nodalīšana notiek brīdī, kad balss tiek saglabāta — tā nepaļaujas tikai uz vārdu paslēpšanu saskarnē.
 
+![Iestatījums Anonīma balsošana sadaļā Papildu iestatījumi, veidojot aptauju](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Kamēr balsošana ir atvērta
@@ -83,6 +85,8 @@ Kad kāds balso:
 - netiek izveidots balsošanas notikums, paziņojums, e-pasts, komentārs vai aktivitātes ieraksts;
 - pēc iesniegšanas netiek atgriezta izvēļu kopija; un
 - ekrānā tiek parādīts tikai apstiprinājums, ka balss ir reģistrēta.
+
+![Atvērta anonīma aptauja, kas apstiprina, ka tava balss ir reģistrēta, ar rezultātiem, kas paslēpti līdz slēgšanai](anonymous_vote_recorded.png)
 
 Dalības ierakstā netiek saglabāts precīzs laiks, kad persona balsoja, un iesniegtās balsis netiek sakārtotas pēc iesniegšanas laika.
 
@@ -121,6 +125,8 @@ Anonīmu aptauju pēc slēgšanas nevar atvērt no jauna.
 Pēc anonīmas aptaujas slēgšanas ikviens, kurš var redzēt tās rezultātus, var redzēt, kurš piedalījās. Kamēr balsošana ir atvērta, to nevar redzēt neviens.
 
 Izvēlies **Skatīt balsis**, lai redzētu sarakstu. Tajā vienmēr ir redzams, kurš bija tiesīgs balsot, un nekad nav redzams, kā vai kad kāds balsoja. Tas, vai katrs cilvēks ir balsojis, parādās tikai tad, ja piedalījās pietiekami daudz cilvēku: vismaz aptaujas kvorums (ja tas ir iestatīts), pretējā gadījumā vismaz puse no balsstiesīgajiem balsotājiem, un nekad mazāk par trim balsīm.
+
+![Dalības saraksts Skatīt balsis slēgtā anonīmā aptaujā, kurā redzami balsstiesīgie balsotāji, neatklājot viņu izvēles](anonymous_view_votes.png)
 
 Grupas dalībnieki un aptaujas balsotāji redz arī, kad katrs cilvēks pievienojās grupai un kurš viņu uzaicināja. Grupas administratori redz arī e-pasta adreses, lai atšķirtu cilvēkus ar vienādu vārdu.
 

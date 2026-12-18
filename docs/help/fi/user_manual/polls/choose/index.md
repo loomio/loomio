@@ -1,26 +1,26 @@
 ---
 title: Valitse
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
-  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
-  set-up-the-poll: 60f258f0eedb6323
-  vote: 958df5aed5589661
-  read-the-results: da240100a27bb2b4
-  share-an-outcome: f6afc1713b921265
+  example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
+  set-up-the-poll: 8d4447349b731701
+  vote: 396dbdb92bce1473
+  read-the-results: 7460ec3cc864d30d
+  share-an-outcome: 24ba9ecf805d20c8
 generated:
   introduction: c5a7b0d4a2b37704
   when-to-use-choose: bf2a497a9fc4d76a
-  example-set-a-planning-meeting-agenda: ad0db79663f8feaf
-  set-up-the-poll: 3cb0ae24051f7859
-  vote: 7530402fd5030fba
-  read-the-results: 70234886134c04e5
-  share-an-outcome: 07c48004c7ef0120
+  example-set-a-planning-meeting-agenda: 95d22d71210bdc28
+  set-up-the-poll: f7854af4632c5202
+  vote: 592b286fe5c5df0d
+  read-the-results: aadd62caf30e5110
+  share-an-outcome: 36814d2691c8d15f
 title_source: c7f937836f5d82d5
 title_generated: 92978709da089a2a
 ---
@@ -46,9 +46,9 @@ Valinta tallentaa valinnat, mutta ei mieltymysten voimakkuutta tai järjestystä
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Esimerkki: laadi suunnittelukokouksen esityslista
+## Esimerkki: laadi toimikunnan kokouksen esityslista
 
-Oatmilk-osuuskunnan on päätettävä, mitkä palautettavien pullojen kokeilun osa-alueet tarvitsevat eniten aikaa seuraavassa suunnittelukokouksessa. Kyselyssä jokaista pyydetään valitsemaan enintään kaksi aihetta. Kyselyn tiedoissa kerrotaan, miten tuloksia käytetään, ja jokaisesta vaihtoehdosta annetaan riittävästi tietoa, jotta sen voi erottaa muista.
+All Hands Sailing Clubin on päätettävä, mitkä aiheet tarvitsevat eniten aikaa ensi viikon toimikunnan kokouksessa. Kyselyssä jokaista jäsentä pyydetään valitsemaan enintään kaksi aihetta. Kyselyn tiedoissa kerrotaan, miten tuloksia käytetään, ja jokaisesta vaihtoehdosta annetaan riittävästi tietoa, jotta sen voi erottaa muista.
 
 <!-- translation-section: set-up-the-poll -->
 
@@ -56,25 +56,21 @@ Oatmilk-osuuskunnan on päätettävä, mitkä palautettavien pullojen kokeilun o
 
 Anna kyselyn otsikoksi täsmällinen kysymys. Kerro **Tiedot**-kohdassa, mitä osallistujien tulisi ottaa huomioon ja miten tuloksia käytetään. Lisää jokainen vaihtoehto ja määritä sitten **Vähimmäisvalinnat** ja **Maksimi valinnanvaraa**.
 
-![](form.png)
+![Valinta-kyselyn lomake, jossa näkyvät otsikko, tiedot, vaihtoehdot sekä vähimmäis- ja enimmäisvalinnat](form.png)
 
 Aseta molemmiksi rajoiksi 1, kun osallistujien on valittava täsmälleen yksi vaihtoehto. Aseta suurempi enimmäismäärä, kun haluat karsia vaihtoehtoja. Vältä sallimasta niin montaa valintaa, että osallistujat voivat valita lähes kaikki vaihtoehdot, sillä silloin tuloksista on vähemmän hyötyä.
 
 Napsauta vaihtoehdon vieressä olevaa kynäkuvaketta ja lisää selitys vaihtoehdon merkityksestä tai muita lisätietoja. Tästä on hyötyä, jos vaihtoehdon lyhyen nimen voi tulkita eri tavoin.
 
-![](edit_option.png)
-
 Ota **Lisää asetuksia** -kohdassa käyttöön **Näytä vaihtoehdot satunnaisessa järjestyksessä**, jotta ensimmäinen vaihtoehto ei saa etua sijainnistaan.
-
-![](random_order.png)
 
 <!-- translation-section: vote -->
 
 ## Äänestä
 
-Osallistujat valitsevat haluamansa vaihtoehdot vähimmäis- ja enimmäismäärän rajoissa. Tässä esimerkissä äänestäjä valitsee vaihtoehdot **Kahviloiden noutoaikataulu** ja **Pesun työnkulku** ja antaa sitten äänen perustelun, joka yhdistää nämä valinnat kokeiluun.
+Osallistujat valitsevat haluamansa vaihtoehdot vähimmäis- ja enimmäismäärän rajoissa. Tässä esimerkissä äänestäjä valitsee vaihtoehdot **Talven kilpailukalenteri** ja **Nuorisostipendin kriteerit** ja antaa sitten äänen perustelun, jossa selitetään, miksi molemmat vaativat toimikunnan yhteistä linjausta.
 
-![](voting.png)
+![Äänestäminen Valinta-kyselyssä, jossa on valittu kaksi esityslistan aihetta ja annettu äänen perustelu](voting.png)
 
 Äänen perustelu voi kertoa, miksi vaihtoehto on tärkeä ja mitä työtä osallistujat odottavat sen kattavan. Jos perustelut ovat tärkeitä päätöksen kannalta, määritä äänen perustelu pakolliseksi ennen kyselyn aloittamista.
 
@@ -84,14 +80,12 @@ Osallistujat valitsevat haluamansa vaihtoehdot vähimmäis- ja enimmäismäärä
 
 Tulokset näyttävät kunkin vaihtoehdon osuuden kaikista valinnoista, sen valinneiden äänestäjien määrän sekä sen, ketkä ovat vielä äänestämättä. Koska jokainen saattoi valita kaksi vaihtoehtoa, prosenttiosuudet kuvaavat valintojen osuuksia eivätkä ihmisten osuuksia.
 
-![](results.png)
+![Valinta-kyselyn tulokset, joissa näkyy kunkin esityslistan aiheen osuus valinnoista ja äänestäjien määrä](results.png)
 
-Tässä esimerkissä **Kahviloiden noutoaikataulu** on valittu kolme kertaa. **Pesun työnkulku** ja **Palautusasteen raportointi** on kumpikin valittu kaksi kertaa. Tulokset puoltavat sitä, että kahviloiden noutoihin varataan eniten aikaa esityslistalla, ja järjestäjä päättää edelleen, miten jäljelle jäävä aika jaetaan tasatilanteeseen päätyneiden aiheiden kesken.
+Tässä esimerkissä **Talven kilpailukalenteri** on saanut neljä valintaa, **Nuorisostipendin kriteerit** kolme, **Veneluiskan vinssin korjaukset** kaksi ja **Perjantai-illan grillivuorot** yhden. Tulokset puoltavat sitä, että talven kilpailukalenterille ja nuorisostipendin kriteereille varataan eniten aikaa esityslistalla.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Jaa johtopäätös
 
 Kun kysely sulkeutuu, jaa johtopäätös. Kerro, miten ryhmä käyttää tuloksia ja miten mahdolliset tasatilanteet ratkaistaan. Lue [Jaa johtopäätös](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) saadaksesi tietoa johtopäätösten käytöstä.
-
-![Johtopäätös, jossa kahviloiden noutoihin varataan eniten kokousaikaa](outcome.png)

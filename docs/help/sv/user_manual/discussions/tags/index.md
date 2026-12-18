@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
   template-tags: 3ddcc6c204aa843f
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 1577022867a01470
-  apply-tags: aa31a643c2b537a8
-  create-tags: abd889f724a75af8
+  introduction: adad451ff452770b
+  apply-tags: 6a2f2c636db586bf
+  create-tags: e9c3542f9bc0d691
   template-tags: c59cf760a0928690
-  edit-tags: 457ab3135a8aa076
-  edit-tag-in-thread-or-poll: f9e69b4382f19ff2
+  edit-tags: 12f5311743f418aa
+  edit-tag-in-thread-or-poll: 4636825844fb3e29
   tag-contributions: 223ede5ebfefdb24
   find-tagged-contributions: 2bbe733ef84b9e9e
   global-search: 36b056ff139bb505
 title: Kategoritaggar
 title_source: c86f6830bf302394
 title_generated: 4c4ef2b2cb1fc96a
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Taggar tillhör hela organisationen. En tagg som skapas i en huvudgrupp delas me
 
 På **Alla grupper** eller en gruppsida väljer du **Taggar** ovanför listan med trådar, omröstningar eller uppgifter och väljer en tagg för att visa innehåll med den taggen. Skriv i filterfältet för att söka i en lång lista.
 
-![](tags_view.png)
+![Filtermenyn Taggar i gruppen med taggarna för All Hands Sailing Club och Redigera taggar](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ På **Alla grupper** eller en gruppsida väljer du **Taggar** ovanför listan me
 
 Du kan tagga dina egna diskussioner, omröstningar, slutsatser och kommentarer. Gruppadminer, trådadminer och personer med behörighet att redigera diskussionens kontext kan tagga allt innehåll i en olåst tråd. I direkta trådar kan alla deltagare tagga allt innehåll.
 
-När du startar en tråd eller omröstning väljer du fältet **Taggar** och väljer en eller flera taggar.
-
-![](tags_add_new.png)
-
-Börja skriva för att filtrera listan. Välj en tagg igen, eller välj **×** på taggen, för att ta bort den.
+När du startar en tråd eller omröstning väljer du fältet **Taggar** och väljer en eller flera taggar. Börja skriva för att filtrera listan. Välj en tagg igen, eller välj **×** på taggen, för att ta bort den.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ Vem som kan skapa taggar beror på roller och behörigheter i gruppen:
 
 För att skapa en tagg när du startar en tråd eller omröstning skriver du namnet i fältet **Taggar** och trycker på Enter.
 
-![skapa en ny tagg](tags_create_new.png)
+![Lägga till en klubbtagg och skriva en ny Boatyard-tagg i fältet Taggar](tags_create_new.png)
 
-![ny tagg skapad](tags_created_new.png)
-
-Använd korta namn som är lätta att känna igen, till exempel Ekonomi, Styrning, Förpackningar eller Kafésamarbeten.
+Använd korta namn som är lätta att känna igen, till exempel Ekonomi, Styrning, Regattor eller Klubbflotta.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Bara huvudgruppens adminer kan byta namn eller färg på taggar, slå ihop dem e
 
 Öppna **Taggar** på gruppsidan och välj **Redigera taggar**, eller öppna **Inställningar** och välj **Kategoritaggar**.
 
-![redigera kategoritaggar](tags_edit_new.png)
+Välj pennikonen bredvid en tagg för att ändra dess namn eller välja en färg och välj sedan **Spara**.
 
-Välj pennikonen bredvid en tagg för att redigera den.
-
-![redigera kategoritaggar](tags_edit_new_pencil.png)
-
-Ändra taggens namn eller välj en färg och välj sedan **Spara**.
-
-![redigera taggens färg](tags_edit_name.png)
+![Dialogrutan Hantera kategoritaggar vid redigering av taggens namn och färg](tags_edit_name.png)
 
 För att slå ihop en tagg med en annan väljer du ikonen för sammanslagning bredvid taggen och väljer den tagg du vill behålla. Allt innehåll med den gamla taggen får den valda taggen.
 
 För att radera en tagg väljer du **Radera** (eller papperskorgsikonen). Då tas taggen bort från alla diskussioner, omröstningar, slutsatser och kommentarer i organisationen.
-
-![radera tagg](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Välj taggar för att lägga till eller ta bort dem. Ändringarna sparas direkt.
 
 I väljaren visas taggar som används i den aktuella gruppen, oanvända taggar i organisationen och innehållets valda taggar. I en organisation med flera grupper väljer du **Visa taggar från andra grupper** för att ta med taggar som bara används i andra grupper, eller **Visa taggar som används i den här gruppen** för att begränsa listan igen.
 
-![redigera taggar i en tråd](tags_thread_edit.png)
+![Taggväljaren öppen i en trådrubrik](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

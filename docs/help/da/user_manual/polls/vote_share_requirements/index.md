@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: cbaf41b11886d669
-  eligible-voters-and-votes-cast: 1eace7b24593e671
+  introduction: bfe672c0f61b33dd
+  eligible-voters-and-votes-cast: 3da20b2702f969f3
   different-vote-share-requirements: 0707fe507dfba2b9
-  detailed-example: bd9380153211ad27
+  detailed-example: 53178bd6f88ae9b1
 generated:
-  introduction: 23a9b39d9e8badf2
-  eligible-voters-and-votes-cast: e809259f71361e79
+  introduction: a38d482f9a54ea77
+  eligible-voters-and-votes-cast: a3cfd1dc1809b385
   different-vote-share-requirements: b46d1fc882fdd1bd
-  detailed-example: cbc691384c3a90cb
+  detailed-example: 021e6efbfc416ea3
 title: Krav til stemmeandel
 title_source: a654891ca817844e
 title_generated: 778ab67ce1681a57
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -31,15 +31,11 @@ Du kan kombinere krav til stemmeandel med et [kvorum](/en/user_manual/polls/quor
 
 Vælg redigeringsikonet ud for en mulighed i forslagsformularen.
 
-![Redigeringsikonet ud for muligheden Enig](edit-highlight-on-option.png)
-
 <!-- translation-section: eligible-voters-and-votes-cast -->
 
 ## Berettigede vælgere og afgivne stemmer
 
 Procentdelen kan beregnes ud fra enten **Afgivne stemmer** eller **Berettigede vælgere**.
-
-![Valg af, om et krav til stemmeandel beregnes ud fra afgivne stemmer eller berettigede vælgere](./eligible-vs-cast.png)
 
 **Berettigede vælgere** betyder alle, der kan stemme om forslaget. **Afgivne stemmer** betyder kun de stemmer, der er afgivet.
 
@@ -69,16 +65,16 @@ Du kan også tilføje krav til en [afstemningsskabelon](/en/user_manual/polls/po
 
 ## Detaljeret eksempel
 
-Oatmilk Cooperative skal beslutte, om de vil gennemføre et seks ugers forsøg med returflasker. Fem personer er berettigede til at stemme.
+All Hands Sailing Club stemmer om et vedtægtsforslag om at fastsætte det årlige kontingent for 2026–27 til $165 standard og $75 for studerende og ved økonomisk trængsel. Fem udvalgsmedlemmer er berettigede til at stemme.
 
-Andelsselskabets proces kræver, at mindst 75 procent af de berettigede vælgere er enige. Jamie redigerer forslagets mulighed **Enig**, aktiverer dens krav til stemmeandel og indstiller det til **Mindst 75% af Berettigede vælgere**.
+Klubbens vedtægter kræver, at mindst 75 procent af de berettigede vælgere er enige. Ryan redigerer forslagets mulighed **Enig**, aktiverer dens krav til stemmeandel og indstiller det til **Mindst 75% af Berettigede vælgere**.
 
-![Muligheden Enig med krav om mindst 75 procent af de berettigede vælgere](./agree-vote-option.png)
+![Muligheden Enig med krav om mindst 75 procent af de berettigede vælgere, som viser vælgeren for Berettigede vælgere og Afgivne stemmer](./agree-vote-option.png)
 
-Jamie angiver også et kvorum på 60 procent. Jamie og Samira stemmer Enig. Alle afgivne stemmer støtter forslaget, men de repræsenterer kun 40 procent af de berettigede vælgere, så ingen af kravene er opfyldt.
+Ryan angiver også et kvorum på 60 procent. Ryan og Jo stemmer Enig. Alle afgivne stemmer støtter forslaget, men de repræsenterer kun 40 procent af de berettigede vælgere, så ingen af kravene er opfyldt.
 
 ![To ud af fem personer har stemt Enig, og ingen af kravene er opfyldt](./first-vote-breakdown.png)
 
-Alex og Morgan stemmer derefter Enig, mens Taylor stemmer Uenig. Alle fem personer har stemt, så kvorummet er nået, og fire ud af fem berettigede vælgere er enige. Enigheden på 80 procent overstiger kravet til stemmeandel på 75 procent, så begge krav vises med grønne flueben.
+Hannah og Tessa stemmer derefter Enig, mens Liam stemmer Uenig. Alle fem personer har stemt, så kvorummet er nået, og fire ud af fem berettigede vælgere er enige. Enigheden på 80 procent overstiger kravet til stemmeandel på 75 procent, så begge krav vises med grønne flueben.
 
 ![Alle fem personer har stemt, og begge krav er opfyldt](./final-vote-breakdown.png)

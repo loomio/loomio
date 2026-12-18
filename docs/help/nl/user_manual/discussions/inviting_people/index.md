@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: 70b6d281c7e313e5
-  open-invite-people: 994965c8a223bd3b
-  choose-an-audience: 033ef967b78a8d32
-  check-your-recipients: b4e8f8087922a5ca
+  open-invite-people: 2cb6771b959e316f
+  choose-an-audience: 0ed35712431ef099
+  check-your-recipients: 7c92af3d6c023c65
   invite-by-name-or-email: d2b06b9f54189785
   guest-access: e1e9e55b7c1afdbb
   send-invitations-and-notifications: b6c9ca5d6c32af32
@@ -21,9 +21,9 @@ title: Mensen uitnodigen
 title_source: b926eb8921d85971
 title_generated: 5cf9fd03683405f5
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -38,8 +38,6 @@ Nodig mensen uit om een discussie onder hun aandacht te brengen of gasten toegan
 ## Mensen uitnodigen openen
 
 Selecteer **Mensen uitnodigen** in de rechterzijbalk van de thread om **Beheer de leden van de discussie** te openen.
-
-![Mensen uitnodigen in de zijbalk van de thread](thread_invite_icon.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -62,9 +60,9 @@ Selecteer de naam van je groep om de leden over de discussie te informeren. Ze h
 
 Als je een andere groep selecteert, nodig je de leden daarvan uit voor deze discussie. Iedereen die niet tot de eigen groep van de discussie behoort, wordt als gast toegevoegd: deze mensen kunnen deze thread lezen en eraan deelnemen zonder lid te worden van de groep of toegang te krijgen tot de andere besloten discussies van die groep.
 
-De subgroep **Bottle Trial Board** kan bijvoorbeeld haar hoofdgroep, **Oatmilk Cooperative**, uitnodigen om de flessenproef te bespreken. Leden van de coöperatie die niet in het bestuur zitten, nemen alleen aan die thread deel als gast.
+De subgroep **Committee** kan bijvoorbeeld haar hoofdgroep, **All Hands Sailing Club**, uitnodigen om het winterveiligheidsprotocol te bekijken. Clubleden die niet in de commissie zitten, nemen alleen aan die thread deel als gast.
 
-![De hoofdgroep Oatmilk Cooperative geselecteerd voor een uitnodiging voor een discussie van Bottle Trial Board, met het aantal ontvangers en een bericht waarin iedereen wordt gevraagd het plan te bekijken](thread_invite_parent_group.png)
+![De hoofdgroep All Hands Sailing Club geselecteerd voor een uitnodiging voor een discussie van Committee, met het aantal ontvangers en het uitnodigingsbericht](thread_invite_parent_group.png)
 
 ### Nodig afgevaardigden uit
 
@@ -80,7 +78,7 @@ Selecteer een gekoppelde chatruimte om de uitnodiging daar via de chatbot te pla
 
 Controleer na het kiezen van een groep of kanaal het aantal ontvangers onder het veld. Selecteer de groepsnaam om de individuele personen weer te geven en selecteer vervolgens **×** naast iedereen die je niet wilt uitnodigen. Dit verwijdert hen niet uit hun groep en neemt de toegang die ze al hebben niet weg.
 
-![De hoofdgroep uitgeklapt naar Samira Patel en Alex Morgan, met naast elke naam een knop om die persoon te verwijderen](thread_invite_expand.png)
+![De hoofdgroep uitgeklapt naar individuele clubleden, met naast elke naam een knop om die persoon te verwijderen](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

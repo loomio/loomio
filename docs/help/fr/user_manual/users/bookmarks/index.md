@@ -1,19 +1,19 @@
 ---
 title: Signets
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4526320029ca0268
-  save-a-bookmark: 3855beff6126a218
-  view-your-bookmarks: 36d441a4ada6425f
+  save-a-bookmark: ce63e187b8cae1a1
+  view-your-bookmarks: 23a3dde1be726288
   remove-a-bookmark: 5e66cedf4b86c3fa
 generated:
   introduction: bcc67a115060ed9f
-  save-a-bookmark: e02eb5e058fb0f09
-  view-your-bookmarks: c905ea2934ab86a2
+  save-a-bookmark: 2f4d9c6e1140efdf
+  view-your-bookmarks: 40d762a81125bdac
   remove-a-bookmark: d52fa73369a65ceb
 title_source: 96316f0f6404dbe1
 title_generated: e0a402588c50bd65
@@ -39,7 +39,7 @@ Vous pouvez enregistrer les éléments suivants dans vos signets :
 
 Ouvrez le menu d’actions de l’élément et sélectionnez **Enregistrer le signet**. Le menu d’actions est généralement représenté par trois points. Pour une discussion, utilisez le menu d’actions situé près du titre de la discussion ; pour un commentaire, un vote, une proposition, un sondage ou une conclusion, utilisez le menu de cet élément.
 
-![](save_bookmark.png)
+![Menu d’actions d’un commentaire ouvert avec Enregistrer le signet mis en évidence](save_bookmark.png)
 
 <!-- translation-section: view-your-bookmarks -->
 
@@ -49,7 +49,7 @@ Ouvrez **Signets** dans **Tous les groupes** pour voir tous les éléments que v
 
 La page Signets affiche d’abord les éléments enregistrés le plus récemment. Chaque ligne indique le type d’élément et son auteur. Sélectionnez une ligne pour revenir à l’élément enregistré dans vos signets.
 
-![](bookmarks_page.png)
+![La page Signets affichant les conclusions, votes, sondages, commentaires et discussions enregistrés avec des boutons de suppression](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 

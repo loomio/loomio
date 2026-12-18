@@ -1,36 +1,36 @@
 ---
 title: התראות
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 56d591b4f4b90e10
   two-ways-to-begin: 72e12b45a9e0b512
-  notifications-in-loomio: f4d134e3906d6fec
+  notifications-in-loomio: c8f51c5e2f6c5f24
   catch-up: d65fd6e892945b8b
-  choose-your-catch-up-schedule: a59fa2ced11ba291
+  choose-your-catch-up-schedule: 6b9ef8df514071b4
   mark-a-catch-up-as-read: 8f90a0ec1d2fed4d
   group-and-thread-notification-settings: a06fd9566a5b746e
-  group-notification-settings: 32f9133f993e3f58
-  thread-notification-settings: 3f681adbf2ff9a81
+  group-notification-settings: b5fa6bc703bbc4c5
+  thread-notification-settings: 1b40eba5529f34f7
   email-delivery: 392260454a105bf6
   enable-mobile-notifications-with-web-push: 15a8e37befc18dec
-  turn-off-external-notifications: 31acd3dd6c5f3493
+  turn-off-external-notifications: e6ff8509097b2845
 title_source: 788011833a5a0f22
 title_generated: 95ce388697c4473a
 ---
@@ -74,7 +74,7 @@ title_generated: 95ce388697c4473a
 
 יש לבחור בסמל הפעמון בפינה הימנית העליונה כדי לפתוח את ההתראות ב-Loomio. המספר שעל הסמל מציין כמה התראות עדיין לא נקראו.
 
-![](in_app_notifications.png)
+![תפריט ההתראות שנפתח מסמל הפעמון בסרגל העליון](in_app_notifications.png)
 
 יש לבחור התראה כדי לפתוח את הדיון או הסקר הקשורים אליה.
 
@@ -100,8 +100,6 @@ Loomio אינה שולחת מייל עדכונים כאשר אין התראות 
 
 הקישור **ביטול מינוי** במייל עדכונים מאפשר לשנות או להפסיק את מיילי העדכונים ללא כניסה לחשבון. כדי לפתוח את העמוד המלא של **הגדרות התראות**, יש להיכנס לחשבון ב-Loomio.
 
-![הגדרות התראות בתפריט המשתמש](sidebar_notification_settings.png)
-
 חשבונות חדשים מתחילים עם מייל עדכונים יומי. אפשרויות התדירות הזמינות הן:
 
 - **לְעוֹלָם לֹא** להפסקת מייל העדכונים
@@ -111,7 +109,7 @@ Loomio אינה שולחת מייל עדכונים כאשר אין התראות 
 
 Loomio שולחת את מייל העדכונים בבוקר לפי אזור הזמן שבפרופיל.
 
-![הגדרת תדירות מייל העדכונים](digest_email_setting.png)
+![הגדרות התראות המציגות את תפריט תדירות מייל העדכונים והגדרות הדוא"ל לכל קבוצה](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Loomio שולחת את מייל העדכונים בבוקר לפי אזור הז
 1. יש לפתוח את עמוד הקבוצה.
 2. יש לפתוח את **הגדרות** ולבחור **הגדרות התראות**.
 
-![הגדרות התראות בעמוד קבוצה](group_notifications.png)
-
 האפשרויות לבחירה הן **רק השלמה**, **כאשר יקבלו הודעה** או **כל הפעילות**. אם תדירות מייל העדכונים מוגדרת ל-**לְעוֹלָם לֹא**, האפשרות **רק השלמה** מוחלפת ב-**אין עדכוני דוא"ל** או ב-**אין עדכוני דחיפה**.
 
 יש לסמן **החלה על כל הקבוצות** כדי להשתמש באותה הגדרה בכל הקבוצות שיש בהן חברות.
@@ -153,8 +149,6 @@ Loomio שולחת את מייל העדכונים בבוקר לפי אזור הז
 כדי לשנות את הגדרות ההתראות לשרשור מסוים, יש לפתוח את פקד ההתראות בסרגל הצד של השרשור.
 
 ![פקד ההתראות בשרשור](thread_subscribe.png)
-
-![הגדרות התראות לשרשור](thread_notifications.png)
 
 הגדרות ההתראות לשרשור כוללות את אותן אפשרויות: **רק השלמה**, **כאשר יקבלו הודעה** ו-**כל הפעילות**. הגדרה לשרשור גוברת על הגדרת הקבוצה עבור אותו שרשור.
 
@@ -204,7 +198,3 @@ Loomio משתמשת בהתראות דחיפה מהדפדפן לשליחת התר
 ## כיבוי התראות חיצוניות
 
 כדי להפסיק התראות דואר אלקטרוני ודחיפה על פעילות בקבוצות ובשרשורים, יש לפתוח את **הגדרות משתמש → הגדרות התראות**. יש להגדיר את תדירות מייל העדכונים ל-**לְעוֹלָם לֹא**, ולאחר מכן לבחור **אין עדכוני דוא"ל** ו-**אין עדכוני דחיפה**. ההתראות והפעילות נשארות זמינות בכל פתיחה של Loomio.
-
-![הגדרת תדירות מייל העדכונים ללעולם לא](turn_off_all_emails_1.png)
-
-![כיבוי עדכונים לקבוצות](turn_off_all_emails_2.png)

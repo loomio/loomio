@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (ca — Català)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: ca
+base:
+  group:
+    name: Club de Vela Tots a Coberta
+    description: |
+      Et donem la benvinguda al grup d'exemple del **Club de Vela Tots a Coberta**, un club comunitari de 210 membres de vela lleugera, creuers i escola de vela gestionat per un comitè de voluntaris elegit.
+
+      Descobreix com un club gestionat pels seus membres treu les aprovacions dels xats de grup sorollosos perquè les reunions mensuals del comitè es mantinguin estratègiques, organitza **eleccions del comitè amb vot únic transferible (STV)** transparents, aprova pressupostos de regates amb el vistiplau clar de tresoreria i convida els membres a repartir junts els fons de la flota del club.
+
+      *Inspirat en les nostres amistats de [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), un club de vaixell drac de Wellington el comitè voluntari del qual va traslladar les decisions del dia a dia a Loomio perquè les reunions mensuals se centrin en l'aigua.*
+  tags:
+    start_here: Comença aquí
+    elections_dues: Eleccions i quotes
+    regatta_funding: Regates i finançament
+    safety_racing: Seguretat i regates
+    club_fleet: Flota del club
+  people:
+    jo:
+      title: Comodora del club
+    ryan:
+      title: Tresorer i patrocinis
+    mei:
+      title: Entrenadora en cap · Flota de vela lleugera
+    sam:
+      title: Secretari del club
+    tessa:
+      title: Responsable de seguretat i varador
+    mateo:
+      title: Capità de regates de creuer
+    hannah:
+      title: Vela social i nous membres
+    devon:
+      title: Enllaç interclubs i portuari
+    priya:
+      title: Responsable d'escola de vela juvenil
+    liam:
+      title: Patró de llanxa de rescat i oficial de regata
+  discussions:
+    welcome_club_guide:
+      title: Et donem la benvinguda al Club de Vela Tots a Coberta — Com prenem decisions plegats
+      description: |
+        Et donem la benvinguda al **Club de Vela Tots a Coberta**, llar de 210 navegants entre la nostra flota juvenil d'Optimist i Laser, els creuers dels dimecres al vespre i les sessions d'escola de vela de cap de setmana.
+
+        Hem traslladat la governança del club aquí des de WhatsApp i fils de correu electrònic perquè les nostres reunions mensuals del comitè es puguin centrar en **l'estratègia i l'experiència dels membres** en lloc de despatxar aprovacions rutinàries.
+
+        ### Com participen els membres
+        - **Eleccions i quotes:** Les places anuals del comitè s'elegeixen mitjançant vot únic transferible (STV) perquè cada flota hi estigui representada de manera justa.
+        - **Aprovacions de regates i pressupostos:** Les sol·licituds de finançament inclouen un PDF clar del pressupost i una comprovació de reserves de tresoreria abans de votar.
+        - **Protocols de seguretat i regates:** Oficials de regata, entrenadors i patrons de llanxes de rescat defineixen les normes a l'aigua de manera asíncrona abans de tancar-les.
+        - **Fons anual de la flota del club:** Cada membre al corrent de pagament rep 6 punts de vot per punts per ajudar a prioritzar on va el superàvit del club.
+
+        *Consell:* Pots respondre a qualsevol correu de notificació directament des de la teva safata d'entrada, o fer clic per votar en segons des del mòbil.
+      tags:
+      - Comença aquí
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Recordatori ràpid per als nous membres: no cal formar part del comitè per fer un comentari o suggerir idees! Només has d''etiquetar `@jo_allhands` o `@sam_allhands` si vols ajuda per preparar una proposta de membres.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Elecció anual del comitè 2026 (STV) i quotes de soci
+      description: |
+        Ha arribat l'hora de la nostra votació anual de membres! Tots els membres al corrent de pagament poden votar sobre els dos punts següents:
+
+        ### 1. Elegir 3 membres del comitè (Vot únic transferible — STV)
+        Cinc membres han estat nominats per a tres places vacants del comitè de 2 anys. Ordena les candidatures per ordre de preferència (1 = la més alta). El sistema STV garanteix una representació equilibrada entre les nostres flotes de vela lleugera, creuer, vela social i juvenil.
+
+        - **Mei-Ling Zhou** — Entrenadora en cap de vela lleugera; centrada en itineraris d'entrenament i seguretat en regates d'hivern.
+        - **Devon Okafor** — Enllaç portuari; centrat en amarraments recíprocs i accés compartit a la rampa.
+        - **Priya Nair** — Responsable juvenil; centrada en jornades escolars d'escola de vela i beques juvenils.
+        - **Mateo Silva** — Capità de creuer; centrat en logística de regates i manteniment del varador.
+        - **Hannah Brooks** — Responsable de vela social; centrada en l'acollida de principiants i les barbacoes dels divendres al vespre.
+
+        ### 2. Fixar les quotes anuals de soci 2026–27
+        Amb l'augment del 8% dels amarraments i les assegurances marítimes, el comitè proposa ajustar la quota anual estàndard de **$150 a $165**, mantenint sense canvis la nostra **tarifa d'estudiants / reduïda / dificultats econòmiques de $75**.
+      tags:
+      - Eleccions i quotes
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: 'Que bé que mantinguem intacta la tarifa reduïda de $75: diversos navegants universitaris m''han dit que això és el que els ha permès unir-se a Tots a Coberta aquesta temporada.'
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands D'acord! Fins i tot mantenint la tarifa de $75 sense canvis, l'ajust de $15 en les quotes estàndard cobreix l'augment d'amarraments i assegurances i ens deixa un marge de $1,400."
+    nationals_regatta_funding:
+      title: 'Aprovació de finançament de regata: Campionat Costaner Regional 2026 ($5,000)'
+      description: |
+        Catorze embarcacions de vela lleugera del club i quatre tripulacions de creuer (46 navegants en total) s'han classificat per al **Campionat Costaner Regional 2026**.
+
+        En lloc d'anar enviant fulls de càlcul amunt i avall per correu electrònic, el desglossament complet de costos i la comprovació de reserves de tresoreria estan adjunts més amunt en un PDF d'una pàgina.
+
+        ### Resum (USD)
+        | Concepte | Cost |
+        | :--- | ---: |
+        | Inscripcions a la regata (14 vela lleugera + 4 creuers) | $1,900 |
+        | Transport amb remolc múltiple i taxes de grua de varador | $1,450 |
+        | Combustible d'entrenadors i llanxa de rescat + balises | $450 |
+        | Ajuts de desplaçament juvenils i per dificultats econòmiques (8 × $150) | $1,200 |
+        | **Total** | **$5,000** |
+        | *Menys patrocini confirmat de Harbourfront Chandlery* | *-$2,200* |
+        | **Sol·licitud neta a la Reserva de Regates del club** | **$2,800** |
+      tags:
+      - Regates i finançament
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Comprovació de tresoreria completada: el patrocini de $2,200 de Harbourfront Chandlery ja és al nostre compte, així que retirar $2,800 deixa **$8,600** a la Reserva de Regates, ben per sobre del nostre mínim d''emergència de $8,000 per a la llanxa de rescat i els amarraments.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands M'encanta veure 8 ajuts dedicats de desplaçament juvenil i per dificultats econòmiques integrats directament al pressupost de la regata en lloc de gestionar-los sobre la marxa!"
+    winter_safety_policy:
+      title: Regates d'hivern al vespre i protocol de seguretat a l'aigua (maig–setembre)
+      description: |
+        A mesura que s'escurcen les hores de llum i baixa la temperatura de l'aigua del port, els nostres oficials de regata i patrons de llanxes de rescat estan enllestint el **Protocol de seguretat i regates d'hivern** (maig–setembre).
+
+        ![Veler del club Tots a Coberta navegant al capvespre](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Normes d'hivern proposades
+        1. **Llanxa de rescat a l'aigua** per a cada regata o sessió d'entrenament del club amb 3 o més embarcacions de vela lleugera a l'aigua.
+        2. **Armilles salvavides i ràdio VHF operativa al canal 77** obligatoris per a totes les embarcacions que surtin després de les 16:30.
+        3. **Registre de terra signat** (nom de l'embarcació, nombre de tripulants, hora prevista de retorn) abans de sortir de la rampa.
+        4. **Límit de vent:** Canvi automàtic al recorregut de la badia interior si les ratxes sostingudes superen els 22 nusos.
+
+        Revisa-ho i vota més avall: tancarem el protocol definitiu abans de l'1 de maig.
+      tags:
+      - Seguretat i regates
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Com un dels patrons de llanxa de rescat, dono suport als quatre punts, **però tinc un dubte**: al juny i juliol només tenim 3 patrons amb llicència, així que exigir una llanxa per a *cada* entrenament de dissabte al matí amb 3 embarcacions podria forçar cancel·lacions d''última hora si algú es posa malalt. Podríem permetre que navegants adults amb experiència facin navegació en parella dins la badia interior arrecerada quan el vent sigui inferior a 12 nusos?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Molt bona observació pràctica: he actualitzat la proposta de sota per permetre la navegació en parella dins la badia interior arrecerada per sota de 12 nusos per a tripulacions adultes quan no hi hagi cap patró de llanxa disponible, mantenint la llanxa obligatòria per a sessions juvenils i regates en port obert. Et sembla bé?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Vot de membres: Reparteix el Fons de Flota i Temporada del club de $12,000'
+      description: |
+        Gràcies a la bona recaptació de les regates d'estiu i a un superàvit saludable aquest any, tenim **$12,000 USD** per reinvertir al club de cara a la temporada 2026–27.
+
+        Cinc projectes nominats pels membres han complert els nostres criteris de seguretat i pressupost. Utilitza el **vot per punts** de sota per repartir els teus **6 punts** entre les prioritats que més t'importen: les dues opcions més votades es finançaran íntegrament aquesta primavera.
+      tags:
+      - Flota del club
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: El nostre club portuari veí s'ha ofert a repartir al 50% el manteniment del cabrestant i la rampa del varador si renovem els bastidors compartits, així que aquesta opció fa rendir encara més el nostre pressupost.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Elegir 3 membres del comitè (Vot únic transferible — STV)
+      details: Ordena les 5 candidatures per ordre de preferència (1a opció, 2a opció, etc.). Hi ha tres places vacants; es requereix un quòrum del 50% dels membres.
+      options:
+      - Mei-Ling Zhou (Entrenament de vela lleugera)
+      - Devon Okafor (Port i amarraments)
+      - Priya Nair (Escola de vela juvenil)
+      - Mateo Silva (Creuers i logística)
+      - Hannah Brooks (Social i nous membres)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Entrenament de vela lleugera): 1
+          Priya Nair (Escola de vela juvenil): 2
+          Hannah Brooks (Social i nous membres): 3
+          Devon Okafor (Port i amarraments): 4
+        reason: Bon equilibri entre entrenament, creixement juvenil i acollida de nous membres.
+      - person: ryan
+        choice:
+          Mateo Silva (Creuers i logística): 1
+          Devon Okafor (Port i amarraments): 2
+          Mei-Ling Zhou (Entrenament de vela lleugera): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Entrenament de vela lleugera): 1
+          Mateo Silva (Creuers i logística): 2
+          Devon Okafor (Port i amarraments): 3
+        reason: La coordinació de la varada i dels entrenaments són les màximes prioritats d'aquest any.
+      - person: sam
+        choice:
+          Priya Nair (Escola de vela juvenil): 1
+          Hannah Brooks (Social i nous membres): 2
+          Mei-Ling Zhou (Entrenament de vela lleugera): 3
+      - person: liam
+        choice:
+          Mateo Silva (Creuers i logística): 1
+          Mei-Ling Zhou (Entrenament de vela lleugera): 2
+          Devon Okafor (Port i amarraments): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Social i nous membres): 1
+          Priya Nair (Escola de vela juvenil): 2
+          Devon Okafor (Port i amarraments): 3
+      - person: devon
+        choice:
+          Devon Okafor (Port i amarraments): 1
+          Priya Nair (Escola de vela juvenil): 2
+          Hannah Brooks (Social i nous membres): 3
+      - person: priya
+        choice:
+          Priya Nair (Escola de vela juvenil): 1
+          Mei-Ling Zhou (Entrenament de vela lleugera): 2
+          Hannah Brooks (Social i nous membres): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Entrenament de vela lleugera): 1
+          Devon Okafor (Port i amarraments): 2
+          Priya Nair (Escola de vela juvenil): 3
+    annual_dues_2026:
+      title: 'Moció: Fixar les quotes anuals 2026–27 en $165 estàndard / $75 estudiant i tarifa reduïda'
+      details: Ajustar la quota anual estàndard de $150 a $165 per cobrir l'augment dels amarratges i de l'assegurança marítima, mantenint sense canvis la tarifa de $75 per a estudiants, bonificacions i dificultats econòmiques.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Manté equilibrat el nostre pressupost operatiu sense tocar les reserves.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: Protegir la tarifa de $75 fa que la vela continuï sent accessible.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Moció: Aprovar $2,800 de la Reserva de Regates del Club per als Campionats Regionals (amb $2,200 de patrocini)'
+      details: Aprovar un pressupost total de regata de $5,000 ($2,200 confirmats de patrocini d'Efectes Navals del Port + $2,800 de la Reserva de Regates del Club), incloses 8 beques de desplaçament de $150 per a joves i casos de dificultat econòmica (vegeu el PDF adjunt).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Assegura les tarifes d'inscripció anticipada abans del termini de divendres.
+      - person: ryan
+        choice: agree
+        reason: Deixa $8,600 a la reserva, per sobre del nostre mínim de $8,000.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Els nostres regatistes juvenils de vela lleugera han entrenat de valent tot l'hivern.
+      - person: priya
+        choice: agree
+        reason: Gràcies per incloure les 8 beques de desplaçament!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Moció: Adoptar el Protocol de Seguretat i Regates d''Hivern 2026'
+      details: 'Adoptar el protocol d''hivern de 4 punts: semirígida de rescat per a totes les sessions de 3 o més embarcacions lleugeres, armilles salvavides i canal 77 de VHF obligatoris després de les 16:30, registre signat a terra i trasllat a la badia interior a partir de 22 nusos.'
+      revised_details: 'Actualitzat després dels comentaris dels patrons de semirígida: adoptar el Protocol de Seguretat d''Hivern 2026 — semirígida de rescat obligatòria per a sessions juvenils i regates en port obert (es permet la navegació en parella a la badia interior arrecerada per a tripulacions adultes amb menys de 12 nusos quan no hi hagi patró de semirígida disponible), armilles salvavides i canal 77 de VHF obligatoris, registre signat a terra i trasllat a la badia interior a partir de 22 nusos.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Cal l'excepció de navegació en parella en aigües tranquil·les a la badia interior arrecerada perquè les tripulacions adultes no hagin de cancel·lar els entrenaments de les 9:00 quan només hi ha 2 patrons de semirígida disponibles.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: La clàusula actualitzada per a aigües tranquil·les a la badia interior ho resol; content de donar-hi suport!
+    equipment_dot_vote:
+      title: Reparteix el nostre Fons de Flota i Temporada del Club de $12,000
+      details: Reparteix els teus 6 punts entre les cinc prioritats proposades pels membres tot seguit. Les dues prioritats més votades es finançaran aquesta primavera.
+      options:
+      - 2 nous Optimist d'entrenament del club amb jocs de veles
+      - Bastidor cobert a la varada i millora del cabrestant de la rampa (al 50% amb el club veí)
+      - Beques d'iniciació a la vela per a joves i instituts
+      - Revisió del motor forabord de la semirígida de rescat i ràdios VHF portàtils
+      - Tendall per a la terrassa del club i banderes de línia de sortida de regates
+      votes:
+      - person: jo
+        choice:
+          Beques d'iniciació a la vela per a joves i instituts: 3
+          Revisió del motor forabord de la semirígida de rescat i ràdios VHF portàtils: 3
+        reason: Primer el material de seguretat, i també fer créixer la nostra pedrera juvenil.
+      - person: ryan
+        choice:
+          Bastidor cobert a la varada i millora del cabrestant de la rampa (al 50% amb el club veí): 4
+          Revisió del motor forabord de la semirígida de rescat i ràdios VHF portàtils: 2
+      - person: mei
+        choice:
+          2 nous Optimist d'entrenament del club amb jocs de veles: 4
+          Beques d'iniciació a la vela per a joves i instituts: 2
+        reason: Unes embarcacions noves del club ajuden els principiants a sortir a l'aigua de seguida.
+      - person: tessa
+        choice:
+          Revisió del motor forabord de la semirígida de rescat i ràdios VHF portàtils: 4
+          Bastidor cobert a la varada i millora del cabrestant de la rampa (al 50% amb el club veí): 2
+      - person: devon
+        choice:
+          Bastidor cobert a la varada i millora del cabrestant de la rampa (al 50% amb el club veí): 5
+          Beques d'iniciació a la vela per a joves i instituts: 1
+        reason: Compartir el cost al 50% duplica el nostre pressupost.
+      - person: priya
+        choice:
+          Beques d'iniciació a la vela per a joves i instituts: 4
+          2 nous Optimist d'entrenament del club amb jocs de veles: 2
+      - person: hannah
+        choice:
+          Tendall per a la terrassa del club i banderes de línia de sortida de regates: 3
+          Beques d'iniciació a la vela per a joves i instituts: 3
+      - person: mateo
+        choice:
+          2 nous Optimist d'entrenament del club amb jocs de veles: 3
+          Tendall per a la terrassa del club i banderes de línia de sortida de regates: 3
+      - person: liam
+        choice:
+          Revisió del motor forabord de la semirígida de rescat i ràdios VHF portàtils: 5
+          Bastidor cobert a la varada i millora del cabrestant de la rampa (al 50% amb el club veí): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands He afegit a la moció l'excepció de navegació en parella en aigües tranquil·les (<12 nusos) a la badia interior arrecerada per a tripulacions adultes; ja li pots fer un altre cop d'ull!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Perfecte — ara mateix canvio el meu vot a D'acord."
+group:
+  name: Club de Vela Tots a Coberta
+  manual_description: |
+    Un club comunitari de 210 membres de vela lleugera, creuers i escola de vela gestionat per un comitè de voluntaris elegit.
+
+    Utilitzem Loomio per a **eleccions del comitè**, **pressupostos de regates**, **protocols de seguretat a l'aigua** i **prioritats anuals de la flota del club**. Llegeix els nostres [Estatuts del club i manual de seguretat](https://example.com/all-hands-handbook) abans d'unir-te a un cicle de regates.
+profile:
+  jo_introduction: Comodora del Club de Vela Tots a Coberta. Regatista de vela lleugera, oficial de regata i navegant de cap de setmana pel port.
+  jo_location: Port de Wellington
+extra_tags:
+  boatyard: Varador
+  clubhouse_social: Seu social i activitats
+subgroups:
+  committee:
+    name: Comitè
+    description: Comitè voluntari elegit que coordina la governança del club, els pressupostos i les polítiques anuals.
+  race_safety:
+    name: Equip de regates i seguretat
+    description: Oficials de regata, entrenadors i patrons de llanxes de rescat que gestionen els calendaris de regates i la seguretat a l'aigua.
+  youth_scholarships:
+    name: Beques juvenils
+    description: Envia una sol·licitud privada per a places d'escola de vela juvenil o ajuts de desplaçament a regates. Només el jurat de beques pot llegir la teva sol·licitud.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: S'han aprovat $2,800 de la Reserva de Regates del Club juntament amb el patrocini de $2,200 d'Efectes Navals del Port. Ryan alliberarà les tarifes d'inscripció anticipada i les 8 beques de desplaçament juvenils abans de divendres.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: S'ha adoptat el Protocol de Seguretat i Regates d'Hivern 2026 (maig–setembre), inclosa l'excepció de navegació en parella a la badia interior arrecerada amb <12 nusos per a tripulacions adultes. Tessa i Liam revisaran els registres d'incidències i la cobertura de semirígides al final de l'hivern.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair i Mateo Silva han estat elegits per a la Junta del Club 2026–28 mitjançant STV escocès (quota de Droop). El seu mandat de dos anys comença l'1 de maig.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Entrenament de vela lleugera): 1
+      Devon Okafor (Port i amarraments): 2
+      Mateo Silva (Creuers i logística): 3
+      Priya Nair (Escola de vela juvenil): 4
+    reason: Lideratge sòlid en entrenament i continuïtat pràctica a la varada per a totes les flotes.
+  thread_navigation_description: |
+    <p>Amb els dies cada cop més curts i la baixada de la temperatura de l'aigua del port, els nostres oficials de regata i patrons de semirígida de rescat estan enllestint el <strong>Protocol de Seguretat i Regates d'Hivern</strong> (maig–setembre).</p>
+    <h2>Cobertura de l'embarcació de rescat</h2>
+    <p>Confirmar la cobertura dels patrons de semirígida de rescat per a les sessions juvenils, les regates en port obert i els entrenaments d'adults en aigües tranquil·les a la badia interior.</p>
+    <h2>Equipament i límits de vent</h2>
+    <p>Exigir armilles salvavides, canal 77 de VHF operatiu després de les 16:30, registres signats a terra i trasllat automàtic a la badia interior per sobre dels 22 nusos.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: La semirígida de rescat 2 ha passat la prova de ràdio; els equips VHF portàtils de recanvi estan carregats al hangar d'embarcacions.
+  - actor: mei
+    body: Els regatistes juvenils d'Optimist acabaran 30 minuts abans a partir de mitjans de maig per sortir de l'aigua abans del vespre.
+  - actor: mateo
+    body: Els patrons de creuer han acordat anotar el nombre de tripulants al full de registre a terra abans de sortir del port esportiu.
+  - actor: hannah
+    body: Afegiré la llista de verificació d'hivern d'armilles salvavides i VHF al paquet de benvinguda per a nous membres.
+  - actor: devon
+    body: El club veí del port ha confirmat que també farà escolta al canal 77 de VHF els dimecres al vespre.
+  - actor: priya
+    body: Algunes famílies han preguntat si el límit de 22 nusos s'aplica a la badia interior arrecerada — ho podem aclarir al text final?
+  - actor: tessa
+    body: Ben vist @priya_allhands — els entrenaments juvenils s'aturaran per sobre dels 18 nusos fins i tot a la badia interior.
+  - actor: ryan
+    body: Les bosses estanques tèrmiques i els llums estroboscòpics de recanvi queden coberts pel pressupost de seguretat d'aquest trimestre.
+  comment_edit:
+    actor: tessa
+    before: La reunió de patrons comença a les 09:30 a l'altell de l'hangar d'embarcacions. Si us plau, porta el número de matrícula de la teva embarcació.
+    after: La reunió de patrons comença a les 10:15 a l'altell de l'hangar d'embarcacions. Si us plau, porta el número de matrícula de la teva embarcació i un VHF portàtil operatiu sintonitzat al canal 77.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Podries confirmar el torn de patrons de la semirígida de rescat abans de la reunió de dissabte al vespre?"
+  - actor: ryan
+    body: He afegit al PDF les xifres actualitzades de la Reserva de Regates i el desglossament de les beques de desplaçament juvenils.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Podries revisar la clàusula actualitzada de la badia interior abans d'obrir la votació final?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Avís de capitania: reubicació temporal d''una boia a la badia interior'
+    body: 'L''autoritat portuària desplaça la balisa #4 de la badia interior 80 metres cap al nord per tasques de dragatge la setmana que ve. Hauríem d''actualitzar el full de recorregut de la regata crepuscular de dimecres?'
+manual_polls:
+  sense_check:
+    title: Està a punt l'esborrany del Protocol de Seguretat i Regates d'Hivern per a l'aprovació de la junta?
+    details: |
+      <p>Abans d'obrir una votació formal sobre les normes de seguretat de maig a setembre, volem fer un tempteig ràpid entre patrons, entrenadors i oficials de regata.</p>
+      <p>Revisa les normes de la semirígida de rescat, l'obligació del canal 77 de VHF, el registre de sortida a terra i el límit de vent de 22 nusos. Fes-nos saber què encara cal polir.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Normes clares i pràctiques que totes les flotes poden seguir sense paperassa addicional.
+    - person: liam
+      icon: abstain
+      reason: Gairebé, però hauríem d'afegir una excepció per a aigües tranquil·les a la badia interior arrecerada per a tripulacions adultes amb experiència quan faltin patrons de semirígida.
+    - person: mei
+      icon: agree
+      reason: Funciona molt bé per a la flota juvenil de vela lleugera i els horaris d'entrenament d'hivern.
+  advice:
+    title: Tria un mecànic naval per a la revisió dels motors foraborda de les nostres semirígides de rescat
+    details: |
+      <p>Com a responsable de seguretat i varador, he de reservar la revisió anual dels dos motors foraborda de les semirígides de rescat abans de l'1 de maig. Demano consell abans de triar entre Harbour Marine i Eastside Outboards.</p>
+      <p>Comparteix qualsevol experiència que tinguis sobre el seu <strong>temps de resposta</strong>, la <strong>cobertura de la garantia</strong> i la <strong>disponibilitat de recanvis</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine va tenir a punt la semirígida 1 en 48 hores l'hivern passat i té turbines de recanvi en estoc.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards és $180 més barat, però Harbour Marine inclou una garantia comercial de 12 mesos en recanvis.
+    - person: mei
+      icon: agree
+      reason: El temps de resposta ràpid és el més important perquè no s'hagin de cancel·lar les sessions juvenils dels dissabtes.
+  consent:
+    title: Adoptar el Protocol de Seguretat i Regates d'Hivern 2026 (maig–setembre)
+    details: |
+      <p>Adoptar el protocol de seguretat d'hivern de quatre punts per a maig–setembre: semirígida de rescat a l'aigua a partir de 3 embarcacions de vela lleugera, armilles salvavides i canal 77 de VHF a partir de les 16:30, registre de sortida signat a terra i alternativa a la badia interior a partir de 22 nusos.</p>
+      <p>El protocol s'aplica durant una temporada d'hivern i es revisarà al setembre. És prou segur per provar-lo?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Dona als oficials de regata llindars clars abans que baixi la llum del dia.
+    - person: mei
+      icon: agree
+      reason: Cobreix bé les nostres sessions d'entrenament juvenil de vela lleugera.
+    - person: liam
+      icon: disagree
+      reason: 'Objecció: al juny i juliol només tenim 3 patrons de semirígida amb llicència. Permetem a les tripulacions adultes amb experiència navegar en parella a la badia interior arrecerada amb menys de 12 nusos perquè no es cancel·lin els entrenaments.'
+    - person: jo
+      icon: agree
+      reason: Hi dono suport un cop afegim l'excepció d'en Liam per a adults amb aigües tranquil·les.
+  consensus:
+    title: Adoptar el Codi de Conducta i la Política de Protecció Juvenil de Totes les Mans
+    details: |
+      <p>Aquesta carta estableix estàndards compartits per a entrenadors, oficials de regata, patrons, famílies i voluntaris en totes les activitats del club i regates fora de casa.</p>
+      <p>Com que cada membre està vinculat a aquests compromisos, busquem el consens abans de publicar-la al Manual del Club.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Expectatives clares que protegeixen tant els regatistes juvenils com els entrenadors voluntaris.
+    - person: priya
+      icon: agree
+      reason: Coincideix amb les directrius nacionals de protecció en vela.
+    - person: sam
+      icon: disagree
+      reason: Si us plau, anomeneu un contacte independent de protecció fora de l'equip d'entrenadors perquè les famílies tinguin una persona neutral a qui dirigir-se.
+    - person: hannah
+      icon: agree
+      reason: Hi dono suport amb l'afegit d'en Sam d'un contacte independent.
+  choose:
+    title: Quins dos temes necessiten més temps a la reunió del Comitè de la setmana que ve?
+    details: |
+      <p>Tenim 45 minuts d'ordre del dia obert a la reunió del comitè de dimarts. Tria fins a <strong>dos temes</strong> que necessitin discussió en directe en lloc d'aprovació asíncrona.</p>
+      <p>Ordenarem l'ordre del dia segons les opcions més votades i assignarem lectura prèvia amb antelació.</p>
+    options:
+    - name: Calendari de regates d'hivern
+      meaning: Confirmar la cobertura d'oficials de regata i les dates alternatives a la badia interior
+    - name: Criteris de beques juvenils
+      meaning: Revisar les bases de sol·licitud i els límits d'ajuts de desplaçament
+    - name: Reparacions del cabrestant de la rampa
+      meaning: Comparar pressupostos per a la grua compartida del varador
+    - name: Torns de la barbacoa del capvespre dels divendres
+      meaning: Coordinar els torns de cuina voluntaris per a la primavera
+    votes:
+    - person: jo
+      choices:
+      - Calendari de regates d'hivern
+      - Criteris de beques juvenils
+      reason: Tots dos necessiten l'alineació del comitè abans de l'1 de maig.
+    - person: ryan
+      choices:
+      - Reparacions del cabrestant de la rampa
+      - Criteris de beques juvenils
+      reason: Els pressupostos del cabrestant caduquen la setmana que ve i les beques afecten el pressupost.
+    - person: tessa
+      choices:
+      - Calendari de regates d'hivern
+      - Reparacions del cabrestant de la rampa
+      reason: Els torns de seguretat i les obres de la rampa depenen tots dos del calendari dels contractistes.
+    - person: priya
+      choices:
+      - Criteris de beques juvenils
+      - Calendari de regates d'hivern
+      reason: Les famílies necessiten les dates de les beques abans que comenci el trimestre escolar.
+    - person: hannah
+      choices:
+      - Torns de la barbacoa del capvespre dels divendres
+      - Calendari de regates d'hivern
+      reason: Els nous membres confien en el calendari dels capvespres.
+  score:
+    title: Puntua les seus candidates per a la Regata Interclubs de Primavera
+    details: "<p>Puntua cada seu de <strong>0 (inadequada)</strong> a <strong>10 (ideal)</strong> segons la protecció del vent, la capacitat de la rampa d'avarada, l'aparcament per a remolcs de diverses embarcacions i l'accés per a espectadors.</p>\n"
+    options:
+    - name: Badia Interior Arrecerada
+      meaning: Aigües protegides, rampa àmplia del club, bona visibilitat per als espectadors
+    - name: Camp de Regates del Port Exterior
+      meaning: Vent més net per a creuers, trajecte més llarg per a les semirígides
+    - name: Port Esportiu d'East Point
+      meaning: Bon aparcament per a remolcs, esplanada limitada per aparellar vela lleugera
+    - name: Platja de South Cove
+      meaning: Només sortida des de la platja, exposada a la mar de fons del sud
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: La Badia Interior ofereix la sortida més segura tant per a la vela lleugera juvenil com per als remolcs visitants.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: El Port Exterior té el millor vent per a creuers, tot i que la Badia Interior funciona per a totes les flotes.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Els temps de resposta més curts de les semirígides de rescat fan que la Badia Interior sigui molt més segura amb les ratxes de primavera.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: La flota juvenil d'Optimist necessita resguard i espai d'esplanada per aparellar.
+  rank:
+    title: Ordena les classes de vela lleugera d'entrenament per a la nostra propera ampliació de flota
+    details: "<p>Ordena aquestes quatre classes de vela lleugera per ordre de preferència per a la nostra flota d'entrenament del club, tenint en compte l'estabilitat per a principiants, el temps d'aparellament, la disponibilitat de recanvis i l'espai als bastidors del varador.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Doble, buc rotomoldejat resistent, ideal per a adolescents i adults
+    - name: ILCA / Laser
+      meaning: Classe olímpica individual, recanvis fàcils, regates de club actives
+    - name: Optimist
+      meaning: Ideal per a edats de 8 a 13 anys, s'apila fàcilment als bastidors juvenils existents
+    - name: '420'
+      meaning: Vaixell escola doble d'alt rendiment, amb un aparell més complex
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: L'RS Feva serveix tant per a joves com per a adults que aprenen a navegar, amb un manteniment mínim del buc.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: La demanda més forta ara mateix és de nens i nenes de 9 a 12 anys.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Les embarcacions dobles ajuden els nous membres a navegar amb un company des del primer dia.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Els bucs resistents i l'aparell senzill mantenen baixos els costos de reparació a la drassana.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Fàcil d'avarar i de rescatar amb la brisa d'hivern.
+  allocate_meanings:
+    2 nous Optimist d'entrenament del club amb jocs de veles: Substituir dos bucs d'iniciació antics per als cursos de cap de setmana
+    Bastidor cobert a la varada i millora del cabrestant de la rampa (al 50% amb el club veí): Millora de capital compartida que duplica l'aportació del club
+    Beques d'iniciació a la vela per a joves i instituts: Finançar 16 places trimestrals per a estudiants locals
+    Revisió del motor forabord de la semirígida de rescat i ràdios VHF portàtils: Posar a punt els motors de les embarcacions de seguretat i afegir 4 emissores VHF impermeables
+    Tendall per a la terrassa del club i banderes de línia de sortida de regates: Tendals per a les reunions prèvies i banderes noves per al comitè de regates
+  time_poll:
+    title: Programar la reunió de pretemporada d'oficials de regata i patrons de pneumàtiques
+    details: Tria les franges de 90 minuts que et vagin bé perquè puguem repassar les instruccions dels recorreguts d'hivern, els procediments de VHF i les comprovacions de les pneumàtiques de rescat.
+    meeting_name: Reunió de pretemporada d'oficials de regata i patrons de pneumàtiques
+    meeting_location: Seu Social Tots a Coberta — Altell del Hangar
+    vote_reason: Puc canviar el meu torn de drassana si el dijous al vespre és la franja més popular.
+    outcome_statement: Farem la reunió de pretemporada d'oficials de regata i patrons de pneumàtiques a l'Altell del Hangar. Si us plau, porta la teva emissora VHF i el registre de patró actualitzat.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Assegura les tarifes d'inscripció anticipada a la regata abans del límit de divendres.
+    - person: ryan
+      icon: agree
+      reason: Deixa $8,600 a la Reserva de Regates — amb marge per sobre del nostre mínim de $8,000.
+    - person: jo
+      icon: agree
+      reason: Molt bon equilibri entre inscripcions competitives i 8 beques de desplaçament juvenil.
+  weighted_voting:
+    title: Aprovar el repartiment d'hivern de l'escar i dels amarraments
+    details: "<p>Reparteix els suports d'hivern a l'esplanada i els amarraments de boia entre les tripulacions de creuers i les flotes de vela lleugera del club. Les tripulacions completes de creuer tenen pes 2, els representants de flota de vela lleugera tenen pes 1 i els observadors juvenils i socials tenen pes 0.</p>"
+    weights:
+      mateo:
+        title: Representant de tripulació de creuer
+        weight: 2
+      jo:
+        title: Comodora del club (Creuers)
+        weight: 2
+      ryan:
+        title: Tresorer · Flota de vela lleugera
+        weight: 1
+      mei:
+        title: Entrenadora en cap · Flota de vela lleugera
+        weight: 1
+      priya:
+        title: Observadora juvenil
+        weight: 0
+      hannah:
+        title: Observadora social
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Cobreix l'augment del 8% dels amarraments i de l'assegurança sense tocar les reserves.
+    - person: jo
+      icon: agree
+      reason: Manté equilibrats els costos operatius per a la temporada 2026–27.
+    - person: hannah
+      icon: agree
+      reason: Protegir la tarifa de $75 per a estudiants i situacions de dificultat manté la vela accessible.
+    - person: liam
+      icon: disagree
+      reason: Preferiria esglaonar l'augment de $15 en dues temporades.
+    - person: tessa
+      icon: agree
+      reason: Ajust raonable tenint en compte l'encariment del manteniment de la drassana.
+calendar:
+  events:
+    committee_meeting:
+      title: Reunió mensual del comitè
+      location: Seu Social Tots a Coberta i https://meet.example.com/all-hands-committee
+      details: |
+        <p>Reunió mensual del comitè voluntari per revisar el pressupost dels Campionats Regionals, confirmar la cobertura de seguretat de les regates crepusculars d'hivern i repassar les prioritats de manteniment de la drassana.</p>
+        <p><mark>Si us plau, confirma la teva assistència perquè puguem preparar l'Altell del Hangar.</mark> Els membres en remot s'hi poden unir amb l'enllaç de dalt.</p>
+        <table><thead><tr><th>Punt de l'ordre del dia</th><th>Responsable</th></tr></thead><tbody><tr><td>Finançament dels Campionats Regionals</td><td>Mateo Silva</td></tr><tr><td>Protocol de seguretat d'hivern</td><td>Tessa Korhonen</td></tr><tr><td>Resultats del Fons de Flota del Club</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Presidiré la reunió des de l'Altell del Hangar.
+      - person: ryan
+        icon: agree
+        reason: Portaré el resum imprès de la Reserva de Regates.
+      - person: tessa
+        icon: agree
+        reason: Confirmat — portaré el quadrant d'hivern de les pneumàtiques.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: M'hi uniré en línia si la treta dels creuers s'allarga.
+      - person: liam
+        icon: disagree
+        reason: Fora en un trasllat costaner.
+    twilight_race:
+      title: 'Regata crepuscular d''hivern #1'
+      location: Rampa Tots a Coberta i Port Interior
+      details: "<p>Regata inaugural de la sèrie crepuscular d'hivern. Reunió de patrons a les 16:45, senyal d'atenció a les 17:15, canal VHF 77.</p>"
+    working_bee:
+      title: Jornada de posada a punt i aparellatge de pretemporada a la drassana
+      location: Drassana i Rampa Tots a Coberta
+      details: "<p>Revisar l'aparell dels Optimist, netejar la rampa a pressió i inspeccionar les armilles salvavides i les emissores VHF de les pneumàtiques de rescat. Hi haurà barbacoa per dinar.</p>"
+    open_day:
+      title: Jornada de portes obertes d'iniciació a la vela juvenil
+      location: Platja de Vela Lleugera Tots a Coberta
+      details: "<p>Sortides de tast gratuïtes de 30 minuts per a estudiants d'institut locals i famílies, a càrrec del nostre equip d'entrenadors.</p>"
+    agm:
+      title: Assemblea General Anual 2026
+      location: Seu Social Tots a Coberta — Sala Principal
+      details: "<p>Memòria anual del club, resultats de les eleccions al comitè per STV escocès i confirmació de les quotes de soci 2026–27.</p>"
+    subgroup_rib_check:
+      title: Revisió de seguretat i foraborda de la pneumàtica de rescat
+      location: Zona 2 de la Drassana
+      details: "<p>Posada en marxa prehivernal del motor foraborda, revisió del cable d'aturada d'emergència i prova de la ràdio VHF impermeable al canal 77 per als patrons de l'Equip de Regates i Seguretat.</p>"
+  outcome_review:
+    title: Aprovar la renovació de l'assegurança marítima
+    details: "<p>Renovar l'assegurança marítima de casc, responsabilitat civil i llanxa pneumàtica de rescat del club per a la temporada 2026–27.</p>"
+    statement: Assegurança marítima renovada amb Harbour Underwriters. Cal revisar la valoració i la franquícia de la llanxa pneumàtica de rescat abans que comencin les regates d'hivern.
+  external_calendar:
+    name: Marees del Port i Calendari de Regates
+    events:
+    - uid: summer-cup
+      name: Copa d'Estiu del Port
+      location: Port Exterior
+    - uid: autumn-regatta
+      name: Regata Interclubs de Tardor
+      location: Badia Interior Protegida
+    - uid: winter-series
+      name: Sèrie Regional d'Hivern de Vela Lleugera
+      location: Centre Nàutic del Port
+    - uid: spring-opening
+      name: Jornada d'Obertura de la Temporada de Primavera
+      location: Rampa d'All Hands
+    - uid: tide-1
+      name: Regata de Marea Alta i Canal de Primavera
+      location: Bocana del Port
+      description: Prova regional del port — els velers de quilla d'All Hands surten a les 09:30.
+    - uid: tide-2
+      name: Persecució Interclubs al Capvespre
+      location: Port Interior
+      description: Regata conjunta de persecució al capvespre dels dimecres amb els clubs veïns del port.
+    - uid: coastal-champs
+      name: Campionats Regionals Costaners 2026
+      location: Dàrsena Nàutica de Port Bay
+      description: Campionat regional de dos dies per a flotes de vela lleugera i velers de quilla.
+templates:
+  discussion_template:
+    name: Sol·licitud de finançament per a regates
+    description: Plantilla estàndard per a pressupostos de regates de flota i sol·licituds de reserva
+    default_title: 'Sol·licitud de finançament per a regata: [Nom de l''esdeveniment]'
+    help: Adjunta un PDF de pressupost d'1 pàgina i demana a la tresoreria que confirmi els saldos de reserva abans d'obrir la votació.
+    tag: Regates i finançament
+    body: |
+      <p><strong>Resum de l'esdeveniment i la flota</strong><br>Indica les embarcacions participants, el nombre de regatistes i les dates límit d'inscripció.</p>
+      <p><strong>Desglossament del pressupost</strong><br>Inclou quotes d'inscripció, transport amb remolc, combustible d'entrenador/llanxa de rescat, ajudes de desplaçament juvenil i patrocinis confirmats.</p>
+      <p><strong>Verificació de tresoreria</strong><br>Confirma que la retirada neta de la Reserva de Regates del Club es manté per sobre del nostre mínim d'emergència de $8,000.</p>
+  poll_template:
+    name: Moció de finançament per a regates
+    subtitle: Aprovar la despesa de la reserva del club amb un 50% de quòrum i el vistiplau de tresoreria
+    help: Fes servir aquesta moció per a pressupostos de regates superiors a $1,000. Adjunta el PDF amb el resum del pressupost al fil abans d'obrir la votació.
+    example_title: 'Moció: Aprovar $[import] de la Reserva de Regates del Club'
+    example_details: |
+      <p><strong>Sol·licitud neta de reserva</strong><br>Indica el pressupost total, els patrocinis confirmats i la retirada neta de la Reserva de Regates.</p>
+      <p><strong>Verificació de reserva de tresoreria</strong><br>Confirma que el saldo restant es manté per sobre del mínim de $8,000 per a la llanxa de rescat i els amarraments.</p>
+    tag: Regates i finançament
+    options:
+    - name: D'acord
+      icon: agree
+      meaning: Aprovar el finançament de la regata tal com s'ha pressupostat
+      prompt: Alguna condició o nota per a tresoreria?
+    - name: Abstenció
+      icon: abstain
+      meaning: Neutral o em mantinc al marge per conflicte d'interessos
+      prompt: Per què t'abstens?
+    - name: En desacord
+      icon: disagree
+      meaning: No aprovar aquest finançament tal com es proposa actualment
+      prompt: Quin canvi de pressupost resoldria la teva preocupació?
+formatting_showcase:
+  title: Sessió informativa de seguretat i recorregut de la Regata de Primavera
+  body_html: |
+    <h2>Resum del recorregut i la seguretat</h2>
+    <p>Totes les <strong>18 embarcacions del club</strong> que surtin a la regata de dissabte han de signar el full de terra i escoltar el <em>canal 77 de VHF</em>. <mark>L'alternativa a la badia interior s'aplica per sobre dels 22 nusos.</mark></p>
+    <ul><li>La llanxa de rescat 1 cobreix el recorregut juvenil d'Optimist</li><li>La llanxa de rescat 2 cobreix la boia exterior de velers de quilla</li></ul>
+    <blockquote><p>Cap embarcació de vela lleugera surt sense armilla salvavides revisada i recompte de tripulació signat.</p></blockquote>
+    <table><thead><tr><th>Flota</th><th>Sessió informativa</th><th>Primera sortida</th></tr></thead><tbody><tr><td>Optimist juvenil</td><td>09:00</td><td>09:45</td></tr><tr><td>Velers de quilla</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Confirmar la reserva de la grua de la rampa per al remolc múltiple
+    assignee: mateo
+    done: true
+  - text: Revisar les armilles salvavides i les ràdios VHF portàtils a la llanxa de rescat 2
+    assignee: liam
+    done: false
+  - text: Alliberar les ajudes de desplaçament juvenil per a la regata
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Factura de patrocini d'Harbourfront Chandlery
+  existing_body: "<p>Hola Ryan — Harbourfront Chandlery ha confirmat el patrocini de $2,200 per a la regata. Podries revisar les dades del seu rebut fiscal abans que actualitzi el fil de finançament del club?</p>"
+move_items:
+  side_comment: 'Nota ràpida aprofitant que parlem del transport amb remolc: cal substituir el cable de fre del remolc de doble eix abans del desplaçament costaner del mes vinent.'
+  new_thread_title: Reparació de frens i enganxall del remolc múltiple
+  new_thread_body: "<p>Mogut del fil de finançament dels Campionats Regionals per poder fer el seguiment del cable de fre del remolc de doble eix i de la inspecció tècnica per separat.</p>"
+translation_example:
+  translated_body: Com a capità de velers de quilla, puc confirmar que quatre embarcacions del club estan a punt per a la regata de dissabte i podem compartir el remolc múltiple.
+chatbots:
+  webhook_name: Xat del Club de Vela Tots a Coberta
+  matrix_name: 'Matrix de Tots a Coberta #clubhouse'
+  invite_message: 'El vot sobre el finançament de la regata ja és obert: revisa el PDF del pressupost adjunt i emet el teu vot abans de divendres.'
+playwright_inputs:
+  search_query: club
+  at_link_prefix: Revisa els detalls del pressupost a @
+  at_link_query: regata
+  comment_draft: Puc portar ràdios VHF de recanvi i revisar el combustible de la llanxa de rescat abans de dissabte.
+  comment_reply_draft: Gràcies — afegiré l'excepció d'aigües tranquil·les a les notes de la sessió informativa.
+  comment_mention_prefix: 'Pots confirmar l''hora de la reunió de seguretat, '
+  group_mention_prefix: 'Actualització de seguretat d''hivern per a '
+  new_group_name: Aliança de Vela del Port
+  new_group_description: Coordinació de regates interclubs, amarratges compartits i formació en seguretat a tot el port.
+  new_subgroup_name: Equip de Regates i Seguretat
+  new_subgroup_description: Oficials de regata, entrenadors i patrons de llanxes de rescat que gestionen els horaris de regates i la seguretat a l'aigua.
+  join_request_intro: Formo part de la tripulació d'un veler de quilla al port esportiu est i m'agradaria unir-me a les regates de dimecres al vespre i ajudar al comitè de regates.
+  parent_group_invite_message: El Comitè voldria que tots els membres del club revisessin el protocol de seguretat de les regates d'hivern abans de tancar-lo per a l'1 de maig.
+  guest_invite_message: Agrairíem els teus comentaris sobre el trànsit portuari abans de tancar el recorregut de la regata de dissabte.
+  poll_reminder_message: Si us plau, emet el teu vot abans de divendres perquè puguem tancar el protocol de seguretat d'hivern.
+  set_title_value: Responsable de Seguretat i Drassana
+  new_thread_title: Llista de voluntaris i pla de seguretat de la Regata de Primavera
+  new_thread_body: "<p>Confirmem els oficials de regata, els patrons de llanxes de rescat i els ajudants de la rampa de varada per a la Regata de Primavera del mes que ve.</p><p>Afegeix el teu torn preferit de matí o tarda en un comentari a continuació.</p>"
+  context_edit_summary: S'ha afegit l'excepció d'acompanyament en aigües tranquil·les a la badia interior per a tripulacions adultes amb menys de 12 nusos.
+  task_draft_1: Confirmar la reserva de la grua de la rampa
+  task_draft_2: Inspeccionar les armilles salvavides de la Llanxa de Rescat 2
+  new_tag_name: Drassana
+  vote_reason_draft: Assegura les quotes d'inscripció anticipada i garanteix 8 beques de desplaçament juvenil.
+  vote_change_reason: La clàusula actualitzada d'aigües tranquil·les a la badia interior ho resol — encantat de donar-hi suport!
+  event_form_title: Jornada de preparació d'aparells i manteniment a la drassana abans de la temporada
+  event_form_location: Drassana i Rampa de Tots a Coberta
+  event_form_details: Revisar els aparells dels Optimist, netejar la rampa de varada amb aigua a pressió i provar totes les ràdios VHF portàtils abans de les regates d'hivern.
+  direct_form_title: Factura de patrocini de Nàutica del Port
+  direct_form_body: Pots comprovar les dades del rebut d'impostos del patrocini de $2,200 abans que actualitzi el fil de la regata del club?

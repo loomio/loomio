@@ -2,35 +2,35 @@
 sections:
   introduction: 3937e28d4932fd6d
   choose-one-useful-starting-point: 990ae1af5bf58d27
-  prepare-the-group-before-inviting-people: 80e3e1a3c3078bb2
+  prepare-the-group-before-inviting-people: 133f9c6a81002100
   decide-where-work-belongs: 3f7844efa61effa5
   decide-how-your-group-decides: e9502cf41fdf7344
   if-your-process-is-already-established: 3816a00451ea9f46
   if-your-group-is-still-deciding: fcdaa306f3f0fd2f
-  invite-people: 40058431249a070e
-  help-everyone-participate-once: 94babb6a295b7f66
-  use-notifications-deliberately: a532d30c36993c6a
-  complete-the-first-process: 349675b94f9bbab0
+  invite-people: cf0688870ac7eb51
+  help-everyone-participate-once: 8266bfe621d429a6
+  use-notifications-deliberately: ab450b8e16a5d3ea
+  complete-the-first-process: 53413fb41adaa847
 generated:
   introduction: a9969a8afed277d6
   choose-one-useful-starting-point: 830048c00f468a1b
-  prepare-the-group-before-inviting-people: 2ecbbd4badfe5ccc
+  prepare-the-group-before-inviting-people: 7f023e81b76fbbbe
   decide-where-work-belongs: ece7f4efd8f5fd9d
   decide-how-your-group-decides: 3728e46a33b7a7d2
   if-your-process-is-already-established: 7a4c7bb964b24868
   if-your-group-is-still-deciding: 9baa0bc393af5e59
-  invite-people: b9e809137d881973
-  help-everyone-participate-once: fae2f3772a092812
-  use-notifications-deliberately: 02f797f8c30d2bc9
-  complete-the-first-process: 98b84e2720e49d6c
+  invite-people: 5b7900c4953e8f04
+  help-everyone-participate-once: 97c63cd5b2ef9360
+  use-notifications-deliberately: 9b47bc1e1dee91fe
+  complete-the-first-process: 57ab3820ef75f7eb
 title: Presenta Loomio al teu grup
 title_source: 4f1540fbaadc657b
 title_generated: ce7aae06c7c31424
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/introducing_loomio/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,6 +68,8 @@ Ofereix a les persones un espai útil i fàcil de reconèixer quan hi arribin:
 - crea una discussió de pràctica si als membres els pot anar bé provar els comentaris, les reaccions i la votació sense conseqüències.
 
 Fes servir una foto teva al perfil i el logotip de l'organització per al grup. Això ajuda les persones a reconèixer qui les ha convidat i a quina organització fa referència un correu electrònic.
+
+![Una pàgina de grup preparada amb il·lustració de portada, descripció, etiquetes de categoria i un fil de benvinguda fixat](/en/user_manual/groups/group_page.png)
 
 <!-- translation-section: decide-where-work-belongs -->
 
@@ -129,7 +131,7 @@ Si el grup encara no està preparat per fixar totes les normes, acorda un procé
 
 ## Convida persones
 
-[Convida persones](/en/user_manual/groups/inviting_people) amb un missatge personal breu que expliqui:
+[Convida persones](/en/user_manual/groups/member_management#send-invitations-via-email) amb un missatge personal breu que expliqui:
 
 - per què el grup fa servir Loomio;
 - què els demanes que facin primer;
@@ -137,6 +139,8 @@ Si el grup encara no està preparat per fixar totes les normes, acorda un procé
 - on poden trobar ajuda.
 
 Pots començar amb un grup petit de persones que provin activament el procés, o convidar tot el grup si tothom hi ha de participar des del principi. En qualsevol cas, prepara una discussió abans de convidar-hi persones perquè trobin contingut quan entrin al grup.
+
+![Convidar persones a un grup amb un missatge personal breu de benvinguda](/en/user_manual/groups/member_management/group_invite_email.png)
 
 <!-- translation-section: help-everyone-participate-once -->
 
@@ -153,6 +157,8 @@ Demana a les persones que:
 
 Els membres no han de crear cap contrasenya. Poden [iniciar sessió per correu electrònic](/en/user_manual/users/signing_in) i respondre als correus de discussió que admetin respostes sense haver de tornar primer al fil.
 
+![Votar en una proposta i afegir-hi un motiu breu](/en/user_manual/overview/proposal_example.png)
+
 <!-- translation-section: use-notifications-deliberately -->
 
 ## Fes servir les notificacions amb criteri
@@ -164,6 +170,8 @@ Quan iniciïs una discussió, notifica-ho a les persones de qui cal una aportaci
 Si crees una discussió i una enquesta alhora només per recollir vots, evita enviar una invitació a la discussió seguida immediatament d'una invitació a l'enquesta. Pots iniciar la discussió sense notificar-ho a les persones i convidar-les a través de l'enquesta, o bé crear una [enquesta independent](/en/user_manual/polls/intro_to_decisions#without-a-discussion).
 
 Mostra als membres la [configuració per posar-se al dia i de notificacions](/en/user_manual/users/email_settings), sobretot si no tenen previst visitar Loomio cada dia.
+
+![Configuració de notificacions del grup que mostra Només resum, Quan rebi una notificació i Tota l'activitat](/en/user_manual/users/email_settings/group_notification_settings.png)
 
 <!-- translation-section: complete-the-first-process -->
 
@@ -178,5 +186,7 @@ El primer procés hauria de mostrar totes les etapes:
 5. Publica una [conclusió](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) que indiqui què s'ha decidit i què es farà a continuació.
 
 La conclusió completa el procés i crea un registre que els membres poden tornar a consultar més endavant. Després, pregunta què ha funcionat, ajusta el procés i tria la pròxima tasca recurrent que es farà a Loomio.
+
+![Una conclusió publicada que completa el procés d'una proposta amb una data de revisió](/en/user_manual/polls/intro_to_decisions/outcome_published.png)
 
 Per seguir una seqüència guiada de la discussió a la decisió, consulta [Prendre decisions](/guides/making-decisions/). Per als processos de reunions i votacions formals, consulta [Millors reunions](/guides/better-meetings/) i [Assemblees generals anuals i resolucions formals](/guides/agms-and-resolutions/).

@@ -3,22 +3,22 @@ sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: 80b91fc1feccc737
   enable-private-submissions: 8eece7203cbfcad3
   set-up-a-private-submission-process: 3dd2aac68b866cb6
-  make-a-submission: 2514180b49acef9a
+  make-a-submission: 4b3c7540f4c58a3e
   review-submissions: e532a64f0fc3a857
 title: Privātu iesniegumu vākšana
 title_source: e82ab76916d594f4
 title_generated: 9d27c8f7887694ed
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,6 +74,8 @@ Tev jābūt grupas administratoram tajā grupā vai apakšgrupā, kurā vēlies 
 ## Iesnieguma iesniegšana
 
 Iesniedzējs atver apakšgrupu un izvēlas **Jauns pavediens**. Loomio parāda apakšgrupas diskusiju veidnes. Iesniedzējs izvēlas piemēroto veidni, atbild uz tās jautājumiem un sāk diskusiju.
+
+![Nedalībnieka skats uz slēgto apakšgrupu “Jauniešu stipendijas”, kurā redzama poga “Jauns pavediens” un nav redzami citu pretendentu privātie iesniegumi](non_member_submission_view.png)
 
 Diskusija pieder apakšgrupai, un Loomio pievieno iesniedzēju kā viesi šajā pavedienā — nevis kā apakšgrupas dalībnieku. Viņš var piedalīties savā pavedienā kopā ar izvērtēšanas komandu, bet nevar redzēt citas privātās diskusijas vai iesniegumus apakšgrupā.
 

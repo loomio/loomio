@@ -438,14 +438,6 @@ hu:
     reset_email_timeframe: Az e-mail megérkezése akár 5 percet is igénybe vehet. Ha nem jelenik meg, ellenőrizd a spam mappát.
     length_restriction: A jelszavaknak legalább 8 karakter hosszúnak kell lenniük.
     forbidden_passwords: Az általános jelszavak, például a „jelszó”, tiltottak a fiókja biztonságának megőrzése érdekében.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Feladat emlékeztető: %{name}'
-      greeting: 'Szia %{name}, a következő feladat esedékes %{due}:'
-      view_task: 'Megtekintés itt: %{site_name}'
-      update_or_comment: Ha már elvégezte ezt a feladatot, kérjük, jelölje be. Ha nem fejeződött be, kérjük, ossza meg a folyamatról szóló frissítést.
-      due_today: Ma
-      due_in_count_days: "%{count} napon belül"
   group_mailer:
     resend: 'EMLÉKEZTETÉS: %{member} arra vár, hogy csatlakozzon ide: %{group_name}'
     destroy_warning:

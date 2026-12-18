@@ -1,34 +1,34 @@
 ---
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
   time-zone: 688f390d3d9e7504
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   passkeys: 0bcb64ae3f64b36b
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
 generated:
   introduction: 4b07bc1d7816fce5
-  edit-profile: 53f2d8db14083eb0
-  update-your-personal-info: 52f050c3999ce414
-  uploading-a-profile-photo: c936dd29f68e371b
+  edit-profile: 8281318180f7764c
+  update-your-personal-info: 83d8f68c55041881
+  uploading-a-profile-photo: df95cd883136e408
   language-settings: cfe78ef12335fe89
   time-zone: bfcf7fb191ba4d11
-  resetting-your-password: aae0db8c280a6f07
+  resetting-your-password: 2ace449f212ff490
   passkeys: 453ecb12947aadcb
   merge-accounts: 63ed3b4a7586af65
   deleting-your-account: f38776334b29e95c
 title: Din profil
 title_source: 528d89ad72cba22e
 title_generated: 12c0b8b35a951066
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,8 +43,6 @@ Din profil hjälper andra att känna igen dig i Loomio. Lägg till ett foto, en 
 
 Välj ditt namn i sidopanelen för att öppna **Användarinställningar** och välj sedan **Redigera profil**. Om sidopanelen är stängd öppnar du den med menyknappen (**☰**).
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## Uppdatera dina personuppgifter
@@ -57,15 +55,13 @@ Du kan uppdatera följande fält på din profilsida:
 - **Introduktion** — några rader där du berättar om dig själv för andra i din grupp.
 - **Plats** — användbart för grupper som arbetar på distans eller från olika platser, så att andra vet var du finns.
 
-![](user_profile.png)
+![Formuläret Redigera profil som visar inställningar för namn, e-postadress, användarnamn, introduktion, plats, språk och tidszon](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## Ladda upp ett profilfoto
 
 När du skapar ett Loomio-konto visas dina initialer som standardbild i din profil. Välj din bild på profilsidan för att ladda upp ett foto.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -84,8 +80,6 @@ Alternativen i tidsomröstningar använder tidszonen som sparats i din profil. A
 ## Återställ ditt lösenord
 
 För att ändra ditt lösenord öppnar du **Användarinställningar** genom att välja ditt namn i sidopanelen och väljer sedan **Återställ lösenord**.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

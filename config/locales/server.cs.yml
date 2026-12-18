@@ -758,14 +758,6 @@ cs:
     reset_email_timeframe: Doručení e-mailu může trvat až 5 minut. Pokud nepřijde, zkontroluj složku se spamem.
     length_restriction: Heslo musí mít alespoň 8 znaků.
     forbidden_passwords: Běžná hesla jako „password“ nejsou kvůli ochraně tvého účtu povolena.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Připomenutí úkolu: %{name}'
-      greeting: 'Ahoj %{name}, termín následujícího úkolu je %{due}:'
-      view_task: Zobrazit na %{site_name}
-      update_or_comment: Pokud už je úkol hotový, odškrtni ho prosím. Pokud ještě není hotový, napiš prosím, jak pokračuje.
-      due_today: dnes
-      due_in_count_days: za %{count} dní
   group_mailer:
     resend: 'PŘIPOMENUTÍ: %{member} čeká, až se přidáš ke skupině %{group_name}'
     destroy_warning:

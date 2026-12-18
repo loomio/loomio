@@ -1,28 +1,28 @@
 ---
 title: Participatierapport
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: c18fae28b32e6717
+  introduction: 69d6fd6b823ce103
   what-s-in-the-report: 518d209b301c14e8
-  actions-per-month: 5fa4a49994103d66
-  tag-usage: 67e28fad9852bbe7
+  actions-per-month: c5685e11226115e8
+  tag-usage: d9f9aac75785e252
   actions-per-user: '068d93cec00766c6'
   voting-record-per-user: ba923e897a8788ec
-  users-per-country: c8eaafca1c0e84a0
-  actions-per-country: '0969d82c5920629e'
+  users-per-country: 6354e0b797162791
+  actions-per-country: 4e1230568e497cb3
 title_source: ee140bf2af2bcf29
 title_generated: a81dec196696dead
 ---
@@ -39,8 +39,6 @@ Elk groepslid kan het rapport bekijken, maar iedereen ziet alleen resultaten voo
 
 Open **Instellingen** op de groepspagina en selecteer **Deelname verslag** om het rapport te openen. Selecteer in een tabel in het rapport een kolomkop om op die kolom te sorteren.
 
-![Optie voor het deelnameverslag op de instellingenpagina van Oatmilk Cooperative](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## Wat staat er in het rapport
@@ -51,7 +49,7 @@ Open **Instellingen** op de groepspagina en selecteer **Deelname verslag** om he
 
 Deze grafiek toont hoeveel threads, reacties, peilingen, stemmen en emoji-reacties er in elk geselecteerd tijdsinterval zijn geweest, zodat je veranderingen in de activiteit kunt zien. Selecteer een label in de grafiek om die meetwaarde te verbergen of te tonen.
 
-![Bediening, totalen en activiteitengrafiek van het deelnameverslag voor Oatmilk Cooperative](group_participation_report_graph.png)
+![Bediening, totalen en activiteitengrafiek van het deelnameverslag voor All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ Deze grafiek toont hoeveel threads, reacties, peilingen, stemmen en emoji-reacti
 
 Deze grafiek toont hoe vaak labels in de geselecteerde periode zijn toegepast, bijvoorbeeld hoeveel discussies een bepaald besluitvormingsproces of sjabloon gebruikten.
 
-![Labelactiviteit door de tijd heen voor Productie, Samenwerkingen met cafés en Bedrijfsvoering](group_participation_report_tags.png)
+![Labelactiviteit door de tijd heen voor Regatta en financiering, Veiligheid en racen en Clubvloot](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ Schakel **Alleen voor afgevaardigden** in om het stemoverzicht van huidige afgev
 
 Deze tabel toont hoeveel leden van de geselecteerde groepen zich in elk land bevinden, op basis van hun huidige IP-adres.
 
-![Gebruikers per land in de geselecteerde groepen](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Acties per land
 
 Deze tabel groepeert threads, reacties, peilingen, stemmen en emoji-reacties op basis van het land waarin elk lid zich volgens de locatiebepaling bevindt.
-
-![Acties gegroepeerd per land](group_participation_report_actions_per_country.png)

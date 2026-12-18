@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: 6c86b0354ad70219
+  introduction: 628ad845ecb5e84e
   group-data-is-permanently-deleted-after-90-days: 8223b6702401c559
 title: Grupas dzēšana
 title_source: 9a0868f49f1262ea
 title_generated: 2720656711f7365a
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,11 +25,9 @@ Pirms dzēs grupu, [eksportē grupas datus](/en/user_manual/groups/data_export) 
 
 Lai dzēstu grupu, grupas lapā atver **Iestatījumi** un izvēlies **Dzēst grupu**.
 
-![Darbība “Dzēst grupu” Oatmilk Cooperative iestatījumu lapā](group_delete_group.png)
-
 Ievadi grupas identifikatoru, lai apstiprinātu dzēšanu.
 
-![Apstiprinājuma veidlapa, kurā jāievada Oatmilk Cooperative identifikators](group_delete_group_confirm.png)
+![Apstiprinājuma veidlapa, kurā jāievada All Hands Sailing Club identifikators](group_delete_group_confirm.png)
 
 Kad apstiprini dzēšanu:
 

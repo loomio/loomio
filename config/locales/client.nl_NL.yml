@@ -27,35 +27,23 @@ nl_NL:
     newsletter_intro: Wilt u op de hoogte blijven van nieuwe functies, klantinterviews, casestudies en aankondigingen van het Loomio-team?
     intro: Dit is eenvoudig — vul dit formulier in om je gratis proefperiode te starten
   tasks:
-    tasks: Taken
-    your_tasks: Jouw taken
-    permission_denied: U heeft geen toestemming om deze taak bij te werken
-    due_date: Deadline
-    send_reminder: Stuur herinnering (indien niet gedaan)
-    no_reminder: Geen herinnering
-    on_due_date: Op uitgerekende datum
-    1_day_before: 1 dag ervoor
-    2_day_before: 2 dagen ervoor
-    3_day_before: 3 dagen ervoor
-    7_day_before: 7 dagen ervoor
-    add_due_date: Voeg vervaldatum toe
-    task_updated_done: Taak gemarkeerd als voltooid!
-    task_updated_not_done: Taak gemarkeerd als niet voltooid
-    no_tasks_assigned: Er zijn geen taken aan u toegewezen
-    task_placeholder: Voer een taak in en {'@'}noem iemand die deze moet toewijzen
     status_todo: Te doen
     status_done: Voltooid
-    due_any: Alle deadlines
-    due_overdue: Te laat
-    due_next_7_days: Komende 7 dagen
-    due_later: Later
-    due_none: Geen deadline
     assigned_anyone: Iedereen
     assigned_me: Aan mij toegewezen
     search_members: Zoek leden
-    search_tasks: Zoek taken
-    no_open_tasks: Je hebt geen open taken.
-    no_matching_tasks: Geen taken passen bij je filters.
+    tasks: Checklists
+    your_tasks: Je checklists
+    permission_denied: Je hebt geen toestemming om dit checklist-item bij te werken
+    status_dismissed: Afgewezen
+    search_tasks: Zoek checklists
+    no_open_tasks: Je hebt geen openstaande checklist-items
+    no_matching_tasks: Geen checklist-items komen overeen met je filters
+    no_tasks_assigned: Er zijn geen checklist-items aan jou toegewezen
+    progress_label: "{done} van {total} voltooid"
+    task_placeholder: Item toevoegen ({'@'}vermeld om toe te wijzen, JJJJ-MM-DD voor een herinnering)
+    set_reminder: Herinnering instellen
+    reminder_date_tooltip: Op deze datum wordt een herinnering gestuurd naar iedereen die is toegewezen
   templates:
     template_gallery: Sjabloongalerij
     title_template: "%{title} sjabloon"
@@ -379,6 +367,7 @@ nl_NL:
       import_json: Importeer json
       save_as_template: Bewaren als sjabloon
       undo: Ongedaan maken
+      dismiss: Afwijzen
     formatting_help:
       label: Aan het formatteren
       title: Leer hoe je Markdown kan gebruiken om tekst op te maken
@@ -875,6 +864,7 @@ nl_NL:
       thread_locked: "%{actor} heeft de thread vergrendeld: %{title}"
       membership_request_declined: Je verzoek om lid te worden van %{title} is afgewezen
       new_moderator: "%{actor} heeft je moderator gemaakt van %{title}"
+      task_due: 'Deadline voor checklistitem in: %{title}'
     without_title:
       unknown_sender: Controleer de e-mail van een onbekende afzender
       group_announced: "%{actor} heeft je uitgenodigd voor een groep"
@@ -914,6 +904,7 @@ nl_NL:
       outcome_updated: "%{actor} heeft de conclusie bijgewerkt"
       thread_locked: "%{actor} heeft de thread vergrendeld"
       membership_request_declined: Je verzoek om lid te worden van %{title} is afgewezen
+      task_due: Deadline voor checklistitem
     hints:
       poll_closing_soon: Dit is een goed moment om te stemmen, van gedachten te veranderen of anderen aan te moedigen om mee te doen.
       poll_closing_soon_author: Misschien wilt u mensen eraan herinneren om te stemmen of de deadline verlengen.
@@ -960,6 +951,7 @@ nl_NL:
       thread_locked: "%{actor} heeft de thread vergrendeld: %{title}"
       membership_request_declined: Je verzoek om lid te worden van %{title} is afgewezen
       new_moderator: "%{actor} heeft je moderator gemaakt van %{title}"
+      task_due: 'Checklistherinnering: %{title}'
   discussion_fork_actions:
     move: Verplaatsen
     moved: Reacties aan het verplaatsen, dit kan even duren
@@ -1265,7 +1257,6 @@ nl_NL:
     bullet_list: Lijst
     number_list: Genummerde lijst
     check_list: Checklijst
-    task_list: Takenlijst
     reset: Reset
     text_color: Tekstkleur
     background_color: Achtergrondkleur
@@ -1287,6 +1278,7 @@ nl_NL:
     upload_failed: Upload gefaald
     confirm_discard: Weet u zeker dat u uw wijzigingen wilt verwijderen?
     discard_draft: Gooi de tocht weg
+    task_list: Checklist
   cover_photo_form:
     heading: Nieuwe groepsfoto
     upload_link: Nieuwe groepsfoto uploaden
@@ -1408,6 +1400,10 @@ nl_NL:
       leave_group: Verlaat groep
       deactivate_group: Deactiveer groep
       subscription_status: Inschrijvingen status
+      export_data_as_xlsx: Alle groepsdata exporteren als XLSX
+      export_data_as_csv_zip: Alle groepsdata exporteren als CSV (zip)
+      export_members_as_csv: Leden exporteren als CSV
+      export_polls_as_csv: Peilingen exporteren als CSV
     volume:
       loud: E-mail als er activiteit is.
       loud_aria_description: Je notificatievolume voor deze groep staat op Luid. Je ontvangt een e-mailbericht als er activiteit is.
@@ -1441,6 +1437,17 @@ nl_NL:
     as_csv: Openen in een spreadsheet
     as_html: Openen in een browser
     as_json: Host deze groep op mijn eigen server
+    members_csv: Groepsleden controleren in een spreadsheet
+    members_csv_description: Mailt één CSV met namen, e-mailadressen, rollen, titels, afgevaardigdestatus en stemgewichten van leden
+    polls_csv: Peilingen en besluiten bekijken in een spreadsheet
+    polls_csv_description: Mailt één CSV met peilingen, deelnameaantallen, instellingen, conclusies en links
+    as_xlsx: Alle groepsdata openen in één spreadsheet-werkmap
+    as_xlsx_description: Mailt één XLSX-werkmap (.xlsx) met één tabblad per tabel (groepen, lidmaatschappen, discussies, reacties, peilingen, standpunten en conclusies)
+    as_csv_zip: Alle groepsdata openen als losse CSV-bestanden
+    as_csv_zip_description: Mailt een zipbestand met één CSV per tabel, zonder limiet op cellengte in spreadsheets
+    as_html_description: Mailt een leesbaar HTML-archief van de discussies en peilingen van je groep
+    as_json_description: Mailt een JSON-back-up om je groep naar een andere Loomio-server te verhuizen
+    manual_link_suffix: over het exporteren van je data in de handleiding
   description_card:
     title: Groepsbeschrijving
     placeholder: Groepsadmins kunnen deze zone gebruiken om het doel van de groep te omschrijven, zodat iedereen weet waarom ze hier zijn.
@@ -2257,6 +2264,8 @@ nl_NL:
     pct_of_vote_weight_cast: "% van het uitgebrachte stemgewicht"
     pct_of_assigned_vote_weight: "% van het toegewezen stemgewicht"
     reuse_voting_options_and_settings: Met sjablonen kan iedereen in jouw groep stemopties, uitleg en instellingen hergebruiken. Bekijk de voorbeeldinhoud voordat je die bewaart en kies het sjabloon als je een nieuwe peiling start
+    export_xlsx: Resultaten exporteren (XLSX)
+    export_csv: Resultaten exporteren (CSV)
   poll_common_attachment_form:
     label: Bijlagen
   poll_common_add_option:
@@ -3465,13 +3474,13 @@ nl_NL:
     people: Mensen
     recently_online: Onlangs online
     recently_online_count: "{count} onlangs online"
-    your_tasks: Jouw taken
     tasks_todo_count: "{count} te doen"
     bookmarks_saved_count: "{count} opgeslagen"
     search_people: Zoek mensen
     direct_thread: Directe thread
     view_profile: Bekijk profiel
     no_people_found: Geen mensen gevonden
+    your_tasks: Je checklists
   group_settings_panel:
     subtitle: Groepsopties
     group_administration: Groepsbeheer
@@ -3495,9 +3504,9 @@ nl_NL:
     privacy_description: Bepaal wie de groep kan zien en hoe mensen lid worden
     permissions_description: Kies wat leden en admins in deze groep kunnen doen
     features: Functies
-    features_description: Schakel optionele groepsfuncties zoals Agenda en Taken in of uit
     calendar_feature_description: Toon de groepsagenda en externe agendafeeds
-    tasks_feature_description: Toon het tabblad Taken om actiepunten bij te houden
+    features_description: Schakel optionele groepsfuncties zoals Kalender en Checklists in of uit
+    tasks_feature_description: Toon het tabblad checklists van de groep om checklist-items bij te houden
   pagination:
     page_of: Pagina {page} van {total}
     previous_page: Vorige pagina

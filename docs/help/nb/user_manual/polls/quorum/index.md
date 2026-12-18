@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 885a154beca10592
-  example-scenario: 2c4be2012a2bcba4
+  introduction: 1fbd8870fffa4778
+  example-scenario: 3d9a26fb11dffb60
 generated:
-  introduction: 1a79f7c9ca56940d
-  example-scenario: 879f9a509d8f9c1c
+  introduction: 299cc8cca06d8bb8
+  example-scenario: 49f00a23c4465304
 title: Kvorum
 title_source: 18ed8b6c5ab90343
 title_generated: 80154cb87cfa5ea2
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,7 +21,7 @@ translated:
 
 Kvorum er den minste prosentandelen av stemmeberettigede velgere som må delta for at en avstemning skal være gyldig. Bruk det når beslutningsprosessen din krever et minimum av deltakelse.
 
-Med [vektet avstemning](/en/user_manual/polls/weighted_voting) beregnes kvorum ut fra stemmevekter. Jamie har for eksempel stemmevekt `2`, Samira har stemmevekt `1`, og Alex har stemmevekt `1`. Hvis bare Jamie stemmer, har halvparten av den stemmeberettigede stemmevekten deltatt. Hvis Samira også stemmer, når deltakelsen 75 prosent, og et kvorum på 60 prosent er oppfylt.
+Med [vektet avstemning](/en/user_manual/polls/weighted_voting) beregnes kvorum ut fra stemmevekter. Mateo har for eksempel stemmevekt `2`, Ryan har stemmevekt `1`, og Jo har stemmevekt `1`. Hvis bare Mateo stemmer, har halvparten av den stemmeberettigede stemmevekten deltatt. Hvis Ryan også stemmer, når deltakelsen 75 prosent, og et kvorum på 60 prosent er oppfylt.
 
 Når du lager en avstemning, åpne **Flere innstillinger** og skriv inn den påkrevde prosentandelen i **Kvorum**. La feltet stå tomt når det ikke kreves kvorum.
 
@@ -35,22 +35,14 @@ Hvis en avstemning lukkes uten at kvorum er nådd, viser Loomio at kravet ikke b
 
 ## Eksempel
 
-Oatmilk Cooperative diskuterer et seks ukers forsøk med returflasker og må godkjenne budsjettet for forsøket.
+All Hands Sailing Club stemmer over 2 800 dollar fra klubbens regattareserve til det regionale kystmesterskapet.
 
-Jamie velger **Start en avstemning**, velger en forslagsmal og fyller ut tittel, detaljer, alternativer, varighet og velgerinnstillinger.
+Mateo velger **Start en avstemning**, velger en forslagsmal, fyller ut tittel, detaljer, alternativer og varighet, og begrenser avstemningen til de fem komitémedlemmene som har ansvar for regattafinansiering. Siden klubben krever 60 prosent deltakelse for utgifter fra reserven, skriver Mateo **60** i **Kvorum** under **Flere innstillinger** og starter forslaget.
 
-![Forslagets tittel, detaljer, alternativer, varighet og velgerinnstillinger](proposal-options.png)
-
-Jamie begrenser avstemningen til de fem personene som har ansvar for forsøksbudsjettet. Siden samvirket krever 60 prosent deltakelse ved viktige beslutninger, skriver Jamie **60** i **Kvorum** og starter forslaget.
-
-Før noen stemmer, viser resultatpanelet at kvorum ikke er nådd.
-
-![Ingen stemmer er avgitt, og kvorum på 60 prosent er ennå ikke nådd](pie-chart-0.png)
-
-Jamie stemmer Enig, og Samira stemmer Uenig. Diagrammet oppdateres, men to av fem stemmeberettigede velgere gir bare 40 prosent deltakelse, så kvorum er fortsatt ikke nådd.
+Mateo og Ryan stemmer Enig. Diagrammet oppdateres, men to av fem stemmeberettigede velgere gir bare 40 prosent deltakelse, så kvorum er ennå ikke nådd.
 
 ![To av fem stemmer er avgitt, og kvorum er ennå ikke nådd](pie-chart-40.png)
 
-Deretter stemmer Alex Enig. Tre av fem stemmeberettigede velgere har deltatt, og kvorum på 60 prosent er nådd. Kravet vises nå med en grønn hake. Jamie kan lukke avstemningen før tiden eller vente på de resterende velgerne.
+Deretter stemmer Jo Enig. Tre av fem stemmeberettigede velgere har deltatt, og kvorum på 60 prosent er nådd. Kravet vises nå med en grønn hake. Mateo kan lukke avstemningen før tiden eller vente på de resterende velgerne.
 
 ![Tre av fem stemmer er avgitt, og kvorum på 60 prosent er nådd](pie-chart-60.png)

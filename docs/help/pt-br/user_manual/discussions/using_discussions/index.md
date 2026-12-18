@@ -1,52 +1,52 @@
 ---
 title: Como usar as discussões
-source_revision: c2864cd10b88a841b5929e0162f0f56d23dd3ae3
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
   introduction: f04bfcfd5d767c24
-  thread-anatomy: 8c8f6393917dc4e4
-  discussion-context: 82cfa27c1c3e6161
-  notify-people-about-context-changes: 89165c012a1a710e
-  navigation: d407d6a14fe4ba30
+  thread-anatomy: 4faed23bcbb87d83
+  discussion-context: 618e73dc73c11ff4
+  notify-people-about-context-changes: 4742a1773412e7ab
+  navigation: 6e0afb64268e0910
   notifications-and-members: 21bb3b5d392c31c2
-  email-notifications-for-this-thread: 3815be85f7e40239
+  email-notifications-for-this-thread: a24de41ee093fc34
   invite-people: 4759f5db4b8b6c31
-  seen-by: 881b42cd1a2fed4d
+  seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 2a239569629d46a9
-  print: b626084908f85a8c
-  markdown: f6468648c2fd6b91
-  thread-settings-and-display: 9e1723af3ef1c96f
-  pin-or-unpin-a-thread: 25265a99d3883d8f
-  move-a-thread: 4d7231526110d371
+  actions: 22746686ff95df3c
+  print: f6630386810b976f
+  markdown: e253021cb31612fb
+  thread-settings-and-display: e61dd99c32d53f96
+  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
+  move-a-thread: 5ba69aa1ab40356a
   lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: afd0742cbbb13eea
+  delete-a-thread: 6f5d63ebb8840a92
 generated:
   introduction: 9062d3de036b73ed
-  thread-anatomy: c7e70483aa17b2ab
-  discussion-context: c5c1f618bea18fe7
-  notify-people-about-context-changes: b2334790d89af71e
-  navigation: 60d617ae44db9ab4
+  thread-anatomy: d83a4730c84183fa
+  discussion-context: 2c8fedae77fcd1d1
+  notify-people-about-context-changes: 307e90edb429e814
+  navigation: a2820018bfba6ad5
   notifications-and-members: 1133aa00ec6df1f9
-  email-notifications-for-this-thread: 616f508e686e6b35
+  email-notifications-for-this-thread: edbf0c44671a4334
   invite-people: afc462e6dca01fe5
-  seen-by: 58e3f21cc776029e
+  seen-by: ed396dca5f696151
   notified: dbe006404d0c4638
-  actions: e70bb6a719a5da51
-  print: 3b5d2ab46518ef66
-  markdown: 00d17dde8c3e6a7d
-  thread-settings-and-display: 6c7527977690408c
-  pin-or-unpin-a-thread: f52dbf1b6d70658f
-  move-a-thread: 6a9476386781f9cc
+  actions: f277f4e3ded00075
+  print: 25e2d4c79c0ce60b
+  markdown: 8cd43af860c820c4
+  thread-settings-and-display: 331653c089ff5e91
+  pin-or-unpin-a-thread: 5f3913a67b7e858d
+  move-a-thread: bc80ee38bfa5b65d
   lock-or-unlock-a-thread: 2b4e6ad7d191ba1a
-  delete-a-thread: e481f8a4104cfa81
+  delete-a-thread: 8018b602123497f1
 title_source: 99e2d1eb313f35c4
 title_generated: df7c7d68c5161ede
 needs_review:
-  markdown: check the interface label "**Concordar**" for "**Agree**"
+  markdown: check the interface label "**Concordar**" for "**Agree**"; check the interface label "**Concordar**" for "**Agree**"
 ---
 
 <!-- translation-section: introduction -->
@@ -61,7 +61,7 @@ Uma discussão reúne seu contexto, comentários, enquetes e conclusões em uma 
 
 Uma conversa típica tem esta aparência:
 
-![](thread_navigation.png)
+![Conversa de aprovação de verba para a regata mostrando título, tags, contexto, tabela de orçamento, comentários, proposta e barra lateral direita](thread_navigation.png)
 
 As principais partes de uma conversa são:
 
@@ -78,13 +78,9 @@ As principais partes de uma conversa são:
 
 O **contexto** fica no topo da conversa e apresenta a discussão ou decisão.
 
-![](thread_context.png)
-
 Você escreve o contexto ao iniciar uma discussão e pode atualizá-lo com o ícone de lápis (**Editar**). À medida que a conversa avança, você pode atualizar o contexto com novas informações, uma pauta ou a conclusão final.
 
 A barra de formatação abaixo do campo de texto permite formatar o texto, anexar arquivos, inserir imagens e incorporar vídeos. Consulte [Formatar texto e anexar arquivos](/en/user_manual/discussions/formatting/).
-
-![](thread_context_edit.png)
 
 <!-- translation-section: notify-people-about-context-changes -->
 
@@ -95,8 +91,6 @@ Ao editar o contexto, use **O que mudou?** para resumir sua atualização e esco
 ![Edição do contexto de uma discussão com um resumo das mudanças e os destinatários da notificação](../notifying_people/thread_editcontext.png)
 
 A conversa registra que você editou o contexto, e as pessoas que você notificar recebem seu resumo.
-
-![Um item da conversa mostrando que o contexto da discussão foi editado](../notifying_people/thread_edit_comment.png)
 
 <!-- translation-section: navigation -->
 
@@ -112,7 +106,7 @@ A seção **Pular para** na barra lateral direita ajuda você a navegar pela con
 
 Comentários com um título `H1`–`H3`, enquetes e propostas aparecem automaticamente como links de marcos. Selecione qualquer item em **Pular para** para ir diretamente até ele.
 
-![](thread_timeline_1.png)
+![Navegação Pular para na barra lateral direita mostrando títulos, marcos e atividades não lidas](thread_timeline_1.png)
 
 Quando você publica um comentário, uma enquete, um voto ou uma conclusão, o Loomio marca seu próprio item como lido.
 
@@ -128,8 +122,6 @@ A barra lateral direita controla suas notificações por email sobre a conversa 
 
 Selecione sua configuração atual de notificações para escolher se o Loomio enviará emails sobre todas as atividades, apenas sobre atividades que notificam você especificamente ou sobre nenhuma atividade. Escolher todas as atividades pode gerar muitos emails em uma conversa movimentada.
 
-![Opção de receber email quando houver uma notificação selecionada na barra lateral da discussão](../notifying_people/thread_interact.png)
-
 <!-- translation-section: invite-people -->
 
 ### Convidar pessoas
@@ -142,9 +134,7 @@ Selecione **Convidar pessoas** na barra lateral direita para convidar pessoas ou
 
 **Visto por** mostra quem abriu a conversa e quando. Use essa lista para verificar se as pessoas essenciais viram informações importantes.
 
-![Visto por e Notificado na seção Membros da conversa](../notifying_people/thread_engagement.png)
-
-![Janela Visto por com a lista de membros da conversa](../notifying_people/thread_seenby.png)
+![Janela Visto por com a lista de membros do clube que leram a conversa](../notifying_people/thread_seenby.png)
 
 <!-- translation-section: notified -->
 
@@ -161,8 +151,6 @@ Selecione **Convidar pessoas** na barra lateral direita para convidar pessoas ou
 ## Configurações da conversa
 
 Os admins da conversa e os admins do grupo podem selecionar **Configurações de thread** para controlar a organização das respostas e definir outras opções da discussão.
-
-![](thread_display.png)
 
 ![Configurações da conversa com layout, limites de enquetes, permissões de anexos e limite de tamanho dos comentários](thread_layout_options.png)
 
@@ -194,23 +182,17 @@ A barra lateral direita lista ações para a conversa inteira. Algumas ações t
 
 As ações que você vê dependem das suas permissões. Os admins do grupo podem gerenciar conversas, e as configurações do grupo podem permitir que os membros usem algumas ações de gerenciamento. Consulte [Permissões do grupo](/en/user_manual/groups/settings/permissions).
 
-![](thread_admin.png)
-
 <!-- translation-section: print -->
 
 ### Imprimir
 
 Selecione **Imprimir** para abrir uma visualização da conversa adequada para impressão. Use a caixa de diálogo de impressão do seu navegador para salvá-la como PDF.
 
-![](thread_print_thread.png)
-
 <!-- translation-section: markdown -->
 
 ### Markdown
 
 Selecione **Markdown** para exportar a conversa como Markdown estruturado. Escolha **Copiar Markdown** para copiar o conteúdo para sua área de transferência ou **Baixar Markdown** para salvar um arquivo `.md` para atas de reunião, arquivos, documentos ou ferramentas de IA.
-
-![](../discussion_management/copy_markdown_menu.png)
 
 A exportação começa com um cabeçalho YAML que lista a chave da conversa, a URL, o grupo, as datas e as tags. Em seguida, inclui o contexto da discussão e todos os comentários, enquetes, votos e conclusões, na ordem e com os níveis de aninhamento da conversa. Cada enquete aparece como uma seção, e os comentários, votos e conclusões aparecem como blocos de citação que mostram o autor, a data e a hora, o número do item e as reações.
 
@@ -220,64 +202,58 @@ Por exemplo, uma discussão com um comentário, reações, uma proposta, dois vo
 
 ```markdown
 ---
-key: "fi2TAgeC"
-url: "https://www.loomio.com/d/fi2TAgeC/returnable-bottles-for-cafe-customers"
-group: "Oatmilk Cooperative"
-created: "2026-09-10T23:28:30Z"
-last_activity: "2026-09-10T23:28:30Z"
+key: "ah2026rc"
+url: "https://www.loomio.com/d/ah2026rc/regatta-funding-approval-2026-regional-coastal-championships"
+group: "All Hands Sailing Club"
+created: "2026-04-12T08:00:00Z"
+last_activity: "2026-04-12T10:15:00Z"
+tags: ["Regatta & Funding"]
 ---
 
-# Discussion: Returnable bottles for cafe customers · Samira Patel · 2026-09-10 23:28
+# Discussion: Regatta Funding Approval: 2026 Regional Coastal Championships ($5,000) · Mateo Silva · 2026-04-12 08:00
 
-Several cafe customers have asked whether we can supply oat milk in returnable glass bottles. This thread is for working through the practical questions before we decide whether to run a trial. 🥛
+Fourteen club dinghies and four keelboat crews (46 sailors total) have qualified for the **2026 Regional Coastal Championships**.
 
-**We need a plan that cafe staff can explain easily** , including the deposit, collection days, and what happens when a bottle is damaged or not returned.
+| Item | Cost |
+| --- | --- |
+| Regatta entry fees (14 dinghies + 4 keelboats) | $1,900 |
+| Multi-boat trailer haulage & slipway crane fees | $1,450 |
+| Coach & rescue RIB fuel + race marks | $450 |
+| Youth & hardship sailor travel grants (8 × $150) | $1,200 |
+| **Total** | **$5,000** |
+| *Less confirmed Harbourfront Chandlery sponsorship* | *-$2,200* |
+| **Net request from Club Regatta Reserve** | **$2,800** |
 
-Please read the [draft bottle return guide](https://example.com/oatmilk-bottle-return-guide) and add any questions about washing capacity, food-safety checks, transport costs, or weekly reporting.
-
-> **Alex Morgan** · 2026-09-10 23:28 · #1 · 👍 Jamie Chen, Samira Patel
+> **Ryan Tane** · 2026-04-12 09:15 · #1 · 👏 Jo Callaghan, Mateo Silva
 >
-> I can ask three cafes to track how many bottles are returned each week.
+> Treasurer check complete: the $2,200 Harbourfront Chandlery sponsorship is already in our account, so drawing $2,800 leaves **$8,600** in the Regatta Reserve — safely above our $8,000 emergency rescue-boat & moorings floor.
 
-## Proposal: Run a six-week returnable bottle trial · Jamie Chen · 2026-09-10 23:28 · #2
+## Proposal: Motion: Approve $2,800 from Club Regatta Reserve for Regional Championships · Mateo Silva · 2026-04-12 09:30 · #2
 
-- **Status:** Closed 2026-09-10T23:28:30Z
+- **Status:** Closed 2026-04-17T09:30:00Z
 - **Options:** Agree; Abstain; Disagree
 
-Supply returnable glass bottles to three cafe customers for six weeks, with one collection from each cafe every week.
-
-<mark>Before launch, confirm the deposit guidance and the food-safety record for every washed batch.</mark>
-
-| Measure | Review |
-| --- | --- |
-| Return rate | Weekly |
-| Cleaning time | Each batch |
-| Transport cost | End of trial |
+Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery sponsorship + $2,800 from Club Regatta Reserve), including 8 × $150 youth/hardship travel grants.
 
 ### Current results
 
 | Option | Votes | % of votes cast | % of eligible voters | Voters |
 | --- | --- | --- | --- | --- |
-| Agree | 1 | 50% | 33% | Samira Patel |
-| Abstain | 1 | 50% | 33% | Alex Morgan |
+| Agree | 8 | 100% | 80% | Mateo Silva, Ryan Tane, Jo Callaghan, Mei-Ling Zhou, Priya Nair, Sam Patel, Tessa Korhonen, Hannah Brooks |
+| Abstain | 0 | 0% | 0% | No voters |
 | Disagree | 0 | 0% | 0% | No voters |
-| Not voted | 1 |  | 33% | Jamie Chen |
 
-> **Samira Patel** voted **Agree** · 2026-09-10 23:28 · #3 · ❤️ Jamie Chen
+> **Ryan Tane** voted **Agree** · 2026-04-12 09:40 · #3
 >
-> The six-week trial gives us enough time to test collections and washing capacity.
->
-> > **Alex Morgan** · 2026-09-10 23:28 · #4
-> >
-> > Could we confirm which cafes will participate before the trial starts?
+> Leaves $8,600 in reserve — above our $8,000 floor.
 
-> **Alex Morgan** voted **Abstain** · 2026-09-10 23:28 · #5
+> **Priya Nair** voted **Agree** · 2026-04-12 10:05 · #4
 >
-> I can support the trial once the collection dates are confirmed with each cafe.
+> Thank you for including the 8 travel grants!
 
-> **Jamie Chen** shared an outcome · 2026-09-10 23:28 · #7
+> **Jo Callaghan** shared an outcome · 2026-04-17 09:35 · #5
 >
-> Run the six-week bottle trial with three cafes. Review return rates, washing time, and transport costs each week.
+> Approved $2,800 from the Club Regatta Reserve alongside the $2,200 Harbourfront Chandlery sponsorship. Ryan will release early-bird entry fees and the 8 youth travel grants by Friday.
 ```
 
 Os títulos e rótulos usam o idioma que você selecionou. O conteúdo dos participantes permanece no idioma original.
@@ -292,8 +268,6 @@ Abra o menu de três pontos (**⋯**) ao lado da conversa na página do grupo e 
 
 Selecione **Desafixar conversa** para que a conversa volte à ordem normal de atividade.
 
-![](../discussion_management/pin_thread.png)
-
 <!-- translation-section: move-a-thread -->
 
 ### Mover uma conversa
@@ -305,7 +279,7 @@ Antes de mover, o Loomio mostra quantas pessoas perderiam o acesso. Você pode e
 - **Mover para outro grupo ou subgrupo:** Manter pessoas como convidadas exige permissão para convidar pessoas como convidadas no grupo de destino. Os convidados atuais mantêm o acesso.
 - **Transformar em uma conversa direta:** As pessoas que já participaram mantêm o acesso automaticamente. Escolher a opção de manter convidados também mantém o acesso dos demais membros e convidados atuais. Você e a pessoa que criou a conversa se tornam admins da conversa.
 
-![](../discussion_management/move_thread_select.png)
+![Janela Mover tópico mostrando All Hands Sailing Club e seus subgrupos no seletor de destino](../discussion_management/move_thread_select.png)
 
 >[!Tip]
 >Comece um rascunho como uma discussão em uma conversa direta ou em um subgrupo privado e mova-o para o grupo quando estiver pronto.
@@ -329,5 +303,3 @@ Para encontrar uma conversa bloqueada, abra o filtro de discussões na página d
 Apagar uma conversa a remove permanentemente e não pode ser desfeito. Bloqueie a conversa se você puder precisar dela mais tarde.
 
 Selecione **Apagar conversa** e confirme.
-
-![](../discussion_management/thread_delete.png)

@@ -1,15 +1,15 @@
 ---
 title: Iniciar sesión
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: ba08249d8466eeb4
   sign-in-with-a-passkey: c444ac1717c9d6f5
   sign-in-with-email-and-password: afda490bafbc011c
-  get-a-sign-in-code: 7088a55c9d9a61b7
+  get-a-sign-in-code: f8a43950cc7fbdc2
   create-an-account: 045dda76d205a30c
   sign-in-with-google: cdd39a32213f7b97
   other-loomio-sites: 1be2b471dad67946
@@ -60,8 +60,6 @@ Si no tienes una contraseña o no la recuerdas, selecciona **Envíame un código
 Selecciona **Envíame un código**, introduce tu dirección de correo electrónico y envía el formulario. Para proteger la privacidad, Loomio muestra la misma confirmación tanto si la dirección pertenece a una cuenta como si no.
 
 Si la dirección pertenece a tu cuenta, Loomio te envía por correo electrónico un código de seis dígitos. Vuelve al formulario de inicio de sesión, introduce el código y selecciona **Entrar**. Los códigos caducan después de 24 horas y solo se pueden usar una vez. Si el correo no llega, revisa tu carpeta de correo no deseado y asegúrate de haber introducido la dirección asociada a tu cuenta.
-
-![El formulario de Loomio para introducir un código de inicio de sesión de seis dígitos](sign_in_code.png)
 
 Después de iniciar sesión con un código, Loomio te ofrece establecer o cambiar tu contraseña, o añadir una clave de acceso si tu navegador las admite. Puedes omitir este paso y seguir usando códigos enviados por correo electrónico.
 

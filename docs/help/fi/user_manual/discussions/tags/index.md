@@ -1,26 +1,26 @@
 ---
 title: Luokkatunnisteet
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 6cccb1690d444dd2
-  apply-tags: dfa06440d6c97396
-  create-tags: 97aa7a1a0f420951
-  edit-tags: bb9dfb8a5abe7a27
-  edit-tag-in-thread-or-poll: b71467aa1248d110
+  introduction: 554c8d31c12cd411
+  apply-tags: 9f50d7bc047b7a3e
+  create-tags: 0ee00d39ff1ce06c
+  edit-tags: cbb1fea902d930a3
+  edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
   tag-contributions: b42bdd723f9d5ddc
   find-tagged-contributions: 98ec0cbfdec75f7f
   global-search: f0642d120d74931f
 generated:
-  introduction: 6dda6568598f888e
-  apply-tags: 0c95f728852b2b85
-  create-tags: '019b8ba64f865d18'
-  edit-tags: a3bad2c9a08579ed
-  edit-tag-in-thread-or-poll: 47285acd1c32a9cd
+  introduction: 0e8c3aabb0acd019
+  apply-tags: 5fe179446bdfda03
+  create-tags: a2fb00b032b4d1b5
+  edit-tags: c285bc42388061a3
+  edit-tag-in-thread-or-poll: d0cd97cb2d9d8c4e
   template-tags: edab862b678acd7f
   tag-contributions: 9e762448a15e8e55
   find-tagged-contributions: 8043b3705b358925
@@ -39,7 +39,7 @@ Tunnisteet kuuluvat koko organisaatiolle. Pääryhmässä luotu tunniste on yhte
 
 Valitse **Kaikki ryhmät** -sivulla tai ryhmän sivulla ketju-, kysely- tai tehtäväluettelon yläpuolelta **Tunnisteet** ja valitse tunniste näyttääksesi sillä merkityt sisällöt. Hae pitkästä luettelosta kirjoittamalla suodatuskenttään.
 
-![](tags_view.png)
+![Ryhmän Tunnisteet-suodatusvalikko, jossa näkyvät All Hands Sailing Clubin tunnisteet ja Muokkaa tunnisteita](tags_view.png)
 
 <!-- translation-section: apply-tags -->
 
@@ -47,11 +47,7 @@ Valitse **Kaikki ryhmät** -sivulla tai ryhmän sivulla ketju-, kysely- tai teht
 
 Voit lisätä tunnisteita omiin keskusteluihisi, kyselyihisi, johtopäätöksiisi ja kommentteihisi. Ryhmän ylläpitäjät, ketjun ylläpitäjät ja henkilöt, joilla on oikeus muokata keskustelun kontekstia, voivat lisätä tunnisteita kaikkeen sisältöön lukitsemattomassa ketjussa. Suorissa ketjuissa kaikki osallistujat voivat lisätä tunnisteita kaikkeen sisältöön.
 
-Kun aloitat ketjun tai kyselyn, valitse **Tunnisteet**-kenttä ja valitse yksi tai useampi tunniste.
-
-![](tags_add_new.png)
-
-Aloita kirjoittaminen suodattaaksesi luetteloa. Poista tunniste valitsemalla se uudelleen tai valitsemalla tunnisteen **×**-merkki.
+Kun aloitat ketjun tai kyselyn, valitse **Tunnisteet**-kenttä ja valitse yksi tai useampi tunniste. Aloita kirjoittaminen suodattaaksesi luetteloa. Poista tunniste valitsemalla se uudelleen tai valitsemalla tunnisteen **×**-merkki.
 
 <!-- translation-section: create-tags -->
 
@@ -65,11 +61,9 @@ Oikeus luoda tunnisteita riippuu ryhmän rooleista ja käyttöoikeuksista:
 
 Luo tunniste ketjua tai kyselyä aloittaessasi kirjoittamalla sen nimi **Tunnisteet**-kenttään ja painamalla Enter.
 
-![Luo uusi tunniste](tags_create_new.png)
+![Seuratunnisteen lisääminen ja uuden Boatyard-tunnisteen kirjoittaminen Tunnisteet-kenttään](tags_create_new.png)
 
-![Uusi tunniste luotu](tags_created_new.png)
-
-Käytä lyhyitä, tunnistettavia nimiä, kuten Talous, Hallinto, Pakkaaminen tai Kahvilayhteistyö.
+Käytä lyhyitä, tunnistettavia nimiä, kuten Talous, Hallinto, Regatat tai Seuran kalusto.
 
 <!-- translation-section: template-tags -->
 
@@ -90,21 +84,13 @@ Vain pääryhmän ylläpitäjät voivat nimetä tunnisteita uudelleen, muuttaa n
 
 Avaa ryhmän sivulla **Tunnisteet** ja valitse **Muokkaa tunnisteita** tai avaa **asetukset** ja valitse **Luokkatunnisteet**.
 
-![Muokkaa luokkatunnisteita](tags_edit_new.png)
+Valitse tunnisteen vieressä oleva kynäkuvake muuttaaksesi sen nimeä tai valitaksesi värin, ja valitse sitten **Tallenna**.
 
-Muokkaa tunnistetta valitsemalla sen vieressä oleva kynäkuvake.
-
-![Muokkaa luokkatunnisteita](tags_edit_new_pencil.png)
-
-Muuta tunnisteen nimeä tai valitse väri ja valitse sitten **Tallenna**.
-
-![Muokkaa tunnisteen väriä](tags_edit_name.png)
+![Luokkatunnisteiden hallintaikkuna, jossa muokataan tunnisteen nimeä ja väriä](tags_edit_name.png)
 
 Yhdistä tunniste toiseen tunnisteeseen valitsemalla sen vieressä oleva yhdistämiskuvake ja valitsemalla säilytettävä tunniste. Kaikki vanhalla tunnisteella merkityt sisällöt siirtyvät valitun tunnisteen alle.
 
 Poista tunniste valitsemalla **Poistaa** (tai roskakorikuvake). Tämä poistaa tunnisteen organisaation jokaisesta keskustelusta, kyselystä, johtopäätöksestä ja kommentista.
-
-![Poista tunniste](tags_delete.png)
 
 <!-- translation-section: edit-tag-in-thread-or-poll -->
 
@@ -116,7 +102,7 @@ Lisää tai poista tunnisteita valitsemalla niitä. Muutokset tallennetaan heti.
 
 Valitsin näyttää nykyisessä ryhmässä käytetyt tunnisteet, organisaation käyttämättömät tunnisteet ja sisällölle valitut tunnisteet. Jos organisaatiossa on useita ryhmiä, valitse **Näytä muiden ryhmien tunnisteet** lisätäksesi luetteloon vain muissa ryhmissä käytetyt tunnisteet tai **Näytä tässä ryhmässä käytetyt tunnisteet** rajataksesi luetteloa uudelleen.
 
-![Muokkaa ketjun tunnisteita](tags_thread_edit.png)
+![Ketjun otsikkorivillä avattu tunnistevalitsin](tags_thread_edit.png)
 
 <!-- translation-section: tag-contributions -->
 

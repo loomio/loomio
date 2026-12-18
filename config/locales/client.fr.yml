@@ -27,35 +27,23 @@ fr:
     newsletter_intro: Souhaitez-vous être informé des nouvelles fonctionnalités, des entretiens avec les clients, des études de cas et des annonces de l'équipe Loomio ?
     intro: C’est simple — remplissez ce formulaire pour commencer votre essai gratuit
   tasks:
-    tasks: Tâches
-    your_tasks: Vos tâches
-    permission_denied: Vous n’avez pas la permission de faire cette tâche.
-    due_date: Échéance
-    send_reminder: Envoyer un rappel (si ce n'est pas fait)
-    no_reminder: Pas rappel
-    on_due_date: 'Dans échéance '
-    1_day_before: 1 jour avant
-    2_day_before: 2 jours avant
-    3_day_before: 3 jours avant
-    7_day_before: 7 jours avant
-    add_due_date: Ajouter échéance
-    task_updated_done: Tâche marquée comme terminée !
-    task_updated_not_done: Tâche marquée comme pas terminée !
-    no_tasks_assigned: Aucune tâche ne vous a été assignée
-    task_placeholder: Saisissez une tâche et {'@'}mentionnez quelqu'un à qui l'attribuer
     status_todo: À faire
     status_done: Terminées
-    due_any: Toutes les échéances
-    due_overdue: En retard
-    due_next_7_days: 7 prochains jours
-    due_later: Plus tard
-    due_none: Sans échéance
     assigned_anyone: Tout le monde
     assigned_me: Attribuées à moi
     search_members: Rechercher des membres
-    search_tasks: Rechercher des tâches
-    no_open_tasks: Vous n’avez aucune tâche en cours.
-    no_matching_tasks: Aucune tâche ne correspond à vos filtres.
+    tasks: Listes de tâches
+    your_tasks: Vos listes de tâches
+    permission_denied: Vous n’avez pas l’autorisation de modifier cet élément de la liste
+    status_dismissed: Ignorées
+    search_tasks: Rechercher dans les listes de tâches
+    no_open_tasks: Vous n’avez aucun élément de liste en cours
+    no_matching_tasks: Aucun élément ne correspond à vos filtres
+    no_tasks_assigned: Aucun élément ne vous est attribué
+    progress_label: "{done} sur {total} terminés"
+    task_placeholder: Ajouter un élément ({'@'}mention pour attribuer, AAAA-MM-JJ pour un rappel)
+    set_reminder: Définir un rappel
+    reminder_date_tooltip: Un rappel sera envoyé à cette date à toutes les personnes assignées
   templates:
     template_gallery: Galerie de modèles
     title_template: "%{title} Modèle"
@@ -387,6 +375,7 @@ fr:
       import_json: Importer du JSON
       save_as_template: Enregistrer comme modèle
       undo: Annuler
+      dismiss: Ignorer
     formatting_help:
       label: Mise en forme
       title: Apprenez à utiliser Markdown pour mettre en forme votre texte
@@ -883,6 +872,7 @@ fr:
       thread_locked: "%{actor} a verrouillé la discussion : %{title}"
       membership_request_declined: Votre demande d'adhésion à %{title} a été refusée
       new_moderator: "%{actor} vous a nommé modérateur de %{title}"
+      task_due: 'Tâche à échéance dans : %{title}'
     without_title:
       unknown_sender: Examinez les e-mails provenant d'un expéditeur non reconnu
       group_announced: "%{actor} vous a invité dans le group"
@@ -922,6 +912,7 @@ fr:
       outcome_updated: "%{actor} a mis à jour le conclusion"
       thread_locked: "%{actor} a verrouillé la discussion"
       membership_request_declined: Votre demande d'adhésion à %{title} a été refusée
+      task_due: Tâche à échéance
     hints:
       poll_closing_soon: C’est le bon moment pour voter, changer d’avis ou encourager les autres à participer.
       poll_closing_soon_author: Vous voudrez peut-être rappeler aux gens de voter ou de prolonger la date limite.
@@ -968,6 +959,7 @@ fr:
       thread_locked: "%{actor} a verrouillé la discussion : %{title}"
       membership_request_declined: Votre demande d'adhésion à %{title} a été refusée
       new_moderator: "%{actor} vous a nommé modérateur de %{title}"
+      task_due: 'Rappel de liste de tâches : %{title}'
   discussion_fork_actions:
     move: Déplacer
     moved: Déplacer des commentaires, cette action peut prendre un moment
@@ -1273,7 +1265,6 @@ fr:
     bullet_list: Liste
     number_list: Liste numérotée
     check_list: Checkliste
-    task_list: Liste des tâches
     reset: Réinitialiser
     text_color: Couleur du texte
     background_color: Couleur du fond
@@ -1295,6 +1286,7 @@ fr:
     upload_failed: Echec du téléversement
     confirm_discard: Êtes-vous sûr de vouloir annuler vos modifications ?
     discard_draft: Supprimer le brouillon
+    task_list: Liste de tâches
   cover_photo_form:
     heading: Nouvelle photo de couverture
     upload_link: Charger une nouvelle photo de couverture
@@ -1427,6 +1419,10 @@ fr:
       leave_group: Quitter le groupe
       deactivate_group: Désactiver le groupe
       subscription_status: Statut des inscriptions
+      export_data_as_xlsx: Exporter toutes les données du groupe au format XLSX
+      export_data_as_csv_zip: Exporter toutes les données du groupe au format CSV (zip)
+      export_members_as_csv: Exporter les membres au format CSV
+      export_polls_as_csv: Exporter les sondages au format CSV
     volume:
       loud: Envoyer un courriel dès qu’il y a de l’activité.
       loud_aria_description: Votre volume de notification pour ce groupe est réglé sur Fort. Vous recevrez un courriel à chaque fois qu’il y a une activité.
@@ -1460,6 +1456,17 @@ fr:
     as_csv: Ouvrir dans une feuille de calcul
     as_html: Ouvrir dans un navigateur web
     as_json: Héberger ce groupe sur mon propre serveur
+    members_csv: Vérifier les membres du groupe dans une feuille de calcul
+    members_csv_description: Envoie par courriel un fichier CSV contenant les noms, adresses courriel, rôles, titres, statuts de délégué et poids du vote des membres
+    polls_csv: Consulter les sondages et décisions dans une feuille de calcul
+    polls_csv_description: Envoie par courriel un fichier CSV listant les sondages, le nombre de participants, les paramètres, les conclusions et les liens
+    as_xlsx: Ouvrir toutes les données du groupe dans un seul classeur
+    as_xlsx_description: Envoie par courriel un classeur XLSX (.xlsx) avec un onglet par table (groupes, adhésions, discussions, commentaires, sondages, prises de position et conclusions)
+    as_csv_zip: Ouvrir toutes les données du groupe dans des fichiers CSV distincts
+    as_csv_zip_description: Envoie par courriel une archive zip contenant un fichier CSV par table, sans limite de taille de cellule
+    as_html_description: Envoie par courriel une archive HTML lisible des discussions et sondages de votre groupe
+    as_json_description: Envoie par courriel une sauvegarde JSON pour transférer votre groupe vers un autre serveur Loomio
+    manual_link_suffix: sur l'exportation de vos données dans le manuel d'utilisation
   description_card:
     title: Description du groupe
     placeholder: Les administrateurs du groupe peuvent utiliser cet encart pour décrire l'objectif du groupe afin que chaque participant sache pourquoi il se trouve là
@@ -2276,6 +2283,8 @@ fr:
     pct_of_vote_weight_cast: "% du poids des votes exprimés"
     pct_of_assigned_vote_weight: "% du poids des votes attribués"
     reuse_voting_options_and_settings: Les modèles permettent à chaque membre de votre groupe de réutiliser les options de vote, les explications et les paramètres. Vérifiez le contenu d’exemple avant d’enregistrer, puis choisissez le modèle au lancement d’un nouveau sondage
+    export_xlsx: Exporter les résultats (XLSX)
+    export_csv: Exporter les résultats (CSV)
   poll_common_attachment_form:
     label: Pièces jointes
   poll_common_add_option:
@@ -3483,13 +3492,13 @@ fr:
     people: Personnes
     recently_online: En ligne récemment
     recently_online_count: "{count} en ligne récemment"
-    your_tasks: Vos tâches
     tasks_todo_count: "{count} à faire"
     bookmarks_saved_count: "{count} enregistrés"
     search_people: Rechercher des personnes
     direct_thread: Fil direct
     view_profile: Voir le profil
     no_people_found: Aucune personne trouvée
+    your_tasks: Vos listes de tâches
   group_settings_panel:
     subtitle: Options du groupe
     group_administration: Administration du groupe
@@ -3513,9 +3522,9 @@ fr:
     privacy_description: Contrôlez qui peut voir le groupe et comment le rejoindre
     permissions_description: Choisissez ce que les membres et les administrateurs peuvent faire dans ce groupe
     features: Fonctionnalités
-    features_description: Activez ou désactivez les fonctionnalités facultatives du groupe comme Calendrier et Tâches
     calendar_feature_description: Affichez le calendrier du groupe et les flux de calendrier externes
-    tasks_feature_description: Affichez l’onglet des tâches du groupe pour suivre les actions à mener
+    features_description: Activez ou désactivez les fonctionnalités optionnelles du groupe, comme le Calendrier et les Listes de tâches
+    tasks_feature_description: Afficher l’onglet Listes de tâches du groupe pour suivre les éléments
   pagination:
     page_of: Page {page} sur {total}
     previous_page: Page précédente

@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (da — Dansk)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: da
+base:
+  group:
+    name: Alle Mand på Dæk Sejlklub
+    description: |
+      Velkommen til eksempelgruppen **Alle Mand på Dæk Sejlklub** – en lokal sejlklub med 210 medlemmer for joller, kølbåde og sejlerskole, drevet af en valgt frivillig bestyrelse.
+
+      Udforsk, hvordan en medlemsdrevet klub flytter godkendelser ud af støjende gruppechats, så de månedlige bestyrelsesmøder forbliver strategiske, afholder gennemsigtige **STV-bestyrelsesvalg**, godkender kapsejladsbudgetter med tydelig godkendelse fra kassereren og inviterer medlemmer til sammen at fordele midlerne til klubbens flåde.
+
+      *Inspireret af vores venner hos [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), en dragebådsklub i Wellington, hvis frivillige bestyrelse flyttede hverdagens beslutninger over på Loomio, så deres månedlige møder fortsat kan fokusere på vandet.*
+  tags:
+    start_here: Start her
+    elections_dues: Valg og kontingent
+    regatta_funding: Kapsejlads og tilskud
+    safety_racing: Sikkerhed og kapsejlads
+    club_fleet: Klubbens flåde
+  people:
+    jo:
+      title: Formand
+    ryan:
+      title: Kasserer og sponsorater
+    mei:
+      title: Cheftræner · Jolleflåde
+    sam:
+      title: Klubsekretær
+    tessa:
+      title: Sikkerheds- og bådpladsansvarlig
+    mateo:
+      title: Kapsejladsleder for kølbåde
+    hannah:
+      title: Hyggesejlads og nye medlemmer
+    devon:
+      title: Kontakt til naboklubber og havn
+    priya:
+      title: Leder af ungdomssejlerskolen
+    liam:
+      title: Fører af rednings-RIB og baneleder
+  discussions:
+    welcome_club_guide:
+      title: Velkommen til Alle Mand på Dæk Sejlklub – Sådan træffer vi beslutninger sammen
+      description: |
+        Velkommen til **Alle Mand på Dæk Sejlklub** – hjemsted for 210 sejlere på tværs af vores ungdomsflåde i Optimist og Laser, onsdags-aftensejlads for kølbåde og sejlerskole i weekenden.
+
+        Vi flyttede klubbens beslutninger herind fra WhatsApp og e-mailtråde, så vores månedlige bestyrelsesmøder kan fokusere på **strategi og medlemsoplevelse** i stedet for at vinge rutinegodkendelser af.
+
+        ### Sådan deltager medlemmer
+        - **Valg og kontingent:** Årlige bestyrelsespladser vælges med enkelt overførbar stemme (STV), så hver flåde er retfærdigt repræsenteret.
+        - **Kapsejlads- og budgetgodkendelser:** Ansøgninger om tilskud indeholder en overskuelig budget-PDF og kassererens tjek af reserven før afstemningen.
+        - **Sikkerheds- og kapsejladsprotokoller:** Baneledere, trænere og førere af rednings-RIB'er udformer reglerne på vandet asynkront, før vi fastlægger dem.
+        - **Årlig flådefond:** Hvert betalende medlem får 6 point til prikafstemning for at hjælpe med at prioritere, hvad klubbens overskud skal bruges på.
+
+        *Tip:* Du kan svare på enhver notifikationsmail direkte fra din indbakke eller klikke dig ind og stemme på få sekunder på din telefon.
+      tags:
+      - Start her
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'En hurtig påmindelse til nye medlemmer: Du behøver ikke sidde i bestyrelsen for at skrive en kommentar eller foreslå idéer! Bare tag `@jo_allhands` eller `@sam_allhands`, hvis du vil have hjælp til at oprette et medlemsforslag.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Årligt bestyrelsesvalg 2026 (STV) og medlemskontingent
+      description: |
+        Det er tid til vores årlige medlemsafstemning! Alle betalende medlemmer kan stemme om to punkter nedenfor:
+
+        ### 1. Vælg 3 bestyrelsesmedlemmer (Enkelt overførbar stemme – STV)
+        Fem medlemmer er opstillet til tre ledige 2-årige bestyrelsespladser. Rangér kandidaterne i prioriteret rækkefølge (1 = højest). STV sikrer en afbalanceret repræsentation på tværs af vores jolle-, kølbåds-, hygge- og ungdomsflåder.
+
+        - **Mei-Ling Zhou** – Cheftræner for joller; fokus på trænerudvikling og sikkerhed ved vinterkapsejlads.
+        - **Devon Okafor** – Havnekontakt; fokus på gensidige fortøjningspladser og fælles adgang til slæbestedet.
+        - **Priya Nair** – Ungdomsleder; fokus på skolessejldage og ungdomslegater.
+        - **Mateo Silva** – Kølbådskaptajn; fokus på kapsejladslogistik og vedligeholdelse af bådpladsen.
+        - **Hannah Brooks** – Leder af hyggesejlads; fokus på at tage godt imod begyndere og fredagsgrillen i skumringen.
+
+        ### 2. Fastlæggelse af årskontingent for 2026–27
+        Da havnepladsleje og bådforsikring stiger med 8 %, foreslår bestyrelsen at justere det almindelige årskontingent fra **$150 til $165**, mens vores **$75 studerende / rabat / nedsat kontingent**-sats forbliver uændret.
+      tags:
+      - Valg og kontingent
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Så glad for, at vi beholder $75-rabatsatsen uændret – flere universitetssejlere fortalte mig, at det var dét, der gjorde det muligt for dem at melde sig ind i Alle Mand på Dæk i denne sæson.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Enig! Selv med $75-satsen uændret dækker justeringen på $15 for almindelige medlemskaber stigningen i havnepladsleje og forsikring med $1,400 til overs."
+    nationals_regatta_funding:
+      title: 'Godkendelse af kapsejladstilskud: Regionale kystmesterskaber 2026 ($5,000)'
+      description: |
+        Fjorten klubjoller og fire kølbådsbesætninger (46 sejlere i alt) har kvalificeret sig til **Regionale kystmesterskaber 2026**.
+
+        I stedet for at sende regneark frem og tilbage på e-mail er den fulde udgiftsoversigt og kassererens tjek af reserven vedhæftet som en 1-sides PDF ovenfor.
+
+        ### Oversigt (USD)
+        | Post | Beløb |
+        | :--- | ---: |
+        | Startgebyrer til kapsejlads (14 joller + 4 kølbåde) | $1,900 |
+        | Transport på multibådstrailer og krangebyrer ved slæbested | $1,450 |
+        | Brændstof til træner- og rednings-RIB + banemærker | $450 |
+        | Rejsetilskud til unge og økonomisk trængte sejlere (8 × $150) | $1,200 |
+        | **I alt** | **$5,000** |
+        | *Minus bekræftet sponsorat fra Harbourfront Chandlery* | *-$2,200* |
+        | **Nettobeløb fra klubbens kapsejladsreserve** | **$2,800** |
+      tags:
+      - Kapsejlads og tilskud
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Kasserertjek gennemført: Sponsoratet på $2,200 fra Harbourfront Chandlery står allerede på vores konto, så et træk på $2,800 efterlader **$8,600** i kapsejladsreserven – sikkert over vores minimumsgrænse på $8,000 til nødredningsbåd og fortøjninger.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Elsker at se 8 øremærkede rejsetilskud til unge/økonomisk trængte sejlere bygget direkte ind i kapsejladsbudgettet i stedet for at håndtere det ad hoc!"
+    winter_safety_policy:
+      title: Vinter-aftensejlads og sikkerhedsprotokol på vandet (maj–september)
+      description: |
+        Nu hvor dagene bliver kortere og vandtemperaturen i havnen falder, er vores baneledere og førere af rednings-RIB'er ved at færdiggøre **Vintersikkerheds- og kapsejladsprotokollen** (maj–september).
+
+        ![Klubsejlbåd fra Alle Mand på Dæk sejler i skumringen](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Foreslåede vinterregler
+        1. **Rednings-RIB på vandet** ved hver klubkapsejlads eller træning med 3+ joller på vandet.
+        2. **Redningsveste og fungerende VHF kanal 77** er obligatorisk for alle både, der sejler ud efter kl. 16:30.
+        3. **Underskrevet logbog på land** (bådnavn, antal besætningsmedlemmer, forventet hjemkomst) inden afgang fra slæbestedet.
+        4. **Vindgrænse:** Automatisk skift til indre bugt-bane, hvis vedvarende vindstød overstiger 22 knob.
+
+        Gennemgå venligst og stem nedenfor – vi låser den endelige protokol fast inden 1. maj.
+      tags:
+      - Sikkerhed og kapsejlads
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Som en af førerne af rednings-RIB''en bakker jeg op om alle fire punkter – **dog én bekymring**: I juni/juli har vi kun 3 certificerede RIB-førere, så kravet om en RIB til *hver eneste* lørdagsmorgentræning med 3 joller kan føre til aflysninger i sidste øjeblik, hvis nogen bliver syge. Kunne vi tillade erfarne voksne sejlere at sejle makkersejlads inde i den beskyttede indre bugt, når vinden er under 12 knob?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Super praktisk pointe – jeg har opdateret forslaget nedenfor, så voksne besætninger må sejle makkersejlads i den beskyttede indre bugt under 12 knob, når ingen RIB-fører er tilgængelig, mens RIB fortsat er obligatorisk til ungdomstræning og kapsejlads i den åbne havn. Fungerer det?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Medlemsafstemning: Fordeling af $12,000 til klubbens flåde- og sæsonfond'
+      description: |
+        Takket være en stærk indsamling ved sommerkapsejladsen og et sundt overskud i år har vi **$12,000 USD**, som vi kan investere tilbage i klubben til sæsonen 2026–27.
+
+        Fem medlemsnominerede projekter opfyldte vores sikkerheds- og budgetkriterier. Brug **Prikafstemning** nedenfor til at fordele dine **6 point** på de prioriteter, der betyder mest for dig – de to øverste punkter bliver fuldt finansieret til foråret.
+      tags:
+      - Klubbens flåde
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Vores naboklub i havnen tilbød at dele udgifterne til vedligeholdelse af slæbestedets spil og rampe 50/50, hvis vi opgraderer de fælles bådstativer på bådpladsen – så den mulighed får vores budget til at række endnu længere.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Vælg 3 bestyrelsesmedlemmer (Enkelt overførbar stemme – STV)
+      details: Rangér de 5 kandidater i prioriteret rækkefølge (1. valg, 2. valg osv.). Tre pladser er ledige; 50 % medlemskvorum påkrævet.
+      options:
+      - Mei-Ling Zhou (Jolletræning)
+      - Devon Okafor (Havn og fortøjninger)
+      - Priya Nair (Ungdomssejlerskole)
+      - Mateo Silva (Kølbåde og logistik)
+      - Hannah Brooks (Socialt & nye medlemmer)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Jolletræning): 1
+          Priya Nair (Ungdomssejlerskole): 2
+          Hannah Brooks (Socialt & nye medlemmer): 3
+          Devon Okafor (Havn og fortøjninger): 4
+        reason: Stærk balance mellem træning, ungdomsvækst og velkomst til nye medlemmer.
+      - person: ryan
+        choice:
+          Mateo Silva (Kølbåde og logistik): 1
+          Devon Okafor (Havn og fortøjninger): 2
+          Mei-Ling Zhou (Jolletræning): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Jolletræning): 1
+          Mateo Silva (Kølbåde og logistik): 2
+          Devon Okafor (Havn og fortøjninger): 3
+        reason: Bådplads og koordinering af træning er topprioriteter i år.
+      - person: sam
+        choice:
+          Priya Nair (Ungdomssejlerskole): 1
+          Hannah Brooks (Socialt & nye medlemmer): 2
+          Mei-Ling Zhou (Jolletræning): 3
+      - person: liam
+        choice:
+          Mateo Silva (Kølbåde og logistik): 1
+          Mei-Ling Zhou (Jolletræning): 2
+          Devon Okafor (Havn og fortøjninger): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Socialt & nye medlemmer): 1
+          Priya Nair (Ungdomssejlerskole): 2
+          Devon Okafor (Havn og fortøjninger): 3
+      - person: devon
+        choice:
+          Devon Okafor (Havn og fortøjninger): 1
+          Priya Nair (Ungdomssejlerskole): 2
+          Hannah Brooks (Socialt & nye medlemmer): 3
+      - person: priya
+        choice:
+          Priya Nair (Ungdomssejlerskole): 1
+          Mei-Ling Zhou (Jolletræning): 2
+          Hannah Brooks (Socialt & nye medlemmer): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Jolletræning): 1
+          Devon Okafor (Havn og fortøjninger): 2
+          Priya Nair (Ungdomssejlerskole): 3
+    annual_dues_2026:
+      title: 'Forslag: Fastsæt årskontingent for 2026–27 til $165 standard / $75 studerende og nedsat sats'
+      details: Juster standard-årskontingentet fra $150 til $165 for at dække stigende udgifter til havnepladser og søforsikring, mens satsen på $75 for studerende og medlemmer med behov for nedsat kontingent holdes uændret.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Holder vores driftsbudget i balance uden at røre reserverne.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: At bevare satsen på $75 holder sejlsporten tilgængelig for alle.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Forslag: Godkend $2,800 fra klubbens kapsejladsreserve til regionsmesterskaberne (med $2,200 i sponsorat)'
+      details: Godkend et samlet kapsejladsbudget på $5,000 ($2,200 bekræftet sponsorat fra Harbourfront Chandlery + $2,800 fra klubbens kapsejladsreserve), inkl. 8 × $150 rejsetilskud til unge og medlemmer med økonomisk behov (se vedhæftede PDF).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Sikrer early-bird-tilmeldingsgebyrer inden fredagens frist.
+      - person: ryan
+        choice: agree
+        reason: Efterlader $8,600 i reserven — over vores bundgrænse på $8,000.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Vores unge jollesejlere har trænet hårdt hele vinteren.
+      - person: priya
+        choice: agree
+        reason: Tak fordi I inkluderede de 8 rejsetilskud!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Forslag: Vedtag vinterprotokol for sikkerhed og kapsejlads 2026'
+      details: 'Vedtag den 4-punkts vinterprotokol: rednings-RIB til alle træninger med 3+ joller, obligatoriske redningsveste og VHF kanal 77 efter kl. 16:30, underskrevet logbog på land samt flytning til den indre bugt ved over 22 knob.'
+      revised_details: 'Opdateret efter feedback fra RIB-skippere: Vedtag vinterprotokollen for sikkerhed 2026 — rednings-RIB obligatorisk ved ungdomstræning og kapsejlads i den ydre havn (makkersejlads i beskyttet indre bugt tilladt for voksne besætninger under 12 knob, når en RIB-skipper ikke er tilgængelig), obligatoriske redningsveste og VHF kanal 77, underskrevet logbog på land samt flytning til indre bugt ved 22 knob.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Mangler undtagelsen for makkersejlads i smult vand i den beskyttede indre bugt, så voksne besætninger ikke skal aflyse øvelser kl. 9, når der kun er 2 RIB-skippere i byen.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: Den opdaterede klausul om smult vand i den indre bugt løser det — støtter gerne!
+    equipment_dot_vote:
+      title: Fordeling af vores klubflåde- og sæsonpulje på $12,000
+      details: Fordel dine 6 point mellem de fem medlemsindstillede prioriteter nedenfor. De to øverste prioriteter får støtte dette forår.
+      options:
+      - 2 nye Optimist-træningsjoller og sejlsæt til klubben
+      - Overdækket jollestativ på bådpladsen og opgradering af slæbestedsspil (50/50-deling med naboklubben)
+      - Fripladser til sejlskole for unge og gymnasieelever
+      - Service af påhængsmotor til rednings-RIB og håndholdte VHF-radioer
+      - Markise til klubhusets terrasse og startlinjeflag til kapsejlads
+      votes:
+      - person: jo
+        choice:
+          Fripladser til sejlskole for unge og gymnasieelever: 3
+          Service af påhængsmotor til rednings-RIB og håndholdte VHF-radioer: 3
+        reason: Sikkerhedsudstyr først, plus vækst i vores ungdomsafdeling.
+      - person: ryan
+        choice:
+          Overdækket jollestativ på bådpladsen og opgradering af slæbestedsspil (50/50-deling med naboklubben): 4
+          Service af påhængsmotor til rednings-RIB og håndholdte VHF-radioer: 2
+      - person: mei
+        choice:
+          2 nye Optimist-træningsjoller og sejlsæt til klubben: 4
+          Fripladser til sejlskole for unge og gymnasieelever: 2
+        reason: Friske klubjoller hjælper begyndere med at komme hurtigt på vandet.
+      - person: tessa
+        choice:
+          Service af påhængsmotor til rednings-RIB og håndholdte VHF-radioer: 4
+          Overdækket jollestativ på bådpladsen og opgradering af slæbestedsspil (50/50-deling med naboklubben): 2
+      - person: devon
+        choice:
+          Overdækket jollestativ på bådpladsen og opgradering af slæbestedsspil (50/50-deling med naboklubben): 5
+          Fripladser til sejlskole for unge og gymnasieelever: 1
+        reason: 50/50-deling af udgifterne fordobler vores penge.
+      - person: priya
+        choice:
+          Fripladser til sejlskole for unge og gymnasieelever: 4
+          2 nye Optimist-træningsjoller og sejlsæt til klubben: 2
+      - person: hannah
+        choice:
+          Markise til klubhusets terrasse og startlinjeflag til kapsejlads: 3
+          Fripladser til sejlskole for unge og gymnasieelever: 3
+      - person: mateo
+        choice:
+          2 nye Optimist-træningsjoller og sejlsæt til klubben: 3
+          Markise til klubhusets terrasse og startlinjeflag til kapsejlads: 3
+      - person: liam
+        choice:
+          Service af påhængsmotor til rednings-RIB og håndholdte VHF-radioer: 5
+          Overdækket jollestativ på bådpladsen og opgradering af slæbestedsspil (50/50-deling med naboklubben): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Har tilføjet undtagelsen for makkersejlads i smult vand (<12 knob) i den beskyttede indre bugt for voksne besætninger til forslaget — klar til et kig mere!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Lige i øjet — ændrer min stemme til Enig nu."
+group:
+  name: Alle Mand på Dæk Sejlklub
+  manual_description: |
+    En lokal sejlklub med 210 medlemmer for joller, kølbåde og sejlerskole, drevet af en valgt frivillig bestyrelse.
+
+    Vi bruger Loomio til **bestyrelsesvalg**, **kapsejladsbudgetter**, **sikkerhedsprotokoller på vandet** og **årlige prioriteringer for klubbens flåde**. Læs vores [Klubvedtægter og sikkerhedshåndbog](https://example.com/all-hands-handbook), før du deltager i en kapsejladsserie.
+profile:
+  jo_introduction: Formand i Alle Mand på Dæk Sejlklub. Jollekapsejler, baneleder og weekendsejler i havnen.
+  jo_location: Wellington Havn
+extra_tags:
+  boatyard: Bådplads
+  clubhouse_social: Klubhus og socialt
+subgroups:
+  committee:
+    name: Bestyrelsen
+    description: Valgt frivillig bestyrelse, der koordinerer klubbens ledelse, budgetter og årlige retningslinjer.
+  race_safety:
+    name: Kapsejlads- og sikkerhedsteam
+    description: Baneledere, trænere og førere af rednings-RIB'er, der står for kapsejladsplaner og sikkerhed på vandet.
+  youth_scholarships:
+    name: Ungdomslegater
+    description: Indsend en privat ansøgning om pladser på ungdomssejlerskolen eller rejsetilskud til kapsejlads. Kun legatudvalget kan læse din ansøgning.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Godkendt $2,800 fra klubbens kapsejladsreserve sammen med sponsoratet på $2,200 fra Harbourfront Chandlery. Ryan frigiver early-bird-tilmeldingsgebyrerne og de 8 ungdomsrejsetilskud inden fredag.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Vedtaget vinterprotokollen for sikkerhed og kapsejlads 2026 (maj–september), inkl. undtagelsen for makkersejlads i beskyttet indre bugt ved <12 knob for voksne besætninger. Tessa og Liam gennemgår hændelsesloggene og RIB-dækningen ved vinterens slutning.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair og Mateo Silva er valgt til klubbens bestyrelse for 2026–28 ved skotsk STV (Droop-kvote). Deres toårige valgperiode begynder 1. maj.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Jolletræning): 1
+      Devon Okafor (Havn og fortøjninger): 2
+      Mateo Silva (Kølbåde og logistik): 3
+      Priya Nair (Ungdomssejlerskole): 4
+    reason: Stærk træningsledelse og praktisk kontinuitet på bådpladsen på tværs af alle flåder.
+  thread_navigation_description: |
+    <p>Nu hvor dagene bliver kortere og vandtemperaturen i havnen falder, er vores baneledere og rednings-RIB-skippere ved at færdiggøre <strong>vinterprotokollen for sikkerhed og kapsejlads</strong> (maj–september).</p>
+    <h2>Dækning af redningsbåde</h2>
+    <p>Bekræft RIB-skipperdækning til ungdomstræning, kapsejlads i den ydre havn samt voksnes øvelser i smult vand i den indre bugt.</p>
+    <h2>Udstyr og vindgrænser</h2>
+    <p>Krav om redningsveste, fungerende VHF kanal 77 efter kl. 16:30, underskrevet logbog på land samt automatisk flytning til den indre bugt over 22 knob.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Rednings-RIB 2 bestod radiotjekket; ekstra håndholdte VHF-radioer er ladet op i bådhuset.
+  - actor: mei
+    body: Unge Optimist-sejlere slutter 30 minutter tidligere fra midten af maj, så vi er i land før skumringen.
+  - actor: mateo
+    body: Kølbådsskippere er enige om at skrive antal besætningsmedlemmer i logbogen på land, inden de forlader havnen.
+  - actor: hannah
+    body: Jeg tilføjer vintertjeklisten for redningsveste og VHF til velkomstpakken for nye medlemmer.
+  - actor: devon
+    body: Naboklubben i havnen har bekræftet, at de også lytter på VHF kanal 77 onsdag aften.
+  - actor: priya
+    body: Forældre har spurgt, om grænsen på 22 knob også gælder i den beskyttede indre bugt — kan vi tydeliggøre det i den endelige tekst?
+  - actor: tessa
+    body: Godt set @priya_allhands — ungdomstræning sættes på pause over 18 knob, også i den indre bugt.
+  - actor: ryan
+    body: Ekstra vandtætte termoposer og stroboskoplys er dækket af dette kvartals sikkerhedsbudget.
+  comment_edit:
+    actor: tessa
+    before: Skippermøde begynder kl. 09:30 på loftet i bådhuset. Medbring venligst bådens registreringsnummer.
+    after: Skippermøde begynder kl. 10:15 på loftet i bådhuset. Medbring venligst bådens registreringsnummer og en fungerende håndholdt VHF indstillet på kanal 77.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Kan du bekræfte vagtplanen for rednings-RIB-skipperne inden lørdagens aftensejladsbriefing?"
+  - actor: ryan
+    body: Jeg har tilføjet de opdaterede tal for kapsejladsreserven og oversigten over ungdomsrejsetilskud til PDF'en.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Kan du gennemgå den opdaterede klausul om den indre bugt, inden vi åbner den endelige afstemning?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Meddelelse fra havnefogeden: midlertidig flytning af bøje i den indre bugt'
+    body: Havnevæsenet flytter mærke nr. 4 i den indre bugt 80 meter mod nord på grund af opmudring i næste uge. Skal vi opdatere banekortet til onsdagens aftensejlads?
+manual_polls:
+  sense_check:
+    title: Er udkastet til vinterprotokollen for sikkerhed og kapsejlads klar til bestyrelsens godkendelse?
+    details: |
+      <p>Inden vi åbner en formel afstemning om sikkerhedsreglerne for maj–september, vil vi gerne lave et hurtigt stemningstjek blandt skippere, trænere og baneledere.</p>
+      <p>Gennemgå reglerne for rednings-RIB, kravet om VHF kanal 77, udskrivning i logbogen på land og vindgrænsen på 22 knob. Giv os besked om, hvad der stadig mangler arbejde.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Klare, praktiske regler, som alle flåder kan følge uden ekstra papirarbejde.
+    - person: liam
+      icon: abstain
+      reason: Tæt på, men vi bør tilføje en undtagelse for smult vand i den beskyttede indre bugt for erfarne voksne besætninger, når der mangler RIB-skippere.
+    - person: mei
+      icon: agree
+      reason: Fungerer godt for ungdomsjolleflåden og vinterens træningstider.
+  advice:
+    title: Vælg en bådmekaniker til service af vores rednings-RIB-påhængsmotorer
+    details: |
+      <p>Som sikkerheds- og bådværftsansvarlig skal jeg bestille vores årlige service for begge rednings-RIB-påhængsmotorer inden 1. maj. Jeg beder om råd, før jeg vælger mellem Harbour Marine og Eastside Outboards.</p>
+      <p>Del meget gerne erfaringer med deres <strong>ekspeditionstid</strong>, <strong>garantidækning</strong> og <strong>reservedelstilgængelighed</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine klarede RIB 1 på 48 timer sidste vinter og har ekstra impellere på lager.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards er $180 billigere, men Harbour Marine inkluderer 12 måneders erhvervsgaranti på reservedele.
+    - person: mei
+      icon: agree
+      reason: Hurtig ekspeditionstid er vigtigst, så lørdagstræningen for ungdomssejlerne ikke bliver aflyst.
+  consent:
+    title: Vedtag sikkerheds- og kapsejladsprotokol for vinteren 2026 (maj–september)
+    details: |
+      <p>Vedtag den firepunkts vintersikkerhedsprotokol for maj–september: rednings-RIB på vandet ved 3+ joller, redningsveste og VHF-kanal 77 efter kl. 16:30, underskrevet landlogbog og indre bugt som reserve ved 22 knob.</p>
+      <p>Protokollen gælder for én vintersæson og evalueres i september. Er den sikker nok til at afprøve?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Giver banelederne klare grænseværdier, før dagslyset aftager.
+    - person: mei
+      icon: agree
+      reason: Dækker vores ungdomsjolletræning godt.
+    - person: liam
+      icon: disagree
+      reason: 'Indvending: i juni/juli har vi kun 3 certificerede RIB-førere. Tillad erfarne voksenbesætninger makkersejlads i den beskyttede indre bugt under 12 knob, så øvelser ikke aflyses.'
+    - person: jo
+      icon: agree
+      reason: Støtter forslaget, når vi tilføjer Liams undtagelse for voksne i roligt vand.
+  consensus:
+    title: Vedtag All Hands adfærdskodeks og politik for beskyttelse af unge
+    details: |
+      <p>Dette charter fastsætter fælles standarder for trænere, baneledere, skippere, forældre og frivillige ved alle klubaktiviteter og udestævner.</p>
+      <p>Fordi hvert medlem er forpligtet af disse rammer, søger vi konsensus, før det udgives i klubhåndbogen.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Klare forventninger, der beskytter både ungdomssejlere og frivillige trænere.
+    - person: priya
+      icon: agree
+      reason: Stemmer overens med de nationale retningslinjer for tryghed i sejlsport.
+    - person: sam
+      icon: disagree
+      reason: Udpeg gerne en uafhængig tryghedskontakt uden for trænerteamet, så familier har en neutral person at henvende sig til.
+    - person: hannah
+      icon: agree
+      reason: Støtter forslaget med Sams tilføjelse om en uafhængig kontaktperson.
+  choose:
+    title: Hvilke to emner har brug for mest tid på næste uges udvalgsmøde?
+    details: |
+      <p>Vi har 45 minutters åben dagsordenstid på tirsdagens udvalgsmøde. Vælg op til <strong>to emner</strong>, der kræver en live diskussion frem for asynkron godkendelse.</p>
+      <p>Vi prioriterer dagsordenen efter de mest valgte emner og udsender forberedelsesmateriale på forhånd.</p>
+    options:
+    - name: Vinterens kapsejladskalender
+      meaning: Bekræft banelederdækning og reservedatoer i indre bugt
+    - name: Kriterier for ungdomslegater
+      meaning: Gennemgå ansøgningsretningslinjer og lofter for rejsetilskud
+    - name: Reparation af slæbestedsspil
+      meaning: Sammenlign tilbud på det fælles bådværftshejs
+    - name: Vagtplan for fredagens aftensgrillaften
+      meaning: Koordiner frivillige køkkenvagter til foråret
+    votes:
+    - person: jo
+      choices:
+      - Vinterens kapsejladskalender
+      - Kriterier for ungdomslegater
+      reason: Begge kræver afstemning i udvalget inden 1. maj.
+    - person: ryan
+      choices:
+      - Reparation af slæbestedsspil
+      - Kriterier for ungdomslegater
+      reason: Tilbuddene på spillet udløber i næste uge, og legaterne påvirker budgettet.
+    - person: tessa
+      choices:
+      - Vinterens kapsejladskalender
+      - Reparation af slæbestedsspil
+      reason: Sikkerhedsvagtplanen og arbejdet på slæbestedet afhænger begge af håndværkernes tidsplan.
+    - person: priya
+      choices:
+      - Kriterier for ungdomslegater
+      - Vinterens kapsejladskalender
+      reason: Familierne har brug for legatdatoerne, før skoleåret starter.
+    - person: hannah
+      choices:
+      - Vagtplan for fredagens aftensgrillaften
+      - Vinterens kapsejladskalender
+      reason: Nye medlemmer er afhængige af planen for aftensejladserne.
+  score:
+    title: Giv score til mulige steder for forårets interklub-regatta
+    details: "<p>Giv hvert sted en score fra <strong>0 (uegnet)</strong> til <strong>10 (ideelt)</strong> baseret på læ for vind, slæbestedskapacitet, parkering til flere bådtrailere og adgang for tilskuere.</p>\n"
+    options:
+    - name: Beskyttet indre bugt
+      meaning: Beskyttet farvand, bredt klubslæbested, gode udsigtsforhold for tilskuere
+    - name: Ydre havnebane
+      meaning: Renere vind for kølbåde, længere transporttid for RIB
+    - name: East Point Marina
+      meaning: God trailerparkering, begrænset græsareal til rigning af joller
+    - name: South Cove Strand
+      meaning: Kun søsætning fra strand, udsat ved sydlig dønning
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: Indre bugt giver den sikreste søsætning for både ungdomsjoller og gæstende trailere.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Ydre havn har den bedste vind for kølbåde, men indre bugt fungerer for alle bådklasser.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Kortere responstid for rednings-RIB gør indre bugt meget sikrere i forårets vindstød.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: Ungdommens Optimist-flåde har brug for læ og græsplads til rigning.
+  rank:
+    title: Ranger træningsjolleklasser til vores næste flådeudvidelse
+    details: "<p>Ranger disse fire jolleklasser i prioriteret rækkefølge til vores klubs træningsflåde ud fra stabilitet for begyndere, rigningstid, reservedelstilgængelighed og stativplads på bådværftet.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Tomandsjolle, slidstærkt rotationsstøbt skrog, fantastisk til teenagere og voksne
+    - name: ILCA / Laser
+      meaning: Enmands olympisk klasse, nemme reservedele, aktiv klubkapsejlads
+    - name: Optimist
+      meaning: Ideel til 8–13 år, passer pænt på eksisterende ungdomsstativer
+    - name: '420'
+      meaning: Højtydende tomands-træningsbåd med mere kompleks rigning
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: RS Feva bygger bro mellem ungdoms- og voksensejlerskole med minimal skrogvedligeholdelse.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Den største efterspørgsel lige nu er fra 9–12-årige.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Tomandsbåde hjælper nye medlemmer med at sejle med en makker fra dag ét.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Holdbare skrog og enkel rigning holder værftsreparationerne nede.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Nem at søsætte og redde i vinterbrise.
+  allocate_meanings:
+    2 nye Optimist-træningsjoller og sejlsæt til klubben: Udskift to ældre begynderskrog til weekendens sejlerskole
+    Overdækket jollestativ på bådpladsen og opgradering af slæbestedsspil (50/50-deling med naboklubben): Fælles anlægsopgradering, der fordobler klubbens bidrag
+    Fripladser til sejlskole for unge og gymnasieelever: Finansier 16 sæsonpladser til lokale skoleelever
+    Service af påhængsmotor til rednings-RIB og håndholdte VHF-radioer: Efterse sikkerhedsbådenes motorer og tilføj 4 vandtætte VHF-radioer
+    Markise til klubhusets terrasse og startlinjeflag til kapsejlads: Læ og skygge til briefinger samt nye kapsejladsflag
+  time_poll:
+    title: Planlæg førsæson-briefing for baneledere og RIB-skippere
+    details: Vælg de 90-minutters tidsrum, der passer dig, så vi kan gennemgå vinterens banekort, VHF-procedurer og tjek af rednings-RIB'er.
+    meeting_name: Førsæson-briefing for baneledere og RIB-skippere
+    meeting_location: Alle Mand Klubhus — Bådehallens loft
+    vote_reason: Jeg kan bytte min værftsvagt, hvis torsdag aften er det mest populære tidspunkt.
+    outcome_statement: Vi afholder førsæson-briefing for baneledere og RIB-skippere på Bådehallens loft. Medbring venligst din VHF-håndradio og din nuværende skipperlog.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Sikrer early-bird-tilmeldingsgebyrer til kapsejladsen før fredagens frist.
+    - person: ryan
+      icon: agree
+      reason: Efterlader $8,600 i kapsejladsreserven — sikkert over vores bundgrænse på $8,000.
+    - person: jo
+      icon: agree
+      reason: God balance mellem konkurrencedeltagelse og 8 rejsetilskud til ungdomssejlere.
+  weighted_voting:
+    title: Godkend fordeling af vinterpladser på bedding og svajebøjer
+    details: "<p>Fordeling af vinterstativer på landpladsen og svajebøjer mellem klubbens kølbådssyndikater og jolleflåder. Fulde kølbådssyndikater har vægt 2, jolleflåderepræsentanter har vægt 1, og ungdoms-/sociale observatører har vægt 0.</p>"
+    weights:
+      mateo:
+        title: Repræsentant for kølbådssyndikat
+        weight: 2
+      jo:
+        title: Klubformand (kølbåde)
+        weight: 2
+      ryan:
+        title: Kasserer · Jolleflåde
+        weight: 1
+      mei:
+        title: Cheftræner · Jolleflåde
+        weight: 1
+      priya:
+        title: Ungdomsobservatør
+        weight: 0
+      hannah:
+        title: Social observatør
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Dækker vores stigning på 8 % i havneleje og forsikring uden at røre reserverne.
+    - person: jo
+      icon: agree
+      reason: Holder driftsomkostningerne i balance for sæsonen 2026–27.
+    - person: hannah
+      icon: agree
+      reason: At beskytte studie- og fripladssatsen på $75 holder sejlsporten tilgængelig.
+    - person: liam
+      icon: disagree
+      reason: Ville foretrække at indfase stigningen på $15 over to sæsoner.
+    - person: tessa
+      icon: agree
+      reason: Rimelig justering i betragtning af stigende vedligeholdelsesomkostninger på værftet.
+calendar:
+  events:
+    committee_meeting:
+      title: Månedligt bestyrelsesmøde
+      location: Alle Mand Klubhus & https://meet.example.com/all-hands-committee
+      details: |
+        <p>Månedligt møde i den frivillige bestyrelse for at gennemgå budgettet for regionsmesterskaberne, bekræfte sikkerhedsdækning til vinteraftensejladserne og tjekke prioriteter for værftsvedligeholdelse.</p>
+        <p><mark>Bekræft venligst din deltagelse, så vi kan gøre Bådehallens loft klar.</mark> Medlemmer, der deltager på afstand, kan tilslutte sig via linket ovenfor.</p>
+        <table><thead><tr><th>Dagsordenspunkt</th><th>Ansvarlig</th></tr></thead><tbody><tr><td>Finansiering af regionsmesterskaberne</td><td>Mateo Silva</td></tr><tr><td>Vintersikkerhedsprotokol</td><td>Tessa Korhonen</td></tr><tr><td>Resultat for klubbens flådefond</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Leder mødet fra Bådehallens loft.
+      - person: ryan
+        icon: agree
+        reason: Medbringer den udskrevne oversigt over kapsejladsreserven.
+      - person: tessa
+        icon: agree
+        reason: Bekræftet — medbringer vinterens RIB-vagtplan.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Deltager online, hvis optagningen af kølbåde trækker ud.
+      - person: liam
+        icon: disagree
+        reason: Væk på kysttransportsejlads.
+    twilight_race:
+      title: Vinteraftensejlads nr. 1
+      location: Alle Mand Bedding & Inderhavn
+      details: "<p>Åbningssejlads i vinterens aftensejladsserie. Skippermøde kl. 16:45, varselssignal kl. 17:15, VHF-kanal 77.</p>"
+    working_bee:
+      title: Førsæson-rigning og arbejdsdag på værftet
+      location: Alle Mand Bådeværft & Bedding
+      details: "<p>Tjek Optimist-rigning, højtryksrens slæbestedet, og efterse redningsveste og VHF-håndradioer i rednings-RIB'en. Der serveres grillfrokost.</p>"
+    open_day:
+      title: 'Åbent hus: Ungdomssejlerskole'
+      location: Alle Mand Jollestrand
+      details: "<p>Gratis 30-minutters prøvesejladser for lokale gymnasieelever og familier, afholdt af vores trænerteam.</p>"
+    agm:
+      title: Årlig generalforsamling 2026
+      location: Alle Mand Klubhus — Store sal
+      details: "<p>Årlig klubberetning, resultat af skotsk STV-bestyrelsesvalg og godkendelse af kontingent for 2026–27.</p>"
+    subgroup_rib_check:
+      title: Sikkerheds- og påhængsmotortjek på rednings-RIB
+      location: Værftshal 2
+      details: "<p>Prøvekørsel af påhængsmotor før vinteren, tjek af dødmandsknap og test af vandtæt VHF kanal 77 for skippere i Kap- &amp; sikkerhedsteamet.</p>"
+  outcome_review:
+    title: Godkend fornyelse af bådforsikring
+    details: "<p>Forny klubbens kasko-, ansvars- og rednings-RIB-bådforsikring for sæsonen 2026–27.</p>"
+    statement: Bådforsikringen er fornyet hos Harbour Underwriters. Gennemgå værdiansættelse og selvrisiko for rednings-RIB'en, inden vinterkapsejladsen begynder.
+  external_calendar:
+    name: Havnetidevand & kapsejladskalender
+    events:
+    - uid: summer-cup
+      name: Havne-sommerpokalen
+      location: Yderhavnen
+    - uid: autumn-regatta
+      name: Efterårets interklubregatta
+      location: Beskyttet inderbugt
+    - uid: winter-series
+      name: Regional vinterjolleserie
+      location: Havne-sejlsportscentret
+    - uid: spring-opening
+      name: Forårssæsonens åbningsdag
+      location: All Hands-slæbestedet
+    - uid: tide-1
+      name: Forårshøjvande & sejlrendekapsejlads
+      location: Havneindløbet
+      description: Regional havnekapsejlads — All Hands-kølbåde starter kl. 09:30.
+    - uid: tide-2
+      name: Interklub aftenjagtstart
+      location: Inderhavnen
+      description: Fælles onsdags-aftenjagtstart med naboklubberne i havnen.
+    - uid: coastal-champs
+      name: Regionale kystmesterskaber 2026
+      location: Port Bay-lystbådehavnen
+      description: Todages regionalt mesterskab for jolle- og kølbådsflåder.
+templates:
+  discussion_template:
+    name: Ansøgning om regattastøtte
+    description: Standardskabelon til flådens regattabudgetter og ansøgninger om reservemidler
+    default_title: 'Ansøgning om regattastøtte: [Stævnenavn]'
+    help: Vedhæft en 1-sides budget-PDF, og bed kassereren bekræfte reservesaldoen, inden afstemningen åbnes.
+    tag: Kapsejlads og tilskud
+    body: |
+      <p><strong>Oversigt over stævne &amp; flåde</strong><br>Angiv deltagende både, antal sejlere og tilmeldingsfrister.</p>
+      <p><strong>Budgetoversigt</strong><br>Medtag startgebyrer, trailertransport, brændstof til træner-/RIB-båd, rejsetilskud til unge og bekræftede sponsorater.</p>
+      <p><strong>Kasserertjek</strong><br>Bekræft, at nettoudtrækket fra klubbens regattareserve holder os over vores nødgrænse på $8,000.</p>
+  poll_template:
+    name: Forslag om regattastøtte
+    subtitle: Godkend forbrug af klubreserver med 50% kvorum og kassererens godkendelse
+    help: Brug dette forslag til regattabudgetter over $1,000. Vedhæft budgetoversigten som PDF i tråden, inden afstemningen åbnes.
+    example_title: 'Forslag: Godkend $[beløb] fra klubbens regattareserve'
+    example_details: |
+      <p><strong>Nettoansøgning om reserver</strong><br>Angiv samlet budget, bekræftede sponsorater og nettoudtræk fra regattareserven.</p>
+      <p><strong>Kassererens reservetjek</strong><br>Bekræft, at den resterende saldo forbliver over grænsen på $8,000 til redningsbåd &amp; fortøjninger.</p>
+    tag: Kapsejlads og tilskud
+    options:
+    - name: Enig
+      icon: agree
+      meaning: Godkend regattastøtten som budgetteret
+      prompt: Har du betingelser eller bemærkninger til kassereren?
+    - name: Undlader at stemme
+      icon: abstain
+      meaning: Neutral eller træder tilbage på grund af interessekonflikt
+      prompt: Hvorfor undlader du at stemme?
+    - name: Uenig
+      icon: disagree
+      meaning: Godkend ikke denne støtte i sin nuværende form
+      prompt: Hvilken budgetændring ville imødekomme din bekymring?
+formatting_showcase:
+  title: Sikkerheds- & banebriefing til forårsregattaen
+  body_html: |
+    <h2>Bane- og sikkerhedsoversigt</h2>
+    <p>Alle <strong>18 klubbåde</strong>, der går på vandet til lørdagens regatta, skal skrive sig på landlisten og lytte på <em>VHF kanal 77</em>. <mark>Reservebanen i inderbugten bruges over 22 knob.</mark></p>
+    <ul><li>Rednings-RIB 1 dækker ungdommens Optimist-bane</li><li>Rednings-RIB 2 dækker det ydre kølbådsmærke</li></ul>
+    <blockquote><p>Ingen jolle går på vandet uden kontrolleret redningsvest og underskrevet besætningsoptælling.</p></blockquote>
+    <table><thead><tr><th>Flåde</th><th>Briefing</th><th>Første start</th></tr></thead><tbody><tr><td>Ungdom Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Kølbåde</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Bekræft booking af slæbestedets kran til flerbådstrailer
+    assignee: mateo
+    done: true
+  - text: Tjek redningsveste og håndholdte VHF-radioer på Rednings-RIB 2
+    assignee: liam
+    done: false
+  - text: Udbetal rejsetilskud til ungdomsregatta
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Sponsorfaktura fra Harbourfront Chandlery
+  existing_body: "<p>Hej Ryan — Harbourfront Chandlery har bekræftet regattasponsoratet på $2,200. Kan du tjekke deres momsoplysninger på kvitteringen, inden jeg opdaterer tråden om klubstøtte?</p>"
+move_items:
+  side_comment: 'Lille sidebemærkning, nu vi taler om trailertransport: Bremsekablet på den toakslede bådtrailer skal skiftes inden næste måneds kysttur.'
+  new_thread_title: Reparation af bremse & træk på flerbådstrailer
+  new_thread_body: "<p>Flyttet fra tråden om støtte til de regionale mesterskaber, så vi kan følge op på bremsekablet og synet af den toakslede trailer separat.</p>"
+translation_example:
+  translated_body: Som kølbådskaptajn kan jeg bekræfte, at fire klubbåde er klar til lørdagens regatta, og at vi kan dele flerbådstraileren.
+chatbots:
+  webhook_name: Alle Mand på Dæk Sejlklub-chat
+  matrix_name: 'Alle Mand på Dæk Matrix #klubhus'
+  invite_message: Afstemningen om kapsejladstilskud er nu åben – gennemgå venligst den vedhæftede budget-PDF og afgiv din stemme senest fredag.
+playwright_inputs:
+  search_query: sejlads
+  at_link_prefix: Gennemgå budgetdetaljerne i @
+  at_link_query: kapsejlads
+  comment_draft: Jeg kan medbringe ekstra VHF-radioer og tjekke brændstof på rednings-RIB'en inden lørdag.
+  comment_reply_draft: Tak — jeg tilføjer undtagelsen for smult vand i briefingnoterne.
+  comment_mention_prefix: 'Kan du bekræfte tidspunktet for sikkerhedsbriefingen, '
+  group_mention_prefix: 'Vintersikkerhedsopdatering til '
+  new_group_name: Havnens Sejlalliance
+  new_group_description: Koordinering af kapsejladser mellem klubber, fælles fortøjninger og sikkerhedstræning i hele havnen.
+  new_subgroup_name: Kapsejlads- og sikkerhedshold
+  new_subgroup_description: Kapsejladsledere, trænere og rednings-RIB-skippere, der styrer kapsejladsplaner og sikkerhed på vandet.
+  join_request_intro: Jeg sejler gast på en kølbåd i østhavnen og vil gerne deltage i onsdags-aftensejladsen og hjælpe i kapsejladsudvalget.
+  parent_group_invite_message: Bestyrelsen vil gerne have alle klubbens medlemmer til at gennemgå sikkerhedsprotokollen for vintersejlads, før vi fastlægger den til 1. maj.
+  guest_invite_message: Vi sætter pris på din feedback om havnetrafikken, før vi lægger os fast på lørdagens kapsejladsbane.
+  poll_reminder_message: Husk at afgive din stemme inden fredag, så vi kan fastlægge sikkerhedsprotokollen for vintersejlads.
+  set_title_value: Sikkerheds- og bådværftsansvarlig
+  new_thread_title: Frivilligplan og sikkerhedsplan for forårskapsejladsen
+  new_thread_body: "<p>Lad os få bekræftet kapsejladsledere, rednings-RIB-skippere og slæbestedshjælpere til næste måneds forårskapsejlads.</p><p>Skriv din foretrukne formiddags- eller eftermiddagsvagt i en kommentar nedenfor.</p>"
+  context_edit_summary: Tilføjede makker-undtagelse for voksne besætninger i smult vand i indre bugt under 12 knob.
+  task_draft_1: Bekræft booking af slæbestedskran
+  task_draft_2: Efterse redningsveste på Rednings-RIB 2
+  new_tag_name: Bådværft
+  vote_reason_draft: Sikrer tidlig tilmeldingsrabat og garanterer 8 rejsetilskud til ungdomssejlere.
+  vote_change_reason: Den opdaterede bestemmelse om smult vand i indre bugt løser det – jeg støtter gerne!
+  event_form_title: Sæsonklar bådværfts- og riggearbejdsdag
+  event_form_location: Alle Mand på Dæk Bådværft og Slæbested
+  event_form_details: Tjek Optimist-rigning, højtryksrens slæbestedsrampen og test alle håndholdte VHF-radioer inden vintersejladsen.
+  direct_form_title: Sponsorfaktura fra Havnefrontens Bådudstyr
+  direct_form_body: Kan du tjekke momsoplysningerne på kvitteringen for sponsoratet på $2,200, før jeg opdaterer klubbens kapsejladstråd?

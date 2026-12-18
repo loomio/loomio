@@ -1,24 +1,24 @@
 ---
 title: Erste Schritte
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 804277040fede051
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 2afe00de215498ac
   how-loomio-works: 684d1b51e3e0fc88
-  groups: 6f3f3026804fe62d
-  discussions: 2cfec18ce29a80d2
-  polls-and-proposals: ade7f80cd4ae7bd2
+  groups: ee62fbce0a2aed86
+  discussions: 836795bca4241801
+  polls-and-proposals: c54184c51ad2751a
   try-it-out: 94722e34d708a5f9
   how-people-use-loomio: bf5563f2dd84de46
 title_source: 831d0f72d242b7d1
@@ -47,9 +47,9 @@ Loomio hat drei Hauptbereiche: Gruppen, Diskussionen und Abstimmungen.
 
 ### Gruppen
 
-Eine Gruppe ist ein Ort, an dem eine Organisation, ein Team oder eine Gemeinschaft zusammenarbeitet. Ihre Startseite erklärt den Zweck der Gruppe und verlinkt auf ihre Threads, Abstimmungen, Mitglieder, Dateien, Aufgaben, Lesezeichen und Einstellungen.
+Eine Gruppe ist ein Ort, an dem eine Organisation, ein Team oder eine Gemeinschaft zusammenarbeitet. Ihre Startseite erklärt den Zweck der Gruppe und verlinkt auf ihre Threads, Abstimmungen, Mitglieder, Dateien, Checklisten, Lesezeichen und Einstellungen.
 
-![](orientation_group.png)
+![Gruppenkopf, Beschreibung und Navigationskarten des All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Eine Gruppe ist ein Ort, an dem eine Organisation, ein Team oder eine Gemeinscha
 
 Diskussionen bündeln Informationen und den Austausch zu einem Thema. Menschen können Kontext teilen, Kommentare schreiben, antworten, reagieren und Abstimmungen nutzen, um eine Diskussion zu einem Fazit zu führen.
 
-![](orientation_discussion.png)
+![Diskussion „Winter Twilight Racing and On-Water Safety Protocol“ mit Kontext und Kommentaren](orientation_discussion.png)
 
 Mit der Zeit entsteht durch Diskussionen eine durchsuchbare Dokumentation der Informationen, die deine Gruppe berücksichtigt hat, und der Entscheidungen, die sie getroffen hat.
 
@@ -67,7 +67,7 @@ Mit der Zeit entsteht durch Diskussionen eine durchsuchbare Dokumentation der In
 
 Abstimmungen helfen einer Gruppe, Präferenzen zu verstehen, Rat einzuholen und Entscheidungen zu treffen. Verschiedene Abstimmungsvorlagen unterstützen unterschiedliche Verfahren. Ein Vorschlag fordert die Teilnehmenden auf, zu einer vorgeschlagenen Vorgehensweise Stellung zu nehmen und ihre Antwort zu begründen.
 
-![](orientation_proposal.png)
+![Vorschlag zur Regatta-Finanzierung mit Details und den Abstimmungsoptionen Zustimmung, Enthaltung und Widerspruch](orientation_proposal.png)
 
 Abstimmungen können Teil einer Diskussion sein oder unabhängig davon über **Abstimmungen** auf einer Gruppenseite stattfinden.
 

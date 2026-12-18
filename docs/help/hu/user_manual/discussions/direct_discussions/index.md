@@ -1,15 +1,15 @@
 ---
 title: Közvetlen beszélgetések
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 1a0632592c683296
+  introduction: e78bf42d8c8f4cb6
   contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
 generated:
-  introduction: 96370cc67a84eb2d
+  introduction: 1e75f679cbb3b8d3
   contacting-someone-via-a-direct-discussion: 0b05b5df4f1cef94
 title_source: ccfab058f1f7c146
 title_generated: fc6f5a73d24b3be3
@@ -25,7 +25,7 @@ Adj hozzá embereket vagy e-mail-címeket a **Meghív** mezőhöz annak meghatá
 
 A közvetlen beszélgetésekben ugyanazok a hozzászólások, szavazások és formázási eszközök használhatók, mint a csoportos beszélgetésekben. Jól használhatók privát beszélgetésekhez vagy vázlatokhoz, ha nincs szükség alcsoportra.
 
-![Közvetlen beszélgetés űrlapja kiválasztott csoport nélkül, Samira Patellel a Meghív mezőben](direct-discussion-example.png)
+![Közvetlen beszélgetés űrlapja kiválasztott csoport nélkül, Ryan Tane-nel a Meghív mezőben](direct-discussion-example.png)
 
 Nyisd meg az **Összes csoport** nézetet, és a **Szálak** részen válaszd ki a **Közvetlen** szűrőt (vagy a **Szálak** kártyán válaszd ki a közvetlen szálak számát) a közvetlen beszélgetéseid megtekintéséhez. Innen válaszd ki az **Új szál** lehetőséget közvetlen beszélgetés indításához. Az **Összes csoport** nézetben az **Emberek** részt is megnyithatod, majd valakinek a neve mellett kiválaszthatod a **Közvetlen szál** lehetőséget.
 

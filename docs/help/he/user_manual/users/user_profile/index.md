@@ -1,28 +1,28 @@
 ---
 title: הפרופיל שלך
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
   passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: f11a4ed61ad69a4a
-  edit-profile: d8b676fa4b214785
-  update-your-personal-info: be34a978dcbd1f6e
-  uploading-a-profile-photo: 20a4cff897d92711
+  edit-profile: b500b112e1b628c5
+  update-your-personal-info: bd6ca4a09aad5118
+  uploading-a-profile-photo: 6b86fea9d736f53e
   language-settings: 3ad25d6b3787cd0e
-  resetting-your-password: f3b2cc897008709e
+  resetting-your-password: 055ccb57018580ca
   merge-accounts: 5a9dc77b4d9857c8
   deleting-your-account: e6b8260c4c967f44
   time-zone: db59a4f06f495c8f
@@ -43,8 +43,6 @@ title_generated: 9db27d9770fa26f5
 
 כדי לפתוח את **הגדרות משתמש**, יש לבחור בשם בסרגל הצד ולאחר מכן לבחור באפשרות **עריכת פרופיל**. אם סרגל הצד סגור, יש לפתוח אותו באמצעות לחצן התפריט (**☰**).
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## עדכון הפרטים האישיים
@@ -57,15 +55,13 @@ title_generated: 9db27d9770fa26f5
 - **הצגה** — כמה שורות להצגה עצמית בפני שאר חברי הקבוצה.
 - **מיקום** — שימושי לקבוצות שחבריהן נמצאים במקומות שונים או עובדים מרחוק, כדי לציין את המיקום האישי.
 
-![](user_profile.png)
+![טופס עריכת הפרופיל המציג הגדרות שם, כתובת דוא"ל, שם משתמש, הצגה, מיקום, שפה ואזור זמן](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## העלאת תמונת פרופיל
 
 בעת יצירת חשבון Loomio, ראשי התיבות של השם מופיעים כתמונת ברירת המחדל של הפרופיל. כדי להעלות תמונה, יש לבחור בתמונה בדף הפרופיל.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -84,8 +80,6 @@ Loomio מזהה את שפת הדפדפן כברירת מחדל, וניתן גם 
 ## איפוס הסיסמה
 
 כדי לשנות את הסיסמה, יש לפתוח את **הגדרות משתמש** באמצעות בחירה בשם בסרגל הצד ולאחר מכן לבחור באפשרות **איפוס סיסמה**.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

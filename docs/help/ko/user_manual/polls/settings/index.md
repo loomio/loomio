@@ -2,56 +2,56 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
   who-can-vote: c9cb72fec8cea6aa
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
   save-as-template: 2ddaebfb13ea40e4
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
 generated:
   introduction: 40230917aeeefd26
   setting-up-a-proposal-or-poll: 538397b76c86383c
-  proposal-and-poll-templates: a4d99420ce3c6834
+  proposal-and-poll-templates: e3e0487c0415c778
   add-content: 3e0d36455c63dbc9
-  voting-options: 6037e19d0bb350e1
-  edit-voting-options: 2d5fce19d4f54cba
+  voting-options: 19b1331f4c61f584
+  edit-voting-options: 933da8269ec994b6
   opening-time: 66f12026e717a06b
   who-can-vote: 75793eb6a11c56cc
-  more-settings: 3e36ab749b794d60
+  more-settings: 7225763e04f2e022
   reminder: 1748ac8c32a84779
   anonymous-voting: ad6e1503eebd5d29
-  vote-reason: 1e2552fa3ff942a9
+  vote-reason: d50a2dc8ce4843b2
   hide-results: 0ae3f82c9046e707
   editing-settings-before-voting-opens: 8a07f5fc82dfc610
-  managing-polls: 3f91b4400f9a59a3
+  managing-polls: e833ae0f8357043b
   edit-poll: 20c310344f7ec048
   save-as-template: 5a82a931c6034906
-  notification-history: 23f97db766d04cc2
+  notification-history: db97ffe7d51d8fc2
   export-poll: a27e41b0b2a71421
-  print: '091914f0137c54af'
-  delete: 93f3bbe13536c908
+  print: bd93f151ed14ccb8
+  delete: 9068ed9cac50682f
   save-bookmark: 2846c446cfb6f934
 title: 설정
 title_source: 74a883a037bc227f
 title_generated: 115bced49291a6a0
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -70,8 +70,6 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 ### 제안 및 투표 템플릿
 
 사용할 제안 또는 투표 템플릿을 선택하세요.
-
-![](proposal_templates.png)
 
 ![제목과 상세 내용부터 투표 선택지, 기간, 투표 가능 대상, 접힌 추가 설정 패널까지 표시된 제안 양식](proposal_new.png)
 
@@ -98,8 +96,6 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 - 투표 선택지의 순서를 바꾸려면 드래그 핸들을 끌어 이동하세요.
 - 템플릿에서 사용자 지정 선택지를 허용하는 경우 **선택지 추가**를 선택하여 투표 선택지를 추가하세요.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### 투표 선택지 편집
@@ -111,7 +107,7 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 - **의미:** 이 선택지를 고르는 것이 어떤 의미인지 설명하는 문장입니다.
 - **이유 안내 질문:** 투표자가 선택한 이유를 설명하도록 하는 질문입니다.
 
-![](proposal_edit_option.png)
+![선택지 이름, 아이콘, 의미, 이유 안내 질문이 표시된 투표 선택지 편집 대화 상자](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 **추가 설정**을 열어 마감 알림, 익명 투표, 투표 이유, 결과 공개 여부, [정족수](/en/user_manual/polls/quorum/), [가중 투표](/en/user_manual/polls/weighted_voting/), **선택지를 무작위 순서로 표시**를 설정하세요. 선택지 순서를 무작위로 표시하는 기능은 순서에 따른 편향을 줄이기 위해 선택, 점수, 배분, 순위 투표에서 사용할 수 있습니다.
 
-![](settings_advanced.png)
+![마감 알림, 익명 투표, 투표 이유, 결과 공개 여부, 정족수, 가중 투표가 표시된 펼쳐진 추가 설정 패널](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +179,6 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 - **필수:** 모든 투표자가 이유를 반드시 작성해야 합니다.
 - **사용 안 함:** 투표 이유 입력란을 없앱니다.
 
-![](vote_reason_options.png)
-
 조건부 설정은 선택지 이름이 아니라 투표 아이콘을 기준으로 적용되므로 반대의 이름을 이의로 바꾸어도 그대로 적용됩니다. 이의 없음 템플릿의 기본값은 **반대 또는 거부 시 필수**이며, 합의 템플릿의 기본값은 **거부 시 필수**입니다. 다른 템플릿의 기본값은 **선택**입니다. 투표 작성자는 개별 투표에서 이 설정을 변경할 수 있습니다.
 
 **이유를 최대 500자로 제한:** 투표 이유를 간결하게 유지하도록 기본적으로 선택되어 있습니다. 더 긴 이유를 작성할 수 있게 하려면 선택 해제하세요.
@@ -210,7 +204,7 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 투표 오른쪽 아래에 있는 점 세 개 메뉴를 여세요.
 
-![](proposal_edit.png)
+![점 세 개 관리 메뉴가 열린 투표 카드](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 **알림 기록**에는 알림을 받은 사람과 각 알림의 읽음 여부가 표시됩니다.
 
-![](proposal_notification_history.png)
+![투표 알림을 받은 사람과 각 알림의 읽음 여부가 표시된 알림 기록 창](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 스레드의 점 세 개 메뉴를 열고 **인쇄**를 선택하면 토론과 해당 토론의 투표를 인쇄 가능한 HTML 형식으로 볼 수 있습니다. 이를 인쇄하거나 PDF로 저장해 게시하거나 보관할 수 있습니다.
 
-![](proposal_print.png#width-80)
+![토론과 투표 결과가 담긴 인쇄 가능한 HTML 보고서](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### 삭제
 
 투표를 영구적으로 삭제하려면 **삭제**를 선택하고 확인하세요. 삭제된 투표는 복원할 수 없습니다. 스레드에는 **삭제된 항목** 표시가 남습니다.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

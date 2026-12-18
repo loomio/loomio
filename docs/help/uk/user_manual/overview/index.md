@@ -1,24 +1,24 @@
 ---
 title: Початок роботи
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 804277040fede051
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: b0c0afe9353dcc90
   how-loomio-works: 892f451d861cba11
-  groups: 818be40dd366663d
-  discussions: 5a454cc8726c18c6
-  polls-and-proposals: 7644eaa90caa664d
+  groups: 195aa643a4497163
+  discussions: 295bdbbfe1efdc24
+  polls-and-proposals: 796414c5d7bae87d
   try-it-out: 85f12fb9118a0567
   how-people-use-loomio: 2131504d1c24c3c4
 title_source: 831d0f72d242b7d1
@@ -47,9 +47,9 @@ Loomio має три основні складові: групи, обговор
 
 ### Групи
 
-Група — це місце для спільної роботи організації, команди або спільноти. Її головна сторінка пояснює мету групи та містить посилання на її теми, опитування, учасників, файли, завдання, закладки та налаштування.
+Група — це місце для спільної роботи організації, команди або спільноти. Її головна сторінка пояснює мету групи та містить посилання на її теми, опитування, учасників, файли, чеклісти, закладки та налаштування.
 
-![](orientation_group.png)
+![Заголовок, опис та картки навігації групи All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Loomio має три основні складові: групи, обговор
 
 Обговорення об’єднують інформацію та розмову на певну тему. Люди можуть ділитися контекстом, залишати коментарі, писати відповіді, додавати реакції та використовувати опитування, щоб наблизити обговорення до висновку.
 
-![](orientation_discussion.png)
+![Обговорення «Winter Twilight Racing and On-Water Safety Protocol» із контекстом та коментарями](orientation_discussion.png)
 
 З часом обговорення формують доступний для пошуку запис інформації, яку розглянула ваша група, та рішень, які вона прийняла.
 
@@ -67,7 +67,7 @@ Loomio має три основні складові: групи, обговор
 
 Опитування допомагають групі з’ясувати вподобання, зібрати поради та прийняти рішення. Різні шаблони опитувань підтримують різні процеси. Пропозиція просить людей висловити своє ставлення до запропонованого плану дій і пояснити причину своєї відповіді.
 
-![](orientation_proposal.png)
+![Пропозиція щодо фінансування регати з деталями та варіантами голосування «Погоджуюся», «Утримуюся» та «Не погоджуюся»](orientation_proposal.png)
 
 Опитування можуть бути частиною обговорення або проводитися окремо в розділі **Опитування** на сторінці групи.
 

@@ -83,6 +83,15 @@ class MessageChannelServiceTest < ActiveSupport::TestCase
     assert_not_includes guest_user_ids, users(:non_guest_loud).id
   end
 
+  test "serialize_shared_models materializes records once instead of returning a lazy serializer" do
+    discussion = discussions(:discussion)
+    data = MessageChannelService.serialize_shared_models([discussion])
+
+    assert_kind_of Hash, data
+    assert_not_kind_of ActiveModel::ArraySerializer, data
+    assert_includes data.deep_stringify_keys.fetch("discussions").map { |row| row["id"] }, discussion.id
+  end
+
   test "direct topic models go only to guests, without user-specific fields" do
     discussion = discussions(:direct_discussion)
     publications = []
@@ -107,7 +116,7 @@ class MessageChannelServiceTest < ActiveSupport::TestCase
     discussion = discussions(:discussion)
 
     MessageChannelService.stub(:publish_serialized_records, ->(*, **) { flunk "published in the request" }) do
-      assert_enqueued_with(job: PublishTopicModelWorker, args: [ "Discussion", discussion.id ]) do
+      assert_enqueued_with(job: PublishTopicModelWorker, args: [ "Discussion", discussion.id, { exclude_types: [] } ]) do
         MessageChannelService.publish_topic_model(discussion)
       end
     end

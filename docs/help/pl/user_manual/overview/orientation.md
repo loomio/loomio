@@ -1,32 +1,32 @@
 ---
 sections:
   introduction: ecd0fe0598db0af5
-  group-page: b351d5f2c21b5300
-  tabs: 86954790e9ef59f7
-  all-groups: d71bbbd8a059f5db
-  sidebar: c6de16f7a7779148
-  user-settings: d6f843d0d3edbbd6
-  notifications: 76ef1d42418da2ee
+  group-page: 827b8f02bbbb4e12
+  tabs: 3e202c9986a049e9
+  all-groups: 580fda3e4cc7311d
+  sidebar: 97c851c192c54755
+  user-settings: 1c5fb03d2055db07
+  notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
   what-to-do-next: 2946260092e30e4e
 generated:
   introduction: 9403924cde2f3dc1
-  group-page: 04d1c7a4404962bc
-  tabs: 575370e21c58cfd2
-  all-groups: 4d497cf4b9466eb8
-  sidebar: dabc41c4adc068ee
-  user-settings: aa638c77c06ef444
-  notifications: 86d46c28458a4e41
+  group-page: 4819d450edeac50b
+  tabs: 37560add12f48e46
+  all-groups: 846f42bca52ad7f8
+  sidebar: 78e1b687e827122f
+  user-settings: 15eee180a824485d
+  notifications: 05aeaaa99b8fe5f7
   mobile-navigation: dd2e4e1d3f6e16e1
   what-to-do-next: 3c2b6ad9694ed57a
 title: Krótki przewodnik
 title_source: c41a33370cd580dd
 title_generated: 13b8c8373638039f
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -41,7 +41,7 @@ Ta strona przedstawia główne części Loomio i pokazuje, gdzie znaleźć swoje
 
 Strona główna twojej grupy zawiera opis grupy i linki do jej spraw.
 
-![](group_example.png)
+![Strona główna grupy All Hands Sailing Club z kartami nawigacyjnymi i listą wątków](group_example.png)
 
 <!-- translation-section: tabs -->
 
@@ -53,7 +53,7 @@ Karty nawigacyjne pod opisem grupy pokazują:
 - **Ankiety**: Otwarte i zamknięte ankiety w grupie, w tym te, które czekają na twój głos.
 - **Członkowie**: Członkowie grupy oraz skrót do zapraszania nowych członków.
 - **Pliki**: Pliki dołączone do dyskusji, komentarzy, propozycji i ankiet w całej grupie, dzięki czemu możesz znaleźć dokument bez pamiętania, gdzie został udostępniony.
-- **Zadania**: Otwarte i ukończone zadania w grupie, z filtrami według statusu, terminu, przypisanej osoby i tagów.
+- **Listy kontrolne**: Otwarte, ukończone i odrzucone pozycje list kontrolnych w odblokowanych wątkach w całej grupie, z filtrami według statusu, przypisanej osoby i tagów.
 - **Zakładki**: Dyskusje, komentarze, ankiety, głosy i konkluzje zapisane w twoich zakładkach w grupie.
 - **Ustawienia**: Zarządzanie grupą, opcje członkostwa, ustawienia powiadomień, integracje i eksport danych.
 
@@ -65,7 +65,7 @@ Na stronie [Wyszukiwanie treści](/en/user_manual/overview/finding-content) znaj
 
 Wybierz **Wszystkie grupy** na pasku bocznym, aby zobaczyć swoje sprawy we wszystkich grupach, do których należysz. Znajdziesz tu te same karty nawigacyjne co na stronie grupy: **Wątki** (w tym nieprzeczytane i bezpośrednie wątki), **Ankiety**, **Osoby** (katalog osób, z którymi należysz do wspólnych grup, z możliwością wyszukiwania i informacją, kto był ostatnio online), **Pliki**, **Zadania** i **Zakładki**.
 
-![](all_groups.png)
+![Panel Wszystkie grupy wyświetlający wątki w grupie All Hands Sailing Club i jej podgrupach](all_groups.png)
 
 <!-- translation-section: sidebar -->
 
@@ -73,7 +73,7 @@ Wybierz **Wszystkie grupy** na pasku bocznym, aby zobaczyć swoje sprawy we wszy
 
 Otwórz pasek boczny przyciskiem menu (**☰**) w lewym górnym rogu na komputerze lub na dolnym pasku nawigacyjnym na urządzeniu mobilnym.
 
-![](sidebar.png)
+![Lewy pasek boczny z listą: Wszystkie grupy, All Hands Sailing Club i jej podgrupy](sidebar.png)
 
 Używaj paska bocznego, aby przełączać się między widokiem **Wszystkie grupy**, swoimi grupami i podgrupami oraz tworzyć nowe grupy lub podgrupy. Gdy pasek boczny jest zamknięty, wybierz nazwę grupy (lub **Wszystkie grupy**) u góry strony, aby przełączyć grupę lub utworzyć nową. Na pasku bocznym znajdziesz też linki do podręcznika użytkownika i pomocy.
 
@@ -83,8 +83,6 @@ Używaj paska bocznego, aby przełączać się między widokiem **Wszystkie grup
 
 Wybierz swoje imię na pasku bocznym, aby otworzyć **Ustawienia użytkownika**.
 
-![](user_settings_sidebar.png)
-
 W ustawieniach użytkownika możesz edytować swój profil, zmieniać ustawienia powiadomień, wybierać motyw (jasny, ciemny lub zgodny z systemem), zarządzać hasłem, kluczami dostępu i dostępem do API, łączyć konta, wylogować się lub dezaktywować i usunąć swoje konto.
 
 <!-- translation-section: notifications -->
@@ -93,7 +91,7 @@ W ustawieniach użytkownika możesz edytować swój profil, zmieniać ustawienia
 
 Wybierz ikonę dzwonka w prawym górnym rogu na komputerze lub na dolnym pasku nawigacyjnym na urządzeniu mobilnym, aby otworzyć powiadomienia w aplikacji. Znacznik informuje o nieprzeczytanych powiadomieniach.
 
-![](../users/email_settings/in_app_notifications.png)
+![Rozwijane menu powiadomień w aplikacji z nową dyskusją, zaproszeniem do oddania głosu i wzmianką](../users/email_settings/in_app_notifications.png)
 
 Na stronie [Powiadomienia](/en/user_manual/users/email_settings) dowiesz się więcej o powiadomieniach w aplikacji, preferencjach dotyczących wiadomości e-mail i ustawieniach powiadomień dla grup i dyskusji.
 

@@ -10,8 +10,6 @@ Invite people to bring a discussion to their attention or give guests access to 
 
 Select **Invite people** in the thread's right sidebar to open **Manage thread members**.
 
-![Invite people in the thread sidebar](thread_invite_icon.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ## Choose an audience
@@ -33,9 +31,9 @@ Select your group's name to notify its members about the discussion. They alread
 
 Selecting another group invites its members to this discussion. Anyone who does not belong to the discussion's own group joins as a guest: they can read and participate in this thread without joining the group or seeing its other private discussions.
 
-For example, the **Bottle Trial Board** subgroup can invite its parent group, **Oatmilk Cooperative**, to discuss the bottle trial. Cooperative members outside the board join as guests for that thread only.
+For example, the **Committee** subgroup can invite its parent group, **All Hands Sailing Club**, to review the winter safety protocol. Club members outside the committee join as guests for that thread only.
 
-![The parent group Oatmilk Cooperative selected for an invitation to a Bottle Trial Board discussion, with the recipient count and a message asking everyone to review the plan](thread_invite_parent_group.png)
+![The parent group All Hands Sailing Club selected for an invitation to a Committee discussion, with the recipient count and invitation message](thread_invite_parent_group.png)
 
 ### Invite delegates
 
@@ -51,7 +49,7 @@ Select a connected chat room to post the invitation through its chatbot. Posting
 
 After choosing a group or channel, check the recipient count beneath the field. Select the group name to expand it into individual people, then select **×** beside anyone you want to leave out. This does not remove them from their group or take away access they already have.
 
-![The parent-group audience expanded into Samira Patel and Alex Morgan, with a remove control beside each name](thread_invite_expand.png)
+![The parent-group audience expanded into individual club members, with a remove control beside each name](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 

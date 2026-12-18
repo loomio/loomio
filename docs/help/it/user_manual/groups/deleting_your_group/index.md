@@ -1,15 +1,15 @@
 ---
 title: Eliminare il tuo gruppo
-source_revision: 95ce9afd64c99656f67e05a09fa9fc8a77af51d7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/deleting_your_group/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 4b1f2591fa0273ec
+  introduction: 5557d6d25a28ba7a
   group-data-is-permanently-deleted-after-90-days: 0e03cd613e5d1868
 generated:
-  introduction: c20cbc6a4c4afaa3
+  introduction: 54c339255171bbfe
   group-data-is-permanently-deleted-after-90-days: 1149526f8c89dfdd
 title_source: 9a0868f49f1262ea
 title_generated: 23b0500c07487f95
@@ -25,11 +25,9 @@ Prima di eliminare un gruppo, [esporta i dati del gruppo](/en/user_manual/groups
 
 Per eliminare un gruppo, apri **Configurazione** nella pagina del gruppo e seleziona **Rimuovi gruppo**.
 
-![Azione Rimuovi gruppo nella pagina di configurazione di Oatmilk Cooperative](group_delete_group.png)
-
 Inserisci l'identificativo del gruppo per confermare l'eliminazione.
 
-![Modulo di conferma che richiede l'identificativo di Oatmilk Cooperative](group_delete_group_confirm.png)
+![Modulo di conferma che richiede l'identificativo di All Hands Sailing Club](group_delete_group_confirm.png)
 
 Quando confermi l'eliminazione:
 

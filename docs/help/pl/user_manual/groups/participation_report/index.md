@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: 352e97cb4d52730c
+  introduction: f23f3a860104cc56
   what-s-in-the-report: c55fe790bc46bb74
-  actions-per-month: 7b8f0b28e93b6975
-  tag-usage: 90b3e06786295d42
+  actions-per-month: 915521c42cd46e48
+  tag-usage: 30b596cdc2aa0993
   actions-per-user: 1f87cb16f07860f6
   voting-record-per-user: 6a270f6625e9fd08
-  users-per-country: 581c1cb6f135bf8e
-  actions-per-country: 2c42f67705d53b72
+  users-per-country: 5e6e5007a1fbcf42
+  actions-per-country: 2d344af55cf3411d
 title: Sprawozdanie z udziału
 title_source: ee140bf2af2bcf29
 title_generated: 91c4a39915f7870e
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,8 +39,6 @@ Każdy członek grupy może przeglądać sprawozdanie, ale widzi tylko wyniki gr
 
 Aby otworzyć sprawozdanie, otwórz **Ustawienia** na stronie grupy i wybierz **Sprawozdanie z udziału**. W dowolnej tabeli sprawozdania wybierz nagłówek kolumny, aby posortować dane według tej kolumny.
 
-![Opcja Sprawozdanie z udziału na stronie ustawień grupy Oatmilk Cooperative](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## Co zawiera sprawozdanie
@@ -51,7 +49,7 @@ Aby otworzyć sprawozdanie, otwórz **Ustawienia** na stronie grupy i wybierz **
 
 Ten wykres pokazuje liczbę wątków, komentarzy, ankiet, głosów i reakcji w każdym wybranym przedziale czasu, dzięki czemu możesz dostrzec zmiany aktywności. Wybierz nazwę wskaźnika na wykresie, aby go ukryć lub pokazać.
 
-![Opcje sprawozdania z udziału, sumy i wykres aktywności grupy Oatmilk Cooperative](group_participation_report_graph.png)
+![Opcje sprawozdania z udziału, sumy i wykres aktywności grupy All Hands Sailing Club](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ Ten wykres pokazuje liczbę wątków, komentarzy, ankiet, głosów i reakcji w k
 
 Ten wykres pokazuje, jak często stosowano tagi w wybranym okresie, na przykład w ilu dyskusjach wykorzystano określony proces podejmowania decyzji lub szablon.
 
-![Użycie tagów Produkcja, Współpraca z kawiarniami i Działalność operacyjna w czasie](group_participation_report_tags.png)
+![Użycie tagów Regaty i finansowanie, Bezpieczeństwo i wyścigi oraz Flota klubowa w czasie](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ Włącz **Tylko dla delegatów**, aby sprawdzić udział obecnych delegatów w g
 
 Ta tabela pokazuje, ilu członków wybranych grup znajduje się w poszczególnych krajach, na podstawie ich aktualnych adresów IP.
 
-![Użytkownicy wybranych grup według krajów](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### Aktywność według krajów
 
 Ta tabela grupuje wątki, komentarze, ankiety, głosy i reakcje według kraju wykrytego dla każdego członka.
-
-![Aktywność pogrupowana według krajów](group_participation_report_actions_per_country.png)

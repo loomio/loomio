@@ -89,7 +89,13 @@ class Api::V1::SnorlaxBase < ActionController::Base
   end
 
   def respond_with_collection(records: records_to_serialize, scope: nil, serializer: serializer_class, root: serializer_root)
-    render json: records, scope: scope || default_scope(records), each_serializer: serializer, root: root, meta: response_meta(root)
+    render json: ActiveModel::ArraySerializer.new(
+      records,
+      scope: scope || default_scope(records),
+      each_serializer: serializer,
+      root: root,
+      meta: response_meta(root)
+    ).as_json
   end
 
   def response_meta(root)

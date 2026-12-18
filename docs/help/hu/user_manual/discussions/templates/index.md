@@ -1,16 +1,16 @@
 ---
 title: Beszélgetési sablonok
-source_revision: ed9bb14d3a2615f971328eaec7270d148ac67789
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-01'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 9b2b30212a057b4b
-  how-templates-are-used: 7d5681170fe9911e
-  choose-who-is-notified-by-default: e9fe4c939442f514
-  template-settings: ca90bf418e92f5b5
-  example-bottle-trial-review: 20009020c0b68fdf
+  how-templates-are-used: 6bcbcf7d83cecae7
+  choose-who-is-notified-by-default: 5eb3a1456e876bfd
+  template-settings: d703f649231a8ada
+  example-bottle-trial-review: 2c5feb4748205c7d
   create-a-template: 223eee427ebb52bb
   manage-the-template-list: 9a4957687be2b34d
   share-templates-between-groups: 2bff30bad2a0eb4a
@@ -20,10 +20,10 @@ sections:
   save-an-existing-discussion-as-a-template: f858067aab6e4b9b
 generated:
   introduction: 7e9723081f24e3e2
-  how-templates-are-used: 32def3a80f6ac655
-  choose-who-is-notified-by-default: 60956973a9d98035
-  template-settings: f26abb43c6dc5534
-  example-bottle-trial-review: 591cce7d11ee6789
+  how-templates-are-used: d785610586cd5e83
+  choose-who-is-notified-by-default: 1b0e12b9476d1584
+  template-settings: 94b155a460eeb067
+  example-bottle-trial-review: 2819b142b0ed0133
   create-a-template: 3c66eeee67cfb821
   manage-the-template-list: 59c330c041d44cc6
   share-templates-between-groups: cbf0ef07f239a2bd
@@ -55,7 +55,7 @@ A sablonok jól használhatók a csoportod ismétlődő folyamataihoz, például
 4. A sablon súgója útmutatóként megjelenik az űrlap tetején.
 5. A tag szerkeszti a címet, a leírást, a címkéket és a meghívottak listáját, majd kiválasztja a **Beszélgetés indítása** gombot.
 
-![](list.png)
+![A csoport beszélgetési sablonjainak listája, benne a Regatta-finanszírozási kérelem sablonnal](list.png)
 
 Egy sablon módosítása csak a módosítás után indított beszélgetésekre hat. A korábban abból indított beszélgetések megtartják a tartalmukat és a beállításaikat.
 
@@ -70,7 +70,7 @@ A **Meghív** beállítás határozza meg, hogy az új beszélgetés űrlapja al
 
 A Loomio beépített sablonjai, köztük az **Üres sablon**, a **Mindenki a csoportban** beállítást használják. Ha a csoportod nem szeretné, hogy minden új beszélgetésről minden tag értesítést kapjon, szerkeszd a csoport által használt sablonokat, és állítsd a **Meghív** mezőt az **Egyik sem** értékre.
 
-![](use.png)
+![A Regatta-finanszírozási kérelem sablon alapján előre kitöltött új beszélgetés űrlapja](use.png)
 
 A szerző a beszélgetés indítása előtt mindig módosíthatja a meghívottak listáját. Eltávolíthatja a csoportot, hogy senki se kapjon értesítést, vagy helyette hozzáadhat konkrét személyeket. Ez a beállítás csak az értesítésekre hat. A csoport tagjai bármelyik lehetőséget választod, továbbra is megtalálhatják és elolvashatják a beszélgetést a csoportban.
 
@@ -82,7 +82,7 @@ A csoport csak akkor kerül a meghívottak listájára, ha a szerző jogosult az
 
 A csoport adminjai a sablonlistában a sablon melletti műveleti menüből szerkeszthetik a sablont. Az űrlapon a következő beállítások találhatók:
 
-![](form.png)
+![A Regatta-finanszírozási kérelem beszélgetési sablonjának beállítási űrlapja](form.png)
 
 - **Sablon címe**: a sablonlistában megjelenő rövid név.
 - **Sablon alcíme**: egy sor, amely elmagyarázza, mikor érdemes használni a sablont.
@@ -102,9 +102,9 @@ Csak akkor használj alapértelmezett címet, ha az minden alkalommal pontos mar
 
 <!-- translation-section: example-bottle-trial-review -->
 
-## Példa: a palack-visszaváltási próba értékelése
+## Példa: regatta-finanszírozási kérelem
 
-Az Oatmilk Cooperative minden ciklus után értékeli a visszaváltható palackok próbaüzemét. A sablon címe „A palack-visszaváltási próba értékelése”, és alapértelmezett címet is megad. Hozzáadja a „Palack-visszaváltási próba” címkét. A leírás arra kéri a tagokat, hogy olvassák el a heti jelentést, és vegyék figyelembe a visszaváltási arányokat, a mosási nyilvántartásokat, a kávézók visszajelzéseit és a szállítási költségeket. Először hangulatfelmérést, majd Beleegyezés típusú szavazást javasol.
+Az All Hands Sailing Club egységes sablont használ minden alkalommal, amikor egy flotta regatta-finanszírozást kér. A sablon címe „Regatta-finanszírozási kérelem”, és alapértelmezett címet is megad. Hozzáadja a „Regatta és finanszírozás” címkét. A leírás tartalmaz egy költségvetési összefoglaló táblázatot, és a szavazás előtt kéri a pénztárostól a tartalékok ellenőrzését. Először hangulatfelmérést, majd Beleegyezés típusú szavazást javasol.
 
 Ez azért működik sablonként, mert a cél és az értékelés alapjául szolgáló adatok köre minden ciklusban ugyanaz. Csak a megfigyelések és a döntések változnak.
 

@@ -1,18 +1,18 @@
 ---
 title: Je account verwijderen
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: b69fb514fd196dd7
   what-does-delete-account-mean: d1dbd909dcf29442
-  to-delete-your-account-entirely: 8aba942cfc42fc34
+  to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: fc03780a37bfa0db
   what-does-delete-account-mean: 933daf5554ffecb0
-  to-delete-your-account-entirely: 663b32be4c9b2c6f
+  to-delete-your-account-entirely: 6fb91a904bf6c9c8
 title_source: 26a117d6f45e95e8
 title_generated: 745ab933a786e5d5
 ---
@@ -44,13 +44,10 @@ Meer informatie over hoe Loomio met je gegevens omgaat, vind je in ons [privacyb
 
 1. Meld je aan bij Loomio.
 2. Selecteer je naam in de zijbalk om **Gebruikersinstellingen** te openen. Als de zijbalk gesloten is, open je die met de menuknop (**☰**).
-
-![](profile_edit.png#width-50)
-
 3. Selecteer onder **Deactiveren of verwijderen** de optie **Verwijder account**.
 
-![](delete_user.png)
+![De pagina Gebruikersinstellingen met Verwijder account gemarkeerd onder Deactiveren of verwijderen](delete_user.png)
 
 4. Bevestig dat je je account definitief wilt verwijderen.
 
-![](permanently_delete_account.png#width-80)
+![Het bevestigingsvenster voor het definitief verwijderen van een Loomio-account](permanently_delete_account.png#width-80)

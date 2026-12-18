@@ -1,10 +1,10 @@
 ---
 title: Предложения и опросы
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -12,14 +12,14 @@ sections:
   polls: e07a1ab918bfc5c6
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
-  in-a-discussion: d57d23917bab162a
-  without-a-discussion: 5a89d96c028938d1
+  in-a-discussion: 2514958695a2dbb7
+  without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
   1-create-it: 865fde10233c86d2
   2-voting-opens: b8c98af780ab966d
   3-people-vote: 8f224464c2e287c7
   4-it-closes: c4df2e641d735e60
-  5-share-an-outcome: db206b84a8dcaf2c
+  5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 79d4e6a9c1ed305b
   find-the-right-help: e717895bacfa4bf1
@@ -27,14 +27,14 @@ generated:
   polls: 0201a17df6acf848
   start-a-proposal-or-poll: c4b7325afac45bf8
   choose-whether-to-use-a-discussion: f550398c53e3e771
-  in-a-discussion: 0f74923d694edc50
-  without-a-discussion: '009d8b3fca7744d2'
+  in-a-discussion: 59f124352119bfdd
+  without-a-discussion: 70502d3234648240
   what-happens-next: 5c83abfaf7fa29b4
   1-create-it: 5faa0bf81eb9fa66
   2-voting-opens: 8dae66d3902c228a
   3-people-vote: 9a4b03c88265e0e6
   4-it-closes: add5d225fb52eb6f
-  5-share-an-outcome: e3b7af60cd24a803
+  5-share-an-outcome: 3ed31a1e0ca70213
 title_source: d45b4ba3cb7a27cb
 title_generated: b80340baf18daea4
 ---
@@ -106,7 +106,7 @@ title_generated: b80340baf18daea4
 
 Откройте обсуждение, прокрутите страницу до поля ответа, выберите **Начать голосование** и выберите шаблон.
 
-![](process_run.png)
+![Панель «Начать голосование» внутри обсуждения с шаблонами предложений и опросов](process_run.png)
 
 <!-- translation-section: without-a-discussion -->
 
@@ -114,7 +114,7 @@ title_generated: b80340baf18daea4
 
 Откройте вкладку **Опросы** на странице группы, выберите **Новый опрос** и выберите шаблон.
 
-![](standalone_poll.png)
+![Вкладка «Опросы» группы All Hands Sailing Club с выделенной кнопкой «Новый опрос»](standalone_poll.png)
 
 Если вы одновременно создаёте обсуждение и опрос только для проведения голосования, избегайте двойных уведомлений. Начните обсуждение без уведомления участников и используйте приглашение в опрос или проведите опрос без обсуждения.
 
@@ -156,12 +156,8 @@ title_generated: b80340baf18daea4
 
 ### 5. Поделитесь выводом
 
-Когда опрос закрывается, Loomio просит администраторов ветки поделиться выводом.
-
-![Запрос на ввод вывода после закрытия предложения](outcome_prompt.png)
-
-Вывод описывает, какое решение принято и что произойдёт дальше. Он отображается над результатами, поэтому люди читают его первым. При публикации вывода вы можете уведомить людей. Они получат письмо с результатами и выводом.
+Когда опрос закрывается, Loomio просит администраторов ветки поделиться выводом. Вывод описывает, какое решение принято и что произойдёт дальше. Он отображается над результатами, поэтому люди читают его первым. При публикации вывода вы можете уведомить людей. Они получат письмо с результатами и выводом.
 
 Вы также можете указать дату в поле **Дата рассмотрения**. В этот день Loomio напомнит вам пересмотреть решение.
 
-![Опубликованный вывод с датой рассмотрения](outcome_published.png)
+![Опубликованный вывод для Winter Safety and Racing Protocol с датой рассмотрения](outcome_published.png)

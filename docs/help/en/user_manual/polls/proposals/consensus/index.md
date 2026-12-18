@@ -16,9 +16,9 @@ Consensus usually requires discussion and proposal development before voting. De
 
 <!-- translation-section: example-adopt-a-bottle-return-standard -->
 
-## Example: adopt a bottle return standard
+## Example: adopt a club safeguarding policy
 
-Oatmilk Cooperative has developed a standard covering deposits, collection, washing, food-safety records, and reporting. Because every team will use it, the cooperative seeks consensus before adopting it.
+All Hands Sailing Club has drafted a Code of Conduct and Youth Safeguarding Policy covering coaches, race officers, skippers, and parents. Because every member is bound by it, the club seeks consensus before adopting it.
 
 <!-- translation-section: set-up-the-proposal -->
 
@@ -26,15 +26,13 @@ Oatmilk Cooperative has developed a standard covering deposits, collection, wash
 
 State the complete agreement being considered and link to supporting information. Explain each response, particularly the distinction between disagreeing and blocking. Allow enough time for questions and amendments.
 
-![](form.png)
-
 <!-- translation-section: vote -->
 
 ## Vote
 
 Participants choose the response that matches their position and explain the interests or concerns behind it. A block reason should identify why adopting the proposal would violate a fundamental need or agreed principle.
 
-![](../proposal_consensus_voting.png)
+![Consensus voting form for adopting the All Hands Code of Conduct and Youth Safeguarding Policy](../proposal_consensus_voting.png)
 
 <!-- translation-section: read-the-results -->
 
@@ -42,12 +40,10 @@ Participants choose the response that matches their position and explain the int
 
 The chart shows the balance of responses. Review every disagreement and block reason; consensus is a process of resolving concerns, not only counting agreement votes.
 
-![](../proposal_consensus_results.png)
+![Consensus results showing support and a constructive disagreement requesting an independent safeguarding contact](../proposal_consensus_results.png)
 
 <!-- translation-section: share-an-outcome -->
 
 ## Share an outcome
 
 When the proposal closes, share an outcome. If the group reached agreement, record the final agreement and who is responsible. Otherwise, record what will be revised and when the group will return to the proposal. See [Share an outcome](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome) for how outcomes work.
-
-![An outcome saying consensus was not reached and the standard will be revised](outcome.png)

@@ -1,18 +1,18 @@
 ---
 title: Discusiones
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: 5823239d7398ac58
+  introduction: bf8f890b7db8bd65
   common-uses: 17c65c30248b9df9
   boards-and-governance: ff9e85a1c9ca0eb3
   member-participation: dc1ae6c46c6aa38a
@@ -36,7 +36,7 @@ Puedes usar las discusiones para todo tipo de actividades, desde compartir noved
 
 A medida que las personas comentan y votan, el hilo va creando un registro de momentos clave a los que puedes acceder en cualquier momento. Para empezar, consulta [Inicia una discusión](/en/user_manual/discussions/starting_a_discussion/) y [Uso de los hilos](/en/user_manual/discussions/using_discussions/).
 
-![La discusión «Botellas retornables para clientes de la cafetería», con un comentario y una propuesta](discussion-example.png)
+![La discusión «Regatas crepusculares de invierno y protocolo de seguridad en el agua», con un comentario y una propuesta](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

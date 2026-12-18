@@ -1,23 +1,23 @@
 ---
 title: Aloita keskustelu
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: c5b9b07369869d1a
-  new-discussion: c7a9866c8e2c3aee
+  new-discussion: 1be988e3b71140c6
   group: b130915850624908
-  invite-and-notify: b0d88eb035263e60
+  invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
   context: fdbdd9f406e00e29
 generated:
   introduction: b8fb27d03edaf932
-  new-discussion: 5ec4d613de2879c8
+  new-discussion: 979c4b64f4f5c95f
   group: 9ff9a97de4fb46be
-  invite-and-notify: 0dc58d9941898fc1
+  invite-and-notify: 7325fc5bce7792d4
   tags: dadc00066d74d490
   title: d308072886f007eb
   context: 28db3492c7308904
@@ -41,9 +41,9 @@ Valitse **Uusi ketju** ryhmäsi sivulla tai minkä tahansa alaryhmän sivulla.
 
 Loomio näyttää ryhmäsi [keskustelumallit](/en/user_manual/discussions/templates/). Avaa keskustelulomake valitsemalla malli tai **Tyhjä malli**.
 
-![Uusi ketju -painike Oatmilk Cooperative -ryhmän sivulla](new-discussion-button.png)
+![Uusi ketju -painike All Hands Sailing Club -ryhmän sivulla](new-discussion-button.png)
 
-![Keskustelun aloituslomake palautettavien pullojen kokeilun suunnitteluun](new-discussion-example.png)
+![Keskustelun aloituslomake Spring Regatta -tapahtuman vapaaehtoisvuorojen ja turvallisuussuunnitelman suunnitteluun](new-discussion-example.png)
 
 <!-- translation-section: group -->
 
@@ -62,17 +62,9 @@ Tarkista, että oikea ryhmä tai alaryhmä on valittuna. Kaikki ryhmän jäsenet
 
 Ryhmän jäsenet voivat nähdä ryhmänsä keskustelun, vaikka et ilmoittaisi siitä heille. Kun lisäät ryhmän jäsenen **Kutsu**-kenttään, hän saa ilmoituksen Loomiossa ja sähköpostitse.
 
-Valitse ryhmä ilmoittaaksesi kaikille sen jäsenille tai avaa ryhmän jäsenluettelo valitaksesi yksittäisiä jäseniä. Valitse nimen vieressä oleva **×**, jos haluat jättää henkilön pois ilmoituksen vastaanottajista.
+Valitse ryhmä ilmoittaaksesi kaikille sen jäsenille tai avaa ryhmän jäsenluettelo valitaksesi yksittäisiä jäseniä. Valitse nimen vieressä oleva **×**, jos haluat jättää henkilön pois ilmoituksen vastaanottajista. Voit myös kirjoittaa jäsenen nimen valitaksesi hänet tai syöttää sähköpostiosoitteen kutsuaksesi vieraan. Vieras voi nähdä tämän ketjun ja osallistua siihen, mutta hän ei näe ryhmän muita yksityisiä keskusteluja ilman kutsua.
 
-![Kutsu-kenttä avattuna näyttämään yksittäiset vastaanottajat](../notifying_people/thread_notification.png)
-
-Aloita jäsenen nimen kirjoittaminen ja valitse hänet luettelosta.
-
-![Samira Patelin hakeminen Kutsu-kentässä](../notifying_people/thread_notify_user.png)
-
-Kutsu vieras kirjoittamalla sähköpostiosoite. Vieras voi nähdä tämän ketjun ja osallistua siihen, mutta hän ei näe ryhmän muita yksityisiä keskusteluja ilman kutsua.
-
-![Vieraan sähköpostiosoitteen lisääminen Kutsu-kenttään](../notifying_people/thread_notify_email.png)
+![Kutsu-kenttä avattuna yksittäisiksi seuran jäseniksi, samalla kun kirjoitetaan ulkopuolisen vieraan sähköpostiosoitetta](../notifying_people/thread_notification.png)
 
 Voit myös aloittaa keskustelun ilmoittamatta siitä kenellekään. Ryhmän jäsenet voivat silti löytää sen Loomiosta ja nähdä sen sähköpostikoosteessaan ilmoitusasetustensa mukaan.
 

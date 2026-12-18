@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: e2086a56a4c92946
-  start-the-merge: 9932895c31ff5181
+  start-the-merge: c1b1af7589b0e167
   verify-the-account-you-want-to-keep: 145512a1caafaa25
   what-happens-after-the-merge: 5f078a468ece9299
 title: Apvienot kontus
 title_source: 3f284252b3814ab3
 title_generated: 9141edbf59fca55c
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -42,9 +42,6 @@ Tev nepieciešama piekļuve abiem kontiem un saglabājamā konta e-pasta adresei
 1. Pieraksties **dzēšamajā kontā**.
 2. Atver sānjoslu un izvēlies savu vārdu, lai atvērtu sadaļu **Lietotāja iestatījumi**.
 3. Izvēlies **Apvienot kontus**.
-
-![Profila darbības ar izceltu pogu Apvienot kontus](merge_accounts_profile.png)
-
 4. Ievadi **paturamā konta** e-pasta adresi un izvēlies **Nosūtīt apstiprinājuma e-pastu**. Privātuma nolūkos Loomio vienmēr parāda to pašu apstiprinājumu un izraksta tevi. Ja kāds konts izmanto šo adresi, Loomio uz to nosūta apstiprinājuma e-pastu.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

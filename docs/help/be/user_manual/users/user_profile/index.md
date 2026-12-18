@@ -1,28 +1,28 @@
 ---
 title: Ваш профіль
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/user_profile/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcd4a1a9562ff09
-  edit-profile: '028c3e169e3a6df9'
-  update-your-personal-info: ec7518700b147003
-  uploading-a-profile-photo: 3863b5f9ce903f3a
+  edit-profile: 211ca3808aeb9405
+  update-your-personal-info: e5e750dcddfd59cf
+  uploading-a-profile-photo: '09be199046db243a'
   language-settings: 1e2f9a34e8f367fe
-  resetting-your-password: 52146cb35e9707c0
+  resetting-your-password: 0e47eb0e6aa7f551
   merge-accounts: 67bf7312306a67a8
   deleting-your-account: d943ed0aada0d074
   time-zone: 688f390d3d9e7504
   passkeys: 0bcb64ae3f64b36b
 generated:
   introduction: 9137e1a6c629d0f8
-  edit-profile: c5afa02d0a773002
-  update-your-personal-info: 80874ed0cdddc24b
-  uploading-a-profile-photo: 65ffa1aa6a71473e
+  edit-profile: 061f12a98dd0d103
+  update-your-personal-info: 276a007507c4d0fb
+  uploading-a-profile-photo: 45c4174450bd4091
   language-settings: 756892c641c7ee44
-  resetting-your-password: d71166b98fa68e2b
+  resetting-your-password: 6dfb76a760aa7f21
   merge-accounts: 5e29a40230d5726f
   deleting-your-account: fbb47f2e5bd5b1fe
   time-zone: 0d26a213b363c496
@@ -43,8 +43,6 @@ title_generated: c5e37ca5d5d3c4fd
 
 Выберыце сваё імя на бакавой панэлі, каб адкрыць **Налады карыстальніка**, затым выберыце **Рэдагаваць профіль**. Калі бакавая панэль схаваная, адкрыйце яе з дапамогай кнопкі меню (**☰**).
 
-![](edit_profile.png)
-
 <!-- translation-section: update-your-personal-info -->
 
 ## Абнаўленне асабістых звестак
@@ -57,15 +55,13 @@ title_generated: c5e37ca5d5d3c4fd
 - **Уводзіны** — некалькі радкоў, каб расказаць іншым удзельнікам вашай групы пра сябе.
 - **Месцазнаходжанне** — дапамагае ўдзельнікам размеркаваных груп або груп, якія працуюць дыстанцыйна, ведаць, дзе вы знаходзіцеся.
 
-![](user_profile.png)
+![Форма рэдагавання профілю з наладамі імя, адраса электроннай пошты, імя карыстальніка, уводзін, месцазнаходжання, мовы і гадзіннага пояса](user_profile.png)
 
 <!-- translation-section: uploading-a-profile-photo -->
 
 ## Загрузка фота профілю
 
 Калі вы ствараеце ўліковы запіс Loomio, стандартнай выявай вашага профілю становяцца вашы ініцыялы. Каб загрузіць фота, націсніце на сваю выяву на старонцы профілю.
-
-![](profile_photo.png)
 
 <!-- translation-section: language-settings -->
 
@@ -84,8 +80,6 @@ Loomio па змаўчанні вызначае мову вашага браўз
 ## Скід пароля
 
 Каб змяніць пароль, адкрыйце **Налады карыстальніка**, выбраўшы сваё імя на бакавой панэлі, затым выберыце **Скінуць пароль**.
-
-![](reset_password.png#width-90)
 
 <!-- translation-section: passkeys -->
 

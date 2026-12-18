@@ -2,27 +2,27 @@
 sections:
   introduction: 2d2ee7470b7af3e9
   when-to-use-score: c77f6021d2718aee
-  example-score-possible-trial-locations: 3c9438177a822198
-  set-up-the-poll: 7f31a87784ef45a1
-  vote: 7d71803e67a4da5f
-  read-the-results: 6c6967f4469924b0
-  share-an-outcome: 37bfe6ea8e84da54
+  example-score-possible-trial-locations: 8f31d3fe88f9a7c9
+  set-up-the-poll: 8f118328fb4ff15c
+  vote: 49bfd579dac63a42
+  read-the-results: 887d7fa32c0d99d3
+  share-an-outcome: 68aa5006bdc12a03
 generated:
   introduction: 0fb03e8ba8febe27
   when-to-use-score: d9d5ed43217e4894
-  example-score-possible-trial-locations: 3ec625ec3fd1eba7
-  set-up-the-poll: e694f1ff76488aa7
-  vote: 38c71fcfadc82191
-  read-the-results: 95ea58ed4aa784f8
-  share-an-outcome: cd719aeda3e97b3e
+  example-score-possible-trial-locations: 305d05f87b3db1f9
+  set-up-the-poll: 6f8bc5457dfb22d8
+  vote: 00f4db436bcf78b5
+  read-the-results: d0a199f56881e1f6
+  share-an-outcome: 5e271407b17181a5
 title: Įvertinimas
 title_source: 38e5a46cbc5ad328
 title_generated: cf5e68f37ad002e8
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,17 +47,17 @@ Apibrėžk, ką reiškia skalės apačia ir viršus, kad visi skaičius suprast�
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
-## Pavyzdys: galimų bandomųjų vietų įvertinimas
+## Pavyzdys: regatos vietų įvertinimas
 
-Avižų pieno kooperatyvas renkasi vietas grąžinamų butelių bandymui. Jis prašo narių įvertinti keturias vietas nuo 0 (**netinkama**) iki 10 (**ideali**), atsižvelgiant į klientų prieinamumą, darbuotojų pajėgumus, sandėliavimą ir surinkimo transportą.
+„All Hands“ buriavimo klubas renkasi pavasario tarpklubinės regatos vietą. Jis prašo narių įvertinti keturias vietas nuo 0 (**netinkama**) iki 10 (**ideali**), atsižvelgiant į apsaugą nuo vėjo, laivų nuleidimo rampos pralaidumą, priekabų statymą ir žiūrovų prieigą.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Sukurk apklausą
 
-Suformuluok vieną klausimą, kuris vienodai tinka kiekvienai parinkčiai. Pridėk vertinamus punktus, nustatyk **Minimalus įvertinimas** ir **Maksimalus įvertinimas**, ir aprašyme paaiškink skalės kraštutines reikšmes. Gali pridėti parinkties reikšmę, kad patikslintum kiekvieno punkto apimtį.
+Suformuluok vieną klausimą, kuris vienodai tinka kiekvienai parinkčiai. Pridėk vertinamus punktus, nustatyk **Mažiausias balas** ir **Didžiausias balas**, ir aprašyme paaiškink skalės kraštutines reikšmes. Gali pridėti parinkties reikšmę, kad patikslintum kiekvieno punkto apimtį.
 
-![](form.png)
+![Vertinimo apklausos forma su keturiomis vietomis ir mažiausio bei didžiausio balo intervalu](form.png)
 
 Pasirink skalę, kurią dalyviai galės taikyti nuosekliai. 0–5 skalė yra greita naudoti; 0–10 skalė leidžia tiksliau atskirti vertinimus. Naudok trumpiausią tavo klausimui tinkamą skalę – platesnis intervalas ne visada duoda geresnius rezultatus.
 
@@ -67,9 +67,9 @@ Gali naudoti anoniminį balsavimą arba rodyti parinktis atsitiktine tvarka, kad
 
 ## Balsuok
 
-Dalyviai slankikliu įvertina kiekvieną parinktį. Šiame pavyzdyje balsuotojas Centrinės stoties kavinei skiria 8, Paupio turgui – 6, Universiteto maisto erdvei – 7, o Uosto biurams – 5.
+Dalyviai slankikliu įvertina kiekvieną parinktį. Šiame pavyzdyje balsuotojas parinkčiai **Vidinė užuovėjos įlanka** skiria 9, **Išorinio uosto trasa** – 7, **Rytinio kyšulio prieplauka** – 8, o **Pietinės įlankėlės paplūdimys** – 5.
 
-![](voting.png)
+![Keturių regatos vietų vertinimas slankikliais ir balso priežasties pridėjimas](voting.png)
 
 Balso priežastis paaiškina, kaip balsuotojas naudojo skalę. Tai padeda grupei suprasti, ar žemas įvertinimas rodo tikrą susirūpinimą, ar informacijos trūkumą.
 
@@ -80,19 +80,17 @@ Balso priežastis paaiškina, kaip balsuotojas naudojo skalę. Tai padeda grupei
 Kiekvienai parinkčiai rezultatai rodo:
 
 - **Taškai**: visų įvertinimų suma;
-- **Vidurkis**: vidutinis įvertinimas; ir
+- **Vidutinė reikšmė**: vidutinis įvertinimas; ir
 - **Balsuotojai**: kiek žmonių įvertino parinktį.
 
-![](results.png)
+![Vertinimo apklausos rezultatai, kuriuose rodoma taškų suma, vidutinė reikšmė ir balsuotojų skaičius kiekvienai vietai](results.png)
 
-Šiame pavyzdyje **Centrinės stoties kavinė** turi didžiausią vidurkį – 7,5. **Uosto biurai** turi mažiausią vidurkį – 5,25, o Paupio turgus ir Universiteto maisto erdvė dalijasi lygiosiomis po 7. Balsavo keturi iš penkių pakviestų žmonių, tad dar trūksta vieno atsakymo.
+Šiame pavyzdyje **Vidinė užuovėjos įlanka** turi didžiausią vidutinę reikšmę – 8,5, po jos seka **Išorinio uosto trasa** su 7,5 ir **Rytinio kyšulio prieplauka** su 7, o **Pietinės įlankėlės paplūdimys** turi mažiausią vidutinę reikšmę – 5,25.
 
-Lygink vidurkius tik tada, kai parinktys turi panašų balsuotojų skaičių. Prieš vertinant nedidelį skirtumą kaip reikšmingą, perskaityk balsų priežastis.
+Lygink vidutines reikšmes tik tada, kai parinktys turi panašų balsuotojų skaičių. Prieš vertinant nedidelį skirtumą kaip reikšmingą, perskaityk balsų priežastis.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Pasidalyk išvada
 
 Kai apklausa uždaroma, pasidalyk išvada. Nurodyk, kokie veiksmai seks po šių įvertinimų ir kaip sprendžiamos lygiosios. Žr. [Pasidalyk išvada](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), kad sužinotum, kaip veikia išvados.
-
-![Išvada, kuria pasirenkama didžiausią vidutinį įvertinimą gavusi vieta](outcome.png)

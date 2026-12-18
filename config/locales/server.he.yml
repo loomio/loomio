@@ -438,14 +438,6 @@ he:
     reset_email_timeframe: עשויות לחלוף עד 5 דקות עד שהאימייל יגיע. אם הוא לא מופיע, בדוק את תיקיית הספאם שלך.
     length_restriction: על הסיסמאות להיות באורך של לפחות 8 תווים.
     forbidden_passwords: סיסמאות נפוצות כגון "סיסמה" אסורות לשמור על בטיחות חשבונך.
-  task_mailer:
-    task_due_reminder:
-      subject: 'תזכורת למשימה: %{name}'
-      greeting: 'היי %{name}, המשימה הבאה היא %{due}:'
-      view_task: הצג ב-%{site_name}
-      update_or_comment: אם כבר השלמת משימה זו, אנא סמן אותה. אם זה לא הושלם, אנא שתף עדכון התקדמות.
-      due_today: היום
-      due_in_count_days: בעוד %{count} ימים
   group_mailer:
     resend: 'תזכורת: %{member} ממתין שתצטרף %{group_name}'
     destroy_warning:

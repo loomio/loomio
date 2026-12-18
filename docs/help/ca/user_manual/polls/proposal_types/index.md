@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 8e01755e8f3fb14f
+  introduction: f09f705860b7a225
   simple-poll: 6ade18c4042a9ce5
   score-poll: 0ff1b5a4fb6f8d36
   dot-vote: 25b1f6d9fba7b5de
@@ -8,7 +8,7 @@ sections:
   time-poll: 2d3a0a815016193b
   stv-election: e8407157d29424e4
 generated:
-  introduction: e9f4e07f1e03f226
+  introduction: fea6c678eb980402
   simple-poll: bc8393636e75070e
   score-poll: bcabac1350572f85
   dot-vote: 78c13786b591d9df
@@ -18,11 +18,11 @@ generated:
 title: Enquestes
 title_source: 996729458535904a
 title_generated: e9749712ca30cb02
-source_revision: 7edb48e5c899d65bfa65608b8a3e10d571603648
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-14'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -30,6 +30,8 @@ translated:
 # Enquestes
 
 Les enquestes recullen seleccions, puntuacions, repartiments de punts, ordres de preferència, disponibilitat o paperetes electorals. Tria un mètode de votació segons el que els participants necessiten expressar i com tens previst utilitzar el resultat. Utilitza una [proposta](/en/user_manual/polls/proposals/) quan calgui que les persones responguin a una afirmació o a una línia d'acció.
+
+![La pestanya Enquestes del selector de plantilles que mostra Tria, Puntua, Reparteix, Ordena, Enquesta d'horari, Esdeveniment i Eleccions STV](poll_templates_list.png)
 
 | Què vols fer | Mètode | Com funciona el resultat |
 | --- | --- | --- |

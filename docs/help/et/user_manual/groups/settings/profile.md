@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: 3d7d4c94aaa6668c
+  introduction: d39a10c102b7fca7
   description: a293c4520f258cfe
   cover-image-and-logo: 6e3a495975564bb7
   name: 5a7e4d5a5e7a4f34
@@ -14,18 +14,18 @@ generated:
 title: Grupi profiil
 title_source: 4932e030e9b908fe
 title_generated: 51412442f42716b3
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
 # Grupi profiil
 
-Profiili vahekaart määrab, kuidas sinu gruppi tuvastatakse ja tutvustatakse. Ava grupi lehel **Seaded**, vali **Muuda grupi seadeid** ja seejärel **Profiil**.
+Profiili leht määrab, kuidas sinu gruppi tuvastatakse ja tutvustatakse. Ava grupi lehel **Seaded** ja vali **Profiil**.
 
 ![Grupi profiili seaded](group_profile.png)
 

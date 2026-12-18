@@ -1,42 +1,40 @@
 ---
 title: Керування виборцями
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: 0ac01d3b1a5f07f1
-  invite-people-to-vote-in-a-poll: 5be6d2af85f74aec
+  invite-people-to-vote-in-a-poll: d8cb84277a7155ff
   invite-guests-or-experts: ea293850e798872f
   engage-people-while-a-poll-is-running: 5432fe0fd5c5089e
   add-voters-to-the-poll: b64d1ed306e2f64a
   remove-people-from-the-poll: 3c340066cf6093ba
   remind-people-to-vote: 2baf26bf26b801f4
-  view-notification-history: 8a6a86b2382a04a2
+  view-notification-history: b803d0826377c70d
   close-early: d7ee3f39a846407e
   reopen: 84279b73ea777efc
-  choose-an-audience: 556b4394b6c963d7
-  check-your-recipients: 69a56cd53d801d1c
+  choose-an-audience: dcff9caf1eba17ce
+  check-your-recipients: 06f58a9d565e7628
   send-the-invitations: f4d66b0e6603639e
 title_source: 10858faa0464257e
 title_generated: b28e6abe15464101
-needs_review:
-  choose-an-audience: use "Вибір" instead of "Виберіть" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -52,15 +50,13 @@ needs_review:
 
 ## Запросіть людей проголосувати
 
-Після початку опитування з налаштуванням **Тільки вибрані люди** автоматично відкриється вікно **Керування виборцями**. ви також можете відкрити його, вибравши **Керування виборцями** в опитуванні.
-
-![Кнопка «Керування виборцями» в нижній частині опитування](proposal_after_start.png)
+Після початку опитування з налаштуванням **Тільки вибрані люди** автоматично відкриється вікно **Керування виборцями**. Ви також можете відкрити його, вибравши **Керування виборцями** в опитуванні.
 
 <!-- translation-section: choose-an-audience -->
 
 ### Вибір аудиторії
 
-Виберіть порожнє поле **Знайти або запросити виборців**, щоб побачити пропозиції. Вони відображаються в такому порядку:
+Оберіть порожнє поле **Знайти або запросити виборців**, щоб побачити пропозиції. Вони відображаються в такому порядку:
 
 - ваша група
 - **Делегати** вашої групи, якщо у вашій групі є [делеговані виборці](/en/user_manual/groups/delegated_voters)
@@ -74,15 +70,13 @@ needs_review:
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Виберіть аудиторію, щоб запросити цих людей разом. Наприклад, вибір **Oatmilk Cooperative** додає до запрошення всіх учасників цієї групи. Ви також можете вибрати підключений чат, щоб опублікувати там запрошення — публікація в чаті не додає його учасників як виборців.
+Оберіть аудиторію, щоб запросити цих людей разом. Наприклад, вибір **All Hands Sailing Club** додає до запрошення всіх учасників цієї групи. Ви також можете обрати підключений чат, щоб опублікувати там запрошення — публікація в чаті не додає його учасників як виборців.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Перевірте, кого включено
 
 Після вибору аудиторії в полі відображаються її назва й кількість включених людей. Перевірте цю кількість перед надсиланням запрошення.
-
-![Вибрана група Oatmilk Cooperative з кількістю одержувачів під полем](proposal_invite_members.png)
 
 Виберіть назву аудиторії, щоб розгорнути список окремих людей. Потім ви можете вибрати **×** біля людини, щоб не включати її до цього запрошення. Це не видаляє її з групи.
 
@@ -144,7 +138,7 @@ needs_review:
 
 Відкрийте меню опитування з трьома крапками (**⋯**) і виберіть **Історія сповіщень**, щоб побачити, кого запросили, коли надіслали кожне запрошення та чи його прочитали, якщо ця інформація доступна.
 
-![Історія сповіщень з одержувачами запрошення до опитування](../../discussions/notifying_people/poll_notification_example.png)
+![Історія сповіщень з одержувачами запрошення до опитування](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

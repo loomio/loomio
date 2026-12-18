@@ -12,14 +12,26 @@ module MarkdownService
     underline:            true
   ].freeze
 
+  TASK_CHECKED_MARKER = "LOOMIOTASKCHECKEDMARKER"
+  TASK_UNCHECKED_MARKER = "LOOMIOTASKUNCHECKEDMARKER"
+  TASK_DISMISSED_MARKER = "LOOMIOTASKDISMISSEDMARKER"
+
   def self.render_markdown(text, format = 'md')
+    text = text.to_s.dup
     text.gsub!('](/rails/active_storage', ']('+lmo_asset_host+'/rails/active_storage')
     text.gsub!('"/rails/active_storage', '"'+lmo_asset_host+'/rails/active_storage')
 
     if format == "md"
       text
     else
-      ReverseMarkdown.convert(text)
+      html = mark_task_items_for_markdown(text)
+      ReverseMarkdown.convert(html)
+        .gsub("#{TASK_CHECKED_MARKER} ", '[x] ')
+        .gsub(TASK_CHECKED_MARKER, '[x] ')
+        .gsub("#{TASK_DISMISSED_MARKER} ", '[-] ')
+        .gsub(TASK_DISMISSED_MARKER, '[-] ')
+        .gsub("#{TASK_UNCHECKED_MARKER} ", '[ ] ')
+        .gsub(TASK_UNCHECKED_MARKER, '[ ] ')
     end
   end
 
@@ -33,15 +45,81 @@ module MarkdownService
   def self.render_html(text)
     return '' if text.nil?
     renderer = LoomioMarkdown.new(filter_html: true, hard_wrap: true, link_attributes: {rel: "nofollow ugc noreferrer noopener", target: :_blank})
-    Redcarpet::Markdown.new(renderer, *MARKDOWN_OPTIONS).render(text)
+    html = Redcarpet::Markdown.new(renderer, *MARKDOWN_OPTIONS).render(text)
+    convert_markdown_task_items(html)
   end
+
+  def self.render_html_with_mentions(text, users:, format: "md")
+    html = format.to_s == "html" ? text.to_s : render_html(text.to_s)
+    return html unless html.include?("@")
+
+    lookup = Array(users).each_with_object({}) do |user, map|
+      next if user.username.blank?
+
+      map[user.username.downcase] = user
+    end
+    return html if lookup.empty?
+
+    frag = Nokogiri::HTML5::DocumentFragment.parse(html)
+
+    frag.css("code").each do |code|
+      next if code.ancestors("pre, a").any?
+
+      match = code.text.match(/\A@([a-z0-9_]+(?:-[a-z0-9_]+)*)\z/i)
+      next unless match
+
+      user = lookup[match[1].downcase]
+      next unless user
+
+      code.replace(build_mention_node(frag.document, user))
+    end
+
+    mention_pattern = /(?<![\p{L}\p{N}_])@([a-z0-9_]+(?:-[a-z0-9_]+)*)/i
+    frag.xpath(".//text()").each do |text_node|
+      content = text_node.text
+      next unless content.include?("@")
+      next if text_node.ancestors("code, pre, a, script, style").any?
+      next if text_node.ancestors("span").any? { |span| span["data-mention-id"].present? }
+      next unless content.match?(mention_pattern)
+
+      replacement = Nokogiri::XML::NodeSet.new(frag.document)
+      pos = 0
+      matched_any = false
+      content.scan(mention_pattern) do
+        match = Regexp.last_match
+        user = lookup[match[1].downcase]
+        next unless user
+
+        matched_any = true
+        replacement << Nokogiri::XML::Text.new(content[pos...match.begin(0)], frag.document) if match.begin(0) > pos
+        replacement << build_mention_node(frag.document, user)
+        pos = match.end(0)
+      end
+      next unless matched_any
+
+      replacement << Nokogiri::XML::Text.new(content[pos..], frag.document) if pos < content.length
+      text_node.replace(replacement)
+    end
+
+    frag.to_s
+  end
+
+  def self.build_mention_node(document, user)
+    span = Nokogiri::XML::Node.new("span", document)
+    span["class"] = "mention"
+    span["data-mention-id"] = user.username
+    span.content = "@#{user.name}"
+    span
+  end
+  private_class_method :build_mention_node
 
   def self.render_rich_text(text, format = "md")
     return "".html_safe unless text
+    text = text.to_s.dup
     text.gsub!('](/rails/active_storage', ']('+lmo_asset_host+'/rails/active_storage')
     text.gsub!('"/rails/active_storage', '"'+lmo_asset_host+'/rails/active_storage')
     if format == "md"
-      MarkdownService.render_html(text)
+      replace_checkboxes(MarkdownService.render_html(text))
     else
       replace_audios(replace_videos(replace_checkboxes(replace_iframes(text))))
     end.html_safe
@@ -142,19 +220,59 @@ module MarkdownService
   def self.replace_checkboxes(str)
     frag = Nokogiri::HTML::DocumentFragment.parse(str)
     frag.css('li[data-type="taskItem"]').each do |node|
-      if node['data-checked'] == 'true'
-        node.prepend_child '<div class="email-checkbox">✔️</div>'
+      if node['data-dismissed'] == 'true'
+        node.prepend_child '<span class="email-checkbox">⊘ </span>'
+      elsif node['data-checked'] == 'true'
+        node.prepend_child '<span class="email-checkbox">☑ </span>'
       else
-        node.prepend_child '<div class="email-checkbox">&nbsp;</div>'
-      end
-
-      if node['data-due-on']
-        due_on = Nokogiri::XML::Node.new('span', frag.document)
-        due_on['class'] = 'email-tag'
-        due_on.add_child(Nokogiri::XML::Text.new("📅 #{node['data-due-on']}", frag.document))
-        node.add_child(due_on)
+        node.prepend_child '<span class="email-checkbox">☐ </span>'
       end
     end
     frag.to_s
   end
+
+  def self.mark_task_items_for_markdown(html)
+    return html unless html.include?('taskItem')
+
+    frag = Nokogiri::HTML::DocumentFragment.parse(html)
+    frag.css('li[data-type="taskItem"]').each do |node|
+      marker = if node['data-dismissed'] == 'true'
+        "#{TASK_DISMISSED_MARKER} "
+      elsif node['data-checked'] == 'true'
+        "#{TASK_CHECKED_MARKER} "
+      else
+        "#{TASK_UNCHECKED_MARKER} "
+      end
+      target = node.at_css('p') || node
+      target.prepend_child(Nokogiri::XML::Text.new(marker, frag.document))
+    end
+    frag.to_s
+  end
+  private_class_method :mark_task_items_for_markdown
+
+  def self.convert_markdown_task_items(html)
+    return html unless html.include?('[')
+
+    frag = Nokogiri::HTML::DocumentFragment.parse(html)
+    frag.css('ul > li').each do |li|
+      first_text = li.xpath('.//text()').find { |t| !t.text.strip.empty? }
+      next unless first_text
+
+      match = first_text.text.match(/\A(\s*)\[([ xX\-~])\]\s+/)
+      next unless match
+
+      first_text.content = "#{match[1]}#{first_text.text[match[0].length..]}"
+      li['data-type'] = 'taskItem'
+      marker = match[2]
+      if marker == '-' || marker == '~'
+        li['data-checked'] = 'false'
+        li['data-dismissed'] = 'true'
+      else
+        li['data-checked'] = marker.downcase == 'x' ? 'true' : 'false'
+      end
+      li.parent['data-type'] = 'taskList' if li.parent&.name == 'ul'
+    end
+    frag.to_s
+  end
+  private_class_method :convert_markdown_task_items
 end

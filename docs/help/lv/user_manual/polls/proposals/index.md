@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 297e20744e537220
-  choose-a-proposal-template: af87fd10a478699d
+  choose-a-proposal-template: 0d1f310b460d4997
   other-proposal-templates: 21ac5a295b8832ab
   proposal-records: ef0d886d3db7a5d1
 generated:
   introduction: 001b36a6e96e9d9a
-  choose-a-proposal-template: 60ff34092708b285
+  choose-a-proposal-template: aff007d13aa12fcf
   other-proposal-templates: 5ffc75d99bc4a3a1
   proposal-records: e53d21d1cef7fdb8
 title: Priekšlikumi
 title_source: 834cfc1ee23734e1
 title_generated: 31b4e7e815ad05e6
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -38,7 +38,7 @@ Priekšlikums aicina cilvēkus reaģēt uz apgalvojumu vai rīcības plānu. Dal
 | [Piekrišana](consent/) | Vai to ir droši izmēģināt, vai ir kāds būtisks iebildums? | Grupa izmanto piekrišanas lēmumu pieņemšanu |
 | [Konsenss](consensus/) | Kāda ir tava nostāja pret šo priekšlikumu? | Grupa meklē kopīgu vienošanos |
 
-![](proposal_templates_list.png)
+![Priekšlikumu veidņu atlasītājs, kurā redzamas veidnes Noskaņojuma pārbaude, Padoms, Piekrišana un Konsenss](proposal_templates_list.png)
 
 Izvēlies veidni, kuras atbilžu varianti atbilst jautājumam, uz kuru tev nepieciešama atbilde. Katrā veidnes lapā ir izskaidroti tās lietojuma gadījumi, iestatīšana, balsošanas forma un rezultāti.
 

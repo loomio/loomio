@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (es — Español)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: es
+base:
+  group:
+    name: Club Náutico All Hands
+    description: |
+      Te damos la bienvenida al grupo de ejemplo del **Club Náutico All Hands**, un club comunitario de vela ligera, barcos de quilla y escuela de vela con 210 miembros, dirigido por un comité voluntario elegido.
+
+      Explora cómo un club gestionado por sus miembros saca las aprobaciones de los ruidosos chats grupales para que las reuniones mensuales del comité sigan siendo estratégicas, realiza **elecciones del comité por STV** transparentes, aprueba presupuestos de regatas con el visto bueno claro de la Tesorería e invita a los miembros a repartir juntos los fondos de la flota del club.
+
+      *Inspirado en nuestros amigos de [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), un club de bote dragón de Wellington cuyo comité voluntario trasladó las decisiones cotidianas a Loomio para que sus reuniones mensuales sigan centradas en el agua.*
+  tags:
+    start_here: Empieza aquí
+    elections_dues: Elecciones y cuotas
+    regatta_funding: Regatas y financiación
+    safety_racing: Seguridad y regatas
+    club_fleet: Flota del club
+  people:
+    jo:
+      title: Comodoro del club
+    ryan:
+      title: Tesorería y patrocinios
+    mei:
+      title: Entrenadora principal · Flota de vela ligera
+    sam:
+      title: Secretaría del club
+    tessa:
+      title: Responsable de seguridad y varadero
+    mateo:
+      title: Capitán de regatas de barcos de quilla
+    hannah:
+      title: Vela social y nuevos miembros
+    devon:
+      title: Enlace interclubes y portuario
+    priya:
+      title: Responsable de escuela de vela juvenil
+    liam:
+      title: Patrón de lancha de rescate y oficial de regatas
+  discussions:
+    welcome_club_guide:
+      title: Te damos la bienvenida al Club Náutico All Hands — Cómo tomamos decisiones juntos
+      description: |
+        Te damos la bienvenida al **Club Náutico All Hands**, hogar de 210 navegantes entre nuestra flota juvenil de Optimist y Laser, los barcos de quilla de los miércoles al atardecer y las sesiones de escuela de vela de fin de semana.
+
+        Trasladamos la gobernanza del club aquí desde WhatsApp e hilos de correo electrónico para que nuestras reuniones mensuales del comité puedan centrarse en **la estrategia y la experiencia de los miembros** en lugar de despachar aprobaciones rutinarias.
+
+        ### Cómo participan los miembros
+        - **Elecciones y cuotas:** Los puestos anuales del comité se eligen mediante Voto Único Transferible (STV) para que cada flota esté representada de forma justa.
+        - **Aprobaciones de regatas y presupuestos:** Las solicitudes de financiación incluyen un PDF de presupuesto claro y la verificación de reservas de la Tesorería antes de votar.
+        - **Protocolos de seguridad y regatas:** Los oficiales de regatas, entrenadores y patrones de lanchas de rescate dan forma a las normas en el agua de manera asíncrona antes de fijarlas.
+        - **Fondo anual de la flota del club:** Cada miembro al corriente de pago recibe 6 puntos de votación por puntos para ayudar a priorizar adónde va el excedente del club.
+
+        *Consejo:* Puedes responder a cualquier correo de notificación directamente desde tu bandeja de entrada, o hacer clic para votar en segundos desde tu teléfono.
+      tags:
+      - Empieza aquí
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Recordatorio rápido para nuevos miembros: ¡no hace falta estar en el comité para comentar o proponer ideas! Solo etiqueta a `@jo_allhands` o `@sam_allhands` si quieres ayuda para preparar una propuesta de miembro.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Elección anual del comité 2026 (STV) y cuotas de membresía
+      description: |
+        ¡Llegó el momento de nuestra votación anual de miembros! Todos los miembros al corriente de pago pueden votar en los dos puntos siguientes:
+
+        ### 1. Elegir 3 miembros del comité (Voto Único Transferible — STV)
+        Se han presentado cinco miembros para tres puestos vacantes del comité por 2 años. Ordena a los candidatos por orden de preferencia (1 = mayor preferencia). El sistema STV garantiza una representación equilibrada entre nuestras flotas de vela ligera, barcos de quilla, vela social y juvenil.
+
+        - **Mei-Ling Zhou** — Entrenadora principal de vela ligera; centrada en itinerarios de entrenamiento y seguridad en regatas de invierno.
+        - **Devon Okafor** — Enlace portuario; centrado en amarres recíprocos y acceso compartido a la rampa.
+        - **Priya Nair** — Responsable juvenil; centrada en jornadas escolares de iniciación a la vela y becas juveniles.
+        - **Mateo Silva** — Capitán de barcos de quilla; centrado en logística de regatas y mantenimiento del varadero.
+        - **Hannah Brooks** — Responsable de vela social; centrada en dar la bienvenida a principiantes y en las barbacoas de los viernes al atardecer.
+
+        ### 2. Fijar las cuotas anuales de membresía 2026–27
+        Con un aumento del 8% en el amarre en marina y el seguro marítimo, el comité propone ajustar la cuota anual estándar de **$150 a $165**, manteniendo sin cambios nuestra **tarifa reducida / estudiantil / de apoyo económico de $75**.
+      tags:
+      - Elecciones y cuotas
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: 'Qué alegría que mantengamos sin cambios la tarifa reducida de $75: varios navegantes universitarios me dijeron que eso es lo que les permitió unirse a All Hands esta temporada.'
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands ¡De acuerdo! Incluso manteniendo la tarifa de $75 sin cambios, el ajuste de $15 en las membresías estándar cubre el aumento de amarre y seguro y nos deja $1,400 de margen."
+    nationals_regatta_funding:
+      title: 'Aprobación de financiación de regata: Campeonato Costero Regional 2026 ($5,000)'
+      description: |
+        Catorce embarcaciones de vela ligera del club y cuatro tripulaciones de barcos de quilla (46 navegantes en total) se han clasificado para el **Campeonato Costero Regional 2026**.
+
+        En lugar de enviarnos hojas de cálculo de un lado a otro por correo electrónico, el desglose completo de costes y la verificación de reservas de la Tesorería están adjuntos arriba en un PDF de 1 página.
+
+        ### Resumen (USD)
+        | Concepto | Coste |
+        | :--- | ---: |
+        | Cuotas de inscripción a la regata (14 vela ligera + 4 barcos de quilla) | $1,900 |
+        | Transporte en remolque múltiple y tarifas de grúa en rampa | $1,450 |
+        | Combustible de lancha de entrenador y rescate + boyas de regata | $450 |
+        | Ayudas de viaje para jóvenes y navegantes con dificultades económicas (8 × $150) | $1,200 |
+        | **Total** | **$5,000** |
+        | *Menos patrocinio confirmado de Harbourfront Chandlery* | *-$2,200* |
+        | **Solicitud neta a la Reserva de Regatas del club** | **$2,800** |
+      tags:
+      - Regatas y financiación
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Verificación de Tesorería completada: el patrocinio de $2,200 de Harbourfront Chandlery ya está en nuestra cuenta, así que retirar $2,800 deja **$8,600** en la Reserva de Regatas, cómodamente por encima de nuestro mínimo de emergencia de $8,000 para la lancha de rescate y los amarres.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands ¡Me encanta ver 8 ayudas de viaje dedicadas a jóvenes y navegantes con dificultades económicas integradas directamente en el presupuesto de la regata en lugar de gestionarlas sobre la marcha!"
+    winter_safety_policy:
+      title: Regatas invernales al atardecer y protocolo de seguridad en el agua (mayo–septiembre)
+      description: |
+        Con los días más cortos y el descenso de la temperatura del agua en la bahía, nuestros oficiales de regatas y patrones de lanchas de rescate están ultimando el **Protocolo de seguridad y regatas de invierno** (mayo–septiembre).
+
+        ![Yate del club All Hands navegando al atardecer](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Normas propuestas para el invierno
+        1. **Lancha de rescate en el agua** en toda regata o sesión de entrenamiento del club con 3 o más embarcaciones de vela ligera botadas.
+        2. **Chalecos salvavidas y radio VHF en canal 77 en funcionamiento** obligatorios para todas las embarcaciones que zarpen después de las 16:30.
+        3. **Registro firmado en tierra** (nombre del barco, número de tripulantes, hora prevista de regreso) antes de salir de la rampa.
+        4. **Límite de viento:** Cambio automático al recorrido interior de la bahía si las rachas sostenidas superan los 22 nudos.
+
+        Revisa y vota abajo: cerraremos el protocolo definitivo antes del 1 de mayo.
+      tags:
+      - Seguridad y regatas
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Como uno de los patrones de lancha de rescate, respaldo los cuatro puntos, **aunque tengo una duda**: en junio y julio solo tenemos 3 patrones de lancha con licencia, así que exigir una lancha para *cada* práctica de sábado por la mañana con 3 embarcaciones de vela ligera podría forzar cancelaciones de última hora si alguien se enferma. ¿Podríamos permitir que navegantes adultos con experiencia salgan en pareja dentro de la bahía interior resguardada cuando el viento esté por debajo de 12 nudos?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Muy buen punto práctico: he actualizado la propuesta de abajo para permitir la navegación en pareja en la bahía interior resguardada con menos de 12 nudos para tripulaciones adultas cuando no haya patrón de lancha disponible, manteniendo la lancha obligatoria para sesiones juveniles y regatas en bahía abierta. ¿Te parece bien?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Votación de miembros: Repartir $12,000 del fondo de flota y temporada del club'
+      description: |
+        Gracias a la gran recaudación de las regatas de verano y a un excedente saludable este año, tenemos **$12,000 USD** para reinvertir en el club para la temporada 2026–27.
+
+        Cinco proyectos propuestos por los miembros cumplieron nuestros criterios de seguridad y presupuesto. Usa la **votación por puntos** de abajo para repartir tus **6 puntos** entre las prioridades que más te importan: las dos opciones más votadas se financiarán íntegramente esta primavera.
+      tags:
+      - Flota del club
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Nuestro club vecino de la bahía ofreció dividir al 50/50 el mantenimiento del cabrestante y la rampa si mejoramos los estantes compartidos del varadero, así que esa opción estira aún más nuestro presupuesto.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Elegir 3 miembros del comité (Voto Único Transferible — STV)
+      details: Ordena a los 5 candidatos por orden de preferencia (1.ª opción, 2.ª opción, etc.). Hay tres puestos vacantes; se requiere un quórum del 50% de los miembros.
+      options:
+      - Mei-Ling Zhou (Entrenamiento de vela ligera)
+      - Devon Okafor (Puerto y amarres)
+      - Priya Nair (Escuela de vela juvenil)
+      - Mateo Silva (Barcos de quilla y logística)
+      - Hannah Brooks (Social y nuevos miembros)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Entrenamiento de vela ligera): 1
+          Priya Nair (Escuela de vela juvenil): 2
+          Hannah Brooks (Social y nuevos miembros): 3
+          Devon Okafor (Puerto y amarres): 4
+        reason: Buen equilibrio entre entrenamiento, crecimiento juvenil y bienvenida a nuevos miembros.
+      - person: ryan
+        choice:
+          Mateo Silva (Barcos de quilla y logística): 1
+          Devon Okafor (Puerto y amarres): 2
+          Mei-Ling Zhou (Entrenamiento de vela ligera): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Entrenamiento de vela ligera): 1
+          Mateo Silva (Barcos de quilla y logística): 2
+          Devon Okafor (Puerto y amarres): 3
+        reason: La coordinación del varadero y del entrenamiento son las principales prioridades este año.
+      - person: sam
+        choice:
+          Priya Nair (Escuela de vela juvenil): 1
+          Hannah Brooks (Social y nuevos miembros): 2
+          Mei-Ling Zhou (Entrenamiento de vela ligera): 3
+      - person: liam
+        choice:
+          Mateo Silva (Barcos de quilla y logística): 1
+          Mei-Ling Zhou (Entrenamiento de vela ligera): 2
+          Devon Okafor (Puerto y amarres): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Social y nuevos miembros): 1
+          Priya Nair (Escuela de vela juvenil): 2
+          Devon Okafor (Puerto y amarres): 3
+      - person: devon
+        choice:
+          Devon Okafor (Puerto y amarres): 1
+          Priya Nair (Escuela de vela juvenil): 2
+          Hannah Brooks (Social y nuevos miembros): 3
+      - person: priya
+        choice:
+          Priya Nair (Escuela de vela juvenil): 1
+          Mei-Ling Zhou (Entrenamiento de vela ligera): 2
+          Hannah Brooks (Social y nuevos miembros): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Entrenamiento de vela ligera): 1
+          Devon Okafor (Puerto y amarres): 2
+          Priya Nair (Escuela de vela juvenil): 3
+    annual_dues_2026:
+      title: 'Moción: Fijar las cuotas anuales 2026–27 en $165 estándar / $75 estudiantes y tarifa reducida'
+      details: Ajustar la membresía anual estándar de $150 a $165 para cubrir los aumentos en los amarres del puerto deportivo y el seguro marítimo, manteniendo sin cambios la tarifa de $75 para estudiantes, concesiones y dificultades económicas.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Mantiene equilibrado nuestro presupuesto operativo sin tocar las reservas.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: Proteger la tarifa de $75 mantiene la navegación accesible.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Moción: Aprobar $2,800 de la Reserva de Regatas del Club para el Campeonato Regional (con $2,200 de patrocinio)'
+      details: Aprobar un presupuesto total de regata de $5,000 ($2,200 de patrocinio confirmado de Harbourfront Chandlery + $2,800 de la Reserva de Regatas del Club), incluyendo 8 becas de viaje de $150 para jóvenes y dificultades económicas (ver PDF adjunto).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Asegura las tarifas de inscripción anticipada antes del cierre del viernes.
+      - person: ryan
+        choice: agree
+        reason: Deja $8,600 en reserva, por encima de nuestro mínimo de $8,000.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Nuestros regatistas juveniles de vela ligera han estado entrenando duro todo el invierno.
+      - person: priya
+        choice: agree
+        reason: "¡Gracias por incluir las 8 becas de viaje!"
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Moción: Adoptar el Protocolo de Seguridad y Regatas de Invierno 2026'
+      details: 'Adoptar el protocolo de invierno de 4 puntos: lancha neumática de rescate para todas las sesiones de 3 o más embarcaciones ligeras, chalecos salvavidas obligatorios y canal VHF 77 después de las 16:30, registro firmado en tierra y traslado a la bahía interior a partir de 22 nudos.'
+      revised_details: 'Actualizado tras los comentarios de los patrones de lancha de rescate: Adoptar el Protocolo de Seguridad de Invierno 2026: lancha neumática de rescate obligatoria para sesiones juveniles y regatas en puerto abierto (se permite la navegación en pareja en la bahía interior protegida para tripulaciones adultas con menos de 12 nudos cuando no haya un patrón de rescate disponible), chalecos salvavidas obligatorios y canal VHF 77, registro firmado en tierra y traslado a la bahía interior a partir de 22 nudos.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Necesita la excepción de navegación en pareja en aguas tranquilas de la bahía interior protegida para que las tripulaciones adultas no cancelen las prácticas de las 9:00 cuando solo hay 2 patrones de rescate en la ciudad.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: 'La cláusula actualizada de aguas tranquilas en la bahía interior lo resuelve: ¡encantado de apoyarlo!'
+    equipment_dot_vote:
+      title: Repartir nuestro Fondo de Flota y Temporada del Club de $12,000
+      details: Distribuye tus 6 puntos entre las cinco prioridades propuestas por los miembros a continuación. Las dos prioridades más votadas se financiarán esta primavera.
+      options:
+      - 2 nuevos Optimist de entrenamiento del club y juegos de velas
+      - Mejora del estante cubierto del varadero y cabrestante de la rampa (reparto 50/50 con el club vecino)
+      - Becas para aprender a navegar para jóvenes y estudiantes de secundaria
+      - Mantenimiento del motor fuera de borda de la lancha de rescate y radios VHF portátiles
+      - Toldo para la terraza del club y banderas de línea de salida de regata
+      votes:
+      - person: jo
+        choice:
+          Becas para aprender a navegar para jóvenes y estudiantes de secundaria: 3
+          Mantenimiento del motor fuera de borda de la lancha de rescate y radios VHF portátiles: 3
+        reason: El equipo de seguridad primero, además de hacer crecer nuestra cantera juvenil.
+      - person: ryan
+        choice:
+          Mejora del estante cubierto del varadero y cabrestante de la rampa (reparto 50/50 con el club vecino): 4
+          Mantenimiento del motor fuera de borda de la lancha de rescate y radios VHF portátiles: 2
+      - person: mei
+        choice:
+          2 nuevos Optimist de entrenamiento del club y juegos de velas: 4
+          Becas para aprender a navegar para jóvenes y estudiantes de secundaria: 2
+        reason: Las embarcaciones ligeras nuevas del club ayudan a los principiantes a salir al agua de inmediato.
+      - person: tessa
+        choice:
+          Mantenimiento del motor fuera de borda de la lancha de rescate y radios VHF portátiles: 4
+          Mejora del estante cubierto del varadero y cabrestante de la rampa (reparto 50/50 con el club vecino): 2
+      - person: devon
+        choice:
+          Mejora del estante cubierto del varadero y cabrestante de la rampa (reparto 50/50 con el club vecino): 5
+          Becas para aprender a navegar para jóvenes y estudiantes de secundaria: 1
+        reason: Dividir el costo al 50/50 duplica nuestro dinero.
+      - person: priya
+        choice:
+          Becas para aprender a navegar para jóvenes y estudiantes de secundaria: 4
+          2 nuevos Optimist de entrenamiento del club y juegos de velas: 2
+      - person: hannah
+        choice:
+          Toldo para la terraza del club y banderas de línea de salida de regata: 3
+          Becas para aprender a navegar para jóvenes y estudiantes de secundaria: 3
+      - person: mateo
+        choice:
+          2 nuevos Optimist de entrenamiento del club y juegos de velas: 3
+          Toldo para la terraza del club y banderas de línea de salida de regata: 3
+      - person: liam
+        choice:
+          Mantenimiento del motor fuera de borda de la lancha de rescate y radios VHF portátiles: 5
+          Mejora del estante cubierto del varadero y cabrestante de la rampa (reparto 50/50 con el club vecino): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Agregué a la moción la excepción de navegación en pareja en aguas tranquilas de la bahía interior (<12 nudos) para tripulaciones adultas. ¡Lista para otra revisión!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Exacto: cambio mi voto a De acuerdo ahora mismo."
+group:
+  name: Club Náutico All Hands
+  manual_description: |
+    Un club comunitario de vela ligera, barcos de quilla y escuela de vela con 210 miembros, dirigido por un comité voluntario elegido.
+
+    Usamos Loomio para **elecciones del comité**, **presupuestos de regatas**, **protocolos de seguridad en el agua** y **prioridades anuales de la flota del club**. Lee nuestros [Estatutos del club y manual de seguridad](https://example.com/all-hands-handbook) antes de unirte a una serie de regatas.
+profile:
+  jo_introduction: Comodoro del Club Náutico All Hands. Regatista de vela ligera, oficial de regatas y navegante de fin de semana por la bahía.
+  jo_location: Puerto de Wellington
+extra_tags:
+  boatyard: Varadero
+  clubhouse_social: Sede y social
+subgroups:
+  committee:
+    name: Comité
+    description: Comité voluntario elegido que coordina la gobernanza del club, los presupuestos y las políticas anuales.
+  race_safety:
+    name: Equipo de regatas y seguridad
+    description: Oficiales de regatas, entrenadores y patrones de lanchas de rescate que gestionan los calendarios de regatas y la seguridad en el agua.
+  youth_scholarships:
+    name: Becas juveniles
+    description: Envía una solicitud privada para plazas juveniles de escuela de vela o ayudas de viaje para regatas. Solo el panel de becas puede leer tu solicitud.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Se aprobaron $2,800 de la Reserva de Regatas del Club junto con el patrocinio de $2,200 de Harbourfront Chandlery. Ryan liberará las tarifas de inscripción anticipada y las 8 becas de viaje juveniles antes del viernes.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Se adoptó el Protocolo de Seguridad y Regatas de Invierno 2026 (mayo–septiembre), incluida la excepción de navegación en pareja en la bahía interior protegida con <12 nudos para tripulaciones adultas. Tessa y Liam revisarán los registros de incidentes y la cobertura de lanchas de rescate al final del invierno.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair y Mateo Silva han sido elegidos para el Comité del Club 2026–28 mediante STV escocés (cuota Droop). Su mandato de dos años comienza el 1 de mayo.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Entrenamiento de vela ligera): 1
+      Devon Okafor (Puerto y amarres): 2
+      Mateo Silva (Barcos de quilla y logística): 3
+      Priya Nair (Escuela de vela juvenil): 4
+    reason: Sólido liderazgo en el entrenamiento y continuidad práctica del varadero en todas las flotas.
+  thread_navigation_description: |
+    <p>Con los días cada vez más cortos y la bajada de temperatura del agua en el puerto, nuestros oficiales de regata y patrones de lanchas de rescate están ultimando el <strong>Protocolo de Seguridad y Regatas de Invierno</strong> (mayo–septiembre).</p>
+    <h2>Cobertura de lanchas de rescate</h2>
+    <p>Confirmar la cobertura de patrones de lanchas de rescate para sesiones juveniles, regatas en puerto abierto y prácticas de adultos en aguas tranquilas de la bahía interior.</p>
+    <h2>Equipo y límites de viento</h2>
+    <p>Exigir chalecos salvavidas, canal VHF 77 operativo después de las 16:30, registros firmados en tierra y traslado automático a la bahía interior por encima de 22 nudos.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: La lancha de rescate 2 pasó la prueba de radio; las radios VHF portátiles de repuesto están cargadas en el cobertizo de botes.
+  - actor: mei
+    body: Los regatistas juveniles de Optimist terminarán 30 minutos antes desde mediados de mayo para salir del agua antes del anochecer.
+  - actor: mateo
+    body: Los patrones de barcos de quilla acordaron registrar el número de tripulantes en la hoja de tierra antes de salir del puerto deportivo.
+  - actor: hannah
+    body: Añadiré la lista de verificación de invierno de chalecos salvavidas y VHF al paquete de bienvenida para nuevos miembros.
+  - actor: devon
+    body: El club vecino del puerto confirmó que también monitoreará el canal VHF 77 los miércoles por la tarde.
+  - actor: priya
+    body: Los padres preguntaron si el límite de 22 nudos se aplica a la bahía interior protegida; ¿podemos aclararlo en el texto final?
+  - actor: tessa
+    body: 'Buen detalle @priya_allhands: las prácticas juveniles se pausarán por encima de 18 nudos incluso en la bahía interior.'
+  - actor: ryan
+    body: Las bolsas estancas térmicas de repuesto y las luces estroboscópicas están cubiertas por el presupuesto de seguridad de este trimestre.
+  comment_edit:
+    actor: tessa
+    before: La reunión de patrones comienza a las 09:30 en el altillo del cobertizo de botes. Por favor, trae el número de registro de tu embarcación.
+    after: La reunión de patrones comienza a las 10:15 en el altillo del cobertizo de botes. Por favor, trae el número de registro de tu embarcación y una radio VHF portátil operativa sintonizada en el canal 77.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands ¿Podrías confirmar la lista de patrones de lanchas de rescate antes de la reunión del sábado al atardecer?"
+  - actor: ryan
+    body: Agregué al PDF las cifras actualizadas de la Reserva de Regatas y el desglose de las becas de viaje juveniles.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands ¿Podrías revisar la cláusula actualizada de la bahía interior antes de que abramos la votación final?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Aviso de capitanía de puerto: reubicación temporal de boya en la bahía interior'
+    body: La autoridad portuaria va a desplazar la baliza n.º 4 de la bahía interior 80 metros hacia el norte por obras de dragado la próxima semana. ¿Deberíamos actualizar la hoja de recorrido del miércoles al atardecer?
+manual_polls:
+  sense_check:
+    title: "¿Está listo el borrador del Protocolo de Seguridad y Regatas de Invierno para la aprobación del comité?"
+    details: |
+      <p>Antes de abrir una votación formal sobre las normas de seguridad de mayo a septiembre, queremos hacer una rápida toma de pulso entre patrones, entrenadores y oficiales de regata.</p>
+      <p>Revisa las normas de lanchas de rescate, el requisito del canal VHF 77, el registro de salida en tierra y el límite de viento de 22 nudos. Cuéntanos qué necesita todavía más trabajo.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Normas claras y prácticas que todas las flotas pueden seguir sin papeleo adicional.
+    - person: liam
+      icon: abstain
+      reason: Casi listo, pero deberíamos añadir una excepción de aguas tranquilas en la bahía interior protegida para tripulaciones adultas con experiencia cuando falten patrones de rescate.
+    - person: mei
+      icon: agree
+      reason: Funciona bien para la flota juvenil de vela ligera y los horarios de entrenamiento de invierno.
+  advice:
+    title: Elegir un mecánico naval para el mantenimiento de los motores fueraborda de nuestras semirrígidas de rescate
+    details: |
+      <p>Como responsable de seguridad y varadero, tengo que reservar el mantenimiento anual de los dos motores fueraborda de las semirrígidas de rescate antes del 1 de mayo. Pido consejo antes de elegir entre Harbour Marine y Eastside Outboards.</p>
+      <p>Por favor, comparte cualquier experiencia con su <strong>tiempo de entrega</strong>, <strong>cobertura de garantía</strong> y <strong>disponibilidad de repuestos</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine tuvo lista la semirrígida 1 en 48 horas el invierno pasado y tiene rodetes de repuesto en stock.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards es $180 más barato, pero Harbour Marine incluye una garantía comercial de 12 meses en repuestos.
+    - person: mei
+      icon: agree
+      reason: La rapidez de entrega es lo más importante para que no se cancelen las sesiones juveniles de los sábados.
+  consent:
+    title: Adoptar el Protocolo de Seguridad y Regatas de Invierno 2026 (mayo–septiembre)
+    details: |
+      <p>Adoptar el protocolo de seguridad de invierno de cuatro puntos para mayo–septiembre: semirrígida de rescate en el agua a partir de 3 veleros ligeros, chalecos salvavidas y canal 77 de VHF después de las 16:30, registro firmado en tierra y alternativa en la bahía interior con 22 nudos.</p>
+      <p>El protocolo se aplica durante una temporada de invierno y se revisará en septiembre. ¿Es lo suficientemente seguro como para probarlo?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Da a los oficiales de regata umbrales claros antes de que caiga la luz del día.
+    - person: mei
+      icon: agree
+      reason: Cubre bien nuestras sesiones juveniles de entrenamiento en vela ligera.
+    - person: liam
+      icon: disagree
+      reason: 'Objeción: en junio/julio solo tenemos 3 patrones de semirrígida con licencia. Permitamos a tripulaciones adultas con experiencia navegar en pareja en la bahía interior protegida con menos de 12 nudos para que no se cancelen las prácticas.'
+    - person: jo
+      icon: agree
+      reason: De acuerdo una vez que añadamos la excepción de Liam para adultos en aguas tranquilas.
+  consensus:
+    title: Adoptar el Código de Conducta y la Política de Protección Juvenil de All Hands
+    details: |
+      <p>Esta carta establece estándares compartidos para entrenadores, oficiales de regata, patrones, madres, padres y voluntarios en todas las actividades del club y regatas fuera de casa.</p>
+      <p>Dado que cada miembro está sujeto a estos compromisos, buscamos consenso antes de publicarla en el Manual del Club.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Expectativas claras que protegen tanto a los jóvenes regatistas como a los entrenadores voluntarios.
+    - person: priya
+      icon: agree
+      reason: Coincide con las directrices nacionales de protección en la vela.
+    - person: sam
+      icon: disagree
+      reason: Por favor, designemos una persona de contacto independiente de protección fuera del equipo de entrenadores para que las familias tengan a alguien neutral a quien acudir.
+    - person: hannah
+      icon: agree
+      reason: De acuerdo con la incorporación de Sam de una persona de contacto independiente.
+  choose:
+    title: "¿Qué dos temas necesitan más tiempo en la reunión del Comité de la próxima semana?"
+    details: |
+      <p>Tenemos 45 minutos de agenda abierta en la reunión del comité del martes. Elige hasta <strong>dos temas</strong> que necesiten una discusión en vivo en lugar de aprobación asíncrona.</p>
+      <p>Ordenaremos la agenda según las opciones más votadas y asignaremos lectura previa con antelación.</p>
+    options:
+    - name: Calendario de regatas de invierno
+      meaning: Confirmar cobertura de oficiales de regata y fechas alternativas en la bahía interior
+    - name: Criterios de becas juveniles
+      meaning: Revisar las bases de solicitud y los límites de ayudas de viaje
+    - name: Reparaciones del cabrestante de la rampa
+      meaning: Comparar presupuestos para el polipasto compartido del varadero
+    - name: Turnos de barbacoa de los viernes al atardecer
+      meaning: Coordinar los turnos de voluntarios en cocina para primavera
+    votes:
+    - person: jo
+      choices:
+      - Calendario de regatas de invierno
+      - Criterios de becas juveniles
+      reason: Ambos necesitan alineación del comité antes del 1 de mayo.
+    - person: ryan
+      choices:
+      - Reparaciones del cabrestante de la rampa
+      - Criterios de becas juveniles
+      reason: Los presupuestos del cabrestante vencen la próxima semana y las becas afectan al presupuesto.
+    - person: tessa
+      choices:
+      - Calendario de regatas de invierno
+      - Reparaciones del cabrestante de la rampa
+      reason: Los turnos de seguridad y el trabajo en la rampa dependen de la disponibilidad de los contratistas.
+    - person: priya
+      choices:
+      - Criterios de becas juveniles
+      - Calendario de regatas de invierno
+      reason: Las familias necesitan las fechas de las becas antes de que empiece el trimestre escolar.
+    - person: hannah
+      choices:
+      - Turnos de barbacoa de los viernes al atardecer
+      - Calendario de regatas de invierno
+      reason: Los nuevos miembros cuentan con el calendario de salidas al atardecer.
+  score:
+    title: Puntuar las sedes candidatas para la Regata Interclubes de Primavera
+    details: "<p>Puntúa cada sede de <strong>0 (inadecuada)</strong> a <strong>10 (ideal)</strong> según el abrigo del viento, la capacidad de la rampa de botadura, el aparcamiento para remolques de varios barcos y el acceso para espectadores.</p>\n"
+    options:
+    - name: Bahía Interior Protegida
+      meaning: Aguas protegidas, amplia rampa del club, fácil visibilidad para espectadores
+    - name: Campo de Regatas del Puerto Exterior
+      meaning: Viento más limpio para barcos de quilla, trayecto más largo para la semirrígida
+    - name: Marina East Point
+      meaning: Buen aparcamiento para remolques, césped limitado para aparejar vela ligera
+    - name: Playa de South Cove
+      meaning: Solo botadura desde playa, expuesta al oleaje del sur
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: La Bahía Interior ofrece la botadura más segura tanto para los veleros ligeros juveniles como para los remolques visitantes.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: El Puerto Exterior tiene el mejor viento para barcos de quilla, aunque la Bahía Interior sirve para todas las flotas.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Los tiempos de respuesta más cortos de la semirrígida de rescate hacen que la Bahía Interior sea mucho más segura con rachas de primavera.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: La flota juvenil de Optimist necesita abrigo y espacio de césped para aparejar.
+  rank:
+    title: Ordenar las clases de vela ligera de entrenamiento para nuestra próxima ampliación de flota
+    details: "<p>Ordena estas cuatro clases de vela ligera por orden de preferencia para nuestra flota de entrenamiento del club, considerando la estabilidad para principiantes, el tiempo de aparejado, la disponibilidad de repuestos y el espacio en los racks del varadero.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Doble tripulación, casco rotomoldeado resistente, ideal para adolescentes y adultos
+    - name: ILCA / Laser
+      meaning: Clase olímpica individual, repuestos fáciles de conseguir, regatas activas en el club
+    - name: Optimist
+      meaning: Ideal para edades de 8 a 13 años, se apila fácilmente en los racks juveniles existentes
+    - name: '420'
+      meaning: Barco escuela doble de alto rendimiento, mayor complejidad de aparejo
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: El RS Feva sirve de puente entre los cursos de iniciación para jóvenes y adultos con un mantenimiento mínimo del casco.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: La mayor demanda ahora mismo viene de chicos y chicas de 9 a 12 años.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Los barcos dobles ayudan a los nuevos miembros a navegar en pareja desde el primer día.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Los cascos resistentes y el aparejo sencillo mantienen bajas las reparaciones en el varadero.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Fácil de botar y rescatar con brisa invernal.
+  allocate_meanings:
+    2 nuevos Optimist de entrenamiento del club y juegos de velas: Sustituir dos cascos antiguos de iniciación para los cursos de fin de semana
+    Mejora del estante cubierto del varadero y cabrestante de la rampa (reparto 50/50 con el club vecino): Mejora de infraestructura compartida que duplica la aportación de nuestro club
+    Becas para aprender a navegar para jóvenes y estudiantes de secundaria: Financiar 16 plazas trimestrales para estudiantes locales
+    Mantenimiento del motor fuera de borda de la lancha de rescate y radios VHF portátiles: Revisar los motores de las lanchas de seguridad y añadir 4 radios VHF estancas
+    Toldo para la terraza del club y banderas de línea de salida de regata: Toldo para las reuniones informativas y banderas nuevas para oficiales de regata
+  time_poll:
+    title: Programar la reunión informativa de pretemporada para oficiales de regata y patrones de RIB
+    details: Selecciona las franjas de 90 minutos que te vengan bien para repasar las hojas de recorridos de invierno, los procedimientos de VHF y las revisiones de las RIB de rescate.
+    meeting_name: Reunión informativa de pretemporada para oficiales de regata y patrones de RIB
+    meeting_location: Sede del club All Hands — Altillo del cobertizo de barcos
+    vote_reason: Puedo cambiar mi turno de varadero si el jueves por la tarde resulta ser la franja más votada.
+    outcome_statement: Celebraremos la reunión informativa de pretemporada para oficiales de regata y patrones de RIB en el altillo del cobertizo de barcos. Por favor, trae tu radio VHF portátil y tu cuaderno de patrón actualizado.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Asegura las tarifas de inscripción anticipada a la regata antes del cierre del viernes.
+    - person: ryan
+      icon: agree
+      reason: Deja $8,600 en la Reserva de Regatas, cómodamente por encima de nuestro mínimo de $8,000.
+    - person: jo
+      icon: agree
+      reason: Gran equilibrio entre inscripciones competitivas y 8 becas de viaje para jóvenes.
+  weighted_voting:
+    title: Aprobar la asignación de plazas de varadero y amarres de invierno
+    details: "<p>Repartir las cunas de explanada de invierno y los amarres de fondeo entre los sindicatos de barcos de quilla y las flotas de vela ligera del club. Los sindicatos completos de barcos de quilla tienen peso 2, los representantes de flota de vela ligera tienen peso 1 y los observadores juveniles y sociales tienen peso 0.</p>"
+    weights:
+      mateo:
+        title: Representante de sindicato de barcos de quilla
+        weight: 2
+      jo:
+        title: Comodora del club (barcos de quilla)
+        weight: 2
+      ryan:
+        title: Tesorero · Flota de vela ligera
+        weight: 1
+      mei:
+        title: Entrenadora jefe · Flota de vela ligera
+        weight: 1
+      priya:
+        title: Observadora juvenil
+        weight: 0
+      hannah:
+        title: Observadora social
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Cubre el aumento del 8% en amarres y seguros del puerto deportivo sin tocar las reservas.
+    - person: jo
+      icon: agree
+      reason: Mantiene equilibrados los costes operativos para la temporada 2026–27.
+    - person: hannah
+      icon: agree
+      reason: Proteger la tarifa de $75 para estudiantes y dificultades económicas mantiene la vela accesible.
+    - person: liam
+      icon: disagree
+      reason: Preferiría repartir el aumento de $15 en dos temporadas.
+    - person: tessa
+      icon: agree
+      reason: Ajuste razonable dado el aumento de los costes de mantenimiento del varadero.
+calendar:
+  events:
+    committee_meeting:
+      title: Reunión mensual del comité
+      location: Sede del club All Hands y https://meet.example.com/all-hands-committee
+      details: |
+        <p>Reunión mensual del comité de voluntarios para revisar el presupuesto de los Campeonatos Regionales, confirmar la cobertura de seguridad de las regatas crepusculares de invierno y repasar las prioridades de mantenimiento del varadero.</p>
+        <p><mark>Por favor, confirma tu asistencia para que podamos preparar el altillo del cobertizo de barcos.</mark> Los miembros a distancia pueden unirse mediante el enlace de arriba.</p>
+        <table><thead><tr><th>Punto del orden del día</th><th>Responsable</th></tr></thead><tbody><tr><td>Financiación de los Campeonatos Regionales</td><td>Mateo Silva</td></tr><tr><td>Protocolo de seguridad de invierno</td><td>Tessa Korhonen</td></tr><tr><td>Resultados del Fondo de Flota del Club</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Presidiré desde el altillo del cobertizo de barcos.
+      - person: ryan
+        icon: agree
+        reason: Llevo impreso el resumen de la Reserva de Regatas.
+      - person: tessa
+        icon: agree
+        reason: 'Confirmado: llevaré el cuadrante de invierno de las RIB.'
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Me conecto en línea si la varada del barco de quilla se alarga.
+      - person: liam
+        icon: disagree
+        reason: Fuera en un traslado costero.
+    twilight_race:
+      title: Regata crepuscular de invierno n.º 1
+      location: Rampa de varada de All Hands y puerto interior
+      details: "<p>Regata inaugural de la serie crepuscular de invierno. Reunión de patrones a las 16:45, señal de atención a las 17:15, canal VHF 77.</p>"
+    working_bee:
+      title: Jornada de trabajo y puesta a punto de aparejos de pretemporada
+      location: Varadero y rampa de All Hands
+      details: "<p>Revisar los aparejos de los Optimist, limpiar a presión la rampa de varada e inspeccionar los chalecos salvavidas y las radios VHF portátiles de las RIB de rescate. Incluye almuerzo con barbacoa.</p>"
+    open_day:
+      title: Jornada de puertas abiertas de iniciación a la vela para jóvenes
+      location: Playa de vela ligera de All Hands
+      details: "<p>Salidas gratuitas de prueba de 30 minutos para estudiantes de secundaria locales y sus familias, organizadas por nuestro equipo de entrenadores.</p>"
+    agm:
+      title: Asamblea General Anual 2026
+      location: Sede del club All Hands — Salón principal
+      details: "<p>Informe anual del club, resultados de la elección del comité por voto único transferible escocés (STV) y confirmación de las cuotas de membresía 2026–27.</p>"
+    subgroup_rib_check:
+      title: Revisión de seguridad y fueraborda de las RIB de rescate
+      location: Nave 2 del varadero
+      details: "<p>Prueba previa al invierno del motor fueraborda, revisión del cable de hombre al agua y prueba de radio VHF resistente al agua en el canal 77 para patrones del Equipo de Regatas y Seguridad.</p>"
+  outcome_review:
+    title: Aprobar la renovación del seguro marítimo
+    details: "<p>Renovar el seguro marítimo del club para cascos, responsabilidad civil y semirrígida de rescate para la temporada 2026–27.</p>"
+    statement: Seguro marítimo renovado con Harbour Underwriters. Revisar la valoración y la franquicia de la semirrígida de rescate antes de que comiencen las regatas de invierno.
+  external_calendar:
+    name: Mareas y calendario de regatas del puerto
+    events:
+    - uid: summer-cup
+      name: Copa de Verano del Puerto
+      location: Puerto Exterior
+    - uid: autumn-regatta
+      name: Regata Interclubes de Otoño
+      location: Bahía Interior Protegida
+    - uid: winter-series
+      name: Serie Regional de Invierno de Vela Ligera
+      location: Centro de Vela del Puerto
+    - uid: spring-opening
+      name: Jornada de Apertura de la Temporada de Primavera
+      location: Rampa de All Hands
+    - uid: tide-1
+      name: Regata de Marea Alta y Canal de Primavera
+      location: Entrada del Puerto
+      description: Prueba regional del puerto — los barcos de quilla de All Hands salen a las 09:30.
+    - uid: tide-2
+      name: Persecución Crepuscular Interclubes
+      location: Puerto Interior
+      description: Persecución crepuscular conjunta de los miércoles con clubes vecinos del puerto.
+    - uid: coastal-champs
+      name: Campeonatos Costeros Regionales 2026
+      location: Dársena Deportiva de Port Bay
+      description: Campeonato regional de dos días para flotas de vela ligera y barcos de quilla.
+templates:
+  discussion_template:
+    name: Solicitud de financiación para regata
+    description: Plantilla estándar para presupuestos de regatas de flota y solicitudes de reserva
+    default_title: 'Solicitud de financiación para regata: [Nombre del evento]'
+    help: Adjunta un PDF de presupuesto de 1 página y pide a Tesorería que confirme los saldos de reserva antes de abrir la votación.
+    tag: Regatas y financiación
+    body: |
+      <p><strong>Resumen del evento y la flota</strong><br>Enumera los barcos participantes, el número de regatistas y las fechas límite de inscripción.</p>
+      <p><strong>Desglose del presupuesto</strong><br>Incluye cuotas de inscripción, transporte en remolque, combustible de entrenadores/semirrígida, ayudas de viaje juveniles y patrocinios confirmados.</p>
+      <p><strong>Revisión de Tesorería</strong><br>Confirma que la retirada neta de la Reserva de Regatas del Club se mantiene por encima de nuestro mínimo de emergencia de $8,000.</p>
+  poll_template:
+    name: Moción de financiación para regata
+    subtitle: Aprobar gasto de la reserva del club con un 50% de quórum y visto bueno de Tesorería
+    help: Usa esta moción para presupuestos de regata superiores a $1,000. Adjunta el PDF del resumen presupuestario al hilo antes de abrir la votación.
+    example_title: 'Moción: Aprobar $[importe] de la Reserva de Regatas del Club'
+    example_details: |
+      <p><strong>Solicitud neta de reserva</strong><br>Indica el presupuesto total, los patrocinios confirmados y la retirada neta de la Reserva de Regatas.</p>
+      <p><strong>Revisión de reserva de Tesorería</strong><br>Confirma que el saldo restante se mantiene por encima del mínimo de $8,000 para la lancha de rescate y los amarres.</p>
+    tag: Regatas y financiación
+    options:
+    - name: De acuerdo
+      icon: agree
+      meaning: Aprobar la financiación de la regata según el presupuesto
+      prompt: "¿Alguna condición o nota para Tesorería?"
+    - name: Abstención
+      icon: abstain
+      meaning: Neutral o al margen por un conflicto de intereses
+      prompt: "¿Por qué te abstienes?"
+    - name: En desacuerdo
+      icon: disagree
+      meaning: No aprobar esta financiación tal como está propuesta
+      prompt: "¿Qué cambio en el presupuesto resolvería tu preocupación?"
+formatting_showcase:
+  title: Sesión informativa de seguridad y recorrido de la Regata de Primavera
+  body_html: |
+    <h2>Resumen de recorrido y seguridad</h2>
+    <p>Todos los <strong>18 barcos del club</strong> que salgan a la regata del sábado deben firmar la hoja de tierra y escuchar el <em>canal 77 de VHF</em>. <mark>El recorrido alternativo en la bahía interior se aplica por encima de 22 nudos.</mark></p>
+    <ul><li>La semirrígida de rescate 1 cubre el recorrido juvenil de Optimist</li><li>La semirrígida de rescate 2 cubre la baliza exterior de barcos de quilla</li></ul>
+    <blockquote><p>Ningún barco de vela ligera sale sin chaleco salvavidas revisado y recuento de tripulación firmado.</p></blockquote>
+    <table><thead><tr><th>Flota</th><th>Reunión</th><th>Primera salida</th></tr></thead><tbody><tr><td>Optimist juvenil</td><td>09:00</td><td>09:45</td></tr><tr><td>Barcos de quilla</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Confirmar la reserva de la grúa de la rampa para el remolque múltiple
+    assignee: mateo
+    done: true
+  - text: Inspeccionar chalecos salvavidas y radios VHF portátiles en la semirrígida de rescate 2
+    assignee: liam
+    done: false
+  - text: Liberar las ayudas de viaje para la regata juvenil
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Factura de patrocinio de Harbourfront Chandlery
+  existing_body: "<p>Hola Ryan: Harbourfront Chandlery confirmó el patrocinio de $2,200 para la regata. ¿Podrías revisar los datos de su recibo de impuestos antes de que actualice el hilo de financiación del club?</p>"
+move_items:
+  side_comment: 'Nota rápida aparte mientras hablamos del transporte en remolque: hay que cambiar el cable de freno del remolque de barcos de doble eje antes del viaje costero del mes que viene.'
+  new_thread_title: Reparación de frenos y enganche del remolque múltiple
+  new_thread_body: "<p>Movido desde el hilo de financiación de los Campeonatos Regionales para poder seguir por separado el cable de freno y la inspección técnica del remolque de doble eje.</p>"
+translation_example:
+  translated_body: Como capitán de barcos de quilla, puedo confirmar que cuatro barcos del club están listos para la regata del sábado y que podemos compartir el remolque múltiple.
+chatbots:
+  webhook_name: Chat del Club Náutico All Hands
+  matrix_name: 'All Hands Matrix #sede'
+  invite_message: 'Ya está abierta la votación sobre la financiación de la regata: revisa el PDF del presupuesto adjunto y emite tu voto antes del viernes.'
+playwright_inputs:
+  search_query: regata
+  at_link_prefix: Revisa los detalles del presupuesto en @
+  at_link_query: regata
+  comment_draft: Puedo llevar radios VHF de repuesto y revisar el combustible de la semirrígida de rescate antes del sábado.
+  comment_reply_draft: Gracias, añadiré la excepción de aguas tranquilas a las notas de la sesión informativa.
+  comment_mention_prefix: "¿Podrías confirmar la hora de la reunión de seguridad, "
+  group_mention_prefix: 'Actualización de seguridad invernal para '
+  new_group_name: Alianza Náutica del Puerto
+  new_group_description: Coordinamos regatas entre clubes, amarres compartidos y formación en seguridad en todo el puerto.
+  new_subgroup_name: Equipo de Regatas y Seguridad
+  new_subgroup_description: Oficiales de regata, entrenadores y patrones de lanchas de rescate que gestionan los calendarios de regatas y la seguridad en el agua.
+  join_request_intro: Navego como tripulante en un velero de quilla en la marina este y me gustaría unirme a las regatas de los miércoles al atardecer y ayudar en el comité de regatas.
+  parent_group_invite_message: Al Comité le gustaría que todos los miembros del club revisen el protocolo de seguridad de regatas invernales antes de confirmarlo para el 1 de mayo.
+  guest_invite_message: Agradeceríamos tus comentarios sobre el tráfico portuario antes de definir el recorrido de la regata del sábado.
+  poll_reminder_message: Por favor, emite tu voto antes del viernes para que podamos confirmar el protocolo de seguridad invernal.
+  set_title_value: Responsable de Seguridad y Varadero
+  new_thread_title: Turnos de voluntariado y plan de seguridad de la Regata de Primavera
+  new_thread_body: "<p>Confirmemos los oficiales de regata, patrones de lanchas de rescate y ayudantes en la rampa de botadura para la Regata de Primavera del próximo mes.</p><p>Añade tu turno preferido de mañana o de tarde en un comentario abajo.</p>"
+  context_edit_summary: Se añadió la excepción de acompañamiento en aguas calmas de la bahía interior para tripulaciones adultas con menos de 12 nudos.
+  task_draft_1: Confirmar reserva de la grúa del varadero
+  task_draft_2: Inspeccionar los chalecos salvavidas en la Lancha de Rescate 2
+  new_tag_name: Varadero
+  vote_reason_draft: Asegura las tarifas de inscripción anticipada y garantiza 8 becas de viaje juveniles.
+  vote_change_reason: La cláusula actualizada de aguas calmas en la bahía interior lo resuelve — ¡encantado de apoyar!
+  event_form_title: Aparejado y jornada de trabajo de pretemporada en el varadero
+  event_form_location: Varadero y Rampa de All Hands
+  event_form_details: Revisar el aparejo de los Optimist, lavar a presión la rampa de botadura y probar todas las radios VHF portátiles antes de las regatas invernales.
+  direct_form_title: Factura de patrocinio de Efectos Navales del Puerto
+  direct_form_body: "¿Podrías revisar los detalles del recibo de impuestos del patrocinio de $2,200 antes de que actualice el hilo de la regata del club?"

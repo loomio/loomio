@@ -1,18 +1,18 @@
 ---
 title: Discussies
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 58ee9b294ceaebd9
+  introduction: 971d8cb38baefdae
   common-uses: '0091a4d2919ec47a'
   boards-and-governance: 35c5302ce95438c0
   member-participation: 1592f30a5f41441a
   self-organizing-working-teams: 5d40394e7a12402c
 generated:
-  introduction: c089f8b0dfe60954
+  introduction: cbb4fa5f39783ee7
   common-uses: 19a8c5705db8b748
   boards-and-governance: b21a8997cbcec308
   member-participation: 57577e8c80e82a43
@@ -36,7 +36,7 @@ Je kunt discussies voor allerlei doeleinden gebruiken, van algemene updates tot 
 
 Terwijl mensen reageren en stemmen, ontstaat er in de thread een overzicht van belangrijke momenten waar je op elk moment naartoe kunt springen. Bekijk [Een discussie starten](/en/user_manual/discussions/starting_a_discussion/) en [Threads gebruiken](/en/user_manual/discussions/using_discussions/) om aan de slag te gaan.
 
-![De discussie over statiegeldflessen voor caféklanten, met een reactie en een voorstel](discussion-example.png)
+![De discussie over Winter Twilight Racing en het veiligheidsprotocol op het water, met een reactie en een voorstel](discussion-example.png)
 
 <!-- translation-section: common-uses -->
 

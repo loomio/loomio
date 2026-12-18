@@ -1,14 +1,14 @@
 ---
 title: Matrix
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/integrations/matrix/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 31651f229b065ec2
+  introduction: 05db94a7441846a1
 generated:
-  introduction: 1a3a328ede321c09
+  introduction: 8b24f03a58de48f1
 title_source: 76a2171c057b730f
 title_generated: 76a2171c057b730f
 ---
@@ -29,9 +29,7 @@ Loomioでは、新しいディスカッション、アンケート、コメン�
 
 2. Loomioのグループで**設定**を開き、**チャット連携**を選択して、**マトリックス**のチャット連携を追加します。
 
-   ![LoomioのMatrixボットメニュー](loomio-add-matrix-bot.png)
-
-   ![LoomioのMatrixボット設定フォーム](loomio-matrix-bot-form.png)
+   ![名前、ホームサーバーURL、アクセストークン、ルームIDの入力欄が表示されたMatrixチャット連携フォーム](loomio-matrix-bot-form.png)
 
 3. Elementでボットのアカウントメニューを開き、**すべての設定**を選択します。
 

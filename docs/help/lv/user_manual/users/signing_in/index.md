@@ -3,7 +3,7 @@ sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -12,7 +12,7 @@ generated:
   introduction: 9180bfdb60f5a131
   sign-in-with-a-passkey: 5d97ed75258574ca
   sign-in-with-email-and-password: 385e72e155af3802
-  get-a-sign-in-code: f0dbac60b1e49a1c
+  get-a-sign-in-code: 9782a0369b427755
   create-an-account: 4f73ac5518f67cbe
   sign-in-with-google: aca2c534af67b3a6
   other-loomio-sites: 0eac7361c903a855
@@ -20,11 +20,11 @@ generated:
 title: Pierakstīšanās
 title_source: 824a1d703ce676bb
 title_generated: f9aa50f4fcd5ce8c
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,9 +59,7 @@ Ja tev nav paroles vai nevari to atcerēties, tā vietā izvēlies **Nosūtīt m
 
 Izvēlies **Nosūtīt man kodu**, ievadi savu e-pasta adresi un iesniedz veidlapu. Privātuma nolūkos Loomio parāda vienādu apstiprinājumu neatkarīgi no tā, vai adrese pieder kādam kontam.
 
-Ja adrese pieder tavam kontam, Loomio nosūta tev e-pastā sešciparu kodu. Atgriezies pierakstīšanās veidlapā, ievadi kodu un izvēlies **Pierakstīties**. Kodu derīguma termiņš beidzas pēc 24 stundām, un tos var izmantot tikai vienu reizi. Ja e-pasts nepienāk, pārbaudi mēstuļu mapi un pārliecinies, ka ievadīji sava konta adresi.
-
-![Loomio veidlapa sešciparu pierakstīšanās koda ievadīšanai](sign_in_code.png)
+Ja adrese pieder tavam kontam, Loomio nosūta tev e-pastā sešciparu kodu. Atgriezies pierakstīšanās veidlapā, ievadi kodu un izvēlies **Pieslēgties**. Kodu derīguma termiņš beidzas pēc 24 stundām, un tos var izmantot tikai vienu reizi. Ja e-pasts nepienāk, pārbaudi mēstuļu mapi un pārliecinies, ka ievadīji sava konta adresi.
 
 Pēc pierakstīšanās ar kodu Loomio piedāvā iestatīt vai nomainīt paroli, vai arī pievienot piekļuves atslēgu, ja tava pārlūkprogramma to atbalsta. Tu vari to izlaist un turpināt izmantot e-pastā nosūtītos kodus.
 

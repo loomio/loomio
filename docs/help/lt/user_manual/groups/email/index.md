@@ -1,23 +1,23 @@
 ---
 sections:
-  introduction: 36b06c5b4604ac74
+  introduction: e70a3cdc7f72aa5c
   preventing-unauthorized-emails: f4b8d2eaf0d79f01
 generated:
-  introduction: 16ead8d02276838a
+  introduction: 0dfe868e0f179bef
   preventing-unauthorized-emails: c0ae834b6557a5e3
 title: El. pašto adresas
 title_source: f2488fd4ef4adbc6
 title_generated: b3be99c6c04c4490
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-10'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
 
-# Siųsk el. laišką, kad pradėtum giją savo grupėje
+# Grupės el. pašto adresas
 
 Kiekviena Loomio grupė turi savo el. pašto adresą. Gali išsiųsti arba persiųsti el. laišką šiuo adresu, kad grupėje pradėtum naują giją.
 

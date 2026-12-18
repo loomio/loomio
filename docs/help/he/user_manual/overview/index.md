@@ -1,24 +1,24 @@
 ---
 title: מתחילים
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 804277040fede051
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 89425758038d8d03
   how-loomio-works: 0d3c9d7fd639c845
-  groups: a8b4fcd9e8e0d943
-  discussions: 930d99675d3eef2d
-  polls-and-proposals: 6b6838088281f359
+  groups: baabe2685b6a590a
+  discussions: 3523f83908327f14
+  polls-and-proposals: 19f976c5c22ff661
   try-it-out: be7803f028264719
   how-people-use-loomio: 8ded4f8d25d011ab
 title_source: 831d0f72d242b7d1
@@ -47,9 +47,9 @@ Loomio הוא כלי לדיון ולקבלת החלטות עבור ארגוני�
 
 ### קבוצות
 
-קבוצה היא מקום שבו ארגון, צוות או קהילה יכולים לעבוד יחד. דף הבית שלה מסביר את מטרת הקבוצה ומקשר לשרשורים, לסקרים, לחברים, לקבצים, למשימות, לסימניות ולהגדרות שלה.
+קבוצה היא מקום שבו ארגון, צוות או קהילה יכולים לעבוד יחד. דף הבית שלה מסביר את מטרת הקבוצה ומקשר לשרשורים, לסקרים, לחברים, לקבצים, לרשימות משימות, לסימניות ולהגדרות שלה.
 
-![](orientation_group.png)
+![כותרת הקבוצה All Hands Sailing Club, תיאור וכרטיסי ניווט](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ Loomio הוא כלי לדיון ולקבלת החלטות עבור ארגוני�
 
 דיונים מרכזים את המידע ואת השיחה בנושא מסוים במקום אחד. ניתן לשתף הקשר, לכתוב תגובות, להשיב, להביע תגובות באמצעות סמלים ולהשתמש בסקרים כדי לקדם דיון לקראת מסקנה.
 
-![](orientation_discussion.png)
+![דיון Winter Twilight Racing and On-Water Safety Protocol עם הקשר ותגובות](orientation_discussion.png)
 
 עם הזמן, הדיונים יוצרים תיעוד שניתן לחפש בו של המידע שנבחן ושל ההחלטות שהתקבלו בקבוצה.
 
@@ -67,7 +67,7 @@ Loomio הוא כלי לדיון ולקבלת החלטות עבור ארגוני�
 
 סקרים מסייעים לקבוצה להבין העדפות, לאסוף עצות ולקבל החלטות. תבניות שונות של סקרים תומכות בתהליכים שונים. הצעה מבקשת מאנשים להגיב לדרך פעולה מוצעת ולהסביר את הנימוק לתגובתם.
 
-![](orientation_proposal.png)
+![הצעה למימון Regatta המציגה פרטים ואפשרויות הצבעה: מסכים/ה, נמנע/ת ולא מסכים/ה](orientation_proposal.png)
 
 סקרים יכולים להיות חלק מדיון או להתנהל באופן עצמאי דרך **סקרים** בדף הקבוצה.
 

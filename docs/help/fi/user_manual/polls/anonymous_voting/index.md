@@ -1,18 +1,18 @@
 ---
 title: Anonyymi äänestys
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 7c77ce5b6535a4d2
-  how-anonymous-voting-protects-voters: 3f8c5c16eec1a684
-  while-voting-is-open: 1c5ad89087147fe0
+  how-anonymous-voting-protects-voters: 2c9891f738bf97ac
+  while-voting-is-open: 491eda22af269ec2
   votes-cannot-be-changed: 32a49fe0086b6011
   why-anonymous-votes-do-not-have-reasons: 5e2ed14b4b27af28
   results-and-exports: 4bc36258351da14b
-  participation-verification: 4ab83dc057d21173
+  participation-verification: ee5a199b6f1b8cd2
   reminders: 7e521bf7769ab340
   what-coordinators-and-administrators-can-see: c25b19d34d40fd42
   limits-of-anonymous-voting: fe4df8405b87a0b7
@@ -70,6 +70,8 @@ Näillä tiedoilla ei ole yhteistä tunnistetta, joka yhdistäisi ne. Annettuihi
 
 Tiedot pidetään erillään jo ääntä tallennettaessa. Suoja ei perustu pelkästään nimien piilottamiseen käyttöliittymässä.
 
+![Anonyymi äänestys -valinta kohdassa Lisävalinnat kyselyä luotaessa](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Kun äänestys on avoinna
@@ -83,6 +85,8 @@ Kun joku äänestää:
 - äänestä ei luoda tapahtumaa, ilmoitusta, sähköpostia, kommenttia eikä toimintamerkintää;
 - hänen valinnoistaan ei palauteta kopiota lähettämisen jälkeen; ja
 - näytöllä vahvistetaan vain, että hänen äänensä on tallennettu.
+
+![Avoin anonyymi kysely, jossa vahvistetaan äänesi tallentuneen ja tulosten pysyvän piilossa sulkeutumiseen asti](anonymous_vote_recorded.png)
 
 Osallistumistietoihin ei tallenneta tarkkaa äänestysaikaa, eikä annettuja ääniä järjestetä lähetysajan mukaan.
 
@@ -121,6 +125,8 @@ Anonyymiä kyselyä ei voi avata uudelleen sen sulkeuduttua.
 Anonyymin kyselyn sulkeuduttua kaikki, jotka näkevät sen tulokset, näkevät myös osallistujat. Kukaan ei näe tätä tietoa äänestyksen ollessa avoinna.
 
 Valitse **Näytä äänet**, niin näet luettelon. Siinä näkyy aina, kenellä oli äänioikeus. Luettelo ei koskaan näytä, miten tai milloin kukaan äänesti. Kunkin henkilön kohdalla näkyy, onko hän äänestänyt, vain jos riittävän moni osallistui: vähintään kyselyn päätösvaltaisuuteen vaadittava määrä, jos se on määritetty, ja muussa tapauksessa vähintään puolet äänioikeutetuista. Ääniä on kuitenkin aina oltava vähintään kolme.
+
+![Suljetun anonyymin kyselyn Näytä äänet -osallistujaluettelo, jossa näkyvät äänioikeutetut paljastamatta heidän valintojaan](anonymous_view_votes.png)
 
 Ryhmän jäsenet ja kyselyn äänestäjät näkevät myös, milloin kukin henkilö liittyi ryhmään ja kuka hänet kutsui. Ryhmän ylläpitäjät näkevät lisäksi sähköpostiosoitteet, jotta he voivat erottaa samannimiset henkilöt toisistaan.
 

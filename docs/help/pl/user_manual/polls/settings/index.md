@@ -2,56 +2,56 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 822e5f4ed69852ee
+  proposal-and-poll-templates: 67499372b111a8cb
   add-content: 6811509f271e7050
-  voting-options: 28968995d558db8f
-  edit-voting-options: 692bc37a97a0eea6
+  voting-options: b47ac1f6083b1a21
+  edit-voting-options: 4b5fc1436de19858
   opening-time: e9a9ca1825565db3
   who-can-vote: c9cb72fec8cea6aa
-  more-settings: 6a7cd5bb6e0a9271
+  more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 8f5d05ee4f950079
+  vote-reason: 7a344a90df78511e
   hide-results: a59502626d4b75c6
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: b26fc41e19371d54
+  managing-polls: 44d457c956ea2ae5
   edit-poll: d544d21f39ce060f
   save-as-template: 2ddaebfb13ea40e4
-  notification-history: f132def867659f30
+  notification-history: d74b1b46e1d493c9
   export-poll: d94d6cba846d9b25
-  print: 8caef79f1356f7c4
-  delete: 10850ca0cae15f77
+  print: 2da2e01156057ab4
+  delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
 generated:
   introduction: 198fdbc12b7f8d97
   setting-up-a-proposal-or-poll: 92fce26ba075c520
-  proposal-and-poll-templates: a30590bab66fd702
+  proposal-and-poll-templates: cbf865147c394692
   add-content: d6ea941818171b86
-  voting-options: f39fb9a9fcf58bf1
-  edit-voting-options: 63623a825eb635c3
+  voting-options: b5639b12cc3c6dbc
+  edit-voting-options: 9f22aac70af553af
   opening-time: fc8961ce348e3092
   who-can-vote: 6f605eaad0a3c216
-  more-settings: 99e5bb0a5156691c
+  more-settings: 10f9e534fc5cf130
   reminder: 24befdc33bb4cba3
   anonymous-voting: 55a9d3a97c7f8ead
-  vote-reason: 2567af76a87ca5d7
+  vote-reason: 7f352c57647944f9
   hide-results: eaec70f1c49b2a99
   editing-settings-before-voting-opens: d2cff0b448cdcb6e
-  managing-polls: 7141351b95c21905
+  managing-polls: 21c8a4b1dcb40264
   edit-poll: d7b4baec38e2b130
   save-as-template: f4b788240f452bc4
-  notification-history: b03d8c83cc5560b0
+  notification-history: a231737fb0070c0b
   export-poll: 8c50936df84c051b
-  print: 4f71efc6f39684ed
-  delete: fae769981c3d86ac
+  print: 12ddcd6c6be4cef0
+  delete: 1f0179edd9a91c18
   save-bookmark: cd3309148767c7cf
 title: Ustawienia
 title_source: 74a883a037bc227f
 title_generated: cbe8870c0411fa6c
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -70,8 +70,6 @@ Skonfiguruj sposób działania propozycji lub ankiety, kto może głosować i ja
 ### Szablony propozycji i ankiet
 
 Wybierz szablon propozycji lub ankiety, którego chcesz użyć.
-
-![](proposal_templates.png)
 
 ![Formularz propozycji: tytuł i szczegóły, opcje głosu, czas trwania, kto może głosować oraz zwinięty panel Więcej ustawień](proposal_new.png)
 
@@ -98,8 +96,6 @@ Każdy szablon zawiera domyślne opcje głosu. W zależności od szablonu możes
 - Przeciągnij uchwyt, aby zmienić kolejność opcji głosu.
 - Wybierz **Dodaj opcję**, aby dodać opcję głosu, jeśli szablon pozwala na własne opcje.
 
-![](vote_options.png)
-
 <!-- translation-section: edit-voting-options -->
 
 ### Edytuj opcje głosu
@@ -111,7 +107,7 @@ Wybierz ikonę ołówka obok opcji głosu, aby ją edytować:
 - **Znaczenie:** Zdanie wyjaśniające, co oznacza wybór tej opcji.
 - **Pytanie o powód:** Pytanie zachęcające głosujących do wyjaśnienia swojego wyboru.
 
-![](proposal_edit_option.png)
+![Okno Edytuj opcję głosu pokazujące Nazwę opcji, Ikonę, Znaczenie i Pytanie o powód](proposal_edit_option.png)
 
 <!-- translation-section: opening-time -->
 
@@ -143,7 +139,7 @@ Po uruchomieniu ankiety z ustawieniem **Tylko wybrane osoby** otworzy się okno 
 
 Otwórz **Więcej ustawień**, aby skonfigurować przypomnienia, anonimowe głosowanie, powody głosów, widoczność wyników, [kworum](/en/user_manual/polls/quorum/), [głosowanie ważone](/en/user_manual/polls/weighted_voting/) i opcję **Pokaż opcje w kolejności losowej** (dostępną w ankietach typu Wybór, Ocena, Podział i Ranking, aby ograniczyć wpływ kolejności opcji na oddawane głosy).
 
-![](settings_advanced.png)
+![Rozwinięty panel Więcej ustawień pokazujący przypomnienia, anonimowe głosowanie, powody głosów, widoczność wyników, kworum i głosowanie ważone](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 
@@ -183,8 +179,6 @@ Poproś głosujących o wyjaśnienie, dlaczego oddają taki głos. Dostępne ust
 - **Wymagane:** Każdy głosujący musi podać powód.
 - **Wyłączone:** Usuwa pole powodu głosu.
 
-![](vote_reason_options.png)
-
 Ustawienia warunkowe zależą od ikony głosu, a nie od nazwy opcji, więc nadal obowiązują, jeśli zmienisz nazwę Nie zgadzam się na Sprzeciw. Domyślnym ustawieniem szablonu Zgoda jest **Wymagane w przypadku wyrażenia sprzeciwu lub zablokowania**, szablonu Konsensus — **Wymagane przy blokowaniu**, a pozostałych szablonów — **Opcjonalnie**. Autor ankiety może zmienić to ustawienie dla konkretnej ankiety.
 
 **Ogranicz powód do maksymalnie 500 znaków:** Domyślnie zaznaczone, aby powody głosów były zwięzłe. Odznacz tę opcję, aby umożliwić podawanie dłuższych powodów.
@@ -210,7 +204,7 @@ Przed rozpoczęciem głosowania każda osoba z uprawnieniami do edytowania ankie
 
 Otwórz menu z trzema kropkami w prawym dolnym rogu ankiety.
 
-![](proposal_edit.png)
+![Karta ankiety z otwartym menu zarządzania pod trzema kropkami](proposal_edit.png)
 
 <!-- translation-section: edit-poll -->
 
@@ -232,7 +226,7 @@ Administratorzy grupy mogą zapisywać szablony. Członkowie również mogą je 
 
 **Historia powiadomień** pokazuje, kto otrzymał powiadomienie i czy każde z powiadomień zostało przeczytane.
 
-![](proposal_notification_history.png)
+![Okno Historia powiadomień pokazujące, kto otrzymał powiadomienie o ankiecie i czy każde z powiadomień zostało przeczytane](proposal_notification_history.png)
 
 <!-- translation-section: export-poll -->
 
@@ -246,15 +240,13 @@ Wybierz **Eksport**, aby pobrać status i wyniki ankiety jako plik arkusza kalku
 
 Otwórz menu z trzema kropkami w wątku i wybierz **Drukuj**, aby otworzyć widok HTML dyskusji i jej ankiet przygotowany do druku. Możesz go wydrukować lub zapisać jako plik PDF do publikacji lub archiwizacji.
 
-![](proposal_print.png#width-80)
+![Raport HTML dyskusji i wyników jej ankiet przygotowany do druku](proposal_print.png#width-80)
 
 <!-- translation-section: delete -->
 
 ### Usuń
 
 Wybierz **Usuń** i potwierdź, aby trwale usunąć ankietę. Usuniętych ankiet nie można przywrócić. W wątku pozostaje oznaczenie **Pozycja usunięta**.
-
-![](proposal_delete.png)
 
 <!-- translation-section: save-bookmark -->
 

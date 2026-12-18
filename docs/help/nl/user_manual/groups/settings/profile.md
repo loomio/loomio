@@ -1,18 +1,18 @@
 ---
 title: Groepsprofiel
-source_revision: 3bf04f599c3613a82b760ca15304d9e8c4c1506c
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-18'
 sections:
-  introduction: ec55705bb0966c86
+  introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
   handle: 1c011667a0c1e27b
 generated:
-  introduction: e2247df3f6f7d735
+  introduction: d4e48afb30e02c95
   description: 00bd7f66449a9841
   cover-image-and-logo: 8fe13296d52ccc52
   name: 279bd3e438a21559
@@ -25,7 +25,7 @@ title_generated: e84dc76a211317f6
 
 # Groepsprofiel
 
-Op het tabblad Profiel stel je in hoe jouw groep wordt herkend en voorgesteld. Open **Instellingen** op de groepspagina, selecteer **Bewerk groepsinstellingen** en kies **Profiel**.
+Op de profielpagina stel je in hoe jouw groep wordt herkend en voorgesteld. Open **Instellingen** op de groepspagina en kies **Profiel**.
 
 ![Instellingen voor het groepsprofiel](group_profile.png)
 

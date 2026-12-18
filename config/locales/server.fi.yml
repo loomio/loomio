@@ -430,14 +430,6 @@ fi:
     reset_email_timeframe: Sähköpostin saapuminen voi kestää jopa 5 minuuttia. Jos se ei tule näkyviin, muista tarkistaa roskapostikansiosi.
     length_restriction: Salasanan tulee olla vähintään 8 merkkiä pitkä.
     forbidden_passwords: Yleiset salasanat, kuten "salasana", ovat kiellettyjä tilisi suojaamiseksi.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Tehtävämuistutus: %{name}'
-      greeting: 'Hei %{name}, seuraavan tehtävän määrä on %{due}:'
-      view_task: Näytä sivustolla %{site_name}
-      update_or_comment: Jos olet jo suorittanut tämän tehtävän, rastita se. Jos se ei ole valmis, jaa edistymispäivitys.
-      due_today: tänään
-      due_in_count_days: "%{count} päivässä"
   group_mailer:
     resend: 'MUISTUTUS: %{member} odottaa sinua liittymään %{group_name}'
     destroy_warning:

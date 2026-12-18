@@ -1,30 +1,30 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
   send-the-invitations: f12fc1806394f916
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: 511352ddf0749cdc
-  invite-people-to-vote-in-a-poll: d76c545c8c490cc3
-  choose-an-audience: ebe8741cdcc5447e
-  check-your-recipients: dacdcb8c43acfb0d
+  invite-people-to-vote-in-a-poll: 241d15666d9bda2a
+  choose-an-audience: c60ca156a74d72dc
+  check-your-recipients: a2d70cc6e4ba38e0
   invite-guests-or-experts: 7df110eb169e0267
   send-the-invitations: '08bddc75e353bd70'
   engage-people-while-a-poll-is-running: 066415dc7cefad25
   add-voters-to-the-poll: 0be6f3c6ea3cb11e
   remove-people-from-the-poll: 591429c489188a54
   remind-people-to-vote: 9f97062d96991a13
-  view-notification-history: cb16cfbdf1292381
+  view-notification-history: e0caef092a4e67b1
   close-early: 48fd2b00feb8460c
   reopen: 152840fdafed2f56
 title: Halda hääletajaid
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: 0da1f75542a5bda4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-18'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -51,8 +51,6 @@ Kasuta valikut **Halda hääletajaid**, et anda inimestele hääl ja kutsuda nei
 ## Kutsu inimesi hääletama
 
 Kui alustad hääletust valikuga **Ainult valitud inimesed**, avaneb **Halda hääletajaid** automaatselt. Saad selle avada ka hääletuse juures, valides **Halda hääletajaid**.
-
-![Nupp Halda hääletajaid hääletuse allosas](proposal_after_start.png)
 
 <!-- translation-section: choose-an-audience -->
 
@@ -72,15 +70,13 @@ Soovituste nägemiseks vali tühi väli **Otsi või kutsu hääletajaid**. Need 
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Vali sihtrühm, et kutsuda need inimesed korraga. Näiteks valiku **Oatmilk Cooperative** valimine hõlmab kõiki selle grupi liikmeid. Saad valida ka ühendatud jututoa, et postitada kutse sinna — jututuppa postitamine ei lisa selle liikmeid hääletajateks.
+Vali sihtrühm, et kutsuda need inimesed korraga. Näiteks valiku **All Hands Sailing Club** valimine hõlmab kõiki selle grupi liikmeid. Saad valida ka ühendatud jututoa, et postitada kutse sinna — jututuppa postitamine ei lisa selle liikmeid hääletajateks.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Kontrolli, kes on kaasatud
 
 Pärast sihtrühma valimist näitab väli selle nime ja kaasatud inimeste arvu. Kontrolli seda arvu enne kutse saatmist.
-
-![Valitud on Oatmilk Cooperative ja välja all kuvatakse saajate arv](proposal_invite_members.png)
 
 Vali sihtrühma nimi, et laiendada see üksikuteks inimesteks. Seejärel saad valida inimese kõrval **×**, et ta sellest kutsest välja jätta. See ei eemalda teda grupist.
 
@@ -142,7 +138,7 @@ Vali hääletusel **Tuleta meelde**, vali saajad (näiteks **Inimesed, kes pole 
 
 Ava hääletuse kolme punktiga menüü (**⋯**) ja vali **Teavituste ajalugu**, et näha, keda kutsuti, millal iga kutse saadeti ja kas seda loeti, kui see teave on saadaval.
 
-![Teavituste ajalugu, mis näitab hääletuse kutse saajaid](../../discussions/notifying_people/poll_notification_example.png)
+![Teavituste ajalugu, mis näitab hääletuse kutse saajaid](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

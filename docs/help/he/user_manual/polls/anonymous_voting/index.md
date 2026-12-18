@@ -1,18 +1,18 @@
 ---
 title: הצבעה אנונימית
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 56a080eff9bfc959
-  how-anonymous-voting-protects-voters: 1b7386b8731a2331
-  while-voting-is-open: 8620879c87d11988
+  how-anonymous-voting-protects-voters: 04ffe1e0167d7c1d
+  while-voting-is-open: 5d1d98fcaca292f5
   votes-cannot-be-changed: 293d0d20aea71bae
   why-anonymous-votes-do-not-have-reasons: f14e05804034666c
   results-and-exports: a169202916e243f8
-  participation-verification: 19047ad9ed28e7ea
+  participation-verification: 7daf8735a7fc8212
   reminders: 8106da86be6a90dc
   what-coordinators-and-administrators-can-see: 4af2870b2a62cb27
   limits-of-anonymous-voting: e28a1618f79ff02c
@@ -70,6 +70,8 @@ title_generated: 1097c4f1c00530f0
 
 ההפרדה הזאת מתבצעת בעת שמירת ההצבעה — היא אינה מסתמכת רק על הסתרת שמות בממשק.
 
+![הגדרת הצבעה אנונימית תחת הגדרות נוספות בעת יצירת סקר](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## כל עוד ההצבעה פתוחה
@@ -83,6 +85,8 @@ title_generated: 1097c4f1c00530f0
 - לא נוצרים אירוע הצבעה, התראה, הודעת דוא״ל, תגובה או רישום פעילות;
 - לא מוחזר עותק של הבחירות לאחר השליחה; וכן
 - המסך מאשר רק שההצבעה נרשמה.
+
+![סקר אנונימי פתוח המאשר שההצבעה נרשמה עם תוצאות מוסתרות עד לסגירה](anonymous_vote_recorded.png)
 
 רשומת ההשתתפות אינה שומרת את הזמן המדויק שבו בוצעה ההצבעה, וההצבעות שנשלחו אינן מסודרות לפי זמן השליחה.
 
@@ -121,6 +125,8 @@ Loomio אינו מפרסם מזהי הצבעות, סדר שליחה או זמנ�
 לאחר סגירת סקר אנונימי, כל מי שיש להם גישה לתוצאות שלו יכולים לראות מי השתתפו. מידע זה אינו גלוי לאיש כל עוד ההצבעה פתוחה.
 
 יש לבחור **הצג הצבעות** כדי לראות את הרשימה. הרשימה מציגה תמיד למי הייתה זכות הצבעה, ולעולם אינה מציגה כיצד הצביעו או מתי. המידע אם כל אדם הצביע מופיע רק אם מספיק אנשים השתתפו: לפחות המניין שנקבע לסקר, אם נקבע מניין; אחרת, לפחות מחצית מבעלי זכות ההצבעה, ובכל מקרה לא פחות משלוש הצבעות.
+
+![רשימת ההשתתפות תחת הצג הצבעות בסקר אנונימי סגור המציגה את בעלי זכות ההצבעה מבלי לחשוף את בחירותיהם](anonymous_view_votes.png)
 
 חברי הקבוצה והמצביעים בסקר יכולים לראות גם מתי כל אדם הצטרף לקבוצה ומי שלחו את ההזמנה להצטרף. מנהלי הקבוצה יכולים לראות גם כתובות דוא״ל, כדי להבחין בין אנשים בעלי אותו שם.
 

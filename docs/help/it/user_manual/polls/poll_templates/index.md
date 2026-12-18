@@ -1,10 +1,10 @@
 ---
 title: Modelli di sondaggio
-source_revision: 3f3249b79d74c9f47d03ba2e119fd499ef49aef7
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-28'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -12,13 +12,13 @@ sections:
   template-title-subtitle-and-help: 5a3f6c78e32fb066
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: e6ef2fb08eb66840
+  response-options: b2fb1caa6939e931
   duration-and-settings: 9b3c78d3c0d4986a
-  manage-the-template-list: a58617ec50baf468
-  save-a-poll-as-a-template: 36dc7b5d410d0eea
-  start-a-new-template: 4f14910d88b22de8
-  configure-the-template: 5fdb36299dd771b8
-  edit-a-default-template: 6f1e7050d20ed373
+  manage-the-template-list: 6cf67eb9842fc1b3
+  save-a-poll-as-a-template: f7ef585046189deb
+  start-a-new-template: 2befd7a648b200f3
+  configure-the-template: 3c475f5b34fb061d
+  edit-a-default-template: 1b5ee9581264bcc9
 generated:
   introduction: becd5d6817fcf299
   who-can-manage-templates: 0cdd889436df0e8b
@@ -26,13 +26,13 @@ generated:
   template-title-subtitle-and-help: 6aeb7ead94a4e606
   voting-method: 74a5de19e7ab4900
   example-title-details-and-tags: 6dd2e2c3fc8b3fb1
-  response-options: 20d4743edb8fa177
+  response-options: 9de8111f144d24d2
   duration-and-settings: b9d6d1551497e53b
-  manage-the-template-list: 025faa77d8baa123
-  save-a-poll-as-a-template: de64c8c664a56966
-  start-a-new-template: 87cf012ae10f52a8
-  configure-the-template: 812cde586d2af82c
-  edit-a-default-template: 652bc17758f47410
+  manage-the-template-list: cf794fe63a5d6460
+  save-a-poll-as-a-template: 05e1dba1e3a6b7b5
+  start-a-new-template: f40e41bd54c98931
+  configure-the-template: 812f07268caea0c5
+  edit-a-default-template: 0dc16dfaedd2de36
 title_source: 114cca246e357304
 title_generated: ea088d8e86a3eb3c
 ---
@@ -59,8 +59,6 @@ Il modello inserisce un'introduzione, contenuti di esempio, opzioni e impostazio
 
 Per riutilizzare una proposta o un sondaggio esistente, apri il relativo menu delle azioni e seleziona **Salva come modello**.
 
-![Una proposta con il menu delle azioni aperto e Salva come modello evidenziato](save_as_template.png)
-
 Le date della votazione, gli elettori, i voti, i risultati e la conclusione del sondaggio non vengono salvati nel modello.
 
 <!-- translation-section: start-a-new-template -->
@@ -69,7 +67,7 @@ Le date della votazione, gli elettori, i voti, i risultati e la conclusione del 
 
 Apri l'elenco dei modelli e seleziona **Nuovo modello**. Parti da un esempio o da un modello vuoto, poi scegli il gruppo che lo userà.
 
-![](proposal_template_setting.png)
+![L'elenco dei modelli di sondaggio con il pulsante Nuovo modello evidenziato](proposal_template_setting.png)
 
 <!-- translation-section: edit-a-default-template -->
 
@@ -77,15 +75,13 @@ Apri l'elenco dei modelli e seleziona **Nuovo modello**. Parti da un esempio o d
 
 Per adattare un modello predefinito come **Consenso**, apri il suo menu delle azioni e seleziona **Modifica modello**. Questa opzione è disponibile per gli amministratori del gruppo. Il salvataggio crea un modello personalizzato per il tuo gruppo e nasconde la versione predefinita dall'elenco dei modelli del gruppo.
 
-![Il modello predefinito Consenso con l'azione Modifica modello visibile](edit_default_template.png)
-
 <!-- translation-section: configure-the-template -->
 
 ## Impostazioni del modello
 
 Assegna al modello un nome e un sottotitolo che descrivano quando usarlo. Modifica gli altri campi per rendere il modello pronto al riutilizzo, poi seleziona **Salva modello**. Il modello apparirà quando le persone avviano una nuova proposta o un nuovo sondaggio.
 
-[![Il modulo completo del modello Processo di consenso per una modifica al regolamento](poll_template_new.png)](poll_template_new.png)
+![Il modulo del modello di sondaggio Regatta funding motion che mostra titolo, sottotitolo, testo di aiuto e metodo di voto](poll_template_new.png)
 
 Per i sondaggi autonomi, **Solo gli amministratori possono aggiungere allegati** consente solo agli amministratori della conversazione e agli amministratori del gruppo di aggiungere nuovi file e immagini incorporate, anche nelle risposte al sondaggio e nelle repliche. I sondaggi all'interno di una conversazione esistente seguono l'impostazione degli allegati di quella conversazione. La modifica di un modello influisce solo sui sondaggi futuri.
 
@@ -128,8 +124,6 @@ Metodi come Proposta e Scelta ti permettono di configurare le opzioni di rispost
 - **Senso**: cosa comunica la scelta dell'opzione; e
 - **Richiesta di motivazione**: la domanda mostrata quando qualcuno spiega il proprio voto.
 
-![](poll_type_edit_option.png)
-
 Definisci le opzioni in modo che i partecipanti possano distinguerle senza dover fare supposizioni. I significati devono corrispondere alle regole decisionali effettivamente usate dal tuo gruppo.
 
 <!-- translation-section: duration-and-settings -->
@@ -151,7 +145,7 @@ Usa il menu delle azioni accanto a un modello per:
 - **Nascondere**: nasconderlo alle persone che avviano votazioni; oppure
 - **Cancella**: eliminare un modello personalizzato che non serve più.
 
-![L'elenco dei modelli del gruppo con il menu delle azioni del modello Processo di consenso per una modifica al regolamento aperto](template_manage.png)
+![L'elenco dei modelli del gruppo con il menu delle azioni di Regatta funding motion aperto](template_manage.png)
 
 Seleziona **Mostra modelli nascosti** per controllare o ripristinare i modelli nascosti. Puoi nascondere o adattare i modelli predefiniti per il tuo gruppo, ma non puoi eliminarli.
 

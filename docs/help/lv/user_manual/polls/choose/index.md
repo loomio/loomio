@@ -2,27 +2,27 @@
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
-  example-set-a-planning-meeting-agenda: ceca06a3f71f9d74
-  set-up-the-poll: 60f258f0eedb6323
-  vote: 958df5aed5589661
-  read-the-results: da240100a27bb2b4
-  share-an-outcome: f6afc1713b921265
+  example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
+  set-up-the-poll: 8d4447349b731701
+  vote: 396dbdb92bce1473
+  read-the-results: 7460ec3cc864d30d
+  share-an-outcome: 24ba9ecf805d20c8
 generated:
   introduction: 581bd154e4e8e86b
   when-to-use-choose: f6c8fe3a36640a5e
-  example-set-a-planning-meeting-agenda: edd9e3c39bc40d9f
-  set-up-the-poll: 11372e4430f7f47d
-  vote: be25c50836b591a4
-  read-the-results: 32eaa6f7dfd0ecf1
-  share-an-outcome: 7eb7654d0919b7fb
+  example-set-a-planning-meeting-agenda: 64b531ce103e3a6b
+  set-up-the-poll: ea98762ff92bc2ee
+  vote: 31d8fc88282e119c
+  read-the-results: 88c30ddddb6212de
+  share-an-outcome: 9b35744e1815c278
 title: Izvēle
 title_source: c7f937836f5d82d5
 title_generated: 1e43c2c961930c46
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -46,35 +46,31 @@ Izvēle fiksē atlases, nevis priekšroku stiprumu vai secību. Izmanto [Vērtē
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
-## Piemērs: plānošanas sapulces darba kārtības izveide
+## Piemērs: komitejas sapulces darba kārtības izveide
 
-Oatmilk Cooperative ir jāizlemj, kurām atkārtoti lietojamo pudeļu izmēģinājuma daļām nākamajā plānošanas sapulcē jāatvēl visvairāk laika. Aptaujā katram dalībniekam tiek lūgts izvēlēties līdz divām tēmām. Tās aprakstā ir paskaidrots, kā rezultāti tiks izmantoti, un katrs variants ietver pietiekami daudz informācijas, lai to varētu atšķirt no pārējiem.
+All Hands Sailing Club ir jāizlemj, kurām tēmām nākamās nedēļas komitejas sapulcē jāatvēl visvairāk laika. Aptaujā katram dalībniekam tiek lūgts izvēlēties līdz divām tēmām. Tās aprakstā ir paskaidrots, kā rezultāti tiks izmantoti, un katrs variants ietver pietiekami daudz informācijas, lai to varētu atšķirt no pārējiem.
 
 <!-- translation-section: set-up-the-poll -->
 
 ## Izveido aptauju
 
-Ievadi konkrētu jautājumu kā aptaujas nosaukumu. Sadaļā **Apraksts** paskaidro, kas dalībniekiem jāņem vērā un kā rezultāti tiks izmantoti. Pievieno katru variantu, pēc tam iestati **Minimālais izvēļu skaits** un **Maksimālais izvēļu skaits**.
+Ievadi konkrētu jautājumu kā aptaujas nosaukumu. Sadaļā **Detaļas** paskaidro, kas dalībniekiem jāņem vērā un kā rezultāti tiks izmantoti. Pievieno katru variantu, pēc tam iestati **Minimālais izvēļu skaits** un **Maksimālais izvēļu skaits**.
 
-![](form.png)
+![Izvēles aptaujas forma ar nosaukumu, detaļām, variantiem, kā arī minimālo un maksimālo izvēļu skaitu](form.png)
 
 Iestati abus ierobežojumus uz 1, ja dalībniekiem jāizvēlas tieši viens variants. Iestati lielāku maksimumu, ja vēlies izveidot īso sarakstu. Izvairies atļaut tik daudz izvēļu, ka dalībnieki var izvēlēties gandrīz katru variantu, jo tas padara rezultātus mazāk noderīgus.
 
 Noklikšķini uz zīmuļa ikonas blakus variantam, lai pievienotu tā nozīmi vai papildu skaidrojumu. Tas palīdz gadījumos, kad īsu varianta nosaukumu var saprast dažādi.
 
-![](edit_option.png)
-
 Sadaļā **Vairāk iestatījumu** ieslēdz **Rādīt variantus nejaušā secībā**, lai nepiešķirtu priekšrocību pirmajam variantam.
-
-![](random_order.png)
 
 <!-- translation-section: vote -->
 
 ## Balso
 
-Dalībnieki izvēlas sev tīkamākos variantus noteikto minimālo un maksimālo ierobežojumu robežās. Šajā piemērā balsotājs izvēlas **Kafejnīcu savākšanas grafiks** un **Mazgāšanas darbplūsma**, pēc tam pievieno balss pamatojumu, sasaistot šīs izvēles ar izmēģinājumu.
+Dalībnieki izvēlas sev tīkamākos variantus noteikto minimālo un maksimālo ierobežojumu robežās. Šajā piemērā balsotājs izvēlas **Ziemas sacensību kalendārs** un **Jauniešu stipendiju kritēriji**, pēc tam pievieno balss pamatojumu, paskaidrojot, kāpēc abām tēmām nepieciešama komitejas vienošanās.
 
-![](voting.png)
+![Balsošana Izvēles aptaujā ar divām izvēlētām darba kārtības tēmām un ievadītu balss pamatojumu](voting.png)
 
 Balss pamatojums var paskaidrot, kāpēc variants ir svarīgs un kādu darbu dalībnieki sagaida tā ietvaros. Ja pamatojumi ir svarīgi lēmumam, iestati balss pamatojuma prasību pirms aptaujas sākšanas.
 
@@ -84,14 +80,12 @@ Balss pamatojums var paskaidrot, kāpēc variants ir svarīgs un kādu darbu dal
 
 Rezultāti rāda visu izvēļu daļu, ko saņēmis katrs variants, cik balsotāju to izvēlējās un kuri nav balsojuši. Tā kā katrs cilvēks varēja izvēlēties divus variantus, procenti rāda izvēļu daļu, nevis cilvēku procentuālo daļu.
 
-![](results.png)
+![Izvēles aptaujas rezultāti, kuros redzama katras darba kārtības tēmas izvēļu daļa un balsotāju skaits](results.png)
 
-Šajā piemērā variantam **Kafejnīcu savākšanas grafiks** ir trīs izvēles. Variantiem **Mazgāšanas darbplūsma** un **Atgriešanas rādītāju pārskati** katram ir pa divām. Rezultāti pamato vislielākā darba kārtības laika atvēlēšanu kafejnīcu savākšanai, savukārt organizators joprojām izlemj, kā sadalīt atlikušo laiku starp tēmām ar vienādu balsu skaitu.
+Šajā piemērā variantam **Ziemas sacensību kalendārs** ir četras izvēles, **Jauniešu stipendiju kritēriji** — trīs, **Elinga vinčas remonts** — divas, bet **Piektdienas vakara grila dežūru grafiks** — viena. Rezultāti pamato vislielākā darba kārtības laika atvēlēšanu ziemas sacensību kalendāram un jauniešu stipendiju kritērijiem.
 
 <!-- translation-section: share-an-outcome -->
 
 ## Kopīgo secinājumu
 
 Kad aptauja tiek slēgta, kopīgo secinājumu. Norādi, ko grupa darīs ar balsojuma iznākumu, tostarp kā tiek izšķirts vienāds balsu skaits. Skati [Kopīgo secinājumu](/en/user_manual/polls/intro_to_decisions#5-share-an-outcome), lai uzzinātu, kā darbojas secinājumi.
-
-![Secinājums, kas kafejnīcu savākšanai atvēl visvairāk sanāksmes laika](outcome.png)

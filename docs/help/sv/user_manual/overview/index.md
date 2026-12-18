@@ -2,27 +2,27 @@
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
-  groups: ce8a9f06135ddefe
-  discussions: 8d14b581f16f5da2
-  polls-and-proposals: 49ef84f1578aca12
+  groups: 804277040fede051
+  discussions: e8851655f2f495e4
+  polls-and-proposals: 43e6352f440e586c
   try-it-out: 362efa0fab0f53c9
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 65c90b92027adaa4
   how-loomio-works: 9cff971bf82a77d1
-  groups: 164c7b04ebd413f0
-  discussions: 98ffd7a9f4d025af
-  polls-and-proposals: b5d972e501ac7bb4
+  groups: aca720efcc434d6a
+  discussions: eebb9554198a64c4
+  polls-and-proposals: 0de74001257009ac
   try-it-out: c35609627eac82ba
   how-people-use-loomio: 764d0c26517d8874
 title: Kom igång
 title_source: 831d0f72d242b7d1
 title_generated: '09d42dba98465e09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +47,9 @@ Loomio har tre huvuddelar: grupper, diskussioner och omröstningar.
 
 ### Grupper
 
-En grupp är en plats där en organisation, ett team eller en gemenskap kan arbeta tillsammans. Gruppens startsida beskriver gruppens syfte och länkar till dess trådar, omröstningar, medlemmar, filer, uppgifter, bokmärken och inställningar.
+En grupp är en plats där en organisation, ett team eller en gemenskap kan arbeta tillsammans. Gruppens startsida beskriver gruppens syfte och länkar till dess trådar, omröstningar, medlemmar, filer, checklistor, bokmärken och inställningar.
 
-![](orientation_group.png)
+![Grupphuvud, beskrivning och navigeringskort för All Hands Sailing Club](orientation_group.png)
 
 <!-- translation-section: discussions -->
 
@@ -57,7 +57,7 @@ En grupp är en plats där en organisation, ett team eller en gemenskap kan arbe
 
 Diskussioner samlar information och samtal om ett ämne på ett ställe. Deltagarna kan dela kontext, kommentera, svara, reagera och använda omröstningar för att föra en diskussion fram till en slutsats.
 
-![](orientation_discussion.png)
+![Diskussionen Winter Twilight Racing and On-Water Safety Protocol med kontext och kommentarer](orientation_discussion.png)
 
 Med tiden skapar diskussionerna en sökbar historik över den information din grupp har tagit ställning till och de beslut den har fattat.
 
@@ -67,7 +67,7 @@ Med tiden skapar diskussionerna en sökbar historik över den information din gr
 
 Omröstningar hjälper en grupp att förstå deltagarnas preferenser, samla in råd och fatta beslut. Olika omröstningsmallar stöder olika processer. Ett förslag ber deltagarna att ta ställning till ett föreslaget handlingssätt och förklara anledningen till sitt svar.
 
-![](orientation_proposal.png)
+![Förslag om regattafinansiering med detaljer och röstningsalternativen Håller med, Avstår och Håller inte med](orientation_proposal.png)
 
 Omröstningar kan ingå i en diskussion eller genomföras fristående via **Omröstningar** på en gruppsida.
 

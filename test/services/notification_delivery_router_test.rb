@@ -61,6 +61,7 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
       "poll_expired" => NotificationDeliveryRouters::PollExpired,
       "poll_reminder" => NotificationDeliveryRouters::PollEvent,
       "reaction_created" => NotificationDeliveryRouters::ReactionCreated,
+      "task_due" => NotificationDeliveryRouters::TaskDue,
       "unknown_sender" => NotificationDeliveryRouters::UnknownSender,
       "user_added_to_group" => NotificationDeliveryRouters::UserAddedToGroup,
       "user_mentioned" => NotificationDeliveryRouters::UserMentioned
@@ -111,6 +112,7 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
       "poll_expired" => @poll,
       "poll_reminder" => @poll,
       "reaction_created" => reaction,
+      "task_due" => discussions(:discussion),
       "unknown_sender" => received_email,
       "user_added_to_group" => membership,
       "user_mentioned" => discussions(:discussion)
@@ -1286,6 +1288,30 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
       CloseExpiredPollWorker.perform_now(@poll.id)
     end
     assert_not_nil @poll.reload.closed_at
+  end
+
+  test "discarded discussion subjects are skipped during queued routing" do
+    discussion = DiscussionService.create(
+      params: { title: "Discarded nomination", group_id: groups(:group).id },
+      actor: @author
+    )
+    item = discussion.created_topic_item
+    notification = Notification.create!(
+      kind: "new_discussion",
+      subject: item,
+      actor: @author,
+      recipient_user_ids: [users(:user).id]
+    )
+    discussion.discard!
+    notification.reload
+
+    assert_not NotificationDeliveryRouter.routable?(notification)
+    assert_empty NotificationDeliveryRouter.for(notification).route!
+    assert_empty notification.notification_deliveries
+  end
+
+  test "routing jobs enqueue inside the notification transaction to avoid post-commit stranding" do
+    assert_equal false, RouteNotificationDeliveriesWorker.enqueue_after_transaction_commit
   end
 
   private

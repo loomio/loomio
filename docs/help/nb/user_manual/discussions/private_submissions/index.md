@@ -3,22 +3,22 @@ sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: 8c4f758486aeeb2b
   enable-private-submissions: 244e39bbb1000552
   set-up-a-private-submission-process: f9bf68af84cfad15
-  make-a-submission: eb5e1e992446b6ca
+  make-a-submission: 4db2f79f4f691351
   review-submissions: 5b3aa14de88e3b92
 title: Samle inn private innsendelser
 title_source: e82ab76916d594f4
 title_generated: be47c7e783144bc0
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,6 +74,8 @@ Når du aktiverer denne tillatelsen, blir ikke gruppens diskusjoner offentlige. 
 ## Send inn
 
 Innsenderen åpner undergruppen og velger **Ny tråd**. Loomio viser undergruppens diskusjonsmaler. Innsenderen velger riktig mal, svarer på spørsmålene og starter diskusjonen.
+
+![Visning for ikke-medlemmer av den lukkede undergruppen Youth Scholarships som viser knappen Ny tråd og ingen private innsendelser fra andre søkere](non_member_submission_view.png)
 
 Diskusjonen tilhører undergruppen, og Loomio legger til innsenderen som gjest i tråden, ikke som medlem av undergruppen. Innsenderen kan delta i sin egen tråd sammen med vurderingsteamet, men kan ikke se andre private diskusjoner eller innsendelser i undergruppen.
 

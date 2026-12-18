@@ -1,21 +1,21 @@
 ---
 title: 非公開の提出物を集める
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/private_submissions/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 4ec7d13335b07a50
   enable-private-submissions: 013e00c5ac4d7a7e
   set-up-a-private-submission-process: cb0361b8044af3e3
-  make-a-submission: cbd92f58d6a8840e
+  make-a-submission: 6569e9bec0df508c
   review-submissions: 267be9e3c705c196
 generated:
   introduction: 19fe9776814221b8
   enable-private-submissions: fb526ef345eb9eff
   set-up-a-private-submission-process: f0bf9bf6dae4fbe2
-  make-a-submission: 977c2b0cc7ad8c50
+  make-a-submission: 7f9798c3ac1e5424
   review-submissions: b3c31f7fef2f862f
 title_source: e82ab76916d594f4
 title_generated: e77e8ea86bd50b88
@@ -74,6 +74,8 @@ title_generated: e77e8ea86bd50b88
 ## 提出する
 
 提出者はサブグループを開き、**新しいスレッド**を選択します。Loomioに、そのサブグループのディスカッションのテンプレートが表示されます。提出者は適切なテンプレートを選び、質問に回答してディスカッションを始めます。
+
+![Youth Scholarshipsの閉鎖サブグループの非メンバー向け表示。「新しいスレッド」ボタンが表示され、ほかの応募者からの非公開の提出物は表示されていない](non_member_submission_view.png)
 
 ディスカッションはサブグループに属し、Loomioは提出者をそのスレッドにゲストとして追加します。提出者はサブグループのメンバーにはなりません。自分のスレッドで審査チームとやり取りできますが、サブグループ内のほかの非公開ディスカッションや提出物を見ることはできません。
 

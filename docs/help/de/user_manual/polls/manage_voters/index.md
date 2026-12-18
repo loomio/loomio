@@ -1,37 +1,37 @@
 ---
 title: Abstimmende verwalten
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: e9cc8e930bcf7ef5
+  invite-people-to-vote-in-a-poll: 33932fd94c96350f
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: baa6578549be6f09
-  view-notification-history: f7f305618cb0346f
+  view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
-  choose-an-audience: 6cb6f0d75ded977e
-  check-your-recipients: 56a7d1a92377b4ff
+  choose-an-audience: 1e834ad50b699686
+  check-your-recipients: a3c7d47cd2674aed
   send-the-invitations: f12fc1806394f916
 generated:
   introduction: 761b3ce5e9f7bf27
-  invite-people-to-vote-in-a-poll: 764d9da1c2b728f2
+  invite-people-to-vote-in-a-poll: a3c902fdd4bc82d1
   invite-guests-or-experts: 5af53d62708e91d0
   engage-people-while-a-poll-is-running: c85d5092f12628e4
   add-voters-to-the-poll: ca4318f3d742fa1b
   remove-people-from-the-poll: fec33be78b9c5e33
   remind-people-to-vote: f5e5735d056fb364
-  view-notification-history: a333956d55f70285
+  view-notification-history: 188f7e5b6fa171f4
   close-early: 02a1eb3d69399a73
   reopen: 2f2c2fa34fdb5299
-  choose-an-audience: ed96adee3300ad5d
-  check-your-recipients: b87def983802e6e0
+  choose-an-audience: 9441c1510d3a28f5
+  check-your-recipients: fbdc6827858c35ef
   send-the-invitations: f87f807faa4507fa
 title_source: 10858faa0464257e
 title_generated: 91a81313c5851d9a
@@ -52,8 +52,6 @@ Mit **Abstimmende verwalten** gibst du Personen das Stimmrecht und lädst sie ei
 
 Nachdem du eine Abstimmung mit **Nur für ausgewählte Personen** gestartet hast, öffnet sich **Abstimmende verwalten** automatisch. Du kannst es auch öffnen, indem du in der Abstimmung **Abstimmende verwalten** auswählst.
 
-![Die Schaltfläche „Abstimmende verwalten“ am unteren Rand einer Abstimmung](proposal_after_start.png)
-
 <!-- translation-section: choose-an-audience -->
 
 ### Einen Personenkreis auswählen
@@ -72,15 +70,13 @@ In einem [direkten Thread](/en/user_manual/discussions/direct_discussions) biete
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Wähle einen Personenkreis aus, um diese Personen gemeinsam einzuladen. Wenn du beispielsweise **Oatmilk Cooperative** auswählst, werden alle Personen in dieser Gruppe einbezogen. Du kannst auch einen verbundenen Chatroom auswählen, um die Einladung dort zu veröffentlichen — eine Veröffentlichung in einem Chatroom fügt dessen Mitglieder nicht als Abstimmende hinzu.
+Wähle einen Personenkreis aus, um diese Personen gemeinsam einzuladen. Wenn du beispielsweise **All Hands Sailing Club** auswählst, werden alle Personen in dieser Gruppe einbezogen. Du kannst auch einen verbundenen Chatroom auswählen, um die Einladung dort zu veröffentlichen — eine Veröffentlichung in einem Chatroom fügt dessen Mitglieder nicht als Abstimmende hinzu.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Prüfen, wer einbezogen ist
 
 Nachdem du einen Personenkreis ausgewählt hast, zeigt das Feld dessen Namen und die Anzahl der einbezogenen Personen an. Prüfe diese Anzahl, bevor du die Einladung sendest.
-
-![Oatmilk Cooperative ist ausgewählt, unter dem Feld wird die Anzahl der empfangenden Personen angezeigt](proposal_invite_members.png)
 
 Wähle den Namen des Personenkreises aus, um die einzelnen Personen anzuzeigen. Du kannst dann **×** neben einer Person auswählen, um sie von dieser Einladung auszunehmen. Dadurch wird sie nicht aus der Gruppe entfernt.
 
@@ -142,7 +138,7 @@ Wähle in der Abstimmung **Erinnern**, wähle die empfangenden Personen aus (etw
 
 Öffne das Drei-Punkte-Menü (**⋯**) der Abstimmung und wähle **Benachrichtigungsverlauf**, um zu sehen, wer eingeladen wurde, wann die einzelnen Einladungen gesendet wurden und ob sie gelesen wurden, sofern diese Information verfügbar ist.
 
-![Benachrichtigungsverlauf mit den empfangenden Personen einer Abstimmungseinladung](../../discussions/notifying_people/poll_notification_example.png)
+![Benachrichtigungsverlauf mit den empfangenden Personen einer Abstimmungseinladung](../settings/proposal_notification_history.png)
 
 <!-- translation-section: close-early -->
 

@@ -1,28 +1,28 @@
 ---
 title: דוח השתתפות
-source_revision: 6e7aad6a91a50e55dca43a20edcc88d445ee4185
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/groups/participation_report/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-26'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
-  introduction: 27a5a12bab3babf8
+  introduction: 76460137e514911a
   what-s-in-the-report: a857f9d955851358
-  actions-per-month: 4b2aebb7a8d1ecae
-  tag-usage: c05217a052bc0da0
+  actions-per-month: 690b799355922743
+  tag-usage: a8aa4bafe44231f3
   actions-per-user: '09a02dafc160037a'
   voting-record-per-user: e878e48f58f98b54
-  users-per-country: 03111e1b5f9a6697
-  actions-per-country: d47acd62f17f41e7
+  users-per-country: 2092e34b3bed4ca2
+  actions-per-country: 58248c311ec67b84
 generated:
-  introduction: 8fc23731c6a272b1
+  introduction: 9fd37b66f40d4fcc
   what-s-in-the-report: 2bb309ccdd76e17e
-  actions-per-month: fd4823c9f73acb33
-  tag-usage: f412e3bb55fb0a5e
+  actions-per-month: 2e72bf0dca68afef
+  tag-usage: 03db32d3d12b8deb
   actions-per-user: abd5b6738e6e3549
   voting-record-per-user: d2faba3c32d733c8
-  users-per-country: 5c3a02e4ed0ac06b
-  actions-per-country: 7533c0d8f0f51dd9
+  users-per-country: d1c0d55d114e95cf
+  actions-per-country: 4e3321b6abd2d8d5
 title_source: ee140bf2af2bcf29
 title_generated: b46abf4518a38240
 ---
@@ -39,8 +39,6 @@ title_generated: b46abf4518a38240
 
 כדי לפתוח את הדוח, יש לפתוח את **הגדרות** בדף הקבוצה ולבחור ב־**דוח השתתפות**. בכל טבלה בדוח, ניתן לבחור בכותרת עמודה כדי למיין לפי אותה עמודה.
 
-![האפשרות לפתיחת דוח השתתפות בדף ההגדרות של קואופרטיב Oatmilk](group_participation_report.png)
-
 <!-- translation-section: what-s-in-the-report -->
 
 ## מה כולל הדוח
@@ -51,7 +49,7 @@ title_generated: b46abf4518a38240
 
 הגרף מציג כמה שרשורים, תגובות, סקרים, הצבעות ותגובות אימוג׳י נוצרו בכל פרק זמן שנבחר, כדי לאפשר לזהות שינויים בפעילות. יש לבחור בתווית בגרף כדי להסתיר או להציג את המדד המתאים.
 
-![פקדי דוח ההשתתפות, סיכומים וגרף פעילות של קואופרטיב Oatmilk](group_participation_report_graph.png)
+![פקדי דוח ההשתתפות, סיכומים וגרף פעילות של מועדון השיט All Hands](group_participation_report_graph.png)
 
 <!-- translation-section: tag-usage -->
 
@@ -59,7 +57,7 @@ title_generated: b46abf4518a38240
 
 התרשים מציג את התדירות שבה הוחלו תגיות במהלך התקופה שנבחרה, למשל כמה דיונים השתמשו בתהליך החלטה או בתבנית מסוימים.
 
-![פעילות תגיות לאורך זמן עבור ייצור, שותפויות עם בתי קפה ותפעול](group_participation_report_tags.png)
+![פעילות תגיות לאורך זמן עבור רגאטה ומימון, בטיחות ומרוצים, וצי המועדון](group_participation_report_tags.png)
 
 <!-- translation-section: actions-per-user -->
 
@@ -87,12 +85,8 @@ title_generated: b46abf4518a38240
 
 הטבלה מציגה כמה חברים בקבוצות שנבחרו נמצאים בכל מדינה, לפי כתובות ה־IP הנוכחיות שלהם.
 
-![משתמשים לפי מדינה בקבוצות שנבחרו](group_participation_report_users_per_country.png)
-
 <!-- translation-section: actions-per-country -->
 
 ### פעולות לפי מדינה
 
 הטבלה מקבצת שרשורים, תגובות, סקרים, הצבעות ותגובות אימוג׳י לפי המדינה שזוהתה עבור כל חבר בקבוצה.
-
-![פעולות מקובצות לפי מדינה](group_participation_report_actions_per_country.png)

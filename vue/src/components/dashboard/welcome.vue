@@ -95,7 +95,7 @@ function startDemo(template) {
   cloningTemplate.value = template;
   PlausibleService.trackEvent('start_demo', { props: { template } });
   Flash.wait('templates.generating_demo');
-  Records.post({ path: 'demos/clone', data: { template } })
+  Records.post({ path: 'demos/clone', params: { template } })
     .then(data => {
       try { sessionStorage.removeItem('demo_onboarding_template'); } catch (_) {}
       Flash.success('templates.demo_created');

@@ -2,37 +2,37 @@
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
-  notifications-in-loomio: 1915d057118187bc
+  notifications-in-loomio: 37f6b2556142ab35
   catch-up: b167c4d0fd2ad168
-  choose-your-catch-up-schedule: 7a11cfd6a1a62977
+  choose-your-catch-up-schedule: 8c9bc395819ada70
   mark-a-catch-up-as-read: a1b0ec5366219ac4
   group-and-thread-notification-settings: df59acbd6873381f
-  group-notification-settings: a50304c78d15d13e
-  thread-notification-settings: cc8d337159dd4334
+  group-notification-settings: 9dec67b3fa8ccf32
+  thread-notification-settings: e08345a23441abf5
   email-delivery: 2f74c99b44ef0bd6
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
-  turn-off-external-notifications: bb3678139fd1f4ab
+  turn-off-external-notifications: 4c84de078cabe509
 generated:
   introduction: 73a26dc941ee19a0
   two-ways-to-begin: 81a47b0632a2b596
-  notifications-in-loomio: 19d3c93eeab818da
+  notifications-in-loomio: e9c41e7b3cb2f57f
   catch-up: 41585874f5a0fdfc
-  choose-your-catch-up-schedule: 9c5b2d155d1d334a
+  choose-your-catch-up-schedule: 0edfc11e8739a9c5
   mark-a-catch-up-as-read: 7d0fda4378633173
   group-and-thread-notification-settings: dd0bbed0932841d5
-  group-notification-settings: aa0837188ebe127d
-  thread-notification-settings: a1f01ff877b9f0e1
+  group-notification-settings: 67b07354c5d7e4c7
+  thread-notification-settings: 1651997715b0847e
   email-delivery: cfc1bc77c1203338
   enable-mobile-notifications-with-web-push: e5ced4ffe2f04d28
-  turn-off-external-notifications: 834e2c9c01d95778
+  turn-off-external-notifications: e54c5f44b1ed7703
 title: Teavitused
 title_source: 788011833a5a0f22
 title_generated: 41a613c47094506c
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,7 +74,7 @@ Need vaikesätted kehtivad grupiga liitumisel. Lõimed pärivad alguses oma grup
 
 Vali paremas ülanurgas kellaikoon, et avada oma teavitused Loomios. Number ikoonil näitab, kui palju lugemata teavitusi sul on.
 
-![](in_app_notifications.png)
+![Ülariba kellaikoonist avatud teavituste rippmenüü](in_app_notifications.png)
 
 Vali teavitus, et avada sellega seotud arutelu või hääletus.
 
@@ -100,8 +100,6 @@ Ava **Kasutaja seaded**, valides külgribal oma nime, ja seejärel vali **Teavit
 
 Kokkuvõtte e-kirjas olev link **Loobu tellimusest** võimaldab sul kokkuvõtte e-kirju muuta või need peatada ilma sisse logimata. Täieliku **Teavituste seaded** lehe avamiseks logi Loomiosse sisse.
 
-![Teavituste seaded kasutajamenüüs](sidebar_notification_settings.png)
-
 Uued kontod alustavad igapäevase kokkuvõttega. Saadaval on järgmised ajakavad:
 
 - **Mitte kunagi** kokkuvõtte väljalülitamiseks
@@ -111,7 +109,7 @@ Uued kontod alustavad igapäevase kokkuvõttega. Saadaval on järgmised ajakavad
 
 Loomio saadab kokkuvõtte hommikul vastavalt sinu profiilis määratud ajavööndile.
 
-![Kokkuvõtte ajakava seade](digest_email_setting.png)
+![Teavituste seaded, kus on näha kokkuvõtte ajakava rippmenüü ja grupipõhised e-posti seaded](digest_email_setting.png)
 
 <!-- translation-section: mark-a-catch-up-as-read -->
 
@@ -138,8 +136,6 @@ Grupi teavitusseade muutmiseks:
 1. Ava grupi leht.
 2. Ava **Seaded** ja vali **Teavituste seaded**.
 
-![Teavituste seaded grupi lehel](group_notifications.png)
-
 Vali **Ainult kokkuvõte**, **Teavituse korral** või **Kogu tegevus**. Kui sinu kokkuvõte on määratud olekusse **Mitte kunagi**, asendatakse **Ainult kokkuvõte** valikuga **E-kirjadeta** või **Tõuketeavitusteta**.
 
 Vali **Rakenda kõigile gruppidele**, et kasutada sama seadet kõigis oma gruppides.
@@ -153,8 +149,6 @@ Vali **Rakenda kõigile gruppidele**, et kasutada sama seadet kõigis oma gruppi
 Üksiku lõime teavitusseadete muutmiseks ava lõime külgribal teavituste juhtelement.
 
 ![Teavituste juhtelement lõimes](thread_subscribe.png)
-
-![Lõime teavitusseaded](thread_notifications.png)
 
 Lõime teavitusseadetes on samad valikud **Ainult kokkuvõte**, **Teavituse korral** ja **Kogu tegevus**. Lõime seade kirjutab selle lõime jaoks grupi seade üle.
 
@@ -204,7 +198,3 @@ Kui tõuketeavitused on lubatud vähemalt ühes brauseris, võimaldavad grupi ja
 ## Lülita välised teavitused välja
 
 Grupi ja lõime tegevuse e-posti ja tõuketeavituste peatamiseks ava **Kasutaja seaded → Teavituste seaded**. Määra kokkuvõtteks **Mitte kunagi**, seejärel vali **E-kirjadeta** ja **Tõuketeavitusteta**. Teavitused ja tegevus jäävad kättesaadavaks alati, kui Loomio avad.
-
-![Määra kokkuvõtteks Mitte kunagi](turn_off_all_emails_1.png)
-
-![Lülita gruppide uuendused välja](turn_off_all_emails_2.png)

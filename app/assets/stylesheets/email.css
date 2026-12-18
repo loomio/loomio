@@ -404,12 +404,8 @@ pre {
 }
 
 .email-checkbox {
-  border: 1px solid currentColor;
-  border-radius: 4px;
   display: inline-block;
-  font-size: 14px;
-  height: 16px;
-  width: 16px;
+  margin-right: 4px;
 }
 
 .email-user-content mark {

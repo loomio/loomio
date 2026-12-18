@@ -1,18 +1,18 @@
 ---
 title: Névtelen szavazás
-source_revision: ad97f553685def918a7d6e47ac5b66773de2dba8
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: 3b757a1b4a7bda96
-  while-voting-is-open: aafc698ee8108194
+  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: 5c10ab43a5f890b4
-  participation-verification: e77ece0fc0d6cd73
+  participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 9ab54b74a4716e19
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 525d47463a6f267b
-  how-anonymous-voting-protects-voters: 2c4d295d3753babb
-  while-voting-is-open: 8ff6ba56e8c7f60e
+  how-anonymous-voting-protects-voters: 1fdc7fa85dd915fa
+  while-voting-is-open: 7604b313c0ec6cfb
   votes-cannot-be-changed: 57bb9827fe8f0e38
   why-anonymous-votes-do-not-have-reasons: 7ddc57348428c53e
   results-and-exports: c7a8e8613826506f
-  participation-verification: 9dc7817184df6441
+  participation-verification: ae0e05ea8ca49fae
   reminders: 234357493d6bf65d
   what-coordinators-and-administrators-can-see: 2cc05897d00305ab
   limits-of-anonymous-voting: 4e48659f4729c86c
@@ -70,6 +70,8 @@ Nincs közös azonosító, amely összekapcsolná ezeket az adatokat. A leadott 
 
 Az elkülönítés a szavazat mentésekor történik, nem csupán a nevek felületen való elrejtésén múlik.
 
+![A Névtelen szavazás beállítás a További beállítások között szavazás létrehozásakor](anonymous_setting.png)
+
 <!-- translation-section: while-voting-is-open -->
 
 ## Amíg a szavazás nyitva van
@@ -83,6 +85,8 @@ Amikor valaki szavaz:
 - nem hoz létre szavazati eseményt, értesítést, e-mailt, hozzászólást vagy tevékenységbejegyzést;
 - a leadás után nem küldi vissza a kiválasztott lehetőségek másolatát; és
 - a felület csak azt erősíti meg, hogy a szavazatot rögzítette.
+
+![Nyitott névtelen szavazás, amely megerősíti, hogy a szavazatodat rögzítettük, és az eredmények a lezárásig rejtve maradnak](anonymous_vote_recorded.png)
 
 A részvételi nyilvántartás nem tárolja, hogy az adott személy pontosan mikor szavazott, és a leadott szavazatok nincsenek a leadás időpontja szerint rendezve.
 
@@ -121,6 +125,8 @@ A névtelen szavazás a lezárása után nem nyitható újra.
 A névtelen szavazás lezárása után mindenki, aki látja az eredményeket, azt is láthatja, hogy ki vett részt. Amíg a szavazás nyitva van, ezt senki sem láthatja.
 
 A lista megtekintéséhez válaszd ki a **Szavazatok megtekintése** lehetőséget. A lista mindig megmutatja, hogy ki volt jogosult szavazni, de soha nem mutatja meg, hogy ki hogyan vagy mikor szavazott. Azt csak akkor mutatja meg, hogy az egyes személyek szavaztak-e, ha elegen vettek részt: el kell érni a szavazás határozatképességi küszöbét, ha van ilyen; egyébként a jogosult szavazók legalább felének kell szavaznia, de minden esetben legalább három szavazat szükséges.
+
+![A Szavazatok megtekintése részvételi lista egy lezárt névtelen szavazáson, amely megmutatja a jogosult szavazókat a választásaik felfedése nélkül](anonymous_view_votes.png)
 
 A csoport tagjai és a szavazás szavazói azt is látják, hogy az egyes személyek mikor csatlakoztak a csoporthoz, és ki hívta meg őket. A csoport adminjai az e-mail-címeket is látják, hogy meg tudják különböztetni az azonos nevű embereket.
 

@@ -428,14 +428,6 @@ ca:
     reset_email_timeframe: El correu electrònic pot trigar fins a 5 minuts a arribar. Si no apareix, assegureu-vos de comprovar la vostra carpeta de correu brossa.
     length_restriction: Les contrasenyes han de tenir almenys 8 caràcters.
     forbidden_passwords: Les contrasenyes com "password" estan prohibides per raons de seguretat.
-  task_mailer:
-    task_due_reminder:
-      subject: 'Recordatori de la tasca: %{name}'
-      greeting: 'Hola %{name}, la tasca següent és %{due}:'
-      view_task: Mostra a %{site_name}
-      update_or_comment: Si ja heu completat aquesta tasca, marqueu-la. Si no està completa, comparteix una actualització del progrés.
-      due_today: avui
-      due_in_count_days: en %{count} dies
   group_mailer:
     resend: 'RECORDATOR: %{member} està esperant que t''uneixis a %{group_name}'
     destroy_warning:

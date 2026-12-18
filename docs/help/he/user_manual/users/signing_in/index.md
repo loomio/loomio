@@ -1,15 +1,15 @@
 ---
 title: כניסה למערכת
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/signing_in/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 15eb32ac962bc715
   sign-in-with-a-passkey: 21c9e194bde3de1e
   sign-in-with-email-and-password: 4918f19e6c5c0e8e
-  get-a-sign-in-code: 2857b8b8be3a9bee
+  get-a-sign-in-code: f6a35df0f3f8a718
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
@@ -18,7 +18,7 @@ generated:
   introduction: 9385d94894f9ff74
   sign-in-with-a-passkey: 16553f2524275bc1
   sign-in-with-email-and-password: a0bfe47d274714b6
-  get-a-sign-in-code: e67230e632fc3b26
+  get-a-sign-in-code: faf62ec6e63f62aa
   create-an-account: aab66754232565db
   sign-in-with-google: 9f02ce8cfd85d93b
   other-loomio-sites: 1f4293683098666f
@@ -60,8 +60,6 @@ title_generated: de483f49d72b6e0d
 יש לבחור **שלח לי קוד**, להזין את כתובת הדוא״ל ולשלוח את הטופס. כדי לשמור על הפרטיות, Loomio מציג את אותו אישור בין שהכתובת משויכת לחשבון ובין שלא.
 
 אם הכתובת משויכת לחשבון, Loomio שולח בדוא״ל קוד בן שש ספרות. יש לחזור לטופס הכניסה, להזין את הקוד ולבחור **התחבר**. תוקף הקודים פג לאחר 24 שעות, וניתן להשתמש בהם פעם אחת בלבד. אם ההודעה אינה מגיעה, יש לבדוק את תיקיית דואר הזבל ולוודא שהוזנה הכתובת המשויכת לחשבון.
-
-![טופס Loomio להזנת קוד כניסה בן שש ספרות](sign_in_code.png)
 
 לאחר כניסה באמצעות קוד, Loomio מציע להגדיר או להחליף את הסיסמה, או להוסיף מפתח גישה אם הדפדפן תומך במפתחות גישה. ניתן לדלג על ההצעה ולהמשיך להשתמש בקודים שנשלחים בדוא״ל.
 

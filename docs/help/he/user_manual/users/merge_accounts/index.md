@@ -1,18 +1,18 @@
 ---
 title: מיזוג חשבונות
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/users/merge_accounts/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 13c5921ea59b657b
-  start-the-merge: 4469c361cff44a6b
+  start-the-merge: dfff950e1766c8e0
   verify-the-account-you-want-to-keep: 97e1bb086790f0a7
   what-happens-after-the-merge: 95d92c36d7151e91
 generated:
   introduction: 0ff1e04614d3afac
-  start-the-merge: 16854421d4b09b84
+  start-the-merge: 2afdba34e2f98db9
   verify-the-account-you-want-to-keep: 0e9be036d0e2fd2f
   what-happens-after-the-merge: 16a27ca8ff54dc22
 title_source: 3f284252b3814ab3
@@ -42,9 +42,6 @@ title_generated: 29c17608916bc965
 1. יש להתחבר ל**חשבון לסגירה**.
 2. יש לפתוח את סרגל הצד ולבחור בשם הפרופיל כדי לפתוח את **הגדרות משתמש**.
 3. יש לבחור ב**מיזוג חשבונות**.
-
-![פעולות הפרופיל עם האפשרות מיזוג חשבונות מודגשת](merge_accounts_profile.png)
-
 4. יש להזין את כתובת האימייל של **החשבון להשארה** ולבחור ב**שלח אימייל אימות**. לשמירה על הפרטיות, Loomio מציג תמיד את אותו אישור ומנתק את החיבור לחשבון. אם קיים חשבון עם הכתובת הזאת, Loomio שולח אליה אימייל אימות.
 
 <!-- translation-section: verify-the-account-you-want-to-keep -->

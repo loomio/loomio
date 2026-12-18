@@ -1,25 +1,25 @@
 ---
 title: Inhoud vinden
-source_revision: '05912fec2f6f98f7f633d65fadeaeb29faf55af0'
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-30'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: 12253851a9b43c84
-  search-tips: f97d18f0724a6237
+  search: d732652aa055d9a2
+  search-tips: 4ee584b355c69c25
   filter-discussions: d68e5cb2864afa2c
-  category-tags: b5cd24f91b729c3d
+  category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 0ae81f84f491641f
-  search: 5d6563ffa360f9bc
-  search-tips: 163aeb647a4c59a2
+  search: 514ee2fa86471f16
+  search-tips: d9e03037ccd2bd83
   filter-discussions: 6769ff500c1a32c5
-  category-tags: 03ef0e0372e7ef89
+  category-tags: b43398e6976f254e
   unread-discussions: fd0f51170d7647ed
   polls-awaiting-your-vote: 45849c9954433103
   bookmarks: ea3f3d3cb468fe42
@@ -37,11 +37,9 @@ Loomio biedt verschillende manieren om discussies en besluiten in jouw groepen t
 
 ## Zoeken
 
-![](search_button.png)
+Selecteer het pictogram **Zoek** in de filterbalk op **Alle groepen**, op een groepspagina of op iemands profielpagina om te zoeken zonder de pagina te verlaten. Voer een woord of woordgroep in — zoals **regatta** — om gemarkeerde resultaten direct in de lijst te zien, en selecteer **×** (of druk op Escape) om de zoekfunctie te sluiten en terug te keren naar de volledige lijst.
 
-Selecteer het pictogram **Zoek** in de filterbalk op **Alle groepen**, op een groepspagina of op iemands profielpagina om te zoeken zonder de pagina te verlaten. Voer een woord of woordgroep in — zoals **bottle** — om gemarkeerde resultaten direct in de lijst te zien, en selecteer **×** (of druk op Escape) om de zoekfunctie te sluiten en terug te keren naar de volledige lijst.
-
-![](search_strategy.png)
+![Inline zoekresultaten met gemarkeerde overeenkomsten voor regatta in groepsthreads](search_strategy.png)
 
 De zoekfunctie volgt de pagina en de filters die je al open hebt:
 
@@ -56,7 +54,7 @@ Zoeken vanuit **Threads** of **Activiteit** vindt titels en context van discussi
 ### Zoektips
 
 - Begin met een of twee specifieke woorden uit de titel of inhoud.
-- De zoekfunctie zoekt op het begin van een woord, dus een gedeeltelijk woord zoals **bott** kan overeenkomen met **bottle**.
+- De zoekfunctie zoekt op het begin van een woord, dus een gedeeltelijk woord zoals **regat** kan overeenkomen met **regatta**.
 - De zoekfunctie houdt rekening met kleine spelfouten wanneer een zoekopdracht weinig resultaten oplevert.
 - Combineer zoeken met de filters **Subgroepen**, **Direct** of **Labels** die al in de filterbalk staan, of gebruik het menu voor inhoudstype (**Alle inhoud**, **Threads**, **Reacties**, **Peilingen**, **Stemmen**, **Conclusies**) dat tijdens het zoeken verschijnt.
 - Resultaten worden standaard gesorteerd met **Nieuwste** eerst. Gebruik het sorteermenu onderaan de resultaten om over te schakelen naar **Beste overeenkomst** of **Oudste**.
@@ -73,7 +71,7 @@ Op de pagina **Threads** van een groep kun je threads filteren op vergrendelings
 
 Labels groeperen gerelateerde discussies, peilingen, conclusies en reacties onder namen die jouw groep kiest, bijvoorbeeld voor een project, team of werkgebied.
 
-![](tags.png)
+![Filtermenu voor categorielabels met labels van All Hands Sailing Club](tags.png)
 
 Selecteer een label op **Threads**, **Peilingen** of **Taken** om items met dat label te tonen. Selecteer binnen een discussie een label in de zijbalk om bijbehorende reacties, peilingen of conclusies te zien, samen met de items waarop ze antwoorden.
 

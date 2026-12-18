@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: d7b020cbed90ea35
-  open-invite-people: 708d0f7d7fcd3b93
-  choose-an-audience: 39117e2ca66c0b15
-  check-your-recipients: abfd43038a55b47c
+  open-invite-people: 14c56fa23c82d320
+  choose-an-audience: 2566d18a119bc261
+  check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
   guest-access: 55ce2b30a1bf0ba7
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
   introduction: b6df6e76a62d53c9
-  open-invite-people: e97e5242084aca46
-  choose-an-audience: 11c6f236cd737896
-  check-your-recipients: 654c097dfba0c922
+  open-invite-people: 673442bd5b95bae8
+  choose-an-audience: 7e73b1127208e2ed
+  check-your-recipients: ff1719287d601e6b
   invite-by-name-or-email: 66ac836d499e814c
   guest-access: be4ed3a6f6eafc7d
   send-invitations-and-notifications: 13569196b0493ba9
@@ -20,11 +20,11 @@ generated:
 title: Inviter personer
 title_source: b926eb8921d85971
 title_generated: 1425d9643f1eb379
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-18'
 ---
 
 <!-- translation-section: introduction -->
@@ -35,17 +35,15 @@ Inviter personer for å gjøre dem oppmerksomme på en diskusjon eller gi gjeste
 
 <!-- translation-section: open-invite-people -->
 
-## Åpne Inviter personer
+## Åpne Inviter folk
 
-Velg **Inviter personer** i sidepanelet til høyre i tråden for å åpne **Administrer trådmedlemmer**.
-
-![Inviter personer i trådens sidepanel](thread_invite_icon.png)
+Velg **Inviter folk** i sidepanelet til høyre i tråden for å åpne **Administrer trådmedlemmer**.
 
 <!-- translation-section: choose-an-audience -->
 
 ## Velg mottakere
 
-Velg det tomme feltet **Finn eller inviter personer** for å se tilgjengelige grupper og kanaler:
+Velg det tomme feltet **Finn eller inviter folk** for å se tilgjengelige grupper og kanaler:
 
 - gruppen diskusjonen tilhører
 - **Delegater for** en gruppe, hvis den har [delegerte velgere](/en/user_manual/groups/delegated_voters)
@@ -62,9 +60,9 @@ Velg gruppens navn for å varsle medlemmene om diskusjonen. De har allerede tilg
 
 Når du velger en annen gruppe, inviterer du medlemmene til denne diskusjonen. Alle som ikke tilhører diskusjonens egen gruppe, blir med som gjester: De kan lese og delta i denne tråden uten å bli med i gruppen eller se gruppens andre private diskusjoner.
 
-For eksempel kan undergruppen **Bottle Trial Board** invitere hovedgruppen sin, **Oatmilk Cooperative**, til å diskutere flaskeutprøvingen. Medlemmer av samvirket som ikke er med i styret, blir med som gjester bare i denne tråden.
+For eksempel kan undergruppen **Committee** invitere hovedgruppen sin, **All Hands Sailing Club**, til å gå gjennom sikkerhetsrutinene for vinteren. Klubbmedlemmer som ikke er med i komiteen, blir med som gjester bare i denne tråden.
 
-![Hovedgruppen Oatmilk Cooperative valgt som mottaker av en invitasjon til en diskusjon i Bottle Trial Board, med antall mottakere og en melding som ber alle om å gå gjennom planen](thread_invite_parent_group.png)
+![Hovedgruppen All Hands Sailing Club valgt som mottaker av en invitasjon til en diskusjon i Committee, med antall mottakere og invitasjonsmelding](thread_invite_parent_group.png)
 
 ### Inviter delegater
 
@@ -80,7 +78,7 @@ Velg et tilkoblet chatterom for å legge ut invitasjonen via chatboten. Når du 
 
 Når du har valgt en gruppe eller kanal, kontroller antall mottakere under feltet. Velg gruppenavnet for å vise enkeltpersonene, og velg deretter **×** ved siden av dem du vil utelate. Dette fjerner dem ikke fra gruppen eller tar fra dem tilgang de allerede har.
 
-![Mottakerlisten for hovedgruppen utvidet til å vise Samira Patel og Alex Morgan, med en fjerningsknapp ved siden av hvert navn](thread_invite_expand.png)
+![Mottakerlisten for hovedgruppen utvidet til å vise individuelle klubbmedlemmer, med en fjerningsknapp ved siden av hvert navn](thread_invite_expand.png)
 
 <!-- translation-section: invite-by-name-or-email -->
 
