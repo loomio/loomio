@@ -459,7 +459,7 @@ polls:
       - {person: tessa, choice: disagree, reason: "Bay 1 needs an exemption for visiting nurses and carers without having to register a 48-hour pass every visit."}
       - {person: mei, choice: agree, reason: "Much needed—tradespeople couldn't park last week."}
     vote_changes:
-      - {person: tessa, choice: agree, reason: "Standing carer pass for Bay 1 solves my concern completely—thank you @jo_glenwood!"}
+      - {person: tessa, choice: agree, reason: "Standing carer pass for Bay 1 solves my concern completely—thank you Jo!"}
 
   - key: building_priorities_dot_vote
     discussion: council_report_priorities

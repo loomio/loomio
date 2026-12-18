@@ -456,7 +456,11 @@ module Dev::Scenarios::AllHandsSailing
     )
     manual_content.dig("core_additions", "thread_navigation_comments").each do |entry|
       CommentService.create(
-        comment: Comment.new(parent: discussion, body: entry.fetch("body")),
+        comment: Comment.new(
+          parent: discussion,
+          body: all_hands_html(entry.fetch("body"), people: ctx[:people]),
+          body_format: "html"
+        ),
         actor: ctx[:people].fetch(entry.fetch("actor"))
       )
     end
@@ -475,12 +479,16 @@ module Dev::Scenarios::AllHandsSailing
     edit_cfg = manual_content.dig("core_additions", "comment_edit")
     actor = ctx[:people].fetch(edit_cfg.fetch("actor"))
     comment = CommentService.create(
-      comment: Comment.new(parent: discussion, body: edit_cfg.fetch("before")),
+      comment: Comment.new(
+        parent: discussion,
+        body: all_hands_html(edit_cfg.fetch("before"), people: ctx[:people]),
+        body_format: "html"
+      ),
       actor: actor
     )
     CommentService.update(
       comment: comment,
-      params: { body: edit_cfg.fetch("after") },
+      params: { body: all_hands_html(edit_cfg.fetch("after"), people: ctx[:people]), body_format: "html" },
       actor: actor
     )
     sign_in ctx[:jo]
@@ -516,7 +524,11 @@ module Dev::Scenarios::AllHandsSailing
     ctx = create_all_hands_club
     discussion = ctx[:discussions].fetch("nationals_regatta_funding")
     CommentService.create(
-      comment: Comment.new(parent: discussion, body: manual_content.dig("move_items", "side_comment")),
+      comment: Comment.new(
+        parent: discussion,
+        body: all_hands_html(manual_content.dig("move_items", "side_comment"), people: ctx[:people]),
+        body_format: "html"
+      ),
       actor: ctx[:people]["devon"]
     )
     sign_in ctx[:jo]
@@ -1144,7 +1156,8 @@ module Dev::Scenarios::AllHandsSailing
 
     mention_comment = Comment.new(
       parent: safety_discussion,
-      body: manual_content.dig("core_additions", "in_app_mention_comment", "body")
+      body: all_hands_html(manual_content.dig("core_additions", "in_app_mention_comment", "body"), people: ctx[:people]),
+      body_format: "html"
     )
     CommentService.create(comment: mention_comment, actor: tessa)
 
@@ -1194,10 +1207,22 @@ module Dev::Scenarios::AllHandsSailing
     manual_content.dig("core_additions", "digest_comments").each_with_index do |entry, idx|
       actor = ctx[:people].fetch(entry.fetch("actor"))
       kind = idx.zero? ? "user_mentioned" : "comment_replied_to"
-      CommentService.create(comment: Comment.new(parent: discussion, body: entry.fetch("body")), actor: actor) do |ti|
+      CommentService.create(
+        comment: Comment.new(
+          parent: discussion,
+          body: all_hands_html(entry.fetch("body"), people: ctx[:people]),
+          body_format: "html"
+        ),
+        actor: actor
+      ) do |ti|
         notification_items << [ ti, actor, kind ]
       end
     end
+
+    NotificationDelivery.where(
+      recipient: jo,
+      notification: Notification.where(kind: "user_mentioned")
+    ).delete_all
 
     notification_items.each do |topic_item, actor, kind|
       notification = Notification.create!(kind: kind, subject: topic_item, actor: actor)
@@ -1358,7 +1383,7 @@ module Dev::Scenarios::AllHandsSailing
     comments_by_key = {}
     base.fetch("discussions").each do |key, d|
       description, blobs = prepare_all_hands_inline_images(d.fetch("description"))
-      description_html = all_hands_html(description, d.fetch("description_format", "md"))
+      description_html = all_hands_html(description, d.fetch("description_format", "md"), people: people)
       discussion = DiscussionService.create(
         params: {
           group_id: group.id,
@@ -1380,7 +1405,11 @@ module Dev::Scenarios::AllHandsSailing
 
       Array(d["comments"]).each do |c|
         parent = c["reply_to"] ? comments_by_key.fetch(c["reply_to"]) : discussion
-        comment = Comment.new(parent: parent, body: c.fetch("body"), body_format: "md")
+        comment = Comment.new(
+          parent: parent,
+          body: all_hands_html(c.fetch("body"), people: people),
+          body_format: "html"
+        )
         CommentService.create(comment: comment, actor: people.fetch(c.fetch("actor")))
         comments_by_key[c["key"]] = comment if c["key"]
         Array(c["reactions"]).each do |r|
@@ -1401,7 +1430,7 @@ module Dev::Scenarios::AllHandsSailing
           topic_id: discussion.topic_id,
           poll_type: p.fetch("poll_type"),
           title: p.fetch("title"),
-          details: all_hands_html(p.fetch("details")),
+          details: all_hands_html(p.fetch("details"), people: people),
           details_format: "html",
           poll_option_names: p.fetch("options"),
           closing_at: p.fetch("closing_in_days").days.from_now,
@@ -1424,7 +1453,11 @@ module Dev::Scenarios::AllHandsSailing
     Array(base["poll_comments"]).each do |pc|
       poll = polls.fetch(pc.fetch("poll"))
       parent = pc["reply_to"] ? poll_comments.fetch(pc["reply_to"]) : poll.stances.latest.find_by!(participant: people.fetch(pc.fetch("parent_vote_by")))
-      comment = Comment.new(parent: parent, body: pc.fetch("body"), body_format: "md")
+      comment = Comment.new(
+        parent: parent,
+        body: all_hands_html(pc.fetch("body"), people: people),
+        body_format: "html"
+      )
       CommentService.create(comment: comment, actor: people.fetch(pc.fetch("actor")))
       poll_comments[pc.fetch("key")] = comment
     end
@@ -1432,7 +1465,7 @@ module Dev::Scenarios::AllHandsSailing
     base.fetch("polls").each do |key, p|
       poll = polls.fetch(key)
       if p["revised_details"] || p["revised_title"]
-        revised_details = p["revised_details"] ? all_hands_html(p["revised_details"]) : poll.details
+        revised_details = p["revised_details"] ? all_hands_html(p["revised_details"], people: people) : poll.details
         PollService.update(
           poll: poll,
           params: { title: p.fetch("revised_title", poll.title), details: revised_details, details_format: "html" },
@@ -1621,10 +1654,14 @@ module Dev::Scenarios::AllHandsSailing
     )
   end
 
-  def all_hands_html(text, format = "md")
-    return text.to_s if format == "html"
-
-    MarkdownService.render_html(text.to_s)
+  def all_hands_html(text, format = "md", people: nil)
+    if people
+      MarkdownService.render_html_with_mentions(text.to_s, users: people.values, format: format)
+    elsif format == "html"
+      text.to_s
+    else
+      MarkdownService.render_html(text.to_s)
+    end
   end
 
   def attach_all_hands_asset!(attachment, relative_path)

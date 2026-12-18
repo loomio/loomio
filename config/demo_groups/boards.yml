@@ -286,7 +286,7 @@ polls:
       - {person: hannah, choice: agree, reason: "Keeps families from topping up a $2,500 loan with a payday lender."}
       - {person: mei, choice: agree}
       - {person: liam, choice: abstain, reason: "Supportive in principle—abstaining until we review what a 78-week repayment term does to our revolving pool liquidity."}
-      - {person: ryan, choice: abstain, reason: "Agree with @liam_celt—I'll bring a 1-page cashflow projection to the May meeting."}
+      - {person: ryan, choice: abstain, reason: "Agree with Liam—I'll bring a 1-page cashflow projection to the May meeting."}
 
   - key: approve_loan_217
     discussion: loan_application_217

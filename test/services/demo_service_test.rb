@@ -262,6 +262,12 @@ class DemoServiceTest < ActiveSupport::TestCase
     assert_equal "All Hands Sailing Club", member_orgs.name
     stv_poll = member_orgs.polls.find_by!(poll_type: "stv")
     assert_equal 50, stv_poll.quorum_pct
+    mention_comment = member_orgs.comments.find { |c| c.body.include?('data-mention-id="liam_allhands"') }
+    assert mention_comment.present?, "expected HTML mention span in member-orgs demo"
+    assert_equal "html", mention_comment.body_format
+    assert_includes mention_comment.body, "@Liam MacLeod"
+    assert_includes mention_comment.mentioned_users.pluck(:username), "liam_allhands"
+    assert member_orgs.comments.none? { |c| Nokogiri::HTML5.fragment(c.body).text.include?("_allhands") }
 
     unions = DemoService.take_demo(actor, template_key: "unions")
     assert_equal "Gold Star Teachers Union", unions.name

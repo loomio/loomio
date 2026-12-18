@@ -2,6 +2,7 @@ class DemoGroupTemplateService
   require "digest"
   TEMPLATE_KEY_PATTERN = /\A[a-z0-9_-]+\z/
   TEMPLATE_ROOT = Rails.root.join("config", "demo_groups")
+  RENDER_VERSION = "html-mentions-v1"
   POLL_CONFIGURATION_KEYS = %w[
     agree_target
     anonymous
@@ -29,6 +30,7 @@ class DemoGroupTemplateService
   def self.template_digest(template_key)
     path = TEMPLATE_ROOT.join("#{template_key}.yml")
     digest = Digest::SHA256.file(path)
+    digest.update(RENDER_VERSION)
     yaml = YAML.safe_load_file(path)
     %w[cover_photo logo].each do |key|
       asset = yaml[key].presence && Rails.root.join(yaml[key])
@@ -368,7 +370,9 @@ class DemoGroupTemplateService
 
   def create_discussions!(definitions, group, people)
     definitions.to_h do |definition|
-      description, image_blobs = prepare_inline_images(definition.fetch("description"))
+      raw_description, image_blobs = prepare_inline_images(definition.fetch("description"))
+      raw_format = definition.fetch("description_format", "md")
+      description, description_format = render_rich_content(raw_description, format: raw_format, people: people)
       discussion = DiscussionService.create(
         params: {
           group_id: group.id,
@@ -378,7 +382,7 @@ class DemoGroupTemplateService
           polls_one_at_a_time: false,
           title: definition.fetch("title"),
           description: description,
-          description_format: definition.fetch("description_format", "md")
+          description_format: description_format
         },
         actor: people.fetch(definition.fetch("actor"))
       )
@@ -397,11 +401,12 @@ class DemoGroupTemplateService
       else
         discussions.fetch(definition.fetch("discussion"))
       end
-      body, image_blobs = prepare_inline_images(definition.fetch("body"))
+      raw_body, image_blobs = prepare_inline_images(definition.fetch("body"))
+      body, body_format = render_rich_content(raw_body, format: "md", people: people, force_html: true)
       comment = Comment.new(
         parent: parent,
         body: body,
-        body_format: "md"
+        body_format: body_format
       )
       CommentService.create(comment: comment, actor: people.fetch(definition.fetch("actor")))
       raise ActiveRecord::RecordInvalid, comment unless comment.persisted?
@@ -507,11 +512,20 @@ class DemoGroupTemplateService
       else
         poll.stances.latest.find_by!(participant: people.fetch(definition.fetch("parent_vote_by")))
       end
-      comment = Comment.new(parent: parent, body: definition.fetch("body"), body_format: "md")
+      body, body_format = render_rich_content(definition.fetch("body"), format: "md", people: people, force_html: true)
+      comment = Comment.new(parent: parent, body: body, body_format: body_format)
       CommentService.create(comment: comment, actor: people.fetch(definition.fetch("actor")))
       raise ActiveRecord::RecordInvalid, comment unless comment.persisted?
       comments[definition.fetch("key")] = comment
     end
+  end
+
+  def render_rich_content(content, format:, people:, force_html: false)
+    users = people.values
+    has_seeded_mention = content.to_s.include?("@") && users.any? { |u| u.username.present? && content.to_s.downcase.include?("@#{u.username.downcase}") }
+    return [ content, format ] unless force_html || has_seeded_mention
+
+    [ MarkdownService.render_html_with_mentions(content, users: users, format: format), "html" ]
   end
 
   # Seed a visible change of mind only after the objection has replies. The

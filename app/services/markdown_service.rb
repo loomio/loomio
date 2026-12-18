@@ -49,6 +49,70 @@ module MarkdownService
     convert_markdown_task_items(html)
   end
 
+  def self.render_html_with_mentions(text, users:, format: "md")
+    html = format.to_s == "html" ? text.to_s : render_html(text.to_s)
+    return html unless html.include?("@")
+
+    lookup = Array(users).each_with_object({}) do |user, map|
+      next if user.username.blank?
+
+      map[user.username.downcase] = user
+    end
+    return html if lookup.empty?
+
+    frag = Nokogiri::HTML5::DocumentFragment.parse(html)
+
+    frag.css("code").each do |code|
+      next if code.ancestors("pre, a").any?
+
+      match = code.text.match(/\A@([a-z0-9_]+(?:-[a-z0-9_]+)*)\z/i)
+      next unless match
+
+      user = lookup[match[1].downcase]
+      next unless user
+
+      code.replace(build_mention_node(frag.document, user))
+    end
+
+    mention_pattern = /(?<![\p{L}\p{N}_])@([a-z0-9_]+(?:-[a-z0-9_]+)*)/i
+    frag.xpath(".//text()").each do |text_node|
+      content = text_node.text
+      next unless content.include?("@")
+      next if text_node.ancestors("code, pre, a, script, style").any?
+      next if text_node.ancestors("span").any? { |span| span["data-mention-id"].present? }
+      next unless content.match?(mention_pattern)
+
+      replacement = Nokogiri::XML::NodeSet.new(frag.document)
+      pos = 0
+      matched_any = false
+      content.scan(mention_pattern) do
+        match = Regexp.last_match
+        user = lookup[match[1].downcase]
+        next unless user
+
+        matched_any = true
+        replacement << Nokogiri::XML::Text.new(content[pos...match.begin(0)], frag.document) if match.begin(0) > pos
+        replacement << build_mention_node(frag.document, user)
+        pos = match.end(0)
+      end
+      next unless matched_any
+
+      replacement << Nokogiri::XML::Text.new(content[pos..], frag.document) if pos < content.length
+      text_node.replace(replacement)
+    end
+
+    frag.to_s
+  end
+
+  def self.build_mention_node(document, user)
+    span = Nokogiri::XML::Node.new("span", document)
+    span["class"] = "mention"
+    span["data-mention-id"] = user.username
+    span.content = "@#{user.name}"
+    span
+  end
+  private_class_method :build_mention_node
+
   def self.render_rich_text(text, format = "md")
     return "".html_safe unless text
     text = text.to_s.dup

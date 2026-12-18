@@ -224,7 +224,8 @@ test('thread_unread_comments', async ({ page, manual: screenshot }) => {
   ], {
     padding: 32,
     width: 1100,
-    height: 1800,
+    height: 2200,
+    scrollSelector: '.manual-unread-first',
     spotlight: spotlight(['.manual-unread-first', '.manual-unread-last'])
   });
 });
