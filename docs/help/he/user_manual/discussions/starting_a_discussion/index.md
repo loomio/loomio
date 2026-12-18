@@ -1,6 +1,6 @@
 ---
 title: פתיחת דיון
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 6ddf04f5d699d5c0
   new-discussion: 8a60652ffd4bbb2e
-  group: 269171a69469ba0f
+  group: 42c74cfa2993cecf
   invite-and-notify: a83fd48034a20b0a
   tags: cf6a09b146d96a4b
   title: c68125c80507411c
@@ -49,10 +49,10 @@ Loomio מציג את [תבניות הדיון](/en/user_manual/discussions/templ
 
 ### קבוצה
 
-יש לוודא שנבחרה הקבוצה או תת־הקבוצה המתאימה. כל חברי הקבוצה יכולים לראות את הדיון. ניתן גם לפתוח את הדיון בקבוצה אחרת או כ[דיון ישיר](/en/user_manual/discussions/direct_discussions/) ללא קבוצה.
+יש לוודא שנבחרה הקבוצה או תת־הקבוצה המתאימה. כל חברי הקבוצה יכולים לראות את הדיון. ניתן גם לעבור לקבוצה אחרת שאליה משתייכים.
 
 >[!Tip]
->אם עדיין לא מתאים לשתף את הדיון עם הקבוצה, ניתן לפתוח אותו כדיון ישיר. ניתן להעביר אותו לקבוצה בהמשך.
+>אם עדיין לא מתאים לשתף דיון עם הקבוצה, ניתן לפתוח [דיון ישיר](/en/user_manual/discussions/direct_discussions/) פרטי מתוך **ישירים** בסרגל הצד. ניתן להעביר אותו לקבוצה בהמשך.
 
 <!-- translation-section: invite-and-notify -->
 

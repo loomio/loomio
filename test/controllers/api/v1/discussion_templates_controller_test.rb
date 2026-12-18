@@ -735,24 +735,48 @@ class Api::V1::DiscussionTemplatesControllerTest < ActionController::TestCase
     assert_equal true, template['default_to_direct_discussion']
   end
 
-  test "index serializes default_to_direct_discussion" do
+  test "index includes direct templates in group index and restricts direct index to direct templates" do
     DiscussionTemplateService.ensure_templates_materialized(@group)
-    DiscussionTemplate.create!(
+    direct = DiscussionTemplate.create!(
       group: @group,
       author: @admin,
       process_name: "Direct Template",
       process_subtitle: "subtitle",
       default_to_direct_discussion: true
     )
+    hidden_direct = DiscussionTemplate.create!(
+      group: @group,
+      author: @admin,
+      process_name: "Hidden Direct Template",
+      process_subtitle: "subtitle",
+      default_to_direct_discussion: true,
+      hidden_at: Time.current
+    )
 
     sign_in @admin
     get :index, params: { group_id: @group.id }
     assert_response :success
 
-    json = JSON.parse(response.body)
-    template = json['discussion_templates'].find { |t| t['process_name'] == 'Direct Template' }
-    assert template, "should include the custom template"
-    assert_equal true, template['default_to_direct_discussion']
+    group_templates = JSON.parse(response.body)['discussion_templates']
+    serialized = group_templates.find { |t| t['id'] == direct.id }
+    assert serialized, "should include direct template in group index"
+    assert_equal true, serialized['default_to_direct_discussion']
+
+    get :index
+    assert_response :success
+
+    direct_templates = JSON.parse(response.body)['discussion_templates']
+    assert_includes direct_templates.pluck('id'), direct.id
+    assert_includes direct_templates.pluck('id'), hidden_direct.id
+    assert direct_templates.all? { |t| t['key'] == 'blank' || t['default_to_direct_discussion'] }
+
+    sign_in @user
+    get :index
+    assert_response :success
+
+    member_ids = JSON.parse(response.body)['discussion_templates'].pluck('id')
+    assert_includes member_ids, direct.id
+    assert_not_includes member_ids, hidden_direct.id
   end
 
   test "update default_to_direct_discussion" do

@@ -1,12 +1,13 @@
 <script setup lang="js">
 import EventBus from '@/shared/services/event_bus';
+import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
 import { ref, computed, mergeProps, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { uniqBy } from 'lodash-es';
 import { mdiMagnify } from '@mdi/js';
 
-const { group, groups, selectedTag } = defineProps({
+const { group, groups, direct = false, selectedTag } = defineProps({
   group: {
     type: Object,
     default: null
@@ -14,6 +15,10 @@ const { group, groups, selectedTag } = defineProps({
   groups: {
     type: Array,
     default: null
+  },
+  direct: {
+    type: Boolean,
+    default: false
   },
   selectedTag: String
 });
@@ -32,6 +37,19 @@ const groupTags = computed(() => {
   const tags = group
     ? group.tags().slice()
     : uniqBy((groups || Session.user().groups()).flatMap(g => g.tags()), 'name');
+  if (direct) {
+    const known = new Set(tags.map(tag => tag.name));
+    Records.topics.collection
+      .find({ groupId: null, discardedAt: null })
+      .forEach(topic => {
+        (topic.tags || []).forEach(name => {
+          if (!known.has(name)) {
+            known.add(name);
+            tags.push({ id: `direct-${name}`, name });
+          }
+        });
+      });
+  }
   return tags.sort((a, b) => a.name.localeCompare(b.name));
 });
 

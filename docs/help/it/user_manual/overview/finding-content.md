@@ -1,24 +1,24 @@
 ---
 title: Trovare contenuti
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: d732652aa055d9a2
-  search-tips: 4ee584b355c69c25
-  filter-discussions: d68e5cb2864afa2c
+  search: c5f6bc08172cae59
+  search-tips: fd1452a31fa1b9e7
+  filter-discussions: 4c65bed5027fa32d
   category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 4d0cc5b8cef98e89
-  search: 04413a4204101fdb
-  search-tips: 1899caed7f3f360e
-  filter-discussions: 79a33a1bbc04a4bd
+  search: 4802cc0c44137704
+  search-tips: 930431a453386c69
+  filter-discussions: c830e8b67782dc65
   category-tags: a453d96178d8ee01
   unread-discussions: 340a1bd31aecebe5
   polls-awaiting-your-vote: 791fdb0672bcea4f
@@ -37,13 +37,14 @@ Loomio offre diversi modi per trovare discussioni e decisioni nei tuoi gruppi.
 
 ## Ricerca
 
-Seleziona l'icona **Ricerca** nella barra dei filtri su **Tutti i gruppi**, sulla pagina di un gruppo o sulla pagina del profilo di una persona per cercare senza lasciare la pagina. Inserisci una parola o una frase — come **regatta** — per vedere i risultati evidenziati direttamente nell'elenco, e seleziona **×** (o premi Escape) per chiudere la ricerca e tornare all'elenco completo.
+Seleziona l'icona **Ricerca** nella barra dei filtri su **Tutti i gruppi**, **Dirette**, sulla pagina di un gruppo o sulla pagina del profilo di una persona per cercare senza lasciare la pagina. Inserisci una parola o una frase — come **regatta** — per vedere i risultati evidenziati direttamente nell'elenco, e seleziona **×** (o premi Escape) per chiudere la ricerca e tornare all'elenco completo.
 
 ![Risultati della ricerca in linea che evidenziano le corrispondenze per regatta nelle conversazioni del gruppo](search_strategy.png)
 
 La ricerca segue la pagina e i filtri che hai già aperto:
 
-- Su **Tutti i gruppi**, la ricerca include tutti i gruppi e le discussioni dirette a cui puoi accedere (oppure solo le conversazioni **Dirette** quando quel filtro è attivo).
+- Su **Tutti i gruppi**, la ricerca include tutti i gruppi a cui puoi accedere.
+- Su **Dirette**, la ricerca include le tue conversazioni dirette e i tuoi sondaggi diretti.
 - Sulla pagina di un gruppo, la ricerca include quel gruppo e rispetta la tua selezione in **Sottogruppi**.
 - Sulla pagina del profilo di una persona, la ricerca include le attività, le conversazioni o i sondaggi visibili di quella persona e rispetta il gruppo selezionato.
 
@@ -56,14 +57,14 @@ La ricerca da **Conversazioni** o **Attività** trova titoli delle discussioni, 
 - Inizia con una o due parole specifiche del titolo o del contenuto.
 - La ricerca trova corrispondenze con l'inizio di una parola, quindi una parola parziale come **regat** può trovare **regatta**.
 - La ricerca tiene conto di piccoli errori di ortografia quando una ricerca restituisce pochi risultati.
-- Combina la ricerca con i filtri **Sottogruppi**, **Dirette** o **Etichette** già presenti nella barra dei filtri, oppure usa il menu del tipo di contenuto (**Tutti i contenuti**, **Conversazioni**, **Commenti**, **Sondaggi**, **Voti**, **Conclusioni**) che appare durante la ricerca.
+- Combina la ricerca con i filtri **Sottogruppi** o **Etichette** già presenti nella barra dei filtri, oppure usa il menu del tipo di contenuto (**Tutti i contenuti**, **Conversazioni**, **Commenti**, **Sondaggi**, **Voti**, **Conclusioni**) che appare durante la ricerca.
 - Per impostazione predefinita, i risultati sono ordinati dai **Più recenti**. Usa il menu di ordinamento in fondo ai risultati per passare a **Migliore abbinamento** o **Più vecchi**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Filtrare le discussioni
 
-Nella pagina **Conversazioni** di un gruppo, puoi filtrare le conversazioni in base allo stato di blocco, alle attività non lette, al tag di categoria o al sottogruppo (scegliendo **Solo questo gruppo**, **I miei sottogruppi** o **Tutti i sottogruppi**). In **Tutti i gruppi**, puoi anche filtrare per **Non letto**, **Dirette** e tag di categoria, oppure usare **Ricerca** per restringere l'elenco.
+Nella pagina **Conversazioni** di un gruppo, puoi filtrare le conversazioni in base allo stato di blocco, alle attività non lette, al tag di categoria o al sottogruppo (scegliendo **Solo questo gruppo**, **I miei sottogruppi** o **Tutti i sottogruppi**). In **Tutti i gruppi** e **Dirette**, puoi filtrare per stato di blocco, **Non letto** e tag di categoria, oppure usare **Ricerca** per restringere l'elenco.
 
 <!-- translation-section: category-tags -->
 

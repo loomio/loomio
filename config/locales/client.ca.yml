@@ -1008,6 +1008,10 @@ ca:
     recommended_poll_templates: Plantilles d'enquesta recomanades
     edit_discussion_context: Edita el context de la discussió
     tags_field_moved: Les etiquetes s'han mogut. Feu clic a la icona d'etiquetes a l'extrem superior dret de la pàgina del fil, a la dreta del títol de la discussió.
+    direct_thread_hint: Només visible per a tu i les persones que convidis. No apareixerà a cap grup.
+    start_direct_thread: Crea el fil directe
+    new_direct_thread_title: Inicia un fil directe
+    edit_direct_thread: Edita el fil directe
   announcement:
     send_discussion: Envia fil
     send_group: Convida gent a %{name}
@@ -2297,6 +2301,7 @@ ca:
     no_threads_found_that_match_your_query_or_filters: No s'han trobat fils que coincideixin amb la consulta o els filtres.
     no_threads_found_that_match_your_filters: No s'han trobat fils que coincideixin amb els filtres
     new_thread: Fil nou
+    new_direct_thread: Nou fil directe
   members_panel:
     bot: Bot
     everyone: Tothom
@@ -2345,6 +2350,7 @@ ca:
     closed: Tancat
     need_vote: Cal Votar
     no_polls: No s'ha trobat cap enquesta
+    new_direct_poll: Nova enquesta directa
   group_files_panel:
     no_files: No s'ha trobat cap fitxer
     filename: Nom del fitxer
@@ -3203,6 +3209,7 @@ ca:
     these_are_templates: Aquestes són les plantilles de discussió del vostre grup.
     start_a_new_discussion: Inicia una nova discussió
     browse_example_make_a_copy_hint: "<b>Feu clic a la icona de còpia</b> per crear una nova plantilla de discussió, utilitzant l'exemple com a punt de partida."
+    start_a_direct_thread: Inicia un fil directe
   context_panel:
     thread_status:
       pinned: Aquesta discussió s'ha fixat. Romandrà al capdamunt de la llista de discussions del grup per a tots els usuaris.

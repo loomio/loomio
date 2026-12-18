@@ -1008,6 +1008,10 @@ hu:
     recommended_poll_templates: Ajánlott szavazássablonok
     edit_discussion_context: Beszélgetés kontextusának szerkesztése
     tags_field_moved: A címkék áthelyezve. Kattintson a címke ikonra a témaoldal jobb felső sarkában, a beszélgetés címétől jobbra.
+    direct_thread_hint: Csak te és a meghívottaid láthatjátok. Egyik csoportban sem jelenik meg.
+    start_direct_thread: Közvetlen szál indítása
+    new_direct_thread_title: Közvetlen szál indítása
+    edit_direct_thread: Közvetlen szál szerkesztése
   announcement:
     send_discussion: Téma küldése
     send_group: 'Meghívás a következőhöz: %{name}'
@@ -2285,6 +2289,7 @@ hu:
     no_threads_found_that_match_your_query_or_filters: Nem található a keresésnek vagy a szűrőknek megfelelő szál
     no_threads_found_that_match_your_filters: Nem található a szűrőknek megfelelő szál
     new_thread: Új szál
+    new_direct_thread: Új közvetlen szál
   members_panel:
     bot: Bot
     no_results: Nem találhatók tagok
@@ -2333,6 +2338,7 @@ hu:
     closed: Zárva
     need_vote: Szavazásra van szükség
     no_polls: Nem található szavazás
+    new_direct_poll: Új közvetlen szavazás
   group_files_panel:
     no_files: Nem található fájl
     filename: Fájlnév
@@ -3187,6 +3193,7 @@ hu:
     these_are_templates: Ezek a csoportodban található beszélgetési sablonok.
     start_a_new_discussion: Új beszélgetés indítása
     browse_example_make_a_copy_hint: "<b>Kattintson a másolás ikonra</b> egy új beszélgetési sablon létrehozásához, a példa kiindulópontként való használatával."
+    start_a_direct_thread: Közvetlen szál indítása
   context_panel:
     thread_status:
       pinned: Ez a beszélgetés rögzítésre került. A csoport beszélgetési listájának tetején marad minden felhasználó számára.

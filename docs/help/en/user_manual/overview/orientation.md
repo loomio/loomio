@@ -32,7 +32,7 @@ See [Finding content](/en/user_manual/overview/finding-content) for help with se
 
 ## All groups
 
-Select **All groups** in the sidebar to see your work across every group you belong to. It uses the same navigation cards as a group page, with **Threads** (including unread and direct threads), **Polls**, **People** (a searchable directory of people you share groups with, showing who was recently online), **Files**, **Tasks**, and **Bookmarks**.
+Select **All groups** in the sidebar to see your work across every group you belong to. It uses the same navigation cards as a group page, with **Threads**, **Polls**, **People** (a searchable directory of people you share groups with, showing who was recently online), **Files**, **Tasks**, and **Bookmarks**. Private [direct threads](/en/user_manual/discussions/direct_discussions) and direct polls live separately under **Direct** in the sidebar.
 
 ![All groups dashboard showing threads across All Hands Sailing Club and its subgroups](all_groups.png)
 
@@ -44,7 +44,7 @@ Open the sidebar with the menu button (**☰**) at the top left on desktop, or i
 
 ![Left sidebar listing All groups, All Hands Sailing Club, and its subgroups](sidebar.png)
 
-Use the sidebar to switch between **All groups**, your groups and subgroups, and to start a new group or subgroup. When the sidebar is closed, select the group name (or **All groups**) at the top of the page to switch groups or start a new group. The sidebar also links to the user manual and support.
+Use the sidebar to switch between **All groups**, **Direct**, and your groups and subgroups, or to start a new group or subgroup. When the sidebar is closed, select the group name (or **All groups** / **Direct**) at the top of the page to switch spaces or start a new group. The sidebar also links to the user manual and support.
 
 <!-- translation-section: user-settings -->
 

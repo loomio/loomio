@@ -1,6 +1,6 @@
 ---
 title: Visite rapide
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,22 +9,22 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  sidebar: 97c851c192c54755
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: 580fda3e4cc7311d
+  all-groups: 1008ac0506fcdd1d
 generated:
   introduction: 77583c9ff4a2fac8
   group-page: 1c970a1fb8324e12
   tabs: dbc1f3e73bfa47a6
-  sidebar: ba5d98ab143a237c
+  sidebar: b8c3d93348967796
   user-settings: afe28a161dd4e537
   notifications: a4b4ae9d5d983290
   what-to-do-next: 213b0f6a819f21c8
   mobile-navigation: f26bb03484273713
-  all-groups: 49ee847846e9bfb4
+  all-groups: 32591179c2cde6bb
 title_source: c41a33370cd580dd
 title_generated: 0d9bc00b1374a7b5
 ---
@@ -63,7 +63,7 @@ Consultez [Trouver du contenu](/en/user_manual/overview/finding-content) pour ob
 
 ## Tous les groupes
 
-Sélectionnez **Tous les groupes** dans la barre latérale pour voir votre travail dans tous les groupes auxquels vous appartenez. Cette page utilise les mêmes cartes de navigation qu’une page de groupe, avec **Fils** (y compris les fils non lus et les fils directs), **Sondages**, **Personnes** (un annuaire consultable des personnes avec qui vous partagez des groupes, indiquant qui était récemment en ligne), **Fichiers**, **Tâches** et **Signets**.
+Sélectionnez **Tous les groupes** dans la barre latérale pour voir votre travail dans tous les groupes auxquels vous appartenez. Cette page utilise les mêmes cartes de navigation qu’une page de groupe, avec **Fils**, **Sondages**, **Personnes** (un annuaire consultable des personnes avec qui vous partagez des groupes, indiquant qui était récemment en ligne), **Fichiers**, **Tâches** et **Signets**. Les [fils directs](/en/user_manual/discussions/direct_discussions) privés et les sondages directs se trouvent séparément sous **Direct** dans la barre latérale.
 
 ![Tableau de bord Tous les groupes affichant les fils d’All Hands Sailing Club et de ses sous-groupes](all_groups.png)
 
@@ -75,7 +75,7 @@ Ouvrez la barre latérale avec le bouton de menu (**☰**) en haut à gauche sur
 
 ![Barre latérale gauche listant Tous les groupes, All Hands Sailing Club et ses sous-groupes](sidebar.png)
 
-Utilisez la barre latérale pour passer de **Tous les groupes** à vos groupes et sous-groupes, et pour créer un groupe ou un sous-groupe. Lorsque la barre latérale est fermée, sélectionnez le nom du groupe (ou **Tous les groupes**) en haut de la page pour changer de groupe ou créer un groupe. La barre latérale contient également des liens vers le manuel d’utilisation et l’assistance.
+Utilisez la barre latérale pour basculer entre **Tous les groupes**, **Direct** et vos groupes et sous-groupes, ou pour créer un groupe ou un sous-groupe. Lorsque la barre latérale est fermée, sélectionnez le nom du groupe (ou **Tous les groupes** / **Direct**) en haut de la page pour changer d’espace ou créer un groupe. La barre latérale contient également des liens vers le manuel d’utilisation et l’assistance.
 
 <!-- translation-section: user-settings -->
 

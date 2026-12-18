@@ -14,12 +14,13 @@ const reason = page => page.locator('.poll-common-stance-created__reason');
 
 test('starts a direct poll from Direct threads and invites voters', async ({ page }) => {
   await page.goto('/dev/setup_discussion');
-  await page.goto('/dashboard/direct_discussions');
-  await page.locator('.topics-page__new-topic-button').click();
-  await page.locator('.topics-page__new-poll-button').click();
+  await page.goto('/direct');
+  await page.locator('.direct-cards__polls').click();
+  await page.locator('.polls-panel__new-poll-button').click();
   await page.locator('.poll-common-choose-template__poll').click();
   await page.locator('.decision-tools-card__template--poll').click();
-  await expect(page.locator('.poll-common-form__group-select')).toContainText('None (direct discussion)');
+  await expect(page.locator('.poll-common-form__group-select')).toHaveCount(0);
+  await expect(page.locator('.poll-common-form__direct-hint')).toBeVisible();
   await fillPollForm(page, {title: 'Direct decision', options: ['Library', 'Town hall']});
   await submitPollForm(page);
   await expect(page.locator('.context-panel__breadcrumbs')).toContainText('Direct');
@@ -31,7 +32,7 @@ test('starts a direct poll from Direct threads and invites voters', async ({ pag
   await voters.locator('.poll-members-form__submit').click();
   await expect(voters.locator('.poll-members-form__list')).toContainText('test@example.com');
   await voters.locator('.dismiss-modal-button').click();
-  await page.goto('/dashboard/direct_discussions');
+  await page.goto('/direct');
   await expect(page.locator('.topic-preview', {hasText: 'Direct decision'})).toBeVisible();
 });
 

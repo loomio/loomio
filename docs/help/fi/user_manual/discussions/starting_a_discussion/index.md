@@ -1,6 +1,6 @@
 ---
 title: Aloita keskustelu
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: b8fb27d03edaf932
   new-discussion: 979c4b64f4f5c95f
-  group: 9ff9a97de4fb46be
+  group: 0744a53c5e764e64
   invite-and-notify: 7325fc5bce7792d4
   tags: dadc00066d74d490
   title: d308072886f007eb
@@ -49,10 +49,10 @@ Loomio näyttää ryhmäsi [keskustelumallit](/en/user_manual/discussions/templa
 
 ### Ryhmä
 
-Tarkista, että oikea ryhmä tai alaryhmä on valittuna. Kaikki ryhmän jäsenet voivat nähdä keskustelun. Voit myös aloittaa keskustelun toisessa ryhmässä tai [suorana keskusteluna](/en/user_manual/discussions/direct_discussions/) ilman ryhmää.
+Tarkista, että oikea ryhmä tai alaryhmä on valittuna. Kaikki ryhmän jäsenet voivat nähdä keskustelun. Voit myös vaihtaa toiseen ryhmään, johon kuulut.
 
 >[!Tip]
->Jos et ole vielä valmis jakamaan keskustelua ryhmäsi kanssa, aloita se suorana keskusteluna. Voit siirtää sen ryhmääsi myöhemmin.
+>Jos et ole vielä valmis jakamaan keskustelua ryhmäsi kanssa, aloita yksityinen [suora keskustelu](/en/user_manual/discussions/direct_discussions/) sivupalkin **Suorat**-kohdasta. Voit siirtää sen ryhmääsi myöhemmin.
 
 <!-- translation-section: invite-and-notify -->
 

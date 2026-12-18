@@ -1,6 +1,6 @@
 ---
 title: Avvia una discussione
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 679c5efb3455813a
   new-discussion: 0e6f563635f7f078
-  group: 5fa9aeb537312d9f
+  group: 7cbadd5b126525b7
   invite-and-notify: e21349b4ba764106
   tags: d232020f0192ccff
   title: 74c76e7f70f77515
@@ -51,10 +51,10 @@ Loomio mostra i [modelli di discussione](/en/user_manual/discussions/templates/)
 
 ### Gruppo
 
-Controlla che sia selezionato il gruppo o il sottogruppo corretto. Tutti i membri di quel gruppo possono vedere la discussione. Puoi anche avviare la discussione in un altro gruppo o come [discussione diretta](/en/user_manual/discussions/direct_discussions/) senza un gruppo.
+Controlla che sia selezionato il gruppo o il sottogruppo corretto. Tutti i membri di quel gruppo possono vedere la discussione. Puoi anche passare a un altro gruppo di cui fai parte.
 
 >[!Tip]
->Se non sei ancora pronto a condividere una discussione con il tuo gruppo, avviala come discussione diretta. Puoi spostarla nel tuo gruppo in seguito.
+>Se non sei ancora pronto a condividere una discussione con il tuo gruppo, avvia una [discussione diretta](/en/user_manual/discussions/direct_discussions/) privata da **Dirette** nella barra laterale. Puoi spostarla nel tuo gruppo in seguito.
 
 <!-- translation-section: invite-and-notify -->
 

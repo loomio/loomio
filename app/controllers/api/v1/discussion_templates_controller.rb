@@ -67,7 +67,16 @@ class Api::V1::DiscussionTemplatesController < Api::V1::RestfulController
       end
     else
       blank = DiscussionTemplateService.default_templates.select { |dt| dt.key == 'blank' }
-      direct = DiscussionTemplate.kept.visible.where(group_id: current_user.group_ids, default_to_direct_discussion: true).to_a
+      direct = if current_user.is_logged_in?
+        admin_group_ids = current_user.adminable_groups.pluck(:id)
+        DiscussionTemplate.kept
+          .where(group_id: current_user.group_ids, default_to_direct_discussion: true)
+          .where("hidden_at IS NULL OR group_id IN (?)", admin_group_ids.presence || [0])
+          .order(:group_id, :position)
+          .to_a
+      else
+        []
+      end
       self.collection = blank + direct
     end
 

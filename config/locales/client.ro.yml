@@ -1006,6 +1006,10 @@ ro:
     recommended_poll_templates: Șabloane de sondaj recomandate
     edit_discussion_context: Editați contextul discuției
     tags_field_moved: Etichetele au fost mutate. Faceți clic pe pictograma etichetei din colțul din dreapta sus al paginii firului de discuție, în dreapta titlului discuției.
+    direct_thread_hint: Vizibil doar pentru tine și persoanele pe care le inviți. Nu va apărea în niciun grup.
+    start_direct_thread: Începe un fir direct
+    new_direct_thread_title: Începe un fir direct
+    edit_direct_thread: Editează firul direct
   announcement:
     send_discussion: Trimiteți firul
     send_group: Invită persoane la %{name}
@@ -2274,6 +2278,7 @@ ro:
     no_threads_found_that_match_your_query_or_filters: Nu s-au găsit subiecte care să corespundă interogării sau filtrelor dvs.
     no_threads_found_that_match_your_filters: Nu s-au găsit subiecte care să corespundă filtrelor dvs.
     new_thread: Fir nou
+    new_direct_thread: Fir direct nou
   members_panel:
     bot: Bot
     no_results: Nu s-au găsit membri
@@ -2322,6 +2327,7 @@ ro:
     closed: Inchis
     need_vote: Am nevoie de vot
     no_polls: Nu s-au găsit sondaje
+    new_direct_poll: Sondaj direct nou
   group_files_panel:
     no_files: Niciun fișier găsit
     filename: Nume de fișier
@@ -3176,6 +3182,7 @@ ro:
     these_are_templates: Acestea sunt șabloanele de discuții din grupul vostru.
     start_a_new_discussion: Începeți o discuție nouă
     browse_example_make_a_copy_hint: "<b>Faceți clic pe pictograma de copiere</b> pentru a crea un nou șablon de discuție, folosind exemplul ca punct de plecare."
+    start_a_direct_thread: Începe un fir direct
   context_panel:
     thread_status:
       pinned: Această discuție a fost fixată. Va rămâne în partea de sus a listei de discuții a grupului pentru toți utilizatorii.

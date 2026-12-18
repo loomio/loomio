@@ -1,6 +1,6 @@
 ---
 title: Démarrer une discussion
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 9b7b69b29690f7bb
   new-discussion: b19c3160de3b930c
-  group: a6441b24a64720dd
+  group: 40eaf7c42968dc1a
   invite-and-notify: 3b995383b8729faa
   tags: 7440d278138f713a
   title: 7758fb500493236c
@@ -51,10 +51,10 @@ Loomio affiche les [modèles de discussion](/en/user_manual/discussions/template
 
 ### Groupe
 
-Vérifiez que le groupe ou le sous-groupe sélectionné est celui qui convient. Tous les membres de ce groupe peuvent voir la discussion. Vous pouvez aussi démarrer la discussion dans un autre groupe ou créer une [discussion directe](/en/user_manual/discussions/direct_discussions/) sans groupe.
+Vérifiez que le groupe ou le sous-groupe sélectionné est celui qui convient. Tous les membres de ce groupe peuvent voir la discussion. Vous pouvez aussi passer à un autre groupe dont vous êtes membre.
 
 >[!Tip]
->Si vous ne souhaitez pas encore partager une discussion avec votre groupe, démarrez une discussion directe. Vous pourrez la déplacer vers votre groupe plus tard.
+>Si vous ne souhaitez pas encore partager une discussion avec votre groupe, démarrez une [discussion directe](/en/user_manual/discussions/direct_discussions/) privée depuis **Directs** dans la barre latérale. Vous pourrez la déplacer vers votre groupe plus tard.
 
 <!-- translation-section: invite-and-notify -->
 

@@ -3,8 +3,8 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  all-groups: 580fda3e4cc7311d
-  sidebar: 97c851c192c54755
+  all-groups: 1008ac0506fcdd1d
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
@@ -13,8 +13,8 @@ generated:
   introduction: f860d4d7fd476085
   group-page: d6652621daaeb20d
   tabs: 8dda72dfa10cc284
-  all-groups: '038970f07b1f9de4'
-  sidebar: 1742edf86190c229
+  all-groups: 23bc47e917d8b471
+  sidebar: 4b214048afd4ba56
   user-settings: 0672fc29c3bb4873
   notifications: 1b060ecbf497c7d1
   mobile-navigation: 0470620b6078ffaf
@@ -22,7 +22,7 @@ generated:
 title: Ātrais pārskats
 title_source: c41a33370cd580dd
 title_generated: c9d98d6a7fa412eb
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -63,7 +63,7 @@ Skati [Satura atrašana](/en/user_manual/overview/finding-content), lai uzzināt
 
 ## Visas grupas
 
-Sānjoslā izvēlies **Visas grupas**, lai redzētu savu darbu visās grupās, kurām tu piederi. Tajā tiek izmantotas tādas pašas navigācijas kartītes kā grupas lapā: **Pavedieni** (tostarp nelasītie un tiešie pavedieni), **Aptaujas**, **Cilvēki** (meklējams saraksts ar cilvēkiem, ar kuriem tu dalies grupās, rādot, kurš nesen bijis tiešsaistē), **Faili**, **Uzdevumi** un **Grāmatzīmes**.
+Sānjoslā izvēlies **Visas grupas**, lai redzētu savu darbu visās grupās, kurām tu piederi. Tajā tiek izmantotas tādas pašas navigācijas kartītes kā grupas lapā: **Pavedieni**, **Aptaujas**, **Cilvēki** (meklējams saraksts ar cilvēkiem, ar kuriem tu dalies grupās, rādot, kurš nesen bijis tiešsaistē), **Faili**, **Uzdevumi** un **Grāmatzīmes**. Privātie [tiešie pavedieni](/en/user_manual/discussions/direct_discussions) un tiešās aptaujas atrodas atsevišķi sānjoslas sadaļā **Tiešie**.
 
 ![Visu grupu pārskats, kurā redzami pavedieni grupā All Hands Sailing Club un tās apakšgrupās](all_groups.png)
 
@@ -75,7 +75,7 @@ Atver sānjoslu ar izvēlnes pogu (**☰**) augšējā kreisajā stūrī datorā
 
 ![Kreisā sānjosla ar sadaļu Visas grupas, grupu All Hands Sailing Club un tās apakšgrupām](sidebar.png)
 
-Izmanto sānjoslu, lai pārslēgtos starp **Visām grupām**, savām grupām un apakšgrupām, kā arī lai izveidotu jaunu grupu vai apakšgrupu. Kad sānjosla ir aizvērta, izvēlies grupas nosaukumu (vai **Visas grupas**) lapas augšpusē, lai pārslēgtu grupas vai izveidotu jaunu grupu. Sānjoslā ir arī saites uz lietotāja rokasgrāmatu un atbalstu.
+Izmanto sānjoslu, lai pārslēgtos starp **Visām grupām**, **Tiešajiem** un savām grupām un apakšgrupām, vai lai izveidotu jaunu grupu vai apakšgrupu. Kad sānjosla ir aizvērta, izvēlies grupas nosaukumu (vai **Visas grupas** / **Tiešie**) lapas augšpusē, lai pārslēgtu telpas vai izveidotu jaunu grupu. Sānjoslā ir arī saites uz lietotāja rokasgrāmatu un atbalstu.
 
 <!-- translation-section: user-settings -->
 

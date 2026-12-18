@@ -1016,6 +1016,10 @@ it:
     recommended_poll_templates: Modelli di sondaggio consigliati
     edit_discussion_context: Modifica il contesto della discussione
     tags_field_moved: I tag sono stati spostati. Fai clic sull'icona del tag nell'angolo in alto a destra della pagina della discussione, a destra del titolo della discussione.
+    direct_thread_hint: Visibile solo a te e alle persone che inviti. Non apparirà in nessun gruppo.
+    start_direct_thread: Avvia conversazione diretta
+    new_direct_thread_title: Avvia una conversazione diretta
+    edit_direct_thread: Modifica conversazione diretta
   announcement:
     send_discussion: Invia thread
     send_group: Invita persone a %{name}
@@ -2302,6 +2306,7 @@ it:
     no_threads_found_that_match_your_query_or_filters: Nessun thread trovato corrispondente alla query o ai filtri
     no_threads_found_that_match_your_filters: Nessun thread trovato corrispondente ai filtri selezionati
     new_thread: Nuova conversazione
+    new_direct_thread: Nuova conversazione diretta
   members_panel:
     bot: Bot
     no_results: Nessun membri trovato
@@ -2350,6 +2355,7 @@ it:
     closed: Chiuso
     need_vote: Necessita voto
     no_polls: Nessuna votazione trovata
+    new_direct_poll: Nuovo sondaggio diretto
   group_files_panel:
     no_files: Nessun file trovato
     filename: Nome del file
@@ -3204,6 +3210,7 @@ it:
     these_are_templates: Questi sono i modelli di discussione nel tuo gruppo.
     start_a_new_discussion: Avvia una nuova discussione
     browse_example_make_a_copy_hint: "<b>Fai clic sull'icona di copia</b> per creare un nuovo modello di discussione, utilizzando l'esempio come punto di partenza."
+    start_a_direct_thread: Avvia una conversazione diretta
   context_panel:
     thread_status:
       pinned: Questa discussione è stata bloccata. Rimarrà in cima all'elenco delle discussioni del gruppo per tutti gli utenti.

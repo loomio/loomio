@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: d732652aa055d9a2
-  search-tips: 4ee584b355c69c25
-  filter-discussions: d68e5cb2864afa2c
+  search: c5f6bc08172cae59
+  search-tips: fd1452a31fa1b9e7
+  filter-discussions: 4c65bed5027fa32d
   category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 2aa61222b49dbfa3
-  search: 99b2d73426227ed5
-  search-tips: 313165181901d4e0
-  filter-discussions: 1a4764387f292ba5
+  search: 56d1c45921b6afde
+  search-tips: 34965a572f13e4f9
+  filter-discussions: 785dd2a1dc21405f
   category-tags: 8c7e103aaa1abdcc
   unread-discussions: d6ff4066f3d1ba2d
   polls-awaiting-your-vote: 8de9c5be711501bc
@@ -20,7 +20,7 @@ generated:
 title: Satura atrašana
 title_source: 11acd4c6010fc176
 title_generated: de2439e3949a3d8d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -37,13 +37,14 @@ Loomio piedāvā vairākus veidus, kā atrast diskusijas un lēmumus tavās grup
 
 ## Meklēšana
 
-Izvēlies ikonu **Meklēt** filtru joslā sadaļā **Visas grupas**, jebkuras grupas lapā vai personas profila lapā, lai meklētu uzreiz, nepametot lapu. Ieraksti vārdu vai frāzi — piemēram, **regate** —, lai sarakstā uzreiz redzētu izceltos rezultātus, un izvēlies **×** (vai nospied Escape), lai aizvērtu meklēšanu un atgrieztos pilnajā sarakstā.
+Izvēlies ikonu **Meklēt** filtru joslā sadaļā **Visas grupas**, **Tiešie**, jebkuras grupas lapā vai personas profila lapā, lai meklētu uzreiz, nepametot lapu. Ieraksti vārdu vai frāzi — piemēram, **regate** —, lai sarakstā uzreiz redzētu izceltos rezultātus, un izvēlies **×** (vai nospied Escape), lai aizvērtu meklēšanu un atgrieztos pilnajā sarakstā.
 
 ![Iekļautās meklēšanas rezultāti, kuros grupas pavedienos izceltas atbilstības vārdam regate](search_strategy.png)
 
 Meklēšana ņem vērā jau atvērto lapu un filtrus:
 
-- Sadaļā **Visas grupas** meklēšana aptver visas grupas un tiešās diskusijas, kurām tev ir piekļuve (vai tikai **Tiešie** pavedienus, kad šis filtrs ir aktīvs).
+- Sadaļā **Visas grupas** meklēšana aptver visas grupas, kurām tev ir piekļuve.
+- Sadaļā **Tiešie** meklēšana aptver tavus tiešos pavedienus un tiešās aptaujas.
 - Grupas lapā meklēšana aptver šo grupu un ņem vērā tavu izvēli filtrā **Apakšgrupas**.
 - Personas profila lapā meklēšana aptver šīs personas redzamo aktivitāti, pavedienus vai aptaujas un ņem vērā izvēlēto grupu.
 
@@ -56,14 +57,14 @@ Meklējot sadaļā **Pavedieni** vai **Aktivitāte**, tiek atrasti diskusiju nos
 - Sāc ar vienu vai diviem konkrētiem vārdiem no nosaukuma vai satura.
 - Meklēšana atrod vārda sākumu, tāpēc daļējs vārds, piemēram, **regat**, var atrast vārdu **regate**.
 - Meklēšana tiek galā ar nelielām pareizrakstības kļūdām, ja vaicājums atgriež maz rezultātu.
-- Apvieno meklēšanu ar filtriem **Apakšgrupas**, **Tiešie** vai **Birkas**, kas jau ir filtru joslā, vai izmanto satura veida izvēlni (**Viss saturs**, **Pavedieni**, **Komentāri**, **Aptaujas**, **Balsis**, **Secinājumi**), kas parādās meklēšanas laikā.
+- Apvieno meklēšanu ar filtriem **Apakšgrupas** vai **Birkas**, kas jau ir filtru joslā, vai izmanto satura veida izvēlni (**Viss saturs**, **Pavedieni**, **Komentāri**, **Aptaujas**, **Balsis**, **Secinājumi**), kas parādās meklēšanas laikā.
 - Pēc noklusējuma rezultāti tiek kārtoti, vispirms rādot **Jaunākie**. Izmanto kārtošanas izvēlni rezultātu apakšā, lai pārslēgtos uz **Labākā atbilstība** vai **Vecākie**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Diskusiju filtrēšana
 
-Grupas lapā **Pavedieni** vari filtrēt pavedienus pēc bloķēšanas statusa, nelasītās aktivitātes, kategorijas birkas vai apakšgrupas (izvēloties **Tikai šī grupa**, **Manas apakšgrupas** vai **Visas apakšgrupas**). Sadaļā **Visas grupas** vari filtrēt arī pēc **Nelasītie**, **Tiešie** un kategorijas birkas vai izmantot **Meklēt**, lai sašaurinātu sarakstu.
+Grupas lapā **Pavedieni** vari filtrēt pavedienus pēc bloķēšanas statusa, nelasītās aktivitātes, kategorijas birkas vai apakšgrupas (izvēloties **Tikai šī grupa**, **Manas apakšgrupas** vai **Visas apakšgrupas**). Sadaļās **Visas grupas** un **Tiešie** vari filtrēt pēc bloķēšanas statusa, **Nelasītie** un kategorijas birkas vai izmantot **Meklēt**, lai sašaurinātu sarakstu.
 
 <!-- translation-section: category-tags -->
 

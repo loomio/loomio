@@ -73,6 +73,14 @@ const init = async () => {
   discussion.value = null;
   try {
     discussion.value = await loadDiscussion();
+    const isEdit = !!route.params.key;
+    const isDirect = !discussion.value.groupId;
+    EventBus.$emit('currentComponent', {
+      titleKey: isEdit
+        ? (isDirect ? 'discussion_form.edit_direct_thread' : 'discussion_form.edit_discussion_context')
+        : (isDirect ? 'discussion_form.new_direct_thread_title' : 'discussion_form.new_discussion_title'),
+      page: 'discussionFormPage'
+    });
   } catch (error) {
     if (!error.status) { throw error; }
     EventBus.$emit('pageError', error);

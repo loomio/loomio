@@ -2,7 +2,7 @@
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: dad44c745117fe2d
   new-discussion: ea858a5fb26a027e
-  group: 3f42db8f2adf6a09
+  group: 7e65ab86e0b12d7a
   invite-and-notify: c9a8625c4f0707c0
   tags: c09caf6f21cf154f
   title: 0c5db7455bafd9c1
@@ -18,7 +18,7 @@ generated:
 title: 토론 시작
 title_source: 7373febfac25054c
 title_generated: cb3e738667b3bb46
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,10 +49,10 @@ Loomio에 그룹의 [토론 템플릿](/en/user_manual/discussions/templates/)�
 
 ### 그룹
 
-올바른 그룹이나 하위 그룹이 선택되어 있는지 확인하세요. 해당 그룹의 모든 멤버가 토론을 볼 수 있습니다. 다른 그룹에서 토론을 시작하거나 그룹 없이 [직접 토론](/en/user_manual/discussions/direct_discussions/)을 시작할 수도 있습니다.
+올바른 그룹이나 하위 그룹이 선택되어 있는지 확인하세요. 해당 그룹의 모든 멤버가 토론을 볼 수 있습니다. 속해 있는 다른 그룹으로 전환할 수도 있습니다.
 
 >[!Tip]
->아직 그룹에 토론을 공유할 준비가 되지 않았다면 직접 토론으로 시작하세요. 나중에 그룹으로 옮길 수 있습니다.
+>아직 그룹에 토론을 공유할 준비가 되지 않았다면 사이드바의 **다이렉트**에서 비공개 [직접 토론](/en/user_manual/discussions/direct_discussions/)을 시작하세요. 나중에 그룹으로 옮길 수 있습니다.
 
 <!-- translation-section: invite-and-notify -->
 

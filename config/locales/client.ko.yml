@@ -1058,6 +1058,10 @@ ko:
     tags_field_moved: 태그가 이동했습니다. 스레드 페이지 오른쪽 위, 토론 제목 오른쪽에 있는 태그 아이콘을 클릭하세요.
     context_label: 배경
     context_placeholder: 참여 방법을 알 수 있도록 토론의 배경을 설명하세요
+    direct_thread_hint: 나와 초대한 사람에게만 표시됩니다. 어떤 그룹에도 표시되지 않습니다.
+    start_direct_thread: 다이렉트 스레드 시작
+    new_direct_thread_title: 다이렉트 스레드 시작
+    edit_direct_thread: 다이렉트 스레드 수정
   announcement:
     send_discussion: 스레드 보내기
     send_group: "%{name}에 초대"
@@ -1245,6 +1249,7 @@ ko:
     confirm_delete: 이 토론 템플릿을 삭제하시겠습니까?
     add_poll_template: 투표 템플릿 추가
     add_poll_template_help: 이 절차를 마치는 데 도움이 되는 투표 템플릿을 선택하세요
+    start_a_direct_thread: 다이렉트 스레드 시작
   formatting:
     discard_draft: 초안 삭제
     formatting_tools: 텍스트 서식 도구
@@ -2522,6 +2527,7 @@ ko:
     lets_start_a_discussion: 토론을 시작해 보세요. 계속하려면 "새 토론"을 클릭하세요.
     new_discussion: 새 토론
     new_thread: 새 스레드
+    new_direct_thread: 새 다이렉트 스레드
   members_panel:
     edit_vote_weights: 투표 가중치 편집
     vote_weights_are_defaults: 이 기본 투표 가중치는 새 표에 적용됩니다. 여기서 변경해도 이미 부여된 투표 가중치에는 영향을 주지 않습니다.
@@ -2570,6 +2576,7 @@ ko:
     closed: 마감
     need_vote: 투표 필요
     no_polls: 투표가 없습니다
+    new_direct_poll: 새 다이렉트 투표
   group_files_panel:
     no_files: 파일이 없습니다
     filename: 파일 이름

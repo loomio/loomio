@@ -1073,6 +1073,7 @@ lt:
     start_direct_discussion_from_blank: Pradėti tiesioginę diskusiją iš tuščio šablono
     default_to_direct_discussion: Numatytasis diskusijos grupės laukas – „Nėra (tiesioginė diskusija)“
     default_to_direct_discussion_helptext: Naudok tai, jei nori, kad žmonės pagal šį šabloną pradėtų tiesiogines diskusijas.
+    start_a_direct_thread: Pradėti tiesioginę giją
   discussion_form:
     none_invite_only_discussion: Nėra (diskusija tik pakviestiesiems)
     none_direct_discussion: Nėra (tiesioginė diskusija)
@@ -1115,6 +1116,10 @@ lt:
     privacy_organisation: Giją matys %{parent} ir %{group} nariai.
     fork_notice: 'Bus sukurta nauja gija iš %{title} (elementų: %{count})'
     notify_group: Pranešti grupei
+    direct_thread_hint: Matoma tik tau ir tavo pakviestiems žmonėms. Ji nebus rodoma jokioje grupėje.
+    start_direct_thread: Pradėti tiesioginę giją
+    new_direct_thread_title: Pradėti tiesioginę giją
+    edit_direct_thread: Redaguoti tiesioginę giją
   announcement:
     send_discussion: Siųsti giją
     send_group: Pakviesti žmones į %{name}
@@ -2665,6 +2670,7 @@ lt:
     lets_start_a_discussion: Pradėkime diskusiją. Spustelėk „Nauja diskusija“, kad tęstum.
     new_discussion: Nauja diskusija
     new_thread: Nauja gija
+    new_direct_thread: Nauja tiesioginė gija
   members_panel:
     edit_vote_weights: Redaguoti balsų svorius
     vote_weights_are_defaults: Šie numatytieji balsų svoriai taikomi naujiems balsams. Pakeitimai čia neturi įtakos jau suteiktiems balsų svoriams.
@@ -2713,6 +2719,7 @@ lt:
     closed: Uždarytos
     need_vote: Reikia balso
     no_polls: Apklausų nerasta
+    new_direct_poll: Nauja tiesioginė apklausa
   group_files_panel:
     no_files: Failų nerasta
     filename: Failo pavadinimas

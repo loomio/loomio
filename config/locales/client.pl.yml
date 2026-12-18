@@ -1008,6 +1008,10 @@ pl:
     recommended_poll_templates: Zalecane szablony ankiet
     edit_discussion_context: Edytuj kontekst dyskusji
     tags_field_moved: Tagi zostały przeniesione. Kliknij ikonę tagu w prawym górnym rogu strony wątku, po prawej stronie tytułu dyskusji.
+    direct_thread_hint: Widoczny tylko dla Ciebie i zaproszonych osób. Nie pojawi się w żadnej grupie.
+    start_direct_thread: Utwórz wątek bezpośredni
+    new_direct_thread_title: Utwórz wątek bezpośredni
+    edit_direct_thread: Edytuj wątek bezpośredni
   announcement:
     send_discussion: Wyślij wątek
     send_group: Zaproś ludzi do %{name}
@@ -2297,6 +2301,7 @@ pl:
     no_threads_found_that_match_your_query_or_filters: Nie znaleziono wątków odpowiadających Twojemu zapytaniu lub filtrom
     no_threads_found_that_match_your_filters: Nie znaleziono wątków spełniających Twoje kryteria
     new_thread: Nowy wątek
+    new_direct_thread: Nowy wątek bezpośredni
   members_panel:
     bot: Nerw
     no_results: Nie znaleziono osób
@@ -2345,6 +2350,7 @@ pl:
     closed: Zamknięte
     need_vote: Potrzebujesz głosu
     no_polls: Nie znaleziono ankiet
+    new_direct_poll: Nowa ankieta bezpośrednia
   group_files_panel:
     no_files: Nie znaleziono plików
     filename: 'Nazwa pliku '
@@ -3203,6 +3209,7 @@ pl:
     these_are_templates: Oto szablony dyskusji w Twojej grupie.
     start_a_new_discussion: Rozpocznij nową dyskusję
     browse_example_make_a_copy_hint: "<b>Kliknij ikonę kopiowania</b> , aby utworzyć nowy szablon dyskusji, używając przykładu jako punktu wyjścia."
+    start_a_direct_thread: Utwórz wątek bezpośredni
   context_panel:
     thread_status:
       pinned: Ta dyskusja została przypięta. Będzie nadal wyświetlana na górze listy dyskusji grupy dla wszystkich użytkowników.

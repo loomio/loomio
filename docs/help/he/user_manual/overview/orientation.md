@@ -1,6 +1,6 @@
 ---
 title: סיור קצר
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,22 +9,22 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  sidebar: 97c851c192c54755
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: 580fda3e4cc7311d
+  all-groups: 1008ac0506fcdd1d
 generated:
   introduction: 0630cb9eb8337956
   group-page: 8144973c0f77519d
   tabs: 4015d95f5292e25c
-  sidebar: 99ce91394501b3c7
+  sidebar: f357320aad130a3a
   user-settings: d604dd306e0cc648
   notifications: 0754b90b1f977a2a
   what-to-do-next: f0b31faa552ccb51
   mobile-navigation: 04ea8e5c875ad7f1
-  all-groups: 9e3b46e639c026e2
+  all-groups: 93451e53e26c0fe7
 title_source: c41a33370cd580dd
 title_generated: 5352bebcbe636bfe
 ---
@@ -63,7 +63,7 @@ title_generated: 5352bebcbe636bfe
 
 ## כל הקבוצות
 
-כדי לראות את העבודה בכל הקבוצות שאליהן משויכים, יש לבחור ב**כל הקבוצות** בסרגל הצד. העמוד משתמש באותם כרטיסי ניווט כמו עמוד קבוצה: **שרשורים** (כולל שרשורים שלא נקראו ושרשורים ישירים), **סקרים**, **אנשים** (מדריך אנשים שניתן לחפש בו, הכולל אנשים החולקים קבוצות משותפות ומציג מי היו מחוברים לאחרונה), **קבצים**, **משימות** ו**סימניות**.
+כדי לראות את העבודה בכל הקבוצות שאליהן משויכים, יש לבחור ב**כל הקבוצות** בסרגל הצד. העמוד משתמש באותם כרטיסי ניווט כמו עמוד קבוצה: **שרשורים**, **סקרים**, **אנשים** (מדריך אנשים שניתן לחפש בו, הכולל אנשים החולקים קבוצות משותפות ומציג מי היו מחוברים לאחרונה), **קבצים**, **משימות** ו**סימניות**. [שרשורים ישירים](/en/user_manual/discussions/direct_discussions) פרטיים וסקרים ישירים נמצאים בנפרד תחת **ישירים** בסרגל הצד.
 
 ![לוח הבקרה של כל הקבוצות המציג שרשורים מ-All Hands Sailing Club ומתת־הקבוצות שלה](all_groups.png)
 
@@ -75,7 +75,7 @@ title_generated: 5352bebcbe636bfe
 
 ![סרגל הצד השמאלי המציג את כל הקבוצות, את All Hands Sailing Club ואת תת־הקבוצות שלה](sidebar.png)
 
-בסרגל הצד ניתן לעבור בין **כל הקבוצות**, הקבוצות ותת־הקבוצות שאליהן משויכים, וליצור קבוצה או תת־קבוצה חדשה. כשסרגל הצד סגור, יש לבחור בשם הקבוצה (או ב**כל הקבוצות**) בראש העמוד כדי לעבור בין קבוצות או ליצור קבוצה חדשה. סרגל הצד כולל גם קישורים למדריך למשתמש ולתמיכה.
+בסרגל הצד ניתן לעבור בין **כל הקבוצות**, **ישירים**, והקבוצות ותת־הקבוצות שאליהן משויכים, או ליצור קבוצה או תת־קבוצה חדשה. כשסרגל הצד סגור, יש לבחור בשם הקבוצה (או ב**כל הקבוצות** / **ישירים**) בראש העמוד כדי לעבור בין מרחבים או ליצור קבוצה חדשה. סרגל הצד כולל גם קישורים למדריך למשתמש ולתמיכה.
 
 <!-- translation-section: user-settings -->
 

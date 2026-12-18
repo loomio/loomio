@@ -1,6 +1,6 @@
 ---
 title: Visão geral rápida
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,22 +9,22 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  sidebar: 97c851c192c54755
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: 580fda3e4cc7311d
+  all-groups: 1008ac0506fcdd1d
 generated:
   introduction: 8fdd3a592eb466dd
   group-page: bf4d455f084afc2a
   tabs: c36b4211d1d04069
-  sidebar: 7a340c872a30a817
+  sidebar: db40a2804a525fd8
   user-settings: 175ef93c8b463224
   notifications: f5b72af8b84df71c
   what-to-do-next: 11dce04a938e9ff0
   mobile-navigation: dadfacfd81c49317
-  all-groups: 316b9afcfd59c28c
+  all-groups: 8d3d0d5a12de937d
 title_source: c41a33370cd580dd
 title_generated: 7332722d7395c1a6
 ---
@@ -63,7 +63,7 @@ Consulte [Encontrar conteúdo](/en/user_manual/overview/finding-content) para ob
 
 ## Todos os grupos
 
-Selecione **Todos os grupos** na barra lateral para ver seu trabalho em todos os grupos dos quais você participa. Essa página usa os mesmos cartões de navegação de uma página de grupo, com **Conversas** (incluindo conversas não lidas e diretas), **Enquetes**, **Pessoas** (um diretório com busca de pessoas que participam dos mesmos grupos que você, mostrando quem esteve online recentemente), **Arquivos**, **Tarefas** e **Favoritos**.
+Selecione **Todos os grupos** na barra lateral para ver seu trabalho em todos os grupos dos quais você participa. Essa página usa os mesmos cartões de navegação de uma página de grupo, com **Conversas**, **Enquetes**, **Pessoas** (um diretório com busca de pessoas que participam dos mesmos grupos que você, mostrando quem esteve online recentemente), **Arquivos**, **Tarefas** e **Favoritos**. [Conversas diretas](/en/user_manual/discussions/direct_discussions) privadas e enquetes diretas ficam separadamente em **Diretas** na barra lateral.
 
 ![Painel de Todos os grupos mostrando conversas do All Hands Sailing Club e de seus subgrupos](all_groups.png)
 
@@ -75,7 +75,7 @@ Abra a barra lateral usando o botão de menu (**☰**) no canto superior esquerd
 
 ![Barra lateral esquerda listando Todos os grupos, All Hands Sailing Club e seus subgrupos](sidebar.png)
 
-Use a barra lateral para alternar entre **Todos os grupos**, seus grupos e subgrupos, e para criar um novo grupo ou subgrupo. Quando a barra lateral estiver fechada, selecione o nome do grupo (ou **Todos os grupos**) na parte superior da página para alternar entre grupos ou criar um novo grupo. A barra lateral também oferece links para o manual do usuário e o suporte.
+Use a barra lateral para alternar entre **Todos os grupos**, **Diretas** e seus grupos e subgrupos, ou para criar um novo grupo ou subgrupo. Quando a barra lateral estiver fechada, selecione o nome do grupo (ou **Todos os grupos** / **Diretas**) na parte superior da página para alternar entre espaços ou criar um novo grupo. A barra lateral também oferece links para o manual do usuário e o suporte.
 
 <!-- translation-section: user-settings -->
 

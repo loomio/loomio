@@ -1009,6 +1009,10 @@ uk:
     recommended_poll_templates: Рекомендовані шаблони опитувань
     edit_discussion_context: Редагувати контекст обговорення
     tags_field_moved: Теги переміщено. Натисніть значок тегу у верхньому правому куті сторінки теми, праворуч від назви обговорення.
+    direct_thread_hint: Видна лише вам і запрошеним вами людям. Вона не з’явиться в жодній групі.
+    start_direct_thread: Створити пряму тему
+    new_direct_thread_title: Створити пряму тему
+    edit_direct_thread: Редагувати пряму тему
   announcement:
     send_discussion: Надіслати тему
     send_group: Запросити людей до %{name}
@@ -2300,6 +2304,7 @@ uk:
     no_threads_found_that_match_your_query_or_filters: Не знайдено тем, що відповідають вашому запиту або фільтрам
     no_threads_found_that_match_your_filters: Не знайдено тем, що відповідають вашим фільтрам
     new_thread: Нова тема
+    new_direct_thread: Нова пряма тема
   members_panel:
     bot: Бот
     no_results: Не знайдено учасників
@@ -2348,6 +2353,7 @@ uk:
     closed: Закрита
     need_vote: Потрібно проголосувати
     no_polls: Опитувань не знайдено
+    new_direct_poll: Нове пряме опитування
   group_files_panel:
     no_files: Файлів не знайдено
     filename: Файл
@@ -3206,6 +3212,7 @@ uk:
     these_are_templates: Це шаблони для обговорення у вашій групі.
     start_a_new_discussion: Розпочати нове обговорення
     browse_example_make_a_copy_hint: "<b>Натисніть значок копіювання</b> , щоб створити новий шаблон обговорення, використовуючи приклад як відправну точку."
+    start_a_direct_thread: Створити пряму тему
   context_panel:
     thread_status:
       pinned: Це обговорення закріплено. Воно залишатиметься на початку списку обговорень групи для всіх користувачів.

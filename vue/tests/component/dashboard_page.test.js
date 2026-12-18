@@ -4,6 +4,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const mocks = vi.hoisted(() => ({
   route: null,
+  replace: vi.fn(),
   signedIn: true,
   groups: [],
   cachedGuestTopics: [],
@@ -11,7 +12,10 @@ const mocks = vi.hoisted(() => ({
   emit: vi.fn()
 }));
 
-vi.mock('vue-router', () => ({ useRoute: () => mocks.route }));
+vi.mock('vue-router', () => ({
+  useRoute: () => mocks.route,
+  useRouter: () => ({ replace: mocks.replace })
+}));
 vi.mock('vue-i18n', () => ({ useI18n: () => ({ t: key => key }) }));
 vi.mock('@/shared/services/event_bus', () => ({ default: { $emit: mocks.emit } }));
 vi.mock('@/shared/services/session', () => ({
@@ -77,9 +81,16 @@ describe('dashboard welcome gating', () => {
   it('shows the welcome screen when signed in with no groups and no visible threads', async () => {
     await mountPage();
 
-    expect(mocks.remoteGet).toHaveBeenCalledWith('topics', { offset: 0, limit: 25, filter: 'unlocked' });
+    expect(mocks.remoteGet).toHaveBeenCalledWith('topics', { offset: 0, limit: 25, filter: 'unlocked', exclude_direct: 1 });
     expect(wrapper.find('.dashboard-welcome').exists()).toBe(true);
     expect(wrapper.find('.dashboard-page__panel').exists()).toBe(false);
+  });
+
+  it('redirects legacy dashboard direct query links to /direct', async () => {
+    mocks.route.query = { direct: '1', unread: '1' };
+    await mountPage();
+
+    expect(mocks.replace).toHaveBeenCalledWith({ path: '/direct', query: { unread: '1' } });
   });
 
   it('shows the threads panel instead of welcome when a zero-group guest has cached guest threads', async () => {

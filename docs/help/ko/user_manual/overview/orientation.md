@@ -3,26 +3,26 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  sidebar: 97c851c192c54755
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
   what-to-do-next: 2946260092e30e4e
-  all-groups: 580fda3e4cc7311d
+  all-groups: 1008ac0506fcdd1d
 generated:
   introduction: 9bfdbfc505f641b3
   group-page: b41cbe9f2c840fef
   tabs: 73eadf195a2a2b6f
-  sidebar: 2b64d186f51154f0
+  sidebar: ea6ec89b13874669
   user-settings: 421f05c4fe06b63f
   notifications: 9379d96d077ce4b2
   mobile-navigation: b265d4c04c7bc6cd
   what-to-do-next: 6c44855e55414e6a
-  all-groups: db9a2c721e10f25c
+  all-groups: 2b2f1ccc8023ce6c
 title: 둘러보기
 title_source: c41a33370cd580dd
 title_generated: 1d71c370510428ee
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -63,7 +63,7 @@ translated:
 
 ## 모든 그룹
 
-사이드바에서 **모든 그룹**을 선택하면 소속된 모든 그룹의 활동을 확인할 수 있습니다. 그룹 페이지와 동일한 탐색 카드를 사용하며, **스레드**(읽지 않은 스레드와 다이렉트 스레드 포함), **투표**, **사람**(같은 그룹에 속한 사람들을 검색할 수 있고 최근 온라인 상태였던 사람을 보여 주는 목록), **파일**, **할 일**, **북마크**가 있습니다.
+사이드바에서 **모든 그룹**을 선택하면 소속된 모든 그룹의 활동을 확인할 수 있습니다. 그룹 페이지와 동일한 탐색 카드를 사용하며, **스레드**, **투표**, **사람**(같은 그룹에 속한 사람들을 검색할 수 있고 최근 온라인 상태였던 사람을 보여 주는 목록), **파일**, **할 일**, **북마크**가 있습니다. 비공개 [다이렉트 스레드](/en/user_manual/discussions/direct_discussions)와 다이렉트 투표는 사이드바의 **다이렉트** 아래에 별도로 표시됩니다.
 
 ![All Hands Sailing Club과 하위 그룹의 스레드가 표시된 모든 그룹 대시보드](all_groups.png)
 
@@ -75,7 +75,7 @@ translated:
 
 ![모든 그룹, All Hands Sailing Club 및 하위 그룹이 나열된 왼쪽 사이드바](sidebar.png)
 
-사이드바에서 **모든 그룹**, 소속 그룹과 하위 그룹 사이를 이동하고 새 그룹이나 하위 그룹을 만들 수 있습니다. 사이드바가 닫혀 있을 때는 페이지 상단의 그룹 이름(또는 **모든 그룹**)을 선택해 그룹을 전환하거나 새 그룹을 만드세요. 사이드바에는 사용자 설명서와 지원 페이지로 연결되는 링크도 있습니다.
+사이드바에서 **모든 그룹**, **다이렉트**, 소속 그룹과 하위 그룹 사이를 이동하거나 새 그룹이나 하위 그룹을 만들 수 있습니다. 사이드바가 닫혀 있을 때는 페이지 상단의 그룹 이름(또는 **모든 그룹** / **다이렉트**)을 선택해 공간을 전환하거나 새 그룹을 만드세요. 사이드바에는 사용자 설명서와 지원 페이지로 연결되는 링크도 있습니다.
 
 <!-- translation-section: user-settings -->
 

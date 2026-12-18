@@ -1,24 +1,24 @@
 ---
 title: Encontrar conteúdo
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: d732652aa055d9a2
-  search-tips: 4ee584b355c69c25
-  filter-discussions: d68e5cb2864afa2c
+  search: c5f6bc08172cae59
+  search-tips: fd1452a31fa1b9e7
+  filter-discussions: 4c65bed5027fa32d
   category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 66286b7829c37639
-  search: 1f5c505d16f88014
-  search-tips: 7089774ea89c0151
-  filter-discussions: f2d9c84fd24fb16f
+  search: d500d4523ebd64a9
+  search-tips: 5fe84a8553387e37
+  filter-discussions: e15374fd4785469c
   category-tags: 943588871a878dc5
   unread-discussions: 857b7d55a321724f
   polls-awaiting-your-vote: 445b59361e4502a4
@@ -37,13 +37,14 @@ O Loomio oferece várias maneiras de encontrar discussões e decisões nos seus 
 
 ## Busca
 
-Selecione o ícone **Pesquisar** na barra de filtros em **Todos os grupos**, em qualquer página de grupo ou na página de perfil de uma pessoa para fazer uma busca sem sair da página. Digite uma palavra ou frase — como **regatta** — para ver os resultados destacados na própria lista e selecione **×** (ou pressione Escape) para fechar a busca e voltar à lista completa.
+Selecione o ícone **Pesquisar** na barra de filtros em **Todos os grupos**, em **Diretas**, em qualquer página de grupo ou na página de perfil de uma pessoa para fazer uma busca sem sair da página. Digite uma palavra ou frase — como **regatta** — para ver os resultados destacados na própria lista e selecione **×** (ou pressione Escape) para fechar a busca e voltar à lista completa.
 
 ![Resultados de busca na página destacando correspondências para regatta nas conversas do grupo](search_strategy.png)
 
 A busca segue a página e os filtros que você já tem abertos:
 
-- Em **Todos os grupos**, a busca abrange todos os grupos e discussões diretas que você pode acessar (ou apenas conversas **Diretas** quando esse filtro está ativo).
+- Em **Todos os grupos**, a busca abrange todos os grupos que você pode acessar.
+- Em **Diretas**, a busca abrange suas conversas diretas e enquetes diretas.
 - Na página de um grupo, a busca abrange esse grupo e respeita sua seleção de **Subgrupos**.
 - Na página de perfil de uma pessoa, a busca abrange a atividade, as conversas ou as enquetes visíveis dessa pessoa e respeita o grupo selecionado.
 
@@ -56,14 +57,14 @@ A busca em **Conversas** ou **Atividade** encontra títulos de discussões, cont
 - Comece com uma ou duas palavras específicas do título ou do conteúdo.
 - A busca encontra correspondências pelo início de uma palavra, então uma palavra parcial como **regat** pode encontrar **regatta**.
 - A busca compensa pequenos erros de digitação quando há poucos resultados para o termo pesquisado.
-- Combine a busca com os filtros **Subgrupos**, **Diretas** ou **Tags** já disponíveis na barra de filtros, ou use o menu de tipo de conteúdo (**Todo o conteúdo**, **Conversas**, **Comentários**, **Enquetes**, **Votos**, **Conclusões**) que aparece durante a busca.
+- Combine a busca com os filtros **Subgrupos** ou **Tags** já disponíveis na barra de filtros, ou use o menu de tipo de conteúdo (**Todo o conteúdo**, **Conversas**, **Comentários**, **Enquetes**, **Votos**, **Conclusões**) que aparece durante a busca.
 - Por padrão, os resultados são ordenados pelos **Mais recentes** primeiro. Use o menu de ordenação na parte inferior dos resultados para mudar para **Melhor resultado** ou **Mais antigos**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Filtrar discussões
 
-Na página **Conversas** de um grupo, você pode filtrar conversas pelo status de bloqueio, por atividade não lida, tag de categoria ou subgrupo (escolhendo **Só este grupo**, **Meus subgrupos** ou **Todos os subgrupos**). Em **Todos os grupos**, você também pode filtrar por **Não lida**, **Diretas** e tag de categoria, ou usar **Pesquisar** para restringir a lista.
+Na página **Conversas** de um grupo, você pode filtrar conversas pelo status de bloqueio, por atividade não lida, tag de categoria ou subgrupo (escolhendo **Só este grupo**, **Meus subgrupos** ou **Todos os subgrupos**). Em **Todos os grupos** e **Diretas**, você pode filtrar pelo status de bloqueio, por **Não lida** e por tag de categoria, ou usar **Pesquisar** para restringir a lista.
 
 <!-- translation-section: category-tags -->
 

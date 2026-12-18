@@ -107,9 +107,10 @@ test.describe('managing a thread', () => {
   });
 
   test('starts a direct thread and comments in it', async ({ page, flash }) => {
-    await page.goto('/dashboard?direct=1');
+    await page.goto('/direct');
     await page.locator('.discussions-panel__new-topic-button').click();
-    await page.locator('.discussion-templates--direct-discussion').click();
+    await expect(page.locator('.discussion-form__group-select')).toHaveCount(0);
+    await expect(page.locator('.discussion-form__direct-hint')).toBeVisible();
     await addRecipient(page, 'test@example.com');
     await page.locator('.discussion-form__title-input input').fill('private thread');
     await page.locator('.discussion-form__submit').click();

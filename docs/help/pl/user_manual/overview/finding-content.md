@@ -1,26 +1,26 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search-tips: 4ee584b355c69c25
-  filter-discussions: d68e5cb2864afa2c
+  search-tips: fd1452a31fa1b9e7
+  filter-discussions: 4c65bed5027fa32d
   category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
-  search: d732652aa055d9a2
+  search: c5f6bc08172cae59
 generated:
   introduction: 6f17911c8b6097c5
-  search-tips: 7a63bc027cab3544
-  filter-discussions: aee8b67c001a31e7
+  search-tips: 6efe0c913b834898
+  filter-discussions: dd014eebbe3707e7
   category-tags: 073726daa1ba4064
   unread-discussions: acd78d4c364b23db
   polls-awaiting-your-vote: 51f0d402cdf9ab07
   bookmarks: a051c32e2801ba03
-  search: 90c65743e86ad8be
+  search: e893bf4b4da21018
 title: Znajdowanie treści
 title_source: 11acd4c6010fc176
 title_generated: 8acc7b2db8104b32
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -37,13 +37,14 @@ Loomio oferuje kilka sposobów znajdowania dyskusji i decyzji w twoich grupach.
 
 ## Wyszukiwanie
 
-Wybierz ikonę **Szukaj** na pasku filtrów w widoku **Wszystkie grupy**, na stronie dowolnej grupy lub na stronie profilu danej osoby, aby wyszukiwać bez opuszczania strony. Wpisz słowo lub frazę — na przykład **regaty** — aby zobaczyć wyróżnione wyniki bezpośrednio na liście, a następnie wybierz **×** (lub naciśnij Escape), aby zamknąć wyszukiwanie i wrócić do pełnej listy.
+Wybierz ikonę **Szukaj** na pasku filtrów w widoku **Wszystkie grupy**, **Bezpośrednie**, na stronie dowolnej grupy lub na stronie profilu danej osoby, aby wyszukiwać bez opuszczania strony. Wpisz słowo lub frazę — na przykład **regaty** — aby zobaczyć wyróżnione wyniki bezpośrednio na liście, a następnie wybierz **×** (lub naciśnij Escape), aby zamknąć wyszukiwanie i wrócić do pełnej listy.
 
 ![Wyniki wyszukiwania na stronie z wyróżnionymi dopasowaniami dla słowa regaty w wątkach grupy](search_strategy.png)
 
 Wyszukiwanie uwzględnia aktualnie otwartą stronę i wybrane filtry:
 
-- W widoku **Wszystkie grupy** wyszukiwanie obejmuje wszystkie grupy i bezpośrednie dyskusje, do których masz dostęp (lub tylko wątki **Bezpośrednie**, gdy ten filtr jest aktywny).
+- W widoku **Wszystkie grupy** wyszukiwanie obejmuje wszystkie grupy, do których masz dostęp.
+- W widoku **Bezpośrednie** wyszukiwanie obejmuje Twoje bezpośrednie wątki i bezpośrednie ankiety.
 - Na stronie grupy wyszukiwanie obejmuje tę grupę i uwzględnia wybór w filtrze **Podgrupy**.
 - Na stronie profilu danej osoby wyszukiwanie obejmuje jej widoczną aktywność, wątki lub ankiety i uwzględnia wybraną grupę.
 
@@ -56,14 +57,14 @@ Wyszukiwanie w widokach **Wątki** i **Aktywność** pozwala znaleźć tytuły d
 - Zacznij od jednego lub dwóch konkretnych słów z tytułu lub treści.
 - Wyszukiwanie dopasowuje początek słowa, więc fragment taki jak **regat** może znaleźć słowo **regaty**.
 - Wyszukiwanie uwzględnia drobne literówki, gdy zapytanie zwraca niewiele wyników.
-- Połącz wyszukiwanie z filtrami **Podgrupy**, **Bezpośrednie** lub **Tagi** dostępnymi na pasku filtrów albo użyj menu typu treści (**Cała zawartość**, **Wątki**, **Komentarze**, **Ankiety**, **Głosy**, **Wyniki**), które pojawia się podczas wyszukiwania.
+- Połącz wyszukiwanie z filtrami **Podgrupy** lub **Tagi** dostępnymi na pasku filtrów albo użyj menu typu treści (**Cała zawartość**, **Wątki**, **Komentarze**, **Ankiety**, **Głosy**, **Wyniki**), które pojawia się podczas wyszukiwania.
 - Domyślnie wyniki są sortowane według opcji **Najnowsze**. Użyj menu sortowania na dole wyników, aby wybrać **Najlepszy mecz** lub **Najstarsze**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Filtrowanie dyskusji
 
-Na stronie **Wątki** w grupie możesz filtrować wątki według stanu blokady, nieprzeczytanej aktywności, tagu kategorii lub podgrupy (wybierając **Tylko ta grupa**, **Moje podgrupy** lub **Wszystkie podgrupy**). Na stronie **Wszystkie grupy** możesz też filtrować według opcji **Nieprzeczytane**, **Bezpośrednie** i tagu kategorii albo użyć opcji **Szukaj**, aby zawęzić listę.
+Na stronie **Wątki** w grupie możesz filtrować wątki według stanu blokady, nieprzeczytanej aktywności, tagu kategorii lub podgrupy (wybierając **Tylko ta grupa**, **Moje podgrupy** lub **Wszystkie podgrupy**). Na stronach **Wszystkie grupy** i **Bezpośrednie** możesz filtrować według stanu blokady, opcji **Nieprzeczytane** i tagu kategorii albo użyć opcji **Szukaj**, aby zawęzić listę.
 
 <!-- translation-section: category-tags -->
 

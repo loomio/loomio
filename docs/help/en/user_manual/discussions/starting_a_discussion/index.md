@@ -22,10 +22,10 @@ Loomio shows your group's [discussion templates](/en/user_manual/discussions/tem
 
 ### Group
 
-Check that the right group or subgroup is selected. Anyone in that group can see the discussion. You can also start the discussion in another group or as a [direct discussion](/en/user_manual/discussions/direct_discussions/) with no group.
+Check that the right group or subgroup is selected. Anyone in that group can see the discussion. You can also switch to another group you belong to.
 
 >[!Tip]
->If you are not ready to share a discussion with your group, start it as a direct discussion. You can move it to your group later.
+>If you are not ready to share a discussion with your group, start a private [direct discussion](/en/user_manual/discussions/direct_discussions/) from **Direct** in the sidebar. You can move it to your group later.
 
 <!-- translation-section: invite-and-notify -->
 

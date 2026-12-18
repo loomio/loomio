@@ -1,6 +1,7 @@
 <script setup lang="js">
 import { ref, computed, watch, onMounted } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
+import { useI18n } from 'vue-i18n';
 import Session from '@/shared/services/session';
 import DiscussionAbility from '@/shared/abilities/discussion_ability';
 import DiscussionService from '@/shared/services/discussion_service';
@@ -24,6 +25,7 @@ const props = defineProps({
 
 const router = useRouter();
 const route = useRoute();
+const { t } = useI18n();
 
 // url_for mixin functionality
 const urlFor = (model, action, params) => LmoUrlService.route({model, action, params});
@@ -54,16 +56,18 @@ const validate = (field) => {
   return [ () => props.discussion.errors[field] === undefined || props.discussion.errors[field][0] ];
 };
 
+const isDirect = computed(() => !props.discussion.groupId);
+
 const groupItems = computed(() => {
   const groups = Session.user().groups().slice();
   const selectedGroup = props.discussion.groupId && props.discussion.group();
   if (selectedGroup && !groups.some(group => group.id === selectedGroup.id)) {
     groups.push(selectedGroup);
   }
-  return [{title: I18n.global.t('discussion_form.none_direct_discussion'), value: null}].concat(groups.map(g => ({
+  return groups.map(g => ({
     title: g.fullName,
     value: g.id
-  })));
+  }));
 });
 
 const isGroupMember = computed(() => {
@@ -103,15 +107,25 @@ const titleVisible = (visible) => EventBus.$emit('content-title-visible', visibl
 // Computed
 const cardTitle = computed(() => {
   if (isMovingItems.value) {
-    return I18n.global.t('discussion_form.moving_items_title');
+    return t('discussion_form.moving_items_title');
+  } else if (props.discussion.id) {
+    return isDirect.value
+      ? t('discussion_form.edit_direct_thread')
+      : t('discussion_form.edit_discussion_context');
   } else {
-    if (props.discussion.id) {
-      return I18n.global.t('discussion_form.edit_discussion_context');
-    } else {
-      return I18n.global.t('discussion_form.new_discussion_title');
-    }
+    return isDirect.value
+      ? t('discussion_form.new_direct_thread_title')
+      : t('discussion_form.new_discussion_title');
   }
 });
+
+const showTemplateHelpPanel = computed(() => (
+  Boolean(discussionTemplate.value) && !(isDirect.value && discussionTemplate.value.key === 'blank')
+));
+
+const templateTagGroup = computed(() => (
+  isDirect.value && discussionTemplate.value?.groupId ? discussionTemplate.value.group() : null
+));
 
 const titlePlaceholder = computed(() => {
   if (discussionTemplate.value && discussionTemplate.value.titlePlaceholder) {
@@ -215,16 +229,16 @@ v-form(ref="form" @submit.prevent="submit")
         common-icon(name="mdi-close")
 
     v-card-item
-      discussion-template-help-panel.mb-8(v-if="discussionTemplate" :discussion-template="discussionTemplate")
-      v-select.pb-4(
+      discussion-template-help-panel.mb-8(v-if="showTemplateHelpPanel" :discussion-template="discussionTemplate")
+      v-select.discussion-form__group-select.pb-4(
+        v-if="!isDirect"
         :disabled="!!discussion.id || isNonMemberDiscussion"
         v-model="discussion.groupId"
         :items="groupItems"
-        :label="$t('common.group')"
+        :label="t('common.group')"
         persistent-hint
       )
-      //- :hint="discussion.groupId ? $t('announcement.form.visible_to_group', {group: discussion.group().name}) : $t('announcement.form.visible_to_guests')"
-      v-alert.mb-4(v-if="!discussion.groupId && !discussionTemplate && !discussion.id" type="info" variant="tonal" density="compact") {{ $t('discussion_form.direct_discussion_hint') }}
+      v-alert.discussion-form__direct-hint.mb-4(v-if="isDirect && !discussion.id" type="info" variant="tonal" density="compact") {{ t('discussion_form.direct_thread_hint') }}
 
       div(v-if="showUpgradeMessage")
         p(v-if="!subscriptionActive && isIOS") {{ $t('current_plan_button.subscription_ended') }}
@@ -233,6 +247,13 @@ v-form(ref="form" @submit.prevent="submit")
       v-alert.discussion-form__forbidden(v-if="loaded && !discussion.id && subscriptionActive && !canStartThread" type="error" variant="tonal") {{ $t('error_page.forbidden') }}
 
       .discussion-form__group-selected(v-if="canCompose")
+        common-notify-fields.mb-4(
+          v-if="loaded && isDirect && !discussion.id && !isNonMemberDiscussion"
+          :model="discussion"
+          :initial-recipients="initialRecipients"
+          hide-divider
+        )
+
         v-text-field#discussion-title.discussion-form__title-input(
           :label="$t('discussion_form.title_label')"
           :placeholder="titlePlaceholder"
@@ -240,7 +261,7 @@ v-form(ref="form" @submit.prevent="submit")
           v-model='discussion.title' maxlength='255'
         )
 
-        tags-field(v-if="!discussion.id && !isNonMemberDiscussion" :model="discussion")
+        tags-field(v-if="!discussion.id && !isNonMemberDiscussion" :model="discussion" :template-group="templateTagGroup")
 
         lmo-textarea(
           :model='discussion'
@@ -258,7 +279,7 @@ v-form(ref="form" @submit.prevent="submit")
               v-list-item-subtitle {{ pt.processSubtitle }}
             v-divider
 
-        common-notify-fields(v-if="loaded && !isNonMemberDiscussion" :model="discussion" :initial-recipients="initialRecipients")
+        common-notify-fields(v-if="loaded && (!isDirect || !!discussion.id) && !isNonMemberDiscussion" :model="discussion" :initial-recipients="initialRecipients")
     v-card-actions(v-if="canCompose")
       help-btn(path='en/user_manual/discussions/starting_a_discussion')
       v-spacer
@@ -269,6 +290,6 @@ v-form(ref="form" @submit.prevent="submit")
         :disabled="submitIsDisabled"
         :loading="discussion.processing"
       )
-        span(v-if="!discussion.id" v-t="'discussion_form.start_discussion'")
-        span(v-if="discussion.id" v-t="'common.action.save'")
+        span(v-if="!discussion.id") {{ isDirect ? t('discussion_form.start_direct_thread') : t('discussion_form.start_discussion') }}
+        span(v-if="discussion.id") {{ t('common.action.save') }}
 </template>

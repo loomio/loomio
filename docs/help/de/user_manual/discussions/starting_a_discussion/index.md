@@ -1,6 +1,6 @@
 ---
 title: Diskussion starten
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 20381284475669b2
   new-discussion: 4c74371b46227b3e
-  group: 8cc33d833bd30d2a
+  group: f68e220c229ea9dd
   invite-and-notify: 658d37748d77250e
   tags: 04fc21d4e6a243f4
   title: 2e9c2c876792b86f
@@ -51,10 +51,10 @@ Loomio zeigt die [Diskussionsvorlagen](/en/user_manual/discussions/templates/) d
 
 ### Gruppe
 
-Prüfe, ob die richtige Gruppe oder Untergruppe ausgewählt ist. Alle Personen in dieser Gruppe können die Diskussion sehen. Du kannst die Diskussion auch in einer anderen Gruppe oder als [direkte Diskussion](/en/user_manual/discussions/direct_discussions/) ohne Gruppe starten.
+Prüfe, ob die richtige Gruppe oder Untergruppe ausgewählt ist. Alle Personen in dieser Gruppe können die Diskussion sehen. Du kannst auch zu einer anderen Gruppe wechseln, der du angehörst.
 
 >[!Tip]
->Wenn du die Diskussion noch nicht mit deiner Gruppe teilen möchtest, starte sie als direkte Diskussion. Du kannst sie später in deine Gruppe verschieben.
+>Wenn du eine Diskussion noch nicht mit deiner Gruppe teilen möchtest, starte über **Direkt** in der Seitenleiste eine private [direkte Diskussion](/en/user_manual/discussions/direct_discussions/). Du kannst sie später in deine Gruppe verschieben.
 
 <!-- translation-section: invite-and-notify -->
 

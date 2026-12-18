@@ -10,6 +10,7 @@ export default {
   props: {
     model: Object,
     includeActor: Boolean,
+    hideDivider: Boolean,
     initialRecipients: {
       type: Array,
       default() { return []; }
@@ -21,7 +22,7 @@ export default {
 
 <template lang="pug">
 .common-notify-fields
-  v-divider.my-6
+  v-divider.my-6(v-if="!hideDivider")
   v-text-field.common-notify-fields__change-log(
     v-if="model.id"
     :label="$t('discussion_form.change_log_label')"

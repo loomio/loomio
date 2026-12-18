@@ -21,6 +21,8 @@
   - [Data export](user_manual/groups/data_export/index.md)
   - [Deleting your group](user_manual/groups/deleting_your_group/index.md)
 
+- [Direct threads](user_manual/discussions/direct_discussions/index.md)
+
 - [Discussions](user_manual/discussions/index.md)
   - [Start a discussion](user_manual/discussions/starting_a_discussion/index.md)
   - [Using threads](user_manual/discussions/using_discussions/index.md)
@@ -31,7 +33,6 @@
   - [Moving items between threads](user_manual/discussions/moving_items/index.md)
   - [Formatting](user_manual/discussions/formatting/index.md)
   - [Checklists](user_manual/discussions/tasks/index.md)
-  - [Direct discussions](user_manual/discussions/direct_discussions/index.md)
   - [Category tags](user_manual/discussions/tags/index.md)
 
 - [Proposals and polls](user_manual/polls/intro_to_decisions/index.md)

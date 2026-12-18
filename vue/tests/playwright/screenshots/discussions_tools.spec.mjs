@@ -2,6 +2,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { test, expect, content } from '../screenshotFixtures.mjs';
 import { editor } from '../helpers/editor.mjs';
+import { ensureSidebar } from '../helpers/groups.mjs';
 import { commentForm, itemAction, openThreadForm } from '../helpers/threads.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../..');
@@ -239,9 +240,7 @@ test('tasks_done_in_thread', async ({ page, manual: screenshot }) => {
 
 test('direct_discussion_form', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_direct_discussions');
-  await page.locator('.topics-page__new-topic-button').click();
-  await page.locator('.topics-page__new-discussion-button').click();
-  await page.locator('.discussion-templates--direct-discussion').click();
+  await page.locator('.discussions-panel__new-topic-button').click();
   const form = page.locator('.discussion-form');
   await form.locator('.discussion-form__title-input input').fill(content.playwright_inputs.direct_form_title);
   await editor(form).fill(content.playwright_inputs.direct_form_body);
@@ -256,13 +255,15 @@ test('direct_discussion_form', async ({ page, manual: screenshot }) => {
 
 test('direct_discussion_sidebar', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_direct_discussions?view=dashboard');
-  await expect(page.locator('.dashboard-page .discussions-panel__direct-toggle')).toBeVisible();
-  await page.locator('.discussions-panel__direct-toggle').click();
-  await expect(page.locator('.dashboard-page')).toContainText(content.direct_discussions.existing_title);
-  await screenshot.captureElement('discussions/direct_discussions/direct-discussion-sidebar', '.dashboard-page', {
-    spotlight: spotlight('.discussions-panel__direct-toggle', 10, 12),
+  await page.setViewportSize({ width: 1280, height: 680 });
+  await ensureSidebar(page);
+  await expect(page.locator('.sidebar__list-item-button--direct')).toBeVisible();
+  await page.locator('.sidebar__list-item-button--direct').click();
+  await expect(page.locator('.direct-page')).toContainText(content.direct_discussions.existing_title);
+  await screenshot.capture('discussions/direct_discussions/direct-discussion-sidebar', {
+    spotlight: spotlight('.sidebar__list-item-button--direct', 8, 12),
     width: 1280,
-    height: 1000
+    height: 680
   });
 });
 

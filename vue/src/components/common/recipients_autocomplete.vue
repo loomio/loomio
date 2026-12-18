@@ -65,6 +65,7 @@ export default {
   watch: {
     'model.groupId'(groupId) {
       this.suggestedUserIds = [];
+      this.recipients = this.initialRecipients;
       this.newRecipients(this.initialRecipients);
       this.fetchChatbots();
       this.fetchAvailableAudiences();
