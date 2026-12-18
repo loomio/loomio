@@ -52,7 +52,7 @@ test('all_groups', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_invitations');
   await expect(page.locator('.group-page')).toBeVisible();
   await ensureSidebar(page);
-  await page.locator('.sidenav-left a[href="/dashboard"]').click();
+  await page.locator('.sidenav-left a[href="/groups"]').click();
   await expect(page.locator('.dashboard-page .dashboard-cards')).toBeVisible();
   await expect(page.locator('.topic-preview').first()).toBeVisible();
   await screenshot.captureRegion('overview/all_groups', [
