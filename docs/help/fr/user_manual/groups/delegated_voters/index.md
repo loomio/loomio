@@ -1,14 +1,14 @@
 ---
 title: Membres délégués au vote
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: 31bd83e879cf3c1f
+  introduction: 324a377c4f074e8e
 title_source: 71bebf9802e7d67d
 title_generated: 318a12845c98f263
 ---
@@ -21,9 +21,9 @@ Utilisez les délégués lorsque tous les membres d’un groupe doivent partager
 
 Utilisez plutôt un sous-groupe privé lorsque ces membres ont également besoin de discussions, de fichiers ou d’une liste des membres auxquels les autres membres ne doivent pas avoir accès.
 
-Seul un administrateur du groupe peut attribuer ou retirer le statut de délégué. Dans l’onglet **Membres** de la page de votre groupe, ouvrez le menu d’actions à côté du nom d’une personne et sélectionnez **Faire déléguer**. Sélectionnez **Révoquer le délégué** dans le même menu pour retirer cette désignation.
+Seul un administrateur du groupe peut attribuer ou retirer le statut de délégué. Dans l’onglet **Membres** de la page de votre groupe, sélectionnez un ou plusieurs membres en cliquant sur leur avatar, puis choisissez **Nommer délégué** (ou **Retirer le rôle de délégué** pour retirer cette désignation).
 
-![Action Faire déléguer dans le menu d’un membre](member_make_delegate.png)
+![Action Nommer délégué dans la barre d’outils de sélection des membres](member_make_delegate.png)
 
 Pour créer un sondage ou une proposition où seuls les délégués peuvent voter, sélectionnez **Personnes sélectionnées uniquement** dans les paramètres du sondage.
 

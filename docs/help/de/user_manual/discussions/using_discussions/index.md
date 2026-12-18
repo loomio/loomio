@@ -1,10 +1,10 @@
 ---
 title: Threads verwenden
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,14 +16,14 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: e61dd99c32d53f96
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: cd0840604d3fc05d
   thread-anatomy: f40586a235dee676
@@ -35,18 +35,19 @@ generated:
   invite-people: f579b659a5f98d42
   seen-by: df054730824254aa
   notified: 9186210682e6fe1b
-  actions: '084761fe542c599e'
+  actions: ad740ce3795b6041
   print: 580c7e4ca786ef20
   markdown: 4a6c0515c85282d0
   thread-settings-and-display: 8366c4381ea5e81d
-  pin-or-unpin-a-thread: e86c1c0da7120f2b
-  move-a-thread: d17bb690e3b361f3
-  lock-or-unlock-a-thread: '0962d530713bb72f'
-  delete-a-thread: f951ba5c79ab6758
+  pin-or-unpin-a-thread: 95c307392e54e615
+  move-a-thread: 4bebe75ba94bb16f
+  lock-or-unlock-a-thread: 292631a7433a70ab
+  delete-a-thread: 1840c865520cda1f
 title_source: 99e2d1eb313f35c4
 title_generated: 59731df42f979665
 needs_review:
   markdown: check the interface label "**Gesamt**" for "**Total**"
+  lock-or-unlock-a-thread: check the interface label "**Aktionen **" for "**Actions**"
 ---
 
 <!-- translation-section: introduction -->
@@ -178,9 +179,9 @@ Lege eine maximale Zeichenzahl pro Kommentar fest, um Antworten kurz zu halten. 
 
 ## Aktionen
 
-Die rechte Seitenleiste enthält Aktionen für den gesamten Thread. Einige Aktionen erscheinen auch im Drei-Punkte-Menü (**⋯**) neben einem Thread auf der Gruppenseite.
+Die rechte Seitenleiste enthält Aktionen für den gesamten Thread. Du kannst auch in jeder **Threads**-Liste Aktionen für einen oder mehrere Threads ausführen, indem du den Avatar der Person, die den Thread erstellt hat (oder das Abstimmungssymbol), auswählst, um Kontrollkästchen und die Symbolleiste für Mehrfachaktionen einzublenden. Wenn du alle Threads auf der Seite auswählst, kannst du die Auswahl auf alle passenden Threads unter den aktuellen Filtern ausweiten, und die meisten Aktionen bieten in der Bestätigungsmeldung eine Schaltfläche **Rückgängig**.
 
-Die angezeigten Aktionen hängen von deinen Berechtigungen ab. Gruppen-Admins können Threads verwalten. Die Gruppeneinstellungen können auch Mitgliedern bestimmte Verwaltungsaktionen erlauben. Siehe [Gruppenberechtigungen](/en/user_manual/groups/settings/permissions).
+Die angezeigten Aktionen hängen von deinen Berechtigungen ab. Gruppen-Admins können Threads verwalten, und die Gruppeneinstellungen können auch Mitgliedern bestimmte Verwaltungsaktionen erlauben. Siehe [Gruppenberechtigungen](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 
@@ -264,15 +265,15 @@ Die Überschriften und Beschriftungen verwenden die von dir ausgewählte Sprache
 
 Angeheftete Threads bleiben oben auf der Gruppenseite. Gruppen heften häufig Begrüßungsdiskussionen, Neuigkeiten und Ankündigungen an.
 
-Öffne auf der Gruppenseite das Drei-Punkte-Menü (**⋯**) neben dem Thread und wähle **Diskussion anheften**. Angeheftete Threads werden nach dem Zeitpunkt des Anheftens sortiert. Um ihre Reihenfolge zu ändern, löse sie und hefte sie erneut an.
+Wähle einen oder mehrere Threads in der **Threads**-Liste der Gruppe aus und wähle **Anheften** (oder öffne einen Thread und wähle **Diskussion anheften**). Angeheftete Threads werden nach dem Zeitpunkt des Anheftens sortiert. Um ihre Reihenfolge zu ändern, hebe das Anheften auf und hefte sie erneut an.
 
-Wähle **Thread lösen**, um einen Thread wieder nach Aktivität einzuordnen.
+Wähle **Anheften aufheben**, um einen Thread wieder nach der normalen Aktivitätsreihenfolge einzuordnen.
 
 <!-- translation-section: move-a-thread -->
 
 ### Einen Thread verschieben
 
-Wähle **Thread verschieben**, um einen Thread in eine andere Gruppe oder Untergruppe zu verschieben oder in einen direkten Thread umzuwandeln. Er ist dann für Mitglieder der Zielgruppe und alle dazu eingeladenen Personen sichtbar.
+Wähle in der Seitenleiste eines Threads **Thread verschieben** – oder wähle einen oder mehrere Threads in einer **Threads**-Liste aus und wähle **Verschieben** –, um Threads in eine andere Gruppe, eine Untergruppe oder einen direkten Thread zu verschieben. Verschobene Threads werden für Mitglieder der Zielgruppe und alle dazu eingeladenen Personen sichtbar.
 
 Vor dem Verschieben zeigt Loomio an, wie viele Personen ihren Zugang verlieren würden. Du kannst sie als Gäste behalten, ohne Benachrichtigungen zu versenden:
 
@@ -292,14 +293,14 @@ Wie du einzelne Beiträge statt des gesamten Threads verschiebst, erfährst du u
 
 Sperre einen Thread, um ihn in seinem aktuellen Zustand zu archivieren. Niemand kann in einem gesperrten Thread Beiträge veröffentlichen, Inhalte bearbeiten oder Personen einladen. Alle aktiven Abstimmungen müssen beendet sein, bevor du einen Thread sperren kannst.
 
-Wähle unter **Aktionen ** die Option **Thread sperren**. Gesperrte Threads werden aus der Liste der offenen Diskussionen entfernt und mit dem Schlagwort **Gesperrt** gekennzeichnet.
+Wähle unter **Aktionen** die Option **Thread sperren**, oder markiere einen oder mehrere Threads in der Liste **Threads** und wähle **Sperren**. Gesperrte Threads werden aus der Liste der offenen Diskussionen entfernt und mit dem Schlagwort **Gesperrt** gekennzeichnet.
 
-Um einen gesperrten Thread zu finden, öffne den Diskussionsfilter auf der Gruppenseite und wähle **Gesperrt**. Öffne den Thread und wähle **Thread entsperren**, um Kommentare und Änderungen wieder zuzulassen.
+Um gesperrte Threads zu finden, öffne den Diskussionsfilter auf der Gruppenseite und wähle **Gesperrt**. Öffne einen Thread und wähle **Thread entsperren**, oder markiere gesperrte Threads in der Liste und wähle **Entsperren**, um sie wieder für Kommentare und Änderungen zu öffnen.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Einen Thread löschen
 
-Das Löschen eines Threads entfernt ihn dauerhaft und lässt sich nicht rückgängig machen. Sperre den Thread stattdessen, wenn du ihn später möglicherweise brauchst.
+Das Löschen eines Threads entfernt ihn aus der Gruppe. Sperre den Thread stattdessen, wenn du ihn zum Nachschlagen archiviert behalten möchtest.
 
-Wähle **Diskussion löschen** und bestätige das Löschen.
+Wähle in der Thread-Seitenleiste **Diskussion löschen** und bestätige, oder wähle einen oder mehrere Threads in der **Threads**-Liste aus und wähle **Löschen**. Wenn du aus der Thread-Liste löschst, kannst du im Bestätigungsbanner **Rückgängig** wählen, um die gelöschten Threads wiederherzustellen.

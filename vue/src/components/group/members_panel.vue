@@ -366,6 +366,15 @@ const canToggleDelegateBatch = computed(() =>
   selectedPageItems.value.every(m => m.group().isEnabled() && m.group().adminsInclude(Session.user()))
 );
 
+const delegateBatchMode = computed(() => {
+  if (selectAllMatching.value || selectedPageItems.value.length === 0) { return 'mixed'; }
+  const allDelegates = selectedPageItems.value.every(m => Boolean(m.delegate));
+  if (allDelegates) { return 'remove'; }
+  const noneDelegates = selectedPageItems.value.every(m => !m.delegate);
+  if (noneDelegates) { return 'make'; }
+  return 'mixed';
+});
+
 const canAddToSubgroupBatch = computed(() =>
   hasSelection.value &&
   !subgroupsFilter.value &&
@@ -733,33 +742,6 @@ watch(() => route.params.key, initGroup);
                   )
                 v-list-item-title {{ option.title }}
 
-          v-menu(v-if="canToggleDelegateBatch")
-            template(v-slot:activator="{ props }")
-              v-btn.member-batch-bar__delegate(
-                v-bind="props"
-                size="small"
-                variant="text"
-                :disabled="batchBusy"
-              )
-                common-icon.mr-1(name="mdi-account-tie" size="small" color="currentColor")
-                span {{ t('batch_members.delegate') }}
-                common-icon(name="mdi-menu-down" size="small" color="currentColor")
-            v-list(density="compact")
-              v-list-item.member-batch-bar__make-delegate(@click="runBatchSetDelegate(true)")
-                v-list-item-title {{ t('batch_members.make_delegate') }}
-              v-list-item.member-batch-bar__remove-delegate(@click="runBatchSetDelegate(false)")
-                v-list-item-title {{ t('batch_members.remove_delegate') }}
-
-          v-btn.member-batch-bar__subgroup(
-            v-if="canAddToSubgroupBatch"
-            size="small"
-            variant="text"
-            :disabled="batchBusy"
-            @click="openBatchAddToSubgroup"
-          )
-            common-icon.mr-1(name="mdi-account-multiple-plus" size="small" color="currentColor")
-            span {{ t('batch_members.add_to_subgroup') }}
-
           v-btn.member-batch-bar__set-title(
             v-if="canSetTitleBatch"
             size="small"
@@ -779,6 +761,53 @@ watch(() => route.params.key, initGroup);
           )
             common-icon.mr-1(name="mdi-card-account-details-outline" size="small" color="currentColor")
             span {{ t('batch_members.set_name') }}
+
+          v-btn.member-batch-bar__make-delegate(
+            v-if="canToggleDelegateBatch && delegateBatchMode === 'make'"
+            size="small"
+            variant="text"
+            :disabled="batchBusy"
+            @click="runBatchSetDelegate(true)"
+          )
+            common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
+            span {{ t('batch_members.make_delegate') }}
+
+          v-btn.member-batch-bar__remove-delegate(
+            v-else-if="canToggleDelegateBatch && delegateBatchMode === 'remove'"
+            size="small"
+            variant="text"
+            :disabled="batchBusy"
+            @click="runBatchSetDelegate(false)"
+          )
+            common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
+            span {{ t('batch_members.remove_delegate') }}
+
+          v-menu(v-else-if="canToggleDelegateBatch")
+            template(v-slot:activator="{ props }")
+              v-btn.member-batch-bar__delegate(
+                v-bind="props"
+                size="small"
+                variant="text"
+                :disabled="batchBusy"
+              )
+                common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
+                span {{ t('batch_members.delegate') }}
+                common-icon(name="mdi-menu-down" size="small" color="currentColor")
+            v-list(density="compact")
+              v-list-item.member-batch-bar__make-delegate(@click="runBatchSetDelegate(true)")
+                v-list-item-title {{ t('batch_members.make_delegate') }}
+              v-list-item.member-batch-bar__remove-delegate(@click="runBatchSetDelegate(false)")
+                v-list-item-title {{ t('batch_members.remove_delegate') }}
+
+          v-btn.member-batch-bar__subgroup(
+            v-if="canAddToSubgroupBatch"
+            size="small"
+            variant="text"
+            :disabled="batchBusy"
+            @click="openBatchAddToSubgroup"
+          )
+            common-icon.mr-1(name="mdi-account-multiple-plus" size="small" color="currentColor")
+            span {{ t('batch_members.add_to_subgroup') }}
 
           v-btn.member-batch-bar__notification-history(
             v-if="canViewHistorySingle"

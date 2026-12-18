@@ -1,10 +1,10 @@
 ---
 title: Témák használata
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,14 +16,14 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: e61dd99c32d53f96
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: 65c10f48e586a6b0
   thread-anatomy: b5b30578a68b1747
@@ -35,14 +35,14 @@ generated:
   invite-people: d1ff157fc2e3d817
   seen-by: 3945b8987c013c57
   notified: 630218072ef4b88e
-  actions: 4d70d74ec1352c3d
+  actions: 98a8f86e8a40022a
   print: 7b15ee1ee33ee47b
   markdown: 2ba76fd28b230c37
   thread-settings-and-display: 760c164db44bba9c
-  pin-or-unpin-a-thread: '087fb64bf7c6a0dd'
-  move-a-thread: f06ee0fbf47eb0c2
-  lock-or-unlock-a-thread: 4792c43d944f334b
-  delete-a-thread: 333ff47bab6e45b2
+  pin-or-unpin-a-thread: de91a77df28f9e9f
+  move-a-thread: 48ae8c580684cdb0
+  lock-or-unlock-a-thread: e54a469473226f2e
+  delete-a-thread: f4f8a859ff20f569
 title_source: 99e2d1eb313f35c4
 title_generated: 34d29fa6046f953a
 needs_review:
@@ -178,7 +178,7 @@ A beszélgetés- és szavazássablonok megadhatják ezt a beállítást az új s
 
 ## Műveletek
 
-A jobb oldalsávban az egész szálra vonatkozó műveletek találhatók. Néhány művelet a csoport oldalán, a szál melletti hárompontos menüben (**⋯**) is megjelenik.
+A jobb oldalsávban az egész szálra vonatkozó műveletek találhatók. Bármely **Szálak** listából is végezhetsz műveleteket egy vagy több szálon: válaszd ki egy szál szerzőjének profilképét (vagy a szavazás ikonját), hogy megjelenjenek a jelölőnégyzetek és a csoportos műveletek eszköztára. Ha az oldalon lévő összes szálat kijelölöd, kiterjesztheted a kijelölést a jelenlegi szűrőknek megfelelő összes szálra, és a legtöbb műveletnél megjelenik egy **Visszavonás** gomb a megerősítő üzenetben.
 
 A megjelenő műveletek a jogosultságaidtól függnek. A csoport adminjai kezelhetik a szálakat, és a csoport beállításai a tagoknak is engedélyezhetnek bizonyos kezelési műveleteket. Lásd a [Csoportjogosultságok](/en/user_manual/groups/settings/permissions) oldalt.
 
@@ -260,19 +260,19 @@ A címsorok és feliratok a kiválasztott nyelven jelennek meg. A résztvevők �
 
 <!-- translation-section: pin-or-unpin-a-thread -->
 
-### Szál kitűzése vagy kitűzésének megszüntetése
+### Szál kitűzése vagy kitűzésének feloldása
 
 A kitűzött szálak a csoport oldalának tetején maradnak. A csoportok gyakran tűznek ki üdvözlő beszélgetéseket, híreket és bejelentéseket.
 
-Nyisd meg a hárompontos menüt (**⋯**) a szál mellett a csoport oldalán, és válaszd ki a **Téma rögzítése** lehetőséget. A kitűzött szálak a kitűzésük időpontja szerint rendeződnek. A sorrendjük módosításához szüntesd meg a kitűzésüket, majd tűzd ki őket újra.
+Jelölj ki egy vagy több szálat a csoport **Szálak** listájából, és válaszd a **Kitűzés** lehetőséget (vagy nyiss meg egy szálat, és válaszd a **Téma rögzítése** lehetőséget). A kitűzött szálak a kitűzésük időpontja szerint rendeződnek. A sorrendjük módosításához oldd fel a kitűzésüket, majd tűzd ki őket újra.
 
-Válaszd ki a **Szál kitűzésének megszüntetése** lehetőséget, hogy a szál ismét a szokásos, aktivitás szerinti sorrendben jelenjen meg.
+Válaszd a **Kitűzés feloldása** lehetőséget, hogy a szál ismét a szokásos, aktivitás szerinti sorrendben jelenjen meg.
 
 <!-- translation-section: move-a-thread -->
 
 ### Szál áthelyezése
 
-Válaszd ki a **Szál áthelyezése** lehetőséget, ha egy szálat másik csoportba vagy alcsoportba szeretnél áthelyezni, vagy közvetlen szállá szeretnél alakítani. A célcsoport tagjai és a szálba meghívott személyek láthatják majd.
+Válaszd a **Szál áthelyezése** lehetőséget a szál oldalsávjában – vagy jelölj ki egy vagy több szálat a **Szálak** listában, és válaszd az **Áthelyezés** lehetőséget –, ha szálakat szeretnél áthelyezni egy másik csoportba, alcsoportba vagy közvetlen szálba. Az áthelyezett szálak láthatóvá válnak a célcsoport tagjai és a szálakba meghívott személyek számára.
 
 Áthelyezés előtt a Loomio megmutatja, hányan veszítenék el a hozzáférésüket. Megtarthatod őket vendégként anélkül, hogy értesítést küldenél nekik:
 
@@ -292,14 +292,14 @@ Ha a teljes szál helyett csak egyes elemeket szeretnél áthelyezni, lásd az [
 
 Zárold a szálat, hogy a jelenlegi állapotában archiváld. Zárolt szálban senki sem tehet közzé vagy szerkeszthet tartalmat, és nem hívhat meg embereket. A szál zárolása előtt minden aktív szavazásnak le kell zárulnia.
 
-Válaszd ki a **Téma zárolása** lehetőséget a **Műveletek** alatt. A zárolt szálak kikerülnek a nyitott beszélgetések listájából, és **Zárolva** címkét kapnak.
+Válaszd ki a **Téma zárolása** lehetőséget a **Műveletek** alatt, vagy jelölj ki egy vagy több szálat a **Szálak** listában, és válaszd a **Zárolás** lehetőséget. A zárolt szálak kikerülnek a nyitott beszélgetések listájából, és **Zárolva** címkét kapnak.
 
-Egy zárolt szál megkereséséhez nyisd meg a beszélgetések szűrőjét a csoport oldalán, és válaszd ki a **Zárolva** lehetőséget. Nyisd meg a szálat, és válaszd ki a **Téma zárolásának feloldása** lehetőséget, hogy ismét lehessen hozzászólni és módosításokat végezni.
+A zárolt szálak megkereséséhez nyisd meg a beszélgetések szűrőjét a csoport oldalán, és válaszd ki a **Zárolva** lehetőséget. Nyiss meg egy szálat, és válaszd a **Téma zárolásának feloldása** lehetőséget, vagy jelölj ki zárolt szálakat a listában, és válaszd a **Zárolás feloldása** lehetőséget, hogy ismét lehessen hozzászólni és módosításokat végezni.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Szál törlése
 
-A szál törlése végleges, és nem vonható vissza. Ha később még szükséged lehet rá, inkább zárold.
+A szál törlése eltávolítja azt a csoportból. Ha inkább archiválva szeretnéd megőrizni későbbi hivatkozás céljából, zárold a szálat.
 
-Válaszd ki a **Téma törlése** lehetőséget, és erősítsd meg a törlést.
+Válaszd ki a **Téma törlése** lehetőséget a szál oldalsávjában, és erősítsd meg, vagy jelölj ki egy vagy több szálat a **Szálak** listában, és válaszd a **Törlés** lehetőséget. Ha a szálak listájából törölsz, a megerősítő sávban a **Visszavonás** gombra kattintva visszaállíthatod a törölt szálakat.

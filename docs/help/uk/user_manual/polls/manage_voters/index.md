@@ -1,10 +1,10 @@
 ---
 title: Керування виборцями
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: 5432fe0fd5c5089e
   add-voters-to-the-poll: b64d1ed306e2f64a
   remove-people-from-the-poll: 3c340066cf6093ba
-  remind-people-to-vote: 2baf26bf26b801f4
+  remind-people-to-vote: 6759f85c77e651ca
   view-notification-history: b803d0826377c70d
   close-early: d7ee3f39a846407e
   reopen: 84279b73ea777efc
@@ -129,6 +129,8 @@ title_generated: b28e6abe15464101
 ### Нагадайте людям проголосувати
 
 Виберіть **Нагадати** в опитуванні, виберіть одержувачів (наприклад, **Ті, хто ще не проголосували**), додайте повідомлення й виберіть **Нагадати**, щоб надіслати його.
+
+Щоб нагадати виборцям про кілька відкритих опитувань одночасно, відкрийте вкладку **Опитування**, виберіть значки опитувань, які ви хочете включити, та виберіть **Нагадати**. Ви можете нагадати людям, які не проголосували, або всім, кого запросили проголосувати; якщо хоча б одне з вибраних опитувань є анонімним, нагадування можна надіслати лише всім, кого запросили проголосувати.
 
 ![Нагадування для людей, які ще не проголосували, з повідомленням про кінцевий термін ухвалення рішення](proposal_remind.png)
 

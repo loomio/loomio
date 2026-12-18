@@ -9,7 +9,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -23,7 +23,7 @@ generated:
   engage-people-while-a-poll-is-running: 72c6d92c44886746
   add-voters-to-the-poll: 043e3edbba00807a
   remove-people-from-the-poll: 2860929c3695ae8f
-  remind-people-to-vote: ad0a021ece1071c7
+  remind-people-to-vote: 4240c32535fd04ff
   view-notification-history: f8e8d33788f60532
   close-early: 5450e4ffd3288806
   reopen: 461dbf0bceeace64
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: 12413a04979f4789
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -129,6 +129,8 @@ Personer kan ikke fjernes fra en anonym avstemning. I avstemninger med [stemmeve
 ### Minn personer på å stemme
 
 Velg **Minn på** i avstemningen, velg mottakerne (for eksempel **Personer som ikke har stemt**), legg til en melding og velg **Minn på** for å sende den.
+
+For å minne velgere på flere åpne avstemninger samtidig åpner du fanen **Avstemninger**, velger avstemningsikonene for avstemningene du vil inkludere, og velger **Minn på**. Du kan minne personer som ikke har stemt, eller alle som er invitert til å stemme; hvis noen av de valgte avstemningene er anonyme, kan påminnelser bare sendes til alle som er invitert til å stemme.
 
 ![En påminnelse adressert til personer som ikke har stemt, med en melding om fristen for beslutningen](proposal_remind.png)
 

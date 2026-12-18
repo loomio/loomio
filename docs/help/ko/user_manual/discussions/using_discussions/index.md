@@ -11,13 +11,13 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: e61dd99c32d53f96
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: 055fe3552c6366bf
   thread-anatomy: d3be70ac10072aef
@@ -30,20 +30,20 @@ generated:
   seen-by: 630c32c98cd7a2a7
   notified: 576e3d2669a5ab33
   thread-settings-and-display: '08728b35c5ff5140'
-  actions: fe039605af0cd6a3
+  actions: c80da3a2baf3d215
   print: ca58d88604ffc93f
   markdown: 7f6225f4effe789b
-  pin-or-unpin-a-thread: b42a46e952c75203
-  move-a-thread: 39ea0310fadfb45d
-  lock-or-unlock-a-thread: 0e00eee9cce89954
-  delete-a-thread: 7728121c81b9d589
+  pin-or-unpin-a-thread: 7c9c49cf8876da6e
+  move-a-thread: cd31629dcbf1a50d
+  lock-or-unlock-a-thread: 4fd8517619ddda63
+  delete-a-thread: 455ea0956ea1a4ad
 title: 스레드 사용하기
 title_source: 99e2d1eb313f35c4
 title_generated: f9f56e0b6f80016d
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**합계**" for "**Total**"; check the interface label "**동의**" for "**Agree**"; check the interface label "**동의**" for "**Agree**"
@@ -178,7 +178,7 @@ needs_review:
 
 ## 작업
 
-오른쪽 사이드바에는 스레드 전체에 적용되는 작업이 있습니다. 일부 작업은 그룹 페이지의 스레드 옆에 있는 점 세 개 메뉴(**⋯**)에도 표시됩니다.
+오른쪽 사이드바에는 스레드 전체에 적용되는 작업이 표시됩니다. 또한 모든 **스레드** 목록에서 스레드의 작성자 아바타(또는 투표 아이콘)를 선택하면 체크박스와 일괄 작업 도구 모음이 나타나며, 하나 이상의 스레드에 작업을 수행할 수 있습니다. 페이지의 모든 스레드를 선택하면 현재 필터에 일치하는 모든 스레드로 선택 범위를 확장할 수 있으며, 대부분의 작업은 확인 메시지에 **실행 취소** 버튼을 제공합니다.
 
 표시되는 작업은 권한에 따라 다릅니다. 그룹 관리자는 스레드를 관리할 수 있으며, 그룹 설정에 따라 멤버도 일부 관리 작업을 수행할 수 있습니다. [그룹 권한](/en/user_manual/groups/settings/permissions)을 참고하세요.
 
@@ -264,15 +264,15 @@ Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery spo
 
 고정된 스레드는 그룹 페이지 상단에 유지됩니다. 그룹에서는 환영 토론, 소식, 공지를 고정하는 경우가 많습니다.
 
-그룹 페이지에서 스레드 옆의 점 세 개 메뉴(**⋯**)를 열고 **스레드 고정**을 선택하세요. 고정된 스레드는 고정한 시각에 따라 정렬됩니다. 순서를 바꾸려면 고정을 해제한 후 다시 고정하세요.
+그룹의 **스레드** 목록에서 하나 이상의 스레드를 선택하고 **고정**을 누르세요(또는 스레드를 열고 **스레드 고정**을 선택하세요). 고정된 스레드는 고정한 시각에 따라 정렬됩니다. 순서를 바꾸려면 고정을 해제한 후 다시 고정하세요.
 
-**스레드 고정 해제**를 선택하면 스레드가 일반적인 활동 순서로 돌아갑니다.
+**고정 해제**를 선택하면 스레드가 일반적인 활동 순서로 돌아갑니다.
 
 <!-- translation-section: move-a-thread -->
 
 ### 스레드 이동
 
-**스레드 이동**을 선택하면 스레드를 다른 그룹이나 하위 그룹으로 이동하거나 다이렉트 스레드로 전환할 수 있습니다. 대상 그룹의 멤버와 해당 스레드에 초대된 사람이 스레드를 볼 수 있습니다.
+스레드의 사이드바에서 **스레드 이동**을 선택하거나, **스레드** 목록에서 하나 이상의 스레드를 선택하고 **이동**을 눌러 스레드를 다른 그룹이나 하위 그룹으로 이동하거나 다이렉트 스레드로 전환할 수 있습니다. 이동한 스레드는 대상 그룹의 멤버와 해당 스레드에 초대된 사람이 볼 수 있습니다.
 
 이동하기 전에 Loomio는 접근 권한을 잃게 되는 사람의 수를 표시합니다. 알림을 보내지 않고 이 사람들을 게스트로 유지하도록 선택할 수 있습니다.
 
@@ -292,14 +292,14 @@ Approve $5,000 total regatta budget ($2,200 confirmed Harbourfront Chandlery spo
 
 스레드를 현재 상태로 보관하려면 잠그세요. 잠긴 스레드에서는 누구도 내용을 게시하거나 수정하거나 사람을 초대할 수 없습니다. 스레드를 잠그려면 진행 중인 투표가 모두 마감되어야 합니다.
 
-**작업**에서 **스레드 잠금**을 선택하세요. 잠긴 스레드는 진행 중인 토론 목록에서 제외되고 **잠김** 태그가 표시됩니다.
+**작업**에서 **스레드 잠금**을 선택하거나, **스레드** 목록에서 하나 이상의 스레드를 선택하고 **잠금**을 선택하세요. 잠긴 스레드는 진행 중인 토론 목록에서 제외되고 **잠김** 태그가 표시됩니다.
 
-잠긴 스레드를 찾으려면 그룹 페이지에서 토론 필터를 열고 **잠김**을 선택하세요. 댓글 작성과 변경을 다시 허용하려면 스레드를 열고 **스레드 잠금 해제**를 선택하세요.
+잠긴 스레드를 찾으려면 그룹 페이지에서 토론 필터를 열고 **잠김**을 선택하세요. 댓글 작성과 변경을 다시 허용하려면 스레드를 열고 **스레드 잠금 해제**를 선택하거나, 목록에서 잠긴 스레드를 선택하고 **잠금 해제**를 선택하세요.
 
 <!-- translation-section: delete-a-thread -->
 
 ### 스레드 삭제
 
-스레드를 삭제하면 영구적으로 제거되며 되돌릴 수 없습니다. 나중에 필요할 수 있다면 스레드를 잠그세요.
+스레드를 삭제하면 그룹에서 제거됩니다. 나중에 참고할 수 있도록 보관하려면 삭제 대신 스레드를 잠그세요.
 
-**스레드 삭제**를 선택하고 삭제를 확인하세요.
+스레드 사이드바에서 **스레드 삭제**를 선택하고 확인하거나, **스레드** 목록에서 하나 이상의 스레드를 선택하고 **삭제**를 선택하세요. 스레드 목록에서 삭제할 때는 확인 배너에서 **실행 취소**를 선택해 삭제한 스레드를 복원할 수 있습니다.

@@ -9,7 +9,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -23,7 +23,7 @@ generated:
   engage-people-while-a-poll-is-running: ba129ad130f4a49e
   add-voters-to-the-poll: 0cd9f776357ce21f
   remove-people-from-the-poll: caa94431ecb2a655
-  remind-people-to-vote: 6e84b32f9c2bffae
+  remind-people-to-vote: 9572f0daa90aea93
   view-notification-history: de12a5b8850f782a
   close-early: e6d88049f1b115dd
   reopen: 69e87217947ee1d4
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: e935253d861cab4f
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -129,6 +129,8 @@ No anonīmas aptaujas cilvēkus nevar noņemt. Aptaujās ar [balss svariem](/en/
 ### Atgādini cilvēkiem balsot
 
 Aptaujā izvēlies **Atgādināt**, atlasi saņēmējus (piemēram, **Cilvēki, kas nav nobalsojuši**), pievieno ziņu un izvēlies **Atgādināt**, lai to nosūtītu.
+
+Lai vienlaikus atgādinātu balsotājiem vairākās atvērtās aptaujās, atver cilni **Aptaujas**, atlasi to aptauju ikonas, kuras vēlies iekļaut, un izvēlies **Atgādināt**. Vari atgādināt cilvēkiem, kuri nav balsojuši, vai visiem, kuri uzaicināti balsot; ja kāda no atlasītajām aptaujām ir anonīma, atgādinājumus var nosūtīt tikai visiem, kuri uzaicināti balsot.
 
 ![Atgādinājums, kas adresēts cilvēkiem, kuri nav balsojuši, ar ziņu par lēmuma termiņu](proposal_remind.png)
 

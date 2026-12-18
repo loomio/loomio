@@ -6,7 +6,7 @@ sections:
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
   group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  changing-roles: a1fff77354081569
 generated:
   introduction: 41a2364c0ddaeb96
   group-admin: 5677f851a7a79b51
@@ -14,15 +14,15 @@ generated:
   member: f6f07c608f8b4f64
   comparing-roles: d5dc72eead4b8fe1
   group-permissions: 34e91906457e3163
-  changing-roles: b0e198a7fa12eb6f
+  changing-roles: c5cbf520b937e667
 title: Lomas un atļaujas
 title_source: 17060310ffb1e91b
 title_generated: 65452bf4178de23d
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -98,6 +98,6 @@ Iestatījums **Administratori var rediģēt dalībnieku komentārus** ļauj admi
 
 ## Dalībnieka lomas maiņa
 
-Lai mainītu kāda lomu, grupas lapā atver cilni **Dalībnieki**, atver darbību izvēlni blakus viņa vārdam un sadaļā **Loma** izvēlies **Administrators**, **Moderators** vai **Dalībnieks**.
+Lai mainītu kāda lomu, grupas lapā atver cilni **Dalībnieki**, atlasi vienu vai vairākus dalībniekus, noklikšķinot uz viņu avatāriem, un izvēlies **Loma → Administrators**, **Moderators** vai **Dalībnieks**. Grupā jāpaliek vismaz vienam administratoram.
 
-Administratori un moderatori var arī atvērt savu darbību izvēlni, lai pārietu uz zemāku lomu. Apakšgrupā, kas nav slepena, pamatgrupas administrators, kurš pievienojas apakšgrupai, var atvērt savu darbību izvēlni un atlasīt **Administrators**, lai kļūtu par apakšgrupas administratoru.
+Administratori un moderatori var arī atlasīt savu avatāru un atvērt **Loma**, lai pārietu uz zemāku lomu. Apakšgrupā, kas nav slepena, pamatgrupas administrators, kurš pievienojas apakšgrupai, var atlasīt savu avatāru un izvēlēties **Loma → Administrators**, lai kļūtu par apakšgrupas administratoru.

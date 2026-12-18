@@ -1,9 +1,9 @@
 ---
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -11,15 +11,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 1cdb6ba3405f2fb7
-  removing-members: 8939c6f6a5d93e84
+  introduction: 603f49687b620056
+  removing-members: d08815ed1e83dcfb
   leaving-group: 7ce569c7c57e81e6
-  set-title: 66d4d9ebc14aa7eb
+  set-title: d07ab60c61ce80df
   member-email-addresses: e5feda46fbca3996
   send-invitations-via-email: 28c2e9ec2c4340a9
   invite-many-at-once: d84970be4dc88662
@@ -27,18 +27,18 @@ generated:
   share-a-link-to-your-group: ad4b84af0b4b4b15
   request-to-join-group: 2138abc4536a9f6e
   review-membership-requests: 9838dd64a367b0ea
-  managing-invitations: 17d7843ae341f6da
-  invitation-notification-history: a2f9b09cc6df160e
-  re-send-invitations: dec2da48d39ad48f
-  cancelling-invitations: 34f1263e9b9d56a8
+  managing-invitations: b5c115a29c5a86c5
+  invitation-notification-history: 6c487a5ca4cdd4d5
+  re-send-invitations: bbddc04baa854628
+  cancelling-invitations: b89bc88b3fec20c6
 title: Členové
 title_source: 1044a4c056d0d685
 title_generated: e2b5ba23e5724c63
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,11 +47,13 @@ translated:
 
 Na kartě **Členové** na stránce své skupiny můžeš zobrazit a prohledávat seznam členů, zvát nové lidi, posuzovat žádosti o přijetí a spravovat členství.
 
-- **[Role a oprávnění](/en/user_manual/groups/settings/permissions):** Přiděl roli **Správce**, **Moderátor** nebo **Člen** z nabídky akcí dané osoby a porovnej, co jednotlivé role mohou dělat.
+- **[Role a oprávnění](/en/user_manual/groups/settings/permissions):** Vyber jednoho nebo více členů na kartě **Členové**, pomocí možnosti **Role** jim přiděl roli **Správce**, **Moderátor** nebo **Člen** a porovnej, co jednotlivé role mohou dělat.
 - **[Delegovaní hlasující](/en/user_manual/groups/delegated_voters):** Označ členy jako delegáty, aby je bylo možné pozvat jako hlasující skupinu.
 - **[Vážené hlasování](/en/user_manual/polls/weighted_voting):** Pomocí **Upravit váhy hlasů** nastav výchozí váhy hlasů pro členy.
 
-![Nabídka akcí člena na stránce členů skupiny All Hands Sailing Club](member_management.png)
+Výběrem avataru osoby na kartě **Členové** zobrazíš zaškrtávací políčka a panel akcí. Můžeš provést akci pro jednu osobu, vybrat více lidí nebo rozšířit výběr celé stránky na všechny odpovídající členy podle aktuálních filtrů. Změny role, označení a delegátů obsahují v potvrzovacím pruhu tlačítko **Vrátit**.
+
+![Panel pro výběr členů na stránce členů skupiny All Hands Sailing Club](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,35 +122,35 @@ U každé žádosti můžeš zvolit:
 
 ## Správa pozvánek
 
-Otevři nabídku filtru na kartě **Členové** a vyber **Pozvánky**, aby se zobrazily nevyřízené pozvánky. Pozvánku můžeš spravovat pomocí nabídky akcí vedle ní.
+Otevři nabídku filtru na kartě **Členové** a vyber **Pozvánky**, aby se zobrazily nevyřízené pozvánky. Kliknutím na avatary vyber jednu nebo více nevyřízených pozvánek a spravuj je z panelu akcí.
 
-![Nabídka akcí nevyřízené pozvánky s možnostmi historie doručování, opětovného odeslání a zrušení](group_invite_actions.png)
+![Panel akcí nevyřízené pozvánky s možnostmi poslat znovu, role, označení, historie a odebrat](group_invite_actions.png)
 
-Pozvanou osobu můžeš také ještě před přijetím pozvánky nastavit jako správce skupiny nebo jí nastavit označení (například „Závodní komisař“).
+Ještě před přijetím pozvánky můžeš také přidělit roli nebo nastavit označení (například „Závodní komisař“).
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Historie doručování pozvánek
 
-Pokud někdo nedostane e-mail s pozvánkou, správce skupiny může zkontrolovat stav jeho doručení. Otevři nabídku akcí vedle jména dané osoby na kartě **Členové** a vyber **Historie doručování pozvánek**, aby se zobrazilo, kdy byly pozvánky odeslány a jaké problémy s doručením byly zaznamenány.
+Pokud někdo nedostane e-mail s pozvánkou, správce skupiny může zkontrolovat stav jeho doručení. Vyber avatar dané osoby na kartě **Členové** a zvol **Historie**, aby se zobrazilo, kdy byly pozvánky odeslány a jaké problémy s doručením byly zaznamenány.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Opětovné odeslání pozvánek
 
-Pokud někdo e-mail s pozvánkou ztratil nebo přehlédl, otevři nabídku akcí vedle jeho jména na kartě **Členové** a vyber **Znovu odeslat pozvánku**.
+Pokud někdo e-mail s pozvánkou ztratil nebo přehlédl, vyber jednu nebo více nevyřízených pozvánek na kartě **Členové** a zvol **Poslat znovu**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Zrušení pozvánek
 
-Pokud zadáš chybnou e-mailovou adresu nebo už někoho pozvat nechceš, otevři nabídku akcí vedle jeho pozvánky na kartě **Členové** a vyber **Zrušit pozvánku**.
+Pokud zadáš chybnou e-mailovou adresu nebo už někoho pozvat nechceš, vyber jednu nebo více nevyřízených pozvánek na kartě **Členové** a zvol **Odebrat**.
 
 <!-- translation-section: set-title -->
 
 ## Nastavení označení
 
-Označení člena uvádí jeho roli ve skupině nebo organizaci, kterou zastupuje. Své označení můžeš nastavit či změnit ty nebo správce skupiny výběrem možnosti **Nastavit označení** v nabídce akcí vedle tvého jména na kartě **Členové**.
+Označení člena uvádí jeho roli ve skupině nebo organizaci, kterou zastupuje. Vyber svůj avatar na kartě **Členové** a zvol **Nastavit označení**, pokud chceš upravit své vlastní označení. Správci skupiny mohou vybrat jednoho nebo více členů a zvolit **Nastavit označení**, aby nastavili nebo vymazali označení pro více lidí najednou.
 
 ![Okno Nastavit označení zobrazující označení role člena ve skupině All Hands Sailing Club](member_set_title_modal.png)
 
@@ -168,9 +170,9 @@ Na kartě **Členové** můžeš také vyhledávat členy podle e-mailové adres
 
 ## Odebírání členů
 
-Správci skupiny mohou ze skupiny odebrat kohokoli. Moderátoři, kteří mají oprávnění zvát členy a schvalovat žádosti o vstup, mohou také odebírat běžné členy a rušit nevyřízené pozvánky, ale správce skupiny nebo moderátory mohou odebrat pouze správci skupiny.
+Správci skupiny mohou ze skupiny odebrat kohokoli. Moderátoři, kteří mají oprávnění zvát členy a schvalovat žádosti o přijetí, mohou také odebírat běžné členy a rušit nevyřízené pozvánky, ale správce skupiny nebo moderátory mohou odebrat pouze správci skupiny.
 
-Chceš-li někoho odebrat, otevři nabídku akcí vedle jeho jména a vyber **Odebrat ze skupiny**.
+Chceš-li odebrat jednu nebo více osob, vyber jejich avatary na kartě **Členové** a zvol **Odebrat**. V nadřazené skupině s podskupinami můžeš také vybrat přijaté členy a zvolit **Přidat do podskupiny**, čímž je společně přidáš do podskupiny.
 
 Po odebrání ze skupiny:
 

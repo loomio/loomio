@@ -1,15 +1,15 @@
 ---
 title: Integrantes
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -17,15 +17,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 353bd8af12c6c534
-  removing-members: 4165976220cd0b42
+  introduction: c9b5be1177164ee5
+  removing-members: 9c3eb41b463b2dba
   leaving-group: e8e6f4edb79ba95e
-  set-title: 664bb4243eff054d
+  set-title: 6fabbb5db52909fd
   member-email-addresses: 5071f8a179794ef8
   send-invitations-via-email: 5a7930e70c40fcad
   invite-many-at-once: 8ae3a39afcf2dfc8
@@ -33,10 +33,10 @@ generated:
   share-a-link-to-your-group: 9c3915e8a36a3b90
   request-to-join-group: 692ec0e354846ef6
   review-membership-requests: 2d3189dfd11d72ea
-  managing-invitations: '084dc177f4090712'
-  invitation-notification-history: bf5b7828d4afcbf4
-  re-send-invitations: da97e05d28c4369c
-  cancelling-invitations: bad179f4860cb8c3
+  managing-invitations: 90839be75e9a9071
+  invitation-notification-history: cf65ea95b93ff0dd
+  re-send-invitations: 246d39f63e0cfe9a
+  cancelling-invitations: 529925a2d4241c7a
 title_source: 1044a4c056d0d685
 title_generated: 8f3231f2c4bec749
 needs_review:
@@ -50,11 +50,13 @@ needs_review:
 
 En la pestaña **Integrantes** de la página de tu grupo puedes ver y buscar en el directorio de miembros, invitar a nuevas personas, revisar solicitudes de ingreso y gestionar la membresía.
 
-- **[Roles y permisos](/en/user_manual/groups/settings/permissions):** Asigna **Admin**, **Moderador** o **Miembro** desde el menú de acciones de una persona y compara lo que puede hacer cada rol.
+- **[Roles y permisos](/en/user_manual/groups/settings/permissions):** Selecciona a uno o más miembros en la pestaña **Integrantes** y usa **Rol** para asignar **Admin**, **Moderador** o **Miembro**, y compara lo que puede hacer cada rol.
 - **[Votantes delegados](/en/user_manual/groups/delegated_voters):** Marca a los miembros como delegados para poder invitarlos como público votante.
 - **[Votación ponderada](/en/user_manual/polls/weighted_voting):** Usa **Editar ponderaciones de voto** para establecer el peso del voto predeterminado de los miembros.
 
-![Menú de acciones de un miembro en la página de integrantes de All Hands Sailing Club](member_management.png)
+Selecciona el avatar de una persona en la pestaña **Integrantes** para mostrar las casillas de verificación y la barra de herramientas de acciones. Puedes actuar sobre una sola persona, seleccionar a varias personas o ampliar una selección de página completa a todos los miembros que coincidan con los filtros actuales. Los cambios de rol, título y delegado incluyen un botón **Deshacer** en el aviso de confirmación.
+
+![Barra de herramientas de selección de miembros en la página de integrantes de All Hands Sailing Club](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -123,37 +125,37 @@ Para cada solicitud, puedes:
 
 ## Gestionar invitaciones
 
-Abre el menú de filtros en la pestaña **Integrantes** y selecciona **Invitaciones** para ver las invitaciones pendientes. Usa el menú de acciones junto a una invitación para gestionarla.
+Abre el menú de filtros en la pestaña **Integrantes** y selecciona **Invitaciones** para ver las invitaciones pendientes. Selecciona una o más invitaciones pendientes haciendo clic en sus avatares para gestionarlas desde la barra de herramientas de acciones.
 
-![Menú de acciones de una invitación pendiente que muestra las opciones de historial de entrega, reenviar y cancelar](group_invite_actions.png)
+![Barra de herramientas de invitaciones pendientes que muestra las opciones de reenviar, rol, título, historial y eliminar](group_invite_actions.png)
 
-También puedes hacer admin del grupo a una persona invitada o establecer su título (por ejemplo, "Oficial de regata") antes de que acepte.
+También puedes asignar un rol o definir un título (por ejemplo, "Oficial de regata") antes de que la persona acepte.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Historial de entrega de invitaciones
 
-Si alguien no recibe su correo electrónico de invitación, un admin del grupo puede comprobar el estado de entrega. Abre el menú de acciones junto a su nombre en la pestaña **Integrantes** y selecciona **Historial de entrega de invitaciones** para ver cuándo se enviaron las invitaciones y cualquier problema de entrega registrado.
+Si alguien no recibe su correo electrónico de invitación, un admin del grupo puede comprobar el estado de entrega. Selecciona el avatar de esa persona en la pestaña **Integrantes** y elige **Historial** para ver cuándo se enviaron las invitaciones y cualquier problema de entrega registrado.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Reenviar invitaciones
 
-Si alguien perdió o no vio su correo electrónico de invitación, abre el menú de acciones junto a su nombre en la pestaña **Integrantes** y selecciona **Reenviar la invitación**.
+Si las personas perdieron o no vieron su correo electrónico de invitación, selecciona una o más invitaciones pendientes en la pestaña **Integrantes** y elige **Reenviar**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Cancelar invitaciones
 
-Si introdujiste una dirección de correo electrónico incorrecta o ya no quieres invitar a alguien, abre el menú de acciones junto a su invitación en la pestaña **Integrantes** y selecciona **Cancelar la invitación**.
+Si introdujiste una dirección de correo electrónico incorrecta o ya no quieres invitar a alguien, selecciona una o más invitaciones pendientes en la pestaña **Integrantes** y elige **Eliminar**.
 
 <!-- translation-section: set-title -->
 
-## Añadir título
+## Definir título
 
-El título de un miembro indica su función en el grupo o la organización a la que representa. Tú o un admin del grupo podéis añadir o cambiar tu título seleccionando **Añadir título del grupo** en el menú de acciones junto a tu nombre en la pestaña **Integrantes**.
+El título de un miembro indica su función en el grupo o la organización a la que representa. Selecciona tu avatar en la pestaña **Integrantes** y elige **Definir título** para actualizar tu propio título. Los admins del grupo pueden seleccionar a uno o más miembros y elegir **Definir título** para establecer o borrar los títulos de varias personas a la vez.
 
-![Ventana modal de añadir título que muestra el título de rol de un miembro en All Hands Sailing Club](member_set_title_modal.png)
+![Ventana modal de definir título que muestra el título de rol de un miembro en All Hands Sailing Club](member_set_title_modal.png)
 
 Puedes tener títulos diferentes en distintos subgrupos.
 
@@ -173,7 +175,7 @@ También puedes buscar miembros por su dirección de correo electrónico en la p
 
 Los admins del grupo pueden eliminar a cualquier persona del grupo. Los moderadores que tienen permiso para invitar miembros y aprobar solicitudes de ingreso también pueden eliminar a miembros regulares y cancelar invitaciones pendientes, pero solo los admins del grupo pueden eliminar a otros admins del grupo o a moderadores.
 
-Para eliminar a alguien, abre el menú de acciones junto a su nombre y selecciona **Eliminar del grupo**.
+Para eliminar a una o más personas, selecciona sus avatares en la pestaña **Integrantes** y elige **Eliminar**. En un grupo principal con subgrupos, también puedes seleccionar a miembros aceptados y elegir **Añadir al subgrupo** para añadirlos juntos a un subgrupo.
 
 Cuando se elimina a una persona de un grupo:
 

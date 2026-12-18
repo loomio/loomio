@@ -1,10 +1,10 @@
 ---
 title: Szerepkörök és engedélyek
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 sections:
   introduction: 9b0d2d0cf0c8f5c8
   group-admin: a688a5dd6895966c
@@ -12,7 +12,7 @@ sections:
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
   group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  changing-roles: a1fff77354081569
 generated:
   introduction: 547493ef0da3f1a9
   group-admin: 047a08f45bc7934c
@@ -20,7 +20,7 @@ generated:
   member: b3377a9ea7651ca9
   comparing-roles: 94d199403dd319e7
   group-permissions: e2a50cb25afe0500
-  changing-roles: e46d8f439c53f453
+  changing-roles: 52a5d60c68a5c794
 title_source: 17060310ffb1e91b
 title_generated: 033a43de1a548279
 ---
@@ -98,6 +98,6 @@ Az **Az adminisztrátorok szerkeszthetik a tagok megjegyzéseit** beállítás l
 
 ## Egy tag szerepkörének módosítása
 
-Valaki szerepkörének módosításához nyisd meg a **Tagok** lapot a csoport oldalán, nyisd meg a neve melletti műveletek menüt, majd a **Szerepkör** alatt válaszd az **Admin**, **Moderátor** vagy **Tag** lehetőséget.
+Valaki szerepkörének módosításához nyisd meg a **Tagok** lapot a csoport oldalán, jelölj ki egy vagy több tagot a profilképükre kattintva, majd válaszd a **Szerepkör → Admin**, **Moderátor** vagy **Tag** lehetőséget. Egy csoportnak legalább egy adminnal kell rendelkeznie.
 
-Az adminok és a moderátorok a saját műveletek menüjüket is megnyithatják, hogy alacsonyabb szerepkörbe lépjenek vissza. Egy nem titkos alcsoportban a szülőcsoport adminja, aki csatlakozik az alcsoporthoz, megnyithatja a saját műveletek menüjét, és kiválaszthatja az **Admin** lehetőséget, hogy alcsoport-adminná váljon.
+Az adminok és a moderátorok a saját profilképüket is kijelölhetik, és megnyithatják a **Szerepkör** menüt, hogy alacsonyabb szerepkörbe lépjenek vissza. Egy nem titkos alcsoportban a szülőcsoport adminja, aki csatlakozik az alcsoporthoz, kijelölheti a saját profilképét, és a **Szerepkör → Admin** lehetőséget választva alcsoport-adminná válhat.

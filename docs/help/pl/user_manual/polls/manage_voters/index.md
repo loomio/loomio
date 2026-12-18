@@ -9,7 +9,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -23,7 +23,7 @@ generated:
   engage-people-while-a-poll-is-running: 7d012c6a6b830cd6
   add-voters-to-the-poll: fb16fb72c73afbbf
   remove-people-from-the-poll: fb9794cd127422d3
-  remind-people-to-vote: 3e3a72ca8e858f4b
+  remind-people-to-vote: 340a9a38127f709b
   view-notification-history: 95288758fabace1d
   close-early: 703a493f9f9b7a7c
   reopen: 2354fa2b3a3fdb06
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: 63bc353df402a9bf
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -129,6 +129,8 @@ Nie można usuwać osób z anonimowej ankiety. W ankietach z [wagami głosów](/
 ### Przypomnij o głosowaniu
 
 Wybierz **Przypomnij** w ankiecie, wybierz odbiorców (na przykład **Ci, którzy jeszcze nie głosowali**), dodaj wiadomość i wybierz **Przypomnij**, aby ją wysłać.
+
+Aby przypomnieć głosującym o kilku otwartych ankietach jednocześnie, otwórz kartę **Ankiety**, zaznacz ikony ankiet, które chcesz uwzględnić, i wybierz **Przypomnij**. Możesz wysłać przypomnienie osobom, które nie głosowały, lub wszystkim zaproszonym do głosowania; jeśli którakolwiek z wybranych ankiet jest anonimowa, przypomnienia można wysłać tylko do wszystkich zaproszonych do głosowania.
 
 ![Przypomnienie skierowane do osób, które jeszcze nie głosowały, z wiadomością o terminie podjęcia decyzji](proposal_remind.png)
 

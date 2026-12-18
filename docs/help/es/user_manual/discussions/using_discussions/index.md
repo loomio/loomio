@@ -1,10 +1,10 @@
 ---
 title: Usar los hilos
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,14 +16,14 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: e61dd99c32d53f96
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: d50b18332a18e432
   thread-anatomy: f22b49f91b7d9d6a
@@ -35,14 +35,14 @@ generated:
   invite-people: 4cd76eec4db5848f
   seen-by: 9c894282a0cd37e9
   notified: ad9d0a20b38b7aa6
-  actions: e4982a89fadacc99
+  actions: 62abb5c7d12e9961
   print: f37645ed1abbd545
   markdown: d35cdf7e6452259f
   thread-settings-and-display: 111dc8eb095f021b
-  pin-or-unpin-a-thread: 51c262be0acc4673
-  move-a-thread: cae9fb073a091a7d
-  lock-or-unlock-a-thread: 60f5b7a8b2e27d1e
-  delete-a-thread: '033281e45943ff07'
+  pin-or-unpin-a-thread: 7d763cfbc6e63ef1
+  move-a-thread: 406a573a0ab56504
+  lock-or-unlock-a-thread: 22e9ce935af4bd56
+  delete-a-thread: ce3b352563631b3c
 title_source: 99e2d1eb313f35c4
 title_generated: 7e28641f650e11ec
 needs_review:
@@ -182,7 +182,7 @@ Establece un número máximo de caracteres por comentario para que las respuesta
 
 ## Acciones
 
-La barra lateral derecha muestra las acciones para todo el hilo. Algunas acciones también aparecen en el menú de tres puntos (**⋯**) junto a un hilo en la página del grupo.
+La barra lateral derecha muestra las acciones para todo el hilo. También puedes actuar sobre uno o más hilos desde cualquier lista de **Hilos** seleccionando el avatar del autor del hilo (o el icono de la encuesta) para mostrar las casillas de verificación y la barra de herramientas de acciones por lotes. Al seleccionar todos los hilos de la página puedes ampliar la selección a todos los hilos que coincidan con los filtros actuales, y la mayoría de las acciones ofrecen un botón **Deshacer** en el mensaje de confirmación.
 
 Las acciones que ves dependen de tus permisos. Los admins del grupo pueden gestionar los hilos, y la configuración del grupo puede permitir que los miembros realicen algunas acciones de gestión. Consulta [Permisos del grupo](/en/user_manual/groups/settings/permissions).
 
@@ -268,17 +268,17 @@ Los encabezados y las etiquetas usan el idioma que has seleccionado. El contenid
 
 Los hilos fijados permanecen en la parte superior de la página del grupo. Los grupos suelen fijar discusiones de bienvenida, noticias y anuncios.
 
-Abre el menú de tres puntos (**⋯**) junto al hilo en la página del grupo y selecciona **Anclar hilo**. Los hilos fijados se ordenan según el momento en que se fijaron. Para cambiar el orden, desfíjalos y vuelve a fijarlos.
+Selecciona uno o más hilos en la lista de **Hilos** del grupo y elige **Fijar** (o abre un hilo y selecciona **Anclar hilo**). Los hilos fijados se ordenan según el momento en que se fijaron. Para cambiar el orden, desfíjalos y vuelve a fijarlos.
 
-Selecciona **Desanclar hilo** para devolver un hilo al orden habitual basado en la actividad.
+Selecciona **Desfijar** para devolver un hilo al orden habitual basado en la actividad.
 
 <!-- translation-section: move-a-thread -->
 
 ### Mover un hilo
 
-Selecciona **Mover hilo** para mover un hilo a otro grupo, a un subgrupo o convertirlo en un hilo directo. Será visible para los miembros del grupo de destino y para cualquier persona invitada al hilo.
+Selecciona **Mover hilo** en la barra lateral de un hilo —o selecciona uno o más hilos en una lista de **Hilos** y elige **Mover**— para mover hilos a otro grupo, a un subgrupo o convertirlos en un hilo directo. Los hilos movidos pasan a ser visibles para los miembros del grupo de destino y para cualquier persona invitada a ellos.
 
-Antes de moverlo, Loomio muestra cuántas personas perderían el acceso. Puedes mantenerlas como invitadas sin enviar notificaciones:
+Antes de moverlo, Loomio muestra cuántas personas perderían el acceso. Puedes elegir mantenerlas como invitadas sin enviar notificaciones:
 
 - **Mover a otro grupo o subgrupo:** Para mantener a las personas como invitadas, necesitas permiso para invitar a personas invitadas en el grupo de destino. Las personas que ya eran invitadas conservan el acceso.
 - **Convertir en un hilo directo:** Las personas que ya han participado conservan el acceso automáticamente. Si eliges la opción de mantener a las personas como invitadas, los demás miembros e invitados actuales también conservan el acceso. Tú y la persona que creó el hilo pasáis a ser admins del hilo.
@@ -294,16 +294,16 @@ Para mover elementos concretos en lugar del hilo completo, consulta [Mover eleme
 
 ### Bloquear o desbloquear un hilo
 
-Bloquea un hilo para archivarlo tal como está. Nadie puede publicar, editar ni invitar a personas en un hilo bloqueado. Todas las encuestas activas deben cerrarse antes de que puedas bloquear el hilo.
+Bloquea un hilo para archivarlo tal como está. Nadie puede publicar, editar ni invitar a personas en un hilo bloqueado. Todas las encuestas activas deben cerrarse antes de que puedas bloquear un hilo.
 
-Selecciona **Bloquear hilo** en **Acciones**. Los hilos bloqueados dejan de aparecer en la lista de discusiones abiertas y llevan la etiqueta **Bloqueado**.
+Selecciona **Bloquear hilo** en **Acciones**, o selecciona uno o más hilos en la lista de **Hilos** y elige **Bloquear**. Los hilos bloqueados dejan de aparecer en la lista de discusiones abiertas y llevan la etiqueta **Bloqueado**.
 
-Para encontrar un hilo bloqueado, abre el filtro de discusiones en la página del grupo y selecciona **Bloqueado**. Abre el hilo y selecciona **Desbloquear hilo** para volver a permitir comentarios y cambios.
+Para encontrar hilos bloqueados, abre el filtro de discusiones en la página del grupo y selecciona **Bloqueado**. Abre un hilo y selecciona **Desbloquear hilo**, o selecciona hilos bloqueados en la lista y elige **Desbloquear**, para volver a abrirlos a comentarios y cambios.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Eliminar un hilo
 
-Eliminar un hilo lo borra permanentemente y no se puede deshacer. Bloquea el hilo si puedes necesitarlo más adelante.
+Eliminar un hilo lo quita del grupo. Bloquea el hilo si prefieres mantenerlo archivado como referencia.
 
-Selecciona **Eliminar hilo** y confirma.
+Selecciona **Eliminar hilo** en la barra lateral del hilo y confirma, o selecciona uno o más hilos en la lista **Hilos** y elige **Eliminar**. Al eliminar desde la lista de hilos, puedes seleccionar **Deshacer** en el aviso de confirmación para restaurar los hilos eliminados.

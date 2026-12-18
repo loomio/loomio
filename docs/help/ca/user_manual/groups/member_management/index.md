@@ -1,9 +1,9 @@
 ---
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -11,15 +11,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 2bb2668ecc716c90
-  removing-members: 3d0d200786dc33f6
+  introduction: a088657b79241e4f
+  removing-members: 47ebad6e3922174c
   leaving-group: 59b078e7912c2ad3
-  set-title: a8abc0c857d633fd
+  set-title: 0b9d7cd5c3477099
   member-email-addresses: 9c5a06a097a41fb2
   send-invitations-via-email: b3afbf36067528e1
   invite-many-at-once: 5e8588943d1c7f30
@@ -27,18 +27,18 @@ generated:
   share-a-link-to-your-group: a511abe02bfb4e9d
   request-to-join-group: 3df822340f35b717
   review-membership-requests: '085a991eab6a070a'
-  managing-invitations: 393146628aa4a9f0
-  invitation-notification-history: 91f0065838d81d45
-  re-send-invitations: 5c7bab728d9c78d5
-  cancelling-invitations: 47e65ee3ac4f8eb6
+  managing-invitations: 20bcbecb0e0be68e
+  invitation-notification-history: 19cabf4080174d0c
+  re-send-invitations: e92cccf48e56934c
+  cancelling-invitations: 2e74deb89fe0a350
 title: Membres
 title_source: 1044a4c056d0d685
 title_generated: aa52b1f704b746a8
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,11 +47,13 @@ translated:
 
 La pestanya **Membres** de la pàgina del teu grup és on pots veure i cercar al directori de membres, convidar persones noves, revisar sol·licituds d'afiliació i gestionar els membres.
 
-- **[Rols i permisos](/en/user_manual/groups/settings/permissions):** Assigna **Admin**, **Moderador** o **Membre** des del menú d'accions d'una persona i compara què pot fer cada rol.
+- **[Rols i permisos](/en/user_manual/groups/settings/permissions):** Selecciona un o més membres a la pestanya **Membres** i fes servir **Rol** per assignar **Admin**, **Moderador** o **Membre**, i compara què pot fer cada rol.
 - **[Votants delegats](/en/user_manual/groups/delegated_voters):** Marca membres com a delegats perquè puguin ser convidats com a audiència de votació.
 - **[Vot ponderat](/en/user_manual/polls/weighted_voting):** Fes servir **Edita el pes dels vots** per establir el pes del vot per defecte dels membres.
 
-![Menú d'accions d'un membre a la pàgina de membres d'All Hands Sailing Club](member_management.png)
+Selecciona l'avatar d'una persona a la pestanya **Membres** per mostrar les caselles de selecció i la barra d'accions. Pots actuar sobre una sola persona, seleccionar diverses persones o ampliar una selecció de tota la pàgina a tots els membres que coincideixin amb els filtres actuals. Els canvis de rol, títol i delegats inclouen un botó **Desfés** al bàner de confirmació.
+
+![Barra de selecció de membres a la pàgina de membres d'All Hands Sailing Club](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,35 +122,35 @@ Per a cada sol·licitud, pots:
 
 ## Gestió d'invitacions
 
-Obre el menú de filtres a la pestanya **Membres** i tria **Invitacions** per veure les invitacions pendents. Fes servir el menú d'accions al costat d'una invitació per gestionar-la.
+Obre el menú de filtres a la pestanya **Membres** i tria **Invitacions** per veure les invitacions pendents. Selecciona una o més invitacions pendents fent clic als seus avatars per gestionar-les des de la barra d'accions.
 
-![Menú d'accions d'una invitació pendent que mostra les opcions d'historial de lliurament, reenviament i cancel·lació](group_invite_actions.png)
+![Barra d'accions d'invitacions pendents que mostra les opcions de tornar a enviar, rol, títol, historial i eliminar](group_invite_actions.png)
 
-També pots fer admin del grup una persona convidada o establir el seu títol (per exemple, «Oficial de regata») abans que accepti.
+També pots assignar un rol o establir un títol (per exemple, «Oficial de regata») abans que algú accepti.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Historial de lliurament d'invitacions
 
-Si algú no rep el correu electrònic d'invitació, un admin del grup pot comprovar-ne l'estat de lliurament. Obre el menú d'accions al costat del seu nom a la pestanya **Membres** i tria **Historial de lliurament d'invitacions** per veure quan es van enviar les invitacions i qualsevol problema de lliurament registrat.
+Si algú no rep el correu electrònic d'invitació, un admin del grup pot comprovar-ne l'estat de lliurament. Selecciona l'avatar d'aquesta persona a la pestanya **Membres** i tria **Historial** per veure quan es van enviar les invitacions i qualsevol problema de lliurament registrat.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Reenvia invitacions
 
-Si algú ha perdut o no ha vist el correu electrònic d'invitació, obre el menú d'accions al costat del seu nom a la pestanya **Membres** i tria **Reenvia la invitació**.
+Si algú ha perdut o no ha vist el correu electrònic d'invitació, selecciona una o més invitacions pendents a la pestanya **Membres** i tria **Torna a enviar**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Cancel·la invitacions
 
-Si has introduït una adreça electrònica incorrecta o ja no vols convidar algú, obre el menú d'accions al costat de la seva invitació a la pestanya **Membres** i tria **Cancel·la la invitació**.
+Si has introduït una adreça electrònica incorrecta o ja no vols convidar algú, selecciona una o més invitacions pendents a la pestanya **Membres** i tria **Elimina**.
 
 <!-- translation-section: set-title -->
 
 ## Estableix un títol
 
-El títol d'un membre mostra el seu rol al grup o l'organització que representa. Tu o un admin del grup podeu establir o canviar el teu títol triant **Estableix un títol** al menú d'accions al costat del teu nom a la pestanya **Membres**.
+El títol d'un membre mostra el seu rol al grup o l'organització que representa. Selecciona el teu avatar a la pestanya **Membres** i tria **Estableix un títol** per actualitzar el teu títol. Els admins del grup poden seleccionar un o més membres i triar **Estableix un títol** per establir o esborrar els títols de diverses persones alhora.
 
 ![Finestra Estableix un títol que mostra el títol de rol d'un membre a All Hands Sailing Club](member_set_title_modal.png)
 
@@ -170,7 +172,7 @@ També pots cercar membres per adreça electrònica a la pestanya **Membres** pe
 
 Els admins del grup poden eliminar qualsevol persona del grup. Els moderadors que tenen permís per convidar membres i aprovar sol·licituds d'unió també poden eliminar membres habituals i cancel·lar invitacions pendents, però només els admins del grup poden eliminar admins del grup o moderadors.
 
-Per eliminar algú, obre el menú d'accions al costat del seu nom i tria **Eliminar del grup**.
+Per eliminar una o més persones, selecciona els seus avatars a la pestanya **Membres** i tria **Elimina**. En un grup principal amb subgrups, també pots seleccionar membres acceptats i triar **Afegeix al subgrup** per afegir-los junts a un subgrup.
 
 Quan s'elimina una persona d'un grup:
 

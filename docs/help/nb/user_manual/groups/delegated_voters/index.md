@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: 844dc2124dea8645
+  introduction: 41f700905893e33b
 title: Delegerte velgere
 title_source: 71bebf9802e7d67d
 title_generated: ee4d70d499f07a7e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,9 +21,9 @@ Bruk delegater når alle i en gruppe skal dele det samme diskusjonsområdet, men
 
 Bruk heller en privat undergruppe når disse medlemmene også trenger diskusjoner, filer eller en medlemsliste som andre medlemmer ikke skal se.
 
-Bare en gruppeadmin kan tildele eller fjerne delegatstatus. Åpne fanen **Medlemmer** på gruppesiden, åpne handlingsmenyen ved siden av navnet til en person, og velg **Gjør til delegat**. Velg **Fjern delegatrollen** i den samme menyen for å fjerne statusen.
+Bare en gruppeadmin kan tildele eller fjerne delegatstatus. På fanen **Medlemmer** på gruppesiden din velger du ett eller flere medlemmer ved å klikke på avatarene deres, og velger deretter **Gjør til delegat** (eller **Fjern delegat** for å fjerne statusen).
 
-![Handlingen Gjør til delegat i menyen til et medlem](member_make_delegate.png)
+![Handlingen Gjør til delegat i verktøylinjen for medlemsvalg](member_make_delegate.png)
 
 For å opprette en avstemning eller et forslag som bare delegater kan stemme på, velg **Bare utvalgte personer** i avstemningsinnstillingene.
 

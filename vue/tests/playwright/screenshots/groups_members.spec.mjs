@@ -64,28 +64,30 @@ test('pending_invitation_actions', async ({ page, manual: screenshot }) => {
   await openMembers(page);
   await page.locator('.members-panel__filters').click();
   await page.locator('.v-overlay--active .members-panel__filters-invitations').click();
-  await page.locator('.membership-dropdown__button').first().click();
-  await expect(page.locator('.v-overlay--active .group-actions-dropdown__menu-content')).toBeVisible();
-  await screenshot.captureRegion(
+  await page.locator('.members-panel__prepend').first().click();
+  await expect(page.locator('.member-batch-bar')).toBeVisible();
+  await screenshot.captureElement(
     'groups/member_management/group_invite_actions',
-    ['.members-panel', '.v-overlay--active .group-actions-dropdown__menu-content'],
-    { width: 1100, height: 900, padding: 16, spotlight: spotlight('.v-overlay .group-actions-dropdown__menu-content') }
+    '.members-panel',
+    { width: 1100, height: 900, spotlight: spotlight('.member-batch-bar') }
   );
 });
 
 test('member_management_menu', async ({ page, manual: screenshot }) => {
   await openMembers(page, 'setup_manual_all_hands_group');
-  await member(page, content.base.people.tessa.name).locator('.membership-dropdown__button').click();
-  await expect(page.locator('.v-overlay--active .group-actions-dropdown__menu-content')).toBeVisible();
-  await screenshot.capture('groups/member_management/member_management', {
-    spotlight: spotlight('.v-overlay .group-actions-dropdown__menu-content')
-  });
+  await member(page, content.base.people.tessa.name).locator('.members-panel__prepend').click();
+  await expect(page.locator('.member-batch-bar')).toBeVisible();
+  await screenshot.captureRegion(
+    'groups/member_management/member_management',
+    ['.group-cards', '.members-panel'],
+    { width: 1100, height: 1800, padding: 16, spotlight: spotlight('.member-batch-bar') }
+  );
 });
 
 test('member_set_title_modal', async ({ page, manual: screenshot }) => {
   await openMembers(page, 'setup_manual_all_hands_group');
-  await member(page, content.base.people.tessa.name).locator('.membership-dropdown__button').click();
-  await page.locator('.v-overlay--active .membership-dropdown__set-title').click();
+  await member(page, content.base.people.tessa.name).locator('.members-panel__prepend').click();
+  await page.locator('.member-batch-bar__set-title').click();
   await expect(page.locator('.modal-launcher .v-card')).toBeVisible();
   await page.locator('.modal-launcher input[type="text"]').first().fill(content.playwright_inputs.set_title_value);
   await screenshot.captureElement('groups/member_management/member_set_title_modal', '.modal-launcher .v-card', {
@@ -96,12 +98,12 @@ test('member_set_title_modal', async ({ page, manual: screenshot }) => {
 
 test('make_delegate', async ({ page, manual: screenshot }) => {
   await openMembers(page, 'setup_manual_all_hands_group');
-  await member(page, content.base.people.ryan.name).locator('.membership-dropdown__button').click();
-  await expect(page.locator('.v-overlay--active .membership-dropdown__make-delegate')).toBeVisible();
-  await screenshot.captureRegion(
+  await member(page, content.base.people.ryan.name).locator('.members-panel__prepend').click();
+  await expect(page.locator('.member-batch-bar__make-delegate')).toBeVisible();
+  await screenshot.captureElement(
     'groups/delegated_voters/member_make_delegate',
-    ['.members-panel', '.v-overlay--active .group-actions-dropdown__menu-content'],
-    { width: 1100, height: 900, padding: 16, spotlight: spotlight('.v-overlay .membership-dropdown__make-delegate') }
+    '.members-panel',
+    { width: 1100, height: 1800, spotlight: spotlight('.member-batch-bar__make-delegate') }
   );
 });
 

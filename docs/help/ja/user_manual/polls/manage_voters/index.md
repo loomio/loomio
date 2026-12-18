@@ -1,10 +1,10 @@
 ---
 title: 有権者の管理
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: b9e5c8c5c6a8247b
   add-voters-to-the-poll: 1cb76908f4c3c2f8
   remove-people-from-the-poll: 251b2c3e26d802b7
-  remind-people-to-vote: f91c9aebcc00acd1
+  remind-people-to-vote: baebba48682b9e9f
   view-notification-history: 363e6183adc396b5
   close-early: 701e0de243a1162e
   reopen: 76ab0000750ed570
@@ -129,6 +129,8 @@ title_generated: ecbb5e3fb9bc7db0
 ### 投票を促す通知を送る
 
 アンケートで**思い出させる**を選択し、**未投票の人**などの通知先を選んでメッセージを追加した後、**思い出させる**を選択して送信します。
+
+複数の実施中のアンケートについて投票者にまとめて通知を送るには、**アンケート**タブを開き、対象とするアンケートのアイコンを選択して**思い出させる**を選びます。未投票の人、または投票に招待された全員に通知を送れます。選択したアンケートに匿名アンケートが含まれている場合、通知は投票に招待された全員にのみ送信できます。
 
 ![未投票の人を宛先にし、決定の期限についてのメッセージを添えた通知](proposal_remind.png)
 

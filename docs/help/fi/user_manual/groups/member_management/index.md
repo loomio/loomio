@@ -1,15 +1,15 @@
 ---
 title: Jäsenet
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -17,15 +17,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: d50eb9e3b038ee6d
-  removing-members: '0890bf3674090a72'
+  introduction: 276e797f5a855594
+  removing-members: 4c9e0e116ba5b216
   leaving-group: 299ef3d33f2bfb9c
-  set-title: b511524b123c846a
+  set-title: b83dc9c8990d0b08
   member-email-addresses: b68f9f8982b35b89
   send-invitations-via-email: df2d04e781504ed1
   invite-many-at-once: 6dc00bc4d5fbea97
@@ -33,10 +33,10 @@ generated:
   share-a-link-to-your-group: 0f394b461b36bf38
   request-to-join-group: 73ab19526704997f
   review-membership-requests: afcdb88e2d31273d
-  managing-invitations: d0a24aa163563331
-  invitation-notification-history: ea643444e8228337
-  re-send-invitations: '0835781833f97f09'
-  cancelling-invitations: bbd448388787cce6
+  managing-invitations: a6e9d9968efc2866
+  invitation-notification-history: c203d9e28caa42ee
+  re-send-invitations: ff5af16f7a457656
+  cancelling-invitations: f12fc484ee650e6f
 title_source: 1044a4c056d0d685
 title_generated: 9cf3b5d36ea0de27
 ---
@@ -47,11 +47,13 @@ title_generated: 9cf3b5d36ea0de27
 
 Ryhmän sivun **Jäsenet**-välilehdellä voit tarkastella ja hakea jäsenluetteloa, kutsua uusia henkilöitä, käsitellä jäsenyyspyyntöjä ja hallita jäsenyyksiä.
 
-- **[Roolit ja käyttöoikeudet](/en/user_manual/groups/settings/permissions):** Määritä henkilölle rooliksi **Ylläpitäjä**, **Moderaattori** tai **Jäsen** hänen toimintovalikostaan ja vertaile, mitä kukin rooli voi tehdä.
+- **[Roolit ja käyttöoikeudet](/en/user_manual/groups/settings/permissions):** Valitse yksi tai useampi jäsen **Jäsenet**-välilehdellä ja määritä **Rooli**-toiminnolla rooliksi **Ylläpitäjä**, **Moderaattori** tai **Jäsen**, ja vertaile, mitä kukin rooli voi tehdä.
 - **[Valtuutetut äänestäjät](/en/user_manual/groups/delegated_voters):** Merkitse jäseniä edustajiksi, jotta heidät voidaan kutsua äänestämään.
 - **[Painotettu äänestys](/en/user_manual/polls/weighted_voting):** Aseta jäsenten oletusäänipainot valitsemalla **Muokkaa äänimääriä**.
 
-![Jäsenen toimintovalikko All Hands Sailing Clubin jäsensivulla](member_management.png)
+Valitse henkilön profiilikuva **Jäsenet**-välilehdellä, niin valintaruudut ja toimintopalkki tulevat näkyviin. Voit kohdistaa toiminnon yhteen henkilöön, valita useita henkilöitä tai laajentaa koko sivun valinnan koskemaan kaikkia nykyisiä suodattimia vastaavia jäseniä. Rooli-, otsikko- ja edustajamuutoksissa on **Kumoa**-painike vahvistuspalkissa.
+
+![Jäsenten valintatyökalupalkki All Hands Sailing Clubin jäsensivulla](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,35 +122,35 @@ Kunkin pyynnön kohdalla voit:
 
 ## Kutsujen hallinta
 
-Avaa suodatinvalikko **Jäsenet**-välilehdellä ja valitse **Kutsut** nähdäksesi odottavat kutsut. Hallitse kutsua sen vieressä olevasta toimintovalikosta.
+Avaa suodatinvalikko **Jäsenet**-välilehdellä ja valitse **Kutsut** nähdäksesi odottavat kutsut. Valitse yksi tai useampi odottava kutsu napsauttamalla niiden profiilikuvia, niin voit hallita niitä toimintopalkista.
 
-![Odottavan kutsun toimintovalikko, jossa näkyvät toimitushistoria-, uudelleenlähetys- ja peruutusvaihtoehdot](group_invite_actions.png)
+![Odottavan kutsun toimintopalkki, jossa näkyvät uudelleenlähetys-, rooli-, otsikko-, historia- ja poistovaihtoehdot](group_invite_actions.png)
 
-Voit myös tehdä kutsutusta henkilöstä ryhmän ylläpitäjän tai asettaa hänen otsikkonsa (esimerkiksi "Kilpailupäällikkö") ennen kuin hän hyväksyy kutsun.
+Voit myös määrittää roolin tai asettaa otsikon (esimerkiksi "Kilpailupäällikkö") ennen kuin henkilö hyväksyy kutsun.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Kutsujen toimitushistoria
 
-Jos joku ei saa kutsusähköpostiaan, ryhmän ylläpitäjä voi tarkistaa sen toimitustilan. Avaa hänen nimensä vieressä oleva toimintovalikko **Jäsenet**-välilehdellä ja valitse **Kutsujen toimitushistoria** nähdäksesi, milloin kutsut on lähetetty, sekä mahdolliset kirjatut toimitusongelmat.
+Jos joku ei saa kutsusähköpostiaan, ryhmän ylläpitäjä voi tarkistaa sen toimitustilan. Valitse kyseisen henkilön profiilikuva **Jäsenet**-välilehdellä ja valitse **Historia** nähdäksesi, milloin kutsut on lähetetty, sekä mahdolliset kirjatut toimitusongelmat.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Kutsujen lähettäminen uudelleen
 
-Jos joku on kadottanut kutsusähköpostinsa tai se on jäänyt huomaamatta, avaa hänen nimensä vieressä oleva toimintovalikko **Jäsenet**-välilehdellä ja valitse **Lähetä kutsu uudelleen**.
+Jos joku on kadottanut kutsusähköpostinsa tai se on jäänyt huomaamatta, valitse yksi tai useampi odottava kutsu **Jäsenet**-välilehdellä ja valitse **Lähetä uudelleen**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Kutsujen peruuttaminen
 
-Jos kirjoitit väärän sähköpostiosoitteen tai et enää halua kutsua jotakuta, avaa hänen kutsunsa vieressä oleva toimintovalikko **Jäsenet**-välilehdellä ja valitse **Peruuta kutsu**.
+Jos kirjoitit väärän sähköpostiosoitteen tai et enää halua kutsua jotakuta, valitse yksi tai useampi odottava kutsu **Jäsenet**-välilehdellä ja valitse **Poista**.
 
 <!-- translation-section: set-title -->
 
 ## Aseta otsikko
 
-Jäsenen otsikko kertoo hänen roolinsa ryhmässä tai hänen edustamansa organisaation. Sinä tai ryhmän ylläpitäjä voitte asettaa otsikkosi tai muuttaa sitä valitsemalla **Aseta otsikko** nimesi vieressä olevasta toimintovalikosta **Jäsenet**-välilehdellä.
+Jäsenen otsikko kertoo hänen roolinsa ryhmässä tai hänen edustamansa organisaation. Valitse oma profiilikuvasi **Jäsenet**-välilehdellä ja valitse **Aseta otsikko** päivittääksesi oman otsikkosi. Ryhmän ylläpitäjät voivat valita yhden tai useamman jäsenen ja valita **Aseta otsikko** asettaakseen tai tyhjentääkseen otsikoita useille henkilöille kerralla.
 
 ![Aseta otsikko -ikkuna, jossa näkyy jäsenen rooliotsikko All Hands Sailing Clubissa](member_set_title_modal.png)
 
@@ -170,7 +172,7 @@ Voit myös hakea jäseniä sähköpostiosoitteen perusteella **Jäsenet**-välil
 
 Ryhmän ylläpitäjät voivat poistaa kenet tahansa ryhmästä. Moderaattorit, joilla on lupa kutsua jäseniä ja hyväksyä liittymispyyntöjä, voivat myös poistaa tavallisia jäseniä ja peruuttaa odottavia kutsuja, mutta vain ryhmän ylläpitäjät voivat poistaa ryhmän ylläpitäjiä tai moderaattoreita.
 
-Voit poistaa jäsenen avaamalla hänen nimensä vieressä olevan toimintovalikon ja valitsemalla **Poista ryhmästä**.
+Voit poistaa yhden tai useamman henkilön valitsemalla heidän profiilikuvansa **Jäsenet**-välilehdellä ja valitsemalla **Poista**. Pääryhmässä, jossa on alaryhmiä, voit myös valita hyväksyttyjä jäseniä ja valita **Lisää alaryhmään** lisätäksesi heidät alaryhmään yhdessä.
 
 Kun henkilö poistetaan ryhmästä:
 

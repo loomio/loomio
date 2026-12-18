@@ -1,9 +1,9 @@
 ---
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -11,15 +11,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: eec5e54aec00d6b4
-  removing-members: 4b45ba921390a81d
+  introduction: 56295329221e562f
+  removing-members: ed8ca3e74ac0ae34
   leaving-group: c29211ba7b300fc4
-  set-title: 29b1418a1aca2684
+  set-title: 786bb3281abc7619
   member-email-addresses: 656ec59383c0b084
   send-invitations-via-email: 434a53018bbf7718
   invite-many-at-once: 960e93aaef91c779
@@ -27,18 +27,18 @@ generated:
   share-a-link-to-your-group: c6100f354dd14714
   request-to-join-group: e0621486c255d23d
   review-membership-requests: 817d65c372a9c8eb
-  managing-invitations: 89e13a64767fd13b
-  invitation-notification-history: 8b7af93ea76ec60f
-  re-send-invitations: 1f6d2214d8d64203
-  cancelling-invitations: ca341efed1b907ae
+  managing-invitations: faaddb6038ed7832
+  invitation-notification-history: e5e81352d9b0032e
+  re-send-invitations: 534b8a68747a1a77
+  cancelling-invitations: 8399a82eafe87ee3
 title: 멤버
 title_source: 1044a4c056d0d685
 title_generated: f1098f2d21eb2220
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,11 +47,13 @@ translated:
 
 그룹 페이지의 **멤버** 탭에서 멤버 디렉터리를 보고 검색하며, 새 사람을 초대하고, 가입 요청을 검토하고, 멤버십을 관리할 수 있습니다.
 
-- **[역할 및 권한](/en/user_manual/groups/settings/permissions):** 멤버의 작업 메뉴에서 **관리자**, **모더레이터**, 또는 **멤버**를 지정하고 각 역할이 할 수 있는 작업을 비교해 보세요.
+- **[역할 및 권한](/en/user_manual/groups/settings/permissions):** **멤버** 탭에서 한 명 이상의 멤버를 선택하고 **역할**을 사용하여 **관리자**, **모더레이터**, 또는 **멤버**를 지정하고 각 역할이 할 수 있는 작업을 비교해 보세요.
 - **[대리 투표자](/en/user_manual/groups/delegated_voters):** 멤버를 대리인으로 지정하여 투표 대상으로 초대할 수 있도록 하세요.
 - **[가중 투표](/en/user_manual/polls/weighted_voting):** **투표 가중치 편집**을 사용하여 멤버의 기본 투표 가중치를 설정하세요.
 
-![All Hands Sailing Club 멤버 페이지의 멤버 작업 메뉴](member_management.png)
+**멤버** 탭에서 사람의 아바타를 선택하면 체크박스와 작업 도구 모음이 나타납니다. 한 사람에게 작업을 적용하거나, 여러 사람을 선택하거나, 현재 필터와 일치하는 모든 멤버로 전체 페이지 선택을 확장할 수 있습니다. 역할, 직함 및 대리인 변경 사항에는 확인 배너에 **실행 취소** 버튼이 포함됩니다.
+
+![All Hands Sailing Club 멤버 페이지의 멤버 선택 도구 모음](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,35 +122,35 @@ translated:
 
 ## 초대 관리
 
-**멤버** 탭에서 필터 메뉴를 열고 **초대**를 선택하면 대기 중인 초대를 볼 수 있습니다. 초대 옆의 작업 메뉴를 사용해 초대를 관리하세요.
+**멤버** 탭에서 필터 메뉴를 열고 **초대**를 선택하면 대기 중인 초대를 볼 수 있습니다. 아바타를 클릭해 하나 이상의 대기 중인 초대를 선택하고 작업 도구 모음에서 관리하세요.
 
-![전송 내역, 재전송, 취소 옵션이 표시된 대기 중인 초대 작업 메뉴](group_invite_actions.png)
+![다시 보내기, 역할, 직함, 기록, 제외 옵션이 표시된 대기 중인 초대 도구 모음](group_invite_actions.png)
 
-초대받은 사람이 수락하기 전에 그룹 관리자로 지정하거나 직함(예: "Race Officer")을 설정할 수도 있습니다.
+초대받은 사람이 수락하기 전에 역할을 지정하거나 직함(예: "Race Officer")을 설정할 수도 있습니다.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### 초대 전송 내역
 
-초대 이메일을 받지 못한 사람이 있으면 그룹 관리자가 전송 상태를 확인할 수 있습니다. **멤버** 탭에서 해당 이름 옆의 작업 메뉴를 열고 **초대 전송 내역**을 선택하면 초대가 발송된 시점과 기록된 전송 문제를 확인할 수 있습니다.
+초대 이메일을 받지 못한 사람이 있으면 그룹 관리자가 전송 상태를 확인할 수 있습니다. **멤버** 탭에서 해당 사람의 아바타를 선택하고 **기록**을 선택하면 초대가 발송된 시점과 기록된 전송 문제를 확인할 수 있습니다.
 
 <!-- translation-section: re-send-invitations -->
 
 ### 초대 재전송
 
-초대 이메일을 분실했거나 놓친 사람이 있으면 **멤버** 탭에서 해당 이름 옆의 작업 메뉴를 열고 **초대 재전송**을 선택하세요.
+초대 이메일을 분실했거나 놓친 사람이 있으면 **멤버** 탭에서 하나 이상의 대기 중인 초대를 선택하고 **다시 보내기**를 선택하세요.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### 초대 취소
 
-이메일 주소를 잘못 입력했거나 더 이상 초대하지 않으려면 **멤버** 탭에서 해당 초대 옆의 작업 메뉴를 열고 **초대 취소**를 선택하세요.
+이메일 주소를 잘못 입력했거나 더 이상 초대하지 않으려면 **멤버** 탭에서 하나 이상의 대기 중인 초대를 선택하고 **제외**를 선택하세요.
 
 <!-- translation-section: set-title -->
 
 ## 직함 설정
 
-멤버의 직함은 그룹 내 역할이나 대표하는 조직을 나타냅니다. 본인이나 그룹 관리자는 **멤버** 탭에서 본인의 이름 옆에 있는 작업 메뉴의 **직함 설정**을 선택해 직함을 설정하거나 변경할 수 있습니다.
+멤버의 직함은 그룹 내 역할이나 대표하는 조직을 나타냅니다. **멤버** 탭에서 자신의 아바타를 선택하고 **직함 설정**을 선택해 본인의 직함을 업데이트하세요. 그룹 관리자는 한 명 이상의 멤버를 선택하고 **직함 설정**을 선택해 여러 사람의 직함을 한 번에 설정하거나 지울 수 있습니다.
 
 ![All Hands Sailing Club에서 멤버의 역할 직함을 보여 주는 직함 설정 모달](member_set_title_modal.png)
 
@@ -170,7 +172,7 @@ translated:
 
 그룹 관리자는 그룹의 모든 사람을 제외할 수 있습니다. 멤버를 초대하고 가입 요청을 승인할 권한이 있는 모더레이터도 일반 멤버를 제외하고 대기 중인 초대를 취소할 수 있지만, 그룹 관리자나 모더레이터는 그룹 관리자만 제외할 수 있습니다.
 
-멤버를 제외하려면 해당 멤버의 이름 옆에 있는 작업 메뉴를 열고 **그룹에서 제외**를 선택하세요.
+한 명 이상의 사람을 제외하려면 **멤버** 탭에서 해당 사람들의 아바타를 선택하고 **제외**를 선택하세요. 하위 그룹이 있는 상위 그룹에서는 수락된 멤버를 선택하고 **하위 그룹에 추가**를 선택하여 함께 하위 그룹에 추가할 수도 있습니다.
 
 그룹에서 제외되면 다음과 같은 변화가 생깁니다.
 

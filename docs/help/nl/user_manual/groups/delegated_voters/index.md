@@ -1,14 +1,14 @@
 ---
 title: Afgevaardigden met stemrecht
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: 1c920265288f38f0
+  introduction: 11b9bce7db1b9a33
 title_source: 71bebf9802e7d67d
 title_generated: 4bd298187d3f924f
 ---
@@ -21,9 +21,9 @@ Gebruik afgevaardigden wanneer iedereen in een groep dezelfde discussieruimte mo
 
 Gebruik een besloten subgroep als die leden ook discussies, bestanden of een ledenlijst nodig hebben die andere leden niet mogen zien.
 
-Alleen een groepsadmin kan de status van afgevaardigde toekennen of intrekken. Open op het tabblad **Leden** van jouw groepspagina het actiemenu naast de naam van een persoon en selecteer **Maak gedelegeerde**. Selecteer **Afgevaardigde intrekken** in hetzelfde menu om de aanduiding te verwijderen.
+Alleen een groepsadmin kan de status van afgevaardigde toekennen of verwijderen. Selecteer op het tabblad **Leden** van jouw groepspagina een of meer leden door op hun avatars te klikken en kies vervolgens **Afgevaardigde maken** (of **Afgevaardigde verwijderen** om de aanduiding te verwijderen).
 
-![Actie Maak gedelegeerde in het menu van een lid](member_make_delegate.png)
+![Actie Afgevaardigde maken in de werkbalk voor ledenselectie](member_make_delegate.png)
 
 Om een peiling of voorstel aan te maken waarop alleen afgevaardigden kunnen stemmen, selecteer je **Alleen voor geselecteerde personen.** in de peilinginstellingen.
 

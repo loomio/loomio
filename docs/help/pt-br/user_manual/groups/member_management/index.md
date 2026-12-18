@@ -1,15 +1,15 @@
 ---
 title: Membros
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -17,15 +17,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 826564e7e2144d3b
-  removing-members: 75cfbc80a95e42f9
+  introduction: f30cd5a2a7f0b7c2
+  removing-members: 0b60311f0bec8143
   leaving-group: de4b01ba0b1df727
-  set-title: 5500cd1f8c17202e
+  set-title: a71fe9ca943b259e
   member-email-addresses: 9428295fb6e1655d
   send-invitations-via-email: c680d4fee5c2f4a3
   invite-many-at-once: 33e369f226b2ed2c
@@ -33,10 +33,10 @@ generated:
   share-a-link-to-your-group: cf3a597bc3f40439
   request-to-join-group: '0833b3a4acd03f79'
   review-membership-requests: 955138254b3b869b
-  managing-invitations: 303243453ae20f97
-  invitation-notification-history: 0c4702105c70e8b3
-  re-send-invitations: 581556761101c5de
-  cancelling-invitations: 7c22a5704501b115
+  managing-invitations: 6210361a75b16ca0
+  invitation-notification-history: 4ca736a6438be40d
+  re-send-invitations: 9b30b1c399d0affa
+  cancelling-invitations: 9d31ae22d6bf6e6b
 title_source: 1044a4c056d0d685
 title_generated: d5fe735083409d04
 needs_review:
@@ -49,11 +49,13 @@ needs_review:
 
 A aba **Membros** na página do seu grupo é onde você visualiza e busca no diretório de membros, convida novas pessoas, analisa pedidos de adesão e gerencia a participação.
 
-- **[Funções e permissões](/en/user_manual/groups/settings/permissions):** Atribua **Admin**, **Moderador** ou **Membro** no menu de ações de uma pessoa e compare o que cada função pode fazer.
+- **[Funções e permissões](/en/user_manual/groups/settings/permissions):** Selecione um ou mais membros na aba **Membros** e use **Função** para atribuir **Admin**, **Moderador** ou **Membro**, e compare o que cada função pode fazer.
 - **[Eleitores delegados](/en/user_manual/groups/delegated_voters):** Marque membros como delegados para que possam ser convidados como público votante.
 - **[Votação ponderada](/en/user_manual/polls/weighted_voting):** Use **Editar pesos de voto** para definir os pesos de voto padrão dos membros.
 
-![Menu de ações de um membro na página de membros do All Hands Sailing Club](member_management.png)
+Selecione o avatar de uma pessoa na aba **Membros** para exibir caixas de seleção e a barra de ferramentas de ações. Você pode agir sobre uma única pessoa, selecionar várias pessoas ou estender uma seleção de página inteira para todos os membros correspondentes nos filtros atuais. Alterações de função, cargo e delegado incluem um botão **Desfazer** no banner de confirmação.
+
+![Barra de ferramentas de seleção de membros na página de membros do All Hands Sailing Club](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -122,35 +124,35 @@ Para cada pedido, você pode:
 
 ## Gerenciar convites
 
-Abra o menu de filtros na aba **Membros** e selecione **Convites** para ver os convites pendentes. Use o menu de ações ao lado de um convite para gerenciá-lo.
+Abra o menu de filtros na aba **Membros** e selecione **Convites** para ver os convites pendentes. Selecione um ou mais convites pendentes clicando nos avatares para gerenciá-los na barra de ferramentas de ações.
 
-![Menu de ações de convite pendente mostrando histórico de entrega, reenvio e cancelamento](group_invite_actions.png)
+![Barra de ferramentas de convites pendentes mostrando as opções de reenviar, função, cargo, histórico e remover](group_invite_actions.png)
 
-Você também pode tornar uma pessoa convidada admin do grupo ou definir seu cargo (por exemplo, "Diretor de Regata") antes que ela aceite.
+Você também pode atribuir uma função ou definir um cargo (por exemplo, "Diretor de Regata") antes que a pessoa aceite.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Histórico de entrega de convites
 
-Se alguém não receber o email de convite, um admin do grupo pode verificar o status de entrega. Abra o menu de ações ao lado do nome da pessoa na aba **Membros** e selecione **Histórico de entrega de convites** para ver quando os convites foram enviados e quaisquer problemas de entrega registrados.
+Se alguém não receber o email de convite, um admin do grupo pode verificar o status de entrega. Selecione o avatar dessa pessoa na aba **Membros** e escolha **Histórico** para ver quando os convites foram enviados e quaisquer problemas de entrega registrados.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Reenviar convites
 
-Se alguém perdeu ou não viu o email de convite, abra o menu de ações ao lado do nome da pessoa na aba **Membros** e selecione **Re-enviar convite**.
+Se alguém perdeu ou não viu o email de convite, selecione um ou mais convites pendentes na aba **Membros** e escolha **Reenviar**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Cancelar convites
 
-Se você digitou o endereço de email errado ou não quer mais convidar alguém, abra o menu de ações ao lado do convite na aba **Membros** e selecione **Cancelar convite**.
+Se você digitou o endereço de email errado ou não quer mais convidar alguém, selecione um ou mais convites pendentes na aba **Membros** e escolha **Remover**.
 
 <!-- translation-section: set-title -->
 
 ## Configurar o título
 
-O cargo de um membro indica sua função no grupo ou a organização que ele representa. Você ou um admin do grupo pode definir ou alterar seu cargo selecionando **Configurar o título** no menu de ações ao lado do seu nome na aba **Membros**.
+O cargo de um membro indica sua função no grupo ou a organização que ele representa. Selecione seu avatar na aba **Membros** e escolha **Configurar o título** para atualizar seu próprio cargo. Os admins do grupo podem selecionar um ou mais membros e escolher **Configurar o título** para definir ou limpar cargos de várias pessoas ao mesmo tempo.
 
 ![Janela modal Configurar o título mostrando o cargo de um membro no All Hands Sailing Club](member_set_title_modal.png)
 
@@ -172,7 +174,7 @@ Você também pode buscar membros pelo endereço de email na aba **Membros** par
 
 Os admins do grupo podem remover qualquer pessoa do grupo. Moderadores com permissão para convidar membros e aprovar pedidos de entrada também podem remover membros comuns e cancelar convites pendentes, mas apenas admins do grupo podem remover admins do grupo ou moderadores.
 
-Para remover alguém, abra o menu de ações ao lado do nome da pessoa e selecione **Eliminar do grupo**.
+Para remover uma ou mais pessoas, selecione seus avatares na aba **Membros** e escolha **Remover**. Em um grupo principal com subgrupos, você também pode selecionar membros aceitos e escolher **Adicionar ao subgrupo** para adicioná-los juntos a um subgrupo.
 
 Quando uma pessoa é removida de um grupo:
 

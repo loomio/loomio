@@ -1,9 +1,9 @@
 ---
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -11,15 +11,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 5000a56752856b54
-  removing-members: 5b854aefbbfc7959
+  introduction: 7fe61302bc3affe0
+  removing-members: bb3710823d06d3f1
   leaving-group: b854123555e2fe0d
-  set-title: 63d7d034388003cb
+  set-title: 7208051bb3555498
   member-email-addresses: be1f80500ee575f6
   send-invitations-via-email: e2d2e068a04adc69
   invite-many-at-once: 6763b55933bcf577
@@ -27,18 +27,18 @@ generated:
   share-a-link-to-your-group: 823d7c881f7b8ebd
   request-to-join-group: 952c8873dddc1791
   review-membership-requests: 46931a6b870c5899
-  managing-invitations: 06eaaab81a592313
-  invitation-notification-history: 5ea3e8c8e0f12e15
-  re-send-invitations: 5d512ef7a2a5206c
-  cancelling-invitations: 00b3fca4d3e8cd5c
+  managing-invitations: 6de214b150832eb3
+  invitation-notification-history: 06d94c284f989688
+  re-send-invitations: 0552bc93fc382609
+  cancelling-invitations: 04c9715652337f84
 title: Członkowie
 title_source: 1044a4c056d0d685
 title_generated: 4d411956bd040859
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,11 +47,13 @@ translated:
 
 Na karcie **Członkowie** na stronie grupy możesz przeglądać i przeszukiwać listę członków, zapraszać nowe osoby, rozpatrywać prośby o dołączenie oraz zarządzać członkostwem.
 
-- **[Role i uprawnienia](/en/user_manual/groups/settings/permissions):** Przypisz rolę **Administrator**, **Moderator** lub **Członek** z menu działań danej osoby i porównaj uprawnienia każdej roli.
+- **[Role i uprawnienia](/en/user_manual/groups/settings/permissions):** Zaznacz jednego lub więcej członków na karcie **Członkowie** i użyj opcji **Rola**, aby przypisać rolę **Administrator**, **Moderator** lub **Członek**, oraz porównaj uprawnienia każdej roli.
 - **[Delegowani głosujący](/en/user_manual/groups/delegated_voters):** Oznacz członków jako delegatów, aby móc zapraszać ich jako grupę głosujących.
 - **[Głosowanie ważone](/en/user_manual/polls/weighted_voting):** Użyj opcji **Edytuj wagi głosów**, aby ustawić domyślne wagi głosów dla członków.
 
-![Menu działań członka na stronie członków All Hands Sailing Club](member_management.png)
+Wybierz awatar danej osoby na karcie **Członkowie**, aby wyświetlić pola wyboru i pasek narzędzi działań. Możesz wykonać działanie dla jednej osoby, zaznaczyć kilka osób lub rozszerzyć zaznaczenie całej strony na wszystkich pasujących członków według bieżących filtrów. Zmiany roli, tytułu i statusu delegata zawierają przycisk **Cofnij** na banerze potwierdzenia.
+
+![Pasek narzędzi wyboru członków na stronie członków All Hands Sailing Club](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,35 +122,35 @@ Dla każdej prośby możesz wybrać:
 
 ## Zarządzanie zaproszeniami
 
-Otwórz menu filtrów na karcie **Członkowie** i wybierz **Zaproszenia**, aby zobaczyć oczekujące zaproszenia. Użyj menu działań obok zaproszenia, aby nim zarządzać.
+Otwórz menu filtrów na karcie **Członkowie** i wybierz **Zaproszenia**, aby zobaczyć oczekujące zaproszenia. Zaznacz jedno lub więcej oczekujących zaproszeń, klikając ich awatary, aby zarządzać nimi z paska narzędzi działań.
 
-![Menu działań oczekującego zaproszenia z opcjami historii doręczania, ponownego wysłania i anulowania](group_invite_actions.png)
+![Pasek narzędzi oczekujących zaproszeń z opcjami ponownego wysłania, roli, tytułu, historii i usunięcia](group_invite_actions.png)
 
-Możesz także nadać zaproszonej osobie rolę administratora grupy lub ustawić jej tytuł (na przykład „Sędzia regatowy”), zanim przyjmie zaproszenie.
+Możesz także przypisać rolę lub ustawić tytuł (na przykład „Sędzia regatowy”), zanim dana osoba przyjmie zaproszenie.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Historia doręczania zaproszeń
 
-Jeśli ktoś nie otrzymał wiadomości e-mail z zaproszeniem, administrator grupy może sprawdzić status doręczenia. Otwórz menu działań obok imienia i nazwiska tej osoby na karcie **Członkowie** i wybierz **Historia doręczania zaproszeń**, aby zobaczyć, kiedy wysłano zaproszenia oraz ewentualne zarejestrowane problemy z doręczeniem.
+Jeśli ktoś nie otrzymał wiadomości e-mail z zaproszeniem, administrator grupy może sprawdzić status doręczenia. Zaznacz awatar tej osoby na karcie **Członkowie** i wybierz **Historia**, aby zobaczyć, kiedy wysłano zaproszenia oraz ewentualne zarejestrowane problemy z doręczeniem.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Ponowne wysyłanie zaproszeń
 
-Jeśli ktoś zgubił lub przeoczył wiadomość e-mail z zaproszeniem, otwórz menu działań obok jego imienia i nazwiska na karcie **Członkowie** i wybierz **Wyślij zaproszenie ponownie**.
+Jeśli ktoś zgubił lub przeoczył wiadomość e-mail z zaproszeniem, zaznacz jedno lub więcej oczekujących zaproszeń na karcie **Członkowie** i wybierz **Wyślij ponownie**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Anulowanie zaproszeń
 
-Jeśli podany adres e-mail jest błędny lub nie chcesz już kogoś zapraszać, otwórz menu działań obok jego zaproszenia na karcie **Członkowie** i wybierz **Anuluj zaproszenie**.
+Jeśli podany adres e-mail jest błędny lub nie chcesz już kogoś zapraszać, zaznacz jedno lub więcej oczekujących zaproszeń na karcie **Członkowie** i wybierz **Usuń**.
 
 <!-- translation-section: set-title -->
 
 ## Nadaj tytuł
 
-Tytuł członka wskazuje jego rolę w grupie lub organizację, którą reprezentuje. Ty lub administrator grupy możecie nadać lub zmienić twój tytuł, wybierając **Nadaj tytuł** z menu działań obok twojego imienia i nazwiska na karcie **Członkowie**.
+Tytuł członka wskazuje jego rolę w grupie lub organizację, którą reprezentuje. Zaznacz swój awatar na karcie **Członkowie** i wybierz **Nadaj tytuł**, aby zaktualizować własny tytuł. Administratorzy grupy mogą zaznaczyć jednego lub więcej członków i wybrać **Nadaj tytuł**, aby ustawić lub usunąć tytuły dla wielu osób jednocześnie.
 
 ![Okno Nadaj tytuł pokazujące tytuł roli członka w All Hands Sailing Club](member_set_title_modal.png)
 
@@ -170,7 +172,7 @@ Możesz też wyszukiwać członków według adresu e-mail na karcie **Członkowi
 
 Administratorzy grupy mogą usunąć z grupy każdego. Moderatorzy z uprawnieniem do zapraszania członków i zatwierdzania próśb o dołączenie mogą również usuwać zwykłych członków i anulować oczekujące zaproszenia, ale tylko administratorzy grupy mogą usuwać administratorów grupy lub moderatorów.
 
-Aby usunąć kogoś z grupy, otwórz menu działań obok imienia i nazwiska tej osoby i wybierz **Usuń z grupy**.
+Aby usunąć jedną lub więcej osób, zaznacz ich awatary na karcie **Członkowie** i wybierz **Usuń**. W grupie nadrzędnej z podgrupami możesz także zaznaczyć zaakceptowanych członków i wybrać **Dodaj do podgrupy**, aby dodać ich razem do podgrupy.
 
 Po usunięciu z grupy:
 

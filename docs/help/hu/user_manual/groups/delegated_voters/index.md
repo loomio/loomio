@@ -1,14 +1,14 @@
 ---
 title: Szavazati joggal rendelkező küldöttek
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: 661d5f89d44d1c7e
+  introduction: 5a4ef6acc4d7245e
 title_source: 71bebf9802e7d67d
 title_generated: 4910d028d8ce6748
 ---
@@ -21,9 +21,9 @@ Használj küldötteket, ha a csoport minden tagjának közös térre van szüks
 
 Használj inkább privát alcsoportot, ha ezeknek a tagoknak olyan beszélgetésekre, fájlokra vagy taglistára is szükségük van, amelyeket a többi tag nem láthat.
 
-Csak csoportadmin adhat vagy vonhat vissza küldötti státuszt. A csoportod oldalának **Tagok** lapján nyisd meg az adott személy neve melletti műveleti menüt, és válaszd ki a **Legyen küldött** műveletet. A kijelölés visszavonásához válaszd ki ugyanebben a menüben a **Meghatalmazott visszavonása** műveletet.
+Csak csoportadmin adhat vagy vonhat vissza küldötti státuszt. A csoportod oldalának **Tagok** lapján jelölj ki egy vagy több tagot az avatarjukra kattintva, majd válaszd a **Legyen küldött** lehetőséget (vagy a **Küldött eltávolítása** lehetőséget a kijelölés visszavonásához).
 
-![Legyen küldött művelet egy tag menüjében](member_make_delegate.png)
+![Legyen küldött művelet a tagkijelölő eszköztáron](member_make_delegate.png)
 
 Ha olyan szavazást vagy javaslatot szeretnél létrehozni, amelyben csak küldöttek szavazhatnak, válaszd ki a **Csak kiválasztott személyek** beállítást a szavazás beállításai között.
 

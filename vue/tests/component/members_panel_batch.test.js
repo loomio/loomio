@@ -306,6 +306,45 @@ describe('GroupMembersPanel batch actions', () => {
     await wrapper.find('.members-panel__prepend').trigger('click');
     expect(wrapper.find('.member-batch-bar__set-name').exists()).toBe(true);
   });
+
+  it('shows direct Make/Remove delegate buttons for homogeneous selections and a Delegate menu for mixed selections', async () => {
+    const group = makeGroup();
+    const regular = makeMembership(group, { id: 101, delegate: false });
+    const delegate = makeMembership(group, { id: 102, delegate: true });
+    mocks.group = group;
+    mocks.membershipsById = { 101: regular, 102: delegate };
+    mocks.pageIds = [101, 102];
+    mocks.total = 2;
+
+    wrapper = mount(GroupMembersPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    const prepends = wrapper.findAll('.members-panel__prepend');
+    await prepends[0].trigger('click');
+    expect(wrapper.find('.member-batch-bar__make-delegate').exists()).toBe(true);
+    expect(wrapper.find('.member-batch-bar__remove-delegate').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__delegate').exists()).toBe(false);
+
+    // Selecting both regular and delegate switches to the Delegate dropdown
+    await prepends[1].trigger('click');
+    expect(wrapper.find('.member-batch-bar__delegate').exists()).toBe(true);
+    expect(wrapper.find('.member-batch-bar__make-delegate').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__remove-delegate').exists()).toBe(false);
+
+    // Deselecting regular leaves only delegate -> direct Remove delegate button
+    await prepends[0].trigger('click');
+    expect(wrapper.find('.member-batch-bar__remove-delegate').exists()).toBe(true);
+    expect(wrapper.find('.member-batch-bar__make-delegate').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__delegate').exists()).toBe(false);
+
+    await wrapper.find('.member-batch-bar__remove-delegate').trigger('click');
+    expect(mocks.setDelegateBatch).toHaveBeenCalledWith(
+      { membership_ids: [102], delegate: false },
+      expect.objectContaining({ onComplete: expect.any(Function) })
+    );
+  });
 });
 
 describe('BatchMemberSubgroupForm', () => {

@@ -9,7 +9,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -23,7 +23,7 @@ generated:
   engage-people-while-a-poll-is-running: d2fcefd04d91fa54
   add-voters-to-the-poll: 11778329ea91dcb4
   remove-people-from-the-poll: 39426ed3d8061fe8
-  remind-people-to-vote: 68c7fee134cc71da
+  remind-people-to-vote: 9ff79b4a106a7929
   view-notification-history: ad5abafcc8a4abb3
   close-early: b8868fa95c895cde
   reopen: 7f21b0023d2b675c
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: ff465627000824fa
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -129,6 +129,8 @@ Det går inte att ta bort personer från en anonym omröstning. I omröstningar 
 ### Påminn personer om att rösta
 
 Välj **Påminn** i omröstningen, välj mottagare (till exempel **De som inte har röstat**), lägg till ett meddelande och välj **Påminn** för att skicka det.
+
+För att påminna väljare i flera öppna omröstningar samtidigt, öppna fliken **Omröstningar**, välj omröstningsikonerna för de omröstningar du vill inkludera och välj **Påminn**. Du kan påminna personer som inte har röstat eller alla som har bjudits in att rösta; om någon vald omröstning är anonym kan påminnelser endast skickas till alla som har bjudits in att rösta.
 
 ![En påminnelse till personer som inte har röstat, med ett meddelande om sista tidpunkten för beslutet](proposal_remind.png)
 

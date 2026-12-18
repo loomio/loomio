@@ -1,10 +1,10 @@
 ---
 title: Kiezers beheren
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: 79cb8744c9c90d7f
   add-voters-to-the-poll: 55ea7ec94313fe9e
   remove-people-from-the-poll: c5695e85a4ec593e
-  remind-people-to-vote: 0c2c56f19af0a156
+  remind-people-to-vote: 0462064a19968ed5
   view-notification-history: 13ef5bd23be750f7
   close-early: 9249378d3d2944a9
   reopen: 3e422f4bef4daa9b
@@ -129,6 +129,8 @@ Mensen kunnen niet uit een anonieme peiling worden verwijderd. Bij peilingen met
 ### Herinner mensen eraan om te stemmen
 
 Selecteer **Herinneren** bij de peiling, kies de ontvangers (zoals **Mensen die nog niet gestemd hebben**), voeg een bericht toe en selecteer **Herinneren** om het te versturen.
+
+Om kiezers in meerdere open peilingen tegelijk te herinneren, open je het tabblad **Peilingen**, selecteer je de peilingpictogrammen voor de peilingen die je wilt opnemen en kies je **Herinneren**. Je kunt mensen herinneren die nog niet gestemd hebben of iedereen die is uitgenodigd om te stemmen; als een geselecteerde peiling anoniem is, kunnen herinneringen alleen worden verstuurd naar iedereen die is uitgenodigd om te stemmen.
 
 ![Een herinnering aan mensen die nog niet gestemd hebben, met een bericht over de uiterste datum voor het besluit](proposal_remind.png)
 

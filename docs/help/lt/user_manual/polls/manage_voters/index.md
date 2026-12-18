@@ -9,7 +9,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -23,7 +23,7 @@ generated:
   engage-people-while-a-poll-is-running: '09e85d2bec7f584e'
   add-voters-to-the-poll: 83e1d049f20e090e
   remove-people-from-the-poll: 2be821aa1491c3dc
-  remind-people-to-vote: e841f9f53050c9f3
+  remind-people-to-vote: 3c7b386e8f153e5c
   view-notification-history: 59632041fb3c00a4
   close-early: 6b41475db3872327
   reopen: bc43474b31cf3b58
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: 74d18285729b2a27
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -128,7 +128,9 @@ Pasirink šiukšliadėžės mygtuką šalia žmogaus ir patvirtink **Pašalinti 
 
 ### Primink žmonėms balsuoti
 
-Apklausoje pasirink **Priminti**, pasirink gavėjus (pavyzdžiui, **Žmonės, kurie nebalsavo**), pridėk žinutę ir pasirink **Priminti**, kad išsiųstum.
+Apklausoje pasirink **Priminti**, pasirink gavėjus (pavyzdžiui, **Nebalsavę žmonės**), pridėk žinutę ir pasirink **Priminti**, kad išsiųstum.
+
+Jei nori priminti balsuotojams keliose atvirose apklausose vienu metu, atidaryk skirtuką **Apklausos**, pasirink norimų įtraukti apklausų piktogramas ir pasirink **Priminti**. Gali priminti nebalsavusiems žmonėms arba visiems pakviestiems balsuoti; jei bent viena pasirinkta apklausa yra anoniminė, priminimus galima siųsti tik visiems pakviestiems balsuoti.
 
 ![Priminimas, adresuotas nebalsavusiems žmonėms, su žinute apie sprendimo terminą](proposal_remind.png)
 

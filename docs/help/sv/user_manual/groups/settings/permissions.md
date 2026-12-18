@@ -6,7 +6,7 @@ sections:
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
   group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  changing-roles: a1fff77354081569
 generated:
   introduction: 5e41f2b36177f6aa
   group-admin: be15adca42f882d4
@@ -14,15 +14,15 @@ generated:
   member: 692c82d99d549fdf
   comparing-roles: b4bd81c47158ebc4
   group-permissions: 743f00812ef534b6
-  changing-roles: c07a4f732132232b
+  changing-roles: 88ad4fc68032a571
 title: Roller och behörigheter
 title_source: 17060310ffb1e91b
 title_generated: 6d88ebfe8ee0551a
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -98,6 +98,6 @@ Inställningen **Administratörer kan redigera medlemmars kommentarer** låter a
 
 ## Ändra en medlems roll
 
-För att ändra någons roll öppnar du fliken **Medlemmar** på gruppsidan, öppnar åtgärdsmenyn bredvid personens namn och väljer **Admin**, **Moderator** eller **Medlem** under **Roll**.
+För att ändra någons roll öppnar du fliken **Medlemmar** på gruppsidan, markerar en eller flera medlemmar genom att klicka på deras avatarer och väljer **Roll → Admin**, **Moderator** eller **Medlem**. En grupp måste ha kvar minst en admin.
 
-Admins och moderatorer kan också öppna sin egen åtgärdsmeny för att gå ner till en lägre roll. I en undergrupp som inte är hemlig kan en admin i huvudgruppen som går med i undergruppen öppna sin egen åtgärdsmeny och välja **Admin** för att bli admin i undergruppen.
+Admins och moderatorer kan också markera sin egen avatar och öppna **Roll** för att gå ner till en lägre roll. I en undergrupp som inte är hemlig kan en admin i huvudgruppen som går med i undergruppen markera sin egen avatar och välja **Roll → Admin** för att bli admin i undergruppen.

@@ -9,7 +9,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -23,7 +23,7 @@ generated:
   engage-people-while-a-poll-is-running: 066415dc7cefad25
   add-voters-to-the-poll: 0be6f3c6ea3cb11e
   remove-people-from-the-poll: 591429c489188a54
-  remind-people-to-vote: 9f97062d96991a13
+  remind-people-to-vote: 8b3b184430c6065e
   view-notification-history: e0caef092a4e67b1
   close-early: 48fd2b00feb8460c
   reopen: 152840fdafed2f56
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: 0da1f75542a5bda4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -129,6 +129,8 @@ Anonüümsest hääletusest ei saa inimesi eemaldada. [Hääle kaaluga](/en/user
 ### Tuleta inimestele hääletamist meelde
 
 Vali hääletusel **Tuleta meelde**, vali saajad (näiteks **Inimesed, kes pole hääletanud**), lisa sõnum ja vali saatmiseks **Tuleta meelde**.
+
+Et tuletada hääletajatele meelde mitut avatud hääletust korraga, ava vahekaart **Hääletused**, vali hääletuste ikoonid nende hääletuste juures, mida soovid kaasata, ja vali **Tuleta meelde**. Saad meelde tuletada inimestele, kes ei ole hääletanud, või kõigile hääletama kutsututele; kui mõni valitud hääletus on anonüümne, saab meeldetuletusi saata ainult kõigile hääletama kutsututele.
 
 ![Meeldetuletus inimestele, kes ei ole hääletanud, koos sõnumiga otsuse tähtaja kohta](proposal_remind.png)
 

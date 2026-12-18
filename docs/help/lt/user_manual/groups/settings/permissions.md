@@ -6,7 +6,7 @@ sections:
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
   group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  changing-roles: a1fff77354081569
 generated:
   introduction: e7d94076a4420fd0
   group-admin: 75eadd355529f705
@@ -14,15 +14,15 @@ generated:
   member: 80aa387b6293983e
   comparing-roles: 7e7c8485e52cb262
   group-permissions: bf4d6a9cb0b964d6
-  changing-roles: f3bb7c76d0d65796
+  changing-roles: f1c88b8f796e5160
 title: Vaidmenys ir leidimai
 title_source: 17060310ffb1e91b
 title_generated: 72130f6079099614
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -98,6 +98,6 @@ Nustatymas **Administratoriai gali redaguoti narių komentarus** leidžia admini
 
 ## Nario vaidmens keitimas
 
-Norint pakeisti kieno nors vaidmenį, grupės puslapyje atidaryk skirtuką **Nariai**, atidaryk veiksmų meniu šalia jo vardo ir skiltyje **Vaidmuo** pasirink **Administratorius**, **Moderatorius** arba **Narys**.
+Norint pakeisti kieno nors vaidmenį, grupės puslapyje atidaryk skirtuką **Nariai**, spustelėk vieno ar kelių narių avatarus, kad juos pažymėtum, ir pasirink **Vaidmuo → Administratorius**, **Moderatorius** arba **Narys**. Grupėje turi likti bent vienas administratorius.
 
-Administratoriai ir moderatoriai taip pat gali atidaryti savo veiksmų meniu ir pereiti į žemesnį vaidmenį. Neslaptame pogrupyje pagrindinės grupės administratorius, prisijungęs prie pogrupio, gali atidaryti savo veiksmų meniu ir pasirinkti **Administratorius**, kad taptų pogrupio administratoriumi.
+Administratoriai ir moderatoriai taip pat gali pažymėti savo avatarą ir atidaryti **Vaidmuo**, kad pereitų į žemesnį vaidmenį. Neslaptame pogrupyje pagrindinės grupės administratorius, prisijungęs prie pogrupio, gali pažymėti savo avatarą ir pasirinkti **Vaidmuo → Administratorius**, kad taptų pogrupio administratoriumi.

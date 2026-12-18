@@ -91,7 +91,7 @@ function submit() {
 </script>
 
 <template lang="pug">
-v-card.batch-move-form(:title="t('batch_topics.move_title', { count: selection.count })")
+v-card.batch-move-form(:title="selection.count === 1 ? t('move_discussion_form.move_thread_title') : t('batch_topics.move_title', { count: selection.count })")
   template(v-slot:append)
     dismiss-modal-button(:close="close")
   v-card-text
