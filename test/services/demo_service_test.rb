@@ -262,6 +262,7 @@ class DemoServiceTest < ActiveSupport::TestCase
     assert_equal "All Hands Sailing Club", member_orgs.name
     stv_poll = member_orgs.polls.find_by!(poll_type: "stv")
     assert_equal 50, stv_poll.quorum_pct
+    assert_operator member_orgs.comments.count, :>=, 6, "expected nested discussion comments in member-orgs demo"
     mention_comment = member_orgs.comments.find { |c| c.body.include?('data-mention-id="liam_allhands"') }
     assert mention_comment.present?, "expected HTML mention span in member-orgs demo"
     assert_equal "html", mention_comment.body_format
@@ -274,12 +275,41 @@ class DemoServiceTest < ActiveSupport::TestCase
     union_stv = unions.polls.find_by!(poll_type: "stv")
     assert_equal 50, union_stv.quorum_pct
     assert unions.polls.exists?(poll_type: "ranked_choice")
+    assert unions.comments.any? { |c| c.body.include?('data-mention-id="devon_ntu"') && c.body.include?("@Devon Okafor") }
+    assert unions.comments.none? { |c| Nokogiri::HTML5.fragment(c.body).text.include?("_ntu") }
 
     parties = DemoService.take_demo(actor, template_key: "parties")
     assert_equal "Open Loop Party", parties.name
     assert parties.polls.exists?(poll_type: "ranked_choice")
     assert parties.polls.exists?(poll_type: "meeting")
     assert parties.polls.exists?(quorum_pct: 51)
+    assert_operator parties.comments.count, :>=, 5
+
+    raw_handle = /@[a-z0-9]+_(?:allhands|celt|kestrel|glenwood|ntu|olp)\b/i
+    [housing, boards, member_orgs, unions, parties].each do |demo|
+      demo.discussions.each { |d| refute_match raw_handle, Nokogiri::HTML5.fragment(d.description.to_s).text }
+      demo.comments.each { |c| refute_match raw_handle, Nokogiri::HTML5.fragment(c.body.to_s).text }
+    end
+  end
+
+  test "demo provisioning updates stale persona names and avatars for existing example users" do
+    stale = User.create!(
+      name: "Old Name",
+      username: "devon_kestrel",
+      email: "devon@kestrel.example",
+      email_verified: true
+    )
+    stale.uploaded_avatar.attach(
+      io: StringIO.new(Rails.root.join("config/demo_groups/assets/all-hands-avatar-jo.png").binread),
+      filename: "avatar-03.jpg"
+    )
+    stale.update!(avatar_kind: "uploaded")
+
+    DemoService.refill_queue("cooperatives")
+    stale.reload
+
+    assert_equal "Devon Okafor", stale.name
+    assert_equal "all-hands-avatar-devon.png", stale.uploaded_avatar.filename.to_s
   end
 
   test "public showcase groups refresh atomically at stable handles" do

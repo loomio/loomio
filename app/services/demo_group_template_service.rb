@@ -2,7 +2,7 @@ class DemoGroupTemplateService
   require "digest"
   TEMPLATE_KEY_PATTERN = /\A[a-z0-9_-]+\z/
   TEMPLATE_ROOT = Rails.root.join("config", "demo_groups")
-  RENDER_VERSION = "html-mentions-v1"
+  RENDER_VERSION = "html-mentions-v2"
   POLL_CONFIGURATION_KEYS = %w[
     agree_target
     anonymous
@@ -185,8 +185,12 @@ class DemoGroupTemplateService
     group.add_admin!(recipient) if recipient
     create_tags!(group, template.fetch("tags", []))
 
-    discussions = create_discussions!(template.fetch("discussions"), group, people)
-    comments = template.fetch("comments", [])
+    discussion_definitions = template.fetch("discussions")
+    discussions = create_discussions!(discussion_definitions, group, people)
+    nested_comments = discussion_definitions.flat_map do |definition|
+      Array(definition["comments"]).map { |comment| comment.merge("discussion" => definition.fetch("key")) }
+    end
+    comments = nested_comments + template.fetch("comments", [])
     comments_by_key = {}
     create_comments!(comments.reject { |definition| definition["deferred"] }, discussions, people, comments_by_key)
     polls = create_polls!(template.fetch("polls"), group, people, discussions)
@@ -227,15 +231,18 @@ class DemoGroupTemplateService
         new_person.detected_locale = "en"
         new_person.experiences = { hideOnboarding: true }
       end
+      if person.email.end_with?(".example") && person.name != attributes.fetch("name")
+        person.update!(name: attributes.fetch("name"))
+      end
       attach_person_avatar!(person, attributes["avatar"]) if attributes["avatar"].present?
       [ attributes.fetch("key"), person ]
     end
   end
 
   def attach_person_avatar!(person, relative_path)
-    return if person.uploaded_avatar.attached?
-
     path = template_asset_path(relative_path)
+    return if person.uploaded_avatar.attached? && person.uploaded_avatar.filename.to_s == path.basename.to_s
+
     person.uploaded_avatar.attach(io: StringIO.new(path.binread), filename: path.basename.to_s)
     person.update!(avatar_kind: "uploaded")
   end
