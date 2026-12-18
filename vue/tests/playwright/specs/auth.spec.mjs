@@ -131,7 +131,7 @@ test.describe('without passkey support, a code sign-in offers a password', () =>
     await page.locator('.credential-prompt__dismiss').click();
     await expect(credentialPrompt(page)).toHaveCount(0);
     await page.reload();
-    await expect(page.locator('.dashboard-page')).toBeVisible();
+    await expect(page.locator('.home-page')).toBeVisible();
     await expect(credentialPrompt(page)).toHaveCount(0);
   });
 });
@@ -140,10 +140,10 @@ test.describe('completing an account', () => {
   test('a returning user without a recorded legal acceptance signs straight in', async ({ page }) => {
     await page.goto('/dev/setup_returning_user_without_legal_acceptance');
     await signInViaPassword(page, 'returning-no-terms@example.com', easyPassword);
-    await expect(page.locator('.dashboard-page')).toBeVisible();
+    await expect(page.locator('.home-page')).toBeVisible();
     await expect(accountCompletion(page)).toHaveCount(0);
     await page.reload();
-    await expect(page.locator('.dashboard-page')).toBeVisible();
+    await expect(page.locator('.home-page')).toBeVisible();
     await expect(accountCompletion(page)).toHaveCount(0);
   });
 
@@ -160,7 +160,7 @@ test.describe('completing an account', () => {
       await page.locator('.account-completion__submit').click();
       await expect(accountCompletion(page)).toHaveCount(0);
       await page.reload();
-      await expect(page.locator('.dashboard-page')).toBeVisible();
+      await expect(page.locator('.home-page')).toBeVisible();
       await expect(accountCompletion(page)).toHaveCount(0);
       await page.goto('/profile');
       await expect(page.locator('.profile-page__name-input input')).toHaveValue('Returning Person');

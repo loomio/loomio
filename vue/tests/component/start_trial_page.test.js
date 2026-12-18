@@ -102,7 +102,7 @@ describe('trial signup request failures', () => {
     await submit();
 
     expect(wrapper.find('.trial-started__sign-in').attributes('href')).toBe(
-      '/dashboard?user_email=rguthrie%2Bloomio%40gmail.com&auth_form=emailCode'
+      '/groups?user_email=rguthrie%2Bloomio%40gmail.com&auth_form=emailCode'
     );
   });
 

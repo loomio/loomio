@@ -10,7 +10,7 @@ async function change(page, path) {
 
 async function openPollsToVoteOn(page) {
   await page.goto('/dev/setup_group_with_authored_stv_poll');
-  await page.goto('/dashboard/polls_to_vote_on');
+  await page.goto('/groups/polls_to_vote_on');
   await expect(pollsToVoteOn(page)).toContainText('Working group election');
 }
 
@@ -44,7 +44,7 @@ test('leaving a group clears an authored poll needing a vote', async ({ page, fl
   await expect(flash).toContainText('You have left this group');
   await expect(page.locator('.dashboard-page')).toBeVisible();
   await expect(page.locator('.dashboard-page .poll-common-preview')).toHaveCount(0);
-  await page.goto('/dashboard/polls_to_vote_on');
+  await page.goto('/groups/polls_to_vote_on');
   await expect(pollsToVoteOn(page)).toContainText(noPolls);
 });
 
@@ -69,7 +69,7 @@ test('leaving in another tab clears the dashboard without navigating', async ({ 
   await otherTab.close();
   await expect(pollsToVoteOn(page)).toContainText(noPolls);
   await expect(pollsToVoteOn(page).locator('.poll-common-preview')).toHaveCount(0);
-  await expect(page).toHaveURL(/\/dashboard\/polls_to_vote_on/);
+  await expect(page).toHaveURL(/\/groups\/polls_to_vote_on/);
 });
 
 test('rejoining restores the poll to vote on in the open page', async ({ page }) => {
@@ -78,5 +78,5 @@ test('rejoining restores the poll to vote on in the open page', async ({ page })
   await expect(pollsToVoteOn(page)).toContainText(noPolls);
   await change(page, '/dev/restore_authored_poll_membership');
   await expect(pollsToVoteOn(page).locator('.poll-common-preview')).toContainText('Working group election');
-  await expect(page).toHaveURL(/\/dashboard\/polls_to_vote_on/);
+  await expect(page).toHaveURL(/\/groups\/polls_to_vote_on/);
 });

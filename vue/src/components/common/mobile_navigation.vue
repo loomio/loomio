@@ -52,7 +52,7 @@ const visible = computed(() => display.smAndDown.value && signedIn.value);
 const keyboardOpen = computed(() => viewportKeyboard.value || editableFocused.value);
 const activeItem = computed(() => {
   if (route.path === '/notifications') return 'notifications';
-  if (route.path.startsWith('/dashboard')) return 'dashboard';
+  if (route.path === '/groups' || route.path.startsWith('/groups/')) return 'dashboard';
   return undefined;
 });
 
@@ -138,7 +138,7 @@ v-bottom-navigation.mobile-navigation.lmo-no-print(
   v-btn.mobile-navigation__sidebar(value="sidebar" :active="sidebarOpen" @click.stop.prevent="EventBus.$emit('toggleSidebar')" :aria-expanded="sidebarOpen" :aria-label="t(sidebarOpen ? 'navbar.close_sidebar' : 'navbar.open_sidebar')")
     common-icon(name="mdi-menu")
 
-  v-btn.mobile-navigation__dashboard(value="dashboard" to="/dashboard" :aria-label="t('dashboard_page.dashboard')")
+  v-btn.mobile-navigation__dashboard(value="dashboard" to="/groups" :aria-label="t('dashboard_page.dashboard')")
     common-icon(name="mdi-view-dashboard-outline")
 
   v-btn.mobile-navigation__notifications(value="notifications" to="/notifications" :aria-label="t('notifications.header')")

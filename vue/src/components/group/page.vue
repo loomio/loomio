@@ -11,7 +11,7 @@ import ScrollService from '@/shared/services/scroll_service';
 import { headingSelectorFromHash } from '@/shared/helpers/internal_spa_route.mjs';
 import GroupCards from '@/components/group/cards.vue';
 import GroupOnboardingPrompt from '@/components/group/onboarding_prompt.vue';
-import GroupsFilterMenu from '@/components/dashboard/groups_filter_menu.vue';
+import GroupsFilterMenu from '@/components/common/groups_filter_menu.vue';
 
 const route = useRoute();
 const group = ref(null);

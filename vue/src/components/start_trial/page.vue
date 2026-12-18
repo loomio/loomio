@@ -32,7 +32,7 @@ const signInHref = computed(() => {
     user_email: userEmail.value || '',
     auth_form: 'emailCode'
   });
-  return `/dashboard?${params.toString()}`;
+  return `/groups?${params.toString()}`;
 });
 
 const validate = (field) => {

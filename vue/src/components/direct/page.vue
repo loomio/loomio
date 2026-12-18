@@ -2,7 +2,7 @@
 import { onMounted } from 'vue';
 import { useI18n } from 'vue-i18n';
 import EventBus from '@/shared/services/event_bus';
-import GroupsFilterMenu from '@/components/dashboard/groups_filter_menu.vue';
+import GroupsFilterMenu from '@/components/common/groups_filter_menu.vue';
 import DirectCards from '@/components/direct/cards.vue';
 
 const { t } = useI18n();

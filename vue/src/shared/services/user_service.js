@@ -58,7 +58,7 @@ export default new class UserService {
                   submit: 'deactivation_modal.submit_deactivate'
                 },
                 submit:() => Records.remote.post('/profile/deactivate'),
-                successCallback: () => hardReload("/dashboard")
+                successCallback: () => hardReload("/groups")
               }
             }
           }
@@ -89,7 +89,7 @@ export default new class UserService {
                   submit: 'deactivation_modal.submit_delete'
                 },
                 submit() { return Records.users.destroy(); },
-                successCallback: () => hardReload("/dashboard")
+                successCallback: () => hardReload("/groups")
               }
             }
           }

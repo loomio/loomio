@@ -16,9 +16,12 @@ import ListPagination from '@/components/common/list_pagination.vue';
 import InlineSearch from '@/components/common/inline_search.vue';
 import SearchTypeFilterMenu from '@/components/search/type_filter_menu.vue';
 
-const { dashboard, direct } = defineProps({
-  dashboard: { type: Boolean, default: false },
-  direct: { type: Boolean, default: false }
+const { scope = 'group' } = defineProps({
+  scope: {
+    type: String,
+    default: 'group',
+    validator: value => ['group', 'all_groups', 'direct'].includes(value)
+  }
 });
 
 const { t } = useI18n();
@@ -66,7 +69,9 @@ const isUnreadFilter = computed(() => (
   Boolean(route.query.unread) || route.query.t === 'unread'
 ));
 
-const isAggregate = computed(() => dashboard || direct);
+const isAllGroups = computed(() => scope === 'all_groups');
+const isDirect = computed(() => scope === 'direct');
+const isAggregate = computed(() => scope !== 'group');
 
 const subgroupsFilter = computed(() => {
   if (!group.value || !(group.value.subgroupsCount > 0)) { return null; }
@@ -84,7 +89,7 @@ const groupFilter = computed(() => {
   return group.value.id;
 });
 
-const noGroups = computed(() => dashboard && Session.user().groups().length === 0);
+const noGroups = computed(() => isAllGroups.value && Session.user().groups().length === 0);
 
 const page = computed({
   get: () => parseInt(route.query.page) || 1,
@@ -125,12 +130,12 @@ const topics = computed(() => {
   }
 
   let chain;
-  if (direct) {
+  if (isDirect.value) {
     chain = Records.topics.collection.chain().find({
       groupId: null,
       discardedAt: null
     });
-  } else if (dashboard) {
+  } else if (isAllGroups.value) {
     const groupIds = Session.user().groupIds();
     chain = Records.topics.collection.chain().find({
       groupId: { $ne: null },
@@ -180,7 +185,7 @@ const hasActiveFilters = computed(() => (
 const emptyFilterMessage = computed(() => {
   const qualifiers = [];
   if (isUnreadFilter.value) { qualifiers.push(t('group_cards.filter_qualifier_unread')); }
-  if (direct) { qualifiers.push(t('group_cards.filter_qualifier_direct')); }
+  if (isDirect.value) { qualifiers.push(t('group_cards.filter_qualifier_direct')); }
   if (lockFilter.value === 'locked') {
     qualifiers.push(t('group_cards.filter_qualifier_locked'));
   } else if (lockFilter.value !== 'all') {
@@ -205,7 +210,7 @@ const canViewPrivateContent = computed(() => isAggregate.value || GroupAbility.c
 
 const canStartThread = computed(() => {
   if (group.value) { return DiscussionAbility.canCreate(group.value); }
-  return direct && Session.isSignedIn();
+  return isDirect.value && Session.isSignedIn();
 });
 
 const newThreadRoute = computed(() => (
@@ -292,9 +297,9 @@ function runSearch() {
     } else {
       params.group_id = group.value.id;
     }
-  } else if (direct) {
+  } else if (isDirect.value) {
     params.org_id = 0;
-  } else if (dashboard) {
+  } else if (isAllGroups.value) {
     params.exclude_direct = 1;
   }
   if (route.query.tag) {
@@ -328,8 +333,8 @@ function refresh() {
         filter: lockFilter.value === 'all' ? undefined : (lockFilter.value || 'unlocked'),
         unread: isUnreadFilter.value ? 1 : undefined,
         last_activity_gte: isUnreadFilter.value ? unreadCutoffDate().toISOString() : undefined,
-        direct: direct ? 1 : undefined,
-        exclude_direct: dashboard ? 1 : undefined,
+        direct: isDirect.value ? 1 : undefined,
+        exclude_direct: isAllGroups.value ? 1 : undefined,
         tags: route.query.tag,
         sort: sortParam,
         limit: pageSize.value
@@ -425,7 +430,7 @@ div.discussions-panel(v-if="isAggregate || group")
       common-icon.mr-1(v-if="isUnreadFilter" name="mdi-check" size="small" color="currentColor")
       span {{ t('common.unread') }}
 
-    tags-filter-menu(:group="group" :direct="direct" :selected-tag="route.query.tag" @select="selectTag")
+    tags-filter-menu(:group="group" :direct="isDirect" :selected-tag="route.query.tag" @select="selectTag")
     search-type-filter-menu(v-if="isSearching" :model-value="searchType" @update:model-value="selectSearchType")
     inline-search(v-if="isLoggedIn" v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
     v-spacer(v-if="!searchOpen")
@@ -435,7 +440,7 @@ div.discussions-panel(v-if="isAggregate || group")
       variant="elevated"
       color="primary"
     )
-      span {{ direct ? t('discussions_panel.new_direct_thread') : t('discussions_panel.new_thread') }}
+      span {{ isDirect ? t('discussions_panel.new_direct_thread') : t('discussions_panel.new_thread') }}
 
   v-card.discussions-panel(v-if="isSearching" variant="flat")
     .discussions-panel__content
@@ -461,12 +466,12 @@ div.discussions-panel(v-if="isAggregate || group")
     div(v-else)
       .discussions-panel__content
         .discussions-panel__list--empty.pa-4(v-if="noThreads")
-          template(v-if="direct")
+          template(v-if="isDirect")
             p.text-center(v-if="hasActiveFilters") {{ emptyFilterMessage }}
             template(v-else)
               p.text-center.font-weight-medium {{ t('threads_page.no_direct_discussions_title') }}
               p.text-center.text-medium-emphasis.mt-2 {{ t('threads_page.no_direct_discussions_helptext') }}
-          template(v-else-if="dashboard")
+          template(v-else-if="isAllGroups")
             p.dashboard-page__empty.text-center(v-if="noGroups" v-html="t('dashboard_page.no_groups.show_all')")
             p.text-center(v-else-if="hasActiveFilters") {{ emptyFilterMessage }}
             p.text-center(v-else) {{ t('dashboard_page.no_threads.show_all') }}
@@ -477,7 +482,7 @@ div.discussions-panel(v-if="isAggregate || group")
           v-list.topic-previews(lines="two")
             topic-preview(
               v-for="topic in topics"
-              :show-group-name="dashboard || includeSubgroups"
+              :show-group-name="isAllGroups || includeSubgroups"
               :key="topic.id"
               :topic="topic"
               :group-page="Boolean(group)"

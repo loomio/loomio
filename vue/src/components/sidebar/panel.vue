@@ -51,7 +51,7 @@ const drawerColor = computed(() =>
 );
 const activeGroup = computed(() => group.value ? [group.value.id] : []);
 const activeGroupId = computed(() => group.value?.id || null);
-const isDashboardRoute = computed(() => route.path === '/dashboard' || route.path.startsWith('/dashboard/'));
+const isDashboardRoute = computed(() => route.path === '/groups' || route.path.startsWith('/groups/'));
 const isDirectRoute = computed(() => route.path === '/direct' || route.path.startsWith('/direct/'));
 const logoUrl = computed(() => AppConfig.theme.app_logo_src);
 const logoInline = computed(() => logoUrl.value === '/brand/logo-current-color.svg');
@@ -158,7 +158,7 @@ const groupLink = (target) => ({
 });
 
 const dashboardLink = computed(() => ({
-  path: '/dashboard',
+  path: '/groups',
   query: carriedThreadQuery.value
 }));
 
@@ -192,7 +192,7 @@ EventBus.$on('currentComponent', data => {
 
 const fetchData = () => {
   loadGroups().then(() => {
-    if (route.path === "/dashboard") {
+    if (route.path === "/groups") {
       if (Session.user().groups().length === 0 && GroupAbility.canCreate()) {
         router.replace("/g/new");
       }
@@ -286,7 +286,7 @@ v-navigation-drawer.sidenav-left.lmo-no-print(
       sidebar-activity-links(
         :unread="unreadTopicCounts['total'] || 0"
         :votes="votesNeededCounts.total || 0"
-        base-path="/dashboard"
+        base-path="/groups"
       )
 
     v-list-item.sidebar__list-item-button--direct(

@@ -10,6 +10,7 @@ import EventBus from '@/shared/services/event_bus';
 import Flash from '@/shared/services/flash';
 import { useBookmarks } from '@/composables/useBookmarks';
 import SubgroupsFilterMenu from '@/components/group/subgroups_filter_menu.vue';
+import GroupsCards from '@/components/groups/cards.vue';
 
 const { embedded } = defineProps({
   embedded: { type: Boolean, default: false }
@@ -78,7 +79,7 @@ component(:is="embedded ? 'div' : 'v-main'")
   component(:is="embedded ? 'div' : 'v-container'" :class="embedded ? 'bookmarks-page pt-2' : 'bookmarks-page max-width-1024 px-2 px-sm-4'")
     template(v-if="!embedded")
       h1.text-headline-large.my-4(tabindex="-1" v-intersect="{handler: titleVisible}") {{ t('dashboard_page.dashboard') }}
-      dashboard-cards
+      groups-cards
 
     .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2(v-if="group")
       subgroups-filter-menu(:group="group" :selected="subgroupsFilter" @select="subgroupsFilter = $event")
