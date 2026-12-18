@@ -32,13 +32,15 @@ class NotificationService
     router = NotificationDeliveryRouter.for(notification)
     locale = actor&.locale || I18n.default_locale
     notification.translation_values = router.translated_values(locale: locale)
-    if skip_invitation_limit
-      notification.save!
-    else
-      save_with_invitation_limit!(notification)
-    end
+    Notification.transaction do
+      if skip_invitation_limit
+        notification.save!
+      else
+        save_with_invitation_limit!(notification)
+      end
 
-    RouteNotificationDeliveriesWorker.perform_later(notification.id)
+      RouteNotificationDeliveriesWorker.perform_later(notification.id)
+    end
     notification
   end
 
